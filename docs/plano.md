@@ -64,3 +64,10 @@ os microdados trazem `ITENS_PROVA` no mesmo formato.
 - **Matriz:** confirmar se há nova Matriz de Referência (Novo Ensino
   Médio) com vigência anunciada. Se houver, `scripts/taxonomia.py` precisa
   de uma versão nova.
+
+## Questões autorais (estado em 29/11/2026)
+
+- Importadas: Banco ENEM Biologia (200, público), Prova bimestral e Recuperação da 2ª série (20), Estudos dirigidos 1 e 2 (63). As 83 da 2ª série ficam em `data/privado/` (fora do git).
+- Comentadas: as 83 da 2ª série (fichas em `data/privado/comentarios/`, geradas pelos scripts `lote*.py`; recursos com URL conferida em `recursos.py`).
+- Pendente: comentários das 200 do Banco ENEM Biologia (40 estímulos, pesquisa por estímulo); questões da 1ª série (só foi encontrado o gabarito com rubricas, não o texto das questões).
+- O Estudo dirigido 1 não tem gabarito no original: as respostas comentadas foram escritas a partir dos trechos do livro e estão marcadas como tal.
