@@ -107,6 +107,67 @@ def taxonomia_compacta() -> dict:
             for sig, a in TAXONOMIA["areas"].items()}
 
 
+def carregar_autorais(banco: list, textos_base: dict, matriz: dict, avisos: list, pasta: Path | None = None) -> None:
+    """Questões autorais (data/proprias/<colecao>.json): entram no banco com
+    `autoral: true`, o estímulo como texto compartilhado e a habilidade da
+    Matriz. Não têm dados do INEP (dificuldade, TRI)."""
+    for arq in sorted((pasta or RAIZ / "data" / "proprias").glob("*.json")):
+        if arq.stem.endswith("_comentarios"):
+            continue
+        d = json.loads(arq.read_text(encoding="utf-8"))
+        col = d["colecao"]
+        sigla = SIGLA.get(d["area"])
+        coment_arq = DADOS / "comentarios" / f"proprio_{col}.json"
+        fichas = json.loads(coment_arq.read_text(encoding="utf-8")) if coment_arq.exists() else {}
+        for tid, t in (d.get("textos") or {}).items():
+            nums = [q["numero"] for q in d["questoes"] if q.get("texto_base") == tid]
+            blocos = t.get("blocos") or [{"tipo": "texto", "texto": t.get("texto", "")}]
+            if t.get("titulo"):
+                blocos = [{"tipo": "texto", "estilo": "titulo", "texto": t["titulo"]}] + blocos
+            textos_base[f"proprio-{col}-{tid}"] = {"id": f"proprio-{col}-{tid}", "questoes": [min(nums), max(nums)] if nums else [],
+                                                   "blocos": blocos, "revisar": []}
+        for q in d["questoes"]:
+            chave = str(q["numero"])
+            ficha = fichas.get(chave)
+            hab = q.get("habilidade")
+            hab_info = matriz.get(sigla, {}).get(hab, {}) if hab else {}
+            classificacao = (ficha or {}).get("classificacao") or q.get("classificacao") or []
+            for item in classificacao:
+                problema = validar_item(item)
+                if problema:
+                    avisos.append(f"autoral {col} {chave}: classificação fora da taxonomia ({problema})")
+            discs = list(dict.fromkeys([i["disciplina"] for i in classificacao] or [d.get("disciplina")]))
+            banco.append({
+                "id": f"proprio-{col}-Q{q['numero']:03d}",
+                "autoral": True,
+                "prova": {"ano": None, "aplicacao": "autoral", "reaplicacao": False, "descricao": d["titulo"]},
+                "colecao": {"id": col, "titulo": d["titulo"], "url": (d.get("fonte") or {}).get("url")},
+                "numero": q["numero"],
+                "tipo": q.get("tipo", "multipla"),
+                "serie": q.get("serie"),
+                "area": d["area"],
+                "disciplinas": discs,
+                "conteudos": list(dict.fromkeys(i["conteudo"] for i in classificacao)) if classificacao else ([q["objeto"]] if q.get("objeto") else []),
+                "classificacao": classificacao,
+                "classificacao_provisoria": not classificacao,
+                "comentario": (f"data/enem/comentarios/proprio_{col}.js" if ficha else None),
+                "observacao": None,
+                "lingua": None,
+                "gabarito": q.get("gabarito"),
+                "anulada": False,
+                "enunciado": q["enunciado"],
+                "blocos": q.get("blocos") or [{"tipo": "texto", "texto": q["enunciado"]}],
+                "alternativas": q.get("alternativas") or {},
+                "alternativas_imagem": None,
+                "resposta_esperada": q.get("resposta_esperada"),
+                "texto_base": f"proprio-{col}-{q['texto_base']}" if q.get("texto_base") else None,
+                "imagem": None, "texto_fiel": True, "elementos_visuais": [], "revisar": [],
+                "habilidade": ({"codigo": hab, "chave": f"{sigla} {hab}", "texto": hab_info.get("texto"),
+                                "competencia": hab_info.get("competencia")} if hab else None),
+                "dificuldade": None, "tri": None, "descartada_da_nota": False, "motivo_descarte": None,
+            })
+
+
 def aplicar_edicoes(banco: list[dict], avisos: list[str]) -> None:
     """Edições feitas na interface e incorporadas por aplicar_edicoes.py."""
     arq = DADOS / "edicoes" / "edicoes.json"
@@ -247,6 +308,17 @@ def main() -> None:
                 "descartada_da_nota": of.get("descartada_da_nota", False),
                 "motivo_descarte": of.get("motivo_descarte"),
             })
+    carregar_autorais(banco, textos_base, matriz, avisos)
+    # coleções privadas (material de livro didático): fora do git, só na página publicada
+    privado, textos_privados = [], {}
+    pasta_privada = RAIZ / "data" / "privado" / "proprias"
+    if pasta_privada.exists():
+        carregar_autorais(privado, textos_privados, matriz, avisos, pasta_privada)
+        (RAIZ / "data" / "banco_privado.js").write_text(
+            "// Gerado por scripts/gerar_banco.py a partir de data/privado/ (fora do git).\n"
+            "window.BANCO_PRIVADO = " + json.dumps({"questoes": privado, "textos_base": textos_privados}, ensure_ascii=False) + ";\n",
+            encoding="utf-8")
+        print(f"{len(privado)} questões privadas -> data/banco_privado.js")
     aplicar_edicoes(banco, avisos)
     escalas = calibrar(banco)
     for q in banco:

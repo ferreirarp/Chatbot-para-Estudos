@@ -81,6 +81,15 @@ details.sub > summary { list-style: none; cursor: pointer; font-size: .82rem; fo
 details.sub > summary .n { margin-left: auto; }
 details.sub > summary .gsel { margin: 0; flex: none; }
 .classif { display: grid; gap: 6px; }
+.b-tabela { overflow-x: auto; margin: 6px 0; }
+.resposta-esperada { border: 1px solid var(--line, #ddd); border-radius: var(--radius); padding: 10px 14px; margin: 6px 0; }
+.resposta-esperada h4 { margin: 0 0 6px; font-size: .92rem; }
+.p-linhas div { border-bottom: 1px solid #999; height: 1.6em; }
+.nota-prof { border-left: 3px solid var(--muted); padding: 2px 10px; margin: 6px 0; font-size: .88rem; color: var(--muted); }
+.nota-prof > summary { cursor: pointer; font-weight: 600; }
+.b-tabela table { border-collapse: collapse; font-size: .88rem; min-width: 60%; }
+.b-tabela th, .b-tabela td { border: 1px solid var(--line, #ccc); padding: 4px 8px; text-align: left; vertical-align: top; }
+.b-tabela th { background: color-mix(in srgb, var(--accent) 8%, transparent); }
 .manut { display: grid; gap: 6px; }
 .pv-exportar { border: 1px solid var(--line, #ddd); border-radius: var(--radius); padding: 8px 12px; display: grid; gap: 8px; }
 .salva.aberta { background: color-mix(in srgb, var(--accent) 10%, transparent); border-radius: 6px; }
@@ -340,6 +349,7 @@ dialog.editor::backdrop { background: rgba(10, 14, 20, .55); }
     <details class="fgroup" data-grupo="f-area"><summary class="label">Área<span class="nsel"></span></summary><div class="opts" id="f-area"></div></details>
     <details class="fgroup" data-grupo="f-cont"><summary class="label">Disciplina, conteúdo e tópico<span class="nsel"></span></summary><div class="opts" id="f-cont"></div></details>
     <details class="fgroup" data-grupo="f-ano"><summary class="label">Ano<span class="nsel"></span></summary><div class="opts" id="f-ano"></div></details>
+    <details class="fgroup" data-grupo="f-serie"><summary class="label">Série (questões autorais)<span class="nsel"></span></summary><div class="opts" id="f-serie"></div></details>
     <details class="fgroup" data-grupo="f-apl"><summary class="label">Aplicação<span class="nsel"></span></summary><div class="opts" id="f-apl"></div></details>
     <details class="fgroup" data-grupo="f-dif"><summary class="label">Dificuldade<span class="nsel"></span></summary><div class="opts" id="f-dif"></div></details>
     <details class="fgroup" data-grupo="f-hab"><summary class="label">Habilidade (Matriz de Referência)<span class="nsel"></span></summary><div class="opts" id="f-hab"></div></details>
@@ -480,10 +490,13 @@ dialog.editor::backdrop { background: rgba(10, 14, 20, .55); }
 <div id="impressao" aria-hidden="true"></div>
 
 <script src="data/banco_questoes.js"></script>
+<script src="data/banco_privado.js"></script>
 <script>
 (function () {
   "use strict";
-  const BANCO = Array.isArray(window.BANCO_QUESTOES) ? window.BANCO_QUESTOES : [];
+  // coleções privadas (data/banco_privado.js, fora do git): só existem na página publicada
+  if (window.BANCO_PRIVADO) window.TEXTOS_BASE = Object.assign({}, window.TEXTOS_BASE || {}, window.BANCO_PRIVADO.textos_base || {});
+  const BANCO = (Array.isArray(window.BANCO_QUESTOES) ? window.BANCO_QUESTOES : []).concat((window.BANCO_PRIVADO && window.BANCO_PRIVADO.questoes) || []);
   const POR_PAGINA = 15;
   const ORDEM_AREA = ["Linguagens, Códigos e suas Tecnologias", "Ciências Humanas e suas Tecnologias",
                       "Ciências da Natureza e suas Tecnologias", "Matemática e suas Tecnologias"];
@@ -542,7 +555,7 @@ dialog.editor::backdrop { background: rgba(10, 14, 20, .55); }
   const ESCALA_NOTAS = window.ESCALA_NOTAS || {};       // "ano|área": {k, m}
   const NIVEIS = ["Para não zerar", "Facílima", "Fácil", "Mediana", "Difícil", "Dificílima", "Impossível"];
   const SEM_DIF = "Sem dificuldade calculada";
-  const VAZIO = () => ({ area: new Set(), disc: new Set(), cont: new Set(), dif: new Set(), hab: new Set(), ano: new Set(), apl: new Set(), fmt: new Set() });
+  const VAZIO = () => ({ area: new Set(), disc: new Set(), cont: new Set(), dif: new Set(), hab: new Set(), ano: new Set(), serie: new Set(), apl: new Set(), fmt: new Set() });
   let filtros = VAZIO(), busca = "", semAnuladas = true, limite = POR_PAGINA;
   let lingua = "";  // "ingles", "espanhol" ou "" (ver as duas)
   const NOME_LINGUA = { ingles: "inglês", espanhol: "espanhol" };
@@ -564,10 +577,10 @@ dialog.editor::backdrop { background: rgba(10, 14, 20, .55); }
 
   const formato = (q) => (q.propria ? (q.blocos.some((b) => b.tipo === "figura") ? "Texto + recortes (nova versão)" : "Só texto")
     : q.blocos ? "Texto + recortes (nova versão)" : q.imagem ? "Com figura, tabela ou fórmula" : "Só texto");
-  const aplicacao = (q) => (q.propria ? (q.origem === "outra" ? "Outra fonte" : "Questão autoral") : q.prova.aplicacao === "belem" ? "Aplicação Belém, Ananindeua e Marituba" : q.prova.reaplicacao ? "Reaplicação" : "Aplicação regular");
+  const aplicacao = (q) => (q.autoral ? "Questões autorais" : q.propria ? (q.origem === "outra" ? "Outra fonte" : "Questão autoral") : q.prova.aplicacao === "belem" ? "Aplicação Belém, Ananindeua e Marituba" : q.prova.reaplicacao ? "Reaplicação" : "Aplicação regular");
   const campos = {
     area: (q) => [q.area], disc: (q) => q.disciplinas, cont: chavesClassif,
-    ano: (q) => [q.prova.ano ? String(q.prova.ano) : "Sem ano"], apl: (q) => [aplicacao(q)], fmt: (q) => [formato(q)],
+    ano: (q) => [q.prova.ano ? String(q.prova.ano) : "Sem ano"], serie: (q) => (q.serie ? [`${q.serie}º ano do ensino médio`] : []), apl: (q) => [aplicacao(q)], fmt: (q) => [formato(q)],
     dif: (q) => [q.dificuldade && q.dificuldade.nivel ? q.dificuldade.nivel : SEM_DIF],
     hab: (q) => (q.habilidade ? [q.habilidade.chave] : []),
   };
@@ -758,24 +771,39 @@ dialog.editor::backdrop { background: rgba(10, 14, 20, .55); }
   // (dpi conhecido, exibido na proporção do texto) ou arquivo enviado (dpi 0).
   const srcBloco = (b) => (b.imagem_id ? "/_blob/" + b.imagem_id : b.imagem_dados || b._previa || b.imagem);
   const CLASSE_ESTILO = { titulo: "b-titulo", legenda: "b-legenda", fonte: "cite", centro: "b-centro" };
-  const TEXTOS_BASE = window.TEXTOS_BASE || {};
+  const TEXTOS_BASE = Object.assign({}, window.TEXTOS_BASE || {}, (window.BANCO_PRIVADO && window.BANCO_PRIVADO.textos_base) || {});
   // texto com linhas numeradas (citadas pelas questões): uma linha por linha
   const htmlLinhas = (t) => `<div class="b-linhas">${t.split("\n").map((l) => {
     const m = l.match(/^(\d{1,3})\s+(.*)$/);
     return m ? `<div><span class="ln">${m[1]}</span>${fmt(indices(esc(m[2])))}</div>` : `<div><span class="ln"></span>${fmt(indices(esc(l)))}</div>`;
   }).join("")}</div>`;
-  function htmlBlocos(blocos) {
+  // semNotas: impressão e exportações (as notas para a professora não vão para o estudante)
+  function htmlBlocos(blocos, semNotas) {
     return blocos.map((b) => {
+      if (b.estilo === "nota") return semNotas ? "" : `<details class="nota-prof"><summary>Nota para a professora</summary>${paragrafos(b.texto)}</details>`;
       if (b.tipo === "figura") {
         return `<figure class="figura recorte" style="margin:0"><img class="rec" data-dpi="${b.dpi ?? 200}" src="${esc(srcBloco(b))}" alt="${b.motivo === "fórmula" ? "Fórmula" : "Figura da questão"}" loading="lazy"></figure>`;
       }
       if (b.estilo === "linhas") return htmlLinhas(b.texto);
+      if (b.estilo === "tabela") {
+        const [cab, ...linhas] = b.texto.split("\n").map((l) => l.split(" | "));
+        const cel = (c, t) => `<${t}>${fmt(indices(esc(c)))}</${t}>`;
+        return `<div class="b-tabela"><table><thead><tr>${cab.map((c) => cel(c, "th")).join("")}</tr></thead><tbody>${linhas.map((l) => `<tr>${l.map((c) => cel(c, "td")).join("")}</tr>`).join("")}</tbody></table></div>`;
+      }
       const est = CLASSE_ESTILO[b.estilo];
       if (!est) return paragrafos(b.texto);
       return `<p class="${est}">${b.texto.split("\n").map((l) => fmt(indices(esc(l)))).join("<br>")}</p>`;
     }).join("");
   }
 
+  // questão aberta: resposta esperada e rubrica (critérios de Biologia e de Língua Portuguesa)
+  function htmlRespostaEsperada(q) {
+    const r = q.resposta_esperada || {};
+    const crit = (r.criterios || []).map((c) => `<tr><th>${esc(c[0])}</th><td>${esc(c[1])}</td><td>${esc(c[2] || "")}</td></tr>`).join("");
+    return `<div class="resposta-esperada"><h4>Resposta esperada</h4>${r.texto ? paragrafos(r.texto) : '<p class="explica">O documento original não traz a resposta desta questão.</p>'}`
+      + (crit ? `<div class="b-tabela"><table><thead><tr><th>Critério</th><th>O que se espera (escala 0–5)</th><th>BNCC</th></tr></thead><tbody>${crit}</tbody></table></div>` : "")
+      + (r.criterios_lp ? `<p class="explica">${esc(r.criterios_lp)}</p>` : "") + `</div>`;
+  }
   function cartao(q) {
     const r = respostas[q.id];
     const resolvida = r !== undefined;
@@ -787,6 +815,7 @@ dialog.editor::backdrop { background: rgba(10, 14, 20, .55); }
         return `<span class="chip" title="${esc(caminho)}">${esc(curto(rot, 48))}${sub && sub.subtopico ? ` › ${esc(curto(sub.subtopico, 40))}` : ""}</span>`;
       }))
       .concat(q.lingua ? [`<span class="chip">${q.lingua === "ingles" ? "Inglês" : "Espanhol"}</span>`] : [])
+      .concat(q.serie ? [`<span class="chip">${q.serie}º ano</span>`] : [])
       .concat(q.editada ? ['<span class="chip editada" title="Texto, classificação ou imagem alterados nesta página">Editada</span>'] : [])
       .concat(q.anulada ? ['<span class="chip warn">Anulada pelo INEP</span>'] : [])
       .concat(!q.anulada && q.descartada_da_nota ? ['<span class="chip warn" title="O INEP não usou esta questão no cálculo da nota">Descartada da nota</span>'] : []);
@@ -796,12 +825,12 @@ dialog.editor::backdrop { background: rgba(10, 14, 20, .55); }
     const corpo = q.blocos
       ? `<div class="enunciado">${htmlBlocos(q.blocos)}</div>
          ${q.revisar && q.revisar.length ? `<p class="revisar">Conferir: ${esc(q.revisar.join("; "))}.</p>` : ""}
-         <details class="texto"><summary>Ver a questão como está na prova</summary><figure class="figura" style="margin:0"><img src="${esc(original)}" alt="Questão como aparece na prova impressa" loading="lazy"></figure></details>`
+         ${original ? `<details class="texto"><summary>Ver a questão como está na prova</summary><figure class="figura" style="margin:0"><img src="${esc(original)}" alt="Questão como aparece na prova impressa" loading="lazy"></figure></details>` : ""}`
       : q.imagem
       ? `<figure class="figura" style="margin:0"><img src="${esc(q.imagem)}" alt="Questão como aparece na prova impressa" loading="lazy"></figure>
          <details class="texto"><summary>Ver texto extraído (pode ter fórmulas incompletas)</summary><div class="enunciado">${paragrafos(q.enunciado)}</div></details>`
       : `<div class="enunciado">${paragrafos(q.enunciado)}</div>`;
-    const alts = "ABCDE".split("").map((L) => {
+    const alts = "ABCDE".split("").filter((L) => !q.autoral || (q.alternativas || {})[L]).map((L) => {
       const txt = (q.alternativas || {})[L];
       let cls = "alt";
       if (resolvida) {
@@ -814,7 +843,9 @@ dialog.editor::backdrop { background: rgba(10, 14, 20, .55); }
       return `<li><button type="button" class="${cls}" data-q="${esc(q.id)}" data-l="${L}" ${q.anulada ? "disabled" : ""}><span class="bubble">${L}</span><span>${texto}</span></button></li>`;
     }).join("");
     let fb = "";
-    if (resolvida) {
+    const aberta = q.tipo === "aberta";
+    if (resolvida && aberta) fb = '<span class="feedback">Compare sua resposta com a esperada.</span>';
+    else if (resolvida) {
       fb = r === q.gabarito ? `<span class="feedback ok">Você acertou: ${q.gabarito}.</span>`
         : r === "?" ? `<span class="feedback">Resposta: ${q.gabarito}.</span>`
         : `<span class="feedback bad">Você marcou ${r}. A resposta é ${q.gabarito}.</span>`;
@@ -824,9 +855,9 @@ dialog.editor::backdrop { background: rgba(10, 14, 20, .55); }
       ${barraDificuldade(q)}
       ${base}
       ${corpo}
-      <ol class="alts" aria-label="Alternativas">${alts}</ol>
+      ${aberta ? (resolvida ? htmlRespostaEsperada(q) : "") : `<ol class="alts" aria-label="Alternativas">${alts}</ol>`}
       ${(resolvida || q.anulada) && q.comentario ? `<details class="coment" data-coment="${esc(q.id)}" open><summary>Comentários da questão</summary><div class="coment-corpo">Carregando…</div></details>` : ""}
-      <div class="actions">${q.anulada ? '<span class="feedback">Questão anulada: sem resposta oficial.</span>' : resolvida ? fb + ' <button class="btn" type="button" data-refazer="' + esc(q.id) + '">Refazer</button>' : '<button class="btn" type="button" data-ver="' + esc(q.id) + '">Mostrar resposta</button>'}${botaoProva(q)}${botoesEdicao(q)}</div>
+      <div class="actions">${q.anulada ? '<span class="feedback">Questão anulada: sem resposta oficial.</span>' : resolvida ? fb + ' <button class="btn" type="button" data-refazer="' + esc(q.id) + '">Refazer</button>' : '<button class="btn" type="button" data-ver="' + esc(q.id) + '">' + (aberta ? "Ver resposta esperada" : "Mostrar resposta") + '</button>'}${botaoProva(q)}${botoesEdicao(q)}</div>
     </article>`;
   }
 
@@ -912,6 +943,7 @@ dialog.editor::backdrop { background: rgba(10, 14, 20, .55); }
   function render() {
     const ordemArea = (a, b) => ORDEM_AREA.indexOf(a) - ORDEM_AREA.indexOf(b);
     montarOpcoes("area", $("f-area"), ordemArea);
+    montarOpcoes("serie", $("f-serie"));
     montarOpcoes("cont", $("f-cont"), ordemCont, (k) => k.split("|")[2], (k) => k.split("|").slice(0, 2));
     montarOpcoes("ano", $("f-ano"), (a, b) => (Number(b) || 0) - (Number(a) || 0));
     montarOpcoes("apl", $("f-apl"));
@@ -919,8 +951,9 @@ dialog.editor::backdrop { background: rgba(10, 14, 20, .55); }
     montarOpcoes("dif", $("f-dif"), ordemDif);
     montarOpcoes("hab", $("f-hab"), ordemHab, rotuloHab, grupoHab);
     const res = BANCO.filter((q) => passa(q));
-    const provas = new Set(BANCO.filter((q) => !q.propria).map((q) => q.id.replace(/-Q\d+.*$/, "")));  // um caderno por dia
-    $("fonte").textContent = `${BANCO.length} questões de ${provas.size} prova${provas.size > 1 ? "s" : ""} oficial${provas.size > 1 ? "is" : ""} do INEP`;
+    const enem = BANCO.filter((q) => !q.propria && !q.autoral), autorais = BANCO.length - enem.length;
+    const provas = new Set(enem.map((q) => q.id.replace(/-Q\d+.*$/, "")));  // um caderno por dia
+    $("fonte").textContent = `${enem.length} questões de ${provas.size} provas oficiais do INEP` + (autorais ? ` + ${autorais} questões autorais` : "");
     atualizarResumo(res.length);
     $("lista").innerHTML = res.length ? res.slice(0, limite).map(cartao).join("")
       : '<div class="empty">Nenhuma questão com esses filtros. Desmarque algum filtro ou limpe a busca.</div>';
@@ -1690,7 +1723,7 @@ dialog.editor::backdrop { background: rgba(10, 14, 20, .55); }
   }
   const questoesDaProva = () => MONT.questoes.map((id) => BANCO.find((x) => x.id === id)).filter(Boolean);
   const textoCurto = (q) => curto(((q.blocos ? q.blocos.filter((b) => b.tipo === "texto").map((b) => b.texto).join(" ") : q.enunciado) || "").replace(/\*\*|__/g, "").replace(/\s+/g, " ").trim(), 90);
-  const origemCurta = (q) => (q.propria ? (q.fonte || ORIGEM[q.origem] || "Questão própria") + (q.prova.ano ? " " + q.prova.ano : "")
+  const origemCurta = (q) => (q.autoral ? `${q.prova.descricao}, nº ${q.numero}` : q.propria ? (q.fonte || ORIGEM[q.origem] || "Questão própria") + (q.prova.ano ? " " + q.prova.ano : "")
     : `ENEM ${q.prova.ano}${q.prova.reaplicacao ? " – reaplicação" : q.prova.aplicacao === "belem" ? " – aplicação Belém/PA" : ""}`);
   function desenharPainelProva() {
     const o = MONT.opcoes;
@@ -1744,7 +1777,7 @@ dialog.editor::backdrop { background: rgba(10, 14, 20, .55); }
         impressos.add(q.texto_base);
         const nums = qs.map((x, j) => (x.texto_base === q.texto_base ? j + 1 : 0)).filter(Boolean);
         const faixa = nums.length > 1 ? `as questões ${nums[0]} a ${nums[nums.length - 1]}` : `a questão ${nums[0]}`;
-        base = `<div class="p-q p-base"><div class="p-num">Texto para ${faixa}</div>${htmlBlocos(tb.blocos)}</div>`;
+        base = `<div class="p-q p-base"><div class="p-num">Texto para ${faixa}</div>${htmlBlocos(tb.blocos, true)}</div>`;
       }
       const cab = `<div class="p-num">Questão ${i + 1}${o.fonte ? ` <span>(${esc(origemCurta(q))})</span>` : ""}</div>`;
       if (!q.blocos && q.imagem) return base + `<div class="p-q">${cab}<figure><img class="rec" data-dpi="150" src="${esc(q.imagem)}" alt=""></figure></div>`;
@@ -1752,13 +1785,14 @@ dialog.editor::backdrop { background: rgba(10, 14, 20, .55); }
         const im = (q.alternativas_imagem || {})[L];
         return `<li><b>${L}</b><span>${im ? `<img class="rec" data-dpi="200" src="${esc(im)}" alt="">` : fmt(indices(esc(q.alternativas[L])))}</span></li>`;
       }).join("");
-      return base + `<div class="p-q">${cab}${q.blocos ? htmlBlocos(q.blocos) : paragrafos(q.enunciado)}<ol class="p-alts">${alts}</ol></div>`;
+      const respostaAberta = q.tipo === "aberta" ? `<div class="p-linhas">${"<div></div>".repeat(8)}</div>` : `<ol class="p-alts">${alts}</ol>`;
+      return base + `<div class="p-q">${cab}${q.blocos ? htmlBlocos(q.blocos, true) : paragrafos(q.enunciado)}${respostaAberta}</div>`;
     }).join("");
     const campos = '<div class="campos"><span>Nome:</span><span>Turma:</span><span>Data:</span></div>';
     const cartao = o.cartao ? `<section class="p-pagina"><div class="p-cab"><h1>Cartão-resposta${titulo ? " · " + esc(titulo) : ""}</h1>${campos}</div>
-      <div class="p-cartao">${qs.map((q, i) => `<div><span class="n">${i + 1}</span>${"ABCDE".split("").map((L) => `<i>${L}</i>`).join("")}</div>`).join("")}</div></section>` : "";
+      <div class="p-cartao">${qs.map((q, i) => q.tipo === "aberta" ? "" : `<div><span class="n">${i + 1}</span>${"ABCDE".split("").filter((L) => !q.autoral || (q.alternativas || {})[L]).map((L) => `<i>${L}</i>`).join("")}</div>`).join("")}</div></section>` : "";
     const gab = o.gabarito ? `<section class="p-pagina"><h2>Gabarito${titulo ? " · " + esc(titulo) : ""}</h2>
-      <div class="p-gab">${qs.map((q, i) => `<div>${i + 1}. ${q.anulada ? "anulada" : esc(q.gabarito || "—")}</div>`).join("")}</div></section>` : "";
+      <div class="p-gab">${qs.map((q, i) => `<div>${i + 1}. ${q.anulada ? "anulada" : q.tipo === "aberta" ? "aberta (ver resposta esperada)" : esc(q.gabarito || "—")}</div>`).join("")}</div></section>` : "";
     return `<div class="pv-doc"><div class="p-cab"><h1>${esc(titulo || "Prova")}</h1>${campos}</div>
       <div class="${o.colunas === 2 ? "p-cols2" : ""}">${corpo}</div>${cartao}${gab}</div>`;
   }
@@ -1930,11 +1964,12 @@ dialog.editor::backdrop { background: rgba(10, 14, 20, .55); }
         impressos.add(q.texto_base);
         const nums = qs.map((x, j) => (x.texto_base === q.texto_base ? j + 1 : 0)).filter(Boolean);
         par(`<b>Texto para ${nums.length > 1 ? `as questões ${nums[0]} a ${nums[nums.length - 1]}` : `a questão ${nums[0]}`}</b>`, { espaco: true });
-        conteudo(htmlBlocos(tb.blocos));
+        conteudo(htmlBlocos(tb.blocos, true));
       }
       par(`<b>Questão ${i + 1}</b>${o.fonte ? ` (${esc(origemCurta(q))})` : ""}`, { espaco: true });
       if (!q.blocos && q.imagem) { it.push({ tipo: "img", src: q.imagem, dpi: 150 }); return; }
-      conteudo(q.blocos ? htmlBlocos(q.blocos) : paragrafos(q.enunciado));
+      conteudo(q.blocos ? htmlBlocos(q.blocos, true) : paragrafos(q.enunciado));
+      if (q.tipo === "aberta") { for (let k = 0; k < 6; k++) par("_".repeat(80), { junto: true }); return; }
       "ABCDE".split("").forEach((L) => {
         const im = (q.alternativas_imagem || {})[L], tx = (q.alternativas || {})[L];
         if (im) par(`<b>${L})</b>`, { img: { src: im, dpi: 200 } });
@@ -1943,11 +1978,11 @@ dialog.editor::backdrop { background: rgba(10, 14, 20, .55); }
     });
     if (o.cartao) {
       it.push({ tipo: "quebra" }, { tipo: "titulo", no: elem(`<b>Cartão-resposta${titulo ? " · " + esc(titulo) : ""}</b>`) });
-      qs.forEach((q, i) => par(`${i + 1}.&nbsp;&nbsp; ( ) A &nbsp; ( ) B &nbsp; ( ) C &nbsp; ( ) D &nbsp; ( ) E`, { junto: true }));
+      qs.forEach((q, i) => { if (q.tipo !== "aberta") par(`${i + 1}.&nbsp;&nbsp; ( ) A &nbsp; ( ) B &nbsp; ( ) C &nbsp; ( ) D &nbsp; ( ) E`, { junto: true }); });
     }
     if (o.gabarito) {
       it.push({ tipo: "quebra" }, { tipo: "titulo", no: elem(`<b>Gabarito${titulo ? " · " + esc(titulo) : ""}</b>`) });
-      qs.forEach((q, i) => par(`${i + 1}. ${q.anulada ? "anulada" : esc(q.gabarito || "—")}`, { junto: true }));
+      qs.forEach((q, i) => par(`${i + 1}. ${q.anulada ? "anulada" : q.tipo === "aberta" ? `aberta. Resposta esperada: ${esc((q.resposta_esperada || {}).texto || "")}` : esc(q.gabarito || "—")}`, { junto: true }));
     }
     return it;
   }

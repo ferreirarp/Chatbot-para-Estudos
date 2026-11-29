@@ -94,3 +94,9 @@ formato descrito em `scripts/comentarios.py`. Sete comentários:
    - Não passe `capabilities`, para manter as que a página já tem.
 4. Escreva no relatório final o que foi feito, o que ficou pendente e por
    quê.
+
+## Questões autorais (criadas com o Claude)
+
+- Públicas: `data/proprias/<colecao>.json` (texto inteiramente autoral). Entram no banco com `autoral: true`, aplicação "Questões autorais" e filtro por série.
+- Privadas: `data/privado/` (fora do git), para material que reproduz ou resume o livro didático. `data/privado/montar_*.py` gera `data/privado/proprias/*.json`; `scripts/gerar_banco.py` grava `data/banco_privado.js` (também fora do git), que a página carrega se existir. O artefato publicado recebe esse arquivo e as figuras de `data/privado/img/`.
+- Tipos: `multipla` (alternativas A–E ou A–D) e `aberta` (`resposta_esperada.texto`, opcionalmente `criterios` [código, descrição, BNCC] e `criterios_lp`). Sem `resposta_esperada`, a página avisa que o documento original não traz a resposta.
