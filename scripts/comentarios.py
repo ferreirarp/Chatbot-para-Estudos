@@ -25,6 +25,14 @@ pesquisa, nunca copiados de terceiros; as fontes vão em "recursos".
 
 tipo de recurso: comentario | video | artigo | wikipedia | imagem | dados | apostila | simulador
 trecho: enunciado | correta | A-E | analise   (onde o recurso aparece)
+
+Questões autorais (data/proprias ou data/privado/proprias): arquivo
+proprio_<colecao>.json, chave = número da questão. As de coleções privadas
+ficam em data/privado/comentarios/ (fora do git). Questão aberta troca
+"correta" e "distratores" por:
+  "resposta": "resposta comentada (o que uma resposta completa precisa ter)",
+  "erros":    "erros e confusões comuns"
+e os recursos usam trecho enunciado | resposta | erros | analise.
 """
 from __future__ import annotations
 
@@ -37,13 +45,20 @@ from pathlib import Path
 RAIZ = Path(__file__).resolve().parent.parent
 PASTA = RAIZ / "data" / "enem" / "comentarios"
 TIPOS = {"comentario", "video", "artigo", "wikipedia", "imagem", "dados", "apostila", "simulador"}
-TRECHOS = {"enunciado", "correta", "analise", *"ABCDE"}
+TRECHOS = {"enunciado", "correta", "analise", "resposta", "erros", *"ABCDE"}
+PRIVADO = RAIZ / "data" / "privado"
 RE_LINK = re.compile(r"\[([^\]]+)\]\(([^)\s]+)\)")
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 
 def questoes_da_prova(nome: str) -> dict:
+    if nome.startswith("proprio_"):
+        col = nome.removeprefix("proprio_")
+        for pasta in (RAIZ / "data" / "proprias", PRIVADO / "proprias"):
+            if (pasta / f"{col}.json").exists():
+                return {str(q["numero"]): q for q in json.loads((pasta / f"{col}.json").read_text(encoding="utf-8"))["questoes"]}
+        raise SystemExit(f"coleção {col} não encontrada")
     ano, prova = nome.split("_", 1)
     lista = json.loads((RAIZ / "data" / "enem" / ano / f"{prova}.json").read_text(encoding="utf-8"))
     return {str(q["numero"]) + (f"-{q['lingua_estrangeira']}" if q.get("lingua_estrangeira") else ""): q for q in lista}
@@ -59,17 +74,20 @@ def validar(nome: str, fichas: dict) -> list[str]:
         if q is None:
             erros.append(f"{onde}: questão não existe")
             continue
-        for campo in ("enunciado", "correta", "analise"):
+        aberta = q.get("tipo") == "aberta"
+        for campo in ("enunciado", "resposta", "erros", "analise") if aberta else ("enunciado", "correta", "analise"):
             if not (f.get(campo) or "").strip():
                 erros.append(f"{onde}: falta '{campo}'")
-        if q.get("anulada"):
+        if aberta:
+            esperadas = set()
+        elif q.get("anulada"):
             esperadas = set("ABCDE")
         else:
-            esperadas = set("ABCDE") - {q["gabarito"]}
+            esperadas = set(q.get("alternativas") or "ABCDE") - {q["gabarito"]}
         dist = f.get("distratores") or {}
         if set(dist) != esperadas or not all((v or "").strip() for v in dist.values()):
             erros.append(f"{onde}: distratores devem ser {sorted(esperadas)}, vieram {sorted(dist)}")
-        textos = [f.get("enunciado", ""), f.get("correta", ""), f.get("analise", ""), *dist.values()]
+        textos = [f.get(k, "") for k in ("enunciado", "correta", "resposta", "erros", "analise")] + list(dist.values())
         for t in textos:
             for _, url in RE_LINK.findall(t or ""):
                 if not url.startswith("https://"):
@@ -92,14 +110,17 @@ def validar(nome: str, fichas: dict) -> list[str]:
     return erros
 
 
-def gerar_js(nome: str, fichas: dict) -> Path:
-    ano, prova = nome.split("_", 1)
+def gerar_js(nome: str, fichas: dict, pasta: Path = PASTA) -> Path:
     por_id = {}
     for chave, f in fichas.items():
         num, _, lingua = chave.partition("-")
-        qid = f"{ano}-{prova.replace('_', '-')}-Q{int(num):03d}" + (f"-{lingua}" if lingua else "")
-        por_id[qid] = {k: f[k] for k in ("enunciado", "correta", "distratores", "analise", "recursos", "pesquisado_em", "revisado") if k in f}
-    destino = PASTA / f"{nome}.js"
+        if nome.startswith("proprio_"):
+            qid = f"proprio-{nome.removeprefix('proprio_')}-Q{int(num):03d}"
+        else:
+            ano, prova = nome.split("_", 1)
+            qid = f"{ano}-{prova.replace('_', '-')}-Q{int(num):03d}" + (f"-{lingua}" if lingua else "")
+        por_id[qid] = {k: f[k] for k in ("enunciado", "correta", "distratores", "resposta", "erros", "analise", "recursos", "pesquisado_em", "revisado") if k in f}
+    destino = pasta / f"{nome}.js"
     corpo = json.dumps(por_id, ensure_ascii=False, separators=(",", ":")).replace("<", "\\u003c")
     destino.write_text("// Gerado por scripts/comentarios.py: não editar.\n"
                        f"Object.assign(window.COMENTARIOS = window.COMENTARIOS || {{}}, {corpo});\n", encoding="utf-8")
@@ -111,15 +132,15 @@ def main() -> None:
     ap.add_argument("--pendentes", help="prova (ex.: 2025_regular_D2_CD7): lista as questões sem ficha")
     args = ap.parse_args()
     if args.pendentes:
-        arq = PASTA / f"{args.pendentes}.json"
+        arq = next((p / f"{args.pendentes}.json" for p in (PASTA, PRIVADO / "comentarios") if (p / f"{args.pendentes}.json").exists()), PASTA / "_")
         feitas = json.loads(arq.read_text(encoding="utf-8")) if arq.exists() else {}
         print(" ".join(k for k in questoes_da_prova(args.pendentes) if k not in feitas))
         return
     total, erros = 0, []
-    for arq in sorted(PASTA.glob("*.json")):
+    for arq in sorted([*PASTA.glob("*.json"), *(PRIVADO / "comentarios").glob("*.json")]):
         fichas = json.loads(arq.read_text(encoding="utf-8"))
         erros += validar(arq.stem, fichas)
-        gerar_js(arq.stem, fichas)
+        gerar_js(arq.stem, fichas, arq.parent)
         total += len(fichas)
     for e in erros:
         print("  erro:", e)

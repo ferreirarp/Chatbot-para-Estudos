@@ -117,7 +117,9 @@ def carregar_autorais(banco: list, textos_base: dict, matriz: dict, avisos: list
         d = json.loads(arq.read_text(encoding="utf-8"))
         col = d["colecao"]
         sigla = SIGLA.get(d["area"])
-        coment_arq = DADOS / "comentarios" / f"proprio_{col}.json"
+        # coleções privadas guardam os comentários também fora do git
+        coment_dir = (RAIZ / "data" / "privado" / "comentarios") if pasta else (DADOS / "comentarios")
+        coment_arq = coment_dir / f"proprio_{col}.json"
         fichas = json.loads(coment_arq.read_text(encoding="utf-8")) if coment_arq.exists() else {}
         for tid, t in (d.get("textos") or {}).items():
             nums = [q["numero"] for q in d["questoes"] if q.get("texto_base") == tid]
@@ -150,7 +152,7 @@ def carregar_autorais(banco: list, textos_base: dict, matriz: dict, avisos: list
                 "conteudos": list(dict.fromkeys(i["conteudo"] for i in classificacao)) if classificacao else ([q["objeto"]] if q.get("objeto") else []),
                 "classificacao": classificacao,
                 "classificacao_provisoria": not classificacao,
-                "comentario": (f"data/enem/comentarios/proprio_{col}.js" if ficha else None),
+                "comentario": (coment_arq.with_suffix(".js").relative_to(RAIZ).as_posix() if ficha else None),
                 "observacao": None,
                 "lingua": None,
                 "gabarito": q.get("gabarito"),

@@ -627,11 +627,16 @@ dialog.editor::backdrop { background: rgba(10, 14, 20, .55); }
   }
   // texto dos comentários: parágrafos, **negrito**, _itálico_ e [links](https://...)
   function textoComent(t) {
-    return (t || "").split(/\n\s*\n/).map((p) => "<p>" + esc(p.trim())
+    const inline = (x) => esc(x)
       .replace(/\*\*([^*]+)\*\*/g, "<b>$1</b>")
       .replace(/(^|[\s(])_([^_]+)_(?=[\s).,;:!?]|$)/g, "$1<i>$2</i>")
-      .replace(/\[([^\]]+)\]\((https:\/\/[^)\s]+)\)/g, '<a href="$2" target="_blank" rel="noopener noreferrer">$1</a>')
-      .replace(/\n/g, "<br>") + "</p>").join("");
+      .replace(/\[([^\]]+)\]\((https:\/\/[^)\s]+)\)/g, '<a href="$2" target="_blank" rel="noopener noreferrer">$1</a>');
+    return (t || "").split(/\n\s*\n/).map((p) => {
+      const linhas = p.trim().split("\n");
+      // parágrafo só de linhas "- item" vira lista
+      if (linhas.every((l) => /^- /.test(l))) return "<ul>" + linhas.map((l) => "<li>" + inline(l.slice(2)) + "</li>").join("") + "</ul>";
+      return "<p>" + linhas.map(inline).join("<br>") + "</p>";
+    }).join("");
   }
   const NOME_RECURSO = { comentario: "Resolução comentada", video: "Vídeo", artigo: "Leitura", wikipedia: "Wikipédia", imagem: "Imagem", dados: "Dados", apostila: "Material didático", simulador: "Simulação" };
   function recursosDe(f, trecho) {
@@ -642,6 +647,11 @@ dialog.editor::backdrop { background: rgba(10, 14, 20, .55); }
       : `<li><span class="rec-tipo">${esc(NOME_RECURSO[r.tipo] || r.tipo)}</span> <a href="${esc(r.url)}" target="_blank" rel="noopener noreferrer">${esc(r.titulo)}</a>${r.credito ? ` <span class="rec-cred">(${esc(r.credito)})</span>` : ""}</li>`).join("")}</ul>`;
   }
   function htmlComentario(q, f) {
+    if (q.tipo === "aberta") return `<section><h4>O enunciado</h4>${textoComent(f.enunciado)}${recursosDe(f, "enunciado")}</section>
+      <section class="ok"><h4>Resposta comentada</h4>${textoComent(f.resposta)}${recursosDe(f, "resposta")}</section>
+      <section><h4>Erros comuns</h4>${textoComent(f.erros)}${recursosDe(f, "erros")}</section>
+      <section><h4>Análise da questão</h4>${textoComent(f.analise)}${recursosDe(f, "analise")}</section>
+      <p class="coment-nota">Comentário ${f.revisado ? "revisado" : "gerado a partir de pesquisa e ainda não revisado por um professor"}${f.pesquisado_em ? ` · pesquisa de ${esc(f.pesquisado_em.split("-").reverse().join("/"))}` : ""}.</p>`;
     const letras = "ABCDE".split("").filter((L) => f.distratores && f.distratores[L]);
     return `<section><h4>O enunciado</h4>${textoComent(f.enunciado)}${recursosDe(f, "enunciado")}</section>
       ${q.gabarito && !q.anulada ? `<section class="ok"><h4>Por que ${esc(q.gabarito)} está correta</h4>${textoComent(f.correta)}${recursosDe(f, "correta")}${recursosDe(f, q.gabarito)}</section>` : ""}
