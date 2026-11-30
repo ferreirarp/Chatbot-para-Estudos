@@ -8602,5 +8602,1228 @@
   },
   "pesquisado_em": "2026-11-30",
   "revisado": false
+ },
+ "176": {
+  "enunciado": "O gráfico mostra a perda de vegetação nativa de cada bioma entre 1985 e 2024, em **área** (milhões de hectares) e em **porcentagem** do bioma. Qual afirmação está correta?",
+  "correta": "Compare as duas medidas:\n\n- **Maior área perdida:** Amazônia, 52,1 milhões de hectares (mas só 13% do bioma, porque ela é enorme).\n- **Maior proporção perdida:** Pampa, **30%** (mas só 3,8 milhões de hectares, porque é um bioma menor).\n\nResposta **B**.",
+  "distratores": {
+   "A": "A Amazônia perdeu a maior **área**, mas não a maior **proporção** (13%, contra 30% do Pampa).",
+   "C": "O Pantanal perdeu 12%, uma das menores proporções.",
+   "D": "A Caatinga perdeu 9,2 milhões de hectares; o Cerrado, 40,5.",
+   "E": "As proporções variam de 11% a 30%."
+  },
+  "dica": "**Valor absoluto** (quanto) e **valor relativo** (que parte do todo) contam histórias diferentes. Leia sempre os dois.",
+  "recursos": [
+   {
+    "titulo": "Biomas do Brasil",
+    "url": "https://pt.wikipedia.org/wiki/Biomas_do_Brasil",
+    "tipo": "wikipedia",
+    "trecho": "dica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Origem e evolução da vida",
+    "topico": "A biologia como ciência: história, métodos, técnicas e experimentação",
+    "subtopico": "Valor absoluto × relativo em gráficos"
+   },
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Ecologia e ciências ambientais",
+    "topico": "Biomas brasileiros",
+    "subtopico": "Perda de vegetação nativa por bioma"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** distinguir valores absolutos e relativos.\n\n**O que facilita:** os dois valores estão no gráfico.\n\n**O que dificulta:** A junta as duas medidas.",
+   "em_sala": "Peça que os alunos ordenem os biomas por área perdida e por proporção perdida, e discutam por que as ordens são diferentes. Pergunte qual bioma \"preocupa mais\" e por quê.",
+   "atualidades": "O MapBiomas é uma rede de universidades, ONGs e empresas que mapeia o uso da terra no Brasil com imagens de satélite. Os mapas animados de cada estado, de 1985 a 2024, estão disponíveis gratuitamente.",
+   "recursos": [
+    {
+     "titulo": "Biomas do Brasil",
+     "url": "https://pt.wikipedia.org/wiki/Biomas_do_Brasil",
+     "tipo": "wikipedia"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-11-30",
+  "revisado": false
+ },
+ "177": {
+  "enunciado": "A Mata Atlântica perdeu \"apenas\" **11%** da vegetação nativa entre 1985 e 2024. Por que é errado concluir que ela está bem conservada?",
+  "correta": "Porque a **maior parte do desmatamento** da Mata Atlântica aconteceu **antes de 1985**, quando o gráfico começa. Ela já tinha perdido grande parte da cobertura original muito antes. O ponto de partida da série muda tudo. Resposta **C**.",
+  "distratores": {
+   "A": "Ainda há vegetação nativa de Mata Atlântica a ser medida.",
+   "B": "O MapBiomas mapeia todos os biomas, inclusive a Mata Atlântica.",
+   "D": "11% é uma das **menores** porcentagens do gráfico.",
+   "E": "A Mata Atlântica **perdeu** vegetação no período, segundo o gráfico."
+  },
+  "dica": "Ao ler uma série histórica, pergunte: **o que acontecia antes de o gráfico começar?**",
+  "recursos": [
+   {
+    "titulo": "Mata Atlântica",
+    "url": "https://pt.wikipedia.org/wiki/Mata_Atl%C3%A2ntica",
+    "tipo": "wikipedia",
+    "trecho": "correta"
+   },
+   {
+    "titulo": "Atlas da Mata Atlântica: menor desmatamento em 40 anos (INPE)",
+    "url": "https://www.gov.br/inpe/pt-br/assuntos/ultimas-noticias/atlas-da-mata-atlantica-registra-menor-indice-historico-de-desmatamento-em-40-anos-de-monitoramento",
+    "tipo": "dados",
+    "trecho": "dica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Origem e evolução da vida",
+    "topico": "A biologia como ciência: história, métodos, técnicas e experimentação",
+    "subtopico": "Escolha do período de referência"
+   },
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Ecologia e ciências ambientais",
+    "topico": "Biomas brasileiros",
+    "subtopico": "Desmatamento histórico da Mata Atlântica"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** reconhecer o efeito do ponto de partida numa série de dados.\n\n**O que facilita:** o estímulo traz a informação sobre o período anterior a 1985.\n\n**O que dificulta:** \"só 11%\" parece pouco.",
+   "em_sala": "Mostre a cobertura atual da Mata Atlântica (cerca de 24% da original, segundo o Atlas) e compare com os 11% do gráfico. A diferença ensina muito sobre leitura de dados.",
+   "atualidades": "O Atlas da Mata Atlântica mais recente registrou o menor desmatamento em 40 anos, mas restam só cerca de 24% da cobertura original. As duas informações juntas dão o retrato completo.",
+   "recursos": [
+    {
+     "titulo": "Atlas da Mata Atlântica: menor desmatamento em 40 anos (INPE)",
+     "url": "https://www.gov.br/inpe/pt-br/assuntos/ultimas-noticias/atlas-da-mata-atlantica-registra-menor-indice-historico-de-desmatamento-em-40-anos-de-monitoramento",
+     "tipo": "dados"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-11-30",
+  "revisado": false
+ },
+ "178": {
+  "enunciado": "O Cerrado perdeu **28%** da vegetação nativa. Quais características são típicas de muitas plantas desse bioma?",
+  "correta": "No Cerrado, há **queimadas naturais** e uma **estação seca** longa. Muitas plantas têm **casca grossa**, que protege o tronco do fogo, e **raízes profundas**, que alcançam água no subsolo durante a seca. Resposta **D**.",
+  "distratores": {
+   "A": "Folhas largas e finas, adaptadas à sombra, são típicas de **florestas** úmidas.",
+   "B": "Raízes que respiram em solo encharcado são do **manguezal**.",
+   "C": "Caules submersos e flutuantes são de plantas **aquáticas**.",
+   "E": "As plantas do Cerrado têm folhas; perder todas o ano inteiro não é o padrão."
+  },
+  "dica": "Associe cada bioma ao seu \"desafio\": Cerrado = **fogo e seca**; mangue = **lama sem oxigênio**; Caatinga = **pouca chuva**.",
+  "recursos": [
+   {
+    "titulo": "Cerrado",
+    "url": "https://pt.wikipedia.org/wiki/Cerrado",
+    "tipo": "wikipedia",
+    "trecho": "correta"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Identidade dos seres vivos",
+    "topico": "Funções vitais dos seres vivos e sua relação com a adaptação desses organismos a diferentes ambientes",
+    "subtopico": "Adaptações das plantas do Cerrado ao fogo e à seca"
+   },
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Ecologia e ciências ambientais",
+    "topico": "Biomas brasileiros",
+    "subtopico": "Cerrado"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** reconhecer adaptações de plantas do Cerrado.\n\n**O que facilita:** os distratores descrevem outros ambientes.\n\n**O que dificulta:** pouco.",
+   "em_sala": "Monte um jogo: cada grupo recebe a descrição de uma adaptação e precisa dizer de qual bioma ela é. Inclua Cerrado, Caatinga, mangue, Pantanal e Mata Atlântica.",
+   "atualidades": "O Cerrado é chamado de \"berço das águas\" porque nele nascem rios de várias grandes bacias brasileiras. A perda de 28% da vegetação nativa preocupa também pelo abastecimento de água.",
+   "recursos": [
+    {
+     "titulo": "Cerrado",
+     "url": "https://pt.wikipedia.org/wiki/Cerrado",
+     "tipo": "wikipedia"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-11-30",
+  "revisado": false
+ },
+ "179": {
+  "enunciado": "A **Caatinga** concentra a maior parte das usinas de **energia solar** do país. Qual é a avaliação mais equilibrada?",
+  "correta": "A energia solar é **renovável** e **reduz emissões** de gases de efeito estufa. Mas instalar usinas em áreas de vegetação nativa também causa **desmatamento**. O ideal é **priorizar áreas já degradadas**, conciliando energia limpa e conservação. Resposta **E**.",
+  "distratores": {
+   "A": "\"Renovável\" não quer dizer \"sem impacto\"; a instalação ocupa terra e pode desmatar.",
+   "B": "A Amazônia não é o melhor lugar (é chuvosa e de floresta densa); e desmatar ali seria muito pior.",
+   "C": "Generalização sem base: usinas em áreas degradadas não aumentam o desmatamento.",
+   "D": "A Caatinga tem vegetação nativa importante e espécies que só existem nela."
+  },
+  "dica": "Respostas \"equilibradas\" costumam reconhecer **vantagens e cuidados** ao mesmo tempo.",
+  "recursos": [
+   {
+    "titulo": "Caatinga",
+    "url": "https://pt.wikipedia.org/wiki/Caatinga",
+    "tipo": "wikipedia",
+    "trecho": "correta"
+   },
+   {
+    "titulo": "Usina hidrelétrica (impactos ambientais)",
+    "url": "https://pt.wikipedia.org/wiki/Usina_hidrel%C3%A9trica",
+    "tipo": "wikipedia",
+    "trecho": "dica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Ecologia e ciências ambientais",
+    "topico": "Exploração e uso de recursos naturais",
+    "subtopico": "Energia solar e uso do solo na Caatinga"
+   },
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Ecologia e ciências ambientais",
+    "topico": "Conservação da biodiversidade",
+    "subtopico": "Conciliar energia renovável e conservação"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** avaliar impactos de fontes de energia de forma equilibrada.\n\n**O que facilita:** E reconhece os dois lados.\n\n**O que dificulta:** A parece verdade óbvia.",
+   "em_sala": "Se houver usinas solares na região, mostre imagens de satélite antes e depois da instalação. Debata com a turma onde deveriam ser instaladas.",
+   "atualidades": "A Paraíba e outros estados do Nordeste têm recebido grandes parques solares e eólicos. O debate sobre onde instalá-los envolve ambiente, comunidades locais e economia.",
+   "recursos": [
+    {
+     "titulo": "Caatinga",
+     "url": "https://pt.wikipedia.org/wiki/Caatinga",
+     "tipo": "wikipedia"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-11-30",
+  "revisado": false
+ },
+ "180": {
+  "enunciado": "Em 2024, o **Pantanal** teve a **menor superfície de água em 40 anos**. Qual consequência se espera para a biodiversidade?",
+  "correta": "No Pantanal, a vida se organiza no ritmo das **cheias e secas**. Com menos água, há **menos áreas de reprodução** para peixes e aves, e a vegetação seca fica mais sujeita a **incêndios**. Resposta **A**.",
+  "distratores": {
+   "B": "Peixes concentrados em pouca água sofrem com falta de oxigênio e predação; as populações tendem a **cair**.",
+   "C": "Um ano seco não transforma o Pantanal em deserto de uma hora para outra.",
+   "D": "As espécies do Pantanal **dependem** muito do ciclo de cheias.",
+   "E": "Florestas úmidas não surgem em áreas que secaram."
+  },
+  "dica": "Em ambientes que alagam e secam, **o ritmo da água é a base de tudo**. Mudou a água, muda a vida.",
+  "recursos": [
+   {
+    "titulo": "Pantanal",
+    "url": "https://pt.wikipedia.org/wiki/Pantanal",
+    "tipo": "wikipedia",
+    "trecho": "correta"
+   },
+   {
+    "titulo": "Pantanal registrou a maior proporção de área queimada do Brasil em 2024 (Campo Grande News)",
+    "url": "https://www.campograndenews.com.br/brasil/cidades/pantanal-registrou-a-maior-proporcao-de-area-queimada-do-brasil-em-2024",
+    "tipo": "artigo",
+    "trecho": "dica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Ecologia e ciências ambientais",
+    "topico": "Biomas brasileiros",
+    "subtopico": "Pantanal e o ciclo das cheias"
+   },
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Ecologia e ciências ambientais",
+    "topico": "Problemas ambientais: mudanças climáticas, efeito estufa; desmatamento; erosão; poluição da água, do solo e do ar",
+    "subtopico": "Seca e incêndios no Pantanal"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** relacionar a dinâmica hídrica à biodiversidade.\n\n**O que facilita:** A combina reprodução e fogo.\n\n**O que dificulta:** B parece lógico (\"peixes concentrados\").",
+   "em_sala": "Mostre imagens de satélite do Pantanal em 1988 e 2024 (há no MapBiomas). Peça que os alunos descrevam as diferenças.",
+   "atualidades": "Em 2024, o Pantanal teve a maior proporção de área queimada do Brasil. Seca extrema e incêndios estão ligados, e o tema aparece com frequência no noticiário.",
+   "recursos": [
+    {
+     "titulo": "Pantanal registrou a maior proporção de área queimada do Brasil em 2024 (Campo Grande News)",
+     "url": "https://www.campograndenews.com.br/brasil/cidades/pantanal-registrou-a-maior-proporcao-de-area-queimada-do-brasil-em-2024",
+     "tipo": "artigo"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-11-30",
+  "revisado": false
+ },
+ "181": {
+  "enunciado": "Pessoas de **pele mais escura** têm, em média, **menos câncer de pele**, embora não estejam livres dele. Por quê?",
+  "correta": "A **melanina**, o pigmento da pele, **absorve parte da radiação UV** antes que ela danifique o DNA das células. Quem tem mais melanina tem uma \"proteção natural\" maior, mas **parcial**: ainda pode ter câncer de pele. Resposta **E**.\n\nAtenção: em pele escura, o câncer de pele costuma ser descoberto **mais tarde**, o que pode torná-lo mais perigoso.",
+  "distratores": {
+   "A": "As células da pele escura **se dividem** normalmente.",
+   "B": "A pele escura não reflete toda a radiação; ela **absorve** parte com a melanina.",
+   "C": "Pessoas de pele escura **produzem** vitamina D (às vezes precisam de mais sol para isso).",
+   "D": "A radiação UV atinge a pele escura também; a melanina só reduz o dano."
+  },
+  "dica": "Melanina = **filtro natural**, mas **não total**. Todo mundo precisa de proteção solar.",
+  "recursos": [
+   {
+    "titulo": "Melanina",
+    "url": "https://pt.wikipedia.org/wiki/Melanina",
+    "tipo": "wikipedia",
+    "trecho": "correta"
+   },
+   {
+    "titulo": "Melanoma",
+    "url": "https://pt.wikipedia.org/wiki/Melanoma",
+    "tipo": "wikipedia",
+    "trecho": "dica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Hereditariedade e diversidade da vida",
+    "topico": "Neoplasias e a influência de fatores ambientais",
+    "subtopico": "Melanina e proteção contra a radiação UV"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** relacionar pigmentação e proteção contra UV.\n\n**O que facilita:** E nomeia a melanina.\n\n**O que dificulta:** B e D exageram a proteção.",
+   "em_sala": "Discuta o mito \"pele negra não precisa de protetor\". Mostre que o câncer de pele também ocorre e que o diagnóstico tardio é um problema. Trate o tema com sensibilidade.",
+   "atualidades": "O melanoma acral (em palmas das mãos e plantas dos pés) é proporcionalmente mais comum em pessoas de pele escura e não está ligado só à exposição ao sol.",
+   "recursos": [
+    {
+     "titulo": "Melanina",
+     "url": "https://pt.wikipedia.org/wiki/Melanina",
+     "tipo": "wikipedia"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-11-30",
+  "revisado": false
+ },
+ "182": {
+  "enunciado": "A fração de UVB que **atravessa** o protetor é cerca de **1/FPS**. Com FPS 15, bloqueia cerca de 93%. Quanto bloqueia um FPS 30?",
+  "correta": "- FPS 30: atravessa 1/30 ≈ **3,3%**.\n- Bloqueia: 100% − 3,3% ≈ **97%**.\n\nResposta **D**.\n\nRepare: dobrar o FPS (de 15 para 30) **não** dobra a proteção; ela vai de 93% para 97%. Esses valores valem para a quantidade usada nos testes, que costuma ser maior do que a que as pessoas passam no dia a dia.",
+  "distratores": {
+   "A": "Nenhum protetor bloqueia 100%.",
+   "B": "Não existe bloqueio maior que 100%. Esse número vem de dobrar 93%.",
+   "C": "50% seria um protetor muito fraco (FPS 2).",
+   "E": "30% confunde o número do FPS com a porcentagem bloqueada."
+  },
+  "dica": "Dobrar um número nem sempre dobra o efeito. Faça a conta antes de concluir.",
+  "recursos": [
+   {
+    "titulo": "Fator de proteção solar (FPS)",
+    "url": "https://pt.wikipedia.org/wiki/Fator_de_prote%C3%A7%C3%A3o_solar",
+    "tipo": "wikipedia",
+    "trecho": "correta"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Qualidade de vida das populações humanas",
+    "topico": "Principais doenças que afetam a população brasileira: caracterização, prevenção e profilaxia",
+    "subtopico": "Protetor solar: fator de proteção"
+   },
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Origem e evolução da vida",
+    "topico": "A biologia como ciência: história, métodos, técnicas e experimentação",
+    "subtopico": "Proporções e frações"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** aplicar uma relação matemática a um produto de saúde.\n\n**O que facilita:** a fórmula está no enunciado.\n\n**O que dificulta:** B (dobrar 93%) é erro tentador.",
+   "em_sala": "Peça que os alunos calculem a proteção para FPS 15, 30, 50 e 100 e façam um gráfico. Eles descobrem que o ganho diminui (retorno decrescente), um ótimo tema para consumo consciente.",
+   "atualidades": "A quantidade de protetor usada nos testes é cerca de 2 mg por cm² de pele, bem mais do que a maioria das pessoas aplica. Reaplicar e usar a quantidade certa importa tanto quanto o FPS.",
+   "recursos": [
+    {
+     "titulo": "Fator de proteção solar (FPS)",
+     "url": "https://pt.wikipedia.org/wiki/Fator_de_prote%C3%A7%C3%A3o_solar",
+     "tipo": "wikipedia"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-11-30",
+  "revisado": false
+ },
+ "183": {
+  "enunciado": "O câncer de pele **não melanoma** tem cerca de **28 vezes mais casos** que o **melanoma**. Mesmo assim, as campanhas destacam o melanoma. Por quê?",
+  "correta": "O melanoma é **mais agressivo**: tem mais chance de se **espalhar** para outros órgãos (metástase) e **mata proporcionalmente mais**. Por isso a detecção precoce é tão importante. Resposta **C**.",
+  "distratores": {
+   "A": "O melanoma é mais comum em adultos, não em crianças.",
+   "B": "O melanoma **não** é causado por vírus nem é contagioso.",
+   "D": "A tabela atribui cerca de **80%** dos melanomas à radiação UV.",
+   "E": "Descoberto cedo, o melanoma tem tratamento e boas chances de cura."
+  },
+  "dica": "**Frequente** não é o mesmo que **perigoso**. Uma doença rara pode ser mais grave que uma comum.",
+  "recursos": [
+   {
+    "titulo": "Melanoma",
+    "url": "https://pt.wikipedia.org/wiki/Melanoma",
+    "tipo": "wikipedia",
+    "trecho": "correta"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Hereditariedade e diversidade da vida",
+    "topico": "Neoplasias e a influência de fatores ambientais",
+    "subtopico": "Melanoma: agressividade e metástase"
+   },
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Qualidade de vida das populações humanas",
+    "topico": "Indicadores sociais, ambientais e econômicos",
+    "subtopico": "Incidência × letalidade"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** distinguir incidência e letalidade.\n\n**O que facilita:** C traz a explicação clínica.\n\n**O que dificulta:** pensar que \"mais casos\" = \"mais importante\".",
+   "em_sala": "Ensine a regra do ABCDE para observar pintas (Assimetria, Bordas, Cor, Diâmetro, Evolução). É uma informação útil para os alunos e as famílias.",
+   "atualidades": "Segundo a IARC/OMS, cerca de 80% dos melanomas no mundo em 2022 podem ser atribuídos à radiação UV, o que mostra o grande potencial da prevenção.",
+   "recursos": [
+    {
+     "titulo": "Melanoma",
+     "url": "https://pt.wikipedia.org/wiki/Melanoma",
+     "tipo": "wikipedia"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-11-30",
+  "revisado": false
+ },
+ "184": {
+  "enunciado": "Segundo a OIT e a OMS, **uma em cada três mortes** por câncer de pele não melanoma está ligada ao **trabalho sob o sol**. Qual a medida mais eficaz para trabalhadores rurais, pescadores e garis?",
+  "correta": "Combinar **proteção física** (chapéu, roupas de manga longa), **protetor solar** e **evitar o trabalho nas horas de UV mais intenso** (por volta do meio-dia). Essas medidas reduzem a exposição de forma prática. Resposta **A**.",
+  "distratores": {
+   "B": "Bronzeamento artificial **aumenta** o risco de câncer de pele.",
+   "C": "A radiação UV atravessa as nuvens; dias nublados também exigem proteção.",
+   "D": "Aumentar a jornada no horário mais quente **aumenta** a exposição.",
+   "E": "Todos os trabalhadores expostos precisam de proteção, independentemente da cor da pele."
+  },
+  "dica": "Proteção contra o sol funciona melhor em **camadas**: sombra/horário + roupa + protetor.",
+  "recursos": [
+   {
+    "titulo": "Melanoma",
+    "url": "https://pt.wikipedia.org/wiki/Melanoma",
+    "tipo": "wikipedia",
+    "trecho": "dica"
+   },
+   {
+    "titulo": "Fator de proteção solar (FPS)",
+    "url": "https://pt.wikipedia.org/wiki/Fator_de_prote%C3%A7%C3%A3o_solar",
+    "tipo": "wikipedia",
+    "trecho": "correta"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Qualidade de vida das populações humanas",
+    "topico": "Principais doenças que afetam a população brasileira: caracterização, prevenção e profilaxia",
+    "subtopico": "Saúde do trabalhador e câncer de pele"
+   },
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Hereditariedade e diversidade da vida",
+    "topico": "Neoplasias e a influência de fatores ambientais",
+    "subtopico": "Exposição ocupacional à radiação UV"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** propor medidas de prevenção para trabalhadores expostos.\n\n**O que facilita:** A combina as medidas.\n\n**O que dificulta:** C reflete um mito comum.",
+   "em_sala": "Muitos alunos têm familiares que trabalham ao sol. Peça uma entrevista curta sobre os cuidados que eles tomam e se recebem equipamento de proteção.",
+   "atualidades": "O câncer de pele é o tipo mais frequente no Brasil, e trabalhadores ao ar livre estão entre os mais expostos. Normas de segurança do trabalho preveem equipamentos de proteção contra o sol.",
+   "recursos": [
+    {
+     "titulo": "Fator de proteção solar (FPS)",
+     "url": "https://pt.wikipedia.org/wiki/Fator_de_prote%C3%A7%C3%A3o_solar",
+     "tipo": "wikipedia"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-11-30",
+  "revisado": false
+ },
+ "185": {
+  "enunciado": "A radiação **infravermelha** do sol **aquece** a pele, mas não costuma causar mutações. Já a **ultravioleta** pode **lesar o DNA**. Por quê?",
+  "correta": "A energia de cada \"pacotinho\" de luz (o **fóton**) depende da **frequência**: **E = h·f**. A UV tem **frequência maior** que o infravermelho, e seus fótons têm **energia suficiente** para alterar ligações químicas no DNA. Os fótons de infravermelho têm pouca energia: só aquecem. Resposta **B**.",
+  "distratores": {
+   "A": "O infravermelho chega à superfície; é ele que sentimos como calor.",
+   "C": "A UV é uma **onda eletromagnética**, não sonora.",
+   "D": "É o contrário: o **ultravioleta** tem mais energia por fóton que o infravermelho.",
+   "E": "A água absorve bem o infravermelho; não é isso que explica o dano da UV ao DNA."
+  },
+  "dica": "No espectro eletromagnético, **frequência maior = fóton com mais energia**. UV > visível > infravermelho.",
+  "recursos": [
+   {
+    "titulo": "Radiação eletromagnética (energia do fóton e ultravioleta)",
+    "url": "https://pt.wikipedia.org/wiki/Radia%C3%A7%C3%A3o_eletromagn%C3%A9tica",
+    "tipo": "wikipedia",
+    "trecho": "correta"
+   },
+   {
+    "titulo": "Dímero de timina",
+    "url": "https://pt.wikipedia.org/wiki/D%C3%ADmero_de_timina",
+    "tipo": "wikipedia",
+    "trecho": "dica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Hereditariedade e diversidade da vida",
+    "topico": "Mutações gênicas e cromossômicas",
+    "subtopico": "Radiação UV e lesões no DNA"
+   },
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Origem e evolução da vida",
+    "topico": "A biologia como ciência: história, métodos, técnicas e experimentação",
+    "subtopico": "Energia do fóton (E = h·f)"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** relacionar energia da radiação e efeito biológico.\n\n**O que facilita:** B traz a relação correta.\n\n**O que dificulta:** é um conceito de Física.",
+   "em_sala": "Faça a aula com o professor de Física: espectro eletromagnético, E = h·f e efeitos biológicos de cada faixa (rádio, micro-ondas, infravermelho, visível, UV, raios X).",
+   "atualidades": "O índice UV, divulgado diariamente pelos serviços de meteorologia, indica a intensidade da radiação ultravioleta. No Nordeste, ele costuma ficar muito alto ou extremo ao meio-dia.",
+   "recursos": [
+    {
+     "titulo": "Radiação eletromagnética (energia do fóton e ultravioleta)",
+     "url": "https://pt.wikipedia.org/wiki/Radia%C3%A7%C3%A3o_eletromagn%C3%A9tica",
+     "tipo": "wikipedia"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-11-30",
+  "revisado": false
+ },
+ "186": {
+  "enunciado": "Uma manchete disse que \"**94%** dos Yanomami\" tinham mercúrio alto, **somando 84% e 10,8%**. Esse número está certo?",
+  "correta": "Está **incorreto**. Quem tem **mais de 6,0 µg/g** também tem **mais de 2,0 µg/g**: essas pessoas **já estão dentro dos 84%**. As categorias se **sobrepõem**, por isso não podem ser somadas. O correto é dizer que 84% estavam acima de 2,0 µg/g, e **parte deles** (10,8% do total) acima de 6,0. Resposta **A**.",
+  "distratores": {
+   "B": "As categorias **não** são independentes: uma está dentro da outra.",
+   "C": "Não é arredondamento; é uma soma que conta as mesmas pessoas duas vezes.",
+   "D": "Subtrair as categorias também não faz sentido.",
+   "E": "10,8% das amostras ficaram acima de 6,0 µg/g."
+  },
+  "dica": "Antes de somar porcentagens, pergunte: **as categorias se sobrepõem?** Se \"acima de 6\" está dentro de \"acima de 2\", não dá para somar.",
+  "recursos": [
+   {
+    "titulo": "Yanomamis de nove aldeias assediadas pelo garimpo estão contaminados por mercúrio (Fiocruz, 2024)",
+    "url": "https://fiocruz.br/noticia/2024/04/yanomamis-de-nove-aldeias-assediadas-pelo-garimpo-estao-contaminados-por-mercurio",
+    "tipo": "artigo",
+    "trecho": "correta"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Origem e evolução da vida",
+    "topico": "A biologia como ciência: história, métodos, técnicas e experimentação",
+    "subtopico": "Categorias sobrepostas em dados"
+   },
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Qualidade de vida das populações humanas",
+    "topico": "Indicadores sociais, ambientais e econômicos",
+    "subtopico": "Leitura crítica de manchetes"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** identificar erro de soma de categorias sobrepostas.\n\n**O que facilita:** A explica a sobreposição.\n\n**O que dificulta:** a manchete parece fazer sentido.",
+   "em_sala": "Desenhe dois círculos, um dentro do outro (\"acima de 2\" e \"acima de 6\"). Mostre visualmente por que não se soma. Depois peça que os alunos encontrem erros parecidos em notícias.",
+   "atualidades": "O estudo é da Escola Nacional de Saúde Pública da Fiocruz, com indígenas de nove aldeias do Alto Rio Mucajaí, em Roraima, região afetada pelo garimpo ilegal.",
+   "recursos": [
+    {
+     "titulo": "Yanomamis de nove aldeias assediadas pelo garimpo estão contaminados por mercúrio (Fiocruz, 2024)",
+     "url": "https://fiocruz.br/noticia/2024/04/yanomamis-de-nove-aldeias-assediadas-pelo-garimpo-estao-contaminados-por-mercurio",
+     "tipo": "artigo"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-11-30",
+  "revisado": false
+ },
+ "187": {
+  "enunciado": "**Nenhuma** amostra de água tinha mercúrio detectado, mas **todos os peixes** estavam contaminados. Como explicar?",
+  "correta": "O mercúrio vai para o **sedimento** do fundo do rio. Ali, bactérias o transformam em **metilmercúrio**, uma forma que os seres vivos absorvem com facilidade e não eliminam bem. Ele **se acumula** nos organismos e **aumenta a cada nível** da cadeia alimentar. Por isso a água pode ter pouco, mas os peixes, sobretudo os **carnívoros**, têm muito. Resposta **E**.",
+  "distratores": {
+   "A": "Peixes não produzem mercúrio; ele é um elemento químico vindo do garimpo.",
+   "B": "Não há indício de equipamento defeituoso; o resultado é coerente com a bioacumulação.",
+   "C": "O metilmercúrio é **pouco eliminado**; por isso se acumula.",
+   "D": "A principal via de contaminação dos peixes é a **alimentação**, não o ar."
+  },
+  "dica": "Água \"limpa\" não garante peixe limpo: poluentes que se acumulam aparecem **mais nos predadores**. Lembre do DDT.",
+  "recursos": [
+   {
+    "titulo": "Poluição por mercúrio (inclui a doença de Minamata)",
+    "url": "https://pt.wikipedia.org/wiki/Polui%C3%A7%C3%A3o_por_merc%C3%BArio",
+    "tipo": "wikipedia",
+    "trecho": "correta"
+   },
+   {
+    "titulo": "Magnificação trófica (biomagnificação)",
+    "url": "https://pt.wikipedia.org/wiki/Magnifica%C3%A7%C3%A3o_tr%C3%B3fica",
+    "tipo": "wikipedia",
+    "trecho": "dica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Ecologia e ciências ambientais",
+    "topico": "Problemas ambientais: mudanças climáticas, efeito estufa; desmatamento; erosão; poluição da água, do solo e do ar",
+    "subtopico": "Metilmercúrio e magnificação trófica"
+   },
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Ecologia e ciências ambientais",
+    "topico": "Fluxo de energia no ecossistema",
+    "subtopico": "Acúmulo de poluentes em peixes carnívoros"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** explicar o destino de um poluente no ambiente e na cadeia alimentar.\n\n**O que facilita:** retoma a magnificação trófica.\n\n**O que dificulta:** o papel do sedimento e da metilação.",
+   "em_sala": "Compare com o DDT (Capítulo 24): os dois são poluentes que se acumulam. Peça uma tabela com as semelhanças e diferenças.",
+   "atualidades": "A doença de Minamata, no Japão, nos anos 1950, foi causada por metilmercúrio despejado por uma fábrica e acumulado em peixes. O caso deu nome a uma convenção internacional sobre o mercúrio.",
+   "recursos": [
+    {
+     "titulo": "Poluição por mercúrio (inclui a doença de Minamata)",
+     "url": "https://pt.wikipedia.org/wiki/Polui%C3%A7%C3%A3o_por_merc%C3%BArio",
+     "tipo": "wikipedia"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-11-30",
+  "revisado": false
+ },
+ "188": {
+  "enunciado": "Qual proposta atua na **origem** do problema descrito no estímulo?",
+  "correta": "A origem é o **garimpo ilegal**, que usa mercúrio. A medida que ataca a causa é **interromper o garimpo e o uso de mercúrio**, além de **monitorar a saúde** da população já exposta. Resposta **B**.",
+  "distratores": {
+   "A": "Cloro mata micróbios; não elimina mercúrio, que é um **elemento químico**.",
+   "C": "Peixes carnívoros têm **mais** mercúrio; seria o contrário do recomendado.",
+   "D": "Ferver a água **não** remove mercúrio.",
+   "E": "Filtro de pano não retém mercúrio dissolvido ou no sedimento."
+  },
+  "dica": "Para resolver um problema de verdade, procure a **causa**. Medidas caseiras não removem metais pesados.",
+  "recursos": [
+   {
+    "titulo": "Yanomamis de nove aldeias assediadas pelo garimpo estão contaminados por mercúrio (Fiocruz, 2024)",
+    "url": "https://fiocruz.br/noticia/2024/04/yanomamis-de-nove-aldeias-assediadas-pelo-garimpo-estao-contaminados-por-mercurio",
+    "tipo": "artigo",
+    "trecho": "correta"
+   },
+   {
+    "titulo": "Poluição por mercúrio (inclui a doença de Minamata)",
+    "url": "https://pt.wikipedia.org/wiki/Polui%C3%A7%C3%A3o_por_merc%C3%BArio",
+    "tipo": "wikipedia",
+    "trecho": "dica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Ecologia e ciências ambientais",
+    "topico": "Problemas ambientais: mudanças climáticas, efeito estufa; desmatamento; erosão; poluição da água, do solo e do ar",
+    "subtopico": "Garimpo ilegal e contaminação por mercúrio"
+   },
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Qualidade de vida das populações humanas",
+    "topico": "Principais doenças que afetam a população brasileira: caracterização, prevenção e profilaxia",
+    "subtopico": "Saúde de populações expostas a mercúrio"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** identificar a intervenção que age na causa.\n\n**O que facilita:** B é a única estrutural.\n\n**O que dificulta:** A e D parecem \"tratamentos de água\".",
+   "em_sala": "Discuta por que soluções técnicas (filtrar, ferver) não resolvem problemas ambientais com causa social e econômica. Conecte com Geografia e História.",
+   "atualidades": "A crise humanitária na Terra Yanomami, agravada pelo garimpo ilegal, foi reconhecida como emergência de saúde pública em 2023. O tema envolve direitos dos povos indígenas e proteção ambiental.",
+   "recursos": [
+    {
+     "titulo": "Yanomamis de nove aldeias assediadas pelo garimpo estão contaminados por mercúrio (Fiocruz, 2024)",
+     "url": "https://fiocruz.br/noticia/2024/04/yanomamis-de-nove-aldeias-assediadas-pelo-garimpo-estao-contaminados-por-mercurio",
+     "tipo": "artigo"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-11-30",
+  "revisado": false
+ },
+ "189": {
+  "enunciado": "**Crianças pequenas** e **gestantes** são os grupos mais vulneráveis ao metilmercúrio. Por quê?",
+  "correta": "O metilmercúrio **atravessa a placenta** e chega ao bebê em formação. Ele afeta principalmente o **sistema nervoso**, que ainda está se desenvolvendo, e pode causar problemas de aprendizagem e de coordenação. O estudo associou níveis mais altos a **déficits cognitivos**. Resposta **C**.",
+  "distratores": {
+   "A": "Adultos também absorvem o mercúrio; a vulnerabilidade das crianças é pelo **desenvolvimento** do sistema nervoso.",
+   "B": "O problema principal descrito é a passagem pela placenta e o efeito no sistema nervoso.",
+   "D": "Os efeitos não se limitam a manchas na pele; atingem o sistema nervoso.",
+   "E": "O mercúrio não deixa os ossos \"fortes\"; seu alvo principal é o sistema nervoso."
+  },
+  "dica": "Fetos e crianças são mais sensíveis a muitas substâncias porque os órgãos (sobretudo o cérebro) **ainda estão em formação**.",
+  "recursos": [
+   {
+    "titulo": "Poluição por mercúrio (inclui a doença de Minamata)",
+    "url": "https://pt.wikipedia.org/wiki/Polui%C3%A7%C3%A3o_por_merc%C3%BArio",
+    "tipo": "wikipedia",
+    "trecho": "correta"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Identidade dos seres vivos",
+    "topico": "Embriologia, anatomia e fisiologia humana",
+    "subtopico": "Desenvolvimento do sistema nervoso e substâncias tóxicas"
+   },
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Qualidade de vida das populações humanas",
+    "topico": "Principais doenças que afetam a população brasileira: caracterização, prevenção e profilaxia",
+    "subtopico": "Intoxicação por mercúrio"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** relacionar desenvolvimento e vulnerabilidade a tóxicos.\n\n**O que facilita:** C cita a placenta e o sistema nervoso.\n\n**O que dificulta:** pouco.",
+   "em_sala": "Discuta outras substâncias que atravessam a placenta (álcool, nicotina, alguns remédios) e por que o pré-natal orienta evitá-las.",
+   "atualidades": "Orientações de saúde em muitos países recomendam que gestantes limitem o consumo de peixes predadores grandes, que acumulam mais mercúrio.",
+   "recursos": [
+    {
+     "titulo": "Poluição por mercúrio (inclui a doença de Minamata)",
+     "url": "https://pt.wikipedia.org/wiki/Polui%C3%A7%C3%A3o_por_merc%C3%BArio",
+     "tipo": "wikipedia"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-11-30",
+  "revisado": false
+ },
+ "190": {
+  "enunciado": "No garimpo, o mercúrio se junta ao ouro (formando um **amálgama**), e depois o amálgama é **aquecido** para separar o ouro. O que acontece com o mercúrio?",
+  "correta": "O mercúrio **não desaparece**. No aquecimento, ele **evapora** e vai para o **ar** (e depois volta ao solo e aos rios com a chuva). O que sobra nos **rejeitos** também vai para os rios e sedimentos. Resposta **D**.\n\nA matéria não some: o mercúrio só **muda de lugar e de estado físico**.",
+  "distratores": {
+   "A": "O calor não destrói o mercúrio; ele evapora.",
+   "B": "O processo gera resíduos: vapor de mercúrio e rejeitos contaminados.",
+   "C": "Mercúrio não vira ouro.",
+   "E": "As plantas não eliminam o mercúrio; ele pode se acumular nelas."
+  },
+  "dica": "Lei da conservação da matéria: na natureza, **nada some**, tudo **se transforma ou muda de lugar**.",
+  "recursos": [
+   {
+    "titulo": "Poluição por mercúrio (inclui a doença de Minamata)",
+    "url": "https://pt.wikipedia.org/wiki/Polui%C3%A7%C3%A3o_por_merc%C3%BArio",
+    "tipo": "wikipedia",
+    "trecho": "correta"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Ecologia e ciências ambientais",
+    "topico": "Problemas ambientais: mudanças climáticas, efeito estufa; desmatamento; erosão; poluição da água, do solo e do ar",
+    "subtopico": "Mercúrio no garimpo: ar, rios e sedimentos"
+   },
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Ecologia e ciências ambientais",
+    "topico": "Exploração e uso de recursos naturais",
+    "subtopico": "Impactos da mineração de ouro"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** aplicar a conservação da matéria a um processo poluidor.\n\n**O que facilita:** D descreve os caminhos.\n\n**O que dificulta:** A reflete a ideia de que \"o calor destrói\".",
+   "em_sala": "Faça a aula com Química: estados físicos, vaporização e toxicidade do vapor de mercúrio. Discuta também os riscos para os próprios garimpeiros.",
+   "atualidades": "O Brasil é signatário da Convenção de Minamata, que busca reduzir o uso de mercúrio, inclusive na mineração artesanal de ouro.",
+   "recursos": [
+    {
+     "titulo": "Poluição por mercúrio (inclui a doença de Minamata)",
+     "url": "https://pt.wikipedia.org/wiki/Polui%C3%A7%C3%A3o_por_merc%C3%BArio",
+     "tipo": "wikipedia"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-11-30",
+  "revisado": false
+ },
+ "191": {
+  "enunciado": "Pela tabela, a chance de um bebê com síndrome de Down é **1 em 85** aos 40 anos e **1 em 1.476** aos 20 anos. Quantas vezes maior é a chance aos 40?",
+  "correta": "Divida as duas chances: (1/85) ÷ (1/1.476) = 1.476 ÷ 85 ≈ **17**. A chance aos 40 anos é cerca de **17 vezes maior**. Resposta **C**.",
+  "distratores": {
+   "A": "2 vezes é muito pouco para essa diferença.",
+   "B": "4 vezes é a relação aproximada entre 35 e 40 anos (352 ÷ 85), não entre 20 e 40.",
+   "D": "85 é um dos números da tabela, não a razão entre as chances.",
+   "E": "As chances são bem diferentes nas duas idades."
+  },
+  "dica": "Para comparar chances do tipo \"1 em N\", **divida os N**: o maior pelo menor.",
+  "recursos": [
+   {
+    "titulo": "Síndrome de Down",
+    "url": "https://pt.wikipedia.org/wiki/S%C3%ADndrome_de_Down",
+    "tipo": "wikipedia",
+    "trecho": "dica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Origem e evolução da vida",
+    "topico": "A biologia como ciência: história, métodos, técnicas e experimentação",
+    "subtopico": "Razão entre probabilidades"
+   },
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Hereditariedade e diversidade da vida",
+    "topico": "Mutações gênicas e cromossômicas",
+    "subtopico": "Idade materna e aneuploidias"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** comparar probabilidades expressas como \"1 em N\".\n\n**O que facilita:** conta simples.\n\n**O que dificulta:** D usa um número da tabela.",
+   "em_sala": "Trate o tema com respeito e linguagem inclusiva: fale em \"pessoa com síndrome de Down\". Se houver estudantes ou familiares com a síndrome, a aula pode ganhar muito com a participação deles, se quiserem.",
+   "atualidades": "O Dia Internacional da Síndrome de Down é 21 de março (21/3, em referência às três cópias do cromossomo 21).",
+   "recursos": [
+    {
+     "titulo": "Síndrome de Down",
+     "url": "https://pt.wikipedia.org/wiki/S%C3%ADndrome_de_Down",
+     "tipo": "wikipedia"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-11-30",
+  "revisado": false
+ },
+ "192": {
+  "enunciado": "Na trissomia livre, os dois cromossomos **21** **não se separam** na formação do óvulo. Se esse óvulo for fecundado por um espermatozoide normal, quantos cromossomos terá o zigoto?",
+  "correta": "Conte:\n\n- Óvulo com o erro: 23 + 1 a mais = **24** cromossomos (dois 21).\n- Espermatozoide normal: **23** (um 21).\n- Zigoto: 24 + 23 = **47**, com **três cópias do 21**.\n\nResposta **A**.",
+  "distratores": {
+   "B": "45 seria o caso de um gameta **sem** o 21; aqui o óvulo tem um a mais.",
+   "C": "46 é o número normal; com o erro, há um cromossomo a mais.",
+   "D": "92 seria o dobro de tudo, o que não acontece na fecundação.",
+   "E": "O espermatozoide não \"corrige\" o óvulo; os dois se somam."
+  },
+  "dica": "Na fecundação, **os cromossomos se somam**: gameta + gameta = zigoto. Erro num gameta vira erro no zigoto.",
+  "recursos": [
+   {
+    "titulo": "Aneuploidia",
+    "url": "https://pt.wikipedia.org/wiki/Aneuploidia",
+    "tipo": "wikipedia",
+    "trecho": "correta"
+   },
+   {
+    "titulo": "Síndrome de Down",
+    "url": "https://pt.wikipedia.org/wiki/S%C3%ADndrome_de_Down",
+    "tipo": "wikipedia",
+    "trecho": "dica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Hereditariedade e diversidade da vida",
+    "topico": "Mutações gênicas e cromossômicas",
+    "subtopico": "Não disjunção e trissomia do 21"
+   },
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Moléculas, células e tecidos",
+    "topico": "Divisão celular",
+    "subtopico": "Erros na meiose"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** relacionar não disjunção e número de cromossomos.\n\n**O que facilita:** conta direta.\n\n**O que dificulta:** E reflete uma ideia equivocada de \"correção\".",
+   "em_sala": "Use massinha ou canudos para simular a meiose com e sem não disjunção. Os alunos montam os gametas e o zigoto e contam os cromossomos.",
+   "atualidades": "A trissomia do 21 é a alteração cromossômica mais comum em nascidos vivos. O diagnóstico pré-natal pode ser feito por exames que analisam os cromossomos ou o DNA fetal no sangue da mãe.",
+   "recursos": [
+    {
+     "titulo": "Aneuploidia",
+     "url": "https://pt.wikipedia.org/wiki/Aneuploidia",
+     "tipo": "wikipedia"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-11-30",
+  "revisado": false
+ },
+ "193": {
+  "enunciado": "A chance por gestação **aumenta com a idade** da mãe, mas cerca de **80%** das crianças com síndrome de Down nascem de mães com **menos de 35 anos**. Isso é contraditório?",
+  "correta": "Não. Mulheres jovens têm **muito mais bebês** no total. Mesmo com uma chance **menor por gestação**, o **número total de casos** acaba sendo maior entre elas. Chance individual e número absoluto são coisas diferentes. Resposta **E**.",
+  "distratores": {
+   "A": "A idade tem relação com a chance, como a própria tabela mostra.",
+   "B": "O cromossomo extra vem, na maioria das vezes, do óvulo; não é só do pai.",
+   "C": "Os dados não estão errados; eles medem coisas diferentes.",
+   "D": "A translocação é rara (cerca de 4%) e não explica os 80%."
+  },
+  "dica": "**Risco individual** × **número de casos**: um grupo grande com risco baixo pode ter mais casos que um grupo pequeno com risco alto.",
+  "recursos": [
+   {
+    "titulo": "Síndrome de Down",
+    "url": "https://pt.wikipedia.org/wiki/S%C3%ADndrome_de_Down",
+    "tipo": "wikipedia",
+    "trecho": "correta"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Origem e evolução da vida",
+    "topico": "A biologia como ciência: história, métodos, técnicas e experimentação",
+    "subtopico": "Risco individual × número absoluto"
+   },
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Hereditariedade e diversidade da vida",
+    "topico": "Aconselhamento genético",
+    "subtopico": "Triagem pré-natal"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** distinguir risco individual e número absoluto de casos.\n\n**O que facilita:** E explica o paradoxo.\n\n**O que dificulta:** parece contraditório à primeira vista.",
+   "em_sala": "Use números redondos: 1.000 gestantes jovens com risco 1/1.000 (1 caso) × 100 gestantes mais velhas com risco 1/100 (1 caso). Varie os números para mostrar o efeito.",
+   "atualidades": "Por isso, a triagem pré-natal é oferecida a todas as gestantes, e não só às mais velhas.",
+   "recursos": [
+    {
+     "titulo": "Síndrome de Down",
+     "url": "https://pt.wikipedia.org/wiki/S%C3%ADndrome_de_Down",
+     "tipo": "wikipedia"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-11-30",
+  "revisado": false
+ },
+ "194": {
+  "enunciado": "A forma por **translocação** (cerca de 4% dos casos) é diferente para o **aconselhamento genético** da família. Por quê?",
+  "correta": "Na translocação, um pedaço do cromossomo 21 está **preso a outro cromossomo**. Às vezes, um dos pais é **portador** de uma translocação \"equilibrada\" (sem sintomas), que pode passar aos filhos de forma desequilibrada. Nesse caso, a **chance de repetição** em outros filhos é **maior** que na trissomia livre. Resposta **D**.",
+  "distratores": {
+   "A": "A translocação não envolve o cromossomo Y e ocorre em meninos e meninas.",
+   "B": "A translocação não é causada pela idade do pai.",
+   "C": "A translocação envolve, sim, material do cromossomo **21**.",
+   "E": "A alteração está em todas as células e não desaparece com o crescimento."
+  },
+  "dica": "No aconselhamento genético, a pergunta-chave é: **pode acontecer de novo na família?**",
+  "recursos": [
+   {
+    "titulo": "Síndrome de Down",
+    "url": "https://pt.wikipedia.org/wiki/S%C3%ADndrome_de_Down",
+    "tipo": "wikipedia",
+    "trecho": "correta"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Hereditariedade e diversidade da vida",
+    "topico": "Aconselhamento genético",
+    "subtopico": "Translocação e risco de recorrência"
+   },
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Hereditariedade e diversidade da vida",
+    "topico": "Mutações gênicas e cromossômicas",
+    "subtopico": "Alterações cromossômicas estruturais"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** relacionar tipo de alteração e risco de recorrência.\n\n**O que facilita:** D explica o portador.\n\n**O que dificulta:** conhecer a translocação.",
+   "em_sala": "Explique o que é aconselhamento genético e quando é indicado. Mostre que é um serviço de informação, sem julgamentos, e que a decisão é sempre da família.",
+   "atualidades": "O SUS oferece serviços de genética médica em centros de referência, onde famílias podem receber aconselhamento genético.",
+   "recursos": [
+    {
+     "titulo": "Síndrome de Down",
+     "url": "https://pt.wikipedia.org/wiki/S%C3%ADndrome_de_Down",
+     "tipo": "wikipedia"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-11-30",
+  "revisado": false
+ },
+ "195": {
+  "enunciado": "É comum ouvir que alguém tem síndrome de Down \"**leve**\" ou \"**grave**\". O que diz o estímulo?",
+  "correta": "Essa ideia **não se sustenta**. O Ministério da Saúde destaca que o **tipo de alteração** no cariótipo **não define graus** da síndrome. O desenvolvimento de cada pessoa depende muito de **acompanhamento em saúde, estímulo e inclusão**. Resposta **B**.",
+  "distratores": {
+   "A": "O estímulo diz o contrário: o cariótipo não define graus.",
+   "C": "A síndrome não \"piora\" com a idade de forma geral; o acompanhamento ao longo da vida é que importa.",
+   "D": "Não há base para dizer que um tipo é sempre mais leve que o outro.",
+   "E": "A síndrome de Down tem base genética bem conhecida."
+  },
+  "dica": "Genética não é destino: o **ambiente** (apoio, estímulo, inclusão) tem papel enorme no desenvolvimento de qualquer pessoa.",
+  "recursos": [
+   {
+    "titulo": "Síndrome de Down",
+    "url": "https://pt.wikipedia.org/wiki/S%C3%ADndrome_de_Down",
+    "tipo": "wikipedia",
+    "trecho": "correta"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Hereditariedade e diversidade da vida",
+    "topico": "Aspectos genéticos do funcionamento do corpo humano",
+    "subtopico": "Síndrome de Down: variabilidade e ambiente"
+   },
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Qualidade de vida das populações humanas",
+    "topico": "Legislação e cidadania",
+    "subtopico": "Inclusão de pessoas com síndrome de Down"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** confrontar uma ideia do senso comum com a orientação científica.\n\n**O que facilita:** o estímulo traz a informação.\n\n**O que dificulta:** a ideia de \"graus\" é muito difundida.",
+   "em_sala": "Discuta com a turma a linguagem que usamos (\"portador\", \"sofre de\", \"pessoa com\") e o impacto dela. Mostre exemplos de pessoas com síndrome de Down na universidade, no trabalho e nas artes.",
+   "atualidades": "A Lei Brasileira de Inclusão (Estatuto da Pessoa com Deficiência), de 2015, garante direitos à educação inclusiva e ao trabalho.",
+   "recursos": [
+    {
+     "titulo": "Síndrome de Down",
+     "url": "https://pt.wikipedia.org/wiki/S%C3%ADndrome_de_Down",
+     "tipo": "wikipedia"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-11-30",
+  "revisado": false
+ },
+ "196": {
+  "enunciado": "Por que o **DNA mitocondrial** permite reconstruir só a **linhagem materna** de uma pessoa?",
+  "correta": "As mitocôndrias do embrião vêm do **óvulo**. O espermatozoide tem poucas mitocôndrias, e elas **não passam** para o embrião (são eliminadas). Assim, o DNA mitocondrial é herdado **só da mãe**, que o herdou da mãe dela, e assim por diante. Resposta **B**.",
+  "distratores": {
+   "A": "Homens **têm** mitocôndrias em todas as células; só não as passam aos filhos.",
+   "C": "O DNA mitocondrial fica **dentro das mitocôndrias**, não no cromossomo X.",
+   "D": "O pai não transmite mitocôndrias nem às filhas nem aos filhos.",
+   "E": "O DNA mitocondrial **não** se mistura com o do pai; é isso que o torna útil."
+  },
+  "dica": "Dois \"marcadores de linhagem\": **DNA mitocondrial** → mãe da mãe da mãe...; **cromossomo Y** → pai do pai do pai...",
+  "recursos": [
+   {
+    "titulo": "ADN mitocondrial",
+    "url": "https://pt.wikipedia.org/wiki/ADN_mitocondrial",
+    "tipo": "wikipedia",
+    "trecho": "correta"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Hereditariedade e diversidade da vida",
+    "topico": "Princípios básicos que regem a transmissão de características hereditárias",
+    "subtopico": "Herança materna do DNA mitocondrial"
+   },
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Moléculas, células e tecidos",
+    "topico": "Origem e evolução das células",
+    "subtopico": "DNA próprio das mitocôndrias"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** explicar a herança materna do DNA mitocondrial.\n\n**O que facilita:** B traz a origem das mitocôndrias.\n\n**O que dificulta:** A reflete uma confusão comum.",
+   "em_sala": "Desenhe a árvore genealógica de um aluno (fictícia) e marque em cores a linhagem do DNA mitocondrial e a do cromossomo Y. Os alunos veem que cada uma conta só uma parte da história.",
+   "atualidades": "O DNA mitocondrial é usado em estudos de origem humana, em investigações forenses e na identificação de restos mortais, como no caso da família imperial russa.",
+   "recursos": [
+    {
+     "titulo": "ADN mitocondrial",
+     "url": "https://pt.wikipedia.org/wiki/ADN_mitocondrial",
+     "tipo": "wikipedia"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-11-30",
+  "revisado": false
+ },
+ "197": {
+  "enunciado": "No estudo de 2000, com brasileiros que se declaram **brancos**, como se comparam as linhagens **paternas** e **maternas**?",
+  "correta": "- **Paternas (cromossomo Y):** mais de **90% europeias**.\n- **Maternas (DNA mitocondrial):** 39% europeias, 33% ameríndias e 28% africanas. Ou seja, **61% não europeias** (33 + 28).\n\nResposta **D**.",
+  "distratores": {
+   "A": "As composições são muito diferentes.",
+   "B": "As linhagens paternas são quase todas **europeias**; as africanas são só 2%.",
+   "C": "Há **33%** de ancestralidade ameríndia nas linhagens maternas.",
+   "E": "As linhagens maternas são só 39% europeias."
+  },
+  "dica": "Em tabelas com várias colunas, compare **linha por linha** e **coluna por coluna**. A história costuma estar na diferença.",
+  "recursos": [
+   {
+    "titulo": "ADN mitocondrial",
+    "url": "https://pt.wikipedia.org/wiki/ADN_mitocondrial",
+    "tipo": "wikipedia",
+    "trecho": "dica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Origem e evolução da vida",
+    "topico": "A biologia como ciência: história, métodos, técnicas e experimentação",
+    "subtopico": "Leitura de tabelas"
+   },
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Hereditariedade e diversidade da vida",
+    "topico": "Aspectos genéticos da formação e manutenção da diversidade biológica",
+    "subtopico": "Ancestralidade genética da população brasileira"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** comparar dados de duas colunas.\n\n**O que facilita:** soma simples.\n\n**O que dificulta:** muitas informações na tabela.",
+   "em_sala": "Use o resultado para mostrar que \"ser branco\" no Brasil, na autodeclaração, convive com muita ancestralidade indígena e africana. Trate o tema com cuidado e respeito.",
+   "atualidades": "O estudo de 2000, coordenado por Sérgio Pena (UFMG), foi um dos primeiros a usar marcadores genéticos para estudar a formação do povo brasileiro.",
+   "recursos": [
+    {
+     "titulo": "ADN mitocondrial",
+     "url": "https://pt.wikipedia.org/wiki/ADN_mitocondrial",
+     "tipo": "wikipedia"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-11-30",
+  "revisado": false
+ },
+ "198": {
+  "enunciado": "Os pesquisadores chamam a diferença entre as linhagens paternas e maternas de \"**relacionamentos assimétricos**\". Qual a explicação histórica?",
+  "correta": "Nos primeiros séculos da colonização, homens **europeus** tiveram filhos com mulheres **indígenas** e **africanas escravizadas**, em uniões **muitas vezes forçadas**. Por isso o cromossomo Y (paterno) é majoritariamente europeu e o DNA mitocondrial (materno) é majoritariamente indígena e africano. O DNA guarda o registro dessa história, **inclusive da violência**. Resposta **A**.",
+  "distratores": {
+   "B": "Mutações não transformam cromossomos Y indígenas em europeus.",
+   "C": "Uma migração de mulheres europeias **aumentaria** as linhagens maternas europeias, o contrário do observado.",
+   "D": "Não há base para seleção natural contra o cromossomo Y africano.",
+   "E": "Os métodos distinguem bem as linhagens; a diferença é real."
+  },
+  "dica": "Dados genéticos podem contar **histórias sociais**. Leia-os junto com a História.",
+  "recursos": [
+   {
+    "titulo": "Estudo mapeia impactos da miscigenação no DNA e na saúde da população brasileira (Jornal da USP)",
+    "url": "https://jornal.usp.br/ciencias/estudo-mapeia-impactos-da-miscigenacao-no-dna-e-na-saude-da-populacao-brasileira/",
+    "tipo": "artigo",
+    "trecho": "correta"
+   },
+   {
+    "titulo": "ADN mitocondrial",
+    "url": "https://pt.wikipedia.org/wiki/ADN_mitocondrial",
+    "tipo": "wikipedia",
+    "trecho": "dica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Hereditariedade e diversidade da vida",
+    "topico": "Aspectos genéticos da formação e manutenção da diversidade biológica",
+    "subtopico": "Ancestralidade paterna × materna no Brasil"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** interpretar dados genéticos à luz da história.\n\n**O que facilita:** A é a explicação histórica.\n\n**O que dificulta:** o tema é sensível.",
+   "em_sala": "Prepare a turma antes: os dados revelam **violência sexual** contra mulheres indígenas e africanas escravizadas. Trabalhe em parceria com História e com uma perspectiva antirracista, acolhendo reações.",
+   "atualidades": "O estudo DNA do Brasil, publicado na revista Science em 2025, analisou 2.723 genomas completos e encontrou mais de 8 milhões de variantes genéticas antes desconhecidas.",
+   "recursos": [
+    {
+     "titulo": "Estudo mapeia impactos da miscigenação no DNA e na saúde da população brasileira (Jornal da USP)",
+     "url": "https://jornal.usp.br/ciencias/estudo-mapeia-impactos-da-miscigenacao-no-dna-e-na-saude-da-populacao-brasileira/",
+     "tipo": "artigo"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-11-30",
+  "revisado": false
+ },
+ "199": {
+  "enunciado": "Os valores do estudo de 2000 e do de 2025 são diferentes. Qual a principal razão **metodológica**?",
+  "correta": "Os estudos analisaram **populações diferentes**: o de 2000 incluiu só pessoas que se **declaram brancas**; o de 2025 usou uma **amostra ampla** da população. A conclusão de um estudo vale para a **população que ele amostrou**. Resposta **C**.",
+  "distratores": {
+   "A": "Em 25 anos, o DNA de uma população não muda a ponto de explicar essa diferença.",
+   "B": "Nenhum dos estudos usou DNA de animais.",
+   "D": "O cromossomo Y continua sendo herdado do pai.",
+   "E": "A amostra de 2025 foi **ampla**, não menor."
+  },
+  "dica": "Antes de comparar dois estudos, pergunte: **quem foi estudado** em cada um?",
+  "recursos": [
+   {
+    "titulo": "Estudo mapeia impactos da miscigenação no DNA e na saúde da população brasileira (Jornal da USP)",
+    "url": "https://jornal.usp.br/ciencias/estudo-mapeia-impactos-da-miscigenacao-no-dna-e-na-saude-da-populacao-brasileira/",
+    "tipo": "artigo",
+    "trecho": "correta"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Origem e evolução da vida",
+    "topico": "A biologia como ciência: história, métodos, técnicas e experimentação",
+    "subtopico": "Representatividade da amostra"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** reconhecer o efeito da amostra nos resultados.\n\n**O que facilita:** o estímulo descreve as amostras.\n\n**O que dificulta:** pouco.",
+   "em_sala": "Faça uma pesquisa rápida na sala (por exemplo, time de futebol favorito) só com quem senta na primeira fila e depois com a turma toda. Compare: a amostra muda o resultado.",
+   "atualidades": "Por muito tempo, os bancos genéticos internacionais tiveram pouca representação de populações como a brasileira, o que limita aplicações médicas. Estudos como o DNA do Brasil ajudam a corrigir isso.",
+   "recursos": [
+    {
+     "titulo": "Estudo mapeia impactos da miscigenação no DNA e na saúde da população brasileira (Jornal da USP)",
+     "url": "https://jornal.usp.br/ciencias/estudo-mapeia-impactos-da-miscigenacao-no-dna-e-na-saude-da-populacao-brasileira/",
+     "tipo": "artigo"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-11-30",
+  "revisado": false
+ },
+ "200": {
+  "enunciado": "A equipe da UFMG considerou o termo \"**raça**\" **cientificamente inconsistente** para descrever a espécie humana. Em que conhecimento isso se apoia?",
+  "correta": "A genética mostra que a **maior parte da variação genética humana** acontece **entre pessoas do mesmo grupo**, e não entre grupos diferentes. Duas pessoas de um mesmo \"grupo\" podem ser geneticamente mais diferentes entre si do que de alguém de outro grupo. Não há fronteiras genéticas claras que separem \"raças\" humanas. Resposta **E**.\n\nImportante: dizer que \"raça\" não existe **biologicamente** não nega o **racismo**, que é um fenômeno **social** real e precisa ser combatido.",
+  "distratores": {
+   "A": "Há variação genética entre os seres humanos; o ponto é **onde** ela está.",
+   "B": "A cor da pele é determinada por **vários genes**, não por um só.",
+   "C": "As populações humanas compartilham a imensa maior parte do genoma.",
+   "D": "A ancestralidade deixa marcas no DNA, como os próprios estudos do estímulo mostram."
+  },
+  "dica": "Variação humana é **contínua** e está mais **dentro** dos grupos do que **entre** eles. Isso derruba a ideia biológica de raças humanas.",
+  "recursos": [
+   {
+    "titulo": "Raça (categorização humana): o que diz a genética",
+    "url": "https://pt.wikipedia.org/wiki/Ra%C3%A7a_(categoriza%C3%A7%C3%A3o_humana)",
+    "tipo": "wikipedia",
+    "trecho": "correta"
+   },
+   {
+    "titulo": "Estudo mapeia impactos da miscigenação no DNA e na saúde da população brasileira (Jornal da USP)",
+    "url": "https://jornal.usp.br/ciencias/estudo-mapeia-impactos-da-miscigenacao-no-dna-e-na-saude-da-populacao-brasileira/",
+    "tipo": "artigo",
+    "trecho": "dica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Hereditariedade e diversidade da vida",
+    "topico": "Aspectos genéticos da formação e manutenção da diversidade biológica",
+    "subtopico": "Variação genética humana e o conceito de raça"
+   },
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Origem e evolução da vida",
+    "topico": "Teoria sintética da evolução",
+    "subtopico": "Diversidade genética humana"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** compreender a base genética da crítica ao conceito de raça.\n\n**O que facilita:** E é a formulação científica padrão.\n\n**O que dificulta:** o tema exige separar biologia e sociedade.",
+   "em_sala": "Faça a aula em parceria com Sociologia e História: a biologia mostra que raças humanas não existem como categorias genéticas, e as ciências sociais explicam por que o racismo existe e como combatê-lo.",
+   "atualidades": "O debate sobre raça, genética e racismo é atual, e a educação antirracista é obrigatória nas escolas brasileiras (Leis 10.639/2003 e 11.645/2008, sobre história e cultura afro-brasileira e indígena).",
+   "recursos": [
+    {
+     "titulo": "Raça (categorização humana): o que diz a genética",
+     "url": "https://pt.wikipedia.org/wiki/Ra%C3%A7a_(categoriza%C3%A7%C3%A3o_humana)",
+     "tipo": "wikipedia"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-11-30",
+  "revisado": false
  }
 }

@@ -181,6 +181,17 @@ R = {
     "abiogenese": ("Abiogênese (origem da vida; inclui Pasteur)", W + "Abiog%C3%AAnese", "wikipedia"),
     "geracao_espontanea": ("Geração espontânea", W + "Gera%C3%A7%C3%A3o_espont%C3%A2nea", "wikipedia"),
     "pasteur": ("Louis Pasteur", W + "Louis_Pasteur", "wikipedia"),
+    "melanoma": ("Melanoma", W + "Melanoma", "wikipedia"),
+    "melanina": ("Melanina", W + "Melanina", "wikipedia"),
+    "fps": ("Fator de proteção solar (FPS)", W + "Fator_de_prote%C3%A7%C3%A3o_solar", "wikipedia"),
+    "rad_em": ("Radiação eletromagnética (energia do fóton e ultravioleta)", W + "Radia%C3%A7%C3%A3o_eletromagn%C3%A9tica", "wikipedia"),
+    "mercurio": ("Poluição por mercúrio (inclui a doença de Minamata)", W + "Polui%C3%A7%C3%A3o_por_merc%C3%BArio", "wikipedia"),
+    "fiocruz_yanomami": ("Yanomamis de nove aldeias assediadas pelo garimpo estão contaminados por mercúrio (Fiocruz, 2024)", "https://fiocruz.br/noticia/2024/04/yanomamis-de-nove-aldeias-assediadas-pelo-garimpo-estao-contaminados-por-mercurio", "artigo"),
+    "down": ("Síndrome de Down", W + "S%C3%ADndrome_de_Down", "wikipedia"),
+    "aneuploidia": ("Aneuploidia", W + "Aneuploidia", "wikipedia"),
+    "dna_mito": ("ADN mitocondrial", W + "ADN_mitocondrial", "wikipedia"),
+    "raca_humana": ("Raça (categorização humana): o que diz a genética", W + "Ra%C3%A7a_(categoriza%C3%A7%C3%A3o_humana)", "wikipedia"),
+    "usp_genomas": ("Estudo mapeia impactos da miscigenação no DNA e na saúde da população brasileira (Jornal da USP)", "https://jornal.usp.br/ciencias/estudo-mapeia-impactos-da-miscigenacao-no-dna-e-na-saude-da-populacao-brasileira/", "artigo"),
 }
 
 
