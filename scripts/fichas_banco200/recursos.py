@@ -129,6 +129,20 @@ R = {
     "queratina": ("Queratina", W + "Queratina", "wikipedia"),
     "decomposicao": ("Decomposição", W + "Decomposi%C3%A7%C3%A3o", "wikipedia"),
     "fungi": ("Fungos (principais decompositores ao lado das bactérias)", W + "Fungi", "wikipedia"),
+    "umbuzeiro": ("Umbuzeiro (Spondias tuberosa)", W + "Umbuzeiro", "wikipedia"),
+    "cam": ("Metabolismo ácido das crassuláceas (CAM)", W + "Metabolismo_%C3%A1cido_das_crassul%C3%A1ceas", "wikipedia"),
+    "os_sertoes": ("Os Sertões, de Euclides da Cunha", W + "Os_Sert%C3%B5es", "wikipedia"),
+    "ancilostomiase": ("Infecções por ancilostomídeos (amarelão)", W + "Infe%C3%A7%C3%B5es_por_ancilostom%C3%ADdeos", "wikipedia"),
+    "jeca_tatu": ("Jeca Tatu, personagem de Monteiro Lobato", W + "Jeca_Tatu", "wikipedia"),
+    "fitoterapia": ("Lista de plantas usadas em fitoterapia", W + "Lista_de_plantas_usadas_em_fitoterapia", "wikipedia"),
+    "mendeliana": ("Genética mendeliana (as leis de Mendel)", W + "Gen%C3%A9tica_mendeliana", "wikipedia"),
+    "mendel": ("Gregor Mendel", W + "Gregor_Mendel", "wikipedia"),
+    "dengue": ("Dengue (inclui os sorotipos do vírus)", W + "Dengue", "wikipedia"),
+    "ensaio_clinico": ("Ensaio clínico (fases, placebo, randomização)", W + "Ensaio_cl%C3%ADnico", "wikipedia"),
+    "fapesp_dengue5": ("Vacina da dengue do Butantan mantém 80,5% de eficácia contra casos graves após cinco anos (Agência FAPESP, em inglês)", "https://agencia.fapesp.br/dengue-vaccine-remains-805-effective-against-severe-cases-after-five-years/57407", "artigo"),
+    "fapesp_pasto": ("Manejo adequado transforma pastagens degradadas em reservatórios de carbono (Agência FAPESP, 2026)", "https://agencia.fapesp.br/manejo-adequado-transforma-pastagens-degradadas-em-reservatorios-de-carbono/59417", "artigo"),
+    "isotopos_c": ("Isótopos de carbono", W + "Is%C3%B3topos_de_carbono", "wikipedia"),
+    "carbono13": ("Carbono-13", W + "Carbono-13", "wikipedia"),
 }
 
 
