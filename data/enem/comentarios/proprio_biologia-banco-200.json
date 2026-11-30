@@ -7403,5 +7403,1204 @@
   },
   "pesquisado_em": "2026-11-30",
   "revisado": false
+ },
+ "151": {
+  "enunciado": "O gráfico mostra a porcentagem de cada tipo sanguíneo no Brasil. A pergunta: qual a porcentagem de pessoas **Rh negativo**?",
+  "correta": "Some todos os tipos com sinal **negativo**: O− (9%) + A− (8%) + B− (2%) + AB− (0,5%) = **19,5%**. Resposta **B**.",
+  "distratores": {
+   "A": "9% é só o **O−**. Faltou somar os outros negativos.",
+   "C": "45% é o total do grupo **O** (O+ e O−), não dos Rh negativos.",
+   "D": "80,5% é o total dos **Rh positivos** (100 − 19,5).",
+   "E": "0,5% é só o **AB−**."
+  },
+  "dica": "Quando a pergunta junta categorias (\"todos os negativos\"), **marque** no gráfico cada barra que entra na soma antes de calcular.",
+  "recursos": [
+   {
+    "titulo": "Grupo sanguíneo (distribuição por país)",
+    "url": "https://pt.wikipedia.org/wiki/Grupo_sangu%C3%ADneo",
+    "tipo": "wikipedia",
+    "trecho": "dica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Origem e evolução da vida",
+    "topico": "A biologia como ciência: história, métodos, técnicas e experimentação",
+    "subtopico": "Leitura de gráfico de barras"
+   },
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Hereditariedade e diversidade da vida",
+    "topico": "Grupos sanguíneos, transplantes e doenças autoimunes",
+    "subtopico": "Distribuição dos tipos sanguíneos"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** somar categorias a partir de um gráfico.\n\n**O que facilita:** números claros.\n\n**O que dificulta:** A, C e D são somas parciais ou complementares.",
+   "em_sala": "Faça um levantamento anônimo dos tipos sanguíneos da turma (quem souber) e compare com o gráfico nacional. Discuta por que amostras pequenas diferem da população.",
+   "atualidades": "Segundo a OMS, de 3% a 5% da população precisam doar sangue regularmente para manter os estoques. No Brasil, podem doar pessoas de 16 a 69 anos com mais de 50 kg.",
+   "recursos": [
+    {
+     "titulo": "Grupo sanguíneo (distribuição por país)",
+     "url": "https://pt.wikipedia.org/wiki/Grupo_sangu%C3%ADneo",
+     "tipo": "wikipedia"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-11-30",
+  "revisado": false
+ },
+ "152": {
+  "enunciado": "Numa emergência, sem tempo para descobrir o tipo de sangue, os hospitais usam hemácias **O negativo**. Por quê?",
+  "correta": "Numa transfusão de hemácias, o perigo é o **plasma do receptor** ter anticorpos contra os **antígenos** das hemácias recebidas. As hemácias O− **não têm** os antígenos **A**, **B** nem **Rh(D)**. Então os anticorpos do receptor não têm o que atacar. Por isso o O− é chamado de **doador universal** de hemácias. Resposta **D**.",
+  "distratores": {
+   "A": "O que importa aqui são os **antígenos** das hemácias doadas, não anticorpos que elas \"levariam\".",
+   "B": "É o contrário: as hemácias O− **não têm** os antígenos A e B.",
+   "C": "Hemácias maduras não têm núcleo, mas **têm membrana**; é nela que ficam os antígenos.",
+   "E": "A transfusão não muda o tipo sanguíneo do receptor."
+  },
+  "dica": "Pense nos antígenos como \"crachás\" das hemácias. O− não tem os crachás A, B e Rh, então passa sem ser barrado.",
+  "recursos": [
+   {
+    "titulo": "Sistema ABO",
+    "url": "https://pt.wikipedia.org/wiki/Sistema_ABO",
+    "tipo": "wikipedia",
+    "trecho": "correta"
+   },
+   {
+    "titulo": "Fator Rh",
+    "url": "https://pt.wikipedia.org/wiki/Fator_Rh",
+    "tipo": "wikipedia",
+    "trecho": "dica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Hereditariedade e diversidade da vida",
+    "topico": "Grupos sanguíneos, transplantes e doenças autoimunes",
+    "subtopico": "Doador universal: ausência de antígenos A, B e Rh"
+   },
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Hereditariedade e diversidade da vida",
+    "topico": "Antígenos e anticorpos",
+    "subtopico": "Reação antígeno-anticorpo em transfusões"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** aplicar a reação antígeno-anticorpo às transfusões.\n\n**O que facilita:** o conceito de doador universal é conhecido.\n\n**O que dificulta:** B inverte a lógica dos antígenos.",
+   "em_sala": "Monte uma tabela de compatibilidade com antígenos (na hemácia) e anticorpos (no plasma) para cada tipo. Os alunos completam e descobrem o doador e o receptor universais.",
+   "atualidades": "Bancos de sangue fazem campanhas especiais para doadores O−, porque o estoque desse tipo é usado em emergências e é mais raro na população.",
+   "recursos": [
+    {
+     "titulo": "Sistema ABO",
+     "url": "https://pt.wikipedia.org/wiki/Sistema_ABO",
+     "tipo": "wikipedia"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-11-30",
+  "revisado": false
+ },
+ "153": {
+  "enunciado": "A mãe é grupo **A heterozigota (Iᴬi)** e o pai é **B heterozigoto (Iᴮi)**. Quais grupos os filhos podem ter?",
+  "correta": "Cada pai passa um alelo. Monte o quadro:\n\n- Iᴬ (mãe) + Iᴮ (pai) → **IᴬIᴮ = AB**\n- Iᴬ + i → **Iᴬi = A**\n- i + Iᴮ → **Iᴮi = B**\n- i + i → **ii = O**\n\nOs **quatro grupos** são possíveis, com **1/4** de chance cada. Resposta **A**.",
+  "distratores": {
+   "B": "Esquece as combinações IᴬIᴮ (AB) e ii (O).",
+   "C": "AB só aparece se o filho receber Iᴬ **e** Iᴮ; isso é só uma das quatro combinações.",
+   "D": "O só aparece se o filho receber **i** dos dois; também é só uma das possibilidades.",
+   "E": "Ignora AB e O, que também são possíveis."
+  },
+  "dica": "Com alelos múltiplos, monte o quadro de Punnett com **todos os gametas possíveis** de cada pai. As surpresas aparecem ali.",
+  "recursos": [
+   {
+    "titulo": "Sistema ABO",
+    "url": "https://pt.wikipedia.org/wiki/Sistema_ABO",
+    "tipo": "wikipedia",
+    "trecho": "correta"
+   },
+   {
+    "titulo": "Genética mendeliana (as leis de Mendel)",
+    "url": "https://pt.wikipedia.org/wiki/Gen%C3%A9tica_mendeliana",
+    "tipo": "wikipedia",
+    "trecho": "dica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Hereditariedade e diversidade da vida",
+    "topico": "Princípios básicos que regem a transmissão de características hereditárias",
+    "subtopico": "Alelos múltiplos e codominância no sistema ABO"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** aplicar alelos múltiplos e codominância.\n\n**O que facilita:** o enunciado dá os genótipos.\n\n**O que dificulta:** lembrar que pais A e B podem ter filho O.",
+   "em_sala": "Proponha o \"caso\": pai A e mãe B têm um filho O. Há algo estranho? A resposta (não, se forem heterozigotos) é um bom exercício contra conclusões precipitadas.",
+   "atualidades": "A tipagem ABO foi muito usada no passado em investigações de paternidade (para excluir, não para confirmar). Hoje, testes de DNA são muito mais precisos.",
+   "recursos": [
+    {
+     "titulo": "Sistema ABO",
+     "url": "https://pt.wikipedia.org/wiki/Sistema_ABO",
+     "tipo": "wikipedia"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-11-30",
+  "revisado": false
+ },
+ "154": {
+  "enunciado": "Uma mulher **Rh negativo**, grávida pela **segunda vez** de um bebê **Rh positivo**, **não recebeu** a imunoglobulina anti-D depois do primeiro parto (também de bebê Rh+). Qual o risco?",
+  "correta": "No **primeiro parto**, um pouco de sangue do bebê Rh+ pode passar para a mãe. O corpo dela vê o antígeno Rh como estranho e **produz anticorpos anti-Rh**. Na **segunda gravidez**, esses anticorpos **atravessam a placenta** e **atacam as hemácias** do novo bebê Rh+. É a **eritroblastose fetal** (doença hemolítica do recém-nascido). Resposta **E**.\n\nA imunoglobulina anti-D, aplicada depois do parto, impede que a mãe produza esses anticorpos.",
+  "distratores": {
+   "A": "O \"Rh negativo\" é a **falta** do antígeno; não é algo que passa e faz mal ao bebê.",
+   "B": "Quem produz os anticorpos é a **mãe**, não o feto.",
+   "C": "O problema descrito é do sistema **Rh**, não ABO.",
+   "D": "A mãe Rh− tem hemácias normais e transporta oxigênio normalmente."
+  },
+  "dica": "Eritroblastose: **mãe Rh−**, **bebê Rh+**, **segunda gravidez**. A primeira \"sensibiliza\", a segunda sofre.",
+  "recursos": [
+   {
+    "titulo": "Eritroblastose fetal (doença hemolítica do recém-nascido)",
+    "url": "https://pt.wikipedia.org/wiki/Eritroblastose_fetal",
+    "tipo": "wikipedia",
+    "trecho": "correta"
+   },
+   {
+    "titulo": "Fator Rh",
+    "url": "https://pt.wikipedia.org/wiki/Fator_Rh",
+    "tipo": "wikipedia",
+    "trecho": "dica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Hereditariedade e diversidade da vida",
+    "topico": "Grupos sanguíneos, transplantes e doenças autoimunes",
+    "subtopico": "Eritroblastose fetal"
+   },
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Hereditariedade e diversidade da vida",
+    "topico": "Antígenos e anticorpos",
+    "subtopico": "Sensibilização materna ao fator Rh"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** explicar a eritroblastose fetal.\n\n**O que facilita:** a sequência de gestações no enunciado.\n\n**O que dificulta:** B inverte quem produz os anticorpos.",
+   "em_sala": "Faça uma linha do tempo com as duas gestações e marque onde surgem os anticorpos e onde eles agem. Mostre onde a imunoglobulina anti-D interrompe o processo.",
+   "atualidades": "A imunoglobulina anti-D é oferecida pelo SUS a gestantes Rh negativo nos casos indicados. É um dos exemplos de como um conhecimento de genética e imunologia virou rotina no pré-natal.",
+   "recursos": [
+    {
+     "titulo": "Eritroblastose fetal (doença hemolítica do recém-nascido)",
+     "url": "https://pt.wikipedia.org/wiki/Eritroblastose_fetal",
+     "tipo": "wikipedia"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-11-30",
+  "revisado": false
+ },
+ "155": {
+  "enunciado": "O sangue **O+** é o mais comum no Brasil e, mesmo assim, é o que **mais falta** em muitos hemocentros. Por quê?",
+  "correta": "O O+ pode ser dado a pacientes **O+, A+, B+ e AB+**, ou seja, à maioria das pessoas (todos os Rh positivos). Por isso ele é o **mais usado**. A falta vem da **demanda alta**, não de pouca gente com esse tipo. Resposta **C**.",
+  "distratores": {
+   "A": "Não há base para dizer que o O+ estraga mais rápido.",
+   "B": "Pessoas O+ podem, sim, doar sangue.",
+   "D": "O O+ pode ser usado em todos os Rh positivos, não só em O+.",
+   "E": "O O+ é um dos tipos **mais comuns** no mundo."
+  },
+  "dica": "Falta de um produto pode vir de **pouca oferta** ou de **muita procura**. Pergunte qual dos dois explica o caso.",
+  "recursos": [
+   {
+    "titulo": "Sistema ABO",
+    "url": "https://pt.wikipedia.org/wiki/Sistema_ABO",
+    "tipo": "wikipedia",
+    "trecho": "correta"
+   },
+   {
+    "titulo": "Grupo sanguíneo (distribuição por país)",
+    "url": "https://pt.wikipedia.org/wiki/Grupo_sangu%C3%ADneo",
+    "tipo": "wikipedia",
+    "trecho": "dica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Hereditariedade e diversidade da vida",
+    "topico": "Grupos sanguíneos, transplantes e doenças autoimunes",
+    "subtopico": "Compatibilidade e demanda de sangue O+"
+   },
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Qualidade de vida das populações humanas",
+    "topico": "Legislação e cidadania",
+    "subtopico": "Doação de sangue"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** relacionar compatibilidade e demanda de sangue.\n\n**O que facilita:** C traz a lista de receptores.\n\n**O que dificulta:** pensar em demanda, não em oferta.",
+   "em_sala": "Organize, com a direção e a família, uma visita ou campanha com o hemocentro da região para alunos maiores de 16 anos (com autorização dos responsáveis). Transforma o conteúdo em cidadania.",
+   "atualidades": "Os estoques de sangue costumam cair em feriados e férias, quando as doações diminuem; os hemocentros fazem campanhas nesses períodos.",
+   "recursos": [
+    {
+     "titulo": "Grupo sanguíneo (distribuição por país)",
+     "url": "https://pt.wikipedia.org/wiki/Grupo_sangu%C3%ADneo",
+     "tipo": "wikipedia"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-11-30",
+  "revisado": false
+ },
+ "156": {
+  "enunciado": "No heredograma da família da rainha Vitória, **só homens** têm hemofilia, e as mulheres aparecem como **portadoras**. Por que esse padrão?",
+  "correta": "A hemofilia é causada por um alelo **recessivo** no **cromossomo X**.\n\n- As mulheres têm **dois X**: com um X normal, ficam **portadoras** (sem a doença).\n- Os homens têm **um X só** (e um Y): se esse X tem o alelo, eles **manifestam** a doença.\n\nResposta **E**.",
+  "distratores": {
+   "A": "Se estivesse no **Y**, passaria do pai para **todos** os filhos homens, o que não acontece no heredograma.",
+   "B": "Se fosse autossômica, homens e mulheres seriam afetados de forma parecida.",
+   "C": "Os homens também têm o alelo (no X); é por isso que manifestam a doença.",
+   "D": "A hemofilia aparece desde a infância, não depois dos 30 anos."
+  },
+  "dica": "Doença que aparece **quase só em homens**, passando por **mães portadoras**: pense em **herança recessiva ligada ao X**.",
+  "recursos": [
+   {
+    "titulo": "Hemofilia (inclui a rainha Vitória e seus descendentes)",
+    "url": "https://pt.wikipedia.org/wiki/Hemofilia",
+    "tipo": "wikipedia",
+    "trecho": "correta"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Hereditariedade e diversidade da vida",
+    "topico": "Princípios básicos que regem a transmissão de características hereditárias",
+    "subtopico": "Herança recessiva ligada ao X: hemofilia"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** reconhecer o padrão de herança ligada ao X num heredograma.\n\n**O que facilita:** o padrão é clássico.\n\n**O que dificulta:** A (ligado ao Y) exige raciocínio para eliminar.",
+   "em_sala": "Use o heredograma real da família de Vitória (há versões em domínio público) e peça que os alunos marquem o genótipo provável de cada pessoa.",
+   "atualidades": "Em 2009, a análise do DNA dos restos mortais da família imperial russa confirmou que se tratava de hemofilia B, com mutação no gene F9. A genética ajudou a resolver um mistério histórico.",
+   "recursos": [
+    {
+     "titulo": "Hemofilia (inclui a rainha Vitória e seus descendentes)",
+     "url": "https://pt.wikipedia.org/wiki/Hemofilia",
+     "tipo": "wikipedia"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-11-30",
+  "revisado": false
+ },
+ "157": {
+  "enunciado": "**Leopoldo**, filho de Vitória, tinha hemofilia. Ele teve uma **filha** (Alice) e um **filho** (Carlos Eduardo). O que se esperava para cada um?",
+  "correta": "O pai passa o seu **X** para **todas as filhas** e o seu **Y** para **todos os filhos**.\n\n- A **filha** recebe o X do pai, que tem o alelo da hemofilia → fica **portadora** (o outro X, da mãe, é normal).\n- O **filho** recebe o **Y** do pai → **não** herda o alelo e **não é afetado**.\n\nResposta **C**. O heredograma confirma: Alice foi portadora e teve um filho afetado (Rupert).",
+  "distratores": {
+   "A": "O filho recebe o **Y** do pai, não o X com o alelo.",
+   "B": "A filha recebe o X do pai, que tem o alelo; ela é portadora.",
+   "D": "A filha não é afetada (tem um X normal da mãe), e o filho não herda o alelo do pai.",
+   "E": "É o contrário: quem recebe o X do pai é a filha."
+  },
+  "dica": "Regra de ouro da herança ligada ao X: **pai → X para as filhas, Y para os filhos**.",
+  "recursos": [
+   {
+    "titulo": "Hemofilia (inclui a rainha Vitória e seus descendentes)",
+    "url": "https://pt.wikipedia.org/wiki/Hemofilia",
+    "tipo": "wikipedia",
+    "trecho": "correta"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Hereditariedade e diversidade da vida",
+    "topico": "Princípios básicos que regem a transmissão de características hereditárias",
+    "subtopico": "Transmissão do X paterno"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** aplicar a transmissão dos cromossomos sexuais.\n\n**O que facilita:** a regra do X paterno.\n\n**O que dificulta:** E inverte a regra.",
+   "em_sala": "Peça que os alunos desenhem os cromossomos sexuais de Leopoldo e da esposa e façam o quadro de Punnett. Depois confiram no heredograma.",
+   "atualidades": "O tratamento atual da hemofilia inclui a reposição do fator de coagulação que falta, oferecida pelo SUS, e terapias gênicas já começaram a ser aprovadas em alguns países.",
+   "recursos": [
+    {
+     "titulo": "Hemofilia (inclui a rainha Vitória e seus descendentes)",
+     "url": "https://pt.wikipedia.org/wiki/Hemofilia",
+     "tipo": "wikipedia"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-11-30",
+  "revisado": false
+ },
+ "158": {
+  "enunciado": "**Irene**, neta portadora, casou-se com um homem **não afetado**. Para **cada filho homem**, qual a chance de ter hemofilia?",
+  "correta": "Irene é **XᴴXʰ** (portadora); o marido é **XᴴY**. Os filhos homens recebem o **Y do pai** e **um dos X da mãe**: metade recebe Xᴴ (normal) e metade recebe Xʰ (afetado). Para **cada filho homem**, a chance é **50%**. Resposta **B**.",
+  "distratores": {
+   "A": "A mãe é portadora; existe chance, sim.",
+   "C": "25% seria a chance de **um filho qualquer** (sem saber o sexo) ser menino **e** afetado. A pergunta já diz que é um filho homem.",
+   "D": "75% não sai do cruzamento.",
+   "E": "Só seria 100% se a mãe tivesse os dois X com o alelo."
+  },
+  "dica": "Leia com atenção **quem** está na pergunta: \"um filho homem\" ou \"um filho qualquer\" mudam a resposta (50% × 25%).",
+  "recursos": [
+   {
+    "titulo": "Hemofilia (inclui a rainha Vitória e seus descendentes)",
+    "url": "https://pt.wikipedia.org/wiki/Hemofilia",
+    "tipo": "wikipedia",
+    "trecho": "correta"
+   },
+   {
+    "titulo": "Genética mendeliana (as leis de Mendel)",
+    "url": "https://pt.wikipedia.org/wiki/Gen%C3%A9tica_mendeliana",
+    "tipo": "wikipedia",
+    "trecho": "dica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Hereditariedade e diversidade da vida",
+    "topico": "Princípios básicos que regem a transmissão de características hereditárias",
+    "subtopico": "Probabilidade em herança ligada ao X"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** calcular probabilidade condicionada em herança ligada ao X.\n\n**O que facilita:** cruzamento simples.\n\n**O que dificulta:** C (25%), a armadilha clássica.",
+   "em_sala": "Apresente as duas perguntas lado a lado: \"qual a chance de um filho homem ser afetado?\" e \"qual a chance de o próximo bebê ser menino afetado?\". A comparação ensina probabilidade condicional.",
+   "atualidades": "Irene se casou com um príncipe da Prússia, e o filho Valdemar era hemofílico, como mostra o heredograma. A história ilustra como a doença se espalhou pelas cortes europeias.",
+   "recursos": [
+    {
+     "titulo": "Hemofilia (inclui a rainha Vitória e seus descendentes)",
+     "url": "https://pt.wikipedia.org/wiki/Hemofilia",
+     "tipo": "wikipedia"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-11-30",
+  "revisado": false
+ },
+ "159": {
+  "enunciado": "Na **hemofilia B**, uma mutação no gene **F9** impede a produção normal do **fator IX** da coagulação. Como isso explica os sintomas?",
+  "correta": "A coagulação depende de uma **sequência de proteínas** (os fatores de coagulação), uma ativando a outra. Se o **fator IX** falta, a sequência **para no meio**, o **coágulo se forma mal**, e a pessoa tem **sangramentos** prolongados. Resposta **A**.\n\nÉ o caminho clássico: **gene → proteína → função**.",
+  "distratores": {
+   "B": "A hemofilia não afeta o transporte de oxigênio pelas hemácias.",
+   "C": "A hemofilia não é uma doença autoimune contra as plaquetas.",
+   "D": "É o contrário: na hemofilia o sangue coagula **pouco**, não demais.",
+   "E": "A hemofilia não tem relação com a produção de glicose."
+  },
+  "dica": "Sempre que uma doença genética aparecer, pergunte: **qual proteína falta?** e **o que essa proteína fazia?**",
+  "recursos": [
+   {
+    "titulo": "Hemofilia (inclui a rainha Vitória e seus descendentes)",
+    "url": "https://pt.wikipedia.org/wiki/Hemofilia",
+    "tipo": "wikipedia",
+    "trecho": "correta"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Hereditariedade e diversidade da vida",
+    "topico": "Aspectos genéticos do funcionamento do corpo humano",
+    "subtopico": "Gene F9, fator IX e coagulação"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** relacionar gene, proteína e função fisiológica.\n\n**O que facilita:** A segue a lógica do enunciado.\n\n**O que dificulta:** D inverte o efeito.",
+   "em_sala": "Use a analogia de uma fila de dominós: se uma peça falta, a sequência para. Assim é a cascata de coagulação sem o fator IX.",
+   "atualidades": "O SUS oferece gratuitamente a reposição dos fatores de coagulação para pessoas com hemofilia, o que mudou muito a qualidade de vida desses pacientes.",
+   "recursos": [
+    {
+     "titulo": "Hemofilia (inclui a rainha Vitória e seus descendentes)",
+     "url": "https://pt.wikipedia.org/wiki/Hemofilia",
+     "tipo": "wikipedia"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-11-30",
+  "revisado": false
+ },
+ "160": {
+  "enunciado": "Não há registro de hemofilia nos **ascendentes** (pais, avós) da rainha Vitória. Qual a hipótese mais coerente para a origem do alelo?",
+  "correta": "Uma **mutação nova** numa **célula germinativa** (que forma gametas) de um dos pais de Vitória. Ela recebeu esse X já alterado e se tornou portadora, passando o alelo adiante. Resposta **D**.",
+  "distratores": {
+   "A": "Hemofilia é **genética**; não é contagiosa.",
+   "B": "O pai passa aos filhos homens o **Y**, não o X. Albert não poderia transmitir o alelo do X aos filhos.",
+   "C": "Casamentos entre parentes aumentam a chance de **aparecerem** alelos recessivos que **já existem**, mas não **criam** mutações.",
+   "E": "Falta de vitaminas não causa hemofilia."
+  },
+  "dica": "Quando uma doença genética aparece numa família **sem histórico**, considere uma **mutação nova**.",
+  "recursos": [
+   {
+    "titulo": "Hemofilia (inclui a rainha Vitória e seus descendentes)",
+    "url": "https://pt.wikipedia.org/wiki/Hemofilia",
+    "tipo": "wikipedia",
+    "trecho": "correta"
+   },
+   {
+    "titulo": "Mutação germinativa",
+    "url": "https://pt.wikipedia.org/wiki/Muta%C3%A7%C3%A3o_germinativa",
+    "tipo": "wikipedia",
+    "trecho": "dica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Hereditariedade e diversidade da vida",
+    "topico": "Mutações gênicas e cromossômicas",
+    "subtopico": "Mutação nova em célula germinativa"
+   },
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Origem e evolução da vida",
+    "topico": "A biologia como ciência: história, métodos, técnicas e experimentação",
+    "subtopico": "Avaliação de hipóteses"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** avaliar hipóteses sobre a origem de um alelo.\n\n**O que facilita:** D é a única compatível com os dados.\n\n**O que dificulta:** B e C exigem raciocínio cuidadoso para eliminar.",
+   "em_sala": "Peça que os alunos avaliem cada hipótese com os dados do heredograma: o que a confirma, o que a derruba. Bom exercício de raciocínio científico.",
+   "atualidades": "Cerca de um terço dos casos de hemofilia surge sem histórico familiar, por mutação nova, segundo a literatura médica. O caso de Vitória é o exemplo histórico mais famoso.",
+   "recursos": [
+    {
+     "titulo": "Hemofilia (inclui a rainha Vitória e seus descendentes)",
+     "url": "https://pt.wikipedia.org/wiki/Hemofilia",
+     "tipo": "wikipedia"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-11-30",
+  "revisado": false
+ },
+ "161": {
+  "enunciado": "O gráfico do Vigitel mostra dois indicadores por sexo: **sono curto** (menos de 6 horas) e **insônia**. Onde a diferença entre mulheres e homens é maior?",
+  "correta": "Calcule as diferenças:\n\n- Insônia: 36,2 − 26,2 = **10 pontos**\n- Sono curto: 21,3 − 18,9 = **2,4 pontos**\n\nA diferença é **maior para insônia**. Resposta **A**.",
+  "distratores": {
+   "B": "As diferenças são bem diferentes (10 × 2,4).",
+   "C": "No sono curto a diferença é pequena (2,4 pontos).",
+   "D": "Os totais serem parecidos não quer dizer que não há diferença entre os sexos.",
+   "E": "As mulheres têm **mais** insônia e **mais** sono curto, segundo o gráfico."
+  },
+  "dica": "Para comparar diferenças, **calcule cada uma** antes de olhar as alternativas.",
+  "recursos": [
+   {
+    "titulo": "Sono",
+    "url": "https://pt.wikipedia.org/wiki/Sono",
+    "tipo": "wikipedia",
+    "trecho": "dica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Origem e evolução da vida",
+    "topico": "A biologia como ciência: história, métodos, técnicas e experimentação",
+    "subtopico": "Leitura de gráfico de barras agrupadas"
+   },
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Qualidade de vida das populações humanas",
+    "topico": "Indicadores sociais, ambientais e econômicos",
+    "subtopico": "Indicadores de sono"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** comparar diferenças num gráfico.\n\n**O que facilita:** contas simples.\n\n**O que dificulta:** atenção às barras certas.",
+   "em_sala": "Faça uma pesquisa anônima de horas de sono na turma e compare com o gráfico. Discuta as diferenças entre adolescentes e adultos.",
+   "atualidades": "Em 2025, o Vigitel incluiu pela primeira vez perguntas sobre o sono, sinal de que o tema passou a ser tratado como questão de saúde pública.",
+   "recursos": [
+    {
+     "titulo": "Sono",
+     "url": "https://pt.wikipedia.org/wiki/Sono",
+     "tipo": "wikipedia"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-11-30",
+  "revisado": false
+ },
+ "162": {
+  "enunciado": "Usar o celular na cama, à noite, costuma **atrasar o sono**. Qual a explicação fisiológica mais aceita?",
+  "correta": "No escuro, o corpo produz **melatonina**, um hormônio que \"avisa\" que é noite e prepara o sono. A **luz**, sobretudo a azul das telas, **diminui a liberação de melatonina**. O corpo \"acha\" que ainda é dia, e o sono demora. Resposta **B**.",
+  "distratores": {
+   "A": "O efeito principal da tela não é esquentar o cérebro.",
+   "C": "A luz da tela não estimula a produção de insulina.",
+   "D": "A luz da tela não destrói neurônios da retina.",
+   "E": "A tela não bloqueia a respiração."
+  },
+  "dica": "**Escuro → melatonina → sono.** Luz à noite atrapalha essa sequência.",
+  "recursos": [
+   {
+    "titulo": "Cronobiologia (ritmos biológicos)",
+    "url": "https://pt.wikipedia.org/wiki/Cronobiologia",
+    "tipo": "wikipedia",
+    "trecho": "correta"
+   },
+   {
+    "titulo": "Sono",
+    "url": "https://pt.wikipedia.org/wiki/Sono",
+    "tipo": "wikipedia",
+    "trecho": "dica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Identidade dos seres vivos",
+    "topico": "Embriologia, anatomia e fisiologia humana",
+    "subtopico": "Melatonina e ritmo circadiano"
+   },
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Qualidade de vida das populações humanas",
+    "topico": "Exercícios físicos e vida saudável",
+    "subtopico": "Higiene do sono"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** relacionar luz, melatonina e sono.\n\n**O que facilita:** B nomeia a melatonina.\n\n**O que dificulta:** pouco.",
+   "em_sala": "Proponha um desafio de uma semana: sem tela 1 hora antes de dormir. Os alunos anotam a hora em que pegaram no sono e como acordaram. Depois comparam.",
+   "atualidades": "Muitos celulares têm \"modo noturno\", que reduz a luz azul. Vale discutir se isso resolve o problema (ajuda, mas o conteúdo estimulante também atrasa o sono).",
+   "recursos": [
+    {
+     "titulo": "Cronobiologia (ritmos biológicos)",
+     "url": "https://pt.wikipedia.org/wiki/Cronobiologia",
+     "tipo": "wikipedia"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-11-30",
+  "revisado": false
+ },
+ "163": {
+  "enunciado": "Quem dorme pouco antes de uma prova costuma ter mais dificuldade de lembrar o que estudou. Uma das explicações da neurociência é que, durante o sono...",
+  "correta": "Durante o sono, o cérebro **continua ativo**: ele **reorganiza e fortalece sinapses** (as conexões entre neurônios) e **consolida as memórias** do dia. Dormir pouco atrapalha esse \"arquivamento\". Resposta **D**.",
+  "distratores": {
+   "A": "O cérebro **não fica inativo** no sono; em algumas fases ele é muito ativo.",
+   "B": "Os neurônios adultos, em geral, não se multiplicam rapidamente durante o sono.",
+   "C": "O coração continua bombeando sangue para o cérebro o tempo todo.",
+   "E": "O sono **consolida** o que foi estudado, não apaga."
+  },
+  "dica": "Dormir bem **faz parte** de estudar. Noite em claro antes da prova costuma atrapalhar mais do que ajudar.",
+  "recursos": [
+   {
+    "titulo": "Sono",
+    "url": "https://pt.wikipedia.org/wiki/Sono",
+    "tipo": "wikipedia",
+    "trecho": "correta"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Identidade dos seres vivos",
+    "topico": "Embriologia, anatomia e fisiologia humana",
+    "subtopico": "Sono, sinapses e consolidação da memória"
+   },
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Qualidade de vida das populações humanas",
+    "topico": "Exercícios físicos e vida saudável",
+    "subtopico": "Sono e aprendizagem"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** relacionar sono e memória.\n\n**O que facilita:** D descreve a consolidação.\n\n**O que dificulta:** A reflete a ideia de que o sono é \"desligar\".",
+   "em_sala": "Converse com a turma sobre técnicas de estudo: estudar em sessões curtas espalhadas pelos dias (com sono entre elas) funciona melhor que estudar tudo na véspera.",
+   "atualidades": "Pesquisas sobre sono e aprendizagem embasam propostas de horários escolares mais tardios para adolescentes, que naturalmente tendem a dormir e acordar mais tarde.",
+   "recursos": [
+    {
+     "titulo": "Sono",
+     "url": "https://pt.wikipedia.org/wiki/Sono",
+     "tipo": "wikipedia"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-11-30",
+  "revisado": false
+ },
+ "164": {
+  "enunciado": "O ministro relacionou o **sono curto** ao **ganho de peso**. Qual explicação biológica é estudada para isso?",
+  "correta": "Dois hormônios ajudam a controlar o apetite: a **grelina** (estimula a fome) e a **leptina** (dá saciedade). A falta de sono tende a **aumentar a grelina** e **diminuir a leptina**, o que favorece **comer mais**. Resposta **C**.\n\nA relação é estudada em pesquisas, mas o ganho de peso envolve vários fatores além desses hormônios.",
+  "distratores": {
+   "A": "A falta de sono tende a **aumentar** a fome, não diminuir.",
+   "B": "Não há base para dizer que a falta de sono acelera a digestão das gorduras.",
+   "D": "A falta de sono não impede a absorção de proteínas desse jeito.",
+   "E": "A melatonina é produzida à noite, no escuro; a falta de sono não a aumenta durante o dia."
+  },
+  "dica": "Fome e saciedade têm hormônios: **grelina = \"estou com fome\"**, **leptina = \"estou satisfeito\"**.",
+  "recursos": [
+   {
+    "titulo": "Grelina",
+    "url": "https://pt.wikipedia.org/wiki/Grelina",
+    "tipo": "wikipedia",
+    "trecho": "correta"
+   },
+   {
+    "titulo": "Leptina",
+    "url": "https://pt.wikipedia.org/wiki/Leptina",
+    "tipo": "wikipedia",
+    "trecho": "dica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Identidade dos seres vivos",
+    "topico": "Embriologia, anatomia e fisiologia humana",
+    "subtopico": "Grelina, leptina e regulação do apetite"
+   },
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Qualidade de vida das populações humanas",
+    "topico": "Aspectos sociais da biologia: uso indevido de drogas; gravidez na adolescência; obesidade",
+    "subtopico": "Sono e obesidade"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** relacionar sono e regulação hormonal do apetite.\n\n**O que facilita:** C nomeia os hormônios.\n\n**O que dificulta:** conhecer grelina e leptina.",
+   "em_sala": "Peça que os alunos pensem em quando sentem mais vontade de beliscar: depois de uma noite mal dormida? A experiência pessoal ajuda a fixar o conceito.",
+   "atualidades": "Sono, alimentação e atividade física são cada vez mais tratados juntos nas políticas de prevenção da obesidade.",
+   "recursos": [
+    {
+     "titulo": "Grelina",
+     "url": "https://pt.wikipedia.org/wiki/Grelina",
+     "tipo": "wikipedia"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-11-30",
+  "revisado": false
+ },
+ "165": {
+  "enunciado": "A escola quer fazer uma **campanha sobre sono**. Qual proposta é mais coerente com a ciência?",
+  "correta": "**Horários regulares** para dormir e acordar, **menos telas à noite** e **procurar atendimento** quando a insônia persistir. São as orientações básicas de higiene do sono. Resposta **E**.",
+  "distratores": {
+   "A": "Cochilos longos durante as aulas atrapalham a aprendizagem e o sono da noite.",
+   "B": "Energéticos à noite têm **cafeína**, que dificulta pegar no sono.",
+   "C": "Dormir menos **piora** a memória e a concentração.",
+   "D": "O celular até adormecer **atrasa** o sono (lembre da melatonina)."
+  },
+  "dica": "Campanhas de saúde devem se basear em **evidências**, não em hábitos que parecem práticos.",
+  "recursos": [
+   {
+    "titulo": "Sono",
+    "url": "https://pt.wikipedia.org/wiki/Sono",
+    "tipo": "wikipedia",
+    "trecho": "correta"
+   },
+   {
+    "titulo": "Cronobiologia (ritmos biológicos)",
+    "url": "https://pt.wikipedia.org/wiki/Cronobiologia",
+    "tipo": "wikipedia",
+    "trecho": "dica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Qualidade de vida das populações humanas",
+    "topico": "Exercícios físicos e vida saudável",
+    "subtopico": "Promoção da saúde do sono"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** propor ações de promoção da saúde com base científica.\n\n**O que facilita:** as outras alternativas contrariam o que foi estudado.\n\n**O que dificulta:** pouco.",
+   "em_sala": "Proponha que os alunos criem, em grupos, cartazes ou vídeos curtos para a campanha da escola, citando as evidências estudadas.",
+   "atualidades": "Bebidas energéticas são muito consumidas por adolescentes; discutir a cafeína e seus efeitos no sono é uma forma prática de aplicar o conteúdo.",
+   "recursos": [
+    {
+     "titulo": "Sono",
+     "url": "https://pt.wikipedia.org/wiki/Sono",
+     "tipo": "wikipedia"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-11-30",
+  "revisado": false
+ },
+ "166": {
+  "enunciado": "Entre 2006 e 2018, a proporção de adultos fumantes nas capitais caiu de **15,6%** para **9,3%**. Quanto foi essa queda, em termos relativos?",
+  "correta": "Calcule a **variação relativa**: (15,6 − 9,3) ÷ 15,6 = 6,3 ÷ 15,6 ≈ **0,40**. A proporção **caiu cerca de 40%**. Resposta **C**.",
+  "distratores": {
+   "A": "A proporção **caiu**, não aumentou.",
+   "B": "Cair de 15,6% para 9,3% não é estabilidade.",
+   "D": "6,3 é a queda em **pontos percentuais** (15,6 − 9,3). A queda **relativa** é de cerca de 40%.",
+   "E": "A queda não foi pela metade a cada ano; foi de cerca de 40% em 12 anos."
+  },
+  "dica": "De novo a diferença: **pontos percentuais** (subtração) × **variação percentual** (divisão pelo valor inicial).",
+  "recursos": [
+   {
+    "titulo": "Tabagismo",
+    "url": "https://pt.wikipedia.org/wiki/Tabagismo",
+    "tipo": "wikipedia",
+    "trecho": "dica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Qualidade de vida das populações humanas",
+    "topico": "Indicadores sociais, ambientais e econômicos",
+    "subtopico": "Pontos percentuais × variação percentual"
+   },
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Qualidade de vida das populações humanas",
+    "topico": "Aspectos sociais da biologia: uso indevido de drogas; gravidez na adolescência; obesidade",
+    "subtopico": "Tabagismo no Brasil"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** calcular variação relativa.\n\n**O que facilita:** dados do gráfico.\n\n**O que dificulta:** D (pontos percentuais).",
+   "em_sala": "Compare com a questão do diabetes (111), em que a mesma confusão aparece no sentido do aumento. Peça que os alunos expliquem a diferença com suas palavras.",
+   "atualidades": "A queda do tabagismo no Brasil é considerada um sucesso de saúde pública, ligada a leis antifumo, impostos sobre cigarros e advertências nas embalagens. Dados recentes, porém, mostram aumento em 2024.",
+   "recursos": [
+    {
+     "titulo": "Tabagismo",
+     "url": "https://pt.wikipedia.org/wiki/Tabagismo",
+     "tipo": "wikipedia"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-11-30",
+  "revisado": false
+ },
+ "167": {
+  "enunciado": "Fumantes costumam ter **tosse com catarro** e **mais infecções respiratórias**. Por quê?",
+  "correta": "As vias respiratórias têm **cílios** que funcionam como uma **esteira**: empurram o **muco** (com poeira e micróbios presos) para fora. As substâncias da fumaça **danificam esses cílios**. O muco se acumula (daí a tosse com catarro) e os micróbios ficam mais tempo ali, favorecendo infecções. Resposta **E**.",
+  "distratores": {
+   "A": "A fumaça **destrói** alvéolos, não aumenta o número deles.",
+   "B": "O diafragma não é fortalecido pela fumaça.",
+   "C": "A explicação principal não é a perda de bactérias benéficas, e sim o dano aos cílios.",
+   "D": "A fumaça não torna o ar mais úmido."
+  },
+  "dica": "Cílios + muco = **sistema de limpeza** das vias aéreas. Fumar \"quebra a esteira\".",
+  "recursos": [
+   {
+    "titulo": "Tabagismo",
+    "url": "https://pt.wikipedia.org/wiki/Tabagismo",
+    "tipo": "wikipedia",
+    "trecho": "correta"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Identidade dos seres vivos",
+    "topico": "Embriologia, anatomia e fisiologia humana",
+    "subtopico": "Epitélio ciliado das vias respiratórias"
+   },
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Qualidade de vida das populações humanas",
+    "topico": "Aspectos sociais da biologia: uso indevido de drogas; gravidez na adolescência; obesidade",
+    "subtopico": "Efeitos do tabagismo"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** relacionar estrutura do epitélio e defesa respiratória.\n\n**O que facilita:** E explica o mecanismo.\n\n**O que dificulta:** conhecer o epitélio ciliado.",
+   "em_sala": "Mostre imagens de microscopia de epitélio respiratório saudável e de fumante. A diferença nos cílios é muito visível.",
+   "atualidades": "O Brasil oferece tratamento gratuito para parar de fumar no SUS, com acompanhamento e, quando indicado, medicamentos.",
+   "recursos": [
+    {
+     "titulo": "Tabagismo",
+     "url": "https://pt.wikipedia.org/wiki/Tabagismo",
+     "tipo": "wikipedia"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-11-30",
+  "revisado": false
+ },
+ "168": {
+  "enunciado": "A fumaça do cigarro tem **monóxido de carbono (CO)**. Como ele reduz o oxigênio que chega aos tecidos?",
+  "correta": "O CO **se liga à hemoglobina** com uma força muito maior que o oxigênio (cerca de 200 vezes). A hemoglobina \"ocupada\" pelo CO **não carrega oxigênio**. Com menos oxigênio chegando aos tecidos, o coração tende a trabalhar mais. Resposta **A**.",
+  "distratores": {
+   "B": "Quem transporta oxigênio são as **hemácias** (com a hemoglobina), não os glóbulos brancos.",
+   "C": "A explicação não é o aumento de hemácias; é a hemoglobina bloqueada pelo CO.",
+   "D": "O CO não dissolve o plasma.",
+   "E": "O CO age no sangue, não bloqueando o nariz."
+  },
+  "dica": "Lembre da 2ª série: **CO gruda na hemoglobina** e rouba o lugar do oxigênio. Vale para cigarro, escapamento e aquecedores.",
+  "recursos": [
+   {
+    "titulo": "Intoxicação por monóxido de carbono",
+    "url": "https://pt.wikipedia.org/wiki/Intoxica%C3%A7%C3%A3o_por_mon%C3%B3xido_de_carbono",
+    "tipo": "wikipedia",
+    "trecho": "correta"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Identidade dos seres vivos",
+    "topico": "Embriologia, anatomia e fisiologia humana",
+    "subtopico": "Transporte de gases e monóxido de carbono"
+   },
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Qualidade de vida das populações humanas",
+    "topico": "Aspectos sociais da biologia: uso indevido de drogas; gravidez na adolescência; obesidade",
+    "subtopico": "Monóxido de carbono no cigarro"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** relacionar CO e transporte de oxigênio.\n\n**O que facilita:** retoma conteúdo já visto.\n\n**O que dificulta:** B confunde tipos de células do sangue.",
+   "em_sala": "Retome a questão da 2ª série sobre CO (Estudo dirigido 2, nº 26) e mostre que o mesmo mecanismo aparece no tabagismo.",
+   "atualidades": "Fumantes têm níveis de carboxi-hemoglobina mais altos que não fumantes, o que é usado em exames para avaliar exposição ao CO.",
+   "recursos": [
+    {
+     "titulo": "Intoxicação por monóxido de carbono",
+     "url": "https://pt.wikipedia.org/wiki/Intoxica%C3%A7%C3%A3o_por_mon%C3%B3xido_de_carbono",
+     "tipo": "wikipedia"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-11-30",
+  "revisado": false
+ },
+ "169": {
+  "enunciado": "O **enfisema pulmonar**, comum em fumantes de longa data, **destrói as paredes dos alvéolos**. Qual a principal consequência?",
+  "correta": "Os alvéolos são milhões de \"saquinhos\" onde acontecem as **trocas gasosas**. Muitos saquinhos pequenos têm uma **área enorme**. Quando as paredes se rompem, eles viram poucos espaços grandes, e a **área para trocas diminui**. Resultado: **falta de ar**. Resposta **D**.",
+  "distratores": {
+   "A": "É o contrário: a área de trocas **diminui**.",
+   "B": "O enfisema não aumenta o surfactante desse modo.",
+   "C": "Os alvéolos não viram cartilagem.",
+   "E": "A circulação pulmonar não para; o problema é a área de troca."
+  },
+  "dica": "Muitas bolinhas pequenas têm **mais superfície** que poucas bolas grandes. É por isso que os pulmões têm milhões de alvéolos.",
+  "recursos": [
+   {
+    "titulo": "Tabagismo",
+    "url": "https://pt.wikipedia.org/wiki/Tabagismo",
+    "tipo": "wikipedia",
+    "trecho": "correta"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Identidade dos seres vivos",
+    "topico": "Embriologia, anatomia e fisiologia humana",
+    "subtopico": "Alvéolos, hematose e enfisema"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** relacionar estrutura (área) e função (trocas gasosas).\n\n**O que facilita:** D descreve a perda de área.\n\n**O que dificulta:** A inverte.",
+   "em_sala": "Demonstração de área: um saco de bolinhas de gude pequenas e uma bola grande do mesmo volume. Peça que os alunos estimem qual tem mais superfície.",
+   "atualidades": "A doença pulmonar obstrutiva crônica (DPOC), que inclui o enfisema, está entre as principais causas de morte no mundo, e o tabagismo é seu principal fator de risco.",
+   "recursos": [
+    {
+     "titulo": "Tabagismo",
+     "url": "https://pt.wikipedia.org/wiki/Tabagismo",
+     "tipo": "wikipedia"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-11-30",
+  "revisado": false
+ },
+ "170": {
+  "enunciado": "Um colega diz que o cigarro eletrônico é inofensivo porque \"é só vapor com sabor\". Essa afirmação está certa?",
+  "correta": "Está **incorreta**. Muitos cigarros eletrônicos têm **nicotina**, que **causa dependência**, além de outras substâncias que podem fazer mal aos pulmões. E no Brasil eles são **proibidos** pela Anvisa (venda, importação e propaganda). Resposta **B**.",
+  "distratores": {
+   "A": "O produto **não** é liberado pela Anvisa; a venda é proibida.",
+   "C": "O vapor **chega aos pulmões**; é inalado.",
+   "D": "Os riscos não se limitam a idosos; jovens são o público mais exposto.",
+   "E": "Existem regras sanitárias: a proibição da Anvisa."
+  },
+  "dica": "\"Tem sabor\" não quer dizer \"é inofensivo\". Pergunte sempre **o que tem dentro** e **o que diz a regulação**.",
+  "recursos": [
+   {
+    "titulo": "Anvisa atualiza regulação de cigarro eletrônico e mantém proibição (2024)",
+    "url": "https://www.gov.br/anvisa/pt-br/assuntos/noticias-anvisa/2024/anvisa-atualiza-regulacao-de-cigarro-eletronico-e-mantem-proibicao",
+    "tipo": "artigo",
+    "trecho": "correta"
+   },
+   {
+    "titulo": "Tabagismo",
+    "url": "https://pt.wikipedia.org/wiki/Tabagismo",
+    "tipo": "wikipedia",
+    "trecho": "dica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Qualidade de vida das populações humanas",
+    "topico": "Aspectos sociais da biologia: uso indevido de drogas; gravidez na adolescência; obesidade",
+    "subtopico": "Cigarro eletrônico: nicotina e regulação"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** confrontar uma crença comum com evidência e regulação.\n\n**O que facilita:** B traz os dois argumentos.\n\n**O que dificulta:** o uso do produto entre jovens pode gerar resistência.",
+   "em_sala": "Trate o tema sem julgamento: muitos adolescentes conhecem ou usam o produto. Peça que pesquisem a composição dos líquidos e os efeitos da nicotina no cérebro em desenvolvimento.",
+   "atualidades": "Em 2024 a Anvisa atualizou a regulação e **manteve a proibição** dos cigarros eletrônicos. Mesmo assim, o uso cresceu entre jovens, o que mostra os limites da proibição sem educação e fiscalização.",
+   "recursos": [
+    {
+     "titulo": "Anvisa atualiza regulação de cigarro eletrônico e mantém proibição (2024)",
+     "url": "https://www.gov.br/anvisa/pt-br/assuntos/noticias-anvisa/2024/anvisa-atualiza-regulacao-de-cigarro-eletronico-e-mantem-proibicao",
+     "tipo": "artigo"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-11-30",
+  "revisado": false
+ },
+ "171": {
+  "enunciado": "No aparelho de Miller, cada parte imitava algo da Terra primitiva. Qual correspondência está certa?",
+  "correta": "- **Água aquecida** → **oceanos** (que evaporavam);\n- **descargas elétricas** → **raios** das tempestades;\n- **condensador** (que resfria o vapor) → **chuva**, que devolvia as substâncias aos \"oceanos\".\n\nResposta **D**.",
+  "distratores": {
+   "A": "As descargas elétricas imitavam **raios**, não vulcões. E o condensador imitava a chuva.",
+   "B": "O balão aquecido imitava os **oceanos**; as descargas, os raios.",
+   "C": "Os gases imitavam a **atmosfera**, não seres vivos.",
+   "E": "O condensador imitava a **chuva**, não vulcões."
+  },
+  "dica": "Num modelo experimental, pergunte de cada peça: **\"isso faz o papel de quê no mundo real?\"**",
+  "recursos": [
+   {
+    "titulo": "Experiência de Miller e Urey",
+    "url": "https://pt.wikipedia.org/wiki/Experi%C3%AAncia_de_Miller_e_Urey",
+    "tipo": "wikipedia",
+    "trecho": "correta"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Origem e evolução da vida",
+    "topico": "Hipóteses sobre a origem do Universo, da Terra e dos seres vivos",
+    "subtopico": "Experimento de Miller: modelo da Terra primitiva"
+   },
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Origem e evolução da vida",
+    "topico": "A biologia como ciência: história, métodos, técnicas e experimentação",
+    "subtopico": "Interpretação de modelos experimentais"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** interpretar um modelo experimental.\n\n**O que facilita:** D segue a lógica do ciclo da água.\n\n**O que dificulta:** confundir descargas com vulcões.",
+   "em_sala": "Peça que os alunos desenhem o aparelho ao lado de um desenho da Terra primitiva e liguem as partes correspondentes com setas.",
+   "atualidades": "O experimento de Miller foi feito em 1952 e publicado em 1953, quando ele ainda era estudante de pós-graduação de Harold Urey.",
+   "recursos": [
+    {
+     "titulo": "Experiência de Miller e Urey",
+     "url": "https://pt.wikipedia.org/wiki/Experi%C3%AAncia_de_Miller_e_Urey",
+     "tipo": "wikipedia"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-11-30",
+  "revisado": false
+ },
+ "172": {
+  "enunciado": "Qual **hipótese** o experimento de Miller testou?",
+  "correta": "A hipótese de que **moléculas orgânicas** (como aminoácidos) poderiam se formar a partir de **substâncias inorgânicas simples**, nas condições da Terra primitiva. É a ideia da **evolução química**. Resposta **A**.\n\nRepare: Miller **não** produziu vida, só moléculas que fazem parte dos seres vivos.",
+  "distratores": {
+   "B": "Isso é a **geração espontânea**, derrubada por Pasteur. Miller trabalhou com moléculas, não com seres vivos.",
+   "C": "A hipótese de que a vida veio do espaço (panspermia) é outra; não foi testada por Miller.",
+   "D": "O experimento não tratou de células.",
+   "E": "Essa é a ideia que o experimento **contestou**: ele produziu aminoácidos **sem** seres vivos."
+  },
+  "dica": "Miller produziu **moléculas**, não **vida**. Guarde essa diferença.",
+  "recursos": [
+   {
+    "titulo": "Experiência de Miller e Urey",
+    "url": "https://pt.wikipedia.org/wiki/Experi%C3%AAncia_de_Miller_e_Urey",
+    "tipo": "wikipedia",
+    "trecho": "correta"
+   },
+   {
+    "titulo": "Abiogênese (origem da vida; inclui Pasteur)",
+    "url": "https://pt.wikipedia.org/wiki/Abiog%C3%AAnese",
+    "tipo": "wikipedia",
+    "trecho": "dica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Origem e evolução da vida",
+    "topico": "Hipóteses sobre a origem do Universo, da Terra e dos seres vivos",
+    "subtopico": "Evolução química e origem da vida"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** identificar a hipótese testada por um experimento clássico.\n\n**O que facilita:** A é a formulação padrão.\n\n**O que dificulta:** B confunde abiogênese química com geração espontânea.",
+   "em_sala": "Monte uma linha do tempo das ideias sobre a origem da vida: geração espontânea → Pasteur → Oparin e Haldane → Miller → hipóteses atuais.",
+   "atualidades": "A busca por moléculas orgânicas em outros lugares, como em Marte e em luas de Júpiter e Saturno, continua essa linha de pesquisa.",
+   "recursos": [
+    {
+     "titulo": "Experiência de Miller e Urey",
+     "url": "https://pt.wikipedia.org/wiki/Experi%C3%AAncia_de_Miller_e_Urey",
+     "tipo": "wikipedia"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-11-30",
+  "revisado": false
+ },
+ "173": {
+  "enunciado": "Em 2008, cientistas reanalisaram os frascos guardados por Miller e encontraram **muito mais aminoácidos** do que ele tinha relatado em 1953. Por quê?",
+  "correta": "Em 1953, Miller usou a **cromatografia em papel**, uma técnica limitada para a época. Em 2008, os pesquisadores usaram **técnicas muito mais sensíveis**, capazes de detectar quantidades pequenas que antes passavam despercebidas. Resposta **E**.\n\nÉ um ótimo exemplo de como **novas técnicas ampliam** resultados antigos.",
+  "distratores": {
+   "A": "Aminoácidos não se multiplicam; não são seres vivos.",
+   "B": "Não há indício de que Miller tenha escondido resultados.",
+   "C": "Não houve fraude; a reanálise **confirmou e ampliou** o resultado.",
+   "D": "Os frascos estavam lacrados; os resultados não indicam contaminação."
+  },
+  "dica": "Quando um resultado novo é \"maior\" que o antigo, pergunte primeiro se **mudou a técnica de medida**.",
+  "recursos": [
+   {
+    "titulo": "Experiência de Miller e Urey",
+    "url": "https://pt.wikipedia.org/wiki/Experi%C3%AAncia_de_Miller_e_Urey",
+    "tipo": "wikipedia",
+    "trecho": "correta"
+   },
+   {
+    "titulo": "Microscópio",
+    "url": "https://pt.wikipedia.org/wiki/Microsc%C3%B3pio",
+    "tipo": "wikipedia",
+    "trecho": "dica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Origem e evolução da vida",
+    "topico": "A biologia como ciência: história, métodos, técnicas e experimentação",
+    "subtopico": "Novas técnicas e revisão de resultados"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** reconhecer o papel das técnicas na produção de dados.\n\n**O que facilita:** E é coerente com o texto.\n\n**O que dificulta:** B e C atraem quem associa \"diferença\" a \"fraude\".",
+   "em_sala": "Compare com a questão de Hooke (instrumentos ampliam o que se vê). Peça que os alunos encontrem outros exemplos (telescópios, sequenciamento de DNA).",
+   "atualidades": "A reanálise de 2008 foi possível porque Miller guardou cuidadosamente as amostras originais: um exemplo de boa prática científica.",
+   "recursos": [
+    {
+     "titulo": "Experiência de Miller e Urey",
+     "url": "https://pt.wikipedia.org/wiki/Experi%C3%AAncia_de_Miller_e_Urey",
+     "tipo": "wikipedia"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-11-30",
+  "revisado": false
+ },
+ "174": {
+  "enunciado": "Hoje muitos pesquisadores acham que a atmosfera primitiva tinha **mais CO₂ e nitrogênio** e **menos metano e amônia** do que Miller supôs. O que isso muda na interpretação do experimento?",
+  "correta": "O experimento **não perde o valor**: mostra que aminoácidos podem se formar de substâncias simples. Mas as condições exatas talvez valham para **ambientes locais** (como regiões vulcânicas, segundo os autores de 2008), e **não para a atmosfera inteira**. Resposta **B**.",
+  "distratores": {
+   "A": "O experimento continua sendo um marco; o que muda é **onde** ele se aplica.",
+   "C": "Nada disso indica que a vida surgiu em outro planeta.",
+   "D": "O experimento não trata de geração espontânea, e nada disso a comprova.",
+   "E": "Com menos metano e amônia, a formação de aminoácidos tende a ser **mais difícil**, não mais fácil."
+  },
+  "dica": "Todo modelo tem **limites**. Uma descoberta nova costuma **delimitar** onde ele vale, não jogá-lo fora.",
+  "recursos": [
+   {
+    "titulo": "Experiência de Miller e Urey",
+    "url": "https://pt.wikipedia.org/wiki/Experi%C3%AAncia_de_Miller_e_Urey",
+    "tipo": "wikipedia",
+    "trecho": "correta"
+   },
+   {
+    "titulo": "Abiogênese (origem da vida; inclui Pasteur)",
+    "url": "https://pt.wikipedia.org/wiki/Abiog%C3%AAnese",
+    "tipo": "wikipedia",
+    "trecho": "dica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Origem e evolução da vida",
+    "topico": "Hipóteses sobre a origem do Universo, da Terra e dos seres vivos",
+    "subtopico": "Limites do modelo de Miller"
+   },
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Origem e evolução da vida",
+    "topico": "A biologia como ciência: história, métodos, técnicas e experimentação",
+    "subtopico": "Revisão de modelos científicos"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** compreender os limites de um modelo científico.\n\n**O que facilita:** B é equilibrada.\n\n**O que dificulta:** A reflete a ideia de que ciência \"errada\" deve ser descartada.",
+   "em_sala": "Discuta com a turma: um mapa antigo com erros ainda é útil? O raciocínio ajuda a entender que modelos são aproximações.",
+   "atualidades": "A origem da vida continua sendo uma questão em aberto, com hipóteses que envolvem fontes hidrotermais no fundo do mar, poças rasas e regiões vulcânicas.",
+   "recursos": [
+    {
+     "titulo": "Abiogênese (origem da vida; inclui Pasteur)",
+     "url": "https://pt.wikipedia.org/wiki/Abiog%C3%AAnese",
+     "tipo": "wikipedia"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-11-30",
+  "revisado": false
+ },
+ "175": {
+  "enunciado": "Pasteur ferveu caldos em frascos com **gargalo longo e curvo** (\"pescoço de cisne\"). Com o gargalo **intacto**, o caldo ficou **sem micróbios**. Quando o gargalo foi **quebrado**, o caldo **se contaminou**. O que o experimento mostrou?",
+  "correta": "A curva do gargalo **deixava o ar entrar**, mas **segurava a poeira e os micróbios**. Com o gargalo inteiro, nada cresceu. Quebrando o gargalo, micróbios do ar chegaram ao caldo e ele estragou. Conclusão: os micróbios **vinham de outros micróbios**, trazidos pelo ar, e **não surgiam do caldo**. Resposta **C**.",
+  "distratores": {
+   "A": "O caldo ficou estéril **mesmo com contato com o ar** (pelo gargalo curvo). Isso derruba a geração espontânea.",
+   "B": "O ar não destruiu micróbios; foi a curva que os reteve.",
+   "D": "Pasteur tratava de **seres vivos atuais**; Miller, de **moléculas** em escala de tempo geológica. São hipóteses diferentes.",
+   "E": "O calor da fervura **matou** os micróbios; não os criou."
+  },
+  "dica": "O \"truque\" do pescoço de cisne foi deixar **o ar passar** (para responder aos críticos) e **segurar os micróbios**. Pense no gargalo como um filtro.",
+  "recursos": [
+   {
+    "titulo": "Geração espontânea",
+    "url": "https://pt.wikipedia.org/wiki/Gera%C3%A7%C3%A3o_espont%C3%A2nea",
+    "tipo": "wikipedia",
+    "trecho": "correta"
+   },
+   {
+    "titulo": "Louis Pasteur",
+    "url": "https://pt.wikipedia.org/wiki/Louis_Pasteur",
+    "tipo": "wikipedia",
+    "trecho": "dica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Origem e evolução da vida",
+    "topico": "Hipóteses sobre a origem do Universo, da Terra e dos seres vivos",
+    "subtopico": "Biogênese × geração espontânea: experimento de Pasteur"
+   },
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Origem e evolução da vida",
+    "topico": "A biologia como ciência: história, métodos, técnicas e experimentação",
+    "subtopico": "Controle experimental"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** interpretar um experimento clássico de controle.\n\n**O que facilita:** C resume a conclusão.\n\n**O que dificulta:** D exige separar dois problemas diferentes.",
+   "em_sala": "Compare os experimentos de Redi (carne e moscas), Pasteur (caldo e micróbios) e Miller (gases e aminoácidos): o que cada um testou? Uma tabela de três colunas organiza tudo.",
+   "atualidades": "Os experimentos de Pasteur estão na base da pasteurização e da esterilização, usadas até hoje em alimentos e hospitais.",
+   "recursos": [
+    {
+     "titulo": "Louis Pasteur",
+     "url": "https://pt.wikipedia.org/wiki/Louis_Pasteur",
+     "tipo": "wikipedia"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-11-30",
+  "revisado": false
  }
 }

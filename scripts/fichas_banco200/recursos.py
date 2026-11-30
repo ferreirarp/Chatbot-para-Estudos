@@ -166,6 +166,21 @@ R = {
     "maturacao": ("Maturação dos frutos", W + "Matura%C3%A7%C3%A3o", "wikipedia"),
     "polimero": ("Polímero (inclui reciclagem de plásticos)", W + "Pol%C3%ADmero", "wikipedia"),
     "grupo_controle": ("Grupo de controle", W + "Grupo_de_controle", "wikipedia"),
+    "abo": ("Sistema ABO", W + "Sistema_ABO", "wikipedia"),
+    "fator_rh": ("Fator Rh", W + "Fator_Rh", "wikipedia"),
+    "grupo_sanguineo": ("Grupo sanguíneo (distribuição por país)", W + "Grupo_sangu%C3%ADneo", "wikipedia"),
+    "eritroblastose": ("Eritroblastose fetal (doença hemolítica do recém-nascido)", W + "Eritroblastose_fetal", "wikipedia"),
+    "hemofilia": ("Hemofilia (inclui a rainha Vitória e seus descendentes)", W + "Hemofilia", "wikipedia"),
+    "sono": ("Sono", W + "Sono", "wikipedia"),
+    "cronobiologia": ("Cronobiologia (ritmos biológicos)", W + "Cronobiologia", "wikipedia"),
+    "grelina": ("Grelina", W + "Grelina", "wikipedia"),
+    "leptina": ("Leptina", W + "Leptina", "wikipedia"),
+    "tabagismo": ("Tabagismo", W + "Tabagismo", "wikipedia"),
+    "anvisa_vape": ("Anvisa atualiza regulação de cigarro eletrônico e mantém proibição (2024)", "https://www.gov.br/anvisa/pt-br/assuntos/noticias-anvisa/2024/anvisa-atualiza-regulacao-de-cigarro-eletronico-e-mantem-proibicao", "artigo"),
+    "miller_urey": ("Experiência de Miller e Urey", W + "Experi%C3%AAncia_de_Miller_e_Urey", "wikipedia"),
+    "abiogenese": ("Abiogênese (origem da vida; inclui Pasteur)", W + "Abiog%C3%AAnese", "wikipedia"),
+    "geracao_espontanea": ("Geração espontânea", W + "Gera%C3%A7%C3%A3o_espont%C3%A2nea", "wikipedia"),
+    "pasteur": ("Louis Pasteur", W + "Louis_Pasteur", "wikipedia"),
 }
 
 
