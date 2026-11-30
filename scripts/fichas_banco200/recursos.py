@@ -154,6 +154,18 @@ R = {
     "peixe_leao": ("Peixe-leão (espécie invasora no Atlântico)", W + "Peixe-le%C3%A3o-comum", "wikipedia"),
     "din_pop": ("Dinâmica populacional (crescimento logístico)", W + "Din%C3%A2mica_populacional", "wikipedia"),
     "peixe_leao_rn": ("Estudo da Ufersa indica reprodução de peixe-leão no litoral do RN (Correio Braziliense)", "https://www.correiobraziliense.com.br/cbradar/estudo-da-ufersa-indica-reproducao-de-peixe-leao-no-litoral-do-rn-com-204-exemplares/", "artigo"),
+    "rhizophoraceae": ("Rhizophoraceae (plantas de mangue e suas raízes aéreas)", W + "Rhizophoraceae", "wikipedia"),
+    "carcinicultura": ("Carcinicultura (criação de camarão)", W + "Carcinicultura", "wikipedia"),
+    "etanol_br": ("Etanol como combustível no Brasil", W + "Etanol_como_combust%C3%ADvel_no_Brasil", "wikipedia"),
+    "cana": ("Cana-de-açúcar (inclui o processamento até o etanol)", W + "Cana-de-a%C3%A7%C3%BAcar", "wikipedia"),
+    "cerveja": ("Fabricação de cerveja (levedura e fermentação de açúcares de grãos)", W + "Fabrica%C3%A7%C3%A3o_de_cerveja", "wikipedia"),
+    "rt_pcr": ("RT-PCR", W + "RT-PCR", "wikipedia"),
+    "qpcr": ("PCR quantitativo em tempo real", W + "PCR_quantitativo_em_tempo_real", "wikipedia"),
+    "theiler": ("Max Theiler (vacina atenuada contra a febre amarela)", W + "Max_Theiler", "wikipedia"),
+    "frutificacao": ("Frutificação (etileno e frutos climatéricos)", W + "Frutifica%C3%A7%C3%A3o", "wikipedia"),
+    "maturacao": ("Maturação dos frutos", W + "Matura%C3%A7%C3%A3o", "wikipedia"),
+    "polimero": ("Polímero (inclui reciclagem de plásticos)", W + "Pol%C3%ADmero", "wikipedia"),
+    "grupo_controle": ("Grupo de controle", W + "Grupo_de_controle", "wikipedia"),
 }
 
 
