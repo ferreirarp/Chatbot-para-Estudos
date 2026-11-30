@@ -71,3 +71,11 @@ os microdados trazem `ITENS_PROVA` no mesmo formato.
 - Comentadas: as 83 da 2ª série (fichas em `data/privado/comentarios/`, geradas pelos scripts `lote*.py`; recursos com URL conferida em `recursos.py`).
 - Pendente: comentários das 200 do Banco ENEM Biologia (40 estímulos, pesquisa por estímulo); questões da 1ª série (só foi encontrado o gabarito com rubricas, não o texto das questões).
 - O Estudo dirigido 1 não tem gabarito no original: as respostas comentadas foram escritas a partir dos trechos do livro e estão marcadas como tal.
+
+## Perfis professor e estudante (30/11/2026)
+
+- A página publicada mostra o perfil **estudante** a quem só visualiza o link e o perfil **professor** ao dono e aos editores (com botão "Ver como" para alternar). Localmente, abre como professor; `?estudante` força a visão do aluno.
+- Estudante: treino limpo (sem montagem de prova, edição ou manutenção), comentário em linguagem direta e motivadora, o erro do aluno aparece primeiro, com leituras para revisar.
+- Professor: análise da questão, como trabalhar em sala e ligação com a atualidade (com links), mais a visão do estudante recolhida.
+- Fichas no formato novo: campo `dica` (estudante) e bloco `professor` (`analise`, `em_sala`, `atualidades`, `recursos`). Convertidas: as 20 das provas da 2ª série (piloto). Pendentes: Estudos dirigidos 1 e 2 (63), pilotos ENEM (4) e as 200 do Banco ENEM Biologia.
+- Limite: o conteúdo do professor vai junto no código da página; um aluno com conhecimento técnico consegue lê-lo. Não guardar ali nada que precise ser sigiloso.

@@ -103,6 +103,16 @@ details.sub > summary .gsel { margin: 0; flex: none; }
 .coment-corpo h4 { margin: 0 0 4px; font-size: .92rem; }
 .coment-corpo p { margin: 0 0 6px; line-height: 1.55; }
 .coment-corpo .ok h4 { color: var(--ok, #1a7f37); }
+.coment-corpo .prox h4 { color: var(--accent); }
+body.perfil-estudante .dif-sem { display: none; }
+.sua-resposta { background: color-mix(in srgb, var(--accent) 8%, transparent); border-radius: var(--radius); padding: 8px 10px; }
+.distrator.sua .bubble { outline: 2px solid var(--accent); }
+.coment-corpo details.outras, .coment-corpo details.visao-aluno { margin-top: 10px; }
+.coment-corpo details > summary { cursor: pointer; font-weight: 600; font-size: .92rem; }
+.prof-bloco section:first-child { margin-top: 4px; }
+.perfil { display: inline-flex; gap: 4px; align-items: center; font-size: .85rem; }
+.perfil button[aria-pressed="true"] { background: var(--accent); color: var(--accent-fg, #fff); border-color: var(--accent); }
+body.perfil-estudante .so-prof { display: none !important; }
 .distrator { display: grid; grid-template-columns: auto 1fr; gap: 8px; margin-bottom: 6px; }
 .recursos { margin: 4px 0 8px; padding-left: 18px; font-size: .85rem; }
 .recursos .rec-tipo { font-weight: 600; color: var(--muted); }
@@ -338,6 +348,11 @@ dialog.editor::backdrop { background: rgba(10, 14, 20, .55); }
   <header class="top">
     <h1>Banco de Questões ENEM</h1>
     <p id="fonte">Provas e gabaritos oficiais do INEP</p>
+    <div class="perfil" id="perfilTroca" hidden role="group" aria-label="Ver a página como">
+      <span>Ver como:</span>
+      <button class="btn" type="button" data-perfil="professor" aria-pressed="false">Professor</button>
+      <button class="btn" type="button" data-perfil="estudante" aria-pressed="false">Estudante</button>
+    </div>
   </header>
 
   <aside class="filters" id="filtros" data-open="false" aria-label="Filtros">
@@ -362,14 +377,14 @@ dialog.editor::backdrop { background: rgba(10, 14, 20, .55); }
     <div class="fgroup">
       <label class="opt"><input type="checkbox" id="semAnuladas" checked> Ocultar questões anuladas</label>
     </div>
-    <div class="fgroup">
+    <div class="fgroup so-prof">
       <span class="label">Edições</span>
       <label class="opt"><input type="checkbox" id="soEditadas"> Só questões editadas <span class="n" id="nEditadas">0</span></label>
       <p class="ed-estado" id="edEstado">Edições salvas neste navegador.</p>
       <button class="btn sec" id="baixarEdicoes" type="button">Baixar edições (JSON)</button>
       <button class="btn pri" id="novaQuestao" type="button">+ Nova questão</button>
     </div>
-    <details class="fgroup" data-grupo="f-manut" id="grupoManut" hidden><summary class="label">Manutenção do banco<span class="nsel"></span></summary>
+    <details class="fgroup so-prof" data-grupo="f-manut" id="grupoManut" hidden><summary class="label">Manutenção do banco<span class="nsel"></span></summary>
       <div class="manut">
         <p class="ed-estado">Abre uma sessão do Claude na nuvem que faz o trabalho e republica esta página. Você recebe um aviso no celular quando terminar.</p>
         <button class="btn sec" type="button" data-disparar="atualizar">Atualizar dados</button>
@@ -386,7 +401,7 @@ dialog.editor::backdrop { background: rgba(10, 14, 20, .55); }
   <main>
     <div class="summary" id="resumo" aria-live="polite"></div>
     <section class="painel-nota" id="painelNota" hidden aria-live="polite"></section>
-    <section class="painel-nota" id="painelProva" hidden aria-label="Montar prova">
+    <section class="painel-nota so-prof" id="painelProva" hidden aria-label="Montar prova">
       <div class="topo"><h2>Montar prova</h2><button class="btn" type="button" id="fecharProva">Fechar</button></div>
       <label class="campo-pv">Título <input type="text" id="pvTitulo" placeholder="ex.: Simulado de Natureza – 3º ano"></label>
       <ol class="pv-lista" id="pvLista"></ol>
@@ -560,6 +575,24 @@ dialog.editor::backdrop { background: rgba(10, 14, 20, .55); }
   let lingua = "";  // "ingles", "espanhol" ou "" (ver as duas)
   const NOME_LINGUA = { ingles: "inglês", espanhol: "espanhol" };
   let respostas = {};  // id -> letra escolhida; "?" = só viu a resposta
+  // Perfil: "professor" (quem abre localmente, ou dono/editor da página publicada) vê
+  // comentários pedagógicos, montagem de prova e edição; "estudante" vê a página de treino.
+  // Quem só visualiza a página publicada é sempre estudante. ?estudante força a visão do aluno.
+  const PUBLICADA = !!(window.claude && typeof window.claude.use === "function");
+  const FORCAR_ESTUDANTE = /[?&]estudante\b/.test(location.search);
+  let PERFIL = "estudante";
+  const perfilSalvo = () => { try { return localStorage.getItem("banco-perfil"); } catch (e) { return null; } };
+  function definirPerfil(p, salvar) {
+    PERFIL = p === "professor" ? "professor" : "estudante";
+    document.body.classList.toggle("perfil-estudante", PERFIL === "estudante");
+    document.querySelectorAll("[data-perfil]").forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.perfil === PERFIL)));
+    if (salvar) { try { localStorage.setItem("banco-perfil", PERFIL); } catch (e) { /* sem armazenamento */ } }
+  }
+  function liberarTrocaDePerfil() {
+    if (FORCAR_ESTUDANTE) return;
+    $("perfilTroca").hidden = false;
+    definirPerfil(perfilSalvo() || "professor");
+  }
   let soEditadas = false;
 
   const $ = (id) => document.getElementById(id);
@@ -646,18 +679,38 @@ dialog.editor::backdrop { background: rgba(10, 14, 20, .55); }
       ? `<li class="rec-img"><figure><img src="${esc(r.url)}" alt="${esc(r.titulo)}" loading="lazy"><figcaption>${esc(r.titulo)}${r.credito ? ` · ${esc(r.credito)}` : ""}</figcaption></figure></li>`
       : `<li><span class="rec-tipo">${esc(NOME_RECURSO[r.tipo] || r.tipo)}</span> <a href="${esc(r.url)}" target="_blank" rel="noopener noreferrer">${esc(r.titulo)}</a>${r.credito ? ` <span class="rec-cred">(${esc(r.credito)})</span>` : ""}</li>`).join("")}</ul>`;
   }
+  const notaComent = (f) => `<p class="coment-nota">Comentário ${f.revisado ? "revisado por professor" : "gerado a partir de pesquisa e ainda não revisado por um professor"}${f.pesquisado_em ? ` · pesquisa de ${esc(f.pesquisado_em.split("-").reverse().join("/"))}` : ""}.</p>`;
+  const secao = (titulo, txt, extra = "", cls = "") => txt ? `<section${cls ? ` class="${cls}"` : ""}><h4>${titulo}</h4>${textoComent(txt)}${extra}</section>` : "";
+  // versão do estudante: linguagem direta, o erro dele primeiro, onde estudar mais
+  function comentEstudante(q, f) {
+    const dica = f.dica || (f.professor ? "" : f.analise);
+    if (q.tipo === "aberta") return secao("Entendendo a pergunta", f.enunciado, recursosDe(f, "enunciado"))
+      + secao("Como seria uma boa resposta", f.resposta, recursosDe(f, "resposta"), "ok")
+      + secao("Cuidado com estes deslizes", f.erros, recursosDe(f, "erros"))
+      + secao("Para a próxima", dica, recursosDe(f, "analise") + recursosDe(f, "dica"), "prox") + notaComent(f);
+    const r = respostas[q.id], letras = "ABCDE".split("").filter((L) => f.distratores && f.distratores[L]);
+    const marcouErrada = r && r !== "?" && r !== q.gabarito && f.distratores && f.distratores[r];
+    const dist = (L) => `<div class="distrator${L === r ? " sua" : ""}"><span class="bubble">${L}</span><div>${textoComent(f.distratores[L])}${recursosDe(f, L)}</div></div>`;
+    const outras = letras.filter((L) => !marcouErrada || L !== r);
+    return (marcouErrada ? `<section class="sua-resposta"><h4>Você marcou ${esc(r)}: vamos entender o que aconteceu</h4>${dist(r)}</section>` : "")
+      + secao("Entendendo a pergunta", f.enunciado, recursosDe(f, "enunciado"))
+      + (q.gabarito && !q.anulada ? secao(`Por que a resposta é ${esc(q.gabarito)}`, f.correta, recursosDe(f, "correta") + recursosDe(f, q.gabarito), "ok") : "")
+      + (outras.length ? `<details class="outras"><summary>${marcouErrada ? "E as outras alternativas?" : "Por que as outras alternativas estão erradas"}</summary>${outras.map(dist).join("")}</details>` : "")
+      + secao("Para a próxima", dica, recursosDe(f, "analise") + recursosDe(f, "dica"), "prox") + notaComent(f);
+  }
+  // versão do professor: análise, sala de aula, atualidade + o que o estudante vê
+  function comentProfessor(q, f) {
+    const p = f.professor;
+    if (!p) return comentEstudante(q, f);
+    const recP = (p.recursos || []).length ? recursosDe({ recursos: p.recursos.map((r) => ({ ...r, trecho: "p" })) }, "p") : "";
+    return `<div class="prof-bloco">`
+      + secao("Análise da questão", p.analise)
+      + secao("Como trabalhar em sala", p.em_sala)
+      + secao("Ligação com a atualidade", p.atualidades, recP)
+      + `</div><details class="visao-aluno"><summary>O que o estudante vê</summary>${comentEstudante(q, f)}</details>`;
+  }
   function htmlComentario(q, f) {
-    if (q.tipo === "aberta") return `<section><h4>O enunciado</h4>${textoComent(f.enunciado)}${recursosDe(f, "enunciado")}</section>
-      <section class="ok"><h4>Resposta comentada</h4>${textoComent(f.resposta)}${recursosDe(f, "resposta")}</section>
-      <section><h4>Erros comuns</h4>${textoComent(f.erros)}${recursosDe(f, "erros")}</section>
-      <section><h4>Análise da questão</h4>${textoComent(f.analise)}${recursosDe(f, "analise")}</section>
-      <p class="coment-nota">Comentário ${f.revisado ? "revisado" : "gerado a partir de pesquisa e ainda não revisado por um professor"}${f.pesquisado_em ? ` · pesquisa de ${esc(f.pesquisado_em.split("-").reverse().join("/"))}` : ""}.</p>`;
-    const letras = "ABCDE".split("").filter((L) => f.distratores && f.distratores[L]);
-    return `<section><h4>O enunciado</h4>${textoComent(f.enunciado)}${recursosDe(f, "enunciado")}</section>
-      ${q.gabarito && !q.anulada ? `<section class="ok"><h4>Por que ${esc(q.gabarito)} está correta</h4>${textoComent(f.correta)}${recursosDe(f, "correta")}${recursosDe(f, q.gabarito)}</section>` : ""}
-      <section><h4>Por que as outras estão erradas</h4>${letras.map((L) => `<div class="distrator"><span class="bubble">${L}</span><div>${textoComent(f.distratores[L])}${recursosDe(f, L)}</div></div>`).join("")}</section>
-      <section><h4>Análise da questão</h4>${textoComent(f.analise)}${recursosDe(f, "analise")}</section>
-      <p class="coment-nota">Comentário ${f.revisado ? "revisado" : "gerado a partir de pesquisa e ainda não revisado por um professor"}${f.pesquisado_em ? ` · pesquisa de ${esc(f.pesquisado_em.split("-").reverse().join("/"))}` : ""}.</p>`;
+    return PERFIL === "professor" ? comentProfessor(q, f) : comentEstudante(q, f);
   }
   function preencherComentarios(raiz) {
     raiz.querySelectorAll("[data-coment]").forEach((el) => {
@@ -761,11 +814,11 @@ dialog.editor::backdrop { background: rgba(10, 14, 20, .55); }
   function barraDificuldade(q) {
     const d = q.dificuldade;
     if (!d) {
-      return `<div class="dif"><div class="dif-topo"><span>Dificuldade</span></div><span class="dif-vazia">${q.gabarito_microdado ? `Sem dificuldade calculada: o gabarito publicado no caderno (${esc(q.gabarito)}) difere do registrado nos microdados do INEP (${esc(q.gabarito_microdado)}); por isso esta questão fica fora da calculadora de nota.` : q.descartada_da_nota ? (q.anulada ? "Sem dificuldade calculada: questão anulada" : "Sem dificuldade calculada: o INEP descartou esta questão do cálculo da nota por um problema estatístico") + (q.motivo_descarte ? " (motivo oficial: " + esc(q.motivo_descarte) + ")" : "") + "." : q.propria ? "Questão própria: a dificuldade será estimada quando houver respostas suficientes de alunos." : "Sem dados de dificuldade."}</span></div>`;
+      return `<div class="dif dif-sem"><div class="dif-topo"><span>Dificuldade</span></div><span class="dif-vazia">${q.gabarito_microdado ? `Sem dificuldade calculada: o gabarito publicado no caderno (${esc(q.gabarito)}) difere do registrado nos microdados do INEP (${esc(q.gabarito_microdado)}); por isso esta questão fica fora da calculadora de nota.` : q.descartada_da_nota ? (q.anulada ? "Sem dificuldade calculada: questão anulada" : "Sem dificuldade calculada: o INEP descartou esta questão do cálculo da nota por um problema estatístico") + (q.motivo_descarte ? " (motivo oficial: " + esc(q.motivo_descarte) + ")" : "") + "." : q.propria ? "Questão própria: a dificuldade será estimada quando houver respostas suficientes de alunos." : "Sem dados de dificuldade."}</span></div>`;
     }
     const e = ESCALAS[q.area];
     if (!d.nivel || !e) {
-      return `<div class="dif"><div class="dif-topo"><span>Dificuldade</span></div><span class="dif-vazia">Ainda não calibrada: poucas questões desta área no banco.</span></div>`;
+      return `<div class="dif dif-sem"><div class="dif-topo"><span>Dificuldade</span></div><span class="dif-vazia">Ainda não calibrada: poucas questões desta área no banco.</span></div>`;
     }
     const pos = Math.max(0, Math.min(100, d.posicao * 100));
     const titulo = `Escala de ${q.area}, calibrada com ${e.n} questões do banco: de ${e.min} (mais fácil) a ${e.max} pontos (mais difícil), em 7 faixas iguais.${e.fora_da_escala ? ` ${e.fora_da_escala} questão(ões) extrema(s) ficaram de fora do cálculo dos limites.` : ""}`;
@@ -866,7 +919,7 @@ dialog.editor::backdrop { background: rgba(10, 14, 20, .55); }
       ${base}
       ${corpo}
       ${aberta ? (resolvida ? htmlRespostaEsperada(q) : "") : `<ol class="alts" aria-label="Alternativas">${alts}</ol>`}
-      ${(resolvida || q.anulada) && q.comentario ? `<details class="coment" data-coment="${esc(q.id)}" open><summary>Comentários da questão</summary><div class="coment-corpo">Carregando…</div></details>` : ""}
+      ${(resolvida || q.anulada || PERFIL === "professor") && q.comentario ? `<details class="coment" data-coment="${esc(q.id)}"${resolvida || q.anulada ? " open" : ""}><summary>${PERFIL === "professor" ? "Comentários da questão" : "Entenda a questão"}</summary><div class="coment-corpo">Carregando…</div></details>` : ""}
       <div class="actions">${q.anulada ? '<span class="feedback">Questão anulada: sem resposta oficial.</span>' : resolvida ? fb + ' <button class="btn" type="button" data-refazer="' + esc(q.id) + '">Refazer</button>' : '<button class="btn" type="button" data-ver="' + esc(q.id) + '">' + (aberta ? "Ver resposta esperada" : "Mostrar resposta") + '</button>'}${botaoProva(q)}${botoesEdicao(q)}</div>
     </article>`;
   }
@@ -944,7 +997,7 @@ dialog.editor::backdrop { background: rgba(10, 14, 20, .55); }
     const acertos = r.filter(([q, l]) => q.gabarito === l).length;
     $("resumo").innerHTML = `<span><strong>${total}</strong> ${total === 1 ? "questão encontrada" : "questões encontradas"}</span>` +
       (r.length ? `<span>Suas respostas: <strong>${acertos}</strong> acerto${acertos === 1 ? "" : "s"} em <strong>${r.length}</strong></span>` : "") +
-      `<button class="btn" type="button" id="abrirProva">Prova (${MONT.questoes.length})</button>` +
+      `<button class="btn so-prof" type="button" id="abrirProva">Prova (${MONT.questoes.length})</button>` +
       `<button class="btn" type="button" id="calcNota"${r.length ? "" : " disabled title=\"Responda pelo menos uma questão\""}>Calcular minha nota</button>`;
     if (!$("painelNota").hidden) calcularNota();
     try { localStorage.setItem("banco-enem-respostas", JSON.stringify(respostas)); } catch (e) { /* sem armazenamento */ }
@@ -1147,7 +1200,7 @@ dialog.editor::backdrop { background: rgba(10, 14, 20, .55); }
     });
   }
   function botoesEdicao(q) {
-    if (!ED.podeEditar) return "";
+    if (!ED.podeEditar || PERFIL !== "professor") return "";
     return `<span style="flex:1"></span><button class="btn sec" type="button" data-editar="${esc(q.id)}">Editar questão</button>`
       + (alvosImagem(q.id).length && ED.podeImagem ? `<button class="btn sec" type="button" data-editar-img="${esc(q.id)}">Editar imagem</button>` : "");
   }
@@ -1721,6 +1774,7 @@ dialog.editor::backdrop { background: rgba(10, 14, 20, .55); }
   const salvarMont = () => { try { localStorage.setItem(CHAVE_MONT, JSON.stringify(MONT)); } catch (e) { /* sem armazenamento */ } };
   const estadoProva = (t) => { $("pvEstado").textContent = t; };
   function botaoProva(q) {
+    if (PERFIL !== "professor") return "";
     const na = MONT.questoes.includes(q.id);
     return `<button class="btn${na ? " na-prova" : ""}" type="button" data-prova="${esc(q.id)}" aria-pressed="${na}">${na ? "✓ Na prova" : "+ Prova"}</button>`;
   }
@@ -2171,6 +2225,7 @@ dialog.editor::backdrop { background: rgba(10, 14, 20, .55); }
     let pode = null;
     try { pode = user ? await user.canEdit() : null; } catch (e) { pode = null; }
     ED.db = db; ED.modo = "nuvem"; ED.podeEditar = pode !== false;
+    if (pode === true) liberarTrocaDePerfil();  // quem só visualiza continua estudante
     ED.assets = await window.claude.use("assets");
     ED.podeImagem = !!ED.assets;
     ED.downloads = await window.claude.use("downloads");
@@ -2213,6 +2268,15 @@ dialog.editor::backdrop { background: rgba(10, 14, 20, .55); }
   sincronizarProprias();
   aplicarEdicoes();
   try { respostas = JSON.parse(localStorage.getItem("banco-enem-respostas") || "{}") || {}; } catch (e) { respostas = {}; }
+  definirPerfil("estudante");
+  if (!PUBLICADA) liberarTrocaDePerfil();
+  $("perfilTroca").addEventListener("click", (e) => {
+    const b = e.target.closest("[data-perfil]");
+    if (!b || b.dataset.perfil === PERFIL) return;
+    definirPerfil(b.dataset.perfil, true);
+    if (PERFIL === "estudante") $("painelProva").hidden = true;
+    render();
+  });
   render();
   iniciarNuvem().catch(() => { /* segue com as edições locais */ });
 })();

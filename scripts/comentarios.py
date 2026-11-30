@@ -33,6 +33,16 @@ ficam em data/privado/comentarios/ (fora do git). Questão aberta troca
   "resposta": "resposta comentada (o que uma resposta completa precisa ter)",
   "erros":    "erros e confusões comuns"
 e os recursos usam trecho enunciado | resposta | erros | analise.
+
+Formato com dois perfis (estudante e professor): os textos acima são escritos
+PARA O ESTUDANTE (linguagem direta, positiva, apontando onde estudar), e
+"analise" dá lugar a
+  "dica":      "o que levar para a próxima questão (estudante)",
+  "professor": {"analise": "objetivo, o que facilita e o que dificulta",
+                "em_sala": "como trabalhar a questão em aula",
+                "atualidades": "ligação com fatos e debates atuais",
+                "recursos": [{"titulo", "url", "tipo", "credito"?}]}
+Fichas sem "professor" (formato antigo) continuam válidas.
 """
 from __future__ import annotations
 
@@ -45,7 +55,7 @@ from pathlib import Path
 RAIZ = Path(__file__).resolve().parent.parent
 PASTA = RAIZ / "data" / "enem" / "comentarios"
 TIPOS = {"comentario", "video", "artigo", "wikipedia", "imagem", "dados", "apostila", "simulador"}
-TRECHOS = {"enunciado", "correta", "analise", "resposta", "erros", *"ABCDE"}
+TRECHOS = {"enunciado", "correta", "analise", "resposta", "erros", "dica", *"ABCDE"}
 PRIVADO = RAIZ / "data" / "privado"
 RE_LINK = re.compile(r"\[([^\]]+)\]\(([^)\s]+)\)")
 
@@ -75,7 +85,13 @@ def validar(nome: str, fichas: dict) -> list[str]:
             erros.append(f"{onde}: questão não existe")
             continue
         aberta = q.get("tipo") == "aberta"
-        for campo in ("enunciado", "resposta", "erros", "analise") if aberta else ("enunciado", "correta", "analise"):
+        prof = f.get("professor")
+        fim = "dica" if prof is not None else "analise"
+        if prof is not None:
+            for campo in ("analise", "em_sala", "atualidades"):
+                if not (prof.get(campo) or "").strip():
+                    erros.append(f"{onde}: falta 'professor.{campo}'")
+        for campo in ("enunciado", "resposta", "erros", fim) if aberta else ("enunciado", "correta", fim):
             if not (f.get(campo) or "").strip():
                 erros.append(f"{onde}: falta '{campo}'")
         if aberta:
@@ -87,11 +103,17 @@ def validar(nome: str, fichas: dict) -> list[str]:
         dist = f.get("distratores") or {}
         if set(dist) != esperadas or not all((v or "").strip() for v in dist.values()):
             erros.append(f"{onde}: distratores devem ser {sorted(esperadas)}, vieram {sorted(dist)}")
-        textos = [f.get(k, "") for k in ("enunciado", "correta", "resposta", "erros", "analise")] + list(dist.values())
+        textos = [f.get(k, "") for k in ("enunciado", "correta", "resposta", "erros", "analise", "dica")] + list(dist.values())
+        textos += [(prof or {}).get(k, "") for k in ("analise", "em_sala", "atualidades")]
         for t in textos:
             for _, url in RE_LINK.findall(t or ""):
                 if not url.startswith("https://"):
                     erros.append(f"{onde}: link sem https: {url}")
+        for r in (prof or {}).get("recursos") or []:
+            if not str(r.get("url", "")).startswith("https://"):
+                erros.append(f"{onde}: recurso do professor sem https: {r.get('url')}")
+            if r.get("tipo") not in TIPOS:
+                erros.append(f"{onde}: tipo de recurso inválido: {r.get('tipo')}")
         for r in f.get("recursos") or []:
             if not str(r.get("url", "")).startswith("https://"):
                 erros.append(f"{onde}: recurso sem https: {r.get('url')}")
@@ -119,7 +141,7 @@ def gerar_js(nome: str, fichas: dict, pasta: Path = PASTA) -> Path:
         else:
             ano, prova = nome.split("_", 1)
             qid = f"{ano}-{prova.replace('_', '-')}-Q{int(num):03d}" + (f"-{lingua}" if lingua else "")
-        por_id[qid] = {k: f[k] for k in ("enunciado", "correta", "distratores", "resposta", "erros", "analise", "recursos", "pesquisado_em", "revisado") if k in f}
+        por_id[qid] = {k: f[k] for k in ("enunciado", "correta", "distratores", "resposta", "erros", "analise", "dica", "professor", "recursos", "pesquisado_em", "revisado") if k in f}
     destino = pasta / f"{nome}.js"
     corpo = json.dumps(por_id, ensure_ascii=False, separators=(",", ":")).replace("<", "\\u003c")
     destino.write_text("// Gerado por scripts/comentarios.py: não editar.\n"
