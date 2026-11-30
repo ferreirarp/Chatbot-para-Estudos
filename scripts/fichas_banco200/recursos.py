@@ -143,6 +143,17 @@ R = {
     "fapesp_pasto": ("Manejo adequado transforma pastagens degradadas em reservatórios de carbono (Agência FAPESP, 2026)", "https://agencia.fapesp.br/manejo-adequado-transforma-pastagens-degradadas-em-reservatorios-de-carbono/59417", "artigo"),
     "isotopos_c": ("Isótopos de carbono", W + "Is%C3%B3topos_de_carbono", "wikipedia"),
     "carbono13": ("Carbono-13", W + "Carbono-13", "wikipedia"),
+    "evolucao_aplicada": ("Evolução aplicada (inclui a anemia falciforme e a vantagem do heterozigoto)", W + "Evolu%C3%A7%C3%A3o_aplicada", "wikipedia"),
+    "teste_pezinho": ("Teste do pezinho", W + "Teste_do_pezinho", "wikipedia"),
+    "vacina_hpv": ("Vacina contra o HPV", W + "Vacina_contra_o_HPV", "wikipedia"),
+    "hpv": ("Vírus do papiloma humano (HPV)", W + "V%C3%ADrus_do_papiloma_humano", "wikipedia"),
+    "cancer_cervical": ("Câncer cervical (do colo do útero)", W + "C%C3%A2ncer_cervical", "wikipedia"),
+    "diabetes2": ("Diabetes mellitus tipo 2", W + "Diabetes_mellitus_tipo_2", "wikipedia"),
+    "contracepcao": ("Contracepção (métodos e proteção contra IST)", W + "Contracep%C3%A7%C3%A3o", "wikipedia"),
+    "pilula": ("Pílula contraceptiva oral combinada", W + "P%C3%ADlula_contraceptiva_oral_combinada", "wikipedia"),
+    "peixe_leao": ("Peixe-leão (espécie invasora no Atlântico)", W + "Peixe-le%C3%A3o-comum", "wikipedia"),
+    "din_pop": ("Dinâmica populacional (crescimento logístico)", W + "Din%C3%A2mica_populacional", "wikipedia"),
+    "peixe_leao_rn": ("Estudo da Ufersa indica reprodução de peixe-leão no litoral do RN (Correio Braziliense)", "https://www.correiobraziliense.com.br/cbradar/estudo-da-ufersa-indica-reproducao-de-peixe-leao-no-litoral-do-rn-com-204-exemplares/", "artigo"),
 }
 
 

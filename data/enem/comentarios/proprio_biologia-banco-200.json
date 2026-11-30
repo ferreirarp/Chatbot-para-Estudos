@@ -5024,5 +5024,1185 @@
   },
   "pesquisado_em": "2026-11-30",
   "revisado": false
+ },
+ "101": {
+  "enunciado": "Os dois membros do casal têm **traço falciforme**: cada um tem um alelo normal e um alterado. A pergunta: qual a chance de o filho ter a **doença**?",
+  "correta": "Chamando o alelo normal de **A** e o alterado de **S**, os dois pais são **AS**. Cada um passa A ou S, com a mesma chance. O quadro fica:\n\n- AA: 1/4 (sem o alelo)\n- AS: 2/4 = 1/2 (traço)\n- **SS: 1/4 (doença)**\n\nA chance de doença é **25%**. Resposta **D**.",
+  "distratores": {
+   "A": "Os pais têm o alelo alterado; então existe chance, sim, de o filho receber dois alelos S.",
+   "B": "12,5% (1/8) aparece em problemas com mais de um evento; aqui é um único filho.",
+   "C": "50% é a chance de o filho ter o **traço** (AS), não a doença (SS).",
+   "E": "Para ter 100% de chance, os dois pais teriam de ser SS."
+  },
+  "dica": "Monte sempre o **quadro de Punnett** e leia com atenção se a pergunta é sobre a **doença** ou sobre o **traço**.",
+  "recursos": [
+   {
+    "titulo": "Genética mendeliana (as leis de Mendel)",
+    "url": "https://pt.wikipedia.org/wiki/Gen%C3%A9tica_mendeliana",
+    "tipo": "wikipedia",
+    "trecho": "correta"
+   },
+   {
+    "titulo": "Teste do pezinho",
+    "url": "https://pt.wikipedia.org/wiki/Teste_do_pezinho",
+    "tipo": "wikipedia",
+    "trecho": "dica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Hereditariedade e diversidade da vida",
+    "topico": "Princípios básicos que regem a transmissão de características hereditárias",
+    "subtopico": "Herança autossômica recessiva: doença falciforme"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** aplicar a 1ª Lei de Mendel a uma doença humana.\n\n**O que facilita:** cruzamento clássico Aa × Aa.\n\n**O que dificulta:** C (traço × doença).",
+   "em_sala": "Discuta o aconselhamento genético: casais com traço podem saber disso por exame de sangue. Aborde com cuidado, sem estigmatizar, já que alguns alunos podem ter o traço ou a doença na família.",
+   "atualidades": "A doença falciforme é uma das doenças genéticas mais comuns no Brasil e é diagnosticada no teste do pezinho, oferecido gratuitamente pelo SUS.",
+   "recursos": [
+    {
+     "titulo": "Teste do pezinho",
+     "url": "https://pt.wikipedia.org/wiki/Teste_do_pezinho",
+     "tipo": "wikipedia"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-11-30",
+  "revisado": false
+ },
+ "102": {
+  "enunciado": "Na doença falciforme, **um único nucleotídeo** é trocado no gene da beta-globina, o que troca **um aminoácido** da hemoglobina. Com pouco oxigênio, a hemoglobina alterada se agrupa e deforma as hemácias. Qual sequência liga o gene ao sintoma?",
+  "correta": "O caminho é o da informação genética:\n\n**DNA alterado** → **RNA mensageiro alterado** → **um aminoácido trocado** na proteína → **hemoglobina que forma longas fibras** (polimeriza) com pouco oxigênio → **hemácia em forma de foice**, que entope vasos e causa dor.\n\nResposta **A**.",
+  "distratores": {
+   "B": "A doença é **genética**, não causada por vírus.",
+   "C": "Falta de ferro causa outro tipo de anemia (ferropriva), com hemácias pequenas, não em foice.",
+   "D": "Hemácias maduras **não têm núcleo** e não passam genes aos filhos. A mutação é herdada pelos **gametas**.",
+   "E": "Não há cromossomo a mais; a mudança é **num único gene**."
+  },
+  "dica": "Para ligar gene e sintoma, siga a ordem: **DNA → RNA → proteína → característica**.",
+  "recursos": [
+   {
+    "titulo": "Evolução aplicada (inclui a anemia falciforme e a vantagem do heterozigoto)",
+    "url": "https://pt.wikipedia.org/wiki/Evolu%C3%A7%C3%A3o_aplicada",
+    "tipo": "wikipedia",
+    "trecho": "dica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Moléculas, células e tecidos",
+    "topico": "Síntese proteica",
+    "subtopico": "Mutação pontual e hemoglobina S"
+   },
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Hereditariedade e diversidade da vida",
+    "topico": "Mutações gênicas e cromossômicas",
+    "subtopico": "Mutação pontual"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** relacionar mutação, proteína e fenótipo.\n\n**O que facilita:** A segue o dogma central.\n\n**O que dificulta:** C confunde dois tipos de anemia.",
+   "em_sala": "Use a tabela do código genético: mostre a troca GAG → GTG (ácido glutâmico → valina) e peça que os alunos expliquem por que uma \"letra\" faz tanta diferença.",
+   "atualidades": "A doença falciforme foi uma das primeiras doenças em que se identificou a mudança molecular exata na proteína (anos 1950). Hoje há terapias genéticas aprovadas em alguns países.",
+   "recursos": [
+    {
+     "titulo": "Evolução aplicada (inclui a anemia falciforme e a vantagem do heterozigoto)",
+     "url": "https://pt.wikipedia.org/wiki/Evolu%C3%A7%C3%A3o_aplicada",
+     "tipo": "wikipedia"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-11-30",
+  "revisado": false
+ },
+ "103": {
+  "enunciado": "A doença falciforme é **mais frequente em pessoas negras** no Brasil. Qual é a explicação biológica e histórica?",
+  "correta": "Na **África**, onde a **malária** é comum, quem tem o **traço** (AS) fica **mais protegido** contra formas graves de malária. Por isso o alelo S foi mantido em frequência alta nessas populações, pela **seleção natural** (a chamada vantagem do heterozigoto). O **tráfico de pessoas escravizadas** trouxe esse alelo para o Brasil. Resposta **C**.",
+  "distratores": {
+   "A": "A doença é **genética**: não é causada pelo clima nem pelo sol.",
+   "B": "A mutação não \"surge de novo\" a cada geração; ela é **herdada**.",
+   "D": "Cor da pele e hemoglobina são determinadas por **genes diferentes**.",
+   "E": "A doença **não é contagiosa**."
+  },
+  "dica": "Quando um alelo prejudicial é comum numa região, pergunte: **ele traz alguma vantagem naquele ambiente?**",
+  "recursos": [
+   {
+    "titulo": "Seleção natural",
+    "url": "https://pt.wikipedia.org/wiki/Sele%C3%A7%C3%A3o_natural",
+    "tipo": "wikipedia",
+    "trecho": "correta"
+   },
+   {
+    "titulo": "Evolução aplicada (inclui a anemia falciforme e a vantagem do heterozigoto)",
+    "url": "https://pt.wikipedia.org/wiki/Evolu%C3%A7%C3%A3o_aplicada",
+    "tipo": "wikipedia",
+    "trecho": "dica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Origem e evolução da vida",
+    "topico": "Teoria sintética da evolução",
+    "subtopico": "Vantagem do heterozigoto e malária"
+   },
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Hereditariedade e diversidade da vida",
+    "topico": "Aspectos genéticos da formação e manutenção da diversidade biológica",
+    "subtopico": "Frequência do alelo S em populações"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** explicar a distribuição de um alelo por seleção natural e história.\n\n**O que facilita:** C traz os dois fatores.\n\n**O que dificulta:** D reflete a confusão entre genes diferentes.",
+   "em_sala": "Trate o tema com cuidado: deixe claro que a doença não é \"de raça\", e sim ligada à história de populações. Conecte com História (tráfico de pessoas escravizadas) e com a ideia de que raça não é uma categoria biológica válida para humanos.",
+   "atualidades": "A doença falciforme faz parte da Política Nacional de Saúde Integral da População Negra, que reconhece desigualdades de acesso à saúde.",
+   "recursos": [
+    {
+     "titulo": "Seleção natural",
+     "url": "https://pt.wikipedia.org/wiki/Sele%C3%A7%C3%A3o_natural",
+     "tipo": "wikipedia"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-11-30",
+  "revisado": false
+ },
+ "104": {
+  "enunciado": "A tabela traz duas estimativas diferentes para a doença no Brasil: **1 em 1.000** nascidos vivos (dado de 2011) e **3,75 em 10.000** (2014–2020), que dá cerca de **1 em 2.700**. Como interpretar essa diferença?",
+  "correta": "As duas estimativas vêm de **períodos e métodos diferentes**. Isso é comum em dados de saúde: cobertura do teste, forma de registro e população estudada mudam com o tempo. Por isso, **todo dado precisa vir com fonte e período**. Resposta **E**.",
+  "distratores": {
+   "A": "A doença não desapareceu; o teste do pezinho **diagnostica**, mas não cura nem evita a doença.",
+   "B": "Números diferentes não provam que uma fonte é falsa; podem refletir métodos diferentes.",
+   "C": "As taxas **não** são iguais: 1/1.000 é bem maior que 3,75/10.000 (≈ 1/2.667).",
+   "D": "A mutação continua sendo **herdada**."
+  },
+  "dica": "Antes de comparar dois números, confira **de onde vêm** e **de quando são**.",
+  "recursos": [
+   {
+    "titulo": "Teste do pezinho",
+    "url": "https://pt.wikipedia.org/wiki/Teste_do_pezinho",
+    "tipo": "wikipedia",
+    "trecho": "dica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Origem e evolução da vida",
+    "topico": "A biologia como ciência: história, métodos, técnicas e experimentação",
+    "subtopico": "Leitura crítica de dados epidemiológicos"
+   },
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Qualidade de vida das populações humanas",
+    "topico": "Indicadores sociais, ambientais e econômicos",
+    "subtopico": "Incidência de doenças genéticas"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** ler criticamente dados de fontes diferentes.\n\n**O que facilita:** E é a interpretação cautelosa.\n\n**O que dificulta:** C exige converter as taxas.",
+   "em_sala": "Peça que os alunos convertam as duas taxas para \"1 em quantos\" e discutam possíveis motivos da diferença. Ótimo para treinar leitura crítica de dados.",
+   "atualidades": "Divergências entre estimativas oficiais são comuns em saúde pública. Saber explicá-las (em vez de concluir que \"alguém está mentindo\") é uma habilidade importante contra a desinformação.",
+   "recursos": [
+    {
+     "titulo": "Teste do pezinho",
+     "url": "https://pt.wikipedia.org/wiki/Teste_do_pezinho",
+     "tipo": "wikipedia"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-11-30",
+  "revisado": false
+ },
+ "105": {
+  "enunciado": "O **teste do pezinho** diagnostica a doença falciforme logo depois do nascimento. Por que isso reduz as mortes?",
+  "correta": "O teste **não cura** a doença, mas permite **começar cedo** o acompanhamento: vacinas extras, antibióticos preventivos, orientação à família sobre sinais de alerta e acompanhamento em serviços especializados. Isso **previne complicações** graves, principalmente nos primeiros anos de vida. Resposta **B**.",
+  "distratores": {
+   "A": "O teste diagnostica; ele não retira alelos das células.",
+   "C": "O teste não muda os genes que a pessoa vai passar aos filhos.",
+   "D": "O teste não troca a hemoglobina da criança.",
+   "E": "O diagnóstico é justamente o que **encaminha** a criança para o acompanhamento."
+  },
+  "dica": "Diagnóstico precoce não é cura: é a chance de **cuidar antes** das complicações.",
+  "recursos": [
+   {
+    "titulo": "Teste do pezinho",
+    "url": "https://pt.wikipedia.org/wiki/Teste_do_pezinho",
+    "tipo": "wikipedia",
+    "trecho": "correta"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Qualidade de vida das populações humanas",
+    "topico": "Principais doenças que afetam a população brasileira: caracterização, prevenção e profilaxia",
+    "subtopico": "Triagem neonatal e prevenção de complicações"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** reconhecer o papel da triagem neonatal.\n\n**O que facilita:** B é a única coerente.\n\n**O que dificulta:** pouco.",
+   "em_sala": "Pergunte quem sabe o que é o teste do pezinho e se fez (a maioria fez sem saber). Liste com a turma as doenças que ele detecta.",
+   "atualidades": "O teste do pezinho é gratuito no SUS e teve sua lista de doenças ampliada por lei em 2021, com implantação gradual.",
+   "recursos": [
+    {
+     "titulo": "Teste do pezinho",
+     "url": "https://pt.wikipedia.org/wiki/Teste_do_pezinho",
+     "tipo": "wikipedia"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-11-30",
+  "revisado": false
+ },
+ "106": {
+  "enunciado": "O Nordeste tem **20,76** casos de câncer do colo do útero por 100 mil mulheres. A OMS considera a doença eliminada como problema de saúde pública abaixo de **4** por 100 mil. Quanto a taxa precisaria cair?",
+  "correta": "Divida a meta pela taxa atual: 4 ÷ 20,76 ≈ **0,19**. Ou seja, a taxa precisaria chegar a **menos de 1/5** (20%) do valor atual. Resposta **B**.",
+  "distratores": {
+   "A": "Metade seria cerca de 10,4, ainda bem acima de 4.",
+   "C": "Reduzir **em** 4 (de 20,76 para 16,76) é bem diferente de reduzir **para** 4.",
+   "D": "Um terço seria cerca de 6,9, ainda acima de 4.",
+   "E": "\"Eliminar como problema de saúde pública\" não significa zero casos; significa ficar abaixo de 4 por 100 mil."
+  },
+  "dica": "Atenção às palavras \"**em**\" e \"**para**\": reduzir **em** 4 é diferente de reduzir **para** 4.",
+  "recursos": [
+   {
+    "titulo": "Câncer cervical (do colo do útero)",
+    "url": "https://pt.wikipedia.org/wiki/C%C3%A2ncer_cervical",
+    "tipo": "wikipedia",
+    "trecho": "dica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Qualidade de vida das populações humanas",
+    "topico": "Indicadores sociais, ambientais e econômicos",
+    "subtopico": "Taxas de incidência e metas de eliminação"
+   },
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Qualidade de vida das populações humanas",
+    "topico": "Principais doenças que afetam a população brasileira: caracterização, prevenção e profilaxia",
+    "subtopico": "Câncer do colo do útero"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** comparar taxas e metas com proporções.\n\n**O que facilita:** conta simples.\n\n**O que dificulta:** C (\"em\" × \"para\") e E (eliminar ≠ zero).",
+   "em_sala": "Peça que os alunos calculem a redução necessária para cada região da tabela e comparem. Discuta por que o Norte e o Nordeste têm taxas maiores.",
+   "atualidades": "A OMS lançou em 2020 a estratégia global para eliminar o câncer do colo do útero, com metas de vacinação, rastreamento e tratamento. O Brasil aderiu com o Pacto Nacional pelo Câncer do Colo do Útero.",
+   "recursos": [
+    {
+     "titulo": "Câncer cervical (do colo do útero)",
+     "url": "https://pt.wikipedia.org/wiki/C%C3%A2ncer_cervical",
+     "tipo": "wikipedia"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-11-30",
+  "revisado": false
+ },
+ "107": {
+  "enunciado": "O HPV de alto risco produz proteínas que **desligam os \"freios\"** da célula, as proteínas que param a divisão quando o DNA está danificado. Como isso leva ao câncer?",
+  "correta": "A célula tem sistemas que **param a divisão** quando o DNA está com problemas, para dar tempo de consertar ou, se não der, para a célula morrer. Sem esses \"freios\", células com **DNA danificado continuam se dividindo** e **acumulam mutações**. Com o tempo, isso pode gerar um tumor. Resposta **E**.",
+  "distratores": {
+   "A": "O câncer é o **contrário**: as células se dividem demais, não param.",
+   "B": "O vírus não destrói o núcleo de todas as células.",
+   "C": "Um vírus não transforma uma célula humana em bactéria.",
+   "D": "Células do colo do útero não passam a fazer meiose; o câncer envolve divisão **descontrolada** por mitose."
+  },
+  "dica": "Câncer = **divisão celular sem controle**. Sempre que algo \"tira os freios\" do ciclo celular, pense nisso.",
+  "recursos": [
+   {
+    "titulo": "Vírus do papiloma humano (HPV)",
+    "url": "https://pt.wikipedia.org/wiki/V%C3%ADrus_do_papiloma_humano",
+    "tipo": "wikipedia",
+    "trecho": "correta"
+   },
+   {
+    "titulo": "Câncer cervical (do colo do útero)",
+    "url": "https://pt.wikipedia.org/wiki/C%C3%A2ncer_cervical",
+    "tipo": "wikipedia",
+    "trecho": "dica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Moléculas, células e tecidos",
+    "topico": "Divisão celular",
+    "subtopico": "Controle do ciclo celular e câncer"
+   },
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Hereditariedade e diversidade da vida",
+    "topico": "Neoplasias e a influência de fatores ambientais",
+    "subtopico": "HPV e câncer"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** relacionar controle do ciclo celular e câncer.\n\n**O que facilita:** a metáfora dos \"freios\".\n\n**O que dificulta:** A inverte a relação.",
+   "em_sala": "Use a analogia do carro: genes que aceleram a divisão (pedal) e genes que freiam (freio). O HPV \"corta o freio\". Peça que os alunos desenhem o ciclo celular com os pontos de checagem.",
+   "atualidades": "O câncer do colo do útero é um dos poucos cânceres que pode ser praticamente eliminado com vacinação e rastreamento, porque tem uma causa conhecida (o HPV).",
+   "recursos": [
+    {
+     "titulo": "Vírus do papiloma humano (HPV)",
+     "url": "https://pt.wikipedia.org/wiki/V%C3%ADrus_do_papiloma_humano",
+     "tipo": "wikipedia"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-11-30",
+  "revisado": false
+ },
+ "108": {
+  "enunciado": "A vacina contra o HPV é dada principalmente entre **9 e 14 anos**. Por que nessa idade?",
+  "correta": "O HPV é transmitido principalmente por **contato sexual**. A vacina é **preventiva**: funciona melhor quando aplicada **antes** de a pessoa ter contato com o vírus, ou seja, antes do início da vida sexual. Além disso, nessa idade a resposta imune à vacina é muito boa. Resposta **A**.",
+  "distratores": {
+   "B": "O HPV infecta pessoas de todas as idades, principalmente depois do início da vida sexual.",
+   "C": "A vacina **previne**; ela não trata câncer.",
+   "D": "Adultos respondem a vacinas; a faixa etária é escolhida para vacinar **antes** da exposição.",
+   "E": "No Brasil, a vacina é oferecida para **meninas e meninos**."
+  },
+  "dica": "Vacina preventiva funciona melhor **antes** do contato com o micróbio. Lembre disso para escolher a idade ideal.",
+  "recursos": [
+   {
+    "titulo": "Vacina contra o HPV",
+    "url": "https://pt.wikipedia.org/wiki/Vacina_contra_o_HPV",
+    "tipo": "wikipedia",
+    "trecho": "correta"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Hereditariedade e diversidade da vida",
+    "topico": "Antígenos e anticorpos",
+    "subtopico": "Vacinação preventiva contra o HPV"
+   },
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Qualidade de vida das populações humanas",
+    "topico": "Doenças sexualmente transmissíveis",
+    "subtopico": "HPV como IST"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** justificar a faixa etária de uma vacina preventiva.\n\n**O que facilita:** A é a explicação padrão.\n\n**O que dificulta:** E pode atrair quem não sabe que meninos também se vacinam.",
+   "em_sala": "Tema sensível: trate com naturalidade e respeito. Explique que a vacina protege contra cânceres em homens e mulheres. Se possível, articule com a equipe de saúde da escola.",
+   "atualidades": "A vacina contra o HPV é oferecida pelo SUS para meninas e meninos de 9 a 14 anos. A cobertura ainda está abaixo da meta em muitos municípios.",
+   "recursos": [
+    {
+     "titulo": "Vacina contra o HPV",
+     "url": "https://pt.wikipedia.org/wiki/Vacina_contra_o_HPV",
+     "tipo": "wikipedia"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-11-30",
+  "revisado": false
+ },
+ "109": {
+  "enunciado": "Em 2026, o Ministério da Saúde passou a usar o **teste de DNA-HPV** como principal forma de rastreamento, no lugar do exame citopatológico (Papanicolau). Qual a diferença?",
+  "correta": "O **Papanicolau** olha as células ao microscópio e encontra **alterações que já aconteceram**. O **teste de DNA-HPV** procura o **material genético do vírus**, ou seja, a **causa**, muitas vezes **antes** de as células se alterarem. Assim, dá para acompanhar mais cedo quem tem o vírus de alto risco. Resposta **C**.",
+  "distratores": {
+   "A": "O teste usa células coletadas do colo do útero, não sangue.",
+   "B": "O objetivo é justamente detectar **cedo**, não em estágio avançado.",
+   "D": "Quem tem resultado positivo precisa de **acompanhamento**.",
+   "E": "Fazer um teste não protege ninguém do vírus; a proteção vem da vacina."
+  },
+  "dica": "Exame que procura a **causa** (o vírus) pode avisar **antes** de um exame que procura a **consequência** (células alteradas).",
+  "recursos": [
+   {
+    "titulo": "Vírus do papiloma humano (HPV)",
+    "url": "https://pt.wikipedia.org/wiki/V%C3%ADrus_do_papiloma_humano",
+    "tipo": "wikipedia",
+    "trecho": "correta"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Origem e evolução da vida",
+    "topico": "A biologia como ciência: história, métodos, técnicas e experimentação",
+    "subtopico": "Diagnóstico molecular (DNA-HPV) × citopatológico"
+   },
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Qualidade de vida das populações humanas",
+    "topico": "Principais doenças que afetam a população brasileira: caracterização, prevenção e profilaxia",
+    "subtopico": "Rastreamento do câncer do colo do útero"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** comparar métodos diagnósticos.\n\n**O que facilita:** C descreve a detecção do material genético.\n\n**O que dificulta:** conhecer os dois exames.",
+   "em_sala": "Peça que os alunos expliquem a diferença com uma analogia (alarme de fumaça × ver o incêndio). Liga com PCR e testes moleculares vistos em outras questões.",
+   "atualidades": "A troca do Papanicolau pelo teste de DNA-HPV segue recomendação da OMS e está sendo implantada gradualmente no SUS a partir de 2026.",
+   "recursos": [
+    {
+     "titulo": "Vírus do papiloma humano (HPV)",
+     "url": "https://pt.wikipedia.org/wiki/V%C3%ADrus_do_papiloma_humano",
+     "tipo": "wikipedia"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-11-30",
+  "revisado": false
+ },
+ "110": {
+  "enunciado": "As regiões **Norte e Nordeste** têm taxas maiores que a média nacional, mesmo com vacina e rastreamento gratuitos no SUS. Qual proposta tem mais potencial para reduzir essa desigualdade?",
+  "correta": "O problema é de **acesso**: é preciso **ampliar a vacinação** (para prevenir), o **rastreamento** (para achar cedo quem já tem o vírus ou lesões) e o **tratamento das lesões** (para evitar que virem câncer) **nessas regiões**. As três ações se complementam. Resposta **D**.",
+  "distratores": {
+   "A": "O câncer do colo do útero é causado pelo HPV, não pelo sol.",
+   "B": "Concentrar serviços onde já há mais médicos **aumentaria** a desigualdade.",
+   "C": "A vacina não protege quem **já** está infectada; por isso o rastreamento continua necessário.",
+   "E": "Antibióticos **não agem contra vírus** como o HPV."
+  },
+  "dica": "Quando a questão falar em **desigualdade regional**, procure a proposta que leva o serviço **para onde ele falta**.",
+  "recursos": [
+   {
+    "titulo": "Câncer cervical (do colo do útero)",
+    "url": "https://pt.wikipedia.org/wiki/C%C3%A2ncer_cervical",
+    "tipo": "wikipedia",
+    "trecho": "correta"
+   },
+   {
+    "titulo": "Vacina contra o HPV",
+    "url": "https://pt.wikipedia.org/wiki/Vacina_contra_o_HPV",
+    "tipo": "wikipedia",
+    "trecho": "dica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Qualidade de vida das populações humanas",
+    "topico": "Principais doenças que afetam a população brasileira: caracterização, prevenção e profilaxia",
+    "subtopico": "Prevenção do câncer do colo do útero"
+   },
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Qualidade de vida das populações humanas",
+    "topico": "Indicadores sociais, ambientais e econômicos",
+    "subtopico": "Desigualdade regional em saúde"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** propor intervenção de saúde coletiva coerente com os dados.\n\n**O que facilita:** D combina as três frentes.\n\n**O que dificulta:** C parece economizar recursos.",
+   "em_sala": "Proponha que os alunos pesquisem a cobertura vacinal contra o HPV no próprio município e criem uma campanha de conscientização para a escola.",
+   "atualidades": "A estimativa do INCA para 2026–2028 prevê aumento de casos em relação ao triênio anterior, o que reforça a urgência de ampliar vacinação e rastreamento.",
+   "recursos": [
+    {
+     "titulo": "Câncer cervical (do colo do útero)",
+     "url": "https://pt.wikipedia.org/wiki/C%C3%A2ncer_cervical",
+     "tipo": "wikipedia"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-11-30",
+  "revisado": false
+ },
+ "111": {
+  "enunciado": "Uma manchete disse: \"o diabetes cresceu **135%** em 18 anos\". A tabela mostra **5,5%** em 2006 e **12,9%** em 2024. A manchete está certa?",
+  "correta": "Calcule o **aumento relativo**: (12,9 − 5,5) ÷ 5,5 = 7,4 ÷ 5,5 ≈ **1,35**, ou seja, **135%**. A manchete está **correta**. Resposta **A**.\n\nCuidado com a diferença: o aumento foi de **7,4 pontos percentuais** (12,9 − 5,5), o que corresponde a um aumento **relativo** de 135%.",
+  "distratores": {
+   "B": "7,4 é a diferença em **pontos percentuais**, não a porcentagem de aumento. São medidas diferentes, e as duas podem estar certas ao mesmo tempo.",
+   "C": "Aumentar 135% não quer dizer que 135% dos adultos têm diabetes. O aumento é **sobre o valor inicial** (5,5%).",
+   "D": "12,9 não é 135 vezes 5,5; é cerca de **2,35 vezes**.",
+   "E": "A proporção **aumentou** de 5,5% para 12,9%."
+  },
+  "dica": "Diferença entre **pontos percentuais** (subtração) e **aumento percentual** (divisão pelo valor inicial) aparece muito no ENEM. Treine as duas contas.",
+  "recursos": [
+   {
+    "titulo": "Diabetes mellitus tipo 2",
+    "url": "https://pt.wikipedia.org/wiki/Diabetes_mellitus_tipo_2",
+    "tipo": "wikipedia",
+    "trecho": "dica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Qualidade de vida das populações humanas",
+    "topico": "Indicadores sociais, ambientais e econômicos",
+    "subtopico": "Pontos percentuais × variação percentual"
+   },
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Qualidade de vida das populações humanas",
+    "topico": "Principais doenças que afetam a população brasileira: caracterização, prevenção e profilaxia",
+    "subtopico": "Diabetes no Brasil"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** calcular variação percentual e distingui-la de pontos percentuais.\n\n**O que facilita:** os dados estão na tabela.\n\n**O que dificulta:** B é uma confusão muito comum, inclusive na imprensa.",
+   "em_sala": "Dê três manchetes com números (inventadas) e peça que os alunos verifiquem se são \"pontos percentuais\" ou \"porcentagem\". Funciona muito bem para letramento em dados.",
+   "atualidades": "O Vigitel é o principal inquérito sobre fatores de risco de doenças crônicas nas capitais brasileiras, realizado pelo Ministério da Saúde desde 2006.",
+   "recursos": [
+    {
+     "titulo": "Diabetes mellitus tipo 2",
+     "url": "https://pt.wikipedia.org/wiki/Diabetes_mellitus_tipo_2",
+     "tipo": "wikipedia"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-11-30",
+  "revisado": false
+ },
+ "112": {
+  "enunciado": "No **diabetes tipo 2**, as células **respondem mal à insulina**. Qual é a consequência direta?",
+  "correta": "A **insulina** funciona como uma \"chave\" que ajuda a glicose a **entrar nas células**. Se as células respondem mal a ela (resistência à insulina), a glicose **entra com dificuldade** e **se acumula no sangue** (hiperglicemia). Resposta **C**.",
+  "distratores": {
+   "A": "O problema do diabetes é glicose **alta** no sangue, não baixa.",
+   "B": "Quem produz insulina é o **pâncreas**; os músculos não passam a produzi-la.",
+   "D": "O excesso de glicose não destrói as hemácias dessa forma.",
+   "E": "O fígado não converte toda a glicose em proteína."
+  },
+  "dica": "Insulina = **chave** que abre a porta da célula para a glicose. Sem a chave funcionando, a glicose fica **do lado de fora**, no sangue.",
+  "recursos": [
+   {
+    "titulo": "Diabetes mellitus tipo 2",
+    "url": "https://pt.wikipedia.org/wiki/Diabetes_mellitus_tipo_2",
+    "tipo": "wikipedia",
+    "trecho": "correta"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Identidade dos seres vivos",
+    "topico": "Embriologia, anatomia e fisiologia humana",
+    "subtopico": "Insulina e regulação da glicemia"
+   },
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Qualidade de vida das populações humanas",
+    "topico": "Principais doenças que afetam a população brasileira: caracterização, prevenção e profilaxia",
+    "subtopico": "Diabetes tipo 2"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** relacionar resistência à insulina e hiperglicemia.\n\n**O que facilita:** a analogia da chave.\n\n**O que dificulta:** A inverte a consequência.",
+   "em_sala": "Desenhe o caminho da glicose: alimento → sangue → (insulina) → célula. Marque onde está o problema no diabetes tipo 1 (falta insulina) e no tipo 2 (células não respondem).",
+   "atualidades": "O diabetes é uma das principais causas de cegueira, insuficiência renal e amputações no Brasil. Alimentação e atividade física são as principais formas de prevenção do tipo 2.",
+   "recursos": [
+    {
+     "titulo": "Diabetes mellitus tipo 2",
+     "url": "https://pt.wikipedia.org/wiki/Diabetes_mellitus_tipo_2",
+     "tipo": "wikipedia"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-11-30",
+  "revisado": false
+ },
+ "113": {
+  "enunciado": "O Ministério da Saúde disse que o aumento do diabetes **também reflete mais diagnósticos**. Por que essa ressalva é importante, considerando como o Vigitel coleta os dados?",
+  "correta": "O Vigitel pergunta, **por telefone**, se a pessoa **já recebeu diagnóstico médico** de diabetes. Se hoje mais gente faz exames, mais pessoas **descobrem** que têm diabetes, e o número sobe mesmo que a doença não tenha aumentado na mesma proporção. Resposta **D**.",
+  "distratores": {
+   "A": "O Vigitel é feito por telefone; não mede a glicose no sangue.",
+   "B": "O Vigitel entrevista adultos das capitais por telefone, não pacientes internados.",
+   "C": "O diagnóstico de diabetes é feito por médicos, com exames de sangue.",
+   "E": "A ressalva **limita** a interpretação, mas não prova que a doença deixou de aumentar."
+  },
+  "dica": "Sempre pergunte **como o dado foi coletado**. Isso muda o que ele pode (e não pode) dizer.",
+  "recursos": [
+   {
+    "titulo": "Diabetes mellitus tipo 2",
+    "url": "https://pt.wikipedia.org/wiki/Diabetes_mellitus_tipo_2",
+    "tipo": "wikipedia",
+    "trecho": "dica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Origem e evolução da vida",
+    "topico": "A biologia como ciência: história, métodos, técnicas e experimentação",
+    "subtopico": "Limites de inquéritos baseados em autorrelato"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** reconhecer limitações de métodos de pesquisa.\n\n**O que facilita:** o enunciado descreve o método.\n\n**O que dificulta:** E exagera o alcance da ressalva.",
+   "em_sala": "Faça um mini-inquérito anônimo na turma (por exemplo, sobre horas de sono) e discuta as limitações: autorrelato, quem respondeu, quem não respondeu.",
+   "atualidades": "Pesquisas por telefone enfrentam um desafio atual: cada vez menos pessoas atendem ligações de números desconhecidos, o que pode afetar quem participa da amostra.",
+   "recursos": [
+    {
+     "titulo": "Diabetes mellitus tipo 2",
+     "url": "https://pt.wikipedia.org/wiki/Diabetes_mellitus_tipo_2",
+     "tipo": "wikipedia"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-11-30",
+  "revisado": false
+ },
+ "114": {
+  "enunciado": "A **obesidade** e o **diabetes** aumentaram no mesmo período. Qual é a interpretação mais adequada?",
+  "correta": "Os dados mostram uma **associação**: as duas coisas cresceram juntas. Isso é **coerente** com o que se sabe pela fisiologia (o excesso de gordura aumenta a resistência à insulina). Mas uma tabela com médias da população **não prova sozinha** que uma coisa causa a outra. Para isso, são necessários outros tipos de estudo. Resposta **B**.",
+  "distratores": {
+   "A": "Nem toda pessoa com obesidade terá diabetes. A obesidade **aumenta o risco**.",
+   "C": "O diabetes não é a causa da obesidade em todos os casos; a relação mais conhecida é no sentido contrário.",
+   "D": "Há, sim, relação biológica bem conhecida entre obesidade e diabetes tipo 2.",
+   "E": "A tabela não mostra que a hipertensão causa as outras duas condições."
+  },
+  "dica": "Duas coisas que crescem juntas estão **associadas**. Para dizer que uma **causa** a outra, é preciso mais evidência.",
+  "recursos": [
+   {
+    "titulo": "Diabetes mellitus tipo 2",
+    "url": "https://pt.wikipedia.org/wiki/Diabetes_mellitus_tipo_2",
+    "tipo": "wikipedia",
+    "trecho": "correta"
+   },
+   {
+    "titulo": "Caso Wakefield (a fraude que ligou vacina a autismo)",
+    "url": "https://pt.wikipedia.org/wiki/Caso_Wakefield",
+    "tipo": "wikipedia",
+    "trecho": "dica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Origem e evolução da vida",
+    "topico": "A biologia como ciência: história, métodos, técnicas e experimentação",
+    "subtopico": "Correlação × causalidade"
+   },
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Qualidade de vida das populações humanas",
+    "topico": "Aspectos sociais da biologia: uso indevido de drogas; gravidez na adolescência; obesidade",
+    "subtopico": "Obesidade e diabetes"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** distinguir associação de causalidade em dados populacionais.\n\n**O que facilita:** B é equilibrada.\n\n**O que dificulta:** A generaliza a associação para indivíduos.",
+   "em_sala": "Retome a questão sobre a vacina e o autismo (correlação no tempo, sem causa). Mostre que aqui há associação **e** mecanismo plausível, mas a tabela, sozinha, ainda não prova a causa.",
+   "atualidades": "O Ministério da Saúde destaca a obesidade como um dos principais fatores de risco para doenças crônicas, e os dados do Vigitel mostram que cerca de um quarto dos adultos das capitais tem obesidade.",
+   "recursos": [
+    {
+     "titulo": "Diabetes mellitus tipo 2",
+     "url": "https://pt.wikipedia.org/wiki/Diabetes_mellitus_tipo_2",
+     "tipo": "wikipedia"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-11-30",
+  "revisado": false
+ },
+ "115": {
+  "enunciado": "A atividade física no **tempo livre** aumentou, mas a feita no **deslocamento** (a pé ou de bicicleta) diminuiu. Qual proposta coletiva é coerente com esses dados?",
+  "correta": "Se menos pessoas se deslocam a pé ou de bicicleta, uma boa política é **tornar isso mais fácil e seguro**: **calçadas** boas, **ciclovias** e **transporte público** (que costuma envolver caminhada). A proposta mexe no **ambiente da cidade**, não só nas escolhas individuais. Resposta **E**.",
+  "distratores": {
+   "A": "Proibir bicicletas **reduziria** ainda mais o deslocamento ativo.",
+   "B": "Desestimular a caminhada vai contra o objetivo de aumentar a atividade física.",
+   "C": "Academias particulares atendem quem pode pagar e não resolvem o deslocamento diário.",
+   "D": "Mais estacionamento **incentiva** o uso do carro."
+  },
+  "dica": "Propostas de **alcance coletivo** costumam mudar o **ambiente** (cidade, escola, serviços), e não só pedir que cada pessoa mude sozinha.",
+  "recursos": [
+   {
+    "titulo": "Diabetes mellitus tipo 2",
+    "url": "https://pt.wikipedia.org/wiki/Diabetes_mellitus_tipo_2",
+    "tipo": "wikipedia",
+    "trecho": "dica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Qualidade de vida das populações humanas",
+    "topico": "Exercícios físicos e vida saudável",
+    "subtopico": "Deslocamento ativo e planejamento urbano"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** propor intervenção coletiva coerente com os dados.\n\n**O que facilita:** E é a única que favorece o deslocamento ativo.\n\n**O que dificulta:** C pode parecer positiva.",
+   "em_sala": "Peça que os alunos mapeiem o caminho de casa até a escola: há calçada? Ciclovia? Onde é perigoso? O resultado pode virar uma carta à prefeitura.",
+   "atualidades": "Cidades que investem em ciclovias e calçadas costumam registrar aumento do deslocamento ativo. O tema conecta saúde, mobilidade urbana e clima.",
+   "recursos": [
+    {
+     "titulo": "Diabetes mellitus tipo 2",
+     "url": "https://pt.wikipedia.org/wiki/Diabetes_mellitus_tipo_2",
+     "tipo": "wikipedia"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-11-30",
+  "revisado": false
+ },
+ "116": {
+  "enunciado": "A tabela mostra a taxa de fecundidade de adolescentes de **15 a 19 anos**: **81** por mil em 2000 e **41,6** por mil em 2023. O que aconteceu?",
+  "correta": "A queda foi de 81 − 41,6 = 39,4. Em relação ao valor inicial: 39,4 ÷ 81 ≈ **0,49**, ou seja, **cerca de 49%**. A taxa **caiu quase pela metade**. Resposta **E**.",
+  "distratores": {
+   "A": "A taxa **caiu**, não aumentou.",
+   "B": "De 81 para 41,6 não é estabilidade.",
+   "C": "10% de queda levaria a cerca de 73; a queda foi muito maior.",
+   "D": "2,1 é a taxa de **10 a 14 anos**, outra linha da tabela."
+  },
+  "dica": "Em tabelas com várias linhas, confira se você está lendo **a linha certa** antes de calcular.",
+  "recursos": [
+   {
+    "titulo": "Contracepção (métodos e proteção contra IST)",
+    "url": "https://pt.wikipedia.org/wiki/Contracep%C3%A7%C3%A3o",
+    "tipo": "wikipedia",
+    "trecho": "dica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Qualidade de vida das populações humanas",
+    "topico": "Aspectos sociais da biologia: uso indevido de drogas; gravidez na adolescência; obesidade",
+    "subtopico": "Fecundidade na adolescência: tendência"
+   },
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Qualidade de vida das populações humanas",
+    "topico": "Indicadores sociais, ambientais e econômicos",
+    "subtopico": "Leitura de indicadores"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** calcular variação percentual com dados de saúde.\n\n**O que facilita:** números claros.\n\n**O que dificulta:** D mistura as linhas da tabela.",
+   "em_sala": "Tema sensível. Trabalhe os dados com foco em saúde e direitos, sem julgamentos. Lembre a turma de que gravidez abaixo de 14 anos envolve, por lei, violência sexual; se o assunto surgir, oriente sobre a rede de proteção (Conselho Tutelar, Disque 100).",
+   "atualidades": "A queda da fecundidade adolescente no Brasil é atribuída a vários fatores, como maior escolaridade e acesso a métodos contraceptivos, mas as taxas continuam desiguais entre regiões e grupos sociais.",
+   "recursos": [
+    {
+     "titulo": "Contracepção (métodos e proteção contra IST)",
+     "url": "https://pt.wikipedia.org/wiki/Contracep%C3%A7%C3%A3o",
+     "tipo": "wikipedia"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-11-30",
+  "revisado": false
+ },
+ "117": {
+  "enunciado": "A **pílula anticoncepcional combinada** tem versões sintéticas de estrogênio e progesterona. Como ela evita a gravidez?",
+  "correta": "Os hormônios da pílula \"avisam\" o cérebro de que não é preciso estimular os ovários. Com isso, a **hipófise** produz menos **FSH e LH**, os hormônios que levam o folículo a amadurecer e o óvulo a ser liberado. **Sem ovulação**, não há gravidez. Resposta **B**.",
+  "distratores": {
+   "A": "Matar espermatozoides é a ação dos **espermicidas**, outro método.",
+   "C": "A pílula não destrói óvulos; ela impede que sejam liberados.",
+   "D": "O efeito é reversível: ao parar a pílula, o ciclo volta.",
+   "E": "Bloquear as tubas é o que faz a **laqueadura**, um método cirúrgico."
+  },
+  "dica": "Associe: **pílula** → age nos **hormônios** (impede a ovulação); **preservativo** → **barreira**; **laqueadura/vasectomia** → **cirurgia**.",
+  "recursos": [
+   {
+    "titulo": "Pílula contraceptiva oral combinada",
+    "url": "https://pt.wikipedia.org/wiki/P%C3%ADlula_contraceptiva_oral_combinada",
+    "tipo": "wikipedia",
+    "trecho": "correta"
+   },
+   {
+    "titulo": "Contracepção (métodos e proteção contra IST)",
+    "url": "https://pt.wikipedia.org/wiki/Contracep%C3%A7%C3%A3o",
+    "tipo": "wikipedia",
+    "trecho": "dica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Identidade dos seres vivos",
+    "topico": "Embriologia, anatomia e fisiologia humana",
+    "subtopico": "Controle hormonal do ciclo menstrual e pílula"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** relacionar contracepção hormonal e controle do ciclo.\n\n**O que facilita:** B nomeia os hormônios.\n\n**O que dificulta:** conhecer o eixo hipófise-ovário.",
+   "em_sala": "Desenhe o eixo hipófise → ovário → útero e mostre onde age a pílula. Trate o tema com linguagem técnica e respeitosa; deixe espaço para perguntas anônimas (caixinha de dúvidas).",
+   "atualidades": "Os métodos contraceptivos, incluindo a pílula, o DIU e os preservativos, são oferecidos gratuitamente pelo SUS.",
+   "recursos": [
+    {
+     "titulo": "Contracepção (métodos e proteção contra IST)",
+     "url": "https://pt.wikipedia.org/wiki/Contracep%C3%A7%C3%A3o",
+     "tipo": "wikipedia"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-11-30",
+  "revisado": false
+ },
+ "118": {
+  "enunciado": "Qual método, usado corretamente, reduz **ao mesmo tempo** o risco de **gravidez** e de **infecções sexualmente transmissíveis (IST)**?",
+  "correta": "O **preservativo** (masculino ou feminino) é uma **barreira física**: impede o contato com espermatozoides **e** com vírus e bactérias. É o único da lista que faz as duas coisas. Resposta **D**.",
+  "distratores": {
+   "A": "A pílula previne a gravidez, mas **não protege contra IST**.",
+   "B": "O DIU previne a gravidez, mas **não protege contra IST**.",
+   "C": "A tabelinha é pouco eficaz contra gravidez e **não protege contra IST**.",
+   "E": "O coito interrompido falha muito para gravidez e **não protege contra IST**."
+  },
+  "dica": "Para proteger contra **IST**, é preciso uma **barreira**. Só o preservativo faz isso.",
+  "recursos": [
+   {
+    "titulo": "Contracepção (métodos e proteção contra IST)",
+    "url": "https://pt.wikipedia.org/wiki/Contracep%C3%A7%C3%A3o",
+    "tipo": "wikipedia",
+    "trecho": "correta"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Qualidade de vida das populações humanas",
+    "topico": "Doenças sexualmente transmissíveis",
+    "subtopico": "Preservativo: proteção dupla"
+   },
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Qualidade de vida das populações humanas",
+    "topico": "Aspectos sociais da biologia: uso indevido de drogas; gravidez na adolescência; obesidade",
+    "subtopico": "Métodos contraceptivos"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** identificar o método de dupla proteção.\n\n**O que facilita:** dado clássico.\n\n**O que dificulta:** pouco.",
+   "em_sala": "Monte uma tabela com os métodos: como agem, eficácia, protegem contra IST? Use linguagem técnica e respeitosa e, se possível, convide a equipe de saúde da família.",
+   "atualidades": "O preservativo é distribuído gratuitamente nas unidades de saúde. A sífilis, uma IST prevenível com preservativo, teve aumento expressivo de casos no Brasil na última década.",
+   "recursos": [
+    {
+     "titulo": "Contracepção (métodos e proteção contra IST)",
+     "url": "https://pt.wikipedia.org/wiki/Contracep%C3%A7%C3%A3o",
+     "tipo": "wikipedia"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-11-30",
+  "revisado": false
+ },
+ "119": {
+  "enunciado": "A **tabelinha** supõe que a ovulação acontece por volta do **14º dia** de um ciclo de 28 dias. Por que ela é especialmente pouco confiável para adolescentes?",
+  "correta": "Nos primeiros anos depois da **primeira menstruação (menarca)**, os ciclos costumam ser **irregulares**: a duração muda de um mês para o outro. Sem saber quando vem a ovulação, não dá para calcular os dias \"seguros\". Resposta **A**.",
+  "distratores": {
+   "B": "Adolescentes **podem ovular**; por isso podem engravidar.",
+   "C": "Os espermatozoides podem sobreviver **alguns dias** no corpo feminino.",
+   "D": "A ovulação não acontece no primeiro dia da menstruação.",
+   "E": "A questão não é a quantidade de estrogênio, e sim a irregularidade dos ciclos."
+  },
+  "dica": "A tabelinha depende de **ciclos regulares**. Se o ciclo varia, ela falha.",
+  "recursos": [
+   {
+    "titulo": "Contracepção (métodos e proteção contra IST)",
+    "url": "https://pt.wikipedia.org/wiki/Contracep%C3%A7%C3%A3o",
+    "tipo": "wikipedia",
+    "trecho": "correta"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Identidade dos seres vivos",
+    "topico": "Embriologia, anatomia e fisiologia humana",
+    "subtopico": "Ciclo menstrual e ovulação"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** relacionar a fisiologia do ciclo a um método contraceptivo.\n\n**O que facilita:** A é a explicação direta.\n\n**O que dificulta:** C exige saber a sobrevida dos espermatozoides.",
+   "em_sala": "Mostre gráficos de ciclos de durações diferentes e peça que os alunos tentem prever o dia da ovulação. A dificuldade mostra por que o método falha.",
+   "atualidades": "Aplicativos de celular que \"calculam o período fértil\" usam a mesma lógica da tabelinha e têm as mesmas limitações quando os ciclos são irregulares.",
+   "recursos": [
+    {
+     "titulo": "Contracepção (métodos e proteção contra IST)",
+     "url": "https://pt.wikipedia.org/wiki/Contracep%C3%A7%C3%A3o",
+     "tipo": "wikipedia"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-11-30",
+  "revisado": false
+ },
+ "120": {
+  "enunciado": "Os autores do artigo calcularam as taxas **separadas por escolaridade e por região**, em vez de usar só a média nacional. Por que isso importa?",
+  "correta": "Uma **média nacional** pode esconder grandes **desigualdades**: algumas regiões ou grupos podem ter taxas muito maiores que outros. Separar os dados mostra **onde** o problema é maior e ajuda a **direcionar políticas públicas**. Resposta **C**.",
+  "distratores": {
+   "A": "A média nacional raramente é igual à de cada grupo; por isso se separa.",
+   "B": "Os dados do SINASC (registro de nascimentos) continuam sendo a base do cálculo.",
+   "D": "O objetivo de separar é justamente **ver** se há relação; e há, segundo o estudo.",
+   "E": "Para calcular a taxa é preciso contar os nascimentos."
+  },
+  "dica": "Médias são úteis, mas podem **esconder** diferenças. Quando possível, olhe os dados **por grupo**.",
+  "recursos": [
+   {
+    "titulo": "Contracepção (métodos e proteção contra IST)",
+    "url": "https://pt.wikipedia.org/wiki/Contracep%C3%A7%C3%A3o",
+    "tipo": "wikipedia",
+    "trecho": "dica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Origem e evolução da vida",
+    "topico": "A biologia como ciência: história, métodos, técnicas e experimentação",
+    "subtopico": "Estratificação de dados"
+   },
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Qualidade de vida das populações humanas",
+    "topico": "Indicadores sociais, ambientais e econômicos",
+    "subtopico": "Desigualdades em indicadores de saúde"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** compreender o valor de estratificar dados.\n\n**O que facilita:** C é a justificativa padrão.\n\n**O que dificulta:** pouco.",
+   "em_sala": "Exemplo rápido: a média de nota da turma pode esconder que metade foi muito bem e metade muito mal. Peça que os alunos pensem em outros casos em que a média engana.",
+   "atualidades": "O SINASC (Sistema de Informações sobre Nascidos Vivos) é a base pública de dados sobre nascimentos no Brasil e é usado em muitas pesquisas de saúde.",
+   "recursos": [
+    {
+     "titulo": "Contracepção (métodos e proteção contra IST)",
+     "url": "https://pt.wikipedia.org/wiki/Contracep%C3%A7%C3%A3o",
+     "tipo": "wikipedia"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-11-30",
+  "revisado": false
+ },
+ "121": {
+  "enunciado": "No **Indo-Pacífico**, onde surgiu, o peixe-leão faz parte de teias alimentares antigas. No litoral brasileiro, ele se **espalha rapidamente**. Por quê?",
+  "correta": "No Brasil, o peixe-leão chegou \"de fora\": aqui **não há predadores naturais** acostumados a caçá-lo, e as **presas nativas não o reconhecem** como perigo (não evoluíram junto com ele). Sem quem o controle e com presas \"desprevenidas\", ele se multiplica rápido. Resposta **C**.",
+  "distratores": {
+   "A": "Não há base para dizer que a água daqui é mais fria nem que isso acelere a reprodução. A explicação central é ecológica: a falta de inimigos naturais.",
+   "B": "A espécie não ficou mais venenosa por mutações \"no Brasil\"; ela já chegou assim.",
+   "D": "Há, sim, peixes nativos nos recifes; eles competem com o peixe-leão e são comidos por ele.",
+   "E": "O peixe-leão é **carnívoro**; come peixes e crustáceos, não algas."
+  },
+  "dica": "Espécie invasora costuma ter sucesso por **falta de inimigos naturais** e por encontrar **presas sem defesa** no novo lugar.",
+  "recursos": [
+   {
+    "titulo": "Peixe-leão (espécie invasora no Atlântico)",
+    "url": "https://pt.wikipedia.org/wiki/Peixe-le%C3%A3o-comum",
+    "tipo": "wikipedia",
+    "trecho": "correta"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Ecologia e ciências ambientais",
+    "topico": "Interações entre os seres vivos",
+    "subtopico": "Espécies exóticas invasoras e ausência de predadores"
+   },
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Origem e evolução da vida",
+    "topico": "Teoria sintética da evolução",
+    "subtopico": "Falta de história evolutiva compartilhada"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** explicar o sucesso de uma espécie invasora por fatores ecológicos e evolutivos.\n\n**O que facilita:** C traz os dois fatores.\n\n**O que dificulta:** B mistura evolução com mudança rápida e dirigida.",
+   "em_sala": "Compare com outros invasores conhecidos (caramujo-africano, javali, coral-sol). Peça que os alunos identifiquem o padrão comum: chegada por ação humana + falta de controle natural.",
+   "atualidades": "Pesquisadores da Ufersa registraram a reprodução do peixe-leão no litoral do Rio Grande do Norte, com mais de 200 exemplares capturados entre 2022 e 2025. A espécie avança pelo litoral do Nordeste.",
+   "recursos": [
+    {
+     "titulo": "Estudo da Ufersa indica reprodução de peixe-leão no litoral do RN (Correio Braziliense)",
+     "url": "https://www.correiobraziliense.com.br/cbradar/estudo-da-ufersa-indica-reproducao-de-peixe-leao-no-litoral-do-rn-com-204-exemplares/",
+     "tipo": "artigo"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-11-30",
+  "revisado": false
+ },
+ "122": {
+  "enunciado": "Para controlar o peixe-leão, alguém propôs soltar nos recifes um **tubarão de outro oceano** que come peixes-leão. Comparada à retirada manual, essa ideia é...",
+  "correta": "**Arriscada**: o tubarão seria **outra espécie exótica**. Ele poderia comer **peixes nativos** também e virar um **novo invasor**, um problema maior que o original. Por isso, o controle mais recomendado hoje é a **remoção manual** por mergulhadores e pescadores. Resposta **D**.",
+  "distratores": {
+   "A": "O custo de um novo invasor pode ser enorme, e o tubarão não \"resolveria\" sem efeitos colaterais.",
+   "B": "As estratégias não são equivalentes: uma remove; a outra introduz um novo risco.",
+   "C": "Não há lei que dê prioridade ao controle biológico com espécies exóticas; ao contrário, introduzir espécies é muito controlado.",
+   "E": "Predadores generalistas raramente comem **só** a espécie-alvo."
+  },
+  "dica": "Para resolver um invasor, **não se cria outro invasor**. Desconfie de soluções que introduzem espécies de fora.",
+  "recursos": [
+   {
+    "titulo": "Planta exótica",
+    "url": "https://pt.wikipedia.org/wiki/Planta_ex%C3%B3tica",
+    "tipo": "wikipedia",
+    "trecho": "dica"
+   },
+   {
+    "titulo": "Peixe-leão (espécie invasora no Atlântico)",
+    "url": "https://pt.wikipedia.org/wiki/Peixe-le%C3%A3o-comum",
+    "tipo": "wikipedia",
+    "trecho": "correta"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Ecologia e ciências ambientais",
+    "topico": "Conservação da biodiversidade",
+    "subtopico": "Manejo de espécies invasoras"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** avaliar riscos de controle biológico com espécie exótica.\n\n**O que facilita:** D explica o risco.\n\n**O que dificulta:** A parece econômica.",
+   "em_sala": "Conte o caso do sapo-cururu na Austrália (introduzido para controlar pragas, virou praga). Peça que os alunos comparem com a proposta do tubarão.",
+   "atualidades": "Em vários países do Caribe, o peixe-leão passou a ser pescado e vendido como alimento, uma forma de controle que gera renda. A ideia é discutida também no Brasil.",
+   "recursos": [
+    {
+     "titulo": "Peixe-leão (espécie invasora no Atlântico)",
+     "url": "https://pt.wikipedia.org/wiki/Peixe-le%C3%A3o-comum",
+     "tipo": "wikipedia"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-11-30",
+  "revisado": false
+ },
+ "123": {
+  "enunciado": "Numa área recém-invadida, **sem predadores** e com **muitas presas**, o que se espera da população de peixes-leão nos primeiros anos?",
+  "correta": "Com muito alimento e sem inimigos, a população **cresce rápido** no começo. Mas os recursos não são infinitos: quando comida e espaço começam a faltar, o crescimento **desacelera** e a população tende a se estabilizar perto da **capacidade de suporte** do ambiente. É o crescimento **logístico** (curva em S). Resposta **B**.",
+  "distratores": {
+   "A": "Sem predadores e com presas, a população não fica parada; ela cresce.",
+   "C": "Predadores não \"estimulam\" a reprodução; sem eles, a população cresce mais.",
+   "D": "Nenhuma população cresce para sempre: falta de alimento e espaço acabam limitando.",
+   "E": "O peixe-leão consegue se reproduzir aqui, como mostram os registros."
+  },
+  "dica": "Curva em **J** = crescimento sem limite (só no começo). Curva em **S** = crescimento que **freia** com a falta de recursos. Na natureza, o S é o mais comum.",
+  "recursos": [
+   {
+    "titulo": "Dinâmica populacional (crescimento logístico)",
+    "url": "https://pt.wikipedia.org/wiki/Din%C3%A2mica_populacional",
+    "tipo": "wikipedia",
+    "trecho": "correta"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Ecologia e ciências ambientais",
+    "topico": "Dinâmica de populações",
+    "subtopico": "Crescimento logístico e capacidade de suporte"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** aplicar o modelo de crescimento logístico.\n\n**O que facilita:** B descreve a curva em S.\n\n**O que dificulta:** D (crescimento indefinido) é concepção comum.",
+   "em_sala": "Desenhe as curvas J e S no quadro e peça que os alunos marquem em qual fase está a invasão do peixe-leão no Nordeste. Use dados reais de registros como discussão.",
+   "atualidades": "Registros recentes no Rio Grande do Norte mostram que a espécie já se reproduz no litoral nordestino, o que indica uma população em fase de crescimento.",
+   "recursos": [
+    {
+     "titulo": "Dinâmica populacional (crescimento logístico)",
+     "url": "https://pt.wikipedia.org/wiki/Din%C3%A2mica_populacional",
+     "tipo": "wikipedia"
+    },
+    {
+     "titulo": "Estudo da Ufersa indica reprodução de peixe-leão no litoral do RN (Correio Braziliense)",
+     "url": "https://www.correiobraziliense.com.br/cbradar/estudo-da-ufersa-indica-reproducao-de-peixe-leao-no-litoral-do-rn-com-204-exemplares/",
+     "tipo": "artigo"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-11-30",
+  "revisado": false
+ },
+ "124": {
+  "enunciado": "Pesquisadores alertam que o peixe-leão pode afetar a **pesca artesanal** e a **segurança alimentar** de comunidades do litoral. Por quê?",
+  "correta": "O peixe-leão **come filhotes de peixes nativos**, inclusive de espécies que os pescadores capturam e vendem. Com menos filhotes, há **menos peixes adultos** no futuro, e a pesca diminui. Isso afeta a renda e a alimentação das comunidades. Resposta **E**.",
+  "distratores": {
+   "A": "O veneno fica nos espinhos e serve para **defesa**; ele não contamina a água.",
+   "B": "O peixe-leão não compete pelas iscas dos pescadores.",
+   "C": "Ao comer peixes nativos, ele **diminui** a quantidade deles, não aumenta.",
+   "D": "Danos a redes podem acontecer, mas não são o principal impacto sobre a pesca."
+  },
+  "dica": "Impacto de um predador invasor se espalha pela **cadeia alimentar**: menos presas hoje, menos peixes amanhã.",
+  "recursos": [
+   {
+    "titulo": "Peixe-leão (espécie invasora no Atlântico)",
+    "url": "https://pt.wikipedia.org/wiki/Peixe-le%C3%A3o-comum",
+    "tipo": "wikipedia",
+    "trecho": "correta"
+   },
+   {
+    "titulo": "Estudo da Ufersa indica reprodução de peixe-leão no litoral do RN (Correio Braziliense)",
+    "url": "https://www.correiobraziliense.com.br/cbradar/estudo-da-ufersa-indica-reproducao-de-peixe-leao-no-litoral-do-rn-com-204-exemplares/",
+    "tipo": "artigo",
+    "trecho": "dica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Ecologia e ciências ambientais",
+    "topico": "Interações entre os seres vivos",
+    "subtopico": "Predação por espécie invasora e impacto na pesca"
+   },
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Qualidade de vida das populações humanas",
+    "topico": "Indicadores sociais, ambientais e econômicos",
+    "subtopico": "Segurança alimentar de comunidades costeiras"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** relacionar impacto ecológico e socioeconômico.\n\n**O que facilita:** E explica pela predação.\n\n**O que dificulta:** A pode atrair pela ideia de \"veneno\".",
+   "em_sala": "Se a escola fica no litoral, peça que os alunos conversem com pescadores sobre mudanças na pesca. O conteúdo ganha rosto e realidade.",
+   "atualidades": "O avanço do peixe-leão pelo litoral do Nordeste é acompanhado por universidades e pelo ICMBio, que orientam pescadores e mergulhadores sobre como capturá-lo com segurança.",
+   "recursos": [
+    {
+     "titulo": "Estudo da Ufersa indica reprodução de peixe-leão no litoral do RN (Correio Braziliense)",
+     "url": "https://www.correiobraziliense.com.br/cbradar/estudo-da-ufersa-indica-reproducao-de-peixe-leao-no-litoral-do-rn-com-204-exemplares/",
+     "tipo": "artigo"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-11-30",
+  "revisado": false
+ },
+ "125": {
+  "enunciado": "A **foz do Rio Amazonas** funcionou por muito tempo como uma **barreira natural** para peixes de recife entre o Caribe e o Nordeste. Por que ela é uma barreira?",
+  "correta": "O Amazonas lança no mar uma quantidade enorme de **água doce** e **sedimentos** (lama). Isso **diminui a salinidade** e deixa a água **turva**, com **pouca luz**. Peixes de recife, que vivem em água salgada e clara, têm dificuldade de atravessar essa faixa. Resposta **A**.\n\nO fato de o peixe-leão ter atravessado essa barreira explica sua chegada recente ao Norte e ao Nordeste.",
+  "distratores": {
+   "B": "A foz tem água **menos** salgada, por causa da água doce do rio.",
+   "C": "Existem correntes marinhas na região; o problema é a água doce e turva.",
+   "D": "A região é equatorial; não recebe correntes polares frias.",
+   "E": "A barreira é **natural**, não uma obra humana."
+  },
+  "dica": "Barreiras para seres marinhos nem sempre são de terra: **água doce, turva ou fria** também separam populações.",
+  "recursos": [
+   {
+    "titulo": "Peixe-leão (espécie invasora no Atlântico)",
+    "url": "https://pt.wikipedia.org/wiki/Peixe-le%C3%A3o-comum",
+    "tipo": "wikipedia",
+    "trecho": "dica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Ecologia e ciências ambientais",
+    "topico": "Biogeografia",
+    "subtopico": "Barreiras biogeográficas marinhas"
+   },
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Ecologia e ciências ambientais",
+    "topico": "Fatores bióticos e abióticos",
+    "subtopico": "Salinidade e luz como fatores limitantes"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** reconhecer fatores abióticos como barreiras à dispersão.\n\n**O que facilita:** A cita salinidade e luz.\n\n**O que dificulta:** imaginar uma barreira feita de água.",
+   "em_sala": "Mostre uma imagem de satélite da foz do Amazonas, onde a pluma marrom de sedimentos avança centenas de quilômetros mar adentro. A imagem convence mais que qualquer explicação.",
+   "atualidades": "Sob a pluma do Amazonas foi descoberto, em 2016, um grande sistema de recifes, o \"Grande Sistema Recifal Amazônico\", tema de debates sobre exploração de petróleo na região.",
+   "recursos": [
+    {
+     "titulo": "Peixe-leão (espécie invasora no Atlântico)",
+     "url": "https://pt.wikipedia.org/wiki/Peixe-le%C3%A3o-comum",
+     "tipo": "wikipedia"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-11-30",
+  "revisado": false
  }
 }
