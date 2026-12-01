@@ -715,10 +715,15 @@ def _alternativas_raster(pdf, pedacos) -> dict:
         pg = pdf.pages[ip]
         topo = min(r[1] for j, r in pedacos if j == ip)
         base = max(r[3] for j, r in pedacos if j == ip)
+        # a letra tem de estar na coluna da própria questão: sem isso, uma
+        # questão de alternativas vetoriais herdava as imagens da vizinha
+        # (ENEM 2025 Q108 recebeu as alternativas da Q107)
+        esq = min(r[0] for j, r in pedacos if j == ip)
+        dir_ = max(r[2] for j, r in pedacos if j == ip)
         for c in pg.chars:
             if FONTE_ALT not in c["fontname"].lower() or c["text"] not in "ABCDE" or c["text"] in achadas:
                 continue
-            if not topo <= c["top"] <= base:
+            if not topo <= c["top"] <= base or not esq - 2 <= c["x0"] <= dir_:
                 continue
             meio = (c["top"] + c["bottom"]) / 2
             cand = [i for i in pg.images if 0 <= i["x0"] - c["x1"] <= 30 and i["top"] <= meio <= i["bottom"]]
