@@ -771,5 +771,800 @@
    "https://plataformaassaad.com.br/questao-100-caderno-azul-do-enem-2026-dia-2/",
    "https://poliedroresolve.sistemapoliedro.com.br/vestibulares/enem/2026/enem-dia-2-15-11-2026-dia-2-azul/questao-100-geral-dia-2-azul-enem-2026"
   ]
+ },
+ "101": {
+  "enunciado": "Cientistas criaram uma molécula que imita o colágeno no crescimento dos ossos. A figura divide a molécula em três regiões:\n- **I:** uma longa cadeia de carbono e hidrogênio (parte **alquílica, apolar**);\n- **II:** um trecho de aminoácidos com grupos polares, inclusive um fosfato;\n- **III:** a ponta, com grupos que têm carga ou fazem ligações de hidrogênio (guanidina, ácido carboxílico, OH).\n\nO texto diz que, **primeiro**, as moléculas se juntam por **interações apolares**, formando um tubo. Só depois outros grupos interagem com o cálcio e as células.\n\nA pergunta: que interação acontece no **início** do processo?",
+  "correta": "A pista está no próprio texto: \"inicialmente, essas moléculas se autoagrupam por **interações apolares**\". A única parte apolar da molécula é a **cadeia alquílica da região I**, que é hidrofóbica (foge da água). As caudas de várias moléculas se juntam umas às outras por **interações de van der Waals** (dipolo instantâneo–dipolo induzido), e as partes polares ficam voltadas para fora, formando o tubo. Resposta **C**.",
+  "distratores": {
+   "A": "Dipolo instantâneo–dipolo induzido é de fato uma interação apolar, mas a região II é polar (tem grupos amida e fosfato). A interação apolar acontece na região I.",
+   "B": "Interações íon-dipolo envolvem grupos com carga, que ficam nas regiões II e III e participam da **segunda** etapa (ligação ao cálcio e às células), não do início.",
+   "D": "O agrupamento é por interações intermoleculares, que são mais fracas e reversíveis. Não se formam ligações covalentes entre as moléculas.",
+   "E": "A parte alquílica (C e H) não faz ligações de hidrogênio: ela não tem H ligado a N, O ou F."
+  },
+  "dica": "\"Interação **apolar**\" + cadeia longa de **CH₂** = **van der Waals** (dispersão de London). É o mesmo princípio que faz sabão formar micelas.",
+  "recursos": [
+   {
+    "titulo": "Forças de van der Waals",
+    "url": "https://pt.wikipedia.org/wiki/For%C3%A7as_de_Van_der_Waals",
+    "tipo": "wikipedia",
+    "trecho": "correta"
+   },
+   {
+    "titulo": "Interação molecular",
+    "url": "https://pt.wikipedia.org/wiki/Intera%C3%A7%C3%A3o_molecular",
+    "tipo": "wikipedia",
+    "trecho": "E"
+   },
+   {
+    "titulo": "Resolução passo a passo da questão 101 (caderno azul)",
+    "url": "https://www.memorizevestibular.com/blog/questoes/enem-2026/dia-2-questao-101",
+    "tipo": "comentario",
+    "trecho": "analise",
+    "credito": "Memorize Vestibular"
+   },
+   {
+    "titulo": "Questão 101 resolvida e comentada (caderno azul)",
+    "url": "https://plataformaassaad.com.br/questao-101-caderno-azul-do-enem-2026-dia-2/",
+    "tipo": "comentario",
+    "trecho": "A",
+    "credito": "Plataforma Assaad"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Química",
+    "conteudo": "Materiais, suas propriedades e usos",
+    "topico": "Forças intermoleculares",
+    "subtopico": "Autoagrupamento por interações de van der Waals entre cadeias alquílicas"
+   },
+   {
+    "disciplina": "Química",
+    "conteudo": "Materiais, suas propriedades e usos",
+    "topico": "Polaridade de moléculas",
+    "subtopico": "Regiões polares e apolares numa mesma molécula (anfifílica)"
+   },
+   {
+    "disciplina": "Química",
+    "conteudo": "Compostos de Carbono",
+    "topico": "Proteínas e enzimas",
+    "subtopico": "Peptídeo sintético que imita o colágeno"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** identificar o tipo de interação intermolecular a partir da estrutura e da descrição do texto.\n\n**O que facilita:** o texto diz explicitamente \"interações apolares\".\n\n**O que dificulta:** a molécula grande assusta, e a alternativa A usa o nome correto da interação apolar (dipolo instantâneo–dipolo induzido) aplicado à região errada. É preciso olhar a figura para ver qual região é apolar.",
+   "em_sala": "Compare com micelas de sabão: desenhe as caudas apolares juntas no centro e as cabeças polares para fora. Depois peça que os alunos circulem, na molécula da questão, os grupos polares e a parte apolar.",
+   "atualidades": "Materiais \"biomiméticos\", que imitam estruturas naturais, são estudados na medicina regenerativa, por exemplo em implantes que ajudam a recuperar fraturas.",
+   "recursos": [
+    {
+     "titulo": "Forças de van der Waals",
+     "url": "https://pt.wikipedia.org/wiki/For%C3%A7as_de_Van_der_Waals",
+     "tipo": "wikipedia"
+    },
+    {
+     "titulo": "Química supramolecular",
+     "url": "https://pt.wikipedia.org/wiki/Qu%C3%ADmica_supramolecular",
+     "tipo": "wikipedia"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://www.memorizevestibular.com/blog/questoes/enem-2026/dia-2-questao-101",
+   "https://plataformaassaad.com.br/questao-101-caderno-azul-do-enem-2026-dia-2/"
+  ]
+ },
+ "102": {
+  "enunciado": "O texto apresenta o **etanol brasileiro** como alternativa aos combustíveis fósseis na **descarbonização** (redução das emissões de carbono).\n\nA pergunta: do ponto de vista ambiental, qual aspecto da produção do etanol é vantajoso?",
+  "correta": "Queimar etanol **libera CO₂**, como qualquer combustão. A diferença está na origem do carbono: a cana-de-açúcar, enquanto cresce, **retira CO₂ do ar** pela fotossíntese. O CO₂ liberado na queima volta a ser absorvido na próxima safra. O carbono **circula** entre a atmosfera e as plantas, dentro do ciclo do carbono.\n\nNos combustíveis fósseis, o carbono estava guardado no subsolo havia milhões de anos; queimá-los **acrescenta** carbono novo à atmosfera. Resposta **E**.\n\nAtenção: o balanço não é zero na prática, porque a produção usa máquinas, adubos e transporte, que também emitem gases.",
+  "distratores": {
+   "A": "A cana é uma cultura exigente em nutrientes, e o seu ciclo não é curto (a primeira colheita leva cerca de um ano ou mais).",
+   "B": "A queima da palha da cana **prejudica** o solo e os microrganismos, além de poluir o ar. Por isso ela vem sendo substituída pela colheita mecanizada.",
+   "C": "A combustão do etanol **gera CO₂**, um gás de efeito estufa. A vantagem não é \"não emitir\", e sim que o carbono é reabsorvido.",
+   "D": "A cana não é endêmica do Brasil (veio da Ásia), e monoculturas extensas afetam, sim, a fauna e a flora."
+  },
+  "dica": "Combustível renovável **emite CO₂**, mas esse carbono **já estava no ciclo** (veio do ar pela fotossíntese). Desconfie de alternativas que dizem \"não há emissão\".",
+  "recursos": [
+   {
+    "titulo": "Ciclo do carbono",
+    "url": "https://pt.wikipedia.org/wiki/Ciclo_do_carbono",
+    "tipo": "wikipedia",
+    "trecho": "correta"
+   },
+   {
+    "titulo": "Etanol como combustível no Brasil",
+    "url": "https://pt.wikipedia.org/wiki/Etanol_como_combust%C3%ADvel_no_Brasil",
+    "tipo": "wikipedia",
+    "trecho": "enunciado"
+   },
+   {
+    "titulo": "Cana-de-açúcar (inclui o processamento até o etanol)",
+    "url": "https://pt.wikipedia.org/wiki/Cana-de-a%C3%A7%C3%BAcar",
+    "tipo": "wikipedia",
+    "trecho": "A"
+   },
+   {
+    "titulo": "Questão 102 resolvida e comentada (caderno azul)",
+    "url": "https://plataformaassaad.com.br/?p=86334",
+    "tipo": "comentario",
+    "trecho": "analise",
+    "credito": "Plataforma Assaad"
+   },
+   {
+    "titulo": "ENEM 2026: vantagem ambiental da cana e do etanol (Vestibulando Web)",
+    "url": "https://www.vestibulandoweb.com.br/questoes/enem-2026-2o-dia-biologia-vantagem-ambiental-da-cana-e-do-etanol/amp/",
+    "tipo": "comentario",
+    "trecho": "C",
+    "credito": "Vestibulando Web"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Ecologia e ciências ambientais",
+    "topico": "Ciclos biogeoquímicos",
+    "subtopico": "Ciclo do carbono e balanço de CO₂ do etanol"
+   },
+   {
+    "disciplina": "Química",
+    "conteudo": "Energias Químicas no Cotidiano",
+    "topico": "Biocombustíveis",
+    "subtopico": "Etanol de cana como alternativa aos combustíveis fósseis"
+   },
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Ecologia e ciências ambientais",
+    "topico": "Problemas ambientais: mudanças climáticas, efeito estufa; desmatamento; erosão; poluição da água, do solo e do ar",
+    "subtopico": "Descarbonização da matriz de transportes"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** explicar a vantagem ambiental do biocombustível pelo ciclo do carbono.\n\n**O que facilita:** as alternativas erradas têm erros grosseiros (cana endêmica, queimada que fertiliza).\n\n**O que dificulta:** a alternativa C atrai quem acha que combustível \"verde\" não emite nada.\n\n**Para discutir:** a alternativa E apresenta o ciclo de forma idealizada; vale lembrar que a cadeia produtiva também emite gases.",
+   "em_sala": "Desenhe dois ciclos lado a lado: o do etanol (ar → cana → etanol → ar) e o da gasolina (subsolo → ar). Peça que os alunos expliquem por que só o segundo aumenta o estoque de CO₂ na atmosfera. Depois, liste as emissões \"escondidas\" do etanol (tratores, adubos, caminhões).",
+   "atualidades": "O Brasil mistura etanol anidro à gasolina vendida nos postos e tem frota grande de carros flex. O debate sobre biocombustíveis aparece em políticas de transição energética e no mercado de créditos de carbono.",
+   "recursos": [
+    {
+     "titulo": "Ciclo do carbono",
+     "url": "https://pt.wikipedia.org/wiki/Ciclo_do_carbono",
+     "tipo": "wikipedia"
+    },
+    {
+     "titulo": "Etanol como combustível no Brasil",
+     "url": "https://pt.wikipedia.org/wiki/Etanol_como_combust%C3%ADvel_no_Brasil",
+     "tipo": "wikipedia"
+    },
+    {
+     "titulo": "Cana-de-açúcar (inclui o processamento até o etanol)",
+     "url": "https://pt.wikipedia.org/wiki/Cana-de-a%C3%A7%C3%BAcar",
+     "tipo": "wikipedia"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://plataformaassaad.com.br/?p=86334",
+   "https://descomplica.com.br/gabarito-enem/questoes/2026/segundo-dia/do-ponto-de-vista-ambiental-qual-aspecto-pode-ser-considerad/",
+   "https://www.vestibulandoweb.com.br/questoes/enem-2026-2o-dia-biologia-vantagem-ambiental-da-cana-e-do-etanol/amp/"
+  ]
+ },
+ "103": {
+  "enunciado": "A figura mostra o **gene Bt**, retirado da bactéria *Bacillus thuringiensis*, sendo colocado no milho. Lado a lado: no milho **sem** o gene, a lagarta come a planta feliz; no milho **com** o gene, a lagarta morre.\n\nA pergunta: qual é a vantagem dessa técnica **para a população humana**?",
+  "correta": "O gene Bt faz a própria planta produzir uma **proteína tóxica para certas lagartas**. As lagartas que comem o milho morrem, e a lavoura perde menos plantas e espigas para a praga. Com menos perdas, colhe-se **mais milho por área**: a **produtividade aumenta**, o que significa mais alimento disponível. Resposta **B**.",
+  "distratores": {
+   "A": "O milho transgênico não diminui o custo de replantio; as sementes Bt costumam até ser mais caras, e precisam ser compradas a cada safra.",
+   "C": "As lagartas **não** são transgênicas: quem recebeu o gene foi o milho. As lagartas apenas morrem ao comer a planta.",
+   "D": "É o contrário: como a planta já se defende, a ideia é **reduzir** o uso de inseticidas contra essas lagartas.",
+   "E": "O gene Bt protege contra insetos; não muda a necessidade de nutrientes. A adubação continua a mesma."
+  },
+  "dica": "Pergunte **quem recebeu o gene** (o milho) e **o que ele passou a fazer** (produzir uma toxina contra lagartas). A vantagem vem daí: menos perdas.",
+  "recursos": [
+   {
+    "titulo": "Milho geneticamente modificado (milho Bt)",
+    "url": "https://pt.wikipedia.org/wiki/Milho_geneticamente_modificado",
+    "tipo": "wikipedia",
+    "trecho": "correta"
+   },
+   {
+    "titulo": "Resistência a pesticidas",
+    "url": "https://pt.wikipedia.org/wiki/Resist%C3%AAncia_a_pesticidas",
+    "tipo": "wikipedia",
+    "trecho": "dica"
+   },
+   {
+    "titulo": "Resolução passo a passo da questão 103 (caderno azul)",
+    "url": "https://www.memorizevestibular.com/blog/questoes/enem-2026/dia-2-questao-103",
+    "tipo": "comentario",
+    "trecho": "analise",
+    "credito": "Memorize Vestibular"
+   },
+   {
+    "titulo": "Questão 103 resolvida e comentada (caderno azul)",
+    "url": "https://plataformaassaad.com.br/questao-103-caderno-azul-do-enem-2026-dia-2/",
+    "tipo": "comentario",
+    "trecho": "D",
+    "credito": "Plataforma Assaad"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Moléculas, células e tecidos",
+    "topico": "Aplicações de biotecnologia na produção de alimentos, fármacos e componentes biológicos",
+    "subtopico": "Milho Bt: resistência a lagartas e produtividade"
+   },
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Moléculas, células e tecidos",
+    "topico": "Noções sobre células-tronco, clonagem e tecnologia do DNA recombinante",
+    "subtopico": "Transferência de gene de bactéria para planta"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** interpretar uma ilustração sobre transgenia e reconhecer o benefício agrícola.\n\n**O que facilita:** a figura é bem explícita.\n\n**O que dificulta:** a alternativa C usa o termo \"transgênicas\" para as lagartas, confundindo quem leu rápido.\n\n**Para discutir:** a questão mostra só o benefício. O uso contínuo do milho Bt seleciona lagartas resistentes, e por isso se recomendam as \"áreas de refúgio\" com milho não transgênico.",
+   "em_sala": "Debate em sala: divida a turma em grupos (agricultor, consumidor, ambientalista, pesquisador) e peça que cada um liste uma vantagem e um risco do milho Bt. Use o caso da resistência das lagartas para revisar seleção natural.",
+   "atualidades": "A maior parte do milho plantado no Brasil é transgênica. A evolução de lagartas resistentes às proteínas Bt já foi registrada no país, o que mostra que a biotecnologia também precisa de manejo.",
+   "recursos": [
+    {
+     "titulo": "Milho geneticamente modificado (milho Bt)",
+     "url": "https://pt.wikipedia.org/wiki/Milho_geneticamente_modificado",
+     "tipo": "wikipedia"
+    },
+    {
+     "titulo": "Resistência a pesticidas",
+     "url": "https://pt.wikipedia.org/wiki/Resist%C3%AAncia_a_pesticidas",
+     "tipo": "wikipedia"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://www.memorizevestibular.com/blog/questoes/enem-2026/dia-2-questao-103",
+   "https://plataformaassaad.com.br/questao-103-caderno-azul-do-enem-2026-dia-2/"
+  ]
+ },
+ "104": {
+  "enunciado": "A primeira corda de um violão tem **60 cm** de parte oscilante e, solta, toca **mi (660 Hz)**. Pressionando a corda num traste, a parte que vibra fica menor. O texto avisa: a frequência é **inversamente proporcional ao comprimento** da parte que vibra. Um quadro dá as frequências das notas.\n\nA pergunta: que nota sai quando a parte oscilante fica com **45 cm**?",
+  "correta": "Inversamente proporcional significa: **f × L = constante**.\n\n660 × 60 = f × 45 → f = 660 × 60 ÷ 45 = 660 × 4/3 = **880 Hz**.\n\nNo quadro, 880 Hz é a nota **lá** da 5ª oitava. Resposta **D**.\n\nFaz sentido: corda menor vibra mais rápido, então o som fica **mais agudo** (frequência maior que 660 Hz).",
+  "distratores": {
+   "A": "Dó aparece com 520 Hz ou 1.040 Hz no quadro; nenhuma conta correta chega a esses valores.",
+   "B": "Mi (660 Hz) é a nota da corda **solta**. Ao pressionar, a frequência muda.",
+   "C": "Sol (784 Hz) é uma nota mais aguda que mi, mas não corresponde a 45 cm.",
+   "E": "É a armadilha da proporção **direta**: 660 × 45 ÷ 60 = 495 Hz, que é o si da 4ª oitava. Mas encurtar a corda **aumenta** a frequência, não diminui."
+  },
+  "dica": "Antes de fazer a conta, preveja o sentido: corda **mais curta** → som **mais agudo** → frequência **maior**. Se o resultado deu menor, a proporção está invertida.",
+  "recursos": [
+   {
+    "titulo": "Escala diatônica (frequência e comprimento da corda)",
+    "url": "https://pt.wikipedia.org/wiki/Escala_diat%C3%B4nica",
+    "tipo": "wikipedia",
+    "trecho": "correta"
+   },
+   {
+    "titulo": "Harmônico",
+    "url": "https://pt.wikipedia.org/wiki/Harm%C3%B4nico",
+    "tipo": "wikipedia",
+    "trecho": "dica"
+   },
+   {
+    "titulo": "Questão 104 resolvida e comentada (caderno azul)",
+    "url": "https://plataformaassaad.com.br/?p=86336",
+    "tipo": "comentario",
+    "trecho": "E",
+    "credito": "Plataforma Assaad"
+   },
+   {
+    "titulo": "Questão 104 do caderno azul (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2026/segundo-dia/ao-pressionar-a-primeira-corda-de-forma-que-a-sua-parte-osci/",
+    "tipo": "comentario",
+    "trecho": "analise",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Física",
+    "conteudo": "Oscilações, ondas, óptica e radiação",
+    "topico": "Período, frequência, ciclo",
+    "subtopico": "Frequência de corda vibrante inversamente proporcional ao comprimento"
+   },
+   {
+    "disciplina": "Física",
+    "conteudo": "Oscilações, ondas, óptica e radiação",
+    "topico": "Fenômenos ondulatórios",
+    "subtopico": "Notas musicais e modo fundamental de vibração"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** aplicar uma relação de proporcionalidade inversa e ler uma tabela.\n\n**O que facilita:** o texto informa a relação de proporcionalidade, e os números dão conta exata (880 Hz está no quadro).\n\n**O que dificulta:** a alternativa E é o resultado exato de quem usa proporção direta, e 495 Hz também está no quadro, o que reforça o erro.",
+   "em_sala": "Leve um violão (ou um elástico esticado numa caixa) e mostre que, pressionando a corda, o som fica mais agudo. Depois peça que os alunos calculem onde pressionar a corda para tocar o mi uma oitava acima (L = 30 cm, metade da corda).",
+   "atualidades": "A relação entre comprimento da corda e altura do som é conhecida desde a Grécia Antiga e explica o desenho de instrumentos de corda, do berimbau ao piano.",
+   "recursos": [
+    {
+     "titulo": "Escala diatônica (frequência e comprimento da corda)",
+     "url": "https://pt.wikipedia.org/wiki/Escala_diat%C3%B4nica",
+     "tipo": "wikipedia"
+    },
+    {
+     "titulo": "Harmônico",
+     "url": "https://pt.wikipedia.org/wiki/Harm%C3%B4nico",
+     "tipo": "wikipedia"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://plataformaassaad.com.br/?p=86336",
+   "https://descomplica.com.br/gabarito-enem/questoes/2026/segundo-dia/ao-pressionar-a-primeira-corda-de-forma-que-a-sua-parte-osci/"
+  ]
+ },
+ "105": {
+  "enunciado": "O biodiesel é feito a partir de óleo vegetal, e o produto bruto sai misturado com outras substâncias. Para purificá-lo, ele é **lavado com água** três ou quatro vezes: o que se dissolve em água vai embora; o que não se dissolve fica. A figura mostra cinco componentes:\n- **I:** etanol;\n- **II:** um monoglicerídeo (cadeia longa + glicerol com dois OH);\n- **III:** glicerol (três OH);\n- **IV:** um sal de ácido graxo (sabão);\n- **V:** um éster etílico de cadeia longa.\n\nA pergunta: qual composto **sobra** depois das lavagens?",
+  "correta": "Na lavagem, saem os compostos que **se dissolvem em água**:\n- **etanol (I)** e **glicerol (III)**: pequenos e cheios de OH, fazem ligações de hidrogênio com a água;\n- **sabão (IV)**: tem uma ponta iônica que se dissolve (forma espuma);\n- **monoglicerídeo (II)**: tem dois OH e é parcialmente removido, por isso a lavagem é repetida.\n\nSobra o **éster etílico de cadeia longa (V)**, praticamente apolar e insolúvel em água. Ele é justamente o **biodiesel**. Resposta **E**.",
+  "distratores": {
+   "A": "O etanol é o reagente em excesso e se mistura com água em qualquer proporção; sai na lavagem.",
+   "B": "O monoglicerídeo tem dois grupos OH e uma parte polar; é uma impureza que as lavagens repetidas removem.",
+   "C": "O glicerol é o subproduto da reação e é muito solúvel em água, por causa dos três grupos OH.",
+   "D": "O sal de sódio do ácido graxo é um sabão: a ponta iônica o deixa solúvel (ou dispersável) em água."
+  },
+  "dica": "Na lavagem com água, **fica** o que é **apolar** (cadeia longa sem OH nem carga). E lembre: o produto que se quer purificar é o **biodiesel**, um éster.",
+  "recursos": [
+   {
+    "titulo": "Transesterificação",
+    "url": "https://pt.wikipedia.org/wiki/Transesterifica%C3%A7%C3%A3o",
+    "tipo": "wikipedia",
+    "trecho": "correta"
+   },
+   {
+    "titulo": "Glicerol",
+    "url": "https://pt.wikipedia.org/wiki/Glicerina",
+    "tipo": "wikipedia",
+    "trecho": "C"
+   },
+   {
+    "titulo": "Resolução passo a passo da questão 105 (caderno azul)",
+    "url": "https://www.memorizevestibular.com/blog/questoes/enem-2026/dia-2-questao-105",
+    "tipo": "comentario",
+    "trecho": "analise",
+    "credito": "Memorize Vestibular"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Química",
+    "conteudo": "Energias Químicas no Cotidiano",
+    "topico": "Biocombustíveis",
+    "subtopico": "Purificação do biodiesel por lavagem com água"
+   },
+   {
+    "disciplina": "Química",
+    "conteudo": "Água",
+    "topico": "Solubilidade",
+    "subtopico": "Solubilidade em água de álcoois, glicerol, sabão e ésteres"
+   },
+   {
+    "disciplina": "Química",
+    "conteudo": "Compostos de Carbono",
+    "topico": "Óleos e gorduras, sabões e detergentes sintéticos",
+    "subtopico": "Transesterificação e subprodutos"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** prever solubilidade em água a partir da estrutura (polaridade, grupos OH, carga).\n\n**O que facilita:** reconhecer que o produto desejado (biodiesel) é o éster.\n\n**O que dificulta:** o monoglicerídeo (II) tem cadeia longa e pode parecer insolúvel; é preciso pesar os dois grupos OH e entender que ele é uma impureza a ser removida.",
+   "em_sala": "Faça a demonstração: misture óleo de cozinha, álcool e um pouco de sabão em água num frasco transparente, agite e deixe separar. Peça que os alunos digam o que ficou em cada fase e por quê.",
+   "atualidades": "O biodiesel é misturado ao diesel vendido no Brasil por lei, e a mistura obrigatória vem aumentando. O glicerol que sobra da produção é aproveitado nas indústrias de cosméticos e de alimentos.",
+   "recursos": [
+    {
+     "titulo": "Transesterificação",
+     "url": "https://pt.wikipedia.org/wiki/Transesterifica%C3%A7%C3%A3o",
+     "tipo": "wikipedia"
+    },
+    {
+     "titulo": "Glicerol",
+     "url": "https://pt.wikipedia.org/wiki/Glicerina",
+     "tipo": "wikipedia"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://www.memorizevestibular.com/blog/questoes/enem-2026/dia-2-questao-105",
+   "https://www.todamateria.com.br/gabarito-enem-2026-prova-ciencias-da-natureza-correcao-extraoficial/"
+  ]
+ },
+ "106": {
+  "enunciado": "O texto lista cinco fontes de energia: hidrelétrica, nuclear, solar, termelétrica a biomassa e eólica.\n\nA pergunta pede uma fonte que cumpra **duas condições ao mesmo tempo**:\n1. ser **não renovável**;\n2. **não depender do clima** para funcionar.",
+  "correta": "Teste cada fonte nas duas condições:\n- **nuclear:** usa urânio, um minério que não se repõe na escala de tempo humana → **não renovável**; a usina funciona com sol ou chuva, de dia ou de noite → **independe do clima**. Cumpre as duas;\n- hidrelétrica, solar, eólica e biomassa são **renováveis**, e as três primeiras dependem diretamente de chuva, sol ou vento.\n\nResposta **A**.",
+  "distratores": {
+   "B": "A hidrelétrica é renovável e depende das chuvas: em secas, os reservatórios baixam e a geração cai.",
+   "C": "A solar é renovável e depende da luz do Sol: não gera à noite e gera menos em dias nublados.",
+   "D": "A biomassa é renovável (a plantação pode ser refeita). É a que menos depende do clima no dia a dia, mas falha na primeira condição.",
+   "E": "A eólica é renovável e depende do vento."
+  },
+  "dica": "Quando a pergunta tem **duas condições**, teste cada alternativa nas duas. Muitas alternativas cumprem uma só.",
+  "recursos": [
+   {
+    "titulo": "Energia nuclear",
+    "url": "https://pt.wikipedia.org/wiki/Energia_nuclear",
+    "tipo": "wikipedia",
+    "trecho": "correta"
+   },
+   {
+    "titulo": "Usina hidrelétrica (impactos ambientais)",
+    "url": "https://pt.wikipedia.org/wiki/Usina_hidrel%C3%A9trica",
+    "tipo": "wikipedia",
+    "trecho": "B"
+   },
+   {
+    "titulo": "Resolução passo a passo da questão 106 (caderno azul)",
+    "url": "https://www.memorizevestibular.com/blog/questoes/enem-2026/dia-2-questao-106",
+    "tipo": "comentario",
+    "trecho": "analise",
+    "credito": "Memorize Vestibular"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Química",
+    "conteudo": "Energias Químicas no Cotidiano",
+    "topico": "Energia nuclear",
+    "subtopico": "Fonte não renovável e independente do clima"
+   },
+   {
+    "disciplina": "Química",
+    "conteudo": "Energias Químicas no Cotidiano",
+    "topico": "Vantagens e desvantagens do uso de energia nuclear",
+    "subtopico": "Comparação com hidrelétrica, solar, eólica e biomassa"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** classificar fontes de energia quanto à renovabilidade e à dependência de condições climáticas.\n\n**O que facilita:** só uma das fontes citadas é não renovável.\n\n**O que dificulta:** quase nada; a dificuldade é ler a pergunta inteira e não parar na primeira condição.",
+   "em_sala": "Monte uma tabela com as fontes nas linhas e colunas como: renovável?, depende do clima?, emite CO₂ na operação?, gera resíduo perigoso?. A discussão sobre o lixo nuclear aparece naturalmente.",
+   "atualidades": "O Brasil tem duas usinas nucleares em operação em Angra dos Reis (RJ), e a conclusão de Angra 3 segue em debate. Em anos de seca, termelétricas e outras fontes estáveis são acionadas para compensar a queda das hidrelétricas.",
+   "recursos": [
+    {
+     "titulo": "Energia nuclear",
+     "url": "https://pt.wikipedia.org/wiki/Energia_nuclear",
+     "tipo": "wikipedia"
+    },
+    {
+     "titulo": "Usina hidrelétrica (impactos ambientais)",
+     "url": "https://pt.wikipedia.org/wiki/Usina_hidrel%C3%A9trica",
+     "tipo": "wikipedia"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://www.memorizevestibular.com/blog/questoes/enem-2026/dia-2-questao-106"
+  ]
+ },
+ "107": {
+  "enunciado": "Manguezais acumulam poluentes como **metais pesados**. São também fonte de pescado, então é importante avaliar a qualidade do ambiente para proteger quem consome esse alimento e a renda dos pescadores.\n\nA pergunta: que organismo um pesquisador deve escolher como **indicador ambiental**?",
+  "correta": "Um bom bioindicador de poluição da água deve (1) ficar **sempre no mesmo lugar**, (2) **acumular** o poluente no corpo e (3) ser fácil de coletar. O **sururu** é um molusco que vive fixo no lodo e se alimenta **filtrando a água**: passa grandes volumes de água pelo corpo e retém as partículas, junto com os metais pesados. Analisando o sururu, o pesquisador \"lê\" a contaminação daquele local. Além disso, ele é muito consumido por comunidades de pescadores. Resposta **C**.",
+  "distratores": {
+   "A": "O robalo nada por grandes áreas, entra e sai do mangue; a contaminação dele não indica com precisão a qualidade de um ponto.",
+   "B": "Aves voam e se alimentam em vários ambientes; é difícil saber de onde veio o poluente.",
+   "D": "O aratu se alimenta de folhas e insetos; não filtra a água, que é onde os metais circulam.",
+   "E": "O jacaré é grande, se desloca e é difícil de amostrar; além disso, é uma espécie protegida."
+  },
+  "dica": "Bioindicador de água: procure um organismo **fixo** e **filtrador** (mexilhões, ostras, sururu). Ele \"resume\" o que passou pela água daquele lugar.",
+  "recursos": [
+   {
+    "titulo": "Espécie indicadora (bioindicador)",
+    "url": "https://pt.wikipedia.org/wiki/Esp%C3%A9cie_indicadora",
+    "tipo": "wikipedia",
+    "trecho": "correta"
+   },
+   {
+    "titulo": "Bioacumulação",
+    "url": "https://pt.wikipedia.org/wiki/Bioacumula%C3%A7%C3%A3o",
+    "tipo": "wikipedia",
+    "trecho": "dica"
+   },
+   {
+    "titulo": "Manguezal",
+    "url": "https://pt.wikipedia.org/wiki/Manguezal",
+    "tipo": "wikipedia",
+    "trecho": "enunciado"
+   },
+   {
+    "titulo": "Resolução passo a passo da questão 107 (caderno azul)",
+    "url": "https://www.memorizevestibular.com/blog/questoes/enem-2026/dia-2-questao-107",
+    "tipo": "comentario",
+    "trecho": "analise",
+    "credito": "Memorize Vestibular"
+   },
+   {
+    "titulo": "Questão 107 resolvida e comentada (caderno azul)",
+    "url": "https://plataformaassaad.com.br/questao-107-caderno-azul-do-enem-2026-dia-2/",
+    "tipo": "comentario",
+    "trecho": "A",
+    "credito": "Plataforma Assaad"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Ecologia e ciências ambientais",
+    "topico": "Problemas ambientais: mudanças climáticas, efeito estufa; desmatamento; erosão; poluição da água, do solo e do ar",
+    "subtopico": "Bioindicadores de metais pesados em manguezais"
+   },
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Ecologia e ciências ambientais",
+    "topico": "Habitat e nicho ecológico",
+    "subtopico": "Moluscos filtradores sésseis como monitores da água"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** escolher um bioindicador adequado a partir do hábito alimentar e do modo de vida.\n\n**O que facilita:** só uma alternativa descreve um filtrador.\n\n**O que dificulta:** quem lembra de **biomagnificação** pode escolher um predador do topo da cadeia (robalo, jacaré), porque eles acumulam mais metal. Mas um bom indicador local precisa ser fixo e fácil de amostrar; predadores móveis misturam a contaminação de vários lugares.",
+   "em_sala": "Apresente as alternativas como \"candidatos\" e peça que os alunos deem notas de 0 a 2 para três critérios: fica no lugar?, acumula o poluente?, é fácil de coletar?. O sururu ganha. Depois diferencie bioacumulação de biomagnificação.",
+   "atualidades": "O sururu é alimento tradicional em Alagoas, ligado à cultura da Lagoa Mundaú. Monitorar a contaminação dos mariscos protege tanto a saúde dos consumidores quanto a renda das marisqueiras.",
+   "recursos": [
+    {
+     "titulo": "Espécie indicadora (bioindicador)",
+     "url": "https://pt.wikipedia.org/wiki/Esp%C3%A9cie_indicadora",
+     "tipo": "wikipedia"
+    },
+    {
+     "titulo": "Bioacumulação",
+     "url": "https://pt.wikipedia.org/wiki/Bioacumula%C3%A7%C3%A3o",
+     "tipo": "wikipedia"
+    },
+    {
+     "titulo": "Manguezal",
+     "url": "https://pt.wikipedia.org/wiki/Manguezal",
+     "tipo": "wikipedia"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://www.memorizevestibular.com/blog/questoes/enem-2026/dia-2-questao-107",
+   "https://plataformaassaad.com.br/questao-107-caderno-azul-do-enem-2026-dia-2/"
+  ]
+ },
+ "108": {
+  "enunciado": "O diagrama de fases da água mostra, para cada pressão (p) e temperatura (T), qual é o estado físico. As curvas vermelhas separam as regiões e se encontram num ponto (o **ponto triplo**). Os pontos A e B estão numa linha horizontal tracejada (**pressão constante**) que passa **abaixo** do ponto triplo, cruzando só a curva inferior.\n\nA pergunta: que mudança de estado acontece de A para B?",
+  "correta": "Identifique as regiões: à esquerda e em cima fica o **sólido**; à direita e embaixo, o **gás**; entre as duas curvas de cima, o **líquido**. A curva de baixo, à esquerda do ponto triplo, separa **sólido de gás**.\n\nO ponto **A** está na região do sólido (temperatura baixa). Aumentando a temperatura até **B**, a linha cruza **apenas** a curva sólido–gás, sem passar pela região do líquido. A água passa **direto de sólido para gás**: **sublimação**. Resposta **C**.\n\nIsso só acontece porque a pressão é **menor** que a do ponto triplo.",
+  "distratores": {
+   "A": "Para haver fusão, o trajeto teria de cruzar a curva sólido–líquido (a quase vertical, acima do ponto triplo).",
+   "B": "Ebulição seria cruzar a curva líquido–gás (à direita, acima do ponto triplo). Nessa pressão a água nem chega a ser líquida.",
+   "D": "Solidificação vai do líquido para o sólido; o trajeto parte do sólido e a temperatura aumenta.",
+   "E": "Condensação vai do gás para o líquido, o caminho contrário e em outra região do diagrama."
+  },
+  "dica": "No diagrama de fases, siga a linha e **conte quantas curvas ela cruza**. Abaixo do ponto triplo só existe uma curva: sólido ↔ gás.",
+  "recursos": [
+   {
+    "titulo": "Ponto triplo",
+    "url": "https://pt.wikipedia.org/wiki/Ponto_triplo",
+    "tipo": "wikipedia",
+    "trecho": "correta"
+   },
+   {
+    "titulo": "Diagrama de fase",
+    "url": "https://pt.wikipedia.org/wiki/Diagrama_de_fase",
+    "tipo": "wikipedia",
+    "trecho": "enunciado"
+   },
+   {
+    "titulo": "Sublimação",
+    "url": "https://pt.wikipedia.org/wiki/Sublima%C3%A7%C3%A3o",
+    "tipo": "wikipedia",
+    "trecho": "dica"
+   },
+   {
+    "titulo": "Resolução passo a passo da questão 108 (caderno azul)",
+    "url": "https://www.memorizevestibular.com/blog/questoes/enem-2026/dia-2-questao-108",
+    "tipo": "comentario",
+    "trecho": "analise",
+    "credito": "Memorize Vestibular"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Química",
+    "conteudo": "Materiais, suas propriedades e usos",
+    "topico": "Mudanças de estado",
+    "subtopico": "Sublimação da água abaixo da pressão do ponto triplo"
+   },
+   {
+    "disciplina": "Física",
+    "conteudo": "O calor e os fenômenos térmicos",
+    "topico": "Mudanças de estado físico e calor latente de transformação",
+    "subtopico": "Leitura de diagrama de fases"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** ler um diagrama de fases e identificar a transformação ao longo de um trajeto isobárico.\n\n**O que facilita:** o trajeto cruza uma única curva.\n\n**O que dificulta:** o diagrama não traz os nomes das regiões; o aluno precisa saber onde ficam sólido, líquido e gás. Quem imagina a água sempre passando pelo líquido tende a marcar fusão.",
+   "em_sala": "Desenhe o diagrama e peça que os alunos tracem três linhas horizontais: uma abaixo do ponto triplo, uma acima e uma na pressão de 1 atm. Em cada uma, que mudanças ocorrem ao aquecer? Use o gelo-seco (CO₂) e a liofilização como exemplos de sublimação.",
+   "atualidades": "A liofilização, usada em café solúvel, leite em pó de alta qualidade e vacinas, congela o produto e reduz a pressão para que o gelo sublime, preservando sabor e estrutura.",
+   "recursos": [
+    {
+     "titulo": "Diagrama de fase",
+     "url": "https://pt.wikipedia.org/wiki/Diagrama_de_fase",
+     "tipo": "wikipedia"
+    },
+    {
+     "titulo": "Ponto triplo",
+     "url": "https://pt.wikipedia.org/wiki/Ponto_triplo",
+     "tipo": "wikipedia"
+    },
+    {
+     "titulo": "Sublimação",
+     "url": "https://pt.wikipedia.org/wiki/Sublima%C3%A7%C3%A3o",
+     "tipo": "wikipedia"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://www.memorizevestibular.com/blog/questoes/enem-2026/dia-2-questao-108"
+  ]
+ },
+ "109": {
+  "enunciado": "Um livro de zoologia compara a seleção natural a um **júri**: ela \"atua nas possibilidades trazidas à sua presença\".\n\nA pergunta: o que são essas \"possibilidades\"?",
+  "correta": "Um júri não cria os casos que julga: ele apenas decide sobre o que é apresentado. A seleção natural também **não cria** características; ela **escolhe entre as que já existem**. Quem gera essas \"possibilidades\" são as mutações e a recombinação genética, que produzem **diferenças entre os indivíduos** de uma população. Os mais adaptados sobrevivem e se reproduzem mais. Resposta **D**.",
+  "distratores": {
+   "A": "Fluxo gênico (migração de indivíduos entre populações) pode trazer genes novos, mas não é o sentido da metáfora: as possibilidades são as **diferenças** entre os indivíduos, venham de onde vierem.",
+   "B": "\"Caracteres adquiridos\" é a ideia de Lamarck, de que mudanças feitas em vida passariam aos filhos. Isso não é aceito pela teoria da evolução atual.",
+   "C": "O hábitat é o ambiente que \"julga\" (seleciona). Ele faz o papel do júri, não das possibilidades.",
+   "E": "Viver em grupo pode ser uma característica selecionada, mas não é o que a citação descreve."
+  },
+  "dica": "Lembre a frase: **a seleção natural não cria variação, ela seleciona entre as variações existentes.** A variação vem de mutação e recombinação.",
+  "recursos": [
+   {
+    "titulo": "Seleção natural",
+    "url": "https://pt.wikipedia.org/wiki/Sele%C3%A7%C3%A3o_natural",
+    "tipo": "wikipedia",
+    "trecho": "correta"
+   },
+   {
+    "titulo": "Lamarckismo",
+    "url": "https://pt.wikipedia.org/wiki/Lamarckismo",
+    "tipo": "wikipedia",
+    "trecho": "B"
+   },
+   {
+    "titulo": "Questão 109 do caderno azul (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2026/segundo-dia/o-trecho-possibilidades-trazidas-a-sua-presenca-na-citacao-r/",
+    "tipo": "comentario",
+    "trecho": "enunciado",
+    "credito": "Descomplica"
+   },
+   {
+    "titulo": "Questão 109 resolvida e comentada (caderno azul)",
+    "url": "https://plataformaassaad.com.br/?p=86341",
+    "tipo": "comentario",
+    "trecho": "analise",
+    "credito": "Plataforma Assaad"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Origem e evolução da vida",
+    "topico": "Teoria sintética da evolução",
+    "subtopico": "Variação individual como matéria-prima da seleção natural"
+   },
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Hereditariedade e diversidade da vida",
+    "topico": "Fundamentos genéticos da evolução",
+    "subtopico": "Mutação e recombinação geram variabilidade"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** interpretar uma metáfora sobre seleção natural e identificar a variação como matéria-prima da evolução.\n\n**O que facilita:** a analogia com o júri é clara.\n\n**O que dificulta:** \"caracteres adquiridos\" e \"diferenças nos hábitats\" usam vocabulário de evolução e atraem quem não separa o papel do ambiente (selecionar) do papel da variação (ser selecionada).",
+   "em_sala": "Use a analogia de um concurso de talentos: o júri (ambiente) só escolhe entre os candidatos inscritos (variações). Pergunte: e se nenhum candidato cantasse bem? É o caso de espécies que se extinguem por falta de variação adequada.",
+   "atualidades": "A resistência de bactérias a antibióticos e de insetos a inseticidas mostra a seleção natural em tempo real: o remédio ou o veneno \"julga\", e as variantes resistentes que já existiam sobrevivem.",
+   "recursos": [
+    {
+     "titulo": "Seleção natural",
+     "url": "https://pt.wikipedia.org/wiki/Sele%C3%A7%C3%A3o_natural",
+     "tipo": "wikipedia"
+    },
+    {
+     "titulo": "Darwinismo",
+     "url": "https://pt.wikipedia.org/wiki/Darwinismo",
+     "tipo": "wikipedia"
+    },
+    {
+     "titulo": "Lamarckismo",
+     "url": "https://pt.wikipedia.org/wiki/Lamarckismo",
+     "tipo": "wikipedia"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://plataformaassaad.com.br/?p=86341",
+   "https://descomplica.com.br/gabarito-enem/questoes/2026/segundo-dia/o-trecho-possibilidades-trazidas-a-sua-presenca-na-citacao-r/"
+  ]
+ },
+ "110": {
+  "enunciado": "A figura mostra espécies de nitrogênio encontradas em dois ambientes:\n- **atmosfera:** N₂O, NO₂, N₂ e NH₃;\n- **litosfera** (solo): NH₄⁺, NO₂⁻ e NO₃⁻.\n\nA pergunta: em qual espécie de cada ambiente (atmosfera e litosfera, nessa ordem) o nitrogênio tem o **menor número de oxidação** (Nox)?",
+  "correta": "Regras: H vale **+1**, O vale **−2**, substância simples vale **0**, e a soma dos Nox é igual à carga da espécie.\n\n**Atmosfera:**\n- N₂: **0**\n- N₂O: 2x − 2 = 0 → x = **+1**\n- NO₂: x − 4 = 0 → x = **+4**\n- NH₃: x + 3 = 0 → x = **−3**\n\n**Litosfera:**\n- NH₄⁺: x + 4 = +1 → x = **−3**\n- NO₂⁻: x − 4 = −1 → x = **+3**\n- NO₃⁻: x − 6 = −1 → x = **+5**\n\nMenores: **NH₃** (atmosfera) e **NH₄⁺** (litosfera), ambos com −3. Resposta **A**.",
+  "distratores": {
+   "B": "NO₂ (+4) e NO₂⁻ (+3) são estados intermediários, não os menores.",
+   "C": "N₂O (+1) não é o menor da atmosfera, e NO₃⁻ (+5) é o **maior** da litosfera.",
+   "D": "NH₃ está certo, mas NO₃⁻ tem o **maior** Nox da litosfera (+5). Quem marca D pode ter confundido \"menor\" com \"maior\" na segunda parte.",
+   "E": "NH₄⁺ está certo, mas NO₂ tem Nox +4, um dos maiores da atmosfera."
+  },
+  "dica": "Atalho: nitrogênio ligado a **hidrogênio** fica **negativo**; ligado a **oxigênio** fica **positivo**. O menor Nox estará nas espécies com H.",
+  "recursos": [
+   {
+    "titulo": "Estado de oxidação (Nox)",
+    "url": "https://pt.wikipedia.org/wiki/Estado_de_oxida%C3%A7%C3%A3o",
+    "tipo": "wikipedia",
+    "trecho": "correta"
+   },
+   {
+    "titulo": "Fixação de nitrogênio",
+    "url": "https://pt.wikipedia.org/wiki/Fixa%C3%A7%C3%A3o_de_nitrog%C3%AAnio",
+    "tipo": "wikipedia",
+    "trecho": "dica"
+   },
+   {
+    "titulo": "Questão 110 resolvida e comentada (caderno azul)",
+    "url": "https://plataformaassaad.com.br/?p=86342",
+    "tipo": "comentario",
+    "trecho": "analise",
+    "credito": "Plataforma Assaad"
+   },
+   {
+    "titulo": "ENEM 2026: questão sobre o ciclo do nitrogênio (Vestibulando Web)",
+    "url": "https://www.vestibulandoweb.com.br/questoes/enem-2026-cobra-questao-sobre-ciclo-do-nitrogenio-confira/amp/",
+    "tipo": "comentario",
+    "trecho": "D",
+    "credito": "Vestibulando Web"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Química",
+    "conteudo": "Transformações Químicas e Energia",
+    "topico": "Reação de oxirredução",
+    "subtopico": "Número de oxidação do nitrogênio em espécies do ciclo do N"
+   },
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Ecologia e ciências ambientais",
+    "topico": "Ciclos biogeoquímicos",
+    "subtopico": "Formas do nitrogênio na atmosfera e no solo"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** calcular o número de oxidação do nitrogênio em moléculas e íons.\n\n**O que facilita:** as regras de Nox são diretas, e as contas são curtas.\n\n**O que dificulta:** não esquecer a **carga** dos íons (NH₄⁺, NO₂⁻, NO₃⁻) e responder na ordem pedida (atmosfera, depois litosfera).",
+   "em_sala": "Coloque as sete espécies numa \"régua\" de Nox de −3 a +5 e ligue-as às etapas do ciclo do nitrogênio: fixação (N₂ → NH₃), nitrificação (NH₄⁺ → NO₂⁻ → NO₃⁻) e desnitrificação (NO₃⁻ → N₂). Os alunos veem que nitrificar é oxidar.",
+   "atualidades": "O excesso de adubos nitrogenados aumenta a emissão de N₂O, um gás de efeito estufa potente, e a lixiviação de nitrato para rios e lençóis freáticos.",
+   "recursos": [
+    {
+     "titulo": "Estado de oxidação (Nox)",
+     "url": "https://pt.wikipedia.org/wiki/Estado_de_oxida%C3%A7%C3%A3o",
+     "tipo": "wikipedia"
+    },
+    {
+     "titulo": "Fixação de nitrogênio",
+     "url": "https://pt.wikipedia.org/wiki/Fixa%C3%A7%C3%A3o_de_nitrog%C3%AAnio",
+     "tipo": "wikipedia"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://plataformaassaad.com.br/?p=86342",
+   "https://descomplica.com.br/gabarito-enem/questoes/2026/segundo-dia/em-quais-especies-presentes-na-atmosfera-e-na-litosfera-resp/",
+   "https://www.vestibulandoweb.com.br/questoes/enem-2026-cobra-questao-sobre-ciclo-do-nitrogenio-confira/amp/"
+  ]
  }
 }
