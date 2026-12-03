@@ -1566,5 +1566,723 @@
    "https://descomplica.com.br/gabarito-enem/questoes/2026/segundo-dia/em-quais-especies-presentes-na-atmosfera-e-na-litosfera-resp/",
    "https://www.vestibulandoweb.com.br/questoes/enem-2026-cobra-questao-sobre-ciclo-do-nitrogenio-confira/amp/"
   ]
+ },
+ "111": {
+  "enunciado": "Num reator de fusão, um núcleo de **deutério** (1 próton + 1 nêutron) e um de **trítio** (1 próton + 2 nêutrons) se juntam e formam uma **partícula α** (2 prótons + 2 nêutrons) e um **nêutron** livre. Dados do texto:\n- próton e nêutron têm a mesma massa (chame de m);\n- o **momento linear total** antes da reação é **zero**;\n- os produtos saem com **20 MeV** de energia cinética no total.\n\nA pergunta: quanto dessa energia fica com o nêutron?",
+  "correta": "**1. Conservação do momento:** antes era zero, então depois também é. A partícula α e o nêutron saem em sentidos opostos com **momentos de mesmo módulo**: p_α = p_n.\n\n**2. Energia cinética em função do momento:** E = p²/(2M). Com o mesmo p, a energia é **inversamente proporcional à massa**.\n\n**3. Massas:** α tem 4m; o nêutron tem m. Então o nêutron leva **4 vezes mais** energia que a α.\n\n**4. Dividir os 20 MeV em 5 partes:** α fica com 1 parte (4 MeV), nêutron com 4 partes = **16 MeV**. Resposta **E**.",
+  "distratores": {
+   "A": "4 MeV é a energia da **partícula α**, não do nêutron. Quem marca A inverteu as massas.",
+   "B": "10 MeV seria dividir a energia ao meio, como se as duas partículas tivessem a mesma massa.",
+   "C": "13 MeV não corresponde a nenhuma divisão coerente com as massas 4 : 1.",
+   "D": "15 MeV aparece se alguém dividir na proporção 3 : 1 (usando massas erradas para a α)."
+  },
+  "dica": "Quando um sistema parado se divide em dois pedaços, os **momentos são iguais e opostos**, e o pedaço **mais leve fica com mais energia cinética** (proporção inversa às massas).",
+  "recursos": [
+   {
+    "titulo": "Fusão nuclear",
+    "url": "https://pt.wikipedia.org/wiki/Fus%C3%A3o_nuclear",
+    "tipo": "wikipedia",
+    "trecho": "enunciado"
+   },
+   {
+    "titulo": "Isótopos do hidrogênio",
+    "url": "https://pt.wikipedia.org/wiki/Is%C3%B3topos_do_hidrog%C3%A9nio",
+    "tipo": "wikipedia",
+    "trecho": "dica"
+   },
+   {
+    "titulo": "Resolução passo a passo da questão 111 (caderno azul)",
+    "url": "https://www.memorizevestibular.com/blog/questoes/enem-2026/dia-2-questao-111",
+    "tipo": "comentario",
+    "trecho": "analise",
+    "credito": "Memorize Vestibular"
+   },
+   {
+    "titulo": "Resolução comentada de Ciências da Natureza do ENEM 2026 (Toda Matéria)",
+    "url": "https://www.todamateria.com.br/gabarito-enem-2026-prova-ciencias-da-natureza-correcao-extraoficial/",
+    "tipo": "comentario",
+    "trecho": "A",
+    "credito": "Toda Matéria"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Física",
+    "conteudo": "O movimento, o equilíbrio e a descoberta de leis físicas",
+    "topico": "Lei da conservação da quantidade de movimento (momento linear) e teorema do impulso",
+    "subtopico": "Divisão da energia cinética entre produtos de fusão"
+   },
+   {
+    "disciplina": "Física",
+    "conteudo": "Energia, trabalho e potência",
+    "topico": "Conceito de energia potencial e de energia cinética",
+    "subtopico": "E = p²/2m: energia inversamente proporcional à massa com mesmo momento"
+   },
+   {
+    "disciplina": "Química",
+    "conteudo": "Transformações Químicas e Energia",
+    "topico": "Reações de fissão e fusão nuclear",
+    "subtopico": "Fusão deutério-trítio"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** combinar conservação do momento linear e energia cinética numa reação nuclear.\n\n**O que facilita:** o texto dá todas as condições (momento total nulo, massas iguais de próton e nêutron).\n\n**O que dificulta:** a relação E = p²/2m é pouco usada no ensino médio; sem ela, o aluno precisa montar duas equações (momento e energia). A alternativa A (energia da α) é a troca mais comum.",
+   "em_sala": "Analogia com o canhão que recua: o canhão (pesado) e a bala (leve) saem com o mesmo momento, mas a bala leva quase toda a energia. Peça que os alunos refaçam o cálculo com massas 3 : 1 e 1 : 1 para ver como a divisão muda.",
+   "atualidades": "Reatores experimentais de fusão, como o ITER, usam justamente a reação deutério-trítio. A energia levada pelos nêutrons é o que se pretende aproveitar para aquecer as paredes do reator e gerar eletricidade.",
+   "recursos": [
+    {
+     "titulo": "Fusão nuclear",
+     "url": "https://pt.wikipedia.org/wiki/Fus%C3%A3o_nuclear",
+     "tipo": "wikipedia"
+    },
+    {
+     "titulo": "Isótopos do hidrogênio",
+     "url": "https://pt.wikipedia.org/wiki/Is%C3%B3topos_do_hidrog%C3%A9nio",
+     "tipo": "wikipedia"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://www.memorizevestibular.com/blog/questoes/enem-2026/dia-2-questao-111",
+   "https://www.todamateria.com.br/gabarito-enem-2026-prova-ciencias-da-natureza-correcao-extraoficial/"
+  ]
+ },
+ "112": {
+  "enunciado": "Um sensor de temperatura tem resistência que muda com o calor: **Rₛ = 20[1 + 0,002(T − 300)]**, com T em kelvin. Ele faz parte de um circuito em forma de losango (uma **ponte**) ligado a uma bateria de **12 V**:\n- ramo da esquerda: 40 Ω em cima e **Rₛ** embaixo, com o ponto **A** no meio;\n- ramo da direita: 40 Ω em cima e 20 Ω embaixo, com o ponto **B** no meio.\n\nA pergunta: qual é a tensão entre A e B quando o sensor está a **800 K**?",
+  "correta": "**1. Resistência do sensor:** Rₛ = 20[1 + 0,002 × (800 − 300)] = 20 × (1 + 1) = **40 Ω**.\n\n**2. Cada ramo é um divisor de tensão** ligado aos 12 V (o ponto de baixo é o 0 V):\n- ramo de A: 40 Ω + 40 Ω → a tensão se divide ao meio → V_A = **6 V**;\n- ramo de B: 40 Ω + 20 Ω = 60 Ω → corrente 12/60 = 0,2 A → tensão no resistor de 20 Ω = 0,2 × 20 = 4 V → V_B = **4 V**.\n\n**3. Diferença:** V_A − V_B = 6 − 4 = **2,0 V**. Resposta **D**.",
+  "distratores": {
+   "A": "5,0 V não sai dos divisores; pode vir de usar Rₛ errado (por exemplo, esquecer o \"1 +\" da expressão).",
+   "B": "4,0 V é a tensão do ponto B em relação ao terra, não a diferença entre A e B.",
+   "C": "3,0 V não corresponde a uma leitura correta; pode sair de misturar resistores de ramos diferentes.",
+   "E": "1,0 V aparece com valores errados de Rₛ; a 800 K o sensor vale exatamente 40 Ω."
+  },
+  "dica": "Numa ponte, trate **cada lado como um divisor de tensão** separado, calcule o potencial de cada ponto do meio e subtraia.",
+  "recursos": [
+   {
+    "titulo": "Ponte de Wheatstone",
+    "url": "https://pt.wikipedia.org/wiki/Ponte_de_Wheatstone",
+    "tipo": "wikipedia",
+    "trecho": "correta"
+   },
+   {
+    "titulo": "Questão 112 resolvida e comentada (caderno azul)",
+    "url": "https://plataformaassaad.com.br/?p=86344",
+    "tipo": "comentario",
+    "trecho": "analise",
+    "credito": "Plataforma Assaad"
+   },
+   {
+    "titulo": "Questão 112 do caderno azul (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2026/segundo-dia/a-tensao-eletrica-em-volt-entre-os-pontos-a-e-b-da-figura-qu/",
+    "tipo": "comentario",
+    "trecho": "B",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Física",
+    "conteudo": "Fenômenos Elétricos e Magnéticos",
+    "topico": "Circuitos elétricos simples",
+    "subtopico": "Ponte de resistores com sensor: divisores de tensão"
+   },
+   {
+    "disciplina": "Física",
+    "conteudo": "Fenômenos Elétricos e Magnéticos",
+    "topico": "Resistência elétrica e resistividade",
+    "subtopico": "Resistência que varia linearmente com a temperatura"
+   },
+   {
+    "disciplina": "Física",
+    "conteudo": "Fenômenos Elétricos e Magnéticos",
+    "topico": "Lei de Ohm",
+    "subtopico": "Cálculo de corrente e tensão em ramos em série"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** calcular a resistência do sensor por uma expressão dada e a tensão entre dois pontos de uma ponte.\n\n**O que facilita:** a conta da expressão dá um número redondo (40 Ω).\n\n**O que dificulta:** reconhecer que os dois ramos são independentes (divisores em paralelo com a bateria) e calcular a **diferença** de potencial, não o potencial de um ponto só.\n\n**Observação:** as explicações para os distratores A, C e E são reconstruções prováveis do raciocínio de quem errou.",
+   "em_sala": "Monte a ponte no simulador de circuitos (ou com resistores reais) e varie o valor do sensor. Peça que os alunos descubram para qual temperatura a tensão entre A e B fica zero (ponte equilibrada: Rₛ = 80 Ω, T = 1.800 K).",
+   "atualidades": "Sensores resistivos de temperatura (termistores e termorresistências) estão em ar-condicionados, geladeiras, carros e termômetros digitais. A ponte transforma a pequena mudança de resistência em uma tensão fácil de medir.",
+   "recursos": [
+    {
+     "titulo": "Ponte de Wheatstone",
+     "url": "https://pt.wikipedia.org/wiki/Ponte_de_Wheatstone",
+     "tipo": "wikipedia"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://plataformaassaad.com.br/?p=86344",
+   "https://descomplica.com.br/gabarito-enem/questoes/2026/segundo-dia/a-tensao-eletrica-em-volt-entre-os-pontos-a-e-b-da-figura-qu/"
+  ]
+ },
+ "113": {
+  "enunciado": "Um radar emite ondas eletromagnéticas a **300 mil km/s**. Um avião estava a **75 km** do radar. O operador mediu o tempo entre **enviar** o sinal e **receber** o eco.\n\nA pergunta: que tempo foi medido?",
+  "correta": "O sinal **vai** até o avião e **volta** ao radar. A distância percorrida é **2 × 75 = 150 km**.\n\nt = distância ÷ velocidade = 150 ÷ 300.000 = **0,0005 s = 5,0 × 10⁻⁴ s**. Resposta **E**.",
+  "distratores": {
+   "A": "2,0 × 10³ s inverte a divisão (300.000 ÷ 150).",
+   "B": "4,0 s não tem relação com os dados; ondas eletromagnéticas percorrem 75 km em uma fração minúscula de segundo.",
+   "C": "5,0 × 10⁻¹ s erra a potência de 10 (por exemplo, usando a velocidade em m/s e a distância em km).",
+   "D": "1,5 × 10⁻³ s é três vezes o valor correto; vem de erros na distância ou na conversão de unidades."
+  },
+  "dica": "Radar, sonar e eco: o sinal **vai e volta**. Use **o dobro da distância** (ou divida o tempo por 2 se for calcular a distância).",
+  "recursos": [
+   {
+    "titulo": "Radar",
+    "url": "https://pt.wikipedia.org/wiki/Radar_m%C3%B3vel",
+    "tipo": "wikipedia",
+    "trecho": "correta"
+   },
+   {
+    "titulo": "Questão 113 resolvida e comentada (caderno azul)",
+    "url": "https://plataformaassaad.com.br/?p=86345",
+    "tipo": "comentario",
+    "trecho": "analise",
+    "credito": "Plataforma Assaad"
+   },
+   {
+    "titulo": "Questão 113 do caderno azul (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2026/segundo-dia/o-tempo-em-segundo-medido-foi-de/",
+    "tipo": "comentario",
+    "trecho": "D",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Física",
+    "conteudo": "Oscilações, ondas, óptica e radiação",
+    "topico": "Propagação: relação entre velocidade, frequência e comprimento de onda",
+    "subtopico": "Tempo de ida e volta de onda de radar"
+   },
+   {
+    "disciplina": "Física",
+    "conteudo": "Conhecimentos básicos e fundamentais",
+    "topico": "Notação Científica",
+    "subtopico": "Cálculo com potências de 10"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** aplicar v = d/t num contexto de eco eletromagnético.\n\n**O que facilita:** a conta é simples.\n\n**O que dificulta:** lembrar que o sinal faz ida e volta e acertar a notação científica. Quem usa só 75 km encontra 2,5 × 10⁻⁴ s, que nem está nas alternativas, e pode ficar confuso.",
+   "em_sala": "Compare radar (ondas eletromagnéticas) com sonar de golfinhos e morcegos (ondas sonoras). Peça que os alunos calculem o tempo de eco do som (340 m/s) para os mesmos 75 km e vejam a diferença enorme.",
+   "atualidades": "Radares de controle de tráfego aéreo, radares meteorológicos e até os sensores de estacionamento de carros usam o mesmo princípio de medir o tempo do eco.",
+   "recursos": [
+    {
+     "titulo": "Radar",
+     "url": "https://pt.wikipedia.org/wiki/Radar_m%C3%B3vel",
+     "tipo": "wikipedia"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://plataformaassaad.com.br/?p=86345",
+   "https://descomplica.com.br/gabarito-enem/questoes/2026/segundo-dia/o-tempo-em-segundo-medido-foi-de/"
+  ]
+ },
+ "114": {
+  "enunciado": "O texto lista atividades humanas que alteram o ambiente: uso de combustíveis fósseis, descarte incorreto de resíduos, compostos de enxofre, pesticidas, agricultura rudimentar.\n\nA pergunta: qual delas resulta na **contaminação do lençol freático** (a água subterrânea)?",
+  "correta": "O lençol freático é contaminado por substâncias que estão **no solo** e **descem com a água da chuva** (infiltração). Pilhas e baterias jogadas no lixo comum vão para lixões e aterros; com o tempo, o invólucro se rompe e libera **metais pesados** (mercúrio, cádmio, chumbo), que escorrem pelo solo até a água subterrânea. Resposta **C**.",
+  "distratores": {
+   "A": "A queima de combustíveis fósseis polui principalmente o **ar** (CO₂, fuligem, óxidos).",
+   "B": "Derivados de enxofre na atmosfera causam chuva ácida, que afeta solos e lagos, mas o foco é poluição atmosférica; não é a via direta de contaminação do lençol.",
+   "D": "Derramamento de petróleo em alto-mar contamina o **oceano**, longe dos lençóis freáticos do continente.",
+   "E": "Queimadas poluem o ar e empobrecem o solo, mas não são a principal causa de contaminação de água subterrânea."
+  },
+  "dica": "Lençol freático = água **debaixo da terra**. Procure a fonte de poluição que fica **no solo** e pode **infiltrar**.",
+  "recursos": [
+   {
+    "titulo": "Reciclagem de baterias",
+    "url": "https://pt.wikipedia.org/wiki/Reciclagem_de_baterias",
+    "tipo": "wikipedia",
+    "trecho": "correta"
+   },
+   {
+    "titulo": "Resíduos sólidos urbanos",
+    "url": "https://pt.wikipedia.org/wiki/Res%C3%ADduos_s%C3%B3lidos_urbanos",
+    "tipo": "wikipedia",
+    "trecho": "dica"
+   },
+   {
+    "titulo": "Questão 114 resolvida e comentada (caderno azul)",
+    "url": "https://plataformaassaad.com.br/questao-114-caderno-azul-do-enem-2026-dia-2/",
+    "tipo": "comentario",
+    "trecho": "analise",
+    "credito": "Plataforma Assaad"
+   },
+   {
+    "titulo": "Resolução da questão 114 (caderno azul, Poliedro)",
+    "url": "https://poliedroresolve.sistemapoliedro.com.br/vestibulares/enem/2026/enem-dia-2-15-11-2026-dia-2-azul/questao-114-geral-dia-2-azul-enem-2026",
+    "tipo": "comentario",
+    "trecho": "B",
+    "credito": "Poliedro"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Química",
+    "conteudo": "Relações da Química com as Tecnologias, a Sociedade e o Meio Ambiente",
+    "topico": "Contaminação e proteção do ambiente",
+    "subtopico": "Metais pesados de pilhas e baterias no lençol freático"
+   },
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Ecologia e ciências ambientais",
+    "topico": "Problemas ambientais: mudanças climáticas, efeito estufa; desmatamento; erosão; poluição da água, do solo e do ar",
+    "subtopico": "Contaminação de águas subterrâneas"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** relacionar cada atividade poluidora ao compartimento ambiental que ela afeta.\n\n**O que facilita:** só a alternativa C envolve um resíduo sólido no solo.\n\n**O que dificulta:** a chuva ácida (B) também chega ao solo; é preciso escolher a relação mais direta com a água subterrânea.",
+   "em_sala": "Peça que os alunos montem um quadro \"atividade × ar × água superficial × solo/lençol\". Depois localizem pontos de coleta de pilhas no bairro ou na escola.",
+   "atualidades": "A legislação brasileira prevê que fabricantes e comerciantes recebam pilhas e baterias usadas (logística reversa). Muitos supermercados e lojas de eletrônicos têm coletores.",
+   "recursos": [
+    {
+     "titulo": "Reciclagem de baterias",
+     "url": "https://pt.wikipedia.org/wiki/Reciclagem_de_baterias",
+     "tipo": "wikipedia"
+    },
+    {
+     "titulo": "Resíduos sólidos urbanos",
+     "url": "https://pt.wikipedia.org/wiki/Res%C3%ADduos_s%C3%B3lidos_urbanos",
+     "tipo": "wikipedia"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://plataformaassaad.com.br/questao-114-caderno-azul-do-enem-2026-dia-2/",
+   "https://poliedroresolve.sistemapoliedro.com.br/vestibulares/enem/2026/enem-dia-2-15-11-2026-dia-2-azul/questao-114-geral-dia-2-azul-enem-2026"
+  ]
+ },
+ "115": {
+  "enunciado": "Um laboratório recupera cromo de um resíduo em duas etapas:\n1. **Cr³⁺ + 3 NaOH → Cr(OH)₃** (sólido);\n2. **2 Cr(OH)₃ → Cr₂O₃ + 3 H₂O** (aquecimento).\n\nPartiu-se de **5,2 g de Cr³⁺**; o rendimento foi **90%**. Massas molares: Cr = 52; O = 16.\n\nA pergunta: que massa de Cr₂O₃ foi obtida?",
+  "correta": "**1. Mols de cromo:** 5,2 ÷ 52 = **0,1 mol** de Cr³⁺.\n\n**2. Proporção:** 1 Cr³⁺ → 1 Cr(OH)₃; e 2 Cr(OH)₃ → 1 Cr₂O₃. Então 0,1 mol de Cr dá **0,05 mol** de Cr₂O₃ (cada Cr₂O₃ tem 2 Cr).\n\n**3. Massa molar do Cr₂O₃:** 2 × 52 + 3 × 16 = **152 g/mol**. Massa teórica: 0,05 × 152 = **7,6 g**.\n\n**4. Rendimento de 90%:** 7,6 × 0,9 ≈ **6,8 g**. Resposta **B**.",
+  "distratores": {
+   "A": "3,2 g não sai da proporção correta; pode vir de calcular só a massa de oxigênio ou de dividir por 2 duas vezes.",
+   "C": "7,6 g é a massa **teórica** (100%). Faltou aplicar o rendimento de 90%.",
+   "D": "8,4 g aparece se alguém dividir pelo rendimento (7,6 ÷ 0,9) em vez de multiplicar.",
+   "E": "13,7 g esquece que 2 Cr formam **um** Cr₂O₃ (usa 0,1 mol de Cr₂O₃ e depois aplica 90%)."
+  },
+  "dica": "Siga o **átomo de cromo**: cada Cr₂O₃ guarda 2 Cr. E o rendimento sempre **diminui** a massa: multiplique por 0,9.",
+  "recursos": [
+   {
+    "titulo": "Rendimento químico",
+    "url": "https://pt.wikipedia.org/wiki/Rendimento_qu%C3%ADmico",
+    "tipo": "wikipedia",
+    "trecho": "correta"
+   },
+   {
+    "titulo": "Resolução passo a passo da questão 115 (caderno azul)",
+    "url": "https://www.memorizevestibular.com/blog/questoes/enem-2026/dia-2-questao-115",
+    "tipo": "comentario",
+    "trecho": "analise",
+    "credito": "Memorize Vestibular"
+   },
+   {
+    "titulo": "Resolução comentada de Ciências da Natureza do ENEM 2026 (Toda Matéria)",
+    "url": "https://www.todamateria.com.br/gabarito-enem-2026-prova-ciencias-da-natureza-correcao-extraoficial/",
+    "tipo": "comentario",
+    "trecho": "C",
+    "credito": "Toda Matéria"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Química",
+    "conteudo": "Representação das transformações químicas",
+    "topico": "Cálculos estequiométricos",
+    "subtopico": "Estequiometria em duas etapas com rendimento"
+   },
+   {
+    "disciplina": "Química",
+    "conteudo": "Relações da Química com as Tecnologias, a Sociedade e o Meio Ambiente",
+    "topico": "Contaminação e proteção do ambiente",
+    "subtopico": "Recuperação de cromo de resíduos de laboratório"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** fazer estequiometria com reações sucessivas e aplicar rendimento.\n\n**O que facilita:** os números são redondos (0,1 mol de Cr).\n\n**O que dificulta:** a proporção 2 : 1 na segunda reação e não esquecer o rendimento. As alternativas C, D e E correspondem a erros típicos dessas duas etapas.",
+   "em_sala": "Use a estratégia de \"seguir o átomo\": o cromo entra como Cr³⁺ e termina no Cr₂O₃, sem se perder. Peça que os alunos resolvam sem montar as duas regras de três, só pelo balanço do Cr.",
+   "atualidades": "O cromo(VI) é tóxico e cancerígeno; laboratórios e indústrias de galvanoplastia e curtumes precisam tratar seus efluentes. Recuperar o metal reduz poluição e custo.",
+   "recursos": [
+    {
+     "titulo": "Rendimento químico",
+     "url": "https://pt.wikipedia.org/wiki/Rendimento_qu%C3%ADmico",
+     "tipo": "wikipedia"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://www.memorizevestibular.com/blog/questoes/enem-2026/dia-2-questao-115",
+   "https://www.todamateria.com.br/gabarito-enem-2026-prova-ciencias-da-natureza-correcao-extraoficial/"
+  ]
+ },
+ "116": {
+  "enunciado": "Dois líquidos que não se misturam, **A** e **B**, estão num tubo em **U**. Medem-se as alturas de cada líquido **acima da linha de separação** entre eles: h_A1 (esquerda) e h_B1 (direita). Depois, **acrescenta-se mais líquido A** pela esquerda. Medem-se as novas alturas h_A2 e h_B2, do mesmo jeito.\n\nA pergunta: como as novas alturas se comparam com as antigas?",
+  "correta": "No equilíbrio, os pontos no **mesmo nível dentro do mesmo líquido** têm a mesma pressão. Na altura da linha de separação: **ρ_A · h_A = ρ_B · h_B**.\n\nO volume de **B não mudou**, e o tubo tem a mesma largura; então a coluna de B **acima da separação** continua com a mesma altura: **h_B2 = h_B1**.\n\nComo ρ_A, ρ_B e h_B não mudaram, h_A também não muda: **h_A2 = h_A1**. O líquido A acrescentado só **empurra tudo**: a linha de separação e o líquido B sobem juntos, mas as alturas medidas a partir da separação ficam iguais. Resposta **A**.",
+  "distratores": {
+   "B": "Parece intuitivo que h_A aumente, porque se colocou mais A. Mas o excesso de A se acomoda **abaixo** do nível de referência; a coluna de A acima da separação continua equilibrando a mesma coluna de B.",
+   "C": "A quantidade de B não mudou, então h_B não pode aumentar.",
+   "D": "Para h_A diminuir com h_B aumentando, as densidades teriam de mudar. Nada disso acontece.",
+   "E": "h_B não muda (a quantidade de B é a mesma), e por isso h_A também não."
+  },
+  "dica": "No tubo em U, a regra é **ρ_A·h_A = ρ_B·h_B**, com as alturas medidas **a partir da separação**. Se nem as densidades nem a quantidade do líquido \"preso\" mudam, as alturas também não mudam.",
+  "recursos": [
+   {
+    "titulo": "Vasos comunicantes",
+    "url": "https://pt.wikipedia.org/wiki/Vasos_comunicantes",
+    "tipo": "wikipedia",
+    "trecho": "correta"
+   },
+   {
+    "titulo": "Resolução passo a passo da questão 116 (caderno azul)",
+    "url": "https://www.memorizevestibular.com/blog/questoes/enem-2026/dia-2-questao-116",
+    "tipo": "comentario",
+    "trecho": "analise",
+    "credito": "Memorize Vestibular"
+   },
+   {
+    "titulo": "Resolução comentada de Ciências da Natureza do ENEM 2026 (Toda Matéria)",
+    "url": "https://www.todamateria.com.br/gabarito-enem-2026-prova-ciencias-da-natureza-correcao-extraoficial/",
+    "tipo": "comentario",
+    "trecho": "B",
+    "credito": "Toda Matéria"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Física",
+    "conteudo": "O movimento, o equilíbrio e a descoberta de leis físicas",
+    "topico": "Princípios de Pascal, Arquimedes e Stevin: condições de flutuação, relação entre diferença de nível e pressão hidrostática",
+    "subtopico": "Líquidos imiscíveis em tubo em U (Stevin)"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** aplicar o teorema de Stevin a líquidos imiscíveis em vasos comunicantes.\n\n**O que facilita:** não há contas.\n\n**O que dificulta:** a intuição de que \"mais líquido A = coluna de A maior\". É preciso perceber que as alturas são medidas a partir da linha de separação, que se desloca junto.",
+   "em_sala": "Faça o experimento com água e óleo numa mangueira transparente em U. Marque com fita as alturas, acrescente água e meça de novo a partir da nova separação. A turma vê que as alturas relativas se mantêm.",
+   "atualidades": "O tubo em U com líquidos é a base do manômetro, usado para medir pressão de gases em laboratórios e em equipamentos médicos antigos.",
+   "recursos": [
+    {
+     "titulo": "Vasos comunicantes",
+     "url": "https://pt.wikipedia.org/wiki/Vasos_comunicantes",
+     "tipo": "wikipedia"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://www.memorizevestibular.com/blog/questoes/enem-2026/dia-2-questao-116",
+   "https://www.todamateria.com.br/gabarito-enem-2026-prova-ciencias-da-natureza-correcao-extraoficial/"
+  ]
+ },
+ "117": {
+  "enunciado": "O algodão é celulose feita por uma **planta**. Uma alternativa é usar a bactéria *Gluconacetobacter xylinus*, que produz celulose **ligando moléculas de glicose em cadeia**. O processo bacteriano precisa de condições de laboratório (temperatura, **nutrientes**, energia) e ainda é caro.\n\nA pergunta: em que esse processo é diferente da produção de algodão?",
+  "correta": "A planta de algodão é **autótrofa**: faz fotossíntese e fabrica a glicose a partir do **CO₂ do ar**. A bactéria é **heterótrofa**: não faz fotossíntese, então precisa **receber açúcares** (carboidratos) no meio de cultura e usa esse carbono para montar a celulose. A diferença está na **fonte de carbono**. Resposta **D**.",
+  "distratores": {
+   "A": "É o contrário: quem retira carbono da atmosfera é a planta (fotossíntese), não a bactéria.",
+   "B": "Fotólise da água e liberação de O₂ são etapas da fotossíntese, feita pela planta.",
+   "C": "Polissacarídeos se formam por **condensação** (desidratação): cada ligação entre glicoses libera água. Hidratação seria o inverso (quebra).",
+   "E": "Síntese de macromoléculas é **anabolismo**. Reações catabólicas quebram moléculas. A alternativa mistura os dois termos."
+  },
+  "dica": "Compare **de onde vem o carbono**: autótrofo usa CO₂; heterótrofo usa matéria orgânica pronta (açúcares).",
+  "recursos": [
+   {
+    "titulo": "Bactéria (nutrição e fontes de carbono)",
+    "url": "https://pt.wikipedia.org/wiki/Bact%C3%A9rias",
+    "tipo": "wikipedia",
+    "trecho": "correta"
+   },
+   {
+    "titulo": "Fotossíntese",
+    "url": "https://pt.wikipedia.org/wiki/Fotoss%C3%ADntese",
+    "tipo": "wikipedia",
+    "trecho": "A"
+   },
+   {
+    "titulo": "Questão 117 resolvida e comentada (caderno azul)",
+    "url": "https://plataformaassaad.com.br/?p=86349",
+    "tipo": "comentario",
+    "trecho": "analise",
+    "credito": "Plataforma Assaad"
+   },
+   {
+    "titulo": "Questão 117 do caderno azul (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2026/segundo-dia/esse-processo-biotecnologico-difere-da-producao-de-algodao-t/",
+    "tipo": "comentario",
+    "trecho": "C",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Identidade dos seres vivos",
+    "topico": "Autótrofos e heterótrofos",
+    "subtopico": "Bactéria heterótrofa × planta autótrofa na produção de celulose"
+   },
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Moléculas, células e tecidos",
+    "topico": "Aplicações de biotecnologia na produção de alimentos, fármacos e componentes biológicos",
+    "subtopico": "Celulose bacteriana"
+   },
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Moléculas, células e tecidos",
+    "topico": "Aspectos gerais do metabolismo celular",
+    "subtopico": "Anabolismo: polimerização por condensação"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** distinguir autotrofia e heterotrofia e aplicar conceitos de metabolismo (anabolismo, condensação).\n\n**O que facilita:** o texto cita \"nutrientes\" nas condições de cultivo da bactéria.\n\n**O que dificulta:** as alternativas C e E usam termos corretos de bioquímica de forma trocada (hidratação × condensação; catabólica × anabólica).",
+   "em_sala": "Faça um quadro de duas colunas (algodão × bactéria) com: fonte de energia, fonte de carbono, produto, condições de cultivo. Depois revise anabolismo e catabolismo com exemplos (síntese de glicogênio × respiração).",
+   "atualidades": "A celulose bacteriana é pura e muito resistente; é estudada para curativos de queimaduras, membranas médicas e tecidos sustentáveis. A kombucha forma uma película de celulose produzida por bactérias semelhantes.",
+   "recursos": [
+    {
+     "titulo": "Bactéria (nutrição e fontes de carbono)",
+     "url": "https://pt.wikipedia.org/wiki/Bact%C3%A9rias",
+     "tipo": "wikipedia"
+    },
+    {
+     "titulo": "Fotossíntese",
+     "url": "https://pt.wikipedia.org/wiki/Fotoss%C3%ADntese",
+     "tipo": "wikipedia"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://plataformaassaad.com.br/?p=86349",
+   "https://descomplica.com.br/gabarito-enem/questoes/2026/segundo-dia/esse-processo-biotecnologico-difere-da-producao-de-algodao-t/"
+  ]
+ },
+ "118": {
+  "enunciado": "Um casal fez **fertilização in vitro**. Num primeiro procedimento, formou-se **um embrião**, que foi congelado. Num segundo, formou-se **outro embrião**. Os dois foram implantados juntos no útero e nasceram gêmeos.\n\nA pergunta: que tipo de gêmeos são e qual pode ser o sexo deles?",
+  "correta": "Cada embrião veio de **um óvulo diferente fecundado por um espermatozoide diferente**, em momentos diferentes. São dois zigotos: gêmeos **dizigóticos** (fraternos). Eles são geneticamente tão diferentes quanto dois irmãos comuns. O sexo de cada um depende do espermatozoide (X ou Y) que fecundou o óvulo, então podem ser **do mesmo sexo ou de sexos diferentes**. Resposta **D**.",
+  "distratores": {
+   "A": "São dizigóticos, mas nada obriga o mesmo sexo: cada fecundação é independente.",
+   "B": "Monozigóticos surgem de **um** zigoto que se divide. Aqui houve dois zigotos, formados em procedimentos separados.",
+   "C": "Dizigóticos podem, sim, ser do mesmo sexo. \"Obrigatoriamente de sexos diferentes\" está errado.",
+   "E": "Não são monozigóticos; e monozigóticos, por terem o mesmo DNA, seriam sempre do mesmo sexo."
+  },
+  "dica": "**Quantos zigotos?** Um zigoto que se divide = monozigóticos (mesmo DNA, mesmo sexo). Dois zigotos = dizigóticos (como irmãos comuns, sexo pode variar).",
+  "recursos": [
+   {
+    "titulo": "Gêmeos",
+    "url": "https://pt.wikipedia.org/wiki/G%C3%AAmeos",
+    "tipo": "wikipedia",
+    "trecho": "correta"
+   },
+   {
+    "titulo": "Resolução passo a passo da questão 118 (caderno azul)",
+    "url": "https://www.memorizevestibular.com/blog/questoes/enem-2026/dia-2-questao-118",
+    "tipo": "comentario",
+    "trecho": "analise",
+    "credito": "Memorize Vestibular"
+   },
+   {
+    "titulo": "Resolução comentada de Ciências da Natureza do ENEM 2026 (Toda Matéria)",
+    "url": "https://www.todamateria.com.br/gabarito-enem-2026-prova-ciencias-da-natureza-correcao-extraoficial/",
+    "tipo": "comentario",
+    "trecho": "A",
+    "credito": "Toda Matéria"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Identidade dos seres vivos",
+    "topico": "Embriologia, anatomia e fisiologia humana",
+    "subtopico": "Gêmeos dizigóticos por fertilização in vitro"
+   },
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Hereditariedade e diversidade da vida",
+    "topico": "Princípios básicos que regem a transmissão de características hereditárias",
+    "subtopico": "Determinação do sexo pelo espermatozoide (X ou Y)"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** classificar gêmeos pela origem (número de zigotos) e prever a possibilidade de sexos.\n\n**O que facilita:** o texto descreve claramente dois embriões formados separadamente.\n\n**O que dificulta:** o contexto de reprodução assistida e o congelamento podem confundir quem associa \"gêmeos\" a \"idênticos\". A palavra \"obrigatoriamente\" nas alternativas exige atenção.",
+   "em_sala": "Peça que os alunos expliquem por que gêmeos de sexos diferentes nunca são idênticos. Depois discuta: se dois embriões fossem formados a partir de um único zigoto dividido no laboratório, que tipo de gêmeos seriam?",
+   "atualidades": "A fertilização in vitro aumentou a frequência de gestações gemelares, por isso as regras médicas atuais limitam o número de embriões transferidos por procedimento, conforme a idade da mulher.",
+   "recursos": [
+    {
+     "titulo": "Gêmeos",
+     "url": "https://pt.wikipedia.org/wiki/G%C3%AAmeos",
+     "tipo": "wikipedia"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://www.memorizevestibular.com/blog/questoes/enem-2026/dia-2-questao-118",
+   "https://www.todamateria.com.br/gabarito-enem-2026-prova-ciencias-da-natureza-correcao-extraoficial/"
+  ]
+ },
+ "119": {
+  "enunciado": "O manual de uma TV informa: **158 W** em uso e **1 W** em espera (standby). A TV foi usada por **4 horas** e ficou em espera o **resto do dia**.\n\nA pergunta: que porcentagem da energia total do dia foi gasta **em espera**?",
+  "correta": "Energia = potência × tempo.\n\n**Em uso:** 158 W × 4 h = **632 Wh**.\n\n**Em espera:** o resto do dia são 24 − 4 = 20 h → 1 W × 20 h = **20 Wh**.\n\n**Total:** 632 + 20 = **652 Wh**.\n\n**Porcentagem:** 20 ÷ 652 ≈ 0,031 ≈ **3%**. Resposta **D**.",
+  "distratores": {
+   "A": "0,2% não corresponde à conta correta; pode vir de comparar só as potências de outra forma ou errar a casa decimal.",
+   "B": "0,6% é aproximadamente 1 W ÷ 158 W: compara as potências e esquece que os tempos são diferentes.",
+   "C": "1,0% não sai de nenhum cálculo coerente com os tempos de 4 h e 20 h.",
+   "E": "20% confunde 20 Wh com 20%: usa o valor da energia em espera como se fosse a porcentagem."
+  },
+  "dica": "Porcentagem de **energia** exige **potência × tempo** de cada parte. Não compare só as potências.",
+  "recursos": [
+   {
+    "titulo": "Stand by (modo de espera)",
+    "url": "https://pt.wikipedia.org/wiki/Stand_by",
+    "tipo": "wikipedia",
+    "trecho": "correta"
+   },
+   {
+    "titulo": "Resolução passo a passo da questão 119 (caderno azul)",
+    "url": "https://www.memorizevestibular.com/blog/questoes/enem-2026/dia-2-questao-119",
+    "tipo": "comentario",
+    "trecho": "analise",
+    "credito": "Memorize Vestibular"
+   },
+   {
+    "titulo": "Resolução comentada de Ciências da Natureza do ENEM 2026 (Toda Matéria)",
+    "url": "https://www.todamateria.com.br/gabarito-enem-2026-prova-ciencias-da-natureza-correcao-extraoficial/",
+    "tipo": "comentario",
+    "trecho": "B",
+    "credito": "Toda Matéria"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Física",
+    "conteudo": "Fenômenos Elétricos e Magnéticos",
+    "topico": "Potência e consumo de energia em dispositivos elétricos",
+    "subtopico": "Consumo em uso e em modo de espera (standby)"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "porcentagem e juros",
+    "subtopico": "Porcentagem de uma parte no total"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** calcular energia elétrica (P × t) e expressar uma parcela em porcentagem.\n\n**O que facilita:** números e unidades simples.\n\n**O que dificulta:** lembrar que o \"resto do dia\" são 20 h e comparar energias, não potências.\n\n**Observação:** as justificativas para os distratores A, C e E são reconstruções prováveis.",
+   "em_sala": "Peça que cada aluno liste os aparelhos que ficam em standby em casa (TV, micro-ondas, carregadores) e estime o consumo mensal. Compare com o valor da conta de luz.",
+   "atualidades": "Programas de eficiência energética recomendam desligar aparelhos da tomada ou usar réguas com interruptor; somados, os consumos em espera de muitos aparelhos podem pesar na conta de luz.",
+   "recursos": [
+    {
+     "titulo": "Stand by (modo de espera)",
+     "url": "https://pt.wikipedia.org/wiki/Stand_by",
+     "tipo": "wikipedia"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://www.memorizevestibular.com/blog/questoes/enem-2026/dia-2-questao-119",
+   "https://www.todamateria.com.br/gabarito-enem-2026-prova-ciencias-da-natureza-correcao-extraoficial/"
+  ]
+ },
+ "120": {
+  "enunciado": "As células musculares fazem ATP a partir de glicose ou glicogênio. Nos dois casos se forma **piruvato**:\n- sem oxigênio suficiente (anaeróbica), o piruvato vira **lactato**;\n- com oxigênio (aeróbica), o piruvato vai para a **mitocôndria**, com rendimento energético muito maior.\n\nMaratonistas treinam em altitude para que, no esforço, o músculo use **mais a via aeróbica**.\n\nA pergunta: que resultado no exame de sangue mostraria que o treino deu certo?",
+  "correta": "O **lactato** só aparece na via **anaeróbica**. Se o músculo passou a usar mais a respiração aeróbica, menos piruvato é desviado para lactato, e o lactato no sangue **diminui** durante o esforço. Resposta **C**.",
+  "distratores": {
+   "A": "A glicemia (glicose no sangue) não indica qual via o músculo está usando; ela é regulada por hormônios.",
+   "B": "O teor de proteínas no sangue não tem relação direta com a via de produção de ATP.",
+   "D": "O treino em altitude tende a **aumentar** o número de hemácias, para transportar mais oxigênio. Redução seria o oposto.",
+   "E": "O piruvato é formado nas duas vias; se a via aeróbica funciona bem, ele é consumido na mitocôndria e não se acumula."
+  },
+  "dica": "Procure no texto o produto que aparece **em uma via só**. É ele que serve de marcador: aqui, o **lactato** = sinal de metabolismo anaeróbico.",
+  "recursos": [
+   {
+    "titulo": "Fermentação láctica",
+    "url": "https://pt.wikipedia.org/wiki/Fermenta%C3%A7%C3%A3o_l%C3%A1ctica",
+    "tipo": "wikipedia",
+    "trecho": "correta"
+   },
+   {
+    "titulo": "Respiração celular",
+    "url": "https://pt.wikipedia.org/wiki/Respira%C3%A7%C3%A3o_celular",
+    "tipo": "wikipedia",
+    "trecho": "dica"
+   },
+   {
+    "titulo": "Ciclo de Cori",
+    "url": "https://pt.wikipedia.org/wiki/Ciclo_de_Cori",
+    "tipo": "wikipedia",
+    "trecho": "analise"
+   },
+   {
+    "titulo": "Questão resolvida: respiração aeróbica e lactato no sangue (Vestibulando Web)",
+    "url": "https://www.vestibulandoweb.com.br/questoes/questao-resolvida-do-enem-2026-respiracao-aerobica-e-lactato-no-sangue/",
+    "tipo": "comentario",
+    "trecho": "E",
+    "credito": "Vestibulando Web"
+   },
+   {
+    "titulo": "Questão 120 resolvida e comentada (caderno azul)",
+    "url": "https://plataformaassaad.com.br/?p=86352",
+    "tipo": "comentario",
+    "trecho": "D",
+    "credito": "Plataforma Assaad"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Moléculas, células e tecidos",
+    "topico": "Metabolismo energético: fotossíntese e respiração",
+    "subtopico": "Via aeróbica × fermentação láctica no músculo"
+   },
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Qualidade de vida das populações humanas",
+    "topico": "Exercícios físicos e vida saudável",
+    "subtopico": "Treino em altitude e lactato sanguíneo"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** usar a relação entre vias metabólicas e seus produtos para escolher um marcador sanguíneo.\n\n**O que facilita:** o texto descreve as duas vias e seus produtos.\n\n**O que dificulta:** a alternativa D atrai quem sabe que a altitude muda as hemácias, mas erra o sentido (elas aumentam).",
+   "em_sala": "Use dados de um teste de lactato de atletas (lactato × velocidade). Peça que os alunos expliquem por que a curva de um atleta treinado fica deslocada para a direita.",
+   "atualidades": "Medir lactato no sangue é comum no esporte de alto rendimento para ajustar a intensidade dos treinos. Cidades em grande altitude, como La Paz, são usadas por atletas para esse tipo de preparação.",
+   "recursos": [
+    {
+     "titulo": "Fermentação láctica",
+     "url": "https://pt.wikipedia.org/wiki/Fermenta%C3%A7%C3%A3o_l%C3%A1ctica",
+     "tipo": "wikipedia"
+    },
+    {
+     "titulo": "Respiração celular",
+     "url": "https://pt.wikipedia.org/wiki/Respira%C3%A7%C3%A3o_celular",
+     "tipo": "wikipedia"
+    },
+    {
+     "titulo": "Ciclo de Cori",
+     "url": "https://pt.wikipedia.org/wiki/Ciclo_de_Cori",
+     "tipo": "wikipedia"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://plataformaassaad.com.br/?p=86352",
+   "https://descomplica.com.br/gabarito-enem/questoes/2026/segundo-dia/o-sucesso-desse-condicionamento-pode-ser-avaliado-com-o-moni/",
+   "https://www.vestibulandoweb.com.br/questoes/questao-resolvida-do-enem-2026-respiracao-aerobica-e-lactato-no-sangue/"
+  ]
  }
 }
