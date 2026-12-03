@@ -4326,6 +4326,494 @@
    "https://aprovatotal.com.br/?p=61395"
   ]
  },
+ "152": {
+  "enunciado": "Quatro candidatos entregaram os celulares, que foram guardados em **envelopes pretos iguais**, sem identificação. No fim, os quatro envelopes foram devolvidos **ao acaso**.\n\nA pergunta: qual a probabilidade de **todos** receberem o próprio celular?",
+  "correta": "**1. Quantas formas de devolver?** São as maneiras de distribuir 4 envelopes para 4 pessoas: 4 × 3 × 2 × 1 = **4! = 24**.\n\n**2. Quantas dão certo?** Só **uma**: cada um com o seu.\n\n**3. Probabilidade:** **1/24**. Resposta **D**.\n\nOutra forma: o 1º candidato acerta com chance 1/4; dado isso, o 2º acerta com 1/3; o 3º com 1/2; o 4º recebe o que sobrou (1). 1/4 × 1/3 × 1/2 × 1 = 1/24.",
+  "distratores": {
+   "A": "1/2 seria a chance para **dois** candidatos (2 formas de devolver).",
+   "B": "1/10 não corresponde ao número de distribuições possíveis (24).",
+   "C": "1/16 = (1/2)⁴ trata cada candidato como se tivesse chance 1/2, independentemente dos outros.",
+   "E": "1/256 = (1/4)⁴ trata as quatro entregas como independentes, como se o mesmo envelope pudesse ir para mais de uma pessoa."
+  },
+  "dica": "Devolver objetos a pessoas, um para cada, é uma **permutação**: n! formas. \"Todos certos\" é só 1 delas.",
+  "recursos": [
+   {
+    "titulo": "Permutação",
+    "url": "https://pt.wikipedia.org/wiki/Permuta%C3%A7%C3%A3o",
+    "tipo": "wikipedia",
+    "trecho": "correta"
+   },
+   {
+    "titulo": "Princípio fundamental da contagem",
+    "url": "https://pt.wikipedia.org/wiki/Princ%C3%ADpio_fundamental_da_contagem",
+    "tipo": "wikipedia",
+    "trecho": "dica"
+   },
+   {
+    "titulo": "Desarranjo (permutações sem ponto fixo)",
+    "url": "https://pt.wikipedia.org/wiki/Desarranjo",
+    "tipo": "wikipedia",
+    "trecho": "C"
+   },
+   {
+    "titulo": "Resolução passo a passo da questão 152 (caderno azul)",
+    "url": "https://www.memorizevestibular.com/blog/questoes/enem-2025/dia-2-questao-152",
+    "tipo": "comentario",
+    "trecho": "analise",
+    "credito": "Memorize Vestibular"
+   },
+   {
+    "titulo": "Resolução da questão 152 (caderno azul, Poliedro)",
+    "url": "https://poliedroresolve.sistemapoliedro.com.br/vestibulares/enem/2025/enem-dia-2-16-11-2025-dia-2-azul/questao-152-geral-dia-2-azul-enem-2025",
+    "tipo": "comentario",
+    "trecho": "E",
+    "credito": "Poliedro"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos de estatística e probabilidade",
+    "topico": "noções de probabilidade",
+    "subtopico": "Probabilidade de todos receberem o próprio objeto: 1/4!"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "princípios de contagem",
+    "subtopico": "Permutação de 4 elementos"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** usar a contagem de permutações para calcular uma probabilidade.\n\n**O que facilita:** o espaço amostral é pequeno (24 casos), dá até para listar.\n\n**O que dificulta:** tratar as devoluções como eventos independentes (C, E) é um erro comum; as devoluções dependem umas das outras (cada envelope só vai para uma pessoa).\n\n**Dados do INEP:** MT H28; difícil.",
+   "em_sala": "Faça a experiência com 3 alunos e 3 papéis com nomes: liste as 6 formas de devolver e conte quantas dão \"todos certos\". Depois peça que estimem para 4 e confiram com 4!.",
+   "atualidades": "O problema dos envelopes trocados é um clássico da probabilidade (problema dos \"desarranjos\"). Ele mostra por que identificar objetos (etiquetas, códigos) é tão importante em provas, hospitais e laboratórios.",
+   "recursos": [
+    {
+     "titulo": "Permutação",
+     "url": "https://pt.wikipedia.org/wiki/Permuta%C3%A7%C3%A3o",
+     "tipo": "wikipedia"
+    },
+    {
+     "titulo": "Princípio fundamental da contagem",
+     "url": "https://pt.wikipedia.org/wiki/Princ%C3%ADpio_fundamental_da_contagem",
+     "tipo": "wikipedia"
+    },
+    {
+     "titulo": "Desarranjo (permutações sem ponto fixo)",
+     "url": "https://pt.wikipedia.org/wiki/Desarranjo",
+     "tipo": "wikipedia"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://www.memorizevestibular.com/blog/questoes/enem-2025/dia-2-questao-152",
+   "https://poliedroresolve.sistemapoliedro.com.br/vestibulares/enem/2025/enem-dia-2-16-11-2025-dia-2-azul/questao-152-geral-dia-2-azul-enem-2025"
+  ]
+ },
+ "153": {
+  "enunciado": "Num jogo, o herói é atacado pelo vilão **mais próximo**. Para escapar, ele deve andar sempre **à mesma distância** dos dois vilões. No plano cartesiano, o quadrado **STUV** é a região do jogo: os vilões estão nos vértices **V(8; 6)** e **T**; o herói começa em **S(6; 2)**.\n\nA pergunta: qual a equação da trajetória segura?",
+  "correta": "**1. Achar T.** No quadrado STUV, S é vizinho de T e de V. De S para V o vetor é (2; 4). O lado ST é perpendicular e do mesmo tamanho: (−4; 2). Então T = (6 − 4; 2 + 2) = **(2; 4)**.\n\n**2. Pontos equidistantes de T e V** formam a **mediatriz** do segmento TV: a reta que passa pelo ponto médio e é perpendicular a TV.\n- Ponto médio: ((2 + 8)/2; (4 + 6)/2) = **(5; 5)**.\n- Inclinação de TV: (6 − 4)/(8 − 2) = 1/3 → a perpendicular tem inclinação **−3**.\n\n**3. Equação:** y − 5 = −3(x − 5) → **y = −3x + 20**. Resposta **A**.\n\nConferência: o ponto S(6; 2) está na reta (−18 + 20 = 2). Faz sentido: num quadrado, a diagonal SU é a mediatriz da outra diagonal, TV.",
+  "distratores": {
+   "B": "y = −3x + 16 tem a inclinação certa, mas não passa pelo ponto médio (5; 5) nem por S.",
+   "C": "y = −3x − 20 tem coeficiente linear com sinal trocado; a reta nem passaria pelo quadrado.",
+   "D": "Inclinação +3 não é perpendicular a TV (inclinação 1/3); o produto das inclinações deveria ser −1.",
+   "E": "Mesmo erro de sinal na inclinação: y = 3x − 16 não é perpendicular a TV."
+  },
+  "dica": "\"Equidistante de dois pontos\" = **mediatriz**: passa pelo **ponto médio** e tem inclinação **−1/m** (m = inclinação do segmento).",
+  "recursos": [
+   {
+    "titulo": "Questão 153 comentada (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2025/segundo-dia/qual-e-equacao-da-trajetoria-em-que-o-heroi-podera-se-movimentar/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos algébricos/geométricos",
+    "topico": "retas",
+    "subtopico": "Mediatriz de um segmento: equação da reta"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos algébricos/geométricos",
+    "topico": "paralelismo e perpendicularidade, sistemas de equações",
+    "subtopico": "Retas perpendiculares: m₁·m₂ = −1"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** reconhecer o lugar geométrico dos pontos equidistantes de dois pontos e obter sua equação.\n\n**O que facilita:** S, o ponto inicial do herói, já está na resposta, o que permite testar as alternativas.\n\n**O que dificulta:** é preciso descobrir T (não informado) usando as propriedades do quadrado, e reconhecer a mediatriz. Quem testa S nas alternativas elimina B, C e D rapidamente.\n\n**Dados do INEP:** MT H22; difícil.",
+   "em_sala": "Peça que os alunos marquem dois pontos no papel quadriculado e encontrem vários pontos equidistantes deles com régua ou barbante; percebem que formam uma reta. Depois deduzam a equação. Mostre o atalho de testar um ponto conhecido nas alternativas.",
+   "atualidades": "A mediatriz é a base dos diagramas de Voronoi, usados para definir a área de atendimento de hospitais, antenas de celular e escolas: cada ponto do mapa fica com o serviço mais próximo.",
+   "recursos": []
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2025/segundo-dia/qual-e-equacao-da-trajetoria-em-que-o-heroi-podera-se-movimentar/"
+  ]
+ },
+ "154": {
+  "enunciado": "O gráfico mostra, para quatro gêneros de livros, o **estoque** (autores brasileiros + estrangeiros) e a **demanda** da enquete:\n- ficção: 80 + 120 = 200; demanda 160;\n- autoajuda: 50 + 80 = 130; demanda cerca de 136;\n- romance: 40 + 106 = 146; demanda 140;\n- biografia: 46 + 50 = 96; demanda 80.\n\nO gerente só vai encomendar o gênero cujo estoque **não atende** a demanda.\n\nA pergunta: qual gênero e por quê?",
+  "correta": "Compare, gênero por gênero, **estoque total** com **demanda**:\n- ficção: 200 ≥ 160 ✔;\n- **autoajuda: 130 < ~136** ✘;\n- romance: 146 ≥ 140 ✔;\n- biografia: 96 ≥ 80 ✔.\n\nSó a **autoajuda** tem estoque menor que a demanda. Resposta **C**.",
+  "distratores": {
+   "A": "Ficção tem a maior demanda, mas também o maior estoque (200), que sobra.",
+   "B": "Ter a menor demanda não é motivo para encomendar; o critério é estoque insuficiente.",
+   "D": "Biografia tem o menor estoque, mas a demanda também é pequena (80) e o estoque (96) dá conta.",
+   "E": "O critério não separa brasileiros e estrangeiros; o romance tem estoque total suficiente."
+  },
+  "dica": "Em gráficos de barras agrupadas, **some as barras** de cada categoria antes de comparar com a linha.",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 154 (caderno azul, Poliedro)",
+    "url": "https://poliedroresolve.sistemapoliedro.com.br/vestibulares/enem/2025/enem-dia-2-16-11-2025-dia-2-azul/questao-154-geral-dia-2-azul-enem-2025",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Poliedro"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos de estatística e probabilidade",
+    "topico": "representação e análise de dados",
+    "subtopico": "Comparar soma de barras com linha de demanda"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** interpretar um gráfico combinado (barras e linha) para tomar uma decisão.\n\n**O que facilita:** a diferença na autoajuda é visível no gráfico.\n\n**O que dificulta:** as alternativas trazem justificativas \"plausíveis\" com critérios diferentes (maior demanda, menor estoque); é preciso usar o critério do enunciado.\n\n**Dados do INEP:** MT H26; fácil.",
+   "em_sala": "Use a questão para treinar a leitura do critério: peça que os alunos reescrevam a regra do gerente com as próprias palavras e só então olhem o gráfico. Depois invente outro critério (encomendar o gênero com maior diferença) e veja se a resposta muda.",
+   "atualidades": "Livrarias e supermercados usam dados de vendas e estoque para decidir compras. Errar a previsão gera falta de produto ou encalhe, os dois com custo.",
+   "recursos": []
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://poliedroresolve.sistemapoliedro.com.br/vestibulares/enem/2025/enem-dia-2-16-11-2025-dia-2-azul/questao-154-geral-dia-2-azul-enem-2025"
+  ]
+ },
+ "155": {
+  "enunciado": "**Dez casais** fundaram um grupo de dança e vão formar uma diretoria com **presidente, secretário e tesoureiro**. Regra: **no máximo uma pessoa de cada casal** pode ter um cargo.\n\nA pergunta: quantas diretorias diferentes são possíveis?",
+  "correta": "Escolha cargo por cargo (a ordem importa, porque os cargos são diferentes):\n- **presidente:** qualquer uma das **20** pessoas;\n- **secretário:** não pode ser o presidente nem seu cônjuge → 20 − 2 = **18**;\n- **tesoureiro:** tiram-se os dois casais já usados → 20 − 4 = **16**.\n\nTotal: **20 × 18 × 16**. Resposta **B**.\n\nConferindo por outro caminho: escolher os casais para cada cargo (10 × 9 × 8) e, em cada casal, qual pessoa (2 × 2 × 2) dá 10 × 9 × 8 × 8 = 20 × 18 × 16.",
+  "distratores": {
+   "A": "10 × 9 × 8 escolhe os casais, mas esquece que, em cada casal, há 2 pessoas possíveis.",
+   "C": "20 × 19 × 18 ignora a regra: permitiria marido e mulher na mesma diretoria.",
+   "D": "10 × 9 × 8 × 2 considera a escolha da pessoa só em um dos casais; são três casais, cada um com 2 opções (× 8).",
+   "E": "20 × 18 × 16 já conta tudo; multiplicar por 2 conta cada diretoria duas vezes."
+  },
+  "dica": "No princípio multiplicativo, a cada escolha **tire as opções proibidas** pela regra. Aqui, cada escolha elimina **duas** pessoas (a escolhida e o cônjuge).",
+  "recursos": [
+   {
+    "titulo": "Princípio fundamental da contagem",
+    "url": "https://pt.wikipedia.org/wiki/Princ%C3%ADpio_fundamental_da_contagem",
+    "tipo": "wikipedia",
+    "trecho": "correta"
+   },
+   {
+    "titulo": "Permutação",
+    "url": "https://pt.wikipedia.org/wiki/Permuta%C3%A7%C3%A3o",
+    "tipo": "wikipedia",
+    "trecho": "dica"
+   },
+   {
+    "titulo": "Resolução da questão 155 (caderno azul, Poliedro)",
+    "url": "https://poliedroresolve.sistemapoliedro.com.br/vestibulares/enem/2025/enem-dia-2-16-11-2025-dia-2-azul/questao-155-geral-dia-2-azul-enem-2025",
+    "tipo": "comentario",
+    "trecho": "analise",
+    "credito": "Poliedro"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "princípios de contagem",
+    "subtopico": "Princípio multiplicativo com restrição (um por casal)"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** aplicar o princípio fundamental da contagem com uma restrição.\n\n**O que facilita:** as alternativas estão em forma de produto, sem precisar calcular.\n\n**O que dificulta:** perceber que cada escolha elimina duas pessoas; C (sem restrição) e A (esquecendo as duas pessoas por casal) são tentadoras.\n\n**Dados do INEP:** MT H2; difícil.",
+   "em_sala": "Reduza o problema: 3 casais e 2 cargos. Os alunos listam todas as possibilidades (6 × 4 = 24) e conferem com a fórmula. Depois voltam aos 10 casais.",
+   "atualidades": "Regras de representatividade (como limitar parentes na mesma diretoria) são comuns em estatutos de associações, condomínios e órgãos públicos, para evitar concentração de poder.",
+   "recursos": [
+    {
+     "titulo": "Princípio fundamental da contagem",
+     "url": "https://pt.wikipedia.org/wiki/Princ%C3%ADpio_fundamental_da_contagem",
+     "tipo": "wikipedia"
+    },
+    {
+     "titulo": "Permutação",
+     "url": "https://pt.wikipedia.org/wiki/Permuta%C3%A7%C3%A3o",
+     "tipo": "wikipedia"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://poliedroresolve.sistemapoliedro.com.br/vestibulares/enem/2025/enem-dia-2-16-11-2025-dia-2-azul/questao-155-geral-dia-2-azul-enem-2025"
+  ]
+ },
+ "156": {
+  "enunciado": "Um banhista fez um **esboço** de um sol que mede **20 cm** de largura e 20 cm de altura. O artista ampliou o desenho na areia, mantendo as proporções, e essas medidas passaram a **30 m**.\n\nA pergunta: em que escala o esboço representa a obra?",
+  "correta": "Escala = medida no desenho ÷ medida real, **na mesma unidade**.\n\n30 m = **3 000 cm**. Escala = 20 ÷ 3 000 = **1 ÷ 150**, ou seja, **1 : 150**. Resposta **E**.",
+  "distratores": {
+   "A": "1 : 1,5 vem de dividir 30 por 20 sem converter metros em centímetros.",
+   "B": "1 : 2,25 é (1,5)²: uma razão de áreas, e ainda sem converter as unidades.",
+   "C": "1 : 10 não corresponde à razão entre 20 cm e 3 000 cm.",
+   "D": "1 : 100 corresponderia a uma obra de 20 m, não de 30 m."
+  },
+  "dica": "Escala só faz sentido com **unidades iguais**: converta tudo para centímetros antes de dividir.",
+  "recursos": [
+   {
+    "titulo": "Escala cartográfica",
+    "url": "https://pt.wikipedia.org/wiki/Escala_cartogr%C3%A1fica",
+    "tipo": "wikipedia",
+    "trecho": "correta"
+   },
+   {
+    "titulo": "Questão 156 comentada (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2025/segundo-dia/em-qual-escala-esse-desenho-representa-obra-de-arte/",
+    "tipo": "comentario",
+    "trecho": "analise",
+    "credito": "Descomplica"
+   },
+   {
+    "titulo": "Questão 156 resolvida (Aprova Total)",
+    "url": "https://aprovatotal.com.br/?p=61405",
+    "tipo": "comentario",
+    "trecho": "B",
+    "credito": "Aprova Total"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos geométricos",
+    "topico": "grandezas, unidades de medida e escalas",
+    "subtopico": "Escala de ampliação: 20 cm para 30 m"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** determinar uma escala a partir de medidas em unidades diferentes.\n\n**O que facilita:** os números são redondos.\n\n**O que dificulta:** a conversão de metros para centímetros (A) e a confusão entre escala linear e de área (B).\n\n**Dados do INEP:** MT H11; dificuldade mediana.",
+   "em_sala": "Peça que os alunos façam um desenho pequeno e calculem o tamanho que ele teria na quadra da escola em escalas 1 : 50 e 1 : 100. Se possível, desenhem com giz na quadra.",
+   "atualidades": "Artistas de areia e de murais grandes usam grades e escalas para ampliar esboços. A mesma técnica é usada em plantas de casas, maquetes e mapas.",
+   "recursos": [
+    {
+     "titulo": "Escala cartográfica",
+     "url": "https://pt.wikipedia.org/wiki/Escala_cartogr%C3%A1fica",
+     "tipo": "wikipedia"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2025/segundo-dia/em-qual-escala-esse-desenho-representa-obra-de-arte/",
+   "https://aprovatotal.com.br/?p=61405"
+  ]
+ },
+ "157": {
+  "enunciado": "Num estudo com enfermeiros, a concentração de **cortisol** (hormônio ligado ao estresse) na saliva **num dia de trabalho (T)** foi, em média, **1,59 vezes** a de **um dia de folga (F)**.\n\nA pergunta: qual relação entre T e F foi obtida?",
+  "correta": "\"T é 1,59 **vezes** F\" significa T = 1,59 · F. Dividindo os dois lados por F:\n\n**T/F = 1,59**. Resposta **C**.",
+  "distratores": {
+   "A": "T = 1,59 + F seria \"1,59 **a mais**\", uma soma; o texto fala em \"vezes\".",
+   "B": "Além de usar soma, inverte os papéis: diz que F é maior que T.",
+   "D": "F/T = 1,59 inverte a razão: diria que no dia de folga o cortisol é maior.",
+   "E": "O produto F · T não tem significado no texto."
+  },
+  "dica": "\"**A é k vezes B**\" → A = k·B → **A/B = k**. Cuidado com a ordem da divisão.",
+  "recursos": [
+   {
+    "titulo": "Proporcionalidade",
+    "url": "https://pt.wikipedia.org/wiki/Proporcionalidade",
+    "tipo": "wikipedia",
+    "trecho": "dica"
+   },
+   {
+    "titulo": "Questão 157 comentada (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2025/segundo-dia/nesse-estudo-relacao-obtida-entre-t-e-f-foi/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   },
+   {
+    "titulo": "Questão 157 resolvida (Aprova Total)",
+    "url": "https://aprovatotal.com.br/?p=61406",
+    "tipo": "comentario",
+    "trecho": "analise",
+    "credito": "Aprova Total"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "razões e proporções",
+    "subtopico": "Tradução de \"k vezes\" em razão T/F = k"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos algébricos",
+    "topico": "equações e inequações",
+    "subtopico": "Modelar uma relação verbal com equação"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** traduzir uma relação verbal multiplicativa em linguagem algébrica.\n\n**O que facilita:** é uma única relação.\n\n**O que dificulta:** confundir \"vezes\" com \"a mais\" (A) e inverter a razão (D).\n\n**Dados do INEP:** MT H19; dificuldade mediana.",
+   "em_sala": "Faça uma lista de frases do cotidiano (\"o preço dobrou\", \"custa 10 reais a mais\", \"tem um terço da altura\") e peça que os alunos escrevam cada uma como equação. Discuta a diferença entre relações aditivas e multiplicativas.",
+   "atualidades": "O estudo citado (Revista da Escola de Enfermagem da USP, 2013) mostra como o estresse no trabalho de profissionais de saúde pode ser medido por marcadores biológicos, tema que ganhou destaque depois da pandemia.",
+   "recursos": [
+    {
+     "titulo": "Proporcionalidade",
+     "url": "https://pt.wikipedia.org/wiki/Proporcionalidade",
+     "tipo": "wikipedia"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2025/segundo-dia/nesse-estudo-relacao-obtida-entre-t-e-f-foi/",
+   "https://aprovatotal.com.br/?p=61406"
+  ]
+ },
+ "158": {
+  "enunciado": "Um estacionamento tem **120 vagas, todas ocupadas**. Despesas: **R$ 14 240,00** de manutenção + **R$ 36,00 de seguro por veículo**. O seguro vai **subir 20%**; a manutenção não muda. O dono quer **lucro de R$ 10 000,00** por mês.\n\nA pergunta: qual será a nova mensalidade?",
+  "correta": "**1. Novo seguro por veículo:** 36 × 1,20 = **R$ 43,20**; para 120 vagas: 43,20 × 120 = **R$ 5 184,00**.\n\n**2. Despesas totais:** 14 240 + 5 184 = **R$ 19 424,00**.\n\n**3. Arrecadação necessária:** despesas + lucro = 19 424 + 10 000 = **R$ 29 424,00**.\n\n**4. Mensalidade:** 29 424 ÷ 120 = **R$ 245,20**. Resposta **C**.",
+  "distratores": {
+   "A": "R$ 185,60 é menor que o necessário: com esse valor, as 120 mensalidades não cobrem despesas + lucro (R$ 29 424,00).",
+   "B": "R$ 226,09 não corresponde à divisão do total necessário pelas 120 vagas.",
+   "D": "R$ 268,93 é mais do que o necessário; aparece quando o aumento de 20% é aplicado sobre uma base errada.",
+   "E": "R$ 285,60 também passa do valor necessário; confira se cada despesa foi contada uma única vez."
+  },
+  "dica": "Monte a conta em blocos: **despesas novas + lucro = arrecadação**; depois divida pelo número de clientes.",
+  "recursos": [
+   {
+    "titulo": "Questão 158 comentada (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2025/segundo-dia/o-valor-em-real-da-mensalidade-reajustada-sera/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   },
+   {
+    "titulo": "Questão 158 resolvida (Aprova Total)",
+    "url": "https://aprovatotal.com.br/?p=61407",
+    "tipo": "comentario",
+    "trecho": "analise",
+    "credito": "Aprova Total"
+   },
+   {
+    "titulo": "Questão do estacionamento resolvida (Plataforma Assaad; nº 165 no caderno amarelo)",
+    "url": "https://plataformaassaad.com.br/questao-165-caderno-amarelo-enem-2025-dia-2/",
+    "tipo": "comentario",
+    "trecho": "D",
+    "credito": "Plataforma Assaad"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "porcentagem e juros",
+    "subtopico": "Aumento de 20% no seguro por veículo"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos algébricos",
+    "topico": "equações e inequações",
+    "subtopico": "Receita = despesas + lucro"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** calcular um preço a partir de custos fixos, custos por unidade e lucro desejado.\n\n**O que facilita:** os números fecham bem.\n\n**O que dificulta:** aplicar os 20% só ao seguro (não à manutenção) e lembrar de incluir o lucro.\n\n**Dados do INEP:** MT H18; dificuldade mediana.",
+   "em_sala": "Proponha que os alunos montem a \"planilha\" de um negócio simples (cantina, rifa da turma): custos fixos, custos por unidade, lucro desejado e preço. Depois simulem um aumento de custo e recalculem.",
+   "atualidades": "Reajustes de mensalidades, aluguéis e planos costumam repassar aumentos de custos. Entender a composição do preço ajuda o consumidor a avaliar se um reajuste é razoável.",
+   "recursos": []
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2025/segundo-dia/o-valor-em-real-da-mensalidade-reajustada-sera/",
+   "https://aprovatotal.com.br/?p=61407",
+   "https://plataformaassaad.com.br/questao-165-caderno-amarelo-enem-2025-dia-2/"
+  ]
+ },
+ "159": {
+  "enunciado": "Uma sorveteria guarda sorvete em potes de **20 000 cm³** e serve porções de **250 mL** por taça.\n\nA pergunta: quantas taças saem de um pote cheio?",
+  "correta": "Use a equivalência **1 cm³ = 1 mL**. Então o pote tem **20 000 mL** (20 litros).\n\n20 000 ÷ 250 = **80 taças**. Resposta **D**.",
+  "distratores": {
+   "A": "5 taças viria de dividir 20 por 4 sem converter corretamente as unidades.",
+   "B": "8 taças erra a conversão por um fator 10.",
+   "C": "50 taças aparece com erros de conversão ou divisão (por exemplo, usar 400 mL por taça).",
+   "E": "800 taças erra a conversão para mais (dez vezes o correto)."
+  },
+  "dica": "Guarde: **1 mL = 1 cm³** e **1 L = 1 000 cm³ = 1 dm³**.",
+  "recursos": [
+   {
+    "titulo": "Litro",
+    "url": "https://pt.wikipedia.org/wiki/Centilitro",
+    "tipo": "wikipedia",
+    "trecho": "correta"
+   },
+   {
+    "titulo": "Metro cúbico",
+    "url": "https://pt.wikipedia.org/wiki/Metro_c%C3%BAbico",
+    "tipo": "wikipedia",
+    "trecho": "dica"
+   },
+   {
+    "titulo": "Questão 159 comentada (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2025/segundo-dia/quantidade-de-tacas-que-ele-consegue-servir-partir/",
+    "tipo": "comentario",
+    "trecho": "analise",
+    "credito": "Descomplica"
+   },
+   {
+    "titulo": "Questão 159 resolvida (Aprova Total)",
+    "url": "https://aprovatotal.com.br/?p=61408",
+    "tipo": "comentario",
+    "trecho": "B",
+    "credito": "Aprova Total"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos geométricos",
+    "topico": "grandezas, unidades de medida e escalas",
+    "subtopico": "Conversão cm³ ↔ mL e divisão em porções"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** converter unidades de volume e calcular quantas porções cabem num recipiente.\n\n**O que facilita:** a conversão é direta (1 cm³ = 1 mL).\n\n**O que dificulta:** quem não lembra a equivalência erra por fatores de 10.\n\n**Dados do INEP:** MT H12; dificuldade mediana.",
+   "em_sala": "Traga um copo medidor e um cubinho de 1 cm³ (ou de 1 dm³ de papelão) para mostrar que um cubo de 10 cm de aresta tem 1 litro. Depois os alunos estimam quantos copos de 250 mL cabem numa garrafa de 2 L.",
+   "atualidades": "Embalagens de sorvete e de bebidas trazem o volume em litros ou mililitros; potes de \"2 litros\" de sorvete têm 2 000 cm³. Comparar preço por litro ajuda a escolher a embalagem mais vantajosa.",
+   "recursos": [
+    {
+     "titulo": "Litro",
+     "url": "https://pt.wikipedia.org/wiki/Centilitro",
+     "tipo": "wikipedia"
+    },
+    {
+     "titulo": "Metro cúbico",
+     "url": "https://pt.wikipedia.org/wiki/Metro_c%C3%BAbico",
+     "tipo": "wikipedia"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2025/segundo-dia/quantidade-de-tacas-que-ele-consegue-servir-partir/",
+   "https://aprovatotal.com.br/?p=61408"
+  ]
+ },
  "160": {
   "enunciado": "Um recipiente está enchendo, e a altura da água (D) muda com o tempo (T) segundo a fórmula **D = k + tg[p(T + m)]**. Não se assuste com a tangente: o gráfico já entrega tudo de que você precisa. Ele mostra o ponto **(2,5; 30)** e as duas **assíntotas** (as linhas verticais que a curva nunca toca).\n\nSua missão é descobrir três números: **k** (sobe ou desce o gráfico), **p** (estica ou encolhe) e **m** (empurra para os lados).",
   "correta": "Três passos resolvem:\n\n1. **Achar p.** A tangente se repete a cada π. Em tg[p(...)] ela se repete a cada π/p. A distância entre as assíntotas do gráfico é (5 + 2π)/2 − (5 − 2π)/2 = **2π**. Então π/p = 2π, e **p = 1/2**.\n2. **Achar m.** A tangente vale zero bem no meio entre as assíntotas, que é **T = 2,5**. Para o \"miolo\" da tangente zerar ali, T + m = 0 quando T = 2,5. Logo **m = −5/2**.\n3. **Achar k.** No meio, a tangente vale 0, então D = k. O gráfico mostra D = 30 em T = 2,5. Logo **k = 30**.\n\nResultado: **D = 30 + tg[½(T − 5/2)]**, alternativa **E**.",
@@ -4391,5 +4879,134 @@
    "analise": "**Objetivo:** reconhecer como os parâmetros de y = k + tg[p(x + m)] alteram o gráfico da tangente (translação vertical, translação horizontal e período) e extrair esses parâmetros de informações visuais (assíntotas e ponto de inflexão).\n\n**O que facilita:** o gráfico já marca as assíntotas e o ponto central (2,5; 30), e as alternativas diferem em parâmetros fáceis de testar. Calcular a distância entre as assíntotas (2π) elimina rapidamente as alternativas com p ≠ 1/2.\n\n**O que dificulta:** a função tangente é menos trabalhada que seno e cosseno, e muitos estudantes não lembram que o período dela é π (e não 2π). As assíntotas escritas com π e frações intimidam. Os distratores exploram trocas plausíveis: usar 2,5 ou 4 como k, ou o centro errado (T − 5 em vez de T − 5/2).\n\n**Dados do INEP:** habilidade H19 de Matemática (\"identificar representações algébricas que expressem a relação entre grandezas\"); dificuldade equivalente a uma nota de cerca de 1049 pontos, uma das mais altas do banco (faixa \"Impossível\"). Na prática, poucos candidatos dominam os parâmetros da tangente."
   },
   "dica": "Questões com funções \"assustadoras\" quase sempre se resolvem com 2 ou 3 propriedades básicas. Pergunte: **onde a função zera? de quanto em quanto ela se repete? quanto ela subiu?**"
+ },
+ "161": {
+  "enunciado": "A figura mostra quarteirões (quadrados cinza) e uma rosa dos ventos. A casa do amigo é o quadradinho **A**, no canto **superior esquerdo** (noroeste) de um quarteirão. João mora numa casa de esquina no canto **nordeste** do seu quarteirão. O caminho dele: anda **para oeste** ao longo do próprio quarteirão, vira à direita (**norte**), anda **3 quarteirões**, vira à esquerda (**oeste**), e a casa do amigo fica no **segundo quarteirão** a oeste.\n\nA pergunta: qual é o quarteirão de João?",
+  "correta": "Resolva **de trás para frente**, partindo do quarteirão de A (3ª coluna, 4ª linha de cima para baixo):\n- no último trecho, João anda para **oeste** e encontra A no **2º quarteirão**: então ele virou à esquerda numa esquina **duas colunas a leste** de A → coluna **5**;\n- a casa de A fica no canto de cima do quarteirão, então João anda pela rua **acima da 4ª linha**;\n- antes disso, ele subiu **3 quarteirões**: começou na rua acima da **7ª linha** (a última), na coluna 5;\n- e ele saiu do canto **nordeste** do seu quarteirão andando para oeste ao longo dele: seu quarteirão é o da **coluna 5, 7ª linha**: o **P**.\n\nResposta **A**.",
+  "distratores": {
+   "B": "Q fica no alto do mapa; de lá, andar 3 quarteirões para o norte sairia da figura.",
+   "C": "R está na 1ª coluna, a oeste de A; o caminho termina andando para oeste até A, então João começa a leste dela.",
+   "D": "S está na mesma linha de A; de S não seria preciso subir 3 quarteirões.",
+   "E": "T está na 6ª coluna: andando para oeste ao longo de T e subindo, A ficaria no 3º quarteirão, não no 2º."
+  },
+  "dica": "Em trajetos com várias viradas, comece pelo **destino** e faça o caminho **ao contrário**, invertendo as direções.",
+  "recursos": [
+   {
+    "titulo": "Ponto cardeal",
+    "url": "https://pt.wikipedia.org/wiki/Ponto_cardeal",
+    "tipo": "wikipedia",
+    "trecho": "dica"
+   },
+   {
+    "titulo": "Rosa dos ventos",
+    "url": "https://pt.wikipedia.org/wiki/Rosa_dos_ventos",
+    "tipo": "wikipedia",
+    "trecho": "B"
+   },
+   {
+    "titulo": "Questão 161 comentada (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2025/segundo-dia/o-quarteirao-onde-se-encontra-casa-de-joao-e-representado-pelo-quadrado-com-letra/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   },
+   {
+    "titulo": "Questão 161 resolvida (Aprova Total)",
+    "url": "https://aprovatotal.com.br/?p=61402",
+    "tipo": "comentario",
+    "trecho": "analise",
+    "credito": "Aprova Total"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos geométricos",
+    "topico": "posições de retas",
+    "subtopico": "Localização e deslocamento em malha com pontos cardeais"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos algébricos/geométricos",
+    "topico": "plano cartesiano",
+    "subtopico": "Deslocamentos em malha quadriculada"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** interpretar instruções de deslocamento com pontos cardeais e localizar um ponto de partida.\n\n**O que facilita:** a malha é regular e há rosa dos ventos.\n\n**O que dificulta:** \"virar à direita\" depende do sentido de quem anda; e o detalhe dos cantos (nordeste do quarteirão de João, noroeste do quarteirão de A) muda a contagem. Uma das resoluções consultadas troca letras ao descrever o caminho, mas o gabarito oficial (P) confere com o raciocínio acima.\n\n**Dados do INEP:** MT H6; dificuldade mediana.",
+   "em_sala": "Faça a atividade no pátio: desenhe a malha com giz e peça que um aluno siga as instruções de olhos no papel enquanto outro confere. Depois, os alunos criam instruções para colegas acharem um \"tesouro\".",
+   "atualidades": "Aplicativos de navegação dão instruções como \"vire à direita em 200 m\". Saber se orientar sem o celular, usando mapas e pontos cardeais, ainda é útil em trilhas, provas e emergências.",
+   "recursos": [
+    {
+     "titulo": "Ponto cardeal",
+     "url": "https://pt.wikipedia.org/wiki/Ponto_cardeal",
+     "tipo": "wikipedia"
+    },
+    {
+     "titulo": "Rosa dos ventos",
+     "url": "https://pt.wikipedia.org/wiki/Rosa_dos_ventos",
+     "tipo": "wikipedia"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2025/segundo-dia/o-quarteirao-onde-se-encontra-casa-de-joao-e-representado-pelo-quadrado-com-letra/",
+   "https://aprovatotal.com.br/?p=61402"
+  ]
+ },
+ "162": {
+  "enunciado": "Uma empresa produziu, num mês, **110 t de plástico de petróleo** e **80 t de plástico reciclado** (total 190 t). Reciclar 1 t custa **R$ 500,00**, que é **5%** do custo de produzir 1 t a partir de petróleo. No mês seguinte, ela quer produzir as mesmas **190 t** com **custo pelo menos 50% menor**.\n\nA pergunta: quantas toneladas, no mínimo, devem vir da reciclagem?",
+  "correta": "**1. Custo do plástico de petróleo:** 500 é 5% de x → x = 500 ÷ 0,05 = **R$ 10 000 por tonelada**.\n\n**2. Custo atual:** 110 × 10 000 + 80 × 500 = 1 100 000 + 40 000 = **R$ 1 140 000**.\n\n**3. Meta:** no máximo a metade: **R$ 570 000**.\n\n**4. Inequação** (r = toneladas recicladas):\n500r + 10 000(190 − r) ≤ 570 000\n1 900 000 − 9 500r ≤ 570 000\n9 500r ≥ 1 330 000 → **r ≥ 140**.\n\nResposta **B**.",
+  "distratores": {
+   "A": "Com 135 t recicladas, o custo fica acima de R$ 570 000 (a meta não é atingida).",
+   "C": "155 t atinge a meta, mas não é o **mínimo**.",
+   "D": "160 t é o dobro das 80 t atuais: \"dobrar a reciclagem\" não é o que a meta pede.",
+   "E": "175 t também cumpre a meta, mas está longe do mínimo."
+  },
+  "dica": "\"Pelo menos 50% de redução\" vira **inequação**: custo novo ≤ metade do custo atual. Resolva e pegue o **menor** valor que satisfaz.",
+  "recursos": [
+   {
+    "titulo": "Questão 162 comentada (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2025/segundo-dia/para-que-no-mes-seguinte-empresa-atinja-meta-quantidade-minima-de-toneladas-de-plastico/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   },
+   {
+    "titulo": "Questão 162 resolvida (Aprova Total)",
+    "url": "https://aprovatotal.com.br/?p=61403",
+    "tipo": "comentario",
+    "trecho": "analise",
+    "credito": "Aprova Total"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos algébricos",
+    "topico": "equações e inequações",
+    "subtopico": "Inequação do 1º grau para custo de produção"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "porcentagem e juros",
+    "subtopico": "Custo por tonelada a partir de 5%"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** modelar uma meta de redução de custos com uma inequação do 1º grau.\n\n**O que facilita:** os números redondos depois de achar o custo de R$ 10 000.\n\n**O que dificulta:** interpretar \"5% do custo\" no sentido certo e montar a inequação com a produção total fixa (190 t).\n\n**Dados do INEP:** MT H23; difícil.",
+   "em_sala": "Peça que os alunos testem as alternativas na expressão do custo (montando uma tabela) antes de resolver a inequação. Discuta por que a reciclagem é mais barata nesse exemplo e quando isso não acontece na vida real.",
+   "atualidades": "No Brasil, a reciclagem de plástico ainda é baixa em comparação com a de latas de alumínio. Leis de logística reversa obrigam empresas a recolher parte das embalagens que colocam no mercado.",
+   "recursos": []
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2025/segundo-dia/para-que-no-mes-seguinte-empresa-atinja-meta-quantidade-minima-de-toneladas-de-plastico/",
+   "https://aprovatotal.com.br/?p=61403"
+  ]
  }
 }
