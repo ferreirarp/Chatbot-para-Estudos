@@ -3733,6 +3733,599 @@
    "https://poliedroresolve.sistemapoliedro.com.br/vestibulares/enem/2025/enem-dia-2-16-11-2025-dia-2-azul/questao-141-geral-dia-2-azul-enem-2025"
   ]
  },
+ "142": {
+  "enunciado": "Uma empresa vai adotar como padrão a **mediana** das velocidades de referência de **dez cidades**: 390, 380, 320, 390, 340, 380, 390, 400, 350 e 360 MB/s.\n\nA pergunta: qual será a velocidade adotada?",
+  "correta": "**1. Ordene:** 320, 340, 350, 360, **380, 380**, 390, 390, 390, 400.\n\n**2. Com 10 valores (quantidade par)**, a mediana é a média dos dois do meio (5º e 6º): (380 + 380) ÷ 2 = **380 MB/s**. Resposta **C**.",
+  "distratores": {
+   "A": "360 é o 4º valor da lista ordenada; ficou uma posição antes do meio.",
+   "B": "370 é a **média aritmética** (3 700 ÷ 10), não a mediana.",
+   "D": "390 é a **moda** (o valor que mais se repete), não a mediana.",
+   "E": "400 é o maior valor da tabela."
+  },
+  "dica": "Mediana = valor do **meio** da lista **ordenada**. Com quantidade par, faça a média dos dois centrais. Não confunda com média (soma ÷ quantidade) nem com moda (o mais frequente).",
+  "recursos": [
+   {
+    "titulo": "Mediana (estatística)",
+    "url": "https://pt.wikipedia.org/wiki/Mediana_(estat%C3%ADstica)",
+    "tipo": "wikipedia",
+    "trecho": "correta"
+   },
+   {
+    "titulo": "Média",
+    "url": "https://pt.wikipedia.org/wiki/M%C3%A9dia",
+    "tipo": "wikipedia",
+    "trecho": "B"
+   },
+   {
+    "titulo": "Moda (estatística)",
+    "url": "https://pt.wikipedia.org/wiki/Moda_(estat%C3%ADstica)",
+    "tipo": "wikipedia",
+    "trecho": "D"
+   },
+   {
+    "titulo": "Questão 142 comentada (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2025/segundo-dia/velocidade-de-referencia-em-megabyte-por-segundo-ser-adotada-por-essa-empresa-e/",
+    "tipo": "comentario",
+    "trecho": "analise",
+    "credito": "Descomplica"
+   },
+   {
+    "titulo": "Questão 142 resolvida (Aprova Total)",
+    "url": "https://aprovatotal.com.br/?p=61382",
+    "tipo": "comentario",
+    "trecho": "dica",
+    "credito": "Aprova Total"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos de estatística e probabilidade",
+    "topico": "medidas de tendência central (médias, moda e mediana)",
+    "subtopico": "Mediana de 10 valores (média dos dois centrais)"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** calcular a mediana de um conjunto com quantidade par de dados.\n\n**O que facilita:** os dois valores centrais são iguais.\n\n**O que dificulta:** esquecer de ordenar; as alternativas trazem a média (B) e a moda (D) como armadilhas.\n\n**Dados do INEP:** MT H27; fácil.",
+   "em_sala": "Peça que a turma calcule média, mediana e moda das alturas (ou idades) da sala. Depois troque o maior valor por um número absurdo (como 3 metros) e mostre que a média muda muito e a mediana quase nada.",
+   "atualidades": "Órgãos de estatística costumam divulgar a **mediana** da renda, e não só a média, porque poucos salários muito altos puxam a média para cima e escondem como vive a maioria.",
+   "recursos": [
+    {
+     "titulo": "Mediana (estatística)",
+     "url": "https://pt.wikipedia.org/wiki/Mediana_(estat%C3%ADstica)",
+     "tipo": "wikipedia"
+    },
+    {
+     "titulo": "Média",
+     "url": "https://pt.wikipedia.org/wiki/M%C3%A9dia",
+     "tipo": "wikipedia"
+    },
+    {
+     "titulo": "Moda (estatística)",
+     "url": "https://pt.wikipedia.org/wiki/Moda_(estat%C3%ADstica)",
+     "tipo": "wikipedia"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2025/segundo-dia/velocidade-de-referencia-em-megabyte-por-segundo-ser-adotada-por-essa-empresa-e/",
+   "https://aprovatotal.com.br/?p=61382"
+  ]
+ },
+ "143": {
+  "enunciado": "Cinco alimentos da cantina e seus rótulos:\n- batata chips: 3 porções, 170 mg de sódio por porção;\n- palitos salgados: 4 porções, 501 mg;\n- biscoito multigrãos: 8 porções, 264 mg;\n- biscoito de polvilho: 6 porções, 175 mg;\n- biscoito de água e sal: 5 porções, 166 mg.\n\nA pergunta: qual tem **menos sódio no pacote inteiro**?",
+  "correta": "Sódio no pacote = porções × sódio por porção:\n- batata chips: 3 × 170 = **510 mg**;\n- palitos: 4 × 501 = 2 004 mg;\n- multigrãos: 8 × 264 = 2 112 mg;\n- polvilho: 6 × 175 = 1 050 mg;\n- água e sal: 5 × 166 = 830 mg.\n\nO menor total é o da **batata chips**. Resposta **A**.",
+  "distratores": {
+   "B": "Os palitos têm o **maior** sódio por porção (501 mg) e mais de 2 000 mg no pacote.",
+   "C": "O multigrãos parece \"saudável\", mas tem 8 porções e o maior total (2 112 mg).",
+   "D": "O polvilho tem 6 porções: 1 050 mg no pacote, o dobro da batata.",
+   "E": "O biscoito de água e sal tem o menor sódio **por porção** (166 mg), mas com 5 porções chega a 830 mg. A pergunta é sobre o **pacote**."
+  },
+  "dica": "Leia o que a pergunta compara: **por porção** ou **por pacote**? Rótulos trazem valores por porção; para o pacote, multiplique.",
+  "recursos": [
+   {
+    "titulo": "Proporção direta",
+    "url": "https://pt.wikipedia.org/wiki/Propor%C3%A7%C3%A3o_direta",
+    "tipo": "wikipedia",
+    "trecho": "dica"
+   },
+   {
+    "titulo": "Resolução da questão 143 (caderno azul, Poliedro)",
+    "url": "https://poliedroresolve.sistemapoliedro.com.br/vestibulares/enem/2025/enem-dia-2-16-11-2025-dia-2-azul/questao-143-geral-dia-2-azul-enem-2025",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Poliedro"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "razões e proporções",
+    "subtopico": "Total de sódio por pacote: porções × mg por porção"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos de estatística e probabilidade",
+    "topico": "representação e análise de dados",
+    "subtopico": "Leitura de rótulos nutricionais"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** comparar quantidades totais a partir de dados por porção.\n\n**O que facilita:** multiplicações simples.\n\n**O que dificulta:** a alternativa E (menor valor por porção) e a ideia de que \"batata chips é o mais salgado\".\n\n**Dados do INEP:** MT H17; fácil.",
+   "em_sala": "Traga embalagens reais e peça que os alunos calculem o sódio do pacote e comparem com a recomendação diária para adultos (a OMS recomenda menos de 2 000 mg de sódio por dia). Discuta porções \"irreais\" nos rótulos.",
+   "atualidades": "Desde 2022, a Anvisa exige a rotulagem nutricional frontal (a lupa) em alimentos com muito sódio, açúcar ou gordura saturada, para facilitar a comparação na hora da compra.",
+   "recursos": [
+    {
+     "titulo": "Proporção direta",
+     "url": "https://pt.wikipedia.org/wiki/Propor%C3%A7%C3%A3o_direta",
+     "tipo": "wikipedia"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://poliedroresolve.sistemapoliedro.com.br/vestibulares/enem/2025/enem-dia-2-16-11-2025-dia-2-azul/questao-143-geral-dia-2-azul-enem-2025"
+  ]
+ },
+ "144": {
+  "enunciado": "Um protótipo foi feito juntando um **prisma hexagonal regular reto** e um **tronco de pirâmide hexagonal reta**: a **base maior do tronco coincide** com uma base do prisma. Regra de pintura: faces **congruentes** recebem a **mesma cor**; faces não congruentes, cores **diferentes**.\n\nA pergunta: quantas cores serão usadas?",
+  "correta": "Liste as faces que ficam **à mostra**:\n1. **6 retângulos** laterais do prisma (todos congruentes) → **1 cor**;\n2. **6 trapézios** laterais do tronco (todos congruentes) → **1 cor**;\n3. a **outra base do prisma** (hexágono grande) → **1 cor**;\n4. a **base menor do tronco** (hexágono pequeno) → **1 cor**.\n\nA base maior do tronco e a base do prisma em que ela se apoia ficam **coladas por dentro**: não são pintadas. Total: **4 cores**. Resposta **D**.",
+  "distratores": {
+   "A": "9 cores trataria vários grupos de faces congruentes como se fossem diferentes.",
+   "B": "8 cores aparece quando se conta cada tipo de face duas vezes ou se incluem as faces internas.",
+   "C": "6 cores costuma vir de contar as duas faces escondidas (a base do prisma e a base maior do tronco) como pintadas.",
+   "E": "3 cores junta os dois hexágonos à mostra numa cor só, mas eles têm tamanhos diferentes (não são congruentes)."
+  },
+  "dica": "Antes de contar, **desenhe o sólido** e risque as faces que ficam escondidas na junção. Depois agrupe as visíveis por congruência.",
+  "recursos": [
+   {
+    "titulo": "Poliedro (inclui a relação de Euler)",
+    "url": "https://pt.wikipedia.org/wiki/Poliedro",
+    "tipo": "wikipedia",
+    "trecho": "dica"
+   },
+   {
+    "titulo": "Questão 144 comentada (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2025/segundo-dia/qual-e-quantidade-de-cores-utilizadas-para-pintar-o-prototipo/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   },
+   {
+    "titulo": "Questão 144 resolvida (Aprova Total)",
+    "url": "https://aprovatotal.com.br/?p=61384",
+    "tipo": "comentario",
+    "trecho": "analise",
+    "credito": "Aprova Total"
+   },
+   {
+    "titulo": "Resolução da questão 144 (caderno azul, Poliedro)",
+    "url": "https://poliedroresolve.sistemapoliedro.com.br/vestibulares/enem/2025/enem-dia-2-16-11-2025-dia-2-azul/questao-144-geral-dia-2-azul-enem-2025",
+    "tipo": "comentario",
+    "trecho": "E",
+    "credito": "Poliedro"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos geométricos",
+    "topico": "características das figuras geométricas planas e espaciais",
+    "subtopico": "Faces de um sólido composto (prisma + tronco de pirâmide)"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos geométricos",
+    "topico": "congruência e semelhança de triângulos",
+    "subtopico": "Congruência de faces"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** visualizar um sólido composto sem figura e classificar suas faces por congruência.\n\n**O que facilita:** as contas são mínimas.\n\n**O que dificulta:** a questão **não tem figura**: o aluno precisa imaginar o sólido, lembrar que as faces da junção somem e que os dois hexágonos à mostra não são congruentes. Pelos dados do INEP, foi uma das questões mais difíceis da prova.\n\n**Dados do INEP:** MT H7; dificílima.",
+   "em_sala": "Monte o sólido com cartolina (ou massinha): um prisma hexagonal e um tronco. Peça que os grupos pintem seguindo a regra e comparem quantas cores usaram. A manipulação resolve a dificuldade de imaginar a peça.",
+   "atualidades": "Impressoras 3D são usadas para prototipagem na indústria, em próteses personalizadas e em escolas com laboratórios maker. Pensar em faces, arestas e vértices é parte do desenho dessas peças.",
+   "recursos": [
+    {
+     "titulo": "Poliedro (inclui a relação de Euler)",
+     "url": "https://pt.wikipedia.org/wiki/Poliedro",
+     "tipo": "wikipedia"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2025/segundo-dia/qual-e-quantidade-de-cores-utilizadas-para-pintar-o-prototipo/",
+   "https://aprovatotal.com.br/?p=61384",
+   "https://poliedroresolve.sistemapoliedro.com.br/vestibulares/enem/2025/enem-dia-2-16-11-2025-dia-2-azul/questao-144-geral-dia-2-azul-enem-2025"
+  ]
+ },
+ "145": {
+  "enunciado": "O gráfico mostra a **frequência respiratória** de um praticante avançado de meditação ao longo do tempo: até t₁ fica constante em f₁; em t₁ começa a meditação; a frequência **cai** até t₂, onde chega a f₂, e depois **fica constante**.\n\nA pergunta: como se comporta a frequência a partir de t₁?",
+  "correta": "Basta ler o gráfico em dois trechos:\n- **de t₁ a t₂:** a curva desce → a frequência **diminui**;\n- **depois de t₂:** a linha fica horizontal → a frequência fica **constante** em f₂.\n\nResposta **D**.",
+  "distratores": {
+   "A": "Antes de t₁ ela é constante, mas a partir de t₁ ela cai. Só fica constante de novo depois de t₂.",
+   "B": "Diretamente proporcional significaria crescer junto com o tempo; a frequência diminui.",
+   "C": "Inversamente proporcional seria uma curva do tipo f = k/t, que nunca se estabiliza; aqui a curva fica horizontal após t₂.",
+   "E": "Depois de t₂ a frequência para de diminuir; e entre t₁ e t₂ a queda é curva, não uma reta."
+  },
+  "dica": "Leia o gráfico **por trechos**: subindo, descendo ou horizontal. Só use \"proporcional\" se a relação for do tipo y = k·x ou y = k/x.",
+  "recursos": [
+   {
+    "titulo": "Proporção inversa",
+    "url": "https://pt.wikipedia.org/wiki/Propor%C3%A7%C3%A3o_inversa",
+    "tipo": "wikipedia",
+    "trecho": "C"
+   },
+   {
+    "titulo": "Resolução da questão 145 (caderno azul, Poliedro)",
+    "url": "https://poliedroresolve.sistemapoliedro.com.br/vestibulares/enem/2025/enem-dia-2-16-11-2025-dia-2-azul/questao-145-geral-dia-2-azul-enem-2025",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Poliedro"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos algébricos",
+    "topico": "gráficos e funções",
+    "subtopico": "Leitura de gráfico: trecho decrescente seguido de trecho constante"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** descrever o comportamento de uma grandeza a partir de um gráfico.\n\n**O que facilita:** o gráfico é simples e as marcações t₁ e t₂ estão destacadas.\n\n**O que dificulta:** praticamente nada; foi a questão mais fácil da prova, segundo a escala do INEP.\n\n**Dados do INEP:** MT H20; facílima.",
+   "em_sala": "Peça que os alunos meçam a própria frequência respiratória em repouso, depois de pular por 1 minuto e depois de 3 minutos de respiração lenta. Montem um gráfico coletivo e descrevam os trechos.",
+   "atualidades": "Práticas de respiração e meditação são estudadas como apoio no controle da ansiedade. O SUS inclui a meditação entre as Práticas Integrativas e Complementares oferecidas na rede pública.",
+   "recursos": [
+    {
+     "titulo": "Proporção inversa",
+     "url": "https://pt.wikipedia.org/wiki/Propor%C3%A7%C3%A3o_inversa",
+     "tipo": "wikipedia"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://poliedroresolve.sistemapoliedro.com.br/vestibulares/enem/2025/enem-dia-2-16-11-2025-dia-2-azul/questao-145-geral-dia-2-azul-enem-2025"
+  ]
+ },
+ "146": {
+  "enunciado": "A marca de referência dos 100 metros rasos é **10,00 s**. Em 2009, **Usain Bolt** fez o recorde mundial com **9,58 s**.\n\nA pergunta: qual a diferença entre as duas marcas?",
+  "correta": "10,00 − 9,58 = **0,42 s**. Resposta **B**.\n\nDica para não errar: alinhe as vírgulas e complete com zeros (10,00 e 9,58).",
+  "distratores": {
+   "A": "0,02 aparece quando se subtrai só os centésimos de forma errada.",
+   "C": "0,52 vem de errar o \"empresta um\" na subtração.",
+   "D": "1,02 aparece quando se desalinham as casas decimais.",
+   "E": "1,42 soma um inteiro a mais; 9,58 está a menos de 1 segundo de 10."
+  },
+  "dica": "Em subtração de decimais, **alinhe as vírgulas** e complete com zeros. Depois confira: 9,58 + 0,42 = 10,00.",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 146 (caderno azul, Poliedro)",
+    "url": "https://poliedroresolve.sistemapoliedro.com.br/vestibulares/enem/2025/enem-dia-2-16-11-2025-dia-2-azul/questao-146-geral-dia-2-azul-enem-2025",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Poliedro"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "operações em conjuntos numéricos (naturais, inteiros, racionais e reais)",
+    "subtopico": "Subtração de números decimais"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** subtrair números decimais em um contexto esportivo.\n\n**O que facilita:** conta direta.\n\n**O que dificulta:** quase nada; erros vêm de desatenção com as casas decimais.\n\n**Dados do INEP:** MT H3; fácil.",
+   "em_sala": "Use cronômetros de celular e peça que os alunos meçam tempos de corridas curtas no pátio. Calculem diferenças em centésimos e discutam por que, no atletismo, os tempos são medidos com precisão de centésimo de segundo.",
+   "atualidades": "O recorde de 9,58 s, de 2009, resistiu por mais de quinze anos. No esporte de alto rendimento, melhorar alguns centésimos pode levar anos de treino e avanço em equipamentos.",
+   "recursos": []
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://poliedroresolve.sistemapoliedro.com.br/vestibulares/enem/2025/enem-dia-2-16-11-2025-dia-2-azul/questao-146-geral-dia-2-azul-enem-2025"
+  ]
+ },
+ "147": {
+  "enunciado": "Uma escola de idiomas tem dois gráficos:\n- **2023 (porcentagens):** inglês 60%, espanhol 25%, **francês 10%**, alemão 5%;\n- **2024 (quantidades):** inglês 280, espanhol 80, francês 20, alemão 20.\n\nPara 2025, o gerente estima: **total igual ao de 2024** e **porcentagens iguais às de 2023**.\n\nA pergunta: quantas matrículas em francês em 2025?",
+  "correta": "**1. Total de 2024:** 280 + 80 + 20 + 20 = **400**.\n\n**2. Porcentagem de francês em 2023:** **10%**.\n\n**3. Estimativa:** 10% de 400 = **40 matrículas**. Resposta **E**.",
+  "distratores": {
+   "A": "2 seria 10% de 20: aplica a porcentagem só às matrículas de francês de 2024.",
+   "B": "12 não sai da combinação dos dados pedida.",
+   "C": "20 é o número de matrículas em francês **em 2024**; a estimativa usa a porcentagem de 2023.",
+   "D": "22 não corresponde à regra do gerente (total de 2024 × porcentagem de 2023)."
+  },
+  "dica": "Quando o problema mistura dois gráficos, anote **o que vem de cada um**: aqui, o **total** vem de 2024 e a **porcentagem** vem de 2023.",
+  "recursos": [
+   {
+    "titulo": "Questão 147 comentada (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2025/segundo-dia/segundo-essa-estimativa-o-numero-de-matriculas-no-curso-de-frances-para-o-ano-de-2025-sera/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   },
+   {
+    "titulo": "Questão 147 resolvida (Aprova Total)",
+    "url": "https://aprovatotal.com.br/?p=61391",
+    "tipo": "comentario",
+    "trecho": "analise",
+    "credito": "Aprova Total"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos de estatística e probabilidade",
+    "topico": "representação e análise de dados",
+    "subtopico": "Combinar gráfico de setores (porcentagens) e de colunas (quantidades)"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "porcentagem e juros",
+    "subtopico": "10% de 400"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** combinar informações de dois gráficos diferentes.\n\n**O que facilita:** contas simples (soma e 10%).\n\n**O que dificulta:** a alternativa C (20) atrai quem lê o valor de francês direto no gráfico de 2024.\n\n**Dados do INEP:** MT H24; fácil.",
+   "em_sala": "Peça que os alunos refaçam a estimativa para os quatro idiomas (240, 100, 40, 20) e confiram que a soma dá 400. Discuta se a estimativa do gerente é razoável, já que a distribuição mudou de 2023 para 2024.",
+   "atualidades": "Planejar vagas e contratações a partir de dados de anos anteriores é rotina em escolas e empresas; a escolha de quais dados usar muda bastante o resultado.",
+   "recursos": []
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2025/segundo-dia/segundo-essa-estimativa-o-numero-de-matriculas-no-curso-de-frances-para-o-ano-de-2025-sera/",
+   "https://aprovatotal.com.br/?p=61391"
+  ]
+ },
+ "148": {
+  "enunciado": "A tela de um controle remoto mostra cinco deslocamentos de um carrinho, cada um com o comprimento **na tela** e a **escala**:\n- I: 9 cm, escala 1 : 100;\n- II: 5 cm, 1 : 300;\n- III: 5 cm, 1 : 600;\n- IV: 3 cm, 1 : 700;\n- V: 2 cm, 1 : 1 000.\n\nA pergunta: qual foi o maior deslocamento real?",
+  "correta": "Escala 1 : N quer dizer que 1 cm na tela vale **N cm** de verdade. Multiplique:\n- I: 9 × 100 = 900 cm;\n- II: 5 × 300 = 1 500 cm;\n- **III: 5 × 600 = 3 000 cm**;\n- IV: 3 × 700 = 2 100 cm;\n- V: 2 × 1 000 = 2 000 cm.\n\nO maior é o **III** (30 m). Resposta **C**.",
+  "distratores": {
+   "A": "O I tem o maior segmento **na tela** (9 cm), mas a escala é a menor: só 9 m reais.",
+   "B": "O II dá 15 m: mesma medida na tela que o III, mas com escala menor.",
+   "D": "O IV dá 21 m, menos que os 30 m do III.",
+   "E": "O V tem a maior escala (1 : 1 000), mas o segmento na tela é curto: 20 m."
+  },
+  "dica": "Escala: **real = tela × N**. O maior na tela não é necessariamente o maior de verdade.",
+  "recursos": [
+   {
+    "titulo": "Escala cartográfica",
+    "url": "https://pt.wikipedia.org/wiki/Escala_cartogr%C3%A1fica",
+    "tipo": "wikipedia",
+    "trecho": "correta"
+   },
+   {
+    "titulo": "Resolução da questão 148 (caderno azul, Poliedro)",
+    "url": "https://poliedroresolve.sistemapoliedro.com.br/vestibulares/enem/2025/enem-dia-2-16-11-2025-dia-2-azul/questao-148-geral-dia-2-azul-enem-2025",
+    "tipo": "comentario",
+    "trecho": "analise",
+    "credito": "Poliedro"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos geométricos",
+    "topico": "grandezas, unidades de medida e escalas",
+    "subtopico": "Comprimento real a partir da escala 1 : N"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** converter medidas em escala e comparar os valores reais.\n\n**O que facilita:** multiplicações diretas.\n\n**O que dificulta:** o desenho maior (I) e a escala maior (V) são armadilhas visuais.\n\n**Dados do INEP:** MT H11; fácil.",
+   "em_sala": "Use mapas do bairro em escalas diferentes (aplicativos permitem trocar o zoom e mostram a barra de escala). Peça que os alunos meçam a mesma rua em dois zooms e confiram que a distância real é a mesma.",
+   "atualidades": "Aplicativos de mapas mudam a escala automaticamente quando damos zoom, como a tela do controle da questão. A barra de escala no canto da tela é o que permite estimar distâncias.",
+   "recursos": [
+    {
+     "titulo": "Escala cartográfica",
+     "url": "https://pt.wikipedia.org/wiki/Escala_cartogr%C3%A1fica",
+     "tipo": "wikipedia"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://poliedroresolve.sistemapoliedro.com.br/vestibulares/enem/2025/enem-dia-2-16-11-2025-dia-2-azul/questao-148-geral-dia-2-azul-enem-2025"
+  ]
+ },
+ "149": {
+  "enunciado": "A **cúpula pentagonal giralongada** é um poliedro de Johnson (todas as faces são polígonos regulares). A figura mostra o sólido e uma **planificação**: 1 decágono, 1 pentágono, 5 quadrados e 25 triângulos.\n\nA pergunta: quantos **vértices** tem esse poliedro?",
+  "correta": "Use a **relação de Euler**: V − A + F = 2.\n\n**1. Faces:** 1 + 1 + 5 + 25 = **32**.\n\n**2. Arestas:** some os lados de todas as faces e divida por 2 (cada aresta é compartilhada por duas faces):\n10 + 5 + 5 × 4 + 25 × 3 = 10 + 5 + 20 + 75 = 110 → A = 110 ÷ 2 = **55**.\n\n**3. Vértices:** V = 2 + A − F = 2 + 55 − 32 = **25**. Resposta **B**.\n\nConferência por camadas: 5 vértices no pentágono do topo + 10 no anel do meio + 10 no decágono da base = 25.",
+  "distratores": {
+   "A": "21 vértices não satisfaz a relação de Euler com 32 faces e 55 arestas.",
+   "C": "55 é o número de **arestas**, não de vértices.",
+   "D": "80 não corresponde a nenhuma contagem correta de elementos do poliedro.",
+   "E": "110 é a soma dos lados de todas as faces na planificação, antes de dividir por 2 (cada aresta foi contada duas vezes)."
+  },
+  "dica": "Para contar arestas a partir das faces: **some os lados de todas as faces e divida por 2**. Depois, Euler: **V − A + F = 2**.",
+  "recursos": [
+   {
+    "titulo": "Poliedro (inclui a relação de Euler)",
+    "url": "https://pt.wikipedia.org/wiki/Poliedro",
+    "tipo": "wikipedia",
+    "trecho": "correta"
+   },
+   {
+    "titulo": "Questão 149 comentada (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2025/segundo-dia/quantos-vertices-tem-esse-poliedro/",
+    "tipo": "comentario",
+    "trecho": "analise",
+    "credito": "Descomplica"
+   },
+   {
+    "titulo": "Questão 149 resolvida (Aprova Total)",
+    "url": "https://aprovatotal.com.br/?p=61393",
+    "tipo": "comentario",
+    "trecho": "dica",
+    "credito": "Aprova Total"
+   },
+   {
+    "titulo": "Resolução da questão 149 (caderno azul, Poliedro)",
+    "url": "https://poliedroresolve.sistemapoliedro.com.br/vestibulares/enem/2025/enem-dia-2-16-11-2025-dia-2-azul/questao-149-geral-dia-2-azul-enem-2025",
+    "tipo": "comentario",
+    "trecho": "E",
+    "credito": "Poliedro"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos geométricos",
+    "topico": "características das figuras geométricas planas e espaciais",
+    "subtopico": "Relação de Euler num poliedro de Johnson a partir da planificação"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** usar a planificação e a relação de Euler para contar vértices.\n\n**O que facilita:** a planificação colorida permite contar as faces por tipo.\n\n**O que dificulta:** o nome estranho do poliedro intimida, e contar vértices diretamente na figura é confuso; as alternativas C e E trazem as contagens intermediárias (arestas e lados).\n\n**Dados do INEP:** MT H8; difícil.",
+   "em_sala": "Teste a estratégia \"lados ÷ 2 e depois Euler\" em sólidos conhecidos (cubo, pirâmide, prisma) antes de aplicar ao de Johnson. Se possível, imprima a planificação e monte o poliedro com a turma.",
+   "atualidades": "Poliedros de faces regulares aparecem em cúpulas geodésicas, embalagens e na arquitetura. Os 92 sólidos de Johnson foram listados em 1966, e depois se provou que a lista é completa.",
+   "recursos": [
+    {
+     "titulo": "Poliedro (inclui a relação de Euler)",
+     "url": "https://pt.wikipedia.org/wiki/Poliedro",
+     "tipo": "wikipedia"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2025/segundo-dia/quantos-vertices-tem-esse-poliedro/",
+   "https://aprovatotal.com.br/?p=61393",
+   "https://poliedroresolve.sistemapoliedro.com.br/vestibulares/enem/2025/enem-dia-2-16-11-2025-dia-2-azul/questao-149-geral-dia-2-azul-enem-2025"
+  ]
+ },
+ "150": {
+  "enunciado": "Uma fábrica com **3 funcionários**, cada um trabalhando **6 h/dia**, produz **720 tijolos por dia**. Ela passa a ter **5 funcionários** trabalhando **9 h/dia**. Todos produzem a mesma quantidade por hora.\n\nA pergunta: quantos tijolos por dia serão produzidos?",
+  "correta": "**1. Produção por funcionário por hora:** 720 ÷ (3 × 6) = 720 ÷ 18 = **40 tijolos**.\n\n**2. Nova produção:** 5 funcionários × 9 h × 40 = **1 800 tijolos por dia**. Resposta **D**.\n\nOu por regra de três composta: 720 × (5/3) × (9/6) = 720 × 2,5 = 1 800.",
+  "distratores": {
+   "A": "800 trata uma das grandezas como inversamente proporcional; mais gente e mais horas só **aumentam** a produção.",
+   "B": "1 080 considera só o aumento das horas (720 × 9/6), esquecendo os funcionários a mais.",
+   "C": "1 200 considera só o aumento de funcionários (720 × 5/3), esquecendo as horas a mais.",
+   "E": "2 520 não corresponde à proporção; aparece quando se somam aumentos em vez de multiplicá-los corretamente."
+  },
+  "dica": "Na regra de três composta, descubra a **produção de uma unidade** (1 funcionário, 1 hora) e depois multiplique pela nova situação.",
+  "recursos": [
+   {
+    "titulo": "Regra de três composta",
+    "url": "https://pt.wikipedia.org/wiki/Regra_de_tr%C3%AAs_composta",
+    "tipo": "wikipedia",
+    "trecho": "correta"
+   },
+   {
+    "titulo": "Regra de três",
+    "url": "https://pt.wikipedia.org/wiki/Regra_de_tr%C3%AAs",
+    "tipo": "wikipedia",
+    "trecho": "dica"
+   },
+   {
+    "titulo": "Resolução da questão 150 (caderno azul, Poliedro)",
+    "url": "https://poliedroresolve.sistemapoliedro.com.br/vestibulares/enem/2025/enem-dia-2-16-11-2025-dia-2-azul/questao-150-geral-dia-2-azul-enem-2025",
+    "tipo": "comentario",
+    "trecho": "analise",
+    "credito": "Poliedro"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "razões e proporções",
+    "subtopico": "Regra de três composta: funcionários × horas × produção"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "relações de dependência entre grandezas",
+    "subtopico": "Grandezas diretamente proporcionais"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** resolver um problema de proporcionalidade com três grandezas.\n\n**O que facilita:** os números se dividem bem (40 por funcionário-hora).\n\n**O que dificulta:** lembrar de aplicar os dois aumentos (B e C usam só um).\n\n**Dados do INEP:** MT H16; dificuldade mediana.",
+   "em_sala": "Proponha que os alunos resolvam de duas formas (\"unidade\" e regra de três composta) e comparem. Depois mude o problema: e se a fábrica quisesse 2 400 tijolos com 5 funcionários, quantas horas cada um trabalharia?",
+   "atualidades": "Tijolos ecológicos (de solo-cimento, prensados e sem queima) reduzem o uso de lenha nos fornos de olarias e são usados em programas de habitação popular.",
+   "recursos": [
+    {
+     "titulo": "Regra de três composta",
+     "url": "https://pt.wikipedia.org/wiki/Regra_de_tr%C3%AAs_composta",
+     "tipo": "wikipedia"
+    },
+    {
+     "titulo": "Regra de três",
+     "url": "https://pt.wikipedia.org/wiki/Regra_de_tr%C3%AAs",
+     "tipo": "wikipedia"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://poliedroresolve.sistemapoliedro.com.br/vestibulares/enem/2025/enem-dia-2-16-11-2025-dia-2-azul/questao-150-geral-dia-2-azul-enem-2025"
+  ]
+ },
+ "151": {
+  "enunciado": "Cada visitante recebe um código de **7 dígitos**, da esquerda para a direita:\n- 1 dígito: **andar** (1 a 4);\n- 2 dígitos: **setor** (01 a 20);\n- 3 dígitos: **funcionário** (001 a 135);\n- 1 dígito: **manhã (0)** ou **tarde (1)**.\n\nUm visitante chegou **às 10 h** para falar com o **funcionário 109**, do **setor 08**, no **2º andar**.\n\nA pergunta: qual é o código?",
+  "correta": "Monte na ordem:\n- andar: **2**;\n- setor: **08**;\n- funcionário: **109**;\n- manhã: **0**.\n\nCódigo: **2 08 109 0 → 2081090**. Resposta **D**.",
+  "distratores": {
+   "A": "0109082 coloca os blocos na ordem inversa e com o turno no começo.",
+   "B": "0281090 começa com o turno; o primeiro dígito deve ser o andar.",
+   "C": "1010982 começa com o dígito da tarde (1) e troca a ordem dos blocos.",
+   "E": "2810910 perde o zero do setor (escreve 8 em vez de 08) e desloca os outros números."
+  },
+  "dica": "Em códigos com campos de tamanho fixo, **complete com zeros à esquerda** (setor 08, não 8) e siga a ordem dada.",
+  "recursos": [
+   {
+    "titulo": "Questão 151 comentada (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2025/segundo-dia/o-codigo-de-identificacao-desse-visitante-e/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   },
+   {
+    "titulo": "Questão 151 resolvida (Aprova Total)",
+    "url": "https://aprovatotal.com.br/?p=61395",
+    "tipo": "comentario",
+    "trecho": "analise",
+    "credito": "Aprova Total"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "operações em conjuntos numéricos (naturais, inteiros, racionais e reais)",
+    "subtopico": "Sistema de numeração posicional: código com campos de tamanho fixo"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "princípios de contagem",
+    "subtopico": "Estrutura de códigos de identificação"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** montar um código seguindo regras de posição.\n\n**O que facilita:** basta seguir as instruções na ordem.\n\n**O que dificulta:** o zero à esquerda do setor (E). Foi uma das questões mais fáceis da prova.\n\n**Dados do INEP:** MT H1; facílima.",
+   "em_sala": "Aproveite para trabalhar o princípio multiplicativo: quantos códigos diferentes esse sistema permite? (4 × 20 × 135 × 2 = 21 600.) Compare com CPF, CEP e placas de carro.",
+   "atualidades": "Códigos com campos fixos estão em todo lugar: CEP, código de barras, CPF (com dígitos verificadores) e matrícula escolar. Cada posição carrega uma informação.",
+   "recursos": []
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2025/segundo-dia/o-codigo-de-identificacao-desse-visitante-e/",
+   "https://aprovatotal.com.br/?p=61395"
+  ]
+ },
  "160": {
   "enunciado": "Um recipiente está enchendo, e a altura da água (D) muda com o tempo (T) segundo a fórmula **D = k + tg[p(T + m)]**. Não se assuste com a tangente: o gráfico já entrega tudo de que você precisa. Ele mostra o ponto **(2,5; 30)** e as duas **assíntotas** (as linhas verticais que a curva nunca toca).\n\nSua missão é descobrir três números: **k** (sobe ou desce o gráfico), **p** (estica ou encolhe) e **m** (empurra para os lados).",
   "correta": "Três passos resolvem:\n\n1. **Achar p.** A tangente se repete a cada π. Em tg[p(...)] ela se repete a cada π/p. A distância entre as assíntotas do gráfico é (5 + 2π)/2 − (5 − 2π)/2 = **2π**. Então π/p = 2π, e **p = 1/2**.\n2. **Achar m.** A tangente vale zero bem no meio entre as assíntotas, que é **T = 2,5**. Para o \"miolo\" da tangente zerar ali, T + m = 0 quando T = 2,5. Logo **m = −5/2**.\n3. **Achar k.** No meio, a tangente vale 0, então D = k. O gráfico mostra D = 30 em T = 2,5. Logo **k = 30**.\n\nResultado: **D = 30 + tg[½(T − 5/2)]**, alternativa **E**.",
