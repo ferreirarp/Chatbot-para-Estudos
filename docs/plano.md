@@ -9,16 +9,15 @@ em Word (.docx gerado no navegador), PDF (pela janela de impressão), HTML e
 texto (.txt). As opções de conteúdo (origem, cartão-resposta, gabarito)
 valem para todos os formatos.
 
+Feito (03/12/2026): painel “Cabeçalho e formatação” na montagem da prova.
+- Cabeçalho: escola, logotipo (reduzido a até 360 px), disciplina, professor(a), campo “Nota” opcional, instruções (uma por linha) e número das páginas no rodapé. Escola, disciplina, professor(a) e logotipo ficam guardados no navegador (`banco-enem-cabecalho`) para as próximas provas; o resto fica com cada prova.
+- Formatação: fonte com ou sem serifa, tamanho 10/11/12/14, espaço entre linhas, margens (1; 1,5; 2,5 cm) e tamanho das imagens (75/100/125%).
+- Word: 2 colunas nas questões (cabeçalho, cartão e gabarito em 1 coluna, por seções contínuas), estilos padrão com fonte e tamanho, rodapé “Página X de Y”. Testado convertendo no LibreOffice; não testado no Microsoft Word.
+
 A fazer:
-- **Formatação:** fonte e tamanho, espaçamento, margens, 1 ou 2 colunas no
-  Word, numeração das questões, alternativas em linha ou em lista, tamanho
-  das imagens.
-- **Cabeçalho:** nome da escola e logotipo, campos (nome, turma, data,
-  professor), instruções da prova, título e subtítulo, rodapé com
-  numeração de páginas.
-- Decidir se as escolhas ficam salvas com a prova (como as opções de
-  conteúdo) e se haverá modelos prontos (ex.: "simulado", "lista de
-  exercícios").
+- Modelos prontos (ex.: “simulado”, “lista de exercícios”), se fizerem falta no uso.
+- Alternativas em linha (quando curtas) e outra numeração das questões: não feitos.
+- No PDF pela janela de impressão, o número das páginas depende do navegador (Chrome e Edge recentes mostram; Firefox não).
 - Avaliar PDF gerado direto, sem a janela de impressão. Exige uma
   biblioteca externa; hoje o container não alcança os servidores de
   bibliotecas, então não há como testar daqui.
@@ -70,7 +69,6 @@ os microdados trazem `ITENS_PROVA` no mesmo formato.
 - Importadas: Banco ENEM Biologia (200, público), Prova bimestral e Recuperação da 2ª série (20), Estudos dirigidos 1 e 2 (63). As 83 da 2ª série ficam em `data/privado/` (fora do git).
 - Comentadas: as 83 da 2ª série (fichas em `data/privado/comentarios/`, geradas pelos scripts `lote*.py`; recursos com URL conferida em `recursos.py`).
 - Comentadas: todas as 283 (fichas em `scripts/fichas_banco200/` para as 200 do Banco; ainda sem revisão humana, `revisado: false`).
-- Pendente: questões da 1ª série (só foi encontrado o gabarito com rubricas, não o texto das questões).
 - O Estudo dirigido 1 não tem gabarito no original: as respostas comentadas foram escritas a partir dos trechos do livro e estão marcadas como tal.
 
 ## Perfis professor e estudante (30/11/2026)

@@ -292,6 +292,14 @@ dialog.editor::backdrop { background: rgba(10, 14, 20, .55); }
 .pv-lista .origem { color: var(--muted); font-size: .78rem; }
 .pv-lista button, #pvSalvas button { border: 1px solid var(--line); background: var(--bg); border-radius: 6px; padding: 1px 7px; font-size: .78rem; cursor: pointer; color: var(--ink); }
 .pv-opcoes { display: flex; flex-wrap: wrap; gap: 8px 18px; font-size: .86rem; align-items: center; }
+.pv-formato { border: 1px solid var(--line, #ddd); border-radius: var(--radius); padding: 6px 12px; }
+.pv-formato > summary { cursor: pointer; font-weight: 600; font-size: .9rem; }
+.pv-formato .grade { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 8px 14px; margin: 8px 0 4px; }
+.pv-formato h3 { font-size: .82rem; margin: 10px 0 0; color: var(--muted); text-transform: uppercase; letter-spacing: .04em; }
+.pv-formato textarea { border: 1px solid var(--line); border-radius: 8px; padding: 7px 9px; background: var(--bg); font: inherit; font-size: .9rem; color: var(--ink); min-height: 4.5em; resize: vertical; }
+.pv-formato .campo-pv select { border: 1px solid var(--line); border-radius: 8px; padding: 6px 8px; background: var(--bg); color: var(--ink); font-size: .92rem; }
+.pv-formato .logo-linha { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
+.pv-formato .logo-linha img { max-height: 40px; max-width: 120px; border: 1px solid var(--line); border-radius: 4px; background: #fff; }
 .pv-opcoes select { width: auto; border: 1px solid var(--line); border-radius: 6px; padding: 3px 6px; background: var(--bg); }
 #pvSalvas { font-size: .86rem; display: grid; gap: 4px; }
 #pvSalvas .salva { display: flex; gap: 8px; align-items: baseline; flex-wrap: wrap; }
@@ -308,15 +316,24 @@ dialog.editor::backdrop { background: rgba(10, 14, 20, .55); }
 .pv-doc .p-cab { border: 1.5px solid #000; padding: 3mm 4mm; margin-bottom: 5mm; font-family: Inter, Arial, sans-serif; }
 .pv-doc .p-cab h1 { font-size: 14pt; margin: 0 0 2mm; }
 .pv-doc .p-cab .campos { display: grid; grid-template-columns: 3fr 1fr 1fr; gap: 3mm; font-size: 9.5pt; }
+.pv-doc .p-cab .campos.com-nota { grid-template-columns: 3fr 1fr 1fr 1fr; }
 .pv-doc .p-cab .campos span { border-bottom: 1px solid #000; padding-top: 4mm; }
+.pv-doc .p-topo { display: flex; gap: 4mm; align-items: center; }
+.pv-doc .p-logo { max-height: 18mm; max-width: 40mm; width: auto; }
+.pv-doc .p-escola { font-size: 10pt; font-weight: 700; text-transform: uppercase; letter-spacing: .02em; }
+.pv-doc .p-sub { font-size: 9.5pt; margin-bottom: 1mm; }
+.pv-doc .p-instr { border: 1px solid #000; padding: 2mm 4mm; margin: -2mm 0 5mm; font: .9em/1.35 Inter, Arial, sans-serif; }
+.pv-doc .p-instr p { margin: 0 0 1mm; }
+.pv-doc.sem-serifa { font-family: Inter, Arial, sans-serif; }
+.pv-doc.sem-serifa .b-linhas { font-family: inherit; }
 .pv-doc .p-cols2 { column-count: 2; column-gap: 8mm; column-rule: 1px solid #888; }
 .pv-doc .p-q { break-inside: avoid; margin: 0 0 6mm; }
-.pv-doc .p-num { font: 700 10pt Inter, Arial, sans-serif; margin-bottom: 1.5mm; border-bottom: 1px solid #000; }
-.pv-doc .p-num span { font-weight: 400; font-size: 8pt; color: #333; }
+.pv-doc .p-num { font: 700 .95em Inter, Arial, sans-serif; margin-bottom: 1.5mm; border-bottom: 1px solid #000; }
+.pv-doc .p-num span { font-weight: 400; font-size: .78em; color: #333; }
 .pv-doc p { margin: 0 0 2mm; }
-.pv-doc .cite { font-size: 8pt; text-align: right; color: #222; }
-.pv-doc .b-titulo { font: 700 9.5pt Inter, Arial, sans-serif; margin: 3mm 0 1mm; }
-.pv-doc .b-legenda { font-size: 8.5pt; text-align: center; }
+.pv-doc .cite { font-size: .76em; text-align: right; color: #222; }
+.pv-doc .b-titulo { font: 700 .9em Inter, Arial, sans-serif; margin: 3mm 0 1mm; }
+.pv-doc .b-legenda { font-size: .81em; text-align: center; }
 .pv-doc .b-centro { text-align: center; }
 .pv-doc figure, .pv-doc .figura { margin: 2mm 0; border: 0; padding: 0; background: none; }
 .pv-doc figure img { display: block; max-width: 100%; height: auto; margin: 0 auto; }
@@ -411,6 +428,32 @@ dialog.editor::backdrop { background: rgba(10, 14, 20, .55); }
         <label><input type="checkbox" id="pvCartao" checked> Cartão-resposta</label>
         <label><input type="checkbox" id="pvGabarito" checked> Gabarito na última página</label>
       </div>
+      <details class="pv-formato" id="pvFormato">
+        <summary>Cabeçalho e formatação</summary>
+        <h3>Cabeçalho</h3>
+        <div class="grade">
+          <label class="campo-pv">Escola <input type="text" data-op="escola" placeholder="ex.: EEEFM Professor Fulano"></label>
+          <label class="campo-pv">Disciplina <input type="text" data-op="disciplina" placeholder="ex.: Biologia · 2ª série"></label>
+          <label class="campo-pv">Professor(a) <input type="text" data-op="professor"></label>
+          <div class="campo-pv">Logotipo
+            <div class="logo-linha"><img id="pvLogoVer" alt="Logotipo" hidden><input type="file" id="pvLogo" accept="image/png,image/jpeg,image/webp,image/gif"><button class="btn" type="button" id="pvLogoTirar" hidden>Tirar</button></div>
+          </div>
+        </div>
+        <label class="campo-pv">Instruções (uma por linha) <textarea data-op="instrucoes" placeholder="ex.: Use caneta azul ou preta.&#10;Duração: 1h40."></textarea></label>
+        <div class="pv-opcoes" style="margin-top:6px">
+          <label><input type="checkbox" data-op="nota"> Campo “Nota” no cabeçalho</label>
+          <label><input type="checkbox" data-op="paginas"> Número das páginas no rodapé</label>
+        </div>
+        <h3>Formatação</h3>
+        <div class="grade">
+          <label class="campo-pv">Fonte <select data-op="familia"><option value="serif">Com serifa (como o ENEM)</option><option value="sans">Sem serifa (Arial)</option></select></label>
+          <label class="campo-pv">Tamanho da letra <select data-op="tamanho" data-num><option value="10">10</option><option value="11">11</option><option value="12">12</option><option value="14">14 (ampliada)</option></select></label>
+          <label class="campo-pv">Espaço entre linhas <select data-op="entrelinhas" data-num><option value="1.2">Compacto</option><option value="1.42">Normal</option><option value="1.8">Amplo</option></select></label>
+          <label class="campo-pv">Margens <select data-op="margem"><option value="estreita">Estreitas (1 cm)</option><option value="normal">Normais (1,5 cm)</option><option value="larga">Largas (2,5 cm)</option></select></label>
+          <label class="campo-pv">Tamanho das imagens <select data-op="imagens" data-num><option value="75">Menores (75%)</option><option value="100">Normal</option><option value="125">Maiores (125%)</option></select></label>
+        </div>
+        <p class="explica">Valem para Imprimir, PDF, HTML e Word; o texto (.txt) usa só o cabeçalho. Escola, disciplina, professor(a) e logotipo ficam guardados para as próximas provas. No PDF, o número das páginas depende do navegador (Chrome e Edge recentes mostram).</p>
+      </details>
       <p class="explica" id="pvAviso"></p>
       <div class="actions">
         <button class="btn pri" type="button" id="pvImprimir">Imprimir</button>
@@ -426,7 +469,7 @@ dialog.editor::backdrop { background: rgba(10, 14, 20, .55); }
           <button class="btn" type="button" id="pvBaixar">HTML</button>
           <button class="btn" type="button" data-exportar="txt">Texto (.txt)</button>
         </div>
-        <p class="explica">O Word também abre no LibreOffice e no Google Docs. PDF e Imprimir usam a janela de impressão do navegador (destino “Salvar como PDF”); aqui no claude.ai, onde ela é bloqueada, baixam um arquivo que abre essa janela sozinho. As opções acima (origem, cartão-resposta, gabarito) valem para todos os formatos.</p>
+        <p class="explica">O Word também abre no LibreOffice e no Google Docs. PDF e Imprimir usam a janela de impressão do navegador (destino “Salvar como PDF”); aqui no claude.ai, onde ela é bloqueada, baixam um arquivo que abre essa janela sozinho. As opções acima (origem, cartão-resposta, gabarito, cabeçalho e formatação) valem para todos os formatos.</p>
       </fieldset>
       <p class="explica" id="pvEstado"></p>
       <div id="pvSalvas"></div>
@@ -1766,7 +1809,14 @@ dialog.editor::backdrop { background: rgba(10, 14, 20, .55); }
 
   // ================= Montar prova (impressa) =================
   const CHAVE_MONT = "banco-enem-montagem", CHAVE_PROVAS = "banco-enem-provas";
-  const MONT0 = () => ({ id: null, titulo: "", questoes: [], opcoes: { colunas: 2, fonte: true, cartao: true, gabarito: true } });
+  // escola, disciplina, professor(a) e logotipo valem para as próximas provas
+  const CHAVE_CAB = "banco-enem-cabecalho", CAMPOS_CAB = ["escola", "disciplina", "professor", "logo"];
+  const cabGuardado = () => { try { return JSON.parse(localStorage.getItem(CHAVE_CAB) || "{}") || {}; } catch (e) { return {}; } };
+  const OPCOES0 = () => Object.assign({ colunas: 2, fonte: true, cartao: true, gabarito: true,
+    escola: "", disciplina: "", professor: "", logo: "", instrucoes: "", nota: false, paginas: true,
+    familia: "serif", tamanho: 11, entrelinhas: 1.42, margem: "normal", imagens: 100 },
+  Object.fromEntries(Object.entries(cabGuardado()).filter(([k, v]) => CAMPOS_CAB.includes(k) && typeof v === "string")));
+  const MONT0 = () => ({ id: null, titulo: "", questoes: [], opcoes: OPCOES0() });
   let MONT = MONT0();
   try { const m = JSON.parse(localStorage.getItem(CHAVE_MONT) || "null"); if (m) MONT = Object.assign(MONT0(), m, { opcoes: Object.assign(MONT0().opcoes, m.opcoes || {}) }); } catch (e) { /* começa vazia */ }
   let provasSalvas = {};
@@ -1793,6 +1843,10 @@ dialog.editor::backdrop { background: rgba(10, 14, 20, .55); }
     const o = MONT.opcoes;
     $("pvTitulo").value = MONT.titulo; $("pvColunas").value = String(o.colunas);
     $("pvFonte").checked = o.fonte; $("pvCartao").checked = o.cartao; $("pvGabarito").checked = o.gabarito;
+    $("painelProva").querySelectorAll("[data-op]").forEach((el) => {
+      if (el.type === "checkbox") el.checked = !!o[el.dataset.op]; else el.value = String(o[el.dataset.op] ?? "");
+    });
+    mostrarLogo();
     const qs = questoesDaProva();
     $("pvLista").innerHTML = qs.length ? qs.map((q, i) => `<li><div class="linha"><span class="txt">${esc(textoCurto(q))} <span class="origem">· ${esc(origemCurta(q))}${q.lingua ? " · " + (q.lingua === "ingles" ? "Inglês" : "Espanhol") : ""}</span></span>
         <button type="button" data-pv="sobe" data-i="${i}" ${i ? "" : "disabled"} aria-label="Subir">↑</button><button type="button" data-pv="desce" data-i="${i}" ${i < qs.length - 1 ? "" : "disabled"} aria-label="Descer">↓</button><button type="button" data-pv="tira" data-i="${i}" aria-label="Tirar da prova">✕</button></div></li>`).join("")
@@ -1813,9 +1867,38 @@ dialog.editor::backdrop { background: rgba(10, 14, 20, .55); }
   $("fecharProva").addEventListener("click", () => { $("painelProva").hidden = true; });
   $("pvTitulo").addEventListener("input", () => { MONT.titulo = $("pvTitulo").value; salvarMont(); });
   ["pvColunas", "pvFonte", "pvCartao", "pvGabarito"].forEach((k) => $(k).addEventListener("change", () => {
-    MONT.opcoes = { colunas: Number($("pvColunas").value), fonte: $("pvFonte").checked, cartao: $("pvCartao").checked, gabarito: $("pvGabarito").checked };
+    Object.assign(MONT.opcoes, { colunas: Number($("pvColunas").value), fonte: $("pvFonte").checked, cartao: $("pvCartao").checked, gabarito: $("pvGabarito").checked });
     salvarMont();
   }));
+  function guardarCabecalho() {
+    try { localStorage.setItem(CHAVE_CAB, JSON.stringify(Object.fromEntries(CAMPOS_CAB.map((k) => [k, MONT.opcoes[k] || ""])))); } catch (e) { /* sem espaço: vale só para esta prova */ }
+  }
+  const lerOpcao = (el) => {
+    const k = el.dataset.op;
+    MONT.opcoes[k] = el.type === "checkbox" ? el.checked : "num" in el.dataset ? Number(el.value) : el.value;
+    if (CAMPOS_CAB.includes(k)) guardarCabecalho();
+    salvarMont();
+  };
+  $("pvFormato").addEventListener("input", (e) => { if (e.target.dataset.op && e.target.type !== "checkbox" && e.target.tagName !== "SELECT") lerOpcao(e.target); });
+  $("pvFormato").addEventListener("change", (e) => { if (e.target.dataset.op) lerOpcao(e.target); });
+  function mostrarLogo() {
+    const l = MONT.opcoes.logo;
+    $("pvLogoVer").hidden = $("pvLogoTirar").hidden = !l;
+    if (l) $("pvLogoVer").src = l; else $("pvLogoVer").removeAttribute("src");
+  }
+  // o logotipo vai reduzido (até 360 px de largura, PNG) para caber na prova salva
+  $("pvLogo").addEventListener("change", async () => {
+    const f = $("pvLogo").files[0]; if (!f) return;
+    try {
+      const bmp = await createImageBitmap(f), k = Math.min(1, 360 / bmp.width, 200 / bmp.height);
+      const c = document.createElement("canvas"); c.width = Math.max(1, Math.round(bmp.width * k)); c.height = Math.max(1, Math.round(bmp.height * k));
+      c.getContext("2d").drawImage(bmp, 0, 0, c.width, c.height);
+      MONT.opcoes.logo = c.toDataURL("image/png");
+      guardarCabecalho(); salvarMont(); mostrarLogo(); estadoProva("");
+    } catch (err) { estadoProva("Não foi possível usar essa imagem como logotipo: " + erroTexto(err)); }
+    $("pvLogo").value = "";
+  });
+  $("pvLogoTirar").addEventListener("click", () => { MONT.opcoes.logo = ""; guardarCabecalho(); salvarMont(); mostrarLogo(); });
   $("pvLista").addEventListener("click", (e) => {
     const b = e.target.closest("button[data-pv]"); if (!b) return;
     const i = Number(b.dataset.i), L = MONT.questoes, id = L[i];
@@ -1852,17 +1935,30 @@ dialog.editor::backdrop { background: rgba(10, 14, 20, .55); }
       const respostaAberta = q.tipo === "aberta" ? `<div class="p-linhas">${"<div></div>".repeat(8)}</div>` : `<ol class="p-alts">${alts}</ol>`;
       return base + `<div class="p-q">${cab}${q.blocos ? htmlBlocos(q.blocos, true) : paragrafos(q.enunciado)}${respostaAberta}</div>`;
     }).join("");
-    const campos = '<div class="campos"><span>Nome:</span><span>Turma:</span><span>Data:</span></div>';
-    const cartao = o.cartao ? `<section class="p-pagina"><div class="p-cab"><h1>Cartão-resposta${titulo ? " · " + esc(titulo) : ""}</h1>${campos}</div>
+    const campos = `<div class="campos${o.nota ? " com-nota" : ""}"><span>Nome:</span><span>Turma:</span><span>Data:</span>${o.nota ? "<span>Nota:</span>" : ""}</div>`;
+    const sub = subtitulo(o);
+    const cabecalho = (t, completo) => `<div class="p-cab"><div class="p-topo">${completo && o.logo ? `<img class="p-logo" data-dpi="0" src="${esc(o.logo)}" alt="">` : ""}<div>`
+      + `${o.escola ? `<div class="p-escola">${esc(o.escola)}</div>` : ""}<h1>${t}</h1>${sub ? `<div class="p-sub">${esc(sub)}</div>` : ""}</div></div>${campos}</div>`;
+    const instr = linhasInstrucoes(o);
+    const instrucoes = instr.length ? `<div class="p-instr">${instr.map((l) => `<p>${esc(l)}</p>`).join("")}</div>` : "";
+    const cartao = o.cartao ? `<section class="p-pagina">${cabecalho(`Cartão-resposta${titulo ? " · " + esc(titulo) : ""}`, false)}
       <div class="p-cartao">${qs.map((q, i) => q.tipo === "aberta" ? "" : `<div><span class="n">${i + 1}</span>${"ABCDE".split("").filter((L) => !q.autoral || (q.alternativas || {})[L]).map((L) => `<i>${L}</i>`).join("")}</div>`).join("")}</div></section>` : "";
     const gab = o.gabarito ? `<section class="p-pagina"><h2>Gabarito${titulo ? " · " + esc(titulo) : ""}</h2>
       <div class="p-gab">${qs.map((q, i) => `<div>${i + 1}. ${q.anulada ? "anulada" : q.tipo === "aberta" ? "aberta (ver resposta esperada)" : esc(q.gabarito || "—")}</div>`).join("")}</div></section>` : "";
-    return `<div class="pv-doc"><div class="p-cab"><h1>${esc(titulo || "Prova")}</h1>${campos}</div>
+    const m = MARGENS[o.margem] || MARGENS.normal;
+    const pagina = `<style>@page{size:A4;margin:${m.mm}mm ${m.mm}mm ${o.paginas ? m.mm + 4 : m.mm}mm;`
+      + `${o.paginas ? '@bottom-right{content:"Página " counter(page) " de " counter(pages);font:8pt Arial,sans-serif;color:#333}' : ""}}</style>`;
+    const estilo = `font-size:${Number(o.tamanho) || 11}pt;line-height:${Number(o.entrelinhas) || 1.42}`;
+    return `${pagina}<div class="pv-doc${o.familia === "sans" ? " sem-serifa" : ""}" style="${estilo}">${cabecalho(esc(titulo || "Prova"), true)}${instrucoes}
       <div class="${o.colunas === 2 ? "p-cols2" : ""}">${corpo}</div>${cartao}${gab}</div>`;
   }
+  const MARGENS = { estreita: { mm: 10, twip: 567 }, normal: { mm: 15, twip: 851 }, larga: { mm: 25, twip: 1418 } };
+  const subtitulo = (o) => [o.disciplina, o.professor ? "Professor(a): " + o.professor : ""].filter(Boolean).join(" · ");
+  const linhasInstrucoes = (o) => String(o.instrucoes || "").split("\n").map((l) => l.trim()).filter(Boolean);
+  const escalaImagens = (o) => (Number((o || MONT.opcoes).imagens) || 100) / 100;
   function escalarRecorte(im) {
     const dpi = Number(im.dataset.dpi ?? 200);
-    if (dpi > 0 && im.naturalWidth) im.style.width = Math.round(im.naturalWidth * (72 / dpi) * 1.5) + "px";
+    if (dpi > 0 && im.naturalWidth) im.style.width = Math.round(im.naturalWidth * (72 / dpi) * 1.5 * escalaImagens()) + "px";
   }
   const LIMITE_EXPORTAR = 300;
   function questoesExportar() {
@@ -1904,7 +2000,7 @@ dialog.editor::backdrop { background: rgba(10, 14, 20, .55); }
     for (const im of div.querySelectorAll("img")) {
       const blob = await imagemBlob(im.getAttribute("src"));
       const dpi = Number(im.dataset.dpi ?? 200);
-      if (dpi > 0) { const bmp = await createImageBitmap(blob); im.style.width = Math.round(bmp.width * (72 / dpi) * 1.5) + "px"; }
+      if (dpi > 0) { const bmp = await createImageBitmap(blob); im.style.width = Math.round(bmp.width * (72 / dpi) * 1.5 * escalaImagens()) + "px"; }
       im.src = await paraDataURL(blob);
     }
     const css = [...document.querySelectorAll("style")].map((x) => x.textContent).join("\n");
@@ -2007,7 +2103,15 @@ dialog.editor::backdrop { background: rgba(10, 14, 20, .55); }
   function itensDocumento(qs, o, titulo) {
     const it = [], impressos = new Set();
     const par = (html, extra) => it.push(Object.assign({ tipo: "par", no: elem(html) }, extra));
-    if (titulo) it.push({ tipo: "titulo", no: elem(`<b>${esc(titulo)}</b>`) });
+    // cabeçalho (em coluna única no Word)
+    if (o.logo) it.push({ tipo: "img", src: o.logo, logo: true });
+    if (o.escola) par(`<b>${esc(o.escola.toUpperCase())}</b>`, { centro: true, junto: true });
+    it.push({ tipo: "titulo", no: elem(`<b>${esc(titulo || "Prova")}</b>`) });
+    if (subtitulo(o)) par(esc(subtitulo(o)), { centro: true });
+    par(`Nome: ${"_".repeat(o.nota ? 26 : 34)} Turma: ______ Data: ___/___/___${o.nota ? " Nota: _____" : ""}`, { espaco: true });
+    const instr = linhasInstrucoes(o);
+    if (instr.length) { par("<b>Instruções</b>", { espaco: true, junto: true }); instr.forEach((l) => par(esc(l), { junto: true })); }
+    it.push({ tipo: "secao", cols: 1 });
     // percorre o HTML da página: parágrafos, linhas numeradas e figuras
     const conteudo = (html) => {
       const d = elem(html);
@@ -2040,6 +2144,7 @@ dialog.editor::backdrop { background: rgba(10, 14, 20, .55); }
         else if (tx) par(`<b>${L})</b> ${fmt(indices(esc(tx)))}`);
       });
     });
+    it.push({ tipo: "secao", cols: o.colunas === 2 ? 2 : 1 });
     if (o.cartao) {
       it.push({ tipo: "quebra" }, { tipo: "titulo", no: elem(`<b>Cartão-resposta${titulo ? " · " + esc(titulo) : ""}</b>`) });
       qs.forEach((q, i) => { if (q.tipo !== "aberta") par(`${i + 1}.&nbsp;&nbsp; ( ) A &nbsp; ( ) B &nbsp; ( ) C &nbsp; ( ) D &nbsp; ( ) E`, { junto: true }); });
@@ -2053,12 +2158,17 @@ dialog.editor::backdrop { background: rgba(10, 14, 20, .55); }
 
   async function gerarDocx(qs, o, titulo, progresso) {
     const itens = itensDocumento(qs, o, titulo), imagens = [];
-    const LARGURA = 6120000;  // 17 cm de área útil (A4 com margens de 2 cm), em EMU
-    const desenho = async (src, dpi) => {
+    const mg = MARGENS[o.margem] || MARGENS.normal, cols = o.colunas === 2 ? 2 : 1, ESPACO_COL = 454;
+    // área útil da página (A4 = 11906 twips de largura) e da coluna, em EMU (1 twip = 635 EMU)
+    const LARGURA = (11906 - 2 * mg.twip) * 635, LARG_COL = Math.round((LARGURA - (cols - 1) * ESPACO_COL * 635) / cols);
+    let secao = 0;  // 0 = cabeçalho, 1 = questões, 2 = cartão e gabarito
+    const desenho = async (src, dpi, logo) => {
       const im = await imagemPNG(src), n = imagens.length + 1;
       imagens.push(im.bytes);
-      let cx = Math.round(im.w * (72 / dpi) * 1.5 * 9525), cy = Math.round(im.h * (72 / dpi) * 1.5 * 9525);
-      if (cx > LARGURA) { cy = Math.round(cy * LARGURA / cx); cx = LARGURA; }
+      const k = logo ? 1 : escalaImagens(o), lim = secao === 1 ? LARG_COL : LARGURA;
+      let cx = Math.round(im.w * (72 / dpi) * 1.5 * 9525 * k), cy = Math.round(im.h * (72 / dpi) * 1.5 * 9525 * k);
+      if (logo) { const h = 648000; cx = Math.round(im.w * h / im.h); cy = h; }  // logotipo com 1,8 cm de altura
+      if (cx > lim) { cy = Math.round(cy * lim / cx); cx = lim; }
       return `<w:r><w:drawing><wp:inline distT="0" distB="0" distL="0" distR="0"><wp:extent cx="${cx}" cy="${cy}"/><wp:docPr id="${n}" name="Imagem ${n}"/>`
         + `<a:graphic xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main"><a:graphicData uri="http://schemas.openxmlformats.org/drawingml/2006/picture">`
         + `<pic:pic xmlns:pic="http://schemas.openxmlformats.org/drawingml/2006/picture"><pic:nvPicPr><pic:cNvPr id="${n}" name="imagem${n}.png"/><pic:cNvPicPr/></pic:nvPicPr>`
@@ -2066,32 +2176,51 @@ dialog.editor::backdrop { background: rgba(10, 14, 20, .55); }
         + `<pic:spPr><a:xfrm><a:off x="0" y="0"/><a:ext cx="${cx}" cy="${cy}"/></a:xfrm><a:prstGeom prst="rect"><a:avLst/></a:prstGeom></pic:spPr></pic:pic></a:graphicData></a:graphic></wp:inline></w:drawing></w:r>`;
     };
     let corpo = "", feitas = 0;
-    const total = itens.filter((x) => x.tipo === "img" || x.img).length;
+    const total = itens.filter((x) => (x.tipo === "img" && !x.logo) || x.img).length;
+    const LINHA = Math.round(240 * (Number(o.entrelinhas) || 1.42) / 1.2), rodape = o.paginas ? '<w:footerReference w:type="default" r:id="rRodape"/>' : "";
+    const sectPr = (n, continua) => `<w:sectPr>${rodape}${continua ? '<w:type w:val="continuous"/>' : ""}<w:pgSz w:w="11906" w:h="16838"/>`
+      + `<w:pgMar w:top="${mg.twip}" w:right="${mg.twip}" w:bottom="${mg.twip + (o.paginas ? 227 : 0)}" w:left="${mg.twip}" w:header="425" w:footer="425" w:gutter="0"/>`
+      + `<w:cols w:num="${n}" w:space="${ESPACO_COL}"${n > 1 ? ' w:sep="1"' : ""}/></w:sectPr>`;
     for (const x of itens) {
+      if (x.tipo === "secao") { corpo += `<w:p><w:pPr><w:spacing w:after="0" w:line="${LINHA}" w:lineRule="auto"/>${sectPr(x.cols, secao > 0)}</w:pPr></w:p>`; secao++; continue; }
       if (x.tipo === "quebra") { corpo += '<w:p><w:r><w:br w:type="page"/></w:r></w:p>'; continue; }
-      if (x.tipo === "titulo") { corpo += `<w:p><w:pPr><w:jc w:val="center"/><w:spacing w:after="240"/></w:pPr>${runsDocx(x.no)}</w:p>`; continue; }
-      const pPr = `<w:pPr>${x.centro || x.tipo === "img" ? '<w:jc w:val="center"/>' : ""}<w:spacing w:before="${x.espaco ? 240 : 0}" w:after="${x.junto ? 0 : 120}"/></w:pPr>`;
-      let conteudo = x.tipo === "img" ? await desenho(x.src, x.dpi) : runsDocx(x.no);
+      if (x.tipo === "titulo") { corpo += `<w:p><w:pPr><w:spacing w:after="160"/><w:jc w:val="center"/></w:pPr>${runsDocx(x.no).replace(/<\/w:rPr>/g, '<w:sz w:val="28"/></w:rPr>').replace(/<w:r>(?!<w:rPr>)/g, '<w:r><w:rPr><w:sz w:val="28"/></w:rPr>')}</w:p>`; continue; }
+      const pPr = `<w:pPr>${x.espaco ? "<w:keepNext/>" : ""}<w:spacing w:before="${x.espaco ? 240 : 0}" w:after="${x.junto ? 0 : 120}" w:line="${LINHA}" w:lineRule="auto"/>${x.centro || x.tipo === "img" ? '<w:jc w:val="center"/>' : ""}</w:pPr>`;
+      let conteudo = x.tipo === "img" ? await desenho(x.src, x.dpi, x.logo) : runsDocx(x.no);
       if (x.img) conteudo += '<w:r><w:t xml:space="preserve"> </w:t></w:r>' + await desenho(x.img.src, x.img.dpi);
-      if (x.tipo === "img" || x.img) progresso(++feitas, total);
+      if ((x.tipo === "img" && !x.logo) || x.img) progresso(++feitas, total);
       corpo += `<w:p>${pPr}${conteudo}</w:p>`;
     }
     const enc = new TextEncoder(), cab = '<?xml version="1.0" encoding="UTF-8" standalone="yes"?>';
     const documento = cab + '<w:document xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships" xmlns:wp="http://schemas.openxmlformats.org/drawingml/2006/wordprocessingDrawing"><w:body>'
-      + corpo + '<w:sectPr><w:pgSz w:w="11906" w:h="16838"/><w:pgMar w:top="1134" w:right="1134" w:bottom="1134" w:left="1134" w:header="709" w:footer="709" w:gutter="0"/></w:sectPr></w:body></w:document>';
+      + corpo + sectPr(1, true) + '</w:body></w:document>';
+    const letra = o.familia === "sans" ? "Arial" : "Times New Roman", tam = Math.round((Number(o.tamanho) || 11) * 2);
+    const estilos = cab + '<w:styles xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><w:docDefaults><w:rPrDefault><w:rPr>'
+      + `<w:rFonts w:ascii="${letra}" w:hAnsi="${letra}" w:cs="${letra}" w:eastAsia="${letra}"/><w:sz w:val="${tam}"/><w:szCs w:val="${tam}"/><w:lang w:val="pt-BR"/>`
+      + '</w:rPr></w:rPrDefault><w:pPrDefault><w:pPr><w:spacing w:after="0" w:line="' + LINHA + '" w:lineRule="auto"/></w:pPr></w:pPrDefault></w:docDefaults></w:styles>';
+    const textoRodape = (t) => `<w:r><w:rPr><w:sz w:val="16"/></w:rPr><w:t xml:space="preserve">${t}</w:t></w:r>`;
+    const campo = (c) => `<w:fldSimple w:instr="${c}">${textoRodape("1")}</w:fldSimple>`;
+    const rodapeXml = cab + '<w:ftr xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships"><w:p><w:pPr><w:jc w:val="right"/></w:pPr>'
+      + textoRodape("Página ") + campo("PAGE") + textoRodape(" de ") + campo("NUMPAGES") + "</w:p></w:ftr>";
     const rels = cab + '<Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships">'
+      + '<Relationship Id="rEstilos" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/styles" Target="styles.xml"/>'
+      + (o.paginas ? '<Relationship Id="rRodape" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/footer" Target="footer1.xml"/>' : "")
       + imagens.map((_, i) => `<Relationship Id="rImg${i + 1}" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/image" Target="media/imagem${i + 1}.png"/>`).join("") + "</Relationships>";
     return zip([
-      { nome: "[Content_Types].xml", dados: enc.encode(cab + '<Types xmlns="http://schemas.openxmlformats.org/package/2006/content-types"><Default Extension="rels" ContentType="application/vnd.openxmlformats-package.relationships+xml"/><Default Extension="xml" ContentType="application/xml"/><Default Extension="png" ContentType="image/png"/><Override PartName="/word/document.xml" ContentType="application/vnd.openxmlformats-officedocument.wordprocessingml.document.main+xml"/></Types>') },
+      { nome: "[Content_Types].xml", dados: enc.encode(cab + '<Types xmlns="http://schemas.openxmlformats.org/package/2006/content-types"><Default Extension="rels" ContentType="application/vnd.openxmlformats-package.relationships+xml"/><Default Extension="xml" ContentType="application/xml"/><Default Extension="png" ContentType="image/png"/><Override PartName="/word/document.xml" ContentType="application/vnd.openxmlformats-officedocument.wordprocessingml.document.main+xml"/><Override PartName="/word/styles.xml" ContentType="application/vnd.openxmlformats-officedocument.wordprocessingml.styles+xml"/>'
+        + (o.paginas ? '<Override PartName="/word/footer1.xml" ContentType="application/vnd.openxmlformats-officedocument.wordprocessingml.footer+xml"/>' : "") + '</Types>') },
       { nome: "_rels/.rels", dados: enc.encode(cab + '<Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships"><Relationship Id="rId1" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/officeDocument" Target="word/document.xml"/></Relationships>') },
       { nome: "word/document.xml", dados: enc.encode(documento) },
       { nome: "word/_rels/document.xml.rels", dados: enc.encode(rels) },
+      { nome: "word/styles.xml", dados: enc.encode(estilos) },
+      ...(o.paginas ? [{ nome: "word/footer1.xml", dados: enc.encode(rodapeXml) }] : []),
       ...imagens.map((b, i) => ({ nome: `word/media/imagem${i + 1}.png`, dados: b })),
     ]);
   }
 
   function gerarTxt(qs, o, titulo) {
     return itensDocumento(qs, o, titulo).map((x) => {
+      if (x.tipo === "secao" || x.logo) return "";
       if (x.tipo === "quebra") return "\n" + "-".repeat(40);
       if (x.tipo === "titulo") return textoPlano(x.no).toUpperCase() + "\n";
       if (x.tipo === "img") return "[figura]";
