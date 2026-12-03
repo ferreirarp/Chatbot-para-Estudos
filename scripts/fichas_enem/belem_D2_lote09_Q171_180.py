@@ -164,7 +164,7 @@ F = {
         "Em problemas de algoritmo, **simule passo a passo** e anote cada toque. Cuidado com horário × anti-horário: imagine-se no lugar do robô, olhando para onde ele anda.",
         [rec("rotacao", "dica"), rec("mem180", "analise", "Memorize Vestibular")],
         [cl(MAT, GEO, "ângulos", "Rotações de 90° e 180° nos sentidos horário e anti-horário"),
-         cl(MAT, ALG, "plano cartesiano", "Trajetória numa malha quadriculada")],
+         cl(MAT, "Conhecimentos algébricos/geométricos", "plano cartesiano", "Trajetória numa malha quadriculada")],
         "**Objetivo:** seguir um algoritmo com regras de rotação numa malha.\n\n**O que facilita:** as regras são simples.\n\n**O que dificulta:** o caminho é longo e um único erro de sentido (horário × anti-horário) muda todo o resto. É preciso paciência e organização.\n\n**Dados do INEP:** habilidade H6; difícil.\n\n**Observação:** a contagem foi feita simulando o percurso na figura, e o resultado coincide com o gabarito oficial.",
         "Desenhe a sala no chão da quadra com fita e cartões coloridos e peça que um aluno faça o papel do robô, enquanto os outros dão os comandos. Depois proponham mudanças nas cores e vejam se o robô ainda sai.",
         "Robôs aspiradores e robôs de armazéns seguem regras parecidas ao encontrar obstáculos; a lógica de programação começa com problemas como este.",
