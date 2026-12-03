@@ -2261,6 +2261,737 @@
    "https://plataformaassaad.com.br/questao-118-caderno-amarelo-enem-2025-dia-2/"
   ]
  },
+ "121": {
+  "enunciado": "Um caminhão derramou **dimetilamina** numa rodovia, de madrugada, num dia frio. A substância é **muito tóxica** e ferve a **7 °C**: quando o dia esquentar, ela vai **evaporar** e contaminar o ar. O químico pensa em usar água, vinagre, óleo de soja, sal de cozinha ou bicarbonato de sódio.\n\nA pergunta: qual é o tratamento correto?",
+  "correta": "A dimetilamina, (CH₃)₂NH, é uma **amina**: tem caráter **básico**, como a amônia. O jeito de \"segurá-la\" é **neutralizá-la com um ácido**, formando um **sal**. Sais são sólidos iônicos e **não evaporam** a temperatura ambiente. Das opções, o único ácido é o **vinagre** (ácido acético):\n\n(CH₃)₂NH + CH₃COOH → acetato de dimetilamônio (sal)\n\nResposta **B**.",
+  "distratores": {
+   "A": "A água dilui, mas não transforma a dimetilamina em algo não volátil; e ainda espalharia o produto para o solo e os rios.",
+   "C": "Óleo não reage com aminas; no máximo cobriria parte do líquido, sem eliminar a toxidez nem impedir a evaporação.",
+   "D": "Sal de cozinha (NaCl) é neutro; não reage com a amina.",
+   "E": "Bicarbonato de sódio é levemente **básico**. Base com base não se neutraliza."
+  },
+  "dica": "Para \"prender\" uma substância volátil e tóxica, transforme-a em **sal**: base se neutraliza com **ácido**, ácido com **base**. Aminas = bases.",
+  "recursos": [
+   {
+    "titulo": "Amina",
+    "url": "https://pt.wikipedia.org/wiki/Grupo_amino",
+    "tipo": "wikipedia",
+    "trecho": "correta"
+   },
+   {
+    "titulo": "Salificação (reação de neutralização)",
+    "url": "https://pt.wikipedia.org/wiki/Salifica%C3%A7%C3%A3o",
+    "tipo": "wikipedia",
+    "trecho": "dica"
+   },
+   {
+    "titulo": "Questão 121 comentada (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2025/segundo-dia/dentre-opcoes-apresentadas-o-tratamento-correto-para-minimizar-esse-problema-e-usar/",
+    "tipo": "comentario",
+    "trecho": "analise",
+    "credito": "Descomplica"
+   },
+   {
+    "titulo": "Questão 121 resolvida, com correspondência entre cadernos (Aprova Total)",
+    "url": "https://aprovatotal.com.br/?p=61125",
+    "tipo": "comentario",
+    "trecho": "E",
+    "credito": "Aprova Total"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Química",
+    "conteudo": "Água",
+    "topico": "Principais propriedades dos ácidos e bases: indicadores, condutibilidade elétrica, reação com metais, reação de neutralização",
+    "subtopico": "Neutralização de amina com ácido acético"
+   },
+   {
+    "disciplina": "Química",
+    "conteudo": "Compostos de Carbono",
+    "topico": "Estrutura e propriedades de compostos orgânicos nitrogenados",
+    "subtopico": "Caráter básico das aminas"
+   },
+   {
+    "disciplina": "Química",
+    "conteudo": "Relações da Química com as Tecnologias, a Sociedade e o Meio Ambiente",
+    "topico": "Contaminação e proteção do ambiente",
+    "subtopico": "Contenção de derramamento de produto químico volátil"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** reconhecer o caráter básico das aminas e escolher um tratamento que forme um sal não volátil.\n\n**O que facilita:** as opções são substâncias do dia a dia, com caráter ácido-base conhecido.\n\n**O que dificulta:** o texto **não diz** que a dimetilamina é uma base; o aluno precisa saber isso. A água (diluição) e o bicarbonato (\"neutralizador\" famoso) atraem quem não identifica a função. Foi uma das mais difíceis da prova.\n\n**Dados do INEP:** habilidade H7; dificílima.",
+   "em_sala": "Faça a pergunta inversa: e se o derramamento fosse de ácido? (Resposta: bicarbonato.) Depois classifique com a turma vinagre, bicarbonato, sal, sabão, limão e amônia de limpeza como ácido, base ou neutro, usando indicador de repolho roxo.",
+   "atualidades": "Acidentes com cargas perigosas em rodovias são atendidos por equipes de emergência ambiental que seguem fichas de segurança de cada produto. O cheiro de peixe estragado, aliás, vem de aminas parecidas com a dimetilamina; por isso se usa limão (ácido) no preparo de peixes.",
+   "recursos": [
+    {
+     "titulo": "Amina",
+     "url": "https://pt.wikipedia.org/wiki/Grupo_amino",
+     "tipo": "wikipedia"
+    },
+    {
+     "titulo": "Salificação (reação de neutralização)",
+     "url": "https://pt.wikipedia.org/wiki/Salifica%C3%A7%C3%A3o",
+     "tipo": "wikipedia"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2025/segundo-dia/dentre-opcoes-apresentadas-o-tratamento-correto-para-minimizar-esse-problema-e-usar/",
+   "https://aprovatotal.com.br/?p=61125"
+  ]
+ },
+ "122": {
+  "enunciado": "O **fogão de indução** tem uma **bobina** embaixo do vidro, que produz um **campo magnético variável**. Só a panela que está sobre a zona de cozimento esquenta; o vidro em si não é a fonte de calor.\n\nA pergunta: para que serve o campo magnético variável?",
+  "correta": "Pela **lei de Faraday**, um campo magnético **variável** atravessando um condutor **induz corrente elétrica** nele. O fundo metálico da panela é esse condutor: surgem nele correntes circulares (**correntes de Foucault**). Como o metal tem resistência, essas correntes **dissipam energia em forma de calor** (**efeito Joule**). Quem esquenta é a própria panela. Resposta **D**.",
+  "distratores": {
+   "A": "Imantar a panela não a aqueceria; um ímã de geladeira não esquenta a porta. O aquecimento vem da **corrente** induzida.",
+   "B": "O campo não \"empurra\" átomos de ferro de um lugar para outro; ele induz corrente nos elétrons do metal.",
+   "C": "O fogão não aquece por radiação que atravessa o vidro (como um forno elétrico comum). O vidro fica morno só porque recebe calor da panela.",
+   "E": "Não há aquecimento do ar por convecção; esse seria o mecanismo de um fogão a gás ou de resistência, justamente o que o texto contrapõe."
+  },
+  "dica": "Campo magnético **variável** → corrente **induzida** (Faraday) → **calor** (Joule). Guarde essa sequência: ela explica fogão de indução, transformador e freio magnético.",
+  "recursos": [
+   {
+    "titulo": "Fogão por indução",
+    "url": "https://pt.wikipedia.org/wiki/Fog%C3%A3o_por_indu%C3%A7%C3%A3o",
+    "tipo": "wikipedia",
+    "trecho": "correta"
+   },
+   {
+    "titulo": "Corrente de Foucault",
+    "url": "https://pt.wikipedia.org/wiki/Corrente_de_Foucault",
+    "tipo": "wikipedia",
+    "trecho": "dica"
+   },
+   {
+    "titulo": "Questão 122 resolvida, com correspondência entre cadernos (Aprova Total)",
+    "url": "https://aprovatotal.com.br/?p=61369",
+    "tipo": "comentario",
+    "trecho": "analise",
+    "credito": "Aprova Total"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Física",
+    "conteudo": "Fenômenos Elétricos e Magnéticos",
+    "topico": "Campo magnético",
+    "subtopico": "Indução eletromagnética: campo variável induz corrente na panela"
+   },
+   {
+    "disciplina": "Física",
+    "conteudo": "Fenômenos Elétricos e Magnéticos",
+    "topico": "Efeito Joule",
+    "subtopico": "Correntes de Foucault aquecem o fundo da panela"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** explicar o funcionamento do fogão de indução pela indução eletromagnética e pelo efeito Joule.\n\n**O que facilita:** a alternativa correta usa os dois conceitos esperados (\"induzir\" e \"efeito Joule\").\n\n**O que dificulta:** a palavra \"indução\" aparece também na alternativa A (imantação por indução), que atrai quem decorou o termo sem o significado.\n\n**Dados do INEP:** H23; difícil.",
+   "em_sala": "Mostre o anel de Thomson ou, mais simples, um ímã caindo dentro de um tubo de cobre (ele cai devagar por causa das correntes induzidas). Depois explique por que panelas de alumínio comuns não funcionam em muitos fogões de indução.",
+   "atualidades": "Fogões de indução são mais eficientes que os a gás porque o calor é gerado na própria panela. Com a busca por cozinhas sem combustíveis fósseis, eles são incentivados em vários países.",
+   "recursos": [
+    {
+     "titulo": "Fogão por indução",
+     "url": "https://pt.wikipedia.org/wiki/Fog%C3%A3o_por_indu%C3%A7%C3%A3o",
+     "tipo": "wikipedia"
+    },
+    {
+     "titulo": "Corrente de Foucault",
+     "url": "https://pt.wikipedia.org/wiki/Corrente_de_Foucault",
+     "tipo": "wikipedia"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://aprovatotal.com.br/?p=61369"
+  ]
+ },
+ "123": {
+  "enunciado": "Plantas e algas fazem **fotossíntese oxigênica** (liberam O₂). Algumas bactérias, sem cloroplasto, usam **bacterioclorofila** e fazem **fotossíntese anoxigênica** (não liberam O₂): produzem matéria orgânica com **CO₂** e **H₂S** (gás sulfídrico).\n\nA pergunta: na fotossíntese oxigênica, qual composto tem papel equivalente ao do H₂S?",
+  "correta": "**Questão anulada.** O INEP anulou este item. Segundo reportagens da CNN Brasil e do jornal O Povo, as questões anuladas no caderno azul do 2º dia foram a 123, a 132 e a 174; a imprensa relacionou as anulações a semelhanças com itens divulgados antes da prova, e o INEP não detalhou o motivo de cada item. Questão anulada não conta na nota de ninguém. Ainda assim, o conteúdo é bom para estudo.\n\n**Raciocínio esperado:** na fotossíntese, é preciso uma substância que **doe elétrons e hidrogênios** para reduzir o CO₂ a matéria orgânica. Nas bactérias sulfurosas, esse doador é o **H₂S**, e sobra enxofre. Nas plantas, o doador é a **água**: ela é quebrada pela luz (fotólise) e sobra **oxigênio**, que é liberado. Por isso uma se chama oxigênica e a outra, anoxigênica. Sites de resolução indicaram a alternativa **E (água)**.",
+  "distratores": {
+   "A": "O ATP fornece **energia** para a síntese de açúcares; não é o doador de elétrons e hidrogênios.",
+   "B": "O NADPH **recebe** os elétrons vindos da água e os leva até o CO₂; é um transportador, não a fonte original.",
+   "C": "O oxigênio é o **resíduo** da quebra da água, comparável ao enxofre que sobra do H₂S, e não ao H₂S.",
+   "D": "A clorofila **capta a luz**; seu papel corresponde ao da bacterioclorofila, não ao do H₂S.",
+   "E": "Esta é a resposta esperada: a água é o doador de elétrons da fotossíntese oxigênica, como o H₂S na anoxigênica."
+  },
+  "dica": "Compare as equações: CO₂ + **H₂O** → matéria orgânica + **O₂**; CO₂ + **H₂S** → matéria orgânica + **S**. O que está na mesma posição tem a mesma função.",
+  "recursos": [
+   {
+    "titulo": "Fotossíntese anoxigênica",
+    "url": "https://pt.wikipedia.org/wiki/Fotoss%C3%ADntese_anoxig%C3%AAnica",
+    "tipo": "wikipedia",
+    "trecho": "correta"
+   },
+   {
+    "titulo": "Fotossíntese",
+    "url": "https://pt.wikipedia.org/wiki/Fotoss%C3%ADntese",
+    "tipo": "wikipedia",
+    "trecho": "dica"
+   },
+   {
+    "titulo": "Bactéria púrpura sulfurosa",
+    "url": "https://pt.wikipedia.org/wiki/Bact%C3%A9ria_p%C3%BArpura_sulfurosa",
+    "tipo": "wikipedia",
+    "trecho": "C"
+   },
+   {
+    "titulo": "Questão 123 comentada (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2025/segundo-dia/na-fotossintese-oxigenica-qual-composto-desempenha-funcao-analoga-h2s/",
+    "tipo": "comentario",
+    "trecho": "analise",
+    "credito": "Descomplica"
+   },
+   {
+    "titulo": "Saiba quais são as três questões anuladas no Enem 2025 (CNN Brasil)",
+    "url": "https://www.cnnbrasil.com.br/educacao/saiba-quais-sao-as-tres-questoes-anuladas-no-enem-2025/",
+    "tipo": "artigo",
+    "trecho": "enunciado",
+    "credito": "CNN Brasil"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Moléculas, células e tecidos",
+    "topico": "Metabolismo energético: fotossíntese e respiração",
+    "subtopico": "Doador de elétrons: água (oxigênica) × H₂S (anoxigênica)"
+   },
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Identidade dos seres vivos",
+    "topico": "Autótrofos e heterótrofos",
+    "subtopico": "Bactérias fotossintetizantes sulfurosas"
+   }
+  ],
+  "professor": {
+   "analise": "**Questão anulada.** O INEP anulou este item. Segundo reportagens da CNN Brasil e do jornal O Povo, as questões anuladas no caderno azul do 2º dia foram a 123, a 132 e a 174; a imprensa relacionou as anulações a semelhanças com itens divulgados antes da prova, e o INEP não detalhou o motivo de cada item. Questão anulada não conta na nota de ninguém. Ainda assim, o conteúdo é bom para estudo.\n\n**Objetivo do item:** reconhecer a água como doadora de elétrons na fotossíntese oxigênica, por analogia com o H₂S.\n\n**O que dificultaria:** NADPH e ATP aparecem no próprio texto e atraem quem não distingue fonte de elétrons de transportador.\n\n**Dados do INEP:** habilidade H9 informada; sem nível de dificuldade (item anulado).",
+   "em_sala": "Use a questão mesmo anulada: escreva lado a lado as duas equações gerais e peça que os alunos pintem com a mesma cor o que tem a mesma função. Ligue ao experimento histórico de van Niel, que usou essa comparação para propor que o O₂ das plantas vem da água.",
+   "atualidades": "A fotossíntese anoxigênica é anterior à oxigênica na história da Terra; o oxigênio da atmosfera só se acumulou depois que organismos passaram a quebrar a água. Bactérias sulfurosas ainda vivem em lagos, fontes termais e sedimentos sem oxigênio.",
+   "recursos": [
+    {
+     "titulo": "Fotossíntese",
+     "url": "https://pt.wikipedia.org/wiki/Fotoss%C3%ADntese",
+     "tipo": "wikipedia"
+    },
+    {
+     "titulo": "Fotossíntese anoxigênica",
+     "url": "https://pt.wikipedia.org/wiki/Fotoss%C3%ADntese_anoxig%C3%AAnica",
+     "tipo": "wikipedia"
+    },
+    {
+     "titulo": "Bactéria púrpura sulfurosa",
+     "url": "https://pt.wikipedia.org/wiki/Bact%C3%A9ria_p%C3%BArpura_sulfurosa",
+     "tipo": "wikipedia"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://poliedroresolve.sistemapoliedro.com.br/vestibulares/enem/2025/enem-dia-2-16-11-2025-dia-2-azul/questao-123-geral-dia-2-azul-enem-2025",
+   "https://descomplica.com.br/gabarito-enem/questoes/2025/segundo-dia/na-fotossintese-oxigenica-qual-composto-desempenha-funcao-analoga-h2s/",
+   "https://www.cnnbrasil.com.br/educacao/saiba-quais-sao-as-tres-questoes-anuladas-no-enem-2025/",
+   "https://www.opovo.com.br/noticias/fortaleza/2025/11/19/veja-quais-questoes-foram-anuladas-no-enem-2025-e-impacto-na-nota.html"
+  ]
+ },
+ "124": {
+  "enunciado": "A prata **escurece** porque forma uma camada de **sulfeto de prata (Ag₂S)**. Para limpar, coloca-se o objeto numa vasilha forrada com **papel alumínio** e solução de sal: em minutos a prata volta a brilhar. São dados três potenciais-padrão de redução:\n- Ag₂S + 2 e⁻ → 2 Ag + S²⁻   **−0,69 V**\n- O₂ + 4 H⁺ + 4 e⁻ → 2 H₂O   **+1,23 V**\n- Al³⁺ + 3 e⁻ → Al   **−1,68 V**\n\nA pergunta: qual a diferença de potencial (ΔE°) do escurecimento e do clareamento?",
+  "correta": "Use ΔE° = E°(quem **reduz**) − E°(quem **oxida**).\n\n**Escurecimento:** a prata **oxida** (vira Ag₂S) e o **oxigênio do ar reduz**. ΔE° = +1,23 − (−0,69) = **+1,92 V**.\n\n**Clareamento:** o **alumínio oxida** e o **Ag₂S reduz** de volta a prata. ΔE° = −0,69 − (−1,68) = **+0,99 V**.\n\nOs dois valores são positivos: as duas reações são espontâneas. Resposta **B**.",
+  "distratores": {
+   "A": "+0,54 V e +2,37 V vêm de errar os sinais: 1,23 + (−0,69) = 0,54 e 0,69 + 1,68 = 2,37. O certo é E°(redução) − E°(oxidação).",
+   "C": "−0,15 V e +5,43 V aparecem quando se **multiplica** os potenciais pelos coeficientes (1,23 − 2 × 0,69; 3 × 0,69 + 2 × 1,68) e se erra o sinal. Potencial não depende da quantidade.",
+   "D": "+2,61 V e +1,29 V também vêm de multiplicar potenciais pelos coeficientes: 1,23 + 2 × 0,69 = 2,61 e 3 × (−0,69) − 2 × (−1,68) = 1,29.",
+   "E": "Um ΔE° negativo indicaria reação **não espontânea**, mas a prata escurece e clareia sozinha."
+  },
+  "dica": "ΔE° = E°(redução) − E°(oxidação), sempre com os valores **tabelados**, sem multiplicar pelos coeficientes. Reação espontânea → ΔE° positivo.",
+  "recursos": [
+   {
+    "titulo": "Potencial padrão de eletrodo",
+    "url": "https://pt.wikipedia.org/wiki/Potencial_padr%C3%A3o_de_eletrodo",
+    "tipo": "wikipedia",
+    "trecho": "correta"
+   },
+   {
+    "titulo": "Sulfeto de prata",
+    "url": "https://pt.wikipedia.org/wiki/Sulfeto_de_prata",
+    "tipo": "wikipedia",
+    "trecho": "dica"
+   },
+   {
+    "titulo": "Questão 124 comentada (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2025/segundo-dia/os-valores-das-diferencas-de-potencial-padrao-das-reacoes-que-representam-o-escurecimento/",
+    "tipo": "comentario",
+    "trecho": "analise",
+    "credito": "Descomplica"
+   },
+   {
+    "titulo": "Questão 124 resolvida, com correspondência entre cadernos (Aprova Total)",
+    "url": "https://aprovatotal.com.br/?p=61294",
+    "tipo": "comentario",
+    "trecho": "D",
+    "credito": "Aprova Total"
+   },
+   {
+    "titulo": "Questão da prata escurecida resolvida (Plataforma Assaad; nº 126 no caderno amarelo)",
+    "url": "https://plataformaassaad.com.br/questao-126-caderno-amarelo-enem-2025-dia-2/",
+    "tipo": "comentario",
+    "trecho": "C",
+    "credito": "Plataforma Assaad"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Química",
+    "conteudo": "Transformações Químicas e Energia",
+    "topico": "Potenciais padrão de redução",
+    "subtopico": "ΔE° do escurecimento (Ag + O₂) e da limpeza com alumínio"
+   },
+   {
+    "disciplina": "Química",
+    "conteudo": "Transformações Químicas e Energia",
+    "topico": "Reação de oxirredução",
+    "subtopico": "Alumínio como redutor do sulfeto de prata"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** identificar oxidante e redutor em duas situações e calcular ΔE°.\n\n**O que facilita:** os três potenciais estão dados.\n\n**O que dificulta:** montar as duas reações sozinho (o texto não as escreve) e resistir à tentação de multiplicar os potenciais pelos coeficientes; C e D foram construídas com esse erro. Foi uma das mais difíceis da prova.\n\n**Dados do INEP:** H24; dificílima.",
+   "em_sala": "Faça a limpeza em sala: vasilha com papel alumínio, água quente com sal e uma colher de prata escurecida. Peça que os alunos expliquem, com as semirreações, quem perde e quem ganha elétrons. O cheiro de ovo podre que às vezes aparece é do H₂S formado.",
+   "atualidades": "Esse método é vendido como \"truque caseiro\" de limpeza. Ele é melhor que pastas abrasivas porque devolve a prata ao objeto em vez de raspá-la. O artigo citado no enunciado é da revista Química Nova na Escola, que publica experimentos para sala de aula.",
+   "recursos": [
+    {
+     "titulo": "Potencial padrão de eletrodo",
+     "url": "https://pt.wikipedia.org/wiki/Potencial_padr%C3%A3o_de_eletrodo",
+     "tipo": "wikipedia"
+    },
+    {
+     "titulo": "Sulfeto de prata",
+     "url": "https://pt.wikipedia.org/wiki/Sulfeto_de_prata",
+     "tipo": "wikipedia"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2025/segundo-dia/os-valores-das-diferencas-de-potencial-padrao-das-reacoes-que-representam-o-escurecimento/",
+   "https://aprovatotal.com.br/?p=61294",
+   "https://plataformaassaad.com.br/questao-126-caderno-amarelo-enem-2025-dia-2/"
+  ]
+ },
+ "125": {
+  "enunciado": "Uma chefe de cozinha precisa de **4,00 L de gás** a **453 K** (180 °C) e **1,00 atm** para o bolo crescer. Ela usa **bicarbonato de amônio**, que se decompõe com o calor:\n\nNH₄HCO₃ (s) → NH₃ (g) + CO₂ (g) + H₂O (g)\n\nO rendimento é de **80%**. Dados: massa molar 79 g/mol; R = 0,082 atm·L/(mol·K).\n\nA pergunta: que massa de bicarbonato de amônio ela deve usar?",
+  "correta": "**1. Mols de gás necessários** (PV = nRT):\nn = (1,00 × 4,00) ÷ (0,082 × 453) ≈ 4,00 ÷ 37,1 ≈ **0,108 mol de gás**.\n\n**2. Mols de NH₄HCO₃:** cada mol do sal gera **3 mols de gás** (NH₃ + CO₂ + H₂O): 0,108 ÷ 3 ≈ **0,036 mol** (se o rendimento fosse 100%).\n\n**3. Corrigindo o rendimento:** só 80% reage, então é preciso mais: 0,036 ÷ 0,80 ≈ **0,045 mol**.\n\n**4. Massa:** 0,045 × 79 ≈ **3,5 g**. Resposta **B**.",
+  "distratores": {
+   "A": "Cerca de 2,3 g sai de multiplicar por 0,80 em vez de dividir: o rendimento menor exige **mais** reagente, não menos.",
+   "C": "Valor maior que o necessário; aparece quando se erra a proporção de gás por mol de sal. Lembre que a 180 °C a água também é gás: são **três** mols de gás por mol de sal.",
+   "D": "Cerca de 6,8 g aparece quando se considera **um** só gás por mol de sal e se multiplica por 0,80 em vez de dividir.",
+   "E": "Cerca de 8,9 g aparece quando se usa a temperatura em **°C** (180) em vez de kelvin (453) na equação dos gases."
+  },
+  "dica": "Em problemas com rendimento: rendimento **menor que 100%** → você precisa de **mais** reagente. Divida pela porcentagem, não multiplique.",
+  "recursos": [
+   {
+    "titulo": "Gás ideal",
+    "url": "https://pt.wikipedia.org/wiki/G%C3%A1s_ideal",
+    "tipo": "wikipedia",
+    "trecho": "correta"
+   },
+   {
+    "titulo": "Questão 125 comentada (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2025/segundo-dia/massa-em-grama-de-bicarbonato-de-amonio-que-ela-deve-utilizar-e-mais-proxima-de/",
+    "tipo": "comentario",
+    "trecho": "analise",
+    "credito": "Descomplica"
+   },
+   {
+    "titulo": "Questão 125 resolvida, com correspondência entre cadernos (Aprova Total)",
+    "url": "https://aprovatotal.com.br/?p=61295",
+    "tipo": "comentario",
+    "trecho": "A",
+    "credito": "Aprova Total"
+   },
+   {
+    "titulo": "Resolução da questão 125 (caderno azul, Poliedro)",
+    "url": "https://poliedroresolve.sistemapoliedro.com.br/vestibulares/enem/2025/enem-dia-2-16-11-2025-dia-2-azul/questao-125-geral-dia-2-azul-enem-2025",
+    "tipo": "comentario",
+    "trecho": "dica",
+    "credito": "Poliedro"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Química",
+    "conteudo": "Transformações Químicas",
+    "topico": "Sistemas Gasosos: Lei dos gases",
+    "subtopico": "PV = nRT para mistura de gases no cozimento"
+   },
+   {
+    "disciplina": "Química",
+    "conteudo": "Representação das transformações químicas",
+    "topico": "Cálculos estequiométricos",
+    "subtopico": "Estequiometria com rendimento de 80%"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** combinar equação dos gases, proporção estequiométrica e rendimento.\n\n**O que facilita:** todos os dados estão no enunciado.\n\n**O que dificulta:** são três etapas encadeadas, e cada uma tem uma armadilha: contar os três gases (incluindo a água, que está em vapor a 180 °C) e corrigir o rendimento no sentido certo.\n\n**Dados do INEP:** H25; o cartão do INEP não traz nível de dificuldade para este item.",
+   "em_sala": "Monte o cálculo em \"blocos\" na lousa: volume → mols de gás → mols de sal → corrige rendimento → massa. Depois compare fermento químico (bicarbonato) e biológico (levedura): os dois produzem CO₂, mas por caminhos diferentes.",
+   "atualidades": "O bicarbonato de amônio (o \"sal amoníaco\" de receitas antigas) ainda é usado em biscoitos secos e finos. Em bolos fofos ele é evitado porque a amônia pode deixar cheiro quando a massa não seca bem.",
+   "recursos": [
+    {
+     "titulo": "Gás ideal",
+     "url": "https://pt.wikipedia.org/wiki/G%C3%A1s_ideal",
+     "tipo": "wikipedia"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2025/segundo-dia/massa-em-grama-de-bicarbonato-de-amonio-que-ela-deve-utilizar-e-mais-proxima-de/",
+   "https://aprovatotal.com.br/?p=61295",
+   "https://poliedroresolve.sistemapoliedro.com.br/vestibulares/enem/2025/enem-dia-2-16-11-2025-dia-2-azul/questao-125-geral-dia-2-azul-enem-2025"
+  ]
+ },
+ "126": {
+  "enunciado": "Pelo **princípio da independência dos movimentos** (Galileu), cada componente perpendicular de um movimento pode ser analisada separadamente.\n\nUm avião deve chegar, em **6 minutos**, a um ponto **20 km a Leste, 20 km a Norte e 1 km acima** da decolagem. Mas começa a soprar um **vento** de **30 km/h para Leste, 20 km/h para Sul e 1 km/h para baixo**.\n\nA pergunta: que velocidade (em relação ao ar) o piloto deve ter em cada direção?",
+  "correta": "**1. Velocidade necessária em relação ao solo** (6 min = 0,1 h):\n- Leste: 20 ÷ 0,1 = **200 km/h**;\n- Norte: 20 ÷ 0,1 = **200 km/h**;\n- para cima: 1 ÷ 0,1 = **10 km/h**.\n\n**2. Velocidade em relação ao ar** = velocidade em relação ao solo − velocidade do vento:\n- Leste: 200 − 30 = **170 km/h** (o vento ajuda);\n- Norte: 200 − (−20) = **220 km/h** (o vento atrapalha, empurra para o Sul);\n- vertical: 10 − (−1) = **11 km/h para cima** (o vento empurra para baixo).\n\nResposta **D**.",
+  "distratores": {
+   "A": "Soma o vento em vez de descontá-lo e ainda erra os sentidos (Sul e para baixo levariam o avião para o lado errado).",
+   "B": "230 km/h para Leste soma o vento a favor, quando ele deveria ser descontado; 180 para Norte desconta o vento contrário, quando ele deveria ser compensado.",
+   "C": "Ignora o vento (200, 200, 10) e ainda troca Leste por Oeste.",
+   "E": "Acerta Leste e vertical, mas no Norte desconta o vento como se ele ajudasse. Vento para o Sul **atrapalha** quem vai para o Norte."
+  },
+  "dica": "Velocidade do piloto (em relação ao ar) = **o que precisa** − **o que o vento já dá**. Vento a favor: o piloto faz menos; vento contra: faz mais.",
+  "recursos": [
+   {
+    "titulo": "Composição de movimentos: princípio de Galileu (Toda Matéria)",
+    "url": "https://www.todamateria.com.br/composicao-de-movimentos-principio-de-galileu-formulas-e-exercicios/",
+    "tipo": "artigo",
+    "trecho": "correta"
+   },
+   {
+    "titulo": "Questão 126 resolvida, com correspondência entre cadernos (Aprova Total)",
+    "url": "https://aprovatotal.com.br/?p=61372",
+    "tipo": "comentario",
+    "trecho": "analise",
+    "credito": "Aprova Total"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Física",
+    "conteudo": "Conhecimentos básicos e fundamentais",
+    "topico": "Operações básicas com vetores",
+    "subtopico": "Composição de velocidades em três direções (avião e vento)"
+   },
+   {
+    "disciplina": "Física",
+    "conteudo": "O movimento, o equilíbrio e a descoberta de leis físicas",
+    "topico": "Descrições do movimento e sua interpretação: quantificação do movimento e sua descrição matemática e gráfica",
+    "subtopico": "Princípio da independência dos movimentos de Galileu"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** usar a composição de velocidades, componente por componente.\n\n**O que facilita:** as direções são perpendiculares e os números são redondos.\n\n**O que dificulta:** o sinal do vento em cada eixo (a favor no Leste, contra no Norte e na vertical) e a conversão de 6 minutos para 0,1 hora. A alternativa E, que erra só um sinal, é muito tentadora.\n\n**Dados do INEP:** H20; difícil.",
+   "em_sala": "Analogia da esteira rolante no aeroporto: andando no sentido da esteira, você precisa caminhar menos; contra a esteira, mais. Depois peça que os alunos resolvam o problema eixo por eixo numa tabela com colunas \"precisa\", \"vento\" e \"piloto\".",
+   "atualidades": "Pilotos e sistemas de navegação calculam o tempo todo a correção de rumo por causa do vento. Em voos longos, aproveitar correntes de jato a favor economiza combustível e encurta viagens.",
+   "recursos": [
+    {
+     "titulo": "Composição de movimentos: princípio de Galileu (Toda Matéria)",
+     "url": "https://www.todamateria.com.br/composicao-de-movimentos-principio-de-galileu-formulas-e-exercicios/",
+     "tipo": "artigo"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://aprovatotal.com.br/?p=61372",
+   "https://www.todamateria.com.br/composicao-de-movimentos-principio-de-galileu-formulas-e-exercicios/"
+  ]
+ },
+ "127": {
+  "enunciado": "Uma reação **A → B** é feita **com** e **sem** uma **enzima**, nas mesmas condições. No gráfico de energia ao longo da reação, a linha **contínua** é sem enzima e a **pontilhada** é com enzima.\n\nA pergunta: qual gráfico representa isso?",
+  "correta": "Enzimas são **catalisadores**: aceleram a reação **diminuindo a energia de ativação** (a \"montanha\" que precisa ser vencida). Elas **não mudam** a energia dos reagentes (A) nem a dos produtos (B), então o ΔH da reação é o mesmo.\n\nNo gráfico certo, as duas linhas começam no mesmo A, terminam no mesmo B, e a pontilhada tem um **pico mais baixo**. É o gráfico da alternativa **C**.",
+  "distratores": {
+   "A": "Mostra a enzima elevando a energia do **reagente** e mantendo o pico. A enzima não altera a energia de A.",
+   "B": "Mostra a enzima mudando a energia do **produto** (e, portanto, o ΔH). Catalisador não muda o ΔH.",
+   "D": "Mostra o pico **mais alto** com enzima: seria uma reação mais lenta, o contrário do papel da enzima.",
+   "E": "Mostra a enzima alterando reagente e produto ao mesmo tempo. A enzima só muda o caminho, não o começo nem o fim."
+  },
+  "dica": "Catalisador (ou enzima) = **mesmo começo, mesmo fim, montanha mais baixa**.",
+  "recursos": [
+   {
+    "titulo": "Energia de ativação",
+    "url": "https://pt.wikipedia.org/wiki/Energia_de_ativa%C3%A7%C3%A3o",
+    "tipo": "wikipedia",
+    "trecho": "correta"
+   },
+   {
+    "titulo": "Catálise enzimática",
+    "url": "https://pt.wikipedia.org/wiki/Cat%C3%A1lise_enzim%C3%A1tica",
+    "tipo": "wikipedia",
+    "trecho": "dica"
+   },
+   {
+    "titulo": "Questão 127 comentada (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2025/segundo-dia/o-grafico-que-representa-situacao-descrita-e/",
+    "tipo": "comentario",
+    "trecho": "analise",
+    "credito": "Descomplica"
+   },
+   {
+    "titulo": "Questão de cinética química resolvida (Plataforma Assaad; nº 129 no caderno amarelo)",
+    "url": "https://plataformaassaad.com.br/questao-129-caderno-amarelo-enem-2025-dia-2/",
+    "tipo": "comentario",
+    "trecho": "B",
+    "credito": "Plataforma Assaad"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Química",
+    "conteudo": "Dinâmica das Transformações Químicas",
+    "topico": "Energia de ativação",
+    "subtopico": "Enzima reduz a energia de ativação sem alterar ΔH"
+   },
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Moléculas, células e tecidos",
+    "topico": "Aspectos bioquímicos das estruturas celulares",
+    "subtopico": "Enzimas como catalisadores biológicos"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** representar graficamente o efeito de um catalisador.\n\n**O que facilita:** é um gráfico clássico de livro didático.\n\n**O que dificulta:** as alternativas A, B e E mexem nas energias de A e B, e quem não lembra que o catalisador não altera o ΔH pode escolhê-las.\n\n**Dados do INEP:** H8; difícil.",
+   "em_sala": "Use a analogia do túnel na montanha: o túnel (enzima) não muda a altura das cidades de partida e chegada, só o esforço do caminho. Depois coloque água oxigenada sobre batata crua (catalase) e compare com água oxigenada pura.",
+   "atualidades": "Enzimas são usadas na indústria de detergentes, sucos, laticínios e biocombustíveis. O texto do enunciado lembra que a cinética química é estudada nos processos de reciclagem, nos quais enzimas ajudam a degradar plásticos como o PET.",
+   "recursos": [
+    {
+     "titulo": "Energia de ativação",
+     "url": "https://pt.wikipedia.org/wiki/Energia_de_ativa%C3%A7%C3%A3o",
+     "tipo": "wikipedia"
+    },
+    {
+     "titulo": "Catálise enzimática",
+     "url": "https://pt.wikipedia.org/wiki/Cat%C3%A1lise_enzim%C3%A1tica",
+     "tipo": "wikipedia"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2025/segundo-dia/o-grafico-que-representa-situacao-descrita-e/",
+   "https://aprovatotal.com.br/?p=61296",
+   "https://plataformaassaad.com.br/questao-129-caderno-amarelo-enem-2025-dia-2/"
+  ]
+ },
+ "128": {
+  "enunciado": "Fios de **platina** são usados como sensores de temperatura: a resistência varia com a temperatura segundo **R(T) = A + B·T** (uma reta). O gráfico mostra as retas de **cinco sensores**.\n\nA pergunta: quais sensores têm **maior sensibilidade**?",
+  "correta": "Um sensor é mais **sensível** quando a resistência **muda mais** para a mesma variação de temperatura. Na equação, isso é o coeficiente **B**, a **inclinação** da reta. O valor da resistência em si não importa.\n\nLendo o gráfico (de −50 °C a cerca de 320 °C):\n- sensor 2: de ~75 Ω a ~225 Ω → variação de ~150 Ω (a mais inclinada);\n- sensor 5: de ~65 Ω a ~145 Ω → ~80 Ω;\n- sensor 4: de ~90 Ω a ~148 Ω → ~58 Ω;\n- sensor 3: ~20 Ω; sensor 1: quase horizontal.\n\nOs mais sensíveis são **2 e 5**. Resposta **E**.",
+  "distratores": {
+   "A": "O sensor 1 tem a **maior resistência**, mas é quase horizontal: praticamente não reage à temperatura.",
+   "B": "Sensores 1 e 3 estão no alto do gráfico, mas são os **menos** inclinados.",
+   "C": "O 2 está certo, mas o 3 varia pouco (cerca de 20 Ω em toda a faixa).",
+   "D": "O 2 está certo, mas o 4 é menos inclinado que o 5: os dois terminam perto de 145–150 Ω, porém o 5 começa mais baixo."
+  },
+  "dica": "Sensibilidade = **inclinação** (quanto a grandeza muda por unidade de variação). Não confunda \"valor alto\" com \"variação grande\".",
+  "recursos": [
+   {
+    "titulo": "Termorresistência (sensores de platina, Pt100)",
+    "url": "https://pt.wikipedia.org/wiki/Termorresist%C3%AAncia",
+    "tipo": "wikipedia",
+    "trecho": "correta"
+   },
+   {
+    "titulo": "Questão 128 resolvida, com correspondência entre cadernos (Aprova Total)",
+    "url": "https://aprovatotal.com.br/?p=61373",
+    "tipo": "comentario",
+    "trecho": "analise",
+    "credito": "Aprova Total"
+   },
+   {
+    "titulo": "Resolução da questão 128 (caderno azul, Poliedro)",
+    "url": "https://poliedroresolve.sistemapoliedro.com.br/vestibulares/enem/2025/enem-dia-2-16-11-2025-dia-2-azul/questao-128-geral-dia-2-azul-enem-2025",
+    "tipo": "comentario",
+    "trecho": "D",
+    "credito": "Poliedro"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Física",
+    "conteudo": "Fenômenos Elétricos e Magnéticos",
+    "topico": "Resistência elétrica e resistividade",
+    "subtopico": "Variação da resistência com a temperatura em sensores de platina"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos algébricos",
+    "topico": "gráficos e funções",
+    "subtopico": "Inclinação da reta como taxa de variação"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** interpretar a sensibilidade de um sensor como a inclinação do gráfico R × T.\n\n**O que facilita:** o gráfico é limpo, com retas bem separadas.\n\n**O que dificulta:** o sensor 1, no topo do gráfico, atrai quem confunde valor com variação; e comparar 4 e 5 exige ler início e fim das retas.\n\n**Dados do INEP:** H17; dificuldade mediana.",
+   "em_sala": "Use o gráfico para revisar função afim: peça que os alunos estimem o coeficiente angular de cada reta e ordenem os sensores. Relacione com outros \"sensores\": termômetro de mercúrio fino é mais sensível que um grosso, pela mesma ideia.",
+   "atualidades": "Sensores de platina do tipo Pt100 (100 Ω a 0 °C) são padrão em indústrias, laboratórios e hospitais, pela estabilidade e precisão. A platina foi usada como referência da escala internacional de temperatura, como lembra o texto.",
+   "recursos": [
+    {
+     "titulo": "Termorresistência (sensores de platina, Pt100)",
+     "url": "https://pt.wikipedia.org/wiki/Termorresist%C3%AAncia",
+     "tipo": "wikipedia"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://aprovatotal.com.br/?p=61373",
+   "https://poliedroresolve.sistemapoliedro.com.br/vestibulares/enem/2025/enem-dia-2-16-11-2025-dia-2-azul/questao-128-geral-dia-2-azul-enem-2025"
+  ]
+ },
+ "129": {
+  "enunciado": "O **ácido úsnico**, extraído de liquens, foi testado contra vários organismos:\n- larvas de *Aedes aegypti*: baixa eficiência;\n- bacilo de Koch: média;\n- **moluscos aquáticos (adultos): alta**;\n- larvas de pernilongo: média;\n- vermes platelmintos: ineficiente.\n\nA pergunta: o ácido úsnico é mais indicado para controlar qual doença?",
+  "correta": "A maior eficiência foi contra **moluscos aquáticos**. Que doença depende de um molusco aquático? A **esquistossomose**: o verme *Schistosoma mansoni* passa parte do ciclo dentro de **caramujos** (do gênero *Biomphalaria*), que liberam as larvas (cercárias) na água. Eliminando o caramujo, quebra-se o ciclo. Resposta **A**.\n\nRepare: o ácido é **ineficiente** contra platelmintos, o próprio verme. A ação é no **hospedeiro intermediário**.",
+  "distratores": {
+   "B": "Febre amarela é transmitida por mosquitos (como o *Aedes*), contra cujas larvas a eficiência foi **baixa**.",
+   "C": "Coqueluche é causada por uma bactéria (*Bordetella pertussis*) que não foi testada.",
+   "D": "O bacilo de Koch causa tuberculose, mas a eficiência foi só **média**; o enunciado pede o uso **mais** indicado.",
+   "E": "A dengue é transmitida pelo *Aedes aegypti*, e o ácido teve **baixa** eficiência contra suas larvas."
+  },
+  "dica": "Ligue cada organismo do quadro à doença em que ele participa e procure a **maior eficiência**. Caramujo de água doce = esquistossomose.",
+  "recursos": [
+   {
+    "titulo": "Esquistossomose",
+    "url": "https://pt.wikipedia.org/wiki/Esquistossomose",
+    "tipo": "wikipedia",
+    "trecho": "correta"
+   },
+   {
+    "titulo": "Questão 129 comentada (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2025/segundo-dia/o-acido-usnico-mostrou-se-mais-indicado-para-o-controle-da/",
+    "tipo": "comentario",
+    "trecho": "analise",
+    "credito": "Descomplica"
+   },
+   {
+    "titulo": "Resolução da questão 129 (caderno azul, Poliedro)",
+    "url": "https://poliedroresolve.sistemapoliedro.com.br/vestibulares/enem/2025/enem-dia-2-16-11-2025-dia-2-azul/questao-129-geral-dia-2-azul-enem-2025",
+    "tipo": "comentario",
+    "trecho": "D",
+    "credito": "Poliedro"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Qualidade de vida das populações humanas",
+    "topico": "Principais doenças que afetam a população brasileira: caracterização, prevenção e profilaxia",
+    "subtopico": "Controle do caramujo hospedeiro da esquistossomose"
+   },
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Ecologia e ciências ambientais",
+    "topico": "Interações entre os seres vivos",
+    "subtopico": "Parasitismo e hospedeiro intermediário"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** associar organismos-alvo a doenças e escolher a melhor indicação a partir de dados.\n\n**O que facilita:** o quadro é curto e há só uma \"alta eficiência\".\n\n**O que dificulta:** é preciso saber que o caramujo é hospedeiro intermediário da esquistossomose; e a linha \"vermes platelmintos: ineficiente\" pode fazer o aluno descartar a esquistossomose por engano.\n\n**Dados do INEP:** H15; dificuldade mediana.",
+   "em_sala": "Monte com a turma o ciclo da esquistossomose (ser humano → ovos nas fezes → água → caramujo → cercárias → pele) e marque os pontos onde dá para interromper: saneamento, controle do caramujo, tratamento dos doentes, evitar contato com água contaminada.",
+   "atualidades": "A esquistossomose ainda é endêmica em áreas do Nordeste e de Minas Gerais, ligada à falta de saneamento. Pesquisas brasileiras (como as citadas sobre o ácido úsnico) buscam moluscicidas de origem natural, menos agressivos ao ambiente.",
+   "recursos": [
+    {
+     "titulo": "Esquistossomose",
+     "url": "https://pt.wikipedia.org/wiki/Esquistossomose",
+     "tipo": "wikipedia"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2025/segundo-dia/o-acido-usnico-mostrou-se-mais-indicado-para-o-controle-da/",
+   "https://poliedroresolve.sistemapoliedro.com.br/vestibulares/enem/2025/enem-dia-2-16-11-2025-dia-2-azul/questao-129-geral-dia-2-azul-enem-2025"
+  ]
+ },
+ "130": {
+  "enunciado": "Um equipamento de resistência **R_C** funciona certo com uma tensão **V**. A única fonte disponível fornece **20% a mais** (1,2 V). Para proteger o aparelho, é preciso associar um **resistor de proteção R_P**.\n\nA pergunta: qual a ligação correta e qual o valor de R_P em relação a R_C?",
+  "correta": "**1. Série ou paralelo?** Em **paralelo**, o aparelho ficaria ligado direto na fonte e continuaria recebendo 1,2 V. Para \"roubar\" tensão, o resistor tem de estar em **série**.\n\n**2. Quanto vale R_P?** Em série, a corrente é a mesma nos dois, e a tensão se divide **na proporção das resistências**. O resistor precisa ficar com o excesso (0,2 V) e o aparelho com V:\n\nV_P ÷ V_C = R_P ÷ R_C → 0,2 V ÷ V = R_P ÷ R_C → **R_P = 0,2 R_C**.\n\nResposta **E**.",
+  "distratores": {
+   "A": "Em paralelo, o aparelho recebe a tensão inteira da fonte (1,2 V); o resistor não o protege.",
+   "B": "Também em paralelo: não reduz a tensão no aparelho, qualquer que seja R_P.",
+   "C": "A ligação em série está certa, mas com R_P = 1,2 R_C o aparelho ficaria com 1,2V × 1 ÷ 2,2 ≈ 0,55 V, pouco mais da metade do necessário.",
+   "D": "Em série com 2,2 R_C, o aparelho receberia só 1,2V ÷ 3,2 ≈ 0,38 V, muito menos que o necessário."
+  },
+  "dica": "Resistor para **reduzir tensão** vai em **série**. Em série, a tensão se divide **proporcionalmente às resistências**.",
+  "recursos": [
+   {
+    "titulo": "Divisor de tensão",
+    "url": "https://pt.wikipedia.org/wiki/Divisor_de_tens%C3%A3o",
+    "tipo": "wikipedia",
+    "trecho": "correta"
+   },
+   {
+    "titulo": "Circuito em série",
+    "url": "https://pt.wikipedia.org/wiki/Liga%C3%A7%C3%A3o_s%C3%A9rie",
+    "tipo": "wikipedia",
+    "trecho": "A"
+   },
+   {
+    "titulo": "Questão 130 resolvida, com correspondência entre cadernos (Aprova Total)",
+    "url": "https://aprovatotal.com.br/?p=61292",
+    "tipo": "comentario",
+    "trecho": "analise",
+    "credito": "Aprova Total"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Física",
+    "conteudo": "Fenômenos Elétricos e Magnéticos",
+    "topico": "Circuitos elétricos simples",
+    "subtopico": "Resistor em série como divisor de tensão"
+   },
+   {
+    "disciplina": "Física",
+    "conteudo": "Fenômenos Elétricos e Magnéticos",
+    "topico": "Lei de Ohm",
+    "subtopico": "Tensão proporcional à resistência com corrente igual"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** escolher a associação adequada e dimensionar um resistor para reduzir a tensão em 20%.\n\n**O que facilita:** as alternativas mostram as duas ligações possíveis.\n\n**O que dificulta:** o número 1,2 do enunciado atrai para R_P = 1,2 R_C (B e C); e é preciso perceber que o excesso é 0,2 em relação à tensão do aparelho. Foi uma das mais difíceis da prova.\n\n**Dados do INEP:** H5; dificílima.",
+   "em_sala": "Com duas pilhas, um LED e resistores, mostre a diferença entre ligar o resistor em série e em paralelo com o LED. Peça que os alunos expliquem por que carregadores \"genéricos\" com tensão errada podem danificar aparelhos.",
+   "atualidades": "Usar o carregador ou a fonte errada é uma das causas comuns de defeito em eletrônicos. Fontes modernas (como as de USB-C) \"conversam\" com o aparelho para combinar a tensão certa antes de alimentá-lo.",
+   "recursos": [
+    {
+     "titulo": "Divisor de tensão",
+     "url": "https://pt.wikipedia.org/wiki/Divisor_de_tens%C3%A3o",
+     "tipo": "wikipedia"
+    },
+    {
+     "titulo": "Circuito em série",
+     "url": "https://pt.wikipedia.org/wiki/Liga%C3%A7%C3%A3o_s%C3%A9rie",
+     "tipo": "wikipedia"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://aprovatotal.com.br/?p=61292",
+   "https://plataformaassaad.com.br/questao-113-caderno-amarelo-enem-2025-dia-2/"
+  ]
+ },
  "135": {
   "enunciado": "O texto conta como funciona um **sensor** usado no \"banho de luz\" dos recém-nascidos com icterícia. O detalhe importante: o sensor **muda de cor** com o tempo. No começo ele brilha em **vermelho-laranja** (pico perto de **600 nm** no gráfico) e, no fim do tratamento, em **verde**. O texto ainda dá uma pista de ouro: a **frequência** da luz emitida **aumenta**.\n\nA pergunta quer o gráfico que mostra essa mudança: linha contínua no início, tracejada no final.",
   "correta": "A chave é a fórmula **c = λ·f**. A velocidade da luz (c) não muda; então, se a **frequência (f) aumenta**, o **comprimento de onda (λ) diminui**. E o verde tem comprimento de onda **menor** que o vermelho-laranja.\n\nNo gráfico, comprimento de onda menor significa **pico mais para a esquerda**. É o que mostra a alternativa **A**: a linha tracejada tem o pico perto de 555 nm, à esquerda dos 600 nm iniciais.\n\nDica de memória: no arco-íris, o vermelho tem a onda mais \"comprida\" e o violeta a mais \"curta\".",
