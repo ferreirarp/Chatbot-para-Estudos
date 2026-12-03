@@ -155,7 +155,7 @@ F = {
          "C": "Os portos coloniais se movimentaram mais com a exportação do açúcar, não menos.",
          "E": "Os textos não falam de poluição de rios, e muito menos causada pelos indígenas."},
         "\"Monocultura imposta sobre o bioma\" → pense no que foi **retirado** para dar lugar à plantação.",
-        [rec("hpm62", "correta", "Hplusmed"), rec("post_img", "enunciado"), rec("mata_atlantica", "dica")],
+        [rec("hpm62", "correta", "Hplusmed"), rec("post_img", "enunciado", "Frans Post, 1660 (domínio público, Wikimedia Commons)"), rec("mata_atlantica", "dica")],
         [cl(HIS, HISC, "Brasil Colônia", "Economia açucareira em Pernambuco e a pintura de Frans Post"),
          cl(GEO, AMB, "Relação homem-natureza, a apropriação dos recursos naturais pelas sociedades ao longo do tempo", "Desmatamento da Mata Atlântica litorânea pela monocultura canavieira")],
         "**Objetivo:** relacionar a monocultura colonial à degradação ambiental, usando fonte iconográfica.\n\n**O que facilita:** o texto II fala em \"imposição da monocultura sobre o bioma\".\n\n**O que dificulta:** a pintura, sozinha, parece apenas uma paisagem agradável; é preciso lê-la com o texto II.\n\n**Dados do INEP:** habilidade H28; nível mediano.",
