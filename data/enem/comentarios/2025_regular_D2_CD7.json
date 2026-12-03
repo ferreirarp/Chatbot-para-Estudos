@@ -2992,6 +2992,328 @@
    "https://plataformaassaad.com.br/questao-113-caderno-amarelo-enem-2025-dia-2/"
   ]
  },
+ "131": {
+  "enunciado": "O nióbio (93 g/mol) é produzido pela **redução aluminotérmica**:\n\n3 Nb₂O₅ + 10 Al → 6 Nb + 5 Al₂O₃\n\nUsa-se **10% de alumínio a mais** do que a quantidade estequiométrica. Al = 27 g/mol; rendimento de 100%.\n\nA pergunta: quanto alumínio é preciso para produzir **9,3 kg de nióbio**?",
+  "correta": "**1. Mols de nióbio:** 9 300 g ÷ 93 g/mol = **100 mol**.\n\n**2. Proporção da equação:** 10 Al para 6 Nb → Al = 100 × 10/6 ≈ **166,7 mol**.\n\n**3. Massa estequiométrica:** 166,7 × 27 ≈ **4 500 g = 4,5 kg**.\n\n**4. Excesso de 10%:** 4,5 × 1,10 = **4,95 kg ≈ 5,0 kg**. Resposta **E**.",
+  "distratores": {
+   "A": "2,7 kg corresponde a 100 mol de Al, como se a proporção fosse 1 : 1 com o nióbio.",
+   "B": "3,0 kg corresponde a aplicar a proporção ao contrário (6 Al para 10 Nb) e somar o excesso.",
+   "C": "4,1 kg vem de **descontar** 10% em vez de acrescentar (4,5 × 0,9).",
+   "D": "4,5 kg é a quantidade estequiométrica exata, sem o **excesso de 10%** pedido."
+  },
+  "dica": "Faça a estequiometria normal e só **no fim** aplique o excesso: \"10% a mais\" = multiplicar por 1,10.",
+  "recursos": [
+   {
+    "titulo": "Nióbio",
+    "url": "https://pt.wikipedia.org/wiki/Ni%C3%B3bio",
+    "tipo": "wikipedia",
+    "trecho": "dica"
+   },
+   {
+    "titulo": "Reagente limitante",
+    "url": "https://pt.wikipedia.org/wiki/Reagente_limitante",
+    "tipo": "wikipedia",
+    "trecho": "correta"
+   },
+   {
+    "titulo": "Resolução da questão 131 (caderno azul, Poliedro)",
+    "url": "https://poliedroresolve.sistemapoliedro.com.br/vestibulares/enem/2025/enem-dia-2-16-11-2025-dia-2-azul/questao-131-geral-dia-2-azul-enem-2025",
+    "tipo": "comentario",
+    "trecho": "analise",
+    "credito": "Poliedro"
+   },
+   {
+    "titulo": "Questão 131 comentada (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2025/segundo-dia/massa-de-aluminio-em-quilograma-estimada-pela-engenheira-e-mais-proxima-de/",
+    "tipo": "comentario",
+    "trecho": "D",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Química",
+    "conteudo": "Representação das transformações químicas",
+    "topico": "Cálculos estequiométricos",
+    "subtopico": "Massa de alumínio com 10% de excesso na aluminotermia"
+   },
+   {
+    "disciplina": "Química",
+    "conteudo": "Relações da Química com as Tecnologias, a Sociedade e o Meio Ambiente",
+    "topico": "Mineração e Metalurgia",
+    "subtopico": "Produção de nióbio por redução aluminotérmica"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** fazer um cálculo estequiométrico com reagente em excesso.\n\n**O que facilita:** 9,3 kg dá exatamente 100 mol de nióbio.\n\n**O que dificulta:** a proporção 10 : 6 (fácil de inverter) e o excesso aplicado no final; a alternativa D (sem o excesso) é a armadilha principal. Foi uma das mais difíceis da prova.\n\n**Dados do INEP:** habilidade H26; dificílima.",
+   "em_sala": "Peça que os alunos montem uma tabela com três linhas (proporção, mols, massas) antes de qualquer conta. Discuta por que a indústria usa reagente em excesso: garantir que o mais caro ou mais importante (o óxido de nióbio) reaja por completo.",
+   "atualidades": "O Brasil concentra a maior parte da produção mundial de nióbio, principalmente em Araxá (MG). O metal é usado em aços de alta resistência para carros, gasodutos e turbinas, e em ímãs supercondutores de aparelhos de ressonância magnética.",
+   "recursos": [
+    {
+     "titulo": "Nióbio",
+     "url": "https://pt.wikipedia.org/wiki/Ni%C3%B3bio",
+     "tipo": "wikipedia"
+    },
+    {
+     "titulo": "Reagente limitante",
+     "url": "https://pt.wikipedia.org/wiki/Reagente_limitante",
+     "tipo": "wikipedia"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://poliedroresolve.sistemapoliedro.com.br/vestibulares/enem/2025/enem-dia-2-16-11-2025-dia-2-azul/questao-131-geral-dia-2-azul-enem-2025",
+   "https://descomplica.com.br/gabarito-enem/questoes/2025/segundo-dia/massa-de-aluminio-em-quilograma-estimada-pela-engenheira-e-mais-proxima-de/"
+  ]
+ },
+ "132": {
+  "enunciado": "O nível sonoro em decibel é dado por **β = 10 · log (I / I₀)**. Uma pessoa gritando \"gol\" produz, no centro do estádio, **100 dB** em média. A questão pede o nível estimado para **10 000 pessoas** gritando ao mesmo tempo.\n\nA pergunta: qual é esse nível?",
+  "correta": "**Questão anulada.** O INEP anulou este item. Segundo a CNN Brasil e o jornal O Povo, as anuladas do caderno azul do 2º dia foram a 123, a 132 e a 174; a imprensa relatou que o motivo informado foi a semelhança com itens que já tinham aparecido antes da prova. Questão anulada não conta na nota de ninguém, mas o conteúdo continua bom para estudo.\n\n**Raciocínio esperado:** 10 000 pessoas produzem uma intensidade **10 000 vezes** maior (as intensidades se somam, os decibéis não). Pela propriedade do logaritmo:\n\nβ = 10 · log(10 000 · I/I₀) = 10 · log(10⁴) + 10 · log(I/I₀) = 40 + 100 = **140 dB**.\n\nOs sites de resolução apontaram a alternativa **C**.",
+  "distratores": {
+   "A": "60 dB seria menos que uma pessoa sozinha; não faz sentido somar fontes e obter som mais baixo.",
+   "B": "104 dB vem de somar só o expoente (4) aos 100 dB, esquecendo o fator 10 da fórmula.",
+   "C": "Esta é a resposta esperada: 100 dB + 10 · log(10 000) = 140 dB.",
+   "D": "400 dB aparece quando se multiplica 100 por 4, como se o decibel fosse proporcional ao logaritmo do número de pessoas.",
+   "E": "800 dB não corresponde a nenhuma conta coerente com a fórmula; decibéis de fontes diferentes não se multiplicam assim."
+  },
+  "dica": "Decibel é escala **logarítmica**: multiplicar a intensidade por 10 soma **10 dB**; por 100 soma 20 dB; por 10 000 soma **40 dB**.",
+  "recursos": [
+   {
+    "titulo": "Intensidade (acústica) e decibel",
+    "url": "https://pt.wikipedia.org/wiki/Intensidade_(ac%C3%BAstica)",
+    "tipo": "wikipedia",
+    "trecho": "correta"
+   },
+   {
+    "titulo": "Efeitos da poluição sonora na saúde",
+    "url": "https://pt.wikipedia.org/wiki/Efeitos_da_polui%C3%A7%C3%A3o_sonora_na_sa%C3%BAde",
+    "tipo": "wikipedia",
+    "trecho": "dica"
+   },
+   {
+    "titulo": "Resolução passo a passo da questão 132 (caderno azul)",
+    "url": "https://www.memorizevestibular.com/blog/questoes/enem-2025/dia-2-questao-132",
+    "tipo": "comentario",
+    "trecho": "analise",
+    "credito": "Memorize Vestibular"
+   },
+   {
+    "titulo": "Enem: relembre as três questões anuladas na prova de 2025 (CNN Brasil)",
+    "url": "https://www.cnnbrasil.com.br/educacao/enem-relembre-as-tres-questoes-anuladas-na-prova-de-2025/",
+    "tipo": "artigo",
+    "trecho": "enunciado",
+    "credito": "CNN Brasil"
+   },
+   {
+    "titulo": "Questão 132 resolvida (Aprova Total)",
+    "url": "https://aprovatotal.com.br/?p=61293",
+    "tipo": "comentario",
+    "trecho": "B",
+    "credito": "Aprova Total"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Física",
+    "conteudo": "Oscilações, ondas, óptica e radiação",
+    "topico": "Fenômenos ondulatórios",
+    "subtopico": "Nível sonoro em decibel: soma de intensidades de várias fontes"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos algébricos",
+    "topico": "funções algébricas do 1.º e do 2.º graus, polinomiais, racionais, exponenciais e logarítmicas",
+    "subtopico": "Propriedade log(a·b) = log a + log b"
+   }
+  ],
+  "professor": {
+   "analise": "**Questão anulada.** O INEP anulou este item. Segundo a CNN Brasil e o jornal O Povo, as anuladas do caderno azul do 2º dia foram a 123, a 132 e a 174; a imprensa relatou que o motivo informado foi a semelhança com itens que já tinham aparecido antes da prova. Questão anulada não conta na nota de ninguém, mas o conteúdo continua bom para estudo.\n\n**Objetivo do item:** aplicar a definição logarítmica de nível sonoro a várias fontes iguais.\n\n**O que dificultaria:** a ideia de \"somar decibéis\" leva a valores absurdos (D, E).\n\n**Dados do INEP:** habilidade H1 informada; sem nível de dificuldade (item anulado).",
+   "em_sala": "Mesmo anulada, a questão é ótima para trabalhar logaritmos: monte uma tabela \"número de pessoas × aumento em dB\" (1 → 0; 10 → 10; 100 → 20; 1 000 → 30; 10 000 → 40). Discuta por que um estádio não fica 10 000 vezes \"mais alto\" para o ouvido.",
+   "atualidades": "Torcidas já registraram níveis acima de 130 dB em estádios. A exposição prolongada a sons acima de 85 dB pode causar perda auditiva; por isso trabalhadores de estádios e shows usam protetores.",
+   "recursos": [
+    {
+     "titulo": "Intensidade (acústica) e decibel",
+     "url": "https://pt.wikipedia.org/wiki/Intensidade_(ac%C3%BAstica)",
+     "tipo": "wikipedia"
+    },
+    {
+     "titulo": "Efeitos da poluição sonora na saúde",
+     "url": "https://pt.wikipedia.org/wiki/Efeitos_da_polui%C3%A7%C3%A3o_sonora_na_sa%C3%BAde",
+     "tipo": "wikipedia"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://www.memorizevestibular.com/blog/questoes/enem-2025/dia-2-questao-132",
+   "https://aprovatotal.com.br/?p=61293",
+   "https://www.cnnbrasil.com.br/educacao/enem-relembre-as-tres-questoes-anuladas-na-prova-de-2025/",
+   "https://www.cnnbrasil.com.br/educacao/saiba-quais-sao-as-tres-questoes-anuladas-no-enem-2025/"
+  ]
+ },
+ "133": {
+  "enunciado": "Pesquisadores criaram um **filtro que separa óleo e água**, montado sobre uma malha de aço com camadas (de baixo para cima): polímero com carga positiva, nanopartículas de **sílica**, o mesmo polímero e, por cima, um **surfactante** cheio de átomos de **flúor** (cadeias C–F, como as do teflon), com uma ponta negativa presa ao polímero.\n\nA pergunta: onde o óleo fica retido?",
+  "correta": "O óleo chega primeiro à camada de **cima**, o surfactante fluorado. Cadeias cheias de flúor **repelem o óleo** (o artigo citado fala em superfície \"superoleofóbica\"). A água, por outro lado, consegue atravessar as camadas e a malha. Assim, o óleo **não passa** do surfactante: é ali que ele fica barrado. Resposta **A**.",
+  "distratores": {
+   "B": "A camada superior de polímero fica **abaixo** do surfactante; o óleo é barrado antes de chegar a ela.",
+   "C": "A sílica é bem polar (hidrofílica); ela ajuda a deixar a superfície rugosa e a passar água, não a segurar óleo.",
+   "D": "A camada inferior de polímero só serve para prender a sílica à malha; o óleo não chega até ela.",
+   "E": "A malha de aço é o **suporte mecânico** do filtro; sozinha, deixaria passar óleo e água."
+  },
+  "dica": "Em filtros em camadas, pergunte: **qual camada o líquido encontra primeiro** e qual a afinidade dela com esse líquido?",
+  "recursos": [
+   {
+    "titulo": "Emulsão (tensoativos na interface óleo-água)",
+    "url": "https://pt.wikipedia.org/wiki/Emuls%C3%A3o",
+    "tipo": "wikipedia",
+    "trecho": "dica"
+   },
+   {
+    "titulo": "Questão 133 comentada (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2025/segundo-dia/na-utilizacao-desse-dispositivo-retencao-oleo-ocorre/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   },
+   {
+    "titulo": "Questão 133 resolvida, com análise das alternativas (Aprova Total)",
+    "url": "https://aprovatotal.com.br/?p=61123",
+    "tipo": "comentario",
+    "trecho": "C",
+    "credito": "Aprova Total"
+   },
+   {
+    "titulo": "Resolução da questão 133 (caderno azul, Poliedro)",
+    "url": "https://poliedroresolve.sistemapoliedro.com.br/vestibulares/enem/2025/enem-dia-2-16-11-2025-dia-2-azul/questao-133-geral-dia-2-azul-enem-2025",
+    "tipo": "comentario",
+    "trecho": "analise",
+    "credito": "Poliedro"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Química",
+    "conteudo": "Materiais, suas propriedades e usos",
+    "topico": "Relação entre estruturas, propriedade e aplicação das substâncias",
+    "subtopico": "Superfície superoleofóbica: surfactante fluorado repele óleo"
+   },
+   {
+    "disciplina": "Química",
+    "conteudo": "Relações da Química com as Tecnologias, a Sociedade e o Meio Ambiente",
+    "topico": "Poluição e tratamento de água",
+    "subtopico": "Separação óleo-água em derramamentos"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** relacionar a estrutura das camadas de um filtro à função de separar óleo e água.\n\n**O que facilita:** o esquema mostra claramente a ordem das camadas.\n\n**O que dificulta:** \"surfactante\" costuma ser associado a detergente (que **mistura** óleo e água), o que confunde; e o aluno precisa interpretar o papel do flúor sem que o texto explique. Foi uma das questões mais difíceis da prova.\n\n**Dados do INEP:** H17; dificílima.",
+   "em_sala": "Compare uma frigideira antiaderente (teflon, com flúor) e uma comum: pingue óleo e água nas duas e observe as gotas. Use a observação para explicar por que superfícies fluoradas repelem tanto água quanto óleo, e por que neste filtro a água ainda passa (poros + camadas polares embaixo).",
+   "atualidades": "Derramamentos de óleo, como o que atingiu o litoral do Nordeste em 2019, mostraram a falta de métodos rápidos de limpeza. Filtros e esponjas que absorvem ou barram só o óleo são pesquisados para recolher o produto sem gerar tanto resíduo.",
+   "recursos": [
+    {
+     "titulo": "Emulsão (tensoativos na interface óleo-água)",
+     "url": "https://pt.wikipedia.org/wiki/Emuls%C3%A3o",
+     "tipo": "wikipedia"
+    },
+    {
+     "titulo": "Polaridade (química)",
+     "url": "https://pt.wikipedia.org/wiki/Mol%C3%A9cula_polar",
+     "tipo": "wikipedia"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2025/segundo-dia/na-utilizacao-desse-dispositivo-retencao-oleo-ocorre/",
+   "https://aprovatotal.com.br/?p=61123",
+   "https://poliedroresolve.sistemapoliedro.com.br/vestibulares/enem/2025/enem-dia-2-16-11-2025-dia-2-azul/questao-133-geral-dia-2-azul-enem-2025"
+  ]
+ },
+ "134": {
+  "enunciado": "Hormônios sexuais têm aparecido em concentrações crescentes na água e no solo, com riscos para pessoas e animais. Eles são de **baixa polaridade** e pouco solúveis em água, e a solubilidade **depende dos grupos** presentes. As estruturas mostram: **estradiol** (2 OH), **estriol** (3 OH), **estrona** (1 OH e uma cetona), **novestrol** (2 OH e uma tripla ligação) e **noretindrona** (1 OH e uma cetona).\n\nA pergunta: qual é o mais solúvel em água?",
+  "correta": "A água dissolve bem substâncias com as quais faz **ligações de hidrogênio**. Os grupos **–OH** (hidroxila) fazem exatamente isso. O esqueleto de quatro anéis é igual (apolar) em todos; a diferença está nos grupos polares. O **estriol** tem **três –OH**, o maior número entre os cinco: mais pontos de ligação com a água, maior solubilidade. Resposta **B**.",
+  "distratores": {
+   "A": "O estradiol tem dois –OH, um a menos que o estriol.",
+   "C": "A estrona tem um –OH e uma carbonila (C=O); a carbonila só recebe ligação de hidrogênio, não doa. É menos solúvel que o estriol.",
+   "D": "O novestrol tem dois –OH e ainda uma tripla ligação com hidrogênio terminal, que é apolar.",
+   "E": "A noretindrona tem um –OH e uma cetona; é das menos polares do grupo."
+  },
+  "dica": "Mesmo esqueleto? Então ganha quem tem **mais grupos que fazem ligação de hidrogênio** (–OH, –NH, –COOH).",
+  "recursos": [
+   {
+    "titulo": "Hidrossolubilidade",
+    "url": "https://pt.wikipedia.org/wiki/Hidrossolubilidade",
+    "tipo": "wikipedia",
+    "trecho": "correta"
+   },
+   {
+    "titulo": "Polaridade (química)",
+    "url": "https://pt.wikipedia.org/wiki/Mol%C3%A9cula_polar",
+    "tipo": "wikipedia",
+    "trecho": "dica"
+   },
+   {
+    "titulo": "Questão 134 comentada (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2025/segundo-dia/ponto-de-vista-das-interacoes-quimicas-qual-desses-hormonios-apresenta-maior-solubilidade-em/",
+    "tipo": "comentario",
+    "trecho": "analise",
+    "credito": "Descomplica"
+   },
+   {
+    "titulo": "Resolução da questão 134 (caderno azul, Poliedro)",
+    "url": "https://poliedroresolve.sistemapoliedro.com.br/vestibulares/enem/2025/enem-dia-2-16-11-2025-dia-2-azul/questao-134-geral-dia-2-azul-enem-2025",
+    "tipo": "comentario",
+    "trecho": "C",
+    "credito": "Poliedro"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Química",
+    "conteudo": "Materiais, suas propriedades e usos",
+    "topico": "Forças intermoleculares",
+    "subtopico": "Ligações de hidrogênio e solubilidade de hormônios esteroides"
+   },
+   {
+    "disciplina": "Química",
+    "conteudo": "Compostos de Carbono",
+    "topico": "Principais funções orgânicas",
+    "subtopico": "Álcool, fenol e cetona em estrogênios"
+   },
+   {
+    "disciplina": "Química",
+    "conteudo": "Relações da Química com as Tecnologias, a Sociedade e o Meio Ambiente",
+    "topico": "Contaminação e proteção do ambiente",
+    "subtopico": "Hormônios como contaminantes da água"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** comparar solubilidade em água a partir dos grupos funcionais.\n\n**O que facilita:** basta contar as hidroxilas.\n\n**O que dificulta:** as estruturas são grandes e parecidas; o aluno precisa saber olhar só para as diferenças.\n\n**Dados do INEP:** H12; difícil.",
+   "em_sala": "Peça que os alunos circulem com caneta colorida os grupos polares de cada estrutura e contem. Depois compare com álcoois simples: metanol, etanol e glicerol (três OH, muito solúvel) seguem a mesma lógica.",
+   "atualidades": "Estrogênios de pílulas anticoncepcionais e de criações animais chegam aos rios pelo esgoto e não são totalmente removidos nas estações de tratamento convencionais. Estudos associam esses \"contaminantes emergentes\" à feminização de peixes.",
+   "recursos": [
+    {
+     "titulo": "Hidrossolubilidade",
+     "url": "https://pt.wikipedia.org/wiki/Hidrossolubilidade",
+     "tipo": "wikipedia"
+    },
+    {
+     "titulo": "Polaridade (química)",
+     "url": "https://pt.wikipedia.org/wiki/Mol%C3%A9cula_polar",
+     "tipo": "wikipedia"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2025/segundo-dia/ponto-de-vista-das-interacoes-quimicas-qual-desses-hormonios-apresenta-maior-solubilidade-em/",
+   "https://poliedroresolve.sistemapoliedro.com.br/vestibulares/enem/2025/enem-dia-2-16-11-2025-dia-2-azul/questao-134-geral-dia-2-azul-enem-2025"
+  ]
+ },
  "135": {
   "enunciado": "O texto conta como funciona um **sensor** usado no \"banho de luz\" dos recém-nascidos com icterícia. O detalhe importante: o sensor **muda de cor** com o tempo. No começo ele brilha em **vermelho-laranja** (pico perto de **600 nm** no gráfico) e, no fim do tratamento, em **verde**. O texto ainda dá uma pista de ouro: a **frequência** da luz emitida **aumenta**.\n\nA pergunta quer o gráfico que mostra essa mudança: linha contínua no início, tracejada no final.",
   "correta": "A chave é a fórmula **c = λ·f**. A velocidade da luz (c) não muda; então, se a **frequência (f) aumenta**, o **comprimento de onda (λ) diminui**. E o verde tem comprimento de onda **menor** que o vermelho-laranja.\n\nNo gráfico, comprimento de onda menor significa **pico mais para a esquerda**. É o que mostra a alternativa **A**: a linha tracejada tem o pico perto de 555 nm, à esquerda dos 600 nm iniciais.\n\nDica de memória: no arco-íris, o vermelho tem a onda mais \"comprida\" e o violeta a mais \"curta\".",
@@ -3064,6 +3386,352 @@
    "analise": "**Objetivo:** relacionar a cor de uma luz à sua frequência e ao seu comprimento de onda (c = λ·f) e interpretar um **espectro de emissão**, distinguindo a posição do pico (que define a cor) da altura do pico (que define a intensidade). \n\n**O que facilita:** o enunciado dá duas pistas convergentes, a mudança de cor (vermelho-laranja → verde) e a frase \"a frequência aumenta\". Quem lembra a ordem das cores no espectro visível já elimina B, C, D e E.\n\n**O que dificulta:** o gráfico está em **comprimento de onda**, e o texto fala em **frequência**. A conversão mental exige lembrar que as duas grandezas são inversamente proporcionais. As alternativas C e D atraem quem confunde intensidade com cor. O contexto médico (icterícia, fototerapia) é longo, mas não é necessário para resolver.\n\n**Dados do INEP:** habilidade H1 de Ciências da Natureza; dificuldade estimada pela TRI equivalente a uma nota de cerca de 685 pontos (faixa \"Difícil\" deste banco). O contexto longo e a conversão frequência ↔ comprimento de onda explicam boa parte da dificuldade."
   },
   "dica": "Em gráficos de espectro, lembre: a **posição** do pico diz a **cor**; a **altura** diz **quanta luz**. E frequência e comprimento de onda andam em sentidos opostos."
+ },
+ "136": {
+  "enunciado": "Uma pessoa vai instalar **GNV** no carro. Há cilindros de **10, 14, 17, 21 e 25 m³**; o preço é proporcional à capacidade. O carro roda **30 km por dia, 7 dias por semana**, e gasta **1 m³ a cada 13 km**. Ela quer o cilindro **mais barato** que permita **um só abastecimento por semana**.\n\nA pergunta: qual capacidade ela vai escolher?",
+  "correta": "**1. Distância por semana:** 30 × 7 = **210 km**.\n\n**2. Gás necessário:** 210 ÷ 13 ≈ **16,2 m³**.\n\n**3. Escolha:** o cilindro precisa ter **pelo menos** 16,2 m³. O menor que serve (e, portanto, o mais barato) é o de **17 m³**. Resposta **C**.",
+  "distratores": {
+   "A": "10 m³ só daria para cerca de 130 km, menos de uma semana.",
+   "B": "14 m³ é o mais próximo \"para baixo\" de 16,2, mas acabaria antes do fim da semana (cerca de 182 km).",
+   "D": "21 m³ serve, mas é mais caro que o de 17 m³, que também atende.",
+   "E": "25 m³ também serve, mas é o mais caro de todos."
+  },
+  "dica": "Quando a conta não dá exata e o objeto precisa **caber tudo**, arredonde **para cima** até a primeira opção que atende.",
+  "recursos": [
+   {
+    "titulo": "Questão 136 comentada (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2025/segundo-dia/uma-pessoa-pretende-instalar-um-kit-de-gas-natural-veicular/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "razões e proporções",
+    "subtopico": "Consumo de GNV: km por m³ e escolha da capacidade mínima"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "desigualdades",
+    "subtopico": "Menor valor que satisfaz uma condição"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** resolver um problema de proporção e escolher a opção mínima que atende a uma condição.\n\n**O que facilita:** contas simples.\n\n**O que dificulta:** quase nada; o erro mais comum é arredondar 16,2 para baixo (14).\n\n**Dados do INEP:** MT H4; fácil.",
+   "em_sala": "Peça que os alunos refaçam a conta com o consumo do carro da família (km por litro) e calculem quantos litros seriam necessários por semana. Compare o custo com GNV, etanol e gasolina.",
+   "atualidades": "O GNV é usado principalmente por taxistas e motoristas de aplicativo, por ser mais barato por quilômetro. A instalação exige inspeção e certificação, por questões de segurança.",
+   "recursos": []
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2025/segundo-dia/uma-pessoa-pretende-instalar-um-kit-de-gas-natural-veicular/"
+  ]
+ },
+ "137": {
+  "enunciado": "O infográfico diz:\n- **90%** dos internautas brasileiros acessam redes sociais;\n- **60%** dos internautas que acessam redes sociais são **mulheres**.\n\nA pergunta: escolhendo um internauta brasileiro ao acaso, qual a probabilidade de ele ser **homem e acessar rede social**?",
+  "correta": "São duas condições em sequência:\n1. acessar rede social: **90%** dos internautas;\n2. ser homem **entre quem acessa**: 100% − 60% = **40%**.\n\nProbabilidade das duas juntas: 0,90 × 0,40 = **0,36 = 36/100**. Resposta **B**.\n\nPensando em 100 internautas: 90 acessam redes; desses, 40% (36 pessoas) são homens.",
+  "distratores": {
+   "A": "30/90 não corresponde a nenhuma etapa do cálculo; o denominador 90 trataria só os que acessam redes, e o numerador está errado.",
+   "C": "40/100 esquece o primeiro filtro: os 40% são de homens **entre quem acessa**, não entre todos os internautas.",
+   "D": "40/90 mistura as duas porcentagens; além disso, o sorteio é entre **todos** os internautas, não só entre os 90%.",
+   "E": "46/90 não sai de nenhuma combinação correta dos dados."
+  },
+  "dica": "\"E\" com uma condição dentro da outra: **multiplique** as porcentagens (90% de 40%). Imaginar 100 pessoas ajuda muito.",
+  "recursos": [
+   {
+    "titulo": "Probabilidade condicionada",
+    "url": "https://pt.wikipedia.org/wiki/Probabilidade_condicionada",
+    "tipo": "wikipedia",
+    "trecho": "correta"
+   },
+   {
+    "titulo": "Questão 137 comentada (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2025/segundo-dia/segundo-os-dados-infografico-ao-se-escolher-aleatoriamente-um-internauta-brasileiro/",
+    "tipo": "comentario",
+    "trecho": "analise",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos de estatística e probabilidade",
+    "topico": "noções de probabilidade",
+    "subtopico": "Probabilidade da interseção: 90% × 40%"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos de estatística e probabilidade",
+    "topico": "representação e análise de dados",
+    "subtopico": "Leitura de infográfico com porcentagens encadeadas"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** calcular a probabilidade de dois eventos encadeados a partir de porcentagens.\n\n**O que facilita:** a conta final é uma multiplicação simples.\n\n**O que dificulta:** perceber que os 60% se referem só a quem acessa redes sociais (e não a todos os internautas). C e D exploram esse erro.\n\n**Dados do INEP:** MT H28; dificuldade mediana.",
+   "em_sala": "Desenhe uma árvore de probabilidades com a turma: \"acessa (0,9) / não acessa (0,1)\" e, no ramo \"acessa\", \"mulher (0,6) / homem (0,4)\". Peça que calculem as quatro pontas e confiram que somam 1 (incluindo os que não acessam).",
+   "atualidades": "Infográficos com porcentagens encadeadas são comuns em notícias e podem confundir: \"60% dos usuários\" é diferente de \"60% da população\". Ler o que é o todo de cada porcentagem é uma habilidade importante contra a desinformação.",
+   "recursos": [
+    {
+     "titulo": "Probabilidade condicionada",
+     "url": "https://pt.wikipedia.org/wiki/Probabilidade_condicionada",
+     "tipo": "wikipedia"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2025/segundo-dia/segundo-os-dados-infografico-ao-se-escolher-aleatoriamente-um-internauta-brasileiro/"
+  ]
+ },
+ "138": {
+  "enunciado": "Num jogo, um cubo está num sistema de eixos x, y, z, e a figura mostra suas **projeções** (\"sombras\") nos três planos coordenados. O cubo se move só na direção dos eixos:\n- **aproxima-se 3 unidades do plano yz** (o plano onde x = 0);\n- **afasta-se 5 unidades do plano xz** (onde y = 0);\n- **aproxima-se 4 unidades do plano xy** (o \"chão\", onde z = 0).\n\nA pergunta: qual figura mostra as projeções depois do movimento?",
+  "correta": "Traduza cada frase em mudança de coordenada:\n- distância ao plano yz é a coordenada **x** → x diminui 3;\n- distância ao plano xz é a coordenada **y** → y aumenta 5;\n- distância ao plano xy é a coordenada **z** → z diminui 4 (o cubo desce).\n\nDepois, \"projete\": no plano xy (chão) a sombra mostra (x, y); no plano yz (parede do fundo) mostra (y, z); no plano xz (parede lateral) mostra (x, z). Conferindo as novas posições nas três paredes, a figura certa é a da alternativa **E**.",
+  "distratores": {
+   "A": "As sombras não correspondem às novas coordenadas: pelo menos um dos deslocamentos foi aplicado no sentido errado.",
+   "B": "As projeções não batem com a posição final: alguma coordenada foi trocada ou deslocada no sentido errado. Confira cada sombra separadamente.",
+   "C": "Erra o sentido de algum movimento: \"aproximar\" diminui a coordenada e \"afastar\" aumenta.",
+   "D": "Aplica os deslocamentos de forma incompleta; alguma das três projeções não bate com a posição final."
+  },
+  "dica": "\"Distância ao plano yz\" = coordenada **x** (o eixo que **não** aparece no nome do plano). Aproximar = diminuir; afastar = aumentar.",
+  "recursos": [
+   {
+    "titulo": "Exercícios sobre projeção ortogonal (Toda Matéria)",
+    "url": "https://www.todamateria.com.br/exercicios-sobre-projecao-ortogonal/",
+    "tipo": "artigo",
+    "trecho": "dica"
+   },
+   {
+    "titulo": "Questão 138 comentada (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2025/segundo-dia/figura-que-apresenta-projecoes-ortogonais-desse-cubo-sobre-os-tres-planos-coordenados/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   },
+   {
+    "titulo": "Resolução da questão 138 (caderno azul, Poliedro)",
+    "url": "https://poliedroresolve.sistemapoliedro.com.br/vestibulares/enem/2025/enem-dia-2-16-11-2025-dia-2-azul/questao-138-geral-dia-2-azul-enem-2025",
+    "tipo": "comentario",
+    "trecho": "analise",
+    "credito": "Poliedro"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos geométricos",
+    "topico": "características das figuras geométricas planas e espaciais",
+    "subtopico": "Projeções ortogonais de um cubo nos planos coordenados"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos algébricos/geométricos",
+    "topico": "plano cartesiano",
+    "subtopico": "Coordenadas no espaço e distância aos planos coordenados"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** relacionar deslocamentos em relação a planos com mudanças de coordenadas e identificar projeções ortogonais.\n\n**O que facilita:** a figura inicial já mostra as três projeções.\n\n**O que dificulta:** traduzir \"aproximar-se do plano yz\" para \"diminuir x\" e acompanhar três projeções ao mesmo tempo num desenho em perspectiva.\n\n**Dados do INEP:** MT H6; dificuldade mediana.",
+   "em_sala": "Use o canto da sala como os três planos (chão e duas paredes) e uma caixa como cubo; com uma lanterna, mostre as sombras. Mova a caixa seguindo as instruções da questão e peça que os alunos digam qual sombra se mexe em cada movimento.",
+   "atualidades": "Coordenadas em três dimensões e projeções são a base de jogos 3D, programas de modelagem e impressão 3D: o computador calcula o tempo todo onde cada objeto está e como ele aparece na tela.",
+   "recursos": [
+    {
+     "titulo": "Exercícios sobre projeção ortogonal (Toda Matéria)",
+     "url": "https://www.todamateria.com.br/exercicios-sobre-projecao-ortogonal/",
+     "tipo": "artigo"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2025/segundo-dia/figura-que-apresenta-projecoes-ortogonais-desse-cubo-sobre-os-tres-planos-coordenados/",
+   "https://poliedroresolve.sistemapoliedro.com.br/vestibulares/enem/2025/enem-dia-2-16-11-2025-dia-2-azul/questao-138-geral-dia-2-azul-enem-2025"
+  ]
+ },
+ "139": {
+  "enunciado": "Uma **ciclovia circular** contorna uma lagoa de **raio 1 km**. Um ponto está protegido se houver um policial **sobre a ciclovia** a, no máximo, **200 m** dele. Use π = 3.\n\nA pergunta: qual o número mínimo de policiais para proteger toda a ciclovia?",
+  "correta": "**1. Comprimento da ciclovia:** C = 2πr = 2 × 3 × 1 000 = **6 000 m**.\n\n**2. Quanto cada policial protege:** 200 m para um lado e 200 m para o outro: um trecho de **400 m**.\n\n**3. Número mínimo:** 6 000 ÷ 400 = **15 policiais**, colocados a cada 400 m. Resposta **C**.\n\n(As distâncias pequenas medidas em linha reta ou sobre o arco quase não diferem aqui; a questão espera o cálculo pelo comprimento.)",
+  "distratores": {
+   "A": "4 policiais cobririam só 1 600 m, menos de um terço da volta.",
+   "B": "8 policiais (3 200 m) não fecham a volta de 6 000 m.",
+   "D": "30 aparece quando se considera que cada policial protege só 200 m (esquecendo que ele cobre os dois lados).",
+   "E": "60 viria de dividir 6 000 por 100, sem relação com o raio de proteção dado."
+  },
+  "dica": "Raio de proteção **r** sobre uma linha = trecho protegido de **2r** (para os dois lados). Depois é só dividir o comprimento total.",
+  "recursos": [
+   {
+    "titulo": "Perímetro (inclui o comprimento da circunferência)",
+    "url": "https://pt.wikipedia.org/wiki/Per%C3%ADmetro",
+    "tipo": "wikipedia",
+    "trecho": "correta"
+   },
+   {
+    "titulo": "Questão 139 comentada (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2025/segundo-dia/nessas-condicoes-quantidade-minima-necessaria-de-policiais-serem-alocados/",
+    "tipo": "comentario",
+    "trecho": "analise",
+    "credito": "Descomplica"
+   },
+   {
+    "titulo": "Resolução da questão 139 (caderno azul, Poliedro)",
+    "url": "https://poliedroresolve.sistemapoliedro.com.br/vestibulares/enem/2025/enem-dia-2-16-11-2025-dia-2-azul/questao-139-geral-dia-2-azul-enem-2025",
+    "tipo": "comentario",
+    "trecho": "D",
+    "credito": "Poliedro"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos geométricos",
+    "topico": "circunferências",
+    "subtopico": "Comprimento da circunferência e cobertura por trechos de 400 m"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "operações em conjuntos numéricos (naturais, inteiros, racionais e reais)",
+    "subtopico": "Divisão para obter quantidade mínima"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** calcular o comprimento de uma circunferência e dividir em trechos de cobertura.\n\n**O que facilita:** com π = 3, as contas são exatas.\n\n**O que dificulta:** interpretar a figura e perceber que cada policial cobre 400 m (e não 200 m); quem erra isso marca 30. Pelos dados do INEP, foi uma das mais difíceis da prova, apesar da conta curta.\n\n**Dados do INEP:** MT H9; dificílima.",
+   "em_sala": "Desenhe a circunferência e marque um policial com um \"arco de proteção\" colorido para cada lado. Pergunte quantos arcos cabem sem buracos. Varie o raio de proteção e o raio da lagoa para que os alunos generalizem: n = 2πR ÷ 2r.",
+   "atualidades": "Problemas de cobertura (quantas antenas, câmeras ou postos são necessários para cobrir uma área) são estudados em engenharia e planejamento urbano. Na prática, também é preciso considerar obstáculos e falhas.",
+   "recursos": [
+    {
+     "titulo": "Perímetro (inclui o comprimento da circunferência)",
+     "url": "https://pt.wikipedia.org/wiki/Per%C3%ADmetro",
+     "tipo": "wikipedia"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2025/segundo-dia/nessas-condicoes-quantidade-minima-necessaria-de-policiais-serem-alocados/",
+   "https://poliedroresolve.sistemapoliedro.com.br/vestibulares/enem/2025/enem-dia-2-16-11-2025-dia-2-azul/questao-139-geral-dia-2-azul-enem-2025"
+  ]
+ },
+ "140": {
+  "enunciado": "Um recipiente tem **10 L** de solução com as substâncias S₁ e S₂: **99,95%** é S₁. Vai-se retirar só S₁ (S₂ fica toda lá) até que S₁ seja **99,90%** da nova solução.\n\nA pergunta: quantos litros de S₁ serão retirados?",
+  "correta": "Olhe para a substância que **não muda**: S₂.\n\n**1. Quanto há de S₂:** 100% − 99,95% = 0,05% de 10 L = **0,005 L**.\n\n**2. Na nova solução**, S₂ passa a ser 100% − 99,90% = **0,10%** do total. Então o total novo é 0,005 ÷ 0,0010 = **5 L**.\n\n**3. Retirada:** 10 − 5 = **5 L de S₁**. Resposta **E**.\n\nRepare: para a porcentagem de S₂ **dobrar** (0,05% → 0,10%), o volume total teve de cair **pela metade**.",
+  "distratores": {
+   "A": "0,0050 L é a quantidade de **S₂**, não o que foi retirado.",
+   "B": "0,0100 L seria o dobro da quantidade de S₂; aparece quando se confunde a nova porcentagem com um volume.",
+   "C": "0,5 L é um décimo do correto; costuma surgir de errar a casa decimal ao converter 0,10%.",
+   "D": "4,9775 L resulta de aplicar as porcentagens ao volume errado; quem ancora o cálculo na quantidade fixa de S₂ chega a 5 L exatos."
+  },
+  "dica": "Em problemas de \"retirar\" ou \"acrescentar\" um componente, **ancore o cálculo no componente que não muda**.",
+  "recursos": [
+   {
+    "titulo": "Questão 140 comentada (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2025/segundo-dia/em-um-laboratorio-um-recipiente-contem-10-litros-de-uma-solucao/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   },
+   {
+    "titulo": "Questão 140 resolvida (Aprova Total)",
+    "url": "https://aprovatotal.com.br/?p=61379",
+    "tipo": "comentario",
+    "trecho": "analise",
+    "credito": "Aprova Total"
+   },
+   {
+    "titulo": "Questão da solução 99,95% resolvida (Plataforma Assaad; nº 137 no caderno amarelo)",
+    "url": "https://plataformaassaad.com.br/questao-137-caderno-amarelo-enem-2025-dia-2/",
+    "tipo": "comentario",
+    "trecho": "dica",
+    "credito": "Plataforma Assaad"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "porcentagem e juros",
+    "subtopico": "Porcentagem com componente fixo: retirada de S₁"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "razões e proporções",
+    "subtopico": "Concentração de uma mistura"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** resolver um problema de porcentagem em mistura usando o componente que permanece constante.\n\n**O que facilita:** os números redondos (0,05% e 0,10%).\n\n**O que dificulta:** a intuição engana: 99,95% e 99,90% parecem quase iguais, então muitos esperam retirar muito pouco (A, B). Foi uma das questões mais difíceis da prova.\n\n**Dados do INEP:** MT H18; dificílima.",
+   "em_sala": "Apresente o problema clássico da melancia (99% de água que seca até 98%: ela perde metade do peso!). Os alunos costumam se surpreender; depois, resolvam juntos com a ideia de \"âncora\" no componente fixo.",
+   "atualidades": "Graus de pureza como 99,9% e 99,99% aparecem em reagentes de laboratório, metais preciosos e medicamentos. A diferença parece pequena, mas a quantidade de impureza muda dez vezes.",
+   "recursos": []
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2025/segundo-dia/em-um-laboratorio-um-recipiente-contem-10-litros-de-uma-solucao/",
+   "https://aprovatotal.com.br/?p=61379",
+   "https://plataformaassaad.com.br/questao-137-caderno-amarelo-enem-2025-dia-2/"
+  ]
+ },
+ "141": {
+  "enunciado": "Num transporte, um **volume fixo** de combustível é descartado por impurezas, **não importa** quanto se transporte. Num pedido de 10 000 L, a distribuidora enviou **10 200 L**, mas só chegaram **9 900 L**. O novo pedido é o **dobro** do anterior.\n\nA pergunta: qual o volume mínimo a enviar para garantir a entrega?",
+  "correta": "**1. Volume descartado:** 10 200 − 9 900 = **300 L** (esse valor é fixo).\n\n**2. Novo pedido:** 2 × 10 000 = **20 000 L**.\n\n**3. Volume a enviar:** 20 000 + 300 = **20 300 L**. Resposta **C**.\n\nCuidado: o descarte **não dobra** junto com o pedido; o texto diz que ele independe da quantidade transportada.",
+  "distratores": {
+   "A": "20 100 L considera um descarte de só 100 L.",
+   "B": "20 200 L repete a margem de 200 L do envio anterior, que já se mostrou insuficiente (faltaram 100 L).",
+   "D": "20 400 L dobra a margem de 200 L do primeiro envio.",
+   "E": "20 600 L dobra o descarte (2 × 300), mas o descarte é fixo."
+  },
+  "dica": "Separe o que é **fixo** do que é **proporcional**. Só o que é proporcional dobra quando o pedido dobra.",
+  "recursos": [
+   {
+    "titulo": "Questão 141 comentada (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2025/segundo-dia/utilizando-o-mesmo-caminhao-da-entrega-anterior-qual-e-o-volume-minimo-de-gasolina/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   },
+   {
+    "titulo": "Resolução da questão 141 (caderno azul, Poliedro)",
+    "url": "https://poliedroresolve.sistemapoliedro.com.br/vestibulares/enem/2025/enem-dia-2-16-11-2025-dia-2-azul/questao-141-geral-dia-2-azul-enem-2025",
+    "tipo": "comentario",
+    "trecho": "analise",
+    "credito": "Poliedro"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "operações em conjuntos numéricos (naturais, inteiros, racionais e reais)",
+    "subtopico": "Volume fixo descartado somado ao pedido"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "relações de dependência entre grandezas",
+    "subtopico": "Parcela fixa × parcela proporcional"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** identificar uma parcela fixa e aplicá-la a uma nova situação.\n\n**O que facilita:** contas de adição e subtração.\n\n**O que dificulta:** o texto tem três números (10 000, 10 200, 9 900) e o aluno precisa achar o descarte real; quem usa os 200 L de margem ou dobra o descarte erra.\n\n**Dados do INEP:** MT H5; dificuldade mediana.",
+   "em_sala": "Peça exemplos de custos fixos e variáveis do cotidiano (taxa de entrega × preço por item; tarifa mínima de água × consumo). Depois proponha problemas em que só uma das parcelas dobra.",
+   "atualidades": "Perdas no transporte e na armazenagem de combustíveis são controladas pela ANP, que define limites de tolerância. Diferenças entre o volume pedido e o entregue são motivo de fiscalização em postos.",
+   "recursos": []
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2025/segundo-dia/utilizando-o-mesmo-caminhao-da-entrega-anterior-qual-e-o-volume-minimo-de-gasolina/",
+   "https://poliedroresolve.sistemapoliedro.com.br/vestibulares/enem/2025/enem-dia-2-16-11-2025-dia-2-azul/questao-141-geral-dia-2-azul-enem-2025"
+  ]
  },
  "160": {
   "enunciado": "Um recipiente está enchendo, e a altura da água (D) muda com o tempo (T) segundo a fórmula **D = k + tg[p(T + m)]**. Não se assuste com a tangente: o gráfico já entrega tudo de que você precisa. Ele mostra o ponto **(2,5; 30)** e as duas **assíntotas** (as linhas verticais que a curva nunca toca).\n\nSua missão é descobrir três números: **k** (sobe ou desce o gráfico), **p** (estica ou encolhe) e **m** (empurra para os lados).",
