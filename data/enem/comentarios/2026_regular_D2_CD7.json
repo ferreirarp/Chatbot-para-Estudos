@@ -4968,6 +4968,114 @@
    "https://descomplica.com.br/gabarito-enem/questoes/2026/segundo-dia/de-acordo-com-essa-classificacao-o-nivel-de-seguranca-desse/"
   ]
  },
+ "159": {
+  "enunciado": "Um quadro mostra a classificação final de **6 times** de um campeonato de futebol, com gols marcados e sofridos. Faltam dois números: **x** (gols marcados pelo time VI) e **y** (gols sofridos pelo time III).\n- gols marcados: 31, 27, 34, 22, 26 e **x**;\n- gols sofridos: 23, 21, **y**, 26, 22 e 28.\n\nO texto diz que a **média** de gols marcados por time foi **25** e a **mediana** de gols sofridos foi **24**. A pergunta: quanto vale x + y?",
+  "correta": "**Questão anulada.** O INEP anulou este item em todos os cadernos (é a 159 do azul e a 153 do amarelo). Questão anulada não conta na nota de ninguém. O INEP não detalhou o motivo ao publicar o gabarito; segundo professores ouvidos pela imprensa (Folha de Pernambuco, CNN Brasil, O Povo), **os dados do enunciado são incompatíveis entre si**. Dá para ver o problema fazendo as contas:\n\n**1. Pela média (x):** 6 times × 25 = 150 gols marcados. Os outros cinco somam 31 + 27 + 34 + 22 + 26 = 140, então **x = 10**.\n\n**2. Pela mediana (y):** em ordem, os gols sofridos conhecidos são 21, 22, 23, 26, 28. Com 6 valores, a mediana é a média dos dois do meio. Para dar 24, os dois do meio precisam somar 48: isso acontece com **y = 25** (lista 21, 22, 23, 25, 26, 28 → (23 + 25) ÷ 2 = 24). Assim, x + y = 35.\n\n**3. Onde está a contradição:** num campeonato disputado só entre esses 6 times, **todo gol marcado por um time é um gol sofrido por outro**. Então o total de gols marcados tem de ser igual ao total de gols sofridos. Mas, com y = 25, os gols sofridos somam 23 + 21 + 25 + 26 + 22 + 28 = **145**, e os marcados somam **150**. Sobram 5 gols sem explicação. Se, ao contrário, usarmos a igualdade dos totais, y teria de ser 30, e a mediana ficaria 24,5, não 24. **Não existe valor de y que satisfaça todas as condições ao mesmo tempo.**\n\nSites de resolução indicaram 35 (alternativa C) como a resposta pretendida, usando só a média e a mediana; mas, como os dados se contradizem, o item foi anulado.",
+  "distratores": {
+   "A": "32 não sai das contas com média e mediana: com x = 10, exigiria y = 22, e a mediana dos gols sofridos ficaria 22,5.",
+   "B": "34 exigiria y = 24; a mediana seria (23 + 24) ÷ 2 = 23,5, e não 24.",
+   "C": "35 é o valor obtido com a média (x = 10) e a mediana (y = 25), e foi apontado por sites de resolução como a resposta pretendida. Porém, com y = 25 os gols sofridos (145) não batem com os marcados (150), o que torna o enunciado contraditório. Por isso a questão foi anulada.",
+   "D": "42 exigiria y = 32; a lista ordenada seria 21, 22, 23, 26, 28, 32 e a mediana, 24,5.",
+   "E": "47 exigiria y = 37; a mediana também seria 24,5, e não 24."
+  },
+  "dica": "Questão anulada também ensina: em campeonatos fechados, **gols marcados = gols sofridos** no total. E lembre: com **número par** de dados, a mediana é a **média dos dois do meio**.",
+  "recursos": [
+   {
+    "titulo": "Enem 2026: o que fez a questão de matemática ser anulada? (Folha de Pernambuco)",
+    "url": "https://www.folhape.com.br/noticias/enem-2026-o-que-fez-a-questao-de-matematica-ser-anulada-veja/525011/",
+    "tipo": "artigo",
+    "trecho": "correta",
+    "credito": "Folha de Pernambuco"
+   },
+   {
+    "titulo": "Gabarito Enem 2026: questão de matemática é anulada (CNN Brasil)",
+    "url": "https://www.cnnbrasil.com.br/educacao/gabarito-enem-2026-questao-de-matematica-e-anulada-veja/",
+    "tipo": "artigo",
+    "trecho": "enunciado",
+    "credito": "CNN Brasil"
+   },
+   {
+    "titulo": "Média aritmética",
+    "url": "https://pt.wikipedia.org/wiki/M%C3%A9dia_aritm%C3%A9tica",
+    "tipo": "wikipedia",
+    "trecho": "dica"
+   },
+   {
+    "titulo": "Mediana (estatística)",
+    "url": "https://pt.wikipedia.org/wiki/Mediana_(estat%C3%ADstica)",
+    "tipo": "wikipedia",
+    "trecho": "B"
+   },
+   {
+    "titulo": "Questão 159 resolvida e comentada (caderno azul)",
+    "url": "https://plataformaassaad.com.br/?p=86391",
+    "tipo": "comentario",
+    "trecho": "analise",
+    "credito": "Plataforma Assaad"
+   },
+   {
+    "titulo": "Resolução comentada da questão 159 (MaTRIx)",
+    "url": "https://matrix.chapeudomago.com.br/enem/2026/regular/matematica/questao-159",
+    "tipo": "comentario",
+    "trecho": "C",
+    "credito": "MaTRIx"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos de estatística e probabilidade",
+    "topico": "medidas de tendência central (médias, moda e mediana)",
+    "subtopico": "Média e mediana com valores desconhecidos (questão anulada por dados incompatíveis)"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos de estatística e probabilidade",
+    "topico": "representação e análise de dados",
+    "subtopico": "Consistência de dados em tabela de campeonato"
+   }
+  ],
+  "professor": {
+   "analise": "**Questão anulada.** O INEP anulou o item ao divulgar o gabarito oficial (159 do caderno azul, 153 do amarelo). O INEP não detalhou o motivo; segundo professores ouvidos pela imprensa, os dados são incompatíveis com o enunciado: a soma dos gols sofridos (145, com y = 25 obtido pela mediana) não é igual à dos gols marcados (150, pela média), o que deveria ocorrer num campeonato fechado entre os seis times. A resposta pretendida pelos elaboradores, segundo sites de resolução, seria 35 (C).\n\n**Objetivo pretendido:** calcular valores desconhecidos a partir da média e da mediana.\n\n**Valor didático:** a questão é um ótimo exemplo de **verificação de consistência**: os números podem satisfazer as condições pedidas e, ainda assim, contradizer uma restrição \"escondida\" do contexto.",
+   "em_sala": "Use a questão como atividade de investigação: peça que os alunos calculem x e y e depois somem as colunas. Quem perceber que 150 ≠ 145 explica para a turma por que isso é impossível num campeonato. Em seguida, desafie-os a corrigir o enunciado (por exemplo, trocando a mediana ou um valor da tabela) para que tudo fique coerente.",
+   "atualidades": "A anulação de itens faz parte do controle de qualidade de provas de larga escala; no ENEM 2026, esta foi a única questão anulada, segundo a imprensa. Conferir se os dados \"fecham\" é uma habilidade útil para ler tabelas e notícias com números.",
+   "recursos": [
+    {
+     "titulo": "Média aritmética",
+     "url": "https://pt.wikipedia.org/wiki/M%C3%A9dia_aritm%C3%A9tica",
+     "tipo": "wikipedia"
+    },
+    {
+     "titulo": "Mediana (estatística)",
+     "url": "https://pt.wikipedia.org/wiki/Mediana_(estat%C3%ADstica)",
+     "tipo": "wikipedia"
+    },
+    {
+     "titulo": "Enem 2026: o que fez a questão de matemática ser anulada? (Folha de Pernambuco)",
+     "url": "https://www.folhape.com.br/noticias/enem-2026-o-que-fez-a-questao-de-matematica-ser-anulada-veja/525011/",
+     "tipo": "artigo"
+    },
+    {
+     "titulo": "Gabarito Enem 2026: questão de matemática é anulada (CNN Brasil)",
+     "url": "https://www.cnnbrasil.com.br/educacao/gabarito-enem-2026-questao-de-matematica-e-anulada-veja/",
+     "tipo": "artigo"
+    },
+    {
+     "titulo": "Questão de matemática do Enem 2026 é anulada (O Povo)",
+     "url": "https://www.opovo.com.br/noticias/enem/2026/11/18/questao-de-matematica-do-enem-2026-e-anulada-acesse-o-gabarito.html",
+     "tipo": "artigo"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://www.folhape.com.br/noticias/enem-2026-o-que-fez-a-questao-de-matematica-ser-anulada-veja/525011/",
+   "https://www.cnnbrasil.com.br/educacao/gabarito-enem-2026-questao-de-matematica-e-anulada-veja/",
+   "https://www.opovo.com.br/noticias/enem/2026/11/18/questao-de-matematica-do-enem-2026-e-anulada-acesse-o-gabarito.html",
+   "https://plataformaassaad.com.br/?p=86391"
+  ]
+ },
  "160": {
   "enunciado": "Marcos tem uma aplicação que rende **1% ao mês** (juros compostos). Quando o saldo chegar a **R$ 90.000**, ele compra um carro, com duas opções:\n- **à vista:** R$ 89.000 no ato;\n- **parcelado:** 3 parcelas de R$ 30.000, a 1ª no ato.\n\nEle escolhe a opção que deixa o **maior saldo 2 meses após a compra**. Qual é esse saldo?",
   "correta": "**À vista:** sobra 90.000 − 89.000 = **1.000**. Depois de 2 meses: 1.000 × 1,01² = 1.000 × 1,0201 = **R$ 1.020,10**.\n\n**Parcelado:**\n- no ato: 90.000 − 30.000 = 60.000;\n- após 1 mês: 60.000 × 1,01 = 60.600; paga 30.000 → **30.600**;\n- após 2 meses: 30.600 × 1,01 = 30.906; paga 30.000 → **R$ 906,00**.\n\nComo 1.020,10 > 906, ele paga à vista, e o saldo é **R$ 1.020,10**. Resposta **C**.",
