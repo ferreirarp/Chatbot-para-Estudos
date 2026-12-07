@@ -565,6 +565,12 @@ def _fronteira(pg, a, b, x0, x1):
         # só objetos com o centro nesta coluna (a caixa de uma imagem da
         # coluna vizinha pode passar do corredor)
         if x0 <= (o["x0"] + o["x1"]) / 2 <= x1 and o["bottom"] > a["top"] and o["top"] < b["top"]:
+            # fio vertical que separa as colunas da página (passa acima de a
+            # e abaixo de b): não é desenho de nenhuma alternativa e, contado
+            # como ocupado, apagava a faixa vazia entre elas
+            if o.get("object_type") != "char" and o["x1"] - o["x0"] < 2 \
+                    and o["top"] < a["top"] - 5 and o["bottom"] > b["top"] + 5:
+                continue
             if o.get("object_type") == "char":
                 ocup.append((max(o["top"], a["top"]), min(o["bottom"], b["top"])))
                 letras.append(o)

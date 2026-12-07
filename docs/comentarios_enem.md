@@ -13,8 +13,10 @@ Várias sessões trabalham ao mesmo tempo no mesmo branch; as regras abaixo evit
    discordar, siga o gabarito e registre a divergência na `analise`.
 4. **Números do INEP** (habilidade, nível de dificuldade) só se `ver.py` mostrar. Percentual
    de acerto citado por site de resolução vai com atribuição ("segundo dados divulgados por X").
-5. **Questão anulada** (`ver.py` mostra ANULADA): ficha normal, explicando na `analise`
-   que foi anulada; não invente o motivo.
+5. **Questão anulada** (`ver.py` mostra ANULADA, em geral sem gabarito): faça a ficha
+   mesmo assim, dizendo na `analise` que foi anulada e citando só o motivo que uma fonte
+   publicou (não invente). Se houver resposta "pretendida", apresente-a como indicação
+   das resoluções, nunca como gabarito. Sem gabarito e sem anulação: não faça a ficha e relate.
 
 ## Passo a passo de um lote (10 questões)
 
@@ -40,11 +42,12 @@ python3 scripts/fichas_enem/ver.py 2025-belem-D1-CD1 1 10   # enunciado, gabarit
   (o validador recusa o que não bate); `subtopico` livre e específico.
 - Tipos de recurso válidos: comentario | video | artigo | wikipedia | imagem | dados | apostila | simulador.
 
-Depois de cada lote:
+Depois de cada lote (o validador sai com código 1 se houver erro; não passe a saída
+por `| tail` ou `| grep`, que escondem esse código e deixam o commit seguir):
 
 ```bash
 python3 scripts/fichas_enem/<seu_script>.py
-python3 scripts/comentarios.py              # precisa terminar com 0 erro(s)
+python3 scripts/comentarios.py && \
 git add data/enem/comentarios/<prova>.json data/enem/comentarios/<prova>.js scripts/fichas_enem/<seu_script>.py
 git commit -m "Fichas de comentário: <prova>, questões X a Y"
 git pull --rebase origin claude/enem-question-extraction-e6x0c5 && git push origin HEAD:claude/enem-question-extraction-e6x0c5

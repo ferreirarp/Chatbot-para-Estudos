@@ -17,7 +17,7 @@ for q in B:
     print("provisória:", [(c.get('disciplina'), c.get('topico')) for c in q.get("classificacao") or []])
     tb = q.get("texto_base")
     if tb and tb not in vistos:
-        vistos.add(tb); print("TEXTO-BASE", tb, ":", " ".join(b.get("texto", "[FIG " + str(b.get("imagem")) + "]") for b in T[tb]["blocos"])[:3000])
+        vistos.add(tb); print("TEXTO-BASE", tb, ":", " ".join(b.get("texto", "[FIG " + str(b.get("imagem")) + "]") for b in T[tb]["blocos"]))
     if q.get("blocos"):
         for b in q["blocos"]:
             print("[FIG " + b["imagem"] + "]" if b.get("imagem") else b.get("texto", ""))
