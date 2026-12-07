@@ -1761,7 +1761,7 @@
    "A": "60 A sai de combinar a vazão de 6 L/min com o ΔT de 30 °C, que pertencem a linhas diferentes da tabela: 12 600 W ÷ 220 ≈ 57 A.",
    "C": "20 A corresponde ao nível **quente** (4 200 W ÷ 220 ≈ 19 A). O disjuntor tem de proteger também o superquente.",
    "D": "10 A corresponde ao nível **morno** (2 100 W ÷ 220 ≈ 9,5 A).",
-   "E": "5 A corresponderia a uma potência de no máximo 1 100 W, muito abaixo de qualquer nível da ducha. Não identificamos um erro comum que leve a esse valor."
+   "E": "5 A corresponderia a uma potência de no máximo 1 100 W, muito abaixo de qualquer nível da ducha. Um erro que leva a ele é **esquecer a densidade** e tratar 3 L/min (0,05 L/s) como se fossem 0,05 g/s: 0,05 × 4,2 × 30 = 6,3 W, corrente de cerca de 0,03 A, e o múltiplo de 5 A logo acima é 5 A. Qualquer conta que dê corrente abaixo de 5 A cai aqui."
   },
   "dica": "Chuveiro: potência = (massa de água por segundo) × c × ΔT. Use o **nível mais forte** para dimensionar o disjuntor e **converta minuto em segundo**.",
   "recursos": [
@@ -3893,7 +3893,7 @@
   "distratores": {
    "A": "\"Não satisfatório\" (até 60%) sai de olhar só a rede B: 9 contra 6 compradores = 50% de aumento.",
    "B": "\"Regular\" (100%) sai de supor que os compradores crescem na mesma proporção do investimento **total** (R$ 600 contra R$ 300), ignorando que cada rede rende diferente por real investido.",
-   "D": "\"Muito bom\" (150% a 190%) não corresponde a uma conta que identificamos; o aumento correto é 140%.",
+   "D": "\"Muito bom\" (150% a 190%) sai de calcular o aumento das **visualizações** em vez do de compradores: na segunda divulgação, A tem 3 × 3 000 = 9 000 e B tem 1,5 × 1 000 = 1 500, total 10 500 contra 4 000; (10 500 − 4 000) ÷ 4 000 = 162,5%. Isso ignora que as redes convertem visualizações em compras com taxas diferentes; o aumento de compradores é 140%.",
    "E": "\"Excelente\" atrai quem calcula 36 ÷ 15 = 240% (a razão, não o aumento) ou olha só a rede A (27 contra 9 = 200%)."
   },
   "dica": "Aumento percentual = (novo − antigo) ÷ antigo. Calcule **rede por rede**, porque cada uma rende diferente por real investido.",
@@ -4085,7 +4085,7 @@
    "A": "Só o ginásio I exigiria uma altura máxima entre 17 e 18 m. Não identificamos um erro comum que leve a esse intervalo.",
    "B": "Só I e II exigiria altura máxima entre 18 e 19 m. Não identificamos um erro comum que leve a esse intervalo.",
    "C": "I, II e III é o que sai de **esquecer o 1,5 m** do eixo: a altura máxima seria 20,17 m, abaixo do teto de 21 m do ginásio IV.",
-   "E": "Para anular também no ginásio V, a bola teria de passar de 40 m, quase o dobro da altura máxima real."
+   "E": "Para anular também no ginásio V, a bola teria de passar de 40 m, quase o dobro da altura máxima real. Um erro que leva a isso é usar **2a** no denominador da fórmula do vértice (confundindo com −b/2a): −Δ ÷ (2a) = (121/9) ÷ (1/3) = 121/3 ≈ 40,3 m, acima dos 40 m do ginásio V."
   },
   "dica": "Altura máxima de parábola: **y do vértice** (= −Δ/4a). Depois some o deslocamento do eixo (1,5 m) antes de comparar com o teto.",
   "recursos": [
@@ -4146,8 +4146,8 @@
   "enunciado": "Um médico observou que, em atividade física, as pessoas perdem em média **1,5 kg por hora**. Ele recomenda beber, nas 3 horas seguintes, água em quantidade **40% maior** que a massa perdida (1 L de água = 1 kg). Uma pessoa seguiu a recomendação e bebeu **1,7 L**.\n\nA pergunta: quanto tempo durou a atividade física?",
   "correta": "**1. Água recomendada por hora de atividade:** perda de 1,5 kg × 1,4 = **2,1 L** por hora.\n\n**2. Tempo:** 1,7 ÷ 2,1 ≈ **0,81 h** ≈ 0,81 × 60 ≈ **48,6 minutos**.\n\n(Outro caminho: a massa perdida foi 1,7 ÷ 1,4 ≈ 1,214 kg; a 1,5 kg por hora, isso dá 1,214 ÷ 1,5 ≈ 0,81 h, o mesmo resultado.)\n\n48,6 min está entre 45 e 55 minutos. Resposta **C**.",
   "distratores": {
-   "A": "30 minutos ou menos exigiria beber no máximo 1,05 L (0,5 h × 2,1 L/h). Não identificamos um erro comum que leve a esse intervalo.",
-   "B": "Entre 35 e 45 minutos corresponderia a beber de 1,2 a 1,6 L. Não identificamos uma conta comum que leve a esse intervalo; a conta correta dá 48,6 min.",
+   "A": "30 minutos ou menos exigiria beber no máximo 1,05 L (0,5 h × 2,1 L/h). Um caminho que leva a ele é tomar **40% de 1,7 L** (0,68) como a massa perdida: 0,68 ÷ 1,5 ≈ 0,45 h ≈ 27 min.",
+   "B": "Entre 35 e 45 minutos corresponderia a beber de 1,2 a 1,6 L. Esse intervalo sai de **tirar 40% de 1,7 L** em vez de dividir por 1,4: 1,7 × 0,6 = 1,02 kg de massa perdida → 1,02 ÷ 1,5 = 0,68 h ≈ 41 min. Mas 1,7 L é 140% da perda, e não a perda mais 40% dela mesma; a conta correta dá 48,6 min.",
    "D": "Entre 60 e 70 minutos é o que sai de **esquecer os 40% a mais**: 1,7 ÷ 1,5 ≈ 1,13 h ≈ 68 min.",
    "E": "70 minutos ou mais sai de usar **só os 40%** em vez de 140%: 1,7 ÷ (0,4 × 1,5) ≈ 2,8 h ≈ 170 min."
   },
@@ -5011,7 +5011,7 @@
   "enunciado": "Uma universidade tem **60 mestres** (R$ 8 000) e **40 doutores** (R$ 12 000). Os mestres terão **25% de aumento**. O salário **médio** de todos não pode passar de **R$ 12 240**.\n\nA pergunta: qual é o aumento máximo, em %, para os doutores?",
   "correta": "**1. Folha máxima:** 100 professores × 12 240 = **R$ 1 224 000**.\n\n**2. Folha dos mestres com aumento:** 60 × 8 000 × 1,25 = **R$ 600 000**.\n\n**3. Sobra para os doutores:** 1 224 000 − 600 000 = **R$ 624 000** → 624 000 ÷ 40 = **R$ 15 600** por doutor.\n\n**4. Aumento:** 15 600 ÷ 12 000 = 1,30 → **30%**. Resposta **D**.\n\n(Conferindo pela média ponderada: (60 × 10 000 + 40 × 15 600) ÷ 100 = 12 240.)",
   "distratores": {
-   "A": "14,4% não corresponde a uma conta que identificamos.",
+   "A": "14,4% sai de **trocar as quantidades** (40 mestres e 60 doutores): 40 × 10 000 = 400 000; sobram 1 224 000 − 400 000 = 824 000 para 60 doutores, ou cerca de R$ 13 733 cada, um aumento de cerca de 14,4% sobre 12 000.",
    "B": "20,7% sai de fazer a **média simples** dos dois salários, como se houvesse tantos mestres quanto doutores: (10 000 + 12 000 × (1 + x)) ÷ 2 = 12 240 → x ≈ 20,7%.",
    "C": "22,0% não corresponde a uma conta que identificamos; o valor mais próximo que achamos é 22,4% (12 240 ÷ 10 000), que não tem relação com o reajuste dos doutores.",
    "E": "37,5% = 25% × 1,5: \"escala\" o aumento dos mestres pela razão entre os salários; não respeita o limite da média."
@@ -5084,7 +5084,7 @@
   "correta": "**1. Minutos em 60 dias:** 60 × 24 × 60 = **86 400 min**.\n\n**2. Número de disparos:** 86 400 ÷ 48 = **1 800**.\n\n**3. Por disparo:** 360 ÷ 1 800 = **0,2 mL**. Resposta **B**.\n\n(Outro caminho: por dia são 1 440 ÷ 48 = 30 disparos e 360 ÷ 60 = 6 mL por dia; 6 ÷ 30 = 0,2 mL.)",
   "distratores": {
    "A": "0,125 = 360 ÷ (60 × 48): multiplica dias por 48 como se houvesse 48 disparos por dia.",
-   "C": "4,8 mL não corresponde a uma conta que identificamos; é 24 vezes o valor correto.",
+   "C": "4,8 mL (24 vezes o valor correto) sai de **esquecer de converter dias em horas**, tratando os 60 dias como 60 horas: 48 min = 0,8 h, então 60 ÷ 0,8 = 75 disparos e 360 ÷ 75 = 4,8 mL.",
    "D": "6,000 mL é o consumo **por dia** (360 ÷ 60), não por disparo.",
    "E": "12,000 = 360 ÷ 30: divide o frasco pelo número de disparos de **um** dia, esquecendo que o frasco dura 60 dias."
   },

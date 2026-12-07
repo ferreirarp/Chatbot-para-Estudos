@@ -137,7 +137,7 @@ F = {
         {"A": "60 A sai de combinar a vazão de 6 L/min com o ΔT de 30 °C, que pertencem a linhas diferentes da tabela: 12 600 W ÷ 220 ≈ 57 A.",
          "C": "20 A corresponde ao nível **quente** (4 200 W ÷ 220 ≈ 19 A). O disjuntor tem de proteger também o superquente.",
          "D": "10 A corresponde ao nível **morno** (2 100 W ÷ 220 ≈ 9,5 A).",
-         "E": "5 A corresponderia a uma potência de no máximo 1 100 W, muito abaixo de qualquer nível da ducha. Não identificamos um erro comum que leve a esse valor."},
+         "E": "5 A corresponderia a uma potência de no máximo 1 100 W, muito abaixo de qualquer nível da ducha. Um erro que leva a ele é **esquecer a densidade** e tratar 3 L/min (0,05 L/s) como se fossem 0,05 g/s: 0,05 × 4,2 × 30 = 6,3 W, corrente de cerca de 0,03 A, e o múltiplo de 5 A logo acima é 5 A. Qualquer conta que dê corrente abaixo de 5 A cai aqui."},
         "Chuveiro: potência = (massa de água por segundo) × c × ΔT. Use o **nível mais forte** para dimensionar o disjuntor e **converta minuto em segundo**.",
         [rec("desc116", "correta", "Descomplica"), rec("agatha_fis22", "analise", "Projeto Agatha")],
         [cl(FIS, "Fenômenos Elétricos e Magnéticos", "Potência e consumo de energia em dispositivos elétricos", "Potência de chuveiro pela vazão e aumento de temperatura"),

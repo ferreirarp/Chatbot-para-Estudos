@@ -32,8 +32,8 @@ F = {
     "151": mc(
         "Um médico observou que, em atividade física, as pessoas perdem em média **1,5 kg por hora**. Ele recomenda beber, nas 3 horas seguintes, água em quantidade **40% maior** que a massa perdida (1 L de água = 1 kg). Uma pessoa seguiu a recomendação e bebeu **1,7 L**.\n\nA pergunta: quanto tempo durou a atividade física?",
         "**1. Água recomendada por hora de atividade:** perda de 1,5 kg × 1,4 = **2,1 L** por hora.\n\n**2. Tempo:** 1,7 ÷ 2,1 ≈ **0,81 h** ≈ 0,81 × 60 ≈ **48,6 minutos**.\n\n(Outro caminho: a massa perdida foi 1,7 ÷ 1,4 ≈ 1,214 kg; a 1,5 kg por hora, isso dá 1,214 ÷ 1,5 ≈ 0,81 h, o mesmo resultado.)\n\n48,6 min está entre 45 e 55 minutos. Resposta **C**.",
-        {"A": "30 minutos ou menos exigiria beber no máximo 1,05 L (0,5 h × 2,1 L/h). Não identificamos um erro comum que leve a esse intervalo.",
-         "B": "Entre 35 e 45 minutos corresponderia a beber de 1,2 a 1,6 L. Não identificamos uma conta comum que leve a esse intervalo; a conta correta dá 48,6 min.",
+        {"A": "30 minutos ou menos exigiria beber no máximo 1,05 L (0,5 h × 2,1 L/h). Um caminho que leva a ele é tomar **40% de 1,7 L** (0,68) como a massa perdida: 0,68 ÷ 1,5 ≈ 0,45 h ≈ 27 min.",
+         "B": "Entre 35 e 45 minutos corresponderia a beber de 1,2 a 1,6 L. Esse intervalo sai de **tirar 40% de 1,7 L** em vez de dividir por 1,4: 1,7 × 0,6 = 1,02 kg de massa perdida → 1,02 ÷ 1,5 = 0,68 h ≈ 41 min. Mas 1,7 L é 140% da perda, e não a perda mais 40% dela mesma; a conta correta dá 48,6 min.",
          "D": "Entre 60 e 70 minutos é o que sai de **esquecer os 40% a mais**: 1,7 ÷ 1,5 ≈ 1,13 h ≈ 68 min.",
          "E": "70 minutos ou mais sai de usar **só os 40%** em vez de 140%: 1,7 ÷ (0,4 × 1,5) ≈ 2,8 h ≈ 170 min."},
         "\"40% a mais\" = multiplicar por **1,4**. Ache quanto se bebe por hora de exercício e divida o total bebido por esse valor.",

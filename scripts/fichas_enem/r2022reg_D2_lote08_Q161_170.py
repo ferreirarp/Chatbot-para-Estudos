@@ -66,7 +66,7 @@ F = {
     "163": mc(
         "Uma universidade tem **60 mestres** (R$ 8 000) e **40 doutores** (R$ 12 000). Os mestres terão **25% de aumento**. O salário **médio** de todos não pode passar de **R$ 12 240**.\n\nA pergunta: qual é o aumento máximo, em %, para os doutores?",
         "**1. Folha máxima:** 100 professores × 12 240 = **R$ 1 224 000**.\n\n**2. Folha dos mestres com aumento:** 60 × 8 000 × 1,25 = **R$ 600 000**.\n\n**3. Sobra para os doutores:** 1 224 000 − 600 000 = **R$ 624 000** → 624 000 ÷ 40 = **R$ 15 600** por doutor.\n\n**4. Aumento:** 15 600 ÷ 12 000 = 1,30 → **30%**. Resposta **D**.\n\n(Conferindo pela média ponderada: (60 × 10 000 + 40 × 15 600) ÷ 100 = 12 240.)",
-        {"A": "14,4% não corresponde a uma conta que identificamos.",
+        {"A": "14,4% sai de **trocar as quantidades** (40 mestres e 60 doutores): 40 × 10 000 = 400 000; sobram 1 224 000 − 400 000 = 824 000 para 60 doutores, ou cerca de R$ 13 733 cada, um aumento de cerca de 14,4% sobre 12 000.",
          "B": "20,7% sai de fazer a **média simples** dos dois salários, como se houvesse tantos mestres quanto doutores: (10 000 + 12 000 × (1 + x)) ÷ 2 = 12 240 → x ≈ 20,7%.",
          "C": "22,0% não corresponde a uma conta que identificamos; o valor mais próximo que achamos é 22,4% (12 240 ÷ 10 000), que não tem relação com o reajuste dos doutores.",
          "E": "37,5% = 25% × 1,5: \"escala\" o aumento dos mestres pela razão entre os salários; não respeita o limite da média."},
@@ -83,7 +83,7 @@ F = {
         "Um borrifador automático libera sempre a mesma quantidade de inseticida. O frasco tem **360 mL** e dura **60 dias** com o aparelho ligado direto, disparando **a cada 48 minutos**.\n\nA pergunta: quantos mL saem em cada disparo?",
         "**1. Minutos em 60 dias:** 60 × 24 × 60 = **86 400 min**.\n\n**2. Número de disparos:** 86 400 ÷ 48 = **1 800**.\n\n**3. Por disparo:** 360 ÷ 1 800 = **0,2 mL**. Resposta **B**.\n\n(Outro caminho: por dia são 1 440 ÷ 48 = 30 disparos e 360 ÷ 60 = 6 mL por dia; 6 ÷ 30 = 0,2 mL.)",
         {"A": "0,125 = 360 ÷ (60 × 48): multiplica dias por 48 como se houvesse 48 disparos por dia.",
-         "C": "4,8 mL não corresponde a uma conta que identificamos; é 24 vezes o valor correto.",
+         "C": "4,8 mL (24 vezes o valor correto) sai de **esquecer de converter dias em horas**, tratando os 60 dias como 60 horas: 48 min = 0,8 h, então 60 ÷ 0,8 = 75 disparos e 360 ÷ 75 = 4,8 mL.",
          "D": "6,000 mL é o consumo **por dia** (360 ÷ 60), não por disparo.",
          "E": "12,000 = 360 ÷ 30: divide o frasco pelo número de disparos de **um** dia, esquecendo que o frasco dura 60 dias."},
         "Converta tudo para a **mesma unidade** (minutos) antes de dividir: total de tempo ÷ intervalo = número de disparos.",
