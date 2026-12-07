@@ -612,7 +612,7 @@
   "correta": "**1. Massa de orgânicos:** 45% de 196.000 t = 88.200 t = **88.200.000 kg** por dia.\n\n**2. Volume de biogás:** 88.200.000 ÷ 20 = **4.410.000 m³**.\n\n**3. Energia:** 4.410.000 × 1,2 ≈ **5.292.000 kWh ≈ 5,3 × 10⁶ kWh**. Resposta **C**.\n\nO texto tem muitos números (211 mil t geradas, 93% coletados, 34% recicláveis, 40% em lixões, 60% em aterros) que **não entram** na conta: a pergunta fala de **todo o orgânico coletado**.",
   "distratores": {
    "A": "1,2 × 10⁷ kWh sai de quem usa o total coletado (196 mil t), esquecendo os 45%.",
-   "B": "7,1 × 10⁶ kWh não corresponde a uma leitura correta dos dados; pode vir de misturar porcentagens que não pertencem à pergunta.",
+   "B": "7,1 × 10⁶ kWh sai de usar os **60%** que vão para aterros no lugar dos **45%** de orgânicos: 0,60 × 196.000 t = 117.600 t → 117.600.000 kg ÷ 20 × 1,2 ≈ 7,1 × 10⁶ kWh. Mas a pergunta é sobre os resíduos orgânicos coletados.",
    "D": "3,2 × 10⁶ kWh é o resultado de quem aplica também os 60% que vão para aterros. A pergunta supõe que **todo** o orgânico coletado seja usado.",
    "E": "2,1 × 10⁶ kWh vem de quem usa os 40% dispostos irregularmente, que não têm relação com o cálculo pedido."
   },
@@ -696,7 +696,7 @@
    "A": "0,055 mol/L sai de quem usa 1 g em vez de 1.000 g (esquece de converter mL em L) ou inverte a divisão.",
    "B": "1,4 mol/L é a quantidade de água em 25 mL (25 ÷ 18), sem dividir pelo volume. Isso é quantidade de mol, não concentração.",
    "C": "18 é a massa molar da água (g/mol), não a concentração.",
-   "D": "28 mol/L não sai de um raciocínio correto com os dados; pode vir de usar a massa molar errada (por exemplo, H₂O = 36 g/mol) ou de dividir o resultado por dois."
+   "D": "28 mol/L é **metade** do valor certo (1.000 ÷ 36 ≈ 27,8): aparece se a massa molar da água for tomada como 36 g/mol (o dobro de 18) ou se o resultado for dividido por 2 sem motivo."
   },
   "dica": "Para concentração de um **líquido puro**, imagine 1 L: massa = densidade × volume; depois divida pela massa molar.",
   "recursos": [
@@ -1030,7 +1030,7 @@
   "distratores": {
    "A": "Dó aparece com 520 Hz ou 1.040 Hz no quadro; nenhuma conta correta chega a esses valores.",
    "B": "Mi (660 Hz) é a nota da corda **solta**. Ao pressionar, a frequência muda.",
-   "C": "Sol (784 Hz) é uma nota mais aguda que mi, mas não corresponde a 45 cm.",
+   "C": "Sol (784 Hz) seria a nota de uma corda de 660 × 60 ÷ 784 ≈ 50,5 cm, não de 45 cm. Com 45 cm a conta dá **880 Hz** (lá); 784 Hz não corresponde a um erro de conta comum.",
    "E": "É a armadilha da proporção **direta**: 660 × 45 ÷ 60 = 495 Hz, que é o si da 4ª oitava. Mas encurtar a corda **aumenta** a frequência, não diminui."
   },
   "dica": "Antes de fazer a conta, preveja o sentido: corda **mais curta** → som **mais agudo** → frequência **maior**. Se o resultado deu menor, a proporção está invertida.",
@@ -1573,7 +1573,7 @@
   "distratores": {
    "A": "4 MeV é a energia da **partícula α**, não do nêutron. Quem marca A inverteu as massas.",
    "B": "10 MeV seria dividir a energia ao meio, como se as duas partículas tivessem a mesma massa.",
-   "C": "13 MeV não corresponde a nenhuma divisão coerente com as massas 4 : 1.",
+   "C": "13 MeV ≈ 20 × 2/3: sai de dividir a energia na proporção **2 : 1**, como se a massa da α fosse só a dos seus 2 prótons. Mas a α tem 4 núcleons (massa 4m), então a divisão é 4 : 1 e o nêutron leva 16 MeV.",
    "D": "15 MeV aparece se alguém dividir na proporção 3 : 1 (usando massas erradas para a α)."
   },
   "dica": "Quando um sistema parado se divide em dois pedaços, os **momentos são iguais e opostos**, e o pedaço **mais leve fica com mais energia cinética** (proporção inversa às massas).",
@@ -1653,9 +1653,9 @@
   "enunciado": "Um sensor de temperatura tem resistência que muda com o calor: **Rₛ = 20[1 + 0,002(T − 300)]**, com T em kelvin. Ele faz parte de um circuito em forma de losango (uma **ponte**) ligado a uma bateria de **12 V**:\n- ramo da esquerda: 40 Ω em cima e **Rₛ** embaixo, com o ponto **A** no meio;\n- ramo da direita: 40 Ω em cima e 20 Ω embaixo, com o ponto **B** no meio.\n\nA pergunta: qual é a tensão entre A e B quando o sensor está a **800 K**?",
   "correta": "**1. Resistência do sensor:** Rₛ = 20[1 + 0,002 × (800 − 300)] = 20 × (1 + 1) = **40 Ω**.\n\n**2. Cada ramo é um divisor de tensão** ligado aos 12 V (o ponto de baixo é o 0 V):\n- ramo de A: 40 Ω + 40 Ω → a tensão se divide ao meio → V_A = **6 V**;\n- ramo de B: 40 Ω + 20 Ω = 60 Ω → corrente 12/60 = 0,2 A → tensão no resistor de 20 Ω = 0,2 × 20 = 4 V → V_B = **4 V**.\n\n**3. Diferença:** V_A − V_B = 6 − 4 = **2,0 V**. Resposta **D**.",
   "distratores": {
-   "A": "5,0 V não sai dos divisores; pode vir de usar Rₛ errado (por exemplo, esquecer o \"1 +\" da expressão).",
+   "A": "5,0 V exigiria V_A = 9 V, ou seja, Rₛ = 120 Ω, o que não sai da fórmula em nenhuma leitura comum (esquecer o \"1 +\" dá Rₛ = 20 Ω e diferença **0 V**). Com Rₛ = 40 Ω, V_A = 6 V e V_B = 4 V.",
    "B": "4,0 V é a tensão do ponto B em relação ao terra, não a diferença entre A e B.",
-   "C": "3,0 V não corresponde a uma leitura correta; pode sair de misturar resistores de ramos diferentes.",
+   "C": "3,0 V sai de **misturar ramos**: usar a corrente do ramo de A (12 ÷ 80 = 0,15 A) no resistor de 20 Ω do ramo de B (0,15 × 20 = 3 V). Cada ramo tem sua própria corrente; a diferença certa é 6 − 4 = 2 V.",
    "E": "1,0 V aparece com valores errados de Rₛ; a 800 K o sensor vale exatamente 40 Ω."
   },
   "dica": "Numa ponte, trate **cada lado como um divisor de tensão** separado, calcule o potencial de cada ponto do meio e subtraia.",
@@ -1865,7 +1865,7 @@
   "enunciado": "Um laboratório recupera cromo de um resíduo em duas etapas:\n1. **Cr³⁺ + 3 NaOH → Cr(OH)₃** (sólido);\n2. **2 Cr(OH)₃ → Cr₂O₃ + 3 H₂O** (aquecimento).\n\nPartiu-se de **5,2 g de Cr³⁺**; o rendimento foi **90%**. Massas molares: Cr = 52; O = 16.\n\nA pergunta: que massa de Cr₂O₃ foi obtida?",
   "correta": "**1. Mols de cromo:** 5,2 ÷ 52 = **0,1 mol** de Cr³⁺.\n\n**2. Proporção:** 1 Cr³⁺ → 1 Cr(OH)₃; e 2 Cr(OH)₃ → 1 Cr₂O₃. Então 0,1 mol de Cr dá **0,05 mol** de Cr₂O₃ (cada Cr₂O₃ tem 2 Cr).\n\n**3. Massa molar do Cr₂O₃:** 2 × 52 + 3 × 16 = **152 g/mol**. Massa teórica: 0,05 × 152 = **7,6 g**.\n\n**4. Rendimento de 90%:** 7,6 × 0,9 ≈ **6,8 g**. Resposta **B**.",
   "distratores": {
-   "A": "3,2 g não sai da proporção correta; pode vir de calcular só a massa de oxigênio ou de dividir por 2 duas vezes.",
+   "A": "3,2 g seria um rendimento de só cerca de **42%** sobre os 7,6 g teóricos, não 90%. Não corresponde a um erro de conta comum: com 90%, a massa fica perto de 6,8 g.",
    "C": "7,6 g é a massa **teórica** (100%). Faltou aplicar o rendimento de 90%.",
    "D": "8,4 g aparece se alguém dividir pelo rendimento (7,6 ÷ 0,9) em vez de multiplicar.",
    "E": "13,7 g esquece que 2 Cr formam **um** Cr₂O₃ (usa 0,1 mol de Cr₂O₃ e depois aplica 90%)."
@@ -2136,9 +2136,9 @@
   "enunciado": "O manual de uma TV informa: **158 W** em uso e **1 W** em espera (standby). A TV foi usada por **4 horas** e ficou em espera o **resto do dia**.\n\nA pergunta: que porcentagem da energia total do dia foi gasta **em espera**?",
   "correta": "Energia = potência × tempo.\n\n**Em uso:** 158 W × 4 h = **632 Wh**.\n\n**Em espera:** o resto do dia são 24 − 4 = 20 h → 1 W × 20 h = **20 Wh**.\n\n**Total:** 632 + 20 = **652 Wh**.\n\n**Porcentagem:** 20 ÷ 652 ≈ 0,031 ≈ **3%**. Resposta **D**.",
   "distratores": {
-   "A": "0,2% não corresponde à conta correta; pode vir de comparar só as potências de outra forma ou errar a casa decimal.",
+   "A": "0,2% sai de **esquecer as 20 horas** da espera: usar só 1 Wh em vez de 20 Wh, e 1 ÷ 633 ≈ 0,16% ≈ 0,2%. A TV fica 20 h em espera, gastando 20 Wh.",
    "B": "0,6% é aproximadamente 1 W ÷ 158 W: compara as potências e esquece que os tempos são diferentes.",
-   "C": "1,0% não sai de nenhum cálculo coerente com os tempos de 4 h e 20 h.",
+   "C": "1,0% exigiria só cerca de 6,4 Wh em espera (umas **6 horas**), mas a TV fica 20 h em espera (20 Wh), o que dá cerca de 3%. Não corresponde a um erro de conta comum.",
    "E": "20% confunde 20 Wh com 20%: usa o valor da energia em espera como se fosse a porcentagem."
   },
   "dica": "Porcentagem de **energia** exige **potência × tempo** de cada parte. Não compare só as potências.",
@@ -2564,7 +2564,7 @@
   "enunciado": "Uma lâmpada de **6 W** de luz **vermelha (650 nm)** está a **1,0 m** de uma planta cujas folhas têm **4,0 cm²**. Um gráfico mostra quanto da luz a planta **absorve** em cada comprimento de onda. A intensidade de uma fonte pontual é **potência ÷ área da esfera** (4πr²), com π = 3.\n\nA pergunta: quanta energia cada folha absorve por segundo?",
   "correta": "**1. Intensidade a 1 m:** I = 6 ÷ (4 × 3 × 1²) = 6 ÷ 12 = **0,5 W/m²**.\n\n**2. Área da folha em m²:** 4,0 cm² = 4,0 × 10⁻⁴ m².\n\n**3. Potência que chega na folha:** 0,5 × 4,0 × 10⁻⁴ = **2,0 × 10⁻⁴ W**.\n\n**4. Quanto é absorvido:** no gráfico, em 650 nm a absorção é cerca de **60%**. 0,6 × 2,0 × 10⁻⁴ = **1,2 × 10⁻⁴ W**, ou seja, **1,2 × 10⁻⁴ J por segundo**. Resposta **E**.",
   "distratores": {
-   "A": "3,8 × 10⁻⁴ J não sai de uma leitura correta; pode vir de esquecer o fator 4 da área da esfera e aplicar outra porcentagem.",
+   "A": "3,8 × 10⁻⁴ J é **mais** do que toda a energia que chega na folha por segundo (2,0 × 10⁻⁴ J), e a folha não pode absorver mais do que recebe. Não corresponde a um erro de conta comum.",
    "B": "4,8 × 10⁻⁴ J corresponde a esquecer o fator 4 na área (I = 6 ÷ 3) e aplicar os 60%.",
    "C": "2,0 × 10⁻⁴ J é a energia que **chega** à folha. Faltou aplicar os 60% de absorção do gráfico.",
    "D": "1,8 × 10⁻⁴ J usaria uma absorção de 90%, que é o pico do gráfico na região do **azul** (perto de 480 nm), não do vermelho."
@@ -3590,9 +3590,9 @@
   "enunciado": "Três sócios vão dividir o lucro de **R$ 21.000,00** em partes **proporcionais ao investimento e ao tempo** de cada um na sociedade:\n- sócio que investiu **R$ 5.000** e saiu depois de **6 meses**;\n- sócio que investiu **R$ 4.000** e ficou **18 meses**;\n- sócio que investiu **R$ 6.000** e ficou **18 meses**.\n\nA pergunta: quanto recebe o sócio que saiu?",
   "correta": "Proporcional ao investimento **e** ao tempo: o \"peso\" de cada sócio é **investimento × tempo**.\n- sócio que saiu: 5.000 × 6 = **30.000**;\n- sócio 2: 4.000 × 18 = **72.000**;\n- sócio 3: 6.000 × 18 = **108.000**;\n- soma: **210.000**.\n\nParte do sócio que saiu: 21.000 × 30.000 ÷ 210.000 = 21.000 × 1/7 = **R$ 3.000,00**. Resposta **C**.",
   "distratores": {
-   "A": "R$ 1.000,00 não corresponde à divisão proporcional correta.",
+   "A": "R$ 1.000,00 é 1/21 do lucro, mas pelos pesos **investimento × tempo** o sócio que saiu tem 30.000 de 210.000, ou seja, 1/7. Não corresponde a um erro de conta comum.",
    "B": "R$ 2.333,33 aparece se o tempo for considerado de outra forma (por exemplo, dividindo o lucro por 9 partes).",
-   "D": "R$ 3.620,70 não sai de uma conta coerente com os dados.",
+   "D": "R$ 3.620,70 é cerca de 17% do lucro, acima do 1/7 (≈ 14,3%) que os pesos **investimento × tempo** dão a esse sócio. Não corresponde a um erro de conta comum.",
    "E": "R$ 7.000,00 é dividir o lucro **igualmente** entre os três (21.000 ÷ 3), ignorando investimento e tempo."
   },
   "dica": "\"Proporcional a A **e** a B\" = proporcional ao **produto** A × B. Calcule o peso de cada um, some e divida.",
@@ -3725,7 +3725,7 @@
   "correta": "**1. Área da bancada:** 200 × 60 = **12.000 cm²**.\n\n**2. Área desejada da faixa:** 35% de 12.000 = **4.200 cm²**.\n\n**3. Comprimento da faixa:** a faixa tem 60 cm de largura, então 4.200 ÷ 60 = **70 cm**.\n\n**4. Aumento:** a faixa já tem 5 cm; precisa aumentar 70 − 5 = **65 cm**. Resposta **D**.",
   "distratores": {
    "A": "21 cm é 35% de 60 cm: aplica a porcentagem a um lado só.",
-   "B": "44 cm não corresponde a uma leitura coerente dos dados.",
+   "B": "Com aumento de 44 cm, a faixa ficaria com 49 cm × 60 cm = 2.940 cm², só **24,5%** da bancada, e não 35%. Não corresponde a um erro de conta comum.",
    "C": "49 cm aparece de contas que misturam a porcentagem com o comprimento de 200 cm de forma errada (por exemplo, 35% de 140).",
    "E": "70 cm é o **novo comprimento** da faixa, não o **aumento**. Faltou descontar os 5 cm que já existiam."
   },
@@ -4037,7 +4037,7 @@
   "distratores": {
    "A": "R$ 2,70 é 10% do total (27,00): usa uma taxa única que não está no cupom.",
    "B": "R$ 3,15 sai de quem aplica as taxas aos preços **unitários** (3,00; 5,00; 8,00): 0,15 + 1,00 + 2,00. Mas o leite e o refrigerante foram comprados em duas unidades.",
-   "C": "R$ 4,50 não corresponde ao cálculo item por item; provavelmente vem de trocar as taxas entre os produtos ou de arredondamentos indevidos.",
+   "C": "R$ 4,50 sai de usar a **média simples das taxas**: (5% + 20% + 25%) ÷ 3 ≈ 16,7%, e 16,7% de 27,00 = 4,50. Mas cada produto tem preço diferente, então cada taxa deve ser aplicada ao seu próprio valor.",
    "E": "R$ 5,40 é 20% do total (27,00): usa uma taxa média, ignorando que cada produto tem a sua."
   },
   "dica": "Quando cada item tem uma **taxa diferente**, calcule **item por item** e some. Não aplique uma taxa \"média\" ao total.",
@@ -4169,7 +4169,7 @@
   "distratores": {
    "A": "0,3 é só a proporção do grupo AB, sem considerar o Rh e sem o O⁻.",
    "C": "0,06 = 0,30 × 0,20: multiplica as proporções de AB e O, como se fosse \"e\".",
-   "D": "0,036 não corresponde à soma correta; vem de multiplicar parcelas em vez de somá-las.",
+   "D": "0,036 = 0,18 × 0,20: **multiplica** a probabilidade de AB⁺ pela de ser do grupo O (esquecendo também o Rh⁻). \"Ou\" de eventos que não acontecem juntos é **soma**: 0,18 + 0,08.",
    "E": "0,0144 = 0,18 × 0,08: multiplica as duas probabilidades. Mas \"ou\" de eventos exclusivos é **soma**."
   },
   "dica": "\"**Ou**\" com eventos que não podem ocorrer juntos → **some**. \"**E**\" com eventos independentes → **multiplique**. E não esqueça o grupo que o texto não deu (O).",
@@ -4246,7 +4246,7 @@
   "distratores": {
    "B": "Distância não aparece na unidade Mb/s.",
    "C": "É a razão invertida: tempo por dado diria quanto tempo leva cada megabit.",
-   "D": "Velocidade ÷ distância não corresponde à unidade.",
+   "D": "Velocidade ÷ distância dá 1 ÷ tempo (por exemplo, (m/s) ÷ m = 1/s): não envolve **dados**, e a unidade Mb/s tem megabits em cima.",
    "E": "Distância ÷ tempo é a velocidade de um objeto (km/h, m/s). A palavra \"velocidade da internet\" confunde, mas a unidade é de dados por tempo."
   },
   "dica": "Para descobrir o que uma unidade mede, **leia o numerador e o denominador**: Mb/s = dados **por** segundo.",
@@ -4302,7 +4302,7 @@
   "correta": "**1. Descobrir a base:** uma pirâmide de base com n lados tem **2n arestas** (n na base + n laterais). 2n = 10 → **n = 5**: base **pentagonal**.\n\n**2. Faces de cada sólido:**\n- pirâmide pentagonal: 5 laterais + 1 base = **6 faces**;\n- prisma pentagonal: 5 laterais + 2 bases = **7 faces**.\n\n**3. Colagem:** a base da pirâmide e uma base do prisma ficam **coladas por dentro** e deixam de ser faces. Perdem-se **2 faces**.\n\nTotal: 6 + 7 − 2 = **11 faces**. Resposta **A**.",
   "distratores": {
    "B": "13 = 6 + 7: soma as faces sem descontar as duas que ficam escondidas na colagem.",
-   "C": "19 não corresponde a uma contagem coerente de faces (pode vir de somar faces e outras grandezas).",
+   "C": "19 não sai de nenhuma contagem comum: somar as faces sem descontar a colagem dá 13, e ler a base como decágono daria 21 ou 23. O pingente tem **11** faces.",
    "D": "21 aparece de quem confunde faces com arestas ao contar.",
    "E": "23 também mistura contagens de elementos diferentes (arestas e faces)."
   },
@@ -4450,7 +4450,7 @@
   "correta": "**1. Sistema com Ana e Carla:**\n6c + 15f = 780 → dividindo por 3: **2c + 5f = 260**\n5c + 8f = 470\n\n**2. Eliminar c:** multiplique a 1ª por 5 e a 2ª por 2:\n10c + 25f = 1.300\n10c + 16f = 940\nSubtraindo: 9f = 360 → **f = 40**. Então 2c = 260 − 200 → **c = 30**.\n\n**3. José:** 4 × 30 = 120 reais de calabresa; faltam 520 − 120 = 400 reais de frango → 400 ÷ 40 = **10 pizzas de frango**.\n\n**4. Total:** 4 + 10 = **14**. Resposta **D**.",
   "distratores": {
    "A": "4 é só o número de pizzas de calabresa de José.",
-   "B": "5 não corresponde a nenhuma etapa correta do cálculo.",
+   "B": "5 pizzas significaria só 1 de frango: 4 × 30 + 1 × 40 = R$ 160, longe dos **R$ 520** que José recebeu. Não corresponde a um erro de conta comum.",
    "C": "13 aparece com preços calculados errados (por exemplo, trocando c e f).",
    "E": "18 também vem de preços errados; com c = 30 e f = 40 o total é 14."
   },
@@ -4522,7 +4522,7 @@
   "enunciado": "Uma mesa de bilhar quadrada tem **206 cm** de lado (por dentro) e as bolas têm **3 cm de raio**. A bola **amarela** encosta na tabela de cima, a **103 cm** da tabela direita. A bola **branca** está na mesma vertical da amarela, **63 cm** mais abaixo. A branca vai bater em **três tabelas** (direita, de baixo e esquerda) e depois acertar a amarela, com ângulos de ida e volta iguais em cada batida.\n\nA pergunta: qual a distância **d** entre a tabela de baixo e o ponto onde a branca bate na tabela direita?",
   "correta": "**Ideia-chave:** trabalhe com o **centro** da bola. Como ela tem raio 3 cm, o centro nunca chega mais perto que 3 cm de uma tabela: ele se move num quadrado de 200 cm (de 3 a 203, medindo da borda).\n\n**Coordenadas (em cm, a partir do canto inferior esquerdo):** branca B(103, 143); amarela A(103, 203).\n\n**Reflexões:** num choque com ângulos iguais, a trajetória é uma reta se \"desdobrarmos\" a mesa refletindo o alvo em cada tabela (na ordem inversa): reflete-se A na tabela esquerda (x = 3) → (−97, 203); depois na de baixo (y = 3) → (−97, −197); depois na direita (x = 203) → (503, −197).\n\n**Reta de B até (503, −197):** inclinação = (−197 − 143) ÷ (503 − 103) = −340 ÷ 400 = **−0,85**. Até a tabela direita (x = 203) a bola anda 100 cm na horizontal e desce 0,85 × 100 = **85 cm**: altura do centro = 143 − 85 = **58 cm**.\n\nd = **58 cm**. Resposta **C**.",
   "distratores": {
-   "A": "40 cm não corresponde ao ponto de batida na tabela direita para essa trajetória.",
+   "A": "Com d = 40, o centro desceria 103 cm em 100 cm de avanço (em vez de 85) e, seguindo as três tabelas, chegaria ao lado de cima a uns 33 cm da borda, **longe da amarela** (103 cm). Não corresponde a um erro de conta comum.",
    "B": "55 cm aparece se o raio das bolas for ignorado em parte das medidas (usar a borda em vez do centro).",
    "D": "61 cm é 58 + 3: soma o raio da bola em vez de medir até o centro dela.",
    "E": "70 cm também vem de medidas trocadas ou do raio ignorado."
@@ -4678,7 +4678,7 @@
   "correta": "**1. Forma dos canteiros:** I tem lados 10 m e 80 ÷ 10 = **8 m**. Razão menor/maior = 0,8.\n\n**2. Canteiro II:** maior lado 8 m → menor lado 0,8 × 8 = 6,4 m → área = 8 × 6,4 = **51,2 m²**.\n\n**3. Outro cateto (Pitágoras):** 10² = 8² + x² → x = **6 m**.\n\n**4. Canteiro III:** maior lado 6 m → menor lado 4,8 m → área = 6 × 4,8 = **28,8 m²**.\n\n**5. Diferença:** 51,2 − 28,8 = **22,4 m²**. Resposta **D**.\n\n**Atalho:** em figuras semelhantes, a área é proporcional ao **quadrado** do lado: 80 × (8/10)² = 51,2 e 80 × (6/10)² = 28,8. (E, como nos quadrados de Pitágoras, II + III = I.)",
   "distratores": {
    "A": "16 aparece se a diferença for feita com razão linear (80 × 0,8 − 80 × 0,6) e não quadrática.",
-   "B": "17,92 não corresponde ao cálculo correto das áreas semelhantes.",
+   "B": "17,92 = 22,4 × 0,8: aplica a razão 0,8 **uma vez a mais** depois de achar a diferença certa (é o mesmo que 28 × 0,64). A diferença entre as áreas já é 22,4 m².",
    "C": "20 aparece de contas com lados trocados entre os canteiros.",
    "E": "28 = 8² − 6²: usa as áreas de **quadrados** sobre os catetos, ignorando que os canteiros são retângulos com razão 0,8."
   },
@@ -4825,7 +4825,7 @@
   "enunciado": "O gráfico mostra a **Carga Tributária Bruta** (CTB) de um país: t = 0 (2021) → **30,0%**; t = 1 (2022) → **31,5%**; t = 2 (2023) → **32,0%**. Uma agência supõe que a CTB segue uma **função quadrática** e estima o valor para **2026**.\n\nA pergunta: que valor ela obtém?",
   "correta": "**1. Função:** f(t) = at² + bt + c.\n- f(0) = 30 → **c = 30**;\n- f(1) = 31,5 → a + b = 1,5;\n- f(2) = 32 → 4a + 2b = 2 → 2a + b = 1.\n\nSubtraindo: a = −0,5 e b = 2. Então **f(t) = −0,5t² + 2t + 30**.\n\n**2. 2026 corresponde a t = 5:** f(5) = −0,5 × 25 + 2 × 5 + 30 = −12,5 + 10 + 30 = **27,5**. Resposta **B**.\n\nA parábola tem concavidade para baixo e vértice em t = 2: depois de 2023, a CTB estimada **cai**.",
   "distratores": {
-   "A": "25,5 não corresponde a f(5); pode vir de erro de sinal num dos coeficientes.",
+   "A": "25,5 não é f(5): com f(t) = −0,5t² + 2t + 30, f(5) = 27,5. Também não sai de um **erro de sinal** simples (trocar o sinal de b dá 7,5; o de a, 52,5).",
    "C": "30,0 é f(4) (2025) ou o valor inicial: erro no t de 2026.",
    "D": "33,5 é uma extrapolação **linear** com os dois últimos pontos (+0,5 por ano): 32 + 3 × 0,5.",
    "E": "35,0 é uma extrapolação **linear** do primeiro ao último ponto (+1 por ano): 30 + 5."
@@ -4972,7 +4972,7 @@
   "enunciado": "Um quadro mostra a classificação final de **6 times** de um campeonato de futebol, com gols marcados e sofridos. Faltam dois números: **x** (gols marcados pelo time VI) e **y** (gols sofridos pelo time III).\n- gols marcados: 31, 27, 34, 22, 26 e **x**;\n- gols sofridos: 23, 21, **y**, 26, 22 e 28.\n\nO texto diz que a **média** de gols marcados por time foi **25** e a **mediana** de gols sofridos foi **24**. A pergunta: quanto vale x + y?",
   "correta": "**Questão anulada.** O INEP anulou este item em todos os cadernos (é a 159 do azul e a 153 do amarelo). Questão anulada não conta na nota de ninguém. O INEP não detalhou o motivo ao publicar o gabarito; segundo professores ouvidos pela imprensa (Folha de Pernambuco, CNN Brasil, O Povo), **os dados do enunciado são incompatíveis entre si**. Dá para ver o problema fazendo as contas:\n\n**1. Pela média (x):** 6 times × 25 = 150 gols marcados. Os outros cinco somam 31 + 27 + 34 + 22 + 26 = 140, então **x = 10**.\n\n**2. Pela mediana (y):** em ordem, os gols sofridos conhecidos são 21, 22, 23, 26, 28. Com 6 valores, a mediana é a média dos dois do meio. Para dar 24, os dois do meio precisam somar 48: isso acontece com **y = 25** (lista 21, 22, 23, 25, 26, 28 → (23 + 25) ÷ 2 = 24). Assim, x + y = 35.\n\n**3. Onde está a contradição:** num campeonato disputado só entre esses 6 times, **todo gol marcado por um time é um gol sofrido por outro**. Então o total de gols marcados tem de ser igual ao total de gols sofridos. Mas, com y = 25, os gols sofridos somam 23 + 21 + 25 + 26 + 22 + 28 = **145**, e os marcados somam **150**. Sobram 5 gols sem explicação. Se, ao contrário, usarmos a igualdade dos totais, y teria de ser 30, e a mediana ficaria 24,5, não 24. **Não existe valor de y que satisfaça todas as condições ao mesmo tempo.**\n\nSites de resolução indicaram 35 (alternativa C) como a resposta pretendida, usando só a média e a mediana; mas, como os dados se contradizem, o item foi anulado.",
   "distratores": {
-   "A": "32 não sai das contas com média e mediana: com x = 10, exigiria y = 22, e a mediana dos gols sofridos ficaria 22,5.",
+   "A": "32 exigiria y = 22 (já que x = 10); a lista dos gols sofridos seria 21, 22, 22, 23, 26, 28 e a mediana, (22 + 23) ÷ 2 = 22,5, e não 24.",
    "B": "34 exigiria y = 24; a mediana seria (23 + 24) ÷ 2 = 23,5, e não 24.",
    "C": "35 é o valor obtido com a média (x = 10) e a mediana (y = 25), e foi apontado por sites de resolução como a resposta pretendida. Porém, com y = 25 os gols sofridos (145) não batem com os marcados (150), o que torna o enunciado contraditório. Por isso a questão foi anulada.",
    "D": "42 exigiria y = 32; a lista ordenada seria 21, 22, 23, 26, 28, 32 e a mediana, 24,5.",
@@ -5082,7 +5082,7 @@
   "distratores": {
    "A": "R$ 1.000,00 é o saldo **logo após** a compra à vista, sem os 2 meses de rendimento.",
    "B": "R$ 1.010,00 é o saldo após apenas 1 mês, ou com juros simples errados.",
-   "D": "R$ 1.509,00 não corresponde a nenhuma das opções calculadas corretamente.",
+   "D": "R$ 1.509,00 não sai de nenhuma das duas opções: à vista o saldo é **R$ 1.020,10** e parcelado é **R$ 906,00**. Não corresponde a um erro de conta comum.",
    "E": "R$ 1.824,09 vem de calcular o parcelado com erro (por exemplo, rendendo juros sobre valores já pagos)."
   },
   "dica": "Em comparações de pagamento, simule **mês a mês**: rende, paga, rende, paga. E compare tudo **na mesma data**.",
@@ -5281,7 +5281,7 @@
   "correta": "No Brasil (escala curta), cada nome novo é **mil vezes** o anterior:\n- mil = 10³;\n- milhão = 10⁶;\n- bilhão = 10⁹;\n- **trilhão = 10¹²**.\n\nUm trilionésimo = 1/10¹² = 1/1.000.000.000.000: **12 zeros**. Resposta **C**.",
   "distratores": {
    "A": "9 zeros é um **bilionésimo** (10⁹).",
-   "B": "11 zeros não corresponde a nenhum nome da escala (seriam cem bilhões).",
+   "B": "11 zeros é 10¹¹ = **cem bilhões**, que não é \"um trilhão\"; falta um zero (trilhão = 10¹²).",
    "D": "14 zeros seria cem trilhões.",
    "E": "15 zeros é um **quatrilhão** (10¹⁵)."
   },
@@ -5402,7 +5402,7 @@
   "enunciado": "Uma loja vende blusas (lucro R$ 10) e vestidos (lucro R$ 30), pagos em dinheiro. No **cartão**, o lucro de cada peça é **10% menor**. No mês: **1.800 peças**, x blusas (todas em dinheiro) e, dos vestidos, só **1/3 em dinheiro**.\n\nA pergunta: qual expressão dá o lucro total?",
   "correta": "**Blusas:** x peças × R$ 10 = **10x**.\n\n**Vestidos:** 1.800 − x peças.\n- 1/3 em dinheiro: lucro R$ 30;\n- 2/3 no cartão: lucro 30 × 0,9 = R$ 27.\n\nLucro médio por vestido: (1/3)·30 + (2/3)·27 = 10 + 18 = **R$ 28**.\n\nLucro dos vestidos: 28(1.800 − x) = 50.400 − 28x.\n\n**Total:** 10x + 50.400 − 28x = **50.400 − 18x**. Resposta **C**.",
   "distratores": {
-   "A": "21.600 − 2x não corresponde a lucros coerentes com os dados.",
+   "A": "21.600 − 2x sai de usar o **desconto** (10% de 30 = R$ 3) no lugar do lucro com cartão (R$ 27): (1/3)·30 + (2/3)·3 = 12 por vestido, e 10x + 12(1.800 − x) = 21.600 − 2x.",
    "B": "48.600 − 18x usa R$ 27 para os vestidos como se todos fossem no cartão (27 × 1.800 = 48.600), mas não acerta o coeficiente de x de forma coerente.",
    "D": "52.200 − 19x mistura as proporções de dinheiro e cartão de forma errada.",
    "E": "54.000 − 20x trata todos os vestidos como pagos em dinheiro (30 × 1.800), ignorando o desconto do cartão."
@@ -5534,8 +5534,8 @@
   "enunciado": "O quadro **Abaporu**, de Tarsila do Amaral, mede **85 cm × 73 cm**. Uma figurinha retangular, **proporcional** ao quadro, deve ter área de **62,05 cm²**.\n\nA pergunta: qual é a escala da figurinha?",
   "correta": "**1. Área do quadro:** 85 × 73 = **6.205 cm²**.\n\n**2. Razão das áreas:** 62,05 ÷ 6.205 = **1/100**.\n\n**3. Razão dos comprimentos:** em figuras semelhantes, a razão das áreas é o **quadrado** da razão dos comprimentos. √(1/100) = **1/10**.\n\nEscala **1 : 10** (a figurinha mede 8,5 cm × 7,3 cm). Resposta **D**.",
   "distratores": {
-   "A": "1 : 2,5 não corresponde à razão entre as áreas dadas.",
-   "B": "1 : 3,9 não corresponde à razão correta.",
+   "A": "Na escala 1 : 2,5 a figurinha teria 6.205 ÷ 2,5² ≈ **993 cm²**, muito mais que 62,05 cm². A escala certa é a raiz da razão das áreas (1/100): 1 : 10.",
+   "B": "Na escala 1 : 3,9 a figurinha teria 6.205 ÷ 3,9² ≈ **408 cm²**, e não 62,05 cm². A escala certa é a raiz da razão das áreas (1/100): 1 : 10.",
    "C": "1 : 5 daria figurinha de 17 cm × 14,6 cm, com área de 248,2 cm².",
    "E": "1 : 100 é a razão entre as **áreas**. A escala é a razão entre **comprimentos**: a raiz quadrada."
   },
@@ -5624,7 +5624,7 @@
   "distratores": {
    "B": "1.000 aparece de quem usa o raio no lugar do diâmetro numa das rodas ou erra o comprimento da circunferência.",
    "C": "1.500 é o número de voltas da **dianteira**, não a diferença.",
-   "D": "2.917 não corresponde a um cálculo coerente (pode vir de usar fórmulas de área em vez de comprimento).",
+   "D": "2.917 sai de misturar as fórmulas e usar **2πr²** no lugar de 2πr: 3.600 ÷ (2 × 3 × 0,3²) − 3.600 ÷ (2 × 3 × 0,4²) ≈ 6.667 − 3.750 ≈ 2.917. Em cada volta a roda avança o **comprimento** π·d.",
    "E": "5.833 também vem de usar a fórmula errada (área do círculo ou raio trocado)."
   },
   "dica": "Uma volta da roda = **π × diâmetro**. Roda menor dá **mais** voltas para a mesma distância.",
@@ -5749,7 +5749,7 @@
   "correta": "**1. Medidas no desenho:** 10 cm × 20 cm.\n\n**2. Medidas reais (escala 1:80):** 10 × 80 = 800 cm = **8 m**; 20 × 80 = 1.600 cm = **16 m**.\n\n**3. Área real:** 8 × 16 = **128 m²**.\n\n**4. Redução de 25%:** 128 × 0,75 = **96 m²**. Resposta **D**.",
   "distratores": {
    "A": "160 m² = 128 × 1,25: **aumenta** 25% em vez de reduzir.",
-   "B": "150 m² não corresponde a uma leitura correta da planta.",
+   "B": "150 sai de **esquecer a escala**: 10 × 20 = 200 (área no desenho) e 200 × 0,75 = 150. Mas isso é área no papel, em cm²; na escala 1:80 a área real é 128 m² e, reduzida, 96 m².",
    "C": "120 m² sai de contagem de quadrados ou de escala errada.",
    "E": "72 m² aplica a redução duas vezes (128 × 0,75 × 0,75) ou usa medidas trocadas."
   },
@@ -5885,8 +5885,8 @@
   "correta": "A projeção ortogonal sobre α é a \"sombra\" que a pilha faria em α com luz chegando **perpendicularmente** a esse plano. Na prática: olhe a pilha **de frente para α**, ignorando a profundidade.\n\nComo fazer:\n1. vá camada por camada, de baixo para cima;\n2. em cada camada, veja que trecho **horizontal** (paralelo a α e ao chão) os blocos ocupam;\n3. empilhe esses trechos: onde há bloco, a projeção é cheia; onde não há, fica um recorte.\n\nAs cores ajudam: faces de mesma cor estão no mesmo plano, então indicam blocos alinhados na direção paralela a α. Seguindo esse procedimento, a silhueta correta é a da alternativa **E**.",
   "distratores": {
    "A": "Mostra uma silhueta incompatível com a ocupação das camadas vista de frente para α.",
-   "B": "Também não corresponde à vista de frente para α; pode vir de olhar a pilha por outro lado.",
-   "C": "Tem recortes em posições que não batem com as camadas da pilha.",
+   "B": "A base aparece **inteira**, sem o vão entre os dois blocos de baixo, e a camada do meio aparece cheia, quando ali só há o bloco central. Não é a vista de frente para α.",
+   "C": "Quase igual à E, mas na 3ª camada (de baixo para cima) o bloco estreito aparece na coluna da **direita**; na vista de frente para α ele fica na coluna do **meio**, sobre o vão da base.",
    "D": "Tem um bloco saliente no alto, à direita, que não aparece na vista de frente para α."
   },
   "dica": "Projeção ortogonal = **vista sem profundidade**. Escolha a direção certa (perpendicular ao plano pedido) e reconstrua camada por camada.",
@@ -6226,7 +6226,7 @@
    "A": "5,25 aparece se o consumo atual for calculado só com o volume útil e a reserva entrar em outra etapa de forma errada.",
    "C": "4,25 = 17 × 25%: aplica os 25% ao consumo diário, não ao volume útil.",
    "D": "4,00 = 16 − 12: calcula o consumo atual só com o volume útil (480 ÷ 30 = 16), esquecendo que a reserva técnica também seria consumida.",
-   "E": "3,00 não corresponde a um cálculo coerente com os dados."
+   "E": "3,00 = 16 − 13: sai de **trocar o papel da reserva** — calcular o consumo atual sem ela (480 ÷ 30 = 16) e o novo contando com ela ((360 + 30) ÷ 30 = 13). Na verdade a reserva é gasta hoje (17 por dia) e não pode ser usada no novo plano (12 por dia)."
   },
   "dica": "Separe bem as partes: **o que existe hoje** (útil + reserva), **o que pode ser usado** (75% do útil) e **em quanto tempo** (30 dias).",
   "recursos": [
@@ -6302,7 +6302,7 @@
   "distratores": {
    "A": "2,8 m é a altura do quarto, não o comprimento.",
    "C": "4,4 m aparece se o teto e as aberturas forem esquecidos na conta.",
-   "D": "5,1 m não corresponde a uma montagem coerente da equação.",
+   "D": "5,1 m aparece se você juntar **dois erros**: esquecer o teto e descontar só uma janela: 16,8 + 5,6c − (2,2 + 1,5) = 41,7 → c ≈ 5,1. É preciso incluir o teto (3c) e descontar a porta e as duas janelas.",
    "E": "5,3 m aparece se o teto for esquecido (só paredes menos aberturas)."
   },
   "dica": "Liste **todas** as superfícies pintadas (4 paredes + teto, **sem** o piso) e **desconte** porta e janelas antes de montar a equação.",
@@ -6367,8 +6367,8 @@
   "distratores": {
    "A": "1.079 é o valor de log 12 multiplicado por 1.000, sem aplicar a função completa.",
    "C": "3.688 não é a diferença; aproxima-se da média estimada do último bimestre (3.693) com algum erro de conta.",
-   "D": "10.000 não corresponde a nenhuma média dos dados.",
-   "E": "20.000 também não corresponde aos dados; pode vir de esquecer de dividir somas ou usar escala errada no gráfico."
+   "D": "10.000 é impossível pela **ordem de grandeza**: a estimativa mensal no fim do ano fica perto de 3.700 unidades, então a média do último bimestre não pode superar a do primeiro em 10.000. Não corresponde a um erro de conta comum.",
+   "E": "20.000 é ainda mais incompatível: as vendas mensais ficam entre 2.000 e cerca de 3.700, então a diferença entre as médias é da ordem de **mil**, não de dezenas de milhares. Não corresponde a um erro de conta comum."
   },
   "dica": "Atenção ao índice: novembro é n = 11, então usa-se log(1 + 11) = **log 12**. O enunciado dá exatamente os logs que você precisa.",
   "recursos": [
