@@ -3741,7 +3741,7 @@
   "enunciado": "A temperatura de uma estufa, ao longo de 24 horas, segue T(x) = 20 − 10·sen(π·x/4), com x em horas (0 ≤ x ≤ 24).\n\nA pergunta: quantas vezes a temperatura atingiu o valor mínimo?",
   "correta": "T é **mínima** quando se subtrai o máximo possível, ou seja, quando **sen(πx/4) = 1** (T = 20 − 10 = 10 °C).\n\nsen(θ) = 1 quando θ = π/2 + 2kπ. Então:\n\nπx/4 = π/2 + 2kπ → x = 2 + 8k.\n\nNo intervalo de 0 a 24: x = **2, 10 e 18** horas (o próximo seria 26, fora do intervalo). São **3 vezes**. Resposta **B**.\n\n**Conferindo pelo período:** o período é 2π ÷ (π/4) = 8 h; em 24 h cabem 3 períodos completos, cada um com um mínimo.",
   "distratores": {
-   "A": "Uma vez só aconteceria se o período fosse maior que 16 h. Aqui o período é de 8 h.",
+   "A": "Um mínimo só aconteceria se o período fosse bem maior (mais perto de 24 h). Aqui o período é de 8 h, e cabem 3 mínimos no intervalo (x = 2, 10 e 18).",
    "C": "Não encontramos um erro comum que dê 4. Os mínimos acontecem a cada 8 h, começando em x = 2; um quarto mínimo seria em x = 26, fora do intervalo.",
    "D": "Não encontramos um erro comum que dê 5. Em 24 h, com período de 8 h, só cabem 3 mínimos.",
    "E": "7 é o número de vezes em que o seno vale **zero** no intervalo (x = 0, 4, 8, 12, 16, 20, 24), quando a temperatura passa pelo valor médio de 20 °C. Não são os mínimos."
@@ -3957,7 +3957,7 @@
   "correta": "A matriz das notas é 3×3 (candidatos × provas) e a dos pesos é 3×1 (uma coluna). O produto é **3×1**: uma nota por candidato.\n- A: 9·3 + 6·2 + 7·1 = 27 + 12 + 7 = **46**;\n- B: 8·3 + 7·2 + 8·1 = 24 + 14 + 8 = **46**;\n- C: 9·3 + 5·2 + 6·1 = 27 + 10 + 6 = **43**.\n\nResultado: a coluna (46, 46, 43). Resposta **B**.",
   "distratores": {
    "A": "(52, 37, 43) sai de aplicar os pesos aos **candidatos** em vez das provas (a matriz transposta): Matemática 9·3 + 8·2 + 9·1 = 52; Português 6·3 + 7·2 + 5·1 = 37; Geografia 7·3 + 8·2 + 6·1 = 43. Não é a nota de ninguém.",
-   "C": "Não encontramos um erro comum que dê (66, 46, 20). O primeiro valor (66) é maior que a maior nota final possível com essas notas e pesos (10·3 + 10·2 + 10·1 = 60).",
+   "C": "(66, 46, 20) sai de **somar as três notas** de cada candidato e multiplicar pelo peso como se fosse do candidato: A (9 + 6 + 7) × 3 = 66; B (8 + 7 + 8) × 2 = 46; C (9 + 5 + 6) × 1 = 20. O peso é da prova, não do candidato.",
    "D": "Multiplica cada nota pelo peso, mas **não soma** os produtos: é a multiplicação elemento a elemento. A nota final exige a soma de cada linha (27 + 12 + 7 = 46...).",
    "E": "Multiplica toda a linha de cada candidato por um único peso (A por 3, B por 2, C por 1), como se o peso fosse do candidato, não da prova."
   },
@@ -4524,7 +4524,7 @@
   "correta": "Transforme tudo em decimal (ou num mesmo denominador):\n- leite: 5/6 ≈ **0,83**;\n- chocolate: 4/3 ≈ **1,33**;\n- açúcar: 1 ¾ = **1,75**;\n- farinha: 9/4 = **2,25**.\n\nOrdem crescente: **leite, chocolate, açúcar, farinha**. Resposta **B**.\n\n**Pelo denominador comum (12):** leite 10/12; chocolate 16/12; açúcar 21/12; farinha 27/12. Mesma ordem.",
   "distratores": {
    "A": "Coloca o chocolate (1,33) antes do leite (0,83). O leite é o único ingrediente com menos de uma xícara.",
-   "C": "Põe a farinha (2,25) antes do açúcar (1,75). Quem lê \"1 ¾\" e esquece o inteiro acha que o açúcar é 3/4, mas é 1 + 3/4.",
+   "C": "Põe a farinha (2,25) antes do açúcar. Essa ordem sai de ler \"1 ¾\" como **13/4** (3,25) em vez de 1 + 3/4 = 1,75: aí o açúcar viraria o maior.",
    "D": "É a ordem **decrescente** (da maior para a menor). A receita pede da menor para a maior.",
    "E": "Coloca a farinha (a maior quantidade) em segundo lugar e o chocolate por último."
   },
@@ -4846,8 +4846,8 @@
   "enunciado": "Uma bola de chocolate **oca** tem **20 cm de diâmetro externo** e casca de **1 cm** de espessura. Nesse chocolate, **1 g ocupa 0,75 cm³**.\n\nA pergunta: quantos gramas de chocolate foram usados?",
   "correta": "**1. Raios:** externo = 20/2 = **10 cm**; interno = 10 − 1 = **9 cm**.\n\n**2. Volume da casca** (esfera externa − esfera interna):\nV = (4/3)π(10³ − 9³) = (4/3)π(1.000 − 729) = (4/3)π × 271 = **1.084π/3 cm³**.\n\n**3. Massa** (cada 0,75 cm³ é 1 g → dividir por 0,75 = multiplicar por 4/3):\nm = (1.084π/3) × (4/3) = **4.336π/9 g** (≈ 1.514 g). Resposta **C**.",
   "distratores": {
-   "A": "Não encontramos um erro comum que dê 76π/3. Esse valor (≈ 80) é muito pequeno: a casca tem volume perto de 1.135 cm³ (área da esfera ≈ 1.257 cm² × 1 cm, aproximadamente), o que dá mais de 1.000 g.",
-   "B": "Não encontramos um erro comum que dê 304π/9 (≈ 106 g). É a alternativa A multiplicada por 4/3; o valor também é cerca de 14 vezes menor que a massa da casca.",
+   "A": "76π/3 sai de usar os raios **ao quadrado** em vez de ao cubo, e sem converter para gramas: (4/3)π(10² − 9²) = (4/3)π × 19 = 76π/3. O volume da esfera depende de r³.",
+   "B": "304π/9 é o mesmo erro de A (raios ao quadrado, (4/3)π × 19), agora com a conversão para gramas: 76π/3 × 4/3 = 304π/9. O volume da esfera depende de r³.",
    "D": "4.000π/3 é o volume (em cm³) da esfera **inteira** de raio 10, como se a bola fosse maciça e sem converter para gramas.",
    "E": "18.256π/9 sai de usar os **diâmetros** como raios: (4/3)π(20³ − 19³) × (4/3) = (4/3)π × 1.141 × (4/3)."
   },
@@ -4984,7 +4984,7 @@
   "distratores": {
    "A": "7/8 V, 8/9 V e 9/10 V são as quantidades **retiradas** no total (V − V/8, ...), não as que restam.",
    "B": "6/7 V, 7/8 V e 8/9 V são o total retirado com um deslocamento de uma medição (usando V/7, V/8, V/9 no lugar de V/8, V/9, V/10).",
-   "C": "Não encontramos um erro comum que dê 6/8, 7/9 e 8/10. Esses valores são maiores que 3/4 de V, mas já depois da 1ª medição resta só metade.",
+   "C": "Não encontramos um erro comum que dê 6/8, 7/9 e 8/10. Esses valores são de pelo menos 3/4 de V, mas já depois da 1ª medição resta só metade, e a quantidade só diminui.",
    "D": "1/7, 1/8 e 1/9 de V erra a contagem por um: após a n-ésima medição resta V/(n + 1), não V/n (após a 1ª resta V/2, não V/1)."
   },
   "dica": "Escreva os primeiros termos e procure o **cancelamento**: (1/2)(2/3)(3/4)... deixa só o primeiro numerador e o último denominador.",
@@ -5205,7 +5205,7 @@
   "distratores": {
    "A": "12 é a contagem para **uma** posição do retângulo numa ponta. Faltam as outras três posições.",
    "B": "24 conta só o retângulo nas duas pontas, esquecendo as posições do meio, em que os quadrados ficam separados e há mais opções.",
-   "C": "Não encontramos um erro comum que dê 34. Ele é menor que a soma certa de qualquer combinação de casos (12, 18, 18, 12).",
+   "C": "Não encontramos um erro comum que dê 34. Ele não sai de somar casos da contagem correta (12, 18, 18 e 12): as somas possíveis são 12, 18, 24, 30, 36, 42, 48 e 60.",
    "D": "48 = 4 × 12: usa a contagem de \"três quadrados seguidos\" para todas as posições do retângulo. Quando o retângulo fica no meio, um quadrado fica isolado e tem 3 opções, não 2."
   },
   "dica": "Divida em **casos** pela posição da peça diferente (o retângulo). Em cada caso, conte as estampas respeitando só os vizinhos.",
@@ -5798,7 +5798,7 @@
   "correta": "**Raios:** externo = 6 cm; interno = 2 cm.\n\n**Volume** = cilindro grande − cilindro pequeno:\nV = π·6²·10 − π·2²·10 = 360π − 40π = **320π cm³**. Resposta **C**.",
   "distratores": {
    "A": "Não encontramos um erro comum que dê 80π; é um quarto do volume correto.",
-   "B": "160π é a **metade** do volume correto; não identificamos o erro que leva a esse valor.",
+   "B": "160π = π·(6 − 2)²·10: subtrai os raios **antes** de elevar ao quadrado. O certo é π·(6² − 2²)·10 = 320π.",
    "D": "640π coincide com (12 − 4)² × 10 × π, como se a diferença dos diâmetros fosse um raio. O furo não é um cilindro de raio 8.",
    "E": "1.280π sai de usar os **diâmetros** como raios: π·12²·10 − π·4²·10 = 1.440π − 160π."
   },

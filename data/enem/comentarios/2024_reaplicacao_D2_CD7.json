@@ -1,7 +1,7 @@
 {
  "91": {
   "enunciado": "Um **climatizador evaporativo** esfria o ar fazendo-o passar por um painel molhado: parte da água evapora e, para evaporar, **retira calor do ar**. Quanto maior a queda de temperatura, mais eficiente o aparelho.\n\nA Tabela 1 dá a redução de temperatura conforme a **temperatura de entrada** (colunas) e a **umidade relativa** (linhas). A Tabela 2 dá a temperatura média e a umidade de cinco cidades em setembro.\n\nA pergunta: em qual cidade o climatizador é mais eficiente?",
-  "correta": "Basta cruzar cada cidade com a Tabela 1 (linha = faixa de umidade; coluna = temperatura):\n- Barbalha: 26,0 °C e 58% → **5,7 °C**\n- Belém: 27,5 °C e 75% → **2,6 °C**\n- Cáceres: 28,5 °C e 51% → **6,2 °C**\n- Corumbá: 27,0 °C e 52% → **5,9 °C**\n- Janaúba: 25,5 °C e 40% → **7,1 °C**\n\nA maior redução é a de **Janaúba**. Resposta **E**.\n\nO motivo físico: ar seco (umidade baixa) aceita mais vapor, então mais água evapora e mais calor é retirado. A umidade pesa muito mais que a temperatura: de uma faixa de umidade para outra a redução muda 1,5 °C ou mais; de uma coluna para a vizinha, só 0,1 a 0,2 °C.",
+  "correta": "Basta cruzar cada cidade com a Tabela 1 (linha = faixa de umidade; coluna = temperatura):\n- Barbalha: 26,0 °C e 58% → **5,7 °C**\n- Belém: 27,5 °C e 75% → **2,6 °C**\n- Cáceres: 28,5 °C e 51% → **6,2 °C**\n- Corumbá: 27,0 °C e 52% → **5,9 °C**\n- Janaúba: 25,5 °C e 40% → **7,1 °C**\n\nA maior redução é a de **Janaúba**. Resposta **E**.\n\nO motivo físico: ar seco (umidade baixa) aceita mais vapor, então mais água evapora e mais calor é retirado. A umidade pesa muito mais que a temperatura: de uma faixa de umidade para a seguinte a redução muda de 1,1 a 2,2 °C; de uma coluna para a vizinha, no máximo 0,2 °C.",
   "distratores": {
    "A": "Barbalha tem umidade de 58% (faixa 50-59): a redução é 5,7 °C, menor que a de Janaúba (7,1 °C).",
    "B": "Belém é a cidade mais úmida (75%). O ar quase saturado aceita pouco vapor: a redução é só 2,6 °C, a **pior** das cinco.",
@@ -4411,7 +4411,7 @@
   "enunciado": "A conta de luz = consumo × tarifa + **Cosip**. Tarifas por faixa: até 100 kWh, R$ 0,90/kWh; de 101 a 200 kWh, R$ 1,00/kWh; acima de 200 kWh, R$ 1,20/kWh. Cosip: **R$ 10** (até 200 kWh) ou **R$ 12** (acima de 200 kWh). A pessoa já consumiu **180 kWh** e quer que a conta não passe de **R$ 220,00**.\n\nA pergunta: quantos kWh ela ainda pode consumir?",
   "correta": "**1. Custo até 200 kWh:** 100 × 0,90 + 100 × 1,00 = **R$ 190**, com Cosip de R$ 10 → **R$ 200**. Ainda dá para passar de 200 kWh.\n\n**2. Acima de 200 kWh:** a Cosip passa a R$ 12. Conta = 190 + 1,20·x + 12 ≤ 220 → 1,20·x ≤ 18 → **x ≤ 15 kWh** acima de 200.\n\n**3. Consumo total máximo:** 200 + 15 = 215 kWh. Como ela já gastou 180, o limite **a partir de agora** é 215 − 180 = **35 kWh**. Resposta **B**.",
   "distratores": {
-   "A": "Com 30 kWh (total de 210), a conta seria 190 + 12 + 12 = R$ 214: cabe, mas não é o **limite**. Não identificamos um erro natural que leve exatamente a 30.",
+   "A": "30 sai do mesmo erro de E (ignorar a Cosip e manter R$ 1,00 acima de 200 kWh: 190 + x ≤ 220 → x = 30) e ainda dar esses 30 kWh como resposta, esquecendo os 20 kWh que faltam de 180 até 200. Com 30 kWh a partir de agora (total de 210), a conta seria 190 + 12 + 12 = R$ 214: cabe, mas não é o **limite**.",
    "C": "40 sai de manter a tarifa de R$ 1,00 e a Cosip de R$ 10 acima de 200 kWh: 190 + x + 10 ≤ 220 → x = 20 além dos 200 (total 220 → 40 a partir de 180). A tarifa e a Cosip mudam depois de 200 kWh.",
    "D": "Com 42 kWh (total de 222), a conta seria 190 + 1,2 × 22 + 12 = R$ 228,40, acima da meta. Não identificamos a origem desse valor.",
    "E": "50 sai de ignorar a Cosip e usar tarifa de R$ 1,00 acima de 200 kWh (190 + x ≤ 220 → x = 30 além dos 200)."
@@ -4588,7 +4588,7 @@
    "A": "X tem um mês muito quente (27 °C em maio), mas os meses vizinhos são mais frios: a melhor média de dois meses é 23,5 °C.",
    "B": "Y tem a maior média **dos quatro meses** (23 °C), mas o critério é a melhor média de **dois meses seguidos**: no máximo 23,0 °C.",
    "C": "Z tem o mês mais quente da tabela (28 °C em junho), mas os vizinhos são de 20 °C: a melhor média é 24,0 °C.",
-   "D": "W tem o abril mais quente, mas sua melhor média de dois meses é 23,5 °C."
+   "D": "W tem os meses quentes no início (23 °C em abril e 24 °C em maio), mas sua melhor média de dois meses é 23,5 °C, abaixo dos 25,5 °C de K."
   },
   "dica": "Leia o critério com atenção (\"dois meses **consecutivos**\") e calcule exatamente o que ele pede. O maior valor isolado ou a média geral não servem.",
   "recursos": [
@@ -4785,7 +4785,7 @@
   "distratores": {
    "A": "100 e 400 são os limites da **janela** em tijolos, não da parede.",
    "B": "Mistura o limite inferior da janela (100) com o total da parede sem janela (2.400).",
-   "D": "2.396 sai de subtrair a área da janela em **m²** (4) como se fosse número de tijolos (2.400 − 4). Não encontramos a origem de 733.",
+   "D": "2.396 sai de subtrair a área da janela em **m²** (4) como se fosse número de tijolos (2.400 − 4). Não encontramos a origem de 733: ele fica bem abaixo do mínimo possível (2.000) e exigiria uma janela de (2.400 − 733) × 0,01 ≈ 16,7 m², mais de 2/3 da parede.",
    "E": "2.500 e 2.800 sai de **somar** os tijolos da janela à parede (2.400 + 100 e 2.400 + 400), em vez de subtrair."
   },
   "dica": "Converta tudo para a **mesma unidade de área** (aqui, \"área de um tijolo\") e lembre: janela maior → **menos** tijolos.",
@@ -4978,7 +4978,7 @@
   "enunciado": "Um carro novo custou **R$ 30.000**. Depois de 1 ano valia R$ 27.000; de 2 anos, R$ 24.300; de 3 anos, R$ 21.870. O modelo é exponencial: **V(n) = V₀ · qⁿ**.\n\nA pergunta: qual o valor aproximado (em milhares de reais) depois de **6 anos**?",
   "correta": "**1. Fator q:** 27.000/30.000 = **0,9** (confira: 24.300/27.000 = 0,9). O carro perde 10% por ano.\n\n**2. Valor em 6 anos:** V(6) = 30.000 × 0,9⁶. Como 0,9⁶ = 0,531441, V(6) ≈ **R$ 15.943** ≈ **15,9 mil**. Resposta **D**.\n\n(Atalho: a partir de 3 anos, 21.870 × 0,9³ = 21.870 × 0,729 ≈ 15.943.)",
   "distratores": {
-   "A": "13,7 mil fica abaixo até do valor em 7 anos (≈ 14,3 mil). Não encontramos uma conta natural que leve a esse número.",
+   "A": "≈ 13,7 mil sai de tratar a perda como **linear**, usando a perda média dos três primeiros anos: (30.000 − 21.870) ÷ 3 = 2.710 por ano → 30.000 − 6 × 2.710 = 13.740. No modelo exponencial, a perda diminui a cada ano.",
    "B": "≈ 14,3 mil é o valor ao final de **7 anos** (30.000 × 0,9⁷): um ano a mais.",
    "C": "≈ 14,6 mil sai de continuar descontando **sempre R$ 2.430** (a última queda) por ano, como se a perda fosse fixa (21.870 − 3 × 2.430). No modelo exponencial, a perda diminui a cada ano.",
    "E": "≈ 17,7 mil é o valor ao final de **5 anos** (30.000 × 0,9⁵): um ano a menos."
@@ -5153,7 +5153,7 @@
    "A": "11 cm daria um volume de 256 × 11 = 2.816 cm³, **menor** que o atual. Não encontramos uma conta natural que leve a esse valor.",
    "B": "15 cm é a altura que dá o **mesmo** volume atual (3.840 ÷ 256). Faltou somar os 400 mL.",
    "D": "≈ 62 cm sai de usar **16 cm como raio** (em vez de diâmetro): 3 × 256 × 20 = 15.360; (15.360 + 400) ÷ 256 ≈ 61,6.",
-   "E": "66 cm também é incompatível: daria cerca de 16,9 litros (256 × 66 cm³), quase quatro vezes o volume necessário. Não encontramos a origem desse valor."
+   "E": "≈ 66 cm sai de calcular bem o volume novo (4.240 cm³), mas usar o **raio** (8 cm) como lado da base quadrada: 4.240 ÷ (8 × 8) ≈ 66,3. O lado da base é 16 cm."
   },
   "dica": "Cuidado com **diâmetro × raio** (raio = metade). E 1 mL = 1 cm³.",
   "recursos": [
@@ -5442,9 +5442,9 @@
   "enunciado": "Uma tabela mostra a equivalência entre a idade de um gato na fase **geriátrica** e a idade humana: 15 → 76, 16 → 80, 17 → 84, … , 25 → 116. O gato mais velho do mundo morreu aos **38 anos**. Considere que o padrão continua.\n\nA pergunta: a que idade humana corresponde?",
   "correta": "Na tabela, cada ano de gato soma **4 anos humanos** (76, 80, 84…): é uma **progressão aritmética** de razão 4.\n\nDe 15 para 38 anos são 38 − 15 = **23 anos** de gato. Então: 76 + 23 × 4 = 76 + 92 = **168 anos humanos**. Resposta **D**.\n\n(Partindo de 25 → 116: 116 + 13 × 4 = 168.)",
   "distratores": {
-   "A": "129 fica muito abaixo: só 3 anos humanos por ano de gato além dos 25. Não encontramos a origem desse valor.",
+   "A": "129 = 116 + 13: a partir dos 25 anos (116), soma os 13 anos de gato que faltam até 38 como se cada um valesse **1** ano humano, e não 4.",
    "B": "133 = 38 × 3,5: multiplica a idade do gato por uma constante, mas a tabela não segue essa regra (15 × 3,5 = 52,5, não 76).",
-   "C": "158 fica 10 anos abaixo do correto; não identificamos uma conta natural com os dados que leve a ele.",
+   "C": "158 fica 10 anos abaixo do correto e nem pode ser termo da sequência: todos os termos (76, 80, 84, …) são múltiplos de 4, e 158 não é. Não identificamos uma conta natural com os dados que leve a ele.",
    "E": "176 = 168 + 8: corresponde a contar **dois anos de gato a mais** na sequência (por exemplo, 116 + 15 × 4)."
   },
   "dica": "Identifique o **padrão** da tabela (aqui, +4 por linha) e conte quantos passos faltam. Fórmula da PA: aₙ = a₁ + (n − 1)·r.",
