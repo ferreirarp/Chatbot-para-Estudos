@@ -1,0 +1,182 @@
+#!/usr/bin/env python3
+"""ENEM 2023, reaplicação/PPL, 2º dia (caderno 7, azul): fichas das questões 171 a 180."""
+from base import cl, mc, novo, rec, recp, salvar
+from reap2023_D2_comum import MEM, PROVA
+
+MAT = "Matemática"
+novo("escala_medidas", "Escala (medidas)", "https://pt.wikipedia.org/wiki/Escala_(medidas)", "wikipedia")
+novo("func_exp", "Função exponencial", "https://pt.wikipedia.org/wiki/Fun%C3%A7%C3%A3o_exponencial", "wikipedia")
+novo("cresc_exp", "Crescimento exponencial", "https://pt.wikipedia.org/wiki/Crescimento_exponencial", "wikipedia")
+novo("cresc_bact", "Crescimento bacteriano", "https://pt.wikipedia.org/wiki/Crescimento_bacteriano", "wikipedia")
+novo("eq_quadratica", "Equação quadrática", "https://pt.wikipedia.org/wiki/Equa%C3%A7%C3%A3o_quadr%C3%A1tica", "wikipedia")
+novo("formula_quadratica", "Fórmula quadrática (fórmula de Bhaskara)", "https://pt.wikipedia.org/wiki/F%C3%B3rmula_quadr%C3%A1tica", "wikipedia")
+novo("cilindro", "Cilindro circular reto (volume)", "https://pt.wikipedia.org/wiki/Cilindro_circular_reto", "wikipedia")
+novo("meia_vida", "Meia-vida", "https://pt.wikipedia.org/wiki/Meia-vida", "wikipedia")
+novo("meia_vida_bio", "Meia-vida biológica", "https://pt.wikipedia.org/wiki/Meia-vida_biol%C3%B3gica", "wikipedia")
+novo("funcao_afim", "Função afim", "https://pt.wikipedia.org/wiki/Fun%C3%A7%C3%A3o_afim", "wikipedia")
+novo("inequacao", "Inequação", "https://pt.wikipedia.org/wiki/Inequa%C3%A7%C3%A3o", "wikipedia")
+novo("inverso_quadrado", "Lei do inverso do quadrado", "https://pt.wikipedia.org/wiki/Lei_do_Inverso_do_Quadrado", "wikipedia")
+novo("tales", "Teorema de Tales (semelhança de triângulos)", "https://pt.wikipedia.org/wiki/Teorema_de_Tales_(interse%C3%A7%C3%A3o)", "wikipedia")
+novo("homotetia", "Homotetia", "https://pt.wikipedia.org/wiki/Homotetia", "wikipedia")
+
+F = {
+    "171": mc(
+        "Uma piscina olímpica tem capacidade mínima de **2.500.000 L**. A maquete é um paralelepípedo de **2 cm × 25 cm × 50 cm** = **2.500 cm³**. Dado: 1 L = 10³ cm³.\n\nA pergunta: qual é a escala da maquete?",
+        "**1. Volume real em cm³:** 2.500.000 L × 10³ = **2,5 × 10⁹ cm³**.\n\n**2. Razão entre volumes:** 2,5 × 10⁹ ÷ 2.500 = **10⁶**.\n\n**3. Escala (comprimentos):** o volume depende de três dimensões, então a razão de volumes é o **cubo** da escala linear: k³ = 10⁶ → k = **100**.\n\nEscala **1 : 100**. Resposta **A**.\n\n**Conferindo:** com escala 1 : 100, a piscina real teria 2 m × 25 m × 50 m = 2.500 m³ = 2.500.000 L. Confere.",
+        {"B": "1 : 1.000 sai de dividir 2.500.000 (em **litros**) por 2.500 (em **cm³**), sem converter as unidades.",
+         "C": "Não encontramos um erro comum que dê 1 : 2.000. Nessa escala, a piscina real teria 40 m × 500 m × 1.000 m, muito maior que uma piscina olímpica.",
+         "D": "Não encontramos um erro comum que dê 1 : 50.000. As dimensões reais passariam de quilômetros, sem sentido para uma piscina.",
+         "E": "1 : 1.000.000 é a razão entre os **volumes** (10⁶), usada como se fosse a escala. A escala se refere a comprimentos; para volumes, é preciso tirar a raiz cúbica."},
+        "Escala é razão de **comprimentos**. Razão de áreas = escala²; razão de volumes = escala³.",
+        [rec("escala_medidas", "correta"), rec("mem171", "analise", "Memorize Vestibular")],
+        [cl(MAT, "Conhecimentos geométricos", "grandezas, unidades de medida e escalas", "Escala linear a partir da razão de volumes (k³ = 10⁶)"),
+         cl(MAT, "Conhecimentos geométricos", "comprimentos, áreas e volumes", "Conversão de litros em cm³")],
+        "**Objetivo:** relacionar razão de volumes e escala linear, com conversão de unidades.\n\n**O que facilita:** com a escala 1 : 100, a conferência dá dimensões reais de uma piscina olímpica (2 m × 25 m × 50 m).\n\n**O que dificulta:** usar a razão de volumes como escala (E) e esquecer a conversão de litros (B), ambos conferidos. Foi uma das mais difíceis da prova.\n\n**Dados do INEP:** H11; dificílima (nota 890).",
+        "Monte um cubo de 1 cm e outro de 2 cm com cubinhos: a aresta dobra, mas o volume fica 8 vezes maior. Daí, discuta por que a escala de uma maquete não é a razão entre volumes.",
+        "Piscinas olímpicas têm 50 m de comprimento e 25 m de largura, as mesmas medidas que a maquete representa na escala 1 : 100.",
+        recp("escala_medidas"),
+        (MEM.format(n=171),)),
+    "172": mc(
+        "O gráfico mostra a **variação percentual** das torcidas de cinco times (I a V) em várias datas entre 1993 e 2007. A pergunta é sobre o trecho **de fevereiro de 2006 a agosto de 2007** (os últimos pontos do gráfico, antes do ponto final).\n\nA pergunta: qual torcida **apenas cresceu** nesse período?",
+        "Lendo os pontos desse trecho:\n- **I**: cai (de cerca de 17% para 15%) e depois sobe;\n- **II**: fica igual (13%) e depois cai (12%);\n- **III**: fica estável em 8%;\n- **IV**: sobe de 6% para 7% e depois para **9%** → só cresceu;\n- **V**: cai (de 5% para 4%) e depois sobe.\n\nA única que **apenas cresceu** foi a **IV**. Resposta **D**.",
+        {"A": "A torcida I caiu no meio do período antes de voltar a subir.",
+         "B": "A torcida II ficou estável e depois caiu.",
+         "C": "A torcida III cresceu antes de fevereiro de 2006; no período pedido, ficou estável em 8%.",
+         "E": "A torcida V caiu e depois subiu; não \"apenas cresceu\"."},
+        "Delimite primeiro o **intervalo** no eixo horizontal e só depois compare os pontos. \"Apenas cresceu\" exclui quedas e também períodos estáveis.",
+        [rec("mem172", "correta", "Memorize Vestibular")],
+        [cl(MAT, "Conhecimentos de estatística e probabilidade", "representação e análise de dados", "Leitura de gráfico de linhas num intervalo de tempo")],
+        "**Objetivo:** ler um gráfico de linhas e identificar crescimento num intervalo.\n\n**O que facilita:** basta comparar poucos pontos.\n\n**O que dificulta:** localizar as datas no eixo horizontal (os rótulos são pequenos e inclinados) e separar cinco linhas parecidas.\n\n**Observação sobre o banco:** os rótulos de data do eixo horizontal aparecem no texto da questão como sequências de dígitos soltos (extração do gráfico); a leitura nesta ficha foi feita pela imagem.\n\n**Dados do INEP:** H20; facílima.",
+        "Peça que os alunos marquem com marca-texto o intervalo pedido no gráfico e escrevam, para cada time, os valores dos pontos dentro dele. A resposta fica evidente.",
+        "Pesquisas de torcida são feitas por institutos de opinião e costumam virar notícia esportiva; a variação de poucos pontos percentuais pode estar dentro da margem de erro.",
+        recp("mem172"),
+        (MEM.format(n=172),)),
+    "173": mc(
+        "Células se dividem e **triplicam** a quantidade **a cada 2 horas**. A quantidade inicial é Q₀.\n\nAlternativas: (A) Q₀·3ᵗ; (B) Q₀·3²ᵗ; (C) Q₀·2^(t/3); (D) Q₀·3^(t/2); (E) Q₀·3^(t/2 − 1).\n\nA pergunta: qual fórmula dá Q em função do tempo t (em horas)?",
+        "Depois de cada **período de 2 h**, multiplica-se por 3. Em t horas há **t/2 períodos**. Então:\n\nQ(t) = Q₀ · 3^(t/2)\n\n**Conferindo:** t = 0 → Q₀; t = 2 → 3Q₀; t = 4 → 9Q₀. Resposta **D**.",
+        {"A": "Q₀·3ᵗ triplicaria a **cada hora** (t = 2 daria 9Q₀).",
+         "B": "Q₀·3²ᵗ triplicaria a cada **meia hora** (t = 2 daria 81Q₀).",
+         "C": "Troca os números: Q₀·2^(t/3) **dobraria** a cada **3 horas**.",
+         "E": "Q₀·3^(t/2 − 1) começa errado: em t = 0 daria Q₀/3, e não Q₀."},
+        "Modelo exponencial: **Q = Q₀ · (fator)^(t ÷ período)**. Teste t = 0 e t = um período para conferir.",
+        [rec("func_exp", "correta"), rec("cresc_exp", "dica"), rec("cresc_bact", "dica"), rec("mem173", "analise", "Memorize Vestibular")],
+        [cl(MAT, "Conhecimentos algébricos", "funções algébricas do 1.º e do 2.º graus, polinomiais, racionais, exponenciais e logarítmicas", "Modelo exponencial Q₀·3^(t/2)")],
+        "**Objetivo:** escrever uma função exponencial com período de multiplicação diferente de 1.\n\n**O que facilita:** testar t = 0 e t = 2 elimina as erradas.\n\n**O que dificulta:** colocar o período no expoente corretamente (dividindo t por 2).\n\n**Dados do INEP:** H19; mediana.",
+        "Faça uma tabela t × Q (0, 2, 4, 6 h) e peça que os alunos testem cada fórmula das alternativas. O teste numérico é uma estratégia que vale para muitas questões de \"qual é a fórmula\".",
+        "O crescimento exponencial de células e bactérias é a base de exames de cultura em laboratório e explica por que infecções podem piorar rapidamente.",
+        recp("func_exp", "cresc_exp", "cresc_bact"),
+        (MEM.format(n=173),)),
+    "174": mc(
+        "Na 1ª semana, cada lote de **n camisas** custa **R$ 720**. Na 2ª semana, cada lote terá **n + 3 camisas**, também por R$ 720, e o preço de cada camisa ficará **R$ 20 mais baixo**.\n\nA pergunta: quantas camisas há em cada lote da 1ª semana?",
+        "**Preço unitário:** 1ª semana = 720/n; 2ª semana = 720/(n + 3).\n\n**Condição:** 720/n − 720/(n + 3) = 20.\n\nMultiplicando por n(n + 3): 720(n + 3) − 720n = 20n(n + 3) → 2.160 = 20n² + 60n → **n² + 3n − 108 = 0**.\n\nRaízes: n = 9 ou n = −12 (descartada, pois não há quantidade negativa). **n = 9**. Resposta **A**.\n\n**Conferindo:** 720/9 = R$ 80; 720/12 = R$ 60; diferença de R$ 20. Confere.",
+        {"B": "12 é a quantidade dos lotes da **2ª semana** (9 + 3). (Também coincide com o valor absoluto da raiz negativa −12, que deve ser descartada.)",
+         "C": "Não encontramos um erro comum que dê 24. Com 24 camisas, o preço seria R$ 30 e, com 27, cerca de R$ 26,67: diferença de só R$ 3,33.",
+         "D": "Não encontramos um erro comum que dê 33. Com 33 e 36 camisas, os preços seriam cerca de R$ 21,82 e R$ 20,00: diferença de R$ 1,82.",
+         "E": "Não encontramos um erro comum que dê 105. Com lotes tão grandes, cada camisa custaria menos de R$ 7, e a diferença entre as semanas seria de centavos."},
+        "Monte a equação com os **preços unitários** (total ÷ quantidade) e iguale a diferença ao desconto. Confira a resposta substituindo.",
+        [rec("eq_quadratica", "correta"), rec("formula_quadratica", "dica"), rec("mem174", "analise", "Memorize Vestibular")],
+        [cl(MAT, "Conhecimentos algébricos", "equações e inequações", "Equação do 2º grau n² + 3n − 108 = 0"),
+         cl(MAT, "Conhecimentos numéricos", "razões e proporções", "Preço unitário = preço do lote ÷ número de camisas")],
+        "**Objetivo:** modelar uma situação com equação fracionária que leva a uma equação do 2º grau.\n\n**O que facilita:** dá para testar as alternativas (720 dividido por n e por n + 3).\n\n**O que dificulta:** montar a equação e lidar com frações algébricas; B atrai quem confunde os lotes das duas semanas.\n\n**Dados do INEP:** H23; difícil.",
+        "Mostre as duas estratégias: resolver a equação e testar as alternativas. Discuta quando o teste é mais rápido (alternativas inteiras e poucas) e quando a álgebra é necessária.",
+        "Promoções do tipo \"leve mais, pague o mesmo\" reduzem o preço por unidade; calcular esse preço ajuda o consumidor a avaliar se a oferta compensa.",
+        recp("eq_quadratica", "formula_quadratica"),
+        (MEM.format(n=174),)),
+    "175": mc(
+        "Um rolo de papel higiênico é um cilindro com um cilindro menor retirado do meio (mesmo eixo, mesma altura). Medidas: diâmetro externo **12 cm**, interno **4 cm**, altura **10 cm**.\n\nA pergunta: qual o volume do rolo, em cm³?",
+        "**Raios:** externo = 6 cm; interno = 2 cm.\n\n**Volume** = cilindro grande − cilindro pequeno:\nV = π·6²·10 − π·2²·10 = 360π − 40π = **320π cm³**. Resposta **C**.",
+        {"A": "Não encontramos um erro comum que dê 80π; é um quarto do volume correto.",
+         "B": "160π é a **metade** do volume correto; não identificamos o erro que leva a esse valor.",
+         "D": "640π coincide com (12 − 4)² × 10 × π, como se a diferença dos diâmetros fosse um raio. O furo não é um cilindro de raio 8.",
+         "E": "1.280π sai de usar os **diâmetros** como raios: π·12²·10 − π·4²·10 = 1.440π − 160π."},
+        "Sólido com furo = **sólido inteiro − furo**. E sempre transforme diâmetro em **raio** antes de usar πr²h.",
+        [rec("cilindro", "correta"), rec("mem175", "analise", "Memorize Vestibular")],
+        [cl(MAT, "Conhecimentos geométricos", "comprimentos, áreas e volumes", "Volume de cilindro vazado: π(R² − r²)h")],
+        "**Objetivo:** calcular o volume de um cilindro oco.\n\n**O que facilita:** as alternativas estão em função de π.\n\n**O que dificulta:** usar diâmetro como raio leva a E (conferido).\n\n**Dados do INEP:** H8; difícil.",
+        "Leve um rolo de papel e uma régua; peça que os alunos meçam e calculem o volume. Depois estimem quantas folhas há, sabendo a espessura de uma folha.",
+        "Fabricantes informam o comprimento e o número de folhas dos rolos; comparar preço por metro ajuda a escolher o produto mais econômico.",
+        recp("cilindro"),
+        (MEM.format(n=175),)),
+    "176": mc(
+        "Um paciente tomou **800 mg à meia-noite**. A cada **6 horas**, a quantidade no organismo **cai pela metade**. A bula recomenda tomar outro comprimido quando a quantidade estiver **entre 200 mg e 100 mg**.\n\nA pergunta: em que período do dia ele deveria tomar o remédio de novo?",
+        "Acompanhando a quantidade:\n- 0 h (meia-noite): 800 mg;\n- 6 h: 400 mg;\n- 12 h (meio-dia): **200 mg**;\n- 18 h: **100 mg**.\n\nA faixa de 200 a 100 mg vai do **meio-dia às 18 h**: à **tarde**. Tomando um comprimido nesse horário, a quantidade volta a subir (cerca de 900 a 1.000 mg) e só cairia de novo até 200 mg depois das 24 horas. Logo, **apenas um**, à tarde. Resposta **D**.",
+        {"A": "Na madrugada e de manhã a quantidade ainda está acima de 200 mg (entre 800 e 200).",
+         "B": "De manhã (6 h ao meio-dia) a quantidade está entre 400 e 200 mg: acima da faixa recomendada.",
+         "C": "De manhã ainda está acima de 200 mg; e, depois da dose da tarde, a quantidade não volta à faixa de 200-100 mg à noite.",
+         "E": "À noite (depois das 18 h) a quantidade já estaria abaixo de 100 mg, fora da faixa recomendada."},
+        "Faça uma **tabela de 6 em 6 horas**, dividindo por 2 a cada linha, e marque onde o valor fica dentro da faixa pedida.",
+        [rec("meia_vida", "correta"), rec("meia_vida_bio", "dica"), rec("mem176", "analise", "Memorize Vestibular")],
+        [cl(MAT, "Conhecimentos algébricos", "funções algébricas do 1.º e do 2.º graus, polinomiais, racionais, exponenciais e logarítmicas", "Decaimento exponencial com meia-vida de 6 horas"),
+         cl(MAT, "Conhecimentos numéricos", "sequências e progressões", "Progressão geométrica de razão 1/2")],
+        "**Objetivo:** aplicar o decaimento pela metade em intervalos fixos e interpretar uma faixa de valores.\n\n**O que facilita:** as contas são divisões por 2.\n\n**O que dificulta:** o enunciado fala em \"no máximo três vezes\", o que leva o aluno a procurar três horários; é preciso perceber que, com a regra da bula, só cabe uma dose em 24 horas.\n\n**Dados do INEP:** H17; mediana.",
+        "Desenhe o gráfico da quantidade de remédio ao longo do dia, com a dose extra à tarde. Discuta o conceito de meia-vida e por que remédios têm intervalos entre doses.",
+        "O intervalo entre doses dos medicamentos (de 6 em 6 horas, de 8 em 8 horas) é definido justamente a partir da meia-vida do fármaco no organismo.",
+        recp("meia_vida", "meia_vida_bio"),
+        (MEM.format(n=176),)),
+    "177": mc(
+        "Uma pessoa vai estacionar por **5 h 12 min**. Opções:\n- **A**: R$ 6 por hora ou fração;\n- **B**: R$ 6 pelas 2 primeiras horas + R$ 3 por hora ou fração seguinte;\n- **C**: R$ 6 por hora ou fração, com **tolerância de 15 min**;\n- **D**: como B, **com tolerância de 15 min**;\n- **E**: R$ 0,10 por minuto.\n\nA pergunta: qual estacionamento sai mais barato?",
+        "**Tolerância de 15 min:** os 12 minutos além de 5 h não são cobrados.\n- **A**: 5 h + fração = 6 horas cobradas → 6 × 6 = R$ 36;\n- **B**: 2 h (R$ 6) + 3 h e 12 min = 4 horas cobradas → 6 + 4 × 3 = R$ 18;\n- **C**: 5 horas (tolerância) → 5 × 6 = R$ 30;\n- **D**: 2 h (R$ 6) + 3 horas (tolerância) → 6 + 3 × 3 = **R$ 15**;\n- **E**: 312 min × 0,10 = R$ 31,20.\n\nO menor é o **D**. Resposta **D**.",
+        {"A": "A cobra 6 horas inteiras (a fração de 12 min conta como hora): R$ 36, o mais caro.",
+         "B": "B cobra a fração de 12 min como uma hora a mais: R$ 18, R$ 3 a mais que D.",
+         "C": "C tem tolerância, mas cobra R$ 6 por todas as 5 horas: R$ 30.",
+         "E": "5 h 12 min = 312 min; 312 × 0,10 = R$ 31,20."},
+        "Calcule **todas** as opções com cuidado em \"fração de hora\" (arredonda para cima) e \"tolerância\" (minutos que não são cobrados).",
+        [rec("funcao_afim", "dica"), rec("mem177", "analise", "Memorize Vestibular")],
+        [cl(MAT, "Conhecimentos numéricos", "operações em conjuntos numéricos (naturais, inteiros, racionais e reais)", "Comparação de tarifas de estacionamento"),
+         cl(MAT, "Conhecimentos algébricos", "gráficos e funções", "Funções em degraus: cobrança por hora ou fração")],
+        "**Objetivo:** comparar formas de cobrança com arredondamento e tolerância.\n\n**O que facilita:** as contas são pequenas.\n\n**O que dificulta:** interpretar \"hora ou fração\" e \"tolerância\" corretamente; B atrai quem esquece a tolerância de D.\n\n**Dados do INEP:** H4; fácil.",
+        "Faça o gráfico do preço × tempo para A e C: são funções em degraus. Mostre como a tolerância desloca os degraus.",
+        "Leis municipais e estaduais regulam a cobrança em estacionamentos, por exemplo exigindo cobrança proporcional ao tempo ou tolerância mínima; as regras variam de cidade para cidade.",
+        recp("funcao_afim"),
+        (MEM.format(n=177),)),
+    "178": mc(
+        "Um modelo de psicologia experimental relaciona os valores de duas recompensas: **V₁/V₂ = (Q₁/Q₂) · (T₂/T₁)**, em que Q são quantidades e T são os tempos de atraso. No caso **Q₁ = 2Q₂**, cinco estudantes disseram quando V₁ > V₂.\n\nA pergunta: quem acertou?",
+        "Com Q₁/Q₂ = 2:\n\nV₁/V₂ = 2 · (T₂/T₁)\n\nV₁ > V₂ significa V₁/V₂ > 1:\n\n2 · (T₂/T₁) > 1 → **T₂/T₁ > 0,5**.\n\nÉ a afirmação do **estudante 2**. Resposta **B**.",
+        {"A": "Estudante 1: \"sempre\" está errado. Se T₁ for muito maior que T₂ (por exemplo, T₂/T₁ = 0,2), V₁/V₂ = 0,4 < 1.",
+         "C": "Estudante 3 inverte a desigualdade: com T₂/T₁ < 0,5, temos V₁ < V₂.",
+         "D": "Estudante 4: com T₁ = T₂, V₁ > V₂ de fato, mas não **apenas** nesse caso; vale para toda razão maior que 0,5.",
+         "E": "Estudante 5 restringe demais: para T₂/T₁ ≥ 1 também vale V₁ > V₂ (por exemplo, razão 2 dá V₁/V₂ = 4)."},
+        "Substitua o dado (Q₁/Q₂ = 2) na fórmula e transforme \"V₁ > V₂\" em \"**V₁/V₂ > 1**\". Depois isole a razão pedida.",
+        [rec("inequacao", "correta"), rec("mem178", "analise", "Memorize Vestibular")],
+        [cl(MAT, "Conhecimentos algébricos", "equações e inequações", "Inequação 2·(T₂/T₁) > 1"),
+         cl(MAT, "Conhecimentos numéricos", "razões e proporções", "Razões entre quantidades e tempos de atraso")],
+        "**Objetivo:** usar uma fórmula com razões para resolver uma inequação.\n\n**O que facilita:** a fórmula já está pronta.\n\n**O que dificulta:** a palavra \"apenas\" nas afirmações: D e E descrevem casos em que V₁ > V₂ é verdade, mas não a condição completa.\n\n**Dados do INEP:** H22; difícil.",
+        "Discuta o sentido do modelo: uma recompensa maior vale menos se demorar muito. Peça exemplos do cotidiano (receber R$ 100 hoje ou R$ 200 daqui a um ano?).",
+        "O estudo de como o atraso reduz o valor de uma recompensa (desconto temporal) é usado em economia comportamental, por exemplo para entender decisões de poupança e de consumo.",
+        recp("inequacao"),
+        (MEM.format(n=178),)),
+    "179": mc(
+        "Numa sala escura, um **ponto de luz** ilumina um **disco** paralelo à parede, que projeta uma sombra circular. Primeiro, o disco está a **1 m** da luz (sombra S₁, área A₁); depois, é afastado **mais 2 m**, ficando a **3 m** da luz (sombra S₂, área A₂). A parede está mais longe (a mais de 3 m da luz).\n\nA pergunta: quanto vale A₁/A₂?",
+        "Seja L a distância da luz à parede e r o raio do disco. Por **semelhança de triângulos** (os raios de luz partem do mesmo ponto), o raio da sombra é:\n\nR = r · L / d (d = distância do disco à luz).\n\n- Com d = 1 m: R₁ = r·L;\n- Com d = 3 m: R₂ = r·L/3.\n\nAs áreas são proporcionais ao **quadrado** dos raios: A₁/A₂ = (R₁/R₂)² = 3² = **9**. Resposta **E**.",
+        {"A": "A sombra muda de tamanho quando o disco se aproxima da parede; as áreas não são iguais.",
+         "B": "2 seria a razão se a nova distância fosse 2 m e ainda se usasse a razão de **comprimentos** (2/1). O disco fica a 3 m, e áreas variam com o quadrado.",
+         "C": "3 é a razão entre os **raios** das sombras (3/1). Para áreas, é preciso elevar ao quadrado.",
+         "D": "4 = (2/1)² sai de considerar o disco a **2 m** da luz (lendo \"afastado 2 m\" como a nova distância). Ele foi afastado **mais** 2 m, ficando a 3 m."},
+        "Figuras semelhantes: razão de **áreas** = (razão de comprimentos)². Leia com cuidado se a distância é a final ou o acréscimo.",
+        [rec("tales", "correta"), rec("homotetia", "dica"), rec("inverso_quadrado", "dica"), rec("mem179", "analise", "Memorize Vestibular")],
+        [cl(MAT, "Conhecimentos geométricos", "congruência e semelhança de triângulos", "Sombra de disco: raio proporcional a L/d"),
+         cl(MAT, "Conhecimentos geométricos", "comprimentos, áreas e volumes", "Razão de áreas = quadrado da razão de semelhança")],
+        "**Objetivo:** usar semelhança para comparar áreas de sombras.\n\n**O que facilita:** o resultado não depende da distância exata da parede.\n\n**O que dificulta:** lembrar que áreas variam com o quadrado (C) e interpretar \"afastado mais 2 m\" (D), origens conferidas.\n\n**Observação sobre o banco:** o enunciado no banco mostra a razão como \"A/A¹ 2\" (formatação quebrada da fração A₁/A₂); a ficha considera a razão A₁/A₂, coerente com o gabarito oficial (9).\n\n**Dados do INEP:** H8; dificílima (nota 873).",
+        "Faça o experimento com uma lanterna de LED, um CD e a parede: aproxime e afaste o CD da lanterna e meça o diâmetro da sombra. Compare com a previsão R = r·L/d.",
+        "O mesmo princípio explica por que fontes de luz e de radiação perdem intensidade com o quadrado da distância, o que orienta, por exemplo, a proteção em salas de radiologia.",
+        recp("tales", "homotetia", "inverso_quadrado"),
+        (MEM.format(n=179),)),
+    "180": mc(
+        "Calorias gastas por **hora**: varrer = 200; aspirador = 350; limpar janelas = 260. A pessoa fez as três atividades nessa ordem, **30 minutos cada**, sem pausa. O gasto é proporcional ao tempo.\n\nAs alternativas são gráficos de caloria × tempo: (A) segmentos de reta subindo, passando por 100 (30 min), 275 (60 min) e 405 (90 min); (B) três segmentos que voltam a zero a cada 30 min, chegando a 100, 175 e 130; (C) degraus horizontais em 100, 275 e 405; (D) segmentos subindo, passando por 175 (30 min), 275 (60 min) e 405 (90 min); (E) degraus horizontais em 100, 175 e 130.\n\nA pergunta: qual gráfico mostra o gasto **acumulado**?",
+        "Em 30 minutos (meia hora), cada atividade gasta metade do valor por hora:\n- varrer: 100 cal → acumulado **100** aos 30 min;\n- aspirador: 175 cal → acumulado **275** aos 60 min;\n- janelas: 130 cal → acumulado **405** aos 90 min.\n\nComo o gasto é proporcional ao tempo, cada trecho é um **segmento de reta subindo**, mais inclinado no trecho do aspirador. É o gráfico **A**. Resposta **A**.",
+        {"B": "Mostra o gasto de **cada atividade separadamente** (voltando a zero), não o acumulado.",
+         "C": "Os valores acumulados estão certos, mas em **degraus**: o gráfico diria que o gasto fica parado durante cada atividade e salta de uma vez. O gasto cresce continuamente.",
+         "D": "Começa com 175 cal nos primeiros 30 min, como se a primeira atividade fosse o aspirador. A ordem foi varrer, aspirador, janelas.",
+         "E": "Degraus com o gasto de cada atividade separada: nem acumulado nem contínuo."},
+        "\"Acumulado\" nunca diminui; \"proporcional ao tempo\" dá **segmentos de reta** (não degraus). A inclinação de cada trecho é o gasto por minuto da atividade.",
+        [rec("funcao_afim", "correta"), rec("mem180", "analise", "Memorize Vestibular")],
+        [cl(MAT, "Conhecimentos algébricos", "gráficos e funções", "Gráfico de gasto acumulado: função afim por partes"),
+         cl(MAT, "Conhecimentos de estatística e probabilidade", "representação e análise de dados", "Escolha do gráfico que representa uma situação")],
+        "**Objetivo:** construir mentalmente o gráfico de uma grandeza acumulada com taxas diferentes por trecho.\n\n**O que facilita:** os valores 100, 275 e 405 aparecem marcados nos eixos.\n\n**O que dificulta:** distinguir gasto acumulado de gasto por atividade (B, E) e gráfico contínuo de gráfico em degraus (C). D exige atenção à ordem das atividades.\n\n**Observação:** as alternativas são gráficos; a descrição usada nesta ficha foi feita a partir das imagens da prova.\n\n**Dados do INEP:** H15; mediana.",
+        "Peça que os alunos montem a tabela tempo × caloria acumulada de 10 em 10 minutos e desenhem o gráfico. Depois compare as inclinações: qual atividade \"queima\" mais rápido?",
+        "Relógios e aplicativos de atividade física mostram justamente o gasto calórico acumulado ao longo do dia, em gráficos parecidos com o da alternativa A.",
+        recp("funcao_afim"),
+        (MEM.format(n=180),)),
+}
+
+salvar(PROVA, F)
