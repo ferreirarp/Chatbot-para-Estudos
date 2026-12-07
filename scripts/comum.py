@@ -19,7 +19,7 @@ RAIZ = Path(__file__).resolve().parent.parent
 CACHE = RAIZ / ".cache" / "enem"
 CERT_INTERMEDIARIO = Path(__file__).resolve().parent / "certs" / "rnp_icpedu_gr46_ov_tls_ca_2025.pem"
 BASE_DOWNLOAD = "https://download.inep.gov.br/enem/provas_e_gabaritos/"
-RESPOSTA = r"(?:[A-E]|Anulad[ao])"
+RESPOSTA = r"(?:[A-E]|(?i:anulad[ao]))"  # 2021: "anulada" e "ANULADO"
 
 
 def contexto_ssl() -> ssl.SSLContext:

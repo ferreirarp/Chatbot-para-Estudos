@@ -35,6 +35,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 from comum import (  # noqa: E402
     BASE_DOWNLOAD, CACHE, RAIZ, baixar, contexto_ssl, ler_gabarito, normalizar_resposta,
 )
+import fontes_cff  # noqa: E402,F401  (2021: fontes sem tabela de letras; ver o módulo)
 
 logging.getLogger("pdfminer").setLevel(logging.ERROR)
 
