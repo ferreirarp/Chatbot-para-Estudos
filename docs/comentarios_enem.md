@@ -18,6 +18,25 @@ Várias sessões trabalham ao mesmo tempo no mesmo branch; as regras abaixo evit
    publicou (não invente). Se houver resposta "pretendida", apresente-a como indicação
    das resoluções, nunca como gabarito. Sem gabarito e sem anulação: não faça a ficha e relate.
 
+## Lições da revisão de 2025/2026 (valem para os próximos lotes)
+
+A revisão das 1023 primeiras fichas achou erros só nos textos dos **distratores** e numa
+`analise` de professor; as resoluções da letra certa estavam corretas. Por isso:
+
+6. **Distrator com número:** antes de escrever "esse valor sai do erro X", refaça a conta
+   em Python (`python3 -c ...`) e confira que dá o valor da alternativa. Se nenhum erro
+   comum produzir o valor, diga isso com honestidade e mostre por que o valor é incompatível
+   (ordem de grandeza, sinal, unidade). **Proibido** escrever "não corresponde às contas"
+   sem mais nada, e proibido afirmar uma origem não conferida.
+7. **Armadilha principal:** ao dizer na `analise` o que acontece se o aluno cometer o erro
+   mais provável, calcule o resultado desse erro e veja em qual alternativa cai (foi aí que
+   saiu a afirmação falsa da Q124 de 2025).
+8. **Sem resolução publicada:** se nenhuma fonte trouxer a questão, resolva duas vezes por
+   caminhos diferentes antes de gravar e registre isso na `analise`.
+9. **Alternativas desalinhadas no banco** (texto de uma alternativa misturado com outra,
+   ou cortado): não corrija os dados da prova; faça a ficha pelo PDF/imagem e relate o ID
+   no relatório final.
+
 ## Passo a passo de um lote (10 questões)
 
 ```bash
