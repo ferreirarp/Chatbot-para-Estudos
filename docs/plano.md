@@ -52,9 +52,30 @@ cada questão (item 2). Se os comentários forem adiados por muito tempo, dá
 para fazer só a classificação, prova por prova, mais barata.
 
 ## 4. Anos anteriores (2022 para trás)
-Depois dos itens acima, para o banco crescer já com taxonomia, comentários e
-exportação estáveis. Verificar antes: leiaute dos cadernos de cada ano e se
-os microdados trazem `ITENS_PROVA` no mesmo formato.
+Um ano de cada vez, descendo. Verificar antes: leiaute dos cadernos de cada
+ano e se os microdados trazem `ITENS_PROVA` no mesmo formato.
+
+Feito (07/12/2026): **2022** (regular e reaplicação, dias 1 e 2, caderno
+azul; 370 questões, 380 fichas). Página versão 51.
+- Leiaute igual ao de 2023, mas o caderno do 1º dia não tem a linha entre as
+  colunas: o extrator agora detecta isso e usa o corredor vazio. Também:
+  título grande que cruza o corredor vira faixa larga; o estruturador não
+  põe mais seta de vetor em letra no meio de palavra.
+- 27 correções pontuais em `edicoes.json` (figuras partidas por rótulos lidos
+  como texto, alternativas desalinhadas, linhas duplicadas). Detectores
+  usados (vale repetir nos próximos anos): recorte com conteúdo encostado na
+  borda; texto curto colado em figura; figuras consecutivas; linha de eixo
+  ("0 2 4 6 ... Tempo (min)") no texto; alternativa com "palavra. palavra".
+- Microdados: 370/370 associadas, gabarito = oficial, cadernos azuis, escala
+  com erro máx. 0,054. Q157 (regular D2) anulada; 7 itens descartados da nota.
+- Fichas: 4 subagentes (um por prova); revisão em Python de todos os
+  distratores do 2º dia (15 correções/acréscimos) e amostra de 12 fichas do
+  1º dia (sem erros).
+- **Pendente:** a cota de buscas acabou no meio: regular D1 Q61-90,
+  regular D2 Q145-180, reaplicação D1 Q76-90 e reaplicação D2 Q151-180
+  foram escritas sem resolução publicada (resolvidas por dois caminhos) e
+  várias têm poucos ou nenhum recurso para o estudante. Completar com busca.
+- Próximo: 2021.
 
 ## 5. Manutenção e pendências técnicas
 - **Botões da página:** testar de ponta a ponta. Abrir a página publicada
@@ -63,9 +84,9 @@ os microdados trazem `ITENS_PROVA` no mesmo formato.
   conectores nelas, então as sessões disparadas não têm o Firecrawl e usam
   a busca nativa (WebSearch), que ainda não foi testada nesse contexto.
 - **Defeitos conhecidos:**
-  - 2023 regular Q135 e Q129;
+  - 2023 regular Q129 (Q135 corrigida em 07/12/2026);
   - 2025 regular Q107 (texto dentro do recorte);
-  - imagem "como está na prova" desalinhada em 2025 Q138 e 2026 Q180;
+  - imagem "como está na prova" desalinhada (alternativas lado a lado): corrigido no extrator em 07/12/2026 (13 imagens de 2024-2026);
   - texto que vem errado do próprio PDF (não corrigido de propósito):
     "UM/ESA" em 2023 reaplicação D1 Q64; "anemocoria" em 2024 reaplicação
     D2 Q131 (a ficha explica que é anemofilia);
