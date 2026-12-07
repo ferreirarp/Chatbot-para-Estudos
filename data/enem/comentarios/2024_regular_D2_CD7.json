@@ -6335,5 +6335,700 @@
    "https://descomplica.com.br/gabarito-enem/questoes/2024/segundo-dia/o-valor-aproximado-da-magnitude-m2-segundo-terremoto-expresso-com-uma-casa-decimal-e-igual/",
    "https://poliedroresolve.sistemapoliedro.com.br/vestibulares/enem/2024/enem-dia-2-10-11-2024-dia-2-azul/questao-170-geral-dia-2-azul-enem-2024"
   ]
+ },
+ "171": {
+  "enunciado": "Um jardineiro tem **k metros** de cerca e quer cercar um jardim com a **maior área** possível. As formas permitidas: triângulo equilátero, quadrado ou hexágono regular (todas com perímetro k).\n\nA pergunta: qual forma ele escolhe e qual é a área?",
+  "correta": "Calcule a área de cada forma com perímetro k:\n- **Triângulo equilátero:** lado k/3 → área = (√3/4)(k/3)² = **k²√3/36** ≈ 0,048k².\n- **Quadrado:** lado k/4 → área = (k/4)² = **k²/16** = 0,0625k².\n- **Hexágono regular:** lado k/6; é formado por 6 triângulos equiláteros de lado k/6 → área = 6 × (√3/4)(k/6)² = **k²√3/24** ≈ 0,072k².\n\nO hexágono tem a maior área: **k²√3/24**. Resposta **A**.\n\n(Regra geral: com o mesmo perímetro, o polígono regular com **mais lados** tem maior área; o limite é o círculo.)",
+  "distratores": {
+   "B": "3k²√3/2 é a área de um hexágono de **lado k**, como se cada lado tivesse o comprimento total da cerca. O lado é k/6.",
+   "C": "k²/16 é a área correta do quadrado, mas é menor que a do hexágono (0,0625k² contra cerca de 0,072k²).",
+   "D": "k²√3/36 é a área correta do triângulo, mas é a **menor** das três.",
+   "E": "k²√3/4 é a área de um triângulo de **lado k** (usa o perímetro todo como lado). Com lado k/3, a área é nove vezes menor."
+  },
+  "dica": "Com perímetro fixo, primeiro ache o **lado** de cada figura (perímetro ÷ número de lados) e só depois calcule a área. Hexágono regular = **6 triângulos equiláteros**.",
+  "recursos": [
+   {
+    "titulo": "Desigualdade isoperimétrica (mesmo perímetro, mais lados, mais área)",
+    "url": "https://pt.wikipedia.org/wiki/Desigualdade_isoperim%C3%A9trica",
+    "tipo": "wikipedia",
+    "trecho": "correta"
+   },
+   {
+    "titulo": "Polígono regular",
+    "url": "https://pt.wikipedia.org/wiki/Pol%C3%ADgono_regular",
+    "tipo": "wikipedia",
+    "trecho": "dica"
+   },
+   {
+    "titulo": "Questão 171: resolução comentada (Plataforma Assaad)",
+    "url": "https://plataformaassaad.com.br/questao-171-caderno-azul-do-enem-2024/",
+    "tipo": "comentario",
+    "trecho": "analise",
+    "credito": "Plataforma Assaad"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos geométricos",
+    "topico": "comprimentos, áreas e volumes",
+    "subtopico": "Áreas de triângulo, quadrado e hexágono regulares de mesmo perímetro"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos geométricos",
+    "topico": "características das figuras geométricas planas e espaciais",
+    "subtopico": "Hexágono regular decomposto em seis triângulos equiláteros"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** comparar áreas de polígonos regulares com o mesmo perímetro.\n\n**O que facilita:** as alternativas já trazem as áreas; basta conferir.\n\n**O que dificulta:** usar o perímetro como lado (B, E) e comparar expressões com √3 e sem √3. As áreas foram conferidas em Python.\n\n**Fontes:** só encontramos a resolução da Plataforma Assaad desta questão; as três áreas foram calculadas e comparadas numericamente.\n\n**Dados do INEP:** H22 (utilizar conhecimentos algébricos/geométricos como recurso para a construção de argumentação); dificuldade muito alta (nota 872, na escala de Matemática).",
+   "em_sala": "Dê a cada grupo um barbante de 60 cm para formar, sobre papel quadriculado, um triângulo, um quadrado e um hexágono. Contando os quadradinhos, a turma descobre que a área cresce com o número de lados.",
+   "atualidades": "Abelhas constroem favos hexagonais: entre as formas que cobrem um plano sem deixar buracos, o hexágono é a que delimita mais área com menos parede, economizando cera.",
+   "recursos": [
+    {
+     "titulo": "Desigualdade isoperimétrica (mesmo perímetro, mais lados, mais área)",
+     "url": "https://pt.wikipedia.org/wiki/Desigualdade_isoperim%C3%A9trica",
+     "tipo": "wikipedia"
+    },
+    {
+     "titulo": "Polígono regular",
+     "url": "https://pt.wikipedia.org/wiki/Pol%C3%ADgono_regular",
+     "tipo": "wikipedia"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://plataformaassaad.com.br/questao-171-caderno-azul-do-enem-2024/"
+  ]
+ },
+ "172": {
+  "enunciado": "Dois ônibus saem ao mesmo tempo de terminais opostos, a **9.000 m** de distância: A (do terminal 1) a **250 m/min** e B (do terminal 2) a **150 m/min**. Cinco câmeras cobrem o trajeto, a partir do terminal 1: I (1/5), II (3/10), III (1/10), IV (1/10) e V (3/10).\n\nA pergunta: que câmera registra o encontro dos ônibus?",
+  "correta": "**1. Tempo até o encontro:** eles se aproximam a 250 + 150 = 400 m/min → 9.000 ÷ 400 = **22,5 min**.\n\n**2. Onde se encontram:** A percorre 250 × 22,5 = **5.625 m** a partir do terminal 1.\n\n**3. Trechos das câmeras (a partir do terminal 1):**\n- I: 0 a 1.800 m; II: 1.800 a 4.500 m; III: 4.500 a 5.400 m; **IV: 5.400 a 6.300 m**; V: 6.300 a 9.000 m.\n\n5.625 m está no trecho da câmera **IV**. Resposta **D**.",
+  "distratores": {
+   "A": "A câmera I cobre só os primeiros 1.800 m. O encontro acontece depois da metade do percurso, porque A é mais rápido.",
+   "B": "A câmera II cobre de 1.800 a 4.500 m. O ponto 3.375 m (que é a distância do encontro medida a partir do terminal 2) cai nela: é o erro de medir a posição do lado errado.",
+   "C": "A câmera III vai de 4.500 a 5.400 m; o encontro (5.625 m) fica pouco depois do fim dela.",
+   "E": "A câmera V cobre de 6.300 m ao terminal 2; o encontro acontece antes."
+  },
+  "dica": "Em encontro de móveis em sentidos opostos, **some as velocidades** para achar o tempo. Depois calcule a posição a partir de **um mesmo terminal** e transforme as frações em metros.",
+  "recursos": [
+   {
+    "titulo": "Movimento retilíneo uniforme",
+    "url": "https://pt.wikipedia.org/wiki/Movimento_retil%C3%ADneo_uniforme",
+    "tipo": "wikipedia",
+    "trecho": "correta"
+   },
+   {
+    "titulo": "Questão 172: resolução comentada (Plataforma Assaad)",
+    "url": "https://plataformaassaad.com.br/questao-172-caderno-azul-do-enem-2024/",
+    "tipo": "comentario",
+    "trecho": "analise",
+    "credito": "Plataforma Assaad"
+   },
+   {
+    "titulo": "Questão 172: resolução (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2024/segundo-dia/qual-camera-registra-o-momento-em-que-os-onibus-e-b-se-encontram/",
+    "tipo": "comentario",
+    "trecho": "B",
+    "credito": "Descomplica"
+   },
+   {
+    "titulo": "Questão 172: resolução (Poliedro Resolve)",
+    "url": "https://poliedroresolve.sistemapoliedro.com.br/vestibulares/enem/2024/enem-dia-2-10-11-2024-dia-2-azul/questao-172-geral-dia-2-azul-enem-2024",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Poliedro"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos algébricos",
+    "topico": "gráficos e funções",
+    "subtopico": "Encontro de dois móveis com velocidades constantes"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "razões e proporções",
+    "subtopico": "Frações do percurso convertidas em trechos (em metros)"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** calcular o ponto de encontro de dois móveis e localizá-lo em trechos dados por frações.\n\n**O que facilita:** números que dão resultado exato (22,5 min).\n\n**O que dificulta:** converter as frações acumuladas em posições e medir a partir do terminal certo. A posição a partir do terminal 2 (3.375 m) cai na câmera II, conferido em Python.\n\n**Dados do INEP:** H17 (analisar informações envolvendo a variação de grandezas como recurso para a construção de argumentação); dificuldade mediana (nota 725, na escala de Matemática).",
+   "em_sala": "Dois alunos caminham um em direção ao outro num corredor marcado com fita a cada metro, um rápido e um lento. Antes, a turma calcula onde vão se encontrar; depois confere.",
+   "atualidades": "Sistemas de monitoramento de transporte usam câmeras e GPS para acompanhar ônibus em tempo real e informar previsões de chegada aos passageiros.",
+   "recursos": [
+    {
+     "titulo": "Movimento retilíneo uniforme",
+     "url": "https://pt.wikipedia.org/wiki/Movimento_retil%C3%ADneo_uniforme",
+     "tipo": "wikipedia"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2024/segundo-dia/qual-camera-registra-o-momento-em-que-os-onibus-e-b-se-encontram/",
+   "https://plataformaassaad.com.br/questao-172-caderno-azul-do-enem-2024/",
+   "https://poliedroresolve.sistemapoliedro.com.br/vestibulares/enem/2024/enem-dia-2-10-11-2024-dia-2-azul/questao-172-geral-dia-2-azul-enem-2024"
+  ]
+ },
+ "173": {
+  "enunciado": "Uma empresa tem 400 funcionários: administrativo (80), logística (120) e produção (200). O gráfico mostra a porcentagem de cada faixa etária em cada setor. Um funcionário será sorteado.\n\nA pergunta: em que faixa etária é mais provável que esteja o sorteado, e por quê?",
+  "correta": "A faixa mais provável é a que tem **mais funcionários no total**. Transforme as porcentagens em pessoas:\n- **Até 25 anos:** 20% de 80 + 25% de 120 + 40% de 200 = 16 + 30 + 80 = **126**.\n- **Entre 25 e 45:** 30% de 80 + 40% de 120 + 35% de 200 = 24 + 48 + 70 = **142**.\n- **A partir de 45:** 50% de 80 + 35% de 120 + 25% de 200 = 40 + 42 + 50 = **132**.\n\nA maior quantidade está **entre 25 e 45 anos** (142 de 400). Resposta **A**.",
+  "distratores": {
+   "B": "A faixa está certa, mas a justificativa não: comparar porcentagens com \"mínimos de cada setor\" não define a probabilidade. O que importa é o número total de pessoas da faixa.",
+   "C": "Porcentagens que crescem com o tamanho do setor não garantem o maior total. A faixa até 25 anos tem 126 pessoas, menos que as outras duas.",
+   "D": "É verdade que a produção tem metade dos funcionários e que lá predominam os de até 25 anos (80), mas no total essa faixa soma 126, menos que 142.",
+   "E": "Somar porcentagens de setores com tamanhos diferentes não faz sentido: 50% de 80 é bem menos gente que 50% de 200. A faixa a partir de 45 anos tem 132 pessoas."
+  },
+  "dica": "Porcentagens de **grupos de tamanhos diferentes** não se somam. Converta em **quantidades** antes de comparar.",
+  "recursos": [
+   {
+    "titulo": "Probabilidade",
+    "url": "https://pt.wikipedia.org/wiki/Probabilidade",
+    "tipo": "wikipedia",
+    "trecho": "correta"
+   },
+   {
+    "titulo": "Questão 173: resolução comentada (Plataforma Assaad)",
+    "url": "https://plataformaassaad.com.br/questao-173-caderno-azul-do-enem-2024/",
+    "tipo": "comentario",
+    "trecho": "E",
+    "credito": "Plataforma Assaad"
+   },
+   {
+    "titulo": "Questão 173: resolução (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2024/segundo-dia/maior-probabilidade-e-que-o-funcionario-sorteado-esteja-na-faixa-etaria/",
+    "tipo": "comentario",
+    "trecho": "analise",
+    "credito": "Descomplica"
+   },
+   {
+    "titulo": "Questão 173: resolução (Poliedro Resolve)",
+    "url": "https://poliedroresolve.sistemapoliedro.com.br/vestibulares/enem/2024/enem-dia-2-10-11-2024-dia-2-azul/questao-173-geral-dia-2-azul-enem-2024",
+    "tipo": "comentario",
+    "trecho": "D",
+    "credito": "Poliedro"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos de estatística e probabilidade",
+    "topico": "noções de probabilidade",
+    "subtopico": "Probabilidade proporcional à quantidade de casos em cada faixa"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos de estatística e probabilidade",
+    "topico": "representação e análise de dados",
+    "subtopico": "Gráfico de barras empilhadas com porcentagens por setor"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** converter porcentagens de grupos diferentes em quantidades para comparar probabilidades.\n\n**O que facilita:** as contas são simples.\n\n**O que dificulta:** a alternativa E soma porcentagens (erro clássico), e D usa um argumento parcialmente verdadeiro (o maior setor). Os totais por faixa foram conferidos em Python.\n\n**Dados do INEP:** H29 (utilizar conhecimentos de estatística e probabilidade como recurso para a construção de argumentação); dificuldade mediana (nota 691, na escala de Matemática).",
+   "em_sala": "Mostre manchetes que somam porcentagens de bases diferentes (\"50% aqui e 30% ali\") e peça que os alunos refaçam com números absolutos. Depois aplique ao gráfico da questão.",
+   "atualidades": "Pesquisas do IBGE apresentam dados por faixa etária e por setor; comparar porcentagens sem olhar o tamanho de cada grupo é uma fonte comum de conclusões erradas.",
+   "recursos": [
+    {
+     "titulo": "Probabilidade",
+     "url": "https://pt.wikipedia.org/wiki/Probabilidade",
+     "tipo": "wikipedia"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2024/segundo-dia/maior-probabilidade-e-que-o-funcionario-sorteado-esteja-na-faixa-etaria/",
+   "https://plataformaassaad.com.br/questao-173-caderno-azul-do-enem-2024/",
+   "https://poliedroresolve.sistemapoliedro.com.br/vestibulares/enem/2024/enem-dia-2-10-11-2024-dia-2-azul/questao-173-geral-dia-2-azul-enem-2024"
+  ]
+ },
+ "174": {
+  "enunciado": "Num jogo, um personagem percorre ABCDEF entre duas paredes paralelas e o chão: **A, D e E** estão no plano de uma parede (a da direita); **B e C** no plano da outra (a da esquerda); **F** no chão. O trecho **BC é vertical**, e **D e E** estão em profundidades diferentes na parede direita.\n\nA pergunta: qual é a **projeção ortogonal** da trajetória no chão (vista de cima)?",
+  "correta": "Projetar no chão é \"olhar de cima\": a altura desaparece e só ficam a posição lateral e a profundidade.\n- Pontos da parede **direita** (A, D, E) caem na **borda direita** do desenho; pontos da parede **esquerda** (B, C), na **borda esquerda**.\n- **BC é vertical:** B e C caem **no mesmo ponto** (o trecho vira um ponto).\n- **DE fica na parede direita, mas muda de profundidade:** vira um **segmento sobre a borda direita**.\n- **F** está no chão, na frente: fica como está.\n\nO desenho certo: de A (direita, ao fundo) até B = C (esquerda), daí até D (direita), um trecho ao longo da borda direita até E, e então até F (frente, no meio). É o desenho **C**.",
+  "distratores": {
+   "A": "Não mostra o trecho DE ao longo da borda direita (como se D e E estivessem na mesma posição vista de cima), e o trecho até D aparece paralelo à frente.",
+   "B": "Liga D diretamente a F, sem o segmento DE sobre a borda direita. Mas D e E estão em profundidades diferentes, então DE aparece na vista de cima.",
+   "D": "Mostra um segmento sobre a borda **esquerda**, como se B e C tivessem profundidades diferentes. Como BC é vertical, B e C se projetam no mesmo ponto.",
+   "E": "O trecho que sai da borda esquerda vai reto, paralelo à frente, até a borda direita, o que não corresponde à mudança de profundidade entre C e D mostrada na figura."
+  },
+  "dica": "Na projeção sobre o chão, **segmentos verticais viram pontos** e pontos de uma parede ficam sobre a linha dessa parede. Confira primeiro esses dois detalhes.",
+  "recursos": [
+   {
+    "titulo": "Projeção paralela (inclui a projeção ortogonal)",
+    "url": "https://pt.wikipedia.org/wiki/Proje%C3%A7%C3%A3o_paralela",
+    "tipo": "wikipedia",
+    "trecho": "correta"
+   },
+   {
+    "titulo": "Planta (geometria descritiva): vista de cima",
+    "url": "https://pt.wikipedia.org/wiki/Planta_(geometria_descritiva)",
+    "tipo": "wikipedia",
+    "trecho": "dica"
+   },
+   {
+    "titulo": "Questão 174: resolução (Poliedro Resolve)",
+    "url": "https://poliedroresolve.sistemapoliedro.com.br/vestibulares/enem/2024/enem-dia-2-10-11-2024-dia-2-azul/questao-174-geral-dia-2-azul-enem-2024",
+    "tipo": "comentario",
+    "trecho": "D",
+    "credito": "Poliedro"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos geométricos",
+    "topico": "características das figuras geométricas planas e espaciais",
+    "subtopico": "Projeção ortogonal de uma trajetória espacial sobre um plano (vista superior)"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** visualizar a projeção ortogonal de uma linha poligonal no espaço.\n\n**O que facilita:** as paredes têm malha quadriculada que ajuda a localizar os pontos.\n\n**O que dificulta:** lembrar que segmentos verticais se tornam pontos (elimina D) e que DE, oblíquo na parede, vira segmento (elimina B).\n\n**Fontes:** só encontramos a resolução do Poliedro desta questão; a ficha foi feita pela imagem da prova, verificando ponto a ponto a projeção.\n\n**Dados do INEP:** H6 (interpretar a localização e a movimentação de pessoas/objetos no espaço tridimensional e sua representação no espaço bidimensional); dificuldade mediana (nota 711, na escala de Matemática).",
+   "em_sala": "Monte o cenário com uma caixa de sapato aberta e um arame dobrado no formato da trajetória. Ilumine de cima com a lanterna do celular e desenhe a sombra no fundo: é a projeção.",
+   "atualidades": "Plantas baixas de arquitetura e mapas são projeções ortogonais: mostram a posição dos elementos vistos de cima, sem a altura.",
+   "recursos": [
+    {
+     "titulo": "Projeção paralela (inclui a projeção ortogonal)",
+     "url": "https://pt.wikipedia.org/wiki/Proje%C3%A7%C3%A3o_paralela",
+     "tipo": "wikipedia"
+    },
+    {
+     "titulo": "Planta (geometria descritiva): vista de cima",
+     "url": "https://pt.wikipedia.org/wiki/Planta_(geometria_descritiva)",
+     "tipo": "wikipedia"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://poliedroresolve.sistemapoliedro.com.br/vestibulares/enem/2024/enem-dia-2-10-11-2024-dia-2-azul/questao-174-geral-dia-2-azul-enem-2024"
+  ]
+ },
+ "175": {
+  "enunciado": "Uma folha retangular de alumínio de **10 cm × 20 cm** vira a lateral de um cilindro. Há duas opções: enrolar de forma que a **altura seja 20 cm** (e a circunferência da base, 10 cm) ou que a **altura seja 10 cm** (e a circunferência, 20 cm).\n\nA pergunta: qual o volume da embalagem de maior capacidade?",
+  "correta": "O lado que contorna a base é o **comprimento da circunferência**: 2πr = C → r = C ÷ (2π).\n\n**Embalagem 1** (C = 10, h = 20): r = 5/π → V = π × (25/π²) × 20 = **500/π** cm³.\n**Embalagem 2** (C = 20, h = 10): r = 10/π → V = π × (100/π²) × 10 = **1.000/π** cm³.\n\nA maior é a segunda: **1.000/π cm³** (cerca de 318 cm³). Resposta **D**.",
+  "distratores": {
+   "A": "4.000π aparece usando **20 como raio** e 10 como altura (π × 20² × 10). Mas 20 cm é a circunferência, não o raio.",
+   "B": "2.000π aparece usando **10 como raio** e 20 como altura (π × 10² × 20). Também confunde circunferência com raio.",
+   "C": "4.000/π aparece usando r = 20/π (como se a circunferência fosse πr, sem o 2): π × (20/π)² × 10. O comprimento da circunferência é 2πr.",
+   "E": "500/π é o volume da **outra** embalagem (altura 20 cm), que é a menor."
+  },
+  "dica": "Ao enrolar uma folha num cilindro, um lado vira a **altura** e o outro vira o **comprimento da circunferência (2πr)**. Encontre r a partir disso.",
+  "recursos": [
+   {
+    "titulo": "Cilindro circular reto (volume)",
+    "url": "https://pt.wikipedia.org/wiki/Cilindro_circular_reto",
+    "tipo": "wikipedia",
+    "trecho": "correta"
+   },
+   {
+    "titulo": "Circunferência (comprimento 2πr)",
+    "url": "https://pt.wikipedia.org/wiki/Circunfer%C3%AAncia",
+    "tipo": "wikipedia",
+    "trecho": "dica"
+   },
+   {
+    "titulo": "Questão 175: resolução (Profez)",
+    "url": "https://profez.com.br/questoes-enem/2024/matematica/uma-industria-faz-uma-parceria-com-uma-distribuidora-de-sucos-para-lancar-no-mercado-dois",
+    "tipo": "comentario",
+    "trecho": "analise",
+    "credito": "Profez"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos geométricos",
+    "topico": "comprimentos, áreas e volumes",
+    "subtopico": "Volume de cilindro formado por uma folha retangular enrolada"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos geométricos",
+    "topico": "circunferências",
+    "subtopico": "Raio a partir do comprimento da circunferência (r = C/2π)"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** relacionar a planificação lateral do cilindro com o raio e calcular volumes.\n\n**O que facilita:** só há duas possibilidades.\n\n**O que dificulta:** usar as medidas da folha como raio (A, B) ou esquecer o 2 de 2πr (C). As origens de A, B, C e E foram conferidas em Python.\n\n**Fontes:** usamos a resolução do Profez; a página do Descomplica encontrada para \"questão 175\" tem endereço de outra questão e não foi usada. A conta foi refeita para as duas embalagens.\n\n**Dados do INEP:** H12 (resolver situação-problema que envolva medidas de grandezas); dificuldade mediana (nota 751, na escala de Matemática).",
+   "em_sala": "Enrole duas folhas A4 iguais, uma \"em pé\" e outra \"deitada\", feche com fita e encha de arroz. A mais baixa e larga guarda mais: o raio pesa ao quadrado no volume.",
+   "atualidades": "Fabricantes de latas e embalagens escolhem proporções entre altura e raio levando em conta material gasto, volume e facilidade de empilhar.",
+   "recursos": [
+    {
+     "titulo": "Cilindro circular reto (volume)",
+     "url": "https://pt.wikipedia.org/wiki/Cilindro_circular_reto",
+     "tipo": "wikipedia"
+    },
+    {
+     "titulo": "Circunferência (comprimento 2πr)",
+     "url": "https://pt.wikipedia.org/wiki/Circunfer%C3%AAncia",
+     "tipo": "wikipedia"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://profez.com.br/questoes-enem/2024/matematica/uma-industria-faz-uma-parceria-com-uma-distribuidora-de-sucos-para-lancar-no-mercado-dois"
+  ]
+ },
+ "176": {
+  "enunciado": "Um gráfico mostra as receitas anuais de uma indústria de 2014 a 2021 (pontos) e uma **reta de tendência**. A reta passa, por exemplo, por cerca de **4 milhões em 2014**, **5 milhões em 2017** e **6 milhões em 2020**.\n\nA pergunta: qual a estimativa de receita para **2026** pela reta?",
+  "correta": "**1. Inclinação da reta:** de 2014 a 2020 (6 anos) a reta sobe de 4 para 6 milhões: 2 milhões em 6 anos → **1 milhão a cada 3 anos** (1/3 por ano).\n\n**2. Até 2026:** de 2020 a 2026 são 6 anos → mais 2 milhões.\n\nEstimativa: 6 + 2 = **8 milhões de reais**. Resposta **B**.",
+  "distratores": {
+   "A": "7 milhões é o valor da reta em **2023** (3 anos depois de 2020), não em 2026.",
+   "C": "Não encontramos uma conta com a reta que leve a 9 milhões; ele corresponderia a 2029 pela mesma reta.",
+   "D": "Não encontramos uma conta com a reta que leve a 10 milhões. Usar os pontos (e não a reta) também não leva a esse valor de forma direta.",
+   "E": "Não encontramos uma conta com a reta que leve a 11 milhões."
+  },
+  "dica": "Use a **reta** (não os pontos) e escolha dois pontos dela que caiam em valores \"redondos\" da malha. Calcule quanto ela sobe por ano e prolongue.",
+  "recursos": [
+   {
+    "titulo": "Regressão linear (reta de tendência)",
+    "url": "https://pt.wikipedia.org/wiki/Regress%C3%A3o_linear",
+    "tipo": "wikipedia",
+    "trecho": "correta"
+   },
+   {
+    "titulo": "Gráfico de dispersão",
+    "url": "https://pt.wikipedia.org/wiki/Gr%C3%A1fico_de_dispers%C3%A3o",
+    "tipo": "wikipedia",
+    "trecho": "dica"
+   },
+   {
+    "titulo": "Questão 176: resolução comentada (Plataforma Assaad)",
+    "url": "https://plataformaassaad.com.br/questao-176-caderno-azul-do-enem-2024/",
+    "tipo": "comentario",
+    "trecho": "analise",
+    "credito": "Plataforma Assaad"
+   },
+   {
+    "titulo": "Questão 176: resolução (Poliedro Resolve)",
+    "url": "https://poliedroresolve.sistemapoliedro.com.br/vestibulares/enem/2024/enem-dia-2-10-11-2024-dia-2-azul/questao-176-geral-dia-2-azul-enem-2024",
+    "tipo": "comentario",
+    "trecho": "A",
+    "credito": "Poliedro"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos algébricos",
+    "topico": "gráficos e funções",
+    "subtopico": "Extrapolação de reta de tendência"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos de estatística e probabilidade",
+    "topico": "representação e análise de dados",
+    "subtopico": "Gráfico de dispersão com reta de tendência"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** ler a inclinação de uma reta num gráfico e extrapolar.\n\n**O que facilita:** a reta passa por pontos da malha (2017, 5) e (2020, 6).\n\n**O que dificulta:** o eixo horizontal termina em 2021; é preciso prolongar a reta mentalmente. Usar os pontos (que oscilam) em vez da reta leva a estimativas erradas.\n\n**Dados do INEP:** H24 (utilizar informações expressas em gráficos ou tabelas para fazer inferências); dificuldade mediana (nota 688, na escala de Matemática).",
+   "em_sala": "Peça que os alunos coloquem uma régua sobre a reta impressa e prolonguem até 2026. Depois façam a conta e comparem. Discuta por que previsões de longo prazo com tendências são arriscadas.",
+   "atualidades": "Empresas e governos usam linhas de tendência para projetar receitas, população e demanda de energia; as projeções são revisadas quando surgem dados novos.",
+   "recursos": [
+    {
+     "titulo": "Regressão linear (reta de tendência)",
+     "url": "https://pt.wikipedia.org/wiki/Regress%C3%A3o_linear",
+     "tipo": "wikipedia"
+    },
+    {
+     "titulo": "Gráfico de dispersão",
+     "url": "https://pt.wikipedia.org/wiki/Gr%C3%A1fico_de_dispers%C3%A3o",
+     "tipo": "wikipedia"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://plataformaassaad.com.br/questao-176-caderno-azul-do-enem-2024/",
+   "https://poliedroresolve.sistemapoliedro.com.br/vestibulares/enem/2024/enem-dia-2-10-11-2024-dia-2-azul/questao-176-geral-dia-2-azul-enem-2024"
+  ]
+ },
+ "177": {
+  "enunciado": "O custo de produzir mochilas é **custo fixo + custo por mochila** (cresce de forma linear). A tabela dá: 30 mochilas → R$ 1.050,00; 50 → R$ 1.650,00; 100 → R$ 3.150,00.\n\nA pergunta: quanto custa produzir **80** mochilas?",
+  "correta": "**1. Custo por mochila:** de 30 para 50 mochilas (+20), o custo sobe 1.650 − 1.050 = 600 → **R$ 30,00 por mochila**.\n\n**2. Custo fixo:** 1.050 − 30 × 30 = **R$ 150,00**. (Confere com 100: 150 + 3.000 = 3.150.)\n\n**3. Para 80:** 150 + 80 × 30 = **R$ 2.550,00**. Resposta **C**.",
+  "distratores": {
+   "A": "R$ 2.400,00 = 80 × 30: só o custo variável. Faltou o custo fixo de R$ 150,00.",
+   "B": "R$ 2.520,00 = 80% de 3.150 (regra de três a partir de 100 mochilas). Como há custo fixo, o custo **não** é proporcional à quantidade.",
+   "D": "Não encontramos uma conta com os dados que leve a R$ 2.700,00.",
+   "E": "R$ 2.800,00 = 1.050 × 80/30 (regra de três a partir de 30 mochilas). O custo fixo seria \"multiplicado\" junto, o que é errado."
+  },
+  "dica": "Custo **linear com parte fixa** não é proporcional: use a diferença entre dois valores para achar o custo unitário e depois descubra o fixo.",
+  "recursos": [
+   {
+    "titulo": "Função afim",
+    "url": "https://pt.wikipedia.org/wiki/Fun%C3%A7%C3%A3o_afim",
+    "tipo": "wikipedia",
+    "trecho": "correta"
+   },
+   {
+    "titulo": "Custo fixo",
+    "url": "https://pt.wikipedia.org/wiki/Custo_fixo",
+    "tipo": "wikipedia",
+    "trecho": "dica"
+   },
+   {
+    "titulo": "Questão 177: resolução (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2024/segundo-dia/o-custo-total-em-real-para-producao-de-80-mochilas-sera/",
+    "tipo": "comentario",
+    "trecho": "analise",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos algébricos",
+    "topico": "funções algébricas do 1.º e do 2.º graus, polinomiais, racionais, exponenciais e logarítmicas",
+    "subtopico": "Função afim de custo: coeficiente angular e parte fixa a partir de uma tabela"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** determinar uma função afim a partir de pontos de uma tabela.\n\n**O que facilita:** os números dão valores inteiros.\n\n**O que dificulta:** a tentação da regra de três (B, E), que ignora o custo fixo. As origens de A, B e E foram conferidas em Python; para D não encontramos.\n\n**Dados do INEP:** H25 (resolver problema com dados apresentados em tabelas ou gráficos); dificuldade mediana (nota 725, na escala de Matemática).",
+   "em_sala": "Compare a conta de luz (com taxa mínima) com uma tabela de preços proporcional. Os alunos mostram, com exemplos, por que dobrar o consumo não dobra a conta quando há parte fixa.",
+   "atualidades": "Pequenos produtores usam esse raciocínio para formar preços: diluir o custo fixo em mais unidades reduz o custo médio de cada produto.",
+   "recursos": [
+    {
+     "titulo": "Função afim",
+     "url": "https://pt.wikipedia.org/wiki/Fun%C3%A7%C3%A3o_afim",
+     "tipo": "wikipedia"
+    },
+    {
+     "titulo": "Custo fixo",
+     "url": "https://pt.wikipedia.org/wiki/Custo_fixo",
+     "tipo": "wikipedia"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2024/segundo-dia/o-custo-total-em-real-para-producao-de-80-mochilas-sera/"
+  ]
+ },
+ "178": {
+  "enunciado": "As médias mensais de umidade relativa do ar de maio a outubro foram: **66, 64, 54, 46, 60, 64** (%).\n\nA pergunta: qual é a **mediana**?",
+  "correta": "**1. Ordenar:** 46, 54, 60, 64, 64, 66.\n**2. Número par de dados (6):** a mediana é a média dos dois do meio: (60 + 64) ÷ 2 = **62%**. Resposta **E**.",
+  "distratores": {
+   "A": "Não encontramos uma conta com os dados que leve a 56%. Sem ordenar, os dois valores do meio seriam 54 e 46 (média 50), e não 56.",
+   "B": "Não encontramos uma conta com os dados que leve a 58%.",
+   "C": "59% é a **média** aritmética (354 ÷ 6), não a mediana.",
+   "D": "60% é o 3º valor da lista ordenada; com seis dados, a mediana é a média do 3º e do 4º (60 e 64)."
+  },
+  "dica": "Mediana: **ordene primeiro**. Com quantidade **par** de dados, tire a média dos dois centrais.",
+  "recursos": [
+   {
+    "titulo": "Mediana (estatística)",
+    "url": "https://pt.wikipedia.org/wiki/Mediana_(estat%C3%ADstica)",
+    "tipo": "wikipedia",
+    "trecho": "correta"
+   },
+   {
+    "titulo": "Tendência central (média, mediana e moda)",
+    "url": "https://pt.wikipedia.org/wiki/Tend%C3%AAncia_central",
+    "tipo": "wikipedia",
+    "trecho": "C"
+   },
+   {
+    "titulo": "Questão 178: resolução (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2024/segundo-dia/nessa-cidade-mediana-desses-dados-em-porcentagem-da-umidade-relativa-ar-no-periodo-considera/",
+    "tipo": "comentario",
+    "trecho": "analise",
+    "credito": "Descomplica"
+   },
+   {
+    "titulo": "Questão 178: resolução (Poliedro Resolve)",
+    "url": "https://poliedroresolve.sistemapoliedro.com.br/vestibulares/enem/2024/enem-dia-2-10-11-2024-dia-2-azul/questao-178-geral-dia-2-azul-enem-2024",
+    "tipo": "comentario",
+    "trecho": "D",
+    "credito": "Poliedro"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos de estatística e probabilidade",
+    "topico": "medidas de tendência central (médias, moda e mediana)",
+    "subtopico": "Mediana de seis valores (média dos dois centrais)"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** calcular a mediana de um conjunto com quantidade par de dados.\n\n**O que facilita:** são só seis valores.\n\n**O que dificulta:** esquecer de ordenar ou de tirar a média dos dois centrais (D), ou calcular a média (C). Conferimos em Python C e D; para A e B não encontramos origem.\n\n**Dados do INEP:** H27 (calcular medidas de tendência central ou de dispersão de um conjunto de dados expressos em uma tabela de frequências de dados agrupados (não em classes) ou em gráficos); dificuldade fácil (nota 595, na escala de Matemática).",
+   "em_sala": "Peça que os alunos anotem a umidade do ar da cidade por uma semana (aplicativo de previsão do tempo) e calculem média e mediana. Discuta qual representa melhor a semana se houver um dia muito chuvoso.",
+   "atualidades": "Em períodos secos, a umidade relativa no Centro-Oeste pode cair abaixo de 20%, nível considerado de alerta pela Defesa Civil; a mediana mensal ajuda a caracterizar essas estações.",
+   "recursos": [
+    {
+     "titulo": "Mediana (estatística)",
+     "url": "https://pt.wikipedia.org/wiki/Mediana_(estat%C3%ADstica)",
+     "tipo": "wikipedia"
+    },
+    {
+     "titulo": "Tendência central (média, mediana e moda)",
+     "url": "https://pt.wikipedia.org/wiki/Tend%C3%AAncia_central",
+     "tipo": "wikipedia"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2024/segundo-dia/nessa-cidade-mediana-desses-dados-em-porcentagem-da-umidade-relativa-ar-no-periodo-considera/",
+   "https://poliedroresolve.sistemapoliedro.com.br/vestibulares/enem/2024/enem-dia-2-10-11-2024-dia-2-azul/questao-178-geral-dia-2-azul-enem-2024"
+  ]
+ },
+ "179": {
+  "enunciado": "Um serviço de **R$ 71.250,00** destina **40%** a três engenheiros, divididos **proporcionalmente às horas** trabalhadas:\n- I: 4 dias × 5,5 h;\n- II: 5 dias × 4 h;\n- III: 6 dias × 2,5 h.\n\nA pergunta: qual a **maior diferença** entre os valores recebidos por dois engenheiros?",
+  "correta": "**1. Total a dividir:** 40% de 71.250 = **R$ 28.500,00**.\n\n**2. Horas:** I = 22 h; II = 20 h; III = 15 h. Total = **57 h**.\n\n**3. Valor por hora:** 28.500 ÷ 57 = **R$ 500,00**.\n\n**4. Pagamentos:** I = 11.000; II = 10.000; III = 7.500.\n\n**5. Maior diferença:** entre I e III: 11.000 − 7.500 = **R$ 3.500,00**. Resposta **C**.",
+  "distratores": {
+   "A": "R$ 1.000,00 é a diferença entre I e II, que é a **menor**, não a maior.",
+   "B": "Não encontramos uma conta com os dados que leve a R$ 1.500,00. A diferença entre II e III é R$ 2.500,00.",
+   "D": "Não encontramos uma conta com os dados que leve a R$ 3.800,00.",
+   "E": "Não encontramos uma conta com os dados que leve a R$ 5.250,00. Ele é maior que qualquer diferença possível com os 40% divididos (máximo de R$ 3.500,00)."
+  },
+  "dica": "Em divisão proporcional, ache o **valor por unidade** (aqui, por hora): total a dividir ÷ total de horas. Cuidado com \"5 horas e meia\" = 5,5 h.",
+  "recursos": [
+   {
+    "titulo": "Porcentagem",
+    "url": "https://pt.wikipedia.org/wiki/Porcento",
+    "tipo": "wikipedia",
+    "trecho": "dica"
+   },
+   {
+    "titulo": "Questão 179: resolução comentada (Plataforma Assaad)",
+    "url": "https://plataformaassaad.com.br/questao-179-caderno-azul-do-enem-2024/",
+    "tipo": "comentario",
+    "trecho": "analise",
+    "credito": "Plataforma Assaad"
+   },
+   {
+    "titulo": "Questão 179: resolução (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2024/segundo-dia/qual-maior-diferenca-em-real-entre-os-valores-recebidos-por-esse-servico-entre-dois-desses-engen/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   },
+   {
+    "titulo": "Questão 179: resolução (Poliedro Resolve)",
+    "url": "https://poliedroresolve.sistemapoliedro.com.br/vestibulares/enem/2024/enem-dia-2-10-11-2024-dia-2-azul/questao-179-geral-dia-2-azul-enem-2024",
+    "tipo": "comentario",
+    "trecho": "A",
+    "credito": "Poliedro"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "razões e proporções",
+    "subtopico": "Divisão em partes diretamente proporcionais às horas trabalhadas"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "porcentagem e juros",
+    "subtopico": "40% de um valor total"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** fazer uma divisão proporcional com porcentagem e horas fracionárias.\n\n**O que facilita:** o valor por hora dá exato (R$ 500,00).\n\n**O que dificulta:** são várias etapas e a pergunta é sobre a **maior diferença**, não sobre um pagamento. A diferença I − II (A) e os pagamentos foram conferidos em Python; para B, D e E não encontramos origem.\n\n**Dados do INEP:** H16 (resolver situação-problema envolvendo a variação de grandezas, direta ou inversamente proporcionais); dificuldade alta (nota 768, na escala de Matemática).",
+   "em_sala": "Simule a divisão de um prêmio de gincana entre equipes proporcionalmente aos pontos. Depois troque para divisão por horas de trabalho e compare com dividir igualmente.",
+   "atualidades": "Divisões proporcionais aparecem em rateios de despesas de condomínio (por fração ideal) e na distribuição de lucros entre sócios.",
+   "recursos": [
+    {
+     "titulo": "Porcentagem",
+     "url": "https://pt.wikipedia.org/wiki/Porcento",
+     "tipo": "wikipedia"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2024/segundo-dia/qual-maior-diferenca-em-real-entre-os-valores-recebidos-por-esse-servico-entre-dois-desses-engen/",
+   "https://plataformaassaad.com.br/questao-179-caderno-azul-do-enem-2024/",
+   "https://poliedroresolve.sistemapoliedro.com.br/vestibulares/enem/2024/enem-dia-2-10-11-2024-dia-2-azul/questao-179-geral-dia-2-azul-enem-2024"
+  ]
+ },
+ "180": {
+  "enunciado": "Um hospital tem **7 cardiologistas** e **6 neurologistas**. A equipe terá **5 médicos**, com **pelo menos 3 cardiologistas**.\n\nA pergunta: qual expressão dá o número de equipes possíveis?",
+  "correta": "\"Pelo menos 3 cardiologistas\" significa três casos (a ordem não importa: usam-se **combinações**):\n- **3 cardio + 2 neuro:** C(7,3) × C(6,2) = 7!/(3!·4!) × 6!/(2!·4!);\n- **4 cardio + 1 neuro:** C(7,4) × C(6,1) = 7!/(4!·3!) × 6!/(1!·5!);\n- **5 cardio + 0 neuro:** C(7,5) × C(6,0) = 7!/(5!·2!) × 6!/(0!·6!).\n\nEm cada caso **multiplica-se** (escolher cardiologistas **e** neurologistas) e os casos se **somam** (um **ou** outro). É a expressão **E** (total: 525 + 210 + 21 = 756 equipes).",
+  "distratores": {
+   "A": "7!/4! × 6!/4! são **arranjos** (a ordem importaria) e cobrem só um caso. Numa equipe a ordem não importa.",
+   "B": "C(7,3) × C(6,2) é apenas o caso de **exatamente** 3 cardiologistas. Faltam os casos com 4 e 5.",
+   "C": "Soma combinações soltas: não multiplica as escolhas de cardiologistas pelas de neurologistas dentro de cada caso.",
+   "D": "Troca as operações: soma dentro de cada caso e multiplica os casos entre si. O correto é multiplicar dentro e somar entre os casos."
+  },
+  "dica": "\"Pelo menos\" → separe em **casos** e **some**. Dentro de cada caso, escolhas simultâneas se **multiplicam**. Grupo sem ordem → **combinação**.",
+  "recursos": [
+   {
+    "titulo": "Combinatória (arranjos e combinações)",
+    "url": "https://pt.wikipedia.org/wiki/An%C3%A1lise_combinat%C3%B3ria",
+    "tipo": "wikipedia",
+    "trecho": "correta"
+   },
+   {
+    "titulo": "Princípio fundamental da contagem",
+    "url": "https://pt.wikipedia.org/wiki/Princ%C3%ADpio_fundamental_da_contagem",
+    "tipo": "wikipedia",
+    "trecho": "dica"
+   },
+   {
+    "titulo": "Questão 180: resolução comentada (Plataforma Assaad)",
+    "url": "https://plataformaassaad.com.br/questao-180-caderno-azul-do-enem-2024/",
+    "tipo": "comentario",
+    "trecho": "analise",
+    "credito": "Plataforma Assaad"
+   },
+   {
+    "titulo": "Questão 180: resolução (Poliedro Resolve)",
+    "url": "https://poliedroresolve.sistemapoliedro.com.br/vestibulares/enem/2024/enem-dia-2-10-11-2024-dia-2-azul/questao-180-geral-dia-2-azul-enem-2024",
+    "tipo": "comentario",
+    "trecho": "B",
+    "credito": "Poliedro"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "princípios de contagem",
+    "subtopico": "Combinações com condição \"pelo menos\": soma de casos e produto dentro de cada caso"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** montar a contagem de comissões com restrição \"pelo menos\".\n\n**O que facilita:** as alternativas mostram as expressões; não é preciso calcular.\n\n**O que dificulta:** organizar os três casos e usar soma × produto no lugar certo (D inverte). O total (756) foi conferido em Python.\n\n**Dados do INEP:** H2 (identificar padrões numéricos ou princípios de contagem); dificuldade alta (nota 814, na escala de Matemática).",
+   "em_sala": "Com fichas de duas cores (7 vermelhas e 6 azuis), os alunos montam equipes de 5 com pelo menos 3 vermelhas e listam os tipos possíveis (3+2, 4+1, 5+0). Depois calculem cada caso.",
+   "atualidades": "Escalas de plantão em hospitais combinam profissionais de especialidades diferentes com exigências mínimas de cada uma, um problema de contagem e de organização real.",
+   "recursos": [
+    {
+     "titulo": "Combinatória (arranjos e combinações)",
+     "url": "https://pt.wikipedia.org/wiki/An%C3%A1lise_combinat%C3%B3ria",
+     "tipo": "wikipedia"
+    },
+    {
+     "titulo": "Princípio fundamental da contagem",
+     "url": "https://pt.wikipedia.org/wiki/Princ%C3%ADpio_fundamental_da_contagem",
+     "tipo": "wikipedia"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://plataformaassaad.com.br/questao-180-caderno-azul-do-enem-2024/",
+   "https://poliedroresolve.sistemapoliedro.com.br/vestibulares/enem/2024/enem-dia-2-10-11-2024-dia-2-azul/questao-180-geral-dia-2-azul-enem-2024"
+  ]
  }
 }
