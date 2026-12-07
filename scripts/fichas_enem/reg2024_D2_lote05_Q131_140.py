@@ -23,7 +23,7 @@ DS = {
 }
 for n, s in DS.items():
     novo(f"desc{n}", f"Questão {n}: resolução (Descomplica)", DESC.format(s=s), "comentario")
-for n in (131, 132, 135, 137, 140):
+for n in (132, 135, 137, 140):
     novo(f"ass{n}", f"Questão {n}: resolução comentada (Plataforma Assaad)", ASS.format(n=n), "comentario")
 for n in (132, 133, 135, 138, 139, 140):
     novo(f"pol{n}", f"Questão {n}: resolução (Poliedro Resolve)", POL.format(n=n), "comentario")
@@ -58,14 +58,14 @@ F = {
          "D": "Os dois LEDs estão em série: juntos precisariam de 3,0 + 3,0 = 6,0 V, mais do que os 4,5 V da bateria. Não acendem.",
          "E": "Repete o arranjo de A (um resistor para os dois) e ainda põe os LEDs **invertidos**: não acendem."},
         "Para cada LED: confira **sentido** (seta do + para o −), **tensão** (sobra para o resistor = fonte − LED) e **corrente** (i = U/R no resistor em série com ele).",
-        [rec("led", "correta"), rec("diodo", "C"), rec("ass131", "analise", "Plataforma Assaad"), rec("desc131", "correta", "Descomplica")],
+        [rec("led", "correta"), rec("diodo", "C"), rec("desc131", "correta", "Descomplica")],
         [cl(FIS, "Fenômenos Elétricos e Magnéticos", "Circuitos elétricos simples", "Resistor limitador de corrente em série com LED; ramos em paralelo"),
          cl(FIS, "Fenômenos Elétricos e Magnéticos", "Lei de Ohm", "Corrente no resistor: (4,5 − 3,0) V ÷ 1,5 kΩ = 1,0 mA")],
         "**Objetivo:** dimensionar um circuito com LEDs combinando sentido de condução, tensão de funcionamento e lei de Ohm.\n\n**O que facilita:** os números foram escolhidos para dar 1,0 mA exato no arranjo certo.\n\n**O que dificulta:** são três condições ao mesmo tempo; a alternativa A acende os LEDs (o que atrai), mas com metade da corrente. As diferenças entre os desenhos (sentido do triângulo) são sutis.\n\n**Observação:** no banco de questões, parte do enunciado (valores de tensão, corrente e resistência) está só nas imagens; a ficha foi feita pela imagem da prova.\n\n**Dados do INEP:** H5 (dimensionar circuitos ou dispositivos elétricos de uso cotidiano); dificuldade muito alta (nota 753).",
         "Monte com os alunos um circuito em protoboard com pilhas, LED e resistor (kits de eletrônica básica são baratos). Mostre o que acontece ao inverter o LED e ao tirar o resistor (com cuidado: o LED pode queimar). Depois calculem juntos o resistor ideal.",
         "A troca de lâmpadas comuns por LEDs em casas e na iluminação pública reduziu bastante o consumo de energia; dentro de cada lâmpada de LED há um circuito que limita a corrente, com a mesma ideia do resistor da questão.",
         recp("led", "diodo"),
-        (DESC.format(s=DS[131]), ASS.format(n=131), APT)),
+        (DESC.format(s=DS[131]), APT)),
     "132": mc(
         "Duas lâmpadas em série, **L₁ (6 V – 9 W)** e **L₂ (12 V – 18 W)**, ligadas a uma bateria. Em paralelo com a bateria há um fio resistivo **QR** de 48 cm, dividido em seis partes iguais pelos pontos A, B, C, D e E. Um amperímetro sai do ponto **P**, entre as lâmpadas, e sua outra ponta (S) pode ser ligada em qualquer desses pontos do fio. L₁ está do lado de Q e L₂ do lado de R.\n\nA pergunta: em que ponto ligar S para que as duas lâmpadas funcionem **exatamente** com seus valores nominais?",
         "**1. As lâmpadas combinam em série?** Corrente nominal = P/U:\n- L₁: 9 ÷ 6 = **1,5 A**; L₂: 18 ÷ 12 = **1,5 A**. Iguais: em série, as duas podem funcionar juntas, com 6 V em L₁ e 12 V em L₂ (total 18 V). A tensão se divide na proporção **1 : 2**.\n\n**2. O fio QR é um divisor de tensão:** a tensão cai uniformemente ao longo dele. Para L₁ ficar com 1/3 da tensão total, o ponto ligado a P deve estar a **1/3 do comprimento**, a partir de Q: 48 ÷ 3 = **16 cm**.\n\n**3. Localizar:** cada segmento tem 48 ÷ 6 = 8 cm. 16 cm a partir de Q = dois segmentos = ponto **B**.\n\nNesse ponto, P e B ficam no mesmo potencial: o amperímetro marca **zero** e as lâmpadas funcionam como especificado (é uma ponte de Wheatstone equilibrada). Resposta **B**.",

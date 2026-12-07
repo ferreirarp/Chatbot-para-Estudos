@@ -16,9 +16,9 @@ DS = {
 }
 for n, s in DS.items():
     novo(f"desc{n}", f"Questão {n}: resolução (Descomplica)", DESC.format(s=s), "comentario")
-for n in (171, 172, 173, 176, 179, 180):
+for n in (171, 172, 176, 179, 180):
     novo(f"ass{n}", f"Questão {n}: resolução comentada (Plataforma Assaad)", ASS.format(n=n), "comentario")
-for n in (172, 173, 174, 176, 178, 179, 180):
+for n in (172, 174, 178, 180):
     novo(f"pol{n}", f"Questão {n}: resolução (Poliedro Resolve)", POL.format(n=n), "comentario")
 novo("profez175", "Questão 175: resolução (Profez)", "https://profez.com.br/questoes-enem/2024/matematica/uma-industria-faz-uma-parceria-com-uma-distribuidora-de-sucos-para-lancar-no-mercado-dois", "comentario")
 
@@ -81,14 +81,14 @@ F = {
          "D": "É verdade que a produção tem metade dos funcionários e que lá predominam os de até 25 anos (80), mas no total essa faixa soma 126, menos que 142.",
          "E": "Somar porcentagens de setores com tamanhos diferentes não faz sentido: 50% de 80 é bem menos gente que 50% de 200. A faixa a partir de 45 anos tem 132 pessoas."},
         "Porcentagens de **grupos de tamanhos diferentes** não se somam. Converta em **quantidades** antes de comparar.",
-        [rec("probabilidade", "correta"), rec("ass173", "E", "Plataforma Assaad"), rec("desc173", "analise", "Descomplica"), rec("pol173", "D", "Poliedro")],
+        [rec("probabilidade", "correta"), rec("desc173", "analise", "Descomplica")],
         [cl(MAT, "Conhecimentos de estatística e probabilidade", "noções de probabilidade", "Probabilidade proporcional à quantidade de casos em cada faixa"),
          cl(MAT, "Conhecimentos de estatística e probabilidade", "representação e análise de dados", "Gráfico de barras empilhadas com porcentagens por setor")],
         "**Objetivo:** converter porcentagens de grupos diferentes em quantidades para comparar probabilidades.\n\n**O que facilita:** as contas são simples.\n\n**O que dificulta:** a alternativa E soma porcentagens (erro clássico), e D usa um argumento parcialmente verdadeiro (o maior setor). Os totais por faixa foram conferidos em Python.\n\n**Dados do INEP:** H29 (utilizar conhecimentos de estatística e probabilidade como recurso para a construção de argumentação); dificuldade mediana (nota 691, na escala de Matemática).",
         "Mostre manchetes que somam porcentagens de bases diferentes (\"50% aqui e 30% ali\") e peça que os alunos refaçam com números absolutos. Depois aplique ao gráfico da questão.",
         "Pesquisas do IBGE apresentam dados por faixa etária e por setor; comparar porcentagens sem olhar o tamanho de cada grupo é uma fonte comum de conclusões erradas.",
         recp("probabilidade"),
-        (DESC.format(s=DS[173]), ASS.format(n=173), POL.format(n=173))),
+        (DESC.format(s=DS[173]),)),
     "174": mc(
         "Num jogo, um personagem percorre ABCDEF entre duas paredes paralelas e o chão: **A, D e E** estão no plano de uma parede (a da direita); **B e C** no plano da outra (a da esquerda); **F** no chão. O trecho **BC é vertical**, e **D e E** estão em profundidades diferentes na parede direita.\n\nA pergunta: qual é a **projeção ortogonal** da trajetória no chão (vista de cima)?",
         "Projetar no chão é \"olhar de cima\": a altura desaparece e só ficam a posição lateral e a profundidade.\n- Pontos da parede **direita** (A, D, E) caem na **borda direita** do desenho; pontos da parede **esquerda** (B, C), na **borda esquerda**.\n- **BC é vertical:** B e C caem **no mesmo ponto** (o trecho vira um ponto).\n- **DE fica na parede direita, mas muda de profundidade:** vira um **segmento sobre a borda direita**.\n- **F** está no chão, na frente: fica como está.\n\nO desenho certo: de A (direita, ao fundo) até B = C (esquerda), daí até D (direita), um trecho ao longo da borda direita até E, e então até F (frente, no meio). É o desenho **C**.",
@@ -128,14 +128,14 @@ F = {
          "D": "Não encontramos uma conta com a reta que leve a 10 milhões. Usar os pontos (e não a reta) também não leva a esse valor de forma direta.",
          "E": "Não encontramos uma conta com a reta que leve a 11 milhões."},
         "Use a **reta** (não os pontos) e escolha dois pontos dela que caiam em valores \"redondos\" da malha. Calcule quanto ela sobe por ano e prolongue.",
-        [rec("regressao", "correta"), rec("dispersao", "dica"), rec("ass176", "analise", "Plataforma Assaad"), rec("pol176", "A", "Poliedro")],
+        [rec("regressao", "correta"), rec("dispersao", "dica"), rec("ass176", "analise", "Plataforma Assaad")],
         [cl(MAT, "Conhecimentos algébricos", "gráficos e funções", "Extrapolação de reta de tendência"),
          cl(MAT, "Conhecimentos de estatística e probabilidade", "representação e análise de dados", "Gráfico de dispersão com reta de tendência")],
         "**Objetivo:** ler a inclinação de uma reta num gráfico e extrapolar.\n\n**O que facilita:** a reta passa por pontos da malha (2017, 5) e (2020, 6).\n\n**O que dificulta:** o eixo horizontal termina em 2021; é preciso prolongar a reta mentalmente. Usar os pontos (que oscilam) em vez da reta leva a estimativas erradas.\n\n**Dados do INEP:** H24 (utilizar informações expressas em gráficos ou tabelas para fazer inferências); dificuldade mediana (nota 688, na escala de Matemática).",
         "Peça que os alunos coloquem uma régua sobre a reta impressa e prolonguem até 2026. Depois façam a conta e comparem. Discuta por que previsões de longo prazo com tendências são arriscadas.",
         "Empresas e governos usam linhas de tendência para projetar receitas, população e demanda de energia; as projeções são revisadas quando surgem dados novos.",
         recp("regressao", "dispersao"),
-        (ASS.format(n=176), POL.format(n=176))),
+        (ASS.format(n=176),)),
     "177": mc(
         "O custo de produzir mochilas é **custo fixo + custo por mochila** (cresce de forma linear). A tabela dá: 30 mochilas → R$ 1.050,00; 50 → R$ 1.650,00; 100 → R$ 3.150,00.\n\nA pergunta: quanto custa produzir **80** mochilas?",
         "**1. Custo por mochila:** de 30 para 50 mochilas (+20), o custo sobe 1.650 − 1.050 = 600 → **R$ 30,00 por mochila**.\n\n**2. Custo fixo:** 1.050 − 30 × 30 = **R$ 150,00**. (Confere com 100: 150 + 3.000 = 3.150.)\n\n**3. Para 80:** 150 + 80 × 30 = **R$ 2.550,00**. Resposta **C**.",
@@ -174,14 +174,14 @@ F = {
          "D": "Não encontramos uma conta com os dados que leve a R$ 3.800,00.",
          "E": "Não encontramos uma conta com os dados que leve a R$ 5.250,00. Ele é maior que qualquer diferença possível com os 40% divididos (máximo de R$ 3.500,00)."},
         "Em divisão proporcional, ache o **valor por unidade** (aqui, por hora): total a dividir ÷ total de horas. Cuidado com \"5 horas e meia\" = 5,5 h.",
-        [rec("porcentagem", "dica"), rec("ass179", "analise", "Plataforma Assaad"), rec("desc179", "correta", "Descomplica"), rec("pol179", "A", "Poliedro")],
+        [rec("porcentagem", "dica"), rec("ass179", "analise", "Plataforma Assaad"), rec("desc179", "correta", "Descomplica")],
         [cl(MAT, "Conhecimentos numéricos", "razões e proporções", "Divisão em partes diretamente proporcionais às horas trabalhadas"),
          cl(MAT, "Conhecimentos numéricos", "porcentagem e juros", "40% de um valor total")],
         "**Objetivo:** fazer uma divisão proporcional com porcentagem e horas fracionárias.\n\n**O que facilita:** o valor por hora dá exato (R$ 500,00).\n\n**O que dificulta:** são várias etapas e a pergunta é sobre a **maior diferença**, não sobre um pagamento. A diferença I − II (A) e os pagamentos foram conferidos em Python; para B, D e E não encontramos origem.\n\n**Dados do INEP:** H16 (resolver situação-problema envolvendo a variação de grandezas, direta ou inversamente proporcionais); dificuldade alta (nota 768, na escala de Matemática).",
         "Simule a divisão de um prêmio de gincana entre equipes proporcionalmente aos pontos. Depois troque para divisão por horas de trabalho e compare com dividir igualmente.",
         "Divisões proporcionais aparecem em rateios de despesas de condomínio (por fração ideal) e na distribuição de lucros entre sócios.",
         recp("porcentagem"),
-        (DESC.format(s=DS[179]), ASS.format(n=179), POL.format(n=179))),
+        (DESC.format(s=DS[179]), ASS.format(n=179))),
     "180": mc(
         "Um hospital tem **7 cardiologistas** e **6 neurologistas**. A equipe terá **5 médicos**, com **pelo menos 3 cardiologistas**.\n\nA pergunta: qual expressão dá o número de equipes possíveis?",
         "\"Pelo menos 3 cardiologistas\" significa três casos (a ordem não importa: usam-se **combinações**):\n- **3 cardio + 2 neuro:** C(7,3) × C(6,2) = 7!/(3!·4!) × 6!/(2!·4!);\n- **4 cardio + 1 neuro:** C(7,4) × C(6,1) = 7!/(4!·3!) × 6!/(1!·5!);\n- **5 cardio + 0 neuro:** C(7,5) × C(6,0) = 7!/(5!·2!) × 6!/(0!·6!).\n\nEm cada caso **multiplica-se** (escolher cardiologistas **e** neurologistas) e os casos se **somam** (um **ou** outro). É a expressão **E** (total: 525 + 210 + 21 = 756 equipes).",

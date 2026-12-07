@@ -20,7 +20,7 @@ DS = {
 }
 for n, s in DS.items():
     novo(f"desc{n}", f"Questão {n}: resolução (Descomplica)", DESC.format(s=s), "comentario")
-for n in (141, 142, 143, 144, 146, 147, 148, 149, 150):
+for n in (141, 142, 143, 146, 147, 148, 149, 150):
     novo(f"ass{n}", f"Questão {n}: resolução comentada (Plataforma Assaad)", ASS.format(n=n), "comentario")
 for n in (141, 142, 143, 149):
     novo(f"pol{n}", f"Questão {n}: resolução (Poliedro Resolve)", POL.format(n=n), "comentario")
@@ -105,7 +105,7 @@ F = {
         "Cole figuras de papel (retângulo, triângulo retângulo, trapézio retângulo, semicírculo) em palitos de churrasco e gire rapidamente entre as mãos: o \"fantasma\" do sólido aparece. Os alunos associam cada figura ao sólido.",
         "Baldes, copos descartáveis e abajures têm formato de tronco de cone; na indústria, peças com esse formato são produzidas em tornos, que giram o material em torno de um eixo.",
         recp("solido_rev", "cone"),
-        (DESC.format(s=DS[144]), ASS.format(n=144), "https://profez.com.br/questoes-enem/2024/matematica/para-obter-um-solido-de-revolucao-rotacao-de-360-em-torno-de-um-eixo-fixo")),
+        (DESC.format(s=DS[144]), "https://profez.com.br/questoes-enem/2024/matematica/para-obter-um-solido-de-revolucao-rotacao-de-360-em-torno-de-um-eixo-fixo")),
     "145": mc(
         "Para a Copa do Mundo de 2014, o campo do Maracanã foi reduzido de **110 m × 75 m** para **105 m × 68 m**.\n\nA pergunta: quantos metros quadrados de área o campo perdeu?",
         "Calcule as duas áreas e subtraia:\n- antes: 110 × 75 = **8.250 m²**;\n- depois: 105 × 68 = **7.140 m²**;\n- redução: 8.250 − 7.140 = **1.110 m²**. Resposta **D**.",

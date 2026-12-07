@@ -24,7 +24,7 @@ for n in range(101, 111):
     novo(f"desc{n}", f"Questão {n}: resolução (Descomplica)", DESC.format(s=DS[n]), "comentario")
 for n in (101, 102, 103, 104, 106, 107, 108, 109, 110):
     novo(f"ass{n}", f"Questão {n}: resolução comentada (Plataforma Assaad)", ASS.format(n=n), "comentario")
-for n in (102, 107, 109):
+for n in (102, 107):
     novo(f"pol{n}", f"Questão {n}: resolução (Poliedro Resolve)", POL.format(n=n), "comentario")
 novo("qc105", "Questão 105: gabarito comentado (QConcursos)", QC.format(s="5e9337cf-d8"), "comentario")
 novo("qc106", "Questão 106: gabarito comentado (QConcursos)", QC.format(s="5e961304-d8"), "comentario")
@@ -190,7 +190,7 @@ F = {
          "D": "A maratona aquática tem 10 km em águas abertas: prova de resistência, típica de fibras vermelhas.",
          "E": "O ciclismo de estrada dura horas e exige resistência aeróbica."},
         "**Muitas mitocôndrias + muito sangue** = energia aeróbica = **resistência** (provas longas). **Poucas mitocôndrias** = força rápida que cansa logo = **explosão** (saltos, arremessos, 100 m).",
-        [rec("musc_esq", "correta"), rec("tecido_muscular", "dica"), rec("ass109", "analise", "Plataforma Assaad"), rec("desc109", "correta", "Descomplica"), rec("pol109", "A", "Poliedro")],
+        [rec("musc_esq", "correta"), rec("tecido_muscular", "dica"), rec("ass109", "analise", "Plataforma Assaad"), rec("desc109", "correta", "Descomplica")],
         [cl(BIO, "Moléculas, células e tecidos", "Principais tecidos animais e vegetais", "Fibras musculares esqueléticas lentas (vermelhas) e rápidas (brancas)"),
          cl(BIO, "Moléculas, células e tecidos", "Metabolismo energético: fotossíntese e respiração", "Metabolismo aeróbico × anaeróbico no músculo"),
          cl(BIO, "Qualidade de vida das populações humanas", "Exercícios físicos e vida saudável", "Tipo de fibra muscular e modalidade esportiva")],
@@ -198,7 +198,7 @@ F = {
         "Compare a carne branca do peito do frango (ave que quase não voa, esforços curtos) com a carne escura da coxa (usada o tempo todo para andar). Pergunte aos alunos qual dos dois músculos tem mais fibras vermelhas e por quê.",
         "Nos Jogos Olímpicos de Paris, em 2024, as provas de salto e de velocidade e as de longa distância (como a maratona aquática no rio Sena) ilustram os dois extremos de exigência muscular.",
         recp("musc_esq", "tecido_muscular"),
-        (DESC.format(s=DS[109]), ASS.format(n=109), POL.format(n=109))),
+        (DESC.format(s=DS[109]), ASS.format(n=109))),
     "110": mc(
         "As **corais-verdadeiras** são peçonhentas; as **falsas-corais** não têm peçonha. As duas têm um padrão de cores muito parecido (anéis vermelhos, pretos e brancos ou amarelos), como mostram as fotos.\n\nA pergunta: que vantagem essa semelhança traz para a **falsa-coral**?",
         "Predadores que encontram uma coral-verdadeira, ou que têm aversão inata ao padrão, passam a **evitar** serpentes com aquelas cores. A falsa-coral, mesmo inofensiva, se aproveita desse \"aviso\": parecida com a perigosa, ela é atacada **menos vezes**. Esse tipo de semelhança, em que uma espécie inofensiva imita uma perigosa, chama-se **mimetismo batesiano**. Resposta **D**.",
