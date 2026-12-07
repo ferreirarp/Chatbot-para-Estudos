@@ -172,6 +172,10 @@ def zonas_por_corredor(pagina) -> list[tuple[float, float, float, float]]:
         # folga de 1,5 pt: texto alinhado à direita termina encostado no corredor
         if c["text"].strip() and TOPO <= c["top"] < BASE and g0 + 1.5 < (c["x0"] + c["x1"]) / 2 < g1 - 1.5:
             bloqueios.append((c["top"] - 2, c["bottom"] + 2))
+        # letra grande que cruza o meio do corredor sem ter o centro nele
+        # (2022 D1 Q32: título "MANUAL DE ORIENTAÇÃO" partido em duas colunas)
+        elif c["text"].strip() and TOPO <= c["top"] < BASE and c["x0"] < (g0 + g1) / 2 - 1 < (g0 + g1) / 2 + 1 < c["x1"]:
+            bloqueios.append((c["top"] - 2, c["bottom"] + 2))
     for o in pagina.rects + pagina.curves + pagina.images + pagina.lines:
         # só é largura total se avançar bem nas duas colunas (imagens podem
         # ter a caixa maior que a parte visível)

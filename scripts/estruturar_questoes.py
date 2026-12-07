@@ -393,6 +393,12 @@ def _conteudo(pg, ip, caixa, faixas_cab, revisar):
         for c in chars_reg:
             if c["text"].isalpha() and o["x0"] < c["x1"] + 3 and o["x1"] > c["x0"] - 3 \
                     and c["top"] - 5 <= o["bottom"] <= c["top"] + 0.5:
+                # letra colada a outra do mesmo tamanho à direita está no meio
+                # de uma palavra: o traço é de tabela/gráfico, não seta de vetor
+                # (2022 D2: "tre⃗inamentos", "Tem⃗po")
+                if any(d["text"].isalpha() and abs(d["top"] - c["top"]) < 1 and -1.5 < d["x0"] - c["x1"] < 1 and d is not c
+                       and d["size"] >= 0.8 * c["size"] for d in chars_reg):
+                    continue
                 c["seta"] = True
                 setas.add(id(o))
                 break
