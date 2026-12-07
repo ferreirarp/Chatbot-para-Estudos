@@ -2850,7 +2850,7 @@
   "enunciado": "Três tipos de bactéria cresceram no **mesmo meio nutritivo**, em tubos de ensaio. O oxigênio do ar entra pela **boca do tubo**, então há mais O₂ em cima e quase nada no fundo. As bactérias (pontinhos) ficaram:\n- **tubo 1:** só no **topo**;\n- **tubo 2:** só no **fundo**;\n- **tubo 3:** **espalhadas** pelo tubo todo, com mais no topo.\n\nA pergunta: como classificar o metabolismo de cada uma?",
   "correta": "A posição mostra a relação de cada bactéria com o oxigênio:\n- **Tubo 1:** só cresce onde há O₂ → precisa dele → **aeróbio estrito**.\n- **Tubo 2:** só cresce longe do O₂ → o oxigênio a prejudica → **anaeróbio estrito**.\n- **Tubo 3:** cresce com e sem O₂ (mais em cima, onde a respiração aeróbica rende mais energia) → **anaeróbio facultativo**.\n\nSequência: aeróbio estrito, anaeróbio estrito, anaeróbio facultativo. Resposta **C**.",
   "distratores": {
-   "A": "Chama de facultativo a bactéria do tubo 1, que só cresce no topo, e inverte os tubos 2 e 3.",
+   "A": "Troca os tubos 1 e 3: chama de facultativa a bactéria do tubo 1, que só cresce no topo, e de aeróbia estrita a do tubo 3, que cresce no tubo todo. Só o tubo 2 está certo.",
    "B": "Chama de facultativo o tubo 1 e de aeróbio o tubo 2, cujas bactérias estão justamente onde não há oxigênio.",
    "D": "Inverte os tubos 1 e 2: a do topo (com O₂) seria anaeróbia e a do fundo, aeróbia.",
    "E": "Acerta o tubo 1, mas inverte 2 e 3: a bactéria do fundo não é facultativa (não cresce onde há O₂), e a espalhada não é anaeróbia estrita."
@@ -6721,7 +6721,7 @@
   "distratores": {
    "A": "R$ 2.400,00 = 80 × 30: só o custo variável. Faltou o custo fixo de R$ 150,00.",
    "B": "R$ 2.520,00 = 80% de 3.150 (regra de três a partir de 100 mochilas). Como há custo fixo, o custo **não** é proporcional à quantidade.",
-   "D": "Não encontramos uma conta com os dados que leve a R$ 2.700,00.",
+   "D": "R$ 2.700,00 = 1.050 + 1.650: soma os custos de 30 e de 50 mochilas (30 + 50 = 80). Assim o custo fixo de R$ 150,00 é contado duas vezes.",
    "E": "R$ 2.800,00 = 1.050 × 80/30 (regra de três a partir de 30 mochilas). O custo fixo seria \"multiplicado\" junto, o que é errado."
   },
   "dica": "Custo **linear com parte fixa** não é proporcional: use a diferença entre dois valores para achar o custo unitário e depois descubra o fixo.",
@@ -6755,7 +6755,7 @@
    }
   ],
   "professor": {
-   "analise": "**Objetivo:** determinar uma função afim a partir de pontos de uma tabela.\n\n**O que facilita:** os números dão valores inteiros.\n\n**O que dificulta:** a tentação da regra de três (B, E), que ignora o custo fixo. As origens de A, B e E foram conferidas em Python; para D não encontramos.\n\n**Dados do INEP:** H25 (resolver problema com dados apresentados em tabelas ou gráficos); dificuldade mediana (nota 725, na escala de Matemática).",
+   "analise": "**Objetivo:** determinar uma função afim a partir de pontos de uma tabela.\n\n**O que facilita:** os números dão valores inteiros.\n\n**O que dificulta:** a tentação da regra de três (B, E), que ignora o custo fixo. As origens de A, B, D e E foram conferidas em Python (D soma os custos de 30 e de 50 mochilas, contando o fixo duas vezes).\n\n**Dados do INEP:** H25 (resolver problema com dados apresentados em tabelas ou gráficos); dificuldade mediana (nota 725, na escala de Matemática).",
    "em_sala": "Compare a conta de luz (com taxa mínima) com uma tabela de preços proporcional. Os alunos mostram, com exemplos, por que dobrar o consumo não dobra a conta quando há parte fixa.",
    "atualidades": "Pequenos produtores usam esse raciocínio para formar preços: diluir o custo fixo em mais unidades reduz o custo médio de cada produto.",
    "recursos": [
