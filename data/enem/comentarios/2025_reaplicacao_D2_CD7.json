@@ -80,7 +80,7 @@
    "A": "1,3 × 10⁹ anos corresponde a 1 : 1 (uma meia-vida): metade do potássio ainda estaria lá. Na amostra, há 7 vezes mais produto que potássio.",
    "B": "2,6 × 10⁹ anos corresponde a 1 : 3 (duas meias-vidas). Quem chega aqui costuma errar a simplificação da proporção.",
    "D": "1,7 × 10¹⁰ anos corresponde a 1 : 19. A amostra não tem tanto produto assim.",
-   "E": "2,1 × 10¹⁰ anos corresponde a 1 : 40. Além de não bater com 1 : 7, seria uma idade maior que a do próprio Universo (cerca de 1,4 × 10¹⁰ anos)."
+   "E": "2,1 × 10¹⁰ anos corresponde a 1 : 40, mas a amostra dá **1 : 7** (17,5 / 2,5 = 7); nenhum erro comum de simplificação leva a 40. Além disso, seria uma idade maior que a do próprio Universo (cerca de 1,4 × 10¹⁰ anos)."
   },
   "dica": "Em datação, transforme as massas numa **proporção simples** (divida pelo menor número). E lembre: 1 : 1 → 1 meia-vida; 1 : 3 → 2; 1 : 7 → 3; 1 : 15 → 4.",
   "recursos": [
@@ -1036,7 +1036,7 @@
   "enunciado": "Um refrigerador usa trabalho do compressor para levar calor do lado **frio** para o lado **quente**. Sua qualidade é medida pelo coeficiente de performance:\n\nCOP = T₁ / (T₂ − T₁)\n\nT₁ é a temperatura do lado frio e T₂ a do lado quente (dissipador), **em kelvin**. Um freezer tem **COP = 5,0** e **T₁ = −10 °C**.\n\nA pergunta: qual é, aproximadamente, a temperatura T₂ no dissipador?",
   "correta": "**1. Passe T₁ para kelvin:** T₁ = −10 + 273 = **263 K**.\n\n**2. Use a fórmula:** 5 = 263 / (T₂ − 263) → T₂ − 263 = 263 / 5 = **52,6 K**.\n\n**3. Some:** T₂ = 263 + 52,6 = **315,6 K ≈ 316 K** (cerca de 43 °C, compatível com a grade quente atrás de uma geladeira).\n\nResposta **B**.",
   "distratores": {
-   "A": "658 K seria quase 385 °C: absurdo para a parte de trás de um freezer. Não sai da fórmula com os dados dados.",
+   "A": "658 K seria quase 385 °C, absurdo para a parte de trás de um freezer, e mais que o **dobro** do valor certo (316 K). Não corresponde a um erro de conta comum com a fórmula do COP.",
    "C": "261 K é **mais frio** que o próprio lado frio (263 K). O dissipador precisa estar mais quente para liberar calor ao ambiente.",
    "D": "53 K é só a **diferença** T₂ − T₁. Faltou somar T₁ de volta.",
    "E": "Temperatura negativa em kelvin não existe: 0 K é o zero absoluto."
@@ -1097,7 +1097,7 @@
    "A": "720 km/h é a metade do valor certo: sai de usar só π·r em vez de 2π·r.",
    "B": "800 km/h é a metade de 1 600: combina o erro de A com o esquecimento do cosseno.",
    "D": "1 600 km/h seria a velocidade no **equador** (2 × 3 × 6 400 / 24). Faltou usar o cos 16°, que reduz o raio.",
-   "E": "2 880 km/h é o dobro do valor correto; não corresponde a um dia de 24 horas."
+   "E": "2 880 km/h é o dobro do certo: sai de dividir a volta por **12 h** em vez de 24 h (34 560 / 12 = 2 880). A Terra leva 24 h para dar uma volta completa."
   },
   "dica": "Fora do equador, o raio da volta encolhe: **r = R · cos(latitude)**. Depois é só v = 2πr / 24 h.",
   "recursos": [
@@ -1275,7 +1275,7 @@
   "correta": "**1. Situação atual:** pH 4 → [H⁺] = **10⁻⁴ mol/L**.\n\n**2. Meta:** [H⁺] = **10⁻⁶ mol/L** (pH 6).\n\n**3. Compare:** 10⁻⁴ / 10⁻⁶ = 10² = **100**. A concentração precisa ficar **100 vezes menor**.\n\nResposta **C**.",
   "distratores": {
    "A": "\"Duas vezes\" vem de subtrair os pH (6 − 4 = 2). Mas cada unidade de pH vale um fator **10**: duas unidades = 10 × 10 = 100.",
-   "B": "Vinte vezes não corresponde a nenhuma potência de 10; parece vir de multiplicar 2 × 10.",
+   "B": "Vinte vezes não é potência de 10, e uma variação de pH sempre muda [H⁺] por um fator 10, 100, 1 000... Não corresponde a uma conta correta nem a um erro comum: de 10⁻⁴ para 10⁻⁶ o fator é **100**.",
    "D": "A água está ácida demais; a concentração de H⁺ precisa **diminuir**, não aumentar.",
    "E": "Errado duas vezes: o sentido (aumentar) e o fator (duzentas)."
   },
@@ -1390,10 +1390,10 @@
   "enunciado": "O **Sirius**, acelerador de partículas brasileiro, tem um feixe de elétrons com energia cinética de **3,0 GeV** (3,0 × 10⁹ eV). O feixe percorre **520 m em 1,7 × 10⁻⁶ s**. Para comparar, imagine um **carro de 960 kg** com a **mesma energia cinética**. Dado: 1 eV = 1,6 × 10⁻¹⁹ J.\n\nA pergunta: qual é a razão entre a velocidade do feixe e a do carro?",
   "correta": "**1. Velocidade do feixe:** v = 520 / (1,7 × 10⁻⁶) ≈ **3 × 10⁸ m/s** (praticamente a velocidade da luz).\n\n**2. Energia em joules:** E = 3,0 × 10⁹ × 1,6 × 10⁻¹⁹ = **4,8 × 10⁻¹⁰ J**.\n\n**3. Velocidade do carro:** E = m·v²/2 → v² = 2E/m = (9,6 × 10⁻¹⁰) / 960 = **10⁻¹²** → v = **10⁻⁶ m/s** (um milionésimo de metro por segundo!).\n\n**4. Razão:** (3 × 10⁸) / (10⁻⁶) = **3 × 10¹⁴**.\n\nResposta **C**.",
   "distratores": {
-   "A": "6 × 10²⁰ não sai das contas certas; é um valor muito maior que a razão entre as velocidades.",
+   "A": "6 × 10²⁰ sai de dois erros juntos: esquecer o **fator 2** e a **raiz quadrada** no carro, usando v = E/m = 4,8 × 10⁻¹⁰ / 960 = 5 × 10⁻¹³. Aí (3 × 10⁸) / (5 × 10⁻¹³) = 6 × 10²⁰.",
    "B": "3√2 × 10¹⁴ aparece quando se esquece o fator 2 da energia cinética (usando v² = E/m em vez de 2E/m).",
-   "D": "12 × 10¹⁴ é quatro vezes o valor certo; não corresponde às velocidades calculadas.",
-   "E": "3√1,6 × 10³ não corresponde às contas; o resultado precisa comparar ~10⁸ m/s com ~10⁻⁶ m/s, o que dá uma potência perto de 10¹⁴."
+   "D": "12 × 10¹⁴ é exatamente **quatro vezes** o valor certo (3 × 10¹⁴), mas não corresponde a um erro de conta comum: com v_feixe ≈ 3 × 10⁸ m/s e v_carro = 10⁻⁶ m/s, a razão é 3 × 10¹⁴.",
+   "E": "3√1,6 × 10³ ≈ 3,8 × 10³ é cerca de **10¹¹ vezes menor** que a razão certa. A comparação é entre ~10⁸ m/s e ~10⁻⁶ m/s, o que dá perto de 10¹⁴; esse valor não corresponde a um erro de conta comum."
   },
   "dica": "Converta **eV em joules** antes de usar a fórmula da energia cinética. E lembre: E = m·v²/2, então **v = √(2E/m)**.",
   "recursos": [
@@ -1599,7 +1599,7 @@
   "distratores": {
    "A": "1,1 × 10³ Wh sai de dividir as **calorias** por 3 600, sem multiplicar por 4,2. Faltou converter cal em J.",
    "B": "2,0 × 10³ Wh seria a energia do resistor funcionando só **1 hora**. O tempo real depende de quanto calor a água precisa.",
-   "D": "4,2 × 10⁴ Wh não corresponde à conversão correta de joules para watt-hora.",
+   "D": "4,2 × 10⁴ = 1 × 1 000 × 10 × 4,2: é a energia, em **joules**, para aquecer só **1 kg** de água. Faltou multiplicar pelos 400 kg e converter para watt-hora (÷ 3 600).",
    "E": "1,7 × 10⁷ é a energia em **joules**. A questão pede watt-hora: falta dividir por 3 600."
   },
   "dica": "Guarde as conversões: **1 cal = 4,2 J** (dado) e **1 Wh = 3 600 J** (1 W durante 3 600 s). Escreva a unidade em cada passo.",
@@ -1655,7 +1655,7 @@
   "enunciado": "O etanol é obtido pela **fermentação da sacarose**:\n\nC₁₂H₂₂O₁₁ + H₂O → **4** C₂H₅OH + 4 CO₂\n\nDados: etanol 46 g/mol e densidade 0,8 g/mL; sacarose 342 g/mol. Uma biomassa de 85 kg contém **45 kg de sacarose**. O rendimento foi de **85%**.\n\nA pergunta: quantos litros de etanol foram obtidos, aproximadamente?",
   "correta": "**1. Mols de sacarose:** 45 000 g / 342 g/mol ≈ **131,6 mol**.\n\n**2. Mols de etanol (1 : 4):** 131,6 × 4 ≈ **526 mol**.\n\n**3. Massa de etanol:** 526 × 46 ≈ **24 200 g** (100% de rendimento).\n\n**4. Rendimento de 85%:** 24 200 × 0,85 ≈ **20 600 g**.\n\n**5. Volume:** 20 600 g / 0,8 g/mL ≈ 25 700 mL ≈ **26 L**.\n\nResposta **D**.",
   "distratores": {
-   "A": "16 L não sai da proporção correta 1 sacarose : 4 etanol com os dados dados.",
+   "A": "16 L sai de **multiplicar** pela densidade em vez de dividir: 20,6 kg × 0,8 ≈ 16,5. Como volume = massa / densidade, o certo é 20 600 g / 0,8 g/mL ≈ 26 L.",
    "B": "20 L é perto da **massa** de etanol em kg (≈ 20,6 kg) com rendimento. Faltou dividir pela densidade.",
    "C": "24 L é perto da massa (≈ 24,2 kg) **sem** o rendimento e sem a densidade.",
    "E": "30 L é o volume **sem** aplicar o rendimento de 85%."
@@ -1714,7 +1714,7 @@
   "correta": "**1. Concentração de H⁺:** pH 4 → [H⁺] = **10⁻⁴ mol/L**.\n\n**2. Volume de água:** 1 000 t = 10⁶ kg → **10⁶ L**.\n\n**3. Mols de H⁺:** 10⁻⁴ × 10⁶ = **100 mol**.\n\n**4. Mols de H₂SO₄:** cada H₂SO₄ libera **2 H⁺** → 100 / 2 = **50 mol**.\n\n**5. SO₂:** pelas equações, 1 SO₂ → 1 SO₃ → 1 H₂SO₄ → **50 mol de SO₂**. Massa: 50 × 64 g/mol = **3 200 g = 3,2 kg**.\n\nResposta **B**.",
   "distratores": {
    "A": "1,6 kg é a metade do valor certo: dividiu-se por 2 uma vez a mais.",
-   "C": "4,0 kg não corresponde à proporção das equações com os dados dados.",
+   "C": "4,0 kg é a massa de **SO₃**, não de SO₂: 50 mol × 80 g/mol = 4 000 g. A pergunta pede o SO₂ (64 g/mol).",
    "D": "4,9 kg é próximo da massa de **H₂SO₄** (50 × 98 g = 4,9 kg), não de SO₂.",
    "E": "6,4 kg esquece que cada H₂SO₄ libera **dois** H⁺ (usa 100 mol de SO₂)."
   },
@@ -2969,10 +2969,10 @@
   "enunciado": "Dois produtores começaram com **100 bovinos** cada. Os rebanhos crescem de forma **linear**. O gráfico mostra:\n- produtor 1 (inseminação artificial): passa por **(5; 125)**;\n- produtor 2: passa por **(12; 103)**.\n\nA pergunta: qual é a razão entre a **taxa de variação** do rebanho 1 e a do rebanho 2?",
   "correta": "A taxa de variação de uma função linear (afim) é o quanto ela aumenta por unidade de tempo:\n- **Rebanho 1:** (125 − 100) / 5 = 25 / 5 = **5 animais por semana**.\n- **Rebanho 2:** (103 − 100) / 12 = 3 / 12 = **0,25 animal por semana**.\n\n**Razão:** 5 / 0,25 = **20**. Resposta **A**.",
   "distratores": {
-   "B": "15 não sai da razão das taxas; parece vir de uma divisão com os números errados do gráfico.",
+   "B": "15 não corresponde a um erro de conta comum com os dados do gráfico. As taxas são 25/5 = 5 e 3/12 = 0,25, e a razão é **20**.",
    "C": "25/3 é a razão entre os **aumentos** (25 e 3), sem dividir pelos tempos (5 e 12 semanas).",
-   "D": "22/7 não corresponde às taxas calculadas.",
-   "E": "5/4 não corresponde à razão; mistura a taxa 5 com um denominador errado."
+   "D": "22/7 é a inclinação da reta que liga os **pontos dos dois produtores**: (125 − 103) / (12 − 5) = 22/7. Mas cada taxa deve ser calculada na **própria reta**, a partir de (0; 100).",
+   "E": "5/4 = 125 / 100: compara o **número de animais** (no início e na semana 5), não as taxas de variação dos dois rebanhos."
   },
   "dica": "Taxa de variação = **Δy / Δx**. Calcule a de cada reta **separadamente**, cada uma com o seu intervalo de tempo, e só depois divida.",
   "recursos": [
@@ -3109,9 +3109,9 @@
   "enunciado": "Uma loja compra TVs a **R$ 1 200,00** cada e ia pedir **40 unidades**. O frete custa **R$ 12 000,00** para até **120 TVs**. A loja quer aumentar o pedido para que o **frete por TV caia 60%**.\n\nA pergunta: quanto a loja vai gastar **a mais com televisores**, em relação ao plano inicial?",
   "correta": "**1. Frete por TV no plano inicial:** 12 000 / 40 = **R$ 300,00**.\n\n**2. Com redução de 60%:** 300 × 0,4 = **R$ 120,00** por TV.\n\n**3. Quantas TVs dão esse frete:** 12 000 / n = 120 → n = **100 TVs** (cabe no limite de 120).\n\n**4. TVs a mais:** 100 − 40 = **60**. Gasto a mais: 60 × 1 200 = **R$ 72 000,00**.\n\nResposta **D**.",
   "distratores": {
-   "A": "19 200 não corresponde ao número de TVs que faz o frete cair 60%.",
+   "A": "19 200 = 16 × 1 200: aplica 40% ao número de TVs (40% de 40 = 16). Mas os 60% de redução valem para o **frete por TV**, e não para a quantidade de TVs.",
    "B": "28 800 = 24 × 1 200: aplica os 60% ao número de TVs (60% de 40 = 24), e não ao custo do frete por TV.",
-   "C": "32 400 não sai das contas corretas; o frete total (R$ 12 000) não muda, e a diferença vem só das TVs a mais.",
+   "C": "32 400 = 27 × 1 200: entende que o frete por TV **passa a ser** 60% do original (300 × 0,6 = R$ 180), o que dá 12 000 / 180 ≈ 67 TVs, ou 27 a mais. Reduzir **em** 60% deixa 40%: R$ 120 por TV.",
    "E": "96 000 = 80 × 1 200: completaria as 120 TVs do caminhão, mais do que o necessário."
   },
   "dica": "\"Reduzir 60%\" = ficar com **40%** do valor (multiplicar por 0,4). Depois, como o frete total é fixo, frete por unidade e quantidade são **inversamente proporcionais**.",
@@ -3168,7 +3168,7 @@
   "correta": "**1. Faixa:** 25% é **mais que 20%** → aumento de **100%** na conta.\n\n**2. Valor:** aumentar 100% é **dobrar**: 120 × 2 = **R$ 240,00**.\n\nResposta **E**.",
   "distratores": {
    "A": "R$ 60,00 é a **metade** da conta: aplicou 50% como desconto.",
-   "B": "R$ 80,00 não corresponde a nenhum aumento previsto pela regra.",
+   "B": "R$ 80,00 = 120 / 1,5: **divide** por 1,5 em vez de multiplicar. Aumento na conta nunca deixa o valor menor que R$ 120,00.",
    "C": "R$ 150,00 aplica os 25% de consumo como aumento da conta; a regra usa outra porcentagem.",
    "D": "R$ 180,00 aplica +50%, que vale só para acréscimos de **até** 20%."
   },
@@ -3710,7 +3710,7 @@
   "distratores": {
    "A": "16 conta cada par de vértices uma vez só (8 × 4 / 2), como se ir e voltar fossem o mesmo deslocamento.",
    "B": "24 = 8 × 3: considera só as diagonais das faces e esquece a diagonal que atravessa o cubo.",
-   "C": "26 não sai da contagem correta.",
+   "C": "26 não corresponde a um erro de contagem comum. Cada um dos **8 vértices** tem exatamente **4** destinos não adjacentes, então o total precisa ser múltiplo de 8: 8 × 4 = 32.",
    "E": "56 = 8 × 7: conta todos os outros vértices, inclusive os adjacentes, que são proibidos."
   },
   "dica": "Em contagem, pergunte sempre: **a ordem importa?** Aqui importa (sair de V e chegar em A ≠ sair de A e chegar em V). Use o **princípio multiplicativo**.",
@@ -3925,7 +3925,7 @@
   "distratores": {
    "B": "1/420 é a chance com **uma** tentativa só. Ele tem quatro.",
    "C": "1/840 usa 7!/3! (desconta só a repetição do E) e uma tentativa.",
-   "D": "1/1 260 não corresponde ao número correto de senhas nem às 4 tentativas.",
+   "D": "1/1 260 = 4 / 7!: usa as 4 tentativas, mas esquece de **descontar as letras repetidas** (E três vezes, T duas). Sem dividir por 3! × 2!, conta 5 040 senhas em vez de 420.",
    "E": "1/10 080 usa 8!/(3!·2!), sem fixar o D na primeira posição, e uma tentativa só."
   },
   "dica": "Anagramas com letras repetidas: **n! dividido pelo fatorial de cada repetição**. E com várias tentativas diferentes, a probabilidade é **tentativas ÷ total**.",
@@ -4034,10 +4034,10 @@
   "enunciado": "Uma porção de **60 g** de um alimento tem, em % do valor diário (VD): **proteínas 9%** e **sódio 12%**. Um nutricionista quer que a atleta:\n- **aumente em 80%** a proteína que já ingere com esse alimento;\n- **não ultrapasse 36%** do VD de sódio.\n\nA pergunta: quais as quantidades mínima e máxima do alimento, em gramas?",
   "correta": "**Mínimo (proteína):** aumentar 80% = multiplicar por 1,8. A quantidade de alimento também é multiplicada por 1,8: 60 × 1,8 = **108 g** (proteína 9% × 1,8 = 16,2% do VD).\n\n**Máximo (sódio):** 36% / 12% = 3 porções → 60 × 3 = **180 g**.\n\nResposta **E**.",
   "distratores": {
-   "A": "48,0 e 89,0 não correspondem às proporções da tabela; 48 g daria **menos** proteína do que ela já ingere.",
+   "A": "48,0 e 89,0 vêm de **somar porcentagens** como se fossem gramas: 12 + 36 = 48 e 9 + 80 = 89. Além disso, 48 g daria **menos** proteína do que ela já ingere.",
    "B": "74,4 e 102,6 não saem das proporções corretas.",
    "C": "81,6 e 108,0 usam o 108 como máximo, mas ele é o **mínimo** (vem da proteína).",
-   "D": "88,8 e 113,4 não correspondem às contas com os dados da tabela."
+   "D": "88,8 e 113,4 vêm de somar porcentagens e usá-las como aumento sobre 60 g: 60 × 1,48 (12% + 36%) e 60 × 1,89 (9% + 80%). O certo é **multiplicar**: 60 × 1,8 = 108 e 60 × 36/12 = 180."
   },
   "dica": "A informação do rótulo é **proporcional** à massa: dobrou a porção, dobrou cada % VD. Para \"aumentar 80%\", multiplique por **1,8**.",
   "recursos": [
@@ -4093,7 +4093,7 @@
   "correta": "**1. Total de resultados:** cédulas: 8 opções. Moedas: pares de 4 moedas = C(4,2) = **6**. Total: 8 × 6 = **48**.\n\n**2. Casos favoráveis:** 10,75 = **10 + 0,75**. A única dupla de moedas que dá 0,75 é **0,25 + 0,50**. Há **2 cédulas de R$ 10**. Favoráveis: 2 × 1 = **2**. (Outras cédulas exigiriam moedas somando valores impossíveis, como 5,75 ou 8,75.)\n\n**3. Probabilidade:** 2 / 48 = **1/24**. Resposta **B**.",
   "distratores": {
    "A": "1/48 esquece que há **duas** cédulas de R$ 10.",
-   "C": "1/16 não corresponde à contagem correta de casos possíveis.",
+   "C": "1/16 = (2/8) × (1/4): acerta a chance da cédula de R$ 10, mas usa **1/4** para as moedas, como se houvesse só 4 resultados. Com duas moedas tiradas de quatro há **6 pares** possíveis, então a chance é 1/6.",
    "D": "5/12 é muito alto; seria a chance de algo bem mais comum, não de um valor exato.",
    "E": "1/4 corresponde só à chance de tirar uma cédula de R$ 10 (2 em 8), sem considerar as moedas."
   },
@@ -4156,7 +4156,7 @@
   "enunciado": "O gráfico de barras mostra quantos funcionários recebem cada quantidade de salários mínimos:\n- 1 salário: 10 funcionários\n- 2 salários: 30\n- 4 salários: 30\n- 5 salários: 50\n- 7 salários: 40\n\nA pergunta: qual é a **média** de salários mínimos por funcionário?",
   "correta": "Use a **média ponderada** (cada valor multiplicado pelo número de funcionários):\n\n**1. Soma dos salários:** 1×10 + 2×30 + 4×30 + 5×50 + 7×40 = 10 + 60 + 120 + 250 + 280 = **720**.\n\n**2. Total de funcionários:** 10 + 30 + 30 + 50 + 40 = **160**.\n\n**3. Média:** 720 / 160 = **4,5**. Resposta **D**.",
   "distratores": {
-   "A": "2,7 não corresponde à média ponderada dos dados.",
+   "A": "2,7 ≈ 19 / 7: soma os valores do eixo (1 + 2 + 4 + 5 + 7 = 19) e divide por **7** (as posições de 1 a 7). Ignora quantos funcionários recebem cada valor.",
    "B": "3,8 = (1 + 2 + 4 + 5 + 7) / 5: média simples dos valores, ignorando quantos funcionários recebem cada um.",
    "C": "4,0 é a média de 1 a 7 (incluindo 3 e 6, que ninguém recebe).",
    "E": "5,0 é a **moda** (valor mais frequente) e também a mediana; não é a média."
@@ -4609,7 +4609,7 @@
   "enunciado": "O gráfico mostra as vendas de ventiladores na 1ª semana do verão (domingo a sábado) e uma **reta de tendência**. Na reta, o domingo vale **11** e o valor sobe **1 por dia** (sábado = 17).\n\nA pergunta: segundo a reta, quantos ventiladores serão vendidos na **2ª semana**?",
   "correta": "**1. Continue a reta:** depois do sábado (17), a 2ª semana vai de domingo = **18** até sábado = **24**.\n\n**2. Some:** 18 + 19 + 20 + 21 + 22 + 23 + 24 = **147**. (Atalho: 7 dias × média 21 = 147.)\n\nResposta **C**.",
   "distratores": {
-   "A": "104 não corresponde à soma dos valores da reta na 2ª semana.",
+   "A": "104 fica até perto do total da **1ª** semana na reta (11 + 12 + ... + 17 = 98), como se as vendas quase não crescessem. Não corresponde a um erro de conta comum: na 2ª semana a reta vai de 18 a 24.",
    "B": "140 = 7 × 20: usa um valor constante, sem o crescimento diário.",
    "D": "168 = 7 × 24: usa o valor do último dia para todos os dias.",
    "E": "175 = 7 × 25: começa a contagem um dia adiantada."
@@ -4668,8 +4668,8 @@
   "correta": "**1. Suco inicial:** 200 000 × 2 = **400 000 L**.\n\n**2. Suco novo (+20%):** 400 000 × 1,2 = **480 000 L**.\n\n**3. Garrafas novas (+60%):** 200 000 × 1,6 = **320 000**.\n\n**4. Capacidade de cada garrafa nova** (para caber todo o suco): 480 000 / 320 000 = **1,5 L**.\n\n**5. Redução:** 2 − 1,5 = **0,5 L**. Resposta **B**.",
   "distratores": {
    "A": "0,4 L corresponde a 20% de 2 L: usa só o aumento de produção.",
-   "C": "0,6 L não corresponde às contas; com essa redução (1,4 L) as 320 000 garrafas não comportariam todo o suco.",
-   "D": "0,8 L não corresponde às proporções do problema.",
+   "C": "0,6 L não corresponde a um erro de conta comum. Com essa redução, a garrafa teria 1,4 L e as 320 000 garrafas guardariam só 448 000 L, **menos** que os 480 000 L produzidos.",
+   "D": "0,8 L = 2 × (60% − 20%): **subtrai as porcentagens** (0,4 × 2). Mas os aumentos atuam sobre bases diferentes; o certo é dividir: 480 000 / 320 000 = 1,5 L.",
    "E": "1,2 L corresponde a 60% de 2 L: usa só o aumento de garrafas."
   },
   "dica": "Calcule **o total de suco** e **o total de garrafas** na situação nova; a capacidade é a divisão de um pelo outro. Não some ou subtraia porcentagens.",
@@ -4727,7 +4727,7 @@
   "distratores": {
    "A": "1 498 ≈ 1 400 × 1,07: usa o **menor** aumento (2011→2012), não o maior.",
    "B": "1 600 = 1 400 + 200: repete o maior aumento em **reais** (de 1 100 para 1 300), não em porcentagem.",
-   "D": "2 087 não corresponde a nenhum aumento do período aplicado a 1 400.",
+   "D": "2 087 = 1 400 + 687: soma a 1 400 todo o crescimento **de 2007 a 2012** (1 400 − 713 = 687), em reais. A questão pede o maior aumento **percentual entre dois anos seguidos**.",
    "E": "2 744 ≈ 1 400 × 1,96: quase dobra o valor, muito acima de qualquer aumento anual do período."
   },
   "dica": "\"Maior aumento **percentual**\" ≠ \"maior aumento em **valor**\". Divida cada ano pelo anterior e compare os fatores.",
@@ -4844,7 +4844,7 @@
    "A": "5,36 = 6 − 0,64: usou só o termo −0,16 × 4, esquecendo o 0,02 × 16.",
    "C": "5,84 = 6 − 0,16: usou o coeficiente b como se fosse a altura do vértice.",
    "D": "5,98 = 6 − 0,02: usou o coeficiente a como se fosse a altura do vértice.",
-   "E": "5,99 não corresponde a nenhum cálculo com o vértice da parábola."
+   "E": "5,99 indicaria que o fio desce só 0,01 m, o que não corresponde a um erro de conta comum. No vértice (x = 4), y = 0,32 − 0,64 = **−0,32 m**."
   },
   "dica": "O eixo x está **no topo dos postes**, não no chão. Ache o y do vértice (negativo) e **subtraia de 6**.",
   "recursos": [
@@ -4947,9 +4947,9 @@
   "correta": "**1. Pedro:** cada 1 cm da maquete corresponde a 100 cm reais.\n\n**2. Artur:** a maquete de Artur é **4 vezes menor** que a de Pedro. Então 1 cm na maquete de Artur corresponde a 4 cm na de Pedro, que correspondem a 4 × 100 = **400 cm** reais.\n\n**3. Escala de Artur:** **1 : 400**. Resposta **E**.\n\n(Em frações: 1/100 × 1/4 = 1/400.)",
   "distratores": {
    "A": "1 : 25 = 100 ÷ 4: deixaria a maquete de Artur **maior** que a de Pedro, o contrário do que se quer.",
-   "B": "1 : 60 não corresponde à combinação das duas reduções.",
-   "C": "1 : 140 não corresponde à combinação das escalas.",
-   "D": "1 : 250 não corresponde à combinação das escalas; reduções sucessivas se **multiplicam**."
+   "B": "1 : 60 não corresponde a um erro de conta comum. Reduções sucessivas se **multiplicam**: 100 × 4 = 400, e 60 é até **menor** que 100, ou seja, uma maquete maior que a de Pedro.",
+   "C": "1 : 140 não corresponde a um erro de conta comum. Reduções sucessivas se **multiplicam** (100 × 4 = 400), não se somam.",
+   "D": "1 : 250 não corresponde a um erro de conta comum. Reduções sucessivas se **multiplicam**: 1 cm de Artur = 4 cm de Pedro = 4 × 100 = **400 cm** reais."
   },
   "dica": "Reduções em sequência **se multiplicam**: 1/100 × 1/4 = 1/400. Confira o sentido: a maquete menor tem o **número de baixo maior**.",
   "recursos": [
@@ -5007,7 +5007,7 @@
    "A": "σ₁ = (V_T/2)(V_T + 100) multiplica em vez de dividir e troca o sinal do 100.",
    "B": "σ₁ = (V_T/2)(V_T − 100) multiplica V_T pelo tempo, em vez de dividir por ele.",
    "D": "σ₁ = 2V_T / (V_T + 100) erra o sinal: o tempo é (V_T − **100**)/2, porque A₂ já começa com 100 L.",
-   "E": "σ₁ = V_T / (V_T − 50) não corresponde à divisão de V_T pelo tempo (V_T − 100)/2."
+   "E": "σ₁ = V_T / (V_T − 50) aparece quando se divide **só o 100** por 2 ao isolar t, escrevendo t = V_T − 50. O certo é dividir tudo: t = (V_T − 100) / 2."
   },
   "dica": "Quando duas expressões têm o **mesmo tempo**, isole t numa delas e substitua na outra. Vazão = **volume ÷ tempo**.",
   "recursos": [
@@ -5236,10 +5236,10 @@
   "enunciado": "Uma locadora tem carros nas cinco regiões:\n- Nordeste: 18%; Centro-Oeste: 12%;\n- Sul + Norte: **3/8** da frota (37,5%);\n- Sudeste: o restante.\n\nA meta é deixar **40% da frota no Sudeste**, transferindo carros de **Sul e Norte**.\n\nA pergunta: que **percentual da frota de Sul e Norte** deve ser transferido?",
   "correta": "**1. Sudeste hoje:** 100% − 18% − 12% − 37,5% = **32,5%**.\n\n**2. Falta para 40%:** 40% − 32,5% = **7,5% da frota total**.\n\n**3. Em relação a Sul + Norte:** 7,5% / 37,5% = **0,2 = 20%**.\n\nResposta **D**.",
   "distratores": {
-   "A": "4% não corresponde à diferença entre a meta e a situação do Sudeste.",
+   "A": "4% não corresponde a um erro de conta comum com esses dados. O Sudeste precisa ganhar 7,5% da frota total, e isso é **20%** dos 37,5% de Sul + Norte.",
    "B": "7,5% é o percentual da **frota total** a transferir. A pergunta pede o percentual em relação à frota de **Sul e Norte**.",
-   "C": "14% não corresponde às contas com os dados dados.",
-   "E": "23% não corresponde às contas; quem soma ou subtrai porcentagens de bases diferentes chega a valores assim."
+   "C": "14% não corresponde a um erro de conta comum com esses dados. O caminho é 7,5% / 37,5% = **20%**.",
+   "E": "23% ≈ 7,5 / 32,5: divide pelo percentual atual do **Sudeste**. O percentual pedido é em relação à frota de **Sul e Norte** (37,5%): 7,5 / 37,5 = 20%."
   },
   "dica": "Porcentagem **de quê?** Ao final, divida pela **base certa**: aqui, a frota de Sul e Norte (37,5% do total).",
   "recursos": [
@@ -5284,7 +5284,7 @@
   "correta": "Ao cortar uma folha ao meio, a **altura da nova folha é a largura da anterior**. Como largura = altura / √2, cada passo divide a altura por **√2**.\n\nDe A1 para A4 são **3 passos** (A1 → A2 → A3 → A4):\n\nk = (√2)³ = √2 × √2 × √2 = 2√2.\n\nResposta **B**.\n\n(Conferindo com medidas reais: A1 tem 841 mm de altura e A4, 297 mm; 841 / 297 ≈ 2,83 ≈ 2√2.)",
   "distratores": {
    "A": "3√2 **soma** os fatores (√2 três vezes) em vez de **multiplicar**.",
-   "C": "3/√2 não corresponde à aplicação repetida do fator √2.",
+   "C": "3/√2 = 1/√2 + 1/√2 + 1/√2: **soma** os fatores (como em A) e ainda usa o fator **invertido** (1/√2). O certo é multiplicar: √2 × √2 × √2 = 2√2.",
    "D": "1/√2 é a razão de **um** passo só, e invertida (largura/altura).",
    "E": "1/(2√2) é o inverso da resposta: seria a altura da A4 dividida pela da A1."
   },
