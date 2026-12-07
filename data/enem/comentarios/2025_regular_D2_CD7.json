@@ -1839,7 +1839,7 @@
    "A": "C₉H₁₆O tem um carbono a menos. A oxidação de álcool a cetona não retira carbono.",
    "B": "C₉H₁₇O tem número ímpar de hidrogênios e um carbono a menos; não é uma molécula estável comum.",
    "D": "C₁₀H₁₆O₂ ganharia um oxigênio, como se tivesse virado ácido. Cetona continua com **um** oxigênio.",
-   "E": "C₁₀H₁₈O₂ manteria todos os hidrogênios e ainda ganharia oxigênio; não corresponde à transformação em cetona."
+   "E": "C₁₀H₁₈O₂ é a fórmula do borneol (C₁₀H₁₈O) com **um oxigênio a mais**: trata a oxidação como \"ganhar O\". Na passagem de álcool secundário a cetona, o certo é **perder 2 H** e manter o único oxigênio."
   },
   "dica": "Álcool secundário → cetona: **mesmos C e O, 2 H a menos**. Não é preciso desenhar a cânfora; basta ajustar a fórmula do borneol.",
   "recursos": [
@@ -2054,7 +2054,7 @@
   "correta": "A pressão que uma pilha uniforme faz na base depende só da **densidade**, da **gravidade** e da **altura**, como numa coluna de líquido: p = d · g · h.\n\n10⁴ = 1 250 × 10 × h → h = 10 000 ÷ 12 500 = **0,80 m**. Resposta **C**.\n\nPor que a área não entra? Uma pilha com o dobro da área pesa o dobro, mas espalha o peso no dobro da área: a pressão fica igual.",
   "distratores": {
    "A": "0,16 m sai de dividir 10⁴ por 1 250 × 50: usa a **área** no lugar da gravidade. A área não entra no cálculo da pressão da pilha.",
-   "B": "0,50 m não sai da relação p = d·g·h com esses dados; confira as contas substituindo os valores na fórmula.",
+   "B": "0,50 m não sai de nenhum erro de conta comum com esses dados. Pela fórmula, uma pilha de 0,50 m faria só 1 250 × 10 × 0,5 = **6 250 Pa**, bem abaixo do limite de 10⁴ Pa; dá para empilhar mais alto.",
    "D": "1,60 m é o dobro do correto; acontece quando se esquece um fator na divisão.",
    "E": "8,00 m é dez vezes o correto: resultado de esquecer a gravidade (g = 10) no cálculo."
   },
@@ -3076,7 +3076,7 @@
    "B": "104 dB vem de somar só o expoente (4) aos 100 dB, esquecendo o fator 10 da fórmula.",
    "C": "Esta é a resposta esperada: 100 dB + 10 · log(10 000) = 140 dB.",
    "D": "400 dB aparece quando se multiplica 100 por 4, como se o decibel fosse proporcional ao logaritmo do número de pessoas.",
-   "E": "800 dB não corresponde a nenhuma conta coerente com a fórmula; decibéis de fontes diferentes não se multiplicam assim."
+   "E": "800 dB não sai de nenhum erro de conta comum com a fórmula e é absurdo: 700 dB a mais que uma pessoa significaria uma intensidade **10⁷⁰ vezes** maior. Com 10 000 pessoas, o acréscimo é só 10 · log(10 000) = **40 dB**."
   },
   "dica": "Decibel é escala **logarítmica**: multiplicar a intensidade por 10 soma **10 dB**; por 100 soma 20 dB; por 10 000 soma **40 dB**.",
   "recursos": [
@@ -3436,10 +3436,10 @@
   "enunciado": "O infográfico diz:\n- **90%** dos internautas brasileiros acessam redes sociais;\n- **60%** dos internautas que acessam redes sociais são **mulheres**.\n\nA pergunta: escolhendo um internauta brasileiro ao acaso, qual a probabilidade de ele ser **homem e acessar rede social**?",
   "correta": "São duas condições em sequência:\n1. acessar rede social: **90%** dos internautas;\n2. ser homem **entre quem acessa**: 100% − 60% = **40%**.\n\nProbabilidade das duas juntas: 0,90 × 0,40 = **0,36 = 36/100**. Resposta **B**.\n\nPensando em 100 internautas: 90 acessam redes; desses, 40% (36 pessoas) são homens.",
   "distratores": {
-   "A": "30/90 não corresponde a nenhuma etapa do cálculo; o denominador 90 trataria só os que acessam redes, e o numerador está errado.",
+   "A": "30/90 vem de **subtrair as porcentagens** (90 − 60 = 30) e dividir por 90. Mas os 60% são uma fração dos 90%, não pontos a descontar: os homens que acessam são 40% de 90 = **36** em cada 100 internautas.",
    "C": "40/100 esquece o primeiro filtro: os 40% são de homens **entre quem acessa**, não entre todos os internautas.",
    "D": "40/90 mistura as duas porcentagens; além disso, o sorteio é entre **todos** os internautas, não só entre os 90%.",
-   "E": "46/90 não sai de nenhuma combinação correta dos dados."
+   "E": "46/90 usa 46 = 100 − 54, em que 54 = 60% de 90 são as mulheres que acessam. Esse \"resto\" mistura os 36 homens que acessam com os **10 que não acessam** rede social, e ainda divide por 90 em vez de 100."
   },
   "dica": "\"E\" com uma condição dentro da outra: **multiplique** as porcentagens (90% de 40%). Imaginar 100 pessoas ajuda muito.",
   "recursos": [
@@ -3493,10 +3493,10 @@
   "enunciado": "Num jogo, um cubo está num sistema de eixos x, y, z, e a figura mostra suas **projeções** (\"sombras\") nos três planos coordenados. O cubo se move só na direção dos eixos:\n- **aproxima-se 3 unidades do plano yz** (o plano onde x = 0);\n- **afasta-se 5 unidades do plano xz** (onde y = 0);\n- **aproxima-se 4 unidades do plano xy** (o \"chão\", onde z = 0).\n\nA pergunta: qual figura mostra as projeções depois do movimento?",
   "correta": "Traduza cada frase em mudança de coordenada:\n- distância ao plano yz é a coordenada **x** → x diminui 3;\n- distância ao plano xz é a coordenada **y** → y aumenta 5;\n- distância ao plano xy é a coordenada **z** → z diminui 4 (o cubo desce).\n\nDepois, \"projete\": no plano xy (chão) a sombra mostra (x, y); no plano yz (parede do fundo) mostra (y, z); no plano xz (parede lateral) mostra (x, z). Conferindo as novas posições nas três paredes, a figura certa é a da alternativa **E**.",
   "distratores": {
-   "A": "As sombras não correspondem às novas coordenadas: pelo menos um dos deslocamentos foi aplicado no sentido errado.",
-   "B": "As projeções não batem com a posição final: alguma coordenada foi trocada ou deslocada no sentido errado. Confira cada sombra separadamente.",
+   "A": "As sombras mostram o cubo **4 unidades** mais perto do plano yz e só **3** mais perto do plano xy: os números 3 e 4 foram **trocados** entre x e z. O certo é x diminuir 3 e z diminuir 4.",
+   "B": "As sombras mostram x diminuindo **5** e y aumentando só **3**: os valores 3 e 5 foram **trocados** entre x e y. O certo é aproximar 3 do plano yz (x − 3) e afastar 5 do plano xz (y + 5).",
    "C": "Erra o sentido de algum movimento: \"aproximar\" diminui a coordenada e \"afastar\" aumenta.",
-   "D": "Aplica os deslocamentos de forma incompleta; alguma das três projeções não bate com a posição final."
+   "D": "x e z estão certos, mas o cubo se afastou só **4 unidades** do plano xz, não 5: no fundo (yz) e no chão (xy) a sombra fica **uma casa antes** da posição correta em y."
   },
   "dica": "\"Distância ao plano yz\" = coordenada **x** (o eixo que **não** aparece no nome do plano). Aproximar = diminuir; afastar = aumentar.",
   "recursos": [
@@ -4039,9 +4039,9 @@
   "correta": "**1. Total de 2024:** 280 + 80 + 20 + 20 = **400**.\n\n**2. Porcentagem de francês em 2023:** **10%**.\n\n**3. Estimativa:** 10% de 400 = **40 matrículas**. Resposta **E**.",
   "distratores": {
    "A": "2 seria 10% de 20: aplica a porcentagem só às matrículas de francês de 2024.",
-   "B": "12 não sai da combinação dos dados pedida.",
+   "B": "12 é 10% de 120, que é o total de 2024 **sem o inglês** (80 + 20 + 20). O total precisa incluir todos os idiomas: 280 + 80 + 20 + 20 = **400**.",
    "C": "20 é o número de matrículas em francês **em 2024**; a estimativa usa a porcentagem de 2023.",
-   "D": "22 não corresponde à regra do gerente (total de 2024 × porcentagem de 2023)."
+   "D": "22 vem de **aumentar 10%** as 20 matrículas de francês de 2024 (20 + 2). O gerente não pede um aumento: pede **10% do total** de 2024, que é 400."
   },
   "dica": "Quando o problema mistura dois gráficos, anote **o que vem de cada um**: aqui, o **total** vem de 2024 e a **porcentagem** vem de 2023.",
   "recursos": [
@@ -4144,7 +4144,7 @@
   "distratores": {
    "A": "21 vértices não satisfaz a relação de Euler com 32 faces e 55 arestas.",
    "C": "55 é o número de **arestas**, não de vértices.",
-   "D": "80 não corresponde a nenhuma contagem correta de elementos do poliedro.",
+   "D": "80 não sai de nenhuma contagem de vértices; coincide com a soma de **arestas + vértices** (55 + 25), misturando os elementos. Vértices são sempre bem menos que arestas neste sólido, e a conta de Euler dá **25**.",
    "E": "110 é a soma dos lados de todas as faces na planificação, antes de dividir por 2 (cada aresta foi contada duas vezes)."
   },
   "dica": "Para contar arestas a partir das faces: **some os lados de todas as faces e divida por 2**. Depois, Euler: **V − A + F = 2**.",
@@ -4212,7 +4212,7 @@
    "A": "800 trata uma das grandezas como inversamente proporcional; mais gente e mais horas só **aumentam** a produção.",
    "B": "1 080 considera só o aumento das horas (720 × 9/6), esquecendo os funcionários a mais.",
    "C": "1 200 considera só o aumento de funcionários (720 × 5/3), esquecendo as horas a mais.",
-   "E": "2 520 não corresponde à proporção; aparece quando se somam aumentos em vez de multiplicá-los corretamente."
+   "E": "2 520 = 1 800 + 720: **soma a produção antiga** à nova, como se os 5 funcionários fossem contratados além dos 3. Mas os 5 já incluem os antigos; a produção nova é só **1 800**."
   },
   "dica": "Na regra de três composta, descubra a **produção de uma unidade** (1 funcionário, 1 hora) e depois multiplique pela nova situação.",
   "recursos": [
@@ -4331,7 +4331,7 @@
   "correta": "**1. Quantas formas de devolver?** São as maneiras de distribuir 4 envelopes para 4 pessoas: 4 × 3 × 2 × 1 = **4! = 24**.\n\n**2. Quantas dão certo?** Só **uma**: cada um com o seu.\n\n**3. Probabilidade:** **1/24**. Resposta **D**.\n\nOutra forma: o 1º candidato acerta com chance 1/4; dado isso, o 2º acerta com 1/3; o 3º com 1/2; o 4º recebe o que sobrou (1). 1/4 × 1/3 × 1/2 × 1 = 1/24.",
   "distratores": {
    "A": "1/2 seria a chance para **dois** candidatos (2 formas de devolver).",
-   "B": "1/10 não corresponde ao número de distribuições possíveis (24).",
+   "B": "1/10 vem de **somar** as possibilidades (4 + 3 + 2 + 1 = 10) em vez de multiplicá-las. Pelo princípio multiplicativo, são 4 × 3 × 2 × 1 = **24** formas de devolver.",
    "C": "1/16 = (1/2)⁴ trata cada candidato como se tivesse chance 1/2, independentemente dos outros.",
    "E": "1/256 = (1/4)⁴ trata as quatro entregas como independentes, como se o mesmo envelope pudesse ir para mais de uma pessoa."
   },
@@ -4565,7 +4565,7 @@
   "distratores": {
    "A": "1 : 1,5 vem de dividir 30 por 20 sem converter metros em centímetros.",
    "B": "1 : 2,25 é (1,5)²: uma razão de áreas, e ainda sem converter as unidades.",
-   "C": "1 : 10 não corresponde à razão entre 20 cm e 3 000 cm.",
+   "C": "1 : 10 não corresponde a um erro de conta comum: essa escala transformaria 20 cm em só **2 m**, muito menos que os 30 m da obra. O certo é 20 cm : 3 000 cm = **1 : 150**.",
    "D": "1 : 100 corresponderia a uma obra de 20 m, não de 30 m."
   },
   "dica": "Escala só faz sentido com **unidades iguais**: converta tudo para centímetros antes de dividir.",
@@ -4688,7 +4688,7 @@
   "correta": "**1. Novo seguro por veículo:** 36 × 1,20 = **R$ 43,20**; para 120 vagas: 43,20 × 120 = **R$ 5 184,00**.\n\n**2. Despesas totais:** 14 240 + 5 184 = **R$ 19 424,00**.\n\n**3. Arrecadação necessária:** despesas + lucro = 19 424 + 10 000 = **R$ 29 424,00**.\n\n**4. Mensalidade:** 29 424 ÷ 120 = **R$ 245,20**. Resposta **C**.",
   "distratores": {
    "A": "R$ 185,60 é menor que o necessário: com esse valor, as 120 mensalidades não cobrem despesas + lucro (R$ 29 424,00).",
-   "B": "R$ 226,09 não corresponde à divisão do total necessário pelas 120 vagas.",
+   "B": "R$ 226,09 não sai de um erro de conta comum com esses dados. Com esse valor, 120 mensalidades dariam cerca de R$ 27 130,80, **menos** que os R$ 29 424,00 necessários para despesas + lucro.",
    "D": "R$ 268,93 é mais do que o necessário; aparece quando o aumento de 20% é aplicado sobre uma base errada.",
    "E": "R$ 285,60 também passa do valor necessário; confira se cada despesa foi contada uma única vez."
   },
@@ -5015,7 +5015,7 @@
   "distratores": {
    "A": "720 é o dobro do total; confira: o futebol (180) teria de ser só um quarto do círculo, mas ocupa metade.",
    "C": "320 resulta de errar a contagem de divisões de algum esporte.",
-   "D": "288 não corresponde à soma das três modalidades com 10 alunos por divisão.",
+   "D": "288 aparece quando se usa **10 divisões** para o basquete (confundindo com as 10 do vôlei): cada divisão valeria 80 ÷ 10 = 8 e o total, 36 × 8 = 288. O basquete tem **8 divisões**, e cada uma vale 10.",
    "E": "240 não soma corretamente as três modalidades; com 10 alunos por divisão, só o futebol já tem 180."
   },
   "dica": "Gráfico **sem números no eixo**? Ache uma barra (ou soma de barras) com valor conhecido e descubra **quanto vale cada divisão**.",
@@ -5220,7 +5220,7 @@
   "correta": "**1. Tempo total para pace 281 em 5 km:** 5 × 281 = **1 405 s**.\n\n**2. Tempo que sobra para o 5º km:** 1 405 − 1 132 = **273 s**.\n\n**3. Comparação com o 4º trecho:** 288 − 273 = **15 s a menos**. Resposta **E**.",
   "distratores": {
    "A": "1 s seria a diferença se o 5º trecho tivesse 287 s; isso não leva ao pace de 281 s/km.",
-   "B": "2 s não sai do tempo total necessário (1 405 s).",
+   "B": "2 s vem de comparar o pace atual, 1 132 ÷ 4 = **283 s/km**, com 281 (283 − 281 = 2). A pergunta não é sobre o pace médio: é quanto o **5º trecho** (273 s) deve ser mais rápido que o 4º (288 s).",
    "C": "8 s aparece quando se compara 281 com o tempo de outro trecho (por exemplo, 289 − 281), sem usar o tempo total.",
    "D": "9 s vem de comparar 281 com 272 (o 1º trecho), sem relação com o que se pede."
   },
@@ -5277,9 +5277,9 @@
   "correta": "**1. Leia os gráficos em 60 km/h:** GNV rende **10 km/m³**; gasolina rende **8 km/L**.\n\n**2. Cada combustível fez 120 km:**\n- GNV: 120 ÷ 10 = 12 m³ → 12 × 2 = **R$ 24,00**;\n- gasolina: 120 ÷ 8 = 15 L → 15 × 3 = **R$ 45,00**.\n\n**3. Diferença:** 45 − 24 = **R$ 21,00**. Resposta **D**.",
   "distratores": {
    "A": "R$ 4,00 é bem menor que a diferença real; é preciso calcular o gasto completo de cada combustível.",
-   "B": "R$ 8,00 não corresponde aos rendimentos lidos em 60 km/h.",
-   "C": "R$ 14,00 não corresponde aos rendimentos de 60 km/h; confira a leitura dos dois gráficos.",
-   "E": "R$ 30,00 não sai da conta com metade do percurso (120 km) para cada combustível."
+   "B": "R$ 8,00 não corresponde a um erro de conta comum: é muito menor que a diferença real, já que só a gasolina custa R$ 45,00 e o GNV, R$ 24,00. Confira a leitura em 60 km/h (**10 km/m³** e **8 km/L**).",
+   "C": "R$ 14,00 não sai de um erro de conta comum com esses dados. Em 60 km/h os rendimentos são **10 km/m³** e **8 km/L**: gasolina 120 ÷ 8 × 3 = 45 e GNV 120 ÷ 10 × 2 = 24, diferença de **R$ 21,00**.",
+   "E": "R$ 30,00 aparece ao ler os gráficos em **20 km/h** (início das curvas: GNV 8 km/m³, gasolina 6 km/L): 120 ÷ 6 × 3 = 60 e 120 ÷ 8 × 2 = 30, diferença 30. A viagem foi a **60 km/h**."
   },
   "dica": "Rendimento (km por unidade) → **quantidade = distância ÷ rendimento** → **gasto = quantidade × preço**. Leia o gráfico na velocidade certa.",
   "recursos": [
@@ -5370,7 +5370,7 @@
   "distratores": {
    "B": "Mostra só a **produtividade** (40, 30, 45, 45, 50), sem multiplicar pela área.",
    "C": "Mostra só a **área cultivada** (200, 220, 250, 250, 200).",
-   "D": "Os valores não correspondem a área × produtividade × 50 kg; vêm de uma combinação errada dos dados.",
+   "D": "Os valores (240, 250, 295, 295, 250) são **área + produtividade** (200 + 40, 220 + 30, 250 + 45, 200 + 50): somou em vez de **multiplicar** área × sacas por hectare × 50 kg.",
    "E": "Tem o formato certo, mas os valores estão 50 vezes menores: esqueceu que cada saca tem 50 kg (calculou milhares de sacas, não toneladas)."
   },
   "dica": "Monte a **cadeia de unidades**: hectare × (sacas/hectare) × (kg/saca) = kg → ÷ 1 000 = toneladas.",
@@ -5861,8 +5861,8 @@
   "enunciado": "Uma medalha é um **cilindro** de **6 cm de diâmetro** e **3 mm de espessura**. Um quadrado **ABCD**, com os vértices na borda do círculo, é a base de um **prisma** que atravessa a medalha (a parte cinza). A parte **fora do prisma** será de **ouro**. Serão feitas **100 medalhas**. Use π = 3,1.\n\nA pergunta: quanto ouro é necessário, em cm³?",
   "correta": "**1. Área do círculo:** r = 3 cm → 3,1 × 9 = **27,9 cm²**.\n\n**2. Área do quadrado:** as diagonais são diâmetros (6 cm). Área = d²/2 = 36/2 = **18 cm²**.\n\n**3. Área de ouro:** 27,9 − 18 = **9,9 cm²**.\n\n**4. Volume por medalha:** espessura 3 mm = **0,3 cm** → 9,9 × 0,3 = **2,97 cm³**.\n\n**5. 100 medalhas:** **297 cm³**. Resposta **B**.",
   "distratores": {
-   "A": "288 cm³ não corresponde à área de ouro calculada com π = 3,1; confira as áreas do círculo e do quadrado.",
-   "C": "567 cm³ é um valor maior que o correto; aparece quando se erra a área do quadrado (por exemplo, usando 6 cm como lado).",
+   "A": "288 cm³ não corresponde a um erro de conta comum: daria 9,6 cm² de ouro por face, um pouco menos que os **9,9 cm²** corretos (27,9 − 18). Confira a área do círculo com π = 3,1 (3,1 × 9 = 27,9).",
+   "C": "567 cm³ sai de usar o **raio (3 cm) como lado do quadrado**: 3² = 9 cm², ouro = 27,9 − 9 = 18,9 cm² e 18,9 × 0,3 × 100 = 567. Mas os vértices do quadrado tocam o círculo: a **diagonal** é que mede 6 cm, e a área é 6² ÷ 2 = 18 cm².",
    "D": "990 cm³ esquece de converter a espessura: usa 1 cm em vez de 0,3 cm.",
    "E": "1 134 cm³ é bem maior que o volume total das medalhas inteiras; houve erro de unidade ou de área."
   },
