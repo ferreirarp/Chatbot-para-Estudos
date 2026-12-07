@@ -1037,9 +1037,9 @@
   "correta": "**1. Passe T₁ para kelvin:** T₁ = −10 + 273 = **263 K**.\n\n**2. Use a fórmula:** 5 = 263 / (T₂ − 263) → T₂ − 263 = 263 / 5 = **52,6 K**.\n\n**3. Some:** T₂ = 263 + 52,6 = **315,6 K ≈ 316 K** (cerca de 43 °C, compatível com a grade quente atrás de uma geladeira).\n\nResposta **B**.",
   "distratores": {
    "A": "658 K seria quase 385 °C, absurdo para a parte de trás de um freezer, e mais que o **dobro** do valor certo (316 K). Não corresponde a um erro de conta comum com a fórmula do COP.",
-   "C": "261 K é **mais frio** que o próprio lado frio (263 K). O dissipador precisa estar mais quente para liberar calor ao ambiente.",
+   "C": "261 K é esse mesmo −12 do erro da alternativa E, agora convertido (−12 + 273): o erro foi não passar T₁ para kelvin **antes** da conta. E 261 K é mais frio que o próprio lado frio (263 K); o dissipador precisa estar mais quente para liberar calor.",
    "D": "53 K é só a **diferença** T₂ − T₁. Faltou somar T₁ de volta.",
-   "E": "Temperatura negativa em kelvin não existe: 0 K é o zero absoluto."
+   "E": "−12 K sai de usar T₁ = −10 **sem converter para kelvin**: T₂ = −10 + (−10 ÷ 5) = −12. Além disso, temperatura negativa em kelvin não existe: 0 K é o zero absoluto."
   },
   "dica": "Em termodinâmica, **toda temperatura em fórmula vai em kelvin** (some 273). E faça o teste de realidade: o resultado faz sentido?",
   "recursos": [
@@ -4035,7 +4035,7 @@
   "correta": "**Mínimo (proteína):** aumentar 80% = multiplicar por 1,8. A quantidade de alimento também é multiplicada por 1,8: 60 × 1,8 = **108 g** (proteína 9% × 1,8 = 16,2% do VD).\n\n**Máximo (sódio):** 36% / 12% = 3 porções → 60 × 3 = **180 g**.\n\nResposta **E**.",
   "distratores": {
    "A": "48,0 e 89,0 vêm de **somar porcentagens** como se fossem gramas: 12 + 36 = 48 e 9 + 80 = 89. Além disso, 48 g daria **menos** proteína do que ela já ingere.",
-   "B": "74,4 e 102,6 não saem das proporções corretas.",
+   "B": "74,4 e 102,6 saem de **subtrair porcentagens**: 60 × (1 + 0,36 − 0,12) = 74,4 e 60 × (1 + 0,80 − 0,09) = 102,6. Porcentagens do V.D. não se somam nem se subtraem assim; o certo é ver **quantas vezes** a porção precisa crescer.",
    "C": "81,6 e 108,0 usam o 108 como máximo, mas ele é o **mínimo** (vem da proteína).",
    "D": "88,8 e 113,4 vêm de somar porcentagens e usá-las como aumento sobre 60 g: 60 × 1,48 (12% + 36%) e 60 × 1,89 (9% + 80%). O certo é **multiplicar**: 60 × 1,8 = 108 e 60 × 36/12 = 180."
   },
@@ -4728,7 +4728,7 @@
    "A": "1 498 ≈ 1 400 × 1,07: usa o **menor** aumento (2011→2012), não o maior.",
    "B": "1 600 = 1 400 + 200: repete o maior aumento em **reais** (de 1 100 para 1 300), não em porcentagem.",
    "D": "2 087 = 1 400 + 687: soma a 1 400 todo o crescimento **de 2007 a 2012** (1 400 − 713 = 687), em reais. A questão pede o maior aumento **percentual entre dois anos seguidos**.",
-   "E": "2 744 ≈ 1 400 × 1,96: quase dobra o valor, muito acima de qualquer aumento anual do período."
+   "E": "2 744 ≈ 1 400 × 1,96: aplica o crescimento **acumulado de 2007 a 2012** (1 400 ÷ 713 ≈ 1,96, quase dobrou) como se fosse de um ano só. A questão pede o maior aumento **entre dois anos seguidos** (≈ 20%)."
   },
   "dica": "\"Maior aumento **percentual**\" ≠ \"maior aumento em **valor**\". Divida cada ano pelo anterior e compare os fatores.",
   "recursos": [
