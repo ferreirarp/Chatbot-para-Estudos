@@ -3820,9 +3820,9 @@
   "enunciado": "Um vilarejo de **75 moradores** usa um reservatório **cilíndrico** de **raio 5 m**. Cada morador gasta em média **200 L por dia**. Depois de 20 dias de festa, o nível da água estava em **1,5 m**, e faltam **10 dias** até o próximo abastecimento. Use π = 3.\n\nA pergunta: quanto cada morador precisa economizar por dia, no mínimo, para a água durar os 10 dias?",
   "correta": "**1. Água que sobrou:** V = π·r²·h = 3 × 25 × 1,5 = **112,5 m³ = 112.500 L** (1 m³ = 1.000 L).\n\n**2. Quanto cada um pode gastar por dia:** 112.500 ÷ (75 pessoas × 10 dias) = **150 L** por pessoa por dia.\n\n**3. Economia:** 200 − 150 = **50 L** por pessoa por dia. Resposta **A**.",
   "distratores": {
-   "B": "Não identificamos um erro comum que leve a 60 L. Com essa economia, cada morador gastaria 140 L/dia, o que é possível mas não é o **mínimo** pedido: 50 L já bastam.",
+   "B": "60 L sai de usar 2πr·h (contorno × altura) no lugar de πr²·h: 2 × 3 × 5 × 1,5 = 45 m³ = 45.000 L; 45.000 ÷ (75 × 10) = 60 L. E ainda é o consumo **permitido**, não a economia: são dois erros juntos.",
    "C": "Não identificamos a origem de 80 L. Economizar 80 L também \"funciona\", mas não é o mínimo.",
-   "D": "Não identificamos a origem de 140 L; seria uma economia muito maior que a necessária (sobraria só 60 L por pessoa por dia).",
+   "D": "140 L sai do mesmo volume errado, calculado com 2πr·h em vez de πr²·h: 2 × 3 × 5 × 1,5 = 45 m³ = 45.000 L → 45.000 ÷ 750 = 60 L por pessoa por dia → economia de 200 − 60 = 140 L.",
    "E": "150 L é quanto cada morador **pode gastar** por dia, não quanto deve **economizar**."
   },
   "dica": "Leia o que é pedido: **economia** = consumo normal − consumo possível. E converta m³ em litros (× 1.000).",
@@ -3863,7 +3863,7 @@
    }
   ],
   "professor": {
-   "analise": "**Objetivo:** usar o volume do cilindro para avaliar uma medida de racionamento.\n\n**O que facilita:** π = 3 e números redondos.\n\n**O que dificulta:** muitos dados (20 dias de festa, consumo médio) e a conversão de unidades; quem para no consumo permitido marca E (conferido). Para B, C e D não encontramos um erro de conta que gere esses valores.\n\n**Dados do INEP:** H14 (avaliar proposta de intervenção na realidade usando conhecimentos geométricos); difícil.",
+   "analise": "**Objetivo:** usar o volume do cilindro para avaliar uma medida de racionamento.\n\n**O que facilita:** π = 3 e números redondos.\n\n**O que dificulta:** muitos dados (20 dias de festa, consumo médio) e a conversão de unidades; quem para no consumo permitido marca E (conferido). Quem usa 2πr·h no lugar de πr²·h acha 45 m³ e cai em D (economia de 140 L) ou, parando no consumo permitido, em B (60 L), ambos conferidos. Para C não encontramos um erro de conta que gere 80 L.\n\n**Dados do INEP:** H14 (avaliar proposta de intervenção na realidade usando conhecimentos geométricos); difícil.",
    "em_sala": "Peça que os alunos calculem o consumo de água da própria casa pela conta de água (em m³) e comparem com os 200 L/pessoa/dia da questão. Discuta medidas reais de economia.",
    "atualidades": "Abastecimento por caminhão-pipa ainda é realidade em muitas comunidades do semiárido brasileiro; programas de cisternas buscam reduzir essa dependência.",
    "recursos": [
@@ -4818,7 +4818,7 @@
    "B": "Não identificamos uma leitura que leve a 8 min; os únicos trechos com sinal zero somam 2 + 4.",
    "C": "10 min sai de considerar o intervalo inteiro de 10 a 20 min, ignorando que o sinal voltou entre 12 e 16 min (pico aos 14 min).",
    "D": "Não identificamos a origem de 14 min; é mais que o dobro do tempo sem sinal.",
-   "E": "24 min não corresponde a trechos com sinal zero; o gráfico mostra sinal positivo na maior parte da caminhada."
+   "E": "24 min é o tempo **com** sinal (30 − 6), o complemento do que foi pedido."
   },
   "dica": "Procure os trechos em que o gráfico fica **em cima do eixo horizontal** e meça só a duração deles.",
   "recursos": [
@@ -4877,7 +4877,7 @@
    "A": "10% corresponderia a um único estudante; há dois que cumprem as duas condições.",
    "C": "Não identificamos uma contagem que leve a 30%; nem incluindo os que estão exatamente na média de altura o resultado seria 30% (daria 40%).",
    "D": "50% é a porcentagem de estudantes com massa abaixo da média; ignora a condição da altura.",
-   "E": "Não identificamos a origem de 70%; é bem mais que o total de estudantes com massa abaixo da média (50%)."
+   "E": "70% sai de trocar o \"e\" por \"ou\": contar quem tem massa abaixo da média **ou** altura acima dela (os 5 leves mais os 2 pesados e altos, de 105 kg/1,75 m e 120 kg/1,70 m) = 7 de 10."
   },
   "dica": "\"E\" = as duas condições **ao mesmo tempo**. Desenhe uma linha vertical em 80 kg e uma horizontal em 1,65 m e conte os pontos no quadrante certo.",
   "recursos": [
@@ -5602,7 +5602,7 @@
    "B": "(8,0 ; 8,5) contém 8,33%, que sai de usar as **6.000 folhas** do bimestre passado: 60 pacotes = R$ 240; (240 − 220) ÷ 240.",
    "C": "(11,5 ; 12,5) contém 12, que é a diferença em **reais** (R$ 12) lida como se fosse porcentagem.",
    "D": "(19,5 ; 20,5) contém 20, que é a diferença em reais com as 6.000 folhas (R$ 240 − R$ 220) lida como porcentagem.",
-   "E": "Não identificamos um erro que caia em (3,5 ; 4,0). Com 57,5 pacotes (meio pacote, que não existe) o desconto seria ≈ 4,35%, fora desse intervalo."
+   "E": "(3,5 ; 4,0) contém ≈ 3,51%, que sai de arredondar para **baixo** (57 pacotes = R$ 228): (228 − 220) ÷ 228. Mas 57 pacotes são só 5.700 folhas, menos que as 5.750 necessárias."
   },
   "dica": "Desconto percentual = (preço − limite) ÷ **preço original**. E arredonde o número de pacotes **para cima**.",
   "recursos": [
@@ -5648,7 +5648,7 @@
    }
   ],
   "professor": {
-   "analise": "**Objetivo:** encadear proporção, arredondamento e porcentagem de desconto.\n\n**O que facilita:** números simples.\n\n**O que dificulta:** lembrar do pacote fechado (58, não 57,5) e calcular o desconto sobre o preço original. B, C e D saem de erros conferidos.\n\n**Dados do INEP:** H18 (avaliar propostas de intervenção na realidade envolvendo variação de grandezas); dificuldade mediana.",
+   "analise": "**Objetivo:** encadear proporção, arredondamento e porcentagem de desconto.\n\n**O que facilita:** números simples.\n\n**O que dificulta:** lembrar do pacote fechado (58, não 57,5) e calcular o desconto sobre o preço original. B, C, D e E saem de erros conferidos (E: arredondar para 57 pacotes).\n\n**Dados do INEP:** H18 (avaliar propostas de intervenção na realidade envolvendo variação de grandezas); dificuldade mediana.",
    "em_sala": "Simule uma negociação: os alunos fazem o papel do fornecedor e da diretora e precisam justificar o desconto com contas. Depois discuta \"desconto de R$ 12\" × \"desconto de 5%\".",
    "atualidades": "Escolas públicas compram material com recursos limitados e precisam pesquisar preços; em compras maiores, fornecedores costumam oferecer descontos por volume.",
    "recursos": [
@@ -6125,7 +6125,7 @@
   "distratores": {
    "A": "Não identificamos um erro comum que leve a R$ 4,68. Com v = 0,52, a segunda condição daria a = 1,09, e o total seria 18 × 1,09 + 4,68 ≈ R$ 24,30, longe de R$ 32,40.",
    "C": "Não identificamos a origem de R$ 9,30; ele não satisfaz o sistema.",
-   "D": "R$ 10,50 sai de ler a 2ª condição como a = v + 0,05 (esquecendo que a diferença é igual ao **próprio preço vermelho** mais 5 centavos): 27v + 0,90 = 32,40 → v ≈ 1,17 → cartela ≈ 10,50.",
+   "D": "R$ 10,50 sai de ler a 2ª condição como a = v + 0,05 (esquecendo que a diferença é igual ao **próprio preço vermelho** mais 5 centavos): 18(v + 0,05) + 9v = 32,40 → 27v = 31,50 → v ≈ 1,167 → cartela = 9v = 31,50 ÷ 3 = **10,50**.",
    "E": "Não identificamos a origem de R$ 10,65; também não satisfaz as duas condições."
   },
   "dica": "Traduza frase por frase: \"azul menos vermelho\" = a − v; \"é igual a\" = \"=\"; \"vermelho mais cinco centavos\" = v + 0,05. Depois substitua.",
@@ -6166,7 +6166,7 @@
    }
   ],
   "professor": {
-   "analise": "**Objetivo:** montar e resolver um sistema linear a partir de um texto.\n\n**O que facilita:** as contas finais são simples.\n\n**O que dificulta:** traduzir a segunda condição (\"a − v = v + 0,05\"); quem simplifica para \"a = v + 0,05\" chega a D (conferido) e não acha resposta exata.\n\n**Dados do INEP:** H21 (resolver situação-problema cuja modelagem envolva conhecimentos algébricos); dificuldade mediana.",
+   "analise": "**Objetivo:** montar e resolver um sistema linear a partir de um texto.\n\n**O que facilita:** as contas finais são simples.\n\n**O que dificulta:** traduzir a segunda condição (\"a − v = v + 0,05\"); quem simplifica para \"a = v + 0,05\" chega exatamente a D (conferido: 9v = 31,50 ÷ 3 = 10,50), embora o preço do tíquete, ≈ R$ 1,167, nem dê um valor exato em centavos.\n\n**Dados do INEP:** H21 (resolver situação-problema cuja modelagem envolva conhecimentos algébricos); dificuldade mediana.",
    "em_sala": "Peça que os alunos sempre **confiram** a solução substituindo nas duas equações. Depois proponha que inventem um problema com a mesma estrutura (dois produtos, total e uma relação entre os preços).",
    "atualidades": "Bilhetes de transporte vendidos em pacotes com desconto são comuns em metrôs e trens; comparar o preço unitário em cada opção é uma aplicação direta de equações.",
    "recursos": [
