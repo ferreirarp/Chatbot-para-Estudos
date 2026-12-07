@@ -163,6 +163,16 @@ def pares_theta_nota(sigla: str, codigos: list[str], por_prova: dict, participan
         linhas = sorted(
             (r for k, r in por_prova[cod].items() if "-" not in k or k.endswith(f"-{lingua}")),
             key=lambda r: int(r["CO_POSICAO"]))
+        if sigla == "LC" and len(resp) == len(por_prova[cod]) and len(linhas) != len(resp):
+            # 2021: o vetor traz as duas línguas (inglês 1-5, espanhol 1-5, e
+            # depois as comuns), com "99999" na que o candidato não escolheu
+            ordem = {"": 1, "ingles": 0, "espanhol": 1}
+            todas = sorted(por_prova[cod].items(), key=lambda kv: (
+                int(kv[1]["CO_POSICAO"]) > 5, ordem.get(kv[0].split("-")[1] if "-" in kv[0] else "", 1),
+                int(kv[1]["CO_POSICAO"])))
+            pares_lr = [(r, resp[i]) for i, (k, r) in enumerate(todas)
+                        if "-" not in k or k.endswith(f"-{lingua}")]
+            linhas, resp = [r for r, _ in pares_lr], "".join(x for _, x in pares_lr)
         if len(linhas) != len(resp):
             continue  # formato do vetor de respostas diferente do esperado
         usar = [(r, resp[i]) for i, r in enumerate(linhas)
