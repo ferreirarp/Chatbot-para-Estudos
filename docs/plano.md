@@ -30,14 +30,20 @@ sessões em paralelo seguindo `docs/comentarios_enem.md`.
 - **Revisão humana:** todas estão `revisado: false`. Prioridade para revisar:
   2025 reaplicação 2º dia (54 fichas sem resolução publicada para conferir) e
   2025 Belém (poucas resoluções publicadas).
-- **A fazer:** 2023 e 2024 (mesmo procedimento); a taxonomia não tem tópico
-  para "sistemas lineares" nem "sensoriamento remoto" (as sessões usaram o
-  mais próximo).
+- Feito (07/12/2026): 2023 e 2024 (740 fichas; 1763 no total). Revisão por
+  amostra (72 fichas: 3 erros), links e fatos de atualidades conferidos por
+  busca (7 corrigidos), e revisão em Python de todos os distratores com
+  números das 4 provas do 2º dia de 2023/2024 (~950 textos, ~44 corrigidos,
+  nenhum gabarito divergente).
+- **A fazer:** a taxonomia não tem tópico para "sistemas lineares" nem
+  "sensoriamento remoto" (as sessões usaram o mais próximo).
 - **Custo real:** o limite de 5 h de uso acabou duas vezes com 8 sessões em
   paralelo; os créditos diários do Firecrawl acabaram no 2º lote, e o resto
   foi feito com WebSearch.
 
 ## 3. Classificação definitiva
+Feito (07/12/2026): todas as questões do ENEM no banco têm classificação
+vinda da ficha (nenhuma provisória). Texto antigo:
 A classificação atual veio dos rótulos antigos e é provisória: tópico
 aproximado, sem subtópico. A definitiva chega com a ficha de comentários de
 cada questão (item 2). Se os comentários forem adiados por muito tempo, dá
@@ -58,6 +64,9 @@ os microdados trazem `ITENS_PROVA` no mesmo formato.
   - 2023 regular Q135 e Q129;
   - 2025 regular Q107 (texto dentro do recorte);
   - imagem "como está na prova" desalinhada em 2025 Q138 e 2026 Q180;
+  - texto que vem errado do próprio PDF (não corrigido de propósito):
+    "UM/ESA" em 2023 reaplicação D1 Q64; "anemocoria" em 2024 reaplicação
+    D2 Q131 (a ficha explica que é anemofilia);
   - alternativas com linhas trocadas pelo fio entre colunas: corrigido no
     extrator em 07/12/2026 (10 questões de 2025/2026 reextraídas);
   - ordem do "e" em listas de frações (corrigida à mão em 2025
