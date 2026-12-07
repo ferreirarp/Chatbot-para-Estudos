@@ -2604,5 +2604,871 @@
    "https://poliedroresolve.sistemapoliedro.com.br/vestibulares/enem/2024/enem-dia-2-10-11-2024-dia-2-azul/questao-120-geral-dia-2-azul-enem-2024",
    "https://aprovatotal.com.br/?p=54486"
   ]
+ },
+ "121": {
+  "enunciado": "Na tirinha, Calvin solta o balanço achando que continuaria \"em órbita\", mas cai e bate no chão de costas, ainda se deslocando para o lado (a figura mostra que ele chega com velocidade para baixo **e** na horizontal, para a esquerda).\n\nA pergunta: qual vetor representa a **força resultante que o chão faz** sobre Calvin no instante do contato?",
+  "correta": "O chão faz duas forças sobre quem o toca:\n- a **normal**, perpendicular ao chão, **para cima** (impede Calvin de atravessar o solo);\n- o **atrito**, paralelo ao chão, **contrário ao deslizamento**. Como Calvin chega se movendo para a **esquerda**, o atrito aponta para a **direita**.\n\nSomando uma força para cima com uma para a direita, a resultante aponta **para cima e para a direita**, inclinada. É o vetor da alternativa **A**.",
+  "distratores": {
+   "B": "Um vetor horizontal para a esquerda teria o sentido do próprio movimento de Calvin. O atrito faz o contrário, e ainda faltaria a normal.",
+   "C": "Para cima e para a esquerda combina a normal com um \"atrito\" no sentido do movimento, o que está errado: o atrito se opõe ao deslizamento.",
+   "D": "Vertical para cima é só a normal. Ela existe, mas o chão também atrita com Calvin, que chega deslizando na horizontal.",
+   "E": "Horizontal para a direita é só o atrito. Falta a normal, que é a força principal no impacto."
+  },
+  "dica": "Força de **contato** de uma superfície = **normal** (perpendicular) + **atrito** (paralelo, contra o deslizamento). Desenhe as duas e some.",
+  "recursos": [
+   {
+    "titulo": "Força normal",
+    "url": "https://pt.wikipedia.org/wiki/For%C3%A7a_normal",
+    "tipo": "wikipedia",
+    "trecho": "correta"
+   },
+   {
+    "titulo": "Atrito",
+    "url": "https://pt.wikipedia.org/wiki/Atrito",
+    "tipo": "wikipedia",
+    "trecho": "C"
+   },
+   {
+    "titulo": "Questão 121: resolução (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2024/segundo-dia/na-tirinha-calvin-se-divertia-em-um-balanco-antes-de-soltar-se-dele-e-cair-ao-chao-em-sua-fala/",
+    "tipo": "comentario",
+    "trecho": "analise",
+    "credito": "Descomplica"
+   },
+   {
+    "titulo": "Questão 121: resolução (Poliedro Resolve)",
+    "url": "https://poliedroresolve.sistemapoliedro.com.br/vestibulares/enem/2024/enem-dia-2-10-11-2024-dia-2-azul/questao-121-geral-dia-2-azul-enem-2024",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Poliedro"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Física",
+    "conteudo": "O movimento, o equilíbrio e a descoberta de leis físicas",
+    "topico": "Força de atrito, força peso, força normal de contato e tração",
+    "subtopico": "Força de contato do chão: soma de normal e atrito"
+   },
+   {
+    "disciplina": "Física",
+    "conteudo": "O movimento, o equilíbrio e a descoberta de leis físicas",
+    "topico": "Diagramas de forças",
+    "subtopico": "Resultante vetorial de duas forças perpendiculares"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** identificar as componentes da força de contato (normal e atrito) e a direção da resultante.\n\n**O que facilita:** as alternativas são só cinco direções; a normal para cima elimina B e E rapidamente.\n\n**O que dificulta:** é preciso ler na tirinha o sentido do movimento horizontal de Calvin e lembrar que o atrito se opõe a ele. Quem marca D esquece o atrito; quem marca C põe o atrito a favor do movimento.\n\n**Dados do INEP:** H20 (caracterizar causas ou efeitos dos movimentos de partículas, substâncias, objetos ou corpos celestes); dificuldade muito alta (nota 693).",
+   "em_sala": "Peça que um aluno deslize a mão sobre a mesa enquanto aperta para baixo: ele sente a mesa empurrar para cima e \"segurar\" o deslizamento. Desenhe os dois vetores e a resultante; depois aplique à aterrissagem de um salto em distância.",
+   "atualidades": "Tênis de corrida e pisos de quadras são projetados para controlar o atrito: atrito de menos faz escorregar, atrito demais aumenta o risco de torções.",
+   "recursos": [
+    {
+     "titulo": "Força normal",
+     "url": "https://pt.wikipedia.org/wiki/For%C3%A7a_normal",
+     "tipo": "wikipedia"
+    },
+    {
+     "titulo": "Atrito",
+     "url": "https://pt.wikipedia.org/wiki/Atrito",
+     "tipo": "wikipedia"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2024/segundo-dia/na-tirinha-calvin-se-divertia-em-um-balanco-antes-de-soltar-se-dele-e-cair-ao-chao-em-sua-fala/",
+   "https://poliedroresolve.sistemapoliedro.com.br/vestibulares/enem/2024/enem-dia-2-10-11-2024-dia-2-azul/questao-121-geral-dia-2-azul-enem-2024",
+   "https://aprovatotal.com.br/?p=54486"
+  ]
+ },
+ "122": {
+  "enunciado": "Na tirinha, esquimós (inuítes) compraram uma **geladeira** para ter gelo dentro do **iglu**, uma casa feita de neve e blocos de gelo, em uma das regiões mais frias do planeta. As crianças usam os cubos para brincar de construir \"iglus\".\n\nA pergunta: por que a geladeira é necessária para fazer gelo, se a casa é de gelo?",
+  "correta": "O iglu é construído justamente para **proteger do frio**: a neve compactada é um bom isolante térmico e segura o calor do corpo das pessoas e de lamparinas. Por isso, a temperatura **dentro** do iglu fica bem mais alta que a de fora, e pode ficar **acima de 0 °C**, a temperatura de solidificação da água (à pressão normal).\n\nSe o ar interno está acima de 0 °C, a água ali não congela. Para fazer gelo é preciso um lugar mais frio: a geladeira (o congelador). Resposta **A**.",
+  "distratores": {
+   "B": "A umidade do ar não impede a água de congelar; o que decide é a temperatura estar abaixo de 0 °C.",
+   "C": "O ar parado é isolante, mas isso não \"segura\" o calor da água de forma a impedir o congelamento: se o ambiente estivesse abaixo de 0 °C, a água perderia calor e congelaria, só que mais devagar.",
+   "D": "A temperatura interna não é perfeitamente uniforme, e a falta de convecção também não impediria o congelamento. O ponto é que o interior está mais quente que 0 °C.",
+   "E": "A pressão dentro do iglu é praticamente a pressão atmosférica. Não é baixa a ponto de mudar a solidificação da água."
+  },
+  "dica": "Água congela quando o ambiente está **abaixo de 0 °C** (à pressão normal). Abrigo isolante existe para deixar o interior **mais quente** que o exterior.",
+  "recursos": [
+   {
+    "titulo": "Ártico (inclui a neve como isolante térmico)",
+    "url": "https://pt.wikipedia.org/wiki/%C3%81rtico",
+    "tipo": "wikipedia",
+    "trecho": "correta"
+   },
+   {
+    "titulo": "Calor latente (mudança de estado)",
+    "url": "https://pt.wikipedia.org/wiki/Calor_latente",
+    "tipo": "wikipedia",
+    "trecho": "dica"
+   },
+   {
+    "titulo": "Questão 122: resolução (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2024/segundo-dia/tirinha-ilustra-esquimos-dentro-de-um-iglu-habitacao-de-formato-hemisferico-construida-durante/",
+    "tipo": "comentario",
+    "trecho": "analise",
+    "credito": "Descomplica"
+   },
+   {
+    "titulo": "Questão 122: resolução (Poliedro Resolve)",
+    "url": "https://poliedroresolve.sistemapoliedro.com.br/vestibulares/enem/2024/enem-dia-2-10-11-2024-dia-2-azul/questao-122-geral-dia-2-azul-enem-2024",
+    "tipo": "comentario",
+    "trecho": "E",
+    "credito": "Poliedro"
+   },
+   {
+    "titulo": "Questão 122: gabarito comentado (QConcursos)",
+    "url": "https://www.qconcursos.com/questoes-do-enem/questoes/5ec4f078-d8",
+    "tipo": "comentario",
+    "trecho": "C",
+    "credito": "QConcursos"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Física",
+    "conteudo": "O calor e os fenômenos térmicos",
+    "topico": "Mudanças de estado físico e calor latente de transformação",
+    "subtopico": "Solidificação da água só abaixo de 0 °C"
+   },
+   {
+    "disciplina": "Física",
+    "conteudo": "O calor e os fenômenos térmicos",
+    "topico": "Transferência de calor e equilíbrio térmico",
+    "subtopico": "Isolamento térmico do iglu mantém o interior mais quente que o exterior"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** relacionar isolamento térmico, temperatura interna de um abrigo e condição de solidificação da água.\n\n**O que facilita:** a ideia de que o iglu \"esquenta\" por dentro é intuitiva.\n\n**O que dificulta:** o humor da tirinha cria a falsa ideia de que \"dentro de uma casa de gelo tudo congela\". A alternativa C mistura um fato verdadeiro (ar isolante) com uma conclusão errada.\n\n**Dados do INEP:** H23 (avaliar possibilidades de geração, uso ou transformação de energia em ambientes específicos, considerando implicações éticas, ambientais, sociais e/ou econômicas); dificuldade mediana (nota 602).",
+   "em_sala": "Compare duas garrafas de água quente: uma enrolada em jornal (ou dentro de isopor) e outra exposta. Meça a temperatura depois de 30 minutos. Associe ao iglu: o isolante não \"produz\" calor, ele reduz a troca com o ambiente.",
+   "atualidades": "Abrigos de neve ainda são usados por montanhistas e povos do Ártico em emergências; a mesma ideia de isolamento térmico orienta projetos de casas eficientes, que gastam menos energia com aquecimento ou refrigeração.",
+   "recursos": [
+    {
+     "titulo": "Ártico (inclui a neve como isolante térmico)",
+     "url": "https://pt.wikipedia.org/wiki/%C3%81rtico",
+     "tipo": "wikipedia"
+    },
+    {
+     "titulo": "Calor latente (mudança de estado)",
+     "url": "https://pt.wikipedia.org/wiki/Calor_latente",
+     "tipo": "wikipedia"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2024/segundo-dia/tirinha-ilustra-esquimos-dentro-de-um-iglu-habitacao-de-formato-hemisferico-construida-durante/",
+   "https://poliedroresolve.sistemapoliedro.com.br/vestibulares/enem/2024/enem-dia-2-10-11-2024-dia-2-azul/questao-122-geral-dia-2-azul-enem-2024",
+   "https://www.qconcursos.com/questoes-do-enem/questoes/5ec4f078-d8"
+  ]
+ },
+ "123": {
+  "enunciado": "Duas substâncias de defesa das plantas são usadas como pesticidas naturais:\n- **composto 1**: um anel benzênico com –COOH e –OH ligado direto ao anel (é o ácido salicílico);\n- **composto 2**: um anel de cinco carbonos com C=O, uma cadeia com dupla ligação C=C e um grupo –CH₂–COOH (é o ácido jasmônico).\n\nA pergunta: qual função orgânica é **comum** aos dois?",
+  "correta": "Liste os grupos de cada um:\n- **Composto 1:** **carboxila (–COOH)** → ácido carboxílico; –OH preso ao anel aromático → **fenol**.\n- **Composto 2:** C=O no anel, entre dois carbonos → **cetona**; C=C na cadeia → **alceno**; **–COOH** → ácido carboxílico.\n\nO único grupo que aparece nos **dois** é a carboxila: **ácido carboxílico**. Resposta **A**.",
+  "distratores": {
+   "B": "A cetona (C=O entre dois carbonos) só aparece no composto 2.",
+   "C": "A dupla C=C da cadeia (alceno) só aparece no composto 2. As \"duplas\" do anel benzênico do composto 1 fazem parte de um sistema aromático, que não é classificado como alceno.",
+   "D": "Não há álcool em nenhum dos dois: no composto 1 o –OH está no anel aromático (fenol), e o –OH da carboxila pertence ao grupo –COOH.",
+   "E": "Fenol só existe no composto 1 (–OH ligado direto ao anel aromático). O composto 2 não tem anel aromático."
+  },
+  "dica": "Ao procurar grupos funcionais, **não separe o –OH do –COOH**: a carboxila é um grupo só. Depois faça uma lista por composto e procure o que se repete.",
+  "recursos": [
+   {
+    "titulo": "Ácido orgânico (grupo carboxila)",
+    "url": "https://pt.wikipedia.org/wiki/%C3%81cidos_org%C3%A2nicos",
+    "tipo": "wikipedia",
+    "trecho": "correta"
+   },
+   {
+    "titulo": "Ácido salicílico (hormônio de defesa das plantas)",
+    "url": "https://pt.wikipedia.org/wiki/%C3%81cido_salic%C3%ADlico",
+    "tipo": "wikipedia",
+    "trecho": "enunciado"
+   },
+   {
+    "titulo": "Fitormônio (inclui o ácido jasmônico)",
+    "url": "https://pt.wikipedia.org/wiki/Fitormona",
+    "tipo": "wikipedia",
+    "trecho": "enunciado"
+   },
+   {
+    "titulo": "Questão 123: resolução (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2024/segundo-dia/os-pesticidas-naturais-vem-sendo-utilizados-no-controle-de-pragas-e-doencas-agricolas-como/",
+    "tipo": "comentario",
+    "trecho": "analise",
+    "credito": "Descomplica"
+   },
+   {
+    "titulo": "Questão 123: resolução (Poliedro Resolve)",
+    "url": "https://poliedroresolve.sistemapoliedro.com.br/vestibulares/enem/2024/enem-dia-2-10-11-2024-dia-2-azul/questao-123-geral-dia-2-azul-enem-2024",
+    "tipo": "comentario",
+    "trecho": "E",
+    "credito": "Poliedro"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Química",
+    "conteudo": "Compostos de Carbono",
+    "topico": "Principais funções orgânicas",
+    "subtopico": "Identificação de ácido carboxílico, fenol, cetona e alceno em pesticidas naturais"
+   },
+   {
+    "disciplina": "Química",
+    "conteudo": "Relações da Química com as Tecnologias, a Sociedade e o Meio Ambiente",
+    "topico": "Química na agricultura e na saúde",
+    "subtopico": "Hormônios vegetais de defesa como pesticidas naturais"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** reconhecer funções orgânicas em estruturas reais e achar a comum.\n\n**O que facilita:** os dois compostos mostram o –COOH de forma clara.\n\n**O que dificulta:** o fenol do composto 1 chama atenção e o –OH da carboxila confunde quem separa os átomos do grupo (D e E).\n\n**Dados do INEP:** H24 (utilizar códigos e nomenclatura da química para caracterizar materiais, substâncias ou transformações químicas); dificuldade alta (nota 626).",
+   "em_sala": "Projete as duas estruturas e peça que os alunos circulem os grupos com cores diferentes (uma cor por função). A carboxila aparece com a mesma cor nos dois. Conte que o composto 1 é \"parente\" da aspirina (ácido acetilsalicílico).",
+   "atualidades": "O ácido salicílico e o ácido jasmônico são hormônios vegetais de defesa; pesquisas buscam usá-los (ou induzir sua produção) para reduzir o uso de agrotóxicos sintéticos.",
+   "recursos": [
+    {
+     "titulo": "Ácido orgânico (grupo carboxila)",
+     "url": "https://pt.wikipedia.org/wiki/%C3%81cidos_org%C3%A2nicos",
+     "tipo": "wikipedia"
+    },
+    {
+     "titulo": "Ácido salicílico (hormônio de defesa das plantas)",
+     "url": "https://pt.wikipedia.org/wiki/%C3%81cido_salic%C3%ADlico",
+     "tipo": "wikipedia"
+    },
+    {
+     "titulo": "Fitormônio (inclui o ácido jasmônico)",
+     "url": "https://pt.wikipedia.org/wiki/Fitormona",
+     "tipo": "wikipedia"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2024/segundo-dia/os-pesticidas-naturais-vem-sendo-utilizados-no-controle-de-pragas-e-doencas-agricolas-como/",
+   "https://poliedroresolve.sistemapoliedro.com.br/vestibulares/enem/2024/enem-dia-2-10-11-2024-dia-2-azul/questao-123-geral-dia-2-azul-enem-2024",
+   "https://aprovatotal.com.br/?p=54486"
+  ]
+ },
+ "124": {
+  "enunciado": "Três tipos de bactéria cresceram no **mesmo meio nutritivo**, em tubos de ensaio. O oxigênio do ar entra pela **boca do tubo**, então há mais O₂ em cima e quase nada no fundo. As bactérias (pontinhos) ficaram:\n- **tubo 1:** só no **topo**;\n- **tubo 2:** só no **fundo**;\n- **tubo 3:** **espalhadas** pelo tubo todo, com mais no topo.\n\nA pergunta: como classificar o metabolismo de cada uma?",
+  "correta": "A posição mostra a relação de cada bactéria com o oxigênio:\n- **Tubo 1:** só cresce onde há O₂ → precisa dele → **aeróbio estrito**.\n- **Tubo 2:** só cresce longe do O₂ → o oxigênio a prejudica → **anaeróbio estrito**.\n- **Tubo 3:** cresce com e sem O₂ (mais em cima, onde a respiração aeróbica rende mais energia) → **anaeróbio facultativo**.\n\nSequência: aeróbio estrito, anaeróbio estrito, anaeróbio facultativo. Resposta **C**.",
+  "distratores": {
+   "A": "Chama de facultativo a bactéria do tubo 1, que só cresce no topo, e inverte os tubos 2 e 3.",
+   "B": "Chama de facultativo o tubo 1 e de aeróbio o tubo 2, cujas bactérias estão justamente onde não há oxigênio.",
+   "D": "Inverte os tubos 1 e 2: a do topo (com O₂) seria anaeróbia e a do fundo, aeróbia.",
+   "E": "Acerta o tubo 1, mas inverte 2 e 3: a bactéria do fundo não é facultativa (não cresce onde há O₂), e a espalhada não é anaeróbia estrita."
+  },
+  "dica": "Em tubo de cultura, **topo = oxigênio**. Só no topo → precisa de O₂; só no fundo → O₂ atrapalha; por todo o tubo → vive com ou sem.",
+  "recursos": [
+   {
+    "titulo": "Aeróbio obrigatório",
+    "url": "https://pt.wikipedia.org/wiki/Aer%C3%B3bio_obrigat%C3%B3rio",
+    "tipo": "wikipedia",
+    "trecho": "correta"
+   },
+   {
+    "titulo": "Anaeróbio facultativo (inclui o teste em tubo de tioglicolato)",
+    "url": "https://pt.wikipedia.org/wiki/Anaer%C3%B3bio_facultativo",
+    "tipo": "wikipedia",
+    "trecho": "correta"
+   },
+   {
+    "titulo": "Anaerobiose",
+    "url": "https://pt.wikipedia.org/wiki/Anaerobiose",
+    "tipo": "wikipedia",
+    "trecho": "D"
+   },
+   {
+    "titulo": "Questão 124: resolução (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2024/segundo-dia/em-relacao-ao-metabolismo-energetico-os-microrganismos-presentes-nos-tubos-1-2-e-3-sao/",
+    "tipo": "comentario",
+    "trecho": "analise",
+    "credito": "Descomplica"
+   },
+   {
+    "titulo": "Questão 124: resolução (Poliedro Resolve)",
+    "url": "https://poliedroresolve.sistemapoliedro.com.br/vestibulares/enem/2024/enem-dia-2-10-11-2024-dia-2-azul/questao-124-geral-dia-2-azul-enem-2024",
+    "tipo": "comentario",
+    "trecho": "A",
+    "credito": "Poliedro"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Moléculas, células e tecidos",
+    "topico": "Metabolismo energético: fotossíntese e respiração",
+    "subtopico": "Aeróbios estritos, anaeróbios estritos e facultativos em cultura bacteriana"
+   },
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Identidade dos seres vivos",
+    "topico": "Vírus, procariontes e eucariontes",
+    "subtopico": "Relação das bactérias com o oxigênio"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** interpretar a distribuição de bactérias num tubo em função da disponibilidade de oxigênio.\n\n**O que facilita:** os três padrões são bem distintos.\n\n**O que dificulta:** é preciso saber que o O₂ entra por cima, e as alternativas misturam as mesmas três palavras em ordens diferentes, o que favorece trocas por desatenção.\n\n**Dados do INEP:** H15 (interpretar modelos e experimentos para explicar fenômenos ou processos biológicos em qualquer nível de organização dos sistemas biológicos); dificuldade mediana (nota 581).",
+   "em_sala": "Peça que os alunos montem uma tabela \"onde cresce × o que isso diz sobre o O₂\" antes de olhar as alternativas. Depois relacione com exemplos: fermento de pão (levedura facultativa), bactéria do tétano (anaeróbia estrita, por isso o perigo de ferimentos profundos).",
+   "atualidades": "O bacilo do tétano é anaeróbio estrito e se multiplica em ferimentos profundos e sem oxigênio; por isso a vacina antitetânica é indicada para quem se fere com objetos perfurantes.",
+   "recursos": [
+    {
+     "titulo": "Aeróbio obrigatório",
+     "url": "https://pt.wikipedia.org/wiki/Aer%C3%B3bio_obrigat%C3%B3rio",
+     "tipo": "wikipedia"
+    },
+    {
+     "titulo": "Anaeróbio facultativo (inclui o teste em tubo de tioglicolato)",
+     "url": "https://pt.wikipedia.org/wiki/Anaer%C3%B3bio_facultativo",
+     "tipo": "wikipedia"
+    },
+    {
+     "titulo": "Anaerobiose",
+     "url": "https://pt.wikipedia.org/wiki/Anaerobiose",
+     "tipo": "wikipedia"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2024/segundo-dia/em-relacao-ao-metabolismo-energetico-os-microrganismos-presentes-nos-tubos-1-2-e-3-sao/",
+   "https://poliedroresolve.sistemapoliedro.com.br/vestibulares/enem/2024/enem-dia-2-10-11-2024-dia-2-azul/questao-124-geral-dia-2-azul-enem-2024",
+   "https://aprovatotal.com.br/?p=54486"
+  ]
+ },
+ "125": {
+  "enunciado": "Placas de saída de emergência **brilham no escuro** em amarelo-esverdeado depois de ficarem expostas à luz. O brilho vem do **sulfeto de zinco** (ZnS) com um pouco de prata ou cobre na superfície da placa.\n\nA pergunta: o que causa esse brilho?",
+  "correta": "Quando a luz ambiente atinge a placa, os **elétrons** do material absorvem energia e passam para **níveis de energia mais altos** (ficam excitados). Na fosforescência, eles ficam \"presos\" um tempo nesses estados e vão voltando aos níveis de menor energia aos poucos. A cada volta, a energia é **emitida como luz** de uma cor determinada. É por isso que a placa continua brilhando depois que a luz se apaga.\n\nO brilho é consequência de **transições eletrônicas**. Resposta **C** (é o modelo atômico de Bohr na prática).",
+  "distratores": {
+   "A": "Colisões entre átomos podem gerar calor, mas não explicam um brilho de cor definida que aparece depois da exposição à luz.",
+   "B": "Átomos não têm \"cor\" própria que acenda no escuro; a cor da luz emitida depende da diferença de energia entre os níveis eletrônicos.",
+   "D": "Reações nucleares envolvem o núcleo e liberariam radiação muito mais energética. A placa fosforescente comum não tem material radioativo.",
+   "E": "Reflexão só devolve a luz que chega; no escuro não há luz para refletir, e a placa continua brilhando."
+  },
+  "dica": "Luz emitida com **cor característica** depois de um estímulo (luz, calor, eletricidade) = **elétrons voltando** para níveis de menor energia (salto quântico de Bohr).",
+  "recursos": [
+   {
+    "titulo": "Fosforescência (inclui o sulfeto de zinco)",
+    "url": "https://pt.wikipedia.org/wiki/Fosforesc%C3%AAncia",
+    "tipo": "wikipedia",
+    "trecho": "correta"
+   },
+   {
+    "titulo": "Sulfeto de zinco",
+    "url": "https://pt.wikipedia.org/wiki/Sulfeto_de_zinco",
+    "tipo": "wikipedia",
+    "trecho": "enunciado"
+   },
+   {
+    "titulo": "Luminescência",
+    "url": "https://pt.wikipedia.org/wiki/Luminesc%C3%AAncia",
+    "tipo": "wikipedia",
+    "trecho": "dica"
+   },
+   {
+    "titulo": "Questão 125: resolução (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2024/segundo-dia/placas-que-indicam-saida-de-emergencia-brilham-no-escuro-pois-apresentam-substancias-que/",
+    "tipo": "comentario",
+    "trecho": "analise",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Química",
+    "conteudo": "Transformações Químicas",
+    "topico": "Natureza elétrica da matéria: Modelo Atômico de Thomson, Rutherford, Rutherford-Bohr",
+    "subtopico": "Fosforescência explicada por transições eletrônicas (modelo de Bohr)"
+   },
+   {
+    "disciplina": "Física",
+    "conteudo": "Oscilações, ondas, óptica e radiação",
+    "topico": "Feixes e frentes de ondas",
+    "subtopico": "Emissão de luz por materiais fosforescentes"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** explicar a emissão de luz de materiais fosforescentes pelo modelo de níveis de energia.\n\n**O que facilita:** é aplicação direta do modelo de Bohr, muito cobrado no ENEM (fogos de artifício, teste de chama, letreiros).\n\n**O que dificulta:** reflexão (E) atrai quem não percebe que a placa brilha no escuro; reação nuclear (D) atrai quem associa \"brilhar no escuro\" a radioatividade.\n\n**Dados do INEP:** H22 (compreender fenômenos decorrentes da interação entre a radiação e a matéria em suas manifestações em processos naturais ou tecnológicos, ou em suas implicações biológicas, sociais, econômicas ou ambientais); dificuldade mediana (nota 619).",
+   "em_sala": "Ilumine um adesivo ou brinquedo que brilha no escuro com a lanterna do celular e apague a luz. Depois compare com fluorescência (marca-texto sob luz negra, que para de brilhar assim que a luz se apaga). Explique a diferença pelo tempo que o elétron fica excitado.",
+   "atualidades": "Sinalizações fotoluminescentes de rota de fuga são exigidas pelas normas de segurança contra incêndio dos Corpos de Bombeiros; materiais mais modernos, como o aluminato de estrôncio, brilham por mais tempo que o sulfeto de zinco.",
+   "recursos": [
+    {
+     "titulo": "Fosforescência (inclui o sulfeto de zinco)",
+     "url": "https://pt.wikipedia.org/wiki/Fosforesc%C3%AAncia",
+     "tipo": "wikipedia"
+    },
+    {
+     "titulo": "Sulfeto de zinco",
+     "url": "https://pt.wikipedia.org/wiki/Sulfeto_de_zinco",
+     "tipo": "wikipedia"
+    },
+    {
+     "titulo": "Luminescência",
+     "url": "https://pt.wikipedia.org/wiki/Luminesc%C3%AAncia",
+     "tipo": "wikipedia"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2024/segundo-dia/placas-que-indicam-saida-de-emergencia-brilham-no-escuro-pois-apresentam-substancias-que/",
+   "https://aprovatotal.com.br/?p=54486"
+  ]
+ },
+ "126": {
+  "enunciado": "Algumas vacinas contra a covid-19 usam como antígeno principal a **proteína espícula (spike)** do coronavírus. É ela que se encaixa nos receptores das células humanas, como chave e fechadura, permitindo a entrada do vírus.\n\nA pergunta: nessas vacinas, o que essa proteína provoca no organismo?",
+  "correta": "Na vacina, a proteína spike (ou a instrução para fabricá-la) é apresentada ao sistema imune **sem o vírus inteiro**. O organismo a reconhece como estranha (antígeno) e responde produzindo **anticorpos específicos** contra ela e células de **memória**. Se o vírus verdadeiro aparecer depois, os anticorpos se ligam à spike e impedem que ela se encaixe nas células. Resposta **A**.\n\nIsso é **imunização ativa**: o próprio corpo produz a defesa.",
+  "distratores": {
+   "B": "Imunidade **passiva** é receber anticorpos prontos (soro, leite materno). A vacina gera imunidade **ativa**, porque o organismo fabrica seus anticorpos.",
+   "C": "A memória imunológica vem da multiplicação e diferenciação de linfócitos, não de alteração do genoma da pessoa. A proteína spike não modifica o DNA.",
+   "D": "A proteína da vacina não neutraliza vírus diretamente; quem faz isso são os anticorpos que o corpo produz em resposta a ela.",
+   "E": "A vacina não muda os receptores das células humanas. A proteção vem dos anticorpos que bloqueiam a \"chave\" (spike), não da troca da \"fechadura\"."
+  },
+  "dica": "Vacina = **antígeno** apresentado ao corpo → **anticorpos específicos + memória** (imunidade ativa). Soro = anticorpos prontos (imunidade passiva).",
+  "recursos": [
+   {
+    "titulo": "Vacina (inclui memória imunológica)",
+    "url": "https://pt.wikipedia.org/wiki/Vacina",
+    "tipo": "wikipedia",
+    "trecho": "correta"
+   },
+   {
+    "titulo": "Sistema imunitário",
+    "url": "https://pt.wikipedia.org/wiki/Sistema_imunit%C3%A1rio",
+    "tipo": "wikipedia",
+    "trecho": "dica"
+   },
+   {
+    "titulo": "Vacina de RNA",
+    "url": "https://pt.wikipedia.org/wiki/Vacina_de_RNA",
+    "tipo": "wikipedia",
+    "trecho": "C"
+   },
+   {
+    "titulo": "Questão 126: resolução (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2024/segundo-dia/nessas-vacinas-essa-proteina-viral-induz/",
+    "tipo": "comentario",
+    "trecho": "analise",
+    "credito": "Descomplica"
+   },
+   {
+    "titulo": "Questão 126: resolução (Poliedro Resolve)",
+    "url": "https://poliedroresolve.sistemapoliedro.com.br/vestibulares/enem/2024/enem-dia-2-10-11-2024-dia-2-azul/questao-126-geral-dia-2-azul-enem-2024",
+    "tipo": "comentario",
+    "trecho": "B",
+    "credito": "Poliedro"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Hereditariedade e diversidade da vida",
+    "topico": "Antígenos e anticorpos",
+    "subtopico": "Proteína spike como antígeno vacinal e produção de anticorpos específicos"
+   },
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Qualidade de vida das populações humanas",
+    "topico": "Principais doenças que afetam a população brasileira: caracterização, prevenção e profilaxia",
+    "subtopico": "Vacinas contra a covid-19 e imunização ativa"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** explicar a ação de um antígeno vacinal.\n\n**O que facilita:** o conceito de vacina é muito trabalhado desde a pandemia.\n\n**O que dificulta:** a alternativa C mistura memória imunológica (verdadeira) com alteração genômica (falsa), aproveitando o medo de que vacinas de RNA mudem o DNA. B troca ativa por passiva.\n\n**Dados do INEP:** H11 (reconhecer benefícios, limitações e aspectos éticos da biotecnologia, considerando estruturas e processos biológicos envolvidos em produtos biotecnológicos); dificuldade alta (nota 678).",
+   "em_sala": "Monte o modelo chave-fechadura com massinha: a spike é a chave, o receptor é a fechadura, e o anticorpo é um \"chiclete\" que gruda na chave e impede o encaixe. Use para desmontar a ideia de que a vacina altera as células da pessoa.",
+   "atualidades": "As vacinas contra a covid-19 continuam no calendário do Programa Nacional de Imunizações para grupos prioritários, com doses atualizadas conforme as variantes do vírus.",
+   "recursos": [
+    {
+     "titulo": "Vacina (inclui memória imunológica)",
+     "url": "https://pt.wikipedia.org/wiki/Vacina",
+     "tipo": "wikipedia"
+    },
+    {
+     "titulo": "Sistema imunitário",
+     "url": "https://pt.wikipedia.org/wiki/Sistema_imunit%C3%A1rio",
+     "tipo": "wikipedia"
+    },
+    {
+     "titulo": "Vacina de RNA",
+     "url": "https://pt.wikipedia.org/wiki/Vacina_de_RNA",
+     "tipo": "wikipedia"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2024/segundo-dia/nessas-vacinas-essa-proteina-viral-induz/",
+   "https://poliedroresolve.sistemapoliedro.com.br/vestibulares/enem/2024/enem-dia-2-10-11-2024-dia-2-azul/questao-126-geral-dia-2-azul-enem-2024",
+   "https://aprovatotal.com.br/?p=54486"
+  ]
+ },
+ "127": {
+  "enunciado": "Duas barras metálicas com cargas opostas (A positiva, B negativa) ficam num recipiente com óleo. Farelo de milho jogado no óleo se alinha com o **campo elétrico** e desenha linhas retas e paralelas de A para B.\n\nA pergunta: se um **cilindro metálico oco** for colocado entre as barras, como ficam as linhas de campo?",
+  "correta": "Um condutor dentro de um campo elétrico tem cargas livres que se **redistribuem na superfície** até que o campo **dentro** dele fique **nulo**. É a **blindagem eletrostática** (o princípio da gaiola de Faraday).\n\nConsequências para o desenho:\n- **dentro do cilindro: nenhuma linha** de campo;\n- fora, as linhas se **curvam** para chegar e sair da superfície do cilindro, sempre **perpendiculares** a ela;\n- o sentido continua de A (+) para B (−).\n\nO único esquema assim é o da alternativa **E**.",
+  "distratores": {
+   "A": "Mostra as linhas atravessando o cilindro como se ele não existisse. Num condutor em equilíbrio, o campo interno é nulo.",
+   "B": "Inverte o sentido das linhas (de B para A) e ainda as faz atravessar o cilindro. As linhas saem da carga positiva (A) e chegam à negativa (B).",
+   "C": "Além de inverter o sentido, mostra linhas dentro do cilindro.",
+   "D": "Mantém o sentido certo, mas desenha linhas cruzando por dentro do cilindro (e se cruzando entre si, o que linhas de campo nunca fazem)."
+  },
+  "dica": "Condutor em equilíbrio eletrostático: **campo nulo por dentro**, linhas **perpendiculares** à superfície por fora. Linhas de campo vão do **+** para o **−** e nunca se cruzam.",
+  "recursos": [
+   {
+    "titulo": "Gaiola de Faraday",
+    "url": "https://pt.wikipedia.org/wiki/Gaiola_de_Faraday",
+    "tipo": "wikipedia",
+    "trecho": "correta"
+   },
+   {
+    "titulo": "Blindagem eletromagnética",
+    "url": "https://pt.wikipedia.org/wiki/Blindagem_eletromagn%C3%A9tica",
+    "tipo": "wikipedia",
+    "trecho": "analise"
+   },
+   {
+    "titulo": "Campo elétrico",
+    "url": "https://pt.wikipedia.org/wiki/Campos_el%C3%A9tricos",
+    "tipo": "wikipedia",
+    "trecho": "dica"
+   },
+   {
+    "titulo": "Questão 127: resolução (Poliedro Resolve)",
+    "url": "https://poliedroresolve.sistemapoliedro.com.br/vestibulares/enem/2024/enem-dia-2-10-11-2024-dia-2-azul/questao-127-geral-dia-2-azul-enem-2024",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Poliedro"
+   },
+   {
+    "titulo": "Gabarito comentado do ENEM 2024 (Aprova Total)",
+    "url": "https://aprovatotal.com.br/?p=54486",
+    "tipo": "comentario",
+    "trecho": "analise",
+    "credito": "Aprova Total"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Física",
+    "conteudo": "Fenômenos Elétricos e Magnéticos",
+    "topico": "Blindagem",
+    "subtopico": "Campo elétrico nulo no interior de um condutor oco (gaiola de Faraday)"
+   },
+   {
+    "disciplina": "Física",
+    "conteudo": "Fenômenos Elétricos e Magnéticos",
+    "topico": "Linhas de campo",
+    "subtopico": "Linhas de campo perpendiculares à superfície do condutor e sentido do + para o −"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** aplicar a blindagem eletrostática à forma das linhas de campo.\n\n**O que facilita:** as alternativas B e C saem pelo sentido invertido das linhas.\n\n**O que dificulta:** a imagem A (linhas passando intactas) parece \"natural\" para quem pensa que o metal oco não interfere; D atrai quem imagina o campo \"concentrado\" dentro do metal.\n\n**Fontes:** a página do Poliedro traz a resolução do caderno azul; não encontramos a página do Descomplica desta questão. A resolução foi refeita por dois caminhos (campo interno nulo e linhas perpendiculares à superfície), e os dois levam a E.\n\n**Dados do INEP:** H21 (utilizar leis físicas e (ou) químicas para interpretar processos naturais ou tecnológicos inseridos no contexto da termodinâmica e(ou) do eletromagnetismo); dificuldade mediana (nota 590).",
+   "em_sala": "Embrulhe um celular em papel-alumínio (fechado por todos os lados) e ligue para ele: em muitos casos a ligação não completa. Explique que a blindagem para ondas de rádio funciona pelo mesmo princípio do cilindro da questão.",
+   "atualidades": "Carros e aviões protegem os ocupantes de raios porque a carroceria metálica funciona como gaiola de Faraday; cabos blindados de rede e de áudio usam a mesma ideia contra interferências.",
+   "recursos": [
+    {
+     "titulo": "Gaiola de Faraday",
+     "url": "https://pt.wikipedia.org/wiki/Gaiola_de_Faraday",
+     "tipo": "wikipedia"
+    },
+    {
+     "titulo": "Blindagem eletromagnética",
+     "url": "https://pt.wikipedia.org/wiki/Blindagem_eletromagn%C3%A9tica",
+     "tipo": "wikipedia"
+    },
+    {
+     "titulo": "Campo elétrico",
+     "url": "https://pt.wikipedia.org/wiki/Campos_el%C3%A9tricos",
+     "tipo": "wikipedia"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://poliedroresolve.sistemapoliedro.com.br/vestibulares/enem/2024/enem-dia-2-10-11-2024-dia-2-azul/questao-127-geral-dia-2-azul-enem-2024",
+   "https://aprovatotal.com.br/?p=54486"
+  ]
+ },
+ "128": {
+  "enunciado": "Uma placa solar coberta por uma camada fina de **grafeno** também gera eletricidade **com chuva**. A água da chuva tem íons dissolvidos: cátions (A^m+) e ânions (B^n−). Na figura, os **cátions** ficam junto à superfície do grafeno, onde se acumulam **elétrons**; aparece uma região de **alto potencial** (lado da água) e outra de **baixo potencial** (lado do grafeno).\n\nA pergunta: como o grafeno produz eletricidade nos dias de chuva?",
+  "correta": "Os cátions da água são atraídos pelos elétrons livres do grafeno, e os dois ficam lado a lado, como as placas de um capacitor: uma camada de carga positiva (cátions) e uma de carga negativa (elétrons). Essa separação de cargas cria uma **diferença de potencial**, indicada no esquema (alto e baixo potencial). Uma diferença de potencial é o que faz os elétrons se moverem num circuito, gerando corrente. Resposta **E**.",
+  "distratores": {
+   "A": "Oxidar um cátion seria retirar elétrons dele. O esquema mostra o contrário: o grafeno tem elétrons em excesso que **atraem** os cátions; não há reação de oxidação descrita.",
+   "B": "O grafeno não impede a água de passar; a geração depende justamente do **contato** da água com o grafeno.",
+   "C": "Diminuir a energia de ativação é papel de catalisador. O texto não descreve o grafeno acelerando uma reação, e sim acumulando cargas.",
+   "D": "Os íons não formam um material novo (compósito) com o grafeno; eles só se acumulam na superfície, atraídos eletricamente."
+  },
+  "dica": "Corrente elétrica precisa de **diferença de potencial**, e ddp aparece quando há **separação de cargas** (+ de um lado, − do outro). Procure no esquema onde estão as cargas positivas e negativas.",
+  "recursos": [
+   {
+    "titulo": "Grafeno",
+    "url": "https://pt.wikipedia.org/wiki/Grafeno",
+    "tipo": "wikipedia",
+    "trecho": "enunciado"
+   },
+   {
+    "titulo": "A questão sobre energia solar e grafeno no ENEM (Canal Solar)",
+    "url": "https://canalsolar.com.br/enem-energia-solar-questao-prova/",
+    "tipo": "artigo",
+    "trecho": "analise"
+   },
+   {
+    "titulo": "Questão 128: resolução comentada (Plataforma Assaad)",
+    "url": "https://plataformaassaad.com.br/questao-128-caderno-azul-do-enem-2024/",
+    "tipo": "comentario",
+    "trecho": "A",
+    "credito": "Plataforma Assaad"
+   },
+   {
+    "titulo": "Questão 128: resolução (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2024/segundo-dia/placas-solares-comuns-dependem-de-dias-ensolarados-para-gerar-energia-mas-podemos-gerar/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   },
+   {
+    "titulo": "Questão 128: resolução (Poliedro Resolve)",
+    "url": "https://poliedroresolve.sistemapoliedro.com.br/vestibulares/enem/2024/enem-dia-2-10-11-2024-dia-2-azul/questao-128-geral-dia-2-azul-enem-2024",
+    "tipo": "comentario",
+    "trecho": "C",
+    "credito": "Poliedro"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Física",
+    "conteudo": "Fenômenos Elétricos e Magnéticos",
+    "topico": "Campo elétrico e potencial elétrico",
+    "subtopico": "Diferença de potencial por separação de cargas entre íons da chuva e elétrons do grafeno"
+   },
+   {
+    "disciplina": "Química",
+    "conteudo": "Transformações Químicas e Energia",
+    "topico": "Transformações químicas e energia elétrica",
+    "subtopico": "Geração de eletricidade em interface grafeno/solução iônica"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** interpretar um esquema de separação de cargas e associá-lo à geração de diferença de potencial.\n\n**O que facilita:** a figura indica \"alto\" e \"baixo potencial elétrico\".\n\n**O que dificulta:** o vocabulário (pseudocapacitor, compósito) é estranho ao ensino médio, e a menção a cátions atrai a palavra \"oxida\" (A).\n\n**Observação:** no banco de questões, parte do texto do enunciado está só nas imagens (há uma frase cortada entre as figuras); a ficha foi feita pela imagem da prova.\n\n**Dados do INEP:** H23 (avaliar possibilidades de geração, uso ou transformação de energia em ambientes específicos, considerando implicações éticas, ambientais, sociais e/ou econômicas); dificuldade fácil (nota 544).",
+   "em_sala": "Esfregue um balão no cabelo e aproxime de papel picado: a separação de cargas atrai os pedaços. Relacione com o esquema: cátions de um lado, elétrons do outro, e entre eles uma diferença de potencial capaz de mover cargas.",
+   "atualidades": "A pesquisa citada (2016) propôs células solares que funcionam com sol e chuva; tecnologias com grafeno ainda estão em fase de pesquisa e não são vendidas em larga escala.",
+   "recursos": [
+    {
+     "titulo": "Grafeno",
+     "url": "https://pt.wikipedia.org/wiki/Grafeno",
+     "tipo": "wikipedia"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2024/segundo-dia/placas-solares-comuns-dependem-de-dias-ensolarados-para-gerar-energia-mas-podemos-gerar/",
+   "https://plataformaassaad.com.br/questao-128-caderno-azul-do-enem-2024/",
+   "https://poliedroresolve.sistemapoliedro.com.br/vestibulares/enem/2024/enem-dia-2-10-11-2024-dia-2-azul/questao-128-geral-dia-2-azul-enem-2024",
+   "https://canalsolar.com.br/enem-energia-solar-questao-prova/"
+  ]
+ },
+ "129": {
+  "enunciado": "Uma cafeteira de **700 W** aquece **500 g** de água de **20 °C a 100 °C** em **3 minutos**. O estudante calcula o tempo que a cafeteira levaria **sem perdas** para avaliar a eficiência. Dado: 1 cal (4,2 J) eleva em 1 °C a temperatura de 1 g de água.\n\nA pergunta pedia a eficiência energética calculada pelo estudante.",
+  "correta": "**Questão anulada.** O INEP anulou este item (129 do caderno azul; 124 do verde, 100 do cinza e 102 do amarelo, segundo a imprensa). Questão anulada não conta na nota de ninguém.\n\nO problema aparece quando se fazem as contas:\n- energia para aquecer a água: Q = 500 × 1 × 80 = 40.000 cal = **168.000 J**;\n- energia que a cafeteira fornece em 3 min: E = 700 × 180 = **126.000 J**.\n\nA água recebeu **mais** energia do que a cafeteira forneceu. Sem perdas, a cafeteira levaria 168.000 ÷ 700 = **240 s (4 min)**, mais do que os 3 min medidos. Isso daria eficiência de cerca de **133%**, ou exigiria uma potência de cerca de **933 W**, acima dos 700 W da cafeteira. Nenhum aparelho real tem eficiência acima de 100%: os dados violam a conservação da energia. Foi essa a inconsistência apontada por professores e sites de resolução, e nenhuma alternativa pode ser considerada correta.",
+  "distratores": {
+   "A": "100% seria uma cafeteira sem perdas. Os dados do enunciado indicam mais que 100% (cerca de 133%), o que é impossível; por isso não há resposta correta.",
+   "B": "75% é o que sai da razão invertida: 126.000 ÷ 168.000 = 0,75 (energia fornecida dividida pela energia usada para aquecer a água). Mas eficiência é energia útil ÷ energia fornecida, e essa conta, feita direito, dá 133%.",
+   "C": "Não encontramos uma conta com os dados do enunciado que leve a 60%. Com os números dados, a razão correta é 133% e a invertida é 75%.",
+   "D": "Não encontramos uma conta com os dados do enunciado que leve a 7,5%. O valor é dez vezes menor que a razão invertida (75%), mas não verificamos que erro produziria isso.",
+   "E": "Não encontramos uma conta com os dados do enunciado que leve a 5,1%. Nenhum dos valores de eficiência possíveis com esses dados (133% ou, invertendo, 75%) é dessa ordem."
+  },
+  "dica": "Questão anulada também ensina: **eficiência = energia útil ÷ energia fornecida**, e nunca passa de 100%. Se a conta der mais que isso, desconfie dos dados.",
+  "recursos": [
+   {
+    "titulo": "Inep anula questão de Física do ENEM 2024 (Estratégia Vestibulares)",
+    "url": "https://vestibulares.estrategia.com/portal/noticias/inep-anula-questao-de-fisica-enem-2024/",
+    "tipo": "artigo",
+    "trecho": "correta",
+    "credito": "Estratégia Vestibulares"
+   },
+   {
+    "titulo": "Questão de Física sobre cafeteira elétrica pode ser anulada (Diário do Nordeste)",
+    "url": "https://diariodonordeste.verdesmares.com.br/papo-carreira/enem-2024-questao-de-fisica-sobre-cafeteira-eletrica-pode-ser-anulada-entenda-1.3581520",
+    "tipo": "artigo",
+    "trecho": "analise",
+    "credito": "Diário do Nordeste"
+   },
+   {
+    "titulo": "Professores defendem que questão de Física do ENEM seja anulada (Folha de Pernambuco)",
+    "url": "https://www.folhape.com.br/noticias/enem/371680/",
+    "tipo": "artigo",
+    "trecho": "B",
+    "credito": "Folha de Pernambuco"
+   },
+   {
+    "titulo": "Calor específico",
+    "url": "https://pt.wikipedia.org/wiki/Calor_espec%C3%ADfico",
+    "tipo": "wikipedia",
+    "trecho": "dica"
+   },
+   {
+    "titulo": "Leis da termodinâmica",
+    "url": "https://pt.wikipedia.org/wiki/Leis_da_termodin%C3%A2mica",
+    "tipo": "wikipedia",
+    "trecho": "analise"
+   },
+   {
+    "titulo": "Questão 129: resolução (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2024/segundo-dia/um-estudante-comprou-uma-cafeteira-eletrica-de-700-w-de-potencia-e-com-capacidade-de-05-l-de-agua/",
+    "tipo": "comentario",
+    "trecho": "enunciado",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Física",
+    "conteudo": "O calor e os fenômenos térmicos",
+    "topico": "Capacidade calorífica e calor específico",
+    "subtopico": "Calor sensível para aquecer água numa cafeteira (questão anulada)"
+   },
+   {
+    "disciplina": "Física",
+    "conteudo": "Fenômenos Elétricos e Magnéticos",
+    "topico": "Potência e consumo de energia em dispositivos elétricos",
+    "subtopico": "Eficiência energética de um aparelho elétrico (dados incompatíveis com a conservação da energia)"
+   }
+  ],
+  "professor": {
+   "analise": "**Questão anulada.** O INEP anulou o item na divulgação do gabarito oficial. Segundo as reportagens consultadas (Estratégia Vestibulares, Diário do Nordeste, Folha de Pernambuco, Quero Bolsa), professores apontaram que os dados são fisicamente impossíveis: a energia necessária para aquecer a água (168.000 J) é maior que a energia fornecida pela cafeteira em 3 minutos (126.000 J), o que daria eficiência de cerca de 133%, ou potência real de cerca de 933 W, acima dos 700 W nominais. Não encontramos comunicado do INEP com a justificativa formal. Refizemos as contas em Python e elas confirmam esses números.\n\n**Uso didático:** é uma ótima questão para discutir conservação da energia e o hábito de conferir se um resultado faz sentido.\n\n**Dados do INEP:** H6 (relacionar informações para compreender manuais de instalação ou utilização de aparelhos, ou sistemas tecnológicos de uso comum); sem dados de dificuldade, por ter sido anulada.",
+   "em_sala": "Use a questão como investigação: peça que os alunos calculem a energia da água e a energia da cafeteira e comparem. Quem perceber que \"sai mais energia do que entra\" explica para a turma por que isso é impossível. Depois, peça que corrijam o enunciado (por exemplo, trocando 3 min por 5 min) e recalculem a eficiência.",
+   "atualidades": "Etiquetas do Inmetro (Procel) informam a eficiência de eletrodomésticos; nenhuma delas pode passar de 100%, e conferir se os números fazem sentido é uma habilidade útil para ler propagandas e reportagens.",
+   "recursos": [
+    {
+     "titulo": "Calor específico",
+     "url": "https://pt.wikipedia.org/wiki/Calor_espec%C3%ADfico",
+     "tipo": "wikipedia"
+    },
+    {
+     "titulo": "Máquina térmica (rendimento)",
+     "url": "https://pt.wikipedia.org/wiki/M%C3%A1quina_t%C3%A9rmica",
+     "tipo": "wikipedia"
+    },
+    {
+     "titulo": "Leis da termodinâmica",
+     "url": "https://pt.wikipedia.org/wiki/Leis_da_termodin%C3%A2mica",
+     "tipo": "wikipedia"
+    },
+    {
+     "titulo": "Inep anula questão de Física do ENEM 2024 (Estratégia Vestibulares)",
+     "url": "https://vestibulares.estrategia.com/portal/noticias/inep-anula-questao-de-fisica-enem-2024/",
+     "tipo": "artigo"
+    },
+    {
+     "titulo": "Questão de Física sobre cafeteira elétrica pode ser anulada (Diário do Nordeste)",
+     "url": "https://diariodonordeste.verdesmares.com.br/papo-carreira/enem-2024-questao-de-fisica-sobre-cafeteira-eletrica-pode-ser-anulada-entenda-1.3581520",
+     "tipo": "artigo"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://vestibulares.estrategia.com/portal/noticias/inep-anula-questao-de-fisica-enem-2024/",
+   "https://vestibulares.estrategia.com/portal/noticias/enem-2024-questao-de-fisica-nao-tem-resposta-professores-pedem-anulacao/",
+   "https://diariodonordeste.verdesmares.com.br/papo-carreira/enem-2024-questao-de-fisica-sobre-cafeteira-eletrica-pode-ser-anulada-entenda-1.3581520",
+   "https://www.folhape.com.br/noticias/enem/371680/",
+   "https://querobolsa.com.br/revista/questao-124-da-prova-verde-do-enem-2024-nao-tem-resposta",
+   "https://descomplica.com.br/gabarito-enem/questoes/2024/segundo-dia/um-estudante-comprou-uma-cafeteira-eletrica-de-700-w-de-potencia-e-com-capacidade-de-05-l-de-agua/"
+  ]
+ },
+ "130": {
+  "enunciado": "O diagrama P-V mostra o **ciclo de Otto** (motores a gasolina e a etanol), e um quadro descreve as etapas:\n- I (0→1): admissão da mistura ar-combustível;\n- II (1→2): compressão adiabática;\n- III (2→3): entrada de energia como calor da combustão;\n- IV (3→4): **expansão adiabática**;\n- V (4→1): liberação de calor;\n- VI (1→0): saída dos gases.\n\nA pergunta: em que etapa a energia térmica vira **energia útil** (trabalho)?",
+  "correta": "Energia útil num motor é **trabalho mecânico**: o gás empurrando o pistão. Gás só realiza trabalho positivo quando **se expande** (o volume aumenta).\n\nNa etapa III, a combustão aumenta muito a pressão e a temperatura do gás, mas o volume não muda (a linha 2→3 é vertical): não há trabalho ainda. Na etapa **IV (3→4)**, esse gás quente e pressurizado **se expande**, empurra o pistão e transforma a energia térmica em trabalho. Resposta **C**.",
+  "distratores": {
+   "A": "Na compressão (II) o volume diminui: o motor **gasta** trabalho para comprimir a mistura, não produz.",
+   "B": "Na etapa III a energia química do combustível vira energia térmica (calor), mas, como o volume é constante, o gás ainda não realiza trabalho.",
+   "D": "Na etapa V o motor **rejeita** calor (perda inevitável de toda máquina térmica); o volume não muda e não há trabalho.",
+   "E": "Na etapa VI os gases queimados são expulsos; o pistão empurra o gás, o que não gera trabalho útil."
+  },
+  "dica": "Num diagrama P-V, **trabalho do gás** aparece quando o volume **aumenta** (expansão). Linha vertical (volume constante) = trabalho zero.",
+  "recursos": [
+   {
+    "titulo": "Ciclo de Otto",
+    "url": "https://pt.wikipedia.org/wiki/Ciclo_de_Otto",
+    "tipo": "wikipedia",
+    "trecho": "correta"
+   },
+   {
+    "titulo": "Máquina térmica (rendimento)",
+    "url": "https://pt.wikipedia.org/wiki/M%C3%A1quina_t%C3%A9rmica",
+    "tipo": "wikipedia",
+    "trecho": "dica"
+   },
+   {
+    "titulo": "Questão 130: resolução comentada (Plataforma Assaad)",
+    "url": "https://plataformaassaad.com.br/questao-130-caderno-azul-do-enem-2024/",
+    "tipo": "comentario",
+    "trecho": "analise",
+    "credito": "Plataforma Assaad"
+   },
+   {
+    "titulo": "Questão 130: resolução (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2024/segundo-dia/o-diagrama-p-v-seguir-representa-o-ciclo-de-otto-para-um-motor-de-combustao-interna-como-os-moto/",
+    "tipo": "comentario",
+    "trecho": "B",
+    "credito": "Descomplica"
+   },
+   {
+    "titulo": "Questão 130: resolução (Poliedro Resolve)",
+    "url": "https://poliedroresolve.sistemapoliedro.com.br/vestibulares/enem/2024/enem-dia-2-10-11-2024-dia-2-azul/questao-130-geral-dia-2-azul-enem-2024",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Poliedro"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Física",
+    "conteudo": "O calor e os fenômenos térmicos",
+    "topico": "Máquinas térmicas",
+    "subtopico": "Etapas do ciclo de Otto e realização de trabalho na expansão adiabática"
+   },
+   {
+    "disciplina": "Física",
+    "conteudo": "O calor e os fenômenos térmicos",
+    "topico": "Leis da Termodinâmica",
+    "subtopico": "Trabalho no diagrama P-V: só há trabalho com variação de volume"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** identificar, num ciclo termodinâmico real, a etapa em que o gás realiza trabalho.\n\n**O que facilita:** o quadro descreve cada etapa em palavras.\n\n**O que dificulta:** a etapa III fala em \"energia\" e \"combustão\", o que atrai quem confunde liberação de calor com produção de trabalho.\n\n**Dados do INEP:** H8 (identificar etapas em processos de obtenção, transformação, utilização ou reciclagem de recursos naturais, energéticos ou matérias-primas, considerando processos biológicos, químicos ou físicos neles envolvidos); dificuldade alta (nota 647).",
+   "em_sala": "Use uma seringa sem agulha tampada: empurrar o êmbolo (compressão) exige esforço; soltar e deixar o ar empurrar (expansão) devolve trabalho. Depois mostre uma animação de motor de quatro tempos e relacione cada tempo às etapas do diagrama.",
+   "atualidades": "Carros flex brasileiros usam motores de ciclo Otto; o rendimento desses motores costuma ficar bem abaixo de 50%, porque a etapa de rejeição de calor é inevitável, como diz a segunda lei da termodinâmica.",
+   "recursos": [
+    {
+     "titulo": "Ciclo de Otto",
+     "url": "https://pt.wikipedia.org/wiki/Ciclo_de_Otto",
+     "tipo": "wikipedia"
+    },
+    {
+     "titulo": "Máquina térmica (rendimento)",
+     "url": "https://pt.wikipedia.org/wiki/M%C3%A1quina_t%C3%A9rmica",
+     "tipo": "wikipedia"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2024/segundo-dia/o-diagrama-p-v-seguir-representa-o-ciclo-de-otto-para-um-motor-de-combustao-interna-como-os-moto/",
+   "https://plataformaassaad.com.br/questao-130-caderno-azul-do-enem-2024/",
+   "https://poliedroresolve.sistemapoliedro.com.br/vestibulares/enem/2024/enem-dia-2-10-11-2024-dia-2-azul/questao-130-geral-dia-2-azul-enem-2024"
+  ]
  }
 }
