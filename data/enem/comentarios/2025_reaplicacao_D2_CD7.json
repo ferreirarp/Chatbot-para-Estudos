@@ -2153,7 +2153,7 @@
   "correta": "A regra vale para **10 mL**, mas as amostras têm **5 mL** (metade). Para comparar, dobre o volume gasto, como se a amostra tivesse 10 mL, e converta: cada 0,1 mL = 1 °D. Na prática, **°D = volume (mL) × 20**.\n- A1: 0,90 × 20 = **18 °D** ✔ (dentro de 14 a 18)\n- A2: 0,65 × 20 = 13 °D (abaixo)\n- A3: 1,40 × 20 = 28 °D (acima)\n- A4: 1,00 × 20 = 20 °D (acima)\n- A5: 0,10 × 20 = 2 °D (abaixo)\n\nResposta **A**.",
   "distratores": {
    "B": "A2 dá 13 °D, abaixo do mínimo. Quem esquece de dobrar acha 6,5 °D (ainda fora); quem dobra certo vê que falta pouco, mas não chega a 14.",
-   "C": "A3 dá 28 °D: leite ácido demais, sinal de fermentação por bactérias.",
+   "C": "A3 é a **armadilha principal**: quem esquece que a regra vale para 10 mL lê 1,40 mL como 14 °D, que parece estar dentro da faixa. Com a amostra de 5 mL, o valor certo é 28 °D: leite ácido demais, sinal de fermentação por bactérias.",
    "D": "A4 dá 20 °D. Quem **esquece de dobrar** (amostra de 5 mL) acha 10 °D; quem dobra acha 20 °D. Nos dois casos, fora da faixa.",
    "E": "A5 dá 2 °D, muito abaixo; pode indicar adulteração (por exemplo, adição de água ou de substância alcalina)."
   },
@@ -2187,7 +2187,7 @@
    }
   ],
   "professor": {
-   "analise": "**Objetivo:** aplicar uma regra de conversão (volume de titulante → °D) ajustando a proporção da amostra.\n\n**O que facilita:** as contas são simples.\n\n**O que dificulta:** perceber que a regra é para 10 mL e as amostras têm 5 mL. Sem dobrar, **nenhuma** amostra cai na faixa (A1 daria 9 °D), o que deveria fazer o aluno desconfiar. A concentração do NaOH (0,111 mol/L) não precisa ser usada.\n\n**Dados do INEP:** H7; dificílima.\n\n**Resoluções publicadas:** não foram encontradas resoluções publicadas desta questão da reaplicação nas buscas desta sessão; a resolução acima foi feita e conferida aqui.",
+   "analise": "**Objetivo:** aplicar uma regra de conversão (volume de titulante → °D) ajustando a proporção da amostra.\n\n**O que facilita:** as contas são simples.\n\n**O que dificulta:** perceber que a regra é para 10 mL e as amostras têm 5 mL. Quem não dobra encontra A3 = 1,40 mL → **14 °D**, dentro da faixa, e marca C com segurança: é a armadilha principal da questão (A1 daria 9 °D, fora). A concentração do NaOH (0,111 mol/L) não precisa ser usada.\n\n**Dados do INEP:** H7; dificílima.\n\n**Resoluções publicadas:** não foram encontradas resoluções publicadas desta questão da reaplicação nas buscas desta sessão; a resolução acima foi feita e conferida aqui.",
    "em_sala": "Faça uma titulação demonstrativa com leite, fenolftaleína e uma solução diluída de NaOH (ou use um vídeo). Depois, repita com leite deixado fora da geladeira por um dia e compare os volumes gastos.",
    "atualidades": "A acidez Dornic é usada por laticínios para aceitar ou recusar o leite do produtor. Fraudes no leite, como adição de água ou de substâncias para mascarar a acidez, já foram alvo de operações policiais no Brasil.",
    "recursos": [
