@@ -693,5 +693,18 @@
   },
   "atualizado": "2026-12-07",
   "nota": "Linha duplicada pela extração removida."
+ },
+ "2022-reaplicacao-D2-CD7-Q155": {
+  "campos": {
+   "alternativas": {
+    "A": "N₀, N₀², N₀³, N₀⁴, N₀⁵, N₀⁶",
+    "B": "N₀, N₀², N₀⁴, N₀⁸, N₀¹⁶, N₀³²",
+    "C": "N₀, 2N₀, 3N₀, 4N₀, 5N₀, 6N₀",
+    "D": "N₀, 2N₀, 4N₀, 8N₀, 16N₀, 32N₀",
+    "E": "N₀, 3N₀, 7N₀, 15N₀, 31N₀, 63N₀"
+   }
+  },
+  "atualizado": "2026-12-07",
+  "nota": "Alternativas A e B com índices e expoentes embaralhados; transcritas do PDF."
  }
 }
