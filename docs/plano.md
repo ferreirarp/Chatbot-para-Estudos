@@ -23,19 +23,19 @@ A fazer:
   bibliotecas, então não há como testar daqui.
 
 ## 2. Comentários das questões (feedback padrão)
-Feito: formato, validação (`scripts/comentarios.py`), exibição na página,
-roteiro em `docs/procedimentos.md` e piloto com 4 questões de 2025.
+Feito (07/12/2026): fichas para todas as questões de 2025 e 2026 (8 provas,
+1023 fichas ao todo no repositório, validador sem erros), escritas por 8
+sessões em paralelo seguindo `docs/comentarios_enem.md`.
 
-A fazer: fichas para as outras 1476 questões. Decisões pendentes:
-- **Recorte:** tudo, ou começar por 2025 e 2026, ou pelas questões mais
-  difíceis (onde o comentário ajuda mais).
-- **Execução:** sessões em paralelo (uma por prova; mais rápido, mesmo
-  custo) ou o botão "Atualizar dados" (uma prova por vez).
-- **Custo:** estimativa fraca, baseada em 4 casos. Cerca de 3 buscas por
-  questão (2 créditos do Firecrawl cada) e algumas horas de sessão por
-  prova.
-- **Revisão humana:** cada comentário aparece como "não revisado" até alguém
-  conferir. Definir quem revisa e como marcar `revisado: true`.
+- **Revisão humana:** todas estão `revisado: false`. Prioridade para revisar:
+  2025 reaplicação 2º dia (54 fichas sem resolução publicada para conferir) e
+  2025 Belém (poucas resoluções publicadas).
+- **A fazer:** 2023 e 2024 (mesmo procedimento); a taxonomia não tem tópico
+  para "sistemas lineares" nem "sensoriamento remoto" (as sessões usaram o
+  mais próximo).
+- **Custo real:** o limite de 5 h de uso acabou duas vezes com 8 sessões em
+  paralelo; os créditos diários do Firecrawl acabaram no 2º lote, e o resto
+  foi feito com WebSearch.
 
 ## 3. Classificação definitiva
 A classificação atual veio dos rótulos antigos e é provisória: tópico
@@ -58,6 +58,8 @@ os microdados trazem `ITENS_PROVA` no mesmo formato.
   - 2023 regular Q135 e Q129;
   - 2025 regular Q107 (texto dentro do recorte);
   - imagem "como está na prova" desalinhada em 2025 Q138 e 2026 Q180;
+  - alternativas com linhas trocadas pelo fio entre colunas: corrigido no
+    extrator em 07/12/2026 (10 questões de 2025/2026 reextraídas);
   - ordem do "e" em listas de frações (corrigida à mão em 2025
     reaplicação Q148).
 - **Matriz:** confirmar se há nova Matriz de Referência (Novo Ensino
