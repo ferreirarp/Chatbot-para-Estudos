@@ -3261,7 +3261,7 @@
   "distratores": {
    "A": "100% seria uma cafeteira sem perdas. Os dados do enunciado indicam mais que 100% (cerca de 133%), o que é impossível; por isso não há resposta correta.",
    "B": "75% é o que sai da razão invertida: 126.000 ÷ 168.000 = 0,75 (energia fornecida dividida pela energia usada para aquecer a água). Mas eficiência é energia útil ÷ energia fornecida, e essa conta, feita direito, dá 133%.",
-   "C": "Não encontramos uma conta com os dados do enunciado que leve a 60%. Com os números dados, a razão correta é 133% e a invertida é 75%.",
+   "C": "60% sai de dois erros juntos: usar ΔT = 100 °C (esquecer de descontar os 20 °C iniciais), o que dá Q = 500 × 4,2 × 100 = 210.000 J, e ainda inverter a razão: 126.000 ÷ 210.000 = 0,60. Com os dados corretos, a razão certa dá 133% e a invertida, 75%.",
    "D": "Não encontramos uma conta com os dados do enunciado que leve a 7,5%. O valor é dez vezes menor que a razão invertida (75%), mas não verificamos que erro produziria isso.",
    "E": "Não encontramos uma conta com os dados do enunciado que leve a 5,1%. Nenhum dos valores de eficiência possíveis com esses dados (133% ou, invertendo, 75%) é dessa ordem."
   },
@@ -3620,7 +3620,7 @@
   "enunciado": "O biogás de uma criação de porcos tem **70% de metano** em volume (CH₄: 16 g/mol; volume molar 22 L/mol). Num gerador, **1 m³ de biogás** substitui **0,59 L de etanol** (46 g/mol; densidade 0,78 g/mL).\n\nA pergunta: que massa de metano substitui **10 mol de etanol**?",
   "correta": "**1. Quantos mol de etanol há em 0,59 L?**\nmassa = 590 mL × 0,78 g/mL ≈ **460 g**; n = 460 ÷ 46 = **10 mol**. Ou seja, 1 m³ de biogás substitui exatamente os 10 mol pedidos.\n\n**2. Quanto metano há em 1 m³ de biogás?**\nV(CH₄) = 70% de 1.000 L = **700 L**; n = 700 ÷ 22 ≈ **31,8 mol**.\n\n**3. Massa de metano:** 31,8 × 16 ≈ **509 g ≈ 510 g**. Resposta **C**.",
   "distratores": {
-   "A": "Não encontramos uma conta com os dados do enunciado que leve a 300 g. O valor correto é cerca de 509 g; 300 g corresponde a pouco mais da metade do metano contido em 1 m³ de biogás.",
+   "A": "300 g aparece se o aluno toma **0,59 m³ (590 L) de biogás** no lugar de 1 m³, confundindo o número do volume de etanol com o de biogás: 590 × 0,7 ÷ 22 × 16 ≈ 300 g. Mas o enunciado diz que é 1 m³ de biogás que substitui os 0,59 L (10 mol) de etanol; o correto é cerca de 509 g.",
    "B": "Não encontramos uma conta com os dados do enunciado que leve a 400 g. Ele também não corresponde à massa de etanol (cerca de 460 g) nem à de metano (cerca de 509 g).",
    "D": "590 é o número que aparece no volume de etanol (0,59 L = 590 mL), não uma massa de metano. Quem copia esse número sem fazer a conversão chega aqui.",
    "E": "720 g é o que sai esquecendo que só **70%** do biogás é metano: 1.000 L ÷ 22 × 16 ≈ 727 g."
@@ -3669,7 +3669,7 @@
    }
   ],
   "professor": {
-   "analise": "**Objetivo:** encadear densidade, massa molar, volume molar e porcentagem em volume.\n\n**O que facilita:** a conta de etanol dá exatamente 10 mol, o que confirma o caminho.\n\n**O que dificulta:** são muitas conversões em sequência; esquecer os 70% leva a E. Conferimos em Python os valores de cada etapa e das alternativas D e E; não encontramos origem para A e B.\n\n**Dados do INEP:** H25 (caracterizar materiais ou substâncias, identificando etapas, rendimentos ou implicações biológicas, sociais, econômicas ou ambientais de sua obtenção ou produção); dificuldade muito alta (nota 752).",
+   "analise": "**Objetivo:** encadear densidade, massa molar, volume molar e porcentagem em volume.\n\n**O que facilita:** a conta de etanol dá exatamente 10 mol, o que confirma o caminho.\n\n**O que dificulta:** são muitas conversões em sequência; esquecer os 70% leva a E. Conferimos em Python os valores de cada etapa e as contas que levam a A (590 L de biogás no lugar de 1 m³), D e E; não encontramos origem para B.\n\n**Dados do INEP:** H25 (caracterizar materiais ou substâncias, identificando etapas, rendimentos ou implicações biológicas, sociais, econômicas ou ambientais de sua obtenção ou produção); dificuldade muito alta (nota 752).",
    "em_sala": "Monte com a turma um \"mapa de conversões\" no quadro: L de etanol → g (densidade) → mol (massa molar); m³ de biogás → L de CH₄ (70%) → mol (volume molar) → g. Os alunos preenchem as setas com a operação certa.",
    "atualidades": "Biodigestores em granjas de suínos do Sul do Brasil transformam dejetos em biogás para gerar eletricidade e calor; além da energia, o processo reduz a emissão de metano para a atmosfera.",
    "recursos": [
@@ -4012,7 +4012,7 @@
   "enunciado": "Num teclado de telefone, cada tecla mostra o número e, nos toques seguintes, as letras dela (tecla 2: 2, A, B, C). A senha tem **2 algarismos distintos** seguidos de **3 letras diferentes**, nessa ordem. O funcionário só pode usar as teclas **1, 2, 5, 7 e 0** (e as letras delas).\n\nA pergunta: quantas senhas diferentes ele pode criar?",
   "correta": "**1. Letras disponíveis:** tecla 1 e tecla 0 não têm letras; tecla 2 = ABC (3); tecla 5 = JKL (3); tecla 7 = PQRS (4). Total: **10 letras**.\n\n**2. Algarismos:** 5 opções (1, 2, 5, 7, 0), distintos e em ordem: 5 × 4 = **20**.\n\n**3. Letras:** 3 diferentes, em ordem: 10 × 9 × 8 = **720**.\n\n**4. Princípio multiplicativo:** 20 × 720 = **14.400**. Resposta **B**.",
   "distratores": {
-   "A": "11.520 é igual a 16 × 720: as letras (720) estão certas, mas só 16 combinações de algarismos. Não identificamos uma regra do enunciado que leve a 16; com 5 algarismos e sem repetição são 5 × 4 = 20.",
+   "A": "11.520 = 16 × 720: as letras (720) estão certas, mas os algarismos foram contados como 4 × 4 = 16, como se o primeiro não pudesse ser **0** (4 opções para o primeiro e 4 para o segundo). O enunciado não proíbe começar com 0: são 5 × 4 = 20.",
    "C": "18.000 = 25 × 720: conta os algarismos **com repetição** (5 × 5). O enunciado exige algarismos distintos.",
    "D": "312.000 = 20 × 26 × 25 × 24: usa as **26 letras** do alfabeto. Só as letras das teclas permitidas (10) podem ser usadas.",
    "E": "390.000 = 25 × 26 × 25 × 24: comete os dois erros (algarismos com repetição e 26 letras)."
@@ -4055,7 +4055,7 @@
    }
   ],
   "professor": {
-   "analise": "**Objetivo:** aplicar o princípio fundamental da contagem com restrições (distintos, conjunto limitado de símbolos).\n\n**O que facilita:** o método é direto depois de contar as letras.\n\n**O que dificulta:** ler a figura para contar só as letras das teclas permitidas (e notar que 1 e 0 não têm letras). Conferimos em Python os produtos das alternativas C, D e E; para A (16 × 720) não encontramos de onde viria o 16.\n\n**Dados do INEP:** H3 (resolver situação-problema envolvendo conhecimentos numéricos); dificuldade alta (nota 766, na escala de Matemática).",
+   "analise": "**Objetivo:** aplicar o princípio fundamental da contagem com restrições (distintos, conjunto limitado de símbolos).\n\n**O que facilita:** o método é direto depois de contar as letras.\n\n**O que dificulta:** ler a figura para contar só as letras das teclas permitidas (e notar que 1 e 0 não têm letras). Conferimos em Python os produtos das alternativas: A (4 × 4 × 720, proibindo o 0 na frente), C, D e E.\n\n**Dados do INEP:** H3 (resolver situação-problema envolvendo conhecimentos numéricos); dificuldade alta (nota 766, na escala de Matemática).",
    "em_sala": "Peça que os alunos montem o \"esqueleto\" da senha com 5 tracinhos e escrevam embaixo de cada um quantas opções existem. Depois mudem as regras (pode repetir? pode usar todas as teclas?) e vejam como o total muda.",
    "atualidades": "Senhas com mais tipos de caracteres e mais posições aumentam muito o número de combinações, o que dificulta ataques de tentativa e erro; por isso serviços pedem letras, números e símbolos.",
    "recursos": [
@@ -4579,7 +4579,7 @@
   "enunciado": "Um galinheiro retangular tem lados **L** e **C**. A tela dos lados L custa **R$ 20,00/m** e a dos lados C, **R$ 15,00/m**. O fazendeiro pode gastar no máximo **R$ 6.000,00** e quer a **maior área** possível.\n\nA pergunta: quanto mede o **maior lado**?",
   "correta": "**1. Custo:** dois lados L e dois lados C: 2L × 20 + 2C × 15 = **40L + 30C ≤ 6.000**. Para área máxima, gasta-se tudo: 40L + 30C = 6.000, ou seja, **C = (600 − 4L) ÷ 3**.\n\n**2. Área:** A = L × C = L(600 − 4L) ÷ 3 = (600L − 4L²) ÷ 3. É uma parábola com concavidade para baixo; o máximo está no vértice:\nL = 600 ÷ (2 × 4) = **75 m**.\n\n**3. O outro lado:** C = (600 − 300) ÷ 3 = **100 m**.\n\nO maior lado mede **100 m**. Resposta **B**.\n\nAtalho: no ótimo, gasta-se metade do dinheiro em cada tipo de tela: 40L = 30C = 3.000.",
   "distratores": {
-   "A": "Não encontramos uma conta com os dados que leve a 85 m. Com L = 85, sobraria C = 86,7 m e a área (cerca de 7.367 m²) seria menor que a máxima (7.500 m²).",
+   "A": "85 m é aproximadamente o lado de um galinheiro **quadrado**: com L = C, 70L = 6.000 → L ≈ 85,7 m. É a regra \"o quadrado tem a maior área\", que vale para perímetro fixo, mas não com preços diferentes por lado. Aqui o ótimo é 75 m × 100 m (7.500 m²), contra cerca de 7.347 m² do quadrado.",
    "C": "175 m é a soma dos dois lados (75 + 100), não a medida do maior lado.",
    "D": "200 m é o dobro do lado C (2 × 100), ou seja, o total de tela do tipo mais barato. A pergunta pede um lado.",
    "E": "350 m é o **perímetro** do galinheiro ideal (2 × 75 + 2 × 100)."
@@ -4622,7 +4622,7 @@
    }
   ],
   "professor": {
-   "analise": "**Objetivo:** modelar uma otimização com função quadrática.\n\n**O que facilita:** o vértice sai de conta simples.\n\n**O que dificulta:** montar a restrição com preços diferentes e perceber que o \"maior lado\" é C, não L. As alternativas C, D e E são somas e múltiplos dos lados (conferidos em Python); para A não achamos origem.\n\n**Dados do INEP:** H22 (utilizar conhecimentos algébricos/geométricos como recurso para a construção de argumentação); dificuldade muito alta (nota 902, na escala de Matemática).",
+   "analise": "**Objetivo:** modelar uma otimização com função quadrática.\n\n**O que facilita:** o vértice sai de conta simples.\n\n**O que dificulta:** montar a restrição com preços diferentes e perceber que o \"maior lado\" é C, não L. As alternativas C, D e E são somas e múltiplos dos lados, e A (≈ 85,7 m) é o lado do galinheiro quadrado; tudo conferido em Python.\n\n**Dados do INEP:** H22 (utilizar conhecimentos algébricos/geométricos como recurso para a construção de argumentação); dificuldade muito alta (nota 902, na escala de Matemática).",
    "em_sala": "Dê uma tabela para os alunos preencherem: L = 25, 50, 75, 100, 125, o C correspondente e a área. O máximo aparece no meio e a parábola surge sozinha ao marcar os pontos.",
    "atualidades": "Otimizar com orçamento limitado é o problema de quem compra material de construção ou planeja hortas e cercados: nem sempre o formato \"quadrado\" é o melhor quando os preços dos lados são diferentes.",
    "recursos": [
@@ -5557,7 +5557,7 @@
   "distratores": {
    "A": "8.250 L/min é o que sai usando um tempo **20% menor** (416,7 × 0,8 ≈ 333,3 min): 2.750.000 ÷ 333,3 ≈ 8.250.",
    "B": "7.920 = 6.600 × 1,2: calcula a vazão para encher a piscina 2 no mesmo tempo (6.600 L/min) e **multiplica** por 1,2. Mas tempo maior exige vazão **menor**: deveria dividir.",
-   "C": "Não encontramos uma conta com os dados que leve a 6.545 L/min. Ele é maior que 6.000, o que já não combina com encher uma piscina só 10% maior em um tempo 20% maior.",
+   "C": "6.545 L/min sai de **inverter a proporção**: 6.000 × 1,2 ÷ 1,1 ≈ 6.545 (fator do tempo no numerador e do volume no denominador). O certo é 6.000 × 1,1 ÷ 1,2 = 5.500: volume maior aumenta a vazão, tempo maior a diminui.",
    "E": "5.280 = 6.600 × 0,8: reduz a vazão em 20%, como se vazão e tempo variassem na mesma porcentagem. A relação é inversa: divide-se por 1,2 (o que dá 5.500), não se multiplica por 0,8."
   },
   "dica": "Vazão = volume ÷ tempo. Se o tempo aumenta 20%, **divida por 1,2**, e não multiplique por 0,8: são coisas diferentes.",
@@ -5598,7 +5598,7 @@
    }
   ],
   "professor": {
-   "analise": "**Objetivo:** relacionar vazão, volume e tempo com variação percentual.\n\n**O que facilita:** os números dão resultado exato.\n\n**O que dificulta:** a relação inversa entre tempo e vazão. Os erros de multiplicar por 1,2 (B) ou por 0,8 (E) e de usar tempo 20% menor (A) foram conferidos em Python; para C não encontramos origem.\n\n**Dados do INEP:** H16 (resolver situação-problema envolvendo a variação de grandezas, direta ou inversamente proporcionais); dificuldade mediana (nota 739, na escala de Matemática).",
+   "analise": "**Objetivo:** relacionar vazão, volume e tempo com variação percentual.\n\n**O que facilita:** os números dão resultado exato.\n\n**O que dificulta:** a relação inversa entre tempo e vazão. Os erros de multiplicar por 1,2 (B) ou por 0,8 (E) e de usar tempo 20% menor (A) foram conferidos em Python, assim como C (6.000 × 1,2 ÷ 1,1, proporção invertida).\n\n**Dados do INEP:** H16 (resolver situação-problema envolvendo a variação de grandezas, direta ou inversamente proporcionais); dificuldade mediana (nota 739, na escala de Matemática).",
    "em_sala": "Use duas garrafas e um funil: com a mesma torneira (vazão), a garrafa maior demora mais. Pergunte: para encher a garrafa maior no mesmo tempo, a torneira deve abrir mais ou menos? E se pudermos demorar um pouco mais?",
    "atualidades": "Em períodos de escassez hídrica, o controle de vazão em redes de abastecimento e piscinas públicas é uma das medidas de economia de água.",
    "recursos": [
@@ -5750,10 +5750,10 @@
   "enunciado": "Duas polias são ligadas por uma correia esticada: polia pequena de raio **r = 4 cm** e grande de raio **R = 8 cm**. Os trechos retos da correia medem **15 cm** cada. Na polia pequena, a correia cobre um arco de **150°**. Use π = 3.\n\nA pergunta: qual o comprimento da correia?",
   "correta": "A correia é formada por dois trechos retos e dois arcos.\n\n**1. Trechos retos:** 2 × 15 = **30 cm**.\n\n**2. Arco na polia pequena:** 150° de 360°: (150/360) × 2 × 3 × 4 = (5/12) × 24 = **10 cm**.\n\n**3. Arco na polia grande:** como os trechos retos são tangentes às duas polias, o ângulo que sobra na grande é 360° − 150° = **210°**: (210/360) × 2 × 3 × 8 = (7/12) × 48 = **28 cm**.\n\n**Total:** 30 + 10 + 28 = **68 cm**. Resposta **D**.",
   "distratores": {
-   "A": "Não encontramos uma conta com os dados que leve a 54 cm. Ele é 14 cm menor que o correto.",
-   "B": "Não encontramos uma conta com os dados que leve a 60 cm.",
+   "A": "54 cm sai de usar os ângulos certos, mas o raio da polia **pequena** (4 cm) nas duas: 30 + (150/360) × 2 × 3 × 4 + (210/360) × 2 × 3 × 4 = 30 + 10 + 14. A polia grande tem raio 8 cm.",
+   "B": "60 cm sai de usar **150° também na polia grande**: 30 + 10 + (150/360) × 2 × 3 × 8 = 30 + 10 + 20. Como os trechos retos são tangentes, a correia envolve 210° da polia grande.",
    "C": "66 cm sai de supor que a correia cobre **meia volta** em cada polia: 30 + 3 × 4 + 3 × 8 = 66. Isso só vale para polias iguais; aqui a grande é envolvida por 210°.",
-   "E": "Não encontramos uma conta com os dados que leve a 72 cm. Trocar os ângulos (210° na pequena e 150° na grande) daria 64 cm, também diferente."
+   "E": "72 cm sai de usar **210° nas duas polias**: 30 + 14 + 28 (coincide também com a soma das duas circunferências inteiras, 24 + 48). Na polia pequena a correia envolve só 150°."
   },
   "dica": "Comprimento de arco = (ângulo ÷ 360°) × 2πr. Em sistemas de duas polias com correia aberta, os ângulos de contato nas duas polias **somam 360°**.",
   "recursos": [
@@ -5792,7 +5792,7 @@
    }
   ],
   "professor": {
-   "analise": "**Objetivo:** calcular comprimentos de arco e somar com segmentos tangentes.\n\n**O que facilita:** os trechos retos e o ângulo de uma polia são dados.\n\n**O que dificulta:** deduzir o ângulo de contato na polia grande (210°). Usar meia volta em cada polia leva a C (conferido em Python); para A, B e E não encontramos origem.\n\n**Fontes:** só encontramos a página do Descomplica desta questão; a conta foi refeita por dois caminhos (frações de volta e comprimento de arco em cada polia).\n\n**Dados do INEP:** H12 (resolver situação-problema que envolva medidas de grandezas); dificuldade alta (nota 798, na escala de Matemática).",
+   "analise": "**Objetivo:** calcular comprimentos de arco e somar com segmentos tangentes.\n\n**O que facilita:** os trechos retos e o ângulo de uma polia são dados.\n\n**O que dificulta:** deduzir o ângulo de contato na polia grande (210°). Usar meia volta em cada polia leva a C; o mesmo ângulo nas duas polias leva a B (150°) ou E (210°); o raio pequeno nas duas leva a A. Tudo conferido em Python.\n\n**Fontes:** só encontramos a página do Descomplica desta questão; a conta foi refeita por dois caminhos (frações de volta e comprimento de arco em cada polia).\n\n**Dados do INEP:** H12 (resolver situação-problema que envolva medidas de grandezas); dificuldade alta (nota 798, na escala de Matemática).",
    "em_sala": "Use duas tampas de tamanhos diferentes e um elástico ou barbante: meça o comprimento do barbante e compare com a conta. Mostre com um transferidor que os dois ângulos de contato somam 360°.",
    "atualidades": "Correias de motores de carro (correia dentada, correia do alternador) têm comprimento especificado pelo fabricante; a troca na quilometragem indicada evita quebras.",
    "recursos": [
@@ -5902,7 +5902,7 @@
   "enunciado": "Cada um dos dois semáforos fica vermelho **15 s a cada 60 s**; a chance de um ônibus pegar um deles vermelho é 15/60. A prefeitura vai reduzir o tempo de vermelho **igualmente** nos dois, para que a probabilidade de pegar **os dois vermelhos** numa viagem seja **4/100** (eventos independentes).\n\nA pergunta: de quantos segundos é a redução?",
   "correta": "**1. Probabilidade dos dois vermelhos:** para eventos independentes, multiplica-se: p × p = p² = 4/100.\n**2. Probabilidade de cada um:** p = √(4/100) = **2/10 = 0,2**.\n**3. Novo tempo de vermelho:** 0,2 × 60 = **12 s**.\n**4. Redução:** 15 − 12 = **3 s**. Resposta **B**.",
   "distratores": {
-   "A": "Não encontramos uma conta com os dados que leve a 1,35 s. Com essa redução, o vermelho duraria 13,65 s e a probabilidade de pegar os dois seria cerca de 5,2/100.",
+   "A": "1,35 s sai de trabalhar com a probabilidade **conjunta** como se fosse tempo: hoje ela é (15/60)² = 0,0625; reduzir para 0,04 dá 0,0225, e 0,0225 × 60 = 1,35. Mas é a probabilidade de **cada** sinal que corresponde ao tempo de vermelho: p = √0,04 = 0,2 → 12 s.",
    "C": "Não encontramos uma conta com os dados que leve a 9 s. Com essa redução, o vermelho duraria 6 s e a probabilidade de pegar os dois seria só 1/100.",
    "D": "12,60 s é a redução obtida quando se usa 4/100 como a probabilidade de **cada** semáforo (sem tirar a raiz): vermelho de 0,04 × 60 = 2,4 s, redução 15 − 2,4 = 12,6.",
    "E": "13,80 s sai de **dividir** 4/100 por 2 em vez de tirar a raiz: cada semáforo com 2/100 → 1,2 s de vermelho → redução 13,8 s."
@@ -5944,7 +5944,7 @@
    }
   ],
   "professor": {
-   "analise": "**Objetivo:** usar a regra do produto para eventos independentes e voltar ao tempo de semáforo.\n\n**O que facilita:** 4/100 tem raiz exata (2/10).\n\n**O que dificulta:** lembrar que \"ambos\" é produto e que, para voltar, tira-se a raiz. Os erros de D e E foram conferidos em Python; para A e C não encontramos origem.\n\n**Fontes:** só encontramos a página do Descomplica desta questão (com gabarito B, sem o cálculo aberto); a resolução foi refeita por dois caminhos (probabilidade e conferência com 12/60 × 12/60 = 4/100).\n\n**Dados do INEP:** H30 (avaliar propostas de intervenção na realidade utilizando conhecimentos de estatística e probabilidade); dificuldade muito alta (nota 872, na escala de Matemática).",
+   "analise": "**Objetivo:** usar a regra do produto para eventos independentes e voltar ao tempo de semáforo.\n\n**O que facilita:** 4/100 tem raiz exata (2/10).\n\n**O que dificulta:** lembrar que \"ambos\" é produto e que, para voltar, tira-se a raiz. Os erros de A, D e E foram conferidos em Python; para C não encontramos origem.\n\n**Fontes:** só encontramos a página do Descomplica desta questão (com gabarito B, sem o cálculo aberto); a resolução foi refeita por dois caminhos (probabilidade e conferência com 12/60 × 12/60 = 4/100).\n\n**Dados do INEP:** H30 (avaliar propostas de intervenção na realidade utilizando conhecimentos de estatística e probabilidade); dificuldade muito alta (nota 872, na escala de Matemática).",
    "em_sala": "Simule com dois dados de 6 faces: \"vermelho\" se sair 1 ou 2. Os alunos lançam muitas vezes e contam quantas vezes os dois saem vermelhos (perto de 1/9). Depois troquem a regra e vejam como a probabilidade conjunta muda.",
    "atualidades": "Semáforos inteligentes, com tempos ajustados pelo fluxo, e \"ondas verdes\" em corredores de ônibus são usados para reduzir paradas e o tempo de viagem do transporte coletivo.",
    "recursos": [
@@ -5970,7 +5970,7 @@
   "enunciado": "A **densidade demográfica** é habitantes ÷ área. A região Q faz parte da região R: a **área** de Q é **3/4** da área de R, e a **população** de Q é **metade** da população de R.\n\nA pergunta: qual a relação entre d(Q) e d(R)?",
   "correta": "Chame de N a população de R e de A sua área. Então d(R) = N/A.\n\nPara Q: d(Q) = (N/2) ÷ (3A/4) = (N/2) × (4/(3A)) = (4/6) × N/A = **(2/3) × d(R)**.\n\nResposta **E**. (Q tem metade das pessoas em 3/4 da área: fica menos densa que R.)",
   "distratores": {
-   "A": "Não encontramos uma conta com os dados que leve a 1/4. Multiplicar as duas frações (1/2 × 3/4) daria 3/8, e não 1/4.",
+   "A": "1/4 sai de **subtrair** as frações (3/4 − 1/2 = 1/4) em vez de dividir população por área. Densidade é razão: (1/2) ÷ (3/4) = 2/3.",
    "B": "1/2 considera só a população (metade) e esquece que a área também diminuiu.",
    "C": "3/4 considera só a área e esquece que a população mudou.",
    "D": "3/2 inverte a divisão: (3/4) ÷ (1/2). A população vai no numerador e a área no denominador."
@@ -6013,7 +6013,7 @@
    }
   ],
   "professor": {
-   "analise": "**Objetivo:** manipular uma razão quando numerador e denominador mudam por frações diferentes.\n\n**O que facilita:** frações simples.\n\n**O que dificulta:** usar só uma das informações (B ou C) ou inverter a divisão (D). Conferimos em Python as alternativas B, C e D.\n\n**Dados do INEP:** H19 (identificar representações algébricas que expressem a relação entre grandezas); dificuldade mediana (nota 725, na escala de Matemática).",
+   "analise": "**Objetivo:** manipular uma razão quando numerador e denominador mudam por frações diferentes.\n\n**O que facilita:** frações simples.\n\n**O que dificulta:** usar só uma das informações (B ou C) ou inverter a divisão (D). Conferimos em Python as alternativas A (3/4 − 1/2), B, C e D.\n\n**Dados do INEP:** H19 (identificar representações algébricas que expressem a relação entre grandezas); dificuldade mediana (nota 725, na escala de Matemática).",
    "em_sala": "Use dados reais do IBGE de um estado e de um município dele: calcule as duas densidades e a razão entre elas. Depois proponha frações hipotéticas, como na questão.",
    "atualidades": "O Censo 2022 do IBGE mostrou grandes diferenças de densidade demográfica entre as regiões brasileiras; a densidade é usada para planejar transporte, saúde e escolas.",
    "recursos": [
@@ -6035,7 +6035,7 @@
   "enunciado": "Um celular tem tela de **3 1/2 polegadas** e outro, de **4 5/6 polegadas** (números mistos).\n\nA pergunta: qual a diferença entre as telas, com uma casa decimal?",
   "correta": "Transforme os números mistos em frações (ou decimais):\n- 3 1/2 = 7/2 = **3,5**;\n- 4 5/6 = 29/6 ≈ **4,833…**.\n\nDiferença: 29/6 − 21/6 = 8/6 = 4/3 ≈ **1,3**. Resposta **D**.",
   "distratores": {
-   "A": "Não encontramos uma conta com os dados que leve a 0,1.",
+   "A": "Não encontramos uma conta com os dados que leve a 0,1. O valor é incompatível: só as partes inteiras já diferem em 1 (4 − 3) e a fração da tela maior (5/6) é maior que a da menor (1/2), então a diferença passa de 1.",
    "B": "Não encontramos uma conta com os dados que leve a 0,5. A diferença só das partes fracionárias (5/6 − 1/2) daria 1/3 ≈ 0,3, e não 0,5.",
    "C": "1,0 é a diferença só das partes inteiras (4 − 3), esquecendo as frações.",
    "E": "1,8 aparece lendo o número misto como **multiplicação**: 4 × 5/6 − 3 × 1/2 = 3,33 − 1,5 ≈ 1,8. Mas 4 5/6 significa 4 + 5/6."
@@ -6632,8 +6632,8 @@
   "distratores": {
    "A": "7 milhões é o valor da reta em **2023** (3 anos depois de 2020), não em 2026.",
    "C": "9 milhões aparece ao extrapolar pelos **pontos** extremos em vez da reta: de 3,45 (2014) a 6,72 (2021) a subida é de cerca de 0,47 por ano, e 6,72 + 5 × 0,47 ≈ 9,1. A pergunta pede a estimativa pela reta de tendência.",
-   "D": "Não encontramos uma conta com o gráfico que leve a 10 milhões.",
-   "E": "Não encontramos uma conta com a reta que leve a 11 milhões."
+   "D": "Não encontramos uma conta com o gráfico que leve a 10 milhões. Para chegar a 10 em 2026 a partir de 6 em 2020, a reta teria de subir 4 milhões em 6 anos, o dobro da inclinação real (1/3 por ano); nem a extrapolação pelos pontos (≈ 9) chega lá.",
+   "E": "Não encontramos uma conta com a reta que leve a 11 milhões. Seria preciso subir 5 milhões de 2020 a 2026, 2,5 vezes a inclinação da reta; nem a extrapolação pelos pontos (≈ 9) chega lá."
   },
   "dica": "Use a **reta** (não os pontos) e escolha dois pontos dela que caiam em valores \"redondos\" da malha. Calcule quanto ela sobe por ano e prolongue.",
   "recursos": [
@@ -6760,8 +6760,8 @@
   "enunciado": "As médias mensais de umidade relativa do ar de maio a outubro foram: **66, 64, 54, 46, 60, 64** (%).\n\nA pergunta: qual é a **mediana**?",
   "correta": "**1. Ordenar:** 46, 54, 60, 64, 64, 66.\n**2. Número par de dados (6):** a mediana é a média dos dois do meio: (60 + 64) ÷ 2 = **62%**. Resposta **E**.",
   "distratores": {
-   "A": "Não encontramos uma conta com os dados que leve a 56%. Sem ordenar, os dois valores do meio seriam 54 e 46 (média 50), e não 56.",
-   "B": "Não encontramos uma conta com os dados que leve a 58%.",
+   "A": "56% é o **ponto médio entre o menor e o maior valor**: (46 + 66) ÷ 2 = 56. A mediana não usa os extremos, e sim os dois valores centrais da lista ordenada (60 e 64).",
+   "B": "Não encontramos uma conta com os dados que leve a 58%. Ele não é a média de nenhum par de valores da tabela (nem dos centrais ordenados, 60 e 64, nem dos centrais sem ordenar, 54 e 46), nem a média geral (59).",
    "C": "59% é a **média** aritmética (354 ÷ 6), não a mediana.",
    "D": "60% é o 3º valor da lista ordenada; com seis dados, a mediana é a média do 3º e do 4º (60 e 64)."
   },
@@ -6803,7 +6803,7 @@
    }
   ],
   "professor": {
-   "analise": "**Objetivo:** calcular a mediana de um conjunto com quantidade par de dados.\n\n**O que facilita:** são só seis valores.\n\n**O que dificulta:** esquecer de ordenar ou de tirar a média dos dois centrais (D), ou calcular a média (C). Conferimos em Python C e D; para A e B não encontramos origem.\n\n**Dados do INEP:** H27 (calcular medidas de tendência central ou de dispersão de um conjunto de dados expressos em uma tabela de frequências de dados agrupados (não em classes) ou em gráficos); dificuldade fácil (nota 595, na escala de Matemática).",
+   "analise": "**Objetivo:** calcular a mediana de um conjunto com quantidade par de dados.\n\n**O que facilita:** são só seis valores.\n\n**O que dificulta:** esquecer de ordenar ou de tirar a média dos dois centrais (D), ou calcular a média (C). Conferimos em Python C, D e A (ponto médio dos extremos, (46 + 66) ÷ 2); para B não encontramos origem.\n\n**Dados do INEP:** H27 (calcular medidas de tendência central ou de dispersão de um conjunto de dados expressos em uma tabela de frequências de dados agrupados (não em classes) ou em gráficos); dificuldade fácil (nota 595, na escala de Matemática).",
    "em_sala": "Peça que os alunos anotem a umidade do ar da cidade por uma semana (aplicativo de previsão do tempo) e calculem média e mediana. Discuta qual representa melhor a semana se houver um dia muito chuvoso.",
    "atualidades": "Em períodos secos, a umidade relativa no Centro-Oeste pode cair abaixo de 20%, nível considerado de alerta pela Defesa Civil; a mediana mensal ajuda a caracterizar essas estações.",
    "recursos": [
@@ -6831,9 +6831,9 @@
   "correta": "**1. Total a dividir:** 40% de 71.250 = **R$ 28.500,00**.\n\n**2. Horas:** I = 22 h; II = 20 h; III = 15 h. Total = **57 h**.\n\n**3. Valor por hora:** 28.500 ÷ 57 = **R$ 500,00**.\n\n**4. Pagamentos:** I = 11.000; II = 10.000; III = 7.500.\n\n**5. Maior diferença:** entre I e III: 11.000 − 7.500 = **R$ 3.500,00**. Resposta **C**.",
   "distratores": {
    "A": "R$ 1.000,00 é a diferença entre I e II, que é a **menor**, não a maior.",
-   "B": "Não encontramos uma conta com os dados que leve a R$ 1.500,00. A diferença entre II e III é R$ 2.500,00.",
-   "D": "Não encontramos uma conta com os dados que leve a R$ 3.800,00.",
-   "E": "Não encontramos uma conta com os dados que leve a R$ 5.250,00. Ele é maior que qualquer diferença possível com os 40% divididos (máximo de R$ 3.500,00)."
+   "B": "R$ 1.500,00 sai de comparar as **jornadas diárias** em vez das horas totais: (5,5 − 2,5) h × R$ 500,00 = 1.500. O pagamento é proporcional ao total de horas (22 h contra 15 h).",
+   "D": "Não encontramos uma conta com os dados que leve a R$ 3.800,00. Ele passa do máximo possível: com os 40% divididos, a maior diferença (entre I e III) é R$ 3.500,00.",
+   "E": "R$ 5.250,00 sai de dividir os **60%** (a parte que não é dos engenheiros) em vez dos 40%: 0,6 × 71.250 ÷ 57 = R$ 750,00 por hora, e (22 − 15) × 750 = 5.250."
   },
   "dica": "Em divisão proporcional, ache o **valor por unidade** (aqui, por hora): total a dividir ÷ total de horas. Cuidado com \"5 horas e meia\" = 5,5 h.",
   "recursos": [
@@ -6873,7 +6873,7 @@
    }
   ],
   "professor": {
-   "analise": "**Objetivo:** fazer uma divisão proporcional com porcentagem e horas fracionárias.\n\n**O que facilita:** o valor por hora dá exato (R$ 500,00).\n\n**O que dificulta:** são várias etapas e a pergunta é sobre a **maior diferença**, não sobre um pagamento. A diferença I − II (A) e os pagamentos foram conferidos em Python; para B, D e E não encontramos origem.\n\n**Dados do INEP:** H16 (resolver situação-problema envolvendo a variação de grandezas, direta ou inversamente proporcionais); dificuldade alta (nota 768, na escala de Matemática).",
+   "analise": "**Objetivo:** fazer uma divisão proporcional com porcentagem e horas fracionárias.\n\n**O que facilita:** o valor por hora dá exato (R$ 500,00).\n\n**O que dificulta:** são várias etapas e a pergunta é sobre a **maior diferença**, não sobre um pagamento. A diferença I − II (A), as contas de B (jornadas diárias) e E (60% no lugar de 40%) e os pagamentos foram conferidos em Python; para D não encontramos origem.\n\n**Dados do INEP:** H16 (resolver situação-problema envolvendo a variação de grandezas, direta ou inversamente proporcionais); dificuldade alta (nota 768, na escala de Matemática).",
    "em_sala": "Simule a divisão de um prêmio de gincana entre equipes proporcionalmente aos pontos. Depois troque para divisão por horas de trabalho e compare com dividir igualmente.",
    "atualidades": "Divisões proporcionais aparecem em rateios de despesas de condomínio (por fração ideal) e na distribuição de lucros entre sócios.",
    "recursos": [
