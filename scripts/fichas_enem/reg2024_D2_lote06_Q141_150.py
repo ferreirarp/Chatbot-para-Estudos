@@ -88,7 +88,7 @@ F = {
          cl(MAT, "Conhecimentos numéricos", "operações em conjuntos numéricos (naturais, inteiros, racionais e reais)", "Cálculo de faturamento, lucro e gasto médio por pessoa")],
         "**Objetivo:** encadear porcentagens (aumento das meias, margem de lucro) num problema de lucro.\n\n**O que facilita:** os números fecham exatamente (R$ 52,00).\n\n**O que dificulta:** é um texto longo, com uma informação que muda no meio (as meias superaram a previsão). Usar a previsão leva a A. O lucro de 60% é sobre as vendas: é preciso dividir por 0,6. Conferimos em Python as origens de A, C e E; para B não encontramos.\n\n**Dados do INEP:** H18 (avaliar propostas de intervenção na realidade envolvendo variação de grandezas); dificuldade muito alta (nota 879, na escala de Matemática).",
         "Peça que os alunos montem uma planilha simples (custo, ingressos, bebidas, lucro) e testem cenários: e se as meias fossem 70%? E se a margem fosse 50%? Assim veem como cada informação pesa no resultado.",
-        "A Lei nº 12.933/2013 garante meia-entrada a estudantes, idosos e pessoas com deficiência, entre outros; produtores de eventos consideram essa proporção no cálculo dos preços.",
+        "A Lei nº 12.933/2013 garante meia-entrada a estudantes, pessoas com deficiência e jovens de baixa renda (limitada a 40% dos ingressos), e o Estatuto do Idoso a garante aos idosos; produtores de eventos consideram essa proporção no cálculo dos preços.",
         recp("porcentagem"),
         (DESC.format(s=DS[143]), ASS.format(n=143), POL.format(n=143))),
     "144": mc(

@@ -197,7 +197,7 @@ F = {
         [cl(MAT, "Conhecimentos algébricos", "funções algébricas do 1.º e do 2.º graus, polinomiais, racionais, exponenciais e logarítmicas", "Uso de logaritmo decimal na relação entre magnitude e energia (escala Richter)")],
         "**Objetivo:** aplicar uma fórmula logarítmica a partir de uma razão descrita em palavras.\n\n**O que facilita:** log 10 = 1 dispensa calculadora.\n\n**O que dificulta:** interpretar \"um décimo\" no sentido certo (inverter leva a B). Conferimos em Python as alternativas A, B e E; para D não encontramos origem verificável.\n\n**Dados do INEP:** H21 (resolver situação-problema cuja modelagem envolva conhecimentos algébricos); dificuldade alta (nota 797, na escala de Matemática).",
         "Monte uma tabela: se a energia for 10, 100, 1.000 vezes maior, quanto aumenta a magnitude? (0,67; 1,33; 2). Os alunos percebem como escalas logarítmicas \"comprimem\" grandes diferenças.",
-        "Terremotos fortes, como os que atingiram a Turquia e a Síria em 2023 (magnitude 7,8), liberam energia milhares de vezes maior que sismos de magnitude 5; por isso pequenas diferenças na escala significam grandes diferenças de destruição.",
+        "Terremotos fortes, como os que atingiram a Turquia e a Síria em fevereiro de 2023 (magnitudes 7,8 e 7,7), liberam energia milhares de vezes maior que sismos de magnitude 5; por isso pequenas diferenças na escala significam grandes diferenças de destruição.",
         recp("richter", "magnitude"),
         (DESC.format(s=DS[170]), POL.format(n=170))),
 }

@@ -834,10 +834,10 @@
   "enunciado": "O infográfico mostra como o **nível sonoro** da fala de um professor cai com a distância: 60 dB a 1 m, diminuindo até perto de 38 dB a 10 m. O ruído de fundo da sala chega a **45 dB**, e a fala só é compreendida se estiver **5 dB acima** do ruído.\n\nA pergunta: com o ruído no máximo, qual a maior distância em que o aluno ainda entende o professor?",
   "correta": "**1. Nível mínimo da fala:** 45 dB (ruído) + 5 dB = **50 dB**.\n\n**2. Ler o gráfico:** procure no eixo vertical 50 dB e veja a distância correspondente na curva. A fala vale cerca de 53 dB a 2 m e cerca de 50 dB a **3 m**; depois disso fica abaixo de 50 dB.\n\nO aluno mais distante que ainda compreende está a cerca de **3,0 m**. Resposta **A**.",
   "distratores": {
-   "B": "A 4,5 m a curva já está perto de 46 dB, abaixo dos 50 dB necessários. Não encontramos uma conta que leve exatamente a 4,5 m: se o aluno esquecer os +5 dB e procurar 45 dB, a curva só chega a esse valor entre 5 e 6 m.",
+   "B": "A 4,5 m a curva já está perto de 46 dB, abaixo dos 50 dB necessários. Não encontramos uma conta que leve exatamente a 4,5 m: se o aluno esquecer os +5 dB e procurar 45 dB, a curva chega a esse valor por volta de 5 m, e não em 4,5 m.",
    "C": "A 6,5 m a fala está por volta de 43 a 44 dB, abaixo até do próprio ruído (45 dB). O aluno não entenderia.",
-   "D": "A 8 m a fala está perto de 41 dB. Quem subtrai em vez de somar (45 − 5 = 40 dB) chega a uma distância entre 8,5 e 9 m na curva, perto desta alternativa, mas o raciocínio está invertido: a fala precisa estar **acima** do ruído.",
-   "E": "A 9,5 m a fala está perto de 39 dB, 6 dB abaixo do ruído. É a posição de pior compreensão da sala."
+   "D": "A 8 m a fala está perto de 41 dB. Quem subtrai em vez de somar (45 − 5 = 40 dB) chega a cerca de 8,5 m na curva, perto desta alternativa, mas o raciocínio está invertido: a fala precisa estar **acima** do ruído.",
+   "E": "A 9,5 m a fala está perto de 39 dB, 6 dB abaixo do ruído. É uma das posições de pior compreensão da sala."
   },
   "dica": "Primeiro descubra o **valor-alvo** (ruído + margem = 50 dB); só depois vá ao gráfico. Ler o gráfico antes de saber o que procurar é a origem da maioria dos erros.",
   "recursos": [
@@ -1144,7 +1144,7 @@
   "professor": {
    "analise": "**Objetivo:** ler um fluxograma de causas e consequências e ligar a perda de biodiversidade ao aumento de vetores.\n\n**O que facilita:** o esquema é curto e a última etapa está explícita.\n\n**O que dificulta:** a alternativa E é o raciocínio que o aluno já traz pronto sobre cidades e mosquitos, sem precisar do esquema. A A e a C aproveitam a ideia de falta de saneamento. É preciso perceber que \"redução da biodiversidade aquática\" significa menos predadores de larvas.\n\n**Dados do INEP:** H12 (avaliar impactos em ambientes naturais decorrentes de atividades sociais ou econômicas, considerando interesses contraditórios); faixa de dificuldade \"impossível\" no item (nota 774).",
    "em_sala": "Desenhe o fluxograma no quadro e peça que os alunos acrescentem uma caixa entre \"redução da biodiversidade aquática\" e \"riscos para a saúde\". A caixa que falta (\"menos predadores de larvas → mais mosquitos\") é a resposta. Depois compare com o uso de peixes que comem larvas no controle biológico.",
-   "atualidades": "Dengue, zika e chikungunya seguem em alta no Brasil; além de eliminar criadouros, o controle de vetores inclui estratégias biológicas, como peixes larvófagos em reservatórios e o método Wolbachia.",
+   "atualidades": "Dengue, zika e chikungunya seguem em alta no Brasil; além de eliminar criadouros, o controle de vetores inclui estratégias biológicas, como o método Wolbachia, em expansão pelo Ministério da Saúde; o uso de peixes que comem larvas também é estudado e aplicado em escala local.",
    "recursos": [
     {
      "titulo": "Aedes aegypti",
@@ -1330,7 +1330,7 @@
   "professor": {
    "analise": "**Objetivo:** explicar uma prática de segurança pela interação dos raios X com a matéria.\n\n**O que facilita:** a ideia de radiografia como \"sombra\" é conhecida pelos exames de ossos.\n\n**O que dificulta:** as alternativas B, C e E usam termos de óptica (refração, reflexão, difração) e efeitos que soam técnicos; quem tem medo de \"radiação estragar o aparelho\" marca B.\n\n**Dados do INEP:** H19 (avaliar métodos, processos ou procedimentos das ciências naturais que contribuam para diagnosticar ou solucionar problemas de ordem social, econômica ou ambiental); dificuldade alta (nota 667).",
    "em_sala": "Lanterna e sombras: ilumine uma folha de papel com objetos atrás (um lápis, uma moeda, um pedaço de plástico transparente). Os alunos veem que o objeto opaco esconde o que está atrás dele. Compare com uma radiografia de mão, em que o osso aparece porque absorve mais.",
-   "atualidades": "Vários aeroportos estão instalando tomógrafos de bagagem que geram imagens 3D e dispensam tirar notebooks e líquidos da mala; enquanto o equipamento antigo for usado, a regra continua.",
+   "atualidades": "Aeroportos no exterior têm instalado tomógrafos de bagagem que geram imagens 3D e dispensam tirar notebooks e líquidos da mala; enquanto o equipamento antigo for usado, a regra continua.",
    "recursos": [
     {
      "titulo": "Raios X",
@@ -2001,10 +2001,10 @@
   ]
  },
  "114": {
-  "enunciado": "O gráfico mostra a composição dos gases do escapamento de um motor a gasolina conforme a **razão ar/combustível** (de 10 a 20). À esquerda de cerca de 14,7 falta ar (mistura rica); à direita sobra ar (mistura pobre). Atenção aos eixos: CO, CO₂ e O₂ em % (eixo esquerdo); NO e HC em ppm (eixo direito).\n\nA pergunta: como é a emissão na razão **18**?",
+  "enunciado": "O gráfico mostra a composição dos gases do escapamento de um motor a gasolina conforme a **razão ar/combustível** (de 10 a 20). À esquerda de cerca de 14,7 falta ar (mistura rica); à direita sobra ar (mistura pobre). Atenção aos eixos: CO, CO₂ e O₂ em % (eixo esquerdo); NO (em 10³ vppm) e HC (em 10² vppm) no eixo direito.\n\nA pergunta: como é a emissão na razão **18**?",
   "correta": "Leia cada curva em 18:\n- **CO**: praticamente **zero** (cerca de 0,2%). Com ar de sobra, quase todo o carbono queima até CO₂.\n- **CO₂**: perto de **12%**, ainda um valor **alto** (o máximo, cerca de 14%, fica perto de 15).\n- **HC**: no ponto **mais baixo** da curva.\n- **NO**: já caindo, depois do pico em torno de 16.\n- **O₂**: subindo (cerca de 4%), porque sobra oxigênio.\n\nA combinação que bate com o gráfico é **baixa de CO e alta de CO₂**. Resposta **C**.",
   "distratores": {
-   "A": "Em 18 o O₂ está **subindo** (há excesso de ar), não baixo; e o NO já passou do pico e está diminuindo.",
+   "A": "Em 18 o O₂ está **subindo** (cerca de 4%, perto do maior valor do gráfico, porque há excesso de ar): não é baixo. O NO ainda é considerável ali (cerca de 2 × 10³ vppm), mas já passou do pico; o erro decisivo da alternativa é dizer que o O₂ é baixo.",
    "B": "Em 18 o HC está no **mínimo** da curva, ou seja, baixo, não alto.",
    "D": "Acerta o HC baixo, mas erra o CO: em 18 ele é praticamente zero. CO alto só aparece com falta de ar (razões baixas, à esquerda).",
    "E": "Inverte as duas: em 18 o CO₂ está alto e o HC está no mínimo."
@@ -2483,7 +2483,7 @@
   "professor": {
    "analise": "**Objetivo:** aplicar a composição de velocidades em três situações (a favor, contra e perpendicular) num mesmo problema.\n\n**O que facilita:** os números formam o triângulo 30-40-50, que dá conta exata.\n\n**O que dificulta:** é preciso identificar o sentido da corrente em cada lado e perceber que, nos lados longos, o nadador \"gasta\" parte da velocidade para compensar a corrente. Conferimos em Python as contas que levam a cada alternativa errada.\n\n**Observação:** no banco de questões, o texto do enunciado aparece cortado entre as figuras (trechos como \"sentido anti-horário\" e \"a área do circuito\" estão só nas imagens); a ficha foi feita pela imagem da prova. As fontes consultadas confirmam o gabarito B, mas não trazem o cálculo completo; a resolução foi refeita por dois caminhos (tempo por lado e componentes do vetor velocidade).\n\n**Dados do INEP:** H20 (caracterizar causas ou efeitos dos movimentos de partículas, substâncias, objetos ou corpos celestes); dificuldade muito alta (nota 710).",
    "em_sala": "Use a esteira de aeroporto ou a escada rolante como exemplo: andar a favor, contra e \"atravessando\" (num barco cruzando um rio). Desenhe os três triângulos de vetores e calcule tempos com números simples.",
-   "atualidades": "Nas provas de maratona aquática em mar aberto, como as dos Jogos Olímpicos, os atletas escolhem a linha de nado considerando correntes e marés, exatamente para não gastar energia sendo arrastados.",
+   "atualidades": "Nas provas de maratona aquática em águas abertas (mar, rios e lagos), os atletas escolhem a linha de nado considerando as correntes (e as marés, quando a prova é no mar), exatamente para não gastar energia sendo arrastados.",
    "recursos": [
     {
      "titulo": "Velocidade (inclui velocidade relativa e composição de movimentos)",
@@ -3339,7 +3339,7 @@
   "professor": {
    "analise": "**Questão anulada.** O INEP anulou o item na divulgação do gabarito oficial. Segundo as reportagens consultadas (Estratégia Vestibulares, Diário do Nordeste, Folha de Pernambuco, Quero Bolsa), professores apontaram que os dados são fisicamente impossíveis: a energia necessária para aquecer a água (168.000 J) é maior que a energia fornecida pela cafeteira em 3 minutos (126.000 J), o que daria eficiência de cerca de 133%, ou potência real de cerca de 933 W, acima dos 700 W nominais. Não encontramos comunicado do INEP com a justificativa formal. Refizemos as contas em Python e elas confirmam esses números.\n\n**Uso didático:** é uma ótima questão para discutir conservação da energia e o hábito de conferir se um resultado faz sentido.\n\n**Dados do INEP:** H6 (relacionar informações para compreender manuais de instalação ou utilização de aparelhos, ou sistemas tecnológicos de uso comum); sem dados de dificuldade, por ter sido anulada.",
    "em_sala": "Use a questão como investigação: peça que os alunos calculem a energia da água e a energia da cafeteira e comparem. Quem perceber que \"sai mais energia do que entra\" explica para a turma por que isso é impossível. Depois, peça que corrijam o enunciado (por exemplo, trocando 3 min por 5 min) e recalculem a eficiência.",
-   "atualidades": "Etiquetas do Inmetro (Procel) informam a eficiência de eletrodomésticos; nenhuma delas pode passar de 100%, e conferir se os números fazem sentido é uma habilidade útil para ler propagandas e reportagens.",
+   "atualidades": "A Etiqueta Nacional de Conservação de Energia (Inmetro) e o Selo Procel informam a eficiência de eletrodomésticos; nenhum valor de eficiência pode passar de 100%, e conferir se os números fazem sentido é uma habilidade útil para ler propagandas e reportagens.",
    "recursos": [
     {
      "titulo": "Calor específico",
@@ -4458,7 +4458,7 @@
   "professor": {
    "analise": "**Objetivo:** encadear porcentagens (aumento das meias, margem de lucro) num problema de lucro.\n\n**O que facilita:** os números fecham exatamente (R$ 52,00).\n\n**O que dificulta:** é um texto longo, com uma informação que muda no meio (as meias superaram a previsão). Usar a previsão leva a A. O lucro de 60% é sobre as vendas: é preciso dividir por 0,6. Conferimos em Python as origens de A, C e E; para B não encontramos.\n\n**Dados do INEP:** H18 (avaliar propostas de intervenção na realidade envolvendo variação de grandezas); dificuldade muito alta (nota 879, na escala de Matemática).",
    "em_sala": "Peça que os alunos montem uma planilha simples (custo, ingressos, bebidas, lucro) e testem cenários: e se as meias fossem 70%? E se a margem fosse 50%? Assim veem como cada informação pesa no resultado.",
-   "atualidades": "A Lei nº 12.933/2013 garante meia-entrada a estudantes, idosos e pessoas com deficiência, entre outros; produtores de eventos consideram essa proporção no cálculo dos preços.",
+   "atualidades": "A Lei nº 12.933/2013 garante meia-entrada a estudantes, pessoas com deficiência e jovens de baixa renda (limitada a 40% dos ingressos), e o Estatuto do Idoso a garante aos idosos; produtores de eventos consideram essa proporção no cálculo dos preços.",
    "recursos": [
     {
      "titulo": "Porcentagem",
@@ -5050,7 +5050,7 @@
  },
  "152": {
   "enunciado": "O gráfico mostra exportações e importações do Brasil, em bilhões de dólares, de junho de 2009 a junho de 2010. O **saldo** da balança comercial é **exportações − importações**. Três meses foram destacados: S₁ (jun/2009), S₂ (jan/2010) e S₃ (jun/2010).\n\nA pergunta: qual a ordem dos saldos, do maior para o menor?",
-  "correta": "Leia as duas curvas em cada mês e faça a diferença:\n- **S₁ (jun/2009):** exportações ≈ 14,5; importações ≈ 10 → saldo ≈ **+4,5**.\n- **S₂ (jan/2010):** exportações ≈ 11,3; importações ≈ 11,6 → as importações superam as exportações → saldo **negativo** (≈ −0,3).\n- **S₃ (jun/2010):** 17,1 − 14,8 = **+2,3**.\n\nDo maior para o menor: **S₁, S₃, S₂**. Resposta **A**.\n\nDica visual: o saldo é a **distância vertical** entre as curvas (a faixa sombreada). Ela é mais larga em jun/2009, e em jan/2010 as linhas se cruzam.",
+  "correta": "Leia as duas curvas em cada mês e faça a diferença:\n- **S₁ (jun/2009):** exportações ≈ 14,5; importações ≈ 10,1 → saldo ≈ **+4,4**.\n- **S₂ (jan/2010):** exportações ≈ 11,3; importações ≈ 11,6 → as importações superam as exportações → saldo **negativo** (≈ −0,3).\n- **S₃ (jun/2010):** 17,1 − 14,8 = **+2,3**.\n\nDo maior para o menor: **S₁, S₃, S₂**. Resposta **A**.\n\nDica visual: o saldo é a **distância vertical** entre as curvas (a faixa sombreada). Ela é mais larga em jun/2009, e em jan/2010 a linha de exportações fica abaixo da de importações.",
   "distratores": {
    "B": "Coloca S₂ em primeiro, mas em jan/2010 as importações superaram as exportações: é o único saldo negativo, portanto o menor.",
    "C": "Também coloca S₂ como maior, quando ele é o único negativo.",
@@ -6298,7 +6298,7 @@
   "professor": {
    "analise": "**Objetivo:** aplicar uma fórmula logarítmica a partir de uma razão descrita em palavras.\n\n**O que facilita:** log 10 = 1 dispensa calculadora.\n\n**O que dificulta:** interpretar \"um décimo\" no sentido certo (inverter leva a B). Conferimos em Python as alternativas A, B e E; para D não encontramos origem verificável.\n\n**Dados do INEP:** H21 (resolver situação-problema cuja modelagem envolva conhecimentos algébricos); dificuldade alta (nota 797, na escala de Matemática).",
    "em_sala": "Monte uma tabela: se a energia for 10, 100, 1.000 vezes maior, quanto aumenta a magnitude? (0,67; 1,33; 2). Os alunos percebem como escalas logarítmicas \"comprimem\" grandes diferenças.",
-   "atualidades": "Terremotos fortes, como os que atingiram a Turquia e a Síria em 2023 (magnitude 7,8), liberam energia milhares de vezes maior que sismos de magnitude 5; por isso pequenas diferenças na escala significam grandes diferenças de destruição.",
+   "atualidades": "Terremotos fortes, como os que atingiram a Turquia e a Síria em fevereiro de 2023 (magnitudes 7,8 e 7,7), liberam energia milhares de vezes maior que sismos de magnitude 5; por isso pequenas diferenças na escala significam grandes diferenças de destruição.",
    "recursos": [
     {
      "titulo": "Escala de Richter",
@@ -6524,7 +6524,7 @@
    "A": "Não mostra o trecho DE ao longo da borda direita (como se D e E estivessem na mesma posição vista de cima), e o trecho até D aparece paralelo à frente.",
    "B": "Liga D diretamente a F, sem o segmento DE sobre a borda direita. Mas D e E estão em profundidades diferentes, então DE aparece na vista de cima.",
    "D": "Mostra um segmento sobre a borda **esquerda**, como se B e C tivessem profundidades diferentes. Como BC é vertical, B e C se projetam no mesmo ponto.",
-   "E": "O trecho que sai da borda esquerda vai reto, paralelo à frente, até a borda direita, o que não corresponde à mudança de profundidade entre C e D mostrada na figura."
+   "E": "O trecho que sai da borda esquerda vai reto, paralelo à frente, até a borda direita (como se C e D estivessem na mesma profundidade), e o segmento sobre a borda direita fica mais ao fundo (de 3/4 a 1/2 da profundidade) do que o trecho DE real (de 1/2 a 1/4)."
   },
   "dica": "Na projeção sobre o chão, **segmentos verticais viram pontos** e pontos de uma parede ficam sobre a linha dessa parede. Confira primeiro esses dois detalhes.",
   "recursos": [
@@ -6652,8 +6652,8 @@
   "correta": "**1. Inclinação da reta:** de 2014 a 2020 (6 anos) a reta sobe de 4 para 6 milhões: 2 milhões em 6 anos → **1 milhão a cada 3 anos** (1/3 por ano).\n\n**2. Até 2026:** de 2020 a 2026 são 6 anos → mais 2 milhões.\n\nEstimativa: 6 + 2 = **8 milhões de reais**. Resposta **B**.",
   "distratores": {
    "A": "7 milhões é o valor da reta em **2023** (3 anos depois de 2020), não em 2026.",
-   "C": "Não encontramos uma conta com a reta que leve a 9 milhões; ele corresponderia a 2029 pela mesma reta.",
-   "D": "Não encontramos uma conta com a reta que leve a 10 milhões. Usar os pontos (e não a reta) também não leva a esse valor de forma direta.",
+   "C": "9 milhões aparece ao extrapolar pelos **pontos** extremos em vez da reta: de 3,45 (2014) a 6,72 (2021) a subida é de cerca de 0,47 por ano, e 6,72 + 5 × 0,47 ≈ 9,1. A pergunta pede a estimativa pela reta de tendência.",
+   "D": "Não encontramos uma conta com o gráfico que leve a 10 milhões.",
    "E": "Não encontramos uma conta com a reta que leve a 11 milhões."
   },
   "dica": "Use a **reta** (não os pontos) e escolha dois pontos dela que caiam em valores \"redondos\" da malha. Calcule quanto ela sobe por ano e prolongue.",

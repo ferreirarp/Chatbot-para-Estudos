@@ -108,9 +108,9 @@ F = {
         recp("nitrificacao", "ciclo_n", "quimiossintese", "ciclo_carbono"),
         (DESC.format(s=DS[113]), ASS.format(n=113), POL.format(n=113), QC.format(s="5eaa505a-d8"), APT)),
     "114": mc(
-        "O gráfico mostra a composição dos gases do escapamento de um motor a gasolina conforme a **razão ar/combustível** (de 10 a 20). À esquerda de cerca de 14,7 falta ar (mistura rica); à direita sobra ar (mistura pobre). Atenção aos eixos: CO, CO₂ e O₂ em % (eixo esquerdo); NO e HC em ppm (eixo direito).\n\nA pergunta: como é a emissão na razão **18**?",
+        "O gráfico mostra a composição dos gases do escapamento de um motor a gasolina conforme a **razão ar/combustível** (de 10 a 20). À esquerda de cerca de 14,7 falta ar (mistura rica); à direita sobra ar (mistura pobre). Atenção aos eixos: CO, CO₂ e O₂ em % (eixo esquerdo); NO (em 10³ vppm) e HC (em 10² vppm) no eixo direito.\n\nA pergunta: como é a emissão na razão **18**?",
         "Leia cada curva em 18:\n- **CO**: praticamente **zero** (cerca de 0,2%). Com ar de sobra, quase todo o carbono queima até CO₂.\n- **CO₂**: perto de **12%**, ainda um valor **alto** (o máximo, cerca de 14%, fica perto de 15).\n- **HC**: no ponto **mais baixo** da curva.\n- **NO**: já caindo, depois do pico em torno de 16.\n- **O₂**: subindo (cerca de 4%), porque sobra oxigênio.\n\nA combinação que bate com o gráfico é **baixa de CO e alta de CO₂**. Resposta **C**.",
-        {"A": "Em 18 o O₂ está **subindo** (há excesso de ar), não baixo; e o NO já passou do pico e está diminuindo.",
+        {"A": "Em 18 o O₂ está **subindo** (cerca de 4%, perto do maior valor do gráfico, porque há excesso de ar): não é baixo. O NO ainda é considerável ali (cerca de 2 × 10³ vppm), mas já passou do pico; o erro decisivo da alternativa é dizer que o O₂ é baixo.",
          "B": "Em 18 o HC está no **mínimo** da curva, ou seja, baixo, não alto.",
          "D": "Acerta o HC baixo, mas erra o CO: em 18 ele é praticamente zero. CO alto só aparece com falta de ar (razões baixas, à esquerda).",
          "E": "Inverte as duas: em 18 o CO₂ está alto e o HC está no mínimo."},
@@ -200,7 +200,7 @@ F = {
          cl(FIS, "Conhecimentos básicos e fundamentais", "Operações básicas com vetores", "Soma vetorial de velocidades perpendiculares (Pitágoras)")],
         "**Objetivo:** aplicar a composição de velocidades em três situações (a favor, contra e perpendicular) num mesmo problema.\n\n**O que facilita:** os números formam o triângulo 30-40-50, que dá conta exata.\n\n**O que dificulta:** é preciso identificar o sentido da corrente em cada lado e perceber que, nos lados longos, o nadador \"gasta\" parte da velocidade para compensar a corrente. Conferimos em Python as contas que levam a cada alternativa errada.\n\n**Observação:** no banco de questões, o texto do enunciado aparece cortado entre as figuras (trechos como \"sentido anti-horário\" e \"a área do circuito\" estão só nas imagens); a ficha foi feita pela imagem da prova. As fontes consultadas confirmam o gabarito B, mas não trazem o cálculo completo; a resolução foi refeita por dois caminhos (tempo por lado e componentes do vetor velocidade).\n\n**Dados do INEP:** H20 (caracterizar causas ou efeitos dos movimentos de partículas, substâncias, objetos ou corpos celestes); dificuldade muito alta (nota 710).",
         "Use a esteira de aeroporto ou a escada rolante como exemplo: andar a favor, contra e \"atravessando\" (num barco cruzando um rio). Desenhe os três triângulos de vetores e calcule tempos com números simples.",
-        "Nas provas de maratona aquática em mar aberto, como as dos Jogos Olímpicos, os atletas escolhem a linha de nado considerando correntes e marés, exatamente para não gastar energia sendo arrastados.",
+        "Nas provas de maratona aquática em águas abertas (mar, rios e lagos), os atletas escolhem a linha de nado considerando as correntes (e as marés, quando a prova é no mar), exatamente para não gastar energia sendo arrastados.",
         recp("velocidade", "galileu"),
         (DESC.format(s=DS[119]), QC.format(s="5ebc28e7-d8"))),
     "120": mc(

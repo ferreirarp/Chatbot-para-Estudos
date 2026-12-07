@@ -54,10 +54,10 @@ F = {
     "101": mc(
         "O infográfico mostra como o **nível sonoro** da fala de um professor cai com a distância: 60 dB a 1 m, diminuindo até perto de 38 dB a 10 m. O ruído de fundo da sala chega a **45 dB**, e a fala só é compreendida se estiver **5 dB acima** do ruído.\n\nA pergunta: com o ruído no máximo, qual a maior distância em que o aluno ainda entende o professor?",
         "**1. Nível mínimo da fala:** 45 dB (ruído) + 5 dB = **50 dB**.\n\n**2. Ler o gráfico:** procure no eixo vertical 50 dB e veja a distância correspondente na curva. A fala vale cerca de 53 dB a 2 m e cerca de 50 dB a **3 m**; depois disso fica abaixo de 50 dB.\n\nO aluno mais distante que ainda compreende está a cerca de **3,0 m**. Resposta **A**.",
-        {"B": "A 4,5 m a curva já está perto de 46 dB, abaixo dos 50 dB necessários. Não encontramos uma conta que leve exatamente a 4,5 m: se o aluno esquecer os +5 dB e procurar 45 dB, a curva só chega a esse valor entre 5 e 6 m.",
+        {"B": "A 4,5 m a curva já está perto de 46 dB, abaixo dos 50 dB necessários. Não encontramos uma conta que leve exatamente a 4,5 m: se o aluno esquecer os +5 dB e procurar 45 dB, a curva chega a esse valor por volta de 5 m, e não em 4,5 m.",
          "C": "A 6,5 m a fala está por volta de 43 a 44 dB, abaixo até do próprio ruído (45 dB). O aluno não entenderia.",
-         "D": "A 8 m a fala está perto de 41 dB. Quem subtrai em vez de somar (45 − 5 = 40 dB) chega a uma distância entre 8,5 e 9 m na curva, perto desta alternativa, mas o raciocínio está invertido: a fala precisa estar **acima** do ruído.",
-         "E": "A 9,5 m a fala está perto de 39 dB, 6 dB abaixo do ruído. É a posição de pior compreensão da sala."},
+         "D": "A 8 m a fala está perto de 41 dB. Quem subtrai em vez de somar (45 − 5 = 40 dB) chega a cerca de 8,5 m na curva, perto desta alternativa, mas o raciocínio está invertido: a fala precisa estar **acima** do ruído.",
+         "E": "A 9,5 m a fala está perto de 39 dB, 6 dB abaixo do ruído. É uma das posições de pior compreensão da sala."},
         "Primeiro descubra o **valor-alvo** (ruído + margem = 50 dB); só depois vá ao gráfico. Ler o gráfico antes de saber o que procurar é a origem da maioria dos erros.",
         [rec("pressao_sonora", "enunciado"), rec("ruido_amb", "dica"), rec("ass101", "analise", "Plataforma Assaad"), rec("desc101", "correta", "Descomplica")],
         [cl(FIS, "Oscilações, ondas, óptica e radiação", "Fenômenos ondulatórios", "Nível sonoro em decibéis decrescendo com a distância e inteligibilidade da fala"),
@@ -113,7 +113,7 @@ F = {
          cl(BIO, "Ecologia e ciências ambientais", "Noções de saneamento básico", "Falta de saneamento, contaminação da água e perda de biodiversidade")],
         "**Objetivo:** ler um fluxograma de causas e consequências e ligar a perda de biodiversidade ao aumento de vetores.\n\n**O que facilita:** o esquema é curto e a última etapa está explícita.\n\n**O que dificulta:** a alternativa E é o raciocínio que o aluno já traz pronto sobre cidades e mosquitos, sem precisar do esquema. A A e a C aproveitam a ideia de falta de saneamento. É preciso perceber que \"redução da biodiversidade aquática\" significa menos predadores de larvas.\n\n**Dados do INEP:** H12 (avaliar impactos em ambientes naturais decorrentes de atividades sociais ou econômicas, considerando interesses contraditórios); faixa de dificuldade \"impossível\" no item (nota 774).",
         "Desenhe o fluxograma no quadro e peça que os alunos acrescentem uma caixa entre \"redução da biodiversidade aquática\" e \"riscos para a saúde\". A caixa que falta (\"menos predadores de larvas → mais mosquitos\") é a resposta. Depois compare com o uso de peixes que comem larvas no controle biológico.",
-        "Dengue, zika e chikungunya seguem em alta no Brasil; além de eliminar criadouros, o controle de vetores inclui estratégias biológicas, como peixes larvófagos em reservatórios e o método Wolbachia.",
+        "Dengue, zika e chikungunya seguem em alta no Brasil; além de eliminar criadouros, o controle de vetores inclui estratégias biológicas, como o método Wolbachia, em expansão pelo Ministério da Saúde; o uso de peixes que comem larvas também é estudado e aplicado em escala local.",
         recp("aedes", "larvicida", "dengue"),
         (DESC.format(s=DS[104]), ASS.format(n=104))),
     "105": mc(
@@ -146,7 +146,7 @@ F = {
          cl(FIS, "Oscilações, ondas, óptica e radiação", "Formação de imagens", "Imagem de raios X como sombra: objetos densos ocultam o que está atrás")],
         "**Objetivo:** explicar uma prática de segurança pela interação dos raios X com a matéria.\n\n**O que facilita:** a ideia de radiografia como \"sombra\" é conhecida pelos exames de ossos.\n\n**O que dificulta:** as alternativas B, C e E usam termos de óptica (refração, reflexão, difração) e efeitos que soam técnicos; quem tem medo de \"radiação estragar o aparelho\" marca B.\n\n**Dados do INEP:** H19 (avaliar métodos, processos ou procedimentos das ciências naturais que contribuam para diagnosticar ou solucionar problemas de ordem social, econômica ou ambiental); dificuldade alta (nota 667).",
         "Lanterna e sombras: ilumine uma folha de papel com objetos atrás (um lápis, uma moeda, um pedaço de plástico transparente). Os alunos veem que o objeto opaco esconde o que está atrás dele. Compare com uma radiografia de mão, em que o osso aparece porque absorve mais.",
-        "Vários aeroportos estão instalando tomógrafos de bagagem que geram imagens 3D e dispensam tirar notebooks e líquidos da mala; enquanto o equipamento antigo for usado, a regra continua.",
+        "Aeroportos no exterior têm instalado tomógrafos de bagagem que geram imagens 3D e dispensam tirar notebooks e líquidos da mala; enquanto o equipamento antigo for usado, a regra continua.",
         recp("raios_x", "radiografia"),
         (DESC.format(s=DS[106]), ASS.format(n=106), QC.format(s="5e961304-d8"))),
     "107": mc(
