@@ -1443,5 +1443,746 @@
   "fontes_consultadas": [
    "https://www.memorizevestibular.com/blog/questoes/enem-2023-ppl/dia-2-questao-110"
   ]
+ },
+ "111": {
+  "enunciado": "Na lavagem a seco usa-se um solvente **não aquoso**. Entre 1850 e 1940 foram usados vários hidrocarbonetos e organoclorados; só **um** se mostrou seguro por **não ser inflamável**, porque tem **menos ligações C–H**. As estruturas são: hexano, canfeno, benzeno, iso-octano e tricloroetileno.\n\nA pergunta: qual é o solvente seguro?",
+  "correta": "Conte as ligações C–H de cada molécula (ou os H, já que cada H está ligado a um C):\n- hexano (C₆H₁₄): 14;\n- canfeno (C₁₀H₁₆): 16;\n- benzeno (C₆H₆): 6;\n- iso-octano (C₈H₁₈): 18;\n- **tricloroetileno** (C₂HCl₃): **1**.\n\nNo tricloroetileno, três dos quatro hidrogênios do eteno foram trocados por cloro. Com só uma ligação C–H, quase não há \"combustível\" para queimar. Resposta **E**.",
+  "distratores": {
+   "A": "O hexano tem 14 ligações C–H; é um hidrocarboneto bem inflamável (parecido com componentes da gasolina).",
+   "B": "O canfeno (C₁₀H₁₆) tem 16 ligações C–H; é um hidrocarboneto e queima facilmente.",
+   "C": "O benzeno tem só 6 C–H (menos que os outros hidrocarbonetos), mas ainda é muito inflamável e, além disso, cancerígeno. O tricloroetileno tem menos ainda.",
+   "D": "O iso-octano (C₈H₁₈), referência da octanagem da gasolina, tem 18 ligações C–H: é o mais inflamável da lista."
+  },
+  "dica": "O enunciado deu o critério (\"menor quantidade de ligações C–H\"). Use-o: conte os H de cada estrutura.",
+  "recursos": [
+   {
+    "titulo": "Tricloroetileno",
+    "url": "https://pt.wikipedia.org/wiki/Tricloroetileno",
+    "tipo": "wikipedia",
+    "trecho": "correta"
+   },
+   {
+    "titulo": "Lavagem a seco",
+    "url": "https://pt.wikipedia.org/wiki/Lavagem_a_seco",
+    "tipo": "wikipedia",
+    "trecho": "dica"
+   },
+   {
+    "titulo": "Resolução comentada da questão 111 (ENEM 2023 PPL, caderno azul)",
+    "url": "https://www.memorizevestibular.com/blog/questoes/enem-2023-ppl/dia-2-questao-111",
+    "tipo": "comentario",
+    "trecho": "analise",
+    "credito": "Memorize Vestibular"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Química",
+    "conteudo": "Compostos de Carbono",
+    "topico": "Estrutura e propriedades de Hidrocarbonetos",
+    "subtopico": "Contagem de ligações C–H e inflamabilidade de solventes"
+   },
+   {
+    "disciplina": "Química",
+    "conteudo": "Materiais, suas propriedades e usos",
+    "topico": "Relação entre estruturas, propriedade e aplicação das substâncias",
+    "subtopico": "Organoclorado não inflamável usado na lavagem a seco"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** aplicar um critério estrutural dado no texto (número de ligações C–H).\n\n**O que facilita:** o critério está explícito e o tricloroetileno é o único com cloro.\n\n**O que dificulta:** ler fórmulas em bastão (os H não aparecem desenhados). O benzeno, com poucos H, pode atrair.\n\n**Dados do INEP:** H18; mediana.",
+   "em_sala": "Treine a leitura de fórmulas em bastão: peça que os alunos escrevam a fórmula molecular de cada estrutura da questão. Depois discuta por que o cloro reduz a inflamabilidade (e por que, mesmo assim, os organoclorados trazem riscos à saúde e ao ambiente).",
+   "atualidades": "O tricloroetileno deixou de ser usado em lavanderias por volta de 1950, substituído pelo percloroetileno, o solvente mais comum hoje na lavagem a seco. Solventes clorados são estudados como fator de risco para doenças neurológicas.",
+   "recursos": [
+    {
+     "titulo": "Tricloroetileno",
+     "url": "https://pt.wikipedia.org/wiki/Tricloroetileno",
+     "tipo": "wikipedia"
+    },
+    {
+     "titulo": "Lavagem a seco",
+     "url": "https://pt.wikipedia.org/wiki/Lavagem_a_seco",
+     "tipo": "wikipedia"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://www.memorizevestibular.com/blog/questoes/enem-2023-ppl/dia-2-questao-111"
+  ]
+ },
+ "112": {
+  "enunciado": "O texto informa que **59%** da vegetação da Caatinga já foi modificada por atividades humanas, que a **desertificação** avança com a agricultura e que só **1%** da área do bioma está em unidades de conservação.\n\nA pergunta: o que é correto dizer sobre a desertificação nesse ambiente frágil?",
+  "correta": "A vegetação nativa **protege o solo**: as raízes seguram a terra, a cobertura reduz a erosão e a perda de água. Quando ela é retirada para agricultura e pasto, o solo fica exposto ao sol e à chuva forte, perde nutrientes e matéria orgânica e vai se degradando até virar uma área improdutiva. Por isso, **manter a vegetação nativa** é a forma de evitar a desertificação. Resposta **E**.",
+  "distratores": {
+   "A": "Os solos da Caatinga costumam ser rasos e pedregosos; mas a desertificação não acontece \"por causa\" de serem ricos em nutrientes. A causa apontada no texto é a ação humana.",
+   "B": "O semiárido tem pouca água disponível; não há um lençol freático extenso explicando a desertificação.",
+   "C": "O texto diz que o fenômeno **ganha maiores proporções** à medida que a agricultura avança; nada indica que vá regredir.",
+   "D": "O texto mostra o contrário: 59% da vegetação já foi modificada e há \"necessidade de medidas urgentes\"."
+  },
+  "dica": "Desertificação não é a mesma coisa que \"virar deserto natural\": é **degradação do solo causada pelo uso humano** em regiões secas. O remédio é proteger a vegetação.",
+  "recursos": [
+   {
+    "titulo": "Caatinga",
+    "url": "https://pt.wikipedia.org/wiki/Caatinga",
+    "tipo": "wikipedia",
+    "trecho": "correta"
+   },
+   {
+    "titulo": "Combate à desertificação no semiárido (Associação Caatinga)",
+    "url": "https://www.acaatinga.org.br/combate-a-desertificacao-no-semiarido-o-que-e-por-que-acontece-e-como-a-associacao-caatinga-atua/",
+    "tipo": "artigo",
+    "trecho": "correta"
+   },
+   {
+    "titulo": "Sistema Nacional de Unidades de Conservação da Natureza (SNUC)",
+    "url": "https://pt.wikipedia.org/wiki/Sistema_Nacional_de_Unidades_de_Conserva%C3%A7%C3%A3o_da_Natureza",
+    "tipo": "wikipedia",
+    "trecho": "D"
+   },
+   {
+    "titulo": "Resolução comentada da questão 112 (ENEM 2023 PPL, caderno azul)",
+    "url": "https://www.memorizevestibular.com/blog/questoes/enem-2023-ppl/dia-2-questao-112",
+    "tipo": "comentario",
+    "trecho": "analise",
+    "credito": "Memorize Vestibular"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Ecologia e ciências ambientais",
+    "topico": "Biomas brasileiros",
+    "subtopico": "Caatinga: fragilidade e desertificação"
+   },
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Ecologia e ciências ambientais",
+    "topico": "Problemas ambientais: mudanças climáticas, efeito estufa; desmatamento; erosão; poluição da água, do solo e do ar",
+    "subtopico": "Retirada da vegetação nativa, erosão e degradação do solo"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** relacionar a degradação da vegetação à desertificação e reconhecer a medida de prevenção.\n\n**O que facilita:** C e D contradizem o texto.\n\n**O que dificulta:** A e B usam termos técnicos que podem parecer plausíveis.\n\n**Dados do INEP:** H12; fácil.",
+   "em_sala": "Mostre fotos de áreas desertificadas no semiárido (núcleos de desertificação) e compare com Caatinga preservada. Discuta o papel da lenha (retirada de madeira) e do sobrepastoreio.",
+   "atualidades": "O Brasil tem núcleos de desertificação reconhecidos no semiárido nordestino. A Caatinga é o único bioma exclusivamente brasileiro e segue entre os menos protegidos por unidades de conservação.",
+   "recursos": [
+    {
+     "titulo": "Caatinga",
+     "url": "https://pt.wikipedia.org/wiki/Caatinga",
+     "tipo": "wikipedia"
+    },
+    {
+     "titulo": "Combate à desertificação no semiárido (Associação Caatinga)",
+     "url": "https://www.acaatinga.org.br/combate-a-desertificacao-no-semiarido-o-que-e-por-que-acontece-e-como-a-associacao-caatinga-atua/",
+     "tipo": "artigo"
+    },
+    {
+     "titulo": "Sistema Nacional de Unidades de Conservação da Natureza (SNUC)",
+     "url": "https://pt.wikipedia.org/wiki/Sistema_Nacional_de_Unidades_de_Conserva%C3%A7%C3%A3o_da_Natureza",
+     "tipo": "wikipedia"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://www.memorizevestibular.com/blog/questoes/enem-2023-ppl/dia-2-questao-112"
+  ]
+ },
+ "113": {
+  "enunciado": "A **tritanomalia** é um daltonismo raro (defeito nos cones do azul). O texto dá três informações:\n1. o gene fica no **cromossomo 7** (não é sexual);\n2. **homens e mulheres** são afetados igualmente;\n3. **casais sem tritanomalia** podem ter filhos com a condição.\n\nA pergunta: qual é o padrão de herança?",
+  "correta": "**Cromossomo 7** é um **autossomo**, e por isso ambos os sexos são afetados por igual: a herança é **autossômica** (elimina as ligadas ao X ou ao Y).\n\nPais **sem a condição** que têm filhos **com** ela: os pais carregam o alelo escondido (são heterozigotos, Aa) e o filho recebeu um de cada (aa). Isso é a marca da herança **recessiva**. Resposta **D**.\n\n**Observação para o professor:** fora da questão, a literatura de genética descreve os defeitos tritan com herança autossômica **dominante** de penetrância incompleta. Não conferimos essa informação numa fonte nesta pesquisa; a ficha segue os dados do enunciado e o gabarito oficial.",
+  "distratores": {
+   "A": "Herança ligada ao X afeta muito mais homens (é o caso do daltonismo vermelho-verde). O texto diz que o gene está no cromossomo 7 e que os sexos são afetados igualmente.",
+   "B": "Herança ligada ao Y só aparece em homens, passando de pai para filho. O texto diz que mulheres também são afetadas.",
+   "C": "Além de o gene não estar no X, herança dominante faria todo afetado ter pelo menos um dos pais afetado; o texto diz que pais sem a condição têm filhos afetados.",
+   "E": "Na herança dominante (com expressão completa), quem tem o alelo manifesta a condição; pais sem a condição não teriam o alelo para passar. O texto descreve o contrário."
+  },
+  "dica": "Duas perguntas resolvem: **o gene está num autossomo ou no X/Y?** e **pais normais têm filho afetado?** Se sim, é recessivo.",
+  "recursos": [
+   {
+    "titulo": "Daltonismo (inclui a tritanopia)",
+    "url": "https://pt.wikipedia.org/wiki/Daltonismo",
+    "tipo": "wikipedia",
+    "trecho": "correta"
+   },
+   {
+    "titulo": "Resolução comentada da questão 113 (ENEM 2023 PPL, caderno azul)",
+    "url": "https://www.memorizevestibular.com/blog/questoes/enem-2023-ppl/dia-2-questao-113",
+    "tipo": "comentario",
+    "trecho": "analise",
+    "credito": "Memorize Vestibular"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Hereditariedade e diversidade da vida",
+    "topico": "Princípios básicos que regem a transmissão de características hereditárias",
+    "subtopico": "Herança autossômica recessiva deduzida do enunciado"
+   },
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Hereditariedade e diversidade da vida",
+    "topico": "Aspectos genéticos do funcionamento do corpo humano",
+    "subtopico": "Tritanomalia: defeito nos cones sensíveis ao azul"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** deduzir o padrão de herança a partir da localização do gene e de dados familiares.\n\n**O que facilita:** \"cromossomo 7\" elimina A, B e C.\n\n**O que dificulta:** quem decora \"daltonismo = ligado ao X\" marca A sem ler o texto.\n\n**Atenção ao conteúdo:** pelo que se descreve na literatura de genética, os defeitos tritan têm herança autossômica dominante com penetrância incompleta (o que também permitiria pais aparentemente normais terem filhos afetados). Não confirmamos isso numa fonte nesta pesquisa; vale conferir em referência especializada antes de usar o exemplo em aula. Dentro da lógica do enunciado (ou seja, sem considerar penetrância incompleta), o gabarito D é coerente.\n\n**Dados do INEP:** H13; difícil.",
+   "em_sala": "Use a questão para mostrar que \"daltonismo\" não é uma condição só: a forma comum (vermelho-verde) é ligada ao X e a forma azul-amarelo tem gene autossômico. Peça que os alunos montem os heredogramas de cada caso.",
+   "atualidades": "Aplicativos e filtros para pessoas com daltonismo e modos de cor em celulares e videogames tornaram o tema mais visível; a maioria deles foca no tipo vermelho-verde, o mais comum.",
+   "recursos": [
+    {
+     "titulo": "Daltonismo (inclui a tritanopia)",
+     "url": "https://pt.wikipedia.org/wiki/Daltonismo",
+     "tipo": "wikipedia"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://www.memorizevestibular.com/blog/questoes/enem-2023-ppl/dia-2-questao-113"
+  ]
+ },
+ "114": {
+  "enunciado": "Na **vasectomia**, os **canais (ductos) deferentes** são cortados, e a ligação entre os testículos e a uretra é interrompida. O método é considerado definitivo.\n\nA pergunta: por que o método funciona?",
+  "correta": "Os espermatozoides são produzidos nos testículos e seguem pelos **ductos deferentes** até se misturar aos líquidos das glândulas (vesículas seminais e próstata), formando o sêmen. Com os ductos cortados, os espermatozoides **não chegam ao sêmen**. O homem continua ejaculando normalmente, mas o sêmen sai **sem espermatozoides**. Resposta **D**.",
+  "distratores": {
+   "A": "O sêmen continua sendo liberado: ele é feito principalmente pelas glândulas (vesículas seminais, próstata), que não são afetadas.",
+   "B": "Os testículos continuam produzindo espermatozoides; eles só não conseguem sair e são reabsorvidos pelo organismo.",
+   "C": "A produção de testosterona continua: o hormônio vai para o sangue, não depende dos ductos deferentes.",
+   "E": "As glândulas que produzem o líquido do sêmen não são tocadas na cirurgia."
+  },
+  "dica": "Pense no caminho: testículo (produz) → epidídimo → **ducto deferente** (transporta) → glândulas (somam o líquido) → uretra. A vasectomia corta o \"transporte\".",
+  "recursos": [
+   {
+    "titulo": "Ducto deferente (inclui a vasectomia)",
+    "url": "https://pt.wikipedia.org/wiki/Ducto_deferente",
+    "tipo": "wikipedia",
+    "trecho": "correta"
+   },
+   {
+    "titulo": "Contracepção (métodos e proteção contra IST)",
+    "url": "https://pt.wikipedia.org/wiki/Contracep%C3%A7%C3%A3o",
+    "tipo": "wikipedia",
+    "trecho": "C"
+   },
+   {
+    "titulo": "Epidídimo",
+    "url": "https://pt.wikipedia.org/wiki/Epid%C3%ADdimo",
+    "tipo": "wikipedia",
+    "trecho": "dica"
+   },
+   {
+    "titulo": "Resolução comentada da questão 114 (ENEM 2023 PPL, caderno azul)",
+    "url": "https://www.memorizevestibular.com/blog/questoes/enem-2023-ppl/dia-2-questao-114",
+    "tipo": "comentario",
+    "trecho": "analise",
+    "credito": "Memorize Vestibular"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Identidade dos seres vivos",
+    "topico": "Embriologia, anatomia e fisiologia humana",
+    "subtopico": "Vasectomia: corte dos ductos deferentes"
+   },
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Qualidade de vida das populações humanas",
+    "topico": "Aspectos sociais da biologia: uso indevido de drogas; gravidez na adolescência; obesidade",
+    "subtopico": "Métodos contraceptivos definitivos"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** relacionar a anatomia do sistema reprodutor masculino ao funcionamento da vasectomia.\n\n**O que facilita:** o enunciado já diz o que é cortado.\n\n**O que dificulta:** o mito de que a vasectomia \"acaba com o sêmen\" ou afeta hormônios (A, B, C).\n\n**Dados do INEP:** H14; fácil.",
+   "em_sala": "Desenhe o caminho dos espermatozoides e peça que os alunos marquem onde cada método contraceptivo atua (vasectomia, laqueadura, camisinha, pílula). Aproveite para desfazer mitos sobre vasectomia e desempenho sexual.",
+   "atualidades": "A vasectomia é oferecida pelo SUS. A Lei 14.443/2022 mudou as regras do planejamento familiar, reduzindo a idade mínima para esterilização voluntária e dispensando o consentimento do cônjuge.",
+   "recursos": [
+    {
+     "titulo": "Ducto deferente (inclui a vasectomia)",
+     "url": "https://pt.wikipedia.org/wiki/Ducto_deferente",
+     "tipo": "wikipedia"
+    },
+    {
+     "titulo": "Contracepção (métodos e proteção contra IST)",
+     "url": "https://pt.wikipedia.org/wiki/Contracep%C3%A7%C3%A3o",
+     "tipo": "wikipedia"
+    },
+    {
+     "titulo": "Epidídimo",
+     "url": "https://pt.wikipedia.org/wiki/Epid%C3%ADdimo",
+     "tipo": "wikipedia"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://www.memorizevestibular.com/blog/questoes/enem-2023-ppl/dia-2-questao-114"
+  ]
+ },
+ "115": {
+  "enunciado": "O quadro compara dois cultivos de células:\n- **A**: glicose **+ O₂** → rendimento de **219 kcal/mol**;\n- **B**: **só glicose** (sem oxigênio) → rendimento de **29 kcal/mol**.\n\nA pergunta: que organela **não está ativa** no cultivo B?",
+  "correta": "Sem oxigênio, a célula só consegue quebrar a glicose pela **glicólise** (no citoplasma) seguida de **fermentação**, que rende pouca energia. As etapas que exigem O₂ (ciclo de Krebs e cadeia respiratória) acontecem nas **mitocôndrias**; sem oxigênio, elas não funcionam. Por isso B rende tão pouco comparado a A. Resposta **C**.",
+  "distratores": {
+   "A": "O núcleo controla a célula e continua ativo (a célula precisa dele para fabricar proteínas, por exemplo), com ou sem oxigênio.",
+   "B": "Os lisossomos fazem a digestão intracelular; não dependem de oxigênio e não explicam a diferença de rendimento energético.",
+   "D": "O complexo de Golgi modifica e embala proteínas; continua funcionando sem relação com o tipo de metabolismo da glicose.",
+   "E": "O retículo endoplasmático produz proteínas e lipídios; também não depende do oxigênio para a quebra da glicose."
+  },
+  "dica": "Rendimento energético **muito menor sem O₂** = só glicólise/fermentação = **mitocôndria parada**.",
+  "recursos": [
+   {
+    "titulo": "Respiração celular",
+    "url": "https://pt.wikipedia.org/wiki/Respira%C3%A7%C3%A3o_celular",
+    "tipo": "wikipedia",
+    "trecho": "correta"
+   },
+   {
+    "titulo": "Mitocôndria",
+    "url": "https://pt.wikipedia.org/wiki/Mitoc%C3%B4ndria",
+    "tipo": "wikipedia",
+    "trecho": "dica"
+   },
+   {
+    "titulo": "Fermentação (e a formação de metano)",
+    "url": "https://pt.wikipedia.org/wiki/Fermenta%C3%A7%C3%A3o",
+    "tipo": "wikipedia",
+    "trecho": "dica"
+   },
+   {
+    "titulo": "Resolução comentada da questão 115 (ENEM 2023 PPL, caderno azul)",
+    "url": "https://www.memorizevestibular.com/blog/questoes/enem-2023-ppl/dia-2-questao-115",
+    "tipo": "comentario",
+    "trecho": "analise",
+    "credito": "Memorize Vestibular"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Moléculas, células e tecidos",
+    "topico": "Metabolismo energético: fotossíntese e respiração",
+    "subtopico": "Respiração aeróbica × fermentação: rendimento energético"
+   },
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Moléculas, células e tecidos",
+    "topico": "Estrutura e fisiologia celular: membrana, citoplasma e núcleo",
+    "subtopico": "Mitocôndria inativa na ausência de oxigênio"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** relacionar a presença de O₂ à atividade mitocondrial e ao rendimento energético.\n\n**O que facilita:** a diferença grande de energia e a ausência de O₂ no cultivo B.\n\n**O que dificulta:** quase nada para quem sabe onde ocorre cada etapa da respiração.\n\n**Dados do INEP:** H15; mediana.",
+   "em_sala": "Faça um esquema da respiração com três \"estações\": glicólise (citoplasma), Krebs e cadeia respiratória (mitocôndria). Retire o O₂ do esquema e peça que os alunos digam quais estações param.",
+   "atualidades": "Na atividade física intensa, os músculos ficam temporariamente com pouco oxigênio e passam a depender mais da fermentação lática, que rende menos energia.",
+   "recursos": [
+    {
+     "titulo": "Respiração celular",
+     "url": "https://pt.wikipedia.org/wiki/Respira%C3%A7%C3%A3o_celular",
+     "tipo": "wikipedia"
+    },
+    {
+     "titulo": "Mitocôndria",
+     "url": "https://pt.wikipedia.org/wiki/Mitoc%C3%B4ndria",
+     "tipo": "wikipedia"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://www.memorizevestibular.com/blog/questoes/enem-2023-ppl/dia-2-questao-115"
+  ]
+ },
+ "116": {
+  "enunciado": "Num inseto **endoparasitoide**, as larvas se desenvolvem **dentro** do corpo de um hospedeiro, que acaba morrendo. Por isso o parasitoidismo é visto como um misto de parasitismo e predação.\n\nA pergunta: que vantagem adaptativa a larva tem?",
+  "correta": "A larva fica dentro do hospedeiro e **se alimenta dele** enquanto cresce. Ou seja, tem **alimento garantido** durante todo o desenvolvimento. No fim, o hospedeiro morre (é a parte \"predação\" da relação). Resposta **C**.",
+  "distratores": {
+   "A": "Ficar dentro do hospedeiro não livra a larva de predadores: se um predador comer o hospedeiro, come a larva junto.",
+   "B": "A larva não se reproduz; ela é uma fase imatura. A reprodução é feita pelo adulto, que vive fora do hospedeiro.",
+   "D": "Larvas de parasitoides também podem ser atacadas por outros parasitas (hiperparasitoides). A proteção não é garantida e não é a vantagem central.",
+   "E": "Insetos hospedeiros não mantêm temperatura corporal constante; a larva acompanha a temperatura do ambiente."
+  },
+  "dica": "Pergunte: o que a larva **ganha** ao estar dentro do hospedeiro? Ela está literalmente **dentro da comida**.",
+  "recursos": [
+   {
+    "titulo": "Parasitoide",
+    "url": "https://pt.wikipedia.org/wiki/Parasit%C3%B3ide",
+    "tipo": "wikipedia",
+    "trecho": "correta"
+   },
+   {
+    "titulo": "Vespa parasitoide (uso no controle da broca-da-cana)",
+    "url": "https://pt.wikipedia.org/wiki/Vespa_parasitoide",
+    "tipo": "wikipedia",
+    "trecho": "dica"
+   },
+   {
+    "titulo": "Controle biológico",
+    "url": "https://pt.wikipedia.org/wiki/Controlo_biol%C3%B3gico",
+    "tipo": "wikipedia",
+    "trecho": "dica"
+   },
+   {
+    "titulo": "Resolução comentada da questão 116 (ENEM 2023 PPL, caderno azul)",
+    "url": "https://www.memorizevestibular.com/blog/questoes/enem-2023-ppl/dia-2-questao-116",
+    "tipo": "comentario",
+    "trecho": "analise",
+    "credito": "Memorize Vestibular"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Ecologia e ciências ambientais",
+    "topico": "Interações entre os seres vivos",
+    "subtopico": "Parasitoidismo: larva se alimenta do hospedeiro até matá-lo"
+   },
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Identidade dos seres vivos",
+    "topico": "Tipos de ciclo de vida",
+    "subtopico": "Fase larval de inseto endoparasitoide"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** reconhecer a vantagem adaptativa de uma relação ecológica.\n\n**O que facilita:** o texto descreve que a larva se desenvolve dentro do hospedeiro.\n\n**O que dificulta:** A e D soam como vantagens de \"estar escondido\" e atraem quem não pensa na alimentação.\n\n**Dados do INEP:** H16; mediana.",
+   "em_sala": "Conte o caso da vespa *Cotesia flavipes*, usada no Brasil para controlar a broca-da-cana: a vespa põe ovos na lagarta, e as larvas a consomem por dentro. Discuta por que isso é uma alternativa aos inseticidas.",
+   "atualidades": "O controle biológico com vespas parasitoides é aplicado em larga escala em canaviais brasileiros, reduzindo o uso de agrotóxicos.",
+   "recursos": [
+    {
+     "titulo": "Parasitoide",
+     "url": "https://pt.wikipedia.org/wiki/Parasit%C3%B3ide",
+     "tipo": "wikipedia"
+    },
+    {
+     "titulo": "Vespa parasitoide (uso no controle da broca-da-cana)",
+     "url": "https://pt.wikipedia.org/wiki/Vespa_parasitoide",
+     "tipo": "wikipedia"
+    },
+    {
+     "titulo": "Controle biológico",
+     "url": "https://pt.wikipedia.org/wiki/Controlo_biol%C3%B3gico",
+     "tipo": "wikipedia"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://www.memorizevestibular.com/blog/questoes/enem-2023-ppl/dia-2-questao-116"
+  ]
+ },
+ "117": {
+  "enunciado": "A figura mostra **peixes nadando na superfície** de um lago muito **eutrofizado**. O texto explica: excesso de nutrientes → muitas algas → água turva, sem luz para fotossíntese → as algas morrem → **decompositores** proliferam.\n\nA pergunta: por que os peixes vão para a superfície?",
+  "correta": "Os decompositores (bactérias aeróbicas) usam **muito oxigênio** para decompor a enorme quantidade de algas mortas. E, sem luz, quase não há fotossíntese repondo O₂ na água. O oxigênio dissolvido cai e os peixes sobem para buscar o pouco O₂ que se dissolve na **superfície**, onde a água está em contato com o ar. Resposta **D**.",
+  "distratores": {
+   "A": "O texto não fala em microrganismos que causam doença; os decompositores consomem oxigênio, não atacam os peixes.",
+   "B": "Os nutrientes alimentam as algas, não os peixes. E se o problema fosse comida, os peixes não precisariam ficar na superfície.",
+   "C": "A densidade da água não muda a ponto de atrapalhar o nado. O texto fala em turbidez, não em água mais densa.",
+   "E": "A água turva reduz a luz, mas peixes não sobem à superfície para enxergar. O efeito importante da falta de luz é parar a fotossíntese que produz O₂."
+  },
+  "dica": "Eutrofização em uma linha: **nutrientes → algas → algas mortas → decompositores → falta de O₂ → peixes morrem**.",
+  "recursos": [
+   {
+    "titulo": "Eutrofização",
+    "url": "https://pt.wikipedia.org/wiki/Eutrofiza%C3%A7%C3%A3o",
+    "tipo": "wikipedia",
+    "trecho": "correta"
+   },
+   {
+    "titulo": "Poluição por nutriente",
+    "url": "https://pt.wikipedia.org/wiki/Polui%C3%A7%C3%A3o_por_nutriente",
+    "tipo": "wikipedia",
+    "trecho": "dica"
+   },
+   {
+    "titulo": "Resolução comentada da questão 117 (ENEM 2023 PPL, caderno azul)",
+    "url": "https://www.memorizevestibular.com/blog/questoes/enem-2023-ppl/dia-2-questao-117",
+    "tipo": "comentario",
+    "trecho": "analise",
+    "credito": "Memorize Vestibular"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Ecologia e ciências ambientais",
+    "topico": "Problemas ambientais: mudanças climáticas, efeito estufa; desmatamento; erosão; poluição da água, do solo e do ar",
+    "subtopico": "Eutrofização e queda do oxigênio dissolvido"
+   },
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Ecologia e ciências ambientais",
+    "topico": "Fatores bióticos e abióticos",
+    "subtopico": "Oxigênio dissolvido e comportamento dos peixes"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** explicar o comportamento dos peixes pela falta de oxigênio na eutrofização.\n\n**O que facilita:** o texto descreve toda a cadeia até os decompositores.\n\n**O que dificulta:** o texto não diz \"falta de oxigênio\" explicitamente; o aluno precisa completar o raciocínio. E atrai quem fica no efeito da luz.\n\n**Dados do INEP:** H10; fácil.",
+   "em_sala": "Mostre notícias de mortandade de peixes em lagoas urbanas e peça que os alunos montem o fluxograma da eutrofização. Discuta fontes de nutrientes: esgoto sem tratamento e fertilizantes agrícolas.",
+   "atualidades": "Mortandades de peixes por falta de oxigênio acontecem com frequência em lagoas urbanas brasileiras que recebem esgoto, como já ocorreu na Lagoa Rodrigo de Freitas, no Rio de Janeiro.",
+   "recursos": [
+    {
+     "titulo": "Eutrofização",
+     "url": "https://pt.wikipedia.org/wiki/Eutrofiza%C3%A7%C3%A3o",
+     "tipo": "wikipedia"
+    },
+    {
+     "titulo": "Poluição por nutriente",
+     "url": "https://pt.wikipedia.org/wiki/Polui%C3%A7%C3%A3o_por_nutriente",
+     "tipo": "wikipedia"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://www.memorizevestibular.com/blog/questoes/enem-2023-ppl/dia-2-questao-117"
+  ]
+ },
+ "118": {
+  "enunciado": "O texto informa que há **quatro sorotipos** do vírus da dengue no Brasil e que os casos graves costumam acontecer quando a pessoa se infecta **pela segunda vez com um sorotipo diferente** daquele contra o qual já tem anticorpos.\n\nA pergunta: o que dificultou o desenvolvimento de uma vacina?",
+  "correta": "Uma vacina que proteja só contra um sorotipo é **arriscada**: a pessoa vacinada ficaria como alguém que já teve dengue uma vez, e uma infecção por outro sorotipo poderia ser mais grave. Por isso a vacina precisa gerar proteção contra os **quatro sorotipos ao mesmo tempo**, o que exige obter **antígenos que representem os quatro**. Resposta **C**.",
+  "distratores": {
+   "A": "O ser humano não é \"resistente\" ao vírus: as pessoas adoecem, e o texto fala do aumento dos casos.",
+   "B": "O corpo responde ao vírus produzindo anticorpos; o próprio texto fala dos anticorpos produzidos na primeira infecção.",
+   "D": "A reação de anticorpos contra outro sorotipo tem relação com os casos graves, mas a alternativa fala de \"outros vírus\" em geral. A dificuldade central é cobrir os quatro sorotipos da dengue.",
+   "E": "O texto diz que o indivíduo **produziu anticorpos** na primeira infecção: há resposta imune."
+  },
+  "dica": "Quando um vírus tem vários **sorotipos**, a vacina precisa cobrir **todos**; senão protege de um e deixa o organismo exposto aos outros.",
+  "recursos": [
+   {
+    "titulo": "Dengue (inclui os sorotipos do vírus)",
+    "url": "https://pt.wikipedia.org/wiki/Dengue",
+    "tipo": "wikipedia",
+    "trecho": "correta"
+   },
+   {
+    "titulo": "Sistema imunitário",
+    "url": "https://pt.wikipedia.org/wiki/Sistema_imunit%C3%A1rio",
+    "tipo": "wikipedia",
+    "trecho": "dica"
+   },
+   {
+    "titulo": "Vacina da dengue do Butantan, primeira em dose única, é aprovada pela Anvisa",
+    "url": "https://butantan.gov.br/noticias/vacina-da-dengue-do-instituto-butantan-primeira-do-mundo-em-dose-unica-e-aprovada-pela-anvisa",
+    "tipo": "artigo",
+    "trecho": "dica"
+   },
+   {
+    "titulo": "Resolução comentada da questão 118 (ENEM 2023 PPL, caderno azul)",
+    "url": "https://www.memorizevestibular.com/blog/questoes/enem-2023-ppl/dia-2-questao-118",
+    "tipo": "comentario",
+    "trecho": "analise",
+    "credito": "Memorize Vestibular"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Hereditariedade e diversidade da vida",
+    "topico": "Antígenos e anticorpos",
+    "subtopico": "Vacina contra os quatro sorotipos do vírus da dengue"
+   },
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Qualidade de vida das populações humanas",
+    "topico": "Principais doenças que afetam a população brasileira: caracterização, prevenção e profilaxia",
+    "subtopico": "Dengue grave em reinfecção por outro sorotipo"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** relacionar a diversidade de sorotipos à dificuldade de produzir vacinas.\n\n**O que facilita:** o texto destaca os quatro sorotipos e o problema da segunda infecção.\n\n**O que dificulta:** D menciona algo relacionado (reação de anticorpos), o que atrai.\n\n**Dados do INEP:** H11; mediana.\n\n**Contexto:** o texto é anterior às vacinas atuais; a situação mudou depois (ver Atualidades).",
+   "em_sala": "Compare a dengue com a gripe (cujas vacinas mudam todo ano por causa das variantes). Desenhe quatro \"fechaduras\" (sorotipos) e mostre que a vacina precisa trazer as quatro \"chaves\".",
+   "atualidades": "A situação descrita no texto mudou: uma vacina contra a dengue passou a ser aplicada no SUS em 2024 para alguns grupos, e o Instituto Butantan desenvolveu uma vacina de dose única, aprovada pela Anvisa.",
+   "recursos": [
+    {
+     "titulo": "Dengue (inclui os sorotipos do vírus)",
+     "url": "https://pt.wikipedia.org/wiki/Dengue",
+     "tipo": "wikipedia"
+    },
+    {
+     "titulo": "Aedes aegypti",
+     "url": "https://pt.wikipedia.org/wiki/Aedes_aegypti",
+     "tipo": "wikipedia"
+    },
+    {
+     "titulo": "Vacina da dengue do Butantan, primeira em dose única, é aprovada pela Anvisa",
+     "url": "https://butantan.gov.br/noticias/vacina-da-dengue-do-instituto-butantan-primeira-do-mundo-em-dose-unica-e-aprovada-pela-anvisa",
+     "tipo": "artigo"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://www.memorizevestibular.com/blog/questoes/enem-2023-ppl/dia-2-questao-118"
+  ]
+ },
+ "119": {
+  "enunciado": "O ácido nítrico é produzido em três etapas:\n1. 4 NH₃ + 5 O₂ → 4 NO + 6 H₂O\n2. 2 NO + O₂ → 2 NO₂\n3. 3 NO₂ + H₂O → 2 HNO₃ + **NO**\n\nO **NO** que sobra na etapa 3 é um **subproduto**: precisa ser reaproveitado, senão vai para o ambiente.\n\nA pergunta: o que fazer para **diminuir** a quantidade de NO formada como sobra?",
+  "correta": "O NO é **consumido** na etapa 2, quando reage com oxigênio e vira NO₂. Se houver **mais oxigênio na etapa 2**, mais NO é convertido em NO₂ (o reagente em excesso empurra a reação para os produtos). Esse NO₂ vai para a etapa 3 e vira ácido nítrico. Assim, o NO é reaproveitado em vez de sobrar. Resposta **D**.",
+  "distratores": {
+   "A": "Mais oxigênio na etapa 1 faz mais amônia virar **NO**: aumenta a produção de NO, não diminui.",
+   "B": "Mais NO₂ na etapa 3 produz mais HNO₃ e também **mais NO** (ele é produto dessa etapa).",
+   "C": "Mais amônia na etapa 1 também gera **mais NO**.",
+   "E": "Aumentar a temperatura de uma etapa exotérmica não é forma de reaproveitar o NO. Na etapa 1, o NO é o produto desejado (vai virar ácido); o subproduto que precisa ser consumido é o NO que sobra da etapa 3, e quem o consome é a etapa 2."
+  },
+  "dica": "Para **sumir** com uma substância, procure a etapa em que ela é **reagente** e aumente o outro reagente dessa etapa.",
+  "recursos": [
+   {
+    "titulo": "Processo de Ostwald",
+    "url": "https://pt.wikipedia.org/wiki/Processo_de_Ostwald",
+    "tipo": "wikipedia",
+    "trecho": "correta"
+   },
+   {
+    "titulo": "Óxido nítrico",
+    "url": "https://pt.wikipedia.org/wiki/%C3%93xido_n%C3%ADtrico",
+    "tipo": "wikipedia",
+    "trecho": "dica"
+   },
+   {
+    "titulo": "Ácido nítrico",
+    "url": "https://pt.wikipedia.org/wiki/%C3%81cido_n%C3%ADtrico",
+    "tipo": "wikipedia",
+    "trecho": "dica"
+   },
+   {
+    "titulo": "Resolução comentada da questão 119 (ENEM 2023 PPL, caderno azul)",
+    "url": "https://www.memorizevestibular.com/blog/questoes/enem-2023-ppl/dia-2-questao-119",
+    "tipo": "comentario",
+    "trecho": "analise",
+    "credito": "Memorize Vestibular"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Química",
+    "conteudo": "Transformação Química e Equilíbrio",
+    "topico": "Fatores que alteram o sistema em equilíbrio",
+    "subtopico": "Excesso de O₂ na etapa 2 consome o NO"
+   },
+   {
+    "disciplina": "Química",
+    "conteudo": "Relações da Química com as Tecnologias, a Sociedade e o Meio Ambiente",
+    "topico": "Indústria Química: obtenção e utilização do cloro, hidróxido de sódio, ácido sulfúrico, amônia e ácido nítrico",
+    "subtopico": "Processo de Ostwald para produzir ácido nítrico"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** identificar, num processo em etapas, onde atuar para consumir um subproduto.\n\n**O que facilita:** a etapa 2 é a única em que o NO aparece só como reagente.\n\n**O que dificulta:** o NO aparece em três etapas (produto na 1 e na 3, reagente na 2), o que confunde; e A também fala em \"mais oxigênio\", mas na etapa errada.\n\n**Dados do INEP:** H12; classificada como \"impossível\" (nota 781).",
+   "em_sala": "Peça que os alunos marquem, em cada etapa, se o NO é reagente ou produto. Depois proponha: \"e se quiséssemos aumentar o NO?\". A tabela resolve as duas perguntas.",
+   "atualidades": "O ácido nítrico é a base do nitrato de amônio, fertilizante muito usado na agricultura brasileira. Óxidos de nitrogênio liberados no ar contribuem para a chuva ácida e para o smog.",
+   "recursos": [
+    {
+     "titulo": "Processo de Ostwald",
+     "url": "https://pt.wikipedia.org/wiki/Processo_de_Ostwald",
+     "tipo": "wikipedia"
+    },
+    {
+     "titulo": "Ácido nítrico",
+     "url": "https://pt.wikipedia.org/wiki/%C3%81cido_n%C3%ADtrico",
+     "tipo": "wikipedia"
+    },
+    {
+     "titulo": "Óxido nítrico",
+     "url": "https://pt.wikipedia.org/wiki/%C3%93xido_n%C3%ADtrico",
+     "tipo": "wikipedia"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://www.memorizevestibular.com/blog/questoes/enem-2023-ppl/dia-2-questao-119"
+  ]
+ },
+ "120": {
+  "enunciado": "O para-xileno usado para fazer o PET vem contaminado com os isômeros **orto** e **meta**. O quadro dá:\n- **fusão**: orto −25 °C; meta −47,4 °C; **para 13,5 °C**;\n- **ebulição**: orto 144 °C; meta 139,3 °C; para 137,5 °C.\n\nA pergunta: que processo purifica o para-xileno?",
+  "correta": "As **temperaturas de ebulição** são muito próximas (diferença de menos de 2 °C entre para e meta), e a destilação não separaria bem. Já as **temperaturas de fusão** são bem diferentes: o para-xileno solidifica a **13,5 °C**, enquanto os outros só a −25 °C e −47,4 °C. Resfriando a mistura (abaixo de 13,5 °C, mas acima de −25 °C), o para-xileno **solidifica** e os outros continuam líquidos. É a **solidificação fracionada**. Resposta **E**.",
+  "distratores": {
+   "A": "Destilação simples separa líquidos de sólidos dissolvidos ou líquidos com ebulição muito diferente. Aqui as ebulições diferem em poucos graus.",
+   "B": "Cristalização simples, em geral, obtém um sólido dissolvido num solvente evaporando ou resfriando a solução. A mistura aqui é de três líquidos, e a separação explora a diferença de temperatura de **fusão**, por resfriamento em etapas.",
+   "C": "Destilação fracionada separa líquidos com ebulição diferente, mas 137,5 °C e 139,3 °C estão próximos demais para uma separação eficiente.",
+   "D": "Extração líquido-líquido usa um solvente em que um componente se dissolve mais. Os três isômeros têm polaridade parecida; não há solvente indicado nem diferença de solubilidade nos dados."
+  },
+  "dica": "Compare as **duas colunas** do quadro: use a propriedade que tem a **maior diferença** entre os componentes.",
+  "recursos": [
+   {
+    "titulo": "Cristalização fracionada (química)",
+    "url": "https://pt.wikipedia.org/wiki/Cristaliza%C3%A7%C3%A3o_fracionada_(qu%C3%ADmica)",
+    "tipo": "wikipedia",
+    "trecho": "correta"
+   },
+   {
+    "titulo": "Cristalização",
+    "url": "https://pt.wikipedia.org/wiki/Cristaliza%C3%A7%C3%A3o",
+    "tipo": "wikipedia",
+    "trecho": "B"
+   },
+   {
+    "titulo": "Destilação fracionada",
+    "url": "https://pt.wikipedia.org/wiki/Destila%C3%A7%C3%A3o_fracionada",
+    "tipo": "wikipedia",
+    "trecho": "C"
+   },
+   {
+    "titulo": "Resolução comentada da questão 120 (ENEM 2023 PPL, caderno azul)",
+    "url": "https://www.memorizevestibular.com/blog/questoes/enem-2023-ppl/dia-2-questao-120",
+    "tipo": "comentario",
+    "trecho": "analise",
+    "credito": "Memorize Vestibular"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Química",
+    "conteudo": "Materiais, suas propriedades e usos",
+    "topico": "Misturas: tipos e métodos de separação",
+    "subtopico": "Solidificação fracionada dos isômeros do xileno"
+   },
+   {
+    "disciplina": "Química",
+    "conteudo": "Materiais, suas propriedades e usos",
+    "topico": "Mudanças de estado",
+    "subtopico": "Temperaturas de fusão e ebulição de isômeros"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** escolher o método de separação a partir de dados de temperatura de fusão e de ebulição.\n\n**O que facilita:** o quadro traz os dados necessários.\n\n**O que dificulta:** a resposta automática \"mistura de líquidos → destilação fracionada\" (C). B também confunde, porque solidificar o para-xileno é, na prática, cristalizá-lo; a diferença está em que a separação se faz por resfriamento em etapas de uma mistura líquida.\n\n**Dados do INEP:** H8; dificílima.",
+   "em_sala": "Coloque água com um pouco de álcool no congelador e observe: a água congela primeiro. Ligue à questão: separar pelo ponto de **fusão** quando o de **ebulição** não ajuda. A simetria da molécula do para-xileno explica por que ela se empacota melhor e funde a uma temperatura mais alta.",
+   "atualidades": "O PET é o plástico das garrafas de refrigerante e é um dos mais reciclados no Brasil; a matéria-prima vem do petróleo, como o para-xileno da questão.",
+   "recursos": [
+    {
+     "titulo": "Cristalização fracionada (química)",
+     "url": "https://pt.wikipedia.org/wiki/Cristaliza%C3%A7%C3%A3o_fracionada_(qu%C3%ADmica)",
+     "tipo": "wikipedia"
+    },
+    {
+     "titulo": "Cristalização",
+     "url": "https://pt.wikipedia.org/wiki/Cristaliza%C3%A7%C3%A3o",
+     "tipo": "wikipedia"
+    },
+    {
+     "titulo": "Destilação fracionada",
+     "url": "https://pt.wikipedia.org/wiki/Destila%C3%A7%C3%A3o_fracionada",
+     "tipo": "wikipedia"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://www.memorizevestibular.com/blog/questoes/enem-2023-ppl/dia-2-questao-120"
+  ]
  }
 }
