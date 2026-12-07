@@ -351,10 +351,17 @@
      "tipo": "texto",
      "texto": "Esse infográfico, composto de textos verbais e não\nverbais, tem por finalidade"
     }
-   ]
+   ],
+   "alternativas": {
+    "A": "demonstrar como a indústria da moda agrava a poluição.",
+    "B": "abordar o crescimento da produção de roupas nas últimas décadas.",
+    "C": "expor como a indústria da moda depende da indústria petrolífera.",
+    "D": "apresentar o efeito do aumento da poluição na confecção de roupas.",
+    "E": "evidenciar o investimento da indústria da moda em novos mercados."
+   }
   },
   "atualizado": "2026-12-07",
-  "nota": "Figura com rótulos em texto estava partida (rótulos lidos como texto); recortada de novo inteira do PDF."
+  "nota": "Figura com rótulos em texto estava partida (rótulos lidos como texto); recortada de novo inteira do PDF. Linha de continuação de cada alternativa estava colada na alternativa seguinte; alternativas conferidas com o PDF."
  },
  "2022-reaplicacao-D1-CD1-Q029": {
   "campos": {
@@ -659,5 +666,18 @@
   },
   "atualizado": "2026-12-07",
   "nota": "Figura partida ou com rótulos (eixos, legendas) lidos como texto; recortada de novo inteira do PDF."
+ },
+ "2022-regular-D1-CD1-Q007": {
+  "campos": {
+   "alternativas": {
+    "A": "problematiza a necessidade de adoção de animais sem lar.",
+    "B": "valida a troca afetiva entre os pets adotados e seus donos.",
+    "C": "reforça a importância da campanha de adoção de animais.",
+    "D": "exalta a natureza amigável de cães e de gatos.",
+    "E": "promove a campanha de adoção de animais."
+   }
+  },
+  "atualizado": "2026-12-07",
+  "nota": "Linha de continuação de cada alternativa estava colada na alternativa seguinte; alternativas conferidas com o PDF."
  }
 }
