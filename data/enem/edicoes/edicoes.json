@@ -184,5 +184,92 @@
   },
   "atualizado": "2026-11-25",
   "nota": "conferida com o PDF: aviso falso (texto dentro de figura)"
+ },
+ "2023-reaplicacao-D2-CD7-Q108": {
+  "campos": {
+   "blocos": [
+    {
+     "tipo": "texto",
+     "texto": "Os agentes lacrimogêneos são espécies químicas capazes de provocar forte irritação das vias aéreas superiores e\ndos olhos. Até o final da década de 1960, a cloroacetofenona (CA) foi a substância mais utilizada com essa finalidade.\nUma forma de descontaminar a pele exposta à CA consiste em lavá-la com uma solução aquosa de determinado sal,\no qual reagirá com a CA, conforme a reação representada."
+    },
+    {
+     "tipo": "figura",
+     "imagem": "data/enem/2023/img/blocos/reaplicacao_D2_CD7_Q108_f1.png",
+     "motivo": "figura"
+    },
+    {
+     "tipo": "texto",
+     "texto": "AMORIM, N. M. et al. Química e armas não letais: gás lacrimogêneo em foco. Química Nova na Escola, n. 2, 2015 (adaptado).\nQual destes compostos pode ser usado para fazer essa descontaminação?"
+    }
+   ]
+  },
+  "atualizado": "2026-12-07",
+  "nota": "Linha solta 'O O' (resto da fórmula) removida do texto."
+ },
+ "2023-reaplicacao-D2-CD7-Q120": {
+  "campos": {
+   "blocos": [
+    {
+     "tipo": "texto",
+     "texto": "Na produção do politereftalato de etileno, o PET,\nutiliza-se como reagente o para-dimetilbenzeno,\ntambém chamado de para-xileno, que deve ter alta\npureza. No entanto, o para-xileno obtido do petróleo\npossui contaminação dos seus isômeros orto-xileno\ne meta-xileno, cujas estruturas são apresentadas na\nfigura. No quadro, são listadas as temperaturas de fusão\ne ebulição desses três isômeros."
+    },
+    {
+     "tipo": "figura",
+     "imagem": "data/enem/2023/img/blocos/reaplicacao_D2_CD7_Q120_f1.png",
+     "motivo": "figura"
+    },
+    {
+     "tipo": "figura",
+     "imagem": "data/enem/2023/img/blocos/reaplicacao_D2_CD7_Q120_f2.png",
+     "motivo": "figura"
+    },
+    {
+     "tipo": "texto",
+     "texto": "Qual processo de separação permite a purificação desse\nreagente?"
+    }
+   ]
+  },
+  "atualizado": "2026-12-07",
+  "nota": "Linha solta 'CH₃' (resto da fórmula) removida do texto."
+ },
+ "2023-reaplicacao-D2-CD7-Q180": {
+  "campos": {
+   "blocos": [
+    {
+     "tipo": "texto",
+     "texto": "Veja o gasto médio de calorias, por hora de atividade, quando são exercidas algumas atividades domésticas:\n\n• varrer o chão: 200 calorias;\n• passar aspirador de pó: 350 calorias;\n• limpar janelas: 260 calorias.\nDisponível em: www.corpoacorpo.uol.com.br. Acesso em: 4 dez. 2017 (adaptado).\n\nUma pessoa varreu o chão da casa, depois passou o aspirador de pó e, por fim, limpou as janelas, gastando\n30 minutos em cada atividade, sem parar para descansar. Considere que o gasto de calorias em uma atividade varie\nproporcionalmente em relação ao tempo.\nO gráfico que melhor representa o gasto acumulado de calorias dessa pessoa durante as atividades desenvolvidas é"
+    }
+   ],
+   "alternativas_imagem": {
+    "A": "data/enem/2023/img/blocos/reaplicacao_D2_CD7_Q180_altA.png",
+    "B": "data/enem/2023/img/blocos/reaplicacao_D2_CD7_Q180_altB.png",
+    "C": "data/enem/2023/img/blocos/reaplicacao_D2_CD7_Q180_altC.png",
+    "D": "data/enem/2023/img/blocos/reaplicacao_D2_CD7_Q180_altD.png",
+    "E": "data/enem/2023/img/blocos/reaplicacao_D2_CD7_Q180_altE.png"
+   }
+  },
+  "atualizado": "2026-12-07",
+  "nota": "Gráficos das alternativas recortados de novo da página (rótulo 'Caloria (cal)' estava cortado ou vazando para o gráfico seguinte); texto solto removido."
+ },
+ "2025-regular-D2-CD7-Q168": {
+  "campos": {
+   "blocos": [
+    {
+     "tipo": "texto",
+     "texto": "Em um país, a primeira etapa para obtenção da carteira de motorista é a contratação de três produtos:\n• pacote com 20 aulas teóricas;\n• pacote com 10 aulas práticas;\n• aluguel do veículo para realização das aulas práticas.\n\nUma pessoa que pretende obter a carteira de motorista pesquisou o valor do aluguel do veículo e os valores de cada aula\nteórica e de cada aula prática em três autoescolas. O quadro apresenta esses valores."
+    },
+    {
+     "tipo": "figura",
+     "imagem": "data/enem/2025/img/blocos/regular_D2_CD7_Q168_tabela.png",
+     "motivo": "figura"
+    },
+    {
+     "tipo": "texto",
+     "texto": "Ela contratará os três produtos numa mesma autoescola de modo que o custo total nessa primeira etapa seja o menor possível.\nA autoescola que será contratada é a"
+    }
+   ]
+  },
+  "atualizado": "2026-12-07",
+  "nota": "Tabela das autoescolas estava partida em 3 pedaços (cabeçalho, 1ª coluna, 2 últimas colunas); remontada numa imagem só."
  }
 }
