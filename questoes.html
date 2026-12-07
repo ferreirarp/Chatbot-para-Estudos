@@ -113,6 +113,7 @@ body.perfil-estudante .dif-sem { display: none; }
 .perfil { display: inline-flex; gap: 4px; align-items: center; font-size: .85rem; }
 .perfil button[aria-pressed="true"] { background: var(--accent); color: var(--accent-fg, #fff); border-color: var(--accent); }
 body.perfil-estudante .so-prof { display: none !important; }
+body:not(.perfil-admin) .so-admin { display: none !important; }
 .distrator { display: grid; grid-template-columns: auto 1fr; gap: 8px; margin-bottom: 6px; }
 .recursos { margin: 4px 0 8px; padding-left: 18px; font-size: .85rem; }
 .recursos .rec-tipo { font-weight: 600; color: var(--muted); }
@@ -369,6 +370,7 @@ dialog.editor::backdrop { background: rgba(10, 14, 20, .55); }
       <span>Ver como:</span>
       <button class="btn" type="button" data-perfil="professor" aria-pressed="false">Professor</button>
       <button class="btn" type="button" data-perfil="estudante" aria-pressed="false">Estudante</button>
+      <button class="btn" type="button" data-perfil="admin" aria-pressed="false" title="Edição, importação e manutenção das questões">Administrador</button>
     </div>
   </header>
 
@@ -394,14 +396,14 @@ dialog.editor::backdrop { background: rgba(10, 14, 20, .55); }
     <div class="fgroup">
       <label class="opt"><input type="checkbox" id="semAnuladas" checked> Ocultar questões anuladas</label>
     </div>
-    <div class="fgroup so-prof">
+    <div class="fgroup so-admin">
       <span class="label">Edições</span>
       <label class="opt"><input type="checkbox" id="soEditadas"> Só questões editadas <span class="n" id="nEditadas">0</span></label>
       <p class="ed-estado" id="edEstado">Edições salvas neste navegador.</p>
       <button class="btn sec" id="baixarEdicoes" type="button">Baixar edições (JSON)</button>
       <button class="btn pri" id="novaQuestao" type="button">+ Nova questão</button>
     </div>
-    <details class="fgroup so-prof" data-grupo="f-manut" id="grupoManut" hidden><summary class="label">Manutenção do banco<span class="nsel"></span></summary>
+    <details class="fgroup so-admin" data-grupo="f-manut" id="grupoManut" hidden><summary class="label">Manutenção do banco<span class="nsel"></span></summary>
       <div class="manut">
         <p class="ed-estado">Abre uma sessão do Claude na nuvem que faz o trabalho e republica esta página. Você recebe um aviso no celular quando terminar.</p>
         <button class="btn sec" type="button" data-disparar="atualizar">Atualizar dados</button>
@@ -456,7 +458,8 @@ dialog.editor::backdrop { background: rgba(10, 14, 20, .55); }
       </details>
       <p class="explica" id="pvAviso"></p>
       <div class="actions">
-        <button class="btn pri" type="button" id="pvImprimir">Imprimir</button>
+        <button class="btn pri" type="button" id="pvBaixarProva">Baixar prova</button>
+        <button class="btn" type="button" id="pvImprimir">Imprimir</button>
         <button class="btn" type="button" id="pvSalvar">Salvar prova</button>
         <button class="btn sec" type="button" id="pvLimpar">Começar outra</button>
       </div>
@@ -466,10 +469,10 @@ dialog.editor::backdrop { background: rgba(10, 14, 20, .55); }
         <div class="actions">
           <button class="btn" type="button" data-exportar="docx">Word (.docx)</button>
           <button class="btn" type="button" data-exportar="pdf">PDF</button>
-          <button class="btn" type="button" id="pvBaixar">HTML</button>
+          <button class="btn" type="button" id="pvBaixar">Página (HTML)</button>
           <button class="btn" type="button" data-exportar="txt">Texto (.txt)</button>
         </div>
-        <p class="explica">O Word também abre no LibreOffice e no Google Docs. PDF e Imprimir usam a janela de impressão do navegador (destino “Salvar como PDF”); aqui no claude.ai, onde ela é bloqueada, baixam um arquivo que abre essa janela sozinho. As opções acima (origem, cartão-resposta, gabarito, cabeçalho e formatação) valem para todos os formatos.</p>
+        <p class="explica">“Baixar prova” salva a prova num arquivo que abre em qualquer navegador, sem imprimir; dentro dele há um botão “Imprimir ou salvar em PDF” para quando você quiser. O Word também abre no LibreOffice e no Google Docs. Aqui no claude.ai a janela de impressão é bloqueada, então Imprimir e PDF baixam esse mesmo arquivo. As opções acima (origem, cartão-resposta, gabarito, cabeçalho e formatação) valem para todos os formatos.</p>
       </fieldset>
       <p class="explica" id="pvEstado"></p>
       <div id="pvSalvas"></div>
@@ -619,15 +622,17 @@ dialog.editor::backdrop { background: rgba(10, 14, 20, .55); }
   const NOME_LINGUA = { ingles: "inglês", espanhol: "espanhol" };
   let respostas = {};  // id -> letra escolhida; "?" = só viu a resposta
   // Perfil: "professor" (quem abre localmente, ou dono/editor da página publicada) vê
-  // comentários pedagógicos, montagem de prova e edição; "estudante" vê a página de treino.
+  // comentários pedagógicos e montagem de prova; "admin" (as mesmas pessoas) vê também
+  // edição, importação e manutenção; "estudante" vê a página de treino.
   // Quem só visualiza a página publicada é sempre estudante. ?estudante força a visão do aluno.
   const PUBLICADA = !!(window.claude && typeof window.claude.use === "function");
   const FORCAR_ESTUDANTE = /[?&]estudante\b/.test(location.search);
   let PERFIL = "estudante";
   const perfilSalvo = () => { try { return localStorage.getItem("banco-perfil"); } catch (e) { return null; } };
   function definirPerfil(p, salvar) {
-    PERFIL = p === "professor" ? "professor" : "estudante";
+    PERFIL = p === "professor" || p === "admin" ? p : "estudante";
     document.body.classList.toggle("perfil-estudante", PERFIL === "estudante");
+    document.body.classList.toggle("perfil-admin", PERFIL === "admin");
     document.querySelectorAll("[data-perfil]").forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.perfil === PERFIL)));
     if (salvar) { try { localStorage.setItem("banco-perfil", PERFIL); } catch (e) { /* sem armazenamento */ } }
   }
@@ -753,7 +758,7 @@ dialog.editor::backdrop { background: rgba(10, 14, 20, .55); }
       + `</div><details class="visao-aluno"><summary>O que o estudante vê</summary>${comentEstudante(q, f)}</details>`;
   }
   function htmlComentario(q, f) {
-    return PERFIL === "professor" ? comentProfessor(q, f) : comentEstudante(q, f);
+    return PERFIL !== "estudante" ? comentProfessor(q, f) : comentEstudante(q, f);
   }
   function preencherComentarios(raiz) {
     raiz.querySelectorAll("[data-coment]").forEach((el) => {
@@ -812,7 +817,7 @@ dialog.editor::backdrop { background: rgba(10, 14, 20, .55); }
 
   function passa(q, ignorar) {
     if (semAnuladas && q.anulada) return false;
-    if (soEditadas && !q.editada) return false;
+    if (soEditadas && PERFIL === "admin" && !q.editada) return false;
     if (lingua && q.lingua && q.lingua !== lingua) return false;
     if (busca && !busca.split(/\s+/).every((t) => q._busca.includes(t))) return false;
     for (const k in filtros) {
@@ -962,7 +967,7 @@ dialog.editor::backdrop { background: rgba(10, 14, 20, .55); }
       ${base}
       ${corpo}
       ${aberta ? (resolvida ? htmlRespostaEsperada(q) : "") : `<ol class="alts" aria-label="Alternativas">${alts}</ol>`}
-      ${(resolvida || q.anulada || PERFIL === "professor") && q.comentario ? `<details class="coment" data-coment="${esc(q.id)}"${resolvida || q.anulada ? " open" : ""}><summary>${PERFIL === "professor" ? "Comentários da questão" : "Entenda a questão"}</summary><div class="coment-corpo">Carregando…</div></details>` : ""}
+      ${(resolvida || q.anulada || PERFIL !== "estudante") && q.comentario ? `<details class="coment" data-coment="${esc(q.id)}"${resolvida || q.anulada ? " open" : ""}><summary>${PERFIL !== "estudante" ? "Comentários da questão" : "Entenda a questão"}</summary><div class="coment-corpo">Carregando…</div></details>` : ""}
       <div class="actions">${q.anulada ? '<span class="feedback">Questão anulada: sem resposta oficial.</span>' : resolvida ? fb + ' <button class="btn" type="button" data-refazer="' + esc(q.id) + '">Refazer</button>' : '<button class="btn" type="button" data-ver="' + esc(q.id) + '">' + (aberta ? "Ver resposta esperada" : "Mostrar resposta") + '</button>'}${botaoProva(q)}${botoesEdicao(q)}</div>
     </article>`;
   }
@@ -1243,7 +1248,7 @@ dialog.editor::backdrop { background: rgba(10, 14, 20, .55); }
     });
   }
   function botoesEdicao(q) {
-    if (!ED.podeEditar || PERFIL !== "professor") return "";
+    if (!ED.podeEditar || PERFIL !== "admin") return "";
     return `<span style="flex:1"></span><button class="btn sec" type="button" data-editar="${esc(q.id)}">Editar questão</button>`
       + (alvosImagem(q.id).length && ED.podeImagem ? `<button class="btn sec" type="button" data-editar-img="${esc(q.id)}">Editar imagem</button>` : "");
   }
@@ -1824,7 +1829,7 @@ dialog.editor::backdrop { background: rgba(10, 14, 20, .55); }
   const salvarMont = () => { try { localStorage.setItem(CHAVE_MONT, JSON.stringify(MONT)); } catch (e) { /* sem armazenamento */ } };
   const estadoProva = (t) => { $("pvEstado").textContent = t; };
   function botaoProva(q) {
-    if (PERFIL !== "professor") return "";
+    if (PERFIL === "estudante") return "";
     const na = MONT.questoes.includes(q.id);
     return `<button class="btn${na ? " na-prova" : ""}" type="button" data-prova="${esc(q.id)}" aria-pressed="${na}">${na ? "✓ Na prova" : "+ Prova"}</button>`;
   }
@@ -1973,12 +1978,13 @@ dialog.editor::backdrop { background: rgba(10, 14, 20, .55); }
     document.body.appendChild(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(a.href), 5000);
   }
   // Dentro do claude.ai a página roda num quadro isolado, onde window.print()
-  // é ignorado em silêncio: lá, imprimir = baixar um HTML que imprime sozinho.
+  // é ignorado em silêncio: lá, imprimir = baixar o HTML (que tem um botão Imprimir).
   const EM_QUADRO = (() => { try { return window.self !== window.top; } catch (_) { return true; } })();
   $("pvImprimir").addEventListener("click", () => imprimir(questoesDaProva()));
+  $("pvBaixarProva").addEventListener("click", () => baixarHTML(questoesDaProva(), false, $("pvBaixarProva")));
   function imprimir(qs, dica) {
     if (!qs.length) return estadoProva("Adicione questões antes de imprimir.");
-    if (EM_QUADRO) return baixarHTML(qs, true, $("pvImprimir"));
+    if (EM_QUADRO) return baixarHTML(qs, true, $("pvImprimir"));  // sem impressão automática: o arquivo tem o botão
     $("impressao").innerHTML = htmlProvaDoc(qs, MONT.opcoes, MONT.titulo);
     const imgs = [...$("impressao").querySelectorAll("img")];
     estadoProva("Preparando a impressão…");
@@ -1992,8 +1998,8 @@ dialog.editor::backdrop { background: rgba(10, 14, 20, .55); }
         try { window.print(); } catch (e) { fim(); }
       });
   }
-  // Documento HTML completo, com as imagens dentro; com autoImprimir, abre a
-  // janela de impressão sozinho ao ser aberto.
+  // Documento HTML completo, com as imagens dentro. Nunca imprime sozinho:
+  // tem um botão "Imprimir ou salvar em PDF" que some na impressão.
   async function documentoHTML(qs, autoImprimir) {
     const div = document.createElement("div");
     div.innerHTML = htmlProvaDoc(qs, MONT.opcoes, MONT.titulo);
@@ -2006,18 +2012,18 @@ dialog.editor::backdrop { background: rgba(10, 14, 20, .55); }
     const css = [...document.querySelectorAll("style")].map((x) => x.textContent).join("\n");
     return `<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${esc(MONT.titulo || "Prova")}</title>`
       + `<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap">`
-      + `<style>${css}\nbody{background:#fff!important;color:#000;padding:12mm!important;max-width:210mm;margin:0 auto}@media print{body{padding:0!important;max-width:none}}</style></head><body>${div.innerHTML}`
-      + (autoImprimir ? `<script>window.addEventListener("load",function(){setTimeout(function(){window.print()},400)})<\/script>` : "") + `</body></html>`;
+      + `<style>${css}\nbody{background:#fff!important;color:#000;padding:12mm!important;max-width:210mm;margin:0 auto}.barra-imprimir{position:sticky;top:0;text-align:right;padding:6px 0;background:#fff}.barra-imprimir button{font:600 15px system-ui,sans-serif;padding:8px 16px;border-radius:8px;border:1px solid #333;background:#f2f2f2;cursor:pointer}@media print{body{padding:0!important;max-width:none}.barra-imprimir{display:none}}</style></head><body>`
+      + `<div class="barra-imprimir"><button type="button" onclick="window.print()">Imprimir ou salvar em PDF</button></div>${div.innerHTML}</body></html>`;
   }
   async function baixarHTML(qs, autoImprimir, botao) {
     if (!qs.length) return estadoProva("Adicione questões à prova ou escolha “da busca atual”.");
     if (botao) botao.disabled = true;
     estadoProva("Preparando o arquivo (as imagens vão dentro dele)…");
     try {
-      await salvarArquivo(autoImprimir ? nomeArquivo("html").replace(/\.html$/, "-imprimir.html") : nomeArquivo("html"), await documentoHTML(qs, autoImprimir), "text/html");
+      await salvarArquivo(nomeArquivo("html"), await documentoHTML(qs), "text/html");
       estadoProva(autoImprimir
-        ? "Arquivo baixado. Abra-o: a janela de impressão aparece sozinha (para PDF, escolha o destino “Salvar como PDF”)."
-        : "Arquivo pronto: abra no navegador e use Imprimir (ou salvar em PDF).");
+        ? "Arquivo baixado (aqui a impressão direta é bloqueada). Abra-o no navegador e clique em “Imprimir ou salvar em PDF” no topo."
+        : "Prova baixada. Abra o arquivo no navegador; para imprimir ou gerar PDF, use o botão no topo do arquivo.");
     } catch (err) {
       estadoProva(err && err.code === "cancelled" ? "" : "Não foi possível gerar o arquivo: " + erroTexto(err));
     } finally { if (botao) botao.disabled = false; }

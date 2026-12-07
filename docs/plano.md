@@ -14,6 +14,8 @@ Feito (03/12/2026): painel “Cabeçalho e formatação” na montagem da prova.
 - Formatação: fonte com ou sem serifa, tamanho 10/11/12/14, espaço entre linhas, margens (1; 1,5; 2,5 cm) e tamanho das imagens (75/100/125%).
 - Word: 2 colunas nas questões (cabeçalho, cartão e gabarito em 1 coluna, por seções contínuas), estilos padrão com fonte e tamanho, rodapé “Página X de Y”. Testado convertendo no LibreOffice; não testado no Microsoft Word.
 
+Feito (07/12/2026): botão “Baixar prova” (arquivo HTML com as imagens dentro, que não imprime sozinho; tem um botão “Imprimir ou salvar em PDF” no topo, que some na impressão). Imprimir e PDF, dentro do claude.ai, baixam esse mesmo arquivo.
+
 A fazer:
 - Modelos prontos (ex.: “simulado”, “lista de exercícios”), se fizerem falta no uso.
 - Alternativas em linha (quando curtas) e outra numeração das questões: não feitos.
@@ -88,4 +90,5 @@ os microdados trazem `ITENS_PROVA` no mesmo formato.
 - Estudante: treino limpo (sem montagem de prova, edição ou manutenção), comentário em linguagem direta e motivadora, o erro do aluno aparece primeiro, com leituras para revisar.
 - Professor: análise da questão, como trabalhar em sala e ligação com a atualidade (com links), mais a visão do estudante recolhida.
 - Fichas no formato novo: campo `dica` (estudante) e bloco `professor` (`analise`, `em_sala`, `atualidades`, `recursos`). Todas as fichas (287) já estão no formato novo.
+- Modo **administrador** (07/12/2026): mesmas pessoas que veem o professor (dono e editores; localmente, quem abre o arquivo). Só nele aparecem "Editar questão/imagem", o grupo "Edições" (+ Nova questão, baixar edições) e "Manutenção do banco". O professor fica só com comentários e montagem de prova.
 - Limite: o conteúdo do professor vai junto no código da página; um aluno com conhecimento técnico consegue lê-lo. Não guardar ali nada que precise ser sigiloso.
