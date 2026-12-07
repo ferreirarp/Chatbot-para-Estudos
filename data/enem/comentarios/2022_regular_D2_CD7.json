@@ -710,5 +710,715 @@
    "https://descomplica.com.br/gabarito-enem/questoes/2022/segundo-dia/o-resultado-que-eles-obtiveram-foi-de/",
    "https://plataformaassaad.com.br/questao-100-caderno-azul-do-enem-2022-d2/"
   ]
+ },
+ "101": {
+  "enunciado": "Depois do corte, a sacarose da cana começa a ser consumida por microrganismos. Um quadro dá, para cinco tipos de cana, a **sacarose inicial** (g/L) e a **concentração de microrganismos** (mg/L):\n\n| | RB72 | RB84 | RB92 | SP79 | SP80 |\n|---|---|---|---|---|---|\n| sacarose | 13,0 | 18,0 | 16,0 | 14,0 | 17,0 |\n| microrganismos | 0,7 | 0,8 | 0,6 | 0,5 | 0,9 |\n\nRegra dada: em 10 horas, a sacarose cai cerca de **50% para cada 1,0 mg/L** de microrganismos.\n\nA pergunta: qual cana terá **mais sacarose 10 h após o corte**?",
+  "correta": "A perda é proporcional: 0,5 mg/L → 25%; 0,6 → 30%; 0,7 → 35% e assim por diante. Calcule o que **sobra**:\n- RB72: 13 × 0,65 = 8,45 g/L\n- RB84: 18 × 0,60 = 10,8 g/L\n- **RB92: 16 × 0,70 = 11,2 g/L**\n- SP79: 14 × 0,75 = 10,5 g/L\n- SP80: 17 × 0,55 = 9,35 g/L\n\nA maior é a **RB92**. Resposta **C**.\n\n(Mesmo lendo a regra como \"meia-vida\", multiplicando por 0,5 elevado à concentração, a ordem não muda: RB92 continua na frente, com cerca de 10,6 g/L.)",
+  "distratores": {
+   "A": "A RB72 começa com a menor sacarose e termina com a menor de todas (8,45 g/L). Não identificamos um raciocínio comum que a favoreça.",
+   "B": "A RB84 tem a **maior sacarose inicial** (18 g/L), mas perde 40% e fica com 10,8 g/L, abaixo da RB92. É a escolha de quem olha só a primeira linha.",
+   "D": "A SP79 tem a **menor carga de microrganismos** (perde só 25%), mas começa com pouco açúcar e fica com 10,5 g/L. É a escolha de quem olha só a segunda linha.",
+   "E": "A SP80 tem muita sacarose no início (17 g/L), mas a maior carga de microrganismos: perde 45% e fica com 9,35 g/L."
+  },
+  "dica": "Quando há dois fatores (quanto tem e quanto perde), **calcule o resultado final** de cada opção. Escolher pelo melhor de um fator só é a armadilha.",
+  "recursos": [
+   {
+    "titulo": "Questão 101 do ENEM 2022, prova azul: resolução (Prepara Enem / Sistema Poliedro)",
+    "url": "https://www.preparaenem.com/enem/enem-2022-questao-101-prova-azul.htm",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Prepara Enem / Sistema Poliedro"
+   },
+   {
+    "titulo": "Cana-de-açúcar (inclui o processamento até o etanol)",
+    "url": "https://pt.wikipedia.org/wiki/Cana-de-a%C3%A7%C3%BAcar",
+    "tipo": "wikipedia",
+    "trecho": "analise"
+   },
+   {
+    "titulo": "Etanol como combustível no Brasil",
+    "url": "https://pt.wikipedia.org/wiki/Etanol_como_combust%C3%ADvel_no_Brasil",
+    "tipo": "wikipedia",
+    "trecho": "dica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Química",
+    "conteudo": "Energias Químicas no Cotidiano",
+    "topico": "Biocombustíveis",
+    "subtopico": "Perda de sacarose da cana após o corte e rendimento de etanol"
+   },
+   {
+    "disciplina": "Química",
+    "conteudo": "Compostos de Carbono",
+    "topico": "Fermentação",
+    "subtopico": "Fermentação da sacarose a etanol"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "porcentagem e juros",
+    "subtopico": "Redução percentual proporcional à concentração"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** comparar opções combinando dois dados de uma tabela.\n\n**O que facilita:** as contas são de porcentagem simples.\n\n**O que dificulta:** é preciso combinar as duas linhas; B (maior sacarose inicial) e D (menos microrganismos) pegam quem olha um dado só.\n\n**Dados do INEP:** H26 (avaliar impactos em ambientes naturais decorrentes de atividades sociais ou econômicas / processos de produção); difícil.",
+   "em_sala": "Proponha que os alunos montem a tabela no papel ou numa planilha, com uma coluna para \"porcentagem perdida\" e outra para \"sacarose final\". Discuta por que as usinas tentam moer a cana poucas horas depois do corte.",
+   "atualidades": "O Brasil é o maior produtor de etanol de cana do mundo; perdas pós-colheita (tempo entre corte e moagem) afetam diretamente a produtividade das usinas.",
+   "recursos": [
+    {
+     "titulo": "Cana-de-açúcar (inclui o processamento até o etanol)",
+     "url": "https://pt.wikipedia.org/wiki/Cana-de-a%C3%A7%C3%BAcar",
+     "tipo": "wikipedia"
+    },
+    {
+     "titulo": "Etanol como combustível no Brasil",
+     "url": "https://pt.wikipedia.org/wiki/Etanol_como_combust%C3%ADvel_no_Brasil",
+     "tipo": "wikipedia"
+    },
+    {
+     "titulo": "Questão 101 do ENEM 2022, prova azul: resolução (Prepara Enem / Sistema Poliedro)",
+     "url": "https://www.preparaenem.com/enem/enem-2022-questao-101-prova-azul.htm",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://www.preparaenem.com/enem/enem-2022-questao-101-prova-azul.htm"
+  ]
+ },
+ "102": {
+  "enunciado": "O teste de **PCR** para covid-19 usa uma enzima **DNA polimerase** para multiplicar (amplificar) o material genético do vírus e detectá-lo. Só que o SARS-CoV-2 é um **vírus de RNA**. Antes da PCR, é preciso fazer uma etapa extra.\n\nA pergunta: para que serve essa etapa?",
+  "correta": "A DNA polimerase da PCR **só copia DNA**; ela não usa RNA como molde. Então, antes, a enzima **transcriptase reversa** converte o RNA do vírus em **DNA complementar (cDNA)**. Esse cDNA é o que a PCR amplifica. Por isso o exame se chama **RT-PCR** (RT = *reverse transcription*, transcrição reversa). Resposta **E**.",
+  "distratores": {
+   "A": "Concentrar o RNA não resolve o problema: a polimerase da PCR continuaria sem conseguir copiá-lo. A etapa necessária é transformar RNA em DNA.",
+   "B": "Detectar **anticorpos** é outro tipo de exame (sorológico), que mostra a resposta do corpo, não o material genético do vírus.",
+   "C": "A PCR já multiplica o material genético em milhões de cópias; cultivar o vírus seria lento, arriscado e desnecessário.",
+   "D": "Purificar os ácidos nucleicos é um passo de preparo comum, mas não é o que \"permite\" a amplificação: mesmo purificado, o RNA não serve de molde para a DNA polimerase."
+  },
+  "dica": "Vírus de **RNA** + técnica que copia **DNA** = precisa de **transcrição reversa** (RNA → cDNA) antes.",
+  "recursos": [
+   {
+    "titulo": "Questão 102 do ENEM 2022, prova azul: resolução (Prepara Enem / Sistema Poliedro)",
+    "url": "https://www.preparaenem.com/enem/enem-2022-questao-102-prova-azul.htm",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Prepara Enem / Sistema Poliedro"
+   },
+   {
+    "titulo": "RT-PCR",
+    "url": "https://pt.wikipedia.org/wiki/RT-PCR",
+    "tipo": "wikipedia",
+    "trecho": "analise"
+   },
+   {
+    "titulo": "PCR quantitativo em tempo real",
+    "url": "https://pt.wikipedia.org/wiki/PCR_quantitativo_em_tempo_real",
+    "tipo": "wikipedia",
+    "trecho": "dica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Moléculas, células e tecidos",
+    "topico": "Aplicações de tecnologias relacionadas ao DNA a investigações científicas, determinação da paternidade, investigação criminal e identificação de indivíduos",
+    "subtopico": "RT-PCR: transcrição reversa antes da amplificação"
+   },
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Identidade dos seres vivos",
+    "topico": "Vírus, procariontes e eucariontes",
+    "subtopico": "SARS-CoV-2 como vírus de RNA"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** entender por que o diagnóstico de um vírus de RNA exige a transcrição reversa antes da PCR.\n\n**O que facilita:** o próprio nome do exame (RT-PCR) ficou conhecido na pandemia.\n\n**O que dificulta:** A e D descrevem etapas de laboratório que parecem razoáveis; só quem sabe que a polimerase copia DNA identifica o passo indispensável. Foi uma das questões mais difíceis da prova.\n\n**Dados do INEP:** H29 (interpretar experimentos ou técnicas que envolvem seres vivos); classificada como \"impossível\" na escala de dificuldade.",
+   "em_sala": "Desenhe no quadro o fluxo: RNA viral → (transcriptase reversa) → cDNA → (DNA polimerase, ciclos de temperatura) → milhões de cópias. Lembre que a transcriptase reversa foi descoberta em retrovírus, como o HIV.",
+   "atualidades": "O RT-PCR continua sendo o exame de referência para covid-19, dengue, zika e outros vírus de RNA; a rede de laboratórios montada na pandemia passou a ser usada na vigilância de outras doenças.",
+   "recursos": [
+    {
+     "titulo": "RT-PCR",
+     "url": "https://pt.wikipedia.org/wiki/RT-PCR",
+     "tipo": "wikipedia"
+    },
+    {
+     "titulo": "PCR quantitativo em tempo real",
+     "url": "https://pt.wikipedia.org/wiki/PCR_quantitativo_em_tempo_real",
+     "tipo": "wikipedia"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://www.preparaenem.com/enem/enem-2022-questao-102-prova-azul.htm"
+  ]
+ },
+ "103": {
+  "enunciado": "Num teste de atrito, uma muleta é pressionada contra o chão por uma força **F paralela à própria muleta**. O ângulo com a vertical aumenta devagar até o **ângulo crítico**, logo antes de a ponta escorregar. A muleta está inclinada com o topo para a direita.\n\nA pergunta: qual esquema mostra corretamente **peso (P)**, **normal (N)** e **atrito estático (fₑ)**, além de F?",
+  "correta": "Veja cada força:\n- **F**: paralela à muleta, empurrando para baixo e para a **esquerda** (pelo eixo da muleta).\n- **Peso**: vertical, para baixo, aplicado no **centro de massa (CM)**.\n- **Normal**: vertical, para cima, aplicada pelo chão no **ponto de contato**.\n- **Atrito**: no ponto de contato, **horizontal**, contra a tendência de deslizar. Como F empurra a ponta para a esquerda, o atrito aponta para a **direita**.\n\nO esquema com tudo isso é o da alternativa **E**.",
+  "distratores": {
+   "A": "Desenha F **vertical** (o enunciado diz que ela fica paralela à muleta) e põe o peso no ponto de contato com o chão, não no CM.",
+   "B": "F vertical, normal aplicada no CM (a normal é feita pelo chão, no contato) e atrito para a esquerda, no mesmo sentido da tendência de deslizar.",
+   "C": "F e atrito estão certos, mas o **peso** aparece no ponto de contato; ele age no centro de massa.",
+   "D": "A normal aparece no CM, e o atrito aponta para a **esquerda**: somado à componente horizontal de F, ele faria a muleta escorregar, em vez de segurá-la."
+  },
+  "dica": "Cada força tem **ponto de aplicação**: peso no centro de massa; normal e atrito onde há **contato**. O atrito estático aponta **contra** o deslizamento que aconteceria sem ele.",
+  "recursos": [
+   {
+    "titulo": "Questão 103 comentada (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2022/segundo-dia/o-esquema-que-representa-corretamente-todas-forcas-que-atuam-sobre-muleta-quando-ela-atinge-o/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   },
+   {
+    "titulo": "Questão 103 do ENEM 2022, prova azul: resolução (Prepara Enem / Sistema Poliedro)",
+    "url": "https://www.preparaenem.com/enem/enem-2022-questao-103-prova-azul.htm",
+    "tipo": "comentario",
+    "trecho": "analise",
+    "credito": "Prepara Enem / Sistema Poliedro"
+   },
+   {
+    "titulo": "Dinâmica: questões do ENEM resolvidas (Projeto Agatha)",
+    "url": "https://projetoagathaedu.com.br/questoes-enem/resolucao-fisica/mecanica/dinamica-1.php",
+    "tipo": "comentario",
+    "trecho": "dica",
+    "credito": "Projeto Agatha"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Física",
+    "conteudo": "O movimento, o equilíbrio e a descoberta de leis físicas",
+    "topico": "Diagramas de forças",
+    "subtopico": "Forças numa muleta inclinada: pontos de aplicação"
+   },
+   {
+    "disciplina": "Física",
+    "conteudo": "O movimento, o equilíbrio e a descoberta de leis físicas",
+    "topico": "Força de atrito, força peso, força normal de contato e tração",
+    "subtopico": "Sentido do atrito estático no ângulo crítico"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** montar um diagrama de forças com direção, sentido e ponto de aplicação corretos.\n\n**O que facilita:** é possível eliminar alternativas uma a uma (F vertical, peso fora do CM).\n\n**O que dificulta:** o sentido do atrito: muitos alunos pensam que ele sempre aponta \"para trás\" sem analisar a tendência de movimento.\n\n**Dados do INEP:** H20 (caracterizar causas ou efeitos dos movimentos); difícil.",
+   "em_sala": "Leve uma vassoura e peça a um aluno que a empurre contra o chão pelo cabo, inclinando cada vez mais, até escorregar. Pergunte para onde a ponta escorrega e, portanto, para onde o atrito estava apontando antes.",
+   "atualidades": "Ensaios de atrito (tribologia) definem a segurança de pisos, calçados e ponteiras de muletas e bengalas; normas técnicas exigem ponteiras de borracha que não deslizem em pisos molhados.",
+   "recursos": [
+    {
+     "titulo": "Questão 103 comentada (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2022/segundo-dia/o-esquema-que-representa-corretamente-todas-forcas-que-atuam-sobre-muleta-quando-ela-atinge-o/",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Dinâmica: questões do ENEM resolvidas (Projeto Agatha)",
+     "url": "https://projetoagathaedu.com.br/questoes-enem/resolucao-fisica/mecanica/dinamica-1.php",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://www.preparaenem.com/enem/enem-2022-questao-103-prova-azul.htm",
+   "https://descomplica.com.br/gabarito-enem/questoes/2022/segundo-dia/o-esquema-que-representa-corretamente-todas-forcas-que-atuam-sobre-muleta-quando-ela-atinge-o/"
+  ]
+ },
+ "104": {
+  "enunciado": "O **doping sanguíneo** com **eritropoietina (EPO)** é proibido no esporte. A EPO é um hormônio dos rins e do fígado que regula a **eritropoiese**, a produção de **hemácias** (glóbulos vermelhos). Injetada em excesso, aumenta a capacidade de exercício.\n\nA pergunta: esse doping aumenta o quê?",
+  "correta": "Mais EPO → a medula óssea fabrica **mais hemácias** → há mais **hemoglobina** no sangue → o sangue leva **mais oxigênio** aos músculos por minuto. Com mais oxigênio, o músculo sustenta a respiração aeróbica por mais tempo, e a resistência do atleta aumenta. Resposta **E**.",
+  "distratores": {
+   "A": "A EPO não acelera o coração. Com mais oxigênio por batimento, a tendência é até o coração trabalhar com frequência menor para o mesmo esforço.",
+   "B": "A capacidade pulmonar (volume de ar nos pulmões) depende do tórax e dos pulmões, que a EPO não altera.",
+   "C": "Ganho de massa muscular é efeito de esteroides anabolizantes, outro tipo de doping.",
+   "D": "Mais oxigênio favorece a atividade **aeróbica**. A anaeróbica é a que o músculo usa quando falta oxigênio."
+  },
+  "dica": "Ligue o nome ao efeito: **eritro** = vermelho; **poiese** = produção. Mais hemácias = mais **oxigênio** transportado.",
+  "recursos": [
+   {
+    "titulo": "Questão 104 comentada (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2022/segundo-dia/esse-tipo-de-doping-esta-diretamente-relacionado-ao-aumento-da/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   },
+   {
+    "titulo": "Questão 104, caderno azul do ENEM 2022 (Plataforma Assaad)",
+    "url": "https://plataformaassaad.com.br/questao-104-caderno-azul-do-enem-2022-d2/",
+    "tipo": "comentario",
+    "trecho": "D",
+    "credito": "Plataforma Assaad"
+   },
+   {
+    "titulo": "Sistema circulatório: questões do ENEM resolvidas (Projeto Agatha)",
+    "url": "https://projetoagathaedu.com.br/questoes-enem/resolucao-biologia/fisiologia/sistema-circulatorio.php",
+    "tipo": "comentario",
+    "trecho": "analise",
+    "credito": "Projeto Agatha"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Identidade dos seres vivos",
+    "topico": "Embriologia, anatomia e fisiologia humana",
+    "subtopico": "Eritropoietina, hemácias e transporte de oxigênio"
+   },
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Qualidade de vida das populações humanas",
+    "topico": "Exercícios físicos e vida saudável",
+    "subtopico": "Doping sanguíneo no esporte"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** relacionar um hormônio à produção de hemácias e ao transporte de oxigênio.\n\n**O que facilita:** o texto define eritropoiese; quem lembra que hemácias levam oxigênio acerta.\n\n**O que dificulta:** A e B parecem ligados a \"ter mais fôlego\".\n\n**Dados do INEP:** H18 (relacionar propriedades físicas, químicas ou biológicas de produtos, sistemas ou procedimentos tecnológicos às finalidades a que se destinam); mediana.",
+   "em_sala": "Compare o doping com o treino em altitude, que aumenta naturalmente a produção de EPO e de hemácias. Discuta também o risco do doping: sangue mais viscoso, trombose e infarto.",
+   "atualidades": "Casos de doping com EPO marcaram o ciclismo (o caso Lance Armstrong); a EPO sintética também é um remédio legítimo para pacientes com anemia por doença renal crônica.",
+   "recursos": [
+    {
+     "titulo": "Questão 104 comentada (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2022/segundo-dia/esse-tipo-de-doping-esta-diretamente-relacionado-ao-aumento-da/",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Sistema circulatório: questões do ENEM resolvidas (Projeto Agatha)",
+     "url": "https://projetoagathaedu.com.br/questoes-enem/resolucao-biologia/fisiologia/sistema-circulatorio.php",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2022/segundo-dia/esse-tipo-de-doping-esta-diretamente-relacionado-ao-aumento-da/",
+   "https://plataformaassaad.com.br/questao-104-caderno-azul-do-enem-2022-d2/"
+  ]
+ },
+ "105": {
+  "enunciado": "Duas barreiras numa pista de corrida, com colisões de **mesma duração**:\n- **pneus**: o carro bate e **volta** com velocidade menor;\n- **blocos deformáveis**: o carro bate e **para** (não volta).\n\nA pergunta: em qual colisão a força média sobre o carro é maior, e em qual se dissipa mais energia mecânica?",
+  "correta": "**Força média** = variação da quantidade de movimento ÷ tempo. Seja v a velocidade de chegada.\n- Blocos: o carro vai de v a 0 → variação = m·v.\n- Pneus: vai de v a **−v'** (volta) → variação = m·(v + v'), **maior**.\n\nCom o mesmo tempo, a força média é **maior nos pneus**.\n\n**Energia dissipada**: nos blocos, toda a energia cinética some (o carro para). Nos pneus, parte volta como energia cinética do carro (velocidade v'). Então se dissipa **mais nos blocos**.\n\nResposta **A**.",
+  "distratores": {
+   "B": "Inverte as duas conclusões. Parece natural pensar que \"parar de vez\" exige força maior, mas inverter o sentido do movimento exige uma variação de quantidade de movimento maior.",
+   "C": "A energia dissipada não é a mesma: nos pneus o carro ainda sai com energia cinética, então se dissipou menos.",
+   "D": "Acerta a força, mas erra a energia: a barreira de pneus devolve parte da energia ao carro, por isso dissipa **menos**.",
+   "E": "Acerta a energia, mas erra a força: com o mesmo tempo de colisão, quem tem maior variação de quantidade de movimento (o carro que volta) sofre força média maior."
+  },
+  "dica": "Teorema do impulso: **F·Δt = m·Δv**. Voltar depois da batida aumenta Δv. Energia que \"volta\" no movimento é energia que **não** foi dissipada.",
+  "recursos": [
+   {
+    "titulo": "Questão 105 comentada (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2022/segundo-dia/comparando-duas-situacoes-como-ficam-forca-media-exercida-sobre-o-carro-e-energia-mecanica-d/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   },
+   {
+    "titulo": "Questão 105 do ENEM 2022, prova azul: resolução (Prepara Enem / Sistema Poliedro)",
+    "url": "https://www.preparaenem.com/enem/enem-2022-questao-105-prova-azul.htm",
+    "tipo": "comentario",
+    "trecho": "analise",
+    "credito": "Prepara Enem / Sistema Poliedro"
+   },
+   {
+    "titulo": "Física no ENEM 2022: questões resolvidas (Projeto Agatha)",
+    "url": "https://projetoagathaedu.com.br/questoes-enem/resolucao-fisica/por-ano/2022.php",
+    "tipo": "comentario",
+    "trecho": "dica",
+    "credito": "Projeto Agatha"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Física",
+    "conteudo": "O movimento, o equilíbrio e a descoberta de leis físicas",
+    "topico": "Lei da conservação da quantidade de movimento (momento linear) e teorema do impulso",
+    "subtopico": "Força média em colisão com e sem retorno"
+   },
+   {
+    "disciplina": "Física",
+    "conteudo": "Energia, trabalho e potência",
+    "topico": "Conservação de energia mecânica e dissipação de energia",
+    "subtopico": "Energia dissipada em colisão inelástica e parcialmente elástica"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** usar o teorema do impulso e a dissipação de energia para comparar duas colisões.\n\n**O que facilita:** o enunciado fixa o mesmo tempo de colisão.\n\n**O que dificulta:** a intuição diz que parar de vez é \"mais violento\" (B e E). É preciso perceber que inverter o sentido exige variação maior de quantidade de movimento.\n\n**Dados do INEP:** H18; difícil.",
+   "em_sala": "Jogue uma bolinha de borracha e uma de massinha contra a parede. Pergunte qual recebeu mais impulso (a que voltou) e qual perdeu mais energia (a que grudou). Depois ligue a airbags e zonas de deformação dos carros.",
+   "atualidades": "Barreiras de proteção em autódromos e rodovias (como as barreiras TecPro e de pneus) são projetadas para aumentar o tempo de colisão e absorver energia, reduzindo a força sobre o piloto.",
+   "recursos": [
+    {
+     "titulo": "Questão 105 comentada (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2022/segundo-dia/comparando-duas-situacoes-como-ficam-forca-media-exercida-sobre-o-carro-e-energia-mecanica-d/",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Física no ENEM 2022: questões resolvidas (Projeto Agatha)",
+     "url": "https://projetoagathaedu.com.br/questoes-enem/resolucao-fisica/por-ano/2022.php",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://www.preparaenem.com/enem/enem-2022-questao-105-prova-azul.htm",
+   "https://descomplica.com.br/gabarito-enem/questoes/2022/segundo-dia/comparando-duas-situacoes-como-ficam-forca-media-exercida-sobre-o-carro-e-energia-mecanica-d/"
+  ]
+ },
+ "106": {
+  "enunciado": "A **penicilamina** é um remédio eliminado na **urina (pH entre 5 e 7)**. Ela tem três grupos que podem perder ou ganhar H⁺:\n- **carboxila** (—COOH): pKa 1,8;\n- **amino** (—NH₂), que pode virar amínio (—NH₃⁺): pKa 7,9;\n- **tiol** (—SH): pKa 10,5.\n\nA pergunta: que forma da molécula predomina na urina?",
+  "correta": "Regra prática: se o **pH é maior que o pKa**, o grupo está na forma **sem o H⁺** (desprotonada); se o **pH é menor que o pKa**, está **com o H⁺** (protonada).\n- Carboxila: pH (5 a 7) > 1,8 → perde o H⁺ → **—COO⁻**.\n- Amino: pH < 7,9 → fica com o H⁺ → **—NH₃⁺**.\n- Tiol: pH < 10,5 → fica com o H⁺ → **—SH**.\n\nA forma com COO⁻, NH₃⁺ e SH é a da alternativa **C**.",
+  "distratores": {
+   "A": "Mostra o tiol como S⁻ e o amino como NH₂: seria a forma em meio **muito básico** (pH acima de 10,5), não na urina.",
+   "B": "Desprotona o tiol (pKa 10,5, bem acima do pH) e mantém a carboxila como COOH (pKa 1,8, bem abaixo). Inverte a lógica nos dois grupos.",
+   "D": "Acerta o amínio, mas desprotona o tiol e mantém a carboxila protonada: troca os papéis dos dois grupos ácidos.",
+   "E": "Mantém a carboxila como COOH; isso só aconteceria em pH abaixo de 1,8 (meio fortemente ácido, como o do estômago)."
+  },
+  "dica": "Compare **pH com pKa**: pH > pKa → forma sem H⁺; pH < pKa → forma com H⁺. Faça isso grupo por grupo.",
+  "recursos": [
+   {
+    "titulo": "Questão 106 comentada (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2022/segundo-dia/qual-estrutura-derivada-da-penicilamina-e-predominantemente-encontrada-na-urina/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   },
+   {
+    "titulo": "Questão 106, caderno azul do ENEM 2022 (Plataforma Assaad)",
+    "url": "https://plataformaassaad.com.br/questao-106-caderno-azul-do-enem-2022-d2/",
+    "tipo": "comentario",
+    "trecho": "analise",
+    "credito": "Plataforma Assaad"
+   },
+   {
+    "titulo": "Resolução comentada do 2º dia do ENEM 2022 (Curso Objetivo, PDF; confira a numeração do caderno)",
+    "url": "https://curso-objetivo.br/vestibular/resolucao_comentada/enem/2022/2dia/enem2022_2dia.pdf",
+    "tipo": "comentario",
+    "trecho": "dica",
+    "credito": "Curso Objetivo"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Química",
+    "conteudo": "Transformação Química e Equilíbrio",
+    "topico": "Produto iônico da água, equilíbrio ácido-base e pH. Solubilidade dos sais e hidrólise",
+    "subtopico": "Forma predominante de grupos ionizáveis conforme pH e pKa"
+   },
+   {
+    "disciplina": "Química",
+    "conteudo": "Compostos de Carbono",
+    "topico": "Estrutura e propriedades de compostos orgânicos nitrogenados",
+    "subtopico": "Grupos carboxila, amino e tiol numa mesma molécula"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** prever o estado de ionização de cada grupo comparando pH e pKa.\n\n**O que facilita:** o texto dá os três pKa e a definição.\n\n**O que dificulta:** a regra pH × pKa costuma não ser ensinada no ensino médio; o grupo amino, que **ganha** H⁺, confunde quem pensa só em ácidos. Foi uma das questões mais difíceis da prova.\n\n**Dados do INEP:** H24 (utilizar códigos e nomenclatura da química para caracterizar materiais, substâncias ou transformações); classificada como \"impossível\" na escala de dificuldade.",
+   "em_sala": "Desenhe uma régua de pH de 0 a 14 e marque os três pKa. Pinte a faixa da urina (5 a 7). Para cada grupo, os alunos decidem de que lado da marca a urina está. Depois repita para o estômago (pH 2) e para o sangue (pH 7,4).",
+   "atualidades": "O pH dos fluidos do corpo determina a forma em que um remédio é absorvido e eliminado; por isso alguns medicamentos devem ser tomados em jejum e outros com alimentos.",
+   "recursos": [
+    {
+     "titulo": "Questão 106 comentada (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2022/segundo-dia/qual-estrutura-derivada-da-penicilamina-e-predominantemente-encontrada-na-urina/",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Questão 106, caderno azul do ENEM 2022 (Plataforma Assaad)",
+     "url": "https://plataformaassaad.com.br/questao-106-caderno-azul-do-enem-2022-d2/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2022/segundo-dia/qual-estrutura-derivada-da-penicilamina-e-predominantemente-encontrada-na-urina/",
+   "https://plataformaassaad.com.br/questao-106-caderno-azul-do-enem-2022-d2/",
+   "https://curso-objetivo.br/vestibular/resolucao_comentada/enem/2022/2dia/enem2022_2dia.pdf"
+  ]
+ },
+ "107": {
+  "enunciado": "Para fazer **etanol de segunda geração** a partir de biomassa (bagaço, palha), a celulose precisa ser quebrada em açúcares menores. O esquema mostra essa quebra (hidrólise) em **meio ácido**: um H⁺ entra no início e **sai de novo no final**.\n\nA pergunta: qual é a função do H⁺?",
+  "correta": "O H⁺ participa de uma etapa intermediária (ativa a ligação entre as unidades de glicose), mas é **regenerado** ao fim do processo: não é consumido. Uma substância que acelera a reação e sai intacta é um **catalisador**. Ela cria um caminho com **energia de ativação menor** e, assim, **aumenta a velocidade da reação**. Resposta **C**.",
+  "distratores": {
+   "A": "O H⁺ não atua como solvente; a água é o meio. Ele participa da reação e é recuperado no final.",
+   "B": "Catalisador não desloca equilíbrio: acelera igualmente a reação direta e a inversa, e o sistema só chega mais rápido ao mesmo equilíbrio.",
+   "D": "A constante de equilíbrio depende só da temperatura; catalisador não a altera.",
+   "E": "O H⁺ se liga a um oxigênio da ligação glicosídica (protonação), mas isso é uma etapa da reação, não uma ligação de hidrogênio entre moléculas."
+  },
+  "dica": "Apareceu dos dois lados do mecanismo (entra e sai igual)? É **catalisador**: muda a **velocidade**, não o equilíbrio.",
+  "recursos": [
+   {
+    "titulo": "Questão 107 comentada (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2022/segundo-dia/nessa-conversao-de-polissacarideos-funcao-ion-h-e/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   },
+   {
+    "titulo": "Química no ENEM 2022: questões (Projeto Agatha)",
+    "url": "https://projetoagathaedu.com.br/questoes-enem/quimica/por-ano/2022.php",
+    "tipo": "comentario",
+    "trecho": "analise",
+    "credito": "Projeto Agatha"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Química",
+    "conteudo": "Dinâmica das Transformações Químicas",
+    "topico": "Fatores que alteram a velocidade de reação: concentração, pressão, temperatura e catalisador",
+    "subtopico": "Catálise ácida na hidrólise da celulose"
+   },
+   {
+    "disciplina": "Química",
+    "conteudo": "Energias Químicas no Cotidiano",
+    "topico": "Biocombustíveis",
+    "subtopico": "Etanol de segunda geração a partir de biomassa celulósica"
+   },
+   {
+    "disciplina": "Química",
+    "conteudo": "Compostos de Carbono",
+    "topico": "Amido, glicogênio e celulose",
+    "subtopico": "Hidrólise de polissacarídeos"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** reconhecer o papel de catalisador num mecanismo.\n\n**O que facilita:** o H⁺ aparece no começo e no fim do esquema.\n\n**O que dificulta:** o esquema é detalhado e as alternativas B e D misturam equilíbrio com cinética, confusão comum entre alunos.\n\n**Dados do INEP:** H24; dificílima.",
+   "em_sala": "Mostre a decomposição da água oxigenada com e sem uma pitada de fermento biológico ou batata crua (catalase). Peça que os alunos expliquem por que o catalisador \"sobra\" no final e o que ele muda.",
+   "atualidades": "O etanol de segunda geração, feito do bagaço e da palha da cana, já é produzido em usinas no Brasil; ele aumenta a produção sem ampliar a área plantada.",
+   "recursos": [
+    {
+     "titulo": "Questão 107 comentada (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2022/segundo-dia/nessa-conversao-de-polissacarideos-funcao-ion-h-e/",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Química no ENEM 2022: questões (Projeto Agatha)",
+     "url": "https://projetoagathaedu.com.br/questoes-enem/quimica/por-ano/2022.php",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2022/segundo-dia/nessa-conversao-de-polissacarideos-funcao-ion-h-e/"
+  ]
+ },
+ "108": {
+  "enunciado": "Uma analista quer saber quanto **ácido tartárico** há num vinho. Ela neutraliza **25,0 mL** de vinho com **NaOH 0,10 mol/L** e gasta **8,0 mL** da base. A equação mostra que **1 ácido tartárico reage com 2 NaOH** (o ácido tem duas carboxilas). Massa molar do ácido: 150 g/mol.\n\nA pergunta: qual é a concentração do ácido no vinho, em g/L?",
+  "correta": "**1. Mols de NaOH gastos:** 0,10 mol/L × 0,008 L = **0,0008 mol**.\n\n**2. Mols de ácido (proporção 1 : 2):** 0,0008 ÷ 2 = **0,0004 mol**.\n\n**3. Concentração em mol/L** (só no volume do vinho, 25 mL): 0,0004 ÷ 0,025 = **0,016 mol/L**.\n\n**4. Em g/L:** 0,016 × 150 = **2,4 g/L**. Resposta **B**.",
+  "distratores": {
+   "A": "1,8 g/L sai de dividir pelo **volume total** depois da titulação (25 + 8 = 33 mL): 0,0004 ÷ 0,033 × 150 ≈ 1,8. A concentração pedida é a do vinho, ou seja, nos 25 mL da amostra.",
+   "C": "3,6 g/L sai de cometer dois erros juntos: esquecer a proporção 1 : 2 e dividir pelo volume total de 33 mL (0,0008 ÷ 0,033 × 150 ≈ 3,6).",
+   "D": "4,8 g/L sai de **esquecer a proporção 1 : 2**, como se cada ácido reagisse com um só NaOH (0,0008 ÷ 0,025 × 150).",
+   "E": "9,6 g/L sai de **inverter a proporção**: multiplicar os mols de NaOH por 2 em vez de dividir (0,0016 ÷ 0,025 × 150)."
+  },
+  "dica": "Em titulação, siga a ordem: mols do titulante → **proporção da equação** → mols do analito → divida pelo volume **da amostra**.",
+  "recursos": [
+   {
+    "titulo": "Questão 108 comentada (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2022/segundo-dia/concentracao-de-acido-tartarico-no-vinho-analisado-e-mais-proxima-de/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   },
+   {
+    "titulo": "Questão 108, caderno azul do ENEM 2022 (Plataforma Assaad)",
+    "url": "https://plataformaassaad.com.br/questao-108-caderno-azul-do-enem-2022-d2/",
+    "tipo": "comentario",
+    "trecho": "analise",
+    "credito": "Plataforma Assaad"
+   },
+   {
+    "titulo": "Aspectos quantitativos das soluções: questões do ENEM (Projeto Agatha)",
+    "url": "https://projetoagathaedu.com.br/questoes-enem/quimica-3/dissolucao/aspectos-quantitativos-das-solucoes.php",
+    "tipo": "comentario",
+    "trecho": "dica",
+    "credito": "Projeto Agatha"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Química",
+    "conteudo": "Representação das transformações químicas",
+    "topico": "Cálculos estequiométricos",
+    "subtopico": "Titulação de ácido diprótico com NaOH (proporção 1 : 2)"
+   },
+   {
+    "disciplina": "Química",
+    "conteudo": "Água",
+    "topico": "Concentração das soluções",
+    "subtopico": "Conversão de mol/L para g/L"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** calcular a concentração de um ácido por titulação, respeitando a estequiometria.\n\n**O que facilita:** a equação balanceada está desenhada.\n\n**O que dificulta:** cada erro comum tem alternativa própria (esquecer o 2, inverter o 2, usar o volume total); todas conferidas.\n\n**Dados do INEP:** H25 (caracterizar materiais ou substâncias, identificando etapas, rendimentos ou implicações de métodos de produção/análise); difícil.",
+   "em_sala": "Faça uma titulação com vinagre, solução de NaOH diluída e fenolftaleína (ou extrato de repolho roxo). Os alunos calculam a acidez e comparam com o rótulo. Depois, discuta o que muda quando o ácido tem dois hidrogênios ionizáveis.",
+   "atualidades": "A acidez total é um dos parâmetros oficiais de qualidade de vinhos, sucos e vinagres; laboratórios de controle de qualidade fazem titulações como essa todos os dias.",
+   "recursos": [
+    {
+     "titulo": "Questão 108 comentada (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2022/segundo-dia/concentracao-de-acido-tartarico-no-vinho-analisado-e-mais-proxima-de/",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Questão 108, caderno azul do ENEM 2022 (Plataforma Assaad)",
+     "url": "https://plataformaassaad.com.br/questao-108-caderno-azul-do-enem-2022-d2/",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Aspectos quantitativos das soluções: questões do ENEM (Projeto Agatha)",
+     "url": "https://projetoagathaedu.com.br/questoes-enem/quimica-3/dissolucao/aspectos-quantitativos-das-solucoes.php",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://www.preparaenem.com/enem/enem-2022-questao-108-prova-azul.htm",
+   "https://descomplica.com.br/gabarito-enem/questoes/2022/segundo-dia/concentracao-de-acido-tartarico-no-vinho-analisado-e-mais-proxima-de/",
+   "https://plataformaassaad.com.br/questao-108-caderno-azul-do-enem-2022-d2/"
+  ]
+ },
+ "109": {
+  "enunciado": "O **iodo-131**, liberado nos acidentes de Chernobyl e Fukushima, é radioativo. Uma amostra de **12 µg** foi acompanhada por 14 dias:\n\n| dia | 0 | 2 | 4 | 5 | 6 | 8 | 14 |\n|---|---|---|---|---|---|---|---|\n| massa (µg) | 12,0 | 10,1 | 8,5 | 7,8 | 7,2 | **6,0** | 3,6 |\n\nA pergunta: quanto restará depois de **40 dias**?",
+  "correta": "**1. Meia-vida:** a massa cai de 12,0 para 6,0 µg (metade) em **8 dias**.\n\n**2. Quantas meias-vidas em 40 dias:** 40 ÷ 8 = **5**.\n\n**3. Massa final:** a cada meia-vida, divide por 2:\n12 → 6 → 3 → 1,5 → 0,75 → **0,375 µg**, isto é, 12 ÷ 2⁵.\n\nO valor mais próximo é **0,4 µg**. Resposta **D**.",
+  "distratores": {
+   "A": "2,4 µg é 12 ÷ 5: dividir pelo **número de meias-vidas** em vez de dividir por 2 cinco vezes.",
+   "B": "1,5 µg é o que resta depois de só **3 meias-vidas** (24 dias): parar a conta cedo demais.",
+   "C": "0,8 µg está perto de 0,75 µg, que é o que resta depois de **4 meias-vidas** (32 dias): falta uma divisão por 2.",
+   "E": "0,2 µg está perto de 0,19 µg, que é o que resta depois de **6 meias-vidas** (48 dias): uma divisão a mais."
+  },
+  "dica": "Meia-vida: ache na tabela o tempo em que a massa cai **pela metade**; depois divida por 2 uma vez para cada meia-vida.",
+  "recursos": [
+   {
+    "titulo": "Questão 109 comentada (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2022/segundo-dia/apos-o-periodo-de-40-dias-massa-residual-desse-isotopo-e-mais-proxima-de/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   },
+   {
+    "titulo": "Resolução comentada do 2º dia do ENEM 2022 (Curso Objetivo, PDF; confira a numeração do caderno)",
+    "url": "https://curso-objetivo.br/vestibular/resolucao_comentada/enem/2022/2dia/enem2022_2dia.pdf",
+    "tipo": "comentario",
+    "trecho": "analise",
+    "credito": "Curso Objetivo"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Química",
+    "conteudo": "Transformações Químicas e Energia",
+    "topico": "Desintegração radioativa e radioisótopos",
+    "subtopico": "Meia-vida do iodo-131 lida em tabela"
+   },
+   {
+    "disciplina": "Química",
+    "conteudo": "Energias Químicas no Cotidiano",
+    "topico": "Lixo atômico",
+    "subtopico": "Iodo-131 em acidentes nucleares"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** determinar a meia-vida por uma tabela e aplicar o decaimento.\n\n**O que facilita:** o 6,0 no dia 8 é bem visível.\n\n**O que dificulta:** contar o número certo de divisões; as alternativas A, B, C e E correspondem a erros de contagem (conferidos).\n\n**Dados do INEP:** H22 (compreender fenômenos decorrentes da interação entre a radiação e a matéria); mediana.",
+   "em_sala": "Simule o decaimento com 100 moedas ou feijões pintados de um lado: a cada \"meia-vida\", jogue e retire os que caírem com a face pintada para cima. Faça um gráfico com os resultados da turma.",
+   "atualidades": "Após o acidente de Fukushima (2011), o Japão distribuiu comprimidos de iodeto de potássio: a tireoide saturada de iodo comum absorve menos iodo-131. O mesmo radioisótopo é usado em medicina para tratar a tireoide.",
+   "recursos": [
+    {
+     "titulo": "Questão 109 comentada (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2022/segundo-dia/apos-o-periodo-de-40-dias-massa-residual-desse-isotopo-e-mais-proxima-de/",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Resolução comentada do 2º dia do ENEM 2022 (Curso Objetivo, PDF; confira a numeração do caderno)",
+     "url": "https://curso-objetivo.br/vestibular/resolucao_comentada/enem/2022/2dia/enem2022_2dia.pdf",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2022/segundo-dia/apos-o-periodo-de-40-dias-massa-residual-desse-isotopo-e-mais-proxima-de/",
+   "https://curso-objetivo.br/vestibular/resolucao_comentada/enem/2022/2dia/enem2022_2dia.pdf"
+  ]
+ },
+ "110": {
+  "enunciado": "O texto descreve quatro espécies de sapos e rãs (anuros) com estratégias reprodutivas diferentes:\n1. ~5 000 ovos na água, **sem cuidado** dos pais;\n2. ~200 ovos em poças, **vigiados pelo macho**;\n3. ~20 ovos **em folhas** acima da água;\n4. **poucos ovos**, que se desenvolvem **dentro do saco vocal do macho**.\n\nA pergunta: o que esses padrões mostram?",
+  "correta": "Todas as quatro espécies existem e se reproduzem com sucesso, mas de jeitos diferentes. Há um **equilíbrio**: quem produz **muitos ovos** não cuida deles (muitos morrem, mas alguns sobrevivem); quem produz **poucos** investe em **proteção** (cada filhote tem mais chance). Ou seja, o **sucesso reprodutivo pode ser garantido por estratégias diferentes**. Resposta **D**.",
+  "distratores": {
+   "A": "O texto não fala de influência das fêmeas sobre o comportamento dos machos; ele só descreve onde ficam os ovos e quem cuida deles.",
+   "B": "A espécie 1 não tem cuidado parental e se desenvolve normalmente. Então o cuidado não é necessário para todos.",
+   "C": "Não existe \"grau de evolução\": todas as espécies atuais são igualmente evoluídas, cada uma adaptada ao seu ambiente.",
+   "E": "O texto não mostra o ambiente induzindo mudança no número de gametas de um indivíduo; mostra espécies diferentes, cada uma com seu padrão herdado."
+  },
+  "dica": "Na seleção natural, não há um jeito \"melhor\" único: muitos filhotes sem cuidado e poucos filhotes protegidos são **dois caminhos** para deixar descendentes.",
+  "recursos": [
+   {
+    "titulo": "Questão 110 do ENEM 2022, prova azul: resolução (Prepara Enem / Sistema Poliedro)",
+    "url": "https://www.preparaenem.com/enem/enem-2022-questao-110-prova-azul.htm",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Prepara Enem / Sistema Poliedro"
+   },
+   {
+    "titulo": "Seleção natural",
+    "url": "https://pt.wikipedia.org/wiki/Sele%C3%A7%C3%A3o_natural",
+    "tipo": "wikipedia",
+    "trecho": "analise"
+   },
+   {
+    "titulo": "Darwinismo",
+    "url": "https://pt.wikipedia.org/wiki/Darwinismo",
+    "tipo": "wikipedia",
+    "trecho": "C"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Origem e evolução da vida",
+    "topico": "A teoria evolutiva de Charles Darwin",
+    "subtopico": "Estratégias reprodutivas e sucesso reprodutivo em anuros"
+   },
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Identidade dos seres vivos",
+    "topico": "Funções vitais dos seres vivos e sua relação com a adaptação desses organismos a diferentes ambientes",
+    "subtopico": "Quantidade de ovos × cuidado parental"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** interpretar diferentes estratégias reprodutivas à luz da seleção natural.\n\n**O que facilita:** os exemplos são bem contrastantes.\n\n**O que dificulta:** B e C usam ideias de senso comum (\"cuidado é necessário\", \"mais evoluído\").\n\n**Dados do INEP:** H16 (compreender o papel da evolução na produção de padrões e processos biológicos); mediana.",
+   "em_sala": "Monte uma tabela com as quatro espécies: número de ovos, local, cuidado parental. Depois peça exemplos de outros animais nas duas pontas: peixes que soltam milhões de ovos × mamíferos com um filhote por vez.",
+   "atualidades": "Muitas espécies de anuros brasileiros estão ameaçadas pela perda de hábitat e pelo fungo quitrídio; conhecer suas estratégias reprodutivas ajuda nos programas de conservação.",
+   "recursos": [
+    {
+     "titulo": "Seleção natural",
+     "url": "https://pt.wikipedia.org/wiki/Sele%C3%A7%C3%A3o_natural",
+     "tipo": "wikipedia"
+    },
+    {
+     "titulo": "Darwinismo",
+     "url": "https://pt.wikipedia.org/wiki/Darwinismo",
+     "tipo": "wikipedia"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://www.preparaenem.com/enem/enem-2022-questao-110-prova-azul.htm"
+  ]
  }
 }
