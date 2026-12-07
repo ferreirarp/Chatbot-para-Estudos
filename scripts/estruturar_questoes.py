@@ -209,7 +209,9 @@ def _linhas(pg, r):
     normais = sorted([c for c in chars if id(c) not in ids_cand], key=lambda c: c["bottom"])
     grupos, grupo_de = [], {}
     for c in normais:
-        if grupos and abs(c["bottom"] - grupos[-1]["base"]) < min(2.0, c["size"] * 0.25):
+        # até 3 pt: em 2021 a fonte itálica declara outra descida e a caixa
+        # da letra itálica fica 2 pt acima da linha ("pontos A e B")
+        if grupos and abs(c["bottom"] - grupos[-1]["base"]) < min(3.0, c["size"] * 0.32):
             grupos[-1]["chars"].append(c)
         else:
             grupos.append({"base": c["bottom"], "chars": [c]})
