@@ -71,6 +71,13 @@ def configurar_geometria(pdf, ano: int | None = None) -> str:
         sys.exit(f"Formato de página desconhecido (largura {largura:.1f}); é preciso medir um perfil novo.")
     TOPO, BASE, X_ESQ, X_DIR = perfil["TOPO"], perfil["BASE"], perfil["X_ESQ"], perfil["X_DIR"]
     DIVISORIA, COM_LINHA_DIVISORIA = perfil["DIVISORIA"], perfil["COM_LINHA_DIVISORIA"]
+    if COM_LINHA_DIVISORIA and not any(
+            DIVISORIA[0] < l["x0"] < DIVISORIA[1] and abs(l["x1"] - l["x0"]) < 1 and l["bottom"] - l["top"] > 300
+            for pg in pdf.pages[1:6] for l in pg.lines):
+        # 2022: mesma página de 2023, mas sem a linha entre as colunas;
+        # as colunas são achadas pelo corredor vazio entre elas
+        COM_LINHA_DIVISORIA = False
+        nome += " sem linha divisória"
     return nome
 
 
