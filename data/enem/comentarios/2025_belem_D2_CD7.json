@@ -5045,7 +5045,7 @@
   "distratores": {
    "A": "146°30' = 180° − 33°30', e 33°30' é a **metade de 67°**: aparece quando se supõe que a horizontal divide o ângulo de 67° ao meio. Mas as inclinações são 32° e 35°, e o último lance tem **30°**, o que dá 150°.",
    "B": "147° corresponde a 180° − 33°, com erro na inclinação do último lance.",
-   "C": "147°30' = 180° − 32°30', e 32°30' é a **metade de 65°**: aparece quando se divide um ângulo ao meio sem justificativa. O último lance tem inclinação de **30°**, o que dá 150°.",
+   "C": "147°30' = 180° − 32°30', e 32°30' é a **metade de 65°** (o ângulo do vértice da esquerda): aparece quando se supõe que a horizontal divide esse ângulo ao meio. Mas o último lance tem inclinação de 65° − 35° = **30°**, o que dá 150°.",
    "D": "148° corresponde a 180° − 32°, como se o último lance tivesse a mesma inclinação do primeiro."
   },
   "dica": "Desenhe uma reta horizontal (paralela aos pisos) em cada vértice do zigue-zague e use **ângulos alternos internos**: o ângulo do bico se divide em duas inclinações.",
