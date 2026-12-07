@@ -2,15 +2,20 @@
  "data": "2026-12-07",
  "etapas": {
   "anomalias": 0,
-  "imagens_orfas_apagadas": 0,
-  "taxonomia": "ERRO",
+  "imagens_orfas_apagadas": 24,
+  "taxonomia": "ok",
   "comentarios": "ok",
   "banco": "ok",
   "pacotes": "ok"
  },
  "pendencias": [
+  "banco: aviso: data/enem/2022/reaplicacao_D1_CD1.json: sem classificação por disciplina",
+  "banco: aviso: data/enem/2022/reaplicacao_D2_CD7.json: sem classificação por disciplina",
+  "banco: aviso: data/enem/2022/regular_D1_CD1.json: sem classificação por disciplina",
+  "banco: aviso: data/enem/2022/regular_D2_CD7.json: sem classificação por disciplina",
   "banco: aviso: data/enem/2026/regular_D1_CD1.json: sem dados dos microdados (rode importar_microdados.py)",
   "banco: aviso: data/enem/2026/regular_D2_CD7.json: sem dados dos microdados (rode importar_microdados.py)",
+  "banco: aviso: 2022-regular-D2-CD7-Q176: dificuldade fora da escala da área (nota equivalente 1314); presa à ponta da barra",
   "banco: aviso: 2024-regular-D1-CD1-Q062: dificuldade fora da escala da área (nota equivalente 1753); presa à ponta da barra"
  ]
 }
