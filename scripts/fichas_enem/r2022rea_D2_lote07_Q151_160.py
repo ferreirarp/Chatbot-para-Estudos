@@ -102,7 +102,7 @@ F = {
         [rec("ass_cat", "analise", "Plataforma Assaad")],
         [cl(MAT, NUM, "sequências e progressões", "Progressão geométrica de razão 2 no crescimento bacteriano"),
          cl(MAT, ALG, "funções algébricas do 1.º e do 2.º graus, polinomiais, racionais, exponenciais e logarítmicas", "Crescimento exponencial N₀·2ⁿ")],
-        "**Objetivo:** reconhecer uma progressão geométrica num processo biológico.\n\n**O que facilita:** a bipartição é intuitiva (1 → 2).\n\n**O que dificulta:** E (2ⁿ⁺¹ − 1) atrai quem soma as gerações." + SEM + " Caminho 2: fórmula N(t) = N₀·2^(t/20); para t = 100, 2⁵ = 32.\n\n**Observação de dados:** no banco, o texto da alternativa B está embaralhado (\"2 4 8 16 32 N, N, N...\"); pela prova, ela é N₀, N₀², N₀⁴, N₀⁸, N₀¹⁶, N₀³².\n\n**Dados do INEP:** H2 (identificar padrões numéricos ou princípios de contagem); dificuldade mediana.",
+        "**Objetivo:** reconhecer uma progressão geométrica num processo biológico.\n\n**O que facilita:** a bipartição é intuitiva (1 → 2).\n\n**O que dificulta:** E (2ⁿ⁺¹ − 1) atrai quem soma as gerações." + SEM + " Caminho 2: fórmula N(t) = N₀·2^(t/20); para t = 100, 2⁵ = 32.\n\n**Dados do INEP:** H2 (identificar padrões numéricos ou princípios de contagem); dificuldade mediana.",
         "Dobre uma folha de papel várias vezes e conte as camadas (1, 2, 4, 8...). Depois pergunte quantas bactérias haveria em 10 horas, partindo de uma só (2³⁰, mais de 1 bilhão).",
         "O crescimento exponencial de bactérias explica por que alimentos fora da geladeira estragam rápido e por que a infecção alimentar pode surgir em poucas horas.",
         recp("ass_cat"),
