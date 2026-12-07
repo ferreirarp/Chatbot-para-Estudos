@@ -751,7 +751,7 @@
   "correta": "**1. Quanto a temperatura subiu:** 65 − 25 = **40 °C**.\n\n**2. Quanto a potência caiu (em %):** 40 × 0,4% = **16%** da potência nominal.\n\n**3. Em watts:** 16% de 250 W = 0,16 × 250 = **40 W**.\n\n**4. Potência real:** 250 − 40 = **210 W**. Resposta **B**.",
   "distratores": {
    "A": "230 W corresponde a uma queda de só 20 W (8%), como se a variação de temperatura fosse 20 °C.",
-   "C": "190 W corresponde a uma queda de 60 W (24%); não bate com 40 °C × 0,4%.",
+   "C": "190 W seria uma perda de 60 W (24% de 250 W), mas a conta certa dá 40 °C × 0,4% = **16%**, ou seja, 40 W de perda. Esse valor não corresponde a um erro de conta comum; confira o aumento de temperatura (65 − 25 = 40 °C).",
    "D": "150 W seria uma queda de 100 W (40%), como se a taxa fosse de 1% por grau em vez de 0,4%.",
    "E": "100 W é 40% de 250 W: resultado de quem calcula a perda (de forma errada) e esquece de subtrair da potência nominal."
   },
@@ -1283,7 +1283,7 @@
   "distratores": {
    "A": "Valor bem abaixo do correto. Confira as etapas: 675 mol de metano × 786 kJ/mol dá cerca de 5,3 × 10⁵ kJ.",
    "B": "Corresponde a cerca de metade da energia correta. Um erro de contagem (de mols ou de ligações) leva a valores desse tipo.",
-   "C": "Fica abaixo do valor correto; não corresponde à combinação dos dados (675 mol e 786 kJ/mol).",
+   "C": "3,1 × 10⁵ kJ fica bem abaixo dos 5,3 × 10⁵ kJ corretos (675 mol × 786 kJ/mol) e não corresponde a um erro de conta comum. Confira os **mols de metano** (675) e o saldo de energia por mol (786 kJ).",
    "E": "5,9 × 10⁵ kJ é o resultado de quem esquece os **90%** e considera que todo o gás é metano (750 mol × 786 kJ)."
   },
   "dica": "Com energias de ligação: **quebrar absorve, formar libera**. ΔH = (quebradas) − (formadas). Conte as ligações com cuidado: o CO₂ tem **duas** C=O e cada H₂O tem **duas** H–O.",
@@ -1845,9 +1845,9 @@
   "correta": "**1. Mols de Cr₂O₃ em 1 L:** 3,8 ÷ 152 = **0,025 mol**.\n\n**2. Mols de cromo:** cada Cr₂O₃ tem **2** átomos de Cr → 2 × 0,025 = **0,05 mol** de Cr.\n\n**3. Massa de cromo em 1 L:** 0,05 × 52 = **2,6 g**.\n\n**4. No reservatório:** 2,6 g/L × 5.000 L = 13.000 g = **13 kg**. Resposta **C**.",
   "distratores": {
    "A": "6,5 kg é a metade do correto: esquece que cada Cr₂O₃ tem **dois** átomos de cromo.",
-   "B": "9,0 kg não corresponde a nenhuma etapa correta do cálculo; confira a proporção de Cr no Cr₂O₃.",
+   "B": "9,0 kg fica entre a metade (6,5 kg) e o valor correto (13 kg) e não corresponde a um erro de conta comum. Lembre: cada Cr₂O₃ tem **2 Cr**, então 0,025 mol de óxido dão 0,05 mol de Cr → 2,6 g por litro → 13 kg.",
    "D": "19 kg é a massa de **Cr₂O₃** (3,8 g × 5.000), não a de cromo.",
-   "E": "38 kg é o dobro da massa de óxido; não corresponde à massa de cromo."
+   "E": "38 kg sai de multiplicar a **massa de óxido** por 2 (3,8 g × 2 × 5.000 = 38.000 g), como se o \"2 Cr\" valesse para gramas. O fator 2 vale para **mols**: 0,025 mol de Cr₂O₃ → 0,05 mol de Cr → 2,6 g por litro."
   },
   "dica": "Em análise gravimétrica, o elemento passa **inteiro** de uma forma para outra. Conte quantos átomos dele há na fórmula final (no Cr₂O₃, são **2**).",
   "recursos": [
@@ -2971,7 +2971,7 @@
   "distratores": {
    "A": "4/9 é a razão V₁/V₂, invertida.",
    "B": "5/9 é a fração que **faltava** de volume (1 − 4/9); não tem relação com os raios.",
-   "C": "5/4 não sai das relações do problema.",
+   "C": "5/4 é a razão entre o volume que **faltava** e o que cabia: (5/9) ÷ (4/9) = 5/4. Mas a razão R/r é igual a V₂/V₁ = V ÷ (4/9)V = **9/4**.",
    "D": "3/2 é a raiz de 9/4: resultado de quem supõe que as alturas são iguais (aí a razão de volumes seria (R/r)²). Mas as alturas mudam, porque a área lateral é que se mantém."
   },
   "dica": "Escreva **todas** as condições como equações (área lateral igual, razão de volumes) e substitua uma na outra. Não suponha que as alturas são iguais.",
@@ -3206,7 +3206,7 @@
   "enunciado": "Cada escudo tem **4 regiões**. Há **3 cores**; cada região recebe uma cor, **regiões com lado em comum não podem ter a mesma cor**, e não pode haver dois escudos iguais. São **16 equipes**. Cinco pessoas deram argumentos sobre quantos escudos diferentes existem (18, 72, 81, 6 ou 12).\n\nA pergunta: qual argumento está correto?",
   "correta": "Olhando a Figura 1, chame as regiões de **T** (topo), **E1** (esquerda de cima), **E2** (esquerda de baixo) e **D** (direita). As vizinhanças (lado em comum) formam um **ciclo**: T–E1, E1–E2, E2–D, D–T. Os pares **T e E2** e **E1 e D** só se tocam num ponto, então **podem** ter a mesma cor.\n\nConte separando dois casos:\n\n**Caso 1: E1 e D com a mesma cor.** Escolha essa cor (3 opções). T é vizinho de E1 e D: 2 opções. E2 é vizinho de E1 e D: 2 opções. Total: 3 × 2 × 2 = **12**.\n\n**Caso 2: E1 e D com cores diferentes.** Escolha E1 (3) e D (2). T e E2 são vizinhos de ambos: cada um tem 1 opção (a terceira cor). Total: 3 × 2 × 1 × 1 = **6**.\n\nSoma: 12 + 6 = **18** escudos. Como 18 ≥ 16, **é viável**. Resposta **A** (argumento I).",
   "distratores": {
-   "B": "72 não corresponde à contagem com a regra de vizinhança; é um valor muito acima do possível.",
+   "B": "72 não corresponde a um erro de contagem comum. Só existem 81 pinturas no total (3⁴), e a regra de vizinhança elimina a maioria delas: sobram apenas **18**.",
    "C": "81 = 3⁴ conta todas as pinturas possíveis, **sem** a regra de que vizinhas têm cores diferentes.",
    "D": "6 conta só os escudos com **exatamente duas** cores (E1 e D com uma cor, T e E2 com outra); esquece os que usam as três cores.",
    "E": "12 conta só os escudos com **exatamente três** cores; esquece os de duas cores, que também são permitidos (\"até três cores\")."
@@ -3478,7 +3478,7 @@
    "A": "147.000 é o valor de **2014**; faltou aplicar o aumento de 2014 para 2015.",
    "B": "174.000 sai de somar os dois aumentos (22,5% + 22,5% = 45%) sobre 120.000. Mas o segundo aumento incide sobre o valor de 2014, não sobre o de 2013.",
    "C": "180.000 corresponde a um aumento total de 50% sobre 120.000 (o mesmo que repetir os aumentos antigos: 120.000 × 1,25 × 1,2). A estimativa manda usar a média, 22,5%, nos dois anos.",
-   "E": "228.000 está muito acima; não corresponde a dois aumentos de 22,5%."
+   "E": "228.000 aparece quando se **soma** os percentuais sem dividir por 2 (20% + 25% = 45%) e ainda se soma os dois aumentos sobre 120.000: 120.000 × (1 + 0,45 + 0,45) = 228.000. O certo é usar a **média** (22,5%) e aplicar os aumentos em sequência."
   },
   "dica": "Aumentos percentuais sucessivos: **multiplique** pelo fator (1 + taxa) uma vez para cada período.",
   "recursos": [
@@ -3530,8 +3530,8 @@
   "correta": "Comprimento de um arco: (ângulo ÷ 360°) × 2πr.\n\n**1. Arco de 90°, raio 90 m:** (90/360) × 2 × 3 × 90 = 0,25 × 540 = **135 m**.\n\n**2. Arcos de raio 260 m:** os ângulos somam 150 + 80 + 100 + 60 = **390°**. Comprimento: (390/360) × 2 × 3 × 260 = (390/360) × 1.560 = **1.690 m**.\n\n**3. Retas:** 560 + 800 + 370 = **1.730 m**.\n\n**4. Uma volta:** 135 + 1.690 + 1.730 = **3.555 m**.\n\n**5. Duas voltas:** 2 × 3.555 = **7.110 m**. Resposta **B**.",
   "distratores": {
    "A": "7.620 m aparece quando se usa o raio de 260 m também no arco de 90° (que tem raio 90 m).",
-   "C": "5.540 m não corresponde às duas voltas da pista.",
-   "D": "5.285 m não corresponde às duas voltas da pista.",
+   "C": "5.540 m sai de dois erros juntos: usar **πr** no lugar de 2πr para os arcos e usar raio 260 m também no arco de 90°: 2 × (195 + 845 + 1.730) = 5.540. O comprimento de um arco é (ângulo ÷ 360°) × **2πr**.",
+   "D": "5.285 m é o resultado de esquecer o **2** de 2πr: os arcos ficam pela metade (67,5 + 845 = 912,5 m) e 2 × (912,5 + 1.730) = 5.285. O comprimento de um arco é (ângulo ÷ 360°) × **2πr**.",
    "E": "4.900 m é menor até que uma volta e meia; faltam trechos na soma."
   },
   "dica": "Agrupe os arcos de **mesmo raio** e some seus ângulos antes de calcular: fica uma conta só. E confira no fim se a pergunta é sobre **uma** ou **duas** voltas.",
@@ -3714,7 +3714,7 @@
   "correta": "**1. Escala:** 7,4 ÷ 148 = **0,05** (a miniatura tem 5% do tamanho real, ou escala 1:20).\n\n**2. Diâmetro da miniatura:** 403 × 0,05 = **20,15 cm**. Resposta **D**.\n\n(Conferindo pela proporção: 7,4 / 148 = d / 403 → d = 403 × 7,4 / 148 = 20,15.)",
   "distratores": {
    "A": "2,72 cm é a razão 403 ÷ 148 (diâmetro sobre largura do pneu real), não uma medida da miniatura.",
-   "B": "4,29 cm não corresponde à escala; o diâmetro da miniatura precisa ser maior que a largura (7,4 cm), como no pneu real.",
+   "B": "4,29 cm não corresponde a um erro de conta comum e nem pode ser o diâmetro: ele é **menor** que a largura da miniatura (7,4 cm), mas no pneu real o diâmetro (403 cm) é quase 3 vezes a largura. Com escala 1:20, o diâmetro fica 403 ÷ 20 = 20,15 cm.",
    "C": "12,75 cm não mantém a proporção entre largura e diâmetro.",
    "E": "27,55 cm é maior do que o correto; não respeita a escala 1:20."
   },
@@ -3845,7 +3845,7 @@
   "distratores": {
    "A": "H/X = 1/7 sai de uma proporção montada com as medidas trocadas; H e X são **inversamente** relacionados (quanto mais perto a haste da vela, maior a sombra).",
    "B": "H/X = 7 também supõe proporcionalidade direta, o que não ocorre.",
-   "C": "700 é um quarto do valor correto; não corresponde à semelhança entre os triângulos.",
+   "C": "700 aparece quando se chega a (H/2) · X = 10 · 140 = 1.400 e, na hora de passar para H, se **divide** por 2 em vez de multiplicar. Como (H/2) · X = 1.400, então H · X = **2.800**.",
    "D": "1.400 aparece quando se usa metade da haste (10 cm) com a sombra inteira H. Como o desenho divide a sombra em H/2, use metades dos dois lados (H/2 e 10 cm) ou inteiros dos dois lados (H e 20 cm)."
   },
   "dica": "Sombras e câmara escura: **triângulos semelhantes com vértice na fonte de luz**. Monte a razão \"base / distância\" para os dois triângulos.",
@@ -4092,9 +4092,9 @@
   "enunciado": "Uma empresa gastava **R$ 40** de matéria-prima e **R$ 40** de custos diversos por unidade e vendia por **R$ 120**. Os custos diversos **subiram 50%**. A empresa vai reajustar o preço de forma que, **mesmo dando 20% de desconto**, o **lucro por unidade continue o mesmo**.\n\nA pergunta: de quanto será o reajuste no preço?",
   "correta": "**1. Lucro antigo:** 120 − (40 + 40) = **R$ 40**.\n\n**2. Novo custo:** custos diversos: 40 × 1,5 = 60 → custo total = 40 + 60 = **R$ 100**.\n\n**3. Preço após o desconto:** para manter o lucro de R$ 40, a venda (já com desconto) deve ser 100 + 40 = **R$ 140**.\n\n**4. Novo preço (antes do desconto):** 0,8 · P = 140 → **P = R$ 175**.\n\n**5. Reajuste:** 175 − 120 = **R$ 55**. Resposta **E**.",
   "distratores": {
-   "A": "16 não corresponde a nenhuma etapa do raciocínio correto.",
+   "A": "R$ 16 sai de pegar o aumento do custo (R$ 20) e **multiplicar** por 0,8 (20 × 0,8 = 16). O desconto de 20% incide sobre o novo preço inteiro: 0,8 · P = 140 → P = 175, reajuste de **R$ 55**.",
    "B": "R$ 20 é só o aumento do custo (de 80 para 100), ignorando o desconto de 20%.",
-   "C": "R$ 25 não leva em conta corretamente o desconto sobre o novo preço.",
+   "C": "R$ 25 sai de pegar o aumento do custo (R$ 20) e **dividir** por 0,8 (20 ÷ 0,8 = 25). Mas o desconto de 20% incide sobre o **novo preço inteiro**, não só sobre o aumento: 0,8 · P = 140 → P = 175, reajuste de R$ 55.",
    "D": "R$ 50 fica perto, mas o preço de R$ 170 com 20% de desconto daria R$ 136, abaixo dos R$ 140 necessários para manter o lucro."
   },
   "dica": "Comece pelo que **não muda** (o lucro) e trabalhe de trás para frente: preço com desconto → preço cheio. Desconto de 20% = multiplicar por 0,8.",
@@ -4158,7 +4158,7 @@
   "correta": "**1. Limite:** 80% de 50 °C = **40 °C**.\n\n**2. Medições com 40 °C ou mais:** 45 (instante 3), 43 (instante 4), 42 (instante 6) e **40 (instante 8)**, que atinge exatamente o limite.\n\nTotal: **4** acionamentos. Resposta **D**.",
   "distratores": {
    "A": "Zero aconteceria comparando com os 50 °C da referência, e não com o limite de 40 °C.",
-   "B": "1 não corresponde a nenhuma comparação correta.",
+   "B": "Há **4** medições com 40 °C ou mais (45, 43, 42 e 40). Ficar com só 1 exigiria um limite acima de 43 °C, o que não corresponde a 80% de 50 °C nem a um erro de conta comum.",
    "C": "3 esquece o instante 8, em que a temperatura **atingiu** exatamente 40 °C, o que também aciona o resfriamento.",
    "E": "5 inclui alguma medição abaixo de 40 °C (como 36 °C)."
   },
@@ -4378,7 +4378,7 @@
   "enunciado": "Um computador custa R$ 2.000 à vista ou com **entrada + 15 parcelas**. Com **R$ 500 de entrada**, as parcelas seriam de **R$ 150**. O vendedor explica: **cada R$ 1 a menos na parcela exige R$ 10 a mais de entrada**. O cliente quer parcelas de **R$ 120**.\n\nA pergunta: quanto ele deve acrescentar à entrada de R$ 500?",
   "correta": "**1. Redução da parcela:** 150 − 120 = **R$ 30**.\n\n**2. Acréscimo na entrada:** cada R$ 1 de redução custa R$ 10 → 30 × 10 = **R$ 300**.\n\nA entrada passa a ser R$ 800. Resposta **C**.",
   "distratores": {
-   "A": "R$ 100 não corresponde à regra de R$ 10 por real de redução.",
+   "A": "R$ 100 corresponderia a uma redução de só R$ 10 na parcela (10 × 10). A redução é de 150 − 120 = **R$ 30**, então o acréscimo é 30 × 10 = R$ 300.",
    "B": "R$ 200 corresponderia a uma redução de só R$ 20 na parcela.",
    "D": "R$ 600 é o dobro do acréscimo correto.",
    "E": "R$ 800 é o **valor total** da nova entrada (500 + 300), não o acréscimo pedido."
@@ -4553,7 +4553,7 @@
   "distratores": {
    "A": "300 km² = 3 · (40 − 30)²: subtrai os raios antes de elevar ao quadrado, o que não dá a diferença das áreas.",
    "C": "4.800 km² é a área **total** do círculo novo, não o aumento.",
-   "D": "7.500 km² não corresponde à diferença entre as áreas.",
+   "D": "7.500 km² é a **soma** das áreas (4.800 + 2.700), não a diferença. O aumento é 4.800 − 2.700 = 2.100 km².",
    "E": "14.700 km² = 3 · (40 + 30)²: soma os raios antes de elevar ao quadrado."
   },
   "dica": "Aumento de área = **área nova − área antiga**. Cuidado: (40 − 30)² **não** é igual a 40² − 30².",
@@ -4627,10 +4627,10 @@
   "enunciado": "Um terreno **quadrado** tem área de **360.000 m²**. Ele foi desenhado num mapa na escala **1:2.500** e depois num novo mapa na escala **1:1.600**.\n\nA pergunta: quanto o lado do terreno aumentou no desenho, em metros, de um mapa para o outro (arredondando para duas casas)?",
   "correta": "**1. Lado real:** √360.000 = **600 m**.\n\n**2. Lado no mapa antigo (1:2.500):** 600 ÷ 2.500 = **0,24 m**.\n\n**3. Lado no mapa novo (1:1.600):** 600 ÷ 1.600 = **0,375 m**.\n\n**4. Aumento:** 0,375 − 0,24 = 0,135 m ≈ **0,14 m**. Resposta **D**.",
   "distratores": {
-   "A": "0,02 m não corresponde à diferença entre os dois desenhos do lado.",
-   "B": "0,05 m também não sai das escalas dadas.",
+   "A": "0,02 m é muito menor que o aumento real (0,375 − 0,24 = **0,135 m**) e não corresponde a um erro de conta comum. Confira o lado real (√360.000 = 600 m) e divida por cada escala.",
+   "B": "0,05 m também fica bem abaixo do aumento real (0,375 − 0,24 = **0,135 m**) e não corresponde a um erro de conta comum. Calcule o lado em cada mapa (600 ÷ 2.500 e 600 ÷ 1.600) e subtraia.",
    "C": "0,07 m é cerca da metade do valor correto.",
-   "E": "0,67 m não corresponde a uma diferença de medidas no mapa; ele é maior até que o lado inteiro no mapa novo (0,375 m)."
+   "E": "0,67 m sai de **subtrair as escalas** (2.500 − 1.600 = 900) e dividir o lado por isso: 600 ÷ 900 ≈ 0,67. Escalas não se subtraem; calcule o lado em cada mapa e subtraia as medidas: 0,375 − 0,24 ≈ 0,14 m."
   },
   "dica": "Escala 1:N → **medida no mapa = medida real ÷ N**. Quanto **menor** o N, **maior** o desenho.",
   "recursos": [
@@ -4803,7 +4803,7 @@
    "A": "26,00% não é a média dos dois valores centrais.",
    "B": "26,24% é a **média aritmética** dos dez valores, não a mediana.",
    "D": "26,65% é a média de 26,51 e 26,79, os valores centrais **na ordem dos anos** (2016 e 2017). Sem ordenar os dados, a mediana sai errada.",
-   "E": "26,67% não corresponde aos dois valores centrais depois de ordenados."
+   "E": "26,67% é a média entre o **menor e o maior** valor: (23,72 + 29,62) ÷ 2 = 26,67. A mediana usa os dois valores **centrais** depois de ordenar (26,05 e 26,51)."
   },
   "dica": "Mediana: **primeiro ordene**, depois pegue o do meio (ou a média dos dois do meio, se a quantidade for par).",
   "recursos": [
@@ -4930,9 +4930,9 @@
   "enunciado": "Uma vacina foi testada em **15 mulheres** e **15 homens**; imunizou **80% das mulheres** e **60% dos homens**. Um repórter liga para um número escolhido ao acaso entre os 30.\n\nA pergunta: qual é a probabilidade de a pessoa ser **homem ou** ter sido **imunizada**?",
   "correta": "**1. Contagens:**\n- mulheres imunizadas: 80% de 15 = **12**;\n- homens imunizados: 60% de 15 = **9**.\n\n**2. Casos favoráveis (homem ou imunizado):** todos os **15 homens** (imunizados ou não) + as **12 mulheres imunizadas** = **27** pessoas.\n\n(Pela fórmula: 15 + 21 − 9 = 27, descontando os homens imunizados contados duas vezes.)\n\n**3. Probabilidade:** 27 ÷ 30 = **9/10**. Resposta **E**.",
   "distratores": {
-   "A": "1/20 não corresponde a nenhuma contagem do problema.",
+   "A": "1/20 de 30 pessoas seria 1,5 pessoa, que não é uma contagem possível; não corresponde a um erro de conta comum. Os casos favoráveis são 27 (15 homens + 12 mulheres imunizadas).",
    "B": "3/10 (9/30) é a probabilidade de ser homem **e** imunizado, não \"ou\".",
-   "C": "7/20 não corresponde à contagem dos casos favoráveis.",
+   "C": "7/20 sai de **multiplicar** P(homem) × P(imunizado): (15/30) × (21/30) = 0,35. Multiplicar serve para \"e\" (e só com eventos independentes); para \"ou\", conte as pessoas: 27/30 = 9/10.",
    "D": "8/10 corresponde a 24 pessoas; a contagem correta dá 27 (15 homens + 12 mulheres imunizadas)."
   },
   "dica": "\"Ou\" em probabilidade: **some** os casos e **desconte** quem foi contado duas vezes (P(A ou B) = P(A) + P(B) − P(A e B)).",
@@ -5043,9 +5043,9 @@
   "enunciado": "Uma escada em zigue-zague liga dois pisos **paralelos**. Na planta, o primeiro lance faz **32°** com o piso inferior; no ponto de virada da direita, o ângulo entre os lances é **67°**; no ponto de virada da esquerda, **65°**. O ângulo **x** fica no encontro do último lance com o piso superior, do lado de baixo.\n\nA pergunta: quanto vale x?",
   "correta": "Acompanhe a **inclinação** de cada lance em relação à horizontal (todos os pisos e patamares são paralelos):\n\n**1. Primeiro lance:** sobe para a direita com **32°** em relação à horizontal.\n\n**2. Segundo lance:** no vértice da direita, o ângulo entre os lances é 67°. O segundo lance volta para a esquerda subindo com inclinação de 67° − 32° = **35°** com a horizontal.\n\n**3. Terceiro lance:** no vértice da esquerda, o ângulo é 65°. O terceiro lance sobe para a direita com inclinação de 65° − 35° = **30°**.\n\n**4. Ângulo x:** é o ângulo entre o último lance (30° com a horizontal) e o piso superior, medido do lado de baixo: x = 180° − 30° = **150°**. Resposta **E**.\n\n(Regra útil: em zigue-zague entre paralelas, o ângulo de cada \"bico\" é a soma das inclinações dos dois segmentos que o formam.)",
   "distratores": {
-   "A": "146°30' não sai das relações entre paralelas; os ângulos da figura são inteiros e o resultado também.",
+   "A": "146°30' = 180° − 33°30', e 33°30' é a **metade de 67°**: aparece quando se supõe que a horizontal divide o ângulo de 67° ao meio. Mas as inclinações são 32° e 35°, e o último lance tem **30°**, o que dá 150°.",
    "B": "147° corresponde a 180° − 33°, com erro na inclinação do último lance.",
-   "C": "147°30' também não decorre dos dados; aparece com médias ou divisões indevidas entre os ângulos.",
+   "C": "147°30' = 180° − 32°30', e 32°30' é a **metade de 65°**: aparece quando se divide um ângulo ao meio sem justificativa. O último lance tem inclinação de **30°**, o que dá 150°.",
    "D": "148° corresponde a 180° − 32°, como se o último lance tivesse a mesma inclinação do primeiro."
   },
   "dica": "Desenhe uma reta horizontal (paralela aos pisos) em cada vértice do zigue-zague e use **ângulos alternos internos**: o ângulo do bico se divide em duas inclinações.",
@@ -5475,7 +5475,7 @@
   "correta": "Compare cada dia com o dobro da Iniciante:\n- Dia 1: 20 ≥ 2·10 = 20 ✔ (igual ao dobro vale) → diferença **10**;\n- Dia 2: 15 < 40 ✘;\n- Dia 3: 25 < 30 ✘;\n- Dia 4: 30 < 40 ✘;\n- Dia 5: 50 ≥ 30 ✔ → diferença **35**;\n- Dia 6: 35 < 50 ✘;\n- Dia 7: 60 < 80 ✘.\n\nTotal: 10 + 35 = **45**. Resposta **D**.",
   "distratores": {
    "A": "10 é só a diferença do dia 1; faltou o dia 5.",
-   "B": "20 não corresponde aos dias pesquisados.",
+   "B": "20 coincide com a diferença do dia 7 (60 − 40), mas nesse dia a Profissional **não** vendeu o dobro (precisaria de 80). Os dias que contam são o 1 e o 5: 10 + 35 = 45.",
    "C": "35 é só a diferença do dia 5; quem esquece que \"pelo menos o dobro\" inclui o **igual** deixa o dia 1 de fora.",
    "E": "90 é o dobro da resposta correta; a pergunta é a **diferença** entre as equipes nos dias pesquisados."
   },
