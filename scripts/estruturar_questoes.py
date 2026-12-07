@@ -281,7 +281,7 @@ def _texto_linha(ln) -> tuple[str, bool]:
     chars = ln["chars"]
     normais = [c for c in chars if FONTE_ALT not in c["fontname"].lower()]
     if not normais:
-        return ln["texto"], False
+        return ex.fontes_cff.desfaz_ligaduras(ln["texto"]), False
     # tamanho "normal" da linha: o maior presente (numa linha como ²₁D os
     # caracteres pequenos são maioria)
     tam = max([round(c["size"], 1) for c in normais if c["fontname"] != "fracao"] or [round(normais[0]["size"], 1)])
@@ -344,7 +344,7 @@ def _texto_linha(ln) -> tuple[str, bool]:
     texto = re.sub(r" (?=[,.;:!?)\]](?:\s|$|[,.;:!?)\]]))", "", texto)   # "F ," -> "F,"
     texto = re.sub(r"(?<=[(\[]) ", "", texto)                            # "( t" -> "(t"
     texto = re.sub(r"([⁰¹²³⁴⁵⁶⁷⁸⁹]+[₀₁₂₃₄₅₆₇₈₉]+) (?=[A-Z])", r"\1", texto)   # "¹²₆ C" -> "¹²₆C"
-    return texto, complexa
+    return ex.fontes_cff.desfaz_ligaduras(texto), complexa
 
 
 FONTE_ALT = ex.FONTE_ALTERNATIVA
@@ -578,10 +578,20 @@ def _fronteira(pg, a, b, x0, x1):
                     and o["top"] < a["top"] - 5 and o["bottom"] > b["top"] + 5:
                 continue
             if o.get("object_type") == "char":
-                ocup.append((max(o["top"], a["top"]), min(o["bottom"], b["top"])))
                 letras.append(o)
             else:
                 desenho.append([o["x0"], o["top"], o["x1"], o["bottom"]])
+    # Só texto comum entre a e b (sem desenho, letras do mesmo tamanho): é o
+    # caso de 2021, com linhas tão juntas que a última linha de a encosta no
+    # topo da letra de b. Aí a base da caixa das letras de cima é descontada
+    # (é folga de descendente) e, se preciso, mede-se até o texto de b.
+    texto_ab = [o for o in letras if FONTE_ALT not in o["fontname"].lower()]
+    med = statistics.median(o["size"] for o in texto_ab) if texto_ab else 0
+    simples = not desenho and texto_ab and all(0.9 * med <= o["size"] <= 1.1 * med for o in texto_ab) \
+        and not any(re.search(r"symbol|math", o["fontname"], re.I) for o in texto_ab)
+    for o in letras:
+        fim_c = o["bottom"] - 0.22 * o["size"] if simples and o["top"] < b["top"] - 3 else o["bottom"]
+        ocup.append((max(o["top"], a["top"]), min(fim_c, b["top"])))
     # traço de fração + o que está colado acima e abaixo dele = bloco único
     for d in desenho:
         if d[3] - d[1] < 1.5 and d[2] - d[0] < 80:
@@ -611,6 +621,24 @@ def _fronteira(pg, a, b, x0, x1):
         y = max(y, fim)
     if b["top"] - y >= 0.8:
         vazias.append((y, b["top"]))
+    # 2021: linhas tão juntas que a última linha de a passa do topo da letra
+    # de b (a letra é mais alta que o texto). Se não sobrou espaço vazio logo
+    # acima de b, mede até o topo do TEXTO de b, não da letra.
+    if simples and (not vazias or vazias[-1][1] < b["top"] - 3):
+        texto_b = [c for c in pg.chars if c["text"].strip() and FONTE_ALT not in c["fontname"].lower()
+                   and b.get("x1", b["top"]) <= c["x0"] <= b.get("x1", 0) + 20 and abs(c["top"] - b["top"]) < 4] \
+            if pg is not None and "x1" in b else []
+        inicio = vazias[-1][1] if vazias else a["top"]
+        linha = [o for o in letras if inicio - 0.5 <= o["top"] < b["top"] - 3]
+        if texto_b and linha:
+            tam = statistics.median(c["size"] for c in texto_b)
+            # só uma linha de texto comum (não matriz, colchete alto ou fração)
+            uma_linha = max(o["top"] for o in linha) - min(o["top"] for o in linha) < 1.5 \
+                and all(0.9 * tam <= o["size"] <= 1.1 * tam for o in linha)
+            tt = min(c["top"] for c in texto_b)
+            fim = max(o["bottom"] - 0.22 * o["size"] for o in linha)
+            if uma_linha and fim < tt - 0.5:
+                return (fim + tt) / 2
     if not vazias:
         # caixas dos caracteres se sobrepõem (frações, colchetes altos): procura
         # a faixa sem tinta na imagem da região

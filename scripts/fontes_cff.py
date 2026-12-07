@@ -99,14 +99,21 @@ def codigos_da_fonte(dados: bytes) -> dict[int, str]:
     return {cod: nome(gid2sid[g]) for cod, g in cod2gid.items() if g < len(gid2sid)}
 
 
-LIGADURAS = {"ﬁ": "fi", "ﬂ": "fl"}
+def desfaz_ligaduras(texto: str) -> str:
+    """"ﬁ"/"ﬂ" viram "fi"/"fl". O pdfminer põe um espaço falso depois da
+    ligadura ("ﬁ gura"); como o caractere de ligadura só aparece onde a
+    fonte usou ligadura, tirar esse espaço não mexe em nenhum outro texto."""
+    texto = re.sub(r"ﬂ ?", "fl", re.sub(r"ﬁ ?", "fi", texto))
+    # o mesmo espaço falso quando a fonte já separou f + i ("a fi gura",
+    # "científi ca"); em português e espanhol "fi"/"fl" sozinho antes de
+    # minúscula não existe (nenhuma ocorrência em 2022-2026)
+    return re.sub(r"(?<![^\W\d_])(\w*f[il]) (?=[a-zà-ú])", r"\1", texto) if " f" in texto or "fi " in texto or "fl " in texto else texto
 
 
 def _letra(nome: str) -> str | None:
     m = RE_G.fullmatch(nome)
     if m:
-        letra = glifo_truetype(int(m.group(1)))
-        return LIGADURAS.get(letra, letra)
+        return glifo_truetype(int(m.group(1)))
     u = glyphname2unicode.get(nome)
     return chr(u) if isinstance(u, int) else u
 

@@ -623,6 +623,8 @@ def texto_da_questao(pdf, q: dict) -> tuple[str, dict[str, str]]:
     enunciado = "\n".join(corpo).strip()
     enunciado = re.sub(r"\n?(CIÊNCIAS DA NATUREZA|MATEMÁTICA|LINGUAGENS|CIÊNCIAS HUMANAS)[^\n]*Questões de \d+ a \d+\s*$",
                        "", enunciado)
+    enunciado = fontes_cff.desfaz_ligaduras(enunciado)
+    alternativas = {k: fontes_cff.desfaz_ligaduras(v) for k, v in alternativas.items()}
     return enunciado, alternativas
 
 

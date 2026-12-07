@@ -49,7 +49,8 @@
     ],
     "alternativas_imagem": {},
     "revisar": [
-      "fórmula recortada como imagem"
+      "fórmula recortada como imagem",
+      "texto difere do PDF; faltam: ﬁ; sobram: fi"
     ]
   },
   {
@@ -101,7 +102,9 @@
       }
     ],
     "alternativas_imagem": {},
-    "revisar": []
+    "revisar": [
+      "texto difere do PDF; faltam: ﬁ; sobram: fi"
+    ]
   },
   {
     "id": "2021-reaplicacao-D2-CD7-Q093",
@@ -248,7 +251,9 @@
       }
     ],
     "alternativas_imagem": {},
-    "revisar": []
+    "revisar": [
+      "texto difere do PDF; faltam: ﬁﬁﬁ; sobram: fffiii"
+    ]
   },
   {
     "id": "2021-reaplicacao-D2-CD7-Q097",
@@ -455,7 +460,7 @@
       "E": "img/blocos/reaplicacao_D2_CD7_Q100_f5.png"
     },
     "revisar": [
-      "texto difere do PDF; faltam: aacenop"
+      "texto difere do PDF; faltam: aacenopﬁﬁ; sobram: ffii"
     ]
   },
   {
@@ -507,7 +512,9 @@
       }
     ],
     "alternativas_imagem": {},
-    "revisar": []
+    "revisar": [
+      "texto difere do PDF; faltam: ﬁ; sobram: fi"
+    ]
   },
   {
     "id": "2021-reaplicacao-D2-CD7-Q102",
@@ -609,7 +616,9 @@
       }
     ],
     "alternativas_imagem": {},
-    "revisar": []
+    "revisar": [
+      "texto difere do PDF; faltam: ﬁ; sobram: fi"
+    ]
   },
   {
     "id": "2021-reaplicacao-D2-CD7-Q104",
@@ -777,7 +786,9 @@
       }
     ],
     "alternativas_imagem": {},
-    "revisar": []
+    "revisar": [
+      "texto difere do PDF; faltam: ﬁ; sobram: fi"
+    ]
   },
   {
     "id": "2021-reaplicacao-D2-CD7-Q108",
@@ -857,11 +868,11 @@
     "lingua_estrangeira": null,
     "enunciado": "Em uma aula de métodos físicos de controle do\ncrescimento dos microrganismos, foi realizada uma\nexperiência para testar a ação do calor sobre duas espécies\nbacterianas: Escherichia coli (Ensaio A) e Bacillus subtilis\n(Ensaio B). Nesses ensaios, foram adicionadas duas gotas\nde cultura pura de cada uma das espécies em tubos de\nensaio contendo meio nutritivo previamente esterilizado.\nPosteriormente, os tubos foram submetidos aos seguintes\ntratamentos:\nTubo 1: Tubo controle, sem tratamento.\nTubo 2: Fervura em banho-maria por 5 minutos.\nTubo 3: Fervura em banho-maria por 20 minutos.\nTubo 4: Autoclavação (processo de esterilização por\ncalor úmido).\nApós 48 horas de incubação, foi realizada a leitura\ndos ensaios, obtendo-se os seguintes resultados de\ncrescimento microbiano:\nEnsaio A Ensaio B\nE. coli B. subtilis\nTubo 1 Positivo Positivo\nTubo 2 Positivo Positivo\nTubo 3 Negativo Positivo\nTubo 4 Negativo Negativo\nA experiência para testar a ação do calor sobre as duas\nespécies bacterianas demonstrou que",
     "alternativas": {
-      "A": "ambos os microrganismos são resistentes à",
-      "B": "autoclavação. ambas as espécies têm resistência à fervura por 5 minutos.",
-      "C": "E. subtilis a bactéria é sensível à fervura em",
-      "D": "banho-maria. E. coli a bactéria é mais resistente ao calor do que B. subtilis.",
-      "E": "os dois microrganismos são eliminados pela fervura por 20 minutos."
+      "A": "ambos os microrganismos são resistentes à autoclavação.",
+      "B": "ambas as espécies têm resistência à fervura por 5 minutos.",
+      "C": "E. subtilis a bactéria é sensível à fervura em banho-maria.",
+      "D": "E. coli a bactéria é mais resistente ao calor do que",
+      "E": "B. subtilis. os dois microrganismos são eliminados pela fervura por 20 minutos."
     },
     "gabarito": "B",
     "anulada": false,
@@ -906,7 +917,7 @@
     "area": "Ciências da Natureza e suas Tecnologias",
     "numero": 111,
     "lingua_estrangeira": null,
-    "enunciado": "Buscando conhecer as informações técnicas de um ferro\nelétrico para avaliar o consumo de energia, um estudante\nidentifi ca algumas informações desse eletrodoméstico\nfornecidas pelo fabricante, como mostra a fi gura.\n115 VCA\n750 W\nSabe-se que esse aparelho é utilizado, em média,\n30 minutos por dia, durante 30 dias.\nGREF. Física 3: Eletromagnetismo. São Paulo: Edusp, 1993 (adaptado).\nQual é o valor mais próximo do consumo mensal de\nenergia desse eletrodoméstico, em kWh?",
+    "enunciado": "Buscando conhecer as informações técnicas de um ferro\nelétrico para avaliar o consumo de energia, um estudante\nidentifica algumas informações desse eletrodoméstico\nfornecidas pelo fabricante, como mostra a figura.\n115 VCA\n750 W\nSabe-se que esse aparelho é utilizado, em média,\n30 minutos por dia, durante 30 dias.\nGREF. Física 3: Eletromagnetismo. São Paulo: Edusp, 1993 (adaptado).\nQual é o valor mais próximo do consumo mensal de\nenergia desse eletrodoméstico, em kWh?",
     "alternativas": {
       "A": "0,87",
       "B": "1,73",
@@ -930,7 +941,7 @@
     "blocos": [
       {
         "tipo": "texto",
-        "texto": "Buscando conhecer as informações técnicas de um ferro\nelétrico para avaliar o consumo de energia, um estudante\nidentifi ca algumas informações desse eletrodoméstico\nfornecidas pelo fabricante, como mostra a fi gura."
+        "texto": "Buscando conhecer as informações técnicas de um ferro\nelétrico para avaliar o consumo de energia, um estudante\nidentifica algumas informações desse eletrodoméstico\nfornecidas pelo fabricante, como mostra a figura."
       },
       {
         "tipo": "figura",
@@ -943,7 +954,9 @@
       }
     ],
     "alternativas_imagem": {},
-    "revisar": []
+    "revisar": [
+      "texto difere do PDF; faltam: ﬁﬁ; sobram: ffii"
+    ]
   },
   {
     "id": "2021-reaplicacao-D2-CD7-Q112",
@@ -957,7 +970,7 @@
     "area": "Ciências da Natureza e suas Tecnologias",
     "numero": 112,
     "lingua_estrangeira": null,
-    "enunciado": "Baterias são dispositivos que acumulam energia e estão\npresentes em inúmeros aparelhos portáteis. Uma bateria\nideal não possui resistência interna. Entretanto, baterias\nreais apresentam resistência interna disponibilizando uma\ntensão efetiva V inferior à sua tensão nominal (cid:2), conforme\na fi gura. Uma vez que se sabe o valor da tensão nominal\nda bateria, determina-se sua carga pelo conhecimento\nda corrente i enquanto está conectada a um circuito de\nresistência R, de tensão efetiva V, e da resistência interna\nr da bateria.\nr\nBateria\n(cid:3)\nDe posse de um voltímetro V , de um amperímetro A e\nde uma resistência-teste R, a confi guração adequada para\navaliar a carga da bateria é:\nR",
+    "enunciado": "Baterias são dispositivos que acumulam energia e estão\npresentes em inúmeros aparelhos portáteis. Uma bateria\nideal não possui resistência interna. Entretanto, baterias\nreais apresentam resistência interna disponibilizando uma\ntensão efetiva V inferior à sua tensão nominal (cid:2), conforme\na figura. Uma vez que se sabe o valor da tensão nominal\nda bateria, determina-se sua carga pelo conhecimento\nda corrente i enquanto está conectada a um circuito de\nresistência R, de tensão efetiva V, e da resistência interna\nr da bateria.\nr\nBateria\n(cid:3)\nDe posse de um voltímetro V , de um amperímetro A e\nde uma resistência-teste R, a configuração adequada para\navaliar a carga da bateria é:\nR",
     "alternativas": {
       "A": "",
       "B": "",
@@ -990,7 +1003,7 @@
       },
       {
         "tipo": "texto",
-        "texto": "a fi gura. Uma vez que se sabe o valor da tensão nominal\nda bateria, determina-se sua carga pelo conhecimento\ni\nda corrente enquanto está conectada a um circuito de\nR V\nresistência, de tensão efetiva, e da resistência interna\nr\nda bateria."
+        "texto": "a figura. Uma vez que se sabe o valor da tensão nominal\nda bateria, determina-se sua carga pelo conhecimento\ni\nda corrente enquanto está conectada a um circuito de\nR V\nresistência, de tensão efetiva, e da resistência interna\nr\nda bateria."
       },
       {
         "tipo": "figura",
@@ -1004,7 +1017,7 @@
       },
       {
         "tipo": "texto",
-        "texto": "R\nde uma resistência-teste, a confi guração adequada para\navaliar a carga da bateria é:\nR"
+        "texto": "R\nde uma resistência-teste, a configuração adequada para\navaliar a carga da bateria é:\nR"
       }
     ],
     "alternativas_imagem": {
@@ -1015,7 +1028,8 @@
       "E": "img/blocos/reaplicacao_D2_CD7_Q112_f8.png"
     },
     "revisar": [
-      "fórmula recortada como imagem"
+      "fórmula recortada como imagem",
+      "texto difere do PDF; faltam: ﬁﬁ; sobram: ffii"
     ]
   },
   {
@@ -1030,7 +1044,7 @@
     "area": "Ciências da Natureza e suas Tecnologias",
     "numero": 113,
     "lingua_estrangeira": null,
-    "enunciado": "No manual de instruções de um conjunto de\n30 lâmpadas idênticas, usadas para enfeite, está\nespecifi cado que o conjunto deve ser ligado em uma\nrede elétrica de 120 V resultando em uma corrente\ntotal de 4,5 A. No entanto, o manual não informa a\npotência nominal de cada lâmpada para a aquisição de\nlâmpadas individuais de reposição em caso de queima.\nDepois de ligar o conjunto, percebe-se que, ao retirar\nqualquer lâmpada, um terço das demais não acende.\nQual a potência nominal de cada lâmpada?",
+    "enunciado": "No manual de instruções de um conjunto de\n30 lâmpadas idênticas, usadas para enfeite, está\nespecificado que o conjunto deve ser ligado em uma\nrede elétrica de 120 V resultando em uma corrente\ntotal de 4,5 A. No entanto, o manual não informa a\npotência nominal de cada lâmpada para a aquisição de\nlâmpadas individuais de reposição em caso de queima.\nDepois de ligar o conjunto, percebe-se que, ao retirar\nqualquer lâmpada, um terço das demais não acende.\nQual a potência nominal de cada lâmpada?",
     "alternativas": {
       "A": "4 W",
       "B": "18 W",
@@ -1062,13 +1076,13 @@
     "area": "Ciências da Natureza e suas Tecnologias",
     "numero": 114,
     "lingua_estrangeira": null,
-    "enunciado": "Para preparar o vinho de laranja, caldo de açúcar é\nmisturado com suco de laranja, e a mistura é passada em\npanos para retenção das impurezas. O líquido resultante\né armazenado em garrafões, que são tampados com\nrolhas de cortiça. Após oito dias de repouso, as rolhas\nsão substituídas por cilindros de bambu e, fi nalmente,\napós dois meses em repouso ocorre novamente a troca\ndos cilindros de bambu pelas rolhas de cortiça.\nRESENDE, D. R.; CASTRO, R. A.; PINHEIRO, P. C. O saber popular nas aulas de química:\nrelato de experiência envolvendo a produção do vinho de laranja e sua interpretação no\nensino médio. Química Nova na Escola, n. 3, ago. 2010 (adaptado).\nOs processos físico e químico que ocorrem na fabricação\ndessa bebida são, respectivamente,",
+    "enunciado": "Para preparar o vinho de laranja, caldo de açúcar é\nmisturado com suco de laranja, e a mistura é passada em\npanos para retenção das impurezas. O líquido resultante\né armazenado em garrafões, que são tampados com\nrolhas de cortiça. Após oito dias de repouso, as rolhas\nsão substituídas por cilindros de bambu e, finalmente,\napós dois meses em repouso ocorre novamente a troca\ndos cilindros de bambu pelas rolhas de cortiça.\nRESENDE, D. R.; CASTRO, R. A.; PINHEIRO, P. C. O saber popular nas aulas de química:\nrelato de experiência envolvendo a produção do vinho de laranja e sua interpretação no\nensino médio. Química Nova na Escola, n. 3, ago. 2010 (adaptado).\nOs processos físico e químico que ocorrem na fabricação\ndessa bebida são, respectivamente,",
     "alternativas": {
       "A": "decantação e fervura.",
-      "B": "",
-      "C": "fi ltração e decantação.",
-      "D": "fi ltração e fermentação.",
-      "E": "decantação e precipitação. precipitação e fermentação."
+      "B": "filtração e decantação.",
+      "C": "filtração e fermentação.",
+      "D": "decantação e precipitação.",
+      "E": "precipitação e fermentação."
     },
     "gabarito": "C",
     "anulada": false,
@@ -1086,11 +1100,13 @@
     "blocos": [
       {
         "tipo": "texto",
-        "texto": "Para preparar o vinho de laranja, caldo de açúcar é\nmisturado com suco de laranja, e a mistura é passada em\npanos para retenção das impurezas. O líquido resultante\né armazenado em garrafões, que são tampados com\nrolhas de cortiça. Após oito dias de repouso, as rolhas\nsão substituídas por cilindros de bambu e, fi nalmente,\napós dois meses em repouso ocorre novamente a troca\ndos cilindros de bambu pelas rolhas de cortiça.\nRESENDE, D. R.; CASTRO, R. A.; PINHEIRO, P. C. O saber popular nas aulas de química:\nrelato de experiência envolvendo a produção do vinho de laranja e sua interpretação no\nensino médio. Química Nova na Escola, n. 3, ago. 2010 (adaptado).\nOs processos físico e químico que ocorrem na fabricação\ndessa bebida são, respectivamente,"
+        "texto": "Para preparar o vinho de laranja, caldo de açúcar é\nmisturado com suco de laranja, e a mistura é passada em\npanos para retenção das impurezas. O líquido resultante\né armazenado em garrafões, que são tampados com\nrolhas de cortiça. Após oito dias de repouso, as rolhas\nsão substituídas por cilindros de bambu e, finalmente,\napós dois meses em repouso ocorre novamente a troca\ndos cilindros de bambu pelas rolhas de cortiça.\nRESENDE, D. R.; CASTRO, R. A.; PINHEIRO, P. C. O saber popular nas aulas de química:\nrelato de experiência envolvendo a produção do vinho de laranja e sua interpretação no\nensino médio. Química Nova na Escola, n. 3, ago. 2010 (adaptado).\nOs processos físico e químico que ocorrem na fabricação\ndessa bebida são, respectivamente,"
       }
     ],
     "alternativas_imagem": {},
-    "revisar": []
+    "revisar": [
+      "texto difere do PDF; faltam: ﬁﬁﬁ; sobram: fffiii"
+    ]
   },
   {
     "id": "2021-reaplicacao-D2-CD7-Q115",
@@ -1208,13 +1224,13 @@
     "area": "Ciências da Natureza e suas Tecnologias",
     "numero": 117,
     "lingua_estrangeira": null,
-    "enunciado": "A fi gura é uma representação esquemática de uma\nestação de tratamento de água. Nela podem ser observadas\nas etapas que vão desde a captação em represas até a\ndistribuição à população. No intuito de minimizar o custo\ncom o tratamento, foi proposta a eliminação da etapa de\nadição de hipoclorito de sódio e o resultado foi comparado\ncom o da água tratada em todas as etapas.\n1 - Captação\no\nã\nç\na\nu\nc\no\nF\n2\n3 - Decantação\n4 - Filtração\n5 - Desinfecção\n6 - Alcalinização\n7 - Fluoretação\n8 - Distribuição\nDisponível em: http://ecopoa.orgfree.com. Acesso em: 18 dez. 2012 (adaptado).\nCaso fosse aceita a proposta apresentada, qual seria a\nmudança principal observada na qualidade da água que\nseria distribuída às residências?",
+    "enunciado": "A figura é uma representação esquemática de uma\nestação de tratamento de água. Nela podem ser observadas\nas etapas que vão desde a captação em represas até a\ndistribuição à população. No intuito de minimizar o custo\ncom o tratamento, foi proposta a eliminação da etapa de\nadição de hipoclorito de sódio e o resultado foi comparado\ncom o da água tratada em todas as etapas.\n1 - Captação\no\nã\nç\na\nu\nc\no\nF\n2\n3 - Decantação\n4 - Filtração\n5 - Desinfecção\n6 - Alcalinização\n7 - Fluoretação\n8 - Distribuição\nDisponível em: http://ecopoa.orgfree.com. Acesso em: 18 dez. 2012 (adaptado).\nCaso fosse aceita a proposta apresentada, qual seria a\nmudança principal observada na qualidade da água que\nseria distribuída às residências?",
     "alternativas": {
       "A": "Presença de gosto.",
-      "B": "",
-      "C": "Presença de cheiro.",
-      "D": "Elevação da turbidez.",
-      "E": "Redução signifi cativa do pH. Elevação do teor de bactérias."
+      "B": "Presença de cheiro.",
+      "C": "Elevação da turbidez.",
+      "D": "Redução significativa do pH.",
+      "E": "Elevação do teor de bactérias."
     },
     "gabarito": "E",
     "anulada": false,
@@ -1232,7 +1248,7 @@
     "blocos": [
       {
         "tipo": "texto",
-        "texto": "A fi gura é uma representação esquemática de uma\nestação de tratamento de água. Nela podem ser observadas\nas etapas que vão desde a captação em represas até a\ndistribuição à população. No intuito de minimizar o custo\ncom o tratamento, foi proposta a eliminação da etapa de\nadição de hipoclorito de sódio e o resultado foi comparado\ncom o da água tratada em todas as etapas."
+        "texto": "A figura é uma representação esquemática de uma\nestação de tratamento de água. Nela podem ser observadas\nas etapas que vão desde a captação em represas até a\ndistribuição à população. No intuito de minimizar o custo\ncom o tratamento, foi proposta a eliminação da etapa de\nadição de hipoclorito de sódio e o resultado foi comparado\ncom o da água tratada em todas as etapas."
       },
       {
         "tipo": "figura",
@@ -1270,7 +1286,9 @@
       }
     ],
     "alternativas_imagem": {},
-    "revisar": []
+    "revisar": [
+      "texto difere do PDF; faltam: ﬁﬁ; sobram: ffii"
+    ]
   },
   {
     "id": "2021-reaplicacao-D2-CD7-Q118",
@@ -1370,7 +1388,9 @@
       }
     ],
     "alternativas_imagem": {},
-    "revisar": []
+    "revisar": [
+      "texto difere do PDF; faltam: ﬁ; sobram: fi"
+    ]
   },
   {
     "id": "2021-reaplicacao-D2-CD7-Q120",
@@ -1424,7 +1444,9 @@
       "B": "img/blocos/reaplicacao_D2_CD7_Q120_f2.png",
       "D": "img/blocos/reaplicacao_D2_CD7_Q120_f3.png"
     },
-    "revisar": []
+    "revisar": [
+      "texto difere do PDF; faltam: ﬁ; sobram: fi"
+    ]
   },
   {
     "id": "2021-reaplicacao-D2-CD7-Q121",
@@ -1438,7 +1460,7 @@
     "area": "Ciências da Natureza e suas Tecnologias",
     "numero": 121,
     "lingua_estrangeira": null,
-    "enunciado": "Especifi cações técnicas\nConsumo de energia: 127 V ~ 60 Hz, 1 200 W\nPotência máxima: 700 W\nFrequência operacional: 2 450 MHz\nDimensões externas (A x L x P): (26,5 x 45,3 x 32,8) cm\nDimensões do compartimento\n(22,5 x 32,0 x 29,2) cm\ndo forno (A x L x P):\nCapacidade do forno: 20 litros\nSistema de prato\nUniformidade de cozimento:\ngiratório\nPeso líquido: 10,22 kg\nO quadro contém as especificações técnicas de um\nforno de micro-ondas, em que é possível distinguir entre\na potência consumida pelo eletrodoméstico quando ligado\nem uma rede elétrica sob determinadas condições de\ntensão elétrica e frequência e a máxima potência fornecida\naos alimentos nele aquecidos. Também distinguem-se a\nfrequência de micro-ondas, à qual o alimento é submetido,\ne a frequência da rede elétrica.\nUtiliza-se esse equipamento para descongelar um\nalimento durante 15 minutos, em potência máxima.\nDurante o descongelamento, a frequência da onda\neletromagnética que aquece o alimento e a quantidade\naproximada de energia fornecida para aquecê-lo são,\nrespectivamente,",
+    "enunciado": "Especificações técnicas\nConsumo de energia: 127 V ~ 60 Hz, 1 200 W\nPotência máxima: 700 W\nFrequência operacional: 2 450 MHz\nDimensões externas (A x L x P): (26,5 x 45,3 x 32,8) cm\nDimensões do compartimento\n(22,5 x 32,0 x 29,2) cm\ndo forno (A x L x P):\nCapacidade do forno: 20 litros\nSistema de prato\nUniformidade de cozimento:\ngiratório\nPeso líquido: 10,22 kg\nO quadro contém as especificações técnicas de um\nforno de micro-ondas, em que é possível distinguir entre\na potência consumida pelo eletrodoméstico quando ligado\nem uma rede elétrica sob determinadas condições de\ntensão elétrica e frequência e a máxima potência fornecida\naos alimentos nele aquecidos. Também distinguem-se a\nfrequência de micro-ondas, à qual o alimento é submetido,\ne a frequência da rede elétrica.\nUtiliza-se esse equipamento para descongelar um\nalimento durante 15 minutos, em potência máxima.\nDurante o descongelamento, a frequência da onda\neletromagnética que aquece o alimento e a quantidade\naproximada de energia fornecida para aquecê-lo são,\nrespectivamente,",
     "alternativas": {
       "A": "2 450 MHz e 630 kJ.",
       "B": "2 450 MHz e 114 kJ.",
@@ -1471,7 +1493,9 @@
       }
     ],
     "alternativas_imagem": {},
-    "revisar": []
+    "revisar": [
+      "texto difere do PDF; faltam: ﬁ; sobram: fi"
+    ]
   },
   {
     "id": "2021-reaplicacao-D2-CD7-Q122",
@@ -1562,7 +1586,9 @@
       "D": "img/blocos/reaplicacao_D2_CD7_Q123_f5.png",
       "E": "img/blocos/reaplicacao_D2_CD7_Q123_f6.png"
     },
-    "revisar": []
+    "revisar": [
+      "texto difere do PDF; faltam: ﬁﬁﬁ; sobram: fffiii"
+    ]
   },
   {
     "id": "2021-reaplicacao-D2-CD7-Q124",
@@ -1655,7 +1681,9 @@
       }
     ],
     "alternativas_imagem": {},
-    "revisar": []
+    "revisar": [
+      "texto difere do PDF; faltam: ﬁﬁ; sobram: ffii"
+    ]
   },
   {
     "id": "2021-reaplicacao-D2-CD7-Q126",
@@ -1707,7 +1735,9 @@
       }
     ],
     "alternativas_imagem": {},
-    "revisar": []
+    "revisar": [
+      "texto difere do PDF; faltam: ﬁ; sobram: fi"
+    ]
   },
   {
     "id": "2021-reaplicacao-D2-CD7-Q127",
@@ -1749,7 +1779,9 @@
       }
     ],
     "alternativas_imagem": {},
-    "revisar": []
+    "revisar": [
+      "texto difere do PDF; faltam: ﬁﬁﬁﬁﬁﬂ; sobram: ffffffiiiiil"
+    ]
   },
   {
     "id": "2021-reaplicacao-D2-CD7-Q128",
@@ -1957,7 +1989,9 @@
       }
     ],
     "alternativas_imagem": {},
-    "revisar": []
+    "revisar": [
+      "texto difere do PDF; faltam: ﬁ; sobram: fi"
+    ]
   },
   {
     "id": "2021-reaplicacao-D2-CD7-Q133",
@@ -2381,7 +2415,9 @@
       }
     ],
     "alternativas_imagem": {},
-    "revisar": []
+    "revisar": [
+      "texto difere do PDF; faltam: ﬁ; sobram: fi"
+    ]
   },
   {
     "id": "2021-reaplicacao-D2-CD7-Q143",
@@ -2527,7 +2563,8 @@
     ],
     "alternativas_imagem": {},
     "revisar": [
-      "fórmula recortada como imagem"
+      "fórmula recortada como imagem",
+      "texto difere do PDF; faltam: ﬁ; sobram: fi"
     ]
   },
   {
@@ -2579,7 +2616,9 @@
       }
     ],
     "alternativas_imagem": {},
-    "revisar": []
+    "revisar": [
+      "texto difere do PDF; faltam: ﬁﬁﬁ; sobram: fffiii"
+    ]
   },
   {
     "id": "2021-reaplicacao-D2-CD7-Q147",
@@ -2596,10 +2635,10 @@
     "enunciado": "Até a Copa de 2010, apenas sete jogadores haviam\nconseguido o feito de marcar 8 ou mais gols em uma\nmesma edição da Copa do Mundo. O quadro apresenta\nos anos das edições da copa nas quais ocorreram esses\nfeitos, quais foram os jogadores que os realizaram e os\nrespectivos números de gols marcados por cada um deles.\nNúmero de gols\nAno Nome do jogador\nmarcados\n1930 Guillermo Stábile 8\n1950 Ademir de Menezes 9\n1954 Sandor Kocsis 11\n1958 Just Fontaine 13\n1966 Eusébio 9\n1970 Gerd Müller 10\n2002 Ronaldo Nazário 8\nPara facilitar a análise sobre a quantidade de gols\nmarcados por esses artilheiros nas referidas copas, foi\ncalculada a mediana da distribuição dos números de\ngols marcados por eles nas sete copas especificadas\nno quadro.\nA mediana dessa distribuição é igual a",
     "alternativas": {
       "A": "9,0.",
-      "B": "",
-      "C": "9,7.",
-      "D": "10,0.",
-      "E": "10,2. 13,0."
+      "B": "9,7.",
+      "C": "10,0.",
+      "D": "10,2.",
+      "E": "13,0."
     },
     "gabarito": "A",
     "anulada": false,
@@ -2630,7 +2669,9 @@
       }
     ],
     "alternativas_imagem": {},
-    "revisar": []
+    "revisar": [
+      "texto difere do PDF; faltam: ﬁ; sobram: fi"
+    ]
   },
   {
     "id": "2021-reaplicacao-D2-CD7-Q148",
@@ -2672,7 +2713,9 @@
       }
     ],
     "alternativas_imagem": {},
-    "revisar": []
+    "revisar": [
+      "texto difere do PDF; faltam: ﬁﬁﬁ; sobram: fffiii"
+    ]
   },
   {
     "id": "2021-reaplicacao-D2-CD7-Q149",
@@ -2863,7 +2906,9 @@
       "D": "img/blocos/reaplicacao_D2_CD7_Q153_f4.png",
       "E": "img/blocos/reaplicacao_D2_CD7_Q153_f5.png"
     },
-    "revisar": []
+    "revisar": [
+      "texto difere do PDF; faltam: ﬁﬁ; sobram: ffii"
+    ]
   },
   {
     "id": "2021-reaplicacao-D2-CD7-Q154",
@@ -2938,7 +2983,8 @@
     ],
     "alternativas_imagem": {},
     "revisar": [
-      "fórmula recortada como imagem"
+      "fórmula recortada como imagem",
+      "texto difere do PDF; faltam: ﬁ; sobram: fi"
     ]
   },
   {
@@ -2998,7 +3044,8 @@
       "E": "img/blocos/reaplicacao_D2_CD7_Q155_f6.png"
     },
     "revisar": [
-      "fórmula recortada como imagem"
+      "fórmula recortada como imagem",
+      "texto difere do PDF; faltam: ﬁﬁ; sobram: ffii"
     ]
   },
   {
@@ -3048,7 +3095,9 @@
       "D": "img/blocos/reaplicacao_D2_CD7_Q156_f4.png",
       "E": "img/blocos/reaplicacao_D2_CD7_Q156_f5.png"
     },
-    "revisar": []
+    "revisar": [
+      "texto difere do PDF; faltam: ﬁ; sobram: fi"
+    ]
   },
   {
     "id": "2021-reaplicacao-D2-CD7-Q157",
@@ -3263,7 +3312,8 @@
     ],
     "alternativas_imagem": {},
     "revisar": [
-      "fórmula recortada como imagem"
+      "fórmula recortada como imagem",
+      "texto difere do PDF; faltam: ﬁﬁ; sobram: ffii"
     ]
   },
   {
@@ -3347,7 +3397,9 @@
       }
     ],
     "alternativas_imagem": {},
-    "revisar": []
+    "revisar": [
+      "texto difere do PDF; faltam: ﬁﬁ; sobram: ffii"
+    ]
   },
   {
     "id": "2021-reaplicacao-D2-CD7-Q163",
@@ -3399,7 +3451,9 @@
       }
     ],
     "alternativas_imagem": {},
-    "revisar": []
+    "revisar": [
+      "texto difere do PDF; faltam: ﬁ; sobram: fi"
+    ]
   },
   {
     "id": "2021-reaplicacao-D2-CD7-Q164",
@@ -3619,7 +3673,7 @@
     ],
     "alternativas_imagem": {},
     "revisar": [
-      "texto difere do PDF; faltam: s"
+      "texto difere do PDF; faltam: sﬁ; sobram: fi"
     ]
   },
   {
@@ -3784,7 +3838,7 @@
       "E": "img/blocos/reaplicacao_D2_CD7_Q171_f5.png"
     },
     "revisar": [
-      "texto difere do PDF; faltam: 0000011111111111111111111111111111111111"
+      "texto difere do PDF; faltam: 0000011111111111111111111111111111111111; sobram: fffffiiiii"
     ]
   },
   {
@@ -3836,7 +3890,9 @@
       }
     ],
     "alternativas_imagem": {},
-    "revisar": []
+    "revisar": [
+      "texto difere do PDF; faltam: ﬁﬁ; sobram: ffii"
+    ]
   },
   {
     "id": "2021-reaplicacao-D2-CD7-Q173",
@@ -3887,7 +3943,9 @@
       }
     ],
     "alternativas_imagem": {},
-    "revisar": []
+    "revisar": [
+      "texto difere do PDF; faltam: ﬁﬂﬂ; sobram: fffill"
+    ]
   },
   {
     "id": "2021-reaplicacao-D2-CD7-Q174",
@@ -3941,7 +3999,8 @@
       "E": "img/blocos/reaplicacao_D2_CD7_Q174_f2.png"
     },
     "revisar": [
-      "fórmula recortada como imagem"
+      "fórmula recortada como imagem",
+      "texto difere do PDF; faltam: ﬂ; sobram: fl"
     ]
   },
   {
@@ -4025,7 +4084,9 @@
       }
     ],
     "alternativas_imagem": {},
-    "revisar": []
+    "revisar": [
+      "texto difere do PDF; faltam: ﬁﬁ; sobram: ffii"
+    ]
   },
   {
     "id": "2021-reaplicacao-D2-CD7-Q177",
@@ -4108,7 +4169,9 @@
       }
     ],
     "alternativas_imagem": {},
-    "revisar": []
+    "revisar": [
+      "texto difere do PDF; faltam: ﬁﬁ; sobram: ffii"
+    ]
   },
   {
     "id": "2021-reaplicacao-D2-CD7-Q179",
@@ -4217,6 +4280,8 @@
       "D": "img/blocos/reaplicacao_D2_CD7_Q180_f5.png",
       "E": "img/blocos/reaplicacao_D2_CD7_Q180_f6.png"
     },
-    "revisar": []
+    "revisar": [
+      "texto difere do PDF; faltam: ﬁ; sobram: fi"
+    ]
   }
 ]
