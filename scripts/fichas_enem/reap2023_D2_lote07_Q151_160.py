@@ -1,0 +1,185 @@
+#!/usr/bin/env python3
+"""ENEM 2023, reaplicação/PPL, 2º dia (caderno 7, azul): fichas das questões 151 a 160."""
+from base import cl, mc, novo, rec, recp, salvar
+from reap2023_D2_comum import MEM, PROVA
+
+MAT = "Matemática"
+novo("funcao_afim", "Função afim (coeficiente angular como taxa de variação)", "https://pt.wikipedia.org/wiki/Fun%C3%A7%C3%A3o_afim", "wikipedia")
+novo("rio_amazonas", "Rio Amazonas (vazão)", "https://pt.wikipedia.org/wiki/Rio_Amazonas", "wikipedia")
+novo("vazao", "Vazão", "https://pt.wikipedia.org/wiki/Vaz%C3%A3o", "wikipedia")
+novo("fracao", "Fração (inclui comparação de frações)", "https://pt.wikipedia.org/wiki/Fra%C3%A7%C3%A3o", "wikipedia")
+novo("numero_misto", "Número misto", "https://pt.wikipedia.org/wiki/N%C3%BAmero_misto", "wikipedia")
+novo("prisma", "Prisma (inclui o paralelepípedo)", "https://pt.wikipedia.org/wiki/Prisma", "wikipedia")
+novo("radiancia", "Radiância (tabela de grandezas radiométricas; irradiância em W/m²)", "https://pt.wikipedia.org/wiki/Radi%C3%A2ncia", "wikipedia")
+novo("irrad_solar", "Irradiação solar (irradiância × irradiação)", "https://pt.wikipedia.org/wiki/Irradia%C3%A7%C3%A3o_solar", "wikipedia")
+novo("poligono", "Polígono (inclui linha poligonal)", "https://pt.wikipedia.org/wiki/Pol%C3%ADgono", "wikipedia")
+novo("reta", "Reta (pontos colineares)", "https://pt.wikipedia.org/w/index.php?title=Reta&oldformat=true", "wikipedia")
+novo("trapezio", "Trapézio (geometria)", "https://pt.wikipedia.org/wiki/Trap%C3%A9zio_(geometria)", "wikipedia")
+novo("regras_futsal", "Regras do futsal (dimensões da quadra)", "https://pt.wikipedia.org/wiki/Regras_do_futsal", "wikipedia")
+novo("esfera", "Esfera (volume)", "https://pt.wikipedia.org/wiki/Esfera", "wikipedia")
+novo("coroa_esferica", "Coroa esférica (região entre duas esferas concêntricas)", "https://pt.wikipedia.org/wiki/Coroa_esf%C3%A9rica", "wikipedia")
+novo("inequacao", "Inequação", "https://pt.wikipedia.org/wiki/Inequa%C3%A7%C3%A3o", "wikipedia")
+
+F = {
+    "151": mc(
+        "No espaço, os ossos do astronauta diminuem. O gráfico mostra o fêmur caindo **em linha reta**: 50 cm no início, cerca de 49,25 cm em 1 mês, 48,5 cm em 2 meses e 47,75 cm em 3 meses. A tendência continua.\n\nA pergunta: qual será o tamanho do fêmur com 4 meses?",
+        "**Taxa de variação:** de 50 para 47,75 em 3 meses → queda de 2,25 cm em 3 meses = **0,75 cm por mês**.\n\n**Com 4 meses:** 50 − 4 × 0,75 = 50 − 3 = **47,0 cm**. Resposta **D**.\n\n**Conferindo:** do mês 3 (47,75) ao mês 4, cai mais 0,75 → 47,00. Confere.",
+        {"A": "Não encontramos um erro comum que dê 44,8 cm. Isso exigiria uma queda de 1,3 cm por mês, quase o dobro do que o gráfico mostra.",
+         "B": "46,0 sai de supor uma queda de **1 cm por mês** (50 − 4). O gráfico mostra 0,75 cm por mês.",
+         "C": "46,8 sai de arredondar a queda para **0,8 cm por mês** (50 − 4 × 0,8). A leitura correta é 0,75.",
+         "E": "≈ 47,8 é o valor do **3º mês** (47,75), não do 4º."},
+        "Em gráfico de reta, calcule a **taxa** (variação ÷ tempo) usando dois pontos bem legíveis, de preferência os extremos.",
+        [rec("funcao_afim", "correta"), rec("mem151", "analise", "Memorize Vestibular")],
+        [cl(MAT, "Conhecimentos algébricos", "funções algébricas do 1.º e do 2.º graus, polinomiais, racionais, exponenciais e logarítmicas", "Função afim decrescente: fêmur perde 0,75 cm por mês"),
+         cl(MAT, "Conhecimentos algébricos", "gráficos e funções", "Leitura de gráfico linear e extrapolação")],
+        "**Objetivo:** obter a taxa de variação de uma função afim pelo gráfico e extrapolar.\n\n**O que facilita:** o gráfico tem malha de 0,5 cm.\n\n**O que dificulta:** os pontos não caem exatamente nas linhas da malha (49,25; 47,75), o que leva a arredondar a taxa (C, conferido).\n\n**Dados do INEP:** H24; fácil.",
+        "Peça que os alunos escrevam a função T(m) = 50 − 0,75m e calculem quando o fêmur chegaria a 46 cm. Discuta até onde faz sentido extrapolar uma tendência biológica.",
+        "Astronautas fazem exercícios diários na estação espacial para reduzir a perda óssea e muscular causada pela microgravidade.",
+        recp("funcao_afim"),
+        (MEM.format(n=151),)),
+    "152": mc(
+        "Cada pessoa precisa de **1.000 m³ de água por ano**. A cidade de São Paulo tem cerca de **20 milhões** de pessoas. O Rio Amazonas despeja **200.000 m³ por segundo** no mar.\n\nA pergunta: por quanto tempo seria preciso coletar a água do Amazonas para abastecer São Paulo por um ano?",
+        "**1. Água necessária:** 20.000.000 × 1.000 = 2 × 10⁷ × 10³ = **2 × 10¹⁰ m³**.\n\n**2. Tempo:** 2 × 10¹⁰ ÷ 2 × 10⁵ = **10⁵ s = 100.000 s**.\n\n**3. Convertendo:**\n- 1 dia = 86.400 s → sobram 13.600 s;\n- 13.600 s = 3 h (10.800 s) + 2.800 s;\n- 2.800 s = 46 min (2.760 s) + 40 s.\n\n**1 dia, 3 horas, 46 minutos e 40 segundos**. Resposta **C**.",
+        {"A": "16 min 40 s = 1.000 s = 10³ s: um tempo **100 vezes menor**, como se a necessidade fosse 2 × 10⁸ m³ (por exemplo, errando duas casas na população ou no consumo).",
+         "B": "2 h 46 min 40 s = 10.000 s = 10⁴ s: 10 vezes menor. Sai, por exemplo, de escrever 20 milhões como 2 × 10⁶ em vez de 2 × 10⁷.",
+         "D": "11 dias, 13 h, 46 min, 40 s = 10⁶ s: 10 vezes maior que o correto (um zero a mais na conta).",
+         "E": "3 meses, 25 dias, 17 h, 46 min e 40 s = 10⁷ s (com meses de 30 dias): 100 vezes maior que o correto."},
+        "Escreva tudo em **potência de 10** antes de dividir; depois converta segundos em dias, horas e minutos, do maior para o menor.",
+        [rec("rio_amazonas", "correta"), rec("vazao", "dica"), rec("mem152", "analise", "Memorize Vestibular")],
+        [cl(MAT, "Conhecimentos geométricos", "grandezas, unidades de medida e escalas", "Conversão de 100.000 s em dias, horas, minutos e segundos"),
+         cl(MAT, "Conhecimentos numéricos", "razões e proporções", "Volume necessário ÷ vazão do rio")],
+        "**Objetivo:** trabalhar com números grandes, vazão e conversão de unidades de tempo.\n\n**O que facilita:** a divisão é exata (10⁵ s).\n\n**O que dificulta:** contar os zeros (todas as alternativas são potências de 10 diferentes: 10³, 10⁴, 10⁵, 10⁶ e 10⁷ segundos) e converter segundos em dias e horas.\n\n**Dados do INEP:** H4; difícil.",
+        "Peça que os alunos convertam todas as alternativas para segundos: eles descobrem que cada uma é uma potência de 10. Depois discuta qual \"erro de zeros\" leva a cada uma.",
+        "A vazão média do Amazonas, a maior do mundo, é da ordem de 200 mil m³/s, número usado no enunciado. Mesmo com tanta água no país, a distribuição é desigual: grandes cidades do Sudeste dependem de reservatórios e já passaram por crises hídricas.",
+        recp("rio_amazonas", "vazao"),
+        (MEM.format(n=152),)),
+    "153": mc(
+        "A placa da lan house diz: **R$ 0,12 por minuto** + **R$ 2,00 de taxa de utilização**.\n\nA pergunta: quanto Mariana paga por **uma hora e meia** de uso?",
+        "**1. Tempo em minutos:** 1 h 30 min = **90 minutos**.\n\n**2. Valor dos minutos:** 90 × 0,12 = **R$ 10,80**.\n\n**3. Total:** 10,80 + 2,00 = **R$ 12,80**. Resposta **E**.",
+        {"A": "R$ 0,18 = 1,5 × 0,12: usa \"1,5\" (horas) como se fossem minutos e esquece a taxa.",
+         "B": "R$ 2,18 = 2,00 + 1,5 × 0,12: soma a taxa, mas continua usando 1,5 no lugar de 90 minutos.",
+         "C": "Não encontramos um erro comum que dê R$ 3,08. O valor corresponderia a só 9 minutos de uso (2,00 + 9 × 0,12).",
+         "D": "Não encontramos um erro comum que dê R$ 3,18. Tirando a taxa, sobra R$ 1,18, que não corresponde a um número inteiro de minutos a R$ 0,12."},
+        "Quando o preço é **por minuto**, converta todo o tempo para **minutos** antes de multiplicar. E não esqueça a parte fixa.",
+        [rec("funcao_afim", "correta"), rec("mem153", "analise", "Memorize Vestibular")],
+        [cl(MAT, "Conhecimentos numéricos", "operações em conjuntos numéricos (naturais, inteiros, racionais e reais)", "Custo = taxa fixa + preço por minuto × minutos"),
+         cl(MAT, "Conhecimentos geométricos", "grandezas, unidades de medida e escalas", "Conversão de 1 h 30 min em 90 minutos")],
+        "**Objetivo:** calcular um valor com parte fixa e parte variável, convertendo unidades de tempo.\n\n**O que facilita:** é uma situação cotidiana.\n\n**O que dificulta:** usar 1,5 (horas) no lugar de 90 (minutos) leva a A e B (conferido).\n\n**Dados do INEP:** H18; facílima.",
+        "Compare planos com taxa fixa e valor por minuto (telefonia, aluguel de patinete, estacionamento). Peça que os alunos escrevam a função C(t) = 2 + 0,12t e calculem para vários tempos.",
+        "Aluguéis de bicicletas e patinetes por aplicativo usam a mesma estrutura de preço: um valor para desbloquear mais um valor por minuto.",
+        recp("funcao_afim"),
+        (MEM.format(n=153),)),
+    "154": mc(
+        "A receita lista os ingredientes medidos em xícaras: **9/4** de farinha; **4/3** de chocolate; **1 ¾** de açúcar; **5/6** de leite. Eles devem ser adicionados **da menor para a maior** quantidade.\n\nA pergunta: em que ordem?",
+        "Transforme tudo em decimal (ou num mesmo denominador):\n- leite: 5/6 ≈ **0,83**;\n- chocolate: 4/3 ≈ **1,33**;\n- açúcar: 1 ¾ = **1,75**;\n- farinha: 9/4 = **2,25**.\n\nOrdem crescente: **leite, chocolate, açúcar, farinha**. Resposta **B**.\n\n**Pelo denominador comum (12):** leite 10/12; chocolate 16/12; açúcar 21/12; farinha 27/12. Mesma ordem.",
+        {"A": "Coloca o chocolate (1,33) antes do leite (0,83). O leite é o único ingrediente com menos de uma xícara.",
+         "C": "Põe a farinha (2,25) antes do açúcar (1,75). Quem lê \"1 ¾\" e esquece o inteiro acha que o açúcar é 3/4, mas é 1 + 3/4.",
+         "D": "É a ordem **decrescente** (da maior para a menor). A receita pede da menor para a maior.",
+         "E": "Coloca a farinha (a maior quantidade) em segundo lugar e o chocolate por último."},
+        "Para comparar frações, passe todas para **decimal** ou para o **mesmo denominador**. Número misto: some o inteiro (1 ¾ = 1,75).",
+        [rec("fracao", "correta"), rec("numero_misto", "C"), rec("mem154", "analise", "Memorize Vestibular")],
+        [cl(MAT, "Conhecimentos numéricos", "operações em conjuntos numéricos (naturais, inteiros, racionais e reais)", "Comparação e ordenação de frações e número misto")],
+        "**Objetivo:** ordenar números racionais escritos como frações e número misto.\n\n**O que facilita:** são só quatro valores.\n\n**O que dificulta:** o número misto 1 ¾ e frações impróprias (9/4, 4/3) que parecem pequenas \"por terem denominador\".\n\n**Dados do INEP:** H1; mediana.",
+        "Use copos medidores reais (1/4, 1/3, 1/2 xícara) para \"montar\" cada quantidade da receita e ordenar visualmente. Depois confirme com o denominador comum.",
+        "Receitas de culinária são um dos usos mais comuns de frações no dia a dia, especialmente quando é preciso dobrar ou reduzir uma receita.",
+        recp("fracao", "numero_misto"),
+        (MEM.format(n=154),)),
+    "155": mc(
+        "Um salão em forma de paralelepípedo teria **10 m × 6 m × 2,5 m de altura**. Os azulejos já foram comprados para cobrir exatamente as **quatro paredes** (área lateral, incluindo porta e janela). O projeto mudou para **12 m × 5 m**, e a altura será ajustada para que a área lateral continue igual.\n\nA pergunta: qual a nova altura (com duas casas decimais)?",
+        "**Área lateral = perímetro da base × altura.**\n\n**Antes:** perímetro = 2 × (10 + 6) = 32 m → área = 32 × 2,5 = **80 m²**.\n\n**Depois:** perímetro = 2 × (12 + 5) = 34 m → 34 × h = 80 → h = 80/34 ≈ **2,35 m**. Resposta **D**.",
+        {"A": "Não encontramos um erro comum que dê 3,25 m. Com essa altura, a área lateral seria 34 × 3,25 = 110,5 m², muito mais que os 80 m² de azulejos.",
+         "B": "3,00 m seria a altura 2,5 × 12/10 (aumentar na proporção do comprimento). A área lateral daria 34 × 3 = 102 m², mais que a comprada.",
+         "C": "2,50 m é a altura original. Ela manteria o **volume** (a área do piso continua 60 m²: 10 × 6 = 12 × 5), mas a área das paredes mudaria para 85 m², porque o perímetro passou de 32 para 34 m.",
+         "E": "Não encontramos um erro comum que dê 2,00 m. A área lateral seria 34 × 2 = 68 m², sobrando azulejo, e a área não seria equivalente."},
+        "Área das paredes de um salão retangular = **perímetro do piso × altura**. Mesmo piso com área igual pode ter perímetro diferente.",
+        [rec("prisma", "correta"), rec("mem155", "analise", "Memorize Vestibular")],
+        [cl(MAT, "Conhecimentos geométricos", "comprimentos, áreas e volumes", "Área lateral do paralelepípedo: perímetro da base × altura"),
+         cl(MAT, "Conhecimentos algébricos", "equações e inequações", "Equação 34h = 80")],
+        "**Objetivo:** calcular a área lateral de um paralelepípedo e resolver uma equação para a altura.\n\n**O que facilita:** as contas são curtas.\n\n**O que dificulta:** a área do piso é a mesma nas duas versões (60 m²), o que induz a achar que nada muda (C); é preciso perceber que o perímetro aumentou.\n\n**Dados do INEP:** H14; difícil.",
+        "Proponha: \"retângulos com a mesma área têm o mesmo perímetro?\". Peça que os alunos desenhem retângulos de 60 m² (10 × 6, 12 × 5, 15 × 4, 20 × 3) e calculem os perímetros. Depois volte à questão.",
+        "Em reformas, calcular a área de paredes (descontando ou não portas e janelas) é o primeiro passo para comprar revestimentos e tinta.",
+        recp("prisma"),
+        (MEM.format(n=155),)),
+    "156": mc(
+        "A **potência radiante** é energia (J) dividida pelo tempo (s): J/s. Sensores medem essa potência **por unidade de área** (m²).\n\nAlternativas: (A) J·s·m²; (B) J·s·m; (C) J/(s·m); (D) J/s·m²; (E) J/(s·m²).\n\nA pergunta: qual é a unidade de \"potência radiante por unidade de área\"?",
+        "**Potência** = energia ÷ tempo → **J/s** (watt).\n\n**Por unidade de área** = dividir por m² → (J/s) ÷ m² = **J/(s·m²)**, ou seja, W/m². Resposta **E**.",
+        {"A": "Multiplica tudo: J·s·m². Potência é energia **dividida** por tempo, e \"por área\" também é divisão.",
+         "B": "Multiplica por tempo e por metro: não representa nem potência nem área.",
+         "C": "Divide por **metro** (comprimento), não por **metro quadrado** (área).",
+         "D": "Do jeito que está escrita, J/s·m² significa (J/s) **multiplicado** por m²: potência vezes área, e não por área."},
+        "\"Por\" em grandezas físicas significa **dividir**: potência **por** área = (J/s) **÷** m².",
+        [rec("radiancia", "correta"), rec("irrad_solar", "dica"), rec("mem156", "analise", "Memorize Vestibular")],
+        [cl(MAT, "Conhecimentos geométricos", "grandezas, unidades de medida e escalas", "Unidade composta J/(s·m²) = W/m²"),
+         cl(MAT, "Conhecimentos numéricos", "relações de dependência entre grandezas", "Grandeza diretamente proporcional à energia e inversamente ao tempo e à área")],
+        "**Objetivo:** construir uma unidade composta a partir da definição da grandeza.\n\n**O que facilita:** a definição está no texto (direta à energia, inversa ao tempo e à área).\n\n**O que dificulta:** a diferença entre J/(s·m²) e J/s·m² está só na posição do m² (dentro ou fora do denominador), o que confunde na leitura (D).\n\n**Dados do INEP:** H10; difícil.",
+        "Liste com a turma outras unidades compostas do cotidiano (km/h, kWh, g/cm³, R$/m²) e peça que expliquem o que cada \"por\" significa. Mostre que W/m² aparece nos dados de energia solar.",
+        "A irradiância solar, medida em W/m², é usada para dimensionar sistemas fotovoltaicos; no topo da atmosfera ela é de cerca de 1.367 W/m².",
+        recp("radiancia", "irrad_solar"),
+        (MEM.format(n=156),)),
+    "157": mc(
+        "Para o controlador de voo, a trajetória de um avião é uma **linha poligonal plana** que passa pelos pontos de controle, entre a origem **O** e o destino **D**. Regra: **três pontos de controle sucessivos não podem ser colineares**. O voo tem **origem diferente do destino** e **três pontos de controle**.\n\nAs figuras: **I** — poligonal aberta de O a D com três vértices intermediários; **II** — poligonal de O a D com quatro vértices intermediários; **III** — segmento reto de O a D, sem vértices intermediários; **IV** — poligonal **fechada**, com O e D no mesmo ponto; **V** — poligonal de O a D com um único vértice intermediário.\n\nA pergunta: qual figura é compatível?",
+        "Precisamos de uma figura com: **origem e destino diferentes**, exatamente **três pontos de controle** (vértices entre O e D) e **sem três pontos seguidos alinhados**.\n- I: O ≠ D e três vértices intermediários, cada um mudando a direção → **compatível**;\n- II: tem quatro vértices intermediários;\n- III: nenhum ponto de controle;\n- IV: O e D coincidem;\n- V: um só ponto de controle.\n\nResposta **A**.",
+        {"B": "A figura II tem **quatro** pontos de controle entre O e D, não três.",
+         "C": "A figura III é um segmento reto: não tem pontos de controle intermediários (e não é uma poligonal com vértices).",
+         "D": "Na figura IV a linha é **fechada**: a origem coincide com o destino, o que o enunciado exclui.",
+         "E": "A figura V tem apenas **um** ponto de controle entre O e D."},
+        "Liste as condições do enunciado e teste cada figura contra **todas** elas. Elimine na primeira condição que falhar.",
+        [rec("poligono", "correta"), rec("reta", "dica"), rec("mem157", "analise", "Memorize Vestibular")],
+        [cl(MAT, "Conhecimentos geométricos", "características das figuras geométricas planas e espaciais", "Linha poligonal aberta com três vértices e sem pontos sucessivos colineares"),
+         cl(MAT, "Conhecimentos geométricos", "posições de retas", "Pontos colineares e mudança de direção")],
+        "**Objetivo:** reconhecer uma linha poligonal aberta que atende a condições dadas.\n\n**O que facilita:** basta contar vértices e verificar se O ≠ D.\n\n**O que dificulta:** ler com atenção quantos pontos de controle há em cada figura (II tem um vértice a mais que I).\n\n**Observação:** as alternativas são figuras; a descrição usada nesta ficha foi feita a partir das imagens da prova.\n\n**Dados do INEP:** H6; mediana.",
+        "Use um mapa e peça que os alunos tracem rotas com pontos de passagem obrigatórios entre duas cidades. Discuta por que três pontos alinhados seguidos seriam \"desperdício\" de ponto de controle.",
+        "Sites e aplicativos de rastreamento de voos mostram a trajetória dos aviões como linhas poligonais entre pontos de referência de navegação.",
+        recp("poligono", "reta"),
+        (MEM.format(n=157),)),
+    "158": mc(
+        "A quadra de futsal mede **40 m × 20 m** e precisa de pelo menos **2 m de folga** em todos os lados. O lado maior deve ficar **paralelo à rua**. A prefeitura compra o terreno de **menor área** que comporte isso. Terrenos (lado da rua × profundidade):\n- **1**: trapézio retângulo com 44 m na frente, 22 m no fundo e 24 m de profundidade;\n- **2**: retângulo 40 × 20;\n- **3**: retângulo 42 × 22;\n- **4**: trapézio retângulo com 60 m na frente, 20 m no fundo e 48 m de profundidade;\n- **5**: retângulo 50 × 40.\n\nA pergunta: qual terreno comprar?",
+        "**Espaço necessário:** (40 + 2 + 2) × (20 + 2 + 2) = **44 m × 24 m**, com o lado de 44 m paralelo à rua.\n- **2** (40 × 20) e **3** (42 × 22): menores que 44 × 24. Não servem.\n- **1**: tem 44 m só na frente; no fundo, a 24 m da rua, a largura é de apenas 22 m. O retângulo 44 × 24 não cabe.\n- **4**: a largura diminui de 60 m (frente) para 20 m (fundo, a 48 m). A 24 m da rua, a largura é 60 − 40 × (24/48) = **40 m**, menor que 44. O retângulo também não cabe.\n- **5** (50 × 40): cabe com folga.\n\nSó o **terreno 5** atende. Resposta **E**.",
+        {"A": "O terreno 1 tem a frente exata (44 m) e a profundidade exata (24 m), mas o fundo é inclinado: a 24 m da rua ele só tem 22 m de largura.",
+         "B": "O terreno 2 tem exatamente o tamanho da quadra (40 × 20), sem os 2 m de folga de cada lado.",
+         "C": "O terreno 3 (42 × 22) dá só 1 m de folga de cada lado; são exigidos 2 m.",
+         "D": "O terreno 4 tem área menor que o 5 (1.920 m² contra 2.000 m²) e frente grande, mas o lado inclinado estreita o terreno: a 24 m da rua a largura já caiu para 40 m."},
+        "Antes de comparar áreas, verifique se a **forma** comporta o retângulo necessário. Em trapézios, confira a largura na profundidade que o retângulo ocupa.",
+        [rec("trapezio", "dica"), rec("regras_futsal", "dica"), rec("mem158", "analise", "Memorize Vestibular")],
+        [cl(MAT, "Conhecimentos geométricos", "características das figuras geométricas planas e espaciais", "Retângulo 44 m × 24 m inscrito em terrenos retangulares e trapezoidais"),
+         cl(MAT, "Conhecimentos geométricos", "congruência e semelhança de triângulos", "Largura do trapézio a 24 m da rua por semelhança")],
+        "**Objetivo:** verificar se uma região retangular cabe em terrenos de formatos diferentes.\n\n**O que facilita:** os terrenos retangulares (2, 3, 5) são verificados de imediato.\n\n**O que dificulta:** os trapézios (1 e 4) parecem caber olhando só a frente e a área; o terreno 4 tem área menor que o 5 e é a principal armadilha. Exige calcular a largura a 24 m da rua.\n\n**Dados do INEP:** H13; dificílima (nota 886).",
+        "Recorte em papel quadriculado, na mesma escala, os cinco terrenos e um retângulo de 44 × 24. Os alunos tentam encaixar e veem por que o terreno 4 falha.",
+        "Projetos de quadras esportivas em escolas e praças seguem medidas oficiais das federações e normas de segurança, como a faixa livre ao redor da quadra.",
+        recp("trapezio", "regras_futsal"),
+        (MEM.format(n=158),)),
+    "159": mc(
+        "Uma bola de chocolate **oca** tem **20 cm de diâmetro externo** e casca de **1 cm** de espessura. Nesse chocolate, **1 g ocupa 0,75 cm³**.\n\nA pergunta: quantos gramas de chocolate foram usados?",
+        "**1. Raios:** externo = 20/2 = **10 cm**; interno = 10 − 1 = **9 cm**.\n\n**2. Volume da casca** (esfera externa − esfera interna):\nV = (4/3)π(10³ − 9³) = (4/3)π(1.000 − 729) = (4/3)π × 271 = **1.084π/3 cm³**.\n\n**3. Massa** (cada 0,75 cm³ é 1 g → dividir por 0,75 = multiplicar por 4/3):\nm = (1.084π/3) × (4/3) = **4.336π/9 g** (≈ 1.514 g). Resposta **C**.",
+        {"A": "Não encontramos um erro comum que dê 76π/3. Esse valor (≈ 80) é muito pequeno: a casca tem volume perto de 1.135 cm³ (área da esfera ≈ 1.257 cm² × 1 cm, aproximadamente), o que dá mais de 1.000 g.",
+         "B": "Não encontramos um erro comum que dê 304π/9 (≈ 106 g). É a alternativa A multiplicada por 4/3; o valor também é cerca de 14 vezes menor que a massa da casca.",
+         "D": "4.000π/3 é o volume (em cm³) da esfera **inteira** de raio 10, como se a bola fosse maciça e sem converter para gramas.",
+         "E": "18.256π/9 sai de usar os **diâmetros** como raios: (4/3)π(20³ − 19³) × (4/3) = (4/3)π × 1.141 × (4/3)."},
+        "Esfera oca: **V = (4/3)π(R³ − r³)**. Cuidado: o enunciado dá o **diâmetro**; divida por 2 antes.",
+        [rec("esfera", "correta"), rec("coroa_esferica", "correta"), rec("mem159", "analise", "Memorize Vestibular")],
+        [cl(MAT, "Conhecimentos geométricos", "comprimentos, áreas e volumes", "Volume de esfera oca: (4/3)π(R³ − r³)"),
+         cl(MAT, "Conhecimentos numéricos", "razões e proporções", "Conversão de volume em massa (1 g = 0,75 cm³)")],
+        "**Objetivo:** calcular o volume de uma casca esférica e converter em massa.\n\n**O que facilita:** as alternativas estão em função de π, sem aproximações.\n\n**O que dificulta:** três etapas (raios, diferença de volumes, conversão), e a conversão é uma divisão por 0,75 (= ×4/3). Usar o diâmetro como raio leva a E e usar a esfera inteira leva a D (conferidos).\n\n**Dados do INEP:** H12; dificílima (nota 885).",
+        "Compare com ovos de Páscoa: peça que os alunos estimem a massa de chocolate de um ovo pelo raio e pela espessura, e confiram com o rótulo.",
+        "Fabricantes de chocolate calculam a massa de peças ocas (como ovos de Páscoa) a partir da espessura da casca, que define o custo e o preço do produto.",
+        recp("esfera", "coroa_esferica"),
+        (MEM.format(n=159),)),
+    "160": mc(
+        "A empresa **X** cobra **R$ 60 fixos + R$ 18 por hora**. A empresa **Y** cobra **R$ 24 fixos + p por hora** e quer ser **mais barata ou igual** a X em trabalhos de **até 2 horas**.\n\nA pergunta: qual o maior valor possível de p?",
+        "**Custos:** X(t) = 60 + 18t; Y(t) = 24 + p·t.\n\nY tem taxa fixa menor; se p for maior que 18, Y vai ficando mais cara com o tempo. O ponto crítico é **t = 2 h** (o máximo considerado):\n\n24 + 2p ≤ 60 + 18 × 2 = 96 → 2p ≤ 72 → **p ≤ 36**.\n\nCom p = 36, para t entre 0 e 2, Y(t) ≤ X(t) (as retas se cruzam exatamente em t = 2). Resposta **B**.",
+        {"A": "R$ 18 é o valor por hora de X. Y pode cobrar mais por hora, porque começa com uma taxa fixa R$ 36 menor.",
+         "C": "R$ 48 = 96 ÷ 2: divide o custo total de X em 2 horas pelas horas, esquecendo a taxa fixa de Y. Com p = 48, Y cobraria 24 + 96 = R$ 120 em 2 horas, mais que X.",
+         "D": "R$ 54 sai de fazer a comparação com **1 hora**: 24 + p ≤ 60 + 18 → p ≤ 54. Mas a condição vale até 2 horas; com p = 54, Y passaria a ser mais cara antes de 2 horas.",
+         "E": "R$ 78 é o custo de X para **1 hora** (60 + 18), não um valor por hora."},
+        "Em comparação de planos com retas, teste o **ponto mais desfavorável** do intervalo pedido (aqui, t = 2 h).",
+        [rec("inequacao", "correta"), rec("funcao_afim", "dica"), rec("mem160", "analise", "Memorize Vestibular")],
+        [cl(MAT, "Conhecimentos algébricos", "equações e inequações", "Inequação 24 + 2p ≤ 96"),
+         cl(MAT, "Conhecimentos algébricos", "funções algébricas do 1.º e do 2.º graus, polinomiais, racionais, exponenciais e logarítmicas", "Comparação de duas funções afins de custo")],
+        "**Objetivo:** comparar duas funções afins e resolver uma inequação.\n\n**O que facilita:** basta testar t = 2.\n\n**O que dificulta:** perceber que o ponto crítico é o fim do intervalo; usar 1 hora leva a D (conferido).\n\n**Dados do INEP:** H23; fácil.",
+        "Faça o gráfico das duas retas (X e Y com p = 36) e mostre o cruzamento em t = 2. Depois teste p = 54 e veja onde o cruzamento acontece.",
+        "Comparar planos com taxa fixa e valor variável é comum em serviços (telefonia, aplicativos de transporte, assistência técnica); o melhor plano depende do tempo de uso.",
+        recp("inequacao", "funcao_afim"),
+        (MEM.format(n=160),)),
+}
+
+salvar(PROVA, F)
