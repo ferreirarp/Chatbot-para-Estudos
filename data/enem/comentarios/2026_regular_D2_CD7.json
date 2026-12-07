@@ -4303,8 +4303,8 @@
   "distratores": {
    "B": "13 = 6 + 7: soma as faces sem descontar as duas que ficam escondidas na colagem.",
    "C": "19 não sai de nenhuma contagem comum: somar as faces sem descontar a colagem dá 13, e ler a base como decágono daria 21 ou 23. O pingente tem **11** faces.",
-   "D": "21 aparece de quem confunde faces com arestas ao contar.",
-   "E": "23 também mistura contagens de elementos diferentes (arestas e faces)."
+   "D": "21 sai de ler a base como **decágono** (10 lados), confundindo as 10 **arestas** da pirâmide com os lados da base: pirâmide de 11 faces + prisma de 12 faces − 2 coladas = 21. Com 10 arestas, a base tem **5** lados.",
+   "E": "23 junta dois erros: base lida como **decágono** (11 + 12 faces) e as duas faces da colagem **não descontadas**. A base é pentagonal, e as faces coladas somem."
   },
   "dica": "Ao colar dois sólidos por uma face, **as duas faces coladas somem** do total. Comece descobrindo o polígono da base pelas arestas.",
   "recursos": [
@@ -4451,7 +4451,7 @@
   "distratores": {
    "A": "4 é só o número de pizzas de calabresa de José.",
    "B": "5 pizzas significaria só 1 de frango: 4 × 30 + 1 × 40 = R$ 160, longe dos **R$ 520** que José recebeu. Não corresponde a um erro de conta comum.",
-   "C": "13 aparece com preços calculados errados (por exemplo, trocando c e f).",
+   "C": "13 = 520 ÷ 40: divide todo o valor de José pelo preço da pizza de **frango**, esquecendo que **R$ 120** foram das 4 de calabresa. Primeiro desconte a calabresa (520 − 120 = 400), depois divida.",
    "E": "18 também vem de preços errados; com c = 30 e f = 40 o total é 14."
   },
   "dica": "Leia a pergunta: ela quer o **total** de pizzas de José (calabresa + frango), não só as de frango.",
@@ -6303,7 +6303,7 @@
    "A": "2,8 m é a altura do quarto, não o comprimento.",
    "C": "4,4 m aparece se o teto e as aberturas forem esquecidos na conta.",
    "D": "5,1 m aparece se você juntar **dois erros**: esquecer o teto e descontar só uma janela: 16,8 + 5,6c − (2,2 + 1,5) = 41,7 → c ≈ 5,1. É preciso incluir o teto (3c) e descontar a porta e as duas janelas.",
-   "E": "5,3 m aparece se o teto for esquecido (só paredes menos aberturas)."
+   "E": "5,3 m não corresponde a um erro de conta comum. Esquecer o teto dá 16,8 + 5,6c − 5,2 = 41,7 → c ≈ **5,4** (perto de 5,3, mas não igual). Inclua o **teto (3c)**: c = 3,5 m."
   },
   "dica": "Liste **todas** as superfícies pintadas (4 paredes + teto, **sem** o piso) e **desconte** porta e janelas antes de montar a equação.",
   "recursos": [
