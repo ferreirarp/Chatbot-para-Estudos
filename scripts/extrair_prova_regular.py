@@ -614,9 +614,37 @@ def texto_da_questao(pdf, q: dict) -> tuple[str, dict[str, str]]:
     return enunciado, alternativas
 
 
+def _juntar_pedacos(pedacos: list) -> list:
+    # Pedaços seguidos da mesma página que, juntos, cobrem exatamente um
+    # retângulo (ex.: alternativas em desenho lado a lado, A-C à esquerda e
+    # D-E à direita) viram um recorte só. Empilhá-los um embaixo do outro
+    # desalinhava a imagem "como está na prova" (2025 Q138, 2026 Q180).
+    saida, i = [], 0
+    while i < len(pedacos):
+        ip = pedacos[i][0]
+        j = i
+        while j + 1 < len(pedacos) and pedacos[j + 1][0] == ip:
+            j += 1
+        grupo = [r for _, r in pedacos[i:j + 1]]
+        caixa = (min(r[0] for r in grupo), min(r[1] for r in grupo),
+                 max(r[2] for r in grupo), max(r[3] for r in grupo))
+        area = sum((r[2] - r[0]) * (r[3] - r[1]) for r in grupo)
+        area_caixa = (caixa[2] - caixa[0]) * (caixa[3] - caixa[1])
+        # faixas finas (< 25 pt) lado a lado são sobras do topo da página
+        # seguinte, não alternativas: nelas o empilhamento antigo continua
+        lado_a_lado = any(abs(a[1] - b[1]) < 1 and abs(a[3] - b[3]) < 1 and a[0] != b[0]
+                          and a[3] - a[1] >= 25 for a in grupo for b in grupo)
+        if len(grupo) > 1 and lado_a_lado and abs(area - area_caixa) < 1:
+            saida.append((ip, caixa))
+        else:
+            saida += pedacos[i:j + 1]
+        i = j + 1
+    return saida
+
+
 def salvar_imagem(pdf, q: dict, destino: Path) -> None:
     partes = [pdf.pages[ip].crop(r).to_image(resolution=RESOLUCAO).original.convert("RGB")
-              for ip, r in q["pedacos"]]
+              for ip, r in _juntar_pedacos(q["pedacos"])]
     largura = max(p.width for p in partes)
     altura = sum(p.height for p in partes)
     final = Image.new("RGB", (largura, altura), "white")

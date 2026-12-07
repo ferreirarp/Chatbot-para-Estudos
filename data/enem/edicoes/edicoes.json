@@ -271,5 +271,26 @@
   },
   "atualizado": "2026-12-07",
   "nota": "Tabela das autoescolas estava partida em 3 pedaços (cabeçalho, 1ª coluna, 2 últimas colunas); remontada numa imagem só."
+ },
+ "2023-regular-D2-CD7-Q135": {
+  "campos": {
+   "blocos": [
+    {
+     "tipo": "texto",
+     "texto": "O petróleo é uma matéria-prima muito valiosa\ne métodos geofísicos são úteis na sua prospecção.\nÉ possível identificar a composição de materiais\nestratificados medindo-se a velocidade de propagação\ndo som (onda mecânica) através deles. Considere que\numa camada de 450 m de um líquido se encontra presa\nno subsolo entre duas camadas rochosas, conforme o\nesquema. Um pulso acústico (que gera uma vibração\nmecânica) é emitido a partir da superfície do solo, onde\nsão posteriormente recebidas duas vibrações refletidas\n(ecos). A primeira corresponde à reflexão do pulso na\ninterface superior do líquido com a camada rochosa.\nA segunda vibração deve-se à reflexão do pulso na\ninterface inferior. O tempo entre a emissão do pulso e\na chegada do primeiro eco é de 0,5 s. O segundo eco\nchega 1,1 s após a emissão do pulso."
+    },
+    {
+     "tipo": "figura",
+     "imagem": "data/enem/2023/img/blocos/regular_D2_CD7_Q135_esquema.png",
+     "motivo": "figura"
+    },
+    {
+     "tipo": "texto",
+     "texto": "A velocidade do som na camada líquida, em metro por\nsegundo, é"
+    }
+   ]
+  },
+  "atualizado": "2026-12-07",
+  "nota": "Texto cortado em 'O segundo eco': o resto ('chega 1,1 s após a emissão do pulso.') e a pergunta final estavam dentro do recorte da figura; figura recortada de novo só com o esquema."
  }
 }
