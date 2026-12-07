@@ -42,7 +42,7 @@ F = {
     "172": mc(
         "Um terreno retangular mede **36 m × 9 m** e será desenhado como um retângulo de **24 cm × 6 cm**.\n\nA pergunta: qual a escala usada, na forma do enunciado (real : desenho)?",
         "Passe tudo para a **mesma unidade**: 36 m = 3.600 cm.\n\n3.600 ÷ 24 = **150** (e, conferindo a largura: 900 cm ÷ 6 = 150).\n\nCada 1 cm do desenho representa 150 cm reais. Nas alternativas, a razão está escrita como **150 : 1**. Resposta **A**.\n\n(Observação: a forma mais usual de escrever escala é desenho : real, ou seja, **1 : 150**.)",
-        {"B": "Não identificamos um erro comum que leve a 225 : 1.",
+        {"B": "225 = 32.400 ÷ 144: compara as **áreas** (324 m² e 144 cm²) e converte m² em cm² multiplicando por 100, como se fosse comprimento (o certo seria por 10.000). Escala é razão entre comprimentos.",
          "C": "600 = 3.600 ÷ 6: divide o comprimento real pela **largura** do desenho.",
          "D": "2,25 = 324 ÷ 144: compara a área real em m² com a área do desenho em cm², misturando unidades e usando áreas.",
          "E": "1,5 = 36 ÷ 24: divide sem converter metros em centímetros."},

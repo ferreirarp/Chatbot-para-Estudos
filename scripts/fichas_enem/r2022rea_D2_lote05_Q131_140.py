@@ -132,7 +132,7 @@ F = {
         fontes(136)),
     "137": mc(
         "A bagagem pode ter até **23 kg**. A balança de casa tem **erro máximo de 8% a mais** que a massa real.\n\nA pergunta: qual é o valor máximo que a balança pode mostrar para a mala estar dentro do limite?",
-        "Se a mala tiver exatamente o limite, **23 kg reais**, a balança pode mostrar até 8% a mais:\n\n23 × 1,08 = **24,84 kg**.\n\nEsse é o valor máximo de leitura aceito, segundo a interpretação adotada pelo gabarito. Resposta **D**.",
+        "O gabarito interpreta o erro como fixo: a balança marca **8% a mais** que a massa real (leitura = 1,08 × massa real). Para a massa real não passar de 23 kg, a leitura pode chegar a:\n\n23 × 1,08 = **24,84 kg**.\n\nSe a balança mostrar mais que isso, a massa real passa de 23 kg. Resposta **D**.",
         {"A": "21,16 = 23 × 0,92: desconta 8% em vez de acrescentar.",
          "B": "22,08 = 23 × 0,96: corresponde a descontar 4%, sem relação com o erro de 8% a mais.",
          "C": "23,92 = 23 × 1,04: usa metade do erro (4% em vez de 8%).",
