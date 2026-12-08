@@ -71,10 +71,11 @@ azul; 370 questões, 380 fichas). Página versão 51.
 - Fichas: 4 subagentes (um por prova); revisão em Python de todos os
   distratores do 2º dia (15 correções/acréscimos) e amostra de 12 fichas do
   1º dia (sem erros).
-- **Pendente:** a cota de buscas acabou no meio: regular D1 Q61-90,
-  regular D2 Q145-180, reaplicação D1 Q76-90 e reaplicação D2 Q151-180
-  foram escritas sem resolução publicada (resolvidas por dois caminhos) e
-  várias têm poucos ou nenhum recurso para o estudante. Completar com busca.
+- Links completados em 08/12/2026 (página versão 53): as fichas escritas sem
+  resolução publicada (regular D1 Q61-90, regular D2 Q145-180, reaplicação
+  D1 Q76-90, reaplicação D2 Q151-180) ganharam o link da resolução da
+  questão (Descomplica e/ou Plataforma Assaad). Nenhuma divergência de
+  gabarito; reaplicação D2 Q166 e Q171 têm resolução da Assaad confusa.
 
 Feito (08/12/2026): **2021** (regular e reaplicação, dias 1 e 2, caderno
 azul; 370 questões, 370 fichas). Página versão 52.
@@ -92,7 +93,7 @@ azul; 370 questões, 370 fichas). Página versão 52.
   línguas; o importador agora reordena (escala com erro máx. 0,052).
 - Fichas: 4 subagentes; revisão em Python de todos os distratores do 2º dia
   e amostra do 1º dia (respostas e distratores de todas conferidos por script).
-- Próximo: completar recursos das fichas de 2022 citadas acima; depois 2020.
+- Próximo: 2020 (importado, microdados feitos; correções em andamento).
 
 ## 5. Manutenção e pendências técnicas
 - **Botões da página:** testar de ponta a ponta. Abrir a página publicada
