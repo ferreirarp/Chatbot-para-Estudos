@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """ENEM 2019, aplicação regular, 1º dia (caderno 1, azul): fichas das questões 56 a 65."""
 from base import cl, mc, salvar
-from r2019reg_D1_fontes import PROVA, fontes, inep, recs, recsp, registrar, sem_fonte
+from r2019reg_D1_fontes import PROVA, com_fonte, fontes, inep, recs, recsp, registrar
 
 registrar()
 GEO, HIS, SOC, FIL = "Geografia", "História", "Sociologia", "Filosofia"
@@ -124,17 +124,17 @@ F = {
          "C": "O problema não é teológico (de dogmas falsos ou verdadeiros), mas de direitos.",
          "D": "As agressões não estimulam rituais; reprimem as práticas religiosas."},
         "Laico = o Estado não tem religião oficial e garante a **liberdade de crença** de todos.",
-        [],
+        recs(62),
         [cl(SOC, SOCC, "Relações étnico-raciais", "Intolerância religiosa contra religiões de matriz africana"),
          cl(SOC, ORG, "A luta pela conquista de direitos pelos cidadãos", "Estado laico e liberdade de crença")],
         "**Objetivo:** relacionar intolerância religiosa à violação de direitos num Estado laico.\n\n**O que facilita:** A, B e D descrevem efeitos positivos, incompatíveis com agressões.\n\n**O que dificulta:** quase nada; foi uma das questões mais fáceis da prova."
-        + sem_fonte("pela leitura: agressões a quem está paramentado em público impedem a manifestação da fé, o que fere a liberdade de credo",
+        + com_fonte("pela leitura: agressões a quem está paramentado em público impedem a manifestação da fé, o que fere a liberdade de credo",
                     "por eliminação: A, B e D atribuem efeitos positivos às agressões e C desloca o problema para a teologia; só E aponta a violação de um direito", "E")
         + inep(62),
         "Leia com a turma o artigo 5º, inciso VI, da Constituição (\"é inviolável a liberdade de consciência e de crença\") e discuta casos de intolerância religiosa noticiados.",
         "Denúncias de intolerância religiosa no Disque 100 aumentaram nos últimos anos, e a maior parte atinge religiões de matriz africana; 21 de janeiro é o Dia Nacional de Combate à Intolerância Religiosa.",
-        [],
-        ()),
+        recsp(62),
+        fontes(62)),
     "63": mc(
         "O Texto I (Perry Anderson) diz que a **centralização econômica, o protecionismo e a expansão ultramarina** engrandeceram o Estado, embora também beneficiassem a burguesia nascente (o **mercantilismo**). O Texto II (Adam Smith) diz que \"as interferências da legislação e das práticas **exclusivistas** restringem a operação benéfica da lei natural\" na economia (o **liberalismo**).\n\nA pergunta: as concepções associadas a cada texto se opõem, respectivamente, em quais práticas?",
         "O mercantilismo defendia **monopólios** concedidos pelo rei e controle estatal da economia (Texto I). Adam Smith critica justamente esses exclusivismos e defende a **livre concorrência** (Texto II). Resposta **B**.",
@@ -143,17 +143,17 @@ F = {
          "D": "O mercantilismo **valorizava** o acúmulo de metais (metalismo); não o abandonava.",
          "E": "O mercantilismo **criava** tarifas alfandegárias (protecionismo); não as eliminava."},
         "Texto I = Estado forte na economia (mercantilismo: monopólio). Texto II = contra exclusivismos (liberalismo: concorrência).",
-        [],
+        recs(63),
         [cl(HIS, ORG, "O desenvolvimento do pensamento liberal na sociedade capitalista e seus críticos nos séculos XIX e XX", "Mercantilismo x liberalismo econômico de Adam Smith"),
          cl(HIS, HISC, "Idade Moderna", "Monopólios régios e protecionismo no Estado absolutista")],
         "**Objetivo:** contrapor mercantilismo e liberalismo econômico.\n\n**O que facilita:** o nome de Adam Smith é pista para o liberalismo.\n\n**O que dificulta:** cada alternativa tem duas partes; várias acertam uma e erram a outra (A, D, E)."
-        + sem_fonte("pela leitura dos textos: \"protecionismo\" e \"centralização\" (Texto I) apontam para monopólios régios, e a crítica às \"práticas exclusivistas\" (Texto II) aponta para a livre concorrência",
+        + com_fonte("pela leitura dos textos: \"protecionismo\" e \"centralização\" (Texto I) apontam para monopólios régios, e a crítica às \"práticas exclusivistas\" (Texto II) aponta para a livre concorrência",
                     "testando as duas metades de cada alternativa: A falha na segunda (Smith não combate a livre-iniciativa), C na segunda, D e E na primeira (o mercantilismo valorizava metais e criava tarifas); só B acerta as duas", "B")
         + inep(63),
         "Monte com a turma um quadro com duas colunas (mercantilismo x liberalismo): papel do Estado, comércio, colônias, riqueza.",
         "Guerras tarifárias recentes entre grandes economias reacendem o debate entre protecionismo e livre comércio.",
-        [],
-        ()),
+        recsp(63),
+        fontes(63)),
     "64": mc(
         "Texto de Silva e Martins narrando a **lenda** de Newton: ele cochilava sob uma macieira quando uma maçã caiu em sua cabeça. Supôs que um pássaro ou esquilo a derrubara, mas não havia nenhum por perto. Então pensou: \"Nenhuma força externa fez ela cair. **Deve haver alguma força subjacente** que causa a queda das coisas para a terra.\"\n\nA pergunta: em contraponto a uma interpretação idealizada (a ideia de uma descoberta repentina e genial), que dimensão fundamental da ciência moderna o texto aponta?",
         "No relato, Newton não recebe a resposta pronta: ele **levanta uma hipótese** (um animal derrubou a maçã), testa-a pela observação (não havia animais), descarta e **propõe outra** (uma força invisível atrai as coisas para a Terra). O texto destaca a **proposição de hipóteses**. Resposta **C**.",
@@ -162,17 +162,17 @@ F = {
          "D": "Ele não apenas contempla a natureza; formula explicações sobre ela.",
          "E": "Não há generalização final de leis no trecho, só uma suposição sobre uma força."},
         "Note os verbos do texto: \"supôs\", \"pensou\", \"deve haver\". São formas de propor **hipóteses**.",
-        [],
+        recs(64),
         [cl(FIL, FILC, "Filosofia da ciência", "Hipóteses e método científico na história de Newton"),
          cl(FIL, FILC, "Filosofia moderna", "Revolução científica e crítica à visão idealizada da descoberta")],
         "**Objetivo:** reconhecer a formulação de hipóteses como parte do método científico.\n\n**O que facilita:** as suposições do personagem estão explícitas.\n\n**O que dificulta:** A e E usam termos da filosofia da ciência que podem confundir; mesmo assim, foi uma das questões mais fáceis da prova."
-        + sem_fonte("pela leitura: o texto mostra Newton supondo uma causa, testando-a pela observação e formulando outra (\"deve haver alguma força\")",
+        + com_fonte("pela leitura: o texto mostra Newton supondo uma causa, testando-a pela observação e formulando outra (\"deve haver alguma força\")",
                     "por eliminação: B e D contradizem o texto (ele observa e raciocina), A e E descrevem etapas que não aparecem no trecho (refutação sistemática de teses e generalização de leis)", "C")
         + inep(64),
         "Proponha um mistério simples em sala (por exemplo, por que uma planta murchou) e peça que a turma levante hipóteses e diga como testaria cada uma.",
         "A divulgação científica tem combatido a imagem do \"gênio solitário\" e mostrado a ciência como processo coletivo de hipóteses, testes e revisões.",
-        [],
-        ()),
+        recsp(64),
+        fontes(64)),
     "65": mc(
         "Texto de M. L. Aranha sobre **Maquiavel**: quando uma pessoa decide dizer a verdade arriscando a própria integridade, isso diz respeito só a ela. Mas, se for chefe de Estado, critérios pessoais não bastam, porque o prejuízo seria coletivo. Conforme as circunstâncias e os fins, \"pode-se decidir que o melhor para o bem comum seja **mentir**\".\n\nA pergunta: o texto aponta uma inovação da teoria política moderna expressa na distinção entre o quê?",
         "Maquiavel separa a moral **ideal** (o que se deve fazer como pessoa: dizer a verdade) da ação política **efetiva** (o que o governante precisa fazer, de fato, para preservar o Estado e o bem comum). É a distinção entre **idealidade e efetividade da moral**. Resposta **A**.",
@@ -181,17 +181,17 @@ F = {
          "D": "O texto não discute se a verdade pode ser verificada; discute se convém dizê-la.",
          "E": "Não há discussão sobre conhecimento objetivo ou subjetivo."},
         "Maquiavel: a \"verdade efetiva das coisas\" na política é diferente do ideal moral pessoal.",
-        [],
+        recs(65),
         [cl(FIL, FILC, "Filosofia política", "Maquiavel: separação entre moral privada e ação política"),
          cl(FIL, FILC, "Filosofia moderna", "Realismo político e razão de Estado")],
         "**Objetivo:** identificar a inovação de Maquiavel na teoria política.\n\n**O que facilita:** o contraste entre o homem comum e o chefe de Estado.\n\n**O que dificulta:** as alternativas são pares abstratos; é preciso conhecer a ideia de \"verdade efetiva\"."
-        + sem_fonte("pelo conteúdo do texto: a mesma ação (mentir) é condenável como conduta pessoal ideal e aceitável na política efetiva, conforme as circunstâncias",
+        + com_fonte("pelo conteúdo do texto: a mesma ação (mentir) é condenável como conduta pessoal ideal e aceitável na política efetiva, conforme as circunstâncias",
                     "pelo conhecimento de Maquiavel (*O príncipe*, cap. XV), que propõe tratar da \"verdade efetiva das coisas\" e não de repúblicas imaginadas; os pares das outras alternativas não aparecem no texto", "A")
         + inep(65),
         "Debata com a turma: um governante pode esconder informações da população numa crise para evitar pânico? Compare as respostas com a ideia de Maquiavel.",
         "Discussões sobre transparência pública, sigilo de documentos e desinformação política mostram a atualidade da tensão entre ética e política.",
-        [],
-        ()),
+        recsp(65),
+        fontes(65)),
 }
 
 salvar(PROVA, F)

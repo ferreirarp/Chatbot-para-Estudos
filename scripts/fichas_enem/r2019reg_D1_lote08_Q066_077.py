@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """ENEM 2019, aplicação regular, 1º dia (caderno 1, azul): fichas das questões 66 a 77."""
 from base import cl, mc, salvar
-from r2019reg_D1_fontes import PROVA, fontes, inep, recs, recsp, registrar, sem_fonte
+from r2019reg_D1_fontes import PROVA, com_fonte, fontes, inep, recs, recsp, registrar
 
 registrar()
 GEO, HIS, SOC, FIL, ART = "Geografia", "História", "Sociologia", "Filosofia", "Artes"
@@ -29,15 +29,15 @@ F = {
          "D": "O texto fala de política coletiva e redução de desigualdades, não de individualismo.",
          "E": "O SUS nasceu da Constituição, não de uma revolução; e a coparticipação não é destacada no texto."},
         "Procure as expressões-chave: \"para todos\" (universal) e \"reduzem as desigualdades\" (igualitário).",
-        [], [cl(SOC, ORG, "A luta pela conquista de direitos pelos cidadãos", "SUS: universalidade e equidade como direitos sociais"),
+        *ficha_fontes(66)[:1], [cl(SOC, ORG, "A luta pela conquista de direitos pelos cidadãos", "SUS: universalidade e equidade como direitos sociais"),
              cl(SOC, SOCC, "Poder, Estado e cidadania", "Estado de bem-estar e políticas públicas na Constituição de 1988")],
         "**Objetivo:** reconhecer os princípios de uma política pública a partir do texto.\n\n**O que facilita:** as expressões \"para todos\" e \"reduzem as desigualdades\".\n\n**O que dificulta:** os pares de conceitos exigem saber o significado de cada termo."
-        + sem_fonte("pela leitura: \"política para todos\" corresponde a universalismo e \"reduzem as desigualdades\" a igualitarismo",
+        + com_fonte("pela leitura: \"política para todos\" corresponde a universalismo e \"reduzem as desigualdades\" a igualitarismo",
                     "pelo conhecimento dos princípios do SUS (universalidade, equidade, integralidade, Lei 8.080/1990), que não combinam com paternalismo, meritocracia, individualismo ou revolucionarismo", "C")
         + inep(66),
         "Peça que a turma liste serviços do SUS que usa sem perceber (vacinação, vigilância sanitária, Samu, transplantes) e discuta o que significa um sistema universal.",
         "O papel do SUS na pandemia de covid-19 e na vacinação em massa reforçou o debate sobre financiamento e universalidade da saúde pública.",
-        [], ()),
+        *ficha_fontes(66)[1:]),
     "67": mc(
         "O Texto I é de **Descartes** (*Meditações*): ele quer contemplar \"este Deus todo perfeito\", ponderar seus atributos e adorar \"a incomparável beleza dessa imensa luz\". O Texto II é de **J. Rachels**: qual a forma mais razoável de entender o mundo? Há **boa razão** para acreditar que foi criado por uma divindade? \"Não podemos dizer que a crença em Deus é 'apenas' uma questão de fé.\"\n\nA pergunta: os textos tratam de um questionamento da modernidade que defende um modelo centrado em quê?",
         "Descartes chega a Deus pela **razão** (as *Meditações* demonstram a existência de Deus por argumentos). Rachels pede **boas razões** para a crença, que não pode ser \"apenas\" fé. Nos dois, a pergunta sobre Deus é submetida ao exame racional: um modelo **centrado na razão humana**. Resposta **A**.",
@@ -46,15 +46,15 @@ F = {
          "D": "O contratualismo trata da origem do Estado, não da crença em Deus.",
          "E": "Não há discussão sobre etnocentrismo."},
         "\"Boa razão para acreditar\", \"não apenas fé\": a palavra-chave é **razão**.",
-        [], [cl(FIL, FILC, "Filosofia moderna", "Racionalismo cartesiano e a questão de Deus"),
+        *ficha_fontes(67)[:1], [cl(FIL, FILC, "Filosofia moderna", "Racionalismo cartesiano e a questão de Deus"),
              cl(FIL, FILC, "Teoria do conhecimento", "Fé e razão: exigência de justificação racional da crença")],
         "**Objetivo:** reconhecer o racionalismo como marca da filosofia moderna.\n\n**O que facilita:** o Texto II fala explicitamente em \"boa razão\".\n\n**O que dificulta:** o Texto I parece só religioso, e o aluno precisa saber que Descartes demonstra Deus pela razão. Foi uma questão difícil, segundo os dados do INEP."
-        + sem_fonte("pela leitura do Texto II, que exige \"boa razão\" e nega que a crença seja só fé",
+        + com_fonte("pela leitura do Texto II, que exige \"boa razão\" e nega que a crença seja só fé",
                     "pelo contexto do Texto I: nas *Meditações*, Descartes chega à existência de Deus por argumentos racionais, depois da dúvida metódica; as outras alternativas (mito, imanência, contrato, etnocentrismo) não aparecem nos textos", "A")
         + inep(67),
         "Apresente o argumento cartesiano da ideia de perfeição e peça que a turma o compare com uma justificativa baseada só na fé.",
         "Debates entre ciência e religião (por exemplo, sobre o ensino da evolução) retomam a exigência moderna de justificar crenças racionalmente.",
-        [], ()),
+        *ficha_fontes(67)[1:]),
     "68": mc(
         "Texto do *Projeto Nova Cartografia Social*: a comunidade quilombola de **Mumbuca** (MG) tem organização coletiva tão expressiva que abastece a cidade de Jequitinhonha, como mostra a feira de sábado. Em **Campinho da Independência** (RJ), o artesanato encanta os turistas do litoral sul, e há um restaurante quilombola.\n\nA pergunta: as estratégias territoriais desses grupos visam garantir o quê?",
         "Abastecer a cidade vizinha com alimentos e vender artesanato e refeições aos turistas são formas de participar da economia da região. As estratégias garantem a **inserção econômica regional**. Resposta **C**.",
@@ -79,15 +79,15 @@ F = {
          "C": "Reforma agrária é distribuição de terras feita pelo Estado; houve invasão e grilagem.",
          "D": "O povoado está a 160 km da capital, em área rural; não é crescimento da periferia urbana."},
         "Invasão de terras na floresta por madeireiros, pecuaristas e grileiros, sem planejamento do Estado = **frente pioneira**.",
-        [], [cl(GEO, EST, "Produção e transformação dos espaços agrários", "Frentes pioneiras e fronteira agrícola na Amazônia (Rondônia)"),
+        *ficha_fontes(69)[:1], [cl(GEO, EST, "Produção e transformação dos espaços agrários", "Frentes pioneiras e fronteira agrícola na Amazônia (Rondônia)"),
              cl(GEO, NAT, "As questões ambientais contemporâneas", "Grilagem e pressão sobre unidades de conservação e terras indígenas")],
         "**Objetivo:** identificar o processo de ocupação da fronteira amazônica.\n\n**O que facilita:** a lista de agentes (madeireiros, pecuaristas, grileiros).\n\n**O que dificulta:** B atrai quem lembra que Rondônia teve colonização dirigida nos anos 1970-1980; o texto fala de ocupação espontânea em 2000. Foi uma questão difícil, segundo os dados do INEP."
-        + sem_fonte("pela leitura: ocupação espontânea por agentes econômicos avançando sobre a floresta, sem planejamento estatal, é o que caracteriza frente pioneira",
+        + com_fonte("pela leitura: ocupação espontânea por agentes econômicos avançando sobre a floresta, sem planejamento estatal, é o que caracteriza frente pioneira",
                     "por eliminação: B e C exigem ação planejada do Estado (o texto diz o contrário), A e D não aparecem no texto", "E")
         + inep(69),
         "Mostre a evolução do desmatamento em Rondônia em imagens de satélite (padrão \"espinha de peixe\") e relacione com o avanço das frentes pioneiras.",
         "Invasões e desmatamento em terras indígenas e unidades de conservação de Rondônia (como a TI Karipuna) seguem denunciados por órgãos ambientais.",
-        [], ()),
+        *ficha_fontes(69)[1:]),
     "70": mc(
         "Texto de Vasconcelos, Sudo e Sudo: nunca o corpo magro foi tão valorizado como ideal, aparecendo em revistas, jornais e propagandas e virando sonho de consumo. Nessa lógica, o **gordo** é visto como sem controle, sem saúde, um corpo \"estigmatizado pelo desvio\". Mas, segundo Marylin Wann, \"é perfeitamente possível ser gordo e saudável\": muitas vezes os gordos adoecem pelo estresse e pela opressão, não pela gordura.\n\nA pergunta: que crítica o texto faz ao tratamento predominante na mídia sobre saúde e corpo?",
         "O texto **contesta** a ideia, repetida pela mídia, de que gordo é sinônimo de doente: questiona um **estereótipo consolidado** e mostra que a doença pode vir da opressão. A crítica se faz pela **contestação dos estereótipos consolidados**. Resposta **E**.",
@@ -112,15 +112,15 @@ F = {
          "C": "Migrar para outro país não é condição geral para os trabalhadores.",
          "E": "Regulamentação funcional (regras de cargos) não garante, por si, inclusão no novo patamar tecnológico."},
         "\"Nível novo e superior\" de produção exige trabalhadores com **novas habilidades**.",
-        [], [cl(GEO, EST, "A globalização e as novas tecnologias de telecomunicação e suas consequências econômicas, políticas e sociais", "Crises do capitalismo, reestruturação produtiva e qualificação do trabalhador"),
+        *ficha_fontes(71)[:1], [cl(GEO, EST, "A globalização e as novas tecnologias de telecomunicação e suas consequências econômicas, políticas e sociais", "Crises do capitalismo, reestruturação produtiva e qualificação do trabalhador"),
              cl(SOC, SOCC, "Trabalho e sociedade", "Exigências de qualificação no mercado de trabalho")],
         "**Objetivo:** relacionar reestruturação produtiva e exigência de qualificação.\n\n**O que facilita:** a ideia de \"nível superior\" sugere novas exigências.\n\n**O que dificulta:** quase nada; foi uma das questões mais fáceis da prova."
-        + sem_fonte("pela leitura: se a crise leva a um patamar produtivo superior (mais tecnologia, mais racionalização), a inclusão depende de o trabalhador acompanhar essas exigências",
+        + com_fonte("pela leitura: se a crise leva a um patamar produtivo superior (mais tecnologia, mais racionalização), a inclusão depende de o trabalhador acompanhar essas exigências",
                     "por eliminação: A, B, C e E tratam de organização política, voto, migração ou regras, sem ligação com o novo nível de produção descrito", "D")
         + inep(71),
         "Peça que a turma pesquise profissões que surgiram e desapareceram nos últimos 30 anos e discuta que qualificações cada mudança exigiu.",
         "A automação e a inteligência artificial reacendem o debate sobre requalificação de trabalhadores e sobre quem fica de fora dessas mudanças.",
-        [], ()),
+        *ficha_fontes(71)[1:]),
     "72": mc(
         "Artigos da **Constituição de 1824**: as nomeações de deputados e senadores são feitas por eleições em que a \"massa dos cidadãos ativos\" escolhe, nas assembleias paroquiais, os **eleitores de província**, e **estes** escolhem os representantes. São excluídos de votar: menores de 25 anos (com exceções), filhos que vivem com os pais, criados, religiosos de clausura e **quem não tiver renda líquida anual de cem mil réis**.\n\nA pergunta: o sistema eleitoral do início do Império é marcado por quê?",
         "Os cidadãos escolhem eleitores, e estes escolhem os deputados: **voto indireto**. Quem não tem renda mínima não vota: **voto censitário** (baseado na renda). Resposta **B**.",
@@ -129,15 +129,15 @@ F = {
          "D": "O texto não trata de partidos nem de fiscalização estatal.",
          "E": "O parlamentarismo só se estabeleceu no Segundo Reinado (1847); e a Constituição de 1824 criou o Poder Moderador, pouco liberal."},
         "\"Os eleitores de província, e estes, os representantes\" = indireto. \"Renda líquida anual cem mil réis\" = censitário.",
-        [], [cl(HIS, ORG, "Grupos sociais em conflito no Brasil imperial e a construção da nação", "Constituição de 1824: voto indireto e censitário"),
+        *ficha_fontes(72)[:1], [cl(HIS, ORG, "Grupos sociais em conflito no Brasil imperial e a construção da nação", "Constituição de 1824: voto indireto e censitário"),
              cl(HIS, HISC, "Brasil Império", "Cidadania restrita no Primeiro Reinado")],
         "**Objetivo:** identificar as características do sistema eleitoral de 1824 a partir do texto legal.\n\n**O que facilita:** os dois traços estão explícitos nos artigos.\n\n**O que dificulta:** E atrai quem associa Império a parlamentarismo."
-        + sem_fonte("pela leitura dos artigos: o art. 90 descreve eleição em dois graus (indireta) e o art. 92, V, exige renda mínima (censitária)",
+        + com_fonte("pela leitura dos artigos: o art. 90 descreve eleição em dois graus (indireta) e o art. 92, V, exige renda mínima (censitária)",
                     "pelo conhecimento histórico da Constituição de 1824, conhecida pelo voto indireto e censitário, sem sigilo e com Poder Moderador; as demais alternativas contrariam esses traços", "B")
         + inep(72),
         "Monte com a turma uma linha do tempo do voto no Brasil: 1824 (censitário), 1891 (fim da renda, analfabetos excluídos), 1932 (voto feminino e secreto), 1985/1988 (analfabetos e jovens de 16 anos).",
         "A ampliação do voto (analfabetos em 1985, facultativo aos 16 anos desde 1988) mostra como a cidadania política se expandiu desde o Império.",
-        [], ()),
+        *ficha_fontes(72)[1:]),
     "73": mc(
         "Texto de L. Chianca: o cristianismo incorporou antigas práticas ligadas ao **fogo** para criar uma festa sincrética. A Igreja fixou a data de São João Batista de modo que as festas do **solstício de verão europeu**, com suas fogueiras, viraram \"fogueiras de São João\". Na Baixa Idade Média, práticas dessas festas (banhos, danças, cantos) foram perseguidas; a partir do Concílio de Trento, a Igreja resolveu adotá-las e associá-las à doutrina cristã.\n\nA pergunta: para se fortalecer, a instituição adotou práticas que consistem em quê?",
         "A Igreja pegou festas populares não cristãs (do solstício) e as transformou em festas de santos. Isso é a **apropriação de cerimônias seculares** (aqui, no sentido de não religiosas, profanas). Resposta **C**.",
@@ -146,15 +146,15 @@ F = {
          "D": "Não se trata de retomar ensinamentos dos apóstolos, mas de incorporar costumes populares.",
          "E": "As festas do solstício não eram rituais fundamentalistas; eram celebrações populares."},
         "Festa do solstício com fogueiras → \"fogueira de São João\". A Igreja **se apropriou** de uma festa que não era dela.",
-        [], [cl(HIS, DIV, "Cultura Material e imaterial", "Festas juninas: apropriação cristã das festas do solstício"),
+        *ficha_fontes(73)[:1], [cl(HIS, DIV, "Cultura Material e imaterial", "Festas juninas: apropriação cristã das festas do solstício"),
              cl(HIS, HISC, "Idade Moderna", "Concílio de Trento e incorporação de festas populares")],
         "**Objetivo:** reconhecer a estratégia de apropriação cultural da Igreja.\n\n**O que facilita:** o texto descreve claramente a transformação das fogueiras do solstício.\n\n**O que dificulta:** o termo \"seculares\" (não religiosas) e a alternativa E, que usa a palavra \"ressignificação\"."
-        + sem_fonte("pela leitura: o texto mostra a Igreja incorporando práticas anteriores e alheias a ela (fogueiras do solstício) e associando-as à doutrina",
+        + com_fonte("pela leitura: o texto mostra a Igreja incorporando práticas anteriores e alheias a ela (fogueiras do solstício) e associando-as à doutrina",
                     "por eliminação: A pressupõe diálogo entre religiões, B e D supõem origem bíblica ou apostólica e E chama de fundamentalistas festas populares, o que o texto não sustenta", "C")
         + inep(73),
         "Peça que a turma compare elementos da festa junina brasileira (fogueira, quadrilha, comidas de milho) e investigue a origem de cada um.",
         "As festas juninas do Nordeste (Campina Grande, Caruaru) e a quadrilha junina são reconhecidas como manifestações da cultura nacional e movimentam o turismo.",
-        [], ()),
+        *ficha_fontes(73)[1:]),
     "74": mc(
         "Texto de Michel **Foucault**: não há um sujeito soberano, fundador, uma forma universal de sujeito encontrada em todos os lugares. O sujeito **se constitui** por práticas de sujeição ou, de modo mais autônomo, por práticas de liberdade, a partir de regras e estilos que se encontram no **meio cultural**.\n\nA pergunta: a subjetivação (a formação do sujeito) se efetiva em que dimensão?",
         "Para Foucault, o sujeito não é algo fixo e universal: ele **se forma** nas práticas, regras e estilos de cada meio cultural, isto é, nas relações sociais concretas, que variam no tempo e no espaço. Essa dimensão é **contingencial** (depende das circunstâncias) e **processada em interações sociais**. Resposta **C**.",
@@ -179,15 +179,15 @@ F = {
          "D": "O Texto II critica as consequências dessa postura; não afirma que o método científico é infalível.",
          "E": "A visão holística (do todo) é o que o Texto II diz que se **perdeu**, não o que caracteriza a relação descrita."},
         "\"Tortura dos experimentos\" e \"desintegrado do todo\": a natureza tratada como **coisa** (objeto).",
-        [], [cl(FIL, FILC, "Filosofia da ciência", "Bacon e a natureza como objeto do experimento"),
+        *ficha_fontes(75)[:1], [cl(FIL, FILC, "Filosofia da ciência", "Bacon e a natureza como objeto do experimento"),
              cl(GEO, NAT, "Relação homem-natureza, a apropriação dos recursos naturais pelas sociedades ao longo do tempo", "Separação sociedade-natureza e crise ambiental")],
         "**Objetivo:** relacionar a visão moderna de ciência à crise ambiental.\n\n**O que facilita:** a palavra \"tortura\" no Texto I é muito forte.\n\n**O que dificulta:** E pode atrair porque o Texto II menciona \"o todo\"; mas é justamente o que foi perdido."
-        + sem_fonte("pela leitura dos dois textos: Bacon trata a natureza como algo a ser submetido pelo experimento, e o Texto II descreve o ser humano separado dela, agindo sobre ela como sobre uma coisa",
+        + com_fonte("pela leitura dos dois textos: Bacon trata a natureza como algo a ser submetido pelo experimento, e o Texto II descreve o ser humano separado dela, agindo sobre ela como sobre uma coisa",
                     "por eliminação: B e C não aparecem nos textos, D contraria a crítica do Texto II e E descreve a visão que o Texto II diz ter sido perdida", "A")
         + inep(75),
         "Compare a frase de Bacon com textos de povos indígenas sobre a Terra (por exemplo, de Ailton Krenak) e discuta as duas visões de natureza.",
         "O debate sobre crise climática e sobre os direitos da natureza (reconhecidos em alguns países) questiona a visão da natureza como objeto.",
-        [], ()),
+        *ficha_fontes(75)[1:]),
     "76": mc(
         "Texto de Hannah **Arendt** (*Origens do totalitarismo*): a atmosfera de loucura e irrealidade dos **campos de concentração** é a verdadeira \"cortina de ferro\" que os esconde do mundo. Vistos de fora, parecem algo extraterreno, separado da vida comum. Mais que o arame farpado, é a **irrealidade dos detentos** que leva a uma crueldade incrível e à **aceitação do extermínio como solução normal**.\n\nA pergunta: no encontro das temporalidades históricas, a análise evidencia uma crítica à naturalização de quê?",
         "Os campos separavam pessoas do resto da humanidade, tratando-as como \"irreais\", e isso tornava o extermínio \"normal\". Arendt critica a **naturalização da segregação humana**, que sustenta projetos de controle e eliminação de populações pelo Estado (**biopolíticos**). Resposta **D**.",

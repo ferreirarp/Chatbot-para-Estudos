@@ -256,3 +256,53 @@ def sem_fonte(c1, c2, letra):
     return (f"\n\n**Fontes:** não encontramos resolução publicada desta questão nas buscas desta sessão "
             f"(a cota de buscas acabou antes). Resolvemos por dois caminhos: (1) {c1}; (2) {c2}. "
             f"Os dois levam à letra {letra}, que é o gabarito oficial.")
+
+
+# --- acrescentadas na rodada de links das questões que estavam sem fonte (todas vistas nas buscas) ---
+SLUG.update({
+    62: "praticas-descritas-no-texto-sao-incompativeis-com-dinamica-de-uma-sociedade-laica-e-democratica/",
+    63: "entre-os-seculos-xvi-e-xix-diferentes-concepcoes-sobre-relacoes-entre-estado/",
+    64: "em-contraponto-uma-interpretacao-idealizada-o-texto-aponta-para-seguinte-dimensao-fundamental/",
+    65: "o-texto-aponta-uma-inovacao-na-teoria-politica-na-epoca-moderna-na-distincao-entre/",
+    66: "segundo-o-texto-duas-caracteristicas-da-concepcao-da-politica-publica-analisada-sao/",
+    67: "os-textos-abordam-um-questionamento-da-construcao-da-modernidade-que-defende-um-modelo/",
+    69: "dinamica-de-ocupacao-territorial-descrita-foi-decorrente-da/",
+    71: "condicao-para-inclusao-dos-trabalhadores-no-novo-processo-produtivo-descrito/",
+    72: "de-acordo-com-os-artigos-dispositivo-legal-apresentado-o-sistema-eleitoral-instituido-no-inicio/",
+    73: "com-o-objetivo-de-se-fortalecer-instituicao-mencionada-no-texto-adotou-praticas-descritas/",
+    75: "os-textos-indicam-uma-relacao-da-sociedade-diante-da-natureza-caracterizada-pela/",
+    79: "nas-cidades-estado-da-antiguidade-classica-proporcao-de-cidadaos-descrita-no-texto-e-explicada/",
+    82: "tratava-se-agora-de-construir-um-ritmo-novo-para-tanto-era-necessario-convocar-todas-forcas/",
+    83: "no-texto-ha-uma-critica-ao-seguinte-aspecto-mundo-globalizado/",
+    86: "tatica-adotada-pela-inglaterra-seculo-xvi-conforme-citada-no-texto-foi-o-meio-encontrado-para/",
+    87: "estrategia-defendida-no-texto-para-reduzir-o-problema-social-apontado-consiste-em/",
+    88: "acao-estatal-que-contribui-para-o-aproveitamento-bonus-demografico-e-o-estimulo/",
+    89: "o-fenomeno-descrito-esta-relacionado-ao-fato-de-cidade-citada-ter-uma-posicao-geografica-condicion/",
+})
+# Assaad: só as páginas que o resultado da busca ligou explicitamente à questão
+ASS.update({k: f"https://plataformaassaad.com.br/?p={v}" for k, v in {
+    64: 12769, 66: 12779, 73: 12844, 79: 12915, 83: 12935, 86: 12941, 87: 12943, 88: 12945, 89: 12947}.items()})
+ASS.update({
+    63: "https://plataformaassaad.com.br/questao-63-caderno-azul-do-enem-2019-dia-1/",
+    69: "https://plataformaassaad.com.br/questao-69-caderno-azul-do-enem-2019-dia-1/",
+})
+OUTRAS.update({k: [(f"agatha{k}", f"Questão {k}: resolução comentada (Projeto Agatha Edu)", _AG + u)] for k, u in {
+    62: "sociologia/cidadania/02-enem-2019-a-maior-parte-das-agressoes-e-manifestacoes-discriminatorias-contra-as-religioes-de-matrizes.php",
+    63: "sociologia/politica-e-estado/02-enem-2019-entre-os-seculos-xvi-e-xix-diferentes-concepcoes-sobre-as-relacoes-entre-estado.php",
+    64: "filosofia/filosofia-da-ciencia/01-enem-2019-a-lenda-diz-que-em-um-belo-dia-ensolarado-newton-estava-relaxando-sob-uma-macieira.php",
+    65: "filosofia/moderna-1/02-enem-2019-para-maquiavel-quando-um-homem-decide-dizer-a-verdade-pondo-em-risco-a-propria.php",
+    66: "sociologia/politica-e-estado/01-enem-2019-a-criacao-do-sistema-unico-de-saude-sus-como-uma-politica-para-todos-constitui-se-uma-das-mais.php",
+    67: "filosofia/moderna-1/03-enem-2019-os-textos-abordam-um-questionamento-da-construcao-da-modernidade-que-defende-um-modelo.php",
+    69: "sociologia/movimentos-sociais/05-enem-2019-localizado-a-160-km-da-cidade-de-porto-velho-capital-do-estado-de-rondonia-nos-limites-da.php",
+    71: "historia/contemporanea-1/07-enem-2019-no-sistema-capitalista-as-muitas-manifestacoes-de-crise-criam-condicoes-que-forcam-a.php",
+    72: "sociologia/democracia-e-estado/02-enem-2019-art-90-as-nomeacoes-dos-deputados-e-senadores-para-a-assemblei-geral-dos-conselhos-gerais-das.php",
+    75: "sociologia/cultura/02-enem-2019-os-textos-indicam-uma-relacao-da-sociedade-diante-da-natureza-caracterizada-pela.php",
+    86: "historia/moderna-1/11-enem-2019-a-ocasiao-fez-o-ladrao-francis-drake-travava-sua-guerra-de-pirataria-contra-a-espanha.php",
+}.items()})
+
+
+def com_fonte(c1, c2, letra):
+    """Nota da análise quando a resolução publicada foi achada depois de a ficha ter sido resolvida sozinha."""
+    return (f"\n\n**Fontes:** a resolução publicada da Descomplica (link nos recursos, com as demais resoluções achadas) "
+            f"chega à letra {letra}, a mesma do gabarito oficial. Antes de achá-la, já tínhamos resolvido por dois caminhos: "
+            f"(1) {c1}; (2) {c2}. Os dois também levam à letra {letra}.")

@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """ENEM 2019, aplicação regular, 1º dia (caderno 1, azul): fichas das questões 78 a 90."""
 from base import cl, mc, salvar
-from r2019reg_D1_fontes import PROVA, fontes, inep, recs, recsp, registrar, sem_fonte
+from r2019reg_D1_fontes import PROVA, com_fonte, fontes, inep, recs, recsp, registrar
 
 registrar()
 GEO, HIS, SOC, FIL, ART = "Geografia", "História", "Sociologia", "Filosofia", "Artes"
@@ -46,16 +46,16 @@ F = {
          "D": "Ao contrário: ser soldado-cidadão estava ligado à cidadania; os militares não eram excluídos.",
          "E": "A alfabetização não era critério de participação política."},
         "Aristocracia = governo dos \"melhores\", que eram as famílias **proprietárias de terras**.",
-        [],
+        *ff(79)[:1],
         [cl(HIS, ORG, "Cidadania e democracia na Antiguidade", "Cidadania e propriedade da terra nas cidades-estado clássicas"),
          cl(HIS, HISC, "Grécia e Roma antigas", "Aristocracias, oligarquias e democracias")],
         "**Objetivo:** relacionar cidadania antiga à propriedade fundiária.\n\n**O que facilita:** B, C, D e E são anacronismos ou contradizem o que se sabe da Antiguidade.\n\n**O que dificulta:** o texto não menciona a terra; é preciso conhecimento histórico."
-        + sem_fonte("pelo conhecimento histórico: nas cidades-estado gregas e em Roma, os plenos direitos políticos estavam ligados à posse da terra, sobretudo nos regimes aristocráticos e oligárquicos",
+        + com_fonte("pelo conhecimento histórico: nas cidades-estado gregas e em Roma, os plenos direitos políticos estavam ligados à posse da terra, sobretudo nos regimes aristocráticos e oligárquicos",
                     "por eliminação: liberdade de culto, igualdade de gênero e exigência de alfabetização são critérios estranhos à Antiguidade, e os militares (cidadãos-soldados) não eram excluídos", "A")
         + inep(79),
         "Compare a cidadania ateniense (homens livres, filhos de atenienses) com a brasileira atual: quem ficava de fora e quem fica hoje?",
         "O debate sobre quem tem direito de votar (imigrantes, jovens de 16 anos, presos provisórios) mostra que a definição de cidadão continua em disputa.",
-        [], ()),
+        *ff(79)[1:]),
     "80": mc(
         "Texto de José Murilo de Carvalho (*Os bestializados*): a **Revolta da Vacina** (1904) mostrou o caráter defensivo, desorganizado e fragmentado da ação popular. \"Não se negava o Estado, não se reivindicava participação nas decisões políticas; defendiam-se valores e direitos considerados **acima da intervenção do Estado**.\"\n\nA pergunta: a mobilização foi um alerta porque a ação popular questionava o quê?",
         "A vacinação obrigatória foi imposta sem diálogo, com invasão de casas e remoções. A população reagiu contra o Estado que passava por cima de valores e direitos (o corpo, a casa, a honra). Questionava-se o **arbítrio governamental**. Resposta **D**.",
@@ -96,16 +96,16 @@ F = {
          "D": "Não há consenso partidário no texto; e os transportes descritos são precários (carro de boi, pau-de-arara), não rodovias modernas.",
          "E": "Os transportes citados são justamente precários; e não se discute democracia."},
         "Político = o **chamado** à Nação (símbolo). Socioeconômico = a **chegada** dos trabalhadores de outras regiões (migração).",
-        [],
+        *ff(82)[:1],
         [cl(HIS, HISC, "República populista (1945-1964)", "Construção de Brasília e o discurso desenvolvimentista de JK"),
          cl(GEO, GEOC, "População e demografia", "Migração inter-regional: os candangos")],
         "**Objetivo:** identificar dimensões política e socioeconômica num texto artístico sobre Brasília.\n\n**O que facilita:** a descrição dos trabalhadores chegando de todo o país.\n\n**O que dificulta:** a ordem \"respectivamente\" exige atenção aos pares."
-        + sem_fonte("pela leitura: a convocação da Nação para \"um novo Tempo\" é apelo simbólico, e a chegada de trabalhadores de todos os cantos do país é migração inter-regional",
+        + com_fonte("pela leitura: a convocação da Nação para \"um novo Tempo\" é apelo simbólico, e a chegada de trabalhadores de todos os cantos do país é migração inter-regional",
                     "testando as duas partes de cada alternativa: sindicatos, segurança territorial, consenso partidário e perspectiva democrática não aparecem no texto, e os transportes descritos são precários", "A")
         + inep(82),
         "Ouça trechos da *Sinfonia da alvorada* e mostre fotos dos candangos; discuta o contraste entre o discurso do \"novo tempo\" e as condições dos trabalhadores.",
         "Brasília completou 65 anos em 2025; a história dos candangos e das cidades-satélite é retomada em museus e documentários.",
-        [], ()),
+        *ff(82)[1:]),
     "83": mc(
         "Notícia da *Carta Maior*: no encerramento do 2º Encontro Mundial dos Movimentos Populares (Bolívia, 2015), o papa Francisco disse que a \"globalização da esperança, que nasce dos povos e cresce entre os pobres, deve substituir esta **globalização da exclusão e da indiferença**\".\n\nA pergunta: que aspecto do mundo globalizado é criticado?",
         "\"Exclusão\" e \"pobres\" apontam para a desigualdade: a globalização concentra riqueza e deixa muitos de fora. A crítica é à **disparidade econômica**. Resposta **D**.",
@@ -114,16 +114,16 @@ F = {
          "C": "A conexão entre culturas não é o alvo; o alvo é a exclusão.",
          "E": "O comércio entre países não é mencionado."},
         "\"Exclusão\" + \"pobres\" = **desigualdade econômica**.",
-        [],
+        *ff(83)[:1],
         [cl(GEO, EST, "A globalização e as novas tecnologias de telecomunicação e suas consequências econômicas, políticas e sociais", "Crítica à globalização excludente"),
          cl(SOC, SOCC, "Desigualdade e estratificação social", "Desigualdade econômica e movimentos populares")],
         "**Objetivo:** identificar a crítica à globalização num discurso.\n\n**O que facilita:** a palavra \"exclusão\".\n\n**O que dificulta:** muito pouco; questão fácil."
-        + sem_fonte("pela leitura: \"globalização da exclusão\" e a esperança que \"cresce entre os pobres\" indicam crítica à desigualdade econômica",
+        + com_fonte("pela leitura: \"globalização da exclusão\" e a esperança que \"cresce entre os pobres\" indicam crítica à desigualdade econômica",
                     "por eliminação: liberdade política, mobilidade, conectividade e complementaridade comercial não são mencionadas nem criticadas no trecho", "D")
         + inep(83),
         "Mostre dados de concentração de renda mundial (relatórios da Oxfam) e peça que a turma relacione com a frase do papa.",
         "Relatórios anuais sobre desigualdade (como os da Oxfam) mostram que a riqueza dos mais ricos cresceu muito mais que a do restante da população mundial.",
-        [], ()),
+        *ff(83)[1:]),
     "84": mc(
         "Texto de Celso Lafer: a **Declaração Universal dos Direitos Humanos**, de 10 de dezembro de 1948, afirmou \"pela primeira vez em escala planetária\" o papel dos direitos humanos na convivência coletiva e inaugurou uma nova concepção de vida internacional.\n\nA pergunta: que nova concepção a declaração introduziu nas relações internacionais?",
         "Depois do Holocausto e da Segunda Guerra, a Declaração afirmou que **todo ser humano** tem direitos, independentemente do Estado em que vive. Com isso, a comunidade internacional passou a poder cobrar a **proteção de pessoas e grupos vulneráveis**, inclusive contra seus próprios governos. Resposta **B**.",
@@ -164,16 +164,16 @@ F = {
          "D": "Ao contrário, a pirataria criava conflito com a Espanha, uma potência europeia.",
          "E": "O entreposto em Ternate é consequência ocasional; a tática central do texto é o saque do ouro americano."},
         "\"Roubou\", \"saqueia\", \"ouro do Peru\": a pirataria buscava as **riquezas da América** controladas pela Espanha.",
-        [],
+        *ff(86)[:1],
         [cl(HIS, HISC, "Idade Moderna", "Pirataria inglesa (corsários) contra o império espanhol no século XVI"),
          cl(HIS, EST, "Diferentes formas de organização da produção", "Disputa pelos metais preciosos americanos no mercantilismo")],
         "**Objetivo:** compreender a pirataria como estratégia da Inglaterra para acessar as riquezas americanas.\n\n**O que facilita:** o texto cita o roubo do ouro do Peru.\n\n**O que dificulta:** E pode atrair por causa do entreposto em Ternate. Foi uma questão difícil, segundo os dados do INEP."
-        + sem_fonte("pela leitura: as ações descritas (roubo do ouro do Peru, saque das costas do Chile e do Peru) têm como alvo as riquezas americanas sob domínio espanhol",
+        + com_fonte("pela leitura: as ações descritas (roubo do ouro do Peru, saque das costas do Chile e do Peru) têm como alvo as riquezas americanas sob domínio espanhol",
                     "pelo contexto histórico: sem colônias próprias na América no século XVI, a Inglaterra usou corsários com apoio da Coroa para desviar metais preciosos espanhóis; as outras alternativas não descrevem esse objetivo", "B")
         + inep(86),
         "Mostre num mapa a viagem de circum-navegação de Drake (1577-1580) e marque os pontos de saque e o entreposto em Ternate.",
         "A pirataria moderna (no Golfo de Áden e no Golfo da Guiné) e a pirataria digital mantêm o termo vivo, agora sem apoio oficial de Estados.",
-        [], ()),
+        *ff(86)[1:]),
     "87": mc(
         "Texto do Ministério do Trabalho e Emprego: em 2014, o MTE fez 248 ações fiscais e resgatou 1 590 trabalhadores em situação **análoga à de escravo**. O enfrentamento envolveu **parcerias inéditas**, com ações fiscais junto ao Ministério da Defesa, ao Exército, ao Ibama e ao ICMBio.\n\nA pergunta: qual estratégia o texto defende para reduzir o problema?",
         "O texto destaca as parcerias entre o MTE e outros órgãos (Defesa, Exército, Ibama, ICMBio). A estratégia é **articular os órgãos públicos**. Resposta **A**.",
@@ -182,16 +182,16 @@ F = {
          "D": "O texto não trata de limitar a autonomia das empresas.",
          "E": "Pesquisas acadêmicas não são citadas."},
         "\"Parcerias inéditas\" entre ministérios e institutos = **articulação** de órgãos públicos.",
-        [],
+        *ff(87)[:1],
         [cl(SOC, SOCC, "Trabalho e sociedade", "Trabalho análogo ao de escravo e fiscalização do Estado"),
          cl(SOC, ORG, "A luta pela conquista de direitos pelos cidadãos", "Ação integrada de órgãos públicos na defesa de direitos")],
         "**Objetivo:** identificar a estratégia institucional descrita no texto.\n\n**O que facilita:** a lista de órgãos parceiros.\n\n**O que dificulta:** quase nada; foi uma das questões mais fáceis da prova."
-        + sem_fonte("pela leitura: o texto enfatiza as \"parcerias inéditas\" entre MTE, Defesa, Exército, Ibama e ICMBio",
+        + com_fonte("pela leitura: o texto enfatiza as \"parcerias inéditas\" entre MTE, Defesa, Exército, Ibama e ICMBio",
                     "por eliminação: Legislativo, multas, limitação de empresas e pesquisas acadêmicas não aparecem no texto", "A")
         + inep(87),
         "Peça que a turma pesquise a \"Lista Suja\" do trabalho escravo e discuta por que órgãos ambientais participam das fiscalizações (desmatamento e carvoarias).",
         "O Brasil continua resgatando milhares de pessoas em condições análogas à escravidão por ano, inclusive em vinícolas, fazendas e oficinas de costura.",
-        [], ()),
+        *ff(87)[1:]),
     "88": mc(
         "Texto de *O Globo*: o **bônus demográfico** é o período em que, com a queda do número de filhos por mulher, a estrutura da população favorece o crescimento econômico: há proporcionalmente **menos crianças** e o percentual de **idosos ainda não é alto** (ou seja, muitos em idade de trabalhar).\n\nA pergunta: que ação do Estado contribui para aproveitar o bônus demográfico?",
         "O bônus é ter muita gente em idade ativa. Para que isso vire crescimento, essas pessoas precisam ser produtivas: educação e **qualificação da mão de obra**. Resposta **C**.",
@@ -200,16 +200,16 @@ F = {
          "D": "Receber exilados políticos é questão humanitária, não estratégia econômica para o bônus.",
          "E": "Conceder aposentadorias tira pessoas da população ativa, o contrário do aproveitamento do bônus."},
         "Bônus demográfico = muita gente em idade de trabalhar. Aproveitar = **preparar** essas pessoas para trabalhar bem.",
-        [],
+        *ff(88)[:1],
         [cl(GEO, GEOC, "População e demografia", "Bônus demográfico e transição demográfica no Brasil"),
          cl(GEO, EST, "A industrialização brasileira, a urbanização e as transformações sociais e trabalhistas", "Qualificação da força de trabalho e crescimento econômico")],
         "**Objetivo:** relacionar estrutura etária e políticas públicas.\n\n**O que facilita:** o texto define bem o bônus.\n\n**O que dificulta:** A pode atrair quem pensa só em aumentar a população ativa."
-        + sem_fonte("pela leitura: se a vantagem é ter muitas pessoas em idade ativa, o aproveitamento depende de torná-las produtivas, o que exige qualificação",
+        + com_fonte("pela leitura: se a vantagem é ter muitas pessoas em idade ativa, o aproveitamento depende de torná-las produtivas, o que exige qualificação",
                     "pela lógica econômica de cada alternativa: impostos, exilados e aposentadorias não aumentam a produtividade da população ativa, e imigrantes só somam pessoas a um grupo que já é grande", "C")
         + inep(88),
         "Mostre pirâmides etárias do Brasil de 1980, 2020 e a projeção para 2060 e discuta: até quando dura o bônus?",
         "O Censo 2022 mostrou o envelhecimento acelerado da população brasileira, sinal de que a janela do bônus demográfico está se fechando.",
-        [], ()),
+        *ff(88)[1:]),
     "89": mc(
         "Notícia da BBC: os moradores de **Utqiagvik**, pequena cidade no extremo norte do **Alasca**, viram o último pôr do sol de 2018 em 18 de novembro e só voltaram a ver o Sol em 23 de janeiro de 2019, passando cerca de dois meses quase no escuro.\n\nA pergunta: o fenômeno está relacionado à posição geográfica condicionada por qual fator?",
         "Utqiagvik fica acima do **Círculo Polar Ártico**. Por causa da inclinação do eixo da Terra, regiões de **latitude** muito alta passam parte do inverno sem o Sol nascer (noite polar). Resposta **D**.",
@@ -218,16 +218,16 @@ F = {
          "C": "Longitude define o fuso horário, não a duração do dia e da noite.",
          "E": "Altitude afeta temperatura e pressão, não a ocorrência da noite polar."},
         "Dias e noites de duração extrema = regiões **polares** = alta **latitude**.",
-        [],
+        *ff(89)[:1],
         [cl(GEO, NAT, "Situação geral da atmosfera e classificação climática", "Latitude, inclinação do eixo terrestre e noite polar"),
          cl(GEO, "Representação espacial", "Projeções cartográficas", "Coordenadas geográficas: latitude e longitude")],
         "**Objetivo:** relacionar a noite polar à latitude.\n\n**O que facilita:** o Alasca é conhecido como região polar.\n\n**O que dificulta:** C pode confundir quem troca latitude por longitude."
-        + sem_fonte("pela posição: Utqiagvik está acima do Círculo Polar Ártico, onde ocorre a noite polar no inverno",
+        + com_fonte("pela posição: Utqiagvik está acima do Círculo Polar Ártico, onde ocorre a noite polar no inverno",
                     "pelo funcionamento dos fatores: continentalidade, maritimidade e altitude alteram temperatura, e a longitude define fusos; só a latitude, combinada com a inclinação do eixo, muda a duração do dia", "D")
         + inep(89),
         "Use uma lanterna e um globo inclinado para simular a iluminação no solstício de dezembro e localizar onde não amanhece.",
         "O aquecimento do Ártico, que esquenta mais rápido que o resto do planeta, afeta diretamente comunidades como Utqiagvik.",
-        [], ()),
+        *ff(89)[1:]),
     "90": mc(
         "Texto de C. W. Porto-Gonçalves: \"A fome não é um problema técnico, pois ela não se deve à falta de alimentos, isso porque a fome convive hoje com as condições materiais para resolvê-la.\"\n\nA pergunta: o problema alimentar tem dimensão política por estar associado a quê?",
         "Se há comida suficiente e mesmo assim há fome, o problema é **quem consegue comprar** os alimentos. A fome depende de como a riqueza é distribuída: do **padrão de distribuição de renda**. Resposta **B**.",
