@@ -104,6 +104,8 @@ def desfaz_ligaduras(texto: str) -> str:
     ligadura ("ﬁ gura"); como o caractere de ligadura só aparece onde a
     fonte usou ligadura, tirar esse espaço não mexe em nenhum outro texto."""
     texto = re.sub(r"ﬂ ?", "fl", re.sub(r"ﬁ ?", "fi", texto))
+    # "ﬀ", "ﬃ", "ﬄ" (2020: "Eiﬀ el"): só existem em 2020, mesmo espaço falso
+    texto = re.sub(r"ﬄ ?", "ffl", re.sub(r"ﬃ ?", "ffi", re.sub(r"ﬀ ?", "ff", texto)))
     # o mesmo espaço falso quando a fonte já separou f + i ("a fi gura",
     # "científi ca"); em português e espanhol "fi"/"fl" sozinho antes de
     # minúscula não existe (nenhuma ocorrência em 2022-2026)
