@@ -2696,5 +2696,757 @@
    "https://plataformaassaad.com.br/?p=22106",
    "https://revistapesquisa.fapesp.br/refugios-abalados/"
   ]
+ },
+ "131": {
+  "enunciado": "Combustão do hidrogênio: **2 H₂(g) + O₂(g) → 2 H₂O(g)**. Um cilindro tem **1 kg de H₂**, todo queimado. Energias de ligação (kJ/mol): **H–H 437**, **H–O 463**, **O=O 494**. Massa molar do H₂ = 2 g/mol.\n\nA pergunta: qual a variação de entalpia, em kJ, da combustão de todo o hidrogênio do cilindro?",
+  "correta": "**1. ΔH da equação (2 mol de H₂):**\n- Ligações rompidas (absorvem energia): 2 H–H + 1 O=O = 2·437 + 494 = **1 368 kJ**.\n- Ligações formadas (liberam energia): 2 H₂O têm 4 O–H = 4·463 = **1 852 kJ**.\n- ΔH = 1 368 − 1 852 = **−484 kJ** por 2 mol de H₂, ou −242 kJ por mol de H₂.\n\n**2. Quantidade:** 1 000 g ÷ 2 g/mol = **500 mol** de H₂.\n\n**3. Total:** 500 × (−242) = **−121 000 kJ**. Resposta **B**.",
+  "distratores": {
+   "A": "−242 000 kJ: multiplica 500 mol pelo ΔH da **equação** (−484 kJ, que vale para 2 mol de H₂), contando o dobro (conferido).",
+   "C": "−2 500 kJ: sai de não balancear a equação (H₂ + O₂ → H₂O, com 1 H–H, 1 O=O e 2 O–H: 437 + 494 − 926 = +5 kJ) e multiplicar por 500, ainda com o sinal trocado (conferido: 5 × 500 = 2 500).",
+   "D": "+110 500 kJ: conta só **uma** ligação O–H por molécula de água (2·463 em vez de 4·463): (1 368 − 926)/2 × 500 (conferido).",
+   "E": "+234 000 kJ: usa uma H–H, uma O=O e uma O–H (437 + 494 − 463 = 468) vezes 500 (conferido). O sinal positivo também contradiz o fato de a combustão liberar energia."
+  },
+  "dica": "ΔH = (energia das ligações **rompidas**) − (energia das ligações **formadas**). Cada H₂O tem **duas** ligações O–H.",
+  "recursos": [
+   {
+    "titulo": "Questão 131 do ENEM 2019 PPL, caderno azul (dia 2): resolução comentada (Plataforma Assaad)",
+    "url": "https://plataformaassaad.com.br/?p=22109",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Plataforma Assaad"
+   },
+   {
+    "titulo": "Energia de ligação (Prepara Enem)",
+    "url": "https://www.preparaenem.com/amp/quimica/energia-ligacao.htm",
+    "tipo": "artigo",
+    "trecho": "dica",
+    "credito": "Prepara Enem"
+   },
+   {
+    "titulo": "Química: questões do ENEM PPL 2019 resolvidas (Projeto Agatha)",
+    "url": "https://projetoagathaedu.com.br/questoes-enem/quimica/por-ano/2019-2.php",
+    "tipo": "apostila",
+    "trecho": "analise",
+    "credito": "Projeto Agatha"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Química",
+    "conteudo": "Transformações Químicas e Energia",
+    "topico": "Entalpia",
+    "subtopico": "ΔH por energias de ligação na combustão do H₂"
+   },
+   {
+    "disciplina": "Química",
+    "conteudo": "Representação das transformações químicas",
+    "topico": "Cálculos estequiométricos",
+    "subtopico": "Proporção entre massa de combustível e energia liberada"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** calcular ΔH por energias de ligação e escalar para uma massa dada.\n\n**O que facilita:** a equação é simples e já vem balanceada.\n\n**O que dificulta:** contar 4 ligações O–H e lembrar que o ΔH calculado vale para 2 mol de H₂ (A é a armadilha). Conferi todos os distratores em Python: D conta uma O–H por água; E usa 1 H–H, 1 O=O e 1 O–H; C sai da equação não balanceada com sinal trocado.\n\n**Dados do INEP:** H25 (caracterizar materiais ou substâncias, identificando etapas, rendimentos ou implicações biológicas, sociais, econômicas ou ambientais de sua obtenção ou produção); mediana (nota 663).",
+   "em_sala": "Desenhe as moléculas com as ligações em cartões e peça que a turma \"quebre\" e \"forme\" ligações, somando as energias em duas colunas.",
+   "atualidades": "O hidrogênio verde, produzido por eletrólise com energia renovável, é aposta do Brasil para descarbonizar indústrias; vários projetos foram anunciados no Nordeste.",
+   "recursos": [
+    {
+     "titulo": "Questão 131 do ENEM 2019 PPL, caderno azul (dia 2): resolução comentada (Plataforma Assaad)",
+     "url": "https://plataformaassaad.com.br/?p=22109",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Energia de ligação (Prepara Enem)",
+     "url": "https://www.preparaenem.com/amp/quimica/energia-ligacao.htm",
+     "tipo": "artigo"
+    },
+    {
+     "titulo": "Química: questões do ENEM PPL 2019 resolvidas (Projeto Agatha)",
+     "url": "https://projetoagathaedu.com.br/questoes-enem/quimica/por-ano/2019-2.php",
+     "tipo": "apostila"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://plataformaassaad.com.br/?p=22109"
+  ]
+ },
+ "132": {
+  "enunciado": "Um foguete viaja no espaço com velocidade **v** (horizontal, para a direita) e propulsores desligados. Os propulsores empurram **perpendicularmente** a v (para baixo, na figura). O piloto os liga no ponto **A** e os desliga quando a velocidade passa de **√2·|v|**, antes do ponto **B** (B fica abaixo do ponto à direita de A). As interações externas são desprezíveis.\n\nA pergunta: qual figura mostra a trajetória antes e depois de B? (A: reta inclinada desde A; B: reta até B e depois horizontal; C: curva a partir de A que vira reta inclinada, mais íngreme que 45°; D: curva que fica vertical em B; E: curva em S que volta a ficar horizontal.)",
+  "correta": "**Com os propulsores ligados** (de A até um pouco antes de B): a força é constante e perpendicular à velocidade inicial. A velocidade horizontal continua v e a vertical cresce uniformemente: a trajetória é um **arco de parábola**, como um lançamento horizontal.\n\n**Desligando:** pela **inércia** (1ª lei de Newton), sem forças, o foguete segue em **linha reta** com a última velocidade. Como |v_final| > √2·v e a horizontal ainda é v, a vertical é maior que v: a reta é **mais inclinada que 45°**.\n\nCurva a partir de A seguida de reta íngreme: figura **C**.",
+  "distratores": {
+   "A": "A trajetória não pode ser reta logo depois de A: a força perpendicular **curva** o movimento (parábola).",
+   "B": "Sem força, o foguete não muda sozinho para a horizontal em B; além disso, o trecho A–B seria curvo, não reto.",
+   "D": "Para ficar vertical, a velocidade horizontal teria de zerar; mas nenhuma força atua na horizontal, então ela continua v.",
+   "E": "Depois de desligar, não há força para curvar a trajetória de volta à horizontal: deve ser uma reta."
+  },
+  "dica": "Com propulsor: força constante → parábola. Sem propulsor: nenhuma força → **reta**. A velocidade horizontal muda em algum momento?",
+  "recursos": [
+   {
+    "titulo": "Questão 132 do ENEM 2019 PPL, caderno azul (dia 2): resolução comentada (Plataforma Assaad)",
+    "url": "https://plataformaassaad.com.br/?p=22115",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Plataforma Assaad"
+   },
+   {
+    "titulo": "Questão 132 do ENEM 2019 PPL com comentários de estudantes (Qconcursos)",
+    "url": "https://www.qconcursos.com/questoes-do-enem/questoes/9fc97cae-b7",
+    "tipo": "comentario",
+    "trecho": "analise",
+    "credito": "Qconcursos"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Física",
+    "conteudo": "O movimento, o equilíbrio e a descoberta de leis físicas",
+    "topico": "Conceito de inércia",
+    "subtopico": "Movimento retilíneo após o desligamento dos propulsores"
+   },
+   {
+    "disciplina": "Física",
+    "conteudo": "O movimento, o equilíbrio e a descoberta de leis físicas",
+    "topico": "Casos especiais de movimentos e suas regularidades observáveis",
+    "subtopico": "Trajetória parabólica sob força constante perpendicular"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** prever a trajetória com e sem força resultante.\n\n**O que facilita:** a ideia de inércia no espaço.\n\n**O que dificulta:** perceber que a componente horizontal não muda (descarta D) e interpretar o √2·|v| como velocidade vertical maior que a horizontal (reta com mais de 45°). Uma resolução encontrada na internet cita \"2|v|\" no lugar de √2·|v|; a imagem da prova traz √2·|v|, e a conclusão é a mesma.\n\n**Dados do INEP:** H20 (caracterizar causas ou efeitos dos movimentos de partículas, substâncias, objetos ou corpos celestes); mediana (nota 626).",
+   "em_sala": "Role uma bolinha sobre uma mesa e sopre lateralmente com um canudo por um instante; observe a curva enquanto sopra e a reta depois.",
+   "atualidades": "Manobras de satélites e sondas usam exatamente esse princípio: os motores ligam por pouco tempo e a nave segue por inércia.",
+   "recursos": [
+    {
+     "titulo": "Questão 132 do ENEM 2019 PPL, caderno azul (dia 2): resolução comentada (Plataforma Assaad)",
+     "url": "https://plataformaassaad.com.br/?p=22115",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Questão 132 do ENEM 2019 PPL com comentários de estudantes (Qconcursos)",
+     "url": "https://www.qconcursos.com/questoes-do-enem/questoes/9fc97cae-b7",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://plataformaassaad.com.br/?p=22115",
+   "https://www.qconcursos.com/questoes-do-enem/questoes/9fc97cae-b7"
+  ]
+ },
+ "133": {
+  "enunciado": "A abelha sem ferrão **mandaguari** cultiva um **fungo** no ninho. As **larvas dependem** de comer filamentos do fungo para sobreviver, e o fungo depende da abelha para se reproduzir.\n\nA pergunta: o que o uso de **fungicida** causaria à colmeia?",
+  "correta": "O fungicida mata o fungo. Sem o fungo, as larvas não sobrevivem (o texto diz que a sobrevivência **depende** dele). Menos larvas chegam à fase adulta e a colônia não se renova: **redução da população**. Resposta **D**.\n\nÉ um caso de **mutualismo obrigatório**: prejudicar um dos parceiros prejudica o outro.",
+  "distratores": {
+   "A": "O fungo não é praga: é essencial para as larvas. Eliminá-lo não \"controla\" nada útil.",
+   "B": "O texto não fala de resíduos; o efeito principal é biológico (morte das larvas).",
+   "C": "Mesmo que o espaço ocupado pelo fungo ficasse livre, isso não beneficiaria uma colônia cujas larvas morrem.",
+   "E": "É o contrário: o fungo **é** alimento das larvas; eliminá-lo reduz o alimento."
+  },
+  "dica": "Se as larvas precisam do fungo para sobreviver, o que acontece com elas sem o fungo?",
+  "recursos": [
+   {
+    "titulo": "Questão 133 do ENEM 2019 PPL, caderno azul (dia 2): resolução comentada (Plataforma Assaad)",
+    "url": "https://plataformaassaad.com.br/?p=22120",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Plataforma Assaad"
+   },
+   {
+    "titulo": "Questão 133 do ENEM 2019 PPL com comentários de estudantes (Qconcursos)",
+    "url": "https://www.qconcursos.com/questoes-do-enem/questoes/9fb9c52b-b7",
+    "tipo": "comentario",
+    "trecho": "analise",
+    "credito": "Qconcursos"
+   },
+   {
+    "titulo": "Fungicidas podem afetar fungos essenciais às abelhas sem ferrão (Itatiaia)",
+    "url": "https://www.itatiaia.com.br/agro/fungicidas-podem-afetar-fungos-essenciais-as-abelhas-sem-ferrao/",
+    "tipo": "artigo",
+    "trecho": "dica",
+    "credito": "Itatiaia"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Ecologia e ciências ambientais",
+    "topico": "Interações entre os seres vivos",
+    "subtopico": "Mutualismo obrigatório entre abelha mandaguari e fungo"
+   },
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Ecologia e ciências ambientais",
+    "topico": "Conservação da biodiversidade",
+    "subtopico": "Efeito de fungicidas sobre abelhas nativas"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** prever o efeito de um agrotóxico numa relação de mutualismo.\n\n**O que facilita:** o texto diz claramente que as larvas dependem do fungo.\n\n**O que dificulta:** quase nada; A pode atrair quem associa fungicida a \"controle de pragas\".\n\n**Dados do INEP:** H12 (avaliar impactos em ambientes naturais decorrentes de atividades sociais ou econômicas, considerando interesses contraditórios); fácil (nota 511).",
+   "em_sala": "Peça que a turma pesquise outros casos de insetos que cultivam fungos (formigas-cortadeiras, cupins) e compare com a mandaguari.",
+   "atualidades": "Estudos com participação da Embrapa mostraram que fungicidas afetam o fungo simbionte das larvas da mandaguari, um alerta para o uso de defensivos perto de abelhas nativas.",
+   "recursos": [
+    {
+     "titulo": "Questão 133 do ENEM 2019 PPL, caderno azul (dia 2): resolução comentada (Plataforma Assaad)",
+     "url": "https://plataformaassaad.com.br/?p=22120",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Questão 133 do ENEM 2019 PPL com comentários de estudantes (Qconcursos)",
+     "url": "https://www.qconcursos.com/questoes-do-enem/questoes/9fb9c52b-b7",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Fungicidas podem afetar fungos essenciais às abelhas sem ferrão (Itatiaia)",
+     "url": "https://www.itatiaia.com.br/agro/fungicidas-podem-afetar-fungos-essenciais-as-abelhas-sem-ferrao/",
+     "tipo": "artigo"
+    },
+    {
+     "titulo": "Polinizador",
+     "url": "https://pt.wikipedia.org/wiki/Polinizador",
+     "tipo": "wikipedia"
+    },
+    {
+     "titulo": "Mutualismo",
+     "url": "https://pt.wikipedia.org/wiki/Mutualismo_(biologia)",
+     "tipo": "wikipedia"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://plataformaassaad.com.br/?p=22120",
+   "https://www.qconcursos.com/questoes-do-enem/questoes/9fb9c52b-b7",
+   "https://www.itatiaia.com.br/agro/fungicidas-podem-afetar-fungos-essenciais-as-abelhas-sem-ferrao/"
+  ]
+ },
+ "134": {
+  "enunciado": "Cinco frascos sem rótulo contêm **propanona, água, tolueno, tetracloreto de carbono e etanol**. Resultados:\n- Frascos **1, 3 e 5**: miscíveis entre si;\n- Frascos **2 e 4**: miscíveis entre si;\n- Frascos **3 e 4**: **não inflamáveis**.\n\nA pergunta: em que frasco está a água?",
+  "correta": "**1. Grupos por polaridade:** água, etanol e propanona são **polares** e se misturam entre si; tolueno e CCl₄ são **apolares** e se misturam entre si. Logo, {1, 3, 5} = água, etanol e propanona; {2, 4} = tolueno e CCl₄.\n\n**2. Inflamabilidade:** dos cinco, só a **água** e o **CCl₄** não queimam. O frasco 4 (grupo apolar) é o CCl₄, e o frasco 3 (grupo polar) é a **água**. Resposta **C**.\n\n(Os frascos 1 e 5 são etanol e propanona, mas os dados não permitem dizer qual é qual.)",
+  "distratores": {
+   "A": "O frasco 1 é inflamável (etanol ou propanona); a água não é.",
+   "B": "O frasco 2 está no grupo dos apolares e é inflamável: é o tolueno.",
+   "D": "O frasco 4 não é inflamável, mas está no grupo **apolar**: é o tetracloreto de carbono, que não se mistura com água.",
+   "E": "O frasco 5 é inflamável (etanol ou propanona)."
+  },
+  "dica": "Separe primeiro por **polaridade** (quem se mistura com quem) e depois use a **inflamabilidade**.",
+  "recursos": [
+   {
+    "titulo": "Questão 134 do ENEM 2019 PPL, caderno azul (dia 2): resolução comentada (Plataforma Assaad)",
+    "url": "https://plataformaassaad.com.br/?p=22123",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Plataforma Assaad"
+   },
+   {
+    "titulo": "Questão 134 do ENEM 2019 PPL com comentários de estudantes (Qconcursos)",
+    "url": "https://www.qconcursos.com/questoes-do-enem/questoes/9fbd0b28-b7",
+    "tipo": "comentario",
+    "trecho": "analise",
+    "credito": "Qconcursos"
+   },
+   {
+    "titulo": "Química: questões do ENEM PPL 2019 resolvidas (Projeto Agatha)",
+    "url": "https://projetoagathaedu.com.br/questoes-enem/quimica/por-ano/2019-2.php",
+    "tipo": "apostila",
+    "trecho": "dica",
+    "credito": "Projeto Agatha"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Química",
+    "conteudo": "Materiais, suas propriedades e usos",
+    "topico": "Polaridade de moléculas",
+    "subtopico": "Miscibilidade: semelhante dissolve semelhante"
+   },
+   {
+    "disciplina": "Química",
+    "conteudo": "Materiais, suas propriedades e usos",
+    "topico": "Propriedades de materiais",
+    "subtopico": "Inflamabilidade de solventes comuns"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** identificar substâncias combinando miscibilidade e inflamabilidade.\n\n**O que facilita:** a água é a substância mais conhecida dos cinco.\n\n**O que dificulta:** saber que o CCl₄ não é inflamável (D é a armadilha) e que o tolueno é apolar.\n\n**Dados do INEP:** H18 (relacionar propriedades físicas, químicas ou biológicas de produtos, sistemas ou procedimentos tecnológicos às finalidades a que se destinam); mediana (nota 673).",
+   "em_sala": "Monte com a turma uma tabela das cinco substâncias (polar/apolar, inflamável ou não) e resolva o \"quebra-cabeça\" em grupo; depois misture água e óleo para mostrar imiscibilidade.",
+   "atualidades": "O tetracloreto de carbono foi muito usado em extintores e lavagem a seco, mas foi banido por ser tóxico e destruir a camada de ozônio.",
+   "recursos": [
+    {
+     "titulo": "Questão 134 do ENEM 2019 PPL, caderno azul (dia 2): resolução comentada (Plataforma Assaad)",
+     "url": "https://plataformaassaad.com.br/?p=22123",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Questão 134 do ENEM 2019 PPL com comentários de estudantes (Qconcursos)",
+     "url": "https://www.qconcursos.com/questoes-do-enem/questoes/9fbd0b28-b7",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Química: questões do ENEM PPL 2019 resolvidas (Projeto Agatha)",
+     "url": "https://projetoagathaedu.com.br/questoes-enem/quimica/por-ano/2019-2.php",
+     "tipo": "apostila"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://plataformaassaad.com.br/?p=22123",
+   "https://www.qconcursos.com/questoes-do-enem/questoes/9fbd0b28-b7"
+  ]
+ },
+ "135": {
+  "enunciado": "Uma figura comum em livros mostra o Sol (raios paralelos), a Terra e a Lua em oito posições numa órbita **desenhada no mesmo plano**. Por ela, parece que haveria eclipse **duas vezes a cada volta** da Lua (na Lua nova, solar; na Lua cheia, lunar). Mas isso não acontece.\n\nA pergunta: por que a periodicidade real é diferente?",
+  "correta": "A órbita da Lua é **inclinada cerca de 5°** em relação ao plano da órbita da Terra em torno do Sol. Por isso, na maioria das Luas novas e cheias, a Lua passa um pouco **acima ou abaixo** da linha Sol–Terra, e não há alinhamento. Os eclipses só ocorrem quando a Lua nova ou cheia coincide com os pontos em que sua órbita cruza o plano da órbita terrestre (os nós). Resposta **B**.",
+  "distratores": {
+   "A": "Eclipses lunares acontecem à noite e são bem visíveis; isso não explica a periodicidade.",
+   "C": "A variação da distância Terra–Lua muda o tamanho aparente da Lua (por exemplo, eclipse anular ou total), mas não impede o alinhamento.",
+   "D": "É verdade que um eclipse solar é visível só numa faixa da Terra, mas ele **ocorre** do mesmo jeito; a pergunta é sobre a ocorrência, não sobre a visibilidade.",
+   "E": "O Sol ser extenso explica a sombra e a penumbra, não a ausência de eclipses todo mês."
+  },
+  "dica": "A figura do livro é **plana**. E no espaço real, as duas órbitas estão no mesmo plano?",
+  "recursos": [
+   {
+    "titulo": "Questão 135 do ENEM 2019 PPL, caderno azul (dia 2): resolução comentada (Plataforma Assaad)",
+    "url": "https://plataformaassaad.com.br/?p=22131",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Plataforma Assaad"
+   },
+   {
+    "titulo": "Questão 135 do ENEM 2019 PPL com comentários de estudantes (Qconcursos)",
+    "url": "https://www.qconcursos.com/questoes-do-enem/questoes/9fc14f29-b7",
+    "tipo": "comentario",
+    "trecho": "A",
+    "credito": "Qconcursos"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Física",
+    "conteudo": "A Mecânica e o funcionamento do Universo",
+    "topico": "Movimentos de corpos celestes",
+    "subtopico": "Eclipses e inclinação da órbita lunar"
+   },
+   {
+    "disciplina": "Física",
+    "conteudo": "Oscilações, ondas, óptica e radiação",
+    "topico": "Feixes e frentes de ondas",
+    "subtopico": "Sombra e penumbra em eclipses"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** perceber a limitação de uma representação plana e explicar a periodicidade dos eclipses.\n\n**O que facilita:** o texto avisa que a figura engana.\n\n**O que dificulta:** imaginar em três dimensões; D é tentadora por ser uma afirmação verdadeira, mas não responde à pergunta.\n\n**Dados do INEP:** H20 (caracterizar causas ou efeitos dos movimentos de partículas, substâncias, objetos ou corpos celestes); mediana (nota 646).",
+   "em_sala": "Use uma lâmpada (Sol), uma bola (Terra) e uma bolinha num arame inclinado (Lua) para mostrar que o alinhamento só acontece em certas posições.",
+   "atualidades": "Eclipses são previstos com séculos de antecedência; o Brasil terá eclipses solares visíveis em parte do território nas próximas décadas, divulgados pelos observatórios.",
+   "recursos": [
+    {
+     "titulo": "Questão 135 do ENEM 2019 PPL, caderno azul (dia 2): resolução comentada (Plataforma Assaad)",
+     "url": "https://plataformaassaad.com.br/?p=22131",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Questão 135 do ENEM 2019 PPL com comentários de estudantes (Qconcursos)",
+     "url": "https://www.qconcursos.com/questoes-do-enem/questoes/9fc14f29-b7",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://plataformaassaad.com.br/?p=22131",
+   "https://www.qconcursos.com/questoes-do-enem/questoes/9fc14f29-b7"
+  ]
+ },
+ "136": {
+  "enunciado": "O esquema mostra o álcool em **200 mL** de bebidas: vinho (12%) tem **2,4 unidades de álcool**. Na tabela de risco, **mulheres de médio risco** consomem **15 a 35 unidades por semana**.\n\nA pergunta: qual o número **máximo** de taças de vinho de **300 mL** por semana para uma mulher de médio risco?",
+  "correta": "**1. Unidades por taça:** 200 mL → 2,4 unidades; 300 mL → 2,4 × 1,5 = **3,6 unidades**.\n\n**2. Máximo de taças:** 35 ÷ 3,6 ≈ 9,7. Como 10 taças dariam 36 unidades (já é alto risco), o máximo é **9 taças**. Resposta **D**.",
+  "distratores": {
+   "A": "Zero taças corresponde a não beber; qualquer número de 5 a 9 taças ainda está dentro do médio risco, então 0 não é o máximo.",
+   "B": "4 ≈ 15 ÷ 3,6 = 4,2: usa o **limite inferior** da faixa (15 unidades) em vez do superior (conferido).",
+   "C": "7 taças dão 25,2 unidades, valor dentro da faixa, mas não o máximo. Não reproduzi um erro de conta que leve exatamente a 7 (talvez a ideia de \"uma por dia\").",
+   "E": "14 ≈ 35 ÷ 2,4 = 14,6: usa as unidades de uma dose de **200 mL**, esquecendo que a taça tem 300 mL (conferido)."
+  },
+  "dica": "Converta a taça de 300 mL em unidades (regra de três com os 200 mL) e divida o limite **superior** por isso.",
+  "recursos": [
+   {
+    "titulo": "Questão 136 do ENEM 2019 PPL, caderno azul (dia 2): resolução comentada (Plataforma Assaad)",
+    "url": "https://plataformaassaad.com.br/?p=22137",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Plataforma Assaad"
+   },
+   {
+    "titulo": "Questão 136 do ENEM 2019 PPL com comentários de estudantes (Qconcursos)",
+    "url": "https://www.qconcursos.com/questoes-do-enem/questoes/a0b2f667-b7",
+    "tipo": "comentario",
+    "trecho": "analise",
+    "credito": "Qconcursos"
+   },
+   {
+    "titulo": "Razão, proporção e porcentagem: ENEM PPL 2019 (Projeto Agatha)",
+    "url": "https://projetoagathaedu.com.br/questoes-enem/matematica/razao-proporcao-e-porcentagem-2019-ppl.php",
+    "tipo": "apostila",
+    "trecho": "dica",
+    "credito": "Projeto Agatha"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "razões e proporções",
+    "subtopico": "Regra de três: unidades de álcool por volume de bebida"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos de estatística e probabilidade",
+    "topico": "representação e análise de dados",
+    "subtopico": "Leitura de infográfico e tabela de faixas de risco"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** usar proporção e interpretar uma faixa (limite máximo) num infográfico.\n\n**O que facilita:** os dados do vinho estão explícitos.\n\n**O que dificulta:** ajustar de 200 mL para 300 mL e arredondar **para baixo** (9,7 → 9). Conferi em Python: 15/3,6 = 4,2 (B); 35/2,4 = 14,6 (E).\n\n**Dados do INEP:** H25 (resolver problema com dados apresentados em tabelas ou gráficos); sem nível de dificuldade divulgado.",
+   "em_sala": "Leve rótulos de bebidas com teor alcoólico e peça que a turma calcule as unidades de álcool de uma lata de cerveja e de uma dose de destilado.",
+   "atualidades": "Estudos recentes reduziram o limite considerado seguro para o consumo de álcool; a OMS afirma que não há nível de consumo totalmente sem risco.",
+   "recursos": [
+    {
+     "titulo": "Questão 136 do ENEM 2019 PPL, caderno azul (dia 2): resolução comentada (Plataforma Assaad)",
+     "url": "https://plataformaassaad.com.br/?p=22137",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Questão 136 do ENEM 2019 PPL com comentários de estudantes (Qconcursos)",
+     "url": "https://www.qconcursos.com/questoes-do-enem/questoes/a0b2f667-b7",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Razão, proporção e porcentagem: ENEM PPL 2019 (Projeto Agatha)",
+     "url": "https://projetoagathaedu.com.br/questoes-enem/matematica/razao-proporcao-e-porcentagem-2019-ppl.php",
+     "tipo": "apostila"
+    },
+    {
+     "titulo": "Limite considerado como consumo moderado de álcool cai no mundo (Revista Pesquisa FAPESP)",
+     "url": "https://revistapesquisa.fapesp.br/limite-considerado-como-consumo-moderado-de-alcool-cai-no-mundo/",
+     "tipo": "artigo"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://plataformaassaad.com.br/?p=22137",
+   "https://www.qconcursos.com/questoes-do-enem/questoes/a0b2f667-b7"
+  ]
+ },
+ "137": {
+  "enunciado": "Caixas (comprimento × largura × altura, em cm): **1**: 12 × 12 × 13; **2**: 23 × 20 × 25; **3**: 25 × 25 × 25; **4**: 26 × 25 × 24; **5**: 23 × 26 × 26. Deve-se embalar uma **esfera de raio 11 cm** na caixa que a comporte e tenha a **menor área total**.\n\nA pergunta: qual modelo escolher?",
+  "correta": "**1. Caber:** a esfera tem diâmetro **22 cm**; todas as dimensões da caixa devem ser ≥ 22 cm. Eliminam-se a caixa 1 (12 cm) e a caixa 2 (largura 20 cm).\n\n**2. Área total** (2·(ab + ac + bc)):\n- Caixa 3: 2·(625 + 625 + 625) = **3 750 cm²**\n- Caixa 4: 2·(650 + 624 + 600) = **3 748 cm²**\n- Caixa 5: 2·(598 + 598 + 676) = **3 744 cm²**\n\nMenor área: **caixa 5**. Resposta **E**.",
+  "distratores": {
+   "A": "A caixa 1 tem a menor área (2·(144 + 156 + 156) = 912 cm²), mas é pequena demais (12 cm < 22 cm). Quem compara as dimensões com o **raio** (11 cm) em vez do diâmetro acha que ela serve e a escolhe (conferido).",
+   "B": "A caixa 2 tem largura de 20 cm, menor que o diâmetro de 22 cm, então a esfera não cabe. Quem só descarta a caixa 1 (por ser claramente pequena) e não confere a largura da 2 a escolhe, pois é a de menor área entre as demais (3 070 cm², conferido).",
+   "C": "O cubo de 25 cm (3 750 cm²) parece a escolha \"natural\" para uma esfera, mas tem área 6 cm² maior que a caixa 5.",
+   "D": "A caixa 4 (3 748 cm²) perde para a 5 por apenas 4 cm²; exige fazer as contas com cuidado."
+  },
+  "dica": "Primeiro descarte as que não comportam o **diâmetro** (22 cm). Depois calcule a área total das restantes.",
+  "recursos": [
+   {
+    "titulo": "Questão 137 do ENEM 2019 PPL, caderno azul (dia 2): resolução comentada (Plataforma Assaad)",
+    "url": "https://plataformaassaad.com.br/?p=22142",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Plataforma Assaad"
+   },
+   {
+    "titulo": "Questão 137 do ENEM 2019 PPL com comentários de estudantes (Qconcursos)",
+    "url": "https://www.qconcursos.com/questoes-do-enem/questoes/a0b764c2-b7",
+    "tipo": "comentario",
+    "trecho": "analise",
+    "credito": "Qconcursos"
+   },
+   {
+    "titulo": "Geometria: questões do ENEM PPL 2019 (Projeto Agatha)",
+    "url": "https://projetoagathaedu.com.br/questoes-enem/matematica/geometria-2019-ppl.php",
+    "tipo": "apostila",
+    "trecho": "dica",
+    "credito": "Projeto Agatha"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos geométricos",
+    "topico": "comprimentos, áreas e volumes",
+    "subtopico": "Área total de paralelepípedos"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos geométricos",
+    "topico": "características das figuras geométricas planas e espaciais",
+    "subtopico": "Esfera inscrita: diâmetro como dimensão mínima da caixa"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** aplicar uma restrição (caber) e otimizar uma grandeza (área).\n\n**O que facilita:** as contas de área são diretas.\n\n**O que dificulta:** usar o diâmetro, e não o raio, e comparar áreas muito próximas (3 744, 3 748 e 3 750). Conferi as áreas em Python.\n\n**Dados do INEP:** H9 (utilizar conhecimentos geométricos de espaço e forma na seleção de argumentos propostos como solução de problemas do cotidiano); sem nível de dificuldade divulgado.",
+   "em_sala": "Leve caixas de tamanhos diferentes e uma bola; peça que os alunos meçam, calculem a área de papelão e verifiquem na prática qual serve.",
+   "atualidades": "Empresas de comércio eletrônico usam algoritmos para escolher a menor caixa possível, economizando papelão e frete.",
+   "recursos": [
+    {
+     "titulo": "Questão 137 do ENEM 2019 PPL, caderno azul (dia 2): resolução comentada (Plataforma Assaad)",
+     "url": "https://plataformaassaad.com.br/?p=22142",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Questão 137 do ENEM 2019 PPL com comentários de estudantes (Qconcursos)",
+     "url": "https://www.qconcursos.com/questoes-do-enem/questoes/a0b764c2-b7",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Geometria: questões do ENEM PPL 2019 (Projeto Agatha)",
+     "url": "https://projetoagathaedu.com.br/questoes-enem/matematica/geometria-2019-ppl.php",
+     "tipo": "apostila"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://plataformaassaad.com.br/?p=22142",
+   "https://www.qconcursos.com/questoes-do-enem/questoes/a0b764c2-b7"
+  ]
+ },
+ "138": {
+  "enunciado": "Uma formiga vai do ponto **X** (lado de fora de um copo cilíndrico) até um grão de açúcar em **V** (lado de dentro), pelo caminho **XYZWV**: sobe de X até a borda em Y (XY perpendicular à borda), anda pela borda até Z, desce por dentro até W (ZW perpendicular à borda) e vai de W a V pelo caminho **mais curto**. X, W e V estão à mesma distância da borda; X e V são diametralmente opostos. O copo é cortado no segmento PQ e planificado.\n\nA pergunta: como fica o trajeto na planificação da superfície lateral?",
+  "correta": "**1. Forma da planificação:** a superfície lateral de um cilindro reto se planifica num **retângulo** (altura × comprimento da circunferência). Isso elimina as figuras com bordas curvas (B, D e E).\n\n**2. Trajeto:** XY e ZW são segmentos **verticais** até a **borda superior**; YZ fica **sobre a borda**. W e V estão à mesma altura, e o caminho mais curto entre eles na superfície é, no retângulo, um **segmento horizontal**.\n\nA figura **A** mostra retângulo, X abaixo de Y na borda de cima, Z na borda, W abaixo de Z e WV horizontal. Resposta **A**.",
+  "distratores": {
+   "B": "A planificação está com bordas curvas (não é retângulo), e o trecho WV aparece curvo, o que não é o menor caminho no plano.",
+   "C": "O retângulo está certo, mas o trajeto foi desenhado como se Y e Z estivessem na borda de **baixo** (figura de cabeça para baixo e espelhada); a borda do copo é a de cima.",
+   "D": "Bordas curvas: a superfície lateral do cilindro não vira um setor ou figura curva, vira um retângulo; WV também aparece curvo.",
+   "E": "Bordas curvas e trajeto invertido (pontos na borda de baixo)."
+  },
+  "dica": "A lateral de um cilindro, aberta, vira que figura? E o caminho mais curto entre dois pontos na mesma altura, no plano, é...?",
+  "recursos": [
+   {
+    "titulo": "Questão 138 do ENEM 2019 PPL, caderno azul (dia 2): resolução comentada (Plataforma Assaad)",
+    "url": "https://plataformaassaad.com.br/?p=22146",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Plataforma Assaad"
+   },
+   {
+    "titulo": "Questão 138 do ENEM 2019 PPL com comentários de estudantes (Qconcursos)",
+    "url": "https://www.qconcursos.com/questoes-do-enem/questoes/a07fc4a4-b7",
+    "tipo": "comentario",
+    "trecho": "analise",
+    "credito": "Qconcursos"
+   },
+   {
+    "titulo": "Planificação de sólidos geométricos: questões do ENEM resolvidas (Projeto Agatha)",
+    "url": "https://projetoagathaedu.com.br/questoes-enem/resolucao-matematica-2/espacial/planificacao-de-solidos.php",
+    "tipo": "apostila",
+    "trecho": "dica",
+    "credito": "Projeto Agatha"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos geométricos",
+    "topico": "características das figuras geométricas planas e espaciais",
+    "subtopico": "Planificação da superfície lateral do cilindro"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos geométricos",
+    "topico": "posições de retas",
+    "subtopico": "Menor caminho sobre a superfície cilíndrica (segmento na planificação)"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** visualizar a planificação de um cilindro e transportar um trajeto para ela.\n\n**O que facilita:** três alternativas têm bordas curvas e caem de imediato.\n\n**O que dificulta:** a orientação (borda de cima × de baixo) separa A de C. Conferi pela imagem por dois critérios: a forma (retângulo) e a posição relativa dos pontos.\n\n**Dados do INEP:** H6 (interpretar a localização e a movimentação de pessoas/objetos no espaço tridimensional e sua representação no espaço bidimensional); sem nível de dificuldade divulgado.",
+   "em_sala": "Recorte um rolo de papel-toalha, desenhe o caminho da formiga antes de cortar e depois abra para ver o retângulo com o trajeto.",
+   "atualidades": "Problemas de menor caminho em superfícies aparecem em logística e em jogos; a planificação transforma um problema 3D num problema plano.",
+   "recursos": [
+    {
+     "titulo": "Questão 138 do ENEM 2019 PPL, caderno azul (dia 2): resolução comentada (Plataforma Assaad)",
+     "url": "https://plataformaassaad.com.br/?p=22146",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Questão 138 do ENEM 2019 PPL com comentários de estudantes (Qconcursos)",
+     "url": "https://www.qconcursos.com/questoes-do-enem/questoes/a07fc4a4-b7",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Planificação de sólidos geométricos: questões do ENEM resolvidas (Projeto Agatha)",
+     "url": "https://projetoagathaedu.com.br/questoes-enem/resolucao-matematica-2/espacial/planificacao-de-solidos.php",
+     "tipo": "apostila"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://plataformaassaad.com.br/?p=22146",
+   "https://www.qconcursos.com/questoes-do-enem/questoes/a07fc4a4-b7"
+  ]
+ },
+ "139": {
+  "enunciado": "Cinco pilastras cilíndricas de **raio 10 cm** serão revestidas, cada uma, com **6 faixas pretas e 5 brancas** (cada faixa dá uma volta completa). As lojas vendem só **peças inteiras**:\n- I: 3 m, R$ 11\n- II: 7 m, R$ 19\n- III: 10 m, R$ 33\n- IV: 14 m, R$ 37\n- V: 22 m, R$ 61\n\nUse π = 3. A pergunta: em que loja a compra sai mais barata?",
+  "correta": "**1. Uma faixa:** 2·π·r = 2 × 3 × 10 = **60 cm = 0,6 m**.\n\n**2. Total:** pretas 6 × 5 = 30 faixas (**18 m**); brancas 5 × 5 = 25 faixas (**15 m**). Cada cor exige peças próprias.\n\n**3. Custo por loja** (peças por cor, arredondando para cima):\n- I (3 m): pretas 6 + brancas 5 = 11 peças → **R$ 121**\n- II (7 m): 3 + 3 = 6 peças → **R$ 114**\n- III (10 m): 2 + 2 = 4 peças → **R$ 132**\n- IV (14 m): 2 + 2 = 4 peças → **R$ 148**\n- V (22 m): 1 + 1 = 2 peças → **R$ 122**\n\nMais barata: **loja II**. Resposta **B**.",
+  "distratores": {
+   "A": "A loja I tem a peça mais barata (R$ 11), mas exige 11 peças: R$ 121.",
+   "C": "A loja III custa R$ 132: sobra muito material (20 m comprados para 18 m de preto e outros 20 m para 15 m de branco).",
+   "D": "A loja IV tem o **menor preço por metro** (37 ÷ 14 ≈ R$ 2,64/m), mas, com peças inteiras, a compra sai R$ 148 (conferido). É a armadilha de quem compara só o preço por metro.",
+   "E": "A loja V exige o menor número de peças (2), mas custa R$ 122, R$ 8 a mais que a II."
+  },
+  "dica": "Calcule quantos metros de **cada cor** são necessários e, em cada loja, quantas peças inteiras é preciso comprar.",
+  "recursos": [
+   {
+    "titulo": "Questão 139 do ENEM 2019 PPL, caderno azul (dia 2): resolução comentada (Plataforma Assaad)",
+    "url": "https://plataformaassaad.com.br/?p=22154",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Plataforma Assaad"
+   },
+   {
+    "titulo": "Questão 139 do ENEM 2019 PPL com comentários de estudantes (Qconcursos)",
+    "url": "https://www.qconcursos.com/questoes-do-enem/questoes/a0a76221-b7",
+    "tipo": "comentario",
+    "trecho": "analise",
+    "credito": "Qconcursos"
+   },
+   {
+    "titulo": "Geometria: questões do ENEM PPL 2019 (Projeto Agatha)",
+    "url": "https://projetoagathaedu.com.br/questoes-enem/matematica/geometria-2019-ppl.php",
+    "tipo": "apostila",
+    "trecho": "dica",
+    "credito": "Projeto Agatha"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos geométricos",
+    "topico": "circunferências",
+    "subtopico": "Comprimento da circunferência de uma pilastra"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "operações em conjuntos numéricos (naturais, inteiros, racionais e reais)",
+    "subtopico": "Arredondamento para peças inteiras e comparação de custos"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** combinar comprimento da circunferência com arredondamento para cima e comparação de custos.\n\n**O que facilita:** π = 3 deixa a faixa em 60 cm.\n\n**O que dificulta:** tratar as cores separadamente e não decidir pelo preço por metro (D). Conferi todos os custos em Python, por cor e também comprando cores juntas (a loja II continua a mais barata).\n\n**Dados do INEP:** H9 (utilizar conhecimentos geométricos de espaço e forma na seleção de argumentos propostos como solução de problemas do cotidiano); sem nível de dificuldade divulgado.",
+   "em_sala": "Peça que os alunos meçam o contorno de uma lata com barbante e calculem quantas voltas cabem num rolo de fita de 1 m.",
+   "atualidades": "Comparar o preço por unidade é útil, mas, quando só se vendem embalagens inteiras, o custo real depende da sobra; o mesmo vale para pisos, azulejos e tecidos.",
+   "recursos": [
+    {
+     "titulo": "Questão 139 do ENEM 2019 PPL, caderno azul (dia 2): resolução comentada (Plataforma Assaad)",
+     "url": "https://plataformaassaad.com.br/?p=22154",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Questão 139 do ENEM 2019 PPL com comentários de estudantes (Qconcursos)",
+     "url": "https://www.qconcursos.com/questoes-do-enem/questoes/a0a76221-b7",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Geometria: questões do ENEM PPL 2019 (Projeto Agatha)",
+     "url": "https://projetoagathaedu.com.br/questoes-enem/matematica/geometria-2019-ppl.php",
+     "tipo": "apostila"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://plataformaassaad.com.br/?p=22154",
+   "https://www.qconcursos.com/questoes-do-enem/questoes/a0a76221-b7"
+  ]
+ },
+ "140": {
+  "enunciado": "Um gráfico de setores mostra a participação das regiões na safra de 2012: **Centro-Oeste 38,3%**, **Sul 37,2%**, **Sudeste 11,4%**, Nordeste 10,4% e Norte 2,7%. As duas maiores produtoras (Centro-Oeste e Sul) devem produzir juntas **119,8 milhões de toneladas**.\n\nA pergunta: qual a produção estimada do **Sudeste**, em milhões de toneladas?",
+  "correta": "**1. Porcentagem das duas maiores:** 38,3% + 37,2% = **75,5%** ↔ 119,8 milhões de t.\n\n**2. Regra de três para o Sudeste:** 11,4% ↔ x → x = 119,8 × 11,4 ÷ 75,5 ≈ **18,1** milhões de t.\n\n(Outro caminho: total = 119,8 ÷ 0,755 ≈ 158,7 milhões de t; 11,4% disso ≈ 18,1.) Resposta **D**.",
+  "distratores": {
+   "A": "11,4 é a **porcentagem** do Sudeste, não a produção em toneladas.",
+   "B": "13,6 ≈ 13,66 = 11,4% de 119,8: aplica a porcentagem sobre a produção das duas regiões, como se 119,8 fosse o total do país (conferido).",
+   "C": "15,7 ≈ 119,8 × 11,4 ÷ 86,9: sai de dividir por 86,9% (Sul + Centro-Oeste + Sudeste) em vez de 75,5% (conferido o número; é uma possível origem).",
+   "E": "35,6 não reproduzi por nenhum erro comum testado; seria 22,4% do total estimado (158,7), quase o dobro da fatia de 11,4% do Sudeste."
+  },
+  "dica": "119,8 milhões correspondem a quantos por cento do total? Use essa correspondência numa regra de três.",
+  "recursos": [
+   {
+    "titulo": "Questão 140 do ENEM 2019 PPL, caderno azul (dia 2): resolução comentada (Plataforma Assaad)",
+    "url": "https://plataformaassaad.com.br/?p=22162",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Plataforma Assaad"
+   },
+   {
+    "titulo": "Questão 140 do ENEM 2019 PPL com comentários de estudantes (Qconcursos)",
+    "url": "https://www.qconcursos.com/questoes-do-enem/questoes/a0aac665-b7",
+    "tipo": "comentario",
+    "trecho": "analise",
+    "credito": "Qconcursos"
+   },
+   {
+    "titulo": "Questão 176 do ENEM 2017, 2ª aplicação: questão parecida sobre a safra de 2012 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2017-segunda-aplicacao/segundo-dia/estimativas-ibge-para-safra-nacional-de-cereais-leguminosas-e-oleaginosas-em-2012-apontavam/",
+    "tipo": "comentario",
+    "trecho": "C",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "porcentagem e juros",
+    "subtopico": "Porcentagem de um total desconhecido a partir de uma parte"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos de estatística e probabilidade",
+    "topico": "representação e análise de dados",
+    "subtopico": "Gráfico de setores da safra por região"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** usar porcentagens de um gráfico de setores para achar um valor absoluto.\n\n**O que facilita:** é uma regra de três.\n\n**O que dificulta:** perceber que 119,8 não é o total do país, só 75,5% dele (B é a armadilha). **Divergência publicada:** a resolução da Plataforma Assaad chega a 18,1, mas indica a letra E; numa questão quase igual do ENEM 2017 (2ª aplicação), 18,1 era de fato a letra E; neste caderno, 18,1 é a letra **D**, que é o gabarito oficial. Conferi em Python os valores de B e C; E (35,6) sem origem reproduzida.\n\n**Dados do INEP:** H25 (resolver problema com dados apresentados em tabelas ou gráficos); sem nível de dificuldade divulgado.",
+   "em_sala": "Peça que a turma busque a safra mais recente no IBGE (LSPA) e refaça o gráfico de setores por região, comparando com 2012.",
+   "atualidades": "A safra brasileira de grãos passou de 300 milhões de toneladas na década de 2020; o Centro-Oeste continua sendo a maior região produtora.",
+   "recursos": [
+    {
+     "titulo": "Questão 140 do ENEM 2019 PPL, caderno azul (dia 2): resolução comentada (Plataforma Assaad)",
+     "url": "https://plataformaassaad.com.br/?p=22162",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Questão 140 do ENEM 2019 PPL com comentários de estudantes (Qconcursos)",
+     "url": "https://www.qconcursos.com/questoes-do-enem/questoes/a0aac665-b7",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Questão 176 do ENEM 2017, 2ª aplicação: questão parecida sobre a safra de 2012 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2017-segunda-aplicacao/segundo-dia/estimativas-ibge-para-safra-nacional-de-cereais-leguminosas-e-oleaginosas-em-2012-apontavam/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://plataformaassaad.com.br/?p=22162",
+   "https://www.qconcursos.com/questoes-do-enem/questoes/a0aac665-b7",
+   "https://descomplica.com.br/gabarito-enem/questoes/2017-segunda-aplicacao/segundo-dia/estimativas-ibge-para-safra-nacional-de-cereais-leguminosas-e-oleaginosas-em-2012-apontavam/"
+  ]
  }
 }
