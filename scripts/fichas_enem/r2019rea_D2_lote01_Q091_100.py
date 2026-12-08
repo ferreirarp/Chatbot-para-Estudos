@@ -1,0 +1,202 @@
+#!/usr/bin/env python3
+"""ENEM 2019, reaplicação/PPL, 2º dia (caderno 7, azul): fichas das questões 91 a 100."""
+from base import cl, mc, novo, rec, recp, salvar
+from r2019rea_D2_comum import inep
+
+PROVA = "2019_reaplicacao_D2_CD7"
+BIO, QUI, FIS, MAT = "Biologia", "Química", "Física", "Matemática"
+
+# páginas da Plataforma Assaad que apareceram nas buscas desta sessão para cada questão (ENEM 2019 PPL)
+ASS = {
+    91: "https://plataformaassaad.com.br/?p=21335",
+    92: "https://plataformaassaad.com.br/questao-92-caderno-azul-enem-2019-ppl/",
+    93: "https://plataformaassaad.com.br/?p=21345",
+    94: "https://plataformaassaad.com.br/?p=21350",
+    95: "https://plataformaassaad.com.br/?p=21353",
+    96: "https://plataformaassaad.com.br/?p=21358",
+    97: "https://plataformaassaad.com.br/?p=21361",
+    98: "https://plataformaassaad.com.br/?p=21365",
+    99: "https://plataformaassaad.com.br/?p=21371",
+    100: "https://plataformaassaad.com.br/?p=21378",
+}
+for n, u in ASS.items():
+    novo(f"ass{n}", f"Questão {n} do ENEM 2019 PPL, caderno azul (dia 2): resolução comentada (Plataforma Assaad)", u, "comentario")
+
+novo("ag91", "ENEM PPL 2019: curling e força de atrito (resolução do Projeto Agatha)",
+     "https://projetoagathaedu.com.br/resolucao-fisica-1/forca-de-atrito/01-enem-ppl-2019-o-curling-e-um-dos-esportes-de-inverno-mais-antigos-e-tradicionais-no-jogo-dois-times-com.php", "comentario")
+novo("ag_qui19ppl", "Química: questões do ENEM PPL 2019 resolvidas (Projeto Agatha)",
+     "https://projetoagathaedu.com.br/questoes-enem/quimica/por-ano/2019-2.php", "apostila")
+QC = {95: "https://www.qconcursos.com/questoes-do-enem/questoes/9fd18694-b7",
+      99: "https://www.qconcursos.com/questoes-do-enem/questoes/9fed6947-b7"}
+for n, u in QC.items():
+    novo(f"qc{n}", f"Questão {n} do ENEM 2019 PPL com comentários de estudantes (Qconcursos)", u, "comentario")
+
+
+def fontes(n, *extra):
+    return tuple(d[n] for d in (ASS, QC) if n in d) + extra
+
+
+F = {
+    "91": mc(
+        "No **curling**, pedras de granito deslizam sobre o gelo e membros da equipe **varrem o gelo à frente da pedra**, sem tocá-la. Com a varrição, a pedra **desacelera menos** do que sem ela.\n\nA pergunta: que força os varredores diminuem?",
+        "Numa pista horizontal, a única força relevante contra o movimento da pedra é o **atrito cinético** com o gelo (o ar quase não influi numa pedra pesada e lenta). Pela 2ª lei de Newton, a desaceleração é a = F_at/m = μ·g.\n\nAo varrer, os atletas aquecem levemente o gelo e formam uma fina película de água que lubrifica o caminho: o **coeficiente de atrito** diminui, a força de atrito diminui e a desaceleração também. Resposta **B**.",
+        {"A": "Não existe \"força motriz\" depois do lançamento: ninguém empurra a pedra, e os varredores nem a tocam.",
+         "C": "A pista é **nivelada** (o texto diz isso): o peso é vertical e não tem componente paralela ao movimento.",
+         "D": "A pedra é pesada e lenta; o arrasto do ar é desprezível. E varrer o gelo não muda o ar à frente da pedra de modo relevante.",
+         "E": "A normal equilibra o peso na pista horizontal; varrer o gelo não muda o peso da pedra, então a normal fica igual. O que muda é o **coeficiente** de atrito."},
+        "Depois que a pedra é solta, só o gelo \"segura\" a pedra. O que a vassoura muda no gelo?",
+        [rec("ass91", "correta", "Plataforma Assaad"), rec("ag91", "analise", "Projeto Agatha")],
+        [cl(FIS, "O movimento, o equilíbrio e a descoberta de leis físicas", "Força de atrito, força peso, força normal de contato e tração", "Redução do coeficiente de atrito cinético no curling"),
+         cl(FIS, "O movimento, o equilíbrio e a descoberta de leis físicas", "Leis de Newton", "Desaceleração causada pelo atrito (a = μg)")],
+        "**Objetivo:** identificar a força responsável pela desaceleração e como a varrição a altera.\n\n**O que facilita:** o texto diz que a pista é nivelada (elimina C) e que os varredores não tocam a pedra (elimina A).\n\n**O que dificulta:** distinguir a força normal (que não muda) do coeficiente de atrito (que muda); quem pensa \"atrito = normal\" pode marcar E.\n\n" + inep(91),
+        "Faça deslizar uma moeda sobre uma mesa seca e depois sobre uma mesa com uma película de água ou talco; meça a distância percorrida com o mesmo impulso.",
+        "O curling é esporte olímpico de inverno; estudos de física do esporte mostram que a varrição pode aumentar em alguns metros o alcance da pedra.",
+        recp("ass91", "ag91"),
+        fontes(91, "https://projetoagathaedu.com.br/resolucao-fisica-1/forca-de-atrito/01-enem-ppl-2019-o-curling-e-um-dos-esportes-de-inverno-mais-antigos-e-tradicionais-no-jogo-dois-times-com.php")),
+    "92": mc(
+        "Uma dieta balanceada deve ter uma fonte de **carboidrato**, uma de **ácido graxo insaturado** e uma de **proteína**. O quadro traz cinco dietas:\n- 1: azeite de oliva / peixes / carne de aves\n- 2: carne de aves / mel / nozes\n- 3: nozes / peixes / mel\n- 4: mel / azeite de oliva / carne de aves\n- 5: mel / carne de boi / azeite de oliva\n\nA pergunta: qual dieta relaciona corretamente as três fontes?",
+        "Basta conferir cada coluna:\n- **Mel** é praticamente só açúcar (glicose e frutose): fonte de **carboidrato**.\n- **Azeite de oliva** é rico em ácido oleico, um **ácido graxo insaturado**.\n- **Carne de aves** é fonte de **proteína**.\n\nSó a **dieta 4** acerta as três. Resposta **D**.",
+        {"A": "Dieta 1: azeite não é carboidrato (é gordura); peixes são principalmente proteína (embora alguns tenham ômega-3, não é o melhor exemplo de fonte de gordura).",
+         "B": "Dieta 2: carne de aves não é carboidrato e mel não é gordura.",
+         "C": "Dieta 3: nozes são ricas em gordura, não em carboidrato; mel não é proteína.",
+         "E": "Dieta 5: carne de boi tem gordura predominantemente **saturada** e é sobretudo proteína; azeite não é proteína."},
+        "Pense no nutriente que **predomina** em cada alimento: doce, óleo ou carne?",
+        [rec("ass92", "correta", "Plataforma Assaad")],
+        [cl(BIO, "Moléculas, células e tecidos", "Aspectos bioquímicos das estruturas celulares", "Fontes alimentares de carboidratos, lipídios insaturados e proteínas"),
+         cl(BIO, "Qualidade de vida das populações humanas", "Exercícios físicos e vida saudável", "Dieta balanceada")],
+        "**Objetivo:** reconhecer o nutriente predominante em alimentos comuns.\n\n**O que facilita:** os alimentos são do dia a dia e a dieta 4 é a única coerente nas três colunas.\n\n**O que dificulta:** quase nada; o cuidado é não aceitar peixe ou nozes como fonte principal do nutriente errado.\n\n" + inep(92),
+        "Leve rótulos (mel, azeite, peito de frango, nozes) e peça que a turma identifique o nutriente predominante na tabela nutricional de cada um.",
+        "A nova rotulagem nutricional da Anvisa, com a lupa frontal para açúcar, gordura saturada e sódio, ajuda a identificar o perfil dos alimentos.",
+        recp("ass92", "anvisa_rotulagem"),
+        fontes(92)),
+    "93": mc(
+        "Num ninho de falcão, só **um filhote** tem a coloração típica de **ambos os pais**. A figura mostra as bandas de DNA (alelos) nos lócus 1 e 2:\n- Macho: lócus 1 = B; lócus 2 = E e G\n- Fêmea: lócus 1 = C; lócus 2 = G\n- Filhote 1: B e C; E e G\n- Filhote 2: B; E\n- Filhote 3: B e C; G e H\n- Filhote 4: B e D; G\n- Filhote 5: B e C; E\n\nA pergunta: qual filhote tem a coloração típica dos pais?",
+        "Cada filhote recebe **um alelo de cada pai** em cada lócus.\n\n- O macho é **BB** (uma banda só = homozigoto) e **EG**; a fêmea é **CC** e **GG**.\n- Logo, todo filhote verdadeiro do casal deve ser **BC** no lócus 1 e ter **G** (da mãe) no lócus 2, com E ou G do pai.\n\nSó o **filhote 1** (BC; EG) combina alelos dos dois pais nos dois lócus. Resposta **A**.",
+        {"B": "Filhote 2: sem o alelo C no lócus 1 e sem o G no lócus 2; não recebeu nada da fêmea.",
+         "C": "Filhote 3: tem o alelo **H**, que nenhum dos pais tem; não é filho do macho.",
+         "D": "Filhote 4: tem o alelo **D**, ausente nos dois pais.",
+         "E": "Filhote 5: no lócus 2 só tem E; deveria ter G, porque a mãe só pode passar G."},
+        "Uma banda = homozigoto; duas bandas = heterozigoto. Cada filhote precisa de **uma banda vinda de cada pai**.",
+        [rec("ass93", "correta", "Plataforma Assaad")],
+        [cl(BIO, "Moléculas, células e tecidos", "Aplicações de tecnologias relacionadas ao DNA a investigações científicas, determinação da paternidade, investigação criminal e identificação de indivíduos", "Perfil de bandas em gel e parentesco em aves"),
+         cl(BIO, "Hereditariedade e diversidade da vida", "Princípios básicos que regem a transmissão de características hereditárias", "Herança de um alelo de cada genitor por lócus")],
+        "**Objetivo:** interpretar um gel de DNA para identificar a prole biológica de um casal.\n\n**O que facilita:** os alelos H e D eliminam de cara os filhotes 3 e 4.\n\n**O que dificulta:** perceber que uma banda só indica homozigose (a fêmea é CC e GG), o que elimina os filhotes 2 e 5. O texto se baseia num artigo sobre sistemas de acasalamento: em aves, ninhadas com filhotes de outros pais são comuns.\n\n" + inep(93),
+        "Monte com tiras de papel um \"gel\" de uma família fictícia e peça que os alunos descubram qual criança não é filha biológica de um dos pais.",
+        "Testes de DNA semelhantes são usados em investigações de paternidade e no combate ao tráfico de animais silvestres.",
+        recp("ass93"),
+        fontes(93)),
+    "94": mc(
+        "O cobre das moedas, no ar úmido com CO₂, oxida e forma o **zinabre** (Cu₂(OH)₂CO₃), tóxico. Para evitar isso, faz-se uma **liga** do cobre com outro metal.\n\nA pergunta: que propriedade esse outro metal deve ter, em relação ao cobre?",
+        "Para o cobre não oxidar, outro metal deve **oxidar no lugar dele**: um **metal de sacrifício**. Ele precisa perder elétrons com mais facilidade que o cobre, isto é, ter **maior potencial de oxidação**, o que é o mesmo que **menor potencial de redução**.\n\nExemplos: zinco (E° = −0,76 V) ou alumínio (−1,66 V), ambos abaixo do cobre (+0,34 V). Resposta **C**.",
+        {"A": "Caráter ácido não é propriedade usada para comparar metais quanto à corrosão; metais formam óxidos básicos ou anfóteros.",
+         "B": "Número de oxidação maior não indica facilidade de oxidar; o que importa é o potencial de eletrodo.",
+         "D": "É o contrário: o metal de sacrifício precisa ser **mais** reativo que o cobre para oxidar primeiro.",
+         "E": "O número de elétrons de valência sozinho não decide qual metal oxida primeiro; o critério quantitativo é o potencial de redução."},
+        "Quem oxida primeiro protege o outro. Quem oxida mais fácil tem potencial de redução **maior ou menor**?",
+        [rec("ass94", "correta", "Plataforma Assaad"), rec("ag_qui19ppl", "dica", "Projeto Agatha")],
+        [cl(QUI, "Transformações Químicas e Energia", "Potenciais padrão de redução", "Metal de sacrifício em liga com cobre"),
+         cl(QUI, "Materiais, suas propriedades e usos", "Metais e Ligas metálicas", "Ligas de cobre em moedas e corrosão (zinabre)")],
+        "**Objetivo:** aplicar o conceito de metal de sacrifício a ligas metálicas.\n\n**O que facilita:** a ideia de \"outro metal se oxida no lugar\".\n\n**O que dificulta:** traduzir \"oxidar mais fácil\" em \"menor potencial de redução\"; a alternativa D (\"menor capacidade de reação\") inverte a lógica e atrai quem pensa que o metal associado deve ser \"mais resistente\".\n\n" + inep(94),
+        "Compare moedas antigas de cobre com moedas atuais de aço revestido; discuta por que objetos de bronze ou cobre ficam esverdeados (ex.: Estátua da Liberdade).",
+        "As moedas brasileiras atuais usam aço revestido de cobre, bronze ou níquel; o tema liga custo de fabricação e durabilidade.",
+        recp("ass94", "ag_qui19ppl"),
+        fontes(94)),
+    "95": mc(
+        "Algumas **orquídeas** têm flores que **imitam vespas fêmeas**. Vespas machos tentam acasalar, encostam no pólen **sem prejuízo de suas atividades** e, sem conseguir acasalar, vão a outras flores e as polinizam.\n\nA pergunta: como classificar essa interação?",
+        "Pelo texto, a **orquídea ganha** (é polinizada) e a **vespa não ganha nem perde**: o texto afirma que o contato com o pólen ocorre \"sem prejuízo de suas atividades\" e a vespa não recebe alimento nem acasalamento.\n\nInteração em que um ganha e o outro fica neutro é **comensalismo**. Resposta **A** (gabarito oficial).",
+        {"B": "No amensalismo uma espécie é **prejudicada** e a outra fica neutra; aqui a orquídea é beneficiada.",
+         "C": "No mutualismo **as duas** ganham (ex.: abelha que recebe néctar). A vespa macho não recebe recompensa nenhuma, por isso não é mutualismo, mesmo sendo polinização.",
+         "D": "No parasitismo uma espécie vive à custa da outra, com prejuízo; o texto exclui o prejuízo da vespa.",
+         "E": "\"Simbiose\" é um termo amplo (convivência íntima e duradoura), não uma categoria que classifique ganho e perda; a relação descrita também não é permanente."},
+        "Monte a tabela: orquídea (+, 0 ou −)? Vespa (+, 0 ou −)? Use o que **o texto** diz sobre a vespa.",
+        [rec("ass95", "correta", "Plataforma Assaad"), rec("qc95", "C", "Qconcursos"), rec("polinizador", "dica")],
+        [cl(BIO, "Ecologia e ciências ambientais", "Interações entre os seres vivos", "Comensalismo: polinização por engodo sexual em orquídeas"),
+         cl(BIO, "Identidade dos seres vivos", "Funções vitais dos seres vivos e sua relação com a adaptação desses organismos a diferentes ambientes", "Mimetismo floral")],
+        "**Objetivo:** classificar uma relação ecológica pelos ganhos e perdas descritos no texto.\n\n**O que facilita:** a frase \"sem prejuízo de suas atividades\" define a vespa como neutra.\n\n**O que dificulta:** a associação automática \"polinização = mutualismo\" puxa para C; foi uma das questões mais difíceis da prova. Vale comentar que, na literatura, a polinização por engodo sexual é às vezes descrita como exploração (gasto de tempo e energia da vespa); a questão, porém, define a vespa como não prejudicada, e o gabarito oficial é A.\n\n" + inep(95),
+        "Mostre fotos de orquídeas do gênero *Ophrys* (que imitam insetos) e peça que a turma compare com a polinização por abelhas que recebem néctar.",
+        "A perda de polinizadores ameaça plantas com polinização muito especializada, como essas orquídeas.",
+        recp("ass95", "qc95", "polinizador", "mutualismo"),
+        fontes(95)),
+    "96": mc(
+        "Ao extrair petróleo, vêm junto componentes **mais densos**: água salgada, areia e argila, que devem ser removidos na **primeira etapa** do beneficiamento.\n\nA pergunta: qual é essa primeira etapa?",
+        "Petróleo e água salgada são **imiscíveis** e têm **densidades diferentes**; areia e argila são sólidos densos. Deixando a mistura em repouso, os componentes mais densos **descem** e o petróleo fica por cima: é a **decantação**. Resposta **A**.",
+        {"B": "Evaporação removeria a água, mas deixaria o sal, a areia e a argila no petróleo, e gastaria muita energia.",
+         "C": "A destilação (fracionada) é a etapa **seguinte**, que separa as frações do petróleo (gasolina, diesel etc.) pelo ponto de ebulição.",
+         "D": "Floculação aglutina partículas finas com coagulantes (comum no tratamento de água); não é a primeira etapa do petróleo.",
+         "E": "Filtração retém sólidos, mas não separa dois líquidos imiscíveis como petróleo e água salgada."},
+        "O texto dá a pista: os contaminantes são **mais densos**.",
+        [rec("ass96", "correta", "Plataforma Assaad"), rec("ag_qui19ppl", "dica", "Projeto Agatha")],
+        [cl(QUI, "Materiais, suas propriedades e usos", "Misturas: tipos e métodos de separação", "Decantação de água salgada e sedimentos do petróleo bruto"),
+         cl(QUI, "Energias Químicas no Cotidiano", "Petróleo, gás natural e carvão", "Etapas do beneficiamento do petróleo")],
+        "**Objetivo:** escolher o método de separação adequado pela diferença de densidade.\n\n**O que facilita:** o texto destaca \"componentes mais densos\".\n\n**O que dificulta:** quem lembra só da destilação fracionada do petróleo marca C; é preciso notar que a pergunta é sobre a **primeira** etapa.\n\n" + inep(96),
+        "Misture óleo, água com sal e areia num pote transparente e deixe em repouso; depois use um funil de decantação (ou seringa) para separar as camadas.",
+        "O pré-sal brasileiro produz petróleo com água de formação muito salgada, que é separada em plataformas antes do envio às refinarias.",
+        recp("ass96", "ag_qui19ppl"),
+        fontes(96)),
+    "97": mc(
+        "O **ácido ricinoleico**, obtido do óleo de mamona, tem nome oficial **ácido D-(−)-12-hidroxi-octadec-cis-9-enoico**.\n\nA pergunta: numa solução desse ácido, o **polarímetro** permite determinar o ângulo de quê?",
+        "O polarímetro mede quanto uma substância **opticamente ativa** (com carbono quiral) **gira o plano da luz polarizada**. O ácido ricinoleico tem um carbono quiral (C12, ligado ao OH).\n\nO sinal no nome indica o sentido do giro: **(−) = levógiro** (para a esquerda); (+) seria dextrógiro. Atenção: a letra **D** maiúscula indica a configuração relativa (comparação com o gliceraldeído), não o sentido do giro. Logo, o polarímetro mede o ângulo de **giro levógiro**. Resposta **D**.",
+        {"A": "Refração é o desvio da luz ao mudar de meio; é medida com refratômetro, não com polarímetro.",
+         "B": "Reflexão é o retorno da luz numa superfície; não tem relação com atividade óptica.",
+         "C": "Difração é o espalhamento ao passar por fendas ou obstáculos; não é o que o polarímetro mede.",
+         "E": "Armadilha: o \"D\" do nome não significa dextrógiro. O sinal (−) indica que o desvio é para a esquerda (levógiro)."},
+        "No nome, procure o **sinal entre parênteses**: (+) ou (−)?",
+        [rec("ass97", "correta", "Plataforma Assaad"), rec("ag_qui19ppl", "dica", "Projeto Agatha")],
+        [cl(QUI, "Compostos de Carbono", "Características gerais dos compostos orgânicos", "Isomeria óptica: atividade óptica e polarímetro"),
+         cl(QUI, "Compostos de Carbono", "Óleos e gorduras, sabões e detergentes sintéticos", "Ácido ricinoleico do óleo de mamona")],
+        "**Objetivo:** relacionar o polarímetro ao desvio da luz polarizada e interpretar o sinal (−) na nomenclatura.\n\n**O que facilita:** as alternativas A a C tratam de fenômenos que não envolvem luz polarizada.\n\n**O que dificulta:** separar a letra D (configuração) do sinal (−) (sentido do giro); quem confunde marca E.\n\n" + inep(97),
+        "Mostre com dois filtros polarizadores (óculos 3D de cinema ou lentes de câmera) como a luz polarizada é bloqueada; depois explique que soluções quirais giram esse plano.",
+        "O óleo de mamona, de que vem o ácido ricinoleico, é matéria-prima de bioplásticos e lubrificantes; o Brasil é um dos grandes produtores de mamona.",
+        recp("ass97", "ag_qui19ppl"),
+        fontes(97)),
+    "98": mc(
+        "O **2-BHA** é um fenol antioxidante. Sua cadeia é **aromática mononuclear** (um anel benzênico), com o grupo **terc-butil** na posição **orto** e o grupo **metóxi** na posição **para** (em relação ao OH).\n\nA pergunta: qual é a fórmula estrutural? (Cinco estruturas nas alternativas.)",
+        "Conferindo cada condição:\n- **Fenol**: OH ligado diretamente a um anel **aromático** (benzeno, com as três duplas alternadas).\n- **Terc-butil** = —C(CH₃)₃ (carbono ligado a três metilas), no carbono **vizinho** ao do OH (orto).\n- **Metóxi** = —OCH₃ (H₃CO—), no carbono **oposto** ao do OH (para).\n\nA estrutura **E** tem anel aromático, OH no topo, C(CH₃)₃ ao lado e H₃CO embaixo. Resposta **E**.",
+        {"A": "O grupo é —CH₂CH(CH₃)₂, o **isobutil**, não o terc-butil.",
+         "B": "O terc-butil está ligado ao carbono vizinho ao metóxi, ou seja, em posição **meta** em relação ao OH.",
+         "C": "Na posição para há —CH₂OH (hidroximetil), não o metóxi —OCH₃.",
+         "D": "O anel não é aromático: tem só duas duplas e carbonos saturados (é um ciclo-hexadieno), então nem é fenol."},
+        "Confira três coisas na ordem: anel aromático, C(CH₃)₃ **ao lado** do OH, OCH₃ **em frente** ao OH.",
+        [rec("ass98", "correta", "Plataforma Assaad"), rec("ag_qui19ppl", "dica", "Projeto Agatha")],
+        [cl(QUI, "Compostos de Carbono", "Estrutura e propriedades de compostos orgânicos oxigenados", "Fenol com substituintes orto (terc-butil) e para (metóxi)"),
+         cl(QUI, "Compostos de Carbono", "Características gerais dos compostos orgânicos", "Posições orto, meta e para; radicais isobutil e terc-butil")],
+        "**Objetivo:** traduzir nomenclatura (orto, para, terc-butil, metóxi) em estrutura.\n\n**O que facilita:** é uma questão de conferência item a item.\n\n**O que dificulta:** cada distrator erra **um** detalhe só (radical, posição, função ou aromaticidade), o que exige atenção. A resolução da Plataforma Assaad chega à letra E, embora um trecho do texto dela misture as posições; o gabarito oficial é E.\n\n" + inep(98),
+        "Dê aos alunos um anel desenhado e cartões com os grupos (OH, OCH₃, isobutil, terc-butil) para montar as cinco alternativas e achar o erro de cada uma.",
+        "BHA e BHT são aditivos antioxidantes comuns em alimentos industrializados; seu uso é regulado e debatido pela segurança em altas doses.",
+        recp("ass98", "ag_qui19ppl"),
+        fontes(98)),
+    "99": mc(
+        "Uma droga antitumoral foi testada sobre o **citoesqueleto**. A figura mostra:\n- **Célula não flagelada** (que se move por pseudópodes): após a droga, a velocidade cai a quase zero e a **superfície celular** fica alterada.\n- **Célula flagelada**: após a droga, a velocidade **não muda**, mas a superfície celular também fica alterada; o flagelo continua normal.\n\nA pergunta: sobre o que a droga age?",
+        "- O **córtex celular** (logo abaixo da membrana) e o movimento ameboide dependem de **filamentos de actina**. A droga alterou a superfície nas duas células e parou a célula que se move por pseudópodes: atinge a actina.\n- O **flagelo** eucarionte é feito de **microtúbulos**. Ele continuou funcionando (velocidade inalterada): os microtúbulos não foram afetados.\n\nA droga age sobre **filamentos de actina apenas**. Resposta **B**.",
+        {"A": "Se atingisse os microtúbulos, o flagelo pararia e a célula flagelada perderia velocidade, o que não ocorreu.",
+         "C": "Filamentos intermediários dão resistência mecânica; não comandam o deslocamento nem o córtex celular, e o experimento não mostra efeito sobre eles.",
+         "D": "Os microtúbulos foram poupados: o flagelo seguiu funcionando.",
+         "E": "Nada no experimento indica efeito sobre filamentos intermediários."},
+        "Flagelo = microtúbulos; córtex e pseudópodes = actina. Qual estrutura continuou funcionando?",
+        [rec("ass99", "correta", "Plataforma Assaad"), rec("qc99", "A", "Qconcursos")],
+        [cl(BIO, "Moléculas, células e tecidos", "Estrutura e fisiologia celular: membrana, citoplasma e núcleo", "Citoesqueleto: actina no córtex e microtúbulos no flagelo"),
+         cl(BIO, "Moléculas, células e tecidos", "Aplicações de biotecnologia na produção de alimentos, fármacos e componentes biológicos", "Drogas antitumorais que atuam no citoesqueleto")],
+        "**Objetivo:** interpretar um experimento para localizar o alvo de uma droga no citoesqueleto.\n\n**O que facilita:** o contraste entre a célula que para e a que continua nadando.\n\n**O que dificulta:** saber de que é feito cada componente; quem acha que o flagelo tem actina erra. Atenção: há comentários de estudantes na internet afirmando que o flagelo é de actina, o que é um engano: o flagelo eucarionte é feito de microtúbulos (e o bacteriano, de flagelina).\n\n" + inep(99),
+        "Mostre vídeos de amebas e de espermatozoides se movendo e peça que a turma associe cada movimento ao componente do citoesqueleto.",
+        "Vários quimioterápicos (como o paclitaxel e a vincristina) agem sobre o citoesqueleto, bloqueando a divisão de células tumorais.",
+        recp("ass99", "qc99"),
+        fontes(99)),
+    "100": mc(
+        "Uma **lente convergente circular** concentra a luz solar para gerar vapor e eletricidade. Deve alimentar um **chuveiro de 2 000 W**. A radiação solar é **1 000 W/m²** e a eficiência de conversão é **50%**. Use **√π = 1,8**.\n\nA pergunta: qual deve ser o raio da lente, em metro?",
+        "**1. Potência solar necessária:** com 50% de eficiência, a lente precisa captar 2 000 ÷ 0,5 = **4 000 W**.\n\n**2. Área:** 4 000 W ÷ 1 000 W/m² = **4 m²**.\n\n**3. Raio:** π·r² = 4 → r = 2/√π = 2/1,8 ≈ **1,11 m**. Resposta **E**.",
+        {"A": "0,28 = 0,5/1,8: sai de inverter a razão, fazendo π·r² = 1 000 × 0,5 ÷ 2 000 = 0,25 m² (conta conferida). Uma lente assim captaria só 250 W.",
+         "B": "0,32 m não reproduzi por nenhum erro comum testado (esquecer a eficiência, inverter a razão, usar a circunferência). Com esse raio a área é π·0,32² ≈ 0,33 m², que capta cerca de 330 W e gera uns 165 W: menos de 1/10 do necessário.",
+         "C": "0,40 ≈ 0,39 = √0,5/1,8: inverter a razão e ainda esquecer a eficiência (π·r² = 1 000 ÷ 2 000 = 0,5 m²) (conferido).",
+         "D": "0,80 ≈ 0,79 = √2/1,8: esquecer a eficiência de 50% (área de 2 m²) (conferido). A lente geraria só 1 000 W."},
+        "Primeiro descubra quanta potência solar a lente precisa **captar** (lembre os 50%), depois a área, depois o raio.",
+        [rec("ass100", "correta", "Plataforma Assaad")],
+        [cl(FIS, "Energia, trabalho e potência", "Conceituação de trabalho, energia e potência", "Intensidade solar, área de captação e rendimento"),
+         cl(MAT, "Conhecimentos geométricos", "comprimentos, áreas e volumes", "Área do círculo e raio a partir da área")],
+        "**Objetivo:** relacionar intensidade (W/m²), área e rendimento para dimensionar um coletor.\n\n**O que facilita:** os números são redondos (área de 4 m²).\n\n**O que dificulta:** aplicar a eficiência no sentido certo (dividir por 0,5, não multiplicar) e usar √π = 1,8. Conferi em Python: 2/1,8 = 1,111; esquecer a eficiência dá 0,786 (D); inverter a razão dá 0,278 (A) ou 0,393 (C). A alternativa B (0,32) não teve origem reproduzida.\n\n" + inep(100),
+        "Use uma lupa ao sol para mostrar a concentração de energia e meça o diâmetro; calcule a potência captada (I × área) e compare com a de aparelhos da casa.",
+        "Usinas heliotérmicas (energia solar concentrada) usam espelhos e lentes para gerar vapor; o Brasil estuda projetos desse tipo no semiárido.",
+        recp("ass100"),
+        fontes(100)),
+}
+
+salvar(PROVA, F)
