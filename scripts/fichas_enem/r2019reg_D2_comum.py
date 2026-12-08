@@ -52,8 +52,11 @@ SLUG = {
     140: "em-notacao-cientifica-o-diametro-interno-virus-influenza-em-mm-e",
     143: "qual-dessas-atividades-fisicas-proporcionam-o-maior-consumo-de-quilo-calorias-por-minuto",
     145: "o-valor-mais-proximo-da-medida-diametro-da-segunda-catraca-em-centimetro",
+    146: "em-qualis-desses-dias-os-avisos-foiram-emitidos-corretamente",
+    158: "em-uma-eventual-falta-de-agua-o-reservatorio-cheio-sera-suficiente-para-abastecer-o-condominio-por",
     164: "qual-menor-quantidade-de-caminhoes-utilizando-suas-capacidades-maximas-que-o-mestre",
     165: "expressao-relacionada-q-e-m-que-representa-concentracao-alcoolica-prejudicial-saude",
+    179: "sequencia-de-deslocamentos-pelos-comodos-conforme-o-consumo-de-energia-apresentado-no",
     122: "na-conversao-de-em-ii-o-sabonete-atuara-como-um",
     123: "ao-entrar-numa-cadeia-alimentar-da-qual-o-homem-faz-parte-em-qual-tecido-organismo-humano-o",
     124: "o-composto-representado-no-esquema-de-reacao-e-o",
@@ -306,7 +309,17 @@ def fontes(n, *extra):
     return tuple(out) + extra
 
 
+SEM_BUSCA = ("**Sem resolução específica consultada:** o limite de buscas da sessão acabou antes desta questão "
+             "(só a resolução geral do 2º dia do Curso Objetivo e o índice do Descomplica foram vistos nas buscas). "
+             "Por isso a resposta foi refeita por dois caminhos, descritos acima, e confere com o gabarito oficial.")
+
+
 def chaves(n):
     """Chaves de recurso de resolução da questão n (Descomplica e outras), para recp()."""
     ks = [f"desc{n}"] if n in SLUG else []
     return ks + [k for k, _t, _u in OUTRAS.get(n, [])]
+
+IDX = "https://descomplica.com.br/gabarito-enem/questoes/2019/segundo-dia"
+SO_TITULO = ("**Fonte:** a página desta questão no Descomplica apareceu nas buscas, mas sem trecho da resolução, e o limite "
+             "de buscas da sessão acabou em seguida. Por isso a resposta foi refeita por dois caminhos, descritos acima, "
+             "e confere com o gabarito oficial.")
