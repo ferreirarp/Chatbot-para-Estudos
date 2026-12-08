@@ -110,7 +110,7 @@ F = {
          "C": "A oposição não é entre amor e trabalho, e sim entre amor e dinheiro (a dívida).",
          "D": "Não há sentimentalismo nem caricatura do casamento; há cálculo financeiro."},
         "Separe a **fala do amigo** (1º parágrafo) do **comentário do narrador** (2º parágrafo). A crítica do narrador está no segundo.",
-        [rec(k41, "correta", "Plataforma Assaad"), rec("ag19r41", "C", "Projeto Agatha")],
+        [rec(k41, "correta", "Plataforma Assaad"), rec("ag19r41", "analise", "Projeto Agatha")],
         [cl(POR, LIT, PROCLIT, "Realismo: interesse financeiro acima do amor em Aluísio Azevedo"),
          cl(POR, LIT, "articulações entre os recursos expressivos e estruturais do texto literário e o processo social relacionado ao momento de sua produção", "Narrador realista que desmascara motivações")],
         "**Objetivo:** reconhecer a visão crítica do narrador realista.\n\n**O que facilita:** a oração \"não pelas consequências morais [...], mas pela obrigação [...] de satisfazer uma dívida\" deixa clara a motivação.\n\n**O que dificulta:** A confunde a voz do amigo com a do narrador.\n\n" + inep("H15", "mediana", 626),

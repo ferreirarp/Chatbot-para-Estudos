@@ -68,7 +68,30 @@ ASSAAD = {
     "30": "?p=21427", "31": "?p=21043", "32": "?p=21046", "33": "?p=21048", "34": "?p=21050", "35": "?p=21052",
     "36": "?p=21188", "37": "?p=21190", "38": "?p=21232", "39": "?p=21238", "40": "?p=21240",
     "41": "?p=21308", "42": "?p=21310", "43": "?p=21313", "44": "?p=21316", "45": "?p=21319",
+    "46": "?p=21321", "47": "?p=21323", "48": "?p=21326", "49": "?p=21330", "50": "?p=21332",
+    "51": "?p=21334", "52": "?p=21355", "53": "questao-53-caderno-azul-do-enem-ppl-2019/", "54": "?p=21368",
+    "55": "?p=21381",
 }
+
+# Resoluções do Projeto Agatha (URLs vistas em resultados de busca desta sessão)
+AGB = "https://projetoagathaedu.com.br/resolucao-questoes-enem/"
+AGATHA = {
+    "46": "filosofia/contemporanea/04-enem-ppl-2019-eis-o-ensinamento-de-minha-doutrina-viva-de-forma-a-ter-de-desejar-reviver-e-o-dever-pois.php",
+    "47": "sociologia/cidadania/04-enem-ppl-2019-a-linguagem-e-uma-grande-forca-de-socializacao-provavelmente-a-maior-que-existe-com-isso-nao.php",
+    "48": "historia/segundo-reinado/06-enem-ppl-2019-o-instituto-historico-e-geografico-brasileiro-ihgb-reuniu-historiadores.php",
+    "51": "historia/pre-historia/02-enem-ppl-2019-os-pesquisadores-que-trabalham-com-sociedades-indigenas-centram-sua-atencao-em-d.php",
+    "52": "filosofia/medieval/02-enem-2019-ppl-tomas-de-aquino-filosofo-cristao-que-viveu-no-seculo-xiii-afirma-a-lei-e-uma-regra-ou-um-preceito.php",
+    "53": "filosofia/moderna-1/04-enem-ppl-2019-os-textos-de-tolstoi-e-rousseau-retratam-ideais-da-existencia-humana-e-defendem-uma.php",
+    "54": "sociologia/cultura/04-enem-ppl-2019-lembro-a-proposito-uma-cerimonia-religiosa-a-que-assisti-na-noite-de-santo-antonio-de-1975.php",
+    "55": "sociologia/cultura-e-diversidade-cultural/03-enem-ppl-2019-o-frevo-e-uma-forma-de-expressao-musical-coreografica-e-poetica-enraizada-no-recife-e-em.php",
+}
+
+
+def ag(q, desc):
+    """Registra a resolução do Projeto Agatha da questão q e devolve (chave, url)."""
+    url = AGB + AGATHA[q]
+    novo("ag19r" + q, f"ENEM PPL 2019: {desc} (resolução, Projeto Agatha)", url, "comentario")
+    return "ag19r" + q, url
 
 INDICE = A + "blog/enem-2019-ppl/"
 novo("assaad19_indice", "ENEM 2019 PPL: índice das questões resolvidas (Plataforma Assaad)", INDICE, "comentario")
