@@ -360,5 +360,231 @@
     },
     "atualizado": "2026-12-08",
     "nota": "Figura da pilastra partida em 3 pedaços (pilastra, faixa, seta) empilhados fora de lugar; recortada como uma figura só."
+  },
+  "2019-reaplicacao-D2-CD7-Q142": {
+    "campos": {
+      "blocos": [
+        {
+          "tipo": "texto",
+          "texto": "Na anestesia peridural, como a usada nos partos,\no médico anestesista precisa introduzir uma agulha nas\ncostas do paciente, que atravessará várias camadas de\ntecido até chegar a uma região estreita, chamada espaço\nepidural, que envolve a medula espinhal. A agulha é\nusada para injetar um líquido anestésico, e a força que\ndeve ser aplicada à agulha para fazê-la avançar através\ndos tecidos é variável.\n\nA figura é um gráfico do módulo F da força (em newton)\nem função do deslocamento x da ponta da agulha\n(em milímetro) durante uma anestesia peridural típica.\n\nConsidere que a velocidade de penetração da agulha\ndeva ser a mesma durante a aplicação da anestesia e\nque a força aplicada à agulha pelo médico anestesista\nem cada ponto deve ser proporcional à resistência\nnaquele ponto."
+        },
+        {
+          "tipo": "figura",
+          "imagem": "data/enem/2019/img/blocos/reaplicacao_D2_CD7_Q142_f1_ed.png",
+          "motivo": "figura"
+        },
+        {
+          "tipo": "texto",
+          "texto": "HALLIDAY, D.; RESNICK, R. Fundamentos de física.\nRio de Janeiro: LTC, 2008.\nCom base nas informações apresentadas, a maior\nresistência à força aplicada observa-se ao longo\ndo segmento"
+        }
+      ],
+      "alternativas": {
+        "A": "AB.",
+        "B": "FG.",
+        "C": "EF.",
+        "D": "GH.",
+        "E": "HI."
+      },
+      "enunciado": "Na anestesia peridural, como a usada nos partos,\no médico anestesista precisa introduzir uma agulha nas\ncostas do paciente, que atravessará várias camadas de\ntecido até chegar a uma região estreita, chamada espaço\nepidural, que envolve a medula espinhal. A agulha é\nusada para injetar um líquido anestésico, e a força que\ndeve ser aplicada à agulha para fazê-la avançar através\ndos tecidos é variável.\n\nA figura é um gráfico do módulo F da força (em newton)\nem função do deslocamento x da ponta da agulha\n(em milímetro) durante uma anestesia peridural típica.\n\nConsidere que a velocidade de penetração da agulha\ndeva ser a mesma durante a aplicação da anestesia e\nque a força aplicada à agulha pelo médico anestesista\nem cada ponto deve ser proporcional à resistência\nnaquele ponto.\nHALLIDAY, D.; RESNICK, R. Fundamentos de física.\nRio de Janeiro: LTC, 2008.\nCom base nas informações apresentadas, a maior\nresistência à força aplicada observa-se ao longo\ndo segmento"
+    },
+    "atualizado": "2026-12-08",
+    "nota": "Gráfico cortado no topo (sem B, G, H e o valor 12), rótulos \"B G H\" soltos no texto; figura recortada de novo. Alternativa C vinha \"Ef.\" (é EF.)."
+  },
+  "2019-reaplicacao-D2-CD7-Q157": {
+    "campos": {
+      "blocos": [
+        {
+          "tipo": "texto",
+          "texto": "As coordenadas usualmente utilizadas na localização\nde um ponto sobre a superfície terrestre são a latitude\ne a longitude. Para tal, considera-se que a Terra tem a\nforma de uma esfera.\n\nUm meridiano é uma circunferência sobre a\nsuperfície da Terra que passa pelos polos Norte e Sul,\nrepresentados na figura por PN e PS. O comprimento\nda semicircunferência que une os pontos PN e PS tem\ncomprimento igual a 20 016 km. A linha do Equador\ntambém é uma circunferência sobre a superfície da\nTerra, com raio igual ao da Terra, sendo que o plano\nque a contém é perpendicular ao que contém qualquer\nmeridiano.\n\nSeja P um ponto na superfície da Terra, C o centro\nda Terra e o segmento PC um raio, conforme mostra a\nfigura. Seja ϕ o ângulo que o segmento PC faz com\no plano que contém a linha do Equador. A medida em\ngraus de ϕ é a medida da latitude de P."
+        },
+        {
+          "tipo": "figura",
+          "imagem": "data/enem/2019/img/blocos/reaplicacao_D2_CD7_Q157_f2.png",
+          "motivo": "figura"
+        },
+        {
+          "tipo": "texto",
+          "texto": "Suponha que a partir da linha do Equador um navio\nviaja subindo em direção ao Polo Norte, percorrendo um\nmeridiano, até um ponto P com 30 graus de latitude.\nQuantos quilômetros são percorridos pelo navio?"
+        }
+      ],
+      "enunciado": "As coordenadas usualmente utilizadas na localização\nde um ponto sobre a superfície terrestre são a latitude\ne a longitude. Para tal, considera-se que a Terra tem a\nforma de uma esfera.\n\nUm meridiano é uma circunferência sobre a\nsuperfície da Terra que passa pelos polos Norte e Sul,\nrepresentados na figura por PN e PS. O comprimento\nda semicircunferência que une os pontos PN e PS tem\ncomprimento igual a 20 016 km. A linha do Equador\ntambém é uma circunferência sobre a superfície da\nTerra, com raio igual ao da Terra, sendo que o plano\nque a contém é perpendicular ao que contém qualquer\nmeridiano.\n\nSeja P um ponto na superfície da Terra, C o centro\nda Terra e o segmento PC um raio, conforme mostra a\nfigura. Seja ϕ o ângulo que o segmento PC faz com\no plano que contém a linha do Equador. A medida em\ngraus de ϕ é a medida da latitude de P.\nSuponha que a partir da linha do Equador um navio\nviaja subindo em direção ao Polo Norte, percorrendo um\nmeridiano, até um ponto P com 30 graus de latitude.\nQuantos quilômetros são percorridos pelo navio?"
+    },
+    "atualizado": "2026-12-08",
+    "nota": "Linha do texto com o segmento PC (\"da Terra e o segmento PC um raio, conforme mostra a\") virou figura; passada para texto."
+  },
+  "2019-reaplicacao-D2-CD7-Q158": {
+    "campos": {
+      "blocos": [
+        {
+          "tipo": "texto",
+          "texto": "Os movimentos ondulatórios (periódicos) são\nrepresentados por equações do tipo ±A sen(wt + θ),\nque apresentam parâmetros com significados físicos\nimportantes, tais como a frequência w = 2π/T, em que T\né o período; A é a amplitude ou deslocamento máximo;\nθ é o ângulo de fase 0 ≤ θ < 2π/w, que mede o\ndeslocamento no eixo horizontal em relação à origem no\ninstante inicial do movimento.\n\nO gráfico representa um movimento periódico,\nP = P(t), em centímetro, em que P é a posição da\ncabeça do pistão do motor de um carro em um\ninstante t, conforme ilustra a figura."
+        },
+        {
+          "tipo": "figura",
+          "imagem": "data/enem/2019/img/blocos/reaplicacao_D2_CD7_Q158_f4.png",
+          "motivo": "figura"
+        },
+        {
+          "tipo": "texto",
+          "texto": "A expressão algébrica que representa a posição P(t),\nda cabeça do pistão, em função do tempo t é"
+        }
+      ],
+      "enunciado": "Os movimentos ondulatórios (periódicos) são\nrepresentados por equações do tipo ±A sen(wt + θ),\nque apresentam parâmetros com significados físicos\nimportantes, tais como a frequência w = 2π/T, em que T\né o período; A é a amplitude ou deslocamento máximo;\nθ é o ângulo de fase 0 ≤ θ < 2π/w, que mede o\ndeslocamento no eixo horizontal em relação à origem no\ninstante inicial do movimento.\n\nO gráfico representa um movimento periódico,\nP = P(t), em centímetro, em que P é a posição da\ncabeça do pistão do motor de um carro em um\ninstante t, conforme ilustra a figura.\nA expressão algébrica que representa a posição P(t),\nda cabeça do pistão, em função do tempo t é"
+    },
+    "atualizado": "2026-12-08",
+    "nota": "Três linhas com fórmulas (±A sen(wt+θ), w = 2π/T, 0 ≤ θ < 2π/w) viraram figuras de linha (a 1ª cortava a seguinte); passadas para texto."
+  },
+  "2019-reaplicacao-D2-CD7-Q167": {
+    "campos": {
+      "blocos": [
+        {
+          "tipo": "texto",
+          "texto": "Em um laboratório, cientistas observaram o\ncrescimento de uma população de bactérias submetida\na uma dieta magra em fósforo, com generosas porções\nde arsênico. Descobriu-se que o número de bactérias\ndessa população, após t horas de observação, poderia\nser modelado pela função exponencial N(t) = N₀eᵏᵗ, em\nque N₀ é o número de bactérias no instante do início\nda observação (t = 0) e representa uma constante real\nmaior que 1, e k é uma constante real positiva.\n\nSabe-se que, após uma hora de observação, o\nnúmero de bactérias foi triplicado.\nCinco horas após o início da observação, o número de\nbactérias, em relação ao número inicial dessa cultura, foi"
+        }
+      ],
+      "enunciado": "Em um laboratório, cientistas observaram o\ncrescimento de uma população de bactérias submetida\na uma dieta magra em fósforo, com generosas porções\nde arsênico. Descobriu-se que o número de bactérias\ndessa população, após t horas de observação, poderia\nser modelado pela função exponencial N(t) = N₀eᵏᵗ, em\nque N₀ é o número de bactérias no instante do início\nda observação (t = 0) e representa uma constante real\nmaior que 1, e k é uma constante real positiva.\n\nSabe-se que, após uma hora de observação, o\nnúmero de bactérias foi triplicado.\nCinco horas após o início da observação, o número de\nbactérias, em relação ao número inicial dessa cultura, foi"
+    },
+    "atualizado": "2026-12-08",
+    "nota": "Linha com a função N(t) = N₀eᵏᵗ virou figura (cortando a linha seguinte); passada para texto."
+  },
+  "2019-reaplicacao-D2-CD7-Q168": {
+    "campos": {
+      "alternativas": {
+        "A": "V + F = A",
+        "B": "V + F = A − 1",
+        "C": "V + F = A + 1",
+        "D": "V + F = A + 2",
+        "E": "V + F = A + 3"
+      }
+    },
+    "atualizado": "2026-12-08",
+    "nota": "Alternativas: F (faces) vinha em minúscula (\"V + f\")."
+  },
+  "2019-reaplicacao-D2-CD7-Q170": {
+    "campos": {
+      "blocos": [
+        {
+          "tipo": "texto",
+          "texto": "Muitos restaurantes servem refrigerantes em copos\ncontendo limão e gelo. Suponha um copo de formato\ncilíndrico, com as seguintes medidas: diâmetro = 6 cm e\naltura = 15 cm. Nesse copo, há três cubos de gelo, cujas\narestas medem 2 cm cada, e duas rodelas cilíndricas\nde limão, com 4 cm de diâmetro e 0,5 cm de espessura\ncada. Considere que, ao colocar o refrigerante no copo,\nos cubos de gelo e os limões ficarão totalmente imersos.\n(Use 3 como aproximação para π).\n\nO volume máximo de refrigerante, em centímetro cúbico,\nque cabe nesse copo contendo as rodelas de limão e os\ncubos de gelo com suas dimensões inalteradas, é igual a"
+        }
+      ],
+      "enunciado": "Muitos restaurantes servem refrigerantes em copos\ncontendo limão e gelo. Suponha um copo de formato\ncilíndrico, com as seguintes medidas: diâmetro = 6 cm e\naltura = 15 cm. Nesse copo, há três cubos de gelo, cujas\narestas medem 2 cm cada, e duas rodelas cilíndricas\nde limão, com 4 cm de diâmetro e 0,5 cm de espessura\ncada. Considere que, ao colocar o refrigerante no copo,\nos cubos de gelo e os limões ficarão totalmente imersos.\n(Use 3 como aproximação para π).\n\nO volume máximo de refrigerante, em centímetro cúbico,\nque cabe nesse copo contendo as rodelas de limão e os\ncubos de gelo com suas dimensões inalteradas, é igual a"
+    },
+    "atualizado": "2026-12-08",
+    "nota": "Linha \"(Use 3 como aproximação para π).\" virou figura (com resto da linha anterior); passada para texto."
+  },
+  "2019-reaplicacao-D2-CD7-Q173": {
+    "campos": {
+      "blocos": [
+        {
+          "tipo": "texto",
+          "texto": "O modelo predador-presa consiste em descrever a\ninteração entre duas espécies, sendo que uma delas\n(presa) serve de alimento para a outra (predador).\nA resposta funcional é a relação entre a taxa de consumo\nde um predador e a densidade populacional de sua\npresa. A figura mostra três respostas funcionais (f, g, h),\nem que a variável independente representa a densidade\npopulacional da presa."
+        },
+        {
+          "tipo": "figura",
+          "imagem": "data/enem/2019/img/blocos/reaplicacao_D2_CD7_Q173_f1_ed.png",
+          "motivo": "figura"
+        },
+        {
+          "tipo": "texto",
+          "texto": "Disponível em: www.jornallivre.com.br.\nAcesso em: 1 ago. 2012 (adaptado).\nQual o maior intervalo em que a resposta funcional f(x)\né menor que as respostas funcionais g(x) e h(x),\nsimultaneamente?"
+        }
+      ],
+      "enunciado": "O modelo predador-presa consiste em descrever a\ninteração entre duas espécies, sendo que uma delas\n(presa) serve de alimento para a outra (predador).\nA resposta funcional é a relação entre a taxa de consumo\nde um predador e a densidade populacional de sua\npresa. A figura mostra três respostas funcionais (f, g, h),\nem que a variável independente representa a densidade\npopulacional da presa.\nDisponível em: www.jornallivre.com.br.\nAcesso em: 1 ago. 2012 (adaptado).\nQual o maior intervalo em que a resposta funcional f(x)\né menor que as respostas funcionais g(x) e h(x),\nsimultaneamente?"
+    },
+    "atualizado": "2026-12-08",
+    "nota": "Eixo horizontal do gráfico (0 A B C D E e \"Densidade populacional de presa\") ficou fora da figura, solto no texto com setas espúrias; figura recortada de novo com o eixo."
+  },
+  "2019-reaplicacao-D2-CD7-Q174": {
+    "campos": {
+      "blocos": [
+        {
+          "tipo": "texto",
+          "texto": "Uma empresa, investindo na segurança, contrata\numa firma para instalar mais uma câmera de segurança\nno teto de uma sala. Para iniciar o serviço, o representante\nda empresa informa ao instalador que nessa sala já\nestão instaladas duas câmeras e, a terceira, deverá ser\ncolocada de maneira a ficar equidistante destas. Além\ndisso, ele apresenta outras duas informações:\n\n(i) um esboço em um sistema de coordenadas\ncartesianas, do teto da sala, onde estão inseridas\nas posições das câmeras 1 e 2, conforme\na figura."
+        },
+        {
+          "tipo": "figura",
+          "imagem": "data/enem/2019/img/blocos/reaplicacao_D2_CD7_Q174_f1.png",
+          "motivo": "figura"
+        },
+        {
+          "tipo": "texto",
+          "texto": "(ii) cinco relações entre as coordenadas (x ; y) da\nposição onde a câmera 3 deverá ser instalada.\nR1: y = x\nR2: y = −3x + 5\nR3: y = −3x + 10\nR4: y = (1/3)x + 5/3\nR5: y = (1/3)x + 1/10\n\nO instalador, após analisar as informações e as\ncinco relações, faz a opção correta dentre as relações\napresentadas para instalar a terceira câmera.\nA relação escolhida pelo instalador foi a"
+        }
+      ],
+      "enunciado": "Uma empresa, investindo na segurança, contrata\numa firma para instalar mais uma câmera de segurança\nno teto de uma sala. Para iniciar o serviço, o representante\nda empresa informa ao instalador que nessa sala já\nestão instaladas duas câmeras e, a terceira, deverá ser\ncolocada de maneira a ficar equidistante destas. Além\ndisso, ele apresenta outras duas informações:\n\n(i) um esboço em um sistema de coordenadas\ncartesianas, do teto da sala, onde estão inseridas\nas posições das câmeras 1 e 2, conforme\na figura.\n(ii) cinco relações entre as coordenadas (x ; y) da\nposição onde a câmera 3 deverá ser instalada.\nR1: y = x\nR2: y = −3x + 5\nR3: y = −3x + 10\nR4: y = (1/3)x + 5/3\nR5: y = (1/3)x + 1/10\n\nO instalador, após analisar as informações e as\ncinco relações, faz a opção correta dentre as relações\napresentadas para instalar a terceira câmera.\nA relação escolhida pelo instalador foi a"
+    },
+    "atualizado": "2026-12-08",
+    "nota": "R4 e R5 (frações) viraram figuras; passadas para texto junto com R1-R3. Removidas linhas em branco espúrias no meio das frases."
+  },
+  "2019-reaplicacao-D2-CD7-Q175": {
+    "campos": {
+      "blocos": [
+        {
+          "tipo": "texto",
+          "texto": "No trapézio isósceles mostrado na figura a seguir,\nM é o ponto médio do segmento BC, e os pontos P e Q são\nobtidos dividindo o segmento AD em três partes iguais."
+        },
+        {
+          "tipo": "figura",
+          "imagem": "data/enem/2019/img/blocos/reaplicacao_D2_CD7_Q175_f1_ed.png",
+          "motivo": "figura"
+        },
+        {
+          "tipo": "texto",
+          "texto": "Pelos pontos B, M, C, P e Q são traçados segmentos\nde reta, determinando cinco triângulos internos ao\ntrapézio, conforme a figura.\nA razão entre BC e AD que determina áreas iguais\npara os cinco triângulos mostrados na figura é"
+        }
+      ],
+      "enunciado": "No trapézio isósceles mostrado na figura a seguir,\nM é o ponto médio do segmento BC, e os pontos P e Q são\nobtidos dividindo o segmento AD em três partes iguais.\nPelos pontos B, M, C, P e Q são traçados segmentos\nde reta, determinando cinco triângulos internos ao\ntrapézio, conforme a figura.\nA razão entre BC e AD que determina áreas iguais\npara os cinco triângulos mostrados na figura é"
+    },
+    "atualizado": "2026-12-08",
+    "nota": "Trapézio cortado no topo (sem B, M, C), rótulos soltos no texto; duas linhas do texto (com BC e AD) viraram figura. Figura recortada de novo e texto completado."
+  },
+  "2019-reaplicacao-D2-CD7-Q180": {
+    "campos": {
+      "blocos": [
+        {
+          "tipo": "texto",
+          "texto": "Uma pista circular delimitada por duas circunferências\nconcêntricas foi construída. Na circunferência interna dessa\npista, de raio 0,3 km, serão colocados aparelhos de ginástica\nlocalizados nos pontos P, Q e R, conforme a figura."
+        },
+        {
+          "tipo": "figura",
+          "imagem": "data/enem/2019/img/blocos/reaplicacao_D2_CD7_Q180_f1.png",
+          "motivo": "figura"
+        },
+        {
+          "tipo": "texto",
+          "texto": "O segmento RP é um diâmetro dessa circunferência\ninterna, e o ângulo PR̂Q tem medida igual a π/5 radianos.\nPara uma pessoa ir do ponto P ao ponto Q andando\npela circunferência interna no sentido anti-horário, ela\npercorrerá uma distância, em quilômetro, igual a"
+        }
+      ],
+      "enunciado": "Uma pista circular delimitada por duas circunferências\nconcêntricas foi construída. Na circunferência interna dessa\npista, de raio 0,3 km, serão colocados aparelhos de ginástica\nlocalizados nos pontos P, Q e R, conforme a figura.\nO segmento RP é um diâmetro dessa circunferência\ninterna, e o ângulo PR̂Q tem medida igual a π/5 radianos.\nPara uma pessoa ir do ponto P ao ponto Q andando\npela circunferência interna no sentido anti-horário, ela\npercorrerá uma distância, em quilômetro, igual a"
+    },
+    "atualizado": "2026-12-08",
+    "nota": "Linha com o ângulo PR̂Q = π/5 virou figura (com sobra da linha anterior); passada para texto."
+  },
+  "2019-reaplicacao-D2-CD7-Q103": {
+    "campos": {
+      "blocos": [
+        {
+          "tipo": "texto",
+          "texto": "Antes da geração do céu, teremos que rever a\nnatureza do fogo, do ar, da água e da terra.\n\nPrimeiro, em relação àquilo a que chamamos água,\nquando congela, parece-nos estar a olhar para algo\nque se tornou pedra ou terra, mas quando derrete\ne se dispersa, esta torna-se bafo e ar; o ar, quando\né queimado, torna-se fogo; e, inversamente, o fogo,\nquando se contrai e se extingue, regressa à forma do\nar; o ar, novamente concentrado e contraído, torna-se\nnuvem e nevoeiro, mas, a partir destes estados, se for\nainda mais comprimido, torna-se água corrente, e de\nágua torna-se novamente terra e pedras; e deste modo,\ncomo nos parece, dão geração uns aos outros de\nforma cíclica.\nPLATÃO, Timeu (c. 360 a.C.).\n\nBuscando compreender a diversidade de formas e\nsubstâncias que vemos no mundo, diversas culturas da\nAntiguidade elaboraram a noção de “quatro elementos”\nfundamentais, que seriam terra, água, ar e fogo. Essa\nvisão de mundo prevaleceu até o início da Era Moderna,\nquando foi suplantada diante das descobertas da\nquímica e da física.\nPLATÃO. Timeu-Crítias. Coimbra: CECH, 2011.\nDo ponto de vista da ciência moderna, a descrição dos\n“quatro elementos” feita por Platão corresponde ao\nconceito de"
+        }
+      ],
+      "enunciado": "Antes da geração do céu, teremos que rever a\nnatureza do fogo, do ar, da água e da terra.\n\nPrimeiro, em relação àquilo a que chamamos água,\nquando congela, parece-nos estar a olhar para algo\nque se tornou pedra ou terra, mas quando derrete\ne se dispersa, esta torna-se bafo e ar; o ar, quando\né queimado, torna-se fogo; e, inversamente, o fogo,\nquando se contrai e se extingue, regressa à forma do\nar; o ar, novamente concentrado e contraído, torna-se\nnuvem e nevoeiro, mas, a partir destes estados, se for\nainda mais comprimido, torna-se água corrente, e de\nágua torna-se novamente terra e pedras; e deste modo,\ncomo nos parece, dão geração uns aos outros de\nforma cíclica.\nPLATÃO, Timeu (c. 360 a.C.).\n\nBuscando compreender a diversidade de formas e\nsubstâncias que vemos no mundo, diversas culturas da\nAntiguidade elaboraram a noção de “quatro elementos”\nfundamentais, que seriam terra, água, ar e fogo. Essa\nvisão de mundo prevaleceu até o início da Era Moderna,\nquando foi suplantada diante das descobertas da\nquímica e da física.\nPLATÃO. Timeu-Crítias. Coimbra: CECH, 2011.\nDo ponto de vista da ciência moderna, a descrição dos\n“quatro elementos” feita por Platão corresponde ao\nconceito de"
+    },
+    "atualizado": "2026-12-08",
+    "nota": "PLATÃO vinha \"PlATÃO\" (2x) e CECH vinha \"CECh\"."
+  },
+  "2019-reaplicacao-D2-CD7-Q116": {
+    "campos": {
+      "blocos": [
+        {
+          "tipo": "texto",
+          "texto": "O processo de calagem consiste na diminuição da\nacidez do solo usando compostos inorgânicos, sendo o\nmais usado o calcário dolomítico, que é constituído de\ncarbonato de cálcio (CaCO₃) e carbonato de magnésio\n(MgCO₃). Além de aumentarem o pH do solo, esses\ncompostos são fontes de cálcio e magnésio, nutrientes\nimportantes para os vegetais.\nOs compostos contidos no calcário dolomítico elevam o\npH do solo, pois"
+        }
+      ],
+      "enunciado": "O processo de calagem consiste na diminuição da\nacidez do solo usando compostos inorgânicos, sendo o\nmais usado o calcário dolomítico, que é constituído de\ncarbonato de cálcio (CaCO₃) e carbonato de magnésio\n(MgCO₃). Além de aumentarem o pH do solo, esses\ncompostos são fontes de cálcio e magnésio, nutrientes\nimportantes para os vegetais.\nOs compostos contidos no calcário dolomítico elevam o\npH do solo, pois"
+    },
+    "atualizado": "2026-12-08",
+    "nota": "pH vinha \"ph\" (2x)."
   }
 }
