@@ -5610,5 +5610,615 @@
    "https://curso-objetivo.br/vestibular/resolucao_comentada/enem/2019/2dia/enem2019_2dia.pdf",
    "https://descomplica.com.br/gabarito-enem/questoes/2019/segundo-dia"
   ]
+ },
+ "171": {
+  "enunciado": "Um trem de brinquedo tem uma locomotiva preta e **12 vagões** numerados de 1 a 12, montados sempre em ordem crescente. Dos vagões, **4 são vermelhos, 3 azuis, 3 verdes e 2 amarelos**.\n\nA pergunta: quantos trens diferentes podem ser montados, expresso por combinações?",
+  "correta": "Como a ordem dos números é fixa, o que muda de um trem para outro é **quais posições** recebem cada cor:\n\n1. Escolher as posições dos **4 vermelhos** entre 12: C(12,4).\n2. Das 8 restantes, as dos **3 azuis**: C(8,3).\n3. Das 5 restantes, as dos **3 verdes**: C(5,3).\n4. As **2 amarelas** ficam nas 2 últimas: C(2,2).\n\nTotal: **C(12,4) × C(8,3) × C(5,3) × C(2,2)**. Resposta **E**.",
+  "distratores": {
+   "A": "C(12,4) × C(12,3) × C(12,3) × C(12,2) escolhe sempre entre as 12 posições, como se uma posição pudesse receber duas cores.",
+   "B": "Soma as escolhas; mas as etapas acontecem **juntas** (vermelho **e** azul **e** verde **e** amarelo), então se multiplica (princípio multiplicativo).",
+   "C": "O fator 2 e o C(5,2) não correspondem às etapas: depois de vermelhos e azuis sobram 5 posições, e delas se escolhem 3 para os verdes.",
+   "D": "Soma e ainda escolhe sempre entre 12 posições; junta os dois erros anteriores."
+  },
+  "dica": "Distribuir cores em posições: escolha as posições de uma cor, depois da próxima entre as que **sobraram**, e **multiplique**.",
+  "recursos": [
+   {
+    "titulo": "Resolução comentada do ENEM 2019, 2º dia (Curso Objetivo)",
+    "url": "https://curso-objetivo.br/vestibular/resolucao_comentada/enem/2019/2dia/enem2019_2dia.pdf",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Curso Objetivo"
+   },
+   {
+    "titulo": "Prova do ENEM 2019, 2º dia: todas as questões comentadas (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2019/segundo-dia",
+    "tipo": "comentario",
+    "trecho": "analise",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "princípios de contagem",
+    "subtopico": "Combinações sucessivas (permutação com repetição)"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** expressar uma contagem como produto de combinações.\n\n**O que facilita:** as alternativas já trazem as combinações; basta escolher a estrutura.\n\n**O que dificulta:** atualizar o total disponível a cada etapa (12, 8, 5, 2). **Segundo caminho:** é uma permutação de 12 objetos com repetição (4, 3, 3, 2): 12!/(4!·3!·3!·2!) = 277 200, que é exatamente C(12,4)·C(8,3)·C(5,3)·C(2,2) = 495 × 56 × 10 × 1 = 277 200 (conferido em Python).\n\n**Sem resolução específica consultada:** o limite de buscas da sessão acabou antes desta questão (só a resolução geral do 2º dia do Curso Objetivo e o índice do Descomplica foram vistos nas buscas). Por isso a resposta foi refeita por dois caminhos, descritos acima, e confere com o gabarito oficial.\n\n**Dados do INEP:** H2 (identificar padrões numéricos ou princípios de contagem).",
+   "em_sala": "Use 5 tampinhas (2 vermelhas, 2 azuis, 1 verde) em 5 posições: peça que os grupos listem todas as filas possíveis (30) e comparem com C(5,2)·C(3,2)·C(1,1).",
+   "atualidades": "Contagens desse tipo aparecem em senhas, placas de veículos e na distribuição de turmas e horários; entender o princípio multiplicativo evita erros de ordem de grandeza.",
+   "recursos": [
+    {
+     "titulo": "Resolução comentada do ENEM 2019, 2º dia (Curso Objetivo)",
+     "url": "https://curso-objetivo.br/vestibular/resolucao_comentada/enem/2019/2dia/enem2019_2dia.pdf",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Prova do ENEM 2019, 2º dia: todas as questões comentadas (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2019/segundo-dia",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://curso-objetivo.br/vestibular/resolucao_comentada/enem/2019/2dia/enem2019_2dia.pdf",
+   "https://descomplica.com.br/gabarito-enem/questoes/2019/segundo-dia"
+  ]
+ },
+ "172": {
+  "enunciado": "Um gráfico mostra as vendas de julho a novembro de 2011: **700, 2 500, 2 500, 2 800 e 2 700** unidades. Julho foi o pior mês. Em dezembro, as vendas foram iguais à **média** de julho a novembro. Se a redução de novembro para dezembro se mantiver **constante** nos meses seguintes, quando as vendas ficarão piores que as de julho?\n\nA pergunta: em que mês isso aconteceria?",
+  "correta": "**1. Dezembro (média):** (700 + 2 500 + 2 500 + 2 800 + 2 700)/5 = 11 200/5 = **2 240**.\n\n**2. Redução de novembro para dezembro:** 2 700 − 2 240 = **460 por mês**.\n\n**3. Projeção em 2012:**\n- janeiro: 1 780\n- fevereiro: 1 320\n- março: 860 (ainda acima de 700)\n- **abril: 400** (abaixo de 700)\n\nResposta **D**: abril.",
+  "distratores": {
+   "A": "Em janeiro as vendas seriam 1 780, bem acima das 700 de julho.",
+   "B": "Em fevereiro seriam 1 320, ainda acima de 700.",
+   "C": "Em março seriam 860: ainda **acima** das 700 de julho. É o mês anterior ao certo.",
+   "E": "Em maio as vendas já teriam ficado negativas (−60) pela tendência; o primeiro mês pior que julho é abril."
+  },
+  "dica": "Ache dezembro (média), a queda mensal (novembro − dezembro) e vá descontando mês a mês até passar de 700.",
+  "recursos": [
+   {
+    "titulo": "Resolução comentada do ENEM 2019, 2º dia (Curso Objetivo)",
+    "url": "https://curso-objetivo.br/vestibular/resolucao_comentada/enem/2019/2dia/enem2019_2dia.pdf",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Curso Objetivo"
+   },
+   {
+    "titulo": "Prova do ENEM 2019, 2º dia: todas as questões comentadas (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2019/segundo-dia",
+    "tipo": "comentario",
+    "trecho": "analise",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos de estatística e probabilidade",
+    "topico": "medidas de tendência central (médias, moda e mediana)",
+    "subtopico": "Média mensal de vendas lida em gráfico"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "sequências e progressões",
+    "subtopico": "Projeção com redução constante (PA decrescente)"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** combinar média, leitura de gráfico e progressão aritmética.\n\n**O que facilita:** os valores estão marcados no gráfico.\n\n**O que dificulta:** são várias etapas e a comparação \"pior que julho\" exige ficar **abaixo** de 700. **Segundo caminho:** 2 240 − 460n < 700 → 460n > 1 540 → n > 3,35 → n = 4 meses depois de dezembro = abril.\n\n**Sem resolução específica consultada:** o limite de buscas da sessão acabou antes desta questão (só a resolução geral do 2º dia do Curso Objetivo e o índice do Descomplica foram vistos nas buscas). Por isso a resposta foi refeita por dois caminhos, descritos acima, e confere com o gabarito oficial.\n\n**Dados do INEP:** H25 (resolver problema com dados apresentados em tabelas ou gráficos).",
+   "em_sala": "Peça que os alunos continuem o gráfico à mão com a tendência de queda e marquem a linha horizontal de 700 para ver onde é cruzada.",
+   "atualidades": "Projeções lineares são úteis no curto prazo, mas enganam no longo; vendas reais variam com sazonalidade (dezembro costuma ser o melhor mês do varejo).",
+   "recursos": [
+    {
+     "titulo": "Resolução comentada do ENEM 2019, 2º dia (Curso Objetivo)",
+     "url": "https://curso-objetivo.br/vestibular/resolucao_comentada/enem/2019/2dia/enem2019_2dia.pdf",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Prova do ENEM 2019, 2º dia: todas as questões comentadas (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2019/segundo-dia",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://curso-objetivo.br/vestibular/resolucao_comentada/enem/2019/2dia/enem2019_2dia.pdf",
+   "https://descomplica.com.br/gabarito-enem/questoes/2019/segundo-dia"
+  ]
+ },
+ "173": {
+  "enunciado": "A receita federal achou **20%** das declarações **inconsistentes**; delas, **25%** eram fraudulentas. Entre as **consistentes**, **6,25%** eram fraudulentas.\n\nA pergunta: qual a probabilidade de uma declaração ser inconsistente, **dado que** é fraudulenta?",
+  "correta": "Use 100 declarações (ou probabilidades):\n\n- Inconsistentes **e** fraudulentas: 0,20 × 0,25 = **0,05**\n- Consistentes **e** fraudulentas: 0,80 × 0,0625 = **0,05**\n- **Total de fraudulentas:** 0,05 + 0,05 = **0,10**\n\nP(inconsistente | fraudulenta) = 0,05 / 0,10 = **0,5**. Resposta **E**.",
+  "distratores": {
+   "A": "0,05 é P(inconsistente **e** fraudulenta), a interseção, sem dividir pelo total de fraudulentas.",
+   "B": "0,10 é a probabilidade de uma declaração qualquer ser fraudulenta, P(fraudulenta).",
+   "C": "0,1125 = 0,05 + 0,0625: soma a interseção com a taxa de fraude entre as consistentes sem multiplicar por 80%.",
+   "D": "0,3125 = 0,25 + 0,0625: soma as duas taxas de fraude, que se referem a grupos de tamanhos diferentes."
+  },
+  "dica": "\"Dado que é fraudulenta\" → o universo passa a ser **só as fraudulentas**. Calcule quantas são ao todo e que parte delas é inconsistente.",
+  "recursos": [
+   {
+    "titulo": "Resolução comentada do ENEM 2019, 2º dia (Curso Objetivo)",
+    "url": "https://curso-objetivo.br/vestibular/resolucao_comentada/enem/2019/2dia/enem2019_2dia.pdf",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Curso Objetivo"
+   },
+   {
+    "titulo": "Prova do ENEM 2019, 2º dia: todas as questões comentadas (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2019/segundo-dia",
+    "tipo": "comentario",
+    "trecho": "analise",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos de estatística e probabilidade",
+    "topico": "noções de probabilidade",
+    "subtopico": "Probabilidade condicional (teorema de Bayes)"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** calcular uma probabilidade condicional \"invertida\".\n\n**O que facilita:** as duas parcelas dão 0,05 cada.\n\n**O que dificulta:** identificar o universo (as fraudulentas) e não confundir com P(fraude | inconsistente) = 0,25. Conferimos as origens de todos os distratores. **Segundo caminho:** com 1 600 declarações: 320 inconsistentes (80 fraudes) e 1 280 consistentes (80 fraudes); das 160 fraudes, 80 são inconsistentes: 80/160 = 0,5.\n\n**Sem resolução específica consultada:** o limite de buscas da sessão acabou antes desta questão (só a resolução geral do 2º dia do Curso Objetivo e o índice do Descomplica foram vistos nas buscas). Por isso a resposta foi refeita por dois caminhos, descritos acima, e confere com o gabarito oficial.\n\n**Dados do INEP:** H28 (resolver situação-problema que envolva conhecimentos de estatística e probabilidade).",
+   "em_sala": "Monte uma árvore de probabilidades com a turma e depois uma tabela de dupla entrada com 1 000 casos; compare as duas formas de chegar a 0,5.",
+   "atualidades": "A malha fina da Receita Federal usa cruzamento de dados para separar declarações inconsistentes; probabilidades condicionais também aparecem na interpretação de exames médicos (falsos positivos).",
+   "recursos": [
+    {
+     "titulo": "Resolução comentada do ENEM 2019, 2º dia (Curso Objetivo)",
+     "url": "https://curso-objetivo.br/vestibular/resolucao_comentada/enem/2019/2dia/enem2019_2dia.pdf",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Prova do ENEM 2019, 2º dia: todas as questões comentadas (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2019/segundo-dia",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://curso-objetivo.br/vestibular/resolucao_comentada/enem/2019/2dia/enem2019_2dia.pdf",
+   "https://descomplica.com.br/gabarito-enem/questoes/2019/segundo-dia"
+  ]
+ },
+ "174": {
+  "enunciado": "A **taxa de urbanização** é a população urbana dividida pela população total. Dois gráficos mostram as populações de cinco municípios: urbana I 8 000, II 10 000, III 11 000, IV 18 000, V 17 000; rural I 4 000, II 8 000, III 5 000, IV 10 000, V 12 000. O município de **maior taxa** receberá investimento extra.\n\nA pergunta: qual município?",
+  "correta": "Taxa = urbana / (urbana + rural):\n- I: 8 000/12 000 ≈ 0,667\n- II: 10 000/18 000 ≈ 0,556\n- **III: 11 000/16 000 ≈ 0,688**\n- IV: 18 000/28 000 ≈ 0,643\n- V: 17 000/29 000 ≈ 0,586\n\nA maior é a do município **III**. Resposta **C**.",
+  "distratores": {
+   "A": "I tem a menor população rural (4 000) e taxa alta (0,667), mas um pouco menor que a de III.",
+   "B": "II tem a menor taxa de todas (≈ 0,556).",
+   "D": "IV tem a **maior população urbana** (18 000), mas também muita gente no campo: taxa ≈ 0,643.",
+   "E": "V tem muita população rural (12 000): taxa ≈ 0,586."
+  },
+  "dica": "Taxa é uma **razão**: não escolha pelo maior número de habitantes urbanos, divida pela população total de cada município.",
+  "recursos": [
+   {
+    "titulo": "Resolução comentada do ENEM 2019, 2º dia (Curso Objetivo)",
+    "url": "https://curso-objetivo.br/vestibular/resolucao_comentada/enem/2019/2dia/enem2019_2dia.pdf",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Curso Objetivo"
+   },
+   {
+    "titulo": "Prova do ENEM 2019, 2º dia: todas as questões comentadas (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2019/segundo-dia",
+    "tipo": "comentario",
+    "trecho": "analise",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos de estatística e probabilidade",
+    "topico": "representação e análise de dados",
+    "subtopico": "Razão calculada a partir de dois gráficos de barras"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "razões e proporções",
+    "subtopico": "Taxa de urbanização"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** comparar razões combinando dados de dois gráficos.\n\n**O que facilita:** os valores estão escritos nas barras.\n\n**O que dificulta:** I e III têm taxas próximas (0,667 x 0,688). **Segundo caminho:** compare a razão rural/urbana (quanto menor, maior a urbanização): I 0,50; II 0,80; III ≈ 0,45; IV ≈ 0,56; V ≈ 0,71. A menor é a de III.\n\n**Sem resolução específica consultada:** o limite de buscas da sessão acabou antes desta questão (só a resolução geral do 2º dia do Curso Objetivo e o índice do Descomplica foram vistos nas buscas). Por isso a resposta foi refeita por dois caminhos, descritos acima, e confere com o gabarito oficial.\n\n**Dados do INEP:** H26 (analisar informações expressas em gráficos ou tabelas como recurso para a construção de argumentos).",
+   "em_sala": "Peça que os alunos procurem no IBGE a população urbana e rural do próprio município e de vizinhos e calculem as taxas de urbanização.",
+   "atualidades": "O Brasil tem cerca de 87% da população em áreas urbanas, segundo o IBGE; a taxa é usada no planejamento de transporte, saneamento e escolas.",
+   "recursos": [
+    {
+     "titulo": "Resolução comentada do ENEM 2019, 2º dia (Curso Objetivo)",
+     "url": "https://curso-objetivo.br/vestibular/resolucao_comentada/enem/2019/2dia/enem2019_2dia.pdf",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Prova do ENEM 2019, 2º dia: todas as questões comentadas (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2019/segundo-dia",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://curso-objetivo.br/vestibular/resolucao_comentada/enem/2019/2dia/enem2019_2dia.pdf",
+   "https://descomplica.com.br/gabarito-enem/questoes/2019/segundo-dia"
+  ]
+ },
+ "175": {
+  "enunciado": "Um reservatório central cilíndrico (raio **2 m**, altura **3,30 m**), cheio, é ligado a quatro reservatórios cilíndricos vazios (raio e altura de **1,5 m**) por **canos de 0,10 m de diâmetro e 20 m de comprimento**, ligados perto das bases. Abrem-se os registros e a água se equilibra pelos vasos comunicantes.\n\nA pergunta: qual a altura final da água nos reservatórios auxiliares?",
+  "correta": "**1. Água disponível:** π × 2² × 3,30 = **13,2π m³**.\n\n**2. Água que fica nos canos:** 4 × π × 0,05² × 20 = **0,2π m³**.\n\n**3. Sobra para os reservatórios:** 13,2π − 0,2π = **13π m³**.\n\n**4. Altura comum h:** o central e os quatro auxiliares ficam com a mesma altura:\nπ × 2² × h + 4 × π × 1,5² × h = 13π → (4 + 9)h = 13 → **h = 1,00 m**.\n\nResposta **D**.",
+  "distratores": {
+   "A": "1,44 ≈ 13/9: distribui a água só nos quatro auxiliares, esquecendo que o reservatório central também fica com água até a mesma altura.",
+   "B": "1,16 não sai das contas que encontramos; a água disponível (13π) não daria essa altura com as áreas dadas.",
+   "C": "1,10 = 3,30/3: divide a altura do central por 3 sem considerar as áreas das bases.",
+   "E": "0,95 não corresponde a uma conta natural que encontramos; com 0,95 m, os cinco reservatórios guardariam 12,35π m³, e somando os canos faltaria água em relação aos 13,2π iniciais."
+  },
+  "dica": "Conserve o **volume**: água inicial = água nos canos + água em todos os reservatórios (incluindo o central), com a mesma altura em todos.",
+  "recursos": [
+   {
+    "titulo": "Resolução comentada do ENEM 2019, 2º dia (Curso Objetivo)",
+    "url": "https://curso-objetivo.br/vestibular/resolucao_comentada/enem/2019/2dia/enem2019_2dia.pdf",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Curso Objetivo"
+   },
+   {
+    "titulo": "Prova do ENEM 2019, 2º dia: todas as questões comentadas (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2019/segundo-dia",
+    "tipo": "comentario",
+    "trecho": "analise",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos geométricos",
+    "topico": "comprimentos, áreas e volumes",
+    "subtopico": "Volume de cilindros e vasos comunicantes"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** usar conservação de volume com cilindros.\n\n**O que facilita:** os números foram escolhidos para dar 13π e h = 1.\n\n**O que dificulta:** lembrar da água que fica nos canos e do próprio reservatório central. Sem descontar os canos, h = 13,2/13 ≈ 1,015 (não está nas opções). Conferimos A e C; não achamos origem para B e E. **Segundo caminho:** a base total é 13π m²; para h = 1, cabem 13π m³; somando os 0,2π dos canos, dá 13,2π, exatamente o volume inicial.\n\n**Sem resolução específica consultada:** o limite de buscas da sessão acabou antes desta questão (só a resolução geral do 2º dia do Curso Objetivo e o índice do Descomplica foram vistos nas buscas). Por isso a resposta foi refeita por dois caminhos, descritos acima, e confere com o gabarito oficial.\n\n**Dados do INEP:** H8 (resolver situação-problema que envolva conhecimentos geométricos de espaço e forma).",
+   "em_sala": "Ligue duas garrafas PET de diâmetros diferentes por uma mangueira, encha uma e observe o nível se igualar. Peça que os alunos prevejam a altura final antes de abrir.",
+   "atualidades": "Caixas-d'água interligadas em prédios e sistemas de abastecimento por gravidade funcionam pelo princípio dos vasos comunicantes.",
+   "recursos": [
+    {
+     "titulo": "Resolução comentada do ENEM 2019, 2º dia (Curso Objetivo)",
+     "url": "https://curso-objetivo.br/vestibular/resolucao_comentada/enem/2019/2dia/enem2019_2dia.pdf",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Prova do ENEM 2019, 2º dia: todas as questões comentadas (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2019/segundo-dia",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://curso-objetivo.br/vestibular/resolucao_comentada/enem/2019/2dia/enem2019_2dia.pdf",
+   "https://descomplica.com.br/gabarito-enem/questoes/2019/segundo-dia"
+  ]
+ },
+ "176": {
+  "enunciado": "Orçamento inicial de uma piscina com **40 m²** de área interna: **R$ 10 000** (projeto) + **R$ 40 000** (custos fixos) + **R$ 2 500/m²**. A construtora reduz o projeto em **50%**, aumenta o m² em **25%** e quer que o total fique **10% menor** que o inicial, dando desconto nos custos fixos.\n\nA pergunta: qual deve ser o percentual de desconto nos custos fixos?",
+  "correta": "**1. Total inicial:** 10 000 + 40 000 + 2 500 × 40 = **150 000**.\n\n**2. Total desejado (−10%):** 0,9 × 150 000 = **135 000**.\n\n**3. Novos valores:**\n- projeto: 5 000\n- área: 2 500 × 1,25 × 40 = 3 125 × 40 = **125 000**\n\n**4. Custos fixos novos:** 135 000 − 5 000 − 125 000 = **5 000**.\n\n**5. Desconto:** de 40 000 para 5 000 → 35 000/40 000 = **87,5%**. Resposta **D**.",
+  "distratores": {
+   "A": "23,3% = 35 000/150 000: calcula o desconto necessário em relação ao **orçamento total**, e não aos custos fixos.",
+   "B": "25% = 10 000/40 000: esquece o aumento de 25% no m² e só compensa a redução de R$ 15 000 descontando o que o projeto já economizou.",
+   "C": "50% repete o percentual de redução do projeto; não sai das contas dos custos fixos.",
+   "E": "100% zeraria os custos fixos: o total ficaria em 130 000, uma redução de cerca de 13%, mais que os 10% pedidos."
+  },
+  "dica": "Monte o total novo com cada item alterado e descubra quanto os custos fixos precisam valer. O desconto é calculado **sobre os custos fixos** (40 000).",
+  "recursos": [
+   {
+    "titulo": "Resolução comentada do ENEM 2019, 2º dia (Curso Objetivo)",
+    "url": "https://curso-objetivo.br/vestibular/resolucao_comentada/enem/2019/2dia/enem2019_2dia.pdf",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Curso Objetivo"
+   },
+   {
+    "titulo": "Prova do ENEM 2019, 2º dia: todas as questões comentadas (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2019/segundo-dia",
+    "tipo": "comentario",
+    "trecho": "analise",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "porcentagem e juros",
+    "subtopico": "Variações percentuais em itens de um orçamento"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** combinar várias variações percentuais num orçamento.\n\n**O que facilita:** os valores são redondos.\n\n**O que dificulta:** acompanhar os três itens e a base do percentual. Conferimos A, B e E; C não tem origem numérica além de repetir os 50%. **Segundo caminho (por variações):** projeto −5 000; área +25 000; meta −15 000. Os custos fixos precisam variar −15 000 + 5 000 − 25 000 = −35 000 → 35 000/40 000 = 87,5%.\n\n**Sem resolução específica consultada:** o limite de buscas da sessão acabou antes desta questão (só a resolução geral do 2º dia do Curso Objetivo e o índice do Descomplica foram vistos nas buscas). Por isso a resposta foi refeita por dois caminhos, descritos acima, e confere com o gabarito oficial.\n\n**Dados do INEP:** H18 (avaliar propostas de intervenção na realidade envolvendo variação de grandezas).",
+   "em_sala": "Dê a cada grupo um orçamento com três itens e metas diferentes de redução; peça que descubram o desconto necessário num item e verifiquem a soma final.",
+   "atualidades": "Renegociar orçamentos de obras é comum quando o preço dos materiais sobe; o índice INCC (FGV) mede essa variação no setor da construção.",
+   "recursos": [
+    {
+     "titulo": "Resolução comentada do ENEM 2019, 2º dia (Curso Objetivo)",
+     "url": "https://curso-objetivo.br/vestibular/resolucao_comentada/enem/2019/2dia/enem2019_2dia.pdf",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Prova do ENEM 2019, 2º dia: todas as questões comentadas (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2019/segundo-dia",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://curso-objetivo.br/vestibular/resolucao_comentada/enem/2019/2dia/enem2019_2dia.pdf",
+   "https://descomplica.com.br/gabarito-enem/questoes/2019/segundo-dia"
+  ]
+ },
+ "177": {
+  "enunciado": "Num motor, a altura do pistão (em cm) varia com o tempo t (em s) segundo **h(t) = 4 + 4·sen(βt/2 − π/2)**, para t ≥ 0, com β inteiro positivo. O motor tem boa potência se, **em menos de 4 segundos**, a altura alcançar **três vezes o valor de 6 cm**. Use π = 3.\n\nA pergunta: qual o menor valor inteiro de β?",
+  "correta": "**1. Simplifique:** sen(x − π/2) = −cos x → **h(t) = 4 − 4·cos(βt/2)**.\n\n**2. Quando h = 6?** 4 − 4cos(βt/2) = 6 → cos(βt/2) = **−1/2**.\n\n**3. Soluções em ordem:** βt/2 = 2π/3, 4π/3, **8π/3**, ... A **terceira** vez é βt/2 = 8π/3 → t = 16π/(3β) = 16/β (com π = 3).\n\n**4. Condição:** 16/β < 4 → **β > 4**. O menor inteiro é **5**. Resposta **D**.",
+  "distratores": {
+   "A": "Com β = 1, a terceira vez só acontece em t = 16 s.",
+   "B": "Com β = 2, a terceira vez acontece em t = 8 s, depois dos 4 s.",
+   "C": "Com β = 4, a terceira vez acontece **exatamente** em t = 4 s; a condição pede **menos** de 4 s.",
+   "E": "β = 8 funciona (terceira vez em t = 2 s), mas não é o **menor** valor."
+  },
+  "dica": "Ache os ângulos em que cos = −1/2 (2π/3, 4π/3, 8π/3...), pegue o **terceiro** e imponha t < 4. Atenção à desigualdade estrita.",
+  "recursos": [
+   {
+    "titulo": "Resolução comentada do ENEM 2019, 2º dia (Curso Objetivo)",
+    "url": "https://curso-objetivo.br/vestibular/resolucao_comentada/enem/2019/2dia/enem2019_2dia.pdf",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Curso Objetivo"
+   },
+   {
+    "titulo": "Prova do ENEM 2019, 2º dia: todas as questões comentadas (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2019/segundo-dia",
+    "tipo": "comentario",
+    "trecho": "analise",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos algébricos",
+    "topico": "relações no ciclo trigonométrico e funções trigonométricas",
+    "subtopico": "Equação trigonométrica e terceira solução positiva"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "desigualdades",
+    "subtopico": "Desigualdade estrita no tempo"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** resolver uma equação trigonométrica num modelo de movimento periódico.\n\n**O que facilita:** π = 3 simplifica a conta final.\n\n**O que dificulta:** contar as soluções de cos x = −1/2 em ordem e respeitar o \"menos de 4 s\" (C é a armadilha do limite).\n\n**Problema nos dados:** no banco, o enunciado não traz a frase com a função h(t) (ela aparece só numa imagem não ligada à questão); esta ficha foi escrita a partir da imagem da prova.\n\n**Segundo caminho:** com β = 5 e π = 3, h(t) = 4 − 4cos(2,5t). Os instantes em que h = 6 são 2,5t = 2, 4, 8 (rad, já que 2π/3 = 2) → t = 0,8; 1,6; 3,2 s: três vezes antes de 4 s. Com β = 4: t = 1, 2, 4 s, a terceira no limite.\n\n**Sem resolução específica consultada:** o limite de buscas da sessão acabou antes desta questão (só a resolução geral do 2º dia do Curso Objetivo e o índice do Descomplica foram vistos nas buscas). Por isso a resposta foi refeita por dois caminhos, descritos acima, e confere com o gabarito oficial.\n\n**Dados do INEP:** H21 (resolver situação-problema cuja modelagem envolva conhecimentos algébricos).",
+   "em_sala": "Use um aplicativo de gráficos (GeoGebra) para plotar h(t) com β = 4 e β = 5 e a reta h = 6; peça que os alunos contem as interseções antes de t = 4.",
+   "atualidades": "Motores a combustão transformam o movimento de vaivém dos pistões em rotação; a rotação por minuto (rpm) indicada no painel do carro está ligada à frequência desse movimento.",
+   "recursos": [
+    {
+     "titulo": "Resolução comentada do ENEM 2019, 2º dia (Curso Objetivo)",
+     "url": "https://curso-objetivo.br/vestibular/resolucao_comentada/enem/2019/2dia/enem2019_2dia.pdf",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Prova do ENEM 2019, 2º dia: todas as questões comentadas (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2019/segundo-dia",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://curso-objetivo.br/vestibular/resolucao_comentada/enem/2019/2dia/enem2019_2dia.pdf",
+   "https://descomplica.com.br/gabarito-enem/questoes/2019/segundo-dia"
+  ]
+ },
+ "178": {
+  "enunciado": "Um comerciante vende pastel, refrigerante em lata e caldo de cana. Um gráfico de radar mostra as vendas de cada dia da última semana. Na próxima semana, ele estima vender, a cada dia: **refrigerante = refrigerante + caldo de cana** da semana passada naquele dia; **pastel = refrigerante previsto** para o dia; caldo de cana igual ao da semana passada.\n\nA pergunta: quantos pastéis a mais ele deve vender na próxima semana?",
+  "correta": "Leitura do gráfico (domingo a sábado):\n- Pastel: 10, 2, 4, 4, 7, 8, 10 → **45**\n- Refrigerante: 7, 4, 4, 5, 8, 8, 8 → **44**\n- Caldo de cana: 4, 3, 1, 2, 4, 7, 7 → **28**\n\nNa próxima semana, os pastéis serão iguais ao refrigerante previsto, que é refrigerante + caldo: 44 + 28 = **72**.\n\nPastéis a mais: 72 − 45 = **27**. Resposta **B**.",
+  "distratores": {
+   "A": "20 não sai das somas do gráfico por nenhuma conta natural que encontramos.",
+   "C": "44 é o total de **refrigerantes** da semana passada, não o aumento de pastéis.",
+   "D": "55 também não corresponde a nenhuma combinação dos totais (45, 44, 28) que encontramos.",
+   "E": "71 fica perto do total previsto de pastéis (72), mas a pergunta é quantos **a mais** (72 − 45)."
+  },
+  "dica": "Some cada série no gráfico de radar. Pastel novo = refrigerante + caldo da semana passada; o aumento é a diferença para o pastel antigo.",
+  "recursos": [
+   {
+    "titulo": "Resolução comentada do ENEM 2019, 2º dia (Curso Objetivo)",
+    "url": "https://curso-objetivo.br/vestibular/resolucao_comentada/enem/2019/2dia/enem2019_2dia.pdf",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Curso Objetivo"
+   },
+   {
+    "titulo": "Prova do ENEM 2019, 2º dia: todas as questões comentadas (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2019/segundo-dia",
+    "tipo": "comentario",
+    "trecho": "analise",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos de estatística e probabilidade",
+    "topico": "representação e análise de dados",
+    "subtopico": "Leitura de gráfico de radar com três séries"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** ler um gráfico de radar e combinar séries.\n\n**O que facilita:** os valores são inteiros pequenos.\n\n**O que dificulta:** o gráfico de radar é pouco usual e é fácil trocar as séries. Os valores acima foram lidos na imagem (as linhas cinza do radar marcam de 2 em 2). Conferimos C; não achamos origem para A, D e E. **Segundo caminho (dia a dia):** aumento diário = refri + caldo − pastel: dom 1, seg 5, ter 1, qua 3, qui 5, sex 7, sáb 5 → soma 27.\n\n**Sem resolução específica consultada:** o limite de buscas da sessão acabou antes desta questão (só a resolução geral do 2º dia do Curso Objetivo e o índice do Descomplica foram vistos nas buscas). Por isso a resposta foi refeita por dois caminhos, descritos acima, e confere com o gabarito oficial.\n\n**Dados do INEP:** H25 (resolver problema com dados apresentados em tabelas ou gráficos).",
+   "em_sala": "Peça que os alunos montem um gráfico de radar com dados da cantina da escola em planilha eletrônica e comparem com o gráfico de barras dos mesmos dados.",
+   "atualidades": "Pequenos comerciantes usam a previsão de vendas para comprar insumos; o Sebrae oferece planilhas de controle de estoque baseadas em vendas anteriores.",
+   "recursos": [
+    {
+     "titulo": "Resolução comentada do ENEM 2019, 2º dia (Curso Objetivo)",
+     "url": "https://curso-objetivo.br/vestibular/resolucao_comentada/enem/2019/2dia/enem2019_2dia.pdf",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Prova do ENEM 2019, 2º dia: todas as questões comentadas (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2019/segundo-dia",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://curso-objetivo.br/vestibular/resolucao_comentada/enem/2019/2dia/enem2019_2dia.pdf",
+   "https://descomplica.com.br/gabarito-enem/questoes/2019/segundo-dia"
+  ]
+ },
+ "179": {
+  "enunciado": "Numa casa com **sensores de presença**, a luz de cada cômodo acende quando alguém entra e apaga quando sai. O morador ficou **1 minuto** em cada cômodo visitado. Um gráfico mostra a energia acumulada (W·min) em função do tempo: (0; 0), (1; 20), (2; 35), (3; 40), (4; 55), (5; 75), (6; 85), (7; 105), (8; 120). A planta mostra as potências: **1 sala (20 W)**, **2 quarto (13 W)**, **3 banho (2 W)**, **4 suíte (15 W)**, **5 banho (5 W)**, **6 cozinha (10 W)**.\n\nA pergunta: qual foi a sequência de cômodos?",
+  "correta": "Em 1 minuto, a energia que aumenta é igual à **potência** da lâmpada do cômodo (W × 1 min). Calcule o aumento de cada minuto:\n\n20, 15, 5, 15, 20, 10, 20, 15\n\nTrocando potência por cômodo: 20 → 1; 15 → 4; 5 → 5; 15 → 4; 20 → 1; 10 → 6; 20 → 1; 15 → 4.\n\nSequência: **1 → 4 → 5 → 4 → 1 → 6 → 1 → 4**. Resposta **A**.",
+  "distratores": {
+   "B": "No 2º minuto a energia aumenta 15 W·min (suíte, 15 W), e não 13 (quarto, cômodo 2).",
+   "C": "Tem 9 cômodos para 8 minutos e termina no banheiro 3 (2 W), mas o último aumento é de 15 W·min (suíte).",
+   "D": "Também começa 1 → 2, com aumento de 13 no 2º minuto; o gráfico mostra 15.",
+   "E": "No 3º minuto iria para o quarto 2 (13 W), mas o aumento é de 5 W·min (banho 5)."
+  },
+  "dica": "Energia = potência × tempo. Com 1 minuto em cada cômodo, o **aumento** do gráfico em cada minuto é a potência da lâmpada.",
+  "recursos": [
+   {
+    "titulo": "Questão 179 da prova azul do 2º dia do ENEM 2019 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2019/segundo-dia/sequencia-de-deslocamentos-pelos-comodos-conforme-o-consumo-de-energia-apresentado-no/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   },
+   {
+    "titulo": "Resolução comentada do ENEM 2019, 2º dia (Curso Objetivo)",
+    "url": "https://curso-objetivo.br/vestibular/resolucao_comentada/enem/2019/2dia/enem2019_2dia.pdf",
+    "tipo": "comentario",
+    "trecho": "analise",
+    "credito": "Curso Objetivo"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos algébricos",
+    "topico": "gráficos e funções",
+    "subtopico": "Taxa de variação em gráfico de energia acumulada"
+   },
+   {
+    "disciplina": "Física",
+    "conteudo": "Fenômenos Elétricos e Magnéticos",
+    "topico": "Potência e consumo de energia em dispositivos elétricos",
+    "subtopico": "Energia = potência × tempo em lâmpadas LED"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** interpretar a inclinação de um gráfico acumulado como potência.\n\n**O que facilita:** os pontos do gráfico estão rotulados.\n\n**O que dificulta:** perceber que é preciso olhar as **diferenças** entre pontos, não os valores. **Segundo caminho:** a soma das potências da sequência A é 20 + 15 + 5 + 15 + 20 + 10 + 20 + 15 = 120 W·min, o valor final do gráfico; e o caminho respeita as portas da planta (o banho 5 é acessado pela suíte, a cozinha pela sala).\n\n**Fonte:** a página desta questão no Descomplica apareceu nas buscas, mas sem trecho da resolução, e o limite de buscas da sessão acabou em seguida. Por isso a resposta foi refeita por dois caminhos, descritos acima, e confere com o gabarito oficial.\n\n**Dados do INEP:** H20 (interpretar gráfico cartesiano que represente relações entre grandezas).",
+   "em_sala": "Peça que os alunos inventem um roteiro pela casa e desenhem o gráfico de energia acumulada; depois troquem os gráficos e tentem descobrir o roteiro do colega.",
+   "atualidades": "Sensores de presença e lâmpadas LED são medidas simples de eficiência energética; o Procel indica que a iluminação responde por boa parte do consumo em prédios comerciais.",
+   "recursos": [
+    {
+     "titulo": "Questão 179 da prova azul do 2º dia do ENEM 2019 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2019/segundo-dia/sequencia-de-deslocamentos-pelos-comodos-conforme-o-consumo-de-energia-apresentado-no/",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Resolução comentada do ENEM 2019, 2º dia (Curso Objetivo)",
+     "url": "https://curso-objetivo.br/vestibular/resolucao_comentada/enem/2019/2dia/enem2019_2dia.pdf",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2019/segundo-dia/sequencia-de-deslocamentos-pelos-comodos-conforme-o-consumo-de-energia-apresentado-no/",
+   "https://curso-objetivo.br/vestibular/resolucao_comentada/enem/2019/2dia/enem2019_2dia.pdf"
+  ]
+ },
+ "180": {
+  "enunciado": "Um casal quer viajar com gasto diário de **até R$ 1 000,00** e escolher o destino de **menor custo diário em reais**. Quadro (taxa de câmbio; gasto diário): França (R$ 3,14; € 315), EUA (R$ 2,78; US$ 390), Austrália (R$ 2,14; A$ 400), Canadá (R$ 2,10; C$ 410), Reino Unido (R$ 4,24; £ 290).\n\nA pergunta: qual destino será escolhido?",
+  "correta": "Converta o gasto diário de cada país para reais (gasto × taxa):\n- França: 315 × 3,14 = 989,10\n- EUA: 390 × 2,78 = 1 084,20\n- **Austrália: 400 × 2,14 = 856,00**\n- Canadá: 410 × 2,10 = 861,00\n- Reino Unido: 290 × 4,24 = 1 229,60\n\nO menor custo é o da **Austrália** (e está dentro do teto de R$ 1 000). Resposta **A**.",
+  "distratores": {
+   "B": "O Canadá tem a **menor taxa de câmbio**, mas o gasto diário em moeda local é maior: R$ 861,00, R$ 5 a mais que a Austrália.",
+   "C": "Os EUA custariam R$ 1 084,20 por dia, acima até do teto de R$ 1 000.",
+   "D": "A França custa R$ 989,10: cabe no teto, mas é mais cara que a Austrália.",
+   "E": "O Reino Unido tem o **menor gasto em moeda local** (£ 290), mas a libra é a moeda mais cara: R$ 1 229,60 por dia."
+  },
+  "dica": "Compare tudo na **mesma moeda** (real): multiplique o gasto local pela taxa. Nem a menor taxa nem o menor gasto local decidem sozinhos.",
+  "recursos": [
+   {
+    "titulo": "Resolução comentada do ENEM 2019, 2º dia (Curso Objetivo)",
+    "url": "https://curso-objetivo.br/vestibular/resolucao_comentada/enem/2019/2dia/enem2019_2dia.pdf",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Curso Objetivo"
+   },
+   {
+    "titulo": "Prova do ENEM 2019, 2º dia: todas as questões comentadas (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2019/segundo-dia",
+    "tipo": "comentario",
+    "trecho": "analise",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "operações em conjuntos numéricos (naturais, inteiros, racionais e reais)",
+    "subtopico": "Conversão de moedas e comparação de custos"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos de estatística e probabilidade",
+    "topico": "representação e análise de dados",
+    "subtopico": "Leitura de tabela de câmbio"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** comparar custos convertendo moedas.\n\n**O que facilita:** são cinco multiplicações.\n\n**O que dificulta:** Austrália e Canadá ficam muito próximos (856 x 861); B atrai quem olha só a taxa e E quem olha só o gasto local. **Segundo caminho:** compare Austrália e Canadá diretamente: 400 × 2,14 = 856 e 410 × 2,10 = 861; os demais já passam de 980.\n\n**Sem resolução específica consultada:** o limite de buscas da sessão acabou antes desta questão (só a resolução geral do 2º dia do Curso Objetivo e o índice do Descomplica foram vistos nas buscas). Por isso a resposta foi refeita por dois caminhos, descritos acima, e confere com o gabarito oficial.\n\n**Dados do INEP:** H4 (avaliar a razoabilidade de um resultado numérico na construção de argumentos).",
+   "em_sala": "Peça que os alunos pesquisem as cotações do dia no site do Banco Central e refaçam a tabela, verificando se o destino mais barato mudou.",
+   "atualidades": "O Banco Central publica diariamente a taxa de câmbio oficial (Ptax); além dela, viajantes pagam IOF e taxas de cartão, que alteram o custo real.",
+   "recursos": [
+    {
+     "titulo": "Resolução comentada do ENEM 2019, 2º dia (Curso Objetivo)",
+     "url": "https://curso-objetivo.br/vestibular/resolucao_comentada/enem/2019/2dia/enem2019_2dia.pdf",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Prova do ENEM 2019, 2º dia: todas as questões comentadas (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2019/segundo-dia",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://curso-objetivo.br/vestibular/resolucao_comentada/enem/2019/2dia/enem2019_2dia.pdf",
+   "https://descomplica.com.br/gabarito-enem/questoes/2019/segundo-dia"
+  ]
  }
 }
