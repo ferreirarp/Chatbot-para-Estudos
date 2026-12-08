@@ -5,7 +5,7 @@ Cada URL abaixo apareceu num resultado de busca desta sessão (nada montado à m
 import json
 from pathlib import Path
 
-from base import novo
+from base import novo, rec, recp
 
 PROVA = "2019_regular_D1_CD1"
 RAIZ = Path(__file__).resolve().parents[2]
@@ -23,17 +23,29 @@ SLUG = {
     "3e": "fabula-e-um-genero-de-ampla-divulgacao-frequentemente-revisitado-com-diversos-objetivos/",
     "4e": "gastronomia-e-uma-das-formas-de-expressao-cultural-de-um-povo-nesse-poema-ao-personificar/",
     "5e": "considerando-necessidade-de-assumir-uma-conduta-mais-responsavel-com-o-meio-ambiente-paul-bomini/",
+    6: "pela-analise-conteudo-constata-se-que-essa-campanha-publicitaria-tem-como-funcao-social/",
     7: "essa-letra-de-cancao-foi-composta-especialmente-para-uma-campanha-de-combate-violencia-contra/",
+    8: "considerando-o-objetivo-da-carta-de-tobias-gregson-sequencia-de-enunciados-negativos-presente/",
+    9: "8795/",
     10: "essa-campanha-se-destaca-pela-maneira-como-utiliza-linguagem-para-conscientizar-sociedade-da/",
+    11: "relacao-entre-os-elementos-tradicionais-e-modernos-nos-jogos-dos-povos-indigenas-desencadeou/",
+    12: "o-texto-exemplifica-obra-de-um-artista-surda-que-promove-uma-experiencia-de-leitura-inovadora/",
+    13: "o-fragmento-da-peca-teatral-de-oswald-de-andrade-ironiza-reacao-da-sociedade-brasileira-dos-anos/",
     14: "viagem-e-ausencia-remetem-um-repertorio-poetico-tradicional-no-poema-voz-lirica-dialoga/",
+    15: "funcao-da-linguagem-que-predomina-nesse-texto-se-caracteriza-por/",
+    16: "nessa-cronica-o-efeito-de-humor-e-basicamente-construido-por-uma/",
     19: "sobre-o-compartilhamento-parental-excessivo-em-midias-sociais-o-texto-destaca/",
     21: "escrita-na-decada-de-1960-narrativa-poe-em-evidencia-uma-dramaticidade-centrada-na/",
+    23: "nesse-cartaz-o-uso-da-imagem-calcado-aliada-ao-texto-verbal-tem-o-objetivo-de/",
     24: "todo-genero-apresenta-elementos-constitutivos-que-condicionam-seu-uso-em-sociedade/",
+    25: "noticia-relata-um-evento-cultural-que-marca/",
+    31: "na-obra-cabeca-de-touro-o-material-descartado-torna-se-objeto-de-arte-por-meio-da/",
     32: "para-convencer-o-leitor-de-que-o-exercicio-fisico-e-importante-o-autor-usa-estrategia-de-divulgar/",
     33: "reconhecido-pela-linguagem-impressionista-raul-pompeia-desenvolveu-na-prosa-poetica-em-que/",
     35: "preocupacao-excessiva-com-o-peso-corporal-pode-provocar-o-desenvolvimento-de-disturbios/",
     38: "o-exito-e-limitacoes-da-tecnologia-utilizada-na-composicao-conto-evidenciam/",
     39: "8850/",
+    40: "o-documento-de-marinetti-de-1909-propoe-os-referenciais-esteticos-futurismo-que-valorizam/",
     43: "o-texto-tem-o-formato-de-uma-carta-de-jogo-e-apresenta-dados-respeito-de-marcelo-gleiser/",
     45: "nesses-versos-ha-uma-exaltacao-ao-sertao-cariri-em-uma-ambientacao-linguisticamente-apoiada/",
     70: "no-texto-o-tratamento-predominante-na-midia-sobre-relacao-entre-saude-e-corpo/",
@@ -47,12 +59,28 @@ ASS = {
     "1e": "https://plataformaassaad.com.br/questao-001-caderno-azul-do-enem-2019-dia-1-espanhol/",
     "2e": "https://plataformaassaad.com.br/?p=12103", "3e": "https://plataformaassaad.com.br/?p=12105",
     "4e": "https://plataformaassaad.com.br/?p=12107", "5e": "https://plataformaassaad.com.br/?p=12109",
+    6: "https://plataformaassaad.com.br/?p=12123", 8: "https://plataformaassaad.com.br/?p=12127",
+    9: "https://plataformaassaad.com.br/?p=12129",
+    10: "https://plataformaassaad.com.br/questao-010-caderno-azul-do-enem-2019-dia-1/",
+    11: "https://plataformaassaad.com.br/questao-11-caderno-azul-do-enem-2019-dia-1/",
+    12: "https://plataformaassaad.com.br/?p=12293", 13: "https://plataformaassaad.com.br/?p=12295",
+    15: "https://plataformaassaad.com.br/?p=12299", 16: "https://plataformaassaad.com.br/?p=12301",
 }
 
 # outras resoluções que a busca mostrou para uma questão específica
 OUTRAS = {
     "5e": [("agatha5e", "El Hombre Electrónico: resolução comentada (Projeto Agatha Edu)",
             "https://projetoagathaedu.com.br/resolucao-questoes-enem/artes/arte-visual/01-enem-2019-el-hombre-electronico.php")],
+    6: [("agatha6", "Questão 6: resolução comentada (Projeto Agatha Edu)",
+         "https://projetoagathaedu.com.br/resolucao-questoes-enem/linguagens/elementos-textuais/03-enem-2019-pela-analise-do-conteudo-constata-se-que-essa-campanha-publicitaria-tem-como-funcao-social.php")],
+    9: [("agatha9", "Questão 9: resolução comentada (Projeto Agatha Edu)",
+         "https://projetoagathaedu.com.br/resolucao-questoes-enem/linguagens/educacao-fisica/15-enem-2019-midias-aliadas-ou-inimigas-da-educacao-fisica-escolar.php")],
+    11: [("agatha11", "Questão 11: resolução comentada (Projeto Agatha Edu)",
+          "https://projetoagathaedu.com.br/resolucao-questoes-enem/linguagens/educacao-fisica/16-enem-2019-esporte-e-cultura-analise-acerca-da-esportivizacao-de-praticas-corporais-nos-jogos-indigenas.php")],
+    13: [("agatha13", "Questão 13: resolução comentada (Projeto Agatha Edu)",
+          "https://projetoagathaedu.com.br/resolucao-questoes-enem/literatura/modernismo/01-enem-2019-o-fragmento-da-peca-teatral-de-oswald-de-andrade-ironiza-a-reacao-da-sociedade-brasileira-dos-anos.php")],
+    15: [("agatha15", "Questão 15: resolução comentada (Projeto Agatha Edu)",
+          "https://projetoagathaedu.com.br/resolucao-questoes-enem/linguagens/funcoes-da-linguagem/01-enem-2019-o-instituto-de-arte-de-chicago-disponibilizou-para-visualizacao-on-line-compartilhamento-ou-download-sob.php")],
 }
 
 
@@ -110,3 +138,21 @@ def inep(k):
     if d.get("nivel"):
         partes.append(f"dificuldade {d['nivel'].lower()} (nota equivalente {d['nota_equivalente']})")
     return "\n\n**Dados do INEP:** " + "; ".join(partes) + "." if partes else ""
+
+
+def recs(k, trecho_ass="analise"):
+    """Recursos do estudante: Descomplica na resposta certa; Assaad e Agatha no trecho indicado."""
+    r = []
+    if k in SLUG:
+        r.append(rec(f"desc{k}", "correta", "Descomplica"))
+    for chave, _, _ in OUTRAS.get(k, []):
+        r.append(rec(chave, "analise", "Projeto Agatha Edu"))
+    if k in ASS:
+        r.append(rec(f"ass{k}", trecho_ass, "Plataforma Assaad"))
+    return r
+
+
+def recsp(k):
+    """Recursos do professor: as mesmas resoluções."""
+    ch = ([f"desc{k}"] if k in SLUG else []) + [c for c, _, _ in OUTRAS.get(k, [])] + ([f"ass{k}"] if k in ASS else [])
+    return recp(*ch)
