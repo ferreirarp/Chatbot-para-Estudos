@@ -14,6 +14,8 @@ FILC = "Filosofia: períodos e temas (complemento)"
 DESC = "https://descomplica.com.br/gabarito-enem/questoes/2020/primeiro-dia/{s}/"
 
 SLUG = {
+    66: "caracteristica-apresentada-dessa-manifestacao-popular-resulta-seguinte-processo-socio-historico",
+    68: "de-acordo-com-o-texto-novos-estudos-tem-valorizado-historia-individuo-por-se-construir",
     67: "os-aspectos-fisicos-apresentados-originam-se-da-atuacao-da-forca-natural-de",
     69: "no-contexto-pensamento-politico-ideia-apresentada-mostra-se-consoante-oa",
     70: "o-acontecimento-historico-mencionado-no-texto-de-salustio-datado-de-c-manteve-correspondencia",
@@ -28,7 +30,8 @@ SLUG = {
 for k, s in SLUG.items():
     novo(f"desc{k}", f"Resolução da questão {k} (Descomplica)", DESC.format(s=s), "comentario")
 # páginas da Plataforma Assaad que a busca associou a cada questão
-ASS = {69: "https://plataformaassaad.com.br/?p=11695", 70: "https://plataformaassaad.com.br/?p=11698",
+ASS = {66: "https://plataformaassaad.com.br/?p=11594", 68: "https://plataformaassaad.com.br/?p=11693",
+       69: "https://plataformaassaad.com.br/?p=11695", 70: "https://plataformaassaad.com.br/?p=11698",
        73: "https://plataformaassaad.com.br/?p=11838", 75: "https://plataformaassaad.com.br/?p=11880",
        76: "https://plataformaassaad.com.br/?p=11882", 77: "https://plataformaassaad.com.br/?p=11885"}
 for k, u in ASS.items():
@@ -53,14 +56,14 @@ F = {
          "C": "Nada no texto fala de rituais religiosos que perderam esse caráter.",
          "D": "Não há restauração de costumes antigos; há adaptação de algo vindo de fora."},
         "Repare nos pares de palavras (soirée → saruê): algo **de fora** foi **adaptado** aqui. Isso é apropriação cultural.",
-        [],
+        [rec("desc66", "correta", "Descomplica"), rec("ass66", "analise", "Plataforma Assaad")],
         [cl(SOC, SOCC, "Cultura, identidade e alteridade", "Quadrilha junina: termos franceses abrasileirados"),
          cl(HIS, DIV, "Cultura Material e imaterial", "Festas juninas e circulação cultural entre Europa e Brasil")],
-        "**Objetivo:** reconhecer um processo de apropriação cultural numa manifestação popular.\n\n**O que facilita:** o texto mostra a origem francesa de cada termo.\n\n**O que dificulta:** quase nada; foi uma das questões mais fáceis da prova.\n\n**Fontes:** não encontramos resolução publicada desta questão nas buscas. Resolvemos por dois caminhos: (1) pelo texto, que só fala de origem estrangeira e adaptação dos termos; (2) por eliminação, já que A, B, C e D descrevem processos que o texto não menciona. Os dois levam à letra E, que coincide com o gabarito oficial.\n\n**Dados do INEP:** habilidade H3 de Ciências Humanas; dificuldade facílima (nota equivalente 497).",
+        "**Objetivo:** reconhecer um processo de apropriação cultural numa manifestação popular.\n\n**O que facilita:** o texto mostra a origem francesa de cada termo.\n\n**O que dificulta:** quase nada; foi uma das questões mais fáceis da prova.\n\n**Fontes:** a resolução da Descomplica indica a letra E, a mesma do gabarito oficial; também consultamos a análise da Plataforma Assaad. Conferimos por dois caminhos: (1) pelo texto, que só fala de origem estrangeira e adaptação dos termos; (2) por eliminação, já que A, B, C e D descrevem processos que o texto não menciona. Os dois também levam à letra E.\n\n**Dados do INEP:** habilidade H3 de Ciências Humanas; dificuldade facílima (nota equivalente 497).",
         "Peça que a turma brinque de marcador de quadrilha e, depois, pesquise a origem de outros comandos (\"balancê\", \"tour\").",
         "As festas juninas, especialmente no Nordeste (Campina Grande, Caruaru), movimentam o turismo; o forró foi reconhecido como Patrimônio Cultural do Brasil pelo IPHAN em 2021.",
-        [],
-        ()),
+        recp("desc66", "ass66"),
+        fontes(66)),
     "67": mc(
         "O mapa mostra o leste da África com o **Vale da Grande Fenda** (linhas tracejadas que descem da região do Mar Vermelho até o sul) e vários **vulcões** ao longo dele.\n\nA pergunta: esses aspectos físicos se originam da atuação de qual força natural?",
         "O Vale da Grande Fenda se forma onde a crosta está sendo **esticada e rasgada**: placas se afastam, o terreno afunda em vales e o magma sobe, formando vulcões. Esse processo é o **rifteamento da crosta terrestre** (*rift* = fenda). Resposta **B**.",
@@ -84,13 +87,13 @@ F = {
          "C": "O texto rejeita a biografia heroica (\"hagiográfica\").",
          "E": "\"Vida de santo\" é usado como crítica a um tipo de biografia, não como objetivo de estudar o divino."},
         "Atenção à expressão \"célebres **ou não**\" e a \"reveladores de uma época\": o indivíduo comum ajuda a ver o dia a dia de um tempo.",
-        [],
+        [rec("desc68", "correta", "Descomplica"), rec("ass68", "analise", "Plataforma Assaad")],
         [cl(HIS, HISC, "Historiografia e fontes históricas", "Nova biografia histórica e história do cotidiano")],
-        "**Objetivo:** compreender uma mudança na forma de escrever a história (a nova biografia).\n\n**O que facilita:** o texto nega claramente a biografia heroica.\n\n**O que dificulta:** o vocabulário (\"hagiográfico\", \"aquisições da história social\").\n\n**Fontes:** não encontramos resolução publicada desta questão nas buscas. Resolvemos por dois caminhos: (1) pela frase final do texto (atores comuns como \"reveladores de uma época\"); (2) por eliminação, já que A, B e C descrevem justamente a biografia tradicional que o texto critica e E confunde a metáfora da \"vida de santo\". Os dois levam à letra D, que coincide com o gabarito oficial.\n\n**Dados do INEP:** habilidade H2 de Ciências Humanas; dificuldade fácil (nota equivalente 609).",
+        "**Objetivo:** compreender uma mudança na forma de escrever a história (a nova biografia).\n\n**O que facilita:** o texto nega claramente a biografia heroica.\n\n**O que dificulta:** o vocabulário (\"hagiográfico\", \"aquisições da história social\").\n\n**Fontes:** a resolução da Descomplica indica a letra D, a mesma do gabarito oficial; também consultamos a análise da Plataforma Assaad. Conferimos por dois caminhos: (1) pela frase final do texto (atores comuns como \"reveladores de uma época\"); (2) por eliminação, já que A, B e C descrevem justamente a biografia tradicional que o texto critica e E confunde a metáfora da \"vida de santo\". Os dois também levam à letra D.\n\n**Dados do INEP:** habilidade H2 de Ciências Humanas; dificuldade fácil (nota equivalente 609).",
         "Apresente *O queijo e os vermes* (questão 52 desta prova) como exemplo: a vida de um moleiro revela as ideias de toda uma época.",
         "Biografias de pessoas comuns e de mulheres e negros antes apagados da história (como as da série \"Enciclopédia Negra\", 2021) seguem essa linha.",
-        [],
-        ()),
+        recp("desc68", "ass68"),
+        fontes(68)),
     "69": mc(
         "O texto apresenta a ideia de **sociedade como sistema justo de cooperação social**, base da **justiça como equidade** (de John Rawls). A cooperação segue regras publicamente reconhecidas e aceitas pelos que cooperam; ela é justa porque todos os participantes podem razoavelmente aceitar seus termos, desde que os outros também aceitem.\n\nA pergunta: no pensamento político, essa ideia está de acordo com o quê?",
         "Uma sociedade baseada em regras que todos aceitariam de comum acordo é a ideia central do **contratualismo**: a ordem política nasce de um pacto entre os indivíduos (Hobbes, Locke, Rousseau). Rawls retoma essa tradição no século XX. Resposta **E**.",
