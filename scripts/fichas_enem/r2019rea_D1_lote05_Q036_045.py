@@ -1,0 +1,187 @@
+#!/usr/bin/env python3
+"""ENEM 2019, reaplicação/PPL, 1º dia (caderno 1, azul): fichas das questões 36 a 45."""
+from base import cl, mc, novo, rec, recp, salvar
+from r2019rea_D1_comum import (ARG, ART, ASP, ASPD, COES, EF, GENLIT, LEIT, LIT, MACRO, PA, PC, POR, PROCLIT, PROVA,
+                               REG, REPLIT, TX, inep, pa)
+
+k36, u36 = pa("36", "As cores, de Orígenes Lessa")
+k37, u37 = pa("37", "Amor de contabilista, de J. C. Carvalho")
+k38, u38 = pa("38", "fanatismo no futebol e identidade do torcedor")
+k39, u39 = pa("39", "percepção do tempo e língua")
+k40, u40 = pa("40", "kalimba: África e Brasil")
+k41, u41 = pa("41", "A dívida, de Aluísio Azevedo")
+k42, u42 = pa("42", "Essas meninas, de Carlos Drummond de Andrade")
+k43, u43 = pa("43", "Comte-Sponville e a justiça na venda de uma casa")
+k44, u44 = pa("44", "Fronteira, de Cornélio Penna")
+k45, u45 = pa("45", "comunidade, comunicação e comunhão")
+
+AG = "https://projetoagathaedu.com.br/resolucao-questoes-enem/"
+U40A = AG + "artes/musica/12-enem-ppl-2019-o-instrumento-feito-de-laminas-metalicas-e-cabaca-e-comum-a-manifestacoes-musicais-na-africa-e-no.php"
+U41A = AG + "literatura/realismo-e-o-naturalismo/01-enem-ppl-2019-nao-digo-que-seja-uma-mulher-perdida-mas-recebeu-uma-educacao-muito-livre-saracoteia.php"
+novo("ag19r40", "ENEM PPL 2019: o instrumento de lâminas metálicas e cabaça (resolução, Projeto Agatha)", U40A, "comentario")
+novo("ag19r41", "ENEM PPL 2019: A dívida, de Aluísio Azevedo (resolução, Projeto Agatha)", U41A, "comentario")
+
+F = {
+    "36": mc(
+        "Trecho do conto **\"As cores\"**, de Orígenes Lessa: Maria Alice, **cega**, lê com os dedos uma história de amor e se pergunta \"como seria cor e o que seria?\"; sabe que seus olhos são \"claros\" e aprendeu que claro é igual a branco. Ela se lembra do Instituto onde conheceu um grande amigo, de voz terna; apaixonaram-se e se beijaram. Os pais a tiraram de lá e, quando ela disse que queria se casar com ele, o pai exclamou: **\"Casar-se com um mulato? Nunca!\"**. E o narrador conclui: **\"Mulato era cor.\"** Ela nunca mais voltou ao Instituto.\n\nA pergunta: a que compreensão a condição da personagem e os desdobramentos da narrativa conduzem o leitor?",
+        "Maria Alice não enxerga cores e não entende o que elas são; para ela, o amado era uma voz, uma pessoa. Quem \"vê\" a cor é o pai, que proíbe o casamento porque o rapaz é \"mulato\". A frase \"Mulato era cor\" mostra que a única cor que ela conheceu de fato foi a do preconceito. As cores funcionam como **metáfora da discriminação racial**. Resposta **A**.",
+        {"B": "A cegueira não define as relações: Maria Alice ama sem ver; é o preconceito de quem vê que interfere.",
+         "C": "Não há comparação entre formas de amar de gerações diferentes; há um pai que impõe o racismo.",
+         "D": "O impedimento é racial (\"mulato\"), não social ou econômico.",
+         "E": "Não se trata de ingenuidade juvenil, e sim de discriminação racial disfarçada de tradição familiar."},
+        "Releia a frase curta logo depois da fala do pai: \"**Mulato era cor.**\" Que sentido \"cor\" ganha ali?",
+        [rec(k36, "correta", "Plataforma Assaad")],
+        [cl(POR, LIT, PROCLIT, "Racismo e cegueira no conto As cores, de Orígenes Lessa"),
+         cl(POR, LIT, REPLIT, "Metáfora das cores na narrativa")],
+        "**Objetivo:** interpretar o sentido metafórico das cores num conto.\n\n**O que facilita:** a frase \"Mulato era cor\" dá a chave de leitura.\n\n**O que dificulta:** B atrai quem se fixa na cegueira da personagem; D e E diluem o racismo em \"diferenças sociais\" ou \"tradições\".\n\n" + inep("H17", "fácil", 556),
+        "Discuta como o conto revela que o racismo é aprendido socialmente (a personagem, que não vê cores, não o tinha). Relacione com a ideia de que raça é uma construção social.",
+        "O racismo em relacionamentos e famílias segue tema de debates e de produções culturais; o casamento inter-racial só foi plenamente legalizado nos EUA em 1967.",
+        recp(k36, "assaad19_indice"),
+        (u36,)),
+    "37": mc(
+        "Conto **\"Amor de contabilista\"**, de J. C. Carvalho: uma carta começa \"Prezada senhorita, tenho a honra de comunicar a V. S.\" que, de acordo com o \"ilustre progenitor\" dela, o tabelião juramentado Francisco Guedes, estabelecido à Rua da Praia, nº 632, o remetente resolveu **dar por encerrado o noivado**, pois, como contabilista-chefe dos Armazéns Penalva, \"conceituada firma desta praça\", não terá \"tempo útil para os deveres conjugais\". \"Outrossim, participo que vou continuar trabalhando no **varejo da mancebia**\", como faz desde que se formou em 17 de maio de 1932, em solenidade com o presidente do Estado e outras autoridades. \"Sem mais, creia-me de V. S. patrício e admirador, Sabugosa de Castro.\"\n\nA pergunta: o humor decorre da incompatibilidade entre o quê?",
+        "Um rompimento de noivado é um assunto íntimo, entre duas pessoas que tinham uma relação amorosa. Mas o noivo escreve como num ofício comercial: \"V. S.\", \"outrossim\", \"firma desta praça\", endereço do sogro, data da formatura, \"varejo da mancebia\" (jargão de comércio para falar de amantes). O cômico vem da **incompatibilidade entre a linguagem empregada e os papéis sociais dos interlocutores** (noivo e noiva). Resposta **B**.",
+        {"A": "O objetivo é informar o fim do noivado, e a carta é um gênero adequado a isso; o problema é o registro, não o gênero.",
+         "C": "As expressões burocráticas não são \"antigas\" em si; o efeito cômico vem do contraste com a relação amorosa.",
+         "D": "As formas de tratamento cerimoniosas cumprem a estrutura de uma carta formal; o descompasso é com a relação entre noivos.",
+         "E": "O rigor formal combina com a profissão de contabilista; essa compatibilidade é justamente a fonte da piada."},
+        "Imagine quem escreve e para quem: **um noivo para a noiva**. Agora releia a carta. Ela soa como carta de amor ou como ofício de empresa?",
+        [rec(k37, "correta", "Plataforma Assaad")],
+        [cl(POR, ASP, REG, "Registro burocrático em carta de rompimento: humor por inadequação"),
+         cl(POR, ARG, "papéis sociais e comunicativos dos interlocutores", "Linguagem e relação entre remetente e destinatário")],
+        "**Objetivo:** reconhecer o efeito de humor produzido pela inadequação do registro à situação.\n\n**O que facilita:** o contraste é evidente para quem imagina a situação.\n\n**O que dificulta:** E é muito atraente, porque a linguagem combina com a profissão do remetente; mas justamente por isso não há incompatibilidade entre esses dois elementos. A incompatibilidade está entre a linguagem e a relação de noivos.\n\n" + inep("H25", "difícil", 678),
+        "Peça que os alunos reescrevam a carta em registro afetivo e depois em registro de mensagem instantânea, comparando os efeitos.",
+        "Memes e vídeos de humor exploram com frequência a mistura de registros (linguagem jurídica ou corporativa em situações íntimas).",
+        recp(k37, "assaad19_indice"),
+        (u37,)),
+    "38": mc(
+        "Texto de H. H. B. Reis (*Futebol e violência*): a identificação simbólica com o time pode levar torcedores a ações agressivas. Em indivíduos que **não têm identidade própria**, ela pode fazer com que **não percebam os limites entre a sua vida e a da equipe** ou do ídolo, vivendo suas emoções pelo sucesso e pela derrota do clube. Alguns torcedores organizados vivem para a torcida e perdem outras referências, pois é essa experiência compensatória que lhes dá identidade. A probabilidade de alguém se tornar fanático está diretamente ligada à construção de sua identidade.\n\nA pergunta: o que se observa sobre o fanatismo futebolístico?",
+        "O texto liga o fanatismo à **fragilidade identitária**: quem não tem identidade própria passa a não distinguir sua vida da vida do clube ou do ídolo. Resposta **B**.",
+        {"A": "O texto fala de falta de identidade **própria** do indivíduo, não de crise de valores morais na sociedade.",
+         "C": "É o contrário: o fanatismo se **fortalece** justamente em quem não separa sua vida da do clube.",
+         "D": "O texto diz que o fanatismo vem da **falta** de identidade própria, e não de uma identidade forjada pelo clube.",
+         "E": "O texto não restringe o fanatismo às torcidas jovens."},
+        "Procure a frase que liga **fanatismo** e **identidade**: \"A probabilidade de um indivíduo se tornar um torcedor fanático está diretamente relacionada com a construção da sua identidade.\"",
+        [rec(k38, "correta", "Plataforma Assaad")],
+        [cl(EF, PC, "o esporte", "Torcida, fanatismo e identidade no futebol"),
+         cl(EF, PC, "performance corporal e identidades juvenis", "Identificação simbólica com clubes e ídolos")],
+        "**Objetivo:** compreender a relação proposta entre fanatismo e construção da identidade.\n\n**O que facilita:** a ideia é repetida várias vezes no texto.\n\n**O que dificulta:** D usa as mesmas palavras do texto (identidade própria, clube, ídolos) com sentido invertido.\n\n" + inep("H11", "fácil", 544),
+        "Debata com a turma a violência entre torcidas e as medidas adotadas (torcida única, Estatuto do Torcedor), relacionando-as à reflexão do texto sobre identidade.",
+        "Brigas entre torcidas organizadas continuam levando a punições como jogos com torcida única e a debates sobre a Lei Geral do Esporte.",
+        recp(k38, "assaad19_indice"),
+        (u38,)),
+    "39": mc(
+        "Texto do *Nexo Jornal*, **\"Como a percepção do tempo muda de acordo com a língua\"**: línguas diferentes descrevem o tempo de maneiras distintas, e as palavras usadas **moldam nossa percepção** de sua passagem. Um estudo publicado pela Associação Americana de Psicologia mostra que conceitos abstratos como a duração do tempo não são universais; a percepção muda conforme a língua falada, e um mesmo bilíngue muda sua estimativa ao trocar de língua. O pesquisador diz que isso se encaixa nas evidências de que **a linguagem se entremeia em nossos sentidos mais básicos** (emoções, visão e, ao que parece, sensação de tempo).\n\nA pergunta: o estudo reconhece a importância de quê?",
+        "O estudo mostra que a língua que usamos influencia até a forma como percebemos o tempo; o pesquisador generaliza: a linguagem está presente nas emoções, na percepção visual e na sensação de tempo. O que se reconhece é a importância **das linguagens e de seus usos na vida das pessoas**. Resposta **D**.",
+        {"A": "O estudo não trata de como o cérebro compreende o tempo em geral, e sim de como a **língua** interfere nessa percepção.",
+         "B": "O texto relata uma pesquisa, mas não discute a importância das pesquisas sobre cognição em geral.",
+         "C": "A expressão \"whorfiana\" aparece no título do estudo, mas o texto não avalia a teoria para a área da linguagem.",
+         "E": "Os bilíngues são o objeto da pesquisa; o texto não diz que o bilinguismo desenvolve o intelecto."},
+        "Leia a fala final do pesquisador: ela generaliza o resultado. **O que** se entremeia em nossos sentidos?",
+        [rec(k39, "correta", "Plataforma Assaad")],
+        [cl(POR, TX, LEIT, "Divulgação científica sobre língua e percepção do tempo"),
+         cl(POR, ASPD, MACRO, "Generalização a partir de resultado de pesquisa")],
+        "**Objetivo:** identificar a ideia central de um texto de divulgação científica.\n\n**O que facilita:** a frase de abertura e a citação final dizem a mesma coisa.\n\n**O que dificulta:** A, C e E pegam termos do texto (cérebro, whorfiana, bilíngue) e os transformam em tese; a nível difícil vem dessa proximidade.\n\n" + inep("H4", "difícil", 674),
+        "Compare expressões de tempo em português, inglês e espanhol (\"tempo longo\", \"um tempo grande\") e discuta se a língua muda o modo como imaginamos o tempo.",
+        "Pesquisas sobre bilinguismo e cognição seguem em expansão, com estudos sobre como trocar de língua altera decisões, emoções e memória.",
+        recp(k39, "assaad19_indice"),
+        (u39,)),
+    "40": mc(
+        "**Texto I:** fotografia de um músico da cultura lupa (norte de Angola) tocando uma **kalimba** (lamelofone), instrumento de lâminas metálicas sobre uma cabaça. **Texto II:** aquarela de **Debret** (1826) mostrando um cortejo carnavalesco de escravizados vestidos à europeia, no Rio de Janeiro, em que um deles toca o mesmo tipo de instrumento.\n\nA pergunta: apesar da distância geográfica (o Atlântico) e temporal, o que a semelhança do instrumento demonstra?",
+        "O mesmo instrumento aparece na África e no Brasil porque foi trazido pelos africanos escravizados e incorporado às manifestações musicais daqui (como o cortejo de carnaval de Debret). Isso demonstra a **influência da cultura africana na construção da musicalidade brasileira**. Resposta **B**.",
+        {"A": "O músico angolano da foto não é escravizado; o instrumento pertence à cultura africana em geral, não só à condição de escravizado.",
+         "C": "A condição colonial comum não explica a presença do mesmo instrumento; a explicação é a diáspora africana.",
+         "D": "As imagens não falam de pouca variedade de instrumentos; mostram a permanência de um deles.",
+         "E": "Os registros documentam a tradição, mas não são eles que a difundem ou mantêm; o que o paralelo mostra é a influência africana."},
+        "Pergunte-se: **como** um instrumento angolano chegou a um cortejo no Rio de Janeiro do século XIX?",
+        [rec(k40, "correta", "Plataforma Assaad"), rec("ag19r40", "C", "Projeto Agatha")],
+        [cl(ART, PA, "Música", "Kalimba/lamelofone: herança africana na música brasileira"),
+         cl(ART, PA, "Inclusão, diversidade e multiculturalidade nas produções artísticas", "Debret e o registro de manifestações afro-brasileiras")],
+        "**Objetivo:** reconhecer a influência africana na música brasileira a partir de imagens.\n\n**O que facilita:** o enunciado já informa que o instrumento é comum à África e ao Brasil.\n\n**O que dificulta:** A é atraente porque o Texto II mostra escravizados; mas o Texto I mostra um músico africano livre, e o que une as imagens é a cultura africana.\n\n" + inep("H14", "mediana", 588),
+        "Apresente instrumentos de origem africana presentes na música brasileira (berimbau, agogô, cuíca, atabaque) e ouça gravações de kalimba e de mbira.",
+        "A Lei 10.639/2003 tornou obrigatório o ensino de história e cultura afro-brasileira, e a música é uma das portas de entrada mais usadas nas escolas.",
+        recp(k40, "ag19r40", "assaad19_indice"),
+        (u40, U40A)),
+    "41": mc(
+        "Trecho do conto **\"A dívida\"**, de Aluísio Azevedo (fim do século XIX): um velho amigo do pai aconselha o bacharel: a moça \"recebeu uma educação muito livre, saracoteia sozinha por toda a cidade\", está habituada ao luxo, \"não é mulher com quem a gente se case\"; além disso, o rapaz \"ainda não tem onde cair morto\". O narrador revela: o bacharel **queria mesmo ser dissuadido**, \"não pelas consequências morais do casamento, mas pela **obrigação** que este lhe impunha **de satisfazer uma dívida de vinte contos de réis**\", da qual não juntara nem um terço.\n\nA pergunta: em que se manifesta a visão crítica do narrador, em consonância com o Realismo?",
+        "O narrador desmascara o personagem: o motivo verdadeiro para desistir da moça não é moral nem sentimental, é **dinheiro** (a dívida de vinte contos que o casamento o obrigaria a pagar). A crítica realista está na **sobreposição da preocupação financeira ao sentimento amoroso**. Resposta **E**.",
+        {"A": "A caracterização pejorativa da moça é feita pelo **amigo do pai**, não pelo narrador; o narrador critica o bacharel.",
+         "B": "O texto não ironiza os valores morais do casamento; diz que eles nem eram a preocupação do bacharel.",
+         "C": "A oposição não é entre amor e trabalho, e sim entre amor e dinheiro (a dívida).",
+         "D": "Não há sentimentalismo nem caricatura do casamento; há cálculo financeiro."},
+        "Separe a **fala do amigo** (1º parágrafo) do **comentário do narrador** (2º parágrafo). A crítica do narrador está no segundo.",
+        [rec(k41, "correta", "Plataforma Assaad"), rec("ag19r41", "C", "Projeto Agatha")],
+        [cl(POR, LIT, PROCLIT, "Realismo: interesse financeiro acima do amor em Aluísio Azevedo"),
+         cl(POR, LIT, "articulações entre os recursos expressivos e estruturais do texto literário e o processo social relacionado ao momento de sua produção", "Narrador realista que desmascara motivações")],
+        "**Objetivo:** reconhecer a visão crítica do narrador realista.\n\n**O que facilita:** a oração \"não pelas consequências morais [...], mas pela obrigação [...] de satisfazer uma dívida\" deixa clara a motivação.\n\n**O que dificulta:** A confunde a voz do amigo com a do narrador.\n\n" + inep("H15", "mediana", 626),
+        "Compare com *Senhora*, de José de Alencar, em que o casamento também envolve dinheiro, e discuta a diferença entre a visão romântica e a realista.",
+        "Pesquisas sobre finanças e relacionamentos mostram que dinheiro segue entre as principais causas de conflito entre casais.",
+        recp(k41, "ag19r41", "assaad19_indice"),
+        (u41, U41A)),
+    "42": mc(
+        "Texto de Carlos Drummond de Andrade, **\"Essas meninas\"**: \"**As** alegres meninas que passam na rua, com suas pastas escolares\"; \"**As** alegres meninas que estão sempre rindo\" do besouro que pousou no vestido da professora; \"**essas** meninas; **essas** coisas sem importância\". O uniforme as despersonaliza, mas o riso de cada uma as diferencia. Hoje estavam sérias: faltava uma delas; o jornal noticiara o crime, o corpo encontrado em lugar ermo. Último parágrafo: \"**As** alegres meninas, agora sérias, tornaram-se **adultas de uma hora para outra; essas mulheres.**\"\n\nA pergunta: no último parágrafo, para que contribui a recorrência de \"as\" e \"essas\"?",
+        "O texto vinha repetindo \"as alegres meninas\" e \"essas meninas\". No final, a mesma estrutura reaparece, mas com uma troca brusca: \"**essas mulheres**\". A repetição faz o leitor perceber o contraste entre o antes e o depois e **intensifica a ideia do súbito amadurecimento** causado pela violência. Resposta **A**.",
+        {"B": "O texto diz que o riso diferencia cada menina; não fala em falta de identidade na adolescência.",
+         "C": "A ordem dos fatos é dada por \"hoje de manhã\" e \"agora\", não pela repetição dos determinantes.",
+         "D": "O crime é narrado no parágrafo anterior; o último parágrafo trata do efeito sobre as meninas.",
+         "E": "A banalidade dos assuntos aparece no início (\"coisas sem importância\"), não no último parágrafo."},
+        "Compare a última expressão do texto com as anteriores: \"essas **meninas**\" virou \"essas **mulheres**\". O que mudou?",
+        [rec(k42, "correta", "Plataforma Assaad")],
+        [cl(POR, ASP, COES, "Repetição de artigo e pronome demonstrativo como recurso expressivo"),
+         cl(POR, LIT, GENLIT, "Conto lírico de Drummond sobre violência e perda da inocência")],
+        "**Objetivo:** reconhecer o efeito de sentido da repetição de determinantes.\n\n**O que facilita:** a oposição meninas/mulheres está no próprio parágrafo final.\n\n**O que dificulta:** quase nada; foi uma questão facílima.\n\n" + inep("H18", "facílima", 486),
+        "Discuta com cuidado o tema da violência contra meninas e o modo como o texto trata o trauma coletivo sem descrever o crime.",
+        "A violência contra meninas e mulheres continua em níveis altos no Brasil, segundo o Anuário Brasileiro de Segurança Pública.",
+        recp(k42, "assaad19_indice"),
+        (u42,)),
+    "43": mc(
+        "Trecho de André Comte-Sponville (*Pequeno tratado das grandes virtudes*): você vende uma casa em que morou anos e a conhece melhor que qualquer comprador. A justiça manda informar qualquer defeito e até problemas com a vizinhança, mesmo que a lei não obrigue. A lei pode ordenar ou ignorar, \"mas a justiça sempre manda fazê-lo\". Seria pouco vantajoso? \"Onde se viu a justiça ser fácil ou vantajosa?\" Ela só é virtude \"em quem a pratica\". \"Devemos então renunciar nosso próprio interesse? **Claro que não. Mas devemos submetê-lo à justiça**, e não o contrário.\"\n\nA pergunta: que ideia o autor defende no processo de convencimento do leitor?",
+        "Para o autor, ser justo é agir levando em conta o outro (o comprador) mesmo quando isso não traz vantagem e a lei não exige: o interesse pessoal é legítimo, mas deve ficar **submetido** ao que é justo para todos. Assim, a prática da justiça **pressupõe o bem comum**. Resposta **E**.",
+        {"A": "É a armadilha principal: o autor diz explicitamente que **não** devemos renunciar ao nosso interesse; ele deve ser submetido à justiça, não ao interesse do outro.",
+         "B": "O autor admite que vender pode ficar menos vantajoso, mas não diz que comércio lucrativo e justiça sejam incompatíveis.",
+         "C": "O texto mostra o contrário: a lei pode ignorar o problema, enquanto a justiça sempre manda informar.",
+         "D": "O autor reconhece que \"nem todos nós fazemos isso\"; não afirma que o impulso para a justiça seja inato."},
+        "Leia com atenção as perguntas e respostas do último parágrafo: o autor **não** manda renunciar ao próprio interesse.",
+        [rec(k43, "correta", "Plataforma Assaad")],
+        [cl(POR, ARG, "formas de apresentação de diferentes pontos de vista", "Tese filosófica sobre justiça e interesse pessoal"),
+         cl(POR, ARG, "organização e progressão textual", "Exemplo, objeção antecipada e perguntas retóricas")],
+        "**Objetivo:** identificar a tese de um texto filosófico-argumentativo.\n\n**O que facilita:** o exemplo da casa é concreto.\n\n**O que dificulta:** A é muito próxima, porque o texto pede consideração pelo comprador; mas o autor recusa explicitamente a renúncia ao próprio interesse. Um resumo de resolução encontrado na busca parecia inclinar-se para a A; seguimos o gabarito oficial (E), que é coerente com o último parágrafo do texto.\n\n" + inep("H23", "mediana", 627),
+        "Proponha dilemas do cotidiano (troco a mais, vender um celular com defeito) e discuta a diferença entre o que a lei exige e o que a justiça pede.",
+        "O Código de Defesa do Consumidor obriga a informar vícios de produtos e serviços, mas muitas situações do dia a dia ficam fora da lei, como o texto discute.",
+        recp(k43, "assaad19_indice"),
+        (u43,)),
+    "44": mc(
+        "Trecho de **\"Fronteira\"**, de Cornélio Penna: \"As montanhas correm agora, lá fora, umas atrás das outras, **hostis e espectrais**, desertas de vontades novas que as humanizem, esquecidas já dos antigos homens lendários\". Elas \"carregam nos seus dorsos poderosos as pequenas cidades decadentes, como uma **doença aviltante e tenaz**\"; não podendo matá-las nem arrancá-las de si, \"**resignam-se** e as ocultam com sua vegetação escura\" e guardam \"o seu **sonho** imperial de ferro e ouro\".\n\nA pergunta: em que medida a projeção lírica da paisagem se alinha ao poético?",
+        "As montanhas, seres inanimados, recebem vida e sentimentos: \"correm\", são \"hostis\", têm \"dorsos\", carregam as cidades como uma doença, não conseguem \"matá-las\", \"resignam-se\" e guardam um \"sonho\". A linguagem **reveste o inanimado de vitalidade e ressentimento**. Resposta **B**.",
+        {"A": "O texto opõe montanhas e homens (as cidades são uma \"doença\"); não há identidade entre homem e natureza.",
+         "C": "As cidades são \"decadentes\"; não há prosperidade congelada.",
+         "D": "Quase não há cores ou formas descritas; a força está nos sentimentos atribuídos às montanhas.",
+         "E": "A menção ao \"sonho imperial de ferro e ouro\" alude à mineração, mas o recurso poético destacado é a personificação, não o registro da ruína."},
+        "Sublinhe os verbos e adjetivos ligados às **montanhas**. São próprios de coisas ou de seres vivos?",
+        [rec(k44, "correta", "Plataforma Assaad")],
+        [cl(POR, LIT, REPLIT, "Personificação da paisagem mineira em Cornélio Penna"),
+         cl(POR, LIT, GENLIT, "Prosa poética e lirismo no romance Fronteira")],
+        "**Objetivo:** reconhecer a personificação como recurso que aproxima a prosa da poesia.\n\n**O que facilita:** os verbos humanos são numerosos.\n\n**O que dificulta:** E é atraente para quem conhece a história das cidades mineiras do ouro; mas a pergunta é sobre o recurso poético.\n\n" + inep("H16", "mediana", 624),
+        "Relacione o trecho às cidades históricas de Minas Gerais e à decadência após o ciclo do ouro; peça que os alunos descrevam uma paisagem conhecida personificando-a.",
+        "A mineração continua a transformar as montanhas de Minas, com debates sobre barragens e preservação após as tragédias de Mariana (2015) e Brumadinho (2019).",
+        recp(k44, "assaad19_indice"),
+        (u44,)),
+    "45": mc(
+        "Trecho de H. H. Couto (*O Tao da linguagem*): \"Eu gostaria de comentar brevemente as afinidades existentes entre **comunidade, comunicação e comunhão**. **Essas afinidades começam no próprio radical das palavras em questão.**\" Para estudar a interação comunicativa, é preciso considerar sua ecologia; não basta a proximidade espacial, é preciso que os interlocutores entrem em comunhão; a comunicação ideal se dá numa comunidade, entre indivíduos em comunhão.\n\nA pergunta: para convencer o leitor dessas afinidades, o que o autor faz?",
+        "O autor começa observando que as três palavras têm o **mesmo radical** (com-, comum), ou seja, **parte de uma informação gramatical** (a formação das palavras) para depois mostrar a relação entre os conceitos. Resposta **C**.",
+        {"A": "O texto não fala de comunidades do interior nem nega a força de comunidade alguma.",
+         "B": "O autor diz explicitamente \"sem trocadilhos\"; ele não joga com a ambiguidade, usa a origem comum das palavras.",
+         "D": "O texto é técnico e conceitual; não recorre à emoção do leitor.",
+         "E": "\"Comunhão\" é usada no sentido de partilha, não no sentido religioso."},
+        "Procure a frase que explica de onde vêm as \"afinidades\": elas começam no **radical** das palavras.",
+        [rec(k45, "correta", "Plataforma Assaad")],
+        [cl(POR, ARG, "organização e progressão textual", "Argumento a partir da formação das palavras"),
+         cl(POR, "Gramática da língua portuguesa (complemento)", "Morfologia (classes de palavras)", "Radical comum de comunidade, comunicação e comunhão")],
+        "**Objetivo:** identificar a estratégia argumentativa inicial do texto.\n\n**O que facilita:** a segunda frase do texto anuncia o argumento morfológico.\n\n**O que dificulta:** B atrai quem nota o jogo sonoro entre as palavras, mas o autor afasta o trocadilho.\n\n" + inep("H24", "mediana", 609),
+        "Faça um exercício de família de palavras com os alunos (comum, comunidade, comungar, comunicar) e discuta como a etimologia pode servir de argumento.",
+        "Discussões sobre bolhas nas redes sociais mostram que estar \"conectado\" não garante comunicação, o que dialoga com a ideia de comunhão do texto.",
+        recp(k45, "assaad19_indice"),
+        (u45,)),
+}
+
+salvar(PROVA, F)
