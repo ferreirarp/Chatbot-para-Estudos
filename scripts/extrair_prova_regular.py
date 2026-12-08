@@ -54,6 +54,12 @@ TAMANHO_MIN_CARACTERE = 3.5         # ignora microtexto de segurança (2024: cor
 PERFIS = {
     "2023": {"largura": 566.9, "TOPO": 60.0, "BASE": 740.0, "X_ESQ": 25.0, "X_DIR": 545.0,
              "DIVISORIA": (280.0, 288.0), "COM_LINHA_DIVISORIA": True},
+    # 2018: dois tamanhos de página (o mesmo leiaute deslocado ~2,5 pt);
+    # linha entre as colunas em x = 311,7 / 314,2; rodapé a partir de 765
+    "2018a": {"largura": 623.1, "TOPO": 92.0, "BASE": 763.0, "X_ESQ": 52.0, "X_DIR": 571.0,
+              "DIVISORIA": (307.0, 317.0), "COM_LINHA_DIVISORIA": True},
+    "2018b": {"largura": 628.1, "TOPO": 95.0, "BASE": 766.0, "X_ESQ": 54.0, "X_DIR": 574.0,
+              "DIVISORIA": (309.5, 319.5), "COM_LINHA_DIVISORIA": True},
     "2024": {"largura": 636.6, "TOPO": 95.0, "BASE": 780.0, "X_ESQ": 50.0, "X_DIR": 578.0,
              "DIVISORIA": (311.5, 324.5), "COM_LINHA_DIVISORIA": False},
 }
