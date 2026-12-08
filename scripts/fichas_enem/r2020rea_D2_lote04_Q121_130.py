@@ -5,9 +5,10 @@ from base import cl, mc, novo, rec, recp, salvar
 PROVA = "2020_reaplicacao_D2_CD7"
 BIO, QUI, FIS = "Biologia", "Química", "Física"
 
-# páginas da Plataforma Assaad que apareceram nas buscas desta sessão (a Q122 não apareceu)
+# páginas da Plataforma Assaad que apareceram nas buscas (a da Q122 foi achada na revisão de links)
 ASS = {
     121: "https://plataformaassaad.com.br/questao-121-caderno-azul-do-enem-2020-ppl-dia-2/",
+    122: "https://plataformaassaad.com.br/?p=21842",
     123: "https://plataformaassaad.com.br/?p=21845",
     124: "https://plataformaassaad.com.br/?p=21848",
     125: "https://plataformaassaad.com.br/?p=21847",
@@ -68,13 +69,13 @@ F = {
          "D": "Os itens 1 e 3 estão certos, mas \"transmissão do frio entre os alimentos\" está errado: o que importa é a convecção do ar.",
          "E": "Os itens 1 e 2 estão certos, mas o espaço atrás serve para **permitir** a troca de calor do dissipador, não para isolar."},
         "Em física não existe \"fluxo de frio\": só **calor**, que vai do quente para o frio. E o dissipador precisa **liberar** calor.",
-        [rec("ag122", "correta", "Projeto Agatha")],
+        [rec("ass122", "correta", "Plataforma Assaad"), rec("ag122", "analise", "Projeto Agatha")],
         [cl(FIS, "O calor e os fenômenos térmicos", "Máquinas térmicas", "Refrigerador: retirar calor de dentro e liberar no dissipador"),
          cl(FIS, "O calor e os fenômenos térmicos", "Transferência de calor e equilíbrio térmico", "Convecção do ar dentro da geladeira")],
-        "**Objetivo:** justificar recomendações de uso da geladeira com conceitos de calor e convecção.\n\n**O que facilita:** as recomendações são conhecidas no dia a dia.\n\n**O que dificulta:** abandonar a ideia de \"frio que sai\" (A e B) e perceber que o dissipador precisa trocar calor (B e E).\n\n**Dados do INEP:** H6 (relacionar informações para compreender manuais de instalação ou utilização de aparelhos); mediana (nota 621).\n\n**Resolução publicada:** não encontrei a página da Plataforma Assaad desta questão nas buscas; usei a resolução do Projeto Agatha, que indica C, como o gabarito oficial.",
+        "**Objetivo:** justificar recomendações de uso da geladeira com conceitos de calor e convecção.\n\n**O que facilita:** as recomendações são conhecidas no dia a dia.\n\n**O que dificulta:** abandonar a ideia de \"frio que sai\" (A e B) e perceber que o dissipador precisa trocar calor (B e E).\n\n**Dados do INEP:** H6 (relacionar informações para compreender manuais de instalação ou utilização de aparelhos); mediana (nota 621).\n\n**Resolução publicada:** as resoluções da Plataforma Assaad e do Projeto Agatha (nos recursos) indicam C, como o gabarito oficial.",
         "Ponha a mão (com cuidado) na serpentina traseira de uma geladeira ligada: ela está quente. Pergunte de onde vem esse calor.",
         "Etiquetas do Procel mostram o consumo das geladeiras; hábitos como abrir menos a porta e afastar o aparelho da parede reduzem a conta de luz.",
-        recp("ag122"),
+        recp("ass122", "ag122"),
         fontes(122)),
     "123": mc(
         "Usinas hidrelétricas são vistas como \"energia limpa\", mas causam problemas: algumas espécies aquáticas proliferam e outras somem, e a **diversidade de peixes (ictiofauna)** cai.\n\nA pergunta: num primeiro momento, essas mudanças se devem a quê?",

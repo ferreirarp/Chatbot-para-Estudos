@@ -2014,10 +2014,17 @@
   "dica": "Em física não existe \"fluxo de frio\": só **calor**, que vai do quente para o frio. E o dissipador precisa **liberar** calor.",
   "recursos": [
    {
+    "titulo": "Questão 122 do ENEM 2020 PPL, caderno azul (dia 2): resolução comentada (Plataforma Assaad)",
+    "url": "https://plataformaassaad.com.br/?p=21842",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Plataforma Assaad"
+   },
+   {
     "titulo": "ENEM PPL 2020, questão 122 (caderno azul): resolução (Projeto Agatha)",
     "url": "https://projetoagathaedu.com.br/resolucao-questoes-enem/fisica/termologia/04-enem-ppl-2020-em-um-manual-de-instrucoes-de-uma-geladeira-constam-as-seguintes-recomendacoes.php",
     "tipo": "comentario",
-    "trecho": "correta",
+    "trecho": "analise",
     "credito": "Projeto Agatha"
    }
   ],
@@ -2036,10 +2043,15 @@
    }
   ],
   "professor": {
-   "analise": "**Objetivo:** justificar recomendações de uso da geladeira com conceitos de calor e convecção.\n\n**O que facilita:** as recomendações são conhecidas no dia a dia.\n\n**O que dificulta:** abandonar a ideia de \"frio que sai\" (A e B) e perceber que o dissipador precisa trocar calor (B e E).\n\n**Dados do INEP:** H6 (relacionar informações para compreender manuais de instalação ou utilização de aparelhos); mediana (nota 621).\n\n**Resolução publicada:** não encontrei a página da Plataforma Assaad desta questão nas buscas; usei a resolução do Projeto Agatha, que indica C, como o gabarito oficial.",
+   "analise": "**Objetivo:** justificar recomendações de uso da geladeira com conceitos de calor e convecção.\n\n**O que facilita:** as recomendações são conhecidas no dia a dia.\n\n**O que dificulta:** abandonar a ideia de \"frio que sai\" (A e B) e perceber que o dissipador precisa trocar calor (B e E).\n\n**Dados do INEP:** H6 (relacionar informações para compreender manuais de instalação ou utilização de aparelhos); mediana (nota 621).\n\n**Resolução publicada:** as resoluções da Plataforma Assaad e do Projeto Agatha (nos recursos) indicam C, como o gabarito oficial.",
    "em_sala": "Ponha a mão (com cuidado) na serpentina traseira de uma geladeira ligada: ela está quente. Pergunte de onde vem esse calor.",
    "atualidades": "Etiquetas do Procel mostram o consumo das geladeiras; hábitos como abrir menos a porta e afastar o aparelho da parede reduzem a conta de luz.",
    "recursos": [
+    {
+     "titulo": "Questão 122 do ENEM 2020 PPL, caderno azul (dia 2): resolução comentada (Plataforma Assaad)",
+     "url": "https://plataformaassaad.com.br/?p=21842",
+     "tipo": "comentario"
+    },
     {
      "titulo": "ENEM PPL 2020, questão 122 (caderno azul): resolução (Projeto Agatha)",
      "url": "https://projetoagathaedu.com.br/resolucao-questoes-enem/fisica/termologia/04-enem-ppl-2020-em-um-manual-de-instrucoes-de-uma-geladeira-constam-as-seguintes-recomendacoes.php",
@@ -2050,6 +2062,7 @@
   "pesquisado_em": "2026-12-03",
   "revisado": false,
   "fontes_consultadas": [
+   "https://plataformaassaad.com.br/?p=21842",
    "https://projetoagathaedu.com.br/resolucao-questoes-enem/fisica/termologia/04-enem-ppl-2020-em-um-manual-de-instrucoes-de-uma-geladeira-constam-as-seguintes-recomendacoes.php"
   ]
  },
@@ -3781,7 +3794,15 @@
    "E": "A loja 5 tem a menor média **simples** dos três preços ((90 + 116 + 202) ÷ 3 = 136), mas a compra tem 3 galões de T1, o mais caro nela; total R$ 790 (conta conferida)."
   },
   "dica": "É uma **média ponderada**: multiplique cada preço pela quantidade de galões antes de somar.",
-  "recursos": [],
+  "recursos": [
+   {
+    "titulo": "Questão 151 do ENEM 2020 PPL, caderno azul (dia 2): resolução comentada (Plataforma Assaad)",
+    "url": "https://plataformaassaad.com.br/?p=22337",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Plataforma Assaad"
+   }
+  ],
   "classificacao": [
    {
     "disciplina": "Matemática",
@@ -3797,13 +3818,22 @@
    }
   ],
   "professor": {
-   "analise": "**Objetivo:** comparar custos com pesos diferentes (média ponderada).\n\n**O que facilita:** o número de galões é o mesmo em todas as lojas.\n\n**O que dificulta:** quem faz a média simples dos três preços escolhe a loja 5 (E). Conferi por dois caminhos: totais ponderados (784 é o menor) e diferenças em relação à loja 1 (todas as outras ficam R$ 4 a R$ 10 acima).\n\n**Dados do INEP:** H29 (utilizar informações expressas em gráficos ou tabelas para fazer inferências); mediana (nota 712).\n\n**Resolução publicada:** não localizei, nas buscas desta sessão, resolução específica desta questão da reaplicação; a resposta foi conferida por dois caminhos (descritos acima) e bate com o gabarito oficial.",
+   "analise": "**Objetivo:** comparar custos com pesos diferentes (média ponderada).\n\n**O que facilita:** o número de galões é o mesmo em todas as lojas.\n\n**O que dificulta:** quem faz a média simples dos três preços escolhe a loja 5 (E). Conferi por dois caminhos: totais ponderados (784 é o menor) e diferenças em relação à loja 1 (todas as outras ficam R$ 4 a R$ 10 acima).\n\n**Dados do INEP:** H29 (utilizar informações expressas em gráficos ou tabelas para fazer inferências); mediana (nota 712).\n\n**Resolução publicada:** a resolução comentada da Plataforma Assaad está nos recursos; a resposta desta ficha foi conferida aqui por dois caminhos (descritos acima) e bate com o gabarito oficial.",
    "em_sala": "Peça que a turma calcule as médias simples e ponderadas e discuta por que dão lojas diferentes.",
    "atualidades": "Aplicativos de comparação de preços fazem essa conta automaticamente para uma lista de compras inteira.",
-   "recursos": []
+   "recursos": [
+    {
+     "titulo": "Questão 151 do ENEM 2020 PPL, caderno azul (dia 2): resolução comentada (Plataforma Assaad)",
+     "url": "https://plataformaassaad.com.br/?p=22337",
+     "tipo": "comentario"
+    }
+   ]
   },
   "pesquisado_em": "2026-12-03",
-  "revisado": false
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://plataformaassaad.com.br/?p=22337"
+  ]
  },
  "152": {
   "enunciado": "Cada receita de doce usa **4/5 kg de amendoim** (R$ 10,00/kg) e **1/5 kg de açúcar** (R$ 2,00/kg). O açúcar subiu para **R$ 2,20/kg**. Para manter o **mesmo custo** por receita, a doceira negocia desconto no amendoim.\n\nA pergunta: qual deve ser o novo preço do kg de amendoim?",
@@ -3815,7 +3845,15 @@
    "D": "R$ 9,84 = 10 − 0,8 × 0,20: multiplica o aumento pela quantidade de **amendoim** em vez da de açúcar (conferido)."
   },
   "dica": "Calcule quanto a receita ficou **mais cara** (só 1/5 kg de açúcar subiu) e tire isso dos 4/5 kg de amendoim.",
-  "recursos": [],
+  "recursos": [
+   {
+    "titulo": "Questão 152 do ENEM 2020 PPL, caderno azul (dia 2): resolução comentada (Plataforma Assaad)",
+    "url": "https://plataformaassaad.com.br/?p=22339",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Plataforma Assaad"
+   }
+  ],
   "classificacao": [
    {
     "disciplina": "Matemática",
@@ -3831,13 +3869,22 @@
    }
   ],
   "professor": {
-   "analise": "**Objetivo:** montar uma equação de custo com frações.\n\n**O que facilita:** o contexto é simples.\n\n**O que dificulta:** considerar as quantidades (1/5 e 4/5 kg). Todos os distratores (A, B, C e D) foram reproduzidos em Python. Conferi por dois caminhos (equação completa e compensação do aumento).\n\n**Dados do INEP:** H5 (avaliar propostas de intervenção na realidade utilizando conhecimentos numéricos); mediana (nota 713).\n\n**Resolução publicada:** não localizei, nas buscas desta sessão, resolução específica desta questão da reaplicação; a resposta foi conferida por dois caminhos (descritos acima) e bate com o gabarito oficial.",
+   "analise": "**Objetivo:** montar uma equação de custo com frações.\n\n**O que facilita:** o contexto é simples.\n\n**O que dificulta:** considerar as quantidades (1/5 e 4/5 kg). Todos os distratores (A, B, C e D) foram reproduzidos em Python. Conferi por dois caminhos (equação completa e compensação do aumento).\n\n**Dados do INEP:** H5 (avaliar propostas de intervenção na realidade utilizando conhecimentos numéricos); mediana (nota 713).\n\n**Resolução publicada:** a resolução comentada da Plataforma Assaad está nos recursos; a resposta desta ficha foi conferida aqui por dois caminhos (descritos acima) e bate com o gabarito oficial.",
    "em_sala": "Peça que a turma calcule o custo de uma receita caseira com preços atuais e simule o aumento de um ingrediente.",
    "atualidades": "Pequenos produtores de alimentos precisam recalcular custos sempre que um insumo sobe; é a base da formação de preço.",
-   "recursos": []
+   "recursos": [
+    {
+     "titulo": "Questão 152 do ENEM 2020 PPL, caderno azul (dia 2): resolução comentada (Plataforma Assaad)",
+     "url": "https://plataformaassaad.com.br/?p=22339",
+     "tipo": "comentario"
+    }
+   ]
   },
   "pesquisado_em": "2026-12-03",
-  "revisado": false
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://plataformaassaad.com.br/?p=22339"
+  ]
  },
  "153": {
   "enunciado": "Produtos concentrados de duas marcas, A e B, com preço de 1 L e rendimento (litros prontos):\n- Sabão líquido: A R$ 6,00 (3 L); B R$ 5,10 (2,5 L)\n- Alvejante: A R$ 4,50 (12 L); B R$ 3,00 (9 L)\n- Amaciante: A R$ 4,50 (7 L); B R$ 5,00 (6 L)\n- Detergente: A R$ 1,60 (3 L); B R$ 2,20 (4 L)\n\nO consumidor escolhe, para cada produto, a marca de **menor custo por litro rendido**.\n\nA pergunta: que marcas ele compra, na ordem?",
@@ -3849,7 +3896,15 @@
    "E": "B, B, A, A escolhe pelo **menor preço** de embalagem, sem considerar o rendimento (conferido)."
   },
   "dica": "Divida o **preço pelo rendimento** em cada linha e escolha o menor resultado.",
-  "recursos": [],
+  "recursos": [
+   {
+    "titulo": "Questão 153 do ENEM 2020 PPL, caderno azul (dia 2): resolução comentada (Plataforma Assaad)",
+    "url": "https://plataformaassaad.com.br/?p=22349",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Plataforma Assaad"
+   }
+  ],
   "classificacao": [
    {
     "disciplina": "Matemática",
@@ -3859,13 +3914,22 @@
    }
   ],
   "professor": {
-   "analise": "**Objetivo:** comparar razões preço/rendimento.\n\n**O que facilita:** são só quatro comparações.\n\n**O que dificulta:** casos muito próximos (sabão: 2,00 × 2,04; detergente: 0,533 × 0,55). Conferi por dois caminhos: dividindo preço por rendimento e calculando quanto rende cada real (rendimento ÷ preço), que dá a mesma escolha.\n\n**Dados do INEP:** H26 (analisar informações envolvendo a variação de grandezas como recurso para a construção de argumentação); mediana (nota 770).\n\n**Resolução publicada:** não localizei, nas buscas desta sessão, resolução específica desta questão da reaplicação; a resposta foi conferida por dois caminhos (descritos acima) e bate com o gabarito oficial.",
+   "analise": "**Objetivo:** comparar razões preço/rendimento.\n\n**O que facilita:** são só quatro comparações.\n\n**O que dificulta:** casos muito próximos (sabão: 2,00 × 2,04; detergente: 0,533 × 0,55). Conferi por dois caminhos: dividindo preço por rendimento e calculando quanto rende cada real (rendimento ÷ preço), que dá a mesma escolha.\n\n**Dados do INEP:** H26 (analisar informações envolvendo a variação de grandezas como recurso para a construção de argumentação); mediana (nota 770).\n\n**Resolução publicada:** a resolução comentada da Plataforma Assaad está nos recursos; a resposta desta ficha foi conferida aqui por dois caminhos (descritos acima) e bate com o gabarito oficial.",
    "em_sala": "Leve embalagens de produtos concentrados e calcule com a turma o custo por litro pronto.",
    "atualidades": "Produtos concentrados reduzem plástico e transporte; o rótulo informa a diluição, que muda o custo real.",
-   "recursos": []
+   "recursos": [
+    {
+     "titulo": "Questão 153 do ENEM 2020 PPL, caderno azul (dia 2): resolução comentada (Plataforma Assaad)",
+     "url": "https://plataformaassaad.com.br/?p=22349",
+     "tipo": "comentario"
+    }
+   ]
   },
   "pesquisado_em": "2026-12-03",
-  "revisado": false
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://plataformaassaad.com.br/?p=22349"
+  ]
  },
  "154": {
   "enunciado": "A cúpula do MAC de Niterói é modelada como um **tronco de cone** invertido: **base maior com diâmetro 50 m** (em cima), **12 m** entre as bases, e a lateral faz **60°** com o piso. O piso do **pátio** é a base menor. Use √3 ≈ 1,7 e π = 3.\n\nA pergunta: em que intervalo está a área do pátio (m²)?",
@@ -3877,7 +3941,15 @@
    "E": "[1 000, 1 100]: usa 12 × cos 60° = 6 m como recuo → raio 19 m → área 1 083 m² (conferido)."
   },
   "dica": "No corte do tronco de cone, a altura (12 m) é o cateto **oposto** ao ângulo de 60°. O recuo é o cateto **adjacente**: use a tangente.",
-  "recursos": [],
+  "recursos": [
+   {
+    "titulo": "Questão 154 do ENEM 2020 PPL, caderno azul (dia 2): resolução comentada (Plataforma Assaad)",
+    "url": "https://plataformaassaad.com.br/?p=22348",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Plataforma Assaad"
+   }
+  ],
   "classificacao": [
    {
     "disciplina": "Matemática",
@@ -3893,13 +3965,22 @@
    }
   ],
   "professor": {
-   "analise": "**Objetivo:** usar trigonometria no triângulo retângulo para achar o raio da base menor e calcular a área.\n\n**O que facilita:** π = 3 e √3 = 1,7.\n\n**O que dificulta:** escolher a razão trigonométrica certa; cada escolha errada cai num intervalo diferente (B, C e E, todos reproduzidos em Python). Conferi por dois caminhos: tg 60° e semelhança com o triângulo 30-60-90 (catetos na razão 1 : √3).\n\n**Dados do INEP:** H8 (resolver situação-problema que envolva conhecimentos geométricos de espaço e forma); difícil (nota 838).\n\n**Resolução publicada:** não localizei, nas buscas desta sessão, resolução específica desta questão da reaplicação; a resposta foi conferida por dois caminhos (descritos acima) e bate com o gabarito oficial.",
+   "analise": "**Objetivo:** usar trigonometria no triângulo retângulo para achar o raio da base menor e calcular a área.\n\n**O que facilita:** π = 3 e √3 = 1,7.\n\n**O que dificulta:** escolher a razão trigonométrica certa; cada escolha errada cai num intervalo diferente (B, C e E, todos reproduzidos em Python). Conferi por dois caminhos: tg 60° e semelhança com o triângulo 30-60-90 (catetos na razão 1 : √3).\n\n**Dados do INEP:** H8 (resolver situação-problema que envolva conhecimentos geométricos de espaço e forma); difícil (nota 838).\n\n**Resolução publicada:** a resolução comentada da Plataforma Assaad está nos recursos; a resposta desta ficha foi conferida aqui por dois caminhos (descritos acima) e bate com o gabarito oficial.",
    "em_sala": "Desenhe o corte vertical do tronco no quadro e marque cateto oposto, adjacente e hipotenusa em relação ao ângulo de 60°.",
    "atualidades": "O MAC de Niterói, de Oscar Niemeyer (1996), é um dos edifícios mais conhecidos da arquitetura moderna brasileira.",
-   "recursos": []
+   "recursos": [
+    {
+     "titulo": "Questão 154 do ENEM 2020 PPL, caderno azul (dia 2): resolução comentada (Plataforma Assaad)",
+     "url": "https://plataformaassaad.com.br/?p=22348",
+     "tipo": "comentario"
+    }
+   ]
   },
   "pesquisado_em": "2026-12-03",
-  "revisado": false
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://plataformaassaad.com.br/?p=22348"
+  ]
  },
  "155": {
   "enunciado": "A lesma mais rápida registrada fez **16,5 cm por minuto**. Para comparar com outros animais em **metro por segundo**, é preciso um fator de conversão.\n\nA pergunta: qual é esse fator? (A 10⁻² × 60⁻²; B 10⁻² × 60⁻¹; C 10⁻² × 60; D 10⁻³ × 60⁻¹; E 10⁻³ × 60)",
@@ -3911,7 +3992,22 @@
    "E": "Erra as duas partes: usa 10⁻³ (milímetro) e multiplica por 60."
   },
   "dica": "Pergunte-se: em **1 segundo** a lesma anda mais ou menos que em 1 minuto? E 1 cm é que fração do metro?",
-  "recursos": [],
+  "recursos": [
+   {
+    "titulo": "Questão 155 do ENEM 2020 PPL, caderno azul (dia 2): resolução comentada (Plataforma Assaad)",
+    "url": "https://plataformaassaad.com.br/?p=22347",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Plataforma Assaad"
+   },
+   {
+    "titulo": "ENEM PPL 2020, questão 155 (caderno azul): resolução (Projeto Agatha)",
+    "url": "https://projetoagathaedu.com.br/resolucao-questoes-enem/fisica/notacao-cientifica/04-enem-ppl-2020-se-a-tartaruga-a-lesma-e-o-caramujo-apostassem-uma-corrida-a-lesma-chegaria-em-ultimo-lugar-o.php",
+    "tipo": "comentario",
+    "trecho": "analise",
+    "credito": "Projeto Agatha"
+   }
+  ],
   "classificacao": [
    {
     "disciplina": "Matemática",
@@ -3927,13 +4023,28 @@
    }
   ],
   "professor": {
-   "analise": "**Objetivo:** montar um fator de conversão de velocidade com potências.\n\n**O que facilita:** as alternativas isolam as duas partes (comprimento e tempo).\n\n**O que dificulta:** o sentido da conversão do tempo (dividir, não multiplicar). Conferi por dois caminhos: análise dimensional e conta numérica (16,5 cm/min ≈ 0,00275 m/s = 16,5 × 10⁻²/60).\n\n**Dados do INEP:** H10 (identificar relações entre grandezas e unidades de medida); mediana (nota 740).\n\n**Resolução publicada:** não localizei, nas buscas desta sessão, resolução específica desta questão da reaplicação; a resposta foi conferida por dois caminhos (descritos acima) e bate com o gabarito oficial.",
+   "analise": "**Objetivo:** montar um fator de conversão de velocidade com potências.\n\n**O que facilita:** as alternativas isolam as duas partes (comprimento e tempo).\n\n**O que dificulta:** o sentido da conversão do tempo (dividir, não multiplicar). Conferi por dois caminhos: análise dimensional e conta numérica (16,5 cm/min ≈ 0,00275 m/s = 16,5 × 10⁻²/60).\n\n**Dados do INEP:** H10 (identificar relações entre grandezas e unidades de medida); mediana (nota 740).\n\n**Resolução publicada:** a resolução comentada da Plataforma Assaad está nos recursos; a resposta desta ficha foi conferida aqui por dois caminhos (descritos acima) e bate com o gabarito oficial.",
    "em_sala": "Peça que a turma converta a própria velocidade de caminhada de km/h para m/s e depois para cm/min.",
    "atualidades": "Comparar velocidades em unidades diferentes é comum em reportagens de ciência; erros de conversão geram números absurdos.",
-   "recursos": []
+   "recursos": [
+    {
+     "titulo": "Questão 155 do ENEM 2020 PPL, caderno azul (dia 2): resolução comentada (Plataforma Assaad)",
+     "url": "https://plataformaassaad.com.br/?p=22347",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "ENEM PPL 2020, questão 155 (caderno azul): resolução (Projeto Agatha)",
+     "url": "https://projetoagathaedu.com.br/resolucao-questoes-enem/fisica/notacao-cientifica/04-enem-ppl-2020-se-a-tartaruga-a-lesma-e-o-caramujo-apostassem-uma-corrida-a-lesma-chegaria-em-ultimo-lugar-o.php",
+     "tipo": "comentario"
+    }
+   ]
   },
   "pesquisado_em": "2026-12-03",
-  "revisado": false
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://plataformaassaad.com.br/?p=22347",
+   "https://projetoagathaedu.com.br/resolucao-questoes-enem/fisica/notacao-cientifica/04-enem-ppl-2020-se-a-tartaruga-a-lesma-e-o-caramujo-apostassem-uma-corrida-a-lesma-chegaria-em-ultimo-lugar-o.php"
+  ]
  },
  "156": {
   "enunciado": "Diplomas validados de **402** docentes estrangeiros, por estado e país de origem:\n- São Paulo: Argentina 112; **Espanha 60**; Cuba 28; Portugal 9; Venezuela 30; **total 239**\n- Rio de Janeiro: 29; 40; 46; 36; 12; total 163\n- Total: 141; 100; 74; 45; 42; 402\n\nA pergunta: qual a probabilidade de um docente ser **espanhol**, **sabendo que trabalha em São Paulo**?",
@@ -3945,7 +4056,15 @@
    "E": "279/402 = (239 + 100 − 60)/402 é a probabilidade de ser de SP **ou** espanhol (conta conferida)."
   },
   "dica": "Na probabilidade condicional, o **denominador** é o grupo da condição (\"sabendo que...\").",
-  "recursos": [],
+  "recursos": [
+   {
+    "titulo": "Questão 156 do ENEM 2020 PPL, caderno azul (dia 2): resolução comentada (Plataforma Assaad)",
+    "url": "https://plataformaassaad.com.br/?p=22346",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Plataforma Assaad"
+   }
+  ],
   "classificacao": [
    {
     "disciplina": "Matemática",
@@ -3955,13 +4074,22 @@
    }
   ],
   "professor": {
-   "analise": "**Objetivo:** calcular probabilidade condicional a partir de tabela.\n\n**O que facilita:** os totais estão na tabela.\n\n**O que dificulta:** escolher o denominador certo (A e C). Conferi por dois caminhos: contagem direta (60 em 239) e fórmula P(E∩SP)/P(SP) = (60/402)/(239/402) = 60/239.\n\n**Dados do INEP:** H28 (resolver situação-problema que envolva conhecimentos de estatística e probabilidade); fácil (nota 661).\n\n**Resolução publicada:** não localizei, nas buscas desta sessão, resolução específica desta questão da reaplicação; a resposta foi conferida por dois caminhos (descritos acima) e bate com o gabarito oficial.",
+   "analise": "**Objetivo:** calcular probabilidade condicional a partir de tabela.\n\n**O que facilita:** os totais estão na tabela.\n\n**O que dificulta:** escolher o denominador certo (A e C). Conferi por dois caminhos: contagem direta (60 em 239) e fórmula P(E∩SP)/P(SP) = (60/402)/(239/402) = 60/239.\n\n**Dados do INEP:** H28 (resolver situação-problema que envolva conhecimentos de estatística e probabilidade); fácil (nota 661).\n\n**Resolução publicada:** a resolução comentada da Plataforma Assaad está nos recursos; a resposta desta ficha foi conferida aqui por dois caminhos (descritos acima) e bate com o gabarito oficial.",
    "em_sala": "Monte uma tabela de dupla entrada com dados da turma (gosta de futebol × gosta de música) e faça perguntas condicionais.",
    "atualidades": "O Ministério da Educação mantém a plataforma Carolina Bori para revalidação de diplomas estrangeiros.",
-   "recursos": []
+   "recursos": [
+    {
+     "titulo": "Questão 156 do ENEM 2020 PPL, caderno azul (dia 2): resolução comentada (Plataforma Assaad)",
+     "url": "https://plataformaassaad.com.br/?p=22346",
+     "tipo": "comentario"
+    }
+   ]
   },
   "pesquisado_em": "2026-12-03",
-  "revisado": false
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://plataformaassaad.com.br/?p=22346"
+  ]
  },
  "157": {
   "enunciado": "Um vidraceiro quer um tampo **circular** de raio R com a **mesma área** de um tampo **quadrado** de lado L.\n\nA pergunta: qual fórmula dá R? (A R = L/√π; B R = L/√(2π); C R = L²/(2π); D R = √(2L/π); E R = 2√(L/π))",
@@ -3973,7 +4101,15 @@
    "E": "2√(L/π) sai de πR² = 4L: iguala a área do círculo ao **perímetro** do quadrado (4L) (conta conferida)."
   },
   "dica": "Áreas iguais: **πR² = L²**. Isole R.",
-  "recursos": [],
+  "recursos": [
+   {
+    "titulo": "Questão 157 do ENEM 2020 PPL, caderno azul (dia 2): resolução comentada (Plataforma Assaad)",
+    "url": "https://plataformaassaad.com.br/?p=22345",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Plataforma Assaad"
+   }
+  ],
   "classificacao": [
    {
     "disciplina": "Matemática",
@@ -3989,13 +4125,22 @@
    }
   ],
   "professor": {
-   "analise": "**Objetivo:** igualar áreas e isolar o raio.\n\n**O que facilita:** as fórmulas de área são básicas.\n\n**O que dificulta:** não confundir área com perímetro (C, D e E). Conferi por dois caminhos: álgebra e teste numérico com L = 1.\n\n**Dados do INEP:** H8 (resolver situação-problema que envolva conhecimentos geométricos de espaço e forma); mediana (nota 773).\n\n**Resolução publicada:** não localizei, nas buscas desta sessão, resolução específica desta questão da reaplicação; a resposta foi conferida por dois caminhos (descritos acima) e bate com o gabarito oficial.",
+   "analise": "**Objetivo:** igualar áreas e isolar o raio.\n\n**O que facilita:** as fórmulas de área são básicas.\n\n**O que dificulta:** não confundir área com perímetro (C, D e E). Conferi por dois caminhos: álgebra e teste numérico com L = 1.\n\n**Dados do INEP:** H8 (resolver situação-problema que envolva conhecimentos geométricos de espaço e forma); mediana (nota 773).\n\n**Resolução publicada:** a resolução comentada da Plataforma Assaad está nos recursos; a resposta desta ficha foi conferida aqui por dois caminhos (descritos acima) e bate com o gabarito oficial.",
    "em_sala": "Peça que a turma recorte um quadrado de 10 cm e calcule o raio do círculo de mesma área (≈ 5,64 cm); depois recorte e compare pesando os dois papéis.",
    "atualidades": "A \"quadratura do círculo\" com régua e compasso foi provada impossível em 1882, por causa de π; com álgebra, porém, a fórmula é simples.",
-   "recursos": []
+   "recursos": [
+    {
+     "titulo": "Questão 157 do ENEM 2020 PPL, caderno azul (dia 2): resolução comentada (Plataforma Assaad)",
+     "url": "https://plataformaassaad.com.br/?p=22345",
+     "tipo": "comentario"
+    }
+   ]
   },
   "pesquisado_em": "2026-12-03",
-  "revisado": false
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://plataformaassaad.com.br/?p=22345"
+  ]
  },
  "158": {
   "enunciado": "Táxi: **bandeirada R$ 4,50**. Até **200 m**, paga-se só a bandeirada; acima disso, **R$ 0,02 por metro adicional**. A empresa fez um gráfico simulando até **600 m**.\n\nA pergunta: qual gráfico representa o valor em função da distância?",
@@ -4007,7 +4152,15 @@
    "E": "Tem o trecho constante, mas chega a R$ 16,50: cobra os 600 m inteiros, e não só os 400 m adicionais (conferido)."
   },
   "dica": "Até 200 m o valor **não muda**. Depois, só os metros **além de 200** são cobrados.",
-  "recursos": [],
+  "recursos": [
+   {
+    "titulo": "Questão 158 do ENEM 2020 PPL, caderno azul (dia 2): resolução comentada (Plataforma Assaad)",
+    "url": "https://plataformaassaad.com.br/?p=22344",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Plataforma Assaad"
+   }
+  ],
   "classificacao": [
    {
     "disciplina": "Matemática",
@@ -4023,13 +4176,22 @@
    }
   ],
   "professor": {
-   "analise": "**Objetivo:** reconhecer o gráfico de uma função definida por partes.\n\n**O que facilita:** os valores aparecem marcados nos gráficos.\n\n**O que dificulta:** calcular o valor em 600 m contando só os metros adicionais. Conferi por dois caminhos: pela fórmula (12,50) e pela inclinação do gráfico D ((12,50 − 4,50) ÷ 400 = 0,02 por metro).\n\n**Dados do INEP:** H15 (identificar a relação de dependência entre grandezas); mediana (nota 744).\n\n**Resolução publicada:** não localizei, nas buscas desta sessão, resolução específica desta questão da reaplicação; a resposta foi conferida por dois caminhos (descritos acima) e bate com o gabarito oficial.",
+   "analise": "**Objetivo:** reconhecer o gráfico de uma função definida por partes.\n\n**O que facilita:** os valores aparecem marcados nos gráficos.\n\n**O que dificulta:** calcular o valor em 600 m contando só os metros adicionais. Conferi por dois caminhos: pela fórmula (12,50) e pela inclinação do gráfico D ((12,50 − 4,50) ÷ 400 = 0,02 por metro).\n\n**Dados do INEP:** H15 (identificar a relação de dependência entre grandezas); mediana (nota 744).\n\n**Resolução publicada:** a resolução comentada da Plataforma Assaad está nos recursos; a resposta desta ficha foi conferida aqui por dois caminhos (descritos acima) e bate com o gabarito oficial.",
    "em_sala": "Peça que a turma esboce o gráfico da tarifa de táxi ou de aplicativo da cidade e compare com o da questão.",
    "atualidades": "Aplicativos de transporte usam fórmulas parecidas (tarifa base + preço por km + preço por minuto), às vezes com multiplicador dinâmico.",
-   "recursos": []
+   "recursos": [
+    {
+     "titulo": "Questão 158 do ENEM 2020 PPL, caderno azul (dia 2): resolução comentada (Plataforma Assaad)",
+     "url": "https://plataformaassaad.com.br/?p=22344",
+     "tipo": "comentario"
+    }
+   ]
   },
   "pesquisado_em": "2026-12-03",
-  "revisado": false
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://plataformaassaad.com.br/?p=22344"
+  ]
  },
  "159": {
   "enunciado": "Alunos fizeram gráficos da conversão de **metro cúbico (m³) para litro (L)**, marcando 0, 2 e 4 m³:\n- I: curva tipo raiz cúbica (∛2, ∛4)\n- II: curva crescente até 1 600 L em 4 m³\n- III: reta até 4 L em 4 m³\n- IV: reta até 400 L em 4 m³\n- V: reta até **4 000 L** em 4 m³ (2 000 L em 2 m³)\n\nA pergunta: qual gráfico está certo?",
@@ -4041,7 +4203,15 @@
    "D": "O gráfico IV usa 1 m³ = 100 L: esquece que o fator de volume é 10³, não 10²."
   },
   "dica": "1 m = 10 dm, então 1 m³ = 10³ dm³ = **1 000 L**. E conversão de unidade é sempre uma **reta pela origem**.",
-  "recursos": [],
+  "recursos": [
+   {
+    "titulo": "Questão 159 do ENEM 2020 PPL, caderno azul (dia 2): resolução comentada (Plataforma Assaad)",
+    "url": "https://plataformaassaad.com.br/?p=22343",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Plataforma Assaad"
+   }
+  ],
   "classificacao": [
    {
     "disciplina": "Matemática",
@@ -4057,13 +4227,22 @@
    }
   ],
   "professor": {
-   "analise": "**Objetivo:** relacionar unidades de volume e reconhecer o gráfico de uma proporção direta.\n\n**O que facilita:** três alternativas são retas; basta checar o fator.\n\n**O que dificulta:** lembrar que o fator é 1 000 (10³), não 100 (IV). Conferi por dois caminhos: pela definição (1 dm³ = 1 L) e pela conta do cubo 10 × 10 × 10.\n\n**Dados do INEP:** H10 (identificar relações entre grandezas e unidades de medida); mediana (nota 720).\n\n**Resolução publicada:** não localizei, nas buscas desta sessão, resolução específica desta questão da reaplicação; a resposta foi conferida por dois caminhos (descritos acima) e bate com o gabarito oficial.",
+   "analise": "**Objetivo:** relacionar unidades de volume e reconhecer o gráfico de uma proporção direta.\n\n**O que facilita:** três alternativas são retas; basta checar o fator.\n\n**O que dificulta:** lembrar que o fator é 1 000 (10³), não 100 (IV). Conferi por dois caminhos: pela definição (1 dm³ = 1 L) e pela conta do cubo 10 × 10 × 10.\n\n**Dados do INEP:** H10 (identificar relações entre grandezas e unidades de medida); mediana (nota 720).\n\n**Resolução publicada:** a resolução comentada da Plataforma Assaad está nos recursos; a resposta desta ficha foi conferida aqui por dois caminhos (descritos acima) e bate com o gabarito oficial.",
    "em_sala": "Mostre uma caixa-d'água de 1 000 L e meça suas dimensões: o volume interno é próximo de 1 m³.",
    "atualidades": "Contas de água no Brasil são cobradas em m³; 1 m³ equivale a 1 000 L, ou cerca de 50 garrafões de 20 L.",
-   "recursos": []
+   "recursos": [
+    {
+     "titulo": "Questão 159 do ENEM 2020 PPL, caderno azul (dia 2): resolução comentada (Plataforma Assaad)",
+     "url": "https://plataformaassaad.com.br/?p=22343",
+     "tipo": "comentario"
+    }
+   ]
   },
   "pesquisado_em": "2026-12-03",
-  "revisado": false
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://plataformaassaad.com.br/?p=22343"
+  ]
  },
  "160": {
   "enunciado": "Um **nanofio** tem diâmetro de **10⁻⁹ m**; um **fio de cabelo**, **6 × 10⁻⁵ m**.\n\nA pergunta: qual a razão **diâmetro do cabelo ÷ diâmetro do nanofio**? (A 6 × 10⁻¹⁴; B 6 × 10^(−5/9); C 6 × 10^(5/9); D 6 × 10⁴; E 6 × 10⁴⁵)",
@@ -4075,7 +4254,15 @@
    "E": "6 × 10⁴⁵ **multiplica** os expoentes ((−5) × (−9))."
   },
   "dica": "Na divisão de potências de mesma base: **conserve a base e subtraia os expoentes**.",
-  "recursos": [],
+  "recursos": [
+   {
+    "titulo": "Questão 160 do ENEM 2020 PPL, caderno azul (dia 2): resolução comentada (Plataforma Assaad)",
+    "url": "https://plataformaassaad.com.br/?p=22342",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Plataforma Assaad"
+   }
+  ],
   "classificacao": [
    {
     "disciplina": "Matemática",
@@ -4091,13 +4278,22 @@
    }
   ],
   "professor": {
-   "analise": "**Objetivo:** dividir números em notação científica.\n\n**O que facilita:** mesma base 10.\n\n**O que dificulta:** subtrair expoente negativo (−5 − (−9) = +4). Os distratores correspondem a somar, dividir e multiplicar expoentes. Conferi por dois caminhos: propriedade das potências e conta decimal (0,00006 ÷ 0,000000001 = 60 000).\n\n**Dados do INEP:** H1 (reconhecer, no contexto social, diferentes significados e representações dos números e operações); mediana (nota 725).\n\n**Resolução publicada:** não localizei, nas buscas desta sessão, resolução específica desta questão da reaplicação; a resposta foi conferida por dois caminhos (descritos acima) e bate com o gabarito oficial.",
+   "analise": "**Objetivo:** dividir números em notação científica.\n\n**O que facilita:** mesma base 10.\n\n**O que dificulta:** subtrair expoente negativo (−5 − (−9) = +4). Os distratores correspondem a somar, dividir e multiplicar expoentes. Conferi por dois caminhos: propriedade das potências e conta decimal (0,00006 ÷ 0,000000001 = 60 000).\n\n**Dados do INEP:** H1 (reconhecer, no contexto social, diferentes significados e representações dos números e operações); mediana (nota 725).\n\n**Resolução publicada:** a resolução comentada da Plataforma Assaad está nos recursos; a resposta desta ficha foi conferida aqui por dois caminhos (descritos acima) e bate com o gabarito oficial.",
    "em_sala": "Monte com a turma uma régua de potências de 10, de 1 m até 1 nm, situando cabelo, célula, vírus e nanofio.",
    "atualidades": "Nanotecnologia trabalha na escala de 10⁻⁹ m; nanofios e nanotubos são estudados para eletrônica e sensores.",
-   "recursos": []
+   "recursos": [
+    {
+     "titulo": "Questão 160 do ENEM 2020 PPL, caderno azul (dia 2): resolução comentada (Plataforma Assaad)",
+     "url": "https://plataformaassaad.com.br/?p=22342",
+     "tipo": "comentario"
+    }
+   ]
   },
   "pesquisado_em": "2026-12-03",
-  "revisado": false
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://plataformaassaad.com.br/?p=22342"
+  ]
  },
  "161": {
   "enunciado": "O japonês Shigeru Kondo calculou π com **5 trilhões de dígitos**, superando o recorde de 2 trilhões.\n\nA pergunta: quantos **zeros** seguem o algarismo 5 ao escrever esse número?",
@@ -4109,7 +4305,22 @@
    "E": "15 zeros: 5 quatrilhões (10¹⁵), uma ordem acima."
   },
   "dica": "Cada \"degrau\" (mil, milhão, bilhão, trilhão) acrescenta **3 zeros**.",
-  "recursos": [],
+  "recursos": [
+   {
+    "titulo": "Questão 161 do ENEM 2020 PPL, caderno azul (dia 2): resolução comentada (Plataforma Assaad)",
+    "url": "https://plataformaassaad.com.br/?p=22383",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Plataforma Assaad"
+   },
+   {
+    "titulo": "ENEM PPL 2020, questão 161 (caderno azul): resolução (Projeto Agatha)",
+    "url": "https://projetoagathaedu.com.br/resolucao-fisica-1/notacao-cientifica/10-enem-ppl-2020-usando-um-computador-construido-com-pecas-avulsas-o-japones-shigeru-kondo-calculou-o.php",
+    "tipo": "comentario",
+    "trecho": "analise",
+    "credito": "Projeto Agatha"
+   }
+  ],
   "classificacao": [
    {
     "disciplina": "Matemática",
@@ -4119,13 +4330,28 @@
    }
   ],
   "professor": {
-   "analise": "**Objetivo:** relacionar o nome do número à potência de 10.\n\n**O que facilita:** contar de 3 em 3 zeros.\n\n**O que dificulta:** confundir os nomes das classes. Conferi por dois caminhos: escrevendo o número por extenso e pela notação 5 × 10¹².\n\n**Dados do INEP:** H1 (reconhecer, no contexto social, diferentes significados e representações dos números e operações); fácil (nota 626).\n\n**Resolução publicada:** não localizei, nas buscas desta sessão, resolução específica desta questão da reaplicação; a resposta foi conferida por dois caminhos (descritos acima) e bate com o gabarito oficial.",
+   "analise": "**Objetivo:** relacionar o nome do número à potência de 10.\n\n**O que facilita:** contar de 3 em 3 zeros.\n\n**O que dificulta:** confundir os nomes das classes. Conferi por dois caminhos: escrevendo o número por extenso e pela notação 5 × 10¹².\n\n**Dados do INEP:** H1 (reconhecer, no contexto social, diferentes significados e representações dos números e operações); fácil (nota 626).\n\n**Resolução publicada:** a resolução comentada da Plataforma Assaad está nos recursos; a resposta desta ficha foi conferida aqui por dois caminhos (descritos acima) e bate com o gabarito oficial.",
    "em_sala": "Peça que a turma escreva o PIB do Brasil ou a população mundial por extenso e em notação científica.",
    "atualidades": "Recordes de dígitos de π continuam sendo batidos com supercomputadores e servem para testar hardware e algoritmos.",
-   "recursos": []
+   "recursos": [
+    {
+     "titulo": "Questão 161 do ENEM 2020 PPL, caderno azul (dia 2): resolução comentada (Plataforma Assaad)",
+     "url": "https://plataformaassaad.com.br/?p=22383",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "ENEM PPL 2020, questão 161 (caderno azul): resolução (Projeto Agatha)",
+     "url": "https://projetoagathaedu.com.br/resolucao-fisica-1/notacao-cientifica/10-enem-ppl-2020-usando-um-computador-construido-com-pecas-avulsas-o-japones-shigeru-kondo-calculou-o.php",
+     "tipo": "comentario"
+    }
+   ]
   },
   "pesquisado_em": "2026-12-03",
-  "revisado": false
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://plataformaassaad.com.br/?p=22383",
+   "https://projetoagathaedu.com.br/resolucao-fisica-1/notacao-cientifica/10-enem-ppl-2020-usando-um-computador-construido-com-pecas-avulsas-o-japones-shigeru-kondo-calculou-o.php"
+  ]
  },
  "162": {
   "enunciado": "Vendas mensais de automóveis numa concessionária (jan. a dez.): 25, 20, 30, 35, 40, 50, 45, 35, 60, 55, 70, 65.\n\nA pergunta: qual é a **mediana**?",
@@ -4137,7 +4363,15 @@
    "E": "50 é o 6º valor da tabela **sem ordenar** (junho) (conferido)."
   },
   "dica": "**Ordene** antes. Com 12 valores, a mediana é a média do 6º e do 7º.",
-  "recursos": [],
+  "recursos": [
+   {
+    "titulo": "Questão 162 do ENEM 2020 PPL, caderno azul (dia 2): resolução comentada (Plataforma Assaad)",
+    "url": "https://plataformaassaad.com.br/?p=22361",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Plataforma Assaad"
+   }
+  ],
   "classificacao": [
    {
     "disciplina": "Matemática",
@@ -4147,13 +4381,22 @@
    }
   ],
   "professor": {
-   "analise": "**Objetivo:** calcular a mediana com número par de dados.\n\n**O que facilita:** dados inteiros e poucos.\n\n**O que dificulta:** lembrar de ordenar (D e E) e de tirar a média dos dois centrais (A, C). Conferi por dois caminhos: ordenando e contando de fora para dentro (eliminando o menor e o maior até sobrarem 40 e 45).\n\n**Dados do INEP:** H27 (calcular medidas de tendência central ou de dispersão de um conjunto de dados); mediana (nota 750).\n\n**Resolução publicada:** não localizei, nas buscas desta sessão, resolução específica desta questão da reaplicação; a resposta foi conferida por dois caminhos (descritos acima) e bate com o gabarito oficial.",
+   "analise": "**Objetivo:** calcular a mediana com número par de dados.\n\n**O que facilita:** dados inteiros e poucos.\n\n**O que dificulta:** lembrar de ordenar (D e E) e de tirar a média dos dois centrais (A, C). Conferi por dois caminhos: ordenando e contando de fora para dentro (eliminando o menor e o maior até sobrarem 40 e 45).\n\n**Dados do INEP:** H27 (calcular medidas de tendência central ou de dispersão de um conjunto de dados); mediana (nota 750).\n\n**Resolução publicada:** a resolução comentada da Plataforma Assaad está nos recursos; a resposta desta ficha foi conferida aqui por dois caminhos (descritos acima) e bate com o gabarito oficial.",
    "em_sala": "Peça que a turma meça a altura de todos e calcule a mediana com o grupo em pé, em fila ordenada.",
    "atualidades": "Mediana é usada em indicadores de renda e de preços de imóveis porque é menos afetada por valores extremos que a média.",
-   "recursos": []
+   "recursos": [
+    {
+     "titulo": "Questão 162 do ENEM 2020 PPL, caderno azul (dia 2): resolução comentada (Plataforma Assaad)",
+     "url": "https://plataformaassaad.com.br/?p=22361",
+     "tipo": "comentario"
+    }
+   ]
   },
   "pesquisado_em": "2026-12-03",
-  "revisado": false
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://plataformaassaad.com.br/?p=22361"
+  ]
  },
  "163": {
   "enunciado": "Um reservatório recebe água de uma **torneira** e perde por um **ralo**. Gráficos de vazão (L/min) × tempo (min):\n- Torneira: 10 → 5 (0 a 5 min); 5 → 10 (5 a 10); 10 → 5 (10 a 15); 5 constante (15 a 20); 5 → 0 (20 a 25).\n- Ralo: 0 → 5 (0 a 5); 5 constante (5 a 15); 5 → 10 (15 a 20); 10 constante (20 a 25).\n\nA pergunta: nos primeiros 25 min, quando o volume **diminui**?",
@@ -4165,7 +4408,15 @@
    "E": "Marca os intervalos em que a vazão da **torneira** diminui; diminuir a entrada não significa que o volume diminui, se ainda entra mais do que sai."
   },
   "dica": "Compare as duas vazões em cada intervalo: o volume cai só quando **ralo > torneira**.",
-  "recursos": [],
+  "recursos": [
+   {
+    "titulo": "Questão 163 do ENEM 2020 PPL, caderno azul (dia 2): resolução comentada (Plataforma Assaad)",
+    "url": "https://plataformaassaad.com.br/?p=22360",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Plataforma Assaad"
+   }
+  ],
   "classificacao": [
    {
     "disciplina": "Matemática",
@@ -4181,13 +4432,22 @@
    }
   ],
   "professor": {
-   "analise": "**Objetivo:** comparar dois gráficos e interpretar a variação do volume.\n\n**O que facilita:** os intervalos são de 5 em 5 min.\n\n**O que dificulta:** não confundir \"vazão da torneira diminuindo\" com \"volume diminuindo\" (E). Conferi por dois caminhos: comparando os gráficos ponto a ponto e calculando a vazão líquida (torneira − ralo) nos extremos de cada intervalo (negativa só a partir de 15 min).\n\n**Dados do INEP:** H20 (interpretar gráfico cartesiano que represente relações entre grandezas); mediana (nota 796).\n\n**Resolução publicada:** não localizei, nas buscas desta sessão, resolução específica desta questão da reaplicação; a resposta foi conferida por dois caminhos (descritos acima) e bate com o gabarito oficial.",
+   "analise": "**Objetivo:** comparar dois gráficos e interpretar a variação do volume.\n\n**O que facilita:** os intervalos são de 5 em 5 min.\n\n**O que dificulta:** não confundir \"vazão da torneira diminuindo\" com \"volume diminuindo\" (E). Conferi por dois caminhos: comparando os gráficos ponto a ponto e calculando a vazão líquida (torneira − ralo) nos extremos de cada intervalo (negativa só a partir de 15 min).\n\n**Dados do INEP:** H20 (interpretar gráfico cartesiano que represente relações entre grandezas); mediana (nota 796).\n\n**Resolução publicada:** a resolução comentada da Plataforma Assaad está nos recursos; a resposta desta ficha foi conferida aqui por dois caminhos (descritos acima) e bate com o gabarito oficial.",
    "em_sala": "Faça a turma desenhar o gráfico da vazão líquida (torneira − ralo) e marcar onde ele fica negativo.",
    "atualidades": "Reservatórios de abastecimento funcionam com esse balanço: entrada de chuva e rios contra saída para consumo e evaporação.",
-   "recursos": []
+   "recursos": [
+    {
+     "titulo": "Questão 163 do ENEM 2020 PPL, caderno azul (dia 2): resolução comentada (Plataforma Assaad)",
+     "url": "https://plataformaassaad.com.br/?p=22360",
+     "tipo": "comentario"
+    }
+   ]
   },
   "pesquisado_em": "2026-12-03",
-  "revisado": false
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://plataformaassaad.com.br/?p=22360"
+  ]
  },
  "164": {
   "enunciado": "Dois atletas partem de P₁ (pista externa, raio R₁) e P₂ (pista interna, raio R₂) e correm a **mesma distância L** até a chegada. Cada percurso tem um arco de semicírculo de centro C e um trecho reto final de comprimento **l**. Comprimento de arco = raio × ângulo (rad).\n\nA pergunta: qual a razão **ângulo P₂ĈP₁ ÷ (L − l)**? (A R₂ − R₁; B 1/R₁ − 1/R₂; C 1/R₂ − 1/R₁; D 1/(R₂ − R₁); E 1/R₁ + 1/R₂)",
@@ -4199,7 +4459,15 @@
    "E": "Somar os ângulos não faz sentido: P₂ĈP₁ é a **diferença** entre os ângulos percorridos."
   },
   "dica": "Escreva o ângulo de cada atleta como **arco ÷ raio** e subtraia.",
-  "recursos": [],
+  "recursos": [
+   {
+    "titulo": "Questão 164 do ENEM 2020 PPL, caderno azul (dia 2): resolução comentada (Plataforma Assaad)",
+    "url": "https://plataformaassaad.com.br/?p=22359",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Plataforma Assaad"
+   }
+  ],
   "classificacao": [
    {
     "disciplina": "Matemática",
@@ -4215,13 +4483,22 @@
    }
   ],
   "professor": {
-   "analise": "**Objetivo:** usar a relação entre arco, raio e ângulo para comparar largadas escalonadas.\n\n**O que facilita:** o enunciado dá a fórmula do arco.\n\n**O que dificulta:** interpretar a figura e o sinal (B dá negativo). Conferi por dois caminhos: algebricamente e com números (R₁ = 40, R₂ = 30, L − l = 60: ângulos 1,5 e 2 rad; diferença 0,5 = 60 × (1/30 − 1/40)). Uma das questões mais difíceis da prova.\n\n**Dados do INEP:** H15 (identificar a relação de dependência entre grandezas); difícil (nota 901).\n\n**Resolução publicada:** não localizei, nas buscas desta sessão, resolução específica desta questão da reaplicação; a resposta foi conferida por dois caminhos (descritos acima) e bate com o gabarito oficial.",
+   "analise": "**Objetivo:** usar a relação entre arco, raio e ângulo para comparar largadas escalonadas.\n\n**O que facilita:** o enunciado dá a fórmula do arco.\n\n**O que dificulta:** interpretar a figura e o sinal (B dá negativo). Conferi por dois caminhos: algebricamente e com números (R₁ = 40, R₂ = 30, L − l = 60: ângulos 1,5 e 2 rad; diferença 0,5 = 60 × (1/30 − 1/40)). Uma das questões mais difíceis da prova.\n\n**Dados do INEP:** H15 (identificar a relação de dependência entre grandezas); difícil (nota 901).\n\n**Resolução publicada:** a resolução comentada da Plataforma Assaad está nos recursos; a resposta desta ficha foi conferida aqui por dois caminhos (descritos acima) e bate com o gabarito oficial.",
    "em_sala": "Mostre fotos de largadas de 400 m no atletismo, em que os corredores das raias externas largam mais à frente.",
    "atualidades": "No atletismo, a largada escalonada compensa a diferença de raio das raias nas curvas, como na questão.",
-   "recursos": []
+   "recursos": [
+    {
+     "titulo": "Questão 164 do ENEM 2020 PPL, caderno azul (dia 2): resolução comentada (Plataforma Assaad)",
+     "url": "https://plataformaassaad.com.br/?p=22359",
+     "tipo": "comentario"
+    }
+   ]
   },
   "pesquisado_em": "2026-12-03",
-  "revisado": false
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://plataformaassaad.com.br/?p=22359"
+  ]
  },
  "165": {
   "enunciado": "Numa empresa, **1/4 dos homens** e **2/3 das mulheres** têm ensino médio completo. Entre os que têm ensino médio, **metade são homens**.\n\nA pergunta: que fração do total de funcionários são homens? (A 1/8; B 3/11; C 11/24; D 2/3; E 8/11)",
@@ -4233,7 +4510,15 @@
    "D": "2/3 é a fração de mulheres com ensino médio, dado do enunciado."
   },
   "dica": "\"Metade dos formados são homens\" significa: **homens formados = mulheres formadas**.",
-  "recursos": [],
+  "recursos": [
+   {
+    "titulo": "Questão 165 do ENEM 2020 PPL, caderno azul (dia 2): resolução comentada (Plataforma Assaad)",
+    "url": "https://plataformaassaad.com.br/?p=22358",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Plataforma Assaad"
+   }
+  ],
   "classificacao": [
    {
     "disciplina": "Matemática",
@@ -4249,13 +4534,22 @@
    }
   ],
   "professor": {
-   "analise": "**Objetivo:** traduzir frações de subgrupos em equação.\n\n**O que facilita:** a resposta pode ser testada com números.\n\n**O que dificulta:** montar H/4 = 2M/3. Conferi por dois caminhos: algebricamente e com o exemplo H = 8, M = 3.\n\n**Dados do INEP:** H3 (resolver situação-problema envolvendo conhecimentos numéricos); difícil (nota 810).\n\n**Resolução publicada:** não localizei, nas buscas desta sessão, resolução específica desta questão da reaplicação; a resposta foi conferida por dois caminhos (descritos acima) e bate com o gabarito oficial.",
+   "analise": "**Objetivo:** traduzir frações de subgrupos em equação.\n\n**O que facilita:** a resposta pode ser testada com números.\n\n**O que dificulta:** montar H/4 = 2M/3. Conferi por dois caminhos: algebricamente e com o exemplo H = 8, M = 3.\n\n**Dados do INEP:** H3 (resolver situação-problema envolvendo conhecimentos numéricos); difícil (nota 810).\n\n**Resolução publicada:** a resolução comentada da Plataforma Assaad está nos recursos; a resposta desta ficha foi conferida aqui por dois caminhos (descritos acima) e bate com o gabarito oficial.",
    "em_sala": "Use um diagrama de barras: uma barra para homens dividida em 4 partes e outra para mulheres em 3; ajuste os tamanhos até as partes \"formadas\" ficarem iguais.",
    "atualidades": "Pesquisas do IBGE mostram que, no Brasil, as mulheres têm em média mais anos de estudo que os homens, como sugere o contexto da questão.",
-   "recursos": []
+   "recursos": [
+    {
+     "titulo": "Questão 165 do ENEM 2020 PPL, caderno azul (dia 2): resolução comentada (Plataforma Assaad)",
+     "url": "https://plataformaassaad.com.br/?p=22358",
+     "tipo": "comentario"
+    }
+   ]
   },
   "pesquisado_em": "2026-12-03",
-  "revisado": false
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://plataformaassaad.com.br/?p=22358"
+  ]
  },
  "166": {
   "enunciado": "Despesas por fim de semana de um curso, no ano passado (R$):\n- Cidade A: alimentação 1 400; hospedagem 1 800\n- Cidade B: alimentação 800; hospedagem 2 000\n- Cidade C: alimentação 1 500; hospedagem 3 500\n\nPara este ano: **+15%** na hospedagem de A; **+20%** na alimentação de B; **+5%** na alimentação de C.\n\nA pergunta: qual o aumento percentual do orçamento total?",
@@ -4267,7 +4561,15 @@
    "E": "Não reproduzi a origem de 38,6%; também ultrapassa o máximo possível. Somar os percentuais (15 + 20 + 5 = 40%) dá algo próximo, mas percentuais de bases diferentes não se somam."
   },
   "dica": "Transforme cada aumento em **reais**, some e divida pelo **total** do ano anterior.",
-  "recursos": [],
+  "recursos": [
+   {
+    "titulo": "Questão 166 do ENEM 2020 PPL, caderno azul (dia 2): resolução comentada (Plataforma Assaad)",
+    "url": "https://plataformaassaad.com.br/?p=22390",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Plataforma Assaad"
+   }
+  ],
   "classificacao": [
    {
     "disciplina": "Matemática",
@@ -4277,13 +4579,22 @@
    }
   ],
   "professor": {
-   "analise": "**Objetivo:** calcular variação percentual de um total a partir de aumentos em partes.\n\n**O que facilita:** contas simples.\n\n**O que dificulta:** percentuais de bases diferentes não se somam nem se tira média (B). Conferi por dois caminhos: somando os aumentos em reais (505) e recalculando o total novo (11 505 ÷ 11 000 = 1,0459). C, D e E são maiores que 20%, o teto possível.\n\n**Dados do INEP:** H25 (resolver problema com dados apresentados em tabelas ou gráficos); mediana (nota 738).\n\n**Resolução publicada:** não localizei, nas buscas desta sessão, resolução específica desta questão da reaplicação; a resposta foi conferida por dois caminhos (descritos acima) e bate com o gabarito oficial.",
+   "analise": "**Objetivo:** calcular variação percentual de um total a partir de aumentos em partes.\n\n**O que facilita:** contas simples.\n\n**O que dificulta:** percentuais de bases diferentes não se somam nem se tira média (B). Conferi por dois caminhos: somando os aumentos em reais (505) e recalculando o total novo (11 505 ÷ 11 000 = 1,0459). C, D e E são maiores que 20%, o teto possível.\n\n**Dados do INEP:** H25 (resolver problema com dados apresentados em tabelas ou gráficos); mediana (nota 738).\n\n**Resolução publicada:** a resolução comentada da Plataforma Assaad está nos recursos; a resposta desta ficha foi conferida aqui por dois caminhos (descritos acima) e bate com o gabarito oficial.",
    "em_sala": "Use a conta de luz e de água de casa: se só uma subir 10%, quanto sobe o total?",
    "atualidades": "Índices de inflação como o IPCA fazem exatamente isso: ponderam o aumento de cada item pelo peso dele no orçamento.",
-   "recursos": []
+   "recursos": [
+    {
+     "titulo": "Questão 166 do ENEM 2020 PPL, caderno azul (dia 2): resolução comentada (Plataforma Assaad)",
+     "url": "https://plataformaassaad.com.br/?p=22390",
+     "tipo": "comentario"
+    }
+   ]
   },
   "pesquisado_em": "2026-12-03",
-  "revisado": false
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://plataformaassaad.com.br/?p=22390"
+  ]
  },
  "167": {
   "enunciado": "Quer-se uma mesa para **6 pessoas**, com **pelo menos 60 cm de borda por pessoa** (perímetro ≥ 360 cm) e **menor área possível**. Opções:\n- I: hexágono regular de lado 60 cm\n- II: retângulo 130 × 60 cm\n- III: retângulo 120 × 60 cm\n- IV: quadrado de lado 60 cm\n- V: triângulo equilátero de lado 120 cm\n\nA pergunta: qual mesa atende?",
@@ -4295,7 +4606,15 @@
    "D": "Tem a menor área (3 600 cm²), mas perímetro de só 240 cm: cabem 4 pessoas, não 6."
   },
   "dica": "Primeiro elimine quem tem **perímetro < 360 cm**; depois compare as **áreas**.",
-  "recursos": [],
+  "recursos": [
+   {
+    "titulo": "Questão 167 do ENEM 2020 PPL, caderno azul (dia 2): resolução comentada (Plataforma Assaad)",
+    "url": "https://plataformaassaad.com.br/?p=22391",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Plataforma Assaad"
+   }
+  ],
   "classificacao": [
    {
     "disciplina": "Matemática",
@@ -4311,13 +4630,22 @@
    }
   ],
   "professor": {
-   "analise": "**Objetivo:** aplicar duas condições (perímetro mínimo e menor área) a figuras diferentes.\n\n**O que facilita:** os perímetros são fáceis.\n\n**O que dificulta:** calcular a área do triângulo e do hexágono e não escolher o quadrado (D), de menor área mas perímetro insuficiente. Conferi as áreas em Python e, por outro caminho, comparando I e V: o hexágono de lado 60 equivale a 6 triângulos de lado 60, e o triângulo de lado 120 a 4 deles.\n\n**Dados do INEP:** H9 (utilizar conhecimentos geométricos de espaço e forma na seleção de argumentos propostos como solução de problemas do cotidiano); difícil (nota 832).\n\n**Resolução publicada:** não localizei, nas buscas desta sessão, resolução específica desta questão da reaplicação; a resposta foi conferida por dois caminhos (descritos acima) e bate com o gabarito oficial.",
+   "analise": "**Objetivo:** aplicar duas condições (perímetro mínimo e menor área) a figuras diferentes.\n\n**O que facilita:** os perímetros são fáceis.\n\n**O que dificulta:** calcular a área do triângulo e do hexágono e não escolher o quadrado (D), de menor área mas perímetro insuficiente. Conferi as áreas em Python e, por outro caminho, comparando I e V: o hexágono de lado 60 equivale a 6 triângulos de lado 60, e o triângulo de lado 120 a 4 deles.\n\n**Dados do INEP:** H9 (utilizar conhecimentos geométricos de espaço e forma na seleção de argumentos propostos como solução de problemas do cotidiano); difícil (nota 832).\n\n**Resolução publicada:** a resolução comentada da Plataforma Assaad está nos recursos; a resposta desta ficha foi conferida aqui por dois caminhos (descritos acima) e bate com o gabarito oficial.",
    "em_sala": "Recorte em papel um triângulo de lado 12 cm e um hexágono de lado 6 cm e mostre, sobrepondo triângulos pequenos, que o hexágono tem 6 e o triângulo 4.",
    "atualidades": "Entre figuras de mesmo perímetro, o círculo tem a maior área e figuras \"pontudas\" têm menos; aqui o objetivo era o oposto.",
-   "recursos": []
+   "recursos": [
+    {
+     "titulo": "Questão 167 do ENEM 2020 PPL, caderno azul (dia 2): resolução comentada (Plataforma Assaad)",
+     "url": "https://plataformaassaad.com.br/?p=22391",
+     "tipo": "comentario"
+    }
+   ]
   },
   "pesquisado_em": "2026-12-03",
-  "revisado": false
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://plataformaassaad.com.br/?p=22391"
+  ]
  },
  "168": {
   "enunciado": "Futebol: dois tempos de 45 min, intervalo de **15 min**. Na Europa, o 2º tempo começa com o cronômetro em **45 min**. Gol 1: **17 min 45 s** (1º tempo). Empate: **54 min 32 s** (2º tempo). O 1º tempo teve **2 min de acréscimo**.\n\nA pergunta: quanto tempo passou entre os dois gols?",
@@ -4329,7 +4657,15 @@
    "E": "36 min 47 s = 54:32 − 17:45: subtrai os tempos do cronômetro direto, sem acréscimo nem intervalo (conferido)."
   },
   "dica": "Some três pedaços: o que falta do 1º tempo (com acréscimo), o intervalo e o que passou do 2º tempo.",
-  "recursos": [],
+  "recursos": [
+   {
+    "titulo": "Questão 168 do ENEM 2020 PPL, caderno azul (dia 2): resolução comentada (Plataforma Assaad)",
+    "url": "https://plataformaassaad.com.br/?p=22399",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Plataforma Assaad"
+   }
+  ],
   "classificacao": [
    {
     "disciplina": "Matemática",
@@ -4345,13 +4681,22 @@
    }
   ],
   "professor": {
-   "analise": "**Objetivo:** calcular intervalos de tempo com acréscimos e pausas.\n\n**O que facilita:** o contexto do futebol.\n\n**O que dificulta:** lembrar do acréscimo e do intervalo, e operar em base 60. Conferi por dois caminhos: somando os três pedaços e pela diferença do cronômetro (36:47) mais 15 min de intervalo e 2 min de acréscimo.\n\n**Dados do INEP:** H12 (resolver situação-problema que envolva medidas de grandezas); difícil (nota 835).\n\n**Resolução publicada:** não localizei, nas buscas desta sessão, resolução específica desta questão da reaplicação; a resposta foi conferida por dois caminhos (descritos acima) e bate com o gabarito oficial.",
+   "analise": "**Objetivo:** calcular intervalos de tempo com acréscimos e pausas.\n\n**O que facilita:** o contexto do futebol.\n\n**O que dificulta:** lembrar do acréscimo e do intervalo, e operar em base 60. Conferi por dois caminhos: somando os três pedaços e pela diferença do cronômetro (36:47) mais 15 min de intervalo e 2 min de acréscimo.\n\n**Dados do INEP:** H12 (resolver situação-problema que envolva medidas de grandezas); difícil (nota 835).\n\n**Resolução publicada:** a resolução comentada da Plataforma Assaad está nos recursos; a resposta desta ficha foi conferida aqui por dois caminhos (descritos acima) e bate com o gabarito oficial.",
    "em_sala": "Use a súmula de um jogo real (com acréscimos) e peça que a turma calcule o tempo real entre dois gols.",
    "atualidades": "A Fifa tem orientado árbitros a dar acréscimos maiores para compensar o tempo parado, o que torna esse tipo de conta mais relevante.",
-   "recursos": []
+   "recursos": [
+    {
+     "titulo": "Questão 168 do ENEM 2020 PPL, caderno azul (dia 2): resolução comentada (Plataforma Assaad)",
+     "url": "https://plataformaassaad.com.br/?p=22399",
+     "tipo": "comentario"
+    }
+   ]
   },
   "pesquisado_em": "2026-12-03",
-  "revisado": false
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://plataformaassaad.com.br/?p=22399"
+  ]
  },
  "169": {
   "enunciado": "Uma população de bactérias **dobra a cada 0,25 h**. Depois de **2 horas** havia **189 440** bactérias.\n\nA pergunta: qual era a quantidade inicial?",
@@ -4363,7 +4708,22 @@
    "E": "23 680 = 189 440 ÷ 2³: 3 duplicações (conferido)."
   },
   "dica": "Quantas vezes 0,25 h cabe em 2 h? Esse é o número de vezes que a população **dobrou**.",
-  "recursos": [],
+  "recursos": [
+   {
+    "titulo": "Questão 169 do ENEM 2020 PPL, caderno azul (dia 2): resolução comentada (Plataforma Assaad)",
+    "url": "https://plataformaassaad.com.br/?p=22398",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Plataforma Assaad"
+   },
+   {
+    "titulo": "ENEM PPL 2020, questão 169 (caderno azul): resolução (Projeto Agatha)",
+    "url": "https://projetoagathaedu.com.br/resolucao-questoes-enem/biologia/programas-de-saude-1/10-enem-2020-ppl-um-laboratorio-realizou-um-teste-para-calcular-a-velocidade-de-reproducao-de-um-tipo-de-bacteria.php",
+    "tipo": "comentario",
+    "trecho": "analise",
+    "credito": "Projeto Agatha"
+   }
+  ],
   "classificacao": [
    {
     "disciplina": "Matemática",
@@ -4379,13 +4739,28 @@
    }
   ],
   "professor": {
-   "analise": "**Objetivo:** aplicar crescimento exponencial de base 2.\n\n**O que facilita:** a divisão dá exata.\n\n**O que dificulta:** contar o número de duplicações (8). Conferi por dois caminhos: dividindo por 256 e dobrando 740 oito vezes; todos os distratores correspondem a 9, 7, 4 e 3 duplicações.\n\n**Dados do INEP:** H21 (resolver situação-problema cuja modelagem envolva conhecimentos algébricos); mediana (nota 763).\n\n**Resolução publicada:** não localizei, nas buscas desta sessão, resolução específica desta questão da reaplicação; a resposta foi conferida por dois caminhos (descritos acima) e bate com o gabarito oficial.",
+   "analise": "**Objetivo:** aplicar crescimento exponencial de base 2.\n\n**O que facilita:** a divisão dá exata.\n\n**O que dificulta:** contar o número de duplicações (8). Conferi por dois caminhos: dividindo por 256 e dobrando 740 oito vezes; todos os distratores correspondem a 9, 7, 4 e 3 duplicações.\n\n**Dados do INEP:** H21 (resolver situação-problema cuja modelagem envolva conhecimentos algébricos); mediana (nota 763).\n\n**Resolução publicada:** a resolução comentada da Plataforma Assaad está nos recursos; a resposta desta ficha foi conferida aqui por dois caminhos (descritos acima) e bate com o gabarito oficial.",
    "em_sala": "Monte uma tabela tempo × população com a turma, dobrando a cada linha, e compare com o gráfico de uma reta.",
    "atualidades": "O crescimento exponencial de bactérias explica por que alimentos fora da geladeira estragam rápido e por que antibióticos precisam ser tomados no horário.",
-   "recursos": []
+   "recursos": [
+    {
+     "titulo": "Questão 169 do ENEM 2020 PPL, caderno azul (dia 2): resolução comentada (Plataforma Assaad)",
+     "url": "https://plataformaassaad.com.br/?p=22398",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "ENEM PPL 2020, questão 169 (caderno azul): resolução (Projeto Agatha)",
+     "url": "https://projetoagathaedu.com.br/resolucao-questoes-enem/biologia/programas-de-saude-1/10-enem-2020-ppl-um-laboratorio-realizou-um-teste-para-calcular-a-velocidade-de-reproducao-de-um-tipo-de-bacteria.php",
+     "tipo": "comentario"
+    }
+   ]
   },
   "pesquisado_em": "2026-12-03",
-  "revisado": false
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://plataformaassaad.com.br/?p=22398",
+   "https://projetoagathaedu.com.br/resolucao-questoes-enem/biologia/programas-de-saude-1/10-enem-2020-ppl-um-laboratorio-realizou-um-teste-para-calcular-a-velocidade-de-reproducao-de-um-tipo-de-bacteria.php"
+  ]
  },
  "170": {
   "enunciado": "Viagem de **100 km** em **1 h 30 min**: primeiros **30 km a 90 km/h**, depois **40 km a 80 km/h**.\n\nA pergunta: qual a velocidade média no **último trecho**?",
@@ -4397,7 +4772,15 @@
    "E": "Não reproduzi a origem de 113 km/h; os 30 km finais levariam ≈ 16 min e a viagem duraria ≈ 66 min, não 90."
   },
   "dica": "Calcule o **tempo** gasto nos dois primeiros trechos e veja quanto **tempo e distância** sobram.",
-  "recursos": [],
+  "recursos": [
+   {
+    "titulo": "Questão 170 do ENEM 2020 PPL, caderno azul (dia 2): resolução comentada (Plataforma Assaad)",
+    "url": "https://plataformaassaad.com.br/?p=22397",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Plataforma Assaad"
+   }
+  ],
   "classificacao": [
    {
     "disciplina": "Matemática",
@@ -4413,13 +4796,22 @@
    }
   ],
   "professor": {
-   "analise": "**Objetivo:** usar v = d/t em trechos de uma viagem.\n\n**O que facilita:** os tempos dos trechos dão frações simples.\n\n**O que dificulta:** não fazer média das velocidades (D). Conferi por dois caminhos: em horas (2/3 h) e em minutos (30 km em 40 min = 0,75 km/min = 45 km/h).\n\n**Dados do INEP:** H13 (avaliar o resultado de uma medição na construção de um argumento consistente); mediana (nota 700).\n\n**Resolução publicada:** não localizei, nas buscas desta sessão, resolução específica desta questão da reaplicação; a resposta foi conferida por dois caminhos (descritos acima) e bate com o gabarito oficial.",
+   "analise": "**Objetivo:** usar v = d/t em trechos de uma viagem.\n\n**O que facilita:** os tempos dos trechos dão frações simples.\n\n**O que dificulta:** não fazer média das velocidades (D). Conferi por dois caminhos: em horas (2/3 h) e em minutos (30 km em 40 min = 0,75 km/min = 45 km/h).\n\n**Dados do INEP:** H13 (avaliar o resultado de uma medição na construção de um argumento consistente); mediana (nota 700).\n\n**Resolução publicada:** a resolução comentada da Plataforma Assaad está nos recursos; a resposta desta ficha foi conferida aqui por dois caminhos (descritos acima) e bate com o gabarito oficial.",
    "em_sala": "Use o histórico de uma viagem num aplicativo de mapas e calcule a velocidade média de cada trecho.",
    "atualidades": "Radares de velocidade média, que medem o tempo entre dois pontos de uma rodovia, usam exatamente esse cálculo.",
-   "recursos": []
+   "recursos": [
+    {
+     "titulo": "Questão 170 do ENEM 2020 PPL, caderno azul (dia 2): resolução comentada (Plataforma Assaad)",
+     "url": "https://plataformaassaad.com.br/?p=22397",
+     "tipo": "comentario"
+    }
+   ]
   },
   "pesquisado_em": "2026-12-03",
-  "revisado": false
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://plataformaassaad.com.br/?p=22397"
+  ]
  },
  "171": {
   "enunciado": "O gráfico mostra a taxa de mortalidade de crianças até 5 anos (óbitos por 1 000 nascidos vivos): **30,1** em 2000, **22,5** em 2009 e **18,7** em 2011. Suponha que o **decréscimo anual médio de 2009 a 2011** se mantenha.\n\nA pergunta: em que período a taxa fica **abaixo de 10**?",
@@ -4431,7 +4823,15 @@
    "E": "Exigiria queda anual entre cerca de 1,24 e 1,45; não reproduzi a origem. A queda média de 2000 a 2011 (≈ 1,04 por ano) levaria a 2019–2020, outro período."
   },
   "dica": "Calcule a queda **por ano** entre 2009 e 2011 e vá subtraindo a partir de 18,7.",
-  "recursos": [],
+  "recursos": [
+   {
+    "titulo": "Questão 171 do ENEM 2020 PPL, caderno azul (dia 2): resolução comentada (Plataforma Assaad)",
+    "url": "https://plataformaassaad.com.br/?p=22436",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Plataforma Assaad"
+   }
+  ],
   "classificacao": [
    {
     "disciplina": "Matemática",
@@ -4447,13 +4847,22 @@
    }
   ],
   "professor": {
-   "analise": "**Objetivo:** calcular taxa média de variação e extrapolar linearmente.\n\n**O que facilita:** os valores estão marcados no gráfico.\n\n**O que dificulta:** usar o período certo (2009–2011) e dividir por 2 anos (C). Conferi por dois caminhos: tabela ano a ano e divisão 8,7 ÷ 1,9 ≈ 4,6.\n\n**Dados do INEP:** H24 (utilizar informações expressas em gráficos ou tabelas para fazer inferências); mediana (nota 795).\n\n**Resolução publicada:** não localizei, nas buscas desta sessão, resolução específica desta questão da reaplicação; a resposta foi conferida por dois caminhos (descritos acima) e bate com o gabarito oficial.",
+   "analise": "**Objetivo:** calcular taxa média de variação e extrapolar linearmente.\n\n**O que facilita:** os valores estão marcados no gráfico.\n\n**O que dificulta:** usar o período certo (2009–2011) e dividir por 2 anos (C). Conferi por dois caminhos: tabela ano a ano e divisão 8,7 ÷ 1,9 ≈ 4,6.\n\n**Dados do INEP:** H24 (utilizar informações expressas em gráficos ou tabelas para fazer inferências); mediana (nota 795).\n\n**Resolução publicada:** a resolução comentada da Plataforma Assaad está nos recursos; a resposta desta ficha foi conferida aqui por dois caminhos (descritos acima) e bate com o gabarito oficial.",
    "em_sala": "Peça que a turma prolongue a reta no gráfico com régua e compare com o cálculo.",
    "atualidades": "A mortalidade na infância caiu muito no Brasil desde 1990, mas projeções lineares têm limites: a queda tende a desacelerar quando a taxa já está baixa.",
-   "recursos": []
+   "recursos": [
+    {
+     "titulo": "Questão 171 do ENEM 2020 PPL, caderno azul (dia 2): resolução comentada (Plataforma Assaad)",
+     "url": "https://plataformaassaad.com.br/?p=22436",
+     "tipo": "comentario"
+    }
+   ]
   },
   "pesquisado_em": "2026-12-03",
-  "revisado": false
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://plataformaassaad.com.br/?p=22436"
+  ]
  },
  "172": {
   "enunciado": "Em Contagem (MG), ruas formam um **hexágono regular**. Num mapa na escala **1 : 20 000**, um lado mede **5 cm**.\n\nA pergunta: quantos quilômetros tem a volta completa pelo hexágono?",
@@ -4465,7 +4874,15 @@
    "E": "Não reproduzi a origem de 24 km; cada lado teria 4 km, o que no mapa daria 20 cm."
   },
   "dica": "Converta o lado com a escala (5 cm × 20 000) e **multiplique por 6**.",
-  "recursos": [],
+  "recursos": [
+   {
+    "titulo": "Questão 172 do ENEM 2020 PPL, caderno azul (dia 2): resolução comentada (Plataforma Assaad)",
+    "url": "https://plataformaassaad.com.br/?p=22438",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Plataforma Assaad"
+   }
+  ],
   "classificacao": [
    {
     "disciplina": "Matemática",
@@ -4481,13 +4898,22 @@
    }
   ],
   "professor": {
-   "analise": "**Objetivo:** aplicar escala e calcular perímetro.\n\n**O que facilita:** o lado real dá exatamente 1 km.\n\n**O que dificulta:** converter cm em km. Conferi por dois caminhos (lado real × 6 e perímetro no mapa × escala).\n\n**Dados do INEP:** H11 (utilizar a noção de escalas na leitura de representação de situação do cotidiano); mediana (nota 704).\n\n**Resolução publicada:** não localizei, nas buscas desta sessão, resolução específica desta questão da reaplicação; a resposta foi conferida por dois caminhos (descritos acima) e bate com o gabarito oficial.",
+   "analise": "**Objetivo:** aplicar escala e calcular perímetro.\n\n**O que facilita:** o lado real dá exatamente 1 km.\n\n**O que dificulta:** converter cm em km. Conferi por dois caminhos (lado real × 6 e perímetro no mapa × escala).\n\n**Dados do INEP:** H11 (utilizar a noção de escalas na leitura de representação de situação do cotidiano); mediana (nota 704).\n\n**Resolução publicada:** a resolução comentada da Plataforma Assaad está nos recursos; a resposta desta ficha foi conferida aqui por dois caminhos (descritos acima) e bate com o gabarito oficial.",
    "em_sala": "Abra um mapa on-line da cidade com a barra de escala e peça que a turma estime o perímetro de uma praça.",
    "atualidades": "O hexágono viário de Contagem (região da Cidade Industrial) é uma curiosidade urbanística que aparece em mapas de satélite.",
-   "recursos": []
+   "recursos": [
+    {
+     "titulo": "Questão 172 do ENEM 2020 PPL, caderno azul (dia 2): resolução comentada (Plataforma Assaad)",
+     "url": "https://plataformaassaad.com.br/?p=22438",
+     "tipo": "comentario"
+    }
+   ]
   },
   "pesquisado_em": "2026-12-03",
-  "revisado": false
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://plataformaassaad.com.br/?p=22438"
+  ]
  },
  "173": {
   "enunciado": "Cinco variedades de flores (amor-perfeito, cravina, petúnia, margarida, lírio). Cada canteiro terá **3 variedades distintas**, **sem importar a disposição**, e todos com composições diferentes.\n\nA pergunta: quantos trios são possíveis? (A 5; B 5 · 3; C 5!/(5 − 3)!; D 5!/((5 − 3)! 2!); E 5!/((5 − 3)! 3!))",
@@ -4499,7 +4925,15 @@
    "D": "5!/((5 − 3)! 2!) = 30 divide pelo fatorial errado: deveria ser 3! (as permutações do trio), não 2! (conferido)."
   },
   "dica": "**Ordem não importa** → combinação: divida o arranjo pelas 3! ordens de cada trio.",
-  "recursos": [],
+  "recursos": [
+   {
+    "titulo": "Questão 173 do ENEM 2020 PPL, caderno azul (dia 2): resolução comentada (Plataforma Assaad)",
+    "url": "https://plataformaassaad.com.br/?p=22447",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Plataforma Assaad"
+   }
+  ],
   "classificacao": [
    {
     "disciplina": "Matemática",
@@ -4509,13 +4943,22 @@
    }
   ],
   "professor": {
-   "analise": "**Objetivo:** reconhecer combinação simples e sua fórmula.\n\n**O que facilita:** o texto diz \"não importando como serão dispostas\".\n\n**O que dificulta:** diferenciar arranjo e combinação e montar o denominador. Conferi por dois caminhos: fórmula (10) e listagem por complemento.\n\n**Dados do INEP:** H2 (identificar padrões numéricos ou princípios de contagem); mediana (nota 787).\n\n**Resolução publicada:** não localizei, nas buscas desta sessão, resolução específica desta questão da reaplicação; a resposta foi conferida por dois caminhos (descritos acima) e bate com o gabarito oficial.",
+   "analise": "**Objetivo:** reconhecer combinação simples e sua fórmula.\n\n**O que facilita:** o texto diz \"não importando como serão dispostas\".\n\n**O que dificulta:** diferenciar arranjo e combinação e montar o denominador. Conferi por dois caminhos: fórmula (10) e listagem por complemento.\n\n**Dados do INEP:** H2 (identificar padrões numéricos ou princípios de contagem); mediana (nota 787).\n\n**Resolução publicada:** a resolução comentada da Plataforma Assaad está nos recursos; a resposta desta ficha foi conferida aqui por dois caminhos (descritos acima) e bate com o gabarito oficial.",
    "em_sala": "Peça que a turma liste todos os trios com as iniciais (A, C, P, M, L) e confirme que são 10.",
    "atualidades": "Paisagistas usam combinações de espécies para variar canteiros; a contagem ajuda a planejar quantos arranjos distintos são possíveis.",
-   "recursos": []
+   "recursos": [
+    {
+     "titulo": "Questão 173 do ENEM 2020 PPL, caderno azul (dia 2): resolução comentada (Plataforma Assaad)",
+     "url": "https://plataformaassaad.com.br/?p=22447",
+     "tipo": "comentario"
+    }
+   ]
   },
   "pesquisado_em": "2026-12-03",
-  "revisado": false
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://plataformaassaad.com.br/?p=22447"
+  ]
  },
  "174": {
   "enunciado": "As três vistas de uma torre: **frontal** e **perfil** são trapézios de lados retos (mais largo embaixo); a **superior** mostra um círculo grande com **dois círculos pequenos concêntricos** no meio.\n\nA pergunta: qual figura representa a torre?",
@@ -4572,7 +5015,15 @@
    "E": "A₄³ × 3! = 144 conta a ordem **duas vezes**: o arranjo já ordena as agentes, e o 3! ordena de novo (conta conferida)."
   },
   "dica": "Primeiro escolha os **vagões** que respeitam a regra (sem ordem); depois **distribua** as 3 agentes neles.",
-  "recursos": [],
+  "recursos": [
+   {
+    "titulo": "Questão 175 do ENEM 2020 PPL, caderno azul (dia 2): resolução comentada (Plataforma Assaad)",
+    "url": "https://plataformaassaad.com.br/?p=22445",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Plataforma Assaad"
+   }
+  ],
   "classificacao": [
    {
     "disciplina": "Matemática",
@@ -4582,13 +5033,22 @@
    }
   ],
   "professor": {
-   "analise": "**Objetivo:** contar com restrição de não adjacência e princípio multiplicativo.\n\n**O que facilita:** com 6 vagões, as 4 posições válidas podem ser listadas.\n\n**O que dificulta:** o truque dos espaços (C₄³) e não contar a ordem duas vezes (E). Conferi por dois caminhos: listando em Python todas as triplas de vagões não adjacentes (4) × 3! = 24, e pela fórmula C₄³ × 3!. Uma das questões mais difíceis da prova.\n\n**Dados do INEP:** H2 (identificar padrões numéricos ou princípios de contagem); difícil (nota 897).\n\n**Resolução publicada:** não localizei, nas buscas desta sessão, resolução específica desta questão da reaplicação; a resposta foi conferida por dois caminhos (descritos acima) e bate com o gabarito oficial.",
+   "analise": "**Objetivo:** contar com restrição de não adjacência e princípio multiplicativo.\n\n**O que facilita:** com 6 vagões, as 4 posições válidas podem ser listadas.\n\n**O que dificulta:** o truque dos espaços (C₄³) e não contar a ordem duas vezes (E). Conferi por dois caminhos: listando em Python todas as triplas de vagões não adjacentes (4) × 3! = 24, e pela fórmula C₄³ × 3!. Uma das questões mais difíceis da prova.\n\n**Dados do INEP:** H2 (identificar padrões numéricos ou princípios de contagem); difícil (nota 897).\n\n**Resolução publicada:** a resolução comentada da Plataforma Assaad está nos recursos; a resposta desta ficha foi conferida aqui por dois caminhos (descritos acima) e bate com o gabarito oficial.",
    "em_sala": "Use 6 cadeiras em fila e 3 alunos: a turma encontra todas as posições sem vizinhos e depois troca os alunos de lugar.",
    "atualidades": "Vagões exclusivos para mulheres e agentes de segurança femininas são políticas adotadas em alguns sistemas de trem e metrô do Brasil.",
-   "recursos": []
+   "recursos": [
+    {
+     "titulo": "Questão 175 do ENEM 2020 PPL, caderno azul (dia 2): resolução comentada (Plataforma Assaad)",
+     "url": "https://plataformaassaad.com.br/?p=22445",
+     "tipo": "comentario"
+    }
+   ]
   },
   "pesquisado_em": "2026-12-03",
-  "revisado": false
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://plataformaassaad.com.br/?p=22445"
+  ]
  },
  "176": {
   "enunciado": "Uma roleta com **regiões congruentes** dá descontos. Ao percorrer o círculo, as 12 regiões são: 0; tente outra vez; 0; 7%; 2%; 5%; **10%**; 0; tente outra vez; 7%; 0; 5%.\n\nA pergunta: qual a probabilidade (em %) de ganhar o **desconto máximo** num giro?",
@@ -4600,7 +5060,15 @@
    "E": "50% trata o resultado como \"ganhar ou não ganhar\", como se fossem igualmente prováveis."
   },
   "dica": "Conte **todas** as regiões (inclusive \"0\" e \"tente outra vez\") e quantas têm o desconto máximo.",
-  "recursos": [],
+  "recursos": [
+   {
+    "titulo": "Questão 176 do ENEM 2020 PPL, caderno azul (dia 2): resolução comentada (Plataforma Assaad)",
+    "url": "https://plataformaassaad.com.br/?p=22444",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Plataforma Assaad"
+   }
+  ],
   "classificacao": [
    {
     "disciplina": "Matemática",
@@ -4610,13 +5078,22 @@
    }
   ],
   "professor": {
-   "analise": "**Objetivo:** calcular probabilidade clássica com casos equiprováveis.\n\n**O que facilita:** o desconto máximo aparece uma só vez.\n\n**O que dificulta:** contar as 12 regiões com cuidado e não excluir as de \"0\" e \"tente outra vez\". Conferi por dois caminhos: contagem das regiões na figura e ângulo (360° ÷ 12 = 30° por região; 30°/360° = 8,3%).\n\n**Dados do INEP:** H28 (resolver situação-problema que envolva conhecimentos de estatística e probabilidade); fácil (nota 602).\n\n**Resolução publicada:** não localizei, nas buscas desta sessão, resolução específica desta questão da reaplicação; a resposta foi conferida por dois caminhos (descritos acima) e bate com o gabarito oficial.",
+   "analise": "**Objetivo:** calcular probabilidade clássica com casos equiprováveis.\n\n**O que facilita:** o desconto máximo aparece uma só vez.\n\n**O que dificulta:** contar as 12 regiões com cuidado e não excluir as de \"0\" e \"tente outra vez\". Conferi por dois caminhos: contagem das regiões na figura e ângulo (360° ÷ 12 = 30° por região; 30°/360° = 8,3%).\n\n**Dados do INEP:** H28 (resolver situação-problema que envolva conhecimentos de estatística e probabilidade); fácil (nota 602).\n\n**Resolução publicada:** a resolução comentada da Plataforma Assaad está nos recursos; a resposta desta ficha foi conferida aqui por dois caminhos (descritos acima) e bate com o gabarito oficial.",
    "em_sala": "Construa uma roleta de papelão com a turma e compare a frequência observada em 60 giros com a probabilidade teórica.",
    "atualidades": "Promoções com roletas e sorteios dependem de autorização; entender a probabilidade real ajuda o consumidor a avaliar a oferta.",
-   "recursos": []
+   "recursos": [
+    {
+     "titulo": "Questão 176 do ENEM 2020 PPL, caderno azul (dia 2): resolução comentada (Plataforma Assaad)",
+     "url": "https://plataformaassaad.com.br/?p=22444",
+     "tipo": "comentario"
+    }
+   ]
   },
   "pesquisado_em": "2026-12-03",
-  "revisado": false
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://plataformaassaad.com.br/?p=22444"
+  ]
  },
  "177": {
   "enunciado": "Sem vaga no hotel reservado, uma pessoa pode ir de táxi (**R$ 6,00 fixo + R$ 2,50 por km**) a outros hotéis:\n- H1: diária R$ 180; 7 km\n- H2: R$ 200; 1,6 km\n- H3: R$ 199; 4,5 km\n- H4: R$ 190; 1,5 km\n- H5: R$ 205; 1,2 km\n\nEla escolhe o **menor custo total** (diária + táxi).\n\nA pergunta: qual hotel?",
@@ -4628,7 +5105,15 @@
    "E": "H5 é o mais **perto**, mas tem a diária mais cara: total R$ 214,00."
   },
   "dica": "Some diária e táxi para **cada** hotel; não decida só pela diária nem só pela distância.",
-  "recursos": [],
+  "recursos": [
+   {
+    "titulo": "Questão 177 do ENEM 2020 PPL, caderno azul (dia 2): resolução comentada (Plataforma Assaad)",
+    "url": "https://plataformaassaad.com.br/?p=22443",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Plataforma Assaad"
+   }
+  ],
   "classificacao": [
    {
     "disciplina": "Matemática",
@@ -4644,13 +5129,22 @@
    }
   ],
   "professor": {
-   "analise": "**Objetivo:** comparar custos totais com uma parte fixa e outra variável.\n\n**O que facilita:** contas simples.\n\n**O que dificulta:** resistir às armadilhas \"menor diária\" (A) e \"menor distância\" (E). Conferi por dois caminhos: totais completos e comparação sem a taxa fixa de R$ 6 (que é igual para todos): H4 continua o menor (193,75).\n\n**Dados do INEP:** H17 (analisar informações envolvendo a variação de grandezas); facílima (nota 514).\n\n**Resolução publicada:** não localizei, nas buscas desta sessão, resolução específica desta questão da reaplicação; a resposta foi conferida por dois caminhos (descritos acima) e bate com o gabarito oficial.",
+   "analise": "**Objetivo:** comparar custos totais com uma parte fixa e outra variável.\n\n**O que facilita:** contas simples.\n\n**O que dificulta:** resistir às armadilhas \"menor diária\" (A) e \"menor distância\" (E). Conferi por dois caminhos: totais completos e comparação sem a taxa fixa de R$ 6 (que é igual para todos): H4 continua o menor (193,75).\n\n**Dados do INEP:** H17 (analisar informações envolvendo a variação de grandezas); facílima (nota 514).\n\n**Resolução publicada:** a resolução comentada da Plataforma Assaad está nos recursos; a resposta desta ficha foi conferida aqui por dois caminhos (descritos acima) e bate com o gabarito oficial.",
    "em_sala": "Peça que a turma compare hotéis ou passagens reais incluindo o custo de deslocamento até o local.",
    "atualidades": "Comparadores de hospedagem mostram a distância até pontos de interesse; o custo do transporte pode mudar a melhor escolha.",
-   "recursos": []
+   "recursos": [
+    {
+     "titulo": "Questão 177 do ENEM 2020 PPL, caderno azul (dia 2): resolução comentada (Plataforma Assaad)",
+     "url": "https://plataformaassaad.com.br/?p=22443",
+     "tipo": "comentario"
+    }
+   ]
   },
   "pesquisado_em": "2026-12-03",
-  "revisado": false
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://plataformaassaad.com.br/?p=22443"
+  ]
  },
  "178": {
   "enunciado": "Um fazendeiro precisa de **1 L** de um produto:\n- Indústria I: embalagem de **250 mL** por R$ 23,00\n- Indústria II: **8 floz** (onça fluida) por R$ 18,50\n- Indústria III: **1 L** por R$ 93,00\n\nDado: 1 L = 33,81 floz. Ele compra de **uma única** indústria, gastando o mínimo.\n\nA pergunta: quantas embalagens e de qual indústria?",
@@ -4662,7 +5156,15 @@
    "E": "Uma embalagem de 1 L da III custa R$ 93,00, a mais cara das opções suficientes."
   },
   "dica": "Converta tudo para a mesma unidade, arredonde **para cima** o número de embalagens e compare os totais.",
-  "recursos": [],
+  "recursos": [
+   {
+    "titulo": "Questão 178 do ENEM 2020 PPL, caderno azul (dia 2): resolução comentada (Plataforma Assaad)",
+    "url": "https://plataformaassaad.com.br/?p=22442",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Plataforma Assaad"
+   }
+  ],
   "classificacao": [
    {
     "disciplina": "Matemática",
@@ -4678,13 +5180,22 @@
    }
   ],
   "professor": {
-   "analise": "**Objetivo:** converter unidades e comparar custos com quantidades inteiras.\n\n**O que facilita:** 250 mL divide 1 L exatamente.\n\n**O que dificulta:** a unidade floz e o arredondamento para cima (C é insuficiente). Conferi por dois caminhos: totais por indústria e preço por litro efetivamente comprado (I: R$ 92/L; II: R$ 92,50 por 40 floz).\n\n**Dados do INEP:** H13 (avaliar o resultado de uma medição na construção de um argumento consistente); fácil (nota 652).\n\n**Resolução publicada:** não localizei, nas buscas desta sessão, resolução específica desta questão da reaplicação; a resposta foi conferida por dois caminhos (descritos acima) e bate com o gabarito oficial.",
+   "analise": "**Objetivo:** converter unidades e comparar custos com quantidades inteiras.\n\n**O que facilita:** 250 mL divide 1 L exatamente.\n\n**O que dificulta:** a unidade floz e o arredondamento para cima (C é insuficiente). Conferi por dois caminhos: totais por indústria e preço por litro efetivamente comprado (I: R$ 92/L; II: R$ 92,50 por 40 floz).\n\n**Dados do INEP:** H13 (avaliar o resultado de uma medição na construção de um argumento consistente); fácil (nota 652).\n\n**Resolução publicada:** a resolução comentada da Plataforma Assaad está nos recursos; a resposta desta ficha foi conferida aqui por dois caminhos (descritos acima) e bate com o gabarito oficial.",
    "em_sala": "Leve rótulos de produtos importados com volume em fl oz e mL e peça que a turma confira a conversão.",
    "atualidades": "Produtos importados dos EUA trazem volumes em onças fluidas; saber converter evita compras erradas.",
-   "recursos": []
+   "recursos": [
+    {
+     "titulo": "Questão 178 do ENEM 2020 PPL, caderno azul (dia 2): resolução comentada (Plataforma Assaad)",
+     "url": "https://plataformaassaad.com.br/?p=22442",
+     "tipo": "comentario"
+    }
+   ]
   },
   "pesquisado_em": "2026-12-03",
-  "revisado": false
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://plataformaassaad.com.br/?p=22442"
+  ]
  },
  "179": {
   "enunciado": "Um restaurante por quilo passou a cobrar um **couvert fixo** por cliente além da comida. Em 1 hora, **30 clientes** consumiram **10 kg** no total. Dois deles pagaram **R$ 50,00 (500 g)** e **R$ 34,00 (300 g)**.\n\nA pergunta: quanto o restaurante arrecadou nessa hora?",
@@ -4696,7 +5207,15 @@
    "E": "R$ 2 700 = 30 × 90: como se cada cliente pagasse couvert + 1 kg (10 + 80); mas os 30 juntos comeram só 10 kg (conferido)."
   },
   "dica": "Monte um sistema com os dois clientes: a diferença de preço vem só da **diferença de peso** (200 g).",
-  "recursos": [],
+  "recursos": [
+   {
+    "titulo": "Questão 179 do ENEM 2020 PPL, caderno azul (dia 2): resolução comentada (Plataforma Assaad)",
+    "url": "https://plataformaassaad.com.br/?p=22441",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Plataforma Assaad"
+   }
+  ],
   "classificacao": [
    {
     "disciplina": "Matemática",
@@ -4712,13 +5231,22 @@
    }
   ],
   "professor": {
-   "analise": "**Objetivo:** descobrir parâmetros de uma função afim a partir de dois pontos e aplicar ao total.\n\n**O que facilita:** a diferença 50 − 34 = 16 para 200 g.\n\n**O que dificulta:** lembrar de cobrar o couvert de **todos** os 30 clientes. Conferi por dois caminhos: resolvendo o sistema e pela inclinação (16 ÷ 0,2 kg = 80/kg), testando nos dois clientes (10 + 40 = 50; 10 + 24 = 34). Todos os distratores reproduzidos.\n\n**Dados do INEP:** H3 (resolver situação-problema envolvendo conhecimentos numéricos); fácil (nota 664).\n\n**Resolução publicada:** não localizei, nas buscas desta sessão, resolução específica desta questão da reaplicação; a resposta foi conferida por dois caminhos (descritos acima) e bate com o gabarito oficial.",
+   "analise": "**Objetivo:** descobrir parâmetros de uma função afim a partir de dois pontos e aplicar ao total.\n\n**O que facilita:** a diferença 50 − 34 = 16 para 200 g.\n\n**O que dificulta:** lembrar de cobrar o couvert de **todos** os 30 clientes. Conferi por dois caminhos: resolvendo o sistema e pela inclinação (16 ÷ 0,2 kg = 80/kg), testando nos dois clientes (10 + 40 = 50; 10 + 24 = 34). Todos os distratores reproduzidos.\n\n**Dados do INEP:** H3 (resolver situação-problema envolvendo conhecimentos numéricos); fácil (nota 664).\n\n**Resolução publicada:** a resolução comentada da Plataforma Assaad está nos recursos; a resposta desta ficha foi conferida aqui por dois caminhos (descritos acima) e bate com o gabarito oficial.",
    "em_sala": "Peça que a turma descubra a tarifa fixa e o preço por unidade de uma conta de luz ou água a partir de duas contas de meses diferentes.",
    "atualidades": "Restaurantes por quilo são uma invenção brasileira popular; o couvert artístico é regulado por leis municipais em várias cidades.",
-   "recursos": []
+   "recursos": [
+    {
+     "titulo": "Questão 179 do ENEM 2020 PPL, caderno azul (dia 2): resolução comentada (Plataforma Assaad)",
+     "url": "https://plataformaassaad.com.br/?p=22441",
+     "tipo": "comentario"
+    }
+   ]
   },
   "pesquisado_em": "2026-12-03",
-  "revisado": false
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://plataformaassaad.com.br/?p=22441"
+  ]
  },
  "180": {
   "enunciado": "Cinco lavadoras de alta pressão (mesmo preço), com gasto por hora:\n- I: 350 L de água; 1,3 kWh\n- II: 264 L; 2,0 kWh\n- III: 320 L; 1,5 kWh\n- IV: 300 L; 1,7 kWh\n- V: 276 L; 1,8 kWh\n\nTarifas: **R$ 0,0025 por litro** e **R$ 0,30 por kWh**.\n\nA pergunta: qual modelo gasta menos?",
@@ -4730,7 +5258,15 @@
    "D": "O modelo IV: R$ 1,26/h."
   },
   "dica": "Transforme água e energia em **reais** e some; o menor gasto de um item só não decide.",
-  "recursos": [],
+  "recursos": [
+   {
+    "titulo": "Questão 180 do ENEM 2020 PPL, caderno azul (dia 2): resolução comentada (Plataforma Assaad)",
+    "url": "https://plataformaassaad.com.br/?p=22440",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Plataforma Assaad"
+   }
+  ],
   "classificacao": [
    {
     "disciplina": "Matemática",
@@ -4746,12 +5282,21 @@
    }
   ],
   "professor": {
-   "analise": "**Objetivo:** combinar dois custos com tarifas diferentes e comparar.\n\n**O que facilita:** basta multiplicar e somar.\n\n**O que dificulta:** os valores são muito próximos (R$ 1,23 a R$ 1,265), exigindo cuidado com decimais; quem olha só a água escolhe II e quem olha só a energia escolhe I. Conferi em Python e, por outro caminho, comparando com o modelo V as diferenças de cada item (ex.: III gasta 44 L a mais = +0,11 e 0,3 kWh a menos = −0,09; saldo +0,02).\n\n**Dados do INEP:** H25 (resolver problema com dados apresentados em tabelas ou gráficos); difícil (nota 813).\n\n**Resolução publicada:** não localizei, nas buscas desta sessão, resolução específica desta questão da reaplicação; a resposta foi conferida por dois caminhos (descritos acima) e bate com o gabarito oficial.",
+   "analise": "**Objetivo:** combinar dois custos com tarifas diferentes e comparar.\n\n**O que facilita:** basta multiplicar e somar.\n\n**O que dificulta:** os valores são muito próximos (R$ 1,23 a R$ 1,265), exigindo cuidado com decimais; quem olha só a água escolhe II e quem olha só a energia escolhe I. Conferi em Python e, por outro caminho, comparando com o modelo V as diferenças de cada item (ex.: III gasta 44 L a mais = +0,11 e 0,3 kWh a menos = −0,09; saldo +0,02).\n\n**Dados do INEP:** H25 (resolver problema com dados apresentados em tabelas ou gráficos); difícil (nota 813).\n\n**Resolução publicada:** a resolução comentada da Plataforma Assaad está nos recursos; a resposta desta ficha foi conferida aqui por dois caminhos (descritos acima) e bate com o gabarito oficial.",
    "em_sala": "Peça que a turma calcule o custo de um banho (água + energia do chuveiro) com as tarifas da própria cidade.",
    "atualidades": "Lavadoras de alta pressão economizam água em relação à mangueira, mas consomem eletricidade; o custo total depende das tarifas locais.",
-   "recursos": []
+   "recursos": [
+    {
+     "titulo": "Questão 180 do ENEM 2020 PPL, caderno azul (dia 2): resolução comentada (Plataforma Assaad)",
+     "url": "https://plataformaassaad.com.br/?p=22440",
+     "tipo": "comentario"
+    }
+   ]
   },
   "pesquisado_em": "2026-12-03",
-  "revisado": false
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://plataformaassaad.com.br/?p=22440"
+  ]
  }
 }
