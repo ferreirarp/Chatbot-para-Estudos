@@ -1568,5 +1568,56 @@
     },
     "atualizado": "2026-12-08",
     "nota": "D e E estavam desalinhadas"
+  },
+  "2021-regular-D2-CD7-Q157": {
+    "campos": {
+      "blocos": [
+        {
+          "tipo": "texto",
+          "texto": "Uma construtora, pretendendo investir na construção\nde imóveis em uma metrópole com cinco grandes\nregiões, fez uma pesquisa sobre a quantidade de famílias\nque mudaram de uma região para outra, de modo a\ndeterminar qual região foi o destino do maior fluxo de\nfamílias, sem levar em consideração o número de famílias\nque deixaram a região. Os valores da pesquisa estão"
+        },
+        {
+          "tipo": "figura",
+          "imagem": "img/blocos/regular_D2_CD7_Q157_f1.png",
+          "motivo": "figura"
+        },
+        {
+          "tipo": "texto",
+          "texto": "(em dezena) que se mudaram da região i para a região j\ndurante um certo período, e o elemento aᵢᵢ é considerado\nnulo, uma vez que somente são consideradas mudanças\nentre regiões distintas. A seguir, está apresentada a\nmatriz com os dados da pesquisa."
+        },
+        {
+          "tipo": "figura",
+          "imagem": "img/blocos/regular_D2_CD7_Q157_f2.png",
+          "motivo": "fórmula"
+        },
+        {
+          "tipo": "texto",
+          "texto": "Qual região foi selecionada para o investimento da\nconstrutora?"
+        }
+      ],
+      "enunciado": "Uma construtora, pretendendo investir na construção de imóveis em uma metrópole com cinco grandes regiões, fez uma pesquisa sobre a quantidade de famílias que mudaram de uma região para outra, de modo a determinar qual região foi o destino do maior fluxo de famílias, sem levar em consideração o número de famílias que deixaram a região. Os valores da pesquisa estão dispostos em uma matriz A = [aᵢⱼ], i, j ∈ {1, 2, 3, 4, 5}, em que o elemento aᵢⱼ corresponde ao total de famílias (em dezena) que se mudaram da região i para a região j durante um certo período, e o elemento aᵢᵢ é considerado nulo, uma vez que somente são consideradas mudanças entre regiões distintas. A seguir, está apresentada a matriz com os dados da pesquisa.\nA = (0 4 2 2 5 / 0 0 6 2 3 / 2 2 0 3 0 / 1 0 2 0 4 / 1 2 0 4 0)\nQual região foi selecionada para o investimento da construtora?"
+    },
+    "atualizado": "2026-12-08",
+    "nota": "subscrito aii partido e matriz com caracteres (cid) no texto"
+  },
+  "2021-regular-D2-CD7-Q179": {
+    "campos": {
+      "alternativas": {
+        "A": "",
+        "B": "",
+        "C": "",
+        "D": "",
+        "E": ""
+      },
+      "alternativas_imagem": {
+        "A": "data/enem/2021/img/blocos/regular_D2_CD7_Q179_altA_ed.png",
+        "B": "data/enem/2021/img/blocos/regular_D2_CD7_Q179_altB_ed.png",
+        "C": "data/enem/2021/img/blocos/regular_D2_CD7_Q179_altC_ed.png",
+        "D": "data/enem/2021/img/blocos/regular_D2_CD7_Q179_altD_ed.png",
+        "E": "data/enem/2021/img/blocos/regular_D2_CD7_Q179_altE_ed.png"
+      }
+    },
+    "atualizado": "2026-12-08",
+    "nota": "alternativa E (21!/(7!14!)) saía como texto corrompido; recortada como imagem"
   }
 }
