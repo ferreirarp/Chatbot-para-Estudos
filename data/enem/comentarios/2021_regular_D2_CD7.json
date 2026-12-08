@@ -1,0 +1,762 @@
+{
+ "91": {
+  "enunciado": "Na hidroponia (cultivo de plantas sem solo, com as raízes numa solução nutritiva), o pH ideal para a alface fica entre **5,5 e 6,5**. Uma tabela compara a solução de referência com a solução preparada por um produtor, que ficou com **pH = 4,3** e com menos nutrientes que o recomendado (por exemplo, K⁺: 3,5 mmol/L contra 6,0 na referência). A correção não pode introduzir elementos nocivos às plantas.\n\nA pergunta: que solução o produtor pode usar para corrigir o pH?",
+  "correta": "**1. Diagnóstico:** pH 4,3 é **ácido demais**. Para chegar a 5,5–6,5 é preciso **subir** o pH, ou seja, adicionar uma **base**.\n\n**2. Qual base?** O KOH (hidróxido de potássio) é base forte: libera OH⁻, que neutraliza o excesso de H⁺.\n\n**3. Bônus nutricional:** o KOH traz **K⁺**, justamente o macronutriente que está mais abaixo da referência (3,5 contra 6,0 mmol/L). Não introduz nada nocivo.\n\nResposta **E**.",
+  "distratores": {
+   "A": "Ácido fosfórico é um **ácido**: baixaria ainda mais o pH, que já está baixo demais.",
+   "B": "Sulfato de cálcio é um sal praticamente neutro: repõe Ca²⁺ e SO₄²⁻, mas não eleva o pH de forma útil.",
+   "C": "O óxido de alumínio é praticamente insolúvel em água e introduziria **alumínio**, elemento tóxico para as raízes; não é usado para corrigir pH de solução nutritiva.",
+   "D": "O Fe²⁺ sofre hidrólise e deixa a solução **mais ácida**; além disso, o cloreto já aparece na solução preparada e não está na referência."
+  },
+  "dica": "pH abaixo do ideal → adicione **base**. Entre as bases possíveis, prefira a que traz um íon que a planta usa como nutriente.",
+  "recursos": [
+   {
+    "titulo": "Questão 91, caderno azul do ENEM 2021, dia 2 (Plataforma Assaad)",
+    "url": "https://plataformaassaad.com.br/questao-91-caderno-azul-do-enem-2021-dia-2/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Plataforma Assaad"
+   },
+   {
+    "titulo": "Questão 91 da prova azul do 2º dia do ENEM 2021 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2021/segundo-dia/para-correcao-ph-da-solucao-nutritiva-preparada-esse-produtor-pode-empregar-uma-solucao-de/",
+    "tipo": "comentario",
+    "trecho": "analise",
+    "credito": "Descomplica"
+   },
+   {
+    "titulo": "Química no ENEM 2021: questões (Projeto Agatha)",
+    "url": "https://projetoagathaedu.com.br/questoes-enem/quimica/por-ano/2021.php",
+    "tipo": "comentario",
+    "trecho": "dica",
+    "credito": "Projeto Agatha"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Química",
+    "conteudo": "Água",
+    "topico": "Ácidos, Bases, Sais e Óxidos: definição, classificação, propriedades, formulação e nomenclatura",
+    "subtopico": "Escolha de base (KOH) para elevar o pH de solução nutritiva"
+   },
+   {
+    "disciplina": "Química",
+    "conteudo": "Transformação Química e Equilíbrio",
+    "topico": "Produto iônico da água, equilíbrio ácido-base e pH. Solubilidade dos sais e hidrólise",
+    "subtopico": "Correção de pH em hidroponia; hidrólise ácida do Fe²⁺"
+   },
+   {
+    "disciplina": "Química",
+    "conteudo": "Relações da Química com as Tecnologias, a Sociedade e o Meio Ambiente",
+    "topico": "Química na agricultura e na saúde",
+    "subtopico": "Solução nutritiva para cultivo hidropônico"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** escolher um reagente que corrija o pH sem prejudicar a planta, cruzando ácido-base com a leitura da tabela.\n\n**O que facilita:** só uma alternativa é base clara (KOH).\n\n**O que dificulta:** a tabela é longa e o aluno pode se perder procurando o nutriente em falta antes de perceber que o primeiro passo é subir o pH.\n\n**Dados do INEP:** H12 (avaliar impactos de intervenções no ambiente/na produção); mediana.",
+   "em_sala": "Leve tiras de pH ou repolho roxo e mostre o efeito de pingar vinagre e depois uma base fraca (bicarbonato) numa solução. Em seguida, peça que classifiquem as cinco substâncias das alternativas como ácido, base ou sal e prevejam o efeito no pH.",
+   "atualidades": "A hidroponia cresce no cinturão verde das grandes cidades brasileiras, sobretudo na produção de alface e folhosas; o controle diário de pH e condutividade da solução é a principal rotina do produtor.",
+   "recursos": [
+    {
+     "titulo": "Questão 91, caderno azul do ENEM 2021, dia 2 (Plataforma Assaad)",
+     "url": "https://plataformaassaad.com.br/questao-91-caderno-azul-do-enem-2021-dia-2/",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Questão 91 da prova azul do 2º dia do ENEM 2021 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2021/segundo-dia/para-correcao-ph-da-solucao-nutritiva-preparada-esse-produtor-pode-empregar-uma-solucao-de/",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Química no ENEM 2021: questões (Projeto Agatha)",
+     "url": "https://projetoagathaedu.com.br/questoes-enem/quimica/por-ano/2021.php",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2021/segundo-dia/para-correcao-ph-da-solucao-nutritiva-preparada-esse-produtor-pode-empregar-uma-solucao-de/",
+   "https://plataformaassaad.com.br/questao-91-caderno-azul-do-enem-2021-dia-2/"
+  ]
+ },
+ "92": {
+  "enunciado": "O sino dos ventos tem várias barras metálicas do **mesmo material e espessura**, mas de **comprimentos diferentes**. Chame de f₁ e v₁ a frequência fundamental e a velocidade do som emitido pela barra **mais curta**, e de f₂ e v₂ as da barra **mais longa**.\n\nA pergunta: como se comparam as frequências e as velocidades?",
+  "correta": "**Frequência:** numa barra que vibra, o comprimento de onda do modo fundamental é proporcional ao comprimento da barra. Barra mais **curta** → comprimento de onda menor → frequência **maior** (som mais agudo). Logo, **f₁ > f₂**.\n\n**Velocidade:** o som que chega ao ouvido viaja pelo **ar**, e a velocidade do som depende só do meio. Mesmo meio → **v₁ = v₂**.\n\nResposta **D**.",
+  "distratores": {
+   "A": "Inverte as frequências (a barra curta é a mais aguda) e ainda diferencia as velocidades, que são iguais no mesmo meio.",
+   "B": "Acerta a igualdade das velocidades, mas inverte as frequências: a barra **mais curta** vibra com frequência **maior**.",
+   "C": "Erra as duas relações: frequência invertida e velocidades diferentes.",
+   "E": "Acerta f₁ > f₂, mas a velocidade do som no ar não depende da fonte nem da frequência; ela é a mesma para os dois sons."
+  },
+  "dica": "A velocidade de uma onda é definida pelo **meio**; o que a fonte muda é a **frequência**. Corpo vibrante menor → som mais agudo.",
+  "recursos": [
+   {
+    "titulo": "Questão 92 da prova azul do 2º dia do ENEM 2021 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2021/segundo-dia/relacoes-entre-frequencias-fundamentais-e-entre-velocidades-de-propagacao-sao/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   },
+   {
+    "titulo": "Acústica: questões do ENEM resolvidas (Projeto Agatha)",
+    "url": "https://projetoagathaedu.com.br/questoes-enem/resolucao-fisica/ondulatoria/acustica.php",
+    "tipo": "comentario",
+    "trecho": "analise",
+    "credito": "Projeto Agatha"
+   },
+   {
+    "titulo": "Física no ENEM 2021: questões resolvidas (Projeto Agatha)",
+    "url": "https://projetoagathaedu.com.br/questoes-enem/resolucao-fisica/por-ano/2021.php",
+    "tipo": "comentario",
+    "trecho": "dica",
+    "credito": "Projeto Agatha"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Física",
+    "conteudo": "Oscilações, ondas, óptica e radiação",
+    "topico": "Propagação: relação entre velocidade, frequência e comprimento de onda",
+    "subtopico": "Frequência fundamental de barras de comprimentos diferentes"
+   },
+   {
+    "disciplina": "Física",
+    "conteudo": "Oscilações, ondas, óptica e radiação",
+    "topico": "Ondas em diferentes meios de propagação",
+    "subtopico": "Velocidade do som depende só do meio (ar)"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** separar o que depende da fonte (frequência) do que depende do meio (velocidade).\n\n**O que facilita:** a ideia \"menor = mais agudo\" é intuitiva (instrumentos, xilofone).\n\n**O que dificulta:** o aluno pode pensar na velocidade da onda **dentro da barra** ou achar que som agudo \"anda mais rápido\".\n\n**Dados do INEP:** H1 (reconhecer características de fenômenos ondulatórios); difícil.",
+   "em_sala": "Use um xilofone de brinquedo ou copos com água: peça que ordenem as notas e relacionem com o tamanho. Depois discuta: se a velocidade dependesse da frequência, numa orquestra ouvida de longe as notas chegariam fora de ordem.",
+   "atualidades": "Instrumentos de percussão afinados (marimba, vibrafone, glockenspiel) usam exatamente esse princípio: barras de mesmo material, cortadas em comprimentos calculados para cada nota.",
+   "recursos": [
+    {
+     "titulo": "Questão 92 da prova azul do 2º dia do ENEM 2021 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2021/segundo-dia/relacoes-entre-frequencias-fundamentais-e-entre-velocidades-de-propagacao-sao/",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Acústica: questões do ENEM resolvidas (Projeto Agatha)",
+     "url": "https://projetoagathaedu.com.br/questoes-enem/resolucao-fisica/ondulatoria/acustica.php",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2021/segundo-dia/relacoes-entre-frequencias-fundamentais-e-entre-velocidades-de-propagacao-sao/"
+  ]
+ },
+ "93": {
+  "enunciado": "O **polvo mimético** muda de cor e a posição dos tentáculos, imitando animais como o peixe-linguado, o peixe-leão (venenoso) e a serpente-marinha (venenosa).\n\nA pergunta: do ponto de vista evolutivo, por que essa capacidade se estabeleceu?",
+  "correta": "Na evolução por **seleção natural**, características que aumentam a chance de sobreviver e se reproduzir ficam mais frequentes ao longo das gerações. Polvos que conseguiam imitar animais perigosos ou pouco atraentes eram menos atacados por predadores, deixavam mais descendentes e passavam adiante essa capacidade.\n\nOu seja: os polvos **sobreviveram às pressões seletivas com esses comportamentos**. Resposta **E**.",
+  "distratores": {
+   "A": "O polvo (molusco) e os peixes/serpentes (vertebrados) são grupos muito distantes. A semelhança não vem de ancestral comum; é uma imitação momentânea.",
+   "B": "Mutações são aleatórias; não há razão para espécies diferentes sofrerem \"as mesmas\" mutações. E o polvo não fica parecido geneticamente com o peixe.",
+   "C": "Isso é uma ideia de aprendizado/intenção, próxima do lamarckismo. A capacidade é herdada e foi fixada por seleção, não por observação.",
+   "D": "Convergência adaptativa é quando grupos diferentes desenvolvem **estruturas** parecidas por viverem em ambientes semelhantes (ex.: nadadeiras de golfinho e de tubarão). O polvo não tem corpo parecido com o do peixe; ele **imita** por comportamento e cor."
+  },
+  "dica": "Pergunta de \"por que evoluiu\" quase sempre se responde com **seleção natural**: a característica ajudou a sobreviver e reproduzir.",
+  "recursos": [
+   {
+    "titulo": "Questão 93 da prova azul do 2º dia do ENEM 2021 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2021/segundo-dia/ponto-de-vista-evolutivo-capacidade-apresentada-se-estabeleceu-porque-os-polvos/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   },
+   {
+    "titulo": "O polvo mimético: questão do ENEM 2021 (Profez)",
+    "url": "https://profez.com.br/questoes-enem/2021/biologia/o-polvo-mimetico-apresenta-padroes-cromaticos-e-comportamentos-muito-curiosos-frequentemente-muda-a-orientacao-de-2",
+    "tipo": "comentario",
+    "trecho": "D",
+    "credito": "Profez"
+   },
+   {
+    "titulo": "Seleção natural",
+    "url": "https://pt.wikipedia.org/wiki/Sele%C3%A7%C3%A3o_natural",
+    "tipo": "wikipedia",
+    "trecho": "analise"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Origem e evolução da vida",
+    "topico": "Teoria sintética da evolução",
+    "subtopico": "Mimetismo dinâmico do polvo fixado por seleção natural"
+   },
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Identidade dos seres vivos",
+    "topico": "Funções vitais dos seres vivos e sua relação com a adaptação desses organismos a diferentes ambientes",
+    "subtopico": "Mimetismo e camuflagem como defesa contra predadores"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** explicar uma adaptação pela seleção natural.\n\n**O que facilita:** E repete o vocabulário da seleção natural.\n\n**O que dificulta:** D usa um termo técnico (convergência) que atrai quem confunde semelhança por imitação com semelhança estrutural; C atrai quem pensa de modo lamarckista.\n\n**Dados do INEP:** H28 (associar características adaptativas dos organismos ao modo de vida); fácil.",
+   "em_sala": "Mostre vídeos do polvo mimético e de outros casos (cobra-coral falsa, borboletas vice-rei e monarca). Peça que os alunos expliquem cada caso com a sequência: variação → pressão seletiva → sobrevivência diferencial → herança.",
+   "atualidades": "O polvo mimético (Thaumoctopus mimicus) foi descrito apenas em 1998 na Indonésia; o estudo citado na questão é um dos primeiros a documentar o mimetismo dinâmico, em que um animal imita vários modelos diferentes.",
+   "recursos": [
+    {
+     "titulo": "Questão 93 da prova azul do 2º dia do ENEM 2021 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2021/segundo-dia/ponto-de-vista-evolutivo-capacidade-apresentada-se-estabeleceu-porque-os-polvos/",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "O polvo mimético: questão do ENEM 2021 (Profez)",
+     "url": "https://profez.com.br/questoes-enem/2021/biologia/o-polvo-mimetico-apresenta-padroes-cromaticos-e-comportamentos-muito-curiosos-frequentemente-muda-a-orientacao-de-2",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Seleção natural",
+     "url": "https://pt.wikipedia.org/wiki/Sele%C3%A7%C3%A3o_natural",
+     "tipo": "wikipedia"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2021/segundo-dia/ponto-de-vista-evolutivo-capacidade-apresentada-se-estabeleceu-porque-os-polvos/"
+  ]
+ },
+ "94": {
+  "enunciado": "No jogo Bang! Bang!, o canhão **B** está no chão e o canhão **A** num platô **35 m mais alto**, a **120 m** de distância na horizontal. O ponto P do morro fica 10 m acima do platô. O jogador B mantém o ângulo de disparo **θ = 53°** (sen 53° = 0,8; cos 53° = 0,6), g = 10 m/s², sem resistência do ar.\n\nA pergunta: qual é, aproximadamente, o menor |v₀| que faz a bala de B atingir A?",
+  "correta": "Decomponha a velocidade: vₓ = 0,6·v₀ e v_y = 0,8·v₀.\n\n**Horizontal (velocidade constante):** 120 = 0,6·v₀·t → t = 200/v₀.\n\n**Vertical:** a bala deve chegar a y = 35 m nesse instante:\n35 = 0,8·v₀·t − 5t² = 160 − 5·(200/v₀)²\n\n5·40 000/v₀² = 125 → v₀² = 1 600 → **v₀ = 40 m/s**. Resposta **C**.",
+  "distratores": {
+   "A": "Com 30 m/s a bala nem alcançaria 120 m num terreno plano (alcance = 30²·0,96/10 ≈ 86 m). Não encontramos um erro comum que leve exatamente a esse valor.",
+   "B": "35 m/s sai de **ignorar o desnível de 35 m** e usar o alcance em terreno plano: v₀² = 120·10/(2·0,8·0,6) ≈ 1 250 → v₀ ≈ 35,4 m/s.",
+   "D": "45 m/s aparece ao **trocar seno e cosseno** (vₓ = 0,8·v₀ e v_y = 0,6·v₀) mantendo o alvo a 35 m: v₀² ≈ 2 045 → v₀ ≈ 45,2 m/s.",
+   "E": "50 m/s aparece ao **trocar seno e cosseno** e mirar a altura do ponto P (35 + 10 = 45 m): 90 − 112 500/v₀² = 45 → v₀ = 50 m/s exatos."
+  },
+  "dica": "Lançamento oblíquo: use o eixo **horizontal** para achar o tempo e jogue esse tempo na equação **vertical** com a altura do alvo.",
+  "recursos": [
+   {
+    "titulo": "Questão 94 da prova azul do 2º dia do ENEM 2021 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2021/segundo-dia/com-base-nas-distancias-dadas-e-mantendo-o-ultimo-angulo-de-disparo-qual-deveria-ser-aproximadamen/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   },
+   {
+    "titulo": "Cinemática: questões do ENEM resolvidas (Projeto Agatha)",
+    "url": "https://projetoagathaedu.com.br/questoes-enem/resolucao-fisica/mecanica/cinematica.php",
+    "tipo": "comentario",
+    "trecho": "analise",
+    "credito": "Projeto Agatha"
+   },
+   {
+    "titulo": "Física no ENEM 2021: questões resolvidas (Projeto Agatha)",
+    "url": "https://projetoagathaedu.com.br/questoes-enem/resolucao-fisica/por-ano/2021.php",
+    "tipo": "comentario",
+    "trecho": "dica",
+    "credito": "Projeto Agatha"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Física",
+    "conteudo": "O movimento, o equilíbrio e a descoberta de leis físicas",
+    "topico": "Casos especiais de movimentos e suas regularidades observáveis",
+    "subtopico": "Lançamento oblíquo com alvo em nível mais alto"
+   },
+   {
+    "disciplina": "Física",
+    "conteudo": "Conhecimentos básicos e fundamentais",
+    "topico": "Operações básicas com vetores",
+    "subtopico": "Decomposição da velocidade inicial em componentes"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** resolver um lançamento oblíquo com alvo acima do ponto de disparo.\n\n**O que facilita:** seno e cosseno já são dados, e os números fecham (v₀² = 1 600).\n\n**O que dificulta:** é preciso montar o sistema sozinho; a figura traz dados que distraem (o ponto P, 10 m). Ignorar o desnível dá 35 m/s (B) e trocar seno por cosseno dá 45 m/s (D), contas conferidas. Foi uma das questões mais difíceis da prova.\n\n**Dados do INEP:** H20 (caracterizar causas ou efeitos dos movimentos); nível \"impossível\" (nota 868).",
+   "em_sala": "Use um simulador de projéteis (PhET) com um alvo elevado: os alunos testam ângulos e velocidades e depois conferem com a conta. Vale mostrar que, para o mesmo ângulo, existe uma única velocidade que acerta o alvo.",
+   "atualidades": "Jogos de artilharia (como Worms e Angry Birds) usam exatamente as equações do lançamento oblíquo, com ajustes de vento e gravidade.",
+   "recursos": [
+    {
+     "titulo": "Questão 94 da prova azul do 2º dia do ENEM 2021 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2021/segundo-dia/com-base-nas-distancias-dadas-e-mantendo-o-ultimo-angulo-de-disparo-qual-deveria-ser-aproximadamen/",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Cinemática: questões do ENEM resolvidas (Projeto Agatha)",
+     "url": "https://projetoagathaedu.com.br/questoes-enem/resolucao-fisica/mecanica/cinematica.php",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2021/segundo-dia/com-base-nas-distancias-dadas-e-mantendo-o-ultimo-angulo-de-disparo-qual-deveria-ser-aproximadamen/"
+  ]
+ },
+ "95": {
+  "enunciado": "Pesticidas organoclorados foram proibidos por serem tóxicos e muito persistentes. Aplicaram-se **500 g** de um deles; a **meia-vida** (tempo para a massa cair à metade) no solo é de **5 anos**.\n\nA pergunta: qual será a massa depois de **35 anos**?",
+  "correta": "**Número de meias-vidas:** 35 ÷ 5 = **7**.\n\nA cada meia-vida a massa cai à metade:\n500 → 250 → 125 → 62,5 → 31,25 → 15,6 → 7,8 → **3,9 g**.\n\nOu direto: 500 ÷ 2⁷ = 500 ÷ 128 ≈ **3,9 g**. Resposta **A**.",
+  "distratores": {
+   "B": "31,2 g (31,25) é a massa depois de **4** meias-vidas, ou seja, 20 anos: 500 ÷ 16. A contagem parou no meio.",
+   "C": "62,5 g é a massa depois de **3** meias-vidas (15 anos): 500 ÷ 8.",
+   "D": "125 g é a massa depois de **2** meias-vidas (10 anos): 500 ÷ 4.",
+   "E": "250 g é a massa depois de **uma** meia-vida (5 anos): 500 ÷ 2."
+  },
+  "dica": "Meia-vida: divida o tempo total pela meia-vida para saber **quantas vezes** cortar pela metade; depois divida a massa por 2 elevado a esse número.",
+  "recursos": [
+   {
+    "titulo": "Questão 95 da prova azul do 2º dia do ENEM 2021 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2021/segundo-dia/massa-pesticida-no-decorrer-de-35-anos-sera-mais-proxima-de/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   },
+   {
+    "titulo": "Resolução comentada do ENEM 2021, 2º dia (Anglo Resolve)",
+    "url": "https://angloresolve.plurall.net/hotsite/anglo_answer/answered_questions/9062029/0/0/0/resolucao.pdf",
+    "tipo": "comentario",
+    "trecho": "analise",
+    "credito": "Anglo Resolve"
+   },
+   {
+    "titulo": "Pesticida",
+    "url": "https://pt.wikipedia.org/wiki/Pesticida",
+    "tipo": "wikipedia",
+    "trecho": "dica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Química",
+    "conteudo": "Dinâmica das Transformações Químicas",
+    "topico": "Velocidade de reação",
+    "subtopico": "Meia-vida de degradação de pesticida no solo"
+   },
+   {
+    "disciplina": "Química",
+    "conteudo": "Relações da Química com as Tecnologias, a Sociedade e o Meio Ambiente",
+    "topico": "Contaminação e proteção do ambiente",
+    "subtopico": "Persistência de organoclorados no ambiente"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "sequências e progressões",
+    "subtopico": "Decaimento como progressão geométrica de razão 1/2"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** aplicar o conceito de meia-vida.\n\n**O que facilita:** os números são exatos (7 meias-vidas).\n\n**O que dificulta:** quase nada; os distratores são as massas após 1, 2, 3 e 4 meias-vidas (contas conferidas) e pegam quem para a sequência antes.\n\n**Dados do INEP:** H27 (avaliar propostas de intervenção no ambiente); fácil.",
+   "em_sala": "Faça a atividade das moedas ou dos M&Ms: a cada \"rodada\" retire os que caírem com a face para cima. A turma monta o gráfico e vê a curva de meia-vida aparecer.",
+   "atualidades": "O DDT, organoclorado clássico, foi proibido no Brasil em 2009, mas resíduos ainda são encontrados em solos, sedimentos e no leite materno décadas depois, justamente pela persistência.",
+   "recursos": [
+    {
+     "titulo": "Questão 95 da prova azul do 2º dia do ENEM 2021 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2021/segundo-dia/massa-pesticida-no-decorrer-de-35-anos-sera-mais-proxima-de/",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Resolução comentada do ENEM 2021, 2º dia (Anglo Resolve)",
+     "url": "https://angloresolve.plurall.net/hotsite/anglo_answer/answered_questions/9062029/0/0/0/resolucao.pdf",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Pesticida",
+     "url": "https://pt.wikipedia.org/wiki/Pesticida",
+     "tipo": "wikipedia"
+    },
+    {
+     "titulo": "Lei nº 11.936/2009, que proíbe o DDT no Brasil",
+     "url": "https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2009/lei/l11936.htm",
+     "tipo": "dados"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2021/segundo-dia/massa-pesticida-no-decorrer-de-35-anos-sera-mais-proxima-de/",
+   "https://angloresolve.plurall.net/hotsite/anglo_answer/answered_questions/9062029/0/0/0/resolucao.pdf"
+  ]
+ },
+ "96": {
+  "enunciado": "O RNA mensageiro de um gene de fungo tem sete códons: **AUG – UUU – GUU – CAA – UGU – AGU – UAG**. UAG e UAA são códons de **parada** (terminam a tradução).\n\nA pergunta: qual mutação produzirá a **menor** proteína?",
+  "correta": "O tamanho da proteína depende de onde aparece o **primeiro códon de parada**. Teste cada mutação:\n\n- **A** (perde G no códon 3): a leitura desloca: AUG UUU UUC AAU GUA GUU AG… Não surge parada antes; proteína longa.\n- **B** (C→U no códon 4): CAA vira **UAA** (parada!). Proteína com só **3 aminoácidos**.\n- **C** (G→C no códon 6): AGU→ACU; troca um aminoácido, tamanho igual.\n- **D** (A→G no códon 7): UAG→UGG; some a parada, proteína fica **maior**.\n- **E** (perde UG do códon 5): …CAA **UAG**: parada na posição 5, proteína com 4 aminoácidos.\n\nA menor é a da **B**.",
+  "distratores": {
+   "A": "A deleção desloca o quadro de leitura (mutação por *frameshift*), mas não cria parada antes do fim nos códons disponíveis; a proteína não encurta tanto.",
+   "C": "Troca de um nucleotídeo que só muda um aminoácido (serina → treonina); o tamanho não muda.",
+   "D": "Elimina o códon de parada original (UAG → UGG): a tradução continua além do códon 7 e a proteína fica **maior**.",
+   "E": "Cria uma parada no códon 5 (proteína com 4 aminoácidos), mais curta que a original, porém maior que a da alternativa B (3 aminoácidos)."
+  },
+  "dica": "Para comparar tamanhos de proteína, reescreva a sequência mutada em trincas e procure **o primeiro códon de parada**.",
+  "recursos": [
+   {
+    "titulo": "Questão 96 da prova azul do 2º dia do ENEM 2021 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2021/segundo-dia/qual-mutacao-produzira-menor-proteina/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   },
+   {
+    "titulo": "ENEM 2021: sequência de nucleotídeos do RNA mensageiro de um fungo (Projeto Agatha)",
+    "url": "https://projetoagathaedu.com.br/resolucao-questoes-enem/biologia/acido-nucleico/01-enem-2021-a-sequencia-de-nucleotideos-do-rna-mensageiro-presentes-em-um-gene-de-um-fungo-constituida-de-sete.php",
+    "tipo": "comentario",
+    "trecho": "analise",
+    "credito": "Projeto Agatha"
+   },
+   {
+    "titulo": "Sequência de nucleotídeos do RNA mensageiro: questão do ENEM 2021 (Profez)",
+    "url": "https://profez.com.br/questoes-enem/2021/biologia/a-sequencia-de-nucleotideos-do-rna-mensageiro-presentes-em-um-gene-de-um-fungo-constituida-2",
+    "tipo": "comentario",
+    "trecho": "E",
+    "credito": "Profez"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Moléculas, células e tecidos",
+    "topico": "Síntese proteica",
+    "subtopico": "Códons de parada e tamanho da proteína"
+   },
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Hereditariedade e diversidade da vida",
+    "topico": "Mutações gênicas e cromossômicas",
+    "subtopico": "Mutação sem sentido, substituição e deleção com mudança de quadro"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** prever o efeito de mutações pontuais sobre a tradução.\n\n**O que facilita:** os códons de parada são dados no enunciado.\n\n**O que dificulta:** é preciso reescrever cada sequência; E também encurta a proteína e atrai quem para no primeiro achado.\n\n**Dados do INEP:** H15 (interpretar modelos e experimentos sobre fenômenos biológicos); mediana.",
+   "em_sala": "Dê frases de palavras de três letras (\"O GATO COMEU…\") e aplique deleções e substituições, mostrando por que perder uma letra embaralha tudo depois. Depois repita com a sequência de RNA da questão.",
+   "atualidades": "Mutações sem sentido (que criam um códon de parada precoce) estão na origem de doenças como algumas formas de fibrose cística e distrofia muscular de Duchenne, alvos de remédios que tentam \"pular\" a parada.",
+   "recursos": [
+    {
+     "titulo": "Questão 96 da prova azul do 2º dia do ENEM 2021 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2021/segundo-dia/qual-mutacao-produzira-menor-proteina/",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "ENEM 2021: sequência de nucleotídeos do RNA mensageiro de um fungo (Projeto Agatha)",
+     "url": "https://projetoagathaedu.com.br/resolucao-questoes-enem/biologia/acido-nucleico/01-enem-2021-a-sequencia-de-nucleotideos-do-rna-mensageiro-presentes-em-um-gene-de-um-fungo-constituida-de-sete.php",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Sequência de nucleotídeos do RNA mensageiro: questão do ENEM 2021 (Profez)",
+     "url": "https://profez.com.br/questoes-enem/2021/biologia/a-sequencia-de-nucleotideos-do-rna-mensageiro-presentes-em-um-gene-de-um-fungo-constituida-2",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2021/segundo-dia/qual-mutacao-produzira-menor-proteina/"
+  ]
+ },
+ "97": {
+  "enunciado": "O texto sugere reaproveitar o **óleo de cozinha usado** para fazer **sabão**, usando também água e **soda cáustica** (NaOH).\n\nA pergunta: que reação química permite esse reaproveitamento?",
+  "correta": "Óleos são **triglicerídeos**, ou seja, **ésteres** de glicerol com ácidos graxos. Em meio básico forte (NaOH), o éster se quebra (hidrólise básica) e forma:\n\nóleo + NaOH → **sal de ácido graxo (sabão)** + glicerol\n\nEssa reação se chama **saponificação**. Resposta **E**.",
+  "distratores": {
+   "A": "Redução é ganho de elétrons (ou de hidrogênio, em orgânica, como na hidrogenação de óleos para fazer margarina). Não é o que a soda cáustica faz.",
+   "B": "Epoxidação forma um anel de três átomos com oxigênio nas duplas ligações; usa perácidos, não soda cáustica.",
+   "C": "O termo é genérico; a reação específica e nomeada de éster + base forte formando sabão é a saponificação.",
+   "D": "Esterificação é o processo **inverso**: ácido carboxílico + álcool formando éster. O óleo já é um éster; ele é quebrado, não formado."
+  },
+  "dica": "Éster + base forte → sal orgânico (sabão) + álcool: **saponificação**.",
+  "recursos": [
+   {
+    "titulo": "Questão 97 da prova azul do 2º dia do ENEM 2021 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2021/segundo-dia/com-base-no-texto-reacao-quimica-que-permite-o-reaproveitamento-oleo-vegetal-e-denominada/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   },
+   {
+    "titulo": "Questão 97, caderno azul do ENEM 2021, dia 2 (Plataforma Assaad)",
+    "url": "https://plataformaassaad.com.br/questao-97-caderno-azul-do-enem-2021-dia-2/",
+    "tipo": "comentario",
+    "trecho": "D",
+    "credito": "Plataforma Assaad"
+   },
+   {
+    "titulo": "Outras reações orgânicas: questões do ENEM (Projeto Agatha)",
+    "url": "https://www.projetoagathaedu.com.br/questoes-enem/quimica-3/reacoes-organicas/outras-reacoes-organicas.php",
+    "tipo": "comentario",
+    "trecho": "dica",
+    "credito": "Projeto Agatha"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Química",
+    "conteudo": "Compostos de Carbono",
+    "topico": "Óleos e gorduras, sabões e detergentes sintéticos",
+    "subtopico": "Saponificação de óleo usado com soda cáustica"
+   },
+   {
+    "disciplina": "Química",
+    "conteudo": "Relações da Química com as Tecnologias, a Sociedade e o Meio Ambiente",
+    "topico": "Contaminação e proteção do ambiente",
+    "subtopico": "Reaproveitamento de óleo de cozinha"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** nomear a reação de produção de sabão.\n\n**O que facilita:** o próprio nome (sabão → saponificação).\n\n**O que dificulta:** quase nada; esterificação (D) atrai quem lembra que óleos são ésteres e confunde formar com quebrar.\n\n**Dados do INEP:** H19 (avaliar métodos, processos ou procedimentos das ciências naturais); mediana.",
+   "em_sala": "Discuta com segurança (sem fazer na sala sem equipamento: a soda é corrosiva) as etapas do sabão caseiro e escreva a equação geral do triglicerídeo com NaOH. Compare com a esterificação, escrevendo uma ao lado da outra.",
+   "atualidades": "Cada litro de óleo descartado na pia pode contaminar milhares de litros de água e entupir redes de esgoto; muitas prefeituras e cooperativas recolhem óleo usado para fazer sabão ou biodiesel.",
+   "recursos": [
+    {
+     "titulo": "Questão 97 da prova azul do 2º dia do ENEM 2021 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2021/segundo-dia/com-base-no-texto-reacao-quimica-que-permite-o-reaproveitamento-oleo-vegetal-e-denominada/",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Questão 97, caderno azul do ENEM 2021, dia 2 (Plataforma Assaad)",
+     "url": "https://plataformaassaad.com.br/questao-97-caderno-azul-do-enem-2021-dia-2/",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Outras reações orgânicas: questões do ENEM (Projeto Agatha)",
+     "url": "https://www.projetoagathaedu.com.br/questoes-enem/quimica-3/reacoes-organicas/outras-reacoes-organicas.php",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2021/segundo-dia/com-base-no-texto-reacao-quimica-que-permite-o-reaproveitamento-oleo-vegetal-e-denominada/",
+   "https://plataformaassaad.com.br/questao-97-caderno-azul-do-enem-2021-dia-2/"
+  ]
+ },
+ "98": {
+  "enunciado": "No embrião humano, os átrios direito e esquerdo se comunicam pelo **forame oval**. Isso não prejudica o feto, só depois do nascimento, se o forame não se fechar.\n\nA pergunta: os prejuízos são evitados porque a circulação fetal se assemelha à de que animal?",
+  "correta": "No feto, os **pulmões não funcionam** (estão cheios de líquido); o sangue é oxigenado na **placenta**. Por isso, a maior parte do sangue que chega ao átrio direito passa pelo forame oval (e pelo canal arterial) **sem ir aos pulmões**.\n\nNa prática, o sangue faz um circuito único: não há uma \"pequena circulação\" pulmonar funcionando de verdade. O gabarito oficial associa isso aos **peixes**, cuja circulação é **simples**: o sangue passa uma única vez pelo coração a cada volta. Resposta **D**.\n\n**Atenção:** a comparação foi contestada. Segundo o Estratégia Vestibulares, o coração humano só lembra o dos peixes antes da formação do forame oval (até cerca da 4ª semana), e a questão seria passível de recurso. O INEP manteve o gabarito D.",
+  "distratores": {
+   "A": "Aves têm circulação dupla e completa, com pulmões funcionando; o feto justamente **não usa** a pequena circulação.",
+   "B": "A ideia de \"metabolismo lento\" não explica nada sobre o feto, cujo metabolismo é intenso; e répteis têm circulação dupla.",
+   "C": "Se os ventrículos separados resolvessem, o forame oval nem existiria; a questão é que o sangue **desvia** dos pulmões, não que fique separado.",
+   "E": "Anfíbios têm circulação dupla incompleta (mistura no ventrículo único). A explicação de \"isolamento temporal\" não descreve a circulação fetal."
+  },
+  "dica": "No feto, quem oxigena o sangue é a **placenta**, não o pulmão: por isso há atalhos (forame oval, canal arterial) que desviam o sangue dos pulmões.",
+  "recursos": [
+   {
+    "titulo": "Questão 98 da prova azul do 2º dia do ENEM 2021 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2021/segundo-dia/os-prejuizos-no-periodo-embrionario-sao-evitados-porque-circulacao-fetal-se-assemelha-dos/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   },
+   {
+    "titulo": "ENEM 2021: comunicação entre os átrios no desenvolvimento embrionário (Projeto Agatha)",
+    "url": "https://projetoagathaedu.com.br/resolucao-questoes-enem/biologia/reproducao-e-desenvolvimento-animal/01-enem-2021-durante-o-desenvolvimento-embrionario-humano-ocorre-uma-comunicacao-entre-os-atrios.php",
+    "tipo": "comentario",
+    "trecho": "analise",
+    "credito": "Projeto Agatha"
+   },
+   {
+    "titulo": "Enem 2021: questão de Biologia tem possibilidade de recurso (Estratégia Vestibulares)",
+    "url": "https://vestibulares.estrategia.com/portal/noticias/enem-2021-questao-de-biologia-tem-possibilidade-de-recurso/",
+    "tipo": "artigo",
+    "trecho": "dica",
+    "credito": "Estratégia Vestibulares"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Identidade dos seres vivos",
+    "topico": "Embriologia, anatomia e fisiologia humana",
+    "subtopico": "Circulação fetal e forame oval"
+   },
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Identidade dos seres vivos",
+    "topico": "Evolução e padrões anatômicos e fisiológicos observados nos seres vivos",
+    "subtopico": "Circulação simples dos peixes e circulação dupla dos vertebrados terrestres"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** comparar a circulação fetal com os tipos de circulação dos vertebrados.\n\n**O que facilita:** pouco; o tema é raro no ensino médio.\n\n**O que dificulta:** a comparação é discutível (o Estratégia Vestibulares apontou possibilidade de recurso), e várias alternativas têm justificativas com aparência técnica.\n\n**Dados do INEP:** H14 (identificar padrões em fenômenos e processos vitais); nível \"impossível\" (nota 933).",
+   "em_sala": "Desenhe o esquema da circulação fetal (placenta, veia umbilical, forame oval, canal arterial) e, ao lado, os esquemas de peixe, anfíbio, réptil e ave/mamífero. Discuta com a turma se a comparação com os peixes é boa e em que ponto ela falha.",
+   "atualidades": "O forame oval patente (que não se fecha) está presente em cerca de um quarto dos adultos, em geral sem sintomas; em alguns casos é investigado como causa de AVC em jovens.",
+   "recursos": [
+    {
+     "titulo": "Questão 98 da prova azul do 2º dia do ENEM 2021 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2021/segundo-dia/os-prejuizos-no-periodo-embrionario-sao-evitados-porque-circulacao-fetal-se-assemelha-dos/",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "ENEM 2021: comunicação entre os átrios no desenvolvimento embrionário (Projeto Agatha)",
+     "url": "https://projetoagathaedu.com.br/resolucao-questoes-enem/biologia/reproducao-e-desenvolvimento-animal/01-enem-2021-durante-o-desenvolvimento-embrionario-humano-ocorre-uma-comunicacao-entre-os-atrios.php",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Enem 2021: questão de Biologia tem possibilidade de recurso (Estratégia Vestibulares)",
+     "url": "https://vestibulares.estrategia.com/portal/noticias/enem-2021-questao-de-biologia-tem-possibilidade-de-recurso/",
+     "tipo": "artigo"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2021/segundo-dia/os-prejuizos-no-periodo-embrionario-sao-evitados-porque-circulacao-fetal-se-assemelha-dos/",
+   "https://vestibulares.estrategia.com/portal/noticias/enem-2021-questao-de-biologia-tem-possibilidade-de-recurso/"
+  ]
+ },
+ "99": {
+  "enunciado": "Em São Paulo, as **ilhas de calor** (áreas urbanas mais quentes) desviam a **brisa marítima**: ao passar sobre a cidade, ela encontra uma corrente de **ar quente subindo**, que lhe transfere energia e a leva para o alto, provocando chuva no centro em vez de nos mananciais. A figura mostra Sol, ilha de calor e brisa.\n\nA pergunta: quais são os mecanismos de transferência de calor (1) entre o Sol e a ilha de calor e (2) entre a ilha de calor e a brisa?",
+  "correta": "**(1) Sol → cidade:** entre eles há o espaço (vácuo), onde só a **irradiação** (ondas eletromagnéticas) transporta energia.\n\n**(2) Cidade → brisa:** o ar aquecido pelas superfícies quentes fica menos denso e **sobe**, carregando energia. Transporte de calor pelo movimento de um fluido é **convecção**.\n\nResposta **A**: irradiação e convecção.",
+  "distratores": {
+   "B": "A segunda etapa envolve ar quente subindo (\"fluxo de ar vertical\"): é movimento de massa de ar, característica da convecção.",
+   "C": "Condução exige contato entre corpos e meio material; não há meio material entre o Sol e a Terra.",
+   "D": "Inverte as etapas: não existe convecção no vácuo do espaço.",
+   "E": "Acerta a segunda etapa, mas a energia solar não chega por convecção, que precisa de um fluido em movimento."
+  },
+  "dica": "No vácuo, só **irradiação**. Ar ou água quente subindo = **convecção**. Contato direto entre sólidos = **condução**.",
+  "recursos": [
+   {
+    "titulo": "Questão 99 da prova azul do 2º dia do ENEM 2021 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2021/segundo-dia/esses-mecanismos-sao-respectivamente/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   },
+   {
+    "titulo": "Questão 99, caderno azul do ENEM 2021, dia 2 (Plataforma Assaad)",
+    "url": "https://plataformaassaad.com.br/questao-99-caderno-azul-do-enem-2021-dia-2/",
+    "tipo": "comentario",
+    "trecho": "analise",
+    "credito": "Plataforma Assaad"
+   },
+   {
+    "titulo": "Termologia I: questões resolvidas (Projeto Agatha)",
+    "url": "https://projetoagathaedu.com.br/questoes-enem/resolucao-fisica/simulado/termologia-1.php",
+    "tipo": "comentario",
+    "trecho": "dica",
+    "credito": "Projeto Agatha"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Física",
+    "conteudo": "O calor e os fenômenos térmicos",
+    "topico": "Transferência de calor e equilíbrio térmico",
+    "subtopico": "Irradiação solar e convecção do ar nas ilhas de calor"
+   },
+   {
+    "disciplina": "Física",
+    "conteudo": "O calor e os fenômenos térmicos",
+    "topico": "Compreensão de fenômenos climáticos relacionados ao ciclo da água",
+    "subtopico": "Ilha de calor urbana desviando a brisa marítima e a chuva"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** identificar processos de propagação de calor num fenômeno climático.\n\n**O que facilita:** o texto descreve o \"fluxo de ar vertical\", pista direta de convecção.\n\n**O que dificulta:** pouco; o contexto (mananciais, brisa) pode distrair.\n\n**Dados do INEP:** H9 (compreender a importância dos ciclos biogeoquímicos / fluxo de energia); fácil.",
+   "em_sala": "Demonstre convecção com água colorida aquecida num béquer ou com uma espiral de papel sobre uma lâmpada. Depois peça que os alunos localizem, num mapa de São Paulo, o centro, a Serra do Mar e as represas (Cantareira, Guarapiranga).",
+   "atualidades": "Pesquisas sobre clima urbano relacionam as ilhas de calor de São Paulo ao aumento de temporais concentrados no centro, com alagamentos, enquanto os mananciais recebem menos chuva.",
+   "recursos": [
+    {
+     "titulo": "Questão 99 da prova azul do 2º dia do ENEM 2021 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2021/segundo-dia/esses-mecanismos-sao-respectivamente/",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Questão 99, caderno azul do ENEM 2021, dia 2 (Plataforma Assaad)",
+     "url": "https://plataformaassaad.com.br/questao-99-caderno-azul-do-enem-2021-dia-2/",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Termologia I: questões resolvidas (Projeto Agatha)",
+     "url": "https://projetoagathaedu.com.br/questoes-enem/resolucao-fisica/simulado/termologia-1.php",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2021/segundo-dia/esses-mecanismos-sao-respectivamente/",
+   "https://plataformaassaad.com.br/questao-99-caderno-azul-do-enem-2021-dia-2/"
+  ]
+ },
+ "100": {
+  "enunciado": "Aristóteles dizia que, soltos da mesma altura, os corpos mais pesados chegam antes. Dois colegas discutem: o A solta uma **pedra e uma rolha** e a pedra chega antes; o B solta uma **folha de papel esticada** e depois a **mesma folha amassada**, que cai mais rápido.\n\nA pergunta: que aspecto físico comum explica a diferença nas duas situações?",
+  "correta": "No experimento do colega B, a folha é **a mesma**: mesmo peso, mesma massa, mesmo material. Só muda a **forma**, ou seja, a área que enfrenta o ar. Amassada, ela sofre **menos resistência do ar** e cai mais rápido.\n\nNa pedra e na rolha, também é a resistência do ar que faz diferença: no vácuo, as duas cairiam juntas (todos os corpos têm a mesma aceleração da gravidade). Resposta **B**.",
+  "distratores": {
+   "A": "O peso da folha é o mesmo esticada ou amassada, e mesmo assim ela cai diferente. Logo o peso não explica a diferença.",
+   "C": "A massa da folha também não muda ao ser amassada.",
+   "D": "A densidade do papel não muda ao amassar (o material é o mesmo). O que muda é a forma.",
+   "E": "A aceleração da gravidade é a mesma para todos os corpos no mesmo lugar; ela não explica diferença nenhuma."
+  },
+  "dica": "Se o **mesmo** objeto cai de jeitos diferentes só mudando a **forma**, o responsável é a **resistência do ar**.",
+  "recursos": [
+   {
+    "titulo": "Questão 100 da prova azul do 2º dia do ENEM 2021 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2021/segundo-dia/o-aspecto-fisico-comum-que-explica-diferenca-de-comportamento-dos-corpos-em-queda-nessa-discussao/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   },
+   {
+    "titulo": "Resistência do ar (Prepara Enem)",
+    "url": "https://www.preparaenem.com/amp/fisica/resistencia-ar.htm",
+    "tipo": "artigo",
+    "trecho": "analise",
+    "credito": "Prepara Enem"
+   },
+   {
+    "titulo": "GREF: leituras de Física, mecânica (queda dos corpos), USP",
+    "url": "https://fep.if.usp.br/~profis/arquivo/gref/mec17-2.pdf",
+    "tipo": "apostila",
+    "trecho": "dica",
+    "credito": "GREF / USP"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Física",
+    "conteudo": "O movimento, o equilíbrio e a descoberta de leis físicas",
+    "topico": "Relação histórica entre força e movimento",
+    "subtopico": "Queda dos corpos: Aristóteles e Galileu"
+   },
+   {
+    "disciplina": "Física",
+    "conteudo": "O movimento, o equilíbrio e a descoberta de leis físicas",
+    "topico": "Força de atrito, força peso, força normal de contato e tração",
+    "subtopico": "Resistência do ar dependente da forma do corpo"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** reconhecer a resistência do ar como fator na queda e superar a concepção aristotélica.\n\n**O que facilita:** o experimento da folha isola a variável forma.\n\n**O que dificulta:** a concepção espontânea \"mais pesado cai mais rápido\" é forte e atrai para A e C.\n\n**Dados do INEP:** H3 (confrontar interpretações científicas com as do senso comum); fácil.",
+   "em_sala": "Refaça os experimentos em sala: duas folhas iguais (uma amassada), uma moeda e uma folha, e depois a folha **sobre** a moeda (cai junto). Termine com o vídeo do astronauta da Apollo 15 soltando um martelo e uma pena na Lua.",
+   "atualidades": "O paraquedas, os carros de corrida e os ciclistas profissionais exploram a resistência do ar: uns para aumentá-la, outros para reduzi-la (aerodinâmica).",
+   "recursos": [
+    {
+     "titulo": "Questão 100 da prova azul do 2º dia do ENEM 2021 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2021/segundo-dia/o-aspecto-fisico-comum-que-explica-diferenca-de-comportamento-dos-corpos-em-queda-nessa-discussao/",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Resistência do ar (Prepara Enem)",
+     "url": "https://www.preparaenem.com/amp/fisica/resistencia-ar.htm",
+     "tipo": "artigo"
+    },
+    {
+     "titulo": "GREF: leituras de Física, mecânica (queda dos corpos), USP",
+     "url": "https://fep.if.usp.br/~profis/arquivo/gref/mec17-2.pdf",
+     "tipo": "apostila"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2021/segundo-dia/o-aspecto-fisico-comum-que-explica-diferenca-de-comportamento-dos-corpos-em-queda-nessa-discussao/"
+  ]
+ }
+}
