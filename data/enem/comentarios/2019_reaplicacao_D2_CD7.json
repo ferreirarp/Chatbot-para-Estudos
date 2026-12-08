@@ -3461,6 +3461,13 @@
   "dica": "Quantos litros cabem em 1 m³? E quantos segundos há em 1 minuto?",
   "recursos": [
    {
+    "titulo": "Questão 141 do ENEM 2019 PPL, caderno azul (dia 2): resolução comentada (Plataforma Assaad)",
+    "url": "https://plataformaassaad.com.br/questao-141-caderno-azul-enem-2019-ppl/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Plataforma Assaad"
+   },
+   {
     "titulo": "Razão, proporção e porcentagem: ENEM PPL 2019 (Projeto Agatha)",
     "url": "https://projetoagathaedu.com.br/questoes-enem/matematica/razao-proporcao-e-porcentagem-2019-ppl.php",
     "tipo": "apostila",
@@ -3483,13 +3490,16 @@
    }
   ],
   "professor": {
-   "analise": "**Objetivo:** converter unidades compostas (volume por tempo).\n\n**O que facilita:** as alternativas mostram as expressões, sem conta final.\n\n**O que dificulta:** lembrar que 1 m³ = 1 000 L e que passar de \"por segundo\" para \"por minuto\" **multiplica** por 60.\n\n**Sem resolução publicada consultada:** o limite de buscas desta sessão acabou antes desta questão; resolvi por dois caminhos diferentes, descritos acima, e refiz as contas em Python.\n\n**Dados do INEP:** H10 (identificar relações entre grandezas e unidades de medida); sem nível de dificuldade divulgado.",
+   "analise": "**Objetivo:** converter unidades compostas (volume por tempo).\n\n**O que facilita:** as alternativas mostram as expressões, sem conta final.\n\n**O que dificulta:** lembrar que 1 m³ = 1 000 L e que passar de \"por segundo\" para \"por minuto\" **multiplica** por 60.\n\n**Resolução publicada:** a resolução comentada desta questão (link nos recursos) apareceu numa busca, e o gabarito que ela indica coincide com o oficial; mesmo assim resolvi por dois caminhos diferentes, descritos acima, e refiz as contas em Python.\n\n**Dados do INEP:** H10 (identificar relações entre grandezas e unidades de medida); sem nível de dificuldade divulgado.",
    "em_sala": "Encha uma garrafa de 2 L numa torneira cronometrando o tempo; calcule a vazão em L/min e converta para m³/s.",
    "atualidades": "A transposição do São Francisco leva água a estados do Nordeste setentrional; seu funcionamento e manutenção seguem em debate público.",
    "recursos": []
   },
   "pesquisado_em": "2026-12-03",
-  "revisado": false
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://plataformaassaad.com.br/questao-141-caderno-azul-enem-2019-ppl/"
+  ]
  },
  "142": {
   "enunciado": "O gráfico mostra a força F (N) aplicada a uma agulha de anestesia peridural em função do deslocamento x (mm): sobe de A (0 N) até **B (12 N)**, cai até C (6 N), sobe até D (≈ 9 N), cai um pouco até E (8 N), fica constante até **F** (8 N), sobe até **G (12 N)**, fica **constante em 12 N até H** e depois cai até I (≈ 4 N). A velocidade da agulha é constante e a força aplicada é proporcional à resistência.\n\nA pergunta: em que segmento a resistência é maior?",
@@ -3501,7 +3511,15 @@
    "E": "Em HI a força **cai** de 12 N para cerca de 3 N: é onde a resistência diminui (a agulha atinge o espaço epidural)."
   },
   "dica": "Força proporcional à resistência: procure o trecho em que o gráfico fica **mais alto durante todo o segmento**.",
-  "recursos": [],
+  "recursos": [
+   {
+    "titulo": "Questão 142 do ENEM 2019 PPL, caderno azul (dia 2): resolução comentada (Plataforma Assaad)",
+    "url": "https://plataformaassaad.com.br/questao-142-caderno-azul-enem-2019-ppl/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Plataforma Assaad"
+   }
+  ],
   "classificacao": [
    {
     "disciplina": "Matemática",
@@ -3517,13 +3535,16 @@
    }
   ],
   "professor": {
-   "analise": "**Objetivo:** interpretar um gráfico e relacionar proporcionalidade direta ao valor máximo.\n\n**O que facilita:** o trecho GH é horizontal no topo do gráfico.\n\n**O que dificulta:** distinguir um **ponto** de máximo (B, G) de um **segmento** inteiro no máximo (GH). A queda brusca em HI corresponde, na prática médica, à chegada ao espaço epidural (o anestesista sente a \"perda de resistência\").\n\n**Sem resolução publicada consultada:** o limite de buscas desta sessão acabou antes desta questão; resolvi por dois caminhos diferentes, descritos acima, e refiz as contas em Python.\n\n**Dados do INEP:** H20 (interpretar gráfico cartesiano que represente relações entre grandezas); sem nível de dificuldade divulgado.",
+   "analise": "**Objetivo:** interpretar um gráfico e relacionar proporcionalidade direta ao valor máximo.\n\n**O que facilita:** o trecho GH é horizontal no topo do gráfico.\n\n**O que dificulta:** distinguir um **ponto** de máximo (B, G) de um **segmento** inteiro no máximo (GH). A queda brusca em HI corresponde, na prática médica, à chegada ao espaço epidural (o anestesista sente a \"perda de resistência\").\n\n**Resolução publicada:** a resolução comentada desta questão (link nos recursos) apareceu numa busca, e o gabarito que ela indica coincide com o oficial; mesmo assim resolvi por dois caminhos diferentes, descritos acima, e refiz as contas em Python.\n\n**Dados do INEP:** H20 (interpretar gráfico cartesiano que represente relações entre grandezas); sem nível de dificuldade divulgado.",
    "em_sala": "Peça que a turma descreva, trecho a trecho, o que acontece com a força e invente uma \"história\" para cada camada de tecido atravessada.",
    "atualidades": "A técnica de \"perda de resistência\" usada pelos anestesistas na peridural se baseia exatamente na queda brusca de força mostrada no fim do gráfico.",
    "recursos": []
   },
   "pesquisado_em": "2026-12-03",
-  "revisado": false
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://plataformaassaad.com.br/questao-142-caderno-azul-enem-2019-ppl/"
+  ]
  },
  "143": {
   "enunciado": "A quantidade Q (mg) de uma substância no sangue é uma **função quadrática** do tempo t (h). Dados: **t = 0 → Q = 1**; **t = 1 → Q = 4**; **t = 2 → Q = 6**.\n\nA pergunta: qual será Q uma hora depois do último dado (t = 3 h)?",
@@ -3535,7 +3556,15 @@
    "E": "10 mg = 4 + 6: soma os dois últimos valores, sem relação com o modelo; também não reproduzi outro erro que dê 10."
   },
   "dica": "Monte Q = at² + bt + c com os três pontos, ou observe como as **diferenças** entre valores consecutivos mudam.",
-  "recursos": [],
+  "recursos": [
+   {
+    "titulo": "Questão 143 do ENEM 2019 PPL, caderno azul (dia 2): resolução comentada (Plataforma Assaad)",
+    "url": "https://plataformaassaad.com.br/questao-143-caderno-azul-enem-2019-ppl/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Plataforma Assaad"
+   }
+  ],
   "classificacao": [
    {
     "disciplina": "Matemática",
@@ -3551,13 +3580,16 @@
    }
   ],
   "professor": {
-   "analise": "**Objetivo:** obter uma função quadrática a partir de dados e extrapolar.\n\n**O que facilita:** c = 1 sai direto de t = 0.\n\n**O que dificulta:** resistir à extrapolação linear (C e D). Resolvi pelo sistema e pelas diferenças finitas; os dois dão 7.\n\n**Sem resolução publicada consultada:** o limite de buscas desta sessão acabou antes desta questão; resolvi por dois caminhos diferentes, descritos acima, e refiz as contas em Python.\n\n**Dados do INEP:** H23 (avaliar propostas de intervenção na realidade utilizando conhecimentos algébricos); sem nível de dificuldade divulgado.",
+   "analise": "**Objetivo:** obter uma função quadrática a partir de dados e extrapolar.\n\n**O que facilita:** c = 1 sai direto de t = 0.\n\n**O que dificulta:** resistir à extrapolação linear (C e D). Resolvi pelo sistema e pelas diferenças finitas; os dois dão 7.\n\n**Resolução publicada:** a resolução comentada desta questão (link nos recursos) apareceu numa busca, e o gabarito que ela indica coincide com o oficial; mesmo assim resolvi por dois caminhos diferentes, descritos acima, e refiz as contas em Python.\n\n**Dados do INEP:** H23 (avaliar propostas de intervenção na realidade utilizando conhecimentos algébricos); sem nível de dificuldade divulgado.",
    "em_sala": "Dê três pontos de uma parábola e peça que grupos encontrem a função; depois comparem com uma calculadora gráfica (GeoGebra).",
    "atualidades": "Estudos de farmacocinética modelam a concentração de remédios no sangue ao longo do tempo para definir doses seguras.",
    "recursos": []
   },
   "pesquisado_em": "2026-12-03",
-  "revisado": false
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://plataformaassaad.com.br/questao-143-caderno-azul-enem-2019-ppl/"
+  ]
  },
  "144": {
   "enunciado": "A altura de uma planta é **h = 5·log₂(t + 1)** (h em cm, t em dias), do brotamento até a altura máxima de **40 cm**. Ela é vendida ao atingir **30 cm**.\n\nA pergunta: a partir do momento da venda, em quantos dias ela atinge a altura máxima?",
@@ -3569,7 +3601,15 @@
    "E": "255 dias é o tempo total **desde o brotamento** até 40 cm; faltou descontar os 63 dias até a venda (conferido)."
   },
   "dica": "Ache os dois instantes (h = 30 e h = 40) transformando o logaritmo em potência de 2; depois subtraia.",
-  "recursos": [],
+  "recursos": [
+   {
+    "titulo": "Questão 144 do ENEM 2019 PPL, caderno azul (dia 2): resolução comentada (Plataforma Assaad)",
+    "url": "https://plataformaassaad.com.br/questao-144-caderno-azul-enem-2019-ppl/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Plataforma Assaad"
+   }
+  ],
   "classificacao": [
    {
     "disciplina": "Matemática",
@@ -3585,13 +3625,16 @@
    }
   ],
   "professor": {
-   "analise": "**Objetivo:** resolver equações logarítmicas e interpretar o intervalo pedido.\n\n**O que facilita:** os valores dão potências exatas de 2.\n\n**O que dificulta:** responder o intervalo **a partir da venda** (D), e não o tempo total (E) ou o tempo até a venda (A). Resolvi pela definição de logaritmo e conferi substituindo os tempos na fórmula.\n\n**Sem resolução publicada consultada:** o limite de buscas desta sessão acabou antes desta questão; resolvi por dois caminhos diferentes, descritos acima, e refiz as contas em Python.\n\n**Dados do INEP:** H21 (resolver situação-problema cuja modelagem envolva conhecimentos algébricos); sem nível de dificuldade divulgado.",
+   "analise": "**Objetivo:** resolver equações logarítmicas e interpretar o intervalo pedido.\n\n**O que facilita:** os valores dão potências exatas de 2.\n\n**O que dificulta:** responder o intervalo **a partir da venda** (D), e não o tempo total (E) ou o tempo até a venda (A). Resolvi pela definição de logaritmo e conferi substituindo os tempos na fórmula.\n\n**Resolução publicada:** a resolução comentada desta questão (link nos recursos) apareceu numa busca, e o gabarito que ela indica coincide com o oficial; mesmo assim resolvi por dois caminhos diferentes, descritos acima, e refiz as contas em Python.\n\n**Dados do INEP:** H21 (resolver situação-problema cuja modelagem envolva conhecimentos algébricos); sem nível de dificuldade divulgado.",
    "em_sala": "Construa com a turma uma tabela de h para t = 0, 1, 3, 7, 15, 31, 63... e observe que a altura sobe 5 cm a cada vez que t + 1 dobra.",
    "atualidades": "Modelos logarítmicos aparecem no crescimento de plantas e em escalas como a de magnitude de terremotos e a de pH.",
    "recursos": []
   },
   "pesquisado_em": "2026-12-03",
-  "revisado": false
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://plataformaassaad.com.br/questao-144-caderno-azul-enem-2019-ppl/"
+  ]
  },
  "145": {
   "enunciado": "Um asteroide passou a cerca de **6,7 × 10⁶ km** da Terra.\n\nA pergunta: qual o valor posicional do algarismo **7** nessa distância?",
@@ -3604,6 +3647,13 @@
   },
   "dica": "Escreva 6,7 × 10⁶ por extenso e veja em que casa o 7 fica.",
   "recursos": [
+   {
+    "titulo": "Questão 145 do ENEM 2019 PPL, caderno azul (dia 2): resolução comentada (Plataforma Assaad)",
+    "url": "https://plataformaassaad.com.br/questao-145-caderno-azul-enem-2019-ppl/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Plataforma Assaad"
+   },
    {
     "titulo": "Razão, proporção e porcentagem: ENEM PPL 2019 (Projeto Agatha)",
     "url": "https://projetoagathaedu.com.br/questoes-enem/matematica/razao-proporcao-e-porcentagem-2019-ppl.php",
@@ -3627,13 +3677,16 @@
    }
   ],
   "professor": {
-   "analise": "**Objetivo:** relacionar notação científica ao sistema de numeração decimal.\n\n**O que facilita:** basta escrever o número por extenso.\n\n**O que dificulta:** quem olha só o \"6,7\" pensa em décimos (A). Resolvi escrevendo por extenso e pela decomposição 0,7 × 10⁶ = 7 × 10⁵.\n\n**Sem resolução publicada consultada:** o limite de buscas desta sessão acabou antes desta questão; resolvi por dois caminhos diferentes, descritos acima, e refiz as contas em Python.\n\n**Dados do INEP:** H1 (reconhecer, no contexto social, diferentes significados e representações dos números e operações - naturais, inteiros, racionais ou reais); sem nível de dificuldade divulgado.",
+   "analise": "**Objetivo:** relacionar notação científica ao sistema de numeração decimal.\n\n**O que facilita:** basta escrever o número por extenso.\n\n**O que dificulta:** quem olha só o \"6,7\" pensa em décimos (A). Resolvi escrevendo por extenso e pela decomposição 0,7 × 10⁶ = 7 × 10⁵.\n\n**Resolução publicada:** a resolução comentada desta questão (link nos recursos) apareceu numa busca, e o gabarito que ela indica coincide com o oficial; mesmo assim resolvi por dois caminhos diferentes, descritos acima, e refiz as contas em Python.\n\n**Dados do INEP:** H1 (reconhecer, no contexto social, diferentes significados e representações dos números e operações - naturais, inteiros, racionais ou reais); sem nível de dificuldade divulgado.",
    "em_sala": "Peça que os alunos escrevam por extenso distâncias astronômicas (Terra–Lua, Terra–Sol) e identifiquem o valor posicional de cada algarismo.",
    "atualidades": "Agências espaciais monitoram asteroides próximos da Terra; a missão DART, da NASA, testou em 2022 o desvio de um asteroide por impacto.",
    "recursos": []
   },
   "pesquisado_em": "2026-12-03",
-  "revisado": false
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://plataformaassaad.com.br/questao-145-caderno-azul-enem-2019-ppl/"
+  ]
  },
  "146": {
   "enunciado": "Uma pessoa saudável não deve passar de **6 g de sal** por dia (ou 2,4 g de sódio; o sal tem 40% de sódio e 60% de cloro). Uma pessoa consumiu **450 g de sal em 30 dias**.\n\nA pergunta: em quanto seu consumo médio diário **excede** o máximo recomendado?",
@@ -3646,6 +3699,13 @@
   },
   "dica": "Calcule a média diária e compare com 6 g. \"Excede em\" pede só a **parte que passou** do limite.",
   "recursos": [
+   {
+    "titulo": "Questão 146 do ENEM 2019 PPL, caderno azul (dia 2): resolução comentada (Plataforma Assaad)",
+    "url": "https://plataformaassaad.com.br/questao-146-caderno-azul-enem-2019-ppl/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Plataforma Assaad"
+   },
    {
     "titulo": "Razão, proporção e porcentagem: ENEM PPL 2019 (Projeto Agatha)",
     "url": "https://projetoagathaedu.com.br/questoes-enem/matematica/razao-proporcao-e-porcentagem-2019-ppl.php",
@@ -3675,7 +3735,7 @@
    }
   ],
   "professor": {
-   "analise": "**Objetivo:** calcular média e excesso percentual.\n\n**O que facilita:** números redondos (15 g/dia).\n\n**O que dificulta:** diferenciar \"representa 250%\" de \"excede em 150%\" e não misturar sal com sódio. Resolvi pelo sal e pelo sódio (ambos dão 150%) e conferi a origem de todos os distratores em Python.\n\n**Sem resolução publicada consultada:** o limite de buscas desta sessão acabou antes desta questão; resolvi por dois caminhos diferentes, descritos acima, e refiz as contas em Python.\n\n**Dados do INEP:** H16 (resolver situação-problema envolvendo a variação de grandezas, direta ou inversamente proporcionais); sem nível de dificuldade divulgado.",
+   "analise": "**Objetivo:** calcular média e excesso percentual.\n\n**O que facilita:** números redondos (15 g/dia).\n\n**O que dificulta:** diferenciar \"representa 250%\" de \"excede em 150%\" e não misturar sal com sódio. Resolvi pelo sal e pelo sódio (ambos dão 150%) e conferi a origem de todos os distratores em Python.\n\n**Resolução publicada:** a resolução comentada desta questão (link nos recursos) apareceu numa busca, e o gabarito que ela indica coincide com o oficial; mesmo assim resolvi por dois caminhos diferentes, descritos acima, e refiz as contas em Python.\n\n**Dados do INEP:** H16 (resolver situação-problema envolvendo a variação de grandezas, direta ou inversamente proporcionais); sem nível de dificuldade divulgado.",
    "em_sala": "Peça que a turma leia a quantidade de sódio em rótulos de salgadinhos e macarrão instantâneo e some o consumo de um dia típico.",
    "atualidades": "A rotulagem frontal da Anvisa (a \"lupa\") alerta para alto teor de sódio; o consumo de sal no Brasil está bem acima do recomendado pela OMS.",
    "recursos": [
@@ -3692,7 +3752,10 @@
    ]
   },
   "pesquisado_em": "2026-12-03",
-  "revisado": false
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://plataformaassaad.com.br/questao-146-caderno-azul-enem-2019-ppl/"
+  ]
  },
  "147": {
   "enunciado": "Um transmissor sem fio tem **quatro chaves**, cada uma na posição **0 ou 1**. Cada combinação de posições corresponde a uma frequência diferente.\n\nA pergunta: quantas frequências diferentes ele pode transmitir?",
@@ -3704,7 +3767,15 @@
    "E": "24 = 4!: conta as **ordens** das quatro chaves, mas a ordem das chaves é fixa; o que varia é a posição de cada uma (conferido)."
   },
   "dica": "Cada chave tem 2 posições. Para 4 chaves independentes, multiplique as possibilidades.",
-  "recursos": [],
+  "recursos": [
+   {
+    "titulo": "Questão 147 do ENEM 2019 PPL, caderno azul (dia 2): resolução comentada (Plataforma Assaad)",
+    "url": "https://plataformaassaad.com.br/questao-147-caderno-azul-enem-2019-ppl/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Plataforma Assaad"
+   }
+  ],
   "classificacao": [
    {
     "disciplina": "Matemática",
@@ -3714,13 +3785,16 @@
    }
   ],
   "professor": {
-   "analise": "**Objetivo:** aplicar o princípio fundamental da contagem.\n\n**O que facilita:** a situação é pequena e pode ser listada.\n\n**O que dificulta:** quem mistura com combinações ou permutações cai em A, C ou E. Resolvi pelo princípio multiplicativo e pela listagem binária.\n\n**Sem resolução publicada consultada:** o limite de buscas desta sessão acabou antes desta questão; resolvi por dois caminhos diferentes, descritos acima, e refiz as contas em Python.\n\n**Dados do INEP:** H2 (identificar padrões numéricos ou princípios de contagem); sem nível de dificuldade divulgado.",
+   "analise": "**Objetivo:** aplicar o princípio fundamental da contagem.\n\n**O que facilita:** a situação é pequena e pode ser listada.\n\n**O que dificulta:** quem mistura com combinações ou permutações cai em A, C ou E. Resolvi pelo princípio multiplicativo e pela listagem binária.\n\n**Resolução publicada:** a resolução comentada desta questão (link nos recursos) apareceu numa busca, e o gabarito que ela indica coincide com o oficial; mesmo assim resolvi por dois caminhos diferentes, descritos acima, e refiz as contas em Python.\n\n**Dados do INEP:** H2 (identificar padrões numéricos ou princípios de contagem); sem nível de dificuldade divulgado.",
    "em_sala": "Peça que a turma liste todas as combinações de 3 interruptores e depois generalize para 4 e 8 (um byte).",
    "atualidades": "Chaves DIP (como as da questão) ainda são usadas para configurar portões eletrônicos e controles; com 8 chaves há 256 códigos.",
    "recursos": []
   },
   "pesquisado_em": "2026-12-03",
-  "revisado": false
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://plataformaassaad.com.br/questao-147-caderno-azul-enem-2019-ppl/"
+  ]
  },
  "148": {
   "enunciado": "Receitas anuais (bilhões de reais): **ano I: 2,2**; **ano II: 4,2**; **ano III: 7,4**. Regra para o ano IV: a variação de III para IV = variação de II para III **+** a média aritmética entre essa variação e a variação de I para II.\n\nA pergunta: qual a receita mínima esperada no ano IV?",
@@ -3732,7 +3806,15 @@
    "E": "20,6 = 7,4 + 13,2: soma ao ano III o **próprio resultado** (a receita do ano IV) em vez da variação (conferido)."
   },
   "dica": "Calcule as duas variações, depois a média delas, e siga a regra passo a passo.",
-  "recursos": [],
+  "recursos": [
+   {
+    "titulo": "Questão 148 do ENEM 2019 PPL, caderno azul (dia 2): resolução comentada (Plataforma Assaad)",
+    "url": "https://plataformaassaad.com.br/questao-148-caderno-azul-enem-2019-ppl/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Plataforma Assaad"
+   }
+  ],
   "classificacao": [
    {
     "disciplina": "Matemática",
@@ -3748,13 +3830,16 @@
    }
   ],
   "professor": {
-   "analise": "**Objetivo:** interpretar uma regra verbal e calcular variações e médias.\n\n**O que facilita:** as contas são simples.\n\n**O que dificulta:** traduzir o texto da regra sem pular etapas. Resolvi passo a passo e pela fórmula fechada; conferi A, B e E em Python.\n\n**Sem resolução publicada consultada:** o limite de buscas desta sessão acabou antes desta questão; resolvi por dois caminhos diferentes, descritos acima, e refiz as contas em Python.\n\n**Dados do INEP:** H17 (analisar informações envolvendo a variação de grandezas como recurso para a construção de argumentação); sem nível de dificuldade divulgado.",
+   "analise": "**Objetivo:** interpretar uma regra verbal e calcular variações e médias.\n\n**O que facilita:** as contas são simples.\n\n**O que dificulta:** traduzir o texto da regra sem pular etapas. Resolvi passo a passo e pela fórmula fechada; conferi A, B e E em Python.\n\n**Resolução publicada:** a resolução comentada desta questão (link nos recursos) apareceu numa busca, e o gabarito que ela indica coincide com o oficial; mesmo assim resolvi por dois caminhos diferentes, descritos acima, e refiz as contas em Python.\n\n**Dados do INEP:** H17 (analisar informações envolvendo a variação de grandezas como recurso para a construção de argumentação); sem nível de dificuldade divulgado.",
    "em_sala": "Dê à turma uma regra de projeção escrita em palavras e peça que a traduzam em fórmula antes de calcular.",
    "atualidades": "Empresas e governos fazem projeções de receita com base em séries anteriores; o resultado depende muito do modelo escolhido.",
    "recursos": []
   },
   "pesquisado_em": "2026-12-03",
-  "revisado": false
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://plataformaassaad.com.br/questao-148-caderno-azul-enem-2019-ppl/"
+  ]
  },
  "149": {
   "enunciado": "Tempos (min) de sete percursos de um motorista: **48, 54, 50, 46, 44, 52, 49**. Classificação pelo desvio padrão σ: extremamente baixa (0 < σ ≤ 2); **baixa (2 < σ ≤ 4)**; moderada (4 < σ ≤ 6); alta (6 < σ ≤ 8); extremamente alta (σ > 8).\n\nA pergunta: qual é a variabilidade do tempo?",
@@ -3766,7 +3851,15 @@
    "E": "Extremamente alta (σ > 8) sai de usar a **variância** (10) como se fosse o desvio padrão, esquecendo a raiz quadrada (conferido)."
   },
   "dica": "Calcule a média, os desvios ao quadrado, a variância e **tire a raiz**.",
-  "recursos": [],
+  "recursos": [
+   {
+    "titulo": "Questão 149 do ENEM 2019 PPL: resolução (Estratégia Vestibulares)",
+    "url": "https://vestibulares.estrategia.com/public/questoes/fiscal-certa-empresa65270e7256/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Estratégia Vestibulares"
+   }
+  ],
   "classificacao": [
    {
     "disciplina": "Matemática",
@@ -3782,13 +3875,16 @@
    }
   ],
   "professor": {
-   "analise": "**Objetivo:** calcular o desvio padrão e classificá-lo numa tabela.\n\n**O que facilita:** a média é inteira (49).\n\n**O que dificulta:** lembrar de extrair a raiz da variância (E é a armadilha). Calculei o desvio populacional e o amostral em Python; os dois ficam na faixa \"baixa\".\n\n**Sem resolução publicada consultada:** o limite de buscas desta sessão acabou antes desta questão; resolvi por dois caminhos diferentes, descritos acima, e refiz as contas em Python.\n\n**Dados do INEP:** H29 (utilizar conhecimentos de estatística e probabilidade como recurso para a construção de argumentação); sem nível de dificuldade divulgado.",
+   "analise": "**Objetivo:** calcular o desvio padrão e classificá-lo numa tabela.\n\n**O que facilita:** a média é inteira (49).\n\n**O que dificulta:** lembrar de extrair a raiz da variância (E é a armadilha). Calculei o desvio populacional e o amostral em Python; os dois ficam na faixa \"baixa\".\n\n**Resolução publicada:** a resolução comentada desta questão (link nos recursos) apareceu numa busca, e o gabarito que ela indica coincide com o oficial; mesmo assim resolvi por dois caminhos diferentes, descritos acima, e refiz as contas em Python.\n\n**Dados do INEP:** H29 (utilizar conhecimentos de estatística e probabilidade como recurso para a construção de argumentação); sem nível de dificuldade divulgado.",
    "em_sala": "Cronometre com a turma o tempo de uma tarefa repetida (por exemplo, encher um copo) sete vezes e calcule o desvio padrão.",
    "atualidades": "Empresas de transporte usam indicadores de regularidade (como o desvio do tempo de viagem) para avaliar motoristas e linhas.",
    "recursos": []
   },
   "pesquisado_em": "2026-12-03",
-  "revisado": false
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://vestibulares.estrategia.com/public/questoes/fiscal-certa-empresa65270e7256/"
+  ]
  },
  "150": {
   "enunciado": "Recursos para educação conforme a **idade média M da população analfabeta**: I (M ≤ 22); II (22 < M ≤ 27); **III (27 < M ≤ 32)**; IV (32 < M ≤ 37); V (M > 37). Numa cidade, **60%** dos analfabetos são **mulheres** (idade média **30 anos**) e 40% são homens (idade média **35 anos**).\n\nA pergunta: que recurso a cidade receberá?",
@@ -3800,7 +3896,15 @@
    "E": "Recurso V (M > 37) exigiria média maior que a dos homens (35), impossível."
   },
   "dica": "Há mais mulheres que homens: a média geral fica mais perto de 30 ou de 35? Use a média **ponderada**.",
-  "recursos": [],
+  "recursos": [
+   {
+    "titulo": "Questão 150 do ENEM 2019 PPL, caderno azul (dia 2): resolução comentada (Plataforma Assaad)",
+    "url": "https://plataformaassaad.com.br/questao-150-caderno-azul-enem-2019-ppl/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Plataforma Assaad"
+   }
+  ],
   "classificacao": [
    {
     "disciplina": "Matemática",
@@ -3816,13 +3920,16 @@
    }
   ],
   "professor": {
-   "analise": "**Objetivo:** calcular média ponderada e enquadrá-la num intervalo.\n\n**O que facilita:** os pesos são simples (60% e 40%).\n\n**O que dificulta:** o resultado cai exatamente no limite (32), e a faixa III inclui 32 (≤); quem faz a média simples chega a 32,5 e marca IV. Resolvi pela média ponderada e com uma população hipotética de 100 pessoas.\n\n**Sem resolução publicada consultada:** o limite de buscas desta sessão acabou antes desta questão; resolvi por dois caminhos diferentes, descritos acima, e refiz as contas em Python.\n\n**Dados do INEP:** H30 (avaliar propostas de intervenção na realidade utilizando conhecimentos de estatística e probabilidade); sem nível de dificuldade divulgado.",
+   "analise": "**Objetivo:** calcular média ponderada e enquadrá-la num intervalo.\n\n**O que facilita:** os pesos são simples (60% e 40%).\n\n**O que dificulta:** o resultado cai exatamente no limite (32), e a faixa III inclui 32 (≤); quem faz a média simples chega a 32,5 e marca IV. Resolvi pela média ponderada e com uma população hipotética de 100 pessoas.\n\n**Resolução publicada:** a resolução comentada desta questão (link nos recursos) apareceu numa busca, e o gabarito que ela indica coincide com o oficial; mesmo assim resolvi por dois caminhos diferentes, descritos acima, e refiz as contas em Python.\n\n**Dados do INEP:** H30 (avaliar propostas de intervenção na realidade utilizando conhecimentos de estatística e probabilidade); sem nível de dificuldade divulgado.",
    "em_sala": "Calcule com a turma a média de idade da sala por média simples dos grupos e por média ponderada, e mostre a diferença quando os grupos têm tamanhos diferentes.",
    "atualidades": "O IBGE mostra que o analfabetismo no Brasil se concentra nas pessoas mais velhas e no Nordeste, o que orienta políticas como a educação de jovens e adultos (EJA).",
    "recursos": []
   },
   "pesquisado_em": "2026-12-03",
-  "revisado": false
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://plataformaassaad.com.br/questao-150-caderno-azul-enem-2019-ppl/"
+  ]
  },
  "151": {
   "enunciado": "A constante elástica de certas molas é **C = G·d⁴ / (8·D³·N)**. A mola nova M₂ terá: **D₂ = D₁/3**, **d₂ = 3d₁**, **N₂ = 9N₁** e **G₂ = 4G₁**.\n\nA pergunta: quanto vale C₂ em função de C₁?",
@@ -3834,7 +3941,15 @@
    "E": "4/9: considera só G (×4) e N (÷9), ignorando as mudanças de d e D (conferido)."
   },
   "dica": "Faça um fator por vez: G, d⁴, D³ (no denominador!) e N (no denominador).",
-  "recursos": [],
+  "recursos": [
+   {
+    "titulo": "Questão 151 do ENEM 2019 PPL, caderno azul (dia 2): resolução comentada (Plataforma Assaad)",
+    "url": "https://plataformaassaad.com.br/questao-151-caderno-azul-do-enem-ppl-2019/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Plataforma Assaad"
+   }
+  ],
   "classificacao": [
    {
     "disciplina": "Matemática",
@@ -3850,13 +3965,16 @@
    }
   ],
   "professor": {
-   "analise": "**Objetivo:** analisar como uma grandeza muda quando várias variáveis de uma fórmula mudam.\n\n**O que facilita:** os fatores são potências de 3.\n\n**O que dificulta:** o diâmetro D está no **denominador** e ao **cubo**: diminuí-lo 3 vezes **aumenta** C em 27 vezes. Resolvi por fatores e por substituição direta; conferi todos os distratores em Python.\n\n**Sem resolução publicada consultada:** o limite de buscas desta sessão acabou antes desta questão; resolvi por dois caminhos diferentes, descritos acima, e refiz as contas em Python.\n\n**Dados do INEP:** H15 (identificar a relação de dependência entre grandezas); sem nível de dificuldade divulgado.",
+   "analise": "**Objetivo:** analisar como uma grandeza muda quando várias variáveis de uma fórmula mudam.\n\n**O que facilita:** os fatores são potências de 3.\n\n**O que dificulta:** o diâmetro D está no **denominador** e ao **cubo**: diminuí-lo 3 vezes **aumenta** C em 27 vezes. Resolvi por fatores e por substituição direta; conferi todos os distratores em Python.\n\n**Resolução publicada:** a resolução comentada desta questão (link nos recursos) apareceu numa busca, e o gabarito que ela indica coincide com o oficial; mesmo assim resolvi por dois caminhos diferentes, descritos acima, e refiz as contas em Python.\n\n**Dados do INEP:** H15 (identificar a relação de dependência entre grandezas); sem nível de dificuldade divulgado.",
    "em_sala": "Compare molas de caneta de espessuras diferentes, pendurando a mesma massa, e discuta qual variável da fórmula mudou.",
    "atualidades": "Molas são projetadas com essa fórmula em suspensões de carros e em colchões; o diâmetro do fio é o fator que mais pesa (quarta potência).",
    "recursos": []
   },
   "pesquisado_em": "2026-12-03",
-  "revisado": false
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://plataformaassaad.com.br/questao-151-caderno-azul-do-enem-ppl-2019/"
+  ]
  },
  "152": {
   "enunciado": "Alturas (m) dos 12 jogadores da seleção masculina de vôlei em 2012: 1,90; 2,01; 1,92; 2,11; 2,09; 1,90; 1,91; 2,05; 1,84; 2,03; 1,94; 1,98.\n\nA pergunta: qual é a mediana?",
@@ -3868,7 +3986,15 @@
    "E": "1,98 é só o 7º valor ordenado; com quantidade par de dados, é preciso fazer a média do 6º e do 7º."
   },
   "dica": "Ordene as alturas. Com 12 valores, a mediana é a média do 6º e do 7º.",
-  "recursos": [],
+  "recursos": [
+   {
+    "titulo": "Questão 152 do ENEM 2019 PPL, caderno azul (dia 2): resolução comentada (Plataforma Assaad)",
+    "url": "https://plataformaassaad.com.br/questao-152-caderno-azul-do-enem-ppl-2019/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Plataforma Assaad"
+   }
+  ],
   "classificacao": [
    {
     "disciplina": "Matemática",
@@ -3878,13 +4004,16 @@
    }
   ],
   "professor": {
-   "analise": "**Objetivo:** calcular a mediana com número par de dados.\n\n**O que facilita:** são só 12 valores.\n\n**O que dificulta:** lembrar de ordenar e de fazer a média dos dois centrais; os distratores trazem moda (A), média (D) e o 7º valor (B e E). Resolvi ordenando e contando quantos ficam acima e abaixo de 1,96.\n\n**Sem resolução publicada consultada:** o limite de buscas desta sessão acabou antes desta questão; resolvi por dois caminhos diferentes, descritos acima, e refiz as contas em Python.\n\n**Dados do INEP:** H27 (calcular medidas de tendência central ou de dispersão de um conjunto de dados expressos em uma tabela de frequências de dados agrupados (não em classes) ou em gráficos); sem nível de dificuldade divulgado.",
+   "analise": "**Objetivo:** calcular a mediana com número par de dados.\n\n**O que facilita:** são só 12 valores.\n\n**O que dificulta:** lembrar de ordenar e de fazer a média dos dois centrais; os distratores trazem moda (A), média (D) e o 7º valor (B e E). Resolvi ordenando e contando quantos ficam acima e abaixo de 1,96.\n\n**Resolução publicada:** a resolução comentada desta questão (link nos recursos) apareceu numa busca, e o gabarito que ela indica coincide com o oficial; mesmo assim resolvi por dois caminhos diferentes, descritos acima, e refiz as contas em Python.\n\n**Dados do INEP:** H27 (calcular medidas de tendência central ou de dispersão de um conjunto de dados expressos em uma tabela de frequências de dados agrupados (não em classes) ou em gráficos); sem nível de dificuldade divulgado.",
    "em_sala": "Faça a turma medir a própria altura, ordenar os dados e calcular moda, média e mediana; discuta quando cada uma representa melhor o grupo.",
    "atualidades": "A altura média de jogadores de vôlei de elite passa de 1,95 m; levantadores e líberos costumam ser os mais baixos do time.",
    "recursos": []
   },
   "pesquisado_em": "2026-12-03",
-  "revisado": false
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://plataformaassaad.com.br/questao-152-caderno-azul-do-enem-ppl-2019/"
+  ]
  },
  "153": {
   "enunciado": "O tamanho de uma TV em **polegadas** é a medida da **diagonal** da tela (1 polegada = 2,54 cm). Uma TV de **20 polegadas** tem comprimento C e altura A na proporção **4 : 3**.\n\nA pergunta: quanto mede o comprimento C, em cm?",
@@ -3897,6 +4026,13 @@
   },
   "dica": "Proporção 4 : 3 com diagonal → triângulo 3-4-5. Depois converta polegadas em cm.",
   "recursos": [
+   {
+    "titulo": "Questão 153 do ENEM 2019 PPL, caderno azul (dia 2): resolução comentada (Plataforma Assaad)",
+    "url": "https://plataformaassaad.com.br/questao-153-caderno-azul-do-enem-ppl-2019/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Plataforma Assaad"
+   },
    {
     "titulo": "Geometria: questões do ENEM PPL 2019 (Projeto Agatha)",
     "url": "https://projetoagathaedu.com.br/questoes-enem/matematica/geometria-2019-ppl.php",
@@ -3920,7 +4056,7 @@
    }
   ],
   "professor": {
-   "analise": "**Objetivo:** usar Pitágoras com proporção e converter unidades.\n\n**O que facilita:** o triângulo 3-4-5 dá contas exatas.\n\n**O que dificulta:** cada distrator para numa etapa (altura, unidade errada, diagonal). Resolvi por Pitágoras e conferi recompondo a diagonal a partir de C e A.\n\n**Sem resolução publicada consultada:** o limite de buscas desta sessão acabou antes desta questão; resolvi por dois caminhos diferentes, descritos acima, e refiz as contas em Python.\n\n**Dados do INEP:** H12 (resolver situação-problema que envolva medidas de grandezas); sem nível de dificuldade divulgado.",
+   "analise": "**Objetivo:** usar Pitágoras com proporção e converter unidades.\n\n**O que facilita:** o triângulo 3-4-5 dá contas exatas.\n\n**O que dificulta:** cada distrator para numa etapa (altura, unidade errada, diagonal). Resolvi por Pitágoras e conferi recompondo a diagonal a partir de C e A.\n\n**Resolução publicada:** a resolução comentada desta questão (link nos recursos) apareceu numa busca, e o gabarito que ela indica coincide com o oficial; mesmo assim resolvi por dois caminhos diferentes, descritos acima, e refiz as contas em Python.\n\n**Dados do INEP:** H12 (resolver situação-problema que envolva medidas de grandezas); sem nível de dificuldade divulgado.",
    "em_sala": "Meça com fita métrica a tela de um celular ou monitor e confira se a diagonal corresponde às polegadas anunciadas.",
    "atualidades": "As TVs atuais usam proporção 16 : 9; por isso uma TV de 20 polegadas moderna é mais larga e mais baixa que a antiga 4 : 3.",
    "recursos": [
@@ -3932,7 +4068,10 @@
    ]
   },
   "pesquisado_em": "2026-12-03",
-  "revisado": false
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://plataformaassaad.com.br/questao-153-caderno-azul-do-enem-ppl-2019/"
+  ]
  },
  "154": {
   "enunciado": "Uma locadora tem **120 veículos**: 20% brancos, 40% cinza, **16 vermelhos** e o restante de outras cores. O cliente fica contente com **qualquer cor, exceto vermelho**. O carro é sorteado ao acaso.\n\nA pergunta: qual a probabilidade de o cliente ficar contente?",
@@ -3944,7 +4083,15 @@
    "D": "101/120 não corresponde a nenhuma contagem das cores dadas; não reproduzi a origem. A diferença para 104 seria de 3 carros que não aparecem em nenhum grupo do enunciado."
   },
   "dica": "Contente = **não vermelho**. Quantos carros não são vermelhos?",
-  "recursos": [],
+  "recursos": [
+   {
+    "titulo": "Questão 154 do ENEM 2019 PPL, caderno azul (dia 2): resolução comentada (Plataforma Assaad)",
+    "url": "https://plataformaassaad.com.br/questao-154-caderno-azul-do-enem-ppl-2019/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Plataforma Assaad"
+   }
+  ],
   "classificacao": [
    {
     "disciplina": "Matemática",
@@ -3960,13 +4107,16 @@
    }
   ],
   "professor": {
-   "analise": "**Objetivo:** calcular probabilidade usando o complementar.\n\n**O que facilita:** basta tirar os 16 vermelhos.\n\n**O que dificulta:** quem calcula cor por cor pode esquecer um grupo (B, C). Resolvi pelo complementar e somando as cores.\n\n**Sem resolução publicada consultada:** o limite de buscas desta sessão acabou antes desta questão; resolvi por dois caminhos diferentes, descritos acima, e refiz as contas em Python.\n\n**Dados do INEP:** H28 (resolver situação-problema que envolva conhecimentos de estatística e probabilidade); sem nível de dificuldade divulgado.",
+   "analise": "**Objetivo:** calcular probabilidade usando o complementar.\n\n**O que facilita:** basta tirar os 16 vermelhos.\n\n**O que dificulta:** quem calcula cor por cor pode esquecer um grupo (B, C). Resolvi pelo complementar e somando as cores.\n\n**Resolução publicada:** a resolução comentada desta questão (link nos recursos) apareceu numa busca, e o gabarito que ela indica coincide com o oficial; mesmo assim resolvi por dois caminhos diferentes, descritos acima, e refiz as contas em Python.\n\n**Dados do INEP:** H28 (resolver situação-problema que envolva conhecimentos de estatística e probabilidade); sem nível de dificuldade divulgado.",
    "em_sala": "Use uma urna com bolinhas coloridas e peça que a turma calcule a probabilidade de \"não sair vermelho\" de dois jeitos (complementar e soma).",
    "atualidades": "Branco, preto, cinza e prata são as cores de carro mais vendidas no Brasil há anos.",
    "recursos": []
   },
   "pesquisado_em": "2026-12-03",
-  "revisado": false
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://plataformaassaad.com.br/questao-154-caderno-azul-do-enem-ppl-2019/"
+  ]
  },
  "155": {
   "enunciado": "Uma porta de vidro desliza numa canaleta de **1,45 cm** de largura interna. A folga total deve ser de **pelo menos 0,2 cm** e **no máximo 0,5 cm**. Espessuras disponíveis: 0,75; 0,95; 1,05; 1,20; 1,40 cm.\n\nA pergunta: qual placa, a mais grossa possível, atende às restrições?",
@@ -3978,7 +4128,15 @@
    "E": "1,40 cm deixa folga de 0,05 cm, abaixo do mínimo (0,2): o vidro não escorregaria."
   },
   "dica": "Escreva a folga como 1,45 − espessura e monte a desigualdade 0,2 ≤ folga ≤ 0,5.",
-  "recursos": [],
+  "recursos": [
+   {
+    "titulo": "Questão 155 do ENEM 2019 PPL, caderno azul (dia 2): resolução comentada (Plataforma Assaad)",
+    "url": "https://plataformaassaad.com.br/questao-155-caderno-azul-do-enem-ppl-2019/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Plataforma Assaad"
+   }
+  ],
   "classificacao": [
    {
     "disciplina": "Matemática",
@@ -3994,13 +4152,16 @@
    }
   ],
   "professor": {
-   "analise": "**Objetivo:** traduzir restrições em desigualdades e escolher o maior valor permitido.\n\n**O que facilita:** dá para testar as cinco placas.\n\n**O que dificulta:** ler \"maior espessura possível\" (B e C atendem, mas não são as maiores). Resolvi pela desigualdade e testando cada placa.\n\n**Sem resolução publicada consultada:** o limite de buscas desta sessão acabou antes desta questão; resolvi por dois caminhos diferentes, descritos acima, e refiz as contas em Python.\n\n**Dados do INEP:** H13 (avaliar o resultado de uma medição na construção de um argumento consistente); sem nível de dificuldade divulgado.",
+   "analise": "**Objetivo:** traduzir restrições em desigualdades e escolher o maior valor permitido.\n\n**O que facilita:** dá para testar as cinco placas.\n\n**O que dificulta:** ler \"maior espessura possível\" (B e C atendem, mas não são as maiores). Resolvi pela desigualdade e testando cada placa.\n\n**Resolução publicada:** a resolução comentada desta questão (link nos recursos) apareceu numa busca, e o gabarito que ela indica coincide com o oficial; mesmo assim resolvi por dois caminhos diferentes, descritos acima, e refiz as contas em Python.\n\n**Dados do INEP:** H13 (avaliar o resultado de uma medição na construção de um argumento consistente); sem nível de dificuldade divulgado.",
    "em_sala": "Leve trilhos de cortina ou de box e peça que a turma meça a largura interna e calcule a espessura ideal do vidro ou da placa.",
    "atualidades": "Tolerâncias de encaixe (folgas mínimas e máximas) são especificadas em normas técnicas de construção e de fabricação de peças.",
    "recursos": []
   },
   "pesquisado_em": "2026-12-03",
-  "revisado": false
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://plataformaassaad.com.br/questao-155-caderno-azul-do-enem-ppl-2019/"
+  ]
  },
  "156": {
   "enunciado": "Num boliche escolar, as garrafas têm rótulos: 6,8; 9/12; 34%; 0,75; 3/4; 6/8; 75%; 3,4; 4/3; 4,3. Os pontos são a soma dos rótulos derrubados, mas **rótulos com a mesma quantidade contam uma vez só**. Um aluno fez **7,55 pontos** e derrubou a garrafa **6,8**.\n\nA pergunta: qual o número **máximo** de garrafas que ele pode ter derrubado?",
@@ -4013,6 +4174,13 @@
   },
   "dica": "Quanto falta além de 6,8? Quais rótulos, escritos de formas diferentes, valem exatamente isso?",
   "recursos": [
+   {
+    "titulo": "Questão 156 do ENEM 2019 PPL, caderno azul (dia 2): resolução comentada (Plataforma Assaad)",
+    "url": "https://plataformaassaad.com.br/questao-156-caderno-azul-do-enem-ppl-2019/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Plataforma Assaad"
+   },
    {
     "titulo": "Razão, proporção e porcentagem: ENEM PPL 2019 (Projeto Agatha)",
     "url": "https://projetoagathaedu.com.br/questoes-enem/matematica/razao-proporcao-e-porcentagem-2019-ppl.php",
@@ -4036,7 +4204,7 @@
    }
   ],
   "professor": {
-   "analise": "**Objetivo:** reconhecer a mesma quantidade em fração, decimal e porcentagem.\n\n**O que facilita:** a diferença 0,75 é fácil de achar.\n\n**O que dificulta:** identificar **todas** as cinco formas de 0,75 e não confundir 34% com 3,4 ou 4/3 com 4,3. Resolvi pela diferença e conferi listando os valores decimais de todos os rótulos.\n\n**Sem resolução publicada consultada:** o limite de buscas desta sessão acabou antes desta questão; resolvi por dois caminhos diferentes, descritos acima, e refiz as contas em Python.\n\n**Dados do INEP:** H1 (reconhecer, no contexto social, diferentes significados e representações dos números e operações - naturais, inteiros, racionais ou reais); sem nível de dificuldade divulgado.",
+   "analise": "**Objetivo:** reconhecer a mesma quantidade em fração, decimal e porcentagem.\n\n**O que facilita:** a diferença 0,75 é fácil de achar.\n\n**O que dificulta:** identificar **todas** as cinco formas de 0,75 e não confundir 34% com 3,4 ou 4/3 com 4,3. Resolvi pela diferença e conferi listando os valores decimais de todos os rótulos.\n\n**Resolução publicada:** a resolução comentada desta questão (link nos recursos) apareceu numa busca, e o gabarito que ela indica coincide com o oficial; mesmo assim resolvi por dois caminhos diferentes, descritos acima, e refiz as contas em Python.\n\n**Dados do INEP:** H1 (reconhecer, no contexto social, diferentes significados e representações dos números e operações - naturais, inteiros, racionais ou reais); sem nível de dificuldade divulgado.",
    "em_sala": "Monte o boliche em sala com garrafas PET e rótulos equivalentes (frações, decimais e porcentagens) e deixe os alunos jogarem e somarem.",
    "atualidades": "Promoções de loja (\"25% off\", \"1/4 do preço\", \"pague 0,75\") usam representações diferentes da mesma quantidade; reconhecê-las ajuda a comparar ofertas.",
    "recursos": [
@@ -4048,7 +4216,10 @@
    ]
   },
   "pesquisado_em": "2026-12-03",
-  "revisado": false
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://plataformaassaad.com.br/questao-156-caderno-azul-do-enem-ppl-2019/"
+  ]
  },
  "157": {
   "enunciado": "A Terra é tratada como esfera. A **semicircunferência** de um meridiano, do Polo Norte ao Polo Sul, mede **20 016 km**. A latitude φ de um ponto P é o ângulo entre o raio CP e o plano do Equador. Um navio parte do Equador e sobe por um meridiano até a latitude **30°**.\n\nA pergunta: quantos km ele percorre?",
@@ -4061,6 +4232,13 @@
   },
   "dica": "20 016 km correspondem a 180° (polo a polo). Quantos km correspondem a 30°?",
   "recursos": [
+   {
+    "titulo": "Questão 157 do ENEM 2019 PPL, caderno azul (dia 2): resolução comentada (Plataforma Assaad)",
+    "url": "https://plataformaassaad.com.br/questao-157-caderno-azul-do-enem-ppl-2019/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Plataforma Assaad"
+   },
    {
     "titulo": "Geometria: questões do ENEM PPL 2019 (Projeto Agatha)",
     "url": "https://projetoagathaedu.com.br/questoes-enem/matematica/geometria-2019-ppl.php",
@@ -4084,7 +4262,7 @@
    }
   ],
   "professor": {
-   "analise": "**Objetivo:** calcular comprimento de arco por proporção com o ângulo central.\n\n**O que facilita:** 30/180 = 1/6.\n\n**O que dificulta:** perceber que 20 016 km é a **semicircunferência** (180°), não a volta inteira nem o quarto. Resolvi por regra de três e pelo valor de 1° de meridiano; conferi todos os distratores em Python.\n\n**Sem resolução publicada consultada:** o limite de buscas desta sessão acabou antes desta questão; resolvi por dois caminhos diferentes, descritos acima, e refiz as contas em Python.\n\n**Dados do INEP:** H16 (resolver situação-problema envolvendo a variação de grandezas, direta ou inversamente proporcionais); sem nível de dificuldade divulgado.",
+   "analise": "**Objetivo:** calcular comprimento de arco por proporção com o ângulo central.\n\n**O que facilita:** 30/180 = 1/6.\n\n**O que dificulta:** perceber que 20 016 km é a **semicircunferência** (180°), não a volta inteira nem o quarto. Resolvi por regra de três e pelo valor de 1° de meridiano; conferi todos os distratores em Python.\n\n**Resolução publicada:** a resolução comentada desta questão (link nos recursos) apareceu numa busca, e o gabarito que ela indica coincide com o oficial; mesmo assim resolvi por dois caminhos diferentes, descritos acima, e refiz as contas em Python.\n\n**Dados do INEP:** H16 (resolver situação-problema envolvendo a variação de grandezas, direta ou inversamente proporcionais); sem nível de dificuldade divulgado.",
    "em_sala": "Use um globo e um barbante para medir a distância entre duas cidades com a mesma longitude e diferentes latitudes; compare com o cálculo.",
    "atualidades": "O metro foi definido originalmente como 1/10 000 000 da distância do Polo Norte ao Equador; por isso esse quarto de meridiano mede cerca de 10 000 km.",
    "recursos": [
@@ -4096,7 +4274,10 @@
    ]
   },
   "pesquisado_em": "2026-12-03",
-  "revisado": false
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://plataformaassaad.com.br/questao-157-caderno-azul-do-enem-ppl-2019/"
+  ]
  },
  "158": {
   "enunciado": "O gráfico mostra a posição P(t) (cm) da cabeça de um pistão: começa em **0** na origem, **sobe** até **4** em t = π/4, volta a 0 em π/2, desce a **−4** em 3π/4 e volta a 0 em **π**, repetindo. Movimentos assim são do tipo ±A·sen(wt + θ), com w = 2π/T.\n\nA pergunta: qual expressão representa P(t)? (A) 4 sen(2t); (B) −4 sen(2t); (C) −4 sen(4t); (D) 4 sen(2t + π/4); (E) 4 sen(4t + π/4).",
@@ -4108,7 +4289,15 @@
    "E": "4 sen(4t + π/4) tem período π/2 e também não passa pela origem."
   },
   "dica": "Leia três coisas no gráfico: altura máxima (A), duração de um ciclo (T) e o que acontece em t = 0 (sobe ou desce?).",
-  "recursos": [],
+  "recursos": [
+   {
+    "titulo": "Questão 158 do ENEM 2019 PPL, caderno azul (dia 2): resolução comentada (Plataforma Assaad)",
+    "url": "https://plataformaassaad.com.br/questao-158-caderno-azul-do-enem-ppl-2019/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Plataforma Assaad"
+   }
+  ],
   "classificacao": [
    {
     "disciplina": "Matemática",
@@ -4124,13 +4313,16 @@
    }
   ],
   "professor": {
-   "analise": "**Objetivo:** obter a lei de uma função senoidal a partir do gráfico.\n\n**O que facilita:** a curva passa pela origem subindo, como o seno básico.\n\n**O que dificulta:** relacionar período e w (T = π → w = 2). Resolvi pela leitura de A, T e fase, e conferi calculando P em π/4 e 3π/4 para cada alternativa.\n\n**Sem resolução publicada consultada:** o limite de buscas desta sessão acabou antes desta questão; resolvi por dois caminhos diferentes, descritos acima, e refiz as contas em Python.\n\n**Dados do INEP:** H19 (identificar representações algébricas que expressem a relação entre grandezas); sem nível de dificuldade divulgado.",
+   "analise": "**Objetivo:** obter a lei de uma função senoidal a partir do gráfico.\n\n**O que facilita:** a curva passa pela origem subindo, como o seno básico.\n\n**O que dificulta:** relacionar período e w (T = π → w = 2). Resolvi pela leitura de A, T e fase, e conferi calculando P em π/4 e 3π/4 para cada alternativa.\n\n**Resolução publicada:** a resolução comentada desta questão (link nos recursos) apareceu numa busca, e o gabarito que ela indica coincide com o oficial; mesmo assim resolvi por dois caminhos diferentes, descritos acima, e refiz as contas em Python.\n\n**Dados do INEP:** H19 (identificar representações algébricas que expressem a relação entre grandezas); sem nível de dificuldade divulgado.",
    "em_sala": "No GeoGebra, crie controles deslizantes para A, w e θ em P(t) = A sen(wt + θ) e peça que a turma ajuste até coincidir com o gráfico da questão.",
    "atualidades": "Motores a combustão funcionam com milhares de ciclos por minuto; a rotação (rpm) do conta-giros é a frequência do movimento do pistão.",
    "recursos": []
   },
   "pesquisado_em": "2026-12-03",
-  "revisado": false
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://plataformaassaad.com.br/questao-158-caderno-azul-do-enem-ppl-2019/"
+  ]
  },
  "159": {
   "enunciado": "A conta de telefone foi de **R$ 200,00**, com **R$ 40,00** de assinatura (ligações para fixos ilimitadas); o resto é de ligações para **celulares**. O gerente quer que a próxima conta seja **R$ 80,00**.\n\nA pergunta: qual deve ser a redução percentual dos gastos com celulares?",
@@ -4143,6 +4335,13 @@
   },
   "dica": "A assinatura de R$ 40 é fixa. Quanto se gasta com celular hoje e quanto se poderá gastar?",
   "recursos": [
+   {
+    "titulo": "Questão 159 do ENEM 2019 PPL, caderno azul (dia 2): resolução comentada (Plataforma Assaad)",
+    "url": "https://plataformaassaad.com.br/questao-159-caderno-azul-do-enem-ppl-2019/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Plataforma Assaad"
+   },
    {
     "titulo": "Razão, proporção e porcentagem: ENEM PPL 2019 (Projeto Agatha)",
     "url": "https://projetoagathaedu.com.br/questoes-enem/matematica/razao-proporcao-e-porcentagem-2019-ppl.php",
@@ -4166,7 +4365,7 @@
    }
   ],
   "professor": {
-   "analise": "**Objetivo:** calcular redução percentual separando parte fixa e parte variável.\n\n**O que facilita:** números redondos.\n\n**O que dificulta:** aplicar a porcentagem só sobre a parte variável (D usa a conta toda). Resolvi pelas diferenças e conferi aplicando a redução; todos os distratores conferidos em Python.\n\n**Sem resolução publicada consultada:** o limite de buscas desta sessão acabou antes desta questão; resolvi por dois caminhos diferentes, descritos acima, e refiz as contas em Python.\n\n**Dados do INEP:** H4 (avaliar a razoabilidade de um resultado numérico na construção de argumentos sobre afirmações quantitativas); sem nível de dificuldade divulgado.",
+   "analise": "**Objetivo:** calcular redução percentual separando parte fixa e parte variável.\n\n**O que facilita:** números redondos.\n\n**O que dificulta:** aplicar a porcentagem só sobre a parte variável (D usa a conta toda). Resolvi pelas diferenças e conferi aplicando a redução; todos os distratores conferidos em Python.\n\n**Resolução publicada:** a resolução comentada desta questão (link nos recursos) apareceu numa busca, e o gabarito que ela indica coincide com o oficial; mesmo assim resolvi por dois caminhos diferentes, descritos acima, e refiz as contas em Python.\n\n**Dados do INEP:** H4 (avaliar a razoabilidade de um resultado numérico na construção de argumentos sobre afirmações quantitativas); sem nível de dificuldade divulgado.",
    "em_sala": "Peça que a turma analise uma conta real de celular ou internet, separando a parte fixa da variável, e simule uma meta de economia.",
    "atualidades": "Planos de telefonia com ligações ilimitadas tornaram esse tipo de cálculo menos comum, mas a lógica de \"parte fixa + parte variável\" vale para água, luz e gás.",
    "recursos": [
@@ -4178,7 +4377,10 @@
    ]
   },
   "pesquisado_em": "2026-12-03",
-  "revisado": false
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://plataformaassaad.com.br/questao-159-caderno-azul-do-enem-ppl-2019/"
+  ]
  },
  "160": {
   "enunciado": "Uma cultura de bactérias ocupa um **círculo** cujo raio **aumenta 10% a cada dia**; a concentração é de **1 000 bactérias/mm²**, constante. Seja r o raio no **primeiro dia** e d o número de dias.\n\nA pergunta: qual expressão dá a quantidade Q de bactérias? (A) Q = (10³·(1,1)^(d−1)·r)²·π; (B) Q = 10³·((1,1)^(d−1)·r)²·π; (C) Q = 10³·(1,1(d − 1)r)²·π; (D) Q = 2 × 10³·(1,1)^(d−1)·r·π; (E) Q = 2 × 10³·(1,1(d − 1)r)·π.",
@@ -4190,7 +4392,15 @@
    "E": "Combina perímetro com crescimento linear: dois erros."
   },
   "dica": "Aumentar 10% ao dia → multiplicar por 1,1 a cada dia. E a quantidade é concentração × **área** (πR²).",
-  "recursos": [],
+  "recursos": [
+   {
+    "titulo": "Questão 160 do ENEM 2019 PPL, caderno azul (dia 2): resolução comentada (Plataforma Assaad)",
+    "url": "https://plataformaassaad.com.br/questao-160-caderno-azul-do-enem-ppl-2019/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Plataforma Assaad"
+   }
+  ],
   "classificacao": [
    {
     "disciplina": "Matemática",
@@ -4206,13 +4416,16 @@
    }
   ],
   "professor": {
-   "analise": "**Objetivo:** modelar crescimento percentual composto e combiná-lo com a área do círculo.\n\n**O que facilita:** a concentração constante simplifica (Q = 1 000 × área).\n\n**O que dificulta:** distinguir crescimento exponencial de linear (C, E) e área de perímetro (D, E). Resolvi montando a expressão e conferi com d = 1 e d = 2 (Q₂ = 1 000·π·1,21r²).\n\n**Sem resolução publicada consultada:** o limite de buscas desta sessão acabou antes desta questão; resolvi por dois caminhos diferentes, descritos acima, e refiz as contas em Python.\n\n**Dados do INEP:** H19 (identificar representações algébricas que expressem a relação entre grandezas); sem nível de dificuldade divulgado.",
+   "analise": "**Objetivo:** modelar crescimento percentual composto e combiná-lo com a área do círculo.\n\n**O que facilita:** a concentração constante simplifica (Q = 1 000 × área).\n\n**O que dificulta:** distinguir crescimento exponencial de linear (C, E) e área de perímetro (D, E). Resolvi montando a expressão e conferi com d = 1 e d = 2 (Q₂ = 1 000·π·1,21r²).\n\n**Resolução publicada:** a resolução comentada desta questão (link nos recursos) apareceu numa busca, e o gabarito que ela indica coincide com o oficial; mesmo assim resolvi por dois caminhos diferentes, descritos acima, e refiz as contas em Python.\n\n**Dados do INEP:** H19 (identificar representações algébricas que expressem a relação entre grandezas); sem nível de dificuldade divulgado.",
    "em_sala": "Simule numa planilha o raio e a área da cultura dia a dia e mostre que a área cresce 21% ao dia quando o raio cresce 10%.",
    "atualidades": "Microbiologistas medem o crescimento de colônias pela área ocupada em placas de Petri; o mesmo raciocínio estima a velocidade de expansão de manchas de óleo.",
    "recursos": []
   },
   "pesquisado_em": "2026-12-03",
-  "revisado": false
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://plataformaassaad.com.br/questao-160-caderno-azul-do-enem-ppl-2019/"
+  ]
  },
  "161": {
   "enunciado": "Tabela de 20 empregados por tempo de serviço (anos): 25 → 4; 27 → 1; 29 → 2; 30 → 2; 32 → 3; **34 → 5**; 35 → 3. Dois deles são sorteados ao acaso.\n\nA pergunta: qual a probabilidade de **ambos** terem 34 anos de trabalho?",
@@ -4224,7 +4437,15 @@
    "E": "5/20 é a probabilidade de **um** sorteado ter 34 anos, não de ambos (conferido)."
   },
   "dica": "Sorteio de duas pessoas **diferentes**: multiplique 5/20 pela chance do segundo, com uma pessoa a menos no total e uma a menos no grupo.",
-  "recursos": [],
+  "recursos": [
+   {
+    "titulo": "Questão 161 do ENEM 2019 PPL, caderno azul (dia 2): resolução comentada (Plataforma Assaad)",
+    "url": "https://plataformaassaad.com.br/questao-161-caderno-azul-do-enem-ppl-2019/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Plataforma Assaad"
+   }
+  ],
   "classificacao": [
    {
     "disciplina": "Matemática",
@@ -4240,13 +4461,16 @@
    }
   ],
   "professor": {
-   "analise": "**Objetivo:** calcular probabilidade de dois sorteios sem reposição.\n\n**O que facilita:** a tabela dá o 5 diretamente.\n\n**O que dificulta:** atualizar o denominador para 19 (A) e não tratar como com reposição (C). Resolvi por sorteios sucessivos e por combinações.\n\n**Sem resolução publicada consultada:** o limite de buscas desta sessão acabou antes desta questão; resolvi por dois caminhos diferentes, descritos acima, e refiz as contas em Python.\n\n**Dados do INEP:** H28 (resolver situação-problema que envolva conhecimentos de estatística e probabilidade); sem nível de dificuldade divulgado.",
+   "analise": "**Objetivo:** calcular probabilidade de dois sorteios sem reposição.\n\n**O que facilita:** a tabela dá o 5 diretamente.\n\n**O que dificulta:** atualizar o denominador para 19 (A) e não tratar como com reposição (C). Resolvi por sorteios sucessivos e por combinações.\n\n**Resolução publicada:** a resolução comentada desta questão (link nos recursos) apareceu numa busca, e o gabarito que ela indica coincide com o oficial; mesmo assim resolvi por dois caminhos diferentes, descritos acima, e refiz as contas em Python.\n\n**Dados do INEP:** H28 (resolver situação-problema que envolva conhecimentos de estatística e probabilidade); sem nível de dificuldade divulgado.",
    "em_sala": "Faça um sorteio real com 20 papéis (5 marcados) e repita várias vezes para estimar a probabilidade; compare com 1/19.",
    "atualidades": "Sorteios de prêmios em empresas e escolas seguem as mesmas regras; quanto mais pessoas, menor a chance de duas de um mesmo grupo saírem juntas.",
    "recursos": []
   },
   "pesquisado_em": "2026-12-03",
-  "revisado": false
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://plataformaassaad.com.br/questao-161-caderno-azul-do-enem-ppl-2019/"
+  ]
  },
  "162": {
   "enunciado": "Um vaso tem medidas internas **40 cm × 35 cm × 60 cm** (altura). Deve ficar com **metade do volume** de água; depois serão colocadas pedrinhas de **100 cm³** cada, totalmente imersas, até a água ficar **a 10 cm do topo**.\n\nA pergunta: quantas pedrinhas, no mínimo, serão compradas?",
@@ -4259,6 +4483,13 @@
   },
   "dica": "A água sobe de 30 cm para 50 cm. O volume dessa \"fatia\" é o volume das pedrinhas.",
   "recursos": [
+   {
+    "titulo": "Questão 162 do ENEM 2019 PPL, caderno azul (dia 2): resolução comentada (Plataforma Assaad)",
+    "url": "https://plataformaassaad.com.br/questao-162-caderno-azul-do-enem-ppl-2019/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Plataforma Assaad"
+   },
    {
     "titulo": "Geometria: questões do ENEM PPL 2019 (Projeto Agatha)",
     "url": "https://projetoagathaedu.com.br/questoes-enem/matematica/geometria-2019-ppl.php",
@@ -4282,7 +4513,7 @@
    }
   ],
   "professor": {
-   "analise": "**Objetivo:** relacionar subida do nível da água ao volume dos objetos imersos.\n\n**O que facilita:** o vaso é um paralelepípedo (área da base constante).\n\n**O que dificulta:** interpretar \"10 cm do topo\" (nível final 50 cm) e calcular só a subida. Resolvi pela subida e pela diferença de volumes.\n\n**Sem resolução publicada consultada:** o limite de buscas desta sessão acabou antes desta questão; resolvi por dois caminhos diferentes, descritos acima, e refiz as contas em Python.\n\n**Dados do INEP:** H14 (avaliar proposta de intervenção na realidade utilizando conhecimentos geométricos relacionados a grandezas e medidas); sem nível de dificuldade divulgado.",
+   "analise": "**Objetivo:** relacionar subida do nível da água ao volume dos objetos imersos.\n\n**O que facilita:** o vaso é um paralelepípedo (área da base constante).\n\n**O que dificulta:** interpretar \"10 cm do topo\" (nível final 50 cm) e calcular só a subida. Resolvi pela subida e pela diferença de volumes.\n\n**Resolução publicada:** a resolução comentada desta questão (link nos recursos) apareceu numa busca, e o gabarito que ela indica coincide com o oficial; mesmo assim resolvi por dois caminhos diferentes, descritos acima, e refiz as contas em Python.\n\n**Dados do INEP:** H14 (avaliar proposta de intervenção na realidade utilizando conhecimentos geométricos relacionados a grandezas e medidas); sem nível de dificuldade divulgado.",
    "em_sala": "Coloque bolinhas de gude numa jarra medidora com água e meça quanto o nível sobe por bolinha; calcule o volume de cada uma.",
    "atualidades": "A medição de volume por deslocamento de água é usada para medir objetos irregulares, como joias e peças, desde Arquimedes.",
    "recursos": [
@@ -4294,7 +4525,10 @@
    ]
   },
   "pesquisado_em": "2026-12-03",
-  "revisado": false
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://plataformaassaad.com.br/questao-162-caderno-azul-do-enem-ppl-2019/"
+  ]
  },
  "163": {
   "enunciado": "O contêiner padrão tem altura 2,4 m, largura **3,0 m** e comprimento **7,0 m**. O cliente quer altura padrão, **largura 40% maior** e **comprimento 20% menor**. Modelos (largura × comprimento): I 4,2 × 8,4; II 4,2 × 5,6; III 4,2 × 5,8; IV 5,0 × 5,6; V 5,0 × 8,4.\n\nA pergunta: qual modelo atende?",
@@ -4307,6 +4541,13 @@
   },
   "dica": "Aumentar 40% é multiplicar por 1,4; diminuir 20% é multiplicar por 0,8.",
   "recursos": [
+   {
+    "titulo": "Questão 163 do ENEM 2019 PPL, caderno azul (dia 2): resolução comentada (Plataforma Assaad)",
+    "url": "https://plataformaassaad.com.br/questao-163-caderno-azul-do-enem-ppl-2019/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Plataforma Assaad"
+   },
    {
     "titulo": "Razão, proporção e porcentagem: ENEM PPL 2019 (Projeto Agatha)",
     "url": "https://projetoagathaedu.com.br/questoes-enem/matematica/razao-proporcao-e-porcentagem-2019-ppl.php",
@@ -4330,7 +4571,7 @@
    }
   ],
   "professor": {
-   "analise": "**Objetivo:** aplicar aumentos e reduções percentuais.\n\n**O que facilita:** os resultados aparecem exatos na tabela.\n\n**O que dificulta:** não inverter aumento e redução (A). Resolvi pelos fatores multiplicativos e conferi dividindo as novas medidas pelas antigas.\n\n**Sem resolução publicada consultada:** o limite de buscas desta sessão acabou antes desta questão; resolvi por dois caminhos diferentes, descritos acima, e refiz as contas em Python.\n\n**Dados do INEP:** H14 (avaliar proposta de intervenção na realidade utilizando conhecimentos geométricos relacionados a grandezas e medidas); sem nível de dificuldade divulgado.",
+   "analise": "**Objetivo:** aplicar aumentos e reduções percentuais.\n\n**O que facilita:** os resultados aparecem exatos na tabela.\n\n**O que dificulta:** não inverter aumento e redução (A). Resolvi pelos fatores multiplicativos e conferi dividindo as novas medidas pelas antigas.\n\n**Resolução publicada:** a resolução comentada desta questão (link nos recursos) apareceu numa busca, e o gabarito que ela indica coincide com o oficial; mesmo assim resolvi por dois caminhos diferentes, descritos acima, e refiz as contas em Python.\n\n**Dados do INEP:** H14 (avaliar proposta de intervenção na realidade utilizando conhecimentos geométricos relacionados a grandezas e medidas); sem nível de dificuldade divulgado.",
    "em_sala": "Peça que a turma calcule a nova área de piso do contêiner (4,2 × 5,6) e compare com a do padrão: aumentou ou diminuiu? Em quantos por cento?",
    "atualidades": "Contêineres reaproveitados viraram lojas, cafés e até moradias; a padronização das medidas facilita o transporte e a reutilização.",
    "recursos": [
@@ -4342,7 +4583,10 @@
    ]
   },
   "pesquisado_em": "2026-12-03",
-  "revisado": false
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://plataformaassaad.com.br/questao-163-caderno-azul-do-enem-ppl-2019/"
+  ]
  },
  "164": {
   "enunciado": "Numa corrida de regularidade, o tempo previsto entre postos consecutivos é sempre **5 min 15 s**. Tempos obtidos por um corredor nos quatro primeiros postos: 5 min 27 s; 10 min 54 s; 16 min 21 s; **21 min 48 s**. O tempo previsto no último posto é **1 h 55 min 30 s**.\n\nA pergunta: mantendo o ritmo, qual será seu tempo total?",
@@ -4354,7 +4598,15 @@
    "E": "2 h 05 min 21 s = 23 × 327 s: conta **23** trechos em vez de 22 (conferido)."
   },
   "dica": "Descubra quantos trechos de 5 min 15 s cabem no tempo previsto total e multiplique pelo tempo que o corredor leva em cada trecho.",
-  "recursos": [],
+  "recursos": [
+   {
+    "titulo": "Questão 164 do ENEM 2019 PPL, caderno azul (dia 2): resolução comentada (Plataforma Assaad)",
+    "url": "https://plataformaassaad.com.br/questao-164-caderno-azul-do-enem-ppl-2019/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Plataforma Assaad"
+   }
+  ],
   "classificacao": [
    {
     "disciplina": "Matemática",
@@ -4370,13 +4622,16 @@
    }
   ],
   "professor": {
-   "analise": "**Objetivo:** trabalhar com unidades de tempo e progressão aritmética.\n\n**O que facilita:** o atraso é constante (12 s por trecho).\n\n**O que dificulta:** converter horas e minutos em segundos e achar o número de trechos (22). Resolvi multiplicando o tempo por trecho e somando o atraso acumulado; os dois caminhos dão 1 h 59 min 54 s.\n\n**Sem resolução publicada consultada:** o limite de buscas desta sessão acabou antes desta questão; resolvi por dois caminhos diferentes, descritos acima, e refiz as contas em Python.\n\n**Dados do INEP:** H3 (resolver situação-problema envolvendo conhecimentos numéricos); sem nível de dificuldade divulgado.",
+   "analise": "**Objetivo:** trabalhar com unidades de tempo e progressão aritmética.\n\n**O que facilita:** o atraso é constante (12 s por trecho).\n\n**O que dificulta:** converter horas e minutos em segundos e achar o número de trechos (22). Resolvi multiplicando o tempo por trecho e somando o atraso acumulado; os dois caminhos dão 1 h 59 min 54 s.\n\n**Resolução publicada:** a resolução comentada desta questão (link nos recursos) apareceu numa busca, e o gabarito que ela indica coincide com o oficial; mesmo assim resolvi por dois caminhos diferentes, descritos acima, e refiz as contas em Python.\n\n**Dados do INEP:** H3 (resolver situação-problema envolvendo conhecimentos numéricos); sem nível de dificuldade divulgado.",
    "em_sala": "Proponha uma caminhada de regularidade no pátio, com tempos previstos entre cones, e peça que os alunos calculem o atraso acumulado.",
    "atualidades": "Ralis de regularidade, de carro ou a pé, premiam quem chega mais perto do tempo previsto, não quem é mais rápido.",
    "recursos": []
   },
   "pesquisado_em": "2026-12-03",
-  "revisado": false
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://plataformaassaad.com.br/questao-164-caderno-azul-do-enem-ppl-2019/"
+  ]
  },
  "165": {
   "enunciado": "Um pintor cobra **R$ 240 por dia** (8 h); no último dia, se trabalhar **até 4 h**, cobra **metade**; se mais de 4 h, o dia inteiro. Ele pinta **40 m² em 8 h** (uma demão). A casa tem **260 m²**, e o cliente quer o maior número de demãos possível com orçamento de **R$ 4 600**.\n\nA pergunta: quantas vezes, no máximo, as paredes poderão ser pintadas?",
@@ -4388,7 +4643,15 @@
    "E": "6 demãos custariam R$ 9 360; o 6 pode vir de confundir com 260 ÷ 40 = 6,5 (dias por demão), mas não reproduzi uma conta que dê exatamente 6 demãos."
   },
   "dica": "Calcule o custo de 2 e de 3 demãos, aplicando a regra do último dia, e compare com R$ 4 600.",
-  "recursos": [],
+  "recursos": [
+   {
+    "titulo": "Questão 165 do ENEM 2019 PPL, caderno azul (dia 2): resolução comentada (Plataforma Assaad)",
+    "url": "https://plataformaassaad.com.br/questao-165-caderno-azul-do-enem-ppl-2019/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Plataforma Assaad"
+   }
+  ],
   "classificacao": [
    {
     "disciplina": "Matemática",
@@ -4404,13 +4667,16 @@
    }
   ],
   "professor": {
-   "analise": "**Objetivo:** aplicar uma regra de cobrança com arredondamento e comparar com um orçamento.\n\n**O que facilita:** os números são redondos.\n\n**O que dificulta:** a regra do último dia e o arredondamento: 2,95 demãos **não** permite 3. Resolvi calculando o custo de cada número de demãos e pelo número de horas que o orçamento paga.\n\n**Sem resolução publicada consultada:** o limite de buscas desta sessão acabou antes desta questão; resolvi por dois caminhos diferentes, descritos acima, e refiz as contas em Python.\n\n**Dados do INEP:** H18 (avaliar propostas de intervenção na realidade envolvendo variação de grandezas); sem nível de dificuldade divulgado.",
+   "analise": "**Objetivo:** aplicar uma regra de cobrança com arredondamento e comparar com um orçamento.\n\n**O que facilita:** os números são redondos.\n\n**O que dificulta:** a regra do último dia e o arredondamento: 2,95 demãos **não** permite 3. Resolvi calculando o custo de cada número de demãos e pelo número de horas que o orçamento paga.\n\n**Resolução publicada:** a resolução comentada desta questão (link nos recursos) apareceu numa busca, e o gabarito que ela indica coincide com o oficial; mesmo assim resolvi por dois caminhos diferentes, descritos acima, e refiz as contas em Python.\n\n**Dados do INEP:** H18 (avaliar propostas de intervenção na realidade envolvendo variação de grandezas); sem nível de dificuldade divulgado.",
    "em_sala": "Peça que a turma faça o orçamento de pintura da sala de aula: medir paredes, estimar rendimento e calcular o custo por demão.",
    "atualidades": "Pintores costumam cobrar por diária ou por metro quadrado; normalmente são necessárias duas demãos para uma boa cobertura.",
    "recursos": []
   },
   "pesquisado_em": "2026-12-03",
-  "revisado": false
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://plataformaassaad.com.br/questao-165-caderno-azul-do-enem-ppl-2019/"
+  ]
  },
  "166": {
   "enunciado": "Um rádio exige um código de 4 algarismos. Após o **1º erro**, espera-se **60 s**; a cada novo erro, a espera **dobra**. Cada digitação leva **30 s**. Uma pessoa acertou só na **4ª tentativa**, recomeçando logo após cada espera.\n\nA pergunta: qual o tempo total, em segundos?",
@@ -4422,7 +4688,15 @@
    "E": "1 020 = 540 + 480: acrescenta uma **quarta espera** (480 s) depois do acerto, que não existe (conferido)."
   },
   "dica": "Faça a linha do tempo: digita, espera, digita, espera... Quantas esperas há se o acerto foi na 4ª tentativa?",
-  "recursos": [],
+  "recursos": [
+   {
+    "titulo": "Questão 166 do ENEM 2019 PPL, caderno azul (dia 2): resolução comentada (Plataforma Assaad)",
+    "url": "https://plataformaassaad.com.br/questao-166-caderno-azul-do-enem-ppl-2019/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Plataforma Assaad"
+   }
+  ],
   "classificacao": [
    {
     "disciplina": "Matemática",
@@ -4438,13 +4712,16 @@
    }
   ],
   "professor": {
-   "analise": "**Objetivo:** modelar uma situação com progressão geométrica e somar tempos.\n\n**O que facilita:** são poucos termos.\n\n**O que dificulta:** contar 3 esperas (não 4) e incluir as digitações. Resolvi pela soma de PG e pela linha do tempo.\n\n**Sem resolução publicada consultada:** o limite de buscas desta sessão acabou antes desta questão; resolvi por dois caminhos diferentes, descritos acima, e refiz as contas em Python.\n\n**Dados do INEP:** H3 (resolver situação-problema envolvendo conhecimentos numéricos); sem nível de dificuldade divulgado. O INEP **descartou este item do cálculo da nota** (motivo informado: \"Não permitiu a convergência do algoritmo de estimação da TRI\"); o gabarito oficial continua valendo para estudo. A ficha mantém o gabarito oficial (C).",
+   "analise": "**Objetivo:** modelar uma situação com progressão geométrica e somar tempos.\n\n**O que facilita:** são poucos termos.\n\n**O que dificulta:** contar 3 esperas (não 4) e incluir as digitações. Resolvi pela soma de PG e pela linha do tempo.\n\n**Resolução publicada:** a resolução comentada desta questão (link nos recursos) apareceu numa busca, e o gabarito que ela indica coincide com o oficial; mesmo assim resolvi por dois caminhos diferentes, descritos acima, e refiz as contas em Python.\n\n**Dados do INEP:** H3 (resolver situação-problema envolvendo conhecimentos numéricos); sem nível de dificuldade divulgado. O INEP **descartou este item do cálculo da nota** (motivo informado: \"Não permitiu a convergência do algoritmo de estimação da TRI\"); o gabarito oficial continua valendo para estudo. A ficha mantém o gabarito oficial (C).",
    "em_sala": "Peça que a turma calcule quanto tempo levaria para acertar na 10ª tentativa e discuta por que esse sistema protege contra tentativas aleatórias.",
    "atualidades": "Celulares e caixas eletrônicos usam esperas crescentes ou bloqueios após erros de senha, a mesma ideia de segurança do rádio.",
    "recursos": []
   },
   "pesquisado_em": "2026-12-03",
-  "revisado": false
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://plataformaassaad.com.br/questao-166-caderno-azul-do-enem-ppl-2019/"
+  ]
  },
  "167": {
   "enunciado": "Uma população de bactérias segue **N(t) = N₀·e^(kt)** (t em horas). Após **1 hora**, o número **triplicou**.\n\nA pergunta: quanto é N(5), em relação a N₀?",
@@ -4456,7 +4733,15 @@
    "E": "729N₀ = 3⁶: conta **6** períodos em vez de 5 (conferido)."
   },
   "dica": "Se triplica em 1 hora, o que acontece a cada hora seguinte? Use (e^k)⁵.",
-  "recursos": [],
+  "recursos": [
+   {
+    "titulo": "Questão 167 do ENEM 2019 PPL, caderno azul (dia 2): resolução comentada (Plataforma Assaad)",
+    "url": "https://plataformaassaad.com.br/questao-167-caderno-azul-do-enem-ppl-2019/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Plataforma Assaad"
+   }
+  ],
   "classificacao": [
    {
     "disciplina": "Matemática",
@@ -4472,13 +4757,16 @@
    }
   ],
   "professor": {
-   "analise": "**Objetivo:** usar propriedades de potência numa função exponencial.\n\n**O que facilita:** não é preciso calcular k (basta e^k = 3).\n\n**O que dificulta:** quem pensa linearmente marca 15N₀. Resolvi pela propriedade (e^k)⁵ e multiplicando hora a hora.\n\n**Sem resolução publicada consultada:** o limite de buscas desta sessão acabou antes desta questão; resolvi por dois caminhos diferentes, descritos acima, e refiz as contas em Python.\n\n**Dados do INEP:** H21 (resolver situação-problema cuja modelagem envolva conhecimentos algébricos); sem nível de dificuldade divulgado.",
+   "analise": "**Objetivo:** usar propriedades de potência numa função exponencial.\n\n**O que facilita:** não é preciso calcular k (basta e^k = 3).\n\n**O que dificulta:** quem pensa linearmente marca 15N₀. Resolvi pela propriedade (e^k)⁵ e multiplicando hora a hora.\n\n**Resolução publicada:** a resolução comentada desta questão (link nos recursos) apareceu numa busca, e o gabarito que ela indica coincide com o oficial; mesmo assim resolvi por dois caminhos diferentes, descritos acima, e refiz as contas em Python.\n\n**Dados do INEP:** H21 (resolver situação-problema cuja modelagem envolva conhecimentos algébricos); sem nível de dificuldade divulgado.",
    "em_sala": "Simule numa planilha uma população que triplica a cada hora e mostre o gráfico; compare com uma que cresce 3N₀ por hora (linear).",
    "atualidades": "O texto lembra uma pesquisa de 2010 sobre bactérias que usariam arsênico no lugar de fósforo; estudos posteriores contestaram essa conclusão, um bom exemplo de como a ciência se corrige.",
    "recursos": []
   },
   "pesquisado_em": "2026-12-03",
-  "revisado": false
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://plataformaassaad.com.br/questao-167-caderno-azul-do-enem-ppl-2019/"
+  ]
  },
  "168": {
   "enunciado": "A relação de Euler **V + F = A + 2** vale para poliedros convexos. A figura mostra um poliedro **não convexo**: um bloco retangular com um **buraco retangular** (um \"rebaixo\") na face de cima, que não atravessa o bloco; as faces escondidas são retangulares.\n\nA pergunta: qual relação vale para esse poliedro?",
@@ -4491,6 +4779,13 @@
   },
   "dica": "Conte com cuidado: vértices e arestas do bloco **e** do rebaixo; a face de cima é uma só (uma moldura).",
   "recursos": [
+   {
+    "titulo": "Questão 168 do ENEM 2019 PPL, caderno azul (dia 2): resolução comentada (Plataforma Assaad)",
+    "url": "https://plataformaassaad.com.br/questao-168-caderno-azul-do-enem-ppl-2019/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Plataforma Assaad"
+   },
    {
     "titulo": "Geometria: questões do ENEM PPL 2019 (Projeto Agatha)",
     "url": "https://projetoagathaedu.com.br/questoes-enem/matematica/geometria-2019-ppl.php",
@@ -4514,7 +4809,7 @@
    }
   ],
   "professor": {
-   "analise": "**Objetivo:** contar elementos de um poliedro e testar a relação de Euler.\n\n**O que facilita:** a figura é simples e simétrica.\n\n**O que dificulta:** tratar a face de cima como **uma** face (com buraco) e não esquecer as arestas do fundo do rebaixo. Contei elementos por partes (bloco + rebaixo) e conferi a diferença pela característica da face com furo.\n\n**Sem resolução publicada consultada:** o limite de buscas desta sessão acabou antes desta questão; resolvi por dois caminhos diferentes, descritos acima, e refiz as contas em Python.\n\n**Dados do INEP:** H7 (identificar características de figuras planas ou espaciais); sem nível de dificuldade divulgado.",
+   "analise": "**Objetivo:** contar elementos de um poliedro e testar a relação de Euler.\n\n**O que facilita:** a figura é simples e simétrica.\n\n**O que dificulta:** tratar a face de cima como **uma** face (com buraco) e não esquecer as arestas do fundo do rebaixo. Contei elementos por partes (bloco + rebaixo) e conferi a diferença pela característica da face com furo.\n\n**Resolução publicada:** a resolução comentada desta questão (link nos recursos) apareceu numa busca, e o gabarito que ela indica coincide com o oficial; mesmo assim resolvi por dois caminhos diferentes, descritos acima, e refiz as contas em Python.\n\n**Dados do INEP:** H7 (identificar características de figuras planas ou espaciais); sem nível de dificuldade divulgado.",
    "em_sala": "Construa o poliedro com cartolina ou massinha e palitos e conte V, F e A em grupo; depois compare com um cubo comum.",
    "atualidades": "A característica de Euler (V − A + F) é usada em topologia e em computação gráfica para verificar se malhas 3D estão corretas.",
    "recursos": [
@@ -4526,7 +4821,10 @@
    ]
   },
   "pesquisado_em": "2026-12-03",
-  "revisado": false
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://plataformaassaad.com.br/questao-168-caderno-azul-do-enem-ppl-2019/"
+  ]
  },
  "169": {
   "enunciado": "R$ 200 aplicados a **5% ao mês, juros compostos**. Planos de carência: A 10 meses; B 15; C 20; D 28; E 40. Objetivo: o valor **duplicar** dentro do período de carência, com a **menor carência possível**. Use log 2 = 0,30 e log 1,05 = 0,02.\n\nA pergunta: qual plano escolher?",
@@ -4539,6 +4837,13 @@
   },
   "dica": "Monte (1,05)ⁿ = 2 e use os logaritmos dados para achar n.",
   "recursos": [
+   {
+    "titulo": "Questão 169 do ENEM 2019 PPL, caderno azul (dia 2): resolução comentada (Plataforma Assaad)",
+    "url": "https://plataformaassaad.com.br/questao-169-caderno-azul-do-enem-ppl-2019/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Plataforma Assaad"
+   },
    {
     "titulo": "Razão, proporção e porcentagem: ENEM PPL 2019 (Projeto Agatha)",
     "url": "https://projetoagathaedu.com.br/questoes-enem/matematica/razao-proporcao-e-porcentagem-2019-ppl.php",
@@ -4562,7 +4867,7 @@
    }
   ],
   "professor": {
-   "analise": "**Objetivo:** resolver equação exponencial com logaritmos num contexto financeiro.\n\n**O que facilita:** os logs dados tornam a divisão exata (15).\n\n**O que dificulta:** usar juros compostos e não simples (com juros simples, 5% × 20 = 100% levaria ao plano C). Resolvi pelos logaritmos e conferi calculando 1,05¹⁰ e 1,05¹⁵ em Python.\n\n**Sem resolução publicada consultada:** o limite de buscas desta sessão acabou antes desta questão; resolvi por dois caminhos diferentes, descritos acima, e refiz as contas em Python.\n\n**Dados do INEP:** H22 (utilizar conhecimentos algébricos/geométricos como recurso para a construção de argumentação); sem nível de dificuldade divulgado.",
+   "analise": "**Objetivo:** resolver equação exponencial com logaritmos num contexto financeiro.\n\n**O que facilita:** os logs dados tornam a divisão exata (15).\n\n**O que dificulta:** usar juros compostos e não simples (com juros simples, 5% × 20 = 100% levaria ao plano C). Resolvi pelos logaritmos e conferi calculando 1,05¹⁰ e 1,05¹⁵ em Python.\n\n**Resolução publicada:** a resolução comentada desta questão (link nos recursos) apareceu numa busca, e o gabarito que ela indica coincide com o oficial; mesmo assim resolvi por dois caminhos diferentes, descritos acima, e refiz as contas em Python.\n\n**Dados do INEP:** H22 (utilizar conhecimentos algébricos/geométricos como recurso para a construção de argumentação); sem nível de dificuldade divulgado.",
    "em_sala": "Apresente a \"regra do 72\" (72 ÷ taxa ≈ tempo para dobrar) e compare com o cálculo por logaritmos: 72 ÷ 5 ≈ 14,4 meses.",
    "atualidades": "Aplicações reais rendem bem menos que 5% ao mês; com a Selic em torno de 1% ao mês, o dinheiro leva cerca de 6 anos para dobrar.",
    "recursos": [
@@ -4574,7 +4879,10 @@
    ]
   },
   "pesquisado_em": "2026-12-03",
-  "revisado": false
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://plataformaassaad.com.br/questao-169-caderno-azul-do-enem-ppl-2019/"
+  ]
  },
  "170": {
   "enunciado": "Um copo cilíndrico tem **diâmetro 6 cm** e **altura 15 cm**. Dentro há **3 cubos de gelo** de aresta 2 cm e **2 rodelas de limão** cilíndricas de **diâmetro 4 cm** e **espessura 0,5 cm**, todos imersos. Use π = 3.\n\nA pergunta: qual o volume máximo de refrigerante, em cm³?",
@@ -4651,6 +4959,13 @@
   "dica": "\"Desconto de 20% que equivale a R$ 720\": R$ 720 é o desconto. Qual é então o preço cheio? E o preço pago?",
   "recursos": [
    {
+    "titulo": "Questão 171 do ENEM 2019 PPL, caderno azul (dia 2): resolução comentada (Plataforma Assaad)",
+    "url": "https://plataformaassaad.com.br/questao-171-caderno-azul-do-enem-ppl-2019/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Plataforma Assaad"
+   },
+   {
     "titulo": "Razão, proporção e porcentagem: ENEM PPL 2019 (Projeto Agatha)",
     "url": "https://projetoagathaedu.com.br/questoes-enem/matematica/razao-proporcao-e-porcentagem-2019-ppl.php",
     "tipo": "apostila",
@@ -4673,7 +4988,7 @@
    }
   ],
   "professor": {
-   "analise": "**Objetivo:** interpretar \"desconto que equivale a\" e reconstruir o preço pago.\n\n**O que facilita:** as contas por 0,20 e 0,15 são simples.\n\n**O que dificulta:** a leitura: quem toma os valores como preço final escolhe a loja 5 (E). Resolvi reconstruindo o preço cheio e pelo atalho \"preço pago = desconto × (100 − p)/p\".\n\n**Sem resolução publicada consultada:** o limite de buscas desta sessão acabou antes desta questão; resolvi por dois caminhos diferentes, descritos acima, e refiz as contas em Python.\n\n**Dados do INEP:** H4 (avaliar a razoabilidade de um resultado numérico na construção de argumentos sobre afirmações quantitativas); sem nível de dificuldade divulgado.",
+   "analise": "**Objetivo:** interpretar \"desconto que equivale a\" e reconstruir o preço pago.\n\n**O que facilita:** as contas por 0,20 e 0,15 são simples.\n\n**O que dificulta:** a leitura: quem toma os valores como preço final escolhe a loja 5 (E). Resolvi reconstruindo o preço cheio e pelo atalho \"preço pago = desconto × (100 − p)/p\".\n\n**Resolução publicada:** a resolução comentada desta questão (link nos recursos) apareceu numa busca, e o gabarito que ela indica coincide com o oficial; mesmo assim resolvi por dois caminhos diferentes, descritos acima, e refiz as contas em Python.\n\n**Dados do INEP:** H4 (avaliar a razoabilidade de um resultado numérico na construção de argumentos sobre afirmações quantitativas); sem nível de dificuldade divulgado.",
    "em_sala": "Leve anúncios reais de promoções e peça que a turma calcule o preço original a partir do valor do desconto anunciado.",
    "atualidades": "O Código de Defesa do Consumidor exige que o preço à vista e as condições de promoção sejam informados de forma clara; anúncios ambíguos podem ser questionados no Procon.",
    "recursos": [
@@ -4685,7 +5000,10 @@
    ]
   },
   "pesquisado_em": "2026-12-03",
-  "revisado": false
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://plataformaassaad.com.br/questao-171-caderno-azul-do-enem-ppl-2019/"
+  ]
  },
  "172": {
   "enunciado": "Repelentes eletrônicos (duração em dias; horas de uso por dia; preço):\n- I: 30 dias; 12 h; R$ 12\n- II: 32 dias; 9 h; R$ 9\n- III: 40 dias; 10 h; R$ 10\n- IV: 44 dias; 8 h; R$ 11\n- V: 48 dias; 8 h; R$ 12\n\nA pessoa vai usá-lo **8 horas por dia** e quer o **menor custo diário**.\n\nA pergunta: qual tipo comprar?",
@@ -4697,7 +5015,15 @@
    "E": "O tipo V tem a **maior duração em dias** (48), mas custa R$ 0,25 por dia."
   },
   "dica": "Converta tudo para **horas totais** de funcionamento; depois veja quantos dias de 8 h cada um dura.",
-  "recursos": [],
+  "recursos": [
+   {
+    "titulo": "Questão 172 do ENEM 2019 PPL, caderno azul (dia 2): resolução comentada (Plataforma Assaad)",
+    "url": "https://plataformaassaad.com.br/questao-172-caderno-azul-do-enem-ppl-2019/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Plataforma Assaad"
+   }
+  ],
   "classificacao": [
    {
     "disciplina": "Matemática",
@@ -4713,7 +5039,7 @@
    }
   ],
   "professor": {
-   "analise": "**Objetivo:** usar grandezas proporcionais (horas totais) para comparar custo.\n\n**O que facilita:** os números dão divisões exatas.\n\n**O que dificulta:** perceber que \"duração em dias\" vale para o uso indicado no rótulo, e não para 8 h/dia. Quem divide preço por dias do rótulo encontra empate entre III, IV e V (0,25). Resolvi pelo custo por dia de 8 h e pelo custo por hora.\n\n**Sem resolução publicada consultada:** o limite de buscas desta sessão acabou antes desta questão; resolvi por dois caminhos diferentes, descritos acima, e refiz as contas em Python.\n\n**Dados do INEP:** H5 (avaliar propostas de intervenção na realidade utilizando conhecimentos numéricos); sem nível de dificuldade divulgado.",
+   "analise": "**Objetivo:** usar grandezas proporcionais (horas totais) para comparar custo.\n\n**O que facilita:** os números dão divisões exatas.\n\n**O que dificulta:** perceber que \"duração em dias\" vale para o uso indicado no rótulo, e não para 8 h/dia. Quem divide preço por dias do rótulo encontra empate entre III, IV e V (0,25). Resolvi pelo custo por dia de 8 h e pelo custo por hora.\n\n**Resolução publicada:** a resolução comentada desta questão (link nos recursos) apareceu numa busca, e o gabarito que ela indica coincide com o oficial; mesmo assim resolvi por dois caminhos diferentes, descritos acima, e refiz as contas em Python.\n\n**Dados do INEP:** H5 (avaliar propostas de intervenção na realidade utilizando conhecimentos numéricos); sem nível de dificuldade divulgado.",
    "em_sala": "Peça que a turma compare duas marcas de pilha ou refil pelo custo por hora de uso, e não pelo preço da embalagem.",
    "atualidades": "Repelentes elétricos são aliados contra o Aedes aegypti dentro de casa; a Anvisa recomenda seguir o tempo de uso indicado no rótulo.",
    "recursos": [
@@ -4725,7 +5051,10 @@
    ]
   },
   "pesquisado_em": "2026-12-03",
-  "revisado": false
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://plataformaassaad.com.br/questao-172-caderno-azul-do-enem-ppl-2019/"
+  ]
  },
  "173": {
   "enunciado": "O gráfico mostra três respostas funcionais de predadores (f, g, h) em função da densidade de presas, com marcas A, B, C, D, E no eixo horizontal. f (linha contínua) sobe rápido e depois se achata; g (traço-ponto) cruza f perto de **B** e fica acima dela até E; h (tracejada) cruza f em **C** e fica acima dela até E (cruza g perto de D).\n\nA pergunta: qual o maior intervalo em que f(x) é **menor que g(x) e h(x) ao mesmo tempo**?",
@@ -4737,7 +5066,15 @@
    "D": "(C; D) satisfaz as condições, mas **não é o maior** intervalo: elas continuam valendo até E."
   },
   "dica": "Ache onde f fica abaixo de g, depois onde fica abaixo de h, e pegue o trecho comum.",
-  "recursos": [],
+  "recursos": [
+   {
+    "titulo": "Questão 173 do ENEM 2019 PPL, caderno azul (dia 2): resolução comentada (Plataforma Assaad)",
+    "url": "https://plataformaassaad.com.br/questao-173-caderno-azul-do-enem-ppl-2019/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Plataforma Assaad"
+   }
+  ],
   "classificacao": [
    {
     "disciplina": "Matemática",
@@ -4753,13 +5090,16 @@
    }
   ],
   "professor": {
-   "analise": "**Objetivo:** comparar três funções num gráfico e combinar condições.\n\n**O que facilita:** as marcas no eixo coincidem com os cruzamentos.\n\n**O que dificulta:** exigir as duas condições **ao mesmo tempo** e pegar o **maior** intervalo (D é parte da resposta). Resolvi pelos cruzamentos e conferi em pontos de teste.\n\n**Sem resolução publicada consultada:** o limite de buscas desta sessão acabou antes desta questão; resolvi por dois caminhos diferentes, descritos acima, e refiz as contas em Python.\n\n**Dados do INEP:** H20 (interpretar gráfico cartesiano que represente relações entre grandezas); sem nível de dificuldade divulgado.",
+   "analise": "**Objetivo:** comparar três funções num gráfico e combinar condições.\n\n**O que facilita:** as marcas no eixo coincidem com os cruzamentos.\n\n**O que dificulta:** exigir as duas condições **ao mesmo tempo** e pegar o **maior** intervalo (D é parte da resposta). Resolvi pelos cruzamentos e conferi em pontos de teste.\n\n**Resolução publicada:** a resolução comentada desta questão (link nos recursos) apareceu numa busca, e o gabarito que ela indica coincide com o oficial; mesmo assim resolvi por dois caminhos diferentes, descritos acima, e refiz as contas em Python.\n\n**Dados do INEP:** H20 (interpretar gráfico cartesiano que represente relações entre grandezas); sem nível de dificuldade divulgado.",
    "em_sala": "Projete o gráfico e peça que a turma pinte com cores diferentes onde f < g e onde f < h; a região com as duas cores é a resposta.",
    "atualidades": "Modelos de resposta funcional ajudam a prever o efeito de introduzir predadores no controle biológico de pragas.",
    "recursos": []
   },
   "pesquisado_em": "2026-12-03",
-  "revisado": false
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://plataformaassaad.com.br/questao-173-caderno-azul-do-enem-ppl-2019/"
+  ]
  },
  "174": {
   "enunciado": "No teto de uma sala (plano cartesiano, em metros) há duas câmeras: **câmera 1 em (3, 1)** e **câmera 2 em (2, 4)**. A câmera 3 deve ficar **equidistante** das duas. Relações: R1: y = x; R2: y = −3x + 5; R3: y = −3x + 10; R4: y = x/3 + 5/3; R5: y = x/3 + 1/10.\n\nA pergunta: qual relação descreve os pontos possíveis da câmera 3?",
@@ -4771,7 +5111,15 @@
    "E": "Inclinação 1/3 está certa, mas o coeficiente linear 1/10 faz a reta não passar pelo ponto médio."
   },
   "dica": "Equidistante de dois pontos = **mediatriz**: passa pelo ponto médio e é perpendicular ao segmento.",
-  "recursos": [],
+  "recursos": [
+   {
+    "titulo": "Questão 174 do ENEM 2019 PPL, caderno azul (dia 2): resolução comentada (Plataforma Assaad)",
+    "url": "https://plataformaassaad.com.br/questao-174-caderno-azul-do-enem-ppl-2019/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Plataforma Assaad"
+   }
+  ],
   "classificacao": [
    {
     "disciplina": "Matemática",
@@ -4787,13 +5135,16 @@
    }
   ],
   "professor": {
-   "analise": "**Objetivo:** reconhecer a mediatriz como lugar geométrico e escrever sua equação.\n\n**O que facilita:** as coordenadas são inteiras.\n\n**O que dificulta:** lembrar que a mediatriz é **perpendicular** (inclinação oposta e inversa). Resolvi pela equação da mediatriz e conferi com um ponto da reta e o cálculo das duas distâncias.\n\n**Sem resolução publicada consultada:** o limite de buscas desta sessão acabou antes desta questão; resolvi por dois caminhos diferentes, descritos acima, e refiz as contas em Python.\n\n**Dados do INEP:** H23 (avaliar propostas de intervenção na realidade utilizando conhecimentos algébricos); sem nível de dificuldade divulgado.",
+   "analise": "**Objetivo:** reconhecer a mediatriz como lugar geométrico e escrever sua equação.\n\n**O que facilita:** as coordenadas são inteiras.\n\n**O que dificulta:** lembrar que a mediatriz é **perpendicular** (inclinação oposta e inversa). Resolvi pela equação da mediatriz e conferi com um ponto da reta e o cálculo das duas distâncias.\n\n**Resolução publicada:** a resolução comentada desta questão (link nos recursos) apareceu numa busca, e o gabarito que ela indica coincide com o oficial; mesmo assim resolvi por dois caminhos diferentes, descritos acima, e refiz as contas em Python.\n\n**Dados do INEP:** H23 (avaliar propostas de intervenção na realidade utilizando conhecimentos algébricos); sem nível de dificuldade divulgado.",
    "em_sala": "Marque dois pontos no chão da sala e peça que os alunos se posicionem equidistantes deles; a fila formada é a mediatriz.",
    "atualidades": "Sistemas de vigilância e de antenas de celular usam regiões de equidistância (diagramas de Voronoi) para definir a área coberta por cada equipamento.",
    "recursos": []
   },
   "pesquisado_em": "2026-12-03",
-  "revisado": false
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://plataformaassaad.com.br/questao-174-caderno-azul-do-enem-ppl-2019/"
+  ]
  },
  "175": {
   "enunciado": "Num trapézio isósceles ABCD (BC em cima, AD embaixo), M é o ponto médio de BC e P, Q dividem AD em **três partes iguais**. Os segmentos BP, PM, MQ e QC formam **cinco triângulos**: ABP, BPM, PMQ, MQC e QCD.\n\nA pergunta: qual razão BC/AD faz os cinco triângulos terem a mesma área?",
@@ -4806,6 +5157,13 @@
   },
   "dica": "Os cinco triângulos têm a **mesma altura**. Então áreas iguais exigem bases iguais.",
   "recursos": [
+   {
+    "titulo": "Questão 175 do ENEM 2019 PPL, caderno azul (dia 2): resolução comentada (Plataforma Assaad)",
+    "url": "https://plataformaassaad.com.br/questao-175-caderno-azul-do-enem-ppl-2019/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Plataforma Assaad"
+   },
    {
     "titulo": "Geometria: questões do ENEM PPL 2019 (Projeto Agatha)",
     "url": "https://projetoagathaedu.com.br/questoes-enem/matematica/geometria-2019-ppl.php",
@@ -4829,7 +5187,7 @@
    }
   ],
   "professor": {
-   "analise": "**Objetivo:** perceber que triângulos de mesma altura têm áreas proporcionais às bases.\n\n**O que facilita:** não é preciso conhecer a altura.\n\n**O que dificulta:** identificar as bases de cada triângulo (três em AD, duas em BC). Resolvi pela igualdade das bases e conferi com valores numéricos (AD = 9, BC = 6).\n\n**Sem resolução publicada consultada:** o limite de buscas desta sessão acabou antes desta questão; resolvi por dois caminhos diferentes, descritos acima, e refiz as contas em Python.\n\n**Dados do INEP:** H8 (resolver situação-problema que envolva conhecimentos geométricos de espaço e forma); sem nível de dificuldade divulgado.",
+   "analise": "**Objetivo:** perceber que triângulos de mesma altura têm áreas proporcionais às bases.\n\n**O que facilita:** não é preciso conhecer a altura.\n\n**O que dificulta:** identificar as bases de cada triângulo (três em AD, duas em BC). Resolvi pela igualdade das bases e conferi com valores numéricos (AD = 9, BC = 6).\n\n**Resolução publicada:** a resolução comentada desta questão (link nos recursos) apareceu numa busca, e o gabarito que ela indica coincide com o oficial; mesmo assim resolvi por dois caminhos diferentes, descritos acima, e refiz as contas em Python.\n\n**Dados do INEP:** H8 (resolver situação-problema que envolva conhecimentos geométricos de espaço e forma); sem nível de dificuldade divulgado.",
    "em_sala": "Recorte um trapézio de papel com BC/AD = 2/3, trace os segmentos e recorte os cinco triângulos para comparar as áreas por sobreposição.",
    "atualidades": "A ideia de \"mesma altura, áreas proporcionais às bases\" é usada para dividir terrenos de forma justa entre herdeiros ou vizinhos.",
    "recursos": [
@@ -4841,7 +5199,10 @@
    ]
   },
   "pesquisado_em": "2026-12-03",
-  "revisado": false
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://plataformaassaad.com.br/questao-175-caderno-azul-do-enem-ppl-2019/"
+  ]
  },
  "176": {
   "enunciado": "Número de médicos num município: **1980: 137**; **1985: 162**; **1995: 212**; **2010: 287**. Pretende-se manter o mesmo **crescimento linear**.\n\nA pergunta: qual a previsão para **2040**?",
@@ -4853,7 +5214,15 @@
    "E": "711 = 137 + 2 × 287: não reproduzi um raciocínio natural que leve a isso; é bem acima do crescimento de 5 por ano."
   },
   "dica": "Ache quantos médicos são acrescentados por ano (é sempre o mesmo) e projete até 2040.",
-  "recursos": [],
+  "recursos": [
+   {
+    "titulo": "Questão 176 do ENEM 2019 PPL, caderno azul (dia 2): resolução comentada (Plataforma Assaad)",
+    "url": "https://plataformaassaad.com.br/questao-176-caderno-azul-do-enem-ppl-2019/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Plataforma Assaad"
+   }
+  ],
   "classificacao": [
    {
     "disciplina": "Matemática",
@@ -4869,13 +5238,16 @@
    }
   ],
   "professor": {
-   "analise": "**Objetivo:** reconhecer crescimento linear numa tabela com intervalos desiguais e extrapolar.\n\n**O que facilita:** a taxa é inteira (5 por ano).\n\n**O que dificulta:** os intervalos entre os anos são diferentes (5, 10, 15 anos); é preciso conferir a taxa em cada trecho. Resolvi a partir de 2010 e pela função a partir de 1980; os dois caminhos dão 437.\n\n**Sem resolução publicada consultada:** o limite de buscas desta sessão acabou antes desta questão; resolvi por dois caminhos diferentes, descritos acima, e refiz as contas em Python.\n\n**Dados do INEP:** H24 (utilizar informações expressas em gráficos ou tabelas para fazer inferências); sem nível de dificuldade divulgado.",
+   "analise": "**Objetivo:** reconhecer crescimento linear numa tabela com intervalos desiguais e extrapolar.\n\n**O que facilita:** a taxa é inteira (5 por ano).\n\n**O que dificulta:** os intervalos entre os anos são diferentes (5, 10, 15 anos); é preciso conferir a taxa em cada trecho. Resolvi a partir de 2010 e pela função a partir de 1980; os dois caminhos dão 437.\n\n**Resolução publicada:** a resolução comentada desta questão (link nos recursos) apareceu numa busca, e o gabarito que ela indica coincide com o oficial; mesmo assim resolvi por dois caminhos diferentes, descritos acima, e refiz as contas em Python.\n\n**Dados do INEP:** H24 (utilizar informações expressas em gráficos ou tabelas para fazer inferências); sem nível de dificuldade divulgado.",
    "em_sala": "Dê à turma dados reais de população da cidade em anos diferentes e peça que verifiquem se o crescimento é aproximadamente linear.",
    "atualidades": "O Brasil ainda tem distribuição desigual de médicos; programas federais tentam levar profissionais a municípios do interior.",
    "recursos": []
   },
   "pesquisado_em": "2026-12-03",
-  "revisado": false
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://plataformaassaad.com.br/questao-176-caderno-azul-do-enem-ppl-2019/"
+  ]
  },
  "177": {
   "enunciado": "Vendas (unidades) de cinco produtos no 1º e no 2º semestre, após ações de marketing:\n- I: 350 → 600\n- II: 1 000 → 1 100\n- III: 4 000 → 4 500\n- IV: 850 → 1 200\n- V: 2 000 → 2 600\n\nO sucesso é medido pelo **aumento percentual** das vendas.\n\nA pergunta: qual ação foi mais bem-sucedida?",
@@ -4888,6 +5260,13 @@
   },
   "dica": "Compare quanto cada produto cresceu **em relação ao que vendia antes**, não em unidades.",
   "recursos": [
+   {
+    "titulo": "Questão 177 do ENEM 2019 PPL, caderno azul (dia 2): resolução comentada (Plataforma Assaad)",
+    "url": "https://plataformaassaad.com.br/questao-177-caderno-azul-do-enem-ppl-2019/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Plataforma Assaad"
+   },
    {
     "titulo": "Razão, proporção e porcentagem: ENEM PPL 2019 (Projeto Agatha)",
     "url": "https://projetoagathaedu.com.br/questoes-enem/matematica/razao-proporcao-e-porcentagem-2019-ppl.php",
@@ -4911,7 +5290,7 @@
    }
   ],
   "professor": {
-   "analise": "**Objetivo:** calcular e comparar variações percentuais.\n\n**O que facilita:** as contas são diretas.\n\n**O que dificulta:** não se deixar levar pelo maior aumento absoluto (V). Resolvi pelo aumento percentual e pela razão entre semestres.\n\n**Sem resolução publicada consultada:** o limite de buscas desta sessão acabou antes desta questão; resolvi por dois caminhos diferentes, descritos acima, e refiz as contas em Python.\n\n**Dados do INEP:** H26 (analisar informações expressas em gráficos ou tabelas como recurso para a construção de argumentos); sem nível de dificuldade divulgado.",
+   "analise": "**Objetivo:** calcular e comparar variações percentuais.\n\n**O que facilita:** as contas são diretas.\n\n**O que dificulta:** não se deixar levar pelo maior aumento absoluto (V). Resolvi pelo aumento percentual e pela razão entre semestres.\n\n**Resolução publicada:** a resolução comentada desta questão (link nos recursos) apareceu numa busca, e o gabarito que ela indica coincide com o oficial; mesmo assim resolvi por dois caminhos diferentes, descritos acima, e refiz as contas em Python.\n\n**Dados do INEP:** H26 (analisar informações expressas em gráficos ou tabelas como recurso para a construção de argumentos); sem nível de dificuldade divulgado.",
    "em_sala": "Peça que a turma compare o crescimento de seguidores de dois perfis (um pequeno e um grande) em números absolutos e percentuais.",
    "atualidades": "Relatórios de empresas e notícias econômicas usam variação percentual para comparar setores de tamanhos muito diferentes.",
    "recursos": [
@@ -4923,7 +5302,10 @@
    ]
   },
   "pesquisado_em": "2026-12-03",
-  "revisado": false
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://plataformaassaad.com.br/questao-177-caderno-azul-do-enem-ppl-2019/"
+  ]
  },
  "178": {
   "enunciado": "Um aluno fez a planta do bairro na **escala 1 : 500**. A ponte, que não foi medida na planta, tem **73 m** na realidade.\n\nA pergunta: quanto ela deve medir na planta, em cm?",
@@ -4936,6 +5318,13 @@
   },
   "dica": "Converta 73 m em cm e divida pela escala (500).",
   "recursos": [
+   {
+    "titulo": "Questão 178 do ENEM 2019 PPL, caderno azul (dia 2): resolução comentada (Plataforma Assaad)",
+    "url": "https://plataformaassaad.com.br/questao-178-caderno-azul-do-enem-ppl-2019/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Plataforma Assaad"
+   },
    {
     "titulo": "Geometria: questões do ENEM PPL 2019 (Projeto Agatha)",
     "url": "https://projetoagathaedu.com.br/questoes-enem/matematica/geometria-2019-ppl.php",
@@ -4959,7 +5348,7 @@
    }
   ],
   "professor": {
-   "analise": "**Objetivo:** aplicar escala com conversão de unidades.\n\n**O que facilita:** a conta é única.\n\n**O que dificulta:** converter m para cm antes de dividir. As medidas da figura (quadras de 20 × 8 cm, ruas de 9 cm) não são necessárias. Resolvi em cm e em \"metros por cm\".\n\n**Sem resolução publicada consultada:** o limite de buscas desta sessão acabou antes desta questão; resolvi por dois caminhos diferentes, descritos acima, e refiz as contas em Python.\n\n**Dados do INEP:** H11 (utilizar a noção de escalas na leitura de representação de situação do cotidiano); sem nível de dificuldade divulgado.",
+   "analise": "**Objetivo:** aplicar escala com conversão de unidades.\n\n**O que facilita:** a conta é única.\n\n**O que dificulta:** converter m para cm antes de dividir. As medidas da figura (quadras de 20 × 8 cm, ruas de 9 cm) não são necessárias. Resolvi em cm e em \"metros por cm\".\n\n**Resolução publicada:** a resolução comentada desta questão (link nos recursos) apareceu numa busca, e o gabarito que ela indica coincide com o oficial; mesmo assim resolvi por dois caminhos diferentes, descritos acima, e refiz as contas em Python.\n\n**Dados do INEP:** H11 (utilizar a noção de escalas na leitura de representação de situação do cotidiano); sem nível de dificuldade divulgado.",
    "em_sala": "Peça que a turma faça a planta da escola numa escala escolhida e confira medidas reais com trena.",
    "atualidades": "Aplicativos de mapas mostram uma barra de escala que muda com o zoom; é a mesma ideia de escala da planta.",
    "recursos": [
@@ -4971,7 +5360,10 @@
    ]
   },
   "pesquisado_em": "2026-12-03",
-  "revisado": false
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://plataformaassaad.com.br/questao-178-caderno-azul-do-enem-ppl-2019/"
+  ]
  },
  "179": {
   "enunciado": "Pães vendidos na semana: domingo 250; segunda 208; terça 215; quarta 251; quinta 187; sexta 187; sábado 186. A produção da semana seguinte será igual ao número vendido no dia **mais próximo da média** semanal.\n\nA pergunta: qual dia será a referência?",
@@ -4983,7 +5375,15 @@
    "E": "Sábado (186) é o dia de **menor** venda, 26 abaixo da média."
   },
   "dica": "Calcule a média dos sete dias e veja qual valor fica mais perto dela.",
-  "recursos": [],
+  "recursos": [
+   {
+    "titulo": "Questão 179 do ENEM 2019 PPL, caderno azul (dia 2): resolução comentada (Plataforma Assaad)",
+    "url": "https://plataformaassaad.com.br/questao-179-caderno-azul-do-enem-ppl-2019/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Plataforma Assaad"
+   }
+  ],
   "classificacao": [
    {
     "disciplina": "Matemática",
@@ -4993,13 +5393,16 @@
    }
   ],
   "professor": {
-   "analise": "**Objetivo:** calcular a média e comparar distâncias.\n\n**O que facilita:** a média é inteira (212).\n\n**O que dificulta:** segunda e terça ficam muito perto da média (diferença de 1 pão entre as distâncias); confundir média com mediana leva a B. Resolvi pela média e conferi a soma multiplicando 212 × 7.\n\n**Sem resolução publicada consultada:** o limite de buscas desta sessão acabou antes desta questão; resolvi por dois caminhos diferentes, descritos acima, e refiz as contas em Python.\n\n**Dados do INEP:** H27 (calcular medidas de tendência central ou de dispersão de um conjunto de dados expressos em uma tabela de frequências de dados agrupados (não em classes) ou em gráficos); sem nível de dificuldade divulgado.",
+   "analise": "**Objetivo:** calcular a média e comparar distâncias.\n\n**O que facilita:** a média é inteira (212).\n\n**O que dificulta:** segunda e terça ficam muito perto da média (diferença de 1 pão entre as distâncias); confundir média com mediana leva a B. Resolvi pela média e conferi a soma multiplicando 212 × 7.\n\n**Resolução publicada:** a resolução comentada desta questão (link nos recursos) apareceu numa busca, e o gabarito que ela indica coincide com o oficial; mesmo assim resolvi por dois caminhos diferentes, descritos acima, e refiz as contas em Python.\n\n**Dados do INEP:** H27 (calcular medidas de tendência central ou de dispersão de um conjunto de dados expressos em uma tabela de frequências de dados agrupados (não em classes) ou em gráficos); sem nível de dificuldade divulgado.",
    "em_sala": "Registre com a turma as vendas da cantina numa semana e discuta se planejar a produção pela média é uma boa estratégia.",
    "atualidades": "Padarias usam o histórico de vendas para reduzir o desperdício de pão; o excedente costuma ser doado ou reaproveitado.",
    "recursos": []
   },
   "pesquisado_em": "2026-12-03",
-  "revisado": false
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://plataformaassaad.com.br/questao-179-caderno-azul-do-enem-ppl-2019/"
+  ]
  },
  "180": {
   "enunciado": "Numa pista circular, a circunferência interna tem **raio 0,3 km**. Nela estão os pontos P, Q e R; **RP é um diâmetro** e o ângulo **PR̂Q = π/5 rad** (com vértice em R, na própria circunferência). Uma pessoa vai de P a Q pela circunferência interna, no sentido anti-horário.\n\nA pergunta: que distância ela percorre, em km?",
@@ -5012,6 +5415,13 @@
   },
   "dica": "O ângulo em R é **inscrito**. Qual é o ângulo **central** que enxerga o mesmo arco PQ?",
   "recursos": [
+   {
+    "titulo": "Questão 180 do ENEM 2019 PPL, caderno azul (dia 2): resolução comentada (Plataforma Assaad)",
+    "url": "https://plataformaassaad.com.br/questao-180-caderno-azul-do-enem-ppl-2019/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Plataforma Assaad"
+   },
    {
     "titulo": "Geometria: questões do ENEM PPL 2019 (Projeto Agatha)",
     "url": "https://projetoagathaedu.com.br/questoes-enem/matematica/geometria-2019-ppl.php",
@@ -5035,7 +5445,7 @@
    }
   ],
   "professor": {
-   "analise": "**Objetivo:** usar a relação entre ângulo inscrito e central e calcular o comprimento de arco.\n\n**O que facilita:** o raio e o ângulo dão contas simples.\n\n**O que dificulta:** lembrar que o central é o **dobro** do inscrito (C é a armadilha principal). Resolvi por s = r·θ e pela fração da circunferência; conferi todos os distratores em Python.\n\n**Sem resolução publicada consultada:** o limite de buscas desta sessão acabou antes desta questão; resolvi por dois caminhos diferentes, descritos acima, e refiz as contas em Python.\n\n**Dados do INEP:** H12 (resolver situação-problema que envolva medidas de grandezas); sem nível de dificuldade divulgado.",
+   "analise": "**Objetivo:** usar a relação entre ângulo inscrito e central e calcular o comprimento de arco.\n\n**O que facilita:** o raio e o ângulo dão contas simples.\n\n**O que dificulta:** lembrar que o central é o **dobro** do inscrito (C é a armadilha principal). Resolvi por s = r·θ e pela fração da circunferência; conferi todos os distratores em Python.\n\n**Resolução publicada:** a resolução comentada desta questão (link nos recursos) apareceu numa busca, e o gabarito que ela indica coincide com o oficial; mesmo assim resolvi por dois caminhos diferentes, descritos acima, e refiz as contas em Python.\n\n**Dados do INEP:** H12 (resolver situação-problema que envolva medidas de grandezas); sem nível de dificuldade divulgado.",
    "em_sala": "Desenhe uma circunferência no pátio com barbante, marque um diâmetro e um ponto Q, e meça os ângulos inscrito e central com um transferidor grande.",
    "atualidades": "Pistas de atletismo e de caminhada usam arcos de circunferência; o comprimento de cada raia é calculado com a mesma fórmula s = r·θ.",
    "recursos": [
@@ -5047,6 +5457,9 @@
    ]
   },
   "pesquisado_em": "2026-12-03",
-  "revisado": false
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://plataformaassaad.com.br/questao-180-caderno-azul-do-enem-ppl-2019/"
+  ]
  }
 }
