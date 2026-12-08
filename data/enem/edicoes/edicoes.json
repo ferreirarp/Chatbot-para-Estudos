@@ -1627,5 +1627,727 @@
     },
     "atualizado": "2026-12-08",
     "nota": "espaço falso em 's ensibilizar' e 'd istribuir'"
+  },
+  "2020-regular-D2-CD7-Q093": {
+    "campos": {
+      "blocos": [
+        {
+          "tipo": "texto",
+          "texto": "Uma pessoa percebe que a bateria de seu veículo fica descarregada após cinco dias sem uso. No início desse período, a bateria funcionava normalmente e estava com o total de sua carga nominal, de 60 Ah. Pensando na possibilidade de haver uma corrente de fuga, que se estabelece mesmo com os dispositivos elétricos do veículo desligados, ele associa um amperímetro digital ao circuito do veículo.\nQual dos esquemas indica a maneira com que o amperímetro deve ser ligado e a leitura por ele realizada?"
+        }
+      ],
+      "enunciado": "Uma pessoa percebe que a bateria de seu veículo fica descarregada após cinco dias sem uso. No início desse período, a bateria funcionava normalmente e estava com o total de sua carga nominal, de 60 Ah. Pensando na possibilidade de haver uma corrente de fuga, que se estabelece mesmo com os dispositivos elétricos do veículo desligados, ele associa um amperímetro digital ao circuito do veículo.\nQual dos esquemas indica a maneira com que o amperímetro deve ser ligado e a leitura por ele realizada?",
+      "alternativas_imagem": {
+        "A": "data/enem/2020/img/blocos/regular_D2_CD7_Q093_f2.png",
+        "B": "data/enem/2020/img/blocos/regular_D2_CD7_Q093_f3.png",
+        "C": "data/enem/2020/img/blocos/regular_D2_CD7_Q093_altC_ed.png",
+        "D": "data/enem/2020/img/blocos/regular_D2_CD7_Q093_f5.png",
+        "E": "data/enem/2020/img/blocos/regular_D2_CD7_Q093_altE_ed.png"
+      },
+      "revisar": []
+    },
+    "atualizado": "2026-12-08",
+    "nota": "Duas linhas do enunciado tinham virado figura (texto escondido de fórmula); alternativas C e E traziam a faixa decorativa/cabeçalho da Q94 no recorte."
+  },
+  "2020-regular-D2-CD7-Q094": {
+    "campos": {
+      "blocos": [
+        {
+          "tipo": "texto",
+          "texto": "Um microempresário do ramo de cosméticos utiliza óleos essenciais e quer produzir um creme com fragrância de rosas. O principal componente do óleo de rosas tem cadeia poli-insaturada e hidroxila em carbono terminal. O catálogo dos óleos essenciais apresenta, para escolha da essência, estas estruturas químicas:"
+        },
+        {
+          "tipo": "figura",
+          "imagem": "data/enem/2020/img/blocos/regular_D2_CD7_Q094_f2.png",
+          "motivo": "figura"
+        },
+        {
+          "tipo": "texto",
+          "texto": "Qual substância o empresário deverá utilizar?"
+        }
+      ],
+      "enunciado": "Um microempresário do ramo de cosméticos utiliza óleos essenciais e quer produzir um creme com fragrância de rosas. O principal componente do óleo de rosas tem cadeia poli-insaturada e hidroxila em carbono terminal. O catálogo dos óleos essenciais apresenta, para escolha da essência, estas estruturas químicas:\nQual substância o empresário deverá utilizar?",
+      "alternativas": {
+        "A": "1",
+        "B": "2",
+        "C": "3",
+        "D": "4",
+        "E": "5"
+      },
+      "alternativas_imagem": {},
+      "revisar": []
+    },
+    "atualizado": "2026-12-08",
+    "nota": "Primeira linha do enunciado virou figura e o texto tinha letras de fórmula misturadas (\"poli-ins⁽a¹⁾turada\"); alternativas eram os números 1 a 5, estavam com lixo das fórmulas e A como imagem."
+  },
+  "2020-regular-D2-CD7-Q101": {
+    "campos": {
+      "blocos": [
+        {
+          "tipo": "texto",
+          "texto": "Uma população (momento A) sofre isolamento\nem duas subpopulações (momento B) por um fator de\nisolamento (I). Passado um tempo, essas subpopulações\napresentam características fenotípicas e genotípicas que\nas distinguem (momento C), representadas na figura\npelas tonalidades de cor. O posterior desaparecimento\ndo fator de isolamento I pode levar, no momento D, às\nsituações D1 e D2."
+        },
+        {
+          "tipo": "figura",
+          "imagem": "data/enem/2020/img/blocos/regular_D2_CD7_Q101_f1_ed.png",
+          "motivo": "figura"
+        },
+        {
+          "tipo": "texto",
+          "texto": "A representação indica que, no momento D, na situação"
+        }
+      ],
+      "enunciado": "Uma população (momento A) sofre isolamento em duas subpopulações (momento B) por um fator de isolamento (I). Passado um tempo, essas subpopulações apresentam características fenotípicas e genotípicas que as distinguem (momento C), representadas na figura pelas tonalidades de cor. O posterior desaparecimento do fator de isolamento I pode levar, no momento D, às situações D1 e D2.\nA representação indica que, no momento D, na situação",
+      "revisar": []
+    },
+    "atualizado": "2026-12-08",
+    "nota": "Figura estava partida em dois recortes (esquema e seta do tempo); recortada de novo inteira. Enunciado sem os rótulos soltos da figura."
+  },
+  "2020-regular-D2-CD7-Q106": {
+    "campos": {
+      "blocos": [
+        {
+          "tipo": "texto",
+          "texto": "Um mergulhador fica preso ao explorar uma caverna\nno oceano. Dentro da caverna formou-se um bolsão de\nar, como mostrado na figura, onde o mergulhador se\nabrigou."
+        },
+        {
+          "tipo": "figura",
+          "imagem": "data/enem/2020/img/blocos/regular_D2_CD7_Q106_f1.png",
+          "motivo": "figura"
+        },
+        {
+          "tipo": "texto",
+          "texto": "Durante o resgate, para evitar danos a seu\norganismo, foi necessário que o mergulhador passasse\npor um processo de descompressão antes de retornar\nà superfície para que seu corpo ficasse novamente sob\npressão atmosférica. O gráfico mostra a relação entre\nos tempos de descompressão recomendados para\nindivíduos nessa situação e a variação de pressão."
+        },
+        {
+          "tipo": "figura",
+          "imagem": "data/enem/2020/img/blocos/regular_D2_CD7_Q106_f2_ed.png",
+          "motivo": "figura"
+        },
+        {
+          "tipo": "texto",
+          "texto": "Considere que a aceleração da gravidade seja\nigual a 10 m s⁻² e que a densidade da água seja de\nρ = 1 000 kg m⁻³.\nEm minutos, qual é o tempo de descompressão a que o\nmergulhador deverá ser submetido?"
+        }
+      ],
+      "enunciado": "Um mergulhador fica preso ao explorar uma caverna no oceano. Dentro da caverna formou-se um bolsão de ar, como mostrado na figura, onde o mergulhador se abrigou.\nDurante o resgate, para evitar danos a seu organismo, foi necessário que o mergulhador passasse por um processo de descompressão antes de retornar à superfície para que seu corpo ficasse novamente sob pressão atmosférica. O gráfico mostra a relação entre os tempos de descompressão recomendados para indivíduos nessa situação e a variação de pressão.\nConsidere que a aceleração da gravidade seja igual a 10 m s⁻² e que a densidade da água seja de ρ = 1 000 kg m⁻³.\nEm minutos, qual é o tempo de descompressão a que o mergulhador deverá ser submetido?",
+      "revisar": []
+    },
+    "atualizado": "2026-12-08",
+    "nota": "Gráfico recortado sem o título do eixo x (\"Variação de pressão (kPa)\" virou texto) e com o título do eixo y cortado; recortado de novo."
+  },
+  "2020-regular-D2-CD7-Q107": {
+    "campos": {
+      "blocos": [
+        {
+          "tipo": "texto",
+          "texto": "A Torre Eiffel, com seus 324 metros de altura, feita com treliças de ferro, pesava 7 300 toneladas quando terminou de ser construída em 1889. Um arquiteto resolve construir um protótipo dessa torre em escala 1:100, usando os mesmos materiais (cada dimensão linear em escala de 1:100 do monumento real). Considere que a torre real tenha uma massa Mₜₒᵣᵣₑ e exerça na fundação sobre a qual foi erguida uma pressão Pₜₒᵣᵣₑ. O modelo construído pelo arquiteto terá uma massa Mₘₒdₑₗₒ e exercerá uma pressão Pₘₒdₑₗₒ."
+        },
+        {
+          "tipo": "figura",
+          "imagem": "data/enem/2020/img/blocos/regular_D2_CD7_Q107_f2.png",
+          "motivo": "figura"
+        },
+        {
+          "tipo": "texto",
+          "texto": "Como a pressão exercida pela torre se compara com a pressão exercida pelo protótipo? Ou seja, qual é a razão entre as pressões (Pₜₒᵣᵣₑ)/(Pₘₒdₑₗₒ)?"
+        }
+      ],
+      "enunciado": "A Torre Eiffel, com seus 324 metros de altura, feita com treliças de ferro, pesava 7 300 toneladas quando terminou de ser construída em 1889. Um arquiteto resolve construir um protótipo dessa torre em escala 1:100, usando os mesmos materiais (cada dimensão linear em escala de 1:100 do monumento real). Considere que a torre real tenha uma massa Mₜₒᵣᵣₑ e exerça na fundação sobre a qual foi erguida uma pressão Pₜₒᵣᵣₑ. O modelo construído pelo arquiteto terá uma massa Mₘₒdₑₗₒ e exercerá uma pressão Pₘₒdₑₗₒ.\nComo a pressão exercida pela torre se compara com a pressão exercida pelo protótipo? Ou seja, qual é a razão entre as pressões (Pₜₒᵣᵣₑ)/(Pₘₒdₑₗₒ)?",
+      "revisar": []
+    },
+    "atualizado": "2026-12-08",
+    "nota": "Linhas do texto com subscrito (Mmodelo, Pmodelo) tinham virado imagem; passadas para texto com subscritos Unicode."
+  },
+  "2020-regular-D2-CD7-Q113": {
+    "campos": {
+      "blocos": [
+        {
+          "tipo": "texto",
+          "texto": "Nos desenhos animados, com frequência se vê um\npersonagem correndo na direção de um abismo, mas, ao\ninvés de cair, ele continua andando no vazio e só quando\npercebe que não há nada sob seus pés é que ele para\nde andar e cai verticalmente. No entanto, para observar\numa trajetória de queda num experimento real, pode-se\nlançar uma bolinha, com velocidade constante (V₀), sobre\na superfície de uma mesa e verificar o seu movimento de\nqueda até o chão.\nQual figura melhor representa a trajetória de queda da bolinha?"
+        }
+      ],
+      "enunciado": "Nos desenhos animados, com frequência se vê um personagem correndo na direção de um abismo, mas, ao invés de cair, ele continua andando no vazio e só quando percebe que não há nada sob seus pés é que ele para de andar e cai verticalmente. No entanto, para observar uma trajetória de queda num experimento real, pode-se lançar uma bolinha, com velocidade constante (V₀), sobre a superfície de uma mesa e verificar o seu movimento de queda até o chão.\nQual figura melhor representa a trajetória de queda da bolinha?",
+      "alternativas_imagem": {
+        "A": "data/enem/2020/img/blocos/regular_D2_CD7_Q113_altA_ed.png",
+        "B": "data/enem/2020/img/blocos/regular_D2_CD7_Q113_altB_ed.png",
+        "C": "data/enem/2020/img/blocos/regular_D2_CD7_Q113_altC_ed.png",
+        "D": "data/enem/2020/img/blocos/regular_D2_CD7_Q113_altD_ed.png",
+        "E": "data/enem/2020/img/blocos/regular_D2_CD7_Q113_altE_ed.png"
+      },
+      "revisar": []
+    },
+    "atualizado": "2026-12-08",
+    "nota": "Recortes das alternativas desalinhados (cada um trazia o vetor V0 da alternativa seguinte; o de A ficava num bloco solto); recortadas de novo."
+  },
+  "2020-regular-D2-CD7-Q116": {
+    "campos": {
+      "blocos": [
+        {
+          "tipo": "texto",
+          "texto": "Um estudante tem uma fonte de tensão com corrente\ncontínua que opera em tensão fixa de 12 V. Como\nprecisa alimentar equipamentos que operam em tensões\nmenores, ele emprega quatro resistores de 100 Ω para\nconstruir um divisor de tensão. Obtém-se este divisor\nassociando os resistores, como exibido na figura. Os\naparelhos podem ser ligados entre os pontos A, B, C, D e\nE, dependendo da tensão especificada."
+        },
+        {
+          "tipo": "figura",
+          "imagem": "data/enem/2020/img/blocos/regular_D2_CD7_Q116_f1_ed.png",
+          "motivo": "figura"
+        },
+        {
+          "tipo": "texto",
+          "texto": "Ele tem um equipamento que opera em 9,0 V com\numa resistência interna de 10 kΩ.\nEntre quais pontos do divisor de tensão esse equipamento\ndeve ser ligado para funcionar corretamente e qual será o\nvalor da intensidade da corrente nele estabelecida?"
+        }
+      ],
+      "enunciado": "Um estudante tem uma fonte de tensão com corrente contínua que opera em tensão fixa de 12 V. Como precisa alimentar equipamentos que operam em tensões menores, ele emprega quatro resistores de 100 Ω para construir um divisor de tensão. Obtém-se este divisor associando os resistores, como exibido na figura. Os aparelhos podem ser ligados entre os pontos A, B, C, D e E, dependendo da tensão especificada.\nEle tem um equipamento que opera em 9,0 V com uma resistência interna de 10 kΩ.\nEntre quais pontos do divisor de tensão esse equipamento deve ser ligado para funcionar corretamente e qual será o valor da intensidade da corrente nele estabelecida?",
+      "revisar": []
+    },
+    "atualizado": "2026-12-08",
+    "nota": "Rótulo \"Fonte CC\" da figura tinha ficado no texto; figura recortada de novo com o rótulo."
+  },
+  "2020-regular-D2-CD7-Q119": {
+    "campos": {
+      "blocos": [
+        {
+          "tipo": "texto",
+          "texto": "Pesquisadores coletaram amostras de água de um\nrio em pontos diferentes, distantes alguns quilômetros\num do outro. Ao longo do rio, há locais de águas limpas,\ncomo também locais que recebem descarga de esgoto\nde área urbana, e locais onde há decomposição ativa\ncom ausência de peixes. Os pesquisadores analisaram\ndois parâmetros: oxigênio dissolvido (OD) e demanda\nbioquímica de oxigênio (DBO) em cada ponto de coleta\nde água, obtendo o gráfico:"
+        },
+        {
+          "tipo": "figura",
+          "imagem": "data/enem/2020/img/blocos/regular_D2_CD7_Q119_f1.png",
+          "motivo": "figura"
+        },
+        {
+          "tipo": "texto",
+          "texto": "Valores limites permitidos para águas doces destinadas ao abastecimento para o consumo humano após tratamento convencional, segundo Resolução Conama n. 357/2005: OD ≥ 5 mg L⁻¹ e DBO ≤ 5 mg L⁻¹.\n\nO OD é proveniente da atmosfera e da fotossíntese\nque ocorre no curso-d’água e sua concentração é\nfunção das variáveis físicas, químicas e bioquímicas\nlocais. A DBO é a quantidade de oxigênio consumido\npor microrganismos em condições aeróbicas para\ndegradar uma determinada quantidade de matéria\norgânica, durante um período de tempo, numa\ntemperatura de incubação específica.\nDisponível em: www.programaaguaazul.rn.gov.br. Acesso em: 16 ago. 2014 (adaptado).\nQual ponto de amostragem da água do rio está mais\npróximo ao local em que o rio recebe despejo de esgoto?"
+        }
+      ],
+      "enunciado": "Pesquisadores coletaram amostras de água de um rio em pontos diferentes, distantes alguns quilômetros um do outro. Ao longo do rio, há locais de águas limpas, como também locais que recebem descarga de esgoto de área urbana, e locais onde há decomposição ativa com ausência de peixes. Os pesquisadores analisaram dois parâmetros: oxigênio dissolvido (OD) e demanda bioquímica de oxigênio (DBO) em cada ponto de coleta de água, obtendo o gráfico:\nValores limites permitidos para águas doces destinadas ao abastecimento para o consumo humano após tratamento convencional, segundo Resolução Conama n. 357/2005: OD ≥ 5 mg L⁻¹ e DBO ≤ 5 mg L⁻¹.\nO OD é proveniente da atmosfera e da fotossíntese que ocorre no curso-d’água e sua concentração é função das variáveis físicas, químicas e bioquímicas locais. A DBO é a quantidade de oxigênio consumido por microrganismos em condições aeróbicas para degradar uma determinada quantidade de matéria orgânica, durante um período de tempo, numa temperatura de incubação específica.\nDisponível em: www.programaaguaazul.rn.gov.br. Acesso em: 16 ago. 2014 (adaptado).\nQual ponto de amostragem da água do rio está mais próximo ao local em que o rio recebe despejo de esgoto?",
+      "revisar": []
+    },
+    "atualizado": "2026-12-08",
+    "nota": "Legenda do gráfico perdeu os expoentes (\"5 mg L\" em vez de \"5 mg L⁻¹\")."
+  },
+  "2020-regular-D2-CD7-Q121": {
+    "campos": {
+      "blocos": [
+        {
+          "tipo": "texto",
+          "texto": "Em uma aula sobre metabolismo energético,\nfoi apresentado um experimento clássico realizado\npor Engelmann. Um recipiente contendo bactérias\naeróbias e uma alga verde filamentosa foi submetido\nà iluminação de uma fonte de luz, representada\npelo microespectro. Após a explicação, um aluno\nesquematizou na lousa o resultado do referido\nexperimento."
+        },
+        {
+          "tipo": "figura",
+          "imagem": "data/enem/2020/img/blocos/regular_D2_CD7_Q121_f1_ed.png",
+          "motivo": "figura"
+        },
+        {
+          "tipo": "texto",
+          "texto": "Considerando a figura, a faixa do microespectro em que a\nalga possui maior taxa de realização fotossintética é a do:"
+        }
+      ],
+      "enunciado": "Em uma aula sobre metabolismo energético, foi apresentado um experimento clássico realizado por Engelmann. Um recipiente contendo bactérias aeróbias e uma alga verde filamentosa foi submetido à iluminação de uma fonte de luz, representada pelo microespectro. Após a explicação, um aluno esquematizou na lousa o resultado do referido experimento.\nConsiderando a figura, a faixa do microespectro em que a alga possui maior taxa de realização fotossintética é a do:",
+      "revisar": []
+    },
+    "atualizado": "2026-12-08",
+    "nota": "Figura cortada embaixo (faixas do espectro) e título \"Microespectro\" solto no texto; recortada de novo."
+  },
+  "2020-regular-D2-CD7-Q125": {
+    "campos": {
+      "blocos": [
+        {
+          "tipo": "texto",
+          "texto": "Uma população encontra-se em equilíbrio genético quanto ao sistema ABO, em que 25% dos indivíduos pertencem ao grupo O e 16%, ao grupo A homozigotos. Considerando que: p = frequência de Iᴬ; q = frequência de Iᴮ; e r = frequência de i, espera-se encontrar:"
+        },
+        {
+          "tipo": "figura",
+          "imagem": "data/enem/2020/img/blocos/regular_D2_CD7_Q125_f3.png",
+          "motivo": "figura"
+        },
+        {
+          "tipo": "texto",
+          "texto": "A porcentagem de doadores compatíveis para alguém do\ngrupo B nessa população deve ser de"
+        }
+      ],
+      "enunciado": "Uma população encontra-se em equilíbrio genético quanto ao sistema ABO, em que 25% dos indivíduos pertencem ao grupo O e 16%, ao grupo A homozigotos. Considerando que: p = frequência de Iᴬ; q = frequência de Iᴮ; e r = frequência de i, espera-se encontrar:\nA porcentagem de doadores compatíveis para alguém do grupo B nessa população deve ser de",
+      "revisar": []
+    },
+    "atualizado": "2026-12-08",
+    "nota": "Duas linhas do texto (com Iᴬ e Iᴮ) tinham virado imagens partidas; passadas para texto."
+  },
+  "2020-regular-D2-CD7-Q129": {
+    "campos": {
+      "blocos": [
+        {
+          "tipo": "texto",
+          "texto": "Em uma pesquisa estão sendo testados\ncinco quimioterápicos quanto à sua capacidade\nantitumoral. No entanto, para o tratamento de\npacientes, sabe-se que é necessário verificar também\no quanto cada composto agride células normais. Para o\nexperimento, partiu-se de cultivos de células tumorais\n(colunas escuras na figura) e células normais (colunas\nclaras) com o mesmo número de células iniciais.\nDois grupos-controle não receberam quimioterápicos:\ncontrole de células tumorais (CT) e de células normais\n(CN). As colunas I, II, III, IV e V correspondem aos\ngrupos tratados com os cinco compostos. O número de\ncélulas viáveis após os tratamentos está representado\npelas colunas."
+        },
+        {
+          "tipo": "figura",
+          "imagem": "data/enem/2020/img/blocos/regular_D2_CD7_Q129_f1_ed.png",
+          "motivo": "figura"
+        },
+        {
+          "tipo": "texto",
+          "texto": "Qual quimioterápico deve ser escolhido para tratamento\ndesse tipo de tumor?"
+        }
+      ],
+      "enunciado": "Em uma pesquisa estão sendo testados cinco quimioterápicos quanto à sua capacidade antitumoral. No entanto, para o tratamento de pacientes, sabe-se que é necessário verificar também o quanto cada composto agride células normais. Para o experimento, partiu-se de cultivos de células tumorais (colunas escuras na figura) e células normais (colunas claras) com o mesmo número de células iniciais.\nDois grupos-controle não receberam quimioterápicos: controle de células tumorais (CT) e de células normais (CN). As colunas I, II, III, IV e V correspondem aos grupos tratados com os cinco compostos. O número de células viáveis após os tratamentos está representado pelas colunas.\nQual quimioterápico deve ser escolhido para tratamento desse tipo de tumor?",
+      "revisar": []
+    },
+    "atualizado": "2026-12-08",
+    "nota": "Gráfico recortado sem os rótulos do eixo x (CT, I, II... viraram texto com setas); recortado de novo."
+  },
+  "2020-regular-D2-CD7-Q134": {
+    "campos": {
+      "blocos": [
+        {
+          "tipo": "texto",
+          "texto": "As moedas despertam o interesse de colecionadores,\nnumismatas e investidores há bastante tempo. Uma\nmoeda de 100% cobre, circulante no período do Brasil\nColônia, pode ser bastante valiosa. O elevado valor gera\na necessidade de realização de testes que validem a\nprocedência da moeda, bem como a veracidade de sua\ncomposição. Sabendo que a densidade do cobre metálico\né próxima de 9 g cm⁻³, um investidor negocia a aquisição\nde um lote de quatro moedas A, B, C e D fabricadas\nsupostamente de 100% cobre e massas 26 g, 27 g, 10 g\ne 36 g, respectivamente. Com o objetivo de testar a\ndensidade das moedas, foi realizado um procedimento\nem que elas foram sequencialmente inseridas em uma\nproveta contendo 5 mL de água, conforme esquematizado."
+        },
+        {
+          "tipo": "figura",
+          "imagem": "data/enem/2020/img/blocos/regular_D2_CD7_Q134_f1_ed.png",
+          "motivo": "figura"
+        },
+        {
+          "tipo": "texto",
+          "texto": "Com base nos dados obtidos, o investidor adquiriu as moedas"
+        }
+      ],
+      "enunciado": "As moedas despertam o interesse de colecionadores, numismatas e investidores há bastante tempo. Uma moeda de 100% cobre, circulante no período do Brasil Colônia, pode ser bastante valiosa. O elevado valor gera a necessidade de realização de testes que validem a procedência da moeda, bem como a veracidade de sua composição. Sabendo que a densidade do cobre metálico é próxima de 9 g cm⁻³, um investidor negocia a aquisição de um lote de quatro moedas A, B, C e D fabricadas supostamente de 100% cobre e massas 26 g, 27 g, 10 g e 36 g, respectivamente. Com o objetivo de testar a densidade das moedas, foi realizado um procedimento em que elas foram sequencialmente inseridas em uma proveta contendo 5 mL de água, conforme esquematizado.\nCom base nos dados obtidos, o investidor adquiriu as moedas",
+      "revisar": []
+    },
+    "atualizado": "2026-12-08",
+    "nota": "Rótulos \"Proveta\" do eixo x estavam fora do recorte (viraram texto); figura recortada de novo."
+  },
+  "2020-regular-D2-CD7-Q136": {
+    "campos": {
+      "blocos": [
+        {
+          "tipo": "texto",
+          "texto": "A fabricação da Bandeira Nacional deve obedecer ao\ndescrito na Lei n. 5.700, de 1º de setembro de 1971, que\ntrata dos Símbolos Nacionais. No artigo que se refere às\ndimensões da Bandeira, observa-se:\n\n“Para cálculos das dimensões, será tomada por base\na largura, dividindo-a em 14 (quatorze) partes iguais,\nsendo que cada uma das partes será considerada uma\nmedida ou módulo (M). Os demais requisitos dimensionais\nseguem o critério abaixo:\n\nI. Comprimento será de vinte módulos (20 M);\n\nII. A distância dos vértices do losango amarelo ao\nquadro externo será de um módulo e sete décimos\n(1,7 M);\n\nIII. O raio do círculo azul no meio do losango\namarelo será de três módulos e meio (3,5 M).”\nBRASIL. Lei n. 5.700, de 1º de setembro de 1971.Disponível em: www.planalto.gov.br.\nAcesso em: 15 set. 2015.\n\nA figura indica as cores da bandeira do Brasil e\nlocaliza o quadro externo a que se refere a Lei n. 5.700."
+        },
+        {
+          "tipo": "figura",
+          "imagem": "data/enem/2020/img/blocos/regular_D2_CD7_Q136_f1.png",
+          "motivo": "figura"
+        },
+        {
+          "tipo": "texto",
+          "texto": "Um torcedor, preparando-se para a Copa do Mundo\ne dispondo de cortes de tecidos verde (180 cm x 150 cm)\ne amarelo (o quanto baste), deseja confeccionar a maior\nBandeira Nacional possível a partir das medidas do tecido\nverde.\nQual a medida, em centímetro, do lado do menor\nquadrado de tecido azul que deverá ser comprado para\nconfecção do círculo da bandeira desejada?"
+        }
+      ],
+      "revisar": []
+    },
+    "atualizado": "2026-12-08",
+    "nota": "Linhas em branco no meio dos itens II e III da lei (quebra de parágrafo falsa)."
+  },
+  "2020-regular-D2-CD7-Q139": {
+    "campos": {
+      "blocos": [
+        {
+          "tipo": "texto",
+          "texto": "Os gráficos representam a produção de peças em\numa indústria e as horas trabalhadas dos funcionários\nno período de cinco dias. Em cada dia, o gerente\nde produção aplica uma metodologia diferente de\ntrabalho. Seu objetivo é avaliar a metodologia mais\neficiente para utilizá-la como modelo nos próximos\nperíodos. Sabe-se que, neste caso, quanto maior\nfor a razão entre o número de peças produzidas e o\nnúmero de horas trabalhadas, maior será a eficiência\nda metodologia."
+        },
+        {
+          "tipo": "figura",
+          "imagem": "data/enem/2020/img/blocos/regular_D2_CD7_Q139_f1_ed.png",
+          "motivo": "figura"
+        },
+        {
+          "tipo": "figura",
+          "imagem": "data/enem/2020/img/blocos/regular_D2_CD7_Q139_f2_ed.png",
+          "motivo": "figura"
+        },
+        {
+          "tipo": "texto",
+          "texto": "Em qual dia foi aplicada a metodologia mais eficiente?"
+        }
+      ],
+      "revisar": []
+    },
+    "atualizado": "2026-12-08",
+    "nota": "Título do segundo gráfico (\"Horas trabalhadas\") estava num recorte separado; gráficos recortados de novo, cada um com seu título."
+  },
+  "2020-regular-D2-CD7-Q147": {
+    "campos": {
+      "blocos": [
+        {
+          "tipo": "texto",
+          "texto": "Muitos modelos atuais de veículos possuem\ncomputador de bordo. Os computadores informam em\numa tela diversas variações de grandezas associadas\nao desempenho do carro, dentre elas o consumo médio\nde combustível. Um veículo, de um determinado modelo,\npode vir munido de um dos dois tipos de computadores\nde bordo:\n\n• Tipo A: informa a quantidade X de litro de\ncombustível gasto para percorrer 100 quilômetros;\n\n• Tipo B: informa a quantidade de quilômetro que\no veículo é capaz de percorrer com um litro de\ncombustível.\n\nUm veículo utiliza o computador do Tipo A, e ao final\nde uma viagem o condutor viu apresentada na tela a\ninformação “X/100”.\nCaso o seu veículo utilizasse o computador do Tipo B, o\nvalor informado na tela seria obtido pela operação"
+        }
+      ],
+      "alternativas_imagem": {
+        "A": "data/enem/2020/img/blocos/regular_D2_CD7_Q147_f1.png",
+        "B": "data/enem/2020/img/blocos/regular_D2_CD7_Q147_f2.png",
+        "C": "data/enem/2020/img/blocos/regular_D2_CD7_Q147_f3.png",
+        "D": "data/enem/2020/img/blocos/regular_D2_CD7_Q147_f4.png",
+        "E": "data/enem/2020/img/blocos/regular_D2_CD7_Q147_altE_ed.png"
+      },
+      "revisar": []
+    },
+    "atualizado": "2026-12-08",
+    "nota": "Recorte da alternativa E incluía o traço de fim de questão; linhas em branco falsas no meio dos itens Tipo A/Tipo B."
+  },
+  "2020-regular-D2-CD7-Q150": {
+    "campos": {
+      "blocos": [
+        {
+          "tipo": "texto",
+          "texto": "Enquanto um ser está vivo, a quantidade de carbono 14 nele existente não se altera. Quando ele morre, essa quantidade vai diminuindo. Sabe-se que a meia-vida do carbono 14 é de 5 730 anos, ou seja, num fóssil de um organismo que morreu há 5 730 anos haverá metade do carbono 14 que existia quando ele estava vivo. Assim, cientistas e arqueólogos usam a seguinte fórmula para saber a idade de um fóssil encontrado:"
+        },
+        {
+          "tipo": "figura",
+          "imagem": "data/enem/2020/img/blocos/regular_D2_CD7_Q150_f1_ed.png",
+          "motivo": "fórmula"
+        },
+        {
+          "tipo": "texto",
+          "texto": "em que t é o tempo, medido em ano, Q(t) é a quantidade de carbono 14 medida no instante t e Q₀ é a quantidade de carbono 14 no ser vivo correspondente.\n\nUm grupo de arqueólogos, numa de suas expedições, encontrou 5 fósseis de espécies conhecidas e mediram a quantidade de carbono 14 neles existente. Na tabela temos esses valores juntamente com a quantidade de carbono 14 nas referidas espécies vivas."
+        },
+        {
+          "tipo": "figura",
+          "imagem": "data/enem/2020/img/blocos/regular_D2_CD7_Q150_f2.png",
+          "motivo": "figura"
+        },
+        {
+          "tipo": "texto",
+          "texto": "O fóssil mais antigo encontrado nessa expedição foi"
+        }
+      ],
+      "enunciado": "Enquanto um ser está vivo, a quantidade de carbono 14 nele existente não se altera. Quando ele morre, essa quantidade vai diminuindo. Sabe-se que a meia-vida do carbono 14 é de 5 730 anos, ou seja, num fóssil de um organismo que morreu há 5 730 anos haverá metade do carbono 14 que existia quando ele estava vivo. Assim, cientistas e arqueólogos usam a seguinte fórmula para saber a idade de um fóssil encontrado: Q(t) = Q₀ · 2^(−t/5730),\nem que t é o tempo, medido em ano, Q(t) é a quantidade de carbono 14 medida no instante t e Q₀ é a quantidade de carbono 14 no ser vivo correspondente.\nUm grupo de arqueólogos, numa de suas expedições, encontrou 5 fósseis de espécies conhecidas e mediram a quantidade de carbono 14 neles existente. Na tabela temos esses valores juntamente com a quantidade de carbono 14 nas referidas espécies vivas.\nO fóssil mais antigo encontrado nessa expedição foi",
+      "revisar": []
+    },
+    "atualizado": "2026-12-08",
+    "nota": "Duas linhas de texto tinham entrado no recorte da fórmula; fórmula recortada sozinha e texto completo."
+  },
+  "2020-regular-D2-CD7-Q148": {
+    "campos": {
+      "blocos": [
+        {
+          "tipo": "texto",
+          "texto": "A Pesquisa Nacional por Amostra de Domicílios\n(Pnad) é uma pesquisa feita anualmente pelo IBGE,\nexceto nos anos em que há Censo. Em um ano, foram\nentrevistados 363 mil jovens para fazer um levantamento\nsobre suas atividades profissionais e/ou acadêmicas. Os\nresultados da pesquisa estão indicados no gráfico."
+        },
+        {
+          "tipo": "figura",
+          "imagem": "data/enem/2020/img/blocos/regular_D2_CD7_Q148_f1_ed.png",
+          "motivo": "figura"
+        },
+        {
+          "tipo": "texto",
+          "texto": "Disponível em: http://noticias.uol.com.br. Acesso em: 20 ago. 2014.\nDe acordo com as informações dadas, o número de\njovens entrevistados que trabalha é"
+        }
+      ],
+      "enunciado": "A Pesquisa Nacional por Amostra de Domicílios (Pnad) é uma pesquisa feita anualmente pelo IBGE, exceto nos anos em que há Censo. Em um ano, foram entrevistados 363 mil jovens para fazer um levantamento sobre suas atividades profissionais e/ou acadêmicas. Os resultados da pesquisa estão indicados no gráfico.\nDisponível em: http://noticias.uol.com.br. Acesso em: 20 ago. 2014.\nDe acordo com as informações dadas, o número de jovens entrevistados que trabalha é",
+      "revisar": []
+    },
+    "atualizado": "2026-12-08",
+    "nota": "Título do gráfico estava fora do recorte (no texto); recortado de novo com o título."
+  },
+  "2020-regular-D2-CD7-Q149": {
+    "campos": {
+      "blocos": [
+        {
+          "tipo": "texto",
+          "texto": "A Lei de Zipf, batizada com o nome do linguista\namericano George Zipf, é uma lei empírica que\nrelaciona a frequência (f) de uma palavra em um\ndado texto com o seu ranking (r). Ela é dada por"
+        },
+        {
+          "tipo": "figura",
+          "imagem": "data/enem/2020/img/blocos/regular_D2_CD7_Q149_f1.png",
+          "motivo": "figura"
+        },
+        {
+          "tipo": "texto",
+          "texto": "O ranking da palavra é a sua posição ao ordenar as\npalavras por ordem de frequência. Ou seja, r = 1 para a\npalavra mais frequente, r = 2 para a segunda palavra mais\nfrequente e assim sucessivamente. A e B são constantes\npositivas.\nDiponível em: http://klein.sbm.org.br. Acesso em: 12 ago. 2020 (adatpado).\n\nCom base nos valores de X = log (r) e Y = log (f), é\npossível estimar valores para A e B.\nNo caso hipotético em que a lei é verificada exatamente,\na relação entre Y e X é"
+        }
+      ],
+      "enunciado": "A Lei de Zipf, batizada com o nome do linguista americano George Zipf, é uma lei empírica que relaciona a frequência (f) de uma palavra em um dado texto com o seu ranking (r). Ela é dada por f = A/r^B.\nO ranking da palavra é a sua posição ao ordenar as palavras por ordem de frequência. Ou seja, r = 1 para a palavra mais frequente, r = 2 para a segunda palavra mais frequente e assim sucessivamente. A e B são constantes positivas.\nDiponível em: http://klein.sbm.org.br. Acesso em: 12 ago. 2020 (adatpado).\nCom base nos valores de X = log (r) e Y = log (f), é possível estimar valores para A e B.\nNo caso hipotético em que a lei é verificada exatamente, a relação entre Y e X é",
+      "revisar": []
+    },
+    "atualizado": "2026-12-08",
+    "nota": "Texto com \"palavr=a\" (sinal de igual da fórmula vazou para o texto)."
+  },
+  "2020-regular-D2-CD7-Q152": {
+    "campos": {
+      "blocos": [
+        {
+          "tipo": "texto",
+          "texto": "Um processo de aeração, que consiste na introdução\nde ar num líquido, acontece do seguinte modo: uma\nbomba B retira o líquido de um tanque T1 e o faz passar\npelo aerador A1, que aumenta o volume do líquido em\n15%, e em seguida pelo aerador A2, ganhando novo\naumento de volume de 10%. Ao final, ele fica armazenado\nnum tanque T2, de acordo com a figura."
+        },
+        {
+          "tipo": "figura",
+          "imagem": "data/enem/2020/img/blocos/regular_D2_CD7_Q152_f1.png",
+          "motivo": "figura"
+        },
+        {
+          "tipo": "texto",
+          "texto": "Os tanques T1 e T2 são prismas retos de bases retangulares, sendo que a base de T1 tem comprimento c e largura L, e a base de T2 tem comprimento c/2 e largura 2L.\nPara finalizar o processo de aeração sem\nderramamento do líquido em T2, o responsável deve\nsaber a relação entre a altura da coluna de líquido que já\nsaiu de T1, denotada por x, e a altura da coluna de líquido\nque chegou a T2, denotada por y.\nDisponível em: www.dec.ufcg.edu.br. Acesso em: 21 abr. 2015.\nA equação que relaciona as medidas das alturas y e x é\ndada por"
+        }
+      ],
+      "enunciado": "Um processo de aeração, que consiste na introdução de ar num líquido, acontece do seguinte modo: uma bomba B retira o líquido de um tanque T1 e o faz passar pelo aerador A1, que aumenta o volume do líquido em 15%, e em seguida pelo aerador A2, ganhando novo aumento de volume de 10%. Ao final, ele fica armazenado num tanque T2, de acordo com a figura.\nOs tanques T1 e T2 são prismas retos de bases retangulares, sendo que a base de T1 tem comprimento c e largura L, e a base de T2 tem comprimento c/2 e largura 2L.\nPara finalizar o processo de aeração sem derramamento do líquido em T2, o responsável deve saber a relação entre a altura da coluna de líquido que já saiu de T1, denotada por x, e a altura da coluna de líquido que chegou a T2, denotada por y.\nDisponível em: www.dec.ufcg.edu.br. Acesso em: 21 abr. 2015.\nA equação que relaciona as medidas das alturas y e x é dada por",
+      "revisar": []
+    },
+    "atualizado": "2026-12-08",
+    "nota": "Linha com a fração c/2 tinha virado imagem; texto refeito (e \"denotada por X\" corrigido para x)."
+  },
+  "2020-regular-D2-CD7-Q154": {
+    "campos": {
+      "alternativas": {
+        "A": "1,0 × 10⁻¹",
+        "B": "1,0 × 10⁻³",
+        "C": "1,0 × 10⁻⁴",
+        "D": "1,0 × 10⁻⁶",
+        "E": "1,0 × 10⁻⁷"
+      },
+      "revisar": []
+    },
+    "atualizado": "2026-12-08",
+    "nota": "Espaço indevido entre o sinal e o expoente (10⁻ ¹)."
+  },
+  "2020-regular-D2-CD7-Q155": {
+    "campos": {
+      "blocos": [
+        {
+          "tipo": "texto",
+          "texto": "O artista gráfico holandês Maurits Cornelius Escher\ncriou belíssimas obras nas quais as imagens se repetiam,\ncom diferentes tamanhos, induzindo ao raciocínio de\nrepetição infinita das imagens. Inspirado por ele, um artista\nfez um rascunho de uma obra na qual propunha a ideia\nde construção de uma sequência de infinitos quadrados,\ncada vez menores, uns sob os outros, conforme indicado\nna figura."
+        },
+        {
+          "tipo": "figura",
+          "imagem": "data/enem/2020/img/blocos/regular_D2_CD7_Q155_f1_ed.png",
+          "motivo": "figura"
+        },
+        {
+          "tipo": "texto",
+          "texto": "O quadrado PRST, com lado de medida 1, é o ponto\nde partida. O segundo quadrado é construído sob ele\ntomando-se o ponto médio da base do quadrado anterior\ne criando-se um novo quadrado, cujo lado corresponde\nà metade dessa base. Essa sequência de construção se\nrepete recursivamente.\nQual é a medida do lado do centésimo quadrado\nconstruído de acordo com esse padrão?"
+        }
+      ],
+      "revisar": []
+    },
+    "atualizado": "2026-12-08",
+    "nota": "Figura cortada embaixo (reticências da sequência incompletas); recortada de novo."
+  },
+  "2020-regular-D2-CD7-Q156": {
+    "campos": {
+      "blocos": [
+        {
+          "tipo": "texto",
+          "texto": "O gerente de uma loja de cosméticos colocou à venda\ncinco diferentes tipos de perfume, tendo em estoque na\nloja as mesmas quantidades de cada um deles. O setor\nde controle de estoque encaminhou ao gerente registros\ngráficos descrevendo os preços unitários de cada\nperfume, em real, e a quantidade vendida de cada um\ndeles, em percentual, ocorrida no mês de novembro."
+        },
+        {
+          "tipo": "figura",
+          "imagem": "data/enem/2020/img/blocos/regular_D2_CD7_Q156_f1_ed.png",
+          "motivo": "figura"
+        },
+        {
+          "tipo": "figura",
+          "imagem": "data/enem/2020/img/blocos/regular_D2_CD7_Q156_f2_ed.png",
+          "motivo": "figura"
+        },
+        {
+          "tipo": "texto",
+          "texto": "Dados a chegada do final de ano e o aumento das\nvendas, a gerência pretende aumentar a quantidade\nestocada do perfume do tipo que gerou a maior\narrecadação em espécie, em real, no mês de novembro.\nNessas condições, qual o tipo de perfume que deverá ter\nmaior reposição no estoque?"
+        }
+      ],
+      "enunciado": "O gerente de uma loja de cosméticos colocou à venda cinco diferentes tipos de perfume, tendo em estoque na loja as mesmas quantidades de cada um deles. O setor de controle de estoque encaminhou ao gerente registros gráficos descrevendo os preços unitários de cada perfume, em real, e a quantidade vendida de cada um deles, em percentual, ocorrida no mês de novembro.\nDados a chegada do final de ano e o aumento das vendas, a gerência pretende aumentar a quantidade estocada do perfume do tipo que gerou a maior arrecadação em espécie, em real, no mês de novembro.\nNessas condições, qual o tipo de perfume que deverá ter maior reposição no estoque?",
+      "revisar": []
+    },
+    "atualizado": "2026-12-08",
+    "nota": "Gráficos partidos: títulos e o rótulo \"Perfume IV 29%\" da pizza tinham virado texto e a pizza estava cortada; os dois gráficos recortados de novo inteiros."
+  },
+  "2020-regular-D2-CD7-Q157": {
+    "campos": {
+      "alternativas": {
+        "A": "1/5",
+        "B": "1/45",
+        "C": "1/50",
+        "D": "1/90",
+        "E": "1/100"
+      },
+      "alternativas_imagem": {},
+      "revisar": []
+    },
+    "atualizado": "2026-12-08",
+    "nota": "Recortes das alternativas (frações) traziam pedaços da alternativa seguinte; frações simples passadas para texto."
+  },
+  "2020-regular-D2-CD7-Q161": {
+    "campos": {
+      "alternativas": {
+        "A": "R/2",
+        "B": "2R",
+        "C": "4R",
+        "D": "5R",
+        "E": "16R"
+      },
+      "alternativas_imagem": {},
+      "revisar": []
+    },
+    "atualizado": "2026-12-08",
+    "nota": "Alternativas eram imagens desalinhadas (cada uma com pedaço da seguinte); expressões simples passadas para texto."
+  },
+  "2020-regular-D2-CD7-Q166": {
+    "campos": {
+      "alternativas_imagem": {
+        "A": "data/enem/2020/img/blocos/regular_D2_CD7_Q166_f2.png",
+        "B": "data/enem/2020/img/blocos/regular_D2_CD7_Q166_f3.png",
+        "C": "data/enem/2020/img/blocos/regular_D2_CD7_Q166_f4.png",
+        "D": "data/enem/2020/img/blocos/regular_D2_CD7_Q166_altD_ed.png",
+        "E": "data/enem/2020/img/blocos/regular_D2_CD7_Q166_f6.png"
+      },
+      "revisar": []
+    },
+    "atualizado": "2026-12-08",
+    "nota": "Recorte da alternativa D cortava o rótulo \"altura\" do eixo; recortada de novo."
+  },
+  "2020-regular-D2-CD7-Q167": {
+    "campos": {
+      "blocos": [
+        {
+          "tipo": "texto",
+          "texto": "O quadro representa os gastos mensais, em real,\nde uma família com internet, mensalidade escolar e\nmesada do filho."
+        },
+        {
+          "tipo": "figura",
+          "imagem": "data/enem/2020/img/blocos/regular_D2_CD7_Q167_f1_ed.png",
+          "motivo": "figura"
+        },
+        {
+          "tipo": "texto",
+          "texto": "No início do ano, a internet e a mensalidade escolar tiveram acréscimos, respectivamente, de 20% e 10%.\nNecessitando manter o valor da despesa mensal total\ncom os itens citados, a família reduzirá a mesada do filho.\nQual será a porcentagem da redução da mesada?"
+        }
+      ],
+      "enunciado": "O quadro representa os gastos mensais, em real, de uma família com internet, mensalidade escolar e mesada do filho.\nNo início do ano, a internet e a mensalidade escolar tiveram acréscimos, respectivamente, de 20% e 10%.\nNecessitando manter o valor da despesa mensal total com os itens citados, a família reduzirá a mesada do filho.\nQual será a porcentagem da redução da mesada?",
+      "revisar": []
+    },
+    "atualizado": "2026-12-08",
+    "nota": "Primeira linha do parágrafo após o quadro estava dentro do recorte da tabela; tabela recortada de novo e linha passada para o texto."
+  },
+  "2020-regular-D2-CD7-Q173": {
+    "campos": {
+      "blocos": [
+        {
+          "tipo": "texto",
+          "texto": "Pergolado é o nome que se dá a um tipo de cobertura projetada por arquitetos, comumente em praças e jardins, para criar um ambiente para pessoas ou plantas, no qual há uma quebra da quantidade de luz, dependendo da posição do sol. É feito como um estrado de vigas iguais, postas paralelas e perfeitamente em fila, como ilustra a figura."
+        },
+        {
+          "tipo": "figura",
+          "imagem": "data/enem/2020/img/blocos/regular_D2_CD7_Q173_f1_ed.png",
+          "motivo": "figura"
+        },
+        {
+          "tipo": "texto",
+          "texto": "Um arquiteto projeta um pergolado com vãos de\n30 cm de distância entre suas vigas, de modo que, no\nsolstício de verão, a trajetória do sol durante o dia seja\nrealizada num plano perpendicular à direção das vigas,\ne que o sol da tarde, no momento em que seus raios\nfizerem 30° com a posição a pino, gere a metade da luz\nque passa no pergolado ao meio-dia.\nPara atender à proposta do projeto elaborado pelo\narquiteto, as vigas do pergolado devem ser construídas\nde maneira que a altura, em centímetro, seja a mais\npróxima possível de"
+        }
+      ],
+      "enunciado": "Pergolado é o nome que se dá a um tipo de cobertura projetada por arquitetos, comumente em praças e jardins, para criar um ambiente para pessoas ou plantas, no qual há uma quebra da quantidade de luz, dependendo da posição do sol. É feito como um estrado de vigas iguais, postas paralelas e perfeitamente em fila, como ilustra a figura.\nUm arquiteto projeta um pergolado com vãos de 30 cm de distância entre suas vigas, de modo que, no solstício de verão, a trajetória do sol durante o dia seja realizada num plano perpendicular à direção das vigas, e que o sol da tarde, no momento em que seus raios fizerem 30° com a posição a pino, gere a metade da luz que passa no pergolado ao meio-dia.\nPara atender à proposta do projeto elaborado pelo arquiteto, as vigas do pergolado devem ser construídas de maneira que a altura, em centímetro, seja a mais próxima possível de",
+      "revisar": []
+    },
+    "atualizado": "2026-12-08",
+    "nota": "Primeiro parágrafo do texto estava dentro do recorte da figura (texto virou imagem); separado."
+  },
+  "2020-regular-D2-CD7-Q174": {
+    "campos": {
+      "blocos": [
+        {
+          "tipo": "texto",
+          "texto": "O fenômeno das manifestações populares de massa traz à discussão como estimar o número de pessoas\npresentes nesse tipo de evento. Uma metodologia usada é: no momento do ápice do evento, é feita uma foto aérea\nda via pública principal na área ocupada, bem como das vias afluentes que apresentem aglomerações de pessoas\nque acessam a via principal. A foto é sobreposta por um mapa virtual das vias, ambos na mesma escala, fazendo-se\num esboço geométrico da situação. Em seguida, subdivide-se o espaço total em trechos, quantificando a densidade,\nda seguinte forma:\n• 4 pessoas por metro quadrado, se elas estiverem andando em uma mesma direção;\n• 5 pessoas por metro quadrado, se elas estiverem se movimentando sem deixar o local;\n• 6 pessoas por metro quadrado, se elas estiverem paradas.\n\nÉ feito, então, o cálculo do total de pessoas, considerando os diversos trechos, e desconta-se daí 1 000 pessoas\npara cada carro de som fotografado.\n\nCom essa metodologia, procederam-se aos cálculos para estimar o número de participantes na manifestação cujo\nesboço geométrico é dado na figura. Há três trechos na via principal: MN, NO e OP, e um trecho numa via afluente\nda principal: QR."
+        },
+        {
+          "tipo": "figura",
+          "imagem": "data/enem/2020/img/blocos/regular_D2_CD7_Q174_f1_ed.png",
+          "motivo": "figura"
+        },
+        {
+          "tipo": "texto",
+          "texto": "Obs.: a figura não está em escala (considere as medidas dadas).\n\nSegundo a metodologia descrita, o número estimado de pessoas presentes a essa manifestação foi igual a"
+        }
+      ],
+      "enunciado": "O fenômeno das manifestações populares de massa traz à discussão como estimar o número de pessoas presentes nesse tipo de evento. Uma metodologia usada é: no momento do ápice do evento, é feita uma foto aérea da via pública principal na área ocupada, bem como das vias afluentes que apresentem aglomerações de pessoas que acessam a via principal. A foto é sobreposta por um mapa virtual das vias, ambos na mesma escala, fazendo-se um esboço geométrico da situação. Em seguida, subdivide-se o espaço total em trechos, quantificando a densidade, da seguinte forma: • 4 pessoas por metro quadrado, se elas estiverem andando em uma mesma direção; • 5 pessoas por metro quadrado, se elas estiverem se movimentando sem deixar o local; • 6 pessoas por metro quadrado, se elas estiverem paradas.\nÉ feito, então, o cálculo do total de pessoas, considerando os diversos trechos, e desconta-se daí 1 000 pessoas para cada carro de som fotografado.\nCom essa metodologia, procederam-se aos cálculos para estimar o número de participantes na manifestação cujo esboço geométrico é dado na figura. Há três trechos na via principal: MN, NO e OP, e um trecho numa via afluente da principal: QR.\nObs.: a figura não está em escala (considere as medidas dadas).\nSegundo a metodologia descrita, o número estimado de pessoas presentes a essa manifestação foi igual a",
+      "revisar": []
+    },
+    "atualizado": "2026-12-08",
+    "nota": "Cota \"30 m\" do topo da figura tinha ficado no texto e a figura estava cortada em cima; recortada de novo."
+  },
+  "2020-regular-D2-CD7-Q175": {
+    "campos": {
+      "blocos": [
+        {
+          "tipo": "texto",
+          "texto": "Um administrador resolve estudar o lucro de sua empresa e, para isso, traça o gráfico da receita e do custo de\nprodução de seus itens, em real, em função da quantidade de itens produzidos."
+        },
+        {
+          "tipo": "figura",
+          "imagem": "data/enem/2020/img/blocos/regular_D2_CD7_Q175_f1.png",
+          "motivo": "figura"
+        },
+        {
+          "tipo": "texto",
+          "texto": "O lucro é determinado pela diferença: Receita – Custo.\nO gráfico que representa o lucro dessa empresa, em função da quantidade de itens produzidos, é"
+        }
+      ],
+      "enunciado": "Um administrador resolve estudar o lucro de sua empresa e, para isso, traça o gráfico da receita e do custo de produção de seus itens, em real, em função da quantidade de itens produzidos.\nO lucro é determinado pela diferença: Receita – Custo.\nO gráfico que representa o lucro dessa empresa, em função da quantidade de itens produzidos, é",
+      "alternativas_imagem": {
+        "A": "data/enem/2020/img/blocos/regular_D2_CD7_Q175_altA_ed.png",
+        "B": "data/enem/2020/img/blocos/regular_D2_CD7_Q175_altB_ed.png",
+        "C": "data/enem/2020/img/blocos/regular_D2_CD7_Q175_altC_ed.png",
+        "D": "data/enem/2020/img/blocos/regular_D2_CD7_Q175_altD_ed.png",
+        "E": "data/enem/2020/img/blocos/regular_D2_CD7_Q175_altE_ed.png"
+      },
+      "revisar": []
+    },
+    "atualizado": "2026-12-08",
+    "nota": "Alternativas em grade com recortes desalinhados (rótulo R$ do gráfico seguinte no fim de cada um, topo cortado); recortadas de novo. \"R$\" solto removido do texto."
+  },
+  "2020-regular-D1-CD1-Q014": {
+    "campos": {
+      "blocos": [
+        {
+          "tipo": "texto",
+          "texto": "TEXTO I"
+        },
+        {
+          "tipo": "figura",
+          "imagem": "data/enem/2020/img/blocos/regular_D1_CD1_Q014_f1_ed.png",
+          "motivo": "figura"
+        },
+        {
+          "tipo": "texto",
+          "texto": "HIRST, D. Mother and Child. Bezerro dividido em duas partes: 1029 x\n1689 x 625mm, 1993 (detalhe). Vidro, aço pintado, silicone, acrílico,\nmonofilamento, aço inoxidável, bezerro e solução de formaldeído.\nTEXTO II\n\nO grupo Jovens Artistas Britânicos (YABs), que surgiu\nno final da década de 1980, possui obras diversificadas\nque incluem fotografias, instalações, pinturas e carcaças\ndesmembradas. O trabalho desses artistas chamou\na atenção no final do período da recessão, por utilizar\nmateriais incomuns, como esterco de elefantes, sangue\ne legumes, o que expressava os detritos da vida e uma\natmosfera de niilismo, temperada por um humor mordaz.\nDisponível em: http://damienhirst.com. Acesso em: 15 jul. 2015.\nFARTHING, S. Tudo sobre arte. Rio de Janeiro: Sextante, 2011 (adaptado).\nA provocação desse grupo gera um debate em torno da\nobra de arte pelo(a)"
+        }
+      ],
+      "enunciado": "TEXTO I\nHIRST, D. Mother and Child. Bezerro dividido em duas partes: 1029 x 1689 x 625mm, 1993 (detalhe). Vidro, aço pintado, silicone, acrílico, monofilamento, aço inoxidável, bezerro e solução de formaldeído.\nTEXTO II\nO grupo Jovens Artistas Britânicos (YABs), que surgiu no final da década de 1980, possui obras diversificadas que incluem fotografias, instalações, pinturas e carcaças desmembradas. O trabalho desses artistas chamou a atenção no final do período da recessão, por utilizar materiais incomuns, como esterco de elefantes, sangue e legumes, o que expressava os detritos da vida e uma atmosfera de niilismo, temperada por um humor mordaz.\nDisponível em: http://damienhirst.com. Acesso em: 15 jul. 2015.\nFARTHING, S. Tudo sobre arte. Rio de Janeiro: Sextante, 2011 (adaptado).\nA provocação desse grupo gera um debate em torno da obra de arte pelo(a)",
+      "revisar": []
+    },
+    "atualizado": "2026-12-08",
+    "nota": "Rótulo \"TEXTO I\" estava dentro do recorte da figura; separado em texto."
+  },
+  "2020-regular-D1-CD1-Q026": {
+    "campos": {
+      "blocos": [
+        {
+          "tipo": "figura",
+          "imagem": "data/enem/2020/img/blocos/regular_D1_CD1_Q026_f1_ed.png",
+          "motivo": "figura"
+        },
+        {
+          "tipo": "texto",
+          "texto": "Disponível em: www.iotforall.com. Acesso em: 22 jun. 2018.\nA realidade virtual é uma tecnologia de informação que,\nconforme sugere a imagem, tem como uma de suas\nprincipais funções"
+        }
+      ],
+      "enunciado": "Disponível em: www.iotforall.com. Acesso em: 22 jun. 2018.\nA realidade virtual é uma tecnologia de informação que, conforme sugere a imagem, tem como uma de suas principais funções",
+      "revisar": []
+    },
+    "atualizado": "2026-12-08",
+    "nota": "Linha da fonte (\"Disponível em...\") estava dentro do recorte da imagem; passada para o texto."
+  },
+  "2020-regular-D2-CD7-Q096": {
+    "campos": {
+      "enunciado": "A sacarase (ou invertase) é uma enzima que atua no intestino humano hidrolisando o dissacarídeo sacarose nos monossacarídeos glicose e frutose. Em um estudo cinético da reação de hidrólise da sacarose (C₁₂H₂₂O₁₁), foram dissolvidos 171 g de sacarose em 500 mL de água. Observou-se que, a cada 100 minutos de reação, a concentração de sacarose foi reduzida à metade, qualquer que fosse o momento escolhido como tempo inicial. As massas molares dos elementos H, C e O são iguais a 1, 12 e 16 g mol⁻¹, respectivamente.\nQual é a concentração de sacarose depois de 400 minutos do início da reação de hidrólise?"
+    },
+    "atualizado": "2026-12-08",
+    "nota": "Campo enunciado tinha índices soltos em outra linha (\"C H O ) / 12 22 11\"); refeito a partir dos blocos, que estavam corretos."
+  },
+  "2020-regular-D2-CD7-Q120": {
+    "campos": {
+      "enunciado": "O crescimento da frota de veículos em circulação no mundo tem levado à busca e desenvolvimento de tecnologias que permitam minimizar emissões de poluentes atmosféricos. O uso de veículos elétricos é uma das propostas mais propagandeadas por serem de emissão zero. Podemos comparar a emissão de carbono na forma de CO₂ (massa molar igual a 44 g mol⁻¹) para os dois tipos de carros (a combustão e elétrico). Considere que os veículos tradicionais a combustão, movidos a etanol (massa molar igual a 46 g mol⁻¹), emitem uma média de 2,6 mol de CO₂ por quilômetro rodado, e os elétricos emitem o equivalente a 0,45 mol de CO₂ por quilômetro rodado (considerando as emissões na geração e transmissão da eletricidade). A reação de combustão do etanol pode ser representada pela equação química:\nC₂H₅OH (l) + 3 O₂ (g) → 2 CO₂ (g) + 3 H₂O (g)\nForam analisadas as emissões de CO₂ envolvidas em dois veículos, um movido a etanol e outro elétrico, em um mesmo trajeto de 1 000 km.\nCHIARADIA, C. A. Estudo da viabilidade da implantação de frotas de veículos elétricos e híbridos elétricos no atual cenário econômico, político, energético e ambiental brasileiro.\nGuaratinguetá: Unesp, 2015 (adaptado).\nA quantidade equivalente de etanol economizada, em quilograma, com o uso do veículo elétrico nesse trajeto, é mais próxima de"
+    },
+    "atualizado": "2026-12-08",
+    "nota": "Campo enunciado tinha índices soltos em outra linha (\"CO (...)\" / \"2\", \"C H OH\" / \"2 5\"); refeito a partir dos blocos, que estavam corretos."
   }
 }
