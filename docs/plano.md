@@ -143,14 +143,14 @@ azul; 370 questões, 370 fichas). Página versão 56.
 - Fichas: 4 subagentes + revisão em Python do 2º dia (3 erros de
   explicação corrigidos, ~19 origens de distratores achadas) + conferência
   por script do 1º dia e amostra lida.
-- **Pendente:** a cota de buscas acabou: 76 fichas sem link de resolução
-  (regular D1: Q62-67, 69, 71-73, 75, 79, 82, 83, 86-89; reaplicação D1:
-  Q56-90; reaplicação D2: 23 de Q141-180). Resolvidas por dois caminhos.
-  Completar com busca numa próxima rodada.
+- Links completados (página versão 57): das 76 fichas sem resolução
+  publicada, 75 ganharam link (Descomplica, Plataforma Assaad, Projeto
+  Agatha; Q149 reaplicação D2 com Estratégia). Só a reaplicação D1 Q87
+  (Leo Waibel) segue sem resolução publicada encontrada.
 - Defeitos recorrentes ainda no código (vistos em 2019): linha com fração/
   fórmula vira figura; linhas em branco espúrias em poemas e listas;
   rótulos na borda da figura caem no texto.
-- Próximo: 2018.
+- Próximo: 2018 (importado; perfis de página 2018a/2018b; revisão em andamento).
 
 ## 5. Manutenção e pendências técnicas
 - **Botões da página:** testar de ponta a ponta. Abrir a página publicada
