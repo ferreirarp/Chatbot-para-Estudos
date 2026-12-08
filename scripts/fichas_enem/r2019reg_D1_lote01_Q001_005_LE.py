@@ -1,0 +1,186 @@
+#!/usr/bin/env python3
+"""ENEM 2019, aplicação regular, 1º dia (caderno 1, azul): fichas das questões 1 a 5 (inglês e espanhol)."""
+from base import cl, mc, rec, recp, salvar
+from r2019reg_D1_fontes import PROVA, fontes, inep, registrar
+
+registrar()
+ING, ESP = "Língua Inglesa", "Língua Espanhola"
+LE = "Língua estrangeira: leitura e gramática (complemento)"
+LIT = "Estudo do texto literário"
+ARG = "Estudo do texto argumentativo, seus gêneros e recursos linguísticos"
+TXT = "Estudo do texto"
+
+F = {
+    "1-ingles": mc(
+        "O texto \"5 Ways Pets Can Improve Your Health\" (5 jeitos de os animais de estimação melhorarem sua saúde), do site WebMD, lista benefícios de ter um pet: menos alergia e asma nas crianças, ajuda para conhecer pessoas, exercício e companhia para idosos, mais serotonina e dopamina, maior sobrevida após infarto. A autora usa expressões como *research* (pesquisa), *a growing number of studies* (um número crescente de estudos) e *several studies* (vários estudos).\n\nA pergunta: com que objetivo ela usa essas expressões?",
+        "Citar pesquisas é um **argumento de autoridade**: dá credibilidade ao que se diz. A autora quer que o leitor acredite que ter um pet faz bem à saúde, ou seja, quer **convencer sobre os benefícios** dos animais de estimação. Resposta **B**.",
+        {"A": "O texto fala em **menor risco** de alergia e asma (prevenção), não em cura de doenças.",
+         "C": "As relações amorosas (*Date Magnets*) são só um dos cinco tópicos; as pesquisas servem ao texto inteiro.",
+         "D": "O texto diz que quem tem pet **sobrevive mais** depois de um infarto, não que o pet previne o ataque cardíaco.",
+         "E": "Os idosos também são só um tópico, e o texto não ensina \"como\" eles devem se relacionar com os animais."},
+        "Quando um texto cita pesquisas e estudos, pergunte: **para que** o autor faz isso? Quase sempre é para dar força (credibilidade) a uma tese.",
+        [rec("desc1i", "correta", "Descomplica"), rec("ass1i", "E", "Plataforma Assaad")],
+        [cl(ING, ARG, "formas de apresentação de diferentes pontos de vista", "Citação de pesquisas como argumento de autoridade"),
+         cl(ING, LE, "Compreensão global do texto", "Benefícios dos animais de estimação para a saúde")],
+        "**Objetivo:** reconhecer a função argumentativa da referência a pesquisas num texto de divulgação.\n\n**O que facilita:** o título já anuncia benefícios para a saúde.\n\n**O que dificulta:** A, C, D e E retomam tópicos reais do texto; o aluno precisa ver que a pergunta é sobre o **propósito geral** das citações, não sobre um tópico isolado. A alternativa D ainda troca \"sobreviver mais após o infarto\" por \"prevenir o infarto\"."
+        + inep("1i"),
+        "Peça que a turma sublinhe no texto todas as expressões que remetem a estudos e discuta: o texto ficaria tão convincente sem elas?",
+        "Sites e perfis de saúde nas redes sociais usam muito a expressão \"estudos mostram\"; vale discutir como checar se o estudo existe.",
+        recp("desc1i", "ass1i"),
+        fontes("1i")),
+    "2-ingles": mc(
+        "Carta do leitor James M. Rippe ao jornal *The Washington Times* (2013), intitulada \"Sugar fear-mongering unhelpful\" (espalhar medo do açúcar não ajuda). Ele responde a um artigo que chamou xarope de milho e outros açúcares industrializados de \"veneno\". Segundo Rippe, a obesidade vem do **excesso de calorias** somado ao sedentarismo; das 458 calorias diárias a mais consumidas pelos americanos entre 1970 e 2010, só 34 vieram do açúcar adicionado. Ele conclui: \"We need to continue to study the obesity epidemic\" (precisamos continuar estudando a epidemia de obesidade), em vez de demonizar um único ingrediente.\n\nA pergunta: ao abordar a obesidade, o que o autor faz?",
+        "A frase final é explícita: é preciso **continuar estudando** a epidemia de obesidade para ver o que mais pode ser feito. O autor **indica a necessidade de mais pesquisas sobre o assunto**. Resposta **D**.",
+        {"A": "Ele critica a demonização do açúcar, mas não defende consumo liberado; só diz que o açúcar não é o único culpado.",
+         "B": "Ele cita gorduras e farinhas como origem da maior parte das calorias extras, mas não elege a gordura como \"o grande vilão\"; a causa apontada é o excesso total de calorias com sedentarismo.",
+         "C": "Ele chama a obesidade de **epidemia**; acha o problema sério, só discorda da explicação.",
+         "E": "É o contrário: o consumo total de calorias **aumentou** 22%. O que diminuiu na última década foi o consumo de adoçantes calóricos."},
+        "Em carta do leitor, procure a **conclusão** do autor (geralmente no fim). Aqui: \"We need to continue to study...\".",
+        [rec("desc2i", "correta", "Descomplica"), rec("ass2i", "B", "Plataforma Assaad")],
+        [cl(ING, ARG, "formas de apresentação de diferentes pontos de vista", "Carta do leitor que contesta a tese de que o açúcar é veneno"),
+         cl(ING, LE, "Compreensão global do texto", "Obesidade, calorias e sedentarismo")],
+        "**Objetivo:** identificar a posição do autor numa carta do leitor.\n\n**O que facilita:** a conclusão (\"We need to continue to study\") é quase a tradução da alternativa D.\n\n**O que dificulta:** os números e a palavra *decreased* podem levar a E (quem confunde a queda dos adoçantes com queda das calorias totais); a crítica ao medo do açúcar pode levar a A."
+        + inep("2i"),
+        "Use a carta para treinar o gênero: quem escreve, a que texto responde, qual a tese e quais dados usa. Depois compare com uma carta do leitor de um jornal brasileiro.",
+        "O debate sobre açúcar e ultraprocessados continua: no Brasil, a rotulagem nutricional frontal (lupa de \"alto em açúcar\") vale desde 2022.",
+        recp("desc2i", "ass2i"),
+        fontes("2i")),
+    "3-ingles": mc(
+        "Trecho da canção \"In this life\", de Madonna (álbum *Erotica*, 1992). O eu lírico, sentado num banco de praça, pensa num amigo que \"tinha só vinte e três anos\" e se foi \"antes do seu tempo\" (*Gone before he had his time*), sem aviso; ele não teve chance de se despedir (*I didn't have a chance to say goodbye*).\n\nA pergunta: o sofrimento retratado na canção foi causado por quê?",
+        "\"He was only twenty-three\" (ele tinha só 23 anos) e \"Gone before he had his time\" (partiu antes da hora) mostram que o amigo **morreu jovem**. Resposta **A**.",
+        {"B": "Não há relacionamento amoroso na letra; quem é lembrado é \"a friend of mine\" (um amigo meu).",
+         "C": "\"Gone\" aqui não é mudança de país: \"antes do seu tempo\" e a despedida impossível indicam morte.",
+         "D": "Vinte e três é a idade do amigo, não o tempo de amizade.",
+         "E": "Não há traição na letra."},
+        "*Gone* pode significar \"foi embora\" ou \"morreu\". O contexto (\"before he had his time\", só 23 anos) resolve.",
+        [rec("desc3i", "correta", "Descomplica"), rec("ass3i", "C", "Plataforma Assaad")],
+        [cl(ING, LE, "Vocabulário e expressões em contexto", "Eufemismo para a morte: \"gone before he had his time\""),
+         cl(ING, LIT, "representação literária: natureza, função, organização e estrutura do texto literário", "Letra de canção como expressão de luto")],
+        "**Objetivo:** compreender o tema de uma letra de canção em inglês.\n\n**O que facilita:** vocabulário simples e repetição da ideia de perda.\n\n**O que dificulta:** o eufemismo *gone* pode levar a C; o número 23 pode levar a D."
+        + inep("3i"),
+        "Mostre outras formas de falar da morte em inglês (*passed away*, *gone*, *lost*) e compare com eufemismos em português (\"partiu\", \"descansou\").",
+        "A canção foi escrita por Madonna em memória de amigos que morreram em decorrência da aids, tema ligado à história do combate ao HIV.",
+        recp("desc3i", "ass3i"),
+        fontes("3i")),
+    "4-ingles": mc(
+        "O poema de Dorothy Law Nolte repete a estrutura \"If children live with X, they learn Y\" (se as crianças vivem com X, aprendem Y): com crítica, aprendem a condenar; com medo, a ser apreensivas; com tolerância, paciência; com elogio, gratidão; com aceitação, a amar; com justiça, a ser justas; e assim por diante.\n\nA pergunta: na concepção da autora, as diferentes formas de educar crianças confirmam que elas o quê?",
+        "Todas as linhas dizem a mesma coisa de formas diferentes: o que a criança **vive** em casa é o que ela **aprende**. A ideia geral é que as crianças **aprendem com o que vivem**. Resposta **B**.",
+        {"A": "Copia uma linha só (\"fear\" leva a \"apprehensive\") e muda o sentido: ficar apreensiva não é temer quem amedronta. A pergunta pede a ideia geral.",
+         "C": "Também parte de uma linha só (\"acceptance\" leva a \"to love\"); o texto não diz que elas amam quem as aceita, e sim que aprendem a amar.",
+         "D": "Distorce a linha da gentileza: \"kindness and consideration\" levam a aprender **respeito**, não a ser gentis.",
+         "E": "Contraria o texto: com ridicularização a criança aprende a ser **tímida** (*shy*), não a ridicularizar."},
+        "Quando um poema repete a mesma estrutura, a resposta costuma estar na **regra** que se repete, não num verso isolado.",
+        [rec("desc4i", "correta", "Descomplica"), rec("ass4i", "E", "Plataforma Assaad")],
+        [cl(ING, LE, "Compreensão global do texto", "Poema \"Children learn what they live\": educação pelo exemplo"),
+         cl(ING, LE, "Gramática em contexto", "Orações condicionais com if (zero/first conditional)")],
+        "**Objetivo:** depreender a ideia geral de um texto construído por paralelismo.\n\n**O que facilita:** a estrutura repetida e o vocabulário transparente.\n\n**O que dificulta:** as alternativas erradas pegam linhas isoladas e alteram levemente o sentido (A, C, D, E)."
+        + inep("4i"),
+        "Peça que a turma escreva duas linhas novas no mesmo molde (\"If children live with..., they learn...\") e explique a regra gramatical do *if*.",
+        "Debates sobre parentalidade positiva e sobre o impacto da violência na infância retomam a ideia de que a criança aprende pelo exemplo.",
+        recp("desc4i", "ass4i"),
+        fontes("4i")),
+    "5-ingles": mc(
+        "No cartum de M. Keefer, numa sala de aula com \"Back to School!\" escrito na lousa, os alunos têm **livros impressos** grossos na carteira. Um menino cochicha para o colega: \"Psst. How do you turn this thing on?\" (como se liga esta coisa?).\n\nA pergunta: por que o estudante faz essa pergunta?",
+        "*Turn on* é \"ligar\" um aparelho. O menino trata o livro como se fosse um tablet ou celular, que precisa ser ligado. O humor está em mostrar uma criança tão acostumada a telas que **não sabe usar um livro impresso**. Resposta **E**.",
+        {"A": "Nada indica que o livro seja do colega; ele só pergunta como \"ligar\" o objeto.",
+         "B": "A pergunta é sobre o objeto (*this thing*), não sobre o colega virar bom aluno.",
+         "C": "Não há menção a matéria nenhuma; a dúvida é sobre o funcionamento do livro.",
+         "D": "Explora o sentido figurado de \"desligado\" (distraído) em português, mas *this thing* é o livro, não o colega."},
+        "*Turn on* = ligar (um aparelho). *This thing* = esta coisa. Junte com a imagem: a \"coisa\" é um livro de papel.",
+        [rec("desc5i", "correta", "Descomplica"), rec("ass5i", "D", "Plataforma Assaad")],
+        [cl(ING, LE, "Vocabulário e expressões em contexto", "Phrasal verb turn on (ligar um aparelho) aplicado a um livro"),
+         cl(ING, "Estudo dos gêneros digitais", "a função social das novas tecnologias", "Cartum sobre crianças nativas digitais diante do livro impresso")],
+        "**Objetivo:** compreender o efeito de humor de um cartum relacionando texto e imagem.\n\n**O que facilita:** a imagem mostra claramente livros de papel.\n\n**O que dificulta:** D pode atrair quem traduz *turn on* pensando em \"ligado/desligado\" como atenção."
+        + inep("5i"),
+        "Mostre o cartum sem a fala e peça que a turma imagine o diálogo; depois revele a pergunta e discuta o que ela diz sobre a geração das telas.",
+        "O debate sobre uso de celulares nas escolas (no Brasil, a Lei 15.100/2025 restringiu os aparelhos em sala) retoma a relação entre crianças, telas e livros.",
+        recp("desc5i", "ass5i"),
+        fontes("5i")),
+    "1-espanhol": mc(
+        "Estrofe do poema \"Adelfos\", do espanhol Manuel Machado: \"Yo soy como las gentes que a mi tierra vinieron / — soy de la raza mora, vieja amiga del sol —, / que todo lo ganaron y todo lo perdieron. / Tengo el alma de nardo del árabe español.\" (Sou como as gentes que vieram à minha terra, sou da raça moura, velha amiga do sol, que tudo ganharam e tudo perderam. Tenho a alma de nardo do árabe espanhol.)\n\nA pergunta: nessa estrofe, o poeta reflete sobre o quê?",
+        "O eu lírico é espanhol, mas diz ser \"como\" os povos que chegaram à Espanha, \"da raça moura\", com \"alma de árabe espanhol\". Ele se vê como mistura de origens (a Espanha foi ocupada pelos mouros por quase 800 anos). É uma reflexão sobre sua **formação identitária plural**. Resposta **A**.",
+        {"B": "O poema fala de povos que \"vieram\" à Espanha, mas não diz que seus antepassados viviam mudando de lugar (nomadismo).",
+         "C": "\"Todo lo perdieron\" se refere aos mouros (que perderam o domínio da Península), não a uma perda causada por migração do próprio poeta.",
+         "D": "Não há ideia de dívida de um povo com outro; há identificação.",
+         "E": "\"Sol\" e \"nardo\" (uma flor) são imagens para caracterizar o povo mouro, não identificação com a natureza."},
+        "Repare nas marcas de primeira pessoa (\"yo soy\", \"tengo\"): o poeta está falando de **quem ele é**, isto é, de identidade.",
+        [rec("desc1e", "correta", "Descomplica"), rec("ass1e", "analise", "Plataforma Assaad")],
+        [cl(ESP, LIT, "representação literária: natureza, função, organização e estrutura do texto literário", "Identidade mestiça espanhola e herança moura no poema \"Adelfos\""),
+         cl(ESP, LE, "Aspectos culturais e interculturalidade", "Presença árabe (al-Andalus) na cultura espanhola")],
+        "**Objetivo:** reconhecer o tema da identidade num poema em espanhol.\n\n**O que facilita:** o uso da primeira pessoa e as palavras \"raza mora\", \"árabe español\".\n\n**O que dificulta:** é preciso conhecer um pouco da história da Península Ibérica; B e C usam palavras do poema (\"vinieron\", \"perdieron\") fora de contexto."
+        + inep("1e"),
+        "Mostre imagens da Alhambra (Granada) e palavras do espanhol e do português de origem árabe (aceite, azeitona, almohada, alfombra) para ilustrar a mistura cultural.",
+        "Discussões sobre identidades múltiplas de migrantes e descendentes ajudam a ler o poema: ninguém tem uma origem só.",
+        recp("desc1e", "ass1e"),
+        fontes("1e")),
+    "2-espanhol": mc(
+        "Texto sobre os *Millennials* (Geração Y): nasceram com a internet, são idealistas, impacientes, bem preparados; querem tudo ao mesmo tempo e não aceitam trabalho rotineiro. \"Lo que sí quieren es **dejar su huella** en la historia, vivir una vida interesante, formar parte de algo grande, crecer y desarrollarse, cambiar el mundo que les rodea, y no solo ganar dinero.\"\n\nA pergunta: a expressão *dejar su huella* refere-se a qual desejo dessa geração?",
+        "*Huella* é \"pegada\", \"marca\". *Dejar su huella en la historia* é **deixar sua marca na história**. As expressões vizinhas (\"formar parte de algo grande\", \"cambiar el mundo\") confirmam: eles querem **fazer a diferença no mundo**. Resposta **B**.",
+        {"A": "Viajar pelo mundo aparece no texto como algo que muitos já fizeram, não como o sentido de *dejar su huella*.",
+         "C": "\"Querer tudo ao mesmo tempo\" está no texto, mas não é o sentido da expressão.",
+         "D": "A boa formação acadêmica é uma característica já descrita, não o desejo expresso por *dejar su huella*.",
+         "E": "O texto diz que eles querem mais do que \"solo ganar dinero\"; boas colocações no trabalho não traduzem a expressão."},
+        "*Huella* = pegada, marca. *Dejar su huella* = deixar sua marca.",
+        [rec("desc2e", "correta", "Descomplica"), rec("ass2e", "A", "Plataforma Assaad")],
+        [cl(ESP, LE, "Vocabulário e expressões em contexto", "Expressão dejar su huella (deixar sua marca)"),
+         cl(ESP, LE, "Compreensão global do texto", "Características da Geração Y (millennials)")],
+        "**Objetivo:** inferir o sentido de uma expressão pelo contexto.\n\n**O que facilita:** as expressões vizinhas explicam o sentido.\n\n**O que dificulta:** todas as alternativas trazem ideias do texto; é preciso ligar a expressão ao trecho certo."
+        + inep("2e"),
+        "Monte com a turma uma lista de expressões com *huella* e *dejar* (*huella digital*, *dejar de*, *dejar plantado*) e mostre como o contexto muda o sentido.",
+        "Pesquisas sobre a Geração Z, sucessora dos millennials, discutem propósito no trabalho e engajamento em causas sociais e climáticas.",
+        recp("desc2e", "ass2e"),
+        fontes("2e")),
+    "3-espanhol": mc(
+        "Texto da revista *Muy Interesante*: \"O que há de verdade na fábula da cigarra e da formiga\". Ele lembra a fábula (a cigarra cantou o verão todo e pediu comida à formiga) e confere a biologia: as formigas cortadeiras são \"as primeiras agricultoras do planeta\"; as formigas mais velhas assumem os trabalhos mais arriscados; e as cigarras não são preguiçosas: os machos \"cantam\" com membranas chamadas timbales, encarapitados em árvores de cuja seiva se alimentam.\n\nA pergunta: no texto, a fábula é retomada para quê?",
+        "A fábula é só o gancho. O texto usa a história conhecida para **descrever o comportamento real dos insetos** (formigas agricultoras, idosas nas tarefas de risco, cigarras que cantam e se alimentam de seiva). Resposta **C**.",
+        {"A": "A moral (\"más vale prevenir que lamentar\") é citada, mas o texto não quer ensinar uma lição; quer conferir fatos.",
+         "B": "É o contrário: o texto **desfaz** o estereótipo da cigarra preguiçosa (\"no se les puede acusar de perezosas\").",
+         "D": "O texto elogia as formigas, mas não as compara com as cigarras para dizer que são superiores.",
+         "E": "O texto descreve cada inseto separadamente; não há relação social entre formigas e cigarras na natureza."},
+        "Veja o tipo de texto: é divulgação científica (revista de curiosidades), não uma fábula. A fábula entra como **ponto de partida**.",
+        [rec("desc3e", "correta", "Descomplica"), rec("ass3e", "A", "Plataforma Assaad")],
+        [cl(ESP, ARG, "função sociocomunicativa do gênero", "Divulgação científica que confere a fábula com a biologia"),
+         cl(ESP, LE, "Compreensão global do texto", "Comportamento de formigas e cigarras")],
+        "**Objetivo:** identificar a finalidade da retomada de um gênero (fábula) num texto de divulgação científica.\n\n**O que facilita:** o título já anuncia a checagem (\"qué hay de cierto\").\n\n**O que dificulta:** a menção explícita à moral atrai para A."
+        + inep("3e"),
+        "Leia a fábula original de Esopo/La Fontaine e depois o texto da revista; peça que a turma liste o que é ficção e o que é fato biológico.",
+        "Checagem de fatos (*fact-checking*) é um gênero jornalístico cada vez mais comum; o texto faz algo parecido com uma história tradicional.",
+        recp("desc3e", "ass3e"),
+        fontes("3e")),
+    "4-espanhol": mc(
+        "Poema \"Empanada\", do chileno J. Antrix. A empanada é tratada como uma pessoa: é \"camarada\" do vinho tinto, \"vem cheia\" de *pino* (recheio de carne picada), cebola, passas e ovo duro, abre a \"boca ardente\" na primeira mordida, recebe \"beijos\", e o eu lírico procura em seu \"ventre\" a \"traição exquisita\" da azeitona. Termina: \"Nadie queda con hambre / si hay empanadas.\"\n\nA pergunta: ao personificar as empanadas, o que o escritor faz?",
+        "Dar à empanada boca, ventre e beijos, chamá-la de companheira e descrever com prazer cada ingrediente é uma forma de **exaltar** o prato. O poema é uma homenagem: **enaltece esse prato da culinária hispânica**. Resposta **A**.",
+        {"B": "Os ingredientes aparecem, mas não há passo a passo de preparo; é a empanada pronta sendo saboreada.",
+         "C": "O vinho aparece só como \"camarada\" da empanada; o foco é a empanada.",
+         "D": "\"Aliño de hambre\" e \"nadie queda con hambre\" falam de apetite, não de um papel histórico em tempos de fome.",
+         "E": "O pebre (molho picante) e a azeitona aparecem como parte do prazer de comer a empanada, não como tema principal."},
+        "Personificar um alimento e falar dele com carinho e desejo = **elogiar, enaltecer**.",
+        [rec("desc4e", "correta", "Descomplica"), rec("ass4e", "C", "Plataforma Assaad")],
+        [cl(ESP, LIT, "associações entre concepções artísticas e procedimentos de construção do texto literário em seus gêneros (épico/narrativo, lírico e dramático) e formas diversas", "Personificação da comida em poema lírico"),
+         cl(ESP, LE, "Aspectos culturais e interculturalidade", "Empanada chilena como expressão da cultura gastronômica")],
+        "**Objetivo:** reconhecer o efeito da personificação num poema sobre comida.\n\n**O que facilita:** o tom de celebração é forte, e o verso final resume tudo.\n\n**O que dificulta:** o vocabulário regional (*pino*, *pebre*, *overa en bayo claro*); B e E se apoiam na lista de ingredientes."
+        + inep("4e"),
+        "Compare com as \"Odas elementales\" de Pablo Neruda (\"Oda a la cebolla\", \"Oda al tomate\"), que também celebram alimentos simples.",
+        "A gastronomia tradicional é reconhecida como patrimônio cultural imaterial (a UNESCO já inscreveu cozinhas como a mexicana).",
+        recp("desc4e", "ass4e"),
+        fontes("4e")),
+    "5-espanhol": mc(
+        "O texto apresenta \"El Hombre Electrónico\", escultura de 7 metros e 3,3 toneladas criada por Paul Bomini com a quantidade de resíduos elétricos e eletrônicos que um cidadão médio do Reino Unido jogará no lixo ao longo da vida. O objetivo foi \"aumentar la conciencia de los ciudadanos a la hora de consumir aparatos eléctricos\", com perguntas como: você tem aparelhos de que não precisa? Poderia reciclar ou consertar os que quebraram?\n\nA pergunta: Paul Bomini criou a escultura para quê?",
+        "A escultura mostra, num tamanho que assusta, quanto lixo eletrônico uma pessoa produz. As perguntas do texto levam o leitor a repensar compra, reparo e reciclagem. O objetivo é **problematizar o descarte inconsequente de equipamentos**. Resposta **D**.",
+        {"A": "A escultura é feita de lixo, mas não propõe inovações em reciclagem para construir máquinas.",
+         "B": "Fazer arte com aparelhos descartados é o meio, não a proposta da campanha.",
+         "C": "Não há lançamento de produto nenhum; a campanha pede para consumir menos.",
+         "E": "\"Escolhas tecnológicas\" é vago; o foco é a quantidade de lixo gerado pelo consumo e descarte, não qual tecnologia se escolhe."},
+        "Procure no texto a expressão de finalidade: \"con objetivo de aumentar la conciencia...\".",
+        [rec("desc5e", "correta", "Descomplica"), rec("agatha5e", "analise", "Projeto Agatha Edu"), rec("ass5e", "A", "Plataforma Assaad")],
+        [cl(ESP, LE, "Compreensão global do texto", "Escultura de lixo eletrônico como campanha de conscientização"),
+         cl(ESP, ARG, "relação entre usos e propósitos comunicativos", "Perguntas retóricas para induzir mudança de comportamento")],
+        "**Objetivo:** identificar a finalidade de uma obra/campanha descrita num texto.\n\n**O que facilita:** o texto explicita o objetivo (\"aumentar la conciencia\").\n\n**O que dificulta:** A e B se apoiam no material da escultura (lixo), confundindo o meio com o fim."
+        + inep("5e"),
+        "Peça que cada aluno conte quantos aparelhos eletrônicos já teve e descartou, e pesquise onde há pontos de coleta de lixo eletrônico na cidade.",
+        "O Brasil tem a Política Nacional de Resíduos Sólidos (Lei 12.305/2010), que prevê logística reversa de eletroeletrônicos; o lixo eletrônico mundial passa de 60 milhões de toneladas por ano, segundo relatórios da ONU.",
+        recp("desc5e", "agatha5e", "ass5e"),
+        fontes("5e")),
+}
+
+salvar(PROVA, F)
