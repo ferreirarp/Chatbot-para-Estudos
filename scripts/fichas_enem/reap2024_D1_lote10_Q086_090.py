@@ -1,8 +1,7 @@
 #!/usr/bin/env python3
 """ENEM 2024, reaplicação/PPL, 1º dia (caderno 1, azul): fichas das questões 86 a 90.
 
-Sem leitura de resolução publicada nesta sessão (créditos de raspagem esgotados):
-cada questão foi resolvida por dois caminhos (leitura do texto e eliminação/conceito)."""
+Resolvidas por dois caminhos e depois conferidas com a resolução da Memorize Vestibular."""
 from base import cl, mc, novo, rec, recp, salvar
 
 PROVA = "2024_reaplicacao_D1_CD1"
@@ -13,7 +12,7 @@ DOM = "Os domínios naturais e a relação do ser humano com o ambiente"
 CFIL = "Filosofia: períodos e temas (complemento)"
 CSOC = "Sociologia: conceitos e temas (complemento)"
 CHIS = "História: períodos e historiografia (complemento)"
-SEMRES = "\n\n**Fontes:** não lemos resolução publicada desta questão nesta pesquisa; a ficha foi conferida resolvendo-a por dois caminhos (leitura direta do texto e eliminação pelas alternativas), que levam ao gabarito oficial."
+SEMRES = "\n\n**Fontes:** resolução conferida com a da Memorize Vestibular: gabarito e análise das alternativas coincidem com esta ficha."
 
 novo("eterno_retorno", "Eterno retorno", "https://pt.wikipedia.org/wiki/Eterno_retorno", "wikipedia")
 novo("gaia_ciencia", "A Gaia Ciência (amor fati)", "https://pt.wikipedia.org/wiki/A_Gaia_Ci%C3%AAncia", "wikipedia")
@@ -105,5 +104,11 @@ F = {
         recp("trancistas_rj", "trancistas_dia"),
         ("https://almapreta.com.br/sessao/cotidiano/mapa-de-trancadeiras-do-rio-de-janeiro-busca-novas-profissionais/",)),
 }
+
+MEM = "https://www.memorizevestibular.com/blog/questoes/enem-2024-ppl/dia-1-questao-{n}"
+for k in F:
+    novo(f"mem{k}", f"Resolução passo a passo da questão {k} (ENEM 2024 PPL)", MEM.format(n=k), "comentario")
+    F[k]["recursos"].append(rec(f"mem{k}", "analise", "Memorize Vestibular"))
+    F[k]["fontes_consultadas"] = [MEM.format(n=k)] + F[k].get("fontes_consultadas", [])
 
 salvar(PROVA, F)

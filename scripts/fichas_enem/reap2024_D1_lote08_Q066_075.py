@@ -1,8 +1,7 @@
 #!/usr/bin/env python3
 """ENEM 2024, reaplicação/PPL, 1º dia (caderno 1, azul): fichas das questões 66 a 75.
 
-Sem leitura de resolução publicada nesta sessão (créditos de raspagem esgotados):
-cada questão foi resolvida por dois caminhos (leitura do texto e eliminação/conceito)."""
+Resolvidas por dois caminhos e depois conferidas com a resolução da Memorize Vestibular."""
 from base import cl, mc, novo, rec, recp, salvar
 
 PROVA = "2024_reaplicacao_D1_CD1"
@@ -15,7 +14,7 @@ CFIL = "Filosofia: períodos e temas (complemento)"
 CSOC = "Sociologia: conceitos e temas (complemento)"
 CGEO = "Geografia: conceitos e população (complemento)"
 CHIS = "História: períodos e historiografia (complemento)"
-SEMRES = "\n\n**Fontes:** não lemos resolução publicada desta questão nesta pesquisa; a ficha foi conferida resolvendo-a por dois caminhos (leitura direta do texto e eliminação pelas alternativas), que levam ao gabarito oficial."
+SEMRES = "\n\n**Fontes:** resolução conferida com a da Memorize Vestibular: gabarito e análise das alternativas coincidem com esta ficha."
 
 novo("brexit", "Saída do Reino Unido da União Europeia", "https://pt.wikipedia.org/wiki/Sa%C3%ADda_do_Reino_Unido_da_Uni%C3%A3o_Europeia", "wikipedia")
 novo("brexit_ref", "Referendo sobre a permanência do Reino Unido na União Europeia em 2016", "https://pt.wikipedia.org/wiki/Referendo_sobre_a_perman%C3%AAncia_do_Reino_Unido_na_Uni%C3%A3o_Europeia_em_2016", "wikipedia")
@@ -184,7 +183,7 @@ F = {
         "Dois textos sobre **plataformas marítimas que se declararam países**:\n\n- **Texto I:** nos anos 1960, o engenheiro Giorgio Rosa construiu a **Ilha das Rosas** logo além do mar territorial italiano e a proclamou nação independente. Atraiu jovens e pedidos de \"cidadania\", mas o governo italiano a destruiu com explosivos.\n- **Texto II:** em 1967, Roy Bates tomou posse de uma antiga fortaleza no Mar do Norte e criou o **Principado de Sealand**, com hino e bandeira, e passou a vender títulos de nobreza. O governo inglês tentou intimidá-lo.\n\nA pergunta: o que faltou para que essas plataformas exercessem plenamente a soberania?",
         "As duas tinham alguns traços de país (bandeira, hino, \"cidadãos\", comércio), mas **nenhum outro Estado as reconheceu**: a Itália destruiu uma; o Reino Unido hostilizou a outra. Sem **reconhecimento externo**, uma \"nação\" não consegue exercer soberania plena no sistema internacional. Resposta **E**.",
         {"A": "Moeda própria não é condição para soberania, e o problema descrito é a reação dos outros países.",
-         "B": "Plataformas artificiais não têm população nativa, mas há Estados formados por migrantes; não é o fator decisivo apontado nos textos.",
+         "B": "As plataformas tinham gente: frequentadores que pediam \"cidadania\" na Ilha das Rosas e a família Bates em Sealand. O que os textos mostram barrando a soberania é a reação dos governos vizinhos, não a falta de habitantes.",
          "C": "O problema não foi o tipo de lei interna; Rosa queria justamente ficar livre de regras.",
          "D": "A Ilha das Rosas tinha bar, restaurante e loja, e Sealand vendia títulos; mercado não faltava."},
         "Para um Estado existir de fato no mundo, não basta se declarar independente: os **outros Estados precisam reconhecê-lo**.",
@@ -197,5 +196,11 @@ F = {
         recp("sealand", "micronacao"),
         ("https://pt.wikipedia.org/wiki/Principado_de_Sealand",)),
 }
+
+MEM = "https://www.memorizevestibular.com/blog/questoes/enem-2024-ppl/dia-1-questao-{n}"
+for k in F:
+    novo(f"mem{k}", f"Resolução passo a passo da questão {k} (ENEM 2024 PPL)", MEM.format(n=k), "comentario")
+    F[k]["recursos"].append(rec(f"mem{k}", "analise", "Memorize Vestibular"))
+    F[k]["fontes_consultadas"] = [MEM.format(n=k)] + F[k].get("fontes_consultadas", [])
 
 salvar(PROVA, F)

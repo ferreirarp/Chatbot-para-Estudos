@@ -1,8 +1,7 @@
 #!/usr/bin/env python3
 """ENEM 2024, reaplicação/PPL, 1º dia (caderno 1, azul): fichas das questões 76 a 85.
 
-Sem leitura de resolução publicada nesta sessão (créditos de raspagem esgotados):
-cada questão foi resolvida por dois caminhos (leitura do texto e eliminação/conceito)."""
+Resolvidas por dois caminhos e depois conferidas com a resolução da Memorize Vestibular."""
 from base import cl, mc, novo, rec, recp, salvar
 
 PROVA = "2024_reaplicacao_D1_CD1"
@@ -14,7 +13,7 @@ DOM = "Os domínios naturais e a relação do ser humano com o ambiente"
 CFIL = "Filosofia: períodos e temas (complemento)"
 CSOC = "Sociologia: conceitos e temas (complemento)"
 CHIS = "História: períodos e historiografia (complemento)"
-SEMRES = "\n\n**Fontes:** não lemos resolução publicada desta questão nesta pesquisa; a ficha foi conferida resolvendo-a por dois caminhos (leitura direta do texto e eliminação pelas alternativas), que levam ao gabarito oficial."
+SEMRES = "\n\n**Fontes:** resolução conferida com a da Memorize Vestibular: gabarito e análise das alternativas coincidem com esta ficha."
 
 novo("arte_degenerada", "Arte degenerada", "https://pt.wikipedia.org/wiki/Arte_degenerada", "wikipedia")
 novo("sete_faces", "Poema de Sete Faces, de Carlos Drummond de Andrade: análise e significado (Cultura Genial)", "https://www.culturagenial.com/poema-de-sete-faces-drummond/", "artigo")
@@ -100,7 +99,7 @@ F = {
     "80": mc(
         "Texto do Iphan sobre o **Círio de Nazaré**, em Belém. A **corda** puxada pelos devotos é hoje um dos símbolos mais marcantes da procissão. Ela entrou em **1855** por um motivo prático: tirar a berlinda (o carro com a imagem da santa) de um **atoleiro**. Hoje perdeu essa função prática, mas manteve um **sentido simbólico** de sacrifício e de aproximação do sagrado.\n\nA pergunta: a reapropriação simbólica da corda mostra que a festa é marcada por quê?",
         "A corda não veio de uma regra da Igreja: surgiu de uma necessidade prática e foi **transformada pelos próprios devotos** em símbolo de fé e sacrifício. É o **povo** criando sentido para a festa. Resposta **E**: manifestação de imaginário popular.",
-        {"A": "A festa é católica, mas a corda não reproduz um culto oficial: foi uma criação dos fiéis. A própria hierarquia da Igreja chegou a proibir a corda em 1926, por causa de brigas, e ela voltou em 1931.",
+        {"A": "A festa é católica, mas a corda não reproduz um culto oficial: foi uma criação dos fiéis. Segundo a Wikipédia (ver recursos), a corda chegou a ser retirada por ordem do arcebispo de Belém em 1926, por causa de brigas, e voltou em 1931.",
          "B": "O texto não liga a corda a rituais indígenas.",
          "C": "Ninguém contesta a corda; ela ganhou sentido e permaneceu.",
          "D": "A corda surgiu em Belém, num episódio local de 1855, não como costume trazido da Europa."},
@@ -194,5 +193,11 @@ F = {
         recp("acselrad"),
         ("https://www.scielo.br/j/ea/a/hSdks4fkGYGb4fDVhmb6yxk",)),
 }
+
+MEM = "https://www.memorizevestibular.com/blog/questoes/enem-2024-ppl/dia-1-questao-{n}"
+for k in F:
+    novo(f"mem{k}", f"Resolução passo a passo da questão {k} (ENEM 2024 PPL)", MEM.format(n=k), "comentario")
+    F[k]["recursos"].append(rec(f"mem{k}", "analise", "Memorize Vestibular"))
+    F[k]["fontes_consultadas"] = [MEM.format(n=k)] + F[k].get("fontes_consultadas", [])
 
 salvar(PROVA, F)
