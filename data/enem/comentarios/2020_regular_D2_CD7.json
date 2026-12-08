@@ -2819,7 +2819,7 @@
    }
   ],
   "professor": {
-   "analise": "**Objetivo:** aplicar os princípios da Química Verde a esquemas de reação.\n\n**O que facilita:** cada alternativa errada descumpre um princípio citado no texto.\n\n**O que dificulta:** D parece \"verde\" por usar pressão atmosférica, mas gera coprodutos.\n\n**Observação sobre os dados:** no banco, as alternativas D e E aparecem com os números soltos \"1\" e \"2\" e \"A + −B\", restos da fração ½ do coeficiente da alternativa E na prova impressa. A ficha usa o texto da prova.\n\n**Dados do INEP:** H26 (avaliar implicações sociais, ambientais e/ou econômicas na produção ou no consumo de recursos energéticos ou minerais); mediana.",
+   "analise": "**Objetivo:** aplicar os princípios da Química Verde a esquemas de reação.\n\n**O que facilita:** cada alternativa errada descumpre um princípio citado no texto.\n\n**O que dificulta:** D parece \"verde\" por usar pressão atmosférica, mas gera coprodutos.\n\n**Dados do INEP:** H26 (avaliar implicações sociais, ambientais e/ou econômicas na produção ou no consumo de recursos energéticos ou minerais); mediana.",
    "em_sala": "Apresente os 12 princípios da Química Verde e peça que os grupos avaliem cada alternativa como um \"auditor ambiental\", marcando quais princípios ela viola.",
    "atualidades": "A substituição de solventes, a catálise e o aproveitamento de resíduos (como a glicerina do biodiesel) são exemplos de Química Verde na indústria brasileira; o tema aparece em políticas de economia circular.",
    "recursos": [
@@ -3139,7 +3139,7 @@
    "A": "27 cm = 3 × 9: usa 3 módulos em vez de 3,5 e ainda não dobra o raio.",
    "B": "32 cm é o **raio** (31,5 cm arredondado): o quadrado precisa ter lado igual ao **diâmetro**.",
    "C": "53 cm (52,5) sai de trocar as medidas: tomar o comprimento de 20 M = 150 cm (M = 7,5) e calcular o diâmetro 7 × 7,5.",
-   "E": "90 cm = 10 × 9: corresponde à metade do comprimento da bandeira, não ao círculo; não achamos um raciocínio comum que leve a esse valor."
+   "E": "90 cm sai de tomar os 180 cm como se fossem a **largura** (14 módulos): M = 180 ÷ 14 ≈ 12,86 cm e diâmetro 7 × 12,86 = 90 cm. Com esse módulo, o comprimento (20 M ≈ 257 cm) não caberia no tecido."
   },
   "dica": "Para \"a maior possível\", teste **as duas dimensões** e fique com o menor módulo. O quadrado que contém o círculo tem lado = **diâmetro**.",
   "recursos": [
@@ -3173,7 +3173,7 @@
    }
   ],
   "professor": {
-   "analise": "**Objetivo:** trabalhar proporção com restrição dupla e relação círculo-quadrado.\n\n**O que facilita:** os números fecham (M = 9).\n\n**O que dificulta:** escolher a dimensão limitante e lembrar de usar o diâmetro. Conferimos: 32 é o raio e 53 vem de trocar largura e comprimento. Um trecho de resolução publicada que vimos na busca cita 69 cm para o diâmetro; pela conta (2 × 3,5 × 9) o valor é 63 cm, que é o gabarito oficial (D).\n\n**Dados do INEP:** H18 (avaliar propostas de intervenção na realidade envolvendo variação de grandezas); mediana.",
+   "analise": "**Objetivo:** trabalhar proporção com restrição dupla e relação círculo-quadrado.\n\n**O que facilita:** os números fecham (M = 9).\n\n**O que dificulta:** escolher a dimensão limitante e lembrar de usar o diâmetro. Conferimos: 27 = 3 × 9, 32 é o raio, 53 vem de pôr os 150 cm no comprimento (M = 7,5) e 90 vem de pôr os 180 cm na largura (M = 180/14). Um trecho de resolução publicada que vimos na busca cita 69 cm para o diâmetro; pela conta (2 × 3,5 × 9) o valor é 63 cm, que é o gabarito oficial (D).\n\n**Dados do INEP:** H18 (avaliar propostas de intervenção na realidade envolvendo variação de grandezas); mediana.",
    "em_sala": "Peça que os alunos desenhem a bandeira em papel quadriculado com M = 1 quadradinho e depois calculem as medidas para outros tecidos. Discuta o desperdício de tecido azul ao recortar o círculo de um quadrado.",
    "atualidades": "A Lei 5.700/1971 é a base de todas as bandeiras oficiais; durante Copas do Mundo, fabricantes e torcedores enfrentam justamente o problema das proporções corretas.",
    "recursos": [
@@ -3450,7 +3450,7 @@
   "enunciado": "Um hotel de 3 andares terá quartos numerados de **100 a 399**. Cada número é montado com **peças individuais**, uma por algarismo.\n\nA pergunta: qual a quantidade mínima de peças com o algarismo **2** para numerar todos os quartos?",
   "correta": "Conte quantas vezes o algarismo 2 **aparece** (cada aparição é uma peça):\n\n- **Centenas:** de 200 a 299, o 2 aparece na centena **100 vezes**.\n- **Dezenas:** em cada centena (1xx, 2xx, 3xx), as dezenas 20 a 29 dão 10 aparições → 3 × 10 = **30**.\n- **Unidades:** em cada centena, os números terminados em 2 são 10 → 3 × 10 = **30**.\n\nTotal: 100 + 30 + 30 = **160**. Resposta **A**.",
   "distratores": {
-   "B": "157 não sai de nenhuma contagem comum que testamos; a contagem certa das aparições do 2 é 160, e contar números (e não algarismos) dá 138.",
+   "B": "157 = 100 + 3 × 19: conta as 100 centenas e, em cada centena, os **números** que têm 2 na dezena ou na unidade (19), e não os algarismos. Assim 122, 222 e 322 entram uma vez só nessa parte, embora o \"22\" final use **duas** peças (faltam 3).",
    "C": "130 = 100 (centenas) + 30: conta só uma das posições (dezenas **ou** unidades) além da centena.",
    "D": "120 é a quantidade de algarismos 2 só entre 200 e 299 (100 + 10 + 10): esquece os andares 1 e 3.",
    "E": "60 conta só dezenas e unidades nos três andares (30 + 30), esquecendo as 100 peças das centenas de 200 a 299."
@@ -3481,7 +3481,7 @@
    }
   ],
   "professor": {
-   "analise": "**Objetivo:** contar aparições de um algarismo de forma organizada.\n\n**O que facilita:** o intervalo é regular (três centenas completas).\n\n**O que dificulta:** confundir \"números que têm o 2\" (138) com \"algarismos 2\" (160) e esquecer posições. Conferimos 120 (só os 200) e 60 (sem as centenas); 130 sai de contar só uma posição além da centena. Para 157 não achamos origem.\n\n**Dados do INEP:** H3 (resolver situação-problema envolvendo conhecimentos numéricos); difícil.",
+   "analise": "**Objetivo:** contar aparições de um algarismo de forma organizada.\n\n**O que facilita:** o intervalo é regular (três centenas completas).\n\n**O que dificulta:** confundir \"números que têm o 2\" (138) com \"algarismos 2\" (160) e esquecer posições. Conferimos 120 (só os 200) e 60 (sem as centenas); 130 sai de contar só uma posição além da centena e 157 (100 + 3 × 19) de contar números, e não peças, nas dezenas e unidades (o \"22\" vale uma vez em vez de duas).\n\n**Dados do INEP:** H3 (resolver situação-problema envolvendo conhecimentos numéricos); difícil.",
    "em_sala": "Peça que os alunos façam a mesma conta para o algarismo 1 e para o 0 no mesmo hotel, e depois conferem com uma planilha (função CONT.SE ou um pequeno programa).",
    "atualidades": "Placas de numeração de casas e prédios são vendidas por algarismo; o mesmo raciocínio aparece no planejamento de estoque de peças.",
    "recursos": [
@@ -3510,7 +3510,7 @@
   "distratores": {
    "A": "1/12 trata o sorteio como se fosse entre todos os 12 idosos, ignorando a ordem por idade.",
    "B": "7/12 parece vir da posição (7) dividida pelo total (12), o que não é uma probabilidade.",
-   "C": "1/8 não corresponde a nenhum grupo da tabela; não encontramos um raciocínio comum que leve a esse valor.",
+   "C": "1/8 = 1/2 × 1/4: multiplica o resultado certo pela chance do sorteio entre Gustavo e Luana (86 anos). Esse sorteio só decide a ordem entre os dois, nas posições 2 e 3, e não muda as posições 7 a 10.",
    "D": "5/6 não sai de um erro comum que tenhamos identificado; é uma probabilidade alta demais para um sorteio entre 4 pessoas."
   },
   "dica": "Use as regras para **reduzir o espaço amostral**: só quem empata com João disputa as posições dele.",
@@ -3539,7 +3539,7 @@
    }
   ],
   "professor": {
-   "analise": "**Objetivo:** identificar o espaço amostral relevante a partir de regras.\n\n**O que facilita:** a tabela já está ordenada.\n\n**O que dificulta:** perceber que as 6 primeiras posições estão definidas. Conferimos 1/12 (sorteio geral) e 7/12 (posição/total); para 1/8 e 5/6 não achamos origem.\n\n**Dados do INEP:** H28 (resolver situação-problema que envolva conhecimentos de estatística e probabilidade); fácil.",
+   "analise": "**Objetivo:** identificar o espaço amostral relevante a partir de regras.\n\n**O que facilita:** a tabela já está ordenada.\n\n**O que dificulta:** perceber que as 6 primeiras posições estão definidas. Conferimos 1/12 (sorteio geral), 7/12 (posição/total) e 1/8 (multiplicar por 1/2, o sorteio entre os dois de 86 anos, que não afeta João); para 5/6 não achamos origem.\n\n**Dados do INEP:** H28 (resolver situação-problema que envolva conhecimentos de estatística e probabilidade); fácil.",
    "em_sala": "Simule com papeizinhos: quatro alunos \"de 75 anos\" sorteiam as posições 7 a 10 várias vezes; a turma registra quantas vezes cada um ficou em 7º e compara com 1/4.",
    "atualidades": "O Estatuto da Pessoa Idosa garante prioridade na restituição do IR, e desde 2017 há prioridade especial para maiores de 80 anos.",
    "recursos": [
@@ -3567,7 +3567,7 @@
   "correta": "**1. Meta:** 70% de 16 = **11,2 anos**.\n\n**2. Ritmo:** a cada 4 anos, +0,6 ano de estudo (progressão aritmética).\n\n**3. Quanto falta a partir de 2007:** 11,2 − 7,0 = 4,2 → 4,2 ÷ 0,6 = **7 períodos** de 4 anos = 28 anos.\n\n**4. Ano:** 2007 + 28 = **2035**. Resposta **D**.",
   "distratores": {
    "A": "Em 2018 o tempo médio seria cerca de 8,65 anos (54% de 16); não encontramos um erro comum que leve a esse ano.",
-   "B": "Em 2023 o valor seria 9,4 anos (58,8%), abaixo da meta; não achamos origem para esse ano.",
+   "B": "2023 = 1995 + 28: calcula certo os 7 períodos de 4 anos (contados a partir do valor de 2007), mas soma os 28 anos ao **primeiro** ano da tabela. Em 2023 o tempo médio seria só 9,4 anos (58,8%).",
    "C": "Em 2031 seriam 6 períodos após 2007: 10,6 anos (66%), um período antes da meta.",
    "E": "Em 2043 seriam 12,4 anos (77,5%): passa da meta. Corresponderia a contar 9 períodos em vez de 7."
   },
@@ -3603,7 +3603,7 @@
    }
   ],
   "professor": {
-   "analise": "**Objetivo:** modelar dados de tabela por uma PA e projetar.\n\n**O que facilita:** o incremento é constante e as contas são exatas.\n\n**O que dificulta:** lembrar que cada termo é um período de **4 anos**. Testamos os anos dos distratores na PA: 2031 fica um período antes da meta e 2043 dois depois; para 2018 e 2023 não achamos um erro típico.\n\n**Dados do INEP:** H24 (utilizar informações expressas em gráficos ou tabelas para fazer inferências); mediana.",
+   "analise": "**Objetivo:** modelar dados de tabela por uma PA e projetar.\n\n**O que facilita:** o incremento é constante e as contas são exatas.\n\n**O que dificulta:** lembrar que cada termo é um período de **4 anos**. Testamos os anos dos distratores na PA: 2031 fica um período antes da meta e 2043 dois depois; 2023 = 1995 + 28 (os 7 períodos somados ao ano errado); para 2018 não achamos um erro típico.\n\n**Dados do INEP:** H24 (utilizar informações expressas em gráficos ou tabelas para fazer inferências); mediana.",
    "em_sala": "Peça que os alunos coloquem os dados num gráfico (ano × anos de estudo), tracem a reta e leiam onde ela cruza 11,2. Compare com dados mais recentes do IBGE.",
    "atualidades": "Dados recentes da PNAD Contínua mostram média de estudo da população de 25 anos ou mais em torno de 10 anos; a meta do PNE de elevar a escolaridade segue em discussão.",
    "recursos": [
@@ -4709,7 +4709,7 @@
   "distratores": {
    "A": "R/2 inverte a relação: com altura menor, o raio precisa **aumentar** para manter o volume.",
    "C": "4R esquece que o raio está ao quadrado: compensa a altura 4 vezes menor multiplicando o raio por 4 (o volume ficaria 4 vezes maior).",
-   "D": "5R não sai de um erro comum que identificamos; com 5R o volume de B seria 25/4 do de A.",
+   "D": "5R = √25 · R: usa o número **25** da porcentagem como fator, como se a altura de B fosse 25 vezes menor (1/25), e não 4 vezes menor (25% = 1/4). Com 5R, o volume de B seria 25/4 do de A.",
    "E": "16R eleva o fator ao quadrado em vez de tirar a raiz (4² em vez de √4)."
   },
   "dica": "Se uma grandeza entra ao quadrado (r²), para compensar um fator k na outra basta multiplicar por **√k**.",
@@ -4738,7 +4738,7 @@
    }
   ],
   "professor": {
-   "analise": "**Objetivo:** relacionar raio e altura em cilindros de mesmo volume.\n\n**O que facilita:** π e o volume se cancelam.\n\n**O que dificulta:** lembrar da raiz quadrada; C (4R) é a armadilha principal (conferida: daria volume 4 vezes maior) e E (16R) eleva em vez de tirar a raiz.\n\n**Dados do INEP:** H8 (resolver situação-problema que envolva conhecimentos geométricos de espaço e forma); mediana.",
+   "analise": "**Objetivo:** relacionar raio e altura em cilindros de mesmo volume.\n\n**O que facilita:** π e o volume se cancelam.\n\n**O que dificulta:** lembrar da raiz quadrada; C (4R) é a armadilha principal (conferida: daria volume 4 vezes maior) e E (16R) eleva em vez de tirar a raiz; D (5R) sai de ler 25% como 1/25.\n\n**Dados do INEP:** H8 (resolver situação-problema que envolva conhecimentos geométricos de espaço e forma); mediana.",
    "em_sala": "Use dois copos cilíndricos de raios diferentes: encha o mais estreito e despeje no mais largo; peça que os alunos prevejam a nova altura antes de medir.",
    "atualidades": "Caixas-d'água baixas e largas são comuns em lajes com pouca altura; a escolha do formato também considera a pressão da água nas torneiras.",
    "recursos": [
@@ -4767,7 +4767,7 @@
   "distratores": {
    "A": "A casa 1 respeita os afastamentos, mas tem 75 m² (37,5%), menos que os 40% exigidos.",
    "B": "A casa 2 tem 120 m² (60%), acima do máximo de 50%.",
-   "C": "A casa 3 tem só 60 m² (30%): afastamentos de 4 m em dois lados e embaixo reduziram demais a área.",
+   "C": "A casa 3 tem só 60 m² (30%): ficou a 4 m das duas ruas e também a 4 m da divisa de baixo (onde bastaria 1 m), e a área caiu abaixo do mínimo.",
    "D": "A casa 4 tem área permitida (96 m², 48%), mas está a **2 m da rua**, metade do afastamento mínimo."
   },
   "dica": "Cheque **todas** as regras em cada opção: uma casa pode passar na área e falhar no afastamento (ou o contrário).",
@@ -5507,7 +5507,7 @@
    "A": "110 000 aparece ao usar densidade 6 (parados) no trecho QR, em que as pessoas andam (18 000 em vez de 12 000), mantendo o desconto dos 4 carros.",
    "C": "93 000 só sai combinando mais de um erro (por exemplo, esquecer QR e descontar 3 carros em vez de 4); não achamos um erro único que leve a ele.",
    "D": "92 000 esquece o trecho **QR** da via afluente (108 000 − 12 000 − 4 000).",
-   "E": "87 000 não corresponde a nenhum erro simples que tenhamos reproduzido."
+   "E": "87 000 não sai de um erro único; só aparece combinando dois (por exemplo, densidade 4 no trecho NO, onde as pessoas estão paradas, e desconto de só 3 carros: 108 000 − 18 000 − 3 000)."
   },
   "dica": "Organize uma tabela: trecho, área, densidade, pessoas. Não esqueça a via afluente nem o desconto dos carros de som.",
   "recursos": [
@@ -5548,7 +5548,7 @@
    }
   ],
   "professor": {
-   "analise": "**Objetivo:** aplicar área e densidade a um método real de estimativa.\n\n**O que facilita:** os trechos são retângulos.\n\n**O que dificulta:** ler a legenda (símbolos de movimento), não esquecer QR e contar os carros. Conferimos D (sem QR) e A (densidade errada em QR); para C e E não achamos erro único.\n\n**Dados do INEP:** H13 (avaliar o resultado de uma medição na construção de um argumento consistente); mediana.",
+   "analise": "**Objetivo:** aplicar área e densidade a um método real de estimativa.\n\n**O que facilita:** os trechos são retângulos.\n\n**O que dificulta:** ler a legenda (símbolos de movimento), não esquecer QR e contar os carros. Conferimos D (sem QR) e A (densidade errada em QR); C e E só aparecem combinando dois erros (testamos densidades, trechos e número de carros).\n\n**Dados do INEP:** H13 (avaliar o resultado de uma medição na construção de um argumento consistente); mediana.",
    "em_sala": "Estime quantas pessoas cabem no pátio da escola em pé e paradas (marque 1 m² no chão e coloque 4, 5 e 6 alunos). Compare estimativas de público de eventos divulgadas por organizadores e pela polícia.",
    "atualidades": "Estimativas de público em manifestações e eventos (Carnaval, réveillon) costumam divergir entre organizadores, polícia e institutos; grupos de pesquisa usam fotos aéreas e drones com métodos parecidos.",
    "recursos": [
@@ -5637,12 +5637,12 @@
  },
  "176": {
   "enunciado": "Num jogo de computador, um objeto formado por **quatro cubos iguais** desce até a base. O programa projeta ortogonalmente o sólido em **três planos quadriculados perpendiculares** (duas paredes e o piso). Cada alternativa mostra o sólido numa posição e as três \"sombras\".\n\nA pergunta: qual figura mostra uma posição possível com as projeções corretas?",
-  "correta": "Projeção ortogonal em um plano é a \"sombra\" do sólido com luz chegando **perpendicular** ao plano. Para conferir, ligue cada cubo à parede (ou ao piso) em linha reta, perpendicular, e veja se o desenho sombreado tem **a mesma forma e a mesma posição** (altura e distância) que os cubos.\n\nNa alternativa **E**, as três sombras são coerentes com o sólido na posição em que ele está desenhado. Resposta **E**.",
+  "correta": "Projeção ortogonal em um plano é a \"sombra\" do sólido com luz chegando **perpendicular** ao plano. Para conferir, ligue cada cubo à parede (ou ao piso) em linha reta, perpendicular, e veja se o desenho sombreado tem **a mesma forma e a mesma posição** (altura e distância) que os cubos.\n\nO sólido (igual nas cinco alternativas) é uma **coluna de dois cubos**, com um cubo grudado no **alto** dela, de um lado, e outro grudado **embaixo**, virado para a outra parede. Cada sombra é um \"L\" de 3 quadradinhos (dois cubos ficam um atrás do outro em cada direção).\n\nNa **E**, as três sombras conferem:\n- **parede da esquerda:** dois quadradinhos em cima e um embaixo, sob o quadradinho mais afastado do canto (onde está a coluna);\n- **parede da direita:** um em cima e dois embaixo;\n- **piso:** um \"L\" de três, com o quadradinho da coluna no meio.\n\nAlém disso, as sombras nas duas paredes ficam **na mesma altura** dos cubos, e a posição de cada uma bate com a do piso. Resposta **E**.",
   "distratores": {
-   "A": "Pelo menos uma das três projeções não corresponde ao sólido na posição desenhada (forma ou posição da sombra no quadriculado não bate com os cubos).",
-   "B": "Alguma das sombras está deslocada ou com formato diferente do que o sólido produziria nessa posição.",
-   "C": "Ao ligar os cubos perpendicularmente às paredes e ao piso, uma das sombras não coincide com o desenho.",
-   "D": "Uma das projeções não é compatível com o sólido nessa posição, mesmo que as outras pareçam certas."
+   "A": "As sombras nas duas paredes deveriam ficar **na mesma altura** (as duas mostram a altura dos cubos). Aqui a da parede da direita está um quadradinho **mais alta** que a da esquerda e que os próprios cubos; além disso, a da parede da esquerda está deslocada um quadradinho para longe do canto.",
+   "B": "Piso e parede da direita estão como na E, mas a sombra da parede da **esquerda** está deslocada um quadradinho para longe do canto: não fica alinhada com os cubos nem com a sombra do piso.",
+   "C": "Piso e parede da direita estão certos, mas a sombra da parede da **esquerda** está espelhada: o quadradinho de baixo aparece sob o quadradinho mais **próximo** do canto. A coluna de dois cubos fica do lado mais afastado do canto, então o quadradinho de baixo deveria estar sob o outro.",
+   "D": "As duas paredes estão certas, mas a sombra no **piso** está espelhada: falta o quadradinho logo abaixo da coluna de dois cubos e aparece um quadradinho num lugar onde não há cubo."
   },
   "dica": "Projeção ortogonal: \"empurre\" cada cubo em linha reta até o plano. Confira **uma projeção de cada vez**: forma e posição.",
   "recursos": [
@@ -5670,7 +5670,7 @@
    }
   ],
   "professor": {
-   "analise": "**Objetivo:** visualizar projeções ortogonais em três planos.\n\n**O que facilita:** o sólido é simples (quatro cubos).\n\n**O que dificulta:** as cinco figuras são muito parecidas; é preciso comparar cada sombra com cuidado. Nesta ficha, as explicações dos distratores são gerais: a diferença está em detalhes da posição de cada sombra no quadriculado.\n\n**Dados do INEP:** H7 (identificar características de figuras planas ou espaciais); fácil.",
+   "analise": "**Objetivo:** visualizar projeções ortogonais em três planos.\n\n**O que facilita:** o sólido é simples (quatro cubos).\n\n**O que dificulta:** as cinco figuras são muito parecidas; é preciso comparar cada sombra com cuidado. O sólido é o mesmo nas cinco; muda só uma ou duas sombras: em A, a sombra da parede direita sobe um quadradinho e a da esquerda se afasta do canto; em B, só a da esquerda se afasta do canto; em C, a da esquerda está espelhada; em D, a do piso está espelhada. Um teste rápido: as sombras nas duas paredes precisam ter a mesma altura, e cada sombra de parede precisa estar alinhada com a sombra do piso.\n\n**Dados do INEP:** H7 (identificar características de figuras planas ou espaciais); fácil.",
    "em_sala": "Monte o sólido com cubinhos e use uma lanterna (ou a luz do projetor) perpendicular a uma parede para ver a sombra; repita para três direções. Jogos como Tetris 3D e softwares de modelagem também ajudam.",
    "atualidades": "Desenho técnico, arquitetura e impressão 3D usam vistas ortogonais (frontal, lateral e superior); o Tetris, que inspira a questão, completou 40 anos em 2024.",
    "recursos": [

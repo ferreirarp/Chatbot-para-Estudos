@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """ENEM 2020, aplicação regular, 2º dia (caderno 7, azul): fichas das questões 131 a 140 (a 135 foi anulada).
 
-Q131: no banco, as alternativas D e E trazem os números soltos "1" e "2" e "A + −B"; na prova
-impressa (PDF do INEP) o coeficiente é a fração ½ (A + ½B → C). A ficha segue a prova.
+Q131: a alternativa E da prova impressa é "A + ½B → C"; a fração ½, que chegava partida ao banco,
+foi reconstituída em data/enem/edicoes/edicoes.json. A ficha segue a prova.
 """
 from base import cl, mc, rec, recp, salvar
 from r2020reg_D2_comum import BIO, FIS, MAT, PROVA, QUI, fontes
@@ -19,7 +19,7 @@ F = {
         [rec("desc131", "correta", "Descomplica"), rec("anglo20", "analise", "Anglo Resolve")],
         [cl(QUI, "Relações da Química com as Tecnologias, a Sociedade e o Meio Ambiente", "Aspectos científico-tecnológicos, socioeconômicos e ambientais associados à obtenção ou produção de substâncias químicas", "Princípios da Química Verde"),
          cl(QUI, "Dinâmica das Transformações Químicas", "Fatores que alteram a velocidade de reação: concentração, pressão, temperatura e catalisador", "Catalisador não tóxico e seletividade")],
-        "**Objetivo:** aplicar os princípios da Química Verde a esquemas de reação.\n\n**O que facilita:** cada alternativa errada descumpre um princípio citado no texto.\n\n**O que dificulta:** D parece \"verde\" por usar pressão atmosférica, mas gera coprodutos.\n\n**Observação sobre os dados:** no banco, as alternativas D e E aparecem com os números soltos \"1\" e \"2\" e \"A + −B\", restos da fração ½ do coeficiente da alternativa E na prova impressa. A ficha usa o texto da prova.\n\n**Dados do INEP:** H26 (avaliar implicações sociais, ambientais e/ou econômicas na produção ou no consumo de recursos energéticos ou minerais); mediana.",
+        "**Objetivo:** aplicar os princípios da Química Verde a esquemas de reação.\n\n**O que facilita:** cada alternativa errada descumpre um princípio citado no texto.\n\n**O que dificulta:** D parece \"verde\" por usar pressão atmosférica, mas gera coprodutos.\n\n**Dados do INEP:** H26 (avaliar implicações sociais, ambientais e/ou econômicas na produção ou no consumo de recursos energéticos ou minerais); mediana.",
         "Apresente os 12 princípios da Química Verde e peça que os grupos avaliem cada alternativa como um \"auditor ambiental\", marcando quais princípios ela viola.",
         "A substituição de solventes, a catálise e o aproveitamento de resíduos (como a glicerina do biodiesel) são exemplos de Química Verde na indústria brasileira; o tema aparece em políticas de economia circular.",
         recp("desc131", "anglo20"),
@@ -96,12 +96,12 @@ F = {
         {"A": "27 cm = 3 × 9: usa 3 módulos em vez de 3,5 e ainda não dobra o raio.",
          "B": "32 cm é o **raio** (31,5 cm arredondado): o quadrado precisa ter lado igual ao **diâmetro**.",
          "C": "53 cm (52,5) sai de trocar as medidas: tomar o comprimento de 20 M = 150 cm (M = 7,5) e calcular o diâmetro 7 × 7,5.",
-         "E": "90 cm = 10 × 9: corresponde à metade do comprimento da bandeira, não ao círculo; não achamos um raciocínio comum que leve a esse valor."},
+         "E": "90 cm sai de tomar os 180 cm como se fossem a **largura** (14 módulos): M = 180 ÷ 14 ≈ 12,86 cm e diâmetro 7 × 12,86 = 90 cm. Com esse módulo, o comprimento (20 M ≈ 257 cm) não caberia no tecido."},
         "Para \"a maior possível\", teste **as duas dimensões** e fique com o menor módulo. O quadrado que contém o círculo tem lado = **diâmetro**.",
         [rec("desc136", "correta", "Descomplica"), rec("anglo20", "analise", "Anglo Resolve")],
         [cl(MAT, "Conhecimentos geométricos", "grandezas, unidades de medida e escalas", "Módulo da Bandeira Nacional e maior bandeira possível"),
          cl(MAT, "Conhecimentos geométricos", "circunferências", "Quadrado circunscrito ao círculo (lado = diâmetro)")],
-        "**Objetivo:** trabalhar proporção com restrição dupla e relação círculo-quadrado.\n\n**O que facilita:** os números fecham (M = 9).\n\n**O que dificulta:** escolher a dimensão limitante e lembrar de usar o diâmetro. Conferimos: 32 é o raio e 53 vem de trocar largura e comprimento. Um trecho de resolução publicada que vimos na busca cita 69 cm para o diâmetro; pela conta (2 × 3,5 × 9) o valor é 63 cm, que é o gabarito oficial (D).\n\n**Dados do INEP:** H18 (avaliar propostas de intervenção na realidade envolvendo variação de grandezas); mediana.",
+        "**Objetivo:** trabalhar proporção com restrição dupla e relação círculo-quadrado.\n\n**O que facilita:** os números fecham (M = 9).\n\n**O que dificulta:** escolher a dimensão limitante e lembrar de usar o diâmetro. Conferimos: 27 = 3 × 9, 32 é o raio, 53 vem de pôr os 150 cm no comprimento (M = 7,5) e 90 vem de pôr os 180 cm na largura (M = 180/14). Um trecho de resolução publicada que vimos na busca cita 69 cm para o diâmetro; pela conta (2 × 3,5 × 9) o valor é 63 cm, que é o gabarito oficial (D).\n\n**Dados do INEP:** H18 (avaliar propostas de intervenção na realidade envolvendo variação de grandezas); mediana.",
         "Peça que os alunos desenhem a bandeira em papel quadriculado com M = 1 quadradinho e depois calculem as medidas para outros tecidos. Discuta o desperdício de tecido azul ao recortar o círculo de um quadrado.",
         "A Lei 5.700/1971 é a base de todas as bandeiras oficiais; durante Copas do Mundo, fabricantes e torcedores enfrentam justamente o problema das proporções corretas.",
         recp("desc136", "anglo20"),
