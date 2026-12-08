@@ -229,10 +229,16 @@ def zonas_da_pagina(pagina) -> list[tuple[float, float, float, float]]:
     def atravessa(t: float, b: float) -> bool:
         # Uma divisória de colunas não é cruzada por nada; uma linha vertical
         # de gráfico ou tabela é (ex.: 2023 D2 CD7, página 17).
-        objs = pagina.chars + pagina.rects + pagina.curves + [
-            l for l in pagina.lines if l["bottom"] - l["top"] < 1.5]
+        objs = pagina.chars + [l for l in pagina.lines if l["bottom"] - l["top"] < 1.5]
+        # Linha que ocupa quase a página toda é a divisória mesmo; desenhos
+        # vetoriais podem ter partes escondidas (recortadas) que "cruzam" a
+        # linha sem aparecer (2020 D2 CD7, página 27). Aí só texto conta.
+        if b - t < 0.8 * (BASE - TOPO):
+            objs += pagina.rects + pagina.curves
+        # A faixa decorativa do cabeçalho "Questão N" pode encostar na ponta
+        # da divisória (2020 D2 CD7, página 27): só conta o que cruza o meio.
         return any(o["x0"] < DIVISORIA[0] - 1 and o["x1"] > DIVISORIA[1] + 1
-                   and o["bottom"] > t and o["top"] < b for o in objs)
+                   and o["bottom"] > t + 10 and o["top"] < b - 10 for o in objs)
 
     trechos = sorted((t, b) for t, b in candidatas if not atravessa(t, b))
     if not trechos:
