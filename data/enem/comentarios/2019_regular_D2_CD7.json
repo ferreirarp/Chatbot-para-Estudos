@@ -1613,5 +1613,724 @@
    "https://www.blogdovestibular.com/questoes/enem-2019-cobra-questao-sobre-lei-de-mendel.html",
    "https://curso-objetivo.br/vestibular/resolucao_comentada/enem/2019/2dia/enem2019_2dia.pdf"
   ]
+ },
+ "111": {
+  "enunciado": "Um tijolo de **2,5 kg** cai em queda livre de **5 m** e bate num capacete; o impacto dura **0,5 s**. Use g = 10 m/s² e despreze a resistência do ar.\n\nA pergunta: a força impulsiva média desse impacto equivale ao peso de quantos tijolos iguais?",
+  "correta": "**1. Velocidade ao chegar ao capacete** (conservação de energia ou Torricelli):\nv = √(2·g·h) = √(2 × 10 × 5) = **10 m/s**\n\n**2. Quantidade de movimento:** p = m·v = 2,5 × 10 = **25 kg·m/s**. O tijolo para, então Δp = 25.\n\n**3. Teorema do impulso:** F·Δt = Δp → F = 25 / 0,5 = **50 N**\n\n**4. Comparação:** peso de um tijolo = 2,5 × 10 = 25 N. 50 / 25 = **2 tijolos**. Resposta **A**.",
+  "distratores": {
+   "B": "5 aparece se a energia potencial (m·g·h = 125 J) for tratada como se fosse força: 125 / 25 = 5. Energia e força são grandezas diferentes.",
+   "C": "10 sai de dividir a energia (125 J) pelo tempo do impacto (0,5 s), obtendo 250 \"N\", e comparar com 25 N. Energia dividida por tempo é potência, não força.",
+   "D": "20 sai de dividir a força (50 N) pela **massa** do tijolo (2,5 kg) em vez do **peso** (25 N).",
+   "E": "50 é o valor da força em newtons, não o número de tijolos."
+  },
+  "dica": "Força média em colisão: **F = Δp / Δt**. Depois compare com o peso (m·g), não com a massa.",
+  "recursos": [
+   {
+    "titulo": "Questão 111 da prova azul do 2º dia do ENEM 2019 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2019/segundo-dia/forca-impulsiva-media-gerada-por-esse-impacto-equivale-ao-peso-de-quantos-tijolos-iguais/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   },
+   {
+    "titulo": "ENEM 2019: tijolo e capacete (Projeto Agatha)",
+    "url": "https://projetoagathaedu.com.br/resolucao-questoes-enem/fisica/dinamica/03-enem-2019-em-qualquer-obra-de-construcao-civil-e-fundamental-a-utilizacao-de-equipamentos-de-protecao-individual.php",
+    "tipo": "comentario",
+    "trecho": "analise",
+    "credito": "Projeto Agatha"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Física",
+    "conteudo": "O movimento, o equilíbrio e a descoberta de leis físicas",
+    "topico": "Lei da conservação da quantidade de movimento (momento linear) e teorema do impulso",
+    "subtopico": "Força média no impacto: F = Δp/Δt"
+   },
+   {
+    "disciplina": "Física",
+    "conteudo": "Energia, trabalho e potência",
+    "topico": "Conservação de energia mecânica e dissipação de energia",
+    "subtopico": "Velocidade de queda livre a partir da altura"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** encadear queda livre e teorema do impulso.\n\n**O que facilita:** os números dão contas exatas (10 m/s, 25, 50 N).\n\n**O que dificulta:** são três etapas, e cada distrator corresponde a um atalho errado; conferimos: 125/25 = 5, 250/25 = 10, 50/2,5 = 20, 50. Uma observação para o professor: a força que o capacete faz no tijolo é 50 N **mais** o peso (75 N, ou 3 tijolos); a questão considera só a parte impulsiva, como diz o enunciado (\"força impulsiva média\").\n\n**Dados do INEP:** H20 (caracterizar causas ou efeitos dos movimentos de partículas, substâncias, objetos ou corpos celestes); difícil.",
+   "em_sala": "Deixe cair um ovo sobre uma almofada e sobre o chão (dentro de um saco): mesma variação de quantidade de movimento, tempos diferentes. Peça que a turma calcule a força nos dois casos supondo tempos de 0,01 s e 0,3 s.",
+   "atualidades": "Normas de segurança do trabalho (NR-6 e NR-18) exigem capacete em obras; o casco e a suspensão interna aumentam o tempo de impacto e reduzem a força sobre a cabeça.",
+   "recursos": [
+    {
+     "titulo": "Questão 111 da prova azul do 2º dia do ENEM 2019 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2019/segundo-dia/forca-impulsiva-media-gerada-por-esse-impacto-equivale-ao-peso-de-quantos-tijolos-iguais/",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "ENEM 2019: tijolo e capacete (Projeto Agatha)",
+     "url": "https://projetoagathaedu.com.br/resolucao-questoes-enem/fisica/dinamica/03-enem-2019-em-qualquer-obra-de-construcao-civil-e-fundamental-a-utilizacao-de-equipamentos-de-protecao-individual.php",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Resolução comentada do ENEM 2019, 2º dia (Curso Objetivo)",
+     "url": "https://curso-objetivo.br/vestibular/resolucao_comentada/enem/2019/2dia/enem2019_2dia.pdf",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2019/segundo-dia/forca-impulsiva-media-gerada-por-esse-impacto-equivale-ao-peso-de-quantos-tijolos-iguais/",
+   "https://projetoagathaedu.com.br/resolucao-questoes-enem/fisica/dinamica/03-enem-2019-em-qualquer-obra-de-construcao-civil-e-fundamental-a-utilizacao-de-equipamentos-de-protecao-individual.php",
+   "https://curso-objetivo.br/vestibular/resolucao_comentada/enem/2019/2dia/enem2019_2dia.pdf"
+  ]
+ },
+ "112": {
+  "enunciado": "A destilação fracionada separa as frações do petróleo pela temperatura de ebulição. Um quadro mostra: fração 1 (até 20 °C, C₁ a C₄), fração 2 (30-180 °C, gasolina, C₆ a C₁₂), fração 3 (170-290 °C, querosene, C₁₁ a C₁₆) e **fração 4 (260-350 °C, óleo diesel, C₁₄ a C₁₈)**.\n\nA pergunta: por que a fração 4 se separa em temperaturas mais altas?",
+  "correta": "Hidrocarbonetos são apolares e se atraem por **forças de dispersão de London** (dipolo induzido). Quanto **maior a cadeia** (mais carbonos), maior a superfície de contato entre as moléculas e **mais intensas** essas forças.\n\nPara ferver, é preciso separar as moléculas umas das outras, vencendo essas atrações. A fração 4 tem as maiores cadeias (C₁₄ a C₁₈), então precisa de mais energia: temperatura mais alta. Resposta **D**.",
+  "distratores": {
+   "A": "A densidade também cresce com a cadeia, mas não é ela que determina a temperatura de ebulição; é a intensidade das atrações entre as moléculas.",
+   "B": "Ramificações fazem o contrário: diminuem a superfície de contato e **baixam** a temperatura de ebulição. O quadro também não fala de ramificações.",
+   "C": "Solubilidade no petróleo não explica a ebulição de cada fração; todas são misturas de hidrocarbonetos que se dissolvem entre si.",
+   "E": "Na ebulição as ligações **dentro** da molécula não se quebram; a cadeia continua inteira. Quebrar a cadeia é craqueamento, outro processo."
+  },
+  "dica": "Ebulição separa moléculas, não as quebra. Mais carbonos → forças intermoleculares mais fortes → ponto de ebulição maior.",
+  "recursos": [
+   {
+    "titulo": "Questão 112 da prova azul do 2º dia do ENEM 2019 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2019/segundo-dia/na-fracao-4-separacao-dos-compostos-ocorre-em-temperaturas-mais-eladas-porque/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   },
+   {
+    "titulo": "ENEM 2019: frações do petróleo (Projeto Agatha)",
+    "url": "https://projetoagathaedu.com.br/resolucao-questoes-enem/quimica/compostos-organicos/01-enem-2019-os-hidrocarbonetos-sao-moleculas-organicas-com-uma-serie-de-aplicacoes-industriais-por-exemplo.php",
+    "tipo": "comentario",
+    "trecho": "analise",
+    "credito": "Projeto Agatha"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Química",
+    "conteudo": "Materiais, suas propriedades e usos",
+    "topico": "Forças intermoleculares",
+    "subtopico": "Tamanho da cadeia e temperatura de ebulição de hidrocarbonetos"
+   },
+   {
+    "disciplina": "Química",
+    "conteudo": "Energias Químicas no Cotidiano",
+    "topico": "Petróleo, gás natural e carvão",
+    "subtopico": "Destilação fracionada do petróleo"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** relacionar tamanho da cadeia, forças intermoleculares e ebulição.\n\n**O que facilita:** o quadro mostra a relação crescente entre número de carbonos e temperatura.\n\n**O que dificulta:** E atrai muitos alunos que confundem ebulição com quebra de ligações covalentes; o INEP classificou a questão como dificílima.\n\n**Dados do INEP:** H23 (avaliar possibilidades de geração, uso ou transformação de energia em ambientes específicos); dificílima.",
+   "em_sala": "Compare os pontos de ebulição de metano, butano, octano e hexadecano numa tabela e peça um gráfico; depois mostre pentano x neopentano (mesma fórmula, ramificação diferente) para discutir B.",
+   "atualidades": "Refinarias brasileiras da Petrobras usam torres de destilação fracionada; o diesel, fração pesada, é o combustível mais consumido no país por causa do transporte rodoviário.",
+   "recursos": [
+    {
+     "titulo": "Questão 112 da prova azul do 2º dia do ENEM 2019 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2019/segundo-dia/na-fracao-4-separacao-dos-compostos-ocorre-em-temperaturas-mais-eladas-porque/",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "ENEM 2019: frações do petróleo (Projeto Agatha)",
+     "url": "https://projetoagathaedu.com.br/resolucao-questoes-enem/quimica/compostos-organicos/01-enem-2019-os-hidrocarbonetos-sao-moleculas-organicas-com-uma-serie-de-aplicacoes-industriais-por-exemplo.php",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Resolução comentada do ENEM 2019, 2º dia (Curso Objetivo)",
+     "url": "https://curso-objetivo.br/vestibular/resolucao_comentada/enem/2019/2dia/enem2019_2dia.pdf",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2019/segundo-dia/na-fracao-4-separacao-dos-compostos-ocorre-em-temperaturas-mais-eladas-porque/",
+   "https://projetoagathaedu.com.br/resolucao-questoes-enem/quimica/compostos-organicos/01-enem-2019-os-hidrocarbonetos-sao-moleculas-organicas-com-uma-serie-de-aplicacoes-industriais-por-exemplo.php",
+   "https://curso-objetivo.br/vestibular/resolucao_comentada/enem/2019/2dia/enem2019_2dia.pdf"
+  ]
+ },
+ "113": {
+  "enunciado": "No **espectrômetro de massa de tempo de voo**, um íon de carga q entra num campo magnético constante B e faz uma **hélice**: movimento circular uniforme no plano yz mais translação em x. A velocidade angular do movimento circular **não depende** da velocidade inicial. O aparelho mede o tempo **t** de **N voltas**.\n\nA pergunta: qual é a massa do íon?",
+  "correta": "Na parte circular, a **força magnética** é a resultante centrípeta:\nq·v·B = m·v²/R → v/R = q·B/m\n\nComo ω = v/R, a velocidade angular é **ω = qB/m** (não depende de v, como diz o texto). O período de uma volta é:\nT = 2π/ω = **2πm/(qB)**\n\nN voltas levam t = N·T = N·2πm/(qB). Isolando m:\n\n**m = qBt / (2πN)**. Resposta **A**.",
+  "distratores": {
+   "B": "qBt/(πN) é o dobro do correto: equivale a usar π, e não 2π, como o ângulo de uma volta completa.",
+   "C": "2qBt/(πN) vale quatro vezes o valor correto. Não encontramos um erro natural que leve a ele: exigiria um período de πm/(2qB), que não sai da igualdade entre força magnética e força centrípeta.",
+   "D": "qBt/N sai de tomar o período como m/(qB), esquecendo o 2π da volta completa (confunde período com 1/ω).",
+   "E": "2qBt/N não tem o π, que sempre aparece no período de um movimento circular (uma volta = 2π rad). Não identificamos a conta que leva a ele; o valor é 4π (cerca de 12,6) vezes maior que o correto."
+  },
+  "dica": "Iguale **força magnética = força centrípeta**, tire ω = qB/m e use T = 2π/ω. O tempo total é N períodos.",
+  "recursos": [
+   {
+    "titulo": "Questão 113 da prova azul do 2º dia do ENEM 2019 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2019/segundo-dia/massa-ion-medida-por-esse-dispositivo-sera/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   },
+   {
+    "titulo": "ENEM 2019 cobra questão sobre espectrômetro de massa (Blog do Vestibular)",
+    "url": "https://www.blogdovestibular.com/questoes/enem-2019-cobra-questao-sobre-espectrometro-de-massa.html",
+    "tipo": "comentario",
+    "trecho": "analise",
+    "credito": "Blog do Vestibular"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Física",
+    "conteudo": "Fenômenos Elétricos e Magnéticos",
+    "topico": "Campo magnético",
+    "subtopico": "Força magnética sobre carga em movimento e MCU"
+   },
+   {
+    "disciplina": "Física",
+    "conteudo": "O movimento, o equilíbrio e a descoberta de leis físicas",
+    "topico": "Noção de força centrípeta e sua quantificação",
+    "subtopico": "Período do movimento circular de um íon"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** deduzir a massa de um íon a partir do período do movimento num campo magnético.\n\n**O que facilita:** o texto antecipa que ω não depende de v.\n\n**O que dificulta:** a manipulação algébrica sem números; quem esquece o 2π (D) ou erra o fator (B) tem alternativas prontas.\n\n**Dados do INEP:** H21 (utilizar leis físicas e/ou químicas para interpretar processos naturais ou tecnológicos (termodinâmica e/ou eletromagnetismo)); mediana.",
+   "em_sala": "Faça a dedução no quadro e depois substitua valores (próton: q = 1,6 × 10⁻¹⁹ C, B = 1 T) para calcular o período. Mostre que dobrar a massa dobra o tempo: é assim que o aparelho \"pesa\" os íons.",
+   "atualidades": "Espectrômetros de massa são usados em exames antidoping, em testes de triagem neonatal e na datação por carbono-14.",
+   "recursos": [
+    {
+     "titulo": "Questão 113 da prova azul do 2º dia do ENEM 2019 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2019/segundo-dia/massa-ion-medida-por-esse-dispositivo-sera/",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "ENEM 2019 cobra questão sobre espectrômetro de massa (Blog do Vestibular)",
+     "url": "https://www.blogdovestibular.com/questoes/enem-2019-cobra-questao-sobre-espectrometro-de-massa.html",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Resolução comentada do ENEM 2019, 2º dia (Curso Objetivo)",
+     "url": "https://curso-objetivo.br/vestibular/resolucao_comentada/enem/2019/2dia/enem2019_2dia.pdf",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2019/segundo-dia/massa-ion-medida-por-esse-dispositivo-sera/",
+   "https://www.blogdovestibular.com/questoes/enem-2019-cobra-questao-sobre-espectrometro-de-massa.html",
+   "https://curso-objetivo.br/vestibular/resolucao_comentada/enem/2019/2dia/enem2019_2dia.pdf"
+  ]
+ },
+ "114": {
+  "enunciado": "Os **retrovírus** (família Retroviridae) produzem **DNA a partir de RNA**. Alguns infectam só humanos, sem vetores ou reservatórios, e causam muitas mortes. Pesquisadores têm produzido medicamentos para tratar essas infecções.\n\nA pergunta: que avanço tecnológico tem contribuído para o tratamento?",
+  "correta": "O exemplo mais conhecido é o **HIV**. Ele precisa da enzima **transcriptase reversa** para transformar seu RNA em DNA e de outras enzimas (integrase, protease) para se multiplicar.\n\nOs **antirretrovirais** bloqueiam essas enzimas, dificultando a **reprodução do vírus** no organismo. É o que permite que pessoas com HIV vivam muitos anos com carga viral indetectável. Resposta **E**.",
+  "distratores": {
+   "A": "O texto diz que esses retrovírus **não precisam de vetores**; não há vetor a controlar.",
+   "B": "Soros contêm anticorpos prontos; \"soro mutagênico\" não existe como tratamento, e induzir mutações não ajudaria o paciente.",
+   "C": "Equipamento de proteção individual é **prevenção** para profissionais, não tratamento de quem já está infectado.",
+   "D": "Vacinas são preventivas, e não existe vacina eficaz contra o HIV até hoje. A pergunta é sobre **tratamento**."
+  },
+  "dica": "A pergunta é sobre **tratamento** (depois da infecção). Retrovírus → enzimas virais → **antirretrovirais**.",
+  "recursos": [
+   {
+    "titulo": "Questão 114 da prova azul do 2º dia do ENEM 2019 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2019/segundo-dia/que-avancos-tecnologicos-tem-contribuido-para-o-tratamento-dessas-infeccoes-virais/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   },
+   {
+    "titulo": "Retrovírus: questão do ENEM 2019 (Profez)",
+    "url": "https://profez.com.br/questoes-enem/2019/biologia/na-familia-retroviridae-encontramse-diversos-virus-que-infectam-aves-e-mamiferos-sendo-caracterizada-pela-producao-2",
+    "tipo": "comentario",
+    "trecho": "analise",
+    "credito": "Profez"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Identidade dos seres vivos",
+    "topico": "Vírus, procariontes e eucariontes",
+    "subtopico": "Retrovírus e transcriptase reversa"
+   },
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Qualidade de vida das populações humanas",
+    "topico": "Doenças sexualmente transmissíveis",
+    "subtopico": "Tratamento antirretroviral do HIV"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** associar o ciclo dos retrovírus ao mecanismo dos antirretrovirais.\n\n**O que facilita:** o próprio nome \"antirretroviral\" aponta para os retrovírus.\n\n**O que dificulta:** D atrai quem não separa prevenção de tratamento.\n\n**Dados do INEP:** H8 (identificar etapas em processos de obtenção, transformação, utilização ou reciclagem de recursos naturais); mediana.",
+   "em_sala": "Desenhe o ciclo do HIV (entrada, transcrição reversa, integração, montagem, saída) e peça que os alunos indiquem onde agem os diferentes antirretrovirais e a PrEP.",
+   "atualidades": "O Brasil distribui antirretrovirais gratuitamente pelo SUS desde 1996 e oferece PrEP e PEP; a política é considerada referência internacional no combate à aids.",
+   "recursos": [
+    {
+     "titulo": "Questão 114 da prova azul do 2º dia do ENEM 2019 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2019/segundo-dia/que-avancos-tecnologicos-tem-contribuido-para-o-tratamento-dessas-infeccoes-virais/",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Retrovírus: questão do ENEM 2019 (Profez)",
+     "url": "https://profez.com.br/questoes-enem/2019/biologia/na-familia-retroviridae-encontramse-diversos-virus-que-infectam-aves-e-mamiferos-sendo-caracterizada-pela-producao-2",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "ENEM 2019: família Retroviridae (Projeto Agatha)",
+     "url": "https://projetoagathaedu.com.br/resolucao-questoes-enem/biologia/biotecnologia-1/19-enem-2019-na-familia-retroviridae-encontram-se-diversos-virus-que-infectam-aves-e-mamiferos-sendo.php",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Resolução comentada do ENEM 2019, 2º dia (Curso Objetivo)",
+     "url": "https://curso-objetivo.br/vestibular/resolucao_comentada/enem/2019/2dia/enem2019_2dia.pdf",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2019/segundo-dia/que-avancos-tecnologicos-tem-contribuido-para-o-tratamento-dessas-infeccoes-virais/",
+   "https://profez.com.br/questoes-enem/2019/biologia/na-familia-retroviridae-encontramse-diversos-virus-que-infectam-aves-e-mamiferos-sendo-caracterizada-pela-producao-2",
+   "https://projetoagathaedu.com.br/resolucao-questoes-enem/biologia/biotecnologia-1/19-enem-2019-na-familia-retroviridae-encontram-se-diversos-virus-que-infectam-aves-e-mamiferos-sendo.php",
+   "https://curso-objetivo.br/vestibular/resolucao_comentada/enem/2019/2dia/enem2019_2dia.pdf"
+  ]
+ },
+ "115": {
+  "enunciado": "O concreto é feito de cimento, **areia** (tirada de leitos de rios), **brita** (rocha fragmentada) e água. Propõe-se usar **concreto reciclado moído** no lugar do **particulado rochoso graúdo** na fabricação de concreto novo, com as mesmas propriedades.\n\nA pergunta: qual é o benefício ambiental dessa proposta?",
+  "correta": "O \"particulado rochoso graúdo\" é a **brita**, a parte de pedra do concreto (a areia é o agregado miúdo). Se o concreto velho moído toma o lugar da brita, é preciso **extrair e britar menos rocha** em pedreiras, além de dar destino ao entulho.\n\nResposta **A**: redução da extração da brita.",
+  "distratores": {
+   "B": "A areia é o agregado **miúdo**; a proposta substitui só o graúdo. O consumo de areia continua o mesmo.",
+   "C": "A receita continua precisando de água para hidratar o cimento; nada indica que o consumo de água caia.",
+   "D": "Continua-se produzindo concreto na mesma quantidade; o que muda é a origem de um dos ingredientes.",
+   "E": "O cimento continua sendo usado; o concreto reciclado entra no lugar da brita, não do cimento."
+  },
+  "dica": "Veja **qual ingrediente** foi substituído: \"graúdo\" = brita. O benefício é deixar de extrair aquele material.",
+  "recursos": [
+   {
+    "titulo": "Questão 115 da prova azul do 2º dia do ENEM 2019 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2019/segundo-dia/o-beneficio-ambiental-gerado-nessa-proposta-e-reducao-doa/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   },
+   {
+    "titulo": "Resolução comentada do ENEM 2019, 2º dia (Curso Objetivo)",
+    "url": "https://curso-objetivo.br/vestibular/resolucao_comentada/enem/2019/2dia/enem2019_2dia.pdf",
+    "tipo": "comentario",
+    "trecho": "analise",
+    "credito": "Curso Objetivo"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Química",
+    "conteudo": "Relações da Química com as Tecnologias, a Sociedade e o Meio Ambiente",
+    "topico": "Mineração e Metalurgia",
+    "subtopico": "Agregados reciclados e redução da extração de brita"
+   },
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Ecologia e ciências ambientais",
+    "topico": "Exploração e uso de recursos naturais",
+    "subtopico": "Reciclagem de resíduos da construção civil"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** identificar o recurso natural poupado por uma reciclagem.\n\n**O que facilita:** o texto define brita como fragmentação de rochas e fala em particulado \"graúdo\".\n\n**O que dificulta:** quem não sabe que areia é o agregado miúdo pode marcar B.\n\n**Dados do INEP:** H26 (avaliar implicações sociais, ambientais e/ou econômicas na produção ou no consumo de recursos energéticos ou minerais); fácil.",
+   "em_sala": "Leve amostras de areia, brita e concreto quebrado. Peça que a turma classifique pelo tamanho dos grãos e discuta quais impactos (pedreiras, dragagem de rios, entulho) cada material provoca.",
+   "atualidades": "A resolução Conama 307 obriga a gestão dos resíduos da construção civil, e várias prefeituras mantêm usinas de reciclagem de entulho que produzem agregado reciclado.",
+   "recursos": [
+    {
+     "titulo": "Questão 115 da prova azul do 2º dia do ENEM 2019 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2019/segundo-dia/o-beneficio-ambiental-gerado-nessa-proposta-e-reducao-doa/",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Resolução comentada do ENEM 2019, 2º dia (Curso Objetivo)",
+     "url": "https://curso-objetivo.br/vestibular/resolucao_comentada/enem/2019/2dia/enem2019_2dia.pdf",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2019/segundo-dia/o-beneficio-ambiental-gerado-nessa-proposta-e-reducao-doa/",
+   "https://curso-objetivo.br/vestibular/resolucao_comentada/enem/2019/2dia/enem2019_2dia.pdf"
+  ]
+ },
+ "116": {
+  "enunciado": "A **fluidez** da membrana depende das caudas dos fosfolipídios: quanto **maiores as interações** entre eles, **menor** a fluidez. O texto diz que o tamanho e o grau de **insaturação** das caudas influenciam. A figura mostra cinco bicamadas: I (caudas curtas e retas), II (caudas curtas, todas com dobras), III (curtas, algumas com dobra), IV (longas e retas), V (longas, algumas com dobra).\n\nA pergunta: qual bicamada tem maior fluidez?",
+  "correta": "Duas regras:\n- **Caudas curtas** têm menos superfície de contato → interações mais fracas.\n- **Insaturações** (ligações duplas) criam **dobras** na cauda, que afastam as moléculas vizinhas → interações mais fracas.\n\nA bicamada **II** reúne as duas coisas: caudas **curtas** e **todas** com dobras (insaturadas). Tem as menores interações e, portanto, a **maior fluidez**. Resposta **B**.",
+  "distratores": {
+   "A": "Em I as caudas são curtas, mas **retas** (saturadas): elas se encaixam bem e interagem mais que em II.",
+   "C": "Em III só parte das caudas tem dobras; as retas ainda se empacotam e reduzem a fluidez em relação a II.",
+   "D": "IV tem caudas **longas e saturadas**: é a de maior interação e **menor** fluidez.",
+   "E": "V tem dobras, mas as caudas são longas, o que aumenta as interações em relação a II."
+  },
+  "dica": "Membrana mais fluida = caudas **curtas** e **insaturadas** (com dobras). Procure a figura que junta as duas coisas.",
+  "recursos": [
+   {
+    "titulo": "Questão 116 da prova azul do 2º dia do ENEM 2019 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2019/segundo-dia/qual-das-bicamadas-lipidicas-apresentadas-possui-maior-fluidez/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   },
+   {
+    "titulo": "Fluidez da membrana: questão do ENEM 2019 (Profez)",
+    "url": "https://profez.com.br/questoes-enem/2019/biologia/a-fluidez-da-membrana-celular-e-caracterizada-pela-capacidade-de-movimento-das-moleculas-componentes-dessa-2",
+    "tipo": "comentario",
+    "trecho": "analise",
+    "credito": "Profez"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Moléculas, células e tecidos",
+    "topico": "Estrutura e fisiologia celular: membrana, citoplasma e núcleo",
+    "subtopico": "Fluidez da membrana e composição dos fosfolipídios"
+   },
+   {
+    "disciplina": "Química",
+    "conteudo": "Materiais, suas propriedades e usos",
+    "topico": "Forças intermoleculares",
+    "subtopico": "Insaturação, tamanho da cadeia e empacotamento de lipídios"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** interpretar um modelo de membrana usando tamanho de cadeia e insaturação.\n\n**O que facilita:** o texto dá a regra (mais interação, menos fluidez).\n\n**O que dificulta:** é preciso combinar dois critérios na figura; V e III têm dobras, mas não as duas características juntas.\n\n**Dados do INEP:** H15 (interpretar modelos e experimentos para explicar fenômenos ou processos biológicos); mediana.",
+   "em_sala": "Compare manteiga e óleo de cozinha à temperatura ambiente e relacione com gorduras saturadas (retas, empacotadas) e insaturadas (dobradas). Depois peça que os alunos expliquem por que peixes de água fria têm membranas mais ricas em ácidos graxos insaturados.",
+   "atualidades": "A indústria de alimentos usa a hidrogenação (saturação) de óleos para fabricar gorduras sólidas; as gorduras trans resultantes foram banidas no Brasil pela Anvisa a partir de 2023.",
+   "recursos": [
+    {
+     "titulo": "Questão 116 da prova azul do 2º dia do ENEM 2019 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2019/segundo-dia/qual-das-bicamadas-lipidicas-apresentadas-possui-maior-fluidez/",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Fluidez da membrana: questão do ENEM 2019 (Profez)",
+     "url": "https://profez.com.br/questoes-enem/2019/biologia/a-fluidez-da-membrana-celular-e-caracterizada-pela-capacidade-de-movimento-das-moleculas-componentes-dessa-2",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "ENEM 2019: fluidez da membrana celular (Projeto Agatha)",
+     "url": "https://projetoagathaedu.com.br/resolucao-questoes-enem/biologia/citologia-1/06-enem-2019-a-fluidez-da-membrana-celular-e-caracterizada-pela-capacidade-de-movimento-das-moleculas-componentes.php",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Resolução comentada do ENEM 2019, 2º dia (Curso Objetivo)",
+     "url": "https://curso-objetivo.br/vestibular/resolucao_comentada/enem/2019/2dia/enem2019_2dia.pdf",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2019/segundo-dia/qual-das-bicamadas-lipidicas-apresentadas-possui-maior-fluidez/",
+   "https://profez.com.br/questoes-enem/2019/biologia/a-fluidez-da-membrana-celular-e-caracterizada-pela-capacidade-de-movimento-das-moleculas-componentes-dessa-2",
+   "https://projetoagathaedu.com.br/resolucao-questoes-enem/biologia/citologia-1/06-enem-2019-a-fluidez-da-membrana-celular-e-caracterizada-pela-capacidade-de-movimento-das-moleculas-componentes.php",
+   "https://curso-objetivo.br/vestibular/resolucao_comentada/enem/2019/2dia/enem2019_2dia.pdf"
+  ]
+ },
+ "117": {
+  "enunciado": "Uma professora queimou **2,5 g** de castanha-de-caju para aquecer **350 g de água** a **20 °C**. A tabela nutricional diz que **10 g** têm **70 kcal**. Ela concluiu que **50%** da energia foi aproveitada. O calor específico da água é 1 cal/(g·°C).\n\nA pergunta: qual foi a temperatura final da água?",
+  "correta": "**1. Energia da castanha queimada:** 70 kcal em 10 g → em 2,5 g: 70 × 2,5/10 = **17,5 kcal = 17 500 cal**.\n\n**2. Energia aproveitada (50%):** 17 500 × 0,5 = **8 750 cal**.\n\n**3. Aquecimento da água:** Q = m·c·ΔT → 8 750 = 350 × 1 × ΔT → ΔT = **25 °C**.\n\n**4. Temperatura final:** 20 + 25 = **45 °C**. Resposta **C**.",
+  "distratores": {
+   "A": "25 °C é a **variação** de temperatura; faltou somar a temperatura inicial de 20 °C.",
+   "B": "27 °C exigiria uma variação de 7 °C, ou seja, só 2 450 cal (14% da energia da castanha). Não encontramos uma conta da questão que leve a esse valor.",
+   "D": "50 °C é a variação que se teria com **100%** de aproveitamento (17 500/350), sem somar os 20 °C.",
+   "E": "70 °C considera que **toda** a energia foi aproveitada (ΔT = 50 °C) e soma os 20 °C: ignora os 50%."
+  },
+  "dica": "Calorimetria em 4 passos: energia disponível → energia aproveitada → ΔT = Q/(m·c) → T final = T inicial + ΔT.",
+  "recursos": [
+   {
+    "titulo": "Questão 117 da prova azul do 2º dia do ENEM 2019 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2019/segundo-dia/qual-foi-temperatura-da-agua-em-grau-celsius-medida-ao-final-experimento/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   },
+   {
+    "titulo": "Questão 117 do ENEM 2019: calorimetria, resolução comentada (Plataforma Assaad)",
+    "url": "https://plataformaassaad.com.br/questao-117-caderno-azul-do-enem-2019-dia-2/",
+    "tipo": "comentario",
+    "trecho": "analise",
+    "credito": "Plataforma Assaad"
+   },
+   {
+    "titulo": "ENEM 2019: castanha-de-caju e calorimetria (Projeto Agatha)",
+    "url": "https://projetoagathaedu.com.br/resolucao-questoes-enem/fisica/termologia/09-enem-2019-em-uma-aula-experimental-de-calorimetria-uma-professora-queimou-2-5-g-de-castanha-de-caju-crua-para.php",
+    "tipo": "comentario",
+    "trecho": "dica",
+    "credito": "Projeto Agatha"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Física",
+    "conteudo": "O calor e os fenômenos térmicos",
+    "topico": "Capacidade calorífica e calor específico",
+    "subtopico": "Calorímetro com alimento: Q = m·c·ΔT"
+   },
+   {
+    "disciplina": "Química",
+    "conteudo": "Transformações Químicas e Energia",
+    "topico": "Transformações químicas e energia calorífica",
+    "subtopico": "Energia dos alimentos e rendimento da queima"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** usar dados de rótulo nutricional num problema de calorimetria.\n\n**O que facilita:** a água tem c = 1, o que simplifica muito.\n\n**O que dificulta:** são vários passos (proporção, rendimento, ΔT, temperatura final); conferimos os distratores: 25 (só ΔT), 50 (ΔT sem os 50%), 70 (sem os 50% e somando 20). O valor 27 não tem origem que tenhamos encontrado.\n\n**Dados do INEP:** H21 (utilizar leis físicas e/ou químicas para interpretar processos naturais ou tecnológicos (termodinâmica e/ou eletromagnetismo)); difícil.",
+   "em_sala": "Repita o experimento com amendoim ou castanha preso num clipe, uma lata com água e um termômetro. Compare a energia medida com a do rótulo e discuta para onde foi o resto.",
+   "atualidades": "Rótulos nutricionais no Brasil seguem a RDC 429/2020 da Anvisa, que passou a exigir a rotulagem frontal com lupa para alto teor de açúcar, gordura saturada e sódio.",
+   "recursos": [
+    {
+     "titulo": "Questão 117 da prova azul do 2º dia do ENEM 2019 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2019/segundo-dia/qual-foi-temperatura-da-agua-em-grau-celsius-medida-ao-final-experimento/",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Questão 117 do ENEM 2019: calorimetria, resolução comentada (Plataforma Assaad)",
+     "url": "https://plataformaassaad.com.br/questao-117-caderno-azul-do-enem-2019-dia-2/",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "ENEM 2019: castanha-de-caju e calorimetria (Projeto Agatha)",
+     "url": "https://projetoagathaedu.com.br/resolucao-questoes-enem/fisica/termologia/09-enem-2019-em-uma-aula-experimental-de-calorimetria-uma-professora-queimou-2-5-g-de-castanha-de-caju-crua-para.php",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Resolução comentada do ENEM 2019, 2º dia (Curso Objetivo)",
+     "url": "https://curso-objetivo.br/vestibular/resolucao_comentada/enem/2019/2dia/enem2019_2dia.pdf",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2019/segundo-dia/qual-foi-temperatura-da-agua-em-grau-celsius-medida-ao-final-experimento/",
+   "https://plataformaassaad.com.br/questao-117-caderno-azul-do-enem-2019-dia-2/",
+   "https://projetoagathaedu.com.br/resolucao-questoes-enem/fisica/termologia/09-enem-2019-em-uma-aula-experimental-de-calorimetria-uma-professora-queimou-2-5-g-de-castanha-de-caju-crua-para.php",
+   "https://curso-objetivo.br/vestibular/resolucao_comentada/enem/2019/2dia/enem2019_2dia.pdf"
+  ]
+ },
+ "118": {
+  "enunciado": "As **baterias de zinco-ar** combinam oxigênio do ar e **zinco metálico** em eletrólito **alcalino**. O esquema mostra: no eletrodo poroso entra O₂ e sai OH⁻; no eletrodo de zinco forma-se **Zn(OH)₄²⁻**.\n\nA pergunta: qual espécie é formada no ânodo?",
+  "correta": "**Ânodo** é onde ocorre a **oxidação**. Quem se oxida é o **zinco**, que perde elétrons e passa a Zn²⁺. Em meio básico, o Zn²⁺ se combina com OH⁻:\n\nZn + 4 OH⁻ → **Zn(OH)₄²⁻** + 2 e⁻\n\nNo cátodo (eletrodo poroso), o O₂ é reduzido: O₂ + 2 H₂O + 4 e⁻ → 4 OH⁻. Resposta **E**.",
+  "distratores": {
+   "A": "Não há formação de H₂ nessa bateria; o que se reduz no cátodo é o O₂.",
+   "B": "O O₂ é **consumido** (entra pelo eletrodo poroso), não formado.",
+   "C": "Água participa da reação do cátodo como reagente; não é o produto do ânodo.",
+   "D": "OH⁻ é formado no **cátodo**, pela redução do O₂; no ânodo ele é consumido."
+  },
+  "dica": "Ânodo = **oxidação**. Ache quem perde elétrons (o metal) e veja em que ele se transforma no esquema.",
+  "recursos": [
+   {
+    "titulo": "Questão 118 da prova azul do 2º dia do ENEM 2019 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2019/segundo-dia/no-funcionamento-da-bacteria-especie-quimica-formada-no-anodo-e/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   },
+   {
+    "titulo": "ENEM 2019 cobra questão sobre pilhas (Blog do Vestibular)",
+    "url": "https://www.blogdovestibular.com/questoes/enem-2019-cobra-questao-sobre-pilhas.html",
+    "tipo": "comentario",
+    "trecho": "analise",
+    "credito": "Blog do Vestibular"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Química",
+    "conteudo": "Transformações Químicas e Energia",
+    "topico": "Pilha",
+    "subtopico": "Bateria zinco-ar: oxidação do zinco no ânodo"
+   },
+   {
+    "disciplina": "Química",
+    "conteudo": "Transformações Químicas e Energia",
+    "topico": "Reação de oxirredução",
+    "subtopico": "Semirreações em meio alcalino"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** identificar a semirreação do ânodo a partir de um esquema.\n\n**O que facilita:** o esquema mostra Zn(OH)₄²⁻ saindo do eletrodo de zinco.\n\n**O que dificulta:** saber que ânodo é o polo da oxidação; a questão teve desempenho muito baixo (classificada pelo INEP como \"impossível\"), provavelmente porque muitos marcaram OH⁻, que aparece em destaque na figura.\n\n**Dados do INEP:** H25 (caracterizar materiais ou substâncias, identificando etapas, rendimentos ou implicações de sua obtenção ou produção); impossível.",
+   "em_sala": "Monte uma pilha de limão ou uma pilha de alumínio-ar (papel-alumínio, carvão ativado e água salgada) e peça que os alunos identifiquem ânodo, cátodo e as semirreações.",
+   "atualidades": "Baterias de zinco-ar são usadas em aparelhos auditivos e estudadas para armazenar energia de fontes renováveis, por usarem metal barato e oxigênio do ar.",
+   "recursos": [
+    {
+     "titulo": "Questão 118 da prova azul do 2º dia do ENEM 2019 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2019/segundo-dia/no-funcionamento-da-bacteria-especie-quimica-formada-no-anodo-e/",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "ENEM 2019 cobra questão sobre pilhas (Blog do Vestibular)",
+     "url": "https://www.blogdovestibular.com/questoes/enem-2019-cobra-questao-sobre-pilhas.html",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Resolução comentada do ENEM 2019, 2º dia (Curso Objetivo)",
+     "url": "https://curso-objetivo.br/vestibular/resolucao_comentada/enem/2019/2dia/enem2019_2dia.pdf",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2019/segundo-dia/no-funcionamento-da-bacteria-especie-quimica-formada-no-anodo-e/",
+   "https://www.blogdovestibular.com/questoes/enem-2019-cobra-questao-sobre-pilhas.html",
+   "https://curso-objetivo.br/vestibular/resolucao_comentada/enem/2019/2dia/enem2019_2dia.pdf"
+  ]
+ },
+ "119": {
+  "enunciado": "Dois amigos calibram pneus de bicicleta. Os pneus são iguais, exceto que o da **bicicleta A** (corrida) é **mais estreito** que o da **B** (passeio). Sob os mesmos esforços, o pneu de A **deforma muito menos**. As massas de ar são proporcionais aos **volumes** dos pneus.\n\nA pergunta: como se comparam as pressões e as massas de ar?",
+  "correta": "**Pressão:** o pneu que deforma menos sob o mesmo esforço é o que está **mais \"duro\"**, ou seja, com **maior pressão** interna. Então **pA > pB**.\n\n**Massa:** o enunciado diz que a massa de ar é proporcional ao volume. O pneu de A é mais estreito → **menor volume** → **mA < mB**.\n\nResposta **B**: pA > pB e mA < mB.",
+  "distratores": {
+   "A": "Inverte a pressão: o pneu que deforma menos é o de **maior** pressão.",
+   "C": "Os volumes são diferentes (A é mais estreito), e o enunciado manda considerar a massa proporcional ao volume, então as massas não são iguais.",
+   "D": "Erra a pressão e a massa.",
+   "E": "Segue o senso comum de que \"mais pressão = mais ar\". Aqui a massa depende do volume, que é menor em A."
+  },
+  "dica": "Separe as duas grandezas: **deformação** indica pressão; **volume** indica massa de ar (pelo próprio enunciado).",
+  "recursos": [
+   {
+    "titulo": "Questão 119 da prova azul do 2º dia do ENEM 2019 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2019/segundo-dia/comparando-pressoes-e-massas-de-ar-comprimido-nos-pneus-das-bicicletas-temos/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   },
+   {
+    "titulo": "ENEM 2019: pressão e massa de gases (Blog do Vestibular)",
+    "url": "https://www.blogdovestibular.com/questoes/enem-2019-pressao-massa-gases.html",
+    "tipo": "comentario",
+    "trecho": "analise",
+    "credito": "Blog do Vestibular"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Física",
+    "conteudo": "O calor e os fenômenos térmicos",
+    "topico": "Comportamento de Gases ideais",
+    "subtopico": "Pressão e quantidade de ar em pneus de volumes diferentes"
+   },
+   {
+    "disciplina": "Física",
+    "conteudo": "O movimento, o equilíbrio e a descoberta de leis físicas",
+    "topico": "A hidrostática: aspectos históricos e variáveis relevantes",
+    "subtopico": "Pressão interna e deformação"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** interpretar uma situação de calibração separando pressão de quantidade de gás.\n\n**O que facilita:** o enunciado dá as duas pistas (deformação e proporcionalidade com o volume).\n\n**O que dificulta:** E atrai quem associa automaticamente pressão maior a mais ar.\n\n**Dados do INEP:** H6 (relacionar informações para compreender manuais de instalação ou utilização de aparelhos ou sistemas tecnológicos); mediana.",
+   "em_sala": "Mostre os valores de calibração impressos em pneus de bicicleta de corrida (cerca de 100 psi) e de passeio (cerca de 40 psi). Peça que a turma explique, com pV = nRT, por que um pneu fino pode ter mais pressão e menos ar.",
+   "atualidades": "Calibradores de postos medem pressão, não quantidade de ar; fabricantes indicam pressões diferentes conforme a largura do pneu e o peso do ciclista.",
+   "recursos": [
+    {
+     "titulo": "Questão 119 da prova azul do 2º dia do ENEM 2019 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2019/segundo-dia/comparando-pressoes-e-massas-de-ar-comprimido-nos-pneus-das-bicicletas-temos/",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "ENEM 2019: pressão e massa de gases (Blog do Vestibular)",
+     "url": "https://www.blogdovestibular.com/questoes/enem-2019-pressao-massa-gases.html",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Resolução comentada do ENEM 2019, 2º dia (Curso Objetivo)",
+     "url": "https://curso-objetivo.br/vestibular/resolucao_comentada/enem/2019/2dia/enem2019_2dia.pdf",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2019/segundo-dia/comparando-pressoes-e-massas-de-ar-comprimido-nos-pneus-das-bicicletas-temos/",
+   "https://www.blogdovestibular.com/questoes/enem-2019-pressao-massa-gases.html",
+   "https://curso-objetivo.br/vestibular/resolucao_comentada/enem/2019/2dia/enem2019_2dia.pdf"
+  ]
+ },
+ "120": {
+  "enunciado": "Três corantes naturais são mostrados: **bixina** (urucum), **licopeno** (tomate) e **β-caroteno** (cenoura e laranja). Todos têm cadeias longas com muitas ligações duplas.\n\nA pergunta: que propriedade comum às três estruturas confere cor a esses compostos?",
+  "correta": "Nas três estruturas há uma longa sequência de ligações **duplas alternadas com simples** (C=C−C=C−...): é uma **cadeia conjugada**. Os elétrons das duplas ficam espalhados por toda essa região.\n\nQuanto mais longa a conjugação, menor a energia necessária para excitar esses elétrons, e a molécula passa a **absorver luz visível** (azul-esverdeada). O que não é absorvido chega aos olhos: laranja e vermelho. Resposta **A**.",
+  "distratores": {
+   "B": "As três têm ramificações (metilas), mas ramificação não faz uma molécula absorver luz visível. Muitos compostos ramificados são incolores.",
+   "C": "Carbonos terciários existem nas três estruturas, mas não têm relação com cor.",
+   "D": "As duplas dessas moléculas são quase todas **trans**; a bixina tem uma cis, mas licopeno e β-caroteno não. Não é a propriedade comum.",
+   "E": "Carbonos sp³ (como os das metilas) também existem, mas não absorvem luz visível. A cor vem dos carbonos **sp²** conjugados."
+  },
+  "dica": "Corantes orgânicos naturais quase sempre têm **duplas alternadas** (conjugação). É ela que absorve luz visível.",
+  "recursos": [
+   {
+    "titulo": "Questão 120 da prova azul do 2º dia do ENEM 2019 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2019/segundo-dia/propriedade-comum-estruturas-que-confere-cor-esses-compostos-e-presenca-de/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   },
+   {
+    "titulo": "ENEM 2019: cores e conjugação da cadeia (Blog do Vestibular)",
+    "url": "https://www.blogdovestibular.com/questoes/enem-2019-cores-conjugacao-cadeia.html",
+    "tipo": "comentario",
+    "trecho": "analise",
+    "credito": "Blog do Vestibular"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Química",
+    "conteudo": "Compostos de Carbono",
+    "topico": "Características gerais dos compostos orgânicos",
+    "subtopico": "Cadeia conjugada e cor de corantes naturais"
+   },
+   {
+    "disciplina": "Química",
+    "conteudo": "Relações da Química com as Tecnologias, a Sociedade e o Meio Ambiente",
+    "topico": "Química nos alimentos",
+    "subtopico": "Carotenoides como corantes alimentícios"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** reconhecer a conjugação como origem da cor em compostos orgânicos.\n\n**O que facilita:** as estruturas mostram claramente as duplas alternadas.\n\n**O que dificulta:** B, C e E são propriedades **verdadeiras** e comuns às três moléculas, mas não explicam a cor; o aluno precisa ler \"que confere cor\".\n\n**Dados do INEP:** H18 (relacionar propriedades físicas, químicas ou biológicas de produtos, sistemas ou procedimentos tecnológicos às suas finalidades); difícil.",
+   "em_sala": "Extraia o pigmento de cenoura ou tomate com óleo e compare a cor. Mostre as estruturas de compostos com conjugação curta (butadieno, incolor) e longa (β-caroteno, laranja).",
+   "atualidades": "A indústria troca corantes artificiais por naturais como urucum, páprica e beterraba; o urucum (colorau) é tradicional na culinária brasileira e indígena.",
+   "recursos": [
+    {
+     "titulo": "Questão 120 da prova azul do 2º dia do ENEM 2019 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2019/segundo-dia/propriedade-comum-estruturas-que-confere-cor-esses-compostos-e-presenca-de/",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "ENEM 2019: cores e conjugação da cadeia (Blog do Vestibular)",
+     "url": "https://www.blogdovestibular.com/questoes/enem-2019-cores-conjugacao-cadeia.html",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Resolução comentada do ENEM 2019, 2º dia (Curso Objetivo)",
+     "url": "https://curso-objetivo.br/vestibular/resolucao_comentada/enem/2019/2dia/enem2019_2dia.pdf",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2019/segundo-dia/propriedade-comum-estruturas-que-confere-cor-esses-compostos-e-presenca-de/",
+   "https://www.blogdovestibular.com/questoes/enem-2019-cores-conjugacao-cadeia.html",
+   "https://curso-objetivo.br/vestibular/resolucao_comentada/enem/2019/2dia/enem2019_2dia.pdf"
+  ]
  }
 }
