@@ -34,19 +34,26 @@ SLUG = {
     14: "viagem-e-ausencia-remetem-um-repertorio-poetico-tradicional-no-poema-voz-lirica-dialoga/",
     15: "funcao-da-linguagem-que-predomina-nesse-texto-se-caracteriza-por/",
     16: "nessa-cronica-o-efeito-de-humor-e-basicamente-construido-por-uma/",
+    17: "de-acordo-com-esse-infografico-redes-sociais-estimulam-diferentes-comportamentos-dos-usuarios/",
+    18: "criacao-de-softwares-livres-contribui-para-producao-conhecimento-na-sociedade-porque/",
     19: "sobre-o-compartilhamento-parental-excessivo-em-midias-sociais-o-texto-destaca/",
+    20: "entre-novas-possibilidades-promovidas-pelo-desenvolvimento-de-novas-tecnologias-o-texto-destaca/",
     21: "escrita-na-decada-de-1960-narrativa-poe-em-evidencia-uma-dramaticidade-centrada-na/",
+    22: "com-apuro-formal-o-poema-tece-um-conjunto-semantico-que-metaforiza-atitude-feminina-de/",
     23: "nesse-cartaz-o-uso-da-imagem-calcado-aliada-ao-texto-verbal-tem-o-objetivo-de/",
     24: "todo-genero-apresenta-elementos-constitutivos-que-condicionam-seu-uso-em-sociedade/",
     25: "noticia-relata-um-evento-cultural-que-marca/",
+    28: "tracando-genese-simbolica-de-sua-cidade-o-narrador-imprime-ao-texto-um-sentido-estetico/",
     31: "na-obra-cabeca-de-touro-o-material-descartado-torna-se-objeto-de-arte-por-meio-da/",
     32: "para-convencer-o-leitor-de-que-o-exercicio-fisico-e-importante-o-autor-usa-estrategia-de-divulgar/",
     33: "reconhecido-pela-linguagem-impressionista-raul-pompeia-desenvolveu-na-prosa-poetica-em-que/",
     35: "preocupacao-excessiva-com-o-peso-corporal-pode-provocar-o-desenvolvimento-de-disturbios/",
+    37: "o-texto-aborda-tematica-das-tecnologias-da-informacao-e-comunicacao-especificamente-o-uso-de/",
     38: "o-exito-e-limitacoes-da-tecnologia-utilizada-na-composicao-conto-evidenciam/",
     39: "8850/",
     40: "o-documento-de-marinetti-de-1909-propoe-os-referenciais-esteticos-futurismo-que-valorizam/",
     43: "o-texto-tem-o-formato-de-uma-carta-de-jogo-e-apresenta-dados-respeito-de-marcelo-gleiser/",
+    44: "nesse-texto-mobilizacao-uso-padrao-das-formas-verbais-e-pronominais/",
     45: "nesses-versos-ha-uma-exaltacao-ao-sertao-cariri-em-uma-ambientacao-linguisticamente-apoiada/",
     70: "no-texto-o-tratamento-predominante-na-midia-sobre-relacao-entre-saude-e-corpo/",
 }
@@ -65,6 +72,8 @@ ASS = {
     11: "https://plataformaassaad.com.br/questao-11-caderno-azul-do-enem-2019-dia-1/",
     12: "https://plataformaassaad.com.br/?p=12293", 13: "https://plataformaassaad.com.br/?p=12295",
     15: "https://plataformaassaad.com.br/?p=12299", 16: "https://plataformaassaad.com.br/?p=12301",
+    17: "https://plataformaassaad.com.br/?p=12303", 18: "https://plataformaassaad.com.br/?p=12305",
+    20: "https://plataformaassaad.com.br/?p=12309", 22: "https://plataformaassaad.com.br/?p=12313",
 }
 
 # outras resoluções que a busca mostrou para uma questão específica
@@ -81,6 +90,14 @@ OUTRAS = {
           "https://projetoagathaedu.com.br/resolucao-questoes-enem/literatura/modernismo/01-enem-2019-o-fragmento-da-peca-teatral-de-oswald-de-andrade-ironiza-a-reacao-da-sociedade-brasileira-dos-anos.php")],
     15: [("agatha15", "Questão 15: resolução comentada (Projeto Agatha Edu)",
           "https://projetoagathaedu.com.br/resolucao-questoes-enem/linguagens/funcoes-da-linguagem/01-enem-2019-o-instituto-de-arte-de-chicago-disponibilizou-para-visualizacao-on-line-compartilhamento-ou-download-sob.php")],
+    17: [("agatha17", "Questão 17: resolução comentada (Projeto Agatha Edu)",
+          "https://projetoagathaedu.com.br/resolucao-questoes-enem/linguagens/linguagem-nao-verbal/02-enem-2019-de-acordo-com-esse-infografico-as-redes-sociais-estimulam-diferentes-comportamentos-dos.php")],
+    18: [("agatha18", "Questão 18: resolução comentada (Projeto Agatha Edu)",
+          "https://projetoagathaedu.com.br/resolucao-questoes-enem/linguagens/tecnologia-da-informacao-2/01-enem-2019-a-criacao-de-softwares-livres-contribui-para-a-producao-do-conhecimento-na-sociedade-porque.php")],
+    20: [("agatha20", "Questão 20: resolução comentada (Projeto Agatha Edu)",
+          "https://projetoagathaedu.com.br/resolucao-questoes-enem/linguagens/tecnologia-da-informacao-2/03-enem-2019-o-projeto-data-viva-consiste-na-oferta-de-dados-oficiais-sobre-exportacoes-atividades-economicas.php")],
+    22: [("agatha22", "Questão 22: resolução comentada (Projeto Agatha Edu)",
+          "https://projetoagathaedu.com.br/resolucao-questoes-enem/literatura/modernismo/02-enem-2019-com-apuro-formal-o-poema-tece-um-conjunto-semantico-que-metaforiza-a-atitude-feminina-de.php")],
 }
 
 
