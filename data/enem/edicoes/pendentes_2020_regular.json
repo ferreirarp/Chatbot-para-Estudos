@@ -664,5 +664,61 @@
   },
   "atualizado": "2026-12-08",
   "nota": "Alternativas em grade com recortes desalinhados (rótulo R$ do gráfico seguinte no fim de cada um, topo cortado); recortadas de novo. \"R$\" solto removido do texto."
+ },
+ "2020-regular-D1-CD1-Q014": {
+  "campos": {
+   "blocos": [
+    {
+     "tipo": "texto",
+     "texto": "TEXTO I"
+    },
+    {
+     "tipo": "figura",
+     "imagem": "data/enem/2020/img/blocos/regular_D1_CD1_Q014_f1_ed.png",
+     "motivo": "figura"
+    },
+    {
+     "tipo": "texto",
+     "texto": "HIRST, D. Mother and Child. Bezerro dividido em duas partes: 1029 x\n1689 x 625mm, 1993 (detalhe). Vidro, aço pintado, silicone, acrílico,\nmonofilamento, aço inoxidável, bezerro e solução de formaldeído.\nTEXTO II\n\nO grupo Jovens Artistas Britânicos (YABs), que surgiu\nno final da década de 1980, possui obras diversificadas\nque incluem fotografias, instalações, pinturas e carcaças\ndesmembradas. O trabalho desses artistas chamou\na atenção no final do período da recessão, por utilizar\nmateriais incomuns, como esterco de elefantes, sangue\ne legumes, o que expressava os detritos da vida e uma\natmosfera de niilismo, temperada por um humor mordaz.\nDisponível em: http://damienhirst.com. Acesso em: 15 jul. 2015.\nFARTHING, S. Tudo sobre arte. Rio de Janeiro: Sextante, 2011 (adaptado).\nA provocação desse grupo gera um debate em torno da\nobra de arte pelo(a)"
+    }
+   ],
+   "enunciado": "TEXTO I\nHIRST, D. Mother and Child. Bezerro dividido em duas partes: 1029 x 1689 x 625mm, 1993 (detalhe). Vidro, aço pintado, silicone, acrílico, monofilamento, aço inoxidável, bezerro e solução de formaldeído.\nTEXTO II\nO grupo Jovens Artistas Britânicos (YABs), que surgiu no final da década de 1980, possui obras diversificadas que incluem fotografias, instalações, pinturas e carcaças desmembradas. O trabalho desses artistas chamou a atenção no final do período da recessão, por utilizar materiais incomuns, como esterco de elefantes, sangue e legumes, o que expressava os detritos da vida e uma atmosfera de niilismo, temperada por um humor mordaz.\nDisponível em: http://damienhirst.com. Acesso em: 15 jul. 2015.\nFARTHING, S. Tudo sobre arte. Rio de Janeiro: Sextante, 2011 (adaptado).\nA provocação desse grupo gera um debate em torno da obra de arte pelo(a)",
+   "revisar": []
+  },
+  "atualizado": "2026-12-08",
+  "nota": "Rótulo \"TEXTO I\" estava dentro do recorte da figura; separado em texto."
+ },
+ "2020-regular-D1-CD1-Q026": {
+  "campos": {
+   "blocos": [
+    {
+     "tipo": "figura",
+     "imagem": "data/enem/2020/img/blocos/regular_D1_CD1_Q026_f1_ed.png",
+     "motivo": "figura"
+    },
+    {
+     "tipo": "texto",
+     "texto": "Disponível em: www.iotforall.com. Acesso em: 22 jun. 2018.\nA realidade virtual é uma tecnologia de informação que,\nconforme sugere a imagem, tem como uma de suas\nprincipais funções"
+    }
+   ],
+   "enunciado": "Disponível em: www.iotforall.com. Acesso em: 22 jun. 2018.\nA realidade virtual é uma tecnologia de informação que, conforme sugere a imagem, tem como uma de suas principais funções",
+   "revisar": []
+  },
+  "atualizado": "2026-12-08",
+  "nota": "Linha da fonte (\"Disponível em...\") estava dentro do recorte da imagem; passada para o texto."
+ },
+ "2020-regular-D2-CD7-Q096": {
+  "campos": {
+   "enunciado": "A sacarase (ou invertase) é uma enzima que atua no intestino humano hidrolisando o dissacarídeo sacarose nos monossacarídeos glicose e frutose. Em um estudo cinético da reação de hidrólise da sacarose (C₁₂H₂₂O₁₁), foram dissolvidos 171 g de sacarose em 500 mL de água. Observou-se que, a cada 100 minutos de reação, a concentração de sacarose foi reduzida à metade, qualquer que fosse o momento escolhido como tempo inicial. As massas molares dos elementos H, C e O são iguais a 1, 12 e 16 g mol⁻¹, respectivamente.\nQual é a concentração de sacarose depois de 400 minutos do início da reação de hidrólise?"
+  },
+  "atualizado": "2026-12-08",
+  "nota": "Campo enunciado tinha índices soltos em outra linha (\"C H O ) / 12 22 11\"); refeito a partir dos blocos, que estavam corretos."
+ },
+ "2020-regular-D2-CD7-Q120": {
+  "campos": {
+   "enunciado": "O crescimento da frota de veículos em circulação no mundo tem levado à busca e desenvolvimento de tecnologias que permitam minimizar emissões de poluentes atmosféricos. O uso de veículos elétricos é uma das propostas mais propagandeadas por serem de emissão zero. Podemos comparar a emissão de carbono na forma de CO₂ (massa molar igual a 44 g mol⁻¹) para os dois tipos de carros (a combustão e elétrico). Considere que os veículos tradicionais a combustão, movidos a etanol (massa molar igual a 46 g mol⁻¹), emitem uma média de 2,6 mol de CO₂ por quilômetro rodado, e os elétricos emitem o equivalente a 0,45 mol de CO₂ por quilômetro rodado (considerando as emissões na geração e transmissão da eletricidade). A reação de combustão do etanol pode ser representada pela equação química:\nC₂H₅OH (l) + 3 O₂ (g) → 2 CO₂ (g) + 3 H₂O (g)\nForam analisadas as emissões de CO₂ envolvidas em dois veículos, um movido a etanol e outro elétrico, em um mesmo trajeto de 1 000 km.\nCHIARADIA, C. A. Estudo da viabilidade da implantação de frotas de veículos elétricos e híbridos elétricos no atual cenário econômico, político, energético e ambiental brasileiro.\nGuaratinguetá: Unesp, 2015 (adaptado).\nA quantidade equivalente de etanol economizada, em quilograma, com o uso do veículo elétrico nesse trajeto, é mais próxima de"
+  },
+  "atualizado": "2026-12-08",
+  "nota": "Campo enunciado tinha índices soltos em outra linha (\"C H O ) / 12 22 11\"); refeito a partir dos blocos, que estavam corretos."
  }
 }
