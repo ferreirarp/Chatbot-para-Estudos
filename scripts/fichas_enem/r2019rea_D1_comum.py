@@ -71,6 +71,16 @@ ASSAAD = {
     "46": "?p=21321", "47": "?p=21323", "48": "?p=21326", "49": "?p=21330", "50": "?p=21332",
     "51": "?p=21334", "52": "?p=21355", "53": "questao-53-caderno-azul-do-enem-ppl-2019/", "54": "?p=21368",
     "55": "?p=21381",
+    # Q56-90: endereços vistos em resultados de busca (título ou resumo identificando a questão do ENEM 2019 PPL)
+    "56": "questao-56-caderno-azul-do-enem-ppl-2019/", "57": "questao-57-caderno-azul-do-enem-ppl-2019/", "58": "questao-58-caderno-azul-do-enem-ppl-2019/", "59": "questao-59-caderno-azul-do-enem-ppl-2019/",
+    "60": "questao-60-caderno-azul-do-enem-ppl-2019/", "61": "?p=21798", "62": "?p=21800", "63": "?p=21802",
+    "64": "?p=21806", "65": "?p=21809", "67": "?p=21813", "68": "?p=21869",
+    "69": "questao-69-caderno-azul-do-enem-ppl-2019/", "70": "?p=21874", "71": "?p=21960", "72": "?p=21963",
+    "73": "?p=21965", "74": "?p=21967", "75": "?p=21969", "76": "?p=21971",
+    "77": "?p=21974", "78": "?p=21976", "79": "?p=21979", "80": "?p=21984",
+    "81": "?p=21993", "82": "questao-82-caderno-azul-do-enem-ppl-2019/", "83": "?p=22001", "84": "?p=22004",
+    "85": "?p=22006", "86": "?p=22035", "88": "?p=22040", "89": "?p=22042",
+    "90": "?p=22045",
 }
 
 # Resoluções do Projeto Agatha (URLs vistas em resultados de busca desta sessão)
@@ -84,6 +94,20 @@ AGATHA = {
     "53": "filosofia/moderna-1/04-enem-ppl-2019-os-textos-de-tolstoi-e-rousseau-retratam-ideais-da-existencia-humana-e-defendem-uma.php",
     "54": "sociologia/cultura/04-enem-ppl-2019-lembro-a-proposito-uma-cerimonia-religiosa-a-que-assisti-na-noite-de-santo-antonio-de-1975.php",
     "55": "sociologia/cultura-e-diversidade-cultural/03-enem-ppl-2019-o-frevo-e-uma-forma-de-expressao-musical-coreografica-e-poetica-enraizada-no-recife-e-em.php",
+    "56": "filosofia/filosofia-da-ciencia/02-enem-ppl-2019-a-ciencia-ativa-rompe-com-a-separacao-antiga-entre-a-ciencia.php",
+    "59": "historia/era-vargas/05-enem-ppl-2019-a-depressao-que-afetou-a-economia-mundial-entre-1929-e-1934-se-anunciou-ainda-em.php",
+    "60": "historia/guerra-fria/01-enem-ppl-2019-produto-do-fim-da-guerra-fria-a-convencao-sobre-a-proibicao-das-armas-quimicas.php",
+    "65": "sociologia/cidadania/05-enem-ppl-2019-as-criancas-devem-saudar-as-pessoas-distintas-os-professores-e-senhoras-conhecidas-que.php",
+    "66": "sociologia/democracia-e-sociedade/02-enem-ppl-2019-a-ausencia-quase-completa-de-fantasmas-na-biblia-deve-ter-favorecido-tambem-a-vontade-de.php",
+    "67": "sociologia/movimentos-sociais/08-enem-ppl-2019-o-feminismo-teve-uma-relacao-direta-com-o-descentramento-conceitual-do-sujeito-cartesiano-e.php",
+    "68": "filosofia/filosofia-da-ciencia/03-enem-ppl-2019-o-conhecimento-e-sempre-aproximado-falivel-e-por-isso-mesmo-suscetivel.php",
+    "69": "historia/periodo-regencial/01-enem-ppl-2019-uns-viam-na-abdicacao-uma-verdadeira-revolucao-sonhando-com-um-governo-de-conteudo.php",
+    "71": "sociologia/cultura/06-enem-ppl-2019-e-amplamente-conhecida-a-grande-diversidade-gastronomica-da-especie-humana-frequentemente.php",
+    "73": "sociologia/cultura-e-diversidade-cultural/04-enem-ppl-2019-uma-parte-da-nossa-formacao-cientifica-confunde-se-com-a-atividade-de-uma-policia-de.php",
+    "75": "sociologia/trabalho-1/02-enem-ppl-2019-a-estetica-relativamente-estavel-do-modernismo-fordista-cedeu-lugar-a-todo-o-fermento.php",
+    "81": "filosofia/contemporanea/05-enem-ppl-2019-a-importancia-do-conhecimento-esta-em-seu-uso-em-nosso-dominio-ativo-sobre-ele-quero-dizer-resi.php",
+    "83": "sociologia/politica-e-estado/03-enem-ppl-2019-quando-se-trata-de-competencia-nas-construcoes-e-nas-artes-os-atenienses-acreditam-que-poucos.php",
+    "90": "filosofia/antiga/01-enem-ppl-2019-vimos-que-o-homem-sem-lei-e-injusto-e-o-respeitador-da-lei-e-justo-evidentemente.php",
 }
 
 
