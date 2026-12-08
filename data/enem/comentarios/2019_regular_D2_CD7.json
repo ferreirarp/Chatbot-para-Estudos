@@ -4029,7 +4029,7 @@
   "enunciado": "Um ciclista tem uma **catraca de 7 cm** de diâmetro e quer outra catraca que faça a bicicleta **avançar 50% a mais** a cada volta completa dos pedais. A corrente liga a coroa (pedais) às catracas (roda traseira).\n\nA pergunta: qual deve ser o diâmetro da segunda catraca, com uma casa decimal?",
   "correta": "A corrente percorre o **mesmo comprimento** por volta do pedal, seja qual for a catraca. Numa catraca de diâmetro d, esse comprimento corresponde a um número de voltas da roda **inversamente proporcional a d**.\n\nPara a roda dar **1,5 vez** mais voltas (e a bicicleta andar 50% a mais), o diâmetro deve ser **1,5 vez menor**:\n\nd = 7 / 1,5 ≈ **4,67 cm ≈ 4,7 cm**. Resposta **C**.\n\n**Atenção:** o INEP **descartou esta questão do cálculo da nota** do ENEM 2019; o gabarito oficial continua sendo C.",
   "distratores": {
-   "A": "2,3 cm faria a roda girar cerca de 3 vezes mais (7/2,3 ≈ 3), muito além dos 50% pedidos.",
+   "A": "2,3 cm é a metade de 4,7 (o **raio** da catraca certa, e não o diâmetro). Com esse diâmetro, a roda giraria cerca de 3 vezes mais (7/2,3 ≈ 3), muito além dos 50% pedidos.",
    "B": "3,5 cm é metade de 7: a bicicleta andaria o **dobro** (100% a mais), não 50% a mais.",
    "D": "5,3 cm daria só cerca de 32% a mais (7/5,3 ≈ 1,32); está perto de 7 × 0,75, uma redução de 25% no diâmetro, que não corresponde ao pedido.",
    "E": "10,5 = 7 × 1,5: multiplica em vez de dividir. Catraca maior faz a bicicleta andar **menos** por pedalada."
@@ -4091,10 +4091,10 @@
  },
  "146": {
   "enunciado": "A prefeitura emite alertas: **cinza** (temperatura < 10 °C e umidade < 40%), **laranja** (temperatura entre 35 °C e 40 °C e umidade < 30%) e **vermelho** (temperatura > 40 °C e umidade < 25%). Um gráfico mostra a previsão de temperatura e umidade de 15 dias. Foram emitidos: dia 1, cinza; dia 12, laranja; dia 13, vermelho.\n\nA pergunta: em quais desses dias o alerta foi correto?",
-  "correta": "Leia no gráfico os dois valores de cada dia citado:\n\n- **Dia 1:** temperatura ≈ 6 °C (< 10) e umidade ≈ 35% (< 40%) → alerta **cinza correto**.\n- **Dia 13:** temperatura ≈ 42 °C (> 40), mas umidade ≈ 40%, bem acima de 25% → alerta vermelho **errado**.\n- **Dia 12:** temperatura no limite de 40 °C e umidade ≈ 20%. O gabarito oficial considera que o alerta laranja deste dia **não** foi correto.\n\nSó o dia 1 está certo. Resposta **A**.",
+  "correta": "Leia no gráfico os dois valores de cada dia citado:\n\n- **Dia 1:** temperatura ≈ 6 °C (< 10) e umidade ≈ 35% (< 40%) → alerta **cinza correto**.\n- **Dia 13:** temperatura ≈ 42 °C (> 40), mas umidade ≈ 40%, bem acima de 25% → alerta vermelho **errado**.\n- **Dia 12:** a umidade é 20% (< 30%, essa parte passa), mas a temperatura está **exatamente em 40 °C** (o ponto fica em cima da linha de 40). O alerta laranja pede temperatura **entre** 35 °C e 40 °C; lendo \"entre\" como nos outros alertas, que usam só desigualdades estritas (\"inferior a\", \"superior a\", \"abaixo de\"), vale 35 < T < 40, e 40 °C fica de fora. Também não é vermelho (que pede **mais** de 40 °C). Por isso o alerta laranja do dia 12 **não** estava correto.\n\nSó o dia 1 está certo. Resposta **A** (gabarito oficial).",
   "distratores": {
-   "B": "O alerta do dia 12 não é considerado correto pelo gabarito oficial; e o do dia 1, que está certo, ficou de fora.",
-   "C": "Inclui o dia 12, que o gabarito oficial não aceita como alerta laranja correto.",
+   "B": "O dia 12 tem temperatura de exatamente 40 °C, que não está estritamente entre 35 °C e 40 °C; e o alerta do dia 1, que está certo, ficou de fora.",
+   "C": "O dia 1 está certo, mas o dia 12 não: a umidade (20%) atende, só que a temperatura é exatamente 40 °C, fora do intervalo 35 < T < 40. É a resposta de quem inclui o 40 no intervalo.",
    "D": "No dia 13 a umidade (≈ 40%) está muito acima do limite de 25% do alerta vermelho.",
    "E": "O dia 13 está claramente errado pela umidade, então não podem estar todos corretos."
   },
@@ -4281,7 +4281,7 @@
   "distratores": {
    "A": "150 é a redução **total** de 2015 a 2018 (3 × 50), não o número de acidentes.",
    "B": "450 não sai da regra pedida; não encontramos uma conta natural que leve a ele.",
-   "C": "550 é o valor de 2017 se a redução usada fosse a de 2013 para 2014 (150 por ano: 700 em 2016, 550 em 2017).",
+   "C": "550 sai de usar a redução **média** de 2013 a 2015, (1 050 − 850)/2 = 100 por ano, em vez da redução de 2014 para 2015: 850 − 3 × 100 = 550.",
    "E": "800 é a previsão para **2016**, o primeiro ano depois de 2015."
   },
   "dica": "É uma progressão aritmética: ache a razão (−50) e conte quantos anos faltam de 2015 até 2018 (três).",
@@ -4343,8 +4343,8 @@
   "enunciado": "Um produto foi comprado com **juros compostos de 1% ao mês**, em duas parcelas: **R$ 202,00** um mês após a compra e **R$ 204,02** dois meses após. A nota fiscal deve mostrar o valor **à vista** correspondente.\n\nA pergunta: qual é esse valor à vista?",
   "correta": "Traga cada parcela para a data da compra, **dividindo** pelo fator de juros de cada mês:\n\n- 1ª parcela: 202 / 1,01 = **200,00**\n- 2ª parcela: 204,02 / 1,01² = 204,02 / 1,0201 = **200,00**\n\nValor à vista: 200 + 200 = **R$ 400,00**. Resposta **B**.",
   "distratores": {
-   "A": "398,02 não corresponde a nenhuma conta de desconto que encontramos; é menor que o valor correto e não sai de descontar as parcelas a 1% ao mês.",
-   "C": "401,94 também não sai das contas da questão; fica entre o valor correto e a soma das parcelas.",
+   "A": "398,02 = (202 + 204,02)/1,01²: soma as duas parcelas e desconta **dois meses** de juros de tudo, como se a primeira também fosse paga só no 2º mês.",
+   "C": "401,94 = 202 + 204,02 × 0,98: não desconta a primeira parcela e, na segunda, tira 2% (1% por mês, somado) em vez de dividir por 1,01².",
    "D": "404,00 = 2 × 202: repete a primeira parcela, sem descontar os juros.",
    "E": "406,02 é a soma das parcelas, sem tirar os juros."
   },
@@ -4374,7 +4374,7 @@
    }
   ],
   "professor": {
-   "analise": "**Objetivo:** calcular o valor à vista de um financiamento.\n\n**O que facilita:** as parcelas foram escolhidas para dar 200 exatos.\n\n**O que dificulta:** saber que é preciso descontar (dividir) e não somar. Não encontramos origem para 398,02 e 401,94. **Segundo caminho:** se o valor à vista é 400, após 1 mês a dívida é 404; paga 202, sobram 202; após mais 1 mês, 204,02, exatamente a 2ª parcela.\n\n**Sem resolução específica consultada:** o limite de buscas da sessão acabou antes desta questão (só a resolução geral do 2º dia do Curso Objetivo e o índice do Descomplica foram vistos nas buscas). Por isso a resposta foi refeita por dois caminhos, descritos acima, e confere com o gabarito oficial.\n\n**Dados do INEP:** H23 (avaliar propostas de intervenção na realidade utilizando conhecimentos algébricos).",
+   "analise": "**Objetivo:** calcular o valor à vista de um financiamento.\n\n**O que facilita:** as parcelas foram escolhidas para dar 200 exatos.\n\n**O que dificulta:** saber que é preciso descontar (dividir) e não somar. Conferimos todos os distratores; os de A e C misturam a forma de descontar os juros. **Segundo caminho:** se o valor à vista é 400, após 1 mês a dívida é 404; paga 202, sobram 202; após mais 1 mês, 204,02, exatamente a 2ª parcela.\n\n**Sem resolução específica consultada:** o limite de buscas da sessão acabou antes desta questão (só a resolução geral do 2º dia do Curso Objetivo e o índice do Descomplica foram vistos nas buscas). Por isso a resposta foi refeita por dois caminhos, descritos acima, e confere com o gabarito oficial.\n\n**Dados do INEP:** H23 (avaliar propostas de intervenção na realidade utilizando conhecimentos algébricos).",
    "em_sala": "Monte com a turma a tabela de amortização do caso (saldo, juros, pagamento) e depois simule compras parceladas reais, comparando com o preço à vista.",
    "atualidades": "O Código de Defesa do Consumidor exige que lojas informem o preço à vista, os juros e o valor total no parcelamento; comparar o valor presente ajuda a decidir.",
    "recursos": [
@@ -4582,7 +4582,7 @@
   "correta": "**1. Produto:** A·f = 2 000 × 0,2 = **400**.\n\n**2. Logaritmo:** log 400 = log(4 × 100) = log 4 + log 100 = 2 × 0,3 + 2 = **2,6**.\n\n**3. Magnitude:** Mₛ = 3,30 + 2,6 = **5,9**.\n\n5,9 está na faixa de 5,0 a 5,9: **moderado**. Resposta **C**.",
   "distratores": {
    "A": "Pequeno seria Mₛ ≤ 3,9: é o que sai se o 3,30 for esquecido (só log 400 = 2,6).",
-   "B": "Ligeiro exigiria Mₛ entre 4,0 e 4,9; não encontramos uma conta da questão que leve a esse intervalo.",
+   "B": "Ligeiro (4,0 a 4,9) sai de trocar o logaritmo do produto pelo **produto** dos logaritmos: log 4 × log 100 = 0,6 × 2 = 1,2, e Mₛ = 3,30 + 1,2 = 4,5. O certo é **somar**: log 4 + log 100.",
    "D": "Grande sai de ignorar a frequência: 3,30 + log 2 000 = 3,30 + 3,3 = 6,6.",
    "E": "Extremo exigiria Mₛ ≥ 10, ou seja, A·f ≥ 10^6,7, muito acima de 400."
   },
@@ -4703,7 +4703,7 @@
   "enunciado": "Oito amigos, dos quais **dois são canhotos**, vão formar **quatro duplas** de vôlei de praia. **Nenhuma dupla pode ter os dois canhotos**.\n\nA pergunta: de quantas maneiras as duplas podem ser formadas?",
   "correta": "**1. Total de maneiras sem restrição:** escolher as duplas uma a uma e dividir pela ordem das duplas:\nC(8,2) × C(6,2) × C(4,2) × C(2,2) / 4! = 28 × 15 × 6 × 1 / 24 = **105**.\n\n**2. Maneiras com os dois canhotos juntos:** a dupla deles está fixa; os outros 6 formam 3 duplas: C(6,2) × C(4,2) × C(2,2) / 3! = 15 × 6 / 6 = **15**.\n\n**3. Resposta:** 105 − 15 = **90**. Resposta **C**.",
   "distratores": {
-   "A": "69 não sai de nenhuma contagem que encontramos; o número correto, conferido por dois caminhos, é 90.",
+   "A": "69 = 70 − 1: parte de C(8,4) = 70 (o erro da alternativa B) e desconta uma única formação com os canhotos juntos (o erro da alternativa D). O número correto, conferido por dois caminhos, é 90.",
    "B": "70 = C(8,4): escolhe 4 pessoas de 8, o que não é formar duplas.",
    "D": "104 = 105 − 1: desconta só uma formação com os canhotos juntos, mas eles podem estar juntos em 15 formações diferentes.",
    "E": "105 é o total **sem** a restrição dos canhotos."
@@ -4878,8 +4878,8 @@
   "correta": "Com n placas (independentes), a chance de **não perceber nenhuma** é (1/2)ⁿ. Então:\n\nP(pelo menos uma) = 1 − (1/2)ⁿ > 0,99 → (1/2)ⁿ < 0,01 → **2ⁿ > 100**.\n\n2⁶ = 64 (não basta) e 2⁷ = 128 (basta). São necessárias **7 placas no total**. Como já existe 1, as **novas** são **6**. Resposta **D**.",
   "distratores": {
    "A": "99 placas não saem da conta de probabilidade; com bem menos (7 no total) a meta já é atingida.",
-   "B": "51 placas também não são o mínimo: com 7 placas a probabilidade já passa de 99%.",
-   "C": "50 placas parecem vir de raciocínio linear (cada placa somando chance), mas probabilidades de \"pelo menos um\" não se somam assim.",
+   "B": "51 sai de trocar a potência 2ⁿ por 2·n: 2n > 100 → n > 50 → 51 placas **no total**. Mas (1/2)ⁿ é potência, não produto; com 7 placas a probabilidade já passa de 99%.",
+   "C": "50 é o mesmo erro da B (2n > 100 no lugar de 2ⁿ > 100), descontando a placa que já existe: 51 − 1 = 50 novas.",
    "E": "Com 1 placa nova (2 no total), a probabilidade é 1 − 1/4 = 75%, longe de 99%."
   },
   "dica": "\"Pelo menos uma\" → use o **complementar**: 1 − P(nenhuma). E releia se a pergunta quer o total ou só as **novas**.",
@@ -5001,7 +5001,7 @@
   "distratores": {
    "A": "0,1 = (0 + 1 + 2 + 3)/60: soma os valores possíveis sem multiplicar pelo número de dias.",
    "C": "1,5 = (0 + 1 + 2 + 3)/4: média simples das quatro categorias, sem considerar as frequências.",
-   "D": "2,0 não sai de uma conta natural que encontramos; seria um total de 120 garrafas em 60 dias, dez vezes o registrado.",
+   "D": "2,0 = (1 + 2 + 3)/3: média simples só dos valores diferentes de zero, ignorando o zero (o dia mais comum) e as frequências.",
    "E": "3,0 = 12/4: divide o total certo de garrafas pelo número de **categorias** em vez do número de dias."
   },
   "dica": "Tabela de frequências → **média ponderada**: Σ(valor × frequência) ÷ Σ frequências.",
@@ -5030,7 +5030,7 @@
    }
   ],
   "professor": {
-   "analise": "**Objetivo:** calcular média a partir de uma tabela de frequências.\n\n**O que facilita:** números pequenos.\n\n**O que dificulta:** usar as frequências como pesos. Conferimos A, C e E; não achamos origem para D. **Segundo caminho:** em 60 dias houve 5 + 2 + 1 = 8 dias com defeito; os defeitos foram 5 + 4 + 3 = 12; distribuídos por 60 dias dão 12/60 = 0,2 por dia.\n\n**Sem resolução específica consultada:** o limite de buscas da sessão acabou antes desta questão (só a resolução geral do 2º dia do Curso Objetivo e o índice do Descomplica foram vistos nas buscas). Por isso a resposta foi refeita por dois caminhos, descritos acima, e confere com o gabarito oficial.\n\n**Dados do INEP:** H27 (calcular medidas de tendência central ou de dispersão de dados em tabela de frequências ou gráficos).",
+   "analise": "**Objetivo:** calcular média a partir de uma tabela de frequências.\n\n**O que facilita:** números pequenos.\n\n**O que dificulta:** usar as frequências como pesos. Conferimos as contas de todos os distratores. **Segundo caminho:** em 60 dias houve 5 + 2 + 1 = 8 dias com defeito; os defeitos foram 5 + 4 + 3 = 12; distribuídos por 60 dias dão 12/60 = 0,2 por dia.\n\n**Sem resolução específica consultada:** o limite de buscas da sessão acabou antes desta questão (só a resolução geral do 2º dia do Curso Objetivo e o índice do Descomplica foram vistos nas buscas). Por isso a resposta foi refeita por dois caminhos, descritos acima, e confere com o gabarito oficial.\n\n**Dados do INEP:** H27 (calcular medidas de tendência central ou de dispersão de dados em tabela de frequências ou gráficos).",
    "em_sala": "Peça que a turma registre por uma semana quantas vezes chegou atrasada e monte a tabela de frequências para calcular a média ponderada.",
    "atualidades": "O controle estatístico de qualidade nas fábricas acompanha a média de defeitos por lote; se ela sobe, a linha de produção é parada e revisada.",
    "recursos": [
@@ -5059,7 +5059,7 @@
   "distratores": {
    "A": "0,12 = 0,3048 / 2,54: divide o pé em **metros** pela polegada em **centímetros**, misturando unidades.",
    "B": "0,3048 é o pé em **metros**, não em polegadas.",
-   "C": "1,08 não sai das equivalências do quadro por nenhuma conta natural que encontramos.",
+   "C": "1,08 = 3 × 0,9144 / 2,54: **multiplica** a jarda por 3 (como se 1 pé fossem 3 jardas) e, como na A, divide metros por centímetros.",
    "E": "36 é o número de polegadas de uma **jarda** (3 × 12), não de um pé."
   },
   "dica": "Passe tudo para a **mesma unidade** (cm) antes de dividir: pé em cm ÷ polegada em cm.",
@@ -5088,7 +5088,7 @@
    }
   ],
   "professor": {
-   "analise": "**Objetivo:** encadear conversões de unidades.\n\n**O que facilita:** a resposta é um número conhecido (1 pé = 12 polegadas).\n\n**O que dificulta:** misturar metros e centímetros (A) e confundir pé com jarda (E). Não achamos origem para C. **Segundo caminho:** 1 jarda = 91,44 cm = 91,44/2,54 = 36 polegadas; como 1 jarda = 3 pés, 1 pé = 36/3 = 12 polegadas.\n\n**Sem resolução específica consultada:** o limite de buscas da sessão acabou antes desta questão (só a resolução geral do 2º dia do Curso Objetivo e o índice do Descomplica foram vistos nas buscas). Por isso a resposta foi refeita por dois caminhos, descritos acima, e confere com o gabarito oficial.\n\n**Dados do INEP:** H10 (identificar relações entre grandezas e unidades de medida).",
+   "analise": "**Objetivo:** encadear conversões de unidades.\n\n**O que facilita:** a resposta é um número conhecido (1 pé = 12 polegadas).\n\n**O que dificulta:** misturar metros e centímetros (A) e confundir pé com jarda (E). C junta a mistura de unidades com a relação pé-jarda invertida. **Segundo caminho:** 1 jarda = 91,44 cm = 91,44/2,54 = 36 polegadas; como 1 jarda = 3 pés, 1 pé = 36/3 = 12 polegadas.\n\n**Sem resolução específica consultada:** o limite de buscas da sessão acabou antes desta questão (só a resolução geral do 2º dia do Curso Objetivo e o índice do Descomplica foram vistos nas buscas). Por isso a resposta foi refeita por dois caminhos, descritos acima, e confere com o gabarito oficial.\n\n**Dados do INEP:** H10 (identificar relações entre grandezas e unidades de medida).",
    "em_sala": "Leve uma régua com polegadas e uma trena. Peça que os alunos meçam objetos nas duas unidades e confirmem 1 pé = 30,48 cm.",
    "atualidades": "Telas de TV e celulares são vendidas em polegadas, e a aviação usa pés para altitude; em 1999 a sonda Mars Climate Orbiter foi perdida por uma confusão entre unidades inglesas e métricas.",
    "recursos": [
@@ -5862,7 +5862,7 @@
    "A": "1,44 ≈ 13/9: distribui a água só nos quatro auxiliares, esquecendo que o reservatório central também fica com água até a mesma altura.",
    "B": "1,16 não sai das contas que encontramos; a água disponível (13π) não daria essa altura com as áreas dadas.",
    "C": "1,10 = 3,30/3: divide a altura do central por 3 sem considerar as áreas das bases.",
-   "E": "0,95 não corresponde a uma conta natural que encontramos; com 0,95 m, os cinco reservatórios guardariam 12,35π m³, e somando os canos faltaria água em relação aos 13,2π iniciais."
+   "E": "0,95 sai de usar o **diâmetro** do cano (0,10 m) como raio: a água nos canos seria 4 × π × 0,1² × 20 = 0,8π, sobrariam 12,4π e h = 12,4/13 ≈ 0,95 m."
   },
   "dica": "Conserve o **volume**: água inicial = água nos canos + água em todos os reservatórios (incluindo o central), com a mesma altura em todos.",
   "recursos": [
@@ -5890,7 +5890,7 @@
    }
   ],
   "professor": {
-   "analise": "**Objetivo:** usar conservação de volume com cilindros.\n\n**O que facilita:** os números foram escolhidos para dar 13π e h = 1.\n\n**O que dificulta:** lembrar da água que fica nos canos e do próprio reservatório central. Sem descontar os canos, h = 13,2/13 ≈ 1,015 (não está nas opções). Conferimos A e C; não achamos origem para B e E. **Segundo caminho:** a base total é 13π m²; para h = 1, cabem 13π m³; somando os 0,2π dos canos, dá 13,2π, exatamente o volume inicial.\n\n**Sem resolução específica consultada:** o limite de buscas da sessão acabou antes desta questão (só a resolução geral do 2º dia do Curso Objetivo e o índice do Descomplica foram vistos nas buscas). Por isso a resposta foi refeita por dois caminhos, descritos acima, e confere com o gabarito oficial.\n\n**Dados do INEP:** H8 (resolver situação-problema que envolva conhecimentos geométricos de espaço e forma).",
+   "analise": "**Objetivo:** usar conservação de volume com cilindros.\n\n**O que facilita:** os números foram escolhidos para dar 13π e h = 1.\n\n**O que dificulta:** lembrar da água que fica nos canos e do próprio reservatório central. Sem descontar os canos, h = 13,2/13 ≈ 1,015 (não está nas opções). Conferimos A, C e E; não achamos origem para B. **Segundo caminho:** a base total é 13π m²; para h = 1, cabem 13π m³; somando os 0,2π dos canos, dá 13,2π, exatamente o volume inicial.\n\n**Sem resolução específica consultada:** o limite de buscas da sessão acabou antes desta questão (só a resolução geral do 2º dia do Curso Objetivo e o índice do Descomplica foram vistos nas buscas). Por isso a resposta foi refeita por dois caminhos, descritos acima, e confere com o gabarito oficial.\n\n**Dados do INEP:** H8 (resolver situação-problema que envolva conhecimentos geométricos de espaço e forma).",
    "em_sala": "Ligue duas garrafas PET de diâmetros diferentes por uma mangueira, encha uma e observe o nível se igualar. Peça que os alunos prevejam a altura final antes de abrir.",
    "atualidades": "Caixas-d'água interligadas em prédios e sistemas de abastecimento por gravidade funcionam pelo princípio dos vasos comunicantes.",
    "recursos": [
@@ -5919,7 +5919,7 @@
   "distratores": {
    "A": "23,3% = 35 000/150 000: calcula o desconto necessário em relação ao **orçamento total**, e não aos custos fixos.",
    "B": "25% = 10 000/40 000: esquece o aumento de 25% no m² e só compensa a redução de R$ 15 000 descontando o que o projeto já economizou.",
-   "C": "50% repete o percentual de redução do projeto; não sai das contas dos custos fixos.",
+   "C": "50% sai de esquecer a redução de 10% no total: mantendo os R$ 150 000, os custos fixos seriam 150 000 − 5 000 − 125 000 = 20 000, um desconto de 20 000/40 000 = 50%.",
    "E": "100% zeraria os custos fixos: o total ficaria em 130 000, uma redução de cerca de 13%, mais que os 10% pedidos."
   },
   "dica": "Monte o total novo com cada item alterado e descubra quanto os custos fixos precisam valer. O desconto é calculado **sobre os custos fixos** (40 000).",
@@ -5948,7 +5948,7 @@
    }
   ],
   "professor": {
-   "analise": "**Objetivo:** combinar várias variações percentuais num orçamento.\n\n**O que facilita:** os valores são redondos.\n\n**O que dificulta:** acompanhar os três itens e a base do percentual. Conferimos A, B e E; C não tem origem numérica além de repetir os 50%. **Segundo caminho (por variações):** projeto −5 000; área +25 000; meta −15 000. Os custos fixos precisam variar −15 000 + 5 000 − 25 000 = −35 000 → 35 000/40 000 = 87,5%.\n\n**Sem resolução específica consultada:** o limite de buscas da sessão acabou antes desta questão (só a resolução geral do 2º dia do Curso Objetivo e o índice do Descomplica foram vistos nas buscas). Por isso a resposta foi refeita por dois caminhos, descritos acima, e confere com o gabarito oficial.\n\n**Dados do INEP:** H18 (avaliar propostas de intervenção na realidade envolvendo variação de grandezas).",
+   "analise": "**Objetivo:** combinar várias variações percentuais num orçamento.\n\n**O que facilita:** os valores são redondos.\n\n**O que dificulta:** acompanhar os três itens e a base do percentual. Conferimos as contas de todos os distratores. **Segundo caminho (por variações):** projeto −5 000; área +25 000; meta −15 000. Os custos fixos precisam variar −15 000 + 5 000 − 25 000 = −35 000 → 35 000/40 000 = 87,5%.\n\n**Sem resolução específica consultada:** o limite de buscas da sessão acabou antes desta questão (só a resolução geral do 2º dia do Curso Objetivo e o índice do Descomplica foram vistos nas buscas). Por isso a resposta foi refeita por dois caminhos, descritos acima, e confere com o gabarito oficial.\n\n**Dados do INEP:** H18 (avaliar propostas de intervenção na realidade envolvendo variação de grandezas).",
    "em_sala": "Dê a cada grupo um orçamento com três itens e metas diferentes de redução; peça que descubram o desconto necessário num item e verifiquem a soma final.",
    "atualidades": "Renegociar orçamentos de obras é comum quando o preço dos materiais sobe; o índice INCC (FGV) mede essa variação no setor da construção.",
    "recursos": [
@@ -6012,7 +6012,7 @@
    }
   ],
   "professor": {
-   "analise": "**Objetivo:** resolver uma equação trigonométrica num modelo de movimento periódico.\n\n**O que facilita:** π = 3 simplifica a conta final.\n\n**O que dificulta:** contar as soluções de cos x = −1/2 em ordem e respeitar o \"menos de 4 s\" (C é a armadilha do limite).\n\n**Problema nos dados:** no banco, o enunciado não traz a frase com a função h(t) (ela aparece só numa imagem não ligada à questão); esta ficha foi escrita a partir da imagem da prova.\n\n**Segundo caminho:** com β = 5 e π = 3, h(t) = 4 − 4cos(2,5t). Os instantes em que h = 6 são 2,5t = 2, 4, 8 (rad, já que 2π/3 = 2) → t = 0,8; 1,6; 3,2 s: três vezes antes de 4 s. Com β = 4: t = 1, 2, 4 s, a terceira no limite.\n\n**Sem resolução específica consultada:** o limite de buscas da sessão acabou antes desta questão (só a resolução geral do 2º dia do Curso Objetivo e o índice do Descomplica foram vistos nas buscas). Por isso a resposta foi refeita por dois caminhos, descritos acima, e confere com o gabarito oficial.\n\n**Dados do INEP:** H21 (resolver situação-problema cuja modelagem envolva conhecimentos algébricos).",
+   "analise": "**Objetivo:** resolver uma equação trigonométrica num modelo de movimento periódico.\n\n**O que facilita:** π = 3 simplifica a conta final.\n\n**O que dificulta:** contar as soluções de cos x = −1/2 em ordem e respeitar o \"menos de 4 s\" (C é a armadilha do limite).\n\n**Onde está a função:** a frase \"A função h(t) = 4 + 4·sen(βt/2 − π/2) definida para t ≥ 0\" fica no fim da figura do pistão, e o texto continua a partir dela (\"descreve como varia a altura h...\").\n\n**Segundo caminho:** com β = 5 e π = 3, h(t) = 4 − 4cos(2,5t). Os instantes em que h = 6 são 2,5t = 2, 4, 8 (rad, já que 2π/3 = 2) → t = 0,8; 1,6; 3,2 s: três vezes antes de 4 s. Com β = 4: t = 1, 2, 4 s, a terceira no limite.\n\n**Sem resolução específica consultada:** o limite de buscas da sessão acabou antes desta questão (só a resolução geral do 2º dia do Curso Objetivo e o índice do Descomplica foram vistos nas buscas). Por isso a resposta foi refeita por dois caminhos, descritos acima, e confere com o gabarito oficial.\n\n**Dados do INEP:** H21 (resolver situação-problema cuja modelagem envolva conhecimentos algébricos).",
    "em_sala": "Use um aplicativo de gráficos (GeoGebra) para plotar h(t) com β = 4 e β = 5 e a reta h = 6; peça que os alunos contem as interseções antes de t = 4.",
    "atualidades": "Motores a combustão transformam o movimento de vaivém dos pistões em rotação; a rotação por minuto (rpm) indicada no painel do carro está ligada à frequência desse movimento.",
    "recursos": [
@@ -6041,7 +6041,7 @@
   "distratores": {
    "A": "20 não sai das somas do gráfico por nenhuma conta natural que encontramos.",
    "C": "44 é o total de **refrigerantes** da semana passada, não o aumento de pastéis.",
-   "D": "55 também não corresponde a nenhuma combinação dos totais (45, 44, 28) que encontramos.",
+   "D": "55 = 28 + 27: soma o aumento de **refrigerantes** (28, igual ao caldo de cana) com o aumento de pastéis, mas a pergunta é só sobre os pastéis.",
    "E": "71 fica perto do total previsto de pastéis (72), mas a pergunta é quantos **a mais** (72 − 45)."
   },
   "dica": "Some cada série no gráfico de radar. Pastel novo = refrigerante + caldo da semana passada; o aumento é a diferença para o pastel antigo.",
@@ -6070,7 +6070,7 @@
    }
   ],
   "professor": {
-   "analise": "**Objetivo:** ler um gráfico de radar e combinar séries.\n\n**O que facilita:** os valores são inteiros pequenos.\n\n**O que dificulta:** o gráfico de radar é pouco usual e é fácil trocar as séries. Os valores acima foram lidos na imagem (as linhas cinza do radar marcam de 2 em 2). Conferimos C; não achamos origem para A, D e E. **Segundo caminho (dia a dia):** aumento diário = refri + caldo − pastel: dom 1, seg 5, ter 1, qua 3, qui 5, sex 7, sáb 5 → soma 27.\n\n**Sem resolução específica consultada:** o limite de buscas da sessão acabou antes desta questão (só a resolução geral do 2º dia do Curso Objetivo e o índice do Descomplica foram vistos nas buscas). Por isso a resposta foi refeita por dois caminhos, descritos acima, e confere com o gabarito oficial.\n\n**Dados do INEP:** H25 (resolver problema com dados apresentados em tabelas ou gráficos).",
+   "analise": "**Objetivo:** ler um gráfico de radar e combinar séries.\n\n**O que facilita:** os valores são inteiros pequenos.\n\n**O que dificulta:** o gráfico de radar é pouco usual e é fácil trocar as séries. Os valores acima foram lidos na imagem (as linhas cinza do radar marcam de 2 em 2). Conferimos C e D; não achamos origem para A e E. **Segundo caminho (dia a dia):** aumento diário = refri + caldo − pastel: dom 1, seg 5, ter 1, qua 3, qui 5, sex 7, sáb 5 → soma 27.\n\n**Sem resolução específica consultada:** o limite de buscas da sessão acabou antes desta questão (só a resolução geral do 2º dia do Curso Objetivo e o índice do Descomplica foram vistos nas buscas). Por isso a resposta foi refeita por dois caminhos, descritos acima, e confere com o gabarito oficial.\n\n**Dados do INEP:** H25 (resolver problema com dados apresentados em tabelas ou gráficos).",
    "em_sala": "Peça que os alunos montem um gráfico de radar com dados da cantina da escola em planilha eletrônica e comparem com o gráfico de barras dos mesmos dados.",
    "atualidades": "Pequenos comerciantes usam a previsão de vendas para comprar insumos; o Sebrae oferece planilhas de controle de estoque baseadas em vendas anteriores.",
    "recursos": [
