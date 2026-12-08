@@ -75,7 +75,24 @@ azul; 370 questões, 380 fichas). Página versão 51.
   regular D2 Q145-180, reaplicação D1 Q76-90 e reaplicação D2 Q151-180
   foram escritas sem resolução publicada (resolvidas por dois caminhos) e
   várias têm poucos ou nenhum recurso para o estudante. Completar com busca.
-- Próximo: 2021.
+
+Feito (08/12/2026): **2021** (regular e reaplicação, dias 1 e 2, caderno
+azul; 370 questões, 370 fichas). Página versão 52.
+- Fontes do PDF com nomes de glifo "gNN" (CFF) saíam como lixo: novo
+  `scripts/fontes_cff.py` traduz os glifos (só para fontes de texto; fontes
+  de símbolo ficam como estão) e desfaz o espaço falso depois de fi/fl.
+- Estruturador: alternativa não pega mais a última linha da anterior quando
+  as linhas encostam; letra itálica um pouco acima da linha volta para a
+  linha. Conferido que 2022-2026 não mudam (8 provas testadas).
+- 55 correções pontuais em `edicoes.json` (inclui '£' no lugar de espaço na
+  reaplicação D1 Q34/Q39, cabeçalho sobreposto na Q6 do D1, alternativas
+  recortadas de novo na reaplicação D2 Q100/Q136/Q171).
+- Microdados: 370/370 associadas, cadernos azuis. Anuladas: Q34 reaplicação
+  D1 e Q138 regular D2. O vetor de respostas de LC de 2021 traz as duas
+  línguas; o importador agora reordena (escala com erro máx. 0,052).
+- Fichas: 4 subagentes; revisão em Python de todos os distratores do 2º dia
+  e amostra do 1º dia (respostas e distratores de todas conferidos por script).
+- Próximo: completar recursos das fichas de 2022 citadas acima; depois 2020.
 
 ## 5. Manutenção e pendências técnicas
 - **Botões da página:** testar de ponta a ponta. Abrir a página publicada

@@ -1365,10 +1365,11 @@
         "C": "9φ + 6",
         "D": "11φ + 7",
         "E": "13φ + 8"
-      }
+      },
+      "enunciado": "Um segmento de reta está dividido em duas partes na proporção áurea quando o todo está para uma das partes na mesma razão em que essa parte está para a outra. Essa constante de proporcionalidade é comumente representada pela letra grega φ, e seu valor é dado pela solução positiva da equação φ² = φ + 1.\nAssim como a potência φ², as potências superiores de φ podem ser expressas da forma aφ + b, em que a e b são inteiros positivos, como apresentado no quadro.\nφ² = φ + 1; φ³ = 2φ + 1; φ⁴ = 3φ + 2; φ⁵ = 5φ + 3; φ⁶ = 8φ + 5; φ⁷ = …\nA potência φ⁷, escrita na forma aφ + b (a e b são inteiros positivos), é"
     },
-    "atualizado": "2026-12-07",
-    "nota": "Letra grega φ foi decodificada como ‰; corrigida no texto e nas alternativas."
+    "atualizado": "2026-12-08",
+    "nota": "Letra grega φ foi decodificada como ‰; corrigida no texto e nas alternativas.; enunciado (texto) sem ‰ e sem cabeçalho"
   },
   "2021-regular-D2-CD7-Q138": {
     "campos": {
@@ -1619,5 +1620,12 @@
     },
     "atualizado": "2026-12-08",
     "nota": "alternativa E (21!/(7!14!)) saía como texto corrompido; recortada como imagem"
+  },
+  "2021-regular-D2-CD7-Q111": {
+    "campos": {
+      "enunciado": "Uma escola iniciou o processo educativo para\nimplantação da coleta seletiva e destino de materiais\nrecicláveis. Para atingir seus objetivos, a instituição planejou:\n1) sensibilizar a comunidade escolar, desenvolvendo\natividades em sala e extraclasse de maneira\ncontínua;\n2) capacitar o pessoal responsável pela limpeza da\nescola quanto aos novos procedimentos adotados\ncom a coleta seletiva; e\n3) distribuir coletores de materiais recicláveis\nespecíficos nas salas, pátio e outros ambientes\npara acondicionamento dos resíduos.\nPara completar a ação proposta no ambiente escolar, o que\nfalta ser inserido no planejamento?"
+    },
+    "atualizado": "2026-12-08",
+    "nota": "espaço falso em 's ensibilizar' e 'd istribuir'"
   }
 }
