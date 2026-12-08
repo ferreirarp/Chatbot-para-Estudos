@@ -184,6 +184,8 @@ def aplicar_edicoes(banco: list[dict], avisos: list[str]) -> None:
             continue
         for k, v in ed.get("campos", {}).items():
             q[k] = v
+        if "enunciado" in ed.get("campos", {}):
+            q["_enunciado_editado"] = True
         if ed.get("campos", {}).get("classificacao"):
             cl = q["classificacao"]
             for item in cl:
@@ -206,6 +208,29 @@ def aplicar_edicoes(banco: list[dict], avisos: list[str]) -> None:
             avisos.append(f"edição de {qid}: disciplina fora da lista oficial: {invalidas}")
         if set(ed.get("campos", {})) - {"revisar"} or ed.get("recortes") or ed.get("imagem"):
             q["editada_no_repositorio"] = True  # só limpar avisos conferidos não conta como edição
+
+
+def enunciado_dos_blocos(banco: list[dict]) -> None:
+    """Questões do ENEM com blocos: o enunciado em texto corrido passa a ser
+    a junção dos blocos de texto, já limpos. O texto cru do PDF trazia restos
+    de rótulos de figura, texto girado e índices soltos (2020: "t a ç ú a ç
+    i o..."). Edição que já define o enunciado fica como está."""
+    for q in banco:
+        editado = q.pop("_enunciado_editado", False)
+        if editado or not q.get("blocos") or not re.match(r"^\d{4}-", q.get("id", "")):
+            continue
+        textos = [b["texto"].strip() for b in q["blocos"] if b.get("tipo") == "texto" and b.get("texto", "").strip()]
+        if not textos:
+            continue
+        novo = "\n\n".join(textos)
+        # só troca quando os blocos guardam quase todas as palavras do texto
+        # cru: se o conteúdo principal está dentro de uma imagem (tirinha,
+        # tabela, texto em inglês recortado), o texto cru é o único lugar
+        # onde ele existe em texto e fica como está
+        palavras = lambda t: re.findall(r"[^\W\d_]{3,}", t.lower())
+        antigas, novas = palavras(q["enunciado"]), set(palavras(novo))
+        if not antigas or sum(w in novas for w in antigas) >= 0.85 * len(antigas):
+            q["enunciado"] = novo
 
 
 def main() -> None:
@@ -322,6 +347,7 @@ def main() -> None:
             encoding="utf-8")
         print(f"{len(privado)} questões privadas -> data/banco_privado.js")
     aplicar_edicoes(banco, avisos)
+    enunciado_dos_blocos(banco)
     escalas = calibrar(banco)
     for q in banco:
         d, e = q["dificuldade"], escalas.get(q["area"])
