@@ -125,7 +125,32 @@ azul; 370 questões, 370 fichas). Página versão 54.
   - Ainda não resolvidos: linhas de texto com fração, raiz ou π viram
     figura; índice e carga química saem na ordem errada ("PO ³⁻₄");
     texto escondido de fórmula química entra no texto (2020).
-- Próximo: 2019.
+
+Feito (08/12/2026): **2019** (regular e reaplicação, dias 1 e 2, caderno
+azul; 370 questões, 370 fichas). Página versão 56.
+- Download: em 2019 os PDFs ficam em `educacao_basica/enem/provas/2019/` e
+  os gabaritos têm outro nome (`gabaritos/2019/gabarito_1_dia_caderno_1_azul_
+  aplicacao_regular.pdf`; reaplicação em `ppl/2019/gabaritos/`). Baixados à
+  mão para `.cache/enem/2019/` com os nomes que o extrator espera.
+- Extrator: cabeçalho até 3 pt acima da coluna (Q48 da reaplicação D1 vinha
+  vazia); fontes: ToUnicode que troca a caixa de poucas letras ("Oh",
+  "PlATÃO") corrigido só para provas até 2019 (`fontes_cff.CORRIGIR_CAIXA`;
+  em 2025 a troca é de propósito). 2020-2026 sem mudança.
+- 79 correções pontuais em `edicoes.json` (2 revisores, todas as questões).
+- Microdados: 370/370; nenhuma anulada; descartadas da nota: regular D1
+  Q33, Q48, Q90; regular D2 Q122, Q145; reaplicação D2 Q129, Q166. Escala
+  de MT 2019 não reproduzida (não usada; sem nota equivalente em MT).
+- Fichas: 4 subagentes + revisão em Python do 2º dia (3 erros de
+  explicação corrigidos, ~19 origens de distratores achadas) + conferência
+  por script do 1º dia e amostra lida.
+- **Pendente:** a cota de buscas acabou: 76 fichas sem link de resolução
+  (regular D1: Q62-67, 69, 71-73, 75, 79, 82, 83, 86-89; reaplicação D1:
+  Q56-90; reaplicação D2: 23 de Q141-180). Resolvidas por dois caminhos.
+  Completar com busca numa próxima rodada.
+- Defeitos recorrentes ainda no código (vistos em 2019): linha com fração/
+  fórmula vira figura; linhas em branco espúrias em poemas e listas;
+  rótulos na borda da figura caem no texto.
+- Próximo: 2018.
 
 ## 5. Manutenção e pendências técnicas
 - **Botões da página:** testar de ponta a ponta. Abrir a página publicada
