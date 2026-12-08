@@ -1981,5 +1981,720 @@
   "fontes_consultadas": [
    "https://plataformaassaad.com.br/?p=21688"
   ]
+ },
+ "121": {
+  "enunciado": "Para ir à rede de esgoto, o resíduo deve ser **neutro** e livre de solventes inflamáveis e de elementos tóxicos (Pb, Cr, Hg). Há frascos de **volumes iguais**:\n- I: H₂CrO₄ 0,1 mol/L\n- II: NaOH 0,2 mol/L\n- III: HCl 0,1 mol/L\n- IV: H₂SO₄ 0,1 mol/L\n- V: CH₃COOH 0,2 mol/L\n- VI: NaHCO₃ 0,1 mol/L\n\nA pergunta: que mistura de dois resíduos pode ser descartada?",
+  "correta": "Com volumes iguais (V), compare os mol de H⁺ e de OH⁻:\n- **II + IV**: NaOH dá 0,2·V mol de OH⁻; H₂SO₄ é diácido e dá 2 × 0,1·V = 0,2·V mol de H⁺. Quantidades **iguais**: H⁺ + OH⁻ → H₂O, e sobra só Na₂SO₄ em água, **neutro**. Sem metais tóxicos.\n\nResposta **C**.",
+  "distratores": {
+   "A": "O resíduo I contém **cromo** (H₂CrO₄), elemento tóxico proibido na rede de esgoto.",
+   "B": "NaOH 0,2·V mol de OH⁻ e HCl só 0,1·V mol de H⁺: sobra base, a mistura fica **básica**.",
+   "D": "Ácido acético (0,2·V) e bicarbonato (0,1·V) reagem 1:1: sobra ácido acético, a mistura fica **ácida**.",
+   "E": "H₂SO₄ dá 0,2·V mol de H⁺ e o bicarbonato neutraliza só 0,1·V: sobra ácido, a mistura fica **ácida**."
+  },
+  "dica": "Volumes iguais: compare **mol de H⁺** com **mol de OH⁻**. Lembre que o H₂SO₄ libera **dois** H⁺.",
+  "recursos": [
+   {
+    "titulo": "Questão 121 do ENEM 2019 PPL, caderno azul (dia 2): resolução comentada (Plataforma Assaad)",
+    "url": "https://plataformaassaad.com.br/?p=22048",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Plataforma Assaad"
+   },
+   {
+    "titulo": "Questão 121 do ENEM 2019 PPL com comentários de estudantes (Qconcursos)",
+    "url": "https://www.qconcursos.com/questoes-do-enem/questoes/a00a6ba6-b7",
+    "tipo": "comentario",
+    "trecho": "analise",
+    "credito": "Qconcursos"
+   },
+   {
+    "titulo": "Química: questões do ENEM PPL 2019 resolvidas (Projeto Agatha)",
+    "url": "https://projetoagathaedu.com.br/questoes-enem/quimica/por-ano/2019-2.php",
+    "tipo": "apostila",
+    "trecho": "dica",
+    "credito": "Projeto Agatha"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Química",
+    "conteudo": "Água",
+    "topico": "Principais propriedades dos ácidos e bases: indicadores, condutibilidade elétrica, reação com metais, reação de neutralização",
+    "subtopico": "Neutralização total entre NaOH e H₂SO₄ em volumes iguais"
+   },
+   {
+    "disciplina": "Química",
+    "conteudo": "Relações da Química com as Tecnologias, a Sociedade e o Meio Ambiente",
+    "topico": "Contaminação e proteção do ambiente",
+    "subtopico": "Descarte de resíduos químicos de laboratório"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** usar estequiometria de neutralização (considerando a acidez do H₂SO₄) e critérios ambientais de descarte.\n\n**O que facilita:** o resíduo I é eliminado pelo cromo.\n\n**O que dificulta:** lembrar que o H₂SO₄ libera 2 H⁺ por molécula; quem conta 1 H⁺ acha que II + III é que fica neutro (B).\n\n**Dados do INEP:** H26 (avaliar implicações sociais, ambientais e/ou econômicas na produção ou no consumo de recursos energéticos ou minerais, identificando transformações químicas ou de energia envolvidas nesses processos); difícil (nota 694).",
+   "em_sala": "Misture volumes iguais de soluções de NaOH e H₂SO₄ nas concentrações da questão (diluídas) com indicador e mostre a cor neutra; repita com HCl no lugar do H₂SO₄.",
+   "atualidades": "Universidades e indústrias têm programas de gestão de resíduos químicos; o descarte irregular na pia é infração ambiental.",
+   "recursos": [
+    {
+     "titulo": "Questão 121 do ENEM 2019 PPL, caderno azul (dia 2): resolução comentada (Plataforma Assaad)",
+     "url": "https://plataformaassaad.com.br/?p=22048",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Questão 121 do ENEM 2019 PPL com comentários de estudantes (Qconcursos)",
+     "url": "https://www.qconcursos.com/questoes-do-enem/questoes/a00a6ba6-b7",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Química: questões do ENEM PPL 2019 resolvidas (Projeto Agatha)",
+     "url": "https://projetoagathaedu.com.br/questoes-enem/quimica/por-ano/2019-2.php",
+     "tipo": "apostila"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://plataformaassaad.com.br/?p=22048",
+   "https://www.qconcursos.com/questoes-do-enem/questoes/a00a6ba6-b7"
+  ]
+ },
+ "122": {
+  "enunciado": "Biólogos descobriram um animal de uma região **extremamente árida** do Brasil. A **urina** dele é **hipertônica** (mais concentrada) em relação ao sangue.\n\nA pergunta: que adaptação permite a esse animal viver ali?",
+  "correta": "Urina hipertônica significa eliminar os resíduos com **pouca água**: o animal economiza água na excreção. Num ambiente árido, a mesma estratégia vale para as outras vias de perda, e a alternativa que segue essa lógica é a **diminuição da transpiração** (menos água perdida pela pele). Resposta **A**.",
+  "distratores": {
+   "B": "Fezes hidratadas desperdiçam água; animais de deserto produzem fezes **secas**.",
+   "C": "Hábitos diurnos expõem o animal ao calor e aumentam a perda de água; adaptações típicas de deserto são hábitos **noturnos**.",
+   "D": "Eliminar muita água na urina é o oposto de urina hipertônica (concentrada).",
+   "E": "Amônia é muito tóxica e exige **muita água** para ser eliminada; animais de ambientes secos excretam ureia ou ácido úrico."
+  },
+  "dica": "O animal \"economiza\" água na urina. Qual alternativa também economiza água?",
+  "recursos": [
+   {
+    "titulo": "Questão 122 do ENEM 2019 PPL, caderno azul (dia 2): resolução comentada (Plataforma Assaad)",
+    "url": "https://plataformaassaad.com.br/?p=22067",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Plataforma Assaad"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Identidade dos seres vivos",
+    "topico": "Funções vitais dos seres vivos e sua relação com a adaptação desses organismos a diferentes ambientes",
+    "subtopico": "Conservação de água em animais de regiões áridas"
+   },
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Identidade dos seres vivos",
+    "topico": "Embriologia, anatomia e fisiologia humana",
+    "subtopico": "Excreção: urina hipertônica e excretas nitrogenados"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** relacionar urina concentrada a outras estratégias de economia de água.\n\n**O que facilita:** três distratores (B, D, E) desperdiçam água.\n\n**O que dificulta:** a questão não diz explicitamente que o animal transpira menos; o aluno deve escolher a adaptação coerente com a economia de água.\n\n**Dados do INEP:** H28 (associar características adaptativas dos organismos com seu modo de vida ou com seus limites de distribuição em diferentes ambientes, em especial em ambientes brasileiros); mediana (nota 652).",
+   "em_sala": "Compare dados de concentração da urina de um rato-canguru, de um humano e de um peixe de água doce; peça que a turma explique as diferenças pelo ambiente.",
+   "atualidades": "Roedores da Caatinga, como o mocó, sobrevivem longos períodos sem beber água graças a rins que concentram a urina e a hábitos que reduzem a perda hídrica.",
+   "recursos": [
+    {
+     "titulo": "Questão 122 do ENEM 2019 PPL, caderno azul (dia 2): resolução comentada (Plataforma Assaad)",
+     "url": "https://plataformaassaad.com.br/?p=22067",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Caatinga",
+     "url": "https://pt.wikipedia.org/wiki/Caatinga",
+     "tipo": "wikipedia"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://plataformaassaad.com.br/?p=22067"
+  ]
+ },
+ "123": {
+  "enunciado": "Um novo larvicida para o *Aedes aegypti* vem com **10% (v/v)** de princípio ativo. Todo o conteúdo do frasco deve ser diluído em água até **1 L**, para obter **2%** em volume.\n\nA pergunta: que volume de larvicida deve haver no frasco?",
+  "correta": "Na diluição, a quantidade de princípio ativo não muda:\n\nC₁·V₁ = C₂·V₂ → 0,10·V₁ = 0,02 × 1 000 mL → **V₁ = 200 mL**.\n\nConferindo: 200 mL a 10% têm 20 mL de princípio ativo; em 1 000 mL, 20 mL é 2%. Resposta **D**.\n\nOutro caminho: de 10% para 2%, a solução fica 5 vezes mais diluída, então o volume aumenta 5 vezes: 1 000 ÷ 5 = 200 mL.",
+  "distratores": {
+   "A": "10 mL de larvicida têm 1 mL de princípio ativo: em 1 L, daria só **0,1%** (20 vezes menos que o pedido).",
+   "B": "50 mL têm 5 mL de princípio ativo: em 1 L, daria **0,5%**. Não reproduzi um erro comum que leve a esse valor.",
+   "C": "100 mL é 10% de 1 L (confunde a porcentagem do produto com a fração do volume final); daria só **1%** de princípio ativo.",
+   "E": "500 mL têm 50 mL de princípio ativo: em 1 L, daria **5%**, mais que o dobro do pedido."
+  },
+  "dica": "Quantos mL de princípio ativo há em 1 L a 2%? Que volume da solução a 10% contém essa quantidade?",
+  "recursos": [
+   {
+    "titulo": "Questão 123 do ENEM 2019 PPL, caderno azul (dia 2): resolução comentada (Plataforma Assaad)",
+    "url": "https://plataformaassaad.com.br/?p=22070",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Plataforma Assaad"
+   },
+   {
+    "titulo": "Questão 123 do ENEM 2019 PPL com comentários de estudantes (Qconcursos)",
+    "url": "https://www.qconcursos.com/questoes-do-enem/questoes/a02267db-b7",
+    "tipo": "comentario",
+    "trecho": "analise",
+    "credito": "Qconcursos"
+   },
+   {
+    "titulo": "Diluição de soluções: questões do ENEM (Projeto Agatha)",
+    "url": "https://www.projetoagathaedu.com.br/questoes-enem/quimica-3/dissolucao/diluicao-de-solucoes.php",
+    "tipo": "apostila",
+    "trecho": "dica",
+    "credito": "Projeto Agatha"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Química",
+    "conteudo": "Água",
+    "topico": "Concentração das soluções",
+    "subtopico": "Diluição: C₁V₁ = C₂V₂ com porcentagem em volume"
+   },
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Qualidade de vida das populações humanas",
+    "topico": "Principais doenças que afetam a população brasileira: caracterização, prevenção e profilaxia",
+    "subtopico": "Larvicidas no controle do Aedes aegypti"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** aplicar a conservação do soluto na diluição.\n\n**O que facilita:** números redondos (fator 5).\n\n**O que dificulta:** perceber que o volume do frasco já faz parte do 1 L final. Conferi em Python cada alternativa pela concentração final que produziria (0,1%, 0,5%, 1%, 2%, 5%); só 200 mL dá 2%.\n\n**Dados do INEP:** H27 (avaliar propostas de intervenção no meio ambiente aplicando conhecimentos químicos, observando riscos ou benefícios); mediana (nota 666).",
+   "em_sala": "Faça diluições de suco concentrado com a turma (1 parte de suco para 4 de água) e relacione com a fórmula C₁V₁ = C₂V₂.",
+   "atualidades": "A resistência do Aedes aegypti a inseticidas levou o Ministério da Saúde a trocar produtos ao longo dos anos; o descarte correto dos frascos também faz parte do protocolo.",
+   "recursos": [
+    {
+     "titulo": "Questão 123 do ENEM 2019 PPL, caderno azul (dia 2): resolução comentada (Plataforma Assaad)",
+     "url": "https://plataformaassaad.com.br/?p=22070",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Questão 123 do ENEM 2019 PPL com comentários de estudantes (Qconcursos)",
+     "url": "https://www.qconcursos.com/questoes-do-enem/questoes/a02267db-b7",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Diluição de soluções: questões do ENEM (Projeto Agatha)",
+     "url": "https://www.projetoagathaedu.com.br/questoes-enem/quimica-3/dissolucao/diluicao-de-solucoes.php",
+     "tipo": "apostila"
+    },
+    {
+     "titulo": "Larvicida",
+     "url": "https://pt.wikipedia.org/wiki/Larvicida",
+     "tipo": "wikipedia"
+    },
+    {
+     "titulo": "Resistência a pesticidas",
+     "url": "https://pt.wikipedia.org/wiki/Resist%C3%AAncia_a_pesticidas",
+     "tipo": "wikipedia"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://plataformaassaad.com.br/?p=22070",
+   "https://www.qconcursos.com/questoes-do-enem/questoes/a02267db-b7"
+  ]
+ },
+ "124": {
+  "enunciado": "Um apontador a laser de luz **monocromática** estava fraco. Trocadas as baterias, a **intensidade aumentou** e a **cor não mudou**. A luz tem amplitude, comprimento de onda, fase, frequência e velocidade.\n\nA pergunta: qual propriedade está ligada ao aumento do brilho?",
+  "correta": "A **cor** da luz é determinada pela **frequência** (e, num mesmo meio, pelo comprimento de onda). Como a cor não mudou, essas grandezas não mudaram. A velocidade da luz no ar é praticamente constante.\n\nO **brilho** (intensidade) é a energia transportada por segundo por unidade de área, que é proporcional ao **quadrado da amplitude**. Pilhas novas → mais energia → onda de **maior amplitude**. Resposta **A**.",
+  "distratores": {
+   "B": "Se a frequência mudasse, a **cor** mudaria; o texto diz que a cor ficou igual.",
+   "C": "A fase indica em que ponto do ciclo a onda está; não determina o brilho.",
+   "D": "A velocidade da luz no ar não depende da fonte nem das pilhas.",
+   "E": "Comprimento de onda também define a cor; como a cor não mudou, ele não mudou."
+  },
+  "dica": "Cor não mudou → frequência e comprimento de onda não mudaram. O que sobra para o brilho?",
+  "recursos": [
+   {
+    "titulo": "Questão 124 do ENEM 2019 PPL, caderno azul (dia 2): resolução comentada (Plataforma Assaad)",
+    "url": "https://plataformaassaad.com.br/?p=22075",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Plataforma Assaad"
+   },
+   {
+    "titulo": "Questão 124 do ENEM 2019 PPL com comentários de estudantes (Qconcursos)",
+    "url": "https://www.qconcursos.com/questoes-do-enem/questoes/a025f258-b7",
+    "tipo": "comentario",
+    "trecho": "dica",
+    "credito": "Qconcursos"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Física",
+    "conteudo": "Oscilações, ondas, óptica e radiação",
+    "topico": "Pulsos e ondas",
+    "subtopico": "Amplitude e intensidade da luz"
+   },
+   {
+    "disciplina": "Física",
+    "conteudo": "Oscilações, ondas, óptica e radiação",
+    "topico": "Período, frequência, ciclo",
+    "subtopico": "Frequência e cor da luz monocromática"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** distinguir as grandezas de uma onda pelo efeito observável (cor × brilho).\n\n**O que facilita:** o texto diz que a cor não mudou.\n\n**O que dificulta:** associar \"intensidade\" a amplitude, e não a frequência (B), erro comum de quem pensa em \"mais energia = mais frequência\" (isso vale para a energia de **cada fóton**, não para o brilho).\n\n**Dados do INEP:** H1 (reconhecer características ou propriedades de fenômenos ondulatórios ou oscilatórios, relacionando-os a seus usos em diferentes contextos); difícil (nota 695).",
+   "em_sala": "Use a analogia com o som: aumentar o volume (amplitude) não muda a nota (frequência). Mostre num aplicativo de osciloscópio no celular.",
+   "atualidades": "Apontadores laser muito potentes podem causar lesões na retina; o Inmetro regulamenta a potência máxima desses produtos no Brasil.",
+   "recursos": [
+    {
+     "titulo": "Questão 124 do ENEM 2019 PPL, caderno azul (dia 2): resolução comentada (Plataforma Assaad)",
+     "url": "https://plataformaassaad.com.br/?p=22075",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Questão 124 do ENEM 2019 PPL com comentários de estudantes (Qconcursos)",
+     "url": "https://www.qconcursos.com/questoes-do-enem/questoes/a025f258-b7",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Radiação eletromagnética (energia do fóton e ultravioleta)",
+     "url": "https://pt.wikipedia.org/wiki/Radia%C3%A7%C3%A3o_eletromagn%C3%A9tica",
+     "tipo": "wikipedia"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://plataformaassaad.com.br/?p=22075",
+   "https://www.qconcursos.com/questoes-do-enem/questoes/a025f258-b7"
+  ]
+ },
+ "125": {
+  "enunciado": "Em invernos rigorosos, acendiam-se fogueiras em **salas fechadas**. Se as pessoas dormiam antes de apagar o fogo, podiam **morrer mesmo sem incêndio**.\n\nA pergunta: qual a causa principal desse risco?",
+  "correta": "Numa sala fechada, o O₂ vai sendo consumido pela fogueira e a queima da lenha passa a ser **incompleta**, produzindo **monóxido de carbono (CO)**, gás incolor e inodoro. O CO se liga à hemoglobina com afinidade muito maior que o O₂ e impede o transporte de oxigênio: a pessoa adormecida perde a consciência e morre por intoxicação, sem perceber. Resposta **E**.",
+  "distratores": {
+   "A": "A fuligem suja e irrita, mas não é a causa principal de morte silenciosa.",
+   "B": "O calor de uma fogueira doméstica aquece o ambiente; não mata sem incêndio.",
+   "C": "Quem consome o oxigênio, principalmente, é a fogueira, não a respiração das pessoas; e antes de faltar O₂, o CO produzido já é letal.",
+   "D": "O texto diz \"mesmo sem a ocorrência de incêndio\"; queimaduras por faíscas não explicam essas mortes."
+  },
+  "dica": "Pouco oxigênio → combustão **incompleta** → que gás tóxico se forma?",
+  "recursos": [
+   {
+    "titulo": "Questão 125 do ENEM 2019 PPL, caderno azul (dia 2): resolução comentada (Plataforma Assaad)",
+    "url": "https://plataformaassaad.com.br/?p=22081",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Plataforma Assaad"
+   },
+   {
+    "titulo": "Intoxicação por monóxido de carbono",
+    "url": "https://pt.wikipedia.org/wiki/Intoxica%C3%A7%C3%A3o_por_mon%C3%B3xido_de_carbono",
+    "tipo": "wikipedia",
+    "trecho": "dica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Química",
+    "conteudo": "Relações da Química com as Tecnologias, a Sociedade e o Meio Ambiente",
+    "topico": "Poluição atmosférica",
+    "subtopico": "Monóxido de carbono em ambientes fechados"
+   },
+   {
+    "disciplina": "Química",
+    "conteudo": "Transformações Químicas e Energia",
+    "topico": "Transformações químicas e energia calorífica",
+    "subtopico": "Combustão completa e incompleta"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** relacionar combustão incompleta à produção de CO e seu efeito no organismo.\n\n**O que facilita:** é tema frequente em notícias de acidentes com aquecedores.\n\n**O que dificulta:** quase nada; C pode atrair quem pensa só em \"falta de ar\".\n\n**Dados do INEP:** H26 (avaliar implicações sociais, ambientais e/ou econômicas na produção ou no consumo de recursos energéticos ou minerais, identificando transformações químicas ou de energia envolvidas nesses processos); facílima (nota 494).",
+   "em_sala": "Compare a chama azul (completa) e amarela (incompleta) de um fogão a gás e discuta por que aquecedores a gás devem ficar em local ventilado.",
+   "atualidades": "Ainda ocorrem mortes por CO com aquecedores a gás em banheiros fechados e com geradores dentro de casa; detectores de CO são recomendados.",
+   "recursos": [
+    {
+     "titulo": "Questão 125 do ENEM 2019 PPL, caderno azul (dia 2): resolução comentada (Plataforma Assaad)",
+     "url": "https://plataformaassaad.com.br/?p=22081",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Intoxicação por monóxido de carbono",
+     "url": "https://pt.wikipedia.org/wiki/Intoxica%C3%A7%C3%A3o_por_mon%C3%B3xido_de_carbono",
+     "tipo": "wikipedia"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://plataformaassaad.com.br/?p=22081"
+  ]
+ },
+ "126": {
+  "enunciado": "Um herbicida de **largo espectro** inibe uma **enzima vegetal** necessária para fazer aminoácidos essenciais; ele pode prejudicar também a soja cultivada.\n\nA pergunta: como se desenvolve a resistência da soja a esse herbicida?",
+  "correta": "A soja resistente é obtida por **transgenia**: introduz-se nela um **gene de outra espécie** (por exemplo, de uma bactéria) que codifica uma versão da enzima **não inibida** pelo herbicida. A planta continua fabricando os aminoácidos mesmo com o produto aplicado. É o caso da soja tolerante ao glifosato. Resposta **D**.",
+  "distratores": {
+   "A": "Expor a planta ao herbicida não a faz \"desenvolver\" resistência; essa é uma visão lamarckista. Resistência por seleção natural levaria muitas gerações e não é o método de desenvolvimento usado.",
+   "B": "Dar aminoácidos no solo não induz a formação de moléculas de resistência; características não são criadas pelo ambiente desse modo.",
+   "C": "Mutagênese por raios X produz mutações **aleatórias**; não há como \"programar\" a mutação certa. O método usado para a soja comercial é a transgenia.",
+   "E": "Enzimas adicionadas ao fertilizante seriam degradadas e não entrariam funcionando nas células da planta."
+  },
+  "dica": "Qual alternativa descreve um organismo **transgênico**?",
+  "recursos": [
+   {
+    "titulo": "Questão 126 do ENEM 2019 PPL, caderno azul (dia 2): resolução comentada (Plataforma Assaad)",
+    "url": "https://plataformaassaad.com.br/?p=22084",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Plataforma Assaad"
+   },
+   {
+    "titulo": "Questão 126 do ENEM 2019 PPL com comentários de estudantes (Qconcursos)",
+    "url": "https://www.qconcursos.com/questoes-do-enem/questoes/a02d390f-b7",
+    "tipo": "comentario",
+    "trecho": "analise",
+    "credito": "Qconcursos"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Moléculas, células e tecidos",
+    "topico": "Noções sobre células-tronco, clonagem e tecnologia do DNA recombinante",
+    "subtopico": "Soja transgênica tolerante a herbicida"
+   },
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Moléculas, células e tecidos",
+    "topico": "Aplicações de biotecnologia na produção de alimentos, fármacos e componentes biológicos",
+    "subtopico": "Gene de outra espécie que codifica enzima não inibida"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** reconhecer a transgenia como técnica para obter plantas tolerantes a herbicidas.\n\n**O que facilita:** as alternativas A, B e E usam raciocínio lamarckista ou biologicamente impossível.\n\n**O que dificulta:** C (mutagênese) é uma técnica real de melhoramento, mas não permite obter a mutação desejada de forma dirigida. Um dos comentários publicados observa que o termo técnico mais preciso seria \"tolerância\".\n\n**Dados do INEP:** H29 (interpretar experimentos ou técnicas que utilizam seres vivos, analisando implicações para o ambiente, a saúde, a produção de alimentos, matérias primas ou produtos industriais); mediana (nota 677).",
+   "em_sala": "Organize um debate sobre transgênicos: vantagens agronômicas, uso de herbicidas e rotulagem (o símbolo \"T\" amarelo nos produtos).",
+   "atualidades": "O Brasil é um dos maiores produtores de soja transgênica do mundo; o uso intenso de herbicidas já selecionou plantas daninhas resistentes.",
+   "recursos": [
+    {
+     "titulo": "Questão 126 do ENEM 2019 PPL, caderno azul (dia 2): resolução comentada (Plataforma Assaad)",
+     "url": "https://plataformaassaad.com.br/?p=22084",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Questão 126 do ENEM 2019 PPL com comentários de estudantes (Qconcursos)",
+     "url": "https://www.qconcursos.com/questoes-do-enem/questoes/a02d390f-b7",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Pesticida",
+     "url": "https://pt.wikipedia.org/wiki/Pesticida",
+     "tipo": "wikipedia"
+    },
+    {
+     "titulo": "Resistência a pesticidas",
+     "url": "https://pt.wikipedia.org/wiki/Resist%C3%AAncia_a_pesticidas",
+     "tipo": "wikipedia"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://plataformaassaad.com.br/?p=22084",
+   "https://www.qconcursos.com/questoes-do-enem/questoes/a02d390f-b7"
+  ]
+ },
+ "127": {
+  "enunciado": "As fêmeas do *Aedes aegypti* têm **olfato refinado**: detectam pessoas pelas **moléculas de odor do suor** e voam até elas para picar.\n\nA pergunta: que medida interfere na localização do hospedeiro **por meio do olfato**?",
+  "correta": "Repelentes em **cremes ou pomadas** têm princípios ativos (como DEET, icaridina ou IR3535) que **mascaram ou bloqueiam** a percepção dos odores humanos pelo mosquito. Assim ele não \"encontra\" a pessoa pelo cheiro. Resposta **E**.",
+  "distratores": {
+   "A": "Telas impedem fisicamente a entrada do mosquito, mas não interferem no olfato.",
+   "B": "Eliminar criadouros reduz a população de mosquitos, mas não afeta a localização do hospedeiro pelo cheiro.",
+   "C": "Borrifar água em locais abertos não engana o olfato e pode até criar acúmulos de água.",
+   "D": "Banhos reduzem o suor por algum tempo, mas o corpo continua liberando odores e CO₂; não é a medida que atua sobre o olfato de forma eficaz."
+  },
+  "dica": "Qual medida age **no cheiro** que o mosquito sente?",
+  "recursos": [
+   {
+    "titulo": "Questão 127 do ENEM 2019 PPL, caderno azul (dia 2): resolução comentada (Plataforma Assaad)",
+    "url": "https://plataformaassaad.com.br/?p=22088",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Plataforma Assaad"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Qualidade de vida das populações humanas",
+    "topico": "Principais doenças que afetam a população brasileira: caracterização, prevenção e profilaxia",
+    "subtopico": "Repelentes contra o Aedes aegypti"
+   },
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Identidade dos seres vivos",
+    "topico": "Funções vitais dos seres vivos e sua relação com a adaptação desses organismos a diferentes ambientes",
+    "subtopico": "Olfato de insetos hematófagos"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** escolher a medida que atua sobre a percepção olfativa do vetor.\n\n**O que facilita:** o enunciado restringe a \"essa modalidade sensorial\" (olfato).\n\n**O que dificulta:** as outras medidas (A, B) também são úteis contra a dengue, mas por outros mecanismos.\n\n**Dados do INEP:** H30 (avaliar propostas de alcance individual ou coletivo, identificando aquelas que visam à preservação e a implementação da saúde individual, coletiva ou do ambiente); fácil (nota 523).",
+   "em_sala": "Peça que a turma leia rótulos de repelentes, identifique o princípio ativo e o tempo de proteção, e compare as recomendações para crianças e gestantes.",
+   "atualidades": "Com o aumento dos casos de dengue, a Anvisa e o Ministério da Saúde reforçam o uso de repelentes registrados, especialmente por gestantes.",
+   "recursos": [
+    {
+     "titulo": "Questão 127 do ENEM 2019 PPL, caderno azul (dia 2): resolução comentada (Plataforma Assaad)",
+     "url": "https://plataformaassaad.com.br/?p=22088",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Aedes aegypti",
+     "url": "https://pt.wikipedia.org/wiki/Aedes_aegypti",
+     "tipo": "wikipedia"
+    },
+    {
+     "titulo": "Dengue (inclui os sorotipos do vírus)",
+     "url": "https://pt.wikipedia.org/wiki/Dengue",
+     "tipo": "wikipedia"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://plataformaassaad.com.br/?p=22088"
+  ]
+ },
+ "128": {
+  "enunciado": "O **ouro de tolo** tem **90% de pirita (FeS₂)**, usada para fazer ácido sulfúrico com **rendimento global de 90%**:\n- 4 FeS₂ + 11 O₂ → 2 Fe₂O₃ + 8 SO₂\n- 2 SO₂ + O₂ → 2 SO₃\n- SO₃ + H₂O → H₂SO₄\n\nMassas molares: FeS₂ 120 g/mol; H₂SO₄ 98 g/mol.\n\nA pergunta: que massa de H₂SO₄, em kg, sai de **2,0 kg** de ouro de tolo?",
+  "correta": "**1. Pirita:** 2,0 kg × 0,90 = 1,8 kg = 1 800 g → 1 800 ÷ 120 = **15 mol** de FeS₂.\n\n**2. Proporção global:** cada FeS₂ tem 2 S, e cada S vira um H₂SO₄ (4 FeS₂ → 8 SO₂ → 8 SO₃ → 8 H₂SO₄). Logo, 1 FeS₂ → **2 H₂SO₄**: 30 mol.\n\n**3. Massa teórica:** 30 × 98 = 2 940 g = 2,94 kg.\n\n**4. Rendimento:** 2,94 × 0,90 ≈ **2,6 kg**. Resposta **C**.",
+  "distratores": {
+   "A": "0,33 kg sai de usar a proporção errada 4 FeS₂ : 1 H₂SO₄ (ler só os coeficientes 4 e 1), com os dois 90% aplicados: 2,0 × 0,9 × 0,9 × 98 ÷ 480 ≈ 0,33 (conferido).",
+   "B": "0,41 kg sai da mesma proporção errada 4:1, sem descontar nenhum dos 90%: 2,0 × 98 ÷ 480 ≈ 0,41 (conferido).",
+   "D": "2,9 kg (2,94) é o valor **teórico**: faltou aplicar o rendimento de 90% (ou a pureza de 90%) (conferido).",
+   "E": "3,3 kg (3,27) ignora **as duas** porcentagens: 2,0 kg ÷ 120 × 2 × 98 (conferido)."
+  },
+  "dica": "Siga o enxofre: cada FeS₂ tem **dois** S, e cada S vira um H₂SO₄. Depois aplique os dois 90%.",
+  "recursos": [
+   {
+    "titulo": "Questão 128 do ENEM 2019 PPL, caderno azul (dia 2): resolução comentada (Plataforma Assaad)",
+    "url": "https://plataformaassaad.com.br/?p=22093",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Plataforma Assaad"
+   },
+   {
+    "titulo": "Questão 128 do ENEM 2019 PPL com comentários de estudantes (Qconcursos)",
+    "url": "https://www.qconcursos.com/questoes-do-enem/questoes/9ff495c2-b7",
+    "tipo": "comentario",
+    "trecho": "analise",
+    "credito": "Qconcursos"
+   },
+   {
+    "titulo": "Química: questões do ENEM PPL 2019 resolvidas (Projeto Agatha)",
+    "url": "https://projetoagathaedu.com.br/questoes-enem/quimica/por-ano/2019-2.php",
+    "tipo": "apostila",
+    "trecho": "dica",
+    "credito": "Projeto Agatha"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Química",
+    "conteudo": "Representação das transformações químicas",
+    "topico": "Cálculos estequiométricos",
+    "subtopico": "Reações sucessivas, pureza e rendimento (pirita → ácido sulfúrico)"
+   },
+   {
+    "disciplina": "Química",
+    "conteudo": "Relações da Química com as Tecnologias, a Sociedade e o Meio Ambiente",
+    "topico": "Indústria Química: obtenção e utilização do cloro, hidróxido de sódio, ácido sulfúrico, amônia e ácido nítrico",
+    "subtopico": "Produção de ácido sulfúrico a partir da pirita"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** fazer estequiometria com reações em sequência, pureza e rendimento.\n\n**O que facilita:** basta seguir o enxofre (1 FeS₂ → 2 H₂SO₄).\n\n**O que dificulta:** aplicar **dois** fatores de 90% (pureza e rendimento). Conferi todos os distratores em Python: D e E esquecem um ou os dois 90%; A e B usam a proporção errada 4:1.\n\n**Dados do INEP:** H25 (caracterizar materiais ou substâncias, identificando etapas, rendimentos ou implicações biológicas, sociais, econômicas ou ambientais de sua obtenção ou produção); mediana (nota 668).",
+   "em_sala": "Mostre uma amostra de pirita (ou foto) e peça que a turma monte o \"caminho do enxofre\" até o ácido sulfúrico, somando as equações.",
+   "atualidades": "O ácido sulfúrico é o produto químico mais fabricado do mundo; no Brasil, grande parte vai para a produção de fertilizantes fosfatados.",
+   "recursos": [
+    {
+     "titulo": "Questão 128 do ENEM 2019 PPL, caderno azul (dia 2): resolução comentada (Plataforma Assaad)",
+     "url": "https://plataformaassaad.com.br/?p=22093",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Questão 128 do ENEM 2019 PPL com comentários de estudantes (Qconcursos)",
+     "url": "https://www.qconcursos.com/questoes-do-enem/questoes/9ff495c2-b7",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Química: questões do ENEM PPL 2019 resolvidas (Projeto Agatha)",
+     "url": "https://projetoagathaedu.com.br/questoes-enem/quimica/por-ano/2019-2.php",
+     "tipo": "apostila"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://plataformaassaad.com.br/?p=22093",
+   "https://www.qconcursos.com/questoes-do-enem/questoes/9ff495c2-b7"
+  ]
+ },
+ "129": {
+  "enunciado": "Etanol: densidade **0,8 g/cm³**, massa molar **46 g/mol**, calor de combustão **≈ −1 300 kJ/mol**. Um carro econômico faz até **20 km/L**.\n\nA pergunta: que energia é consumida para percorrer **400 km** nessa condição?",
+  "correta": "**1. Volume:** 400 km ÷ 20 km/L = **20 L** = 20 000 cm³.\n\n**2. Massa:** 20 000 × 0,8 = **16 000 g**.\n\n**3. Mol:** 16 000 ÷ 46 ≈ **348 mol**.\n\n**4. Energia:** 348 × 1 300 ≈ 452 000 kJ = **452 MJ**. Resposta **B**.\n\n**Item descartado da nota:** o INEP retirou esta questão do cálculo da nota de 2019 (o algoritmo da TRI não convergiu para ela, segundo os microdados). Isso é um problema estatístico do item, não um erro de conteúdo: o gabarito oficial (B) continua valendo para estudo.",
+  "distratores": {
+   "A": "565 MJ sai de esquecer a densidade (tomar 20 000 g em vez de 16 000 g): 20 000 ÷ 46 × 1 300 ≈ 565 000 kJ (conferido).",
+   "C": "520 kJ = 400 × 1 300 ÷ 1 000: multiplica a distância pelo calor de combustão, conta sem sentido físico (conferido o número).",
+   "D": "390 kJ não reproduzi por nenhum erro comum testado. Seria a energia de só 0,3 mol de etanol (cerca de 17 mL), o suficiente para uns 350 m: mil vezes menos que o necessário.",
+   "E": "348 é o **número de mol** de etanol (16 000 ÷ 46 ≈ 348), não a energia; a alternativa ainda troca a unidade para kJ (conferido)."
+  },
+  "dica": "Siga a cadeia: km → L → g (densidade) → mol (massa molar) → kJ (calor de combustão).",
+  "recursos": [
+   {
+    "titulo": "Questão 129 do ENEM 2019 PPL, caderno azul (dia 2): resolução comentada (Plataforma Assaad)",
+    "url": "https://plataformaassaad.com.br/?p=22101",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Plataforma Assaad"
+   },
+   {
+    "titulo": "Questão 129 do ENEM 2019 PPL com comentários de estudantes (Qconcursos)",
+    "url": "https://www.qconcursos.com/questoes-do-enem/questoes/9ff7f623-b7",
+    "tipo": "comentario",
+    "trecho": "analise",
+    "credito": "Qconcursos"
+   },
+   {
+    "titulo": "Química: questões do ENEM PPL 2019 resolvidas (Projeto Agatha)",
+    "url": "https://projetoagathaedu.com.br/questoes-enem/quimica/por-ano/2019-2.php",
+    "tipo": "apostila",
+    "trecho": "dica",
+    "credito": "Projeto Agatha"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Química",
+    "conteudo": "Transformações Químicas e Energia",
+    "topico": "Equações termoquímicas",
+    "subtopico": "Energia liberada na combustão do etanol"
+   },
+   {
+    "disciplina": "Química",
+    "conteudo": "Representação das transformações químicas",
+    "topico": "Grandezas Químicas: massa, volume, mol, massa molar, constante de Avogadro",
+    "subtopico": "Volume → massa → mol com densidade e massa molar"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** encadear conversões (volume, massa, mol) e calcular a energia de combustão.\n\n**O que facilita:** os números são redondos (20 L).\n\n**O que dificulta:** usar a densidade e acertar a unidade (kJ → MJ). Conferi em Python: sem densidade sai 565 MJ (A); 348 é o número de mol (E); 520 = 400 × 1,3 (C); 390 kJ (D) não tem origem reproduzida.\n\n**Dados do INEP:** H6 (relacionar informações para compreender manuais de instalação ou utilização de aparelhos, ou sistemas tecnológicos de uso comum); sem nível de dificuldade divulgado. O INEP **descartou este item do cálculo da nota** (motivo informado: \"Não permitiu a convergência do algoritmo de estimação da TRI\"); o gabarito oficial continua valendo para estudo. A ficha mantém o gabarito oficial (B).",
+   "em_sala": "Peça que a turma calcule, com o consumo do carro da família, a energia gasta numa viagem e compare com o consumo mensal de energia elétrica da casa (kWh → MJ).",
+   "atualidades": "O etanol brasileiro de cana emite bem menos CO₂ no ciclo de vida que a gasolina; o programa RenovaBio estimula sua produção.",
+   "recursos": [
+    {
+     "titulo": "Questão 129 do ENEM 2019 PPL, caderno azul (dia 2): resolução comentada (Plataforma Assaad)",
+     "url": "https://plataformaassaad.com.br/?p=22101",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Questão 129 do ENEM 2019 PPL com comentários de estudantes (Qconcursos)",
+     "url": "https://www.qconcursos.com/questoes-do-enem/questoes/9ff7f623-b7",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Química: questões do ENEM PPL 2019 resolvidas (Projeto Agatha)",
+     "url": "https://projetoagathaedu.com.br/questoes-enem/quimica/por-ano/2019-2.php",
+     "tipo": "apostila"
+    },
+    {
+     "titulo": "Etanol como combustível no Brasil",
+     "url": "https://pt.wikipedia.org/wiki/Etanol_como_combust%C3%ADvel_no_Brasil",
+     "tipo": "wikipedia"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://plataformaassaad.com.br/?p=22101",
+   "https://www.qconcursos.com/questoes-do-enem/questoes/9ff7f623-b7"
+  ]
+ },
+ "130": {
+  "enunciado": "Pela **teoria do refúgio**, nas glaciações dos últimos 100 000 anos as florestas da Amazônia **encolheram** em núcleos **isolados** durante as secas. Os animais de cada núcleo se **diferenciaram geneticamente**, formando espécies ou subespécies diferentes.\n\nA pergunta: que processo evolutivo é esse?",
+  "correta": "O ponto central é a **separação geográfica** (núcleos de floresta isolados) seguida de diferenciação genética até formar novas espécies. Especiação com **barreira geográfica** é a **especiação (evolução) alopátrica** (\"pátria\" = lugar; \"alo\" = outro, diferente). Resposta **C**.",
+  "distratores": {
+   "A": "Anagênese é a transformação de **uma** linhagem ao longo do tempo, sem se dividir; o texto descreve a origem de **várias** espécies a partir de uma.",
+   "B": "Coevolução é a evolução recíproca de espécies que interagem (como planta e polinizador); não é o caso.",
+   "D": "Especiação simpátrica ocorre **sem** separação geográfica; o texto destaca justamente o isolamento dos núcleos.",
+   "E": "Convergência adaptativa é quando espécies diferentes ficam parecidas por viverem em ambientes semelhantes; o texto fala do contrário: populações iguais que ficam diferentes."
+  },
+  "dica": "Os grupos ficaram **separados no espaço**. Qual tipo de especiação depende de barreira geográfica?",
+  "recursos": [
+   {
+    "titulo": "Questão 130 do ENEM 2019 PPL, caderno azul (dia 2): resolução comentada (Plataforma Assaad)",
+    "url": "https://plataformaassaad.com.br/?p=22106",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Plataforma Assaad"
+   },
+   {
+    "titulo": "ENEM PPL 2019: teoria do refúgio e especiação (resolução do Projeto Agatha)",
+    "url": "https://projetoagathaedu.com.br/resolucao-biologia/amazonia/02-enem-ppl-2019-a-principal-explicacao-para-a-grande-variedade-de-especies-na-amazonia-e-a-teoria-do-refugio-nos.php",
+    "tipo": "comentario",
+    "trecho": "D",
+    "credito": "Projeto Agatha"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Origem e evolução da vida",
+    "topico": "Teoria sintética da evolução",
+    "subtopico": "Especiação alopátrica e teoria dos refúgios amazônicos"
+   },
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Ecologia e ciências ambientais",
+    "topico": "Biogeografia",
+    "subtopico": "Glaciações e fragmentação da floresta amazônica"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** identificar a especiação alopátrica num caso brasileiro.\n\n**O que facilita:** o texto descreve explicitamente o isolamento.\n\n**O que dificulta:** confundir os termos (anagênese, simpátrica). Vale comentar que a teoria dos refúgios é debatida hoje (a formação dos rios também explica a diversidade), mas a questão pede só o processo evolutivo.\n\n**Dados do INEP:** H16 (compreender o papel da evolução na produção de padrões, processos biológicos ou na organização taxonômica dos seres vivos); difícil (nota 683).",
+   "em_sala": "Mostre o mapa de distribuição de espécies de saguis ou macacos amazônicos separados por grandes rios e discuta isolamento geográfico.",
+   "atualidades": "Pesquisas recentes discutem se os refúgios florestais ou os rios amazônicos explicam melhor a enorme diversidade da Amazônia.",
+   "recursos": [
+    {
+     "titulo": "Questão 130 do ENEM 2019 PPL, caderno azul (dia 2): resolução comentada (Plataforma Assaad)",
+     "url": "https://plataformaassaad.com.br/?p=22106",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "ENEM PPL 2019: teoria do refúgio e especiação (resolução do Projeto Agatha)",
+     "url": "https://projetoagathaedu.com.br/resolucao-biologia/amazonia/02-enem-ppl-2019-a-principal-explicacao-para-a-grande-variedade-de-especies-na-amazonia-e-a-teoria-do-refugio-nos.php",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Refúgios abalados: novas explicações para a diversidade amazônica (Revista Pesquisa FAPESP)",
+     "url": "https://revistapesquisa.fapesp.br/refugios-abalados/",
+     "tipo": "artigo"
+    },
+    {
+     "titulo": "Deriva genética",
+     "url": "https://pt.wikipedia.org/wiki/Deriva_gen%C3%A9tica",
+     "tipo": "wikipedia"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://plataformaassaad.com.br/?p=22106",
+   "https://revistapesquisa.fapesp.br/refugios-abalados/"
+  ]
  }
 }
