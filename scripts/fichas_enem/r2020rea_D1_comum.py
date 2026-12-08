@@ -64,6 +64,28 @@ _PADRAO = [6, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25,
            61, 62, 63, 64, 65, 66, 70, 71, 72, 74, 75, 76, 77, 78, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90]
 for _n in _PADRAO:
     ASSAAD[str(_n)] = f"questao-{_n:02d}-caderno-azul-do-enem-2020-ppl-dia-1/"
+# Em Ciências Humanas, as páginas por número às vezes se misturam com a prova regular/digital;
+# por isso usamos o endereço curto (?p=) que apareceu na busca feita com palavras do próprio
+# enunciado, garantindo que a página é desta questão.
+for _n, _p in {48: 21207, 56: 21434, 59: 21438, 61: 21440, 67: 21452, 68: 21451, 69: 21450, 73: 21484,
+               75: 21482, 79: 21584, 81: 21600, 85: 21611, 86: 21610, 90: 21621}.items():
+    ASSAAD[str(_n)] = f"?p={_p}"
+
+# Resoluções do Projeto Agatha (URLs vistas em resultados de busca desta sessão)
+AG = "https://projetoagathaedu.com.br/resolucao-questoes-enem/"
+AGATHA = {
+    "61": AG + "historia/colonia-1/07-enem-ppl-2020-a-originalidade-do-absolutismo-portugues-talvez-esteja-no-fato-de-ter-sido-o-regime.php",
+    "67": AG + "historia/era-vargas/04-enem-ppl-2020-ha-outras-razoes-fortes-para-promover-a-participacao-da-populacao-em-eleicoes.php",
+    "68": AG + "historia/segundo-reinado/02-enem-ppl-2020-nas-cidades-os-agentes-sociais-que-se-rebelavam-contra-o-arbitrio-do-governo-tambem.php",
+    "85": AG + "historia/moderna-1/05-enem-ppl-2020-a-inglaterra-nao-so-os-produzia-em-condicoes-tecnicas-mais-avancadas-do-que-o-resto.php",
+    "90": AG + "historia/republica-velha/01-enem-ppl-2020-sendo-funcao-social-antes-que-direito-o-voto-era-concedido-aqueles-a-quem-a-sociedade-julgava-poder.php",
+}
+
+
+def ag(q, desc):
+    """Registra a resolução do Projeto Agatha da questão q e devolve (chave, url)."""
+    novo("ag" + q, f"ENEM PPL 2020: {desc} (resolução, Projeto Agatha)", AGATHA[q], "comentario")
+    return "ag" + q, AGATHA[q]
 
 # Página-índice das resoluções do ENEM 2020 PPL na Plataforma Assaad (apareceu em busca)
 INDICE = A + "blog/enem-2020-ppl/"
