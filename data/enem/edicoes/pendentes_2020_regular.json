@@ -434,5 +434,235 @@
   },
   "atualizado": "2026-12-08",
   "nota": "Texto com \"palavr=a\" (sinal de igual da fórmula vazou para o texto)."
+ },
+ "2020-regular-D2-CD7-Q152": {
+  "campos": {
+   "blocos": [
+    {
+     "tipo": "texto",
+     "texto": "Um processo de aeração, que consiste na introdução\nde ar num líquido, acontece do seguinte modo: uma\nbomba B retira o líquido de um tanque T1 e o faz passar\npelo aerador A1, que aumenta o volume do líquido em\n15%, e em seguida pelo aerador A2, ganhando novo\naumento de volume de 10%. Ao final, ele fica armazenado\nnum tanque T2, de acordo com a figura."
+    },
+    {
+     "tipo": "figura",
+     "imagem": "data/enem/2020/img/blocos/regular_D2_CD7_Q152_f1.png",
+     "motivo": "figura"
+    },
+    {
+     "tipo": "texto",
+     "texto": "Os tanques T1 e T2 são prismas retos de bases retangulares, sendo que a base de T1 tem comprimento c e largura L, e a base de T2 tem comprimento c/2 e largura 2L.\nPara finalizar o processo de aeração sem\nderramamento do líquido em T2, o responsável deve\nsaber a relação entre a altura da coluna de líquido que já\nsaiu de T1, denotada por x, e a altura da coluna de líquido\nque chegou a T2, denotada por y.\nDisponível em: www.dec.ufcg.edu.br. Acesso em: 21 abr. 2015.\nA equação que relaciona as medidas das alturas y e x é\ndada por"
+    }
+   ],
+   "enunciado": "Um processo de aeração, que consiste na introdução de ar num líquido, acontece do seguinte modo: uma bomba B retira o líquido de um tanque T1 e o faz passar pelo aerador A1, que aumenta o volume do líquido em 15%, e em seguida pelo aerador A2, ganhando novo aumento de volume de 10%. Ao final, ele fica armazenado num tanque T2, de acordo com a figura.\nOs tanques T1 e T2 são prismas retos de bases retangulares, sendo que a base de T1 tem comprimento c e largura L, e a base de T2 tem comprimento c/2 e largura 2L.\nPara finalizar o processo de aeração sem derramamento do líquido em T2, o responsável deve saber a relação entre a altura da coluna de líquido que já saiu de T1, denotada por x, e a altura da coluna de líquido que chegou a T2, denotada por y.\nDisponível em: www.dec.ufcg.edu.br. Acesso em: 21 abr. 2015.\nA equação que relaciona as medidas das alturas y e x é dada por",
+   "revisar": []
+  },
+  "atualizado": "2026-12-08",
+  "nota": "Linha com a fração c/2 tinha virado imagem; texto refeito (e \"denotada por X\" corrigido para x)."
+ },
+ "2020-regular-D2-CD7-Q154": {
+  "campos": {
+   "alternativas": {
+    "A": "1,0 × 10⁻¹",
+    "B": "1,0 × 10⁻³",
+    "C": "1,0 × 10⁻⁴",
+    "D": "1,0 × 10⁻⁶",
+    "E": "1,0 × 10⁻⁷"
+   },
+   "revisar": []
+  },
+  "atualizado": "2026-12-08",
+  "nota": "Espaço indevido entre o sinal e o expoente (10⁻ ¹)."
+ },
+ "2020-regular-D2-CD7-Q155": {
+  "campos": {
+   "blocos": [
+    {
+     "tipo": "texto",
+     "texto": "O artista gráfico holandês Maurits Cornelius Escher\ncriou belíssimas obras nas quais as imagens se repetiam,\ncom diferentes tamanhos, induzindo ao raciocínio de\nrepetição infinita das imagens. Inspirado por ele, um artista\nfez um rascunho de uma obra na qual propunha a ideia\nde construção de uma sequência de infinitos quadrados,\ncada vez menores, uns sob os outros, conforme indicado\nna figura."
+    },
+    {
+     "tipo": "figura",
+     "imagem": "data/enem/2020/img/blocos/regular_D2_CD7_Q155_f1_ed.png",
+     "motivo": "figura"
+    },
+    {
+     "tipo": "texto",
+     "texto": "O quadrado PRST, com lado de medida 1, é o ponto\nde partida. O segundo quadrado é construído sob ele\ntomando-se o ponto médio da base do quadrado anterior\ne criando-se um novo quadrado, cujo lado corresponde\nà metade dessa base. Essa sequência de construção se\nrepete recursivamente.\nQual é a medida do lado do centésimo quadrado\nconstruído de acordo com esse padrão?"
+    }
+   ],
+   "revisar": []
+  },
+  "atualizado": "2026-12-08",
+  "nota": "Figura cortada embaixo (reticências da sequência incompletas); recortada de novo."
+ },
+ "2020-regular-D2-CD7-Q156": {
+  "campos": {
+   "blocos": [
+    {
+     "tipo": "texto",
+     "texto": "O gerente de uma loja de cosméticos colocou à venda\ncinco diferentes tipos de perfume, tendo em estoque na\nloja as mesmas quantidades de cada um deles. O setor\nde controle de estoque encaminhou ao gerente registros\ngráficos descrevendo os preços unitários de cada\nperfume, em real, e a quantidade vendida de cada um\ndeles, em percentual, ocorrida no mês de novembro."
+    },
+    {
+     "tipo": "figura",
+     "imagem": "data/enem/2020/img/blocos/regular_D2_CD7_Q156_f1_ed.png",
+     "motivo": "figura"
+    },
+    {
+     "tipo": "figura",
+     "imagem": "data/enem/2020/img/blocos/regular_D2_CD7_Q156_f2_ed.png",
+     "motivo": "figura"
+    },
+    {
+     "tipo": "texto",
+     "texto": "Dados a chegada do final de ano e o aumento das\nvendas, a gerência pretende aumentar a quantidade\nestocada do perfume do tipo que gerou a maior\narrecadação em espécie, em real, no mês de novembro.\nNessas condições, qual o tipo de perfume que deverá ter\nmaior reposição no estoque?"
+    }
+   ],
+   "enunciado": "O gerente de uma loja de cosméticos colocou à venda cinco diferentes tipos de perfume, tendo em estoque na loja as mesmas quantidades de cada um deles. O setor de controle de estoque encaminhou ao gerente registros gráficos descrevendo os preços unitários de cada perfume, em real, e a quantidade vendida de cada um deles, em percentual, ocorrida no mês de novembro.\nDados a chegada do final de ano e o aumento das vendas, a gerência pretende aumentar a quantidade estocada do perfume do tipo que gerou a maior arrecadação em espécie, em real, no mês de novembro.\nNessas condições, qual o tipo de perfume que deverá ter maior reposição no estoque?",
+   "revisar": []
+  },
+  "atualizado": "2026-12-08",
+  "nota": "Gráficos partidos: títulos e o rótulo \"Perfume IV 29%\" da pizza tinham virado texto e a pizza estava cortada; os dois gráficos recortados de novo inteiros."
+ },
+ "2020-regular-D2-CD7-Q157": {
+  "campos": {
+   "alternativas": {
+    "A": "1/5",
+    "B": "1/45",
+    "C": "1/50",
+    "D": "1/90",
+    "E": "1/100"
+   },
+   "alternativas_imagem": {},
+   "revisar": []
+  },
+  "atualizado": "2026-12-08",
+  "nota": "Recortes das alternativas (frações) traziam pedaços da alternativa seguinte; frações simples passadas para texto."
+ },
+ "2020-regular-D2-CD7-Q161": {
+  "campos": {
+   "alternativas": {
+    "A": "R/2",
+    "B": "2R",
+    "C": "4R",
+    "D": "5R",
+    "E": "16R"
+   },
+   "alternativas_imagem": {},
+   "revisar": []
+  },
+  "atualizado": "2026-12-08",
+  "nota": "Alternativas eram imagens desalinhadas (cada uma com pedaço da seguinte); expressões simples passadas para texto."
+ },
+ "2020-regular-D2-CD7-Q166": {
+  "campos": {
+   "alternativas_imagem": {
+    "A": "data/enem/2020/img/blocos/regular_D2_CD7_Q166_f2.png",
+    "B": "data/enem/2020/img/blocos/regular_D2_CD7_Q166_f3.png",
+    "C": "data/enem/2020/img/blocos/regular_D2_CD7_Q166_f4.png",
+    "D": "data/enem/2020/img/blocos/regular_D2_CD7_Q166_altD_ed.png",
+    "E": "data/enem/2020/img/blocos/regular_D2_CD7_Q166_f6.png"
+   },
+   "revisar": []
+  },
+  "atualizado": "2026-12-08",
+  "nota": "Recorte da alternativa D cortava o rótulo \"altura\" do eixo; recortada de novo."
+ },
+ "2020-regular-D2-CD7-Q167": {
+  "campos": {
+   "blocos": [
+    {
+     "tipo": "texto",
+     "texto": "O quadro representa os gastos mensais, em real,\nde uma família com internet, mensalidade escolar e\nmesada do filho."
+    },
+    {
+     "tipo": "figura",
+     "imagem": "data/enem/2020/img/blocos/regular_D2_CD7_Q167_f1_ed.png",
+     "motivo": "figura"
+    },
+    {
+     "tipo": "texto",
+     "texto": "No início do ano, a internet e a mensalidade escolar tiveram acréscimos, respectivamente, de 20% e 10%.\nNecessitando manter o valor da despesa mensal total\ncom os itens citados, a família reduzirá a mesada do filho.\nQual será a porcentagem da redução da mesada?"
+    }
+   ],
+   "enunciado": "O quadro representa os gastos mensais, em real, de uma família com internet, mensalidade escolar e mesada do filho.\nNo início do ano, a internet e a mensalidade escolar tiveram acréscimos, respectivamente, de 20% e 10%.\nNecessitando manter o valor da despesa mensal total com os itens citados, a família reduzirá a mesada do filho.\nQual será a porcentagem da redução da mesada?",
+   "revisar": []
+  },
+  "atualizado": "2026-12-08",
+  "nota": "Primeira linha do parágrafo após o quadro estava dentro do recorte da tabela; tabela recortada de novo e linha passada para o texto."
+ },
+ "2020-regular-D2-CD7-Q173": {
+  "campos": {
+   "blocos": [
+    {
+     "tipo": "texto",
+     "texto": "Pergolado é o nome que se dá a um tipo de cobertura projetada por arquitetos, comumente em praças e jardins, para criar um ambiente para pessoas ou plantas, no qual há uma quebra da quantidade de luz, dependendo da posição do sol. É feito como um estrado de vigas iguais, postas paralelas e perfeitamente em fila, como ilustra a figura."
+    },
+    {
+     "tipo": "figura",
+     "imagem": "data/enem/2020/img/blocos/regular_D2_CD7_Q173_f1_ed.png",
+     "motivo": "figura"
+    },
+    {
+     "tipo": "texto",
+     "texto": "Um arquiteto projeta um pergolado com vãos de\n30 cm de distância entre suas vigas, de modo que, no\nsolstício de verão, a trajetória do sol durante o dia seja\nrealizada num plano perpendicular à direção das vigas,\ne que o sol da tarde, no momento em que seus raios\nfizerem 30° com a posição a pino, gere a metade da luz\nque passa no pergolado ao meio-dia.\nPara atender à proposta do projeto elaborado pelo\narquiteto, as vigas do pergolado devem ser construídas\nde maneira que a altura, em centímetro, seja a mais\npróxima possível de"
+    }
+   ],
+   "enunciado": "Pergolado é o nome que se dá a um tipo de cobertura projetada por arquitetos, comumente em praças e jardins, para criar um ambiente para pessoas ou plantas, no qual há uma quebra da quantidade de luz, dependendo da posição do sol. É feito como um estrado de vigas iguais, postas paralelas e perfeitamente em fila, como ilustra a figura.\nUm arquiteto projeta um pergolado com vãos de 30 cm de distância entre suas vigas, de modo que, no solstício de verão, a trajetória do sol durante o dia seja realizada num plano perpendicular à direção das vigas, e que o sol da tarde, no momento em que seus raios fizerem 30° com a posição a pino, gere a metade da luz que passa no pergolado ao meio-dia.\nPara atender à proposta do projeto elaborado pelo arquiteto, as vigas do pergolado devem ser construídas de maneira que a altura, em centímetro, seja a mais próxima possível de",
+   "revisar": []
+  },
+  "atualizado": "2026-12-08",
+  "nota": "Primeiro parágrafo do texto estava dentro do recorte da figura (texto virou imagem); separado."
+ },
+ "2020-regular-D2-CD7-Q174": {
+  "campos": {
+   "blocos": [
+    {
+     "tipo": "texto",
+     "texto": "O fenômeno das manifestações populares de massa traz à discussão como estimar o número de pessoas\npresentes nesse tipo de evento. Uma metodologia usada é: no momento do ápice do evento, é feita uma foto aérea\nda via pública principal na área ocupada, bem como das vias afluentes que apresentem aglomerações de pessoas\nque acessam a via principal. A foto é sobreposta por um mapa virtual das vias, ambos na mesma escala, fazendo-se\num esboço geométrico da situação. Em seguida, subdivide-se o espaço total em trechos, quantificando a densidade,\nda seguinte forma:\n• 4 pessoas por metro quadrado, se elas estiverem andando em uma mesma direção;\n• 5 pessoas por metro quadrado, se elas estiverem se movimentando sem deixar o local;\n• 6 pessoas por metro quadrado, se elas estiverem paradas.\n\nÉ feito, então, o cálculo do total de pessoas, considerando os diversos trechos, e desconta-se daí 1 000 pessoas\npara cada carro de som fotografado.\n\nCom essa metodologia, procederam-se aos cálculos para estimar o número de participantes na manifestação cujo\nesboço geométrico é dado na figura. Há três trechos na via principal: MN, NO e OP, e um trecho numa via afluente\nda principal: QR."
+    },
+    {
+     "tipo": "figura",
+     "imagem": "data/enem/2020/img/blocos/regular_D2_CD7_Q174_f1_ed.png",
+     "motivo": "figura"
+    },
+    {
+     "tipo": "texto",
+     "texto": "Obs.: a figura não está em escala (considere as medidas dadas).\n\nSegundo a metodologia descrita, o número estimado de pessoas presentes a essa manifestação foi igual a"
+    }
+   ],
+   "enunciado": "O fenômeno das manifestações populares de massa traz à discussão como estimar o número de pessoas presentes nesse tipo de evento. Uma metodologia usada é: no momento do ápice do evento, é feita uma foto aérea da via pública principal na área ocupada, bem como das vias afluentes que apresentem aglomerações de pessoas que acessam a via principal. A foto é sobreposta por um mapa virtual das vias, ambos na mesma escala, fazendo-se um esboço geométrico da situação. Em seguida, subdivide-se o espaço total em trechos, quantificando a densidade, da seguinte forma: • 4 pessoas por metro quadrado, se elas estiverem andando em uma mesma direção; • 5 pessoas por metro quadrado, se elas estiverem se movimentando sem deixar o local; • 6 pessoas por metro quadrado, se elas estiverem paradas.\nÉ feito, então, o cálculo do total de pessoas, considerando os diversos trechos, e desconta-se daí 1 000 pessoas para cada carro de som fotografado.\nCom essa metodologia, procederam-se aos cálculos para estimar o número de participantes na manifestação cujo esboço geométrico é dado na figura. Há três trechos na via principal: MN, NO e OP, e um trecho numa via afluente da principal: QR.\nObs.: a figura não está em escala (considere as medidas dadas).\nSegundo a metodologia descrita, o número estimado de pessoas presentes a essa manifestação foi igual a",
+   "revisar": []
+  },
+  "atualizado": "2026-12-08",
+  "nota": "Cota \"30 m\" do topo da figura tinha ficado no texto e a figura estava cortada em cima; recortada de novo."
+ },
+ "2020-regular-D2-CD7-Q175": {
+  "campos": {
+   "blocos": [
+    {
+     "tipo": "texto",
+     "texto": "Um administrador resolve estudar o lucro de sua empresa e, para isso, traça o gráfico da receita e do custo de\nprodução de seus itens, em real, em função da quantidade de itens produzidos."
+    },
+    {
+     "tipo": "figura",
+     "imagem": "data/enem/2020/img/blocos/regular_D2_CD7_Q175_f1.png",
+     "motivo": "figura"
+    },
+    {
+     "tipo": "texto",
+     "texto": "O lucro é determinado pela diferença: Receita – Custo.\nO gráfico que representa o lucro dessa empresa, em função da quantidade de itens produzidos, é"
+    }
+   ],
+   "enunciado": "Um administrador resolve estudar o lucro de sua empresa e, para isso, traça o gráfico da receita e do custo de produção de seus itens, em real, em função da quantidade de itens produzidos.\nO lucro é determinado pela diferença: Receita – Custo.\nO gráfico que representa o lucro dessa empresa, em função da quantidade de itens produzidos, é",
+   "alternativas_imagem": {
+    "A": "data/enem/2020/img/blocos/regular_D2_CD7_Q175_altA_ed.png",
+    "B": "data/enem/2020/img/blocos/regular_D2_CD7_Q175_altB_ed.png",
+    "C": "data/enem/2020/img/blocos/regular_D2_CD7_Q175_altC_ed.png",
+    "D": "data/enem/2020/img/blocos/regular_D2_CD7_Q175_altD_ed.png",
+    "E": "data/enem/2020/img/blocos/regular_D2_CD7_Q175_altE_ed.png"
+   },
+   "revisar": []
+  },
+  "atualizado": "2026-12-08",
+  "nota": "Alternativas em grade com recortes desalinhados (rótulo R$ do gráfico seguinte no fim de cada um, topo cortado); recortadas de novo. \"R$\" solto removido do texto."
  }
 }
