@@ -1,0 +1,186 @@
+#!/usr/bin/env python3
+"""ENEM 2020, reaplicação/PPL, 1º dia (caderno 1, azul): fichas das questões 16 a 25."""
+from base import cl, mc, novo, rec, recp, salvar
+from r2020rea_D1_comum import (ARG, DIG, EF, FUN, LEIT, LIT, PC, POR, PROVA, TX, pa)
+
+k16, u16 = pa("16", "O Brasil (descrição física e política), de Millôr Fernandes")
+k17, u17 = pa("17", "smartphones e produtividade no trabalho")
+k18, u18 = pa("18", "Ronda Rousey e as fronteiras de gênero no MMA")
+k19, u19 = pa("19", "desperdício de alimentos")
+k20, u20 = pa("20", "o obituário do arquiteto Roberto Segre")
+k21, u21 = pa("21", "Mugido, de Marília Floôr Kosby")
+k22, u22 = pa("22", "a canção Epitáfio, dos Titãs")
+k23, u23 = pa("23", "A cidade como sala de aula")
+k24, u24 = pa("24", "campanha Criança não namora")
+k25, u25 = pa("25", "Álvaro, me adiciona, de Gregorio Duvivier")
+
+AG = "https://projetoagathaedu.com.br/resolucao-questoes-enem/linguagens/"
+u23b = AG + "educacao-fisica/10-enem-ppl-2020-a-expansao-urbana-altera-a-configuracao-de-muitos-espacos-a-ponto-de-prejudicar-atividades-neles.php"
+u25b = AG + "tecnologia-da-informacao-1/09-enem-ppl-2020-o-texto-traz-uma-critica-ao-uso-que-as-pessoas-fazem-da-linguagem-nas-redes-sociais.php"
+novo("ag23", "ENEM PPL 2020: a expansão urbana e a prática de esportes na escola (resolução, Projeto Agatha)", u23b, "comentario")
+novo("ag25", "ENEM PPL 2020: crítica ao uso da linguagem nas redes sociais (resolução, Projeto Agatha)", u25b, "comentario")
+
+F = {
+    "16": mc(
+        "Texto de **Millôr Fernandes**, \"O Brasil (descrição física e política)\": \"O Brasil é um país maior do que os menores e menor do que os maiores\"; divide-se em três zonas climáticas, \"a primeira, a segunda e a terceira\", sendo que \"a segunda fica entre a primeira e a terceira\"; \"a população é toda baseada no elemento humano\"; os cientistas procuram \"descobrir o que não está descoberto\"; \"É, enfim, o país do futuro, e este se aproxima a cada dia que passa\".\n\nA pergunta: em relação ao propósito anunciado no título, como o texto quebra a expectativa?",
+        "O título promete uma descrição séria, de livro de Geografia. Mas cada frase é uma **obviedade** ou **redundância** (a segunda zona fica entre a primeira e a terceira; a população é de humanos). O efeito é **cômico**: o texto parodia a linguagem pomposa e vazia das descrições oficiais do país. Ele trata dos aspectos físicos e políticos **por meio de abordagem cômica**. Resposta **C**.",
+        {"A": "A impessoalidade é a do gênero sério; ela não quebra a expectativa, só a imita.",
+         "B": "Os \"argumentos\" são obviedades, não argumentos plausíveis sobre geopolítica.",
+         "D": "O texto não traz informação relevante nenhuma; esse é o humor.",
+         "E": "A descrição não é sucinta nem informativa; é uma sequência de tautologias."},
+        "Leia uma frase em voz alta e pergunte: isso informa alguma coisa? Quando a resposta é \"não\" e o tom é sério, é **humor por paródia**.",
+        [rec(k16, "correta", "Plataforma Assaad")],
+        [cl(POR, LIT, "representação literária: natureza, função, organização e estrutura do texto literário", "Paródia humorística de descrição geográfica (Millôr Fernandes)"),
+         cl(POR, ARG, "função sociocomunicativa do gênero", "Quebra de expectativa entre título e conteúdo")],
+        "**Objetivo:** perceber o humor produzido pela paródia de um gênero.\n\n**O que facilita:** as tautologias são evidentes (\"a mais importante é a principal\").\n\n**O que dificulta:** A e E descrevem traços formais que o texto realmente imita, e o aluno pode confundir imitação com propósito.\n\n**Dados do INEP:** habilidade H4 (reconhecer posições críticas aos usos sociais que são feitos das linguagens); dificuldade mediana (cerca de 574 pontos).",
+        "Peça que os alunos escrevam uma \"descrição física e política\" da escola no estilo de Millôr, usando só obviedades com tom solene.",
+        "O bordão \"Brasil, país do futuro\" (do livro de Stefan Zweig, 1941) segue sendo citado com ironia em debates sobre desenvolvimento.",
+        recp(k16, "assaad_indice"),
+        (u16,)),
+    "17": mc(
+        "Texto de M. Elgan (IDG Now): **\"Os smartphones estão sugando a sua produtividade. Você abriria mão deles?\"** Funcionários se distraem com celular, mensagens e redes sociais. Gerentes acham os smartphones culpados pela baixa produtividade; os funcionários discordam (só 10% veem prejuízo). **A única solução é uma combinação entre treinamento, educação e melhor gerenciamento.** O RH deve procurar um problema maior: a distração extrema pode indicar desligamento do trabalho, e os motivos devem ser identificados. **\"A pior 'solução' é a negação.\"**\n\nA pergunta: ao expor o problema e apontar uma solução, o que o texto evidencia?",
+        "O texto não culpa só a tecnologia nem a absolve: mostra visões diferentes (gerentes x funcionários), propõe solução combinada (treinamento, educação, gestão) e pede que se investiguem as **causas** da distração. Isso evidencia a **necessidade de uma compreensão ampla e cuidadosa do impacto das tecnologias** no trabalho. Resposta **E**.",
+        {"A": "A relação entre carreiras e tecnologia é o pano de fundo, mas o texto vai além: pede compreensão cuidadosa do problema.",
+         "B": "A discordância entre chefes e empregados aparece, mas é um dado do texto, não o que ele evidencia como conclusão.",
+         "C": "O texto não diz que o impacto é só negativo; critica justamente as soluções simplistas.",
+         "D": "O texto reconhece que há relação entre celular e produtividade; não fala em desvinculação."},
+        "Quando o texto diz \"a pior solução é a negação\" e pede para **identificar os motivos**, ele está defendendo uma análise mais profunda, não um veredito simples.",
+        [rec(k17, "correta", "Plataforma Assaad")],
+        [cl(POR, DIG, "a função social das novas tecnologias", "Smartphones, distração e produtividade no trabalho"),
+         cl(POR, ARG, "formas de apresentação de diferentes pontos de vista", "Visões de gerentes e funcionários e a solução proposta")],
+        "**Objetivo:** reconhecer a posição de um texto sobre impactos das TIC.\n\n**O que facilita:** a frase final contra a negação e a solução \"combinada\".\n\n**O que dificulta:** o título alarmista leva a C.\n\n**Dados do INEP:** habilidade H28 (reconhecer a função e o impacto social das diferentes tecnologias da comunicação e informação); dificuldade mediana (cerca de 588 pontos).",
+        "Promova um debate: a escola deve proibir celulares? Peça que cada grupo proponha uma solução \"combinada\", como a do texto, em vez de proibir ou liberar totalmente.",
+        "Em 2025 o Brasil passou a restringir o uso de celulares nas escolas (Lei 15.100), e empresas discutem políticas de \"direito à desconexão\".",
+        recp(k17, "assaad_indice"),
+        (u17,)),
+    "18": mc(
+        "Foto da lutadora **Ronda Rousey** num evento do UFC e trecho da ESPN: ela é uma daquelas mulheres que ficarão marcadas na história, pois conseguiu atrair o público que não costuma acompanhar o MMA. O enunciado explica que, pelo desempenho nas lutas, ela se contrapõe ao **modelo de feminilidade normativo**.\n\nA pergunta: no contexto em que as mulheres conquistam espaços, o que Ronda faz?",
+        "As lutas, e o MMA em especial, foram historicamente vistas como **espaço masculino**. Ao se tornar campeã e estrela do esporte, Ronda **cruza uma fronteira de gênero ao se inserir numa área de reserva masculina**. Resposta **D**.",
+        {"A": "Nada indica que ela se masculiniza; a ideia de que lutar \"masculiniza\" é justamente o estereótipo que a questão critica.",
+         "B": "O texto não fala em patrocínio nem em padrão estético.",
+         "C": "Ela não se submete à identidade masculina; ocupa o espaço sendo mulher.",
+         "E": "O texto destaca o **alto desempenho** dela; não há troca de desempenho por feminilidade."},
+        "Expressões como \"área de reserva masculina\" e \"fronteira de gênero\" descrevem bem mulheres que ocupam espaços antes negados a elas.",
+        [rec(k18, "correta", "Plataforma Assaad")],
+        [cl(EF, PC, "as lutas", "Mulheres no MMA: Ronda Rousey"),
+         cl(EF, PC, "mitos e verdades sobre os corpos masculino e feminino na sociedade atual", "Feminilidade normativa e esportes de combate")],
+        "**Objetivo:** analisar relações de gênero no esporte.\n\n**O que facilita:** o enunciado já diz que ela se contrapõe ao modelo normativo.\n\n**O que dificulta:** A e C reproduzem o senso comum de que lutar é \"coisa de homem\".\n\n**Dados do INEP:** habilidade H9 (reconhecer as manifestações corporais de movimento como originárias de necessidades cotidianas de um grupo social); fácil (cerca de 518 pontos).",
+        "Pesquise com a turma a história das mulheres nas lutas: o boxe feminino só entrou nos Jogos Olímpicos em 2012. Peça exemplos de atletas brasileiras (como Bia Ferreira e Amanda Nunes).",
+        "Atletas brasileiras como Amanda Nunes (MMA) e Beatriz Souza (judô, ouro em Paris 2024) ampliaram a visibilidade das mulheres nos esportes de combate.",
+        recp(k18, "assaad_indice"),
+        (u18,)),
+    "19": mc(
+        "Texto da revista *Quatro Rodas*: mais de um terço da comida produzida no mundo se perde entre o produtor e o mercado, ou em casa. Empresas e governos podem melhorar distribuição e oferta. Em casa, o consumidor pode planejar refeições, comprar só o necessário e armazenar bem. **\"Ao evitar o desperdício, você ainda economiza dinheiro.\"**\n\nA pergunta: que estratégia o texto usa para estimular a adesão à mudança de hábitos?",
+        "A última frase oferece ao leitor um **benefício pessoal**: além de ajudar o mundo, ele **economiza dinheiro**. Apontar uma **vantagem financeira para o consumidor** é a estratégia de persuasão. Resposta **D**.",
+        {"A": "O texto diz o que governos **podem** fazer, não cita ações em andamento.",
+         "B": "O dado de um terço se refere à perda total (no caminho e em casa), não só ao campo; e números informam, mas não são a estratégia de adesão destacada.",
+         "C": "\"Perde-se no caminho\" é expressão quase literal (a comida se perde no transporte), não a estratégia de persuasão.",
+         "E": "A distribuição é tarefa de empresas e governos; o texto quer engajar o consumidor em casa."},
+        "Textos que querem mudar hábitos costumam mostrar **o que o leitor ganha** com a mudança. Procure a frase com \"você\".",
+        [rec(k19, "correta", "Plataforma Assaad")],
+        [cl(POR, ARG, "relação entre usos e propósitos comunicativos", "Estratégia persuasiva: vantagem financeira para o leitor"),
+         cl(POR, ARG, "papéis sociais e comunicativos dos interlocutores", "Interpelação direta do consumidor (você)")],
+        "**Objetivo:** reconhecer estratégias argumentativas de textos de conscientização.\n\n**O que facilita:** o \"você\" e a palavra \"economiza\" na frase final.\n\n**O que dificulta:** B distorce o dado (o terço inclui as perdas domésticas).\n\n**Dados do INEP:** habilidade H24 (reconhecer no texto estratégias argumentativas empregadas para o convencimento do público); fácil (cerca de 533 pontos).",
+        "Peça que os alunos criem um cartaz contra o desperdício usando três estratégias diferentes (dado, emoção, vantagem pessoal) e discutam qual convence mais.",
+        "Segundo o PNUMA (ONU), cerca de um bilhão de toneladas de alimentos são desperdiçadas por ano no mundo, boa parte nas casas; ao mesmo tempo, a fome volta a ser preocupação.",
+        recp(k19, "assaad_indice"),
+        (u19,)),
+    "20": mc(
+        "Texto do site do IAB-RJ, **\"Roberto Segre. Arquiteto do mundo\"**: nascido em Milão (1934), emigrou para a Argentina fugindo do fascismo, deu aulas em Cuba e veio para o Brasil em 1994, a convite da UFRJ. Morreu \"na manhã de anteontem\", aos 78 anos, atropelado em Niterói. **\"O corpo será velado amanhã, das 9 h às 17 h, no Palácio Universitário da UFRJ\"**.\n\nA pergunta: o texto tem traços de biografia, mas trata-se de quê?",
+        "O texto resume a vida de Segre (traço biográfico), mas existe por causa da **morte** dele e termina com as **informações do velório** (data, horário, local). É um **obituário**, gênero que noticia a morte de alguém, homenageia sua trajetória e informa sobre a despedida. Resposta **C**.",
+        {"A": "Não há advertência sobre caminhar na orla; o atropelamento é só a causa da morte.",
+         "B": "O acidente ocupa uma frase; o texto não é um relato do acidente.",
+         "D": "O título honoris causa é um item da trajetória, não o objetivo do texto.",
+         "E": "Uma notícia do acidente focaria o fato (como, onde, quem); aqui o foco é a vida do homenageado e o velório."},
+        "Para identificar um gênero, veja **por que o texto foi escrito** e **como termina**. Biografia + morte recente + velório = obituário.",
+        [rec(k20, "correta", "Plataforma Assaad")],
+        [cl(POR, ARG, "função sociocomunicativa do gênero", "Obituário: traços biográficos e informação sobre o velório"),
+         cl(POR, TX, "modos de organização da composição textual", "Distinção entre biografia, notícia e obituário")],
+        "**Objetivo:** identificar o gênero pela função social.\n\n**O que facilita:** a frase final do velório.\n\n**O que dificulta:** E é muito próxima, porque o obituário também informa; a diferença está no foco (homenagem e trajetória, não o acidente). Talvez por isso a questão esteja entre as mais difíceis da prova.\n\n**Dados do INEP:** habilidade H4 (reconhecer posições críticas aos usos sociais que são feitos das linguagens); nível \"impossível\" (cerca de 751 pontos).",
+        "Leve obituários de jornais (alguns jornais têm seção fixa) e peça que os alunos identifiquem as partes comuns. Depois, compare com uma notícia de acidente.",
+        "Obituários ganharam novas formas na internet, como o projeto Inumeráveis, que registrou histórias de vítimas da covid-19 no Brasil.",
+        recp(k20, "assaad_indice"),
+        (u20,)),
+    "21": mc(
+        "Trecho de *Mugido (ou diário de uma doula)*, de Marília Floôr Kosby. Enquanto tentam retirar o bezerro (terneiro) de uma vaca que morreu, o irmão da narradora, o guri e o pai tentam convencer **Jaqueline** de que a morte da vaca não é grande perda: \"não é a mesma coisa que perder um pai\", \"bicho é bicho\". Jaqueline responde: **\"pra mim não tem diferença! Os bichos estão tudo na volta. Eles sabem quando eu chego, me conhecem, sabem o meu cheiro. Sou eu que dou comida.\"** O pai acaba dizendo que as pessoas desenvolvem estima pelos animais.\n\nA pergunta: as reações à perda do animal refletem concepções fortalecidas pelo quê?",
+        "A dor de Jaqueline nasce da **convivência diária**: os animais a conhecem, sabem seu cheiro, é ela quem os alimenta. Essa ligação entre a pessoa e o mundo em que vive gera **empatia**. Até o pai reconhece que as pessoas criam estima pelos bichos. É a **empatia gerada pela interseção entre o homem e seu ambiente**. Resposta **E**.",
+        {"A": "A lida no campo é o cenário, mas os homens que também vivem no campo dizem \"bicho é bicho\"; a reação de Jaqueline vem do vínculo, não de uma sensibilidade adquirida pelo trabalho.",
+         "B": "A banalização aparece na fala dos homens, mas não explica a reação de Jaqueline, que é o centro do trecho.",
+         "C": "O texto não fala de sofrimento como destino humano.",
+         "D": "Não há pessimismo sobre a brevidade da vida; há afeto por um animal."},
+        "Destaque as razões que a própria personagem dá para sofrer (\"me conhecem, sabem o meu cheiro, sou eu que dou comida\"). Elas falam de **convivência**.",
+        [rec(k21, "correta", "Plataforma Assaad")],
+        [cl(POR, LIT, "produção literária e processo social", "Relação afetiva entre pessoas e animais no campo (Mugido)"),
+         cl(POR, LIT, "representação literária: natureza, função, organização e estrutura do texto literário", "Visões em conflito sobre a morte de um animal")],
+        "**Objetivo:** interpretar valores e visões de mundo de personagens.\n\n**O que facilita:** a fala de Jaqueline é longa e explícita.\n\n**O que dificulta:** o texto traz duas visões (a dos homens e a de Jaqueline), e A e B se apoiam na primeira. A Plataforma Assaad liga a resposta à relação de convivência entre a personagem e o ambiente.\n\n**Dados do INEP:** habilidade H17 (reconhecer a presença de valores sociais e humanos atualizáveis e permanentes no patrimônio literário nacional); dificuldade mediana (cerca de 619 pontos).",
+        "Promova uma roda de conversa: há diferença entre perder um animal de estimação e um animal de criação? Relacione com o debate sobre bem-estar animal.",
+        "A relação afetiva com animais mudou leis e costumes: o Brasil endureceu as penas para maus-tratos a cães e gatos (Lei 14.064/2020).",
+        recp(k21, "assaad_indice"),
+        (u21,)),
+    "22": mc(
+        "Letra da canção **\"Epitáfio\"**, de Sérgio Britto (Titãs): **\"Devia ter amado mais / Ter chorado mais / Ter visto o sol nascer / Devia ter arriscado mais / E até errado mais\"** [...] **\"Devia ter complicado menos / Trabalhado menos / [...] Devia ter me importado menos / Com problemas pequenos / Ter morrido de amor\"**. O enunciado lembra que epitáfio é a inscrição sobre lápides, para homenagear os mortos.\n\nA pergunta: que efeito cria o uso desse gênero no título da canção?",
+        "Na canção, quem fala é alguém que olha para a vida que já passou e lamenta o que **não fez**: \"devia ter\" amado, arriscado, se importado menos. Como num epitáfio, é um balanço final; mas, em vez de homenagear, expressa **arrependimento** e o desejo de ter vivido diferente. O efeito é **expressar desejo de reversão de atitudes**. Resposta **B**.",
+        {"A": "A canção não destaca a importância de alguém falecido; fala de arrependimentos do próprio eu lírico.",
+         "C": "Não há descrição de características pessoais; há uma lista do que deveria ter sido feito.",
+         "D": "Não há homenagem a sepultados; o título é usado de forma figurada.",
+         "E": "A canção não sugere frases para lápides."},
+        "Repare na estrutura repetida \"Devia ter...\": ela indica algo que **não aconteceu** e que se gostaria de ter feito.",
+        [rec(k22, "correta", "Plataforma Assaad")],
+        [cl(POR, LIT, "relações entre literatura, outras artes e outros saberes", "Canção Epitáfio: apropriação do gênero lápide"),
+         cl(POR, ARG, "função sociocomunicativa do gênero", "Deslocamento de gênero textual e efeito de sentido")],
+        "**Objetivo:** reconhecer o efeito do uso de um gênero fora de sua função original.\n\n**O que facilita:** a repetição de \"devia ter\".\n\n**O que dificulta:** quase nada; a questão é classificada como facílima.\n\n**Dados do INEP:** habilidade H4 (reconhecer posições críticas aos usos sociais que são feitos das linguagens); nível \"facílima\" (cerca de 457 pontos).",
+        "Ouça a canção com a turma e proponha que cada aluno escreva um \"epitáfio\" ao contrário: uma lista do que quer fazer daqui para a frente.",
+        "Livros e vídeos com relatos de pessoas em cuidados paliativos sobre seus principais arrependimentos (como ter trabalhado demais) fizeram sucesso e dialogam com a letra.",
+        recp(k22, "assaad_indice"),
+        (u22,)),
+    "23": mc(
+        "Texto da revista *Retratos* (IBGE), **\"A cidade como sala de aula\"**: a expansão urbana (especulação imobiliária, projetos públicos) pressiona as escolas, sobretudo a **prática de esportes**, que exige área ampla. Gestores e professores procuram alternativas. O urbanista Fernando Pinho: **\"A escola deve ser mais porosa à cidade [...]. Temos que trazer a cidade para a sala de aula e tornar a cidade uma sala de aula\"**.\n\nA pergunta: nesse contexto, o que requer a prática de esporte?",
+        "Se a escola não tem mais espaço, a saída proposta é **usar a cidade**: ruas, praças, escadarias. Isso leva a **modalidades não convencionais que explorem o espaço urbano** (como corrida de orientação, parkour, skate). Resposta **E**.",
+        {"A": "Projetos urbanísticos adequados seriam desejáveis, mas o texto propõe que a escola se adapte à cidade que existe.",
+         "B": "O texto não fala de construir quadras fora da escola; fala de usar a cidade como espaço de aula.",
+         "C": "É justamente a falta de locais específicos que gera o problema; a proposta é não depender deles.",
+         "D": "O texto não propõe mudar as regras dos esportes."},
+        "A citação do urbanista dá a direção: \"tornar a cidade uma sala de aula\". Procure a alternativa que **usa a cidade**.",
+        [rec(k23, "correta", "Plataforma Assaad"), rec("ag23", "analise", "Projeto Agatha")],
+        [cl(EF, PC, "possibilidades de vivência crítica e emancipada do lazer", "Esportes e práticas corporais no espaço urbano"),
+         cl(EF, PC, "o esporte", "Adaptação das práticas esportivas à falta de espaço escolar")],
+        "**Objetivo:** relacionar práticas corporais ao espaço urbano.\n\n**O que facilita:** a citação final do urbanista.\n\n**O que dificulta:** B e C são distratores fortes porque apelam ao senso comum (esporte precisa de quadra), como observa a resolução da Plataforma Assaad. Por isso a questão está entre as mais difíceis da prova.\n\n**Dados do INEP:** habilidade H11 (reconhecer a linguagem corporal como meio de interação social); nível \"impossível\" (cerca de 770 pontos).",
+        "Faça com a turma um mapa dos espaços públicos próximos à escola (praças, ruas calmas, escadarias) e proponha práticas possíveis em cada um.",
+        "Skate e escalada estrearam nos Jogos Olímpicos de 2020 (Tóquio) e o breaking em 2024 (Paris): modalidades de origem urbana ganharam espaço no esporte oficial.",
+        recp(k23, "ag23", "assaad_indice"),
+        (u23, u23b)),
+    "24": mc(
+        "Campanha do Conselho Nacional de Justiça (CNJ): foto de **duas crianças pequenas**, um menino e uma menina, sentadas de costas num telhado à noite, ele apontando para as estrelas. Em letras grandes: **\"CRIANÇA NÃO NAMORA\"**. Embaixo: **\"É preciso dar um basta à sexualização infantil\"**.\n\nA pergunta: que relação a campanha representa ao articular texto e imagem?",
+        "A cena (olhar as estrelas juntos) é das que os adultos costumam chamar de \"namorinho\". A campanha diz que não é: **criança não namora**. O que a imagem mostra é uma **relação inocente entre duas crianças**, que não deve ser sexualizada pelos adultos. Resposta **B**.",
+        {"A": "Ver as crianças como \"casal\" é exatamente a leitura que a campanha combate.",
+         "C": "O horário noturno faz parte da cena, mas não é o tema da campanha.",
+         "D": "As crianças estão sentadas lado a lado, sem nada de inadequado; a campanha critica o olhar adulto, não as crianças.",
+         "E": "O telhado não é apresentado como perigo; o tema é a sexualização infantil."},
+        "Leia o texto escrito **junto com a imagem**: se \"criança não namora\", o que a cena mostra então?",
+        [rec(k24, "correta", "Plataforma Assaad")],
+        [cl(POR, FUN, "Linguagem verbal e não verbal", "Campanha contra a sexualização infantil: texto e imagem"),
+         cl(POR, ARG, "relação entre usos e propósitos comunicativos", "Campanha institucional de conscientização")],
+        "**Objetivo:** articular linguagem verbal e não verbal em campanha.\n\n**O que facilita:** o slogan curto e categórico.\n\n**O que dificulta:** quase nada; a questão é classificada como facílima. A e D são as leituras que a campanha quer desfazer.\n\n**Dados do INEP:** habilidade H21 (reconhecer, em textos de diferentes gêneros, recursos verbais e não verbais utilizados com a finalidade de criar e mudar comportamentos e hábitos); nível \"facílima\" (cerca de 483 pontos).",
+        "Discuta com a turma (com cuidado e, se possível, com a orientação escolar) frases comuns como \"é a namoradinha dele\" e por que campanhas pedem que elas sejam evitadas.",
+        "O 18 de maio é o Dia Nacional de Combate ao Abuso e à Exploração Sexual de Crianças e Adolescentes; o Disque 100 recebe denúncias.",
+        recp(k24, "assaad_indice"),
+        (u24,)),
+    "25": mc(
+        "Crônica de Gregorio Duvivier, **\"Álvaro, me adiciona\"**. Começa citando o \"Poema em linha reta\" de Álvaro de Campos (heterônimo de Fernando Pessoa): \"Nunca conheci quem tivesse levado porrada. Todos os meus conhecidos têm sido campeões em tudo\". Para o cronista, parece a descrição da sua *timeline*. Explica o **humblebrag** (\"gabação modesta\") com um exemplo: **\"O Festival de Gramado está muito decadente. Para vocês terem uma ideia, me deram um prêmio de melhor ator.\"** Termina admitindo a própria vaidade.\n\nA pergunta: que passagem exemplifica linguisticamente a crítica ao uso da linguagem nas redes sociais?",
+        "A crônica critica a vaidade de quem só se mostra vencedor nas redes. A passagem que **liga essa crítica à linguagem das redes** é a B: o cronista diz que o heterônimo de Pessoa \"parece estar falando da minha *timeline*\" e o cita (\"Arre, estou farto de semideuses!\"). Ao usar a palavra *timeline* e chamar de \"semideuses\" os perfis que só exibem conquistas, ele mostra, na própria linguagem, como as pessoas se apresentam on-line. Resposta **B**.",
+        {"A": "A citação de Álvaro de Campos é anterior às redes; sozinha, ela é a fonte da comparação, não o exemplo ligado à *timeline*.",
+         "C": "A explicação da palavra *humblebrag* é metalinguística: define o termo, não mostra seu uso.",
+         "D": "A frase de Gramado é um exemplo **hipotético**, criado pelo cronista para explicar a palavra *humblebrag*. É o distrator mais forte, mas serve para definir o termo, não para mostrar a linguagem das redes, como faz a passagem sobre a *timeline*.",
+         "E": "Aqui o cronista volta a crítica contra si mesmo (\"toda coluna também\"); não exemplifica o uso das redes."},
+        "Em questões com gabarito discutível, volte ao comando: a crítica é **às redes sociais**. Procure o trecho que fala explicitamente da *timeline*.",
+        [rec(k25, "correta", "Plataforma Assaad"), rec("ag25", "analise", "Projeto Agatha")],
+        [cl(POR, DIG, "os recursos linguísticos e os gêneros digitais", "Humblebrag: a vaidade nas redes sociais"),
+         cl(POR, FUN, "Intertextualidade", "Diálogo da crônica com o Poema em linha reta, de Álvaro de Campos")],
+        "**Objetivo:** identificar o trecho que exemplifica a crítica de uma crônica.\n\n**Atenção, professor:** o gabarito oficial do INEP é **B**, que o Projeto Agatha também indica. Os trechos de resolução encontrados não são unânimes na justificativa, e muitos alunos marcam D, que traz o exemplo concreto de *humblebrag*. Vale discutir em sala: B é a passagem em que o cronista aplica o verso de Pessoa à *timeline* real; D é um exemplo hipotético criado para definir a palavra.\n\n**O que dificulta:** quatro alternativas são citações do texto, e a distinção entre exemplo e explicação é sutil; daí o nível dificílimo.\n\n**Dados do INEP:** habilidade H4 (reconhecer posições críticas aos usos sociais que são feitos das linguagens e dos sistemas de comunicação); nível \"dificílima\" (cerca de 725 pontos).",
+        "Leia o \"Poema em linha reta\" completo com a turma e peça que os alunos achem nas próprias redes exemplos de *humblebrag* (sem expor ninguém).",
+        "Pesquisas sobre redes sociais e saúde mental discutem como a exposição a vidas \"perfeitas\" afeta a autoestima, tema que a crônica antecipa com humor.",
+        recp(k25, "ag25", "assaad_indice"),
+        (u25, u25b)),
+}
+
+salvar(PROVA, F)
