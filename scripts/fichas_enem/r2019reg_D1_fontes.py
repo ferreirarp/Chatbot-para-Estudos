@@ -53,14 +53,18 @@ SLUG = {
     33: "reconhecido-pela-linguagem-impressionista-raul-pompeia-desenvolveu-na-prosa-poetica-em-que/",
     34: "considerando-informacoes-no-texto-e-aspectos-historicos-e-formacao-da-lingua-atual-escrita-dos/",
     35: "preocupacao-excessiva-com-o-peso-corporal-pode-provocar-o-desenvolvimento-de-disturbios/",
+    36: "utilizando-chocolate-derretido-como-materia-prima-essa-obra-de-vick-muniz-reproduz-celebre/",
     37: "o-texto-aborda-tematica-das-tecnologias-da-informacao-e-comunicacao-especificamente-o-uso-de/",
     38: "o-exito-e-limitacoes-da-tecnologia-utilizada-na-composicao-conto-evidenciam/",
     39: "8850/",
     40: "o-documento-de-marinetti-de-1909-propoe-os-referenciais-esteticos-futurismo-que-valorizam/",
+    41: "incorporando-o-devaneio-da-personagem-o-narrador-compoe-uma-alegoria-que-representa-o-anseio-de/",
+    42: "como-estrategia-de-progressao-texto-o-autor-simula-uma-interlocucao-com-o-publico-leitor-ao-reco/",
     43: "o-texto-tem-o-formato-de-uma-carta-de-jogo-e-apresenta-dados-respeito-de-marcelo-gleiser/",
     44: "nesse-texto-mobilizacao-uso-padrao-das-formas-verbais-e-pronominais/",
     45: "nesses-versos-ha-uma-exaltacao-ao-sertao-cariri-em-uma-ambientacao-linguisticamente-apoiada/",
     70: "no-texto-o-tratamento-predominante-na-midia-sobre-relacao-entre-saude-e-corpo/",
+    85: "produzida-no-chile-no-final-da-decada-de-1970-imagem-expressa-um-conflito-entre-culturas/",
 }
 
 # páginas da Plataforma Assaad que a busca associou a cada questão
@@ -81,7 +85,9 @@ ASS = {
     20: "https://plataformaassaad.com.br/?p=12309", 22: "https://plataformaassaad.com.br/?p=12313",
     26: "https://plataformaassaad.com.br/?p=12417", 27: "https://plataformaassaad.com.br/?p=12419",
     29: "https://plataformaassaad.com.br/?p=12423", 30: "https://plataformaassaad.com.br/?p=12425",
-    34: "https://plataformaassaad.com.br/?p=12510",
+    34: "https://plataformaassaad.com.br/?p=12510", 36: "https://plataformaassaad.com.br/?p=12514",
+    39: "https://plataformaassaad.com.br/?p=12520", 41: "https://plataformaassaad.com.br/?p=12549",
+    42: "https://plataformaassaad.com.br/?p=12551",
 }
 
 # outras resoluções que a busca mostrou para uma questão específica
@@ -108,6 +114,15 @@ OUTRAS = {
           "https://projetoagathaedu.com.br/resolucao-questoes-enem/literatura/modernismo/02-enem-2019-com-apuro-formal-o-poema-tece-um-conjunto-semantico-que-metaforiza-a-atitude-feminina-de.php")],
     26: [("agatha26", "Questão 26: resolução comentada (Projeto Agatha Edu)",
           "https://projetoagathaedu.com.br/resolucao-questoes-enem/linguagens/intertextualidade/01-enem-2019-na-comparacao-entre-os-textos-conclui-se-que-as-regras-do-estatuto-do-idoso.php")],
+    36: [("agatha36", "Questão 36: resolução comentada (Projeto Agatha Edu)",
+          "https://projetoagathaedu.com.br/resolucao-questoes-enem/artes/arte-contemporanea/05-enem-2019-utilizando-chocolate-derretido-como-materia-prima-essa-obra-de-vick-muniz-reproduz-a-celebre.php")],
+    41: [("agatha41", "Questão 41: resolução comentada (Projeto Agatha Edu)",
+          "https://projetoagathaedu.com.br/resolucao-questoes-enem/literatura/contemporanea/03-enem-2019-ela-nasceu-lesma-vivia-no-meio-das-lesmas-mas-nao-estava-satisfeita-com-sua-condicao-nao.php")],
+}
+
+# resoluções consultadas que discordam do gabarito oficial (só em fontes_consultadas, nunca em recursos)
+DIVERGENTES = {
+    42: "https://projetoagathaedu.com.br/resolucao-questoes-enem/linguagens/coesao-textual/01-enem-2019-como-estrategia-de-progressao-do-texto-o-autor-simula-uma-interlocucao-com-o-publico-leitor-ao-recorrer-a.php",
 }
 
 
@@ -136,6 +151,8 @@ def fontes(k):
     if k in ASS:
         us.append(ASS[k])
     us += [u for _, _, u in OUTRAS.get(k, [])]
+    if k in DIVERGENTES:
+        us.append(DIVERGENTES[k])
     return tuple(us)
 
 
