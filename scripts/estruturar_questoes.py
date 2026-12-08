@@ -624,17 +624,22 @@ def _fronteira(pg, a, b, x0, x1):
         limite = min(c[1] for c in cruzam)
         # rótulo colado no topo do desenho de b (o "R$" do eixo, logo acima
         # da seta) é desse desenho, não da alternativa de cima (2020)
-        mudou = True
+        # rótulo = letras pequenas ou texto curto (até 3 caracteres, "R$");
+        # uma fórmula da alternativa de cima colada num sinal de raiz não é
+        corpo = _corpo(pg)
+        # só quando o desenho de b é grande (gráfico, figura); sinal de raiz não
+        mudou = max(c[3] - c[1] for c in cruzam) >= 25
         while mudou:
             mudou = False
-            for t, fim in ocup:
-                if t < limite <= fim + 3 and t > a["top"] + 1:
-                    limite, mudou = t, True
+            colados = [o for o in letras if FONTE_ALT not in o["fontname"].lower()
+                       and o["top"] < limite <= o["bottom"] + 3 and o["top"] > a["top"] + 1]
+            if colados and (len(colados) <= 3 or all(corpo and o["size"] < 0.85 * corpo for o in colados)):
+                limite, mudou = min(o["top"] for o in colados), True
         # rótulo solto acima do desenho de b (2020: "V⃗₀" com a seta, acima
         # da mesa): a separação entre as alternativas é a faixa vazia bem
         # maior que as outras, não a que encosta no desenho
         livre = _faixa_maior(ocup + [(max(c[1], a["top"]), min(c[3], limite)) for c in solidos if c[1] < limite],
-                             a["top"], limite, solidos)
+                             a["top"], limite, solidos, letras, _corpo(pg))
         return livre if livre is not None else max(a["top"], limite - 0.5)
     for c in solidos:
         ocup.append((max(c[1], a["top"]), min(c[3], b["top"])))
@@ -669,7 +674,7 @@ def _fronteira(pg, a, b, x0, x1):
                 return (fim + tt) / 2
     # desenho de b em partes separadas acima da letra (2020: numeral maia
     # com pontos em cima e barras embaixo da letra; rótulo acima do gráfico)
-    livre = _faixa_maior(ocup, a["top"], b["top"], solidos)
+    livre = _faixa_maior(ocup, a["top"], b["top"], solidos, letras, _corpo(pg))
     if livre is not None:
         return livre
     if not vazias:
@@ -681,7 +686,18 @@ def _fronteira(pg, a, b, x0, x1):
     return (y0 + y1) / 2
 
 
-def _faixa_maior(ocup, y_ini, y_fim, solidos):
+_CORPO = {}
+
+
+def _corpo(pg):
+    """Tamanho mediano das letras da página (corpo do texto)."""
+    if id(pg) not in _CORPO:
+        tams = [c["size"] for c in pg.chars if c["text"].strip()]
+        _CORPO[id(pg)] = statistics.median(tams) if tams else None
+    return _CORPO[id(pg)]
+
+
+def _faixa_maior(ocup, y_ini, y_fim, solidos, letras=(), corpo=None):
     """Meio da faixa vazia entre y_ini e y_fim que é bem maior que a faixa
     mais próxima de y_fim (≥ 6 pt e ≥ 2 vezes), quando entre ela e y_fim há
     desenho (o desenho da alternativa de baixo começa acima da letra, em
@@ -701,6 +717,11 @@ def _faixa_maior(ocup, y_ini, y_fim, solidos):
     if largura(maior) < 6 or largura(maior) < 2 * largura(perto):
         return None
     if not any(maior[1] - 0.5 <= c[1] < y_fim and c[3] - c[1] >= 1 for c in solidos):
+        return None
+    # texto em tamanho normal entre a faixa e a letra (fórmula com raiz,
+    # linha de texto): a regra é só para desenho e rótulo pequeno
+    if corpo and any(maior[1] - 0.5 <= o["top"] < y_fim and o["size"] >= 0.85 * corpo
+                     and FONTE_ALT not in o["fontname"].lower() for o in letras):
         return None
     return (maior[0] + maior[1]) / 2
 
@@ -848,8 +869,22 @@ def estruturar(pdf, q: dict, pasta_img: Path, prefixo: str) -> dict:
 
     def cabecalhos_pg(ip):  # cabeçalhos "Questão N" de outras questões na página
         if ip not in _cab_pg:
+            pg = pdf.pages[ip]
             proprios = {h["numero"] for j, h in q["cabecalhos"] if j == ip}
-            _cab_pg[ip] = [h for h in ex.cabecalhos(pdf.pages[ip]) if h["numero"] not in proprios]
+            lista = []
+            for h in ex.cabecalhos(pg):
+                if h["numero"] in proprios:
+                    continue
+                # largura do cabeçalho: o texto e a faixa decorativa colada nele
+                x1 = h["x0"] + 60
+                faixa = sorted((o for o in pg.curves + pg.rects + pg.lines
+                                if o["top"] >= h["top"] - 4 and o["bottom"] <= h["bottom"] + 4 and o["x0"] >= h["x0"] - 5),
+                               key=lambda o: o["x0"])
+                for o in faixa:
+                    if o["x0"] <= x1 + 15:
+                        x1 = max(x1, o["x1"])
+                lista.append(dict(h, x1=x1))
+            _cab_pg[ip] = lista
         return _cab_pg[ip]
     caixas_de = {}  # caminho do recorte -> (página, caixa)
 
@@ -864,22 +899,35 @@ def estruturar(pdf, q: dict, pasta_img: Path, prefixo: str) -> dict:
         pg = pdf.pages[ip]
         caixa = [max(0, c[0] - FOLGA), max(0, c[1] - FOLGA), min(pg.width, c[2] + FOLGA), min(pg.height, c[3] + FOLGA)]
         if limite is not None:
-            # a folga não passa da área da alternativa (pegava a bolinha da
-            # letra, expoentes e rótulos da alternativa vizinha; 2020)
-            caixa = [max(caixa[0], min(limite[0], c[0])), max(caixa[1], min(limite[1], c[1])),
-                     min(caixa[2], max(limite[2], c[2])), min(caixa[3], max(limite[3], c[3]))]
+            # a folga não passa da área da alternativa quando, na faixa de
+            # folga, há objeto da vizinha (bolinha da letra, expoente, rótulo;
+            # 2020). Traço da própria alternativa que passa da área fica.
+            fora = lambda o: not (limite[0] <= (o["x0"] + o["x1"]) / 2 <= limite[2]
+                                  and limite[1] <= (o["top"] + o["bottom"]) / 2 <= limite[3])
+            objs = [o for o in pg.chars + pg.curves + pg.rects + pg.lines + pg.images
+                    if (o.get("object_type") != "char" or o["text"].strip()) and fora(o)]
+            def invade(x0, t, x1, b):
+                return any(o["x1"] > x0 and o["x0"] < x1 and o["bottom"] > t and o["top"] < b for o in objs)
+            if caixa[0] < min(limite[0], c[0]) and invade(caixa[0], caixa[1], min(limite[0], c[0]), caixa[3]):
+                caixa[0] = min(limite[0], c[0])
+            if caixa[1] < min(limite[1], c[1]) and invade(caixa[0], caixa[1], caixa[2], min(limite[1], c[1])):
+                caixa[1] = min(limite[1], c[1])
+            if caixa[2] > max(limite[2], c[2]) and invade(max(limite[2], c[2]), caixa[1], caixa[2], caixa[3]):
+                caixa[2] = max(limite[2], c[2])
+            if caixa[3] > max(limite[3], c[3]) and invade(caixa[0], max(limite[3], c[3]), caixa[2], caixa[3]):
+                caixa[3] = max(limite[3], c[3])
         # nem passa do cabeçalho de outra questão logo abaixo (a faixa
         # "2020enem" do cabeçalho seguinte entrava na última alternativa)
         # (a faixa decorativa começa ~3 pt acima do texto "Questão N")
-        for h in cabecalhos_pg(ip):
-            if c[1] + 5 < h["top"] - 3.5 < caixa[3]:
+        for h in (cabecalhos_pg(ip) if limite is not None else []):
+            if c[1] + 5 < h["top"] - 3.5 < caixa[3] and h["x0"] < caixa[2] and h["x1"] > caixa[0]:
                 caixa[3] = h["top"] - 3.5
         caixa = tuple(caixa)
         img = pg.crop(caixa).to_image(resolution=RESOLUCAO).original.convert("RGB")
-        # objeto escondido por recorte do PDF (2020: letras e traços de uma
-        # fórmula química em outro lugar da página) aumenta a caixa sem
-        # aparecer: se a tinta visível ocupa bem menos, corta até ela
-        tinta = Image.eval(img.convert("L"), lambda v: 255 if v < 230 else 0).getbbox()
+        # alternativa: objeto escondido por recorte do PDF (2020: letras e
+        # traços de uma fórmula química em outro lugar da página) aumenta a
+        # caixa sem aparecer; se a tinta visível ocupa bem menos, corta até ela
+        tinta = Image.eval(img.convert("L"), lambda v: 255 if v < 245 else 0).getbbox() if limite is not None else None
         if tinta:
             esc = RESOLUCAO / 72
             fx, fy = FOLGA * esc, FOLGA * esc
