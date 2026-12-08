@@ -1989,7 +1989,7 @@
    "A": "O resíduo I contém **cromo** (H₂CrO₄), elemento tóxico proibido na rede de esgoto.",
    "B": "NaOH 0,2·V mol de OH⁻ e HCl só 0,1·V mol de H⁺: sobra base, a mistura fica **básica**.",
    "D": "Ácido acético (0,2·V) e bicarbonato (0,1·V) reagem 1:1: sobra ácido acético, a mistura fica **ácida**.",
-   "E": "H₂SO₄ dá 0,2·V mol de H⁺ e o bicarbonato neutraliza só 0,1·V: sobra ácido, a mistura fica **ácida**."
+   "E": "H₂SO₄ dá 0,2·V mol de H⁺ e o bicarbonato neutraliza só 0,1·V: sobra ácido, a mistura fica **ácida**. É a armadilha de quem conta só **1 H⁺** por H₂SO₄: aí teria 0,1·V de H⁺ para 0,1·V de bicarbonato e acharia a mistura neutra."
   },
   "dica": "Volumes iguais: compare **mol de H⁺** com **mol de OH⁻**. Lembre que o H₂SO₄ libera **dois** H⁺.",
   "recursos": [
@@ -2030,7 +2030,7 @@
    }
   ],
   "professor": {
-   "analise": "**Objetivo:** usar estequiometria de neutralização (considerando a acidez do H₂SO₄) e critérios ambientais de descarte.\n\n**O que facilita:** o resíduo I é eliminado pelo cromo.\n\n**O que dificulta:** lembrar que o H₂SO₄ libera 2 H⁺ por molécula; quem conta 1 H⁺ acha que II + III é que fica neutro (B).\n\n**Dados do INEP:** H26 (avaliar implicações sociais, ambientais e/ou econômicas na produção ou no consumo de recursos energéticos ou minerais, identificando transformações químicas ou de energia envolvidas nesses processos); difícil (nota 694).",
+   "analise": "**Objetivo:** usar estequiometria de neutralização (considerando a acidez do H₂SO₄) e critérios ambientais de descarte.\n\n**O que facilita:** o resíduo I é eliminado pelo cromo.\n\n**O que dificulta:** lembrar que o H₂SO₄ libera 2 H⁺ por molécula; quem conta 1 H⁺ acha que IV + VI fica neutro (0,1·V de H⁺ para 0,1·V de bicarbonato) e marca E.\n\n**Dados do INEP:** H26 (avaliar implicações sociais, ambientais e/ou econômicas na produção ou no consumo de recursos energéticos ou minerais, identificando transformações químicas ou de energia envolvidas nesses processos); difícil (nota 694).",
    "em_sala": "Misture volumes iguais de soluções de NaOH e H₂SO₄ nas concentrações da questão (diluídas) com indicador e mostre a cor neutra; repita com HCl no lugar do H₂SO₄.",
    "atualidades": "Universidades e indústrias têm programas de gestão de resíduos químicos; o descarte irregular na pia é infração ambiental.",
    "recursos": [
@@ -3379,7 +3379,7 @@
    "A": "11,4 é a **porcentagem** do Sudeste, não a produção em toneladas.",
    "B": "13,6 ≈ 13,66 = 11,4% de 119,8: aplica a porcentagem sobre a produção das duas regiões, como se 119,8 fosse o total do país (conferido).",
    "C": "15,7 ≈ 119,8 × 11,4 ÷ 86,9: sai de dividir por 86,9% (Sul + Centro-Oeste + Sudeste) em vez de 75,5% (conferido o número; é uma possível origem).",
-   "E": "35,6 não reproduzi por nenhum erro comum testado; seria 22,4% do total estimado (158,7), quase o dobro da fatia de 11,4% do Sudeste."
+   "E": "35,6 ≈ 119,8 × 11,4 ÷ 38,3 = 35,66: trata os 119,8 milhões de t como a produção de **uma só** região (a maior, Centro-Oeste, 38,3%) em vez da soma das duas maiores (75,5%); é a alternativa mais próxima desse valor (conferido)."
   },
   "dica": "119,8 milhões correspondem a quantos por cento do total? Use essa correspondência numa regra de três.",
   "recursos": [
@@ -3420,7 +3420,7 @@
    }
   ],
   "professor": {
-   "analise": "**Objetivo:** usar porcentagens de um gráfico de setores para achar um valor absoluto.\n\n**O que facilita:** é uma regra de três.\n\n**O que dificulta:** perceber que 119,8 não é o total do país, só 75,5% dele (B é a armadilha). **Divergência publicada:** a resolução da Plataforma Assaad chega a 18,1, mas indica a letra E; numa questão quase igual do ENEM 2017 (2ª aplicação), 18,1 era de fato a letra E; neste caderno, 18,1 é a letra **D**, que é o gabarito oficial. Conferi em Python os valores de B e C; E (35,6) sem origem reproduzida.\n\n**Dados do INEP:** H25 (resolver problema com dados apresentados em tabelas ou gráficos); sem nível de dificuldade divulgado.",
+   "analise": "**Objetivo:** usar porcentagens de um gráfico de setores para achar um valor absoluto.\n\n**O que facilita:** é uma regra de três.\n\n**O que dificulta:** perceber que 119,8 não é o total do país, só 75,5% dele (B é a armadilha). **Divergência publicada:** a resolução da Plataforma Assaad chega a 18,1, mas indica a letra E; numa questão quase igual do ENEM 2017 (2ª aplicação), 18,1 era de fato a letra E; neste caderno, 18,1 é a letra **D**, que é o gabarito oficial. Conferi em Python os valores de B, C e E (E sai de dividir por 38,3% em vez de 75,5%).\n\n**Dados do INEP:** H25 (resolver problema com dados apresentados em tabelas ou gráficos); sem nível de dificuldade divulgado.",
    "em_sala": "Peça que a turma busque a safra mais recente no IBGE (LSPA) e refaça o gráfico de setores por região, comparando com 2012.",
    "atualidades": "A safra brasileira de grãos passou de 300 milhões de toneladas na década de 2020; o Centro-Oeste continua sendo a maior região produtora.",
    "recursos": [
@@ -3493,12 +3493,12 @@
  },
  "142": {
   "enunciado": "O gráfico mostra a força F (N) aplicada a uma agulha de anestesia peridural em função do deslocamento x (mm): sobe de A (0 N) até **B (12 N)**, cai até C (6 N), sobe até D (≈ 9 N), cai um pouco até E (8 N), fica constante até **F** (8 N), sobe até **G (12 N)**, fica **constante em 12 N até H** e depois cai até I (≈ 4 N). A velocidade da agulha é constante e a força aplicada é proporcional à resistência.\n\nA pergunta: em que segmento a resistência é maior?",
-  "correta": "Se a força é **proporcional à resistência**, a maior resistência está onde a força é **maior**.\n\nO maior valor de F no gráfico é **12 N**. Ele é atingido só **num ponto** em B, mas se mantém **em todo o segmento GH** (trecho horizontal em 12 N). Logo, a maior resistência ao longo de um segmento é em **GH**. Resposta **D**.\n\nConferência por eliminação: em AB e FG a força **cresce** até 12 N (só no final chega ao máximo); em EF fica em 8 N; em HI cai de 12 N para cerca de 4 N.",
+  "correta": "Se a força é **proporcional à resistência**, a maior resistência está onde a força é **maior**.\n\nO maior valor de F no gráfico é **12 N**. Ele é atingido só **num ponto** em B, mas se mantém **em todo o segmento GH** (trecho horizontal em 12 N). Logo, a maior resistência ao longo de um segmento é em **GH**. Resposta **D**.\n\nConferência por eliminação: em AB e FG a força **cresce** até 12 N (só no final chega ao máximo); em EF fica em 8 N; em HI cai de 12 N para cerca de 3 N.",
   "distratores": {
    "A": "Em AB a força sobe de 0 a 12 N: só atinge o máximo no ponto B; ao longo do segmento ela é, em média, bem menor.",
    "B": "Em FG a força sobe de 8 para 12 N: só no ponto G chega ao máximo.",
    "C": "Em EF a força é constante, mas vale só 8 N.",
-   "E": "Em HI a força **cai** de 12 N para cerca de 4 N: é onde a resistência diminui (a agulha atinge o espaço epidural)."
+   "E": "Em HI a força **cai** de 12 N para cerca de 3 N: é onde a resistência diminui (a agulha atinge o espaço epidural)."
   },
   "dica": "Força proporcional à resistência: procure o trecho em que o gráfico fica **mais alto durante todo o segmento**.",
   "recursos": [],
@@ -3564,8 +3564,8 @@
   "correta": "**1. Tempo para 30 cm:** 5·log₂(t + 1) = 30 → log₂(t + 1) = 6 → t + 1 = 2⁶ = 64 → **t = 63 dias**.\n\n**2. Tempo para 40 cm:** log₂(t + 1) = 8 → t + 1 = 256 → **t = 255 dias**.\n\n**3. Diferença:** 255 − 63 = **192 dias**. Resposta **D**.\n\nConferência: h(63) = 5·log₂ 64 = 30 e h(255) = 5·log₂ 256 = 40.",
   "distratores": {
    "A": "63 dias é o tempo do **brotamento até a venda** (30 cm), não da venda até 40 cm (conferido).",
-   "B": "96 dias não reproduzi por um erro comum. Em 63 + 96 = 159 dias a planta teria 5·log₂ 160 ≈ 36,6 cm, ainda abaixo de 40 cm.",
-   "C": "128 dias não reproduzi por um erro comum (128 = 2⁷). Em 63 + 128 = 191 dias a planta teria 5·log₂ 192 ≈ 37,9 cm, ainda abaixo de 40 cm.",
+   "B": "96 dias sai de ler log₂(t + 1) como log₂ t + 1: 5·(log₂ t + 1) = 30 dá t = 2⁵ = 32 dias; = 40 dá t = 2⁷ = 128 dias; 128 − 32 = 96 (conferido). Pela fórmula certa, em 63 + 96 = 159 dias a planta teria só 5·log₂ 160 ≈ 36,6 cm.",
+   "C": "128 dias sai do mesmo erro de leitura (log₂ t + 1 no lugar de log₂(t + 1)): 5·(log₂ t + 1) = 40 dá t = 2⁷ = 128, que ainda é o tempo **total** desde o brotamento, sem descontar a venda (conferido). Pela fórmula certa, em 63 + 128 = 191 dias a planta teria 5·log₂ 192 ≈ 37,9 cm.",
    "E": "255 dias é o tempo total **desde o brotamento** até 40 cm; faltou descontar os 63 dias até a venda (conferido)."
   },
   "dica": "Ache os dois instantes (h = 30 e h = 40) transformando o logaritmo em potência de 2; depois subtraia.",
@@ -4535,7 +4535,7 @@
    "A": "Em 10 meses: 1,05¹⁰ ≈ 1,63; o valor ainda não dobrou (R$ 325,78).",
    "C": "20 meses também permite dobrar, mas não é a **menor** carência.",
    "D": "28 meses: dobra, mas é bem mais longa que o necessário.",
-   "E": "40 meses: o valor quase **septuplica**; muito mais tempo que o necessário. (Quem usa juros simples erra o raciocínio: 5% × n = 100% dá 20 meses, o plano C.)"
+   "E": "40 meses: o valor fica cerca de **7 vezes** maior (1,05⁴⁰ ≈ 7,04); muito mais tempo que o necessário. (Quem usa juros simples erra o raciocínio: 5% × n = 100% dá 20 meses, o plano C.)"
   },
   "dica": "Monte (1,05)ⁿ = 2 e use os logaritmos dados para achar n.",
   "recursos": [
@@ -4581,7 +4581,7 @@
   "correta": "**Copo:** π·r²·h = 3 × 3² × 15 = **405 cm³**.\n\n**Gelo:** 3 × 2³ = **24 cm³**.\n\n**Limão:** 2 × (3 × 2² × 0,5) = **12 cm³**.\n\n**Refrigerante:** 405 − 24 − 12 = **369 cm³**. Resposta **C**.\n\nConferência: os sólidos ocupam 36 cm³, menos de 10% do copo, então a resposta deve ficar um pouco abaixo de 405, como 369.",
   "distratores": {
    "A": "107 cm³ não reproduzi por um erro natural; seria pouco mais de um quarto do copo, enquanto gelo e limão ocupam só 36 cm³.",
-   "B": "234 cm³ não reproduzi por um erro natural; os objetos teriam de ocupar 171 cm³, quase cinco vezes o volume real deles.",
+   "B": "234 = 270 − 24 − 12: calcula o copo como 3 × 6 × 15 = 270 cm³, multiplicando pelo **diâmetro** (6) em vez do raio ao quadrado (3² = 9) (o mesmo número da área lateral 2πrh), e desconta gelo e limão corretamente (conferido).",
    "D": "391 = 405 − 8 − 6: desconta só **um** cubo de gelo e **uma** rodela de limão (conferido o número).",
    "E": "405 cm³ é o volume do copo vazio, sem descontar gelo e limão."
   },
@@ -4930,8 +4930,8 @@
   "correta": "Escala 1 : 500 → cada 1 cm na planta vale 500 cm = 5 m na realidade.\n\n73 m = 7 300 cm → 7 300 ÷ 500 = **14,6 cm**. Resposta **C**.\n\nConferência: 73 m ÷ 5 m por cm = 14,6 cm.",
   "distratores": {
    "A": "1,46 cm = 7 300 ÷ 5 000: usa escala 1 : 5 000 (um zero a mais) (conferido).",
-   "B": "6,8 cm não reproduzi por um erro de escala comum; corresponderia a 34 m na realidade, menos da metade da ponte.",
-   "D": "68 cm não reproduzi por um erro de escala comum; corresponderia a 340 m reais, quase cinco vezes a ponte.",
+   "B": "6,8 traz os algarismos de 7 300 − 500 = 6 800: **subtrai** o 500 da escala em vez de dividir, e ainda desloca a vírgula (conferido o número). Com 6,8 cm na planta, a ponte real teria só 34 m.",
+   "D": "68 = 73 − 5: **subtrai** os 5 m que cada centímetro representa, em vez de dividir 73 m por 5 m (o mesmo erro de B, sem mexer na vírgula) (conferido). Com 68 cm na planta, a ponte real teria 340 m.",
    "E": "146 cm = 7 300 ÷ 50: usa escala 1 : 50 (conferido)."
   },
   "dica": "Converta 73 m em cm e divida pela escala (500).",
