@@ -124,7 +124,7 @@ F = {
     "168": mc(
         "Futebol: dois tempos de 45 min, intervalo de **15 min**. Na Europa, o 2º tempo começa com o cronômetro em **45 min**. Gol 1: **17 min 45 s** (1º tempo). Empate: **54 min 32 s** (2º tempo). O 1º tempo teve **2 min de acréscimo**.\n\nA pergunta: quanto tempo passou entre os dois gols?",
         "**1. Do 1º gol ao fim do 1º tempo:** o 1º tempo durou 45 + 2 = 47 min → 47:00 − 17:45 = **29 min 15 s**.\n\n**2. Intervalo:** **15 min**.\n\n**3. Do início do 2º tempo ao 2º gol:** 54:32 − 45:00 = **9 min 32 s**.\n\n**4. Total:** 29:15 + 15:00 + 9:32 = **53 min 47 s**. Resposta **B**.",
-        {"A": "54 min 47 s tem 1 minuto a mais que o correto; não reproduzi um erro comum que leve a esse valor.",
+        {"A": "54 min 47 s tem 1 minuto a mais: sai de errar o \"empresta 1\" da base 60 em 47:00 − 17:45, achando 30 min 15 s em vez de 29 min 15 s (conta conferida: 30:15 + 15:00 + 9:32 = 54:47).",
          "C": "51 min 47 s = 36:47 + 15: soma o intervalo mas esquece os 2 min de acréscimo (conta conferida).",
          "D": "38 min 47 s = 36:47 + 2: soma o acréscimo mas esquece o intervalo (conferido).",
          "E": "36 min 47 s = 54:32 − 17:45: subtrai os tempos do cronômetro direto, sem acréscimo nem intervalo (conferido)."},
@@ -157,7 +157,7 @@ F = {
         "Viagem de **100 km** em **1 h 30 min**: primeiros **30 km a 90 km/h**, depois **40 km a 80 km/h**.\n\nA pergunta: qual a velocidade média no **último trecho**?",
         "**1. Tempos dos dois primeiros trechos:** 30 ÷ 90 = 1/3 h (20 min); 40 ÷ 80 = 1/2 h (30 min). Juntos: 50 min.\n\n**2. Último trecho:** distância 100 − 30 − 40 = **30 km**; tempo 90 − 50 = **40 min = 2/3 h**.\n\n**3. Velocidade:** 30 ÷ (2/3) = **45 km/h**. Resposta **A**.",
         {"B": "≈ 67 km/h = 100 ÷ 1,5: é a velocidade média da viagem **inteira** (conta conferida).",
-         "C": "Não reproduzi a origem de 77 km/h; com essa velocidade os 30 km finais levariam ≈ 23 min, e a viagem teria só ≈ 73 min.",
+         "C": "≈ 77 km/h = 100 ÷ 1,3: média da viagem inteira, como em B, e ainda lendo 1 h 30 min como 1,3 h (o certo é 1,5 h) (conta conferida: 76,9). Com 77 km/h os 30 km finais levariam ≈ 23 min, e a viagem teria só ≈ 73 min.",
          "D": "85 km/h = (90 + 80) ÷ 2: média simples das duas velocidades, que não é o que se pede (conferido).",
          "E": "Não reproduzi a origem de 113 km/h; os 30 km finais levariam ≈ 16 min e a viagem duraria ≈ 66 min, não 90."},
         "Calcule o **tempo** gasto nos dois primeiros trechos e veja quanto **tempo e distância** sobram.",

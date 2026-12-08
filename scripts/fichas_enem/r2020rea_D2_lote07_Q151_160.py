@@ -31,7 +31,7 @@ F = {
     "152": mc(
         "Cada receita de doce usa **4/5 kg de amendoim** (R$ 10,00/kg) e **1/5 kg de açúcar** (R$ 2,00/kg). O açúcar subiu para **R$ 2,20/kg**. Para manter o **mesmo custo** por receita, a doceira negocia desconto no amendoim.\n\nA pergunta: qual deve ser o novo preço do kg de amendoim?",
         "**1. Custo original:** 0,8 × 10 + 0,2 × 2 = 8 + 0,40 = **R$ 8,40**.\n\n**2. Novo custo do açúcar:** 0,2 × 2,20 = R$ 0,44 (subiu R$ 0,04 por receita).\n\n**3. Amendoim:** 0,8·x + 0,44 = 8,40 → 0,8·x = 7,96 → **x = R$ 9,95**. Resposta **E**.\n\n*Outro caminho:* o aumento de R$ 0,04 por receita deve sair do amendoim: 0,04 ÷ 0,8 = R$ 0,05 a menos por kg → 10 − 0,05 = 9,95.",
-        {"A": "R$ 9,20 = 10 − 0,80: desconta R$ 0,80, sem relação com o aumento de R$ 0,04 por receita (com esse preço a receita ficaria R$ 0,64 mais barata).",
+        {"A": "R$ 9,20 = 10 − 4 × 0,20: usa a proporção 4 : 1 (amendoim : açúcar) ao contrário, **multiplicando** o aumento de R$ 0,20/kg por 4 em vez de dividir (o certo é 0,20 ÷ 4 = 0,05) (conta conferida). Com esse preço a receita ficaria R$ 0,60 mais barata.",
          "B": "R$ 9,75 = 10 − 0,20 ÷ 0,8: usa o aumento por **kg** de açúcar (R$ 0,20) em vez do aumento por receita (R$ 0,04) (conta conferida).",
          "C": "R$ 9,80 = 10 − 0,20: tira do amendoim o mesmo valor por kg que o açúcar subiu, ignorando as quantidades (conferido).",
          "D": "R$ 9,84 = 10 − 0,8 × 0,20: multiplica o aumento pela quantidade de **amendoim** em vez da de açúcar (conferido)."},
@@ -39,7 +39,7 @@ F = {
         [],
         [cl(MAT, "Conhecimentos algébricos", "equações e inequações", "Equação do 1º grau para manter o custo de uma receita"),
          cl(MAT, "Conhecimentos numéricos", "operações em conjuntos numéricos (naturais, inteiros, racionais e reais)", "Operações com frações e decimais")],
-        "**Objetivo:** montar uma equação de custo com frações.\n\n**O que facilita:** o contexto é simples.\n\n**O que dificulta:** considerar as quantidades (1/5 e 4/5 kg). Todos os distratores B, C e D foram reproduzidos em Python; A não tem origem clara. Conferi por dois caminhos (equação completa e compensação do aumento).\n\n**Dados do INEP:** H5 (avaliar propostas de intervenção na realidade utilizando conhecimentos numéricos); mediana (nota 713)." + SEM,
+        "**Objetivo:** montar uma equação de custo com frações.\n\n**O que facilita:** o contexto é simples.\n\n**O que dificulta:** considerar as quantidades (1/5 e 4/5 kg). Todos os distratores (A, B, C e D) foram reproduzidos em Python. Conferi por dois caminhos (equação completa e compensação do aumento).\n\n**Dados do INEP:** H5 (avaliar propostas de intervenção na realidade utilizando conhecimentos numéricos); mediana (nota 713)." + SEM,
         "Peça que a turma calcule o custo de uma receita caseira com preços atuais e simule o aumento de um ingrediente.",
         "Pequenos produtores de alimentos precisam recalcular custos sempre que um insumo sobe; é a base da formação de preço.",
         [],
