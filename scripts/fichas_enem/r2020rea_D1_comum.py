@@ -55,6 +55,7 @@ ASSAAD = {
     "5-espanhol": "questao-05-caderno-azul-do-enem-2020-ppl-dia-1-espanhol/",
     "7": "questao-07-caderno-azul-do-enem-2020-ppl-dia-1-2/",
     "8": "questao-08-caderno-azul-do-enem-2020-ppl-dia-1-2/",
+    "33": "?p=21091",  # endereço curto que apareceu na busca ("Questão 33 caderno azul do ENEM 2020 PPL – Dia 1")
 }
 # Questões cujo endereço segue o padrão "questao-NN-caderno-azul-do-enem-2020-ppl-dia-1/" e que
 # apareceram, uma a uma, nos resultados de busca desta sessão.
