@@ -1,0 +1,188 @@
+#!/usr/bin/env python3
+"""ENEM 2019, aplicação regular (1ª aplicação), 2º dia, caderno 7 azul: recursos comuns aos lotes r2019reg_D2_*.
+
+Todas as URLs abaixo apareceram em resultados de busca desta sessão (WebSearch, dez. 2026).
+Os lotes importam este módulo; ele só registra recursos com novo() e não grava nada.
+"""
+import json
+from pathlib import Path
+
+from base import novo
+
+PROVA = "2019_regular_D2_CD7"
+BIO, QUI, FIS, MAT = "Biologia", "Química", "Física", "Matemática"
+DESC = "https://descomplica.com.br/gabarito-enem/questoes/2019/segundo-dia/{s}/"
+OBJ = "https://curso-objetivo.br/vestibular/resolucao_comentada/enem/2019/2dia/enem2019_2dia.pdf"
+
+# Página de resolução do Descomplica de cada questão do caderno azul (endereços vistos nas buscas)
+SLUG = {
+    91: "qual-e-outra-especie-que-esta-presente-na-composicao-da-mistura-solida-comercial",
+    92: "para-minimizar-este-tipo-de-problema-deve-se",
+    93: "uma-vantagem-da-vacina-em-relacao-ao-tratamento-tradicional-e-que-ela-podera",
+    94: "para-solucionar-essa-incorrecoes-deve-se-associar-porta-e-aos-cobertores-respectivamente",
+    95: "o-processo-anaerobico-e-menos-vantajoso-energeticamente-porque",
+    96: "na-recuperacao-de-uma-area-desmatada-deveriam-ser-reintroduzidas-primeiramente-especies-que",
+    97: "cutias-pequenos-roedores-das-zonas-tropicais-transportam-pela-boca-sementes-que-caem-das",
+    98: "para-qual-cartao-os-dois-voluntarios-identificarao-mesma-cor",
+    99: "esse-residuo-contribui-para-fertilidade-solo-pois",
+    100: "nesse-sistema-de-producao-de-alimentos-vegetais-o-controle-de-insetos-e-manejado-por-meio-doa",
+    101: "uma-influencia-que-esse-doping-podera-exercer-na-melhoria-da-capacidade",
+    102: "razao-kakb-e-mais-proxima-de",
+    122: "na-conversao-de-em-ii-o-sabonete-atuara-como-um",
+    126: "o-numero-maximo-de-lampadas-que-podem-ser-ligadas-sem-que",
+    129: "entre-listadas-amostra-analisada-pode-ser-de-qual-polpa-de-fruta",
+    137: "para-produzir-hydrangea-cor-de-rosa-de-maior-valor-comercial-deve-se-preparar-o-solo-de-modo-que",
+}
+
+# Outras resoluções que apareceram nas buscas, ligadas a cada questão: n -> [(chave, título, url)]
+OUTRAS = {
+    92: [("ass92", "Questão 92, caderno azul do ENEM 2019, dia 2 (Plataforma Assaad)",
+          "https://plataformaassaad.com.br/questao-92-caderno-azul-do-enem-2019-dia-2/"),
+         ("agatha92", "ENEM 2019: redes de alta tensão e cercas (Projeto Agatha)",
+          "https://projetoagathaedu.com.br/resolucao-questoes-enem/fisica/eletromagnetismo/03-enem-2019-as-redes-de-alta-tensao-para-transmissao-de-energia-eletrica-geram-campo-magnetico-variavel-o.php"),
+         ("bv92", "ENEM 2019: aterramento (Blog do Vestibular)",
+          "https://www.blogdovestibular.com/questoes/enem-2019-aterramento.html")],
+    93: [("bv93", "ENEM 2019: esquistossomose (Blog do Vestibular)",
+          "https://www.blogdovestibular.com/questoes/enem-2019-esquistossomose.html"),
+         ("agatha93", "ENEM 2019: esquistossomose e vacina (Projeto Agatha)",
+          "https://projetoagathaedu.com.br/resolucao-questoes-enem/biologia/programas-de-saude-1/11-enem-2019-a-esquistossomose-barriga-d-agua-caracteriza-se-pela-inflamacao-do-figado-e-do-baco-causada-pelo.php")],
+    94: [("ass94", "Questão 94, caderno azul do ENEM 2019, dia 2 (Plataforma Assaad)",
+          "https://plataformaassaad.com.br/questao-94-caderno-azul-do-enem-2019-dia-2/"),
+         ("agatha94", "ENEM 2019: o jingle do frio (Projeto Agatha)",
+          "https://projetoagathaedu.com.br/resolucao-questoes-enem/fisica/termologia/07-enem-2019-em-1962-um-jingle-vinheta-musical-criado-por-heitor-carillo-fez-tanto-sucesso-que-extrapolou-as.php")],
+    96: [("profez96", "Estratégias de sobrevivência: questão do ENEM 2019 (Profez)",
+          "https://profez.com.br/questoes-enem/2019/biologia/no-quadro-estao-apresentadas-informacoes-sobre-duas-estrategias-de-sobrevivencia-que-podem-ser-adotadas-por-2"),
+         ("agatha96", "ENEM 2019: estratégias de sobrevivência (Projeto Agatha)",
+          "https://projetoagathaedu.com.br/resolucao-questoes-enem/biologia/ecologia-2/13-enem-2019-no-quadro-estao-apresentadas-informacoes-sobre-duas-estrategias-de-sobrevivencia-que-podem-ser.php"),
+         ("bv96", "ENEM 2019: recolonização de área desmatada (Blog do Vestibular)",
+          "https://www.blogdovestibular.com/questoes/enem-2019-questao-comentada-recolonizacao-area-desmatada.html")],
+    97: [("bv97", "ENEM 2019: relações ecológicas (Blog do Vestibular)",
+          "https://www.blogdovestibular.com/questoes/enem-2019-relacoes-ecologicas.html")],
+    98: [("profez98", "Cones e percepção das cores: questão do ENEM 2019 (Profez)",
+          "https://profez.com.br/questoes-enem/2019/biologia/os-olhos-humanos-normalmente-tem-tres-tipos-de-cones-responsaveis-pela-percepcao-das-cores-um-2"),
+         ("agatha98", "ENEM 2019: cones e daltonismo (Projeto Agatha)",
+          "https://projetoagathaedu.com.br/resolucao-questoes-enem/fisica/optica/02-enem-2019-os-olhos-humanos-normalmente-tem-tres-tipos-de-cones-responsaveis-pela-percepcao-das-cores-um-tipo.php"),
+         ("bv98", "ENEM 2019 cobra questão sobre daltonismo (Blog do Vestibular)",
+          "https://www.blogdovestibular.com/questoes/enem-2019-cobra-questao-sobre-daltonismo.html")],
+    99: [("bv99", "ENEM 2019: fertilidade do solo (Blog do Vestibular)",
+          "https://www.blogdovestibular.com/questoes/enem-2019-fertilidade-solo.html"),
+         ("agatha99", "ENEM 2019: resíduo do café (Projeto Agatha)",
+          "https://projetoagathaedu.com.br/resolucao-questoes-enem/biologia/ecologia-2/15-enem-2019-a-cada-safra-a-quantidade-de-cafe-beneficiado-e-igual-a-quantidade-de-residuos-gerados-pelo-seu.php")],
+    100: [("agatha100", "ENEM 2019: alimento orgânico (Projeto Agatha)",
+           "https://projetoagathaedu.com.br/resolucao-questoes-enem/biologia/ecologia-2/16-enem-2019-um-alimento-organico-deve-apresentar-em-sua-embalagem-o-selo-de-uma-instituicao-certificadora.php"),
+          ("bv100", "ENEM 2019: alimento orgânico (Blog do Vestibular)",
+           "https://www.blogdovestibular.com/questoes/enem-2019-alimento-organico.html")],
+    101: [("ass101", "Questão 101, caderno azul do ENEM 2019, dia 2 (Plataforma Assaad)",
+           "https://plataformaassaad.com.br/questao-101-caderno-azul-do-enem-2019-dia-2/"),
+          ("agatha101", "ENEM 2019: eritropoetina (Projeto Agatha)",
+           "https://projetoagathaedu.com.br/resolucao-questoes-enem/biologia/fisiologia/04-enem-2019-a-eritropoetina-epo-e-um-hormonio-endogeno-secretado-pelos-rins-que-influencia-a-maturacao-dos.php")],
+}
+
+for _n, _s in SLUG.items():
+    novo(f"desc{_n}", f"Questão {_n} da prova azul do 2º dia do ENEM 2019 (Descomplica)", DESC.format(s=_s), "comentario")
+for _lista in OUTRAS.values():
+    for _k, _t, _u in _lista:
+        novo(_k, _t, _u, "comentario")
+novo("obj19", "Resolução comentada do ENEM 2019, 2º dia (Curso Objetivo)", OBJ, "comentario")
+novo("desc19", "Prova do ENEM 2019, 2º dia: todas as questões comentadas (Descomplica)",
+     "https://descomplica.com.br/gabarito-enem/questoes/2019/segundo-dia", "comentario")
+
+# Matriz de referência do ENEM: texto das habilidades citadas na análise do professor
+HCN = {
+    1: "reconhecer características ou propriedades de fenômenos ondulatórios ou oscilatórios",
+    2: "associar a solução de problemas de comunicação, transporte, saúde ou outro ao desenvolvimento científico e tecnológico",
+    3: "confrontar interpretações científicas com interpretações baseadas no senso comum",
+    4: "avaliar propostas de intervenção no ambiente, considerando a qualidade de vida ou a conservação da biodiversidade",
+    5: "dimensionar circuitos ou dispositivos elétricos de uso cotidiano",
+    6: "relacionar informações para compreender manuais de instalação ou utilização de aparelhos ou sistemas tecnológicos",
+    7: "selecionar testes de controle, parâmetros ou critérios para a comparação de materiais e produtos",
+    8: "identificar etapas em processos de obtenção, transformação, utilização ou reciclagem de recursos naturais",
+    9: "compreender a importância dos ciclos biogeoquímicos ou do fluxo de energia para a vida",
+    10: "analisar perturbações ambientais, identificando fontes, transporte e destino dos poluentes",
+    11: "reconhecer benefícios, limitações e aspectos éticos da biotecnologia",
+    12: "avaliar impactos em ambientes naturais decorrentes de atividades sociais ou econômicas",
+    13: "reconhecer mecanismos de transmissão da vida, prevendo ou explicando a manifestação de características",
+    14: "identificar padrões em fenômenos e processos vitais dos organismos",
+    15: "interpretar modelos e experimentos para explicar fenômenos ou processos biológicos",
+    16: "compreender o papel da evolução na produção de padrões e processos biológicos",
+    17: "relacionar informações apresentadas em diferentes formas de linguagem e representação usadas nas ciências",
+    18: "relacionar propriedades físicas, químicas ou biológicas de produtos, sistemas ou procedimentos tecnológicos às suas finalidades",
+    19: "avaliar métodos, processos ou procedimentos das ciências naturais que contribuam para diagnosticar ou solucionar problemas",
+    20: "caracterizar causas ou efeitos dos movimentos de partículas, substâncias, objetos ou corpos celestes",
+    21: "utilizar leis físicas e/ou químicas para interpretar processos naturais ou tecnológicos (termodinâmica e/ou eletromagnetismo)",
+    22: "compreender fenômenos decorrentes da interação entre a radiação e a matéria",
+    23: "avaliar possibilidades de geração, uso ou transformação de energia em ambientes específicos",
+    24: "utilizar códigos e nomenclatura da química para caracterizar materiais, substâncias ou transformações",
+    25: "caracterizar materiais ou substâncias, identificando etapas, rendimentos ou implicações de sua obtenção ou produção",
+    26: "avaliar implicações sociais, ambientais e/ou econômicas na produção ou no consumo de recursos energéticos ou minerais",
+    27: "avaliar propostas de intervenção no meio ambiente aplicando conhecimentos químicos",
+    28: "associar características adaptativas dos organismos com seu modo de vida ou limites de distribuição",
+    29: "interpretar experimentos ou técnicas que utilizam seres vivos",
+    30: "avaliar propostas que visem à preservação e à implementação da saúde individual, coletiva ou do ambiente",
+}
+HMT = {
+    1: "reconhecer, no contexto social, diferentes significados e representações dos números e operações",
+    2: "identificar padrões numéricos ou princípios de contagem",
+    3: "resolver situação-problema envolvendo conhecimentos numéricos",
+    4: "avaliar a razoabilidade de um resultado numérico na construção de argumentos",
+    5: "avaliar propostas de intervenção na realidade utilizando conhecimentos numéricos",
+    6: "interpretar a localização e a movimentação de pessoas/objetos no espaço tridimensional e sua representação no bidimensional",
+    7: "identificar características de figuras planas ou espaciais",
+    8: "resolver situação-problema que envolva conhecimentos geométricos de espaço e forma",
+    9: "utilizar conhecimentos geométricos de espaço e forma na seleção de argumentos",
+    10: "identificar relações entre grandezas e unidades de medida",
+    11: "utilizar a noção de escalas na leitura de representação de situação do cotidiano",
+    12: "resolver situação-problema que envolva medidas de grandezas",
+    13: "avaliar o resultado de uma medição na construção de um argumento consistente",
+    14: "avaliar proposta de intervenção na realidade utilizando conhecimentos geométricos relacionados a grandezas e medidas",
+    15: "identificar a relação de dependência entre grandezas",
+    16: "resolver situação-problema envolvendo a variação de grandezas, direta ou inversamente proporcionais",
+    17: "analisar informações envolvendo a variação de grandezas como recurso para a construção de argumentação",
+    18: "avaliar propostas de intervenção na realidade envolvendo variação de grandezas",
+    19: "identificar representações algébricas que expressem a relação entre grandezas",
+    20: "interpretar gráfico cartesiano que represente relações entre grandezas",
+    21: "resolver situação-problema cuja modelagem envolva conhecimentos algébricos",
+    22: "utilizar conhecimentos algébricos/geométricos como recurso para a construção de argumentação",
+    23: "avaliar propostas de intervenção na realidade utilizando conhecimentos algébricos",
+    24: "utilizar informações expressas em gráficos ou tabelas para fazer inferências",
+    25: "resolver problema com dados apresentados em tabelas ou gráficos",
+    26: "analisar informações expressas em gráficos ou tabelas como recurso para a construção de argumentos",
+    27: "calcular medidas de tendência central ou de dispersão de dados em tabela de frequências ou gráficos",
+    28: "resolver situação-problema que envolva conhecimentos de estatística e probabilidade",
+    29: "utilizar conhecimentos de estatística e probabilidade como recurso para a construção de argumentação",
+    30: "avaliar propostas de intervenção na realidade utilizando conhecimentos de estatística e probabilidade",
+}
+
+# Habilidade e nível de dificuldade do INEP lidos do banco (os mesmos que ver.py mostra)
+_RAIZ = Path(__file__).resolve().parents[2]
+_s = (_RAIZ / "data/banco_questoes.js").read_text(encoding="utf-8")
+_i = _s.index("window.BANCO_QUESTOES") + len("window.BANCO_QUESTOES")
+_B = {q["id"]: q for q in json.JSONDecoder().raw_decode(_s[_i:].lstrip(" ="))[0]
+      if q["id"].startswith("2019-regular-D2-CD7-Q")}
+
+
+def inep(n):
+    """Frase final da análise com os dados do INEP para a questão n."""
+    q = _B[f"2019-regular-D2-CD7-Q{n:03d}"]
+    h = (q.get("habilidade") or {}).get("chave") or ""
+    nivel = (q.get("dificuldade") or {}).get("nivel")
+    area, num = h.split()[0], int(h.split()[-1][1:])
+    txt = (HCN if area == "CN" else HMT)[num]
+    fim = f"; {nivel.lower()}" if nivel else ""
+    return f"**Dados do INEP:** H{num} ({txt}){fim}."
+
+
+def fontes(n, *extra):
+    """Fontes consultadas: Descomplica (quando achada), outras resoluções da questão e a do Objetivo."""
+    out = []
+    if n in SLUG:
+        out.append(DESC.format(s=SLUG[n]))
+    out += [u for _k, _t, u in OUTRAS.get(n, [])]
+    out.append(OBJ)
+    return tuple(out) + extra
+
+
+def chaves(n):
+    """Chaves de recurso de resolução da questão n (Descomplica e outras), para recp()."""
+    ks = [f"desc{n}"] if n in SLUG else []
+    return ks + [k for k, _t, _u in OUTRAS.get(n, [])]
