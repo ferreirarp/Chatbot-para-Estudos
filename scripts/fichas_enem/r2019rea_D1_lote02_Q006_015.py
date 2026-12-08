@@ -1,0 +1,187 @@
+#!/usr/bin/env python3
+"""ENEM 2019, reaplicação/PPL, 1º dia (caderno 1, azul): fichas das questões 6 a 15."""
+from base import cl, mc, novo, rec, recp, salvar
+from r2019rea_D1_comum import (ARG, ART, ASP, DIG, EF, FUN, GENLIT, LEIT, LIT, PA, PC, POR, PROCLIT, PROVA, REG,
+                               REPLIT, TX, inep, pa)
+
+k6, u6 = pa("6", "compartilhamento de notícias falsas")
+k7, u7 = pa("7", "Hospício é Deus, de Maura Lopes Cançado")
+k8, u8 = pa("8", "cartum As Cobras, de Verissimo, sobre cientistas")
+k9, u9 = pa("9", "mito A porca e os sete leitões")
+k10, u10 = pa("10", "Como falam os brasileiros: linguagem formal no texto acadêmico")
+k11, u11 = pa("11", "charge sobre seca e inclusão digital")
+k12, u12 = pa("12", "Teatro Ontológico-Histérico de Richard Foreman")
+k13, u13 = pa("13", "padrão corporal divulgado pela mídia")
+k14, u14 = pa("14", "Guimarães Rosa: os tamanduás do Mutúm")
+k15, u15 = pa("15", "Alegria, alegria: prosa poética de Caetano Veloso")
+
+U7B = "https://www.blogdovestibular.com/enem/questao-resolvida-diario-hospital-psiquiatrico-enem-2019-ppl.html"
+novo("bv19r7", "Questão resolvida: diário em hospital psiquiátrico, ENEM 2019 PPL (Blog do Vestibular)", U7B, "comentario")
+U13A = ("https://projetoagathaedu.com.br/resolucao-questoes-enem/linguagens/educacao-fisica/"
+        "21-enem-ppl-2019-a-midia-divulga-a-exaustao-um-padrao-corporal-determinado-padrao-unico-branco-jovem-musculoso-e.php")
+novo("ag19r13", "ENEM PPL 2019: a mídia divulga à exaustão um padrão corporal (resolução, Projeto Agatha)", U13A, "comentario")
+
+F = {
+    "6": mc(
+        "Texto de Braulio Tavares (*Carta Fundamental*): nas redes sociais, às vezes compartilhamos notícias falsas, fotos modificadas e boatos. O pior é a matéria falsa criada não por humor ou literatura, mas **para prejudicar a imagem de um partido ou político**: inventa-se uma falcatrua, joga-se na rede e espera-se o resultado. A multiplicação dessa notícia (**sempre sujeita a ser denunciada juridicamente como injúria, calúnia ou difamação**) se dá em várias direções. Por isso, antes de curtir ou compartilhar, o autor checa as fontes.\n\nA pergunta: que consequência do compartilhamento de conteúdo falso preocupa o texto?",
+        "O texto lembra que a notícia falsa feita para prejudicar alguém pode ser enquadrada como **injúria, calúnia ou difamação**, que são **crimes** contra a honra. Ao compartilhar, cada pessoa ajuda a multiplicar esse conteúdo \"em várias direções\", isto é, a **disseminar ações criminosas na internet**. Resposta **D**.",
+        {"A": "O texto não fala em displicência \"natural\"; ao contrário, propõe uma atitude de cuidado (checar as fontes).",
+         "B": "O autor até valoriza o \"jornalismo ficcional\" como literatura; não fala em desconstruir a relação entre jornalismo e literatura.",
+         "C": "O autor diz que é possível ir aos links originais e checar as fontes; a origem não é impossível de identificar.",
+         "E": "Ganhar popularidade não é a consequência apontada; o problema é prejudicar alguém com mentiras."},
+        "Repare no trecho entre parênteses: ele cita **injúria, calúnia e difamação**, nomes de crimes. É dali que sai a resposta.",
+        [rec(k6, "correta", "Plataforma Assaad")],
+        [cl(POR, DIG, "a função social das novas tecnologias", "Notícias falsas nas redes sociais e crimes contra a honra"),
+         cl(POR, TX, LEIT, "Artigo de opinião sobre checagem de fontes")],
+        "**Objetivo:** reconhecer a consequência apontada pelo autor para o compartilhamento de notícias falsas.\n\n**O que facilita:** a informação decisiva está explícita no parêntese.\n\n**O que dificulta:** o enunciado fala em \"leitora\", mas o autor do texto é Braulio Tavares; a alternativa B pode atrair quem se fixa no comentário sobre literatura.\n\n" + inep("H30", "fácil", 544),
+        "Faça com a turma uma checagem de uma notícia viral: buscar a fonte original, a data e outros veículos que confirmem. Explique a diferença entre calúnia, difamação e injúria (Código Penal, arts. 138 a 140).",
+        "A desinformação nas redes segue no centro do debate público, com agências de checagem, regras eleitorais contra *fake news* e discussões sobre a responsabilidade das plataformas.",
+        recp(k6, "assaad19_indice"),
+        (u6,)),
+    "7": mc(
+        "Trecho do diário **\"Hospício é Deus\"**, de Maura Lopes Cançado, escrito quando ela estava internada num hospital psiquiátrico (19-11-1959). A narradora lembra de Dona Georgiana, interna há mais de vinte anos, a quem pedia para cantar a \"Valsa da Musetta\", de *La Bohème*. Quando ela cantava no pátio, as outras internas, \"descalças e rasgadas\", paravam, sorriam, e seus rostos \"fulgiam por instantes, irisados e indestrutíveis\". A narradora chorava. Fala de \"um pátio de mulheres existindo em dor e beleza\" e de uma \"beleza terrífica que Puccini não alcançou: uma mulher descalça, suja, gasta, louca\" cantando.\n\nA pergunta: em que percepção se fundamenta esse registro singular?",
+        "A cena mostra mulheres vistas pela sociedade apenas como \"dementes\" sendo **transformadas** pela música: os rostos se iluminam, \"indestrutíveis\"; Dona Georgiana, \"ela que fora, ela que era\", recupera sua grandeza. A narradora enxerga nelas uma humanidade plena, tocada pela arte e pela emoção. Ou seja, o diário **redimensiona a essência humana tocada pela sensibilidade**. Resposta **B**.",
+        {"A": "A música não atenua o sofrimento; a narradora fala em \"dor e beleza\" juntas e em \"tragicidade\".",
+         "C": "O trecho não descreve maus-tratos nem discute a imagem feminina; a pobreza das internas aparece, mas o foco é a revelação de sua humanidade.",
+         "D": "É a alternativa mais próxima, mas o que se transforma não é o \"cotidiano da internação\" em geral: é a percepção das pessoas, cuja essência humana se revela num instante. A emoção da narradora é consequência, não o centro.",
+         "E": "Não há recuperação da saúde: a transformação dura \"por instantes\" e Dona Georgiana continua \"louca\"."},
+        "Repare nas palavras que descrevem as internas durante o canto: *rostos transformados*, *faces inundadas de presença*, *indestrutíveis*. O que elas revelam sobre essas mulheres?",
+        [rec(k7, "correta", "Plataforma Assaad"), rec("bv19r7", "analise", "Blog do Vestibular")],
+        [cl(POR, LIT, REPLIT, "Diário íntimo de Maura Lopes Cançado: humanidade no hospício"),
+         cl(POR, LIT, PROCLIT, "Literatura e experiência da internação psiquiátrica")],
+        "**Objetivo:** interpretar o ponto de vista de um diário literário sobre a experiência no hospício.\n\n**O que facilita:** o trecho é lírico e repete a ideia de transformação dos rostos.\n\n**O que dificulta:** a questão é \"dificílima\" porque B e D são muito próximas; D se apoia na emoção da narradora (\"as lágrimas cegando-me\"), mas o texto enfatiza a revelação da essência humana das internas, que é o que B nomeia. A Plataforma Assaad descreve o objetivo como entender como a autora ressignifica o ambiente hostil pela sensibilidade estética.\n\n" + inep("H17", "dificílima", 704),
+        "Apresente Maura Lopes Cançado e compare com outros relatos da reforma psiquiátrica (*Holocausto brasileiro*, de Daniela Arbex; a obra de Nise da Silveira com arte e loucura).",
+        "A luta antimanicomial e a Lei da Reforma Psiquiátrica (Lei 10.216/2001) seguem em debate, assim como o uso da arte em tratamentos de saúde mental.",
+        recp(k7, "bv19r7", "assaad19_indice"),
+        (u7, U7B)),
+    "8": mc(
+        "Cartum **As Cobras**, de Luis Fernando Verissimo, em três quadros. Duas cobras olham o céu estrelado. Uma pergunta: \"Será que algum dia os cientistas conseguirão explicar o universo?\". A outra: \"Acho que sim\". E completa: **\"Mas só para outros cientistas\"**.\n\nA pergunta: com o que o cartum brinca para produzir humor?",
+        "O humor está na quebra do último quadro: os cientistas talvez expliquem o universo, mas numa linguagem tão técnica que **só outros cientistas entenderão**. A piada caracteriza a **linguagem própria de uma esfera de comunicação específica** (a científica), hermética para o público leigo. Resposta **A**.",
+        {"B": "O cartum não diz que o conhecimento científico está se deteriorando; diz que ele é pouco acessível.",
+         "C": "Cobras falantes são convenção da série; o humor não está na impossibilidade de conversarem.",
+         "D": "É tentadora, mas generaliza demais: a piada não é sobre uma dificuldade \"inerente\" a todo texto de cientista, e sim sobre a linguagem típica de um grupo, que restringe seu público.",
+         "E": "O diálogo das cobras é simples, não complexo; o que seria complexo é a explicação dos cientistas."},
+        "Em cartuns e tirinhas, o humor costuma estar no **último quadro**, que quebra a expectativa criada antes.",
+        [rec(k8, "correta", "Plataforma Assaad")],
+        [cl(POR, ASP, REG, "Linguagem técnica da esfera científica e público leigo"),
+         cl(POR, "Funções da linguagem e comunicação (complemento)", "Linguagem verbal e não verbal", "Humor por quebra de expectativa em cartum")],
+        "**Objetivo:** reconhecer o recurso que produz humor (a crítica ao jargão de uma esfera social).\n\n**O que facilita:** a fala final é direta.\n\n**O que dificulta:** a formulação abstrata de A (\"caracterização da linguagem utilizada em uma esfera de comunicação específica\") pode afastar o aluno, que tende a preferir D, mais concreta. Segundo a Plataforma Assaad, o humor critica o hermetismo da linguagem científica.\n\n" + inep("H1", "difícil", 643),
+        "Peça que os alunos tragam um trecho de artigo científico e o reescrevam para um público de 12 anos; discuta o papel da divulgação científica.",
+        "A divulgação científica ganhou força com canais e perfis de cientistas nas redes, justamente para aproximar a ciência do público leigo.",
+        recp(k8, "assaad19_indice"),
+        (u8,)),
+    "9": mc(
+        "Texto de Alceu Maynard Araújo (*Folclore nacional*): **\"A porca e os sete leitões\"** é um mito que está desaparecendo; a geração infantil provavelmente não o conhece. O autor ouviu falar dele na infância, em Botucatu: a porca aparecia atrás da igreja de São Benedito. Aparece à noite, atrás de igrejas antigas, não faz mal a ninguém e não se consegue apanhá-la. Em São Luís do Paraitinga, contam que o tiro contra ela não acerta.\n\nA pergunta: por que esse texto contribui com o patrimônio cultural brasileiro?",
+        "O mito é transmitido **oralmente** (\"ouvimos falar\", \"informaram que\") e está desaparecendo. Ao registrá-lo por escrito, com as versões ouvidas em diferentes cidades, o texto **preserva uma história da tradição oral**, que é patrimônio imaterial. Resposta **A**.",
+        {"B": "O texto relata o que se conta, sem afirmar que os fatos são verdadeiros.",
+         "C": "O texto não diz onde ou quando a história surgiu; só onde ela era contada.",
+         "D": "Há variações locais (Botucatu, São Luís do Paraitinga), mas o texto não é organizado para comparar visões diferentes sobre a aparição.",
+         "E": "O texto **é** um registro, mas não argumenta sobre a necessidade de registrar narrativas; ele simplesmente registra."},
+        "Pergunte-se como a história chegou ao autor: pelas expressões \"ouvimos falar\" e \"informaram\", ela vem da **oralidade**.",
+        [rec(k9, "correta", "Plataforma Assaad")],
+        [cl(POR, LIT, "produção de textos literários, sua recepção e a constituição do patrimônio literário nacional", "Registro escrito de mito do folclore paulista"),
+         cl(POR, TX, LEIT, "Texto de folclorista sobre lenda em extinção")],
+        "**Objetivo:** reconhecer o valor do registro escrito de narrativas orais como patrimônio cultural.\n\n**O que facilita:** o início do texto diz que o mito está desaparecendo.\n\n**O que dificulta:** E parece correta porque o texto é um registro, mas a alternativa fala em \"reforçar a necessidade\", o que exigiria argumentação; o texto apenas registra.\n\n" + inep("H20", "mediana", 600),
+        "Proponha que os alunos entrevistem avós ou vizinhos sobre lendas locais e montem uma coletânea da turma: é o mesmo trabalho que o folclorista fez.",
+        "O IPHAN registra bens imateriais (saberes, celebrações, formas de expressão) para proteger tradições que dependem da transmissão oral.",
+        recp(k9, "assaad19_indice"),
+        (u9,)),
+    "10": mc(
+        "Trecho acadêmico de Yonne Leite e Dinah Callou (*Como falam os brasileiros*): é pela linguagem que uma sociedade se comunica e retrata a si mesma; a fala indica nacionalidade, região, sexo, idade e escolaridade do falante, e por isso é frequentemente usada para discriminá-lo.\n\nA pergunta: para que as autoras usam linguagem formal nesse texto acadêmico?",
+        "Num livro acadêmico, o leitor esperado (estudantes, pesquisadores, leitores interessados em linguística) espera um registro formal, vocabulário técnico (\"caráter emblemático\", \"parâmetro\", \"estigmatizar\") e frases bem articuladas. As autoras usam a linguagem formal para **atender às características desse público leitor** e do gênero. Resposta **C**.",
+        {"A": "A linguagem formal cria distância, não proximidade; para aproximar-se do leitor seria mais comum um registro informal.",
+         "B": "O vocabulário técnico restringe o público, não o amplia a todos os níveis sociais.",
+         "D": "O texto **fala sobre** os diferentes falares, mas não os reproduz; a linguagem formal não serve para caracterizá-los.",
+         "E": "Não há sinais de que o texto queira atrair leitores de outras áreas; ele se dirige ao público do gênero acadêmico."},
+        "O registro (formal ou informal) é escolhido de acordo com o **gênero** e o **público** do texto.",
+        [rec(k10, "correta", "Plataforma Assaad")],
+        [cl(POR, ASP, REG, "Registro formal adequado ao gênero acadêmico e ao público"),
+         cl(POR, ARG, "papéis sociais e comunicativos dos interlocutores", "Variação linguística e preconceito linguístico")],
+        "**Objetivo:** relacionar o registro linguístico ao gênero e ao público.\n\n**O que facilita:** o próprio enunciado informa que o texto é acadêmico.\n\n**O que dificulta:** D é tentadora porque o assunto do texto são os falares brasileiros; é preciso separar o tema do texto da função do registro.\n\n" + inep("H27", "difícil", 645),
+        "Leve o mesmo conteúdo (o preconceito linguístico) em três versões: artigo acadêmico, post de rede social e conversa; peça que os alunos identifiquem as marcas de registro de cada uma.",
+        "O preconceito linguístico (sotaques regionais, \"erros\" de concordância) segue sendo discutido em redes sociais e em políticas educacionais.",
+        recp(k10, "assaad19_indice"),
+        (u10,)),
+    "11": mc(
+        "Charge (JC Online, 2015): num chão rachado pela seca, com cactos ao fundo, um caminhão com a inscrição **\"Inclusão digital\"** vai embora depois de deixar um computador no chão. Uma família de sertanejos (com enxada, lata d'água e uma criança magra) olha o monitor, que mostra a **imagem de um balde de água**.\n\nA pergunta: ao relacionar seca e inclusão digital, a charge critica o quê?",
+        "A família precisa de **água**, não de computador: o monitor exibe só a imagem de um balde, ironizando a entrega de tecnologia a quem ainda não tem o básico. A crítica é à **escolha das prioridades** do poder público, que não atende às **reais necessidades da população**. Resposta **E**.",
+        {"A": "O computador foi entregue; o problema não é a dificuldade de distribuir, e sim a utilidade da entrega naquele contexto.",
+         "B": "A charge é irônica: o computador mostra a água, mas não a traz; não há elogio à aproximação de realidades.",
+         "C": "A charge critica justamente a ideia de que o computador resolveria problemas sociais como a seca.",
+         "D": "Existe uma política pública (o caminhão da inclusão digital); a crítica é à sua prioridade, não à sua ausência."},
+        "Em charges, procure o **contraste** entre os elementos: aqui, a tecnologia moderna no meio da seca extrema.",
+        [rec(k11, "correta", "Plataforma Assaad")],
+        [cl(POR, FUN, "Linguagem verbal e não verbal", "Ironia visual em charge sobre seca e inclusão digital"),
+         cl(POR, DIG, "a função social das novas tecnologias", "Prioridades das políticas públicas no semiárido")],
+        "**Objetivo:** interpretar a crítica social de uma charge.\n\n**O que facilita:** o balde no monitor é um símbolo muito claro.\n\n**O que dificulta:** quase nada; por isso foi uma questão \"facílima\". D pode atrair quem associa crítica social a \"falta de políticas\".\n\n" + inep("H4", "facílima", 493),
+        "Discuta as políticas para o semiárido, como as cisternas e a transposição do São Francisco, e compare com programas de inclusão digital: como decidir o que vem primeiro?",
+        "Programas de cisternas no semiárido e a ampliação da internet rural continuam disputando prioridade no orçamento público.",
+        recp(k11, "assaad19_indice"),
+        (u11,)),
+    "12": mc(
+        "Descrição do **Teatro Ontológico-Histérico** de Richard Foreman (dramaturgo dos EUA): nem o olho nem o ouvido do espectador encontram ponto fixo; há bombardeio de eventos visuais e auditivos; a forma do palco muda dentro de um mesmo ato; a luz muda o tempo todo e às vezes ilumina de surpresa a plateia; todo o som é gravado (buzinas, sirenes, jazz e até o diálogo); o roteiro é fragmentado, com frases curtas e desconectadas.\n\nA pergunta: que forma de fazer teatro essa descrição representa?",
+        "Tudo o que o teatro tradicional mantém estável (palco fixo, luz a serviço da cena, diálogo falado ao vivo, enredo com começo, meio e fim) é quebrado: o palco muda, a luz atinge a plateia, o diálogo é gravado, o roteiro é fragmentado. É uma **subversão dos elementos tradicionais da narrativa teatral**, típica do teatro pós-moderno. Resposta **A**.",
+        {"B": "Não há visão idealizada nem narrativa de sonho: o roteiro é fragmentado e o espectador é bombardeado por estímulos.",
+         "C": "Não há representação realista: sons gravados, luz agressiva e frases desconectadas afastam a cena da vida real.",
+         "D": "O texto não fala de adaptação ao gosto do público burguês; a proposta incomoda o espectador.",
+         "E": "O Classicismo grego valoriza unidade, equilíbrio e harmonia; o teatro de Foreman faz o oposto."},
+        "Liste o que o texto diz sobre **palco, luz, som e roteiro** e compare com um teatro \"comum\". Tudo foi alterado?",
+        [rec(k12, "correta", "Plataforma Assaad")],
+        [cl(ART, PA, "Teatro", "Teatro pós-moderno de Richard Foreman e ruptura com a narrativa tradicional"),
+         cl(ART, PA, "Conteúdos estruturantes das linguagens artísticas", "Elementos da cena: palco, iluminação, som e roteiro")],
+        "**Objetivo:** reconhecer características de uma estética teatral de ruptura.\n\n**O que facilita:** a descrição acumula exemplos de quebra de convenções.\n\n**O que dificulta:** o vocabulário (\"ontológico-histérico\", \"aforísticas\") pode intimidar, mas não é necessário para responder.\n\n" + inep("H12", "mediana", 595),
+        "Compare uma cena de teatro tradicional (com cenário fixo e diálogo) com vídeos de teatro contemporâneo e performance; peça que os alunos listem as convenções quebradas.",
+        "Espetáculos imersivos e performances que envolvem a plateia, com projeções e sons gravados, são cada vez mais comuns nos festivais de teatro.",
+        recp(k12, "assaad19_indice"),
+        (u12,)),
+    "13": mc(
+        "Texto de G. Maldonado (*Revista Mackenzie de Educação Física e Esportes*): a mídia divulga à exaustão um **padrão corporal único** (branco, jovem, musculoso e, no caso feminino, magro), que se aplica a apenas 5% a 8% da população mundial. **No Brasil, onde a diversidade é marcante**, a mídia despreza a riqueza de tipos, de raças e a mestiçagem, insistindo num padrão único de beleza.\n\nA pergunta: o que se compreende sobre o padrão corporal da população brasileira?",
+        "O texto afirma que, no Brasil, \"a diversidade é uma característica marcante\" e fala da \"riqueza de tipos, de raças, da própria mestiçagem\". Logo, a população brasileira **é caracterizada pela sua rica diversidade**, que a mídia ignora. Resposta **A**.",
+        {"B": "O texto não fala de obesidade; critica o padrão magro imposto às mulheres.",
+         "C": "É o contrário: o texto diz que a mídia **despreza** essa diversidade e não a representa.",
+         "D": "O padrão midiático é igual em toda parte, mas o texto diz que ele só vale para 5 a 8% da população; o corpo real dos brasileiros não é idêntico ao de outros países.",
+         "E": "Branco e magro é o padrão da mídia, não a característica da maioria da população."},
+        "Separe o **padrão divulgado pela mídia** (o que o texto critica) da **realidade da população** (o que o texto defende).",
+        [rec(k13, "correta", "Plataforma Assaad"), rec("ag19r13", "analise", "Projeto Agatha")],
+        [cl(EF, PC, "mitos e verdades sobre os corpos masculino e feminino na sociedade atual", "Padrão de beleza da mídia e diversidade corporal brasileira"),
+         cl(POR, TX, LEIT, "Texto acadêmico de Educação Física sobre imagem corporal")],
+        "**Objetivo:** distinguir o padrão corporal midiático da diversidade real da população.\n\n**O que facilita:** a resposta está quase literal no texto (\"a diversidade é uma característica marcante\").\n\n**O que dificulta:** E repete o padrão da mídia, que um leitor desatento pode tomar como descrição da população.\n\n" + inep("H9", "facílima", 495),
+        "Analise com a turma propagandas de diferentes décadas e compare os corpos mostrados com a composição da população brasileira segundo o IBGE.",
+        "Campanhas publicitárias com corpos diversos e o debate sobre filtros e edição de imagens nas redes sociais mantêm o tema em evidência.",
+        recp(k13, "ag19r13", "assaad19_indice"),
+        (u13, U13A)),
+    "14": mc(
+        "Trecho de **Guimarães Rosa** (*Noites do sertão*): no mato do Mutúm, as pessoas mais velhas soltam cachorros para matar \"os bichinhos assustados\": o tatu que se agarra ao chão \"dando guinchos suplicantes\" e \"levanta as mãozinhas cruzadas\", o coelho que sempre sonha que está sendo perseguido, o tamanduá que \"conhece as árvores, abraça as árvores\". \"Nenhum nem pode rezar\"; todo choro de socorro é feito para Nossa Senhora. Os homens cercam o casal de tamanduás que dormia e o golpeiam \"com pancada bruta\"; o tamanduá cai \"como um colchão velho\".\n\nA pergunta: em que se apoia a expressividade da cena?",
+        "Os animais recebem traços humanos: o tatu **suplica** e cruza as mãozinhas como quem reza, o coelho **sonha**, o tamanduá **abraça** as árvores, todos pedem socorro a Nossa Senhora. Do outro lado, os homens agem com \"pancada bruta\" e tratam o tamanduá morto como \"um colchão velho\". A cena se apoia na **humanização da presa em contraste com o desdém e a ferocidade do homem**. Resposta **E**.",
+        {"A": "Há sons (guinchos, som surdo), mas quase nenhuma cor; e a expressividade não vem da plasticidade, e sim do contraste entre bichos e homens.",
+         "B": "Não há luta nem fuga: os animais são cercados enquanto dormem ou se agarram ao chão, indefesos.",
+         "C": "A religiosidade aparece no choro dos bichos (a salve-rainha), não na contemplação do sertanejo.",
+         "D": "O texto não relaciona tradições à hostilidade do campo; a hostilidade vem dos homens."},
+        "Sublinhe os **verbos** ligados aos animais (suplicar, sonhar, abraçar, rezar) e aos homens (empurrar, bater). O contraste salta aos olhos.",
+        [rec(k14, "correta", "Plataforma Assaad")],
+        [cl(POR, LIT, REPLIT, "Personificação dos animais em Guimarães Rosa"),
+         cl(POR, LIT, GENLIT, "Prosa poética regionalista de Corpo de baile")],
+        "**Objetivo:** identificar o recurso expressivo (personificação) e seu efeito de sentido.\n\n**O que facilita:** os verbos humanos aplicados aos animais são numerosos.\n\n**O que dificulta:** a linguagem de Rosa (\"estumam\", \"sororocar\", \"peitavento\") pode travar a leitura; vale ler pelo sentido geral.\n\n" + inep("H17", "mediana", 587),
+        "Trabalhe a personificação: peça que os alunos reescrevam a cena do ponto de vista do tamanduá, mantendo os traços humanos que Rosa lhe deu.",
+        "A caça ilegal e o atropelamento de tamanduás-bandeira, espécie ameaçada no Cerrado, são temas de campanhas de conservação.",
+        recp(k14, "assaad19_indice"),
+        (u14,)),
+    "15": mc(
+        "Texto de Caetano Veloso, **\"Alegria, alegria\"**: abre com epígrafe atribuída a Miles Davis (\"Que maravilhoso país o nosso, onde se pode contratar quarenta músicos para tocar um uníssono\"). Segue em prosa poética, toda em letras minúsculas e com \"&\" no lugar de \"e\": \"antes havia orlando silva & flauta, e até mesmo no meio do meio-dia. antes havia os prados e os bosques na gravura dos meus olhos [...] do lado de cá não resta quase ninguém. apenas os sapatos polidos refletem os automóveis que, por sua vez, polidos, refletem os sapatos...\".\n\nA pergunta: quanto ao aspecto formal, o que a escrita apresenta?",
+        "A escrita foge do padrão comum (minúsculas no início de frases e nomes próprios, \"&\", repetições como \"meio do meio-dia\", imagens em espelho dos sapatos e automóveis), mas isso é **escolha estética**: o autor cria um **registro próprio**, um padrão inusitado decorrente da **criação poética**. Resposta **C**.",
+        {"A": "Não há neologismos nem estrangeirismos relevantes no texto (o nome de Miles Davis está na epígrafe).",
+         "B": "O texto é de 1981, antes da internet; e não segue uma regra, cria um estilo próprio.",
+         "D": "As frases são organizadas normalmente (sujeito, verbo, complemento); a novidade está na grafia e nas imagens, não numa nova sintaxe.",
+         "E": "Os desvios são intencionais e não prejudicam a compreensão; não se trata de uso inadequado."},
+        "Em texto literário, \"desvio\" da norma costuma ser **recurso expressivo**, não erro.",
+        [rec(k15, "correta", "Plataforma Assaad")],
+        [cl(POR, LIT, REPLIT, "Prosa poética de Caetano Veloso e liberdade formal"),
+         cl(POR, ASP, REG, "Uso expressivo de minúsculas e do & como marca de estilo")],
+        "**Objetivo:** reconhecer a liberdade formal da criação poética.\n\n**O que facilita:** as alternativas A, B e E são facilmente descartadas por quem observa o texto.\n\n**O que dificulta:** D é tentadora para quem sente estranhamento na leitura, mas a sintaxe das frases é convencional.\n\n" + inep("H25", "mediana", 573),
+        "Mostre poemas concretos e de e. e. cummings (que também usa minúsculas) e discuta como a forma gráfica cria sentido.",
+        "Escritores e letristas continuam experimentando com a grafia nas redes sociais, onde minúsculas e símbolos viraram marca de estilo.",
+        recp(k15, "assaad19_indice"),
+        (u15,)),
+}
+
+salvar(PROVA, F)
