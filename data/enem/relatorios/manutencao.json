@@ -2,7 +2,7 @@
  "data": "2026-12-08",
  "etapas": {
   "anomalias": 125,
-  "imagens_orfas_apagadas": 1,
+  "imagens_orfas_apagadas": 5,
   "taxonomia": "ok",
   "comentarios": "ok",
   "banco": "ok",
@@ -134,6 +134,10 @@
   "2021-regular-D2-CD7-Q168: revisar: texto difere do PDF; faltam: ﬁﬁﬁﬁ; sobram: ffffiiii",
   "2021-regular-D2-CD7-Q169: revisar: texto difere do PDF; faltam: ﬁ; sobram: fi",
   "2021-regular-D2-CD7-Q175: revisar: texto difere do PDF; faltam: ﬁﬁﬁ; sobram: fffiii",
+  "banco: aviso: data/enem/2020/reaplicacao_D1_CD1.json: sem classificação por disciplina",
+  "banco: aviso: data/enem/2020/reaplicacao_D2_CD7.json: sem classificação por disciplina",
+  "banco: aviso: data/enem/2020/regular_D1_CD1.json: sem classificação por disciplina",
+  "banco: aviso: data/enem/2020/regular_D2_CD7.json: sem classificação por disciplina",
   "banco: aviso: data/enem/2021/reaplicacao_D1_CD1.json: sem classificação por disciplina",
   "banco: aviso: data/enem/2021/reaplicacao_D2_CD7.json: sem classificação por disciplina",
   "banco: aviso: data/enem/2021/regular_D1_CD1.json: sem classificação por disciplina",
@@ -144,6 +148,7 @@
   "banco: aviso: data/enem/2022/regular_D2_CD7.json: sem classificação por disciplina",
   "banco: aviso: data/enem/2026/regular_D1_CD1.json: sem dados dos microdados (rode importar_microdados.py)",
   "banco: aviso: data/enem/2026/regular_D2_CD7.json: sem dados dos microdados (rode importar_microdados.py)",
+  "banco: aviso: 2020-regular-D1-CD1-Q021: dificuldade fora da escala da área (nota equivalente 1089); presa à ponta da barra",
   "banco: aviso: 2021-regular-D1-CD1-Q013: dificuldade fora da escala da área (nota equivalente 962); presa à ponta da barra",
   "banco: aviso: 2022-regular-D2-CD7-Q176: dificuldade fora da escala da área (nota equivalente 1314); presa à ponta da barra",
   "banco: aviso: 2024-regular-D1-CD1-Q062: dificuldade fora da escala da área (nota equivalente 1753); presa à ponta da barra"

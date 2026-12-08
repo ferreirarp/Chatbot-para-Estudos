@@ -93,7 +93,32 @@ azul; 370 questões, 370 fichas). Página versão 52.
   línguas; o importador agora reordena (escala com erro máx. 0,052).
 - Fichas: 4 subagentes; revisão em Python de todos os distratores do 2º dia
   e amostra do 1º dia (respostas e distratores de todas conferidos por script).
-- Próximo: 2020 (importado, microdados feitos; correções em andamento).
+
+Feito (08/12/2026): **2020** (regular e reaplicação, dias 1 e 2, caderno
+azul; 370 questões, 370 fichas). Página versão 54.
+- Extrator: a divisória que ocupa a página toda não é mais anulada por
+  desenho vetorial escondido (Q172 regular D2 vinha vazia); ligaduras
+  ﬀ/ﬃ/ﬄ desfeitas. Nada muda nas outras 31 provas testadas.
+- 62 correções pontuais em `edicoes.json` (2 revisores olharam todas as
+  questões com figura). Texto escondido de fórmulas químicas (letras
+  cobertas por recorte do desenho, que o pdfplumber não enxerga) foi
+  tratado à mão; regra geral arriscaria 2021-2026 (há texto "branco" e
+  "Separation" legítimo em todos os anos).
+- Microdados: 370/370; anuladas Q135 e Q157 (regular D2) e Q96
+  (reaplicação D2); escala com erro máx. 0,052.
+- Fichas: 4 subagentes + revisão em Python das contas do 2º dia (1 valor
+  corrigido, ~12 origens de distratores achadas) + conferência por script
+  do 1º dia e amostra lida. Todas as 370 têm link de resolução publicada.
+- **Defeitos recorrentes a corrigir no código (vistos em 2020):**
+  - o campo `enunciado` vem do texto cru do PDF (rótulos de figura, texto
+    girado, subscritos soltos) enquanto os `blocos` estão limpos; gerar o
+    `enunciado` a partir dos blocos;
+  - recorte de alternativa em imagem pega pedaço da alternativa seguinte
+    (rótulo de cima do desenho seguinte, expoentes, bolinha da letra);
+  - linhas de texto com fração, raiz ou π viram figura;
+  - alternativas em grade (A/D, B/E, C) não são entendidas;
+  - índice e carga química saem na ordem errada ("PO ³⁻₄").
+- Próximo: 2019.
 
 ## 5. Manutenção e pendências técnicas
 - **Botões da página:** testar de ponta a ponta. Abrir a página publicada
