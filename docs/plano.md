@@ -109,15 +109,22 @@ azul; 370 questões, 370 fichas). Página versão 54.
 - Fichas: 4 subagentes + revisão em Python das contas do 2º dia (1 valor
   corrigido, ~12 origens de distratores achadas) + conferência por script
   do 1º dia e amostra lida. Todas as 370 têm link de resolução publicada.
-- **Defeitos recorrentes a corrigir no código (vistos em 2020):**
-  - o campo `enunciado` vem do texto cru do PDF (rótulos de figura, texto
-    girado, subscritos soltos) enquanto os `blocos` estão limpos; gerar o
-    `enunciado` a partir dos blocos;
-  - recorte de alternativa em imagem pega pedaço da alternativa seguinte
-    (rótulo de cima do desenho seguinte, expoentes, bolinha da letra);
-  - linhas de texto com fração, raiz ou π viram figura;
-  - alternativas em grade (A/D, B/E, C) não são entendidas;
-  - índice e carga química saem na ordem errada ("PO ³⁻₄").
+- **Defeitos recorrentes corrigidos no código (08/12/2026, página versão 55):**
+  - `enunciado` em texto corrido: o banco passa a usar a junção dos blocos
+    já limpos quando eles guardam ≥ 85% das palavras do texto cru (850
+    questões de 2020-2026); se o conteúdo principal está numa imagem
+    (tirinha, tabela), o texto cru fica;
+  - recorte de alternativa em desenho: rótulo acima do desenho (V⃗₀, "R$")
+    fica com a própria alternativa; grade com fio separador (numerais
+    maias) e linhas da grade começando na mesma altura; a margem do
+    recorte não entra na vizinha (bolinha da letra, expoente) nem no
+    cabeçalho da questão seguinte; tinta invisível (objeto escondido por
+    recorte do PDF) não estica mais a imagem;
+  - comparação antes/depois em 28 provas (2020-2026): 45 questões
+    mudaram, todas conferidas visualmente; nenhuma piorou.
+  - Ainda não resolvidos: linhas de texto com fração, raiz ou π viram
+    figura; índice e carga química saem na ordem errada ("PO ³⁻₄");
+    texto escondido de fórmula química entra no texto (2020).
 - Próximo: 2019.
 
 ## 5. Manutenção e pendências técnicas
