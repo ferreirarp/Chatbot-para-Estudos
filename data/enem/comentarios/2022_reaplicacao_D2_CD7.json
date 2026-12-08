@@ -4169,7 +4169,7 @@
    }
   ],
   "professor": {
-   "analise": "**Objetivo:** usar trigonometria (ou semelhança) num triângulo equilátero.\n\n**O que facilita:** o desenho mental é simples.\n\n**O que dificulta:** perceber que o ponto de contato é na lateral do caminhão, não no centro (C).\n\n**Fontes:** há resolução comentada publicada pela Plataforma Assaad (ver recursos); a ficha foi resolvida duas vezes, por caminhos diferentes, e as contas dos distratores foram conferidas em Python. Caminho 2, por semelhança: acima do caminhão sobra um triângulo equilátero de base 3 m (metade do lado), com altura 3√3/2; a altura do caminhão é 3√3 − 3√3/2 = 3√3/2.\n\n**Dados do INEP:** H9 (utilizar conhecimentos geométricos de espaço e forma na seleção de argumentos propostos como solução de problemas do cotidiano); dificuldade mediana.",
+   "analise": "**Objetivo:** usar trigonometria (ou semelhança) num triângulo equilátero.\n\n**O que facilita:** o desenho mental é simples.\n\n**O que dificulta:** perceber que o ponto de contato é na lateral do caminhão, não no centro (C).\n\n**Fontes:** há resolução comentada publicada pela Plataforma Assaad (ver recursos), que indica a mesma alternativa do gabarito oficial; a ficha foi resolvida duas vezes, por caminhos diferentes, e as contas dos distratores foram conferidas em Python. Caminho 2, por semelhança: acima do caminhão sobra um triângulo equilátero de base 3 m (metade do lado), com altura 3√3/2; a altura do caminhão é 3√3 − 3√3/2 = 3√3/2.\n\n**Dados do INEP:** H9 (utilizar conhecimentos geométricos de espaço e forma na seleção de argumentos propostos como solução de problemas do cotidiano); dificuldade mediana.",
    "em_sala": "Recorte um triângulo equilátero de papelão e um retângulo de papel (o caminhão). Peça que os alunos encontrem a maior altura possível para larguras diferentes e montem uma tabela.",
    "atualidades": "Túneis, viadutos e pontes têm placas de altura máxima; caminhões que ignoram essa sinalização causam acidentes e interdições frequentes.",
    "recursos": [
@@ -4454,6 +4454,13 @@
   "dica": "\"x em cada 10\" → multiplique por 10 para ter \"em cada 100\": 3 em 10 = 30 em 100 = 30%.",
   "recursos": [
    {
+    "titulo": "Questão 165 do caderno azul do ENEM 2022 PPL (dia 2), resolução comentada (Plataforma Assaad)",
+    "url": "https://plataformaassaad.com.br/questao-165-caderno-azul-do-enem-2022-ppl-dia-2/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Plataforma Assaad"
+   },
+   {
     "titulo": "Porcentagem e desconto: questões do ENEM (Projeto Agatha Edu)",
     "url": "https://projetoagathaedu.com.br/questoes-enem/matematica-3/matematica-financeira/desconto.php",
     "tipo": "comentario",
@@ -4470,7 +4477,7 @@
    }
   ],
   "professor": {
-   "analise": "**Objetivo:** converter uma razão em porcentagem.\n\n**O que facilita:** é uma das conversões mais simples.\n\n**O que dificulta:** quase nada; A e C são erros de casa decimal.\n\n**Fontes:** não localizamos nesta sessão uma resolução publicada desta questão específica; ela foi resolvida duas vezes, por caminhos diferentes, e as contas dos distratores foram conferidas em Python. Caminho 2: numa escola de 1.000 alunos, 300 fazem curso; 300/1.000 = 30%.\n\n**Dados do INEP:** H1 (reconhecer, no contexto social, diferentes significados e representações dos números e operações); fácil.",
+   "analise": "**Objetivo:** converter uma razão em porcentagem.\n\n**O que facilita:** é uma das conversões mais simples.\n\n**O que dificulta:** quase nada; A e C são erros de casa decimal.\n\n**Fontes:** há resolução comentada publicada pela Plataforma Assaad (ver recursos), que indica a mesma alternativa do gabarito oficial; a ficha foi resolvida duas vezes, por caminhos diferentes, e as contas dos distratores foram conferidas em Python. Caminho 2: numa escola de 1.000 alunos, 300 fazem curso; 300/1.000 = 30%.\n\n**Dados do INEP:** H1 (reconhecer, no contexto social, diferentes significados e representações dos números e operações); fácil.",
    "em_sala": "Faça uma pesquisa rápida na turma (quem pratica esporte, quem tem irmãos) e peça que os alunos expressem o resultado como fração, decimal e porcentagem.",
    "atualidades": "Pesquisas educacionais mostram que poucos brasileiros falam inglês com fluência; cursos de idiomas e o ensino na escola pública são temas de políticas educacionais.",
    "recursos": [
@@ -4499,10 +4506,10 @@
   "dica": "Em problemas reais, o domínio é onde a situação **acontece de fato**: do início (x = 0) até o fim (chegada ao chão).",
   "recursos": [
    {
-    "titulo": "Questões do ENEM 2022 PPL resolvidas, lista por questão (Plataforma Assaad)",
-    "url": "https://plataformaassaad.com.br/category/questoes/enem-2022-ppl/",
+    "titulo": "Questão 166 do caderno azul do ENEM 2022 PPL (dia 2), resolução comentada (Plataforma Assaad)",
+    "url": "https://plataformaassaad.com.br/questao-166-caderno-azul-do-enem-2022-ppl-dia-2/",
     "tipo": "comentario",
-    "trecho": "analise",
+    "trecho": "correta",
     "credito": "Plataforma Assaad"
    }
   ],
@@ -4521,7 +4528,7 @@
    }
   ],
   "professor": {
-   "analise": "**Objetivo:** interpretar domínio de função num modelo real.\n\n**O que facilita:** o gráfico mostra início e fim do pulo.\n\n**O que dificulta:** separar o domínio \"matemático\" (ℝ) do domínio \"da situação\"; C atrai quem lembra das duas raízes da parábola. Teve baixo índice de acerto.\n\n**Fontes:** não localizamos nesta sessão uma resolução publicada desta questão específica; ela foi resolvida duas vezes, por caminhos diferentes, e as contas dos distratores foram conferidas em Python. Caminho 2: os pontos do gráfico que representam a pessoa estão entre (0; 0,8) e (x₂; 0); projetando no eixo x, obtém-se [0, x₂].\n\n**Dados do INEP:** H22 (utilizar conhecimentos algébricos/geométricos como recurso para a construção de argumentação); difícil.",
+   "analise": "**Objetivo:** interpretar domínio de função num modelo real.\n\n**O que facilita:** o gráfico mostra início e fim do pulo.\n\n**O que dificulta:** separar o domínio \"matemático\" (ℝ) do domínio \"da situação\"; C atrai quem lembra das duas raízes da parábola. Teve baixo índice de acerto.\n\n**Fontes:** há resolução comentada publicada pela Plataforma Assaad (ver recursos); a ficha foi resolvida duas vezes, por caminhos diferentes, e as contas dos distratores foram conferidas em Python. Caminho 2: os pontos do gráfico que representam a pessoa estão entre (0; 0,8) e (x₂; 0); projetando no eixo x, obtém-se [0, x₂].\n\n**Dados do INEP:** H22 (utilizar conhecimentos algébricos/geométricos como recurso para a construção de argumentação); difícil.",
    "em_sala": "Use o gráfico de um chute de futebol ou lançamento de bola e peça que os alunos digam o domínio e a imagem que fazem sentido. Compare com o domínio da fórmula sem contexto.",
    "atualidades": "Simuladores de física em jogos e animações usam funções quadráticas para trajetórias, mas \"cortam\" o domínio quando o objeto toca o chão, como na questão.",
    "recursos": [
@@ -4550,10 +4557,10 @@
   "dica": "Moda = **o valor** que mais aparece (não quantas vezes aparece). Média ponderada = Σ(valor × frequência) ÷ Σ(frequências).",
   "recursos": [
    {
-    "titulo": "Questões do ENEM 2022 PPL resolvidas, lista por questão (Plataforma Assaad)",
-    "url": "https://plataformaassaad.com.br/category/questoes/enem-2022-ppl/",
+    "titulo": "Questão 167 do caderno azul do ENEM 2022 PPL (dia 2), resolução comentada (Plataforma Assaad)",
+    "url": "https://plataformaassaad.com.br/questao-167-caderno-azul-do-enem-2022-ppl-dia-2/",
     "tipo": "comentario",
-    "trecho": "analise",
+    "trecho": "correta",
     "credito": "Plataforma Assaad"
    }
   ],
@@ -4566,7 +4573,7 @@
    }
   ],
   "professor": {
-   "analise": "**Objetivo:** calcular moda e média a partir de tabela de frequências.\n\n**O que facilita:** os números são pequenos e a média dá exata.\n\n**O que dificulta:** confundir o valor com a frequência (D, E) e esquecer os dias com zero interrupções (B). Contas conferidas em Python.\n\n**Fontes:** não localizamos nesta sessão uma resolução publicada desta questão específica; ela foi resolvida duas vezes, por caminhos diferentes, e as contas dos distratores foram conferidas em Python. Caminho 2: lista os 30 valores (cinco 0, seis 1, seis 2, dez 3, três 4) e soma: 60; 60/30 = 2.\n\n**Dados do INEP:** H27 (calcular medidas de tendência central ou de dispersão de um conjunto de dados); dificuldade mediana.",
+   "analise": "**Objetivo:** calcular moda e média a partir de tabela de frequências.\n\n**O que facilita:** os números são pequenos e a média dá exata.\n\n**O que dificulta:** confundir o valor com a frequência (D, E) e esquecer os dias com zero interrupções (B). Contas conferidas em Python.\n\n**Fontes:** há resolução comentada publicada pela Plataforma Assaad (ver recursos), que indica a mesma alternativa do gabarito oficial; a ficha foi resolvida duas vezes, por caminhos diferentes, e as contas dos distratores foram conferidas em Python. Caminho 2: lista os 30 valores (cinco 0, seis 1, seis 2, dez 3, três 4) e soma: 60; 60/30 = 2.\n\n**Dados do INEP:** H27 (calcular medidas de tendência central ou de dispersão de um conjunto de dados); dificuldade mediana.",
    "em_sala": "Peça que os alunos registrem, por duas semanas, quantas mensagens recebem por hora de aula, montem a tabela de frequências e calculem moda, média e mediana.",
    "atualidades": "As distribuidoras de energia têm metas de duração e frequência de interrupções fixadas pela ANEEL (indicadores DEC e FEC), divulgadas para cada município.",
    "recursos": [
@@ -4595,10 +4602,10 @@
   "dica": "Figuras semelhantes: se o comprimento é multiplicado por k, a **área** é multiplicada por **k²**.",
   "recursos": [
    {
-    "titulo": "Questões do ENEM 2022 PPL resolvidas, lista por questão (Plataforma Assaad)",
-    "url": "https://plataformaassaad.com.br/category/questoes/enem-2022-ppl/",
+    "titulo": "Questão 168 do caderno azul do ENEM 2022 PPL (dia 2), resolução comentada (Plataforma Assaad)",
+    "url": "https://plataformaassaad.com.br/questao-168-caderno-azul-do-enem-2022-ppl-dia-2/",
     "tipo": "comentario",
-    "trecho": "analise",
+    "trecho": "correta",
     "credito": "Plataforma Assaad"
    }
   ],
@@ -4617,7 +4624,7 @@
    }
   ],
   "professor": {
-   "analise": "**Objetivo:** relacionar raios de círculos inscrito e circunscrito e comparar áreas.\n\n**O que facilita:** a figura mostra a diagonal como diâmetro do círculo maior.\n\n**O que dificulta:** lembrar de elevar ao quadrado (A).\n\n**Fontes:** não localizamos nesta sessão uma resolução publicada desta questão específica; ela foi resolvida duas vezes, por caminhos diferentes, e as contas dos distratores foram conferidas em Python. Caminho 2, com números: lado 2 → r = 1 (área π) e R = √2 (área 2π); razão 2.\n\n**Dados do INEP:** H8 (resolver situação-problema que envolva conhecimentos geométricos de espaço e forma); dificuldade mediana.",
+   "analise": "**Objetivo:** relacionar raios de círculos inscrito e circunscrito e comparar áreas.\n\n**O que facilita:** a figura mostra a diagonal como diâmetro do círculo maior.\n\n**O que dificulta:** lembrar de elevar ao quadrado (A).\n\n**Fontes:** há resolução comentada publicada pela Plataforma Assaad (ver recursos), que indica a mesma alternativa do gabarito oficial; a ficha foi resolvida duas vezes, por caminhos diferentes, e as contas dos distratores foram conferidas em Python. Caminho 2, com números: lado 2 → r = 1 (área π) e R = √2 (área 2π); razão 2.\n\n**Dados do INEP:** H8 (resolver situação-problema que envolva conhecimentos geométricos de espaço e forma); dificuldade mediana.",
    "em_sala": "Recorte quadrados e círculos de papel e peça que os alunos verifiquem, pesando ou quadriculando, que o círculo maior tem o dobro da área do menor.",
    "atualidades": "Logotipos com formas geométricas simples são comuns por serem fáceis de reproduzir em qualquer tamanho; designers usam proporções como essa para equilibrar o desenho.",
    "recursos": [
@@ -4646,18 +4653,18 @@
   "dica": "Monte a equação dos volumes (novo = 3 × antigo), simplifique h e isole x. Não esqueça a **raiz**.",
   "recursos": [
    {
+    "titulo": "Questão 169 do caderno azul do ENEM 2022 PPL (dia 2), resolução comentada (Plataforma Assaad)",
+    "url": "https://plataformaassaad.com.br/questao-169-caderno-azul-do-enem-2022-ppl-dia-2/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Plataforma Assaad"
+   },
+   {
     "titulo": "Prismas: questões do ENEM resolvidas (Projeto Agatha Edu)",
     "url": "https://projetoagathaedu.com.br/questoes-enem/resolucao-matematica-2/espacial/prismas.php",
     "tipo": "comentario",
     "trecho": "dica",
     "credito": "Projeto Agatha Edu"
-   },
-   {
-    "titulo": "Questões do ENEM 2022 PPL resolvidas, lista por questão (Plataforma Assaad)",
-    "url": "https://plataformaassaad.com.br/category/questoes/enem-2022-ppl/",
-    "tipo": "comentario",
-    "trecho": "analise",
-    "credito": "Plataforma Assaad"
    }
   ],
   "classificacao": [
@@ -4675,7 +4682,7 @@
    }
   ],
   "professor": {
-   "analise": "**Objetivo:** relacionar dimensões e volume de prismas.\n\n**O que facilita:** a altura aparece dos dois lados e se cancela.\n\n**O que dificulta:** lidar com a fração 4/3 e lembrar da raiz; E atrai quem esquece a nova altura.\n\n**Fontes:** não localizamos nesta sessão uma resolução publicada desta questão específica; ela foi resolvida duas vezes, por caminhos diferentes, e as contas dos distratores foram conferidas em Python. Caminho 2, com números: a = 2 e h = 3 → volume 12; novo volume 36 com altura 4 → base 9 → x = 3 = 3 × 2/2. ✔\n\n**Dados do INEP:** H15 (identificar a relação de dependência entre grandezas); dificuldade mediana.",
+   "analise": "**Objetivo:** relacionar dimensões e volume de prismas.\n\n**O que facilita:** a altura aparece dos dois lados e se cancela.\n\n**O que dificulta:** lidar com a fração 4/3 e lembrar da raiz; E atrai quem esquece a nova altura.\n\n**Fontes:** há resolução comentada publicada pela Plataforma Assaad (ver recursos), que indica a mesma alternativa do gabarito oficial; a ficha foi resolvida duas vezes, por caminhos diferentes, e as contas dos distratores foram conferidas em Python. Caminho 2, com números: a = 2 e h = 3 → volume 12; novo volume 36 com altura 4 → base 9 → x = 3 = 3 × 2/2. ✔\n\n**Dados do INEP:** H15 (identificar a relação de dependência entre grandezas); dificuldade mediana.",
    "em_sala": "Peça que os alunos construam com papel duas caixas (a atual e a nova, com a = 6 cm e h = 9 cm) e confiram com arroz que a nova cabe o triplo.",
    "atualidades": "Indústrias de embalagem buscam formatos que guardem mais com menos material; caixas longa vida e garrafas são redesenhadas para economizar papelão e plástico.",
    "recursos": [
@@ -4704,10 +4711,10 @@
   "dica": "\"Dividir igualmente\" = **média** entre os que **participaram**. Tire da conta quem estava de folga.",
   "recursos": [
    {
-    "titulo": "Questões do ENEM 2022 PPL resolvidas, lista por questão (Plataforma Assaad)",
-    "url": "https://plataformaassaad.com.br/category/questoes/enem-2022-ppl/",
+    "titulo": "Questão 170 do caderno azul do ENEM 2022 PPL (dia 2), resolução comentada (Plataforma Assaad)",
+    "url": "https://plataformaassaad.com.br/questao-170-caderno-azul-do-enem-2022-ppl-dia-2/",
     "tipo": "comentario",
-    "trecho": "analise",
+    "trecho": "correta",
     "credito": "Plataforma Assaad"
    }
   ],
@@ -4726,7 +4733,7 @@
    }
   ],
   "professor": {
-   "analise": "**Objetivo:** calcular uma média excluindo quem não participou.\n\n**O que facilita:** soma simples.\n\n**O que dificulta:** lembrar de excluir os dois de folga (A). B e D são outras medidas de tendência central (moda e mediana), conferidas.\n\n**Fontes:** não localizamos nesta sessão uma resolução publicada desta questão específica; ela foi resolvida duas vezes, por caminhos diferentes, e as contas dos distratores foram conferidas em Python. Caminho 2: desvios em relação a 20 (−3, +4, −3, 0, −4, +7, −2, +1) somam zero, confirmando a média 20.\n\n**Dados do INEP:** H27 (calcular medidas de tendência central ou de dispersão de um conjunto de dados); fácil.",
+   "analise": "**Objetivo:** calcular uma média excluindo quem não participou.\n\n**O que facilita:** soma simples.\n\n**O que dificulta:** lembrar de excluir os dois de folga (A). B e D são outras medidas de tendência central (moda e mediana), conferidas.\n\n**Fontes:** há resolução comentada publicada pela Plataforma Assaad (ver recursos), que indica a mesma alternativa do gabarito oficial; a ficha foi resolvida duas vezes, por caminhos diferentes, e as contas dos distratores foram conferidas em Python. Caminho 2: desvios em relação a 20 (−3, +4, −3, 0, −4, +7, −2, +1) somam zero, confirmando a média 20.\n\n**Dados do INEP:** H27 (calcular medidas de tendência central ou de dispersão de um conjunto de dados); fácil.",
    "em_sala": "Peça que os alunos calculem média, moda e mediana da tabela e discutam qual delas representa a \"divisão justa\" das gorjetas.",
    "atualidades": "A Lei nº 13.419/2017 regulamenta a gorjeta no Brasil e determina que ela pertence aos empregados, com critérios de rateio definidos em acordo ou convenção coletiva.",
    "recursos": [
@@ -4755,18 +4762,18 @@
   "dica": "Desconto de x% → multiplique por **(1 − x/100)**. Teste a fórmula com um número fácil (x = 10).",
   "recursos": [
    {
+    "titulo": "Questão 171 do caderno azul do ENEM 2022 PPL (dia 2), resolução comentada (Plataforma Assaad)",
+    "url": "https://plataformaassaad.com.br/questao-171-caderno-azul-do-enem-2022-ppl-dia-2/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Plataforma Assaad"
+   },
+   {
     "titulo": "Porcentagem e desconto: questões do ENEM (Projeto Agatha Edu)",
     "url": "https://projetoagathaedu.com.br/questoes-enem/matematica-3/matematica-financeira/desconto.php",
     "tipo": "comentario",
     "trecho": "dica",
     "credito": "Projeto Agatha Edu"
-   },
-   {
-    "titulo": "Questões do ENEM 2022 PPL resolvidas, lista por questão (Plataforma Assaad)",
-    "url": "https://plataformaassaad.com.br/category/questoes/enem-2022-ppl/",
-    "tipo": "comentario",
-    "trecho": "analise",
-    "credito": "Plataforma Assaad"
    }
   ],
   "classificacao": [
@@ -4784,7 +4791,7 @@
    }
   ],
   "professor": {
-   "analise": "**Objetivo:** modelar um desconto percentual variável por uma função.\n\n**O que facilita:** dá para testar as alternativas com um valor de x.\n\n**O que dificulta:** o desconto depende da própria quantidade, gerando um termo em x²; A e B são partes da conta. Teve baixo índice de acerto.\n\n**Fontes:** não localizamos nesta sessão uma resolução publicada desta questão específica; ela foi resolvida duas vezes, por caminhos diferentes, e as contas dos distratores foram conferidas em Python. Caminho 2: teste com x = 40: 80 reais com 40% de desconto = 48; só C dá 80 − 1.600/50 = 48.\n\n**Dados do INEP:** H19 (identificar representações algébricas que expressem a relação entre grandezas); difícil.",
+   "analise": "**Objetivo:** modelar um desconto percentual variável por uma função.\n\n**O que facilita:** dá para testar as alternativas com um valor de x.\n\n**O que dificulta:** o desconto depende da própria quantidade, gerando um termo em x²; A e B são partes da conta. Teve baixo índice de acerto.\n\n**Fontes:** há resolução comentada publicada pela Plataforma Assaad (ver recursos); a ficha foi resolvida duas vezes, por caminhos diferentes, e as contas dos distratores foram conferidas em Python. Caminho 2: teste com x = 40: 80 reais com 40% de desconto = 48; só C dá 80 − 1.600/50 = 48.\n\n**Dados do INEP:** H19 (identificar representações algébricas que expressem a relação entre grandezas); difícil.",
    "em_sala": "Peça que os alunos montem uma tabela V(x) para x = 0, 10, 20, 30, 40 e façam o gráfico. Pergunte se, sem o limite de 40, haveria um ponto em que comprar mais bombons ficaria **mais barato** (vértice em x = 50).",
    "atualidades": "Promoções do tipo \"quanto mais leva, maior o desconto\" são comuns no varejo; limites como o de 40 bombons evitam que o preço total comece a cair.",
    "recursos": [
@@ -4813,10 +4820,10 @@
   "dica": "Escala: **mesma unidade** nas duas medidas. Converta metros para centímetros antes de dividir.",
   "recursos": [
    {
-    "titulo": "Questões do ENEM 2022 PPL resolvidas, lista por questão (Plataforma Assaad)",
-    "url": "https://plataformaassaad.com.br/category/questoes/enem-2022-ppl/",
+    "titulo": "Questão 172 do caderno azul do ENEM 2022 PPL (dia 2), resolução comentada (Plataforma Assaad)",
+    "url": "https://plataformaassaad.com.br/questao-172-caderno-azul-do-enem-2022-ppl-dia-2/",
     "tipo": "comentario",
-    "trecho": "analise",
+    "trecho": "correta",
     "credito": "Plataforma Assaad"
    }
   ],
@@ -4835,7 +4842,7 @@
    }
   ],
   "professor": {
-   "analise": "**Objetivo:** calcular escala com conversão de unidades.\n\n**O que facilita:** as duas dimensões dão a mesma razão (confirmação).\n\n**O que dificulta:** a conversão (E) e a forma pouco usual \"150 : 1\" (real : desenho).\n\n**Fontes:** não localizamos nesta sessão uma resolução publicada desta questão específica; ela foi resolvida duas vezes, por caminhos diferentes, e as contas dos distratores foram conferidas em Python. Caminho 2: pela largura, 9 m = 900 cm e 900 ÷ 6 = 150.\n\n**Dados do INEP:** H11 (utilizar a noção de escalas na leitura de representação de situação do cotidiano); dificuldade mediana.",
+   "analise": "**Objetivo:** calcular escala com conversão de unidades.\n\n**O que facilita:** as duas dimensões dão a mesma razão (confirmação).\n\n**O que dificulta:** a conversão (E) e a forma pouco usual \"150 : 1\" (real : desenho).\n\n**Fontes:** há resolução comentada publicada pela Plataforma Assaad (ver recursos), que indica a mesma alternativa do gabarito oficial; a ficha foi resolvida duas vezes, por caminhos diferentes, e as contas dos distratores foram conferidas em Python. Caminho 2: pela largura, 9 m = 900 cm e 900 ÷ 6 = 150.\n\n**Dados do INEP:** H11 (utilizar a noção de escalas na leitura de representação de situação do cotidiano); dificuldade mediana.",
    "em_sala": "Leve a planta de um imóvel (de anúncio) com escala e peça que os alunos meçam um cômodo e calculem o tamanho real. Depois façam a planta da sala de aula em escala 1 : 50.",
    "atualidades": "Aplicativos de mapas mostram uma barra de escala que muda com o zoom; é a mesma ideia de razão entre o desenho e a realidade.",
    "recursos": [
@@ -4864,18 +4871,18 @@
   "dica": "Antes de resolver o sistema inteiro, procure uma **combinação** das equações que dê direto o que se pede.",
   "recursos": [
    {
+    "titulo": "Questão 173 do caderno azul do ENEM 2022 PPL (dia 2), resolução comentada (Plataforma Assaad)",
+    "url": "https://plataformaassaad.com.br/questao-173-caderno-azul-do-enem-2022-ppl-dia-2/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Plataforma Assaad"
+   },
+   {
     "titulo": "Equação do primeiro grau: questões do ENEM resolvidas (Projeto Agatha Edu)",
     "url": "https://projetoagathaedu.com.br/questoes-enem/resolucao-matematica-2/basica/equacao-do-primeiro-grau.php",
     "tipo": "comentario",
     "trecho": "dica",
     "credito": "Projeto Agatha Edu"
-   },
-   {
-    "titulo": "Questões do ENEM 2022 PPL resolvidas, lista por questão (Plataforma Assaad)",
-    "url": "https://plataformaassaad.com.br/category/questoes/enem-2022-ppl/",
-    "tipo": "comentario",
-    "trecho": "analise",
-    "credito": "Plataforma Assaad"
    }
   ],
   "classificacao": [
@@ -4893,7 +4900,7 @@
    }
   ],
   "professor": {
-   "analise": "**Objetivo:** montar e resolver (ou combinar) um sistema linear.\n\n**O que facilita:** a compra de C dá direto a soma r + f + m.\n\n**O que dificulta:** traduzir pagamento e troco em gasto e montar o sistema; D e E saem de combinações erradas dos preços (conferidas).\n\n**Fontes:** não localizamos nesta sessão uma resolução publicada desta questão específica; ela foi resolvida duas vezes, por caminhos diferentes, e as contas dos distratores foram conferidas em Python. Caminho 2: resolvemos o sistema completo (r = 4,20; f = 4,50; m = 3,60) e conferimos as três compras.\n\n**Dados do INEP:** H21 (resolver situação-problema cuja modelagem envolva conhecimentos algébricos); dificuldade mediana.",
+   "analise": "**Objetivo:** montar e resolver (ou combinar) um sistema linear.\n\n**O que facilita:** a compra de C dá direto a soma r + f + m.\n\n**O que dificulta:** traduzir pagamento e troco em gasto e montar o sistema; D e E saem de combinações erradas dos preços (conferidas).\n\n**Fontes:** há resolução comentada publicada pela Plataforma Assaad (ver recursos), que indica a mesma alternativa do gabarito oficial; a ficha foi resolvida duas vezes, por caminhos diferentes, e as contas dos distratores foram conferidas em Python. Caminho 2: resolvemos o sistema completo (r = 4,20; f = 4,50; m = 3,60) e conferimos as três compras.\n\n**Dados do INEP:** H21 (resolver situação-problema cuja modelagem envolva conhecimentos algébricos); dificuldade mediana.",
    "em_sala": "Monte um \"mercadinho\" com três clientes e preços secretos; os alunos devem descobrir os preços a partir dos totais. Mostre que às vezes basta combinar equações, sem resolver tudo.",
    "atualidades": "Aplicativos de divisão de contas entre amigos resolvem problemas parecidos, calculando quanto cada um deve a partir dos gastos totais.",
    "recursos": [
@@ -4922,10 +4929,10 @@
   "dica": "Como todos os setores têm 4 cargos, basta comparar as **somas**: a menor soma tem a menor média.",
   "recursos": [
    {
-    "titulo": "Questões do ENEM 2022 PPL resolvidas, lista por questão (Plataforma Assaad)",
-    "url": "https://plataformaassaad.com.br/category/questoes/enem-2022-ppl/",
+    "titulo": "Questão 174 do caderno azul do ENEM 2022 PPL (dia 2), resolução comentada (Plataforma Assaad)",
+    "url": "https://plataformaassaad.com.br/questao-174-caderno-azul-do-enem-2022-ppl-dia-2/",
     "tipo": "comentario",
-    "trecho": "analise",
+    "trecho": "correta",
     "credito": "Plataforma Assaad"
    }
   ],
@@ -4938,7 +4945,7 @@
    }
   ],
   "professor": {
-   "analise": "**Objetivo:** calcular e comparar médias.\n\n**O que facilita:** somas simples.\n\n**O que dificulta:** valores próximos (1.230, 1.245, 1.250, 1.255) exigem cuidado nas contas; C atrai quem olha o menor salário isolado.\n\n**Fontes:** não localizamos nesta sessão uma resolução publicada desta questão específica; ela foi resolvida duas vezes, por caminhos diferentes, e as contas dos distratores foram conferidas em Python. Caminho 2: compara as somas (4.980; 4.920; 5.700; 5.020; 5.000): a menor é a do II.\n\n**Dados do INEP:** H29 (utilizar conhecimentos de estatística e probabilidade como recurso para a construção de argumentação); fácil.",
+   "analise": "**Objetivo:** calcular e comparar médias.\n\n**O que facilita:** somas simples.\n\n**O que dificulta:** valores próximos (1.230, 1.245, 1.250, 1.255) exigem cuidado nas contas; C atrai quem olha o menor salário isolado.\n\n**Fontes:** há resolução comentada publicada pela Plataforma Assaad (ver recursos), que indica a mesma alternativa do gabarito oficial; a ficha foi resolvida duas vezes, por caminhos diferentes, e as contas dos distratores foram conferidas em Python. Caminho 2: compara as somas (4.980; 4.920; 5.700; 5.020; 5.000): a menor é a do II.\n\n**Dados do INEP:** H29 (utilizar conhecimentos de estatística e probabilidade como recurso para a construção de argumentação); fácil.",
    "em_sala": "Peça que os alunos calculem média e mediana de cada setor e discutam por que o setor III tem média alta mesmo com dois salários baixos (influência do valor extremo de R$ 2.000).",
    "atualidades": "Empresas e órgãos públicos divulgam médias salariais por área; a média pode esconder desigualdades internas, por isso a mediana também é usada.",
    "recursos": [
@@ -4967,17 +4974,17 @@
   "dica": "Bandeira tarifária é um **acréscimo** por kWh: some à tarifa antes de dividir.",
   "recursos": [
    {
+    "titulo": "Questão 175 do caderno azul do ENEM 2022 PPL (dia 2), resolução comentada (Plataforma Assaad)",
+    "url": "https://plataformaassaad.com.br/questao-175-caderno-azul-do-enem-2022-ppl-dia-2/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Plataforma Assaad"
+   },
+   {
     "titulo": "Cartilha do Inmetro sobre lâmpadas LED (PDF)",
     "url": "https://www.gov.br/inmetro/pt-br/centrais-de-conteudo/publicacoes/cartilhas/lampadaled.pdf",
     "tipo": "apostila",
     "trecho": "dica"
-   },
-   {
-    "titulo": "Questões do ENEM 2022 PPL resolvidas, lista por questão (Plataforma Assaad)",
-    "url": "https://plataformaassaad.com.br/category/questoes/enem-2022-ppl/",
-    "tipo": "comentario",
-    "trecho": "analise",
-    "credito": "Plataforma Assaad"
    }
   ],
   "classificacao": [
@@ -4995,7 +5002,7 @@
    }
   ],
   "professor": {
-   "analise": "**Objetivo:** usar a relação conta = consumo × tarifa.\n\n**O que facilita:** a divisão dá exata (240).\n\n**O que dificulta:** lembrar de somar a bandeira (C) e não subtrair (B); A e E não têm origem clara.\n\n**Fontes:** não localizamos nesta sessão uma resolução publicada desta questão específica; ela foi resolvida duas vezes, por caminhos diferentes, e as contas dos distratores foram conferidas em Python. Caminho 2: 240 kWh × R$ 0,58 = R$ 139,20, mais 240 × R$ 0,045 = R$ 10,80; total R$ 150,00.\n\n**Dados do INEP:** H5 (avaliar propostas de intervenção na realidade utilizando conhecimentos numéricos); dificuldade mediana.",
+   "analise": "**Objetivo:** usar a relação conta = consumo × tarifa.\n\n**O que facilita:** a divisão dá exata (240).\n\n**O que dificulta:** lembrar de somar a bandeira (C) e não subtrair (B); A e E não têm origem clara.\n\n**Fontes:** há resolução comentada publicada pela Plataforma Assaad (ver recursos), que indica a mesma alternativa do gabarito oficial; a ficha foi resolvida duas vezes, por caminhos diferentes, e as contas dos distratores foram conferidas em Python. Caminho 2: 240 kWh × R$ 0,58 = R$ 139,20, mais 240 × R$ 0,045 = R$ 10,80; total R$ 150,00.\n\n**Dados do INEP:** H5 (avaliar propostas de intervenção na realidade utilizando conhecimentos numéricos); dificuldade mediana.",
    "em_sala": "Peça que os alunos procurem a etiqueta do Procel de um ar-condicionado (consumo mensal em kWh) e calculem o custo com a tarifa da conta de casa.",
    "atualidades": "Aparelhos com tecnologia inverter consomem menos energia; o selo Procel ajuda o consumidor a comparar modelos antes da compra.",
    "recursos": [
@@ -5024,10 +5031,10 @@
   "dica": "Reduzir a média em 1 hora numa semana de 7 dias = reduzir **7 horas** no total.",
   "recursos": [
    {
-    "titulo": "Questões do ENEM 2022 PPL resolvidas, lista por questão (Plataforma Assaad)",
-    "url": "https://plataformaassaad.com.br/category/questoes/enem-2022-ppl/",
+    "titulo": "Questão 176 do caderno azul do ENEM 2022 PPL (dia 2), resolução comentada (Plataforma Assaad)",
+    "url": "https://plataformaassaad.com.br/questao-176-caderno-azul-do-enem-2022-ppl-dia-2/",
     "tipo": "comentario",
-    "trecho": "analise",
+    "trecho": "correta",
     "credito": "Plataforma Assaad"
    }
   ],
@@ -5046,7 +5053,7 @@
    }
   ],
   "professor": {
-   "analise": "**Objetivo:** usar a relação entre média e soma para encontrar um valor desconhecido.\n\n**O que facilita:** a média inicial é exata (6).\n\n**O que dificulta:** perceber que 1 hora a menos na média significa 7 horas a menos no total (E atrai quem reduz só 1 hora no sábado). D não tem origem clara.\n\n**Fontes:** não localizamos nesta sessão uma resolução publicada desta questão específica; ela foi resolvida duas vezes, por caminhos diferentes, e as contas dos distratores foram conferidas em Python. Caminho 2: o sábado precisa cair 7 horas (12 − 7 = 5).\n\n**Dados do INEP:** H30 (avaliar propostas de intervenção na realidade utilizando conhecimentos de estatística e probabilidade); dificuldade mediana.",
+   "analise": "**Objetivo:** usar a relação entre média e soma para encontrar um valor desconhecido.\n\n**O que facilita:** a média inicial é exata (6).\n\n**O que dificulta:** perceber que 1 hora a menos na média significa 7 horas a menos no total (E atrai quem reduz só 1 hora no sábado). D não tem origem clara.\n\n**Fontes:** há resolução comentada publicada pela Plataforma Assaad (ver recursos), que indica a mesma alternativa do gabarito oficial; a ficha foi resolvida duas vezes, por caminhos diferentes, e as contas dos distratores foram conferidas em Python. Caminho 2: o sábado precisa cair 7 horas (12 − 7 = 5).\n\n**Dados do INEP:** H30 (avaliar propostas de intervenção na realidade utilizando conhecimentos de estatística e probabilidade); dificuldade mediana.",
    "em_sala": "Peça que os alunos registrem o próprio tempo de tela por uma semana (o celular mostra) e calculem quanto teriam de reduzir num dia para baixar a média em meia hora.",
    "atualidades": "Sociedades de pediatria recomendam limitar o tempo de tela de crianças e adolescentes e evitar telas antes de dormir; o tema aparece com frequência em campanhas de saúde.",
    "recursos": [
@@ -5075,10 +5082,10 @@
   "dica": "Relógio **atrasado** marca hora **anterior** à certa: subtraia o atraso.",
   "recursos": [
    {
-    "titulo": "Questões do ENEM 2022 PPL resolvidas, lista por questão (Plataforma Assaad)",
-    "url": "https://plataformaassaad.com.br/category/questoes/enem-2022-ppl/",
+    "titulo": "Questão 177 do caderno azul do ENEM 2022 PPL (dia 2), resolução comentada (Plataforma Assaad)",
+    "url": "https://plataformaassaad.com.br/questao-177-caderno-azul-do-enem-2022-ppl-dia-2/",
     "tipo": "comentario",
-    "trecho": "analise",
+    "trecho": "correta",
     "credito": "Plataforma Assaad"
    }
   ],
@@ -5097,7 +5104,7 @@
    }
   ],
   "professor": {
-   "analise": "**Objetivo:** aplicar proporcionalidade direta e operar com horas.\n\n**O que facilita:** 90 é múltiplo de 15.\n\n**O que dificulta:** só o sinal (atrasar = marcar menos, E) e o fator 2 (B).\n\n**Fontes:** não localizamos nesta sessão uma resolução publicada desta questão específica; ela foi resolvida duas vezes, por caminhos diferentes, e as contas dos distratores foram conferidas em Python. Caminho 2: atraso diário de 2/15 min; em 90 dias, 90 × 2/15 = 12 min.\n\n**Dados do INEP:** H16 (resolver situação-problema que envolva a variação de grandezas, direta ou inversamente proporcionais); fácil.",
+   "analise": "**Objetivo:** aplicar proporcionalidade direta e operar com horas.\n\n**O que facilita:** 90 é múltiplo de 15.\n\n**O que dificulta:** só o sinal (atrasar = marcar menos, E) e o fator 2 (B).\n\n**Fontes:** há resolução comentada publicada pela Plataforma Assaad (ver recursos), que indica a mesma alternativa do gabarito oficial; a ficha foi resolvida duas vezes, por caminhos diferentes, e as contas dos distratores foram conferidas em Python. Caminho 2: atraso diário de 2/15 min; em 90 dias, 90 × 2/15 = 12 min.\n\n**Dados do INEP:** H16 (resolver situação-problema que envolva a variação de grandezas, direta ou inversamente proporcionais); fácil.",
    "em_sala": "Peça que os alunos comparem o relógio de um aparelho sem internet com a hora oficial (site do Observatório Nacional) ao longo de uma semana e estimem o atraso mensal.",
    "atualidades": "Celulares acertam a hora automaticamente pela rede; a hora oficial do Brasil é mantida pelo Observatório Nacional com relógios atômicos.",
    "recursos": [
@@ -5126,10 +5133,10 @@
   "dica": "Cuidado com o que se pede: **aumento** = base nova − base antiga.",
   "recursos": [
    {
-    "titulo": "Questões do ENEM 2022 PPL resolvidas, lista por questão (Plataforma Assaad)",
-    "url": "https://plataformaassaad.com.br/category/questoes/enem-2022-ppl/",
+    "titulo": "Questão 178 do caderno azul do ENEM 2022 PPL (dia 2), resolução comentada (Plataforma Assaad)",
+    "url": "https://plataformaassaad.com.br/questao-178-caderno-azul-do-enem-2022-ppl-dia-2/",
     "tipo": "comentario",
-    "trecho": "analise",
+    "trecho": "correta",
     "credito": "Plataforma Assaad"
    }
   ],
@@ -5148,7 +5155,7 @@
    }
   ],
   "professor": {
-   "analise": "**Objetivo:** usar a área do trapézio de trás para frente.\n\n**O que facilita:** os números dão contas exatas.\n\n**O que dificulta:** várias etapas e a armadilha de responder a nova base (D). A, C e E não têm origem clara.\n\n**Fontes:** não localizamos nesta sessão uma resolução publicada desta questão específica; ela foi resolvida duas vezes, por caminhos diferentes, e as contas dos distratores foram conferidas em Python. Caminho 2: o acréscimo de área (240 m²) é um trapézio-diferença; como a altura é a mesma, Δb·20/2 = 240 → Δb = 24 m.\n\n**Dados do INEP:** H14 (avaliar proposta de intervenção na realidade utilizando conhecimentos geométricos relacionados a grandezas e medidas); difícil.",
+   "analise": "**Objetivo:** usar a área do trapézio de trás para frente.\n\n**O que facilita:** os números dão contas exatas.\n\n**O que dificulta:** várias etapas e a armadilha de responder a nova base (D). A, C e E não têm origem clara.\n\n**Fontes:** há resolução comentada publicada pela Plataforma Assaad (ver recursos); a ficha foi resolvida duas vezes, por caminhos diferentes, e as contas dos distratores foram conferidas em Python. Caminho 2: o acréscimo de área (240 m²) é um trapézio-diferença; como a altura é a mesma, Δb·20/2 = 240 → Δb = 24 m.\n\n**Dados do INEP:** H14 (avaliar proposta de intervenção na realidade utilizando conhecimentos geométricos relacionados a grandezas e medidas); difícil.",
    "em_sala": "Peça que os alunos desenhem o trapézio antes e depois em papel quadriculado (1 quadradinho = 5 m) e confiram as áreas contando quadradinhos.",
    "atualidades": "A carcinicultura (criação de camarão) é forte no litoral do Nordeste; a densidade de animais por área afeta a qualidade da água e o risco de doenças, por isso os produtores seguem padrões como o da questão.",
    "recursos": [
@@ -5182,10 +5189,10 @@
   "dica": "Primeiro **elimine** quem não atende à exigência técnica (vazão); só depois compare preços.",
   "recursos": [
    {
-    "titulo": "Questões do ENEM 2022 PPL resolvidas, lista por questão (Plataforma Assaad)",
-    "url": "https://plataformaassaad.com.br/category/questoes/enem-2022-ppl/",
+    "titulo": "Questão 179 do caderno azul do ENEM 2022 PPL (dia 2), resolução comentada (Plataforma Assaad)",
+    "url": "https://plataformaassaad.com.br/questao-179-caderno-azul-do-enem-2022-ppl-dia-2/",
     "tipo": "comentario",
-    "trecho": "analise",
+    "trecho": "correta",
     "credito": "Plataforma Assaad"
    }
   ],
@@ -5204,7 +5211,7 @@
    }
   ],
   "professor": {
-   "analise": "**Objetivo:** aplicar dois critérios em ordem (vazão mínima, depois custo).\n\n**O que facilita:** a tabela está organizada.\n\n**O que dificulta:** B e C são os mais baratos de suas linhas e atraem quem olha só o preço.\n\n**Fontes:** não localizamos nesta sessão uma resolução publicada desta questão específica; ela foi resolvida duas vezes, por caminhos diferentes, e as contas dos distratores foram conferidas em Python. Caminho 2: ordenamos todos os tubos por custo (0,30; 0,35; 0,50; 0,65; 0,80; 1,05; 1,10; 1,15...) e pegamos o primeiro com vazão ≥ 1,2 L/s: o PVC roscável de 25 mm.\n\n**Dados do INEP:** H26 (analisar informações expressas em gráficos ou tabelas como recurso para a construção de argumentos); facílima.",
+   "analise": "**Objetivo:** aplicar dois critérios em ordem (vazão mínima, depois custo).\n\n**O que facilita:** a tabela está organizada.\n\n**O que dificulta:** B e C são os mais baratos de suas linhas e atraem quem olha só o preço.\n\n**Fontes:** há resolução comentada publicada pela Plataforma Assaad (ver recursos), que indica a mesma alternativa do gabarito oficial; a ficha foi resolvida duas vezes, por caminhos diferentes, e as contas dos distratores foram conferidas em Python. Caminho 2: ordenamos todos os tubos por custo (0,30; 0,35; 0,50; 0,65; 0,80; 1,05; 1,10; 1,15...) e pegamos o primeiro com vazão ≥ 1,2 L/s: o PVC roscável de 25 mm.\n\n**Dados do INEP:** H26 (analisar informações expressas em gráficos ou tabelas como recurso para a construção de argumentos); facílima.",
    "em_sala": "Peça que os alunos simulem a compra de 30 m de tubo para cada opção válida e calculem a economia da melhor escolha.",
    "atualidades": "Em obras, o tipo de tubo depende do uso (água fria, quente, esgoto); tubos PEX e de polipropileno são comuns em água quente, por suportarem temperaturas maiores.",
    "recursos": [
@@ -5233,10 +5240,10 @@
   "dica": "Dobrar a área multiplica o raio por **√2**, não por 2. Depois desconte o que já existe (cabo de 5 m e lâmina de 1 m).",
   "recursos": [
    {
-    "titulo": "Questões do ENEM 2022 PPL resolvidas, lista por questão (Plataforma Assaad)",
-    "url": "https://plataformaassaad.com.br/category/questoes/enem-2022-ppl/",
+    "titulo": "Questão 180 do caderno azul do ENEM 2022 PPL (dia 2), resolução comentada (Plataforma Assaad)",
+    "url": "https://plataformaassaad.com.br/questao-180-caderno-azul-do-enem-2022-ppl-dia-2/",
     "tipo": "comentario",
-    "trecho": "analise",
+    "trecho": "correta",
     "credito": "Plataforma Assaad"
    }
   ],
@@ -5255,7 +5262,7 @@
    }
   ],
   "professor": {
-   "analise": "**Objetivo:** relacionar área e raio do círculo (razão de áreas = quadrado da razão dos raios).\n\n**O que facilita:** a figura mostra cabo e lâmina.\n\n**O que dificulta:** a ideia de que dobrar a área não dobra o raio (A, C) e lembrar de descontar a lâmina e o cabo atual (B).\n\n**Fontes:** não localizamos nesta sessão uma resolução publicada desta questão específica; ela foi resolvida duas vezes, por caminhos diferentes, e as contas dos distratores foram conferidas em Python. Caminho 2: área atual 36π ≈ 113 m²; dobro ≈ 226 m²; R = √(226/π) ≈ 8,49 m; extensor ≈ 8,49 − 6 ≈ 2,5 m.\n\n**Dados do INEP:** H14 (avaliar proposta de intervenção na realidade utilizando conhecimentos geométricos relacionados a grandezas e medidas); difícil.",
+   "analise": "**Objetivo:** relacionar área e raio do círculo (razão de áreas = quadrado da razão dos raios).\n\n**O que facilita:** a figura mostra cabo e lâmina.\n\n**O que dificulta:** a ideia de que dobrar a área não dobra o raio (A, C) e lembrar de descontar a lâmina e o cabo atual (B).\n\n**Fontes:** há resolução comentada publicada pela Plataforma Assaad (ver recursos); a ficha foi resolvida duas vezes, por caminhos diferentes, e as contas dos distratores foram conferidas em Python. Caminho 2: área atual 36π ≈ 113 m²; dobro ≈ 226 m²; R = √(226/π) ≈ 8,49 m; extensor ≈ 8,49 − 6 ≈ 2,5 m.\n\n**Dados do INEP:** H14 (avaliar proposta de intervenção na realidade utilizando conhecimentos geométricos relacionados a grandezas e medidas); difícil.",
    "em_sala": "Com barbante e giz no pátio, desenhe um círculo de raio 1 m e outro de raio 1,41 m. Peça que os alunos estimem quantas folhas de jornal cabem em cada um e confiram que a área dobrou.",
    "atualidades": "Cortadores de grama elétricos com fio são comuns em jardins pequenos; modelos a bateria eliminam o problema do alcance do cabo.",
    "recursos": [
