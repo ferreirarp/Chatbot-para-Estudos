@@ -2052,5 +2052,730 @@
    "https://descomplica.com.br/gabarito-enem/questoes/2020/segundo-dia/quantidade-equivalente-de-etanol-economizada-em-quilograma/",
    "https://angloresolve.plurall.net/hotsite/anglo_answer/answered_questions/7027945/0/0/0/resolucao.pdf"
   ]
+ },
+ "121": {
+  "enunciado": "No experimento clássico de **Engelmann**, uma alga verde filamentosa foi iluminada por um **microespectro** (luz decomposta em cores) num recipiente com **bactérias aeróbias** (que precisam de oxigênio). O esquema mostra o grande acúmulo de bactérias na região do **vermelho**, um acúmulo menor na região do azul ao violeta e quase nenhuma bactéria no verde e no amarelo.\n\nA pergunta: em que faixa a alga tem maior taxa de fotossíntese?",
+  "correta": "A fotossíntese libera **oxigênio**. As bactérias aeróbias se concentram onde há mais oxigênio, então funcionam como \"indicadoras\" de onde a alga faz mais fotossíntese.\n\nO maior acúmulo está na faixa do **vermelho**. Isso combina com a absorção da **clorofila**, que é máxima no vermelho e no azul-violeta e mínima no verde (por isso a planta parece verde: ela reflete essa cor).\n\nResposta **E**.",
+  "distratores": {
+   "A": "No anil há algum acúmulo de bactérias (a clorofila também absorve azul-violeta), mas bem menor que no vermelho.",
+   "B": "O verde é a faixa **menos absorvida** pela clorofila; ela é refletida. Quase não há bactérias ali.",
+   "C": "No violeta há acúmulo secundário, menor que o do vermelho.",
+   "D": "No amarelo a absorção da clorofila é baixa, e o esquema mostra poucas bactérias."
+  },
+  "dica": "Bactérias aeróbias = \"detectores de oxigênio\". Onde há mais bactérias, há mais O₂, logo mais fotossíntese. Clorofila absorve vermelho e azul; reflete verde.",
+  "recursos": [
+   {
+    "titulo": "Questão 121 da prova azul do 2º dia do ENEM 2020 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2020/segundo-dia/considerando-figura-faixa-microespectro-em-que-alga/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   },
+   {
+    "titulo": "Resolução comentada do ENEM 2020, 2º dia, caderno azul (Anglo Resolve)",
+    "url": "https://angloresolve.plurall.net/hotsite/anglo_answer/answered_questions/7027945/0/0/0/resolucao.pdf",
+    "tipo": "comentario",
+    "trecho": "analise",
+    "credito": "Anglo Resolve"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Moléculas, células e tecidos",
+    "topico": "Metabolismo energético: fotossíntese e respiração",
+    "subtopico": "Espectro de ação da fotossíntese (experimento de Engelmann)"
+   },
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Origem e evolução da vida",
+    "topico": "A biologia como ciência: história, métodos, técnicas e experimentação",
+    "subtopico": "Uso de bactérias aeróbias como indicadoras de O₂"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** interpretar um experimento clássico e relacioná-lo à absorção da clorofila.\n\n**O que facilita:** o esquema mostra claramente o maior acúmulo no vermelho.\n\n**O que dificulta:** o aluno precisa entender por que as bactérias se acumulam (O₂); quem acha que \"a planta usa a luz verde por ser verde\" marca B.\n\n**Dados do INEP:** H29 (interpretar experimentos ou técnicas que utilizam seres vivos, analisando implicações para o ambiente, a saúde, a produção de alimentos, matérias-primas ou produtos industriais); mediana.",
+   "em_sala": "Mostre o espectro de absorção da clorofila a e b ao lado do esquema de Engelmann. Se houver tempo, faça a cromatografia em papel do extrato de espinafre para separar os pigmentos.",
+   "atualidades": "Estufas e fazendas verticais usam LEDs vermelhos e azuis (a luz \"rosa\" das estufas) justamente porque são as faixas mais aproveitadas na fotossíntese, economizando energia.",
+   "recursos": [
+    {
+     "titulo": "Questão 121 da prova azul do 2º dia do ENEM 2020 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2020/segundo-dia/considerando-figura-faixa-microespectro-em-que-alga/",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Resolução comentada do ENEM 2020, 2º dia, caderno azul (Anglo Resolve)",
+     "url": "https://angloresolve.plurall.net/hotsite/anglo_answer/answered_questions/7027945/0/0/0/resolucao.pdf",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2020/segundo-dia/considerando-figura-faixa-microespectro-em-que-alga/",
+   "https://angloresolve.plurall.net/hotsite/anglo_answer/answered_questions/7027945/0/0/0/resolucao.pdf"
+  ]
+ },
+ "122": {
+  "enunciado": "No exame de fezes pelo método de **centrífugo-flutuação**, usa-se uma solução de densidade **1,15 g/mL**: os ovos que **flutuam** são detectados. Densidades dos ovos (g/mL): *Ancylostoma* 1,06; *Ascaris lumbricoides* 1,11; *Ascaris suum* 1,13; *Schistosoma mansoni* 1,18; *Taenia saginata* 1,30.\n\nA pergunta: ovos de quais parasitos podem ser detectados?",
+  "correta": "Um objeto **flutua** num líquido quando sua densidade é **menor** que a do líquido.\n\nMenores que 1,15: *Ancylostoma* (1,06), *A. lumbricoides* (1,11) e *A. suum* (1,13).\n\nMaiores (afundam, não são detectados): *S. mansoni* (1,18) e *T. saginata* (1,30).\n\nResposta **C**.",
+  "distratores": {
+   "A": "Inclui *S. mansoni*, cujo ovo (1,18) é mais denso que a solução e afunda.",
+   "B": "Inclui *S. mansoni* e *T. saginata*, os dois mais densos; seria a lista dos que **afundam**, com *Ancylostoma* misturado.",
+   "D": "*T. saginata* e *S. mansoni* afundam; só *A. lumbricoides* flutuaria.",
+   "E": "*T. saginata* (1,30) é o ovo mais denso da tabela e afunda."
+  },
+  "dica": "Flutua quem tem densidade **menor** que a do líquido. Compare cada valor com 1,15.",
+  "recursos": [
+   {
+    "titulo": "Questão 122 da prova azul do 2º dia do ENEM 2020 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2020/segundo-dia/considerando-se-densidade-dos-ovos-e-da-solucao-ovos-de-quais-parasitos-podem-ser-detectados-por/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   },
+   {
+    "titulo": "Resolução comentada do ENEM 2020, 2º dia, caderno azul (Anglo Resolve)",
+    "url": "https://angloresolve.plurall.net/hotsite/anglo_answer/answered_questions/7027945/0/0/0/resolucao.pdf",
+    "tipo": "comentario",
+    "trecho": "analise",
+    "credito": "Anglo Resolve"
+   },
+   {
+    "titulo": "Infecções por ancilostomídeos (amarelão)",
+    "url": "https://pt.wikipedia.org/wiki/Infe%C3%A7%C3%B5es_por_ancilostom%C3%ADdeos",
+    "tipo": "wikipedia",
+    "trecho": "dica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Física",
+    "conteudo": "O movimento, o equilíbrio e a descoberta de leis físicas",
+    "topico": "Princípios de Pascal, Arquimedes e Stevin: condições de flutuação, relação entre diferença de nível e pressão hidrostática",
+    "subtopico": "Flutuação de ovos de parasitos conforme a densidade"
+   },
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Qualidade de vida das populações humanas",
+    "topico": "Principais doenças que afetam a população brasileira: caracterização, prevenção e profilaxia",
+    "subtopico": "Diagnóstico de verminoses pelo exame de fezes"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** aplicar a condição de flutuação a um método diagnóstico.\n\n**O que facilita:** a comparação é direta com a tabela.\n\n**O que dificulta:** quase nada; o aluno precisa lembrar que flutua o menos denso.\n\n**Dados do INEP:** H15 (interpretar modelos e experimentos para explicar fenômenos ou processos biológicos em qualquer nível de organização dos sistemas biológicos); fácil.",
+   "em_sala": "Faça a coluna de densidades com ovo cru em água e em água com sal (o ovo passa a flutuar). Depois discuta como o laboratório escolhe a densidade da solução para \"pescar\" os ovos desejados.",
+   "atualidades": "Verminoses como ascaridíase e ancilostomíase ainda afetam milhões de brasileiros, sobretudo onde falta saneamento; o tema aparece nas campanhas de desverminação escolar.",
+   "recursos": [
+    {
+     "titulo": "Questão 122 da prova azul do 2º dia do ENEM 2020 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2020/segundo-dia/considerando-se-densidade-dos-ovos-e-da-solucao-ovos-de-quais-parasitos-podem-ser-detectados-por/",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Resolução comentada do ENEM 2020, 2º dia, caderno azul (Anglo Resolve)",
+     "url": "https://angloresolve.plurall.net/hotsite/anglo_answer/answered_questions/7027945/0/0/0/resolucao.pdf",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Infecções por ancilostomídeos (amarelão)",
+     "url": "https://pt.wikipedia.org/wiki/Infe%C3%A7%C3%B5es_por_ancilostom%C3%ADdeos",
+     "tipo": "wikipedia"
+    },
+    {
+     "titulo": "Esquistossomose",
+     "url": "https://pt.wikipedia.org/wiki/Esquistossomose",
+     "tipo": "wikipedia"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2020/segundo-dia/considerando-se-densidade-dos-ovos-e-da-solucao-ovos-de-quais-parasitos-podem-ser-detectados-por/",
+   "https://angloresolve.plurall.net/hotsite/anglo_answer/answered_questions/7027945/0/0/0/resolucao.pdf"
+  ]
+ },
+ "123": {
+  "enunciado": "Um técnico precisa tratar um resíduo que é uma **mistura de acetato de etila e água**, recuperando o acetato. Dados do acetato de etila: **baixa solubilidade em água**; densidade 0,9 g/cm³; fusão a −83 °C; pressão de vapor maior que a da água.\n\nA pergunta: o que o técnico deve fazer?",
+  "correta": "Como o acetato de etila é **pouco solúvel** em água, a mistura é **heterogênea**: forma **duas fases líquidas**. Como sua densidade (0,9) é menor que a da água (1,0), ele fica **por cima**.\n\nDois líquidos imiscíveis se separam por **decantação** num **funil de separação** (funil de bromo): abre-se a torneira, escoa a água (embaixo) e o acetato fica no funil.\n\nResposta **E**.",
+  "distratores": {
+   "A": "Evaporar o acetato o faria se perder para o ar (e parte da água também evaporaria). O objetivo é **recuperar** o acetato.",
+   "B": "Filtração separa **sólido** de líquido; os dois componentes são líquidos e passariam juntos pelo papel.",
+   "C": "A destilação simples é usada para separar um sólido dissolvido de um líquido; para dois líquidos que já estão em fases separadas, a decantação é mais simples e gasta menos energia.",
+   "D": "A centrifugação acelera a separação das fases, mas sozinha não \"remove\" o acetato; depois ainda seria preciso separar as camadas."
+  },
+  "dica": "Líquidos que **não se misturam** (duas fases) → **funil de separação** (decantação).",
+  "recursos": [
+   {
+    "titulo": "Questão 123 da prova azul do 2º dia do ENEM 2020 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2020/segundo-dia/fim-de-tratar-o-residuo-recuperando-o-acetato-de-etila-o-tecnico-deve/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   },
+   {
+    "titulo": "Resolução comentada do ENEM 2020, 2º dia, caderno azul (Anglo Resolve)",
+    "url": "https://angloresolve.plurall.net/hotsite/anglo_answer/answered_questions/7027945/0/0/0/resolucao.pdf",
+    "tipo": "comentario",
+    "trecho": "analise",
+    "credito": "Anglo Resolve"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Química",
+    "conteudo": "Materiais, suas propriedades e usos",
+    "topico": "Misturas: tipos e métodos de separação",
+    "subtopico": "Decantação em funil de separação de líquidos imiscíveis"
+   },
+   {
+    "disciplina": "Química",
+    "conteudo": "Água",
+    "topico": "Solubilidade",
+    "subtopico": "Baixa solubilidade do acetato de etila em água"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** escolher o método de separação adequado a partir de propriedades.\n\n**O que facilita:** \"baixa solubilidade\" indica mistura heterogênea.\n\n**O que dificulta:** os dados de pressão de vapor e ponto de fusão distraem e levam à destilação (C) ou à evaporação (A). Foi uma das questões mais difíceis de Química desta prova pelos dados do INEP.\n\n**Dados do INEP:** H19 (avaliar métodos, processos ou procedimentos das ciências naturais que contribuam para diagnosticar ou solucionar problemas de ordem social, econômica ou ambiental); dificílima.",
+   "em_sala": "Mostre água e óleo num funil de separação (ou numa garrafa PET invertida com tampa) e escoe a fase de baixo. Peça que os alunos classifiquem cada dado do enunciado como relevante ou não para a escolha do método.",
+   "atualidades": "O acetato de etila é solvente de removedores de esmalte, tintas e colas; a gestão de resíduos de laboratório e de indústria (recuperar em vez de descartar) é exigida pela legislação ambiental.",
+   "recursos": [
+    {
+     "titulo": "Questão 123 da prova azul do 2º dia do ENEM 2020 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2020/segundo-dia/fim-de-tratar-o-residuo-recuperando-o-acetato-de-etila-o-tecnico-deve/",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Resolução comentada do ENEM 2020, 2º dia, caderno azul (Anglo Resolve)",
+     "url": "https://angloresolve.plurall.net/hotsite/anglo_answer/answered_questions/7027945/0/0/0/resolucao.pdf",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2020/segundo-dia/fim-de-tratar-o-residuo-recuperando-o-acetato-de-etila-o-tecnico-deve/",
+   "https://angloresolve.plurall.net/hotsite/anglo_answer/answered_questions/7027945/0/0/0/resolucao.pdf"
+  ]
+ },
+ "124": {
+  "enunciado": "Em 2011, uma falha de perfuração causou **derramamento de petróleo** na Bacia de Campos (RJ).\n\nA pergunta: por que os componentes do petróleo causam impactos no ambiente marinho?",
+  "correta": "O petróleo é formado principalmente por **hidrocarbonetos**, substâncias **apolares**, que **não se misturam com a água** (hidrofóbicas), e **menos densas** que ela.\n\nPor isso o óleo forma uma **película na superfície** do mar, que **bloqueia as trocas gasosas** (entrada de O₂ e saída de CO₂) entre a água e o ar e também reduz a entrada de luz para as algas.\n\nResposta **D**.",
+  "distratores": {
+   "A": "Os hidrocarbonetos praticamente **não reagem** com a água do mar; o impacto principal vem da camada física de óleo, não de produtos de reação.",
+   "B": "Acidificação que dissolve conchas e mata corais é efeito do excesso de **CO₂** dissolvido, não do petróleo derramado.",
+   "C": "Os componentes do petróleo **não se dissolvem** na água (são apolares); ficam por cima, formando a mancha.",
+   "E": "O petróleo tem muitos componentes de **cadeia longa**, pouco voláteis; a contaminação principal é da água e das praias, não da atmosfera."
+  },
+  "dica": "Petróleo: apolar (não mistura com a água) e menos denso (flutua) → película que impede trocas gasosas e passagem de luz.",
+  "recursos": [
+   {
+    "titulo": "Questão 124 da prova azul do 2º dia do ENEM 2020 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2020/segundo-dia/os-impactos-decorrentes-desse-derramamento-ocorrem-porque-os-componentes-petroleo/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   },
+   {
+    "titulo": "Resolução comentada do ENEM 2020, 2º dia, caderno azul (Anglo Resolve)",
+    "url": "https://angloresolve.plurall.net/hotsite/anglo_answer/answered_questions/7027945/0/0/0/resolucao.pdf",
+    "tipo": "comentario",
+    "trecho": "analise",
+    "credito": "Anglo Resolve"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Química",
+    "conteudo": "Materiais, suas propriedades e usos",
+    "topico": "Polaridade de moléculas",
+    "subtopico": "Hidrocarbonetos apolares e imiscíveis em água"
+   },
+   {
+    "disciplina": "Química",
+    "conteudo": "Relações da Química com as Tecnologias, a Sociedade e o Meio Ambiente",
+    "topico": "Contaminação e proteção do ambiente",
+    "subtopico": "Derramamento de petróleo e bloqueio das trocas gasosas"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** relacionar propriedades do petróleo (polaridade, densidade) com o impacto ambiental.\n\n**O que facilita:** a ideia da \"mancha de óleo\" é conhecida.\n\n**O que dificulta:** A e C usam termos químicos que parecem técnicos; B confunde com a acidificação por CO₂.\n\n**Dados do INEP:** H12 (avaliar impactos em ambientes naturais decorrentes de atividades sociais ou econômicas); fácil.",
+   "em_sala": "Coloque óleo de cozinha num recipiente com água e uma planta aquática ou uma pena; observe a película e o efeito na pena. Discuta métodos de contenção (boias, dispersantes, absorventes).",
+   "atualidades": "O vazamento de óleo que atingiu o litoral do Nordeste em 2019 e os debates sobre exploração na Foz do Amazonas mantêm o tema na pauta ambiental brasileira.",
+   "recursos": [
+    {
+     "titulo": "Questão 124 da prova azul do 2º dia do ENEM 2020 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2020/segundo-dia/os-impactos-decorrentes-desse-derramamento-ocorrem-porque-os-componentes-petroleo/",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Resolução comentada do ENEM 2020, 2º dia, caderno azul (Anglo Resolve)",
+     "url": "https://angloresolve.plurall.net/hotsite/anglo_answer/answered_questions/7027945/0/0/0/resolucao.pdf",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2020/segundo-dia/os-impactos-decorrentes-desse-derramamento-ocorrem-porque-os-componentes-petroleo/",
+   "https://angloresolve.plurall.net/hotsite/anglo_answer/answered_questions/7027945/0/0/0/resolucao.pdf"
+  ]
+ },
+ "125": {
+  "enunciado": "Uma população está em **equilíbrio de Hardy-Weinberg** para o sistema ABO: **25%** são do grupo **O** e **16%** são do grupo **A homozigoto** (IᴬIᴬ). Frequências alélicas: p (Iᴬ), q (Iᴮ) e r (i). A tabela dá: A = p² + 2pr; B = q² + 2qr; AB = 2pq; O = r².\n\nA pergunta: qual porcentagem da população são **doadores compatíveis para alguém do grupo B**?",
+  "correta": "**1. Frequências alélicas:**\n- O = r² = 0,25 → **r = 0,5**\n- IᴬIᴬ = p² = 0,16 → **p = 0,4**\n- p + q + r = 1 → **q = 0,1**\n\n**2. Quem pode doar para o grupo B?** Pessoas do grupo **B** e do grupo **O**.\n- B = q² + 2qr = 0,01 + 0,10 = 0,11\n- O = r² = 0,25\n\nTotal: 0,11 + 0,25 = **0,36 = 36%**. Resposta **D**.",
+  "distratores": {
+   "A": "11% é só o grupo **B** (q² + 2qr): esqueceu que o grupo **O** também doa para B.",
+   "B": "19% é a soma de B (11%) com **AB** (8% = 2pq): confunde quem **doa** para B com quem **recebe** de B.",
+   "C": "26% soma O (25%) com só o B homozigoto (q² = 1%), esquecendo os heterozigotos IᴮI (2qr = 10%).",
+   "E": "60% é q + r = 0,1 + 0,5: soma **frequências de alelos** em vez de frequências de genótipos (fenótipos)."
+  },
+  "dica": "Hardy-Weinberg: comece pelo homozigoto recessivo (r² → r) e por p² → p; depois some genótipos, não alelos. Doadores para B: **B e O**.",
+  "recursos": [
+   {
+    "titulo": "Questão 125 da prova azul do 2º dia do ENEM 2020 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2020/segundo-dia/porcentagem-de-doadores-compativeis-para-alguem-grupo-b-nessa-populacao-deve-ser-de/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   },
+   {
+    "titulo": "Resolução comentada do ENEM 2020, 2º dia, caderno azul (Anglo Resolve)",
+    "url": "https://angloresolve.plurall.net/hotsite/anglo_answer/answered_questions/7027945/0/0/0/resolucao.pdf",
+    "tipo": "comentario",
+    "trecho": "analise",
+    "credito": "Anglo Resolve"
+   },
+   {
+    "titulo": "Sistema ABO",
+    "url": "https://pt.wikipedia.org/wiki/Sistema_ABO",
+    "tipo": "wikipedia",
+    "trecho": "dica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Hereditariedade e diversidade da vida",
+    "topico": "Fundamentos genéticos da evolução",
+    "subtopico": "Equilíbrio de Hardy-Weinberg com três alelos (ABO)"
+   },
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Hereditariedade e diversidade da vida",
+    "topico": "Grupos sanguíneos, transplantes e doenças autoimunes",
+    "subtopico": "Compatibilidade de doação para o grupo B"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** calcular frequências alélicas e genotípicas e aplicar a compatibilidade sanguínea.\n\n**O que facilita:** a tabela dá as fórmulas prontas.\n\n**O que dificulta:** duas etapas e várias armadilhas conferidas: só B (11%), B + AB (19%, confusão doador/receptor), O + só homozigoto B (26%) e soma de alelos (60%).\n\n**Dados do INEP:** H13 (reconhecer mecanismos de transmissão da vida, prevendo ou explicando a manifestação de características dos seres vivos); difícil.",
+   "em_sala": "Monte um quadro de compatibilidade (quem doa para quem) e depois a tabela de Hardy-Weinberg com p, q e r. Peça que os alunos calculem os doadores para cada grupo na mesma população.",
+   "atualidades": "Os hemocentros fazem campanhas por doadores de tipos específicos, e o tipo O é o mais procurado por ser doador para todos os grupos ABO.",
+   "recursos": [
+    {
+     "titulo": "Questão 125 da prova azul do 2º dia do ENEM 2020 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2020/segundo-dia/porcentagem-de-doadores-compativeis-para-alguem-grupo-b-nessa-populacao-deve-ser-de/",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Resolução comentada do ENEM 2020, 2º dia, caderno azul (Anglo Resolve)",
+     "url": "https://angloresolve.plurall.net/hotsite/anglo_answer/answered_questions/7027945/0/0/0/resolucao.pdf",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Sistema ABO",
+     "url": "https://pt.wikipedia.org/wiki/Sistema_ABO",
+     "tipo": "wikipedia"
+    },
+    {
+     "titulo": "Grupo sanguíneo (distribuição por país)",
+     "url": "https://pt.wikipedia.org/wiki/Grupo_sangu%C3%ADneo",
+     "tipo": "wikipedia"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2020/segundo-dia/porcentagem-de-doadores-compativeis-para-alguem-grupo-b-nessa-populacao-deve-ser-de/",
+   "https://angloresolve.plurall.net/hotsite/anglo_answer/answered_questions/7027945/0/0/0/resolucao.pdf"
+  ]
+ },
+ "126": {
+  "enunciado": "O texto discute o uso bélico da energia nuclear e a preocupação com a **poeira radioativa** deixada pela **bomba atômica**.\n\nA pergunta: qual processo está envolvido na detonação dessa bomba?",
+  "correta": "A **bomba atômica** (como as de Hiroshima e Nagasaki) funciona por **fissão nuclear**: um **nêutron** atinge um núcleo pesado de **urânio-235** (ou plutônio-239), que se divide em dois núcleos menores, liberando muita energia e **mais nêutrons**. Esses nêutrons quebram outros núcleos: é a **reação em cadeia**.\n\nOs fragmentos radioativos formam a poeira radioativa. Resposta **A**.",
+  "distratores": {
+   "B": "A fusão de hidrogênio ocorre no Sol e na bomba de **hidrogênio**, e é desencadeada por altíssimas temperaturas, não \"provocada por prótons\". A bomba atômica citada é de fissão.",
+   "C": "O plutônio pode ser usado em bombas de fissão, mas o processo é provocado por **nêutrons**, não por elétrons.",
+   "D": "Não existe \"associação em cadeia de chumbo\" por pósitrons; o chumbo é produto final estável de séries radioativas.",
+   "E": "O decaimento do carbono-14 é lento e libera pouca energia; é usado em datação, não em bombas."
+  },
+  "dica": "Bomba **atômica** = **fissão** (núcleo pesado quebrado por nêutron, reação em cadeia). Bomba de **hidrogênio** = **fusão**.",
+  "recursos": [
+   {
+    "titulo": "Questão 126 da prova azul do 2º dia do ENEM 2020 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2020/segundo-dia/qual-e-o-processo-envolvido-na-detonacao-dessa-bomba/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   },
+   {
+    "titulo": "Resolução comentada do ENEM 2020, 2º dia, caderno azul (Anglo Resolve)",
+    "url": "https://angloresolve.plurall.net/hotsite/anglo_answer/answered_questions/7027945/0/0/0/resolucao.pdf",
+    "tipo": "comentario",
+    "trecho": "analise",
+    "credito": "Anglo Resolve"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Química",
+    "conteudo": "Transformações Químicas e Energia",
+    "topico": "Reações de fissão e fusão nuclear",
+    "subtopico": "Fissão do urânio por nêutrons na bomba atômica"
+   },
+   {
+    "disciplina": "Química",
+    "conteudo": "Energias Químicas no Cotidiano",
+    "topico": "Vantagens e desvantagens do uso de energia nuclear",
+    "subtopico": "Uso bélico e poeira radioativa"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** identificar o processo nuclear da bomba atômica.\n\n**O que facilita:** é conteúdo clássico e a alternativa A é precisa.\n\n**O que dificulta:** B (fusão) atrai quem confunde bomba atômica com bomba de hidrogênio.\n\n**Dados do INEP:** H23 (avaliar possibilidades de geração, uso ou transformação de energia em ambientes específicos, considerando implicações éticas, ambientais, sociais e/ou econômicas); fácil.",
+   "em_sala": "Faça a simulação da reação em cadeia com dominós ou ratoeiras. Compare fissão e fusão num quadro (onde acontecem, combustível, resíduos) e discuta usinas nucleares como Angra.",
+   "atualidades": "Os 80 anos de Hiroshima e Nagasaki (2025), o Tratado de Proibição de Armas Nucleares e as tensões envolvendo usinas na Ucrânia mantêm o tema atual.",
+   "recursos": [
+    {
+     "titulo": "Questão 126 da prova azul do 2º dia do ENEM 2020 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2020/segundo-dia/qual-e-o-processo-envolvido-na-detonacao-dessa-bomba/",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Resolução comentada do ENEM 2020, 2º dia, caderno azul (Anglo Resolve)",
+     "url": "https://angloresolve.plurall.net/hotsite/anglo_answer/answered_questions/7027945/0/0/0/resolucao.pdf",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2020/segundo-dia/qual-e-o-processo-envolvido-na-detonacao-dessa-bomba/",
+   "https://angloresolve.plurall.net/hotsite/anglo_answer/answered_questions/7027945/0/0/0/resolucao.pdf"
+  ]
+ },
+ "127": {
+  "enunciado": "**Plantas pioneiras** iniciam a \"cicatrização\" de áreas sem vegetação: são pequenas, crescem rápido, se desenvolvem a pleno sol, exigem pouco do solo, produzem muitas sementes e vivem pouco.\n\nA pergunta: por que essas plantas são importantes num projeto de restauração ambiental? O que elas promovem no solo?",
+  "correta": "Num solo exposto, o sol e o vento ressecam a superfície e a chuva causa erosão. As pioneiras **cobrem o solo**: fazem sombra, reduzem a evaporação, as raízes seguram a terra e a matéria orgânica que deixam (folhas, raízes mortas) **retém água**.\n\nCom isso a **umidade do solo se estabiliza**, criando condições para espécies mais exigentes chegarem depois (sucessão ecológica). Resposta **C**.",
+  "distratores": {
+   "A": "É o contrário: ao cobrir o solo, as pioneiras **diminuem** a incidência direta de sol sobre ele.",
+   "B": "Elas aumentam a **retenção** de água no solo, não diminuem sua absorção.",
+   "D": "A sombra e a cobertura vegetal **reduzem** a temperatura do solo, que num solo nu é muito alta.",
+   "E": "As plantas liberam oxigênio para a **atmosfera** pela fotossíntese; a pergunta é sobre o efeito no **solo**."
+  },
+  "dica": "Pioneiras preparam o terreno para as próximas: cobrem o solo, retêm água e matéria orgânica, amenizam temperatura e umidade.",
+  "recursos": [
+   {
+    "titulo": "Questão 127 da prova azul do 2º dia do ENEM 2020 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2020/segundo-dia/essas-plantas-sao-importantes-em-um-projeto-de-restauracao-ambiental-pois-promovem-no-solo/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   },
+   {
+    "titulo": "Resolução comentada do ENEM 2020, 2º dia, caderno azul (Anglo Resolve)",
+    "url": "https://angloresolve.plurall.net/hotsite/anglo_answer/answered_questions/7027945/0/0/0/resolucao.pdf",
+    "tipo": "comentario",
+    "trecho": "analise",
+    "credito": "Anglo Resolve"
+   },
+   {
+    "titulo": "Sucessão ecológica",
+    "url": "https://pt.wikipedia.org/wiki/Sucess%C3%A3o_ecol%C3%B3gica",
+    "tipo": "wikipedia",
+    "trecho": "dica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Ecologia e ciências ambientais",
+    "topico": "A comunidade biológica: teia alimentar, sucessão e comunidade clímax",
+    "subtopico": "Papel das espécies pioneiras na sucessão"
+   },
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Ecologia e ciências ambientais",
+    "topico": "Conservação e recuperação de ecossistemas",
+    "subtopico": "Restauração ambiental com plantas pioneiras"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** relacionar espécies pioneiras à modificação do ambiente na sucessão ecológica.\n\n**O que facilita:** as alternativas erradas descrevem efeitos opostos aos de uma cobertura vegetal.\n\n**O que dificulta:** E (liberação de oxigênio) é verdadeira para plantas em geral, mas não responde ao que acontece no solo.\n\n**Dados do INEP:** H4 (avaliar propostas de intervenção no ambiente, considerando a qualidade da vida humana ou medidas de conservação, recuperação ou utilização sustentável da biodiversidade); fácil.",
+   "em_sala": "Compare a temperatura e a umidade do solo num canteiro descoberto e num com grama ou folhas secas (termômetro e um pote pesado antes e depois de secar). Relacione com as etapas da sucessão.",
+   "atualidades": "A Década da ONU da Restauração de Ecossistemas (2021-2030) e as metas brasileiras de restaurar milhões de hectares usam o plantio de pioneiras como primeira etapa.",
+   "recursos": [
+    {
+     "titulo": "Questão 127 da prova azul do 2º dia do ENEM 2020 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2020/segundo-dia/essas-plantas-sao-importantes-em-um-projeto-de-restauracao-ambiental-pois-promovem-no-solo/",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Resolução comentada do ENEM 2020, 2º dia, caderno azul (Anglo Resolve)",
+     "url": "https://angloresolve.plurall.net/hotsite/anglo_answer/answered_questions/7027945/0/0/0/resolucao.pdf",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Sucessão ecológica",
+     "url": "https://pt.wikipedia.org/wiki/Sucess%C3%A3o_ecol%C3%B3gica",
+     "tipo": "wikipedia"
+    },
+    {
+     "titulo": "Restauração florestal",
+     "url": "https://pt.wikipedia.org/wiki/Restaura%C3%A7%C3%A3o_florestal",
+     "tipo": "wikipedia"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2020/segundo-dia/essas-plantas-sao-importantes-em-um-projeto-de-restauracao-ambiental-pois-promovem-no-solo/",
+   "https://angloresolve.plurall.net/hotsite/anglo_answer/answered_questions/7027945/0/0/0/resolucao.pdf"
+  ]
+ },
+ "128": {
+  "enunciado": "Num aquário de **50 L**, um aquecedor de **50 W** supre exatamente a **taxa de resfriamento** da água (que é praticamente constante). Dados da água: calor específico **4,0 kJ/(kg·K)** e densidade **1 kg/L**.\n\nA pergunta: se o aquecedor ficar desligado por **1 h**, quanto a temperatura da água vai cair, aproximadamente?",
+  "correta": "Se o aquecedor de 50 W compensa a perda, a água **perde 50 J por segundo**.\n\n**1. Calor perdido em 1 h:** Q = 50 W × 3 600 s = **180 000 J**.\n\n**2. Massa:** 50 L × 1 kg/L = **50 kg**.\n\n**3. Queda de temperatura:** Q = m·c·Δθ → Δθ = 180 000 ÷ (50 × 4 000) = **0,9 °C**.\n\nResposta **C**.",
+  "distratores": {
+   "A": "4,0 é o valor do **calor específico** (em kJ/kg·K), não uma variação de temperatura; não encontramos um cálculo comum que leve a 4,0 °C.",
+   "B": "3,6 = 180 kJ ÷ 50 kg: divide a energia pela massa e **esquece o calor específico** (4,0 kJ/kg·K).",
+   "D": "0,6 °C não aparece em nenhum erro comum que testamos (unidades de tempo ou de calor específico trocadas dão valores bem diferentes).",
+   "E": "0,3 °C também não sai de um erro comum de conversão que tenhamos identificado; é um terço do valor correto."
+  },
+  "dica": "Potência × tempo = energia (use segundos). Depois Q = m·c·Δθ. Confira as unidades: J, kg, J/(kg·K).",
+  "recursos": [
+   {
+    "titulo": "Questão 128 da prova azul do 2º dia do ENEM 2020 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2020/segundo-dia/se-o-sistema-de-aquecimento-desligado-por-1h-qual-o-valor-mais-proximo-para-reducao-da-2/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   },
+   {
+    "titulo": "ENEM 2020: aquário do peixe arco-íris (Projeto Agatha)",
+    "url": "https://projetoagathaedu.com.br/resolucao-questoes-enem/fisica/termologia/02-enem-2020-mesmo-para-peixes-de-aquario-como-o-peixe-arco-iris-a-temperatura-da-agua-fora-da-faixa-ideal.php",
+    "tipo": "comentario",
+    "trecho": "analise",
+    "credito": "Projeto Agatha"
+   },
+   {
+    "titulo": "Resolução comentada do ENEM 2020, 2º dia, caderno azul (Anglo Resolve)",
+    "url": "https://angloresolve.plurall.net/hotsite/anglo_answer/answered_questions/7027945/0/0/0/resolucao.pdf",
+    "tipo": "comentario",
+    "trecho": "dica",
+    "credito": "Anglo Resolve"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Física",
+    "conteudo": "O calor e os fenômenos térmicos",
+    "topico": "Capacidade calorífica e calor específico",
+    "subtopico": "Queda de temperatura do aquário (Q = m·c·Δθ)"
+   },
+   {
+    "disciplina": "Física",
+    "conteudo": "Energia, trabalho e potência",
+    "topico": "Conceituação de trabalho, energia e potência",
+    "subtopico": "Energia perdida = potência × tempo"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** ligar potência, energia e calor sensível.\n\n**O que facilita:** os números se simplificam (50 W e 50 kg se cancelam).\n\n**O que dificulta:** perceber que a potência do aquecedor é igual à taxa de perda. Conferimos 3,6 (esquecer c). Para 4,0, 0,6 e 0,3 não achamos origem em erro comum.\n\n**Dados do INEP:** H6 (relacionar informações para compreender manuais de instalação ou utilização de aparelhos, ou sistemas tecnológicos de uso comum); difícil.",
+   "em_sala": "Peça que os alunos calculem quanto tempo levaria para a água sair da faixa ideal (26 °C a 28 °C) se começasse em 27 °C, e discutam por que aquários maiores são mais estáveis termicamente.",
+   "atualidades": "Ondas de calor e falta de energia são problemas para criadores de peixes ornamentais e para a piscicultura; sistemas de backup (nobreaks e aquecedores a bateria) são comuns.",
+   "recursos": [
+    {
+     "titulo": "Questão 128 da prova azul do 2º dia do ENEM 2020 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2020/segundo-dia/se-o-sistema-de-aquecimento-desligado-por-1h-qual-o-valor-mais-proximo-para-reducao-da-2/",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "ENEM 2020: aquário do peixe arco-íris (Projeto Agatha)",
+     "url": "https://projetoagathaedu.com.br/resolucao-questoes-enem/fisica/termologia/02-enem-2020-mesmo-para-peixes-de-aquario-como-o-peixe-arco-iris-a-temperatura-da-agua-fora-da-faixa-ideal.php",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Resolução comentada do ENEM 2020, 2º dia, caderno azul (Anglo Resolve)",
+     "url": "https://angloresolve.plurall.net/hotsite/anglo_answer/answered_questions/7027945/0/0/0/resolucao.pdf",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2020/segundo-dia/se-o-sistema-de-aquecimento-desligado-por-1h-qual-o-valor-mais-proximo-para-reducao-da-2/",
+   "https://angloresolve.plurall.net/hotsite/anglo_answer/answered_questions/7027945/0/0/0/resolucao.pdf",
+   "https://projetoagathaedu.com.br/resolucao-questoes-enem/fisica/termologia/02-enem-2020-mesmo-para-peixes-de-aquario-como-o-peixe-arco-iris-a-temperatura-da-agua-fora-da-faixa-ideal.php"
+  ]
+ },
+ "129": {
+  "enunciado": "Cinco quimioterápicos (I a V) foram testados em culturas de **células tumorais** (colunas escuras) e **células normais** (colunas claras), com o mesmo número inicial. Os controles sem tratamento são CT (tumorais) e CN (normais). Leitura aproximada do gráfico (milhões de células):\n- Tumorais: CT 36; I 30; II 15; III 10; IV 50; V 36\n- Normais: CN 21; I 21; II 28; III 8; IV 35; V 21\n\nA pergunta: qual quimioterápico deve ser escolhido?",
+  "correta": "O bom quimioterápico **reduz muito as células tumorais** e **preserva as normais**.\n\n- **II**: tumorais caem de 36 para 15 (bem menos que o controle) e as normais **não diminuem** (28, acima do controle de 21). Ótima seletividade.\n- **III**: reduz mais o tumor (10), mas também **mata as normais** (8, bem abaixo de 21): muito tóxico.\n\nResposta **B**: quimioterápico II.",
+  "distratores": {
+   "A": "O I reduz pouco o tumor (36 → 30); é pouco eficaz.",
+   "C": "O III é o mais forte contra o tumor, mas destrói também as células normais (21 → 8). Seria tóxico demais para o paciente.",
+   "D": "O IV **aumenta** o número de células tumorais (36 → 50): estimula o tumor.",
+   "E": "O V deixa tumorais e normais iguais aos controles: não tem efeito."
+  },
+  "dica": "Compare cada tratamento com **o controle do mesmo tipo de célula** e procure a maior diferença: tumor caindo, normal preservada.",
+  "recursos": [
+   {
+    "titulo": "Questão 129 da prova azul do 2º dia do ENEM 2020 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2020/segundo-dia/qual-quimioterapico-deve-ser-escolhido-para-tratamento-desse-tipo-de-tumor/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   },
+   {
+    "titulo": "Cinco quimioterápicos: questão do ENEM 2020 (Profez)",
+    "url": "https://profez.com.br/questoes-enem/2020/biologia/em-uma-pesquisa-estao-sendo-testados-cinco-quimioterapicos-quanto-a-sua-capacidade-antitumoral-no-entanto-2",
+    "tipo": "comentario",
+    "trecho": "analise",
+    "credito": "Profez"
+   },
+   {
+    "titulo": "ENEM 2020: cinco quimioterápicos e capacidade antitumoral (Projeto Agatha)",
+    "url": "https://projetoagathaedu.com.br/resolucao-questoes-enem/biologia/citologia-1/04-enem-2020-em-uma-pesquisa-estao-sendo-testados-cinco-quimioterapicos-quanto-a-sua-capacidade-antitumoral-no.php",
+    "tipo": "comentario",
+    "trecho": "dica",
+    "credito": "Projeto Agatha"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Hereditariedade e diversidade da vida",
+    "topico": "Neoplasias e a influência de fatores ambientais",
+    "subtopico": "Escolha de quimioterápico seletivo para células tumorais"
+   },
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Origem e evolução da vida",
+    "topico": "A biologia como ciência: história, métodos, técnicas e experimentação",
+    "subtopico": "Grupos-controle na leitura de experimentos"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** interpretar um experimento com grupos-controle e comparar eficácia e toxicidade.\n\n**O que facilita:** o gráfico tem diferenças bem visíveis.\n\n**O que dificulta:** a armadilha é o III, o mais potente contra o tumor; quem olha só as colunas escuras marca C.\n\n**Dados do INEP:** H29 (interpretar experimentos ou técnicas que utilizam seres vivos, analisando implicações para o ambiente, a saúde, a produção de alimentos, matérias-primas ou produtos industriais); fácil.",
+   "em_sala": "Peça que os alunos calculem, para cada composto, a razão entre as células sobreviventes e o controle (tumorais e normais) e montem um índice de seletividade. Discuta efeitos colaterais da quimioterapia.",
+   "atualidades": "Terapias-alvo e imunoterapias buscam exatamente maior seletividade contra o tumor; a incorporação desses medicamentos ao SUS é tema recorrente de debate.",
+   "recursos": [
+    {
+     "titulo": "Questão 129 da prova azul do 2º dia do ENEM 2020 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2020/segundo-dia/qual-quimioterapico-deve-ser-escolhido-para-tratamento-desse-tipo-de-tumor/",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Cinco quimioterápicos: questão do ENEM 2020 (Profez)",
+     "url": "https://profez.com.br/questoes-enem/2020/biologia/em-uma-pesquisa-estao-sendo-testados-cinco-quimioterapicos-quanto-a-sua-capacidade-antitumoral-no-entanto-2",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "ENEM 2020: cinco quimioterápicos e capacidade antitumoral (Projeto Agatha)",
+     "url": "https://projetoagathaedu.com.br/resolucao-questoes-enem/biologia/citologia-1/04-enem-2020-em-uma-pesquisa-estao-sendo-testados-cinco-quimioterapicos-quanto-a-sua-capacidade-antitumoral-no.php",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Grupo de controle",
+     "url": "https://pt.wikipedia.org/wiki/Grupo_de_controle",
+     "tipo": "wikipedia"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2020/segundo-dia/qual-quimioterapico-deve-ser-escolhido-para-tratamento-desse-tipo-de-tumor/",
+   "https://angloresolve.plurall.net/hotsite/anglo_answer/answered_questions/7027945/0/0/0/resolucao.pdf",
+   "https://profez.com.br/questoes-enem/2020/biologia/em-uma-pesquisa-estao-sendo-testados-cinco-quimioterapicos-quanto-a-sua-capacidade-antitumoral-no-entanto-2",
+   "https://projetoagathaedu.com.br/resolucao-questoes-enem/biologia/citologia-1/04-enem-2020-em-uma-pesquisa-estao-sendo-testados-cinco-quimioterapicos-quanto-a-sua-capacidade-antitumoral-no.php"
+  ]
+ },
+ "130": {
+  "enunciado": "Herschel projetou o espectro solar (obtido com um prisma) e colocou termômetros nas faixas de cor; um deles subiu mais para certa faixa de frequências. Um estudante reproduziu a ideia: a luz solar passa por um prisma dentro de uma caixa isolante e incide sobre **cinco recipientes com água (A a E)**. Na figura, o espectro visível vai do **vermelho** (sobre B) ao **violeta** (sobre E), e o recipiente **A** fica **além do vermelho**, fora da faixa visível.\n\nA pergunta: em qual recipiente a água ficará mais quente?",
+  "correta": "Além do vermelho chega radiação **infravermelha**, que não enxergamos mas que transporta muita energia do Sol e é fortemente **absorvida pela água**, aquecendo-a.\n\nFoi exatamente assim que Herschel descobriu o infravermelho (1800): o termômetro colocado logo após o vermelho marcou a maior temperatura. O recipiente nessa posição é o **A**.\n\nResposta **A**.",
+  "distratores": {
+   "B": "B recebe luz vermelha visível. Aquece, mas menos que a região do infravermelho logo ao lado.",
+   "C": "C recebe faixas intermediárias do visível (amarelo-verde), com aquecimento menor que o do infravermelho.",
+   "D": "D recebe azul-anil; não é a região de maior aquecimento.",
+   "E": "E recebe o violeta. A frequência maior não significa mais aquecimento: a intensidade do espectro solar nessa faixa é menor e a água absorve pouco essa luz."
+  },
+  "dica": "Calor da luz solar sem luz visível = **infravermelho**, que fica **além do vermelho** no espectro.",
+  "recursos": [
+   {
+    "titulo": "Questão 130 da prova azul do 2º dia do ENEM 2020 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2020/segundo-dia/em-qual-dos-recipientes-agua-tera-maior-temperatura-ao-final-experimento/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   },
+   {
+    "titulo": "Resolução comentada do ENEM 2020, 2º dia, caderno azul (Anglo Resolve)",
+    "url": "https://angloresolve.plurall.net/hotsite/anglo_answer/answered_questions/7027945/0/0/0/resolucao.pdf",
+    "tipo": "comentario",
+    "trecho": "analise",
+    "credito": "Anglo Resolve"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Física",
+    "conteudo": "Oscilações, ondas, óptica e radiação",
+    "topico": "Reflexão e refração",
+    "subtopico": "Dispersão da luz solar num prisma"
+   },
+   {
+    "disciplina": "Física",
+    "conteudo": "O calor e os fenômenos térmicos",
+    "topico": "Transferência de calor e equilíbrio térmico",
+    "subtopico": "Aquecimento por radiação infravermelha (experimento de Herschel)"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** reconhecer a radiação infravermelha e seu efeito térmico.\n\n**O que facilita:** o texto conta a história de Herschel.\n\n**O que dificulta:** o recipiente A não recebe cor visível e parece \"vazio\"; quem associa frequência alta com mais energia escolhe E (violeta).\n\n**Dados do INEP:** H22 (compreender fenômenos decorrentes da interação entre a radiação e a matéria em suas manifestações em processos naturais ou tecnológicos); difícil.",
+   "em_sala": "Reproduza o experimento com um prisma (ou um CD) e três termômetros com bulbo pintado de preto; um deles logo além do vermelho. Use também a câmera do celular para \"ver\" o infravermelho de um controle remoto.",
+   "atualidades": "Câmeras térmicas (infravermelho) são usadas na medicina, na vigilância de queimadas e na verificação de perdas de calor em construções; o telescópio James Webb observa o universo em infravermelho.",
+   "recursos": [
+    {
+     "titulo": "Questão 130 da prova azul do 2º dia do ENEM 2020 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2020/segundo-dia/em-qual-dos-recipientes-agua-tera-maior-temperatura-ao-final-experimento/",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Resolução comentada do ENEM 2020, 2º dia, caderno azul (Anglo Resolve)",
+     "url": "https://angloresolve.plurall.net/hotsite/anglo_answer/answered_questions/7027945/0/0/0/resolucao.pdf",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Radiação (inclui o ultravioleta)",
+     "url": "https://pt.wikipedia.org/wiki/Radia%C3%A7%C3%A3o",
+     "tipo": "wikipedia"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2020/segundo-dia/em-qual-dos-recipientes-agua-tera-maior-temperatura-ao-final-experimento/",
+   "https://angloresolve.plurall.net/hotsite/anglo_answer/answered_questions/7027945/0/0/0/resolucao.pdf"
+  ]
  }
 }
