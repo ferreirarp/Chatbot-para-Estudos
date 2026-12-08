@@ -594,6 +594,18 @@ def _fronteira(pg, a, b, x0, x1):
     for o in letras:
         fim_c = o["bottom"] - 0.22 * o["size"] if simples and o["top"] < b["top"] - 3 else o["bottom"]
         ocup.append((max(o["top"], a["top"]), min(fim_c, b["top"])))
+    # fio horizontal que separa as linhas de uma grade de alternativas (2020:
+    # numerais maias A/D, B/E, C): ocupa a coluna toda e não tem nada colado
+    # acima nem abaixo (eixo de gráfico e borda de tabela têm). É a fronteira.
+    if desenho and "x1" in b:
+        larg = x1 - x0
+        for d in sorted(desenho, key=lambda d: -d[1]):
+            if d[3] - d[1] < 1.5 and d[2] - d[0] >= 0.8 * larg and a["top"] + 3 < d[1] < b["top"] - 3:
+                perto = [o for o in desenho if o is not d and o[1] < d[3] + 4 and o[3] > d[1] - 4
+                         and not (o[3] - o[1] < 1.5 and abs(o[1] - d[1]) < 0.5)] + \
+                        [o for o in letras if o["top"] < d[3] + 4 and o["bottom"] > d[1] - 4]
+                if not perto:
+                    return (d[1] + d[3]) / 2
     # traço de fração + o que está colado acima e abaixo dele = bloco único
     for d in desenho:
         if d[3] - d[1] < 1.5 and d[2] - d[0] < 80:
@@ -609,7 +621,21 @@ def _fronteira(pg, a, b, x0, x1):
     # dele é a fronteira (o desenho inteiro é da alternativa b)
     cruzam = [c for c in solidos if c[1] < b["top"] < c[3] and c[1] >= a["top"] - 2]
     if cruzam:
-        return max(a["top"], min(c[1] for c in cruzam) - 0.5)
+        limite = min(c[1] for c in cruzam)
+        # rótulo colado no topo do desenho de b (o "R$" do eixo, logo acima
+        # da seta) é desse desenho, não da alternativa de cima (2020)
+        mudou = True
+        while mudou:
+            mudou = False
+            for t, fim in ocup:
+                if t < limite <= fim + 3 and t > a["top"] + 1:
+                    limite, mudou = t, True
+        # rótulo solto acima do desenho de b (2020: "V⃗₀" com a seta, acima
+        # da mesa): a separação entre as alternativas é a faixa vazia bem
+        # maior que as outras, não a que encosta no desenho
+        livre = _faixa_maior(ocup + [(max(c[1], a["top"]), min(c[3], limite)) for c in solidos if c[1] < limite],
+                             a["top"], limite, solidos)
+        return livre if livre is not None else max(a["top"], limite - 0.5)
     for c in solidos:
         ocup.append((max(c[1], a["top"]), min(c[3], b["top"])))
     ocup.sort()
@@ -641,6 +667,11 @@ def _fronteira(pg, a, b, x0, x1):
             fim = max(o["bottom"] - 0.22 * o["size"] for o in linha)
             if uma_linha and fim < tt - 0.5:
                 return (fim + tt) / 2
+    # desenho de b em partes separadas acima da letra (2020: numeral maia
+    # com pontos em cima e barras embaixo da letra; rótulo acima do gráfico)
+    livre = _faixa_maior(ocup, a["top"], b["top"], solidos)
+    if livre is not None:
+        return livre
     if not vazias:
         # caixas dos caracteres se sobrepõem (frações, colchetes altos): procura
         # a faixa sem tinta na imagem da região
@@ -648,6 +679,30 @@ def _fronteira(pg, a, b, x0, x1):
         return y if y is not None else b["top"] - 0.3
     y0, y1 = vazias[-1]
     return (y0 + y1) / 2
+
+
+def _faixa_maior(ocup, y_ini, y_fim, solidos):
+    """Meio da faixa vazia entre y_ini e y_fim que é bem maior que a faixa
+    mais próxima de y_fim (≥ 6 pt e ≥ 2 vezes), quando entre ela e y_fim há
+    desenho (o desenho da alternativa de baixo começa acima da letra, em
+    partes separadas). Sem esse caso, None: vale a regra de sempre."""
+    vazias, y = [], y_ini
+    for t, fim in sorted(ocup):
+        if t - y >= 0.8:
+            vazias.append((y, t))
+        y = max(y, fim)
+    if y_fim - y >= 0.8:
+        vazias.append((y, y_fim))
+    if len(vazias) < 2:
+        return None
+    perto = vazias[-1]
+    maior = max(vazias[:-1], key=lambda v: v[1] - v[0])
+    largura = lambda v: v[1] - v[0]
+    if largura(maior) < 6 or largura(maior) < 2 * largura(perto):
+        return None
+    if not any(maior[1] - 0.5 <= c[1] < y_fim and c[3] - c[1] >= 1 for c in solidos):
+        return None
+    return (maior[0] + maior[1]) / 2
 
 
 def _faixa_branca(pg, a, b, x0, x1):
@@ -705,6 +760,13 @@ def _zonas_alternativas(ms, r, topo_texto, pg=None):
             topo = _fronteira(pg, col[i - 1], m, m["x0"], direita) if i else max(topo_texto, _fronteira(pg, {"top": topo_texto}, m, m["x0"], direita))
             base = _fronteira(pg, m, col[i + 1], m["x0"], direita) if i + 1 < len(col) else r[3]
             zonas[m["letra"]] = (m, [m["x1"] + 0.5, topo, direita, base])
+    # grade: as primeiras de cada coluna que estão na mesma linha começam na
+    # mesma altura (2020: o topo do desenho da D ficava fora de qualquer área)
+    primeiras = [min(col, key=lambda m: m["top"]) for col in colunas]
+    for m in primeiras:
+        mesma = [o for o in primeiras if abs(o["top"] - m["top"]) < 5]
+        if len(mesma) > 1:
+            zonas[m["letra"]][1][1] = min(zonas[o["letra"]][1][1] for o in mesma)
     return zonas
 
 
@@ -782,9 +844,16 @@ def estruturar(pdf, q: dict, pasta_img: Path, prefixo: str) -> dict:
     n_fig = [0]
 
     cortes = []  # (página, caixa) de cada recorte, para a conferência
+    _cab_pg = {}
+
+    def cabecalhos_pg(ip):  # cabeçalhos "Questão N" de outras questões na página
+        if ip not in _cab_pg:
+            proprios = {h["numero"] for j, h in q["cabecalhos"] if j == ip}
+            _cab_pg[ip] = [h for h in ex.cabecalhos(pdf.pages[ip]) if h["numero"] not in proprios]
+        return _cab_pg[ip]
     caixas_de = {}  # caminho do recorte -> (página, caixa)
 
-    def recortar(ip, c):
+    def recortar(ip, c, limite=None):
         c = list(c)
         for j, h in q["cabecalhos"]:  # o cabeçalho "QUESTÃO N" nunca entra no recorte
             if j == ip and c[1] < h["bottom"] + 1 < c[3]:
@@ -793,8 +862,32 @@ def estruturar(pdf, q: dict, pasta_img: Path, prefixo: str) -> dict:
         n_fig[0] += 1
         nome = f"{prefixo}_f{n_fig[0]}.png"
         pg = pdf.pages[ip]
-        caixa = (max(0, c[0] - FOLGA), max(0, c[1] - FOLGA), min(pg.width, c[2] + FOLGA), min(pg.height, c[3] + FOLGA))
+        caixa = [max(0, c[0] - FOLGA), max(0, c[1] - FOLGA), min(pg.width, c[2] + FOLGA), min(pg.height, c[3] + FOLGA)]
+        if limite is not None:
+            # a folga não passa da área da alternativa (pegava a bolinha da
+            # letra, expoentes e rótulos da alternativa vizinha; 2020)
+            caixa = [max(caixa[0], min(limite[0], c[0])), max(caixa[1], min(limite[1], c[1])),
+                     min(caixa[2], max(limite[2], c[2])), min(caixa[3], max(limite[3], c[3]))]
+        # nem passa do cabeçalho de outra questão logo abaixo (a faixa
+        # "2020enem" do cabeçalho seguinte entrava na última alternativa)
+        # (a faixa decorativa começa ~3 pt acima do texto "Questão N")
+        for h in cabecalhos_pg(ip):
+            if c[1] + 5 < h["top"] - 3.5 < caixa[3]:
+                caixa[3] = h["top"] - 3.5
+        caixa = tuple(caixa)
         img = pg.crop(caixa).to_image(resolution=RESOLUCAO).original.convert("RGB")
+        # objeto escondido por recorte do PDF (2020: letras e traços de uma
+        # fórmula química em outro lugar da página) aumenta a caixa sem
+        # aparecer: se a tinta visível ocupa bem menos, corta até ela
+        tinta = Image.eval(img.convert("L"), lambda v: 255 if v < 230 else 0).getbbox()
+        if tinta:
+            esc = RESOLUCAO / 72
+            fx, fy = FOLGA * esc, FOLGA * esc
+            w, h = img.size
+            novo = [max(0, tinta[0] - fx), max(0, tinta[1] - fy), min(w, tinta[2] + fx), min(h, tinta[3] + fy)]
+            sobra_x, sobra_y = w - (novo[2] - novo[0]), h - (novo[3] - novo[1])
+            if (sobra_x > 0.25 * w and sobra_x > 15 * esc) or (sobra_y > 0.25 * h and sobra_y > 15 * esc):
+                img = img.crop(tuple(int(v) for v in novo))
         (pasta_img).mkdir(parents=True, exist_ok=True)
         img.save(pasta_img / nome, optimize=True)
         caixas_de[f"img/blocos/{nome}"] = (ip, tuple(c))
@@ -848,7 +941,7 @@ def estruturar(pdf, q: dict, pasta_img: Path, prefixo: str) -> dict:
                 ys = [ln for ln in _linhas(pg, z)]
                 caixa = [min([c[0] for c in xs] + [l["x0"] for l in ys]), min([c[1] for c in xs] + [l["top"] for l in ys]),
                          max([c[2] for c in xs] + [l["x1"] for l in ys]), max([c[3] for c in xs] + [l["bottom"] for l in ys])]
-                alt_img[letra] = recortar(ip, caixa)
+                alt_img[letra] = recortar(ip, caixa, z)
                 alternativas[letra] = ""
             else:
                 alternativas[letra] = " ".join(d.strip() for _, t, d in itens).strip()
