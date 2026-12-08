@@ -1,0 +1,33 @@
+{
+ "ano": 2019,
+ "modelo": "TRI 3PL, D=1, EAP, priori N(0,1), 40 pontos em [-4, 4]; nota = k*theta + m",
+ "areas": {
+  "CH": {
+   "k": 112.3101,
+   "m": 501.4876,
+   "n_ajuste": 1500,
+   "n_validacao": 1500,
+   "erro_mediano": 0.025,
+   "erro_maximo": 0.051,
+   "acima_de_1_ponto": 0
+  },
+  "CN": {
+   "k": 113.1027,
+   "m": 501.1448,
+   "n_ajuste": 1500,
+   "n_validacao": 1500,
+   "erro_mediano": 0.025,
+   "erro_maximo": 0.051,
+   "acima_de_1_ponto": 0
+  },
+  "LC": {
+   "k": 108.0849,
+   "m": 499.9775,
+   "n_ajuste": 1500,
+   "n_validacao": 1500,
+   "erro_mediano": 0.026,
+   "erro_maximo": 0.051,
+   "acima_de_1_ponto": 0
+  }
+ }
+}

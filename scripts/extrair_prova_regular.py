@@ -685,6 +685,7 @@ def processar(ano: int, dia: int, caderno: int, aplicacao: str = "regular") -> P
     prova = baixar(BASE_DOWNLOAD + nome_prova, CACHE / str(ano) / nome_prova, ctx)
     gab = ler_gabarito(baixar(BASE_DOWNLOAD + nome_gab, CACHE / str(ano) / nome_gab, ctx))
 
+    fontes_cff.CORRIGIR_CAIXA = ano <= 2019  # ToUnicode com caixa trocada (2019)
     bruto = pdfplumber.open(str(prova))
     perfil = configurar_geometria(bruto, ano)
     pdf = Documento(bruto)

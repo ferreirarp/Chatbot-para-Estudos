@@ -1037,6 +1037,7 @@ def main() -> None:
 
     chave = f"{a.aplicacao}_D{a.dia}_CD{a.caderno}"
     pdf_arq = ex.CACHE / str(a.ano) / ex.arquivos(a.ano, a.aplicacao, a.dia, a.caderno)[0]
+    ex.fontes_cff.CORRIGIR_CAIXA = a.ano <= 2019  # ToUnicode com caixa trocada (2019)
     bruto = pdfplumber.open(str(pdf_arq))
     ex.configurar_geometria(bruto, a.ano)
     pdf = ex.Documento(bruto)

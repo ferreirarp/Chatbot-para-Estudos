@@ -123,8 +123,43 @@ def _letra(nome: str) -> str | None:
 _original = pf.PDFType1Font.__init__
 
 
+# Ligado pelos scripts só para provas até 2019 (em 2025 há fontes de caixa
+# alta que guardam o texto em minúscula de propósito).
+CORRIGIR_CAIXA = False
+
+
+def _corrige_caixa(self, spec):
+    """ToUnicode que troca só a caixa de uma letra ASCII (2019: códigos de
+    "F", "H" e "L" mapeados para "f", "h", "l" numa fonte WinAnsi): vale a
+    letra da codificação. Só mexe quando o mapa e a codificação dão a mesma
+    letra em caixas diferentes."""
+    if not CORRIGIR_CAIXA:
+        return
+    um = getattr(self, "unicode_map", None)
+    mapa = getattr(um, "cid2unichr", None)
+    if not mapa or resolve1(spec.get("Encoding")) is None:
+        return
+    trocadas, certas = [], 0
+    for cod, uni in list(mapa.items()):
+        if not (isinstance(cod, int) and 65 <= cod <= 122 and chr(cod).isalpha() and isinstance(uni, str) and len(uni) == 1):
+            continue
+        if uni == chr(cod):
+            certas += 1
+        elif uni.lower() == chr(cod).lower() and self.cid2unicode.get(cod) == chr(cod):
+            trocadas.append(cod)
+    # troca sistemática (fonte de caixa alta que guarda o texto em minúscula,
+    # 2025) não é erro; só poucas letras trocadas no meio das certas é
+    if trocadas and len(trocadas) * 3 <= certas:
+        for cod in trocadas:
+            mapa[cod] = chr(cod)
+
+
 def _init(self, rsrcmgr, spec):
     _original(self, rsrcmgr, spec)
+    try:
+        _corrige_caixa(self, spec)
+    except Exception:
+        pass
     try:
         desc = resolve1(spec.get("FontDescriptor")) or {}
         ff = desc.get("FontFile3")
