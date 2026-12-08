@@ -402,5 +402,319 @@
     },
     "atualizado": "2026-12-08",
     "nota": "Rótulo do eixo \"Raio (r)\" solto no texto (figura sem ele) e duas linhas com F_A, F_B, F_C viraram figuras cortadas; figura recortada de novo e linhas transcritas."
+  },
+  "2018-regular-D2-CD7-Q146": {
+    "campos": {
+      "blocos": [
+        {
+          "tipo": "texto",
+          "texto": "Numa atividade de treinamento realizada no Exército\nde um determinado país, três equipes – Alpha, Beta\ne Gama – foram designadas a percorrer diferentes\ncaminhos, todos com os mesmos pontos de partida e de\nchegada.\n• A equipe Alpha realizou seu percurso em 90 minutos\ncom uma velocidade média de 6,0 km/h.\n• A equipe Beta também percorreu sua trajetória\nem 90 minutos, mas sua velocidade média foi\nde 5,0 km/h.\n• Com uma velocidade média de 6,5 km/h, a equipe\nGama concluiu seu caminho em 60 minutos.\nCom base nesses dados, foram comparadas as\ndistâncias d_Beta; d_Alpha e d_Gama percorridas pelas três equipes.\nA ordem das distâncias percorridas pelas equipes Alpha,\nBeta e Gama é"
+        }
+      ],
+      "enunciado": "Numa atividade de treinamento realizada no Exército\nde um determinado país, três equipes – Alpha, Beta\ne Gama – foram designadas a percorrer diferentes\ncaminhos, todos com os mesmos pontos de partida e de\nchegada.\n• A equipe Alpha realizou seu percurso em 90 minutos\ncom uma velocidade média de 6,0 km/h.\n• A equipe Beta também percorreu sua trajetória\nem 90 minutos, mas sua velocidade média foi\nde 5,0 km/h.\n• Com uma velocidade média de 6,5 km/h, a equipe\nGama concluiu seu caminho em 60 minutos.\nCom base nesses dados, foram comparadas as\ndistâncias d_Beta; d_Alpha e d_Gama percorridas pelas três equipes.\nA ordem das distâncias percorridas pelas equipes Alpha,\nBeta e Gama é",
+      "revisar": [],
+      "alternativas": {
+        "A": "d_Gama < d_Beta < d_Alpha",
+        "B": "d_Alpha = d_Beta < d_Gama",
+        "C": "d_Gama < d_Beta = d_Alpha",
+        "D": "d_Beta < d_Alpha < d_Gama",
+        "E": "d_Gama < d_Alpha < d_Beta"
+      }
+    },
+    "atualizado": "2026-12-08",
+    "nota": "Linha com d_Beta, d_Alpha, d_Gama virou figura; linhas em branco espúrias na lista; alternativas com os índices soltos no fim (\"d < d < d Gama Beta Alpha\")."
+  },
+  "2018-regular-D2-CD7-Q148": {
+    "campos": {
+      "alternativas": {
+        "A": "50X/4 + 50Y/9",
+        "B": "50X/9 + 50Y/4",
+        "C": "4X/50 + 4Y/50",
+        "D": "50/(4X) + 50/(9Y)",
+        "E": "50/(9X) + 50Y/(4Y)"
+      },
+      "revisar": []
+    },
+    "atualizado": "2026-12-08",
+    "nota": "Alternativas D e E com denominadores 4X, 9Y sem parênteses (\"50/4X\" lia-se como 50/4·X)."
+  },
+  "2018-regular-D2-CD7-Q151": {
+    "campos": {
+      "blocos": [
+        {
+          "tipo": "texto",
+          "texto": "A Ecofont possui design baseado na velha fonte\nVera Sans. Porém, ela tem um diferencial: pequenos\nburaquinhos circulares congruentes, e em todo o seu corpo,\npresentes em cada símbolo. Esses furos proporcionam\num gasto de tinta menor na hora da impressão."
+        },
+        {
+          "tipo": "figura",
+          "imagem": "data/enem/2018/img/blocos/regular_D2_CD7_Q151_f1.png",
+          "motivo": "figura"
+        },
+        {
+          "tipo": "texto",
+          "texto": "Disponível em: www.goo.gl. Acesso em: 2 dez. 2017 (adaptado).\nSuponha que a palavra ECO esteja escrita nessa fonte,\ncom tamanho 192, e que seja composta por letras formadas\npor quadrados de lados x com furos circulares de raio\nr = x/3. Para que a área a ser pintada seja reduzida a 1/16\nda área inicial, pretende-se reduzir o tamanho da fonte.\nSabe-se que, ao alterar o tamanho da fonte, o tamanho\nda letra é alterado na mesma proporção.\nNessas condições, o tamanho adequado da fonte será"
+        }
+      ],
+      "enunciado": "A Ecofont possui design baseado na velha fonte\nVera Sans. Porém, ela tem um diferencial: pequenos\nburaquinhos circulares congruentes, e em todo o seu corpo,\npresentes em cada símbolo. Esses furos proporcionam\num gasto de tinta menor na hora da impressão.\n\nDisponível em: www.goo.gl. Acesso em: 2 dez. 2017 (adaptado).\nSuponha que a palavra ECO esteja escrita nessa fonte,\ncom tamanho 192, e que seja composta por letras formadas\npor quadrados de lados x com furos circulares de raio\nr = x/3. Para que a área a ser pintada seja reduzida a 1/16\nda área inicial, pretende-se reduzir o tamanho da fonte.\nSabe-se que, ao alterar o tamanho da fonte, o tamanho\nda letra é alterado na mesma proporção.\nNessas condições, o tamanho adequado da fonte será",
+      "revisar": []
+    },
+    "atualizado": "2026-12-08",
+    "nota": "Frações x/3 e 1/16 com algarismos em subscrito (\"ₓ/₃\", \"₁/₁₆\")."
+  },
+  "2018-regular-D2-CD7-Q152": {
+    "campos": {
+      "blocos": [
+        {
+          "tipo": "texto",
+          "texto": "Para criar um logotipo, um profissional da área de\ndesign gráfico deseja construí-lo utilizando o conjunto de\npontos do plano na forma de um triângulo, exatamente\ncomo mostra a imagem."
+        },
+        {
+          "tipo": "figura",
+          "imagem": "data/enem/2018/img/blocos/regular_D2_CD7_Q152_f1.png",
+          "motivo": "figura"
+        },
+        {
+          "tipo": "texto",
+          "texto": "Para construir tal imagem utilizando uma ferramenta\ngráfica, será necessário escrever algebricamente o\nconjunto que representa os pontos desse gráfico.\nEsse conjunto é dado pelos pares ordenados (x; y) ∈ ℕ × ℕ,\ntais que"
+        }
+      ],
+      "enunciado": "Para criar um logotipo, um profissional da área de\ndesign gráfico deseja construí-lo utilizando o conjunto de\npontos do plano na forma de um triângulo, exatamente\ncomo mostra a imagem.\n\nPara construir tal imagem utilizando uma ferramenta\ngráfica, será necessário escrever algebricamente o\nconjunto que representa os pontos desse gráfico.\nEsse conjunto é dado pelos pares ordenados (x; y) ∈ ℕ × ℕ,\ntais que",
+      "revisar": []
+    },
+    "atualizado": "2026-12-08",
+    "nota": "Linha \"Esse conjunto é dado pelos pares ordenados (x; y) ∈ ℕ × ℕ,\" virou figura (cortada); transcrita."
+  },
+  "2018-regular-D2-CD7-Q162": {
+    "campos": {
+      "blocos": [
+        {
+          "tipo": "texto",
+          "texto": "Torneios de tênis, em geral, são disputados em\nsistema de eliminatória simples. Nesse sistema, são\ndisputadas partidas entre dois competidores, com a\neliminação do perdedor e promoção do vencedor para\na fase seguinte. Dessa forma, se na 1ª fase o torneio\nconta com 2n competidores, então na 2ª fase restarão n\ncompetidores, e assim sucessivamente até a partida final.\nEm um torneio de tênis, disputado nesse sistema,\nparticipam 128 tenistas.\nPara se definir o campeão desse torneio, o número de\npartidas necessárias é dado por"
+        }
+      ],
+      "enunciado": "Torneios de tênis, em geral, são disputados em\nsistema de eliminatória simples. Nesse sistema, são\ndisputadas partidas entre dois competidores, com a\neliminação do perdedor e promoção do vencedor para\na fase seguinte. Dessa forma, se na 1ª fase o torneio\nconta com 2n competidores, então na 2ª fase restarão n\ncompetidores, e assim sucessivamente até a partida final.\nEm um torneio de tênis, disputado nesse sistema,\nparticipam 128 tenistas.\nPara se definir o campeão desse torneio, o número de\npartidas necessárias é dado por",
+      "revisar": []
+    },
+    "atualizado": "2026-12-08",
+    "nota": "Três linhas do texto (com 1ª, 2ª e 2n) viraram figura; transcritas."
+  },
+  "2018-regular-D2-CD7-Q164": {
+    "campos": {
+      "alternativas": {
+        "A": "16º",
+        "B": "22º",
+        "C": "23º",
+        "D": "25º",
+        "E": "32º"
+      },
+      "revisar": []
+    },
+    "atualizado": "2026-12-08",
+    "nota": "Alternativas com ᵒ no lugar do ordinal º."
+  },
+  "2018-regular-D2-CD7-Q165": {
+    "campos": {
+      "alternativas": {
+        "A": "A₁₀⁴",
+        "B": "C₁₀⁴",
+        "C": "C₄² × C₆² × 2 × 2",
+        "D": "A₄² × A₆² × 2 × 2",
+        "E": "C₄² × C₆²"
+      },
+      "revisar": []
+    },
+    "atualizado": "2026-12-08",
+    "nota": "Alternativas com índices fora de ordem e \"×\" perdido (\"C²₄C²₆ 2× 2\")."
+  },
+  "2018-regular-D2-CD7-Q157": {
+    "campos": {
+      "blocos": [
+        {
+          "tipo": "texto",
+          "texto": "Um mapa é a representação reduzida e simplificada\nde uma localidade. Essa redução, que é feita com o\nuso de uma escala, mantém a proporção do espaço\nrepresentado em relação ao espaço real.\nCerto mapa tem escala 1 : 58 000 000."
+        },
+        {
+          "tipo": "figura",
+          "imagem": "data/enem/2018/img/blocos/regular_D2_CD7_Q157_f1.png",
+          "motivo": "figura"
+        },
+        {
+          "tipo": "texto",
+          "texto": "Disponível em: http://oblogdedaynabrigth.blogspot.com.br. Acesso em: 9 ago. 2012.\nConsidere que, nesse mapa, o segmento de reta que\nliga o navio à marca do tesouro meça 7,6 cm.\nA medida real, em quilômetro, desse segmento de reta é"
+        }
+      ],
+      "enunciado": "Um mapa é a representação reduzida e simplificada\nde uma localidade. Essa redução, que é feita com o\nuso de uma escala, mantém a proporção do espaço\nrepresentado em relação ao espaço real.\nCerto mapa tem escala 1 : 58 000 000.\n\nDisponível em: http://oblogdedaynabrigth.blogspot.com.br. Acesso em: 9 ago. 2012.\nConsidere que, nesse mapa, o segmento de reta que\nliga o navio à marca do tesouro meça 7,6 cm.\nA medida real, em quilômetro, desse segmento de reta é",
+      "revisar": []
+    },
+    "atualizado": "2026-12-08",
+    "nota": "Escala sem espaço antes dos dois-pontos; linha em branco espúria após a referência."
+  },
+  "2018-regular-D2-CD7-Q168": {
+    "campos": {
+      "blocos": [
+        {
+          "tipo": "texto",
+          "texto": "A raiva é uma doença viral e infecciosa, transmitida\npor mamíferos. A campanha nacional de vacinação\nantirrábica tem o objetivo de controlar a circulação\ndo vírus da raiva canina e felina, prevenindo a raiva\nhumana. O gráfico mostra a cobertura (porcentagem\nde vacinados) da campanha, em cães, nos anos de\n2013, 2015 e 2017, no município de Belo Horizonte,\nem Minas Gerais. Os valores das coberturas dos\nanos de 2014 e 2016 não estão informados no\ngráfico e deseja-se estimá-los. Para tal, levou-se\nem consideração que a variação na cobertura de\nvacinação da campanha antirrábica, nos períodos de\n2013 a 2015 e de 2015 a 2017, deu-se de forma linear."
+        },
+        {
+          "tipo": "figura",
+          "imagem": "data/enem/2018/img/blocos/regular_D2_CD7_Q168_f1_ed.png",
+          "motivo": "figura"
+        },
+        {
+          "tipo": "texto",
+          "texto": "Disponível em: http://pni.datasus.gov.br. Acesso em: 5 nov. 2017.\nQual teria sido a cobertura dessa campanha no ano de 2014?"
+        }
+      ],
+      "enunciado": "A raiva é uma doença viral e infecciosa, transmitida\npor mamíferos. A campanha nacional de vacinação\nantirrábica tem o objetivo de controlar a circulação\ndo vírus da raiva canina e felina, prevenindo a raiva\nhumana. O gráfico mostra a cobertura (porcentagem\nde vacinados) da campanha, em cães, nos anos de\n2013, 2015 e 2017, no município de Belo Horizonte,\nem Minas Gerais. Os valores das coberturas dos\nanos de 2014 e 2016 não estão informados no\ngráfico e deseja-se estimá-los. Para tal, levou-se\nem consideração que a variação na cobertura de\nvacinação da campanha antirrábica, nos períodos de\n2013 a 2015 e de 2015 a 2017, deu-se de forma linear.\n\nDisponível em: http://pni.datasus.gov.br. Acesso em: 5 nov. 2017.\nQual teria sido a cobertura dessa campanha no ano de 2014?",
+      "revisar": []
+    },
+    "atualizado": "2026-12-08",
+    "nota": "Gráfico sem o eixo dos anos (rótulos 2013…2017 soltos no texto); recortado de novo."
+  },
+  "2018-regular-D2-CD7-Q170": {
+    "campos": {
+      "blocos": [
+        {
+          "tipo": "texto",
+          "texto": "Em 2014 foi inaugurada a maior roda-gigante do\nmundo, a High Roller, situada em Las Vegas. A figura\nrepresenta um esboço dessa roda-gigante, no qual o\nponto A representa uma de suas cadeiras:"
+        },
+        {
+          "tipo": "figura",
+          "imagem": "data/enem/2018/img/blocos/regular_D2_CD7_Q170_f1_ed.png",
+          "motivo": "figura"
+        },
+        {
+          "tipo": "texto",
+          "texto": "Disponível em: http://en.wikipedia.org. Acesso em: 22 abr. 2014 (adaptado).\n\nA partir da posição indicada, em que o segmento OA\nse encontra paralelo ao plano do solo, rotaciona-se a\nHigh Roller no sentido anti-horário, em torno do ponto O.\nSejam t o ângulo determinado pelo segmento OA em\nrelação à sua posição inicial, e f a função que descreve\na altura do ponto A, em relação ao solo, em função de t.\n\nApós duas voltas completas, f tem o seguinte gráfico:"
+        },
+        {
+          "tipo": "figura",
+          "imagem": "data/enem/2018/img/blocos/regular_D2_CD7_Q170_f3.png",
+          "motivo": "figura"
+        },
+        {
+          "tipo": "texto",
+          "texto": "A expressão da função altura é dada por"
+        }
+      ],
+      "enunciado": "Em 2014 foi inaugurada a maior roda-gigante do\nmundo, a High Roller, situada em Las Vegas. A figura\nrepresenta um esboço dessa roda-gigante, no qual o\nponto A representa uma de suas cadeiras:\n\nDisponível em: http://en.wikipedia.org. Acesso em: 22 abr. 2014 (adaptado).\n\nA partir da posição indicada, em que o segmento OA\nse encontra paralelo ao plano do solo, rotaciona-se a\nHigh Roller no sentido anti-horário, em torno do ponto O.\nSejam t o ângulo determinado pelo segmento OA em\nrelação à sua posição inicial, e f a função que descreve\na altura do ponto A, em relação ao solo, em função de t.\n\nApós duas voltas completas, f tem o seguinte gráfico:\n\nA expressão da função altura é dada por",
+      "revisar": [],
+      "alternativas": {
+        "A": "f(t) = 80sen(t) + 88",
+        "B": "f(t) = 80cos(t) + 88",
+        "C": "f(t) = 88cos(t) + 168",
+        "D": "f(t) = 168sen(t) + 88cos(t)",
+        "E": "f(t) = 88sen(t) + 168cos(t)"
+      }
+    },
+    "atualizado": "2026-12-08",
+    "nota": "Seta de rotação da roda-gigante ficou numa figura à parte; unida num recorte só."
+  },
+  "2018-regular-D2-CD7-Q171": {
+    "campos": {
+      "blocos": [
+        {
+          "tipo": "texto",
+          "texto": "A rosa dos ventos é uma figura que representa oito\nsentidos, que dividem o círculo em partes iguais."
+        },
+        {
+          "tipo": "figura",
+          "imagem": "data/enem/2018/img/blocos/regular_D2_CD7_Q171_f1.png",
+          "motivo": "figura"
+        },
+        {
+          "tipo": "texto",
+          "texto": "Uma câmera de vigilância está fixada no teto de um\nshopping e sua lente pode ser direcionada remotamente,\natravés de um controlador, para qualquer sentido. A lente\nda câmera está apontada inicialmente no sentido Oeste\ne o seu controlador efetua três mudanças consecutivas,\na saber:\n• 1ª mudança: 135º no sentido anti-horário;\n• 2ª mudança: 60º no sentido horário;\n• 3ª mudança: 45º no sentido anti-horário.\nApós a 3ª mudança, ele é orientado a reposicionar\na câmera, com a menor amplitude possível, no sentido\nNoroeste (NO) devido a um movimento suspeito de\num cliente.\nQual mudança de sentido o controlador deve efetuar para\nreposicionar a câmera?"
+        }
+      ],
+      "enunciado": "A rosa dos ventos é uma figura que representa oito\nsentidos, que dividem o círculo em partes iguais.\n\nUma câmera de vigilância está fixada no teto de um\nshopping e sua lente pode ser direcionada remotamente,\natravés de um controlador, para qualquer sentido. A lente\nda câmera está apontada inicialmente no sentido Oeste\ne o seu controlador efetua três mudanças consecutivas,\na saber:\n• 1ª mudança: 135º no sentido anti-horário;\n• 2ª mudança: 60º no sentido horário;\n• 3ª mudança: 45º no sentido anti-horário.\nApós a 3ª mudança, ele é orientado a reposicionar\na câmera, com a menor amplitude possível, no sentido\nNoroeste (NO) devido a um movimento suspeito de\num cliente.\nQual mudança de sentido o controlador deve efetuar para\nreposicionar a câmera?",
+      "revisar": []
+    },
+    "atualizado": "2026-12-08",
+    "nota": "Ordinais com ᵃ no lugar de ª."
+  },
+  "2018-regular-D2-CD7-Q169": {
+    "campos": {
+      "blocos": [
+        {
+          "tipo": "texto",
+          "texto": "Uma empresa de comunicação tem a tarefa de\nelaborar um material publicitário de um estaleiro para\ndivulgar um novo navio, equipado com um guindaste de\n15 m de altura e uma esteira de 90 m de comprimento.\nNo desenho desse navio, a representação do guindaste\ndeve ter sua altura entre 0,5 cm e 1 cm, enquanto a\nesteira deve apresentar comprimento superior a 4 cm.\nTodo o desenho deverá ser feito em uma escala 1 : X.\nOs valores possíveis para X são, apenas,"
+        }
+      ],
+      "enunciado": "Uma empresa de comunicação tem a tarefa de\nelaborar um material publicitário de um estaleiro para\ndivulgar um novo navio, equipado com um guindaste de\n15 m de altura e uma esteira de 90 m de comprimento.\nNo desenho desse navio, a representação do guindaste\ndeve ter sua altura entre 0,5 cm e 1 cm, enquanto a\nesteira deve apresentar comprimento superior a 4 cm.\nTodo o desenho deverá ser feito em uma escala 1 : X.\nOs valores possíveis para X são, apenas,",
+      "revisar": []
+    },
+    "atualizado": "2026-12-08",
+    "nota": "Escala sem espaço antes dos dois-pontos."
+  },
+  "2018-regular-D2-CD7-Q173": {
+    "campos": {
+      "blocos": [
+        {
+          "tipo": "texto",
+          "texto": "Os guindastes são fundamentais em canteiros de obras, no manejo de materiais pesados como vigas de aço.\nA figura ilustra uma sequência de estágios em que um guindaste iça uma viga de aço que se encontra inicialmente\nno solo."
+        },
+        {
+          "tipo": "figura",
+          "imagem": "data/enem/2018/img/blocos/regular_D2_CD7_Q173_f1.png",
+          "motivo": "figura"
+        },
+        {
+          "tipo": "texto",
+          "texto": "Na figura, o ponto O representa a projeção ortogonal do cabo de aço sobre o plano do chão e este se mantém\nna vertical durante todo o movimento de içamento da viga, que se inicia no tempo t = 0 (estágio 1) e finaliza no\ntempo t_f (estágio 3). Uma das extremidades da viga é içada verticalmente a partir do ponto O, enquanto que a outra\nextremidade desliza sobre o solo em direção ao ponto O. Considere que o cabo de aço utilizado pelo guindaste\npara içar a viga fique sempre na posição vertical. Na figura, o ponto M representa o ponto médio do segmento que\nrepresenta a viga.\nO gráfico que descreve a distância do ponto M ao ponto O, em função do tempo, entre t = 0 e t_f, é"
+        }
+      ],
+      "enunciado": "Os guindastes são fundamentais em canteiros de obras, no manejo de materiais pesados como vigas de aço.\nA figura ilustra uma sequência de estágios em que um guindaste iça uma viga de aço que se encontra inicialmente\nno solo.\n\nNa figura, o ponto O representa a projeção ortogonal do cabo de aço sobre o plano do chão e este se mantém\nna vertical durante todo o movimento de içamento da viga, que se inicia no tempo t = 0 (estágio 1) e finaliza no\ntempo t_f (estágio 3). Uma das extremidades da viga é içada verticalmente a partir do ponto O, enquanto que a outra\nextremidade desliza sobre o solo em direção ao ponto O. Considere que o cabo de aço utilizado pelo guindaste\npara içar a viga fique sempre na posição vertical. Na figura, o ponto M representa o ponto médio do segmento que\nrepresenta a viga.\nO gráfico que descreve a distância do ponto M ao ponto O, em função do tempo, entre t = 0 e t_f, é",
+      "revisar": []
+    },
+    "atualizado": "2026-12-08",
+    "nota": "Índice de t_f perdido (\"tf\")."
+  },
+  "2018-regular-D2-CD7-Q180": {
+    "campos": {
+      "blocos": [
+        {
+          "tipo": "texto",
+          "texto": "Para decorar um cilindro circular reto será usada uma\nfaixa retangular de papel transparente, na qual está\ndesenhada em negrito uma diagonal que forma 30° com a\nborda inferior. O raio da base do cilindro mede 6/π cm, e ao\nenrolar a faixa obtém-se uma linha em formato de hélice,\ncomo na figura."
+        },
+        {
+          "tipo": "figura",
+          "imagem": "data/enem/2018/img/blocos/regular_D2_CD7_Q180_f1_ed.png",
+          "motivo": "figura"
+        },
+        {
+          "tipo": "texto",
+          "texto": "O valor da medida da altura do cilindro, em centímetro, é"
+        }
+      ],
+      "enunciado": "Para decorar um cilindro circular reto será usada uma\nfaixa retangular de papel transparente, na qual está\ndesenhada em negrito uma diagonal que forma 30° com a\nborda inferior. O raio da base do cilindro mede 6/π cm, e ao\nenrolar a faixa obtém-se uma linha em formato de hélice,\ncomo na figura.\n\nO valor da medida da altura do cilindro, em centímetro, é",
+      "revisar": [],
+      "alternativas": {
+        "A": "36√3",
+        "B": "24√3",
+        "C": "4√3",
+        "D": "36",
+        "E": "72"
+      },
+      "alternativas_imagem": {}
+    },
+    "atualizado": "2026-12-08",
+    "nota": "Fração 6/π espalhada no texto (\"6\" e \"π⃗\" em linhas soltas); figura partida em duas, unida; alternativas A–C (36√3, 24√3, 4√3) só em imagem e D–E em texto: tudo em texto."
+  },
+  "2018-regular-D2-CD7-Q179": {
+    "campos": {
+      "alternativas": {
+        "A": "14",
+        "B": "12",
+        "C": "7√2",
+        "D": "6 + 4√2",
+        "E": "6 + 2√2"
+      },
+      "alternativas_imagem": {},
+      "revisar": []
+    },
+    "atualizado": "2026-12-08",
+    "nota": "Alternativas C–E (com raiz) só em imagem e A–B em texto; todas transcritas como texto."
   }
 }
