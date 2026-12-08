@@ -4396,5 +4396,603 @@
    "https://curso-objetivo.br/vestibular/resolucao_comentada/enem/2019/2dia/enem2019_2dia.pdf",
    "https://descomplica.com.br/gabarito-enem/questoes/2019/segundo-dia"
   ]
+ },
+ "151": {
+  "enunciado": "Três sócios abriram uma fábrica com **R$ 1 000 000,00**, considerando que cada um entrou com **um terço**. Depois, um **quarto sócio** entrou e os quatro investiram mais **R$ 800 000,00**, **um quarto** cada. A fábrica foi vendida por **R$ 1 800 000,00**, dividido em proporção ao **total investido** por cada um.\n\nA pergunta: que porcentagens, aproximadamente, receberam cada sócio inicial e o quarto sócio?",
+  "correta": "**1. Investimento de cada sócio inicial:** 1 000 000/3 + 800 000/4 ≈ 333 333 + 200 000 = **533 333**.\n\n**2. Investimento do quarto sócio:** 800 000/4 = **200 000**.\n\n**3. Total investido:** 1 800 000 (confere: 3 × 533 333 + 200 000).\n\n**4. Porcentagens:**\n- sócio inicial: 533 333 / 1 800 000 ≈ **29,63%**\n- quarto sócio: 200 000 / 1 800 000 ≈ **11,11%**\n\nResposta **A** (29,60 e 11,11).",
+  "distratores": {
+   "B": "13,89% equivale a 250 000 de 1 800 000, como se o quarto sócio tivesse investido um quarto de 1 000 000; e 28,70 é o que sobra dividido por três: (100 − 13,89)/3.",
+   "C": "25% para cada um ignora que os três primeiros investiram muito mais que o quarto.",
+   "D": "18,52% = 333 333/1 800 000: conta só o investimento inicial dos três primeiros e esquece a segunda parte (200 000 de cada).",
+   "E": "12,96% para os sócios iniciais não sai das contas da questão; os quatro somariam bem menos que 100%."
+  },
+  "dica": "Some **tudo** o que cada sócio investiu nas duas etapas e divida pelo total investido.",
+  "recursos": [
+   {
+    "titulo": "Resolução comentada do ENEM 2019, 2º dia (Curso Objetivo)",
+    "url": "https://curso-objetivo.br/vestibular/resolucao_comentada/enem/2019/2dia/enem2019_2dia.pdf",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Curso Objetivo"
+   },
+   {
+    "titulo": "Prova do ENEM 2019, 2º dia: todas as questões comentadas (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2019/segundo-dia",
+    "tipo": "comentario",
+    "trecho": "analise",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "razões e proporções",
+    "subtopico": "Divisão proporcional ao capital investido"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "porcentagem e juros",
+    "subtopico": "Participação percentual de cada sócio"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** fazer uma divisão proporcional com investimentos em duas etapas.\n\n**O que facilita:** o total investido é igual ao valor da venda.\n\n**O que dificulta:** lembrar que os três primeiros participaram das duas etapas. Conferimos as origens de B (250 000/1 800 000 e o restante dividido por três), C e D; não achamos origem para E. **Segundo caminho:** as quatro porcentagens precisam somar 100%: 3 × 29,63 + 11,11 = 100,00.\n\n**Sem resolução específica consultada:** o limite de buscas da sessão acabou antes desta questão (só a resolução geral do 2º dia do Curso Objetivo e o índice do Descomplica foram vistos nas buscas). Por isso a resposta foi refeita por dois caminhos, descritos acima, e confere com o gabarito oficial.\n\n**Dados do INEP:** H16 (resolver situação-problema envolvendo a variação de grandezas, direta ou inversamente proporcionais).",
+   "em_sala": "Proponha uma sociedade fictícia na turma, com aportes diferentes em datas diferentes, e peça a divisão de um lucro. Compare a divisão igualitária com a proporcional.",
+   "atualidades": "Contratos sociais de empresas registram a participação de cada sócio no capital; é ela que define a divisão de lucros e o valor recebido numa venda.",
+   "recursos": [
+    {
+     "titulo": "Resolução comentada do ENEM 2019, 2º dia (Curso Objetivo)",
+     "url": "https://curso-objetivo.br/vestibular/resolucao_comentada/enem/2019/2dia/enem2019_2dia.pdf",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Prova do ENEM 2019, 2º dia: todas as questões comentadas (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2019/segundo-dia",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://curso-objetivo.br/vestibular/resolucao_comentada/enem/2019/2dia/enem2019_2dia.pdf",
+   "https://descomplica.com.br/gabarito-enem/questoes/2019/segundo-dia"
+  ]
+ },
+ "152": {
+  "enunciado": "Uma prefeitura vai pagar **R$ 31 000,00** a três empresas, em valores **inversamente proporcionais** à idade das máquinas: **2, 3 e 5 anos**.\n\nA pergunta: quanto recebe a empresa da máquina mais velha?",
+  "correta": "Inversamente proporcional: cada valor é k/idade.\n\nk/2 + k/3 + k/5 = 31 000\nk × (15 + 10 + 6)/30 = 31 000 → k × 31/30 = 31 000 → **k = 30 000**\n\nMáquina de 5 anos: 30 000/5 = **R$ 6 000,00**. (As outras: 15 000 e 10 000; soma 31 000.) Resposta **B**.",
+  "distratores": {
+   "A": "3 100 = 31 000/10: divide pelo total de anos (2 + 3 + 5), sem fazer a proporção.",
+   "C": "6 200 = 31 000 × 2/10: usa proporção **direta** com o valor errado (o de idade 2).",
+   "D": "15 000 é o que recebe a máquina de **2 anos** (a mais nova), não a mais velha.",
+   "E": "15 500 = 31 000 × 5/10: proporção **direta** à idade, o contrário do edital."
+  },
+  "dica": "Inversamente proporcional: a parte é k/idade. Ache k pela soma total e confira que a máquina mais velha recebe **menos**.",
+  "recursos": [
+   {
+    "titulo": "Resolução comentada do ENEM 2019, 2º dia (Curso Objetivo)",
+    "url": "https://curso-objetivo.br/vestibular/resolucao_comentada/enem/2019/2dia/enem2019_2dia.pdf",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Curso Objetivo"
+   },
+   {
+    "titulo": "Prova do ENEM 2019, 2º dia: todas as questões comentadas (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2019/segundo-dia",
+    "tipo": "comentario",
+    "trecho": "analise",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "razões e proporções",
+    "subtopico": "Divisão inversamente proporcional"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** fazer uma divisão inversamente proporcional.\n\n**O que facilita:** os números dão k inteiro.\n\n**O que dificulta:** não confundir com proporção direta (E) e identificar qual máquina é a mais velha (D). Conferimos todas as origens. **Segundo caminho:** as partes são proporcionais a 1/2 : 1/3 : 1/5 = 15 : 10 : 6 (31 partes); cada parte vale 1 000; a máquina de 5 anos fica com 6 partes = 6 000.\n\n**Sem resolução específica consultada:** o limite de buscas da sessão acabou antes desta questão (só a resolução geral do 2º dia do Curso Objetivo e o índice do Descomplica foram vistos nas buscas). Por isso a resposta foi refeita por dois caminhos, descritos acima, e confere com o gabarito oficial.\n\n**Dados do INEP:** H16 (resolver situação-problema envolvendo a variação de grandezas, direta ou inversamente proporcionais).",
+   "em_sala": "Discuta com a turma se pagar menos por máquinas mais velhas é justo e invente outras regras (diretamente proporcional à potência, por exemplo) para comparar.",
+   "atualidades": "Licitações públicas seguem a Lei 14.133/2021, que exige critérios objetivos de julgamento definidos no edital.",
+   "recursos": [
+    {
+     "titulo": "Resolução comentada do ENEM 2019, 2º dia (Curso Objetivo)",
+     "url": "https://curso-objetivo.br/vestibular/resolucao_comentada/enem/2019/2dia/enem2019_2dia.pdf",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Prova do ENEM 2019, 2º dia: todas as questões comentadas (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2019/segundo-dia",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://curso-objetivo.br/vestibular/resolucao_comentada/enem/2019/2dia/enem2019_2dia.pdf",
+   "https://descomplica.com.br/gabarito-enem/questoes/2019/segundo-dia"
+  ]
+ },
+ "153": {
+  "enunciado": "Segundo o IBGE, o rendimento médio mensal era **R$ 1 250,00** em 2000. Em 2010 aumentou **7,2%** em relação a 2000. Para 2020, projeta-se um valor **10% maior** que o de 2010.\n\nA pergunta: qual será o rendimento médio em 2020?",
+  "correta": "Os aumentos são **sucessivos**: o de 10% incide sobre o valor de 2010, que já tem os 7,2%.\n\n- 2010: 1 250 × 1,072 = **1 340,00**\n- 2020: 1 340 × 1,10 = **1 474,00**\n\nResposta **E**.",
+  "distratores": {
+   "A": "1 340,00 é o rendimento de **2010**; falta aplicar os 10%.",
+   "B": "1 349,00 = 1 250 + 7,2% + 0,72%: aplica os 10% só sobre o **aumento** de 7,2%, e não sobre o valor todo.",
+   "C": "1 375,00 = 1 250 × 1,10: aplica só os 10%, esquecendo os 7,2%.",
+   "D": "1 465,00 = 1 250 × 1,172: **soma** as porcentagens (7,2% + 10%) em vez de aplicá-las uma depois da outra."
+  },
+  "dica": "Aumentos sucessivos se **multiplicam**: (1 + 0,072) × (1 + 0,10). Somar porcentagens dá um valor menor que o real.",
+  "recursos": [
+   {
+    "titulo": "Resolução comentada do ENEM 2019, 2º dia (Curso Objetivo)",
+    "url": "https://curso-objetivo.br/vestibular/resolucao_comentada/enem/2019/2dia/enem2019_2dia.pdf",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Curso Objetivo"
+   },
+   {
+    "titulo": "Prova do ENEM 2019, 2º dia: todas as questões comentadas (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2019/segundo-dia",
+    "tipo": "comentario",
+    "trecho": "analise",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "porcentagem e juros",
+    "subtopico": "Aumentos percentuais sucessivos"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** aplicar aumentos percentuais sucessivos.\n\n**O que facilita:** os números dão valores exatos.\n\n**O que dificulta:** D é a armadilha clássica (somar 7,2% + 10%); conferimos todas as origens. **Segundo caminho:** fator total 1,072 × 1,1 = 1,1792 (aumento de 17,92%); 1 250 × 1,1792 = 1 474.\n\n**Sem resolução específica consultada:** o limite de buscas da sessão acabou antes desta questão (só a resolução geral do 2º dia do Curso Objetivo e o índice do Descomplica foram vistos nas buscas). Por isso a resposta foi refeita por dois caminhos, descritos acima, e confere com o gabarito oficial.\n\n**Dados do INEP:** H3 (resolver situação-problema envolvendo conhecimentos numéricos).",
+   "em_sala": "Mostre com um exemplo simples (R$ 100 com dois aumentos de 10%) por que o resultado é 121 e não 120. Depois use dados reais de salário mínimo para calcular aumentos acumulados.",
+   "atualidades": "Reajustes de aluguel, salário e inflação acumulada são sempre calculados por multiplicação de fatores; o IBGE divulga o IPCA acumulado dessa forma.",
+   "recursos": [
+    {
+     "titulo": "Resolução comentada do ENEM 2019, 2º dia (Curso Objetivo)",
+     "url": "https://curso-objetivo.br/vestibular/resolucao_comentada/enem/2019/2dia/enem2019_2dia.pdf",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Prova do ENEM 2019, 2º dia: todas as questões comentadas (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2019/segundo-dia",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://curso-objetivo.br/vestibular/resolucao_comentada/enem/2019/2dia/enem2019_2dia.pdf",
+   "https://descomplica.com.br/gabarito-enem/questoes/2019/segundo-dia"
+  ]
+ },
+ "154": {
+  "enunciado": "A magnitude local de um terremoto é **Mₛ = 3,30 + log(A·f)**, com A em micrômetros e f em hertz. Um quadro classifica: pequeno (0 a 3,9), ligeiro (4,0 a 4,9), **moderado (5,0 a 5,9)**, grande (6,0 a 9,9), extremo (≥ 10,0). Um terremoto teve **A = 2 000 µm** e **f = 0,2 Hz**. Use log 2 = 0,3.\n\nA pergunta: como o terremoto é descrito?",
+  "correta": "**1. Produto:** A·f = 2 000 × 0,2 = **400**.\n\n**2. Logaritmo:** log 400 = log(4 × 100) = log 4 + log 100 = 2 × 0,3 + 2 = **2,6**.\n\n**3. Magnitude:** Mₛ = 3,30 + 2,6 = **5,9**.\n\n5,9 está na faixa de 5,0 a 5,9: **moderado**. Resposta **C**.",
+  "distratores": {
+   "A": "Pequeno seria Mₛ ≤ 3,9: é o que sai se o 3,30 for esquecido (só log 400 = 2,6).",
+   "B": "Ligeiro exigiria Mₛ entre 4,0 e 4,9; não encontramos uma conta da questão que leve a esse intervalo.",
+   "D": "Grande sai de ignorar a frequência: 3,30 + log 2 000 = 3,30 + 3,3 = 6,6.",
+   "E": "Extremo exigiria Mₛ ≥ 10, ou seja, A·f ≥ 10^6,7, muito acima de 400."
+  },
+  "dica": "Use log(a·b) = log a + log b e escreva 400 como 4 × 10²; log 4 = 2 × log 2.",
+  "recursos": [
+   {
+    "titulo": "Resolução comentada do ENEM 2019, 2º dia (Curso Objetivo)",
+    "url": "https://curso-objetivo.br/vestibular/resolucao_comentada/enem/2019/2dia/enem2019_2dia.pdf",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Curso Objetivo"
+   },
+   {
+    "titulo": "Prova do ENEM 2019, 2º dia: todas as questões comentadas (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2019/segundo-dia",
+    "tipo": "comentario",
+    "trecho": "analise",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos algébricos",
+    "topico": "funções algébricas do 1.º e do 2.º graus, polinomiais, racionais, exponenciais e logarítmicas",
+    "subtopico": "Propriedades dos logaritmos na escala Richter"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** aplicar propriedades de logaritmo numa fórmula dada.\n\n**O que facilita:** a fórmula e o log 2 são fornecidos.\n\n**O que dificulta:** decompor 400 e o resultado ficar no limite da faixa (5,9). **Segundo caminho:** log(2 000 × 0,2) = log 2 000 + log 0,2 = (0,3 + 3) + (0,3 − 1) = 2,6; Mₛ = 5,9.\n\n**Sem resolução específica consultada:** o limite de buscas da sessão acabou antes desta questão (só a resolução geral do 2º dia do Curso Objetivo e o índice do Descomplica foram vistos nas buscas). Por isso a resposta foi refeita por dois caminhos, descritos acima, e confere com o gabarito oficial.\n\n**Dados do INEP:** H21 (resolver situação-problema cuja modelagem envolva conhecimentos algébricos).",
+   "em_sala": "Mostre que cada ponto na escala Richter multiplica a amplitude por 10. Peça que os alunos comparem um tremor de 5,9 com um de 6,9 e um de 7,9 em termos de amplitude.",
+   "atualidades": "O Brasil tem tremores de pequena e moderada magnitude, registrados pela Rede Sismográfica Brasileira; o maior já registrado no país teve magnitude 6,2 (Mato Grosso, 1955).",
+   "recursos": [
+    {
+     "titulo": "Resolução comentada do ENEM 2019, 2º dia (Curso Objetivo)",
+     "url": "https://curso-objetivo.br/vestibular/resolucao_comentada/enem/2019/2dia/enem2019_2dia.pdf",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Prova do ENEM 2019, 2º dia: todas as questões comentadas (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2019/segundo-dia",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://curso-objetivo.br/vestibular/resolucao_comentada/enem/2019/2dia/enem2019_2dia.pdf",
+   "https://descomplica.com.br/gabarito-enem/questoes/2019/segundo-dia"
+  ]
+ },
+ "155": {
+  "enunciado": "Peças falsificadas apreendidas foram cadastradas com o código: 1 rolamento, 2 pastilha de freio, 3 caixa de direção, 4 catalisador, 5 amortecedor. A sequência obtida foi 5, 4, 3, 2, 1, 2, 3, 4, 5, 4, 3, 2, 1, 2, 3, 4, ..., com a **repetição de um bloco**.\n\nA pergunta: qual foi o 2 015º item cadastrado?",
+  "correta": "**1. Bloco que se repete:** 5, 4, 3, 2, 1, 2, 3, 4 (**8 termos**); depois recomeça no 5.\n\n**2. Posição dentro do bloco:** 2 015 = 8 × 251 + **7**. O 2 015º item é o **7º termo** do bloco.\n\n**3. 7º termo:** 5, 4, 3, 2, 1, 2, **3** → código 3 = **caixa de direção**. Resposta **E**.",
+  "distratores": {
+   "A": "Rolamento (1) seria a resposta se o bloco tivesse 5 termos (5, 4, 3, 2, 1): 2 015 é múltiplo de 5 e cairia no último, o 1. Mas o bloco tem 8 termos.",
+   "B": "Catalisador (4) seria a resposta se o bloco tivesse 9 termos (5 a 1 e de volta até 5): resto 8, termo 4. Mas o 5 não se repete no fim do bloco.",
+   "C": "Amortecedor (5) é o 1º termo de cada bloco; corresponderia a resto 1, e o resto é 7.",
+   "D": "Pastilha de freio (2) ocupa as posições 4 e 6 do bloco, não a 7."
+  },
+  "dica": "Ache o tamanho do bloco que se repete e use o **resto da divisão** da posição pelo tamanho do bloco.",
+  "recursos": [
+   {
+    "titulo": "Resolução comentada do ENEM 2019, 2º dia (Curso Objetivo)",
+    "url": "https://curso-objetivo.br/vestibular/resolucao_comentada/enem/2019/2dia/enem2019_2dia.pdf",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Curso Objetivo"
+   },
+   {
+    "titulo": "Prova do ENEM 2019, 2º dia: todas as questões comentadas (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2019/segundo-dia",
+    "tipo": "comentario",
+    "trecho": "analise",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "sequências e progressões",
+    "subtopico": "Sequência periódica e resto da divisão"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "divisibilidade",
+    "subtopico": "Resto da divisão por 8"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** reconhecer o período de uma sequência e usar o resto da divisão.\n\n**O que facilita:** a sequência é dada com várias repetições.\n\n**O que dificulta:** contar corretamente o bloco (8 termos, sem repetir o 5 nem o 1). Conferimos: 2 015 mod 5 = 0, mod 9 = 8, mod 8 = 7. **Segundo caminho:** o 2 016º item fecha um bloco (2 016 = 8 × 252) e é o 4; voltando uma posição, o 2 015º é o 3.\n\n**Sem resolução específica consultada:** o limite de buscas da sessão acabou antes desta questão (só a resolução geral do 2º dia do Curso Objetivo e o índice do Descomplica foram vistos nas buscas). Por isso a resposta foi refeita por dois caminhos, descritos acima, e confere com o gabarito oficial.\n\n**Dados do INEP:** H2 (identificar padrões numéricos ou princípios de contagem).",
+   "em_sala": "Peça que os alunos descubram o dia da semana em que cairá uma data futura usando o resto da divisão por 7, e relacione com a questão.",
+   "atualidades": "O Fórum Nacional Contra a Pirataria estima perdas bilionárias com produtos falsificados; autopeças falsas, como freios e amortecedores, colocam vidas em risco.",
+   "recursos": [
+    {
+     "titulo": "Resolução comentada do ENEM 2019, 2º dia (Curso Objetivo)",
+     "url": "https://curso-objetivo.br/vestibular/resolucao_comentada/enem/2019/2dia/enem2019_2dia.pdf",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Prova do ENEM 2019, 2º dia: todas as questões comentadas (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2019/segundo-dia",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://curso-objetivo.br/vestibular/resolucao_comentada/enem/2019/2dia/enem2019_2dia.pdf",
+   "https://descomplica.com.br/gabarito-enem/questoes/2019/segundo-dia"
+  ]
+ },
+ "156": {
+  "enunciado": "Oito amigos, dos quais **dois são canhotos**, vão formar **quatro duplas** de vôlei de praia. **Nenhuma dupla pode ter os dois canhotos**.\n\nA pergunta: de quantas maneiras as duplas podem ser formadas?",
+  "correta": "**1. Total de maneiras sem restrição:** escolher as duplas uma a uma e dividir pela ordem das duplas:\nC(8,2) × C(6,2) × C(4,2) × C(2,2) / 4! = 28 × 15 × 6 × 1 / 24 = **105**.\n\n**2. Maneiras com os dois canhotos juntos:** a dupla deles está fixa; os outros 6 formam 3 duplas: C(6,2) × C(4,2) × C(2,2) / 3! = 15 × 6 / 6 = **15**.\n\n**3. Resposta:** 105 − 15 = **90**. Resposta **C**.",
+  "distratores": {
+   "A": "69 não sai de nenhuma contagem que encontramos; o número correto, conferido por dois caminhos, é 90.",
+   "B": "70 = C(8,4): escolhe 4 pessoas de 8, o que não é formar duplas.",
+   "D": "104 = 105 − 1: desconta só uma formação com os canhotos juntos, mas eles podem estar juntos em 15 formações diferentes.",
+   "E": "105 é o total **sem** a restrição dos canhotos."
+  },
+  "dica": "Conte o total e **subtraia** os casos proibidos. Na formação de grupos, divida pela ordem dos grupos (4! duplas).",
+  "recursos": [
+   {
+    "titulo": "Resolução comentada do ENEM 2019, 2º dia (Curso Objetivo)",
+    "url": "https://curso-objetivo.br/vestibular/resolucao_comentada/enem/2019/2dia/enem2019_2dia.pdf",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Curso Objetivo"
+   },
+   {
+    "titulo": "Prova do ENEM 2019, 2º dia: todas as questões comentadas (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2019/segundo-dia",
+    "tipo": "comentario",
+    "trecho": "analise",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "princípios de contagem",
+    "subtopico": "Divisão em duplas com restrição (complementar)"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** contar agrupamentos não ordenados com uma restrição.\n\n**O que facilita:** o método do complementar.\n\n**O que dificulta:** dividir por 4! (as duplas não têm ordem). **Segundo caminho (contagem direta):** o 1º canhoto escolhe parceiro entre os 6 destros (6 modos); o 2º canhoto escolhe entre os 5 destros restantes (5 modos); os 4 destros que sobraram formam 2 duplas de 3 modos. 6 × 5 × 3 = **90**.\n\n**Sem resolução específica consultada:** o limite de buscas da sessão acabou antes desta questão (só a resolução geral do 2º dia do Curso Objetivo e o índice do Descomplica foram vistos nas buscas). Por isso a resposta foi refeita por dois caminhos, descritos acima, e confere com o gabarito oficial.\n\n**Dados do INEP:** H3 (resolver situação-problema envolvendo conhecimentos numéricos).",
+   "em_sala": "Com 4 alunos, liste à mão todas as formas de fazer 2 duplas (são 3) e compare com a fórmula; depois aumente para 6 alunos e veja a necessidade de dividir pela ordem.",
+   "atualidades": "Sorteios de grupos em campeonatos (como os da Copa do Mundo) usam restrições parecidas, como não colocar duas seleções do mesmo continente no mesmo grupo.",
+   "recursos": [
+    {
+     "titulo": "Resolução comentada do ENEM 2019, 2º dia (Curso Objetivo)",
+     "url": "https://curso-objetivo.br/vestibular/resolucao_comentada/enem/2019/2dia/enem2019_2dia.pdf",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Prova do ENEM 2019, 2º dia: todas as questões comentadas (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2019/segundo-dia",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://curso-objetivo.br/vestibular/resolucao_comentada/enem/2019/2dia/enem2019_2dia.pdf",
+   "https://descomplica.com.br/gabarito-enem/questoes/2019/segundo-dia"
+  ]
+ },
+ "157": {
+  "enunciado": "Uma luminária terá a forma de um **tetraedro truncado**: a partir de um **tetraedro regular**, faz-se um corte paralelo a cada face, de modo que em cada corte **um terço das arestas** seccionadas é removido.\n\nA pergunta: que faces terá a luminária?",
+  "correta": "O tetraedro regular tem **4 faces** triangulares e **4 vértices**.\n\n- **Cortar os 4 vértices** cria **4 faces novas**: cada corte, perto de um vértice e removendo 1/3 das arestas, gera um **triângulo equilátero**.\n- Cada face original (triângulo equilátero) perde as **3 pontas**, cada uma de 1/3 do lado: sobra um **hexágono** com os seis lados iguais a 1/3 da aresta, ou seja, **hexágono regular**.\n\nTotal: **4 hexágonos regulares e 4 triângulos equiláteros**. Resposta **A**.",
+  "distratores": {
+   "B": "São 4 faces originais, e todas viram hexágonos; não só 2.",
+   "C": "Quadriláteros aparecem se só a ponta de cima for cortada (tronco de pirâmide); aqui os 4 vértices são cortados.",
+   "D": "Também imagina um corte único; o tetraedro não tem 3 faces laterais quadriláteras depois do truncamento completo.",
+   "E": "O tetraedro tem 4 faces, então surgem 4 hexágonos, não 3."
+  },
+  "dica": "Truncar todos os vértices: cada **vértice** vira uma face nova (triângulo) e cada **face** original ganha o dobro de lados (triângulo → hexágono).",
+  "recursos": [
+   {
+    "titulo": "Resolução comentada do ENEM 2019, 2º dia (Curso Objetivo)",
+    "url": "https://curso-objetivo.br/vestibular/resolucao_comentada/enem/2019/2dia/enem2019_2dia.pdf",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Curso Objetivo"
+   },
+   {
+    "titulo": "Prova do ENEM 2019, 2º dia: todas as questões comentadas (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2019/segundo-dia",
+    "tipo": "comentario",
+    "trecho": "analise",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos geométricos",
+    "topico": "características das figuras geométricas planas e espaciais",
+    "subtopico": "Tetraedro truncado: faces de um poliedro arquimediano"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** visualizar as faces de um sólido obtido por truncamento.\n\n**O que facilita:** a figura mostra o primeiro corte.\n\n**O que dificulta:** a figura mostra só um corte, o que leva a pensar em tronco de pirâmide (C, D). **Segundo caminho (contagem):** o tetraedro truncado tem 12 vértices e 18 arestas; pela relação de Euler, F = 2 + A − V = 2 + 18 − 12 = 8 faces, o que bate com 4 + 4.\n\n**Sem resolução específica consultada:** o limite de buscas da sessão acabou antes desta questão (só a resolução geral do 2º dia do Curso Objetivo e o índice do Descomplica foram vistos nas buscas). Por isso a resposta foi refeita por dois caminhos, descritos acima, e confere com o gabarito oficial.\n\n**Dados do INEP:** H7 (identificar características de figuras planas ou espaciais).",
+   "em_sala": "Monte um tetraedro de massinha e corte as pontas com uma linha de pesca. Conte faces, vértices e arestas e verifique a relação de Euler.",
+   "atualidades": "Poliedros truncados aparecem em luminárias, embalagens e na bola de futebol clássica, que é um icosaedro truncado (hexágonos e pentágonos).",
+   "recursos": [
+    {
+     "titulo": "Resolução comentada do ENEM 2019, 2º dia (Curso Objetivo)",
+     "url": "https://curso-objetivo.br/vestibular/resolucao_comentada/enem/2019/2dia/enem2019_2dia.pdf",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Prova do ENEM 2019, 2º dia: todas as questões comentadas (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2019/segundo-dia",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://curso-objetivo.br/vestibular/resolucao_comentada/enem/2019/2dia/enem2019_2dia.pdf",
+   "https://descomplica.com.br/gabarito-enem/questoes/2019/segundo-dia"
+  ]
+ },
+ "158": {
+  "enunciado": "Numa maquete de condomínio em **escala 1:200**, o reservatório de água tem **45 cm³**. O condomínio vai consumir **30 000 litros** por dia.\n\nA pergunta: o reservatório cheio abastece o condomínio por quantos dias?",
+  "correta": "Na escala 1:200, cada **comprimento** real é 200 vezes o da maquete. Volume tem **três dimensões**, então o fator de volume é **200³ = 8 000 000**.\n\n**1. Volume real:** 45 × 8 000 000 = 360 000 000 cm³.\n\n**2. Em litros:** 1 L = 1 000 cm³ → **360 000 L**.\n\n**3. Dias:** 360 000 / 30 000 = **12 dias**. Resposta **C**.",
+  "distratores": {
+   "A": "30 dias exigiriam 900 000 L, duas vezes e meia o volume real; não sai das contas da escala.",
+   "B": "15 dias exigiriam 450 000 L; também não corresponde a nenhum erro de escala que encontramos.",
+   "D": "6 dias corresponderiam a 180 000 L, metade do volume real.",
+   "E": "3 dias corresponderiam a 90 000 L, um quarto do volume real."
+  },
+  "dica": "Escala de comprimento k → escala de área k² → escala de **volume k³**. Depois converta cm³ para litros (÷ 1 000).",
+  "recursos": [
+   {
+    "titulo": "Questão 158 da prova azul do 2º dia do ENEM 2019 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2019/segundo-dia/em-uma-eventual-falta-de-agua-o-reservatorio-cheio-sera-suficiente-para-abastecer-o-condominio-por/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   },
+   {
+    "titulo": "Resolução comentada do ENEM 2019, 2º dia (Curso Objetivo)",
+    "url": "https://curso-objetivo.br/vestibular/resolucao_comentada/enem/2019/2dia/enem2019_2dia.pdf",
+    "tipo": "comentario",
+    "trecho": "analise",
+    "credito": "Curso Objetivo"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos geométricos",
+    "topico": "grandezas, unidades de medida e escalas",
+    "subtopico": "Escala de volume (fator ao cubo)"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** usar escala em volume.\n\n**O que facilita:** a escala e o consumo dão divisão exata.\n\n**O que dificulta:** elevar o fator ao cubo. Usar o fator ao quadrado (área) daria só 1 800 L (menos de um dia), e o fator linear, 9 L; nenhum dos dois está nas alternativas, e não encontramos origem para os distratores. **Segundo caminho:** converta antes: 45 cm³ = 0,045 L; × 8 000 000 = 360 000 L; ÷ 30 000 = 12.\n\n**Fonte:** a página desta questão no Descomplica apareceu nas buscas, mas sem trecho da resolução, e o limite de buscas da sessão acabou em seguida. Por isso a resposta foi refeita por dois caminhos, descritos acima, e confere com o gabarito oficial.\n\n**Dados do INEP:** H11 (utilizar a noção de escalas na leitura de representação de situação do cotidiano).",
+   "em_sala": "Construa dois cubos de papel, um com aresta 2 cm e outro com 4 cm, e encha de arroz: a aresta dobra e o volume fica 8 vezes maior. Relacione com escalas de maquetes.",
+   "atualidades": "Normas de construção exigem reservatórios com reserva para pelo menos um dia de consumo; maquetes de lançamentos imobiliários seguem escalas como 1:100 e 1:200.",
+   "recursos": [
+    {
+     "titulo": "Questão 158 da prova azul do 2º dia do ENEM 2019 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2019/segundo-dia/em-uma-eventual-falta-de-agua-o-reservatorio-cheio-sera-suficiente-para-abastecer-o-condominio-por/",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Resolução comentada do ENEM 2019, 2º dia (Curso Objetivo)",
+     "url": "https://curso-objetivo.br/vestibular/resolucao_comentada/enem/2019/2dia/enem2019_2dia.pdf",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2019/segundo-dia/em-uma-eventual-falta-de-agua-o-reservatorio-cheio-sera-suficiente-para-abastecer-o-condominio-por/",
+   "https://curso-objetivo.br/vestibular/resolucao_comentada/enem/2019/2dia/enem2019_2dia.pdf"
+  ]
+ },
+ "159": {
+  "enunciado": "A probabilidade de um motorista perceber uma placa de propaganda é **1/2**. O dono do restaurante, que já tem **uma** placa, quer instalar novas placas para que a probabilidade de o motorista perceber **pelo menos uma** seja **maior que 99/100**.\n\nA pergunta: quantas placas novas, no mínimo?",
+  "correta": "Com n placas (independentes), a chance de **não perceber nenhuma** é (1/2)ⁿ. Então:\n\nP(pelo menos uma) = 1 − (1/2)ⁿ > 0,99 → (1/2)ⁿ < 0,01 → **2ⁿ > 100**.\n\n2⁶ = 64 (não basta) e 2⁷ = 128 (basta). São necessárias **7 placas no total**. Como já existe 1, as **novas** são **6**. Resposta **D**.",
+  "distratores": {
+   "A": "99 placas não saem da conta de probabilidade; com bem menos (7 no total) a meta já é atingida.",
+   "B": "51 placas também não são o mínimo: com 7 placas a probabilidade já passa de 99%.",
+   "C": "50 placas parecem vir de raciocínio linear (cada placa somando chance), mas probabilidades de \"pelo menos um\" não se somam assim.",
+   "E": "Com 1 placa nova (2 no total), a probabilidade é 1 − 1/4 = 75%, longe de 99%."
+  },
+  "dica": "\"Pelo menos uma\" → use o **complementar**: 1 − P(nenhuma). E releia se a pergunta quer o total ou só as **novas**.",
+  "recursos": [
+   {
+    "titulo": "Resolução comentada do ENEM 2019, 2º dia (Curso Objetivo)",
+    "url": "https://curso-objetivo.br/vestibular/resolucao_comentada/enem/2019/2dia/enem2019_2dia.pdf",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Curso Objetivo"
+   },
+   {
+    "titulo": "Prova do ENEM 2019, 2º dia: todas as questões comentadas (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2019/segundo-dia",
+    "tipo": "comentario",
+    "trecho": "analise",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos de estatística e probabilidade",
+    "topico": "noções de probabilidade",
+    "subtopico": "Probabilidade de pelo menos um sucesso (complementar)"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "desigualdades",
+    "subtopico": "Inequação com potências de 2"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** usar o evento complementar para dimensionar uma intervenção.\n\n**O que facilita:** potências de 2 são fáceis.\n\n**O que dificulta:** a armadilha de responder o total (7, que não está nas opções) em vez das novas, e a tentação de raciocinar linearmente. **Segundo caminho:** tabela de 1 − (1/2)ⁿ: n = 5 → 96,9%; n = 6 → 98,4%; n = 7 → 99,2%. O primeiro acima de 99% é n = 7, ou seja, 6 novas.\n\n**Sem resolução específica consultada:** o limite de buscas da sessão acabou antes desta questão (só a resolução geral do 2º dia do Curso Objetivo e o índice do Descomplica foram vistos nas buscas). Por isso a resposta foi refeita por dois caminhos, descritos acima, e confere com o gabarito oficial.\n\n**Dados do INEP:** H30 (avaliar propostas de intervenção na realidade utilizando conhecimentos de estatística e probabilidade).",
+   "em_sala": "Simule com moedas: cada aluno joga n moedas e verifica se saiu pelo menos uma cara. Compare a frequência observada com 1 − (1/2)ⁿ para n = 1, 2, 3, 4.",
+   "atualidades": "Sistemas redundantes (dois motores num avião, vários servidores num site) usam a mesma ideia: a chance de todos falharem juntos cai muito a cada componente extra.",
+   "recursos": [
+    {
+     "titulo": "Resolução comentada do ENEM 2019, 2º dia (Curso Objetivo)",
+     "url": "https://curso-objetivo.br/vestibular/resolucao_comentada/enem/2019/2dia/enem2019_2dia.pdf",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Prova do ENEM 2019, 2º dia: todas as questões comentadas (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2019/segundo-dia",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://curso-objetivo.br/vestibular/resolucao_comentada/enem/2019/2dia/enem2019_2dia.pdf",
+   "https://descomplica.com.br/gabarito-enem/questoes/2019/segundo-dia"
+  ]
+ },
+ "160": {
+  "enunciado": "Um time tem **20 jogadores** com média de altura **1,80 m**. Um jogador se contundiu e foi substituído por outro **0,20 m mais baixo**.\n\nA pergunta: qual é a nova média?",
+  "correta": "**1. Soma das alturas:** 20 × 1,80 = **36,00 m**.\n\n**2. Nova soma:** a troca diminui a soma em 0,20 m → **35,80 m**.\n\n**3. Nova média:** 35,80 / 20 = **1,79 m**. Resposta **C**.",
+  "distratores": {
+   "A": "1,60 = 1,80 − 0,20: tira os 0,20 m da média, como se **todos** tivessem ficado 0,20 m mais baixos.",
+   "B": "1,78 = (36 − 0,40)/20: desconta 0,20 m duas vezes.",
+   "D": "1,81 aumenta a média, mas o novo jogador é **mais baixo**.",
+   "E": "1,82 também aumenta a média; vai no sentido contrário da troca."
+  },
+  "dica": "Média = soma ÷ quantidade. Mexa na **soma** (−0,20 m) e divida de novo por 20: a média cai 0,20/20 = 0,01 m.",
+  "recursos": [
+   {
+    "titulo": "Resolução comentada do ENEM 2019, 2º dia (Curso Objetivo)",
+    "url": "https://curso-objetivo.br/vestibular/resolucao_comentada/enem/2019/2dia/enem2019_2dia.pdf",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Curso Objetivo"
+   },
+   {
+    "titulo": "Prova do ENEM 2019, 2º dia: todas as questões comentadas (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2019/segundo-dia",
+    "tipo": "comentario",
+    "trecho": "analise",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos de estatística e probabilidade",
+    "topico": "medidas de tendência central (médias, moda e mediana)",
+    "subtopico": "Efeito da troca de um valor na média"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** entender como a substituição de um elemento altera a média.\n\n**O que facilita:** a conta é curta.\n\n**O que dificulta:** A é a armadilha de quem desconta da média em vez da soma. **Segundo caminho:** a variação da média é a variação da soma dividida por 20: −0,20/20 = −0,01 m → 1,79 m.\n\n**Sem resolução específica consultada:** o limite de buscas da sessão acabou antes desta questão (só a resolução geral do 2º dia do Curso Objetivo e o índice do Descomplica foram vistos nas buscas). Por isso a resposta foi refeita por dois caminhos, descritos acima, e confere com o gabarito oficial.\n\n**Dados do INEP:** H28 (resolver situação-problema que envolva conhecimentos de estatística e probabilidade).",
+   "em_sala": "Meça a altura de 10 alunos, calcule a média e depois \"troque\" um aluno por outro 20 cm mais baixo. Peça que a turma preveja a nova média antes de calcular.",
+   "atualidades": "Federações esportivas divulgam a altura média dos elencos; uma única troca quase não muda a média de um grupo grande, o que também vale para notas e salários.",
+   "recursos": [
+    {
+     "titulo": "Resolução comentada do ENEM 2019, 2º dia (Curso Objetivo)",
+     "url": "https://curso-objetivo.br/vestibular/resolucao_comentada/enem/2019/2dia/enem2019_2dia.pdf",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Prova do ENEM 2019, 2º dia: todas as questões comentadas (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2019/segundo-dia",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://curso-objetivo.br/vestibular/resolucao_comentada/enem/2019/2dia/enem2019_2dia.pdf",
+   "https://descomplica.com.br/gabarito-enem/questoes/2019/segundo-dia"
+  ]
  }
 }
