@@ -47,6 +47,9 @@ SLUG = {
     119: "comparando-pressoes-e-massas-de-ar-comprimido-nos-pneus-das-bicicletas-temos",
     120: "propriedade-comum-estruturas-que-confere-cor-esses-compostos-e-presenca-de",
     121: "o-resultado-calculo-da-etapa-2-em-joule-e",
+    138: "nessas-condicoes-o-percentual-sobre-o-valor-objeto-dado-como-recompensa-que-ela",
+    139: "o-grafico-que-melhor-descreve-o-valor-de-p-em-real-ser-pago-por-mes-em-funcao-volume-v",
+    140: "em-notacao-cientifica-o-diametro-interno-virus-influenza-em-mm-e",
     143: "qual-dessas-atividades-fisicas-proporcionam-o-maior-consumo-de-quilo-calorias-por-minuto",
     145: "o-valor-mais-proximo-da-medida-diametro-da-segunda-catraca-em-centimetro",
     164: "qual-menor-quantidade-de-caminhoes-utilizando-suas-capacidades-maximas-que-o-mestre",
@@ -60,6 +63,12 @@ SLUG = {
     128: "com-base-no-modelo-atual-que-descreve-o-atomo-qual-dos-postulados-de-dalton-ainda-e",
     129: "entre-listadas-amostra-analisada-pode-ser-de-qual-polpa-de-fruta",
     130: "o-sal-foi-absolvido-pelas-batatas-por",
+    131: "com-que-intervalo-de-tempo-o-operador-deve-adquirir-duas-imagens-consecutivas",
+    132: "acuidade-visual-associada-reducao-das-pupilas-e-fisicamente-explicada-pela-diminuicao",
+    133: "o-dispositivo-criado-promovera-diretamente",
+    134: "ponto-de-vista-cientifico-o-que-explica-o-movimento-liquido-e",
+    135: "o-texto-contesta-que-concepcao-acerca-comportamento-da-luz",
+    136: "sombra-projetada-no-solo-e",
     137: "para-produzir-hydrangea-cor-de-rosa-de-maior-valor-comercial-deve-se-preparar-o-solo-de-modo-que",
 }
 
@@ -179,6 +188,18 @@ OUTRAS = {
            "https://profez.com.br/questoes-enem/2019/biologia/uma-cozinheira-colocou-sal-a-mais-no-feijao-que-estava-cozinhando-para-solucionar-o-problema"),
           ("bv130", "ENEM 2019 cobra questão sobre retirar sal do feijão (Blog do Vestibular)",
            "https://www.blogdovestibular.com/questoes/enem-2019-cobra-questao-sobre-retirar-sal-do-feijao.html")],
+    131: [("agatha131", "ENEM 2019: agricultura de precisão e vant (Projeto Agatha)",
+           "https://projetoagathaedu.com.br/resolucao-questoes-enem/fisica/cinematica/07-enem-2019-a-agricultura-de-precisao-reune-tecnicas-agricolas-que-consideram-particularidades-locais-do-solo-ou.php")],
+    132: [("agatha132", "ENEM 2019: visão debaixo d'água do povo moken (Projeto Agatha)",
+           "https://projetoagathaedu.com.br/resolucao-questoes-enem/fisica/optica/03-enem-2019-a-maioria-das-pessoas-fica-com-a-visao-embacada-ao-abrir-os-olhos-debaixo-d-agua-mas-ha-uma-excecao.php")],
+    133: [("agatha133", "ENEM 2019: The Kidney Project (Projeto Agatha)",
+           "https://projetoagathaedu.com.br/resolucao-questoes-enem/biologia/fisiologia/06-enem-2019-o-the-kidney-project-e-um-projeto-realizado-por-cientistas-que-pretendem-desenvolver-um-rim-bionico.php"),
+          ("vweb_excretor", "Questões sobre sistema excretor (Vestibulando Web)",
+           "https://www.vestibulandoweb.com.br/biologia/questoes-sistema-excretor/")],
+    134: [("bv134", "ENEM 2019 cobra questão sobre capilaridade (Blog do Vestibular)",
+           "https://www.blogdovestibular.com/questoes/enem-2019-cobra-questao-sobre-capilaridade.html")],
+    135: [("agatha135", "ENEM 2019: Huygens e a natureza da luz (Projeto Agatha)",
+           "https://projetoagathaedu.com.br/resolucao-questoes-enem/fisica/optica/04-enem-2019-quando-se-considera-a-extrema-velocidade-com-que-a-luz-se-espalha-por-todos-os-lados-e-que-quando-vem.php")],
 }
 
 for _n, _s in SLUG.items():

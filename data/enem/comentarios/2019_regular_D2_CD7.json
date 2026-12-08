@@ -3099,5 +3099,680 @@
    "https://www.blogdovestibular.com/questoes/enem-2019-cobra-questao-sobre-retirar-sal-do-feijao.html",
    "https://curso-objetivo.br/vestibular/resolucao_comentada/enem/2019/2dia/enem2019_2dia.pdf"
   ]
+ },
+ "131": {
+  "enunciado": "Um **vant** (drone) fotografa uma lavoura em sequência, com **sobreposição frontal de 20%** entre fotos consecutivas. Ele voa a **1 000 m** de altitude, a **50 m/s**, e a câmera tem **abertura de 90°**. Use tg 45° = 1.\n\nA pergunta: de quanto em quanto tempo o operador deve tirar as fotos?",
+  "correta": "**1. Largura do terreno em cada foto:** a abertura de 90° forma, com a vertical, dois ângulos de 45°. Cada metade da foto cobre 1 000 × tg 45° = 1 000 m. Largura total: **2 000 m**.\n\n**2. Quanto o vant pode andar entre fotos:** para sobrar 20% em comum, cada nova foto avança **80%** da largura: 0,8 × 2 000 = **1 600 m**.\n\n**3. Tempo:** 1 600 / 50 = **32 s**. Resposta **B**.",
+  "distratores": {
+   "A": "40 s é o tempo para percorrer a largura inteira (2 000/50): fotos sem nenhuma sobreposição.",
+   "C": "28 s corresponde a cerca de 1 414 m (1 000·√2, a distância oblíqua da câmera até a borda da foto) dividido por 50. Não é o deslocamento entre fotos.",
+   "D": "16 s sai de usar só metade da largura (1 000 m) e aplicar 80%: 800/50.",
+   "E": "8 s usa os **20%** como deslocamento (400 m) em vez de usá-los como a parte em comum das fotos."
+  },
+  "dica": "Desenhe o triângulo da câmera: altura 1 000 m e meio-ângulo de 45° dão meia largura de 1 000 m. Sobreposição de 20% = avançar **80%** da foto.",
+  "recursos": [
+   {
+    "titulo": "Questão 131 da prova azul do 2º dia do ENEM 2019 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2019/segundo-dia/com-que-intervalo-de-tempo-o-operador-deve-adquirir-duas-imagens-consecutivas/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   },
+   {
+    "titulo": "ENEM 2019: agricultura de precisão e vant (Projeto Agatha)",
+    "url": "https://projetoagathaedu.com.br/resolucao-questoes-enem/fisica/cinematica/07-enem-2019-a-agricultura-de-precisao-reune-tecnicas-agricolas-que-consideram-particularidades-locais-do-solo-ou.php",
+    "tipo": "comentario",
+    "trecho": "analise",
+    "credito": "Projeto Agatha"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Física",
+    "conteudo": "O movimento, o equilíbrio e a descoberta de leis físicas",
+    "topico": "Casos especiais de movimentos e suas regularidades observáveis",
+    "subtopico": "Movimento uniforme: tempo entre fotos de um drone"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos geométricos",
+    "topico": "trigonometria do ângulo agudo",
+    "subtopico": "Campo de visão da câmera com tangente de 45°"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** combinar geometria (campo de visão) e cinemática (MU).\n\n**O que facilita:** tg 45° = 1 deixa a largura em números redondos.\n\n**O que dificulta:** interpretar a sobreposição (o avanço é de 80%, não de 20%) e lembrar que a abertura total é 90° (duas metades de 45°). Conferimos: 2 000/50 = 40; 800/50 = 16; 400/50 = 8; 1 414/50 ≈ 28.\n\n**Dados do INEP:** H2 (associar a solução de problemas de comunicação, transporte, saúde ou outro ao desenvolvimento científico e tecnológico); difícil.",
+   "em_sala": "Use uma lanterna presa a uma régua a alturas diferentes e meça o círculo de luz no chão. Depois, simule o voo arrastando a lanterna e marcando as \"fotos\" com 20% de sobreposição.",
+   "atualidades": "Drones são cada vez mais usados na agricultura de precisão no Brasil, para mapear falhas de plantio, pragas e necessidade de adubo; a Anac e o Decea regulamentam esse uso.",
+   "recursos": [
+    {
+     "titulo": "Questão 131 da prova azul do 2º dia do ENEM 2019 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2019/segundo-dia/com-que-intervalo-de-tempo-o-operador-deve-adquirir-duas-imagens-consecutivas/",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "ENEM 2019: agricultura de precisão e vant (Projeto Agatha)",
+     "url": "https://projetoagathaedu.com.br/resolucao-questoes-enem/fisica/cinematica/07-enem-2019-a-agricultura-de-precisao-reune-tecnicas-agricolas-que-consideram-particularidades-locais-do-solo-ou.php",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Resolução comentada do ENEM 2019, 2º dia (Curso Objetivo)",
+     "url": "https://curso-objetivo.br/vestibular/resolucao_comentada/enem/2019/2dia/enem2019_2dia.pdf",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2019/segundo-dia/com-que-intervalo-de-tempo-o-operador-deve-adquirir-duas-imagens-consecutivas/",
+   "https://projetoagathaedu.com.br/resolucao-questoes-enem/fisica/cinematica/07-enem-2019-a-agricultura-de-precisao-reune-tecnicas-agricolas-que-consideram-particularidades-locais-do-solo-ou.php",
+   "https://curso-objetivo.br/vestibular/resolucao_comentada/enem/2019/2dia/enem2019_2dia.pdf"
+  ]
+ },
+ "132": {
+  "enunciado": "A maioria das pessoas enxerga embaçado debaixo d'água, mas o **povo moken**, da Tailândia, enxerga bem. Estudos mostram que as **pupilas** deles **diminuem muito** debaixo d'água, e os raios de luz passam a entrar **quase paralelos ao eixo óptico**.\n\nA pergunta: como a física explica a melhora da acuidade visual?",
+  "correta": "Debaixo d'água a córnea quase não desvia a luz (os índices de refração da água e da córnea são parecidos), e a imagem se forma fora da retina: embaçado.\n\nCom a **pupila pequena**, só entram raios **próximos ao eixo óptico**, que sofrem **pouco desvio** ao refratar no olho. Cada ponto do objeto vira uma mancha menor na retina, e a imagem fica mais nítida (o mesmo princípio da câmara escura de orifício). Resposta **D**: diminuição do desvio dos feixes refratados.",
+  "distratores": {
+   "A": "Pupila menor diminui mesmo a luz que chega à retina, mas isso deixa a imagem mais **escura**, não mais nítida.",
+   "B": "Ao contrário: quanto menor a abertura, **maior** a difração. A difração não é o fator que melhora a imagem aqui.",
+   "C": "A pupila não polariza a luz; polarização não tem relação com o foco da imagem.",
+   "E": "Reflexões internas causam ofuscamento, mas o problema debaixo d'água é de **foco**, ligado à refração."
+  },
+  "dica": "Abertura pequena → só raios quase paralelos ao eixo → pouco desvio → imagem mais nítida (como fechar o diafragma de uma câmera).",
+  "recursos": [
+   {
+    "titulo": "Questão 132 da prova azul do 2º dia do ENEM 2019 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2019/segundo-dia/acuidade-visual-associada-reducao-das-pupilas-e-fisicamente-explicada-pela-diminuicao/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   },
+   {
+    "titulo": "ENEM 2019: visão debaixo d'água do povo moken (Projeto Agatha)",
+    "url": "https://projetoagathaedu.com.br/resolucao-questoes-enem/fisica/optica/03-enem-2019-a-maioria-das-pessoas-fica-com-a-visao-embacada-ao-abrir-os-olhos-debaixo-d-agua-mas-ha-uma-excecao.php",
+    "tipo": "comentario",
+    "trecho": "analise",
+    "credito": "Projeto Agatha"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Física",
+    "conteudo": "Oscilações, ondas, óptica e radiação",
+    "topico": "Reflexão e refração",
+    "subtopico": "Refração no olho e efeito da pupila reduzida"
+   },
+   {
+    "disciplina": "Física",
+    "conteudo": "Oscilações, ondas, óptica e radiação",
+    "topico": "Instrumentos ópticos simples",
+    "subtopico": "O olho como instrumento óptico: abertura e nitidez"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** explicar um fenômeno de visão pela óptica geométrica.\n\n**O que facilita:** o texto dá a pista dos raios quase paralelos ao eixo.\n\n**O que dificulta:** A é verdadeira como fato, mas não explica a nitidez; B atrai quem associa abertura pequena a difração sem pensar no sentido do efeito.\n\n**Dados do INEP:** H1 (reconhecer características ou propriedades de fenômenos ondulatórios ou oscilatórios); difícil.",
+   "em_sala": "Peça que alunos míopes olhem por um furinho feito com alfinete num papel: a imagem fica mais nítida. Relacione com o diafragma de câmeras e com o \"apertar os olhos\".",
+   "atualidades": "Óculos de natação e máscaras de mergulho resolvem o problema recriando uma camada de ar na frente da córnea, que volta a refratar a luz normalmente.",
+   "recursos": [
+    {
+     "titulo": "Questão 132 da prova azul do 2º dia do ENEM 2019 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2019/segundo-dia/acuidade-visual-associada-reducao-das-pupilas-e-fisicamente-explicada-pela-diminuicao/",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "ENEM 2019: visão debaixo d'água do povo moken (Projeto Agatha)",
+     "url": "https://projetoagathaedu.com.br/resolucao-questoes-enem/fisica/optica/03-enem-2019-a-maioria-das-pessoas-fica-com-a-visao-embacada-ao-abrir-os-olhos-debaixo-d-agua-mas-ha-uma-excecao.php",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Resolução comentada do ENEM 2019, 2º dia (Curso Objetivo)",
+     "url": "https://curso-objetivo.br/vestibular/resolucao_comentada/enem/2019/2dia/enem2019_2dia.pdf",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2019/segundo-dia/acuidade-visual-associada-reducao-das-pupilas-e-fisicamente-explicada-pela-diminuicao/",
+   "https://projetoagathaedu.com.br/resolucao-questoes-enem/fisica/optica/03-enem-2019-a-maioria-das-pessoas-fica-com-a-visao-embacada-ao-abrir-os-olhos-debaixo-d-agua-mas-ha-uma-excecao.php",
+   "https://curso-objetivo.br/vestibular/resolucao_comentada/enem/2019/2dia/enem2019_2dia.pdf"
+  ]
+ },
+ "133": {
+  "enunciado": "O \"**The Kidney Project**\" quer criar um **rim biônico** que faça a maior parte das funções do órgão, usando nanotecnologia, filtração por membrana e biologia celular. Isso ajudaria muito quem depende de **hemodiálise**.\n\nA pergunta: o que o dispositivo vai promover diretamente?",
+  "correta": "A principal função do rim é **filtrar o sangue** e formar a urina, eliminando resíduos do metabolismo. O mais importante deles é a **ureia**, produzida no fígado a partir da amônia que sobra da quebra de proteínas.\n\nA hemodiálise faz exatamente isso de forma externa; o rim biônico faria por dentro: **remoção da ureia**. Resposta **A**.",
+  "distratores": {
+   "B": "O rim não excreta lipídios; gorduras não passam pela filtração renal em condições normais.",
+   "C": "A vasopressina (ADH) é produzida no **hipotálamo** e liberada pela hipófise; ela age no rim, mas não é fabricada nele.",
+   "D": "A transformação de amônia em ureia acontece no **fígado** (ciclo da ureia), não no rim.",
+   "E": "A aldosterona é produzida nas glândulas **suprarrenais**, não no rim."
+  },
+  "dica": "Rim = **filtro do sangue**. A pergunta fala de substituir a hemodiálise: pense no que a diálise remove.",
+  "recursos": [
+   {
+    "titulo": "Questão 133 da prova azul do 2º dia do ENEM 2019 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2019/segundo-dia/o-dispositivo-criado-promovera-diretamente/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   },
+   {
+    "titulo": "ENEM 2019: The Kidney Project (Projeto Agatha)",
+    "url": "https://projetoagathaedu.com.br/resolucao-questoes-enem/biologia/fisiologia/06-enem-2019-o-the-kidney-project-e-um-projeto-realizado-por-cientistas-que-pretendem-desenvolver-um-rim-bionico.php",
+    "tipo": "comentario",
+    "trecho": "analise",
+    "credito": "Projeto Agatha"
+   },
+   {
+    "titulo": "Ciclo da ureia",
+    "url": "https://pt.wikipedia.org/wiki/Ciclo_da_ureia",
+    "tipo": "wikipedia",
+    "trecho": "D"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Identidade dos seres vivos",
+    "topico": "Embriologia, anatomia e fisiologia humana",
+    "subtopico": "Função renal: filtração e eliminação da ureia"
+   },
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Moléculas, células e tecidos",
+    "topico": "Aplicações de biotecnologia na produção de alimentos, fármacos e componentes biológicos",
+    "subtopico": "Rim biônico como alternativa à hemodiálise"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** reconhecer a função excretora do rim.\n\n**O que facilita:** a menção à hemodiálise.\n\n**O que dificulta:** C, D e E citam substâncias ligadas ao rim, mas produzidas em outros órgãos; a confusão entre órgãos é o erro mais comum.\n\n**Dados do INEP:** H2 (associar a solução de problemas de comunicação, transporte, saúde ou outro ao desenvolvimento científico e tecnológico); mediana.",
+   "em_sala": "Monte um quadro \"onde é produzido x onde age\" para ureia, ADH, aldosterona e eritropoetina. Mostre um esquema de hemodiálise e compare com o néfron.",
+   "atualidades": "Mais de 150 mil brasileiros fazem diálise, segundo a Sociedade Brasileira de Nefrologia; a fila de transplante de rim é a maior do país.",
+   "recursos": [
+    {
+     "titulo": "Questão 133 da prova azul do 2º dia do ENEM 2019 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2019/segundo-dia/o-dispositivo-criado-promovera-diretamente/",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "ENEM 2019: The Kidney Project (Projeto Agatha)",
+     "url": "https://projetoagathaedu.com.br/resolucao-questoes-enem/biologia/fisiologia/06-enem-2019-o-the-kidney-project-e-um-projeto-realizado-por-cientistas-que-pretendem-desenvolver-um-rim-bionico.php",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Questões sobre sistema excretor (Vestibulando Web)",
+     "url": "https://www.vestibulandoweb.com.br/biologia/questoes-sistema-excretor/",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Ciclo da ureia",
+     "url": "https://pt.wikipedia.org/wiki/Ciclo_da_ureia",
+     "tipo": "wikipedia"
+    },
+    {
+     "titulo": "Resolução comentada do ENEM 2019, 2º dia (Curso Objetivo)",
+     "url": "https://curso-objetivo.br/vestibular/resolucao_comentada/enem/2019/2dia/enem2019_2dia.pdf",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2019/segundo-dia/o-dispositivo-criado-promovera-diretamente/",
+   "https://projetoagathaedu.com.br/resolucao-questoes-enem/biologia/fisiologia/06-enem-2019-o-the-kidney-project-e-um-projeto-realizado-por-cientistas-que-pretendem-desenvolver-um-rim-bionico.php",
+   "https://www.vestibulandoweb.com.br/biologia/questoes-sistema-excretor/",
+   "https://curso-objetivo.br/vestibular/resolucao_comentada/enem/2019/2dia/enem2019_2dia.pdf"
+  ]
+ },
+ "134": {
+  "enunciado": "Num copo com **etanol** coloca-se uma **folha de papel**. Com o tempo, o etanol **sobe pelo papel**, vencendo a gravidade. Muitos estudantes dizem que é por \"absorção\".\n\nA pergunta: do ponto de vista científico, o que explica o movimento?",
+  "correta": "O papel é formado por fibras de **celulose** com muitos **poros** finíssimos, que funcionam como tubos capilares. As moléculas de etanol são atraídas pela celulose (**adesão**, por ligações de hidrogênio) e se puxam umas às outras (**coesão**).\n\nEm tubos muito finos, a adesão é capaz de fazer o líquido **subir** contra a gravidade: é a **capilaridade**. Resposta **D**.",
+  "distratores": {
+   "A": "A evaporação faz o etanol sair do papel, não subir por ele.",
+   "B": "Diferença de densidade faz o menos denso subir **num fluido** (empuxo); não explica um líquido subindo por um sólido.",
+   "C": "O etanol não reage com a celulose: o papel continua papel e o etanol pode evaporar sem mudança.",
+   "E": "Resistência ao escoamento dificultaria o movimento; não pode ser a causa de o líquido subir."
+  },
+  "dica": "Líquido subindo sozinho por material com poros ou tubos finos = **capilaridade** (adesão + coesão).",
+  "recursos": [
+   {
+    "titulo": "Questão 134 da prova azul do 2º dia do ENEM 2019 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2019/segundo-dia/ponto-de-vista-cientifico-o-que-explica-o-movimento-liquido-e/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   },
+   {
+    "titulo": "ENEM 2019 cobra questão sobre capilaridade (Blog do Vestibular)",
+    "url": "https://www.blogdovestibular.com/questoes/enem-2019-cobra-questao-sobre-capilaridade.html",
+    "tipo": "comentario",
+    "trecho": "analise",
+    "credito": "Blog do Vestibular"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Química",
+    "conteudo": "Materiais, suas propriedades e usos",
+    "topico": "Forças intermoleculares",
+    "subtopico": "Capilaridade: adesão do etanol à celulose"
+   },
+   {
+    "disciplina": "Química",
+    "conteudo": "Materiais, suas propriedades e usos",
+    "topico": "Propriedades de materiais",
+    "subtopico": "Papel como meio poroso"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** substituir a explicação de senso comum (\"o papel absorve\") pela científica.\n\n**O que facilita:** capilaridade é um termo conhecido.\n\n**O que dificulta:** quase nada; B atrai quem pensa em \"subir\" como efeito de densidade.\n\n**Dados do INEP:** H24 (utilizar códigos e nomenclatura da química para caracterizar materiais, substâncias ou transformações); fácil.",
+   "em_sala": "Faça a cromatografia em papel com canetinhas e álcool: o líquido sobe por capilaridade e separa os pigmentos. Discuta a diferença entre \"absorção\" e capilaridade.",
+   "atualidades": "A capilaridade explica a subida da umidade nas paredes de casas (o que exige impermeabilização da fundação) e o funcionamento de testes rápidos de farmácia em tiras de papel.",
+   "recursos": [
+    {
+     "titulo": "Questão 134 da prova azul do 2º dia do ENEM 2019 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2019/segundo-dia/ponto-de-vista-cientifico-o-que-explica-o-movimento-liquido-e/",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "ENEM 2019 cobra questão sobre capilaridade (Blog do Vestibular)",
+     "url": "https://www.blogdovestibular.com/questoes/enem-2019-cobra-questao-sobre-capilaridade.html",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Resolução comentada do ENEM 2019, 2º dia (Curso Objetivo)",
+     "url": "https://curso-objetivo.br/vestibular/resolucao_comentada/enem/2019/2dia/enem2019_2dia.pdf",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2019/segundo-dia/ponto-de-vista-cientifico-o-que-explica-o-movimento-liquido-e/",
+   "https://www.blogdovestibular.com/questoes/enem-2019-cobra-questao-sobre-capilaridade.html",
+   "https://curso-objetivo.br/vestibular/resolucao_comentada/enem/2019/2dia/enem2019_2dia.pdf"
+  ]
+ },
+ "135": {
+  "enunciado": "Huygens escreve que a luz se espalha com enorme velocidade e que raios vindos de lados opostos **se atravessam sem se atrapalhar**. Por isso, diz ele, ver um objeto luminoso **não pode** ser o transporte de matéria do objeto até nós, **como uma flecha ou bala** que atravessa o ar.\n\nA pergunta: que concepção sobre a luz o texto contesta?",
+  "correta": "Huygens está criticando a ideia de que a luz é um **feixe de partículas** materiais lançadas pelo objeto: se fossem \"balas\", feixes que se cruzam **colidiriam** e se desviariam.\n\nEssa era a ideia do **modelo corpuscular**, defendido por **Newton** na mesma época. Huygens defendia o modelo **ondulatório**: ondas podem se cruzar e seguir em frente. Resposta **C**.",
+  "distratores": {
+   "A": "Huygens não contesta o meio de propagação; o modelo ondulatório dele, aliás, supunha um meio (o éter).",
+   "B": "O modelo ondulatório é justamente o que Huygens defende, não o que ele contesta.",
+   "D": "O texto fala da \"extrema velocidade\" da luz, mas não discute se ela é finita ou infinita.",
+   "E": "O texto descreve a luz vindo do objeto até nós, não saindo dos olhos; a ideia da emissão visual não é discutida."
+  },
+  "dica": "\"Flecha ou bala\" = **partícula**. Se o texto rejeita a luz como matéria lançada, ele contesta o **modelo corpuscular**.",
+  "recursos": [
+   {
+    "titulo": "Questão 135 da prova azul do 2º dia do ENEM 2019 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2019/segundo-dia/o-texto-contesta-que-concepcao-acerca-comportamento-da-luz/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   },
+   {
+    "titulo": "ENEM 2019: Huygens e a natureza da luz (Projeto Agatha)",
+    "url": "https://projetoagathaedu.com.br/resolucao-questoes-enem/fisica/optica/04-enem-2019-quando-se-considera-a-extrema-velocidade-com-que-a-luz-se-espalha-por-todos-os-lados-e-que-quando-vem.php",
+    "tipo": "comentario",
+    "trecho": "analise",
+    "credito": "Projeto Agatha"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Física",
+    "conteudo": "Oscilações, ondas, óptica e radiação",
+    "topico": "Fenômenos ondulatórios",
+    "subtopico": "Debate histórico: modelo ondulatório (Huygens) x corpuscular (Newton)"
+   },
+   {
+    "disciplina": "Física",
+    "conteudo": "Conhecimentos básicos e fundamentais",
+    "topico": "Metodologia de investigação: a procura de regularidades e de sinais na interpretação física do mundo",
+    "subtopico": "Argumentação científica em texto histórico"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** interpretar um texto histórico e identificar a teoria criticada.\n\n**O que facilita:** a comparação com flecha e bala é explícita.\n\n**O que dificulta:** B atrai quem lê rápido e associa Huygens a \"ondas\" sem perceber que ele **defende** esse modelo.\n\n**Dados do INEP:** H1 (reconhecer características ou propriedades de fenômenos ondulatórios ou oscilatórios); difícil.",
+   "em_sala": "Cruze dois feixes de lanterna (ou de laser) e mostre que um não desvia o outro. Depois jogue duas bolinhas em trajetórias que se cruzam. Peça que os alunos usem o experimento para reconstruir o argumento de Huygens.",
+   "atualidades": "Hoje a física descreve a luz com um modelo dual (onda e partícula, o fóton); os dois lados do debate do século XVII estavam parcialmente certos.",
+   "recursos": [
+    {
+     "titulo": "Questão 135 da prova azul do 2º dia do ENEM 2019 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2019/segundo-dia/o-texto-contesta-que-concepcao-acerca-comportamento-da-luz/",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "ENEM 2019: Huygens e a natureza da luz (Projeto Agatha)",
+     "url": "https://projetoagathaedu.com.br/resolucao-questoes-enem/fisica/optica/04-enem-2019-quando-se-considera-a-extrema-velocidade-com-que-a-luz-se-espalha-por-todos-os-lados-e-que-quando-vem.php",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Resolução comentada do ENEM 2019, 2º dia (Curso Objetivo)",
+     "url": "https://curso-objetivo.br/vestibular/resolucao_comentada/enem/2019/2dia/enem2019_2dia.pdf",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2019/segundo-dia/o-texto-contesta-que-concepcao-acerca-comportamento-da-luz/",
+   "https://projetoagathaedu.com.br/resolucao-questoes-enem/fisica/optica/04-enem-2019-quando-se-considera-a-extrema-velocidade-com-que-a-luz-se-espalha-por-todos-os-lados-e-que-quando-vem.php",
+   "https://curso-objetivo.br/vestibular/resolucao_comentada/enem/2019/2dia/enem2019_2dia.pdf"
+  ]
+ },
+ "136": {
+  "enunciado": "Uma escultura com a sigla **PINE**, em três dimensões, está suspensa por cabos. As letras têm **mesma espessura**, ficam **em pé** (ortogonais ao solo) e com **espaçamento igual** entre letras vizinhas. Ao meio-dia, com o **sol a pino**, elas projetam suas sombras no chão.\n\nA pergunta: qual é a sombra projetada?",
+  "correta": "Com o sol a pino, os raios descem **na vertical**, e a sombra é a **projeção ortogonal** da escultura no chão, ou seja, a **vista de cima**.\n\nVista de cima, cada letra em pé aparece como um **retângulo** fino (comprimento = largura da letra, espessura = espessura da letra). Como as letras estão alinhadas e com **espaços iguais** entre si, a sombra é uma fileira de quatro retângulos (P, I, N, E, o do I mais curto) separados por **vãos iguais**. Resposta **E**.",
+  "distratores": {
+   "A": "Uma faixa única e contínua ignora os espaços entre as letras.",
+   "B": "Há um vão bem maior no meio da fileira do que entre as outras peças, o que contraria o espaçamento igual entre letras vizinhas.",
+   "C": "O primeiro retângulo está isolado por um vão grande; os espaçamentos ficam desiguais.",
+   "D": "Os vãos variam de tamanho ao longo da fileira, o que não corresponde a letras igualmente espaçadas."
+  },
+  "dica": "Sol a pino = **vista de cima**. Letras em pé, vistas de cima, viram retângulos finos; o espaçamento igual aparece como vãos iguais.",
+  "recursos": [
+   {
+    "titulo": "Questão 136 da prova azul do 2º dia do ENEM 2019 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2019/segundo-dia/sombra-projetada-no-solo-e/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   },
+   {
+    "titulo": "Resolução comentada do ENEM 2019, 2º dia (Curso Objetivo)",
+    "url": "https://curso-objetivo.br/vestibular/resolucao_comentada/enem/2019/2dia/enem2019_2dia.pdf",
+    "tipo": "comentario",
+    "trecho": "analise",
+    "credito": "Curso Objetivo"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos geométricos",
+    "topico": "características das figuras geométricas planas e espaciais",
+    "subtopico": "Projeção ortogonal (vista superior) de sólidos"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** visualizar a projeção ortogonal de um objeto 3D.\n\n**O que facilita:** a ideia de \"vista de cima\" com sol a pino.\n\n**O que dificulta:** comparar os tamanhos dos vãos nas alternativas, que diferem em detalhes.\n\n**Dados do INEP:** H6 (interpretar a localização e a movimentação de pessoas/objetos no espaço tridimensional e sua representação no bidimensional).",
+   "em_sala": "Monte letras de papelão em pé sobre uma folha e ilumine com uma lanterna bem de cima; depois incline a lanterna. Peça que os alunos desenhem as sombras e comparem com as vistas superior e frontal.",
+   "atualidades": "Arquitetos usam estudos de insolação (projeção de sombras ao longo do dia) para posicionar prédios e evitar que um sombreie o outro.",
+   "recursos": [
+    {
+     "titulo": "Questão 136 da prova azul do 2º dia do ENEM 2019 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2019/segundo-dia/sombra-projetada-no-solo-e/",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Resolução comentada do ENEM 2019, 2º dia (Curso Objetivo)",
+     "url": "https://curso-objetivo.br/vestibular/resolucao_comentada/enem/2019/2dia/enem2019_2dia.pdf",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2019/segundo-dia/sombra-projetada-no-solo-e/",
+   "https://curso-objetivo.br/vestibular/resolucao_comentada/enem/2019/2dia/enem2019_2dia.pdf"
+  ]
+ },
+ "137": {
+  "enunciado": "A *Hydrangea macrophylla* (hortênsia) tem flor **azul em solo ácido** (pH < 7) e **rosa em solo alcalino** (pH > 7). A rosa mais valorizada é a produzida em solo com **pH inferior a 8**. Sabe-se que **pH = −log₁₀ x**, sendo x a concentração de H⁺.\n\nA pergunta: que valores x deve assumir para produzir a rosa mais valiosa?",
+  "correta": "**1. Faixa de pH:** a flor precisa ser rosa (pH **> 7**) e de maior valor (pH **< 8**): **7 < pH < 8**.\n\n**2. Passando para x:** pH = −log x → x = 10^(−pH).\n- pH = 7 → x = 10⁻⁷\n- pH = 8 → x = 10⁻⁸\n\nComo o sinal é negativo, **pH maior significa x menor**. Então 7 < pH < 8 equivale a **10⁻⁸ < x < 10⁻⁷**. Resposta **E**.",
+  "distratores": {
+   "A": "x > 10⁻⁸ só garante pH < 8; inclui também solos ácidos (pH < 7), em que a flor seria azul.",
+   "B": "x < 10⁻⁷ só garante pH > 7 (rosa); inclui pH acima de 8, que não é o de maior valor.",
+   "C": "7 e 8 são valores de **pH**, não de x. Confunde a concentração com o próprio pH.",
+   "D": "70 e 80 não têm relação com as contas: concentrações de H⁺ nessa faixa são números muito pequenos (potências de 10 negativas)."
+  },
+  "dica": "pH = −log x inverte o sentido: **pH maior → x menor**. Escreva as duas condições de pH e troque cada uma por uma potência de 10.",
+  "recursos": [
+   {
+    "titulo": "Questão 137 da prova azul do 2º dia do ENEM 2019 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2019/segundo-dia/para-produzir-hydrangea-cor-de-rosa-de-maior-valor-comercial-deve-se-preparar-o-solo-de-modo-que/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   },
+   {
+    "titulo": "Resolução comentada do ENEM 2019, 2º dia (Curso Objetivo)",
+    "url": "https://curso-objetivo.br/vestibular/resolucao_comentada/enem/2019/2dia/enem2019_2dia.pdf",
+    "tipo": "comentario",
+    "trecho": "analise",
+    "credito": "Curso Objetivo"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos algébricos",
+    "topico": "funções algébricas do 1.º e do 2.º graus, polinomiais, racionais, exponenciais e logarítmicas",
+    "subtopico": "Inequação logarítmica: pH e concentração de H⁺"
+   },
+   {
+    "disciplina": "Química",
+    "conteudo": "Transformação Química e Equilíbrio",
+    "topico": "Produto iônico da água, equilíbrio ácido-base e pH. Solubilidade dos sais e hidrólise",
+    "subtopico": "Escala de pH e solo ácido ou alcalino"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** traduzir uma condição sobre pH em condição sobre a concentração usando logaritmo.\n\n**O que facilita:** os extremos são potências de 10 exatas.\n\n**O que dificulta:** juntar as duas condições (rosa **e** pH < 8) e a inversão do sentido causada pelo sinal negativo. A e B usam uma condição só.\n\n**Dados do INEP:** H21 (resolver situação-problema cuja modelagem envolva conhecimentos algébricos).",
+   "em_sala": "Faça um indicador de repolho roxo e teste soluções de vinagre, água, bicarbonato e sabão. Monte uma tabela pH × [H⁺] e peça que os alunos percebam que cada unidade de pH multiplica a concentração por 10.",
+   "atualidades": "Produtores de flores corrigem o pH do solo com calcário (para elevar) ou sulfato de alumínio (para baixar), escolhendo a cor das hortênsias para o mercado.",
+   "recursos": [
+    {
+     "titulo": "Questão 137 da prova azul do 2º dia do ENEM 2019 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2019/segundo-dia/para-produzir-hydrangea-cor-de-rosa-de-maior-valor-comercial-deve-se-preparar-o-solo-de-modo-que/",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Resolução comentada do ENEM 2019, 2º dia (Curso Objetivo)",
+     "url": "https://curso-objetivo.br/vestibular/resolucao_comentada/enem/2019/2dia/enem2019_2dia.pdf",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2019/segundo-dia/para-produzir-hydrangea-cor-de-rosa-de-maior-valor-comercial-deve-se-preparar-o-solo-de-modo-que/",
+   "https://curso-objetivo.br/vestibular/resolucao_comentada/enem/2019/2dia/enem2019_2dia.pdf"
+  ]
+ },
+ "138": {
+  "enunciado": "Uma pessoa perdeu um objeto. Pelo Código Civil, pode ter de pagar o **transporte** do objeto até sua cidade e uma **recompensa de pelo menos 5%** do valor. O transporte custa **um quinto** do valor do objeto. Ela quer oferecer a **maior recompensa possível**, desde que o **gasto total** (transporte + recompensa) **não ultrapasse** o valor do objeto.\n\nA pergunta: qual percentual de recompensa ela deve oferecer?",
+  "correta": "Chame de V o valor do objeto.\n- Transporte: V/5 = **20%** de V.\n- Recompensa: **r%** de V.\n\nCondição: 20% + r% ≤ 100% → r ≤ **80%**.\n\nComo ela quer o **maior** percentual possível, oferece **80%** (acima do mínimo de 5%). Resposta **E**.",
+  "distratores": {
+   "A": "20% é o custo do **transporte** (um quinto), não a recompensa.",
+   "B": "25% não sai das condições do problema: com transporte de 20%, ela gastaria só 45% do valor, sem oferecer o máximo possível.",
+   "C": "40% também respeita o limite, mas não é o maior percentual possível; não encontramos uma conta natural que leve a ele.",
+   "D": "60% seria descontar o transporte duas vezes (100% − 20% − 20%); não é o máximo permitido."
+  },
+  "dica": "Escreva tudo em porcentagem do valor do objeto: transporte + recompensa ≤ 100%. O máximo é o que \"sobra\".",
+  "recursos": [
+   {
+    "titulo": "Questão 138 da prova azul do 2º dia do ENEM 2019 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2019/segundo-dia/nessas-condicoes-o-percentual-sobre-o-valor-objeto-dado-como-recompensa-que-ela/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   },
+   {
+    "titulo": "Resolução comentada do ENEM 2019, 2º dia (Curso Objetivo)",
+    "url": "https://curso-objetivo.br/vestibular/resolucao_comentada/enem/2019/2dia/enem2019_2dia.pdf",
+    "tipo": "comentario",
+    "trecho": "analise",
+    "credito": "Curso Objetivo"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "porcentagem e juros",
+    "subtopico": "Maior percentual possível com restrição de gasto total"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "desigualdades",
+    "subtopico": "Inequação simples com porcentagens"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** montar e resolver uma inequação simples com porcentagens.\n\n**O que facilita:** um quinto = 20% é imediato.\n\n**O que dificulta:** o texto longo, com informação jurídica que não entra na conta (o mínimo de 5% só confirma que 80% é permitido). Não encontramos origem para 25% e 40%; ambos respeitam o limite, mas não são o máximo.\n\n**Dados do INEP:** H5 (avaliar propostas de intervenção na realidade utilizando conhecimentos numéricos).",
+   "em_sala": "Peça que os alunos simulem o problema com um objeto de R$ 500 e montem uma tabela de recompensas possíveis (5%, 20%, 50%, 80%, 90%), verificando quais respeitam o limite.",
+   "atualidades": "O artigo 1 234 do Código Civil garante a quem devolve um objeto achado uma recompensa mínima de 5% do valor e o ressarcimento das despesas de conservação e transporte.",
+   "recursos": [
+    {
+     "titulo": "Questão 138 da prova azul do 2º dia do ENEM 2019 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2019/segundo-dia/nessas-condicoes-o-percentual-sobre-o-valor-objeto-dado-como-recompensa-que-ela/",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Resolução comentada do ENEM 2019, 2º dia (Curso Objetivo)",
+     "url": "https://curso-objetivo.br/vestibular/resolucao_comentada/enem/2019/2dia/enem2019_2dia.pdf",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2019/segundo-dia/nessas-condicoes-o-percentual-sobre-o-valor-objeto-dado-como-recompensa-que-ela/",
+   "https://curso-objetivo.br/vestibular/resolucao_comentada/enem/2019/2dia/enem2019_2dia.pdf"
+  ]
+ },
+ "139": {
+  "enunciado": "A tarifa de água de uma cidade tem três faixas que se somam:\n- **Faixa 1:** até 6 m³, valor fixo de R$ 12,00;\n- **Faixa 2:** de 6 a 10 m³, R$ 3,00 por m³ que passar de 6;\n- **Faixa 3:** acima de 10 m³, R$ 6,00 por m³ que passar de 10.\nO consumo máximo é 15 m³.\n\nA pergunta: qual gráfico descreve o valor P em função do volume V?",
+  "correta": "Monte os pontos:\n- De 0 a 6 m³: P = **12** (constante: segmento **horizontal**).\n- Em 10 m³: P = 12 + 3 × 4 = **24** (segmento inclinado de 6 a 10).\n- Em 15 m³: P = 24 + 6 × 5 = **54** (segmento **mais inclinado** de 10 a 15, porque a tarifa dobra).\n\nO gráfico tem um trecho horizontal e depois dois trechos de reta, o segundo com o **dobro da inclinação** do primeiro. Resposta **A**.",
+  "distratores": {
+   "B": "Depois de 10 m³ a reta fica **menos** inclinada, como se a tarifa diminuísse; ela dobra (de R$ 3 para R$ 6).",
+   "C": "Depois de 10 m³ o valor fica constante, como se a faixa 3 não fosse cobrada.",
+   "D": "Uma só inclinação depois de 6 m³ ignora a mudança de tarifa em 10 m³.",
+   "E": "O primeiro trecho é inclinado, mas até 6 m³ o valor é **fixo** (R$ 12,00): deveria ser horizontal."
+  },
+  "dica": "Tarifa fixa → trecho **horizontal**. Tarifa por m³ → trecho **inclinado**; tarifa maior → reta **mais inclinada**.",
+  "recursos": [
+   {
+    "titulo": "Questão 139 da prova azul do 2º dia do ENEM 2019 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2019/segundo-dia/o-grafico-que-melhor-descreve-o-valor-de-p-em-real-ser-pago-por-mes-em-funcao-volume-v/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   },
+   {
+    "titulo": "Resolução comentada do ENEM 2019, 2º dia (Curso Objetivo)",
+    "url": "https://curso-objetivo.br/vestibular/resolucao_comentada/enem/2019/2dia/enem2019_2dia.pdf",
+    "tipo": "comentario",
+    "trecho": "analise",
+    "credito": "Curso Objetivo"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos algébricos",
+    "topico": "gráficos e funções",
+    "subtopico": "Função definida por partes (tarifa por faixas)"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "relações de dependência entre grandezas",
+    "subtopico": "Taxa de variação de cada faixa de consumo"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** reconhecer o gráfico de uma função definida por partes.\n\n**O que facilita:** basta comparar as inclinações dos trechos.\n\n**O que dificulta:** perceber que a inclinação depois de 10 m³ é o **dobro** da anterior; conferimos os pontos (12, 24 e 54).\n\n**Dados do INEP:** H15 (identificar a relação de dependência entre grandezas).",
+   "em_sala": "Peça que os alunos tragam uma conta de água de casa, identifiquem as faixas de tarifa e construam o gráfico do valor em função do consumo.",
+   "atualidades": "Tarifas progressivas, em que o metro cúbico fica mais caro quanto maior o consumo, são usadas pelas companhias de saneamento para incentivar a economia de água.",
+   "recursos": [
+    {
+     "titulo": "Questão 139 da prova azul do 2º dia do ENEM 2019 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2019/segundo-dia/o-grafico-que-melhor-descreve-o-valor-de-p-em-real-ser-pago-por-mes-em-funcao-volume-v/",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Resolução comentada do ENEM 2019, 2º dia (Curso Objetivo)",
+     "url": "https://curso-objetivo.br/vestibular/resolucao_comentada/enem/2019/2dia/enem2019_2dia.pdf",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2019/segundo-dia/o-grafico-que-melhor-descreve-o-valor-de-p-em-real-ser-pago-por-mes-em-funcao-volume-v/",
+   "https://curso-objetivo.br/vestibular/resolucao_comentada/enem/2019/2dia/enem2019_2dia.pdf"
+  ]
+ },
+ "140": {
+  "enunciado": "O vírus influenza, causador da gripe, é uma partícula esférica com **diâmetro interno de 0,00011 mm**.\n\nA pergunta: como escrever esse diâmetro em notação científica, em mm?",
+  "correta": "Em notação científica o número fica na forma **a × 10ⁿ**, com 1 ≤ a < 10.\n\nEm 0,00011, o primeiro algarismo diferente de zero é o 1 na **4ª casa decimal**. Para chegar a 1,1, a vírgula anda **4 casas para a direita**, então o expoente é **−4**:\n\n0,00011 = **1,1 × 10⁻⁴ mm**. Resposta **D**.",
+  "distratores": {
+   "A": "1,1 × 10⁻¹ = 0,11 mm: mil vezes maior que o valor dado.",
+   "B": "1,1 × 10⁻² = 0,011 mm: cem vezes maior.",
+   "C": "1,1 × 10⁻³ = 0,0011 mm: dez vezes maior. Costuma vir de contar só os zeros depois da vírgula (três).",
+   "E": "1,1 × 10⁻⁵ = 0,000011 mm: dez vezes menor; contaria uma casa a mais."
+  },
+  "dica": "Conte quantas casas a vírgula anda até ficar **depois do primeiro algarismo não nulo**. Andou para a direita → expoente negativo.",
+  "recursos": [
+   {
+    "titulo": "Questão 140 da prova azul do 2º dia do ENEM 2019 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2019/segundo-dia/em-notacao-cientifica-o-diametro-interno-virus-influenza-em-mm-e/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   },
+   {
+    "titulo": "Resolução comentada do ENEM 2019, 2º dia (Curso Objetivo)",
+    "url": "https://curso-objetivo.br/vestibular/resolucao_comentada/enem/2019/2dia/enem2019_2dia.pdf",
+    "tipo": "comentario",
+    "trecho": "analise",
+    "credito": "Curso Objetivo"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "operações em conjuntos numéricos (naturais, inteiros, racionais e reais)",
+    "subtopico": "Notação científica de números pequenos"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** escrever um número decimal pequeno em notação científica.\n\n**O que facilita:** é uma questão direta.\n\n**O que dificulta:** contar só os zeros (três) em vez das casas até o primeiro algarismo significativo leva à C.\n\n**Dados do INEP:** H1 (reconhecer, no contexto social, diferentes significados e representações dos números e operações).",
+   "em_sala": "Peça que os alunos convertam o tamanho de vírus, bactérias, células e grãos de areia para metros em notação científica e montem uma \"escala do muito pequeno\".",
+   "atualidades": "A vacina contra a gripe é atualizada todo ano porque o vírus influenza muda; o SUS faz a campanha anual de vacinação para grupos prioritários.",
+   "recursos": [
+    {
+     "titulo": "Questão 140 da prova azul do 2º dia do ENEM 2019 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2019/segundo-dia/em-notacao-cientifica-o-diametro-interno-virus-influenza-em-mm-e/",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Resolução comentada do ENEM 2019, 2º dia (Curso Objetivo)",
+     "url": "https://curso-objetivo.br/vestibular/resolucao_comentada/enem/2019/2dia/enem2019_2dia.pdf",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2019/segundo-dia/em-notacao-cientifica-o-diametro-interno-virus-influenza-em-mm-e/",
+   "https://curso-objetivo.br/vestibular/resolucao_comentada/enem/2019/2dia/enem2019_2dia.pdf"
+  ]
  }
 }
