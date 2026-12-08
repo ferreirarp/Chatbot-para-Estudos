@@ -544,7 +544,7 @@
  },
  "100": {
   "enunciado": "Etanol e gasolina queimam no motor com **ΔH < 0** (reação **exotérmica**), mas a queima precisa de uma **energia de ativação**, fornecida pela **centelha** da vela.\n\nA pergunta: qual gráfico de energia potencial × progresso da reação representa esse processo?",
-  "correta": "O gráfico certo precisa de duas coisas:\n\n1. **Uma \"lombada\" (pico) no começo:** é a energia de ativação que a centelha fornece.\n2. **Final mais baixo que o início:** os produtos têm menos energia que os reagentes, porque a reação libera calor (ΔH < 0).\n\nSó o gráfico **E** tem o pico e termina abaixo do nível inicial. Resposta **E**.\n\n*Observação:* no banco desta prova, a imagem da alternativa E está cortada; a descrição segue a prova e a resolução da Plataforma Assaad.",
+  "correta": "O gráfico certo precisa de duas coisas:\n\n1. **Uma \"lombada\" (pico) no começo:** é a energia de ativação que a centelha fornece.\n2. **Final mais baixo que o início:** os produtos têm menos energia que os reagentes, porque a reação libera calor (ΔH < 0).\n\nSó o gráfico **E** tem o pico e termina abaixo do nível inicial. Resposta **E**.",
   "distratores": {
    "A": "A energia termina **mais alta** que no início: seria reação **endotérmica** (ΔH > 0).",
    "B": "Uma reta descendo: a energia cai sem nenhuma barreira, ou seja, **sem energia de ativação**.",
@@ -576,7 +576,7 @@
    }
   ],
   "professor": {
-   "analise": "**Objetivo:** ler um diagrama de energia e identificar ΔH < 0 e a energia de ativação.\n\n**O que facilita:** os gráficos são bem diferentes entre si.\n\n**O que dificulta:** D é exotérmico mas sem barreira, e C tem a barreira mas ΔH = 0: o aluno precisa checar os **dois** critérios.\n\n**Dados do INEP:** H21 (utilizar leis físicas e/ou químicas para interpretar processos); mediana (nota 649).\n\n**Problema nos dados:** a figura da alternativa E (Q100_f5) está cortada no banco; ficha feita pela descrição da prova e da resolução.",
+   "analise": "**Objetivo:** ler um diagrama de energia e identificar ΔH < 0 e a energia de ativação.\n\n**O que facilita:** os gráficos são bem diferentes entre si.\n\n**O que dificulta:** D é exotérmico mas sem barreira, e C tem a barreira mas ΔH = 0: o aluno precisa checar os **dois** critérios.\n\n**Dados do INEP:** H21 (utilizar leis físicas e/ou químicas para interpretar processos); mediana (nota 649).",
    "em_sala": "Use a imagem de uma bola que precisa ser empurrada por cima de uma lombada para depois rolar ladeira abaixo. A centelha é o empurrão; a descida maior que a subida é o calor liberado.",
    "atualidades": "Motores flex usam a mesma vela de ignição para etanol e gasolina; a central eletrônica ajusta o momento da centelha conforme a mistura no tanque.",
    "recursos": [
@@ -1102,7 +1102,7 @@
    }
   ],
   "professor": {
-   "analise": "**Objetivo:** interpretar uma tabela de resultados experimentais.\n\n**O que facilita:** basta comparar linha a linha.\n\n**O que dificulta:** confundir \"positivo\" (houve crescimento = bactéria sobreviveu) com \"teste positivo para morte\".\n\n**Dados do INEP:** H15 (interpretar modelos e experimentos para explicar fenômenos); fácil (nota 521).\n\n**Problema nos dados:** no banco, o texto das alternativas D e E está desalinhado (o fim de D foi para o início de E) e a alternativa C traz \"E. subtilis\"; a ficha segue a ordem lógica da prova: D = \"a bactéria E. coli é mais resistente ao calor do que B. subtilis\"; E = \"os dois microrganismos são eliminados pela fervura por 20 minutos\".",
+   "analise": "**Objetivo:** interpretar uma tabela de resultados experimentais.\n\n**O que facilita:** basta comparar linha a linha.\n\n**O que dificulta:** confundir \"positivo\" (houve crescimento = bactéria sobreviveu) com \"teste positivo para morte\".\n\n**Dados do INEP:** H15 (interpretar modelos e experimentos para explicar fenômenos); fácil (nota 521).",
    "em_sala": "Explique por que hospitais e consultórios usam **autoclave** (calor úmido sob pressão, cerca de 121 °C) e não apenas fervura: os esporos bacterianos sobrevivem a 100 °C.",
    "atualidades": "Bactérias formadoras de esporos, como *Clostridium botulinum*, são a razão de conservas caseiras exigirem cuidado especial; a fervura comum não elimina os esporos.",
    "recursos": [
@@ -2566,7 +2566,7 @@
  },
  "136": {
   "enunciado": "Um inseto caminha sobre a superfície de um **prisma reto** ABCDEFGH (base ABCD embaixo, EFGH em cima), passando pelos pontos A – X – Y – G – F – E – X – G – E. O ponto **X** fica na aresta **BF** e o ponto **Y** na aresta **CG**.\n\nA pergunta: qual é a **projeção ortogonal** desse trajeto sobre o plano da base?",
-  "correta": "Projetar ortogonalmente na base é \"achatar\" o prisma de cima para baixo: cada ponto cai na vertical. Assim: **E → A**, **F e X → B**, **G e Y → C**.\n\nO trajeto vira: A – B – C – C – B – A – B – C – A. Os segmentos que aparecem são **AB**, **BC** e **CA** (este vem do trecho G → E, que é a diagonal do topo). Nenhum trecho cai sobre **CD** ou **DA**.\n\nO desenho certo é o triângulo ABC: lados AB, BC e a diagonal AC. Resposta **D**.\n\n*Observação:* no banco desta prova, a imagem da alternativa D está cortada; a descrição segue a projeção calculada e a resolução da Plataforma Assaad.",
+  "correta": "Projetar ortogonalmente na base é \"achatar\" o prisma de cima para baixo: cada ponto cai na vertical. Assim: **E → A**, **F e X → B**, **G e Y → C**.\n\nO trajeto vira: A – B – C – C – B – A – B – C – A. Os segmentos que aparecem são **AB**, **BC** e **CA** (este vem do trecho G → E, que é a diagonal do topo). Nenhum trecho cai sobre **CD** ou **DA**.\n\nO desenho certo é o triângulo ABC: lados AB, BC e a diagonal AC. Resposta **D**.",
   "distratores": {
    "A": "Desenha o retângulo inteiro com a diagonal: inclui os lados CD e DA, por onde o inseto nunca passou (nem na projeção).",
    "B": "Inclui o lado CD, que não faz parte do trajeto projetado.",
@@ -2592,7 +2592,7 @@
    }
   ],
   "professor": {
-   "analise": "**Objetivo:** visualizar a projeção ortogonal de uma poligonal espacial.\n\n**O que facilita:** prisma reto: cada vértice de cima cai exatamente sobre o de baixo.\n\n**O que dificulta:** acompanhar a sequência de nove pontos e não esquecer o trecho G → E (diagonal), nem inventar o lado CD.\n\n**Dados do INEP:** H6 (interpretar a localização e a movimentação de pessoas/objetos no espaço tridimensional e sua representação no plano); mediana (nota 737).\n\n**Problema nos dados:** a figura da alternativa D (Q136_f5) está cortada no banco; ficha feita pela projeção calculada.",
+   "analise": "**Objetivo:** visualizar a projeção ortogonal de uma poligonal espacial.\n\n**O que facilita:** prisma reto: cada vértice de cima cai exatamente sobre o de baixo.\n\n**O que dificulta:** acompanhar a sequência de nove pontos e não esquecer o trecho G → E (diagonal), nem inventar o lado CD.\n\n**Dados do INEP:** H6 (interpretar a localização e a movimentação de pessoas/objetos no espaço tridimensional e sua representação no plano); mediana (nota 737).",
    "em_sala": "Use uma caixa de sapato e um barbante para marcar o trajeto; depois ilumine de cima com a lanterna do celular e observe a sombra no chão.",
    "atualidades": "Projeções ortogonais são a base do desenho técnico (vistas de frente, de cima e de lado) usado em arquitetura e engenharia.",
    "recursos": [
@@ -3755,7 +3755,7 @@
   ]
  },
  "164": {
-  "enunciado": "Uma população de microrganismos cresce segundo **K(t) = 81 · 3^(t/3) + 2**. O gráfico mostra que, no instante **t = m**, K vale **6.563**.\n\nA pergunta: quanto vale m?\n\n*(No PDF original o expoente aparece como t/3; no texto extraído do banco o expoente saiu deformado.)*",
+  "enunciado": "Uma população de microrganismos cresce segundo **K(t) = 81 · 3^(t/3) + 2**. O gráfico mostra que, no instante **t = m**, K vale **6.563**.\n\nA pergunta: quanto vale m?\n\n*(O expoente (1/3)t é o mesmo que t/3.)*",
   "correta": "**1. Substitua:** 81 · 3^(m/3) + 2 = 6.563 → 81 · 3^(m/3) = 6.561.\n\n**2. Escreva em potências de 3:** 81 = 3⁴ e 6.561 = 3⁸. Então 3⁴ · 3^(m/3) = 3⁸ → 3^(m/3) = 3⁴.\n\n**3. Iguale os expoentes:** m/3 = 4 → **m = 12**. Resposta **D**.",
   "distratores": {
    "A": "4/3 sai de ler o expoente como 3t (3m = 4) em vez de t/3 (conta conferida).",
@@ -3774,7 +3774,7 @@
    }
   ],
   "professor": {
-   "analise": "**Objetivo:** resolver uma equação exponencial a partir de um ponto do gráfico.\n\n**O que facilita:** os números são potências exatas de 3.\n\n**O que dificulta:** reconhecer 6.561 = 3⁸ e não parar em 3^(m/3) = 81 (E). A e E conferidos em Python; B e C sem origem reproduzida. Conferi a correta substituindo: K(12) = 81 · 3⁴ + 2 = 6.563.\n\n**Dados do INEP:** H25; mediana (nota 782).\n\n**Problema nos dados:** no banco, o expoente aparece como \"(1/3)t\" após a decodificação, e o recorte da imagem da fórmula (Q164_f1) corta o expoente; a ficha usa t/3, coerente com o gabarito.\n\n**Resolução publicada:** não encontrei resolução específica desta questão da reaplicação nas buscas; a resposta foi conferida por dois caminhos (descritos acima) e bate com o gabarito oficial.",
+   "analise": "**Objetivo:** resolver uma equação exponencial a partir de um ponto do gráfico.\n\n**O que facilita:** os números são potências exatas de 3.\n\n**O que dificulta:** reconhecer 6.561 = 3⁸ e não parar em 3^(m/3) = 81 (E). A e E conferidos em Python; B e C sem origem reproduzida. Conferi a correta substituindo: K(12) = 81 · 3⁴ + 2 = 6.563.\n\n**Dados do INEP:** H25; mediana (nota 782).\n\n**Resolução publicada:** não encontrei resolução específica desta questão da reaplicação nas buscas; a resposta foi conferida por dois caminhos (descritos acima) e bate com o gabarito oficial.",
    "em_sala": "Monte com a turma a tabela das potências de 3 até 3⁸. Ter essa tabela à mão resolve a questão em segundos.",
    "atualidades": "O crescimento de bactérias em laboratório é modelado por funções exponenciais; por isso alimentos fora da geladeira estragam tão rápido.",
    "recursos": []
@@ -4056,7 +4056,7 @@
  },
  "171": {
   "enunciado": "**Descenso noturno** é a queda de **10% ou mais** da pressão arterial sistólica durante o sono, em relação à vigília. O exame MAPA registra a pressão por 24 h; o período de sono aparece **hachurado em cinza**. Cinco gráficos de pacientes são mostrados; só **um** paciente **não** tem descenso.\n\nA pergunta: qual gráfico mostra a **ausência** de descenso noturno?",
-  "correta": "Compare, em cada gráfico, a pressão **dentro da faixa cinza** (sono) com a pressão **fora dela** (vigília). Nos gráficos A a D, a curva cai claramente ao entrar na faixa cinza e sobe ao sair. No gráfico **E**, a curva quase não muda durante o sono: a queda é pequena, **menor que 10%**. É o paciente sem descenso. Resposta **E**.\n\n*Observação:* nas imagens do banco os números do eixo vertical estão cortados; a leitura é feita pela forma das curvas, como na resolução da Plataforma Assaad.",
+  "correta": "Compare, em cada gráfico, a pressão **dentro da faixa cinza** (sono) com a pressão **fora dela** (vigília). Nos gráficos A a D, a curva cai claramente ao entrar na faixa cinza e sobe ao sair. No gráfico **E**, a curva quase não muda durante o sono: cai de cerca de 152 para cerca de 142 mmHg, uma queda de uns 7%, **menor que 10%**. É o paciente sem descenso. Resposta **E**.",
   "distratores": {
    "A": "Há queda nítida da pressão logo no início do sono (faixa cinza) e recuperação ao acordar: descenso presente.",
    "B": "A pressão cai bem durante o período de sono: descenso presente.",
@@ -4094,7 +4094,7 @@
    }
   ],
   "professor": {
-   "analise": "**Objetivo:** interpretar gráficos e comparar variações.\n\n**O que facilita:** a diferença visual entre E e os outros é clara.\n\n**O que dificulta:** a faixa de sono muda de horário em cada gráfico; o aluno precisa olhar a faixa, não o relógio.\n\n**Dados do INEP:** H15 (identificar a relação de dependência entre grandezas); fácil (nota 648).\n\n**Problema nos dados:** nas figuras Q171_f1 a f5 os rótulos do eixo vertical (valores da pressão) estão cortados.",
+   "analise": "**Objetivo:** interpretar gráficos e comparar variações.\n\n**O que facilita:** a diferença visual entre E e os outros é clara.\n\n**O que dificulta:** a faixa de sono muda de horário em cada gráfico; o aluno precisa olhar a faixa, não o relógio.\n\n**Dados do INEP:** H15 (identificar a relação de dependência entre grandezas); fácil (nota 648).",
    "em_sala": "Mostre um laudo de MAPA real (anonimizado) e peça que a turma calcule a queda percentual noturna.",
    "atualidades": "A ausência de descenso noturno está associada a maior risco de AVC e infarto, como diz o artigo citado; por isso o MAPA é pedido para hipertensos.",
    "recursos": [
