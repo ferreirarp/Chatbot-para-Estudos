@@ -400,7 +400,7 @@ def segmentar(pdf) -> list[dict]:
             """Cada cabeçalho/título vai para UMA zona: a primeira em que cabe
             inteiro; se nenhuma, a primeira que contém o seu topo."""
             cands = [i for i, (x0, t, x1, b) in enumerate(zonas)
-                     if x0 - 8 <= item["x0"] <= x1 and t - 2 <= item["top"] < b]
+                     if x0 - 8 <= item["x0"] <= x1 and t - 3 <= item["top"] < b]
             inteiras = [i for i in cands if item["top"] < zonas[i][3] - 6]
             return (inteiras or cands or [None])[0]
 
