@@ -200,3 +200,38 @@ def recsp(k):
     """Recursos do professor: as mesmas resoluções."""
     ch = ([f"desc{k}"] if k in SLUG else []) + [c for c, _, _ in OUTRAS.get(k, [])] + ([f"ass{k}"] if k in ASS else [])
     return recp(*ch)
+
+
+# --- URLs acrescentadas a partir do lote 6 (todas vistas nas buscas desta sessão) ---
+SLUG.update({
+    46: "concepcao-apresentada-considera-existencia-de-uma-nova-epoca-geologica-concebida-partir-da/",
+    47: "geracao-de-imagens-por-meio-da-tecnologia-ilustrada-depende-da-variacao-doa/",
+    48: "relacao-entre-ser-humano-e-natureza-ressaltada-no-texto-refletia-permanencia-da-seguinte/",
+    49: "qual-solucao-para-o-problema-apresentado-garante-produtividade-da-agricultura-moderna/",
+    50: "hospitalidade-pura-consiste-em-acolher-aquele-que-chega-antes-de-lhe-impor-condicoes/",
+    51: "o-sentido-geral-e-fundamental-direito-conforme-foi-destacado-refere-se/",
+    52: "considerando-formacao-espaco-atlantico-esse-produto-exemplifica-historicamente/",
+    53: "os-paises-mencionados-no-texto-justificam-sua-pretensao-com-base-na-seguinte-caracteristica-comum/",
+    54: "dificilmente-passa-se-uma-noite-sem-que-algum-sitiante-tenha-seu-celeiro-ou-sua-planilha-de-cereais/",
+    55: "no-processo-de-independencia-brasil-o-caso-mencionado-e-emblematico-porque-evidencia/",
+    68: "no-texto-estrategias-territoriais-dos-grupos-de-remanescentes-de-quilombo-visam-garantir/",
+    74: "o-texto-aponta-que-subjetivacao-se-efetiva-numa-dimensao/",
+    76: "partir-da-analise-da-autora-no-encontro-das-temporalidades-historicas-evidencia-se/",
+    78: "releitura-realizada-pela-poeta-inverte-seguintes-ideias-centrais-pensamento-kantiano/",
+    80: "mobilizacao-analisada-representou-um-alerta-na-medida-em-que-acao-popular-questionava/",
+    81: "na-materia-o-jornalista-informa-uma-mudanca-na-dinamica-trafico-atlantico-que-esta-relacionada/",
+    84: "declaracao-citada-no-texto-introduziu-uma-nova-concepcao-nas-relacoes-internacionais-ao/",
+    90: "o-texto-demonstra-que-o-problema-alimentar-apresentado-tem-uma-dimensao-politica-por-estar-associado/",
+})
+# número da página (?p=) da Plataforma Assaad que a busca associou a cada questão
+ASS.update({k: f"https://plataformaassaad.com.br/?p={v}" for k, v in {
+    46: 12559, 47: 12561, 48: 12563, 49: 12565, 50: 12567, 51: 12580, 52: 12582, 53: 12586,
+    54: 12584, 55: 12588}.items()})
+_AG = "https://projetoagathaedu.com.br/resolucao-questoes-enem/"
+OUTRAS.update({k: [(f"agatha{k}", f"Questão {k}: resolução comentada (Projeto Agatha Edu)", _AG + u)] for k, u in {
+    48: "filosofia/moderna-1/06-enem-2019-dizem-que-humboldt-naturalista-do-seculo-xix-maravilhado-pela-geografia-flora-e-fauna.php",
+    51: "sociologia/direito/01-enem-2019-em-sentido-geral-e-fundamental-direito-e-a-tecnica-da-coexistencia-humana-isto-e-a-tecnica.php",
+    52: "historia/colonia-1/13-enem-2019-o-processamento-da-mandioca-era-uma-atividade-ja-realizada-pelos-nativos-que-viviam-no.php",
+    54: "historia/contemporanea-1/08-enem-2019-dificilmente-passa-se-uma-noite-sem-que-algum-sitiante-tenha-seu-celeiro-ou-sua-pilha-de.php",
+    55: "historia/primeiro-reinado/03-enem-2019-entre-os-combatentes-estava-a-mais-famosa-heroina-da-independencia-nascida-em-feira-de.php",
+}.items()})
