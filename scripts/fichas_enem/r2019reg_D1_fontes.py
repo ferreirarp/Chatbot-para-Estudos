@@ -234,4 +234,25 @@ OUTRAS.update({k: [(f"agatha{k}", f"Questão {k}: resolução comentada (Projeto
     52: "historia/colonia-1/13-enem-2019-o-processamento-da-mandioca-era-uma-atividade-ja-realizada-pelos-nativos-que-viviam-no.php",
     54: "historia/contemporanea-1/08-enem-2019-dificilmente-passa-se-uma-noite-sem-que-algum-sitiante-tenha-seu-celeiro-ou-sua-pilha-de.php",
     55: "historia/primeiro-reinado/03-enem-2019-entre-os-combatentes-estava-a-mais-famosa-heroina-da-independencia-nascida-em-feira-de.php",
+    58: "filosofia/medieval/01-enem-2019-de-fato-nao-e-porque-o-homem-pode-usar-a-vontade-livre-para-pecar-que-se-deve-supor-que-deus-concedeu.php",
 }.items()})
+
+# --- acrescentadas no lote 7 ---
+SLUG.update({
+    56: "dinamica-de-transformacao-da-geografia-das-industrias-descrita-expoes-complementaridade-entre/",
+    57: "no-hemisferio-sul-sequencia-latitudinal-dos-desertos-representada-na-imagem-sofre-uma-interrupcao/",
+    58: "nesse-texto-o-filosofo-cristao-agostinho-de-hipona-sustenta-que-punicao-divina-tem-como/",
+    59: "divisao-politica-mundo-como-representada-na-imagem-seria-possivel-caso-o-planeto/",
+    60: "no-texto-o-espaco-descrito-se-caracteriza-pela-associacao-entre-ampliacao-das-atividades-urbanas/",
+    61: "sao-identificadas-nos-textos-respectivamente-seguintes-posturas-em-relacao-natureza/",
+    77: "manifestacao-artistica-expressa-na-imagem-e-apresentada-no-texto-integra-um-movimento/",
+})
+ASS.update({k: f"https://plataformaassaad.com.br/?p={v}" for k, v in {
+    56: 12590, 57: 12592, 58: 12594, 59: 12596, 60: 12598, 61: 12763}.items()})
+
+
+def sem_fonte(c1, c2, letra):
+    """Nota da análise para questão sem resolução publicada achada (regra 8: dois caminhos)."""
+    return (f"\n\n**Fontes:** não encontramos resolução publicada desta questão nas buscas desta sessão "
+            f"(a cota de buscas acabou antes). Resolvemos por dois caminhos: (1) {c1}; (2) {c2}. "
+            f"Os dois levam à letra {letra}, que é o gabarito oficial.")
