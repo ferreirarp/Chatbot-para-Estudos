@@ -43,10 +43,15 @@ SLUG = {
     23: "nesse-cartaz-o-uso-da-imagem-calcado-aliada-ao-texto-verbal-tem-o-objetivo-de/",
     24: "todo-genero-apresenta-elementos-constitutivos-que-condicionam-seu-uso-em-sociedade/",
     25: "noticia-relata-um-evento-cultural-que-marca/",
+    26: "8871/",
+    27: "educacao-para-saude-pressupoe-adocao-de-comportamentos-com-base-na-interacao-de-fatores/",
     28: "tracando-genese-simbolica-de-sua-cidade-o-narrador-imprime-ao-texto-um-sentido-estetico/",
+    29: "no-contexto-das-novas-tecnologias-de-informacao-e-comunicacao-circulacao-de-saberes-depende-da/",
+    30: "relacionando-se-ideias-dos-textos-respeito-da-historia-e-memoria-das-linguas-quanto-formacao/",
     31: "na-obra-cabeca-de-touro-o-material-descartado-torna-se-objeto-de-arte-por-meio-da/",
     32: "para-convencer-o-leitor-de-que-o-exercicio-fisico-e-importante-o-autor-usa-estrategia-de-divulgar/",
     33: "reconhecido-pela-linguagem-impressionista-raul-pompeia-desenvolveu-na-prosa-poetica-em-que/",
+    34: "considerando-informacoes-no-texto-e-aspectos-historicos-e-formacao-da-lingua-atual-escrita-dos/",
     35: "preocupacao-excessiva-com-o-peso-corporal-pode-provocar-o-desenvolvimento-de-disturbios/",
     37: "o-texto-aborda-tematica-das-tecnologias-da-informacao-e-comunicacao-especificamente-o-uso-de/",
     38: "o-exito-e-limitacoes-da-tecnologia-utilizada-na-composicao-conto-evidenciam/",
@@ -74,6 +79,9 @@ ASS = {
     15: "https://plataformaassaad.com.br/?p=12299", 16: "https://plataformaassaad.com.br/?p=12301",
     17: "https://plataformaassaad.com.br/?p=12303", 18: "https://plataformaassaad.com.br/?p=12305",
     20: "https://plataformaassaad.com.br/?p=12309", 22: "https://plataformaassaad.com.br/?p=12313",
+    26: "https://plataformaassaad.com.br/?p=12417", 27: "https://plataformaassaad.com.br/?p=12419",
+    29: "https://plataformaassaad.com.br/?p=12423", 30: "https://plataformaassaad.com.br/?p=12425",
+    34: "https://plataformaassaad.com.br/?p=12510",
 }
 
 # outras resoluções que a busca mostrou para uma questão específica
@@ -98,6 +106,8 @@ OUTRAS = {
           "https://projetoagathaedu.com.br/resolucao-questoes-enem/linguagens/tecnologia-da-informacao-2/03-enem-2019-o-projeto-data-viva-consiste-na-oferta-de-dados-oficiais-sobre-exportacoes-atividades-economicas.php")],
     22: [("agatha22", "Questão 22: resolução comentada (Projeto Agatha Edu)",
           "https://projetoagathaedu.com.br/resolucao-questoes-enem/literatura/modernismo/02-enem-2019-com-apuro-formal-o-poema-tece-um-conjunto-semantico-que-metaforiza-a-atitude-feminina-de.php")],
+    26: [("agatha26", "Questão 26: resolução comentada (Projeto Agatha Edu)",
+          "https://projetoagathaedu.com.br/resolucao-questoes-enem/linguagens/intertextualidade/01-enem-2019-na-comparacao-entre-os-textos-conclui-se-que-as-regras-do-estatuto-do-idoso.php")],
 }
 
 
