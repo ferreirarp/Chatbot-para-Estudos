@@ -1,26 +1,49 @@
 #!/usr/bin/env python3
 """ENEM 2017, reaplicação/PPL, 2º dia (caderno 7, azul): fichas das questões 121 a 130.
 
-O limite de buscas da rodada já tinha acabado: só 123, 124 e 130 têm página de resolução específica
-(URLs que apareceram em buscas anteriores desta sessão). As demais foram resolvidas por dois caminhos
-(regra 8) e citam o índice da prova no Descomplica."""
+Todas as fichas têm página de resolução publicada. As que ficaram sem link na sessão original
+ganharam o link numa rodada posterior de buscas só para links (DES_L, ASS_L, AG_L); as análises
+mantêm a conferência por dois caminhos feita antes."""
 from base import cl, mc, novo, rec, recp, salvar
 from r2017rea_D2_comum import PROVA, inep, registrar
 
 BIO, QUI, FIS = "Biologia", "Química", "Física"
 
 D = "https://descomplica.com.br/gabarito-enem/questoes/2017-segunda-aplicacao/segundo-dia/"
+P = "https://projetoagathaedu.com.br/resolucao-questoes-enem/"
 DES = {
     123: D + "no-brasil-os-postos-de-combustiveis-comercializavam-uma-gasolina-com-cerca-de-22-de-alcool-anidro/",
     124: D + "o-aproveitamento-da-luz-solar-como-fonte-de-energia-renovavel-tem-aumentado-significativamente-nos/",
     130: D + "o-resultado-de-um-teste-de-dna-para-identificar-o-filho-de-um-casal-entre-cinco-jovens/",
 }
-fontes = registrar(DES, {}, {})
-IDX = "https://descomplica.com.br/gabarito-enem/questoes/2017-segunda-aplicacao/segundo-dia"
-novo("des_idx", "Prova do ENEM 2017 Segunda Aplicação, 2º dia: índice das questões com gabarito comentado (Descomplica)", IDX, "comentario")
+# Links da rodada de buscas só de links: páginas cujo título ou resumo identifica a questão
+# do ENEM 2017 2ª aplicação/PPL, caderno azul, vistas em resultados de busca.
+DES_L = {
+    121: D + "rudolf-diesel-patenteou-um-motor-combustao-interna-de-elevada-eficiencia-cujo-ciclo-esta/",
+    122: D + "uma-mulher-deu-luz-o-seu-primeiro-filho-e-apos-o-parto-os-medicos-testaram-o-sangue-da-crianca/",
+    125: D + "o-quadro-e-um-esquema-da-via-de-producao-de-biocombustivel-com-base-no-cultivo-de-uma-cianobacteria/",
+    126: D + "o-avanco-cientifico-e-tecnologico-da-fisica-nuclear-permitiu-conhecer-com-maiores-detalhes/",
+    127: D + "os-disturbios-por-deficiencia-de-iodo-ddi-sao-fenomenos-naturais-e-permanentes-amplamente/",
+    128: D + "em-algumas-regioes-brasileiras-e-comum-se-encontrar-um-animal-com-odor-caracteristico-o-zorrilho/",
+    129: D + "uma-lampada-e-conectada-duas-pilhas-de-tensao-nominal-15-v-ligadas-em-serie/",
+}
+ASS_L = {
+    121: "https://plataformaassaad.com.br/?p=23288",
+    122: "https://plataformaassaad.com.br/?p=23322",
+    125: "https://plataformaassaad.com.br/?p=23357",
+    126: "https://plataformaassaad.com.br/?p=23293",
+    127: "https://plataformaassaad.com.br/?p=23360",
+    128: "https://plataformaassaad.com.br/?p=23363",
+}
+AG_L = {
+    121: P + "fisica/termodinamica/04-enem-2017-ppl-rudolf-diesel-patenteou-um-motor-a-combustao-interna-de-elevada-eficiencia-cujo-ciclo-esta.php",
+    122: P + "biologia/genetica-1/18-enem-ppl-2017-uma-mulher-deu-a-luz-o-seu-primeiro-filho-e-apos-o-parto-os-medicos-testaram-o-sangue-da.php",
+    125: P + "biologia/biotecnologia-1/22-enem-2017-ppl-o-quadro-e-um-esquema-da-via-de-producao-de-biocombustivel-com-base-no-cultivo-de-uma.php",
+    127: P + "biologia/fisiologia/09-enem-2017-ppl-os-disturbios-por-deficiencia-de-iodo-ddi-sao-fenomenos-naturais-distribuidos-em-varias-regioes.php",
+}
+fontes = registrar(DES | DES_L, ASS_L, AG_L)
 
-SEM = ("**Sem resolução publicada encontrada:** o limite de buscas da rodada acabou antes desta questão e não "
-       "localizei página de resolução específica. ")
+SEM = "**Resolução publicada:** há resolução desta questão (ver recursos); além disso, "
 
 F = {
     "121": mc(
@@ -31,14 +54,14 @@ F = {
          "C": "Na expansão adiabática C → D o gás realiza trabalho à custa da própria energia interna; Q = 0.",
          "D": "A compressão adiabática eleva a temperatura sem troca de calor; a justificativa contradiz a palavra \"adiabática\"."},
         "Adiabática significa sem troca de calor. Das etapas que sobram, em qual o gás se expande e esquenta ao mesmo tempo?",
-        [rec("des_idx", "correta", "Descomplica (índice da prova)")],
+        [rec("des121", "correta", "Descomplica"), rec("ass121", "correta", "Plataforma Assaad"), rec("ag121", "correta", "Projeto Agatha")],
         [cl(FIS, "O calor e os fenômenos térmicos", "Leis da Termodinâmica", "Ciclo Diesel: etapa isobárica de absorção de calor"),
          cl(FIS, "O calor e os fenômenos térmicos", "Máquinas térmicas", "Motor Diesel e diagrama p × V")],
-        "**Objetivo:** aplicar a 1ª lei da termodinâmica às etapas de um ciclo.\n\n**O que facilita:** o texto diz que duas etapas são adiabáticas, o que elimina A, C e D logo de cara.\n\n**O que dificulta:** confundir \"temperatura aumenta\" com \"recebe calor\" leva a B; na compressão adiabática a temperatura sobe sem calor.\n\n" + SEM + "Resolvi por dois caminhos (eliminação das adiabáticas e 1ª lei em B → C e D → A), e ambos levam a B → C, igual ao gabarito oficial.\n\n" + inep(121),
+        "**Objetivo:** aplicar a 1ª lei da termodinâmica às etapas de um ciclo.\n\n**O que facilita:** o texto diz que duas etapas são adiabáticas, o que elimina A, C e D logo de cara.\n\n**O que dificulta:** confundir \"temperatura aumenta\" com \"recebe calor\" leva a B; na compressão adiabática a temperatura sobe sem calor.\n\n" + SEM + "resolvi por dois caminhos (eliminação das adiabáticas e 1ª lei em B → C e D → A), e ambos levam a B → C, igual ao gabarito oficial.\n\n" + inep(121),
         "Use uma seringa de vidro com a ponta tampada (ou um isqueiro de pistão) para mostrar que comprimir o ar rapidamente o aquece: é a ignição por compressão do motor Diesel.",
         "Motores a diesel dominam o transporte de cargas no Brasil; o biodiesel misturado ao diesel (hoje acima de 10%) reduz o uso de combustível fóssil nesse setor.",
-        recp("des_idx"),
-        (IDX,)),
+        recp("des121", "ass121", "ag121"),
+        fontes(121)),
     "122": mc(
         "Uma mulher **O−** teve o primeiro filho, **O+**. Logo após o parto, a equipe aplicou nela uma solução de **anticorpos anti-Rh**.\n\nA pergunta: qual é a função dessa solução?",
         "No parto, hemácias Rh+ do bebê passam para o sangue da mãe Rh−. Se ficassem ali, o sistema imune dela produziria anticorpos anti-Rh e **memória imunológica**; numa próxima gravidez de bebê Rh+, esses anticorpos atravessariam a placenta e destruiriam as hemácias do feto (**eritroblastose fetal**).\n\nOs anticorpos aplicados **destroem rapidamente as hemácias do bebê** que entraram na circulação materna, antes que o sistema imune da mãe as \"perceba\" e crie memória. Resposta **B**.",
@@ -47,14 +70,14 @@ F = {
          "D": "Ainda não há anticorpos anti-Rh da mãe para neutralizar (é o primeiro filho); e anticorpos aplicados não neutralizam outros anticorpos.",
          "E": "O tipo sanguíneo da mãe é genético e não muda com a aplicação; ela continua O−."},
         "Os anticorpos anti-Rh atacam o quê? E que células Rh+ estão no sangue da mãe logo após o parto?",
-        [rec("des_idx", "correta", "Descomplica (índice da prova)"), rec("eritroblastose", "dica", "Wikipédia"), rec("fator_rh", "dica", "Wikipédia")],
+        [rec("des122", "correta", "Descomplica"), rec("ass122", "correta", "Plataforma Assaad"), rec("ag122", "correta", "Projeto Agatha"), rec("eritroblastose", "dica", "Wikipédia"), rec("fator_rh", "dica", "Wikipédia")],
         [cl(BIO, "Hereditariedade e diversidade da vida", "Grupos sanguíneos, transplantes e doenças autoimunes", "Prevenção da eritroblastose fetal com imunoglobulina anti-Rh"),
          cl(BIO, "Hereditariedade e diversidade da vida", "Antígenos e anticorpos", "Imunização passiva e memória imunológica")],
-        "**Objetivo:** entender a profilaxia da doença hemolítica do recém-nascido.\n\n**O que facilita:** a pergunta é direta sobre a ação dos anticorpos.\n\n**O que dificulta:** soa estranho que a resposta seja \"destruir células do bebê\"; mas são as hemácias fetais que ficaram no sangue da mãe, não o bebê. Quem pensa em vacina marca C.\n\n" + SEM + "Resolvi por dois caminhos (ação dos anticorpos anti-Rh sobre o antígeno e eliminação pelo objetivo de evitar a memória imunológica), e ambos levam a B, igual ao gabarito oficial.\n\n" + inep(122),
+        "**Objetivo:** entender a profilaxia da doença hemolítica do recém-nascido.\n\n**O que facilita:** a pergunta é direta sobre a ação dos anticorpos.\n\n**O que dificulta:** soa estranho que a resposta seja \"destruir células do bebê\"; mas são as hemácias fetais que ficaram no sangue da mãe, não o bebê. Quem pensa em vacina marca C.\n\n" + SEM + "resolvi por dois caminhos (ação dos anticorpos anti-Rh sobre o antígeno e eliminação pelo objetivo de evitar a memória imunológica), e ambos levam a B, igual ao gabarito oficial.\n\n" + inep(122),
         "Monte com a turma uma linha do tempo: 1ª gestação → parto → aplicação do soro → 2ª gestação, com e sem a aplicação, mostrando o que acontece com o feto em cada caso.",
         "A imunoglobulina anti-D é oferecida pelo SUS a gestantes Rh− e deve ser aplicada até 72 horas após o parto ou aborto; desde sua introdução, a eritroblastose tornou-se rara.",
-        recp("des_idx", "eritroblastose", "fator_rh"),
-        (IDX,)),
+        recp("des122", "ass122", "ag122", "eritroblastose", "fator_rh"),
+        fontes(122)),
     "123": mc(
         "Queimar 1 L de gasolina libera cerca de **2 kg de CO₂**. Uma árvore fixa carbono equivalente a **50% da biomassa seca**; cada 12 g de C fixado retira 44 g de CO₂. Um eucalipto de 11 anos tem **106 kg**, dos quais **29 kg são água**.\n\nA pergunta: uma dessas árvores fixa o CO₂ liberado por quantos litros de gasolina, aproximadamente?",
         "1. **Biomassa seca:** 106 − 29 = **77 kg**.\n2. **Carbono:** 50% de 77 = **38,5 kg**.\n3. **CO₂ retirado:** 38,5 × 44/12 ≈ **141 kg**.\n4. **Gasolina equivalente:** 141 ÷ 2 ≈ **71 L**.\n\nResposta **C**. (Conferido em Python: 70,6 L.)",
@@ -95,14 +118,14 @@ F = {
          "D": "O gene DGAT codifica a enzima que faz a última etapa; gene não é matéria-prima.",
          "E": "A síntese de glicogênio também foi **bloqueada** (X na AGPase)."},
         "Siga as setas a partir do triacilglicerol até o início: de onde vem o carbono?",
-        [rec("des_idx", "correta", "Descomplica (índice da prova)")],
+        [rec("des125", "correta", "Descomplica"), rec("ass125", "correta", "Plataforma Assaad"), rec("ag125", "correta", "Projeto Agatha")],
         [cl(BIO, "Moléculas, células e tecidos", "Metabolismo energético: fotossíntese e respiração", "CO₂ como fonte primária de carbono em vias metabólicas"),
          cl(BIO, "Moléculas, células e tecidos", "Biotecnologia e sustentabilidade", "Cianobactéria transgênica para biocombustível")],
-        "**Objetivo:** ler um esquema metabólico e identificar a origem do carbono.\n\n**O que facilita:** os X marcam as vias bloqueadas, eliminando C e E.\n\n**O que dificulta:** o ácido graxo (A) aparece logo antes do produto e parece \"a matéria-prima\"; e D confunde informação genética com matéria.\n\n" + SEM + "Resolvi por dois caminhos (seguir as setas até a origem e eliminar pelas vias bloqueadas e pela natureza do gene), e ambos levam a B, igual ao gabarito oficial.\n\n" + inep(125),
+        "**Objetivo:** ler um esquema metabólico e identificar a origem do carbono.\n\n**O que facilita:** os X marcam as vias bloqueadas, eliminando C e E.\n\n**O que dificulta:** o ácido graxo (A) aparece logo antes do produto e parece \"a matéria-prima\"; e D confunde informação genética com matéria.\n\n" + SEM + "resolvi por dois caminhos (seguir as setas até a origem e eliminar pelas vias bloqueadas e pela natureza do gene), e ambos levam a B, igual ao gabarito oficial.\n\n" + inep(125),
         "Peça que os alunos refaçam o esquema destacando em cores as vias ativas e as bloqueadas e expliquem por que bloquear vias aumenta a produção.",
         "Biocombustíveis de microalgas e cianobactérias são pesquisados por não competirem com terras agrícolas; o custo de cultivo ainda é o principal obstáculo.",
-        recp("des_idx"),
-        (IDX,)),
+        recp("des125", "ass125", "ag125"),
+        fontes(125)),
     "126": mc(
         "A física nuclear desenvolveu aplicações para a radiação **de grande penetração no corpo humano**, emitida no decaimento de núcleos instáveis, como no tratamento do câncer.\n\nA pergunta: que radiação é essa?",
         "Das radiações emitidas por **núcleos** em decaimento (alfa, beta, gama), a de maior penetração é a **gama**: é uma onda eletromagnética de altíssima energia, sem carga e sem massa, que atravessa o corpo e pode destruir células tumorais (por exemplo, na bomba de cobalto-60).\n\nResposta **C**.",
@@ -111,14 +134,14 @@ F = {
          "D": "Raios X também penetram muito, mas são produzidos pela eletrosfera (desaceleração de elétrons), não pelo **decaimento nuclear** citado no texto.",
          "E": "Ultravioleta é pouco penetrante (age na pele) e não vem do núcleo."},
         "O texto fala em decaimento de núcleos. Entre alfa, beta e gama, qual atravessa mais matéria?",
-        [rec("des_idx", "correta", "Descomplica (índice da prova)"), rec("radiacao", "dica", "Wikipédia")],
+        [rec("des126", "correta", "Descomplica"), rec("ass126", "correta", "Plataforma Assaad"), rec("radiacao", "dica", "Wikipédia")],
         [cl(QUI, "Transformações Químicas e Energia", "Conceitos fundamentais da radioatividade", "Poder de penetração das radiações alfa, beta e gama"),
          cl(FIS, "Oscilações, ondas, óptica e radiação", "Ondas em diferentes meios de propagação", "Radiação gama na radioterapia")],
-        "**Objetivo:** comparar o poder de penetração das radiações nucleares.\n\n**O que facilita:** é conteúdo clássico (alfa < beta < gama).\n\n**O que dificulta:** raios X também são usados em medicina e muito penetrantes; o detalhe \"decaimento dos núcleos\" é o que os exclui.\n\n" + SEM + "Resolvi por dois caminhos (ordem de penetração alfa < beta < gama e origem nuclear da radiação, que exclui raios X e UV), e ambos levam a C, igual ao gabarito oficial.\n\n" + inep(126),
+        "**Objetivo:** comparar o poder de penetração das radiações nucleares.\n\n**O que facilita:** é conteúdo clássico (alfa < beta < gama).\n\n**O que dificulta:** raios X também são usados em medicina e muito penetrantes; o detalhe \"decaimento dos núcleos\" é o que os exclui.\n\n" + SEM + "resolvi por dois caminhos (ordem de penetração alfa < beta < gama e origem nuclear da radiação, que exclui raios X e UV), e ambos levam a C, igual ao gabarito oficial.\n\n" + inep(126),
         "Mostre um esquema com papel, alumínio e chumbo barrando alfa, beta e gama, e discuta por que salas de radioterapia têm paredes grossas de concreto.",
         "O acidente com césio-137 em Goiânia (1987), que emitia beta e gama, começou com um aparelho de radioterapia abandonado.",
-        recp("des_idx", "radiacao"),
-        (IDX,)),
+        recp("des126", "ass126", "radiacao"),
+        fontes(126)),
     "127": mc(
         "Os **distúrbios por deficiência de iodo** são graves para a saúde e o desenvolvimento. No Brasil, uma lei obriga a adição de **iodeto de potássio** ao sal de cozinha.\n\nA pergunta: essa medida previne problemas em qual glândula?",
         "O iodo é matéria-prima dos hormônios da **tireoide** (T3 e T4), que regulam o metabolismo e o desenvolvimento do sistema nervoso. Sem iodo suficiente, a glândula cresce (**bócio**) e, na gestação e na infância, pode haver deficiência intelectual grave (cretinismo).\n\nResposta **B**.",
@@ -127,14 +150,14 @@ F = {
          "D": "As suprarrenais produzem adrenalina e corticoides, sem iodo.",
          "E": "As paratireoides produzem paratormônio, que regula o cálcio; apesar de ficarem junto à tireoide, não usam iodo."},
         "O bócio, conhecido como \"papo\", é o inchaço de qual glândula?",
-        [rec("des_idx", "correta", "Descomplica (índice da prova)")],
+        [rec("des127", "correta", "Descomplica"), rec("ass127", "correta", "Plataforma Assaad"), rec("ag127", "correta", "Projeto Agatha")],
         [cl(BIO, "Identidade dos seres vivos", "Embriologia, anatomia e fisiologia humana", "Tireoide, hormônios iodados e bócio"),
          cl(BIO, "Qualidade de vida das populações humanas", "Principais doenças que afetam a população brasileira: caracterização, prevenção e profilaxia", "Iodação do sal como política de saúde pública")],
-        "**Objetivo:** associar o iodo à tireoide.\n\n**O que facilita:** é uma relação muito conhecida.\n\n**O que dificulta:** a paratireoide (E) tem nome parecido e fica na mesma região.\n\n" + SEM + "Resolvi por dois caminhos (composição dos hormônios T3/T4 e eliminação pelas funções das outras glândulas), e ambos levam a B, igual ao gabarito oficial.\n\n" + inep(127),
+        "**Objetivo:** associar o iodo à tireoide.\n\n**O que facilita:** é uma relação muito conhecida.\n\n**O que dificulta:** a paratireoide (E) tem nome parecido e fica na mesma região.\n\n" + SEM + "resolvi por dois caminhos (composição dos hormônios T3/T4 e eliminação pelas funções das outras glândulas), e ambos levam a B, igual ao gabarito oficial.\n\n" + inep(127),
         "Peça que os alunos leiam o rótulo do sal de cozinha de casa e pesquisem o teor de iodo exigido pela Anvisa.",
         "A iodação do sal reduziu drasticamente o bócio endêmico no Brasil; hoje a preocupação também é o excesso de sal (e de iodo) na dieta.",
-        recp("des_idx"),
-        (IDX,)),
+        recp("des127", "ass127", "ag127"),
+        fontes(127)),
     "128": mc(
         "O cheiro do **zorrilho** vem de um feromônio com **isomeria trans** e um **grupo tiol** (–SH). As alternativas trazem cinco estruturas:\n\nA) CH₂=C(CH₃)–CH₂SH; B) CH₃–CH=CH–CH₂SH com CH₃ e CH₂SH em **lados opostos**; C) a mesma cadeia com CH₃ e CH₂SH do **mesmo lado**; D) CH₂=C(CH₃)–S–CH₃; E) CH₃–CH=CH–S–CH₃ com CH₃ e S–CH₃ do mesmo lado.\n\nA pergunta: qual é a estrutura do feromônio?",
         "Duas exigências:\n\n1. **Tiol:** –SH ligado à cadeia. D e E têm **S–CH₃** (o enxofre entre dois carbonos, um tioéter), não tiol. Sobram A, B e C.\n2. **Trans:** para haver isomeria geométrica, cada carbono da dupla precisa ter dois ligantes diferentes. Em A, um carbono da dupla tem dois H: não há cis/trans. Entre B e C, em **B** os grupos maiores (CH₃ e CH₂SH) estão em lados **opostos** da dupla: **trans**.\n\nResposta **B** (trans-but-2-eno-1-tiol).",
@@ -143,14 +166,14 @@ F = {
          "D": "Não tem tiol (o enxofre está entre dois carbonos) e não tem isomeria geométrica.",
          "E": "Tem isomeria geométrica, mas na forma **cis** (CH₃ e S–CH₃ do mesmo lado) e sem grupo tiol."},
         "Procure primeiro o –SH na ponta da cadeia; depois veja se os grupos maiores da dupla estão em lados opostos.",
-        [rec("des_idx", "correta", "Descomplica (índice da prova)")],
+        [rec("des128", "correta", "Descomplica"), rec("ass128", "correta", "Plataforma Assaad")],
         [cl(QUI, "Compostos de Carbono", "Principais funções orgânicas", "Tiol (mercaptana) e isomeria geométrica trans"),
          cl(QUI, "Compostos de Carbono", "Características gerais dos compostos orgânicos", "Condição para isomeria cis/trans em alcenos")],
-        "**Objetivo:** reconhecer função tiol e isomeria geométrica em fórmulas estruturais.\n\n**O que facilita:** os critérios estão explícitos no texto.\n\n**O que dificulta:** E tem enxofre e uma dupla com isomeria, o que atrai quem não diferencia tiol de tioéter.\n\n" + SEM + "Resolvi por dois caminhos (filtrar primeiro pelo tiol e depois pela isomeria; e o inverso, filtrar primeiro pelas estruturas com isomeria trans e depois pelo –SH), e ambos levam a B, igual ao gabarito oficial.\n\n" + inep(128),
+        "**Objetivo:** reconhecer função tiol e isomeria geométrica em fórmulas estruturais.\n\n**O que facilita:** os critérios estão explícitos no texto.\n\n**O que dificulta:** E tem enxofre e uma dupla com isomeria, o que atrai quem não diferencia tiol de tioéter.\n\n" + SEM + "resolvi por dois caminhos (filtrar primeiro pelo tiol e depois pela isomeria; e o inverso, filtrar primeiro pelas estruturas com isomeria trans e depois pelo –SH), e ambos levam a B, igual ao gabarito oficial.\n\n" + inep(128),
         "Monte com modelos moleculares (ou bolinhas e palitos) o but-2-eno-1-tiol nas formas cis e trans e mostre que não dá para girar uma na outra sem quebrar a ligação dupla.",
         "Mercaptanas (tióis) de cheiro forte são adicionadas ao gás de cozinha, que é inodoro, para que vazamentos sejam percebidos.",
-        recp("des_idx"),
-        (IDX,)),
+        recp("des128", "ass128"),
+        fontes(128)),
     "129": mc(
         "Uma lâmpada está ligada a **duas pilhas de 1,5 V em série**. O voltímetro na lâmpada marca **2,78 V** e a corrente é **94,2 mA**.\n\nA pergunta: qual é, aproximadamente, a resistência interna das pilhas?",
         "**Caminho 1 (queda de tensão):** a força eletromotriz total é 2 × 1,5 = 3,0 V. Na lâmpada chegam 2,78 V; o restante \"se perde\" dentro das pilhas: 3,0 − 2,78 = 0,22 V.\n\nr = 0,22 V ÷ 0,0942 A ≈ **2,3 Ω**.\n\n**Caminho 2 (equação do gerador):** U = ε − r·i → 2,78 = 3,0 − r × 0,0942 → r ≈ 2,34 Ω.\n\nResposta **D** (resistência interna do conjunto das duas pilhas; conferido em Python: 2,335 Ω).",
@@ -159,14 +182,14 @@ F = {
          "C": "0,26 ≈ 2,78 × 0,0942 = 0,262: multiplicou a tensão da **lâmpada** pela corrente (conta conferida em Python); isso dá a potência da lâmpada em watts, não uma resistência.",
          "E": "29 Ω ≈ 2,78 ÷ 0,0942: é a resistência da **lâmpada**, não das pilhas (conferido)."},
         "Quanto da tensão das pilhas \"sumiu\" antes de chegar à lâmpada? Divida isso pela corrente.",
-        [rec("des_idx", "correta", "Descomplica (índice da prova)")],
+        [rec("des129", "correta", "Descomplica")],
         [cl(FIS, "Fenômenos Elétricos e Magnéticos", "Circuitos elétricos simples", "Resistência interna de gerador: U = ε − r·i"),
          cl(FIS, "Fenômenos Elétricos e Magnéticos", "Medidores elétricos", "Leitura de voltímetro e amperímetro")],
-        "**Objetivo:** usar a equação do gerador real.\n\n**O que facilita:** a diferença 3,00 − 2,78 é simples.\n\n**O que dificulta:** converter 94,2 mA para 0,0942 A e não confundir com a resistência da lâmpada (29 Ω, E, conferida).\n\n" + SEM + "Resolvi por dois caminhos (queda de tensão interna dividida pela corrente e equação do gerador), e ambos dão cerca de 2,3 Ω, igual ao gabarito oficial.\n\n" + inep(129),
+        "**Objetivo:** usar a equação do gerador real.\n\n**O que facilita:** a diferença 3,00 − 2,78 é simples.\n\n**O que dificulta:** converter 94,2 mA para 0,0942 A e não confundir com a resistência da lâmpada (29 Ω, E, conferida).\n\n" + SEM + "resolvi por dois caminhos (queda de tensão interna dividida pela corrente e equação do gerador), e ambos dão cerca de 2,3 Ω, igual ao gabarito oficial.\n\n" + inep(129),
         "Meça com multímetro a tensão de uma pilha em aberto e depois ligada a uma lâmpada; a diferença, dividida pela corrente, dá a resistência interna. Repita com pilha velha e nova.",
         "A resistência interna cresce à medida que a pilha se descarrega; é por isso que um aparelho pode \"morrer\" mesmo com o multímetro ainda mostrando 1,4 V em aberto.",
-        recp("des_idx"),
-        (IDX,)),
+        recp("des129"),
+        fontes(129)),
     "130": mc(
         "Um teste de DNA mostra as bandas (barras escuras) da **mãe**, do **pai** e de cinco jovens (I a V). As bandas correspondem a trechos de DNA compartilhados.\n\nA pergunta: qual jovem é filho do casal?",
         "Um filho herda metade do DNA da mãe e metade do pai. Logo, **toda banda do filho precisa aparecer na mãe ou no pai**.\n\nNa figura, as bandas do jovem **III** estão nas alturas 1ª e 4ª (presentes na mãe) e 2ª e 9ª (presentes no pai). Os outros jovens têm pelo menos uma banda que não existe em nenhum dos dois. Resposta **C**.",

@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
 """ENEM 2017, reaplicação/PPL, 2º dia (caderno 7, azul): fichas das questões 111 a 120.
 
-O limite de buscas da rodada acabou durante este lote: as questões 118 e 120 ficaram sem página
-de resolução específica; foram resolvidas por dois caminhos (regra 8) e citam só o índice da prova
-no Descomplica, que apareceu nas buscas."""
+Todas as fichas têm página de resolução publicada. As que ficaram sem link na sessão original
+ganharam o link numa rodada posterior de buscas só para links (DES_L, ASS_L, AG_L); as análises
+mantêm a conferência por dois caminhos feita antes."""
 from base import cl, mc, novo, rec, recp, salvar
 from r2017rea_D2_comum import PROVA, inep, registrar
 
@@ -31,11 +31,22 @@ AG = {
     115: P + "biologia/programas-de-saude-1/15-enem-2017-ppl-atualmente-o-medicamento-de-escolha-para-o-tratamento-da-esquistossomose-causada-por-todas-as.php",
     116: P + "biologia/citologia-1/17-enem-2017-ppl-para-estudar-os-cromossomos-e-preciso-observa-los-no-momento-em-que-se-encontram-no-ponto-maximo.php",
 }
-fontes = registrar(DES, ASS, AG)
+# Links da rodada de buscas só de links: páginas cujo título ou resumo identifica a questão
+# do ENEM 2017 2ª aplicação/PPL, caderno azul, vistas em resultados de busca.
+DES_L = {
+    118: D + "capacidade-de-uma-bateria-com-acumuladores-tal-como-usada-no-sistema-eletrico-de-um-automovel/",
+    120: D + "os-polimeros-sao-materiais-amplamente-utilizados-na-sociedade-moderna-alguns-deles-na-fabricacao-de/",
+}
+ASS_L = {
+    118: "https://plataformaassaad.com.br/?p=22961",
+    120: "https://plataformaassaad.com.br/?p=22972",
+}
+AG_L = {
+    120: P + "quimica/polimeros/02-enem-ppl-2017-os-polimeros-sao-materiais-amplamente-utilizados-na-sociedade-moderna-alguns-deles-na.php",
+}
+fontes = registrar(DES | DES_L, ASS | ASS_L, AG | AG_L)
 
 # índice da prova no Descomplica (apareceu nas buscas desta sessão): usado quando não há página da questão
-IDX = "https://descomplica.com.br/gabarito-enem/questoes/2017-segunda-aplicacao/segundo-dia"
-novo("des_idx", "Prova do ENEM 2017 Segunda Aplicação, 2º dia: índice das questões com gabarito comentado (Descomplica)", IDX, "comentario")
 
 F = {
     "111": mc(
@@ -159,14 +170,14 @@ F = {
          "D": "50 h = 600 ÷ 12: calculou a corrente (50 A) e a tomou como se fosse o tempo (conferido).",
          "E": "100 h é o tempo para repor 100 Ah com corrente de apenas 1 A; ignora a potência do gerador."},
         "Ah × V dá energia em Wh. Quanto tempo uma potência de 600 W leva para fornecer essa energia?",
-        [rec("des_idx", "correta", "Descomplica (índice da prova)")],
+        [rec("des118", "correta", "Descomplica"), rec("ass118", "correta", "Plataforma Assaad")],
         [cl(FIS, "Fenômenos Elétricos e Magnéticos", "Relações entre grandezas elétricas: tensão, corrente, potência e energia", "Capacidade de bateria (Ah) e tempo de recarga"),
          cl(FIS, "Fenômenos Elétricos e Magnéticos", "Carga elétrica e corrente elétrica", "Ampère-hora como unidade de carga")],
-        "**Objetivo:** usar a capacidade em Ah e a potência para calcular tempo de recarga.\n\n**O que facilita:** os números são redondos (1 200 ÷ 600).\n\n**O que dificulta:** misturar Ah, V e W; cada alternativa errada vem de uma divisão trocada (conferidas em Python).\n\n**Sem resolução publicada encontrada:** o limite de buscas acabou antes desta questão; não localizei página de resolução específica. Resolvi por dois caminhos diferentes (energia em Wh e corrente em A), e os dois dão 2 h, igual ao gabarito oficial.\n\n" + inep(118),
+        "**Objetivo:** usar a capacidade em Ah e a potência para calcular tempo de recarga.\n\n**O que facilita:** os números são redondos (1 200 ÷ 600).\n\n**O que dificulta:** misturar Ah, V e W; cada alternativa errada vem de uma divisão trocada (conferidas em Python).\n\n**Resolução publicada:** há resolução desta questão (ver recursos); além disso, resolvi por dois caminhos diferentes (energia em Wh e corrente em A), e os dois dão 2 h, igual ao gabarito oficial.\n\n" + inep(118),
         "Leve uma bateria de carro (ou a etiqueta de uma) e um carregador; peça que os alunos calculem o tempo de recarga com a corrente do carregador e comparem com o manual.",
         "Carros elétricos têm baterias medidas em kWh (de 40 a 100 kWh); o mesmo raciocínio (energia ÷ potência do carregador) explica por que carregadores rápidos de 150 kW reduzem a recarga para menos de uma hora.",
-        recp("des_idx"),
-        (IDX,)),
+        recp("des118", "ass118"),
+        fontes(118)),
     "119": mc(
         "Em águas potáveis de cidades brasileiras foram encontradas cafeína, atrazina, triclosan, benzo[a]pireno e dipirona sódica. A presença pode ser testada por uma **reação ácido-base com hidróxido de sódio (NaOH)**.\n\nA pergunta: qual dessas substâncias dará resultado positivo nessa análise?",
         "O NaOH é uma base: só reage (neutralização) com uma substância que tenha **caráter ácido**. Olhando as estruturas, o **triclosan** tem uma hidroxila ligada diretamente ao anel aromático: é um **fenol**. Fenóis são ácidos fracos e reagem com NaOH, formando o sal (fenóxido) e água.\n\nResposta **C**.",
@@ -191,14 +202,14 @@ F = {
          "C": "Polipropileno também é hidrocarboneto apolar: insolúvel (potes, tampas).",
          "E": "O PVC tem cloro, mas a cadeia é pouco polar e não faz ligações de hidrogênio: é usado em tubulações de água justamente por ser insolúvel."},
         "Qual monômero tem um grupo capaz de fazer ligações de hidrogênio com a água?",
-        [rec("des_idx", "correta", "Descomplica (índice da prova)"), rec("polimero", "dica", "Wikipédia")],
+        [rec("des120", "correta", "Descomplica"), rec("ass120", "correta", "Plataforma Assaad"), rec("ag120", "correta", "Projeto Agatha"), rec("polimero", "dica", "Wikipédia")],
         [cl(QUI, "Compostos de Carbono", "Noções básicas sobre polímeros", "Polímeros de adição e solubilidade em água"),
          cl(QUI, "Materiais, suas propriedades e usos", "Forças intermoleculares", "Ligações de hidrogênio e grupo amida")],
-        "**Objetivo:** prever solubilidade de polímeros pela estrutura do monômero.\n\n**O que facilita:** quatro dos cinco polímeros são plásticos do dia a dia que não se dissolvem em água.\n\n**O que dificulta:** o PVC tem átomo eletronegativo (Cl) e pode parecer polar o bastante. Obs.: a figura chama o cloreto de vinila de \"cloropropeno\"; o nome sistemático correto é cloroeteno, o que não altera a resposta.\n\n**Sem resolução publicada encontrada:** o limite de buscas acabou antes desta questão; não localizei página de resolução específica. Resolvi por dois caminhos (polaridade do monômero e uso cotidiano dos polímeros), e ambos levam à poliacrilamida, igual ao gabarito oficial.\n\n" + inep(120),
+        "**Objetivo:** prever solubilidade de polímeros pela estrutura do monômero.\n\n**O que facilita:** quatro dos cinco polímeros são plásticos do dia a dia que não se dissolvem em água.\n\n**O que dificulta:** o PVC tem átomo eletronegativo (Cl) e pode parecer polar o bastante. Obs.: a figura chama o cloreto de vinila de \"cloropropeno\"; o nome sistemático correto é cloroeteno, o que não altera a resposta.\n\n**Resolução publicada:** há resolução desta questão (ver recursos); além disso, resolvi por dois caminhos (polaridade do monômero e uso cotidiano dos polímeros), e ambos levam à poliacrilamida, igual ao gabarito oficial.\n\n" + inep(120),
         "Mostre o gel de uma fralda descartável (poliacrilato, parente da poliacrilamida) absorvendo água e compare com um pedaço de sacola plástica.",
         "A poliacrilamida é usada no tratamento de água e esgoto como floculante; a preocupação ambiental é com resíduos do monômero acrilamida, considerado provavelmente cancerígeno.",
-        recp("des_idx", "polimero"),
-        (IDX,)),
+        recp("des120", "ass120", "ag120", "polimero"),
+        fontes(120)),
 }
 
 salvar(PROVA, F)
