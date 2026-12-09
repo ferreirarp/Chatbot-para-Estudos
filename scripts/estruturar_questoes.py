@@ -1052,7 +1052,7 @@ def main() -> None:
     for q in ex.segmentar(pdf):
         n = q["numero"]
         vistos[n] = vistos.get(n, 0) + 1
-        lingua = ("ingles" if vistos[n] == 1 else "espanhol") if a.dia == 1 and n <= 5 else None
+        lingua = ("ingles" if vistos[n] == 1 else "espanhol") if ex.questao_de_lingua(a.ano, a.dia, n) else None
         k = str(n) + (f"-{lingua}" if lingua else "")
         alvo = por_chave.get(k)
         if not alvo or not alvo["imagem"] or (pedidas and k not in pedidas and str(n) not in pedidas):

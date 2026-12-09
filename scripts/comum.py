@@ -57,7 +57,8 @@ def ler_gabarito(pdf: Path) -> dict:
         tokens = re.findall(rf"\d+|{RESPOSTA}\b", linha)
         # Linha com língua estrangeira: num, inglês, espanhol, [num, resp]
         if (len(tokens) >= 3 and tokens[0].isdigit() and not tokens[1].isdigit()
-                and not tokens[2].isdigit() and int(tokens[0]) <= 5):
+                and not tokens[2].isdigit() and (int(tokens[0]) <= 5 or 91 <= int(tokens[0]) <= 95)):
+            # 1-5: língua no 1º dia (2017+); 91-95: no 2º dia (até 2016)
             linguas[int(tokens[0])] = {"ingles": tokens[1], "espanhol": tokens[2]}
             tokens = tokens[3:]
         i = 0

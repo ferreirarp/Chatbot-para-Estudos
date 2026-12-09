@@ -60,6 +60,10 @@ PERFIS = {
               "DIVISORIA": (307.0, 317.0), "COM_LINHA_DIVISORIA": True},
     "2018b": {"largura": 628.1, "TOPO": 95.0, "BASE": 766.0, "X_ESQ": 54.0, "X_DIR": 574.0,
               "DIVISORIA": (309.5, 319.5), "COM_LINHA_DIVISORIA": True},
+    # 2016: mesma largura do 2018b, mas texto a partir de ~79 pt e rodapé em
+    # 778; linha entre colunas em x = 314,1 (de 74 a 769). Só vale até 2016.
+    "2016": {"largura": 628.1, "TOPO": 70.0, "BASE": 773.0, "X_ESQ": 54.0, "X_DIR": 574.0,
+             "DIVISORIA": (309.5, 319.5), "COM_LINHA_DIVISORIA": True, "ate_ano": 2016},
     "2024": {"largura": 636.6, "TOPO": 95.0, "BASE": 780.0, "X_ESQ": 50.0, "X_DIR": 578.0,
              "DIVISORIA": (311.5, 324.5), "COM_LINHA_DIVISORIA": False},
 }
@@ -73,7 +77,10 @@ def configurar_geometria(pdf, ano: int | None = None) -> str:
     global TOPO, BASE, X_ESQ, X_DIR, DIVISORIA, COM_LINHA_DIVISORIA, CORREDOR_ADAPTATIVO
     CORREDOR_ADAPTATIVO = bool(ano and ano >= 2025)
     largura = pdf.pages[min(1, len(pdf.pages) - 1)].width
-    nome, perfil = min(PERFIS.items(), key=lambda kv: abs(kv[1]["largura"] - largura))
+    # perfis com "ate_ano" só valem até aquele ano (e têm prioridade nele)
+    candidatos = {k: v for k, v in PERFIS.items() if not ano or ano <= v.get("ate_ano", 9999)}
+    nome, perfil = min(candidatos.items(),
+                       key=lambda kv: (abs(kv[1]["largura"] - largura), kv[1].get("ate_ano", 9999)))
     if abs(perfil["largura"] - largura) > 3:
         sys.exit(f"Formato de página desconhecido (largura {largura:.1f}); é preciso medir um perfil novo.")
     TOPO, BASE, X_ESQ, X_DIR = perfil["TOPO"], perfil["BASE"], perfil["X_ESQ"], perfil["X_DIR"]
@@ -133,11 +140,26 @@ FONTES_FORMULA = ("symbol", "math", "cambria", "euclid", "mt extra", "mtextra")
 FONTE_ALTERNATIVA = "bundesbahnpi"   # fonte dos marcadores (A)...(E)
 
 
-def area_da_questao(dia: int, numero: int) -> str:
-    for (d, area), faixa in AREAS.items():
+# Até 2016 a ordem dos dias era outra: 1º dia CH (1-45) e CN (46-90);
+# 2º dia LC (91-135, com a língua estrangeira em 91-95) e MT (136-180).
+AREAS_ATE_2016 = {
+    (1, "CH"): range(1, 46), (1, "CN"): range(46, 91),
+    (2, "LC"): range(91, 136), (2, "MT"): range(136, 181),
+}
+
+
+def area_da_questao(dia: int, numero: int, ano: int = 2017) -> str:
+    for (d, area), faixa in (AREAS_ATE_2016 if ano <= 2016 else AREAS).items():
         if d == dia and numero in faixa:
             return area
     return "?"
+
+
+def questao_de_lingua(ano: int, dia: int, numero: int) -> bool:
+    """As 5 primeiras questões de Linguagens têm versão em inglês e em espanhol."""
+    if ano <= 2016:
+        return dia == 2 and 91 <= numero <= 95
+    return dia == 1 and numero <= 5
 
 
 # --------------------------------------------------------------- segmentação
@@ -706,7 +728,7 @@ def processar(ano: int, dia: int, caderno: int, aplicacao: str = "regular") -> P
         n = q["numero"]
         vistos[n] = vistos.get(n, 0) + 1
         lingua = None
-        if dia == 1 and n <= 5:
+        if questao_de_lingua(ano, dia, n):
             lingua = "ingles" if vistos[n] == 1 else "espanhol"
         enunciado, alternativas = texto_da_questao(pdf, q)
         visuais = elementos_visuais(pdf, q)
@@ -739,7 +761,7 @@ def processar(ano: int, dia: int, caderno: int, aplicacao: str = "regular") -> P
                 "rotulo_aplicacao": rotulo_aplicacao,
                 "descricao": f"ENEM {ano} · {rotulo_aplicacao}",
             },
-            "area": NOMES_AREA.get(area_da_questao(dia, n)),
+            "area": NOMES_AREA.get(area_da_questao(dia, n, ano)),
             # Número no caderno: só para rastrear até o PDF e o gabarito oficiais.
             "numero": n,
             "lingua_estrangeira": lingua,
@@ -749,7 +771,7 @@ def processar(ano: int, dia: int, caderno: int, aplicacao: str = "regular") -> P
             "anulada": anulada,
             "texto_base": next((f"{ano}-{aplicacao}-D{dia}-CD{caderno}-T{t['texto_base'][0]:02d}"
                                 for t in TEXTOS_BASE if t["texto_base"][0] <= n <= t["texto_base"][1]
-                                and not (lingua and n <= 5)), None),
+                                and not lingua), None),
             "elementos_visuais": visuais,
             "imagem": imagem,
             "texto_fiel": not visuais,
@@ -763,7 +785,8 @@ def processar(ano: int, dia: int, caderno: int, aplicacao: str = "regular") -> P
     destino = pasta / f"{chave}.json"
     destino.write_text(json.dumps(saida, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 
-    esperado = 90 + (10 if dia == 1 else 0) - (5 if dia == 1 else 0)
+    dia_da_lingua = 2 if ano <= 2016 else 1  # até 2016 a língua estrangeira ficava no 2º dia
+    esperado = 95 if dia == dia_da_lingua else 90
     numeros = sorted({q["numero"] for q in saida})
     print(f"{ano} dia {dia} caderno {caderno} ({cor}): {len(saida)} questões "
           f"(esperado {esperado}) -> {destino.relative_to(RAIZ)}")
