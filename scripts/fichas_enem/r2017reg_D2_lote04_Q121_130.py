@@ -94,7 +94,7 @@ F = {
         fontes(125, DESC_IDX)),
     "126": mc(
         "Num trecho de **Primo Levi**, os gases nobres são descritos como tão inertes que só em 1962 um químico conseguiu fazer o **xenônio** se combinar com o **flúor**.\n\nA pergunta: que propriedade do flúor justifica sua escolha para essa reação?",
-        "Gases nobres têm a camada de valência completa e quase não reagem. Para \"arrancar\" elétrons do xenônio é preciso um elemento com enorme tendência a **atrair elétrons**: o flúor é o elemento de **maior eletronegatividade** da tabela periódica.\n\nConferência: o xenônio, por ser o gás nobre (estável) maior entre os disponíveis à época, tem elétrons externos mais afastados do núcleo, mais fáceis de serem atraídos por um átomo muito eletronegativo; daí compostos como XeF₂ e XeF₄. Resposta **C**.",
+        "Gases nobres têm a camada de valência completa e quase não reagem. Para \"arrancar\" elétrons do xenônio é preciso um elemento com enorme tendência a **atrair elétrons**: o flúor é o elemento de **maior eletronegatividade** da tabela periódica.\n\nConferência pela tabela: entre os gases nobres não radioativos, o xenônio tem os elétrons externos mais afastados do núcleo (menor energia de ionização); por isso foi o primeiro a reagir, justamente com o átomo mais eletronegativo, formando fluoretos como o XeF₄. Resposta **C**.",
         {"A": "A densidade não interfere na capacidade de formar ligações químicas.",
          "B": "Condutância (condução de eletricidade) é propriedade de metais e soluções, não o que faz o flúor reagir.",
          "D": "Estabilidade nuclear trata do núcleo (radioatividade); reações químicas envolvem a **eletrosfera**.",
@@ -104,7 +104,7 @@ F = {
         [cl(QUI, "Transformações Químicas", "Elementos químicos e Tabela Periódica", "Eletronegatividade do flúor e compostos de gases nobres")],
         "**Objetivo:** relacionar reatividade a uma propriedade periódica.\n\n**O que facilita:** o texto qualifica o flúor como \"ávido\".\n\n**O que dificulta:** o texto literário longo e as alternativas de propriedades físicas.\n\n" + SEM_BUSCA + "\n\n" + inep(126),
         "Leia com a turma outros capítulos de *A tabela periódica*, de Primo Levi, e relacione cada elemento a uma propriedade.",
-        "O químico citado é Neil Bartlett, que em 1962 sintetizou o primeiro composto de gás nobre; hoje fluoretos de xenônio têm uso em gravação de chips de silício.",
+        "O primeiro composto de gás nobre foi obtido em 1962 (por Neil Bartlett); no mesmo ano foram preparados fluoretos de xenônio, hoje usados, por exemplo, na gravação de microchips de silício.",
         recp(*GERAL),
         fontes(126, DESC_IDX)),
     "127": mc(
@@ -112,7 +112,7 @@ F = {
         "A potência que aquece a água é P = (massa por segundo) × c × ΔT. Para a **mesma vazão**, P é **proporcional a ΔT**.\n\nCaminho 1 (leitura do gráfico): em 3 L/min, o superquente dá ΔT ≈ 32 °C e o morno ≈ 12 °C → 12/32 = **3/8**.\n\nCaminho 2 (cálculo com a potência): em 3 L/min = 0,05 kg/s, o superquente dá ΔT = 6 500 ÷ (0,05 × 4 200) ≈ 31 °C, o que confirma a leitura. Com 3/8 da potência (≈ 2 440 W), o morno daria ≈ 11,6 °C, que bate com a curva 1. Resposta **D**.",
         {"A": "1/3 corresponderia a um ΔT do morno de ~10 °C em 3 L/min; a curva 1 está acima disso.",
          "B": "1/5 corresponderia a ΔT de ~6 °C em 3 L/min, bem abaixo da curva 1.",
-         "C": "3/5 corresponderia a ΔT de ~19 °C em 3 L/min: seria a curva do **quente**, não a do morno? Nem isso: a curva 2 está perto de 22 °C. Não identificamos uma leitura que leve a 3/5.",
+         "C": "3/5 daria ΔT ≈ 19 °C em 3 L/min, valor entre as curvas do quente e do superquente e longe da curva do morno; não identificamos uma leitura que leve a essa fração.",
          "E": "5/8 é o **complemento** de 3/8 (1 − 3/8): é a fração da potência que o morno **deixa de usar**, não a que ele usa."},
         "Para a **mesma vazão**, a potência é proporcional ao ΔT. Escolha uma vazão e divida o ΔT do morno pelo do superquente.",
         recs(),
