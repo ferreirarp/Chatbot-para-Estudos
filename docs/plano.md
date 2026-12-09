@@ -200,7 +200,8 @@ D1 CD1 e D2 CD7; 370 questões, 370 fichas). Página versão 64.
   Todas resolvidas por dois caminhos. Completar numa próxima rodada.
 - **Pendente (antigo, 2017-2019):** o campo `fonte` das questões aponta para
   `enem/provas_e_gabaritos/<nome>.pdf`, que não existe nesses anos.
-- Próximo: links de 2017; depois 2016.
+- Links de 2017 (versão 65): as ~170 fichas ganharam resolução publicada (todas com página própria da questão; 129 buscas). PPL D2 Q146: a página do Descomplica pode marcar "Opção C" (gabarito D); ficou só nos recursos do professor. Divergências só em resumo de busca, não usadas: Assaad PPL D1 Q31 e Q81; PPL D2 Q164; Agatha regular D2 Q135.
+- Próximo: 2016 (em andamento).
 
 ## 5. Manutenção e pendências técnicas
 - **Botões da página:** testar de ponta a ponta. Abrir a página publicada
