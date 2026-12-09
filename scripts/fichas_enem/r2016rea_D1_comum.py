@@ -38,10 +38,24 @@ ASSAAD = {
     23: "https://plataformaassaad.com.br/?p=24395",
     24: "https://plataformaassaad.com.br/?p=24399",
     29: "https://plataformaassaad.com.br/?p=24792",
+    31: "https://plataformaassaad.com.br/?p=24109",
     34: "https://plataformaassaad.com.br/?p=24121",
     35: "https://plataformaassaad.com.br/?p=24123",
     44: "https://plataformaassaad.com.br/?p=24169",
+    45: "https://plataformaassaad.com.br/?p=24171",
+    49: "https://plataformaassaad.com.br/?p=24183",
+    54: "https://plataformaassaad.com.br/?p=24325",
+    55: "https://plataformaassaad.com.br/?p=24327",
+    58: "https://plataformaassaad.com.br/?p=24333",
+    61: "https://plataformaassaad.com.br/?p=24576",
 }
+
+# Projeto Agatha ("enem 2016 3 aplicacao"), vistos em busca
+AGATHA = {
+    55: "https://projetoagathaedu.com.br/resolucao-questoes-enem/fisica/eletricidade-2/01-enem-2016-3-aplicacao-uma-familia-adquiriu-um-televisor-e-no-manual-do-usuario-constavam-a.php",
+}
+novo("ag16p_quim", "Química: Enem 2016, 3ª aplicação, questões resolvidas (Projeto Agatha)",
+     "https://www.projetoagathaedu.com.br/questoes-enem/resolucao-quimica/por-ano/2016-3.php", "comentario")
 
 # Índice e prova (vistos em busca)
 novo("pa16p_indice", "ENEM 2016 PPL: questões resolvidas por caderno (Plataforma Assaad)",
@@ -68,10 +82,17 @@ def tem(n):
 
 def links(n, desc):
     """Devolve (recursos do estudante, recursos do professor, fontes) para a questão n."""
+    est, fontes = [], []
     if tem(n):
         k, u = pa(n, desc)
-        return [k], [k, IND, PROVA_PDF], (u,)
-    return [], [IND, PROVA_PDF], ()
+        est.append(k)
+        fontes.append(u)
+    if n in AGATHA:
+        k = f"ag16p{n}"
+        novo(k, f"ENEM 2016, 3ª aplicação, questão {n}: {desc} (resolução, Projeto Agatha)", AGATHA[n], "comentario")
+        est.append(k)
+        fontes.append(AGATHA[n])
+    return est, est + [IND, PROVA_PDF], tuple(fontes)
 
 
 SEM_RES = ("**Sem resolução publicada localizada** nas buscas desta sessão: a questão foi resolvida duas vezes, "
@@ -86,7 +107,8 @@ def ficha(n, desc, enun, correta, dist, dica, classif, objetivo, facilita, dific
     nota: observação final da análise (divergência, erro nos dados etc.)."""
     from base import mc, rec, recp
     est, prof, fontes = links(n, desc)
-    recursos = [rec(k, "correta", "Plataforma Assaad") for k in est] + list(extra_est)
+    recursos = [rec(k, "correta", "Projeto Agatha" if k.startswith("ag") else "Plataforma Assaad") for k in est]
+    recursos += list(extra_est)
     analise = (f"**Objetivo:** {objetivo}\n\n**O que facilita:** {facilita}\n\n**O que dificulta:** {dificulta}")
     if not est:
         analise += "\n\n" + SEM_RES.strip()
