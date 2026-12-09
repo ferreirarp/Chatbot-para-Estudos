@@ -63,7 +63,8 @@ ASSAAD = {
     "31": "?p=22782", "32": "?p=22792", "33": "?p=22791", "34": "?p=22790", "35": "?p=22789",
     "36": "?p=22788", "37": "?p=22787", "38": "?p=22786", "39": "?p=22785", "40": "?p=22784",
     "41": "?p=22812", "42": "?p=22811", "43": "?p=22810", "44": "?p=22809", "45": "?p=22808",
-    "49": "?p=22804",
+    "46": "?p=22807", "47": "?p=22806", "48": "?p=22805", "49": "?p=22804", "50": "?p=22803",
+    "51": "?p=23023", "52": "?p=23025", "53": "?p=23026", "54": "?p=23033", "55": "?p=23027",
 }
 
 # Resoluções do Projeto Agatha (URLs vistas em resultados de busca desta sessão, título com "enem ppl 2018")
@@ -71,6 +72,7 @@ AGB = "https://projetoagathaedu.com.br/resolucao-questoes-enem/"
 AGATHA = {
     "16": "literatura/modernismo/07-enem-ppl-2018-uma-das-funcoes-da-obra-de-arte-e-epresentar-o-contexto-sociocultural-ao-qual-ela-pertence.php",
     "35": "literatura/realismo-e-o-naturalismo/03-enem-ppl-2018-situada-no-contexto-da-modernizacao-da-cidade-de-sao-paulo-na-decada-de-1920-a-narrativa.php",
+    "52": "historia/colonia-1/15-enem-2018-ppl-na-africa-os-europeus-morriam-como-moscas-aqui-eram-os-indios-que-morriam-agentes.php",
 }
 
 
