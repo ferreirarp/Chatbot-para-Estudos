@@ -36,6 +36,8 @@ ASSAAD = {
     20: "https://plataformaassaad.com.br/?p=24315",
     22: "https://plataformaassaad.com.br/?p=24384",
     23: "https://plataformaassaad.com.br/?p=24395",
+    24: "https://plataformaassaad.com.br/?p=24399",
+    29: "https://plataformaassaad.com.br/?p=24792",
     34: "https://plataformaassaad.com.br/?p=24121",
 }
 
