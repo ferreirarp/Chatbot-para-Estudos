@@ -57,6 +57,10 @@ ASSAAD = {
     63: "https://plataformaassaad.com.br/?p=24590",
     64: "https://plataformaassaad.com.br/?p=24592",
     65: "https://plataformaassaad.com.br/?p=24597",
+    68: "https://plataformaassaad.com.br/?p=24605",
+    70: "https://plataformaassaad.com.br/?p=24615",
+    71: "https://plataformaassaad.com.br/?p=24643",
+    73: "https://plataformaassaad.com.br/?p=24661",
     76: "https://plataformaassaad.com.br/?p=24671",
     81: "https://plataformaassaad.com.br/?p=24736",
     84: "https://plataformaassaad.com.br/?p=24750",
@@ -65,6 +69,8 @@ ASSAAD = {
 # Projeto Agatha ("enem 2016 3 aplicacao"), vistos em busca
 AGATHA = {
     55: "https://projetoagathaedu.com.br/resolucao-questoes-enem/fisica/eletricidade-2/01-enem-2016-3-aplicacao-uma-familia-adquiriu-um-televisor-e-no-manual-do-usuario-constavam-a.php",
+    68: "https://projetoagathaedu.com.br/resolucao-questoes-enem/fisica/eletromagnetismo/07-enem-2016-3-aplicacao-em-midias-opticas-como-c-ds-dvds-e-blue-rays-a-informacao-e-representada-na-forma-de.php",
+    72: "https://projetoagathaedu.com.br/resolucao-questoes-enem/biologia/ecologia-4/04-enem-2016-3-aplicacao-na-tirinha-o-processo-mencionado-pelo-molusco-esta-relacionado-a-um-mecanismo-de.php",
 }
 novo("ag16p_quim", "Química: Enem 2016, 3ª aplicação, questões resolvidas (Projeto Agatha)",
      "https://www.projetoagathaedu.com.br/questoes-enem/resolucao-quimica/por-ano/2016-3.php", "comentario")
