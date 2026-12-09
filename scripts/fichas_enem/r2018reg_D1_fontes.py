@@ -197,6 +197,32 @@ SLUG.update({
 })
 ASS.update({k: f"https://plataformaassaad.com.br/?p={v}" for k, v in {
     37: 13583, 39: 13587, 44: 13756, 45: 13776}.items()})
+# --- acrescentadas no lote 6 ---
+SLUG.update({
+    46: "no-contexto-historico-apresentado-exaltacao-da-ciencia-geografica-decorre-seu-uso-para-oa/",
+    47: "existencia-em-jerusalem-de-um-hospital-voltado-para-o-alojamento/",
+    48: "o-modelo-politico-das-sociedades-discutidas-no-texto-contrasta-com-o-estado-liberal-burgues-porqu/",
+    49: "o-texto-apresenta-um-entendimento-acerca-dos-elementos-constitutivos-da-atividade-filosofo-que-s/",
+    50: "esse-onibus-relaciona-se-ao-ato-praticado-em-1955-por-rosa-parks-apresentada-em-fotografia/",
+    51: "o-texto-apresenta-uma-elaboracao-teorica-de-tomas-de-aquino-caracterizada-por/",
+    52: "os-trechos-apresentam-divergencias-conceituais-entre-autores-que-sustentam-um-entendimento-segundo/",
+    53: "maior-complexidade-dos-espacos-urbanos-contemporaneos-ressaltada-no-texto-explica-se-pela/",
+    54: "criticas-desses-cronistas-ao-processo-de-colonizacao-portuguesa-na-america-estavam-relacionadas/",
+    55: "o-texto-indica-que-durante-guerra-fria-relacoes-internas-em-um-mesmo-bloco-foram-marcados/",
+    57: "praticas-culturais-narradas-remetem/",
+})
+ASS.update({k: f"https://plataformaassaad.com.br/?p={v}" for k, v in {
+    46: 13864, 47: 13870, 48: 13872, 49: 13876, 50: 13880, 51: 13939, 52: 13942, 53: 13946,
+    54: 13948, 55: 13950}.items()})
+AGATHA.update({
+    47: "historia/moderna-1/13-enem-2018-a-existencia-em-jerusalem-de-um-hospital-voltado-para-o-alojamento-e-o-cuidado-dos.php",
+    48: "sociologia/democracia-e-estado/03-enem-2018-a-tribo-nao-possui-um-rei-mas-um-chefe-que-nao-e-chefe-de-estado-o-que-significa-isso.php",
+    50: "sociologia/movimentos-sociais/09-enem-2018-esse-onibus-relaciona-se-ao-ato-praticado-em-1955-por-rosa-parks-apresentada-em-fotografia-ao.php",
+    51: "filosofia/medieval/03-enem-2018-desde-que-tenhamos-compreendido-o-significado-da-palavra-deus-sabemos-de-imediato-que-deus-existe.php",
+    52: "filosofia/moderna-1/09-enem-2018-os-trechos-apresentam-divergencias-conceituais-entre-autores-que-sustentam-um-entendimento.php",
+    55: "historia/guerra-fria/02-enem-2018-os-sovieticos-tinham-chegado-a-cuba-muito-cedo-na-decada-de-1960-esgueirando-se-pela.php",
+})
+
 # Q40: o resumo da busca não deixou claro qual letra a Assaad defende; fica só nas fontes consultadas
 SO_FONTE[40] = ["https://plataformaassaad.com.br/?p=13590"]
 ASS.update({k: f"https://plataformaassaad.com.br/?p={v}" for k, v in {
