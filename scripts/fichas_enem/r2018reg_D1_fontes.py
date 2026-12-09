@@ -223,6 +223,27 @@ AGATHA.update({
     55: "historia/guerra-fria/02-enem-2018-os-sovieticos-tinham-chegado-a-cuba-muito-cedo-na-decada-de-1960-esgueirando-se-pela.php",
 })
 
+# --- acrescentadas no lote 7 ---
+SLUG.update({
+    56: "tecnica-descrita-foi-aplicada-na-seguinte-forma-de-representacao-espaco/",
+    58: "em-um-momento-de-radicalizacao-politica-retorica-no-discurso-presidente-joao-goulart-proferid/",
+    59: "o-desencadeamento-dessa-revolta-na-america-portuguesa-seiscentista-foi-o-resultado-doa/",
+    60: "o-cenario-descrito-aponta-para-uma-crise-humanitaria-que-e-explicada-pelo-processo-de/",
+    61: "considerando-decadas-de-1950-e-1960-no-brasil-os-trechos-dos-programas-psd-e-udn-convergiam/",
+    62: "situacao-demografica-de-israel-e-muito-particular-desde-1967-esquerda/",
+    63: "qual-caracteristica-meio-fisico-e-condicao-necessaria-para-distribuicao-espacial-fenomeno-re/",
+    64: "pratica-historico-cultural-de-matriz-africana-descrita-no-texto-representava-uma/",
+    65: "uma-mudanca-que-permitiu-aos-portos-adequarem-se-novas-necessidades-comerciais-apontadas-no-text/",
+})
+ASS.update({k: f"https://plataformaassaad.com.br/?p={v}" for k, v in {
+    56: 14415, 58: 14423, 59: 14428, 60: 14437, 61: 13339, 62: 13343, 63: 13349, 64: 13353,
+    65: 13356}.items()})
+AGATHA.update({
+    58: "historia/nova-republica/05-enem-2018-a-democracia-que-eles-pretendem-e-a-democracia-dos-privilegios-a-democracia-da.php",
+    59: "historia/colonia-1/17-enem-2018-a-rebeliao-luso-brasileira-em-pernambuco-comecou-a-ser-urdida-em-1644-e-explodiu-em-13.php",
+    64: "sociologia/cultura-e-diversidade-cultural/05-enem-2018-outra-importante-manifestacao-das-crencas-e-tradicoes-africanas-na-colonia-eram-os-objetos.php",
+})
+
 # Q40: o resumo da busca não deixou claro qual letra a Assaad defende; fica só nas fontes consultadas
 SO_FONTE[40] = ["https://plataformaassaad.com.br/?p=13590"]
 ASS.update({k: f"https://plataformaassaad.com.br/?p={v}" for k, v in {
