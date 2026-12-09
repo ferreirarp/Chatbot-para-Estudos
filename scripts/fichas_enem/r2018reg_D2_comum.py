@@ -63,6 +63,9 @@ SLUG = {
     117: "o-nivel-metabolico-de-uma-celula-pode-ser-determinado-pela-taxa-de-sintese-de-rnas-e-proteinas-proc",
     123: "celulas-e-os-organismos-precisam-realizar-trabalho",
     132: "moleculas-dos-sinalizadores-quimicos-produzidas-pelas-abelhas-rainha-e-operaria",
+    136: "com-base-nessas-informacoes-o-banco-que-transferiu-maior-quantia-via-ted-e-o-banco",
+    137: "primeira-das-parcelas-que-podera-ser-antecipada-junto-com-30a-e",
+    138: "passando-pelo-ponto-qual-equacao-forneceria-maior-pontuacao",
     135: "o-alemao-fritz-haber-recebeu-o-premio-nobel-de-quimica-de-1918-pelo-desenvolvimento-de-um-processo-v",
 }
 
@@ -226,3 +229,11 @@ def fontes(n, *extra):
     out += [u for _k, _t, u in OUTRAS.get(n, [])]
     out.append(USP)
     return tuple(out) + extra
+
+
+SEM_BUSCA = ("**Sem resolução específica consultada:** o limite de buscas da sessão acabou antes desta questão "
+             "(só a prova resolvida do 2º dia hospedada no e-Disciplinas da USP e o índice do Descomplica apareceram nas buscas). "
+             "Por isso a resposta foi refeita por dois caminhos, descritos acima, e confere com o gabarito oficial.")
+SO_TITULO = ("**Fonte:** a página desta questão no Descomplica apareceu nas buscas (com o gabarito), mas o limite de buscas da "
+             "sessão acabou antes de procurar outras resoluções. Por isso a resposta foi refeita por dois caminhos, descritos acima, "
+             "e confere com o gabarito oficial.")

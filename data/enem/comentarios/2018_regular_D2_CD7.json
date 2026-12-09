@@ -3069,5 +3069,629 @@
    "https://descomplica.com.br/gabarito-enem/questoes/2018/segundo-dia/o-grafeno-e-uma-forma-alotropica-carbono-constituido-por-uma-folha-planar-arranjo-bidimensional/",
    "https://edisciplinas.usp.br/pluginfile.php/4885144/mod_resource/content/2/enem2018_2dia_vs2.pdf"
   ]
+ },
+ "131": {
+  "enunciado": "Um brinquedo lança um cubo por um trilho **sem atrito** usando uma **mola** comprimida. O projetista quer poder mudar a velocidade de lançamento.\n\nA pergunta: o que fazer para a velocidade ficar **quatro vezes maior**?",
+  "correta": "Sem atrito, a energia guardada na mola vira energia de movimento do cubo:\n\n**k·x²/2 = m·v²/2** → **v = x·√(k/m)**\n\nCom a **mesma mola** (k igual), v é **proporcional à deformação x**. Para v ficar 4 vezes maior, basta comprimir **4 vezes mais**. Conferência: (4x)² = 16x², energia 16 vezes maior, e v² também 16 vezes maior → v 4 vezes maior. Resposta **B**.",
+  "distratores": {
+   "A": "Dobrar a deformação dobra a velocidade (v ∝ x), não a quadruplica.",
+   "C": "16 vezes a deformação deixaria a velocidade 16 vezes maior. O 16 aparece na **energia** (ou em v²) quando x quadruplica; quem confunde v com v² chega aqui.",
+   "D": "Com k duas vezes maior, v aumenta √2 ≈ 1,4 vez, porque v ∝ √k.",
+   "E": "Com k quatro vezes maior, v só dobra (√4 = 2). Para quadruplicar v mudando só a mola, k teria de ser 16 vezes maior."
+  },
+  "dica": "Mola lançando objeto sem atrito: **v ∝ x** e **v ∝ √k**. Escreva a igualdade de energias e veja como cada grandeza entra.",
+  "recursos": [
+   {
+    "titulo": "Questão 131 da prova azul do 2º dia do ENEM 2018 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2018/segundo-dia/um-projetista-deseja-construir-um-brinquedo/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   },
+   {
+    "titulo": "ENEM 2018, 2º dia: prova com resolução comentada (PDF no e-Disciplinas da USP)",
+    "url": "https://edisciplinas.usp.br/pluginfile.php/4885144/mod_resource/content/2/enem2018_2dia_vs2.pdf",
+    "tipo": "comentario",
+    "trecho": "analise"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Física",
+    "conteudo": "Energia, trabalho e potência",
+    "topico": "Conservação de energia mecânica e dissipação de energia",
+    "subtopico": "Energia potencial elástica convertida em cinética"
+   },
+   {
+    "disciplina": "Física",
+    "conteudo": "Energia, trabalho e potência",
+    "topico": "Conceito de energia potencial e de energia cinética",
+    "subtopico": "Proporcionalidade entre velocidade e deformação"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** usar conservação de energia para relacionar velocidade, deformação e constante elástica.\n\n**O que facilita:** a montagem é clássica.\n\n**O que dificulta:** as grandezas aparecem ao quadrado ou sob raiz; C e E atraem quem não controla essas potências.\n\n**Fonte:** a página desta questão no Descomplica apareceu nas buscas (com o gabarito), mas o limite de buscas da sessão acabou antes de procurar outras resoluções. Por isso a resposta foi refeita por dois caminhos, descritos acima, e confere com o gabarito oficial.\n\n**Dados do INEP:** H20 (caracterizar causas ou efeitos dos movimentos de partículas, substâncias, objetos ou corpos celestes).",
+   "em_sala": "Use um lançador de mola de brinquedo (ou elástico) e meça o alcance de uma bolinha com deformações 1x e 2x. Discuta por que a energia quadruplica quando a deformação dobra.",
+   "atualidades": "Molas e elásticos guardam energia em brinquedos, armas de pressão e até nos tendões de cangurus, que reaproveitam a energia elástica a cada salto.",
+   "recursos": [
+    {
+     "titulo": "Questão 131 da prova azul do 2º dia do ENEM 2018 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2018/segundo-dia/um-projetista-deseja-construir-um-brinquedo/",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "ENEM 2018, 2º dia: prova com resolução comentada (PDF no e-Disciplinas da USP)",
+     "url": "https://edisciplinas.usp.br/pluginfile.php/4885144/mod_resource/content/2/enem2018_2dia_vs2.pdf",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2018/segundo-dia/um-projetista-deseja-construir-um-brinquedo/",
+   "https://edisciplinas.usp.br/pluginfile.php/4885144/mod_resource/content/2/enem2018_2dia_vs2.pdf"
+  ]
+ },
+ "132": {
+  "enunciado": "As abelhas distinguem a rainha das operárias por sinais químicos: a rainha produz **ácido 9-hidroxidec-2-enoico** e as operárias, **ácido 10-hidroxidec-2-enoico**.\n\nA pergunta: em que essas duas moléculas diferem?",
+  "correta": "Os nomes mostram que as duas moléculas têm:\n\n- **10 carbonos** (\"dec\"), uma ligação dupla no carbono 2 (\"-2-eno\"), um grupo **ácido carboxílico** (\"-oico\") e um grupo **OH** (\"hidroxi\");\n- a mesma **fórmula molecular** (C₁₀H₁₈O₃).\n\nA única diferença é a **posição do OH**: carbono 9 na rainha e carbono 10 na operária. São **isômeros de posição**, que diferem na **fórmula estrutural**. Resposta **A**.",
+  "distratores": {
+   "B": "A fórmula molecular é a mesma (C₁₀H₁₈O₃): mesmos átomos em mesmas quantidades.",
+   "C": "Os tipos de ligação são os mesmos nas duas: simples e duplas covalentes, nas mesmas quantidades.",
+   "D": "As duas têm 10 carbonos (\"dec\" no nome).",
+   "E": "Os grupos funcionais são iguais: ácido carboxílico, álcool (OH) e a dupla C=C."
+  },
+  "dica": "Mesmo nome com **número diferente** na frente do grupo = **isômeros de posição**: mesma fórmula molecular, fórmula estrutural diferente.",
+  "recursos": [
+   {
+    "titulo": "Questão 132 da prova azul do 2º dia do ENEM 2018 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2018/segundo-dia/moleculas-dos-sinalizadores-quimicos-produzidas-pelas-abelhas-rainha-e-operaria/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   },
+   {
+    "titulo": "ENEM 2018, 2º dia: prova com resolução comentada (PDF no e-Disciplinas da USP)",
+    "url": "https://edisciplinas.usp.br/pluginfile.php/4885144/mod_resource/content/2/enem2018_2dia_vs2.pdf",
+    "tipo": "comentario",
+    "trecho": "analise"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Química",
+    "conteudo": "Compostos de Carbono",
+    "topico": "Principais funções orgânicas",
+    "subtopico": "Isomeria de posição do grupo OH"
+   },
+   {
+    "disciplina": "Química",
+    "conteudo": "Representação das transformações químicas",
+    "topico": "Fórmulas químicas",
+    "subtopico": "Fórmula molecular × fórmula estrutural"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** interpretar a nomenclatura e reconhecer isomeria de posição.\n\n**O que facilita:** os nomes são quase idênticos, mudando um número.\n\n**O que dificulta:** é preciso saber ler a nomenclatura (dec = 10 C; hidroxi = OH; -oico = ácido) para descartar B, D e E.\n\n**Fonte:** a página desta questão no Descomplica apareceu nas buscas (com o gabarito), mas o limite de buscas da sessão acabou antes de procurar outras resoluções. Por isso a resposta foi refeita por dois caminhos, descritos acima, e confere com o gabarito oficial.\n\n**Dados do INEP:** H24 (utilizar códigos e nomenclatura da química para caracterizar materiais, substâncias ou transformações).",
+   "em_sala": "Peça que os alunos desenhem as duas moléculas a partir do nome e calculem a fórmula molecular de cada uma; a comparação deixa a isomeria evidente.",
+   "atualidades": "Feromônios sintéticos são usados na agricultura para atrair e capturar pragas em armadilhas, reduzindo o uso de inseticidas.",
+   "recursos": [
+    {
+     "titulo": "Questão 132 da prova azul do 2º dia do ENEM 2018 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2018/segundo-dia/moleculas-dos-sinalizadores-quimicos-produzidas-pelas-abelhas-rainha-e-operaria/",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "ENEM 2018, 2º dia: prova com resolução comentada (PDF no e-Disciplinas da USP)",
+     "url": "https://edisciplinas.usp.br/pluginfile.php/4885144/mod_resource/content/2/enem2018_2dia_vs2.pdf",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2018/segundo-dia/moleculas-dos-sinalizadores-quimicos-produzidas-pelas-abelhas-rainha-e-operaria/",
+   "https://edisciplinas.usp.br/pluginfile.php/4885144/mod_resource/content/2/enem2018_2dia_vs2.pdf"
+  ]
+ },
+ "133": {
+  "enunciado": "Insetos **holometábolos** têm desenvolvimento completo: **ovo, larva, pupa e adulto**, fases que ocupam **hábitats diferentes**. Essas são as ordens de insetos com **mais espécies**.\n\nA pergunta: por que esse tipo de desenvolvimento se liga a um maior número de espécies?",
+  "correta": "Pense na lagarta e na borboleta, ou na larva do mosquito (na água) e no mosquito adulto (no ar). Larva e adulto têm **corpos, alimentos e ambientes diferentes**: exploram **nichos ecológicos diferentes** e não competem entre si. Isso amplia as formas de viver disponíveis e favorece a diversificação em muitas espécies. Resposta **C**.\n\nConferência por eliminação: as outras alternativas falam de proteção, quantidade de ovos ou alimentação, sem relação específica com a divisão de nichos entre as fases.",
+  "distratores": {
+   "A": "A pupa protege a metamorfose, mas proteção em uma fase não explica, por si só, a **diversidade de espécies**.",
+   "B": "Muitos ovos aumentam o número de **indivíduos**, não o número de **espécies**; e insetos com outros tipos de desenvolvimento também põem muitos ovos.",
+   "D": "A pupa geralmente **não se alimenta**, então a afirmação é falsa; e comer em todas as fases não explica a diversidade.",
+   "E": "É o contrário: larva e adulto costumam usar **alimentos diferentes** (folhas × néctar, por exemplo), justamente para não competir."
+  },
+  "dica": "Larva e adulto diferentes = **nichos diferentes** = menos competição dentro da própria espécie.",
+  "recursos": [
+   {
+    "titulo": "ENEM 2018, 2º dia: prova com resolução comentada (PDF no e-Disciplinas da USP)",
+    "url": "https://edisciplinas.usp.br/pluginfile.php/4885144/mod_resource/content/2/enem2018_2dia_vs2.pdf",
+    "tipo": "comentario",
+    "trecho": "correta"
+   },
+   {
+    "titulo": "Prova do ENEM 2018, 2º dia: todas as questões comentadas (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2018/segundo-dia",
+    "tipo": "comentario",
+    "trecho": "analise"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Identidade dos seres vivos",
+    "topico": "Tipos de ciclo de vida",
+    "subtopico": "Holometabolia em insetos"
+   },
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Ecologia e ciências ambientais",
+    "topico": "Habitat e nicho ecológico",
+    "subtopico": "Fases de vida em nichos diferentes"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** relacionar o ciclo de vida dos insetos à ocupação de nichos e à diversidade.\n\n**O que facilita:** o texto já diz que as fases ocupam diversos hábitats.\n\n**O que dificulta:** B confunde número de indivíduos com número de espécies; D e E trazem ideias erradas sobre alimentação.\n\n**Sem resolução específica consultada:** o limite de buscas da sessão acabou antes desta questão (só a prova resolvida do 2º dia hospedada no e-Disciplinas da USP e o índice do Descomplica apareceram nas buscas). Por isso a resposta foi refeita por dois caminhos, descritos acima, e confere com o gabarito oficial.\n\n**Dados do INEP:** H16 (compreender o papel da evolução na produção de padrões e processos biológicos).",
+   "em_sala": "Mostre fotos de pares larva/adulto (lagarta/borboleta, larva de besouro/besouro, larva de mosquito/mosquito) e peça que a turma descreva o que cada fase come e onde vive.",
+   "atualidades": "Mais da metade das espécies animais descritas são insetos, e besouros, borboletas, moscas e vespas, todos holometábolos, estão entre os grupos mais ricos em espécies.",
+   "recursos": [
+    {
+     "titulo": "ENEM 2018, 2º dia: prova com resolução comentada (PDF no e-Disciplinas da USP)",
+     "url": "https://edisciplinas.usp.br/pluginfile.php/4885144/mod_resource/content/2/enem2018_2dia_vs2.pdf",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Prova do ENEM 2018, 2º dia: todas as questões comentadas (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2018/segundo-dia",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://edisciplinas.usp.br/pluginfile.php/4885144/mod_resource/content/2/enem2018_2dia_vs2.pdf"
+  ]
+ },
+ "134": {
+  "enunciado": "Beber suco com **dois canudos** dentro do copo é fácil. Mas, com **um canudo no suco e outro fora do líquido**, sugando os dois ao mesmo tempo, fica difícil.\n\nA pergunta: por que isso acontece?",
+  "correta": "Ao sugar, você não \"puxa\" o suco: você **baixa a pressão** dentro da boca, e a **pressão atmosférica** sobre o suco empurra o líquido canudo acima.\n\nCom um canudo do lado de fora, o **ar entra por ele** para a boca o tempo todo. A pressão dentro da boca não consegue cair: fica praticamente **igual à atmosférica**. Sem diferença de pressão entre a boca e a superfície do suco, nada empurra o líquido para cima. Resposta **E**.",
+  "distratores": {
+   "A": "Não se trata de \"força de sucção\" que dobra; o problema é que a diferença de pressão não se forma, porque entra ar o tempo todo.",
+   "B": "Mesmo aspirando muito ar, o suco subiria se a pressão na boca caísse; a densidade menor do ar não é a causa.",
+   "C": "Não há exigência de velocidades iguais nos dois canudos; o que falta é diferença de pressão.",
+   "D": "O peso da coluna de suco é o mesmo que no caso de um canudo só, que funciona bem; não é ele que impede."
+  },
+  "dica": "Canudo funciona por **diferença de pressão**: a atmosfera empurra o líquido quando a pressão na boca é menor. Se entra ar na boca, a diferença some.",
+  "recursos": [
+   {
+    "titulo": "Questão 134 da prova azul do 2º dia do ENEM 2018 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2018/segundo-dia/talvez-voce-ja-tenha-bebido-suco/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   },
+   {
+    "titulo": "ENEM 2018, 2º dia: prova com resolução comentada (PDF no e-Disciplinas da USP)",
+    "url": "https://edisciplinas.usp.br/pluginfile.php/4885144/mod_resource/content/2/enem2018_2dia_vs2.pdf",
+    "tipo": "comentario",
+    "trecho": "analise"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Física",
+    "conteudo": "O movimento, o equilíbrio e a descoberta de leis físicas",
+    "topico": "Princípios de Pascal, Arquimedes e Stevin: condições de flutuação, relação entre diferença de nível e pressão hidrostática",
+    "subtopico": "Pressão atmosférica e uso do canudo"
+   },
+   {
+    "disciplina": "Física",
+    "conteudo": "O movimento, o equilíbrio e a descoberta de leis físicas",
+    "topico": "A hidrostática: aspectos históricos e variáveis relevantes",
+    "subtopico": "Sucção como redução de pressão"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** explicar o funcionamento do canudo pela pressão atmosférica.\n\n**O que facilita:** a situação é fácil de imaginar e de testar.\n\n**O que dificulta:** a ideia de que \"sugar puxa o líquido\" é muito forte no senso comum.\n\n**Fonte:** a página desta questão no Descomplica apareceu nas buscas (com o gabarito), mas o limite de buscas da sessão acabou antes de procurar outras resoluções. Por isso a resposta foi refeita por dois caminhos, descritos acima, e confere com o gabarito oficial.\n\n**Dados do INEP:** H20 (caracterizar causas ou efeitos dos movimentos de partículas, substâncias, objetos ou corpos celestes).",
+   "em_sala": "Faça o teste na sala: cada aluno tenta beber água com um canudo dentro e outro fora do copo. Depois tampe com o dedo o canudo de fora e veja voltar a funcionar.",
+   "atualidades": "Seringas, conta-gotas e bombas de poço raso funcionam pelo mesmo princípio; por isso uma bomba de sucção não consegue elevar água a mais de cerca de 10 m.",
+   "recursos": [
+    {
+     "titulo": "Questão 134 da prova azul do 2º dia do ENEM 2018 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2018/segundo-dia/talvez-voce-ja-tenha-bebido-suco/",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "ENEM 2018, 2º dia: prova com resolução comentada (PDF no e-Disciplinas da USP)",
+     "url": "https://edisciplinas.usp.br/pluginfile.php/4885144/mod_resource/content/2/enem2018_2dia_vs2.pdf",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2018/segundo-dia/talvez-voce-ja-tenha-bebido-suco/",
+   "https://edisciplinas.usp.br/pluginfile.php/4885144/mod_resource/content/2/enem2018_2dia_vs2.pdf"
+  ]
+ },
+ "135": {
+  "enunciado": "No discurso do Nobel, **Fritz Haber** explicou a importância da síntese da amônia: as plantas precisam de **nitrogênio combinado**; nas economias agrícolas antigas, o \"balanço do nitrogênio ligado\" se mantinha; mas, com a era industrial, **os produtos do solo passaram a ser levados para lugares distantes**, onde são consumidos, e o nitrogênio **não volta** à terra de onde saiu. Ele também cita o salitre do Chile, que se esgotaria.\n\nA pergunta: segundo Haber, o que provocou o **desequilíbrio** do balanço do nitrogênio ligado?",
+  "correta": "O texto é direto: antes, quem plantava consumia ali mesmo e \"fertilizava o solo com o próprio corpo\" (restos e dejetos voltavam à terra). Com a industrialização, a produção agrícola passou a ser **levada para as cidades**, onde as pessoas se concentravam. O nitrogênio saía do campo e não retornava.\n\nEsse movimento de produtos e de **pessoas do campo para as cidades** (urbanização) é o fenômeno descrito. Resposta **D**.",
+  "distratores": {
+   "A": "O esgotamento do salitre chileno é uma **ameaça futura** que Haber usa para justificar a síntese; não é a causa do desequilíbrio do balanço.",
+   "B": "O carvão aparece só como comparação (\"a demanda por nitrogênio, tal como a do carvão\"); sua exploração não explica a perda de nitrogênio dos solos.",
+   "C": "Haber diz que as economias agrícolas **mantinham** o balanço; a redução da fertilidade é consequência do desequilíbrio, não a causa.",
+   "E": "A necessidade das plantas por nitrogênio combinado sempre existiu; ela não é o fato novo que rompeu o equilíbrio."
+  },
+  "dica": "Em questões com texto histórico, procure no próprio texto a frase que diz **o que mudou** (\"com o advento da era industrial...\").",
+  "recursos": [
+   {
+    "titulo": "Questão 135 da prova azul do 2º dia do ENEM 2018 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2018/segundo-dia/o-alemao-fritz-haber-recebeu-o-premio-nobel-de-quimica-de-1918-pelo-desenvolvimento-de-um-processo-v/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   },
+   {
+    "titulo": "ENEM 2018, 2º dia: prova com resolução comentada (PDF no e-Disciplinas da USP)",
+    "url": "https://edisciplinas.usp.br/pluginfile.php/4885144/mod_resource/content/2/enem2018_2dia_vs2.pdf",
+    "tipo": "comentario",
+    "trecho": "analise"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Ecologia e ciências ambientais",
+    "topico": "Ciclos biogeoquímicos",
+    "subtopico": "Ciclo do nitrogênio e retirada de nutrientes do solo"
+   },
+   {
+    "disciplina": "Química",
+    "conteudo": "Relações da Química com as Tecnologias, a Sociedade e o Meio Ambiente",
+    "topico": "Indústria Química: obtenção e utilização do cloro, hidróxido de sódio, ácido sulfúrico, amônia e ácido nítrico",
+    "subtopico": "Síntese de Haber e fertilizantes nitrogenados"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** interpretar um texto histórico e relacioná-lo ao ciclo do nitrogênio.\n\n**O que facilita:** a resposta está no próprio texto.\n\n**O que dificulta:** o texto é longo e cita vários fatos (salitre, carvão); A atrai quem associa \"emergência\" a \"causa\".\n\n**Fonte:** a página desta questão no Descomplica apareceu nas buscas (com o gabarito), mas o limite de buscas da sessão acabou antes de procurar outras resoluções. Por isso a resposta foi refeita por dois caminhos, descritos acima, e confere com o gabarito oficial.\n\n**Dados do INEP:** H9 (compreender a importância dos ciclos biogeoquímicos ou do fluxo de energia para a vida).",
+   "em_sala": "Leia o trecho com a turma e peça que sublinhem o que era antes e o que mudou. Depois desenhe o ciclo do nitrogênio com e sem a volta dos resíduos ao solo.",
+   "atualidades": "Hoje a produção mundial de alimentos depende fortemente de fertilizantes feitos pelo processo Haber-Bosch; o Brasil importa a maior parte dos nitrogenados que usa, tema que ganhou destaque com a guerra na Ucrânia em 2022.",
+   "recursos": [
+    {
+     "titulo": "Questão 135 da prova azul do 2º dia do ENEM 2018 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2018/segundo-dia/o-alemao-fritz-haber-recebeu-o-premio-nobel-de-quimica-de-1918-pelo-desenvolvimento-de-um-processo-v/",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "ENEM 2018, 2º dia: prova com resolução comentada (PDF no e-Disciplinas da USP)",
+     "url": "https://edisciplinas.usp.br/pluginfile.php/4885144/mod_resource/content/2/enem2018_2dia_vs2.pdf",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2018/segundo-dia/o-alemao-fritz-haber-recebeu-o-premio-nobel-de-quimica-de-1918-pelo-desenvolvimento-de-um-processo-v/",
+   "https://edisciplinas.usp.br/pluginfile.php/4885144/mod_resource/content/2/enem2018_2dia_vs2.pdf"
+  ]
+ },
+ "136": {
+  "enunciado": "Uma matriz A = [aᵢⱼ] guarda os valores (em milhões de reais) transferidos por TED **do banco i para o banco j**, com aᵢᵢ = 0. A matriz é:\n\nlinha 1: 0, 2, 0, 2, 2\nlinha 2: 0, 0, 2, 1, 0\nlinha 3: 1, 2, 0, 1, 1\nlinha 4: 0, 2, 2, 0, 0\nlinha 5: 3, 0, 1, 1, 0\n\nA pergunta: qual banco **transferiu** a maior quantia?",
+  "correta": "O banco i é quem **envia** em aᵢⱼ, então o total transferido por cada banco é a **soma da sua linha**:\n\n- banco 1: 0 + 2 + 0 + 2 + 2 = **6**\n- banco 2: 0 + 0 + 2 + 1 + 0 = 3\n- banco 3: 1 + 2 + 0 + 1 + 1 = 5\n- banco 4: 0 + 2 + 2 + 0 + 0 = 4\n- banco 5: 3 + 0 + 1 + 1 + 0 = 5\n\nO maior é o **banco 1**, com R$ 6 milhões. Resposta **A**.",
+  "distratores": {
+   "B": "O banco 2 é o que mais **recebeu**: a soma da coluna 2 é 2 + 0 + 2 + 2 + 0 = 6. Quem soma colunas em vez de linhas troca \"transferiu\" por \"recebeu\".",
+   "C": "O banco 3 transferiu 5 milhões, menos que o banco 1.",
+   "D": "O banco 4 transferiu 4 milhões.",
+   "E": "O banco 5 tem o **maior valor isolado** (a₅₁ = 3), mas o total transferido por ele é 5, menor que 6."
+  },
+  "dica": "Em aᵢⱼ, leia **i = linha = origem** e **j = coluna = destino**. \"Quem enviou mais\" é a maior soma de linha.",
+  "recursos": [
+   {
+    "titulo": "Questão 136 da prova azul do 2º dia do ENEM 2018 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2018/segundo-dia/com-base-nessas-informacoes-o-banco-que-transferiu-maior-quantia-via-ted-e-o-banco/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   },
+   {
+    "titulo": "ENEM 2018, 2º dia: prova com resolução comentada (PDF no e-Disciplinas da USP)",
+    "url": "https://edisciplinas.usp.br/pluginfile.php/4885144/mod_resource/content/2/enem2018_2dia_vs2.pdf",
+    "tipo": "comentario",
+    "trecho": "analise"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "operações em conjuntos numéricos (naturais, inteiros, racionais e reais)",
+    "subtopico": "Leitura de matriz e soma de linhas"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos de estatística e probabilidade",
+    "topico": "representação e análise de dados",
+    "subtopico": "Tabela de dupla entrada como matriz"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** interpretar o significado dos índices de uma matriz num contexto.\n\n**O que facilita:** as contas são somas pequenas.\n\n**O que dificulta:** decidir se soma linha ou coluna; o maior total de coluna (banco 2, recebeu 6) e o maior elemento isolado (a₅₁ = 3) geram distratores. Todas as somas foram refeitas.\n\n**Fonte:** a página desta questão no Descomplica apareceu nas buscas (com o gabarito), mas o limite de buscas da sessão acabou antes de procurar outras resoluções. Por isso a resposta foi refeita por dois caminhos, descritos acima, e confere com o gabarito oficial.\n\n**Dados do INEP:** H1 (reconhecer, no contexto social, diferentes significados e representações dos números e operações); difícil.",
+   "em_sala": "Monte com a turma uma matriz de \"quem mandou mensagem para quem\" no grupo da sala e pergunte quem mais enviou e quem mais recebeu.",
+   "atualidades": "O Pix, lançado em 2020, tomou o lugar da TED na maior parte das transferências; o Banco Central divulga estatísticas mensais de transações entre instituições, organizadas de forma parecida.",
+   "recursos": [
+    {
+     "titulo": "Questão 136 da prova azul do 2º dia do ENEM 2018 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2018/segundo-dia/com-base-nessas-informacoes-o-banco-que-transferiu-maior-quantia-via-ted-e-o-banco/",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "ENEM 2018, 2º dia: prova com resolução comentada (PDF no e-Disciplinas da USP)",
+     "url": "https://edisciplinas.usp.br/pluginfile.php/4885144/mod_resource/content/2/enem2018_2dia_vs2.pdf",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2018/segundo-dia/com-base-nessas-informacoes-o-banco-que-transferiu-maior-quantia-via-ted-e-o-banco/",
+   "https://edisciplinas.usp.br/pluginfile.php/4885144/mod_resource/content/2/enem2018_2dia_vs2.pdf"
+  ]
+ },
+ "137": {
+  "enunciado": "Um empréstimo tem **60 parcelas fixas de R$ 820,00**, juros compostos de **1,32% ao mês**. Junto com a **30ª parcela**, pode-se antecipar outra, desde que o **desconto seja maior que 25%** do valor da parcela. Paga-se o valor presente P, com V = P·(1 + i)ⁿ. Use ln(4/3) ≈ 0,2877 e ln(1,0132) ≈ 0,0131.\n\nA pergunta: qual é a **primeira** parcela que pode ser antecipada junto com a 30ª?",
+  "correta": "Antecipar uma parcela que vence **n meses** depois da 30ª: P = 820 / 1,0132ⁿ. O desconto é 820 − P.\n\nCondição: 820 − P > 0,25 × 820 → P < 0,75 × 820 → **1,0132ⁿ > 4/3**.\n\nAplicando ln: n · 0,0131 > 0,2877 → n > **21,96**. O primeiro inteiro é **n = 22**, ou seja, a parcela **30 + 22 = 52ª**.\n\nConferência numérica: com n = 22 o desconto é ≈ R$ 205,50 (> R$ 205,00); com n = 21 é ≈ R$ 197,39 (não basta). Resposta **C**.",
+  "distratores": {
+   "A": "A 56ª corresponderia a n = 26: ela também dá desconto acima de 25%, mas não é a **primeira**. O valor não sai de um erro simples das contas.",
+   "B": "A 55ª (n = 25) também satisfaz a condição, mas não é a primeira; não encontramos uma conta errada comum que leve a esse número.",
+   "D": "A 51ª vem de **arredondar para baixo** n > 21,96 (n = 21). Com 21 meses o desconto é ≈ R$ 197, menor que 25% (R$ 205).",
+   "E": "A 45ª (n = 15) dá desconto de só ≈ R$ 146: fica abaixo de 25%; o valor não corresponde a nenhuma etapa do cálculo."
+  },
+  "dica": "Em \"n > 21,96\" com n inteiro, a resposta é **22**, não 21. E conte a partir da parcela em que se paga (30ª + n).",
+  "recursos": [
+   {
+    "titulo": "Questão 137 da prova azul do 2º dia do ENEM 2018 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2018/segundo-dia/primeira-das-parcelas-que-podera-ser-antecipada-junto-com-30a-e/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   },
+   {
+    "titulo": "ENEM 2018, 2º dia: prova com resolução comentada (PDF no e-Disciplinas da USP)",
+    "url": "https://edisciplinas.usp.br/pluginfile.php/4885144/mod_resource/content/2/enem2018_2dia_vs2.pdf",
+    "tipo": "comentario",
+    "trecho": "analise"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "porcentagem e juros",
+    "subtopico": "Valor presente com juros compostos"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos algébricos",
+    "topico": "funções algébricas do 1.º e do 2.º graus, polinomiais, racionais, exponenciais e logarítmicas",
+    "subtopico": "Inequação exponencial resolvida com logaritmo"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** montar e resolver uma inequação exponencial num contexto financeiro.\n\n**O que facilita:** os logaritmos necessários são dados.\n\n**O que dificulta:** transformar \"desconto > 25%\" em 1,0132ⁿ > 4/3 e interpretar n inteiro; quem trunca 21,96 marca D. As contas foram refeitas em Python (n > 21,96; descontos para n = 21 e 22). Não achamos origem para 56ª, 55ª e 45ª.\n\n**Fonte:** a página desta questão no Descomplica apareceu nas buscas (com o gabarito), mas o limite de buscas da sessão acabou antes de procurar outras resoluções. Por isso a resposta foi refeita por dois caminhos, descritos acima, e confere com o gabarito oficial.\n\n**Dados do INEP:** H18 (avaliar propostas de intervenção na realidade envolvendo variação de grandezas); dificílima.",
+   "em_sala": "Monte uma planilha com o valor presente de cada parcela futura (n = 1 a 30) e destaque onde o desconto passa de 25%. Compare com a solução por logaritmo.",
+   "atualidades": "O Código de Defesa do Consumidor (art. 52) garante a redução proporcional dos juros quando o consumidor antecipa o pagamento de um financiamento.",
+   "recursos": [
+    {
+     "titulo": "Questão 137 da prova azul do 2º dia do ENEM 2018 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2018/segundo-dia/primeira-das-parcelas-que-podera-ser-antecipada-junto-com-30a-e/",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "ENEM 2018, 2º dia: prova com resolução comentada (PDF no e-Disciplinas da USP)",
+     "url": "https://edisciplinas.usp.br/pluginfile.php/4885144/mod_resource/content/2/enem2018_2dia_vs2.pdf",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2018/segundo-dia/primeira-das-parcelas-que-podera-ser-antecipada-junto-com-30a-e/",
+   "https://edisciplinas.usp.br/pluginfile.php/4885144/mod_resource/content/2/enem2018_2dia_vs2.pdf"
+  ]
+ },
+ "138": {
+  "enunciado": "Num jogo, o aluno elimina pontos com \"tiros\" dados por equações de **retas** (1 ponto por alvo) ou **circunferências** (2 pontos por alvo), que devem passar pela **origem**. Restam A(0, 4), B(4, 4), C(4, 0), D(2, 2) e E(0, 2).\n\nA pergunta: passando por **A**, qual equação dá a **maior pontuação**?",
+  "correta": "Teste cada equação nos pontos (a origem não conta ponto):\n\n- x = 0 (reta): passa por A e E → 2 × 1 = **2**\n- y = 0: **não passa** por A\n- x² + y² = 16: A (0 + 16) e C (16 + 0) → 2 × 2 = **4**\n- x² + (y − 2)² = 4: A (0 + 4) e D (4 + 0) → 2 × 2 = **4**\n- (x − 2)² + (y − 2)² = 8: A (4 + 4), B (4 + 4) e C (4 + 4) → 3 × 2 = **6**\n\nTodas as circunferências passam pela origem (confira substituindo 0,0). A maior pontuação é **6**. Resposta **E**.",
+  "distratores": {
+   "A": "A reta x = 0 atinge A e E, mas reta vale só 1 ponto por alvo: total 2.",
+   "B": "A reta y = 0 nem passa por A (0 ≠ 4): não cumpre a exigência do enunciado.",
+   "C": "Atinge A e C: 4 pontos, menos que 6.",
+   "D": "Atinge A e D (E(0, 2) é o centro, não está na curva): 4 pontos."
+  },
+  "dica": "Para saber se um ponto está numa curva, **substitua** as coordenadas na equação. Depois multiplique pelo valor de cada tipo de tiro.",
+  "recursos": [
+   {
+    "titulo": "Questão 138 da prova azul do 2º dia do ENEM 2018 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2018/segundo-dia/passando-pelo-ponto-qual-equacao-forneceria-maior-pontuacao/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   },
+   {
+    "titulo": "ENEM 2018, 2º dia: prova com resolução comentada (PDF no e-Disciplinas da USP)",
+    "url": "https://edisciplinas.usp.br/pluginfile.php/4885144/mod_resource/content/2/enem2018_2dia_vs2.pdf",
+    "tipo": "comentario",
+    "trecho": "analise"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos algébricos/geométricos",
+    "topico": "circunferências",
+    "subtopico": "Pertinência de pontos a circunferências"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos algébricos/geométricos",
+    "topico": "retas",
+    "subtopico": "Equações x = 0 e y = 0"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** verificar pertinência de pontos a retas e circunferências e comparar pontuações.\n\n**O que facilita:** os pontos têm coordenadas simples.\n\n**O que dificulta:** é preciso testar todos os pontos em cada equação e lembrar o peso dobrado da circunferência. As pontuações foram conferidas uma a uma.\n\n**Fonte:** a página desta questão no Descomplica apareceu nas buscas (com o gabarito), mas o limite de buscas da sessão acabou antes de procurar outras resoluções. Por isso a resposta foi refeita por dois caminhos, descritos acima, e confere com o gabarito oficial.\n\n**Dados do INEP:** H22 (utilizar conhecimentos algébricos/geométricos como recurso para a construção de argumentação); difícil.",
+   "em_sala": "Use o GeoGebra para desenhar as cinco equações e os pontos; os alunos conferem visualmente quantos pontos cada \"tiro\" atinge.",
+   "atualidades": "Jogos e aplicativos de geometria dinâmica, como o GeoGebra, são usados em escolas públicas brasileiras para ensinar equações de retas e circunferências.",
+   "recursos": [
+    {
+     "titulo": "Questão 138 da prova azul do 2º dia do ENEM 2018 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2018/segundo-dia/passando-pelo-ponto-qual-equacao-forneceria-maior-pontuacao/",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "ENEM 2018, 2º dia: prova com resolução comentada (PDF no e-Disciplinas da USP)",
+     "url": "https://edisciplinas.usp.br/pluginfile.php/4885144/mod_resource/content/2/enem2018_2dia_vs2.pdf",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2018/segundo-dia/passando-pelo-ponto-qual-equacao-forneceria-maior-pontuacao/",
+   "https://edisciplinas.usp.br/pluginfile.php/4885144/mod_resource/content/2/enem2018_2dia_vs2.pdf"
+  ]
+ },
+ "139": {
+  "enunciado": "Uma malha tem **circunferências de raios 1, 2, 3, ...** centradas na origem e **12 semirretas** saindo da origem, separadas por **π/6 rad (30°)**. Um objeto só anda pelas semirretas e circunferências e **não pode passar pela origem**. Na figura, **B** está na circunferência de raio **4**, na semirreta de 30°, e **A** está na circunferência de raio **6**, na semirreta de 150°.\n\nA pergunta: qual o menor percurso de B até A?",
+  "correta": "Entre as semirretas de B e de A há um ângulo de 150° − 30° = **120° = 2π/3**. Um caminho possível: descer pela semirreta de B até o raio r, andar o arco de raio r e subir pela semirreta de A até o raio 6:\n\nL(r) = (4 − r) + (2π/3)·r + (6 − r) = **10 + r·(2π/3 − 2)**\n\nComo 2π/3 ≈ 2,09 é **maior que 2**, cada unidade a mais de raio aumenta L. O menor é com o **menor raio permitido**, r = 1:\n\nL = 2π·1/3 + 3 + 5 = **2π/3 + 8** ≈ 10,09.\n\nSegunda conferência, numérica: r = 2 → ≈ 10,19; r = 3 → ≈ 10,28; r = 4 → ≈ 10,38; r = 5 → ≈ 10,47. Resposta **A**.",
+  "distratores": {
+   "B": "(2π·2)/3 + 6 é o caminho pelo arco de raio 2: ≈ 10,19, um pouco mais longo que o de raio 1.",
+   "C": "(2π·3)/3 + 4 usa o arco de raio 3: ≈ 10,28.",
+   "D": "(2π·4)/3 + 2 é andar o arco de raio 4 a partir de B e depois subir 2 até A: ≈ 10,38. É o caminho \"intuitivo\", mas não o mais curto.",
+   "E": "(2π·5)/3 + 2 usa o arco de raio 5 (sobe 1, arco, sobe 1): ≈ 10,47, o mais longo das opções."
+  },
+  "dica": "Compare **arco** (ângulo × raio) com **trechos retos**: aqui, cada unidade de raio a menos economiza 2π/3 ≈ 2,09 no arco e custa só 2 em trechos retos.",
+  "recursos": [
+   {
+    "titulo": "ENEM 2018, 2º dia: prova com resolução comentada (PDF no e-Disciplinas da USP)",
+    "url": "https://edisciplinas.usp.br/pluginfile.php/4885144/mod_resource/content/2/enem2018_2dia_vs2.pdf",
+    "tipo": "comentario",
+    "trecho": "correta"
+   },
+   {
+    "titulo": "Prova do ENEM 2018, 2º dia: todas as questões comentadas (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2018/segundo-dia",
+    "tipo": "comentario",
+    "trecho": "analise"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos geométricos",
+    "topico": "circunferências",
+    "subtopico": "Comprimento de arco em malha polar"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos geométricos",
+    "topico": "comprimentos, áreas e volumes",
+    "subtopico": "Otimização de percurso"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** comparar comprimentos de percursos com arcos e segmentos e achar o mínimo.\n\n**O que facilita:** as alternativas já sugerem a família de caminhos.\n\n**O que dificulta:** a diferença entre as opções é pequena (cerca de 0,09 por unidade de raio), e o caminho intuitivo pelo arco de B (D) não é o melhor. Exige π com pelo menos uma casa decimal, como avisa o enunciado. As posições de A (raio 6, 150°) e B (raio 4, 30°) foram lidas na figura, e os comprimentos refeitos em Python.\n\n**Sem resolução específica consultada:** o limite de buscas da sessão acabou antes desta questão (só a prova resolvida do 2º dia hospedada no e-Disciplinas da USP e o índice do Descomplica apareceram nas buscas). Por isso a resposta foi refeita por dois caminhos, descritos acima, e confere com o gabarito oficial.\n\n**Dados do INEP:** H26 (analisar informações expressas em gráficos ou tabelas como recurso para a construção de argumentos); dificílima.",
+   "em_sala": "Desenhe a malha no chão do pátio com giz e peça que os alunos meçam com barbante os caminhos pelos arcos de raios diferentes.",
+   "atualidades": "Robôs e aplicativos de rota resolvem problemas de \"menor caminho\" em malhas parecidas; o mesmo raciocínio aparece no traçado de anéis viários de cidades com avenidas radiais.",
+   "recursos": [
+    {
+     "titulo": "ENEM 2018, 2º dia: prova com resolução comentada (PDF no e-Disciplinas da USP)",
+     "url": "https://edisciplinas.usp.br/pluginfile.php/4885144/mod_resource/content/2/enem2018_2dia_vs2.pdf",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Prova do ENEM 2018, 2º dia: todas as questões comentadas (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2018/segundo-dia",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://edisciplinas.usp.br/pluginfile.php/4885144/mod_resource/content/2/enem2018_2dia_vs2.pdf"
+  ]
+ },
+ "140": {
+  "enunciado": "Potes cilíndricos de tinta têm **4 cm de diâmetro** e **6 cm de altura** e serão guardados **em pé, empilhados**, em caixas que precisam fechar. Os modelos (comprimento × largura × altura, em cm) são: I 8 × 8 × 40; II 8 × 20 × 14; III 18 × 5 × 35; IV 20 × 12 × 12; V 24 × 8 × 14.\n\nA pergunta: qual caixa guarda **mais potes**?",
+  "correta": "Cada pote ocupa um quadrado de 4 × 4 cm no fundo e 6 cm de altura. Em cada medida, conte quantos cabem **inteiros** (divisão com resto descartado):\n\n- I: 2 × 2 × 6 (40 ÷ 6 = 6) = **24**\n- II: 2 × 5 × 2 = **20**\n- III: 4 × 1 × 5 = **20**\n- IV: 5 × 3 × 2 = **30**\n- V: 6 × 2 × 2 = **24**\n\nO modelo **IV** guarda 30 potes. Conferência por volume: o IV não é a maior caixa (2 880 cm³, contra 2 560 do I, 2 240 do II, 3 150 do III e 2 688 do V); o que importa são as divisões inteiras. Resposta **D**.",
+  "distratores": {
+   "A": "O modelo I guarda 24 potes: é alto (cabem 6 andares), mas o fundo só comporta 2 × 2.",
+   "B": "O modelo II guarda 20: a altura de 14 cm só permite 2 andares, e sobram 2 cm.",
+   "C": "O modelo III tem o **maior volume** (3 150 cm³), mas a largura de 5 cm só aceita 1 fileira: 20 potes. Quem escolhe pelo volume cai aqui.",
+   "E": "O modelo V guarda 24 potes."
+  },
+  "dica": "Para encaixar objetos em caixas, **divida cada dimensão** e use só a parte inteira; volume total engana.",
+  "recursos": [
+   {
+    "titulo": "ENEM 2018, 2º dia: prova com resolução comentada (PDF no e-Disciplinas da USP)",
+    "url": "https://edisciplinas.usp.br/pluginfile.php/4885144/mod_resource/content/2/enem2018_2dia_vs2.pdf",
+    "tipo": "comentario",
+    "trecho": "correta"
+   },
+   {
+    "titulo": "Prova do ENEM 2018, 2º dia: todas as questões comentadas (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2018/segundo-dia",
+    "tipo": "comentario",
+    "trecho": "analise"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos geométricos",
+    "topico": "comprimentos, áreas e volumes",
+    "subtopico": "Empacotamento de cilindros em caixas"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "divisibilidade",
+    "subtopico": "Divisão inteira de dimensões"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** resolver um problema de arranjo espacial com divisões inteiras.\n\n**O que facilita:** as contas são pequenas.\n\n**O que dificulta:** a tentação de comparar volumes (o maior é o III, que só leva 20) e de não respeitar a orientação vertical dos potes. Contagens e volumes conferidos em Python.\n\n**Sem resolução específica consultada:** o limite de buscas da sessão acabou antes desta questão (só a prova resolvida do 2º dia hospedada no e-Disciplinas da USP e o índice do Descomplica apareceram nas buscas). Por isso a resposta foi refeita por dois caminhos, descritos acima, e confere com o gabarito oficial.\n\n**Dados do INEP:** H13 (avaliar o resultado de uma medição na construção de um argumento consistente); mediana.",
+   "em_sala": "Leve caixas de sapato e latas ou rolos de papel: os alunos preveem quantos cabem e depois testam. Compare com a conta de volume.",
+   "atualidades": "Logística de embalagens (quantas unidades cabem num palete ou contêiner) usa esse tipo de cálculo, e pequenas mudanças de medida mudam muito a quantidade transportada.",
+   "recursos": [
+    {
+     "titulo": "ENEM 2018, 2º dia: prova com resolução comentada (PDF no e-Disciplinas da USP)",
+     "url": "https://edisciplinas.usp.br/pluginfile.php/4885144/mod_resource/content/2/enem2018_2dia_vs2.pdf",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Prova do ENEM 2018, 2º dia: todas as questões comentadas (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2018/segundo-dia",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://edisciplinas.usp.br/pluginfile.php/4885144/mod_resource/content/2/enem2018_2dia_vs2.pdf"
+  ]
  }
 }
