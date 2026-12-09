@@ -179,9 +179,14 @@ def inep(k):
     return "\n\n**Dados do INEP:** " + "; ".join(partes) + "." if partes else ""
 
 
-def sem_fonte(c1, c2, letra):
-    """Nota da análise com a conferência por dois caminhos (regra 8)."""
-    return ("\n\n**Fontes:** não encontramos resolução publicada desta questão nas buscas desta sessão "
-            "(o limite de buscas acabou antes). "
+def sem_fonte(c1, c2, letra, abre=None):
+    """Nota da análise com a conferência por dois caminhos (regra 8).
+
+    abre: primeira frase alternativa (para questão cuja única resolução vista não pôde ser conferida).
+    """
+    if abre is None:
+        abre = ("não encontramos resolução publicada desta questão nas buscas desta sessão "
+                "(o limite de buscas acabou antes).")
+    return ("\n\n**Fontes:** " + abre + " "
             f"Resolvemos por dois caminhos: (1) {c1}; (2) {c2}. "
             f"Os dois levam à letra {letra}, que é o gabarito oficial.")
