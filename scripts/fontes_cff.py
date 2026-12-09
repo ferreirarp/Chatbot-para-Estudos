@@ -192,3 +192,34 @@ def _init(self, rsrcmgr, spec):
 
 
 pf.PDFType1Font.__init__ = _init
+
+
+# 2017 (reaplicação, 1º dia): a Arial vem como fonte Type0 "ArialMT-Identity-H"
+# sem ToUnicode; o código de cada caractere é o número do glifo na Arial
+# original. Sem tabela, o pdfminer devolve "(cid:68)"; aqui o número vira letra
+# pela mesma ordem TrueType de glifo_truetype (68 = "a", 101 = "É").
+# Só age em fontes Arial/Times Identity sem ToUnicode, cujo texto hoje sai
+# inteiro como "(cid:N)"; texto que já é lido não muda.
+class _MapaTrueType:
+    def get_unichr(self, cid: int) -> str:
+        letra = glifo_truetype(cid)
+        if letra is None:
+            raise KeyError(cid)
+        return letra
+
+
+_original_cid = pf.PDFCIDFont.__init__
+
+
+def _init_cid(self, rsrcmgr, spec, strict=False):
+    _original_cid(self, rsrcmgr, spec, strict)
+    try:
+        if (self.unicode_map is None and "ToUnicode" not in spec
+                and re.search(r"Arial|Times", self.basefont or "")
+                and "Identity" in str(resolve1(spec.get("Encoding")))):
+            self.unicode_map = _MapaTrueType()
+    except Exception:
+        pass
+
+
+pf.PDFCIDFont.__init__ = _init_cid
