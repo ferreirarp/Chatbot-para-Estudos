@@ -295,6 +295,26 @@ def ler_matriz(pdf: Path) -> dict:
 
 
 # ------------------------------------------------------- associação
+INICIO_AREA = {"LC": 0, "CH": 45, "CN": 90, "MT": 135}  # questão 1 de cada área - 1
+
+
+def posicoes_por_area(itens: list[dict]) -> None:
+    """Em 2017 o CO_POSICAO conta dentro da área (CH 1-45, não 46-90) e a
+    língua estrangeira vem em posições próprias (LC: 1-5 inglês, 6-10
+    espanhol, 11-50 as comuns). Converte para o número da questão no caderno,
+    como nos outros anos. Se as posições já forem do caderno, nada muda."""
+    maior = {}
+    for r in itens:
+        maior[r["SG_AREA"]] = max(maior.get(r["SG_AREA"], 0), int(r["CO_POSICAO"]))
+    if any(maior.get(a, 0) > 50 for a in ("CH", "CN", "MT")):
+        return  # posições já são as do caderno
+    for r in itens:
+        p, area = int(r["CO_POSICAO"]), r["SG_AREA"]
+        if area == "LC" and maior["LC"] == 50:
+            p = p if p <= 5 else p - 5  # espanhol (6-10) volta a 1-5; comuns 11-50 viram 6-45
+        r["CO_POSICAO"] = str(p + INICIO_AREA[area])
+
+
 def chave_questao(q: dict) -> str:
     return f"{q['numero']}" + (f"-{q['lingua_estrangeira']}" if q.get("lingua_estrangeira") else "")
 
@@ -309,6 +329,7 @@ def importar(ano: int) -> None:
     (DADOS / "matriz_referencia.json").write_text(json.dumps(matriz, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
 
     itens = list(csv.DictReader(itens_csv.open(encoding="latin-1"), delimiter=";"))
+    posicoes_por_area(itens)
     por_prova: dict[str, dict[str, dict]] = {}
     for r in itens:
         k = r["CO_POSICAO"] + (f"-{LINGUA[r['TP_LINGUA']]}" if r["TP_LINGUA"] in LINGUA else "")
