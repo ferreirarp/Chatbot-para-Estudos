@@ -100,7 +100,7 @@ F = {
         recsp(50),
         fontes(50)),
     "51": mc(
-        "Fotografia em cartão de visita (1860): Augusto Gomes Leal, menino branco bem vestido, apoiado no ombro da ama de leite Mônica, mulher negra escravizada, sentada, com vestido escuro e postura séria. O menino tem a mão no ombro dela; ela olha para a câmera.\n\nA pergunta: como a fotografia é indício da cultura escravista no Brasil?",
+        "Fotografia em cartão de visita (1860): Augusto Gomes Leal, menino branco bem vestido, apoiado no ombro da ama de leite Mônica, mulher negra escravizada, sentada, com vestido escuro e postura séria. O menino se encosta nela, com o braço sobre o braço dela; ela olha para a câmera.\n\nA pergunta: como a fotografia é indício da cultura escravista no Brasil?",
         "A foto mostra proximidade afetiva (o menino encostado em quem o amamentou e criou) e, ao mesmo tempo, hierarquia: ela é escravizada, está ali como parte da \"propriedade\" da família, e o retrato foi feito para os senhores. Expressa a **ambiguidade do trabalho doméstico da ama de leite, com proximidade e subordinação em relação aos senhores**. Resposta **A**.",
         {"B": "A escravizada não está integrada aos valores das classes médias; ela é mantida em posição subordinada.",
          "C": "A roupa é a que os senhores escolheram para a foto; não indica melhores condições de vida dos escravizados.",

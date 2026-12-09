@@ -113,7 +113,7 @@ F = {
         recs(21),
         [cl(ART, ARV, "Artes Visuais", "Oswaldo Goeldi e o Expressionismo (Alfred Kubin)"),
          cl(ART, ARV, "Conteúdos estruturantes das linguagens artísticas", "Vanguardas europeias: comparação de estilos")],
-        "**Objetivo:** reconhecer características do Expressionismo e relacioná-las a uma obra brasileira.\n\n**O que facilita:** o Texto II lista os temas, e a imagem de Kubin é a única com clima sombrio. Foi a questão mais fácil da prova, segundo os dados do INEP.\n\n**O que dificulta:** exige saber o que cada vanguarda propunha; C engana quem não percebe que o Muralismo não é europeu."
+        "**Objetivo:** reconhecer características do Expressionismo e relacioná-las a uma obra brasileira.\n\n**O que facilita:** o Texto II lista os temas, e a imagem de Kubin é a única com clima sombrio. Foi a segunda questão mais fácil da prova, segundo os dados do INEP (só a 34 teve nota menor).\n\n**O que dificulta:** exige saber o que cada vanguarda propunha; C engana quem não percebe que o Muralismo não é europeu."
         + inep(21),
         "Mostre *O grito*, de Munch, ao lado de gravuras de Goeldi e peça que a turma descreva as emoções e os recursos de traço usados.",
         "Exposições de Goeldi em museus brasileiros nos últimos anos reforçaram sua importância como um dos pioneiros da gravura moderna no país.",

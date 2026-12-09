@@ -73,7 +73,8 @@ F = {
         [rec(d49, "correta", "Descomplica")],
         [cl(HIS, ORG, "Geopolítica e conflitos entre os séculos XIX e XX", "Nacionalismo e homogeneização cultural"),
          cl(SOC, SOCC, "Cultura, identidade e alteridade", "Construção da identidade nacional")],
-        "**Objetivo:** compreender a construção dos Estados nacionais.\n\n**O que facilita:** o contraste entre as duas definições do dicionário.\n\n**O que dificulta:** B e D descrevem o ideal declarado do nacionalismo, não o que ocorreu.\n\n" + inep("H9"),
+        "**Objetivo:** compreender a construção dos Estados nacionais.\n\n**O que facilita:** o contraste entre as duas definições do dicionário.\n\n**O que dificulta:** B e D descrevem o ideal declarado do nacionalismo, não o que ocorreu.\n\n" + inep("H9")
+        + "\n\n**Observação:** a referência impressa na prova traz \"(desde 1870)\"; o título do livro de Hobsbawm é *Nações e nacionalismo desde 1780*. A ficha cita só o título curto.",
         "Discuta com a turma exemplos de línguas reprimidas por Estados nacionais (catalão, basco, línguas indígenas no Brasil).",
         "Movimentos separatistas, como o da Catalunha, mostram que as tensões entre Estado nacional e identidades regionais seguem vivas.",
         recp(d49, IND),

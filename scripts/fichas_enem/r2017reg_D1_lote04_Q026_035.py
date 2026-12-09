@@ -45,7 +45,7 @@ F = {
         recs(27),
         [cl(LP, GRA, "Semântica e sentido das palavras", "Sinônimos e nuances de sentido conforme o contexto"),
          cl(LP, ASP, REG, "Seleção lexical adequada à situação de uso")],
-        "**Objetivo:** perceber que palavras quase sinônimas se distinguem pelo contexto de uso.\n\n**O que facilita:** o texto é curto, divertido e explícito. Foi a segunda questão mais fácil da prova, segundo os dados do INEP.\n\n**O que dificulta:** quase nada; E pode atrair quem associa \"diferença entre palavras\" a classes gramaticais."
+        "**Objetivo:** perceber que palavras quase sinônimas se distinguem pelo contexto de uso.\n\n**O que facilita:** o texto é curto, divertido e explícito. Foi a terceira questão mais fácil da prova, segundo os dados do INEP.\n\n**O que dificulta:** quase nada; E pode atrair quem associa \"diferença entre palavras\" a classes gramaticais."
         + inep(27),
         "Peça que cada aluno crie três pares de \"nuances\" no estilo de Duvivier com palavras do seu dia a dia (\"celular/telefone\", \"almoço/rango\").",
         "Dicionários on-line costumam trazer notas de uso (\"informal\", \"regional\", \"técnico\") justamente para orientar essas escolhas.",
@@ -183,10 +183,10 @@ F = {
          cl(LP, LIT, GEN, "Narrativa em segunda pessoa e imperativo")],
         "**Objetivo:** identificar recursos linguísticos que envolvem o leitor.\n\n**O que facilita:** o \"você\" aparece explícito em C.\n\n**O que dificulta:** o texto inteiro está no imperativo, o que torna A muito atraente; o aluno precisa ver que o envolvimento se apoia em quem é chamado (\"você, milenarmente cansado\"), e não só nas ordens."
         + inep(35)
-        + "\n\n**Atenção às fontes:** encontramos a página da Descomplica desta questão, mas o resumo exibido na busca sugeria a letra D (descrição do espaço) e não conseguimos abri-la para conferir. Seguimos o gabarito oficial (C) e deixamos essa página só nas fontes consultadas."
+        + "\n\n**Atenção às fontes:** encontramos a página da Descomplica desta questão, mas o resumo exibido na busca sugeria a letra D (descrição do espaço) e não conseguimos abri-la para conferir. Pelo texto, D não se sustenta: a descrição da sala apenas situa a cena e não interpela o leitor; a única alternativa que disputa com C é A, porque o texto inteiro está no imperativo. Seguimos o gabarito oficial (C) e deixamos essa página só nas fontes consultadas."
         + sem_fonte("pelo que cada exemplo faz com o leitor: só o de C o nomeia (\"você\") e lhe atribui sentimentos, o que o põe dentro da cena",
                     "por eliminação: contraposição (B), descrição (D) e comparação (E) não se dirigem ao leitor; a prescrição (A) depende de haver um interlocutor explícito, que é o recurso pedido",
-                    "C", abre="sem resolução conferida, resolvemos também por conta própria."),
+                    "C", abre="como a única resolução vista não pôde ser conferida, não a usamos como apoio."),
         "Peça que a turma reescreva o trecho trocando \"você\" por \"ele\" e discuta o que muda no efeito sobre o leitor.",
         "Textos em segunda pessoa são comuns em publicidade e em posts de redes sociais (\"Você também se sente cansado?\") justamente para criar identificação.",
         recsp(35),

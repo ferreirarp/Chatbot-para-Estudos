@@ -37,7 +37,7 @@ F = {
         recp(d16, IND),
         (v16,)),
     "17": mc(
-        "Obra de **Pablo Picasso**, *Guitar, Sheet Music, and Glass* (1912): **papel colado**, guache e carvão. Sobre um papel de parede florido aparecem pedaços de papel recortado que formam uma **guitarra decomposta em planos** (uma parte imita veio de madeira, um círculo branco é a boca do instrumento), uma partitura, o desenho fragmentado de um copo e um recorte do jornal *Le Journal* (\"La bataille s'est engagé\").\n\nA pergunta: a obra usa características de qual movimento artístico?",
+        "Obra de **Pablo Picasso**, *Guitar, Sheet Music, and Glass* (1912): **papel colado**, guache e carvão. Sobre um papel de parede florido aparecem pedaços de papel recortado que formam uma **guitarra decomposta em planos** (uma parte imita veio de madeira, um círculo branco é a boca do instrumento), uma partitura, o desenho fragmentado de um copo e um recorte de jornal com o nome cortado (\"LE JOU...\") e a manchete \"La bataille s'est engagé...\".\n\nA pergunta: a obra usa características de qual movimento artístico?",
         "A colagem com planos geométricos sobrepostos e objetos fragmentados (guitarra, copo, jornal) é típica do **cubismo** (fase sintética). O movimento **explora a sobreposição de planos geométricos e fragmentos de objetos**. Resposta **E**.",
         {"A": "Os objetos ainda são reconhecíveis; o cubismo fragmenta a realidade, mas não dispensa sua representação (isso seria o abstracionismo).",
          "B": "Agregar elementos da publicidade é característica da pop art, dos anos 1950-60.",
@@ -111,7 +111,7 @@ F = {
         [rec(d21, "correta", "Descomplica")],
         [cl(POR, DIG, "a caracterização dos interlocutores na comunicação tecnológica", "Duplo sentido de \"curtir\" e relações nas redes sociais"),
          cl(POR, FUN, "Linguagem verbal e não verbal", "Humor em tirinha")],
-        "**Objetivo:** interpretar o efeito crítico do humor numa tirinha.\n\n**O que facilita:** o último quadro deixa clara a confusão.\n\n**O que dificulta:** o enunciado fala em adolescentes, o que pode puxar para B e C.\n\n" + inep("H23", "facílima", 497),
+        "**Objetivo:** interpretar o efeito crítico do humor numa tirinha.\n\n**O que facilita:** o último quadro deixa clara a confusão.\n\n**O que dificulta:** B e C falam em \"adolescentes\", termo que não está na tirinha, e desviam o foco da crítica às redes sociais.\n\n" + inep("H23", "facílima", 497),
         "Peça aos alunos que façam uma tirinha usando outra palavra que ganhou novo sentido com as redes (seguir, compartilhar, bloquear).",
         "Pesquisas sobre saúde mental de jovens discutem o efeito das curtidas e da exposição constante da vida afetiva nas redes.",
         recp(d21, IND),

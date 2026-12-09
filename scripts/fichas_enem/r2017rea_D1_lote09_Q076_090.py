@@ -159,7 +159,7 @@ F = {
         recp(IND),
         ()),
     "85": mc(
-        "Pirâmide etária (*Atlas geográfico Saraiva*): base **estreita** (cerca de 3,5% a 4% da população em cada faixa de 0 a 19 anos, por sexo), meio largo e **topo muito alargado**: a faixa de **75 anos ou mais** é das maiores, sobretudo entre as mulheres (mais de 4%).\n\nA pergunta: que investimentos esse padrão de pirâmide demanda?",
+        "Pirâmide etária (*Atlas geográfico Saraiva*): base **estreita**, sem alargamento (cerca de 3% a 4% da população em cada faixa de 0 a 19 anos, por sexo, menos que a faixa de 20 a 24 anos), meio largo e **topo muito alargado**: a faixa de **75 anos ou mais** é das maiores, sobretudo entre as mulheres (mais de 4%).\n\nA pergunta: que investimentos esse padrão de pirâmide demanda?",
         "É a pirâmide de um país **envelhecido** (natalidade baixa e expectativa de vida alta). Com muitos idosos, a demanda é por **promoção da saúde dos idosos** (atendimento geriátrico, doenças crônicas, cuidado). Resposta **B**.",
         {"A": "Mortalidade infantil alta aparece em pirâmides de base larga que se estreita rápido; aqui a base é estreita e estável.",
          "C": "A pirâmide não traz informação sobre moradia.",

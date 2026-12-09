@@ -59,7 +59,7 @@ F = {
          cl(SOC, DIV, "História cultural dos povos africanos", "Fanon e a crítica ao pensamento colonial")],
         "**Objetivo:** relacionar crítica ao colonialismo e afirmação da identidade negra.\n\n**O que facilita:** a expressão \"autoimagem positiva\".\n\n**O que dificulta:** C pode atrair quem lê \"luta política\" ao pé da letra.\n\n" + inep("H14"),
         "Discuta com a turma a transição capilar e o movimento de valorização do cabelo crespo nas redes sociais.",
-        "Marchas do Orgulho Crespo e leis contra a discriminação por cabelo no ambiente de trabalho mostram a força desse movimento.",
+        "A Marcha do Orgulho Crespo, no Brasil, e leis contra a discriminação por cabelo, como o CROWN Act em estados dos EUA, mostram a força desse movimento.",
         recp(d58, IND),
         (v58,)),
     "59": mc(

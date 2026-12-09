@@ -34,7 +34,7 @@ F = {
         [],
         fontes(86)),
     "87": mc(
-        "Figura 1: mapa do Brasil com as temperaturas mínimas de 28/08/2014 (CPTEC/Inpe): 4 °C a 9 °C no Sul; 11 °C a 20 °C no Sudeste e Centro-Oeste; 21 °C a 24 °C no litoral do Nordeste e no Norte. Figura 2: umidade relativa do ar no mesmo dia: Norte 60-70%; **Nordeste 90-100%**; Centro-Oeste 55-65%; Sudeste 65-75%; **Sul 90-100%**.\n\nA pergunta: que fator climático foi determinante para explicar a umidade do Nordeste e do Sul nesse dia?",
+        "Figura 1: mapa do Brasil com as temperaturas mínimas de 28/08/2014 (CPTEC/Inpe): 4 °C a 9 °C no Sul; 11 °C a 20 °C no Sudeste e Centro-Oeste; 18 °C a 24 °C no Norte e no Nordeste (21 °C a 23 °C no litoral nordestino). Figura 2: umidade relativa do ar no mesmo dia: Norte 60-70%; **Nordeste 90-100%**; Centro-Oeste 55-65%; Sudeste 65-75%; **Sul 90-100%**.\n\nA pergunta: que fator climático foi determinante para explicar a umidade do Nordeste e do Sul nesse dia?",
         "Umidade de 90 a 100% indica chuva ou ar saturado. No Sul, as temperaturas muito baixas mostram a chegada de uma massa de ar polar com frente fria, que provoca chuva. No litoral do Nordeste, no inverno, massas de ar vindas do Atlântico trazem umidade e chuvas. O fator comum são as **massas de ar, que provocam precipitações**. Resposta **C**.",
         {"A": "Nem o litoral do Nordeste nem o Sul têm altitudes que expliquem a umidade tão alta nas duas regiões.",
          "B": "A vegetação não muda de um dia para o outro e não explica o mesmo índice em regiões tão diferentes.",
@@ -85,7 +85,7 @@ F = {
         recsp(89),
         fontes(89)),
     "90": mc(
-        "Figura 1: recorte de fotografia de Maria Bonita, cangaceira, na década de 1930, com chapéu de abas largas, vestido estampado e acessórios do cangaço. Figura 2: traje de coleção da estilista Zuzu Angel (1969): modelo com chapéu de cangaceiro, macacão estampado com calça larga, cartucheiras cruzadas no peito e botas.\n\nA pergunta: elaborada em 1969, a releitura da Figura 2 revela aspectos de uma trajetória e obra dedicadas a quê?",
+        "Figura 1: recorte de fotografia de Maria Bonita, cangaceira, na década de 1930, com chapéu de abas largas, vestido estampado e acessórios do cangaço. Figura 2: traje de coleção da estilista Zuzu Angel (1969): modelo com chapéu de cangaceiro, macacão estampado com calça larga, faixas cruzadas no peito que lembram cartucheiras, cinto largo e botas.\n\nA pergunta: elaborada em 1969, a releitura da Figura 2 revela aspectos de uma trajetória e obra dedicadas a quê?",
         "Zuzu Angel levou para a alta-costura elementos brasileiros pouco valorizados, como o cangaço e a figura de uma mulher rebelde (Maria Bonita), em plena ditadura. Mais tarde, depois que seu filho Stuart foi morto por agentes da repressão, ela transformou a moda em denúncia. Sua obra é marcada pela **criação de uma estética de resistência**. Resposta **E**.",
         {"A": "Maria Bonita, uma cangaceira armada, não é representação tradicional da mulher.",
          "B": "Zuzu valoriza o cangaço e o Nordeste na moda; ela não os descaracteriza.",
