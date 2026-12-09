@@ -150,7 +150,26 @@ azul; 370 questões, 370 fichas). Página versão 56.
 - Defeitos recorrentes ainda no código (vistos em 2019): linha com fração/
   fórmula vira figura; linhas em branco espúrias em poemas e listas;
   rótulos na borda da figura caem no texto.
-- Próximo: 2018 (importado; perfis de página 2018a/2018b; revisão em andamento).
+
+Feito (09/12/2026): **2018** (regular D1 CD1 e D2 CD7; reaplicação azul
+D1 CD13 e D2 CD19; 370 questões, 370 fichas). Página versão 58.
+- Download: provas em `educacao_basica/enem/provas/2018/`; gabaritos em
+  `gabaritos/2018/GAB_ENEM_2018_DIA_N_AZUL.pdf` e `..._DIA_N_P2_Azul.pdf`
+  (reaplicação). O azul da reaplicação é o caderno 13 (D1) e 19 (D2).
+- Extrator: dois perfis de página novos (2018a: 623 pt, 2018b: 628 pt).
+  A base do perfil corta 1-3 pt da última linha em ~4 imagens de questão
+  inteira (só a imagem de referência; o texto está completo).
+- 56 correções pontuais em `edicoes.json` (2 revisores, todas as questões).
+- Microdados: 370/370; anulada Q163 (regular D2); descartadas da nota:
+  regular D2 Q163, reaplicação D2 Q106 e Q108. Escala de CN 2018 não
+  reproduzida (não usada).
+- Fichas: 4 subagentes (interrompidos pelo limite de uso e retomados) +
+  revisão em Python do 2º dia (5 textos corrigidos, ~17 origens achadas).
+- **Pendente:** a cota de buscas acabou de novo: cerca de 100 fichas sem
+  link de resolução específica (regular D1 Q76-90; regular D2 ~50 de
+  Q131-180; reaplicação D1 Q75 e Q82-90; reaplicação D2 ~28 de Q104-180).
+  Todas resolvidas por dois caminhos. Completar numa próxima rodada.
+- Próximo: links de 2018; depois 2017.
 
 ## 5. Manutenção e pendências técnicas
 - **Botões da página:** testar de ponta a ponta. Abrir a página publicada
