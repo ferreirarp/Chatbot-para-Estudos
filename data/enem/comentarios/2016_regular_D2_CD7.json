@@ -2778,5 +2778,575 @@
   "fontes_consultadas": [
    "https://descomplica.com.br/gabarito-enem/questoes/2016/segundo-dia"
   ]
+ },
+ "136": {
+  "enunciado": "Um silo tem a forma de um **cilindro** (raio 3 m, altura 12 m) com um **cone** em cima (raio 3 m, altura 3 m). Ele está cheio de grãos, que serão levados por um caminhão de **20 m³** por viagem. Use π = 3.\n\nA pergunta: qual o número mínimo de viagens?",
+  "correta": "1. Cilindro: V = π·r²·h = 3·3²·12 = **324 m³**.\n2. Cone: V = (1/3)·π·r²·h = (1/3)·3·3²·3 = **27 m³**.\n3. Total: 324 + 27 = **351 m³**.\n4. Viagens: 351 ÷ 20 = 17,55. Com 17 viagens sobram grãos (17·20 = 340 m³), então são necessárias **18 viagens**.\n\nResposta **D**.",
+  "distratores": {
+   "A": "6 sai de esquecer o π: (9·12 + 9·3/3) ÷ 20 = 5,85 ≈ 6.",
+   "B": "16 vem de considerar só o cilindro: 324 ÷ 20 = 16,2, arredondado para baixo.",
+   "C": "17 é 17,55 arredondado para baixo; mas 17 viagens levam só 340 m³ e deixam 11 m³ no silo.",
+   "E": "21 vem de esquecer o 1/3 do cone: (324 + 81) ÷ 20 = 20,25, arredondado para cima."
+  },
+  "dica": "Some o volume do cilindro e o do cone (lembre do 1/3). Depois, se a divisão não der exata, arredonde **para cima**.",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 136 da prova azul do 2º dia do ENEM 2016 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2016/segundo-dia/em-regioes-agricolas-e-comum-a-presenca-de-silos-para-armazenamento/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos geométricos",
+    "topico": "comprimentos, áreas e volumes",
+    "subtopico": "Volume de cilindro e cone: silo de grãos"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "operações em conjuntos numéricos (naturais, inteiros, racionais e reais)",
+    "subtopico": "Arredondamento para cima em problema de viagens"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** calcular volume de sólido composto e interpretar o resultado.\n\n**O que facilita:** π = 3 e medidas inteiras.\n\n**O que dificulta:** dois descuidos levam a alternativas: esquecer o 1/3 do cone (E) e arredondar para baixo (C).\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H12 de Matemática (resolver situação-problema que envolva medidas de grandezas); dificuldade mediana (nota equivalente 774).",
+   "em_sala": "Leve embalagens cilíndricas e cônicas (copinho de sorvete) e compare volumes enchendo com arroz.",
+   "atualidades": "A falta de armazéns para grãos é um gargalo conhecido da agricultura brasileira, que bate recordes de safra.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 136 da prova azul do 2º dia do ENEM 2016 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2016/segundo-dia/em-regioes-agricolas-e-comum-a-presenca-de-silos-para-armazenamento/",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "ENEM 2016 (prova azul): Matemática, questões resolvidas (aula do Descomplica)",
+     "url": "https://descomplica.com.br/d/vs/aula/enem-2016-prova-azul-matematica-questoes-resolvidas/",
+     "tipo": "video"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2016/segundo-dia/em-regioes-agricolas-e-comum-a-presenca-de-silos-para-armazenamento/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2016/segundo-dia"
+  ]
+ },
+ "137": {
+  "enunciado": "Um guarda-roupa mede **220 cm** de altura, **120 cm** de largura e **50 cm** de profundidade. O desenho foi feito na escala **1:8** e, na impressão, foi **reduzido em 20%**.\n\nA pergunta: quais as medidas do desenho impresso?",
+  "correta": "1. Escala 1:8: divide-se por 8 → 27,5 cm; 15 cm; 6,25 cm.\n2. Redução de 20%: multiplica-se por 0,8 → 27,5·0,8 = **22 cm**; 15·0,8 = **12 cm**; 6,25·0,8 = **5 cm**.\n\nConferência: as duas etapas juntas equivalem a multiplicar por 0,8/8 = 0,1, isto é, dividir cada medida real por 10 (220 → 22). Resposta **A**.",
+  "distratores": {
+   "B": "São as medidas só na escala 1:8 (27,5; 15; 6,25), sem a redução de 20%.",
+   "C": "Divide o desenho por 0,8 (27,5 ÷ 0,8 = 34,37), aumentando em vez de reduzir.",
+   "D": "Equivale a tirar 20% das medidas reais (44; 24; 10) e depois reduzir mais 20% (× 0,8); ignora a escala 1:8.",
+   "E": "São 20% das medidas reais (220 × 0,2 = 44), confundindo a redução de 20% com a escala."
+  },
+  "dica": "Faça em duas etapas: primeiro a escala (÷ 8), depois a redução (× 0,8).",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 137 da prova azul do 2º dia do ENEM 2016 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2016/segundo-dia/em-uma-empresa-de-moveis-um-cliente-encomenda-um-guarda-roupa/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos geométricos",
+    "topico": "grandezas, unidades de medida e escalas",
+    "subtopico": "Escala 1:8 seguida de redução percentual"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "porcentagem e juros",
+    "subtopico": "Redução de 20% como multiplicação por 0,8"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** aplicar escala e porcentagem em sequência.\n\n**O que facilita:** contas exatas.\n\n**O que dificulta:** lembrar das duas etapas; quem para na escala marca B.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H11 de Matemática (utilizar a noção de escalas na leitura de representação de situação do cotidiano); dificuldade mediana (nota equivalente 712).",
+   "em_sala": "Peça que os alunos desenhem a planta da sala em escala e depois a reduzam numa copiadora, recalculando as medidas.",
+   "atualidades": "Projetos de móveis planejados são feitos em programas que permitem imprimir em várias escalas.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 137 da prova azul do 2º dia do ENEM 2016 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2016/segundo-dia/em-uma-empresa-de-moveis-um-cliente-encomenda-um-guarda-roupa/",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "ENEM 2016 (prova azul): Matemática, questões resolvidas (aula do Descomplica)",
+     "url": "https://descomplica.com.br/d/vs/aula/enem-2016-prova-azul-matematica-questoes-resolvidas/",
+     "tipo": "video"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2016/segundo-dia/em-uma-empresa-de-moveis-um-cliente-encomenda-um-guarda-roupa/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2016/segundo-dia"
+  ]
+ },
+ "138": {
+  "enunciado": "A roda-gigante London Eye tem diâmetro de **443 pés**. Sabe-se que **1 pé = 12 polegadas** e **1 polegada = 2,54 cm**.\n\nA pergunta: qual medida, em metros, mais se aproxima do diâmetro?",
+  "correta": "1. Em polegadas: 443 · 12 = 5 316 polegadas.\n2. Em centímetros: 5 316 · 2,54 = 13 502,64 cm.\n3. Em metros: 13 502,64 ÷ 100 ≈ **135 m**.\n\nResposta **D**.",
+  "distratores": {
+   "A": "53 sai de esquecer a conversão de polegada para centímetro: 443 · 12 ÷ 100 = 53,16.",
+   "B": "94 sai de dividir por 12 em vez de multiplicar: 443 ÷ 12 · 2,54 ≈ 93,8.",
+   "C": "113 sai de usar 10 polegadas por pé: 443 · 10 · 2,54 ÷ 100 ≈ 112,5.",
+   "E": "Não encontramos erro de conversão que dê 145; o valor é cerca de 7% maior que o correto."
+  },
+  "dica": "Converta em cadeia: pé → polegada (× 12) → centímetro (× 2,54) → metro (÷ 100).",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 138 da prova azul do 2º dia do ENEM 2016 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2016/segundo-dia/a-london-eye-e-uma-enorme-roda-gigante/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos geométricos",
+    "topico": "grandezas, unidades de medida e escalas",
+    "subtopico": "Conversão de pés para metros"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "razões e proporções",
+    "subtopico": "Fatores de conversão em cadeia"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** converter unidades de comprimento.\n\n**O que facilita:** os fatores são dados no enunciado (questão facílima para o INEP).\n\n**O que dificulta:** fazer as três conversões na ordem certa.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H10 de Matemática (identificar relações entre grandezas e unidades de medida); dificuldade facílima (nota equivalente 571).",
+   "em_sala": "Peça que os alunos meçam a altura de cada um em centímetros e convertam para pés e polegadas, como nos documentos dos EUA.",
+   "atualidades": "Telas de TV e celulares ainda são vendidas no Brasil com tamanho em polegadas.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 138 da prova azul do 2º dia do ENEM 2016 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2016/segundo-dia/a-london-eye-e-uma-enorme-roda-gigante/",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "ENEM 2016 (prova azul): Matemática, questões resolvidas (aula do Descomplica)",
+     "url": "https://descomplica.com.br/d/vs/aula/enem-2016-prova-azul-matematica-questoes-resolvidas/",
+     "tipo": "video"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2016/segundo-dia/a-london-eye-e-uma-enorme-roda-gigante/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2016/segundo-dia"
+  ]
+ },
+ "139": {
+  "enunciado": "Uma cisterna de **6 000 L** é esvaziada em **3 h**. Na 1ª hora, só uma bomba funciona; nas 2 horas seguintes, outra bomba é ligada junto. O gráfico mostra o volume: de 6 000 L (t = 0) a **5 000 L** (t = 1 h) e depois a **0 L** (t = 3 h), em dois segmentos de reta.\n\nA pergunta: qual a vazão da bomba ligada no início da 2ª hora?",
+  "correta": "1. Primeira bomba (1ª hora): 6 000 − 5 000 = **1 000 L/h**.\n2. As duas juntas (2 horas): 5 000 L ÷ 2 h = **2 500 L/h**.\n3. Segunda bomba: 2 500 − 1 000 = **1 500 L/h**.\n\nResposta **C**.",
+  "distratores": {
+   "A": "1 000 L/h é a vazão da **primeira** bomba.",
+   "B": "1 250 L/h é a metade de 2 500: divide a vazão conjunta igualmente entre as duas bombas, o que não é o caso.",
+   "D": "2 000 L/h é a média geral (6 000 ÷ 3), que mistura os dois trechos.",
+   "E": "2 500 L/h é a vazão das **duas bombas juntas**."
+  },
+  "dica": "A inclinação de cada trecho do gráfico é a vazão naquele período. Depois, subtraia a vazão da primeira bomba.",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 139 da prova azul do 2º dia do ENEM 2016 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2016/segundo-dia/uma-cisterna-de-6-000-l-foi-esvaziada-em-um-periodo-de-3-h/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos algébricos",
+    "topico": "gráficos e funções",
+    "subtopico": "Função afim por partes: vazão como taxa de variação"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "relações de dependência entre grandezas",
+    "subtopico": "Vazão em litros por hora"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** ler a taxa de variação num gráfico.\n\n**O que facilita:** os pontos B e C têm valores claros.\n\n**O que dificulta:** lembrar que a primeira bomba continua ligada; quem esquece marca E.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H20 de Matemática (interpretar gráfico cartesiano que represente relações entre grandezas); dificuldade mediana (nota equivalente 746).",
+   "em_sala": "Monte com a turma um experimento com duas garrafas furadas e cronômetro para medir vazões.",
+   "atualidades": "Cisternas são usadas no semiárido brasileiro para guardar água da chuva em programas como o Um Milhão de Cisternas.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 139 da prova azul do 2º dia do ENEM 2016 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2016/segundo-dia/uma-cisterna-de-6-000-l-foi-esvaziada-em-um-periodo-de-3-h/",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "ENEM 2016 (prova azul): Matemática, questões resolvidas (aula do Descomplica)",
+     "url": "https://descomplica.com.br/d/vs/aula/enem-2016-prova-azul-matematica-questoes-resolvidas/",
+     "tipo": "video"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2016/segundo-dia/uma-cisterna-de-6-000-l-foi-esvaziada-em-um-periodo-de-3-h/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2016/segundo-dia"
+  ]
+ },
+ "140": {
+  "enunciado": "Quatro atletas fizeram três pesagens. O quadro traz, para cada um, as pesagens, a média, a mediana e o **desvio padrão**: I = 4,90; II = 8,49; III = 4,08; IV = 7,87. A primeira luta será entre o atleta **mais regular** e o **menos regular**.\n\nA pergunta: quais atletas lutam primeiro?",
+  "correta": "O **desvio padrão** mede o quanto os valores se afastam da média: quanto menor, mais regular.\n- Mais regular: menor desvio → **III** (4,08).\n- Menos regular: maior desvio → **II** (8,49).\n\nResposta **C** (II e III).",
+  "distratores": {
+   "A": "I e III são os dois **mais** regulares (menores desvios).",
+   "B": "I e IV não são extremos em nenhuma medida do quadro.",
+   "D": "II e IV são os dois **menos** regulares.",
+   "E": "III e IV não correspondem a menor e maior desvio (o maior é o de II)."
+  },
+  "dica": "Regularidade se mede pela dispersão, e a dispersão do quadro é o desvio padrão.",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 140 da prova azul do 2º dia do ENEM 2016 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2016/segundo-dia/o-procedimento-de-perda-rapida-de-peso-e-comum-entre-os-atletas/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos de estatística e probabilidade",
+    "topico": "desvios e variância",
+    "subtopico": "Desvio padrão como medida de regularidade"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos de estatística e probabilidade",
+    "topico": "medidas de tendência central (médias, moda e mediana)",
+    "subtopico": "Média e mediana não medem dispersão"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** escolher a medida estatística adequada.\n\n**O que facilita:** o desvio já vem calculado.\n\n**O que dificulta:** o quadro traz também média e mediana, que podem distrair.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H29 de Matemática (utilizar conhecimentos de estatística e probabilidade como recurso para a construção de argumentação); dificuldade mediana (nota equivalente 742).",
+   "em_sala": "Peça que dois grupos joguem dardos e comparem a regularidade calculando o desvio padrão das distâncias ao alvo.",
+   "atualidades": "Atletas de luta fazem cortes de peso antes das pesagens, prática discutida por médicos por causa dos riscos à saúde.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 140 da prova azul do 2º dia do ENEM 2016 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2016/segundo-dia/o-procedimento-de-perda-rapida-de-peso-e-comum-entre-os-atletas/",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "ENEM 2016 (prova azul): Matemática, questões resolvidas (aula do Descomplica)",
+     "url": "https://descomplica.com.br/d/vs/aula/enem-2016-prova-azul-matematica-questoes-resolvidas/",
+     "tipo": "video"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2016/segundo-dia/o-procedimento-de-perda-rapida-de-peso-e-comum-entre-os-atletas/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2016/segundo-dia"
+  ]
+ },
+ "141": {
+  "enunciado": "Pneus têm a marcação **abc/deRfg**: abc = largura (mm); de = 100 × altura/largura; fg = diâmetro interno (polegadas). As opções: 175/65R15, 175/75R15, 175/80R15, 185/60R15 e 205/55R15. O dono quer o pneu de **menor altura**.\n\nA pergunta: qual marcação ele deve comprar?",
+  "correta": "Altura = largura × de/100:\n- 175/65: 175 · 0,65 = 113,75 mm\n- 175/75: 131,25 mm\n- 175/80: 140 mm\n- 185/60: 185 · 0,60 = **111 mm**\n- 205/55: 205 · 0,55 = 112,75 mm\n\nA menor é a do **185/60R15**. Resposta **E**.",
+  "distratores": {
+   "A": "205/55 tem a menor **razão** (55), mas a largura maior faz a altura ficar 112,75 mm, acima de 111 mm.",
+   "B": "175/65 tem a menor largura, mas altura 113,75 mm.",
+   "C": "175/75 tem altura 131,25 mm.",
+   "D": "175/80 tem a maior altura (140 mm)."
+  },
+  "dica": "\"de\" não é a altura: é uma porcentagem da largura. Calcule a altura de cada pneu.",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 141 da prova azul do 2º dia do ENEM 2016 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2016/segundo-dia/de-forma-geral-os-pneus-radiais-trazem-em-sua-lateral/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "razões e proporções",
+    "subtopico": "Razão altura/largura em pneus"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "porcentagem e juros",
+    "subtopico": "Percentual aplicado à largura"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** interpretar uma codificação e comparar grandezas.\n\n**O que facilita:** contas simples.\n\n**O que dificulta:** a armadilha A, de achar que a menor razão (55) dá a menor altura.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H17 de Matemática (analisar informações envolvendo a variação de grandezas como recurso para a construção de argumentação); dificuldade difícil (nota equivalente 848).",
+   "em_sala": "Peça que os alunos fotografem a lateral de pneus e calculem a altura de cada um.",
+   "atualidades": "Trocar a medida do pneu sem autorização pode alterar o velocímetro e é infração de trânsito.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 141 da prova azul do 2º dia do ENEM 2016 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2016/segundo-dia/de-forma-geral-os-pneus-radiais-trazem-em-sua-lateral/",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "ENEM 2016 (prova azul): Matemática, questões resolvidas (aula do Descomplica)",
+     "url": "https://descomplica.com.br/d/vs/aula/enem-2016-prova-azul-matematica-questoes-resolvidas/",
+     "tipo": "video"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2016/segundo-dia/de-forma-geral-os-pneus-radiais-trazem-em-sua-lateral/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2016/segundo-dia"
+  ]
+ },
+ "142": {
+  "enunciado": "Num bairro em grade (ruas A a F paralelas, ruas 1 a 6 perpendiculares, quarteirões quadrados iguais), só se anda na horizontal e na vertical. A família quer um imóvel **à mesma distância de percurso** do trabalho da mãe (rua 6 com E), do consultório do pai (rua 2 com E) e da escola (rua 4 com A).\n\nA pergunta: em que cruzamento deve ficar o imóvel?",
+  "correta": "A distância de percurso é o número de quarteirões andados na horizontal mais na vertical. Teste o cruzamento **4 com D**:\n- até 6/E: 2 + 1 = 3;\n- até 2/E: 2 + 1 = 3;\n- até 4/A: 0 + 3 = 3.\n\nTodas iguais a 3. Resposta **C**.\n\nConferência: o imóvel precisa estar na rua 4, a meio caminho entre as ruas 2 e 6; na rua 4, a distância até a escola (rua A) deve ser igual a 2 + distância até a rua E, e isso só ocorre na rua D.",
+  "distratores": {
+   "A": "3/C: distâncias 5, 3 e 3.",
+   "B": "4/C: distâncias 4, 4 e 2.",
+   "D": "4/E: distâncias 2, 2 e 4.",
+   "E": "5/C: distâncias 3, 5 e 3."
+  },
+  "dica": "Conte quarteirões na horizontal e na vertical (não em linha reta). Teste as alternativas.",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 142 da prova azul do 2º dia do ENEM 2016 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2016/segundo-dia/uma-familia-resolveu-comprar-um-imovel-num-bairro/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos algébricos/geométricos",
+    "topico": "plano cartesiano",
+    "subtopico": "Distância de percurso em malha quadriculada"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos geométricos",
+    "topico": "características das figuras geométricas planas e espaciais",
+    "subtopico": "Equidistância em grade"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** localizar pontos e medir distâncias numa malha.\n\n**O que facilita:** dá para testar as alternativas.\n\n**O que dificulta:** quem mede em linha reta (e não pelo percurso) se confunde.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H8 de Matemática (resolver situação-problema que envolva conhecimentos geométricos de espaço e forma); dificuldade fácil (nota equivalente 645).",
+   "em_sala": "Use o mapa do bairro da escola para propor problemas de \"ponto de encontro\" equidistante.",
+   "atualidades": "Aplicativos de transporte calculam rotas pela malha de ruas, não pela distância em linha reta.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 142 da prova azul do 2º dia do ENEM 2016 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2016/segundo-dia/uma-familia-resolveu-comprar-um-imovel-num-bairro/",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "ENEM 2016 (prova azul): Matemática, questões resolvidas (aula do Descomplica)",
+     "url": "https://descomplica.com.br/d/vs/aula/enem-2016-prova-azul-matematica-questoes-resolvidas/",
+     "tipo": "video"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2016/segundo-dia/uma-familia-resolveu-comprar-um-imovel-num-bairro/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2016/segundo-dia"
+  ]
+ },
+ "143": {
+  "enunciado": "O filho mais velho comprou o terreno da **Figura B**: um quadrilátero com dois catetos de **15 m** (ângulo reto entre eles) e, do outro lado, lados de **21 m** e **3 m** com ângulo reto entre si. O mais novo quer um terreno **retangular de mesma área**, com comprimento **7 m maior** que a largura (Figura A: lados x e x + 7).\n\nA pergunta: quais as medidas do terreno retangular?",
+  "correta": "1. A diagonal que liga os vértices dos dois lados de 15 m divide a Figura B em dois triângulos retângulos. Confira: 15² + 15² = 450 e 21² + 3² = 450, a mesma diagonal.\n2. Área = 15·15/2 + 21·3/2 = 112,5 + 31,5 = **144 m²**.\n3. Retângulo: x(x + 7) = 144 → x² + 7x − 144 = 0 → x = (−7 + 25)/2 = **9**.\n4. Lados: **9 m e 16 m** (9·16 = 144).\n\nResposta **B**.",
+  "distratores": {
+   "A": "7,5 × 14,5 = 108,75 m². Fica perto do que se obtém usando só o triângulo maior (112,5 m², que dá x ≈ 7,7), esquecendo o triângulo pequeno.",
+   "C": "9,3 × 16,3 ≈ 151,6 m²; não achamos erro natural que leve a essa área.",
+   "D": "10 × 17 = 170 m². Fica perto de calcular o triângulo pequeno sem dividir por 2 (112,5 + 63 = 175,5 m², que dá x ≈ 10,2).",
+   "E": "13,5 × 20,5 ≈ 276,8 m², muito acima da área do terreno B (que cabe num quadrado de 15 × 15 = 225 m² mais um triângulo de 31,5 m²)."
+  },
+  "dica": "Divida a Figura B em dois triângulos retângulos pela diagonal. Depois resolva x(x + 7) = área.",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 143 da prova azul do 2º dia do ENEM 2016 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2016/segundo-dia/um-senhor-pai-de-dois-filhos-deseja-comprar-dois-terrenos/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos geométricos",
+    "topico": "comprimentos, áreas e volumes",
+    "subtopico": "Área de quadrilátero dividido em triângulos retângulos"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos algébricos",
+    "topico": "equações e inequações",
+    "subtopico": "Equação do 2º grau: x(x + 7) = 144"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** calcular área de figura composta e resolver equação do 2º grau.\n\n**O que facilita:** os valores dão raiz exata (Δ = 625).\n\n**O que dificulta:** enxergar a divisão em triângulos e lembrar de dividir por 2 a área do triângulo pequeno.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H14 de Matemática (avaliar proposta de intervenção na realidade utilizando conhecimentos geométricos relacionados a grandezas e medidas); dificuldade difícil (nota equivalente 820).",
+   "em_sala": "Desenhe a Figura B em papel quadriculado e peça que os alunos confirmem a área contando quadradinhos.",
+   "atualidades": "Na compra de terrenos, a área registrada em cartório costuma vir calculada pela divisão do lote em triângulos.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 143 da prova azul do 2º dia do ENEM 2016 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2016/segundo-dia/um-senhor-pai-de-dois-filhos-deseja-comprar-dois-terrenos/",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "ENEM 2016 (prova azul): Matemática, questões resolvidas (aula do Descomplica)",
+     "url": "https://descomplica.com.br/d/vs/aula/enem-2016-prova-azul-matematica-questoes-resolvidas/",
+     "tipo": "video"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2016/segundo-dia/um-senhor-pai-de-dois-filhos-deseja-comprar-dois-terrenos/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2016/segundo-dia"
+  ]
+ },
+ "144": {
+  "enunciado": "Lucros (em milhões de reais) de 7 meses: I = 37, II = 33, III = 35, IV = 22, V = 30, VI = 35, VII = 25. A empresa vai repetir a compra de matéria-prima do mês cujo lucro **mais se aproximou da média**.\n\nA pergunta: qual mês?",
+  "correta": "Média = (37 + 33 + 35 + 22 + 30 + 35 + 25) ÷ 7 = 217 ÷ 7 = **31**.\nO lucro mais próximo de 31 é **30**, do mês **V** (diferença 1; o mês II, com 33, fica a 2).\n\nResposta **D**.",
+  "distratores": {
+   "A": "O mês I tem o maior lucro (37), a 6 da média.",
+   "B": "O mês II (33) tem a mediana dos lucros e está a 2 da média; o mês V está mais perto.",
+   "C": "O mês IV tem o menor lucro (22).",
+   "E": "O mês VII (25) está a 6 da média."
+  },
+  "dica": "Calcule a média e compare a distância de cada lucro até ela.",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 144 da prova azul do 2º dia do ENEM 2016 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2016/segundo-dia/preocupada-com-seus-resultados-uma-empresa-fez-um-balanco-dos-lucros-obtidos-nos-ultimos-sete-meses/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos de estatística e probabilidade",
+    "topico": "medidas de tendência central (médias, moda e mediana)",
+    "subtopico": "Média aritmética e valor mais próximo"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos de estatística e probabilidade",
+    "topico": "representação e análise de dados",
+    "subtopico": "Leitura de tabela de lucros"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** calcular a média e compará-la com os dados.\n\n**O que facilita:** média inteira.\n\n**O que dificulta:** confundir média com mediana (33, mês II).\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H29 de Matemática (utilizar conhecimentos de estatística e probabilidade como recurso para a construção de argumentação); dificuldade fácil (nota equivalente 600).",
+   "em_sala": "Peça que a turma calcule média e mediana das próprias notas e discuta quando cada uma representa melhor o grupo.",
+   "atualidades": "Empresas usam médias móveis de vendas e lucros para planejar compras e estoques.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 144 da prova azul do 2º dia do ENEM 2016 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2016/segundo-dia/preocupada-com-seus-resultados-uma-empresa-fez-um-balanco-dos-lucros-obtidos-nos-ultimos-sete-meses/",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "ENEM 2016 (prova azul): Matemática, questões resolvidas (aula do Descomplica)",
+     "url": "https://descomplica.com.br/d/vs/aula/enem-2016-prova-azul-matematica-questoes-resolvidas/",
+     "tipo": "video"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2016/segundo-dia/preocupada-com-seus-resultados-uma-empresa-fez-um-balanco-dos-lucros-obtidos-nos-ultimos-sete-meses/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2016/segundo-dia"
+  ]
+ },
+ "145": {
+  "enunciado": "A Lei 8.213/91 obriga empresas com mais de 1 000 empregados a ter **5%** dos cargos com pessoas reabilitadas ou com deficiência. A empresa tem **1 200** funcionários, **10** deles com esse perfil, e vai contratar **apenas** pessoas desse perfil.\n\nA pergunta: qual o número mínimo de contratações?",
+  "correta": "Cada contratação aumenta também o total de funcionários. Com x contratados:\n(10 + x) ≥ 0,05 · (1 200 + x)\n10 + x ≥ 60 + 0,05x\n0,95x ≥ 50\nx ≥ 52,6 → **x = 53**.\n\nConferência: com 53, são 63 de 1 253 = 5,03% (com 52, seriam 62 de 1 252 = 4,95%). Resposta **E**.",
+  "distratores": {
+   "A": "74 dá 84 de 1 274 ≈ 6,6%: muito acima do mínimo. Não achamos erro natural que leve exatamente a 74.",
+   "B": "70 soma os 10 que já existem aos 60 (5% de 1 200), em vez de descontá-los.",
+   "C": "64 dá 74 de 1 264 ≈ 5,9%, acima do mínimo; corresponde a arredondar 5% de 1 270 (63,5), conta que não faz parte do raciocínio correto.",
+   "D": "60 é 5% de 1 200: esquece os 10 que já existem e que o total cresce com as contratações."
+  },
+  "dica": "Monte a desigualdade com o total **depois** das contratações: (10 + x)/(1 200 + x) ≥ 5%.",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 145 da prova azul do 2º dia do ENEM 2016 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2016/segundo-dia/o-setor-de-recursos-humanos-de-uma-empresa-pretende-fazer-contratacoes/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "porcentagem e juros",
+    "subtopico": "Cota de 5% com total que aumenta"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos algébricos",
+    "topico": "equações e inequações",
+    "subtopico": "Inequação do 1º grau"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** modelar uma porcentagem em que o total também muda.\n\n**O que facilita:** a lei vem no enunciado.\n\n**O que dificulta:** perceber que contratar aumenta o total; a conta \"60 − 10 = 50\" não está nas alternativas, mas 60 (D) atrai quem esquece os 10 já contratados.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H23 de Matemática (avaliar propostas de intervenção na realidade utilizando conhecimentos algébricos); dificuldade mediana (nota equivalente 774).",
+   "em_sala": "Pesquise com a turma empresas da cidade e discuta como a Lei de Cotas para pessoas com deficiência é cumprida.",
+   "atualidades": "A Lei 8.213/91 (Lei de Cotas) completou mais de 30 anos e ainda tem cumprimento parcial no Brasil, segundo fiscalizações do trabalho.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 145 da prova azul do 2º dia do ENEM 2016 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2016/segundo-dia/o-setor-de-recursos-humanos-de-uma-empresa-pretende-fazer-contratacoes/",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "ENEM 2016 (prova azul): Matemática, questões resolvidas (aula do Descomplica)",
+     "url": "https://descomplica.com.br/d/vs/aula/enem-2016-prova-azul-matematica-questoes-resolvidas/",
+     "tipo": "video"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2016/segundo-dia/o-setor-de-recursos-humanos-de-uma-empresa-pretende-fazer-contratacoes/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2016/segundo-dia"
+  ]
  }
 }
