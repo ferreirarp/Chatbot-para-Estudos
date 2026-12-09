@@ -284,5 +284,190 @@
     },
     "atualizado": "2026-12-09",
     "nota": "Vírgula após a fórmula I(x) = κ ⋅ sen(x) tinha ido para o início da linha seguinte."
+  },
+  "2017-regular-D2-CD7-Q145": {
+    "campos": {
+      "blocos": [
+        {
+          "tipo": "texto",
+          "texto": "Um instituto de pesquisas eleitorais recebe uma\nencomenda na qual a margem de erro deverá ser de, no\nmáximo, 2 pontos percentuais (0,02).\n\nO instituto tem 5 pesquisas recentes, P1 a P5, sobre\no tema objeto da encomenda e irá usar a que tiver o erro\nmenor que o pedido.\n\nOs dados sobre as pesquisas são os seguintes:"
+        },
+        {
+          "tipo": "figura",
+          "imagem": "data/enem/2017/img/blocos/regular_D2_CD7_Q145_f1_ed.png",
+          "motivo": "figura"
+        },
+        {
+          "tipo": "texto",
+          "texto": "O erro e pode ser expresso por\n|e| < 1,96 · σ/√N\nem que σ é um parâmetro e N é o número de pessoas\nentrevistadas pela pesquisa.\nQual pesquisa deverá ser utilizada?"
+        }
+      ],
+      "enunciado": "Um instituto de pesquisas eleitorais recebe uma\nencomenda na qual a margem de erro deverá ser de, no\nmáximo, 2 pontos percentuais (0,02).\n\nO instituto tem 5 pesquisas recentes, P1 a P5, sobre\no tema objeto da encomenda e irá usar a que tiver o erro\nmenor que o pedido.\n\nOs dados sobre as pesquisas são os seguintes:\nO erro e pode ser expresso por\n|e| < 1,96 · σ/√N\nem que σ é um parâmetro e N é o número de pessoas\nentrevistadas pela pesquisa.\nQual pesquisa deverá ser utilizada?",
+      "revisar": []
+    },
+    "atualizado": "2026-12-09",
+    "nota": "A frase \"O erro e pode ser expresso por\" e a fórmula |e| < 1,96 σ/√N estavam dentro da figura da tabela; tabela recortada sozinha e a frase/fórmula transcritas."
+  },
+  "2017-regular-D2-CD7-Q153": {
+    "campos": {
+      "blocos": [
+        {
+          "tipo": "texto",
+          "texto": "A manchete demonstra que o transporte de grandes\ncargas representa cada vez mais preocupação quando\nfeito em vias urbanas.\n\nCaminhão entala em viaduto no Centro\n\nUm caminhão de grande porte entalou embaixo do\nviaduto no cruzamento das avenidas Borges de Medeiros\ne Loureiro da Silva no sentido Centro-Bairro, próximo à\nPonte de Pedra, na capital. Esse veículo vinha de São\nPaulo para Porto Alegre e transportava três grandes\ntubos, conforme ilustrado na foto."
+        },
+        {
+          "tipo": "figura",
+          "imagem": "data/enem/2017/img/blocos/regular_D2_CD7_Q153_f1.png",
+          "motivo": "figura"
+        },
+        {
+          "tipo": "texto",
+          "texto": "Disponível em: www.caminhoes-e-carretas.com. Acesso em: 21 maio 2012 (adaptado).\nConsidere que o raio externo de cada cano da imagem\nseja 0,60 m e que eles estejam em cima de uma carroceria\ncuja parte superior está a 1,30 m do solo. O desenho\nrepresenta a vista traseira do empilhamento dos canos."
+        },
+        {
+          "tipo": "figura",
+          "imagem": "data/enem/2017/img/blocos/regular_D2_CD7_Q153_f2.png",
+          "motivo": "figura"
+        },
+        {
+          "tipo": "texto",
+          "texto": "A margem de segurança recomendada para que\num veículo passe sob um viaduto é que a altura total do\nveículo com a carga seja, no mínimo, 0,50 m menor do\nque a altura do vão do viaduto.\nConsidere 1,7 como aproximação para √3.\nQual deveria ser a altura mínima do viaduto, em metro,\npara que esse caminhão pudesse passar com segurança\nsob seu vão?"
+        }
+      ],
+      "enunciado": "A manchete demonstra que o transporte de grandes\ncargas representa cada vez mais preocupação quando\nfeito em vias urbanas.\n\nCaminhão entala em viaduto no Centro\n\nUm caminhão de grande porte entalou embaixo do\nviaduto no cruzamento das avenidas Borges de Medeiros\ne Loureiro da Silva no sentido Centro-Bairro, próximo à\nPonte de Pedra, na capital. Esse veículo vinha de São\nPaulo para Porto Alegre e transportava três grandes\ntubos, conforme ilustrado na foto.\nDisponível em: www.caminhoes-e-carretas.com. Acesso em: 21 maio 2012 (adaptado).\nConsidere que o raio externo de cada cano da imagem\nseja 0,60 m e que eles estejam em cima de uma carroceria\ncuja parte superior está a 1,30 m do solo. O desenho\nrepresenta a vista traseira do empilhamento dos canos.\nA margem de segurança recomendada para que\num veículo passe sob um viaduto é que a altura total do\nveículo com a carga seja, no mínimo, 0,50 m menor do\nque a altura do vão do viaduto.\nConsidere 1,7 como aproximação para √3.\nQual deveria ser a altura mínima do viaduto, em metro,\npara que esse caminhão pudesse passar com segurança\nsob seu vão?",
+      "revisar": []
+    },
+    "atualizado": "2026-12-09",
+    "nota": "Linha \"Considere 1,7 como aproximação para √3.\" estava recortada como figura; transcrita como texto."
+  },
+  "2017-regular-D2-CD7-Q156": {
+    "campos": {
+      "blocos": [
+        {
+          "tipo": "texto",
+          "texto": "Uma desenhista projetista deverá desenhar uma\ntampa de panela em forma circular. Para realizar esse\ndesenho, ela dispõe, no momento, de apenas um\ncompasso, cujo comprimento das hastes é de 10 cm, um\ntransferidor e uma folha de papel com um plano cartesiano.\nPara esboçar o desenho dessa tampa, ela afastou as\nhastes do compasso de forma que o ângulo formado por\nelas fosse de 120°. A ponta seca está representada pelo\nponto C, a ponta do grafite está representada pelo ponto\nB e a cabeça do compasso está representada pelo ponto\nA conforme a figura."
+        },
+        {
+          "tipo": "figura",
+          "imagem": "data/enem/2017/img/blocos/regular_D2_CD7_Q156_f1.png",
+          "motivo": "figura"
+        },
+        {
+          "tipo": "texto",
+          "texto": "Após concluir o desenho, ela o encaminha para o\nsetor de produção. Ao receber o desenho com a indicação\ndo raio da tampa, verificará em qual intervalo este se\nencontra e decidirá o tipo de material a ser utilizado na\nsua fabricação, de acordo com os dados."
+        },
+        {
+          "tipo": "figura",
+          "imagem": "data/enem/2017/img/blocos/regular_D2_CD7_Q156_f2_ed.png",
+          "motivo": "figura"
+        },
+        {
+          "tipo": "texto",
+          "texto": "Considere 1,7 como aproximação para √3.\nO tipo de material a ser utilizado pelo setor de\nprodução será"
+        }
+      ],
+      "enunciado": "Uma desenhista projetista deverá desenhar uma\ntampa de panela em forma circular. Para realizar esse\ndesenho, ela dispõe, no momento, de apenas um\ncompasso, cujo comprimento das hastes é de 10 cm, um\ntransferidor e uma folha de papel com um plano cartesiano.\nPara esboçar o desenho dessa tampa, ela afastou as\nhastes do compasso de forma que o ângulo formado por\nelas fosse de 120°. A ponta seca está representada pelo\nponto C, a ponta do grafite está representada pelo ponto\nB e a cabeça do compasso está representada pelo ponto\nA conforme a figura.\nApós concluir o desenho, ela o encaminha para o\nsetor de produção. Ao receber o desenho com a indicação\ndo raio da tampa, verificará em qual intervalo este se\nencontra e decidirá o tipo de material a ser utilizado na\nsua fabricação, de acordo com os dados.\nConsidere 1,7 como aproximação para √3.\nO tipo de material a ser utilizado pelo setor de\nprodução será",
+      "revisar": []
+    },
+    "atualizado": "2026-12-09",
+    "nota": "Frase \"Considere 1,7 como aproximação para √3.\" estava dentro da figura da tabela; tabela recortada sozinha e frase transcrita."
+  },
+  "2017-regular-D2-CD7-Q167": {
+    "campos": {
+      "blocos": [
+        {
+          "tipo": "texto",
+          "texto": "Para decorar uma mesa de festa infantil, um chefe de\ncozinha usará um melão esférico com diâmetro medindo\n10 cm, o qual servirá de suporte para espetar diversos\ndoces. Ele irá retirar uma calota esférica do melão,\nconforme ilustra a figura, e, para garantir a estabilidade\ndeste suporte, dificultando que o melão role sobre a\nmesa, o chefe fará o corte de modo que o raio r da seção\ncircular de corte seja de pelo menos 3 cm. Por outro lado,\no chefe desejará dispor da maior área possível da região\nem que serão afixados os doces."
+        },
+        {
+          "tipo": "figura",
+          "imagem": "data/enem/2017/img/blocos/regular_D2_CD7_Q167_f1.png",
+          "motivo": "figura"
+        },
+        {
+          "tipo": "texto",
+          "texto": "Para atingir todos os seus objetivos, o chefe deverá cortar\na calota do melão numa altura h, em centímetro, igual a"
+        }
+      ],
+      "enunciado": "Para decorar uma mesa de festa infantil, um chefe de\ncozinha usará um melão esférico com diâmetro medindo\n10 cm, o qual servirá de suporte para espetar diversos\ndoces. Ele irá retirar uma calota esférica do melão,\nconforme ilustra a figura, e, para garantir a estabilidade\ndeste suporte, dificultando que o melão role sobre a\nmesa, o chefe fará o corte de modo que o raio r da seção\ncircular de corte seja de pelo menos 3 cm. Por outro lado,\no chefe desejará dispor da maior área possível da região\nem que serão afixados os doces.\nPara atingir todos os seus objetivos, o chefe deverá cortar\na calota do melão numa altura h, em centímetro, igual a",
+      "revisar": []
+    },
+    "atualizado": "2026-12-09",
+    "nota": "Seta de vetor espúria (U+20D7) em \"todos os⃗ seus\" no comando."
+  },
+  "2017-regular-D2-CD7-Q172": {
+    "campos": {
+      "blocos": [
+        {
+          "tipo": "texto",
+          "texto": "Dois reservatórios A e B são alimentados por bombas distintas por um período de 20 horas. A quantidade de água\ncontida em cada reservatório nesse período pode ser visualizada na figura."
+        },
+        {
+          "tipo": "figura",
+          "imagem": "data/enem/2017/img/blocos/regular_D2_CD7_Q172_f1_ed.png",
+          "motivo": "figura"
+        },
+        {
+          "tipo": "texto",
+          "texto": "O número de horas em que os dois reservatórios contêm a mesma quantidade de água é"
+        }
+      ],
+      "enunciado": "Dois reservatórios A e B são alimentados por bombas distintas por um período de 20 horas. A quantidade de água\ncontida em cada reservatório nesse período pode ser visualizada na figura.\nO número de horas em que os dois reservatórios contêm a mesma quantidade de água é",
+      "revisar": []
+    },
+    "atualizado": "2026-12-09",
+    "nota": "Eixo do tempo (valores 0 a 20 e \"Tempo (h)\") ficou fora da figura, solto no texto; gráfico recortado de novo com o eixo."
+  },
+  "2017-regular-D2-CD7-Q174": {
+    "campos": {
+      "blocos": [
+        {
+          "tipo": "texto",
+          "texto": "O gráfico apresenta a taxa de desemprego (em %)\npara o período de março de 2008 a abril de 2009,\nobtida com base nos dados observados nas regiões\nmetropolitanas de Recife, Salvador, Belo Horizonte,\nRio de Janeiro, São Paulo e Porto Alegre."
+        },
+        {
+          "tipo": "figura",
+          "imagem": "data/enem/2017/img/blocos/regular_D2_CD7_Q174_f1_ed.png",
+          "motivo": "figura"
+        },
+        {
+          "tipo": "texto",
+          "texto": "IBGE. Pesquisa mensal de emprego. Disponível em: www.ibge.gov.br.\nAcesso em: 30 jul. 2012 (adaptado).\nA mediana dessa taxa de desemprego, no período de\nmarço de 2008 a abril de 2009, foi de"
+        }
+      ],
+      "enunciado": "O gráfico apresenta a taxa de desemprego (em %)\npara o período de março de 2008 a abril de 2009,\nobtida com base nos dados observados nas regiões\nmetropolitanas de Recife, Salvador, Belo Horizonte,\nRio de Janeiro, São Paulo e Porto Alegre.\nIBGE. Pesquisa mensal de emprego. Disponível em: www.ibge.gov.br.\nAcesso em: 30 jul. 2012 (adaptado).\nA mediana dessa taxa de desemprego, no período de\nmarço de 2008 a abril de 2009, foi de",
+      "revisar": []
+    },
+    "atualizado": "2026-12-09",
+    "nota": "Gráfico estava partido em duas figuras (curva e eixo dos meses, com o eixo cortado); recortado inteiro numa figura só."
+  },
+  "2017-regular-D2-CD7-Q175": {
+    "campos": {
+      "alternativas": {
+        "A": "(10 × 2)/3¹⁰",
+        "B": "(10 × 2⁹)/3¹⁰",
+        "C": "2¹⁰/3¹⁰⁰",
+        "D": "2⁹⁰/3¹⁰⁰",
+        "E": "2/3¹⁰"
+      },
+      "alternativas_imagem": {},
+      "revisar": []
+    },
+    "atualizado": "2026-12-09",
+    "nota": "Alternativas B, C e D (frações com expoentes) estavam só como imagem, enquanto A e E eram texto; transcritas como texto para ficarem uniformes."
+  },
+  "2017-regular-D1-CD1-Q005-espanhol": {
+    "campos": {
+      "alternativas": {
+        "A": "os catequizadores espanhóis avalizam os saberes produzidos pelas comunidades indígenas hispano-americanas.",
+        "B": "os indígenas da comunidade maia mostram-se perplexos diante da superioridade do conhecimento aristotélico do frei espanhol.",
+        "C": "o catequizador espanhol Arrazola apresenta-se adaptado às culturas autóctones, ao promover a interlocução entre os conhecimentos aristotélico e indígena.",
+        "D": "o episódio representa, de forma neutra, o significado do conhecimento ancestral indígena, quando comparado ao conhecimento ocidental.",
+        "E": "os conhecimentos acadêmicos de Arrazola são insuficientes para salvá-lo da morte, ante a sabedoria astronômica da cultura maia."
+      },
+      "revisar": []
+    },
+    "atualizado": "2026-12-09",
+    "nota": "Espaço espúrio em \"hispano- americanas\" (hífen no fim da linha do PDF)."
   }
 }
