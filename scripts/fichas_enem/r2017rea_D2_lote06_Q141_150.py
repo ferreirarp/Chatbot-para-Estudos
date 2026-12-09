@@ -128,9 +128,9 @@ F = {
          "C": "1/40 seria um sorteio direto entre todos os alunos; aqui o sorteio é em duas etapas e as salas têm tamanhos diferentes.",
          "E": "7/18 = 1/3 + 1/18: somou as probabilidades em vez de multiplicar (conferido)."},
         "São duas etapas que precisam acontecer juntas. O que se faz com as probabilidades: soma ou multiplica?",
-        [rec("des146", "correta", "Descomplica")],
+        [],  # a página do Descomplica pode marcar outra letra (ver análise): fica só para o professor
         [cl(MAT, "Conhecimentos de estatística e probabilidade", "noções de probabilidade", "Probabilidade de eventos sucessivos (princípio multiplicativo)")],
-        "**Objetivo:** calcular probabilidade em sorteio de duas etapas.\n\n**O que facilita:** as probabilidades de cada etapa são diretas.\n\n**O que dificulta:** a frase \"sabendo que ela está na sala C\" pode fazer o aluno achar que a sala já foi sorteada (1/18, B).\n\n" + sem("multiplicação das etapas e frequência esperada em 54 sorteios", "D") + inep(146),
+        "**Objetivo:** calcular probabilidade em sorteio de duas etapas.\n\n**O que facilita:** as probabilidades de cada etapa são diretas.\n\n**O que dificulta:** a frase \"sabendo que ela está na sala C\" pode fazer o aluno achar que a sala já foi sorteada (1/18, B).\n\n" + ("**Resolução publicada:** a página do Descomplica (nos recursos do professor) faz a conta 1/3 × 1/18 = 1/54, mas, pelo resumo da busca, o texto indica \"Opção C\"; a página não foi aberta para conferir. Resolvi por dois caminhos (multiplicação das etapas e frequência esperada em 54 sorteios), e ambos levam a D, igual ao gabarito oficial.\n\n") + inep(146),
         "Mostre que, nesse sorteio em duas etapas, um aluno da sala A tem chance 1/30, maior que a da aluna da sala C: o método não é justo. Peça que os alunos proponham um sorteio justo.",
         "Sorteios em etapas aparecem em loterias e programas públicos (como o Minha Casa, Minha Vida); entender as chances de cada etapa ajuda a avaliar se um sorteio é justo.",
         recp("des146"),
