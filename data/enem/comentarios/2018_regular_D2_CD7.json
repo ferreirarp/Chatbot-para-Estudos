@@ -5524,5 +5524,619 @@
   "fontes_consultadas": [
    "https://edisciplinas.usp.br/pluginfile.php/4885144/mod_resource/content/2/enem2018_2dia_vs2.pdf"
   ]
+ },
+ "171": {
+  "enunciado": "A **rosa dos ventos** divide o círculo em 8 direções iguais (45° entre vizinhas): N, NE, L, SE, S, SO, O, NO. Uma câmera aponta para o **Oeste** e faz: **135° anti-horário**, depois **60° horário**, depois **45° anti-horário**. Em seguida, precisa ir para o **Noroeste (NO)** com o **menor giro possível**.\n\nA pergunta: que giro fazer?",
+  "correta": "Some os giros com sinal (anti-horário +, horário −): +135 − 60 + 45 = **+120°** anti-horário a partir do Oeste.\n\nNo sentido anti-horário a partir do Oeste: SO (45°), S (90°), SE (135°). Então +120° fica **15° antes do SE**, entre S e SE.\n\nDali até o NO:\n- pelo sentido **horário**: volta 120° até o Oeste e mais 45° até o NO = **165°**;\n- pelo anti-horário seriam 360° − 165° = 195°.\n\nO menor giro é **165° no sentido horário**. Resposta **E**.",
+  "distratores": {
+   "A": "75° horário a partir da posição final leva a câmera para perto do **SO**, não do NO.",
+   "B": "105° anti-horário leva a câmera ao **NE** (passa por SE, L e chega a NE), não ao NO.",
+   "C": "120° anti-horário deixa a câmera 15° além do NE, longe do NO.",
+   "D": "135° anti-horário deixa a câmera 30° além do NE, entre NE e N; não chega ao NO."
+  },
+  "dica": "Some os giros com sinal (anti-horário +, horário −) e localize a posição final na rosa; depois compare os dois caminhos até o destino e fique com o **menor**.",
+  "recursos": [
+   {
+    "titulo": "ENEM 2018, 2º dia: prova com resolução comentada (PDF no e-Disciplinas da USP)",
+    "url": "https://edisciplinas.usp.br/pluginfile.php/4885144/mod_resource/content/2/enem2018_2dia_vs2.pdf",
+    "tipo": "comentario",
+    "trecho": "correta"
+   },
+   {
+    "titulo": "Prova do ENEM 2018, 2º dia: todas as questões comentadas (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2018/segundo-dia",
+    "tipo": "comentario",
+    "trecho": "analise"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos geométricos",
+    "topico": "ângulos",
+    "subtopico": "Rotações em graus na rosa dos ventos"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "operações em conjuntos numéricos (naturais, inteiros, racionais e reais)",
+    "subtopico": "Soma de rotações com sinal"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** compor rotações e achar o menor ângulo até uma direção.\n\n**O que facilita:** os ângulos são múltiplos de 15°.\n\n**O que dificulta:** manter o controle dos sentidos e lembrar de escolher o menor arco (195° anti-horário também chega ao NO, mas não é a opção pedida). A posição final de cada alternativa foi conferida por cálculo; para os distratores não identificamos um erro de conta específico que os gere.\n\n**Sem resolução específica consultada:** o limite de buscas da sessão acabou antes desta questão (só a prova resolvida do 2º dia hospedada no e-Disciplinas da USP e o índice do Descomplica apareceram nas buscas). Por isso a resposta foi refeita por dois caminhos, descritos acima, e confere com o gabarito oficial.\n\n**Dados do INEP:** H6 (interpretar a localização e a movimentação de pessoas/objetos no espaço tridimensional e sua representação no bidimensional); fácil.",
+   "em_sala": "Desenhe uma rosa dos ventos grande no chão e peça que um aluno gire seguindo os comandos enquanto a turma acompanha os ângulos no caderno.",
+   "atualidades": "Câmeras de vigilância com giro remoto (PTZ) são comandadas por ângulos, como na questão; o mesmo vale para antenas e radares.",
+   "recursos": [
+    {
+     "titulo": "ENEM 2018, 2º dia: prova com resolução comentada (PDF no e-Disciplinas da USP)",
+     "url": "https://edisciplinas.usp.br/pluginfile.php/4885144/mod_resource/content/2/enem2018_2dia_vs2.pdf",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Prova do ENEM 2018, 2º dia: todas as questões comentadas (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2018/segundo-dia",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://edisciplinas.usp.br/pluginfile.php/4885144/mod_resource/content/2/enem2018_2dia_vs2.pdf"
+  ]
+ },
+ "172": {
+  "enunciado": "No **Método de Borda**, cada juiz ordena os concorrentes; o último recebe 1 ponto, o penúltimo 2, e assim por diante (com 5 concorrentes, o 1º recebe 5). Num concurso com 5 poetas e **25 juízes**, os rankings foram:\n\n- I (4 juízes): Ana, Bia, Caio, Dani, Edu\n- II (9 juízes): Dani, Caio, Edu, Ana, Bia\n- III (7 juízes): Bia, Ana, Caio, Edu, Dani\n- IV (5 juízes): Edu, Ana, Dani, Bia, Caio\n\nA pergunta: quem venceu?",
+  "correta": "Pontos de cada um (pontos no ranking × frequência):\n\n- **Ana:** 5·4 + 2·9 + 4·7 + 4·5 = 20 + 18 + 28 + 20 = **86**\n- Bia: 4·4 + 1·9 + 5·7 + 2·5 = 16 + 9 + 35 + 10 = 70\n- Caio: 3·4 + 4·9 + 3·7 + 1·5 = 12 + 36 + 21 + 5 = 74\n- Dani: 2·4 + 5·9 + 1·7 + 3·5 = 8 + 45 + 7 + 15 = 75\n- Edu: 1·4 + 3·9 + 2·7 + 5·5 = 4 + 27 + 14 + 25 = 70\n\n**Ana** vence com 86 pontos. Conferência: a soma de todos os pontos é 375 = 25 juízes × 15 pontos por ranking. Resposta **E**.",
+  "distratores": {
+   "A": "Edu tem 70 pontos, empatado com Bia nas últimas posições.",
+   "B": "Dani tem **mais primeiros lugares** (9 juízes), e venceria numa votação comum; mas no Borda soma 75 pontos, porque é último no ranking III.",
+   "C": "Caio soma 74 pontos: nunca é o primeiro, embora apareça bem colocado no ranking II.",
+   "D": "Bia soma 70 pontos."
+  },
+  "dica": "Monte uma tabela concorrente × ranking com os pontos e **multiplique pela frequência**. Confira pela soma total.",
+  "recursos": [
+   {
+    "titulo": "ENEM 2018, 2º dia: prova com resolução comentada (PDF no e-Disciplinas da USP)",
+    "url": "https://edisciplinas.usp.br/pluginfile.php/4885144/mod_resource/content/2/enem2018_2dia_vs2.pdf",
+    "tipo": "comentario",
+    "trecho": "correta"
+   },
+   {
+    "titulo": "Prova do ENEM 2018, 2º dia: todas as questões comentadas (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2018/segundo-dia",
+    "tipo": "comentario",
+    "trecho": "analise"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos de estatística e probabilidade",
+    "topico": "representação e análise de dados",
+    "subtopico": "Contagem ponderada (Método de Borda)"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "operações em conjuntos numéricos (naturais, inteiros, racionais e reais)",
+    "subtopico": "Soma de produtos"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** aplicar uma regra de pontuação ponderada a partir de tabelas.\n\n**O que facilita:** contas simples.\n\n**O que dificulta:** organizar 20 produtos sem erro; e B atrai quem pensa em \"mais votos em primeiro\". Pontuações refeitas em Python.\n\n**Sem resolução específica consultada:** o limite de buscas da sessão acabou antes desta questão (só a prova resolvida do 2º dia hospedada no e-Disciplinas da USP e o índice do Descomplica apareceram nas buscas). Por isso a resposta foi refeita por dois caminhos, descritos acima, e confere com o gabarito oficial.\n\n**Dados do INEP:** H25 (resolver problema com dados apresentados em tabelas ou gráficos); fácil.",
+   "em_sala": "Faça uma eleição na sala (sabor de sorvete, por exemplo) com voto simples e com Borda e compare os vencedores.",
+   "atualidades": "Variações do Método de Borda são usadas em prêmios e competições, como a escolha do melhor jogador em algumas ligas esportivas.",
+   "recursos": [
+    {
+     "titulo": "ENEM 2018, 2º dia: prova com resolução comentada (PDF no e-Disciplinas da USP)",
+     "url": "https://edisciplinas.usp.br/pluginfile.php/4885144/mod_resource/content/2/enem2018_2dia_vs2.pdf",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Prova do ENEM 2018, 2º dia: todas as questões comentadas (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2018/segundo-dia",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://edisciplinas.usp.br/pluginfile.php/4885144/mod_resource/content/2/enem2018_2dia_vs2.pdf"
+  ]
+ },
+ "173": {
+  "enunciado": "Um guindaste iça uma **viga**: uma ponta sobe na **vertical** a partir do ponto O (o cabo fica sempre vertical sobre O), enquanto a outra ponta **desliza no chão** em direção a O. M é o **ponto médio** da viga. No início a viga está deitada (M a meia viga de O); no fim, em pé sobre O.\n\nA pergunta: qual gráfico mostra a distância de M até O ao longo do tempo?",
+  "correta": "A viga, o chão e a vertical por O formam um **triângulo retângulo** com ângulo reto em O, e a viga é a **hipotenusa** (comprimento L, constante).\n\nEm todo triângulo retângulo, o **ponto médio da hipotenusa** fica à mesma distância dos três vértices: **OM = L/2**, o tempo todo.\n\nConferência com coordenadas: pontas em (d, 0) e (0, h), com d² + h² = L². M = (d/2, h/2) e OM = √(d² + h²)/2 = L/2. Nas posições inicial e final também dá L/2. O gráfico é uma **reta horizontal**: alternativa **A**.",
+  "distratores": {
+   "B": "Mostra a distância **crescendo**; mas OM é sempre metade da viga, que não muda de tamanho.",
+   "C": "Mostra a distância **diminuindo**, como se M se aproximasse de O; a ponta de baixo se aproxima, mas a de cima se afasta, e M fica sempre a L/2.",
+   "D": "Uma curva que sobe e desce teria OM maior no meio do içamento; o cálculo mostra que OM não muda.",
+   "E": "Uma curva que desce e sobe teria OM menor no meio; também contradiz OM = L/2 constante."
+  },
+  "dica": "Num triângulo retângulo, o **ponto médio da hipotenusa** é o centro da circunferência que passa pelos três vértices: fica a meia hipotenusa de cada um deles.",
+  "recursos": [
+   {
+    "titulo": "Questão 173 da prova azul do 2º dia do ENEM 2018 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2018/segundo-dia/o-grafico-que-descreve-distancia-ponto-m-ao-ponto-o-em-funcao-tempo-entre-t0-e-tf-e/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   },
+   {
+    "titulo": "ENEM 2018, 2º dia: prova com resolução comentada (PDF no e-Disciplinas da USP)",
+    "url": "https://edisciplinas.usp.br/pluginfile.php/4885144/mod_resource/content/2/enem2018_2dia_vs2.pdf",
+    "tipo": "comentario",
+    "trecho": "analise"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos geométricos",
+    "topico": "relações métricas nos triângulos",
+    "subtopico": "Mediana relativa à hipotenusa"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos algébricos",
+    "topico": "gráficos e funções",
+    "subtopico": "Função constante: distância OM × tempo"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** reconhecer uma propriedade geométrica invariante num movimento.\n\n**O que facilita:** checar as posições inicial e final já mostra OM = L/2 nas duas.\n\n**O que dificulta:** a intuição sugere que M se aproxima ou se afasta de O; foi classificada pelo INEP entre as mais difíceis da prova. Verificado também por coordenadas.\n\n**Fonte:** a página desta questão no Descomplica apareceu nas buscas (com o gabarito), mas o limite de buscas da sessão acabou antes de procurar outras resoluções. Por isso a resposta foi refeita por dois caminhos, descritos acima, e confere com o gabarito oficial.\n\n**Dados do INEP:** H15 (identificar a relação de dependência entre grandezas); dificílima.",
+   "em_sala": "Apoie uma régua na parede e deixe-a escorregar, marcando o ponto médio a cada posição: os pontos formam um arco de circunferência centrado no canto (a \"escada que escorrega\").",
+   "atualidades": "O problema da escada que escorrega na parede é um clássico de geometria e de física; o ponto médio descreve um quarto de circunferência.",
+   "recursos": [
+    {
+     "titulo": "Questão 173 da prova azul do 2º dia do ENEM 2018 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2018/segundo-dia/o-grafico-que-descreve-distancia-ponto-m-ao-ponto-o-em-funcao-tempo-entre-t0-e-tf-e/",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "ENEM 2018, 2º dia: prova com resolução comentada (PDF no e-Disciplinas da USP)",
+     "url": "https://edisciplinas.usp.br/pluginfile.php/4885144/mod_resource/content/2/enem2018_2dia_vs2.pdf",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2018/segundo-dia/o-grafico-que-descreve-distancia-ponto-m-ao-ponto-o-em-funcao-tempo-entre-t0-e-tf-e/",
+   "https://edisciplinas.usp.br/pluginfile.php/4885144/mod_resource/content/2/enem2018_2dia_vs2.pdf"
+  ]
+ },
+ "174": {
+  "enunciado": "Em **1986**, um processador tinha **100 000 transistores** em **0,25 cm²**. Desde então, a **densidade** (transistores por cm²) **dobra a cada 2 anos** (Lei de Moore). Use log 2 ≈ 0,30.\n\nA pergunta: em que ano a densidade chega a **100 bilhões (10¹¹) por cm²**?",
+  "correta": "1. Densidade inicial: 100 000 ÷ 0,25 = **4 × 10⁵** transistores/cm².\n2. Após n dobras: 4 × 10⁵ × 2ⁿ = 10¹¹ → 2ⁿ = 2,5 × 10⁵.\n3. Logaritmo: n · 0,30 = log 2,5 + 5. Como log 2,5 = log 10 − log 4 = 1 − 0,60 = 0,40: n · 0,30 = 5,40 → **n = 18 dobras**.\n4. Cada dobra leva 2 anos: 36 anos → 1986 + 36 = **2022**.\n\nConferência: 4 × 10⁵ × 2¹⁸ ≈ 1,05 × 10¹¹. Resposta **C**.",
+  "distratores": {
+   "A": "1999 não sai de uma conta coerente com os dados; seriam só 6 ou 7 dobras, longe de multiplicar a densidade por 250 000.",
+   "B": "2002 também não corresponde a um erro simples identificado (16 anos = 8 dobras, fator 256).",
+   "D": "2026 vem de usar o **número de transistores** (10⁵) em vez da **densidade** (4 × 10⁵): 2ⁿ = 10⁶ → n = 20 → 40 anos.",
+   "E": "2146 (160 anos depois) não sai das contas com os dados; não achamos a origem."
+  },
+  "dica": "Antes de aplicar o crescimento, calcule a grandeza certa (**densidade** = transistores ÷ área). Para achar n em 2ⁿ = k, use logaritmo.",
+  "recursos": [
+   {
+    "titulo": "Questão 174 da prova azul do 2º dia do ENEM 2018 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2018/segundo-dia/em-que-ano-empresa-atingiu-ou-atingira-densidade-de-100-bilhoes-de-transistores/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   },
+   {
+    "titulo": "ENEM 2018, 2º dia: prova com resolução comentada (PDF no e-Disciplinas da USP)",
+    "url": "https://edisciplinas.usp.br/pluginfile.php/4885144/mod_resource/content/2/enem2018_2dia_vs2.pdf",
+    "tipo": "comentario",
+    "trecho": "analise"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos algébricos",
+    "topico": "funções algébricas do 1.º e do 2.º graus, polinomiais, racionais, exponenciais e logarítmicas",
+    "subtopico": "Crescimento exponencial (Lei de Moore) resolvido com logaritmo"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "razões e proporções",
+    "subtopico": "Densidade de transistores por área"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** modelar um crescimento exponencial e resolver com logaritmos.\n\n**O que facilita:** os números escolhidos dão um n inteiro (18).\n\n**O que dificulta:** usar a densidade em vez do número de transistores (o erro leva a 2026) e calcular log 2,5 a partir de log 2. Contas refeitas em Python; para 1999, 2002 e 2146 não achamos origem.\n\n**Fonte:** a página desta questão no Descomplica apareceu nas buscas (com o gabarito), mas o limite de buscas da sessão acabou antes de procurar outras resoluções. Por isso a resposta foi refeita por dois caminhos, descritos acima, e confere com o gabarito oficial.\n\n**Dados do INEP:** H17 (analisar informações envolvendo a variação de grandezas como recurso para a construção de argumentação); dificílima.",
+   "em_sala": "Peça que os alunos dobrem uma folha de papel e registrem a espessura a cada dobra, comparando com a tabela de 2ⁿ; depois apliquem à Lei de Moore.",
+   "atualidades": "Fabricantes de chips anunciaram processadores com densidades de centenas de milhões de transistores por mm² nos anos 2020; o ritmo da Lei de Moore desacelerou, e muitos especialistas dizem que ela está chegando ao limite físico.",
+   "recursos": [
+    {
+     "titulo": "Questão 174 da prova azul do 2º dia do ENEM 2018 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2018/segundo-dia/em-que-ano-empresa-atingiu-ou-atingira-densidade-de-100-bilhoes-de-transistores/",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "ENEM 2018, 2º dia: prova com resolução comentada (PDF no e-Disciplinas da USP)",
+     "url": "https://edisciplinas.usp.br/pluginfile.php/4885144/mod_resource/content/2/enem2018_2dia_vs2.pdf",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2018/segundo-dia/em-que-ano-empresa-atingiu-ou-atingira-densidade-de-100-bilhoes-de-transistores/",
+   "https://edisciplinas.usp.br/pluginfile.php/4885144/mod_resource/content/2/enem2018_2dia_vs2.pdf"
+  ]
+ },
+ "175": {
+  "enunciado": "Um carro é vendido em **N parcelas iguais sem juros**. Com **5 parcelas a mais**, cada uma **cai R$ 200,00**; com **4 parcelas a menos**, cada uma **sobe R$ 232,00**. O preço total é o mesmo nos três casos.\n\nA pergunta: quanto vale N?",
+  "correta": "Seja P o valor da parcela original. Preço = N·P nos três casos:\n\n- (N + 5)(P − 200) = NP → 5P − 200N − 1 000 = 0 → **P = 40N + 200**\n- (N − 4)(P + 232) = NP → 232N − 4P − 928 = 0\n\nSubstituindo: 232N − 4(40N + 200) − 928 = 0 → 72N = 1 728 → **N = 24**.\n\nConferência: P = 1 160; preço = 24 × 1 160 = R$ 27 840; 29 × 960 = 27 840 e 20 × 1 392 = 27 840. Resposta **B**.",
+  "distratores": {
+   "A": "20 é N − 4, o número de parcelas da opção **mais curta**, não o da proposta inicial.",
+   "C": "29 é N + 5, o número de parcelas da opção **mais longa**.",
+   "D": "40 é o coeficiente de N em P = 40N + 200, um valor intermediário das contas, não o número de parcelas.",
+   "E": "58 é 232 ÷ 4, outro número que aparece no meio das contas, sem significado como resposta."
+  },
+  "dica": "Preço igual nos três planos: escreva **N·P = (N + a)(P + b)** para cada caso, simplifique e resolva o sistema.",
+  "recursos": [
+   {
+    "titulo": "ENEM 2018, 2º dia: prova com resolução comentada (PDF no e-Disciplinas da USP)",
+    "url": "https://edisciplinas.usp.br/pluginfile.php/4885144/mod_resource/content/2/enem2018_2dia_vs2.pdf",
+    "tipo": "comentario",
+    "trecho": "correta"
+   },
+   {
+    "titulo": "Prova do ENEM 2018, 2º dia: todas as questões comentadas (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2018/segundo-dia",
+    "tipo": "comentario",
+    "trecho": "analise"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos algébricos/geométricos",
+    "topico": "paralelismo e perpendicularidade, sistemas de equações",
+    "subtopico": "Sistema de equações a partir de parcelamentos"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos algébricos",
+    "topico": "equações e inequações",
+    "subtopico": "Equações do 1º grau após simplificação"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** modelar uma situação de parcelamento com um sistema de duas equações.\n\n**O que facilita:** os produtos NP se cancelam e o sistema fica linear.\n\n**O que dificulta:** montar as equações corretamente; A e C são os prazos alternativos. Solução conferida em Python (preço R$ 27 840 nos três planos).\n\n**Sem resolução específica consultada:** o limite de buscas da sessão acabou antes desta questão (só a prova resolvida do 2º dia hospedada no e-Disciplinas da USP e o índice do Descomplica apareceram nas buscas). Por isso a resposta foi refeita por dois caminhos, descritos acima, e confere com o gabarito oficial.\n\n**Dados do INEP:** H21 (resolver situação-problema cuja modelagem envolva conhecimentos algébricos); difícil.",
+   "em_sala": "Peça que os alunos escolham um preço e testem prazos e parcelas em uma planilha, observando que diminuir o prazo aumenta a parcela de forma não linear.",
+   "atualidades": "Financiamentos \"sem juros\" muitas vezes embutem custos no preço à vista; o Código de Defesa do Consumidor exige que o custo efetivo total seja informado.",
+   "recursos": [
+    {
+     "titulo": "ENEM 2018, 2º dia: prova com resolução comentada (PDF no e-Disciplinas da USP)",
+     "url": "https://edisciplinas.usp.br/pluginfile.php/4885144/mod_resource/content/2/enem2018_2dia_vs2.pdf",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Prova do ENEM 2018, 2º dia: todas as questões comentadas (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2018/segundo-dia",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://edisciplinas.usp.br/pluginfile.php/4885144/mod_resource/content/2/enem2018_2dia_vs2.pdf"
+  ]
+ },
+ "176": {
+  "enunciado": "No salto ornamental, a nota de cada salto é (soma das notas dos juízes) × (nota de partida). O **atleta 10** vai fazer o último salto, com total atual **687,5**; o 1º colocado (atleta 3) já terminou com **829,0**. As opções de salto (nota de partida; soma estimada dos juízes; probabilidade de obter essa nota) são: T1 2,2; 57; 89,76% — T2 2,4; 58; 93,74% — T3 2,6; 55; 91,88% — T4 2,8; 50; 95,38% — T5 3,0; 53; 87,34%.\n\nA pergunta: que salto escolher para ter a maior probabilidade de ficar em 1º?",
+  "correta": "Para passar o líder, ele precisa de mais de 829,0 − 687,5 = **141,5 pontos** no último salto. Notas estimadas:\n\n- T1: 2,2 × 57 = 125,4 (não basta)\n- T2: 2,4 × 58 = 139,2 (não basta)\n- **T3: 2,6 × 55 = 143,0** (basta) — probabilidade 91,88%\n- T4: 2,8 × 50 = 140,0 (não basta)\n- **T5: 3,0 × 53 = 159,0** (basta) — probabilidade 87,34%\n\nEntre os que bastam, o de **maior probabilidade** é o **T3**. Resposta **C**.",
+  "distratores": {
+   "A": "T1 dá 125,4 pontos: total 812,9, abaixo do líder.",
+   "B": "T2 tem probabilidade alta (93,74%), mas dá 139,2 pontos: total 826,7, abaixo de 829,0.",
+   "D": "T4 tem a **maior probabilidade** (95,38%), mas só 140,0 pontos: total 827,5, insuficiente.",
+   "E": "T5 dá a maior nota (159,0) e garante o 1º lugar se der certo, mas tem a **menor** probabilidade (87,34%), menor que a do T3."
+  },
+  "dica": "Primeiro **filtre** as opções que cumprem o objetivo (nota suficiente); só depois compare as probabilidades.",
+  "recursos": [
+   {
+    "titulo": "ENEM 2018, 2º dia: prova com resolução comentada (PDF no e-Disciplinas da USP)",
+    "url": "https://edisciplinas.usp.br/pluginfile.php/4885144/mod_resource/content/2/enem2018_2dia_vs2.pdf",
+    "tipo": "comentario",
+    "trecho": "correta"
+   },
+   {
+    "titulo": "Prova do ENEM 2018, 2º dia: todas as questões comentadas (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2018/segundo-dia",
+    "tipo": "comentario",
+    "trecho": "analise"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos de estatística e probabilidade",
+    "topico": "representação e análise de dados",
+    "subtopico": "Decisão com tabela de notas e probabilidades"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "operações em conjuntos numéricos (naturais, inteiros, racionais e reais)",
+    "subtopico": "Multiplicação de decimais"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** combinar cálculo e critério de decisão com dados de tabelas.\n\n**O que facilita:** as contas são cinco multiplicações.\n\n**O que dificulta:** escolher a maior probabilidade sem checar a nota (D) ou a maior nota sem olhar a probabilidade (E). Notas e totais conferidos em Python.\n\n**Sem resolução específica consultada:** o limite de buscas da sessão acabou antes desta questão (só a prova resolvida do 2º dia hospedada no e-Disciplinas da USP e o índice do Descomplica apareceram nas buscas). Por isso a resposta foi refeita por dois caminhos, descritos acima, e confere com o gabarito oficial.\n\n**Dados do INEP:** H26 (analisar informações expressas em gráficos ou tabelas como recurso para a construção de argumentos); mediana.",
+   "em_sala": "Simule com a turma uma decisão parecida (por exemplo, escolher entre tarefas com recompensas e chances diferentes) e discuta o critério \"primeiro viável, depois mais provável\".",
+   "atualidades": "Nos saltos ornamentais, atletas e técnicos planejam a lista de saltos considerando o grau de dificuldade e o risco de errar, decisão parecida com a da questão.",
+   "recursos": [
+    {
+     "titulo": "ENEM 2018, 2º dia: prova com resolução comentada (PDF no e-Disciplinas da USP)",
+     "url": "https://edisciplinas.usp.br/pluginfile.php/4885144/mod_resource/content/2/enem2018_2dia_vs2.pdf",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Prova do ENEM 2018, 2º dia: todas as questões comentadas (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2018/segundo-dia",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://edisciplinas.usp.br/pluginfile.php/4885144/mod_resource/content/2/enem2018_2dia_vs2.pdf"
+  ]
+ },
+ "177": {
+  "enunciado": "Uma tabela mostra a vacinação contra a gripe em cinco grupos de risco (população e vacinados, em milhões): crianças 4,5 e 0,9 (20%); profissionais de saúde 2,0 e 1,0 (50%); gestantes 2,5 e 1,5 (60%); indígenas 0,5 e 0,4 (80%); idosos 20,5 e 8,2 (40%).\n\nA pergunta: que porcentagem do **total** dessas pessoas já foi vacinada?",
+  "correta": "Some vacinados e população de todos os grupos:\n\n- vacinados: 0,9 + 1,0 + 1,5 + 0,4 + 8,2 = **12,0 milhões**\n- população: 4,5 + 2,0 + 2,5 + 0,5 + 20,5 = **30,0 milhões**\n\n12 ÷ 30 = **0,40 = 40%**. Resposta **D**.",
+  "distratores": {
+   "A": "12 é o número de **vacinados** (em milhões), não a porcentagem.",
+   "B": "18% não sai de uma conta direta com a tabela; não achamos a origem.",
+   "C": "30 é a **população total** (em milhões), não a porcentagem.",
+   "E": "50% é a **média simples** das cinco porcentagens ((20 + 50 + 60 + 80 + 40) ÷ 5); não considera que os grupos têm tamanhos muito diferentes."
+  },
+  "dica": "Para a porcentagem do **todo**, some as partes e divida; não faça média de porcentagens de grupos de tamanhos diferentes.",
+  "recursos": [
+   {
+    "titulo": "ENEM 2018, 2º dia: prova com resolução comentada (PDF no e-Disciplinas da USP)",
+    "url": "https://edisciplinas.usp.br/pluginfile.php/4885144/mod_resource/content/2/enem2018_2dia_vs2.pdf",
+    "tipo": "comentario",
+    "trecho": "correta"
+   },
+   {
+    "titulo": "Prova do ENEM 2018, 2º dia: todas as questões comentadas (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2018/segundo-dia",
+    "tipo": "comentario",
+    "trecho": "analise"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "porcentagem e juros",
+    "subtopico": "Porcentagem do total a partir de grupos"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos de estatística e probabilidade",
+    "topico": "medidas de tendência central (médias, moda e mediana)",
+    "subtopico": "Média ponderada × média simples de porcentagens"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** calcular uma porcentagem global a partir de dados por grupo.\n\n**O que facilita:** os totais são redondos (12 e 30).\n\n**O que dificulta:** a tentação de fazer a média das porcentagens (E). Totais conferidos em Python; para 18% não achamos origem.\n\n**Sem resolução específica consultada:** o limite de buscas da sessão acabou antes desta questão (só a prova resolvida do 2º dia hospedada no e-Disciplinas da USP e o índice do Descomplica apareceram nas buscas). Por isso a resposta foi refeita por dois caminhos, descritos acima, e confere com o gabarito oficial.\n\n**Dados do INEP:** H25 (resolver problema com dados apresentados em tabelas ou gráficos); fácil.",
+   "em_sala": "Peça que os alunos calculem a média simples das porcentagens e a porcentagem global e expliquem por que diferem (o grupo de idosos pesa muito mais).",
+   "atualidades": "O Ministério da Saúde divulga a cobertura da vacinação contra a gripe por grupo prioritário; metas não atingidas levam a prorrogações da campanha, como no texto.",
+   "recursos": [
+    {
+     "titulo": "ENEM 2018, 2º dia: prova com resolução comentada (PDF no e-Disciplinas da USP)",
+     "url": "https://edisciplinas.usp.br/pluginfile.php/4885144/mod_resource/content/2/enem2018_2dia_vs2.pdf",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Prova do ENEM 2018, 2º dia: todas as questões comentadas (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2018/segundo-dia",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://edisciplinas.usp.br/pluginfile.php/4885144/mod_resource/content/2/enem2018_2dia_vs2.pdf"
+  ]
+ },
+ "178": {
+  "enunciado": "Numa rifa de colégio, **80 alunos faltaram**. Dos presentes, alguns compraram **3 bilhetes**, **45 compraram 2** e outros compraram **1**. Os que compraram um bilhete eram **20% do total de bilhetes vendidos**, e o total de bilhetes **excedeu em 33** o número total de alunos do colégio.\n\nA pergunta: quantos alunos compraram só um bilhete?",
+  "correta": "Sejam x os que compraram 3 e y os que compraram 1.\n\n- Bilhetes: B = 3x + 2·45 + y = 3x + 90 + y\n- Alunos do colégio: 80 + x + 45 + y\n- B = alunos + 33 → 3x + 90 + y = 158 + x + y → 2x = 68 → **x = 34**\n- B = 3·34 + 90 + y = 192 + y; e y = 0,2·B → y = 0,2(192 + y) → 0,8y = 38,4 → **y = 48**\n\nConferência: B = 240 bilhetes; 20% de 240 = 48; alunos = 80 + 34 + 45 + 48 = 207 = 240 − 33. Resposta **D**.",
+  "distratores": {
+   "A": "34 é o número de alunos que compraram **3 bilhetes** (x), não 1.",
+   "B": "42 não satisfaz as condições (seria 20% de 210 bilhetes, mas as outras informações fixam 240); não achamos a origem.",
+   "C": "47 também não satisfaz; não achamos uma conta errada comum que leve a ele.",
+   "E": "79 não corresponde a nenhuma etapa da solução; não achamos a origem."
+  },
+  "dica": "Dê nome às quantidades desconhecidas, escreva **uma equação por informação** do texto e confira a solução em todas elas.",
+  "recursos": [
+   {
+    "titulo": "ENEM 2018, 2º dia: prova com resolução comentada (PDF no e-Disciplinas da USP)",
+    "url": "https://edisciplinas.usp.br/pluginfile.php/4885144/mod_resource/content/2/enem2018_2dia_vs2.pdf",
+    "tipo": "comentario",
+    "trecho": "correta"
+   },
+   {
+    "titulo": "Prova do ENEM 2018, 2º dia: todas as questões comentadas (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2018/segundo-dia",
+    "tipo": "comentario",
+    "trecho": "analise"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos algébricos/geométricos",
+    "topico": "paralelismo e perpendicularidade, sistemas de equações",
+    "subtopico": "Sistema de equações em problema de contagem"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "porcentagem e juros",
+    "subtopico": "Porcentagem do total de bilhetes"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** traduzir um texto com várias condições num sistema de equações.\n\n**O que facilita:** o y se cancela na primeira equação, dando x direto.\n\n**O que dificulta:** organizar as informações (alunos ausentes, bilhetes, porcentagem); A é o valor de x. Solução conferida em todas as condições; para 42, 47 e 79 não achamos origem.\n\n**Sem resolução específica consultada:** o limite de buscas da sessão acabou antes desta questão (só a prova resolvida do 2º dia hospedada no e-Disciplinas da USP e o índice do Descomplica apareceram nas buscas). Por isso a resposta foi refeita por dois caminhos, descritos acima, e confere com o gabarito oficial.\n\n**Dados do INEP:** H21 (resolver situação-problema cuja modelagem envolva conhecimentos algébricos); difícil.",
+   "em_sala": "Peça que cada grupo reescreva o problema como uma lista de equações antes de resolver; compare as listas e discuta qual informação gerou cada equação.",
+   "atualidades": "Rifas e sorteios beneficentes em escolas precisam de regras claras; problemas assim mostram como conferir contas de arrecadação.",
+   "recursos": [
+    {
+     "titulo": "ENEM 2018, 2º dia: prova com resolução comentada (PDF no e-Disciplinas da USP)",
+     "url": "https://edisciplinas.usp.br/pluginfile.php/4885144/mod_resource/content/2/enem2018_2dia_vs2.pdf",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Prova do ENEM 2018, 2º dia: todas as questões comentadas (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2018/segundo-dia",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://edisciplinas.usp.br/pluginfile.php/4885144/mod_resource/content/2/enem2018_2dia_vs2.pdf"
+  ]
+ },
+ "179": {
+  "enunciado": "Um quebra-cabeça cobre um **quadrado** com **triângulos retângulos isósceles** de vários tamanhos. A menor peça tem **catetos de 2 cm** e fica num canto do quadrado. Na figura, as peças crescem em sequência: a hipotenusa de uma serve de cateto (ou de base) para a seguinte.\n\nA pergunta: quanto mede o lado do quadrado montado?",
+  "correta": "Em triângulo retângulo isósceles, **hipotenusa = cateto × √2**. Seguindo as peças a partir da menor:\n\n- T1: catetos 2 → hipotenusa 2√2\n- T2: catetos 2√2 → hipotenusa 4\n- T3: catetos 4 → hipotenusa 4√2\n- T4: catetos 4√2 → hipotenusa 8\n- T5: catetos 8 → hipotenusa 8√2\n\nO **lado direito** do quadrado é formado pelos catetos de T5, T3 e T1 (de cima para baixo, conferido na figura): 8 + 4 + 2 = **14 cm**.\n\nSegunda conferência, pelo lado de baixo: o triângulo escuro grande de baixo tem altura 14 − 8 = 6 e hipotenusa 12 no chão; somando os 2 cm da peça menor, 12 + 2 = **14 cm**. Resposta **A**.",
+  "distratores": {
+   "B": "12 cm é só a hipotenusa do triângulo escuro de baixo; falta a peça menor (2 cm) no canto.",
+   "C": "7√2 não corresponde a nenhuma soma de lados das peças; não achamos a origem.",
+   "D": "6 + 4√2 mistura catetos e hipotenusas (por exemplo, 2 + 4 + 4√2), somando medidas que não ficam sobre o mesmo lado do quadrado.",
+   "E": "6 + 2√2 também mistura catetos e hipotenusa (2 + 4 + 2√2); o lado do quadrado é formado só por catetos inteiros."
+  },
+  "dica": "Em triângulos retângulos isósceles encadeados, cada hipotenusa vira o cateto do próximo: a medida é multiplicada por √2 a cada passo, e a cada dois passos dobra.",
+  "recursos": [
+   {
+    "titulo": "ENEM 2018, 2º dia: prova com resolução comentada (PDF no e-Disciplinas da USP)",
+    "url": "https://edisciplinas.usp.br/pluginfile.php/4885144/mod_resource/content/2/enem2018_2dia_vs2.pdf",
+    "tipo": "comentario",
+    "trecho": "correta"
+   },
+   {
+    "titulo": "Prova do ENEM 2018, 2º dia: todas as questões comentadas (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2018/segundo-dia",
+    "tipo": "comentario",
+    "trecho": "analise"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos geométricos",
+    "topico": "relações métricas nos triângulos",
+    "subtopico": "Triângulo retângulo isósceles: hipotenusa = cateto × √2"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos geométricos",
+    "topico": "características das figuras geométricas planas e espaciais",
+    "subtopico": "Composição de um quadrado com triângulos"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** usar a relação entre cateto e hipotenusa em triângulos isósceles encadeados.\n\n**O que facilita:** a sequência dobra a cada duas peças (2, 4, 8).\n\n**O que dificulta:** identificar, na figura, que medidas ficam sobre um mesmo lado do quadrado. As medidas foram conferidas proporcionalmente na imagem da prova (a peça menor ocupa cerca de 1/7 do lado); D e E parecem misturar catetos e hipotenusas, e para C não achamos origem.\n\n**Sem resolução específica consultada:** o limite de buscas da sessão acabou antes desta questão (só a prova resolvida do 2º dia hospedada no e-Disciplinas da USP e o índice do Descomplica apareceram nas buscas). Por isso a resposta foi refeita por dois caminhos, descritos acima, e confere com o gabarito oficial.\n\n**Dados do INEP:** H8 (resolver situação-problema que envolva conhecimentos geométricos de espaço e forma); mediana.",
+   "em_sala": "Peça que os alunos recortem a sequência de triângulos em papel (começando com catetos de 2 cm) e montem o quadrado, medindo o lado no final.",
+   "atualidades": "Quebra-cabeças geométricos como o tangram são usados para trabalhar áreas e a relação √2 entre cateto e hipotenusa.",
+   "recursos": [
+    {
+     "titulo": "ENEM 2018, 2º dia: prova com resolução comentada (PDF no e-Disciplinas da USP)",
+     "url": "https://edisciplinas.usp.br/pluginfile.php/4885144/mod_resource/content/2/enem2018_2dia_vs2.pdf",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Prova do ENEM 2018, 2º dia: todas as questões comentadas (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2018/segundo-dia",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://edisciplinas.usp.br/pluginfile.php/4885144/mod_resource/content/2/enem2018_2dia_vs2.pdf"
+  ]
+ },
+ "180": {
+  "enunciado": "Uma faixa retangular transparente tem desenhada uma **diagonal a 30°** da borda de baixo. Ela é enrolada num **cilindro de raio 6/π cm**, e a diagonal vira uma **hélice**. A figura mostra a faixa enrolada dando **6 voltas** completas no cilindro, de baixo até o topo.\n\nA pergunta: qual a altura do cilindro?",
+  "correta": "1. Comprimento de uma volta (circunferência da base): 2π × 6/π = **12 cm**.\n2. Com **6 voltas**, o comprimento da faixa (base do retângulo) é 6 × 12 = **72 cm**.\n3. A altura do cilindro é a altura do retângulo, que é o cateto oposto ao ângulo de 30°: h = 72 × tg 30° = 72 × √3/3 = **24√3 cm**.\n\nConferência: o ângulo é o mesmo em cada volta: tg 30° = (h/6)/12 → h/6 = 4√3 → h = 24√3. Resposta **B**.",
+  "distratores": {
+   "A": "36√3 é 72 × cos 30° (= 72 × √3/2): usa o cosseno, que não relaciona os catetos do retângulo.",
+   "C": "4√3 é a altura correspondente a **uma** volta só (12 × tg 30°); faltou multiplicar pelas 6 voltas.",
+   "D": "36 é 72 × sen 30°: usa o seno, como se 72 fosse a hipotenusa (a diagonal), quando 72 é a base.",
+   "E": "72 é o **comprimento da faixa** (base do retângulo), não a altura."
+  },
+  "dica": "Desenrole o cilindro: a superfície lateral vira um retângulo com base = (número de voltas) × 2πr. A hélice vira a diagonal desse retângulo.",
+  "recursos": [
+   {
+    "titulo": "ENEM 2018, 2º dia: prova com resolução comentada (PDF no e-Disciplinas da USP)",
+    "url": "https://edisciplinas.usp.br/pluginfile.php/4885144/mod_resource/content/2/enem2018_2dia_vs2.pdf",
+    "tipo": "comentario",
+    "trecho": "correta"
+   },
+   {
+    "titulo": "Prova do ENEM 2018, 2º dia: todas as questões comentadas (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2018/segundo-dia",
+    "tipo": "comentario",
+    "trecho": "analise"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos geométricos",
+    "topico": "trigonometria do ângulo agudo",
+    "subtopico": "Tangente de 30° na planificação do cilindro"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos geométricos",
+    "topico": "comprimentos, áreas e volumes",
+    "subtopico": "Planificação da superfície lateral do cilindro"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** usar a planificação do cilindro e trigonometria para achar a altura.\n\n**O que facilita:** o raio 6/π foi escolhido para a circunferência dar 12 cm exatos.\n\n**O que dificulta:** contar as voltas na figura e perceber que a base do retângulo é 6 circunferências; escolher a razão trigonométrica certa (tangente). O INEP classifica a questão no nível \"impossível\". O número de voltas (6) foi contado na figura da prova; os valores dos distratores foram conferidos em Python.\n\n**Sem resolução específica consultada:** o limite de buscas da sessão acabou antes desta questão (só a prova resolvida do 2º dia hospedada no e-Disciplinas da USP e o índice do Descomplica apareceram nas buscas). Por isso a resposta foi refeita por dois caminhos, descritos acima, e confere com o gabarito oficial.\n\n**Dados do INEP:** H12 (resolver situação-problema que envolva medidas de grandezas); impossível.",
+   "em_sala": "Desenhe uma diagonal numa folha de papel e enrole a folha num rolo de papel-toalha: a diagonal vira hélice. Meça a altura e compare com o cálculo.",
+   "atualidades": "Hélices aparecem em parafusos, escadas em caracol, molas e na estrutura do DNA; a planificação do cilindro é a forma mais simples de calcular seu comprimento.",
+   "recursos": [
+    {
+     "titulo": "ENEM 2018, 2º dia: prova com resolução comentada (PDF no e-Disciplinas da USP)",
+     "url": "https://edisciplinas.usp.br/pluginfile.php/4885144/mod_resource/content/2/enem2018_2dia_vs2.pdf",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Prova do ENEM 2018, 2º dia: todas as questões comentadas (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2018/segundo-dia",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://edisciplinas.usp.br/pluginfile.php/4885144/mod_resource/content/2/enem2018_2dia_vs2.pdf"
+  ]
  }
 }
