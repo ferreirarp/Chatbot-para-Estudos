@@ -100,6 +100,9 @@ DESCOMPLICA = {
     "76": "os-produtores-de-nova-europa-sp-estao-insatisfeitos-com-proibicao-da-queima-e-corte/",
     "86": "na-antiga-vila-de-sao-jose-del-rei-atual-cidade-de-tiradentes-mg-na-primeira-metade-seculo/",
     "89": "o-impacto-apresentado-nesse-ambiente-tem-sido-intensificado-pela/",
+    "22": "acho-que-educar-e-como-catar-piolho-na-cabeca-de-crianca/",
+    "24": "tecnologia-esta-definitivamente-presente-na-vida-cotidiana/",
+    "25": "doutor-dos-sentimentos-veja-quem-e-e-o-que-pensa-o-portugues-antonio-damasio/",
 }
 
 # Plataforma Assaad ("Questão NN, caderno azul do ENEM PPL 2017"): só endereços vistos em busca.
@@ -107,6 +110,9 @@ PAB = "https://plataformaassaad.com.br/"
 ASSAAD = {
     "1-espanhol": "?p=22326", "1-ingles": "?p=22313", "2-ingles": "?p=22315", "3-ingles": "?p=22317",
     "4-ingles": "?p=22320", "5-espanhol": "?p=22372", "6": "?p=22614", "9": "?p=22625",
+    "22": "?p=22738",
+    "24": "?p=22742",
+    "25": "?p=22745",
 }
 
 # Projeto Agatha (título com "enem ppl 2017"), vistos em busca
