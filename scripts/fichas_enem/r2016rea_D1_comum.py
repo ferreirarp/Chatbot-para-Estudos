@@ -39,6 +39,8 @@ ASSAAD = {
     24: "https://plataformaassaad.com.br/?p=24399",
     29: "https://plataformaassaad.com.br/?p=24792",
     34: "https://plataformaassaad.com.br/?p=24121",
+    35: "https://plataformaassaad.com.br/?p=24123",
+    44: "https://plataformaassaad.com.br/?p=24169",
 }
 
 # Índice e prova (vistos em busca)
