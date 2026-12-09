@@ -244,6 +244,28 @@ AGATHA.update({
     64: "sociologia/cultura-e-diversidade-cultural/05-enem-2018-outra-importante-manifestacao-das-crencas-e-tradicoes-africanas-na-colonia-eram-os-objetos.php",
 })
 
+# --- acrescentadas no lote 8 ---
+SLUG.update({
+    66: "no-ambiente-cultural-antigo-regime-discussao-filosofica-mencionada-no-texto-tinha-como-uma-de/",
+    67: "dinamica-hidrologica-expressa-no-grafico-demonstra-que-o-processo-de-urbanizacao-promove/",
+    68: "no-contexto-da-conquista-conforme-analise/",
+    69: "no-referido-texto-historico-manifestacao-cartunista-henfill-expressava-uma-critica-aoa/",
+    70: "uma-manifestacao-contemporanea-fenomeno-descrito-no-texto-e-oa/",
+    71: "eclosao-desse-conflito-foi-resultado-da-tensao-acumulada-na-marinha-brasil-peloa/",
+    72: "o-texto-apresenta-um-novo-olhar-sobre-configuracao-da-floresta-amazonica-por-romper-com-ideia-de/",
+    73: "situacoes-apresentadas-atestam-importancia-da-relacao-entre-topografia-e-oa/",
+    74: "essa-imagem-foi-impressa-em-cartilha-escolar-durante-vigencia-estado/",
+    75: "em-meados-seculo-xx-o-fenomeno-social-descrito-contribuiu-para-o-processo-europeu-de/",
+})
+ASS.update({k: f"https://plataformaassaad.com.br/?p={v}" for k, v in {
+    66: 13360, 67: 13363, 68: 13368, 69: 13371, 70: 13374, 71: 13380, 72: 13681, 73: 13693,
+    74: 13696, 75: 13699}.items()})
+AGATHA.update({
+    66: "historia/moderna-1/12-enem-2018-o-seculo-xviii-e-por-diversas-razoes-um-seculo-diferenciado-razao-e-experimentacao-se.php",
+    69: "historia/ditadura-militar/01-enem-2018-no-referido-contexto-historico-a-manifestacao-do-cartunista-henfil-expressava-uma-critica.php",
+    70: "sociologia/democracia-e-sociedade/03-enem-2018-a-primeira-fase-da-dominacao-da-economia-sobre-a-vida-social-acarretou-no-modo-de-definir-toda.php",
+})
+
 # Q40: o resumo da busca não deixou claro qual letra a Assaad defende; fica só nas fontes consultadas
 SO_FONTE[40] = ["https://plataformaassaad.com.br/?p=13590"]
 ASS.update({k: f"https://plataformaassaad.com.br/?p={v}" for k, v in {
