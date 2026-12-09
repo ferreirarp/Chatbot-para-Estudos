@@ -2095,5 +2095,568 @@
   "fontes_consultadas": [
    "https://descomplica.com.br/gabarito-enem/questoes/2017-segunda-aplicacao/segundo-dia"
   ]
+ },
+ "121": {
+  "enunciado": "O diagrama pressão × volume do **ciclo Diesel** tem quatro etapas: A → B (curva subindo para a esquerda, compressão adiabática), B → C (reta horizontal para a direita), C → D (curva descendo, expansão adiabática) e D → A (reta vertical para baixo).\n\nA pergunta: em qual etapa o calor é **absorvido**?",
+  "correta": "**Caminho 1 (eliminação das adiabáticas):** A → B e C → D são adiabáticas: por definição, **não trocam calor** (Q = 0). Sobram B → C e D → A.\n\n**Caminho 2 (1ª lei, ΔU = Q − W) nas duas que sobram:**\n\n- **B → C:** pressão constante e volume aumentando → o gás realiza trabalho (W > 0) e, como pV = nRT, a temperatura sobe (ΔU > 0). Então Q = ΔU + W > 0: **absorve calor**. É quando o combustível é injetado e queima.\n- **D → A:** volume constante (W = 0) e pressão caindo → temperatura cai (ΔU < 0) → Q < 0: **cede calor**.\n\nResposta **E**.",
+  "distratores": {
+   "A": "A → B e C → D são adiabáticas: não há troca de calor, mesmo havendo trabalho.",
+   "B": "Em A → B a temperatura sobe, mas por causa do trabalho de compressão, não por calor (é adiabática).",
+   "C": "Na expansão adiabática C → D o gás realiza trabalho à custa da própria energia interna; Q = 0.",
+   "D": "A compressão adiabática eleva a temperatura sem troca de calor; a justificativa contradiz a palavra \"adiabática\"."
+  },
+  "dica": "Adiabática significa sem troca de calor. Das etapas que sobram, em qual o gás se expande e esquenta ao mesmo tempo?",
+  "recursos": [
+   {
+    "titulo": "Prova do ENEM 2017 Segunda Aplicação, 2º dia: índice das questões com gabarito comentado (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2017-segunda-aplicacao/segundo-dia",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica (índice da prova)"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Física",
+    "conteudo": "O calor e os fenômenos térmicos",
+    "topico": "Leis da Termodinâmica",
+    "subtopico": "Ciclo Diesel: etapa isobárica de absorção de calor"
+   },
+   {
+    "disciplina": "Física",
+    "conteudo": "O calor e os fenômenos térmicos",
+    "topico": "Máquinas térmicas",
+    "subtopico": "Motor Diesel e diagrama p × V"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** aplicar a 1ª lei da termodinâmica às etapas de um ciclo.\n\n**O que facilita:** o texto diz que duas etapas são adiabáticas, o que elimina A, C e D logo de cara.\n\n**O que dificulta:** confundir \"temperatura aumenta\" com \"recebe calor\" leva a B; na compressão adiabática a temperatura sobe sem calor.\n\n**Sem resolução publicada encontrada:** o limite de buscas da rodada acabou antes desta questão e não localizei página de resolução específica. Resolvi por dois caminhos (eliminação das adiabáticas e 1ª lei em B → C e D → A), e ambos levam a B → C, igual ao gabarito oficial.\n\n**Dados do INEP:** H21 (utilizar leis físicas e (ou) químicas para interpretar processos naturais ou tecnológicos inseridos no contexto da termodinâmica e(ou) do eletromagnetismo); sem nível de dificuldade divulgado.",
+   "em_sala": "Use uma seringa de vidro com a ponta tampada (ou um isqueiro de pistão) para mostrar que comprimir o ar rapidamente o aquece: é a ignição por compressão do motor Diesel.",
+   "atualidades": "Motores a diesel dominam o transporte de cargas no Brasil; o biodiesel misturado ao diesel (hoje acima de 10%) reduz o uso de combustível fóssil nesse setor.",
+   "recursos": [
+    {
+     "titulo": "Prova do ENEM 2017 Segunda Aplicação, 2º dia: índice das questões com gabarito comentado (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2017-segunda-aplicacao/segundo-dia",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2017-segunda-aplicacao/segundo-dia"
+  ]
+ },
+ "122": {
+  "enunciado": "Uma mulher **O−** teve o primeiro filho, **O+**. Logo após o parto, a equipe aplicou nela uma solução de **anticorpos anti-Rh**.\n\nA pergunta: qual é a função dessa solução?",
+  "correta": "No parto, hemácias Rh+ do bebê passam para o sangue da mãe Rh−. Se ficassem ali, o sistema imune dela produziria anticorpos anti-Rh e **memória imunológica**; numa próxima gravidez de bebê Rh+, esses anticorpos atravessariam a placenta e destruiriam as hemácias do feto (**eritroblastose fetal**).\n\nOs anticorpos aplicados **destroem rapidamente as hemácias do bebê** que entraram na circulação materna, antes que o sistema imune da mãe as \"perceba\" e crie memória. Resposta **B**.",
+  "distratores": {
+   "A": "O fator Rh do próximo filho é determinado pelos genes dos pais; o soro não altera isso.",
+   "C": "É o oposto: o objetivo é **impedir** que a mãe forme memória imunológica contra o fator Rh.",
+   "D": "Ainda não há anticorpos anti-Rh da mãe para neutralizar (é o primeiro filho); e anticorpos aplicados não neutralizam outros anticorpos.",
+   "E": "O tipo sanguíneo da mãe é genético e não muda com a aplicação; ela continua O−."
+  },
+  "dica": "Os anticorpos anti-Rh atacam o quê? E que células Rh+ estão no sangue da mãe logo após o parto?",
+  "recursos": [
+   {
+    "titulo": "Prova do ENEM 2017 Segunda Aplicação, 2º dia: índice das questões com gabarito comentado (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2017-segunda-aplicacao/segundo-dia",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica (índice da prova)"
+   },
+   {
+    "titulo": "Eritroblastose fetal (doença hemolítica do recém-nascido)",
+    "url": "https://pt.wikipedia.org/wiki/Eritroblastose_fetal",
+    "tipo": "wikipedia",
+    "trecho": "dica",
+    "credito": "Wikipédia"
+   },
+   {
+    "titulo": "Fator Rh",
+    "url": "https://pt.wikipedia.org/wiki/Fator_Rh",
+    "tipo": "wikipedia",
+    "trecho": "dica",
+    "credito": "Wikipédia"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Hereditariedade e diversidade da vida",
+    "topico": "Grupos sanguíneos, transplantes e doenças autoimunes",
+    "subtopico": "Prevenção da eritroblastose fetal com imunoglobulina anti-Rh"
+   },
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Hereditariedade e diversidade da vida",
+    "topico": "Antígenos e anticorpos",
+    "subtopico": "Imunização passiva e memória imunológica"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** entender a profilaxia da doença hemolítica do recém-nascido.\n\n**O que facilita:** a pergunta é direta sobre a ação dos anticorpos.\n\n**O que dificulta:** soa estranho que a resposta seja \"destruir células do bebê\"; mas são as hemácias fetais que ficaram no sangue da mãe, não o bebê. Quem pensa em vacina marca C.\n\n**Sem resolução publicada encontrada:** o limite de buscas da rodada acabou antes desta questão e não localizei página de resolução específica. Resolvi por dois caminhos (ação dos anticorpos anti-Rh sobre o antígeno e eliminação pelo objetivo de evitar a memória imunológica), e ambos levam a B, igual ao gabarito oficial.\n\n**Dados do INEP:** H30 (avaliar propostas de alcance individual ou coletivo, identificando aquelas que visam à preservação e a implementação da saúde individual, coletiva ou do ambiente); sem nível de dificuldade divulgado.",
+   "em_sala": "Monte com a turma uma linha do tempo: 1ª gestação → parto → aplicação do soro → 2ª gestação, com e sem a aplicação, mostrando o que acontece com o feto em cada caso.",
+   "atualidades": "A imunoglobulina anti-D é oferecida pelo SUS a gestantes Rh− e deve ser aplicada até 72 horas após o parto ou aborto; desde sua introdução, a eritroblastose tornou-se rara.",
+   "recursos": [
+    {
+     "titulo": "Prova do ENEM 2017 Segunda Aplicação, 2º dia: índice das questões com gabarito comentado (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2017-segunda-aplicacao/segundo-dia",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Eritroblastose fetal (doença hemolítica do recém-nascido)",
+     "url": "https://pt.wikipedia.org/wiki/Eritroblastose_fetal",
+     "tipo": "wikipedia"
+    },
+    {
+     "titulo": "Fator Rh",
+     "url": "https://pt.wikipedia.org/wiki/Fator_Rh",
+     "tipo": "wikipedia"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2017-segunda-aplicacao/segundo-dia"
+  ]
+ },
+ "123": {
+  "enunciado": "Queimar 1 L de gasolina libera cerca de **2 kg de CO₂**. Uma árvore fixa carbono equivalente a **50% da biomassa seca**; cada 12 g de C fixado retira 44 g de CO₂. Um eucalipto de 11 anos tem **106 kg**, dos quais **29 kg são água**.\n\nA pergunta: uma dessas árvores fixa o CO₂ liberado por quantos litros de gasolina, aproximadamente?",
+  "correta": "1. **Biomassa seca:** 106 − 29 = **77 kg**.\n2. **Carbono:** 50% de 77 = **38,5 kg**.\n3. **CO₂ retirado:** 38,5 × 44/12 ≈ **141 kg**.\n4. **Gasolina equivalente:** 141 ÷ 2 ≈ **71 L**.\n\nResposta **C**. (Conferido em Python: 70,6 L.)",
+  "distratores": {
+   "A": "19 L ≈ 38,5 ÷ 2: dividiu a massa de **carbono** por 2 kg/L, sem converter carbono em CO₂ (conferido).",
+   "B": "39 L ≈ 77 ÷ 2: dividiu a biomassa seca inteira por 2 kg/L, sem tomar os 50% nem converter em CO₂ (conferido).",
+   "D": "97 L ≈ (106 × 0,5 × 44/12) ÷ 2: esqueceu de descontar os 29 kg de água (conferido).",
+   "E": "141 é a massa de CO₂ em kg; faltou dividir pelos 2 kg de CO₂ por litro (conferido)."
+  },
+  "dica": "Siga a cadeia: massa seca → carbono → CO₂ → litros de gasolina.",
+  "recursos": [
+   {
+    "titulo": "Questão 123 da prova azul do 2º dia do ENEM 2017 Segunda Aplicação: gabarito comentado (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2017-segunda-aplicacao/segundo-dia/no-brasil-os-postos-de-combustiveis-comercializavam-uma-gasolina-com-cerca-de-22-de-alcool-anidro/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   },
+   {
+    "titulo": "Sequestro de carbono",
+    "url": "https://pt.wikipedia.org/wiki/Sequestro_de_carbono",
+    "tipo": "wikipedia",
+    "trecho": "dica",
+    "credito": "Wikipédia"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Química",
+    "conteudo": "Representação das transformações químicas",
+    "topico": "Cálculos estequiométricos",
+    "subtopico": "Fixação de CO₂ por biomassa: conversão C → CO₂ (12 g → 44 g)"
+   },
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Ecologia e ciências ambientais",
+    "topico": "Ciclos biogeoquímicos",
+    "subtopico": "Sequestro de carbono por árvores"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** encadear proporções (percentual, massa molar, fator de emissão).\n\n**O que facilita:** todos os fatores de conversão estão no texto.\n\n**O que dificulta:** são quatro passos; cada alternativa errada corresponde a pular um deles, como esquecer a água (97 L, D) ou não dividir por 2 kg/L (141, E), todos conferidos.\n\n**Dados do INEP:** H25 (caracterizar materiais ou substâncias, identificando etapas, rendimentos ou implicações biológicas, sociais, econômicas ou ambientais de sua obtenção ou produção); sem nível de dificuldade divulgado.",
+   "em_sala": "Peça que os alunos estimem quantas árvores seriam necessárias para compensar o CO₂ do combustível que a família gasta num mês.",
+   "atualidades": "Programas de compensação de carbono vendem créditos baseados no plantio de árvores; críticas apontam que a fixação é lenta e reversível (incêndios, corte).",
+   "recursos": [
+    {
+     "titulo": "Questão 123 da prova azul do 2º dia do ENEM 2017 Segunda Aplicação: gabarito comentado (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2017-segunda-aplicacao/segundo-dia/no-brasil-os-postos-de-combustiveis-comercializavam-uma-gasolina-com-cerca-de-22-de-alcool-anidro/",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Sequestro de carbono",
+     "url": "https://pt.wikipedia.org/wiki/Sequestro_de_carbono",
+     "tipo": "wikipedia"
+    },
+    {
+     "titulo": "Produção de eucalipto no Brasil",
+     "url": "https://pt.wikipedia.org/wiki/Produ%C3%A7%C3%A3o_de_eucalipto_no_Brasil",
+     "tipo": "wikipedia"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2017-segunda-aplicacao/segundo-dia/no-brasil-os-postos-de-combustiveis-comercializavam-uma-gasolina-com-cerca-de-22-de-alcool-anidro/"
+  ]
+ },
+ "124": {
+  "enunciado": "Um painel solar de 1 m² capta efetivamente **0,03 kW/m²**. Quer-se aquecer **1 L** de água (1 kg) de **20 °C a 70 °C**; c = 4,2 kJ/(kg·°C).\n\nA pergunta: quanto tempo isso leva?",
+  "correta": "**Calor necessário:** Q = m·c·ΔT = 1 × 4,2 × 50 = **210 kJ**.\n\n**Potência captada:** 0,03 kW/m² × 1 m² = **0,03 kW** (= 0,03 kJ/s).\n\n**Tempo:** 210 ÷ 0,03 = **7 000 s** (cerca de 1 h 57 min). Resposta **D**.",
+  "distratores": {
+   "A": "490 s não foi reproduzido por nenhum erro comum que eu tenha testado em Python; é cerca de 14 vezes menor que o correto.",
+   "B": "2 800 s = 4,2 × 20 ÷ 0,03: usou a temperatura inicial (20 °C) no lugar da variação (conferido).",
+   "C": "6 300 = 210 × 0,03 × 1 000: multiplicou a energia pela potência em vez de dividir (conta conferida, sem sentido físico).",
+   "E": "9 800 s = 4,2 × 70 ÷ 0,03: usou a temperatura final (70 °C) no lugar da variação de 50 °C (conferido)."
+  },
+  "dica": "Calcule o calor que a água precisa (m·c·ΔT) e divida pela potência que o painel entrega.",
+  "recursos": [
+   {
+    "titulo": "Questão 124 da prova azul do 2º dia do ENEM 2017 Segunda Aplicação: gabarito comentado (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2017-segunda-aplicacao/segundo-dia/o-aproveitamento-da-luz-solar-como-fonte-de-energia-renovavel-tem-aumentado-significativamente-nos/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Física",
+    "conteudo": "O calor e os fenômenos térmicos",
+    "topico": "Capacidade calorífica e calor específico",
+    "subtopico": "Aquecimento solar de água: Q = m·c·ΔT e Q = P·Δt"
+   },
+   {
+    "disciplina": "Física",
+    "conteudo": "Energia, trabalho e potência",
+    "topico": "Conceituação de trabalho, energia e potência",
+    "subtopico": "Potência por área (intensidade) e tempo"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** combinar calor sensível com potência.\n\n**O que facilita:** os números são simples (210 ÷ 0,03).\n\n**O que dificulta:** usar a temperatura final ou inicial no lugar da variação dá 9 800 s (E) ou 2 800 s (B), conferidos.\n\n**Dados do INEP:** H23 (avaliar possibilidades de geração, uso ou transformação de energia em ambientes específicos, considerando implicações éticas, ambientais, sociais e/ou econômicas); sem nível de dificuldade divulgado.",
+   "em_sala": "Coloque garrafas PET pintadas de preto com água ao sol e meça a temperatura a cada 15 minutos; estime a potência absorvida.",
+   "atualidades": "O Brasil tem um dos maiores parques de aquecedores solares de água do mundo; programas habitacionais passaram a incluí-los para reduzir o uso do chuveiro elétrico.",
+   "recursos": [
+    {
+     "titulo": "Questão 124 da prova azul do 2º dia do ENEM 2017 Segunda Aplicação: gabarito comentado (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2017-segunda-aplicacao/segundo-dia/o-aproveitamento-da-luz-solar-como-fonte-de-energia-renovavel-tem-aumentado-significativamente-nos/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2017-segunda-aplicacao/segundo-dia/o-aproveitamento-da-luz-solar-como-fonte-de-energia-renovavel-tem-aumentado-significativamente-nos/"
+  ]
+ },
+ "125": {
+  "enunciado": "O esquema mostra uma cianobactéria modificada (gene **DGAT**) que produz o biocombustível **triacilglicerol**. A via é: CO₂ + H₂O (fotossíntese) → triose-P → piruvato → acetil-CoA → ácido graxo → diacilglicerol → (DGAT) → triacilglicerol. As vias para sacarose, glicogênio e poli-β-hidroxibutirato foram bloqueadas (X).\n\nA pergunta: qual é uma fonte de matéria-prima **primária** desse biocombustível?",
+  "correta": "Seguindo as setas de trás para frente, todo o carbono do triacilglicerol vem da **fotossíntese**, que fixa o **CO₂** do ambiente. Ele é a matéria-prima primária (a de origem); os demais compostos são intermediários.\n\nResposta **B**.",
+  "distratores": {
+   "A": "O ácido graxo é um intermediário da via e, no esquema, vem do acetil-CoA, não da sacarose.",
+   "C": "A via da sacarose foi **bloqueada** (X na enzima SPS); ela não alimenta o biocombustível.",
+   "D": "O gene DGAT codifica a enzima que faz a última etapa; gene não é matéria-prima.",
+   "E": "A síntese de glicogênio também foi **bloqueada** (X na AGPase)."
+  },
+  "dica": "Siga as setas a partir do triacilglicerol até o início: de onde vem o carbono?",
+  "recursos": [
+   {
+    "titulo": "Prova do ENEM 2017 Segunda Aplicação, 2º dia: índice das questões com gabarito comentado (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2017-segunda-aplicacao/segundo-dia",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica (índice da prova)"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Moléculas, células e tecidos",
+    "topico": "Metabolismo energético: fotossíntese e respiração",
+    "subtopico": "CO₂ como fonte primária de carbono em vias metabólicas"
+   },
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Moléculas, células e tecidos",
+    "topico": "Biotecnologia e sustentabilidade",
+    "subtopico": "Cianobactéria transgênica para biocombustível"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** ler um esquema metabólico e identificar a origem do carbono.\n\n**O que facilita:** os X marcam as vias bloqueadas, eliminando C e E.\n\n**O que dificulta:** o ácido graxo (A) aparece logo antes do produto e parece \"a matéria-prima\"; e D confunde informação genética com matéria.\n\n**Sem resolução publicada encontrada:** o limite de buscas da rodada acabou antes desta questão e não localizei página de resolução específica. Resolvi por dois caminhos (seguir as setas até a origem e eliminar pelas vias bloqueadas e pela natureza do gene), e ambos levam a B, igual ao gabarito oficial.\n\n**Dados do INEP:** H8 (identificar etapas em processos de obtenção, transformação, utilização ou reciclagem de recursos naturais, energéticos ou matérias-primas, considerando processos biológicos, químicos ou físicos neles envolvidos); sem nível de dificuldade divulgado.",
+   "em_sala": "Peça que os alunos refaçam o esquema destacando em cores as vias ativas e as bloqueadas e expliquem por que bloquear vias aumenta a produção.",
+   "atualidades": "Biocombustíveis de microalgas e cianobactérias são pesquisados por não competirem com terras agrícolas; o custo de cultivo ainda é o principal obstáculo.",
+   "recursos": [
+    {
+     "titulo": "Prova do ENEM 2017 Segunda Aplicação, 2º dia: índice das questões com gabarito comentado (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2017-segunda-aplicacao/segundo-dia",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2017-segunda-aplicacao/segundo-dia"
+  ]
+ },
+ "126": {
+  "enunciado": "A física nuclear desenvolveu aplicações para a radiação **de grande penetração no corpo humano**, emitida no decaimento de núcleos instáveis, como no tratamento do câncer.\n\nA pergunta: que radiação é essa?",
+  "correta": "Das radiações emitidas por **núcleos** em decaimento (alfa, beta, gama), a de maior penetração é a **gama**: é uma onda eletromagnética de altíssima energia, sem carga e sem massa, que atravessa o corpo e pode destruir células tumorais (por exemplo, na bomba de cobalto-60).\n\nResposta **C**.",
+  "distratores": {
+   "A": "Beta (elétrons) penetra pouco: alguns milímetros de tecido.",
+   "B": "Alfa (núcleos de hélio) é a menos penetrante: é barrada por uma folha de papel ou pela pele.",
+   "D": "Raios X também penetram muito, mas são produzidos pela eletrosfera (desaceleração de elétrons), não pelo **decaimento nuclear** citado no texto.",
+   "E": "Ultravioleta é pouco penetrante (age na pele) e não vem do núcleo."
+  },
+  "dica": "O texto fala em decaimento de núcleos. Entre alfa, beta e gama, qual atravessa mais matéria?",
+  "recursos": [
+   {
+    "titulo": "Prova do ENEM 2017 Segunda Aplicação, 2º dia: índice das questões com gabarito comentado (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2017-segunda-aplicacao/segundo-dia",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica (índice da prova)"
+   },
+   {
+    "titulo": "Radiação (inclui o ultravioleta)",
+    "url": "https://pt.wikipedia.org/wiki/Radia%C3%A7%C3%A3o",
+    "tipo": "wikipedia",
+    "trecho": "dica",
+    "credito": "Wikipédia"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Química",
+    "conteudo": "Transformações Químicas e Energia",
+    "topico": "Conceitos fundamentais da radioatividade",
+    "subtopico": "Poder de penetração das radiações alfa, beta e gama"
+   },
+   {
+    "disciplina": "Física",
+    "conteudo": "Oscilações, ondas, óptica e radiação",
+    "topico": "Ondas em diferentes meios de propagação",
+    "subtopico": "Radiação gama na radioterapia"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** comparar o poder de penetração das radiações nucleares.\n\n**O que facilita:** é conteúdo clássico (alfa < beta < gama).\n\n**O que dificulta:** raios X também são usados em medicina e muito penetrantes; o detalhe \"decaimento dos núcleos\" é o que os exclui.\n\n**Sem resolução publicada encontrada:** o limite de buscas da rodada acabou antes desta questão e não localizei página de resolução específica. Resolvi por dois caminhos (ordem de penetração alfa < beta < gama e origem nuclear da radiação, que exclui raios X e UV), e ambos levam a C, igual ao gabarito oficial.\n\n**Dados do INEP:** H2 (associar a solução de problemas de comunicação, transporte, saúde ou outro, com o correspondente desenvolvimento científico e tecnológico); sem nível de dificuldade divulgado.",
+   "em_sala": "Mostre um esquema com papel, alumínio e chumbo barrando alfa, beta e gama, e discuta por que salas de radioterapia têm paredes grossas de concreto.",
+   "atualidades": "O acidente com césio-137 em Goiânia (1987), que emitia beta e gama, começou com um aparelho de radioterapia abandonado.",
+   "recursos": [
+    {
+     "titulo": "Prova do ENEM 2017 Segunda Aplicação, 2º dia: índice das questões com gabarito comentado (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2017-segunda-aplicacao/segundo-dia",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Radiação (inclui o ultravioleta)",
+     "url": "https://pt.wikipedia.org/wiki/Radia%C3%A7%C3%A3o",
+     "tipo": "wikipedia"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2017-segunda-aplicacao/segundo-dia"
+  ]
+ },
+ "127": {
+  "enunciado": "Os **distúrbios por deficiência de iodo** são graves para a saúde e o desenvolvimento. No Brasil, uma lei obriga a adição de **iodeto de potássio** ao sal de cozinha.\n\nA pergunta: essa medida previne problemas em qual glândula?",
+  "correta": "O iodo é matéria-prima dos hormônios da **tireoide** (T3 e T4), que regulam o metabolismo e o desenvolvimento do sistema nervoso. Sem iodo suficiente, a glândula cresce (**bócio**) e, na gestação e na infância, pode haver deficiência intelectual grave (cretinismo).\n\nResposta **B**.",
+  "distratores": {
+   "A": "A hipófise controla a tireoide pelo TSH, mas seus hormônios não contêm iodo.",
+   "C": "O pâncreas produz insulina e glucagon; não usa iodo.",
+   "D": "As suprarrenais produzem adrenalina e corticoides, sem iodo.",
+   "E": "As paratireoides produzem paratormônio, que regula o cálcio; apesar de ficarem junto à tireoide, não usam iodo."
+  },
+  "dica": "O bócio, conhecido como \"papo\", é o inchaço de qual glândula?",
+  "recursos": [
+   {
+    "titulo": "Prova do ENEM 2017 Segunda Aplicação, 2º dia: índice das questões com gabarito comentado (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2017-segunda-aplicacao/segundo-dia",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica (índice da prova)"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Identidade dos seres vivos",
+    "topico": "Embriologia, anatomia e fisiologia humana",
+    "subtopico": "Tireoide, hormônios iodados e bócio"
+   },
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Qualidade de vida das populações humanas",
+    "topico": "Principais doenças que afetam a população brasileira: caracterização, prevenção e profilaxia",
+    "subtopico": "Iodação do sal como política de saúde pública"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** associar o iodo à tireoide.\n\n**O que facilita:** é uma relação muito conhecida.\n\n**O que dificulta:** a paratireoide (E) tem nome parecido e fica na mesma região.\n\n**Sem resolução publicada encontrada:** o limite de buscas da rodada acabou antes desta questão e não localizei página de resolução específica. Resolvi por dois caminhos (composição dos hormônios T3/T4 e eliminação pelas funções das outras glândulas), e ambos levam a B, igual ao gabarito oficial.\n\n**Dados do INEP:** H2 (associar a solução de problemas de comunicação, transporte, saúde ou outro, com o correspondente desenvolvimento científico e tecnológico); sem nível de dificuldade divulgado.",
+   "em_sala": "Peça que os alunos leiam o rótulo do sal de cozinha de casa e pesquisem o teor de iodo exigido pela Anvisa.",
+   "atualidades": "A iodação do sal reduziu drasticamente o bócio endêmico no Brasil; hoje a preocupação também é o excesso de sal (e de iodo) na dieta.",
+   "recursos": [
+    {
+     "titulo": "Prova do ENEM 2017 Segunda Aplicação, 2º dia: índice das questões com gabarito comentado (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2017-segunda-aplicacao/segundo-dia",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2017-segunda-aplicacao/segundo-dia"
+  ]
+ },
+ "128": {
+  "enunciado": "O cheiro do **zorrilho** vem de um feromônio com **isomeria trans** e um **grupo tiol** (–SH). As alternativas trazem cinco estruturas:\n\nA) CH₂=C(CH₃)–CH₂SH; B) CH₃–CH=CH–CH₂SH com CH₃ e CH₂SH em **lados opostos**; C) a mesma cadeia com CH₃ e CH₂SH do **mesmo lado**; D) CH₂=C(CH₃)–S–CH₃; E) CH₃–CH=CH–S–CH₃ com CH₃ e S–CH₃ do mesmo lado.\n\nA pergunta: qual é a estrutura do feromônio?",
+  "correta": "Duas exigências:\n\n1. **Tiol:** –SH ligado à cadeia. D e E têm **S–CH₃** (o enxofre entre dois carbonos, um tioéter), não tiol. Sobram A, B e C.\n2. **Trans:** para haver isomeria geométrica, cada carbono da dupla precisa ter dois ligantes diferentes. Em A, um carbono da dupla tem dois H: não há cis/trans. Entre B e C, em **B** os grupos maiores (CH₃ e CH₂SH) estão em lados **opostos** da dupla: **trans**.\n\nResposta **B** (trans-but-2-eno-1-tiol).",
+  "distratores": {
+   "A": "Tem tiol, mas um carbono da dupla tem dois hidrogênios iguais: não existe isomeria cis/trans.",
+   "C": "Tem tiol e isomeria geométrica, mas CH₃ e CH₂SH estão do **mesmo lado**: é o isômero **cis**.",
+   "D": "Não tem tiol (o enxofre está entre dois carbonos) e não tem isomeria geométrica.",
+   "E": "Tem isomeria geométrica, mas na forma **cis** (CH₃ e S–CH₃ do mesmo lado) e sem grupo tiol."
+  },
+  "dica": "Procure primeiro o –SH na ponta da cadeia; depois veja se os grupos maiores da dupla estão em lados opostos.",
+  "recursos": [
+   {
+    "titulo": "Prova do ENEM 2017 Segunda Aplicação, 2º dia: índice das questões com gabarito comentado (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2017-segunda-aplicacao/segundo-dia",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica (índice da prova)"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Química",
+    "conteudo": "Compostos de Carbono",
+    "topico": "Principais funções orgânicas",
+    "subtopico": "Tiol (mercaptana) e isomeria geométrica trans"
+   },
+   {
+    "disciplina": "Química",
+    "conteudo": "Compostos de Carbono",
+    "topico": "Características gerais dos compostos orgânicos",
+    "subtopico": "Condição para isomeria cis/trans em alcenos"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** reconhecer função tiol e isomeria geométrica em fórmulas estruturais.\n\n**O que facilita:** os critérios estão explícitos no texto.\n\n**O que dificulta:** E tem enxofre e uma dupla com isomeria, o que atrai quem não diferencia tiol de tioéter.\n\n**Sem resolução publicada encontrada:** o limite de buscas da rodada acabou antes desta questão e não localizei página de resolução específica. Resolvi por dois caminhos (filtrar primeiro pelo tiol e depois pela isomeria; e o inverso, filtrar primeiro pelas estruturas com isomeria trans e depois pelo –SH), e ambos levam a B, igual ao gabarito oficial.\n\n**Dados do INEP:** H24 (utilizar códigos e nomenclatura da química para caracterizar materiais, substâncias ou transformações químicas); sem nível de dificuldade divulgado.",
+   "em_sala": "Monte com modelos moleculares (ou bolinhas e palitos) o but-2-eno-1-tiol nas formas cis e trans e mostre que não dá para girar uma na outra sem quebrar a ligação dupla.",
+   "atualidades": "Mercaptanas (tióis) de cheiro forte são adicionadas ao gás de cozinha, que é inodoro, para que vazamentos sejam percebidos.",
+   "recursos": [
+    {
+     "titulo": "Prova do ENEM 2017 Segunda Aplicação, 2º dia: índice das questões com gabarito comentado (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2017-segunda-aplicacao/segundo-dia",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2017-segunda-aplicacao/segundo-dia"
+  ]
+ },
+ "129": {
+  "enunciado": "Uma lâmpada está ligada a **duas pilhas de 1,5 V em série**. O voltímetro na lâmpada marca **2,78 V** e a corrente é **94,2 mA**.\n\nA pergunta: qual é, aproximadamente, a resistência interna das pilhas?",
+  "correta": "**Caminho 1 (queda de tensão):** a força eletromotriz total é 2 × 1,5 = 3,0 V. Na lâmpada chegam 2,78 V; o restante \"se perde\" dentro das pilhas: 3,0 − 2,78 = 0,22 V.\n\nr = 0,22 V ÷ 0,0942 A ≈ **2,3 Ω**.\n\n**Caminho 2 (equação do gerador):** U = ε − r·i → 2,78 = 3,0 − r × 0,0942 → r ≈ 2,34 Ω.\n\nResposta **D** (resistência interna do conjunto das duas pilhas; conferido em Python: 2,335 Ω).",
+  "distratores": {
+   "A": "0,021 ≈ 0,22 × 0,0942: multiplicou a queda de tensão pela corrente em vez de dividir; isso dá uma potência (W), não uma resistência (conferido).",
+   "B": "0,22 é a queda de tensão interna em **volts**; faltou dividir pela corrente.",
+   "C": "0,26 Ω não foi reproduzido por nenhum erro comum que eu tenha testado; é cerca de nove vezes menor que o valor correto.",
+   "E": "29 Ω ≈ 2,78 ÷ 0,0942: é a resistência da **lâmpada**, não das pilhas (conferido)."
+  },
+  "dica": "Quanto da tensão das pilhas \"sumiu\" antes de chegar à lâmpada? Divida isso pela corrente.",
+  "recursos": [
+   {
+    "titulo": "Prova do ENEM 2017 Segunda Aplicação, 2º dia: índice das questões com gabarito comentado (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2017-segunda-aplicacao/segundo-dia",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica (índice da prova)"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Física",
+    "conteudo": "Fenômenos Elétricos e Magnéticos",
+    "topico": "Circuitos elétricos simples",
+    "subtopico": "Resistência interna de gerador: U = ε − r·i"
+   },
+   {
+    "disciplina": "Física",
+    "conteudo": "Fenômenos Elétricos e Magnéticos",
+    "topico": "Medidores elétricos",
+    "subtopico": "Leitura de voltímetro e amperímetro"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** usar a equação do gerador real.\n\n**O que facilita:** a diferença 3,00 − 2,78 é simples.\n\n**O que dificulta:** converter 94,2 mA para 0,0942 A e não confundir com a resistência da lâmpada (29 Ω, E, conferida).\n\n**Sem resolução publicada encontrada:** o limite de buscas da rodada acabou antes desta questão e não localizei página de resolução específica. Resolvi por dois caminhos (queda de tensão interna dividida pela corrente e equação do gerador), e ambos dão cerca de 2,3 Ω, igual ao gabarito oficial.\n\n**Dados do INEP:** H5 (dimensionar circuitos ou dispositivos elétricos de uso cotidiano); sem nível de dificuldade divulgado.",
+   "em_sala": "Meça com multímetro a tensão de uma pilha em aberto e depois ligada a uma lâmpada; a diferença, dividida pela corrente, dá a resistência interna. Repita com pilha velha e nova.",
+   "atualidades": "A resistência interna cresce à medida que a pilha se descarrega; é por isso que um aparelho pode \"morrer\" mesmo com o multímetro ainda mostrando 1,4 V em aberto.",
+   "recursos": [
+    {
+     "titulo": "Prova do ENEM 2017 Segunda Aplicação, 2º dia: índice das questões com gabarito comentado (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2017-segunda-aplicacao/segundo-dia",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2017-segunda-aplicacao/segundo-dia"
+  ]
+ },
+ "130": {
+  "enunciado": "Um teste de DNA mostra as bandas (barras escuras) da **mãe**, do **pai** e de cinco jovens (I a V). As bandas correspondem a trechos de DNA compartilhados.\n\nA pergunta: qual jovem é filho do casal?",
+  "correta": "Um filho herda metade do DNA da mãe e metade do pai. Logo, **toda banda do filho precisa aparecer na mãe ou no pai**.\n\nNa figura, as bandas do jovem **III** estão nas alturas 1ª e 4ª (presentes na mãe) e 2ª e 9ª (presentes no pai). Os outros jovens têm pelo menos uma banda que não existe em nenhum dos dois. Resposta **C**.",
+  "distratores": {
+   "A": "O jovem I tem bandas (por exemplo, a 3ª de cima para baixo) que não aparecem na mãe nem no pai.",
+   "B": "O jovem II tem bandas embaixo (11ª e 12ª posições) ausentes nos dois pais.",
+   "D": "O jovem IV tem bandas (como a última) que nenhum dos pais possui.",
+   "E": "O jovem V tem a 3ª banda e a última, ausentes nos dois pais."
+  },
+  "dica": "Para cada jovem, confira banda por banda: ela aparece na coluna da mãe ou do pai?",
+  "recursos": [
+   {
+    "titulo": "Questão 130 da prova azul do 2º dia do ENEM 2017 Segunda Aplicação: gabarito comentado (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2017-segunda-aplicacao/segundo-dia/o-resultado-de-um-teste-de-dna-para-identificar-o-filho-de-um-casal-entre-cinco-jovens/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Moléculas, células e tecidos",
+    "topico": "Aplicações de tecnologias relacionadas ao DNA a investigações científicas, determinação da paternidade, investigação criminal e identificação de indivíduos",
+    "subtopico": "Leitura de perfil de bandas de DNA em teste de parentesco"
+   },
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Hereditariedade e diversidade da vida",
+    "topico": "Princípios básicos que regem a transmissão de características hereditárias",
+    "subtopico": "Herança de metade do material genético de cada genitor"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** interpretar um teste de DNA por eletroforese.\n\n**O que facilita:** basta comparar posições das barras.\n\n**O que dificulta:** a leitura exige atenção linha a linha; alguns jovens compartilham várias bandas com um dos pais.\n\n**Dados do INEP:** H13 (reconhecer mecanismos de transmissão da vida, prevendo ou explicando a manifestação de características dos seres vivos); sem nível de dificuldade divulgado.",
+   "em_sala": "Imprima a figura e peça que os alunos tracem linhas horizontais em cada banda dos jovens, marcando com M ou P a origem de cada uma.",
+   "atualidades": "Os testes de DNA usados em paternidade e na identificação de vítimas analisam marcadores chamados STRs; bancos genéticos de perfis criminais ampliaram seu uso no Brasil.",
+   "recursos": [
+    {
+     "titulo": "Questão 130 da prova azul do 2º dia do ENEM 2017 Segunda Aplicação: gabarito comentado (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2017-segunda-aplicacao/segundo-dia/o-resultado-de-um-teste-de-dna-para-identificar-o-filho-de-um-casal-entre-cinco-jovens/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2017-segunda-aplicacao/segundo-dia/o-resultado-de-um-teste-de-dna-para-identificar-o-filho-de-um-casal-entre-cinco-jovens/"
+  ]
  }
 }
