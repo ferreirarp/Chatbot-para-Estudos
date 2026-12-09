@@ -4062,8 +4062,8 @@
   "enunciado": "Um paciente tinha LDL (\"colesterol ruim\") de **280 mg/dL**. Após um mês, a taxa **caiu 25%**; no mês seguinte, **caiu mais 20%**. A classificação é: ótima < 100; próxima de ótima 100–129; limite 130–159; alta 160–189; muito alta ≥ 190.\n\nA pergunta: qual a classificação após o segundo exame?",
   "correta": "Reduções sucessivas se aplicam **uma sobre a outra**:\n\n- após 25%: 280 × 0,75 = **210**\n- após mais 20%: 210 × 0,80 = **168 mg/dL**\n\n168 está entre 160 e 189: **alta**. Resposta **D**.",
   "distratores": {
-   "A": "Ótima exigiria menos de 100 mg/dL, redução de mais de 64%; não sai das contas.",
-   "B": "Próxima de ótima (100–129) também exigiria redução muito maior que a obtida; o valor não corresponde a um erro de conta comum.",
+   "A": "Ótima (menos de 100) é a faixa de quem lê \"reduziu 25%\" como \"passou a 25%\": 280 × 0,25 = 70 mg/dL (e, aplicando depois os 20%, o valor fica ainda menor). Mas reduzir 25% é ficar com 75%: 280 × 0,75 = 210.",
+   "B": "Próxima de ótima (100–129) é a faixa de quem soma **o quanto caiu** em vez de achar o valor final: 25% de 280 = 70 e 20% de 210 = 42, total 112 mg/dL. Esse 112 é a **redução**; a taxa que sobra é 280 − 112 = 168.",
    "C": "Limite vem de **somar** as reduções (25% + 20% = 45%): 280 × 0,55 = 154. Mas a segunda redução incide sobre 210, não sobre 280.",
    "E": "Muito alta seria a situação inicial (280) ou após só o primeiro mês (210); depois das duas reduções a taxa é 168."
   },
@@ -4097,7 +4097,7 @@
    }
   ],
   "professor": {
-   "analise": "**Objetivo:** aplicar porcentagens sucessivas e localizar o resultado numa tabela.\n\n**O que facilita:** contas pequenas.\n\n**O que dificulta:** o erro de somar os percentuais leva exatamente à faixa \"limite\" (C). Contas refeitas em Python (168 e 154).\n\n**Sem resolução específica consultada:** o limite de buscas da sessão acabou antes desta questão (só a prova resolvida do 2º dia hospedada no e-Disciplinas da USP e o índice do Descomplica apareceram nas buscas). Por isso a resposta foi refeita por dois caminhos, descritos acima, e confere com o gabarito oficial.\n\n**Dados do INEP:** H4 (avaliar a razoabilidade de um resultado numérico na construção de argumentos); fácil.",
+   "analise": "**Objetivo:** aplicar porcentagens sucessivas e localizar o resultado numa tabela.\n\n**O que facilita:** contas pequenas.\n\n**O que dificulta:** o erro de somar os percentuais leva exatamente à faixa \"limite\" (C). Contas refeitas em Python (168 e 154); as faixas de A (280 × 0,25 = 70) e B (redução total 70 + 42 = 112) também foram conferidas.\n\n**Sem resolução específica consultada:** o limite de buscas da sessão acabou antes desta questão (só a prova resolvida do 2º dia hospedada no e-Disciplinas da USP e o índice do Descomplica apareceram nas buscas). Por isso a resposta foi refeita por dois caminhos, descritos acima, e confere com o gabarito oficial.\n\n**Dados do INEP:** H4 (avaliar a razoabilidade de um resultado numérico na construção de argumentos); fácil.",
    "em_sala": "Compare com promoções \"20% + 10% de desconto\" e peça que os alunos calculem o desconto real; depois retome a questão do LDL.",
    "atualidades": "As diretrizes brasileiras de dislipidemia passaram a usar metas de LDL conforme o risco cardiovascular de cada pessoa, e não uma única tabela de faixas.",
    "recursos": [
@@ -4312,7 +4312,7 @@
   "distratores": {
    "A": "64 é 192 ÷ 3: usa o 3 do raio dos furos (r = x/3), que não tem relação com a redução pedida.",
    "C": "24 é 192 ÷ 8, uma redução linear a 1/8, que reduziria a área a 1/64.",
-   "D": "21 é aproximadamente 192 ÷ 9, mistura o 3 do raio elevado ao quadrado; não corresponde à redução de área pedida.",
+   "D": "Com tamanho 21, a razão linear seria 21/192 ≈ 0,11 e a área pintada cairia a cerca de 1/84, não a 1/16. Não achamos uma conta que leve exatamente a 21 (o mais próximo é 192 ÷ 9 ≈ 21,3, sem justificativa no enunciado).",
    "E": "12 é 192 ÷ 16: aplica o fator de área (1/16) direto ao tamanho, como se a área variasse linearmente com o tamanho."
   },
   "dica": "Em figuras semelhantes: se as medidas lineares mudam k vezes, as **áreas** mudam **k²** vezes (e volumes, k³).",
@@ -4345,7 +4345,7 @@
    }
   ],
   "professor": {
-   "analise": "**Objetivo:** aplicar a relação entre razão de semelhança e razão de áreas.\n\n**O que facilita:** basta perceber que o fator é a raiz de 1/16.\n\n**O que dificulta:** o texto traz dados desnecessários (r = x/3) que levam a contas inúteis; quem aplica 1/16 direto ao tamanho marca E. Valores conferidos em Python.\n\n**Sem resolução específica consultada:** o limite de buscas da sessão acabou antes desta questão (só a prova resolvida do 2º dia hospedada no e-Disciplinas da USP e o índice do Descomplica apareceram nas buscas). Por isso a resposta foi refeita por dois caminhos, descritos acima, e confere com o gabarito oficial.\n\n**Dados do INEP:** H23 (avaliar propostas de intervenção na realidade utilizando conhecimentos algébricos); dificílima.",
+   "analise": "**Objetivo:** aplicar a relação entre razão de semelhança e razão de áreas.\n\n**O que facilita:** basta perceber que o fator é a raiz de 1/16.\n\n**O que dificulta:** o texto traz dados desnecessários (r = x/3) que levam a contas inúteis; quem aplica 1/16 direto ao tamanho marca E. Valores conferidos em Python; para 21 não achamos origem.\n\n**Sem resolução específica consultada:** o limite de buscas da sessão acabou antes desta questão (só a prova resolvida do 2º dia hospedada no e-Disciplinas da USP e o índice do Descomplica apareceram nas buscas). Por isso a resposta foi refeita por dois caminhos, descritos acima, e confere com o gabarito oficial.\n\n**Dados do INEP:** H23 (avaliar propostas de intervenção na realidade utilizando conhecimentos algébricos); dificílima.",
    "em_sala": "Recorte quadrados de papel de lados 4 cm e 1 cm e peça que os alunos verifiquem quantos quadradinhos menores cabem no maior (16). Relacione com o tamanho de fonte em um editor de texto.",
    "atualidades": "Fontes e modos \"econômicos\" de impressão são vendidos como forma de reduzir gasto de tinta e de cartuchos descartados; escolas e órgãos públicos já testaram essas fontes.",
    "recursos": [
@@ -4372,7 +4372,7 @@
   "correta": "Olhando a figura, em cada coluna x os pontos vão de y = 0 até **y = x** (na coluna 5, por exemplo, de 0 a 5), e x vai até 10. Então:\n\n**0 ≤ y ≤ x ≤ 10**.\n\nTeste com pontos: (10, 10) está na figura e satisfaz; (2, 5) não está e não satisfaz (5 > 2). Resposta **B**.",
   "distratores": {
    "A": "0 ≤ x ≤ y ≤ 10 descreve o triângulo **acima** da diagonal (y maior que x), espelhado em relação ao da figura.",
-   "C": "Descreve o **quadrado** inteiro de 0 a 10 nos dois eixos, com o dobro de pontos.",
+   "C": "Descreve o **quadrado** inteiro de 0 a 10 nos dois eixos: 121 pontos, em vez dos 66 do triângulo.",
    "D": "x + y ≤ 10 é o triângulo sob a reta x + y = 10 (de (0, 10) a (10, 0)); o ponto (10, 10) da figura ficaria de fora.",
    "E": "x + y ≤ 20 inclui todo o quadrado 10 × 10 e mais pontos além dele."
   },
@@ -4680,7 +4680,7 @@
   "enunciado": "Um mapa tem escala **1 : 58 000 000**. Nele, o segmento que liga um navio a uma marca de tesouro mede **7,6 cm**.\n\nA pergunta: qual a medida real, em **quilômetros**?",
   "correta": "Escala 1 : 58 000 000 quer dizer: 1 cm no mapa = 58 000 000 cm reais.\n\n- 7,6 cm × 58 000 000 = **440 800 000 cm**\n- 1 km = 100 000 cm → 440 800 000 ÷ 100 000 = **4 408 km**\n\nResposta **A**.",
   "distratores": {
-   "B": "7 632 vem de **dividir** 58 000 000 por 7,6 (≈ 7 631 579) e converter para km: operação invertida.",
+   "B": "7 632 vem de **dividir** 58 000 000 por 7,6 (≈ 7 631 579) e depois por 1 000, como se o resultado estivesse em metros: operação invertida e conversão errada.",
    "C": "44 080 é o resultado em **hectômetros** (divide por 10 000 em vez de 100 000): erro de uma casa na conversão.",
    "D": "76 316 vem de dividir 58 000 000 por 7,6 e por 100: mesma inversão da B, com outra conversão.",
    "E": "440 800 é o resultado em **decâmetros** (divide por 1 000): erro de duas casas na conversão para km."
@@ -4859,7 +4859,7 @@
   "enunciado": "Um gráfico de ícones mostra as vendas de carros elétricos da marca A: **2014 — 1 ícone**, **2015 — 2 ícones**, **2016 — 5 ícones**. O texto diz que em 2016 a marca vendeu **360 unidades a mais** que em 2015.\n\nA pergunta: qual a **média anual** de carros vendidos nesses três anos?",
   "correta": "1. Diferença 2016 − 2015 = 5 − 2 = **3 ícones = 360 carros** → cada ícone vale **120 carros**.\n2. Vendas: 2014 = 120; 2015 = 240; 2016 = 600. Total = 8 ícones = **960**.\n3. Média anual: 960 ÷ 3 = **320**.\n\nResposta **D**.",
   "distratores": {
-   "A": "192 é 960 ÷ 5: divide o total pelo número de ícones de 2016 em vez de pelo número de anos.",
+   "A": "192 sai de achar que os **5 ícones de 2016** valem 360 carros (360 ÷ 5 = 72 por ícone): 8 × 72 = 576 e 576 ÷ 3 = 192. Mas 360 é a **diferença** entre 2016 e 2015 (3 ícones), não o total de 2016. (O mesmo 192 aparece em 960 ÷ 5.)",
    "B": "240 são as vendas de **2015** (que também é a mediana dos três anos), ou 960 ÷ 4; não é a média dos três anos.",
    "C": "252 não corresponde a uma conta simples com os dados; não achamos a origem.",
    "E": "420 é a média só de 2015 e 2016 ((240 + 600) ÷ 2), esquecendo 2014."
@@ -5223,8 +5223,8 @@
   "correta": "Média ponderada ≥ 60:\n\n0,2·46 + 0,1·60 + 0,3·50 + 0,4·x ≥ 60\n9,2 + 6 + 15 + 0,4x ≥ 60\n30,2 + 0,4x ≥ 60\n0,4x ≥ 29,8 → **x ≥ 74,5**.\n\nConferência: 30,2 + 0,4 × 74,5 = 30,2 + 29,8 = 60. Resposta **C**.",
   "distratores": {
    "A": "29,8 é o que falta **na média** (60 − 30,2); faltou dividir pelo peso 0,4 da quarta prova.",
-   "B": "Com 71,0 a média seria 58,6, abaixo de 60; não achamos uma conta errada comum que leve a esse valor.",
-   "D": "75,5 dá média 60,4: aprova, mas não é o **mínimo**; não achamos a origem desse valor.",
+   "B": "71,0 sai de **trocar os pesos das duas primeiras provas** (46 com 10% e 60 com 20%): 0,2·60 + 0,1·46 + 0,3·50 = 31,6, e (60 − 31,6) ÷ 0,4 = 71. Com os pesos certos, 71,0 dá média 58,6, abaixo de 60.",
+   "D": "75,5 é 30,2 ÷ 0,4: divide pelo peso o que o aluno **já tem** (30,2) em vez do que **falta** (60 − 30,2 = 29,8). A nota 75,5 aprova (média 60,4), mas não é o mínimo.",
    "E": "84,0 vem de usar **média simples** (4 × 60 − 46 − 60 − 50 = 84), ignorando os pesos."
   },
   "dica": "Média ponderada: some **nota × peso**; a nota que falta é (meta − parte já garantida) ÷ peso dela.",
@@ -5258,7 +5258,7 @@
    }
   ],
   "professor": {
-   "analise": "**Objetivo:** usar média ponderada para encontrar um valor desconhecido.\n\n**O que facilita:** os pesos estão em porcentagem e somam 100%.\n\n**O que dificulta:** lembrar de dividir pelo peso (A) e não usar média simples (E). Contas conferidas em Python; para 71,0 e 75,5 não achamos origem.\n\n**Fonte:** a página desta questão no Descomplica apareceu nas buscas (com o gabarito), mas o limite de buscas da sessão acabou antes de procurar outras resoluções. Por isso a resposta foi refeita por dois caminhos, descritos acima, e confere com o gabarito oficial.\n\n**Dados do INEP:** H28 (resolver situação-problema que envolva conhecimentos de estatística e probabilidade); mediana.",
+   "analise": "**Objetivo:** usar média ponderada para encontrar um valor desconhecido.\n\n**O que facilita:** os pesos estão em porcentagem e somam 100%.\n\n**O que dificulta:** lembrar de dividir pelo peso (A) e não usar média simples (E). Contas conferidas em Python; 71,0 sai da troca dos pesos das duas primeiras provas e 75,5 de dividir 30,2 (em vez de 29,8) por 0,4, ambos conferidos.\n\n**Fonte:** a página desta questão no Descomplica apareceu nas buscas (com o gabarito), mas o limite de buscas da sessão acabou antes de procurar outras resoluções. Por isso a resposta foi refeita por dois caminhos, descritos acima, e confere com o gabarito oficial.\n\n**Dados do INEP:** H28 (resolver situação-problema que envolva conhecimentos de estatística e probabilidade); mediana.",
    "em_sala": "Peça que cada aluno calcule, com os pesos da própria escola, quanto precisa na próxima prova para atingir a média; compare com quem usaria média simples.",
    "atualidades": "A nota do ENEM em cursos do Sisu também é uma média ponderada, com pesos diferentes por área definidos por cada curso.",
    "recursos": [
@@ -5349,7 +5349,7 @@
    "A": "62,3% é a média dos **três** valores do gráfico ((67 + 59 + 61) ÷ 3), não a interpolação para 2014.",
    "C": "63,5% não corresponde à interpolação entre 2013 e 2015; não achamos uma conta errada comum que leve a ele.",
    "D": "64% é a média de 2013 e **2017** ((67 + 61) ÷ 2), que usa o intervalo errado.",
-   "E": "65,5% não sai das contas com os dados do gráfico; não achamos a origem."
+   "E": "65,5% sai de interpolar **direto de 2013 a 2017**, pulando o dado de 2015: (61 − 67) ÷ 4 = −1,5 ponto por ano, e 67 − 1,5 = 65,5. O enunciado manda usar a variação linear de 2013 a 2015."
   },
   "dica": "Variação linear entre dois anos: o ano do **meio** tem o valor **médio** dos dois extremos.",
   "recursos": [
@@ -5381,7 +5381,7 @@
    }
   ],
   "professor": {
-   "analise": "**Objetivo:** estimar um valor intermediário supondo variação linear.\n\n**O que facilita:** 2014 está exatamente no meio de 2013 e 2015.\n\n**O que dificulta:** escolher o intervalo certo (D usa 2013–2017) e não fazer médias desnecessárias (A). Valores conferidos em Python; para 63,5% e 65,5% não achamos origem.\n\n**Sem resolução específica consultada:** o limite de buscas da sessão acabou antes desta questão (só a prova resolvida do 2º dia hospedada no e-Disciplinas da USP e o índice do Descomplica apareceram nas buscas). Por isso a resposta foi refeita por dois caminhos, descritos acima, e confere com o gabarito oficial.\n\n**Dados do INEP:** H24 (utilizar informações expressas em gráficos ou tabelas para fazer inferências); fácil.",
+   "analise": "**Objetivo:** estimar um valor intermediário supondo variação linear.\n\n**O que facilita:** 2014 está exatamente no meio de 2013 e 2015.\n\n**O que dificulta:** escolher o intervalo certo (D usa 2013–2017) e não fazer médias desnecessárias (A). Valores conferidos em Python; 65,5% vem de interpolar de 2013 a 2017 ignorando 2015; para 63,5% não achamos origem.\n\n**Sem resolução específica consultada:** o limite de buscas da sessão acabou antes desta questão (só a prova resolvida do 2º dia hospedada no e-Disciplinas da USP e o índice do Descomplica apareceram nas buscas). Por isso a resposta foi refeita por dois caminhos, descritos acima, e confere com o gabarito oficial.\n\n**Dados do INEP:** H24 (utilizar informações expressas em gráficos ou tabelas para fazer inferências); fácil.",
    "em_sala": "Peça que os alunos estimem 2016 com o mesmo raciocínio (60%) e discutam se a hipótese de variação linear é realista para campanhas de vacinação.",
    "atualidades": "A vacinação antirrábica de cães e gatos é gratuita no SUS; a queda de coberturas vacinais em geral virou preocupação de saúde pública no Brasil nos últimos anos.",
    "recursos": [
@@ -5410,7 +5410,7 @@
    "A": "X > 1 500 vem só de \"guindaste até 1 cm\"; não limita por cima e ignora a esteira.",
    "B": "X < 3 000 vem só de \"guindaste com pelo menos 0,5 cm\"; falta o limite inferior e a condição da esteira.",
    "D": "1 500 < X < 3 000 atende só ao guindaste; com X = 2 500, por exemplo, a esteira teria 3,6 cm, menos que 4 cm.",
-   "E": "2 250 < X < 3 000 é justamente a faixa em que a esteira fica **com 4 cm ou menos**: inverte a desigualdade da esteira."
+   "E": "2 250 < X < 3 000 é justamente a faixa em que a esteira fica **com menos de 4 cm**: inverte a desigualdade da esteira."
   },
   "dica": "Escala 1 : X → **desenho = real ÷ X**. Monte uma desigualdade para cada exigência e faça a **interseção**.",
   "recursos": [
@@ -5529,9 +5529,9 @@
   "enunciado": "A **rosa dos ventos** divide o círculo em 8 direções iguais (45° entre vizinhas): N, NE, L, SE, S, SO, O, NO. Uma câmera aponta para o **Oeste** e faz: **135° anti-horário**, depois **60° horário**, depois **45° anti-horário**. Em seguida, precisa ir para o **Noroeste (NO)** com o **menor giro possível**.\n\nA pergunta: que giro fazer?",
   "correta": "Some os giros com sinal (anti-horário +, horário −): +135 − 60 + 45 = **+120°** anti-horário a partir do Oeste.\n\nNo sentido anti-horário a partir do Oeste: SO (45°), S (90°), SE (135°). Então +120° fica **15° antes do SE**, entre S e SE.\n\nDali até o NO:\n- pelo sentido **horário**: volta 120° até o Oeste e mais 45° até o NO = **165°**;\n- pelo anti-horário seriam 360° − 165° = 195°.\n\nO menor giro é **165° no sentido horário**. Resposta **E**.",
   "distratores": {
-   "A": "75° horário a partir da posição final leva a câmera para perto do **SO**, não do NO.",
-   "B": "105° anti-horário leva a câmera ao **NE** (passa por SE, L e chega a NE), não ao NO.",
-   "C": "120° anti-horário deixa a câmera 15° além do NE, longe do NO.",
+   "A": "75° horário a partir da posição final leva a câmera exatamente ao **SO**, não ao NO. É a resposta de quem **troca horário por anti-horário** em todos os giros: a câmera ficaria a 120° do Oeste no sentido horário (entre N e NE), e dali faltariam 75° até o NO; com os sentidos trocados, esse giro é chamado de \"horário\".",
+   "B": "105° anti-horário é o menor giro da posição final até o **Nordeste (NE)** (passa por SE e L): é a resposta de quem confunde **Noroeste (NO)** com **Nordeste (NE)**.",
+   "C": "120° anti-horário é só a **soma das três mudanças** (135 − 60 + 45 = 120); repetir esse giro deixa a câmera 15° além do NE, longe do NO.",
    "D": "135° anti-horário deixa a câmera 30° além do NE, entre NE e N; não chega ao NO."
   },
   "dica": "Some os giros com sinal (anti-horário +, horário −) e localize a posição final na rosa; depois compare os dois caminhos até o destino e fique com o **menor**.",
@@ -5564,7 +5564,7 @@
    }
   ],
   "professor": {
-   "analise": "**Objetivo:** compor rotações e achar o menor ângulo até uma direção.\n\n**O que facilita:** os ângulos são múltiplos de 15°.\n\n**O que dificulta:** manter o controle dos sentidos e lembrar de escolher o menor arco (195° anti-horário também chega ao NO, mas não é a opção pedida). A posição final de cada alternativa foi conferida por cálculo; para os distratores não identificamos um erro de conta específico que os gere.\n\n**Sem resolução específica consultada:** o limite de buscas da sessão acabou antes desta questão (só a prova resolvida do 2º dia hospedada no e-Disciplinas da USP e o índice do Descomplica apareceram nas buscas). Por isso a resposta foi refeita por dois caminhos, descritos acima, e confere com o gabarito oficial.\n\n**Dados do INEP:** H6 (interpretar a localização e a movimentação de pessoas/objetos no espaço tridimensional e sua representação no bidimensional); fácil.",
+   "analise": "**Objetivo:** compor rotações e achar o menor ângulo até uma direção.\n\n**O que facilita:** os ângulos são múltiplos de 15°.\n\n**O que dificulta:** manter o controle dos sentidos e lembrar de escolher o menor arco (195° anti-horário também chega ao NO, mas não é a opção pedida). A posição final de cada alternativa foi conferida por cálculo; A (troca dos sentidos), B (confusão NO/NE) e C (soma dos giros) foram reproduzidos por cálculo; para D não identificamos um erro específico.\n\n**Sem resolução específica consultada:** o limite de buscas da sessão acabou antes desta questão (só a prova resolvida do 2º dia hospedada no e-Disciplinas da USP e o índice do Descomplica apareceram nas buscas). Por isso a resposta foi refeita por dois caminhos, descritos acima, e confere com o gabarito oficial.\n\n**Dados do INEP:** H6 (interpretar a localização e a movimentação de pessoas/objetos no espaço tridimensional e sua representação no bidimensional); fácil.",
    "em_sala": "Desenhe uma rosa dos ventos grande no chão e peça que um aluno gire seguindo os comandos enquanto a turma acompanha os ângulos no caderno.",
    "atualidades": "Câmeras de vigilância com giro remoto (PTZ) são comandadas por ângulos, como na questão; o mesmo vale para antenas e radares.",
    "recursos": [
@@ -5715,7 +5715,7 @@
   "correta": "1. Densidade inicial: 100 000 ÷ 0,25 = **4 × 10⁵** transistores/cm².\n2. Após n dobras: 4 × 10⁵ × 2ⁿ = 10¹¹ → 2ⁿ = 2,5 × 10⁵.\n3. Logaritmo: n · 0,30 = log 2,5 + 5. Como log 2,5 = log 10 − log 4 = 1 − 0,60 = 0,40: n · 0,30 = 5,40 → **n = 18 dobras**.\n4. Cada dobra leva 2 anos: 36 anos → 1986 + 36 = **2022**.\n\nConferência: 4 × 10⁵ × 2¹⁸ ≈ 1,05 × 10¹¹. Resposta **C**.",
   "distratores": {
    "A": "1999 não sai de uma conta coerente com os dados; seriam só 6 ou 7 dobras, longe de multiplicar a densidade por 250 000.",
-   "B": "2002 também não corresponde a um erro simples identificado (16 anos = 8 dobras, fator 256).",
+   "B": "2002 corresponde a 8 dobras (16 anos): 4 × 10⁵ × 2⁸ ≈ 1,02 × 10⁸. É o que sai se \"100 bilhões\" for escrito como **10⁸** (100 milhões) em vez de 10¹¹: 2ⁿ = 250 → n · 0,30 = 2,40 → n = 8.",
    "D": "2026 vem de usar o **número de transistores** (10⁵) em vez da **densidade** (4 × 10⁵): 2ⁿ = 10⁶ → n = 20 → 40 anos.",
    "E": "2146 (160 anos depois) não sai das contas com os dados; não achamos a origem."
   },
@@ -5750,7 +5750,7 @@
    }
   ],
   "professor": {
-   "analise": "**Objetivo:** modelar um crescimento exponencial e resolver com logaritmos.\n\n**O que facilita:** os números escolhidos dão um n inteiro (18).\n\n**O que dificulta:** usar a densidade em vez do número de transistores (o erro leva a 2026) e calcular log 2,5 a partir de log 2. Contas refeitas em Python; para 1999, 2002 e 2146 não achamos origem.\n\n**Fonte:** a página desta questão no Descomplica apareceu nas buscas (com o gabarito), mas o limite de buscas da sessão acabou antes de procurar outras resoluções. Por isso a resposta foi refeita por dois caminhos, descritos acima, e confere com o gabarito oficial.\n\n**Dados do INEP:** H17 (analisar informações envolvendo a variação de grandezas como recurso para a construção de argumentação); dificílima.",
+   "analise": "**Objetivo:** modelar um crescimento exponencial e resolver com logaritmos.\n\n**O que facilita:** os números escolhidos dão um n inteiro (18).\n\n**O que dificulta:** usar a densidade em vez do número de transistores (o erro leva a 2026) e calcular log 2,5 a partir de log 2. Contas refeitas em Python; 2002 sai de escrever 100 bilhões como 10⁸ (conferido); para 1999 e 2146 não achamos origem.\n\n**Fonte:** a página desta questão no Descomplica apareceu nas buscas (com o gabarito), mas o limite de buscas da sessão acabou antes de procurar outras resoluções. Por isso a resposta foi refeita por dois caminhos, descritos acima, e confere com o gabarito oficial.\n\n**Dados do INEP:** H17 (analisar informações envolvendo a variação de grandezas como recurso para a construção de argumentação); dificílima.",
    "em_sala": "Peça que os alunos dobrem uma folha de papel e registrem a espessura a cada dobra, comparando com a tabela de 2ⁿ; depois apliquem à Lei de Moore.",
    "atualidades": "Fabricantes de chips anunciaram processadores com densidades de centenas de milhões de transistores por mm² nos anos 2020; o ritmo da Lei de Moore desacelerou, e muitos especialistas dizem que ela está chegando ao limite físico.",
    "recursos": [
@@ -5900,7 +5900,7 @@
   "correta": "Some vacinados e população de todos os grupos:\n\n- vacinados: 0,9 + 1,0 + 1,5 + 0,4 + 8,2 = **12,0 milhões**\n- população: 4,5 + 2,0 + 2,5 + 0,5 + 20,5 = **30,0 milhões**\n\n12 ÷ 30 = **0,40 = 40%**. Resposta **D**.",
   "distratores": {
    "A": "12 é o número de **vacinados** (em milhões), não a porcentagem.",
-   "B": "18% não sai de uma conta direta com a tabela; não achamos a origem.",
+   "B": "18 é 30 − 12: o número de pessoas **ainda não vacinadas**, em milhões, lido como se fosse a porcentagem.",
    "C": "30 é a **população total** (em milhões), não a porcentagem.",
    "E": "50% é a **média simples** das cinco porcentagens ((20 + 50 + 60 + 80 + 40) ÷ 5); não considera que os grupos têm tamanhos muito diferentes."
   },
@@ -5934,7 +5934,7 @@
    }
   ],
   "professor": {
-   "analise": "**Objetivo:** calcular uma porcentagem global a partir de dados por grupo.\n\n**O que facilita:** os totais são redondos (12 e 30).\n\n**O que dificulta:** a tentação de fazer a média das porcentagens (E). Totais conferidos em Python; para 18% não achamos origem.\n\n**Sem resolução específica consultada:** o limite de buscas da sessão acabou antes desta questão (só a prova resolvida do 2º dia hospedada no e-Disciplinas da USP e o índice do Descomplica apareceram nas buscas). Por isso a resposta foi refeita por dois caminhos, descritos acima, e confere com o gabarito oficial.\n\n**Dados do INEP:** H25 (resolver problema com dados apresentados em tabelas ou gráficos); fácil.",
+   "analise": "**Objetivo:** calcular uma porcentagem global a partir de dados por grupo.\n\n**O que facilita:** os totais são redondos (12 e 30).\n\n**O que dificulta:** a tentação de fazer a média das porcentagens (E). Totais conferidos em Python; 18 é 30 − 12, os não vacinados em milhões.\n\n**Sem resolução específica consultada:** o limite de buscas da sessão acabou antes desta questão (só a prova resolvida do 2º dia hospedada no e-Disciplinas da USP e o índice do Descomplica apareceram nas buscas). Por isso a resposta foi refeita por dois caminhos, descritos acima, e confere com o gabarito oficial.\n\n**Dados do INEP:** H25 (resolver problema com dados apresentados em tabelas ou gráficos); fácil.",
    "em_sala": "Peça que os alunos calculem a média simples das porcentagens e a porcentagem global e expliquem por que diferem (o grupo de idosos pesa muito mais).",
    "atualidades": "O Ministério da Saúde divulga a cobertura da vacinação contra a gripe por grupo prioritário; metas não atingidas levam a prorrogações da campanha, como no texto.",
    "recursos": [
@@ -5963,7 +5963,7 @@
    "A": "34 é o número de alunos que compraram **3 bilhetes** (x), não 1.",
    "B": "42 não satisfaz as condições (seria 20% de 210 bilhetes, mas as outras informações fixam 240); não achamos a origem.",
    "C": "47 também não satisfaz; não achamos uma conta errada comum que leve a ele.",
-   "E": "79 não corresponde a nenhuma etapa da solução; não achamos a origem."
+   "E": "79 é 34 + 45, o número de alunos que compraram **mais de um** bilhete (3 ou 2), não os que compraram só um."
   },
   "dica": "Dê nome às quantidades desconhecidas, escreva **uma equação por informação** do texto e confira a solução em todas elas.",
   "recursos": [
@@ -5995,7 +5995,7 @@
    }
   ],
   "professor": {
-   "analise": "**Objetivo:** traduzir um texto com várias condições num sistema de equações.\n\n**O que facilita:** o y se cancela na primeira equação, dando x direto.\n\n**O que dificulta:** organizar as informações (alunos ausentes, bilhetes, porcentagem); A é o valor de x. Solução conferida em todas as condições; para 42, 47 e 79 não achamos origem.\n\n**Sem resolução específica consultada:** o limite de buscas da sessão acabou antes desta questão (só a prova resolvida do 2º dia hospedada no e-Disciplinas da USP e o índice do Descomplica apareceram nas buscas). Por isso a resposta foi refeita por dois caminhos, descritos acima, e confere com o gabarito oficial.\n\n**Dados do INEP:** H21 (resolver situação-problema cuja modelagem envolva conhecimentos algébricos); difícil.",
+   "analise": "**Objetivo:** traduzir um texto com várias condições num sistema de equações.\n\n**O que facilita:** o y se cancela na primeira equação, dando x direto.\n\n**O que dificulta:** organizar as informações (alunos ausentes, bilhetes, porcentagem); A é o valor de x. Solução conferida em todas as condições; 79 é 34 + 45 (alunos que compraram mais de um bilhete); para 42 e 47 não achamos origem.\n\n**Sem resolução específica consultada:** o limite de buscas da sessão acabou antes desta questão (só a prova resolvida do 2º dia hospedada no e-Disciplinas da USP e o índice do Descomplica apareceram nas buscas). Por isso a resposta foi refeita por dois caminhos, descritos acima, e confere com o gabarito oficial.\n\n**Dados do INEP:** H21 (resolver situação-problema cuja modelagem envolva conhecimentos algébricos); difícil.",
    "em_sala": "Peça que cada grupo reescreva o problema como uma lista de equações antes de resolver; compare as listas e discuta qual informação gerou cada equação.",
    "atualidades": "Rifas e sorteios beneficentes em escolas precisam de regras claras; problemas assim mostram como conferir contas de arrecadação.",
    "recursos": [
