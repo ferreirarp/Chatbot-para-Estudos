@@ -2658,5 +2658,531 @@
   "fontes_consultadas": [
    "https://descomplica.com.br/gabarito-enem/questoes/2017-segunda-aplicacao/segundo-dia/o-resultado-de-um-teste-de-dna-para-identificar-o-filho-de-um-casal-entre-cinco-jovens/"
   ]
+ },
+ "131": {
+  "enunciado": "A estrutura mostra um hidrocarboneto com um **anel de seis carbonos com uma ligação dupla**, ligado a uma cadeia aberta que tem **uma ligação dupla** e, mais adiante, **uma ligação tripla**.\n\nA pergunta: quantas **ligações pi (π)** a molécula contém?",
+  "correta": "Regra: ligação simples = 1 sigma; **dupla = 1 sigma + 1 pi**; **tripla = 1 sigma + 2 pi**.\n\n- dupla do anel: **1 π**;\n- dupla da cadeia: **1 π**;\n- tripla da cadeia: **2 π**.\n\nTotal: 1 + 1 + 2 = **4 ligações π**. Resposta **C**.",
+  "distratores": {
+   "A": "1 π corresponderia a uma única ligação dupla; a molécula tem três insaturações (duas duplas e uma tripla).",
+   "B": "2 π: contou só as duas ligações duplas e esqueceu a tripla (ou contou cada insaturação como 1 π, o que daria 3, valor que nem está entre as opções).",
+   "D": "6 π não foi reproduzido por nenhum erro comum: mesmo contando as três ligações da tripla como π, chega-se a 1 + 1 + 3 = 5.",
+   "E": "7 π também não sai de nenhuma contagem plausível; seria preciso mais insaturações do que a estrutura tem."
+  },
+  "dica": "Conte as duplas e a tripla. Quantas ligações π há em cada tipo?",
+  "recursos": [
+   {
+    "titulo": "Prova do ENEM 2017 Segunda Aplicação, 2º dia: índice das questões com gabarito comentado (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2017-segunda-aplicacao/segundo-dia",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica (índice da prova)"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Química",
+    "conteudo": "Compostos de Carbono",
+    "topico": "Estrutura e propriedades de Hidrocarbonetos",
+    "subtopico": "Contagem de ligações pi em hidrocarboneto com duplas e tripla"
+   },
+   {
+    "disciplina": "Química",
+    "conteudo": "Materiais, suas propriedades e usos",
+    "topico": "Ligação Covalente",
+    "subtopico": "Ligações sigma e pi"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** contar ligações π numa fórmula em bastão.\n\n**O que facilita:** as insaturações aparecem bem marcadas no desenho.\n\n**O que dificulta:** lembrar que a tripla tem **duas** ligações π; quem conta \"uma por insaturação\" chega a 3, que nem é alternativa, e tende a chutar B.\n\n**Sem resolução publicada encontrada:** o limite de buscas da rodada acabou antes desta questão e não localizei página de resolução específica. Resolvi por dois caminhos (contagem por tipo de ligação e contagem pela fórmula: C₁₃H₁₈, cujo grau de insaturação é 5 = 1 anel + 4 ligações π), e ambos levam a C, igual ao gabarito oficial.\n\n**Dados do INEP:** H24 (utilizar códigos e nomenclatura da química para caracterizar materiais, substâncias ou transformações químicas); sem nível de dificuldade divulgado.",
+   "em_sala": "Dê fórmulas em bastão de vários terpenos e peça que os alunos contem sigma e pi; depois calculem o grau de insaturação pela fórmula molecular e comparem.",
+   "atualidades": "Muitos aromas de plantas (limoneno, mirceno) são hidrocarbonetos insaturados; as duplas ligações os tornam reativos com o ozônio do ar, formando partículas finas em ambientes fechados.",
+   "recursos": [
+    {
+     "titulo": "Prova do ENEM 2017 Segunda Aplicação, 2º dia: índice das questões com gabarito comentado (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2017-segunda-aplicacao/segundo-dia",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2017-segunda-aplicacao/segundo-dia"
+  ]
+ },
+ "132": {
+  "enunciado": "A etiqueta da bateria de um notebook traz: **11,1 V – 4 400 mAh – 48,84 Wh**. O notebook precisa de uma corrente de **2 A**.\n\nA pergunta: com a bateria cheia, por quantos **minutos** ele pode ser usado, no máximo?",
+  "correta": "**Caminho 1 (carga):** capacidade = 4 400 mAh = **4,4 Ah**. Com 2 A: t = 4,4 ÷ 2 = **2,2 h** = 2,2 × 60 = **132 min**.\n\n**Caminho 2 (energia):** potência = 11,1 V × 2 A = 22,2 W. t = 48,84 Wh ÷ 22,2 W = 2,2 h = **132 min**.\n\nResposta **C**. (Conferido em Python.)",
+  "distratores": {
+   "A": "24,4 ≈ 48,84 ÷ 2: dividiu a energia (Wh) pela corrente (A), mistura de unidades que não dá tempo (conferido).",
+   "B": "36,7 = 4 400 ÷ (2 × 60): dividiu por 60 em vez de multiplicar ao passar de hora para minuto, e sem converter mAh (conferido).",
+   "D": "333 = 11,1 × 60 ÷ 2: usou a tensão no lugar da capacidade (conferido); volt não mede carga.",
+   "E": "528 = 4,4 × 2 × 60: **multiplicou** pela corrente em vez de dividir (conferido)."
+  },
+  "dica": "mAh é carga (corrente × tempo). Quantas horas a bateria aguenta entregando 2 A?",
+  "recursos": [
+   {
+    "titulo": "Prova do ENEM 2017 Segunda Aplicação, 2º dia: índice das questões com gabarito comentado (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2017-segunda-aplicacao/segundo-dia",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica (índice da prova)"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Física",
+    "conteudo": "Fenômenos Elétricos e Magnéticos",
+    "topico": "Carga elétrica e corrente elétrica",
+    "subtopico": "Capacidade de bateria (mAh) e autonomia: t = Q/i"
+   },
+   {
+    "disciplina": "Física",
+    "conteudo": "Fenômenos Elétricos e Magnéticos",
+    "topico": "Relações entre grandezas elétricas: tensão, corrente, potência e energia",
+    "subtopico": "Energia em Wh e potência"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** ler a etiqueta e calcular autonomia.\n\n**O que facilita:** a etiqueta traz dados redundantes, que permitem conferir a conta.\n\n**O que dificulta:** excesso de números (V, mAh, Wh) e conversões de mili e de hora para minuto; cada distrator corresponde a uma troca (todas conferidas).\n\n**Sem resolução publicada encontrada:** o limite de buscas da rodada acabou antes desta questão e não localizei página de resolução específica. Resolvi por dois caminhos (carga ÷ corrente e energia ÷ potência), e ambos levam a C, igual ao gabarito oficial.\n\n**Dados do INEP:** H6 (relacionar informações para compreender manuais de instalação ou utilização de aparelhos, ou sistemas tecnológicos de uso comum); sem nível de dificuldade divulgado.",
+   "em_sala": "Peça que os alunos copiem a etiqueta da bateria do próprio celular e calculem a autonomia para uma corrente média de 0,5 A, conferindo também pela energia em Wh.",
+   "atualidades": "Companhias aéreas limitam baterias de lítio na bagagem pela energia em Wh (em geral até 100 Wh sem autorização); por isso as etiquetas passaram a trazer esse valor.",
+   "recursos": [
+    {
+     "titulo": "Prova do ENEM 2017 Segunda Aplicação, 2º dia: índice das questões com gabarito comentado (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2017-segunda-aplicacao/segundo-dia",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2017-segunda-aplicacao/segundo-dia"
+  ]
+ },
+ "133": {
+  "enunciado": "A pesca excessiva reduziu em 90% os **tubarões** do Atlântico Norte; as **arraias**, que eles comiam, explodiram em número e passaram a devorar os **moluscos**, derrubando a pesca de mariscos.\n\nA pergunta: qual gráfico mostra a variação das três populações a partir do início da pesca de tubarões?",
+  "correta": "Cadeia: tubarão → arraia → molusco.\n\n- **Tubarões:** caem (pesca).\n- **Arraias:** com menos predadores, **aumentam**.\n- **Moluscos:** com mais arraias comendo, **diminuem**.\n\nO gráfico com tubarões ↓, arraias ↑ e moluscos ↓ é o da alternativa **C**.",
+  "distratores": {
+   "A": "Mostra as três populações caindo; as arraias deveriam aumentar com a saída do predador.",
+   "B": "Mostra as três subindo, incluindo os tubarões, que foram pescados, e os moluscos, que passaram a ser mais consumidos.",
+   "D": "Acerta arraias ↑ e moluscos ↓, mas mostra os tubarões subindo, o contrário do texto.",
+   "E": "Mostra tubarões subindo e arraias caindo: é a situação inversa à descrita."
+  },
+  "dica": "Siga a cadeia: o que acontece com a presa quando o predador some? E com a presa dessa presa?",
+  "recursos": [
+   {
+    "titulo": "Prova do ENEM 2017 Segunda Aplicação, 2º dia: índice das questões com gabarito comentado (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2017-segunda-aplicacao/segundo-dia",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica (índice da prova)"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Ecologia e ciências ambientais",
+    "topico": "A comunidade biológica: teia alimentar, sucessão e comunidade clímax",
+    "subtopico": "Efeito cascata da remoção de predadores de topo"
+   },
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Ecologia e ciências ambientais",
+    "topico": "Dinâmica de populações",
+    "subtopico": "Leitura de gráficos de tamanho populacional"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** prever efeitos em cascata numa cadeia alimentar e reconhecê-los em gráficos.\n\n**O que facilita:** o texto descreve todas as tendências.\n\n**O que dificulta:** os cinco gráficos são parecidos; é preciso conferir as três curvas em cada um.\n\n**Sem resolução publicada encontrada:** o limite de buscas da rodada acabou antes desta questão e não localizei página de resolução específica. Resolvi por dois caminhos (leitura direta das tendências descritas no texto e raciocínio de cascata trófica predador → presa → recurso), e ambos levam a C, igual ao gabarito oficial.\n\n**Dados do INEP:** H17 (relacionar informações apresentadas em diferentes formas de linguagem e representação usadas nas ciências físicas, químicas ou biológicas, como texto discursivo, gráficos, tabelas, relações matemáticas ou linguagem simbólica); sem nível de dificuldade divulgado.",
+   "em_sala": "Monte uma cadeia com cartões e peça que os alunos simulem a retirada de um nível (tubarões, lobos, onças) e prevejam o efeito nos demais.",
+   "atualidades": "A reintrodução de lobos no Parque Yellowstone (EUA) é o exemplo mais citado de cascata trófica; no Brasil, a redução de grandes predadores também altera populações de herbívoros em fragmentos de mata.",
+   "recursos": [
+    {
+     "titulo": "Prova do ENEM 2017 Segunda Aplicação, 2º dia: índice das questões com gabarito comentado (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2017-segunda-aplicacao/segundo-dia",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Dinâmica populacional (crescimento logístico)",
+     "url": "https://pt.wikipedia.org/wiki/Din%C3%A2mica_populacional",
+     "tipo": "wikipedia"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2017-segunda-aplicacao/segundo-dia"
+  ]
+ },
+ "134": {
+  "enunciado": "Um gráfico de barras mostra a atividade de uma enzima em seis condições: 10, 20 e 30 °C, cada uma com **pH < 7** e com **pH > 8**. Em pH < 7 as barras são altas e crescem com a temperatura; em pH > 8 todas são bem mais baixas, também crescendo com a temperatura.\n\nA pergunta: o que os resultados indicam?",
+  "correta": "Comparando barras de mesma temperatura, a atividade em **pH > 8 (básico)** é sempre bem menor que em pH < 7. Menor atividade significa que a enzima transforma **menos substrato** no mesmo tempo.\n\nResposta **D**: o ambiente básico reduz a quantidade de substrato metabolizado.",
+  "distratores": {
+   "A": "É o oposto: quando o pH passa de ácido para básico, a atividade **cai**.",
+   "B": "A 10 °C a atividade é a menor de cada grupo, mas em pH < 7 ela ainda supera qualquer condição em pH > 8; o fator que mais reduz a atividade é o pH básico, não a temperatura baixa.",
+   "C": "O experimento mede atividade, não a quantidade de enzima usada; nada no gráfico indica isso.",
+   "E": "30 °C foi a melhor entre as temperaturas **testadas**, mas a atividade ainda está subindo; não dá para afirmar que é a ótima (poderia ser maior acima de 30 °C). E o pH muda muito a atividade."
+  },
+  "dica": "Compare as barras de mesma temperatura em pH < 7 e pH > 8. O que significa uma atividade menor?",
+  "recursos": [
+   {
+    "titulo": "Prova do ENEM 2017 Segunda Aplicação, 2º dia: índice das questões com gabarito comentado (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2017-segunda-aplicacao/segundo-dia",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica (índice da prova)"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Moléculas, células e tecidos",
+    "topico": "Aspectos bioquímicos das estruturas celulares",
+    "subtopico": "Efeito de pH e temperatura na atividade enzimática"
+   },
+   {
+    "disciplina": "Química",
+    "conteudo": "Compostos de Carbono",
+    "topico": "Proteínas e enzimas",
+    "subtopico": "Enzimas como catalisadores sensíveis ao meio"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** interpretar um gráfico de atividade enzimática com duas variáveis.\n\n**O que facilita:** a diferença entre os dois grupos de pH é grande e visível.\n\n**O que dificulta:** E parece correta porque 30 °C tem as maiores barras; o aluno precisa perceber que só três temperaturas foram testadas.\n\n**Sem resolução publicada encontrada:** o limite de buscas da rodada acabou antes desta questão e não localizei página de resolução específica. Resolvi por dois caminhos (comparação das barras de mesma temperatura e eliminação das alternativas que extrapolam o gráfico), e ambos levam a D, igual ao gabarito oficial.\n\n**Dados do INEP:** H17 (relacionar informações apresentadas em diferentes formas de linguagem e representação usadas nas ciências físicas, químicas ou biológicas, como texto discursivo, gráficos, tabelas, relações matemáticas ou linguagem simbólica); sem nível de dificuldade divulgado.",
+   "em_sala": "Teste a catalase da batata crua (com água oxigenada) em vinagre, água e solução de bicarbonato, medindo a altura da espuma em cada caso.",
+   "atualidades": "Sabões em pó usam enzimas (proteases, lipases) escolhidas para funcionar em pH básico e água morna; é um exemplo industrial da dependência do pH vista na questão.",
+   "recursos": [
+    {
+     "titulo": "Prova do ENEM 2017 Segunda Aplicação, 2º dia: índice das questões com gabarito comentado (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2017-segunda-aplicacao/segundo-dia",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2017-segunda-aplicacao/segundo-dia"
+  ]
+ },
+ "135": {
+  "enunciado": "Na tirinha do **Garfield**, o gato dorme ao sol e, depois, se contorce de dor ao tocar no sofá: ele se **queimou** no sol.\n\nA pergunta: qual faixa da radiação solar contribui fortemente para esse efeito?",
+  "correta": "A queimadura solar (eritema) é causada principalmente pela radiação **ultravioleta**, sobretudo a UVB. Os fótons de UV têm energia suficiente para danificar o DNA e as células da pele, provocando a inflamação, a vermelhidão e a dor.\n\nResposta **D**.",
+  "distratores": {
+   "A": "A luz visível tem fótons de energia menor e não causa a queimadura da pele.",
+   "B": "Amarelo é uma cor dentro da faixa visível; também não causa queimadura.",
+   "C": "Vermelho é a parte do visível de menor energia: não queima a pele.",
+   "E": "O infravermelho aquece (é a sensação de calor ao sol), mas a lesão da pele típica da queimadura solar vem do UV."
+  },
+  "dica": "Qual radiação o protetor solar bloqueia?",
+  "recursos": [
+   {
+    "titulo": "Prova do ENEM 2017 Segunda Aplicação, 2º dia: índice das questões com gabarito comentado (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2017-segunda-aplicacao/segundo-dia",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica (índice da prova)"
+   },
+   {
+    "titulo": "Fator de proteção solar (FPS)",
+    "url": "https://pt.wikipedia.org/wiki/Fator_de_prote%C3%A7%C3%A3o_solar",
+    "tipo": "wikipedia",
+    "trecho": "dica",
+    "credito": "Wikipédia"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Física",
+    "conteudo": "Oscilações, ondas, óptica e radiação",
+    "topico": "Propagação: relação entre velocidade, frequência e comprimento de onda",
+    "subtopico": "Espectro solar: ultravioleta e queimadura"
+   },
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Hereditariedade e diversidade da vida",
+    "topico": "Neoplasias e a influência de fatores ambientais",
+    "subtopico": "Radiação UV e danos à pele"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** associar a queimadura solar à radiação ultravioleta.\n\n**O que facilita:** o FPS dos protetores é um tema conhecido.\n\n**O que dificulta:** a sensação de calor (infravermelho, E) pode parecer a causa da queimadura.\n\n**Sem resolução publicada encontrada:** o limite de buscas da rodada acabou antes desta questão e não localizei página de resolução específica. Resolvi por dois caminhos (energia dos fótons em cada faixa do espectro e a função do protetor solar, que filtra UV), e ambos levam a D, igual ao gabarito oficial.\n\n**Dados do INEP:** H22 (compreender fenômenos decorrentes da interação entre a radiação e a matéria em suas manifestações em processos naturais ou tecnológicos, ou em suas implicações biológicas, sociais, econômicas ou ambientais); sem nível de dificuldade divulgado.",
+   "em_sala": "Use papel fotossensível ou miçangas que mudam de cor com UV atrás de vidro, de plástico e de protetor solar para mostrar o que bloqueia o ultravioleta.",
+   "atualidades": "O índice UV, divulgado diariamente pelo INPE, costuma atingir níveis \"extremos\" no verão brasileiro; o câncer de pele é o tipo mais frequente no país.",
+   "recursos": [
+    {
+     "titulo": "Prova do ENEM 2017 Segunda Aplicação, 2º dia: índice das questões com gabarito comentado (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2017-segunda-aplicacao/segundo-dia",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Fator de proteção solar (FPS)",
+     "url": "https://pt.wikipedia.org/wiki/Fator_de_prote%C3%A7%C3%A3o_solar",
+     "tipo": "wikipedia"
+    },
+    {
+     "titulo": "Radiação eletromagnética (energia do fóton e ultravioleta)",
+     "url": "https://pt.wikipedia.org/wiki/Radia%C3%A7%C3%A3o_eletromagn%C3%A9tica",
+     "tipo": "wikipedia"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2017-segunda-aplicacao/segundo-dia"
+  ]
+ },
+ "136": {
+  "enunciado": "Um cartão de memória foi enchido duas vezes: **10 min de vídeo + 190 fotos** e **15 min de vídeo + 150 fotos**. Vídeos e fotos têm sempre a mesma qualidade.\n\nA pergunta: quantas fotos cabem no cartão se ele for usado só para fotos?",
+  "correta": "**Caminho 1 (sistema):** seja v o espaço de 1 min de vídeo e p o de 1 foto. Como as duas cargas enchem o cartão:\n\n10v + 190p = 15v + 150p → 5v = 40p → **v = 8p** (1 min de vídeo = 8 fotos).\n\nCartão = 10 × 8p + 190p = **270p**.\n\n**Caminho 2 (conferência com a segunda carga):** 15 × 8 + 150 = 120 + 150 = **270** fotos.\n\nResposta **C**. (Conferido em Python.)",
+  "distratores": {
+   "A": "200 = 190 + 10: tratou cada minuto de vídeo como se ocupasse o espaço de 1 foto (conferido); na verdade 1 min equivale a 8 fotos.",
+   "B": "209 não foi reproduzido por nenhum erro comum que eu tenha testado; fica abaixo das 270 fotos que as duas cargas confirmam.",
+   "D": "340 = 190 + 150: somou as fotos das duas cargas, como se fossem um único cartão (conferido).",
+   "E": "475 = 190 × 15/10: fez regra de três entre minutos e fotos, como se fossem grandezas diretamente proporcionais (conferido)."
+  },
+  "dica": "As duas cargas ocupam o mesmo espaço. Que troca (minutos por fotos) faz uma virar a outra?",
+  "recursos": [
+   {
+    "titulo": "Prova do ENEM 2017 Segunda Aplicação, 2º dia: índice das questões com gabarito comentado (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2017-segunda-aplicacao/segundo-dia",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica (índice da prova)"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos algébricos",
+    "topico": "equações e inequações",
+    "subtopico": "Sistema linear com duas incógnitas: capacidade de cartão de memória"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "razões e proporções",
+    "subtopico": "Equivalência entre minutos de vídeo e fotos"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** montar e resolver um sistema simples a partir de uma situação real.\n\n**O que facilita:** comparar as duas cargas dá a troca direta (5 min ↔ 40 fotos).\n\n**O que dificulta:** quem não monta a igualdade tende a somar ou fazer regra de três direta (340 ou 475, ambos conferidos).\n\n**Sem resolução publicada encontrada:** o limite de buscas da rodada acabou antes desta questão e não localizei página de resolução específica. Resolvi por dois caminhos (sistema com a primeira carga e conferência com a segunda), e ambos levam a C, igual ao gabarito oficial.\n\n**Dados do INEP:** H21 (resolver situação-problema cuja modelagem envolva conhecimentos algébricos); sem nível de dificuldade divulgado.",
+   "em_sala": "Peça que os alunos olhem o espaço ocupado por 1 minuto de vídeo e por 1 foto no próprio celular e calculem quantas fotos \"vale\" um minuto.",
+   "atualidades": "Câmeras de celular atuais gravam vídeo em 4K, que ocupa várias centenas de megabytes por minuto; por isso a troca vídeo ↔ fotos hoje é bem maior que a da questão.",
+   "recursos": [
+    {
+     "titulo": "Prova do ENEM 2017 Segunda Aplicação, 2º dia: índice das questões com gabarito comentado (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2017-segunda-aplicacao/segundo-dia",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2017-segunda-aplicacao/segundo-dia"
+  ]
+ },
+ "137": {
+  "enunciado": "O último protocolo de janeiro de 2012 foi **390 978 467**. De fevereiro a dezembro foram abertos **22 580** novos números, em sequência.\n\nA pergunta: qual algarismo está na **dezena de milhar** do último protocolo de 2012?",
+  "correta": "**Caminho 1 (soma):** 390 978 467 + 22 580 = **391 001 047**.\n\nPosições, da direita para a esquerda: 7 (unidade), 4 (dezena), 0 (centena), 1 (unidade de milhar), **0 (dezena de milhar)**, 0 (centena de milhar)...\n\n**Caminho 2 (só o que importa):** 978 467 + 22 580 = 1 001 047; o vai-um de 978 + 22 = 1 000 zera as casas de milhar. A dezena de milhar fica **0**.\n\nResposta **A**. (Conferido em Python.)",
+  "distratores": {
+   "B": "2 é a dezena de milhar de 22 580, a quantidade somada, não do resultado.",
+   "C": "4 é o algarismo das **dezenas** do resultado (391 001 0**4**7); trocou dezena por dezena de milhar.",
+   "D": "6 é a dezena do número **original** (390 978 4**6**7): esqueceu de somar e ainda errou a posição.",
+   "E": "8 é a unidade de milhar do número original (390 97**8** 467): não fez a soma."
+  },
+  "dica": "Faça a soma com cuidado com o vai-um e depois conte as posições a partir da unidade.",
+  "recursos": [
+   {
+    "titulo": "Prova do ENEM 2017 Segunda Aplicação, 2º dia: índice das questões com gabarito comentado (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2017-segunda-aplicacao/segundo-dia",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica (índice da prova)"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "operações em conjuntos numéricos (naturais, inteiros, racionais e reais)",
+    "subtopico": "Sistema de numeração decimal: valor posicional e adição com reagrupamento"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** somar números grandes e identificar o valor posicional.\n\n**O que facilita:** é uma conta de adição.\n\n**O que dificulta:** o vai-um em cascata (978 + 22 = 1 000) zera várias casas, e é fácil errar a posição \"dezena de milhar\"; os distratores são algarismos dos números envolvidos (conferidos).\n\n**Sem resolução publicada encontrada:** o limite de buscas da rodada acabou antes desta questão e não localizei página de resolução específica. Resolvi por dois caminhos (adição completa e adição apenas das seis últimas casas), e ambos levam a A, igual ao gabarito oficial.\n\n**Dados do INEP:** H1 (reconhecer, no contexto social, diferentes significados e representações dos números e operações - naturais, inteiros, racionais ou reais); sem nível de dificuldade divulgado.",
+   "em_sala": "Use um quadro de valor de lugar (classes e ordens) e peça que os alunos posicionem o resultado e nomeiem cada ordem.",
+   "atualidades": "Números de protocolo do SAC são obrigatórios por decreto federal; o consumidor pode exigir o registro e a gravação do atendimento.",
+   "recursos": [
+    {
+     "titulo": "Prova do ENEM 2017 Segunda Aplicação, 2º dia: índice das questões com gabarito comentado (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2017-segunda-aplicacao/segundo-dia",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2017-segunda-aplicacao/segundo-dia"
+  ]
+ },
+ "138": {
+  "enunciado": "A magnitude de um terremoto é M = log(A × f) + 3,3, com A em micrômetros e f em hertz. Um quadro classifica os efeitos: M ≤ 3,5 (não percebido); 3,5 < M ≤ 5,4 (pequenos tremores); 5,4 < M ≤ 6,0 (destrutivo em edificações pouco estruturadas); 6,0 < M ≤ 6,9 (destrutivo para todo tipo de edificação); 6,9 < M ≤ 7,9 (fundações, fendas, tubulações).\n\nCom **A = 1 000 µm** e **f = 0,2 Hz** (use log 0,2 = −0,7), como foi o terremoto?",
+  "correta": "**Caminho 1 (propriedade do log):** log(1 000 × 0,2) = log 1 000 + log 0,2 = 3 + (−0,7) = 2,3.\n\nM = 2,3 + 3,3 = **5,6**.\n\n**Caminho 2 (direto):** A × f = 200 e log 200 ≈ 2,301 → M ≈ 5,6 (conferido em Python).\n\n5,4 < 5,6 ≤ 6,0: **destrutivo, com consequências significativas em edificações pouco estruturadas**. Resposta **C**.",
+  "distratores": {
+   "A": "M = 2,3 (≤ 3,5) sai de esquecer o + 3,3 da fórmula (conferido).",
+   "B": "Seria preciso 3,5 < M ≤ 5,4; nenhum erro comum que eu tenha testado leva a esse intervalo. As duas contas corretas dão 5,6.",
+   "D": "M = 6,3 sai de ignorar a frequência: log 1 000 + 3,3 (conferido).",
+   "E": "M = 7,0 sai de trocar o sinal do log: 3 + 0,7 + 3,3 (conferido)."
+  },
+  "dica": "log(a × b) = log a + log b. Quanto é log 1 000?",
+  "recursos": [
+   {
+    "titulo": "Prova do ENEM 2017 Segunda Aplicação, 2º dia: índice das questões com gabarito comentado (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2017-segunda-aplicacao/segundo-dia",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica (índice da prova)"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos algébricos",
+    "topico": "funções algébricas do 1.º e do 2.º graus, polinomiais, racionais, exponenciais e logarítmicas",
+    "subtopico": "Propriedades dos logaritmos na escala Richter"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos de estatística e probabilidade",
+    "topico": "representação e análise de dados",
+    "subtopico": "Leitura de quadro por faixas de valores"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** aplicar a propriedade do logaritmo do produto e ler uma tabela de faixas.\n\n**O que facilita:** o log de 0,2 é dado.\n\n**O que dificulta:** o sinal negativo de log 0,2; quem o troca chega a 7,0 (E), conferido.\n\n**Sem resolução publicada encontrada:** o limite de buscas da rodada acabou antes desta questão e não localizei página de resolução específica. Resolvi por dois caminhos (propriedade do produto com log 0,2 = −0,7 e cálculo direto de log 200), e ambos levam a C, igual ao gabarito oficial.\n\n**Dados do INEP:** H22 (utilizar conhecimentos algébricos/geométricos como recurso para a construção de argumentação); sem nível de dificuldade divulgado.",
+   "em_sala": "Mostre que cada grau a mais na escala Richter corresponde a amplitude 10 vezes maior, e peça que os alunos comparem terremotos famosos.",
+   "atualidades": "O Brasil registra tremores de baixa magnitude com frequência; o Centro de Sismologia da USP mantém uma rede de estações que divulga os eventos em tempo real.",
+   "recursos": [
+    {
+     "titulo": "Prova do ENEM 2017 Segunda Aplicação, 2º dia: índice das questões com gabarito comentado (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2017-segunda-aplicacao/segundo-dia",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2017-segunda-aplicacao/segundo-dia"
+  ]
+ },
+ "139": {
+  "enunciado": "Um carro flex percorre a mesma distância com **45 L de gasolina** ou **60 L de etanol**. O litro da gasolina custa x e o do etanol, y.\n\nA pergunta: em que situação abastecer com gasolina é **mais vantajoso**?",
+  "correta": "Para a mesma distância, o gasto é 45x (gasolina) ou 60y (etanol). A gasolina compensa quando custa **menos**:\n\n45x < 60y → x/y < 60/45 → **x/y < 4/3**.\n\n**Conferência por outro caminho:** se x/y = 4/3 exatamente (por exemplo, x = 4 e y = 3), os gastos empatam: 45 × 4 = 180 = 60 × 3. Gasolina mais barata que isso (x/y menor) favorece a gasolina. Resposta **E**.",
+  "distratores": {
+   "A": "x/y = 4/3 é o ponto de **empate**: os dois combustíveis custam o mesmo para a distância.",
+   "B": "x/y = 3/4 é uma igualdade com a razão invertida; também não descreve vantagem.",
+   "C": "x/y > 4/3 é quando a gasolina está cara demais: aí o **etanol** é mais vantajoso.",
+   "D": "x/y > 3/4 inverteu a razão 45/60 e o sentido; inclui, por exemplo, x/y = 1,5, situação em que a gasolina sai mais cara."
+  },
+  "dica": "Escreva quanto custa a mesma viagem com cada combustível e exija que a gasolina custe menos.",
+  "recursos": [
+   {
+    "titulo": "Prova do ENEM 2017 Segunda Aplicação, 2º dia: índice das questões com gabarito comentado (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2017-segunda-aplicacao/segundo-dia",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica (índice da prova)"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos algébricos",
+    "topico": "equações e inequações",
+    "subtopico": "Inequação com razão: comparação gasolina × etanol"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "razões e proporções",
+    "subtopico": "Razão de consumo 45:60 = 3:4"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** traduzir uma comparação de custos em inequação.\n\n**O que facilita:** a conta é curta.\n\n**O que dificulta:** é fácil inverter a razão (3/4 em vez de 4/3) ou o sinal da desigualdade.\n\n**Sem resolução publicada encontrada:** o limite de buscas da rodada acabou antes desta questão e não localizei página de resolução específica. Resolvi por dois caminhos (inequação 45x < 60y e teste com valores no ponto de empate), e ambos levam a E, igual ao gabarito oficial.\n\n**Dados do INEP:** H19 (identificar representações algébricas que expressem a relação entre grandezas); sem nível de dificuldade divulgado.",
+   "em_sala": "Leve preços atuais de gasolina e etanol da cidade e peça que os alunos decidam qual compensa usando a razão do carro da questão e a regra popular dos 70%.",
+   "atualidades": "A regra prática de que o etanol compensa quando custa até 70% da gasolina vem justamente dessa razão de consumo; nos carros atuais ela varia entre cerca de 70% e 75%.",
+   "recursos": [
+    {
+     "titulo": "Prova do ENEM 2017 Segunda Aplicação, 2º dia: índice das questões com gabarito comentado (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2017-segunda-aplicacao/segundo-dia",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2017-segunda-aplicacao/segundo-dia"
+  ]
+ },
+ "140": {
+  "enunciado": "O gráfico mostra a dosagem de **hormônio do crescimento (GH)** antes, logo após, 1 h após e 2 h após corridas de 30 min em quatro intensidades. Na intensidade **máxima** o GH chega a cerca de 14 µg/L logo após (contra cerca de 9 na moderada) e a cerca de 5 após 1 h (contra cerca de 3,7 nas outras). Após 2 h, todas ficam em torno de 1,3 a 1,5.\n\nA pergunta: em quais medições o GH da intensidade máxima foi **maior** que o das demais?",
+  "correta": "**Caminho 1 (leitura ponto a ponto):**\n\n- **Antes:** todos praticamente iguais (cerca de 1).\n- **Logo após:** máxima ≈ 14, bem acima das outras: **maior**.\n- **1 h após:** máxima ≈ 5, acima de moderada e leve (≈ 3,7): **maior**.\n- **2 h após:** todas as curvas se encontram em ≈ 1,3-1,5: não há diferença.\n\n**Caminho 2 (eliminação):** A, B e C excluem alguma medição em que a máxima claramente se destaca; E inclui as 2 h, quando as curvas se sobrepõem.\n\nResposta **D**: logo após e 1 h após.",
+  "distratores": {
+   "A": "Esquece a medição de 1 h após, em que a curva máxima (≈ 5) ainda está acima das outras.",
+   "B": "Esquece a medição logo após, justamente a de maior diferença.",
+   "C": "Após 2 h as quatro curvas praticamente coincidem; não há destaque da intensidade máxima.",
+   "E": "Inclui as 2 h após, quando os valores são praticamente iguais."
+  },
+  "dica": "Em cada momento, o \"X\" da curva máxima está acima de todos os outros marcadores?",
+  "recursos": [
+   {
+    "titulo": "Prova do ENEM 2017 Segunda Aplicação, 2º dia: índice das questões com gabarito comentado (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2017-segunda-aplicacao/segundo-dia",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica (índice da prova)"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos de estatística e probabilidade",
+    "topico": "representação e análise de dados",
+    "subtopico": "Leitura e comparação de séries em gráfico de linhas"
+   },
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Qualidade de vida das populações humanas",
+    "topico": "Exercícios físicos e vida saudável",
+    "subtopico": "Hormônio do crescimento e intensidade do exercício"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** comparar séries num gráfico de linhas em cada instante.\n\n**O que facilita:** a curva máxima se destaca muito logo após o exercício.\n\n**O que dificulta:** em 1 h a diferença é pequena (5 contra 3,7), e em 2 h as curvas se sobrepõem, o que exige leitura atenta.\n\n**Sem resolução publicada encontrada:** o limite de buscas da rodada acabou antes desta questão e não localizei página de resolução específica. Resolvi por dois caminhos (leitura ponto a ponto e eliminação das alternativas), e ambos levam a D, igual ao gabarito oficial.\n\n**Dados do INEP:** H20 (interpretar gráfico cartesiano que represente relações entre grandezas); sem nível de dificuldade divulgado.",
+   "em_sala": "Peça que os alunos montem uma tabela com os valores lidos do gráfico (estimados) e calculem a diferença entre a máxima e a segunda maior em cada instante.",
+   "atualidades": "A liberação de GH também aumenta durante o sono profundo; dormir pouco e treinar sem descanso adequado prejudica a recuperação muscular.",
+   "recursos": [
+    {
+     "titulo": "Prova do ENEM 2017 Segunda Aplicação, 2º dia: índice das questões com gabarito comentado (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2017-segunda-aplicacao/segundo-dia",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2017-segunda-aplicacao/segundo-dia"
+  ]
  }
 }
