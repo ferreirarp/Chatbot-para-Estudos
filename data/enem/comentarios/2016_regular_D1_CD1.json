@@ -2628,5 +2628,548 @@
    "https://plataformaassaad.com.br/questao-50-caderno-azul-do-enem-2016/",
    "https://projetoagathaedu.com.br/resolucao-questoes-enem/quimica/termoquimica/04-enem-2016-o-benzeno-um-importante-solvente-para-a-industria-quimica-e-obtido-industrialmente-pela.php"
   ]
+ },
+ "51": {
+  "enunciado": "Em 2003, mais de 20 pessoas morreram no Brasil após ingerir uma suspensão de **sulfato de bário** (contraste de raio X), que é pouquíssimo solúvel em água, mesmo com ácidos. O produto estava contaminado com **carbonato de bário**, solúvel em meio ácido. Um teste simples evitaria a tragédia: tratar a amostra com **HCl**, filtrar os compostos insolúveis de bário e adicionar **H₂SO₄** ao filtrado, observando por 30 minutos.\n\nA pergunta: o que indica a presença de íons bário solúveis?",
+  "correta": "1) O HCl dissolve o carbonato de bário: BaCO₃ + 2 HCl → BaCl₂ + H₂O + CO₂. Os íons **Ba²⁺** ficam no líquido; o BaSO₄ puro fica retido no filtro.\n\n2) No filtrado, o H₂SO₄ fornece íons sulfato: Ba²⁺ + SO₄²⁻ → **BaSO₄**, que é insolúvel e branco.\n\nSe aparecer um **sólido branco** (precipitado), havia bário solúvel. Resposta **C**.",
+  "distratores": {
+   "A": "A reação de precipitação não é identificada pelo calor; o sinal visível é o sólido.",
+   "B": "Cor rosa é típica da fenolftaleína em meio básico; não há indicador no teste.",
+   "D": "Gás hidrogênio sairia de ácido com metal, não com íons bário.",
+   "E": "Não há como formar gás cloro nessas condições; o cloreto fica em solução."
+  },
+  "dica": "O sulfato de bário é insolúvel. O que acontece se juntarmos íons bário dissolvidos com íons sulfato?",
+  "recursos": [
+   {
+    "titulo": "Prova do ENEM 2016, 1º dia: questões comentadas (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2016/primeiro-dia",
+    "tipo": "comentario",
+    "trecho": "dica",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Química",
+    "conteudo": "Transformação Química e Equilíbrio",
+    "topico": "Produto iônico da água, equilíbrio ácido-base e pH. Solubilidade dos sais e hidrólise",
+    "subtopico": "Precipitação de BaSO₄ como teste de íons bário"
+   },
+   {
+    "disciplina": "Química",
+    "conteudo": "Transformações Químicas",
+    "topico": "Evidências de transformações químicas",
+    "subtopico": "Formação de precipitado"
+   },
+   {
+    "disciplina": "Química",
+    "conteudo": "Relações da Química com as Tecnologias, a Sociedade e o Meio Ambiente",
+    "topico": "Química na agricultura e na saúde",
+    "subtopico": "Caso Celobar: contraste contaminado"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** reconhecer uma reação de precipitação como teste analítico.\n\n**O que facilita:** o texto diz que o sulfato de bário é insolúvel.\n\n**O que dificulta:** é preciso perceber que o H₂SO₄ adicionado forma de novo o sulfato insolúvel.\n\n**Fontes:** não encontramos resolução publicada desta questão nas buscas desta sessão (o limite de buscas acabou antes). Resolvemos por dois caminhos: (1) pela reação: Ba²⁺ (do BaCO₃ dissolvido em HCl) + SO₄²⁻ (do H₂SO₄) forma BaSO₄, sólido branco e insolúvel; (2) eliminação: o teste não usa indicador (B), não envolve metal com ácido (D) nem oxidação de cloreto (E), e o calor (A) não é o sinal observado durante 30 minutos; sobra C. Os dois levam à letra C, que é o gabarito oficial.\n\n**Dados do INEP:** habilidade H7 de Ciências da Natureza (Selecionar testes de controle, parâmetros ou critérios para a comparação de materiais e produtos, tendo em vista a defesa do consumidor, a saúde do trabalhador ou a qualidade de vida); dificuldade difícil (nota equivalente 704).",
+   "em_sala": "Faça a demonstração com cloreto de bário e sulfato de sódio (em pequena escala e com cuidado) e mostre o precipitado branco.",
+   "atualidades": "O caso Celobar é estudado até hoje como exemplo da importância do controle de qualidade de medicamentos.",
+   "recursos": [
+    {
+     "titulo": "Prova do ENEM 2016, 1º dia: questões comentadas (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2016/primeiro-dia",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false
+ },
+ "52": {
+  "enunciado": "O **bombicol**, feromônio da mariposa do bicho-da-seda, é um álcool de cadeia longa com **duas ligações duplas C=C** no meio da cadeia (uma desenhada em cis e outra em trans). Quadro de feromônios: *Sitophilus* (cetona com dois carbonos com quatro ligantes diferentes, sem dupla C=C); *Migdolus* (amida com dois carbonos com quatro ligantes diferentes); *Anthonomus rubi* (álcool com duplas em carbonos terminais com dois ligantes iguais); *Grapholita molesta* (álcool saturado de cadeia linear); *Scrobipalpuloides absoluta* (acetato de cadeia longa com **três duplas C=C** no meio da cadeia).\n\nA pergunta: que feromônio tem o mesmo tipo de estereoisomeria do bombicol?",
+  "correta": "Cada carbono das duplas do bombicol está ligado a um H e a um pedaço da cadeia: ligantes **diferentes** em cada carbono da dupla. Isso permite **isomeria geométrica (cis-trans)**.\n\nNo quadro, só o feromônio de ***Scrobipalpuloides absoluta*** tem duplas no meio da cadeia com H e cadeia em cada carbono, desenhadas em cis e trans: também tem isomeria geométrica. Resposta **E**.",
+  "distratores": {
+   "A": "O feromônio do *Sitophilus* tem carbonos quirais (isomeria **óptica**), não duplas C=C com isomeria cis-trans.",
+   "B": "O de *Migdolus* também tem carbonos quirais (isomeria óptica); a dupla é C=O, que não dá cis-trans.",
+   "C": "As duplas do *Anthonomus* estão em carbonos com dois ligantes iguais (dois CH₃ ou dois H), o que impede a isomeria cis-trans.",
+   "D": "O de *Grapholita* é um álcool saturado, sem dupla nem carbono quiral: não tem estereoisomeria."
+  },
+  "dica": "Olhe para as duplas do bombicol: cada carbono da dupla tem dois ligantes iguais ou diferentes? Procure a mesma situação no quadro.",
+  "recursos": [
+   {
+    "titulo": "Questão 52 da prova azul do 1º dia do ENEM 2016 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2016/primeiro-dia/os-feromonios-sao-substancias-utilizadas-na-comunicacao-entre-individuos/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Química",
+    "conteudo": "Compostos de Carbono",
+    "topico": "Características gerais dos compostos orgânicos",
+    "subtopico": "Isomeria geométrica (cis-trans) em feromônios"
+   },
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Ecologia e ciências ambientais",
+    "topico": "Tecnologias ambientais",
+    "subtopico": "Feromônios no controle biológico de pragas"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** reconhecer a condição para isomeria geométrica.\n\n**O que facilita:** o bombicol e a alternativa E têm o mesmo \"desenho\" de cadeia longa com duplas.\n\n**O que dificulta:** A e B têm estereoisomeria (óptica), o que pode confundir quem não distingue os tipos.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H24 de Ciências da Natureza (Utilizar códigos e nomenclatura da química para caracterizar materiais, substâncias ou transformações químicas); dificuldade mediana (nota equivalente 673).",
+   "em_sala": "Use modelos moleculares (ou palitos e massinha) para montar o but-2-eno cis e trans e mostrar que não se convertem sem quebrar a ligação.",
+   "atualidades": "Armadilhas com feromônios são usadas no Brasil para monitorar pragas como a traça-do-tomateiro, reduzindo o uso de inseticidas.",
+   "recursos": [
+    {
+     "titulo": "Questão 52 da prova azul do 1º dia do ENEM 2016 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2016/primeiro-dia/os-feromonios-sao-substancias-utilizadas-na-comunicacao-entre-individuos/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2016/primeiro-dia/os-feromonios-sao-substancias-utilizadas-na-comunicacao-entre-individuos/"
+  ]
+ },
+ "53": {
+  "enunciado": "Esquema da produção de etanol de milho: o milho entra num tanque de **hidrólise**; o produto vai para a **fermentação**, onde se adiciona **levedura**; saem CO₂, etanol e água.\n\nA pergunta: por que a etapa de hidrólise é fundamental?",
+  "correta": "O milho guarda energia como **amido**, um polímero grande que a levedura não consegue fermentar diretamente. A hidrólise quebra o amido em **glicose** (açúcar simples), que a levedura transforma em etanol e CO₂. Resposta **D**: **o amido é transformado em substratos utilizáveis pela levedura**.",
+  "distratores": {
+   "A": "A hidrólise quebra moléculas; não junta glicose em sacarose (que, aliás, não vem do amido).",
+   "B": "As enzimas do processo vêm de fora (ou de malte); a planta colhida não tem enzimas a \"ativar\" para isso.",
+   "C": "Maceração não aparece no esquema, e a hidrólise não é para solubilizar, e sim para quebrar o amido.",
+   "E": "A hidrólise não padroniza grãos; ela transforma o amido."
+  },
+  "dica": "A levedura come açúcar simples. O milho tem açúcar simples ou amido?",
+  "recursos": [
+   {
+    "titulo": "Prova do ENEM 2016, 1º dia: questões comentadas (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2016/primeiro-dia",
+    "tipo": "comentario",
+    "trecho": "dica",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Química",
+    "conteudo": "Compostos de Carbono",
+    "topico": "Amido, glicogênio e celulose",
+    "subtopico": "Hidrólise do amido em glicose"
+   },
+   {
+    "disciplina": "Química",
+    "conteudo": "Compostos de Carbono",
+    "topico": "Fermentação",
+    "subtopico": "Fermentação alcoólica para etanol de milho"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** entender por que o amido precisa ser hidrolisado antes da fermentação.\n\n**O que facilita:** a etapa de fermentação com levedura logo depois.\n\n**O que dificulta:** A cita glicose e sacarose e confunde quem não lembra o que é o amido.\n\n**Fontes:** não encontramos resolução publicada desta questão nas buscas desta sessão (o limite de buscas acabou antes). Resolvemos por dois caminhos: (1) pela bioquímica: amido é polímero de glicose; hidrólise o quebra em glicose, que a levedura fermenta; (2) pelo esquema: a hidrólise vem antes da fermentação e a levedura só entra depois, logo a hidrólise prepara o substrato para ela; nenhuma outra alternativa descreve essa preparação. Os dois levam à letra D, que é o gabarito oficial.\n\n**Dados do INEP:** habilidade H8 de Ciências da Natureza (Identificar etapas em processos de obtenção, transformação, utilização ou reciclagem de recursos naturais, energéticos ou matérias-primas, considerando processos biológicos, químicos ou físicos neles envolvidos); dificuldade mediana (nota equivalente 648).",
+   "em_sala": "Mostre o teste do iodo: solução de amido fica azul; depois de adicionar saliva (amilase) e esperar, a cor some porque o amido foi quebrado.",
+   "atualidades": "A produção de etanol de milho cresceu muito no Centro-Oeste brasileiro na última década, ao lado do etanol de cana.",
+   "recursos": [
+    {
+     "titulo": "Prova do ENEM 2016, 1º dia: questões comentadas (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2016/primeiro-dia",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false
+ },
+ "54": {
+  "enunciado": "Usina à beira de um rio (água a 25 °C), usando a água só para refrigeração. Opera com **1,0 MW** de potência elétrica e dissipa **o dobro** disso (2,0 MW) como calor no arrefecimento. A água só pode voltar ao rio com aumento de no máximo **3 °C**. Calor específico da água: 4 kJ/(kg·°C).\n\nA pergunta: qual o fluxo mínimo de água, em kg/s?",
+  "correta": "O calor dissipado por segundo é **2,0 MW = 2 000 000 J/s**. Cada kg de água que esquenta 3 °C absorve Q = m·c·ΔT = 1 × 4 000 × 3 = 12 000 J.\n\nFluxo = 2 000 000 ÷ 12 000 ≈ **167 kg/s**. Resposta **C**.",
+  "distratores": {
+   "A": "41,7 kg/s sai de 1 000 000 ÷ (4 000 × 6): usa a potência elétrica (1 MW) e dobra o ΔT; não é um engano natural, e o valor é 4 vezes menor que o correto.",
+   "B": "83,3 kg/s = 1 000 000 ÷ (4 000 × 3): usa a potência elétrica (1 MW) em vez da dissipada (2 MW).",
+   "D": "250 kg/s = 3 000 000 ÷ (4 000 × 3): soma 1 MW + 2 MW, como se toda a potência virasse calor na água.",
+   "E": "500 kg/s = 2 000 000 ÷ (4 000 × 1): esquece de multiplicar pelo ΔT de 3 °C."
+  },
+  "dica": "Quanto calor por segundo vai para a água? Quanto calor 1 kg de água absorve ao esquentar 3 °C?",
+  "recursos": [
+   {
+    "titulo": "Questão 54 da prova azul do 1º dia do ENEM 2016 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2016/primeiro-dia/durante-a-primeira-fase-do-projeto-de-uma-usina-de-geracao-de-energia-eletrica-os-engenheiros/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Física",
+    "conteudo": "O calor e os fenômenos térmicos",
+    "topico": "Capacidade calorífica e calor específico",
+    "subtopico": "Fluxo de água de refrigeração: P = (m/t)·c·ΔT"
+   },
+   {
+    "disciplina": "Física",
+    "conteudo": "O calor e os fenômenos térmicos",
+    "topico": "Máquinas térmicas",
+    "subtopico": "Calor rejeitado por usina e poluição térmica"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** aplicar Q = m·c·ΔT a um fluxo contínuo (potência).\n\n**O que facilita:** os dados estão prontos.\n\n**O que dificulta:** usar a potência certa (a **dissipada**, 2 MW). Quem usa a elétrica (1 MW) cai em **B**; quem soma as duas cai em **D**.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H23 de Ciências da Natureza (Avaliar possibilidades de geração, uso ou transformação de energia em ambientes específicos, considerando implicações éticas, ambientais, sociais e/ou econômicas); dificuldade difícil (nota equivalente 718).",
+   "em_sala": "Discuta a poluição térmica: por que água mais quente tem menos oxigênio dissolvido e o que isso faz com os peixes.",
+   "atualidades": "A Resolução Conama 430/2011, citada na questão, continua sendo a norma que fixa os limites de lançamento de efluentes, inclusive de temperatura.",
+   "recursos": [
+    {
+     "titulo": "Questão 54 da prova azul do 1º dia do ENEM 2016 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2016/primeiro-dia/durante-a-primeira-fase-do-projeto-de-uma-usina-de-geracao-de-energia-eletrica-os-engenheiros/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2016/primeiro-dia/durante-a-primeira-fase-do-projeto-de-uma-usina-de-geracao-de-energia-eletrica-os-engenheiros/"
+  ]
+ },
+ "55": {
+  "enunciado": "Figura 1: intensidade sonora (dB) de um alto-falante medida por um microfone a 3, 25, 51 e 60 mm, em função da frequência (20 Hz a 20 kHz). Nas frequências baixas, a curva de 3 mm está mais alta (cerca de +14 dB) e a de 60 mm mais baixa (cerca de −5 a −9 dB); a partir de uns 2 kHz as curvas se juntam. Figura 2: faixas do espectro: subgrave 20-63 Hz, **grave 63-250 Hz**, média baixa 250-640 Hz, média 640 Hz-2,5 kHz, média alta 2,5-5 kHz, aguda 5-20 kHz.\n\nA pergunta: como a intensidade percebida é afetada pelo aumento da distância?",
+  "correta": "Leia a Figura 1 entre 63 e 250 Hz (graves): a curva de 3 mm está no alto e as de 25, 51 e 60 mm vão ficando cada vez mais baixas. Logo, ao afastar o microfone, a intensidade **diminui nas frequências graves**. Nas altas frequências as curvas coincidem (quase não muda). Resposta **C**.",
+  "distratores": {
+   "A": "Nas médias as curvas se aproximam ou diminuem; não aumentam com a distância.",
+   "B": "Nas agudas (acima de 5 kHz) as quatro curvas são praticamente a mesma: a distância quase não altera.",
+   "D": "Na média alta (2,5-5 kHz) as curvas também se sobrepõem.",
+   "E": "Na média baixa (250-640 Hz) a curva de 3 mm continua acima das outras: a intensidade diminui com a distância, não aumenta."
+  },
+  "dica": "Ache no gráfico a faixa de 63 a 250 Hz. A curva de 3 mm está acima ou abaixo da de 60 mm?",
+  "recursos": [
+   {
+    "titulo": "Questão 55 da prova azul do 1º dia do ENEM 2016 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2016/primeiro-dia/a-figura-1-apresenta-o-grafico-da-intensidade-em-decibeis-db-da-onda-sonora-emitida/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   },
+   {
+    "titulo": "ENEM 2016: intensidade sonora e distância do alto-falante (Projeto Agatha)",
+    "url": "https://projetoagathaedu.com.br/resolucao-questoes-enem/fisica/acustica/04-enem-2016-a-figura-1-apresenta-o-grafico-da-intensidade-em-decibeis-d-b-da-onda-sonora-emitida-por-um.php",
+    "tipo": "comentario",
+    "trecho": "analise",
+    "credito": "Projeto Agatha"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Física",
+    "conteudo": "Oscilações, ondas, óptica e radiação",
+    "topico": "Pulsos e ondas",
+    "subtopico": "Intensidade sonora (dB) e distância da fonte"
+   },
+   {
+    "disciplina": "Física",
+    "conteudo": "Conhecimentos básicos e fundamentais",
+    "topico": "Ferramentas básicas: gráficos e vetores",
+    "subtopico": "Leitura de gráfico em escala logarítmica"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** cruzar dois gráficos para tirar uma conclusão.\n\n**O que facilita:** a separação clara das curvas à esquerda do gráfico.\n\n**O que dificulta:** o eixo de frequência é logarítmico e é preciso localizar cada faixa da Figura 2 na Figura 1.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H17 de Ciências da Natureza (Relacionar informações apresentadas em diferentes formas de linguagem e representação usadas nas ciências físicas, químicas ou biológicas, como texto discursivo, gráficos, tabelas, relações matemáticas ou linguagem simbólica); dificuldade difícil (nota equivalente 684).",
+   "em_sala": "Use um aplicativo de decibelímetro e uma caixa de som tocando um tom grave e um agudo; meça a 5 cm e a 50 cm e compare.",
+   "atualidades": "Fones de ouvido e caixas de som portáteis anunciam \"reforço de graves\" justamente porque os graves perdem intensidade com mais facilidade.",
+   "recursos": [
+    {
+     "titulo": "Questão 55 da prova azul do 1º dia do ENEM 2016 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2016/primeiro-dia/a-figura-1-apresenta-o-grafico-da-intensidade-em-decibeis-db-da-onda-sonora-emitida/",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "ENEM 2016: intensidade sonora e distância do alto-falante (Projeto Agatha)",
+     "url": "https://projetoagathaedu.com.br/resolucao-questoes-enem/fisica/acustica/04-enem-2016-a-figura-1-apresenta-o-grafico-da-intensidade-em-decibeis-d-b-da-onda-sonora-emitida-por-um.php",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2016/primeiro-dia/a-figura-1-apresenta-o-grafico-da-intensidade-em-decibeis-db-da-onda-sonora-emitida/",
+   "https://projetoagathaedu.com.br/resolucao-questoes-enem/fisica/acustica/04-enem-2016-a-figura-1-apresenta-o-grafico-da-intensidade-em-decibeis-d-b-da-onda-sonora-emitida-por-um.php"
+  ]
+ },
+ "56": {
+  "enunciado": "As proteínas de uma célula eucariótica têm **peptídeos sinais**, sequências que as endereçam para a organela certa. Um pesquisador quer usar uma nanopartícula para levar a uma célula cancerosa uma proteína que **bloqueia o ciclo de Krebs**, cortando a energia da célula.\n\nA pergunta: a proteína deve ter peptídeo sinal para qual organela?",
+  "correta": "O **ciclo de Krebs** ocorre na matriz da **mitocôndria**. Para bloqueá-lo, a proteína precisa chegar lá: deve ter o endereço da mitocôndria. Resposta **B**.",
+  "distratores": {
+   "A": "No núcleo ficam o DNA e a transcrição; não há ciclo de Krebs.",
+   "C": "O peroxissomo faz oxidação de ácidos graxos e degrada H₂O₂, mas não realiza o ciclo de Krebs.",
+   "D": "O complexo golgiense modifica e empacota proteínas; não produz energia.",
+   "E": "O retículo endoplasmático sintetiza proteínas e lipídios; não faz o ciclo de Krebs."
+  },
+  "dica": "Em que organela acontece a respiração celular (e o ciclo de Krebs)?",
+  "recursos": [
+   {
+    "titulo": "Prova do ENEM 2016, 1º dia: questões comentadas (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2016/primeiro-dia",
+    "tipo": "comentario",
+    "trecho": "dica",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Moléculas, células e tecidos",
+    "topico": "Metabolismo energético: fotossíntese e respiração",
+    "subtopico": "Ciclo de Krebs na matriz mitocondrial"
+   },
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Moléculas, células e tecidos",
+    "topico": "Estrutura e fisiologia celular: membrana, citoplasma e núcleo",
+    "subtopico": "Endereçamento de proteínas por peptídeo sinal"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** localizar uma etapa do metabolismo na célula.\n\n**O que facilita:** saber que mitocôndria = respiração.\n\n**O que dificulta:** o texto fala de \"peptídeo sinal\" e \"nanopartícula\", termos que assustam, mas a questão pede só onde ocorre o ciclo de Krebs.\n\n**Fontes:** não encontramos resolução publicada desta questão nas buscas desta sessão (o limite de buscas acabou antes). Resolvemos por dois caminhos: (1) pela localização: o ciclo de Krebs ocorre na matriz mitocondrial, então a proteína deve ser endereçada à mitocôndria; (2) pelo objetivo do pesquisador: \"cortar o aporte energético\" da célula exige atingir a organela da respiração aeróbica, a mitocôndria; nenhuma das outras organelas produz a maior parte do ATP. Os dois levam à letra B, que é o gabarito oficial.\n\n**Dados do INEP:** habilidade H15 de Ciências da Natureza (Interpretar modelos e experimentos para explicar fenômenos ou processos biológicos em qualquer nível de organização dos sistemas biológicos); dificuldade mediana (nota equivalente 631).",
+   "em_sala": "Monte com a turma um \"mapa da célula\" com o endereço de cada processo (glicólise, Krebs, cadeia respiratória, síntese de proteínas).",
+   "atualidades": "Pesquisas sobre o metabolismo de células tumorais (efeito Warburg) buscam justamente alvos energéticos para novos tratamentos.",
+   "recursos": [
+    {
+     "titulo": "Prova do ENEM 2016, 1º dia: questões comentadas (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2016/primeiro-dia",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false
+ },
+ "57": {
+  "enunciado": "O morcego emite pulsos curtos de ultrassom e detecta os ecos: pelo tempo de retorno e pelas pequenas variações de frequência e intensidade, sabe o tamanho, a posição e o movimento das presas. Situação: uma **mariposa se afasta** em movimento retilíneo uniforme de um morcego parado.\n\nA pergunta: que alterações nos pulsos indicam a distância e a velocidade da mariposa?",
+  "correta": "Com a mariposa se afastando: (1) o som percorre caminho maior e se espalha mais: **intensidade diminuída**; (2) o eco leva mais tempo para voltar: **tempo de retorno aumentado**; (3) efeito Doppler com fonte (o eco refletido) se afastando: **frequência percebida diminuída**. Resposta **A**.",
+  "distratores": {
+   "B": "Intensidade aumentada e tempo diminuído valeriam para uma mariposa se aproximando.",
+   "C": "Tempo diminuído e frequência aumentada também são de aproximação.",
+   "D": "A frequência aumentada contraria o efeito Doppler no afastamento.",
+   "E": "Intensidade aumentada e frequência aumentada contrariam o afastamento."
+  },
+  "dica": "Pense nos três efeitos separadamente: quanto mais longe, o eco chega mais forte ou mais fraco? Mais cedo ou mais tarde? E a frequência, num afastamento?",
+  "recursos": [
+   {
+    "titulo": "Questão 57 da prova azul do 1º dia do ENEM 2016 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2016/primeiro-dia/o-morcego-emite-pulsos-de-curta-duracao-de-ondas-ultrassonicas-os-quais-voltam-na-forma-de-ecos/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Física",
+    "conteudo": "Oscilações, ondas, óptica e radiação",
+    "topico": "Fenômenos ondulatórios",
+    "subtopico": "Ecolocalização e efeito Doppler no afastamento"
+   },
+   {
+    "disciplina": "Física",
+    "conteudo": "Oscilações, ondas, óptica e radiação",
+    "topico": "Propagação: relação entre velocidade, frequência e comprimento de onda",
+    "subtopico": "Tempo de eco e distância"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** aplicar eco e efeito Doppler a um caso de afastamento.\n\n**O que facilita:** cada um dos três efeitos é intuitivo.\n\n**O que dificulta:** combinar os três sem trocar nenhum; D atrai quem acerta intensidade e tempo mas inverte o Doppler.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H1 de Ciências da Natureza (Reconhecer características ou propriedades de fenômenos ondulatórios ou oscilatórios, relacionando-os a seus usos em diferentes contextos); dificuldade mediana (nota equivalente 621).",
+   "em_sala": "Relacione com o sonar dos navios e o sensor de estacionamento dos carros, que medem distância pelo tempo do eco.",
+   "atualidades": "Pesquisadores estudam a ecolocalização de morcegos para melhorar sensores de robôs e de carros autônomos.",
+   "recursos": [
+    {
+     "titulo": "Questão 57 da prova azul do 1º dia do ENEM 2016 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2016/primeiro-dia/o-morcego-emite-pulsos-de-curta-duracao-de-ondas-ultrassonicas-os-quais-voltam-na-forma-de-ecos/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2016/primeiro-dia/o-morcego-emite-pulsos-de-curta-duracao-de-ondas-ultrassonicas-os-quais-voltam-na-forma-de-ecos/"
+  ]
+ },
+ "58": {
+  "enunciado": "Rendimento molar: R = (n produto ÷ n reagente limitante) × 100. Reação: CH₃Br + NaOH → CH₃OH + NaBr (1:1:1:1). Massas molares: H = 1, C = 12, O = 16, Na = 23, Br = 80. Foram obtidos **32 g de metanol** a partir de **142,5 g de CH₃Br** e **80 g de NaOH**.\n\nA pergunta: qual o rendimento molar, aproximadamente?",
+  "correta": "**1) Mols:** CH₃Br = 12 + 3 + 80 = 95 g/mol → 142,5 ÷ 95 = **1,5 mol**. NaOH = 40 g/mol → 80 ÷ 40 = **2 mol**. CH₃OH = 32 g/mol → 32 ÷ 32 = **1 mol**.\n\n**2) Limitante:** a proporção é 1:1, e há menos CH₃Br (1,5 mol). Ele limita: no máximo 1,5 mol de metanol.\n\n**3) Rendimento:** 1 ÷ 1,5 × 100 ≈ **67%**. Resposta **D**.",
+  "distratores": {
+   "A": "22% ≈ 32 ÷ 142,5: divide **massas** (metanol ÷ brometo), sem passar para mols.",
+   "B": "40% = 32 ÷ 80: divide a massa de metanol pela massa de NaOH.",
+   "C": "50% = 1 ÷ 2: usa o NaOH como limitante, mas ele está em excesso.",
+   "E": "75% = 1,5 ÷ 2: compara os mols dos dois reagentes entre si, sem usar o produto."
+  },
+  "dica": "Converta tudo para mol primeiro. Qual reagente acaba antes?",
+  "recursos": [
+   {
+    "titulo": "Questão 58 da prova azul do 1º dia do ENEM 2016 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2016/primeiro-dia/a-minimizacao-do-tempo-e-custo-de-uma-reacao-quimica-bem-como-o-aumento-na-sua-taxa/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   },
+   {
+    "titulo": "ENEM 2016: rendimento molar na obtenção do metanol (Projeto Agatha)",
+    "url": "https://projetoagathaedu.com.br/resolucao-questoes-enem/quimica/estequiometria/05-enem-2016-a-minimizacao-do-tempo-e-custo-de-uma-reacao-quimica-bem-como-o-aumento-na-sua-taxa-de-conversao.php",
+    "tipo": "comentario",
+    "trecho": "analise",
+    "credito": "Projeto Agatha"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Química",
+    "conteudo": "Representação das transformações químicas",
+    "topico": "Cálculos estequiométricos",
+    "subtopico": "Reagente limitante e rendimento molar"
+   },
+   {
+    "disciplina": "Química",
+    "conteudo": "Representação das transformações químicas",
+    "topico": "Grandezas Químicas: massa, volume, mol, massa molar, constante de Avogadro",
+    "subtopico": "Conversão de massa em mol"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** identificar o reagente limitante e calcular o rendimento.\n\n**O que facilita:** a fórmula do rendimento é dada.\n\n**O que dificulta:** escolher o limitante. Quem usa o NaOH (o maior número de mols) cai em **C** (50%).\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H25 de Ciências da Natureza (Caracterizar materiais ou substâncias, identificando etapas, rendimentos ou implicações biológicas, sociais, econômicas ou ambientais de sua obtenção ou produção); dificuldade difícil (nota equivalente 722).",
+   "em_sala": "Use uma analogia de sanduíches (pães e fatias de queijo) para mostrar o reagente limitante antes de fazer a conta química.",
+   "atualidades": "A química verde busca reações com rendimento alto e pouco resíduo, reduzindo custo e impacto ambiental na indústria.",
+   "recursos": [
+    {
+     "titulo": "Questão 58 da prova azul do 1º dia do ENEM 2016 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2016/primeiro-dia/a-minimizacao-do-tempo-e-custo-de-uma-reacao-quimica-bem-como-o-aumento-na-sua-taxa/",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "ENEM 2016: rendimento molar na obtenção do metanol (Projeto Agatha)",
+     "url": "https://projetoagathaedu.com.br/resolucao-questoes-enem/quimica/estequiometria/05-enem-2016-a-minimizacao-do-tempo-e-custo-de-uma-reacao-quimica-bem-como-o-aumento-na-sua-taxa-de-conversao.php",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2016/primeiro-dia/a-minimizacao-do-tempo-e-custo-de-uma-reacao-quimica-bem-como-o-aumento-na-sua-taxa/",
+   "https://projetoagathaedu.com.br/resolucao-questoes-enem/quimica/estequiometria/05-enem-2016-a-minimizacao-do-tempo-e-custo-de-uma-reacao-quimica-bem-como-o-aumento-na-sua-taxa-de-conversao.php"
+  ]
+ },
+ "59": {
+  "enunciado": "Resistores desenhados a lápis (grafite) obedecem à Lei de Ohm. Um estudante desenhou um sorvete de casquinha: entre os pontos **A** e **B** há dois traços, um arco de **5 kΩ** (a bola do sorvete) e uma linha de **20 kΩ**; da casquinha, A–C vale **10 kΩ** e B–C vale **10 kΩ**. Ele mediu R_AB (entre A e B) e depois R_BC (entre B e C).\n\nA pergunta: quanto vale R_AB/R_BC?",
+  "correta": "**R_AB:** entre A e B há três caminhos em paralelo: 5 kΩ, 20 kΩ e A→C→B (10 + 10 = 20 kΩ).\n1/R = 1/5 + 1/20 + 1/20 = 6/20 → **R_AB = 10/3 kΩ**.\n\n**R_BC:** entre B e C há dois caminhos: o direto, 10 kΩ, e B→A→C. De B até A, 5 kΩ e 20 kΩ em paralelo = 4 kΩ; mais 10 kΩ até C = 14 kΩ. Em paralelo: R = 10·14/(10 + 14) = 140/24 → **R_BC = 35/6 kΩ**.\n\n**Razão:** (10/3) ÷ (35/6) = 60/105 = **4/7**. Resposta **B**.",
+  "distratores": {
+   "A": "Razão 1 exigiria R_AB = R_BC, mas o caminho entre A e B tem mais ramos em paralelo, logo R_AB é menor.",
+   "C": "Conferimos as simplificações mais comuns (ignorar o ramo da casquinha, ligar tudo em série) e nenhuma dá 10/27; o valor é menor que a razão correta, mas não identificamos a origem.",
+   "D": "Também não identificamos erro comum que dê 14/81 (conferimos as mesmas simplificações da alternativa C).",
+   "E": "4/81 é muito menor que qualquer combinação plausível dos resistores; não identificamos a origem."
+  },
+  "dica": "Para R_AB, desenhe só os caminhos que ligam A a B (são três). Para R_BC, faça o mesmo de B até C (são dois).",
+  "recursos": [
+   {
+    "titulo": "Questão 59 da prova azul do 1º dia do ENEM 2016 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2016/primeiro-dia/por-apresentar-significativa-resistividade-eletrica-o-grafite-pode-ser-utilizado-para-simular/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   },
+   {
+    "titulo": "ENEM 2016: resistores de grafite no desenho do sorvete (Projeto Agatha)",
+    "url": "https://projetoagathaedu.com.br/resolucao-questoes-enem/fisica/eletricidade-1/26-enem-2016-por-apresentar-significativa-resistividade-eletrica-o-grafite-pode-ser-utilizado-para-simular.php",
+    "tipo": "comentario",
+    "trecho": "analise",
+    "credito": "Projeto Agatha"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Física",
+    "conteudo": "Fenômenos Elétricos e Magnéticos",
+    "topico": "Circuitos elétricos simples",
+    "subtopico": "Resistência equivalente em associações mistas"
+   },
+   {
+    "disciplina": "Física",
+    "conteudo": "Fenômenos Elétricos e Magnéticos",
+    "topico": "Resistência elétrica e resistividade",
+    "subtopico": "Resistores de grafite desenhados a lápis"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** calcular resistências equivalentes entre pares diferentes de pontos do mesmo circuito.\n\n**O que facilita:** os valores são simples (5, 10, 20).\n\n**O que dificulta:** perceber que, entre A e B, o caminho pela casquinha (A–C–B) também está em paralelo. Quem esquece esse ramo obtém R_AB = 4 kΩ e razão 24/35, que não está entre as alternativas.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H5 de Ciências da Natureza (Dimensionar circuitos ou dispositivos elétricos de uso cotidiano); dificuldade difícil (nota equivalente 748).",
+   "em_sala": "Faça o experimento: desenhe traços com lápis 6B num papel e meça com multímetro; compare traços curtos e longos, finos e grossos.",
+   "atualidades": "Circuitos desenhados com tinta condutiva e grafite são usados em oficinas de robótica e eletrônica nas escolas.",
+   "recursos": [
+    {
+     "titulo": "Questão 59 da prova azul do 1º dia do ENEM 2016 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2016/primeiro-dia/por-apresentar-significativa-resistividade-eletrica-o-grafite-pode-ser-utilizado-para-simular/",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "ENEM 2016: resistores de grafite no desenho do sorvete (Projeto Agatha)",
+     "url": "https://projetoagathaedu.com.br/resolucao-questoes-enem/fisica/eletricidade-1/26-enem-2016-por-apresentar-significativa-resistividade-eletrica-o-grafite-pode-ser-utilizado-para-simular.php",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2016/primeiro-dia/por-apresentar-significativa-resistividade-eletrica-o-grafite-pode-ser-utilizado-para-simular/",
+   "https://projetoagathaedu.com.br/resolucao-questoes-enem/fisica/eletricidade-1/26-enem-2016-por-apresentar-significativa-resistividade-eletrica-o-grafite-pode-ser-utilizado-para-simular.php"
+  ]
+ },
+ "60": {
+  "enunciado": "O **carvão ativado** tem alto teor de carbono e é usado para remover compostos orgânicos voláteis, como o **benzeno**, por **adsorção**: interações intermoleculares entre a superfície do carvão e o benzeno.\n\nA pergunta: que interação se forma entre o carvão e o benzeno?",
+  "correta": "O carvão (carbono) e o benzeno (C₆H₆, simétrico) são **apolares**. Entre moléculas apolares só há as forças de **dipolo induzido – dipolo induzido** (forças de London). Resposta **D**.",
+  "distratores": {
+   "A": "Ligações dissulfeto (S–S) são covalentes, aparecem em proteínas e exigem enxofre.",
+   "B": "O texto diz que são interações **intermoleculares**, não ligações covalentes (químicas).",
+   "C": "Ligação de hidrogênio exige H ligado a F, O ou N; o benzeno não tem isso.",
+   "E": "Dipolo permanente exige moléculas polares; carvão e benzeno são apolares."
+  },
+  "dica": "O benzeno é polar ou apolar? E o carbono do carvão? Que força existe entre duas moléculas apolares?",
+  "recursos": [
+   {
+    "titulo": "Prova do ENEM 2016, 1º dia: questões comentadas (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2016/primeiro-dia",
+    "tipo": "comentario",
+    "trecho": "dica",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Química",
+    "conteudo": "Materiais, suas propriedades e usos",
+    "topico": "Forças intermoleculares",
+    "subtopico": "Adsorção de benzeno em carvão ativado: forças de London"
+   },
+   {
+    "disciplina": "Química",
+    "conteudo": "Relações da Química com as Tecnologias, a Sociedade e o Meio Ambiente",
+    "topico": "Poluição atmosférica",
+    "subtopico": "Remoção de compostos orgânicos voláteis"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** identificar o tipo de força intermolecular entre espécies apolares.\n\n**O que facilita:** o texto já diz que são interações intermoleculares, o que elimina A e B.\n\n**O que dificulta:** C atrai quem associa \"interação forte\" a ligação de hidrogênio.\n\n**Fontes:** não encontramos resolução publicada desta questão nas buscas desta sessão (o limite de buscas acabou antes). Resolvemos por dois caminhos: (1) pela polaridade: carbono e benzeno são apolares, e entre espécies apolares a única força intermolecular é dipolo induzido – dipolo induzido; (2) eliminação: A e B são ligações covalentes (o texto fala em intermoleculares); C exige H ligado a F, O ou N; E exige dipolo permanente; sobra D. Os dois levam à letra D, que é o gabarito oficial.\n\n**Dados do INEP:** habilidade H27 de Ciências da Natureza (Avaliar propostas de intervenção no meio ambiente aplicando conhecimentos químicos, observando riscos ou benefícios); dificuldade mediana (nota equivalente 658).",
+   "em_sala": "Mostre um filtro de água com carvão ativado e discuta por que a área superficial enorme do carvão importa para a adsorção.",
+   "atualidades": "Máscaras e filtros com carvão ativado são usados para reduzir odores e vapores orgânicos em ambientes de trabalho.",
+   "recursos": [
+    {
+     "titulo": "Prova do ENEM 2016, 1º dia: questões comentadas (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2016/primeiro-dia",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false
  }
 }
