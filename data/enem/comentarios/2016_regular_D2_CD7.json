@@ -3348,5 +3348,575 @@
    "https://descomplica.com.br/gabarito-enem/questoes/2016/segundo-dia/o-setor-de-recursos-humanos-de-uma-empresa-pretende-fazer-contratacoes/",
    "https://descomplica.com.br/gabarito-enem/questoes/2016/segundo-dia"
   ]
+ },
+ "146": {
+  "enunciado": "Uma pessoa vende picolés. Em cada dia compra **4 caixas de 20 picolés** a **R$ 16,00** a caixa. No 1º dia vendeu todos e teve **lucro de R$ 40,00**. No 2º dia quer um lucro **20% maior**, vendendo todos.\n\nA pergunta: qual deve ser o preço de cada picolé no 2º dia?",
+  "correta": "1. Custo diário: 4 · 16 = **R$ 64,00** por 80 picolés.\n2. Lucro desejado: 40 · 1,2 = **R$ 48,00**.\n3. Receita necessária: 64 + 48 = **R$ 112,00**.\n4. Preço: 112 ÷ 80 = **R$ 1,40**.\n\nConferência: no 1º dia o preço foi (64 + 40) ÷ 80 = R$ 1,30; o lucro por picolé passa de R$ 0,50 para R$ 0,60, e 0,80 + 0,60 = 1,40. Resposta **C**.",
+  "distratores": {
+   "A": "R$ 0,96 é o custo de cada picolé (R$ 0,80) aumentado em 20%; ignora o lucro do 1º dia.",
+   "B": "R$ 1,00 é o custo (R$ 0,80) mais R$ 0,20; não corresponde ao lucro pedido.",
+   "D": "R$ 1,50 soma R$ 0,20 ao preço do 1º dia (R$ 1,30), tratando os 20% como centavos.",
+   "E": "R$ 1,56 aplica os 20% sobre o **preço** do 1º dia (1,30 · 1,2), e não sobre o lucro."
+  },
+  "dica": "Os 20% são sobre o **lucro**, não sobre o preço. Calcule o lucro novo e some ao custo.",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 146 da prova azul do 2º dia do ENEM 2016 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2016/segundo-dia/uma-pessoa-comercializa-picoles-no-segundo-dia-de-certo-evento-ela/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "porcentagem e juros",
+    "subtopico": "Aumento de 20% no lucro"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "operações em conjuntos numéricos (naturais, inteiros, racionais e reais)",
+    "subtopico": "Custo, receita e lucro"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** relacionar custo, receita e lucro com porcentagem.\n\n**O que facilita:** números redondos.\n\n**O que dificulta:** E é a armadilha principal: aplicar os 20% ao preço (1,30 · 1,2 = 1,56).\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H5 de Matemática (avaliar propostas de intervenção na realidade utilizando conhecimentos numéricos); dificuldade fácil (nota equivalente 691).",
+   "em_sala": "Simule uma cantina na sala: os alunos definem preço de venda para atingir uma meta de lucro.",
+   "atualidades": "Microempreendedores individuais (MEI) precisam calcular custo e lucro para formar preço, tema de cursos gratuitos do Sebrae.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 146 da prova azul do 2º dia do ENEM 2016 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2016/segundo-dia/uma-pessoa-comercializa-picoles-no-segundo-dia-de-certo-evento-ela/",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "ENEM 2016 (prova azul): Matemática, questões resolvidas (aula do Descomplica)",
+     "url": "https://descomplica.com.br/d/vs/aula/enem-2016-prova-azul-matematica-questoes-resolvidas/",
+     "tipo": "video"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2016/segundo-dia/uma-pessoa-comercializa-picoles-no-segundo-dia-de-certo-evento-ela/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2016/segundo-dia"
+  ]
+ },
+ "147": {
+  "enunciado": "Um clube tem **10 tenistas**: **4 canhotos** e **6 destros**. O técnico quer escolher **dois** para uma partida de exibição, mas **não podem ser ambos canhotos**.\n\nA pergunta: qual expressão dá o número de possibilidades?\n\nAlternativas (em imagem): A) 10!/(2!·8!) − 4!/(2!·2!); B) 10!/8! − 4!/2!; C) 10!/(2!·8!) − 2; D) 6!/4! + 4·4; E) 6!/4! + 6·4.",
+  "correta": "A ordem dos dois jogadores não importa (é uma dupla), então usamos **combinação**.\n1. Total de duplas: C(10,2) = 10!/(2!·8!) = **45**.\n2. Duplas proibidas (dois canhotos): C(4,2) = 4!/(2!·2!) = **6**.\n3. Possibilidades: 45 − 6 = **39**.\n\nConferência por outro caminho: um destro e um canhoto (6·4 = 24) + dois destros (C(6,2) = 15) = 39. Resposta **A**.",
+  "distratores": {
+   "B": "10!/8! − 4!/2! = 90 − 12 = 78 usa arranjos, contando a mesma dupla duas vezes (ordem importa).",
+   "C": "Subtrai 2 em vez de 6: tira só \"uma dupla de canhotos\" contada nas duas ordens, e não todas as 6 duplas possíveis de canhotos (dá 43).",
+   "D": "6!/4! = 30 conta pares **ordenados** de destros, e 4·4 = 16 não corresponde a destro com canhoto (seriam 6·4); dá 46.",
+   "E": "6·4 = 24 está certo para destro com canhoto, mas 6!/4! = 30 conta os pares de destros com ordem (deveria ser 15); dá 54."
+  },
+  "dica": "Calcule o total de duplas e tire as duplas proibidas. Pergunte-se: a ordem dos dois jogadores importa?",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 147 da prova azul do 2º dia do ENEM 2016 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2016/segundo-dia/o-tenis-e-um-esporte-em-que-a-estrategia-de-jogo-a-ser-adotada-depende/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "princípios de contagem",
+    "subtopico": "Combinação com restrição: total menos casos proibidos"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "princípios de contagem",
+    "subtopico": "Diferença entre arranjo e combinação"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** usar combinação com restrição.\n\n**O que facilita:** a estratégia \"total menos proibidos\" é direta.\n\n**O que dificulta:** reconhecer que a ordem não importa; B atrai quem usa arranjo.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H2 de Matemática (identificar padrões numéricos ou princípios de contagem); dificuldade difícil (nota equivalente 814).",
+   "em_sala": "Peça que a turma liste todas as duplas possíveis num grupo pequeno (5 pessoas) e confira com a fórmula.",
+   "atualidades": "O tênis brasileiro voltou ao noticiário com conquistas recentes em torneios internacionais.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 147 da prova azul do 2º dia do ENEM 2016 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2016/segundo-dia/o-tenis-e-um-esporte-em-que-a-estrategia-de-jogo-a-ser-adotada-depende/",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "ENEM 2016 (prova azul): Matemática, questões resolvidas (aula do Descomplica)",
+     "url": "https://descomplica.com.br/d/vs/aula/enem-2016-prova-azul-matematica-questoes-resolvidas/",
+     "tipo": "video"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2016/segundo-dia/o-tenis-e-um-esporte-em-que-a-estrategia-de-jogo-a-ser-adotada-depende/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2016/segundo-dia"
+  ]
+ },
+ "148": {
+  "enunciado": "Um ábaco tem seis hastes com adesivos fora da ordem usual. Da esquerda para a direita, os adesivos e o número de argolas são: **U** (1 argola), **CM** (4), **D** (7), **M** (0), **C** (1), **DM** (6).\n\nA pergunta: que número está representado?",
+  "correta": "Basta organizar pelas ordens, da maior para a menor:\nCM = 4, DM = 6, M = 0, C = 1, D = 7, U = 1 → **460 171**.\n\nResposta **D**.",
+  "distratores": {
+   "A": "46 171 é o número certo sem o zero das unidades de milhar (a haste M vazia foi ignorada).",
+   "B": "147 016 é a leitura das argolas da esquerda para a direita, sem olhar os adesivos.",
+   "C": "171 064 não corresponde a nenhuma leitura direta das hastes; parece misturar as ordens.",
+   "E": "610 741 é a leitura das argolas da direita para a esquerda, também sem olhar os adesivos."
+  },
+  "dica": "Escreva um quadro com CM, DM, M, C, D, U e preencha com o número de argolas de cada adesivo.",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 148 da prova azul do 2º dia do ENEM 2016 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2016/segundo-dia/o-abaco-e-um-antigo-instrumento-de-calculo-que-usa-notacao-posicional-de-base-dez-para-representar/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "operações em conjuntos numéricos (naturais, inteiros, racionais e reais)",
+    "subtopico": "Sistema de numeração decimal posicional: ábaco"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "operações em conjuntos numéricos (naturais, inteiros, racionais e reais)",
+    "subtopico": "Valor posicional e o zero"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** compreender o valor posicional.\n\n**O que facilita:** contar argolas.\n\n**O que dificulta:** não ler da esquerda para a direita e lembrar do zero (haste M vazia).\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H1 de Matemática (reconhecer, no contexto social, diferentes significados e representações dos números e operações - naturais, inteiros, racionais ou reais); dificuldade fácil (nota equivalente 697).",
+   "em_sala": "Construa ábacos com palitos e argolas e proponha números com zeros intermediários.",
+   "atualidades": "O sorobã (ábaco japonês) ainda é usado no ensino de matemática para pessoas cegas no Brasil.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 148 da prova azul do 2º dia do ENEM 2016 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2016/segundo-dia/o-abaco-e-um-antigo-instrumento-de-calculo-que-usa-notacao-posicional-de-base-dez-para-representar/",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "ENEM 2016 (prova azul): Matemática, questões resolvidas (aula do Descomplica)",
+     "url": "https://descomplica.com.br/d/vs/aula/enem-2016-prova-azul-matematica-questoes-resolvidas/",
+     "tipo": "video"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2016/segundo-dia/o-abaco-e-um-antigo-instrumento-de-calculo-que-usa-notacao-posicional-de-base-dez-para-representar/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2016/segundo-dia"
+  ]
+ },
+ "149": {
+  "enunciado": "Dois projéteis são lançados juntos. O gráfico (altura × tempo) mostra **A**, uma parábola que sobe de 0 até a altura máxima de **16 m em t = 4 s** e volta ao chão em t = 8 s, e **B**, uma reta pela origem que passa por (1, 2), (2, 4), (6, 12)... A meta é que B intercepte A **na altura máxima de A**.\n\nA pergunta: como deve mudar o coeficiente angular da reta de B?",
+  "correta": "1. Coeficiente angular atual de B: 12/6 = **2** (sobe 2 m por segundo).\n2. Para passar por (4, 16), a reta pela origem precisa de coeficiente 16/4 = **4**.\n3. Mudança: de 2 para 4 → **aumentar em 2 unidades**.\n\nResposta **C**.",
+  "distratores": {
+   "A": "Diminuir faria B subir mais devagar e passar abaixo do ponto (4, 16).",
+   "B": "Diminuir em 4 daria coeficiente −2: B desceria.",
+   "D": "4 é o **novo** coeficiente, não o aumento.",
+   "E": "8 é a diferença de **alturas** em t = 4 s (16 − 8), não de coeficientes."
+  },
+  "dica": "Ache o ponto mais alto da parábola. A reta pela origem precisa passar por ele: qual é sua inclinação?",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 149 da prova azul do 2º dia do ENEM 2016 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2016/segundo-dia/para-uma-feira-de-ciencias-dois-projeteis-de-foguetes/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos algébricos",
+    "topico": "funções algébricas do 1.º e do 2.º graus, polinomiais, racionais, exponenciais e logarítmicas",
+    "subtopico": "Coeficiente angular e vértice da parábola"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos algébricos",
+    "topico": "gráficos e funções",
+    "subtopico": "Leitura de gráfico com reta e parábola"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** relacionar coeficiente angular e ponto de interseção.\n\n**O que facilita:** os pontos estão em malha quadriculada.\n\n**O que dificulta:** D (confundir o valor novo com a variação) e E (diferença de alturas).\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H26 de Matemática (analisar informações expressas em gráficos ou tabelas como recurso para a construção de argumentos); dificuldade mediana (nota equivalente 745).",
+   "em_sala": "Use um software de gráficos para mover a inclinação de uma reta até ela tocar o vértice de uma parábola.",
+   "atualidades": "Feiras de ciências com foguetes de garrafa PET são populares nas escolas e aparecem na Mostra Brasileira de Foguetes.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 149 da prova azul do 2º dia do ENEM 2016 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2016/segundo-dia/para-uma-feira-de-ciencias-dois-projeteis-de-foguetes/",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "ENEM 2016 (prova azul): Matemática, questões resolvidas (aula do Descomplica)",
+     "url": "https://descomplica.com.br/d/vs/aula/enem-2016-prova-azul-matematica-questoes-resolvidas/",
+     "tipo": "video"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2016/segundo-dia/para-uma-feira-de-ciencias-dois-projeteis-de-foguetes/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2016/segundo-dia"
+  ]
+ },
+ "150": {
+  "enunciado": "Isolamento acústico: numa parede de **9 m²**, com a fonte a **3 m**, o custo é **R$ 500,00**. A **espessura** do revestimento é inversamente proporcional ao **quadrado da distância** até a fonte, e o **custo** é diretamente proporcional ao **volume** de material.\n\nA pergunta: que expressão dá o custo para uma parede de área A a D metros?\n\nAlternativas (em imagem): A) 500·81/(A·D²); B) 500·A/D²; C) 500·D²/A; D) 500·A·D²/81; E) 500·3·D²/A.",
+  "correta": "1. Espessura: e = k/D².\n2. Volume = área × espessura = A·k/D².\n3. Custo proporcional ao volume: C = K·A/D².\n4. Com A = 9, D = 3, C = 500: 500 = K·9/9 → K = 500.\n\nLogo **C = 500·A/D²**. Resposta **B**.\n\nAtenção: A, C e D também dão 500 com A = 9 e D = 3; o que decide é a proporcionalidade (custo cresce com A e diminui com D²).",
+  "distratores": {
+   "A": "Coloca A no denominador: o custo diminuiria com o aumento da parede.",
+   "C": "Inverte tudo: custo cresceria com a distância e diminuiria com a área.",
+   "D": "Põe D² no numerador (proporção direta com o quadrado da distância), o contrário do enunciado.",
+   "E": "Com A = 9 e D = 3 dá 1 500, e não 500; além disso, inverte as proporções."
+  },
+  "dica": "Escreva espessura = k/D², volume = A × espessura e custo = K × volume. Depois use o caso dado para achar K.",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 150 da prova azul do 2º dia do ENEM 2016 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2016/segundo-dia/para-a-construcao-de-isolamento-acustico-numa-parede-cuja-area-mede/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "relações de dependência entre grandezas",
+    "subtopico": "Proporção direta e inversa ao quadrado"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos algébricos",
+    "topico": "funções algébricas do 1.º e do 2.º graus, polinomiais, racionais, exponenciais e logarítmicas",
+    "subtopico": "Modelagem de expressão algébrica"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** montar uma expressão com proporcionalidades combinadas.\n\n**O que facilita:** um caso numérico para achar a constante.\n\n**O que dificulta:** testar só o caso numérico engana, porque quatro alternativas dão 500 nele.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H15 de Matemática (identificar a relação de dependência entre grandezas); dificuldade difícil (nota equivalente 815).",
+   "em_sala": "Peça que os alunos testem cada alternativa com A = 18 m² e D = 3 m: qual dá o dobro do custo, como deveria?",
+   "atualidades": "A Norma de Desempenho de edificações (NBR 15575) passou a exigir níveis mínimos de isolamento acústico em prédios residenciais.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 150 da prova azul do 2º dia do ENEM 2016 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2016/segundo-dia/para-a-construcao-de-isolamento-acustico-numa-parede-cuja-area-mede/",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "ENEM 2016 (prova azul): Matemática, questões resolvidas (aula do Descomplica)",
+     "url": "https://descomplica.com.br/d/vs/aula/enem-2016-prova-azul-matematica-questoes-resolvidas/",
+     "tipo": "video"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2016/segundo-dia/para-a-construcao-de-isolamento-acustico-numa-parede-cuja-area-mede/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2016/segundo-dia"
+  ]
+ },
+ "151": {
+  "enunciado": "Gráfico da OMS de crescimento de meninas (3 a 5 anos), com as curvas p3, p15, p50, p85 e p97. Uma menina tinha **85 cm aos 3 anos** e, aos **4 anos e 4 meses**, sua altura está **exatamente sobre a curva p50**.\n\nA pergunta: qual foi o aumento percentual da altura, com uma casa decimal?",
+  "correta": "1. No gráfico, a curva p50 em 4 anos e 4 meses marca **105 cm**.\n2. Aumento: 105 − 85 = 20 cm.\n3. Percentual: 20 ÷ 85 ≈ 0,2353 = **23,5%**.\n\nResposta **A**.",
+  "distratores": {
+   "B": "21,2% = 18 ÷ 85: leitura de 103 cm no gráfico, valor da p50 próximo dos 4 anos, e não de 4 anos e 4 meses.",
+   "C": "19,0% = 20 ÷ 105: divide pela altura **final**, e não pela inicial.",
+   "D": "11,8% = 10 ÷ 85: usa 95 cm, que é a p50 aos 3 anos, e não aos 4 anos e 4 meses.",
+   "E": "Não achamos leitura natural do gráfico que dê exatamente 10,0%; o valor fica abaixo de qualquer altura plausível na p50 depois dos 3 anos."
+  },
+  "dica": "Localize 4 anos e 4 meses no eixo horizontal, suba até a curva p50 e leia a altura. O percentual é sobre a altura **inicial**.",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 151 da prova azul do 2º dia do ENEM 2016 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2016/segundo-dia/a-fim-de-acompanhar-o-crescimento-de-criancas-foram-criadas/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos de estatística e probabilidade",
+    "topico": "representação e análise de dados",
+    "subtopico": "Leitura de curvas de crescimento"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "porcentagem e juros",
+    "subtopico": "Aumento percentual"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** ler um gráfico e calcular variação percentual.\n\n**O que facilita:** o enunciado indica a curva (p50).\n\n**O que dificulta:** localizar 4 anos e 4 meses no eixo, que tem meses marcados de 2 em 2, e lembrar de dividir pela altura inicial.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H25 de Matemática (resolver problema com dados apresentados em tabelas ou gráficos); dificuldade mediana (nota equivalente 737).",
+   "em_sala": "Leve a Caderneta da Criança do Ministério da Saúde e peça que os alunos interpretem as curvas de crescimento.",
+   "atualidades": "A Caderneta da Criança usa as curvas da OMS para acompanhar peso e altura nas consultas do SUS.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 151 da prova azul do 2º dia do ENEM 2016 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2016/segundo-dia/a-fim-de-acompanhar-o-crescimento-de-criancas-foram-criadas/",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "ENEM 2016 (prova azul): Matemática, questões resolvidas (aula do Descomplica)",
+     "url": "https://descomplica.com.br/d/vs/aula/enem-2016-prova-azul-matematica-questoes-resolvidas/",
+     "tipo": "video"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2016/segundo-dia/a-fim-de-acompanhar-o-crescimento-de-criancas-foram-criadas/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2016/segundo-dia"
+  ]
+ },
+ "152": {
+  "enunciado": "Um adolescente quer ir da entrada até a **área IV** de um parque sem conhecer o mapa. Em cada bifurcação, escolhe ao acaso, com chances iguais. Pelo mapa: da entrada saem dois caminhos. **De cima**: há uma bifurcação (seguir ou ir para III) e, depois, um nó com três opções (I, V ou IV). **De baixo**: há uma bifurcação (II ou seguir) e, depois, outra (III ou IV).\n\nA pergunta: qual a probabilidade de chegar a IV sem passar por outras áreas e sem voltar?\n\nAlternativas (em imagem): A) 1/96; B) 1/64; C) 5/24; D) 1/4; E) 5/12.",
+  "correta": "Multiplique as probabilidades ao longo de cada caminho e some os caminhos.\n- **Caminho de cima:** 1/2 (subir) · 1/2 (não ir para III) · 1/3 (escolher IV entre I, V e IV) = **1/12**.\n- **Caminho de baixo:** 1/2 (descer) · 1/2 (não ir para II) · 1/2 (não ir para III) = **1/8**.\n- Total: 1/12 + 1/8 = 2/24 + 3/24 = **5/24**.\n\nResposta **C**.",
+  "distratores": {
+   "A": "1/96 = 1/12 · 1/8: **multiplica** os dois caminhos em vez de somar (eles são alternativas, não etapas).",
+   "B": "1/64 não corresponde a nenhuma combinação natural dos caminhos do mapa; seria (1/2)⁶, como se houvesse seis escolhas de 1/2 em sequência.",
+   "D": "1/4 não sai de um erro de cálculo que conseguimos identificar; é maior que cada caminho e menor que a soma correta (≈ 0,21 < 0,25).",
+   "E": "5/12 = 1/6 + 1/4: esquece a primeira escolha na entrada (1/2) nos dois caminhos."
+  },
+  "dica": "Siga cada caminho possível até IV multiplicando as chances de cada escolha; depois some os caminhos.",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 152 da prova azul do 2º dia do ENEM 2016 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2016/segundo-dia/um-adolescente-vai-a-um-parque-de-diversoes-tendo/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos de estatística e probabilidade",
+    "topico": "noções de probabilidade",
+    "subtopico": "Probabilidade em árvore de caminhos"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos de estatística e probabilidade",
+    "topico": "noções de probabilidade",
+    "subtopico": "Regra do produto e da soma"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** calcular probabilidade com eventos sucessivos e alternativos.\n\n**O que facilita:** o mapa permite montar a árvore.\n\n**O que dificulta:** é uma das questões mais difíceis da prova (\"dificílima\" segundo o INEP); exige perceber que o nó de cima tem **três** saídas e que os dois caminhos se **somam**.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H28 de Matemática (resolver situação-problema que envolva conhecimentos de estatística e probabilidade); dificuldade dificílima (nota equivalente 986).",
+   "em_sala": "Monte o mapa no pátio com giz e faça a turma \"jogar moeda e dado\" em cada bifurcação para estimar a probabilidade.",
+   "atualidades": "Simulações de probabilidade como esta são usadas no planejamento de rotas e de sinalização em parques e eventos.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 152 da prova azul do 2º dia do ENEM 2016 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2016/segundo-dia/um-adolescente-vai-a-um-parque-de-diversoes-tendo/",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "ENEM 2016 (prova azul): Matemática, questões resolvidas (aula do Descomplica)",
+     "url": "https://descomplica.com.br/d/vs/aula/enem-2016-prova-azul-matematica-questoes-resolvidas/",
+     "tipo": "video"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2016/segundo-dia/um-adolescente-vai-a-um-parque-de-diversoes-tendo/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2016/segundo-dia"
+  ]
+ },
+ "153": {
+  "enunciado": "Casos de dengue em 8 regiões: Oeste 237, Centro 262, Norte 158, Sul 159, Noroeste 160, Leste 278, Centro-Oeste 300, Centro-Sul 278. A prefeitura contratará **10 funcionários** para cada região com casos **acima da média** e **7** para cada região com casos **menores ou iguais à média**.\n\nA pergunta: quantos funcionários serão contratados?",
+  "correta": "1. Média: (237 + 262 + 158 + 159 + 160 + 278 + 300 + 278) ÷ 8 = 1 832 ÷ 8 = **229**.\n2. Acima de 229: Oeste, Centro, Leste, Centro-Oeste e Centro-Sul = **5 regiões** → 5 · 10 = 50.\n3. Abaixo: Norte, Sul, Noroeste = **3 regiões** → 3 · 7 = 21.\n4. Total: 50 + 21 = **71**.\n\nResposta **D**.",
+  "distratores": {
+   "A": "59 = 1 · 10 + 7 · 7: só uma região acima da média.",
+   "B": "65 = 3 · 10 + 5 · 7: inverte as quantidades (3 acima e 5 abaixo).",
+   "C": "68 = 4 · 10 + 4 · 7: esquece uma das cinco regiões acima da média (por exemplo, o Oeste, com 237, que fica perto de 229).",
+   "E": "80 = 8 · 10: dá 10 funcionários a todas as regiões."
+  },
+  "dica": "Calcule a média e conte quantas regiões ficam acima dela.",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 153 da prova azul do 2º dia do ENEM 2016 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2016/segundo-dia/em-uma-cidade-o-numero-de-casos-de-dengue-confirmados/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos de estatística e probabilidade",
+    "topico": "medidas de tendência central (médias, moda e mediana)",
+    "subtopico": "Comparação de dados com a média"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos de estatística e probabilidade",
+    "topico": "representação e análise de dados",
+    "subtopico": "Leitura de tabela de casos de dengue"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** calcular a média e classificar os dados.\n\n**O que facilita:** a média é inteira (questão facílima para o INEP).\n\n**O que dificulta:** contar com cuidado as regiões acima da média.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H28 de Matemática (resolver situação-problema que envolva conhecimentos de estatística e probabilidade); dificuldade facílima (nota equivalente 536).",
+   "em_sala": "Use dados reais de dengue do município (boletins epidemiológicos) para repetir a análise.",
+   "atualidades": "Os boletins de arboviroses do Ministério da Saúde mostram anos recentes com recordes de casos de dengue no Brasil.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 153 da prova azul do 2º dia do ENEM 2016 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2016/segundo-dia/em-uma-cidade-o-numero-de-casos-de-dengue-confirmados/",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "ENEM 2016 (prova azul): Matemática, questões resolvidas (aula do Descomplica)",
+     "url": "https://descomplica.com.br/d/vs/aula/enem-2016-prova-azul-matematica-questoes-resolvidas/",
+     "tipo": "video"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2016/segundo-dia/em-uma-cidade-o-numero-de-casos-de-dengue-confirmados/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2016/segundo-dia"
+  ]
+ },
+ "154": {
+  "enunciado": "Concentração de fibras de cinco marcas de pão integral: A = 2 g em 50 g; B = 5 g em 40 g; C = 5 g em 100 g; D = 6 g em 90 g; E = 7 g em 70 g. Deve-se escolher a de **maior concentração**.\n\nA pergunta: qual marca?",
+  "correta": "Divida a massa de fibra pela massa de pão:\nA = 2/50 = 0,04; **B = 5/40 = 0,125**; C = 5/100 = 0,05; D = 6/90 ≈ 0,067; E = 7/70 = 0,10.\n\nA maior é a da marca **B**. Resposta **B**.",
+  "distratores": {
+   "A": "0,04 é a menor concentração.",
+   "C": "0,05: tem a mesma massa de fibra que B (5 g), mas em muito mais pão.",
+   "D": "≈ 0,067.",
+   "E": "0,10: tem a maior quantidade **absoluta** de fibra (7 g), mas a concentração é menor que a de B."
+  },
+  "dica": "Concentração é uma razão: fibra ÷ pão. Compare as razões, não só os gramas de fibra.",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 154 da prova azul do 2º dia do ENEM 2016 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2016/segundo-dia/cinco-marcas-de-pao-integral-apresentam-as-seguintes-concentracoes/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "razões e proporções",
+    "subtopico": "Comparação de razões: concentração de fibras"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "operações em conjuntos numéricos (naturais, inteiros, racionais e reais)",
+    "subtopico": "Comparação de frações e decimais"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** comparar razões.\n\n**O que facilita:** divisões simples.\n\n**O que dificulta:** E tem mais gramas de fibra, o que atrai quem compara só o numerador.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H13 de Matemática (avaliar o resultado de uma medição na construção de um argumento consistente); dificuldade fácil (nota equivalente 604).",
+   "em_sala": "Peça que os alunos tragam rótulos de pães e calculem a concentração de fibras por 100 g.",
+   "atualidades": "A nova rotulagem nutricional brasileira (RDC 429/2020) padronizou a tabela por 100 g, o que facilita esse tipo de comparação.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 154 da prova azul do 2º dia do ENEM 2016 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2016/segundo-dia/cinco-marcas-de-pao-integral-apresentam-as-seguintes-concentracoes/",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "ENEM 2016 (prova azul): Matemática, questões resolvidas (aula do Descomplica)",
+     "url": "https://descomplica.com.br/d/vs/aula/enem-2016-prova-azul-matematica-questoes-resolvidas/",
+     "tipo": "video"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2016/segundo-dia/cinco-marcas-de-pao-integral-apresentam-as-seguintes-concentracoes/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2016/segundo-dia"
+  ]
+ },
+ "155": {
+  "enunciado": "Cadeiras dobráveis do tipo \"diretor\" (encosto e assento de lona, pernas cruzadas em **X na frente e atrás**, braços laterais) foram fechadas e guardadas. Os alunos desenharam a **vista lateral** da cadeira fechada.\n\nA pergunta: qual é o esboço?\n\nAs alternativas são desenhos (perfil com encosto, braço e assento); as diferenças estão na parte de baixo: em A, só duas pernas verticais; em B, um X sem pernas verticais; em C, duas pernas verticais com uma barra horizontal embaixo; em D e E, um X entre as pernas.",
+  "correta": "Na cadeira de diretor, o **X fica nos planos da frente e de trás**: a cadeira fecha \"de lado a lado\". Vista de lado, esse X aparece de perfil, como uma linha, e não como X. O que se vê de lado são a perna da frente e a de trás (verticais) e a **barra lateral de apoio no chão**, ligando as duas. Esse é o desenho da alternativa C. Resposta **C**.",
+  "distratores": {
+   "A": "Falta a barra inferior que liga as pernas de cada lado, visível na figura da cadeira.",
+   "B": "Mostra um X na lateral e sem as pernas verticais; o X não aparece de lado.",
+   "D": "Mostra o X de lado; ele está na frente, não na lateral.",
+   "E": "Também mostra o X de lado (com a barra), o que não corresponde à vista lateral."
+  },
+  "dica": "Na figura, onde está o X: na frente ou nas laterais? Vista de lado, o que acontece com uma figura que está num plano de frente?",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 155 da prova azul do 2º dia do ENEM 2016 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2016/segundo-dia/os-alunos-de-uma-escola-utilizaram-cadeiras-iguais/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos geométricos",
+    "topico": "características das figuras geométricas planas e espaciais",
+    "subtopico": "Vistas ortogonais: vista lateral de objeto dobrável"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos geométricos",
+    "topico": "posições de retas",
+    "subtopico": "Planos vistos de perfil"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** visualizar a vista lateral de um objeto.\n\n**O que facilita:** é um objeto conhecido (questão \"para não zerar\" segundo o INEP).\n\n**O que dificulta:** imaginar a cadeira fechada; quem lembra do X tende a desenhá-lo também de lado.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H6 de Matemática (interpretar a localização e a movimentação de pessoas/objetos no espaço tridimensional e sua representação no espaço bidimensional); dificuldade para não zerar (nota equivalente 447).",
+   "em_sala": "Leve uma cadeira dobrável e peça que os alunos desenhem as vistas frontal, lateral e superior, aberta e fechada.",
+   "atualidades": "Desenho técnico com vistas ortogonais é a base de projetos de móveis e da impressão 3D.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 155 da prova azul do 2º dia do ENEM 2016 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2016/segundo-dia/os-alunos-de-uma-escola-utilizaram-cadeiras-iguais/",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "ENEM 2016 (prova azul): Matemática, questões resolvidas (aula do Descomplica)",
+     "url": "https://descomplica.com.br/d/vs/aula/enem-2016-prova-azul-matematica-questoes-resolvidas/",
+     "tipo": "video"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2016/segundo-dia/os-alunos-de-uma-escola-utilizaram-cadeiras-iguais/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2016/segundo-dia"
+  ]
  }
 }
