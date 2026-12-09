@@ -1,22 +1,26 @@
 #!/usr/bin/env python3
 """ENEM 2017, reaplicação/PPL, 1º dia (caderno 1, azul): fichas das questões 26 a 35 (Linguagens).
 
-Q27, Q28, Q31 e Q34: o limite de buscas da rodada acabou antes de achar a resolução publicada; seguindo a
-regra 8, cada uma foi resolvida por dois caminhos (registrados na análise do professor) e leva só o índice
-das questões comentadas do Descomplica como recurso geral.
+Todas as questões deste lote têm resolução publicada do Descomplica (endereços vistos em busca, em
+r2017rea_D1_comum.py). As que antes não tinham link mantêm a conferência por dois caminhos (regra 8)
+registrada na análise do professor.
 """
 from base import cl, mc, rec, recp, salvar
 from r2017rea_D1_comum import (ARG, ART, ARTIC, ASP, COES, DIG, FUN, GENLIT, GRA, HIS, HISC, LEIT, LIT, MODOS, PA,
                                PC, EF, POR, PROVA, REG, REPLIT, TX, dc, inep)
 
 IND = "dc17r_indice"
-R8 = ("\n\n**Sem resolução publicada localizada** (o limite de buscas acabou); conferência por dois caminhos (regra 8): ")
+R8D = ("\n\n**Resolução publicada localizada** (Descomplica, nos recursos); conferência por dois caminhos (regra 8): ")
 d26, v26 = dc("26", "anedota \"Pra onde vai essa estrada?\"")
 d29, v29 = dc("29", "o chat como conversa escrita")
 d30, v30 = dc("30", "frevo: verbete e notícia")
 d32, v32 = dc("32", "Duchamp e os ready-mades")
 d33, v33 = dc("33", "português de Portugal em José Luís Peixoto")
 d35, v35 = dc("35", "Tapscott: internet e prensa de Gutenberg")
+d27, v27 = dc("27", "escultura de Vera Múkhina e o realismo socialista")
+d28, v28 = dc("28", "editorial \"veio do meu umbigo\"")
+d31, v31 = dc("31", "Vermelho amargo, de Bartolomeu Campos de Queirós")
+d34, v34 = dc("34", "\"Fazer 70 anos\", de Drummond")
 
 F = {
     "26": mc(
@@ -43,14 +47,14 @@ F = {
          "D": "O martelo e a foice são símbolos do regime soviético, que derrubou o czarismo; não há defesa da volta do czar.",
          "E": "A pose é triunfante; a obra propagandística não mostraria sofrimento nem opressão."},
         "Observe a pose: corpos atléticos, olhar para a frente, martelo e foice no alto. É um retrato do sofrimento ou uma imagem de propaganda?",
-        [rec(IND, "analise")],
+        [rec(d27, "correta", "Descomplica")],
         [cl(ART, PA, "Artes Visuais", "Realismo socialista: Operário e mulher kolkosiana"),
          cl(HIS, HISC, "Historiografia e fontes históricas", "Arte como propaganda no stalinismo")],
-        "**Objetivo:** relacionar uma obra de arte ao contexto político de sua produção.\n\n**O que facilita:** a informação \"ditadura stalinista\" no enunciado.\n\n**O que dificulta:** B engana quem conhece o nome \"realismo socialista\" e o toma ao pé da letra.\n\n" + inep("H12", "mediana", 599) + R8 + "(1) pelo contexto: arte oficial de uma ditadura funciona como propaganda, o que elimina A, D e E e aponta exaltação; (2) pela forma: corpos idealizados, pose heroica e escala monumental (24,5 m) não são retrato fiel da realidade, o que elimina B. Os dois caminhos dão C.",
+        "**Objetivo:** relacionar uma obra de arte ao contexto político de sua produção.\n\n**O que facilita:** a informação \"ditadura stalinista\" no enunciado.\n\n**O que dificulta:** B engana quem conhece o nome \"realismo socialista\" e o toma ao pé da letra.\n\n" + inep("H12", "mediana", 599) + R8D + "(1) pelo contexto: arte oficial de uma ditadura funciona como propaganda, o que elimina A, D e E e aponta exaltação; (2) pela forma: corpos idealizados, pose heroica e escala monumental (24,5 m) não são retrato fiel da realidade, o que elimina B. Os dois caminhos dão C.",
         "Compare a escultura com cartazes de propaganda do Estado Novo brasileiro e discuta como regimes autoritários usam a arte.",
         "A escultura foi restaurada e reinstalada em Moscou em 2009; ela segue como símbolo da estética oficial soviética.",
-        recp(IND),
-        ()),
+        recp(d27, IND),
+        (v27,)),
     "28": mc(
         "Editorial da *Superinteressante* (2014), de Denis Burgierman: \"Este mês, a reportagem de capa **veio do meu umbigo**\": o autor, \"meio italiano, pizzaiolo dos bons\", começou a ter mal-estar e alergias; os exames não mostravam nada, \"mas eu sentia, pô\"; uma nutricionista descobriu **intolerância a glúten e a lactose**. \"Arrivederci, pizza. Tchau, cervejinha.\" Ele notou prateleiras cheias de produtos sem glúten; a imprensa faz escarcéu e muitos médicos dizem que é modismo, \"mas eu sei muito bem que não é só modismo — eu sinto na barriga\". Por isso a revista decidiu \"separar o joio do trigo\".\n\nA pergunta: considerando como o autor se dirige aos leitores, qual é uma característica da argumentação?",
         "O editorial convence o leitor da relevância da matéria contando **a experiência pessoal do autor** (o mal-estar, a descoberta da intolerância), que leva ao tema específico da reportagem: o debate sobre o glúten. É o **relato pessoal, que especifica o debate do assunto abordado**. Resposta **A**.",
@@ -59,14 +63,14 @@ F = {
          "D": "O autor comenta as prateleiras cheias, mas não denuncia oportunismo da indústria; ele até se sente atendido (\"pareciam ser feitos para mim\").",
          "E": "Há marcas coloquiais (\"pô\", \"cervejinha\"), mas elas são o estilo do relato; o recurso argumentativo central é a experiência pessoal."},
         "O autor começa falando de quem? Por que contar a própria história ajuda a vender a reportagem de capa?",
-        [rec(IND, "analise")],
+        [rec(d28, "correta", "Descomplica")],
         [cl(POR, ARG, "papéis sociais e comunicativos dos interlocutores", "Relato pessoal como estratégia em editorial de revista"),
          cl(POR, ARG, "função sociocomunicativa do gênero", "Editorial de revista: apresentar a matéria de capa")],
-        "**Objetivo:** reconhecer estratégia argumentativa num editorial.\n\n**O que facilita:** o texto é todo em primeira pessoa e começa com \"veio do meu umbigo\".\n\n**O que dificulta:** E descreve um traço real do texto (o tom coloquial), mas não a estratégia que convence.\n\n" + inep("H24", "facílima", 473) + R8 + "(1) pela estrutura: três dos quatro parágrafos narram a experiência do autor, que desemboca no tema da capa; (2) por eliminação: não há denúncia (D), desconstrução (B) nem intertexto (C), e o coloquial (E) é estilo, não argumento. Os dois caminhos dão A.",
+        "**Objetivo:** reconhecer estratégia argumentativa num editorial.\n\n**O que facilita:** o texto é todo em primeira pessoa e começa com \"veio do meu umbigo\".\n\n**O que dificulta:** E descreve um traço real do texto (o tom coloquial), mas não a estratégia que convence.\n\n" + inep("H24", "facílima", 473) + R8D + "(1) pela estrutura: três dos quatro parágrafos narram a experiência do autor, que desemboca no tema da capa; (2) por eliminação: não há denúncia (D), desconstrução (B) nem intertexto (C), e o coloquial (E) é estilo, não argumento. Os dois caminhos dão A.",
         "Compare editoriais de revistas diferentes e classifique as estratégias usadas (relato pessoal, dados, pergunta ao leitor).",
         "Produtos sem glúten e sem lactose continuam em alta; nutricionistas alertam que a dieta sem glúten só é necessária para quem tem doença celíaca ou sensibilidade diagnosticada.",
-        recp(IND),
-        ()),
+        recp(d28, IND),
+        (v28,)),
     "29": mc(
         "Texto acadêmico sobre os **chats** da internet: neles os leitores-escritores fazem uma conversação, mas não nos moldes tradicionais. A interação é **sincrônica, em tempo real, como numa conversa telefônica**, porém os interlocutores **precisam escrever**: \"apesar da sensação de estarem falando\", produzem um **\"texto falado por escrito\"**, uma **\"conversação com expressão gráfica\"**. A interação \"tela a tela\" exige habilidades técnicas, linguísticas, paralinguísticas e socioculturais.\n\nA pergunta: qual é uma característica desse tipo de interação?",
         "O texto define o chat como \"texto falado por escrito\": é uma **conversa que articula elementos das modalidades oral e escrita da língua**. Resposta **D**.",
@@ -107,14 +111,14 @@ F = {
          "C": "O ciúme da madrasta é dos enteados, não reação à indiferença do marido.",
          "D": "Não há carinho da madrasta; as fatias \"escreviam um ódio\"."},
         "Junte as palavras ligadas ao tomate: envenenar, degolasse, ciúme, ódio, intrusos. Que relação elas descrevem?",
-        [rec(IND, "analise")],
+        [rec(d31, "correta", "Descomplica")],
         [cl(POR, LIT, REPLIT, "Imagem simbólica do tomate em Vermelho amargo"),
          cl(POR, LIT, GENLIT, "Prosa poética e memória da infância")],
-        "**Objetivo:** interpretar uma imagem simbólica na prosa poética.\n\n**O que facilita:** as metáforas de violência são fortes.\n\n**O que dificulta:** A e B usam detalhes reais do texto (saudade, fome) que não são o foco da imagem.\n\n" + inep("H16", "fácil", 536) + R8 + "(1) pelo campo semântico: veneno, degola, sangue, ciúme e ódio cercam o gesto da madrasta e dirigem-se aos \"seis\" enteados, o que aponta conflito entre ela e as crianças; (2) por eliminação: nenhuma passagem mostra raiva do marido (C), carinho recusado (D) ou insegurança do pai (B), e a mãe não aparece na cena (A). Os dois caminhos dão E.",
+        "**Objetivo:** interpretar uma imagem simbólica na prosa poética.\n\n**O que facilita:** as metáforas de violência são fortes.\n\n**O que dificulta:** A e B usam detalhes reais do texto (saudade, fome) que não são o foco da imagem.\n\n" + inep("H16", "fácil", 536) + R8D + "(1) pelo campo semântico: veneno, degola, sangue, ciúme e ódio cercam o gesto da madrasta e dirigem-se aos \"seis\" enteados, o que aponta conflito entre ela e as crianças; (2) por eliminação: nenhuma passagem mostra raiva do marido (C), carinho recusado (D) ou insegurança do pai (B), e a mãe não aparece na cena (A). Os dois caminhos dão E.",
         "Peça aos alunos que escolham um objeto que marque uma lembrança de infância e escrevam um parágrafo em que ele revele um sentimento.",
         "*Vermelho amargo* (2011), lançado pouco antes da morte de Bartolomeu Campos de Queirós (em janeiro de 2012), foi premiado e é muito usado em leituras escolares.",
-        recp(IND),
-        ()),
+        recp(d31, IND),
+        (v31,)),
     "32": mc(
         "**Texto I**: *Roda de bicicleta* (1913), de **Marcel Duchamp**: uma roda de bicicleta presa de cabeça para baixo sobre um banquinho de madeira. **Texto II**: questionado sobre como escolhia os **ready-mades**, Duchamp disse que era preciso chegar ao objeto \"com uma **indiferença** tal que você não tenha nenhuma emoção estética\"; a escolha \"é sempre baseada na **indiferença visual** e, ao mesmo tempo, numa **ausência total de bom ou mau gosto**\".\n\nA pergunta: que modo de fazer arte Duchamp inaugurou com os ready-mades?",
         "Ao escolher objetos comuns sem nenhum critério de beleza ou gosto e expô-los como arte, Duchamp pôs em xeque o que se considerava necessário para uma obra (habilidade manual, beleza, emoção estética). Ele passou a **criticar os princípios que determinam o que é uma obra de arte**. Resposta **D**.",
@@ -155,14 +159,14 @@ F = {
          "C": "\"A vida exige\" é a oração em que o pronome aparece, não o que ele retoma.",
          "E": "\"Irmão-em-Escorpião\" é aposto de José Carlos (os dois são do signo de Escorpião)."},
         "Substitua o \"o\" pelas opções e veja qual faz sentido: \"Nós conseguimos ___\".",
-        [rec(IND, "analise")],
+        [rec(d34, "correta", "Descomplica")],
         [cl(POR, ASP, COES, "Pronome oblíquo \"o\" retomando uma oração"),
          cl(POR, LIT, REPLIT, "Drummond e a reflexão sobre a velhice")],
-        "**Objetivo:** identificar o referente de um pronome (coesão referencial).\n\n**O que facilita:** a substituição direta funciona.\n\n**O que dificulta:** o pronome retoma uma oração inteira, não um substantivo; B atrai quem procura o substantivo mais próximo.\n\n" + inep("H18", "facílima", 487) + R8 + "(1) pela substituição: \"para conseguirmos fazer 70 anos\" e \"nós conseguimos fazer 70 anos\" fazem sentido, as outras trocas não; (2) pela concordância: \"o\" é masculino singular e pode retomar uma oração inteira, ao contrário de \"perdas\" (feminino plural), e José Carlos é vocativo, não objeto. Os dois caminhos dão D.",
+        "**Objetivo:** identificar o referente de um pronome (coesão referencial).\n\n**O que facilita:** a substituição direta funciona.\n\n**O que dificulta:** o pronome retoma uma oração inteira, não um substantivo; B atrai quem procura o substantivo mais próximo.\n\n" + inep("H18", "facílima", 487) + R8D + "(1) pela substituição: \"para conseguirmos fazer 70 anos\" e \"nós conseguimos fazer 70 anos\" fazem sentido, as outras trocas não; (2) pela concordância: \"o\" é masculino singular e pode retomar uma oração inteira, ao contrário de \"perdas\" (feminino plural), e José Carlos é vocativo, não objeto. Os dois caminhos dão D.",
         "Peça aos alunos que reescrevam o poema trocando os pronomes pelos termos retomados e observem a repetição que surge.",
         "O envelhecimento da população brasileira, mostrado pelo Censo 2022, torna atual a reflexão de Drummond sobre chegar aos 70 anos.",
-        recp(IND),
-        ()),
+        recp(d34, IND),
+        (v34,)),
     "35": mc(
         "Entrevista de **Don Tapscott** à *Veja*: internet, iPad, Facebook e Google são tecnologias que **revolucionam a história**, como a **prensa móvel de Gutenberg**. Antes, o conhecimento estava concentrado em oligopólios; \"a invenção de Gutenberg **começou a democratizar o conhecimento**\" e levou a revoluções, à Reforma, às universidades, ao capitalismo. \"Com a prensa móvel, ganhamos acesso à palavra escrita. **Com a internet, cada um de nós pode ser seu próprio editor.**\"\n\nA pergunta: segundo o texto, o que as duas invenções provocaram de maneira semelhante?",
         "Nas duas, o conhecimento deixa de ficar concentrado e passa a circular: com a prensa, pelos livros impressos; com a internet, pelas publicações de qualquer pessoa. Ambas provocaram a **democratização do conhecimento pela divulgação de ideias por meio de publicações**. Resposta **E**.",

@@ -1,17 +1,25 @@
 #!/usr/bin/env python3
 """ENEM 2017, reaplicação/PPL, 1º dia (caderno 1, azul): fichas das questões 56 a 65 (Ciências Humanas).
 
-Q57, Q59, Q61, Q62, Q63, Q64 e Q65: o limite de buscas da rodada acabou antes de achar a resolução publicada;
-seguindo a regra 8, cada uma foi resolvida por dois caminhos (registrados na análise do professor).
+Todas as questões deste lote têm resolução publicada do Descomplica (endereços vistos em busca, em
+r2017rea_D1_comum.py). As que antes não tinham link mantêm a conferência por dois caminhos (regra 8)
+registrada na análise do professor.
 """
 from base import cl, mc, rec, recp, salvar
 from r2017rea_D1_comum import (DIV, EST, FIL, FILC, GEO, GEOC, HIS, HISC, NAT, ORG, PROVA, SOC, SOCC, dc, inep)
 
 IND = "dc17r_indice"
-R8 = ("\n\n**Sem resolução publicada localizada** (o limite de buscas acabou); conferência por dois caminhos (regra 8): ")
+R8D = ("\n\n**Resolução publicada localizada** (Descomplica, nos recursos); conferência por dois caminhos (regra 8): ")
 d56, v56 = dc("56", "racismo institucional e ações afirmativas")
 d58, v58 = dc("58", "Fanon e os salões de beleza étnicos")
 d60, v60 = dc("60", "Braudel e a difusão do garfo individual")
+d57, v57 = dc("57", "fronteira agrícola no semiárido nordestino")
+d59, v59 = dc("59", "o novo rural brasileiro")
+d61, v61 = dc("61", "bloco-diagrama com sulcos e ravinas")
+d62, v62 = dc("62", "Ignacy Sachs e as políticas compensatórias")
+d63, v63 = dc("63", "movimentos LGBT")
+d64, v64 = dc("64", "Walter Benjamin, crítica e propaganda")
+d65, v65 = dc("65", "Milton Santos e a infraestrutura do território")
 
 F = {
     "56": mc(
@@ -38,14 +46,14 @@ F = {
          "D": "O agronegócio irrigado usa insumos químicos; não é cultivo orgânico.",
          "E": "O modelo é empresarial e de grande escala, não de agricultura familiar."},
         "Empresas transnacionais, frutas e camarão: para onde vai essa produção?",
-        [rec(IND, "analise")],
+        [rec(d57, "correta", "Descomplica")],
         [cl(GEO, EST, "Produção e transformação dos espaços agrários", "Fruticultura irrigada e carcinicultura no semiárido"),
          cl(GEO, EST, "A globalização e as novas tecnologias de telecomunicação e suas consequências econômicas, políticas e sociais", "Inserção do semiárido no mercado global")],
-        "**Objetivo:** relacionar modernização agrícola e globalização.\n\n**O que facilita:** as alternativas B a E contradizem o texto.\n\n**O que dificulta:** o texto é crítico ao modelo, e o aluno pode estranhar uma resposta que parece \"positiva\".\n\n" + inep("H28") + R8 + "(1) pelo texto: empresas transnacionais e produtos tipicamente exportados (frutas, camarão) indicam integração ao mercado mundial; (2) por eliminação: o texto fala em extensas áreas e desmatamento, o que contradiz redistribuição (B), biodiversidade (C), orgânicos (D) e agricultura familiar (E). Os dois caminhos dão A.",
+        "**Objetivo:** relacionar modernização agrícola e globalização.\n\n**O que facilita:** as alternativas B a E contradizem o texto.\n\n**O que dificulta:** o texto é crítico ao modelo, e o aluno pode estranhar uma resposta que parece \"positiva\".\n\n" + inep("H28") + R8D + "(1) pelo texto: empresas transnacionais e produtos tipicamente exportados (frutas, camarão) indicam integração ao mercado mundial; (2) por eliminação: o texto fala em extensas áreas e desmatamento, o que contradiz redistribuição (B), biodiversidade (C), orgânicos (D) e agricultura familiar (E). Os dois caminhos dão A.",
         "Mostre no mapa o polo Petrolina-Juazeiro e pesquise para quais países vão as frutas produzidas ali.",
         "O Vale do São Francisco é hoje um dos maiores exportadores de manga e uva do país, ao mesmo tempo em que enfrenta disputas pelo uso da água.",
-        recp(IND),
-        ()),
+        recp(d57, IND),
+        (v57,)),
     "58": mc(
         "**Texto I**: em *Pele negra, máscaras brancas* (1952), **Frantz Fanon** disse que \"para o negro, há somente um destino\" e que esse destino é branco: as aspirações de muitos povos colonizados foram formadas pelo pensamento colonial. **Texto II** (Nilma Lino Gomes): os **salões de beleza \"étnicos\"**, ao se apresentarem como **divulgadores de uma autoimagem positiva do negro** numa sociedade racista, se colocam no cerne de uma luta política e ideológica.\n\nA pergunta: no Brasil, o desdobramento dessa mudança na construção identitária revela o quê?",
         "O texto I mostra o negro levado a desejar ser branco; o texto II mostra o movimento oposto: valorizar o cabelo crespo e a estética negra. A mudança revela a **valorização de traços culturais** (e físicos) negros. Resposta **A**.",
@@ -70,14 +78,14 @@ F = {
          "D": "Não há menção à redução das desigualdades.",
          "E": "Crises financeiras não aparecem no texto."},
         "Por que hoje é difícil dizer onde termina a cidade e começa o campo? O que liga um ao outro?",
-        [rec(IND, "analise")],
+        [rec(d59, "correta", "Descomplica")],
         [cl(GEO, EST, "Produção e transformação dos espaços agrários", "O novo rural brasileiro: continuum rural-urbano"),
          cl(GEO, GEOC, "Conceitos geográficos (espaço, lugar, território, paisagem, região)", "Relação campo-cidade")],
-        "**Objetivo:** explicar a integração campo-cidade.\n\n**O que facilita:** a ideia de \"continuum\".\n\n**O que dificulta:** A e B parecem consequências plausíveis, mas não são a causa da integração.\n\n" + inep("H19") + R8 + "(1) pela causa: se campo e cidade deixam de ter funções exclusivas (indústria/agricultura), é porque participam das mesmas cadeias produtivas (agroindústria, serviços); (2) por eliminação: nenhuma das outras alternativas (riqueza, empregos, desigualdade, crises) é mencionada no texto como fator. Os dois caminhos dão C.",
+        "**Objetivo:** explicar a integração campo-cidade.\n\n**O que facilita:** a ideia de \"continuum\".\n\n**O que dificulta:** A e B parecem consequências plausíveis, mas não são a causa da integração.\n\n" + inep("H19") + R8D + "(1) pela causa: se campo e cidade deixam de ter funções exclusivas (indústria/agricultura), é porque participam das mesmas cadeias produtivas (agroindústria, serviços); (2) por eliminação: nenhuma das outras alternativas (riqueza, empregos, desigualdade, crises) é mencionada no texto como fator. Os dois caminhos dão C.",
         "Peça aos alunos que sigam o caminho de um produto (o leite, o café) do campo até o supermercado e listem as atividades urbanas envolvidas.",
         "O crescimento das cidades do agronegócio no Centro-Oeste, como Sorriso (MT), mostra a fusão entre economia rural e urbana.",
-        recp(IND),
-        ()),
+        recp(d59, IND),
+        (v59,)),
     "60": mc(
         "Texto de **Fernand Braudel** (*Civilização material*): o garfo grande de dois dentes, usado para servir carnes aos convidados, é antigo, mas não o **garfo individual**. Este data do **século XVI**, difundiu-se a partir de Veneza e da Itália, mas **com lentidão**; o uso só se generalizou por volta de 1750.\n\nA pergunta: na transição para a modernidade, a que se relaciona o uso do garfo individual?",
         "O garfo individual faz parte do chamado **processo civilizador** (Norbert Elias): novas regras de etiqueta à mesa, que separam o corpo do alimento e distinguem grupos sociais. Seu uso se relaciona à **construção de hábitos sociais**. Resposta **A**.",
@@ -102,13 +110,13 @@ F = {
          "C": "O desenho não mostra perfil de solo nem sua profundidade.",
          "D": "Não há construções, estradas ou plantações no desenho: não há intervenção humana."},
         "Olhe para as linhas que descem das encostas e para o vale à direita. O que escava esse tipo de forma?",
-        [rec(IND, "analise")],
+        [rec(d61, "correta", "Descomplica")],
         [cl(GEO, NAT, "Relação homem-natureza, a apropriação dos recursos naturais pelas sociedades ao longo do tempo", "Erosão fluvial e pluvial em bloco-diagrama")],
-        "**Objetivo:** interpretar um bloco-diagrama e reconhecer o agente erosivo.\n\n**O que facilita:** o rio e os sulcos estão desenhados.\n\n**O que dificulta:** o desenho é em preto e branco e exige atenção; B e D usam termos comuns em questões de erosão.\n\n" + inep("H26") + R8 + "(1) pela forma: sulcos convergindo para um vale em V com um canal no fundo são marcas de escoamento de água; (2) por eliminação: não há elementos humanos (D), nem perfil de solo (C), e a resistência geológica (A) e a instabilidade (B) são condições, não o agente desenhado. Os dois caminhos dão E.",
+        "**Objetivo:** interpretar um bloco-diagrama e reconhecer o agente erosivo.\n\n**O que facilita:** o rio e os sulcos estão desenhados.\n\n**O que dificulta:** o desenho é em preto e branco e exige atenção; B e D usam termos comuns em questões de erosão.\n\n" + inep("H26") + R8D + "(1) pela forma: sulcos convergindo para um vale em V com um canal no fundo são marcas de escoamento de água; (2) por eliminação: não há elementos humanos (D), nem perfil de solo (C), e a resistência geológica (A) e a instabilidade (B) são condições, não o agente desenhado. Os dois caminhos dão E.",
         "Faça com a turma uma maquete de areia e regue-a com um regador para ver a formação de sulcos e ravinas.",
         "Voçorocas em áreas de pastagem degradada, no Centro-Oeste e no Sudeste, mostram a força da erosão causada pela água.",
-        recp(IND),
-        ()),
+        recp(d61, IND),
+        (v61,)),
     "62": mc(
         "Texto de Ignacy Sachs (*Inclusão social pelo trabalho decente*): \"Enquanto persistirem as grandes diferenças sociais e os níveis de exclusão que conhecemos hoje no Brasil, **as políticas sociais compensatórias serão indispensáveis**.\"\n\nA pergunta: as ações referidas são legitimadas por qual concepção de política pública?",
         "Políticas compensatórias (como transferência de renda) existem para reduzir a desigualdade de partida entre as pessoas. São legitimadas por uma concepção **centrada na regulação de oportunidades**: o Estado atua para equilibrar as chances de quem está em desvantagem. Resposta **E**.",
@@ -117,14 +125,14 @@ F = {
          "C": "Relações de parentesco são privadas; não fundamentam política pública.",
          "D": "Políticas públicas são do Estado, não de organizações religiosas."},
         "\"Compensar\" o quê? Pense na diferença de chances entre ricos e pobres.",
-        [rec(IND, "analise")],
+        [rec(d62, "correta", "Descomplica")],
         [cl(SOC, SOCC, "Desigualdade e estratificação social", "Políticas sociais compensatórias"),
          cl(SOC, SOCC, "Poder, Estado e cidadania", "O Estado e a igualdade de oportunidades")],
-        "**Objetivo:** reconhecer o fundamento das políticas compensatórias.\n\n**O que facilita:** as alternativas A, C e D não são concepções de política pública.\n\n**O que dificulta:** B exige saber que a visão liberal é contrária à intervenção.\n\n" + inep("H25") + R8 + "(1) pelo texto: as políticas são necessárias \"enquanto persistirem\" as desigualdades, ou seja, servem para equilibrar oportunidades; (2) por eliminação: clientelismo, parentesco e religião (A, C, D) não são fundamentos de política pública estatal, e a liberdade de iniciativa (B) recusa a intervenção compensatória. Os dois caminhos dão E.",
+        "**Objetivo:** reconhecer o fundamento das políticas compensatórias.\n\n**O que facilita:** as alternativas A, C e D não são concepções de política pública.\n\n**O que dificulta:** B exige saber que a visão liberal é contrária à intervenção.\n\n" + inep("H25") + R8D + "(1) pelo texto: as políticas são necessárias \"enquanto persistirem\" as desigualdades, ou seja, servem para equilibrar oportunidades; (2) por eliminação: clientelismo, parentesco e religião (A, C, D) não são fundamentos de política pública estatal, e a liberdade de iniciativa (B) recusa a intervenção compensatória. Os dois caminhos dão E.",
         "Discuta com a turma o Bolsa Família e o Pé-de-Meia: quem recebe, quais as condições e o que se pretende mudar.",
         "O programa Pé-de-Meia, criado em 2024, paga incentivo a estudantes de baixa renda do ensino médio para reduzir a evasão escolar.",
-        recp(IND),
-        ()),
+        recp(d62, IND),
+        (v62,)),
     "63": mc(
         "Texto de Júlio Simões: no Brasil e em outros países, os **movimentos LGBT** desafiam a condenação e a perseguição social contra desejos e comportamentos sexuais \"anticonvencionais\", associados a vergonha, pecado, doença. Falar do movimento LGBT é chamar a atenção para a sexualidade como **fonte de estigmas, intolerância e opressão**.\n\nA pergunta: o movimento social abordado se justifica pela defesa de que direito?",
         "O movimento luta contra o estigma e pelo reconhecimento de que as pessoas possam viver e expressar quem são sem perseguição: o **direito de afirmação identitária**. Resposta **E**.",
@@ -133,14 +141,14 @@ F = {
          "C": "O texto critica a visão religiosa do \"pecado\"; o movimento não luta por manifestação religiosa.",
          "D": "Formação profissional não aparece no texto."},
         "Contra o que o movimento luta: vergonha, pecado, doença. O que ele quer afirmar?",
-        [rec(IND, "analise")],
+        [rec(d63, "correta", "Descomplica")],
         [cl(SOC, SOCC, "Gênero e sexualidade", "Movimento LGBT e afirmação identitária"),
          cl(SOC, SOCC, "Movimentos sociais", "Novos movimentos sociais e identidade")],
-        "**Objetivo:** identificar a pauta de um movimento social identitário.\n\n**O que facilita:** as outras alternativas não têm relação com o texto.\n\n**O que dificulta:** quase nada.\n\n" + inep("H10") + R8 + "(1) pelo texto: o movimento combate estigmas ligados à sexualidade, o que é luta por reconhecimento da identidade; (2) por eliminação: sindicato, partido, religião e formação profissional (A a D) são pautas de outros movimentos. Os dois caminhos dão E.",
+        "**Objetivo:** identificar a pauta de um movimento social identitário.\n\n**O que facilita:** as outras alternativas não têm relação com o texto.\n\n**O que dificulta:** quase nada.\n\n" + inep("H10") + R8D + "(1) pelo texto: o movimento combate estigmas ligados à sexualidade, o que é luta por reconhecimento da identidade; (2) por eliminação: sindicato, partido, religião e formação profissional (A a D) são pautas de outros movimentos. Os dois caminhos dão E.",
         "Apresente aos alunos o conceito de \"novos movimentos sociais\" (feminista, negro, LGBT, ambiental) e compare com o movimento operário.",
         "Em 2019 o STF equiparou a homofobia e a transfobia ao crime de racismo, uma conquista do movimento LGBT.",
-        recp(IND),
-        ()),
+        recp(d63, IND),
+        (v63,)),
     "64": mc(
         "Texto de **Walter Benjamin** (*Rua de mão única*): \"A crítica é uma questão de **distância certa**.\" O olhar mercantil, a **propaganda**, \"arrasa o espaço livre da contemplação e **aproxima tanto as coisas**, coloca-as tão debaixo do nariz\" quanto o automóvel que sai da tela de cinema e cresce em nossa direção. Assim como o cinema não oferece uma observação crítica completa, mas só sua \"**espetacular, rígida e repentina proximidade**\", a propaganda transporta as coisas para o primeiro plano.\n\nA pergunta: por que, segundo Benjamin, a propaganda dificulta a análise crítica?",
         "A crítica precisa de distância; a propaganda apresenta as coisas tão próximas e espetaculares que não sobra espaço para pensar. Essa proximidade é uma **ilusão** produzida pela imagem (como o carro que \"sai\" da tela). A causa é o **caráter ilusório das imagens**. Resposta **A**.",
@@ -149,14 +157,14 @@ F = {
          "D": "A propaganda não oferece \"conteúdo objetivo\"; ela é espetacular.",
          "E": "Para Benjamin, a propaganda não emancipa; ela impede a contemplação crítica."},
         "O carro que \"sai\" da tela do cinema está mesmo vindo em nossa direção? O que isso diz sobre a imagem da propaganda?",
-        [rec(IND, "analise")],
+        [rec(d64, "correta", "Descomplica")],
         [cl(FIL, FILC, "Filosofia contemporânea", "Walter Benjamin: propaganda e perda da distância crítica"),
          cl(FIL, FILC, "Estética", "Imagem, cinema e crítica")],
-        "**Objetivo:** interpretar um trecho de filosofia contemporânea sobre a cultura de massa.\n\n**O que facilita:** a comparação com o cinema.\n\n**O que dificulta:** o texto é denso e metafórico; a palavra \"ilusório\" não aparece, é preciso inferi-la.\n\n" + inep("H21") + R8 + "(1) pelo argumento: crítica exige distância, e a propaganda cria uma proximidade \"espetacular\" e artificial (o carro que sai da tela), ou seja, ilusória; (2) por eliminação: o texto não fala de tecnologia em evolução (B), de efemeridade (C), e nega objetividade (D) e emancipação (E). Os dois caminhos dão A.",
+        "**Objetivo:** interpretar um trecho de filosofia contemporânea sobre a cultura de massa.\n\n**O que facilita:** a comparação com o cinema.\n\n**O que dificulta:** o texto é denso e metafórico; a palavra \"ilusório\" não aparece, é preciso inferi-la.\n\n" + inep("H21") + R8D + "(1) pelo argumento: crítica exige distância, e a propaganda cria uma proximidade \"espetacular\" e artificial (o carro que sai da tela), ou seja, ilusória; (2) por eliminação: o texto não fala de tecnologia em evolução (B), de efemeridade (C), e nega objetividade (D) e emancipação (E). Os dois caminhos dão A.",
         "Mostre propagandas em close (comida, carros) e discuta com a turma o que a imagem esconde ao aproximar tanto o produto.",
         "Filtros, vídeos curtos e publicidade de influenciadores levam ao extremo a \"proximidade espetacular\" de que fala Benjamin.",
-        recp(IND),
-        ()),
+        recp(d64, IND),
+        (v64,)),
     "65": mc(
         "Texto de Milton Santos e María Laura Silveira (*O Brasil: território e sociedade*): investimentos em infraestrutura preparam o território para a economia global, com pontos de **tecnologia de ponta**, como a **agricultura de precisão**. Nos pomares paulistas, começou a ser usada uma **máquina norte-americana capaz de colher cem pés de laranja por hora**, controlada por computadores.\n\nA pergunta: qual a consequência socioambiental dessa tecnologia no Brasil?",
         "Máquinas caras e de alta tecnologia só estão ao alcance de grandes empresas. Elas produzem mais barato e mais rápido, e o pequeno produtor, sem capital, não consegue competir. A consequência é a **redução da competitividade do pequeno produtor**. Resposta **D**.",
@@ -165,14 +173,14 @@ F = {
          "C": "A máquina de colheita não tem relação direta com o cultivo orgânico.",
          "E": "A laranja paulista é monocultura de exportação; a tecnologia fortalece esse modelo, que não é policultor."},
         "Quem pode comprar uma máquina importada, controlada por computador? E quem fica para trás?",
-        [rec(IND, "analise")],
+        [rec(d65, "correta", "Descomplica")],
         [cl(GEO, EST, "Produção e transformação dos espaços agrários", "Agricultura de precisão e concentração produtiva"),
          cl(GEO, EST, "A globalização e as novas tecnologias de telecomunicação e suas consequências econômicas, políticas e sociais", "Meio técnico-científico-informacional")],
-        "**Objetivo:** relacionar modernização técnica e desigualdade no campo.\n\n**O que facilita:** a máquina cara e importada.\n\n**O que dificulta:** \"socioambiental\" pode puxar para alternativas ambientais (A, B, C).\n\n" + inep("H19") + R8 + "(1) pela lógica econômica: tecnologia cara reduz custo de quem pode comprá-la e aumenta a distância para quem não pode, o pequeno produtor; (2) por eliminação: a colheita mecanizada não diminui o uso do solo (A), não envolve aquíferos (B) nem orgânicos (C), e reforça a monocultura, não a policultura (E). Os dois caminhos dão D.",
+        "**Objetivo:** relacionar modernização técnica e desigualdade no campo.\n\n**O que facilita:** a máquina cara e importada.\n\n**O que dificulta:** \"socioambiental\" pode puxar para alternativas ambientais (A, B, C).\n\n" + inep("H19") + R8D + "(1) pela lógica econômica: tecnologia cara reduz custo de quem pode comprá-la e aumenta a distância para quem não pode, o pequeno produtor; (2) por eliminação: a colheita mecanizada não diminui o uso do solo (A), não envolve aquíferos (B) nem orgânicos (C), e reforça a monocultura, não a policultura (E). Os dois caminhos dão D.",
         "Peça aos alunos que pesquisem o conceito de meio técnico-científico-informacional, de Milton Santos, e deem exemplos na sua região.",
         "Drones, sensores e inteligência artificial no campo ampliam a agricultura de precisão, mas o custo ainda exclui muitos agricultores familiares.",
-        recp(IND),
-        ()),
+        recp(d65, IND),
+        (v65,)),
 }
 
 salvar(PROVA, F)

@@ -1,21 +1,26 @@
 #!/usr/bin/env python3
 """ENEM 2017, reaplicação/PPL, 1º dia (caderno 1, azul): fichas das questões 36 a 45 (Linguagens).
 
-Q38, Q40, Q41 e Q42: o limite de buscas da rodada acabou antes de achar a resolução publicada; seguindo a
-regra 8, cada uma foi resolvida por dois caminhos (registrados na análise do professor).
+Todas as questões deste lote têm resolução publicada do Descomplica (endereços vistos em busca, em
+r2017rea_D1_comum.py). As que antes não tinham link mantêm a conferência por dois caminhos (regra 8)
+registrada na análise do professor.
 """
 from base import cl, mc, rec, recp, salvar
 from r2017rea_D1_comum import (ARG, ART, ARTIC, DIG, EF, FUN, GENLIT, GRA, LEIT, LIT, PA, PC, POR, PROCLIT, PROVA, REG,
                                ASP, REPLIT, SOC, SOCC, TX, dc, inep)
 
 IND = "dc17r_indice"
-R8 = ("\n\n**Sem resolução publicada localizada** (o limite de buscas acabou); conferência por dois caminhos (regra 8): ")
+R8D = ("\n\n**Resolução publicada localizada** (Descomplica, nos recursos); conferência por dois caminhos (regra 8): ")
 d36, v36 = dc("36", "cartaz \"Vamos tocar neste assunto\" sobre câncer de mama")
 d37, v37 = dc("37", "Jaime Prades e a arte com sobras de madeira")
 d39, v39 = dc("39", "Quadrinhos dos anos 10, de André Dahmer")
 d43, v43 = dc("43", "Um conto abstrato, de Sérgio Sant'Anna")
 d44, v44 = dc("44", "Dois parlamentos, de João Cabral de Melo Neto")
 d45, v45 = dc("45", "Flávio de Carvalho e o traje New Look")
+d38, v38 = dc("38", "anúncio do tapete vermelho de empresa aérea")
+d40, v40 = dc("40", "Wisnik e o basquete como esporte mundial")
+d41, v41 = dc("41", "carta \"Querido Sr. Clemens\"")
+d42, v42 = dc("42", "\"Ser pai faz bem para a pressão!\"")
 
 F = {
     "36": mc(
@@ -58,14 +63,14 @@ F = {
          "D": "A frase fala do embarque (\"antes mesmo de tirar os pés do chão\"), não do que acontece dentro do avião.",
          "E": "O anúncio não define parâmetros de bom atendimento; ele seduz o cliente."},
         "Quem é o centro da frase? Repare no \"para **você** se sentir\".",
-        [rec(IND, "analise")],
+        [rec(d38, "correta", "Descomplica")],
         [cl(POR, ARG, "relação entre usos e propósitos comunicativos", "Publicidade: valorização do cliente"),
          cl(POR, GRA, "Semântica e sentido das palavras", "Expressões \"tapete vermelho\" e \"nas nuvens\"")],
-        "**Objetivo:** reconhecer a estratégia argumentativa de um slogan.\n\n**O que facilita:** o \"você\" e a expressão \"tapete vermelho\".\n\n**O que dificulta:** C e D são próximas, mas deslocam o foco do cliente para o serviço ou para a aeronave.\n\n" + inep("H23", "fácil", 577) + R8 + "(1) pelo sentido das expressões: \"tapete vermelho\" (tratamento de pessoa importante) + \"sentir-se nas nuvens\" (bem-estar) apontam para fazer o cliente se sentir especial; (2) pelo foco da frase: o sujeito da experiência é \"você\", e a cena é o embarque, o que elimina D (dentro da aeronave), B (outras companhias) e E (parâmetros). Os dois caminhos dão A.",
+        "**Objetivo:** reconhecer a estratégia argumentativa de um slogan.\n\n**O que facilita:** o \"você\" e a expressão \"tapete vermelho\".\n\n**O que dificulta:** C e D são próximas, mas deslocam o foco do cliente para o serviço ou para a aeronave.\n\n" + inep("H23", "fácil", 577) + R8D + "(1) pelo sentido das expressões: \"tapete vermelho\" (tratamento de pessoa importante) + \"sentir-se nas nuvens\" (bem-estar) apontam para fazer o cliente se sentir especial; (2) pelo foco da frase: o sujeito da experiência é \"você\", e a cena é o embarque, o que elimina D (dentro da aeronave), B (outras companhias) e E (parâmetros). Os dois caminhos dão A.",
         "Peça aos alunos que reescrevam o slogan para outro serviço (um restaurante, uma escola) mantendo a ideia de fazer o cliente se sentir especial.",
         "Programas de fidelidade e salas VIP em aeroportos mostram como as companhias aéreas vendem experiência, não só transporte.",
-        recp(IND),
-        ()),
+        recp(d38, IND),
+        (v38,)),
     "39": mc(
         "Tirinha **\"Quadrinhos dos anos 10\"**, de André Dahmer: um homem diante do computador lê: \"'A internet está mudando as relações humanas'.\" A mulher, sentada numa poltrona, responde: \"Eu sei, Rodolfo. Você me escuta cada vez menos.\" Ele, sem se virar, lê: \"'São quase dois bilhões de pessoas conectadas'.\"\n\nA pergunta: por que os quadrinhos permitem pensar sobre o papel da tecnologia?",
         "O homem lê sobre bilhões de pessoas conectadas, mas **não escuta a mulher que fala com ele**. A tirinha **ironiza o crescimento da conexão virtual oposto à falta de vínculos reais entre as pessoas**. Resposta **D**.",
@@ -90,14 +95,14 @@ F = {
          "D": "As empresas tiveram de **corrigir a rota**: o futebol era estranho a elas, não tinha importância igual à do basquete.",
          "E": "O texto não trata de vender o futebol para a população norte-americana."},
         "O que o canal de TV tentou fazer nos anos 1980, e por que fracassou?",
-        [rec(IND, "analise")],
+        [rec(d40, "correta", "Descomplica")],
         [cl(EF, PC, "o esporte", "Futebol, basquete e mercado esportivo global"),
          cl(SOC, SOCC, "Indústria cultural e meios de comunicação", "Esporte, mídia e hegemonia cultural")],
-        "**Objetivo:** relacionar esporte, mercado e cultura.\n\n**O que facilita:** a primeira frase diz o que fracassou.\n\n**O que dificulta:** o texto é denso; A e E invertem a direção (futebol nos EUA).\n\n" + inep("H11", "fácil", 539) + R8 + "(1) pela leitura direta: o fracasso relatado é o de \"implantar o basquete como esporte mundial\", e a explicação é cultural (o futebol faz sentido para o mundo); (2) por eliminação: o texto diz que o futebol não faz sentido nos EUA, o que derruba A, B e E, e que as empresas tiveram de corrigir a rota, o que derruba D. Os dois caminhos dão C.",
+        "**Objetivo:** relacionar esporte, mercado e cultura.\n\n**O que facilita:** a primeira frase diz o que fracassou.\n\n**O que dificulta:** o texto é denso; A e E invertem a direção (futebol nos EUA).\n\n" + inep("H11", "fácil", 539) + R8D + "(1) pela leitura direta: o fracasso relatado é o de \"implantar o basquete como esporte mundial\", e a explicação é cultural (o futebol faz sentido para o mundo); (2) por eliminação: o texto diz que o futebol não faz sentido nos EUA, o que derruba A, B e E, e que as empresas tiveram de corrigir a rota, o que derruba D. Os dois caminhos dão C.",
         "Discuta com a turma por que o futebol é pouco popular nos EUA e quais esportes dominam lá (futebol americano, beisebol, basquete).",
         "A Copa do Mundo de 2026, sediada por EUA, Canadá e México, testou mais uma vez a força do futebol no mercado norte-americano.",
-        recp(IND),
-        ()),
+        recp(d40, IND),
+        (v40,)),
     "41": mc(
         "Fragmento de carta pessoal (Joyce Carol Oates, *Descanse em paz*): \"Querido Sr. Clemens, **Sei que o ofendi porque sua carta**, não datada de outro dia, mas que **parece ter sido escrita** em 5 de julho, **foi** muito abrupta; eu a **li e reli** com os olhos turvos de lágrimas. **Não usarei** meu maravilhoso broche de peixe-anjo se o senhor não **quiser**; **devolverei** ao senhor, se assim me **for pedido**...\"\n\nA pergunta: quanto à sequência dos eventos, o que mostra o uso da norma-padrão?",
         "A ordem dos fatos é marcada pelos tempos verbais: o presente (\"sei\"), o passado (\"ofendi\", \"foi\", \"li e reli\") e o futuro condicionado (\"não usarei [...] se o senhor não quiser\", \"devolverei [...] se assim me for pedido\"), com o futuro do subjuntivo nas condições. É o **emprego adequado dos tempos verbais**. Resposta **C**.",
@@ -106,14 +111,14 @@ F = {
          "D": "\"Abrupta\" e \"turvo\" são palavras atuais, não arcaísmos.",
          "E": "Os adjetivos qualificam, mas não organizam a ordem dos acontecimentos."},
         "O enunciado fala em \"sequenciação dos eventos\": o que, na gramática, marca passado, presente e futuro?",
-        [rec(IND, "analise")],
+        [rec(d41, "correta", "Descomplica")],
         [cl(POR, ASP, REG, "Tempos e modos verbais na sequência dos eventos"),
          cl(POR, GRA, "Morfologia (classes de palavras)", "Correlação entre futuro do presente e futuro do subjuntivo")],
-        "**Objetivo:** relacionar tempos verbais à organização temporal do texto.\n\n**O que facilita:** a expressão \"sequenciação dos eventos\" no enunciado.\n\n**O que dificulta:** A também é uso da norma-padrão, mas não responde ao critério pedido.\n\n" + inep("H27", "fácil", 543) + R8 + "(1) pelo critério do enunciado: só os tempos verbais situam os eventos (ofensa e leitura no passado, promessa no futuro, condição no futuro do subjuntivo); (2) por eliminação: próclise, negação e adjetivos não indicam ordem temporal, e \"abrupta\"/\"turvo\" não são arcaísmos. Os dois caminhos dão C.",
+        "**Objetivo:** relacionar tempos verbais à organização temporal do texto.\n\n**O que facilita:** a expressão \"sequenciação dos eventos\" no enunciado.\n\n**O que dificulta:** A também é uso da norma-padrão, mas não responde ao critério pedido.\n\n" + inep("H27", "fácil", 543) + R8D + "(1) pelo critério do enunciado: só os tempos verbais situam os eventos (ofensa e leitura no passado, promessa no futuro, condição no futuro do subjuntivo); (2) por eliminação: próclise, negação e adjetivos não indicam ordem temporal, e \"abrupta\"/\"turvo\" não são arcaísmos. Os dois caminhos dão C.",
         "Peça aos alunos que reescrevam o trecho trocando os futuros por presente e observem como a sequência dos fatos fica confusa.",
         "Na troca de mensagens instantâneas, o uso do presente com valor de futuro (\"amanhã eu devolvo\") é cada vez mais comum, o que torna útil comparar registros.",
-        recp(IND),
-        ()),
+        recp(d41, IND),
+        (v41,)),
     "42": mc(
         "Texto da revista *Vivasaúde*, \"**Ser pai faz bem para a pressão!**\": pesquisa da Brigham Young University (EUA) com **198 adultos**, monitorados por aparelhos no braço durante 24 horas, mostrou que a média dos pais foi **4,5 pontos menor** na pressão diastólica que a dos adultos sem filhos. A autora, Julianne Holt-Lunstad, diz que outros fatores também colaboram e que o objetivo é mostrar como fatores sociais ajudam a saúde: \"Isso não significa que quanto mais crianças você tiver, melhor será sua pressão\".\n\nA pergunta: qual é o objetivo do texto ao apresentar a pesquisa?",
         "É um texto de **divulgação científica** numa revista para o público geral: **informa o leitor leigo sobre os resultados**, apoiando-se nos **dados monitorados** (198 adultos, 24 horas, 4,5 pontos). Resposta **A**.",
@@ -122,14 +127,14 @@ F = {
          "D": "O leitor não é especializado, e o texto não se apoia na reputação da universidade.",
          "E": "As declarações relativizam o resultado, mas o texto não tem caráter de instrução; seu objetivo é informar."},
         "Onde o texto foi publicado e para quem? O que predomina: dados ou conselhos?",
-        [rec(IND, "analise")],
+        [rec(d42, "correta", "Descomplica")],
         [cl(POR, ARG, "função sociocomunicativa do gênero", "Divulgação científica em revista de saúde"),
          cl(POR, TX, LEIT, "Notícia sobre pesquisa: paternidade e pressão arterial")],
-        "**Objetivo:** identificar a finalidade de um texto de divulgação científica.\n\n**O que facilita:** o veículo (revista popular) e os números.\n\n**O que dificulta:** E usa \"leitor leigo\" (certo) com \"instruir\" (errado).\n\n" + inep("H23", "fácil", 577) + R8 + "(1) pelo público: revista de saúde de banca fala ao leigo, o que elimina B, C e D (acadêmico/especializado); (2) pela finalidade: o texto relata método e resultado sem dar orientações, o que separa \"informar\" (A) de \"instruir\" (E). Os dois caminhos dão A.",
+        "**Objetivo:** identificar a finalidade de um texto de divulgação científica.\n\n**O que facilita:** o veículo (revista popular) e os números.\n\n**O que dificulta:** E usa \"leitor leigo\" (certo) com \"instruir\" (errado).\n\n" + inep("H23", "fácil", 577) + R8D + "(1) pelo público: revista de saúde de banca fala ao leigo, o que elimina B, C e D (acadêmico/especializado); (2) pela finalidade: o texto relata método e resultado sem dar orientações, o que separa \"informar\" (A) de \"instruir\" (E). Os dois caminhos dão A.",
         "Mostre aos alunos a diferença entre o resumo do artigo científico original e a notícia sobre ele.",
         "Notícias de saúde com manchetes exageradas viralizam nas redes; checar o tamanho da amostra e as ressalvas do pesquisador é parte da educação midiática.",
-        recp(IND),
-        ()),
+        recp(d42, IND),
+        (v42,)),
     "43": mc(
         "Trecho de \"Um conto abstrato\", de **Sérgio Sant'Anna**: \"Um conto de palavras que valessem mais por sua modulação que por seu significado. Um conto abstrato e concreto **como** uma composição tocada por um grupo instrumental; límpido e obscuro, **espiral azul num campo de narcisos defronte a uma torre a descortinar um lago assombrado** em que o atirar uma pedra espraia a água em lentos círculos [...]. Um conto-rastro de uma lesma [...] **qual a luz de um quasar** [...]; um conto em que os vocábulos são **como notas indeterminadas numa pauta**; que é **como bater suave e espaçado de um sino** [...].\"\n\nA pergunta: que procedimento estético o narrador usa para definir o gênero conto?",
         "O narrador define o conto empilhando comparações e imagens (composição musical, espiral azul, lago, lesma, quasar, sino), uma ligada à outra. É uma **cadeia de imagens, que enfatiza a sobreposição de sentidos**. Resposta **D**.",

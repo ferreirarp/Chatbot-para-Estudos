@@ -1,17 +1,30 @@
 #!/usr/bin/env python3
 """ENEM 2017, reaplicação/PPL, 1º dia (caderno 1, azul): fichas das questões 76 a 90 (Ciências Humanas).
 
-Só Q76, Q86 e Q89 têm resolução publicada localizada (Descomplica). Nas demais o limite de buscas da rodada
-acabou; seguindo a regra 8, cada uma foi resolvida por dois caminhos (registrados na análise do professor).
+Todas as questões deste lote têm resolução publicada do Descomplica (endereços vistos em busca, em
+r2017rea_D1_comum.py). As que antes não tinham link mantêm a conferência por dois caminhos (regra 8)
+registrada na análise do professor.
 """
 from base import cl, mc, rec, recp, salvar
 from r2017rea_D1_comum import (DIV, EST, FIL, FILC, GEO, GEOC, HIS, HISC, NAT, ORG, PROVA, SOC, SOCC, dc, inep)
 
 IND = "dc17r_indice"
-R8 = ("\n\n**Sem resolução publicada localizada** (o limite de buscas acabou); conferência por dois caminhos (regra 8): ")
+R8D = ("\n\n**Resolução publicada localizada** (Descomplica, nos recursos); conferência por dois caminhos (regra 8): ")
 d76, v76 = dc("76", "proibição da queima da cana em São Paulo")
 d86, v86 = dc("86", "festa do Rosário e congado em Tiradentes")
 d89, v89 = dc("89", "acidificação dos oceanos")
+d77, v77 = dc("77", "Movimento Negro Unificado e o mito da democracia racial")
+d78, v78 = dc("78", "STF e a reserva Raposa Serra do Sol")
+d79, v79 = dc("79", "Vargas e o enquadramento sindical")
+d80, v80 = dc("80", "nepotismo cruzado e a Resolução 7 do CNJ")
+d81, v81 = dc("81", "DaMatta e o Carnaval")
+d82, v82 = dc("82", "Aristóteles e o enigma")
+d83, v83 = dc("83", "Lei Adolfo Gordo (1907)")
+d84, v84 = dc("84", "café em terrenos declivosos")
+d85, v85 = dc("85", "pirâmide etária de base estreita")
+d87, v87 = dc("87", "Revolução Verde e biopirataria")
+d88, v88 = dc("88", "urbanização e processos erosivos")
+d90, v90 = dc("90", "Nadia Urbinati e a representação democrática")
 
 F = {
     "76": mc(
@@ -38,14 +51,14 @@ F = {
          "D": "Não há menção a religião.",
          "E": "O problema apontado não é desigualdade cultural, e sim discriminação racial."},
         "O que o movimento queria derrubar ao negar a \"democracia racial\"?",
-        [rec(IND, "analise")],
+        [rec(d77, "correta", "Descomplica")],
         [cl(SOC, SOCC, "Relações étnico-raciais", "Movimento Negro Unificado e o mito da democracia racial"),
          cl(SOC, SOCC, "Movimentos sociais", "Construção da identidade negra")],
-        "**Objetivo:** identificar o objetivo de um movimento social.\n\n**O que facilita:** a palavra \"racismo\" no texto.\n\n**O que dificulta:** quase nada; \"étnicas\" é usada no sentido amplo de raciais.\n\n" + inep("H13") + R8 + "(1) pelo texto: a estratégia (negar a democracia racial e afirmar a identidade negra) é dirigida contra o racismo; (2) por eliminação: classe (A), economia (B), religião (D) e cultura (E) não são o foco descrito. Os dois caminhos dão C.",
+        "**Objetivo:** identificar o objetivo de um movimento social.\n\n**O que facilita:** a palavra \"racismo\" no texto.\n\n**O que dificulta:** quase nada; \"étnicas\" é usada no sentido amplo de raciais.\n\n" + inep("H13") + R8D + "(1) pelo texto: a estratégia (negar a democracia racial e afirmar a identidade negra) é dirigida contra o racismo; (2) por eliminação: classe (A), economia (B), religião (D) e cultura (E) não são o foco descrito. Os dois caminhos dão C.",
         "Discuta com a turma por que o IBGE soma pretos e pardos na categoria \"negros\" e como isso foi uma reivindicação do movimento negro.",
         "O Censo 2022 mostrou que os pardos são o maior grupo da população brasileira, e pretos e pardos somados são a maioria.",
-        recp(IND),
-        ()),
+        recp(d77, IND),
+        (v77,)),
     "78": mc(
         "Texto de D. Salles: em 2009, o **STF** decidiu sobre a demarcação da reserva indígena **Raposa Serra do Sol** (RR), onde vivem cerca de 19 mil indígenas (Macuxi, Wapixana, Taurepang, Ingarikó e Patamona), num julgamento que estabeleceu **conceitos e diretrizes válidos para todas as reservas** demarcadas ou em demarcação no Brasil.\n\nA pergunta: o que a demarcação, conforme o texto, evidencia?",
         "O caso foi resolvido pela mais alta corte, que fixou regras para todo o país. Isso evidencia a **função do Direito na organização da sociedade**: regular conflitos e definir regras gerais. Resposta **B**.",
@@ -54,14 +67,14 @@ F = {
          "D": "O texto não trata de redução do preconceito.",
          "E": "Não há menção a organismos internacionais."},
         "Quem decidiu o caso? E o que a decisão passou a valer para o resto do país?",
-        [rec(IND, "analise")],
+        [rec(d78, "correta", "Descomplica")],
         [cl(SOC, ORG, "A luta pela conquista de direitos pelos cidadãos", "STF e a demarcação da Raposa Serra do Sol"),
          cl(SOC, DIV, "História dos povos indígenas e a formação sócio-cultural brasileira", "Terras indígenas e Direito")],
-        "**Objetivo:** reconhecer o papel do Judiciário na regulação de conflitos sociais.\n\n**O que facilita:** o texto só fala do STF.\n\n**O que dificulta:** C e E são plausíveis historicamente, mas não estão no texto.\n\n**Observação:** a prova grafa \"Paramona\"; o nome usual do povo é Patamona, forma usada nesta ficha.\n\n" + inep("H12") + R8 + "(1) pelo texto: o foco é a decisão judicial e as \"diretrizes válidas\" para todo o país, ou seja, o Direito organizando a sociedade; (2) por eliminação: população (A), mobilização civil (C), preconceito (D) e pressão internacional (E) não são mencionados. Os dois caminhos dão B.",
+        "**Objetivo:** reconhecer o papel do Judiciário na regulação de conflitos sociais.\n\n**O que facilita:** o texto só fala do STF.\n\n**O que dificulta:** C e E são plausíveis historicamente, mas não estão no texto.\n\n**Observação:** a prova grafa \"Paramona\"; o nome usual do povo é Patamona, forma usada nesta ficha.\n\n" + inep("H12") + R8D + "(1) pelo texto: o foco é a decisão judicial e as \"diretrizes válidas\" para todo o país, ou seja, o Direito organizando a sociedade; (2) por eliminação: população (A), mobilização civil (C), preconceito (D) e pressão internacional (E) não são mencionados. Os dois caminhos dão B.",
         "Mostre no mapa a Raposa Serra do Sol e discuta os interesses em conflito (indígenas, arrozeiros, Estado).",
         "O debate sobre o marco temporal das terras indígenas, julgado pelo STF em 2023 e retomado pelo Congresso, mostra que o tema segue em disputa.",
-        recp(IND),
-        ()),
+        recp(d78, IND),
+        (v78,)),
     "79": mc(
         "Texto de Boris Fausto (*História concisa do Brasil*): nos primeiros anos do governo **Vargas**, as organizações operárias de esquerda tentaram se opor ao **enquadramento pelo Estado**, mas fracassaram. A própria base pressionou pela legalização, porque **benefícios como férias e o acesso às Juntas de Conciliação e Julgamento dependiam de ser membro de sindicato reconhecido pelo governo**.\n\nA pergunta: como se caracterizou a relação entre governo e movimento sindical?",
         "O trabalhador só tinha acesso a direitos se estivesse num sindicato **oficial**, controlado pelo Ministério do Trabalho. É a **vinculação dos direitos trabalhistas à tutela do Estado** (o sindicalismo corporativista). Resposta **E**.",
@@ -70,14 +83,14 @@ F = {
          "C": "A legislação foi imposta pelo governo, não construída por consenso.",
          "D": "O governo reprimiu as correntes de esquerda; não reconheceu ideologias diferentes."},
         "O operário tinha direito a férias se fosse de qualquer sindicato, ou só de um sindicato reconhecido pelo governo?",
-        [rec(IND, "analise")],
+        [rec(d79, "correta", "Descomplica")],
         [cl(HIS, HISC, "Era Vargas", "Sindicalismo oficial e direitos trabalhistas"),
          cl(HIS, EST, "A industrialização brasileira, a urbanização e as transformações sociais e trabalhistas", "Corporativismo e controle dos sindicatos")],
-        "**Objetivo:** caracterizar a política trabalhista de Vargas.\n\n**O que facilita:** a última frase do texto.\n\n**O que dificulta:** A (benesses do getulismo) usa a imagem de \"pai dos pobres\", que o texto relativiza.\n\n" + inep("H22") + R8 + "(1) pelo texto: os benefícios \"dependiam da condição de ser membro de sindicato reconhecido pelo governo\", isto é, direitos sob tutela estatal; (2) pelo contexto: a Lei de Sindicalização de 1931 criou o sindicato único e vinculado ao Ministério do Trabalho, sem diálogo (B), consenso (C) ou pluralismo (D). Os dois caminhos dão E.",
+        "**Objetivo:** caracterizar a política trabalhista de Vargas.\n\n**O que facilita:** a última frase do texto.\n\n**O que dificulta:** A (benesses do getulismo) usa a imagem de \"pai dos pobres\", que o texto relativiza.\n\n" + inep("H22") + R8D + "(1) pelo texto: os benefícios \"dependiam da condição de ser membro de sindicato reconhecido pelo governo\", isto é, direitos sob tutela estatal; (2) pelo contexto: a Lei de Sindicalização de 1931 criou o sindicato único e vinculado ao Ministério do Trabalho, sem diálogo (B), consenso (C) ou pluralismo (D). Os dois caminhos dão E.",
         "Leia com a turma trechos da CLT e discuta o que mudou com a Constituição de 1988, que deu autonomia aos sindicatos.",
         "O fim do imposto sindical obrigatório, na reforma trabalhista de 2017, reabriu o debate sobre a herança do modelo varguista.",
-        recp(IND),
-        ()),
+        recp(d79, IND),
+        (v79,)),
     "80": mc(
         "**Texto I**: a Resolução nº 7 do CNJ passou a disciplinar o **nepotismo cruzado**: o desembargador A nomeia o filho do desembargador B, que em troca nomeia o filho de A, sem concurso. **Texto II** (Sérgio Buarque de Holanda, *Raízes do Brasil*): \"No Brasil, pode-se dizer que **só excepcionalmente** tivemos um sistema administrativo e um corpo de funcionários **puramente dedicados a interesses objetivos** e fundados nesses interesses.\"\n\nA pergunta: por quais raízes históricas é marcada a administração pública no Brasil?",
         "O nepotismo e a observação de Sérgio Buarque (o \"homem cordial\", o patrimonialismo) mostram uma administração em que o interesse pessoal e familiar se sobrepõe ao interesse público: a **prevalência das vontades particulares**. Resposta **D**.",
@@ -86,14 +99,14 @@ F = {
          "C": "O patrimonialismo é justamente a **confusão** entre público e privado.",
          "E": "Sérgio Buarque diz que uma administração impessoal foi exceção no Brasil."},
         "Trocar empregos públicos entre parentes atende a que tipo de interesse: público ou particular?",
-        [rec(IND, "analise")],
+        [rec(d80, "correta", "Descomplica")],
         [cl(SOC, SOCC, "Poder, Estado e cidadania", "Patrimonialismo e nepotismo na administração pública"),
          cl(HIS, HISC, "Historiografia e fontes históricas", "Sérgio Buarque de Holanda e o homem cordial")],
-        "**Objetivo:** relacionar uma prática atual a uma interpretação clássica do Brasil.\n\n**O que facilita:** o exemplo de nepotismo é claro.\n\n**O que dificulta:** C e E descrevem o ideal que **não** se realizou; é preciso ler com atenção o \"só excepcionalmente\".\n\n" + inep("H23") + R8 + "(1) pelo texto II: se só excepcionalmente houve funcionários dedicados a interesses objetivos, a regra foi o predomínio de interesses particulares; (2) pelo texto I: o nepotismo cruzado é exemplo concreto do uso do cargo público para favorecer a família, o oposto de mérito (A), distinção público/privado (C) e impessoalidade (E). Os dois caminhos dão D.",
+        "**Objetivo:** relacionar uma prática atual a uma interpretação clássica do Brasil.\n\n**O que facilita:** o exemplo de nepotismo é claro.\n\n**O que dificulta:** C e E descrevem o ideal que **não** se realizou; é preciso ler com atenção o \"só excepcionalmente\".\n\n" + inep("H23") + R8D + "(1) pelo texto II: se só excepcionalmente houve funcionários dedicados a interesses objetivos, a regra foi o predomínio de interesses particulares; (2) pelo texto I: o nepotismo cruzado é exemplo concreto do uso do cargo público para favorecer a família, o oposto de mérito (A), distinção público/privado (C) e impessoalidade (E). Os dois caminhos dão D.",
         "Discuta a Súmula Vinculante 13 do STF, que proíbe o nepotismo nos três Poderes, e casos recentes que chegaram à imprensa.",
         "Denúncias de nomeação de parentes em gabinetes e de \"rachadinhas\" mostram que o patrimonialismo segue em debate.",
-        recp(IND),
-        ()),
+        recp(d80, IND),
+        (v80,)),
     "81": mc(
         "Texto de **Roberto DaMatta** (*O que o Carnaval diz do Brasil*): \"o Carnaval **põe o Brasil de ponta-cabeça**\". Num país onde a liberdade é privilégio de poucos, a festa abre a vida a uma liberdade sensual; dando livre passagem ao corpo, **destitui posicionamentos sociais fixos e rígidos**, permitindo a \"fantasia\", que **inventa novas identidades** e dá elasticidade aos papéis sociais.\n\nA pergunta: a que a abordagem associa o Carnaval?",
         "\"De ponta-cabeça\", fim das posições fixas, fantasias que inventam identidades: o Carnaval é o momento de **inversão de regras e rotinas estabelecidas** (o pobre vira rei, o homem se fantasia de mulher). Resposta **A**.",
@@ -102,14 +115,14 @@ F = {
          "D": "A festa libera a expressão; não a proíbe.",
          "E": "O Carnaval é apresentado como contraponto ao autoritarismo do cotidiano, não como sua consagração."},
         "O que significa pôr o Brasil \"de ponta-cabeça\"?",
-        [rec(IND, "analise")],
+        [rec(d81, "correta", "Descomplica")],
         [cl(SOC, SOCC, "Cultura, identidade e alteridade", "Carnaval como ritual de inversão (DaMatta)"),
          cl(SOC, DIV, "Cultura Material e imaterial", "Festas populares e papéis sociais")],
-        "**Objetivo:** compreender a leitura antropológica do Carnaval.\n\n**O que facilita:** a expressão \"de ponta-cabeça\".\n\n**O que dificulta:** quase nada; as erradas contradizem o texto.\n\n" + inep("H4") + R8 + "(1) pela metáfora: \"pôr de ponta-cabeça\" e \"destituir posicionamentos fixos\" significam inverter a ordem habitual; (2) por eliminação: B, C, D e E afirmam reprodução ou reforço da ordem, o contrário do texto. Os dois caminhos dão A.",
+        "**Objetivo:** compreender a leitura antropológica do Carnaval.\n\n**O que facilita:** a expressão \"de ponta-cabeça\".\n\n**O que dificulta:** quase nada; as erradas contradizem o texto.\n\n" + inep("H4") + R8D + "(1) pela metáfora: \"pôr de ponta-cabeça\" e \"destituir posicionamentos fixos\" significam inverter a ordem habitual; (2) por eliminação: B, C, D e E afirmam reprodução ou reforço da ordem, o contrário do texto. Os dois caminhos dão A.",
         "Peça aos alunos que listem fantasias de Carnaval e discutam que papéis sociais elas invertem.",
         "Blocos de rua com temas políticos e de crítica social mostram como o Carnaval continua sendo espaço de inversão e protesto.",
-        recp(IND),
-        ()),
+        recp(d81, IND),
+        (v81,)),
     "82": mc(
         "Texto de Giorgio Colli (*O nascimento da filosofia*): a definição de **Aristóteles** para enigma é desligada de fundo religioso: \"**dizer coisas reais associando coisas impossíveis**\". Para Aristóteles, associar coisas impossíveis é formular uma contradição; logo, **o enigma é uma contradição que designa algo real**, em vez de não indicar nada, como é a regra.\n\nA pergunta: como Aristóteles inovou a forma de pensar o enigma?",
         "Normalmente uma contradição não aponta para nada (é vazia); o enigma, ao contrário, **é uma contradição que diz algo real** por meio de algo impossível, ao mesmo tempo. Resposta **C**.",
@@ -118,14 +131,14 @@ F = {
          "D": "Novamente, a definição não tem relação com origem religiosa.",
          "E": "O enigma designa algo **real**, não irreal."},
         "Qual a diferença entre uma contradição comum e o enigma, segundo o texto?",
-        [rec(IND, "analise")],
+        [rec(d82, "correta", "Descomplica")],
         [cl(FIL, FILC, "Filosofia antiga", "Aristóteles e a definição de enigma"),
          cl(FIL, FILC, "Lógica e argumentação", "Contradição e significado")],
-        "**Objetivo:** compreender um conceito filosófico a partir de um texto de comentário.\n\n**O que facilita:** a frase final do texto.\n\n**O que dificulta:** B, D e E misturam termos do texto (religioso, impossível, irreal) de forma errada.\n\n" + inep("H3") + R8 + "(1) pela definição dada: \"dizer coisas reais associando coisas impossíveis\" = contradição que designa algo real, o que é C; (2) por eliminação: o texto afasta o fundo religioso (B, D), afirma que o enigma indica algo real (E) e lhe dá definição lógica precisa (A). Os dois caminhos dão C.",
+        "**Objetivo:** compreender um conceito filosófico a partir de um texto de comentário.\n\n**O que facilita:** a frase final do texto.\n\n**O que dificulta:** B, D e E misturam termos do texto (religioso, impossível, irreal) de forma errada.\n\n" + inep("H3") + R8D + "(1) pela definição dada: \"dizer coisas reais associando coisas impossíveis\" = contradição que designa algo real, o que é C; (2) por eliminação: o texto afasta o fundo religioso (B, D), afirma que o enigma indica algo real (E) e lhe dá definição lógica precisa (A). Os dois caminhos dão C.",
         "Leve enigmas e charadas para a sala e peça aos alunos que identifiquem o que é \"impossível\" e o que é \"real\" em cada um.",
         "Charadas e trocadilhos nas redes sociais exploram o mesmo jogo entre o impossível dito e o real indicado.",
-        recp(IND),
-        ()),
+        recp(d82, IND),
+        (v82,)),
     "83": mc(
         "Lei 1.641, de 7 de janeiro de 1907 (Lei Adolfo Gordo): **o estrangeiro que comprometer a segurança nacional ou a tranquilidade pública pode ser expulso**. Também são causas de expulsão: condenação ou processo no exterior por crimes comuns; duas condenações no Brasil; **vagabundagem, mendicidade e lenocínio**.\n\nA pergunta: na transição do trabalho escravo para o livre, quais eram os objetivos dessa legislação?",
         "No início do século XX, muitos imigrantes (italianos, espanhóis) lideravam greves e difundiam ideias anarquistas. A lei permitia **expulsar** quem \"comprometesse a tranquilidade pública\" e punia a \"vagabundagem\" (quem não trabalhava). O objetivo era **disciplinar o trabalhador e evitar sua participação em movimentos políticos contra o governo**. Resposta **A**.",
@@ -134,14 +147,14 @@ F = {
          "D": "A lei não cria condições para a imigração; ela atinge quem já está no país, sobretudo militantes.",
          "E": "A lei não estimula o trabalho urbano nem trata de famílias nas fábricas."},
         "Quem \"comprometia a tranquilidade pública\" em 1907, quando as greves operárias cresciam?",
-        [rec(IND, "analise")],
+        [rec(d83, "correta", "Descomplica")],
         [cl(HIS, HISC, "Brasil República (1889-1930)", "Lei Adolfo Gordo e a repressão ao movimento operário"),
          cl(HIS, ORG, "Políticas de colonização, migração, imigração e emigração no Brasil nos séculos XIX e XX", "Imigrantes e controle social na Primeira República")],
-        "**Objetivo:** interpretar uma lei como fonte histórica.\n\n**O que facilita:** as expressões \"segurança nacional\" e \"tranquilidade pública\".\n\n**O que dificulta:** D é próxima (isolar indesejáveis), mas erra ao falar em criar condições para a imigração.\n\n" + inep("H8") + R8 + "(1) pelo texto da lei: expulsão por ameaça à \"tranquilidade pública\" e punição da \"vagabundagem\" indicam controle do trabalhador e da militância; (2) pelo contexto: a Lei Adolfo Gordo foi aprovada após a greve de 1906 e usada contra anarquistas estrangeiros, sem nada de incentivo à imigração (B, D) ou aos sindicatos (C). Os dois caminhos dão A.",
+        "**Objetivo:** interpretar uma lei como fonte histórica.\n\n**O que facilita:** as expressões \"segurança nacional\" e \"tranquilidade pública\".\n\n**O que dificulta:** D é próxima (isolar indesejáveis), mas erra ao falar em criar condições para a imigração.\n\n" + inep("H8") + R8D + "(1) pelo texto da lei: expulsão por ameaça à \"tranquilidade pública\" e punição da \"vagabundagem\" indicam controle do trabalhador e da militância; (2) pelo contexto: a Lei Adolfo Gordo foi aprovada após a greve de 1906 e usada contra anarquistas estrangeiros, sem nada de incentivo à imigração (B, D) ou aos sindicatos (C). Os dois caminhos dão A.",
         "Compare a Lei Adolfo Gordo com a Lei de Migração de 2017, que trata o migrante como sujeito de direitos.",
         "A chegada de migrantes venezuelanos e haitianos reacendeu debates sobre acolhimento e direitos dos estrangeiros no Brasil.",
-        recp(IND),
-        ()),
+        recp(d83, IND),
+        (v83,)),
     "84": mc(
         "Texto de Arthur Soffiati (*História, Ciências, Saúde*): é um verdadeiro desastre ecológico e econômico o **plantio de café em terrenos declivosos**; e o mais grave é que essa lavoura continua a ser praticada **em moldes não muito diferentes daqueles que arrasaram florestas, solos e águas no século XIX**.\n\nA pergunta: por que essa atividade provocou impactos ambientais no século XIX?",
         "O café avançou sobre a Mata Atlântica derrubando florestas, plantando em morros sem curvas de nível e, quando o solo se esgotava, **abandonando a área e abrindo novas frentes**. É a **ocupação extensiva**. Resposta **A**.",
@@ -150,14 +163,14 @@ F = {
          "D": "Investimento estrangeiro não explica o desmatamento e a erosão.",
          "E": "O tipo de mão de obra não é a causa dos impactos ambientais descritos."},
         "O que acontecia com uma fazenda de café quando o solo do morro se esgotava?",
-        [rec(IND, "analise")],
+        [rec(d84, "correta", "Descomplica")],
         [cl(HIS, EST, "Economia agro-exportadora brasileira", "Café e destruição da Mata Atlântica no século XIX"),
          cl(GEO, NAT, "Relação homem-natureza, a apropriação dos recursos naturais pelas sociedades ao longo do tempo", "Agricultura extensiva e erosão")],
-        "**Objetivo:** relacionar o modelo agrícola cafeeiro aos impactos ambientais.\n\n**O que facilita:** \"arrasaram florestas, solos e águas\".\n\n**O que dificulta:** B pode atrair quem associa café à terra roxa do oeste paulista.\n\n" + inep("H27") + R8 + "(1) pela história: o café no Vale do Paraíba avançou derrubando matas e abandonando solos esgotados, o que é ocupação extensiva; (2) pelo texto: o problema está no \"modo\" de plantar em encostas, não no tipo de solo (B), na água como insumo (C), no capital (D) ou na mão de obra (E). Os dois caminhos dão A.",
+        "**Objetivo:** relacionar o modelo agrícola cafeeiro aos impactos ambientais.\n\n**O que facilita:** \"arrasaram florestas, solos e águas\".\n\n**O que dificulta:** B pode atrair quem associa café à terra roxa do oeste paulista.\n\n" + inep("H27") + R8D + "(1) pela história: o café no Vale do Paraíba avançou derrubando matas e abandonando solos esgotados, o que é ocupação extensiva; (2) pelo texto: o problema está no \"modo\" de plantar em encostas, não no tipo de solo (B), na água como insumo (C), no capital (D) ou na mão de obra (E). Os dois caminhos dão A.",
         "Mostre fotos de morros desmatados do Vale do Paraíba e discuta a relação entre café, erosão e a decadência econômica da região.",
         "A recuperação de áreas degradadas da Mata Atlântica, com reflorestamento e sistemas agroflorestais de café, é hoje um esforço importante no Sudeste.",
-        recp(IND),
-        ()),
+        recp(d84, IND),
+        (v84,)),
     "85": mc(
         "Pirâmide etária (*Atlas geográfico Saraiva*): base **estreita**, sem alargamento (cerca de 3% a 4% da população em cada faixa de 0 a 19 anos, por sexo, menos que a faixa de 20 a 24 anos), meio largo e **topo muito alargado**: a faixa de **75 anos ou mais** é das maiores, sobretudo entre as mulheres (mais de 4%).\n\nA pergunta: que investimentos esse padrão de pirâmide demanda?",
         "É a pirâmide de um país **envelhecido** (natalidade baixa e expectativa de vida alta). Com muitos idosos, a demanda é por **promoção da saúde dos idosos** (atendimento geriátrico, doenças crônicas, cuidado). Resposta **B**.",
@@ -166,13 +179,13 @@ F = {
          "D": "Segurança alimentar não é a demanda típica indicada pela estrutura etária envelhecida.",
          "E": "Com poucas crianças, a pressão por universalizar a educação básica é menor."},
         "Olhe o topo da pirâmide (75 anos ou mais). O que uma população com tantos idosos precisa?",
-        [rec(IND, "analise")],
+        [rec(d85, "correta", "Descomplica")],
         [cl(GEO, GEOC, "População e demografia", "Pirâmide etária envelhecida e saúde do idoso")],
-        "**Objetivo:** ler uma pirâmide etária e relacioná-la a políticas públicas.\n\n**O que facilita:** o topo largo é chamativo.\n\n**O que dificulta:** A e E são demandas de países jovens, o oposto do gráfico.\n\n" + inep("H6") + R8 + "(1) pela forma: base estreita e topo largo indicam população envelhecida, cuja principal demanda é saúde e cuidado de idosos; (2) por eliminação: mortalidade infantil (A) e educação básica (E) são demandas de pirâmides jovens, e moradia (C) e alimentação (D) não decorrem da estrutura etária. Os dois caminhos dão B.",
+        "**Objetivo:** ler uma pirâmide etária e relacioná-la a políticas públicas.\n\n**O que facilita:** o topo largo é chamativo.\n\n**O que dificulta:** A e E são demandas de países jovens, o oposto do gráfico.\n\n" + inep("H6") + R8D + "(1) pela forma: base estreita e topo largo indicam população envelhecida, cuja principal demanda é saúde e cuidado de idosos; (2) por eliminação: mortalidade infantil (A) e educação básica (E) são demandas de pirâmides jovens, e moradia (C) e alimentação (D) não decorrem da estrutura etária. Os dois caminhos dão B.",
         "Compare essa pirâmide com a de um país jovem (Nigéria, Angola) e com a do Brasil no Censo 2022.",
         "O envelhecimento da população fez crescer a discussão sobre cuidadores de idosos, saúde de longo prazo e Previdência.",
-        recp(IND),
-        ()),
+        recp(d85, IND),
+        (v85,)),
     "86": mc(
         "Texto de L. Cruz (*Revista de História*): na antiga Vila de São José del Rei (hoje **Tiradentes, MG**), no século XVIII, mais de cinco mil escravizados trabalhavam na mineração. Construíram sua capela, dedicada a **Nossa Senhora do Rosário**, com a imagem de **São Benedito**. A comunidade era organizada pela cor, com irmandades separadas. Com a decadência da mineração, a população negra foi levada para outros arraiais. \"Eles se foram e ficou a igreja. Mas, **hoje, está sendo resgatada a festa do Rosário e o Terno de Congado**.\"\n\nA pergunta: qual o propósito das duas festividades retomadas?",
         "A festa do Rosário e o congado são tradições das irmandades negras, que unem o catolicismo a heranças africanas. Retomá-las é **valorizar a cultura afrodescendente e suas tradições religiosas**. Resposta **A**.",
@@ -197,14 +210,14 @@ F = {
          "D": "Aumentar a produtividade foi o que a Revolução Verde fez, e a fome continuou.",
          "E": "Infraestrutura ajuda, mas o texto aponta que o problema não é a produção nem a logística."},
         "Se há comida para todos e ainda existe fome, o problema está na produção ou no acesso?",
-        [rec(IND, "analise")],
+        [rec(d87, "correta", "Descomplica")],
         [cl(GEO, EST, "Produção e transformação dos espaços agrários", "Revolução Verde e fome: produção × distribuição"),
          cl(SOC, SOCC, "Desigualdade e estratificação social", "Fome como problema de renda")],
-        "**Objetivo:** compreender que a fome é um problema de distribuição.\n\n**O que facilita:** o \"Mas o fundamental é que...\".\n\n**O que dificulta:** B e D parecem soluções lógicas para a fome, mas o texto as descarta.\n\n" + inep("H20") + R8 + "(1) pelo argumento: produção suficiente + fome persistente = problema de acesso, ou seja, de renda; (2) por eliminação: expandir a lavoura (B) e aumentar a produtividade (D) foram o caminho da Revolução Verde, que não acabou com a fome; migração (C) e infraestrutura (E) não tratam do acesso. Os dois caminhos dão A.",
+        "**Objetivo:** compreender que a fome é um problema de distribuição.\n\n**O que facilita:** o \"Mas o fundamental é que...\".\n\n**O que dificulta:** B e D parecem soluções lógicas para a fome, mas o texto as descarta.\n\n" + inep("H20") + R8D + "(1) pelo argumento: produção suficiente + fome persistente = problema de acesso, ou seja, de renda; (2) por eliminação: expandir a lavoura (B) e aumentar a produtividade (D) foram o caminho da Revolução Verde, que não acabou com a fome; migração (C) e infraestrutura (E) não tratam do acesso. Os dois caminhos dão A.",
         "Discuta a ideia de Josué de Castro (*Geografia da fome*): a fome é um problema político e social, não natural.",
         "O Brasil saiu novamente do Mapa da Fome da ONU em 2025, resultado associado a políticas de transferência de renda e valorização do salário mínimo.",
-        recp(IND),
-        ()),
+        recp(d87, IND),
+        (v87,)),
     "88": mc(
         "Texto de Guerra e Jorge (*Processos erosivos e recuperação de áreas degradadas*): as intervenções da **urbanização**, com modificação das formas ou **substituição de materiais superficiais**, alteram de maneira radical e irreversível os processos hidrodinâmicos, sobretudo no **meio tropical úmido**, em que a circulação da água é fundamental.\n\nA pergunta: que efeito a urbanização favorece nesse ambiente?",
         "A cidade troca o solo e a vegetação por asfalto, concreto e telhados (**impermeabilização**). A água da chuva não infiltra e corre pela superfície, concentrada em ruas e canais: o **escoamento superficial concentrado**, que causa enchentes e erosão. Resposta **B**.",
@@ -213,14 +226,14 @@ F = {
          "D": "O movimento de água em subsuperfície depende da infiltração, que a urbanização reduz.",
          "E": "A água escoa rápido, sem ser armazenada; o armazenamento nas bacias diminui."},
         "O que acontece com a água da chuva que cai no asfalto?",
-        [rec(IND, "analise")],
+        [rec(d88, "correta", "Descomplica")],
         [cl(GEO, NAT, "As questões ambientais contemporâneas", "Impermeabilização urbana e escoamento superficial"),
          cl(GEO, ORG, "Vida urbana", "Enchentes nas cidades tropicais")],
-        "**Objetivo:** relacionar urbanização e ciclo hidrológico.\n\n**O que facilita:** as outras alternativas dependem da infiltração, que a cidade reduz.\n\n**O que dificulta:** o texto não usa a palavra \"impermeabilização\"; é preciso inferi-la de \"substituição de materiais superficiais\".\n\n" + inep("H30") + R8 + "(1) pelo processo físico: superfícies impermeáveis impedem a infiltração, e a água corre pela superfície em fluxos concentrados; (2) por eliminação: A, D e E dependem de infiltração ou armazenamento, e C depende de vegetação, todos reduzidos pela urbanização. Os dois caminhos dão B.",
+        "**Objetivo:** relacionar urbanização e ciclo hidrológico.\n\n**O que facilita:** as outras alternativas dependem da infiltração, que a cidade reduz.\n\n**O que dificulta:** o texto não usa a palavra \"impermeabilização\"; é preciso inferi-la de \"substituição de materiais superficiais\".\n\n" + inep("H30") + R8D + "(1) pelo processo físico: superfícies impermeáveis impedem a infiltração, e a água corre pela superfície em fluxos concentrados; (2) por eliminação: A, D e E dependem de infiltração ou armazenamento, e C depende de vegetação, todos reduzidos pela urbanização. Os dois caminhos dão B.",
         "Faça um experimento: despeje a mesma quantidade de água sobre um vaso de terra e sobre um piso cimentado e compare.",
         "Cidades-esponja, com jardins de chuva e pisos permeáveis, são uma resposta às enchentes urbanas cada vez mais frequentes.",
-        recp(IND),
-        ()),
+        recp(d88, IND),
+        (v88,)),
     "89": mc(
         "Infográfico (*Folha de S.Paulo*, 2014): fábricas e carros lançam **CO₂**; o gás se dissolve no oceano e libera **íons H⁺**, que se combinam com os **íons carbonato** usados pelos moluscos para fazer suas conchas. **Principais afetados**: moluscos (mariscos, caramujos), corais, equinodermos (estrelas-do-mar) e microrganismos com carapaça.\n\nA pergunta: o impacto mostrado tem sido intensificado por quê?",
         "O fenômeno é a **acidificação dos oceanos**: mais CO₂ no ar significa mais CO₂ dissolvido na água, mais ácido e menos carbonato para as conchas e esqueletos. O CO₂ extra vem principalmente da **queima de combustíveis fósseis** (carvão, petróleo e gás natural). Resposta **C**.",
@@ -245,14 +258,14 @@ F = {
          "C": "A comunicação não dissolve os conflitos ideológicos; ela os torna visíveis no debate público.",
          "E": "A ideia é o contrário: os órgãos de governo ficam mais ligados à sociedade, não mais autônomos."},
         "Quem ativa as formas de comunicação e influência, segundo o texto?",
-        [rec(IND, "analise")],
+        [rec(d90, "correta", "Descomplica")],
         [cl(SOC, SOCC, "Poder, Estado e cidadania", "Representação democrática e comunicação"),
          cl(SOC, SOCC, "Indústria cultural e meios de comunicação", "Mídia e participação popular")],
-        "**Objetivo:** compreender a relação entre comunicação e democracia representativa.\n\n**O que facilita:** a palavra \"cidadãos\" no texto.\n\n**O que dificulta:** C e E soam como efeitos positivos, mas não são o que o texto afirma.\n\n" + inep("H21") + R8 + "(1) pelo texto: os cidadãos ativam comunicação e influência pela mídia, movimentos e partidos, ou seja, participam; (2) por eliminação: gastos (A), grupos corporativos (B), fim dos conflitos (C) e autonomia do governo (E) não aparecem ou contrariam a ideia de \"corrente comunicativa\". Os dois caminhos dão D.",
+        "**Objetivo:** compreender a relação entre comunicação e democracia representativa.\n\n**O que facilita:** a palavra \"cidadãos\" no texto.\n\n**O que dificulta:** C e E soam como efeitos positivos, mas não são o que o texto afirma.\n\n" + inep("H21") + R8D + "(1) pelo texto: os cidadãos ativam comunicação e influência pela mídia, movimentos e partidos, ou seja, participam; (2) por eliminação: gastos (A), grupos corporativos (B), fim dos conflitos (C) e autonomia do governo (E) não aparecem ou contrariam a ideia de \"corrente comunicativa\". Os dois caminhos dão D.",
         "Peça aos alunos que acompanhem uma consulta pública ou audiência na Câmara Municipal e relatem como os cidadãos participaram.",
         "A desinformação nas redes e a regulação das plataformas digitais estão no centro do debate sobre comunicação e democracia.",
-        recp(IND),
-        ()),
+        recp(d90, IND),
+        (v90,)),
 }
 
 salvar(PROVA, F)

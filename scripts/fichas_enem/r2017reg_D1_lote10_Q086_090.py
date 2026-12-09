@@ -21,17 +21,17 @@ F = {
          "D": "Escudos cristalinos são terrenos antigos e estáveis, com poucos terremotos; intemperismo não provoca sismos.",
          "E": "Bacias sedimentares no meio das placas são áreas estáveis; pontos quentes (*hot spots*) estão ligados a vulcões, não a esses grandes sismos."},
         "Por que o Chile tem tantos terremotos e o Brasil quase nenhum? Pense na posição de cada um em relação às placas tectônicas.",
-        [],
+        recs(86),
         [cl(GEO, DOM, "Estrutura interna da terra", "Tectônica de placas e terremotos no Chile"),
          cl(GEO, DOM, "Estrutura interna da terra", "Dobramentos modernos: Cordilheira dos Andes")],
         "**Objetivo:** relacionar terremotos aos limites entre placas tectônicas.\n\n**O que facilita:** o Chile é exemplo clássico de área sísmica.\n\n**O que dificulta:** A mistura um fato real (vulcões nos Andes) com o tema; o aluno precisa focar no tipo de evento (terremoto)."
         + inep(86)
         + sem_fonte("pela causa do sismo: o Chile está no contato entre as placas de Nazca e Sul-Americana, onde a subducção gera terremotos e ergueu os Andes, um dobramento moderno",
                     "por eliminação: escudos cristalinos e bacias no interior das placas são estáveis (D, E), e A e B descrevem vulcanismo e sedimentação, não a origem dos terremotos",
-                    "C"),
+                    "C", abre="há resolução publicada desta questão (Descomplica, nos recursos), que aponta a mesma letra."),
         "Mostre um mapa-múndi com os epicentros de terremotos e os limites das placas e peça que a turma observe a coincidência.",
         "Terremotos fortes continuam atingindo o Chile, o Japão e outros países do \"Círculo de Fogo\" do Pacífico, que concentra boa parte dos sismos do planeta.",
-        [],
+        recsp(86),
         fontes(86)),
     "87": mc(
         "Figura 1: mapa do Brasil com as temperaturas mínimas de 28/08/2014 (CPTEC/Inpe): 4 °C a 9 °C no Sul; 11 °C a 20 °C no Sudeste e Centro-Oeste; 18 °C a 24 °C no Norte e no Nordeste (21 °C a 23 °C no litoral nordestino). Figura 2: umidade relativa do ar no mesmo dia: Norte 60-70%; **Nordeste 90-100%**; Centro-Oeste 55-65%; Sudeste 65-75%; **Sul 90-100%**.\n\nA pergunta: que fator climático foi determinante para explicar a umidade do Nordeste e do Sul nesse dia?",

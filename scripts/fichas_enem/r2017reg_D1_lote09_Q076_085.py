@@ -158,17 +158,17 @@ F = {
          "D": "Eleições com mandatos são parte da democracia representativa, mas o texto destaca o debate antes da decisão, não a escolha de líderes.",
          "E": "Dar o controle só aos \"mais esclarecidos\" exclui os demais, o contrário de inclusão."},
         "Procure no texto as palavras \"discurso\", \"discussão pública\" e \"deliberação\". Qual alternativa fala disso?",
-        [],
+        recs(84),
         [cl(FIL, FC, "Filosofia contemporânea", "Habermas e a democracia deliberativa"),
          cl(FIL, FC, "Filosofia política", "Legitimidade democrática pelo debate público")],
         "**Objetivo:** identificar o núcleo da democracia deliberativa de Habermas.\n\n**O que facilita:** o texto repete a ideia de discussão antes da decisão.\n\n**O que dificulta:** A e D descrevem mecanismos democráticos reais, mas que não são o que o texto destaca."
         + inep(84)
         + sem_fonte("pelo texto: a legitimidade vem de \"ampla discussão pública\" e de um processo \"permeado pelo discurso\" antes da decisão, o que corresponde a debate livre e racional",
                     "pela inclusão: C exclui os cidadãos, E exclui os menos instruídos, e A e D tratam de voto, não de deliberação; só B inclui todos na discussão",
-                    "B"),
+                    "B", abre="há resolução publicada desta questão (Descomplica, nos recursos), que aponta a mesma letra."),
         "Organize uma assembleia na sala sobre um problema real da escola, com regras de fala iguais para todos, e só depois uma votação. Discuta como o debate mudou as opiniões.",
         "Audiências e consultas públicas, orçamentos participativos e conselhos de políticas públicas são exemplos de práticas deliberativas no Brasil.",
-        [],
+        recsp(84),
         fontes(84)),
     "85": mc(
         "Texto de Kant (*Fundamentação da metafísica dos costumes*): uma pessoa precisa de dinheiro emprestado, sabe que não poderá pagar, mas sabe também que ninguém lhe emprestará se não prometer pagar. Sente a tentação, mas pergunta a si mesma se isso não é contrário ao dever. Se decidir fazê-lo, a **máxima** da ação seria: \"quando julgo estar em apuros de dinheiro, vou pedi-lo emprestado e prometo pagá-lo, embora saiba que tal nunca sucederá\".\n\nA pergunta: de acordo com a moral kantiana, o que representa a \"falsa promessa\"?",
@@ -178,17 +178,17 @@ F = {
          "D": "\"Os fins justificam os meios\" é a ideia associada a Maquiavel; Kant a rejeita.",
          "E": "Buscar a maior felicidade dos envolvidos é o utilitarismo (Bentham, Mill), que Kant não adota."},
         "Imagine que todo mundo passasse a fazer promessas falsas. O que aconteceria com as promessas?",
-        [],
+        recs(85),
         [cl(FIL, FC, "Ética e moral", "Imperativo categórico de Kant: universalização da máxima"),
          cl(FIL, FC, "Filosofia moderna", "Ética do dever (deontologia) x consequencialismo")],
         "**Objetivo:** aplicar o imperativo categórico a um exemplo.\n\n**O que facilita:** o exemplo é o mais famoso de Kant.\n\n**O que dificulta:** as alternativas trazem princípios de outros filósofos; é preciso reconhecer cada um."
         + inep(85)
         + sem_fonte("aplicando o teste kantiano: universalizada, a máxima da falsa promessa destrói a própria prática de prometer, logo não pode valer como lei universal",
                     "por eliminação de autores: A é Habermas, B é Hans Jonas, D é a máxima atribuída a Maquiavel e E é o utilitarismo; só C é Kant",
-                    "C"),
+                    "C", abre="há resolução publicada desta questão (Descomplica, nos recursos), que aponta a mesma letra."),
         "Peça que a turma escreva máximas de ações do dia a dia (\"furar a fila quando estou com pressa\") e aplique o teste da universalização.",
         "Debates sobre honestidade em contratos e sobre \"pequenas mentiras\" no ambiente digital (avaliações falsas, perfis falsos) retomam o problema kantiano da falsa promessa.",
-        [],
+        recsp(85),
         fontes(85)),
 }
 
