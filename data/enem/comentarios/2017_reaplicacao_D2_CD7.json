@@ -3682,5 +3682,491 @@
   "fontes_consultadas": [
    "https://descomplica.com.br/gabarito-enem/questoes/2017-segunda-aplicacao/segundo-dia"
   ]
+ },
+ "151": {
+  "enunciado": "Num revezamento 4 × 400 m, a equipe fez **325 s**. O 2º corredor foi **15 s mais rápido** que o 1º; o 3º, **5 s mais rápido** que o 2º; o 4º fez **3/4 do tempo** do 1º.\n\nA pergunta: em quanto tempo o último atleta fez seus 400 m?",
+  "correta": "Chame de t o tempo do 1º corredor:\n\n- 2º: t − 15;\n- 3º: t − 20;\n- 4º: 0,75t.\n\nSoma: t + (t − 15) + (t − 20) + 0,75t = 325 → 3,75t = 360 → **t = 96 s**.\n\nÚltimo atleta: 0,75 × 96 = **72 s**.\n\n**Conferência:** 96 + 81 + 76 + 72 = 325 s. Resposta **D**.",
+  "distratores": {
+   "A": "58 s não foi reproduzido por nenhum erro comum que eu tenha testado; com ele, a soma dos quatro tempos não fecha em 325 s.",
+   "B": "61 ≈ 0,75 × 81,25: dividiu 325 por 4 como se todos tivessem o mesmo tempo (conferido).",
+   "C": "69 s não foi reproduzido por nenhum erro comum; a soma dos tempos também não fecha.",
+   "E": "96 s é o tempo do **primeiro** corredor; faltou calcular os 3/4 (conferido)."
+  },
+  "dica": "Escreva o tempo de cada corredor em função do tempo do primeiro e some tudo.",
+  "recursos": [
+   {
+    "titulo": "Prova do ENEM 2017 Segunda Aplicação, 2º dia: índice das questões com gabarito comentado (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2017-segunda-aplicacao/segundo-dia",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica (índice da prova)"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos algébricos",
+    "topico": "equações e inequações",
+    "subtopico": "Equação do 1º grau: tempos de um revezamento"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** traduzir relações verbais em uma equação do 1º grau.\n\n**O que facilita:** todas as relações dependem do 1º corredor.\n\n**O que dificulta:** \"5 s mais rápido que o segundo\" exige subtrair em cadeia (t − 15 − 5); e o aluno precisa lembrar que a pergunta é sobre o 4º, não o 1º (96, E, conferido).\n\n**Sem resolução publicada encontrada:** o limite de buscas da rodada acabou antes desta questão e não localizei página de resolução específica. Resolvi por dois caminhos (equação em função do 1º tempo e conferência pela soma 96 + 81 + 76 + 72), e ambos levam a D, igual ao gabarito oficial.\n\n**Dados do INEP:** H21 (resolver situação-problema cuja modelagem envolva conhecimentos algébricos); sem nível de dificuldade divulgado.",
+   "em_sala": "Peça que os alunos inventem um revezamento com regras parecidas e troquem os problemas entre si para resolver.",
+   "atualidades": "O recorde mundial masculino do revezamento 4 × 400 m está abaixo de 2 min 55 s, cerca de 44 s por atleta, bem menos que os tempos da corrida escolar da questão.",
+   "recursos": [
+    {
+     "titulo": "Prova do ENEM 2017 Segunda Aplicação, 2º dia: índice das questões com gabarito comentado (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2017-segunda-aplicacao/segundo-dia",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2017-segunda-aplicacao/segundo-dia"
+  ]
+ },
+ "152": {
+  "enunciado": "A embalagem atual tem **4 rolos de 30 m** por **R$ 3,60**. A nova terá **10 rolos de 50 m**, com preço equivalente, mas com **10% de desconto** no lançamento.\n\nA pergunta: qual será o preço de venda da nova embalagem?",
+  "correta": "**Caminho 1 (preço por metro):** embalagem atual = 4 × 30 = 120 m por R$ 3,60 → R$ 0,03 por metro. Nova = 10 × 50 = 500 m → 500 × 0,03 = R$ 15,00. Com 10% de desconto: 15 × 0,9 = **R$ 13,50**.\n\n**Caminho 2 (proporção):** 500 m ÷ 120 m = 25/6 da embalagem atual → 3,60 × 25/6 = 15,00 → × 0,9 = **R$ 13,50**.\n\nResposta **D**. (Conferido em Python.)",
+  "distratores": {
+   "A": "8,10 = 3,60 × 10/4 × 0,9: comparou só o número de rolos, esquecendo que os novos rolos são maiores (conferido).",
+   "B": "9,00 = 3,60 × 10/4: além de comparar só rolos, esqueceu o desconto (conferido).",
+   "C": "9,90 = 9,00 × 1,1: comparou só rolos e **somou** 10% em vez de descontar (conferido).",
+   "E": "15,00 é o preço equivalente **sem** o desconto de 10% (conferido)."
+  },
+  "dica": "Compare pelo comprimento total de papel, não pelo número de rolos.",
+  "recursos": [
+   {
+    "titulo": "Prova do ENEM 2017 Segunda Aplicação, 2º dia: índice das questões com gabarito comentado (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2017-segunda-aplicacao/segundo-dia",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica (índice da prova)"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "razões e proporções",
+    "subtopico": "Preço por unidade de medida (R$/m)"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "porcentagem e juros",
+    "subtopico": "Desconto percentual"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** comparar preços por unidade e aplicar desconto.\n\n**O que facilita:** o preço por metro dá número redondo (R$ 0,03).\n\n**O que dificulta:** comparar só o número de rolos é a armadilha principal (8,10, 9,00 e 9,90 vêm daí, todos conferidos).\n\n**Sem resolução publicada encontrada:** o limite de buscas da rodada acabou antes desta questão e não localizei página de resolução específica. Resolvi por dois caminhos (preço por metro e proporção entre comprimentos), e ambos levam a D, igual ao gabarito oficial.\n\n**Dados do INEP:** H5 (avaliar propostas de intervenção na realidade utilizando conhecimentos numéricos); sem nível de dificuldade divulgado.",
+   "em_sala": "Leve embalagens de papel higiênico de marcas e tamanhos diferentes e peça que os alunos calculem o preço por metro para descobrir qual compensa.",
+   "atualidades": "Desde 2022 o Inmetro exige que embalagens de papel higiênico informem com destaque o comprimento total; mudanças silenciosas no tamanho do rolo (\"reduflação\") são alvo do Procon.",
+   "recursos": [
+    {
+     "titulo": "Prova do ENEM 2017 Segunda Aplicação, 2º dia: índice das questões com gabarito comentado (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2017-segunda-aplicacao/segundo-dia",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2017-segunda-aplicacao/segundo-dia"
+  ]
+ },
+ "153": {
+  "enunciado": "O cristal de **granada** tem a forma de um poliedro convexo com **30 arestas** e **20 vértices**.\n\nA pergunta: quantas faces tem esse poliedro?",
+  "correta": "**Caminho 1 (relação de Euler):** para poliedros convexos, V − A + F = 2.\n\n20 − 30 + F = 2 → **F = 12**.\n\n**Caminho 2 (conferência pela forma):** o **dodecaedro regular** (12 pentágonos) tem 12 × 5 ÷ 2 = **30 arestas** e 12 × 5 ÷ 3 = **20 vértices**, exatamente os dados. Confirma **12 faces**.\n\nResposta **B**.",
+  "distratores": {
+   "A": "10 = 30 − 20: esqueceu o \"+ 2\" da relação de Euler (conferido).",
+   "C": "25 não sai de nenhum erro comum que eu tenha reproduzido; um poliedro com 25 faces, 20 vértices e 30 arestas violaria a relação de Euler.",
+   "D": "42 também não foi reproduzido por erro comum; seria impossível com os dados (Euler daria V − A + F = 32).",
+   "E": "50 = 30 + 20: somou arestas e vértices (conferido)."
+  },
+  "dica": "Use V − A + F = 2.",
+  "recursos": [
+   {
+    "titulo": "Prova do ENEM 2017 Segunda Aplicação, 2º dia: índice das questões com gabarito comentado (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2017-segunda-aplicacao/segundo-dia",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica (índice da prova)"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos geométricos",
+    "topico": "características das figuras geométricas planas e espaciais",
+    "subtopico": "Relação de Euler em poliedros convexos"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** aplicar a relação de Euler.\n\n**O que facilita:** é aplicação direta da fórmula.\n\n**O que dificulta:** lembrar a fórmula com o sinal correto; sem o \"+ 2\" chega-se a 10 (A), conferido.\n\n**Sem resolução publicada encontrada:** o limite de buscas da rodada acabou antes desta questão e não localizei página de resolução específica. Resolvi por dois caminhos (relação de Euler e conferência com o dodecaedro regular, que tem exatamente 30 arestas e 20 vértices), e ambos levam a B, igual ao gabarito oficial.\n\n**Dados do INEP:** H7 (identificar características de figuras planas ou espaciais); sem nível de dificuldade divulgado.",
+   "em_sala": "Monte poliedros com canudos e massinha e peça que os alunos contem V, A e F, verificando a relação de Euler em cada um.",
+   "atualidades": "A granada é a pedra de janeiro e é extraída em Minas Gerais e na Bahia; seus cristais costumam ter 12 ou 24 faces bem formadas.",
+   "recursos": [
+    {
+     "titulo": "Prova do ENEM 2017 Segunda Aplicação, 2º dia: índice das questões com gabarito comentado (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2017-segunda-aplicacao/segundo-dia",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2017-segunda-aplicacao/segundo-dia"
+  ]
+ },
+ "154": {
+  "enunciado": "Na depreciação linear, o valor de um bem cai em linha reta até **zero após 10 anos**. Uma pessoa comprou os bens A (**US$ 1 200**) e B (**US$ 900**).\n\nA pergunta: após **8 anos**, qual será a diferença entre os valores dos dois bens?",
+  "correta": "**Caminho 1 (valor de cada bem):** em 8 anos o bem perde 8/10 do valor; sobra **20%**.\n\n- A: 0,2 × 1 200 = 240;\n- B: 0,2 × 900 = 180.\n\nDiferença: 240 − 180 = **60 dólares**.\n\n**Caminho 2 (diferença direta):** a diferença inicial (300) também se deprecia linearmente: 0,2 × 300 = **60**.\n\nResposta **B**.",
+  "distratores": {
+   "A": "30 = 300 ÷ 10: é quanto a diferença diminui **por ano**, não o que sobra após 8 anos (conferido).",
+   "C": "75 = 300 ÷ 4 não corresponde a nenhum passo lógico que eu tenha reproduzido; a fração restante após 8 anos é 1/5, não 1/4.",
+   "D": "240 é o valor do bem A após 8 anos (ou o quanto a diferença caiu, 0,8 × 300); não é a diferença final (conferido).",
+   "E": "300 é a diferença **inicial**; ignorou a depreciação."
+  },
+  "dica": "Após 8 de 10 anos, que fração do valor ainda resta?",
+  "recursos": [
+   {
+    "titulo": "Prova do ENEM 2017 Segunda Aplicação, 2º dia: índice das questões com gabarito comentado (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2017-segunda-aplicacao/segundo-dia",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica (índice da prova)"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos algébricos",
+    "topico": "funções algébricas do 1.º e do 2.º graus, polinomiais, racionais, exponenciais e logarítmicas",
+    "subtopico": "Função afim decrescente: depreciação linear"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos algébricos",
+    "topico": "gráficos e funções",
+    "subtopico": "Leitura de gráfico de reta"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** usar função afim para modelar depreciação.\n\n**O que facilita:** o gráfico mostra que o valor zera em 10 anos.\n\n**O que dificulta:** confundir o que **sobra** (20%) com o que **foi perdido** (80%) leva a 240 (D), conferido.\n\n**Sem resolução publicada encontrada:** o limite de buscas da rodada acabou antes desta questão e não localizei página de resolução específica. Resolvi por dois caminhos (valor de cada bem após 8 anos e depreciação da diferença inicial), e ambos levam a B, igual ao gabarito oficial.\n\n**Dados do INEP:** H24 (utilizar informações expressas em gráficos ou tabelas para fazer inferências); sem nível de dificuldade divulgado.",
+   "em_sala": "Peça que os alunos escrevam a lei de formação do valor de cada bem (V = 1 200 − 120t e V = 900 − 90t) e tracem as duas retas no mesmo plano.",
+   "atualidades": "Empresas brasileiras usam taxas de depreciação definidas pela Receita Federal: computadores em 5 anos, veículos em 5 anos, edificações em 25 anos.",
+   "recursos": [
+    {
+     "titulo": "Prova do ENEM 2017 Segunda Aplicação, 2º dia: índice das questões com gabarito comentado (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2017-segunda-aplicacao/segundo-dia",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2017-segunda-aplicacao/segundo-dia"
+  ]
+ },
+ "155": {
+  "enunciado": "Um perfil será sorteado entre seguidores aprovados num teste. Dos **um milhão** de seguidores, **80% são fãs**. O teste aprova **90% dos fãs** e **15% dos não fãs**.\n\nA pergunta: qual a razão entre a probabilidade de o sorteado ser fã e a de ser não fã?",
+  "correta": "**Caminho 1 (frações):**\n\n- fãs aprovados: 0,8 × 0,9 = **0,72** do total;\n- não fãs aprovados: 0,2 × 0,15 = **0,03** do total.\n\nRazão = 0,72 ÷ 0,03 = **24**.\n\n**Caminho 2 (números absolutos):** fãs aprovados = 800 000 × 0,9 = 720 000; não fãs aprovados = 200 000 × 0,15 = 30 000. Razão = 720 000 ÷ 30 000 = **24**.\n\nResposta **D**. (Conferido em Python.)",
+  "distratores": {
+   "A": "1 não foi reproduzido por nenhum erro comum; as duas probabilidades são muito diferentes.",
+   "B": "4 = 80% ÷ 20%: comparou só a proporção de fãs, sem o teste (conferido).",
+   "C": "6 = 90% ÷ 15%: comparou só as taxas de aprovação, sem considerar que há 4 vezes mais fãs (conferido).",
+   "E": "96 = 24 × 4: multiplicou de novo pela proporção 80/20, contando duas vezes a vantagem dos fãs (conferido)."
+  },
+  "dica": "Quantos fãs passam no teste? E quantos não fãs?",
+  "recursos": [
+   {
+    "titulo": "Prova do ENEM 2017 Segunda Aplicação, 2º dia: índice das questões com gabarito comentado (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2017-segunda-aplicacao/segundo-dia",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica (índice da prova)"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos de estatística e probabilidade",
+    "topico": "noções de probabilidade",
+    "subtopico": "Probabilidade com duas etapas e razão entre probabilidades"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "porcentagem e juros",
+    "subtopico": "Porcentagem de porcentagem"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** combinar duas porcentagens sucessivas e comparar probabilidades.\n\n**O que facilita:** o total de um milhão permite trabalhar com números absolutos.\n\n**O que dificulta:** usar só uma das informações (80/20 ou 90/15) leva a B ou C, ambos conferidos.\n\n**Sem resolução publicada encontrada:** o limite de buscas da rodada acabou antes desta questão e não localizei página de resolução específica. Resolvi por dois caminhos (frações do total e números absolutos), e ambos levam a D, igual ao gabarito oficial.\n\n**Dados do INEP:** H30 (avaliar propostas de intervenção na realidade utilizando conhecimentos de estatística e probabilidade); sem nível de dificuldade divulgado.",
+   "em_sala": "Desenhe uma árvore de probabilidades com os ramos fã/não fã e aprovado/reprovado e peça que os alunos preencham cada ramo.",
+   "atualidades": "Sorteios em redes sociais precisam de autorização da Secretaria de Prêmios e Apostas do Ministério da Fazenda quando envolvem prêmios; exigir teste ou compra muda as regras.",
+   "recursos": [
+    {
+     "titulo": "Prova do ENEM 2017 Segunda Aplicação, 2º dia: índice das questões com gabarito comentado (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2017-segunda-aplicacao/segundo-dia",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2017-segunda-aplicacao/segundo-dia"
+  ]
+ },
+ "156": {
+  "enunciado": "O gráfico mostra os assinantes de celular no Brasil (em milhões): 2006: 99,92; **2007: 120,98**; 2008: 150,64; 2009: 173,96; 2010: 202,94; **2011: 224,02**.\n\nA pergunta: qual foi a taxa de crescimento de 2007 para 2011?",
+  "correta": "Taxa de crescimento = (valor final − valor inicial) ÷ valor inicial:\n\n(224,02 − 120,98) ÷ 120,98 = 103,04 ÷ 120,98 ≈ 0,8517 = **85,17%**.\n\n**Conferência:** 224,02 ÷ 120,98 ≈ 1,8517, ou seja, o valor de 2011 é 185,17% do de 2007; o **aumento** é 185,17% − 100% = 85,17%. Resposta **B**. (Conferido em Python.)",
+  "distratores": {
+   "A": "8,53% é cerca de 10 vezes menor que o correto (85,17%); parece um erro de vírgula, mas o valor exato desse deslocamento seria 8,52%.",
+   "C": "103,04 é o aumento em **milhões** de assinantes (224,02 − 120,98), não uma porcentagem (conferido).",
+   "D": "185,17% é a razão 2011/2007; esqueceu de subtrair os 100% iniciais (conferido).",
+   "E": "345% não foi reproduzido por nenhum erro comum que eu tenha testado; nenhuma combinação dos anos do gráfico dá esse valor."
+  },
+  "dica": "Taxa de crescimento = aumento ÷ valor inicial. Qual é o valor inicial, o de 2007?",
+  "recursos": [
+   {
+    "titulo": "Prova do ENEM 2017 Segunda Aplicação, 2º dia: índice das questões com gabarito comentado (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2017-segunda-aplicacao/segundo-dia",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica (índice da prova)"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "porcentagem e juros",
+    "subtopico": "Taxa de crescimento percentual entre dois anos"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos de estatística e probabilidade",
+    "topico": "representação e análise de dados",
+    "subtopico": "Leitura de gráfico de colunas"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** calcular variação percentual a partir de um gráfico.\n\n**O que facilita:** os valores estão escritos sobre as colunas.\n\n**O que dificulta:** escolher o ano correto (2007, não 2006) e não confundir razão (185,17%) com aumento (85,17%), ambos conferidos.\n\n**Sem resolução publicada encontrada:** o limite de buscas da rodada acabou antes desta questão e não localizei página de resolução específica. Resolvi por dois caminhos (variação dividida pelo valor inicial e razão final/inicial menos 100%), e ambos levam a B, igual ao gabarito oficial.\n\n**Dados do INEP:** H24 (utilizar informações expressas em gráficos ou tabelas para fazer inferências); sem nível de dificuldade divulgado.",
+   "em_sala": "Peça que os alunos calculem a taxa de crescimento ano a ano e verifiquem se o crescimento acelerou ou desacelerou.",
+   "atualidades": "O número de linhas de celular no Brasil passou de 250 milhões em meados dos anos 2010 e depois caiu, com o fim dos vários chips pré-pagos por pessoa e a migração para o pós-pago.",
+   "recursos": [
+    {
+     "titulo": "Prova do ENEM 2017 Segunda Aplicação, 2º dia: índice das questões com gabarito comentado (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2017-segunda-aplicacao/segundo-dia",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2017-segunda-aplicacao/segundo-dia"
+  ]
+ },
+ "157": {
+  "enunciado": "Para um gás ideal, (P·V)/T é constante. Um reservatório de gás é comprimido até **metade do volume** e, ao mesmo tempo, a **temperatura quadruplica**. P₀ e P₁ são as pressões antes e depois.\n\nA pergunta: qual é a relação entre P₀ e P₁?",
+  "correta": "**Caminho 1 (igualdade):** P₀·V₀/T₀ = P₁·(V₀/2)/(4T₀).\n\nCancelando V₀ e T₀: P₀ = P₁/8 → **P₁ = 8P₀**.\n\n**Caminho 2 (efeitos separados):** reduzir o volume à metade dobra a pressão (× 2); quadruplicar a temperatura multiplica a pressão por 4 (× 4). Total: × 8.\n\nResposta **E**.",
+  "distratores": {
+   "A": "P₀/8 é a relação invertida: a pressão **aumenta**, porque volume menor e temperatura maior aumentam a pressão.",
+   "B": "P₀/2: inverteu o efeito do volume e ignorou a temperatura.",
+   "C": "Pressão constante exigiria que os efeitos se anulassem; aqui os dois efeitos aumentam a pressão.",
+   "D": "2P₀ considera só a redução do volume e esquece que a temperatura quadruplicou."
+  },
+  "dica": "O que acontece com a pressão quando o volume cai pela metade? E quando a temperatura quadruplica?",
+  "recursos": [
+   {
+    "titulo": "Prova do ENEM 2017 Segunda Aplicação, 2º dia: índice das questões com gabarito comentado (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2017-segunda-aplicacao/segundo-dia",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica (índice da prova)"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos algébricos",
+    "topico": "equações e inequações",
+    "subtopico": "Manipulação algébrica da relação PV/T = constante"
+   },
+   {
+    "disciplina": "Física",
+    "conteudo": "O calor e os fenômenos térmicos",
+    "topico": "Comportamento de Gases ideais",
+    "subtopico": "Lei geral dos gases"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** manipular uma relação de proporcionalidade com três variáveis.\n\n**O que facilita:** os fatores (1/2 e 4) são simples.\n\n**O que dificulta:** é fácil inverter a relação (P₀/8) ao isolar P₁.\n\n**Sem resolução publicada encontrada:** o limite de buscas da rodada acabou antes desta questão e não localizei página de resolução específica. Resolvi por dois caminhos (igualdade algébrica e efeitos multiplicativos separados), e ambos levam a E, igual ao gabarito oficial.\n\n**Dados do INEP:** H19 (identificar representações algébricas que expressem a relação entre grandezas); sem nível de dificuldade divulgado.",
+   "em_sala": "Mostre a lei com uma seringa tampada: empurrar o êmbolo aumenta a pressão (o dedo sente); aquecer o ar com as mãos também.",
+   "atualidades": "Panelas de pressão e pneus de carro seguem essa lei: por isso a calibragem deve ser feita com o pneu frio.",
+   "recursos": [
+    {
+     "titulo": "Prova do ENEM 2017 Segunda Aplicação, 2º dia: índice das questões com gabarito comentado (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2017-segunda-aplicacao/segundo-dia",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2017-segunda-aplicacao/segundo-dia"
+  ]
+ },
+ "158": {
+  "enunciado": "Cada documento recebe um código: **8 dígitos da data (DDMMAAAA)** + **2 dígitos do tipo** (ofício 01, memorando 02, carta 03) + **3 dígitos da ordem**. Exemplo: 0703201201003 = ofício de 07/03/2012, ordem 003.\n\nA pergunta: qual é o código do **memorando de ordem 012** emitido em **27 de janeiro de 2001**?",
+  "correta": "Montando parte por parte:\n\n- data 27/01/2001 → **27012001**;\n- memorando → **02**;\n- ordem 12 → **012**.\n\nCódigo: **2701200102012**. Resposta **E**.\n\n**Conferência:** o código tem 13 dígitos, como o exemplo, e lido de volta dá dia 27, mês 01, ano 2001, tipo 02, ordem 012.",
+  "distratores": {
+   "A": "Começa com 012 (a ordem) e escreve a data fora do padrão DDMMAAAA.",
+   "B": "Começa com 02 (o tipo) antes da data; a data deve vir primeiro.",
+   "C": "Põe o tipo (02) antes da data; a ordem dos blocos está trocada.",
+   "D": "Data certa, mas troca tipo e ordem: 01 (que seria ofício) e 202 no fim."
+  },
+  "dica": "Escreva primeiro a data no formato DDMMAAAA, depois o tipo e por fim a ordem com três dígitos.",
+  "recursos": [
+   {
+    "titulo": "Prova do ENEM 2017 Segunda Aplicação, 2º dia: índice das questões com gabarito comentado (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2017-segunda-aplicacao/segundo-dia",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica (índice da prova)"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "operações em conjuntos numéricos (naturais, inteiros, racionais e reais)",
+    "subtopico": "Codificação numérica por blocos (sistema posicional)"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** interpretar e aplicar uma regra de codificação.\n\n**O que facilita:** há um exemplo completo no texto.\n\n**O que dificulta:** as alternativas usam os mesmos algarismos em ordens diferentes; um bloco fora do lugar muda tudo.\n\n**Sem resolução publicada encontrada:** o limite de buscas da rodada acabou antes desta questão e não localizei página de resolução específica. Resolvi por dois caminhos (montagem bloco a bloco e leitura de volta do código obtido), e ambos levam a E, igual ao gabarito oficial.\n\n**Dados do INEP:** H1 (reconhecer, no contexto social, diferentes significados e representações dos números e operações - naturais, inteiros, racionais ou reais); sem nível de dificuldade divulgado.",
+   "em_sala": "Peça que os alunos decodifiquem o próprio CPF (o dígito que indica a região fiscal) ou um código de barras de boleto, identificando o que cada bloco significa.",
+   "atualidades": "Sistemas públicos como o SEI usam códigos com data e tipo de documento para rastrear processos; a padronização facilita buscas e auditorias.",
+   "recursos": [
+    {
+     "titulo": "Prova do ENEM 2017 Segunda Aplicação, 2º dia: índice das questões com gabarito comentado (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2017-segunda-aplicacao/segundo-dia",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2017-segunda-aplicacao/segundo-dia"
+  ]
+ },
+ "159": {
+  "enunciado": "Em 2012, o preço da arroba do boi caiu de **R$ 100,00 para R$ 93,00**.\n\nA pergunta: com o mesmo dinheiro destinado à carne, quanto o consumidor ganhou ou perdeu em poder de compra?",
+  "correta": "**Caminho 1 (dinheiro fixo de R$ 100):** antes comprava 100 ÷ 100 = 1 arroba; agora compra 100 ÷ 93 ≈ **1,0753 arroba**. Ganho de cerca de **7,5%**.\n\n**Caminho 2 (razão):** o poder de compra é inversamente proporcional ao preço: 100/93 − 1 = 7/93 ≈ 0,0753 = **7,5%**.\n\nResposta **C**: ganhou 7,5% em poder aquisitivo. (Conferido em Python: 7,53%.)",
+  "distratores": {
+   "A": "6,5% não foi reproduzido por nenhum erro comum que eu tenha testado; fica abaixo até da queda de preço (7%).",
+   "B": "7% é a queda do **preço** (7 em 100); o ganho em quantidade é 7 em 93, ou seja, maior (conferido).",
+   "D": "O preço caiu: com o mesmo dinheiro compra-se **mais**, então houve ganho, não perda.",
+   "E": "Tem o número certo (7,5%), mas o sentido errado: o consumidor ganhou."
+  },
+  "dica": "Com R$ 100, quantas arrobas se compravam antes e quantas agora?",
+  "recursos": [
+   {
+    "titulo": "Prova do ENEM 2017 Segunda Aplicação, 2º dia: índice das questões com gabarito comentado (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2017-segunda-aplicacao/segundo-dia",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica (índice da prova)"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "porcentagem e juros",
+    "subtopico": "Variação percentual do poder de compra quando o preço cai"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "relações de dependência entre grandezas",
+    "subtopico": "Grandezas inversamente proporcionais: preço e quantidade"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** perceber que queda de preço e ganho de poder de compra têm porcentagens diferentes.\n\n**O que facilita:** os valores são simples.\n\n**O que dificulta:** a resposta \"intuitiva\" é 7% (B), igual à queda do preço; o ganho real é 7/93 (conferido).\n\n**Sem resolução publicada encontrada:** o limite de buscas da rodada acabou antes desta questão e não localizei página de resolução específica. Resolvi por dois caminhos (quantidade comprada com R$ 100 antes e depois e razão inversa dos preços), e ambos levam a C, igual ao gabarito oficial.\n\n**Dados do INEP:** H4 (avaliar a razoabilidade de um resultado numérico na construção de argumentos sobre afirmações quantitativas); sem nível de dificuldade divulgado.",
+   "em_sala": "Compare com um aumento: se o preço sobe de 100 para 107, a perda de poder de compra é 7%? Peça que os alunos calculem (7/107 ≈ 6,5%) e discutam a assimetria.",
+   "atualidades": "O preço da arroba do boi é acompanhado diariamente pelo Cepea/Esalq-USP; ciclos de oferta de gado fazem o preço da carne subir e cair ao longo dos anos.",
+   "recursos": [
+    {
+     "titulo": "Prova do ENEM 2017 Segunda Aplicação, 2º dia: índice das questões com gabarito comentado (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2017-segunda-aplicacao/segundo-dia",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2017-segunda-aplicacao/segundo-dia"
+  ]
+ },
+ "160": {
+  "enunciado": "Para uma TV de **32 polegadas**, a distância ideal é **1,8 m**. Suponha que distância e tamanho de tela sejam **diretamente proporcionais**.\n\nA pergunta: a que distância, aproximadamente, deve ficar quem tem uma TV de **60 polegadas**?",
+  "correta": "Proporção direta: d/60 = 1,8/32 → d = 1,8 × 60 ÷ 32 = **3,375 m** ≈ **3,37 m**.\n\n**Conferência:** 60 polegadas é 60/32 = 1,875 vez 32; 1,8 × 1,875 = 3,375. Resposta **D**. (Conferido em Python.)",
+  "distratores": {
+   "A": "0,33 não foi reproduzido por nenhum erro comum que eu tenha testado; distância menor para tela maior contraria a proporção direta.",
+   "B": "0,96 = 1,8 × 32 ÷ 60: tratou as grandezas como **inversamente** proporcionais (conferido).",
+   "C": "1,57 não foi reproduzido por um erro comum; é menor que 1,8 m, o que já contraria a proporção direta (tela maior, distância maior).",
+   "E": "3,60 = 1,8 × 2: arredondou 60 para o dobro de 32 (64) (conferido); a razão exata é 1,875."
+  },
+  "dica": "Monte a regra de três: 32 está para 1,8 assim como 60 está para d.",
+  "recursos": [
+   {
+    "titulo": "Questão 160 da prova azul do 2º dia do ENEM 2017 Segunda Aplicação: gabarito comentado (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2017-segunda-aplicacao/segundo-dia/uma-televisao-pode-ser-posicionada-de-modo-que-se-consiga-enxergar-os-detalhes-de-uma-imagem-em-alta/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "razões e proporções",
+    "subtopico": "Regra de três direta: tamanho da tela × distância ideal"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** aplicar proporcionalidade direta.\n\n**O que facilita:** o texto diz que a proporção é direta.\n\n**O que dificulta:** montar a regra de três invertida dá 0,96 (B), conferido.\n\n**Dados do INEP:** H14 (avaliar proposta de intervenção na realidade utilizando conhecimentos geométricos relacionados a grandezas e medidas); sem nível de dificuldade divulgado.",
+   "em_sala": "Peça que os alunos meçam a diagonal da TV de casa e a distância do sofá e comparem com a regra da questão.",
+   "atualidades": "Fabricantes recomendam distâncias menores para TVs 4K que para as de alta definição comum, porque a maior resolução permite ficar mais perto sem ver os pixels.",
+   "recursos": [
+    {
+     "titulo": "Questão 160 da prova azul do 2º dia do ENEM 2017 Segunda Aplicação: gabarito comentado (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2017-segunda-aplicacao/segundo-dia/uma-televisao-pode-ser-posicionada-de-modo-que-se-consiga-enxergar-os-detalhes-de-uma-imagem-em-alta/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2017-segunda-aplicacao/segundo-dia/uma-televisao-pode-ser-posicionada-de-modo-que-se-consiga-enxergar-os-detalhes-de-uma-imagem-em-alta/"
+  ]
  }
 }
