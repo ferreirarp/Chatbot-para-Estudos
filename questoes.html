@@ -570,7 +570,7 @@ dialog.editor::backdrop { background: rgba(10, 14, 20, .55); }
     if (dpi > 0 && im.naturalWidth) im.style.width = Math.round(im.naturalWidth * (72 / dpi) * 1.5) + "px";
   }, true);
   // Recortes ausentes como arquivo (página publicada): vêm de um pacote por
-  // prova (data/enem/<ano>/blocos/pacote_<prova>.json, nome -> data URL),
+  // prova (data/enem/<ano>/blocos/recortes_<prova>_<NN>.json ou originais_…, nome -> data URL),
   // baixado só quando a primeira imagem dele é necessária.
   const PACOTES = {};
   let MODO_PACOTE = false;  // a página não tem as imagens como arquivo (publicada)
@@ -578,7 +578,7 @@ dialog.editor::backdrop { background: rgba(10, 14, 20, .55); }
     // mesma regra de nomes de scripts/empacotar_recortes.py
     const m = (src || "").match(/data\/enem\/(\d{4})\/img\/(blocos\/)?((?:regular|reaplicacao|belem)_D\d_CD\d+)_[QT](\d{2,3})[^/]*\.png$/);
     if (!m) return null;
-    const [tipo, n] = m[2] ? ["pacote", 10] : ["original", 30];
+    const [tipo, n] = m[2] ? ["recortes", 30] : ["originais", 90];
     const url = `data/enem/${m[1]}/blocos/${tipo}_${m[3]}_${String(Math.floor(Number(m[4]) / n)).padStart(2, "0")}.json`;
     PACOTES[url] = PACOTES[url] || fetch(url).then((r) => (r.ok ? r.json() : {})).catch(() => ({}));
     return { pacote: PACOTES[url], nome: src.split("/").pop() };
