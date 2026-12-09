@@ -189,7 +189,16 @@ SLUG.update({
     41: "nesse-texto-busca-se-convencer-o-leitor-mudar-seu-comportamento-por-meio-da-associacao-de-verbos/",
     42: "publicado-em-1979-o-texto-compartilha-com-outras-obras-da-literatura-brasileira-escritas-no-periodo/",
     43: "no-contexto-apresentado-relacao-entre-pratica-futebol-e-mulheres-e-caracterizada-por-um/",
+    37: "da-perspectiva-usuario-o-pajuba-ganha-status-de-dialeto-caracterizando-se-como-elemento-de-patr/",
+    39: "essa-imagem-ilustra-reacao-dos-celiacos-pessoas-sensiveis-ao-gluten-ao-ler-rotulos-de-alimentos/",
+    40: "o-twitter-e-reconhecido-por-promover-o-compartilhamento-de-textos-nessa-noticia-essa-rede/",
+    44: "segundo-o-texto-ferramenta-farejador-de-plagio-alcanca-seu-objetivo-por-meio-da/",
+    45: "os-textos-destacam-inovar-artistica-proposta-por-stephen-lund-partir/",
 })
+ASS.update({k: f"https://plataformaassaad.com.br/?p={v}" for k, v in {
+    37: 13583, 39: 13587, 44: 13756, 45: 13776}.items()})
+# Q40: o resumo da busca não deixou claro qual letra a Assaad defende; fica só nas fontes consultadas
+SO_FONTE[40] = ["https://plataformaassaad.com.br/?p=13590"]
 ASS.update({k: f"https://plataformaassaad.com.br/?p={v}" for k, v in {
     26: 14558, 27: 14565, 28: 14581, 29: 14597, 30: 14630, 31: 13561, 32: 13564, 33: 13567,
     34: 13570, 35: 13573, 43: 13754}.items()})
