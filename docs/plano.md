@@ -169,7 +169,8 @@ D1 CD13 e D2 CD19; 370 questões, 370 fichas). Página versão 58.
   link de resolução específica (regular D1 Q76-90; regular D2 ~50 de
   Q131-180; reaplicação D1 Q75 e Q82-90; reaplicação D2 ~28 de Q104-180).
   Todas resolvidas por dois caminhos. Completar numa próxima rodada.
-- Próximo: links de 2018; depois 2017.
+- Links de 2018 (versão 59): 102 fichas ganharam resolução publicada (dia 1: 25; regular D2: 49 de 50; PPL D2: 28). A regular D2 Q146 segue só com o Descomplica (a página da Assaad usa outro enunciado). Q157 PPL D2 conferida em Python (673 = C, gabarito mantido). Regular D1 Q15: Descomplica indica C, gabarito D (já em DIVERGENTES).
+- Próximo: 2017 (PDFs baixados; leiaute igual ao perfil 2018b; extração e estruturação feitas, em revisão).
 
 ## 5. Manutenção e pendências técnicas
 - **Botões da página:** testar de ponta a ponta. Abrir a página publicada
