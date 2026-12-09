@@ -29,6 +29,14 @@ ASSAAD = {
     2: "https://plataformaassaad.com.br/?p=24134",
     4: "https://plataformaassaad.com.br/?p=24140",
     6: "https://plataformaassaad.com.br/?p=24145",
+    15: "https://plataformaassaad.com.br/?p=24302",
+    16: "https://plataformaassaad.com.br/?p=24305",
+    17: "https://plataformaassaad.com.br/?p=24308",
+    18: "https://plataformaassaad.com.br/?p=24310",
+    20: "https://plataformaassaad.com.br/?p=24315",
+    22: "https://plataformaassaad.com.br/?p=24384",
+    23: "https://plataformaassaad.com.br/?p=24395",
+    34: "https://plataformaassaad.com.br/?p=24121",
 }
 
 # Índice e prova (vistos em busca)
