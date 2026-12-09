@@ -70,6 +70,8 @@ ASSAAD = {
     "66": "?p=23047", "67": "?p=23046", "68": "?p=23045", "69": "?p=23044", "70": "?p=23043",
     "71": "?p=23089", "72": "?p=23094", "73": "?p=23093", "74": "?p=23092",
     "76": "questao-76-caderno-azul-do-enem-ppl-2018/",
+    "78": "questao-78-caderno-azul-do-enem-ppl-2018/", "79": "?p=23141",
+    "80": "questao-80-caderno-azul-do-enem-ppl-2018/", "81": "?p=23145",
 }
 
 # Resoluções do Projeto Agatha (URLs vistas em resultados de busca desta sessão, título com "enem ppl 2018")
