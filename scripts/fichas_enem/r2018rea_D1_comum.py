@@ -57,7 +57,23 @@ ASSAAD = {
     "5-espanhol": "?p=22602",
     "6": "?p=22573", "7": "?p=22577", "8": "?p=22574", "9": "?p=22576", "10": "?p=22575",
     "11": "?p=22663", "12": "?p=22664", "13": "?p=22667", "14": "?p=22672", "15": "?p=22673",
+    "16": "?p=22671", "17": "?p=22670", "18": "?p=22669", "19": "?p=22666", "20": "?p=22668",
+    "21": "?p=22665", "22": "?p=22688", "23": "?p=22687", "24": "?p=22686", "25": "?p=22685",
+    "34": "?p=22790", "37": "?p=22787", "49": "?p=22804",
 }
+
+# Resoluções do Projeto Agatha (URLs vistas em resultados de busca desta sessão, título com "enem ppl 2018")
+AGB = "https://projetoagathaedu.com.br/resolucao-questoes-enem/"
+AGATHA = {
+    "16": "literatura/modernismo/07-enem-ppl-2018-uma-das-funcoes-da-obra-de-arte-e-epresentar-o-contexto-sociocultural-ao-qual-ela-pertence.php",
+}
+
+
+def ag(q, desc):
+    """Registra a resolução do Projeto Agatha da questão q e devolve (chave, url)."""
+    url = AGB + AGATHA[q]
+    novo("ag18r" + q, f"ENEM PPL 2018: {desc} (resolução, Projeto Agatha)", url, "comentario")
+    return "ag18r" + q, url
 
 INDICE = A + "blog/enem-2018-ppl/"
 novo("assaad18r_indice", "ENEM 2018 PPL: índice das questões resolvidas (Plataforma Assaad)", INDICE, "comentario")
