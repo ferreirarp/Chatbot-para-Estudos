@@ -92,7 +92,7 @@ def abrir_resultados(ano: int, ctx):
     zipfile do Python não lê, baixa o pacote inteiro uma vez para o cache e
     descompacta com o `unzip` do sistema."""
     z = zipfile.ZipFile(io.BufferedReader(ArquivoRemoto(URL_MICRODADOS.format(ano=ano), ctx), 1 << 20))
-    info = next(i for i in z.infolist() if re.search(rf"(MICRODADOS_ENEM|RESULTADOS)_{ano}\.csv$", i.filename))
+    info = next(i for i in z.infolist() if re.search(rf"(MICRODADOS_ENEM|RESULTADOS)_{ano}\.csv$", i.filename, re.I))  # 2016: minúsculas
     try:
         return z.open(info)
     except NotImplementedError:
@@ -167,8 +167,9 @@ def pares_theta_nota(sigla: str, codigos: list[str], por_prova: dict, participan
             # 2021: o vetor traz as duas línguas (inglês 1-5, espanhol 1-5, e
             # depois as comuns), com "99999" na que o candidato não escolheu
             ordem = {"": 1, "ingles": 0, "espanhol": 1}
+            p0 = min(int(r["CO_POSICAO"]) for r in por_prova[cod].values())  # 1 (2017+) ou 91 (até 2016)
             todas = sorted(por_prova[cod].items(), key=lambda kv: (
-                int(kv[1]["CO_POSICAO"]) > 5, ordem.get(kv[0].split("-")[1] if "-" in kv[0] else "", 1),
+                int(kv[1]["CO_POSICAO"]) > p0 + 4, ordem.get(kv[0].split("-")[1] if "-" in kv[0] else "", 1),
                 int(kv[1]["CO_POSICAO"])))
             pares_lr = [(r, resp[i]) for i, (k, r) in enumerate(todas)
                         if "-" not in k or k.endswith(f"-{lingua}")]
@@ -298,7 +299,7 @@ def ler_matriz(pdf: Path) -> dict:
 INICIO_AREA = {"LC": 0, "CH": 45, "CN": 90, "MT": 135}  # questão 1 de cada área - 1
 
 
-def posicoes_por_area(itens: list[dict]) -> None:
+def posicoes_por_area(itens: list[dict], ano: int = 2017) -> None:
     """Em 2017 o CO_POSICAO conta dentro da área (CH 1-45, não 46-90) e a
     língua estrangeira vem em posições próprias (LC: 1-5 inglês, 6-10
     espanhol, 11-50 as comuns). Converte para o número da questão no caderno,
@@ -306,6 +307,14 @@ def posicoes_por_area(itens: list[dict]) -> None:
     maior = {}
     for r in itens:
         maior[r["SG_AREA"]] = max(maior.get(r["SG_AREA"], 0), int(r["CO_POSICAO"]))
+    if ano <= 2016 and maior.get("CH") == 90:
+        # Até 2016 o caderno trazia CH (1-45) e CN (46-90) no 1º dia e LC
+        # (91-135) e MT no 2º; o ITENS_PROVA usa a ordem de 2017+ (LC 1-45,
+        # CH 46-90, CN 91-135). Volta para o número da questão no caderno.
+        desloca = {"LC": 90, "CH": -45, "CN": -45, "MT": 0}
+        for r in itens:
+            r["CO_POSICAO"] = str(int(r["CO_POSICAO"]) + desloca[r["SG_AREA"]])
+        return
     if any(maior.get(a, 0) > 50 for a in ("CH", "CN", "MT")):
         return  # posições já são as do caderno
     for r in itens:
@@ -329,7 +338,7 @@ def importar(ano: int) -> None:
     (DADOS / "matriz_referencia.json").write_text(json.dumps(matriz, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
 
     itens = list(csv.DictReader(itens_csv.open(encoding="latin-1"), delimiter=";"))
-    posicoes_por_area(itens)
+    posicoes_por_area(itens, ano)
     por_prova: dict[str, dict[str, dict]] = {}
     for r in itens:
         k = r["CO_POSICAO"] + (f"-{LINGUA[r['TP_LINGUA']]}" if r["TP_LINGUA"] in LINGUA else "")
