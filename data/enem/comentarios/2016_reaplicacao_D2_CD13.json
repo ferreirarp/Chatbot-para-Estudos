@@ -2571,5 +2571,503 @@
   "fontes_consultadas": [
    "https://plataformaassaad.com.br/?p=25205"
   ]
+ },
+ "146": {
+  "enunciado": "Um prédio tem **5 andares**, cada um com **2 banheiros masculinos e 2 femininos**. Cada banheiro tem **2 recipientes de 0,2 L**. Os masculinos são abastecidos **2 vezes por semana** e os femininos **3 vezes**, sempre vazios. Há embalagens de 2, 3, 4, 5 e 6 L (tipos I a V). A empresa quer comprar **4 embalagens iguais**, sem sobra.\n\nA pergunta: qual tipo comprar?",
+  "correta": "Recipientes masculinos: 5 × 2 × 2 = 20; femininos: 20.\n\n- Masculinos: 20 × 0,2 L × 2 = **8 L** por semana;\n- Femininos: 20 × 0,2 L × 3 = **12 L** por semana.\n\nTotal: 20 L. Em 4 embalagens iguais: 20 ÷ 4 = **5 L** (tipo IV). Resposta **D**.",
+  "distratores": {
+   "A": "2 L × 4 = 8 L cobre só os banheiros masculinos (conferido).",
+   "B": "3 L × 4 = 12 L cobre só os femininos (conferido).",
+   "C": "4 L × 4 = 16 L é o que daria se todos os banheiros fossem abastecidos 2 vezes por semana (conferido).",
+   "E": "6 L × 4 = 24 L é o que daria se todos fossem abastecidos 3 vezes por semana (conferido)."
+  },
+  "dica": "Calcule o consumo semanal dos masculinos e dos femininos separadamente e some.",
+  "recursos": [
+   {
+    "titulo": "ENEM PPL 2016, caderno 13, questão 146: resolução comentada (Plataforma Assaad)",
+    "url": "https://plataformaassaad.com.br/?p=25207",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Plataforma Assaad"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "operações em conjuntos numéricos (naturais, inteiros, racionais e reais)",
+    "subtopico": "Contagem e multiplicação em várias etapas"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos geométricos",
+    "topico": "grandezas, unidades de medida e escalas",
+    "subtopico": "Volume em litros"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** organizar uma conta com vários fatores multiplicativos.\n\n**O que facilita:** os números são pequenos.\n\n**O que dificulta:** não esquecer nenhum fator (andares, banheiros, recipientes, vezes por semana); cada distrator corresponde a um esquecimento ou troca.\n\n**Resolução publicada:** há resolução desta questão (ver recursos); conferi por dois caminhos (consumo por grupo de banheiros e conferência pelo total de abastecimentos (20 × 2 + 20 × 3 = 100 recipientes de 0,2 L)), e ambos levam a D, igual ao gabarito oficial.",
+   "em_sala": "Peça que os alunos estimem o consumo semanal de sabonete dos banheiros da escola.",
+   "atualidades": "Refis de sabonete líquido e embalagens maiores são estratégias para reduzir plástico descartado.",
+   "recursos": [
+    {
+     "titulo": "ENEM PPL 2016, caderno 13, questão 146: resolução comentada (Plataforma Assaad)",
+     "url": "https://plataformaassaad.com.br/?p=25207",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://plataformaassaad.com.br/?p=25207"
+  ]
+ },
+ "147": {
+  "enunciado": "O governo vai repassar recursos proporcionais à **probabilidade** de uma pessoa da cidade, escolhida ao acaso, estar infectada com gripe.\n\n| Cidade | I | II | III | IV | V |\n|---|---|---|---|---|---|\n| Habitantes | 180 000 | 100 000 | 110 000 | 165 000 | 175 000 |\n| Infectados | 7 800 | 7 500 | 9 000 | 6 500 | 11 000 |\n\nA pergunta: qual cidade receberá mais?",
+  "correta": "Probabilidade = infectados ÷ habitantes.\n\n- I: 7 800/180 000 ≈ 4,3%;\n- II: 7 500/100 000 = 7,5%;\n- III: 9 000/110 000 ≈ **8,2%**;\n- IV: 6 500/165 000 ≈ 3,9%;\n- V: 11 000/175 000 ≈ 6,3%.\n\nA maior é a da cidade **III**. Resposta **C**.",
+  "distratores": {
+   "A": "A cidade I tem cerca de 4,3% de infectados; é uma das menores probabilidades.",
+   "B": "A cidade II tem 7,5%, a segunda maior, mas abaixo da III (8,2%).",
+   "D": "A IV tem a menor probabilidade (cerca de 3,9%).",
+   "E": "A V tem o **maior número** de infectados (11 000), mas também muitos habitantes: 6,3%. Quem compara números absolutos marca E."
+  },
+  "dica": "Compare infectados **por habitante**, não o número total de infectados.",
+  "recursos": [
+   {
+    "titulo": "ENEM PPL 2016, caderno 13, questão 147: resolução comentada (Plataforma Assaad)",
+    "url": "https://plataformaassaad.com.br/?p=25209",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Plataforma Assaad"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos de estatística e probabilidade",
+    "topico": "noções de probabilidade",
+    "subtopico": "Probabilidade como razão casos/total"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "razões e proporções",
+    "subtopico": "Comparação de razões"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** comparar razões (probabilidades) em vez de valores absolutos.\n\n**O que facilita:** a tabela é simples.\n\n**O que dificulta:** o maior número absoluto de infectados (cidade V) atrai.\n\n**Resolução publicada:** há resolução desta questão (ver recursos); conferi por dois caminhos (cálculo das cinco razões e conferência das duas maiores por frações (9/110 > 7,5/100)), e ambos levam a C, igual ao gabarito oficial.",
+   "em_sala": "Peça que os alunos comparem casos de uma doença em duas cidades de tamanhos diferentes usando a taxa por 100 mil habitantes.",
+   "atualidades": "Boletins epidemiológicos do Ministério da Saúde usam a incidência por 100 mil habitantes para comparar regiões.",
+   "recursos": [
+    {
+     "titulo": "ENEM PPL 2016, caderno 13, questão 147: resolução comentada (Plataforma Assaad)",
+     "url": "https://plataformaassaad.com.br/?p=25209",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://plataformaassaad.com.br/?p=25209"
+  ]
+ },
+ "148": {
+  "enunciado": "Num mapa de escala **1 : 30 000**, as cidades A e B distam **5 cm**. Um novo mapa terá escala **1 : 20 000**.\n\nA pergunta: qual será a distância entre A e B no novo mapa?",
+  "correta": "Distância real: 5 × 30 000 = 150 000 cm. No novo mapa: 150 000 ÷ 20 000 = **7,5 cm**. Resposta **E**.\n\nOutro caminho: a escala 1 : 20 000 é maior (mais detalhada) que 1 : 30 000; as distâncias crescem na razão 30 000/20 000 = 1,5: 5 × 1,5 = 7,5 cm.",
+  "distratores": {
+   "A": "1,50 é só a razão entre as escalas (30 000 ÷ 20 000), sem multiplicar pela distância.",
+   "B": "3,33 = 5 × 20 000 ÷ 30 000: inverteu a razão, achando que o mapa novo diminui as distâncias (conferido).",
+   "C": "3,50 não sai de nenhum erro comum; seria uma redução, e o novo mapa amplia.",
+   "D": "6,50 também não corresponde a uma conta comum; não confere com a razão 1,5."
+  },
+  "dica": "Ache primeiro a distância real em centímetros.",
+  "recursos": [
+   {
+    "titulo": "ENEM PPL 2016, caderno 13, questão 148: resolução comentada (Plataforma Assaad)",
+    "url": "https://plataformaassaad.com.br/?p=25219",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Plataforma Assaad"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos geométricos",
+    "topico": "grandezas, unidades de medida e escalas",
+    "subtopico": "Mudança de escala cartográfica"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "razões e proporções",
+    "subtopico": "Proporção inversa entre denominador da escala e distância no mapa"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** converter distâncias entre mapas de escalas diferentes.\n\n**O que facilita:** os números são redondos.\n\n**O que dificulta:** perceber que o denominador menor significa mapa **maior**; quem inverte a razão marca B.\n\n**Resolução publicada:** há resolução desta questão (ver recursos); conferi por dois caminhos (distância real intermediária e razão entre escalas), e ambos levam a E, igual ao gabarito oficial.",
+   "em_sala": "Use dois mapas da mesma região com escalas diferentes e peça que os alunos confiram uma distância nos dois.",
+   "atualidades": "Mapas de aplicativos mudam de escala com o zoom; a barra de escala no canto da tela se ajusta automaticamente.",
+   "recursos": [
+    {
+     "titulo": "ENEM PPL 2016, caderno 13, questão 148: resolução comentada (Plataforma Assaad)",
+     "url": "https://plataformaassaad.com.br/?p=25219",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://plataformaassaad.com.br/?p=25219"
+  ]
+ },
+ "149": {
+  "enunciado": "O ciclista A usa rodas de **60 cm** de diâmetro e anda **10 km**; o ciclista B usa rodas de **40 cm** e anda **5 km**. Use π = 3,14.\n\nA pergunta: qual a relação entre o número de voltas das rodas de A e o das rodas de B?",
+  "correta": "Voltas = distância ÷ comprimento da roda (π × d).\n\n- A: 1 000 000 cm ÷ (3,14 × 60);\n- B: 500 000 cm ÷ (3,14 × 40).\n\nRazão: (1 000 000 ÷ 60) ÷ (500 000 ÷ 40) = (1 000 000 × 40) ÷ (500 000 × 60) = 2 × 2/3 = **4/3**. O π se cancela. Resposta **D**.",
+  "distratores": {
+   "A": "1/2 é a razão entre as distâncias invertida (5/10), sem considerar as rodas.",
+   "B": "2/3 é a razão entre os diâmetros (40/60), sem considerar as distâncias.",
+   "C": "3/4 é a razão certa invertida (B sobre A).",
+   "E": "3/2 é a razão entre os diâmetros (60/40), ignorando que A anda o dobro."
+  },
+  "dica": "O número de voltas é a distância dividida pelo comprimento da circunferência da roda.",
+  "recursos": [
+   {
+    "titulo": "ENEM PPL 2016, caderno 13, questão 149: resolução comentada (Plataforma Assaad)",
+    "url": "https://plataformaassaad.com.br/?p=25211",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Plataforma Assaad"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos geométricos",
+    "topico": "circunferências",
+    "subtopico": "Comprimento da circunferência e número de voltas"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "razões e proporções",
+    "subtopico": "Razão entre grandezas"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** relacionar distância percorrida, comprimento da roda e número de voltas.\n\n**O que facilita:** o π se cancela; não é preciso fazer a conta com 3,14.\n\n**O que dificulta:** várias razões parciais (distâncias, diâmetros) aparecem como alternativas.\n\n**Resolução publicada:** há resolução desta questão (ver recursos); conferi por dois caminhos (razão direta das voltas e decomposição em (razão das distâncias) × (razão inversa dos diâmetros) = 2 × 2/3), e ambos levam a D, igual ao gabarito oficial.",
+   "em_sala": "Peça que os alunos meçam a roda de uma bicicleta, calculem o comprimento e confiram quantas voltas ela dá em 10 m.",
+   "atualidades": "Ciclocomputadores calculam a distância contando as voltas da roda e multiplicando pela circunferência configurada.",
+   "recursos": [
+    {
+     "titulo": "ENEM PPL 2016, caderno 13, questão 149: resolução comentada (Plataforma Assaad)",
+     "url": "https://plataformaassaad.com.br/?p=25211",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://plataformaassaad.com.br/?p=25211"
+  ]
+ },
+ "150": {
+  "enunciado": "O técnico vai colocar em quadra o reserva com o **maior número de acertos em relação ao número de jogadas** no bloqueio:\n\n| Atleta | Acertos | Jogadas |\n|---|---|---|\n| I | 20 | 30 |\n| II | 10 | 34 |\n| III | 19 | 32 |\n| IV | 3 | 4 |\n| V | 8 | 10 |\n\nA pergunta: qual atleta deve entrar?",
+  "correta": "Aproveitamento = acertos ÷ jogadas: I ≈ 0,67; II ≈ 0,29; III ≈ 0,59; IV = 0,75; **V = 0,80**. O maior é o do atleta **V**. Resposta **E**.",
+  "distratores": {
+   "A": "I tem o maior número de acertos (20), mas acerta só cerca de 67% das jogadas.",
+   "B": "II tem o pior aproveitamento (cerca de 29%).",
+   "C": "III tem muitos acertos (19), mas cerca de 59% de aproveitamento.",
+   "D": "IV erra só 1 vez (3 de 4), o menor número de erros, mas seu aproveitamento (75%) é menor que o de V (80%)."
+  },
+  "dica": "Divida acertos por jogadas para cada atleta.",
+  "recursos": [
+   {
+    "titulo": "ENEM PPL 2016, caderno 13, questão 150: resolução comentada (Plataforma Assaad)",
+    "url": "https://plataformaassaad.com.br/?p=25221",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Plataforma Assaad"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "razões e proporções",
+    "subtopico": "Aproveitamento como razão"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos de estatística e probabilidade",
+    "topico": "representação e análise de dados",
+    "subtopico": "Leitura de tabela"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** comparar desempenhos por razão.\n\n**O que facilita:** as frações são simples (8/10 = 80%).\n\n**O que dificulta:** o número absoluto de acertos (I) ou de erros (IV) atrai.\n\n**Resolução publicada:** há resolução desta questão (ver recursos); conferi por dois caminhos (cálculo das razões e comparação por porcentagem), e ambos levam a E, igual ao gabarito oficial.",
+   "em_sala": "Peça que os alunos calculem o aproveitamento de arremessos de basquete da turma numa aula de Educação Física.",
+   "atualidades": "Estatísticas de aproveitamento por fundamento são usadas por comissões técnicas e transmissões de vôlei.",
+   "recursos": [
+    {
+     "titulo": "ENEM PPL 2016, caderno 13, questão 150: resolução comentada (Plataforma Assaad)",
+     "url": "https://plataformaassaad.com.br/?p=25221",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://plataformaassaad.com.br/?p=25221"
+  ]
+ },
+ "151": {
+  "enunciado": "Ábaco com hastes UM, C, D, U (unidades de milhar, centenas, dezenas, unidades), regra \"nunca dez\" (ao passar de 9, troca-se 10 bolinhas por 1 na haste à esquerda). Três dados: cubo (1 a 6) para C, octaedro (1 a 8) para D, dodecaedro (1 a 12) para U. Na 1ª jogada saíram **6, 8 e 11**. Depois da 2ª jogada, o ábaco mostra **UM = 1, C = 1, D = 2, U = 0** (figura 2).\n\nA pergunta: quais faces saíram na 2ª jogada?",
+  "correta": "1ª jogada: 6 centenas + 8 dezenas + 11 unidades = 600 + 80 + 11 = **691**. Final: **1 120**. A 2ª jogada somou 1 120 − 691 = **429**: 4 centenas, 2 dezenas e 9 unidades. Faces: cubo 4, octaedro 2, dodecaedro 9. Resposta **A**.\n\nConferência no ábaco: U: 1 + 9 = 10 → 0 e sobe 1; D: 9 + 2 + 1 = 12 → 2 e sobe 1; C: 6 + 4 + 1 = 11 → 1 e sobe 1; UM: 1. Fica 1 120 ✓.",
+  "distratores": {
+   "B": "4, 3 e 9 somariam 439: total 1 130, não 1 120 (conferido).",
+   "C": "4, 3 e 10 somariam 440: total 1 131 (conferido).",
+   "D": "5, 3 e 10 somariam 540: total 1 231 (conferido).",
+   "E": "5, 4 e 9 somariam 549: total 1 240 (conferido)."
+  },
+  "dica": "Escreva o número da 1ª jogada e o número final. Quanto foi somado?",
+  "recursos": [
+   {
+    "titulo": "ENEM PPL 2016, caderno 13, questão 151: resolução comentada (Plataforma Assaad)",
+    "url": "https://plataformaassaad.com.br/?p=25313",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Plataforma Assaad"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "operações em conjuntos numéricos (naturais, inteiros, racionais e reais)",
+    "subtopico": "Sistema de numeração decimal e reagrupamento no ábaco"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** usar o sistema decimal posicional com reagrupamento.\n\n**O que facilita:** transformar tudo em números e subtrair.\n\n**O que dificulta:** a 1ª jogada tem 11 unidades, que já viram 1 dezena; quem esquece esse reagrupamento erra o valor inicial.\n\n**Resolução publicada:** há resolução desta questão (ver recursos); conferi por dois caminhos (subtração 1 120 − 691 e simulação do ábaco com as trocas), e ambos levam a A, igual ao gabarito oficial.",
+   "em_sala": "Construa um ábaco simples com palitos e massinha e faça o jogo com dados reais.",
+   "atualidades": "O sorobã, ábaco japonês, ainda é usado no ensino de matemática para estudantes cegos no Brasil.",
+   "recursos": [
+    {
+     "titulo": "ENEM PPL 2016, caderno 13, questão 151: resolução comentada (Plataforma Assaad)",
+     "url": "https://plataformaassaad.com.br/?p=25313",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://plataformaassaad.com.br/?p=25313"
+  ]
+ },
+ "152": {
+  "enunciado": "Pontos por set de uma partida de vôlei:\n\n| | 1º | 2º | 3º | 4º | 5º |\n|---|---|---|---|---|---|\n| Brasil | 25 | 25 | 24 | 25 | 18 |\n| Itália | 16 | 20 | 26 | 27 | 16 |\n\nA pergunta: qual a **mediana** dos pontos por set da Itália?",
+  "correta": "Mediana: ordene e pegue o valor do meio. Itália em ordem: 16, 16, **20**, 26, 27. Com 5 valores, o do meio é o 3º: **20**. Resposta **B**.",
+  "distratores": {
+   "A": "16 é a moda (aparece duas vezes), não a mediana.",
+   "C": "21 é a média: (16 + 20 + 26 + 27 + 16) ÷ 5 = 105 ÷ 5 (conferido).",
+   "D": "23 é a média entre 20 e 26, mas com 5 valores não se tira média de dois; o valor do meio é um só.",
+   "E": "26 é o valor do meio da lista **sem ordenar** (16, 20, **26**, 27, 16): esqueceu de pôr em ordem."
+  },
+  "dica": "Coloque os cinco valores da Itália em ordem crescente.",
+  "recursos": [
+   {
+    "titulo": "ENEM PPL 2016, caderno 13, questão 152: resolução comentada (Plataforma Assaad)",
+    "url": "https://plataformaassaad.com.br/?p=25323",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Plataforma Assaad"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos de estatística e probabilidade",
+    "topico": "medidas de tendência central (médias, moda e mediana)",
+    "subtopico": "Mediana de dados em tabela"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** calcular a mediana.\n\n**O que facilita:** são só cinco valores.\n\n**O que dificulta:** esquecer de ordenar (leva a E) e confundir mediana com média (C) ou moda (A).\n\n**Resolução publicada:** há resolução desta questão (ver recursos); conferi por dois caminhos (ordenação e identificação do termo central; conferência das outras medidas (moda 16, média 21)), e ambos levam a B, igual ao gabarito oficial.",
+   "em_sala": "Peça que os alunos calculem média, moda e mediana das idades da turma e discutam quando cada uma é mais útil.",
+   "atualidades": "O Brasil é uma potência do vôlei, com títulos olímpicos no masculino e no feminino.",
+   "recursos": [
+    {
+     "titulo": "ENEM PPL 2016, caderno 13, questão 152: resolução comentada (Plataforma Assaad)",
+     "url": "https://plataformaassaad.com.br/?p=25323",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://plataformaassaad.com.br/?p=25323"
+  ]
+ },
+ "153": {
+  "enunciado": "Bilhar no plano cartesiano: a bola 9 está em **(3, 3)** e a caçapa em **(6, 0)**; a bola branca tem abscissa **0,5**. O jogador bate a branca contra a lateral de cima; ela volta numa trajetória que forma **90°** com a da tacada, acerta a bola 9 e a manda para a caçapa. Pela figura, o ponto de rebote tem abscissa **2**.\n\nA pergunta: qual era a ordenada da bola branca?",
+  "correta": "A trajetória depois do rebote passa por (3, 3) e (6, 0): inclinação (0 − 3)/(6 − 3) = −1, reta **y = −x + 6**. No rebote (x = 2): y = 4. A trajetória da tacada é perpendicular: inclinação **+1** (pois −1 × 1 = −1), passando por (2, 4): **y = x + 2**. Na bola branca (x = 0,5): y = 2,5. Resposta **E**.",
+  "distratores": {
+   "A": "Com y = 1,3, a reta até (2, 4) teria inclinação 1,8; o produto com −1 não daria −1, então o ângulo não seria reto (conferido).",
+   "B": "Com y = 1,5, a inclinação seria cerca de 1,67; não forma 90° (conferido).",
+   "C": "Com y = 2,1, a inclinação seria cerca de 1,27; não forma 90° (conferido).",
+   "D": "Com y = 2,2, a inclinação seria 1,2; não forma 90° (conferido)."
+  },
+  "dica": "Ache a reta que passa pela bola 9 e pela caçapa. Retas perpendiculares têm inclinações cujo produto é −1.",
+  "recursos": [
+   {
+    "titulo": "ENEM PPL 2016, caderno 13, questão 153: resolução comentada (Plataforma Assaad)",
+    "url": "https://plataformaassaad.com.br/?p=25327",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Plataforma Assaad"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos algébricos/geométricos",
+    "topico": "retas",
+    "subtopico": "Equação da reta por dois pontos"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos algébricos/geométricos",
+    "topico": "paralelismo e perpendicularidade, sistemas de equações",
+    "subtopico": "Retas perpendiculares: m₁·m₂ = −1"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** usar inclinação de retas e perpendicularidade.\n\n**O que facilita:** a figura marca o ângulo reto e a abscissa 2 do rebote.\n\n**O que dificulta:** a ordenada da lateral (4) não é dada; precisa ser calculada pela reta da bola 9.\n\n**Resolução publicada:** há resolução desta questão (ver recursos); conferi por dois caminhos (equações das duas retas e conferência pelo triângulo retângulo isósceles (inclinações ±1)), e ambos levam a E, igual ao gabarito oficial.",
+   "em_sala": "Monte o problema numa folha quadriculada e peça que os alunos tracem as trajetórias com régua e esquadro.",
+   "atualidades": "Jogos eletrônicos de bilhar calculam as trajetórias com geometria analítica e reflexões.",
+   "recursos": [
+    {
+     "titulo": "ENEM PPL 2016, caderno 13, questão 153: resolução comentada (Plataforma Assaad)",
+     "url": "https://plataformaassaad.com.br/?p=25327",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://plataformaassaad.com.br/?p=25327"
+  ]
+ },
+ "154": {
+  "enunciado": "Um canteiro circular de raio **R** tem uma área central de raio **r** e uma faixa circular em volta (figura). Quer-se que **a área central seja igual à da faixa**.\n\nA pergunta: qual a relação entre R e r?",
+  "correta": "Área central: πr². Faixa: πR² − πr². Igualando: πR² − πr² = πr² → R² = 2r² → **R = r√2**. Resposta **B**.\n\nConferência: o canteiro todo (πR² = 2πr²) tem o dobro da área central; metade é centro e metade é faixa ✓.",
+  "distratores": {
+   "A": "Com R = 2r, o canteiro teria 4 vezes a área central, e a faixa seria 3 vezes maior que o centro (conferido).",
+   "C": "(r² + 2r)/2 mistura área (r²) com comprimento (r): a expressão nem tem unidade de comprimento.",
+   "D": "r² + 2r também mistura grandezas de dimensões diferentes.",
+   "E": "Com R = 1,5r, a faixa teria 1,25 vez a área central, não igual (conferido)."
+  },
+  "dica": "A área do canteiro inteiro deve ser o dobro da área central.",
+  "recursos": [
+   {
+    "titulo": "ENEM PPL 2016, caderno 13, questão 154: resolução comentada (Plataforma Assaad)",
+    "url": "https://plataformaassaad.com.br/?p=25365",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Plataforma Assaad"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos geométricos",
+    "topico": "comprimentos, áreas e volumes",
+    "subtopico": "Área da coroa circular"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos algébricos",
+    "topico": "equações e inequações",
+    "subtopico": "Equação com raízes quadradas"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** relacionar áreas de círculos e coroa circular.\n\n**O que facilita:** a condição \"área igual\" leva a uma equação simples.\n\n**O que dificulta:** achar que, para dobrar a área, basta dobrar o raio (leva a A).\n\n**Resolução publicada:** há resolução desta questão (ver recursos); conferi por dois caminhos (equação πR² − πr² = πr² e conferência pela razão das áreas (R/r)² = 2), e ambos levam a B, igual ao gabarito oficial.",
+   "em_sala": "Peça que os alunos desenhem dois círculos concêntricos com R = 1,4r e recortem para comparar as áreas.",
+   "atualidades": "Projetos de paisagismo e rotatórias usam canteiros circulares com faixas de passeio em volta.",
+   "recursos": [
+    {
+     "titulo": "ENEM PPL 2016, caderno 13, questão 154: resolução comentada (Plataforma Assaad)",
+     "url": "https://plataformaassaad.com.br/?p=25365",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://plataformaassaad.com.br/?p=25365"
+  ]
+ },
+ "155": {
+  "enunciado": "Uma família guardou **R$ 300** em janeiro e, a partir de fevereiro, **20% a mais** que no mês anterior.\n\nA pergunta: quanto economizou no **primeiro semestre** (6 meses), desprezando os centavos?",
+  "correta": "Os valores formam uma progressão geométrica de razão 1,2: 300; 360; 432; 518,40; 622,08; 746,50. Soma: 300 × (1,2⁶ − 1) ÷ (1,2 − 1) = 300 × 1,985984 ÷ 0,2 ≈ 2 978,98 → **R$ 2 978**. Resposta **D**. (Conferido em Python, somando mês a mês.)",
+  "distratores": {
+   "A": "1 800 = 300 × 6: ignorou o aumento de 20% (conferido).",
+   "B": "2 100 = 300 × 7: ignorou o aumento e ainda contou 7 meses (conferido).",
+   "C": "2 160 = 360 × 6: aplicou os 20% uma vez só, para todos os meses (conferido).",
+   "E": "3 874 é a soma de **7** meses, de janeiro a julho (conferido: 3 874,77); o semestre tem 6."
+  },
+  "dica": "Liste o valor de cada mês (multiplicando por 1,2) e some só até junho.",
+  "recursos": [
+   {
+    "titulo": "ENEM PPL 2016, caderno 13, questão 155: resolução comentada (Plataforma Assaad)",
+    "url": "https://plataformaassaad.com.br/?p=25370",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Plataforma Assaad"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "sequências e progressões",
+    "subtopico": "Soma de progressão geométrica"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "porcentagem e juros",
+    "subtopico": "Aumentos sucessivos de 20%"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** somar termos de uma progressão geométrica.\n\n**O que facilita:** dá para somar mês a mês sem fórmula.\n\n**O que dificulta:** contar 7 meses (até julho) em vez de 6 leva a E.\n\n**Resolução publicada:** há resolução desta questão (ver recursos); conferi por dois caminhos (soma mês a mês e fórmula da soma da PG), e ambos levam a D, igual ao gabarito oficial.",
+   "em_sala": "Peça que os alunos montem numa planilha a economia mês a mês com diferentes porcentagens de aumento.",
+   "atualidades": "Simuladores de investimento mostram como depósitos crescentes e juros compostos aumentam o total ao longo do tempo.",
+   "recursos": [
+    {
+     "titulo": "ENEM PPL 2016, caderno 13, questão 155: resolução comentada (Plataforma Assaad)",
+     "url": "https://plataformaassaad.com.br/?p=25370",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://plataformaassaad.com.br/?p=25370"
+  ]
  }
 }
