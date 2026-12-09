@@ -170,7 +170,37 @@ D1 CD13 e D2 CD19; 370 questões, 370 fichas). Página versão 58.
   Q131-180; reaplicação D1 Q75 e Q82-90; reaplicação D2 ~28 de Q104-180).
   Todas resolvidas por dois caminhos. Completar numa próxima rodada.
 - Links de 2018 (versão 59): 102 fichas ganharam resolução publicada (dia 1: 25; regular D2: 49 de 50; PPL D2: 28). A regular D2 Q146 segue só com o Descomplica (a página da Assaad usa outro enunciado). Q157 PPL D2 conferida em Python (673 = C, gabarito mantido). Regular D1 Q15: Descomplica indica C, gabarito D (já em DIVERGENTES).
-- Próximo: 2017 (PDFs baixados; leiaute igual ao perfil 2018b; extração e estruturação feitas, em revisão).
+
+Feito (09/12/2026): **2017** (regular D1 CD1 e D2 CD7; reaplicação azul
+D1 CD1 e D2 CD7; 370 questões, 370 fichas). Página versão 64.
+- Download: `curl` falha no certificado do INEP; usar `baixar()` de
+  `scripts/comum.py`. Provas em `educacao_basica/enem/provas/2017/`
+  (reaplicação D1 azul = `P2_01_azul.pdf`, caderno 1); gabaritos em
+  `gabaritos/2017/cad_N_gabarito_azul_*.pdf`, `gab_enem2017_2_dia1_Azul.pdf`
+  e `ppl/2017/gabaritos/GAB_ENEM_2017_2_APL_DIA_2_Azul_cad-7.pdf`.
+- Leiaute igual ao perfil 2018b (628 pt); nenhum perfil novo.
+- Reaplicação D1: Arial como Type0 Identity-H sem ToUnicode (texto saía
+  "(cid:N)"). `fontes_cff.py` traduz o glifo pela ordem TrueType; nos
+  outros anos só as capas mudam. Restam espaços perdidos entre palavras
+  nesse caderno (corrigidos um a um; pode haver outros).
+- 53 correções pontuais em `edicoes.json` (2 revisores, todas as questões).
+- Microdados: 370/370, sem anuladas. Em 2017 o CO_POSICAO conta dentro da
+  área (e o espanhol em 6-10 de LC); `posicoes_por_area` converte. Escala
+  só de LC reproduzida (CH, CN, MT imprecisas, não usadas).
+- Fichas: 4 subagentes + revisão (1º dia por amostra, 17 correções; 2º dia
+  em Python, 7 + 3 correções e 11 origens de distratores achadas).
+  Divergências registradas: regular D2 Q137 (aproximações do enunciado dão
+  16 = D; exato daria 14), reaplicação D2 Q166 (enunciado ambíguo).
+- Página: o limite de 511 arquivos obrigou a juntar mais imagens por pacote
+  (30 recortes / 90 originais, nomes `recortes_`/`originais_`): 203 pacotes,
+  259 arquivos publicados. Cabe ~12 anos a mais no mesmo esquema.
+- **Pendente:** cerca de 170 fichas sem link de resolução específica (cota
+  de buscas esgotada): regular D1 Q84-86; regular D2 Q111-180 (menos Q113,
+  Q176); reaplicação D1 41 fichas (Q27-90); reaplicação D2 55 fichas.
+  Todas resolvidas por dois caminhos. Completar numa próxima rodada.
+- **Pendente (antigo, 2017-2019):** o campo `fonte` das questões aponta para
+  `enem/provas_e_gabaritos/<nome>.pdf`, que não existe nesses anos.
+- Próximo: links de 2017; depois 2016.
 
 ## 5. Manutenção e pendências técnicas
 - **Botões da página:** testar de ponta a ponta. Abrir a página publicada
