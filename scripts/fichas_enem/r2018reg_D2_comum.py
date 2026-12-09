@@ -78,6 +78,39 @@ SLUG = {
     173: "o-grafico-que-descreve-distancia-ponto-m-ao-ponto-o-em-funcao-tempo-entre-t0-e-tf-e",
     174: "em-que-ano-empresa-atingiu-ou-atingira-densidade-de-100-bilhoes-de-transistores",
     135: "o-alemao-fritz-haber-recebeu-o-premio-nobel-de-quimica-de-1918-pelo-desenvolvimento-de-um-processo-v",
+    # Páginas encontradas na rodada de complementação de links (WebSearch, dez. 2026)
+    133: "insetos-podem-apresentar-tres-tipos-de-desenvolvimento-um-deles-holometabolia-desenvolvimento-c",
+    139: "para-realizar-o-percurso-mais-curto-possivel-ao-longo-da-malha-ponto-b-ate-o-ponto-um-objeto",
+    140: "qual-desses-modelos-o-artesao-deve-adquirir-para-conseguir-armazenar-o-maior-numero-de-potes-por-cai",
+    141: "se-prefeitura-pode-pagar-no-maximo-r-8-000-por-poste-colocado-o-maior-valor-que-podera-gastar",
+    142: "intensidades-fa-f-b-e-fc-expressas-no-grafico-satisfazem-relacao",
+    143: "nessas-condicoes-quantos-gramas-de-prata-e-de-cobre-respectivamente-devem-ser-fundidos-com-os-10-g",
+    145: "media-numero-de-acidentes-por-funcionario-na-amostra-que-cipa-apresentara-diretoria-da",
+    147: "de-acordo-com-o-resultado-segundo-exame-classificacao-da-taxa-de-ldl-paciente-e",
+    149: "para-atender-normas-tecnicas-municipio-o-nivel-da-garagem-devera-ser",
+    151: "sabe-se-que-ao-alterar-o-tamanho-da-fonte-o-tamanho-da-letra-e-alterado-na-mesma-proporcao-nessas",
+    152: "esse-conjunto-e-dado-pelos-pares-ordenados-x-y-pertence-x-tais-que",
+    154: "dimensao-minima-que-o-designer-deve-adotar-para-esse-tabuleiro-e",
+    155: "o-tipo-de-triangulo-com-vertices-nos-pontos-b-e-c-no-momento-em-que-o-remador-esta-nessa-posicao",
+    158: "qual-e-area-minima-em-hectare-em-que-o-produtor-precisara-comprar",
+    159: "os-cubinhos-que-ainda-faltam-empilhar-para-finalizar-construcao-cubo-juntos-formam-uma",
+    160: "media-anual-numero-de-carros-vendidos-pela-marca-nos-anos-representados-no-grafico-foi-de",
+    162: "para-se-definir-o-campeao-desse-torneio-o-numero-de-partidas-necessarias-e-dado-por",
+    163: "suponha-que-um-reu-primario-com-bons-antecedentes-criminais-foi-condenado-pelo-artigo-33-da-lei-br",
+    164: "de-acordo-com-informacoes-dadas-o-ultimo-andar-edificio-e-o",
+    165: "uma-expressao-que-fornece-quantidade-de-maneiras-diferentes-que-os-estandes-podem-ser-compostos-e",
+    167: "com-essas-informacoes-quantidade-de-perguntas-de-nivel-facil-que-o-gerente-deve-acrescentar-urn",
+    168: "qual-teria-sido-cobertura-dessa-campanha-no-ano-de-2014",
+    169: "os-valores-possiveis-para-x-sao-apenas",
+    170: "expressao-da-funcao-altura-e-dada-por",
+    171: "qual-mudanca-de-sentido-o-controlador-deve-efetuar-para-reposicionar-camera",
+    172: "poesia-vencedora-foi-de",
+    175: "nessas-condicoes-qual-e-quantidade-n-de-parcelas-serem-pagas-de-acordo-com-proposta-inicial-da",
+    176: "considerando-essas-condicoes-o-salto-que-o-atleta-devera-escolher-e-o-de-tipo",
+    177: "qual-e-porcentagem-total-de-pessoas-desses-grupos-de-risco-ja-vacinadas",
+    178: "quantos-alunos-compraram-somente-um-bilhete",
+    179: "o-quebra-cabeca-quando-montado-resultara-em-um-quadrado-cuja-medida-lado-em-centimetro-e",
+    180: "o-valor-da-medida-da-altura-cilindro-em-centimetro-e",
 }
 
 # Questões cuja página da Plataforma Assaad apareceu nas buscas (a da Q93 ficou de fora: o trecho
@@ -173,6 +206,59 @@ OUTRAS = {
            AG + "fisica/ondulatoria-1/06-enem-2018-nos-manuais-de-instalacao-de-equipamentos-de-som-ha-o-alerta-aos-usuarios-para-que-observem-a-correta.php")],
 }
 
+# Rodada de complementação (dez. 2026): resoluções que apareceram nos resultados do WebSearch, com título ou
+# resumo ligado à questão. Endereços copiados como vieram (alguns no formato ?p=N); nenhum foi montado.
+AP = "https://plataformaassaad.com.br/"
+ASS_EXTRA = {
+    131: "?p=15053",
+    132: "?p=15056",
+    133: "?p=15099",
+    134: "?p=15103",
+    135: "?p=15105",
+    136: "?p=15228",
+    137: "?p=15234",
+    138: "questao-138-caderno-azul-do-enem-2018-dia-2/",
+    139: "?p=15264",
+    144: "?p=15376",
+    145: "?p=15382",
+    148: "?p=15394",
+    149: "?p=15401",
+    150: "?p=15413",
+    151: "questao-151-caderno-azul-do-enem-2018/",
+    153: "questao-153-caderno-azul-do-enem-2018/",
+    154: "questao-154-caderno-azul-do-enem-2018/",
+    155: "questao-155-caderno-azul-do-enem-2018/",
+    156: "questao-156-caderno-azul-do-enem-2018/",
+    157: "questao-157-caderno-azul-do-enem-2018/",
+    158: "?p=15064",
+    159: "?p=15067",
+    160: "?p=15071",
+    161: "?p=15074",
+    162: "?p=15078",
+    164: "?p=15083",
+    165: "?p=15085",
+    166: "?p=15236",
+    167: "questao-167-caderno-azul-do-enem-2018/",
+    168: "?p=15249",
+    169: "?p=15257",
+    173: "?p=15447",
+    174: "?p=15455",
+    176: "?p=15590",
+    177: "questao-177-caderno-azul-do-enem-2018/",
+}
+for _n, _u in ASS_EXTRA.items():
+    OUTRAS.setdefault(_n, []).append((f"assq{_n}", f"Questão {_n}, caderno azul do ENEM 2018, dia 2 (Plataforma Assaad)", AP + _u))
+OUTRAS.setdefault(133, []).append(("ag133", "ENEM 2018: holometabolia e diversidade dos insetos (Projeto Agatha)",
+    AG + "biologia/ecologia-2/25-enem-2018-insetos-podem-apresentar-tres-tipos-de-desenvolvimento-um-deles-a-holometabolia.php"))
+OUTRAS.setdefault(134, []).append(("ag134", "ENEM 2018: suco com dois canudinhos (Projeto Agatha)",
+    AG + "fisica/hidrostatica/04-enem-2018-talvez-voce-ja-tenha-bebido-suco-usando-dois-canudinhos-iguais-entretanto-pode-se-verificar-que-se.php"))
+OUTRAS.setdefault(135, []).append(("ag135", "ENEM 2018: Fritz Haber e o balanço do nitrogênio (Projeto Agatha)",
+    AG + "biologia/ecologia-2/26-enem-2018-o-alemao-fritz-haber-recebeu-o-premio-nobel-de-quimica-de-1918-pelo-desenvolvimento-de.php"))
+OUTRAS.setdefault(142, []).append(("profez142", "ENEM 2018: lei da gravitação e forças sobre satélites (Profez)",
+    "https://profez.com.br/questoes-enem/2018/matematica/de-acordo-com-a-lei-universal-da-gravitacao-proposta-por-isaac-newton-a-intensidade-da"))
+OUTRAS.setdefault(163, []).append(("abr163", "Anulada questão de Matemática do Enem por ser repetida; MEC vai apurar (Agência Brasil, nov. 2018)",
+    "https://agenciabrasil.ebc.com.br/educacao/noticia/2018-11/anulada-questao-de-matematica-do-enem-por-ser-repetida-mec-vai-apurar"))
+
 # Leituras de apoio (não são resoluções) que apareceram nas buscas
 novo("prepara_alavancas", "Alavancas: tipos e exemplos (Prepara Enem)", "https://www.preparaenem.com/fisica/alavancas.htm", "artigo")
 novo("fapesp_especies", "Os primeiros passos de novas espécies (Revista Pesquisa FAPESP, 2013)",
@@ -248,3 +334,5 @@ SEM_BUSCA = ("**Sem resolução específica consultada:** o limite de buscas da 
 SO_TITULO = ("**Fonte:** a página desta questão no Descomplica apareceu nas buscas (com o gabarito), mas o limite de buscas da "
              "sessão acabou antes de procurar outras resoluções. Por isso a resposta foi refeita por dois caminhos, descritos acima, "
              "e confere com o gabarito oficial.")
+COM_RES = ("**Fonte:** resoluções publicadas desta questão (ver recursos) apareceram numa busca de complementação feita depois "
+           "da redação da ficha. A resposta foi refeita por dois caminhos, descritos acima, e confere com o gabarito oficial.")
