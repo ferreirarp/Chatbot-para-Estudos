@@ -2563,7 +2563,7 @@
   "distratores": {
    "A": "0,021 ≈ 0,22 × 0,0942: multiplicou a queda de tensão pela corrente em vez de dividir; isso dá uma potência (W), não uma resistência (conferido).",
    "B": "0,22 é a queda de tensão interna em **volts**; faltou dividir pela corrente.",
-   "C": "0,26 Ω não foi reproduzido por nenhum erro comum que eu tenha testado; é cerca de nove vezes menor que o valor correto.",
+   "C": "0,26 ≈ 2,78 × 0,0942 = 0,262: multiplicou a tensão da **lâmpada** pela corrente (conta conferida em Python); isso dá a potência da lâmpada em watts, não uma resistência.",
    "E": "29 Ω ≈ 2,78 ÷ 0,0942: é a resistência da **lâmpada**, não das pilhas (conferido)."
   },
   "dica": "Quanto da tensão das pilhas \"sumiu\" antes de chegar à lâmpada? Divida isso pela corrente.",
@@ -2943,7 +2943,7 @@
    "A": "200 = 190 + 10: tratou cada minuto de vídeo como se ocupasse o espaço de 1 foto (conferido); na verdade 1 min equivale a 8 fotos.",
    "B": "209 não foi reproduzido por nenhum erro comum que eu tenha testado; fica abaixo das 270 fotos que as duas cargas confirmam.",
    "D": "340 = 190 + 150: somou as fotos das duas cargas, como se fossem um único cartão (conferido).",
-   "E": "475 = 190 × 15/10: fez regra de três entre minutos e fotos, como se fossem grandezas diretamente proporcionais (conferido)."
+   "E": "475 = 190 × 25/10 (conta conferida em Python): seria uma regra de três direta entre fotos e minutos, levando as 190 fotos de 10 min aos 25 min das duas cargas somadas. Fotos e minutos de vídeo não são proporcionais aqui: eles disputam o mesmo espaço do cartão."
   },
   "dica": "As duas cargas ocupam o mesmo espaço. Que troca (minutos por fotos) faz uma virar a outra?",
   "recursos": [
@@ -3037,7 +3037,7 @@
   "correta": "**Caminho 1 (propriedade do log):** log(1 000 × 0,2) = log 1 000 + log 0,2 = 3 + (−0,7) = 2,3.\n\nM = 2,3 + 3,3 = **5,6**.\n\n**Caminho 2 (direto):** A × f = 200 e log 200 ≈ 2,301 → M ≈ 5,6 (conferido em Python).\n\n5,4 < 5,6 ≤ 6,0: **destrutivo, com consequências significativas em edificações pouco estruturadas**. Resposta **C**.",
   "distratores": {
    "A": "M = 2,3 (≤ 3,5) sai de esquecer o + 3,3 da fórmula (conferido).",
-   "B": "Seria preciso 3,5 < M ≤ 5,4; nenhum erro comum que eu tenha testado leva a esse intervalo. As duas contas corretas dão 5,6.",
+   "B": "M = 3,9 sai de ler a fórmula como (log A) × f + 3,3: 3 × 0,2 + 3,3 = 3,9, na faixa 3,5 < M ≤ 5,4 (conferido em Python). O log vale para o produto A × f inteiro, e a conta correta dá 5,6.",
    "D": "M = 6,3 sai de ignorar a frequência: log 1 000 + 3,3 (conferido).",
    "E": "M = 7,0 sai de trocar o sinal do log: 3 + 0,7 + 3,3 (conferido)."
   },
@@ -3135,7 +3135,7 @@
   ]
  },
  "140": {
-  "enunciado": "O gráfico mostra a dosagem de **hormônio do crescimento (GH)** antes, logo após, 1 h após e 2 h após corridas de 30 min em quatro intensidades. Na intensidade **máxima** o GH chega a cerca de 14 µg/L logo após (contra cerca de 9 na moderada) e a cerca de 5 após 1 h (contra cerca de 3,7 nas outras). Após 2 h, todas ficam em torno de 1,3 a 1,5.\n\nA pergunta: em quais medições o GH da intensidade máxima foi **maior** que o das demais?",
+  "enunciado": "O gráfico mostra a dosagem de **hormônio do crescimento (GH)** antes, logo após, 1 h após e 2 h após corridas de 30 min em quatro intensidades. Na intensidade **máxima** o GH chega a cerca de 14 µg/L logo após (contra cerca de 9 na moderada) e a cerca de 5 após 1 h (contra cerca de 3,7 na moderada e na leve e cerca de 2,2 na muito leve). Após 2 h, todas ficam em torno de 1,3 a 1,5.\n\nA pergunta: em quais medições o GH da intensidade máxima foi **maior** que o das demais?",
   "correta": "**Caminho 1 (leitura ponto a ponto):**\n\n- **Antes:** todos praticamente iguais (cerca de 1).\n- **Logo após:** máxima ≈ 14, bem acima das outras: **maior**.\n- **1 h após:** máxima ≈ 5, acima de moderada e leve (≈ 3,7): **maior**.\n- **2 h após:** todas as curvas se encontram em ≈ 1,3-1,5: não há diferença.\n\n**Caminho 2 (eliminação):** A, B e C excluem alguma medição em que a máxima claramente se destaca; E inclui as 2 h, quando as curvas se sobrepõem.\n\nResposta **D**: logo após e 1 h após.",
   "distratores": {
    "A": "Esquece a medição de 1 h após, em que a curva máxima (≈ 5) ainda está acima das outras.",
@@ -3342,7 +3342,7 @@
   "enunciado": "Quatro máquinas iguais trabalham juntas jornadas de **6 h** seguidas de **30 min** de manutenção. Precisam produzir **9 000 itens**. Começaram às **8 h** e, em 6 h, fizeram **6 000 itens**. Na manutenção, uma máquina ficou parada. Ao terminar o serviço, as três restantes entram na \"manutenção de esgotamento\".\n\nA pergunta: a que horas essa manutenção começou?",
   "correta": "**1. Ritmo:** 6 000 itens ÷ (4 máquinas × 6 h) = **250 itens por máquina por hora**.\n\n**2. Linha do tempo:** 8 h + 6 h = 14 h (fim da jornada); manutenção até **14 h 30 min**.\n\n**3. Falta:** 9 000 − 6 000 = 3 000 itens, com 3 máquinas = 750 itens/h → **4 h** (menos que uma jornada de 6 h, então não há outra pausa).\n\n**4. Fim:** 14 h 30 min + 4 h = **18 h 30 min**.\n\n**Conferência:** 3 máquinas fazem 3/4 do ritmo de 4; para fazer metade do que as 4 fizeram em 6 h, precisam de (6 × 1/2) ÷ (3/4) = 4 h. Resposta **B**.",
   "distratores": {
-   "A": "16 h 45 min = 14 h 30 min + 2 h 15 min; nenhuma conta coerente com os dados dá 2 h 15 min para 3 000 itens (testei em Python); seria o tempo de mais de 5 máquinas.",
+   "A": "16 h 45 min = 14 h 30 min + 2 h 15 min. As 4 máquinas fariam os 3 000 itens em 3 h; quem trata máquinas e tempo como **diretamente** proporcionais faz 3 h × 3/4 = 2 h 15 min (conferido em Python). Com menos máquinas o tempo **aumenta**: 3 h × 4/3 = 4 h.",
    "C": "19 h 50 min não foi reproduzido por nenhum erro comum que eu tenha testado.",
    "D": "21 h 15 min também não foi reproduzido; ficaria quase 3 h depois do término correto.",
    "E": "22 h 30 min = 14 h 30 min + 8 h; 8 h só sairia com metade do ritmo real das máquinas (125 itens/h cada). Não reproduzi um erro comum que leve a isso; os dois caminhos dão 18 h 30 min."
@@ -3687,9 +3687,9 @@
   "enunciado": "Num revezamento 4 × 400 m, a equipe fez **325 s**. O 2º corredor foi **15 s mais rápido** que o 1º; o 3º, **5 s mais rápido** que o 2º; o 4º fez **3/4 do tempo** do 1º.\n\nA pergunta: em quanto tempo o último atleta fez seus 400 m?",
   "correta": "Chame de t o tempo do 1º corredor:\n\n- 2º: t − 15;\n- 3º: t − 20;\n- 4º: 0,75t.\n\nSoma: t + (t − 15) + (t − 20) + 0,75t = 325 → 3,75t = 360 → **t = 96 s**.\n\nÚltimo atleta: 0,75 × 96 = **72 s**.\n\n**Conferência:** 96 + 81 + 76 + 72 = 325 s. Resposta **D**.",
   "distratores": {
-   "A": "58 s não foi reproduzido por nenhum erro comum que eu tenha testado; com ele, a soma dos quatro tempos não fecha em 325 s.",
+   "A": "58 s sai de ler \"mais rápido\" como \"mais tempo\": t + (t + 15) + (t + 20) + 0,75t = 325 → 3,75t = 290 → t ≈ 77,3 s e 0,75t = 58 s (conferido em Python). Mais rápido significa **menos** tempo.",
    "B": "61 ≈ 0,75 × 81,25: dividiu 325 por 4 como se todos tivessem o mesmo tempo (conferido).",
-   "C": "69 s não foi reproduzido por nenhum erro comum; a soma dos tempos também não fecha.",
+   "C": "69 s sai de tomar o 3º corredor como 5 s mais rápido que o **primeiro** (t − 5), e não que o segundo: 3,75t = 345 → t = 92 s e 0,75 × 92 = 69 s (conferido em Python).",
    "E": "96 s é o tempo do **primeiro** corredor; faltou calcular os 3/4 (conferido)."
   },
   "dica": "Escreva o tempo de cada corredor em função do tempo do primeiro e some tudo.",
@@ -3933,7 +3933,7 @@
    "A": "8,53% é cerca de 10 vezes menor que o correto (85,17%); parece um erro de vírgula, mas o valor exato desse deslocamento seria 8,52%.",
    "C": "103,04 é o aumento em **milhões** de assinantes (224,02 − 120,98), não uma porcentagem (conferido).",
    "D": "185,17% é a razão 2011/2007; esqueceu de subtrair os 100% iniciais (conferido).",
-   "E": "345% não foi reproduzido por nenhum erro comum que eu tenha testado; nenhuma combinação dos anos do gráfico dá esse valor."
+   "E": "345,00 = 120,98 + 224,02: somou os valores de 2007 e 2011 em vez de subtrair (conta conferida em Python); uma soma de assinantes nem é uma taxa de crescimento."
   },
   "dica": "Taxa de crescimento = aumento ÷ valor inicial. Qual é o valor inicial, o de 2007?",
   "recursos": [
@@ -4420,10 +4420,10 @@
  },
  "166": {
   "enunciado": "Preços de refrigerante em dois supermercados:\n\n| Garrafa | A | B |\n|---|---|---|\n| 0,5 L | 2,10 | 2,00 |\n| 1,5 L | 2,70 | 3,00 |\n| 2,0 L | 4,20 | 3,20 |\n| 2,5 L | 6,00 | 4,70 |\n| 3,0 L | 6,90 | 5,00 |\n\nA pessoa só vai comprar garrafas de mesma capacidade.\n\nA pergunta: \"independentemente do supermercado\", que capacidade dá o menor custo?",
-  "correta": "Compare o **preço por litro**:\n\n| Garrafa | A (R$/L) | B (R$/L) | soma A + B |\n|---|---|---|---|\n| 0,5 L | 4,20 | 4,00 | 8,20 |\n| 1,5 L | 1,80 | 2,00 | 3,80 |\n| **2,0 L** | 2,10 | **1,60** | **3,70** |\n| 2,5 L | 2,40 | 1,88 | 4,28 |\n| 3,0 L | 2,30 | 1,67 | 3,97 |\n\nA garrafa de **2,0 L** tem o menor preço por litro da tabela (R$ 1,60 no B) e também o menor custo considerando os dois mercados juntos (soma ou média dos preços por litro). Resposta **C**.\n\n**Atenção:** olhando só o supermercado A, a de 1,5 L é mais barata (R$ 1,80/L contra R$ 2,10/L). O gabarito oficial é C.",
+  "correta": "Compare o **preço por litro**:\n\n| Garrafa | A (R$/L) | B (R$/L) | soma A + B |\n|---|---|---|---|\n| 0,5 L | 4,20 | 4,00 | 8,20 |\n| 1,5 L | 1,80 | 2,00 | 3,80 |\n| **2,0 L** | 2,10 | **1,60** | **3,70** |\n| 2,5 L | 2,40 | 1,88 | 4,28 |\n| 3,0 L | 2,30 | 1,67 | 3,97 |\n\nA garrafa de **2,0 L** tem o menor preço por litro da tabela (R$ 1,60 no B) e também o menor custo considerando os dois mercados juntos (soma ou média dos preços por litro). Resposta **C**.\n\n**Como ler \"independentemente de em qual supermercado\":** a pessoa ainda não escolheu o mercado, então a comparação é feita com os **dois mercados juntos**. Nessa leitura, a de 2,0 L ganha: tem o menor preço por litro de toda a tabela e a menor média entre os mercados (R$ 1,85/L contra R$ 1,90/L da de 1,5 L). Atenção: se o mercado A fosse olhado sozinho, a de 1,5 L sairia mais barata (R$ 1,80/L contra R$ 2,10/L); por isso a pergunta só tem resposta única na leitura conjunta, que é a do gabarito oficial (C).",
   "distratores": {
    "A": "A de 0,5 L é a mais cara por litro nos dois mercados (R$ 4,20 e R$ 4,00).",
-   "B": "A de 1,5 L é a melhor **só** no supermercado A; no B, custa R$ 2,00/L, contra R$ 1,60/L da de 2,0 L; somando os dois, fica atrás (3,80 contra 3,70).",
+   "B": "A de 1,5 L é a melhor **só** no supermercado A; no B, custa R$ 2,00/L, contra R$ 1,60/L da de 2,0 L. Considerando os dois mercados juntos, fica atrás (média de R$ 1,90/L contra R$ 1,85/L).",
    "D": "A de 2,5 L custa R$ 2,40/L no A e R$ 1,88/L no B: perde para a de 2,0 L nos dois.",
    "E": "A garrafa maior não é a mais barata por litro: R$ 2,30 no A e R$ 1,67 no B, acima da de 2,0 L no B."
   },
@@ -4672,8 +4672,8 @@
   "correta": "Atenção: o desempenho depende da porcentagem de **gasolina**, não de álcool.\n\n- antes: 100% − 25% = **75%** de gasolina → 13,5 km/L;\n- depois: 100% − 20% = **80%** de gasolina.\n\nProporção direta: d = 13,5 × 80/75 = **14,40 km/L**. Resposta **E**. (Conferido em Python.)",
   "distratores": {
    "A": "10,80 = 13,5 × 20/25: fez a proporção com as porcentagens de **álcool** (conferido); o texto liga o desempenho à gasolina.",
-   "B": "12,65 ≈ 13,5 × 75/80: montou a proporção invertida (conferido); com mais gasolina o desempenho deve aumentar.",
-   "C": "12,82 ≈ 13,5 × 0,95: tirou 5% do desempenho (conferido); a mudança aumenta a gasolina, então o desempenho sobe.",
+   "B": "12,65 vem de 13,5 × 75/80 = 12,656 (com as casas além da segunda cortadas): montou a proporção invertida (conferido em Python); com mais gasolina o desempenho deve aumentar.",
+   "C": "12,82 vem de 13,5 × 0,95 = 12,825 (casas além da segunda cortadas): tirou 5% do desempenho (conferido em Python); a mudança aumenta a gasolina, então o desempenho sobe.",
    "D": "14,15 não foi reproduzido exatamente por nenhum erro comum; somar 5% daria 14,175 (≈ 14,18), não 14,15."
   },
   "dica": "Quanto de gasolina havia antes e quanto há depois?",
@@ -4871,7 +4871,7 @@
    "A": "60 tábuas cobririam só cerca de 6,9 m; não reproduzi um erro comum que leve a esse número.",
    "B": "100 tábuas cobririam cerca de 11,5 m; também não reproduzi a origem desse valor.",
    "D": "150 ≈ 14 935 ÷ 100: ignorou os espaços entre as tábuas (149,35, arredondado para cima), conferido.",
-   "E": "598 não foi reproduzido por nenhum erro comum; seria quase 60 m de tábuas, quatro vezes o comprimento da passarela."
+   "E": "598 sai de esquecer de converter a largura da tábua: tratou 10 cm como 10 mm. Aí 10n + 15(n − 1) = 14 935 → 25n = 14 950 → n = 598 (conferido em Python). Em milímetros, a tábua tem 100 mm."
   },
   "dica": "Cada tábua \"ocupa\" 10 cm + 1,5 cm de espaço, menos o último espaço. Monte a equação com n tábuas e n − 1 espaços.",
   "recursos": [

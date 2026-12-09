@@ -156,7 +156,7 @@ F = {
         "**Caminho 1 (queda de tensão):** a força eletromotriz total é 2 × 1,5 = 3,0 V. Na lâmpada chegam 2,78 V; o restante \"se perde\" dentro das pilhas: 3,0 − 2,78 = 0,22 V.\n\nr = 0,22 V ÷ 0,0942 A ≈ **2,3 Ω**.\n\n**Caminho 2 (equação do gerador):** U = ε − r·i → 2,78 = 3,0 − r × 0,0942 → r ≈ 2,34 Ω.\n\nResposta **D** (resistência interna do conjunto das duas pilhas; conferido em Python: 2,335 Ω).",
         {"A": "0,021 ≈ 0,22 × 0,0942: multiplicou a queda de tensão pela corrente em vez de dividir; isso dá uma potência (W), não uma resistência (conferido).",
          "B": "0,22 é a queda de tensão interna em **volts**; faltou dividir pela corrente.",
-         "C": "0,26 Ω não foi reproduzido por nenhum erro comum que eu tenha testado; é cerca de nove vezes menor que o valor correto.",
+         "C": "0,26 ≈ 2,78 × 0,0942 = 0,262: multiplicou a tensão da **lâmpada** pela corrente (conta conferida em Python); isso dá a potência da lâmpada em watts, não uma resistência.",
          "E": "29 Ω ≈ 2,78 ÷ 0,0942: é a resistência da **lâmpada**, não das pilhas (conferido)."},
         "Quanto da tensão das pilhas \"sumiu\" antes de chegar à lâmpada? Divida isso pela corrente.",
         [rec("des_idx", "correta", "Descomplica (índice da prova)")],
