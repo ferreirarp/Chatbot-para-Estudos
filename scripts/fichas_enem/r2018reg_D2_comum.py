@@ -30,7 +30,14 @@ SLUG = {
     98: "corredores-ecologicos-visam-mitigar-os-efeitos-da-fragmentacao-dos-ecossistemas-promovendo-ligacao",
     99: "identificacao-de-riscos-de-produtos-perigosos-para-o-transporte-rodoviario-e-obrigatoria-e-realiza",
     100: "no-ciclo-celular-atuam-moleculas-reguladoras-dentre-elas-proteina-p53-e-ativada-em-resposta-mu",
+    101: "o-deserto-e-um-bioma-que-se-localiza-em-regioes-de-pouca-umidade-fauna-e-predominantemente",
     102: "o-sulfeto-de-mercurioii-foi-usado-como-pigmento-vermelho-para-pinturas-de-quadros-e-murais",
+    103: "o-sonorizador-e-um-dispositivo-fisico-implantado",
+    104: "pessoas-que-utilizam-objetos-cujo-principio-de-funcionamento-e-o-mesmo-das-alavancas-aplicam-u",
+    105: "na-mitologia-grega-niobia-era-filha-de-tantalo-dois-personagens-conhecidos-pelo-sofrimento",
+    106: "o-processo-de-formacao-de-novas-especies-e-lento-e-repleto-de-nuances-e-estagios-intermediarios-ha",
+    107: "o-cruzamento-de-duas-especies-da-familia-das-anonaceas-cherimoia-annona-cherimola-com-fruta-p",
+    108: "ao-pesquisar-um-resistor-feito-de-um-novo-tipo-de-material",
     109: "hidroxilamina-nh2oh-e-extremamente-reativa-em-reacoes-de-substituicao-nucleofilica-justificando",
     110: "um-estudante-relatou-que-o-mapeamento-dna-da-cevada-foi-quase-todo-concluido-e-seu-codigo-geneti",
     116: "celulas-solares-base-de-tio2-sensibilizadas-por-corantes-s-sao-promissoras-e-poderao-vir-subst",
@@ -74,7 +81,28 @@ OUTRAS = {
            AG + "biologia/ecologia-2/19-enem-2018-no-ciclo-celular-atuam-moleculas-reguladoras-dentre-elas-a-proteina-p-53-e-ativada-em-resposta-a.php"),
           ("bv100", "ENEM 2018: questão sobre a proteína p53 (Blog do Vestibular)",
            "https://www.blogdovestibular.com/enem-2018/enem-2018-questao-proteina-p53.html")],
+    101: [("ag101", "ENEM 2018: adaptações da fauna do deserto (Projeto Agatha)",
+           AG + "biologia/evolucao/10-enem-2018-o-deserto-e-um-bioma-que-se-localiza-em-regioes-de-pouca-umidade-a-fauna-e-predominantemente.php")],
+    103: [("ag103", "ENEM 2018: sonorizador na rodovia (Projeto Agatha)",
+           AG + "fisica/ondulatoria-1/07-enem-2018-o-sonorizador-e-um-dispositivo-fisico-implantado-sobre-a-superficie-de-uma-rodovia-de-modo-que.php")],
+    104: [("ag104", "ENEM 2018: em qual objeto a força potente é maior que a resistente? (Projeto Agatha)",
+           AG + "fisica/estatica/01-enem-2018-as-pessoas-que-utilizam-objetos-cujo-principio-de-funcionamento-e-o-mesmo-do-das-alavancas-aplicam-uma.php")],
+    105: [("ag105", "ENEM 2018: nióbio e tântalo na tabela periódica (Projeto Agatha)",
+           AG + "quimica/tabela-periodica/01-enem-2018-na-mitologia-grega-nobia-era-a-filha-de-tantalo-dois-personagens-conhecidos-pelo.php")],
+    107: [("ag107", "ENEM 2018: atemoia e enxertia (Projeto Agatha)",
+           AG + "biologia/botanica/12-enem-2018-o-cruzamento-de-duas-especies-da-familia-das-anonaceas-a-cherimoia-annona-cherimola-com-a-fruta.php"),
+          ("bv107", "ENEM 2018: questão sobre enxertia da atemoia (Blog do Vestibular)",
+           "https://www.blogdovestibular.com/enem-2018/enem-2018-questao-enxertia-atemoia.html")],
+    108: [("ag108", "ENEM 2018: resistor de novo material, gráfico R × i (Projeto Agatha)",
+           AG + "fisica/eletricidade-1/16-enem-2018-ao-pesquisar-um-resistor-feito-de-um-novo-tipo-de-material-um-cientista-observou-o-comportamento.php"),
+          ("bv108", "Questão comentada: gráfico da resistência elétrica em função da corrente (Blog do Vestibular)",
+           "https://www.blogdovestibular.com/questoes/questao-comentada-grafico-resistencia-eletrica-corrente-enem.html")],
 }
+
+# Leituras de apoio (não são resoluções) que apareceram nas buscas
+novo("prepara_alavancas", "Alavancas: tipos e exemplos (Prepara Enem)", "https://www.preparaenem.com/fisica/alavancas.htm", "artigo")
+novo("fapesp_especies", "Os primeiros passos de novas espécies (Revista Pesquisa FAPESP, 2013)",
+     "https://revistapesquisa.fapesp.br/2013/10/17/os-primeiros-passos-de-novas-especies/", "artigo")
 
 for _n, _s in SLUG.items():
     novo(f"d18_{_n}", f"Questão {_n} da prova azul do 2º dia do ENEM 2018 (Descomplica)", DESC.format(s=_s), "comentario")
