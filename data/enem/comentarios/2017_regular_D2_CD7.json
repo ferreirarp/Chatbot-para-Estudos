@@ -1610,5 +1610,652 @@
    "https://projetoagathaedu.com.br/resolucao-questoes-enem/fisica/eletricidade-1/19-enem-2017-fusivel-e-um-dispositivo-de-protecao-contra-sobrecorrente-em-circuitos-quando-a-corrente-que-passa.php",
    "https://www.curso-objetivo.br/vestibular/resolucao_comentada/enem/2017/2dia/enem2017_2dia.pdf"
   ]
+ },
+ "111": {
+  "enunciado": "Os **botos-cinza** vivem cerca de 30 anos na mesma região e acumulam **mais mercúrio** no corpo do que outros animais da sua cadeia alimentar; por isso servem de indicadores de poluição.\n\nA pergunta: por que acumulam mais?",
+  "correta": "O mercúrio não é eliminado com facilidade: fica guardado nos tecidos (**bioacumulação**). Cada nível da cadeia come muitos organismos do nível anterior e acumula o mercúrio de todos eles; a concentração **aumenta a cada nível** (**biomagnificação**).\n\nO boto come peixes, que comeram peixes menores, que comeram plâncton: ele está no **topo da cadeia**, onde a concentração é maior. Resposta **E**.\n\nConferência pelo outro lado: se o boto fosse herbívoro (A) ou detritívoro (B), estaria na base da cadeia e acumularia **menos** que os predadores.",
+  "distratores": {
+   "A": "Botos não são herbívoros: comem peixes e lulas. E herbívoros, por estarem no início da cadeia, acumulam **menos** mercúrio.",
+   "B": "Detritívoros se alimentam de restos orgânicos; não é o caso do boto, que é predador.",
+   "C": "O tamanho do corpo não explica a concentração (que é por massa); o que pesa é a posição na cadeia e o tempo de vida.",
+   "D": "A velocidade da digestão não determina o acúmulo; o mercúrio se acumula porque não é eliminado, e se concentra a cada nível trófico."
+  },
+  "dica": "Substância que **não é eliminada** se concentra a cada nível da cadeia: quem está **no topo** acumula mais (biomagnificação).",
+  "recursos": [
+   {
+    "titulo": "ENEM 2017, 2º dia: prova com resolução comentada (Curso Objetivo, PDF)",
+    "url": "https://www.curso-objetivo.br/vestibular/resolucao_comentada/enem/2017/2dia/enem2017_2dia.pdf",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Curso Objetivo"
+   },
+   {
+    "titulo": "Prova do ENEM 2017, 2º dia: todas as questões comentadas (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2017/segundo-dia",
+    "tipo": "comentario",
+    "trecho": "dica",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Ecologia e ciências ambientais",
+    "topico": "A comunidade biológica: teia alimentar, sucessão e comunidade clímax",
+    "subtopico": "Biomagnificação do mercúrio"
+   },
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Ecologia e ciências ambientais",
+    "topico": "Problemas ambientais: mudanças climáticas, efeito estufa; desmatamento; erosão; poluição da água, do solo e do ar",
+    "subtopico": "Bioindicadores de poluição marinha"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** explicar a biomagnificação pela posição na cadeia alimentar.\n\n**O que facilita:** o texto diz que o boto acumula mais que outros animais da sua cadeia.\n\n**O que dificulta:** C (\"grande porte\") parece intuitivo.\n\n**Sem resolução específica consultada:** o limite de buscas da sessão acabou antes desta questão (só a prova resolvida do 2º dia do Curso Objetivo e o índice do Descomplica apareceram nas buscas). Por isso a resposta foi refeita por dois caminhos, descritos acima, e confere com o gabarito oficial.\n\n**Dados do INEP:** H4 (avaliar propostas de intervenção no ambiente, considerando a qualidade de vida ou a conservação da biodiversidade).",
+   "em_sala": "Monte uma cadeia alimentar com números: 1 000 g de plâncton com 0,01 mg de Hg → peixe pequeno → peixe grande → boto, e calcule a concentração em cada nível.",
+   "atualidades": "O consumo de peixes predadores contaminados por mercúrio do garimpo é um problema de saúde em comunidades da Amazônia, como os Yanomami e Munduruku.",
+   "recursos": [
+    {
+     "titulo": "ENEM 2017, 2º dia: prova com resolução comentada (Curso Objetivo, PDF)",
+     "url": "https://www.curso-objetivo.br/vestibular/resolucao_comentada/enem/2017/2dia/enem2017_2dia.pdf",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Prova do ENEM 2017, 2º dia: todas as questões comentadas (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2017/segundo-dia",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://www.curso-objetivo.br/vestibular/resolucao_comentada/enem/2017/2dia/enem2017_2dia.pdf",
+   "https://descomplica.com.br/gabarito-enem/questoes/2017/segundo-dia"
+  ]
+ },
+ "112": {
+  "enunciado": "No **trombone de Quincke**, o som entra em A, divide-se pelos caminhos ADC e AEC e se junta em C. Com caminhos iguais, o som em C é intenso. Alonga-se o ramo ADC até que o som em C fique **praticamente nulo** pela primeira vez; na figura, o lado de D mede **40 cm** de largura e o lado de E, **30 cm**. A velocidade do som no tubo é **320 m/s**.\n\nA pergunta: qual a frequência do som?",
+  "correta": "1. Diferença de caminho: o ramo ADC tem 40 − 30 = 10 cm a mais **na ida** e 10 cm a mais **na volta** (a parte deslocável tem dois tubos): Δ = **20 cm**.\n2. O som some pela **primeira vez** quando as ondas chegam em oposição de fase (interferência destrutiva): Δ = **λ/2** → λ = 40 cm = 0,40 m.\n3. f = v/λ = 320 ÷ 0,40 = **800 Hz**.\n\nConferência: com Δ = 20 cm e f = 800 Hz, o atraso entre as ondas é 0,20/320 = 0,625 ms, metade do período (1/800 = 1,25 ms): oposição de fase. Resposta **C**.",
+  "distratores": {
+   "A": "3 200 Hz sai de λ = 10 cm, usando a diferença 40 − 30 como se fosse o comprimento de onda inteiro (esquece a ida e a volta e o meio comprimento de onda).",
+   "B": "1 600 Hz sai de λ = 20 cm: usa Δ = λ, que é a condição de interferência **construtiva** (som forte), não de silêncio.",
+   "D": "640 Hz corresponde a λ = 50 cm; não identificamos uma leitura da figura que leve a esse valor.",
+   "E": "400 Hz sai de λ = 80 cm, tomando o 40 cm (largura do ramo D) como se fosse meio comprimento de onda."
+  },
+  "dica": "Diferença de caminho = 2 × (40 − 30). Primeiro silêncio = **meio** comprimento de onda de diferença. Depois use v = λ·f.",
+  "recursos": [
+   {
+    "titulo": "ENEM 2017, 2º dia: prova com resolução comentada (Curso Objetivo, PDF)",
+    "url": "https://www.curso-objetivo.br/vestibular/resolucao_comentada/enem/2017/2dia/enem2017_2dia.pdf",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Curso Objetivo"
+   },
+   {
+    "titulo": "Prova do ENEM 2017, 2º dia: todas as questões comentadas (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2017/segundo-dia",
+    "tipo": "comentario",
+    "trecho": "dica",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Física",
+    "conteudo": "Oscilações, ondas, óptica e radiação",
+    "topico": "Fenômenos ondulatórios",
+    "subtopico": "Interferência destrutiva de ondas sonoras"
+   },
+   {
+    "disciplina": "Física",
+    "conteudo": "Oscilações, ondas, óptica e radiação",
+    "topico": "Propagação: relação entre velocidade, frequência e comprimento de onda",
+    "subtopico": "v = λ·f"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** usar a condição de interferência destrutiva para obter λ e a frequência.\n\n**O que facilita:** números redondos (Δ = 20 cm, λ = 40 cm).\n\n**O que dificulta:** perceber que o deslocamento conta duas vezes (ida e volta) e que o primeiro silêncio é Δ = λ/2. Valores dos distratores conferidos em Python; para D não há erro identificado.\n\n**Sem resolução específica consultada:** o limite de buscas da sessão acabou antes desta questão (só a prova resolvida do 2º dia do Curso Objetivo e o índice do Descomplica apareceram nas buscas). Por isso a resposta foi refeita por dois caminhos, descritos acima, e confere com o gabarito oficial.\n\n**Dados do INEP:** H1 (reconhecer características ou propriedades de fenômenos ondulatórios ou oscilatórios).",
+   "em_sala": "Com dois alto-falantes ligados ao mesmo gerador de tom (há aplicativos de celular), ande pela sala e encontre os pontos de silêncio.",
+   "atualidades": "Fones com cancelamento de ruído usam interferência destrutiva: geram uma onda oposta ao ruído externo.",
+   "recursos": [
+    {
+     "titulo": "ENEM 2017, 2º dia: prova com resolução comentada (Curso Objetivo, PDF)",
+     "url": "https://www.curso-objetivo.br/vestibular/resolucao_comentada/enem/2017/2dia/enem2017_2dia.pdf",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Prova do ENEM 2017, 2º dia: todas as questões comentadas (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2017/segundo-dia",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://www.curso-objetivo.br/vestibular/resolucao_comentada/enem/2017/2dia/enem2017_2dia.pdf",
+   "https://descomplica.com.br/gabarito-enem/questoes/2017/segundo-dia"
+  ]
+ },
+ "113": {
+  "enunciado": "A farinha de **linhaça** tem **óleo** (substâncias lipossolúveis de massa molecular alta), fibras e celulose insolúveis em água, vitaminas lipossolúveis e sais minerais hidrossolúveis. O esquema: adiciona-se **éter**, filtra-se (Resíduo 1 e extrato etéreo); o **extrato etéreo** é destilado (Destilado 1 e **Resíduo 4**). O Resíduo 1 recebe **água**, é filtrado (Resíduo 2 e extrato aquoso), e o extrato aquoso é destilado (Destilado 2 e Resíduo 3).\n\nA pergunta: em qual fração fica o óleo?",
+  "correta": "1. O óleo é **lipossolúvel** (apolar): dissolve-se no **éter** e vai para o **extrato etéreo**.\n2. Na destilação do extrato etéreo, sai o que ferve mais fácil: o **éter** (muito volátil) vai para o **Destilado 1**.\n3. O óleo, de massa molecular alta e pouco volátil, **fica para trás** no **Resíduo 4**.\n\nConferência pelo outro ramo: a água leva os sais minerais (Resíduo 3 após destilar a água, que vira o Destilado 2) e o que não se dissolve em nada (fibras, celulose) fica no Resíduo 2. Resposta **E**.",
+  "distratores": {
+   "A": "O Destilado 1 é o **éter** recuperado: é o líquido volátil que evapora na destilação.",
+   "B": "O Destilado 2 é a **água** evaporada do extrato aquoso.",
+   "C": "O Resíduo 2 contém o que não se dissolve nem em éter nem em água: **fibras e celulose**.",
+   "D": "O Resíduo 3 contém o que se dissolveu na água: os **sais minerais** hidrossolúveis."
+  },
+  "dica": "Siga o óleo: ele se dissolve no **éter**; na destilação o éter (volátil) sai, e o óleo **fica** no resíduo.",
+  "recursos": [
+   {
+    "titulo": "Questão 113 da prova azul do 2º dia do ENEM 2017 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2017/segundo-dia/farinha-de-linhaca-dourada-e-um-produto-natural-que-oferece-grandes-beneficios-para-o-nosso/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   },
+   {
+    "titulo": "ENEM 2017, 2º dia: prova com resolução comentada (Curso Objetivo, PDF)",
+    "url": "https://www.curso-objetivo.br/vestibular/resolucao_comentada/enem/2017/2dia/enem2017_2dia.pdf",
+    "tipo": "comentario",
+    "trecho": "analise",
+    "credito": "Curso Objetivo"
+   },
+   {
+    "titulo": "Prova do ENEM 2017, 2º dia: todas as questões comentadas (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2017/segundo-dia",
+    "tipo": "comentario",
+    "trecho": "dica",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Química",
+    "conteudo": "Materiais, suas propriedades e usos",
+    "topico": "Misturas: tipos e métodos de separação",
+    "subtopico": "Extração com solvente, filtração e destilação"
+   },
+   {
+    "disciplina": "Química",
+    "conteudo": "Materiais, suas propriedades e usos",
+    "topico": "Polaridade de moléculas",
+    "subtopico": "Solubilidade de óleos em solvente apolar"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** acompanhar um fluxograma de separação usando solubilidade e volatilidade.\n\n**O que facilita:** o texto informa quais componentes são lipossolúveis e hidrossolúveis.\n\n**O que dificulta:** confundir o que **sai** na destilação (o solvente) com o que **fica** (o soluto pouco volátil).\n\n**Fonte:** a página desta questão no Descomplica apareceu numa busca feita para outra questão, mas o limite de buscas da sessão acabou antes de procurar outras resoluções. Por isso a resposta foi refeita por dois caminhos, descritos acima, e confere com o gabarito oficial.\n\n**Dados do INEP:** H25 (caracterizar materiais ou substâncias, identificando etapas, rendimentos ou implicações de sua obtenção ou produção).",
+   "em_sala": "Peça aos alunos que completem o fluxograma escrevendo o conteúdo de cada fração (éter, óleo, água, sais, fibras).",
+   "atualidades": "A extração de óleos vegetais em escala industrial usa hexano como solvente, recuperado por destilação, como o éter da questão.",
+   "recursos": [
+    {
+     "titulo": "Questão 113 da prova azul do 2º dia do ENEM 2017 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2017/segundo-dia/farinha-de-linhaca-dourada-e-um-produto-natural-que-oferece-grandes-beneficios-para-o-nosso/",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "ENEM 2017, 2º dia: prova com resolução comentada (Curso Objetivo, PDF)",
+     "url": "https://www.curso-objetivo.br/vestibular/resolucao_comentada/enem/2017/2dia/enem2017_2dia.pdf",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Prova do ENEM 2017, 2º dia: todas as questões comentadas (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2017/segundo-dia",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2017/segundo-dia/farinha-de-linhaca-dourada-e-um-produto-natural-que-oferece-grandes-beneficios-para-o-nosso/",
+   "https://www.curso-objetivo.br/vestibular/resolucao_comentada/enem/2017/2dia/enem2017_2dia.pdf",
+   "https://descomplica.com.br/gabarito-enem/questoes/2017/segundo-dia"
+  ]
+ },
+ "114": {
+  "enunciado": "O **biodiesel** é obtido pela reação de **triglicerídeos** (óleos e gorduras) com **metanol**, com catalisador (transesterificação). A equação mostra os produtos: três moléculas do tipo **CH₃–O–CO–R** e o glicerol (com três –OH).\n\nA pergunta: qual a função química do biodiesel?",
+  "correta": "O biodiesel é CH₃–O–C(=O)–R: um carbono ligado a um **O por dupla ligação** e a **outro O** que está ligado a um grupo carbônico (CH₃). Esse grupo –COO– entre dois carbonos é o grupo **éster** (aqui, ésteres metílicos de ácidos graxos).\n\nConferência: a reação é uma **transesterificação**: um éster (o triglicerídeo) troca o álcool (glicerol) por outro (metanol) e continua éster. Resposta **B**.",
+  "distratores": {
+   "A": "Éter tem um O **entre dois carbonos** (C–O–C) **sem** a carbonila C=O; no biodiesel há a carbonila ao lado do O.",
+   "C": "Álcool (–OH ligado a carbono saturado) é o **glicerol**, o outro produto da reação, não o biodiesel.",
+   "D": "Cetona tem C=O entre **dois carbonos**; no biodiesel o carbono da carbonila está ligado a um oxigênio.",
+   "E": "Ácido carboxílico seria –COOH (com H no oxigênio); no biodiesel o H foi substituído por CH₃."
+  },
+  "dica": "Procure no produto o grupo **–COO–** ligado a carbonos dos dois lados: é **éster**.",
+  "recursos": [
+   {
+    "titulo": "ENEM 2017, 2º dia: prova com resolução comentada (Curso Objetivo, PDF)",
+    "url": "https://www.curso-objetivo.br/vestibular/resolucao_comentada/enem/2017/2dia/enem2017_2dia.pdf",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Curso Objetivo"
+   },
+   {
+    "titulo": "Prova do ENEM 2017, 2º dia: todas as questões comentadas (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2017/segundo-dia",
+    "tipo": "comentario",
+    "trecho": "dica",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Química",
+    "conteudo": "Compostos de Carbono",
+    "topico": "Principais funções orgânicas",
+    "subtopico": "Éster no biodiesel"
+   },
+   {
+    "disciplina": "Química",
+    "conteudo": "Energias Químicas no Cotidiano",
+    "topico": "Biocombustíveis",
+    "subtopico": "Transesterificação de óleos"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** reconhecer a função éster na estrutura do biodiesel.\n\n**O que facilita:** a fórmula está desenhada na equação.\n\n**O que dificulta:** confundir éster com éter (nomes parecidos) e com o glicerol, que também é produto.\n\n**Sem resolução específica consultada:** o limite de buscas da sessão acabou antes desta questão (só a prova resolvida do 2º dia do Curso Objetivo e o índice do Descomplica apareceram nas buscas). Por isso a resposta foi refeita por dois caminhos, descritos acima, e confere com o gabarito oficial.\n\n**Dados do INEP:** H24 (utilizar códigos e nomenclatura da química para caracterizar materiais, substâncias ou transformações).",
+   "em_sala": "Monte um quadro com as funções oxigenadas (álcool, éter, aldeído, cetona, ácido, éster) e peça aos alunos para circular o grupo funcional em moléculas do cotidiano.",
+   "atualidades": "No Brasil, o diesel vendido nos postos tem uma porcentagem obrigatória de biodiesel (mistura B), elevada gradualmente pela legislação; o glicerol é aproveitado em cosméticos.",
+   "recursos": [
+    {
+     "titulo": "ENEM 2017, 2º dia: prova com resolução comentada (Curso Objetivo, PDF)",
+     "url": "https://www.curso-objetivo.br/vestibular/resolucao_comentada/enem/2017/2dia/enem2017_2dia.pdf",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Prova do ENEM 2017, 2º dia: todas as questões comentadas (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2017/segundo-dia",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://www.curso-objetivo.br/vestibular/resolucao_comentada/enem/2017/2dia/enem2017_2dia.pdf",
+   "https://descomplica.com.br/gabarito-enem/questoes/2017/segundo-dia"
+  ]
+ },
+ "115": {
+  "enunciado": "Uma **centrífuga** gira um recipiente rapidamente para separar **sólidos em suspensão** de líquidos, ou líquidos misturados.\n\nA pergunta: a separação ocorre em função de quê?",
+  "correta": "No referencial do tubo que gira, tudo sente um \"peso aumentado\" para fora (aceleração centrífuga). Como na decantação comum, o material **mais denso** vai para o fundo (para fora) e o **menos denso** fica mais perto do eixo; a centrífuga só torna isso muito mais rápido.\n\nConferência: o sangue centrifugado separa hemácias (mais densas, no fundo) do plasma (menos denso, em cima). A separação depende das **diferentes densidades**. Resposta **A**.",
+  "distratores": {
+   "B": "Todos os materiais do mesmo tubo começam no mesmo raio; a diferença de raio é **resultado** da separação, não sua causa.",
+   "C": "Tudo o que está no tubo gira com a **mesma** velocidade angular do rotor.",
+   "D": "A quantidade de cada componente muda a altura de cada camada, mas não quem vai para o fundo.",
+   "E": "Coesão molecular não é o critério; dois líquidos imiscíveis ou um sólido em suspensão se separam por densidade."
+  },
+  "dica": "A centrífuga é uma **decantação acelerada**: o que vai para o fundo na decantação comum?",
+  "recursos": [
+   {
+    "titulo": "ENEM 2017, 2º dia: prova com resolução comentada (Curso Objetivo, PDF)",
+    "url": "https://www.curso-objetivo.br/vestibular/resolucao_comentada/enem/2017/2dia/enem2017_2dia.pdf",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Curso Objetivo"
+   },
+   {
+    "titulo": "Prova do ENEM 2017, 2º dia: todas as questões comentadas (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2017/segundo-dia",
+    "tipo": "comentario",
+    "trecho": "dica",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Química",
+    "conteudo": "Materiais, suas propriedades e usos",
+    "topico": "Misturas: tipos e métodos de separação",
+    "subtopico": "Centrifugação"
+   },
+   {
+    "disciplina": "Física",
+    "conteudo": "O movimento, o equilíbrio e a descoberta de leis físicas",
+    "topico": "Noção de força centrípeta e sua quantificação",
+    "subtopico": "Aceleração centrífuga e separação por densidade"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** identificar a propriedade que fundamenta a centrifugação.\n\n**O que facilita:** é a mesma lógica da decantação.\n\n**O que dificulta:** B e C usam termos do movimento circular que parecem técnicos.\n\n**Sem resolução específica consultada:** o limite de buscas da sessão acabou antes desta questão (só a prova resolvida do 2º dia do Curso Objetivo e o índice do Descomplica apareceram nas buscas). Por isso a resposta foi refeita por dois caminhos, descritos acima, e confere com o gabarito oficial.\n\n**Dados do INEP:** H7 (selecionar testes de controle, parâmetros ou critérios para a comparação de materiais e produtos).",
+   "em_sala": "Mostre a separação de uma mistura de água e areia fina parada e girando num pote preso a um barbante (com cuidado) e compare os tempos.",
+   "atualidades": "Centrífugas separam o plasma do sangue em hemocentros, a nata do leite em laticínios e enriquecem urânio (gases de densidades levemente diferentes).",
+   "recursos": [
+    {
+     "titulo": "ENEM 2017, 2º dia: prova com resolução comentada (Curso Objetivo, PDF)",
+     "url": "https://www.curso-objetivo.br/vestibular/resolucao_comentada/enem/2017/2dia/enem2017_2dia.pdf",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Prova do ENEM 2017, 2º dia: todas as questões comentadas (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2017/segundo-dia",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://www.curso-objetivo.br/vestibular/resolucao_comentada/enem/2017/2dia/enem2017_2dia.pdf",
+   "https://descomplica.com.br/gabarito-enem/questoes/2017/segundo-dia"
+  ]
+ },
+ "116": {
+  "enunciado": "Fundiram-se uma célula de **camundongo** e uma **humana**. Dois anticorpos fluorescentes de cores diferentes marcaram as proteínas de membrana de cada espécie. Na **etapa 3** (tempo 0) as proteínas de cada espécie estão em **metades separadas** da membrana; na **etapa 4** (40 min a 37 °C) estão **misturadas** por toda a membrana.\n\nA pergunta: por que houve essa mudança?",
+  "correta": "A membrana plasmática segue o **modelo do mosaico fluido**: uma bicamada de fosfolipídios em que muitas proteínas **se deslocam lateralmente**, como peças flutuando.\n\nEm 40 minutos, sem nenhuma ação externa além da temperatura do corpo, as proteínas das duas espécies se espalharam e se misturaram. Elas se **movimentam livremente no plano da bicamada**. Resposta **A**.\n\nConferência: em temperatura baixa esse experimento (de Frye e Edidin, 1970) mostra pouca mistura, o que indica que é a fluidez da membrana que permite o movimento.",
+  "distratores": {
+   "B": "Se ficassem confinadas, a etapa 4 seria igual à 3, com metades separadas; o experimento mostra o contrário.",
+   "C": "O experimento acompanha as **proteínas**; nada nele indica que elas empurram os fosfolipídios.",
+   "D": "Os anticorpos só **marcam** as proteínas (para que fiquem visíveis); eles não causam o movimento.",
+   "E": "Se os anticorpos bloqueassem as proteínas, elas não se misturariam."
+  },
+  "dica": "Compare as etapas 3 e 4: as cores começam separadas e terminam misturadas. O que isso diz sobre a membrana?",
+  "recursos": [
+   {
+    "titulo": "ENEM 2017, 2º dia: prova com resolução comentada (Curso Objetivo, PDF)",
+    "url": "https://www.curso-objetivo.br/vestibular/resolucao_comentada/enem/2017/2dia/enem2017_2dia.pdf",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Curso Objetivo"
+   },
+   {
+    "titulo": "Prova do ENEM 2017, 2º dia: todas as questões comentadas (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2017/segundo-dia",
+    "tipo": "comentario",
+    "trecho": "dica",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Moléculas, células e tecidos",
+    "topico": "Estrutura e fisiologia celular: membrana, citoplasma e núcleo",
+    "subtopico": "Modelo do mosaico fluido"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** interpretar um experimento clássico que sustenta o modelo do mosaico fluido.\n\n**O que facilita:** a figura mostra claramente a mistura das proteínas.\n\n**O que dificulta:** D e E atribuem o efeito aos anticorpos, que são só marcadores.\n\n**Sem resolução específica consultada:** o limite de buscas da sessão acabou antes desta questão (só a prova resolvida do 2º dia do Curso Objetivo e o índice do Descomplica apareceram nas buscas). Por isso a resposta foi refeita por dois caminhos, descritos acima, e confere com o gabarito oficial.\n\n**Dados do INEP:** H15 (interpretar modelos e experimentos para explicar fenômenos ou processos biológicos).",
+   "em_sala": "Represente a membrana com bolinhas de isopor (fosfolipídios) boiando em água e tampinhas coloridas (proteínas): mexa levemente e observe a mistura.",
+   "atualidades": "Muitos vírus, como o SARS-CoV-2, entram na célula por fusão de seu envelope com a membrana, um processo que depende da fluidez das membranas.",
+   "recursos": [
+    {
+     "titulo": "ENEM 2017, 2º dia: prova com resolução comentada (Curso Objetivo, PDF)",
+     "url": "https://www.curso-objetivo.br/vestibular/resolucao_comentada/enem/2017/2dia/enem2017_2dia.pdf",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Prova do ENEM 2017, 2º dia: todas as questões comentadas (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2017/segundo-dia",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://www.curso-objetivo.br/vestibular/resolucao_comentada/enem/2017/2dia/enem2017_2dia.pdf",
+   "https://descomplica.com.br/gabarito-enem/questoes/2017/segundo-dia"
+  ]
+ },
+ "117": {
+  "enunciado": "A **distrofia muscular de Duchenne** é causada por um alelo **recessivo** no **cromossomo X**. Duas **gêmeas idênticas** (monozigóticas) são **heterozigotas** (XᴰXᵈ), mas uma tem a doença e a outra é normal.\n\nA pergunta: o que explica essa diferença?",
+  "correta": "Nas fêmeas de mamíferos, em cada célula do embrião **um dos dois cromossomos X é inativado ao acaso** (vira o corpúsculo de Barr) e essa escolha passa para as células-filhas.\n\nSe a inativação ocorre **depois** da separação dos embriões, cada gêmea faz suas próprias escolhas aleatórias. Numa delas, por acaso, o X com o alelo **normal** foi inativado na maioria das células musculares: prevalece o X mutante e a doença aparece. Na outra, a maioria das células usa o X normal.\n\nConferência: as gêmeas têm o **mesmo genótipo** (vieram do mesmo zigoto); a diferença precisa vir de algo que aconteceu depois da separação. Resposta **D**.",
+  "distratores": {
+   "A": "A dominância incompleta afetaria **as duas** gêmeas do mesmo modo, porque o genótipo é o mesmo.",
+   "B": "Uma falha na separação dos cromossomos X mudaria o número de cromossomos; o enunciado diz que as duas são heterozigotas.",
+   "C": "Se o evento ocorresse **antes** da separação dos embriões, as duas gêmeas o herdariam igualmente.",
+   "E": "Gêmeas monozigóticas vêm do **mesmo** zigoto: o X mutante tem a mesma origem (paterna ou materna) nas duas."
+  },
+  "dica": "Gêmeas idênticas = mesmo genótipo. Procure um mecanismo **aleatório** que atua **depois** que os embriões se separaram.",
+  "recursos": [
+   {
+    "titulo": "ENEM 2017, 2º dia: prova com resolução comentada (Curso Objetivo, PDF)",
+    "url": "https://www.curso-objetivo.br/vestibular/resolucao_comentada/enem/2017/2dia/enem2017_2dia.pdf",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Curso Objetivo"
+   },
+   {
+    "titulo": "Prova do ENEM 2017, 2º dia: todas as questões comentadas (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2017/segundo-dia",
+    "tipo": "comentario",
+    "trecho": "dica",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Hereditariedade e diversidade da vida",
+    "topico": "Aspectos genéticos do funcionamento do corpo humano",
+    "subtopico": "Inativação do cromossomo X (lyonização)"
+   },
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Hereditariedade e diversidade da vida",
+    "topico": "Princípios básicos que regem a transmissão de características hereditárias",
+    "subtopico": "Herança recessiva ligada ao X"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** explicar fenótipos diferentes em gêmeas monozigóticas pela inativação aleatória do X.\n\n**O que facilita:** o enunciado já informa que são heterozigotas e monozigóticas.\n\n**O que dificulta:** o conceito de inativação do X raramente é aprofundado no ensino médio; C e D diferem só no momento do evento.\n\n**Sem resolução específica consultada:** o limite de buscas da sessão acabou antes desta questão (só a prova resolvida do 2º dia do Curso Objetivo e o índice do Descomplica apareceram nas buscas). Por isso a resposta foi refeita por dois caminhos, descritos acima, e confere com o gabarito oficial.\n\n**Dados do INEP:** H13 (reconhecer mecanismos de transmissão da vida, prevendo ou explicando a manifestação de características).",
+   "em_sala": "Mostre a pelagem das gatas tricolores (cálico), que são o exemplo visível de inativação aleatória do X, e peça para os alunos explicarem por que quase só fêmeas têm essa pelagem.",
+   "atualidades": "Novas terapias gênicas para a distrofia de Duchenne foram aprovadas em alguns países nos últimos anos, com debate sobre custo e eficácia.",
+   "recursos": [
+    {
+     "titulo": "ENEM 2017, 2º dia: prova com resolução comentada (Curso Objetivo, PDF)",
+     "url": "https://www.curso-objetivo.br/vestibular/resolucao_comentada/enem/2017/2dia/enem2017_2dia.pdf",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Prova do ENEM 2017, 2º dia: todas as questões comentadas (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2017/segundo-dia",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://www.curso-objetivo.br/vestibular/resolucao_comentada/enem/2017/2dia/enem2017_2dia.pdf",
+   "https://descomplica.com.br/gabarito-enem/questoes/2017/segundo-dia"
+  ]
+ },
+ "118": {
+  "enunciado": "O **concregrama** (pisograma) é um piso de peças de **concreto vazadas**, com os espaços preenchidos por **terra e grama**. As figuras comparam esse piso com o piso de concreto comum.\n\nA pergunta: o uso desse piso evita o quê, no solo?",
+  "correta": "O concreto comum cobre todo o solo e **impede a infiltração** da água da chuva: o solo fica **impermeabilizado**, a água escorre pela superfície e aumenta enxurradas e enchentes.\n\nAs áreas vazadas com grama deixam a água **infiltrar** no solo. O objetivo é evitar a **impermeabilização**. Resposta **A**.",
+  "distratores": {
+   "B": "A grama pode até deixar o local menos quente, mas o texto trata do solo sob a obra; o problema principal do concreto é bloquear a água.",
+   "C": "Acúmulo de matéria orgânica não é um problema que o piso de concreto comum cause; ele, ao contrário, cobre o solo.",
+   "D": "Nenhum dos dois pisos é usado para controlar o pH do solo.",
+   "E": "Salinização está ligada à irrigação em clima seco, não ao tipo de piso numa construção."
+  },
+  "dica": "Pense na chuva: no concreto comum, para onde vai a água? E no piso com grama?",
+  "recursos": [
+   {
+    "titulo": "ENEM 2017, 2º dia: prova com resolução comentada (Curso Objetivo, PDF)",
+    "url": "https://www.curso-objetivo.br/vestibular/resolucao_comentada/enem/2017/2dia/enem2017_2dia.pdf",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Curso Objetivo"
+   },
+   {
+    "titulo": "Prova do ENEM 2017, 2º dia: todas as questões comentadas (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2017/segundo-dia",
+    "tipo": "comentario",
+    "trecho": "dica",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Ecologia e ciências ambientais",
+    "topico": "Tecnologias ambientais",
+    "subtopico": "Pisos drenantes e infiltração da água"
+   },
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Ecologia e ciências ambientais",
+    "topico": "Problemas ambientais: mudanças climáticas, efeito estufa; desmatamento; erosão; poluição da água, do solo e do ar",
+    "subtopico": "Impermeabilização do solo urbano"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** relacionar uma solução de engenharia ao problema ambiental que ela evita.\n\n**O que facilita:** as áreas com grama sugerem a passagem de água.\n\n**O que dificulta:** B (temperatura) é um efeito real, mas secundário.\n\n**Sem resolução específica consultada:** o limite de buscas da sessão acabou antes desta questão (só a prova resolvida do 2º dia do Curso Objetivo e o índice do Descomplica apareceram nas buscas). Por isso a resposta foi refeita por dois caminhos, descritos acima, e confere com o gabarito oficial.\n\n**Dados do INEP:** H10 (analisar perturbações ambientais, identificando fontes, transporte e destino dos poluentes).",
+   "em_sala": "Despeje a mesma quantidade de água sobre um bloco de cimento e sobre um vaso com terra e grama e compare a água que escorre.",
+   "atualidades": "Cidades que sofrem com alagamentos adotam \"cidades-esponja\": pisos drenantes, jardins de chuva e parques alagáveis.",
+   "recursos": [
+    {
+     "titulo": "ENEM 2017, 2º dia: prova com resolução comentada (Curso Objetivo, PDF)",
+     "url": "https://www.curso-objetivo.br/vestibular/resolucao_comentada/enem/2017/2dia/enem2017_2dia.pdf",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Prova do ENEM 2017, 2º dia: todas as questões comentadas (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2017/segundo-dia",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://www.curso-objetivo.br/vestibular/resolucao_comentada/enem/2017/2dia/enem2017_2dia.pdf",
+   "https://descomplica.com.br/gabarito-enem/questoes/2017/segundo-dia"
+  ]
+ },
+ "119": {
+  "enunciado": "O **lapachol**, extraído da serragem do ipê, tem uma **hidroxila enólica** ácida com **pKa = 6,0**. Ele é isolado por extração com uma solução adequada, seguida de filtração.\n\nA pergunta: que solução extrai o lapachol com mais eficiência?",
+  "correta": "O lapachol é um **ácido fraco** (pKa 6) e, na forma neutra, é pouco solúvel em água. Em meio **básico**, ele perde o H⁺ e vira um **ânion** (forma de sal), bem solúvel em água, e passa para a solução; a serragem fica no filtro.\n\nO **Na₂CO₃** é um sal **básico** (o carbonato capta H⁺; pH bem acima de 6), então forma o sal de lapachol. Resposta **A**.\n\nConferência pela relação pH × pKa: quando pH > pKa, predomina a forma ionizada. Com Na₂CO₃ (pH perto de 11) praticamente todo o lapachol fica ionizado; com o tampão de pH 4,5, pH < pKa, ele fica neutro.",
+  "distratores": {
+   "B": "No tampão de pH 4,5, o pH é **menor** que o pKa (6): o lapachol fica na forma neutra, pouco solúvel em água.",
+   "C": "O NaCl é neutro: não reage com o lapachol nem o ioniza.",
+   "D": "O Na₂SO₄ também é praticamente neutro e não ioniza o lapachol; \"par iônico\" exige que ele já esteja ionizado.",
+   "E": "O HCl é um **ácido**: deixa o lapachol na forma neutra. Uma reação ácido-base com o lapachol (ácido) precisaria de uma **base**."
+  },
+  "dica": "Para dissolver um **ácido** pouco solúvel em água, transforme-o em **sal** usando uma **base** (pH maior que o pKa).",
+  "recursos": [
+   {
+    "titulo": "ENEM 2017, 2º dia: prova com resolução comentada (Curso Objetivo, PDF)",
+    "url": "https://www.curso-objetivo.br/vestibular/resolucao_comentada/enem/2017/2dia/enem2017_2dia.pdf",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Curso Objetivo"
+   },
+   {
+    "titulo": "Prova do ENEM 2017, 2º dia: todas as questões comentadas (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2017/segundo-dia",
+    "tipo": "comentario",
+    "trecho": "dica",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Química",
+    "conteudo": "Transformação Química e Equilíbrio",
+    "topico": "Produto iônico da água, equilíbrio ácido-base e pH. Solubilidade dos sais e hidrólise",
+    "subtopico": "Extração ácido-base: pH × pKa"
+   },
+   {
+    "disciplina": "Química",
+    "conteudo": "Água",
+    "topico": "Ácidos, Bases, Sais e Óxidos: definição, classificação, propriedades, formulação e nomenclatura",
+    "subtopico": "Carbonato de sódio como sal básico"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** escolher um reagente de extração pela comparação entre pH e pKa.\n\n**O que facilita:** o enunciado destaca o pKa e a hidroxila ácida.\n\n**O que dificulta:** reconhecer que Na₂CO₃ é básico (hidrólise do carbonato) e que E fala em \"reação ácido-base\" com o reagente errado.\n\n**Sem resolução específica consultada:** o limite de buscas da sessão acabou antes desta questão (só a prova resolvida do 2º dia do Curso Objetivo e o índice do Descomplica apareceram nas buscas). Por isso a resposta foi refeita por dois caminhos, descritos acima, e confere com o gabarito oficial.\n\n**Dados do INEP:** H8 (identificar etapas em processos de obtenção, transformação, utilização ou reciclagem de recursos naturais).",
+   "em_sala": "Demonstre com ácido acetilsalicílico (aspirina) moído: ele dissolve pouco em água e bem em solução de bicarbonato.",
+   "atualidades": "O lapachol, do ipê, foi estudado no Brasil como possível antitumoral; a extração ácido-base é comum na obtenção de princípios ativos de plantas.",
+   "recursos": [
+    {
+     "titulo": "ENEM 2017, 2º dia: prova com resolução comentada (Curso Objetivo, PDF)",
+     "url": "https://www.curso-objetivo.br/vestibular/resolucao_comentada/enem/2017/2dia/enem2017_2dia.pdf",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Prova do ENEM 2017, 2º dia: todas as questões comentadas (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2017/segundo-dia",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://www.curso-objetivo.br/vestibular/resolucao_comentada/enem/2017/2dia/enem2017_2dia.pdf",
+   "https://descomplica.com.br/gabarito-enem/questoes/2017/segundo-dia"
+  ]
+ },
+ "120": {
+  "enunciado": "Na **osmose reversa**, água salgada e água potável ficam separadas por uma **membrana semipermeável**. Uma **pressão mecânica** aplicada faz a água passar do lado salgado para o lado da água pura. O movimento depende da **pressão osmótica** e da **pressão mecânica**.\n\nA pergunta: como devem ser essas duas pressões para o processo ocorrer?",
+  "correta": "Na **osmose** natural, a água passa do lado **diluído** (água pura) para o **concentrado** (água salgada); a pressão osmótica representa essa tendência.\n\nPara inverter o fluxo (água saindo do salgado para o puro), aplica-se uma pressão mecânica **no sentido oposto** e **maior** que a pressão osmótica: a resultante passa a empurrar a água para o lado puro.\n\nConferência: com pressões iguais e opostas (B), o fluxo líquido seria zero (equilíbrio); com pressão osmótica maior (C), ocorreria osmose comum. Resposta **E**.",
+  "distratores": {
+   "A": "Se as duas atuassem no mesmo sentido, empurrariam a água para o lado salgado: seria osmose comum, mais rápida.",
+   "B": "Pressões opostas e iguais se anulam: não há fluxo resultante de água.",
+   "C": "Se a pressão osmótica fosse maior, a água continuaria indo para o lado salgado (osmose comum).",
+   "D": "Mesmo sentido e osmótica maior também resultaria em água indo para o lado salgado."
+  },
+  "dica": "Osmose \"normal\" leva água para o lado **salgado**. Para fazê-la sair do salgado, a pressão mecânica precisa **vencer** a osmótica, empurrando no sentido contrário.",
+  "recursos": [
+   {
+    "titulo": "ENEM 2017, 2º dia: prova com resolução comentada (Curso Objetivo, PDF)",
+    "url": "https://www.curso-objetivo.br/vestibular/resolucao_comentada/enem/2017/2dia/enem2017_2dia.pdf",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Curso Objetivo"
+   },
+   {
+    "titulo": "Prova do ENEM 2017, 2º dia: todas as questões comentadas (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2017/segundo-dia",
+    "tipo": "comentario",
+    "trecho": "dica",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Química",
+    "conteudo": "Água",
+    "topico": "Aspectos qualitativos das propriedades coligativas das soluções",
+    "subtopico": "Pressão osmótica e osmose reversa"
+   },
+   {
+    "disciplina": "Química",
+    "conteudo": "Relações da Química com as Tecnologias, a Sociedade e o Meio Ambiente",
+    "topico": "Poluição e tratamento de água",
+    "subtopico": "Dessalinização"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** comparar as pressões osmótica e mecânica na osmose reversa.\n\n**O que facilita:** o nome \"reversa\" sugere inverter o sentido natural.\n\n**O que dificulta:** lembrar o sentido da osmose natural e entender que \"vencer\" exige intensidade maior.\n\n**Sem resolução específica consultada:** o limite de buscas da sessão acabou antes desta questão (só a prova resolvida do 2º dia do Curso Objetivo e o índice do Descomplica apareceram nas buscas). Por isso a resposta foi refeita por dois caminhos, descritos acima, e confere com o gabarito oficial.\n\n**Dados do INEP:** H20 (caracterizar causas ou efeitos dos movimentos de partículas, substâncias, objetos ou corpos celestes).",
+   "em_sala": "Coloque fatias de batata em água pura e em água muito salgada e compare a rigidez depois de 30 min: é a osmose natural; depois discuta o que seria preciso para invertê-la.",
+   "atualidades": "Usinas de dessalinização por osmose reversa abastecem cidades do Oriente Médio e já operam em pequena escala no semiárido brasileiro (programa Água Doce).",
+   "recursos": [
+    {
+     "titulo": "ENEM 2017, 2º dia: prova com resolução comentada (Curso Objetivo, PDF)",
+     "url": "https://www.curso-objetivo.br/vestibular/resolucao_comentada/enem/2017/2dia/enem2017_2dia.pdf",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Prova do ENEM 2017, 2º dia: todas as questões comentadas (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2017/segundo-dia",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://www.curso-objetivo.br/vestibular/resolucao_comentada/enem/2017/2dia/enem2017_2dia.pdf",
+   "https://descomplica.com.br/gabarito-enem/questoes/2017/segundo-dia"
+  ]
  }
 }

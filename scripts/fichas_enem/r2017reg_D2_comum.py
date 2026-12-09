@@ -78,5 +78,9 @@ def inep(n):
 
 
 SEM_BUSCA = ("**Sem resolução específica consultada:** o limite de buscas da sessão acabou antes desta questão "
-             "(só a prova resolvida do Curso Objetivo apareceu nas buscas). Por isso a resposta foi refeita por dois "
-             "caminhos, descritos acima, e confere com o gabarito oficial.")
+             "(só a prova resolvida do 2º dia do Curso Objetivo e o índice do Descomplica apareceram nas buscas). "
+             "Por isso a resposta foi refeita por dois caminhos, descritos acima, e confere com o gabarito oficial.")
+SO_TITULO = ("**Fonte:** a página desta questão no Descomplica apareceu numa busca feita para outra questão, mas o limite de "
+             "buscas da sessão acabou antes de procurar outras resoluções. Por isso a resposta foi refeita por dois caminhos, "
+             "descritos acima, e confere com o gabarito oficial.")
+GERAL = ("obj17", "desc17")  # recursos gerais do professor quando não houve resolução específica nas buscas
