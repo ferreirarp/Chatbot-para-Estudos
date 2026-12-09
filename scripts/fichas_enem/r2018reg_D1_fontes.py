@@ -170,3 +170,34 @@ def sem_fonte(c1, c2, letra):
     return (f"\n\n**Fontes:** não encontramos resolução publicada desta questão nas buscas desta sessão. "
             f"Resolvemos por dois caminhos: (1) {c1}; (2) {c2}. "
             f"Os dois levam à letra {letra}, que é o gabarito oficial.")
+
+
+# --- acrescentadas no lote 4 (todas vistas nas buscas desta sessão) ---
+SLUG.update({
+    26: "no-contexto-das-aulas-de-educacao-fisica-escolar-os-valores-olimpicos-e-paralimpicos-podem-ser-iden/",
+    27: "no-titulo-proposto-para-esse-texto-de-divulgacao-cientifica-ao-dissociar-os-elementos-da-expressao/",
+    28: "nessa-campanha-principal-estrategia-para-convencer-o-leitor-fazer-reciclagem-no-lixo-e-util/",
+    29: "no-fotograma-de-man-ray-o-distanciamento-da-representacao-figurativa-que-se-refere-o-texto-l-ma/",
+    30: "nesse-poema-de-stela-patrocinio-singularidade-da-expressao-lirica-manifesta-se-na/",
+    31: "o-texto-indica-que-mudancas-na-praticas-corporais-especificamente-no-futebol/",
+    32: "o-grupo-o-teatro-magico-apresenta-composicoes-autorais-que-tem-referencias-esteticas-rock-pop/",
+    33: "os-generos-textuais-podem-ser-caracterizados-dentre-outros-fatores-por-seus-objetivos-esse-fragme/",
+    34: "duas-imagens-sao-producoes-que-tem-ceramica-como-materia-prima-obra-estrutura-vertical-dupl/",
+    35: "no-processo-de-elaboracao-poema-autora-confere-ao-eu-lirico-uma-identidade-que-aqui-representa/",
+    36: "o-sujeito-poetico-questiona-o-uso-vocabulo-enseada-porque/",
+    38: "num-texto-narrativo-sequencia-dos-fatores-contribui-para-o-progresso-tematica-no-fragmento-esse/",
+    41: "nesse-texto-busca-se-convencer-o-leitor-mudar-seu-comportamento-por-meio-da-associacao-de-verbos/",
+    42: "publicado-em-1979-o-texto-compartilha-com-outras-obras-da-literatura-brasileira-escritas-no-periodo/",
+    43: "no-contexto-apresentado-relacao-entre-pratica-futebol-e-mulheres-e-caracterizada-por-um/",
+})
+ASS.update({k: f"https://plataformaassaad.com.br/?p={v}" for k, v in {
+    26: 14558, 27: 14565, 28: 14581, 29: 14597, 30: 14630, 31: 13561, 32: 13564, 33: 13567,
+    34: 13570, 35: 13573, 43: 13754}.items()})
+AGATHA.update({
+    28: "linguagens/linguagem-nao-verbal/04-enem-2018-nessa-campanha-a-principal-estrategia-para-convencer-o-leitor-a-fazer-a-reciclagem-do-lixo.php",
+    30: "linguagens/poesia/07-enem-2018-nesse-poema-de-stela-do-patrocinio-a-singularidade-da-expressao-lirica-manifesta-se-na.php",
+    32: "artes/teatro/02-enem-2018-o-grupo-o-teatro-magico-apresenta-composicoes-autorais-que-tem-referencias-esteticas-do-rock-do-pop-e.php",
+    33: "linguagens/elementos-textuais/04-enem-2018-a-trajetoria-de-liesel-meminger-e-contada-por-uma-narradora-morbida-surpreendentemente-simpatica-ao.php",
+    34: "artes/arte-visual/02-enem-2018-as-duas-imagens-sao-producoes-que-tem-a-ceramica-como-materia-prima-a-obra-estrutura-vertical.php",
+    35: "linguagens/poesia/06-enem-2018-no-processo-de-elaboracao-do-poema-a-autora-confere-ao-eu-lirico-uma-identidade-que-aqui-representa-a.php",
+})
