@@ -43,11 +43,16 @@ ASSAAD = {
     35: "https://plataformaassaad.com.br/?p=24123",
     44: "https://plataformaassaad.com.br/?p=24169",
     45: "https://plataformaassaad.com.br/?p=24171",
+    47: "https://plataformaassaad.com.br/?p=24179",
     49: "https://plataformaassaad.com.br/?p=24183",
+    51: "https://plataformaassaad.com.br/?p=24319",
+    53: "https://plataformaassaad.com.br/?p=24323",
     54: "https://plataformaassaad.com.br/?p=24325",
     55: "https://plataformaassaad.com.br/?p=24327",
+    57: "https://plataformaassaad.com.br/?p=24331",
     58: "https://plataformaassaad.com.br/?p=24333",
     61: "https://plataformaassaad.com.br/?p=24576",
+    76: "https://plataformaassaad.com.br/?p=24671",
 }
 
 # Projeto Agatha ("enem 2016 3 aplicacao"), vistos em busca
