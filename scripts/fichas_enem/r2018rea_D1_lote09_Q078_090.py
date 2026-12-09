@@ -1,18 +1,29 @@
 #!/usr/bin/env python3
 """ENEM 2018, reaplicação/PPL, 1º dia (caderno 13, azul): fichas das questões 78 a 90 (Ciências Humanas).
 
-Q82 a Q90: o limite de buscas da rodada acabou antes destas questões; sem resolução publicada
-citável, cada uma foi resolvida por dois caminhos (regra 8) e isso está registrado na análise.
+Q82 a Q90: as resoluções publicadas (Plataforma Assaad; Projeto Agatha na Q82 e Q90) foram achadas numa
+rodada posterior; a conferência por dois caminhos (regra 8) continua registrada na resposta comentada.
 """
 from base import cl, mc, rec, recp, salvar
-from r2018rea_D1_comum import (EST, FIL, FILC, GEO, GEOC, HIS, HISC, NAT, ORG, PROVA, SOC, SOCC, inep, pa)
+from r2018rea_D1_comum import (EST, FIL, FILC, GEO, GEOC, HIS, HISC, NAT, ORG, PROVA, SOC, SOCC, ag, inep, pa)
 
 k78, u78 = pa("78", "greves e Justiça do Trabalho (1954-1964)")
 k79, u79 = pa("79", "Iris Murdoch e os dilemas morais")
 k80, u80 = pa("80", "hierarquia urbana (REGIC 2007)")
 k81, u81 = pa("81", "conselhos de saúde e gestão participativa")
+k82, u82 = pa("82", "trabalho doméstico e a PEC das Domésticas")
+a82, v82 = ag("82", "trabalho doméstico e herança escravista")
+k83, u83 = pa("83", "Nietzsche, a dor e a memória")
+k84, u84 = pa("84", "a terra contra a cidade")
+k85, u85 = pa("85", "doces nos engenhos e sociabilidade")
+k86, u86 = pa("86", "cachoeiras e erosão diferencial")
+k87, u87 = pa("87", "rotação de culturas e fixação de nitrogênio")
+k88, u88 = pa("88", "Amazônia e avanço do agronegócio")
+k89, u89 = pa("89", "metas de redução de emissões (PNMC)")
+k90, u90 = pa("90", "Hume e a origem das ideias")
+a90, v90 = ag("90", "Hume e a origem das ideias")
 IND = "assaad18r_indice"
-R8 = "\n\n**Conferência (sem resolução publicada citável):** "
+R8 = "\n\n**Conferência (além da resolução publicada que está nos recursos):** "
 
 F = {
     "78": mc(
@@ -87,14 +98,14 @@ F = {
          "D": "A lei não enfraqueceu sindicatos.",
          "E": "A informalidade continua alta no trabalho doméstico; não foi erradicada."},
         "Que lei recente mudou a situação das empregadas domésticas no Brasil? O que ela garantiu?",
-        [rec(IND, "analise", "Plataforma Assaad (índice)")],
+        [rec(k82, "correta", "Plataforma Assaad"), rec(a82, "analise", "Projeto Agatha")],
         [cl(SOC, SOCC, "Trabalho e sociedade", "Trabalho doméstico e a PEC das Domésticas"),
          cl(SOC, SOCC, "Relações étnico-raciais", "Herança escravista e desvalorização do trabalho doméstico")],
         "**Objetivo:** relacionar a desvalorização do trabalho doméstico à legislação que ampliou direitos.\n\n**O que facilita:** a lei teve grande repercussão.\n\n**O que dificulta:** C atrai, porque a categoria é majoritariamente feminina.\n\n" + inep("H25", "fácil", 588),
         "Peça aos alunos que entrevistem uma trabalhadora doméstica (ou familiar) sobre o que mudou com a lei de 2015.",
         "Apesar da lei, a informalidade e casos de trabalho doméstico análogo à escravidão continuam sendo denunciados no Brasil.",
-        recp(IND),
-        ()),
+        recp(k82, a82, IND),
+        (u82, v82,)),
     "83": mc(
         "Trecho de **Nietzsche** (*Genealogia da moral*): \"Jamais deixou de haver sangue, martírio e sacrifício, **quando o homem sentiu a necessidade de criar em si uma memória**; os mais horrendos sacrifícios (...), os mais cruéis rituais, tudo isto tem origem naquele instinto que **divisou na dor o mais poderoso auxiliar da memória**\".\n\nA pergunta: o fragmento reflete sobre um mecanismo que distingue homens de animais, marcado pelo quê?",
         "Para Nietzsche, o animal vive no instante e esquece; o homem precisou criar uma **memória** (para lembrar promessas, dívidas, regras), e a dor foi o meio de gravá-la. Ter memória é ter passado e futuro, saber de si ao longo do tempo: é a **consciência da existência**, que separa o homem do animal. Resposta **E**." + R8 + "a questão foi resolvida de dois modos: (1) pelo texto, em que a \"necessidade de criar em si uma memória\" é o traço humano descrito, e memória implica consciência de si no tempo; (2) por eliminação: A (racionalidade científica) e B (determinismo biológico) não aparecem e contrariam a ênfase de Nietzsche na cultura; C e D não se relacionam com a memória. Os dois caminhos levam a E, que coincide com o gabarito oficial.",
@@ -103,14 +114,14 @@ F = {
          "C": "Não há referência à destruição da natureza.",
          "D": "Dominar a contingência não é o tema; o tema é a formação da memória."},
         "O que o homem criou \"em si\" segundo o trecho? O que ter memória permite que o animal não tem?",
-        [rec(IND, "analise", "Plataforma Assaad (índice)")],
+        [rec(k83, "correta", "Plataforma Assaad")],
         [cl(FIL, FILC, "Filosofia contemporânea", "Nietzsche: dor, memória e formação do humano"),
          cl(FIL, FILC, "Ética e moral", "Genealogia da moral: origem cruel das normas")],
         "**Objetivo:** interpretar um trecho de Nietzsche sobre a distinção entre homem e animal.\n\n**O que facilita:** a palavra \"memória\".\n\n**O que dificulta:** a alternativa correta exige ligar memória à consciência de si; D atrai por soar filosófica.\n\n" + inep("H2", "mediana", 666),
         "Discuta com a turma: por que lembramos com mais força o que nos causou dor? Relacione com castigos e rituais de passagem.",
         "Pesquisas em neurociência mostram que emoções fortes, inclusive o medo e a dor, reforçam a formação de memórias.",
-        recp(IND),
-        ()),
+        recp(k83, IND),
+        (u83,)),
     "84": mc(
         "Trecho de **Monteiro Lobato**: \"Quer um conselho? Vá conhecer alguma coisa da terra e deixe os homens em paz... **Os homens mudam, a terra é inalterável.** Vá por aí dentro, embrenhe-se pelo interior (...). Aqui na capital só encontrará casas mais altas, ruas mais cheias e coisas parecidas ao que existe em todas as cidades modernas. Mas **ao contato com a terra você sentirá o que não pode sentir nas avenidas asfaltadas**\".\n\nA pergunta: em que ideia se fundamenta a percepção dual sobre cidade e campo?",
         "O texto opõe a cidade (repetitiva, \"igual a todas as modernas\") à terra, ao interior, que traz uma experiência que o asfalto não dá. O narrador **valoriza a natureza** e o contato com ela. Resposta **C**." + R8 + "a questão foi resolvida de dois modos: (1) pelo texto, que elogia \"a terra\" e o \"interior\" contra as \"avenidas asfaltadas\"; (2) por eliminação: A, B e D exaltariam a cidade moderna, que o texto desvaloriza, e E não aparece. Os dois caminhos levam a C, que coincide com o gabarito oficial.",
@@ -119,14 +130,14 @@ F = {
          "D": "Não há argumento econômico.",
          "E": "A democratização do espaço não é tema."},
         "Qual dos dois espaços o narrador recomenda? Por quê?",
-        [rec(IND, "analise", "Plataforma Assaad (índice)")],
+        [rec(k84, "correta", "Plataforma Assaad")],
         [cl(GEO, NAT, "Relação homem-natureza, a apropriação dos recursos naturais pelas sociedades ao longo do tempo", "Lobato: oposição cidade-campo e valorização da natureza"),
          cl(GEO, GEOC, "Conceitos geográficos (espaço, lugar, território, paisagem, região)", "Paisagem urbana e paisagem rural")],
         "**Objetivo:** identificar a visão sobre campo e cidade num texto literário.\n\n**O que facilita:** o contraste é explícito.\n\n**O que dificulta:** quase nada.\n\n" + inep("H26", "facílima", 515),
         "Peça aos alunos que escrevam um parágrafo defendendo a cidade e outro defendendo o campo, e comparem os argumentos.",
         "O ecoturismo e a busca por \"vida no campo\" cresceram, e o tema aparece em debates sobre qualidade de vida urbana.",
-        recp(IND),
-        ()),
+        recp(k84, IND),
+        (u84,)),
     "85": mc(
         "Trecho de **Gilberto Freyre** (*Nordeste*): os senhores de engenho eram \"gulosos de doce\"; houve engenho chamado \"Guloso\"; Manuel Tomé de Jesus vivia **a encomendar doces às doceiras** de Santo Antão e **a receber presentes de doces de seus compadres**; os bolos feitos em casa pelas negras não davam para o gasto; e, como **estava sempre hospedando frades e padres**, conservava em casa uma opulência de doces finos.\n\nA pergunta: o texto se relaciona a que prática do Nordeste oitocentista?",
         "Os doces eram feitos à mão (doceiras, cozinheiras) e circulavam como **presentes entre compadres** e como forma de **receber hóspedes**. Ou seja, a produção artesanal de iguarias servia para manter relações sociais: **criação artesanal de iguarias para assegurar as redes de sociabilidade**. Resposta **D**." + R8 + "a questão foi resolvida de dois modos: (1) pelas pistas do texto, presentes de compadres e hospedagem de frades, que mostram os doces como meio de relação social; (2) por eliminação: A (datas religiosas) não aparece, B exagera ao ligar os doces à manutenção do domínio, C e E tratam de comércio e circulação que o texto não descreve. Os dois caminhos levam a D, que coincide com o gabarito oficial.",
@@ -135,14 +146,14 @@ F = {
          "C": "Não há trocas com a metrópole.",
          "E": "Não há venda ambulante de quitutes no trecho."},
         "Para que serviam os doces na casa do senhor? Repare em \"compadres\" e \"hospedando\".",
-        [rec(IND, "analise", "Plataforma Assaad (índice)")],
+        [rec(k85, "correta", "Plataforma Assaad")],
         [cl(HIS, HISC, "Brasil Império", "Freyre: açúcar, doces e sociabilidade nos engenhos"),
          cl(HIS, "Diversidade cultural, conflitos e vida em sociedade", "Cultura Material e imaterial", "Doçaria nordestina como patrimônio cultural")],
         "**Objetivo:** relacionar uma prática cultural às relações sociais da elite açucareira.\n\n**O que facilita:** as palavras \"compadres\" e \"hospedando\".\n\n**O que dificulta:** B atrai quem associa engenho apenas à escravidão; a resposta exige abstrair \"redes de sociabilidade\". Por isso é difícil.\n\n" + inep("H5", "difícil", 709),
         "Peça aos alunos que pesquisem doces tradicionais do Nordeste (cocada, alfenim, bolo de rolo) e sua relação com o açúcar.",
         "O bolo de rolo é patrimônio cultural imaterial de Pernambuco, e a doçaria tradicional é valorizada como herança do ciclo do açúcar.",
-        recp(IND),
-        ()),
+        recp(k85, IND),
+        (u85,)),
     "86": mc(
         "Ilustração de V. Leinz (*Geologia geral*): um rio corre sobre uma **camada de rocha mais resistente** (no alto) e cai em cachoeira sobre uma **camada de rocha mais frágil** logo abaixo, onde a água escavou um buraco; abaixo de tudo, outra camada de rocha.\n\nA pergunta: qual a causa da formação do curso-d'água encachoeirado?",
         "A camada de baixo, menos resistente, é desgastada mais depressa pela água do que a de cima; forma-se um degrau, e o rio despenca. A cachoeira resulta da **diferente resistência à erosão oferecida pelas rochas** (erosão diferencial). Resposta **E**." + R8 + "a questão foi resolvida de dois modos: (1) pela imagem, que mostra camadas de rochas diferentes no ponto do degrau; (2) pelo conceito de erosão diferencial: os outros processos citados (deposição, redemoinho, carga sólida, caldeirões) são consequências ou detalhes do escoamento, não a causa do desnível. Os dois caminhos levam a E, que coincide com o gabarito oficial.",
@@ -151,14 +162,14 @@ F = {
          "C": "A carga transportada influencia a erosão, mas não explica o degrau.",
          "D": "Os caldeirões (marmitas) são escavados pela queda d'água já existente; aprofundam, mas não originam a cachoeira."},
         "Observe as camadas de rocha na imagem: são iguais? Qual se desgasta mais rápido?",
-        [rec(IND, "analise", "Plataforma Assaad (índice)")],
+        [rec(k86, "correta", "Plataforma Assaad")],
         [cl(GEO, NAT, "Estrutura interna da terra", "Erosão diferencial e formação de cachoeiras"),
          cl(GEO, NAT, "Relação homem-natureza, a apropriação dos recursos naturais pelas sociedades ao longo do tempo", "Modelado do relevo pelos rios")],
         "**Objetivo:** explicar a formação de uma cachoeira pela erosão diferencial.\n\n**O que facilita:** a imagem mostra camadas diferentes.\n\n**O que dificulta:** D descreve um processo real visível na imagem (o buraco na base), o que atrai o aluno.\n\n" + inep("H6", "fácil", 592),
         "Faça um experimento com camadas de areia e argila numa bandeja inclinada e água corrente para observar a erosão diferencial.",
         "Cachoeiras como as do Iguaçu e da Chapada dos Veadeiros atraem turismo e estudos geológicos sobre a evolução do relevo.",
-        recp(IND),
-        ()),
+        recp(k86, IND),
+        (u86,)),
     "87": mc(
         "Texto sobre **rotação de culturas**: alterna-se uma cultura de **leguminosa** (amendoim, feijão) com uma de não leguminosa (cana, milho); na safra planta-se a não leguminosa e na entressafra a leguminosa, deixando os restos das leguminosas na área onde se plantará outra cultura.\n\nA pergunta: que modo de uso da terra esse manejo proporciona?",
         "As leguminosas têm nas raízes bactérias (do gênero *Rhizobium*) que **fixam o nitrogênio do ar** e o deixam no solo. Ao alternar culturas e deixar os restos das leguminosas, o solo é adubado naturalmente. O manejo proporciona a **fixação do nitrogênio pelas raízes dos vegetais**. Resposta **C**." + R8 + "a questão foi resolvida de dois modos: (1) pelo conhecimento biológico de que leguminosas fixam nitrogênio por simbiose com bactérias; (2) por eliminação: A, B, D e E descrevem degradação do solo, o oposto do objetivo da rotação. Os dois caminhos levam a C, que coincide com o gabarito oficial.",
@@ -167,14 +178,14 @@ F = {
          "D": "A cobertura vegetal contínua **reduz** a erosão.",
          "E": "Salinização é ligada à irrigação mal manejada, não mencionada no texto."},
         "Por que o texto insiste em **leguminosas**? Que nutriente elas deixam no solo?",
-        [rec(IND, "analise", "Plataforma Assaad (índice)")],
+        [rec(k87, "correta", "Plataforma Assaad")],
         [cl(GEO, EST, "Produção e transformação dos espaços agrários", "Rotação de culturas e conservação do solo"),
          cl(GEO, NAT, "Origem e evolução do conceito de sustentabilidade", "Fixação biológica de nitrogênio na agricultura")],
         "**Objetivo:** reconhecer o benefício da rotação de culturas.\n\n**O que facilita:** os distratores descrevem problemas do solo.\n\n**O que dificulta:** exige saber que leguminosas fixam nitrogênio (conteúdo de Biologia).\n\n" + inep("H28", "mediana", 624),
         "Arranque com cuidado um pé de feijão e mostre aos alunos os nódulos nas raízes, onde ficam as bactérias fixadoras.",
         "A Embrapa desenvolveu inoculantes com bactérias fixadoras de nitrogênio para a soja, reduzindo o uso de adubos químicos importados.",
-        recp(IND),
-        ()),
+        recp(k87, IND),
+        (u87,)),
     "88": mc(
         "Texto de Manfred Nitsch: ao longo de 500 anos, as fronteiras do Brasil se expandiram do litoral para o interior; a **Amazônia** foi a última fronteira a ser conquistada e submetida aos ditames da **agricultura, pecuária, lavoura e silvicultura**; sua incorporação recente à **exploração capitalista** tem resultado na destruição do patrimônio natural.\n\nA pergunta: a que se deve a destruição?",
         "Os ditames citados (agricultura, pecuária, silvicultura, exploração capitalista) são o **agronegócio**: soja e gado avançam sobre a floresta pelo \"arco do desmatamento\". Resposta **D**." + R8 + "a questão foi resolvida de dois modos: (1) pelo texto, que lista atividades agropecuárias como forças da ocupação; (2) por eliminação: ribeirinhos (A) vivem da floresta, patentes (B) não desmatam, hidrovias (C) e turismo (E) não são citados como causa. Os dois caminhos levam a D, que coincide com o gabarito oficial.",
@@ -183,14 +194,14 @@ F = {
          "C": "O texto não fala de hidrovias.",
          "E": "O turismo não é citado e tem impacto pequeno."},
         "Leia a lista do texto: \"agricultura, pecuária, lavoura e silvicultura\". Que setor econômico reúne isso em grande escala?",
-        [rec(IND, "analise", "Plataforma Assaad (índice)")],
+        [rec(k88, "correta", "Plataforma Assaad")],
         [cl(GEO, NAT, "As questões ambientais contemporâneas", "Desmatamento da Amazônia e avanço do agronegócio"),
          cl(GEO, EST, "Produção e transformação dos espaços agrários", "Fronteira agrícola na Amazônia")],
         "**Objetivo:** relacionar a expansão da fronteira agrícola ao desmatamento.\n\n**O que facilita:** o texto lista as atividades.\n\n**O que dificulta:** quase nada.\n\n" + inep("H29", "fácil", 543),
         "Mostre mapas do PRODES/INPE com o \"arco do desmatamento\" e relacione com a expansão da soja e do gado.",
         "O desmatamento na Amazônia caiu nos últimos anos, mas pressões do agronegócio e do garimpo ilegal continuam.",
-        recp(IND),
-        ()),
+        recp(k88, IND),
+        (u88,)),
     "89": mc(
         "Texto sobre o **Decreto 7.390/2010**, que regulamenta a Política Nacional sobre Mudança do Clima: projeta as emissões nacionais de **gases de efeito estufa** em 2020 e define o compromisso voluntário do Brasil de **reduzir entre 38,6% e 38,9%** as emissões projetadas.\n\nA pergunta: o cumprimento da meta está condicionado a quê?",
         "Reduzir emissões de gases de efeito estufa exige trocar fontes que emitem carbono (petróleo, carvão) por fontes limpas e renováveis (solar, eólica, biomassa) e reduzir o desmatamento. Entre as alternativas, a que leva à meta é **investir em energias sustentáveis**. Resposta **D**." + R8 + "a questão foi resolvida de dois modos: (1) pela relação causal (menos emissão exige energia de baixo carbono); (2) por eliminação: B e C aumentariam emissões (combustíveis fósseis), A retiraria uma fonte de baixa emissão de carbono, e E não reduz emissões de forma direta. Os dois caminhos levam a D, que coincide com o gabarito oficial.",
@@ -199,14 +210,14 @@ F = {
          "C": "Gás de xisto é combustível fóssil; também emite gases de efeito estufa.",
          "E": "Encarecer carros não é estratégia prevista e não garante a redução."},
         "Gases de efeito estufa vêm sobretudo da queima de combustíveis fósseis. Que alternativa troca essa fonte?",
-        [rec(IND, "analise", "Plataforma Assaad (índice)")],
+        [rec(k89, "correta", "Plataforma Assaad")],
         [cl(GEO, NAT, "As questões ambientais contemporâneas", "Política Nacional sobre Mudança do Clima e metas de emissão"),
          cl(GEO, GEOC, "Fontes de energia e matriz energética", "Energias renováveis e redução de emissões")],
         "**Objetivo:** relacionar metas de redução de emissões à matriz energética.\n\n**O que facilita:** a ideia de \"energia sustentável\" é conhecida.\n\n**O que dificulta:** A pode atrair quem associa \"nuclear\" a poluição.\n\n" + inep("H30", "facílima", 496),
         "Peça aos alunos que pesquisem a matriz elétrica brasileira e comparem com a de outros países.",
         "O Brasil assumiu novas metas no Acordo de Paris e sediou a COP30, em Belém, em 2025.",
-        recp(IND),
-        ()),
+        recp(k89, IND),
+        (u89,)),
     "90": mc(
         "Trecho de **David Hume** (*Investigação sobre o entendimento humano*): \"Quando analisamos nossos pensamentos ou ideias, por mais complexos e sublimes que sejam, sempre descobrimos que se resolvem em **ideias simples que são cópias de uma sensação ou sentimento anterior**\"; mesmo as ideias mais afastadas dessa origem, examinadas com atenção, **derivam dela**.\n\nA pergunta: onde o conhecimento tem sua gênese?",
         "Hume é **empirista**: toda ideia é cópia de uma impressão (sensação) anterior; nada está na mente sem ter passado antes pelos sentidos. O conhecimento nasce da **percepção dos sentidos**. Resposta **D**." + R8 + "a questão foi resolvida de dois modos: (1) pelo texto, que diz que toda ideia é \"cópia de uma sensação\"; (2) pela história da filosofia: Hume é empirista, e as alternativas A, B e E são teses racionalistas ou transcendentais que ele rejeita, enquanto C põe a origem no intelecto. Os dois caminhos levam a D, que coincide com o gabarito oficial.",
@@ -215,14 +226,14 @@ F = {
          "C": "O intelecto combina ideias, mas a origem está nas sensações.",
          "E": "A realidade transcendental não é origem do conhecimento para Hume."},
         "\"Cópias de uma sensação\": de onde vêm as sensações?",
-        [rec(IND, "analise", "Plataforma Assaad (índice)")],
+        [rec(k90, "correta", "Plataforma Assaad"), rec(a90, "analise", "Projeto Agatha")],
         [cl(FIL, FILC, "Teoria do conhecimento", "Hume: empirismo e origem das ideias"),
          cl(FIL, FILC, "Filosofia moderna", "Empirismo britânico contra o racionalismo")],
         "**Objetivo:** identificar a tese empirista de Hume.\n\n**O que facilita:** o texto fala em \"sensação\".\n\n**O que dificulta:** C atrai porque as ideias complexas parecem obra do intelecto.\n\n" + inep("H2", "mediana", 668),
         "Peça aos alunos que tentem imaginar uma cor que nunca viram e discutam o desafio à luz de Hume.",
         "Debates sobre como a inteligência artificial \"aprende\" a partir de dados retomam a velha discussão entre empirismo e racionalismo.",
-        recp(IND),
-        ()),
+        recp(k90, a90, IND),
+        (u90, v90,)),
 }
 
 salvar(PROVA, F)

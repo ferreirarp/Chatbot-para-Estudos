@@ -72,6 +72,10 @@ ASSAAD = {
     "76": "questao-76-caderno-azul-do-enem-ppl-2018/",
     "78": "questao-78-caderno-azul-do-enem-ppl-2018/", "79": "?p=23141",
     "80": "questao-80-caderno-azul-do-enem-ppl-2018/", "81": "?p=23145",
+    # rodada de links: nestas, o título do resultado era genérico ("15% off..."), mas o resumo da
+    # busca identificava a questão (número, caderno azul, ENEM PPL 2018 e tema do texto)
+    "75": "?p=23091", "82": "?p=23147", "83": "?p=23154", "84": "?p=23153", "85": "?p=23152",
+    "86": "?p=23151", "87": "?p=23150", "88": "?p=23149", "89": "?p=23148", "90": "?p=23146",
 }
 
 # Resoluções do Projeto Agatha (URLs vistas em resultados de busca desta sessão, título com "enem ppl 2018")
@@ -87,6 +91,8 @@ AGATHA = {
     "68": "sociologia/democracia-e-estado/05-enem-ppl-2018-os-niveis-de-desigualdade-construidos-historicamente-nao-se-referem-apenas-a-uma-questao-de.php",
     "73": "historia/contemporanea-1/15-enem-ppl-2018-a-partir-da-segunda-metade-do-seculo-xviii-com-a-primeira-revolucao-industrial-e-o.php",
     "77": "sociologia/democracia-e-estado/06-enem-ppl-2018-a-elaboracao-da-lei-n-11-340-06-lei-maria-da-penha-partiu-em-grande-medida-de-uma.php",
+    "82": "sociologia/trabalho-1/03-enem-ppl-2018-num-pais-que-conviveu-com-o-trabalho-escravo-durante-quatro-seculos-o-trabalho-domestico-e.php",
+    "90": "filosofia/moderna-1/08-enem-ppl-2018-quando-analisamos-nossos-pensamentos-ou-ideias-por-mais-complexos-e-sublimes-que.php",
 }
 
 

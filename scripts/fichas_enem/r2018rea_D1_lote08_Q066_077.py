@@ -14,6 +14,7 @@ k72, u72 = pa("72", "o novo rural e o setor de serviços")
 k73, u73 = pa("73", "Revolução Industrial: burguesia e proletariado")
 a73, v73 = ag("73", "Revolução Industrial e participação política")
 k74, u74 = pa("74", "Gilberto Gil, Queremos saber")
+k75, u75 = pa("75", "Melman, a toxicomania e o consumo")
 k76, u76 = pa("76", "otakus e tribalismo das culturas juvenis")
 a77, v77 = ag("77", "a Lei Maria da Penha")
 IND = "assaad18r_indice"
@@ -165,20 +166,20 @@ F = {
         (u74,)),
     "75": mc(
         "Trecho de Charles Melman: \"De certo modo o **toxicômano diz a verdade sobre nossa condição social atual**, quer dizer, temos a tendência de tornarmo-nos todos **adictos em relação a determinados objetos, cuja presença se tornou para nós indispensável**. (...) fundamentalmente **somos viciados como ele**\".\n\nA pergunta: em que argumento se sustenta a analogia entre o vício individual e as práticas de consumo?",
-        "O autor compara o dependente químico a todos nós, que nos tornamos dependentes de **objetos** que parecem indispensáveis. Entre as alternativas, a que descreve essa relação com objetos de consumo é a **dependência das novas tecnologias** (celulares, aparelhos, redes). Resposta **C**.\n\n*Conferência:* sem resolução publicada citável, a questão foi resolvida de dois modos: (1) por eliminação, pois A, B, D e E não falam de dependência de objetos; (2) pelo núcleo da analogia, \"objetos cuja presença se tornou indispensável\", que é a definição de dependência aplicada ao consumo de aparelhos. Os dois caminhos levam a C, que coincide com o gabarito oficial.",
+        "O autor compara o dependente químico a todos nós, que nos tornamos dependentes de **objetos** que parecem indispensáveis. Entre as alternativas, a que descreve essa relação com objetos de consumo é a **dependência das novas tecnologias** (celulares, aparelhos, redes). Resposta **C**.\n\n*Conferência:* além da resolução publicada que está nos recursos, a questão foi resolvida de dois modos: (1) por eliminação, pois A, B, D e E não falam de dependência de objetos; (2) pelo núcleo da analogia, \"objetos cuja presença se tornou indispensável\", que é a definição de dependência aplicada ao consumo de aparelhos. Os dois caminhos levam a C, que coincide com o gabarito oficial.",
         {"A": "Exposição da vida privada não é o argumento; o texto fala de dependência.",
          "B": "O autor não fala em reinventar valores; diz que as referências morais perdem força diante do vício.",
          "D": "A analogia não é sobre doenças mentais em geral, mas sobre o vínculo de dependência com objetos.",
          "E": "O texto não fala de substâncias banalizadas; fala de **objetos** de consumo."},
         "Que \"objetos\" se tornaram indispensáveis no dia a dia? A analogia é com eles.",
-        [rec(IND, "analise", "Plataforma Assaad (índice)")],
+        [rec(k75, "correta", "Plataforma Assaad")],
         [cl(SOC, SOCC, "Ciência, tecnologia e sociedade", "Dependência de objetos tecnológicos e sociedade de consumo"),
          cl(SOC, SOCC, "Indústria cultural e meios de comunicação", "Analogia entre toxicomania e consumo")],
         "**Objetivo:** compreender uma analogia argumentativa.\n\n**O que facilita:** a palavra \"objetos\" e a ideia de \"indispensável\".\n\n**O que dificulta:** D e E pegam o campo semântico do vício (doença, droga) e desviam do argumento.\n\n" + inep("H20", "facílima", 499),
         "Proponha um desafio: um dia sem celular. Depois, discuta com a turma o que sentiram.",
         "A Organização Mundial da Saúde reconhece o transtorno de jogo eletrônico, e escolas e governos discutem limites ao uso de celulares por crianças.",
-        recp(IND),
-        ()),
+        recp(k75, IND),
+        (u75,)),
     "76": mc(
         "Texto sobre os **otakus** (jovens fãs da cultura pop japonesa) brasileiros: apesar da distância do Japão, eles **se vinculam socialmente em eventos** e pela circulação intensa de mangás, animes, games, fanzines e j-music; o consumo mundial dessa cultura mostra como sua percepção se transforma nos olhares de consumidores estrangeiros.\n\nA pergunta: considerando mídia e formação de identidades, que noção explica esse fenômeno?",
         "Os otakus formam um **grupo de identidade** jovem, com gostos, códigos e encontros próprios, ligado por produtos midiáticos globais. É o que a sociologia (Michel Maffesoli) chama de **tribalismo das culturas juvenis**: jovens se agrupam por afinidades de consumo e estilo. Resposta **A**.",

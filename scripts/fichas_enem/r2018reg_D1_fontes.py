@@ -165,9 +165,20 @@ def inep(k):
     return "\n\n**Dados do INEP:** " + "; ".join(partes) + "." if partes else ""
 
 
-def sem_fonte(c1, c2, letra):
-    """Nota da análise para questão sem resolução publicada achada (regra 8: dois caminhos)."""
-    return (f"\n\n**Fontes:** não encontramos resolução publicada desta questão nas buscas desta sessão. "
+def sem_fonte(c1, c2, letra, k=None):
+    """Nota da análise com a conferência por dois caminhos (regra 8).
+
+    Sem k: a primeira frase diz que não houve resolução publicada. Com k (questão cuja
+    resolução foi achada numa rodada posterior): a primeira frase aponta as resoluções
+    publicadas que estão nos recursos; o resto da nota fica igual.
+    """
+    if k is not None and tem_fonte(k):
+        # sites com resolução desta questão, na mesma ordem em que aparecem nos recursos
+        sites = [n for n, d in (("Descomplica", SLUG), ("Projeto Agatha Edu", AGATHA), ("Plataforma Assaad", ASS)) if k in d]
+        abre = f"\n\n**Fontes:** há resolução publicada desta questão ({', '.join(sites)}; links nos recursos). "
+    else:
+        abre = "\n\n**Fontes:** não encontramos resolução publicada desta questão nas buscas desta sessão. "
+    return (abre +
             f"Resolvemos por dois caminhos: (1) {c1}; (2) {c2}. "
             f"Os dois levam à letra {letra}, que é o gabarito oficial.")
 
@@ -278,4 +289,31 @@ AGATHA.update({
     33: "linguagens/elementos-textuais/04-enem-2018-a-trajetoria-de-liesel-meminger-e-contada-por-uma-narradora-morbida-surpreendentemente-simpatica-ao.php",
     34: "artes/arte-visual/02-enem-2018-as-duas-imagens-sao-producoes-que-tem-a-ceramica-como-materia-prima-a-obra-estrutura-vertical.php",
     35: "linguagens/poesia/06-enem-2018-no-processo-de-elaboracao-do-poema-a-autora-confere-ao-eu-lirico-uma-identidade-que-aqui-representa-a.php",
+})
+
+# --- acrescentadas na rodada de links (Q76-Q90; todas vistas nos resultados de busca desta rodada) ---
+SLUG.update({
+    76: "no-inicio-da-primeira-republica-legislacao-penal-vigente-evidenciava-se/",
+    77: "qual-tipo-climatico-favorece-o-processo-de-alteracao-solo-descrito-no-texto/",
+    78: "um-dos-fatores-que-contribuiram-para-efetivacao-da-medida-mencionada-no-texto-foi/",
+    79: "remanescente-periodo-helenistico-maxima-apresentada-valoriza-seguinte-virtude/",
+    80: "em-uma-leitura-que-extrapola-esfera-economica-o-autor-associa-acirramento-da-pobreza/",
+    81: "ressignificacao-contemporanea-da-ideia-de-fronteira-compreende/",
+    82: "de-acordo-com-informacoes-apresentadas-seca-de-2014-no-sudeste-teve-como-causa-natural/",
+    83: "questao-da-eternidade-tal-como-abordada-pelo-autor-e-um-exemplo-da-reflexao-filosofica-sobre/",
+    84: "erico-verissimo-tematiza-em-obra-ficcional-o-seguinte-aspecto-caracteristico-da-vida-politica/",
+    85: "decisao-califa-al-mansur-754-775-de-construir-bagda-nesse-local-orientou-se-pela/",
+    86: "que-tipo-de-intervencao-poder-publico-no-espaco-rural-e-capaz-de-reduzir-marginalizacao/",
+    87: "o-anuncio-publicitario-da-decada-de-1940-reforca-os-seguintes-estereotipos-atribuidos-historicamente/",
+    88: "considerando-diferencas-entre-extrativismo-vegetal-e-silvicultura/",
+    89: "no-contexto-da-producao-cientifica-necessidade-de-reconstrucao-desse-modelo-conforme-exposto-no/",
+    90: "metaforas-utilizadas-no-texto-referem-se-uma-concepcao-de-democracia-fundamentada-noa/",
+})
+ASS.update({k: f"https://plataformaassaad.com.br/?p={v}" for k, v in {
+    76: 13703, 77: 13837, 79: 13842, 80: 13846, 81: 13849, 82: 13852, 83: 13856, 85: 14137,
+    86: 14140, 87: 14156, 88: 14483, 89: 14487, 90: 14489}.items()})
+AGATHA.update({
+    81: "filosofia/contemporanea/06-enem-2018-a-ressignificacao-contemporanea-da-ideia-de-fronteira-compreende-a.php",
+    83: "filosofia/medieval/04-enem-2018-nao-e-verdade-que-estao-ainda-cheios-de-velhice-espiritual-aqueles-que-nos-dizem-que-fazia-deus-antes.php",
+    90: "sociologia/democracia-e-estado/04-enem-2018-um-dos-teoricos-da-democracia-moderna-hans-kelsen-considera-elemento-essencial-da-democracia-real.php",
 })
