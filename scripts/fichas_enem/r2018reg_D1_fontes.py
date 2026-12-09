@@ -34,7 +34,6 @@ SLUG = {
     12: "por-ser-multipla-e-apresentar-peculiaridades-de-acordo-com-intencao-emissor-linguagem-aprese/",
     13: "o-segundo-texto-que-propoe-uma-reflexao-sobre-o-primeiro-acerca-impacto-de-mudancas-no-estilo-de/",
     14: "quanto-materializacao-da-linguagem-apresentacao-de-dados-relativos-violencia-contra-mulher/",
-    15: "o-processo-de-construcao-texto-formata-uma-mensagem-por-ele-dimensionada-uma-vez-que/",
     16: "na-apresentacao-da-paisagem-e-da-personagem-o-narrador-estabelece-uma-correlacao-de-sentidos-em-que/",
     17: "nesse-fragmento-fim-de-atrair-atencao-leitor-e-de-estabelecer-um-fio-condutor-de-sentido-o/",
     18: "entre-estrategias-argumentativas-utilizadas-para-sustentar-tese-apresentada-nesse-fragmento-de/",
@@ -78,7 +77,11 @@ AGATHA = {
 # resoluções vistas na busca que, segundo o trecho exibido, apontam letra diferente do gabarito oficial
 # (entram só em fontes_consultadas, nunca em recursos)
 DIVERGENTES = {
-    15: AG + "linguagens/poesia/04-enem-2018-o-processo-de-construcao-do-texto-formata-uma-mensagem-por-ele-dimensionada-uma-vez-que.php",
+    15: [DESC + "o-processo-de-construcao-texto-formata-uma-mensagem-por-ele-dimensionada-uma-vez-que/"],
+}
+# resoluções vistas na busca cuja letra não pudemos conferir (só em fontes_consultadas)
+SO_FONTE = {
+    15: [AG + "linguagens/poesia/04-enem-2018-o-processo-de-construcao-do-texto-formata-uma-mensagem-por-ele-dimensionada-uma-vez-que.php"],
 }
 
 
@@ -110,8 +113,7 @@ def fontes(k):
         us.append(ASS[k])
     if k in AGATHA:
         us.append(AG + AGATHA[k])
-    if k in DIVERGENTES:
-        us.append(DIVERGENTES[k])
+    us += DIVERGENTES.get(k, []) + SO_FONTE.get(k, [])
     return tuple(us)
 
 
