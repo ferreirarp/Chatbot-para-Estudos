@@ -65,6 +65,8 @@ ASSAAD = {
     "41": "?p=22812", "42": "?p=22811", "43": "?p=22810", "44": "?p=22809", "45": "?p=22808",
     "46": "?p=22807", "47": "?p=22806", "48": "?p=22805", "49": "?p=22804", "50": "?p=22803",
     "51": "?p=23023", "52": "?p=23025", "53": "?p=23026", "54": "?p=23033", "55": "?p=23027",
+    "56": "?p=23032", "57": "?p=23031", "58": "?p=23030", "59": "?p=23029", "60": "?p=23028",
+    "61": "?p=23052", "62": "?p=23051", "63": "?p=23050", "64": "?p=23049", "65": "?p=23048",
 }
 
 # Resoluções do Projeto Agatha (URLs vistas em resultados de busca desta sessão, título com "enem ppl 2018")
@@ -73,6 +75,10 @@ AGATHA = {
     "16": "literatura/modernismo/07-enem-ppl-2018-uma-das-funcoes-da-obra-de-arte-e-epresentar-o-contexto-sociocultural-ao-qual-ela-pertence.php",
     "35": "literatura/realismo-e-o-naturalismo/03-enem-ppl-2018-situada-no-contexto-da-modernizacao-da-cidade-de-sao-paulo-na-decada-de-1920-a-narrativa.php",
     "52": "historia/colonia-1/15-enem-2018-ppl-na-africa-os-europeus-morriam-como-moscas-aqui-eram-os-indios-que-morriam-agentes.php",
+    "56": "historia/contemporanea-1/14-enem-ppl-2018-quanto-aos-campos-de-batalha-os-nomes-de-ilhas-melanesias-e-assentamentos-nos.php",
+    "58": "historia/primeiro-reinado/04-enem-ppl-2018-a-expedicao-que-alcancava-a-foz-do-rio-mucuri-era-liderada-por-teofilo-benedito.php",
+    "60": "historia/segundo-reinado/07-enem-ppl-2018-nas-decadas-de-1860-e-1870-as-escolas-criadas-ou-recriadas-em-geral-previam-a.php",
+    "63": "historia/contemporanea-1/16-enem-ppl-2018-em-utopia-tudo-e-comum-a-todos-a-distribuicao-dos-bens-la-nao-e-um-problema-nao.php",
 }
 
 
