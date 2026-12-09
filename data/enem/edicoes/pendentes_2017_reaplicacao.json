@@ -289,5 +289,152 @@
     },
     "nota": "A linha de texto \"em que C_oct é a concentração da substância na fase do\" virou figura cortada (com pedaço da linha seguinte); voltou a ser texto (C_oct: índice \"oct\" sem caractere Unicode).",
     "atualizado": "2026-12-09"
+  },
+  "2017-reaplicacao-D2-CD7-Q124": {
+    "campos": {
+      "blocos": [
+        {
+          "tipo": "texto",
+          "texto": "O aproveitamento da luz solar como fonte de energia\nrenovável tem aumentado significativamente nos últimos\nanos. Uma das aplicações é o aquecimento de água\n(ρ_água = 1 kg/L) para uso residencial. Em um local, a\nintensidade da radiação solar efetivamente captada\npor um painel solar com área de 1 m² é de 0,03 kW/m².\nO valor do calor específico da água é igual 4,2 kJ/(kg °C).\nNessa situação, em quanto tempo é possível aquecer\n1 litro de água de 20 °C até 70 °C?"
+        }
+      ],
+      "enunciado": "O aproveitamento da luz solar como fonte de energia\nrenovável tem aumentado significativamente nos últimos\nanos. Uma das aplicações é o aquecimento de água\n(ρ_água = 1 kg/L) para uso residencial. Em um local, a\nintensidade da radiação solar efetivamente captada\npor um painel solar com área de 1 m² é de 0,03 kW/m².\nO valor do calor específico da água é igual 4,2 kJ/(kg °C).\nNessa situação, em quanto tempo é possível aquecer\n1 litro de água de 20 °C até 70 °C?"
+    },
+    "nota": "A linha \"(ρ_água = 1 kg/L) para uso residencial. Em um local, a\" virou figura cortada; voltou a ser texto.",
+    "atualizado": "2026-12-09"
+  },
+  "2017-reaplicacao-D2-CD7-Q128": {
+    "campos": {
+      "alternativas_imagem": {
+        "A": "data/enem/2017/img/blocos/reaplicacao_D2_CD7_Q128_f1.png",
+        "B": "data/enem/2017/img/blocos/reaplicacao_D2_CD7_Q128_f2.png",
+        "C": "data/enem/2017/img/blocos/reaplicacao_D2_CD7_Q128_f3.png",
+        "D": "data/enem/2017/img/blocos/reaplicacao_D2_CD7_Q128_D_ed.png",
+        "E": "data/enem/2017/img/blocos/reaplicacao_D2_CD7_Q128_E_ed.png"
+      }
+    },
+    "nota": "A imagem da alternativa D levava os dois \"H\" do alto da estrutura E, e a E ficava sem eles; D e E recortadas de novo.",
+    "atualizado": "2026-12-09"
+  },
+  "2017-reaplicacao-D2-CD7-Q156": {
+    "campos": {
+      "blocos": [
+        {
+          "tipo": "texto",
+          "texto": "O gráfico mostra a expansão da base de assinantes\nde telefonia celular no Brasil, em milhões de unidades, no\nperíodo de 2006 a 2011."
+        },
+        {
+          "tipo": "figura",
+          "imagem": "data/enem/2017/img/blocos/reaplicacao_D2_CD7_Q156_f1_ed.png",
+          "motivo": "figura"
+        },
+        {
+          "tipo": "texto",
+          "texto": "Disponível em: www.guiadocelular.com. Acesso em: 1 ago. 2012.\nDe acordo com o gráfico, a taxa de crescimento do\nnúmero de aparelhos celulares no Brasil, de 2007 para\n2011, foi de"
+        }
+      ],
+      "enunciado": "O gráfico mostra a expansão da base de assinantes\nde telefonia celular no Brasil, em milhões de unidades, no\nperíodo de 2006 a 2011.\nDisponível em: www.guiadocelular.com. Acesso em: 1 ago. 2012.\nDe acordo com o gráfico, a taxa de crescimento do\nnúmero de aparelhos celulares no Brasil, de 2007 para\n2011, foi de"
+    },
+    "nota": "Rótulo do eixo \"Milhão\" estava fora da figura, como texto solto; figura recortada de novo com o rótulo.",
+    "atualizado": "2026-12-09"
+  },
+  "2017-reaplicacao-D2-CD7-Q157": {
+    "campos": {
+      "alternativas": {
+        "A": "P₁ = P₀/8",
+        "B": "P₁ = P₀/2",
+        "C": "P₁ = P₀",
+        "D": "P₁ = 2P₀",
+        "E": "P₁ = 8P₀"
+      }
+    },
+    "nota": "Alternativas com o índice de P₀ solto no fim (\"P₁ = P/8 0\"); reescritas.",
+    "atualizado": "2026-12-09"
+  },
+  "2017-reaplicacao-D2-CD7-Q165": {
+    "campos": {
+      "alternativas": {
+        "A": "1 : 20",
+        "B": "1 : 2 000",
+        "C": "1 : 20 000",
+        "D": "1 : 200 000",
+        "E": "1 : 2 000 000"
+      }
+    },
+    "nota": "Escala \"1: 20\" sem o espaço antes dos dois-pontos (no original \"1 : 20\").",
+    "atualizado": "2026-12-09"
+  },
+  "2017-reaplicacao-D2-CD7-Q168": {
+    "campos": {
+      "blocos": [
+        {
+          "tipo": "texto",
+          "texto": "Numa tarefa escolar, um aluno precisava fazer a planta\nbaixa de sua casa em uma escala de 1 : 40. Ele verificou\nque a base da casa era retangular, tendo 12 metros de\ncomprimento e 8 metros de largura. O aluno foi a uma\npapelaria e lá observou que havia cinco tipos de folhas\nde papel, todas com diferentes dimensões. O quadro\ncontém os cinco tipos de folhas, com seus comprimentos\ne larguras fornecidos em centímetro."
+        },
+        {
+          "tipo": "figura",
+          "imagem": "data/enem/2017/img/blocos/reaplicacao_D2_CD7_Q168_f1.png",
+          "motivo": "figura"
+        },
+        {
+          "tipo": "texto",
+          "texto": "O aluno analisou os cinco tipos de folha e comprou\na que possuía as dimensões mínimas necessárias para\nque ele fizesse a planta de sua casa na escala desejada,\ndeixando exatamente 2 centímetros de margem em cada\num dos quatro lados da folha.\nA folha escolhida pelo aluno foi a de tipo"
+        }
+      ],
+      "enunciado": "Numa tarefa escolar, um aluno precisava fazer a planta\nbaixa de sua casa em uma escala de 1 : 40. Ele verificou\nque a base da casa era retangular, tendo 12 metros de\ncomprimento e 8 metros de largura. O aluno foi a uma\npapelaria e lá observou que havia cinco tipos de folhas\nde papel, todas com diferentes dimensões. O quadro\ncontém os cinco tipos de folhas, com seus comprimentos\ne larguras fornecidos em centímetro.\nO aluno analisou os cinco tipos de folha e comprou\na que possuía as dimensões mínimas necessárias para\nque ele fizesse a planta de sua casa na escala desejada,\ndeixando exatamente 2 centímetros de margem em cada\num dos quatro lados da folha.\nA folha escolhida pelo aluno foi a de tipo"
+    },
+    "nota": "Escala \"1: 40\" sem o espaço antes dos dois-pontos (no original \"1 : 40\").",
+    "atualizado": "2026-12-09"
+  },
+  "2017-reaplicacao-D2-CD7-Q176": {
+    "campos": {
+      "blocos": [
+        {
+          "tipo": "texto",
+          "texto": "Estimativas do IBGE para a safra nacional de cereais,\nleguminosas e oleaginosas, em 2012, apontavam uma\nparticipação por região conforme indicado no gráfico."
+        },
+        {
+          "tipo": "figura",
+          "imagem": "data/enem/2017/img/blocos/reaplicacao_D2_CD7_Q176_f1_ed.png",
+          "motivo": "figura"
+        },
+        {
+          "tipo": "texto",
+          "texto": "As estimativas indicavam que as duas regiões maiores\nprodutoras produziriam, juntas, um total de 119,9 milhões\nde toneladas dessas culturas, em 2012.\nDisponível em: www.ibge.gov.br. Acesso em: 3 jul. 2012.\nDe acordo com esses dados, qual seria o valor mais\npróximo da produção, em milhão de tonelada, de cereais,\nleguminosas e oleaginosas, em 2012, na Região Sudeste\ndo país?"
+        }
+      ],
+      "enunciado": "Estimativas do IBGE para a safra nacional de cereais,\nleguminosas e oleaginosas, em 2012, apontavam uma\nparticipação por região conforme indicado no gráfico.\nAs estimativas indicavam que as duas regiões maiores\nprodutoras produziriam, juntas, um total de 119,9 milhões\nde toneladas dessas culturas, em 2012.\nDisponível em: www.ibge.gov.br. Acesso em: 3 jul. 2012.\nDe acordo com esses dados, qual seria o valor mais\npróximo da produção, em milhão de tonelada, de cereais,\nleguminosas e oleaginosas, em 2012, na Região Sudeste\ndo país?"
+    },
+    "nota": "Gráfico de setores cortado embaixo: o rótulo \"Centro-Oeste 38,3%\" virou texto solto; figura recortada de novo inteira.",
+    "atualizado": "2026-12-09"
+  },
+  "2017-reaplicacao-D2-CD7-Q179": {
+    "campos": {
+      "blocos": [
+        {
+          "tipo": "texto",
+          "texto": "Uma lagartixa está no interior de um quarto e começa\na se deslocar. Esse quarto, apresentando o formato de\num paralelepípedo retangular, é representado pela figura."
+        },
+        {
+          "tipo": "figura",
+          "imagem": "data/enem/2017/img/blocos/reaplicacao_D2_CD7_Q179_f1_ed.png",
+          "motivo": "figura"
+        },
+        {
+          "tipo": "texto",
+          "texto": "A lagartixa parte do ponto B e vai até o ponto A.\nA seguir, de A ela se desloca, pela parede, até o ponto M,\nque é o ponto médio do segmento EF. Finalmente, pelo\nteto, ela vai do ponto M até o ponto H. Considere que\ntodos esses deslocamentos foram feitos pelo caminho de\nmenor distância entre os respectivos pontos envolvidos.\nA projeção ortogonal desses deslocamentos no plano que\ncontém o chão do quarto é dado por:"
+        }
+      ],
+      "alternativas_imagem": {
+        "A": "data/enem/2017/img/blocos/reaplicacao_D2_CD7_Q179_A_ed.png",
+        "B": "data/enem/2017/img/blocos/reaplicacao_D2_CD7_Q179_f2.png",
+        "C": "data/enem/2017/img/blocos/reaplicacao_D2_CD7_Q179_f3.png",
+        "D": "data/enem/2017/img/blocos/reaplicacao_D2_CD7_Q179_f4.png",
+        "E": "data/enem/2017/img/blocos/reaplicacao_D2_CD7_Q179_f5.png"
+      },
+      "enunciado": "Uma lagartixa está no interior de um quarto e começa\na se deslocar. Esse quarto, apresentando o formato de\num paralelepípedo retangular, é representado pela figura.\nA lagartixa parte do ponto B e vai até o ponto A.\nA seguir, de A ela se desloca, pela parede, até o ponto M,\nque é o ponto médio do segmento EF. Finalmente, pelo\nteto, ela vai do ponto M até o ponto H. Considere que\ntodos esses deslocamentos foram feitos pelo caminho de\nmenor distância entre os respectivos pontos envolvidos.\nA projeção ortogonal desses deslocamentos no plano que\ncontém o chão do quarto é dado por:"
+    },
+    "nota": "O rótulo \"H\" do alto da figura estava fora dela, como texto solto (figura recortada de novo); faltava a imagem da alternativa A (um segmento horizontal), recortada do PDF.",
+    "atualizado": "2026-12-09"
   }
 }
