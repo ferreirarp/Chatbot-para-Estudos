@@ -1,0 +1,137 @@
+#!/usr/bin/env python3
+"""ENEM 2018, aplicação regular (1ª aplicação), 2º dia, caderno 7 azul: recursos comuns aos lotes r2018reg_D2_*.
+
+Todas as URLs abaixo apareceram em resultados de busca desta sessão (WebSearch, dez. 2026).
+Os lotes importam este módulo; ele só registra recursos com novo() e não grava nada.
+"""
+import ast
+import json
+from pathlib import Path
+
+from base import novo
+
+PROVA = "2018_regular_D2_CD7"
+BIO, QUI, FIS, MAT = "Biologia", "Química", "Física", "Matemática"
+DESC = "https://descomplica.com.br/gabarito-enem/questoes/2018/segundo-dia/{s}/"
+USP = "https://edisciplinas.usp.br/pluginfile.php/4885144/mod_resource/content/2/enem2018_2dia_vs2.pdf"
+# Endereço das páginas da Plataforma Assaad: usado só para os números em ASS_VISTAS (vistos nas buscas)
+ASS = "https://plataformaassaad.com.br/questao-{n}-caderno-azul-enem-2018/"
+AG = "https://projetoagathaedu.com.br/resolucao-questoes-enem/"
+
+# Página de resolução do Descomplica de cada questão do caderno azul (endereços vistos nas buscas)
+SLUG = {
+    91: "pesquisas-demonstram-que-nanodispositivos-baseados-em-movimentos-de-dimensoes-atomicas",
+    92: "o-carro-flex-e-uma-realidade-no-brasil-estes-veiculos-estao-equipados-com-o-motor-que-tem-capacid",
+    93: "em-1938-o-arqueologo-alemao-wilhelm-konig-diretor-museu-nacional-iraque-encontrou-um-objeto",
+    94: "anabolismo-e-catabolismo-sao-processos-celulares-antagonicos-que-sao-controlados-principalmente",
+    95: "usando-densimetro-cuja-menor-divisao-da-escala",
+    96: "para-serem-absorvidos-pelas-celulas-intestino-humano-os-lipidios-ingeridos-precisam-ser-primeira",
+    97: "tecnologia-de-comunicacao-de-etiqueta-rfid-chamada-de-etiqueta-inteligente",
+    98: "corredores-ecologicos-visam-mitigar-os-efeitos-da-fragmentacao-dos-ecossistemas-promovendo-ligacao",
+    99: "identificacao-de-riscos-de-produtos-perigosos-para-o-transporte-rodoviario-e-obrigatoria-e-realiza",
+    100: "no-ciclo-celular-atuam-moleculas-reguladoras-dentre-elas-proteina-p53-e-ativada-em-resposta-mu",
+    102: "o-sulfeto-de-mercurioii-foi-usado-como-pigmento-vermelho-para-pinturas-de-quadros-e-murais",
+    109: "hidroxilamina-nh2oh-e-extremamente-reativa-em-reacoes-de-substituicao-nucleofilica-justificando",
+    110: "um-estudante-relatou-que-o-mapeamento-dna-da-cevada-foi-quase-todo-concluido-e-seu-codigo-geneti",
+    116: "celulas-solares-base-de-tio2-sensibilizadas-por-corantes-s-sao-promissoras-e-poderao-vir-subst",
+    117: "o-nivel-metabolico-de-uma-celula-pode-ser-determinado-pela-taxa-de-sintese-de-rnas-e-proteinas-proc",
+    123: "celulas-e-os-organismos-precisam-realizar-trabalho",
+    132: "moleculas-dos-sinalizadores-quimicos-produzidas-pelas-abelhas-rainha-e-operaria",
+    135: "o-alemao-fritz-haber-recebeu-o-premio-nobel-de-quimica-de-1918-pelo-desenvolvimento-de-um-processo-v",
+}
+
+# Questões cuja página da Plataforma Assaad apareceu nas buscas (a da Q93 ficou de fora: o trecho
+# visto termina com a letra C, em contradição com a própria análise e com o gabarito D)
+ASS_VISTAS = {91, 92, 94, 95, 97}
+
+# Outras resoluções que apareceram nas buscas, ligadas a cada questão: n -> [(chave, título, url)]
+OUTRAS = {
+    93: [("ag93", "ENEM 2018: a suposta pilha de Bagdá (Projeto Agatha)",
+          AG + "quimica/eletroquimica/02-enem-2018-em-1938-o-arqueologo-alemao-wilhel-konig-diretor-do-museu-nacional-do-iraque-encontrou-um-objeto.php")],
+    94: [("ag94", "ENEM 2018: anabolismo, catabolismo e glucagon (Projeto Agatha)",
+          AG + "biologia/citologia-1/10-enem-2018-anabolismo-e-catabolismo-sao-processos-celulares-antagonicos-que-sao-controlados-principalmente-pela.php"),
+         ("bv94", "ENEM 2018: questão sobre hipoglicemia (Blog do Vestibular)",
+          "https://www.blogdovestibular.com/enem-2018/enem-2018-questao-hipoglicemia.html")],
+    95: [("ag95", "ENEM 2018: densímetro em água com sal (Projeto Agatha)",
+          AG + "fisica/hidrostatica/02-enem-2018-usando-um-densimetro-cuja-menor-divisao-da-escala-isto-e-a-diferenca-entre-duas-marcacoes.php"),
+         ("bv95", "ENEM 2018: uso do densímetro (Blog do Vestibular)",
+          "https://www.blogdovestibular.com/questoes/enem-2018-uso-do-densimetro.html")],
+    96: [("ag96", "ENEM 2018: ácidos biliares e emulsificação de lipídios (Projeto Agatha)",
+          AG + "biologia/fisiologia/07-enem-2018-para-serem-absorvidos-pelas-celulas-do-intestino-humano-os-lipidios-ingeridos-precisam-ser.php"),
+         ("bv96", "ENEM 2018 cobra questão sobre absorção de lipídios (Blog do Vestibular)",
+          "https://www.blogdovestibular.com/enem-2018/enem-2018-cobra-questao-absorcao-lipidios.html"),
+         ("profez96", "ENEM 2018: emulsificação dos lipídios (Profez)",
+          "https://profez.com.br/questoes-enem/2018/biologia/para-serem-absorvidos-pelas-celulas-do-intestino-humano-os-lipidios-ingeridos-precisam-ser-primeiramente-emulsificados")],
+    97: [("ag97", "ENEM 2018: etiqueta RFID sem pilhas (Projeto Agatha)",
+          AG + "fisica/eletromagnetismo/04-enem-2018-a-tecnologia-de-comunicacao-da-etiqueta-rfid-chamada-de-etiqueta-inteligente-e-usada-ha-anos-para.php")],
+    98: [("ag98", "ENEM 2018: corredores ecológicos (Projeto Agatha)",
+          AG + "biologia/citologia-1/12-enem-2018-corredores-ecologicos-visam-mitigar-os-efeitos-da-fragmentacao-dos-ecossistemas-promovendo-a-ligacao.php"),
+         ("bv98", "ENEM 2018: questão sobre corredores ecológicos (Blog do Vestibular)",
+          "https://www.blogdovestibular.com/enem-2018/enem-2018-questao-sobre-corredores-ecologicos.html")],
+    99: [("ag99", "ENEM 2018: painel de segurança de produtos perigosos (Projeto Agatha)",
+          AG + "quimica/propriedades-da-materia/02-enem-2018-a-identificacao-de-riscos-de-produtos-perigosos-para-o-transporte-rodoviario-e-obrigatoria-e.php")],
+    100: [("ag100", "ENEM 2018: proteína p53 e ciclo celular (Projeto Agatha)",
+           AG + "biologia/ecologia-2/19-enem-2018-no-ciclo-celular-atuam-moleculas-reguladoras-dentre-elas-a-proteina-p-53-e-ativada-em-resposta-a.php"),
+          ("bv100", "ENEM 2018: questão sobre a proteína p53 (Blog do Vestibular)",
+           "https://www.blogdovestibular.com/enem-2018/enem-2018-questao-proteina-p53.html")],
+}
+
+for _n, _s in SLUG.items():
+    novo(f"d18_{_n}", f"Questão {_n} da prova azul do 2º dia do ENEM 2018 (Descomplica)", DESC.format(s=_s), "comentario")
+for _n in ASS_VISTAS:
+    novo(f"ass{_n}", f"Questão {_n}, caderno azul do ENEM 2018 (Plataforma Assaad)", ASS.format(n=_n), "comentario")
+for _lista in OUTRAS.values():
+    for _k, _t, _u in _lista:
+        novo(_k, _t, _u, "comentario")
+novo("usp18", "ENEM 2018, 2º dia: prova com resolução comentada (PDF no e-Disciplinas da USP)", USP, "comentario")
+novo("desc18", "Prova do ENEM 2018, 2º dia: todas as questões comentadas (Descomplica)",
+     "https://descomplica.com.br/gabarito-enem/questoes/2018/segundo-dia", "comentario")
+
+
+def _matriz():
+    """Lê os textos das habilidades (HCN e HMT) do módulo de 2019 sem executá-lo (evita registrar os recursos de lá)."""
+    arv = ast.parse((Path(__file__).parent / "r2019reg_D2_comum.py").read_text(encoding="utf-8"))
+    d = {}
+    for no in arv.body:
+        if isinstance(no, ast.Assign) and isinstance(no.targets[0], ast.Name) and no.targets[0].id in ("HCN", "HMT"):
+            d[no.targets[0].id] = ast.literal_eval(no.value)
+    return d["HCN"], d["HMT"]
+
+
+HCN, HMT = _matriz()
+
+# Habilidade do INEP lida do banco (a mesma que ver.py mostra; para 2018 o banco não traz nível de dificuldade)
+_RAIZ = Path(__file__).resolve().parents[2]
+_s = (_RAIZ / "data/banco_questoes.js").read_text(encoding="utf-8")
+_i = _s.index("window.BANCO_QUESTOES") + len("window.BANCO_QUESTOES")
+_B = {q["id"]: q for q in json.JSONDecoder().raw_decode(_s[_i:].lstrip(" ="))[0]
+      if q["id"].startswith("2018-regular-D2-CD7-Q")}
+
+
+def inep(n):
+    """Frase final da análise com a habilidade do INEP para a questão n."""
+    q = _B[f"2018-regular-D2-CD7-Q{n:03d}"]
+    h = (q.get("habilidade") or {}).get("chave") or ""
+    if not h:
+        return "**Dados do INEP:** o banco não traz a habilidade desta questão."
+    area, num = h.split()[0], int(h.split()[-1][1:])
+    txt = (HCN if area == "CN" else HMT)[num]
+    nivel = (q.get("dificuldade") or {}).get("nivel")
+    fim = f"; {nivel.lower()}" if nivel else ""
+    return f"**Dados do INEP:** H{num} ({txt}){fim}."
+
+
+def chaves(n):
+    """Chaves de recurso de resolução da questão n (Descomplica, Assaad e outras), para recp()."""
+    ks = [f"d18_{n}"] if n in SLUG else []
+    ks += [f"ass{n}"] if n in ASS_VISTAS else []
+    return ks + [k for k, _t, _u in OUTRAS.get(n, [])]
+
+
+def fontes(n, *extra):
+    """Fontes consultadas: resoluções da questão vistas nas buscas e a prova resolvida da USP."""
+    out = [DESC.format(s=SLUG[n])] if n in SLUG else []
+    out += [ASS.format(n=n)] if n in ASS_VISTAS else []
+    out += [u for _k, _t, u in OUTRAS.get(n, [])]
+    out.append(USP)
+    return tuple(out) + extra
