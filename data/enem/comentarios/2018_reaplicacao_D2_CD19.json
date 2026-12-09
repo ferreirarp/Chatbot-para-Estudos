@@ -2371,5 +2371,592 @@
   "fontes_consultadas": [
    "https://plataformaassaad.com.br/?p=23436"
   ]
+ },
+ "131": {
+  "enunciado": "Em 1973, na Lua, o astronauta David Scott soltou ao mesmo tempo e da mesma altura um **martelo de 1,32 kg** e uma **pena de 30 g**; os dois chegaram juntos ao solo, como Galileu previra para quedas sem resistência do ar.\n\nA pergunta: durante a queda no vácuo, o que esses objetos têm de igual?",
+  "correta": "Sem ar, a única força é o **peso** (P = m·g). Pela 2ª lei de Newton, a = P/m = m·g/m = **g**: a massa se cancela.\n\nPor isso, os dois caem com a **mesma aceleração** (a gravidade da Lua, cerca de 1,6 m/s²) e, saindo juntos do repouso, chegam juntos. Resposta **D**.",
+  "distratores": {
+   "A": "Inércia é medida pela massa; o martelo tem massa 44 vezes maior que a pena, então suas inércias são diferentes.",
+   "B": "Impulso do peso = m·g·Δt; com o mesmo tempo de queda, o impulso é proporcional à massa, então é maior no martelo.",
+   "C": "Trabalho do peso = m·g·h; mesma altura, massas diferentes: trabalhos diferentes.",
+   "E": "Energia potencial = m·g·h; também é maior no martelo, por ter mais massa."
+  },
+  "dica": "Das grandezas listadas, qual **não** depende da massa do corpo em queda livre?",
+  "recursos": [
+   {
+    "titulo": "Questão 131 do ENEM 2018 PPL, caderno azul (dia 2): resolução comentada (Plataforma Assaad)",
+    "url": "https://plataformaassaad.com.br/?p=23700",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Plataforma Assaad"
+   },
+   {
+    "titulo": "ENEM 2018 PPL, questão 131 (caderno azul): resolução do Projeto Agatha",
+    "url": "https://projetoagathaedu.com.br/resolucao-questoes-enem/fisica/cinematica/09-enem-2018-ppl-ao-soltar-um-martelo-e-uma-pena-na-lua-em-1973-o-astronauta-david-scott-confirmou-que-ambos-atingiram.php",
+    "tipo": "comentario",
+    "trecho": "analise",
+    "credito": "Projeto Agatha"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Física",
+    "conteudo": "O movimento, o equilíbrio e a descoberta de leis físicas",
+    "topico": "Casos especiais de movimentos e suas regularidades observáveis",
+    "subtopico": "Queda livre: aceleração independente da massa"
+   },
+   {
+    "disciplina": "Física",
+    "conteudo": "A Mecânica e o funcionamento do Universo",
+    "topico": "Aceleração gravitacional",
+    "subtopico": "Gravidade na Lua e experimento de David Scott"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** reconhecer que, na queda livre, a aceleração não depende da massa, enquanto grandezas como impulso, trabalho e energia dependem.\n\n**O que facilita:** o texto já diz que os corpos chegam juntos.\n\n**O que dificulta:** as outras alternativas são grandezas físicas reais; é preciso verificar que cada uma depende da massa.\n\n**Dados do INEP:** H20 (caracterizar causas ou efeitos dos movimentos de partículas, substâncias, objetos ou corpos celestes); sem nível de dificuldade divulgado.",
+   "em_sala": "Solte ao mesmo tempo uma folha de papel aberta e uma bola; depois amasse a folha e repita, mostrando o papel da resistência do ar.",
+   "atualidades": "O vídeo original do experimento da missão Apollo 15 está disponível no acervo da Nasa; em 2014, a BBC repetiu a demonstração numa enorme câmara de vácuo na Terra.",
+   "recursos": [
+    {
+     "titulo": "Questão 131 do ENEM 2018 PPL, caderno azul (dia 2): resolução comentada (Plataforma Assaad)",
+     "url": "https://plataformaassaad.com.br/?p=23700",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "ENEM 2018 PPL, questão 131 (caderno azul): resolução do Projeto Agatha",
+     "url": "https://projetoagathaedu.com.br/resolucao-questoes-enem/fisica/cinematica/09-enem-2018-ppl-ao-soltar-um-martelo-e-uma-pena-na-lua-em-1973-o-astronauta-david-scott-confirmou-que-ambos-atingiram.php",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://plataformaassaad.com.br/?p=23700",
+   "https://projetoagathaedu.com.br/resolucao-questoes-enem/fisica/cinematica/09-enem-2018-ppl-ao-soltar-um-martelo-e-uma-pena-na-lua-em-1973-o-astronauta-david-scott-confirmou-que-ambos-atingiram.php"
+  ]
+ },
+ "132": {
+  "enunciado": "Na reciclagem de latas de alumínio: (1) as latas são separadas de outros materiais por **catação**; (2) uma máquina separa as leves das pesadas com um **jato de ar**; (3) objetos com ferro são retirados por **ação magnética**.\n\nA pergunta: o que essas três ações têm em comum?",
+  "correta": "Nas três etapas, objetos são **deslocados** por uma **força**:\n\n1. a mão aplica força e move as latas;\n2. o jato de ar empurra as latas leves;\n3. o ímã atrai e desloca os objetos de ferro.\n\nForça aplicada com deslocamento na direção da força significa **realização de trabalho** (W = F·d·cos θ). Resposta **E**.",
+  "distratores": {
+   "A": "Nenhuma das três ações exige aquecimento; a fusão do alumínio vem depois, fora dessas etapas.",
+   "B": "Não há uso de energia luminosa em nenhuma das etapas.",
+   "C": "Só a catação envolve ação humana direta; o jato de ar e o ímã são processos de máquinas.",
+   "D": "A catação não envolve corrente elétrica, e o ímã pode ser permanente (sem corrente)."
+  },
+  "dica": "Em cada etapa, alguma coisa empurra ou puxa os objetos e os faz mudar de lugar. Que grandeza física descreve isso?",
+  "recursos": [
+   {
+    "titulo": "Questão 132 do ENEM 2018 PPL, caderno azul (dia 2): resolução comentada (Plataforma Assaad)",
+    "url": "https://plataformaassaad.com.br/?p=23702",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Plataforma Assaad"
+   },
+   {
+    "titulo": "ENEM 2018 PPL, questão 132 (caderno azul): resolução do Projeto Agatha",
+    "url": "https://projetoagathaedu.com.br/resolucao-questoes-enem/fisica/dinamica/09-enem-2018-ppl-para-que-se-faca-a-reciclagem-das-latas-de-aluminio-sao-necessarias-algumas-acoes-dentre-elas.php",
+    "tipo": "comentario",
+    "trecho": "analise",
+    "credito": "Projeto Agatha"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Física",
+    "conteudo": "Energia, trabalho e potência",
+    "topico": "Conceituação de trabalho, energia e potência",
+    "subtopico": "Trabalho de uma força em processos de separação de recicláveis"
+   },
+   {
+    "disciplina": "Química",
+    "conteudo": "Materiais, suas propriedades e usos",
+    "topico": "Misturas: tipos e métodos de separação",
+    "subtopico": "Catação, ventilação e separação magnética"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** reconhecer o conceito físico de trabalho em situações cotidianas.\n\n**O que facilita:** as três ações envolvem claramente movimento de objetos.\n\n**O que dificulta:** C parece verdadeira se o aluno não perceber que as etapas 2 e 3 são feitas por máquinas.\n\n**Dados do INEP:** H8 (identificar etapas em processos de obtenção, transformação, utilização ou reciclagem de recursos naturais, energéticos ou matérias-primas, considerando processos biológicos, químicos ou físicos neles envolvidos); sem nível de dificuldade divulgado.",
+   "em_sala": "Monte uma mistura de clipes, bolinhas de papel e tampinhas e peça aos alunos que a separem por catação, sopro e ímã, identificando a força em cada caso.",
+   "atualidades": "O Brasil recicla quase todas as latas de alumínio que consome, segundo a Abal e a Abralatas; a reciclagem usa cerca de 5% da energia necessária para produzir alumínio novo.",
+   "recursos": [
+    {
+     "titulo": "Questão 132 do ENEM 2018 PPL, caderno azul (dia 2): resolução comentada (Plataforma Assaad)",
+     "url": "https://plataformaassaad.com.br/?p=23702",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "ENEM 2018 PPL, questão 132 (caderno azul): resolução do Projeto Agatha",
+     "url": "https://projetoagathaedu.com.br/resolucao-questoes-enem/fisica/dinamica/09-enem-2018-ppl-para-que-se-faca-a-reciclagem-das-latas-de-aluminio-sao-necessarias-algumas-acoes-dentre-elas.php",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://plataformaassaad.com.br/?p=23702",
+   "https://projetoagathaedu.com.br/resolucao-questoes-enem/fisica/dinamica/09-enem-2018-ppl-para-que-se-faca-a-reciclagem-das-latas-de-aluminio-sao-necessarias-algumas-acoes-dentre-elas.php"
+  ]
+ },
+ "133": {
+  "enunciado": "Dois fornecedores de hipoclorito:\n- **balde** de 10 kg, com **65%** de cloro ativo, por **R$ 65,00**;\n- **bombona** de 50 kg, com **10%** de cloro ativo, por **R$ 20,00**.\n\nA pergunta: considerando só o preço por kg de cloro ativo, quanto se economiza em cada bombona de 50 kg?",
+  "correta": "**1. Cloro ativo em cada embalagem:** balde: 10 × 0,65 = **6,5 kg**; bombona: 50 × 0,10 = **5 kg**.\n\n**2. Preço por kg de cloro ativo:** balde: 65 ÷ 6,5 = **R$ 10,00/kg**; bombona: 20 ÷ 5 = **R$ 4,00/kg**.\n\n**3. Economia na bombona:** os 5 kg custariam 5 × 10 = R$ 50,00 no balde, mas custam R$ 20,00: economia de **R$ 30,00** (ou 5 × (10 − 4)). Resposta **D**. (Contas conferidas em Python.)",
+  "distratores": {
+   "A": "R$ 4,00 é o preço do kg de cloro ativo na bombona, não a economia (conferido).",
+   "B": "R$ 6,00 é a economia por **kg** de cloro (10 − 4); falta multiplicar pelos 5 kg da bombona (conferido).",
+   "C": "R$ 10,00 é o preço do kg de cloro ativo no balde (conferido).",
+   "E": "R$ 45,00 = 65 − 20: comparou os preços das embalagens, que têm quantidades de cloro diferentes (conferido)."
+  },
+  "dica": "Ache quantos kg de cloro ativo há em cada embalagem e o preço de cada kg. Depois compare para os 5 kg da bombona.",
+  "recursos": [
+   {
+    "titulo": "Questão 133 do ENEM 2018 PPL, caderno azul (dia 2): resolução comentada (Plataforma Assaad)",
+    "url": "https://plataformaassaad.com.br/?p=23705",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Plataforma Assaad"
+   },
+   {
+    "titulo": "Questão resolvida: concentração de cloro ativo (ENEM PPL 2018), Blog do Vestibular",
+    "url": "https://www.blogdovestibular.com/questoes/questao-resolvida-concentracao-cloro-ativo-enem.html",
+    "tipo": "comentario",
+    "trecho": "analise",
+    "credito": "Blog do Vestibular"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Química",
+    "conteudo": "Água",
+    "topico": "Concentração das soluções",
+    "subtopico": "Teor de cloro ativo (porcentagem em massa) e custo"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "razões e proporções",
+    "subtopico": "Preço por unidade de princípio ativo"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** usar porcentagem em massa para comparar custos.\n\n**O que facilita:** os valores dão números redondos (R$ 10 e R$ 4 por kg).\n\n**O que dificulta:** a pergunta é a economia **por bombona**, não por kg; parar no meio dá B (R$ 6,00), conferido.\n\n**Dados do INEP:** H7 (selecionar testes de controle, parâmetros ou critérios para a comparação de materiais e produtos, tendo em vista a defesa do consumidor, a saúde do trabalhador ou a qualidade de vida); sem nível de dificuldade divulgado.",
+   "em_sala": "Leve rótulos de água sanitária e cloro granulado de piscina e peça aos alunos que calculem o preço do kg de cloro ativo de cada um.",
+   "atualidades": "A água sanitária vendida no Brasil deve ter entre 2,0% e 2,5% de cloro ativo, segundo a Anvisa; produtos mais concentrados são de uso profissional.",
+   "recursos": [
+    {
+     "titulo": "Questão 133 do ENEM 2018 PPL, caderno azul (dia 2): resolução comentada (Plataforma Assaad)",
+     "url": "https://plataformaassaad.com.br/?p=23705",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Questão resolvida: concentração de cloro ativo (ENEM PPL 2018), Blog do Vestibular",
+     "url": "https://www.blogdovestibular.com/questoes/questao-resolvida-concentracao-cloro-ativo-enem.html",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://plataformaassaad.com.br/?p=23705",
+   "https://www.blogdovestibular.com/questoes/questao-resolvida-concentracao-cloro-ativo-enem.html"
+  ]
+ },
+ "134": {
+  "enunciado": "Em vazamentos de óleo no mar, **dispersantes** reduzem a tensão superficial do petróleo e permitem que a mancha se quebre em gotículas microscópicas. Um estudante quer reproduzir o efeito com água e gotas de óleo de soja, tendo à disposição: azeite, vinagre, detergente, água sanitária e sal.\n\nA pergunta: qual material provoca ação semelhante?",
+  "correta": "O dispersante age como um **tensoativo** (surfactante): suas moléculas têm uma parte **apolar** (que interage com o óleo) e uma **polar** (que interage com a água). Elas envolvem o óleo e formam gotículas que se espalham na água.\n\nEntre os materiais da lista, o **detergente** é exatamente um tensoativo. Resposta **C**.",
+  "distratores": {
+   "A": "O azeite é outro óleo; só aumentaria a quantidade de gordura.",
+   "B": "O vinagre é uma solução diluída de ácido acético, polar; não tem a parte apolar para envolver o óleo.",
+   "D": "A água sanitária (hipoclorito) é oxidante e desinfetante; não tem estrutura de tensoativo.",
+   "E": "O sal se dissolve na água e não interage com o óleo; não reduz a tensão superficial entre eles."
+  },
+  "dica": "Qual produto da cozinha tira gordura do prato porque \"gosta\" ao mesmo tempo de água e de óleo?",
+  "recursos": [
+   {
+    "titulo": "Questão 134 do ENEM 2018 PPL, caderno azul (dia 2): resolução comentada (Plataforma Assaad)",
+    "url": "https://plataformaassaad.com.br/?p=23704",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Plataforma Assaad"
+   },
+   {
+    "titulo": "Resolução Conama 269/2000: uso de dispersantes químicos em derrames de petróleo no mar",
+    "url": "https://assiste.icmbio.gov.br/cepsul/images/stories/legislacao/Resolucao/2000/res_conama_269_2000_regulamentadispersantesquimicosparacombateaosderramespetroleo.pdf",
+    "tipo": "dados",
+    "trecho": "analise",
+    "credito": "Conama"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Química",
+    "conteudo": "Compostos de Carbono",
+    "topico": "Óleos e gorduras, sabões e detergentes sintéticos",
+    "subtopico": "Detergente como tensoativo: dispersão de óleo em água"
+   },
+   {
+    "disciplina": "Química",
+    "conteudo": "Materiais, suas propriedades e usos",
+    "topico": "Forças intermoleculares",
+    "subtopico": "Moléculas anfifílicas e tensão superficial"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** reconhecer a ação de tensoativos e relacioná-la aos dispersantes de petróleo.\n\n**O que facilita:** detergente é o único produto de limpeza de gordura da lista.\n\n**O que dificulta:** água sanitária também é produto de limpeza; o aluno precisa diferenciar desinfetante de tensoativo.\n\n**Dados do INEP:** H27 (avaliar propostas de intervenção no meio ambiente aplicando conhecimentos químicos, observando riscos ou benefícios); sem nível de dificuldade divulgado.",
+   "em_sala": "Ponha óleo num copo de água, agite e observe a separação; repita com gotas de detergente e compare.",
+   "atualidades": "O uso de dispersantes no mar brasileiro é regulado pela Resolução Conama 269/2000: eles reduzem a mancha na superfície, mas o óleo disperso continua na água e pode atingir organismos marinhos.",
+   "recursos": [
+    {
+     "titulo": "Questão 134 do ENEM 2018 PPL, caderno azul (dia 2): resolução comentada (Plataforma Assaad)",
+     "url": "https://plataformaassaad.com.br/?p=23704",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Resolução Conama 269/2000: uso de dispersantes químicos em derrames de petróleo no mar",
+     "url": "https://assiste.icmbio.gov.br/cepsul/images/stories/legislacao/Resolucao/2000/res_conama_269_2000_regulamentadispersantesquimicosparacombateaosderramespetroleo.pdf",
+     "tipo": "dados"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://plataformaassaad.com.br/?p=23704",
+   "https://assiste.icmbio.gov.br/cepsul/images/stories/legislacao/Resolucao/2000/res_conama_269_2000_regulamentadispersantesquimicosparacombateaosderramespetroleo.pdf"
+  ]
+ },
+ "135": {
+  "enunciado": "Baterias de notebook usam células de lítio de **3,6 V**. Com **12 células**, fabricam-se baterias de **10,8 V** ou **14,4 V**. A capacidade de carga é dada em mAh.\n\nA pergunta: qual das duas baterias tem maior capacidade de carga?",
+  "correta": "- **Em série**, as tensões se somam: 10,8 V = **3** células em série; 14,4 V = **4** células em série.\n- **Em paralelo**, as capacidades (mAh) se somam.\n\nCom 12 células: a de 10,8 V forma 12 ÷ 3 = **4 conjuntos em paralelo** (capacidade de 4 células); a de 14,4 V forma 12 ÷ 4 = **3 conjuntos** (capacidade de 3 células).\n\nA de **10,8 V** tem maior capacidade, com 4 conjuntos de 3 células em série ligados em paralelo. Resposta **A**.",
+  "distratores": {
+   "B": "A de 14,4 V tem só 3 conjuntos em paralelo; capacidade menor.",
+   "C": "Além de escolher a bateria errada, descreve conjuntos em paralelo ligados em série: 3 conjuntos em série de 4 células em paralelo dariam 3 × 3,6 = 10,8 V, não 14,4 V.",
+   "D": "Acerta a bateria, mas a montagem está invertida: 4 conjuntos em série dariam 14,4 V, não 10,8 V.",
+   "E": "Tudo em série (12 células) daria 43,2 V e capacidade de uma célula só; a descrição não fecha."
+  },
+  "dica": "Série soma tensão; paralelo soma capacidade. Quantos conjuntos em paralelo cabem em cada bateria?",
+  "recursos": [
+   {
+    "titulo": "Questão 135 do ENEM 2018 PPL, caderno azul (dia 2): resolução comentada (Plataforma Assaad)",
+    "url": "https://plataformaassaad.com.br/?p=23703",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Plataforma Assaad"
+   },
+   {
+    "titulo": "ENEM 2018 PPL, questão 135 (caderno azul): resolução do Projeto Agatha",
+    "url": "https://projetoagathaedu.com.br/resolucao-questoes-enem/fisica/eletricidade-1/14-enem-2018-ppl-baterias-de-litio-utilizadas-em-dispositivos-eletronicos-portateis-sao-constituidas-de-celulas.php",
+    "tipo": "comentario",
+    "trecho": "analise",
+    "credito": "Projeto Agatha"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Física",
+    "conteudo": "Fenômenos Elétricos e Magnéticos",
+    "topico": "Circuitos elétricos simples",
+    "subtopico": "Associação de pilhas em série e em paralelo: tensão e capacidade"
+   },
+   {
+    "disciplina": "Física",
+    "conteudo": "Fenômenos Elétricos e Magnéticos",
+    "topico": "Carga elétrica e corrente elétrica",
+    "subtopico": "Capacidade de carga em mAh"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** aplicar as regras de associação de geradores (série soma tensão; paralelo soma capacidade).\n\n**O que facilita:** as tensões são múltiplos exatos de 3,6 V.\n\n**O que dificulta:** as alternativas misturam \"série\" e \"paralelo\" na descrição; D e A escolhem a mesma bateria, mas só A descreve a montagem certa.\n\n**Dados do INEP:** H5 (dimensionar circuitos ou dispositivos elétricos de uso cotidiano); sem nível de dificuldade divulgado.",
+   "em_sala": "Use pilhas AA em suportes para montar associações em série e em paralelo, medir a tensão com multímetro e comparar quanto tempo um LED fica aceso.",
+   "atualidades": "Os pacotes de bateria de carros elétricos usam centenas ou milhares de células combinadas em série (para alta tensão) e em paralelo (para grande capacidade).",
+   "recursos": [
+    {
+     "titulo": "Questão 135 do ENEM 2018 PPL, caderno azul (dia 2): resolução comentada (Plataforma Assaad)",
+     "url": "https://plataformaassaad.com.br/?p=23703",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "ENEM 2018 PPL, questão 135 (caderno azul): resolução do Projeto Agatha",
+     "url": "https://projetoagathaedu.com.br/resolucao-questoes-enem/fisica/eletricidade-1/14-enem-2018-ppl-baterias-de-litio-utilizadas-em-dispositivos-eletronicos-portateis-sao-constituidas-de-celulas.php",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://plataformaassaad.com.br/?p=23703",
+   "https://projetoagathaedu.com.br/resolucao-questoes-enem/fisica/eletricidade-1/14-enem-2018-ppl-baterias-de-litio-utilizadas-em-dispositivos-eletronicos-portateis-sao-constituidas-de-celulas.php"
+  ]
+ },
+ "136": {
+  "enunciado": "O IMC é massa ÷ altura². O gráfico mostra o IMC de uma pessoa mês a mês em 2011: jan 29,5; fev 27,7; mar 27,1; abr 27,4; mai 28,3; jun 28,6; jul 27,7; ago 27,4; set 26,5; out 26,2; nov 27,1; dez 27,4.\n\nA pergunta: qual é a **mediana** desses valores mensais?",
+  "correta": "**1. Ordene os 12 valores:** 26,2; 26,5; 27,1; 27,1; 27,4; **27,4**; **27,4**; 27,7; 27,7; 28,3; 28,6; 29,5.\n\n**2. Com 12 valores (par), a mediana é a média dos dois centrais (6º e 7º):** (27,4 + 27,4) ÷ 2 = **27,40**. Resposta **A**. (Conferido em Python.)",
+  "distratores": {
+   "B": "27,55 = (27,4 + 27,7) ÷ 2: é a mediana dos valores **sem repetição** (26,2; 26,5; 27,1; 27,4; 27,7; 28,3; 28,6; 29,5), como se cada IMC contasse uma vez só (conferido). A média dos 12 valores, 27,575, também fica perto, mas não é igual.",
+   "C": "27,70 é a média do 8º e do 9º valores ordenados (ou o próprio valor que aparece em fevereiro e julho); não reproduzi um erro natural que leve a ele. Não é a posição central da lista ordenada.",
+   "D": "28,15 = (28,6 + 27,7) ÷ 2: tomou os valores de junho e julho (6º e 7º meses) **sem ordenar** (conferido).",
+   "E": "28,45 = (28,3 + 28,6) ÷ 2: valores de maio e junho, também sem ordenar e com a posição errada (conferido)."
+  },
+  "dica": "Leia os 12 valores, **coloque em ordem** e faça a média dos dois do meio.",
+  "recursos": [
+   {
+    "titulo": "Questão 136 do ENEM 2018 PPL, caderno azul (dia 2): resolução comentada (Plataforma Assaad)",
+    "url": "https://plataformaassaad.com.br/?p=23714",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Plataforma Assaad"
+   },
+   {
+    "titulo": "Questão resolvida sobre mediana (ENEM 2018 PPL), Blog do Vestibular",
+    "url": "https://www.blogdovestibular.com/questoes/questao-resolvida-sobre-mediana-enem-2018-ppl.html",
+    "tipo": "comentario",
+    "trecho": "analise",
+    "credito": "Blog do Vestibular"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos de estatística e probabilidade",
+    "topico": "medidas de tendência central (médias, moda e mediana)",
+    "subtopico": "Mediana de 12 valores lidos em gráfico de linhas"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos de estatística e probabilidade",
+    "topico": "representação e análise de dados",
+    "subtopico": "Leitura de gráfico de linhas"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** ler valores num gráfico de linhas e calcular a mediana de um conjunto par.\n\n**O que facilita:** os valores caem exatamente nas linhas de grade.\n\n**O que dificulta:** é preciso ler 12 pontos e **ordenar** antes de achar o centro; usar os meses do meio sem ordenar dá D (28,15), conferido. A expressão \"variação mensal\" também pode confundir, levando a calcular diferenças entre meses (cuja mediana, −0,3, não está nas alternativas).\n\n**Dados do INEP:** H27 (calcular medidas de tendência central ou de dispersão de um conjunto de dados expressos em uma tabela de frequências de dados agrupados (não em classes) ou em gráficos); dificílima (nota 962).",
+   "em_sala": "Peça aos alunos que registrem a temperatura máxima de 12 dias, ordenem e calculem média, moda e mediana, discutindo qual representa melhor o período.",
+   "atualidades": "Segundo o Ministério da Saúde (Vigitel), mais da metade dos adultos brasileiros tem excesso de peso pelo critério do IMC.",
+   "recursos": [
+    {
+     "titulo": "Questão 136 do ENEM 2018 PPL, caderno azul (dia 2): resolução comentada (Plataforma Assaad)",
+     "url": "https://plataformaassaad.com.br/?p=23714",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Questão resolvida sobre mediana (ENEM 2018 PPL), Blog do Vestibular",
+     "url": "https://www.blogdovestibular.com/questoes/questao-resolvida-sobre-mediana-enem-2018-ppl.html",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://plataformaassaad.com.br/?p=23714"
+  ]
+ },
+ "137": {
+  "enunciado": "Um carro com **50 L** no tanque roda até esgotar o combustível. O gráfico é uma reta que liga (0 km; 50 L) a (500 km; 0 L), passando por (100; 40), (200; 30)...\n\nA pergunta: qual expressão relaciona o combustível y (litros) e a distância x (km)?",
+  "correta": "A reta tem a forma y = a·x + b.\n\n- **b** (valor de y quando x = 0) = **50**.\n- **a** (inclinação) = (0 − 50) ÷ (500 − 0) = **−1/10** (o carro gasta 1 L a cada 10 km).\n\nLogo, y = −x/10 + 50. Resposta **B**.",
+  "distratores": {
+   "A": "y = −10x + 500 troca os papéis de x e y (é a reta com o combustível no eixo x); com x = 100 km daria y = −500 L.",
+   "C": "Inclinação certa, mas o coeficiente linear 500 é o ponto onde a reta corta o eixo x, não o eixo y; em x = 0 daria 500 L.",
+   "D": "Inclinação positiva: o combustível aumentaria com a distância, o oposto do gráfico.",
+   "E": "Inclinação positiva e coeficiente linear trocado: em x = 0 daria 500 L e cresceria."
+  },
+  "dica": "Onde a reta corta o eixo y? Quanto y cai a cada 100 km?",
+  "recursos": [
+   {
+    "titulo": "Questão 137 do ENEM 2018 PPL, caderno azul (dia 2): resolução comentada (Plataforma Assaad)",
+    "url": "https://plataformaassaad.com.br/?p=23713",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Plataforma Assaad"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos algébricos",
+    "topico": "funções algébricas do 1.º e do 2.º graus, polinomiais, racionais, exponenciais e logarítmicas",
+    "subtopico": "Função afim a partir do gráfico: coeficientes angular e linear"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos algébricos/geométricos",
+    "topico": "retas",
+    "subtopico": "Equação da reta por dois pontos"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** obter a lei de uma função afim a partir do gráfico.\n\n**O que facilita:** os pontos marcados têm valores redondos.\n\n**O que dificulta:** confundir os interceptos com os eixos (A e C) ou esquecer o sinal negativo (D e E). Teste rápido: substituir x = 0 e x = 500 em cada alternativa.\n\n**Dados do INEP:** H20 (interpretar gráfico cartesiano que represente relações entre grandezas); mediana (nota 735).",
+   "em_sala": "Peça aos alunos que anotem o hodômetro e os litros abastecidos de um carro da família e montem a reta combustível × distância.",
+   "atualidades": "O Programa Brasileiro de Etiquetagem Veicular (Inmetro) informa o consumo em km/L dos carros novos, justamente a inclinação dessa reta.",
+   "recursos": [
+    {
+     "titulo": "Questão 137 do ENEM 2018 PPL, caderno azul (dia 2): resolução comentada (Plataforma Assaad)",
+     "url": "https://plataformaassaad.com.br/?p=23713",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://plataformaassaad.com.br/?p=23713"
+  ]
+ },
+ "138": {
+  "enunciado": "A resistência elétrica **R** de um condutor homogêneo é **inversamente proporcional** à área **S** da sua seção transversal. As alternativas mostram cinco gráficos de R × S: (A) reta decrescente que corta os dois eixos; (B) curva que cai e corta o eixo S; (C) curva decrescente que se aproxima dos dois eixos sem tocá-los; (D) reta crescente pela origem; (E) curva decrescente que parte de um valor finito no eixo R.\n\nA pergunta: qual gráfico representa R em função de S?",
+  "correta": "Inversamente proporcional significa **R = k/S** (o produto R·S é constante). O gráfico é uma **hipérbole**:\n\n- quando S aumenta, R diminui, mas **nunca chega a zero**;\n- quando S tende a zero, R cresce sem limite.\n\nA curva que se aproxima dos dois eixos sem tocá-los é a **C**.",
+  "distratores": {
+   "A": "Reta decrescente é uma relação afim, não inversa: R chegaria a zero para uma área finita, o que não ocorre com R = k/S.",
+   "B": "A curva corta o eixo S: R seria zero para uma área finita, impossível em R = k/S.",
+   "D": "Reta crescente pela origem é proporcionalidade **direta**; R aumentaria com a área.",
+   "E": "Parece uma hipérbole, mas parte de um valor finito no eixo R (S = 0); em R = k/S, R cresce sem limite quando S tende a zero. É o formato de uma exponencial decrescente."
+  },
+  "dica": "Se R·S é constante, o que acontece com R quando S fica muito pequeno? E quando S fica muito grande?",
+  "recursos": [
+   {
+    "titulo": "Questão 138 do ENEM 2018 PPL, caderno azul (dia 2): resolução comentada (Plataforma Assaad)",
+    "url": "https://plataformaassaad.com.br/?p=23712",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Plataforma Assaad"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos algébricos",
+    "topico": "gráficos e funções",
+    "subtopico": "Gráfico de grandezas inversamente proporcionais (hipérbole)"
+   },
+   {
+    "disciplina": "Física",
+    "conteudo": "Fenômenos Elétricos e Magnéticos",
+    "topico": "Resistência elétrica e resistividade",
+    "subtopico": "Segunda lei de Ohm: R inversamente proporcional à área"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** reconhecer o gráfico de uma relação inversamente proporcional.\n\n**O que facilita:** A, B e D são claramente diferentes de uma hipérbole.\n\n**O que dificulta:** E é muito parecida com C; a diferença está no comportamento perto de S = 0 (E corta o eixo R).\n\n**Dados do INEP:** H15 (identificar a relação de dependência entre grandezas); difícil (nota 901).",
+   "em_sala": "Monte uma tabela com R·S = 12 (S = 1, 2, 3, 4, 6, 12) e peça que os alunos marquem os pontos e liguem; depois testem S = 0,5 e S = 0,1.",
+   "atualidades": "Por isso chuveiros potentes exigem fios mais grossos (maior área, menor resistência e menor aquecimento do fio).",
+   "recursos": [
+    {
+     "titulo": "Questão 138 do ENEM 2018 PPL, caderno azul (dia 2): resolução comentada (Plataforma Assaad)",
+     "url": "https://plataformaassaad.com.br/?p=23712",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://plataformaassaad.com.br/?p=23712"
+  ]
+ },
+ "139": {
+  "enunciado": "As figuras de duração musical seguem a ordem semibreve, mínima, semínima, colcheia, semicolcheia, fusa e semifusa; cada uma dura **metade** da anterior. A semibreve vale **1 unidade**.\n\nA pergunta: qual é a sequência das durações de mínima, semínima, colcheia, semicolcheia, fusa e semifusa?",
+  "correta": "Cada figura vale metade da anterior, a partir de 1:\n\n- mínima = 1/2\n- semínima = 1/4\n- colcheia = 1/8\n- semicolcheia = 1/16\n- fusa = 1/32\n- semifusa = 1/64\n\nÉ uma progressão geométrica de razão 1/2. Resposta **E**.",
+  "distratores": {
+   "A": "2, 4, 8, ... dá a **quantidade** de cada figura que cabe numa semibreve, não a duração de cada uma.",
+   "B": "Também conta quantidades (e ainda começa em 1, que é a semibreve), não durações.",
+   "C": "Começa em 1, que é a duração da semibreve, e não da mínima: está deslocada uma posição.",
+   "D": "1/2, 3/4, 7/8... são somas acumuladas (1/2 + 1/4, 1/2 + 1/4 + 1/8...), não a duração de cada figura."
+  },
+  "dica": "A semibreve vale 1. A mínima vale metade disso. E a seguinte?",
+  "recursos": [
+   {
+    "titulo": "Questão 139 do ENEM 2018 PPL, caderno azul (dia 2): resolução comentada (Plataforma Assaad)",
+    "url": "https://plataformaassaad.com.br/?p=23711",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Plataforma Assaad"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "sequências e progressões",
+    "subtopico": "Progressão geométrica de razão 1/2 nas figuras musicais"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "operações em conjuntos numéricos (naturais, inteiros, racionais e reais)",
+    "subtopico": "Frações e metades sucessivas"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** construir uma sequência (PG) a partir de uma regra verbal.\n\n**O que facilita:** a regra \"metade da anterior\" é direta.\n\n**O que dificulta:** confundir duração com quantidade (A e B) ou começar a sequência pela semibreve (C).\n\n**Dados do INEP:** H2 (identificar padrões numéricos ou princípios de contagem); mediana (nota 736).",
+   "em_sala": "Com um metrônomo ou palmas, faça a turma executar semibreve, mínimas e semínimas para \"ouvir\" a metade do tempo.",
+   "atualidades": "Aplicativos de música e editores de partitura usam essas frações para sincronizar instrumentos digitais (MIDI).",
+   "recursos": [
+    {
+     "titulo": "Questão 139 do ENEM 2018 PPL, caderno azul (dia 2): resolução comentada (Plataforma Assaad)",
+     "url": "https://plataformaassaad.com.br/?p=23711",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://plataformaassaad.com.br/?p=23711"
+  ]
+ },
+ "140": {
+  "enunciado": "Um coração está no plano com a ponta (ponto **A**) voltada para baixo, logo acima do eixo x, e o corpo do coração para cima. Ele sofre, nessa ordem: (1) reflexão no eixo x; (2) rotação de 90° anti-horária em torno de A; (3) reflexão no eixo y; (4) rotação de 45° horária em torno de A; (5) reflexão no eixo x. As alternativas mostram o coração em várias posições, com o rótulo \"A\" na ponta.\n\nA pergunta: qual é a posição final?",
+  "correta": "Acompanhe a direção **de A para o corpo do coração** (no início, \"para cima\"):\n\n1. Reflexão no eixo x: para cima → **para baixo**.\n2. Rotação de 90° anti-horária: para baixo → **para a direita**.\n3. Reflexão no eixo y: para a direita → **para a esquerda**.\n4. Rotação de 45° horária: para a esquerda → **para cima e para a esquerda** (diagonal).\n5. Reflexão no eixo x: para cima e esquerda → **para baixo e para a esquerda**.\n\nNo fim, o ponto A fica no **alto, à direita**, e o coração se estende para baixo e para a esquerda. Houve três reflexões (número ímpar), por isso o rótulo \"A\" aparece espelhado. Essa é a figura **C**.",
+  "distratores": {
+   "A": "O coração se estende para cima e para a direita de A: corresponde a errar o sentido de uma das reflexões ou rotações.",
+   "B": "A fica no alto à esquerda e o coração vai para baixo e para a direita: é a imagem espelhada da resposta (sobra ou falta uma reflexão no eixo y).",
+   "D": "A fica embaixo à direita e o coração vai para cima e para a esquerda: falta a última reflexão no eixo x.",
+   "E": "O coração está na horizontal (ponta para a direita): ignora a rotação de 45°."
+  },
+  "dica": "Siga só uma seta: a direção que vai da ponta A até o meio do coração. Aplique cada transformação a essa seta.",
+  "recursos": [
+   {
+    "titulo": "Questão 140 do ENEM 2018 PPL, caderno azul (dia 2): resolução comentada (Plataforma Assaad)",
+    "url": "https://plataformaassaad.com.br/?p=23710",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Plataforma Assaad"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos geométricos",
+    "topico": "simetrias de figuras planas ou espaciais",
+    "subtopico": "Composição de reflexões e rotações (isometrias)"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos algébricos/geométricos",
+    "topico": "plano cartesiano",
+    "subtopico": "Reflexão em relação aos eixos coordenados"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** compor isometrias (reflexões e rotações) e prever a posição final de uma figura.\n\n**O que facilita:** o coração é simétrico, então basta seguir a direção da ponta.\n\n**O que dificulta:** são cinco passos e os sentidos horário/anti-horário se confundem facilmente; um erro em qualquer etapa leva a outra alternativa. O detalhe do \"A\" espelhado confere o número ímpar de reflexões.\n\n**Dados do INEP:** H7 (identificar características de figuras planas ou espaciais); difícil (nota 863).",
+   "em_sala": "Recorte um coração de papel com a ponta marcada e peça que os alunos executem as cinco transformações sobre um plano cartesiano desenhado no caderno.",
+   "atualidades": "Programas de desenho e de jogos usam matrizes de rotação e reflexão para girar e espelhar objetos na tela.",
+   "recursos": [
+    {
+     "titulo": "Questão 140 do ENEM 2018 PPL, caderno azul (dia 2): resolução comentada (Plataforma Assaad)",
+     "url": "https://plataformaassaad.com.br/?p=23710",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://plataformaassaad.com.br/?p=23710"
+  ]
  }
 }
