@@ -66,6 +66,17 @@ SLUG = {
     136: "com-base-nessas-informacoes-o-banco-que-transferiu-maior-quantia-via-ted-e-o-banco",
     137: "primeira-das-parcelas-que-podera-ser-antecipada-junto-com-30a-e",
     138: "passando-pelo-ponto-qual-equacao-forneceria-maior-pontuacao",
+    144: "um-passageiro-ao-chegar-sala-de-embarque-desse-aeroporto-no-instante-indicado-visando-esperar-o",
+    146: "ordem-das-distancias-percorridas-pelas-equipes-alpha-beta-e-gama-e",
+    148: "o-numero-de-pessoas-alcancadas-pela-campanha-sera-dado-pela-expressao",
+    150: "com-o-objetivo-de-obter-maior-probabilidade-possivel-de-ganhar-o-premio-pessoa-deve-escolher",
+    153: "dispondo-apenas-dessa-medida-o-engenheiro-calculou-corretamente-medida-da-area-passeio",
+    156: "probabilidade-de-que-em-algum-dos-dias-letivos-de-fevereiro-esse-rapaz-tenha-apanhado-o-onibus",
+    157: "considere-que-nesse-mapa-o-segmento-de-reta-que-liga-o-navio-marca-tesouro-meca-76-cm",
+    161: "nestas-condicoes-maior-distancia-em-metro-que-dois-bombeiros-poderiam-ter-entre-eles-e",
+    166: "o-minimo-de-pontos-que-esse-estudante-precisa-obter-na-quarta-avaliacao-para-ser-aprovado-e",
+    173: "o-grafico-que-descreve-distancia-ponto-m-ao-ponto-o-em-funcao-tempo-entre-t0-e-tf-e",
+    174: "em-que-ano-empresa-atingiu-ou-atingira-densidade-de-100-bilhoes-de-transistores",
     135: "o-alemao-fritz-haber-recebeu-o-premio-nobel-de-quimica-de-1918-pelo-desenvolvimento-de-um-processo-v",
 }
 

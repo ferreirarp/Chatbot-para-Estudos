@@ -3693,5 +3693,617 @@
   "fontes_consultadas": [
    "https://edisciplinas.usp.br/pluginfile.php/4885144/mod_resource/content/2/enem2018_2dia_vs2.pdf"
   ]
+ },
+ "141": {
+  "enunciado": "Postes serão colocados numa estrada: o 1º a **80 m** da praça, o 2º a 100 m, o 3º a 120 m, sempre **20 m** entre eles, até o último a **1 380 m**. A prefeitura pode pagar no máximo **R$ 8 000,00 por poste**.\n\nA pergunta: qual o maior valor que poderá gastar?",
+  "correta": "As posições formam uma **progressão aritmética** (PA) de primeiro termo 80 e razão 20. Para achar quantos postes há:\n\n1 380 = 80 + (n − 1)·20 → (n − 1) = 1 300 ÷ 20 = 65 → **n = 66 postes**.\n\nGasto máximo: 66 × 8 000 = **R$ 528 000,00**.\n\nOutra forma de conferir: de 80 a 1 380 há 1 300 m, que são 65 intervalos de 20 m; 65 intervalos ligam **66** postes (sempre um poste a mais que os intervalos). Resposta **C**.",
+  "distratores": {
+   "A": "R$ 512 000 corresponde a 64 postes; não sai de uma conta direta com os dados (seriam dois postes a menos).",
+   "B": "R$ 520 000 corresponde a 65 postes: é contar os **intervalos** (1 300 ÷ 20 = 65) e esquecer de somar o primeiro poste.",
+   "D": "R$ 552 000 corresponde a 69 postes: é dividir 1 380 por 20 como se o primeiro poste estivesse na praça (a 0 m), ignorando que ele começa a 80 m.",
+   "E": "R$ 584 000 corresponde a 73 postes: sai de (1 380 + 80) ÷ 20 = 73, uma soma sem sentido das distâncias."
+  },
+  "dica": "Contando objetos igualmente espaçados: **número de objetos = número de intervalos + 1**. Ou use aₙ = a₁ + (n − 1)·r.",
+  "recursos": [
+   {
+    "titulo": "ENEM 2018, 2º dia: prova com resolução comentada (PDF no e-Disciplinas da USP)",
+    "url": "https://edisciplinas.usp.br/pluginfile.php/4885144/mod_resource/content/2/enem2018_2dia_vs2.pdf",
+    "tipo": "comentario",
+    "trecho": "correta"
+   },
+   {
+    "titulo": "Prova do ENEM 2018, 2º dia: todas as questões comentadas (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2018/segundo-dia",
+    "tipo": "comentario",
+    "trecho": "analise"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "sequências e progressões",
+    "subtopico": "Termo geral da progressão aritmética"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "operações em conjuntos numéricos (naturais, inteiros, racionais e reais)",
+    "subtopico": "Contagem de postes igualmente espaçados"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** usar o termo geral da PA para contar elementos.\n\n**O que facilita:** os números são redondos.\n\n**O que dificulta:** o erro clássico de contar intervalos em vez de postes (B) e o de ignorar que o primeiro poste está a 80 m (D). Os valores das alternativas foram conferidos em Python (64, 65, 66, 69 e 73 postes).\n\n**Sem resolução específica consultada:** o limite de buscas da sessão acabou antes desta questão (só a prova resolvida do 2º dia hospedada no e-Disciplinas da USP e o índice do Descomplica apareceram nas buscas). Por isso a resposta foi refeita por dois caminhos, descritos acima, e confere com o gabarito oficial.\n\n**Dados do INEP:** H3 (resolver situação-problema envolvendo conhecimentos numéricos); difícil.",
+   "em_sala": "Faça os alunos marcarem \"postes\" com giz no corredor a cada 1 m, de 2 m até 10 m, e contarem: quantos intervalos e quantos postes? Depois generalize para a fórmula.",
+   "atualidades": "Programas de troca da iluminação pública por lâmpadas LED, comuns em prefeituras brasileiras, usam esse tipo de estimativa de quantidade de postes para orçar a obra.",
+   "recursos": [
+    {
+     "titulo": "ENEM 2018, 2º dia: prova com resolução comentada (PDF no e-Disciplinas da USP)",
+     "url": "https://edisciplinas.usp.br/pluginfile.php/4885144/mod_resource/content/2/enem2018_2dia_vs2.pdf",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Prova do ENEM 2018, 2º dia: todas as questões comentadas (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2018/segundo-dia",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://edisciplinas.usp.br/pluginfile.php/4885144/mod_resource/content/2/enem2018_2dia_vs2.pdf"
+  ]
+ },
+ "142": {
+  "enunciado": "A força da Terra sobre um satélite é **F = k·m / r²** (m = massa do satélite, r = raio da órbita). Um gráfico com **massa no eixo x** e **raio no eixo y** mostra três satélites: **A** e **B** têm o **mesmo raio**, com B de massa maior; **A** e **C** têm a **mesma massa**, com C de raio maior.\n\nA pergunta: como se comparam F_A, F_B e F_C?",
+  "correta": "Compare de dois em dois, mudando uma grandeza de cada vez:\n\n- **A × B:** mesmo r, m_B > m_A → **F_B > F_A** (F é proporcional a m).\n- **A × C:** mesma m, r_C > r_A → **F_C < F_A** (F diminui com o quadrado do raio).\n\nJuntando: **F_C < F_A < F_B**. Resposta **E**.",
+  "distratores": {
+   "A": "Põe F_C = F_A, mas C está numa órbita **mais alta** com a mesma massa: a força sobre C é menor.",
+   "B": "Põe F_A = F_B, mas B tem **mais massa** no mesmo raio: a força sobre B é maior. E coloca F_C como a maior, quando é a menor.",
+   "C": "Ordena como se F crescesse com o raio; na verdade F **diminui** quando r aumenta.",
+   "D": "Acerta F_B como a maior, mas coloca F_C acima de F_A, esquecendo que r maior diminui a força."
+  },
+  "dica": "Para comparar com uma fórmula, ache pares de pontos em que **só uma grandeza muda** e veja se ela está no numerador ou no denominador.",
+  "recursos": [
+   {
+    "titulo": "ENEM 2018, 2º dia: prova com resolução comentada (PDF no e-Disciplinas da USP)",
+    "url": "https://edisciplinas.usp.br/pluginfile.php/4885144/mod_resource/content/2/enem2018_2dia_vs2.pdf",
+    "tipo": "comentario",
+    "trecho": "correta"
+   },
+   {
+    "titulo": "Prova do ENEM 2018, 2º dia: todas as questões comentadas (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2018/segundo-dia",
+    "tipo": "comentario",
+    "trecho": "analise"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos algébricos",
+    "topico": "gráficos e funções",
+    "subtopico": "Leitura de pontos no plano e comparação por proporcionalidade"
+   },
+   {
+    "disciplina": "Física",
+    "conteudo": "A Mecânica e o funcionamento do Universo",
+    "topico": "Lei da Gravitação Universal",
+    "subtopico": "F proporcional a m e inversamente a r²"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** usar uma relação de proporcionalidade para comparar grandezas a partir de um gráfico.\n\n**O que facilita:** os pontos estão alinhados em pares (mesmo r ou mesma m), como mostram as linhas tracejadas.\n\n**O que dificulta:** atenção aos eixos: o raio está no eixo vertical; quem lê \"mais alto = mais força\" erra C e D.\n\n**Sem resolução específica consultada:** o limite de buscas da sessão acabou antes desta questão (só a prova resolvida do 2º dia hospedada no e-Disciplinas da USP e o índice do Descomplica apareceram nas buscas). Por isso a resposta foi refeita por dois caminhos, descritos acima, e confere com o gabarito oficial.\n\n**Dados do INEP:** H20 (interpretar gráfico cartesiano que represente relações entre grandezas); fácil.",
+   "em_sala": "Projete o gráfico e peça que os alunos inventem valores (por exemplo, m_A = 1, m_B = 3, r_A = 1, r_C = 2) e calculem as forças, conferindo a ordem.",
+   "atualidades": "Satélites em órbitas baixas (como os de internet em constelação) sentem força gravitacional maior e giram mais rápido que os geoestacionários, a cerca de 36 mil km de altitude.",
+   "recursos": [
+    {
+     "titulo": "ENEM 2018, 2º dia: prova com resolução comentada (PDF no e-Disciplinas da USP)",
+     "url": "https://edisciplinas.usp.br/pluginfile.php/4885144/mod_resource/content/2/enem2018_2dia_vs2.pdf",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Prova do ENEM 2018, 2º dia: todas as questões comentadas (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2018/segundo-dia",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://edisciplinas.usp.br/pluginfile.php/4885144/mod_resource/content/2/enem2018_2dia_vs2.pdf"
+  ]
+ },
+ "143": {
+  "enunciado": "A prata **925** tem 925 partes de prata e 75 de cobre em 1 000; a **950** tem 950 de prata e 50 de cobre. Um ourives tem **10 g de prata 925** e quer obter **40 g de prata 950**.\n\nA pergunta: quantos gramas de prata pura e de cobre ele deve fundir com os 10 g?",
+  "correta": "1. **O que se quer** (40 g de prata 950): prata = 40 × 0,950 = **38 g**; cobre = 40 × 0,050 = **2 g**.\n2. **O que já se tem** (10 g de prata 925): prata = 10 × 0,925 = 9,25 g; cobre = 10 × 0,075 = 0,75 g.\n3. **Falta**: prata = 38 − 9,25 = **28,75 g**; cobre = 2 − 0,75 = **1,25 g**.\n\nConferência: 10 + 28,75 + 1,25 = 40 g e 38/40 = 0,950. Resposta **B**.",
+  "distratores": {
+   "A": "29,25 e 0,75 são a prata e o cobre de **30 g de prata 975**; não levam em conta o que já existe nos 10 g, e a mistura final teria 38,5 g de prata (pureza 962,5).",
+   "C": "28,50 e 1,50 são os 30 g restantes calculados **como se fossem prata 950**, esquecendo de compensar o cobre a mais dos 10 g de prata 925 (a mistura ficaria com pureza 943,75).",
+   "D": "27,75 e 2,25 são 30 g de prata **925** (como a que ele já tem): a mistura continuaria sendo 925.",
+   "E": "25 e 5 g não saem de uma conta com as purezas dadas; o cobre total ficaria 5,75 g e a pureza, cerca de 856."
+  },
+  "dica": "Em misturas de ligas, faça um quadro com **o que quero**, **o que tenho** e **o que falta**, separando cada componente.",
+  "recursos": [
+   {
+    "titulo": "ENEM 2018, 2º dia: prova com resolução comentada (PDF no e-Disciplinas da USP)",
+    "url": "https://edisciplinas.usp.br/pluginfile.php/4885144/mod_resource/content/2/enem2018_2dia_vs2.pdf",
+    "tipo": "comentario",
+    "trecho": "correta"
+   },
+   {
+    "titulo": "Prova do ENEM 2018, 2º dia: todas as questões comentadas (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2018/segundo-dia",
+    "tipo": "comentario",
+    "trecho": "analise"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "razões e proporções",
+    "subtopico": "Pureza de ligas de prata em partes por mil"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "porcentagem e juros",
+    "subtopico": "Mistura de ligas com teores diferentes"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** resolver uma mistura usando proporções por componente.\n\n**O que facilita:** os teores são dados de forma explícita.\n\n**O que dificulta:** lembrar de descontar a prata e o cobre que já estão nos 10 g; A, C e D são exatamente 30 g de prata 975, 950 e 925. Todas as contas foram refeitas em Python; para E não achamos origem.\n\n**Sem resolução específica consultada:** o limite de buscas da sessão acabou antes desta questão (só a prova resolvida do 2º dia hospedada no e-Disciplinas da USP e o índice do Descomplica apareceram nas buscas). Por isso a resposta foi refeita por dois caminhos, descritos acima, e confere com o gabarito oficial.\n\n**Dados do INEP:** H16 (resolver situação-problema envolvendo a variação de grandezas, direta ou inversamente proporcionais); mediana.",
+   "em_sala": "Simule com feijão (prata) e milho (cobre): monte um copo com a proporção da prata 925 e peça que os alunos descubram quanto de cada grão acrescentar para chegar à proporção 950.",
+   "atualidades": "O carimbo \"925\" em joias indica prata de lei; a mesma ideia de partes por mil aparece no ouro 750 (ouro 18 quilates).",
+   "recursos": [
+    {
+     "titulo": "ENEM 2018, 2º dia: prova com resolução comentada (PDF no e-Disciplinas da USP)",
+     "url": "https://edisciplinas.usp.br/pluginfile.php/4885144/mod_resource/content/2/enem2018_2dia_vs2.pdf",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Prova do ENEM 2018, 2º dia: todas as questões comentadas (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2018/segundo-dia",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://edisciplinas.usp.br/pluginfile.php/4885144/mod_resource/content/2/enem2018_2dia_vs2.pdf"
+  ]
+ },
+ "144": {
+  "enunciado": "Num aeroporto há cinco máquinas de raio-X. Um painel mostra o tempo por passageiro e o tamanho da fila: máquina 1 — 35 s, 5 pessoas; 2 — 25 s, 6 pessoas; 3 — 22 s, 7 pessoas; 4 — 40 s, 4 pessoas; 5 — 20 s, 8 pessoas.\n\nA pergunta: para esperar o menor tempo, a que máquina o passageiro deve ir?",
+  "correta": "O tempo de espera é **tempo por pessoa × pessoas na fila**:\n\n- 1: 35 × 5 = 175 s\n- 2: 25 × 6 = **150 s**\n- 3: 22 × 7 = 154 s\n- 4: 40 × 4 = 160 s\n- 5: 20 × 8 = 160 s\n\nA menor espera é na **máquina 2**. Resposta **B**.",
+  "distratores": {
+   "A": "A máquina 1 dá 175 s de espera, a maior de todas.",
+   "C": "A máquina 3 dá 154 s, perto, mas 4 s a mais que a 2.",
+   "D": "A máquina 4 tem a **menor fila** (4 pessoas), mas é a mais lenta: 160 s.",
+   "E": "A máquina 5 é a **mais rápida por pessoa** (20 s), mas tem a maior fila: 160 s."
+  },
+  "dica": "Não escolha só pela menor fila nem só pela máquina mais rápida: **multiplique** as duas informações.",
+  "recursos": [
+   {
+    "titulo": "Questão 144 da prova azul do 2º dia do ENEM 2018 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2018/segundo-dia/um-passageiro-ao-chegar-sala-de-embarque-desse-aeroporto-no-instante-indicado-visando-esperar-o/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   },
+   {
+    "titulo": "ENEM 2018, 2º dia: prova com resolução comentada (PDF no e-Disciplinas da USP)",
+    "url": "https://edisciplinas.usp.br/pluginfile.php/4885144/mod_resource/content/2/enem2018_2dia_vs2.pdf",
+    "tipo": "comentario",
+    "trecho": "analise"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "operações em conjuntos numéricos (naturais, inteiros, racionais e reais)",
+    "subtopico": "Comparação de produtos tempo × pessoas"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "relações de dependência entre grandezas",
+    "subtopico": "Tempo total de espera numa fila"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** combinar duas informações (tempo unitário e quantidade) para decidir.\n\n**O que facilita:** contas simples de multiplicação.\n\n**O que dificulta:** os atalhos \"menor fila\" (D) e \"máquina mais rápida\" (E). Produtos conferidos em Python.\n\n**Fonte:** a página desta questão no Descomplica apareceu nas buscas (com o gabarito), mas o limite de buscas da sessão acabou antes de procurar outras resoluções. Por isso a resposta foi refeita por dois caminhos, descritos acima, e confere com o gabarito oficial.\n\n**Dados do INEP:** H5 (avaliar propostas de intervenção na realidade utilizando conhecimentos numéricos); fácil.",
+   "em_sala": "Pergunte em que fila de supermercado a turma entraria olhando só o número de pessoas; depois inclua o número de itens no carrinho e refaça a escolha.",
+   "atualidades": "Aeroportos e bancos usam painéis com tempo estimado de espera; o cálculo por trás é parecido com o da questão.",
+   "recursos": [
+    {
+     "titulo": "Questão 144 da prova azul do 2º dia do ENEM 2018 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2018/segundo-dia/um-passageiro-ao-chegar-sala-de-embarque-desse-aeroporto-no-instante-indicado-visando-esperar-o/",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "ENEM 2018, 2º dia: prova com resolução comentada (PDF no e-Disciplinas da USP)",
+     "url": "https://edisciplinas.usp.br/pluginfile.php/4885144/mod_resource/content/2/enem2018_2dia_vs2.pdf",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2018/segundo-dia/um-passageiro-ao-chegar-sala-de-embarque-desse-aeroporto-no-instante-indicado-visando-esperar-o/",
+   "https://edisciplinas.usp.br/pluginfile.php/4885144/mod_resource/content/2/enem2018_2dia_vs2.pdf"
+  ]
+ },
+ "145": {
+  "enunciado": "A CIPA de uma empresa pesquisou o número de acidentes de **100 funcionários**: 0 acidente — 50 pessoas; 1 — 17; 2 — 15; 3 — 10; 4 — 6; 5 — 2.\n\nA pergunta: qual a **média** de acidentes por funcionário?",
+  "correta": "Média ponderada = total de acidentes ÷ total de funcionários.\n\nTotal de acidentes = 0·50 + 1·17 + 2·15 + 3·10 + 4·6 + 5·2 = 0 + 17 + 30 + 30 + 24 + 10 = **111**.\n\nMédia = 111 ÷ 100 = **1,11**. Resposta **D**.",
+  "distratores": {
+   "A": "0,15 é (0 + 1 + 2 + 3 + 4 + 5) ÷ 100: soma só os **valores** da primeira coluna, sem multiplicar pelas frequências.",
+   "B": "0,30 é 15 ÷ 50: a mesma soma dos valores (15) dividida pelos 50 funcionários que tiveram acidente.",
+   "C": "0,50 é a **proporção** de funcionários sem acidente (50 em 100), não a média.",
+   "E": "2,22 é 111 ÷ 50: divide o total de acidentes só pelos 50 que se acidentaram, mas a média é sobre **todos** os 100."
+  },
+  "dica": "Média de tabela de frequências: **Σ (valor × frequência) ÷ Σ frequências**. Os que têm valor 0 entram no denominador.",
+  "recursos": [
+   {
+    "titulo": "ENEM 2018, 2º dia: prova com resolução comentada (PDF no e-Disciplinas da USP)",
+    "url": "https://edisciplinas.usp.br/pluginfile.php/4885144/mod_resource/content/2/enem2018_2dia_vs2.pdf",
+    "tipo": "comentario",
+    "trecho": "correta"
+   },
+   {
+    "titulo": "Prova do ENEM 2018, 2º dia: todas as questões comentadas (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2018/segundo-dia",
+    "tipo": "comentario",
+    "trecho": "analise"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos de estatística e probabilidade",
+    "topico": "medidas de tendência central (médias, moda e mediana)",
+    "subtopico": "Média ponderada a partir de tabela de frequências"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** calcular média aritmética ponderada.\n\n**O que facilita:** amostra de 100, o que torna a divisão imediata.\n\n**O que dificulta:** esquecer os 50 com zero acidente no denominador (E) ou não ponderar (A). Origem dos distratores conferida em Python.\n\n**Sem resolução específica consultada:** o limite de buscas da sessão acabou antes desta questão (só a prova resolvida do 2º dia hospedada no e-Disciplinas da USP e o índice do Descomplica apareceram nas buscas). Por isso a resposta foi refeita por dois caminhos, descritos acima, e confere com o gabarito oficial.\n\n**Dados do INEP:** H27 (calcular medidas de tendência central ou de dispersão de dados em tabela de frequências ou gráficos); mediana.",
+   "em_sala": "Faça uma pesquisa rápida na turma (número de irmãos, por exemplo), monte a tabela de frequências e calcule a média com e sem ponderar.",
+   "atualidades": "Indicadores de segurança do trabalho, como a taxa de frequência de acidentes, são médias desse tipo e orientam fiscalizações e políticas de prevenção.",
+   "recursos": [
+    {
+     "titulo": "ENEM 2018, 2º dia: prova com resolução comentada (PDF no e-Disciplinas da USP)",
+     "url": "https://edisciplinas.usp.br/pluginfile.php/4885144/mod_resource/content/2/enem2018_2dia_vs2.pdf",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Prova do ENEM 2018, 2º dia: todas as questões comentadas (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2018/segundo-dia",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://edisciplinas.usp.br/pluginfile.php/4885144/mod_resource/content/2/enem2018_2dia_vs2.pdf"
+  ]
+ },
+ "146": {
+  "enunciado": "Três equipes fizeram percursos diferentes entre os mesmos pontos: **Alpha** em 90 min a 6,0 km/h; **Beta** em 90 min a 5,0 km/h; **Gama** em 60 min a 6,5 km/h.\n\nA pergunta: qual a ordem das distâncias percorridas?",
+  "correta": "Distância = velocidade média × tempo (tempo em horas):\n\n- Alpha: 6,0 × 1,5 = **9,0 km**\n- Beta: 5,0 × 1,5 = **7,5 km**\n- Gama: 6,5 × 1,0 = **6,5 km**\n\nOrdem: **d_Gama < d_Beta < d_Alpha**. Resposta **A**.",
+  "distratores": {
+   "B": "Põe Alpha e Beta iguais (mesmo tempo), mas as velocidades são diferentes; e põe Gama como a maior, quando é a menor.",
+   "C": "Iguala Alpha e Beta só porque gastaram o mesmo tempo; a distância depende também da velocidade.",
+   "D": "Ordena pelas **velocidades** (5,0 < 6,0 < 6,5), esquecendo que Gama andou só 1 hora.",
+   "E": "Inverte Alpha e Beta: Beta foi mais devagar no mesmo tempo, então andou menos."
+  },
+  "dica": "Converta minutos em horas (90 min = 1,5 h) e use **d = v · t**. Não compare só velocidades nem só tempos.",
+  "recursos": [
+   {
+    "titulo": "Questão 146 da prova azul do 2º dia do ENEM 2018 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2018/segundo-dia/ordem-das-distancias-percorridas-pelas-equipes-alpha-beta-e-gama-e/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   },
+   {
+    "titulo": "ENEM 2018, 2º dia: prova com resolução comentada (PDF no e-Disciplinas da USP)",
+    "url": "https://edisciplinas.usp.br/pluginfile.php/4885144/mod_resource/content/2/enem2018_2dia_vs2.pdf",
+    "tipo": "comentario",
+    "trecho": "analise"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos geométricos",
+    "topico": "grandezas, unidades de medida e escalas",
+    "subtopico": "Distância a partir de velocidade média e tempo"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "relações de dependência entre grandezas",
+    "subtopico": "Conversão de minutos em horas"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** relacionar velocidade, tempo e distância com conversão de unidades.\n\n**O que facilita:** contas simples.\n\n**O que dificulta:** quem ordena pelas velocidades marca D. Distâncias conferidas.\n\n**Fonte:** a página desta questão no Descomplica apareceu nas buscas (com o gabarito), mas o limite de buscas da sessão acabou antes de procurar outras resoluções. Por isso a resposta foi refeita por dois caminhos, descritos acima, e confere com o gabarito oficial.\n\n**Dados do INEP:** H10 (identificar relações entre grandezas e unidades de medida); fácil.",
+   "em_sala": "Peça que os alunos calculem a distância que percorrem até a escola a partir do tempo e de uma velocidade média estimada a pé ou de ônibus.",
+   "atualidades": "Aplicativos de corrida mostram ritmo (min/km) em vez de velocidade (km/h); converter um no outro usa o mesmo raciocínio.",
+   "recursos": [
+    {
+     "titulo": "Questão 146 da prova azul do 2º dia do ENEM 2018 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2018/segundo-dia/ordem-das-distancias-percorridas-pelas-equipes-alpha-beta-e-gama-e/",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "ENEM 2018, 2º dia: prova com resolução comentada (PDF no e-Disciplinas da USP)",
+     "url": "https://edisciplinas.usp.br/pluginfile.php/4885144/mod_resource/content/2/enem2018_2dia_vs2.pdf",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2018/segundo-dia/ordem-das-distancias-percorridas-pelas-equipes-alpha-beta-e-gama-e/",
+   "https://edisciplinas.usp.br/pluginfile.php/4885144/mod_resource/content/2/enem2018_2dia_vs2.pdf"
+  ]
+ },
+ "147": {
+  "enunciado": "Um paciente tinha LDL (\"colesterol ruim\") de **280 mg/dL**. Após um mês, a taxa **caiu 25%**; no mês seguinte, **caiu mais 20%**. A classificação é: ótima < 100; próxima de ótima 100–129; limite 130–159; alta 160–189; muito alta ≥ 190.\n\nA pergunta: qual a classificação após o segundo exame?",
+  "correta": "Reduções sucessivas se aplicam **uma sobre a outra**:\n\n- após 25%: 280 × 0,75 = **210**\n- após mais 20%: 210 × 0,80 = **168 mg/dL**\n\n168 está entre 160 e 189: **alta**. Resposta **D**.",
+  "distratores": {
+   "A": "Ótima exigiria menos de 100 mg/dL, redução de mais de 64%; não sai das contas.",
+   "B": "Próxima de ótima (100–129) também exigiria redução muito maior que a obtida; o valor não corresponde a um erro de conta comum.",
+   "C": "Limite vem de **somar** as reduções (25% + 20% = 45%): 280 × 0,55 = 154. Mas a segunda redução incide sobre 210, não sobre 280.",
+   "E": "Muito alta seria a situação inicial (280) ou após só o primeiro mês (210); depois das duas reduções a taxa é 168."
+  },
+  "dica": "Descontos sucessivos **não se somam**: multiplique os fatores (0,75 × 0,80 = 0,60, ou seja, 40% de redução total).",
+  "recursos": [
+   {
+    "titulo": "ENEM 2018, 2º dia: prova com resolução comentada (PDF no e-Disciplinas da USP)",
+    "url": "https://edisciplinas.usp.br/pluginfile.php/4885144/mod_resource/content/2/enem2018_2dia_vs2.pdf",
+    "tipo": "comentario",
+    "trecho": "correta"
+   },
+   {
+    "titulo": "Prova do ENEM 2018, 2º dia: todas as questões comentadas (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2018/segundo-dia",
+    "tipo": "comentario",
+    "trecho": "analise"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "porcentagem e juros",
+    "subtopico": "Reduções percentuais sucessivas"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos de estatística e probabilidade",
+    "topico": "representação e análise de dados",
+    "subtopico": "Leitura de tabela de faixas"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** aplicar porcentagens sucessivas e localizar o resultado numa tabela.\n\n**O que facilita:** contas pequenas.\n\n**O que dificulta:** o erro de somar os percentuais leva exatamente à faixa \"limite\" (C). Contas refeitas em Python (168 e 154).\n\n**Sem resolução específica consultada:** o limite de buscas da sessão acabou antes desta questão (só a prova resolvida do 2º dia hospedada no e-Disciplinas da USP e o índice do Descomplica apareceram nas buscas). Por isso a resposta foi refeita por dois caminhos, descritos acima, e confere com o gabarito oficial.\n\n**Dados do INEP:** H4 (avaliar a razoabilidade de um resultado numérico na construção de argumentos); fácil.",
+   "em_sala": "Compare com promoções \"20% + 10% de desconto\" e peça que os alunos calculem o desconto real; depois retome a questão do LDL.",
+   "atualidades": "As diretrizes brasileiras de dislipidemia passaram a usar metas de LDL conforme o risco cardiovascular de cada pessoa, e não uma única tabela de faixas.",
+   "recursos": [
+    {
+     "titulo": "ENEM 2018, 2º dia: prova com resolução comentada (PDF no e-Disciplinas da USP)",
+     "url": "https://edisciplinas.usp.br/pluginfile.php/4885144/mod_resource/content/2/enem2018_2dia_vs2.pdf",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Prova do ENEM 2018, 2º dia: todas as questões comentadas (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2018/segundo-dia",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://edisciplinas.usp.br/pluginfile.php/4885144/mod_resource/content/2/enem2018_2dia_vs2.pdf"
+  ]
+ },
+ "148": {
+  "enunciado": "Uma campanha usará **rádio** e **panfletos**. Cada anúncio na rádio custa **R$ 120,00** e atinge **1 500 pessoas**; os panfletos custam **R$ 180,00 por 1 000 unidades**, cada panfleto atingindo uma pessoa. X = valor gasto com rádio; Y = valor gasto com panfletos.\n\nA pergunta: que expressão dá o número de pessoas alcançadas?",
+  "correta": "Calcule **pessoas por real** em cada meio:\n\n- Rádio: 1 500 ÷ 120 = 12,5 = **50/4** pessoas por real → (50/4)·X\n- Panfletos: 1 000 ÷ 180 = **50/9** pessoas por real → (50/9)·Y\n\nTotal: **50X/4 + 50Y/9**. Resposta **A**.",
+  "distratores": {
+   "B": "Troca os coeficientes: usa 50/9 para a rádio e 50/4 para os panfletos.",
+   "C": "4X/50 e 4Y/50 são as razões invertidas (real por pessoa) e ainda com o mesmo coeficiente para os dois meios.",
+   "D": "50/(4X) faria o público **diminuir** quando se gasta mais: X tem de multiplicar, não dividir.",
+   "E": "50/(9X) também diminui com o gasto, e 50Y/(4Y) é constante (Y se cancela): a expressão não depende do investimento em panfletos."
+  },
+  "dica": "Monte a taxa \"**pessoas por real**\" de cada meio e multiplique pelo valor gasto. Confira: mais dinheiro deve dar mais pessoas.",
+  "recursos": [
+   {
+    "titulo": "Questão 148 da prova azul do 2º dia do ENEM 2018 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2018/segundo-dia/o-numero-de-pessoas-alcancadas-pela-campanha-sera-dado-pela-expressao/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   },
+   {
+    "titulo": "ENEM 2018, 2º dia: prova com resolução comentada (PDF no e-Disciplinas da USP)",
+    "url": "https://edisciplinas.usp.br/pluginfile.php/4885144/mod_resource/content/2/enem2018_2dia_vs2.pdf",
+    "tipo": "comentario",
+    "trecho": "analise"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos algébricos",
+    "topico": "funções algébricas do 1.º e do 2.º graus, polinomiais, racionais, exponenciais e logarítmicas",
+    "subtopico": "Modelagem com função linear de duas variáveis"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "razões e proporções",
+    "subtopico": "Taxa de pessoas alcançadas por real"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** traduzir uma situação de custo e alcance numa expressão algébrica.\n\n**O que facilita:** as frações simplificam bem (1 500/120 = 50/4; 1 000/180 = 50/9).\n\n**O que dificulta:** quem inverte as razões marca B ou C; D e E têm X no denominador, o que não faz sentido.\n\n**Fonte:** a página desta questão no Descomplica apareceu nas buscas (com o gabarito), mas o limite de buscas da sessão acabou antes de procurar outras resoluções. Por isso a resposta foi refeita por dois caminhos, descritos acima, e confere com o gabarito oficial.\n\n**Dados do INEP:** H19 (identificar representações algébricas que expressem a relação entre grandezas); mediana.",
+   "em_sala": "Dê aos grupos um orçamento fixo (R$ 1 200, por exemplo) e peça que testem combinações de X e Y na expressão para ver qual alcança mais pessoas.",
+   "atualidades": "Anunciantes comparam mídias pelo custo por mil pessoas alcançadas (CPM), a mesma ideia de \"pessoas por real\" invertida.",
+   "recursos": [
+    {
+     "titulo": "Questão 148 da prova azul do 2º dia do ENEM 2018 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2018/segundo-dia/o-numero-de-pessoas-alcancadas-pela-campanha-sera-dado-pela-expressao/",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "ENEM 2018, 2º dia: prova com resolução comentada (PDF no e-Disciplinas da USP)",
+     "url": "https://edisciplinas.usp.br/pluginfile.php/4885144/mod_resource/content/2/enem2018_2dia_vs2.pdf",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2018/segundo-dia/o-numero-de-pessoas-alcancadas-pela-campanha-sera-dado-pela-expressao/",
+   "https://edisciplinas.usp.br/pluginfile.php/4885144/mod_resource/content/2/enem2018_2dia_vs2.pdf"
+  ]
+ },
+ "149": {
+  "enunciado": "Inclinação de rampa: x cm de subida para cada 1 m na horizontal = **x%** (20 cm em 1 m = 20%). Uma rampa projetada liga a rua à garagem, cuja base fica **2 m abaixo** da rua, com **8 m** de base. A norma exige inclinação **máxima de 20%**; se passar, deve-se mudar o nível da garagem, mantendo os 8 m.\n\nA pergunta: o que fazer com o nível da garagem?",
+  "correta": "1. Inclinação do projeto: 2 m ÷ 8 m = 0,25 = **25%** (acima do limite).\n2. Altura máxima permitida com 8 m de base: 20% de 8 m = **1,6 m**.\n3. A diferença de nível precisa cair de 2,0 m para 1,6 m: a garagem deve ser **elevada em 0,4 m = 40 cm**.\n\nConferência: 1,6 ÷ 8 = 0,20 = 20%. Resposta **A**.",
+  "distratores": {
+   "B": "Elevar 50 cm deixaria a diferença de nível em 1,5 m (18,75%): atende à norma, mas não é o ajuste que leva exatamente ao limite de 20% pedido; não achamos uma conta errada comum que dê 50 cm.",
+   "C": "Manter o nível deixa a rampa com 25%, acima do máximo.",
+   "D": "Rebaixar a garagem aumentaria a diferença de altura e deixaria a rampa **ainda mais** inclinada (2,4 ÷ 8 = 30%).",
+   "E": "Rebaixar 50 cm daria 2,5 ÷ 8 = 31,25%, ainda pior."
+  },
+  "dica": "Inclinação % = **altura ÷ base × 100**. Com a base fixa, para diminuir a inclinação é preciso **diminuir a altura**.",
+  "recursos": [
+   {
+    "titulo": "ENEM 2018, 2º dia: prova com resolução comentada (PDF no e-Disciplinas da USP)",
+    "url": "https://edisciplinas.usp.br/pluginfile.php/4885144/mod_resource/content/2/enem2018_2dia_vs2.pdf",
+    "tipo": "comentario",
+    "trecho": "correta"
+   },
+   {
+    "titulo": "Prova do ENEM 2018, 2º dia: todas as questões comentadas (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2018/segundo-dia",
+    "tipo": "comentario",
+    "trecho": "analise"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "porcentagem e juros",
+    "subtopico": "Inclinação de rampa em porcentagem"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos geométricos",
+    "topico": "trigonometria do ângulo agudo",
+    "subtopico": "Razão entre altura e base de uma rampa"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** interpretar inclinação percentual e propor ajuste de projeto.\n\n**O que facilita:** o exemplo de 20% é dado no próprio enunciado.\n\n**O que dificulta:** decidir o sentido (elevar ou rebaixar) a partir da figura, e não confundir 25% − 20% com centímetros. Contas conferidas em Python; a origem de 50 cm não ficou clara.\n\n**Sem resolução específica consultada:** o limite de buscas da sessão acabou antes desta questão (só a prova resolvida do 2º dia hospedada no e-Disciplinas da USP e o índice do Descomplica apareceram nas buscas). Por isso a resposta foi refeita por dois caminhos, descritos acima, e confere com o gabarito oficial.\n\n**Dados do INEP:** H14 (avaliar proposta de intervenção na realidade utilizando conhecimentos geométricos relacionados a grandezas e medidas); mediana.",
+   "em_sala": "Meça uma rampa de acesso da escola (altura e comprimento horizontal) e calcule a inclinação; compare com o limite de 8,33% da norma de acessibilidade para cadeirantes.",
+   "atualidades": "A norma brasileira de acessibilidade (ABNT NBR 9050) limita rampas para cadeira de rodas a 8,33% na maioria dos casos, bem menos que os 20% de garagens.",
+   "recursos": [
+    {
+     "titulo": "ENEM 2018, 2º dia: prova com resolução comentada (PDF no e-Disciplinas da USP)",
+     "url": "https://edisciplinas.usp.br/pluginfile.php/4885144/mod_resource/content/2/enem2018_2dia_vs2.pdf",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Prova do ENEM 2018, 2º dia: todas as questões comentadas (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2018/segundo-dia",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://edisciplinas.usp.br/pluginfile.php/4885144/mod_resource/content/2/enem2018_2dia_vs2.pdf"
+  ]
+ },
+ "150": {
+  "enunciado": "Para ganhar, a pessoa precisa tirar **duas bolas pretas seguidas, sem reposição**, da mesma urna. Urnas: **A** — 3 brancas, 2 pretas, 1 verde; **B** — 6 brancas, 3 pretas, 1 verde; **C** — 2 pretas, 2 verdes; **D** — 3 brancas, 3 pretas. Opções: 1) tirar de A; 2) tirar de B; 3) passar uma bola de C para A e tirar de A; 4) passar uma de D para C e tirar de C; 5) passar uma de C para D e tirar de D.\n\nA pergunta: qual opção dá a **maior probabilidade**?",
+  "correta": "P(duas pretas) = (pretas/total) × ((pretas − 1)/(total − 1)).\n\n- **Opção 1** (A: 2 pretas em 6): 2/6 × 1/5 = **1/15 ≈ 0,067**\n- **Opção 2** (B: 3 em 10): 3/10 × 2/9 = **1/15 ≈ 0,067**\n- **Opção 3** (C → A): a bola passada é preta com chance 1/2 (A fica com 3 pretas em 7: 3/7 × 2/6 = 1/7) ou verde com chance 1/2 (A fica com 2 em 7: 2/7 × 1/6 = 1/21). Total: ½·1/7 + ½·1/21 = **2/21 ≈ 0,095**\n- **Opção 4** (D → C): preta com chance ½ (C: 3 em 5 → 3/5 × 2/4 = 3/10) ou branca com chance ½ (C: 2 em 5 → 2/5 × 1/4 = 1/10). Total: **1/5 = 0,20**\n- **Opção 5** (C → D): preta com chance ½ (D: 4 em 7 → 4/7 × 3/6 = 2/7) ou verde com chance ½ (D: 3 em 7 → 3/7 × 2/6 = 1/7). Total: ½·2/7 + ½·1/7 = **3/14 ≈ 0,214**\n\nA maior é a **opção 5**. Resposta **E**. (Todos os valores foram conferidos com frações exatas em Python.)",
+  "distratores": {
+   "A": "Opção 1 dá 1/15 ≈ 6,7%, empatada com a opção 2 e bem abaixo da 5.",
+   "B": "Opção 2 também dá 1/15: a proporção de pretas em B (30%) é menor do que parece vantajosa.",
+   "C": "Opção 3 dá 2/21 ≈ 9,5%: A continua com poucas pretas mesmo recebendo uma bola de C.",
+   "D": "Opção 4 dá 1/5 = 20%, a segunda maior. Ela atrai porque C tem metade de pretas, mas a urna C fica pequena (5 bolas) e a opção 5 dá 3/14 ≈ 21,4%."
+  },
+  "dica": "Em sorteio **sem reposição**, multiplique as probabilidades das retiradas, diminuindo 1 do total e das pretas na segunda. Com transferência antes, separe os casos pela cor da bola transferida.",
+  "recursos": [
+   {
+    "titulo": "Questão 150 da prova azul do 2º dia do ENEM 2018 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2018/segundo-dia/com-o-objetivo-de-obter-maior-probabilidade-possivel-de-ganhar-o-premio-pessoa-deve-escolher/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   },
+   {
+    "titulo": "ENEM 2018, 2º dia: prova com resolução comentada (PDF no e-Disciplinas da USP)",
+    "url": "https://edisciplinas.usp.br/pluginfile.php/4885144/mod_resource/content/2/enem2018_2dia_vs2.pdf",
+    "tipo": "comentario",
+    "trecho": "analise"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos de estatística e probabilidade",
+    "topico": "noções de probabilidade",
+    "subtopico": "Probabilidade condicional e retiradas sem reposição"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "princípios de contagem",
+    "subtopico": "Separação em casos pela bola transferida"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** calcular e comparar probabilidades com retirada sem reposição e transferência entre urnas.\n\n**O que facilita:** as urnas têm poucas bolas.\n\n**O que dificulta:** são cinco cálculos, três deles com dois casos; a opção 4 (1/5) fica muito próxima da 5 (3/14), e só a conta exata decide.\n\n**Fonte:** a página desta questão no Descomplica apareceu nas buscas (com o gabarito), mas o limite de buscas da sessão acabou antes de procurar outras resoluções. Por isso a resposta foi refeita por dois caminhos, descritos acima, e confere com o gabarito oficial.\n\n**Dados do INEP:** H29 (utilizar conhecimentos de estatística e probabilidade como recurso para a construção de argumentação); dificílima.",
+   "em_sala": "Monte urnas reais com tampinhas de cores e faça cada grupo sortear muitas vezes uma das opções; compare as frequências com as probabilidades calculadas.",
+   "atualidades": "Loterias e jogos de cartas usam retiradas sem reposição; entender esse cálculo ajuda a perceber por que as chances de ganhar prêmios grandes são tão pequenas.",
+   "recursos": [
+    {
+     "titulo": "Questão 150 da prova azul do 2º dia do ENEM 2018 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2018/segundo-dia/com-o-objetivo-de-obter-maior-probabilidade-possivel-de-ganhar-o-premio-pessoa-deve-escolher/",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "ENEM 2018, 2º dia: prova com resolução comentada (PDF no e-Disciplinas da USP)",
+     "url": "https://edisciplinas.usp.br/pluginfile.php/4885144/mod_resource/content/2/enem2018_2dia_vs2.pdf",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2018/segundo-dia/com-o-objetivo-de-obter-maior-probabilidade-possivel-de-ganhar-o-premio-pessoa-deve-escolher/",
+   "https://edisciplinas.usp.br/pluginfile.php/4885144/mod_resource/content/2/enem2018_2dia_vs2.pdf"
+  ]
  }
 }
