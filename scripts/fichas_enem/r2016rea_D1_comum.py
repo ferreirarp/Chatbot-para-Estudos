@@ -27,6 +27,7 @@ FILC = "Filosofia: períodos e temas (complemento)"
 ASSAAD = {
     1: "https://plataformaassaad.com.br/?p=24128",
     2: "https://plataformaassaad.com.br/?p=24134",
+    3: "https://plataformaassaad.com.br/?p=24137",
     4: "https://plataformaassaad.com.br/?p=24140",
     6: "https://plataformaassaad.com.br/?p=24145",
     11: "https://plataformaassaad.com.br/?p=24287",
@@ -44,6 +45,7 @@ ASSAAD = {
     35: "https://plataformaassaad.com.br/?p=24123",
     44: "https://plataformaassaad.com.br/?p=24169",
     45: "https://plataformaassaad.com.br/?p=24171",
+    46: "https://plataformaassaad.com.br/?p=24177",
     47: "https://plataformaassaad.com.br/?p=24179",
     49: "https://plataformaassaad.com.br/?p=24183",
     51: "https://plataformaassaad.com.br/?p=24319",
@@ -62,8 +64,20 @@ ASSAAD = {
     71: "https://plataformaassaad.com.br/?p=24643",
     73: "https://plataformaassaad.com.br/?p=24661",
     76: "https://plataformaassaad.com.br/?p=24671",
+    77: "https://plataformaassaad.com.br/?p=24676",
+    78: "https://plataformaassaad.com.br/?p=24683",
+    79: "https://plataformaassaad.com.br/?p=24727",
+    80: "https://plataformaassaad.com.br/?p=24731",
     81: "https://plataformaassaad.com.br/?p=24736",
+    82: "https://plataformaassaad.com.br/?p=24739",
+    83: "https://plataformaassaad.com.br/?p=24743",
     84: "https://plataformaassaad.com.br/?p=24750",
+    85: "https://plataformaassaad.com.br/?p=24756",
+    86: "https://plataformaassaad.com.br/?p=24760",
+    87: "https://plataformaassaad.com.br/?p=24762",
+    88: "https://plataformaassaad.com.br/?p=24765",
+    89: "https://plataformaassaad.com.br/?p=24770",
+    90: "https://plataformaassaad.com.br/?p=24774",
 }
 
 # Projeto Agatha ("enem 2016 3 aplicacao"), vistos em busca
@@ -71,6 +85,14 @@ AGATHA = {
     55: "https://projetoagathaedu.com.br/resolucao-questoes-enem/fisica/eletricidade-2/01-enem-2016-3-aplicacao-uma-familia-adquiriu-um-televisor-e-no-manual-do-usuario-constavam-a.php",
     68: "https://projetoagathaedu.com.br/resolucao-questoes-enem/fisica/eletromagnetismo/07-enem-2016-3-aplicacao-em-midias-opticas-como-c-ds-dvds-e-blue-rays-a-informacao-e-representada-na-forma-de.php",
     72: "https://projetoagathaedu.com.br/resolucao-questoes-enem/biologia/ecologia-4/04-enem-2016-3-aplicacao-na-tirinha-o-processo-mencionado-pelo-molusco-esta-relacionado-a-um-mecanismo-de.php",
+    78: "https://projetoagathaedu.com.br/resolucao-questoes-enem/fisica/ondulatoria-1/19-enem-2016-3-aplicacao-em-26-de-dezembro-de-2004-um-tsunami-devastador-originado-a-partir-de-um-terremoto.php",
+    80: "https://projetoagathaedu.com.br/resolucao-questoes-enem/biologia/genetica-1/22-enem-2016-3-aplicacao-os-individuos-de-uma-populacao-de-uma-pequena-cidade-fundada-por-uma-familia-de.php",
+    82: "https://projetoagathaedu.com.br/resolucao-questoes-enem/fisica/eletricidade-2/03-enem-2016-3-aplicacao-o-choque-eletrico-e-uma-sensacao-provocada-pela-passagem-de-corrente.php",
+    83: "https://projetoagathaedu.com.br/resolucao-questoes-enem/fisica/eletricidade-2/04-enem-2016-3-aplicacao-em-um-laboratorio-sao-apresentados-aos-alunos-uma-lampada-com.php",
+    85: "https://projetoagathaedu.com.br/resolucao-questoes-enem/biologia/genetica-1/23-enem-2016-3-aplicacao-para-verificar-a-eficacia-do-teste-de-dna-na-determinacao-de-paternidade-cinco.php",
+    86: "https://projetoagathaedu.com.br/resolucao-questoes-enem/biologia/ecologia-4/06-enem-2016-3-aplicacao-para-o-consumidor-e-praticamente-impossivel-identificar-a-diferenca-entre-a-sacola.php",
+    87: "https://projetoagathaedu.com.br/resolucao-questoes-enem/fisica/fisica-moderna/06-enem-2016-ppl-algumas-criancas-ao-brincarem-de-esconde-esconde-tapam-os-olhos-com-as-maos-acreditando-que-ao.php",
+    88: "https://projetoagathaedu.com.br/resolucao-questoes-enem/biologia/ecologia-4/07-enem-2016-3-aplicacao-o-descarte-do-oleo-de-cozinha-na-rede-de-esgotos-gera-diversos-problemas-ambientais.php",
 }
 novo("ag16p_quim", "Química: Enem 2016, 3ª aplicação, questões resolvidas (Projeto Agatha)",
      "https://www.projetoagathaedu.com.br/questoes-enem/resolucao-quimica/por-ano/2016-3.php", "comentario")
