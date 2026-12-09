@@ -1,0 +1,186 @@
+#!/usr/bin/env python3
+"""ENEM 2018, aplicação regular, 1º dia (caderno 1, azul): fichas das questões 1 a 5 (inglês e espanhol)."""
+from base import cl, mc, salvar
+from r2018reg_D1_fontes import PROVA, fontes, inep, recs, recsp, registrar
+
+registrar()
+ING, ESP = "Língua Inglesa", "Língua Espanhola"
+LE = "Língua estrangeira: leitura e gramática (complemento)"
+LIT = "Estudo do texto literário"
+ARG = "Estudo do texto argumentativo, seus gêneros e recursos linguísticos"
+REP = "representação literária: natureza, função, organização e estrutura do texto literário"
+
+F = {
+    "1-ingles": mc(
+        "Notícia do site da ABC News sobre o projeto **Lava Mae**, de San Francisco (EUA). A cidade tem 4.300 pessoas vivendo nas ruas e só 16 a 20 boxes de chuveiro para atendê-las. Doniece Sandoval, ex-executiva de marketing, criou o Lava Mae, \"showers on wheels\" (chuveiros sobre rodas): transformar ônibus aposentados da cidade (*decommissioned city buses*) em estações de banho para os sem-teto. Cada ônibus terá dois chuveiros, e a meta é oferecer 2.000 banhos por semana.\n\nA pergunta: a que se refere a relação entre as palavras *shower* (chuveiro/banho), *bus* (ônibus) e *homeless* (sem-teto)?",
+        "Juntando as três palavras: ônibus (*bus*) viram chuveiros (*shower*) para quem mora na rua (*homeless*). O projeto quer **criar acesso a banhos gratuitos para moradores de rua**. Resposta **B**.",
+        {"A": "\"Lava\" lembra lava a jato, mas o texto fala de lavar pessoas, não veículos, e não fala em emprego.",
+         "C": "*Decommissioned* quer dizer \"desativados, aposentados\" (os ônibus); não tem a ver com comissionar sem-teto como motoristas.",
+         "D": "Ninguém está exigindo nada das autoridades; é uma iniciativa de uma pessoa que adapta ônibus velhos.",
+         "E": "Os 2.000 são **banhos por semana**, não pessoas abrigadas nos ônibus."},
+        "Traduza as três palavras e monte uma frase com elas: ônibus + chuveiro + sem-teto.",
+        recs("1i", "A"),
+        [cl(ING, LE, "Compreensão global do texto", "Projeto social de chuveiros móveis para pessoas em situação de rua"),
+         cl(ING, LE, "Vocabulário e expressões em contexto", "Relação entre palavras-chave (shower, bus, homeless)")],
+        "**Objetivo:** compreender o tema central de uma notícia a partir de palavras-chave.\n\n**O que facilita:** o título já diz \"Creating Showers on Wheels for the Homeless\".\n\n**O que dificulta:** falsos cognatos e associações (\"Lava\" com lava a jato, *decommissioned* com \"comissionar\") e o número 2.000, que em E vira pessoas abrigadas."
+        + inep("1i"),
+        "Peça que a turma liste no quadro as palavras do texto parecidas com o português e confira quais são cognatos verdadeiros e quais enganam (como *decommissioned*).",
+        "Projetos de banho e lavanderia móveis para pessoas em situação de rua também existem em cidades brasileiras; a população de rua cresceu muito no país nos últimos anos, segundo levantamentos oficiais.",
+        recsp("1i"),
+        fontes("1i")),
+    "2-ingles": mc(
+        "Cartum de Randy Glasbergen: dois adolescentes caminham e um diz: \"Quando eu tinha 5 anos, todos me diziam para ser um menino grande. Aos 10, que eu devia ser mais maduro. Agora dizem que é hora de começar a agir como adulto. Nesse ritmo, vou poder me aposentar (*be eligible for social security*) antes de terminar o ensino médio!\"\n\nA pergunta: qual é a crítica do cartum ao que a sociedade exige do adolescente?",
+        "A sequência \"be a big boy\" (5 anos), \"be more mature\" (10 anos), \"acting like an adult\" (agora) mostra que o menino é cobrado a crescer cada vez mais cedo. O exagero final (aposentar-se antes de se formar) faz o humor. A crítica é à exigência de que ele **amadureça precocemente**. Resposta **B**.",
+        {"A": "A aposentadoria é só o exagero da piada, a consequência imaginada; não é o que a sociedade exige.",
+         "C": "O cartum não fala de estudo nem de notas.",
+         "D": "*Graduate from high school* aparece só como marco de tempo, não como cobrança.",
+         "E": "Ninguém cobra que ele escute; cobram que ele aja como adulto."},
+        "Leia as três cobranças em ordem (5 anos, 10 anos, agora). O que todas pedem em comum?",
+        recs("2i", "A"),
+        [cl(ING, LE, "Compreensão global do texto", "Cartum: crítica à cobrança de amadurecimento precoce"),
+         cl(ING, ARG, "relação entre usos e propósitos comunicativos", "Exagero (hipérbole) como recurso de humor e crítica")],
+        "**Objetivo:** reconhecer a crítica social de um cartum em inglês.\n\n**O que facilita:** as frases são curtas e repetem a ideia de maturidade.\n\n**O que dificulta:** a palavra *social security* (aposentadoria) chama atenção e leva o aluno a marcar A."
+        + inep("2i"),
+        "Peça que cada aluno escreva uma frase de cobrança que ouve em casa ou na escola e discuta quando a cobrança ajuda e quando atropela a adolescência.",
+        "Pesquisas sobre saúde mental de adolescentes apontam pressão por desempenho e responsabilidade cada vez mais cedo como fator de ansiedade.",
+        recsp("2i"),
+        fontes("2i")),
+    "3-ingles": mc(
+        "Versos da poeta indiana Kamala Das (1965): \"Não escreva em inglês, disseram, inglês não é sua língua materna... A língua que eu falo / se torna minha, suas distorções, suas esquisitices / todas minhas, só minhas, é metade inglês, metade / indiano, engraçado talvez, mas é honesto, / é tão humano quanto eu sou humana... / Ela dá voz às minhas alegrias, meus anseios, minhas / esperanças\".\n\nA pergunta: o que a poeta faz nesses versos?",
+        "Ela responde à crítica de quem diz que não deveria escrever em inglês: o inglês dela é \"half English, half Indian\", \"all mine\", e expressa suas emoções. Ela assume essa língua mista como parte de quem é, ou seja, **demonstra consciência de sua identidade linguística**. Resposta **D**.",
+        {"A": "\"Funny perhaps\" é uma concessão (\"talvez engraçado\"); o objetivo dela não é fazer humor.",
+         "B": "Não há vozes de escritores ingleses; as únicas outras vozes são as de quem a critica (\"they said\").",
+         "C": "Ela não adverte contra as distorções; ela as assume como suas.",
+         "E": "Ela não reconhece incompreensão; afirma que seu inglês é honesto e humano."},
+        "Procure os pronomes possessivos: *mine*, *all mine*, *mine alone*. O que ela está reivindicando?",
+        recs("3i", "C"),
+        [cl(ING, LIT, REP, "Poema sobre o inglês como língua de identidade de uma autora indiana"),
+         cl(ING, LE, "Aspectos culturais e interculturalidade", "Variedades do inglês no mundo (World Englishes)")],
+        "**Objetivo:** reconhecer a relação entre língua e identidade num poema.\n\n**O que facilita:** a repetição de \"mine\" e a afirmação \"it is honest\".\n\n**O que dificulta:** as palavras *distortions*, *queerness* e *funny* puxam para C e A se o aluno ler o trecho isolado."
+        + inep("3i"),
+        "Compare com o português falado em Angola, Moçambique ou Portugal: há um jeito \"certo\" de falar a língua ou cada povo a torna sua?",
+        "O inglês é hoje falado por mais pessoas como segunda língua do que como língua materna; o mesmo debate vale para o português, idioma de vários países.",
+        recsp("3i"),
+        fontes("3i")),
+    "4-ingles": mc(
+        "Texto I: apresentação da Khan Academy, organização sem fins lucrativos que oferece \"educação gratuita de nível mundial para qualquer pessoa, em qualquer lugar\". Texto II: comentário de um blog. O autor diz que o problema é **o modo como a Khan Academy é promovida**: a mídia a vê como \"revolução\", e pessoas com poder e dinheiro veem a educação como \"*sit-and-get*\" (sentar e receber: ensinar é falar, aprender é ouvir). Nesse modelo, a Khan Academy é mais eficiente que a aula expositiva, mas \"educadores progressistas não querem fazer essas coisas melhor. Queremos FAZER COISAS MELHORES\".\n\nA pergunta: qual é a intenção do autor do segundo texto?",
+        "O autor não ataca o site em si; ataca a **ideia de educação** por trás dele e de sua divulgação: o aluno passivo que só escuta. Para ele, fazer melhor a mesma coisa não é revolução. Ele quer **criticar a concepção de educação em que se baseia a organização**. Resposta **E**.",
+        {"A": "Não é elogio: o autor diz que a Khan Academy faz \"melhor\" algo que ele considera ultrapassado.",
+         "B": "Ele critica justamente a mídia, que chama o site de revolucionário.",
+         "C": "Ele cita as pessoas influentes como parte do problema, não como público a quem se dirige.",
+         "D": "Ele admite que o site é mais eficiente que a aula expositiva, mas isso é uma concessão irônica, não a intenção do texto."},
+        "Procure o \"but\" do segundo texto: depois dele vem a tese do autor.",
+        recs("4i", "D"),
+        [cl(ING, ARG, "formas de apresentação de diferentes pontos de vista", "Comentário crítico sobre uma plataforma de ensino on-line"),
+         cl(ING, LE, "Compreensão global do texto", "Educação passiva (sit-and-get) e educação transformadora")],
+        "**Objetivo:** identificar a intenção crítica de um texto opinativo em diálogo com outro.\n\n**O que facilita:** as maiúsculas finais (\"DO BETTER THINGS\").\n\n**O que dificulta:** o autor faz concessões (\"Khan Academy does it better\"), o que leva o aluno a D ou A se não perceber a ironia."
+        + inep("4i"),
+        "Proponha um debate: videoaulas substituem a escola? O que uma aula precisa ter para não ser só \"sentar e receber\"?",
+        "O ensino remoto da pandemia de covid-19 reacendeu a discussão sobre plataformas on-line e o papel do professor.",
+        recsp("4i"),
+        fontes("4i")),
+    "5-ingles": mc(
+        "Trecho de *1984*, de George Orwell. O'Brien pergunta a Winston onde o passado existe. Winston responde: \"Nos registros. Está escrito\" e \"Na mente. Nas memórias humanas\". O'Brien conclui: \"Nós, o Partido, controlamos todos os registros e todas as memórias. Então controlamos o passado, não é?\"\n\nA pergunta: segundo a passagem, por meio de que o Estado totalitário exerce o controle?",
+        "O raciocínio de O'Brien é um silogismo: o passado só existe nos registros e nas memórias; o Partido controla registros e memórias; logo, controla o passado. O controle se dá pelo **poder sobre memórias e registros**. Resposta **C**.",
+        {"A": "Não se fala de ideais libertários na passagem.",
+         "B": "O Partido não proíbe tradições; ele reescreve o passado.",
+         "D": "Censura é parte do controle no romance, mas a passagem fala em controlar registros e memórias, não em proibir produções orais e escritas.",
+         "E": "Controlar memórias se aproxima disso, mas a passagem fala também dos registros e não usa a ideia de \"pensamentos individuais\"; C reproduz exatamente as duas palavras do texto."},
+        "Destaque as duas respostas de Winston (*records* e *memory*) e veja o que O'Brien diz controlar.",
+        recs("5i", "E"),
+        [cl(ING, LIT, REP, "Distopia: controle do passado em 1984, de Orwell"),
+         cl(ING, LE, "Compreensão global do texto", "Totalitarismo e manipulação da memória")],
+        "**Objetivo:** identificar a ideia central de um diálogo literário.\n\n**O que facilita:** a frase final de O'Brien resume a resposta.\n\n**O que dificulta:** D e E descrevem práticas reais de regimes totalitários e de *1984*; o aluno precisa se prender à passagem."
+        + inep("5i"),
+        "Leia com a turma o lema do Partido (\"Quem controla o passado controla o futuro...\") e discuta exemplos de apagamento de registros na história.",
+        "A circulação de desinformação e de \"revisões\" de fatos históricos nas redes sociais mantém *1984* como referência no debate público.",
+        recsp("5i"),
+        fontes("5i")),
+    "1-espanhol": mc(
+        "Começo de *Crónica de una muerte anunciada*, de Gabriel García Márquez: no dia em que iam matá-lo, Santiago Nasar sonhou com árvores e chuva fina e acordou sentindo-se sujo de fezes de pássaro. Sua mãe, Plácida Linero, famosa por interpretar bem os sonhos alheios, \"no había advertido ningún **augurio aciago**\" (não tinha percebido nenhum presságio funesto) nesses sonhos do filho.\n\nA pergunta: a que remete a expressão *augurio aciago*?",
+        "*Augurio* é presságio, sinal; *aciago* é funesto, de mau agouro. Os sonhos anunciavam a morte de Santiago, mas a mãe, mesmo sendo boa intérprete, não percebeu. A expressão remete ao **destino trágico de Santiago, que Plácida foi incapaz de prever nos sonhos**. Resposta **B**.",
+        {"A": "O texto não fala de relação mística entre mãe e filho; ela interpreta sonhos de qualquer pessoa.",
+         "C": "A felicidade no sonho e a sujeira ao acordar aparecem, mas a expressão se refere ao presságio de morte, não ao azar.",
+         "D": "O texto não diz que interpretar sonhos muda o futuro; ela nem viu o aviso.",
+         "E": "Os sonhos de Santiago eram com árvores e chuva fina, não com elementos sombrios; o sinal estava escondido."},
+        "Pense no título: \"crônica de uma morte **anunciada**\". O que estava anunciado nos sonhos?",
+        recs("1e", "C"),
+        [cl(ESP, LE, "Vocabulário e expressões em contexto", "Augurio aciago: presságio funesto"),
+         cl(ESP, LIT, REP, "Prenúncio da morte na abertura de Crónica de una muerte anunciada")],
+        "**Objetivo:** inferir o sentido de uma expressão a partir do contexto narrativo.\n\n**O que facilita:** a primeira frase já diz que iam matar Santiago.\n\n**O que dificulta:** o vocabulário (*augurio*, *aciago*) é pouco comum; quem não conhece precisa usar o contexto."
+        + inep("1e"),
+        "Peça que a turma procure no trecho outras palavras que antecipam a tragédia e discuta o efeito de contar o fim logo no começo.",
+        "García Márquez, Nobel de Literatura de 1982, continua entre os autores latino-americanos mais lidos; *Cem anos de solidão* ganhou série em 2024.",
+        recsp("1e"),
+        fontes("1e")),
+    "2-espanhol": mc(
+        "Reportagem do *El País* sobre a empresa chinesa Broad Sustainable Building, que ergueu um arranha-céu de 57 andares em 19 dias com módulos pré-fabricados. O presidente diz que a fórmula é econômica, ecológica, segura e **limpia**, e usa este último termo \"tanto para o pó da construção como para os **grossos envelopes que costumam circular por baixo das mesas** em licitações e licenças\". A vice-presidente completa: quase não há subcontratação, o que mantém custo baixo, controle de qualidade e permite \"eliminar a corrupção inerente ao setor\".\n\nA pergunta: além de produzir menos resíduos, o que a palavra *limpia* indica?",
+        "*Limpia* tem duplo sentido: limpa de poeira e limpa de propina (os \"envelopes por baixo das mesas\"). O segundo sentido indica que esse tipo de obra **inibe a corrupção na construção civil**. Resposta **B**.",
+        {"A": "Menos subcontratação aparece no texto, mas não é o sentido de \"limpia\".",
+         "C": "O controle de qualidade é citado pela vice-presidente como outra vantagem, não como sentido da palavra.",
+         "D": "A palavra não fala do modelo arquitetônico.",
+         "E": "O custo baixo é outra vantagem citada (\"económica\"), não o sentido de \"limpia\"."},
+        "O texto explica a palavra: \"lo utiliza tanto para... como para...\". Leia a segunda parte.",
+        recs("2e", "B"),
+        [cl(ESP, LE, "Vocabulário e expressões em contexto", "Duplo sentido de limpia (sem poeira e sem corrupção)"),
+         cl(ESP, LE, "Compreensão global do texto", "Construção modular pré-fabricada na China")],
+        "**Objetivo:** reconhecer o sentido figurado de uma palavra explicado no próprio texto.\n\n**O que facilita:** o texto define os dois usos do termo.\n\n**O que dificulta:** o sentido de corrupção vem por metáfora (\"gruesos sobres por debajo de las mesas\"), e A, C e E são vantagens reais citadas no texto. Foi uma questão difícil, segundo os dados do INEP."
+        + inep("2e"),
+        "Mostre expressões do português para propina (\"por baixo do pano\", \"molhar a mão\") e compare com a imagem dos envelopes.",
+        "Construção modular e pré-fabricada ganha espaço no Brasil como forma de reduzir prazo e desperdício nas obras.",
+        recsp("2e"),
+        fontes("2e")),
+    "3-espanhol": mc(
+        "Texto da campanha espanhola **X Solidaria**: na declaração de imposto de renda há um quadradinho chamado \"Fines Sociales\". Ao marcá-lo, **0,7% dos seus impostos vai para programas sociais de ONGs**, sem custo extra para você. Não marcar é deixar que o Estado decida o destino dessa parte dos impostos; marcando, você se torna \"contribuinte ativo solidário\".\n\nA pergunta: no texto, quando ocorre a ação solidária?",
+        "A ação solidária é marcar o X, o que faz o contribuinte **destinar parte de seus impostos para o custeio de programas sociais**. Resposta **C**.",
+        {"A": "É o contrário: deixar o governo decidir é o que acontece quando **não** se marca o X.",
+         "B": "Não há escolha de projetos com isenção de impostos.",
+         "D": "Ninguém cria impostos; uma parte do imposto que já existe é direcionada.",
+         "E": "O contribuinte não seleciona programas; quem os realiza são as ONGs."},
+        "Leia o primeiro item da lista: \"al marcarla haces que se destine un 0,7% de tus impuestos...\".",
+        recs("3e", "A"),
+        [cl(ESP, LE, "Compreensão global do texto", "Campanha X Solidaria: destino de impostos a programas sociais"),
+         cl(ESP, ARG, "relação entre usos e propósitos comunicativos", "Texto de campanha que convoca o leitor à ação")],
+        "**Objetivo:** localizar informação explícita num texto de campanha.\n\n**O que facilita:** a lista de motivos é clara.\n\n**O que dificulta:** A inverte a informação do texto (o que acontece quando **não** se marca)."
+        + inep("3e"),
+        "Compare com o Brasil: aqui é possível destinar parte do imposto de renda a fundos da criança e do idoso. Peça que a turma pesquise como funciona.",
+        "No Brasil, a declaração do imposto de renda permite doar parte do imposto devido a fundos dos direitos da criança e do adolescente e da pessoa idosa.",
+        recsp("3e"),
+        fontes("3e")),
+    "4-espanhol": mc(
+        "Texto do governo da Catalunha (Espanha) sobre a diversidade linguística na escola: os alunos precisam terminar os estudos sabendo ao menos catalão, castelhano e uma língua estrangeira. A metodologia de **aprendizagem integrada de idiomas** \"leva em conta as relações entre as diferentes línguas: o melhor ensino de uma língua incide na melhora de todas as demais\". Trata-se de educar na e para a diversidade linguística e cultural. Uma jornada em Barcelona vai debater o tema.\n\nA pergunta: segundo o texto, o que é necessário para administrar a variedade linguística nas aulas?",
+        "O ponto central é a aprendizagem integrada: considerar as **relações entre as línguas**, porque melhorar uma melhora as outras, com o objetivo de educar para a diversidade. Ou seja, **explorar as relações entre as línguas estudadas para promover a diversidade**. Resposta **D**.",
+        {"A": "O texto não propõe aumentar o número de línguas.",
+         "B": "Não se trata de atrair estudantes; o aprendizado de idiomas já é demanda da sociedade.",
+         "C": "Não se privilegia a língua materna; as línguas são tratadas de forma integrada.",
+         "E": "O debate na jornada é citado, mas o foco é a metodologia em sala, não a formação de professores."},
+        "Procure no texto a frase que explica a metodologia: \"tiene en cuenta las relaciones entre las diferentes lenguas\".",
+        recs("4e", "E"),
+        [cl(ESP, LE, "Compreensão global do texto", "Ensino integrado de línguas na Catalunha"),
+         cl(ESP, LE, "Aspectos culturais e interculturalidade", "Multilinguismo e diversidade linguística na escola")],
+        "**Objetivo:** identificar a proposta central de um texto informativo.\n\n**O que facilita:** a frase sobre as relações entre as línguas é explícita.\n\n**O que dificulta:** E retoma o debate da jornada citado no fim do texto."
+        + inep("4e"),
+        "Peça que os alunos encontrem palavras parecidas em português, espanhol e inglês e discutam como saber uma língua ajuda a aprender outra.",
+        "O Brasil também é multilíngue: há mais de 150 línguas indígenas e línguas de imigração faladas no país, segundo o IBGE e pesquisadores.",
+        recsp("4e"),
+        fontes("4e")),
+    "5-espanhol": mc(
+        "Texto de Eduardo Galeano, *Los hijos de los días*, para o dia 15 de maio: em 2011, milhares de jovens sem casa e sem emprego ocuparam praças da Espanha (o movimento dos \"indignados\" ou 15-M), e suas vozes atravessaram fronteiras. Galeano transcreve frases dos protestos: \"Apaga a TV e acende a rua\", \"Chamam de crise, mas é golpe\", \"Não falta dinheiro: sobram ladrões\", \"Os mercados governam. Eu não votei neles\", \"Se não nos deixam sonhar, não os deixaremos dormir\".\n\nA pergunta: com que objetivo o autor transcreve de forma direta as reivindicações dos manifestantes?",
+        "Ao copiar as frases dos cartazes e gritos, Galeano deixa os próprios manifestantes falarem no texto. A finalidade é **dar voz ao movimento popular**. Resposta **B**.",
+        {"A": "Galeano é simpático ao movimento (\"la buena salud resultó más contagiosa que las pestes\"); não há provocação.",
+         "C": "O leitor pode se sentir tocado, mas o recurso de discurso direto serve para que o movimento fale, não para convocar o leitor.",
+         "D": "As frases são de protesto contra governos e mercados, não de diálogo.",
+         "E": "O texto apoia a causa; não põe sua legitimidade em dúvida."},
+        "Quando um autor transcreve palavras de outras pessoas entre aspas ou em lista, ele dá a palavra a elas.",
+        recs("5e", "C"),
+        [cl(ESP, ARG, "formas de apresentação de diferentes pontos de vista", "Discurso direto para dar voz aos manifestantes"),
+         cl(ESP, LE, "Aspectos culturais e interculturalidade", "Movimento 15-M (indignados) na Espanha, 2011")],
+        "**Objetivo:** reconhecer o efeito do discurso direto num texto literário-jornalístico.\n\n**O que facilita:** a frase \"Así resonaron en el mundo\" anuncia as vozes.\n\n**O que dificulta:** quase nada; foi uma das mais fáceis da prova."
+        + inep("5e"),
+        "Compare com cartazes das manifestações de junho de 2013 no Brasil e discuta como frases curtas resumem uma reivindicação.",
+        "Os protestos de 2011 (indignados, Occupy Wall Street, Primavera Árabe) inspiraram novas formas de mobilização pelas redes sociais.",
+        recsp("5e"),
+        fontes("5e")),
+}
+
+salvar(PROVA, F)

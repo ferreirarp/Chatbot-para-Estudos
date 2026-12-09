@@ -1,0 +1,170 @@
+"""ENEM 2018, aplicação regular, 1º dia (caderno 1, azul): URLs achadas nas buscas e funções comuns dos lotes.
+
+Cada URL abaixo apareceu num resultado de busca (WebSearch) desta sessão; nenhuma foi montada à mão.
+Chave da questão: "1i".."5i" (inglês), "1e".."5e" (espanhol), 6..90 (número da questão).
+"""
+import json
+from pathlib import Path
+
+from base import novo, rec, recp
+
+PROVA = "2018_regular_D1_CD1"
+RAIZ = Path(__file__).resolve().parents[2]
+DESC = "https://descomplica.com.br/gabarito-enem/questoes/2018/primeiro-dia/"
+AG = "https://projetoagathaedu.com.br/resolucao-questoes-enem/"
+
+# chave da questão -> final do endereço da resolução da Descomplica (como apareceu na busca)
+SLUG = {
+    "1i": "relacao-dos-vocabularios-shower-bus-e-homeless-no-texto-refere-se/",
+    "2i": "no-cartum-critica-esta-no-fato-de-sociedade-exigir-adolescente-que/",
+    "3i": "poetisa-kamala-das-como-muitos-escritores-indianos-escreve-suas-obras-em-ingles-apesar-de-essa/",
+    "4i": "com-o-impacto-das-tecnologias-e-ampliacao-das-redes-sociais-consumidores-encontram-na-internet-po/",
+    "5i": "o-romance-1984-descreve-os-perigos-de-um-estado-totalitario/",
+    "1e": "na-introducao-romance-o-narrador-resgata-lembrancas-de-placida-linero-relacionadas-seu-filho-s/",
+    "2e": "no-texto-alguns-dos-beneficios-de-se-utilizar-estruturas-pre-moldadas-na-construcao-de-altos-edific/",
+    "3e": "acoes-solidarias-contribuem-para-o-enfrentamento-de-problemas-sociais/",
+    "4e": "na-regiao-da-catalunha-espanha-convivem-duas-linguas-oficiais-o-catalao-e-o-espanhol/",
+    "5e": "ao-elencar-algumas-frases-proferidas-durante-protestos-na-espanha-o-enunciador-transcreve-de-forma/",
+    6: "defendendo-ideia-de-que-os-direitos-humanos-devem-ser-o-alicerce-para-todo-o-progresso-direto/",
+    7: "utilizacao-de-determinadas-variedades-linguisticas-em-campanhas-educativas-tem-funcao-de-atingir/",
+    8: "nesse-texto-associacao-de-vocabulos-da-lingua-portuguesa-determinados-dias-da-semana-remete-ao/",
+    9: "ao-abordar-postura-internauta-brasileiro-mapeada-por-meio-de-uma-pesquisa-em-plataformas-virtua/",
+    10: "na-literatura-de-tematica-negra-produzida-no-brasil-e-recorrente-presenca-de-elementos-que-tradu/",
+    11: "nos-textos-concepcao-de-body-art-esta-relacionada-intencao-de/",
+    12: "por-ser-multipla-e-apresentar-peculiaridades-de-acordo-com-intencao-emissor-linguagem-aprese/",
+    13: "o-segundo-texto-que-propoe-uma-reflexao-sobre-o-primeiro-acerca-impacto-de-mudancas-no-estilo-de/",
+    14: "quanto-materializacao-da-linguagem-apresentacao-de-dados-relativos-violencia-contra-mulher/",
+    15: "o-processo-de-construcao-texto-formata-uma-mensagem-por-ele-dimensionada-uma-vez-que/",
+    16: "na-apresentacao-da-paisagem-e-da-personagem-o-narrador-estabelece-uma-correlacao-de-sentidos-em-que/",
+    17: "nesse-fragmento-fim-de-atrair-atencao-leitor-e-de-estabelecer-um-fio-condutor-de-sentido-o/",
+    18: "entre-estrategias-argumentativas-utilizadas-para-sustentar-tese-apresentada-nesse-fragmento-de/",
+    19: "internet-proporcionou-o-surgimento-de-novos-paradigmas-sociais-e-impulsionou-modificacao-de-outr/",
+    20: "situacao-narrada-revela-uma-tensao-fundamentada-na-perspectiva/",
+    21: "o-uso-da-norma-padrao-na-letra-hino-nacional-brasil-e-justificado-por-tratar-se-de-um/",
+    22: "fotografia-exibe-fachada-de-um-supermercado-em-foz-iguacu-cuja-localizacao-transfronteirica/",
+    23: "o-romance-de-1939-traz-cena-tipos-e-situacoes-que-espelham-o-rio-de-janeiro-daquela-epoca/",
+    24: "o-cumprimento-da-funcao-referencial-da-linguagem-e-uma-marca-caracteristica-genero-resumo-de-arti/",
+    25: "imagem-integra-uma-adaptacao-em-quadrinhos-da-obra-grande-sertao-veredas-de-guimaraes-rosa/",
+}
+
+# páginas da Plataforma Assaad que a busca ligou explicitamente a cada questão
+ASS = {
+    "1i": "https://plataformaassaad.com.br/?p=13386", "2i": "https://plataformaassaad.com.br/?p=13396",
+    "3i": "https://plataformaassaad.com.br/?p=13403", "4i": "https://plataformaassaad.com.br/?p=13407",
+    "5i": "https://plataformaassaad.com.br/?p=13411",
+    "1e": "https://plataformaassaad.com.br/?p=13488", "2e": "https://plataformaassaad.com.br/?p=13493",
+    "3e": "https://plataformaassaad.com.br/?p=13498", "4e": "https://plataformaassaad.com.br/?p=13502",
+    "5e": "https://plataformaassaad.com.br/?p=13504",
+    6: "https://plataformaassaad.com.br/?p=13644", 7: "https://plataformaassaad.com.br/?p=13651",
+    8: "https://plataformaassaad.com.br/?p=13666", 9: "https://plataformaassaad.com.br/?p=13670",
+    10: "https://plataformaassaad.com.br/?p=13678", 11: "https://plataformaassaad.com.br/?p=13866",
+    12: "https://plataformaassaad.com.br/?p=13878", 13: "https://plataformaassaad.com.br/?p=13886",
+    15: "https://plataformaassaad.com.br/?p=13896", 17: "https://plataformaassaad.com.br/?p=14159",
+    18: "https://plataformaassaad.com.br/?p=14172", 20: "https://plataformaassaad.com.br/?p=14192",
+    21: "https://plataformaassaad.com.br/?p=14223", 22: "https://plataformaassaad.com.br/?p=14239",
+    23: "https://plataformaassaad.com.br/?p=14541", 24: "https://plataformaassaad.com.br/?p=14543",
+}
+
+# resoluções do Projeto Agatha Edu que a busca mostrou para uma questão específica
+AGATHA = {
+    6: "linguagens/estrategias-argumentativas/05-enem-2018-a-declaracao-universal-dos-direitos-humanos-esta-completando-70-anos-em-tempos-de-desafios-crescentes.php",
+    9: "linguagens/estrategias-argumentativas/03-enem-2018-ao-abordar-a-postura-do-internauta-brasileiro-mapeada-por-meio-de-uma-pesquisa-em-plataformas-virtuais-o.php",
+    12: "linguagens/funcoes-da-linguagem/03-enem-2018-deficientes-visuais-ja-podem-ir-a-algumas-salas-de-cinema-e-teatros-para-curtir-em-maior-intensidade-as.php",
+    13: "linguagens/intertextualidade/02-enem-2018-o-segundo-texto-que-propoe-uma-reflexao-sobre-o-primeiro-acerca-do-impacto-de-mudancas-no-estilo-de-vida.php",
+    21: "linguagens/variacao-linguistica/02-enem-2018-o-uso-da-norma-padrao-na-letra-do-hino-nacional-do-brasil-e-justificado-por-tratar-se-de.php",
+    23: "literatura/modernismo/06-enem-2018-o-trabalho-nao-era-penoso-colar-rotulos-meter-vidros-em-caixas-etiqueta-las-sela-las-envolve.php",
+}
+
+# resoluções vistas na busca que, segundo o trecho exibido, apontam letra diferente do gabarito oficial
+# (entram só em fontes_consultadas, nunca em recursos)
+DIVERGENTES = {
+    15: AG + "linguagens/poesia/04-enem-2018-o-processo-de-construcao-do-texto-formata-uma-mensagem-por-ele-dimensionada-uma-vez-que.php",
+}
+
+
+def _rotulo(k):
+    if isinstance(k, str):
+        return f"questão {k[:-1]} de {'inglês' if k.endswith('i') else 'espanhol'}"
+    return f"questão {k}"
+
+
+def registrar():
+    for k, s in SLUG.items():
+        novo(f"desc{k}", f"Resolução da {_rotulo(k)} do 1º dia do ENEM 2018 (Descomplica)", DESC + s, "comentario")
+    for k, u in ASS.items():
+        novo(f"ass{k}", f"{_rotulo(k).capitalize()} do ENEM 2018: resolução comentada (Plataforma Assaad)", u, "comentario")
+    for k, u in AGATHA.items():
+        novo(f"agatha{k}", f"{_rotulo(k).capitalize()} do ENEM 2018: resolução comentada (Projeto Agatha Edu)", AG + u, "comentario")
+
+
+def tem_fonte(k):
+    return k in SLUG or k in ASS or k in AGATHA
+
+
+def fontes(k):
+    """URLs consultadas para a questão k (só as que apareceram nas buscas)."""
+    us = []
+    if k in SLUG:
+        us.append(DESC + SLUG[k])
+    if k in ASS:
+        us.append(ASS[k])
+    if k in AGATHA:
+        us.append(AG + AGATHA[k])
+    if k in DIVERGENTES:
+        us.append(DIVERGENTES[k])
+    return tuple(us)
+
+
+def recs(k, trecho_ass="analise"):
+    """Recursos do estudante: Descomplica na resposta certa; Agatha e Assaad no trecho indicado."""
+    r = []
+    if k in SLUG:
+        r.append(rec(f"desc{k}", "correta", "Descomplica"))
+    if k in AGATHA:
+        r.append(rec(f"agatha{k}", "analise", "Projeto Agatha Edu"))
+    if k in ASS:
+        r.append(rec(f"ass{k}", trecho_ass, "Plataforma Assaad"))
+    return r
+
+
+def recsp(k):
+    """Recursos do professor: as mesmas resoluções."""
+    ch = ([f"desc{k}"] if k in SLUG else []) + ([f"agatha{k}"] if k in AGATHA else []) + ([f"ass{k}"] if k in ASS else [])
+    return recp(*ch)
+
+
+def _banco():
+    s = (RAIZ / "data/banco_questoes.js").read_text()
+    i = s.index("window.BANCO_QUESTOES") + len("window.BANCO_QUESTOES")
+    return {q["id"]: q for q in json.JSONDecoder().raw_decode(s[i:].lstrip(" ="))[0]}
+
+
+_B = None
+AREA = {"LC": "Linguagens", "CH": "Ciências Humanas"}
+
+
+def inep(k):
+    """Linha '**Dados do INEP:**' montada a partir do banco (habilidade e dificuldade da questão)."""
+    global _B
+    if _B is None:
+        _B = _banco()
+    if isinstance(k, str):
+        qid = f"2018-regular-D1-CD1-Q{int(k[:-1]):03d}-" + ("ingles" if k.endswith("i") else "espanhol")
+    else:
+        qid = f"2018-regular-D1-CD1-Q{k:03d}"
+    q = _B[qid]
+    h, d = q.get("habilidade") or {}, q.get("dificuldade") or {}
+    partes = []
+    if h.get("chave"):
+        area, hab = h["chave"].split(" ", 1)
+        partes.append(f"habilidade {hab} de {AREA.get(area, area)}")
+    if d.get("nivel"):
+        partes.append(f"dificuldade {d['nivel'].lower()} (nota equivalente {d['nota_equivalente']})")
+    return "\n\n**Dados do INEP:** " + "; ".join(partes) + "." if partes else ""
+
+
+def sem_fonte(c1, c2, letra):
+    """Nota da análise para questão sem resolução publicada achada (regra 8: dois caminhos)."""
+    return (f"\n\n**Fontes:** não encontramos resolução publicada desta questão nas buscas desta sessão. "
+            f"Resolvemos por dois caminhos: (1) {c1}; (2) {c2}. "
+            f"Os dois levam à letra {letra}, que é o gabarito oficial.")
