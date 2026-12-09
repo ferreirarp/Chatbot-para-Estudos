@@ -59,13 +59,16 @@ ASSAAD = {
     "11": "?p=22663", "12": "?p=22664", "13": "?p=22667", "14": "?p=22672", "15": "?p=22673",
     "16": "?p=22671", "17": "?p=22670", "18": "?p=22669", "19": "?p=22666", "20": "?p=22668",
     "21": "?p=22665", "22": "?p=22688", "23": "?p=22687", "24": "?p=22686", "25": "?p=22685",
-    "34": "?p=22790", "37": "?p=22787", "49": "?p=22804",
+    "26": "?p=22718", "27": "?p=22720", "28": "?p=22721", "29": "?p=22722", "30": "?p=22723",
+    "31": "?p=22782", "32": "?p=22792", "33": "?p=22791", "34": "?p=22790", "35": "?p=22789",
+    "37": "?p=22787", "49": "?p=22804",
 }
 
 # Resoluções do Projeto Agatha (URLs vistas em resultados de busca desta sessão, título com "enem ppl 2018")
 AGB = "https://projetoagathaedu.com.br/resolucao-questoes-enem/"
 AGATHA = {
     "16": "literatura/modernismo/07-enem-ppl-2018-uma-das-funcoes-da-obra-de-arte-e-epresentar-o-contexto-sociocultural-ao-qual-ela-pertence.php",
+    "35": "literatura/realismo-e-o-naturalismo/03-enem-ppl-2018-situada-no-contexto-da-modernizacao-da-cidade-de-sao-paulo-na-decada-de-1920-a-narrativa.php",
 }
 
 
