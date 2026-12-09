@@ -47,6 +47,17 @@ SLUG = {
     115: "alguns-peixes-como-o-poraque-enguia-eletrica-da-amazonia",
     118: "alguns-materiais-solidos-sao-compostos-por-atomos-que-interagem-entre-si-formando-ligacoes-que-podem",
     119: "utilizacao-de-extratos-de-origem-natural-tem-recebido-atencao-de-pesquisadores-em-todo-o-mundo",
+    121: "manejo-adequado-solo-possibilita-manutencao-de-sua-fertilidade-medida-que-trocas-de-nutr",
+    122: "visando-melhoria-de-um-veiculo",
+    124: "o-petroleo-e-uma-fonte-de-energia-de-baixo-custo-e-de-larga-utilizacao-como-materia-prima",
+    125: "figura-representa-um-prisma",
+    126: "tensoativos-sao-compostos-organicos-que-possuem-comportamento-anfifilico-isto-e-possuem-duas-regio",
+    127: "considere-em-um-fragmento-ambiental-uma-arvore-com-frutos-m-e-outras-cinco-que-produziam-flores",
+    128: "em-desenhos-animados-e-comum",
+    129: "caso-estimulassemos-retina-de-um-individuo-com-essa-caracteristica",
+    130: "o-grafeno-e-uma-forma-alotropica-carbono-constituido-por-uma-folha-planar-arranjo-bidimensional",
+    131: "um-projetista-deseja-construir-um-brinquedo",
+    134: "talvez-voce-ja-tenha-bebido-suco",
     120: "nos-manuais-de-instalacao-de-equipamentos-de-som",
     116: "celulas-solares-base-de-tio2-sensibilizadas-por-corantes-s-sao-promissoras-e-poderao-vir-subst",
     117: "o-nivel-metabolico-de-uma-celula-pode-ser-determinado-pela-taxa-de-sintese-de-rnas-e-proteinas-proc",
@@ -58,6 +69,9 @@ SLUG = {
 # Questões cuja página da Plataforma Assaad apareceu nas buscas (a da Q93 ficou de fora: o trecho
 # visto termina com a letra C, em contradição com a própria análise e com o gabarito D)
 ASS_VISTAS = {91, 92, 94, 95, 97}
+# A partir da Q121 o endereço da Assaad muda de forma ("questao-N-caderno-azul-do-enem-2018-dia-2"); só os vistos nas buscas
+ASS2 = "https://plataformaassaad.com.br/questao-{n}-caderno-azul-do-enem-2018-dia-2/"
+ASS2_VISTAS = {121, 124, 126, 127, 128}
 
 # Outras resoluções que apareceram nas buscas, ligadas a cada questão: n -> [(chave, título, url)]
 OUTRAS = {
@@ -121,6 +135,26 @@ OUTRAS = {
            "https://www.blogdovestibular.com/enem-2018/enem-2018-questao-doencas.html"),
           ("ag119", "ENEM 2018: extratos naturais contra insetos (Projeto Agatha)",
            AG + "biologia/programas-de-saude-1/12-enem-2018-a-utilizacao-de-extratos-de-origem-natural-tem-recebido-a-atencao-de-pesquisadores-em-todo-o-mundo.php")],
+    121: [("ag121", "ENEM 2018: calagem do solo e alumínio (Projeto Agatha)",
+           AG + "quimica/hidrolise-salina/01-enem-2018-o-manejo-adequado-do-solo-possibilita-a-manutencao-de-sua-fertilidade-a-medida-que-as-trocas-de.php")],
+    124: [("ag124", "ENEM 2018: craqueamento do petróleo (Projeto Agatha)",
+           AG + "quimica/reacoes-organicas/02-enem-2018-o-petroleo-e-uma-fonte-de-energia-de-baixo-custo-e-de-larga-utilizacao-como.php"),
+          ("bv124", "ENEM 2018 cobra questão sobre craqueamento do petróleo (Blog do Vestibular)",
+           "https://www.blogdovestibular.com/questoes/enem-2018-cobra-questao-craqueamento-do-petroleo.html")],
+    126: [("ag126", "ENEM 2018: tensoativos e biodegradabilidade (Projeto Agatha)",
+           AG + "quimica/compostos-organicos/02-enem-2018-tensoativos-sao-compostos-organicos-que-possuem-comportamento-anfifilico-isto-e-possuem-duas.php")],
+    127: [("ag127", "ENEM 2018: marcadores de DNA e doadora de pólen (Projeto Agatha)",
+           AG + "biologia/genetica-1/11-enem-2018-considere-em-um-fragmento-ambiental-uma-arvore-matriz-com-frutos-m-e-outras-cinco-que-produziram.php"),
+          ("bv127", "ENEM 2018: questão sobre marcadores de DNA (Blog do Vestibular)",
+           "https://www.blogdovestibular.com/enem-2018/enem-2018-questao-marcadores-dna.html"),
+          ("profez127", "ENEM 2018: paternidade por marcadores de DNA em árvores (Profez)",
+           "https://profez.com.br/questoes-enem/2018/biologia/considere-em-um-fragmento-ambiental-uma-arvore-matriz-com-frutos-m-e-outras-cinco-que-2")],
+    128: [("ag128", "ENEM 2018: carrinho com ventoinha e vela (Projeto Agatha)",
+           AG + "fisica/impulso-e-quantidade/01-enem-2018-em-desenhos-animados-e-comum-vermos-a-personagem-tentando-impulsionar-um-barco-soprando-ar-contra-a.php")],
+    129: [("ag129", "ENEM 2018: visão tricromática e daltonismo (Projeto Agatha)",
+           AG + "fisica/optica/05-enem-2018-muitos-primatas-incluindo-nos-humanos-possuem-visao-tricromatica-tem-tres-pigmentos-visuais-na.php"),
+          ("profez129", "ENEM 2018: visão tricromática (Profez)",
+           "https://profez.com.br/questoes-enem/2018/biologia/muitos-primatas-incluindo-nos-humanos-possuem-visao-tricromatica-tem-tres-pigmentos-visuais-na-retina-sensiveis-2")],
     120: [("ag120", "ENEM 2018: polaridade das caixas de som (Projeto Agatha)",
            AG + "fisica/ondulatoria-1/06-enem-2018-nos-manuais-de-instalacao-de-equipamentos-de-som-ha-o-alerta-aos-usuarios-para-que-observem-a-correta.php")],
 }
@@ -134,6 +168,8 @@ for _n, _s in SLUG.items():
     novo(f"d18_{_n}", f"Questão {_n} da prova azul do 2º dia do ENEM 2018 (Descomplica)", DESC.format(s=_s), "comentario")
 for _n in ASS_VISTAS:
     novo(f"ass{_n}", f"Questão {_n}, caderno azul do ENEM 2018 (Plataforma Assaad)", ASS.format(n=_n), "comentario")
+for _n in ASS2_VISTAS:
+    novo(f"ass{_n}", f"Questão {_n}, caderno azul do ENEM 2018, dia 2 (Plataforma Assaad)", ASS2.format(n=_n), "comentario")
 for _lista in OUTRAS.values():
     for _k, _t, _u in _lista:
         novo(_k, _t, _u, "comentario")
@@ -178,7 +214,7 @@ def inep(n):
 def chaves(n):
     """Chaves de recurso de resolução da questão n (Descomplica, Assaad e outras), para recp()."""
     ks = [f"d18_{n}"] if n in SLUG else []
-    ks += [f"ass{n}"] if n in ASS_VISTAS else []
+    ks += [f"ass{n}"] if n in ASS_VISTAS | ASS2_VISTAS else []
     return ks + [k for k, _t, _u in OUTRAS.get(n, [])]
 
 
@@ -186,6 +222,7 @@ def fontes(n, *extra):
     """Fontes consultadas: resoluções da questão vistas nas buscas e a prova resolvida da USP."""
     out = [DESC.format(s=SLUG[n])] if n in SLUG else []
     out += [ASS.format(n=n)] if n in ASS_VISTAS else []
+    out += [ASS2.format(n=n)] if n in ASS2_VISTAS else []
     out += [u for _k, _t, u in OUTRAS.get(n, [])]
     out.append(USP)
     return tuple(out) + extra
