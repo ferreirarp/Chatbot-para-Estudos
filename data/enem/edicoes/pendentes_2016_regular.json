@@ -488,5 +488,129 @@
   },
   "atualizado": "2026-12-09",
   "nota": "Linha \"aproximação para √2.\" virou figura; passada para texto."
+ },
+ "2016-regular-D2-CD7-Q167": {
+  "campos": {
+   "blocos": [
+    {
+     "tipo": "texto",
+     "texto": "Um túnel deve ser lacrado com uma tampa de concreto.\nA seção transversal do túnel e a tampa de concreto têm\ncontornos de um arco de parábola e mesmas dimensões.\nPara determinar o custo da obra, um engenheiro deve\ncalcular a área sob o arco parabólico em questão. Usando\no eixo horizontal no nível do chão e o eixo de simetria da\nparábola como eixo vertical, obteve a seguinte equação\npara a parábola:\n\ny = 9 − x², sendo x e y medidos em metros.\n\nSabe-se que a área sob uma parábola como esta é\nigual a 2/3 da área do retângulo cujas dimensões são,\nrespectivamente, iguais à base e à altura da entrada do túnel.\nQual é a área da parte frontal da tampa de concreto, em\nmetro quadrado?"
+    }
+   ],
+   "enunciado": "Um túnel deve ser lacrado com uma tampa de concreto.\nA seção transversal do túnel e a tampa de concreto têm\ncontornos de um arco de parábola e mesmas dimensões.\nPara determinar o custo da obra, um engenheiro deve\ncalcular a área sob o arco parabólico em questão. Usando\no eixo horizontal no nível do chão e o eixo de simetria da\nparábola como eixo vertical, obteve a seguinte equação\npara a parábola:\n\ny = 9 − x², sendo x e y medidos em metros.\n\nSabe-se que a área sob uma parábola como esta é\nigual a 2/3 da área do retângulo cujas dimensões são,\nrespectivamente, iguais à base e à altura da entrada do túnel.\nQual é a área da parte frontal da tampa de concreto, em\nmetro quadrado?"
+  },
+  "atualizado": "2026-12-09",
+  "nota": "Fração 2/3 perdeu o denominador."
+ },
+ "2016-regular-D2-CD7-Q168": {
+  "campos": {
+   "alternativas": {
+    "A": "10² · 26²",
+    "B": "10² · 52²",
+    "C": "10² · 52² · 4!/2!",
+    "D": "10² · 26² · 4!/(2! · 2!)",
+    "E": "10² · 52² · 4!/(2! · 2!)"
+   },
+   "alternativas_imagem": {}
+  },
+  "atualizado": "2026-12-09",
+  "nota": "Alternativas desalinhadas: A e B em texto com ponto em vez de \"·\" e C-E só em imagem; todas passadas para texto."
+ },
+ "2016-regular-D2-CD7-Q169": {
+  "campos": {
+   "blocos": [
+    {
+     "tipo": "texto",
+     "texto": "A distribuição de salários pagos em uma empresa\npode ser analisada destacando-se a parcela do total da\nmassa salarial que é paga aos 10% que recebem os\nmaiores salários. Isso pode ser representado na forma de\num gráfico formado por dois segmentos de reta, unidos\nem um ponto P, cuja abscissa tem valor igual a 90, como\nilustrado na figura.\n\nNo eixo horizontal do gráfico tem-se o percentual de\nfuncionários, ordenados de forma crescente pelos valores\nde seus salários, e no eixo vertical tem-se o percentual do\ntotal da massa salarial de todos os funcionários."
+    },
+    {
+     "tipo": "figura",
+     "imagem": "data/enem/2016/img/blocos/regular_D2_CD7_Q169_f1.png",
+     "motivo": "figura"
+    },
+    {
+     "tipo": "texto",
+     "texto": "O Índice de Gini, que mede o grau de concentração\nde renda de um determinado grupo, pode ser calculado\npela razão A/(A + B), em que A e B são as medidas das\náreas indicadas no gráfico.\n\nA empresa tem como meta tornar seu Índice de Gini\nigual ao do país, que é 0,3. Para tanto, precisa ajustar os\nsalários de modo a alterar o percentual que representa\na parcela recebida pelos 10% dos funcionários de maior\nsalário em relação ao total da massa salarial.\nDisponível em: www.ipea.gov.br. Acesso em: 4 maio 2016 (adaptado).\nPara atingir a meta desejada, o percentual deve ser"
+    }
+   ],
+   "enunciado": "A distribuição de salários pagos em uma empresa\npode ser analisada destacando-se a parcela do total da\nmassa salarial que é paga aos 10% que recebem os\nmaiores salários. Isso pode ser representado na forma de\num gráfico formado por dois segmentos de reta, unidos\nem um ponto P, cuja abscissa tem valor igual a 90, como\nilustrado na figura.\n\nNo eixo horizontal do gráfico tem-se o percentual de\nfuncionários, ordenados de forma crescente pelos valores\nde seus salários, e no eixo vertical tem-se o percentual do\ntotal da massa salarial de todos os funcionários.\n\nO Índice de Gini, que mede o grau de concentração\nde renda de um determinado grupo, pode ser calculado\npela razão A/(A + B), em que A e B são as medidas das\náreas indicadas no gráfico.\n\nA empresa tem como meta tornar seu Índice de Gini\nigual ao do país, que é 0,3. Para tanto, precisa ajustar os\nsalários de modo a alterar o percentual que representa\na parcela recebida pelos 10% dos funcionários de maior\nsalário em relação ao total da massa salarial.\nDisponível em: www.ipea.gov.br. Acesso em: 4 maio 2016 (adaptado).\nPara atingir a meta desejada, o percentual deve ser"
+  },
+  "atualizado": "2026-12-09",
+  "nota": "Fração A/(A + B) perdeu o denominador."
+ },
+ "2016-regular-D2-CD7-Q172": {
+  "campos": {
+   "blocos": [
+    {
+     "tipo": "texto",
+     "texto": "Um marceneiro está construindo um material didático\nque corresponde ao encaixe de peças de madeira com\n10 cm de altura e formas geométricas variadas, num bloco\nde madeira em que cada peça se posicione na perfuração\ncom seu formato correspondente, conforme ilustra a\nfigura. O bloco de madeira já possui três perfurações\nprontas de bases distintas: uma quadrada (Q),\nde lado 4 cm, uma retangular (R), com base 3 cm e altura\n4 cm, e uma em forma de um triângulo equilátero (T), de\nlado 6,8 cm. Falta realizar uma perfuração de base\ncircular (C).\n\nO marceneiro não quer que as outras peças caibam\nna perfuração circular e nem que a peça de base circular\ncaiba nas demais perfurações e, para isso, escolherá o\ndiâmetro do círculo que atenda a tais condições. Procurou\nem suas ferramentas uma serra copo (broca com formato\ncircular) para perfurar a base em madeira, encontrando\ncinco exemplares, com diferentes medidas de diâmetros,\ncomo segue: (I) 3,8 cm; (II) 4,7 cm; (III) 5,6 cm;\n(IV) 7,2 cm e (V) 9,4 cm."
+    },
+    {
+     "tipo": "figura",
+     "imagem": "data/enem/2016/img/blocos/regular_D2_CD7_Q172_f1.png",
+     "motivo": "figura"
+    },
+    {
+     "tipo": "texto",
+     "texto": "Considere 1,4 e 1,7 como aproximações para √2\ne √3, respectivamente.\nPara que seja atingido o seu objetivo, qual dos exemplares\nde serra copo o marceneiro deverá escolher?"
+    }
+   ],
+   "enunciado": "Um marceneiro está construindo um material didático\nque corresponde ao encaixe de peças de madeira com\n10 cm de altura e formas geométricas variadas, num bloco\nde madeira em que cada peça se posicione na perfuração\ncom seu formato correspondente, conforme ilustra a\nfigura. O bloco de madeira já possui três perfurações\nprontas de bases distintas: uma quadrada (Q),\nde lado 4 cm, uma retangular (R), com base 3 cm e altura\n4 cm, e uma em forma de um triângulo equilátero (T), de\nlado 6,8 cm. Falta realizar uma perfuração de base\ncircular (C).\n\nO marceneiro não quer que as outras peças caibam\nna perfuração circular e nem que a peça de base circular\ncaiba nas demais perfurações e, para isso, escolherá o\ndiâmetro do círculo que atenda a tais condições. Procurou\nem suas ferramentas uma serra copo (broca com formato\ncircular) para perfurar a base em madeira, encontrando\ncinco exemplares, com diferentes medidas de diâmetros,\ncomo segue: (I) 3,8 cm; (II) 4,7 cm; (III) 5,6 cm;\n(IV) 7,2 cm e (V) 9,4 cm.\n\nConsidere 1,4 e 1,7 como aproximações para √2\ne √3, respectivamente.\nPara que seja atingido o seu objetivo, qual dos exemplares\nde serra copo o marceneiro deverá escolher?"
+  },
+  "atualizado": "2026-12-09",
+  "nota": "Linha \"Considere 1,4 e 1,7 como aproximações para √2\" virou figura; passada para texto."
+ },
+ "2016-regular-D2-CD7-Q180": {
+  "campos": {
+   "alternativas": {
+    "A": "E₁ = E₂ + 2",
+    "B": "E₁ = 10² · E₂",
+    "C": "E₁ = 10³ · E₂",
+    "D": "E₁ = 10^(9/7) · E₂",
+    "E": "E₁ = (9/7) · E₂"
+   }
+  },
+  "atualizado": "2026-12-09",
+  "nota": "Alternativas B e C com \". \" no lugar de \"·\"; D e E vazias no texto (só imagem). Texto das cinco preenchido."
+ },
+ "2016-regular-D2-CD7-Q178": {
+  "campos": {
+   "alternativas_imagem": {
+    "A": "data/enem/2016/img/blocos/regular_D2_CD7_Q178_altA_ed.png",
+    "B": "data/enem/2016/img/blocos/regular_D2_CD7_Q178_altB_ed.png",
+    "C": "data/enem/2016/img/blocos/regular_D2_CD7_Q178_altC_ed.png",
+    "D": "data/enem/2016/img/blocos/regular_D2_CD7_Q178_altD_ed.png",
+    "E": "data/enem/2016/img/blocos/regular_D2_CD7_Q178_altE_ed.png"
+   }
+  },
+  "atualizado": "2026-12-09",
+  "nota": "Imagens das alternativas cortadas no topo (C e D sem a parte de cima da curva, E sem o rótulo C); recortadas de novo."
+ },
+ "2016-regular-D2-CD7-Q177": {
+  "campos": {
+   "blocos": [
+    {
+     "tipo": "texto",
+     "texto": "O LIRAa, Levantamento Rápido do Índice de\nInfestação por Aedes aegypti, consiste num mapeamento\nda infestação do mosquito Aedes aegypti. O LIRAa é\ndado pelo percentual do número de imóveis com focos\ndo mosquito, entre os escolhidos de uma região em\navaliação.\n\nO serviço de vigilância sanitária de um município,\nno mês de outubro do ano corrente, analisou o LIRAa\nde cinco bairros que apresentaram o maior índice de\ninfestação no ano anterior. Os dados obtidos para cada\nbairro foram:\nI. 14 imóveis com focos de mosquito em 400 imóveis\nno bairro;\nII. 6 imóveis com focos de mosquito em 500 imóveis\nno bairro;\nIII. 13 imóveis com focos de mosquito em 520 imóveis\nno bairro;\nIV. 9 imóveis com focos de mosquito em 360 imóveis\nno bairro;\nV. 15 imóveis com focos de mosquito em 500 imóveis\nno bairro.\n\nO setor de dedetização do município definiu que\no direcionamento das ações de controle iniciarão pelo\nbairro que apresentou o maior índice do LIRAa.\nDisponível em: http://bvsms.saude.gov.br. Acesso em: 28 out. 2015.\nAs ações de controle iniciarão pelo bairro"
+    }
+   ],
+   "enunciado": "O LIRAa, Levantamento Rápido do Índice de\nInfestação por Aedes aegypti, consiste num mapeamento\nda infestação do mosquito Aedes aegypti. O LIRAa é\ndado pelo percentual do número de imóveis com focos\ndo mosquito, entre os escolhidos de uma região em\navaliação.\n\nO serviço de vigilância sanitária de um município,\nno mês de outubro do ano corrente, analisou o LIRAa\nde cinco bairros que apresentaram o maior índice de\ninfestação no ano anterior. Os dados obtidos para cada\nbairro foram:\nI. 14 imóveis com focos de mosquito em 400 imóveis\nno bairro;\nII. 6 imóveis com focos de mosquito em 500 imóveis\nno bairro;\nIII. 13 imóveis com focos de mosquito em 520 imóveis\nno bairro;\nIV. 9 imóveis com focos de mosquito em 360 imóveis\nno bairro;\nV. 15 imóveis com focos de mosquito em 500 imóveis\nno bairro.\n\nO setor de dedetização do município definiu que\no direcionamento das ações de controle iniciarão pelo\nbairro que apresentou o maior índice do LIRAa.\nDisponível em: http://bvsms.saude.gov.br. Acesso em: 28 out. 2015.\nAs ações de controle iniciarão pelo bairro"
+  },
+  "atualizado": "2026-12-09",
+  "nota": "Linhas em branco espúrias entre os itens I a V."
+ },
+ "2016-regular-D1-CD1-Q069": {
+  "campos": {
+   "enunciado": "Recentemente um estudo feito em campos de trigo\nmostrou que níveis elevados de dióxido de carbono na\natmosfera prejudicam a absorção de nitrato pelas plantas.\nConsequentemente, a qualidade nutricional desses\nalimentos pode diminuir à medida que os níveis de dióxido\nde carbono na atmosfera atingirem as estimativas para as\npróximas décadas.\nBLOOM, A. J. et al. Nitrate assimilation is inhibited by elevated CO₂ in field-grown wheat.\nNature Climate Change, n. 4, abr. 2014 (adaptado).\nNesse contexto, a qualidade nutricional do grão de trigo\nserá modificada primariamente pela redução de"
+  },
+  "atualizado": "2026-12-09",
+  "nota": "Índice 2 de CO₂ perdido na referência (fonte pequena)."
+ },
+ "2016-regular-D2-CD7-Q100": {
+  "campos": {
+   "enunciado": "Soneto VII\nOnde estou? Este sítio desconheço:\nQuem fez tão diferente aquele prado?\nTudo outra natureza tem tomado;\nE em contemplá-lo tímido esmoreço.\n\nUma fonte aqui houve; eu não me esqueço\nDe estar a ela um dia reclinado:\nAli em vale um monte está mudado:\nQuanto pode dos anos o progresso!\n\nÁrvores aqui vi tão florescentes,\nQue faziam perpétua a primavera:\nNem troncos vejo agora decadentes.\n\nEu me engano: a região esta não era;\nMas que venho a estranhar, se estão presentes\nMeus males, com que tudo degenera!\nCOSTA, C. M. Poemas. Disponível em: www.dominiopublico.gov.br. Acesso em: 7 jul. 2012.\nNo soneto de Cláudio Manuel da Costa, a contemplação\nda paisagem permite ao eu lírico uma reflexão em que\ntransparece uma"
+  },
+  "atualizado": "2026-12-09",
+  "nota": "Separação das estrofes do soneto perdida."
  }
 }
