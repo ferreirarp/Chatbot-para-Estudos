@@ -8,7 +8,7 @@ import ast
 import json
 from pathlib import Path
 
-from base import novo
+from base import novo, rec
 
 PROVA = "2017_regular_D2_CD7"
 BIO, QUI, FIS, MAT = "Biologia", "Química", "Física", "Matemática"
@@ -39,6 +39,28 @@ def ass(n, url):
 def chaves(n):
     """Chaves das resoluções da questão n, para recp()."""
     return [k for k, _t, _u in LINKS.get(n, [])]
+
+
+# Crédito de cada resolução, pelo começo da chave registrada com link()/desc()/ass()
+_CRED = (("d17_", "Descomplica"), ("ass17_", "Plataforma Assaad"), ("ag", "Projeto Agatha"), ("pz", "Profez"))
+
+
+def recs_pub(n):
+    """Recursos do estudante quando há resolução publicada da questão n: a primeira explica a
+    resposta correta, as outras (e a prova resolvida do Objetivo) servem de análise extra."""
+    r = []
+    for i, k in enumerate(chaves(n)):
+        cred = next(c for p, c in _CRED if k.startswith(p))
+        r.append(rec(k, "correta" if i == 0 else "analise", cred))
+    r.append(rec("obj17", "analise", "Curso Objetivo"))
+    return r
+
+
+# Frases da regra 8 quando há resolução publicada (substituem SEM_BUSCA)
+FONTE = ("**Fonte:** resoluções publicadas desta questão (ver recursos) concordam com o gabarito oficial; "
+         "a resposta foi refeita aqui antes de gravar.")
+FONTE_SO = ("**Fonte:** há resolução publicada desta questão (ver recursos), mas o resumo visto na busca não "
+            "mostrava a letra marcada; a resposta foi refeita aqui por dois caminhos e confere com o gabarito oficial.")
 
 
 def fontes(n, *extra):

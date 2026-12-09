@@ -1,11 +1,22 @@
 #!/usr/bin/env python3
 """ENEM 2017, aplicação regular, 2º dia (caderno 7, azul): fichas das questões 171 a 180.
 
-Sem buscas novas (limite da sessão esgotado): resolvidas por dois caminhos (regra 8).
-A página do Descomplica da Q176 apareceu nos resultados da busca feita para a Q105.
+Resoluções publicadas de cada questão vistas em buscas (WebSearch, dez. 2026); a resposta foi refeita antes de gravar.
+A Q176 já tinha a página do Descomplica (apareceu nos resultados da busca feita para a Q105) e não foi alterada.
 """
 from base import cl, mc, rec, recp, salvar
-from r2017reg_D2_comum import MAT, PROVA, DESC_IDX, GERAL, SEM_BUSCA, SO_TITULO, chaves, desc, fontes, inep
+from r2017reg_D2_comum import MAT, PROVA, DESC_IDX, GERAL, SO_TITULO, chaves, desc, fontes, inep, FONTE, FONTE_SO, recs_pub
+
+# Resoluções publicadas vistas nas buscas (WebSearch, dez. 2026; endereços copiados dos resultados)
+desc(171, "https://descomplica.com.br/gabarito-enem/questoes/2017/segundo-dia/pivo-central-e-um-sistema-de-irrigacao-muito-usado-na-agricultura-em-que-uma-area-circular-e-projet/")
+desc(172, "https://descomplica.com.br/gabarito-enem/questoes/2017/segundo-dia/dois-reservatorios-e-b-sao-alimentados-por-bombas-distintas-por-um-periodo-de-20-horas/")
+desc(173, "https://descomplica.com.br/gabarito-enem/questoes/2017/segundo-dia/para-uma-temporada-das-corridas-de-formula-1-capacidade-tanque-de-combustivel-de-cada-carro/")
+desc(174, "https://descomplica.com.br/gabarito-enem/questoes/2017/segundo-dia/o-grafico-apresenta-taxa-de-desemprego-em-para-o-periodo-de-marco-de-2008/")
+desc(175, "https://descomplica.com.br/gabarito-enem/questoes/2017/segundo-dia/numa-avenida-existem-10-semaforos-por-causa-de-uma-pane-no-sistema-os-semaforos-ficaram/")
+desc(177, "https://descomplica.com.br/gabarito-enem/questoes/2017/segundo-dia/uma-empresa-construira-sua-pagina-na-internet-e-espera-atrair-um-publico-de-aproximadamente/")
+desc(178, "https://descomplica.com.br/gabarito-enem/questoes/2017/segundo-dia/como-nao-sao-adeptos-da-pratica-de-esportes-um-grupo-de-amigos-resolveu-fazer-um-torneio-de-futebol/")
+desc(179, "https://descomplica.com.br/gabarito-enem/questoes/2017/segundo-dia/um-morador-de-uma-regiao-metropolitana-tem-50-de-probabilidade-de-atrasar-se-para-o-trabalho-quando/")
+desc(180, "https://descomplica.com.br/gabarito-enem/questoes/2017/segundo-dia/17h15-min-comeca-uma-forte-chuva-que-cai-com-intensidade-constante-uma-piscina-em-forma-de-para/")
 
 desc(176, "https://descomplica.com.br/gabarito-enem/questoes/2017/segundo-dia/energia-solar-vai-abastecer-parte-da-demanda-de-energia-campus-de-uma-universidade-brasileira/")
 
@@ -26,13 +37,13 @@ F = {
          "D": "300, 1 200 e 2 700 = π·r²/25: usa a **área** do círculo no lugar do comprimento da circunferência.",
          "E": "600, 2 400 e 5 400 = 2·π·r²/25: também mistura área com comprimento."},
         "Cada torre anda uma **circunferência** (2πr) em 25 h. Velocidade = distância ÷ tempo.",
-        recs(),
+        recs_pub(171),
         [cl(MAT, "Conhecimentos geométricos", "circunferências", "Comprimento da circunferência"),
          cl(MAT, "Conhecimentos numéricos", "razões e proporções", "Velocidade proporcional ao raio")],
-        "**Objetivo:** calcular comprimentos de circunferências e velocidades.\n\n**O que facilita:** π ≈ 3 e raios múltiplos de 50.\n\n**O que dificulta:** perceber que T₂ e T₃ estão a 100 e 150 m do centro (não a 50 m). Todos os distratores foram reproduzidos em Python.\n\n" + SEM_BUSCA + "\n\n" + inep(171),
+        "**Objetivo:** calcular comprimentos de circunferências e velocidades.\n\n**O que facilita:** π ≈ 3 e raios múltiplos de 50.\n\n**O que dificulta:** perceber que T₂ e T₃ estão a 100 e 150 m do centro (não a 50 m). Todos os distratores foram reproduzidos em Python.\n\n" + FONTE + "\n\n" + inep(171),
         "Gire uma régua presa pelo centro e marque o caminho de pontos a distâncias diferentes: quem anda mais no mesmo tempo?",
         "Os pivôs centrais formam os círculos verdes vistos de avião ou em imagens de satélite em regiões agrícolas do Cerrado.",
-        recp(*GERAL),
+        recp(*chaves(171), "obj17"),
         fontes(171, DESC_IDX)),
     "172": mc(
         "Um gráfico mostra o volume de água de dois reservatórios, A e B, ao longo de 20 h. **Atenção às escalas:** o volume de A é lido no eixo da **esquerda** (0 a 180 000 L) e o de B no eixo da **direita** (0 a 90 000 L, metade).\n\nA pergunta: durante quantas horas os dois reservatórios têm a **mesma quantidade** de água?",
@@ -42,13 +53,13 @@ F = {
          "D": "5 h não corresponde a uma leitura que identificamos; seria, por exemplo, somar a sobreposição visual (4 h) com o intervalo correto (1 h).",
          "E": "6 h é o tempo em que **B** fica com volume constante (4 h às 10 h), não o tempo em que os volumes são iguais."},
         "Leia A no eixo da **esquerda** e B no da **direita**. Procure o intervalo em que os dois **números** são iguais, não em que as linhas se cruzam.",
-        recs(),
+        recs_pub(172),
         [cl(MAT, "Conhecimentos algébricos", "gráficos e funções", "Gráfico com dois eixos verticais de escalas diferentes"),
          cl(MAT, "Conhecimentos de estatística e probabilidade", "representação e análise de dados", "Leitura cuidadosa de escalas")],
-        "**Objetivo:** ler um gráfico com dois eixos verticais de escalas diferentes.\n\n**O que facilita:** os volumes nos patamares são números redondos.\n\n**O que dificulta:** a sobreposição visual das curvas engana (C). B, C e E foram associados a leituras específicas do gráfico; para D a origem é só uma hipótese.\n\n" + SEM_BUSCA + "\n\n" + inep(172),
+        "**Objetivo:** ler um gráfico com dois eixos verticais de escalas diferentes.\n\n**O que facilita:** os volumes nos patamares são números redondos.\n\n**O que dificulta:** a sobreposição visual das curvas engana (C). B, C e E foram associados a leituras específicas do gráfico; para D a origem é só uma hipótese.\n\n" + FONTE + "\n\n" + inep(172),
         "Mostre gráficos de jornal com dois eixos verticais e discuta como eles podem sugerir relações que não existem.",
         "Gráficos com dois eixos verticais são comuns em relatórios econômicos e climáticos e exigem atenção redobrada na leitura.",
-        recp(*GERAL),
+        recp(*chaves(172), "obj17"),
         fontes(172, DESC_IDX)),
     "173": mc(
         "Um carro de F1 começa com **100 kg** de gasolina (densidade **750 g/L**). Na parada, já consumiu **4/10** do que havia. A equipe reabastece com **1/3 do que restou**.\n\nA pergunta: quantos **litros** foram colocados?",
@@ -58,13 +69,13 @@ F = {
          "D": "20 × 0,075 multiplica pela densidade (e com a conversão errada): kg × kg/L não dá litros.",
          "E": "20 × 0,75 multiplica pela densidade: daria 15, em kg²/L, unidade sem sentido; volume é massa **dividida** pela densidade."},
         "Calcule a massa de reabastecimento (1/3 de 60 kg) e converta em volume: V = massa ÷ densidade, com a densidade em kg/L.",
-        recs(),
+        recs_pub(173),
         [cl(MAT, "Conhecimentos numéricos", "operações em conjuntos numéricos (naturais, inteiros, racionais e reais)", "Frações de quantidades"),
          cl(MAT, "Conhecimentos geométricos", "grandezas, unidades de medida e escalas", "Densidade e conversão g → kg")],
-        "**Objetivo:** encadear frações e converter massa em volume pela densidade.\n\n**O que facilita:** as alternativas já mostram a estrutura 20 ÷ ou × densidade.\n\n**O que dificulta:** dividir (e não multiplicar) pela densidade e converter 750 g/L em 0,75 kg/L.\n\n" + SEM_BUSCA + "\n\n" + inep(173),
+        "**Objetivo:** encadear frações e converter massa em volume pela densidade.\n\n**O que facilita:** as alternativas já mostram a estrutura 20 ÷ ou × densidade.\n\n**O que dificulta:** dividir (e não multiplicar) pela densidade e converter 750 g/L em 0,75 kg/L.\n\n" + FONTE + "\n\n" + inep(173),
         "Pese 1 L de água e 1 L de óleo de cozinha para mostrar densidades diferentes e calcular volumes a partir de massas.",
         "A Fórmula 1 proibiu o reabastecimento durante as corridas a partir de 2010; os carros largam com todo o combustível da prova.",
-        recp(*GERAL),
+        recp(*chaves(173), "obj17"),
         fontes(173, DESC_IDX)),
     "174": mc(
         "Um gráfico mostra a taxa de desemprego mensal de **março/2008 a abril/2009** (14 meses): 8,6; 8,5; 7,9; 7,9; 8,1; 7,6; 7,7; 7,5; 7,6; 6,8; 8,2; 8,5; 9,0; 8,9.\n\nA pergunta: qual a **mediana** dessas taxas?",
@@ -74,13 +85,13 @@ F = {
          "D": "7,7% é o 7º valor na **ordem cronológica** (setembro/2008), sem ordenar os dados.",
          "E": "7,6% é a média do 7º e do 8º valores na ordem cronológica (7,7 e 7,5), ou seja, a \"mediana\" calculada **sem ordenar** os dados."},
         "Mediana exige **ordenar** os dados. Com quantidade par, faça a média dos dois do meio.",
-        recs(),
+        recs_pub(174),
         [cl(MAT, "Conhecimentos de estatística e probabilidade", "medidas de tendência central (médias, moda e mediana)", "Mediana de quantidade par de dados"),
          cl(MAT, "Conhecimentos de estatística e probabilidade", "representação e análise de dados", "Leitura de gráfico de linhas")],
-        "**Objetivo:** calcular a mediana de dados lidos num gráfico.\n\n**O que facilita:** os valores estão escritos no gráfico.\n\n**O que dificulta:** ordenar 14 valores e lembrar da média dos dois centrais; D e E atraem quem não ordena. Valores conferidos em Python (média ≈ 8,06).\n\n" + SEM_BUSCA + "\n\n" + inep(174),
+        "**Objetivo:** calcular a mediana de dados lidos num gráfico.\n\n**O que facilita:** os valores estão escritos no gráfico.\n\n**O que dificulta:** ordenar 14 valores e lembrar da média dos dois centrais; D e E atraem quem não ordena. Valores conferidos em Python (média ≈ 8,06).\n\n" + FONTE + "\n\n" + inep(174),
         "Use dados atuais da taxa de desocupação (PNAD Contínua do IBGE) e peça a mediana e a média de um ano.",
         "A Pesquisa Mensal de Emprego do IBGE, citada na questão, foi substituída pela PNAD Contínua, que hoje divulga a taxa de desocupação do país.",
-        recp(*GERAL),
+        recp(*chaves(174), "obj17"),
         fontes(174, DESC_IDX)),
     "175": mc(
         "Numa avenida há **10 semáforos** que travaram em verde (probabilidade **2/3**) ou vermelho (**1/3**), de forma **independente**.\n\nA pergunta: qual a probabilidade de uma pessoa ver **exatamente um** sinal verde?",
@@ -90,13 +101,13 @@ F = {
          "D": "2⁹⁰/3¹⁰⁰ também não corresponde a nenhuma contagem com 10 semáforos.",
          "E": "2/3¹⁰ é a probabilidade de **uma** sequência específica (por exemplo, só o primeiro verde); falta multiplicar pelas 10 posições possíveis do verde."},
         "Calcule a probabilidade de uma sequência (1 verde e 9 vermelhos) e multiplique pelo número de posições em que o verde pode estar.",
-        recs(),
+        recs_pub(175),
         [cl(MAT, "Conhecimentos de estatística e probabilidade", "noções de probabilidade", "Probabilidade binomial (exatamente um sucesso)"),
          cl(MAT, "Conhecimentos numéricos", "princípios de contagem", "Posições do único sucesso")],
-        "**Objetivo:** usar eventos independentes e contagem de posições.\n\n**O que facilita:** as alternativas já trazem 3¹⁰ no denominador.\n\n**O que dificulta:** lembrar do fator 10 (E) e não trocar verde por vermelho (B).\n\n" + SEM_BUSCA + "\n\n" + inep(175),
+        "**Objetivo:** usar eventos independentes e contagem de posições.\n\n**O que facilita:** as alternativas já trazem 3¹⁰ no denominador.\n\n**O que dificulta:** lembrar do fator 10 (E) e não trocar verde por vermelho (B).\n\n" + FONTE + "\n\n" + inep(175),
         "Simule com 10 dados (verde = 1 a 4, vermelho = 5 e 6) e compare a frequência de \"exatamente um verde\" com o valor teórico, muito pequeno.",
         "A distribuição binomial é usada em controle de qualidade, por exemplo para estimar quantas peças defeituosas aparecem num lote.",
-        recp(*GERAL),
+        recp(*chaves(175), "obj17"),
         fontes(175, DESC_IDX)),
     "176": mc(
         "Uma universidade instala painéis solares: **100 m²** nos estacionamentos (energia **elétrica**), e no hospital **100 m²** de painéis elétricos e **200 m²** de painéis **térmicos**. Cada m² elétrico economiza **1 kWh/dia**; cada m² térmico, **0,7 kWh/dia**. Na 2ª fase, a área de painéis **elétricos** aumenta **75%** e a de térmicos também será ampliada.\n\nA pergunta: para **dobrar** a economia diária da 1ª fase, qual deve ser a área **total** de painéis térmicos?",
@@ -122,13 +133,13 @@ F = {
          "C": "III dá 6 760 000: muito acima de 2 milhões.",
          "D": "IV dá só 100 000 senhas: menos que o número de clientes."},
         "Multiplique 26 para cada L e 10 para cada D. Procure o resultado entre 1 000 000 (exclusive) e 2 000 000.",
-        recs(),
+        recs_pub(177),
         [cl(MAT, "Conhecimentos numéricos", "princípios de contagem", "Princípio multiplicativo com repetição"),
          cl(MAT, "Conhecimentos numéricos", "desigualdades", "Valor dentro de um intervalo")],
-        "**Objetivo:** contar senhas pelo princípio multiplicativo e comparar com um intervalo.\n\n**O que facilita:** cálculos diretos.\n\n**O que dificulta:** calcular 26³ e interpretar \"superior\" (estritamente maior) no caso II. Contagens conferidas em Python.\n\n" + SEM_BUSCA + "\n\n" + inep(177),
+        "**Objetivo:** contar senhas pelo princípio multiplicativo e comparar com um intervalo.\n\n**O que facilita:** cálculos diretos.\n\n**O que dificulta:** calcular 26³ e interpretar \"superior\" (estritamente maior) no caso II. Contagens conferidas em Python.\n\n" + FONTE + "\n\n" + inep(177),
         "Compare quantas senhas existem com 4 dígitos, 4 letras e 4 caracteres mistos e discuta segurança de senhas.",
         "Recomendações de segurança digital pedem senhas longas e com tipos variados de caracteres justamente para aumentar o número de combinações.",
-        recp(*GERAL),
+        recp(*chaves(177), "obj17"),
         fontes(177, DESC_IDX)),
     "178": mc(
         "Num torneio de videogame, **cada jogador joga uma vez com cada um dos outros**. O quadro mostra: 2 jogadores → 1 partida; 3 → 3; 4 → 6; 5 → 10; 6 → 15; 7 → 21.\n\nA pergunta: com **8 jogadores**, quantas partidas?",
@@ -138,13 +149,13 @@ F = {
          "C": "49 = 7 × 7: não corresponde à contagem de pares.",
          "D": "36 = C(9, 2): é o número de partidas para **9** jogadores."},
         "Cada partida é um par de jogadores: escolha 2 entre 8, sem ordem (n(n − 1)/2). Ou continue o padrão do quadro.",
-        recs(),
+        recs_pub(178),
         [cl(MAT, "Conhecimentos numéricos", "princípios de contagem", "Combinação simples C(n, 2)"),
          cl(MAT, "Conhecimentos numéricos", "sequências e progressões", "Padrão de números triangulares")],
-        "**Objetivo:** reconhecer combinação simples (pares sem ordem) ou continuar um padrão.\n\n**O que facilita:** o quadro permite chegar à resposta por padrão.\n\n**O que dificulta:** B atrai quem conta pares ordenados. Valores conferidos em Python.\n\n" + SEM_BUSCA + "\n\n" + inep(178),
+        "**Objetivo:** reconhecer combinação simples (pares sem ordem) ou continuar um padrão.\n\n**O que facilita:** o quadro permite chegar à resposta por padrão.\n\n**O que dificulta:** B atrai quem conta pares ordenados. Valores conferidos em Python.\n\n" + FONTE + "\n\n" + inep(178),
         "Peça que os alunos desenhem pontos (jogadores) e liguem todos com segmentos (partidas) para 3, 4 e 5 pontos e descubram a fórmula.",
         "Campeonatos de pontos corridos em turno único (como uma fase de grupos) usam essa mesma conta para definir o número de jogos.",
-        recp(*GERAL),
+        recp(*chaves(178), "obj17"),
         fontes(178, DESC_IDX)),
     "179": mc(
         "Um morador se atrasa com probabilidade **50%** se chove e **25%** se não chove. A previsão dá **30%** de chance de chuva.\n\nA pergunta: qual a probabilidade de ele se atrasar?",
@@ -154,12 +165,12 @@ F = {
          "D": "0,600 = 0,30 ÷ 0,50: uma divisão sem sentido nesse problema.",
          "E": "0,800 = 0,30 + 0,50: soma probabilidades de eventos diferentes sem multiplicar."},
         "Faça uma **árvore**: chove (0,3) ou não chove (0,7); em cada ramo, multiplique pela chance de atraso e some os ramos.",
-        recs(),
+        recs_pub(179),
         [cl(MAT, "Conhecimentos de estatística e probabilidade", "noções de probabilidade", "Probabilidade total (árvore de probabilidades)")],
-        "**Objetivo:** aplicar o teorema da probabilidade total.\n\n**O que facilita:** números simples.\n\n**O que dificulta:** lembrar do ramo \"não chove\" (B). Valores conferidos em Python; D (0,30/0,50) e E (0,30 + 0,50) são hipóteses de origem.\n\n" + SEM_BUSCA + "\n\n" + inep(179),
+        "**Objetivo:** aplicar o teorema da probabilidade total.\n\n**O que facilita:** números simples.\n\n**O que dificulta:** lembrar do ramo \"não chove\" (B). Valores conferidos em Python; D (0,30/0,50) e E (0,30 + 0,50) são hipóteses de origem.\n\n" + FONTE + "\n\n" + inep(179),
         "Construa a árvore de probabilidades no quadro e depois simule 100 dias com sorteios para conferir.",
         "Previsões do tempo dão probabilidades de chuva; aplicativos de trânsito combinam esse dado com o histórico de congestionamentos.",
-        recp(*GERAL),
+        recp(*chaves(179), "obj17"),
         fontes(179, DESC_IDX)),
     "180": mc(
         "Às **17 h 15 min** começa uma chuva de intensidade constante sobre uma piscina vazia (paralelepípedo). Às **18 h** a água está com **20 cm**. Nesse instante abre-se um ralo de **vazão constante**. Às **18 h 40 min** a chuva para e o nível está em **15 cm**.\n\nA pergunta: entre que horários a piscina termina de esvaziar?",
@@ -169,13 +180,13 @@ F = {
          "C": "19 h 10 a 19 h 20 exigiria 30 a 40 min de escoamento; também não identificamos a origem.",
          "E": "Antes das 19 h exigiria escoar 15 cm em menos de 20 min (mais de 0,75 cm/min), mais rápido do que o ralo consegue."},
         "Ache a taxa da chuva (20 cm em 45 min). No período com chuva e ralo, o ralo tira o que a chuva pôs **mais** os 5 cm que baixaram. Depois, só o ralo esvazia os 15 cm.",
-        recs(),
+        recs_pub(180),
         [cl(MAT, "Conhecimentos numéricos", "razões e proporções", "Taxas de enchimento e esvaziamento"),
          cl(MAT, "Conhecimentos algébricos", "funções algébricas do 1.º e do 2.º graus, polinomiais, racionais, exponenciais e logarítmicas", "Funções afins por partes (nível × tempo)")],
-        "**Objetivo:** combinar taxas de entrada e saída para prever um instante.\n\n**O que facilita:** as vazões são constantes (relações lineares).\n\n**O que dificulta:** perceber que, entre 18 h e 18 h 40, o ralo retira também a água que a chuva continua trazendo. Cálculo refeito em frações e em decimais (Python); para os distratores não identificamos erros que caiam exatamente nos intervalos.\n\n" + SEM_BUSCA + "\n\n" + inep(180),
+        "**Objetivo:** combinar taxas de entrada e saída para prever um instante.\n\n**O que facilita:** as vazões são constantes (relações lineares).\n\n**O que dificulta:** perceber que, entre 18 h e 18 h 40, o ralo retira também a água que a chuva continua trazendo. Cálculo refeito em frações e em decimais (Python); para os distratores não identificamos erros que caiam exatamente nos intervalos.\n\n" + FONTE_SO + "\n\n" + inep(180),
         "Encha uma garrafa furada com uma torneira em vazão fixa e registre o nível a cada minuto, antes e depois de fechar a torneira.",
         "Reservatórios urbanos de contenção de chuva (os \"piscinões\") são operados com o mesmo raciocínio de entrada e saída de água.",
-        recp(*GERAL),
+        recp(*chaves(180), "obj17"),
         fontes(180, DESC_IDX)),
 }
 
