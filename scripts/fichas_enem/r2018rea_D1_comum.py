@@ -67,6 +67,9 @@ ASSAAD = {
     "51": "?p=23023", "52": "?p=23025", "53": "?p=23026", "54": "?p=23033", "55": "?p=23027",
     "56": "?p=23032", "57": "?p=23031", "58": "?p=23030", "59": "?p=23029", "60": "?p=23028",
     "61": "?p=23052", "62": "?p=23051", "63": "?p=23050", "64": "?p=23049", "65": "?p=23048",
+    "66": "?p=23047", "67": "?p=23046", "68": "?p=23045", "69": "?p=23044", "70": "?p=23043",
+    "71": "?p=23089", "72": "?p=23094", "73": "?p=23093", "74": "?p=23092",
+    "76": "questao-76-caderno-azul-do-enem-ppl-2018/",
 }
 
 # Resoluções do Projeto Agatha (URLs vistas em resultados de busca desta sessão, título com "enem ppl 2018")
@@ -79,6 +82,9 @@ AGATHA = {
     "58": "historia/primeiro-reinado/04-enem-ppl-2018-a-expedicao-que-alcancava-a-foz-do-rio-mucuri-era-liderada-por-teofilo-benedito.php",
     "60": "historia/segundo-reinado/07-enem-ppl-2018-nas-decadas-de-1860-e-1870-as-escolas-criadas-ou-recriadas-em-geral-previam-a.php",
     "63": "historia/contemporanea-1/16-enem-ppl-2018-em-utopia-tudo-e-comum-a-todos-a-distribuicao-dos-bens-la-nao-e-um-problema-nao.php",
+    "68": "sociologia/democracia-e-estado/05-enem-ppl-2018-os-niveis-de-desigualdade-construidos-historicamente-nao-se-referem-apenas-a-uma-questao-de.php",
+    "73": "historia/contemporanea-1/15-enem-ppl-2018-a-partir-da-segunda-metade-do-seculo-xviii-com-a-primeira-revolucao-industrial-e-o.php",
+    "77": "sociologia/democracia-e-estado/06-enem-ppl-2018-a-elaboracao-da-lei-n-11-340-06-lei-maria-da-penha-partiu-em-grande-medida-de-uma.php",
 }
 
 
