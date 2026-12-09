@@ -2456,8 +2456,8 @@
   "distratores": {
    "A": "−14 kJ é a soma das três entalpias **sem ajustar os coeficientes** (−25 − 36 + 47).",
    "C": "−50 kJ é o dobro do ΔH da 1ª equação; não identificamos uma combinação das equações que leve a esse valor.",
-   "D": "−64 kJ não corresponde a nenhuma combinação simples que conferimos (por exemplo, −25 − 36 = −61).",
-   "E": "−100 kJ é quatro vezes o ΔH da 1ª equação; não identificamos um erro típico que produza esse número."
+   "D": "−64 kJ = 3 × (−25) + (−36) + 47: é a combinação de E sem multiplicar a 2ª equação por 2 (e também sem dividir por 6).",
+   "E": "−100 kJ é o ΔH da combinação com números inteiros 3 × (1ª) + 2 × (2ª) + (3ª) = −75 − 72 + 47, que dá **6 FeO + 6 CO → 6 Fe + 6 CO₂**. A conta está certa para 6 mol de FeO; faltou dividir por 6 para ter o valor por mol de FeO."
   },
   "dica": "Ajuste cada equação para que, somadas, sobre só FeO + CO → Fe + CO₂. Multiplique (ou divida) o ΔH pelo mesmo fator da equação.",
   "recursos": [
@@ -2491,7 +2491,7 @@
    }
   ],
   "professor": {
-   "analise": "**Objetivo:** aplicar a Lei de Hess com coeficientes fracionários.\n\n**O que facilita:** as equações já estão no sentido certo (nenhuma precisa ser invertida).\n\n**O que dificulta:** achar os fatores ½, ⅓ e ⅙; quem só soma as entalpias cai em A (−14). Cálculo conferido em Python; para C, D e E não identificamos o erro de origem.\n\n**Sem resolução específica consultada:** o limite de buscas da sessão acabou antes desta questão (só a prova resolvida do 2º dia do Curso Objetivo e o índice do Descomplica apareceram nas buscas). Por isso a resposta foi refeita por dois caminhos, descritos acima, e confere com o gabarito oficial.\n\n**Dados do INEP:** H26 (avaliar implicações sociais, ambientais e/ou econômicas na produção ou no consumo de recursos energéticos ou minerais).",
+   "analise": "**Objetivo:** aplicar a Lei de Hess com coeficientes fracionários.\n\n**O que facilita:** as equações já estão no sentido certo (nenhuma precisa ser invertida).\n\n**O que dificulta:** achar os fatores ½, ⅓ e ⅙; quem só soma as entalpias cai em A (−14). Cálculo conferido em Python. E (−100) é o ΔH da equação multiplicada por 6 (combinação 3, 2, 1 conferida em Python: sobra exatamente 6 FeO + 6 CO → 6 Fe + 6 CO₂); D (−64) é essa combinação sem o fator 2 na 2ª equação; para C (−50) não identificamos o erro de origem.\n\n**Sem resolução específica consultada:** o limite de buscas da sessão acabou antes desta questão (só a prova resolvida do 2º dia do Curso Objetivo e o índice do Descomplica apareceram nas buscas). Por isso a resposta foi refeita por dois caminhos, descritos acima, e confere com o gabarito oficial.\n\n**Dados do INEP:** H26 (avaliar implicações sociais, ambientais e/ou econômicas na produção ou no consumo de recursos energéticos ou minerais).",
    "em_sala": "Mostre a resolução como um sistema: chame de a, b, c os fatores das equações e monte uma equação para cada substância intermediária (Fe₂O₃, Fe₃O₄).",
    "atualidades": "A siderurgia responde por uma parte importante das emissões de CO₂ do mundo; o \"aço verde\" usa hidrogênio no lugar do CO para reduzir o minério.",
    "recursos": [
@@ -2642,7 +2642,7 @@
   "distratores": {
    "A": "1/3 corresponderia a um ΔT do morno de ~10 °C em 3 L/min; a curva 1 está acima disso.",
    "B": "1/5 corresponderia a ΔT de ~6 °C em 3 L/min, bem abaixo da curva 1.",
-   "C": "3/5 daria ΔT ≈ 19 °C em 3 L/min, valor entre as curvas do quente e do superquente e longe da curva do morno; não identificamos uma leitura que leve a essa fração.",
+   "C": "3/5 daria ΔT ≈ 19 °C em 3 L/min, valor entre as curvas do morno (≈ 12 °C) e do quente (≈ 21 °C) e longe da curva do morno; não identificamos uma leitura que leve a essa fração.",
    "E": "5/8 é o **complemento** de 3/8 (1 − 3/8): é a fração da potência que o morno **deixa de usar**, não a que ele usa."
   },
   "dica": "Para a **mesma vazão**, a potência é proporcional ao ΔT. Escolha uma vazão e divida o ΔT do morno pelo do superquente.",
@@ -3278,7 +3278,7 @@
  },
  "137": {
   "enunciado": "Um empréstimo de **R$ 5 000** tem prestação P = 5 000 × 1,013ⁿ × 0,013 / (1,013ⁿ − 1), sendo n o número de prestações. A pessoa pode pagar **no máximo R$ 400** por mês. Use log 1,013 ≈ **0,005**, log 400 ≈ 2,602 e log 335 ≈ 2,525.\n\nA pergunta: qual o **menor** número de parcelas que respeita o limite?",
-  "correta": "1. Condição: 65 × 1,013ⁿ / (1,013ⁿ − 1) ≤ 400 (pois 5 000 × 0,013 = 65).\n2. Chamando x = 1,013ⁿ: 65x ≤ 400x − 400 → 335x ≥ 400 → **1,013ⁿ ≥ 400/335**.\n3. Logaritmo: n × log 1,013 ≥ log 400 − log 335 → n × 0,005 ≥ 2,602 − 2,525 = 0,077 → **n ≥ 15,4**.\n4. O menor inteiro é **16**. Resposta **D** (gabarito oficial).\n\n**Atenção:** a aproximação log 1,013 ≈ 0,005 é grosseira (o valor real é ≈ 0,0056). Com logaritmos exatos, n ≥ 13,7, e a própria fórmula dá P(14) ≈ R$ 392,94, que já cabe no limite. A resposta 16 vale **com os dados aproximados que a prova manda usar**.",
+  "correta": "1. Condição: 65 × 1,013ⁿ / (1,013ⁿ − 1) ≤ 400 (pois 5 000 × 0,013 = 65).\n2. Chamando x = 1,013ⁿ: 65x ≤ 400x − 400 → 335x ≥ 400 → **1,013ⁿ ≥ 400/335**.\n3. Logaritmo: n × log 1,013 ≥ log 400 − log 335 → n × 0,005 ≥ 2,602 − 2,525 = 0,077 → **n ≥ 15,4**.\n4. O menor inteiro é **16**. Resposta **D** (gabarito oficial).\n\n**Atenção:** a questão manda usar as aproximações dadas, e com elas a resposta é 16. Só como curiosidade: log 1,013 vale, na verdade, ≈ 0,0056; com logaritmos exatos sai n ≥ 13,7, e a própria fórmula dá P(14) ≈ R$ 392,94, que já caberia no limite. A diferença vem apenas da aproximação 0,005 que o enunciado impõe.",
   "distratores": {
    "A": "Com 12 parcelas a prestação seria ≈ R$ 452,71, acima do limite.",
    "B": "14 seria a resposta com logaritmos **exatos** (P(14) ≈ R$ 392,94), mas a prova manda usar log 1,013 ≈ 0,005, que leva a n ≥ 15,4.",
@@ -3317,7 +3317,7 @@
    }
   ],
   "professor": {
-   "analise": "**Objetivo:** resolver uma inequação exponencial com logaritmos e interpretar o resultado inteiro.\n\n**O que facilita:** os logaritmos necessários são fornecidos.\n\n**O que dificulta:** isolar 1,013ⁿ e arredondar para cima.\n\n**Divergência de modelagem:** com os valores exatos, P(14) ≈ 392,94 ≤ 400, então o menor n seria 14 (alternativa B). O gabarito oficial (D, 16) resulta da aproximação log 1,013 ≈ 0,005 imposta pelo enunciado; seguimos o gabarito. Valores conferidos em Python.\n\n**Sem resolução específica consultada:** o limite de buscas da sessão acabou antes desta questão (só a prova resolvida do 2º dia do Curso Objetivo e o índice do Descomplica apareceram nas buscas). Por isso a resposta foi refeita por dois caminhos, descritos acima, e confere com o gabarito oficial.\n\n**Dados do INEP:** H23 (avaliar propostas de intervenção na realidade utilizando conhecimentos algébricos).",
+   "analise": "**Objetivo:** resolver uma inequação exponencial com logaritmos e interpretar o resultado inteiro.\n\n**O que facilita:** os logaritmos necessários são fornecidos.\n\n**O que dificulta:** isolar 1,013ⁿ e arredondar para cima.\n\n**Sobre as aproximações:** com os valores que o enunciado manda usar (log 1,013 ≈ 0,005), n ≥ 15,4 e a resposta é 16, como no gabarito oficial (D). Com logaritmos exatos (log 1,013 ≈ 0,0056), n ≥ 13,7 e P(14) ≈ R$ 392,94 já ficaria abaixo de R$ 400; isso explica por que B pode atrair quem usa calculadora, mas não muda a resposta da questão, que é resolvida com os dados fornecidos. Valores conferidos em Python (P(12) ≈ 452,71; P(14) ≈ 392,94; P(16) ≈ 348,15).\n\n**Sem resolução específica consultada:** o limite de buscas da sessão acabou antes desta questão (só a prova resolvida do 2º dia do Curso Objetivo e o índice do Descomplica apareceram nas buscas). Por isso a resposta foi refeita por dois caminhos, descritos acima, e confere com o gabarito oficial.\n\n**Dados do INEP:** H23 (avaliar propostas de intervenção na realidade utilizando conhecimentos algébricos).",
    "em_sala": "Peça que os alunos calculem P(14), P(15) e P(16) com calculadora e discutam por que a aproximação do logaritmo mudou a resposta.",
    "atualidades": "Simuladores de financiamento de bancos usam a mesma fórmula (tabela Price) para calcular prestações.",
    "recursos": [
@@ -3472,7 +3472,7 @@
   "enunciado": "Quatro taças de espumante devem ficar **numa fileira** paralela ao lado maior de uma bandeja retangular, com as **bases totalmente apoiadas**. A **base** de cada taça é um círculo de **raio 4 cm** e a **borda superior**, um círculo de **raio 5 cm** (a borda é mais larga que a base).\n\nA pergunta: qual a área mínima da bandeja?",
   "correta": "1. As **bordas** (raio 5) não podem se sobrepor: o mais próximo possível é com as bordas se tocando, ou seja, centros a **10 cm** um do outro.\n2. Comprimento: do 1º ao 4º centro há 3 × 10 = **30 cm**; somando o raio da **base** nas duas pontas (a base precisa ficar sobre a bandeja; a borda pode ficar para fora): 30 + 4 + 4 = **38 cm**.\n3. Largura: o diâmetro da **base**: **8 cm**.\n4. Área: 38 × 8 = **304 cm²**.\n\nConferência: com bases encostadas (centros a 8 cm) as bordas se sobreporiam 2 cm, o que é impossível; por isso o espaçamento é ditado pela borda. Resposta **C**.",
   "distratores": {
-   "A": "192 cm² seria, por exemplo, 24 × 8; não identificamos uma disposição coerente das taças que leve a esse valor.",
+   "A": "192 cm² = 24 × 8: põe as **bases** encostadas (centros a 8 cm, ignorando que as bordas se sobreporiam), usa só a distância entre os centros extremos como comprimento (3 × 8 = 24 cm) e o diâmetro da base como largura. É o mesmo raciocínio de B, trocando a borda pela base.",
    "B": "300 cm² = 30 × 10: usa só a distância entre os centros extremos como comprimento e o diâmetro da **borda** como largura.",
    "D": "320 cm² = 40 × 8: usa o comprimento de quatro **bordas** (4 × 10 cm), mas as pontas só precisam apoiar a **base** (raio 4).",
    "E": "400 cm² = 40 × 10: usa o diâmetro da **borda** no comprimento e na largura, como se a borda também tivesse de ficar sobre a bandeja."
@@ -3509,7 +3509,7 @@
    }
   ],
   "professor": {
-   "analise": "**Objetivo:** modelar uma situação de empacotamento com duas medidas diferentes (base e borda).\n\n**O que facilita:** contas simples.\n\n**O que dificulta:** perceber qual raio usar em cada direção. Áreas dos distratores B, D e E reproduzidas em Python; para A não achamos origem.\n\n**Sem resolução específica consultada:** o limite de buscas da sessão acabou antes desta questão (só a prova resolvida do 2º dia do Curso Objetivo e o índice do Descomplica apareceram nas buscas). Por isso a resposta foi refeita por dois caminhos, descritos acima, e confere com o gabarito oficial.\n\n**Dados do INEP:** H12 (resolver situação-problema que envolva medidas de grandezas).",
+   "analise": "**Objetivo:** modelar uma situação de empacotamento com duas medidas diferentes (base e borda).\n\n**O que facilita:** contas simples.\n\n**O que dificulta:** perceber qual raio usar em cada direção. Áreas dos quatro distratores reproduzidas em Python a partir dos erros descritos.\n\n**Sem resolução específica consultada:** o limite de buscas da sessão acabou antes desta questão (só a prova resolvida do 2º dia do Curso Objetivo e o índice do Descomplica apareceram nas buscas). Por isso a resposta foi refeita por dois caminhos, descritos acima, e confere com o gabarito oficial.\n\n**Dados do INEP:** H12 (resolver situação-problema que envolva medidas de grandezas).",
    "em_sala": "Peça que os alunos façam o desenho em escala (1 cm = 1 cm) com compasso, recortem e testem as disposições.",
    "atualidades": "Problemas de empacotamento (como arrumar objetos ocupando o mínimo de espaço) são estudados em logística para reduzir custos de transporte.",
    "recursos": [
@@ -4600,7 +4600,7 @@
   "enunciado": "Uma miniatura de monumento está na **escala 1 : 400** e tem **25 cm³** de volume.\n\nA pergunta: qual o volume do monumento real, em m³?",
   "correta": "Na escala 1 : 400, cada **comprimento** real é 400 vezes maior. O **volume** envolve três dimensões, então fica 400³ = **64 000 000** vezes maior.\n\n1. Volume real: 25 × 64 000 000 = 1 600 000 000 cm³.\n2. Em m³ (1 m³ = 1 000 000 cm³): 1 600 000 000 ÷ 1 000 000 = **1 600 m³**.\n\nConferência por comprimentos: 1 cm na miniatura = 400 cm = 4 m no real; 1 cm³ na miniatura = 4 × 4 × 4 = 64 m³; 25 × 64 = **1 600 m³**. Resposta **C**.",
   "distratores": {
-   "A": "100 m³ não corresponde a um erro que identificamos com esses dados.",
+   "A": "100 m³ = 25 × 4: usa a correspondência \"1 cm da miniatura = 4 m reais\", que vale para **comprimentos**, direto no volume, sem elevar 4 ao cubo.",
    "B": "400 é só o **fator de escala** linear, não um volume.",
    "D": "6 250 m³ não corresponde a um erro identificado (o fator ao quadrado daria 4 m³).",
    "E": "10 000 = 25 × 400: multiplica o volume pelo fator **linear** e não converte as unidades."
@@ -4637,7 +4637,7 @@
    }
   ],
   "professor": {
-   "analise": "**Objetivo:** aplicar a razão de semelhança ao volume e converter unidades.\n\n**O que facilita:** o caminho \"1 cm = 4 m\" deixa a conta simples.\n\n**O que dificulta:** lembrar de elevar ao cubo e converter cm³ em m³. Conta refeita pelos dois caminhos em Python; para A e D não identificamos a origem.\n\n**Sem resolução específica consultada:** o limite de buscas da sessão acabou antes desta questão (só a prova resolvida do 2º dia do Curso Objetivo e o índice do Descomplica apareceram nas buscas). Por isso a resposta foi refeita por dois caminhos, descritos acima, e confere com o gabarito oficial.\n\n**Dados do INEP:** H11 (utilizar a noção de escalas na leitura de representação de situação do cotidiano).",
+   "analise": "**Objetivo:** aplicar a razão de semelhança ao volume e converter unidades.\n\n**O que facilita:** o caminho \"1 cm = 4 m\" deixa a conta simples.\n\n**O que dificulta:** lembrar de elevar ao cubo e converter cm³ em m³. Conta refeita pelos dois caminhos em Python; A (25 × 4) e E (25 × 400) reproduzidos a partir dos erros descritos; para D não identificamos a origem.\n\n**Sem resolução específica consultada:** o limite de buscas da sessão acabou antes desta questão (só a prova resolvida do 2º dia do Curso Objetivo e o índice do Descomplica apareceram nas buscas). Por isso a resposta foi refeita por dois caminhos, descritos acima, e confere com o gabarito oficial.\n\n**Dados do INEP:** H11 (utilizar a noção de escalas na leitura de representação de situação do cotidiano).",
    "em_sala": "Compare dois cubos de papel com arestas 1 e 2 cm: quantos cubos pequenos cabem no grande? Generalize para a escala 1 : 400.",
    "atualidades": "Maquetes de arquitetura e miniaturas de monumentos são feitas em escala; o volume de concreto da obra real se calcula com o fator ao cubo.",
    "recursos": [
@@ -4726,7 +4726,7 @@
  },
  "160": {
   "enunciado": "A logomarca da Copa de 2014 (mãos formando a taça) será pintada com as **4 cores da bandeira** (verde, amarelo, azul e branco), de modo que **regiões vizinhas tenham cores diferentes**.\n\nA pergunta: de quantas maneiras se pode pintar a logomarca?",
-  "correta": "Pelo **princípio multiplicativo**, pintando as regiões numa ordem em que cada nova região faz fronteira com **uma única** região já pintada:\n- a 1ª região pode receber qualquer uma das **4** cores;\n- cada uma das outras **5** regiões só não pode repetir a cor da vizinha já pintada: **3** opções cada.\n\nTotal: 4 × 3 × 3 × 3 × 3 × 3 = 4 × 3⁵ = **972**. Resposta **E**.\n\nConferência: 972 ÷ 4 = 243 = 3⁵, o que confirma o modelo de 6 regiões (uma com 4 opções e cinco com 3), que é a leitura da figura adotada pelo gabarito.",
+  "correta": "Pelo **princípio multiplicativo**, pintando as regiões numa ordem em que cada nova região faz fronteira com **uma única** região já pintada:\n- a 1ª região pode receber qualquer uma das **4** cores;\n- cada uma das outras **5** regiões só não pode repetir a cor da vizinha já pintada: **3** opções cada.\n\nTotal: 4 × 3 × 3 × 3 × 3 × 3 = 4 × 3⁵ = **972**. Resposta **E**.\n\n**Quais são as 6 regiões?** Contando só as áreas grandes da figura: o centro da \"bola\", a mão de cima à esquerda, a mão da direita, o braço que desce e forma a haste, e as duas partes da base. Pintando nessa ordem, cada uma encosta em **uma só** já pintada (as duas mãos de cima e a haste encostam no centro; a parte maior da base, na haste; a menor, na maior). Os dedos desenhados dentro das mãos não entram na contagem.\n\nConferência: 972 ÷ 4 = 243 = 3⁵, exatamente uma região com 4 opções e cinco com 3.",
   "distratores": {
    "A": "15 não corresponde a uma contagem com 4 cores e regiões vizinhas diferentes que tenhamos identificado.",
    "B": "30 também não corresponde a um erro que identificamos.",
@@ -4759,7 +4759,7 @@
    }
   ],
   "professor": {
-   "analise": "**Objetivo:** aplicar o princípio multiplicativo com restrição de vizinhança.\n\n**O que facilita:** a fórmula 4 × 3ⁿ⁻¹ quando cada região só toca uma anterior.\n\n**O que dificulta:** identificar as regiões e as vizinhanças numa figura pequena. Observação ao professor: a frase \"utilizar todas as cores\" foi lida pelo gabarito como \"ter as 4 cores à disposição\"; se fosse obrigatório usar as quatro em toda pintura, o número seria menor (para uma cadeia de 6 regiões, 600, valor que não está entre as alternativas). Cálculos conferidos em Python; para A, B e D não identificamos a origem.\n\n**Sem resolução específica consultada:** o limite de buscas da sessão acabou antes desta questão (só a prova resolvida do 2º dia do Curso Objetivo e o índice do Descomplica apareceram nas buscas). Por isso a resposta foi refeita por dois caminhos, descritos acima, e confere com o gabarito oficial.\n\n**Dados do INEP:** H3 (resolver situação-problema envolvendo conhecimentos numéricos).",
+   "analise": "**Objetivo:** aplicar o princípio multiplicativo com restrição de vizinhança.\n\n**O que facilita:** a fórmula 4 × 3ⁿ⁻¹ quando cada região só toca uma anterior.\n\n**O que dificulta:** identificar as regiões e as vizinhanças numa figura pequena. **Contagem na figura:** ampliando a imagem da prova, há seis áreas grandes (centro da bola, duas mãos de cima, braço/haste e duas partes da base), ligadas como uma \"árvore\" (sem ciclos de vizinhança), o que dá 4 × 3⁵ = 972. Além delas, os contornos dos dedos formam cerca de dez faixas fechadas; o gabarito não as conta como regiões a pintar. Se fossem contadas, cada faixa (vizinha só da mão em que está) multiplicaria o total por mais 3, e nenhuma alternativa serviria. Ou seja, 972 é coerente com a figura lendo-se só as áreas grandes; vale comentar isso com a turma. Observação ao professor: a frase \"utilizar todas as cores\" foi lida pelo gabarito como \"ter as 4 cores à disposição\"; se fosse obrigatório usar as quatro em toda pintura, o número seria menor (para uma cadeia de 6 regiões, 600, valor que não está entre as alternativas). Cálculos conferidos em Python; para A, B e D não identificamos a origem.\n\n**Sem resolução específica consultada:** o limite de buscas da sessão acabou antes desta questão (só a prova resolvida do 2º dia do Curso Objetivo e o índice do Descomplica apareceram nas buscas). Por isso a resposta foi refeita por dois caminhos, descritos acima, e confere com o gabarito oficial.\n\n**Dados do INEP:** H3 (resolver situação-problema envolvendo conhecimentos numéricos).",
    "em_sala": "Dê um mapa simples (estados de uma região do Brasil) e peça que os alunos contem as colorações possíveis com 3 e com 4 cores.",
    "atualidades": "O teorema das quatro cores (todo mapa plano pode ser colorido com 4 cores sem vizinhos iguais) foi provado em 1976 com ajuda de computador.",
    "recursos": [
@@ -5360,11 +5360,11 @@
  },
  "170": {
   "enunciado": "Um termômetro de máxima e mínima tem duas colunas. Na **esquerda**, a escala cresce **de cima para baixo** (−30 a 50 °C); na **direita**, cresce **de baixo para cima** (−30 a 50 °C). Leitura: **mínima** = nível inferior do filete preto da **esquerda**; **máxima** = nível inferior do filete preto da **direita**; temperatura **atual** = topo dos filetes cinza.\n\nA pergunta: qual a temperatura máxima mais aproximada?",
-  "correta": "Na coluna da **direita**, o filete preto desce do 50 até um pouco **abaixo da marca de 20 °C**. Como nessa coluna os números crescem de baixo para cima, um ponto logo abaixo do 20 corresponde a cerca de **19 °C**.\n\nConferência: a máxima do dia deve ser maior que a temperatura atual e que a mínima; a mínima (nível inferior do filete preto da esquerda) fica perto de **5 °C** e a temperatura atual perto de 7 °C a 13 °C (topo dos filetes cinza): 19 °C é coerente. Resposta **E**.",
+  "correta": "Na coluna da **direita**, o filete preto desce do 50 até um pouco **abaixo da marca de 20 °C**. Como nessa coluna os números crescem de baixo para cima, um ponto logo abaixo do 20 corresponde a cerca de **19 °C**.\n\nConferência: a máxima do dia deve ser maior que a temperatura atual e que a mínima; a mínima (nível inferior do filete preto da esquerda) fica entre −10 e 0, perto de **−5 °C**, e a temperatura atual (topo dos filetes cinza) fica perto de **7 °C a 8 °C** nas **duas** colunas, como deve ser: 19 °C é coerente. Resposta **E**.",
   "distratores": {
-   "A": "5 °C é a leitura da **mínima** (filete preto da coluna da esquerda).",
-   "B": "7 °C corresponde ao topo do filete cinza da coluna da esquerda, ou seja, uma leitura da temperatura **atual**.",
-   "C": "13 °C corresponde ao topo do filete cinza da coluna da direita (temperatura atual), não à máxima.",
+   "A": "5 °C é o valor da **mínima** sem o sinal: o filete preto da esquerda termina entre −10 e 0, em cerca de **−5 °C**. Além disso, a pergunta é a máxima.",
+   "B": "7 °C corresponde ao topo dos filetes cinza (≈ 7 °C a 8 °C nas duas colunas), ou seja, à temperatura **atual**.",
+   "C": "13 °C sai de ler o topo do filete cinza da **direita** na escala da **esquerda** (que cresce para baixo): ali ele fica perto de 13. Na escala certa (a da direita), esse ponto vale cerca de 7 °C, a temperatura atual.",
    "D": "15 °C não corresponde a nenhum filete da figura; não identificamos uma leitura que leve a esse valor."
   },
   "dica": "Use a coluna da **direita** e lembre que ali os números **crescem para cima**: logo abaixo do 20 é um pouco menos que 20.",
@@ -5399,7 +5399,7 @@
    }
   ],
   "professor": {
-   "analise": "**Objetivo:** ler corretamente um instrumento com duas escalas em sentidos opostos.\n\n**O que facilita:** as regras de leitura estão no texto.\n\n**O que dificulta:** as escalas invertidas e as várias marcas (mínima, máxima, atual). Leituras feitas na figura da prova; são aproximadas.\n\n**Sem resolução específica consultada:** o limite de buscas da sessão acabou antes desta questão (só a prova resolvida do 2º dia do Curso Objetivo e o índice do Descomplica apareceram nas buscas). Por isso a resposta foi refeita por dois caminhos, descritos acima, e confere com o gabarito oficial.\n\n**Dados do INEP:** H1 (reconhecer, no contexto social, diferentes significados e representações dos números e operações).",
+   "analise": "**Objetivo:** ler corretamente um instrumento com duas escalas em sentidos opostos.\n\n**O que facilita:** as regras de leitura estão no texto.\n\n**O que dificulta:** as escalas invertidas e as várias marcas (mínima, máxima, atual). Leituras feitas na figura da prova, com as posições dos filetes medidas na imagem (mínima ≈ −5 °C, atual ≈ 7,5 °C nas duas colunas, máxima ≈ 19 °C); para D (15 °C) não identificamos a origem.\n\n**Sem resolução específica consultada:** o limite de buscas da sessão acabou antes desta questão (só a prova resolvida do 2º dia do Curso Objetivo e o índice do Descomplica apareceram nas buscas). Por isso a resposta foi refeita por dois caminhos, descritos acima, e confere com o gabarito oficial.\n\n**Dados do INEP:** H1 (reconhecer, no contexto social, diferentes significados e representações dos números e operações).",
    "em_sala": "Leve um termômetro de máxima e mínima (ou fotos dele) e peça leituras em dias diferentes.",
    "atualidades": "Estações meteorológicas registram máximas e mínimas diárias; os termômetros de máxima e mínima eram o padrão antes dos sensores digitais.",
    "recursos": [
@@ -5747,9 +5747,9 @@
   "correta": "1. **1ª fase:** elétricos 100 + 100 = 200 m² → 200 kWh; térmicos 200 × 0,7 = 140 kWh. Total: **340 kWh/dia**.\n2. **Meta:** o dobro, **680 kWh/dia**.\n3. **2ª fase, elétricos:** 200 × 1,75 = 350 m² → **350 kWh**.\n4. Os térmicos devem dar 680 − 350 = **330 kWh** → área = 330 ÷ 0,7 ≈ **471,4 m²** ≈ **472 m²**.\n\nConferência: 350 + 471,4 × 0,7 = 350 + 330 = 680. Resposta **C**.",
   "distratores": {
    "A": "231 = 330 × 0,7: **multiplica** pela economia por m² em vez de dividir.",
-   "B": "431 não corresponde a um erro que identificamos com esses dados.",
-   "D": "523 também não corresponde a um erro identificado.",
-   "E": "672 ≈ 330 ÷ 0,7 ÷ 0,7 (≈ 673): divide por 0,7 **duas vezes**."
+   "B": "431 = 231 + 200: comete o erro de A (multiplica por 0,7) e ainda **soma os 200 m²** de térmicos que já existiam, como se 231 fosse só a área a acrescentar.",
+   "D": "523 não corresponde a um erro que identificamos com esses dados.",
+   "E": "672 ≈ 471,4 + 200 = 671,4: faz a conta certa, mas acha que 471,4 m² é só a área **a acrescentar** e soma os 200 m² que já existiam. A pergunta pede a área **total**, que já é 471,4 m²."
   },
   "dica": "Calcule a economia da 1ª fase (não esqueça os 100 m² do estacionamento), dobre, desconte a parte elétrica da 2ª fase e divida o que falta por 0,7.",
   "recursos": [
@@ -5790,7 +5790,7 @@
    }
   ],
   "professor": {
-   "analise": "**Objetivo:** montar uma equação com dados de um texto longo.\n\n**O que facilita:** as contas são simples depois de organizado o problema.\n\n**O que dificulta:** juntar as duas áreas de painéis elétricos (200 m²) e entender que a pergunta é a área **total** de térmicos. A e E foram reproduzidos em Python; para B e D não identificamos a origem.\n\n**Fonte:** a página desta questão no Descomplica apareceu numa busca feita para outra questão, mas o limite de buscas da sessão acabou antes de procurar outras resoluções. Por isso a resposta foi refeita por dois caminhos, descritos acima, e confere com o gabarito oficial.\n\n**Dados do INEP:** H18 (avaliar propostas de intervenção na realidade envolvendo variação de grandezas).",
+   "analise": "**Objetivo:** montar uma equação com dados de um texto longo.\n\n**O que facilita:** as contas são simples depois de organizado o problema.\n\n**O que dificulta:** juntar as duas áreas de painéis elétricos (200 m²) e entender que a pergunta é a área **total** de térmicos. As alternativas formam pares: A (231) e C (471) são \"área total\" com o erro e com a conta certa, e B (431) e E (672) são os mesmos valores somados aos 200 m² já existentes. A, B e E foram reproduzidos em Python; para D não identificamos a origem.\n\n**Fonte:** a página desta questão no Descomplica apareceu numa busca feita para outra questão, mas o limite de buscas da sessão acabou antes de procurar outras resoluções. Por isso a resposta foi refeita por dois caminhos, descritos acima, e confere com o gabarito oficial.\n\n**Dados do INEP:** H18 (avaliar propostas de intervenção na realidade envolvendo variação de grandezas).",
    "em_sala": "Peça uma tabela \"fase × tipo de painel × área × economia\" antes de qualquer conta.",
    "atualidades": "Universidades e hospitais têm instalado usinas solares para reduzir a conta de energia; o Brasil tem crescido rapidamente em geração solar distribuída.",
    "recursos": [
