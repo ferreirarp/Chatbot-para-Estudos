@@ -46,6 +46,11 @@ def fontes(n, *extra):
     return tuple(d[n] for d in (ASS, AG, BV) if n in d) + extra
 
 
+# páginas cujo título (ou resumo) identifica a questão do ENEM PPL 2018, caderno azul,
+# vistas em resultados de busca na rodada de links
+novo("ass104", "Questão 104 do ENEM 2018 PPL, caderno azul (dia 2): resolução comentada (Plataforma Assaad)",
+     "https://plataformaassaad.com.br/?p=23226", "comentario")
+
 F = {
     "101": mc(
         "Fones com **cancelamento ativo de ruído** têm um circuito que gera um som \"semelhante\" ao ruído externo (de frequência fixa) para anulá-lo.\n\nA pergunta: que características esse sinal gerado precisa ter em relação ao sinal externo?",
@@ -102,14 +107,14 @@ F = {
          "C": "Rosa para a saliva (pH 4 a 6) é ácido demais, e roxo para o suco gástrico indicaria pH neutro, o que não é verdade.",
          "D": "Acerta a saliva, mas amarelo indica pH de 13 a 14, fortemente básico; o suco gástrico é fortemente ácido."},
         "A saliva é quase neutra; o estômago tem ácido clorídrico. Localize cada pH na escala.",
-        [],
+        [rec("ass104", "correta", "Plataforma Assaad")],
         [cl(QUI, "Água", "Principais propriedades dos ácidos e bases: indicadores, condutibilidade elétrica, reação com metais, reação de neutralização", "Indicador natural de repolho-roxo"),
          cl(QUI, "Transformação Química e Equilíbrio", "Produto iônico da água, equilíbrio ácido-base e pH. Solubilidade dos sais e hidrólise", "pH da saliva e do suco gástrico")],
-        "**Objetivo:** usar uma escala de indicador e o conhecimento do pH de fluidos do corpo.\n\n**O que facilita:** o suco gástrico, por ser muito ácido, já elimina B, C e D.\n\n**O que dificulta:** a escala não traz o pH dos fluidos; o aluno precisa saber que a saliva é praticamente neutra. Não encontrei resolução publicada com título claramente desta questão; resolvi pelos dois extremos (primeiro pelo suco gástrico, depois pela saliva) e os dois caminhos levam a E.\n\n" + inep(104),
+        "**Objetivo:** usar uma escala de indicador e o conhecimento do pH de fluidos do corpo.\n\n**O que facilita:** o suco gástrico, por ser muito ácido, já elimina B, C e D.\n\n**O que dificulta:** a escala não traz o pH dos fluidos; o aluno precisa saber que a saliva é praticamente neutra. Há resolução publicada desta questão (ver recursos); além disso, resolvi pelos dois extremos (primeiro pelo suco gástrico, depois pela saliva) e os dois caminhos levam a E.\n\n" + inep(104),
         "Prepare o indicador fervendo folhas de repolho-roxo e teste vinagre, limão, água, leite, bicarbonato e sabão; monte a escala de cores da turma.",
         "O pH ácido do estômago é uma barreira contra microrganismos; o uso prolongado de remédios que reduzem a acidez (como o omeprazol) é tema de debate médico.",
-        recp(),
-        ()),
+        recp("ass104"),
+        ("https://plataformaassaad.com.br/?p=23226",)),
     "105": mc(
         "A figura mostra o encanamento de uma casa alimentado por uma **caixa-d'água** no alto. Há cinco registros: **I** logo abaixo da caixa; o cano desce até **II**, o ponto mais baixo; sobe até **III**; e sobe mais até **IV** e **V**, perto do telhado. O vazamento ocorre no registro submetido à **maior pressão hidrostática**.\n\nA pergunta: em qual registro ocorria o vazamento?",
         "Pelo **teorema de Stevin**, a pressão da água parada num cano aumenta com a **profundidade** abaixo da superfície livre: p = p₀ + d·g·h. O caminho do cano não importa, só o desnível até a superfície da água na caixa.\n\nO registro mais baixo da figura é o **II**, com o maior desnível em relação à caixa-d'água; logo, tem a maior pressão. Resposta **B**.",

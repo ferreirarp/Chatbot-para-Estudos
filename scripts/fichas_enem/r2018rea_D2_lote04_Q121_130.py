@@ -35,6 +35,11 @@ def fontes(n, *extra):
     return tuple(d[n] for d in (ASS, AG) if n in d) + extra
 
 
+# páginas cujo título (ou resumo) identifica a questão do ENEM PPL 2018, caderno azul,
+# vistas em resultados de busca na rodada de links
+novo("ass124", "Questão 124 do ENEM 2018 PPL, caderno azul (dia 2): resolução comentada (Plataforma Assaad)",
+     "https://plataformaassaad.com.br/?p=23428", "comentario")
+
 F = {
     "121": mc(
         "O quadro relaciona três circuitos de uma casa:\n- Circuito 1: **110 V**, fio de 2,5 mm², disjuntor de **20 A**, equipamento de **4 200 W**\n- Circuito 2: **220 V**, fio de 2,5 mm², disjuntor de **20 A**, equipamento de **4 200 W**\n- Circuito 3: **220 V**, fio de 6,0 mm², disjuntor de **35 A**, equipamento de **6 600 W**\n\nA pergunta: em qual(is) circuito(s) o equipamento está ligado adequadamente?",
@@ -91,14 +96,14 @@ F = {
          "D": "3,3 = −log(5 × 10⁻⁴) = 4 − log 5 = 4 − 0,7: esqueceu que cada H₂SO₄ libera **dois** H⁺ (conferido).",
          "E": "3,6 = −log(2,5 × 10⁻⁴) = 4 − 0,4: dividiu por 2 em vez de multiplicar (como se cada H⁺ viesse de dois ácidos) (conferido)."},
         "Transforme 98 g/L em mol/L, divida por 2 000 e lembre quantos H⁺ cada H₂SO₄ libera.",
-        [],
+        [rec("ass124", "correta", "Plataforma Assaad")],
         [cl(QUI, "Transformação Química e Equilíbrio", "Produto iônico da água, equilíbrio ácido-base e pH. Solubilidade dos sais e hidrólise", "pH de ácido forte diprótico após diluição"),
          cl(QUI, "Água", "Concentração das soluções", "Diluição e conversão de g/L em mol/L")],
-        "**Objetivo:** calcular pH após diluição de ácido diprótico.\n\n**O que facilita:** 98 g/L dá exatamente 1 mol/L e o resultado final é uma potência de 10.\n\n**O que dificulta:** lembrar os dois H⁺ por molécula; quem esquece marca D (3,3), conferido. A e C não tiveram origem reproduzida. Não encontrei resolução publicada com título claramente desta questão; resolvi por dois caminhos (por [H⁺] direto e por pH = 4 − log 5 − log 2) e ambos dão 3,0.\n\n" + inep(124),
+        "**Objetivo:** calcular pH após diluição de ácido diprótico.\n\n**O que facilita:** 98 g/L dá exatamente 1 mol/L e o resultado final é uma potência de 10.\n\n**O que dificulta:** lembrar os dois H⁺ por molécula; quem esquece marca D (3,3), conferido. A e C não tiveram origem reproduzida. Há resolução publicada desta questão (ver recursos); além disso, resolvi por dois caminhos (por [H⁺] direto e por pH = 4 − log 5 − log 2) e ambos dão 3,0.\n\n" + inep(124),
         "Faça diluições sucessivas de vinagre (1:10, 1:100) e meça o pH com fita indicadora; compare com a previsão de que o pH sobe uma unidade a cada diluição de 10 vezes (para ácido forte).",
         "O etanol de segunda geração usa pré-tratamento ácido ou enzimático do bagaço para liberar açúcares da celulose; o processo já opera em usinas brasileiras.",
-        recp("etanol_br"),
-        ()),
+        recp("ass124", "etanol_br"),
+        ("https://plataformaassaad.com.br/?p=23428",)),
     "125": mc(
         "Larvas do **bicho-da-farinha** (*Tenebrio molitor*) comem **isopor** (poliestireno expandido) descartado e o transformam em **dióxido de carbono** e outros componentes, reduzindo o acúmulo desse lixo.\n\nA pergunta: que processo realizado pelas larvas reduz esse impacto?",
         "Transformar um material em substâncias mais simples (como CO₂) pela ação de seres vivos é a **biodegradação**. No caso, bactérias do intestino das larvas ajudam a quebrar o poliestireno, que normalmente quase não se degrada no ambiente. Resposta **C**.",

@@ -782,7 +782,15 @@
    "D": "Acerta a saliva, mas amarelo indica pH de 13 a 14, fortemente básico; o suco gástrico é fortemente ácido."
   },
   "dica": "A saliva é quase neutra; o estômago tem ácido clorídrico. Localize cada pH na escala.",
-  "recursos": [],
+  "recursos": [
+   {
+    "titulo": "Questão 104 do ENEM 2018 PPL, caderno azul (dia 2): resolução comentada (Plataforma Assaad)",
+    "url": "https://plataformaassaad.com.br/?p=23226",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Plataforma Assaad"
+   }
+  ],
   "classificacao": [
    {
     "disciplina": "Química",
@@ -798,13 +806,22 @@
    }
   ],
   "professor": {
-   "analise": "**Objetivo:** usar uma escala de indicador e o conhecimento do pH de fluidos do corpo.\n\n**O que facilita:** o suco gástrico, por ser muito ácido, já elimina B, C e D.\n\n**O que dificulta:** a escala não traz o pH dos fluidos; o aluno precisa saber que a saliva é praticamente neutra. Não encontrei resolução publicada com título claramente desta questão; resolvi pelos dois extremos (primeiro pelo suco gástrico, depois pela saliva) e os dois caminhos levam a E.\n\n**Dados do INEP:** H15 (interpretar modelos e experimentos para explicar fenômenos ou processos biológicos em qualquer nível de organização dos sistemas biológicos); sem nível de dificuldade divulgado.",
+   "analise": "**Objetivo:** usar uma escala de indicador e o conhecimento do pH de fluidos do corpo.\n\n**O que facilita:** o suco gástrico, por ser muito ácido, já elimina B, C e D.\n\n**O que dificulta:** a escala não traz o pH dos fluidos; o aluno precisa saber que a saliva é praticamente neutra. Há resolução publicada desta questão (ver recursos); além disso, resolvi pelos dois extremos (primeiro pelo suco gástrico, depois pela saliva) e os dois caminhos levam a E.\n\n**Dados do INEP:** H15 (interpretar modelos e experimentos para explicar fenômenos ou processos biológicos em qualquer nível de organização dos sistemas biológicos); sem nível de dificuldade divulgado.",
    "em_sala": "Prepare o indicador fervendo folhas de repolho-roxo e teste vinagre, limão, água, leite, bicarbonato e sabão; monte a escala de cores da turma.",
    "atualidades": "O pH ácido do estômago é uma barreira contra microrganismos; o uso prolongado de remédios que reduzem a acidez (como o omeprazol) é tema de debate médico.",
-   "recursos": []
+   "recursos": [
+    {
+     "titulo": "Questão 104 do ENEM 2018 PPL, caderno azul (dia 2): resolução comentada (Plataforma Assaad)",
+     "url": "https://plataformaassaad.com.br/?p=23226",
+     "tipo": "comentario"
+    }
+   ]
   },
   "pesquisado_em": "2026-12-03",
-  "revisado": false
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://plataformaassaad.com.br/?p=23226"
+  ]
  },
  "105": {
   "enunciado": "A figura mostra o encanamento de uma casa alimentado por uma **caixa-d'água** no alto. Há cinco registros: **I** logo abaixo da caixa; o cano desce até **II**, o ponto mais baixo; sobe até **III**; e sobe mais até **IV** e **V**, perto do telhado. O vazamento ocorre no registro submetido à **maior pressão hidrostática**.\n\nA pergunta: em qual registro ocorria o vazamento?",
@@ -1972,7 +1989,15 @@
    "E": "3,6 = −log(2,5 × 10⁻⁴) = 4 − 0,4: dividiu por 2 em vez de multiplicar (como se cada H⁺ viesse de dois ácidos) (conferido)."
   },
   "dica": "Transforme 98 g/L em mol/L, divida por 2 000 e lembre quantos H⁺ cada H₂SO₄ libera.",
-  "recursos": [],
+  "recursos": [
+   {
+    "titulo": "Questão 124 do ENEM 2018 PPL, caderno azul (dia 2): resolução comentada (Plataforma Assaad)",
+    "url": "https://plataformaassaad.com.br/?p=23428",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Plataforma Assaad"
+   }
+  ],
   "classificacao": [
    {
     "disciplina": "Química",
@@ -1988,10 +2013,15 @@
    }
   ],
   "professor": {
-   "analise": "**Objetivo:** calcular pH após diluição de ácido diprótico.\n\n**O que facilita:** 98 g/L dá exatamente 1 mol/L e o resultado final é uma potência de 10.\n\n**O que dificulta:** lembrar os dois H⁺ por molécula; quem esquece marca D (3,3), conferido. A e C não tiveram origem reproduzida. Não encontrei resolução publicada com título claramente desta questão; resolvi por dois caminhos (por [H⁺] direto e por pH = 4 − log 5 − log 2) e ambos dão 3,0.\n\n**Dados do INEP:** H18 (relacionar propriedades físicas, químicas ou biológicas de produtos, sistemas ou procedimentos tecnológicos às finalidades a que se destinam); sem nível de dificuldade divulgado.",
+   "analise": "**Objetivo:** calcular pH após diluição de ácido diprótico.\n\n**O que facilita:** 98 g/L dá exatamente 1 mol/L e o resultado final é uma potência de 10.\n\n**O que dificulta:** lembrar os dois H⁺ por molécula; quem esquece marca D (3,3), conferido. A e C não tiveram origem reproduzida. Há resolução publicada desta questão (ver recursos); além disso, resolvi por dois caminhos (por [H⁺] direto e por pH = 4 − log 5 − log 2) e ambos dão 3,0.\n\n**Dados do INEP:** H18 (relacionar propriedades físicas, químicas ou biológicas de produtos, sistemas ou procedimentos tecnológicos às finalidades a que se destinam); sem nível de dificuldade divulgado.",
    "em_sala": "Faça diluições sucessivas de vinagre (1:10, 1:100) e meça o pH com fita indicadora; compare com a previsão de que o pH sobe uma unidade a cada diluição de 10 vezes (para ácido forte).",
    "atualidades": "O etanol de segunda geração usa pré-tratamento ácido ou enzimático do bagaço para liberar açúcares da celulose; o processo já opera em usinas brasileiras.",
    "recursos": [
+    {
+     "titulo": "Questão 124 do ENEM 2018 PPL, caderno azul (dia 2): resolução comentada (Plataforma Assaad)",
+     "url": "https://plataformaassaad.com.br/?p=23428",
+     "tipo": "comentario"
+    },
     {
      "titulo": "Etanol como combustível no Brasil",
      "url": "https://pt.wikipedia.org/wiki/Etanol_como_combust%C3%ADvel_no_Brasil",
@@ -2000,7 +2030,10 @@
    ]
   },
   "pesquisado_em": "2026-12-03",
-  "revisado": false
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://plataformaassaad.com.br/?p=23428"
+  ]
  },
  "125": {
   "enunciado": "Larvas do **bicho-da-farinha** (*Tenebrio molitor*) comem **isopor** (poliestireno expandido) descartado e o transformam em **dióxido de carbono** e outros componentes, reduzindo o acúmulo desse lixo.\n\nA pergunta: que processo realizado pelas larvas reduz esse impacto?",
@@ -3493,7 +3526,15 @@
    "E": "25 = 7 + 72 ÷ 4: supôs perda mensal inteira de 4 kg; o enunciado só exige menos de 5 kg, e 4,8 kg/mês é permitido (conferido)."
   },
   "dica": "Ache quanto falta perder depois dos 7 primeiros meses e divida por um valor **menor que 5**. Quantos meses inteiros, no mínimo?",
-  "recursos": [],
+  "recursos": [
+   {
+    "titulo": "Questão 151 do ENEM 2018 PPL, caderno azul (dia 2): resolução comentada (Plataforma Assaad)",
+    "url": "https://plataformaassaad.com.br/?p=23837",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Plataforma Assaad"
+   }
+  ],
   "classificacao": [
    {
     "disciplina": "Matemática",
@@ -3509,13 +3550,22 @@
    }
   ],
   "professor": {
-   "analise": "**Objetivo:** organizar um problema em fases e resolver uma inequação com solução inteira.\n\n**O que facilita:** as contas são pequenas.\n\n**O que dificulta:** interpretar \"inferior a 5 kg\" (a perda pode ser 4,8 kg, não precisa ser inteira) e arredondar **para cima** (n > 14,4). Os distratores B, C e E foram reproduzidos em Python. Não encontrei resolução publicada desta questão nesta sessão (a cota de buscas acabou); resolvi duas vezes por caminhos diferentes, pela inequação 72/n < 5 e testando n = 14 (5,14 kg/mês, proibido) e n = 15 (4,8 kg/mês, permitido).\n\n**Dados do INEP:** H5 (avaliar propostas de intervenção na realidade utilizando conhecimentos numéricos); mediana (nota 795).",
+   "analise": "**Objetivo:** organizar um problema em fases e resolver uma inequação com solução inteira.\n\n**O que facilita:** as contas são pequenas.\n\n**O que dificulta:** interpretar \"inferior a 5 kg\" (a perda pode ser 4,8 kg, não precisa ser inteira) e arredondar **para cima** (n > 14,4). Os distratores B, C e E foram reproduzidos em Python. Há resolução publicada desta questão (ver recursos); além disso, resolvi duas vezes por caminhos diferentes, pela inequação 72/n < 5 e testando n = 14 (5,14 kg/mês, proibido) e n = 15 (4,8 kg/mês, permitido).\n\n**Dados do INEP:** H5 (avaliar propostas de intervenção na realidade utilizando conhecimentos numéricos); mediana (nota 795).",
    "em_sala": "Peça aos alunos que montem a tabela mês a mês da massa corporal e marquem quando o objetivo é atingido em cada estratégia de perda.",
    "atualidades": "Nutricionistas costumam recomendar perdas graduais de peso, porque perdas rápidas aumentam o risco de perda de massa muscular e de efeito sanfona.",
-   "recursos": []
+   "recursos": [
+    {
+     "titulo": "Questão 151 do ENEM 2018 PPL, caderno azul (dia 2): resolução comentada (Plataforma Assaad)",
+     "url": "https://plataformaassaad.com.br/?p=23837",
+     "tipo": "comentario"
+    }
+   ]
   },
   "pesquisado_em": "2026-12-03",
-  "revisado": false
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://plataformaassaad.com.br/?p=23837"
+  ]
  },
  "152": {
   "enunciado": "O quadro traz o IDHM de cinco cidades em 1990, 2000 e 2010:\n- São Caetano do Sul: 0,77; 0,77; 0,92\n- Águas de São Pedro: 0,67; 0,76; 0,85\n- Florianópolis: 0,65; 0,80; 0,80\n- Balneário Camboriú: 0,79; 0,79; 0,79\n- Vitória: 0,73; 0,78; 0,77\n\nA pergunta: qual cidade tem a **menor média aritmética** dos três IDHM?",
@@ -3527,7 +3577,15 @@
    "E": "Vitória tem o menor IDHM em 2010 (0,77), mas a pergunta pede a média das três décadas, que dá 0,76."
   },
   "dica": "Some as três colunas de cada cidade e compare as somas.",
-  "recursos": [],
+  "recursos": [
+   {
+    "titulo": "Questão 152 do ENEM 2018 PPL, caderno azul (dia 2): resolução comentada (Plataforma Assaad)",
+    "url": "https://plataformaassaad.com.br/?p=23850",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Plataforma Assaad"
+   }
+  ],
   "classificacao": [
    {
     "disciplina": "Matemática",
@@ -3543,13 +3601,22 @@
    }
   ],
   "professor": {
-   "analise": "**Objetivo:** calcular e comparar médias aritméticas.\n\n**O que facilita:** como todas têm três valores, basta comparar as somas.\n\n**O que dificulta:** Florianópolis tem IDHM alto em 2000 e 2010; o valor baixo de 1990 é que puxa a média para baixo. Quem olha só o último ano escolhe E. Não encontrei resolução publicada desta questão nesta sessão (a cota de buscas acabou); resolvi duas vezes por caminhos diferentes, comparando as somas e conferindo as médias uma a uma.\n\n**Dados do INEP:** H29 (utilizar conhecimentos de estatística e probabilidade como recurso para a construção de argumentação); fácil (nota 657).",
+   "analise": "**Objetivo:** calcular e comparar médias aritméticas.\n\n**O que facilita:** como todas têm três valores, basta comparar as somas.\n\n**O que dificulta:** Florianópolis tem IDHM alto em 2000 e 2010; o valor baixo de 1990 é que puxa a média para baixo. Quem olha só o último ano escolhe E. Há resolução publicada desta questão (ver recursos); além disso, resolvi duas vezes por caminhos diferentes, comparando as somas e conferindo as médias uma a uma.\n\n**Dados do INEP:** H29 (utilizar conhecimentos de estatística e probabilidade como recurso para a construção de argumentação); fácil (nota 657).",
    "em_sala": "Use o Atlas do Desenvolvimento Humano no Brasil para que cada aluno consulte o IDHM do próprio município e calcule a média das três décadas.",
    "atualidades": "O IDHM combina três dimensões (longevidade, educação e renda) e é calculado a partir dos dados do Censo Demográfico; por isso, só muda de década em década.",
-   "recursos": []
+   "recursos": [
+    {
+     "titulo": "Questão 152 do ENEM 2018 PPL, caderno azul (dia 2): resolução comentada (Plataforma Assaad)",
+     "url": "https://plataformaassaad.com.br/?p=23850",
+     "tipo": "comentario"
+    }
+   ]
   },
   "pesquisado_em": "2026-12-03",
-  "revisado": false
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://plataformaassaad.com.br/?p=23850"
+  ]
  },
  "153": {
   "enunciado": "Num teste de revista, as notas de **sorte** foram 1, 3, 9, 7, 7 e as de **azar** foram 8, 5, 5, 5, 9. O resultado **x** é a média da sorte **menos** a média do azar, e a classificação é:\n- x ≤ −4: muito azarado\n- −4 < x < −1: azarado\n- **−1 ≤ x ≤ 1: na média**\n- 1 < x < 4: sortudo\n- x ≥ 4: muito sortudo\n\nA pergunta: qual é a classificação desse leitor?",
@@ -3561,7 +3628,15 @@
    "D": "\"Muito sortudo\" exige x ≥ 4; o resultado é negativo."
   },
   "dica": "Calcule as duas médias e a diferença. Depois olhe com cuidado se o −1 está incluído em qual faixa.",
-  "recursos": [],
+  "recursos": [
+   {
+    "titulo": "Questão 153 do ENEM 2018 PPL, caderno azul (dia 2): resolução comentada (Plataforma Assaad)",
+    "url": "https://plataformaassaad.com.br/?p=23849",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Plataforma Assaad"
+   }
+  ],
   "classificacao": [
    {
     "disciplina": "Matemática",
@@ -3577,13 +3652,22 @@
    }
   ],
   "professor": {
-   "analise": "**Objetivo:** calcular médias e localizar o resultado em intervalos.\n\n**O que facilita:** as médias dão valores exatos.\n\n**O que dificulta:** o resultado cai exatamente no extremo −1; a armadilha é A (\"azarado\"). Não encontrei resolução publicada desta questão nesta sessão (a cota de buscas acabou); resolvi duas vezes por caminhos diferentes, pelas médias e pela soma das diferenças tema a tema ((1−8)+(3−5)+(9−5)+(7−5)+(7−9) = −5; −5 ÷ 5 = −1).\n\n**Dados do INEP:** H29 (utilizar conhecimentos de estatística e probabilidade como recurso para a construção de argumentação); fácil (nota 671).",
+   "analise": "**Objetivo:** calcular médias e localizar o resultado em intervalos.\n\n**O que facilita:** as médias dão valores exatos.\n\n**O que dificulta:** o resultado cai exatamente no extremo −1; a armadilha é A (\"azarado\"). Há resolução publicada desta questão (ver recursos); além disso, resolvi duas vezes por caminhos diferentes, pelas médias e pela soma das diferenças tema a tema ((1−8)+(3−5)+(9−5)+(7−5)+(7−9) = −5; −5 ÷ 5 = −1).\n\n**Dados do INEP:** H29 (utilizar conhecimentos de estatística e probabilidade como recurso para a construção de argumentação); fácil (nota 671).",
    "em_sala": "Crie com a turma um \"teste de revista\" com faixas de classificação e discuta a importância de definir se os extremos pertencem ou não a cada faixa.",
    "atualidades": "Testes de personalidade em revistas e redes sociais não têm validação científica; servem como exercício de leitura de regras e intervalos.",
-   "recursos": []
+   "recursos": [
+    {
+     "titulo": "Questão 153 do ENEM 2018 PPL, caderno azul (dia 2): resolução comentada (Plataforma Assaad)",
+     "url": "https://plataformaassaad.com.br/?p=23849",
+     "tipo": "comentario"
+    }
+   ]
   },
   "pesquisado_em": "2026-12-03",
-  "revisado": false
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://plataformaassaad.com.br/?p=23849"
+  ]
  },
  "154": {
   "enunciado": "Uma TV mede **67,5 cm** (largura) × **49,5 cm** (altura) × **18 cm** (profundidade da base). A caixa deve deixar **5 cm de folga** em cada dimensão (para o isopor), e o papelão tem **0,5 cm** de espessura. As caixas disponíveis (medidas **externas**, comprimento × altura × largura) são:\n- 1: 68,0 × 50,0 × 18,5\n- 2: 68,5 × 50,5 × 19,0\n- 3: 72,5 × 54,5 × 23,0\n- 4: 73,0 × 55,0 × 23,5\n- 5: 73,5 × 55,5 × 24,0\n\nA pergunta: qual caixa atende exatamente às medidas?",
@@ -3697,7 +3781,15 @@
    "E": "1 020 = 4 × 30 + 60 + 120 + 240 + 480: contou uma quarta espera depois do acerto (conferido)."
   },
   "dica": "Desenhe a linha do tempo: digita, espera, digita, espera... Quantas esperas há se o acerto vem na 4ª tentativa?",
-  "recursos": [],
+  "recursos": [
+   {
+    "titulo": "Questão 156 do ENEM 2018 PPL, caderno azul (dia 2): resolução comentada (Plataforma Assaad)",
+    "url": "https://plataformaassaad.com.br/?p=23846",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Plataforma Assaad"
+   }
+  ],
   "classificacao": [
    {
     "disciplina": "Matemática",
@@ -3713,13 +3805,22 @@
    }
   ],
   "professor": {
-   "analise": "**Objetivo:** modelar uma situação com PG e somar os termos certos.\n\n**O que facilita:** são poucos termos.\n\n**O que dificulta:** contar o número certo de esperas (3, não 4) e incluir as digitações. Não encontrei resolução publicada desta questão nesta sessão (a cota de buscas acabou); resolvi duas vezes por caminhos diferentes, pela linha do tempo e pela fórmula da soma da PG (60·(2³ − 1) = 420) mais 4 × 30.\n\n**Dados do INEP:** H3 (resolver situação-problema envolvendo conhecimentos numéricos); mediana (nota 722).",
+   "analise": "**Objetivo:** modelar uma situação com PG e somar os termos certos.\n\n**O que facilita:** são poucos termos.\n\n**O que dificulta:** contar o número certo de esperas (3, não 4) e incluir as digitações. Há resolução publicada desta questão (ver recursos); além disso, resolvi duas vezes por caminhos diferentes, pela linha do tempo e pela fórmula da soma da PG (60·(2³ − 1) = 420) mais 4 × 30.\n\n**Dados do INEP:** H3 (resolver situação-problema envolvendo conhecimentos numéricos); mediana (nota 722).",
    "em_sala": "Discuta como o bloqueio progressivo de senhas (celular, banco) dificulta ataques de \"força bruta\", calculando o tempo para testar 10 000 códigos.",
    "atualidades": "Celulares e aplicativos bancários usam esperas crescentes após senhas erradas para impedir que alguém teste todas as combinações.",
-   "recursos": []
+   "recursos": [
+    {
+     "titulo": "Questão 156 do ENEM 2018 PPL, caderno azul (dia 2): resolução comentada (Plataforma Assaad)",
+     "url": "https://plataformaassaad.com.br/?p=23846",
+     "tipo": "comentario"
+    }
+   ]
   },
   "pesquisado_em": "2026-12-03",
-  "revisado": false
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://plataformaassaad.com.br/?p=23846"
+  ]
  },
  "157": {
   "enunciado": "Uma caixa de madeira tem a forma de paralelepípedo com medidas **externas** 20 cm × 20 cm × 8 cm, e a madeira tem **0,5 cm** de espessura em **todas** as faces.\n\nA pergunta: qual é o volume de madeira usado na caixa?",
@@ -3731,7 +3832,15 @@
    "E": "693 não foi reproduzido exatamente por um erro comum testado. Erros como usar 19 × 19 × 7,5 (descontar a espessura só uma vez na altura, que dá 492,5) ou área externa × 0,5 (que dá 720) não aparecem nas alternativas."
   },
   "dica": "Calcule o volume de fora e o volume do espaço de dentro. A espessura tira 1 cm de cada dimensão (0,5 de cada lado).",
-  "recursos": [],
+  "recursos": [
+   {
+    "titulo": "Questão 157 do ENEM 2018 PPL, caderno azul (dia 2): resolução comentada (Plataforma Assaad)",
+    "url": "https://plataformaassaad.com.br/?p=23845",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Plataforma Assaad"
+   }
+  ],
   "classificacao": [
    {
     "disciplina": "Matemática",
@@ -3741,13 +3850,22 @@
    }
   ],
   "professor": {
-   "analise": "**Objetivo:** calcular o volume de um sólido oco.\n\n**O que facilita:** a ideia de \"de fora menos de dentro\".\n\n**O que dificulta:** descontar a espessura dos **dois lados** de cada dimensão, incluindo altura (tampa e fundo). Os distratores ficam todos perto de 673; B (666) e D (681) vêm de erros na soma das placas (quinas descontadas ou contadas duas vezes), conferidos em Python; A (654) e E (693) não tiveram origem reproduzida.Não encontrei resolução publicada desta questão nesta sessão (a cota de buscas acabou); resolvi duas vezes por caminhos diferentes, pela diferença de volumes e pela soma das seis placas, ambos dando 673.\n\n**Dados do INEP:** H12 (resolver situação-problema que envolva medidas de grandezas); difícil (nota 834).",
+   "analise": "**Objetivo:** calcular o volume de um sólido oco.\n\n**O que facilita:** a ideia de \"de fora menos de dentro\".\n\n**O que dificulta:** descontar a espessura dos **dois lados** de cada dimensão, incluindo altura (tampa e fundo). Os distratores ficam todos perto de 673; B (666) e D (681) vêm de erros na soma das placas (quinas descontadas ou contadas duas vezes), conferidos em Python; A (654) e E (693) não tiveram origem reproduzida.Há resolução publicada desta questão (ver recursos); além disso, resolvi duas vezes por caminhos diferentes, pela diferença de volumes e pela soma das seis placas, ambos dando 673.\n\n**Dados do INEP:** H12 (resolver situação-problema que envolva medidas de grandezas); difícil (nota 834).",
    "em_sala": "Leve uma caixa de madeira ou de papelão grosso, meça por fora e por dentro e calcule o volume de material.",
    "atualidades": "Na indústria moveleira, o cálculo do volume de madeira das peças é usado para estimar custo e peso do produto.",
-   "recursos": []
+   "recursos": [
+    {
+     "titulo": "Questão 157 do ENEM 2018 PPL, caderno azul (dia 2): resolução comentada (Plataforma Assaad)",
+     "url": "https://plataformaassaad.com.br/?p=23845",
+     "tipo": "comentario"
+    }
+   ]
   },
   "pesquisado_em": "2026-12-03",
-  "revisado": false
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://plataformaassaad.com.br/?p=23845"
+  ]
  },
  "158": {
   "enunciado": "Um projétil sai do canhão no ponto **(150; 0)** e cai no ponto **(0; 0)**, numa trajetória parabólica com **altura máxima de 25 m**.\n\nA pergunta: qual é a equação da parábola?",
@@ -3759,7 +3877,22 @@
    "D": "125y = 450x − 3x² também tem as raízes certas, mas no vértice dá y = 135 m (conferido)."
   },
   "dica": "Use a forma fatorada y = a·x·(x − 150) e descubra a pelo vértice (75; 25).",
-  "recursos": [],
+  "recursos": [
+   {
+    "titulo": "Questão 158 do ENEM 2018 PPL, caderno azul (dia 2): resolução comentada (Plataforma Assaad)",
+    "url": "https://plataformaassaad.com.br/?p=23844",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Plataforma Assaad"
+   },
+   {
+    "titulo": "ENEM 2018 PPL, questão 158 (caderno azul): resolução do Projeto Agatha",
+    "url": "https://projetoagathaedu.com.br/resolucao-questoes-enem/fisica/cinematica-3/05-enem-2018-ppl-um-projetil-e-lancado-por-um-canhao-e-atinge-o-solo-a-uma-distancia-de-150-metros-do-ponto-de.php",
+    "tipo": "comentario",
+    "trecho": "analise",
+    "credito": "Projeto Agatha"
+   }
+  ],
   "classificacao": [
    {
     "disciplina": "Matemática",
@@ -3775,13 +3908,28 @@
    }
   ],
   "professor": {
-   "analise": "**Objetivo:** obter a lei de uma função quadrática a partir das raízes e da altura máxima.\n\n**O que facilita:** todas as alternativas têm raízes 0 e 150; basta testar o vértice (x = 75 deve dar y = 25).\n\n**O que dificulta:** quem não testa o vértice não diferencia as alternativas. Não encontrei resolução publicada desta questão nesta sessão (a cota de buscas acabou); resolvi duas vezes por caminhos diferentes, pela forma fatorada e substituindo x = 75 em cada alternativa (só E dá 25).\n\n**Dados do INEP:** H19 (identificar representações algébricas que expressem a relação entre grandezas); difícil (nota 853).",
+   "analise": "**Objetivo:** obter a lei de uma função quadrática a partir das raízes e da altura máxima.\n\n**O que facilita:** todas as alternativas têm raízes 0 e 150; basta testar o vértice (x = 75 deve dar y = 25).\n\n**O que dificulta:** quem não testa o vértice não diferencia as alternativas. Há resolução publicada desta questão (ver recursos); além disso, resolvi duas vezes por caminhos diferentes, pela forma fatorada e substituindo x = 75 em cada alternativa (só E dá 25).\n\n**Dados do INEP:** H19 (identificar representações algébricas que expressem a relação entre grandezas); difícil (nota 853).",
    "em_sala": "Peça que os alunos testem x = 75 em cada alternativa com calculadora: é um bom exemplo de \"verificar em vez de deduzir\".",
    "atualidades": "Na física, a trajetória parabólica de projéteis só vale sem resistência do ar; em balística real o alcance é menor e a curva é assimétrica.",
-   "recursos": []
+   "recursos": [
+    {
+     "titulo": "Questão 158 do ENEM 2018 PPL, caderno azul (dia 2): resolução comentada (Plataforma Assaad)",
+     "url": "https://plataformaassaad.com.br/?p=23844",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "ENEM 2018 PPL, questão 158 (caderno azul): resolução do Projeto Agatha",
+     "url": "https://projetoagathaedu.com.br/resolucao-questoes-enem/fisica/cinematica-3/05-enem-2018-ppl-um-projetil-e-lancado-por-um-canhao-e-atinge-o-solo-a-uma-distancia-de-150-metros-do-ponto-de.php",
+     "tipo": "comentario"
+    }
+   ]
   },
   "pesquisado_em": "2026-12-03",
-  "revisado": false
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://plataformaassaad.com.br/?p=23844",
+   "https://projetoagathaedu.com.br/resolucao-questoes-enem/fisica/cinematica-3/05-enem-2018-ppl-um-projetil-e-lancado-por-um-canhao-e-atinge-o-solo-a-uma-distancia-de-150-metros-do-ponto-de.php"
+  ]
  },
  "159": {
   "enunciado": "Uma cama elástica tem contorno de **hexágono regular**. A área do **círculo inscrito** é **3π m²**. A figura mostra o raio r do círculo indo do centro O até o meio do lado AB, de medida L.\n\nA pergunta: qual é a área do hexágono?",
@@ -3793,7 +3941,15 @@
    "E": "12√3 = perímetro × apótema = 12 × √3: esqueceu de dividir por 2 (conferido)."
   },
   "dica": "O raio do círculo inscrito é a altura de cada um dos 6 triângulos equiláteros. Ache o lado e some as 6 áreas.",
-  "recursos": [],
+  "recursos": [
+   {
+    "titulo": "Questão 159 do ENEM 2018 PPL, caderno azul (dia 2): resolução comentada (Plataforma Assaad)",
+    "url": "https://plataformaassaad.com.br/?p=23843",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Plataforma Assaad"
+   }
+  ],
   "classificacao": [
    {
     "disciplina": "Matemática",
@@ -3809,13 +3965,22 @@
    }
   ],
   "professor": {
-   "analise": "**Objetivo:** relacionar círculo inscrito, apótema, lado e área do hexágono regular.\n\n**O que facilita:** a figura destaca o raio perpendicular ao lado.\n\n**O que dificulta:** perceber que r é o apótema (não o lado nem o raio circunscrito). A, D e E foram reproduzidos; C não. Não encontrei resolução publicada desta questão nesta sessão (a cota de buscas acabou); resolvi duas vezes por caminhos diferentes, pelos 6 triângulos equiláteros e pela fórmula perímetro × apótema ÷ 2.\n\n**Dados do INEP:** H8 (resolver situação-problema que envolva conhecimentos geométricos de espaço e forma); difícil (nota 839).",
+   "analise": "**Objetivo:** relacionar círculo inscrito, apótema, lado e área do hexágono regular.\n\n**O que facilita:** a figura destaca o raio perpendicular ao lado.\n\n**O que dificulta:** perceber que r é o apótema (não o lado nem o raio circunscrito). A, D e E foram reproduzidos; C não. Há resolução publicada desta questão (ver recursos); além disso, resolvi duas vezes por caminhos diferentes, pelos 6 triângulos equiláteros e pela fórmula perímetro × apótema ÷ 2.\n\n**Dados do INEP:** H8 (resolver situação-problema que envolva conhecimentos geométricos de espaço e forma); difícil (nota 839).",
    "em_sala": "Monte um hexágono com 6 triângulos equiláteros de cartolina e desenhe o círculo inscrito, mostrando que o raio é a altura de cada triângulo.",
    "atualidades": "O hexágono aparece em colmeias, parafusos e pisos porque preenche o plano sem sobras e aproveita bem o material.",
-   "recursos": []
+   "recursos": [
+    {
+     "titulo": "Questão 159 do ENEM 2018 PPL, caderno azul (dia 2): resolução comentada (Plataforma Assaad)",
+     "url": "https://plataformaassaad.com.br/?p=23843",
+     "tipo": "comentario"
+    }
+   ]
   },
   "pesquisado_em": "2026-12-03",
-  "revisado": false
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://plataformaassaad.com.br/?p=23843"
+  ]
  },
  "160": {
   "enunciado": "A soma dos quadrados de três números de página (a página da senha **n**, a anterior e a posterior) é igual a **k**.\n\nA pergunta: que expressão relaciona n e k?",
@@ -3827,7 +3992,15 @@
    "E": "3n² = k esquece os termos 1 dos dois quadrados, como se (n ± 1)² fosse n² ± 2n (ou n² ± 1 cancelando)."
   },
   "dica": "Escreva as três páginas como n − 1, n, n + 1 e desenvolva os quadrados com cuidado: os termos com n se cancelam?",
-  "recursos": [],
+  "recursos": [
+   {
+    "titulo": "Questão 160 do ENEM 2018 PPL, caderno azul (dia 2): resolução comentada (Plataforma Assaad)",
+    "url": "https://plataformaassaad.com.br/?p=23842",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Plataforma Assaad"
+   }
+  ],
   "classificacao": [
    {
     "disciplina": "Matemática",
@@ -3843,13 +4016,22 @@
    }
   ],
   "professor": {
-   "analise": "**Objetivo:** traduzir um enunciado para uma equação e usar produtos notáveis.\n\n**O que facilita:** os termos −2n e +2n se cancelam, deixando a expressão simples.\n\n**O que dificulta:** desenvolver (n − 1)² e (n + 1)² corretamente; erros de sinal geram A e B. Não encontrei resolução publicada desta questão nesta sessão (a cota de buscas acabou); resolvi duas vezes por caminhos diferentes, desenvolvendo os quadrados e testando n = 10 (81 + 100 + 121 = 302 e 3 × 100 = 300 = 302 − 2).\n\n**Dados do INEP:** H19 (identificar representações algébricas que expressem a relação entre grandezas); mediana (nota 767).",
+   "analise": "**Objetivo:** traduzir um enunciado para uma equação e usar produtos notáveis.\n\n**O que facilita:** os termos −2n e +2n se cancelam, deixando a expressão simples.\n\n**O que dificulta:** desenvolver (n − 1)² e (n + 1)² corretamente; erros de sinal geram A e B. Há resolução publicada desta questão (ver recursos); além disso, resolvi duas vezes por caminhos diferentes, desenvolvendo os quadrados e testando n = 10 (81 + 100 + 121 = 302 e 3 × 100 = 300 = 302 − 2).\n\n**Dados do INEP:** H19 (identificar representações algébricas que expressem a relação entre grandezas); mediana (nota 767).",
    "em_sala": "Peça que os alunos testem a fórmula com páginas reais de um livro (por exemplo, n = 25) antes de deduzi-la algebricamente.",
    "atualidades": "Problemas de \"números consecutivos\" são clássicos em olimpíadas de matemática como a OBMEP, que publica provas e soluções gratuitamente.",
-   "recursos": []
+   "recursos": [
+    {
+     "titulo": "Questão 160 do ENEM 2018 PPL, caderno azul (dia 2): resolução comentada (Plataforma Assaad)",
+     "url": "https://plataformaassaad.com.br/?p=23842",
+     "tipo": "comentario"
+    }
+   ]
   },
   "pesquisado_em": "2026-12-03",
-  "revisado": false
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://plataformaassaad.com.br/?p=23842"
+  ]
  },
  "161": {
   "enunciado": "Um carro tem tanque de **T litros** e pode usar o combustível **A** (preço P_A, rende **18 km/L**) ou **B** (preço P_B, rende **12 km/L**). Em duas estratégias, ele abastece duas vezes (do tanque vazio, e de novo quando esvaziar):\n- 1ª: meio tanque de **A**, depois um quarto de tanque de **B**;\n- 2ª: meio tanque de **B**, depois um quarto de tanque de **A**.\n\nAs alternativas trazem expressões para o custo C, como (A) C = (T/2)·P_A + (T/4)·P_B e (D) C = (T/2)·P_B + (T/4)·P_B.\n\nA pergunta: qual é o custo da estratégia que permite percorrer a **maior distância**?",
@@ -3912,7 +4094,15 @@
    "E": "C, A e B põe B em último, mas B tem a maior pontuação."
   },
   "dica": "Converta tudo em pontos: azul = 3, branca = 9, verde = 27.",
-  "recursos": [],
+  "recursos": [
+   {
+    "titulo": "Questão 162 do ENEM 2018 PPL, caderno azul (dia 2): resolução comentada (Plataforma Assaad)",
+    "url": "https://plataformaassaad.com.br/?p=23886",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Plataforma Assaad"
+   }
+  ],
   "classificacao": [
    {
     "disciplina": "Matemática",
@@ -3928,13 +4118,22 @@
    }
   ],
   "professor": {
-   "analise": "**Objetivo:** converter quantidades num sistema de trocas (base 3) e comparar totais.\n\n**O que facilita:** as contas são pequenas.\n\n**O que dificulta:** perceber que a verde vale 27 (3 × 3 × 3), não 3 ou 9; e as pontuações ficam muito próximas (97, 98, 99). Não encontrei resolução publicada desta questão nesta sessão (a cota de buscas acabou); resolvi duas vezes por caminhos diferentes, convertendo em pontos e, depois, convertendo tudo em fichas brancas (A: 10 + 7/9; B: 11; C: 10 + 8/9).\n\n**Dados do INEP:** H25 (resolver problema com dados apresentados em tabelas ou gráficos); mediana (nota 717).",
+   "analise": "**Objetivo:** converter quantidades num sistema de trocas (base 3) e comparar totais.\n\n**O que facilita:** as contas são pequenas.\n\n**O que dificulta:** perceber que a verde vale 27 (3 × 3 × 3), não 3 ou 9; e as pontuações ficam muito próximas (97, 98, 99). Há resolução publicada desta questão (ver recursos); além disso, resolvi duas vezes por caminhos diferentes, convertendo em pontos e, depois, convertendo tudo em fichas brancas (A: 10 + 7/9; B: 11; C: 10 + 8/9).\n\n**Dados do INEP:** H25 (resolver problema com dados apresentados em tabelas ou gráficos); mediana (nota 717).",
    "em_sala": "Use material dourado ou fichas coloridas para simular trocas em base 3 e comparar com o sistema decimal (base 10).",
    "atualidades": "Sistemas de numeração em bases diferentes de 10 são usados na computação (base 2 e base 16).",
-   "recursos": []
+   "recursos": [
+    {
+     "titulo": "Questão 162 do ENEM 2018 PPL, caderno azul (dia 2): resolução comentada (Plataforma Assaad)",
+     "url": "https://plataformaassaad.com.br/?p=23886",
+     "tipo": "comentario"
+    }
+   ]
   },
   "pesquisado_em": "2026-12-03",
-  "revisado": false
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://plataformaassaad.com.br/?p=23886"
+  ]
  },
  "163": {
   "enunciado": "A magnitude Richter é **R = log(A/A₀)**. O terremoto do Japão (2011) teve **R = 9,0** e o da Argentina, **R = 7,0**.\n\nA pergunta: qual é a razão entre as amplitudes do Japão e da Argentina?",
@@ -3946,7 +4145,15 @@
    "E": "10⁹ − 10⁷ é a **diferença** das amplitudes relativas (e sem A₀), não a razão."
   },
   "dica": "Escreva A = A₀·10^R para cada terremoto e divida. O que acontece com os expoentes numa divisão de potências?",
-  "recursos": [],
+  "recursos": [
+   {
+    "titulo": "Questão 163 do ENEM 2018 PPL, caderno azul (dia 2): resolução comentada (Plataforma Assaad)",
+    "url": "https://plataformaassaad.com.br/?p=23885",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Plataforma Assaad"
+   }
+  ],
   "classificacao": [
    {
     "disciplina": "Matemática",
@@ -3962,13 +4169,22 @@
    }
   ],
   "professor": {
-   "analise": "**Objetivo:** interpretar uma escala logarítmica.\n\n**O que facilita:** a fórmula é dada e os números são inteiros.\n\n**O que dificulta:** entender que 2 graus a mais significam 100 vezes mais amplitude; B (2,0) e A (1,28) são as armadilhas de quem trata a escala como linear. Não encontrei resolução publicada desta questão nesta sessão (a cota de buscas acabou); resolvi duas vezes por caminhos diferentes, pela razão das potências e pela diferença dos logaritmos.\n\n**Dados do INEP:** H21 (resolver situação-problema cuja modelagem envolva conhecimentos algébricos); difícil (nota 851).",
+   "analise": "**Objetivo:** interpretar uma escala logarítmica.\n\n**O que facilita:** a fórmula é dada e os números são inteiros.\n\n**O que dificulta:** entender que 2 graus a mais significam 100 vezes mais amplitude; B (2,0) e A (1,28) são as armadilhas de quem trata a escala como linear. Há resolução publicada desta questão (ver recursos); além disso, resolvi duas vezes por caminhos diferentes, pela razão das potências e pela diferença dos logaritmos.\n\n**Dados do INEP:** H21 (resolver situação-problema cuja modelagem envolva conhecimentos algébricos); difícil (nota 851).",
    "em_sala": "Compare a escala Richter com outras escalas logarítmicas (pH, decibéis) e peça que os alunos calculem quantas vezes um som de 80 dB é mais intenso que um de 60 dB.",
    "atualidades": "Hoje os sismólogos usam mais a escala de magnitude de momento (Mw), também logarítmica; o terremoto de Tohoku (Japão, 2011) teve Mw 9,0 a 9,1.",
-   "recursos": []
+   "recursos": [
+    {
+     "titulo": "Questão 163 do ENEM 2018 PPL, caderno azul (dia 2): resolução comentada (Plataforma Assaad)",
+     "url": "https://plataformaassaad.com.br/?p=23885",
+     "tipo": "comentario"
+    }
+   ]
   },
   "pesquisado_em": "2026-12-03",
-  "revisado": false
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://plataformaassaad.com.br/?p=23885"
+  ]
  },
  "164": {
   "enunciado": "Uma **anticlepsidra** é o sólido que sobra quando se retiram de um **cilindro equilátero** dois cones opostos pelo vértice, com as bases coincidindo com as bases do cilindro (o vértice comum fica no centro do cilindro). Ela também pode ser obtida girando uma figura plana em torno de um eixo. As alternativas mostram figuras ao lado de um eixo vertical, como: (B) um triângulo com um vértice no **meio do eixo** e o lado oposto **vertical, afastado do eixo**; (C) dois triângulos encostados no eixo em cima e embaixo, com ponta no meio do eixo; (E) um triângulo com um lado sobre o eixo e o vértice oposto apontando para fora.\n\nA pergunta: qual figura, girando em torno do eixo, gera a anticlepsidra?",
@@ -3980,7 +4196,15 @@
    "E": "Um triângulo com lado sobre o eixo e vértice para fora gera um duplo cone unido pelas bases (pião), não a anticlepsidra."
   },
   "dica": "Corte a anticlepsidra ao meio por um plano que passa pelo eixo. Que forma aparece de cada lado?",
-  "recursos": [],
+  "recursos": [
+   {
+    "titulo": "Questão 164 do ENEM 2018 PPL, caderno azul (dia 2): resolução comentada (Plataforma Assaad)",
+    "url": "https://plataformaassaad.com.br/?p=23884",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Plataforma Assaad"
+   }
+  ],
   "classificacao": [
    {
     "disciplina": "Matemática",
@@ -3996,13 +4220,22 @@
    }
   ],
   "professor": {
-   "analise": "**Objetivo:** reconhecer a figura plana que gera um sólido de revolução.\n\n**O que facilita:** pensar no corte longitudinal do sólido.\n\n**O que dificulta:** C gera a clepsidra (os cones retirados) e é a troca mais provável. Não encontrei resolução publicada desta questão nesta sessão (a cota de buscas acabou); resolvi duas vezes por caminhos diferentes, pelo corte longitudinal e pelo raio em cada altura (zero no meio, máximo nas tampas).\n\n**Dados do INEP:** H7 (identificar características de figuras planas ou espaciais); mediana (nota 718).",
+   "analise": "**Objetivo:** reconhecer a figura plana que gera um sólido de revolução.\n\n**O que facilita:** pensar no corte longitudinal do sólido.\n\n**O que dificulta:** C gera a clepsidra (os cones retirados) e é a troca mais provável. Há resolução publicada desta questão (ver recursos); além disso, resolvi duas vezes por caminhos diferentes, pelo corte longitudinal e pelo raio em cada altura (zero no meio, máximo nas tampas).\n\n**Dados do INEP:** H7 (identificar características de figuras planas ou espaciais); mediana (nota 718).",
    "em_sala": "Recorte as figuras das alternativas em papel, cole num palito e gire rapidamente (ou use um software de geometria 3D) para ver o sólido formado.",
    "atualidades": "Tornos mecânicos produzem peças de revolução (eixos, vasos, pés de mesa) girando o material e cortando o perfil da figura geratriz.",
-   "recursos": []
+   "recursos": [
+    {
+     "titulo": "Questão 164 do ENEM 2018 PPL, caderno azul (dia 2): resolução comentada (Plataforma Assaad)",
+     "url": "https://plataformaassaad.com.br/?p=23884",
+     "tipo": "comentario"
+    }
+   ]
   },
   "pesquisado_em": "2026-12-03",
-  "revisado": false
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://plataformaassaad.com.br/?p=23884"
+  ]
  },
  "165": {
   "enunciado": "O comerciante quer pôr na prateleira de melhor visibilidade o produto com **maior índice de aumento** das vendas de agosto para setembro na loja concorrente:\n- I: 400 → 450\n- II: 210 → 295\n- III: 200 → 220\n- IV: 300 → 390\n- V: 180 → 240\n\nA pergunta: qual produto deve ir para a terceira prateleira?",
@@ -4014,7 +4247,15 @@
    "E": "O V tem o segundo maior índice (33,3%), abaixo do II."
   },
   "dica": "Índice de aumento é relativo: divida o aumento pelas vendas de agosto.",
-  "recursos": [],
+  "recursos": [
+   {
+    "titulo": "Questão 165 do ENEM 2018 PPL, caderno azul (dia 2): resolução comentada (Plataforma Assaad)",
+    "url": "https://plataformaassaad.com.br/?p=23883",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Plataforma Assaad"
+   }
+  ],
   "classificacao": [
    {
     "disciplina": "Matemática",
@@ -4024,13 +4265,22 @@
    }
   ],
   "professor": {
-   "analise": "**Objetivo:** distinguir aumento absoluto de aumento relativo (percentual).\n\n**O que facilita:** as divisões são simples.\n\n**O que dificulta:** o IV tem o maior aumento em unidades; a armadilha é escolher D. Não encontrei resolução publicada desta questão nesta sessão (a cota de buscas acabou); resolvi duas vezes por caminhos diferentes, calculando as porcentagens e comparando as razões setembro/agosto (II: 1,405; V: 1,333; IV: 1,30).\n\n**Dados do INEP:** H26 (analisar informações expressas em gráficos ou tabelas como recurso para a construção de argumentos); difícil (nota 839).",
+   "analise": "**Objetivo:** distinguir aumento absoluto de aumento relativo (percentual).\n\n**O que facilita:** as divisões são simples.\n\n**O que dificulta:** o IV tem o maior aumento em unidades; a armadilha é escolher D. Há resolução publicada desta questão (ver recursos); além disso, resolvi duas vezes por caminhos diferentes, calculando as porcentagens e comparando as razões setembro/agosto (II: 1,405; V: 1,333; IV: 1,30).\n\n**Dados do INEP:** H26 (analisar informações expressas em gráficos ou tabelas como recurso para a construção de argumentos); difícil (nota 839).",
    "em_sala": "Leve notícias com crescimentos em números absolutos e percentuais e discuta qual informação é mais útil em cada caso.",
    "atualidades": "Redes de supermercados usam dados de vendas para decidir a posição dos produtos nas gôndolas (o chamado merchandising de prateleira).",
-   "recursos": []
+   "recursos": [
+    {
+     "titulo": "Questão 165 do ENEM 2018 PPL, caderno azul (dia 2): resolução comentada (Plataforma Assaad)",
+     "url": "https://plataformaassaad.com.br/?p=23883",
+     "tipo": "comentario"
+    }
+   ]
   },
   "pesquisado_em": "2026-12-03",
-  "revisado": false
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://plataformaassaad.com.br/?p=23883"
+  ]
  },
  "166": {
   "enunciado": "Uma planta de loteamento tem escala **1 : 1 000**. Nela, uma praça circular tem **8 cm** de diâmetro.\n\nA pergunta: qual é o diâmetro real da praça, em metros?",
@@ -4042,7 +4292,15 @@
    "E": "8 m = 8 000 ÷ 1 000: dividiu por 1 000 na conversão de unidade (como se fosse de milímetro para metro)."
   },
   "dica": "Multiplique a medida da planta pela escala e converta centímetros em metros (÷ 100).",
-  "recursos": [],
+  "recursos": [
+   {
+    "titulo": "Questão 166 do ENEM 2018 PPL, caderno azul (dia 2): resolução comentada (Plataforma Assaad)",
+    "url": "https://plataformaassaad.com.br/?p=23882",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Plataforma Assaad"
+   }
+  ],
   "classificacao": [
    {
     "disciplina": "Matemática",
@@ -4052,13 +4310,22 @@
    }
   ],
   "professor": {
-   "analise": "**Objetivo:** usar escala e conversão de unidades.\n\n**O que facilita:** a conta é uma multiplicação.\n\n**O que dificulta:** a conversão de cm para m (÷ 100); errar o fator gera B ou E. Não encontrei resolução publicada desta questão nesta sessão (a cota de buscas acabou); resolvi duas vezes por caminhos diferentes, pela regra de três (1 cm : 10 m, logo 8 cm : 80 m) e pela conversão direta.\n\n**Dados do INEP:** H11 (utilizar a noção de escalas na leitura de representação de situação do cotidiano); fácil (nota 683).",
+   "analise": "**Objetivo:** usar escala e conversão de unidades.\n\n**O que facilita:** a conta é uma multiplicação.\n\n**O que dificulta:** a conversão de cm para m (÷ 100); errar o fator gera B ou E. Há resolução publicada desta questão (ver recursos); além disso, resolvi duas vezes por caminhos diferentes, pela regra de três (1 cm : 10 m, logo 8 cm : 80 m) e pela conversão direta.\n\n**Dados do INEP:** H11 (utilizar a noção de escalas na leitura de representação de situação do cotidiano); fácil (nota 683).",
    "em_sala": "Use um mapa da cidade com escala e peça que os alunos meçam o tamanho real de uma praça conhecida.",
    "atualidades": "Plantas de loteamento e projetos urbanos aprovados pelas prefeituras usam escalas como 1 : 500 e 1 : 1 000.",
-   "recursos": []
+   "recursos": [
+    {
+     "titulo": "Questão 166 do ENEM 2018 PPL, caderno azul (dia 2): resolução comentada (Plataforma Assaad)",
+     "url": "https://plataformaassaad.com.br/?p=23882",
+     "tipo": "comentario"
+    }
+   ]
   },
   "pesquisado_em": "2026-12-03",
-  "revisado": false
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://plataformaassaad.com.br/?p=23882"
+  ]
  },
  "167": {
   "enunciado": "Numa empresa, **70%** dos funcionários são homens (logo 30% são mulheres). Fumam **5% dos homens** e **5% das mulheres**. Sorteia-se a ficha de um funcionário e ele é **fumante**.\n\nA pergunta: qual é a probabilidade de ser mulher?",
@@ -4070,7 +4337,15 @@
    "E": "1,5% = 30% × 5%: é a probabilidade de a pessoa ser mulher **e** fumante, sem a condição de já saber que é fumante (conferido)."
   },
   "dica": "Imagine 1 000 funcionários e conte quantos fumantes são homens e quantos são mulheres.",
-  "recursos": [],
+  "recursos": [
+   {
+    "titulo": "Questão 167 do ENEM 2018 PPL, caderno azul (dia 2): resolução comentada (Plataforma Assaad)",
+    "url": "https://plataformaassaad.com.br/?p=23881",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Plataforma Assaad"
+   }
+  ],
   "classificacao": [
    {
     "disciplina": "Matemática",
@@ -4080,10 +4355,15 @@
    }
   ],
   "professor": {
-   "analise": "**Objetivo:** calcular uma probabilidade condicional.\n\n**O que facilita:** a taxa de fumantes é igual nos dois grupos, então a resposta é a própria fração de mulheres.\n\n**O que dificulta:** confundir P(mulher | fumante) com P(fumante | mulher) (D) ou com P(mulher e fumante) (E). Não encontrei resolução publicada desta questão nesta sessão (a cota de buscas acabou); resolvi duas vezes por caminhos diferentes, pela tabela de 1 000 funcionários e pela fórmula 0,3 × 0,05 ÷ 0,05.\n\n**Dados do INEP:** H28 (resolver situação-problema que envolva conhecimentos de estatística e probabilidade); difícil (nota 842).",
+   "analise": "**Objetivo:** calcular uma probabilidade condicional.\n\n**O que facilita:** a taxa de fumantes é igual nos dois grupos, então a resposta é a própria fração de mulheres.\n\n**O que dificulta:** confundir P(mulher | fumante) com P(fumante | mulher) (D) ou com P(mulher e fumante) (E). Há resolução publicada desta questão (ver recursos); além disso, resolvi duas vezes por caminhos diferentes, pela tabela de 1 000 funcionários e pela fórmula 0,3 × 0,05 ÷ 0,05.\n\n**Dados do INEP:** H28 (resolver situação-problema que envolva conhecimentos de estatística e probabilidade); difícil (nota 842).",
    "em_sala": "Monte com a turma uma tabela de dupla entrada (sexo × fumante) e calcule probabilidades condicionais nos dois sentidos.",
    "atualidades": "Segundo o Vigitel, do Ministério da Saúde, a proporção de fumantes adultos no Brasil caiu para cerca de 10%, e é maior entre homens do que entre mulheres.",
    "recursos": [
+    {
+     "titulo": "Questão 167 do ENEM 2018 PPL, caderno azul (dia 2): resolução comentada (Plataforma Assaad)",
+     "url": "https://plataformaassaad.com.br/?p=23881",
+     "tipo": "comentario"
+    },
     {
      "titulo": "Tabagismo",
      "url": "https://pt.wikipedia.org/wiki/Tabagismo",
@@ -4092,7 +4372,10 @@
    ]
   },
   "pesquisado_em": "2026-12-03",
-  "revisado": false
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://plataformaassaad.com.br/?p=23881"
+  ]
  },
  "168": {
   "enunciado": "O telhado é um plano quadrado ABCD apoiado sobre o forro ABOE; o triângulo **BOC** é retângulo em O, com **b = OB = 10 m** e altura **h = OC**. A inclinação ideal é **i = h × 100 ÷ b = 40%**. O número de telhas é **N = d² × 10,5**, com d = AB (lado do quadrado), e as telhas são vendidas só em **milheiros**.\n\nA pergunta: quantos milheiros, no mínimo, ele deve comprar?",
@@ -4104,7 +4387,15 @@
    "E": "8 milheiros: vem de inverter a fórmula da inclinação (i = b × 100 ÷ h), o que dá h = 1 000 ÷ 40 = 25 m; então d² = 10² + 25² = 725 e N = 725 × 10,5 = 7 612,5 telhas, que exigem 8 milheiros (conferido em Python). Um telhado de 25 m de altura sobre 10 m de base seria absurdo."
   },
   "dica": "Ache h pela inclinação, use Pitágoras no triângulo BOC para achar o lado do quadrado, calcule N e arredonde **para cima** em milheiros.",
-  "recursos": [],
+  "recursos": [
+   {
+    "titulo": "Questão 168 do ENEM 2018 PPL, caderno azul (dia 2): resolução comentada (Plataforma Assaad)",
+    "url": "https://plataformaassaad.com.br/?p=23880",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Plataforma Assaad"
+   }
+  ],
   "classificacao": [
    {
     "disciplina": "Matemática",
@@ -4120,13 +4411,22 @@
    }
   ],
   "professor": {
-   "analise": "**Objetivo:** combinar porcentagem de inclinação, Pitágoras e arredondamento por excesso.\n\n**O que facilita:** os números dão valores inteiros (h = 4; d² = 116).\n\n**O que dificulta:** perceber que d = BC (lado do quadrado) e arredondar para cima. C (somar b + h) e E (inverter a fórmula da inclinação, h = 25 m) foram reproduzidos; D não.Não encontrei resolução publicada desta questão nesta sessão (a cota de buscas acabou); resolvi duas vezes por caminhos diferentes, pelo caminho h → d² → N e testando os limites (1 000 < 1 218 ≤ 2 000).\n\n**Dados do INEP:** H9 (utilizar conhecimentos geométricos de espaço e forma na seleção de argumentos propostos como solução de problemas do cotidiano); mediana (nota 770).",
+   "analise": "**Objetivo:** combinar porcentagem de inclinação, Pitágoras e arredondamento por excesso.\n\n**O que facilita:** os números dão valores inteiros (h = 4; d² = 116).\n\n**O que dificulta:** perceber que d = BC (lado do quadrado) e arredondar para cima. C (somar b + h) e E (inverter a fórmula da inclinação, h = 25 m) foram reproduzidos; D não.Há resolução publicada desta questão (ver recursos); além disso, resolvi duas vezes por caminhos diferentes, pelo caminho h → d² → N e testando os limites (1 000 < 1 218 ≤ 2 000).\n\n**Dados do INEP:** H9 (utilizar conhecimentos geométricos de espaço e forma na seleção de argumentos propostos como solução de problemas do cotidiano); mediana (nota 770).",
    "em_sala": "Peça que os alunos meçam a inclinação de uma rampa ou telhado da escola (altura ÷ base × 100) e comparem com a recomendação de um fabricante de telhas.",
    "atualidades": "Fabricantes de telhas cerâmicas indicam inclinações mínimas (em geral entre 30% e 45%) para evitar infiltrações.",
-   "recursos": []
+   "recursos": [
+    {
+     "titulo": "Questão 168 do ENEM 2018 PPL, caderno azul (dia 2): resolução comentada (Plataforma Assaad)",
+     "url": "https://plataformaassaad.com.br/?p=23880",
+     "tipo": "comentario"
+    }
+   ]
   },
   "pesquisado_em": "2026-12-03",
-  "revisado": false
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://plataformaassaad.com.br/?p=23880"
+  ]
  },
  "169": {
   "enunciado": "A tabela traz o custo total e a receita (em milhares de reais) de um restaurante em cinco anos:\n- 1º: custo 250; receita 325\n- 2º: 270; 355\n- 3º: 290; 350\n- 4º: 280; 365\n- 5º: 260; 305\n\nLucro = receita − custo.\n\nA pergunta: qual é a média anual do lucro, em milhares de reais?",
@@ -4138,7 +4438,15 @@
    "E": "85 é a **moda** (aparece duas vezes) e o maior lucro."
   },
   "dica": "Calcule o lucro de cada ano e faça a média.",
-  "recursos": [],
+  "recursos": [
+   {
+    "titulo": "Questão 169 do ENEM 2018 PPL, caderno azul (dia 2): resolução comentada (Plataforma Assaad)",
+    "url": "https://plataformaassaad.com.br/?p=23879",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Plataforma Assaad"
+   }
+  ],
   "classificacao": [
    {
     "disciplina": "Matemática",
@@ -4148,13 +4456,22 @@
    }
   ],
   "professor": {
-   "analise": "**Objetivo:** calcular a média de uma grandeza derivada (lucro).\n\n**O que facilita:** os valores são inteiros e a soma é redonda.\n\n**O que dificulta:** confundir média com mediana (C) ou moda (E). Não encontrei resolução publicada desta questão nesta sessão (a cota de buscas acabou); resolvi duas vezes por caminhos diferentes, pela média dos lucros e pela diferença entre as médias de receita e de custo.\n\n**Dados do INEP:** H27 (calcular medidas de tendência central ou de dispersão de um conjunto de dados expressos em uma tabela de frequências de dados agrupados (não em classes) ou em gráficos); fácil (nota 591).",
+   "analise": "**Objetivo:** calcular a média de uma grandeza derivada (lucro).\n\n**O que facilita:** os valores são inteiros e a soma é redonda.\n\n**O que dificulta:** confundir média com mediana (C) ou moda (E). Há resolução publicada desta questão (ver recursos); além disso, resolvi duas vezes por caminhos diferentes, pela média dos lucros e pela diferença entre as médias de receita e de custo.\n\n**Dados do INEP:** H27 (calcular medidas de tendência central ou de dispersão de um conjunto de dados expressos em uma tabela de frequências de dados agrupados (não em classes) ou em gráficos); fácil (nota 591).",
    "em_sala": "Peça aos alunos que montem a planilha de lucro de uma cantina escolar fictícia e calculem média, mediana e moda.",
    "atualidades": "O Sebrae orienta pequenos negócios a acompanhar o lucro mês a mês, pois a média anual pode esconder meses de prejuízo.",
-   "recursos": []
+   "recursos": [
+    {
+     "titulo": "Questão 169 do ENEM 2018 PPL, caderno azul (dia 2): resolução comentada (Plataforma Assaad)",
+     "url": "https://plataformaassaad.com.br/?p=23879",
+     "tipo": "comentario"
+    }
+   ]
   },
   "pesquisado_em": "2026-12-03",
-  "revisado": false
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://plataformaassaad.com.br/?p=23879"
+  ]
  },
  "170": {
   "enunciado": "Uma mistura de tinta tem **40% de azul** (e, portanto, 60% de branco). A oficina tem **6 litros de branco**, que serão usados por inteiro.\n\nA pergunta: quantos litros de azul ela deve comprar?",
@@ -4166,7 +4483,15 @@
    "E": "10 L é o volume **total** da mistura, não a quantidade de azul."
   },
   "dica": "Se o azul é 40%, o branco é 60%. Os 6 L de branco correspondem a que porcentagem do total?",
-  "recursos": [],
+  "recursos": [
+   {
+    "titulo": "Questão 170 do ENEM 2018 PPL, caderno azul (dia 2): resolução comentada (Plataforma Assaad)",
+    "url": "https://plataformaassaad.com.br/?p=23878",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Plataforma Assaad"
+   }
+  ],
   "classificacao": [
    {
     "disciplina": "Matemática",
@@ -4182,13 +4507,22 @@
    }
   ],
   "professor": {
-   "analise": "**Objetivo:** usar porcentagem para encontrar o todo a partir de uma parte.\n\n**O que facilita:** os números são simples (6 L = 60%).\n\n**O que dificulta:** perceber que 40% é do **total**, não do branco (A). Não encontrei resolução publicada desta questão nesta sessão (a cota de buscas acabou); resolvi duas vezes por caminhos diferentes, pelo total (0,6·T = 6) e pela proporção azul : branco = 40 : 60 = 2 : 3 (azul = 6 × 2/3 = 4).\n\n**Dados do INEP:** H16 (resolver situação-problema envolvendo a variação de grandezas, direta ou inversamente proporcionais); facílima (nota 578).",
+   "analise": "**Objetivo:** usar porcentagem para encontrar o todo a partir de uma parte.\n\n**O que facilita:** os números são simples (6 L = 60%).\n\n**O que dificulta:** perceber que 40% é do **total**, não do branco (A). Há resolução publicada desta questão (ver recursos); além disso, resolvi duas vezes por caminhos diferentes, pelo total (0,6·T = 6) e pela proporção azul : branco = 40 : 60 = 2 : 3 (azul = 6 × 2/3 = 4).\n\n**Dados do INEP:** H16 (resolver situação-problema envolvendo a variação de grandezas, direta ou inversamente proporcionais); facílima (nota 578).",
    "em_sala": "Faça misturas de suco concentrado com água em porcentagens diferentes e peça que os alunos calculem as quantidades a partir de uma delas.",
    "atualidades": "Sistemas de mistura de tintas em lojas usam fórmulas em porcentagem para reproduzir exatamente a mesma cor em qualquer volume.",
-   "recursos": []
+   "recursos": [
+    {
+     "titulo": "Questão 170 do ENEM 2018 PPL, caderno azul (dia 2): resolução comentada (Plataforma Assaad)",
+     "url": "https://plataformaassaad.com.br/?p=23878",
+     "tipo": "comentario"
+    }
+   ]
   },
   "pesquisado_em": "2026-12-03",
-  "revisado": false
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://plataformaassaad.com.br/?p=23878"
+  ]
  },
  "171": {
   "enunciado": "Um terreno tem forma de pentágono ABCDE. A diagonal **AD = 50 m** é **paralela** ao lado **BC = 29 m**. A distância de **B** até AD é **8 m** e a distância de **E** até AD é **20 m** (B e C ficam de um lado de AD; E fica do outro).\n\nA pergunta: qual é a área do terreno?",
@@ -4200,7 +4534,15 @@
    "E": "1 632 = 2 × 816: esqueceu de dividir por 2 nas fórmulas do trapézio e do triângulo (conferido)."
   },
   "dica": "Use a diagonal AD para dividir o terreno em um trapézio (com BC) e um triângulo (com E).",
-  "recursos": [],
+  "recursos": [
+   {
+    "titulo": "Questão 171 do ENEM 2018 PPL, caderno azul (dia 2): resolução comentada (Plataforma Assaad)",
+    "url": "https://plataformaassaad.com.br/?p=23952",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Plataforma Assaad"
+   }
+  ],
   "classificacao": [
    {
     "disciplina": "Matemática",
@@ -4210,13 +4552,22 @@
    }
   ],
   "professor": {
-   "analise": "**Objetivo:** calcular a área de um polígono irregular por decomposição.\n\n**O que facilita:** o enunciado já dá a diagonal paralela e as alturas.\n\n**O que dificulta:** reconhecer o trapézio (precisa de BC paralelo a AD) e não esquecer o ÷ 2. B, D e E foram reproduzidos; A não. Não encontrei resolução publicada desta questão nesta sessão (a cota de buscas acabou); resolvi duas vezes por caminhos diferentes, por trapézio + triângulo e pela diferença entre o retângulo 50 × 28 e os triângulos que sobram nos cantos (1 400 − 584 = 816).\n\n**Dados do INEP:** H12 (resolver situação-problema que envolva medidas de grandezas); mediana (nota 769).",
+   "analise": "**Objetivo:** calcular a área de um polígono irregular por decomposição.\n\n**O que facilita:** o enunciado já dá a diagonal paralela e as alturas.\n\n**O que dificulta:** reconhecer o trapézio (precisa de BC paralelo a AD) e não esquecer o ÷ 2. B, D e E foram reproduzidos; A não. Há resolução publicada desta questão (ver recursos); além disso, resolvi duas vezes por caminhos diferentes, por trapézio + triângulo e pela diferença entre o retângulo 50 × 28 e os triângulos que sobram nos cantos (1 400 − 584 = 816).\n\n**Dados do INEP:** H12 (resolver situação-problema que envolva medidas de grandezas); mediana (nota 769).",
    "em_sala": "Desenhe o terreno em papel quadriculado e compare a área contada nos quadradinhos com a área calculada.",
    "atualidades": "Topógrafos calculam áreas de terrenos irregulares dividindo-os em triângulos e trapézios, técnica que também é usada nos programas de georreferenciamento de imóveis rurais.",
-   "recursos": []
+   "recursos": [
+    {
+     "titulo": "Questão 171 do ENEM 2018 PPL, caderno azul (dia 2): resolução comentada (Plataforma Assaad)",
+     "url": "https://plataformaassaad.com.br/?p=23952",
+     "tipo": "comentario"
+    }
+   ]
   },
   "pesquisado_em": "2026-12-03",
-  "revisado": false
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://plataformaassaad.com.br/?p=23952"
+  ]
  },
  "172": {
   "enunciado": "A Lei da Gravitação diz que **F = G·m₁·m₂/d²**. Cinco satélites de **mesma massa** (A, B, C, D, E) orbitam a Terra em ordem decrescente de distância: **A é o mais distante e E, o mais próximo**.\n\nA pergunta: sobre qual satélite a Terra exerce a maior força?",
@@ -4228,7 +4579,15 @@
    "D": "D é o segundo mais próximo; a força sobre ele é menor que sobre E."
   },
   "dica": "d está no denominador da fórmula. O que acontece com F quando d diminui?",
-  "recursos": [],
+  "recursos": [
+   {
+    "titulo": "Questão 172 do ENEM 2018 PPL, caderno azul (dia 2): resolução comentada (Plataforma Assaad)",
+    "url": "https://plataformaassaad.com.br/?p=23962",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Plataforma Assaad"
+   }
+  ],
   "classificacao": [
    {
     "disciplina": "Matemática",
@@ -4244,13 +4603,22 @@
    }
   ],
   "professor": {
-   "analise": "**Objetivo:** interpretar a dependência de uma grandeza em relação a outra numa fórmula.\n\n**O que facilita:** as massas são iguais, então só a distância importa.\n\n**O que dificulta:** quase nada; o cuidado é ler que A é o mais distante. Não encontrei resolução publicada desta questão nesta sessão (a cota de buscas acabou); resolvi duas vezes por caminhos diferentes, pela fórmula e por um teste numérico (dobrar d divide F por 4).\n\n**Dados do INEP:** H10 (identificar relações entre grandezas e unidades de medida); facílima (nota 581).",
+   "analise": "**Objetivo:** interpretar a dependência de uma grandeza em relação a outra numa fórmula.\n\n**O que facilita:** as massas são iguais, então só a distância importa.\n\n**O que dificulta:** quase nada; o cuidado é ler que A é o mais distante. Há resolução publicada desta questão (ver recursos); além disso, resolvi duas vezes por caminhos diferentes, pela fórmula e por um teste numérico (dobrar d divide F por 4).\n\n**Dados do INEP:** H10 (identificar relações entre grandezas e unidades de medida); facílima (nota 581).",
    "em_sala": "Monte uma tabela com d = 1, 2, 3, 4 e calcule F relativa (1, 1/4, 1/9, 1/16) para visualizar o decaimento.",
    "atualidades": "Satélites mais baixos, como a Estação Espacial Internacional (cerca de 400 km de altitude), sentem gravidade quase 90% da que sentimos na superfície; por isso ela precisa de impulsos periódicos para não cair.",
-   "recursos": []
+   "recursos": [
+    {
+     "titulo": "Questão 172 do ENEM 2018 PPL, caderno azul (dia 2): resolução comentada (Plataforma Assaad)",
+     "url": "https://plataformaassaad.com.br/?p=23962",
+     "tipo": "comentario"
+    }
+   ]
   },
   "pesquisado_em": "2026-12-03",
-  "revisado": false
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://plataformaassaad.com.br/?p=23962"
+  ]
  },
  "173": {
   "enunciado": "Numa fábrica, um alarme toca sempre que o ruído **ultrapassa 65 dB**, para os funcionários colocarem protetor. O gráfico da intensidade sonora (I) ao longo do turno mostra a curva cruzando ou tocando a linha de 65 dB nos instantes t₁ a t₇: sobe acima em t₁ e desce em t₂; em t₃ um pico apenas **toca** 65 dB; sobe acima em t₄, desce em t₅; sobe acima em t₆ e desce em t₇.\n\nA pergunta: quantas vezes foi necessário colocar a proteção?",
@@ -4307,7 +4675,15 @@
    "E": "90 = 120 × (1 − 1/4): descontou só o cimento e esqueceu a cal (conferido)."
   },
   "dica": "Transforme cada pedido em fração da carga total (cimento: 15 de 60; cal: 30 de 90) e veja quanto sobra.",
-  "recursos": [],
+  "recursos": [
+   {
+    "titulo": "Questão 174 do ENEM 2018 PPL, caderno azul (dia 2): resolução comentada (Plataforma Assaad)",
+    "url": "https://plataformaassaad.com.br/?p=23960",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Plataforma Assaad"
+   }
+  ],
   "classificacao": [
    {
     "disciplina": "Matemática",
@@ -4323,13 +4699,22 @@
    }
   ],
   "professor": {
-   "analise": "**Objetivo:** usar frações para converter quantidades de itens diferentes numa mesma medida (a carga).\n\n**O que facilita:** as frações são simples (1/4 e 1/3).\n\n**O que dificulta:** perceber que não se pode subtrair sacos de latas diretamente; todos os distratores foram reproduzidos como esquecimento de um dos itens ou cálculo da fração errada. Não encontrei resolução publicada desta questão nesta sessão (a cota de buscas acabou); resolvi duas vezes por caminhos diferentes, por frações e convertendo tudo em \"latas equivalentes\" (15 sacos de cimento = 30 latas; 30 de cal = 40 latas; 120 − 70 = 50).\n\n**Dados do INEP:** H3 (resolver situação-problema envolvendo conhecimentos numéricos); mediana (nota 744).",
+   "analise": "**Objetivo:** usar frações para converter quantidades de itens diferentes numa mesma medida (a carga).\n\n**O que facilita:** as frações são simples (1/4 e 1/3).\n\n**O que dificulta:** perceber que não se pode subtrair sacos de latas diretamente; todos os distratores foram reproduzidos como esquecimento de um dos itens ou cálculo da fração errada. Há resolução publicada desta questão (ver recursos); além disso, resolvi duas vezes por caminhos diferentes, por frações e convertendo tudo em \"latas equivalentes\" (15 sacos de cimento = 30 latas; 30 de cal = 40 latas; 120 − 70 = 50).\n\n**Dados do INEP:** H3 (resolver situação-problema envolvendo conhecimentos numéricos); mediana (nota 744).",
    "em_sala": "Proponha que os alunos montem a carga com outras combinações e verifiquem se ela fica completa (soma das frações igual a 1).",
    "atualidades": "Transportadoras usam o conceito de \"carga equivalente\" para combinar produtos de pesos e volumes diferentes num mesmo caminhão.",
-   "recursos": []
+   "recursos": [
+    {
+     "titulo": "Questão 174 do ENEM 2018 PPL, caderno azul (dia 2): resolução comentada (Plataforma Assaad)",
+     "url": "https://plataformaassaad.com.br/?p=23960",
+     "tipo": "comentario"
+    }
+   ]
   },
   "pesquisado_em": "2026-12-03",
-  "revisado": false
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://plataformaassaad.com.br/?p=23960"
+  ]
  },
  "175": {
   "enunciado": "Numa \"nuvem de palavras\" de uma página na internet, o **tamanho das letras** indica quantas vezes o assunto foi pesquisado: quanto maior a letra, mais pesquisas. Na figura, **AMOR** tem as maiores letras; em seguida aparecem **BALADAS** e **MÚSICA**; RELIGIÃO, TEATRO e outras vêm menores; MANGÁS, FÉ, PAZ e HQ estão entre as menores.\n\nA pergunta: quais os três assuntos mais pesquisados, em ordem decrescente?",
@@ -4341,7 +4726,15 @@
    "D": "Acerta os três assuntos, mas inverte BALADAS e MÚSICA: as letras de BALADAS são maiores."
   },
   "dica": "Ignore a posição das palavras na figura; compare só o tamanho das letras.",
-  "recursos": [],
+  "recursos": [
+   {
+    "titulo": "Questão 175 do ENEM 2018 PPL, caderno azul (dia 2): resolução comentada (Plataforma Assaad)",
+    "url": "https://plataformaassaad.com.br/?p=23959",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Plataforma Assaad"
+   }
+  ],
   "classificacao": [
    {
     "disciplina": "Matemática",
@@ -4351,13 +4744,22 @@
    }
   ],
   "professor": {
-   "analise": "**Objetivo:** interpretar uma representação visual de dados.\n\n**O que facilita:** AMOR se destaca claramente.\n\n**O que dificulta:** comparar BALADAS e MÚSICA, de tamanhos próximos; a armadilha é D. Não encontrei resolução publicada desta questão nesta sessão (a cota de buscas acabou); resolvi duas vezes por caminhos diferentes, comparando a altura das letras e a largura ocupada por letra de cada palavra.\n\n**Dados do INEP:** H1 (reconhecer, no contexto social, diferentes significados e representações dos números e operações - naturais, inteiros, racionais ou reais); facílima (nota 543).",
+   "analise": "**Objetivo:** interpretar uma representação visual de dados.\n\n**O que facilita:** AMOR se destaca claramente.\n\n**O que dificulta:** comparar BALADAS e MÚSICA, de tamanhos próximos; a armadilha é D. Há resolução publicada desta questão (ver recursos); além disso, resolvi duas vezes por caminhos diferentes, comparando a altura das letras e a largura ocupada por letra de cada palavra.\n\n**Dados do INEP:** H1 (reconhecer, no contexto social, diferentes significados e representações dos números e operações - naturais, inteiros, racionais ou reais); facílima (nota 543).",
    "em_sala": "Peça aos alunos que façam uma nuvem de palavras com os temas preferidos da turma (há ferramentas gratuitas online) e discutam se ela mostra bem as diferenças.",
    "atualidades": "Nuvens de palavras são usadas em jornalismo de dados para resumir discursos e redes sociais, mas não mostram números exatos.",
-   "recursos": []
+   "recursos": [
+    {
+     "titulo": "Questão 175 do ENEM 2018 PPL, caderno azul (dia 2): resolução comentada (Plataforma Assaad)",
+     "url": "https://plataformaassaad.com.br/?p=23959",
+     "tipo": "comentario"
+    }
+   ]
   },
   "pesquisado_em": "2026-12-03",
-  "revisado": false
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://plataformaassaad.com.br/?p=23959"
+  ]
  },
  "176": {
   "enunciado": "Um terreno retangular de **90 m × 240 m** foi comprado por **R$ 700 000**. Três projetos:\n- **1:** lotes de 45 m × 10 m, sem ruas, vendidos a R$ 23 000;\n- **2:** lotes de 20 m × 30 m, com ruas de 10 m de largura e 240 m de comprimento entre os lotes, a R$ 35 000;\n- **3:** lotes de 35 m × 20 m, com ruas de 20 m de largura e 240 m de comprimento entre os lotes, a R$ 45 000.\n\nLucro = vendas − R$ 700 000.\n\nA pergunta: qual é o lucro do projeto mais lucrativo?",
@@ -4369,7 +4771,15 @@
    "E": "1 460 000 = 48 × 45 000 − 700 000 (conferido aritmeticamente), mas 48 lotes de 35 × 20 m ocupariam 33 600 m², mais que a área do terreno (21 600 m²): é impossível."
   },
   "dica": "Para cada projeto, conte quantos lotes cabem (considerando as ruas), calcule a receita e desconte o preço do terreno.",
-  "recursos": [],
+  "recursos": [
+   {
+    "titulo": "Questão 176 do ENEM 2018 PPL, caderno azul (dia 2): resolução comentada (Plataforma Assaad)",
+    "url": "https://plataformaassaad.com.br/?p=23958",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Plataforma Assaad"
+   }
+  ],
   "classificacao": [
    {
     "disciplina": "Matemática",
@@ -4385,13 +4795,22 @@
    }
   ],
   "professor": {
-   "analise": "**Objetivo:** organizar lotes e ruas num terreno e comparar lucros.\n\n**O que facilita:** o projeto 1 não tem ruas e é direto.\n\n**O que dificulta:** encaixar ruas e lotes nos 90 m de largura e lembrar de descontar o terreno (C e D são receitas). No projeto 2, colar fileiras sem rua entre elas daria 32 lotes e lucro de 420 000, valor que não está nas alternativas, o que confirma a leitura de ruas entre todas as fileiras. Não encontrei resolução publicada desta questão nesta sessão (a cota de buscas acabou); resolvi duas vezes por caminhos diferentes, contando os lotes em cada projeto e conferindo as áreas ocupadas.\n\n**Dados do INEP:** H14 (avaliar proposta de intervenção na realidade utilizando conhecimentos geométricos relacionados a grandezas e medidas); mediana (nota 769).",
+   "analise": "**Objetivo:** organizar lotes e ruas num terreno e comparar lucros.\n\n**O que facilita:** o projeto 1 não tem ruas e é direto.\n\n**O que dificulta:** encaixar ruas e lotes nos 90 m de largura e lembrar de descontar o terreno (C e D são receitas). No projeto 2, colar fileiras sem rua entre elas daria 32 lotes e lucro de 420 000, valor que não está nas alternativas, o que confirma a leitura de ruas entre todas as fileiras. Há resolução publicada desta questão (ver recursos); além disso, resolvi duas vezes por caminhos diferentes, contando os lotes em cada projeto e conferindo as áreas ocupadas.\n\n**Dados do INEP:** H14 (avaliar proposta de intervenção na realidade utilizando conhecimentos geométricos relacionados a grandezas e medidas); mediana (nota 769).",
    "em_sala": "Dê aos alunos uma folha quadriculada representando o terreno e peça que desenhem os três projetos em escala.",
    "atualidades": "A Lei de Parcelamento do Solo Urbano (Lei 6.766/1979) exige áreas mínimas de lote e reserva de espaço para ruas e áreas públicas em loteamentos.",
-   "recursos": []
+   "recursos": [
+    {
+     "titulo": "Questão 176 do ENEM 2018 PPL, caderno azul (dia 2): resolução comentada (Plataforma Assaad)",
+     "url": "https://plataformaassaad.com.br/?p=23958",
+     "tipo": "comentario"
+    }
+   ]
   },
   "pesquisado_em": "2026-12-03",
-  "revisado": false
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://plataformaassaad.com.br/?p=23958"
+  ]
  },
  "177": {
   "enunciado": "Uma torneira de **1/4 de volta** tem um ponto preto na ponta da haste do registro. Para abrir, gira-se a haste **1/4 de volta** no sentido anti-horário; a haste está **paralela ao plano da parede**. As alternativas mostram possíveis projeções na parede: (A) um arco de circunferência de um quarto de volta; (B) um segmento inclinado; (C) dois segmentos em ângulo reto; (D) dois segmentos em ângulo; (E) um segmento horizontal.\n\nA pergunta: qual é a projeção ortogonal, na parede, da trajetória do ponto preto?",
@@ -4403,7 +4822,15 @@
    "E": "Um segmento horizontal seria a projeção de um giro num plano perpendicular à parede (visto de lado); o giro é paralelo à parede."
   },
   "dica": "Que curva a ponta de um ponteiro descreve ao girar? A projeção num plano paralelo a esse giro muda a forma?",
-  "recursos": [],
+  "recursos": [
+   {
+    "titulo": "Questão 177 do ENEM 2018 PPL, caderno azul (dia 2): resolução comentada (Plataforma Assaad)",
+    "url": "https://plataformaassaad.com.br/?p=23957",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Plataforma Assaad"
+   }
+  ],
   "classificacao": [
    {
     "disciplina": "Matemática",
@@ -4419,13 +4846,22 @@
    }
   ],
   "professor": {
-   "analise": "**Objetivo:** visualizar a trajetória de um ponto em rotação e sua projeção ortogonal.\n\n**O que facilita:** o enunciado diz que a haste é paralela à parede.\n\n**O que dificulta:** imaginar a projeção; quem pensa num plano perpendicular escolhe B ou E. Não encontrei resolução publicada desta questão nesta sessão (a cota de buscas acabou); resolvi duas vezes por caminhos diferentes, pela trajetória (arco de rotação) e pela propriedade de que figuras em planos paralelos ao plano de projeção mantêm a forma.\n\n**Dados do INEP:** H6 (interpretar a localização e a movimentação de pessoas/objetos no espaço tridimensional e sua representação no espaço bidimensional); facílima (nota 556).",
+   "analise": "**Objetivo:** visualizar a trajetória de um ponto em rotação e sua projeção ortogonal.\n\n**O que facilita:** o enunciado diz que a haste é paralela à parede.\n\n**O que dificulta:** imaginar a projeção; quem pensa num plano perpendicular escolhe B ou E. Há resolução publicada desta questão (ver recursos); além disso, resolvi duas vezes por caminhos diferentes, pela trajetória (arco de rotação) e pela propriedade de que figuras em planos paralelos ao plano de projeção mantêm a forma.\n\n**Dados do INEP:** H6 (interpretar a localização e a movimentação de pessoas/objetos no espaço tridimensional e sua representação no espaço bidimensional); facílima (nota 556).",
    "em_sala": "Peça aos alunos que girem uma régua presa por uma ponta sobre uma folha colada na parede e marquem a trajetória da outra ponta.",
    "atualidades": "Torneiras de 1/4 de volta e arejadores estão entre os dispositivos indicados por companhias de saneamento para economizar água.",
-   "recursos": []
+   "recursos": [
+    {
+     "titulo": "Questão 177 do ENEM 2018 PPL, caderno azul (dia 2): resolução comentada (Plataforma Assaad)",
+     "url": "https://plataformaassaad.com.br/?p=23957",
+     "tipo": "comentario"
+    }
+   ]
   },
   "pesquisado_em": "2026-12-03",
-  "revisado": false
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://plataformaassaad.com.br/?p=23957"
+  ]
  },
  "178": {
   "enunciado": "Um torrefador comprou **60 kg** de café cru por **R$ 400,00**. Na torra, perdem-se **10 kg** por saca. Ele vende o café torrado em pacotes de **1 kg** e quer **lucro de 200%** sobre o valor pago, por unidade.\n\nA pergunta: qual deve ser o preço de cada pacote?",
@@ -4437,7 +4873,15 @@
    "E": "8 é o custo por pacote, sem lucro nenhum (conferido)."
   },
   "dica": "Ache o custo de cada pacote (lembre a perda na torra). Lucro de 200% significa ganhar o dobro do custo **além** do custo.",
-  "recursos": [],
+  "recursos": [
+   {
+    "titulo": "Questão 178 do ENEM 2018 PPL, caderno azul (dia 2): resolução comentada (Plataforma Assaad)",
+    "url": "https://plataformaassaad.com.br/?p=23956",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Plataforma Assaad"
+   }
+  ],
   "classificacao": [
    {
     "disciplina": "Matemática",
@@ -4453,13 +4897,22 @@
    }
   ],
   "professor": {
-   "analise": "**Objetivo:** calcular custo unitário com perda e preço com lucro percentual.\n\n**O que facilita:** os números dão valores inteiros (R$ 8 por kg).\n\n**O que dificulta:** lembrar a perda na torra (C) e interpretar lucro de 200% como preço = 3 × custo (D é a armadilha). Todos os distratores foram reproduzidos. Não encontrei resolução publicada desta questão nesta sessão (a cota de buscas acabou); resolvi duas vezes por caminhos diferentes, por custo + lucro e por preço = custo × (1 + 2).\n\n**Dados do INEP:** H5 (avaliar propostas de intervenção na realidade utilizando conhecimentos numéricos); mediana (nota 758).",
+   "analise": "**Objetivo:** calcular custo unitário com perda e preço com lucro percentual.\n\n**O que facilita:** os números dão valores inteiros (R$ 8 por kg).\n\n**O que dificulta:** lembrar a perda na torra (C) e interpretar lucro de 200% como preço = 3 × custo (D é a armadilha). Todos os distratores foram reproduzidos. Há resolução publicada desta questão (ver recursos); além disso, resolvi duas vezes por caminhos diferentes, por custo + lucro e por preço = custo × (1 + 2).\n\n**Dados do INEP:** H5 (avaliar propostas de intervenção na realidade utilizando conhecimentos numéricos); mediana (nota 758).",
    "em_sala": "Use rótulos de café e o preço do café cru (cotação de mercado) para estimar a margem de lucro de um torrefador.",
    "atualidades": "O preço do café arábica no mercado internacional teve altas fortes nos últimos anos por causa de secas em regiões produtoras, o que se refletiu no preço do café torrado no Brasil.",
-   "recursos": []
+   "recursos": [
+    {
+     "titulo": "Questão 178 do ENEM 2018 PPL, caderno azul (dia 2): resolução comentada (Plataforma Assaad)",
+     "url": "https://plataformaassaad.com.br/?p=23956",
+     "tipo": "comentario"
+    }
+   ]
   },
   "pesquisado_em": "2026-12-03",
-  "revisado": false
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://plataformaassaad.com.br/?p=23956"
+  ]
  },
  "179": {
   "enunciado": "Um gráfico mostra o valor da conta (R$) em função dos minutos usados em três planos: **A** começa em R$ 20 e sobe até R$ 100 em 100 min; **B** começa em R$ 35 e sobe até R$ 85 em 100 min; **C** começa em R$ 0 e sobe até R$ 120 em 100 min. As três retas se cruzam em **50 min** (R$ 60). A esposa usa **30 min** por mês e o marido, **90 min**.\n\nA pergunta: qual é o plano mais barato para cada um?",
@@ -4471,7 +4924,15 @@
    "D": "Inverte: B para quem usa pouco e C para quem usa muito; é exatamente o contrário."
   },
   "dica": "Em 30 min e em 90 min, qual reta está mais embaixo no gráfico?",
-  "recursos": [],
+  "recursos": [
+   {
+    "titulo": "Questão 179 do ENEM 2018 PPL, caderno azul (dia 2): resolução comentada (Plataforma Assaad)",
+    "url": "https://plataformaassaad.com.br/?p=23955",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Plataforma Assaad"
+   }
+  ],
   "classificacao": [
    {
     "disciplina": "Matemática",
@@ -4487,13 +4948,22 @@
    }
   ],
   "professor": {
-   "analise": "**Objetivo:** comparar funções afins pela leitura do gráfico.\n\n**O que facilita:** o ponto comum em 50 min separa as duas situações.\n\n**O que dificulta:** ler corretamente qual reta está abaixo em cada lado do cruzamento. Não encontrei resolução publicada desta questão nesta sessão (a cota de buscas acabou); resolvi duas vezes por caminhos diferentes, lendo as retas no gráfico e calculando os valores pelas leis de formação.\n\n**Dados do INEP:** H26 (analisar informações expressas em gráficos ou tabelas como recurso para a construção de argumentos); facílima (nota 567).",
+   "analise": "**Objetivo:** comparar funções afins pela leitura do gráfico.\n\n**O que facilita:** o ponto comum em 50 min separa as duas situações.\n\n**O que dificulta:** ler corretamente qual reta está abaixo em cada lado do cruzamento. Há resolução publicada desta questão (ver recursos); além disso, resolvi duas vezes por caminhos diferentes, lendo as retas no gráfico e calculando os valores pelas leis de formação.\n\n**Dados do INEP:** H26 (analisar informações expressas em gráficos ou tabelas como recurso para a construção de argumentos); facílima (nota 567).",
    "em_sala": "Peça aos alunos que comparem dois planos reais de celular (pré e pós-pago) e encontrem o consumo a partir do qual um passa a compensar.",
    "atualidades": "A Anatel mantém ferramentas de comparação de planos de telefonia para ajudar o consumidor a escolher.",
-   "recursos": []
+   "recursos": [
+    {
+     "titulo": "Questão 179 do ENEM 2018 PPL, caderno azul (dia 2): resolução comentada (Plataforma Assaad)",
+     "url": "https://plataformaassaad.com.br/?p=23955",
+     "tipo": "comentario"
+    }
+   ]
   },
   "pesquisado_em": "2026-12-03",
-  "revisado": false
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://plataformaassaad.com.br/?p=23955"
+  ]
  },
  "180": {
   "enunciado": "O quadro traz, para seis tipos de vinho, as unidades vendidas e o lucro por unidade:\n- I: 120 un.; R$ 6\n- II: 50; R$ 12\n- III: 71; R$ 10\n- IV: 47; R$ 20\n- V: 70; R$ 5\n- VI: 90; R$ 12\n\nO dono vai repor só os tipos cujo **lucro total** foi **maior que a média** dos lucros totais.\n\nA pergunta: quais tipos ele vai escolher?",
@@ -4505,7 +4975,15 @@
    "E": "II, III, IV e VI são os de lucro unitário de pelo menos R$ 10; não corresponde ao critério do enunciado."
   },
   "dica": "Multiplique unidades por lucro unitário, calcule a média desses seis lucros e veja quem fica acima.",
-  "recursos": [],
+  "recursos": [
+   {
+    "titulo": "Questão 180 do ENEM 2018 PPL, caderno azul (dia 2): resolução comentada (Plataforma Assaad)",
+    "url": "https://plataformaassaad.com.br/?p=23954",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Plataforma Assaad"
+   }
+  ],
   "classificacao": [
    {
     "disciplina": "Matemática",
@@ -4521,12 +4999,21 @@
    }
   ],
   "professor": {
-   "analise": "**Objetivo:** calcular uma grandeza derivada (lucro total), sua média e compará-la.\n\n**O que facilita:** as multiplicações são simples.\n\n**O que dificulta:** o tipo I fica muito perto da média (720 contra 733,33), o que leva a C; usar a média errada (de unidades ou de lucro unitário) leva a A ou D, ambas conferidas. Não encontrei resolução publicada desta questão nesta sessão (a cota de buscas acabou); resolvi duas vezes por caminhos diferentes, pela média e pela soma dos desvios em relação a 733,33.\n\n**Dados do INEP:** H30 (avaliar propostas de intervenção na realidade utilizando conhecimentos de estatística e probabilidade); mediana (nota 751).",
+   "analise": "**Objetivo:** calcular uma grandeza derivada (lucro total), sua média e compará-la.\n\n**O que facilita:** as multiplicações são simples.\n\n**O que dificulta:** o tipo I fica muito perto da média (720 contra 733,33), o que leva a C; usar a média errada (de unidades ou de lucro unitário) leva a A ou D, ambas conferidas. Há resolução publicada desta questão (ver recursos); além disso, resolvi duas vezes por caminhos diferentes, pela média e pela soma dos desvios em relação a 733,33.\n\n**Dados do INEP:** H30 (avaliar propostas de intervenção na realidade utilizando conhecimentos de estatística e probabilidade); mediana (nota 751).",
    "em_sala": "Monte com a turma a planilha de vendas de uma cantina e decida, pelo mesmo critério, quais produtos manter no cardápio.",
    "atualidades": "Comerciantes usam a análise de lucro por produto (curva ABC) para decidir o que repor e o que retirar do estoque.",
-   "recursos": []
+   "recursos": [
+    {
+     "titulo": "Questão 180 do ENEM 2018 PPL, caderno azul (dia 2): resolução comentada (Plataforma Assaad)",
+     "url": "https://plataformaassaad.com.br/?p=23954",
+     "tipo": "comentario"
+    }
+   ]
   },
   "pesquisado_em": "2026-12-03",
-  "revisado": false
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://plataformaassaad.com.br/?p=23954"
+  ]
  }
 }

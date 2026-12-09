@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
 """ENEM 2018, reaplicação/PPL, 2º dia (caderno 19, azul): fichas das questões 151 a 160.
 
-A cota de buscas acabou a partir da Q151. Só as Q154 e Q155 têm resolução publicada com URL vista
-nesta sessão (apareceram, com título claro, em resultados de buscas de outras questões). As demais
-foram resolvidas duas vezes por caminhos diferentes (regra 8), como registrado em cada análise.
+Todas as fichas têm resolução publicada (Plataforma Assaad; Q158 também Projeto Agatha). As das Q154 e
+Q155 vieram da sessão original; as demais, de uma rodada de buscas posterior só para links. As
+análises mantêm a conferência por dois caminhos feita antes.
 """
 from base import cl, mc, novo, rec, recp, salvar
 from r2018rea_D2_comum import inep
@@ -16,13 +16,34 @@ ASS = {154: "https://plataformaassaad.com.br/?p=23848", 155: "https://plataforma
 for n, u in ASS.items():
     novo(f"ass{n}", f"Questão {n} do ENEM 2018 PPL, caderno azul (dia 2): resolução comentada (Plataforma Assaad)", u, "comentario")
 
-SEM = ("Não encontrei resolução publicada desta questão nesta sessão (a cota de buscas acabou); "
+SEM = ("Há resolução publicada desta questão (ver recursos); além disso, "
        "resolvi duas vezes por caminhos diferentes, ")
 
 
 def fontes(n, *extra):
     return tuple(d[n] for d in (ASS,) if n in d) + extra
 
+
+# páginas cujo título (ou resumo) identifica a questão do ENEM PPL 2018, caderno azul,
+# vistas em resultados de busca na rodada de links
+novo("ass151", "Questão 151 do ENEM 2018 PPL, caderno azul (dia 2): resolução comentada (Plataforma Assaad)",
+     "https://plataformaassaad.com.br/?p=23837", "comentario")
+novo("ass152", "Questão 152 do ENEM 2018 PPL, caderno azul (dia 2): resolução comentada (Plataforma Assaad)",
+     "https://plataformaassaad.com.br/?p=23850", "comentario")
+novo("ass153", "Questão 153 do ENEM 2018 PPL, caderno azul (dia 2): resolução comentada (Plataforma Assaad)",
+     "https://plataformaassaad.com.br/?p=23849", "comentario")
+novo("ass156", "Questão 156 do ENEM 2018 PPL, caderno azul (dia 2): resolução comentada (Plataforma Assaad)",
+     "https://plataformaassaad.com.br/?p=23846", "comentario")
+novo("ass157", "Questão 157 do ENEM 2018 PPL, caderno azul (dia 2): resolução comentada (Plataforma Assaad)",
+     "https://plataformaassaad.com.br/?p=23845", "comentario")
+novo("ass158", "Questão 158 do ENEM 2018 PPL, caderno azul (dia 2): resolução comentada (Plataforma Assaad)",
+     "https://plataformaassaad.com.br/?p=23844", "comentario")
+novo("ass159", "Questão 159 do ENEM 2018 PPL, caderno azul (dia 2): resolução comentada (Plataforma Assaad)",
+     "https://plataformaassaad.com.br/?p=23843", "comentario")
+novo("ass160", "Questão 160 do ENEM 2018 PPL, caderno azul (dia 2): resolução comentada (Plataforma Assaad)",
+     "https://plataformaassaad.com.br/?p=23842", "comentario")
+novo("ag158", "ENEM 2018 PPL, questão 158 (caderno azul): resolução do Projeto Agatha",
+     "https://projetoagathaedu.com.br/resolucao-questoes-enem/fisica/cinematica-3/05-enem-2018-ppl-um-projetil-e-lancado-por-um-canhao-e-atinge-o-solo-a-uma-distancia-de-150-metros-do-ponto-de.php", "comentario")
 
 F = {
     "151": mc(
@@ -33,14 +54,14 @@ F = {
          "C": "21 = 7 + 14: arredondou 14,4 para baixo; com 14 meses a perda seria 72 ÷ 14 ≈ 5,14 kg/mês, acima do limite (conferido).",
          "E": "25 = 7 + 72 ÷ 4: supôs perda mensal inteira de 4 kg; o enunciado só exige menos de 5 kg, e 4,8 kg/mês é permitido (conferido)."},
         "Ache quanto falta perder depois dos 7 primeiros meses e divida por um valor **menor que 5**. Quantos meses inteiros, no mínimo?",
-        [],
+        [rec("ass151", "correta", "Plataforma Assaad")],
         [cl(MAT, "Conhecimentos numéricos", "desigualdades", "Inequação com número inteiro mínimo de meses"),
          cl(MAT, "Conhecimentos numéricos", "operações em conjuntos numéricos (naturais, inteiros, racionais e reais)", "Problema em etapas com subtrações e divisão")],
         "**Objetivo:** organizar um problema em fases e resolver uma inequação com solução inteira.\n\n**O que facilita:** as contas são pequenas.\n\n**O que dificulta:** interpretar \"inferior a 5 kg\" (a perda pode ser 4,8 kg, não precisa ser inteira) e arredondar **para cima** (n > 14,4). Os distratores B, C e E foram reproduzidos em Python. " + SEM + "pela inequação 72/n < 5 e testando n = 14 (5,14 kg/mês, proibido) e n = 15 (4,8 kg/mês, permitido).\n\n" + inep(151),
         "Peça aos alunos que montem a tabela mês a mês da massa corporal e marquem quando o objetivo é atingido em cada estratégia de perda.",
         "Nutricionistas costumam recomendar perdas graduais de peso, porque perdas rápidas aumentam o risco de perda de massa muscular e de efeito sanfona.",
-        recp(),
-        ()),
+        recp("ass151"),
+        ("https://plataformaassaad.com.br/?p=23837",)),
     "152": mc(
         "O quadro traz o IDHM de cinco cidades em 1990, 2000 e 2010:\n- São Caetano do Sul: 0,77; 0,77; 0,92\n- Águas de São Pedro: 0,67; 0,76; 0,85\n- Florianópolis: 0,65; 0,80; 0,80\n- Balneário Camboriú: 0,79; 0,79; 0,79\n- Vitória: 0,73; 0,78; 0,77\n\nA pergunta: qual cidade tem a **menor média aritmética** dos três IDHM?",
         "Some os três valores de cada cidade (é o mesmo que comparar médias, pois todas têm 3 valores):\n\n- São Caetano: 2,46 → média 0,82\n- Águas de São Pedro: 2,28 → 0,76\n- **Florianópolis: 2,25 → 0,75**\n- Balneário Camboriú: 2,37 → 0,79\n- Vitória: 2,28 → 0,76\n\nA menor média é a de **Florianópolis**. Resposta **A**. (Conferido em Python.)",
@@ -49,14 +70,14 @@ F = {
          "D": "São Caetano do Sul tem a **maior** média (0,82).",
          "E": "Vitória tem o menor IDHM em 2010 (0,77), mas a pergunta pede a média das três décadas, que dá 0,76."},
         "Some as três colunas de cada cidade e compare as somas.",
-        [],
+        [rec("ass152", "correta", "Plataforma Assaad")],
         [cl(MAT, "Conhecimentos de estatística e probabilidade", "medidas de tendência central (médias, moda e mediana)", "Comparação de médias aritméticas de uma tabela"),
          cl(MAT, "Conhecimentos de estatística e probabilidade", "representação e análise de dados", "Leitura de tabela de indicadores")],
         "**Objetivo:** calcular e comparar médias aritméticas.\n\n**O que facilita:** como todas têm três valores, basta comparar as somas.\n\n**O que dificulta:** Florianópolis tem IDHM alto em 2000 e 2010; o valor baixo de 1990 é que puxa a média para baixo. Quem olha só o último ano escolhe E. " + SEM + "comparando as somas e conferindo as médias uma a uma.\n\n" + inep(152),
         "Use o Atlas do Desenvolvimento Humano no Brasil para que cada aluno consulte o IDHM do próprio município e calcule a média das três décadas.",
         "O IDHM combina três dimensões (longevidade, educação e renda) e é calculado a partir dos dados do Censo Demográfico; por isso, só muda de década em década.",
-        recp(),
-        ()),
+        recp("ass152"),
+        ("https://plataformaassaad.com.br/?p=23850",)),
     "153": mc(
         "Num teste de revista, as notas de **sorte** foram 1, 3, 9, 7, 7 e as de **azar** foram 8, 5, 5, 5, 9. O resultado **x** é a média da sorte **menos** a média do azar, e a classificação é:\n- x ≤ −4: muito azarado\n- −4 < x < −1: azarado\n- **−1 ≤ x ≤ 1: na média**\n- 1 < x < 4: sortudo\n- x ≥ 4: muito sortudo\n\nA pergunta: qual é a classificação desse leitor?",
         "- Média da sorte: (1 + 3 + 9 + 7 + 7) ÷ 5 = 27 ÷ 5 = **5,4**\n- Média do azar: (8 + 5 + 5 + 5 + 9) ÷ 5 = 32 ÷ 5 = **6,4**\n- x = 5,4 − 6,4 = **−1**\n\nComo −1 ≤ x ≤ 1 inclui o −1, o leitor **está na média**. Resposta **E**.",
@@ -65,14 +86,14 @@ F = {
          "C": "\"Muito azarado\" exige x ≤ −4; a diferença é só −1.",
          "D": "\"Muito sortudo\" exige x ≥ 4; o resultado é negativo."},
         "Calcule as duas médias e a diferença. Depois olhe com cuidado se o −1 está incluído em qual faixa.",
-        [],
+        [rec("ass153", "correta", "Plataforma Assaad")],
         [cl(MAT, "Conhecimentos de estatística e probabilidade", "medidas de tendência central (médias, moda e mediana)", "Diferença de médias e classificação por intervalos"),
          cl(MAT, "Conhecimentos numéricos", "desigualdades", "Leitura de intervalos com extremos fechados e abertos")],
         "**Objetivo:** calcular médias e localizar o resultado em intervalos.\n\n**O que facilita:** as médias dão valores exatos.\n\n**O que dificulta:** o resultado cai exatamente no extremo −1; a armadilha é A (\"azarado\"). " + SEM + "pelas médias e pela soma das diferenças tema a tema ((1−8)+(3−5)+(9−5)+(7−5)+(7−9) = −5; −5 ÷ 5 = −1).\n\n" + inep(153),
         "Crie com a turma um \"teste de revista\" com faixas de classificação e discuta a importância de definir se os extremos pertencem ou não a cada faixa.",
         "Testes de personalidade em revistas e redes sociais não têm validação científica; servem como exercício de leitura de regras e intervalos.",
-        recp(),
-        ()),
+        recp("ass153"),
+        ("https://plataformaassaad.com.br/?p=23849",)),
     "154": mc(
         "Uma TV mede **67,5 cm** (largura) × **49,5 cm** (altura) × **18 cm** (profundidade da base). A caixa deve deixar **5 cm de folga** em cada dimensão (para o isopor), e o papelão tem **0,5 cm** de espessura. As caixas disponíveis (medidas **externas**, comprimento × altura × largura) são:\n- 1: 68,0 × 50,0 × 18,5\n- 2: 68,5 × 50,5 × 19,0\n- 3: 72,5 × 54,5 × 23,0\n- 4: 73,0 × 55,0 × 23,5\n- 5: 73,5 × 55,5 × 24,0\n\nA pergunta: qual caixa atende exatamente às medidas?",
         "**1. Medidas internas** (TV + 5 cm de folga): 72,5 × 54,5 × 23,0.\n\n**2. Medidas externas:** cada dimensão tem duas paredes de papelão (uma de cada lado), 2 × 0,5 = **1 cm** a mais: 73,5 × 55,5 × 24,0.\n\nÉ a **caixa 5**. Resposta **E**.",
@@ -113,14 +134,14 @@ F = {
          "D": "660 = 420 + 4 × 60: como se cada digitação levasse 60 s, confundindo com a primeira espera (conferido aritmeticamente); o enunciado diz 30 s.",
          "E": "1 020 = 4 × 30 + 60 + 120 + 240 + 480: contou uma quarta espera depois do acerto (conferido)."},
         "Desenhe a linha do tempo: digita, espera, digita, espera... Quantas esperas há se o acerto vem na 4ª tentativa?",
-        [],
+        [rec("ass156", "correta", "Plataforma Assaad")],
         [cl(MAT, "Conhecimentos numéricos", "sequências e progressões", "Progressão geométrica de razão 2 (tempos de espera)"),
          cl(MAT, "Conhecimentos numéricos", "operações em conjuntos numéricos (naturais, inteiros, racionais e reais)", "Soma de tempos em etapas")],
         "**Objetivo:** modelar uma situação com PG e somar os termos certos.\n\n**O que facilita:** são poucos termos.\n\n**O que dificulta:** contar o número certo de esperas (3, não 4) e incluir as digitações. " + SEM + "pela linha do tempo e pela fórmula da soma da PG (60·(2³ − 1) = 420) mais 4 × 30.\n\n" + inep(156),
         "Discuta como o bloqueio progressivo de senhas (celular, banco) dificulta ataques de \"força bruta\", calculando o tempo para testar 10 000 códigos.",
         "Celulares e aplicativos bancários usam esperas crescentes após senhas erradas para impedir que alguém teste todas as combinações.",
-        recp(),
-        ()),
+        recp("ass156"),
+        ("https://plataformaassaad.com.br/?p=23846",)),
     "157": mc(
         "Uma caixa de madeira tem a forma de paralelepípedo com medidas **externas** 20 cm × 20 cm × 8 cm, e a madeira tem **0,5 cm** de espessura em **todas** as faces.\n\nA pergunta: qual é o volume de madeira usado na caixa?",
         "Volume de madeira = volume externo − volume interno (o \"oco\").\n\n- Externo: 20 × 20 × 8 = **3 200 cm³**.\n- Interno: cada dimensão perde 2 × 0,5 = 1 cm → 19 × 19 × 7 = **2 527 cm³**.\n\nMadeira: 3 200 − 2 527 = **673 cm³**. Resposta **C**. (Conferido em Python; também pela soma das placas: 2 × (20 × 20 × 0,5) + 2 × (20 × 7 × 0,5) + 2 × (19 × 7 × 0,5) = 400 + 140 + 133 = 673.)",
@@ -129,13 +150,13 @@ F = {
          "D": "681 = 2 × (19 × 19 × 0,5) + 4 × (20 × 8 × 0,5) = 361 + 320: somando placas, usou as quatro paredes inteiras (20 × 8); elas se sobrepõem nas quinas, que são contadas duas vezes (4 × 0,5 × 0,5 × 8 = 8 cm³ a mais) (conferido em Python).",
          "E": "693 não foi reproduzido exatamente por um erro comum testado. Erros como usar 19 × 19 × 7,5 (descontar a espessura só uma vez na altura, que dá 492,5) ou área externa × 0,5 (que dá 720) não aparecem nas alternativas."},
         "Calcule o volume de fora e o volume do espaço de dentro. A espessura tira 1 cm de cada dimensão (0,5 de cada lado).",
-        [],
+        [rec("ass157", "correta", "Plataforma Assaad")],
         [cl(MAT, "Conhecimentos geométricos", "comprimentos, áreas e volumes", "Volume de material de uma caixa (externo − interno)")],
         "**Objetivo:** calcular o volume de um sólido oco.\n\n**O que facilita:** a ideia de \"de fora menos de dentro\".\n\n**O que dificulta:** descontar a espessura dos **dois lados** de cada dimensão, incluindo altura (tampa e fundo). Os distratores ficam todos perto de 673; B (666) e D (681) vêm de erros na soma das placas (quinas descontadas ou contadas duas vezes), conferidos em Python; A (654) e E (693) não tiveram origem reproduzida." + SEM + "pela diferença de volumes e pela soma das seis placas, ambos dando 673.\n\n" + inep(157),
         "Leve uma caixa de madeira ou de papelão grosso, meça por fora e por dentro e calcule o volume de material.",
         "Na indústria moveleira, o cálculo do volume de madeira das peças é usado para estimar custo e peso do produto.",
-        recp(),
-        ()),
+        recp("ass157"),
+        ("https://plataformaassaad.com.br/?p=23845",)),
     "158": mc(
         "Um projétil sai do canhão no ponto **(150; 0)** e cai no ponto **(0; 0)**, numa trajetória parabólica com **altura máxima de 25 m**.\n\nA pergunta: qual é a equação da parábola?",
         "As raízes são x = 0 e x = 150, então y = a·x·(x − 150). O vértice fica no meio, em x = 75, com y = 25:\n\n25 = a · 75 · (75 − 150) = −5 625·a → **a = −1/225**.\n\ny = −(1/225)·x·(x − 150) = (150x − x²)/225 → **225y = 150x − x²**. Resposta **E**.",
@@ -144,14 +165,14 @@ F = {
          "C": "75y = 300x − 2x² tem as raízes certas, mas no vértice dá y = 150 m, não 25 (conferido).",
          "D": "125y = 450x − 3x² também tem as raízes certas, mas no vértice dá y = 135 m (conferido)."},
         "Use a forma fatorada y = a·x·(x − 150) e descubra a pelo vértice (75; 25).",
-        [],
+        [rec("ass158", "correta", "Plataforma Assaad"), rec("ag158", "analise", "Projeto Agatha")],
         [cl(MAT, "Conhecimentos algébricos", "funções algébricas do 1.º e do 2.º graus, polinomiais, racionais, exponenciais e logarítmicas", "Função quadrática pelas raízes e pelo vértice"),
          cl(MAT, "Conhecimentos algébricos", "gráficos e funções", "Parábola como trajetória")],
         "**Objetivo:** obter a lei de uma função quadrática a partir das raízes e da altura máxima.\n\n**O que facilita:** todas as alternativas têm raízes 0 e 150; basta testar o vértice (x = 75 deve dar y = 25).\n\n**O que dificulta:** quem não testa o vértice não diferencia as alternativas. " + SEM + "pela forma fatorada e substituindo x = 75 em cada alternativa (só E dá 25).\n\n" + inep(158),
         "Peça que os alunos testem x = 75 em cada alternativa com calculadora: é um bom exemplo de \"verificar em vez de deduzir\".",
         "Na física, a trajetória parabólica de projéteis só vale sem resistência do ar; em balística real o alcance é menor e a curva é assimétrica.",
-        recp(),
-        ()),
+        recp("ass158", "ag158"),
+        ("https://plataformaassaad.com.br/?p=23844", "https://projetoagathaedu.com.br/resolucao-questoes-enem/fisica/cinematica-3/05-enem-2018-ppl-um-projetil-e-lancado-por-um-canhao-e-atinge-o-solo-a-uma-distancia-de-150-metros-do-ponto-de.php")),
     "159": mc(
         "Uma cama elástica tem contorno de **hexágono regular**. A área do **círculo inscrito** é **3π m²**. A figura mostra o raio r do círculo indo do centro O até o meio do lado AB, de medida L.\n\nA pergunta: qual é a área do hexágono?",
         "**1. Raio do círculo inscrito:** π·r² = 3π → r² = 3 → **r = √3**. Esse raio é o **apótema** do hexágono.\n\n**2. Lado:** o hexágono é formado por 6 triângulos equiláteros de lado L, cuja altura é o apótema: L·√3/2 = √3 → **L = 2**.\n\n**3. Área:** 6 × (L²·√3/4) = 6 × (4√3/4) = **6√3 m²**. Resposta **B**. (Conferido: perímetro × apótema ÷ 2 = 12 × √3 ÷ 2 = 6√3.)",
@@ -160,14 +181,14 @@ F = {
          "D": "12 é o **perímetro** do hexágono (6 × 2), não a área (conferido).",
          "E": "12√3 = perímetro × apótema = 12 × √3: esqueceu de dividir por 2 (conferido)."},
         "O raio do círculo inscrito é a altura de cada um dos 6 triângulos equiláteros. Ache o lado e some as 6 áreas.",
-        [],
+        [rec("ass159", "correta", "Plataforma Assaad")],
         [cl(MAT, "Conhecimentos geométricos", "comprimentos, áreas e volumes", "Área do hexágono regular a partir do círculo inscrito"),
          cl(MAT, "Conhecimentos geométricos", "circunferências", "Apótema e raio do círculo inscrito")],
         "**Objetivo:** relacionar círculo inscrito, apótema, lado e área do hexágono regular.\n\n**O que facilita:** a figura destaca o raio perpendicular ao lado.\n\n**O que dificulta:** perceber que r é o apótema (não o lado nem o raio circunscrito). A, D e E foram reproduzidos; C não. " + SEM + "pelos 6 triângulos equiláteros e pela fórmula perímetro × apótema ÷ 2.\n\n" + inep(159),
         "Monte um hexágono com 6 triângulos equiláteros de cartolina e desenhe o círculo inscrito, mostrando que o raio é a altura de cada triângulo.",
         "O hexágono aparece em colmeias, parafusos e pisos porque preenche o plano sem sobras e aproveita bem o material.",
-        recp(),
-        ()),
+        recp("ass159"),
+        ("https://plataformaassaad.com.br/?p=23843",)),
     "160": mc(
         "A soma dos quadrados de três números de página (a página da senha **n**, a anterior e a posterior) é igual a **k**.\n\nA pergunta: que expressão relaciona n e k?",
         "As páginas são **n − 1**, **n** e **n + 1**:\n\n(n − 1)² + n² + (n + 1)² = (n² − 2n + 1) + n² + (n² + 2n + 1) = **3n² + 2**.\n\nComo isso vale k: 3n² + 2 = k → **3n² = k − 2**. Resposta **D**.",
@@ -176,14 +197,14 @@ F = {
          "C": "3n² = k + 2 troca o sinal ao passar o 2 para o outro lado.",
          "E": "3n² = k esquece os termos 1 dos dois quadrados, como se (n ± 1)² fosse n² ± 2n (ou n² ± 1 cancelando)."},
         "Escreva as três páginas como n − 1, n, n + 1 e desenvolva os quadrados com cuidado: os termos com n se cancelam?",
-        [],
+        [rec("ass160", "correta", "Plataforma Assaad")],
         [cl(MAT, "Conhecimentos algébricos", "equações e inequações", "Equação a partir de números consecutivos"),
          cl(MAT, "Conhecimentos numéricos", "fatoração", "Produtos notáveis (n ± 1)²")],
         "**Objetivo:** traduzir um enunciado para uma equação e usar produtos notáveis.\n\n**O que facilita:** os termos −2n e +2n se cancelam, deixando a expressão simples.\n\n**O que dificulta:** desenvolver (n − 1)² e (n + 1)² corretamente; erros de sinal geram A e B. " + SEM + "desenvolvendo os quadrados e testando n = 10 (81 + 100 + 121 = 302 e 3 × 100 = 300 = 302 − 2).\n\n" + inep(160),
         "Peça que os alunos testem a fórmula com páginas reais de um livro (por exemplo, n = 25) antes de deduzi-la algebricamente.",
         "Problemas de \"números consecutivos\" são clássicos em olimpíadas de matemática como a OBMEP, que publica provas e soluções gratuitamente.",
-        recp(),
-        ()),
+        recp("ass160"),
+        ("https://plataformaassaad.com.br/?p=23842",)),
 }
 
 salvar(PROVA, F)
