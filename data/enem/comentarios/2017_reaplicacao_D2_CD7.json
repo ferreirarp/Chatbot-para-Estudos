@@ -736,5 +736,720 @@
    "https://descomplica.com.br/gabarito-enem/questoes/2017-segunda-aplicacao/segundo-dia/o-ferro-metalico-e-obtido-em-altos-fornos-pela-mistura-minerio-hematita-a-fe2o3-contendo/",
    "https://plataformaassaad.com.br/?p=22884"
   ]
+ },
+ "101": {
+  "enunciado": "Um barco sai de um afluente e entra num rio largo, perpendicular a ele. A correnteza do rio é **quase nula junto à margem e máxima no meio**, variando de modo uniforme. O navegador mantém o barco sempre apontado perpendicularmente à correnteza, com o motor na mesma potência.\n\nA pergunta: qual trajetória (vista de cima) o barco descreve?",
+  "correta": "O movimento do barco é a soma de dois movimentos independentes:\n\n- **atravessando o rio:** velocidade constante (motor igual, sempre perpendicular);\n- **arrastado pela correnteza:** velocidade lateral que começa quase zero na margem e cresce à medida que o barco se aproxima do meio.\n\nLogo, no começo a trajetória sai praticamente **perpendicular** à margem e vai se **inclinando cada vez mais** no sentido da correnteza, formando uma **curva**, sem quinas. É o desenho da alternativa **D** (curva que começa quase vertical e vai ficando mais deitada).",
+  "distratores": {
+   "A": "Uma reta inclinada exigiria correnteza **constante** desde a margem; aqui a correnteza é quase nula no começo.",
+   "B": "A figura mostra uma quina (mudança brusca de direção): isso exigiria uma mudança brusca de velocidade, mas a correnteza varia de modo uniforme.",
+   "C": "O trecho reto perpendicular seguido de um trecho paralelo à margem também tem quina; além disso, o barco nunca deixa de avançar na travessia, porque o motor continua ligado na mesma direção.",
+   "E": "É a curva \"ao contrário\": começa muito inclinada e termina perpendicular, o que corresponderia a uma correnteza forte no início e fraca no fim, o oposto do que acontece entre a margem e o meio do rio."
+  },
+  "dica": "Perto da margem, quanto a correnteza empurra o barco para o lado? E perto do meio?",
+  "recursos": [
+   {
+    "titulo": "Questão 101 da prova azul do 2º dia do ENEM 2017 Segunda Aplicação: gabarito comentado (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2017-segunda-aplicacao/segundo-dia/um-longo-trecho-retilineo-de-um-rio-tem-um-afluente-perpendicular-em-sua-margem-esquerda/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   },
+   {
+    "titulo": "Questão 101 do ENEM 2017 PPL, caderno azul (dia 2): resolução comentada (Plataforma Assaad)",
+    "url": "https://plataformaassaad.com.br/?p=22887",
+    "tipo": "comentario",
+    "trecho": "analise",
+    "credito": "Plataforma Assaad"
+   },
+   {
+    "titulo": "ENEM 2017 PPL, questão 101 (caderno azul): resolução do Projeto Agatha",
+    "url": "https://projetoagathaedu.com.br/resolucao-questoes-enem/fisica/cinematica/16-enem-2017-ppl-um-longo-trecho-retilineo-de-um-rio-tem-um-afluente-perpendicular-em-sua-margem-esquerda-conforme.php",
+    "tipo": "comentario",
+    "trecho": "dica",
+    "credito": "Projeto Agatha"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Física",
+    "conteudo": "O movimento, o equilíbrio e a descoberta de leis físicas",
+    "topico": "Descrições do movimento e sua interpretação: quantificação do movimento e sua descrição matemática e gráfica",
+    "subtopico": "Composição de movimentos: barco atravessando correnteza variável"
+   },
+   {
+    "disciplina": "Física",
+    "conteudo": "Conhecimentos básicos e fundamentais",
+    "topico": "Operações básicas com vetores",
+    "subtopico": "Soma de velocidades perpendiculares"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** compor dois movimentos perpendiculares, um uniforme e outro com velocidade variável.\n\n**O que facilita:** as alternativas com quinas (B, C) podem ser descartadas pela palavra \"uniformemente\".\n\n**O que dificulta:** A é a resposta do problema clássico de correnteza constante, que o aluno costuma decorar; e E tem curvatura parecida com D, mas invertida. É preciso pensar em como a inclinação muda a cada trecho.\n\n**Dados do INEP:** H20 (caracterizar causas ou efeitos dos movimentos de partículas, substâncias, objetos ou corpos celestes); sem nível de dificuldade divulgado.",
+   "em_sala": "Simule com papel quadriculado: a cada \"passo\" o barco sobe 1 quadradinho e é empurrado 0, 1, 2, 3... quadradinhos para o lado; ligue os pontos e compare com as alternativas.",
+   "atualidades": "Pilotos de balsas na Amazônia e nadadores de travessias em rios aproveitam o fato de a correnteza ser mais fraca perto das margens para economizar esforço.",
+   "recursos": [
+    {
+     "titulo": "Questão 101 da prova azul do 2º dia do ENEM 2017 Segunda Aplicação: gabarito comentado (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2017-segunda-aplicacao/segundo-dia/um-longo-trecho-retilineo-de-um-rio-tem-um-afluente-perpendicular-em-sua-margem-esquerda/",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Questão 101 do ENEM 2017 PPL, caderno azul (dia 2): resolução comentada (Plataforma Assaad)",
+     "url": "https://plataformaassaad.com.br/?p=22887",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "ENEM 2017 PPL, questão 101 (caderno azul): resolução do Projeto Agatha",
+     "url": "https://projetoagathaedu.com.br/resolucao-questoes-enem/fisica/cinematica/16-enem-2017-ppl-um-longo-trecho-retilineo-de-um-rio-tem-um-afluente-perpendicular-em-sua-margem-esquerda-conforme.php",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2017-segunda-aplicacao/segundo-dia/um-longo-trecho-retilineo-de-um-rio-tem-um-afluente-perpendicular-em-sua-margem-esquerda/",
+   "https://plataformaassaad.com.br/?p=22887",
+   "https://projetoagathaedu.com.br/resolucao-questoes-enem/fisica/cinematica/16-enem-2017-ppl-um-longo-trecho-retilineo-de-um-rio-tem-um-afluente-perpendicular-em-sua-margem-esquerda-conforme.php"
+  ]
+ },
+ "102": {
+  "enunciado": "Uma receita de compostagem caseira busca a **decomposição aeróbica** (que produz menos mau cheiro) e lista cinco passos: I) local sombreado; II) material de um lado, coberto com folhas; III) regar; IV) proteger de chuva forte e sol direto; V) **a cada dois dias, transferir o material para o outro lado para arejar**.\n\nA pergunta: qual procedimento contribui para **aumentar** a decomposição aeróbica?",
+  "correta": "Decomposição **aeróbica** é feita por microrganismos que precisam de **gás oxigênio**. O procedimento que leva oxigênio para dentro do material é o **V**: ao revirar e transferir a massa de lado, ela é **arejada**. Sem isso, o interior fica sem O₂ e passam a agir microrganismos anaeróbicos, que produzem gases malcheirosos (como o H₂S).\n\nResposta **E**.",
+  "distratores": {
+   "A": "O local sombreado evita ressecamento e calor excessivo, mas não fornece oxigênio aos decompositores.",
+   "B": "Cobrir com folhas ajuda a manter a umidade e evitar moscas, mas não areja o material; uma cobertura muito compactada pode até dificultar a entrada de ar.",
+   "C": "A umidade é necessária para os microrganismos, mas o excesso de água ocupa os poros e **reduz** o oxigênio; regar não é o passo que favorece o processo aeróbico.",
+   "D": "Proteger da chuva evita o encharcamento (que levaria à decomposição anaeróbica), mas não é o procedimento que **aumenta** a oferta de oxigênio."
+  },
+  "dica": "O que a palavra \"aeróbica\" exige que os microrganismos recebam?",
+  "recursos": [
+   {
+    "titulo": "Questão 102 da prova azul do 2º dia do ENEM 2017 Segunda Aplicação: gabarito comentado (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2017-segunda-aplicacao/segundo-dia/para-producao-de-adubo-caseiro-compostagem-busca-se-decomposicao-aerobica-que-produz-menos/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   },
+   {
+    "titulo": "Questão 102 do ENEM 2017 PPL, caderno azul (dia 2): resolução comentada (Plataforma Assaad)",
+    "url": "https://plataformaassaad.com.br/?p=22893",
+    "tipo": "comentario",
+    "trecho": "analise",
+    "credito": "Plataforma Assaad"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Ecologia e ciências ambientais",
+    "topico": "Ciclos biogeoquímicos",
+    "subtopico": "Decomposição aeróbica na compostagem"
+   },
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Moléculas, células e tecidos",
+    "topico": "Metabolismo energético: fotossíntese e respiração",
+    "subtopico": "Respiração aeróbica dos decompositores"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** relacionar decomposição aeróbica à disponibilidade de oxigênio.\n\n**O que facilita:** o próprio passo V traz a palavra \"arejar\".\n\n**O que dificulta:** todos os passos são boas práticas de compostagem; o aluno precisa escolher o que atua especificamente sobre o oxigênio.\n\n**Dados do INEP:** H29 (interpretar experimentos ou técnicas que utilizam seres vivos, analisando implicações para o ambiente, a saúde, a produção de alimentos, matérias primas ou produtos industriais); sem nível de dificuldade divulgado.",
+   "em_sala": "Monte duas composteiras em garrafas PET: uma revirada a cada dois dias e outra fechada e encharcada; compare cheiro, temperatura e tempo de decomposição.",
+   "atualidades": "Cerca de metade do lixo urbano brasileiro é orgânico; programas municipais de compostagem (como os de Florianópolis e São Paulo) reduzem o volume que vai para aterros e a emissão de metano.",
+   "recursos": [
+    {
+     "titulo": "Questão 102 da prova azul do 2º dia do ENEM 2017 Segunda Aplicação: gabarito comentado (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2017-segunda-aplicacao/segundo-dia/para-producao-de-adubo-caseiro-compostagem-busca-se-decomposicao-aerobica-que-produz-menos/",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Questão 102 do ENEM 2017 PPL, caderno azul (dia 2): resolução comentada (Plataforma Assaad)",
+     "url": "https://plataformaassaad.com.br/?p=22893",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Decomposição",
+     "url": "https://pt.wikipedia.org/wiki/Decomposi%C3%A7%C3%A3o",
+     "tipo": "wikipedia"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2017-segunda-aplicacao/segundo-dia/para-producao-de-adubo-caseiro-compostagem-busca-se-decomposicao-aerobica-que-produz-menos/",
+   "https://plataformaassaad.com.br/?p=22893"
+  ]
+ },
+ "103": {
+  "enunciado": "Indústrias lançam pelas chaminés um poluente que, na atmosfera, reage assim:\n\n1) 2 SO₂ + O₂ → 2 SO₃\n2) SO₃ + H₂O → H₂SO₄\n\nA pergunta: essa alteração ambiental intensifica qual fenômeno?",
+  "correta": "O dióxido de enxofre (SO₂) é oxidado a SO₃, que reage com a água da atmosfera formando **ácido sulfúrico (H₂SO₄)**, um ácido forte. Esse ácido se dissolve nas gotas de chuva e cai como **chuva ácida**, que corrói monumentos e metais, acidifica lagos e solos e prejudica plantas.\n\nResposta **A**.",
+  "distratores": {
+   "B": "Ilhas de calor vêm do excesso de asfalto e concreto e da falta de vegetação nas cidades; as equações não tratam de temperatura.",
+   "C": "A destruição da camada de ozônio está ligada a CFCs e outros compostos halogenados, não à formação de H₂SO₄.",
+   "D": "Inversão térmica é um fenômeno meteorológico (ar frio preso sob ar quente) que piora a concentração de poluentes, mas não é causado por essas reações.",
+   "E": "SO₂ e SO₃ não são os gases de efeito estufa relevantes (CO₂, CH₄, N₂O); e o produto das equações é um ácido, não um gás estufa."
+  },
+  "dica": "Qual é o produto final das duas equações? O que ele faz ao se misturar com a água da chuva?",
+  "recursos": [
+   {
+    "titulo": "Questão 103 da prova azul do 2º dia do ENEM 2017 Segunda Aplicação: gabarito comentado (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2017-segunda-aplicacao/segundo-dia/muitas-industrias-e-fabricas-lancam-para-o-ar-atraves-de-suas-chamines-poluentes-prejudiciais/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   },
+   {
+    "titulo": "Questão 103 do ENEM 2017 PPL, caderno azul (dia 2): resolução comentada (Plataforma Assaad)",
+    "url": "https://plataformaassaad.com.br/?p=22897",
+    "tipo": "comentario",
+    "trecho": "analise",
+    "credito": "Plataforma Assaad"
+   },
+   {
+    "titulo": "ENEM 2017 PPL, questão 103 (caderno azul): resolução do Projeto Agatha",
+    "url": "https://projetoagathaedu.com.br/resolucao-questoes-enem/quimica/funcoes-inorganicas/04-enem-ppl-2017-muitas-industrias-e-fabricas-lancam-para-o-ar-atraves-de-suas-chamines-poluentes.php",
+    "tipo": "comentario",
+    "trecho": "dica",
+    "credito": "Projeto Agatha"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Química",
+    "conteudo": "Relações da Química com as Tecnologias, a Sociedade e o Meio Ambiente",
+    "topico": "Poluição atmosférica",
+    "subtopico": "Óxidos de enxofre e chuva ácida"
+   },
+   {
+    "disciplina": "Química",
+    "conteudo": "Água",
+    "topico": "Ácidos, Bases, Sais e Óxidos: definição, classificação, propriedades, formulação e nomenclatura",
+    "subtopico": "Óxido ácido + água → ácido"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** associar óxidos de enxofre à chuva ácida.\n\n**O que facilita:** a equação 2 mostra explicitamente a formação de H₂SO₄.\n\n**O que dificulta:** todas as alternativas são problemas atmosféricos reais; o aluno que associa \"chaminé\" a \"efeito estufa\" pode marcar E.\n\n**Dados do INEP:** H9 (compreender a importância dos ciclos biogeoquímicos ou do fluxo energia para a vida, ou da ação de agentes ou fenômenos que podem causar alterações nesses processos); sem nível de dificuldade divulgado.",
+   "em_sala": "Mostre com indicador de repolho roxo o que acontece com a água quando se borbulha nela o gás de um fósforo queimado (que contém SO₂).",
+   "atualidades": "A redução do teor de enxofre no diesel brasileiro (S10 e S500, no lugar do antigo S1800) diminuiu as emissões de SO₂ dos veículos; a chuva ácida ainda preocupa perto de polos industriais e termelétricas a carvão.",
+   "recursos": [
+    {
+     "titulo": "Questão 103 da prova azul do 2º dia do ENEM 2017 Segunda Aplicação: gabarito comentado (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2017-segunda-aplicacao/segundo-dia/muitas-industrias-e-fabricas-lancam-para-o-ar-atraves-de-suas-chamines-poluentes-prejudiciais/",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Questão 103 do ENEM 2017 PPL, caderno azul (dia 2): resolução comentada (Plataforma Assaad)",
+     "url": "https://plataformaassaad.com.br/?p=22897",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "ENEM 2017 PPL, questão 103 (caderno azul): resolução do Projeto Agatha",
+     "url": "https://projetoagathaedu.com.br/resolucao-questoes-enem/quimica/funcoes-inorganicas/04-enem-ppl-2017-muitas-industrias-e-fabricas-lancam-para-o-ar-atraves-de-suas-chamines-poluentes.php",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Poluição atmosférica",
+     "url": "https://pt.wikipedia.org/wiki/Polui%C3%A7%C3%A3o_atmosf%C3%A9rica",
+     "tipo": "wikipedia"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2017-segunda-aplicacao/segundo-dia/muitas-industrias-e-fabricas-lancam-para-o-ar-atraves-de-suas-chamines-poluentes-prejudiciais/",
+   "https://plataformaassaad.com.br/?p=22897",
+   "https://projetoagathaedu.com.br/resolucao-questoes-enem/quimica/funcoes-inorganicas/04-enem-ppl-2017-muitas-industrias-e-fabricas-lancam-para-o-ar-atraves-de-suas-chamines-poluentes.php"
+  ]
+ },
+ "104": {
+  "enunciado": "No início do século XIX, **Thomas Young** fez a luz de uma fonte monocromática passar por uma fenda e depois por **duas fendas**. Na tela apareceu um padrão de **franjas claras e escuras**.\n\nA pergunta: que interpretação sobre a natureza da luz o experimento apoiou, e por quê?",
+  "correta": "Ao passar por fendas muito estreitas, a luz se espalha (**difração**). As ondas que saem das duas fendas se sobrepõem: onde chegam \"em fase\", somam-se (franja clara); onde chegam \"fora de fase\", anulam-se (franja escura). Isso é **interferência**.\n\nDifração e interferência são comportamentos típicos de **ondas**; partículas atravessando fendas produziriam só duas faixas claras. O experimento sustentou a teoria **ondulatória**. Resposta **E**.",
+  "distratores": {
+   "A": "Dispersão (separação de cores) e refração não aparecem no experimento, que usa luz de uma só cor; e o resultado favoreceu a teoria ondulatória, não a corpuscular.",
+   "B": "Não há reflexão nem dispersão relevantes no arranjo; e a conclusão foi a favor das ondas.",
+   "C": "Difração está certa, mas **polarização** não é o que produz as franjas (e não foi observada no experimento).",
+   "D": "Interferência está certa, mas a luz atravessa as fendas: o fenômeno associado é a difração, não a reflexão."
+  },
+  "dica": "Franjas claras e escuras alternadas surgem quando duas ondas se somam ou se anulam. Que fenômeno é esse?",
+  "recursos": [
+   {
+    "titulo": "Questão 104 da prova azul do 2º dia do ENEM 2017 Segunda Aplicação: gabarito comentado (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2017-segunda-aplicacao/segundo-dia/o-debate-respeito-da-natureza-da-luz-perdurou-por-seculos-oscilando-entre-teoria-corpuscular/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   },
+   {
+    "titulo": "Questão 104 do ENEM 2017 PPL, caderno azul (dia 2): resolução comentada (Plataforma Assaad)",
+    "url": "https://plataformaassaad.com.br/?p=22900",
+    "tipo": "comentario",
+    "trecho": "analise",
+    "credito": "Plataforma Assaad"
+   },
+   {
+    "titulo": "ENEM 2017 PPL, questão 104 (caderno azul): resolução do Projeto Agatha",
+    "url": "https://projetoagathaedu.com.br/resolucao-questoes-enem/fisica/optica/08-enem-2017-ppl-o-debate-a-respeito-da-natureza-da-luz-perdurou-por-seculos-oscilando-entre-a-teoria-corpuscular.php",
+    "tipo": "comentario",
+    "trecho": "dica",
+    "credito": "Projeto Agatha"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Física",
+    "conteudo": "Oscilações, ondas, óptica e radiação",
+    "topico": "Fenômenos ondulatórios",
+    "subtopico": "Experimento de dupla fenda de Young: difração e interferência"
+   },
+   {
+    "disciplina": "Física",
+    "conteudo": "Conhecimentos básicos e fundamentais",
+    "topico": "Metodologia de investigação: a procura de regularidades e de sinais na interpretação física do mundo",
+    "subtopico": "Debate histórico entre teorias corpuscular e ondulatória da luz"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** reconhecer difração e interferência como evidências do caráter ondulatório da luz.\n\n**O que facilita:** as alternativas A e B (corpuscular) caem logo para quem lembra que franjas indicam ondas.\n\n**O que dificulta:** C e D trazem um fenômeno certo e outro errado; é preciso conferir os dois.\n\n**Dados do INEP:** H3 (confrontar interpretações científicas com interpretações baseadas no senso comum, ao longo do tempo ou em diferentes culturas); sem nível de dificuldade divulgado.",
+   "em_sala": "Faça a dupla fenda com um laser de apontador e duas fendas riscadas com estilete em um slide pintado de preto; meça o espaçamento das franjas na parede.",
+   "atualidades": "O mesmo experimento, feito com elétrons um a um, mostra franjas de interferência: é uma das demonstrações mais famosas da física quântica e da dualidade onda-partícula.",
+   "recursos": [
+    {
+     "titulo": "Questão 104 da prova azul do 2º dia do ENEM 2017 Segunda Aplicação: gabarito comentado (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2017-segunda-aplicacao/segundo-dia/o-debate-respeito-da-natureza-da-luz-perdurou-por-seculos-oscilando-entre-teoria-corpuscular/",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Questão 104 do ENEM 2017 PPL, caderno azul (dia 2): resolução comentada (Plataforma Assaad)",
+     "url": "https://plataformaassaad.com.br/?p=22900",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "ENEM 2017 PPL, questão 104 (caderno azul): resolução do Projeto Agatha",
+     "url": "https://projetoagathaedu.com.br/resolucao-questoes-enem/fisica/optica/08-enem-2017-ppl-o-debate-a-respeito-da-natureza-da-luz-perdurou-por-seculos-oscilando-entre-a-teoria-corpuscular.php",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2017-segunda-aplicacao/segundo-dia/o-debate-respeito-da-natureza-da-luz-perdurou-por-seculos-oscilando-entre-teoria-corpuscular/",
+   "https://plataformaassaad.com.br/?p=22900",
+   "https://projetoagathaedu.com.br/resolucao-questoes-enem/fisica/optica/08-enem-2017-ppl-o-debate-a-respeito-da-natureza-da-luz-perdurou-por-seculos-oscilando-entre-a-teoria-corpuscular.php"
+  ]
+ },
+ "105": {
+  "enunciado": "A Resolução Conama 401/2008 limita chumbo, cádmio e mercúrio em pilhas e baterias e obriga lojas e assistências técnicas a receber as usadas e repassá-las aos fabricantes ou importadores.\n\nA pergunta: do ponto de vista ambiental, qual é a destinação final apropriada para esses produtos?",
+  "correta": "O repasse aos fabricantes é a **logística reversa**: o produto volta para quem o produziu. O objetivo é recuperar os metais e outros componentes e **reutilizá-los** na fabricação de novos produtos, em vez de deixá-los contaminar solo e água.\n\nResposta **E**.",
+  "distratores": {
+   "A": "Compostagem é para resíduos **orgânicos**; metais pesados no composto contaminariam o adubo e o solo.",
+   "B": "Coletores de lixo seletivo comuns (papel, plástico, vidro, metal) não são o destino previsto: pilhas exigem coleta específica nos pontos de venda.",
+   "C": "Pilhas comuns, em geral, não são recarregáveis; e recarga só adia o descarte, não é destinação final.",
+   "D": "Estocar em armazéns apenas acumula o problema, com risco de vazamento, sem tratamento nem reaproveitamento."
+  },
+  "dica": "Por que a lei manda devolver as pilhas ao fabricante? O que ele pode fazer com elas?",
+  "recursos": [
+   {
+    "titulo": "Questão 105 da prova azul do 2º dia do ENEM 2017 Segunda Aplicação: gabarito comentado (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2017-segunda-aplicacao/segundo-dia/o-conselho-nacional-meio-ambiente-conama-estabelece-os-limites-maximos-de-chumbo-cadmio/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   },
+   {
+    "titulo": "Questão 105 do ENEM 2017 PPL, caderno azul (dia 2): resolução comentada (Plataforma Assaad)",
+    "url": "https://plataformaassaad.com.br/?p=22909",
+    "tipo": "comentario",
+    "trecho": "analise",
+    "credito": "Plataforma Assaad"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Química",
+    "conteudo": "Relações da Química com as Tecnologias, a Sociedade e o Meio Ambiente",
+    "topico": "Contaminação e proteção do ambiente",
+    "subtopico": "Logística reversa de pilhas e baterias (Conama 401/2008)"
+   },
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Ecologia e ciências ambientais",
+    "topico": "Noções de legislação ambiental: água, florestas, unidades de conservação; biodiversidade",
+    "subtopico": "Legislação sobre resíduos com metais pesados"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** reconhecer a reutilização de componentes como destinação ambientalmente adequada.\n\n**O que facilita:** o texto já fala em devolver as pilhas ao fabricante.\n\n**O que dificulta:** B parece \"ecológica\" (coleta seletiva), mas a coleta comum não trata metais pesados.\n\n**Dados do INEP:** H12 (avaliar impactos em ambientes naturais decorrentes de atividades sociais ou econômicas, considerando interesses contraditórios); sem nível de dificuldade divulgado.",
+   "em_sala": "Peça aos alunos que localizem pontos de coleta de pilhas no bairro (supermercados, lojas) e expliquem o caminho que a pilha faz depois de deixada lá.",
+   "atualidades": "A Política Nacional de Resíduos Sólidos (Lei 12.305/2010) tornou a logística reversa obrigatória para pilhas, baterias, eletroeletrônicos e lâmpadas; a reciclagem de baterias de lítio de carros elétricos é o novo desafio do setor.",
+   "recursos": [
+    {
+     "titulo": "Questão 105 da prova azul do 2º dia do ENEM 2017 Segunda Aplicação: gabarito comentado (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2017-segunda-aplicacao/segundo-dia/o-conselho-nacional-meio-ambiente-conama-estabelece-os-limites-maximos-de-chumbo-cadmio/",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Questão 105 do ENEM 2017 PPL, caderno azul (dia 2): resolução comentada (Plataforma Assaad)",
+     "url": "https://plataformaassaad.com.br/?p=22909",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2017-segunda-aplicacao/segundo-dia/o-conselho-nacional-meio-ambiente-conama-estabelece-os-limites-maximos-de-chumbo-cadmio/",
+   "https://plataformaassaad.com.br/?p=22909"
+  ]
+ },
+ "106": {
+  "enunciado": "Etapas da obtenção do alumínio a partir da bauxita:\n\n1) Al₂O₃ dissolve em NaOH, formando **NaAl(OH)₄**;\n2) resfriando, precipita Al(OH)₃;\n3) a 1 050 °C, **Al(OH)₃ se decompõe** em Al₂O₃ e H₂O;\n4) Al₂O₃ é fundido com um fundente;\n5) com corrente elétrica, obtém-se **alumínio reduzido no cátodo**.\n\nA pergunta: as etapas 1, 3 e 5 são fenômenos de que tipo?",
+  "correta": "Fenômeno **químico** é aquele em que se formam **novas substâncias**:\n\n- **Etapa 1:** Al₂O₃ + NaOH vira NaAl(OH)₄, substância diferente: **químico** (não é uma simples dissolução física, pois o óxido reage com a base).\n- **Etapa 3:** Al(OH)₃ se decompõe em Al₂O₃ e água: **químico**.\n- **Etapa 5:** eletrólise; o Al³⁺ é reduzido a alumínio metálico: **químico**.\n\nResposta **E**: químico, químico e químico.",
+  "distratores": {
+   "A": "Acerta a etapa 1, mas trata a decomposição (3) e a eletrólise (5) como físicas; nas duas surgem substâncias novas.",
+   "B": "A palavra \"dissolução\" na etapa 1 engana: há reação com o NaOH formando NaAl(OH)₄. E as etapas 3 e 5 também são químicas.",
+   "C": "Erra a etapa 1 (há reação, não só dissolução) e a etapa 5 (eletrólise forma alumínio metálico a partir do óxido).",
+   "D": "Acerta 1 e 5, mas a etapa 3 não é só aquecimento: o Al(OH)₃ se decompõe em duas substâncias novas."
+  },
+  "dica": "Em cada etapa, a substância que sai é a mesma que entrou?",
+  "recursos": [
+   {
+    "titulo": "Questão 106 da prova azul do 2º dia do ENEM 2017 Segunda Aplicação: gabarito comentado (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2017-segunda-aplicacao/segundo-dia/bauxita-composta-por-cerca-de-50-de-al2o3-e-o-mais-importante-minerio-de-aluminio-seguintes/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   },
+   {
+    "titulo": "Questão 106 do ENEM 2017 PPL, caderno azul (dia 2): resolução comentada (Plataforma Assaad)",
+    "url": "https://plataformaassaad.com.br/?p=22911",
+    "tipo": "comentario",
+    "trecho": "analise",
+    "credito": "Plataforma Assaad"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Química",
+    "conteudo": "Transformações Químicas",
+    "topico": "Evidências de transformações químicas",
+    "subtopico": "Fenômenos físicos e químicos na metalurgia do alumínio"
+   },
+   {
+    "disciplina": "Química",
+    "conteudo": "Relações da Química com as Tecnologias, a Sociedade e o Meio Ambiente",
+    "topico": "Mineração e Metalurgia",
+    "subtopico": "Processos Bayer e Hall-Héroult"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** distinguir fenômeno físico de químico em etapas industriais.\n\n**O que facilita:** as etapas 3 e 5 trazem palavras fortes (\"se decompõe\", \"reduzido\").\n\n**O que dificulta:** o verbo \"dissolução\" na etapa 1 faz parecer fenômeno físico; é a armadilha que leva a B ou C.\n\n**Dados do INEP:** H25 (caracterizar materiais ou substâncias, identificando etapas, rendimentos ou implicações biológicas, sociais, econômicas ou ambientais de sua obtenção ou produção); sem nível de dificuldade divulgado.",
+   "em_sala": "Liste as cinco etapas no quadro e peça que a turma classifique todas (incluindo 2 e 4) justificando com \"formou ou não substância nova\".",
+   "atualidades": "A produção de alumínio primário consome muita eletricidade; reciclar uma lata gasta cerca de 5% dessa energia, e o Brasil está entre os países que mais reciclam latas de alumínio.",
+   "recursos": [
+    {
+     "titulo": "Questão 106 da prova azul do 2º dia do ENEM 2017 Segunda Aplicação: gabarito comentado (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2017-segunda-aplicacao/segundo-dia/bauxita-composta-por-cerca-de-50-de-al2o3-e-o-mais-importante-minerio-de-aluminio-seguintes/",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Questão 106 do ENEM 2017 PPL, caderno azul (dia 2): resolução comentada (Plataforma Assaad)",
+     "url": "https://plataformaassaad.com.br/?p=22911",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2017-segunda-aplicacao/segundo-dia/bauxita-composta-por-cerca-de-50-de-al2o3-e-o-mais-importante-minerio-de-aluminio-seguintes/",
+   "https://plataformaassaad.com.br/?p=22911"
+  ]
+ },
+ "107": {
+  "enunciado": "A tela de um osciloscópio mostra uma tensão que varia como uma senoide ao longo de 10 ms. O vale (−150 V) ocorre perto de **t = 3 ms** e o pico (+150 V) perto de **t = 7 ms**.\n\nA pergunta: a frequência de oscilação do circuito é mais próxima de qual valor?",
+  "correta": "Do vale ao pico seguinte há **meio período**:\n\nT/2 = 7 ms − 3 ms = 4 ms → **T = 8 ms**.\n\n(Confere pelos zeros: a tensão cruza o zero descendo perto de 1 ms e subindo perto de 5 ms, de novo 4 ms = meio período.)\n\nf = 1/T = 1/0,008 s = **125 Hz**. Resposta **E**.",
+  "distratores": {
+   "A": "300 Hz corresponderia a T ≈ 3,3 ms (conferido: 1/300); nenhuma leitura do gráfico dá um ciclo completo tão curto.",
+   "B": "250 Hz = 1/0,004 s: tomou o **meio período** (4 ms, do vale ao pico) como se fosse o período inteiro (conta conferida).",
+   "C": "200 Hz corresponderia a T = 5 ms (conferido), por exemplo ao ler o tempo de t = 0 até o zero de 5 ms; esse intervalo não é um ciclo completo.",
+   "D": "150 Hz corresponderia a T ≈ 6,7 ms (conferido); não há trecho do gráfico com essa duração como ciclo completo."
+  },
+  "dica": "Quanto tempo vai de um vale até o pico seguinte? Isso é o período inteiro ou só metade?",
+  "recursos": [
+   {
+    "titulo": "Questão 107 da prova azul do 2º dia do ENEM 2017 Segunda Aplicação: gabarito comentado (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2017-segunda-aplicacao/segundo-dia/o-osciloscopio-e-um-instrumento-que-permite-observar-uma-diferenca-de-potencial-ddp-em-um-circuito/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Física",
+    "conteudo": "Oscilações, ondas, óptica e radiação",
+    "topico": "Período, frequência, ciclo",
+    "subtopico": "Leitura de período em gráfico de osciloscópio e f = 1/T"
+   },
+   {
+    "disciplina": "Física",
+    "conteudo": "Fenômenos Elétricos e Magnéticos",
+    "topico": "Correntes contínua e alternada",
+    "subtopico": "Tensão alternada senoidal"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** ler o período num gráfico tensão × tempo e calcular a frequência.\n\n**O que facilita:** a grade tem divisões de 1 ms, o que deixa a leitura precisa.\n\n**O que dificulta:** o gráfico mostra pouco mais de um ciclo; quem toma vale→pico como período encontra 250 Hz (B), a armadilha principal (conferida em Python).\n\n**Dados do INEP:** H1 (reconhecer características ou propriedades de fenômenos ondulatórios ou oscilatórios, relacionando-os a seus usos em diferentes contextos); sem nível de dificuldade divulgado.",
+   "em_sala": "Use um aplicativo gratuito de osciloscópio no celular com um gerador de tons: peça que os alunos meçam o período na tela e confiram a frequência gerada.",
+   "atualidades": "A rede elétrica brasileira oscila a 60 Hz (período de cerca de 16,7 ms); técnicos usam osciloscópios para detectar distorções que danificam equipamentos.",
+   "recursos": [
+    {
+     "titulo": "Questão 107 da prova azul do 2º dia do ENEM 2017 Segunda Aplicação: gabarito comentado (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2017-segunda-aplicacao/segundo-dia/o-osciloscopio-e-um-instrumento-que-permite-observar-uma-diferenca-de-potencial-ddp-em-um-circuito/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2017-segunda-aplicacao/segundo-dia/o-osciloscopio-e-um-instrumento-que-permite-observar-uma-diferenca-de-potencial-ddp-em-um-circuito/"
+  ]
+ },
+ "108": {
+  "enunciado": "Numa célula fotovoltaica, a luz atravessa uma película de ouro, atinge o **selênio** e **arranca elétrons**, que circulam pelo ouro e pelo ferro e voltam ao selênio, formando uma corrente elétrica.\n\nA pergunta: qual processo biológico se assemelha a esse?",
+  "correta": "Na **fotossíntese**, a luz é absorvida pela clorofila e **excita elétrons**, que saem dela e percorrem uma cadeia transportadora (nos tilacoides). A energia desse fluxo de elétrons é usada para produzir ATP e NADPH. A clorofila repõe os elétrons perdidos a partir da quebra da água.\n\nNos dois casos, **luz → elétrons liberados → fluxo de elétrons que realiza trabalho**. Resposta **A**.",
+  "distratores": {
+   "B": "A fermentação obtém energia da quebra parcial de moléculas orgânicas, sem luz.",
+   "C": "A quimiossíntese usa a energia de reações químicas inorgânicas (oxidação de amônia, ferro, enxofre), não a luz.",
+   "D": "A hidrólise de ATP libera energia química guardada; não envolve captação de luz nem liberação de elétrons por ela.",
+   "E": "A respiração celular também tem cadeia de elétrons, mas os elétrons vêm da glicose (energia química), não da luz."
+  },
+  "dica": "Em qual processo biológico a luz faz elétrons saírem de uma molécula?",
+  "recursos": [
+   {
+    "titulo": "Questão 108 da prova azul do 2º dia do ENEM 2017 Segunda Aplicação: gabarito comentado (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2017-segunda-aplicacao/segundo-dia/celula-fotovoltaica-e-uma-aplicacao-pratica-efeito-fotoeletrico-quando-luz-incide-sobre/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   },
+   {
+    "titulo": "Questão 108 do ENEM 2017 PPL, caderno azul (dia 2): resolução comentada (Plataforma Assaad)",
+    "url": "https://plataformaassaad.com.br/?p=22918",
+    "tipo": "comentario",
+    "trecho": "analise",
+    "credito": "Plataforma Assaad"
+   },
+   {
+    "titulo": "ENEM 2017 PPL, questão 108 (caderno azul): resolução do Projeto Agatha",
+    "url": "https://projetoagathaedu.com.br/resolucao-questoes-enem/biologia/fotossintese/06-enem-ppl-2017-a-celula-fotovoltaica-e-uma-aplicacao-pratica-do-efeito-fotoeletrico-quando-a-luz-incide-sobre.php",
+    "tipo": "comentario",
+    "trecho": "dica",
+    "credito": "Projeto Agatha"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Moléculas, células e tecidos",
+    "topico": "Metabolismo energético: fotossíntese e respiração",
+    "subtopico": "Fase clara da fotossíntese: excitação e fluxo de elétrons"
+   },
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Moléculas, células e tecidos",
+    "topico": "Aspectos gerais do metabolismo celular",
+    "subtopico": "Comparação entre processos que usam luz, química ou ATP como fonte de energia"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** fazer analogia entre um dispositivo físico e um processo biológico.\n\n**O que facilita:** é a única alternativa que usa luz como fonte de energia.\n\n**O que dificulta:** respiração celular (E) também tem transporte de elétrons; o diferencial é a luz como origem da energia.\n\n**Dados do INEP:** H15 (interpretar modelos e experimentos para explicar fenômenos ou processos biológicos em qualquer nível de organização dos sistemas biológicos); sem nível de dificuldade divulgado.",
+   "em_sala": "Desenhe lado a lado a célula fotovoltaica do texto e a fase clara da fotossíntese e peça que os alunos liguem as partes equivalentes (selênio ↔ clorofila, circuito ↔ cadeia transportadora).",
+   "atualidades": "Pesquisas de \"folha artificial\" e células solares sensibilizadas por corante imitam a fotossíntese para produzir eletricidade ou combustíveis como o hidrogênio.",
+   "recursos": [
+    {
+     "titulo": "Questão 108 da prova azul do 2º dia do ENEM 2017 Segunda Aplicação: gabarito comentado (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2017-segunda-aplicacao/segundo-dia/celula-fotovoltaica-e-uma-aplicacao-pratica-efeito-fotoeletrico-quando-luz-incide-sobre/",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Questão 108 do ENEM 2017 PPL, caderno azul (dia 2): resolução comentada (Plataforma Assaad)",
+     "url": "https://plataformaassaad.com.br/?p=22918",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "ENEM 2017 PPL, questão 108 (caderno azul): resolução do Projeto Agatha",
+     "url": "https://projetoagathaedu.com.br/resolucao-questoes-enem/biologia/fotossintese/06-enem-ppl-2017-a-celula-fotovoltaica-e-uma-aplicacao-pratica-do-efeito-fotoeletrico-quando-a-luz-incide-sobre.php",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2017-segunda-aplicacao/segundo-dia/celula-fotovoltaica-e-uma-aplicacao-pratica-efeito-fotoeletrico-quando-luz-incide-sobre/",
+   "https://plataformaassaad.com.br/?p=22918",
+   "https://projetoagathaedu.com.br/resolucao-questoes-enem/biologia/fotossintese/06-enem-ppl-2017-a-celula-fotovoltaica-e-uma-aplicacao-pratica-do-efeito-fotoeletrico-quando-a-luz-incide-sobre.php"
+  ]
+ },
+ "109": {
+  "enunciado": "Fraudadores adicionam **hidróxido de sódio (NaOH)** a leite vencido para baixar a acidez (ácido lático) até o limite legal:\n\nCH₃CH(OH)COOH + NaOH → CH₃CH(OH)COONa + H₂O\n\nA pergunta: qual é a consequência dessa adulteração?",
+  "correta": "O NaOH é uma **base forte**. Ele **neutraliza** o ácido lático, formando lactato de sódio e água. Com isso, a quantidade de íons H⁺ no leite **diminui** e o **pH aumenta** (o leite fica menos ácido).\n\nResposta **A**.",
+  "distratores": {
+   "B": "São adicionadas \"quantidades controladas\" de solução; não há diluição significativa, e o efeito procurado é químico (neutralização).",
+   "C": "O lactato de sódio é um sal **solúvel** (a equação mostra o \"(aq)\"); não precipita.",
+   "D": "A reação **forma** um sal (lactato de sódio): a concentração de sais aumenta, não diminui.",
+   "E": "É o contrário: a neutralização **consome** H⁺; a concentração desses íons diminui."
+  },
+  "dica": "Base reagindo com ácido: o meio fica mais ou menos ácido? E o pH sobe ou desce?",
+  "recursos": [
+   {
+    "titulo": "Questão 109 da prova azul do 2º dia do ENEM 2017 Segunda Aplicação: gabarito comentado (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2017-segunda-aplicacao/segundo-dia/alguns-profissionais-burlam-fiscalizacao-quando-adicionam-quantidades-controladas-de-solucao/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   },
+   {
+    "titulo": "Questão 109 do ENEM 2017 PPL, caderno azul (dia 2): resolução comentada (Plataforma Assaad)",
+    "url": "https://plataformaassaad.com.br/?p=22922",
+    "tipo": "comentario",
+    "trecho": "analise",
+    "credito": "Plataforma Assaad"
+   },
+   {
+    "titulo": "ENEM 2017 PPL, questão 109 (caderno azul): resolução do Projeto Agatha",
+    "url": "https://projetoagathaedu.com.br/resolucao-questoes-enem/quimica/funcoes-inorganicas/05-enem-ppl-2017-alguns-profissionais-burlam-a-fiscalizacao-quando-adicionam-quantidades-controladas-de-solucao.php",
+    "tipo": "comentario",
+    "trecho": "dica",
+    "credito": "Projeto Agatha"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Química",
+    "conteudo": "Água",
+    "topico": "Principais propriedades dos ácidos e bases: indicadores, condutibilidade elétrica, reação com metais, reação de neutralização",
+    "subtopico": "Neutralização do ácido lático por NaOH"
+   },
+   {
+    "disciplina": "Química",
+    "conteudo": "Transformação Química e Equilíbrio",
+    "topico": "Produto iônico da água, equilíbrio ácido-base e pH. Solubilidade dos sais e hidrólise",
+    "subtopico": "Efeito da adição de base no pH"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** prever o efeito de uma neutralização sobre o pH.\n\n**O que facilita:** a equação já mostra a reação ácido-base.\n\n**O que dificulta:** confundir \"menos ácido\" com \"pH menor\" leva a E; é preciso lembrar que o pH sobe quando a acidez cai.\n\n**Dados do INEP:** H7 (selecionar testes de controle, parâmetros ou critérios para a comparação de materiais e produtos, tendo em vista a defesa do consumidor, a saúde do trabalhador ou a qualidade de vida); sem nível de dificuldade divulgado.",
+   "em_sala": "Titule leite azedo com solução diluída de bicarbonato ou NaOH usando fenolftaleína e discuta por que a fiscalização mede também o teor de sódio e outros parâmetros.",
+   "atualidades": "Operações do Ministério Público e do Ministério da Agricultura já flagraram leite adulterado com soda cáustica, água oxigenada e formol em vários estados; os casos levaram a mudanças na fiscalização de laticínios.",
+   "recursos": [
+    {
+     "titulo": "Questão 109 da prova azul do 2º dia do ENEM 2017 Segunda Aplicação: gabarito comentado (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2017-segunda-aplicacao/segundo-dia/alguns-profissionais-burlam-fiscalizacao-quando-adicionam-quantidades-controladas-de-solucao/",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Questão 109 do ENEM 2017 PPL, caderno azul (dia 2): resolução comentada (Plataforma Assaad)",
+     "url": "https://plataformaassaad.com.br/?p=22922",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "ENEM 2017 PPL, questão 109 (caderno azul): resolução do Projeto Agatha",
+     "url": "https://projetoagathaedu.com.br/resolucao-questoes-enem/quimica/funcoes-inorganicas/05-enem-ppl-2017-alguns-profissionais-burlam-a-fiscalizacao-quando-adicionam-quantidades-controladas-de-solucao.php",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2017-segunda-aplicacao/segundo-dia/alguns-profissionais-burlam-fiscalizacao-quando-adicionam-quantidades-controladas-de-solucao/",
+   "https://plataformaassaad.com.br/?p=22922",
+   "https://projetoagathaedu.com.br/resolucao-questoes-enem/quimica/funcoes-inorganicas/05-enem-ppl-2017-alguns-profissionais-burlam-a-fiscalizacao-quando-adicionam-quantidades-controladas-de-solucao.php"
+  ]
+ },
+ "110": {
+  "enunciado": "A lâmpada econômica transforma 80% da energia em luz e 20% em calor; a incandescente, 20% em luz e 80% em calor. Com a mesma luminosidade, a econômica tem **1/4 da potência** da incandescente.\n\nA pergunta: trocando uma incandescente de **60 W** por uma econômica equivalente, quanto calor deixa de ser liberado a cada segundo?",
+  "correta": "1 W = 1 J por segundo.\n\n- **Incandescente (60 W):** calor = 80% de 60 = **48 J/s**.\n- **Econômica:** potência = 60 ÷ 4 = **15 W**; calor = 20% de 15 = **3 J/s**.\n\nDeixa-se de liberar 48 − 3 = **45 J** por segundo. Resposta **D**.\n\n(Conferido em Python: 0,8 × 60 − 0,2 × 15 = 45.)",
+  "distratores": {
+   "A": "3 J é o calor que a **econômica** ainda libera por segundo (0,2 × 15), não a diferença (conferido).",
+   "B": "12 J = 0,8 × 15 (a luz da econômica) ou 0,2 × 60 (a luz da incandescente): é energia luminosa, não calor (conferido).",
+   "C": "15 J é a potência total da econômica (60 ÷ 4) por segundo; não é a redução de calor (conferido).",
+   "E": "48 J é o calor da incandescente (0,8 × 60); esqueceu de descontar os 3 J que a econômica ainda libera (conferido)."
+  },
+  "dica": "Calcule o calor por segundo de cada lâmpada separadamente e subtraia.",
+  "recursos": [
+   {
+    "titulo": "Questão 110 da prova azul do 2º dia do ENEM 2017 Segunda Aplicação: gabarito comentado (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2017-segunda-aplicacao/segundo-dia/lampadas-economicas-transformam-80-da-energia-eletrica-consumida-em-luz-e-dissipam-os-20/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   },
+   {
+    "titulo": "Questão 110 do ENEM 2017 PPL, caderno azul (dia 2): resolução comentada (Plataforma Assaad)",
+    "url": "https://plataformaassaad.com.br/questao-110-caderno-azul-enem-2017-ppl/",
+    "tipo": "comentario",
+    "trecho": "analise",
+    "credito": "Plataforma Assaad"
+   },
+   {
+    "titulo": "ENEM 2017 PPL, questão 110 (caderno azul): resolução do Projeto Agatha",
+    "url": "https://projetoagathaedu.com.br/resolucao-questoes-enem/fisica/eletrodinamica/13-enem-2017-ppl-as-lampadas-economicas-transformam-80-da-energia-eletrica-consumida-em-luz-e-dissipam-os-20.php",
+    "tipo": "comentario",
+    "trecho": "dica",
+    "credito": "Projeto Agatha"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Física",
+    "conteudo": "Fenômenos Elétricos e Magnéticos",
+    "topico": "Potência e consumo de energia em dispositivos elétricos",
+    "subtopico": "Rendimento de lâmpadas e energia dissipada como calor"
+   },
+   {
+    "disciplina": "Física",
+    "conteudo": "Energia, trabalho e potência",
+    "topico": "Conservação de energia mecânica e dissipação de energia",
+    "subtopico": "Potência como energia por segundo"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** usar rendimento e potência para comparar energia dissipada.\n\n**O que facilita:** os percentuais e a relação de 1/4 estão no texto.\n\n**O que dificulta:** cada alternativa errada é um passo intermediário da conta (3, 12, 15, 48), todos conferidos; a armadilha principal é parar em 48 J (E).\n\n**Dados do INEP:** H18 (relacionar propriedades físicas, químicas ou biológicas de produtos, sistemas ou procedimentos tecnológicos às finalidades a que se destinam); sem nível de dificuldade divulgado.",
+   "em_sala": "Compare ao vivo, com um termômetro a alguns centímetros, uma lâmpada incandescente e uma LED de mesma luminosidade; discuta o impacto no ar-condicionado de um escritório.",
+   "atualidades": "As lâmpadas incandescentes comuns foram banidas do mercado brasileiro em 2016; hoje os LEDs, ainda mais eficientes que as fluorescentes compactas citadas na questão, dominam as vendas.",
+   "recursos": [
+    {
+     "titulo": "Questão 110 da prova azul do 2º dia do ENEM 2017 Segunda Aplicação: gabarito comentado (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2017-segunda-aplicacao/segundo-dia/lampadas-economicas-transformam-80-da-energia-eletrica-consumida-em-luz-e-dissipam-os-20/",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Questão 110 do ENEM 2017 PPL, caderno azul (dia 2): resolução comentada (Plataforma Assaad)",
+     "url": "https://plataformaassaad.com.br/questao-110-caderno-azul-enem-2017-ppl/",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "ENEM 2017 PPL, questão 110 (caderno azul): resolução do Projeto Agatha",
+     "url": "https://projetoagathaedu.com.br/resolucao-questoes-enem/fisica/eletrodinamica/13-enem-2017-ppl-as-lampadas-economicas-transformam-80-da-energia-eletrica-consumida-em-luz-e-dissipam-os-20.php",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2017-segunda-aplicacao/segundo-dia/lampadas-economicas-transformam-80-da-energia-eletrica-consumida-em-luz-e-dissipam-os-20/",
+   "https://plataformaassaad.com.br/questao-110-caderno-azul-enem-2017-ppl/",
+   "https://projetoagathaedu.com.br/resolucao-questoes-enem/fisica/eletrodinamica/13-enem-2017-ppl-as-lampadas-economicas-transformam-80-da-energia-eletrica-consumida-em-luz-e-dissipam-os-20.php"
+  ]
  }
 }
