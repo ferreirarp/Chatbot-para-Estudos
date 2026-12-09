@@ -70,10 +70,10 @@ F = {
         fontes(112, "https://sistemas.eel.usp.br/docentes/arquivos/427823/LOT2007/gorduratrans.pdf")),
     "113": mc(
         "No **astrocitoma pilocítico** (um tumor cerebral), o gene **BRAF** se quebra e parte dele se **funde** ao gene **KIAA1549**, que fica em outra região do genoma. Uma sonda fluorescente mostra as duas cores separadas na célula normal e sobrepostas quando há a fusão.\n\nA pergunta: como se classifica essa alteração cromossômica?",
-        "O número de cromossomos não muda; muda a **estrutura**: um pedaço de material genético saiu do seu lugar e foi parar junto de outro gene, em outra posição. Isso é uma **translocação**, alteração **estrutural**. Resposta **E**.\n\n(No caso real, a fusão ocorre por um rearranjo no mesmo cromossomo 7; a questão trata como mudança de posição de um segmento, o que a classifica entre as alterações estruturais de translocação.)",
+        "O número de cromossomos não muda; muda a **estrutura**: um pedaço de material genético saiu do seu lugar e foi parar junto de outro gene, em outra posição. Isso é uma **translocação**, alteração **estrutural**. Resposta **E**.\n\n(Atenção: no caso real, a fusão BRAF-KIAA1549 surge de uma **duplicação em tandem** de um trecho do cromossomo 7, que junta os dois genes. O enunciado não traz essa informação: descreve um pedaço que se quebra e se une a outro gene em outra região, e o gabarito oficial classifica isso como translocação.)",
         {"A": "Deleção é a **perda** de um segmento; aqui o pedaço do BRAF não se perde, ele se une ao KIAA1549.",
          "B": "Euploidia é a alteração de conjuntos inteiros de cromossomos (como 3n); a quantidade de cromossomos não mudou.",
-         "C": "Duplicação seria a repetição de um segmento no mesmo lugar; o texto descreve um segmento que muda de lugar e se funde a outro gene.",
+         "C": "Duplicação é a repetição (cópia extra) de um segmento; o enunciado não fala em cópia, e sim num pedaço que se quebra e se funde a outro gene de outra região, por isso o gabarito é translocação. Curiosamente, o mecanismo real dessa fusão é uma duplicação em tandem no cromossomo 7: a alternativa só é descartada pela leitura do texto da questão.",
          "D": "Aneuploidia é ganho ou perda de cromossomos inteiros (como na síndrome de Down); aqui nenhum cromossomo foi a mais ou a menos."},
         "Mudou a **quantidade** de cromossomos ou a **posição** de um pedaço de DNA?",
         [rec("ass113", "correta", "Plataforma Assaad"), rec("ag113", "analise", "Projeto Agatha"),

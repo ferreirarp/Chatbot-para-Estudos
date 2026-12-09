@@ -1285,11 +1285,11 @@
  },
  "113": {
   "enunciado": "No **astrocitoma pilocítico** (um tumor cerebral), o gene **BRAF** se quebra e parte dele se **funde** ao gene **KIAA1549**, que fica em outra região do genoma. Uma sonda fluorescente mostra as duas cores separadas na célula normal e sobrepostas quando há a fusão.\n\nA pergunta: como se classifica essa alteração cromossômica?",
-  "correta": "O número de cromossomos não muda; muda a **estrutura**: um pedaço de material genético saiu do seu lugar e foi parar junto de outro gene, em outra posição. Isso é uma **translocação**, alteração **estrutural**. Resposta **E**.\n\n(No caso real, a fusão ocorre por um rearranjo no mesmo cromossomo 7; a questão trata como mudança de posição de um segmento, o que a classifica entre as alterações estruturais de translocação.)",
+  "correta": "O número de cromossomos não muda; muda a **estrutura**: um pedaço de material genético saiu do seu lugar e foi parar junto de outro gene, em outra posição. Isso é uma **translocação**, alteração **estrutural**. Resposta **E**.\n\n(Atenção: no caso real, a fusão BRAF-KIAA1549 surge de uma **duplicação em tandem** de um trecho do cromossomo 7, que junta os dois genes. O enunciado não traz essa informação: descreve um pedaço que se quebra e se une a outro gene em outra região, e o gabarito oficial classifica isso como translocação.)",
   "distratores": {
    "A": "Deleção é a **perda** de um segmento; aqui o pedaço do BRAF não se perde, ele se une ao KIAA1549.",
    "B": "Euploidia é a alteração de conjuntos inteiros de cromossomos (como 3n); a quantidade de cromossomos não mudou.",
-   "C": "Duplicação seria a repetição de um segmento no mesmo lugar; o texto descreve um segmento que muda de lugar e se funde a outro gene.",
+   "C": "Duplicação é a repetição (cópia extra) de um segmento; o enunciado não fala em cópia, e sim num pedaço que se quebra e se funde a outro gene de outra região, por isso o gabarito é translocação. Curiosamente, o mecanismo real dessa fusão é uma duplicação em tandem no cromossomo 7: a alternativa só é descartada pela leitura do texto da questão.",
    "D": "Aneuploidia é ganho ou perda de cromossomos inteiros (como na síndrome de Down); aqui nenhum cromossomo foi a mais ou a menos."
   },
   "dica": "Mudou a **quantidade** de cromossomos ou a **posição** de um pedaço de DNA?",
@@ -3642,7 +3642,7 @@
   "distratores": {
    "A": "B negativo é impossível (H = A/B tem de ser positiva para existir o logaritmo). Os expoentes 13 e 14,5 aparecem se o aluno usar pH = log H (sem o 1/H): −7 − log B entre 6 e 7,5 → log B entre −14,5 e −13; aqui ainda se trocou 10^(−x) por −10^x.",
    "B": "Não reproduzi esse intervalo por um erro comum; ele corresponderia a log B entre −1 e −6/7, como se a faixa de pH tivesse sido dividida por 7 em vez de deslocada em 7.",
-   "D": "Expoentes 13 e 14,5 com sinal trocado: o mesmo erro de usar pH = log H (sem inverter), mais a troca do sinal do expoente. Com B ≈ 10¹³, H seria 10⁻²⁰ e o pH, 20.",
+   "D": "Erro de sinal no log de A: escreveu log(1/A) = log(1/10⁻⁷) como −7 em vez de +7. Fica pH = log B − 7, e 6 ≤ log B − 7 < 7,5 → 13 ≤ log B < 14,5, exatamente o intervalo [10¹³, 10¹⁴·⁵) (conferido em Python). Teste: com B = 10¹³, H = A/B = 10⁻²⁰ e o pH seria 20, nada neutro.",
    "E": "Multiplica os limites de pH por 10⁷ no expoente, como se A tivesse de ser dividido no pH; com B tão grande, o pH seria enorme, nada perto de neutro."
   },
   "dica": "Troque H por A/B dentro do log e use log(B/A) = log B − log A.",
@@ -3726,9 +3726,9 @@
   "correta": "Volume de madeira = volume externo − volume interno (o \"oco\").\n\n- Externo: 20 × 20 × 8 = **3 200 cm³**.\n- Interno: cada dimensão perde 2 × 0,5 = 1 cm → 19 × 19 × 7 = **2 527 cm³**.\n\nMadeira: 3 200 − 2 527 = **673 cm³**. Resposta **C**. (Conferido em Python; também pela soma das placas: 2 × (20 × 20 × 0,5) + 2 × (20 × 7 × 0,5) + 2 × (19 × 7 × 0,5) = 400 + 140 + 133 = 673.)",
   "distratores": {
    "A": "654 não foi reproduzido por nenhum erro comum testado (descontar só uma espessura, esquecer a tampa ou o fundo, usar a área externa vezes a espessura). Fica cerca de 3% abaixo do correto.",
-   "B": "666 também não foi reproduzido por erro comum testado; é próximo do correto, mas nenhuma combinação natural das medidas leva a ele.",
-   "D": "681 não foi reproduzido; também está perto de 673 sem corresponder a um erro identificável.",
-   "E": "693 não foi reproduzido. Os quatro distratores ficam muito próximos do valor certo, o que exige conta exata; erros comuns (como usar 19 × 19 × 7,5 por esquecer a espessura da tampa, que dá 492,5, ou área externa × 0,5, que dá 720) não aparecem nas alternativas."
+   "B": "666 = 2 × (20 × 20 × 0,5) + 4 × (19 × 7 × 0,5) = 400 + 266: somando placas, encurtou as **quatro** paredes laterais para 19 cm; assim faltam as quatro quinas verticais (4 × 0,5 × 0,5 × 7 = 7 cm³) (conferido em Python).",
+   "D": "681 = 2 × (19 × 19 × 0,5) + 4 × (20 × 8 × 0,5) = 361 + 320: somando placas, usou as quatro paredes inteiras (20 × 8); elas se sobrepõem nas quinas, que são contadas duas vezes (4 × 0,5 × 0,5 × 8 = 8 cm³ a mais) (conferido em Python).",
+   "E": "693 não foi reproduzido exatamente por um erro comum testado. Erros como usar 19 × 19 × 7,5 (descontar a espessura só uma vez na altura, que dá 492,5) ou área externa × 0,5 (que dá 720) não aparecem nas alternativas."
   },
   "dica": "Calcule o volume de fora e o volume do espaço de dentro. A espessura tira 1 cm de cada dimensão (0,5 de cada lado).",
   "recursos": [],
@@ -3741,7 +3741,7 @@
    }
   ],
   "professor": {
-   "analise": "**Objetivo:** calcular o volume de um sólido oco.\n\n**O que facilita:** a ideia de \"de fora menos de dentro\".\n\n**O que dificulta:** descontar a espessura dos **dois lados** de cada dimensão, incluindo altura (tampa e fundo). Não consegui reproduzir a origem de nenhum distrator (A, B, D, E), todos próximos de 673. Não encontrei resolução publicada desta questão nesta sessão (a cota de buscas acabou); resolvi duas vezes por caminhos diferentes, pela diferença de volumes e pela soma das seis placas, ambos dando 673.\n\n**Dados do INEP:** H12 (resolver situação-problema que envolva medidas de grandezas); difícil (nota 834).",
+   "analise": "**Objetivo:** calcular o volume de um sólido oco.\n\n**O que facilita:** a ideia de \"de fora menos de dentro\".\n\n**O que dificulta:** descontar a espessura dos **dois lados** de cada dimensão, incluindo altura (tampa e fundo). Os distratores ficam todos perto de 673; B (666) e D (681) vêm de erros na soma das placas (quinas descontadas ou contadas duas vezes), conferidos em Python; A (654) e E (693) não tiveram origem reproduzida.Não encontrei resolução publicada desta questão nesta sessão (a cota de buscas acabou); resolvi duas vezes por caminhos diferentes, pela diferença de volumes e pela soma das seis placas, ambos dando 673.\n\n**Dados do INEP:** H12 (resolver situação-problema que envolva medidas de grandezas); difícil (nota 834).",
    "em_sala": "Leve uma caixa de madeira ou de papelão grosso, meça por fora e por dentro e calcule o volume de material.",
    "atualidades": "Na indústria moveleira, o cálculo do volume de madeira das peças é usado para estimar custo e peso do produto.",
    "recursos": []
@@ -4101,7 +4101,7 @@
    "A": "1 milheiro não basta: são 1 218 telhas. Mesmo com d = 10 (ignorando a inclinação), N = 1 050, ainda acima de 1 000; arredondar para baixo deixaria o telhado incompleto.",
    "C": "3 milheiros: vem de somar d = b + h = 14 m (2 058 telhas) em vez de usar Pitágoras (conferido).",
    "D": "6 milheiros corresponderiam a mais de 5 000 telhas (d acima de 21 m); não reproduzi esse valor por um erro comum.",
-   "E": "8 milheiros corresponderiam a mais de 7 000 telhas (d acima de 25 m); também não foi reproduzido por erro comum testado."
+   "E": "8 milheiros: vem de inverter a fórmula da inclinação (i = b × 100 ÷ h), o que dá h = 1 000 ÷ 40 = 25 m; então d² = 10² + 25² = 725 e N = 725 × 10,5 = 7 612,5 telhas, que exigem 8 milheiros (conferido em Python). Um telhado de 25 m de altura sobre 10 m de base seria absurdo."
   },
   "dica": "Ache h pela inclinação, use Pitágoras no triângulo BOC para achar o lado do quadrado, calcule N e arredonde **para cima** em milheiros.",
   "recursos": [],
@@ -4120,7 +4120,7 @@
    }
   ],
   "professor": {
-   "analise": "**Objetivo:** combinar porcentagem de inclinação, Pitágoras e arredondamento por excesso.\n\n**O que facilita:** os números dão valores inteiros (h = 4; d² = 116).\n\n**O que dificulta:** perceber que d = BC (lado do quadrado) e arredondar para cima. C foi reproduzido (somar b + h); D e E não. Não encontrei resolução publicada desta questão nesta sessão (a cota de buscas acabou); resolvi duas vezes por caminhos diferentes, pelo caminho h → d² → N e testando os limites (1 000 < 1 218 ≤ 2 000).\n\n**Dados do INEP:** H9 (utilizar conhecimentos geométricos de espaço e forma na seleção de argumentos propostos como solução de problemas do cotidiano); mediana (nota 770).",
+   "analise": "**Objetivo:** combinar porcentagem de inclinação, Pitágoras e arredondamento por excesso.\n\n**O que facilita:** os números dão valores inteiros (h = 4; d² = 116).\n\n**O que dificulta:** perceber que d = BC (lado do quadrado) e arredondar para cima. C (somar b + h) e E (inverter a fórmula da inclinação, h = 25 m) foram reproduzidos; D não.Não encontrei resolução publicada desta questão nesta sessão (a cota de buscas acabou); resolvi duas vezes por caminhos diferentes, pelo caminho h → d² → N e testando os limites (1 000 < 1 218 ≤ 2 000).\n\n**Dados do INEP:** H9 (utilizar conhecimentos geométricos de espaço e forma na seleção de argumentos propostos como solução de problemas do cotidiano); mediana (nota 770).",
    "em_sala": "Peça que os alunos meçam a inclinação de uma rampa ou telhado da escola (altura ÷ base × 100) e comparem com a recomendação de um fabricante de telhas.",
    "atualidades": "Fabricantes de telhas cerâmicas indicam inclinações mínimas (em geral entre 30% e 45%) para evitar infiltrações.",
    "recursos": []
