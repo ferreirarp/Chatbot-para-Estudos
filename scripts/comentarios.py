@@ -3,6 +3,7 @@
 
     python scripts/comentarios.py            # valida e gera os .js da interface
     python scripts/comentarios.py --pendentes 2025_regular_D2_CD7   # lista o que falta
+    python scripts/comentarios.py --regra10 2016_regular_D1_CD1     # lista os avisos da regra 10
 
 Fonte: data/enem/comentarios/<ano>_<prova>.json  ->  {"<numero>[-lingua]": ficha}
 Saída: data/enem/comentarios/<ano>_<prova>.js     (carregado sob demanda pela página)
@@ -132,6 +133,41 @@ def validar(nome: str, fichas: dict) -> list[str]:
     return erros
 
 
+def habilidades_da_prova(nome: str) -> dict:
+    """Chave da ficha -> código da habilidade ("H23"). ENEM: só a habilidade
+    informada pelo INEP (data/enem/oficial). Autorais: a da própria questão."""
+    if nome.startswith("proprio_"):
+        return {k: q["habilidade"] for k, q in questoes_da_prova(nome).items() if q.get("habilidade")}
+    arq = RAIZ / "data" / "enem" / "oficial" / f"{nome}.json"
+    if not arq.exists():
+        return {}
+    qs = json.loads(arq.read_text(encoding="utf-8")).get("questoes", {})
+    return {k: v["habilidade"] for k, v in qs.items() if v.get("habilidade")}
+
+
+def avisos_regra10(nome: str, fichas: dict) -> list[str]:
+    """Regra 10 (docs/comentarios_enem.md): a análise do professor deve citar a
+    habilidade da questão. Por enquanto é só AVISO (não bloqueia): as fichas
+    antigas estão sendo ajustadas. A checagem é mínima (o código aparece fora
+    do parágrafo "Dados do INEP"); se o argumento liga mesmo a habilidade à
+    resolução, só a leitura diz."""
+    habs = habilidades_da_prova(nome)
+    avisos = []
+    for chave, f in fichas.items():
+        hab = habs.get(chave)
+        if not hab:
+            continue  # sem habilidade informada: a regra não se aplica
+        analise = (f.get("professor") or {}).get("analise") or f.get("analise") or ""
+        # o parágrafo "**Dados do INEP:** habilidade H23 ..." só cita o código;
+        # a regra pede o argumento, então ele não conta
+        analise = "\n\n".join(p for p in analise.split("\n\n") if not p.lstrip().startswith("**Dados do INEP"))
+        # aceita "H23", "H 23" e "habilidade 23"
+        num = hab.lstrip("H")
+        if not re.search(rf"\bH\s?{num}\b|\bhabilidade\s+{num}\b", analise, re.IGNORECASE):
+            avisos.append(f"{nome} {chave}: a análise do professor não cita a habilidade {hab}")
+    return avisos
+
+
 def gerar_js(nome: str, fichas: dict, pasta: Path = PASTA) -> Path:
     por_id = {}
     for chave, f in fichas.items():
@@ -152,20 +188,35 @@ def gerar_js(nome: str, fichas: dict, pasta: Path = PASTA) -> Path:
 def main() -> None:
     ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     ap.add_argument("--pendentes", help="prova (ex.: 2025_regular_D2_CD7): lista as questões sem ficha")
+    ap.add_argument("--regra10", nargs="?", const="", metavar="PROVA",
+                    help="lista os avisos da regra 10 (todas as provas, ou só a indicada)")
     args = ap.parse_args()
     if args.pendentes:
         arq = next((p / f"{args.pendentes}.json" for p in (PASTA, PRIVADO / "comentarios") if (p / f"{args.pendentes}.json").exists()), PASTA / "_")
         feitas = json.loads(arq.read_text(encoding="utf-8")) if arq.exists() else {}
         print(" ".join(k for k in questoes_da_prova(args.pendentes) if k not in feitas))
         return
-    total, erros = 0, []
+    total, erros, avisos = 0, [], {}
     for arq in sorted([*PASTA.glob("*.json"), *(PRIVADO / "comentarios").glob("*.json")]):
         fichas = json.loads(arq.read_text(encoding="utf-8"))
+        if args.regra10 is not None:
+            if args.regra10 in ("", arq.stem):
+                for a in avisos_regra10(arq.stem, fichas):
+                    print("  aviso:", a)
+            continue
         erros += validar(arq.stem, fichas)
+        avisos[arq.stem] = len(avisos_regra10(arq.stem, fichas))
         gerar_js(arq.stem, fichas, arq.parent)
         total += len(fichas)
+    if args.regra10 is not None:
+        return
     for e in erros:
         print("  erro:", e)
+    if sum(avisos.values()):
+        # aviso não muda o código de saída (só erro muda)
+        print(f"regra 10 (aviso): {sum(avisos.values())} ficha(s) sem a habilidade do INEP na análise do professor:")
+        print("  " + ", ".join(f"{p} {n}" for p, n in avisos.items() if n))
+        print("  detalhe: python scripts/comentarios.py --regra10 [prova]")
     print(f"{total} fichas de comentário; {len(erros)} erro(s)")
     if erros:
         raise SystemExit(1)
