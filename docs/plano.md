@@ -14,6 +14,8 @@ Feito (03/12/2026): painel “Cabeçalho e formatação” na montagem da prova.
 - Formatação: fonte com ou sem serifa, tamanho 10/11/12/14, espaço entre linhas, margens (1; 1,5; 2,5 cm) e tamanho das imagens (75/100/125%).
 - Word: 2 colunas nas questões (cabeçalho, cartão e gabarito em 1 coluna, por seções contínuas), estilos padrão com fonte e tamanho, rodapé “Página X de Y”. Testado convertendo no LibreOffice; não testado no Microsoft Word.
 
+Feito (10/12/2026): modelo da escola (Prova Bimestral de Biologia) como formato padrão da prova, no Word e na página: folha A4 com as margens do modelo (0,5/0,52/1/0,75 cm), figura do cabeçalho enviada pela professora (guardada só no navegador, porque tem dados da escola e o repositório é público), título "TIPO DE AVALIAÇÃO – SÉRIE" e orientações editáveis (rótulo antes de ":" em negrito, __sublinhado__), corpo em Arial 9 com 2 colunas e linha divisória, "QUESTÃO n –" no começo do texto e alternativas "A)". Saíram do painel: escola, disciplina, professor(a), logotipo, campo Nota e margens.
+
 Feito (07/12/2026): botão “Baixar prova” (arquivo HTML com as imagens dentro, que não imprime sozinho; tem um botão “Imprimir ou salvar em PDF” no topo, que some na impressão). Imprimir e PDF, dentro do claude.ai, baixam esse mesmo arquivo.
 
 A fazer:
