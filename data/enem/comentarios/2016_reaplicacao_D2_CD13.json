@@ -1093,7 +1093,7 @@
   "distratores": {
    "A": "Heitor dos Prazeres pintou o samba carioca, ligado ao Rio de Janeiro, não ao Nordeste.",
    "B": "O amolador de facas é um ofício urbano comum a várias regiões; a peça não remete ao universo nordestino do baião.",
-   "C": "A Folia de Reis é festa católica presente em várias regiões (sobretudo Sudeste); a foto não remete especificamente ao Nordeste.",
+   "C": "A Folia de Reis é festa católica presente em várias regiões (sobretudo Sudeste); os cactos ao fundo da foto lembram o sertão, mas a festa em si não é uma manifestação própria do Nordeste, como é a figura do cangaceiro modelada no barro de Caruaru.",
    "E": "*O violeiro*, de Almeida Júnior, retrata o caipira do interior paulista."
   },
   "dica": "Qual dessas obras mostra uma figura típica do sertão nordestino?",
@@ -2442,8 +2442,8 @@
   "distratores": {
    "A": "1,0 m seria pouco mais de 3 pés; só as 3 jardas já passam de 2,7 m.",
    "C": "10,0 m é quase o triplo do valor certo; nenhuma conversão comum leva a ele.",
-   "D": "22,9 m corresponde a 75 pés (conferido), valor sem relação com as medidas dadas; é de ordem de grandeza muito maior que uma haste de 3 jardas.",
-   "E": "25,3 m também é cerca de 7 vezes o valor certo; não encontrei erro comum que o produza."
+   "D": "22,9 m vem de inverter as duas conversões: dividir as jardas por 3 (3 ÷ 3 = 1 pé) e multiplicar as polegadas por 12 (6 × 12 = 72 pés). Fica 1 + 2 + 72 = 75 pés ≈ 22,86 m (conferido).",
+   "E": "25,3 m vem de multiplicar as polegadas por 12 em vez de dividir: 9 + 2 + 6 × 12 = 83 pés ≈ 25,30 m (conferido). Uma polegada é menor que um pé, então 6 polegadas são só meio pé."
   },
   "dica": "Converta tudo para pés antes de passar para metros.",
   "recursos": [
@@ -2525,7 +2525,7 @@
   "enunciado": "O gráfico mostra os homicídios no Brasil de 2000 a 2009: 45 360; 47 943; 49 695; 51 043; 48 374; 47 578; 49 145; 47 707; 50 113; **51 434**.\n\nA pergunta: se o maior crescimento anual absoluto da série se repetisse de 2009 para 2010, quantos homicídios haveria em 2010?",
   "correta": "Variações anuais: +2 583 (2000→01), +1 752, +1 348, −2 669, −796, +1 567, −1 438, +2 406, +1 321. O **maior crescimento** é **+2 583** (2000→2001). Em 2010: 51 434 + 2 583 = **54 017**. Resposta **D**. (Conferido em Python.)",
   "distratores": {
-   "A": "48 839 é menor que o valor de 2009; um crescimento não pode diminuir o número. Não encontrei conta que o produza.",
+   "A": "48 839 é a **média** dos dez anos da série (488 392 ÷ 10 ≈ 48 839, conferido); a pergunta pede o valor de 2009 somado ao maior crescimento, e o resultado tem de ser maior que 51 434.",
    "B": "52 755 = 51 434 + 1 321: repetiu o último crescimento (2008→2009), não o maior (conferido).",
    "C": "53 840 = 51 434 + 2 406: usou o crescimento de 2007→2008, o segundo maior (conferido).",
    "E": "54 103 = 51 434 + 2 669: usou a maior variação em valor absoluto, que é uma **queda** (2003→2004), não um crescimento (conferido)."
@@ -2680,8 +2680,8 @@
   "distratores": {
    "A": "1,50 é só a razão entre as escalas (30 000 ÷ 20 000), sem multiplicar pela distância.",
    "B": "3,33 = 5 × 20 000 ÷ 30 000: inverteu a razão, achando que o mapa novo diminui as distâncias (conferido).",
-   "C": "3,50 não sai de nenhum erro comum; seria uma redução, e o novo mapa amplia.",
-   "D": "6,50 também não corresponde a uma conta comum; não confere com a razão 1,5."
+   "C": "3,50 = 5 − 1,5: subtraiu a razão entre as escalas da distância, em vez de multiplicar (conferido); além disso, daria uma redução, e o novo mapa amplia.",
+   "D": "6,50 = 5 + 1,5: somou a razão entre as escalas à distância, em vez de multiplicar por ela (conferido)."
   },
   "dica": "Ache primeiro a distância real em centímetros.",
   "recursos": [
@@ -3148,8 +3148,8 @@
   "correta": "Para retirar todo o óleo em no máximo 300 dias: 780 000 ÷ 300 = **2 600 m³/dia**. Resposta **B**.",
   "distratores": {
    "A": "1 625 = 780 000 ÷ 480: é o **número de dias** necessário no ritmo real (480 m³/dia), não uma taxa (conferido).",
-   "C": "3 508 não sai das contas com os dados; não encontrei erro comum que o produza.",
-   "D": "5 613 também não corresponde a nenhuma conta comum com 780 000, 300, 480, 87 ou 66 705.",
+   "C": "3 508 ≈ 780 000 × 300 ÷ 66 705: regra de três que liga os 66 705 m³ retirados aos 300 dias (conferido). O resultado seria um número de dias, não uma taxa em m³ por dia.",
+   "D": "5 613 ≈ 780 000 ÷ 139: usou como prazo os cerca de 139 dias que a retirada real durou (66 705 ÷ 480 ≈ 139), e não os 300 dias recomendados (conferido).",
    "E": "8 966 ≈ 780 000 ÷ 87: é a taxa média de **vazamento** nos 87 dias, não a de remoção (conferido)."
   },
   "dica": "Quanto óleo havia e em quantos dias, no máximo, ele deveria ser retirado?",
@@ -3198,10 +3198,10 @@
   "enunciado": "Uma faixa retangular (figura 1) cobre exatamente a lateral de um bumbo cilíndrico. Nela há dois segmentos: de **Z** (canto superior esquerdo) até **Y** (meio do lado direito) e de **X** (canto inferior esquerdo) até **Y**. As alternativas mostram o bumbo com a faixa colada.\n\nA pergunta: como fica o instrumento?",
   "correta": "Como a faixa cobre a lateral **sem sobra**, o comprimento dela é a circunferência do bumbo: ao colar, o lado esquerdo encosta no lado direito. Assim, **X, Y e Z ficam sobre a mesma linha vertical** (a emenda), com Y no meio da altura. Cada segmento dá **exatamente uma volta** em torno do cilindro, como uma hélice: um sobe de X até Y e o outro desce de Z até Y. É o que mostra a alternativa **A**.",
   "distratores": {
-   "B": "O desenho não mostra cada segmento dando exatamente uma volta completa entre a emenda e Y, como exige a faixa sem sobra.",
-   "C": "Os segmentos aparecem dando só parte da volta; com a faixa do tamanho exato da circunferência, cada um precisa dar uma volta inteira.",
+   "B": "À direita da emenda, B começa igual a A (as linhas saem de Z e de X com pouca inclinação). Mas, à esquerda, a linha que desce até Y parte do **alto** da borda, na altura de Z, e a que sobe até Y parte do **pé** da borda, na altura de X. Assim, quase toda a descida de Z e a subida de X ficariam no último quarto de volta. Um segmento reto da faixa vira uma hélice que sobe ou desce sempre no mesmo ritmo, então isso não acontece.",
+   "C": "Em C, nenhuma linha sai de Z: a linha que desce até Y vem do alto da borda esquerda, e a que sai de X sobe pela direita e some atrás do bumbo, sem voltar a aparecer chegando a Y. Na faixa, porém, há um segmento ligando Z a Y e outro ligando X a Y, cada um dando uma volta inteira.",
    "D": "Y aparece do lado oposto a X e Z, como se a faixa desse meia volta; mas o lado direito da faixa encosta no esquerdo, então Y fica sobre a mesma vertical de X e Z.",
-   "E": "Aparecem trechos a mais em relação aos dois segmentos da faixa; o desenho não corresponde a apenas duas hélices de uma volta."
+   "E": "Em E, a linha que sai de Z já chega à **metade da altura** na borda direita, ou seja, desce tudo o que devia descer em só um quarto de volta, e a de X sobe até esse mesmo ponto. À esquerda aparece outro par de linhas, do alto e do pé da borda até Y. O desenho forma dois \"bicos\" (>) na frente do bumbo, como se a figura da faixa se repetisse. Com uma faixa só, do tamanho da circunferência, há um único bico, em Y, e cada linha leva a volta inteira para ir de Z (ou de X) até Y."
   },
   "dica": "Se a faixa cobre a lateral sem sobra, onde o lado direito (com Y) vai encostar?",
   "recursos": [],
@@ -3232,8 +3232,8 @@
   "enunciado": "Gráfico (dados Ipsos): o percentual de brasileiros conectados à internet passou de **27% em 2007** para **48% em 2011**, numa reta. Suponha que a **mesma taxa de crescimento** do período continuou.\n\nA pergunta: qual era a estimativa para 2013?",
   "correta": "Crescimento em 4 anos: 48 − 27 = 21 pontos percentuais, ou seja, 21 ÷ 4 = **5,25 pontos por ano** (o gráfico é uma reta). De 2011 a 2013 são 2 anos: 48 + 2 × 5,25 = **58,5%**. Resposta **B**.",
   "distratores": {
-   "A": "56,40% não corresponde à taxa de 5,25 pontos por ano; não encontrei conta comum que o produza.",
-   "C": "60,60% também não sai do crescimento linear do gráfico.",
+   "A": "56,40% = 48 + 2 × 4,2: contou 5 anos de 2007 a 2011 (21 ÷ 5 = 4,2 pontos por ano), mas são 4 intervalos de um ano (conferido).",
+   "C": "60,60% = 48 + 3 × 4,2: junta dois erros de contagem, 5 anos no período do gráfico e 3 anos de 2011 a 2013 (conferido).",
    "D": "63,75% = 48 + 3 × 5,25: contou 3 anos de 2011 a 2013, em vez de 2 (conferido).",
    "E": "72,00% supõe um crescimento muito maior que o do período (seria 12 pontos por ano)."
   },
@@ -3337,7 +3337,7 @@
    "B": "140 sacos não sai das contas com π = 3; nenhum erro comum leva a esse valor.",
    "C": "200 é a área do **quadrado** (onde vão as pedras), não a da região com terra.",
    "D": "800 seria a área do quadrado se o 20 fosse tomado como raio (diagonal 40 m → 1 600/2 = 800, conferido); o 20 é o diâmetro.",
-   "E": "1 000 não corresponde a uma conta comum; é 10 vezes o valor certo."
+   "E": "1 000 = 3 × 20² − 200: usou o diâmetro (20 m) como raio na área do círculo (1 200 m²), mantendo o quadrado certo (conferido)."
   },
   "dica": "A diagonal do quadrado inscrito é igual ao diâmetro do círculo.",
   "recursos": [
@@ -3539,8 +3539,8 @@
   "correta": "A variância está em kg² (unidade ao quadrado). Para converter, divide-se pelo fator **ao quadrado**: 60² = 3 600. 9 216 ÷ 3 600 = **2,56** sacas²/ha². Resposta **D**.\n\nConferência pelo desvio padrão: √9 216 = 96 kg/ha = 96 ÷ 60 = 1,6 saca/ha; 1,6² = 2,56 ✓.",
   "distratores": {
    "A": "153,60 = 9 216 ÷ 60: dividiu pelo fator uma vez só, esquecendo que a unidade é ao quadrado (conferido).",
-   "B": "12,39 não corresponde a nenhuma conversão comum que eu tenha conseguido reproduzir.",
-   "C": "6,55 também não sai de uma conversão comum; não confere com 60 nem com 60².",
+   "B": "12,39 ≈ √(9 216 ÷ 60) = √153,6: dividiu por 60 uma vez só e ainda tirou a raiz quadrada, misturando variância e desvio padrão (conferido).",
+   "C": "6,55 ≈ 2,56²: elevou ao quadrado a variância já convertida, como se fosse preciso \"pôr ao quadrado\" mais uma vez (conferido: 2,56² = 6,5536).",
    "E": "1,60 é o **desvio padrão** em sacas/ha (96 ÷ 60), não a variância (conferido)."
   },
   "dica": "Se a unidade é kg², o fator de conversão também vai ao quadrado.",
@@ -3782,7 +3782,7 @@
   "enunciado": "A pirâmide de Quéops, considerada regular, tem base quadrada de lado **214 m** e arestas laterais de **204 m**.\n\nA pergunta: qual é a altura aproximada?",
   "correta": "A altura h, a metade da diagonal da base e a aresta lateral formam um triângulo retângulo. Metade da diagonal: 214√2 ÷ 2 ≈ 151,3 m. Então h² = 204² − 151,3² ≈ 18 718 → **h ≈ 136,8 m**. Resposta **B**. (Conferido em Python.)",
   "distratores": {
-   "A": "97,0 m não sai de nenhum triângulo comum com esses dados.",
+   "A": "97,0 = 204 − 107: subtraiu a metade do lado da aresta lateral, em vez de usar o teorema de Pitágoras (conferido).",
    "C": "173,7 m = √(204² − 107²): usou a **metade do lado** (107) no lugar da metade da diagonal; isso dá a altura da face, não a da pirâmide (conferido).",
    "D": "189,3 m não corresponde a nenhuma conta comum com 204 e 214.",
    "E": "240,0 m é maior que a aresta lateral (204 m), o que é impossível: a altura é um cateto e a aresta, a hipotenusa."
@@ -3981,7 +3981,7 @@
   "correta": "R é o único campeão se terminar com mais pontos que S:\n\n- R vence (3 pontos) e S **não vence** (empata ou perde): 0,8 × (0,2 + 0,4) = 0,8 × 0,6 = 0,48;\n- R empata (1 ponto) e S **perde**: 0,15 × 0,4 = 0,06.\n\nTotal: 0,48 + 0,06 = **0,54 = 54%**. Resposta **D**. (Conferido em Python.)",
   "distratores": {
    "A": "32% = 0,8 × 0,4: multiplicou a vitória de R pela **vitória** de S, caso em que os dois empatam no total (conferido).",
-   "B": "38% não corresponde a nenhuma combinação comum dos casos.",
+   "B": "38% = 0,8 × 0,4 + 0,15 × 0,4: considerou só os casos em que S **perde** e esqueceu o caso em que R vence e S empata (0,8 × 0,2 = 0,16), que também dá o título só a R (conferido: 0,54 − 0,16 = 0,38).",
    "C": "48% conta só o caso em que R vence e S não vence; esquece o caso de R empatar e S perder (conferido).",
    "E": "57% = 0,48 + 0,15 × 0,6: incluiu o caso em que R e S empatam suas partidas, o que deixa os dois com 69 pontos, ou seja, campeões juntos (conferido)."
   },

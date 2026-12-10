@@ -96,7 +96,7 @@ F = {
         "Mestre Vitalino, ceramista de Caruaru (PE), modelava em barro figuras do sertão nordestino, como **Lampião a cavalo**, com chapéu de couro de cangaceiro. É a obra que traz os elementos regionais nordestinos do baião. Resposta **D**.",
         {"A": "Heitor dos Prazeres pintou o samba carioca, ligado ao Rio de Janeiro, não ao Nordeste.",
          "B": "O amolador de facas é um ofício urbano comum a várias regiões; a peça não remete ao universo nordestino do baião.",
-         "C": "A Folia de Reis é festa católica presente em várias regiões (sobretudo Sudeste); a foto não remete especificamente ao Nordeste.",
+         "C": "A Folia de Reis é festa católica presente em várias regiões (sobretudo Sudeste); os cactos ao fundo da foto lembram o sertão, mas a festa em si não é uma manifestação própria do Nordeste, como é a figura do cangaceiro modelada no barro de Caruaru.",
          "E": "*O violeiro*, de Almeida Júnior, retrata o caipira do interior paulista."},
         "Qual dessas obras mostra uma figura típica do sertão nordestino?",
         [cl(ART, PA, "Inclusão, diversidade e multiculturalidade nas produções artísticas", "Arte popular nordestina: Mestre Vitalino"),
