@@ -37,6 +37,24 @@ A revisão das 1023 primeiras fichas achou erros só nos textos dos **distratore
    ou cortado): não corrija os dados da prova; faça a ficha pelo PDF/imagem e relate o ID
    no relatório final.
 
+## Regra nova (10/12/2026): habilidade do INEP ligada à explicação
+
+10. **Argumento da habilidade.** Quando o banco trouxer a habilidade do INEP da questão
+    (`ver.py` mostra "H<n>"; o texto de cada habilidade e da competência está em
+    `data/enem/matriz_referencia.json`, por área), o feedback precisa ter **pelo menos um
+    argumento que ligue essa habilidade à explicação**: dizer qual passo da resolução
+    exercita o que a habilidade descreve, com as palavras da questão.
+    - Exemplo (MT, H21 "resolver situação-problema cuja modelagem envolva conhecimentos
+      algébricos"): "A H21 pede modelar uma situação com álgebra; aqui o passo decisivo é
+      transformar 'o dobro do que sobrou' na equação 2(x − 30) = x."
+    - **Onde:** obrigatório na `analise` do professor. No texto do estudante (resolução da
+      letra certa ou `dica`), uma frase simples, sem o código, quando couber.
+    - Não basta citar o código ("H21") nem copiar o texto da habilidade: o argumento tem
+      de apontar o que, nesta questão, corresponde à habilidade.
+    - **Sem habilidade do INEP** (ex.: 2016 3ª aplicação, questões sem microdados): a regra
+      não se aplica. Não atribua ao INEP uma habilidade que ele não informou (regra 4).
+    - Vale para as fichas novas e para a revisão das fichas já feitas.
+
 ## Passo a passo de um lote (10 questões)
 
 ```bash

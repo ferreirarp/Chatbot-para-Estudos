@@ -1,0 +1,2 @@
+# Situação: sessão front
+
