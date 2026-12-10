@@ -203,7 +203,33 @@ D1 CD1 e D2 CD7; 370 questões, 370 fichas). Página versão 64.
 - **Pendente (antigo, 2017-2019):** o campo `fonte` das questões aponta para
   `enem/provas_e_gabaritos/<nome>.pdf`, que não existe nesses anos.
 - Links de 2017 (versão 65): as ~170 fichas ganharam resolução publicada (todas com página própria da questão; 129 buscas). PPL D2 Q146: a página do Descomplica pode marcar "Opção C" (gabarito D); ficou só nos recursos do professor. Divergências só em resumo de busca, não usadas: Assaad PPL D1 Q31 e Q81; PPL D2 Q164; Agatha regular D2 Q135.
-- Próximo: 2016 (em andamento).
+
+Feito (10/12/2026): **2016** (regular D1 CD1 e D2 CD7, azul; 3ª aplicação
+PPL D1 CD9 branco e D2 CD13 cinza; 370 questões, 370 fichas). Página versão 67.
+- **Ordem antiga dos dias:** 1º dia CH (1-45) + CN (46-90); 2º dia LC
+  (91-135, língua em 91-95) + MT. `area_da_questao`/`questao_de_lingua`
+  seguem o ano; `ler_gabarito` aceita língua em 91-95; perfil de página
+  "2016" (só até 2016). Os anos seguintes não mudaram (perfis e leitura dos
+  24 gabaritos conferidos).
+- Três aplicações em 2016: regular (nov.), 2ª aplicação (dez., escolas
+  ocupadas; arquivos `P2_*`) e 3ª aplicação (PPL). Importadas a regular e a
+  3ª, como "reaplicacao". A 2ª aplicação ficou de fora (pendente, se quiser).
+- 55 correções pontuais em `edicoes.json` (2 revisores, todas as questões).
+- Microdados: regular 185/185, escala das 4 áreas reproduzida; descartadas
+  da nota (não anuladas): D1 Q25, D2 Q113 e Q129. A 3ª aplicação não está
+  nos microdados (sem dificuldade/habilidade do INEP). O ITENS_PROVA usa a
+  ordem de 2017+; o importador converte para o número do caderno.
+- Fichas: 4 subagentes + revisão (interrompida pelo limite de uso e
+  retomada): 2º dia em Python (≈28 origens de distratores achadas, Q140,
+  Q120 e Q111 corrigidas); 1º dia por amostra (≈10 correções).
+- **Pendente:** ~122 fichas sem link de resolução específica (cota de
+  buscas): regular D1 38, regular D2 10, 3ª aplicação D1 30 e D2 44. Todas
+  resolvidas por dois caminhos. Completar numa próxima rodada.
+- Defeitos recorrentes vistos de novo: íons com índice e carga fora de
+  ordem ("CO ²⁻₃"); circunflexo de ângulo vira seta (U+20D7); título da área
+  seguinte entra na última alternativa (Q45, Q95-inglês); linhas com índice
+  ou √ viram figura cortada.
+- Próximo: links de 2016; depois 2015.
 
 ## 5. Manutenção e pendências técnicas
 - **Botões da página:** testar de ponta a ponta. Abrir a página publicada
