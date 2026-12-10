@@ -90,7 +90,7 @@ F = {
         recsp(119),
         fontes(119)),
     "120": mc(
-        "Poema *Esses chopes dourados*, de Joaquim Wanderley: quando a geração do pai batia na do eu lírico, \"a minha achava que era normal\"; quando a geração do eu lírico batia na seguinte, \"ainda não sabia que estava errado\", mas a nova geração já sabia e cresceu odiando a de cima. Hoje \"todas as gerações já sabem de tudo / e é péssimo / ter pertencido à geração do meio / tendo errado quando apanhou [...] e errado quando bateu [...] / e sabendo que apesar de amaldiçoados / éramos todos inocentes\".\n\nA pergunta: em que se sintetiza a angústia do eu lírico?",
+        "Poema *Esses chopes dourados*, de J. Wanderley: quando a geração do pai batia na do eu lírico, \"a minha achava que era normal\"; quando a geração do eu lírico batia na seguinte, \"ainda não sabia que estava errado\", mas a nova geração já sabia e cresceu odiando a de cima. Hoje \"todas as gerações já sabem de tudo / e é péssimo / ter pertencido à geração do meio / tendo errado quando apanhou [...] e errado quando bateu [...] / e sabendo que apesar de amaldiçoados / éramos todos inocentes\".\n\nA pergunta: em que se sintetiza a angústia do eu lírico?",
         "A geração do meio aceitou apanhar e depois bateu porque isso era visto como **normal**, \"educação\". Só depois soube que era errado. A angústia vem de perceber esses erros que eram aceitos por todos: é a **consciência das imperfeições aceitas na construção do senso comum**. Resposta **B**.",
         {"A": "O poema não diz que as convicções eram passageiras; diz que eram erradas, e que só se soube disso depois.",
          "C": "A revolta é da geração seguinte (\"cresceu odiando\"); a angústia é do eu lírico, da geração do meio.",

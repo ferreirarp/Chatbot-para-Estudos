@@ -80,10 +80,10 @@ F = {
         fontes("94i")),
     "95-ingles": mc(
         "Texto da BBC sobre a palavra **BOGOF**, usada como substantivo (*There are some great bogofs on at the supermarket*) ou adjetivo (*bogof offers*). É um **acrônimo** (palavra formada pelas iniciais de uma expressão) e, falado em voz alta, soa engraçado para o nativo porque lembra o insulto *Bog off!* (\"vá embora\"). O BOGOF é a estratégia de marketing de supermercado mais conhecida: chegou dos EUA na recessão dos anos 1970 e voltou à moda nos anos 1990; o consumidor se atrai pela ideia de ganhar algo de graça.\n\nA pergunta: para que se usa a expressão bogof?",
-        "BOGOF vem de *Buy One, Get One Free* (compre um, leve outro grátis). O texto diz que é a estratégia de marketing de supermercado mais conhecida e que atrai os consumidores pela ideia de *get something for nothing*. Ela serve para **anunciar mercadorias em promoção**. Resposta **A**.",
+        "BOGOF vem de *Buy One, Get One Free* (compre um, leve outro grátis); o texto não traz essa expansão, mas ela ajuda a entender a sigla. O texto diz que é a estratégia de marketing de supermercado mais conhecida e que atrai os consumidores pela ideia de *get something for nothing*. Ela serve para **anunciar mercadorias em promoção**. Resposta **A**.",
         {"B": "*Bog off!* (vá embora) é só a palavra com som parecido, que torna o acrônimo engraçado; não é o uso de *bogof*.",
          "C": "O que é \"um pouco antiquado\" é o insulto *Bog off*, não os produtos.",
-         "D": "A recessão dos anos 1970 é só o momento em que a estratégia chegou ao Reino Unido.",
+         "D": "A recessão dos anos 1970 é só o momento em que a estratégia foi importada dos EUA (*first imported from the USA*); não é o uso da palavra.",
          "E": "Falar \"em voz alta\" aparece para explicar a pronúncia do acrônimo."},
         "Os exemplos do primeiro parágrafo (*great bogofs at the supermarket*, *bogof offers*) mostram onde e como a palavra é usada.",
         recs("95i"),

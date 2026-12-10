@@ -439,11 +439,11 @@
  },
  "95-ingles": {
   "enunciado": "Texto da BBC sobre a palavra **BOGOF**, usada como substantivo (*There are some great bogofs on at the supermarket*) ou adjetivo (*bogof offers*). É um **acrônimo** (palavra formada pelas iniciais de uma expressão) e, falado em voz alta, soa engraçado para o nativo porque lembra o insulto *Bog off!* (\"vá embora\"). O BOGOF é a estratégia de marketing de supermercado mais conhecida: chegou dos EUA na recessão dos anos 1970 e voltou à moda nos anos 1990; o consumidor se atrai pela ideia de ganhar algo de graça.\n\nA pergunta: para que se usa a expressão bogof?",
-  "correta": "BOGOF vem de *Buy One, Get One Free* (compre um, leve outro grátis). O texto diz que é a estratégia de marketing de supermercado mais conhecida e que atrai os consumidores pela ideia de *get something for nothing*. Ela serve para **anunciar mercadorias em promoção**. Resposta **A**.",
+  "correta": "BOGOF vem de *Buy One, Get One Free* (compre um, leve outro grátis); o texto não traz essa expansão, mas ela ajuda a entender a sigla. O texto diz que é a estratégia de marketing de supermercado mais conhecida e que atrai os consumidores pela ideia de *get something for nothing*. Ela serve para **anunciar mercadorias em promoção**. Resposta **A**.",
   "distratores": {
    "B": "*Bog off!* (vá embora) é só a palavra com som parecido, que torna o acrônimo engraçado; não é o uso de *bogof*.",
    "C": "O que é \"um pouco antiquado\" é o insulto *Bog off*, não os produtos.",
-   "D": "A recessão dos anos 1970 é só o momento em que a estratégia chegou ao Reino Unido.",
+   "D": "A recessão dos anos 1970 é só o momento em que a estratégia foi importada dos EUA (*first imported from the USA*); não é o uso da palavra.",
    "E": "Falar \"em voz alta\" aparece para explicar a pronúncia do acrônimo."
   },
   "dica": "Os exemplos do primeiro parágrafo (*great bogofs at the supermarket*, *bogof offers*) mostram onde e como a palavra é usada.",
@@ -1885,7 +1885,7 @@
   ]
  },
  "120": {
-  "enunciado": "Poema *Esses chopes dourados*, de Joaquim Wanderley: quando a geração do pai batia na do eu lírico, \"a minha achava que era normal\"; quando a geração do eu lírico batia na seguinte, \"ainda não sabia que estava errado\", mas a nova geração já sabia e cresceu odiando a de cima. Hoje \"todas as gerações já sabem de tudo / e é péssimo / ter pertencido à geração do meio / tendo errado quando apanhou [...] e errado quando bateu [...] / e sabendo que apesar de amaldiçoados / éramos todos inocentes\".\n\nA pergunta: em que se sintetiza a angústia do eu lírico?",
+  "enunciado": "Poema *Esses chopes dourados*, de J. Wanderley: quando a geração do pai batia na do eu lírico, \"a minha achava que era normal\"; quando a geração do eu lírico batia na seguinte, \"ainda não sabia que estava errado\", mas a nova geração já sabia e cresceu odiando a de cima. Hoje \"todas as gerações já sabem de tudo / e é péssimo / ter pertencido à geração do meio / tendo errado quando apanhou [...] e errado quando bateu [...] / e sabendo que apesar de amaldiçoados / éramos todos inocentes\".\n\nA pergunta: em que se sintetiza a angústia do eu lírico?",
   "correta": "A geração do meio aceitou apanhar e depois bateu porque isso era visto como **normal**, \"educação\". Só depois soube que era errado. A angústia vem de perceber esses erros que eram aceitos por todos: é a **consciência das imperfeições aceitas na construção do senso comum**. Resposta **B**.",
   "distratores": {
    "A": "O poema não diz que as convicções eram passageiras; diz que eram erradas, e que só se soube disso depois.",
@@ -3012,9 +3012,9 @@
   "correta": "O **desvio padrão** mede o quanto os valores se afastam da média: quanto menor, mais regular.\n- Mais regular: menor desvio → **III** (4,08).\n- Menos regular: maior desvio → **II** (8,49).\n\nResposta **C** (II e III).",
   "distratores": {
    "A": "I e III são os dois **mais** regulares (menores desvios).",
-   "B": "I e IV não são extremos em nenhuma medida do quadro.",
-   "D": "II e IV são os dois **menos** regulares.",
-   "E": "III e IV não correspondem a menor e maior desvio (o maior é o de II)."
+   "B": "I e IV não são o mais e o menos regular: seus desvios (4,90 e 7,87) não são o menor nem o maior.",
+   "D": "II e IV são os dois **menos** regulares (e também os de menor e maior **mediana**, 65 e 77).",
+   "E": "III e IV têm a menor e a maior **média** (70 e 73): escolhe pela média, que não mede regularidade. O maior desvio é o de II."
   },
   "dica": "Regularidade se mede pela dispersão, e a dispersão do quadro é o desvio padrão.",
   "recursos": [
@@ -3184,7 +3184,7 @@
   "distratores": {
    "A": "7,5 × 14,5 = 108,75 m². Fica perto do que se obtém usando só o triângulo maior (112,5 m², que dá x ≈ 7,7), esquecendo o triângulo pequeno.",
    "C": "9,3 × 16,3 ≈ 151,6 m²; não achamos erro natural que leve a essa área.",
-   "D": "10 × 17 = 170 m². Fica perto de calcular o triângulo pequeno sem dividir por 2 (112,5 + 63 = 175,5 m², que dá x ≈ 10,2).",
+   "D": "10 e 17 dão um retângulo com o mesmo **perímetro** do terreno B (15 + 15 + 3 + 21 = 54 m = 2 · (10 + 17)), e não com a mesma área: 10 × 17 = 170 m².",
    "E": "13,5 × 20,5 ≈ 276,8 m², muito acima da área do terreno B (que cabe num quadrado de 15 × 15 = 225 m² mais um triângulo de 31,5 m²)."
   },
   "dica": "Divida a Figura B em dois triângulos retângulos pela diagonal. Depois resolva x(x + 7) = área.",
@@ -3296,9 +3296,9 @@
   "enunciado": "A Lei 8.213/91 obriga empresas com mais de 1 000 empregados a ter **5%** dos cargos com pessoas reabilitadas ou com deficiência. A empresa tem **1 200** funcionários, **10** deles com esse perfil, e vai contratar **apenas** pessoas desse perfil.\n\nA pergunta: qual o número mínimo de contratações?",
   "correta": "Cada contratação aumenta também o total de funcionários. Com x contratados:\n(10 + x) ≥ 0,05 · (1 200 + x)\n10 + x ≥ 60 + 0,05x\n0,95x ≥ 50\nx ≥ 52,6 → **x = 53**.\n\nConferência: com 53, são 63 de 1 253 = 5,03% (com 52, seriam 62 de 1 252 = 4,95%). Resposta **E**.",
   "distratores": {
-   "A": "74 dá 84 de 1 274 ≈ 6,6%: muito acima do mínimo. Não achamos erro natural que leve exatamente a 74.",
+   "A": "74 vem de **somar** os 10 que já existem em vez de descontá-los: x − 10 ≥ 0,05 · (1 200 + x) → 0,95x ≥ 70 → x ≥ 73,7 → 74.",
    "B": "70 soma os 10 que já existem aos 60 (5% de 1 200), em vez de descontá-los.",
-   "C": "64 dá 74 de 1 264 ≈ 5,9%, acima do mínimo; corresponde a arredondar 5% de 1 270 (63,5), conta que não faz parte do raciocínio correto.",
+   "C": "64 esquece os 10 que já existem, mas lembra que o total cresce: x ≥ 0,05 · (1 200 + x) → 0,95x ≥ 60 → x ≥ 63,2 → 64.",
    "D": "60 é 5% de 1 200: esquece os 10 que já existem e que o total cresce com as contratações."
   },
   "dica": "Monte a desigualdade com o total **depois** das contratações: (10 + x)/(1 200 + x) ≥ 5%.",
@@ -3469,7 +3469,7 @@
   "distratores": {
    "A": "46 171 é o número certo sem o zero das unidades de milhar (a haste M vazia foi ignorada).",
    "B": "147 016 é a leitura das argolas da esquerda para a direita, sem olhar os adesivos.",
-   "C": "171 064 não corresponde a nenhuma leitura direta das hastes; parece misturar as ordens.",
+   "C": "171 064 é o número certo (460 171) escrito ao contrário, da unidade para a centena de milhar.",
    "E": "610 741 é a leitura das argolas da direita para a esquerda, também sem olhar os adesivos."
   },
   "dica": "Escreva um quadro com CM, DM, M, C, D, U e preencha com o número de argolas de cada adesivo.",
@@ -3696,8 +3696,8 @@
   "correta": "Multiplique as probabilidades ao longo de cada caminho e some os caminhos.\n- **Caminho de cima:** 1/2 (subir) · 1/2 (não ir para III) · 1/3 (escolher IV entre I, V e IV) = **1/12**.\n- **Caminho de baixo:** 1/2 (descer) · 1/2 (não ir para II) · 1/2 (não ir para III) = **1/8**.\n- Total: 1/12 + 1/8 = 2/24 + 3/24 = **5/24**.\n\nResposta **C**.",
   "distratores": {
    "A": "1/96 = 1/12 · 1/8: **multiplica** os dois caminhos em vez de somar (eles são alternativas, não etapas).",
-   "B": "1/64 não corresponde a nenhuma combinação natural dos caminhos do mapa; seria (1/2)⁶, como se houvesse seis escolhas de 1/2 em sequência.",
-   "D": "1/4 não sai de um erro de cálculo que conseguimos identificar; é maior que cada caminho e menor que a soma correta (≈ 0,21 < 0,25).",
+   "B": "1/64 = 1/8 · 1/8: junta os dois erros de A e D (usa 1/2 no nó de três saídas e **multiplica** os caminhos em vez de somar).",
+   "D": "1/4 = 1/8 + 1/8: trata o nó de cima como se tivesse só duas saídas (1/2 em vez de 1/3), e o caminho de cima passa a valer 1/8.",
    "E": "5/12 = 1/6 + 1/4: esquece a primeira escolha na entrada (1/2) nos dois caminhos."
   },
   "dica": "Siga cada caminho possível até IV multiplicando as chances de cada escolha; depois some os caminhos.",
@@ -4094,9 +4094,9 @@
   "enunciado": "Um posto aplicou vacinas contra febre amarela: 21, 22, 25, 31 e 21 em cinco meses. Começou com **228** vacinas. No início do 6º mês, deve comprar o suficiente para que o estoque fique igual a **12 vezes a média mensal** dos cinco meses.\n\nA pergunta: quantas vacinas devem ser compradas?",
   "correta": "1. Média: (21 + 22 + 25 + 31 + 21) ÷ 5 = 120 ÷ 5 = **24**.\n2. Estoque desejado: 12 · 24 = **288**.\n3. Estoque atual: 228 − 120 = **108**.\n4. Compra: 288 − 108 = **180**.\n\nResposta **B**.",
   "distratores": {
-   "A": "156 não sai de nenhum erro natural que identificamos; com essa compra o estoque seria 264, abaixo de 288.",
-   "C": "192 também não corresponde a um erro claro; deixaria o estoque em 300, acima da meta.",
-   "D": "264 = 288 − 24: desconta só a média de um mês, em vez do estoque que sobrou.",
+   "A": "156 = 12 · 22 − 108: usa a **mediana** (22, com os dados ordenados: 21, 21, 22, 25, 31) no lugar da média.",
+   "C": "192 = 12 · 25 − 108: toma como \"mediana\" o valor do meio da lista **sem ordenar** (25, do 3º mês) no lugar da média.",
+   "D": "264 = 12 · 22: usa a mediana (22) no lugar da média e ainda esquece de descontar as 108 vacinas que restam.",
    "E": "288 é o estoque desejado; esquece as 108 vacinas que ainda restam."
   },
   "dica": "Calcule o estoque que sobrou (228 menos o que foi usado) e quanto falta para chegar a 12 × média.",
@@ -4151,7 +4151,7 @@
   "enunciado": "Uma liga metálica sai do forno a **3 000 °C** e perde **1% da temperatura a cada 30 min**. Use log 3 = 0,477 e log 11 = 1,041.\n\nA pergunta: em quantas horas, aproximadamente, a liga chega a **30 °C**?",
   "correta": "A cada 30 min a temperatura é multiplicada por 0,99. Depois de n intervalos: T = 3 000 · 0,99ⁿ.\n1. 30 = 3 000 · 0,99ⁿ → 0,99ⁿ = 0,01 = 10⁻².\n2. log 0,99 = log 99 − 2 = (log 9 + log 11) − 2 = (2 · 0,477 + 1,041) − 2 = 1,995 − 2 = **−0,005**.\n3. n · (−0,005) = −2 → n = **400 intervalos** de 30 min.\n4. Em horas: 400 ÷ 2 = **200 h**.\n\nResposta **D**.\n\nObservação: com logaritmos mais precisos o tempo seria ≈ 229 h; com as aproximações dadas pela prova, 200 h, e a alternativa mais próxima é D de qualquer modo.",
   "distratores": {
-   "A": "Não achamos erro natural que leve a 22 h.",
+   "A": "22 h vem de usar 0,9 (queda de 10%) em vez de 0,99: log 0,9 = 2 · 0,477 − 1 = −0,046; n = 2 ÷ 0,046 ≈ 43,5 intervalos ≈ 21,7 h.",
    "B": "50 h vem de pensar numa queda **fixa** de 30 °C a cada 30 min (1% de 3 000): (3 000 − 30) ÷ 30 = 99 intervalos ≈ 50 h. Mas o 1% é da temperatura atual, que diminui.",
    "C": "100 vem do mesmo raciocínio da queda fixa, sem converter os 99 intervalos em horas.",
    "E": "400 é o número de **intervalos de 30 min**; faltou dividir por 2."

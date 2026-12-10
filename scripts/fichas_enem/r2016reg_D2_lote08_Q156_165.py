@@ -67,9 +67,9 @@ F = {
     "159": mc(
         "Um posto aplicou vacinas contra febre amarela: 21, 22, 25, 31 e 21 em cinco meses. Começou com **228** vacinas. No início do 6º mês, deve comprar o suficiente para que o estoque fique igual a **12 vezes a média mensal** dos cinco meses.\n\nA pergunta: quantas vacinas devem ser compradas?",
         "1. Média: (21 + 22 + 25 + 31 + 21) ÷ 5 = 120 ÷ 5 = **24**.\n2. Estoque desejado: 12 · 24 = **288**.\n3. Estoque atual: 228 − 120 = **108**.\n4. Compra: 288 − 108 = **180**.\n\nResposta **B**.",
-        {"A": "156 não sai de nenhum erro natural que identificamos; com essa compra o estoque seria 264, abaixo de 288.",
-         "C": "192 também não corresponde a um erro claro; deixaria o estoque em 300, acima da meta.",
-         "D": "264 = 288 − 24: desconta só a média de um mês, em vez do estoque que sobrou.",
+        {"A": "156 = 12 · 22 − 108: usa a **mediana** (22, com os dados ordenados: 21, 21, 22, 25, 31) no lugar da média.",
+         "C": "192 = 12 · 25 − 108: toma como \"mediana\" o valor do meio da lista **sem ordenar** (25, do 3º mês) no lugar da média.",
+         "D": "264 = 12 · 22: usa a mediana (22) no lugar da média e ainda esquece de descontar as 108 vacinas que restam.",
          "E": "288 é o estoque desejado; esquece as 108 vacinas que ainda restam."},
         "Calcule o estoque que sobrou (228 menos o que foi usado) e quanto falta para chegar a 12 × média.",
         recs(159),
@@ -84,7 +84,7 @@ F = {
     "160": mc(
         "Uma liga metálica sai do forno a **3 000 °C** e perde **1% da temperatura a cada 30 min**. Use log 3 = 0,477 e log 11 = 1,041.\n\nA pergunta: em quantas horas, aproximadamente, a liga chega a **30 °C**?",
         "A cada 30 min a temperatura é multiplicada por 0,99. Depois de n intervalos: T = 3 000 · 0,99ⁿ.\n1. 30 = 3 000 · 0,99ⁿ → 0,99ⁿ = 0,01 = 10⁻².\n2. log 0,99 = log 99 − 2 = (log 9 + log 11) − 2 = (2 · 0,477 + 1,041) − 2 = 1,995 − 2 = **−0,005**.\n3. n · (−0,005) = −2 → n = **400 intervalos** de 30 min.\n4. Em horas: 400 ÷ 2 = **200 h**.\n\nResposta **D**.\n\nObservação: com logaritmos mais precisos o tempo seria ≈ 229 h; com as aproximações dadas pela prova, 200 h, e a alternativa mais próxima é D de qualquer modo.",
-        {"A": "Não achamos erro natural que leve a 22 h.",
+        {"A": "22 h vem de usar 0,9 (queda de 10%) em vez de 0,99: log 0,9 = 2 · 0,477 − 1 = −0,046; n = 2 ÷ 0,046 ≈ 43,5 intervalos ≈ 21,7 h.",
          "B": "50 h vem de pensar numa queda **fixa** de 30 °C a cada 30 min (1% de 3 000): (3 000 − 30) ÷ 30 = 99 intervalos ≈ 50 h. Mas o 1% é da temperatura atual, que diminui.",
          "C": "100 vem do mesmo raciocínio da queda fixa, sem converter os 99 intervalos em horas.",
          "E": "400 é o número de **intervalos de 30 min**; faltou dividir por 2."},
