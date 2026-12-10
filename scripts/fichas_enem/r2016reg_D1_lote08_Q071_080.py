@@ -127,7 +127,7 @@ F = {
         {"A": "50 g = 150 × 5 ÷ 15: inverte a razão entre as velocidades.",
          "B": "Não identificamos erro comum que dê 250 g; usar o trecho de 1 s a 8 s como velocidade final daria cerca de 375 g, não 250.",
          "D": "450 g = 150 × 15 ÷ 5 é a massa **total** do conjunto; falta subtrair os 150 g do carrinho 1.",
-         "E": "Não identificamos erro comum que dê 600 g; usar conservação da energia cinética (que não vale em choque inelástico) daria 1 200 g."},
+         "E": "600 g é um erro de sinal no último passo: em 2 250 = 750 + 5m₂, passar o 750 para o outro lado somando (5m₂ = 2 250 + 750 = 3 000) dá m₂ = 600 g."},
         "Calcule as duas velocidades com os dados da tabela (antes: carrinho 1 entre 0 e 1 s; depois: os dois juntos entre 8 e 11 s).",
         recs(77),
         [cl(FIS, "O movimento, o equilíbrio e a descoberta de leis físicas", "Lei da conservação da quantidade de movimento (momento linear) e teorema do impulso", "Colisão perfeitamente inelástica no trilho de ar"),

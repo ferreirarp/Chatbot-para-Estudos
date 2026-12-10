@@ -59,8 +59,8 @@ F = {
         "movimento. A leitura da foto depende da sequência; por isso é bom conferir C e E antes.",
         "Use massinha e barbante para encenar a mitose e peça aos alunos que fotografem cada fase.",
         "A microscopia confocal e de fluorescência permite filmar a divisão celular em tempo real.",
-        nota="Algumas leituras da imagem confundem D com a condensação (prófase); a ficha segue o gabarito oficial "
-             "(migração), coerente com a sequência das fotos C (alinhamento) e E (DNA nos polos)."),
+        nota="**Conferido na imagem:** em D o DNA aparece em dois blocos que se afastam do centro, entre a faixa "
+             "única de C e os dois polos de E; isso é coerente com o gabarito oficial (A, migração)."),
     "78": ficha(
         78, "período das ondas de um tsunami",
         "O tsunami de 2004 no Oceano Índico tinha ondas com **comprimento de onda de cerca de 200 km**, muito maior "
@@ -70,7 +70,7 @@ F = {
         "200 000 m / 200 m/s = 1 000 s ≈ **17 min**. Resposta **C**.",
         {"A": "1 min aparece se dividir 200 (km) por 200 (m/s) sem converter unidades e chamar o resultado \"1\" de minuto.",
          "B": "3,6 min não sai de nenhuma conta simples que conferimos (3,6 lembra o fator de conversão km/h-m/s).",
-         "D": "60 min seria um período de 3 600 s, mais que o triplo do correto; não achamos erro simples que leve a ele.",
+         "D": "60 min sai da mesma divisão sem converter unidades da alternativa A (200 ÷ 200 = 1), lida como 1 hora.",
          "E": "216 min (= 3,6 x 60) não sai de nenhuma conta simples conferida; usar d em km (v ≈ 6,3 m/s) daria "
               "cerca de 527 min."},
         "Converta tudo para metros, calcule v e depois use T = λ / v.",

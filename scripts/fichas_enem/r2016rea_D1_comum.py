@@ -160,6 +160,9 @@ def ficha(n, desc, enun, correta, dist, dica, classif, objetivo, facilita, dific
     est, prof, fontes = links(n, desc)
     recursos = [rec(k, "correta", "Projeto Agatha" if k.startswith("ag") else "Plataforma Assaad") for k in est]
     recursos += list(extra_est)
+    if not recursos:
+        # Sem resolução publicada nem apoio extra: a lista do estudante não fica vazia; entra a prova em PDF
+        recursos.append(rec(PROVA_PDF, "enunciado"))
     analise = (f"**Objetivo:** {objetivo}\n\n**O que facilita:** {facilita}\n\n**O que dificulta:** {dificulta}")
     if not est:
         analise += "\n\n" + SEM_RES.strip()

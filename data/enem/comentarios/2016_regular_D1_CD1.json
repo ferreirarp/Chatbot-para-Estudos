@@ -1295,7 +1295,7 @@
    }
   ],
   "professor": {
-   "analise": "**Objetivo:** reconhecer a ética da responsabilidade de Hans Jonas.\n\n**O que facilita:** a ideia de ameaça à própria existência humana.\n\n**O que dificulta:** o vocabulário (\"práxis\", \"sobremedida\").\n\n**Atenção:** esta questão **não foi anulada** (o gabarito oficial é B), mas foi **descartada do cálculo da nota** pelo INEP; o motivo está registrado abaixo, nos dados do INEP. Por isso não há nível de dificuldade nem nota equivalente para ela.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H20 de Ciências Humanas (Selecionar argumentos favoráveis ou contrários às modificações impostas pelas novas tecnologias à vida social e ao mundo do trabalho); questão descartada do cálculo da nota pelo INEP (não anulada), com o motivo registrado nos dados do INEP: \"Não permitiu a convergência do algoritmo de estimação da TRI\".",
+   "analise": "**Objetivo:** reconhecer a ética da responsabilidade de Hans Jonas.\n\n**O que facilita:** a ideia de ameaça à própria existência humana.\n\n**O que dificulta:** o vocabulário (\"práxis\", \"sobremedida\").\n\n**Atenção:** esta questão **não foi anulada** (o gabarito oficial é B), mas foi **descartada do cálculo da nota** pelo INEP; o motivo está registrado abaixo, nos dados do INEP. Os dados do INEP não trazem nível de dificuldade nem nota equivalente para ela.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H20 de Ciências Humanas (Selecionar argumentos favoráveis ou contrários às modificações impostas pelas novas tecnologias à vida social e ao mundo do trabalho); questão descartada do cálculo da nota pelo INEP (não anulada), com o motivo registrado nos dados do INEP: \"Não permitiu a convergência do algoritmo de estimação da TRI\".",
    "em_sala": "Relacione o texto ao conceito de desenvolvimento sustentável (Relatório Brundtland, 1987): atender às necessidades do presente sem comprometer as gerações futuras.",
    "atualidades": "Debates sobre inteligência artificial e edição genética retomam a pergunta de Jonas: quem responde pelos riscos de uma técnica para as próximas gerações?",
    "recursos": [
@@ -1923,7 +1923,7 @@
   ]
  },
  "38": {
-  "enunciado": "Anúncio da revista *O Cruzeiro* (década de 1960): um carro **Simca Chambord** estacionado diante de um palácio moderno de Brasília (colunas do Palácio da Alvorada), com duas mulheres elegantes. Texto: \"Novo toque de elegância na moderna paisagem brasileira\".\n\nA pergunta: o anúncio refere-se a transformações dos anos 1950-60, mas omite outras que afetaram parte da população. Qual?",
+  "enunciado": "Anúncio da revista *O Cruzeiro* (década de 1960): um carro **Simca Chambord** estacionado diante das colunas de um palácio moderno de Brasília, com duas mulheres elegantes. Texto: \"Novo toque de elegância na moderna paisagem brasileira\".\n\nA pergunta: o anúncio refere-se a transformações dos anos 1950-60, mas omite outras que afetaram parte da população. Qual?",
   "correta": "O anúncio mostra o Brasil moderno de JK: **indústria automobilística** e **Brasília**. Ele omite que esse crescimento concentrou indústrias e renda no **Sudeste** (sobretudo São Paulo), aumentando a distância em relação a Norte e Nordeste e estimulando a migração. Resposta **D**: **intensificação da desigualdade regional**.",
   "distratores": {
    "A": "O anúncio exalta o moderno, não o colonial; e isso não é uma transformação omitida.",
@@ -2378,7 +2378,7 @@
   "correta": "**1) Potência teórica por unidade:** a cada segundo caem 690 m³ = 690 000 kg de água por 118,4 m. P = (m/t)·g·h = 690 000 × 10 × 118,4 = 816 960 000 W = **816,96 MW**.\n\n**2) Potência instalada por unidade:** 14 000 MW ÷ 20 = **700 MW**.\n\n**3) Não aproveitada:** 816,96 − 700 = **116,96 MW**. Resposta **C**.",
   "distratores": {
    "A": "Zero significaria que a usina aproveita 100% da energia, o que não acontece; e a conta dá 116,96 MW.",
-   "B": "Conferimos as trocas de unidade mais comuns e nenhuma dá 1,18 MW; o valor é cerca de 100 vezes menor que o resultado correto (116,96 ÷ 1,18 ≈ 99), mas não identificamos que erro o produziria.",
+   "B": "1,18 MW ≈ 1 000 × 10 × 118,4 = 1 184 000 W: é ρ·g·h sem multiplicar pela vazão de 690 m³/s, ou seja, a potência de só 1 m³ de água por segundo.",
    "D": "816,96 MW é a potência **teórica** de cada unidade; falta subtrair os 700 MW instalados.",
    "E": "13 183,04 = 14 000 − 816,96: subtrai a potência teórica de **uma** unidade da potência instalada **total** da usina, misturando escalas."
   },
@@ -2557,8 +2557,8 @@
   "correta": "**Lei de Hess:** monte a reação pedida somando as reações dadas.\n\n1) Precisamos de **3 C₂H₂** nos reagentes: multiplique I por 3 → ΔH = 3 × (−310) = −930 kcal.\n\n2) Precisamos de **C₆H₆** nos produtos: **inverta** II → ΔH = +780 kcal.\n\n3) Somando, CO₂, H₂O e O₂ se cancelam: 3 C₂H₂ → C₆H₆, ΔH = −930 + 780 = **−150 kcal**. Resposta **B**.",
   "distratores": {
    "A": "−1 090 = −310 + (−780): soma as duas combustões sem multiplicar I por 3 e sem inverter II.",
-   "C": "Não achamos erro comum que dê −50; o valor tem o sinal certo, mas não sai de nenhuma combinação simples de −310 e −780 que conferimos.",
-   "D": "Conferimos: trocar o sinal do resultado daria +150, não +157; não identificamos a origem exata de +157. O sinal positivo, de qualquer forma, indicaria reação endotérmica, o que não é o caso.",
+   "C": "−50 = −150 ÷ 3: é o ΔH por mol de **acetileno** (entram 3 mols de C₂H₂), mas a pergunta pede o ΔH para formar 1 mol de benzeno.",
+   "D": "+157 ≈ (−310 + 780) ÷ 3 = +156,7: soma I com II invertida sem multiplicar I por 3 (o erro da E) e ainda divide por 3. O sinal positivo indicaria reação endotérmica, o que não é o caso.",
    "E": "+470 = −310 + 780: inverte II corretamente, mas esquece de multiplicar I por 3."
   },
   "dica": "Quantas moléculas de acetileno formam um benzeno? Então quantas vezes a reação I deve ser usada?",
@@ -4078,7 +4078,7 @@
    "A": "50 g = 150 × 5 ÷ 15: inverte a razão entre as velocidades.",
    "B": "Não identificamos erro comum que dê 250 g; usar o trecho de 1 s a 8 s como velocidade final daria cerca de 375 g, não 250.",
    "D": "450 g = 150 × 15 ÷ 5 é a massa **total** do conjunto; falta subtrair os 150 g do carrinho 1.",
-   "E": "Não identificamos erro comum que dê 600 g; usar conservação da energia cinética (que não vale em choque inelástico) daria 1 200 g."
+   "E": "600 g é um erro de sinal no último passo: em 2 250 = 750 + 5m₂, passar o 750 para o outro lado somando (5m₂ = 2 250 + 750 = 3 000) dá m₂ = 600 g."
   },
   "dica": "Calcule as duas velocidades com os dados da tabela (antes: carrinho 1 entre 0 e 1 s; depois: os dois juntos entre 8 e 11 s).",
   "recursos": [
@@ -4379,7 +4379,7 @@
   "enunciado": "Associação de polias atribuída a Arquimedes: uma polia fixa e várias **móveis**. Ele teria movido sozinho um navio na areia. Dados: massa do navio **3 000 kg**, coeficiente de atrito estático **0,8**, força de Arquimedes **400 N** (horizontal), fios e polias ideais, g = 10 m/s², praia horizontal. A figura mostra o arranjo em que **cada polia móvel dobra a força** transmitida.\n\nA pergunta: qual o número mínimo de polias móveis?",
   "correta": "**1) Força para vencer o atrito estático:** F_at = μ·m·g = 0,8 × 3 000 × 10 = **24 000 N**.\n\n**2) Cada polia móvel dobra a força:** com n polias, a força no navio é 400 × 2ⁿ.\n\n- n = 5: 400 × 32 = 12 800 N (não basta);\n- n = 6: 400 × 64 = **25 600 N** (basta).\n\nMínimo: **6 polias móveis**. Resposta **B**.",
   "distratores": {
-   "A": "Com 3 polias: 400 × 8 = 3 200 N, muito abaixo dos 24 000 N.",
+   "A": "3 sai de esquecer o g: 0,8 × 3 000 = 2 400, e 400 × 2³ = 3 200 já passaria disso. Com g, o atrito é 24 000 N, e 3 polias dão só 3 200 N.",
    "C": "7 sai de usar o **peso** do navio (30 000 N) no lugar da força de atrito: 400 × 2ⁿ ≥ 30 000 exige n = 7.",
    "D": "Com 8 polias a força seria 102 400 N: funciona, mas não é o mínimo; não identificamos erro comum que leve exatamente a 8.",
    "E": "Com 10 polias também funciona, mas não é o mínimo; não identificamos erro comum que leve a 10."

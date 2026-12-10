@@ -144,7 +144,7 @@ F = {
         recsp(37),
         fontes(37)),
     "38": mc(
-        "Anúncio da revista *O Cruzeiro* (década de 1960): um carro **Simca Chambord** estacionado diante de um palácio moderno de Brasília (colunas do Palácio da Alvorada), com duas mulheres elegantes. Texto: \"Novo toque de elegância na moderna paisagem brasileira\".\n\nA pergunta: o anúncio refere-se a transformações dos anos 1950-60, mas omite outras que afetaram parte da população. Qual?",
+        "Anúncio da revista *O Cruzeiro* (década de 1960): um carro **Simca Chambord** estacionado diante das colunas de um palácio moderno de Brasília, com duas mulheres elegantes. Texto: \"Novo toque de elegância na moderna paisagem brasileira\".\n\nA pergunta: o anúncio refere-se a transformações dos anos 1950-60, mas omite outras que afetaram parte da população. Qual?",
         "O anúncio mostra o Brasil moderno de JK: **indústria automobilística** e **Brasília**. Ele omite que esse crescimento concentrou indústrias e renda no **Sudeste** (sobretudo São Paulo), aumentando a distância em relação a Norte e Nordeste e estimulando a migração. Resposta **D**: **intensificação da desigualdade regional**.",
         {"A": "O anúncio exalta o moderno, não o colonial; e isso não é uma transformação omitida.",
          "B": "A influência estrangeira **aumentou**: as montadoras eram estrangeiras (a Simca era francesa).",

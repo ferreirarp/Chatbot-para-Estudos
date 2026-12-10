@@ -29,7 +29,7 @@ F = {
     "82": mc(
         "Associação de polias atribuída a Arquimedes: uma polia fixa e várias **móveis**. Ele teria movido sozinho um navio na areia. Dados: massa do navio **3 000 kg**, coeficiente de atrito estático **0,8**, força de Arquimedes **400 N** (horizontal), fios e polias ideais, g = 10 m/s², praia horizontal. A figura mostra o arranjo em que **cada polia móvel dobra a força** transmitida.\n\nA pergunta: qual o número mínimo de polias móveis?",
         "**1) Força para vencer o atrito estático:** F_at = μ·m·g = 0,8 × 3 000 × 10 = **24 000 N**.\n\n**2) Cada polia móvel dobra a força:** com n polias, a força no navio é 400 × 2ⁿ.\n\n- n = 5: 400 × 32 = 12 800 N (não basta);\n- n = 6: 400 × 64 = **25 600 N** (basta).\n\nMínimo: **6 polias móveis**. Resposta **B**.",
-        {"A": "Com 3 polias: 400 × 8 = 3 200 N, muito abaixo dos 24 000 N.",
+        {"A": "3 sai de esquecer o g: 0,8 × 3 000 = 2 400, e 400 × 2³ = 3 200 já passaria disso. Com g, o atrito é 24 000 N, e 3 polias dão só 3 200 N.",
          "C": "7 sai de usar o **peso** do navio (30 000 N) no lugar da força de atrito: 400 × 2ⁿ ≥ 30 000 exige n = 7.",
          "D": "Com 8 polias a força seria 102 400 N: funciona, mas não é o mínimo; não identificamos erro comum que leve exatamente a 8.",
          "E": "Com 10 polias também funciona, mas não é o mínimo; não identificamos erro comum que leve a 10."},

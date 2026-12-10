@@ -101,7 +101,7 @@ F = {
         recs(25),
         [cl(FIL, FC, "Ética e moral", "Hans Jonas: princípio responsabilidade e gerações futuras"),
          cl(SOC, SC, "Ciência, tecnologia e sociedade", "Riscos da técnica moderna")],
-        "**Objetivo:** reconhecer a ética da responsabilidade de Hans Jonas.\n\n**O que facilita:** a ideia de ameaça à própria existência humana.\n\n**O que dificulta:** o vocabulário (\"práxis\", \"sobremedida\").\n\n**Atenção:** esta questão **não foi anulada** (o gabarito oficial é B), mas foi **descartada do cálculo da nota** pelo INEP; o motivo está registrado abaixo, nos dados do INEP. Por isso não há nível de dificuldade nem nota equivalente para ela."
+        "**Objetivo:** reconhecer a ética da responsabilidade de Hans Jonas.\n\n**O que facilita:** a ideia de ameaça à própria existência humana.\n\n**O que dificulta:** o vocabulário (\"práxis\", \"sobremedida\").\n\n**Atenção:** esta questão **não foi anulada** (o gabarito oficial é B), mas foi **descartada do cálculo da nota** pelo INEP; o motivo está registrado abaixo, nos dados do INEP. Os dados do INEP não trazem nível de dificuldade nem nota equivalente para ela."
         + nota(25) + inep(25),
         "Relacione o texto ao conceito de desenvolvimento sustentável (Relatório Brundtland, 1987): atender às necessidades do presente sem comprometer as gerações futuras.",
         "Debates sobre inteligência artificial e edição genética retomam a pergunta de Jonas: quem responde pelos riscos de uma técnica para as próximas gerações?",
