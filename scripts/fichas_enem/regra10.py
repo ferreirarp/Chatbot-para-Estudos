@@ -16,6 +16,7 @@ Formato do complemento (chave = chave da ficha, ex. "91" ou "1-ingles"):
   {"91": {"argumento": "A H7 pede ...; aqui ...",       # obrigatório; cita o código Hn
           "estudante": "Frase simples, sem o código.",  # opcional; vai para o fim da dica
           "trocar": [["texto antigo", "texto novo"]]}}  # opcional; correções exatas na analise
+  Uma entrada só com "trocar" (sem "argumento") corrige texto de ficha que já cumpre a regra.
 """
 import json
 import re
@@ -78,6 +79,21 @@ def tem_argumento(analise, codigo):
     return False
 
 
+_NIVEIS = [("para não zerar", "para não zerar"), ("facílima", "facílima"), ("dificílima", "dificílima"),
+           ("impossível", "impossível"), ("fácil", "fácil"), ("mediana", "mediana"), ("mediano", "mediana"),
+           ("difícil", "difícil")]
+
+
+def nivel_escrito(analise):
+    """Nível de dificuldade escrito no parágrafo "Dados do INEP" (None se não houver)."""
+    for p in analise.split("\n\n"):
+        if p.lstrip().startswith("**Dados do INEP"):
+            t = re.sub(r"\([^()]*\)", " ", p.lower())  # ignora o texto da habilidade entre parênteses
+            achados = [(t.find(w), n) for w, n in _NIVEIS if re.search(rf"\b{w}\b", t)]
+            return min(achados)[1] if achados else None
+    return None
+
+
 def checar(provas=None):
     B = _banco()
     total = {"ok": 0, "sem_codigo": 0, "sem_argumento": 0, "sem_habilidade": 0}
@@ -87,6 +103,7 @@ def checar(provas=None):
             continue
         F = json.loads(arq.read_text(encoding="utf-8"))
         falhas = {"sem_codigo": [], "sem_argumento": []}
+        niveis = []  # o nível do banco é relativo (gerar_banco.py) e muda quando entra prova nova
         sem_h = 0
         for k, f in F.items():
             q = B.get(id_da_ficha(prova, k))
@@ -95,6 +112,10 @@ def checar(provas=None):
                 sem_h += 1
                 continue
             a = (f.get("professor") or {}).get("analise", "")
+            nb = ((q.get("dificuldade") or {}).get("nivel") or "").lower()
+            ne = nivel_escrito(a)
+            if nb and ne and ne != nb:
+                niveis.append(f"{k}({ne}→{nb})")
             if not tem_codigo(a, cod):
                 falhas["sem_codigo"].append(k)
             elif not tem_argumento(a, cod):
@@ -109,6 +130,8 @@ def checar(provas=None):
         for t, ks in falhas.items():
             if ks:
                 print(f"   {t}: {', '.join(ks)}")
+        if niveis:
+            print(f"   nível no 'Dados do INEP' diferente do banco ({len(niveis)}): {', '.join(niveis)}")
     print("TOTAL:", total)
     return total["sem_codigo"] + total["sem_argumento"]
 
@@ -130,9 +153,9 @@ def aplicar_em(prova, fichas):
         for antigo, novo in p.get("trocar", []):
             if antigo in a:
                 a = a.replace(antigo, novo, 1)
-        arg = p["argumento"].strip()
-        cod = re.search(r"\bH\d+\b", arg).group(0)  # o argumento cita o código
-        if arg not in a:
+        arg = (p.get("argumento") or "").strip()  # sem argumento: entrada só com "trocar"
+        if arg and arg not in a:
+            cod = re.search(r"\bH\d+\b", arg).group(0)  # o argumento cita o código
             ps = a.split("\n\n")
             for j, t in enumerate(ps):
                 for v in VAZIAS:  # tira a frase-modelo sem argumento
