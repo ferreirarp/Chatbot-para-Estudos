@@ -76,12 +76,25 @@ ASSAAD = {
     "155": "25370", "157": "25377", "158": "25382", "160": "25390", "161": "25415", "162": "25418",
     "163": "25424", "168": "25457", "172": "25474", "173": "25477", "176": "25492", "178": "25500",
     "179": "25503",
+    # Acrescentados na busca de 13/12/2026 (fichas que estavam sem resolução publicada); cada URL
+    # apareceu num resultado de busca com título "Questão N, caderno branco/cinza (13) do ENEM PPL 2016".
+    "92-ingles": "25066", "93-ingles": "25068", "94-ingles": "25070", "92-espanhol": "25080",
+    "94-espanhol": "25085", "97": "25132", "98": "25135", "102": "25148", "104": "25154", "105": "25156",
+    "106": "25160", "112": "25227", "113": "25230", "114": "25233", "115": "25235", "117": "25241",
+    "118": "25244", "120": "25251", "121": "25099", "122": "25101", "123": "25103", "124": "25105",
+    "125": "25107", "127": "25111", "129": "25115", "131": "25138", "132": "25158", "133": "25164",
+    "134": "25167", "135": "25171",
+    "144": "25203", "156": "25373", "159": "25385", "164": "25430", "165": "25434", "166": "25447",
+    "167": "25451", "169": "25461", "170": "25467", "171": "25471", "174": "25484", "175": "25487",
+    "177": "25496", "180": "25507",
 }
 PAG = "https://projetoagathaedu.com.br/resolucao-questoes-enem/"
 AGATHA = {
     "111": PAG + "artes/folclore-e-a-danca/09-enem-2016-3-aplicacao-baiao-e-um-ritmo-popular-da-regiao-nordeste-do-brasil-derivado-de-um-tipo-de-lundu-denominado.php",
     "116": PAG + "historia/contemporanea-2/12-enem-ppl-2016-a-pintura-napoleao-cruzando-os-alpes-do-artista-frances-jacques-louis-david.php",
     "141": PAG + "fisica/notacao-cientifica/06-enem-2016-a-volemia-v-de-um-individuo-e-a-quantidade-total-de-sangue-em-seu-sistema-circulatorio-coracao.php",
+    "134": PAG + "artes/teatro/09-enem-2016-3-aplicacao-a-tecnica-de-jogos-teatrais-propoe-uma-aprendizagem-nao-verbal-em-que-o-aluno-reune-os.php",
+    "165": PAG + "fisica/cinematica-3/08-enem-2016-ppl-observou-se-que-todas-as-formigas-de-um-formigueiro-trabalham-de-maneira-ordeira-e-organizada.php",
 }
 ESTRAT = {"141": "https://vestibulares.estrategia.com/public/questoes/volemia-V-individuo-e1411abd3a1c/"}
 
