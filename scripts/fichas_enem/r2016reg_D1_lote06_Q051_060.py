@@ -1,8 +1,7 @@
 #!/usr/bin/env python3
 """ENEM 2016, aplicação regular, 1º dia (caderno 1, azul): fichas das questões 51 a 60 (Ciências da Natureza).
 
-Resoluções publicadas registradas em r2016reg_D1_comum.py. Q51, Q53, Q56 e Q60 ficaram sem resolução
-específica nas buscas: resolvidas por dois caminhos (regra 8). Contas da Q54, Q58 e Q59 conferidas em Python
+Resoluções publicadas registradas em r2016reg_D1_comum.py. Q51, Q53, Q56 e Q60, que antes ficaram sem resolução específica, ganharam link na 2ª rodada de buscas (registrado no comum). Contas da Q54, Q58 e Q59 conferidas em Python
 (frações exatas na Q59).
 """
 from base import cl, mc, salvar

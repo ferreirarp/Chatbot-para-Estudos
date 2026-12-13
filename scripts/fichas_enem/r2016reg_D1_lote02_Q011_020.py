@@ -2,7 +2,7 @@
 """ENEM 2016, aplicação regular, 1º dia (caderno 1, azul): fichas das questões 11 a 20 (Ciências Humanas).
 
 As resoluções publicadas estão registradas em r2016reg_D1_comum.py (endereços copiados das buscas).
-Q15 e Q16 ficaram sem resolução específica nas buscas: resolvidas por dois caminhos (regra 8).
+Q15 e Q16, que antes ficaram sem resolução específica, ganharam link na 2ª rodada de buscas (registrado no comum).
 """
 from base import cl, mc, salvar
 from r2016reg_D1_comum import FIL, GEO, HIS, SOC, PROVA, fontes, inep, nota, recs, recsp

@@ -2,8 +2,7 @@
 """ENEM 2016, aplicação regular, 1º dia (caderno 1, azul): fichas das questões 41 a 50
 (41-45 Ciências Humanas; 46-50 Ciências da Natureza).
 
-Resoluções publicadas registradas em r2016reg_D1_comum.py. Q43, Q44, Q45 e Q46 ficaram sem resolução
-específica nas buscas: resolvidas por dois caminhos (regra 8). Contas da Q47 e da Q50 conferidas em Python.
+Resoluções publicadas registradas em r2016reg_D1_comum.py. Q43, Q44, Q45 e Q46, que antes ficaram sem resolução específica, ganharam link na 2ª rodada de buscas (registrado no comum). Contas da Q47 e da Q50 conferidas em Python.
 """
 from base import cl, mc, salvar
 from r2016reg_D1_comum import BIO, FIS, GEO, HIS, QUI, SOC, PROVA, fontes, inep, nota, recs, recsp

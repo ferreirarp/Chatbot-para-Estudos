@@ -1,8 +1,7 @@
 #!/usr/bin/env python3
 """ENEM 2016, aplicação regular, 1º dia (caderno 1, azul): fichas das questões 71 a 80 (Ciências da Natureza).
 
-Resoluções publicadas registradas em r2016reg_D1_comum.py. Q71, Q73, Q75, Q76 e Q80 ficaram sem resolução
-específica nas buscas: resolvidas por dois caminhos (regra 8). Conta da Q77 conferida em Python.
+Resoluções publicadas registradas em r2016reg_D1_comum.py. Q71, Q73, Q75, Q76 e Q80, que antes ficaram sem resolução específica, ganharam link na 2ª rodada de buscas (registrado no comum). Conta da Q77 conferida em Python.
 Q74 e Q79 foram escritas a partir das figuras (circuito e esquema dos mecanismos).
 """
 from base import cl, mc, salvar

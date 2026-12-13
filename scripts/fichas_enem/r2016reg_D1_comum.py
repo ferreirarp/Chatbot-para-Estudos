@@ -206,3 +206,85 @@ pz(70, "DNA de mamute e carbono-14",
    "https://profez.com.br/questoes-enem/2016/biologia/pesquisadores-recuperaram-dna-de-ossos-de-mamute-mammuthus-primigenius-encontrados-na-siberia-que-tiveram-sua")
 pz(79, "probióticos e vacinas",
    "https://profez.com.br/questoes-enem/2016/biologia/varios-metodos-sao-empregados-para-prevencao-de-infeccoes-por-microrganismos-dois-desses-metodos-utilizam-microrganismos")
+
+# ---- resoluções achadas na 2ª rodada de buscas (WebSearch, dez. 2026): questões que antes ficaram sem link ----
+# Cada endereço foi copiado de um resultado de busca cujo título/trecho traz o enunciado da questão.
+for _n, _s in {
+    15: "hoje-a-industria-cultural-assumiu-a-heranca-civilizatoria-da-democracia-de-pioneiros-e-empresarios/",
+    16: "dentro-das-atuais-redes-produtivas-o-referido-bloco-apresenta-composicao-estrategica/",
+    21: "pois-quem-seria-tao-inutil-ou-indolente-a-ponto-de-nao-desejar/",
+    22: "a-memoria-recuperada-pela-autora-apresenta-a-relacao-entre/",
+    24: "a-democracia-deliberativa-afirma-que-as-partes-do-conflito-politico-devem-deliberar-entre-si-e-por/",
+    27: "em-1935-o-governo-brasileiro-comecou-a-negar-vistos-a-judeus/",
+    29: "o-conceito-de-funcao-social-da-cidade-incorpora-a-organizacao-do-espaco-fisico/",
+    30: "o-bioma-cerrado-foi-considerado-recentemente-um-dos-25-hotspots-de-biodiversidade-do-mundo/",
+    32: "a-sociologia-ainda-nao-ultrapassou-a-era-das-construcoes-e-das-sinteses-filosoficas/",
+    33: "o-regime-do-apartheid-adotado-de-1948-a-1994-na-africa-do-sul/",
+    34: "a-linhagem-dos-primeiros-criticos-ambientais-brasileiros-nao-praticou-o-elogio-laudatorio-da-beleza/",
+    36: "conforme-a-analise-do-documento-cartografico-a-area-de-concentracao-das-usinas-de-dessalinizacao/",
+    38: "no-anuncio-ha-referencias-a-algumas-das-transformacoes/",
+    39: "pesca-industrial-provoca-destruicao-na-africa/",
+    40: "a-mundializacao-introduz-o-aumento-da-produtividade-do-trabalho/",
+    43: "uma-scena-franco-brazileira-franco/",
+    44: "participei-de-uma-entrevista-com-o-musico-renato-teixeira-certa-hora-alguem-pediu/",
+    45: "o-numero-de-filhos-por-casal-diminui-rapidamente-para-a-maioria-do-economistas/",
+    46: "em-sua-formulacao-o-spray-de-pimenta-contem-porcentagens-variadas-de-oleorresina/",
+    51: "em-meados-de-2003-mais-de-20-pessoas-morreram-no-brasil-apos-terem-ingerido/",
+    53: "o-esquema-representa-de-maneira-simplificada-o-processo-de-producao-de-etanol/",
+    56: "as-proteinas-de-uma-celula-eucariotica-possuem-peptideos-sinais/",
+    60: "o-carvao-ativado-e-um-material-que-possui-elevado-teor-de-carbono-sendo-muito-utilizado-para-a-remo/",
+    62: "ao-percorrer-o-trajeto-de-uma-cadeia-alimentar-o-carbono-elemento-essencial/",
+    65: "a-formacao-de-coagulos-sanguineos-em-veias-e-arterias-e-um-dos-fatores/",
+    67: "primeiro-em-relacao-aquilo-a-que-chamamos-agua-quando-congela/",
+    68: "para-cada-litro-de-etanol-produzido-em-uma-industria-de-cana-de-acucar-sao-gerados-cerca-de-18-l/",
+    69: "recentemente-um-estudo-feito-em-campos-de-trigo-mostrou-que-niveis-elevados-do-dioxido-de-carbono/",
+    71: "a-vegetacao-apresenta-adaptacoes-ao-ambiente-como-plantas-arboreas-e-arbustivas/",
+    73: "os-ecossistemas-degradados-por-intensa-atividade-agricola-apresentam-geralmente/",
+    75: "a-figura-ilustra-o-movimento-da-seiva-xilemica-em-uma-planta/",
+    76: "nucleofilos-nu-sao-bases-de-lewis-que-reagem-com-haletos-de-alquila/",
+    80: "o-painel-intergovernamental-de-mudancas-climaticas-na-sigla-em-ingles-ipcc/",
+    83: "o-brasil-possui-um-grande-numero-de-especies-distintas-entre-animais-vegetais-e-microrganismos/",
+    84: "num-experimento-um-professor-deixa-duas-bandejas-de-mesma-massa-uma-de-plastico/",
+    87: "portadores-de-diabetes-insipidus-reclamam-da-confusao-feita-pelos-profissionais-da-saude/",
+    88: "a-magnetohipertermia-e-um-procedimento-terapeutico-que-se-baseia-na-elevacao-da-temperatura/",
+    90: "apesar-da-grande-diversidade-biologica-a-hipotese-de-que-a-vida-na-terra/",
+}.items():
+    desc(_n, _D + _s)
+
+ass(43, "https://plataformaassaad.com.br/questao-43-caderno-azul-do-enem-2016/")
+ass(56, "https://plataformaassaad.com.br/questao-56-caderno-azul-do-enem-2016/")
+ass(65, "https://plataformaassaad.com.br/questao-65-caderno-azul-enem-2016/")
+
+for _n, _t, _u in [
+    (27, "vistos negados a judeus no governo Vargas", _AG + "historia/era-vargas/13-enem-2016-em-1935-o-governo-brasileiro-comecou-a-negar-vistos-a-judeus-posteriormente-durante-o.php"),
+    (33, "a lei do passe no Apartheid", _AG + "historia/contemporanea-2/08-enem-2016-o-regime-do-apartheid-adotado-de-1948-a-1994-na-africa-do-sul-fundamentava-se-em-acoes.php"),
+    (51, "contraste de sulfato de bário contaminado", _AG + "quimica/reacoes-inorganicas/03-enem-2016-em-meados-de-2003-mais-de-20-pessoas-morreram-no-brasil-apos-terem-ingerido-uma.php"),
+    (53, "hidrólise do amido na produção de etanol", _AG + "quimica/reacoes-organicas/06-enem-2016-o-esquema-representa-de-maneira-simplificada-o-processo-de-producao-de-etanol.php"),
+    (56, "peptídeos sinais e mitocôndria", _AG + "biologia/citologia-1/24-enem-2016-as-proteinas-de-uma-celula-eucariotica-possuem-peptideos-sinais-que-sao-sequencias-de-aminoacidos.php"),
+    (60, "adsorção de benzeno no carvão ativado", _AG + "quimica/ligacoes-quimicas/03-enem-2016-o-carvao-ativado-e-um-material-que-possui-elevado-teor-de-carbono-sendo-muito-utilizado-para-a.php"),
+    (62, "carbono na cadeia alimentar marinha", "https://projetoagathaedu.com.br/resolucao-biologia/cadeias-e-teias/05-enem-2016-ao-percorrer-o-trajeto-de-uma-cadeia-alimentar-o-carbono-elemento-essencial-e-majoritario-da-materia.php"),
+    (65, "anticoagulantes e mosquitos hematófagos", _AG + "biologia/ecologia-3/12-enem-2016-a-formacao-de-coagulos-sanguineos-em-veias-e-arterias-e-um-dos-fatores-responsaveis-pela-ocorrencia.php"),
+    (69, "CO2 elevado e absorção de nitrato pelo trigo", _AG + "biologia/ecologia-3/13-enem-2016-recentemente-um-estudo-feito-em-campos-de-trigo-mostrou-que-niveis-elevados-do-dioxido-de-carbono-na.php"),
+    (73, "sistemas agroflorestais", _AG + "biologia/ecologia-3/15-enem-2016-os-ecossistemas-degradados-por-intensa-atividade-agricola-apresentam-geralmente-diminuicao-de-sua-a.php"),
+    (75, "transporte da seiva xilêmica", _AG + "biologia/botanica/17-enem-2016-a-figura-ilustra-o-movimento-da-seiva-xilemica-em-uma-planta.php"),
+    (83, "meiose e variabilidade genética", _AG + "biologia/genetica-2/01-enem-2016-o-brasil-possui-um-grande-numero-de-especies-distintas-entre-animais-vegetais-e.php"),
+    (84, "gelo nas bandejas de plástico e alumínio", _AG + "fisica/temperatura-e-calor-1/19-enem-2016-num-experimento-um-professor-deixa-duas-bandejas-de-mesma-massa-uma-de-plastico-e-outra-de.php"),
+    (87, "diabetes insipidus e ADH", _AG + "biologia/fisiologia/12-enem-2016-portadores-de-diabetes-insipidus-reclamam-da-confusao-feita-pelos-profissionais-da-saude-quanto-aos.php"),
+    (88, "magnetohipertermia", _AG + "fisica/eletromagnetismo/06-enem-2016-a-magnetohipertermia-e-um-procedimento-terapeutico-que-se-baseia-na-elevacao-da-temperatura-das.php"),
+]:
+    ag(_n, _t, _u)
+
+pz(53, "hidrólise do amido na produção de etanol",
+   "https://profez.com.br/questoes-enem/2016/biologia/o-esquema-representa-de-maneira-simplificada-o-processo-de-producao-de-etanol-utilizando-milho-como")
+pz(56, "peptídeos sinais e mitocôndria",
+   "https://profez.com.br/questoes-enem/2016/biologia/as-proteinas-de-uma-celula-eucariotica-possuem-peptideos-sinais-que-sao-sequencias-de-aminoacidos-responsaveis")
+pz(62, "carbono na cadeia alimentar",
+   "https://profez.com.br/questoes-enem/2016/biologia/ao-percorrer-o-trajeto-de-uma-cadeia-alimentar-o-carbono-elemento-essencial-e-majoritario-da")
+pz(71, "adaptações da vegetação do Cerrado",
+   "https://profez.com.br/questoes-enem/2016/biologia/a-vegetacao-apresenta-adaptacoes-ao-ambiente-como-plantas-arboreas-e-arbustivas-com-raizes-que-se")
+pz(73, "sistemas agroflorestais",
+   "https://profez.com.br/questoes-enem/2016/biologia/os-ecossistemas-degradados-por-intensa-atividade-agricola-apresentam-geralmente-diminuicao-de-sua-diversidade-e-perda")
+pz(75, "transporte da seiva xilêmica",
+   "https://profez.com.br/questoes-enem/2016/biologia/a-figura-ilustra-o-movimento-da-seiva-xilemica-em-uma-planta-mesmo-que-essa-planta-2")
+pz(87, "diabetes insipidus e ADH",
+   "https://profez.com.br/questoes-enem/2016/biologia/portadores-de-diabetes-insipidus-reclamam-da-confusao-feita-pelos-profissionais-da-saude-quanto-aos-dois-2")

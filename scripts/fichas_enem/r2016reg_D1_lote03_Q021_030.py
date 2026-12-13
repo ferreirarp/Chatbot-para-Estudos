@@ -1,8 +1,7 @@
 #!/usr/bin/env python3
 """ENEM 2016, aplicação regular, 1º dia (caderno 1, azul): fichas das questões 21 a 30 (Ciências Humanas).
 
-Resoluções publicadas registradas em r2016reg_D1_comum.py. Q21, Q22, Q24, Q27, Q29 e Q30 ficaram sem
-resolução específica nas buscas: resolvidas por dois caminhos (regra 8).
+Resoluções publicadas registradas em r2016reg_D1_comum.py. Q21, Q22, Q24, Q27, Q29 e Q30, que antes ficaram sem resolução específica, ganharam link na 2ª rodada de buscas (registrado no comum).
 Q25 foi descartada do cálculo da nota pelo INEP (não anulada): a ficha segue o gabarito oficial e registra o fato.
 """
 from base import cl, mc, salvar
