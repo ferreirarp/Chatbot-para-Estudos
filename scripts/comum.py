@@ -21,6 +21,46 @@ CERT_INTERMEDIARIO = Path(__file__).resolve().parent / "certs" / "rnp_icpedu_gr4
 BASE_DOWNLOAD = "https://download.inep.gov.br/enem/provas_e_gabaritos/"
 RESPOSTA = r"(?:[A-E]|(?i:anulad[ao]))"  # 2021: "anulada" e "ANULADO"
 
+# Até 2019 os arquivos não ficam em BASE_DOWNLOAD nem seguem o padrão de nome.
+# Endereços reais tirados da página do INEP de cada ano (lida em 10/12/2026):
+# https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos/<ano>
+# (ano, aplicação, dia, caderno) -> (prova, gabarito), relativos a BASE_INEP.
+BASE_INEP = "https://download.inep.gov.br/"
+URLS_ATE_2019 = {
+    (2016, "regular", 1, 1): ("educacao_basica/enem/provas/2016/2016_PV_impresso_D1_CD1.pdf",
+                              "educacao_basica/enem/gabaritos/2016/GAB_ENEM_2016_DIA_1_01_AZUL.pdf"),
+    (2016, "regular", 2, 7): ("educacao_basica/enem/provas/2016/2016_PV_impresso_D2_CD7.pdf",
+                              "educacao_basica/enem/gabaritos/2016/GAB_ENEM_2016_DIA_2_07_AZUL.pdf"),
+    (2016, "reaplicacao", 1, 9): ("educacao_basica/enem/provas/2016/2016_PV_reaplicacao_PPL_D1_CD9.pdf",
+                                  "educacao_basica/enem/ppl/2016/gabarito_caderno_branco_9_2016.pdf"),
+    (2016, "reaplicacao", 2, 13): ("educacao_basica/enem/provas/2016/2016_PV_reaplicacao_PPL_D2_CD13.pdf",
+                                   "educacao_basica/enem/ppl/2016/gabarito_caderno_cinza_13_2016.pdf"),
+    (2017, "regular", 1, 1): ("educacao_basica/enem/provas/2017/2017_PV_impresso_D1_CD1.pdf",
+                              "educacao_basica/enem/gabaritos/2017/cad_1_gabarito_azul_5112017.pdf"),
+    (2017, "regular", 2, 7): ("educacao_basica/enem/provas/2017/2017_PV_impresso_D2_CD7.pdf",
+                              "educacao_basica/enem/gabaritos/2017/cad_7_gabarito_azul_12112017.pdf"),
+    (2017, "reaplicacao", 1, 1): ("educacao_basica/enem/provas/2017/P2_01_azul.pdf",
+                                  "educacao_basica/enem/gabaritos/2017/gab_enem2017_2_dia1_Azul.pdf"),
+    (2017, "reaplicacao", 2, 7): ("educacao_basica/enem/provas/2017/2017_PV_reaplicacao_PPL_D2_CD7.pdf",
+                                  "educacao_basica/enem/ppl/2017/gabaritos/GAB_ENEM_2017_2_APL_DIA_2_Azul_cad-7.pdf"),
+    (2018, "regular", 1, 1): ("educacao_basica/enem/provas/2018/2018_PV_impresso_D1_CD1.pdf",
+                              "educacao_basica/enem/gabaritos/2018/GAB_ENEM_2018_DIA_1_AZUL.pdf"),
+    (2018, "regular", 2, 7): ("educacao_basica/enem/provas/2018/2018_PV_impresso_D2_CD7.pdf",
+                              "educacao_basica/enem/gabaritos/2018/GAB_ENEM_2018_DIA_2_AZUL.pdf"),
+    (2018, "reaplicacao", 1, 13): ("educacao_basica/enem/provas/2018/2018_PV_reaplicacao_PPL_D1_CD13.pdf",
+                                   "educacao_basica/enem/gabaritos/2018/GAB_ENEM_2018_DIA_1_P2_Azul.pdf"),
+    (2018, "reaplicacao", 2, 19): ("educacao_basica/enem/provas/2018/2018_PV_reaplicacao_PPL_D2_CD19.pdf",
+                                   "educacao_basica/enem/gabaritos/2018/GAB_ENEM_2018_DIA_2_P2_Azul.pdf"),
+    (2019, "regular", 1, 1): ("educacao_basica/enem/provas/2019/2019_PV_impresso_D1_CD1.pdf",
+                              "educacao_basica/enem/gabaritos/2019/gabarito_1_dia_caderno_1_azul_aplicacao_regular.pdf"),
+    (2019, "regular", 2, 7): ("educacao_basica/enem/provas/2019/2019_PV_impresso_D2_CD7.pdf",
+                              "educacao_basica/enem/gabaritos/2019/gabarito_2_dia_caderno_7_azul_aplicacao_regular.pdf"),
+    (2019, "reaplicacao", 1, 1): ("educacao_basica/enem/provas/2019/2019_PV_reaplicacao_PPL_D1_CD1.pdf",
+                                  "educacao_basica/enem/ppl/2019/gabaritos/gabarito_1_dia_caderno_1_azul_2_aplicacao.pdf"),
+    (2019, "reaplicacao", 2, 7): ("educacao_basica/enem/provas/2019/2019_PV_reaplicacao_PPL_D2_CD7.pdf",
+                                  "educacao_basica/enem/ppl/2019/gabaritos/gabarito_2_dia_caderno_7_azul_2_aplicacao.pdf"),
+}
+
 
 def contexto_ssl() -> ssl.SSLContext:
     """Verificação TLS normal + o certificado intermediário que o servidor do

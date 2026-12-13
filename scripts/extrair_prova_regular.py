@@ -33,7 +33,7 @@ except ImportError:  # pragma: no cover
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from comum import (  # noqa: E402
-    BASE_DOWNLOAD, CACHE, RAIZ, baixar, contexto_ssl, ler_gabarito, normalizar_resposta,
+    BASE_DOWNLOAD, BASE_INEP, CACHE, RAIZ, URLS_ATE_2019, baixar, contexto_ssl, ler_gabarito, normalizar_resposta,
 )
 import fontes_cff  # noqa: E402,F401  (2021: fontes sem tabela de letras; ver o módulo)
 
@@ -135,6 +135,15 @@ def arquivos(ano: int, aplicacao: str, dia: int, caderno: int) -> tuple[str, str
         if trecho is None:
             sys.exit(f"Aplicação {aplicacao!r} não existe em {ano}.")
     return f"{ano}_PV_{trecho}_D{d}_CD{caderno}.pdf", f"{ano}_GB_{trecho}_D{d}_CD{caderno}.pdf"
+
+
+def urls(ano: int, aplicacao: str, dia: int, caderno: int) -> tuple[str, str]:
+    """Endereços reais (prova, gabarito) no site do INEP. Até 2019 vêm da
+    tabela URLS_ATE_2019 (outras pastas e outros nomes); depois, do padrão."""
+    if (ano, aplicacao, dia, caderno) in URLS_ATE_2019:
+        return tuple(BASE_INEP + c for c in URLS_ATE_2019[(ano, aplicacao, dia, caderno)])
+    nome_prova, nome_gab = arquivos(ano, aplicacao, dia, caderno)
+    return BASE_DOWNLOAD + nome_prova, BASE_DOWNLOAD + nome_gab
 SIMBOLOS_FORMULA = set("√∑∫∞≤≥≠≈±×÷πΔ∆θλμσΩωαβγ⋅·∙")
 FONTES_FORMULA = ("symbol", "math", "cambria", "euclid", "mt extra", "mtextra")
 FONTE_ALTERNATIVA = "bundesbahnpi"   # fonte dos marcadores (A)...(E)
@@ -710,8 +719,10 @@ def processar(ano: int, dia: int, caderno: int, aplicacao: str = "regular") -> P
     rotulo_aplicacao = APLICACOES[aplicacao][1]
     nome_prova, nome_gab = arquivos(ano, aplicacao, dia, caderno)
     chave = f"{aplicacao}_D{dia}_CD{caderno}"
-    prova = baixar(BASE_DOWNLOAD + nome_prova, CACHE / str(ano) / nome_prova, ctx)
-    gab = ler_gabarito(baixar(BASE_DOWNLOAD + nome_gab, CACHE / str(ano) / nome_gab, ctx))
+    url_prova, url_gab = urls(ano, aplicacao, dia, caderno)
+    # no cache, o arquivo fica com o nome padrão (o resto do pipeline procura por ele)
+    prova = baixar(url_prova, CACHE / str(ano) / nome_prova, ctx)
+    gab = ler_gabarito(baixar(url_gab, CACHE / str(ano) / nome_gab, ctx))
 
     fontes_cff.CORRIGIR_CAIXA = ano <= 2019  # ToUnicode com caixa trocada (2019)
     bruto = pdfplumber.open(str(prova))
@@ -776,7 +787,7 @@ def processar(ano: int, dia: int, caderno: int, aplicacao: str = "regular") -> P
             "imagem": imagem,
             "texto_fiel": not visuais,
             "alertas": alertas,
-            "fonte": {"prova": BASE_DOWNLOAD + nome_prova, "gabarito": BASE_DOWNLOAD + nome_gab},
+            "fonte": {"prova": url_prova, "gabarito": url_gab},
         })
 
     alertas_gerais += verificar_cobertura(pdf, questoes + TEXTOS_BASE)
