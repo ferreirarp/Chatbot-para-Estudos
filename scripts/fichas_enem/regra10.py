@@ -16,6 +16,7 @@ Formato do complemento (chave = chave da ficha, ex. "91" ou "1-ingles"):
   {"91": {"argumento": "A H7 pede ...; aqui ...",       # obrigatório; cita o código Hn
           "estudante": "Frase simples, sem o código.",  # opcional; vai para o fim da dica
           "trocar": [["texto antigo", "texto novo"]]}}  # opcional; correções exatas na analise
+          "trocar_em": {"enunciado": [["antigo", "novo"]]}  # opcional; idem em outro campo (enunciado, correta, dica, em_sala...)
   Uma entrada só com "trocar" (sem "argumento") corrige texto de ficha que já cumpre a regra.
 """
 import json
@@ -167,6 +168,11 @@ def aplicar_em(prova, fichas):
             ps.insert(len(ps) if i is None else i + 1, novo)
             a = "\n\n".join(ps)
         prof["analise"] = a
+        for campo, pares in p.get("trocar_em", {}).items():  # correções exatas em outros campos
+            alvo = prof if campo in prof else f
+            for antigo, novo_t in pares:
+                if antigo in alvo.get(campo, ""):
+                    alvo[campo] = alvo[campo].replace(antigo, novo_t, 1)
         est = (p.get("estudante") or "").strip()
         if est and est not in (f.get("dica") or ""):
             f["dica"] = ((f.get("dica") or "").rstrip() + "\n\n" + est).strip()
