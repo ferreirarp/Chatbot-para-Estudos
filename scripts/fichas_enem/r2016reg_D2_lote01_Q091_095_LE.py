@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """ENEM 2016, aplicação regular, 2º dia (caderno 7, azul): fichas das questões 91 a 95 (inglês e espanhol)."""
 from base import cl, mc, salvar
-from r2016reg_D2_comum import ESP, ING, PROVA, fontes, inep, nota, recs, recsp, sem_fonte
+from r2016reg_D2_comum import ESP, ING, PROVA, fontes, inep, nota, recs, recsp
 
 LE = "Língua estrangeira: leitura e gramática (complemento)"
 LIT = "Estudo do texto literário"
@@ -37,8 +37,7 @@ F = {
         [cl(ING, LE, "Compreensão global do texto", "Cartaz de campanha: preparação para emergências"),
          cl(ING, ARG, "relação entre usos e propósitos comunicativos", "Elementos verbais e não verbais em cartaz de utilidade pública")],
         "**Objetivo:** reconhecer a finalidade de um cartaz de utilidade pública em inglês.\n\n**O que facilita:** a palavra *prepared* e o título do guia deixam clara a função do site.\n\n**O que dificulta:** a lista de desastres famosos no topo pode levar o aluno a C ou D."
-        + sem_fonte("o cartaz diz *Learn to live prepared* e mostra o guia *Emergency Preparedness*, então o site traz orientações de preparação",
-                    "eliminamos as alternativas que falam de relatos, catálogos ou acidentes locais, que não aparecem no cartaz", "E")
+        + nota("92i")
         + inep("92i"),
         "Peça que a turma monte, em inglês, um cartaz parecido sobre o risco mais comum na cidade (enchente, deslizamento, calor extremo).",
         "A Defesa Civil brasileira também publica guias e envia alertas por SMS sobre chuvas fortes e deslizamentos.",
@@ -90,8 +89,7 @@ F = {
         [cl(ING, LE, "Vocabulário e expressões em contexto", "Acrônimo BOGOF: promoção de supermercado"),
          cl(ING, LE, "Gramática em contexto", "Formação de palavras: acrônimos")],
         "**Objetivo:** deduzir o sentido de uma palavra pelo contexto.\n\n**O que facilita:** o texto dá exemplos de uso e explica que é uma estratégia de supermercado.\n\n**O que dificulta:** o trecho sobre *Bog off!* (ir embora) e sobre a recessão pode levar a B ou D."
-        + sem_fonte("os exemplos de uso (*bogof offers* no supermercado) indicam uma oferta",
-                    "o terceiro parágrafo define BOGOF como estratégia de marketing que dá \"algo de graça\"; B, D e E usam detalhes laterais", "A")
+        + nota("95i")
         + inep("95i"),
         "Peça que a turma traga folhetos de supermercado e traduza para o inglês as promoções encontradas (\"leve 3, pague 2\" etc.).",
         "Promoções do tipo \"leve 2, pague 1\" são comuns no varejo brasileiro, e o Código de Defesa do Consumidor exige clareza nessas ofertas.",
@@ -143,8 +141,7 @@ F = {
         [cl(ESP, LE, "Aspectos culturais e interculturalidade", "Cultura popular mexicana: interpretação de sonhos"),
          cl(ESP, LIT, "produção literária e processo social", "Poema de tradição popular")],
         "**Objetivo:** reconhecer um traço cultural num poema.\n\n**O que facilita:** a estrutura se repete (\"sonhar com X = Y\").\n\n**O que dificulta:** A, D e E pegam elementos concretos (água suja, inimigos) e ignoram que tudo acontece em sonho."
-        + sem_fonte("as três estrofes seguem o modelo \"sonhar com X anuncia Y\", que é crença em sonhos premonitórios",
-                    "o título do livro e a palavra *augurio* confirmam; as outras alternativas tomam imagens do sonho ao pé da letra", "B")
+        + nota("93e")
         + inep("93e"),
         "Peça que a turma pesquise crenças brasileiras sobre sonhos (\"sonhar com dente caindo...\") e compare com o poema.",
         "Livros de interpretação de sonhos continuam populares em vários países, inclusive no Brasil.",
@@ -162,8 +159,7 @@ F = {
         [cl(ESP, LE, "Vocabulário e expressões em contexto", "Paradoxo no título: inestabilidad estable"),
          cl(ESP, ARG, "formas de apresentação de diferentes pontos de vista", "Artigo de opinião sobre a sociedade líquida")],
         "**Objetivo:** interpretar uma figura de linguagem (paradoxo) no título.\n\n**O que facilita:** o enunciado já avisa que os termos são contraditórios.\n\n**O que dificulta:** vocabulário difícil (*gato por liebre*, *licuando*) e alternativas que repetem temas do texto (lucro, trabalho fixo, gerações anteriores)."
-        + sem_fonte("\"instabilidade estável\" = a instabilidade é o que permanece, ideia de E",
-                    "o texto afirma que a estabilidade prometida era enganosa e que o mundo nos \"liquefaz\"; A, B, C e D não juntam os dois termos do título", "E")
+        + nota("94e")
         + inep("94e"),
         "Apresente outros paradoxos (\"silêncio ensurdecedor\") e peça que os alunos criem títulos paradoxais para notícias.",
         "O trabalho por aplicativo e os contratos temporários alimentam o debate sobre a falta de estabilidade no emprego.",
@@ -181,8 +177,7 @@ F = {
         [cl(ESP, LE, "Gramática em contexto", "Verbo ponerse + adjetivo: mudança de estado"),
          cl(ESP, LE, "Vocabulário e expressões em contexto", "Jogo de palavras com poner em grafite")],
         "**Objetivo:** reconhecer o valor de um verbo de mudança em espanhol.\n\n**O que facilita:** o enunciado já explica a primeira ocorrência.\n\n**O que dificulta:** A é a confusão mais comum, porque *ponerse a* + infinitivo indica início de ação."
-        + sem_fonte("*ponerse* + adjetivo é a construção do espanhol para \"ficar\" (mudança de estado)",
-                    "trocando por português, \"me pus feliz\" = \"fiquei feliz\", que é passar de um estado para outro", "B")
+        + nota("95e")
         + inep("95e"),
         "Monte uma lista de verbos de mudança em espanhol (*ponerse*, *volverse*, *hacerse*, *quedarse*) com exemplos da turma.",
         "Intervenções poéticas em muros, como as da Acción Poética, se espalharam por várias cidades da América Latina.",

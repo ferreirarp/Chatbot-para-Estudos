@@ -130,6 +130,22 @@ SLUG.update({
     134: "a-obra-de-tulio-piva-poderia-ser-objeto-de-estudo-nos-bancos-escolares-ao-lado-de-noel/",
 })
 
+# Revisão (10/12/2026): páginas das 10 questões que tinham ficado sem resolução específica,
+# achadas em novas buscas (WebSearch); título "Questão N da prova azul do segundo dia do Enem 2016"
+# e endereço conferidos com o enunciado (versão inglês/espanhol certa).
+SLUG.update({
+    "92i": "orientacoes-a-populacao-sao-encontradas-tambem-em-sites-oficiais-ao-clicar-no-endereco-eletronico/",
+    "95i": "bogof-is-used-as-a-noun-as-in-there-are-some-great-bogofs-on-at-the-supermarket/",
+    "93e": "agua-al-sonar-que-un-cantaro-en-la-cabeza-acarreas/",
+    "94e": "inestabilidad-estable-los-que-llevan-toda-la-vida-esforzandose-por-conseguir-un-pensamiento-estable/",
+    "95e": "nesse-grafite-realizado-por-um-grupo-que-faz-intervencoes-artisticas-na-cidade-de-lima-ha-um-jogo/",
+    98: "colcha-de-retalhos-representa-a-essencia-do-mural-e-convida-o-publico-a/",
+    105: "nessa-campanha-publicitaria-para-estimular-a-economia-de-agua-o-leitor-e-incitado-a/",
+    109: "nesse-texto-a-combinacao-de-elementos-verbais-e-nao-verbais-configura-se-como-estrategia/",
+    126: "a-principal-razao-pela-qual-se-infere-que-o-espetaculo-retratado-na-fotografia/",
+    135: "l-j-c-os-sinais-de-pontuacao-sao-elementos-com-importantes-funcoes/",
+})
+
 ING, ESP, POR = "Língua Inglesa", "Língua Espanhola", "Língua Portuguesa"
 ART, EDF, MAT = "Artes", "Educação Física", "Matemática"
 
@@ -224,7 +240,10 @@ FONTE = ("\n\n**Fonte:** a resolução publicada desta questão (ver recursos) c
 
 
 def sem_fonte(c1, c2, letra):
-    """Nota da análise com a conferência por dois caminhos (regra 8), para questão sem resolução específica vista."""
+    """Nota da análise com a conferência por dois caminhos (regra 8), para questão sem resolução específica vista.
+
+    Desde a revisão de 10/12/2026 nenhuma ficha desta prova usa mais esta função (todas ganharam link);
+    ela fica aqui caso uma questão perca a fonte."""
     return ("\n\n**Fonte:** não encontramos a página da resolução desta questão nas buscas desta sessão "
             "(o limite de buscas acabou antes); só a aula de resolução da prova e o índice do Descomplica apareceram. "
             f"Resolvemos por dois caminhos: (1) {c1}; (2) {c2}. Os dois levam à letra {letra}, que é o gabarito oficial.")

@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """ENEM 2016, aplicação regular, 2º dia (caderno 7, azul): fichas das questões 96 a 105 (Linguagens)."""
 from base import cl, mc, salvar
-from r2016reg_D2_comum import ART, POR, PROVA, fontes, inep, nota, recs, recsp, sem_fonte
+from r2016reg_D2_comum import ART, POR, PROVA, fontes, inep, nota, recs, recsp
 
 FUN = "Funções da linguagem e comunicação (complemento)"
 GRA = "Gramática da língua portuguesa (complemento)"
@@ -60,8 +60,7 @@ F = {
         [cl(ART, "Produção e recepção de textos artísticos", "Artes Visuais", "Mosaico em espaço público: Claudio Tozzi na Estação Sé"),
          cl(ART, "Produção e recepção de textos artísticos", "Conteúdos estruturantes das linguagens artísticas", "Arte e cotidiano")],
         "**Objetivo:** relacionar uma obra visual ao seu tema e ao local onde está.\n\n**O que facilita:** o título remete a um objeto doméstico.\n\n**O que dificulta:** B e E parecem combinar com uma obra num espaço de passagem; é preciso perceber que o mosaico é contemplativo e figurativo."
-        + sem_fonte("o título remete a um objeto doméstico e a obra está num lugar de passagem diária, ou seja, leva o cotidiano para a arte",
-                    "eliminamos B e E (o mosaico é fixo e não pede interação nem movimento), C (não há referência ao inconsciente) e D (não segue padrões clássicos)", "A")
+        + nota(98)
         + inep(98),
         "Proponha que os alunos montem uma \"colcha de retalhos\" coletiva com desenhos de objetos do dia a dia de cada um.",
         "Estações de metrô de São Paulo têm um acervo de arte pública com dezenas de obras de artistas brasileiros.",
@@ -181,8 +180,7 @@ F = {
         [cl(POR, ARG, "relação entre usos e propósitos comunicativos", "Campanha publicitária: água invisível e consumo consciente"),
          cl(POR, FUN, "Linguagem verbal e não verbal", "Infográfico em campanha de conscientização")],
         "**Objetivo:** identificar o apelo principal de uma campanha.\n\n**O que facilita:** a frase final resume o objetivo.\n\n**O que dificulta:** B é a ideia mais comum de economia de água, mas não é a que o cartaz defende."
-        + sem_fonte("a frase em destaque no rodapé pede economia de bens de consumo, que é consumo consciente",
-                    "o título (água \"invisível\") e os exemplos (carne, pão, lençol) mostram que o foco é a água gasta na produção, não no banho ou na limpeza", "A")
+        + nota(105)
         + inep(105),
         "Peça que os alunos calculem a \"pegada hídrica\" de uma refeição comum com dados da campanha ou de sites especializados.",
         "O conceito de pegada hídrica é usado em relatórios ambientais e em debates sobre exportação de commodities.",

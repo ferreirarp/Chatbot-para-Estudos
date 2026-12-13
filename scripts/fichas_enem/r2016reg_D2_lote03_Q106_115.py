@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """ENEM 2016, aplicação regular, 2º dia (caderno 7, azul): fichas das questões 106 a 115 (Linguagens)."""
 from base import cl, mc, salvar
-from r2016reg_D2_comum import ART, POR, PROVA, fontes, inep, nota, recs, recsp, sem_fonte
+from r2016reg_D2_comum import ART, POR, PROVA, fontes, inep, nota, recs, recsp
 
 GRA = "Gramática da língua portuguesa (complemento)"
 FUN = "Funções da linguagem e comunicação (complemento)"
@@ -83,8 +83,7 @@ F = {
         [cl(POR, FUN, "Linguagem verbal e não verbal", "Campanha de trânsito: imagem que testa a atenção do leitor"),
          cl(POR, ARG, "relação entre usos e propósitos comunicativos", "Estratégia argumentativa em campanha de conscientização")],
         "**Objetivo:** reconhecer a estratégia argumentativa de uma campanha.\n\n**O que facilita:** o slogan \"Trânsito sem celular\".\n\n**O que dificulta:** C e E são próximas; é preciso perceber que o público-alvo é o motorista e o tema é o celular."
-        + sem_fonte("a frase \"imagine no trânsito\" se dirige a quem dirige, e o slogan pede trânsito sem celular",
-                    "eliminamos A (governo não aparece), B (generaliza o exemplo), C (pedestres não são o alvo) e E (o tema é o celular, não qualquer distração)", "D")
+        + nota(109)
         + inep(109),
         "Faça com a turma o teste: mostre a imagem por 3 segundos e pergunte quem viu a criança.",
         "O Código de Trânsito Brasileiro considera infração gravíssima segurar ou manusear o celular ao dirigir.",

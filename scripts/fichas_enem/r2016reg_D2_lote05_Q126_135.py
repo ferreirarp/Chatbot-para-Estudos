@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """ENEM 2016, aplicação regular, 2º dia (caderno 7, azul): fichas das questões 126 a 135 (Linguagens)."""
 from base import cl, mc, salvar
-from r2016reg_D2_comum import ART, EDF, POR, PROVA, fontes, inep, nota, recs, recsp, sem_fonte
+from r2016reg_D2_comum import ART, EDF, POR, PROVA, fontes, inep, nota, recs, recsp
 
 GRA = "Gramática da língua portuguesa (complemento)"
 ARG = "Estudo do texto argumentativo, seus gêneros e recursos linguísticos"
@@ -25,8 +25,7 @@ F = {
         [cl(ART, ARTS, "Teatro", "Teatro de rua: Grupo Galpão"),
          cl(ART, ARTS, "Conteúdos estruturantes das linguagens artísticas", "Espaço cênico fora do edifício teatral")],
         "**Objetivo:** identificar a característica essencial do teatro de rua.\n\n**O que facilita:** a foto mostra claramente o espaço aberto.\n\n**O que dificulta:** B e C descrevem o que se vê na foto, mas não definem o teatro de rua."
-        + sem_fonte("a foto mostra atores e plateia num gramado, fora de um prédio, que é o traço que define o teatro de rua",
-                    "B, C, D e E descrevem elementos que podem existir também no teatro de palco, ou que nem aparecem na foto (D e E)", "A")
+        + nota(126)
         + inep(126),
         "Proponha uma cena curta para ser apresentada no pátio da escola e discuta o que muda em relação ao palco.",
         "O Grupo Galpão, de Belo Horizonte, é uma das companhias de teatro de rua mais conhecidas do Brasil, com montagens apresentadas no país e no exterior.",
@@ -181,8 +180,7 @@ F = {
         [cl(POR, GRA, "Sintaxe e pontuação", "Reticências e informação implícita"),
          cl(POR, LIT, REPR, "Miniconto: concisão e não dito")],
         "**Objetivo:** reconhecer o efeito de sentido da pontuação.\n\n**O que facilita:** o contexto (tiros, PM, brincadeira) permite completar a frase.\n\n**O que dificulta:** A é a função mais conhecida das reticências; aqui o efeito é o subentendido."
-        + sem_fonte("a frase \"O PM pensou que…\" pode ser completada pelo leitor (pensou que o menino era suspeito), logo a informação está implícita",
-                    "eliminamos A (o diálogo é seco, sem hesitação), C (a história é coerente), D (a ideia não some, fica subentendida) e E (nenhuma ação é cortada)", "B")
+        + nota(135)
         + inep(135),
         "Peça que os alunos escrevam um miniconto de até 50 palavras usando reticências para deixar algo subentendido.",
         "Relatórios de segurança pública seguem registrando mortes de crianças e adolescentes por intervenção policial no Brasil.",
