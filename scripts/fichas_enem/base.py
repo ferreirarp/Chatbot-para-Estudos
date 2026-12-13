@@ -51,6 +51,9 @@ def salvar(prova: str, fichas: dict) -> None:
     destino = RAIZ / "data" / "enem" / "comentarios" / f"{prova}.json"
     atual = json.loads(destino.read_text(encoding="utf-8")) if destino.exists() else {}
     atual.update(fichas)
+    # regra 10: complemento "habilidade do INEP ligada à explicação" (regra10/<prova>.json)
+    from regra10 import aplicar_em
+    aplicar_em(prova, atual)
     ordenado = dict(sorted(atual.items(), key=lambda kv: int(kv[0].split("-")[0])))
     destino.write_text(json.dumps(ordenado, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     print(f"{prova}: {len(fichas)} fichas gravadas; total {len(ordenado)}")

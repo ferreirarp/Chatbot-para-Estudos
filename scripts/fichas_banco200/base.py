@@ -1,5 +1,6 @@
 """Funções comuns dos lotes de fichas do Banco ENEM Biologia (formato de dois perfis)."""
 import json
+import sys
 from pathlib import Path
 from recursos import rec, R  # noqa: F401  (reexportado para os lotes)
 
@@ -33,6 +34,10 @@ def mc(enun, correta, dist, dica, recursos, classif, analise, em_sala, atualidad
 def salvar(fichas: dict) -> None:
     atual = json.loads(DESTINO.read_text(encoding="utf-8")) if DESTINO.exists() else {}
     atual.update(fichas)
+    # regra 10: complemento da habilidade (scripts/fichas_enem/regra10/proprio_biologia-banco-200.json)
+    sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "fichas_enem"))
+    from regra10 import aplicar_em
+    aplicar_em(DESTINO.stem, atual)
     ordenado = dict(sorted(atual.items(), key=lambda kv: int(kv[0])))
     DESTINO.write_text(json.dumps(ordenado, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     print(f"{len(fichas)} fichas gravadas; total {len(ordenado)}/200")
