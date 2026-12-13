@@ -1,0 +1,688 @@
+{
+ "91": {
+  "argumento": "A H19 pede avaliar um procedimento que resolve um problema ambiental; aqui o procedimento é pintar o telhado de branco contra o calor urbano, e avaliá-lo é explicar que a cor clara aumenta a reflexão e reduz a absorção da radiação solar.",
+  "estudante": "Diante de uma solução proposta, pergunte qual efeito físico ela muda e se isso resolve o problema.",
+  "trocar": [
+   [
+    "habilidade H19; dificuldade mediana.",
+    "habilidade H19; fácil (nota 580)."
+   ]
+  ]
+ },
+ "92": {
+  "argumento": "A H10 pede analisar uma perturbação ambiental prevendo seus efeitos; aqui a perturbação é a impermeabilização do solo urbano, e o passo decisivo é prever que a chuva deixa de infiltrar e escoa toda para o Tietê, que transborda mesmo alargado.",
+  "estudante": "Para explicar um problema ambiental, siga o caminho da matéria (aqui, a água da chuva) até onde ela vai parar."
+ },
+ "93": {
+  "argumento": "A H12 pede avaliar impactos de uma atividade econômica no ambiente; aqui a atividade é a energia fotovoltaica, considerada limpa, e o impacto avaliado é o descarte das placas, cujos metais como chumbo e cádmio podem contaminar o solo.",
+  "estudante": "Toda tecnologia tem um ciclo de vida: pergunte também o que acontece quando ela vira lixo.",
+  "trocar": [
+   [
+    "habilidade H12; difícil.",
+    "habilidade H12; dificuldade mediana (nota 633)."
+   ]
+  ]
+ },
+ "94": {
+  "argumento": "A H11 pede reconhecer benefícios da biotecnologia a partir dos processos biológicos envolvidos; aqui o benefício da vacinologia reversa é partir do genoma do HIV, analisado no computador, sem precisar cultivar nem inativar o vírus.",
+  "estudante": "Para achar a vantagem de uma técnica nova, compare passo a passo com a técnica antiga e veja qual etapa ela elimina.",
+  "trocar": [
+   [
+    "habilidade H11; difícil.",
+    "habilidade H11; dificuldade mediana (nota 642)."
+   ]
+  ]
+ },
+ "95": {
+  "argumento": "A H16 pede compreender padrões produzidos pela evolução; aqui o padrão é a diferença de tamanho, cor e ornamentos entre machos e fêmeas da mesma espécie de ave, que deve ser reconhecido como dimorfismo sexual.",
+  "estudante": "Antes de escolher o conceito evolutivo, veja se a comparação é dentro da mesma espécie ou entre espécies.",
+  "trocar": [
+   [
+    "habilidade H16; fácil.",
+    "habilidade H16; facílima (nota 488)."
+   ]
+  ]
+ },
+ "96": {
+  "argumento": "A H30 pede avaliar propostas que preservam a saúde coletiva; aqui é escolher, entre medidas de prevenção, a única que atua sobre o carrapato Amblyomma, vetor da febre maculosa, descartando as que servem para mosquito ou rato.",
+  "estudante": "Para prevenir uma doença, descubra primeiro como ela chega às pessoas e ataque esse caminho."
+ },
+ "97": {
+  "argumento": "A H16 pede compreender o papel da evolução na produção de características; aqui é tratar as ráfides como resultado de seleção natural e achar o agente seletivo: herbívoros que já existiam há 40 milhões de anos, ou seja, insetos.",
+  "estudante": "Ao pensar em pressão seletiva, confira se o agente proposto já existia quando a característica surgiu.",
+  "trocar": [
+   [
+    "habilidade H16; dificuldade mediana.",
+    "habilidade H16; fácil (nota 580)."
+   ]
+  ]
+ },
+ "98": {
+  "argumento": "A H30 pede avaliar propostas de saúde coletiva; aqui é escolher a alternativa que combina as duas frentes ligadas à transmissão da leptospirose: evitar a água de enchente com urina de rato e reduzir os ratos com destino correto do lixo.",
+  "estudante": "Entre medidas de prevenção corretas, prefira a que ataca a forma de transmissão descrita no texto."
+ },
+ "99": {
+  "argumento": "A H15 pede interpretar experimentos para explicar processos biológicos; aqui é usar o quadro do experimento com fatores de diferenciação e reconhecer no fator IV o cardiomiócito: um ou dois núcleos, muitas mitocôndrias e filamentos de actina.",
+  "estudante": "Em experimento com tabela, monte antes a ficha do que você procura e depois compare linha por linha."
+ },
+ "100": {
+  "argumento": "A H17 pede relacionar texto e gráfico; aqui o texto pergunta o efeito do aumento do pH, e a resposta sai do gráfico de absorbância: a curva de pH 13 fica acima da de pH 9, que fica acima da de pH 5, logo mais energia absorvida.",
+  "estudante": "Traduza a pergunta do texto para o gráfico: o que, nas curvas, representa a grandeza pedida?",
+  "trocar": [
+   [
+    "habilidade H17; difícil.",
+    "habilidade H17; dificuldade mediana (nota 655)."
+   ]
+  ]
+ },
+ "101": {
+  "argumento": "A H14 pede identificar padrões em processos vitais; aqui o processo é a expressão gênica, e o passo decisivo é localizar que o RNAi destrói o RNA mensageiro no citoplasma, depois da transcrição, bloqueando a tradução.",
+  "estudante": "Desenhe o caminho DNA → RNAm → proteína e marque em que ponto o mecanismo descrito atua.",
+  "trocar": [
+   [
+    "habilidade H14; difícil.",
+    "habilidade H14; dificuldade mediana (nota 660)."
+   ]
+  ]
+ },
+ "102": {
+  "argumento": "A H6 pede relacionar informações de manuais de aparelhos; aqui a informação técnica da placa solar (250 W a 25 °C, perda de 0,4% por grau) é aplicada a 65 °C: queda de 16%, ou 40 W, resultando em 210 W.",
+  "estudante": "Em dados técnicos de aparelhos, identifique a condição de referência e quanto o valor muda quando ela muda.",
+  "trocar": [
+   [
+    "habilidade H6; difícil.",
+    "habilidade H6; dificuldade mediana (nota 650)."
+   ]
+  ]
+ },
+ "103": {
+  "argumento": "A H29 pede interpretar técnicas que utilizam seres vivos; aqui a técnica é a hidrólise enzimática da celulose do bagaço no etanol 2G, e o passo é buscar a celulase nas bactérias do rúmen dos bois, que digerem capim.",
+  "estudante": "Quando uma técnica precisa de uma enzima, pense em qual ser vivo naturalmente faz aquela transformação.",
+  "trocar": [
+   [
+    "habilidade H29; difícil.",
+    "habilidade H29; dificuldade mediana (nota 651)."
+   ]
+  ]
+ },
+ "104": {
+  "argumento": "A H18 pede relacionar propriedades químicas de substâncias a seus efeitos; aqui é ligar o SO₂, poluente primário, à formação do ácido sulfúrico na atmosfera, um ácido forte, o que explica o caráter altamente corrosivo da chuva ácida.",
+  "estudante": "Para prever o efeito de um poluente, escreva a reação dele com o ar e a água e veja o produto.",
+  "trocar": [
+   [
+    "habilidade H18; difícil.",
+    "habilidade H18; dificuldade mediana (nota 659)."
+   ]
+  ]
+ },
+ "105": {
+  "argumento": "A H2 pede associar a solução de um problema de saúde ao desenvolvimento científico; aqui é usar o critério do texto para antivirais contra a covid-19, substituinte pouco volumoso e moderadamente eletronegativo, e concluir que o bromo (II) atende melhor.",
+  "estudante": "Quando o texto dá uma regra, aplique cada condição separadamente para eliminar alternativas.",
+  "trocar": [
+   [
+    "habilidade H2; dificílima.",
+    "habilidade H2; difícil (nota 702)."
+   ]
+  ]
+ },
+ "106": {
+  "argumento": "A H15 pede interpretar experimentos para explicar processos biológicos; aqui o experimento com raízes de cebola em água de esgoto mostra cromossomos desalinhados na metáfase, e explicá-lo é concluir que o fuso mitótico foi afetado.",
+  "estudante": "Em experimento celular, ligue a anomalia observada à estrutura responsável por aquela etapa.",
+  "trocar": [
+   [
+    "habilidade H15; difícil.",
+    "habilidade H15; dificuldade mediana (nota 664)."
+   ]
+  ]
+ },
+ "107": {
+  "argumento": "A H27 pede avaliar uma intervenção ambiental com conhecimentos químicos; aqui a intervenção é neutralizar 365 kg de HCl com cal, e o passo é usar a proporção 2 HCl : 1 Ca(OH)₂ e somar a margem de 50%, chegando a 555 kg.",
+  "estudante": "Em cálculo de neutralização, confira sempre a proporção da equação antes de converter para massa.",
+  "trocar": [
+   [
+    "habilidade H27; difícil.",
+    "habilidade H27; dificuldade mediana (nota 672)."
+   ]
+  ]
+ },
+ "108": {
+  "argumento": "A H18 pede relacionar propriedades de materiais a suas finalidades; aqui o verniz com Pb²⁺ protege o quadro porque forma PbSO₄, sulfato pouco solúvel, que precipita como camada sólida sobre o CdSO₄ solúvel em água.",
+  "estudante": "Para escolher a equação, pergunte quem é solúvel e quem precipita; isso decide os estados físicos.",
+  "trocar": [
+   [
+    "habilidade H18; difícil.",
+    "habilidade H18; dificuldade mediana (nota 678)."
+   ]
+  ]
+ },
+ "109": {
+  "argumento": "A H3 pede confrontar a interpretação científica com o senso comum; aqui o senso comum vê o atrito como força que só atrapalha, e a 3ª lei de Newton mostra que o atrito do chão é a reação que empurra o atleta para a frente.",
+  "estudante": "Quando uma ideia do dia a dia parecer óbvia, teste-a com as leis de Newton antes de aceitá-la."
+ },
+ "110": {
+  "argumento": "A H26 pede identificar as transformações de energia ligadas ao uso de um recurso energético; aqui é calcular a energia liberada pela queima do GNV, juntando 675 mol de metano ao saldo de −786 kJ/mol das energias de ligação.",
+  "estudante": "Em problema de energia de combustível, separe quanto combustível queima e quanta energia sai por mol.",
+  "trocar": [
+   [
+    "habilidade H26; \"impossível\" (a categoria mais difícil da escala).",
+    "habilidade H26; dificílima (nota 785)."
+   ]
+  ]
+ },
+ "111": {
+  "argumento": "A H25 pede identificar etapas e rendimentos na produção de uma substância; aqui as etapas são a pureza de 40% de MnO₂ na pirolusita, a proporção 1:1 entre MnO₂ e Mn e o rendimento de 80%, que levam a 3,6 t.",
+  "estudante": "Em produção industrial, aplique pureza, proporção e rendimento um de cada vez, na ordem do processo.",
+  "trocar": [
+   [
+    "habilidade H25; dificílima.",
+    "habilidade H25; difícil (nota 708)."
+   ]
+  ]
+ },
+ "112": {
+  "argumento": "A H9 pede compreender os ciclos biogeoquímicos; aqui, no ciclo do carbono, o passo é seguir o CO₂ absorvido na fotossíntese até onde ele fica guardado por mais tempo: nas paredes de celulose e lignina do xilema secundário, a madeira.",
+  "estudante": "Para saber onde um elemento fica estocado, pergunte qual parte do organismo tem mais massa e dura mais.",
+  "trocar": [
+   [
+    "habilidade H9; \"impossível\" (a categoria mais difícil da escala).",
+    "habilidade H9; dificílima (nota 773)."
+   ]
+  ]
+ },
+ "113": {
+  "argumento": "A H14 pede identificar padrões de manutenção do equilíbrio interno; aqui o padrão é a regulação hormonal na gravidez, em que a hCG mantém o corpo lúteo e os níveis altos de progesterona e estrógeno inibem FSH e LH.",
+  "estudante": "Em questões de hormônios, desenhe a cadeia: quem produz, o que estimula e quem é inibido.",
+  "trocar": [
+   [
+    "habilidade H14; dificílima.",
+    "habilidade H14; difícil (nota 743)."
+   ]
+  ]
+ },
+ "114": {
+  "argumento": "A H14 pede identificar padrões em processos vitais, como a defesa; aqui é reconhecer pela descrição, partículas sólidas englobadas por projeções da membrana, o processo de fagocitose usado pelas células de defesa.",
+  "estudante": "Associe o tipo de material (sólido ou líquido) e o jeito de entrar na célula ao nome do processo."
+ },
+ "115": {
+  "argumento": "A H24 pede usar a nomenclatura química para caracterizar transformações; aqui é ler no nome 3-metil-butanal a cadeia de 4 carbonos com metil no C3 e CHO no C1, e concluir que vem da oxidação do 3-metil-butan-1-ol.",
+  "estudante": "Para achar o reagente, desmonte o nome do produto e volte uma etapa na reação.",
+  "trocar": [
+   [
+    "habilidade H24; dificílima.",
+    "habilidade H24; difícil (nota 717)."
+   ]
+  ]
+ },
+ "116": {
+  "argumento": "A H8 pede identificar etapas na obtenção de recursos naturais; aqui o recurso é a flor de sal, e o passo é reconhecer que sol forte, clima seco e vento fazem a água do mar evaporar até o sal cristalizar: o método é a evaporação.",
+  "estudante": "Para nomear o método de separação, veja o que sai da mistura e o que fica.",
+  "trocar": [
+   [
+    "habilidade H8; dificílima.",
+    "habilidade H8; difícil (nota 747)."
+   ],
+   [
+    "O índice de acerto foi baixo (dificílima na escala do INEP).",
+    "O índice de acerto foi baixo (difícil na escala do INEP)."
+   ]
+  ]
+ },
+ "117": {
+  "argumento": "A H9 pede compreender os ciclos biogeoquímicos; aqui, no ciclo do nitrogênio, a tabela do biorreator mostra N orgânico caindo e NH₃ subindo, o que identifica a amonificação, feita por decompositores: a decomposição.",
+  "estudante": "Em tabela de ciclo, veja qual forma diminui e qual aumenta ao mesmo tempo: essa é a transformação.",
+  "trocar": [
+   [
+    "habilidade H9; \"impossível\" (a categoria mais difícil da escala).",
+    "habilidade H9; dificílima (nota 772)."
+   ]
+  ]
+ },
+ "118": {
+  "argumento": "A H25 pede caracterizar substâncias identificando etapas de sua obtenção; aqui a etapa decisiva é converter os 3,8 g de Cr₂O₃ obtidos de 1 L em 2,6 g de cromo, lembrando os 2 Cr por fórmula, e multiplicar pelos 5.000 L.",
+  "estudante": "Em análise de amostra, calcule para o volume pequeno e só no fim multiplique pelo total.",
+  "trocar": [
+   [
+    "habilidade H25; dificílima.",
+    "habilidade H25; difícil (nota 716)."
+   ]
+  ]
+ },
+ "119": {
+  "argumento": "A H20 pede caracterizar o movimento de corpos; aqui o movimento é o da água saindo do telhado a 4 m/s, inclinada 30°, e o passo é usar a componente horizontal constante, 4 × 0,87, durante os 0,6 s de queda, obtendo cerca de 2,1 m.",
+  "estudante": "Em lançamento oblíquo, separe o movimento horizontal (velocidade constante) do vertical (com gravidade).",
+  "trocar": [
+   [
+    "habilidade H20; dificílima.",
+    "habilidade H20; difícil (nota 720)."
+   ]
+  ]
+ },
+ "120": {
+  "argumento": "A H23 pede avaliar o uso de energia em ambientes específicos; aqui o ambiente é a órbita geoestacionária, e o passo é perceber que, visto do satélite, o Sol dá uma volta por dia, então os painéis giram com a velocidade da rotação da Terra.",
+  "estudante": "Quando algo precisa ficar apontado para o Sol, pense em como o Sol se move visto de onde o objeto está.",
+  "trocar": [
+   [
+    "habilidade H23; difícil.",
+    "habilidade H23; dificuldade mediana (nota 666)."
+   ]
+  ]
+ },
+ "121": {
+  "argumento": "A H10 pede analisar perturbações no ambiente e seus efeitos em sistemas produtivos; aqui é escolher, para o solo alcalino do feijão, o sulfato de amônio, que acidifica, descartando o sulfato de alumínio pelo alumínio e o HNO₃ pela aplicação direta.",
+  "estudante": "Para corrigir o solo, defina se precisa subir ou baixar o pH e depois aplique as restrições do texto.",
+  "trocar": [
+   [
+    "habilidade H10; dificílima.",
+    "habilidade H10; difícil (nota 740)."
+   ]
+  ]
+ },
+ "122": {
+  "argumento": "A H5 pede dimensionar circuitos elétricos; aqui é calcular a corrente em cada LED somando as correntes dos resistores de 1 kΩ à frente dele e comparar com o limiar de 25 mA, para 9 V e para 12 V.",
+  "estudante": "Em circuito com ramos, descubra quanta corrente passa por cada ponto antes de decidir o que acende.",
+  "trocar": [
+   [
+    "habilidade H5; dificílima.",
+    "habilidade H5; difícil (nota 747)."
+   ]
+  ]
+ },
+ "123": {
+  "argumento": "A H2 pede associar uma solução de transporte ao princípio científico correspondente; aqui o Hyperloop se move pela diferença de pressão entre trás e frente da cápsula, o mesmo princípio que faz o líquido subir no canudo.",
+  "estudante": "Para comparar tecnologias, nomeie o princípio físico de uma e procure-o nas alternativas.",
+  "trocar": [
+   [
+    "habilidade H2; difícil.",
+    "habilidade H2; dificuldade mediana (nota 661)."
+   ]
+  ]
+ },
+ "124": {
+  "argumento": "A H16 pede compreender o papel da evolução em processos biológicos; aqui o processo é a seleção estabilizadora, e o passo é prever que eliminar os extremos e preservar os intermediários deixa a população com predominância de heterozigotos.",
+  "estudante": "Para prever o efeito de uma seleção, veja quais fenótipos somem e quais genótipos correspondem aos que ficam.",
+  "trocar": [
+   [
+    "habilidade H16; difícil.",
+    "habilidade H16; dificuldade mediana (nota 652)."
+   ]
+  ]
+ },
+ "125": {
+  "argumento": "A H11 pede reconhecer limitações da biotecnologia considerando os processos biológicos envolvidos; aqui a limitação é um erro na produção de insulina recombinante, e o passo é saber que o ribossomo só confere o anticódon do RNAt, não o aminoácido.",
+  "estudante": "Para prever um erro na tradução, pergunte o que o ribossomo realmente confere em cada etapa.",
+  "trocar": [
+   [
+    "habilidade H11; dificílima.",
+    "habilidade H11; difícil (nota 692)."
+   ]
+  ]
+ },
+ "126": {
+  "argumento": "A H8 pede identificar etapas de processos de transformação de matérias-primas; aqui a etapa é a extração por solventes em ordem eluotrópica, e o passo é ordenar n-hexano, clorofórmio, etanol, metanol e água por polaridade.",
+  "estudante": "Para ordenar polaridade, observe na estrutura se há O–H e quanto de cadeia de carbono existe.",
+  "trocar": [
+   [
+    "habilidade H8; difícil.",
+    "habilidade H8; dificuldade mediana (nota 678)."
+   ]
+  ]
+ },
+ "127": {
+  "argumento": "A H17 pede relacionar informações em diferentes representações; aqui é cruzar o esquema das duas vias que saem da retina com o resultado do teste de melatonina, localizando a lesão do paciente 1 no córtex visual e a do paciente 2 na retina.",
+  "estudante": "Com um esquema de caminhos, veja qual trecho é comum e qual é exclusivo para localizar onde está a falha.",
+  "trocar": [
+   [
+    "habilidade H17; difícil.",
+    "habilidade H17; dificuldade mediana (nota 657)."
+   ]
+  ]
+ },
+ "128": {
+  "argumento": "A H7 pede selecionar critérios para comparar materiais pensando na saúde; aqui os critérios são dois: não reagir com a água, para manter o pH, e não ser tóxico, por estar em pomadas. Só o ZnO atende aos dois.",
+  "estudante": "Transforme cada exigência do texto num critério e elimine no quadro quem falha em algum.",
+  "trocar": [
+   [
+    "habilidade H7; dificuldade mediana.",
+    "habilidade H7; fácil (nota 576)."
+   ]
+  ]
+ },
+ "129": {
+  "argumento": "A H1 pede reconhecer fenômenos ondulatórios em contextos de uso; aqui é identificar no sinal do motor elétrico que tem o mesmo comprimento de onda do rádio AM e o cancela a interferência destrutiva.",
+  "estudante": "Quando duas ondas se encontram e se reforçam ou se anulam, o fenômeno é interferência."
+ },
+ "130": {
+  "argumento": "A H4 pede avaliar propostas de intervenção visando conservação e uso sustentável da biodiversidade; aqui a proposta são as RPPNs de Bonito, que recuperam matas ciliares e protegem araras enquanto geram renda com ecoturismo.",
+  "estudante": "Quando uma ação une proteção da natureza e renda, pense em desenvolvimento sustentável."
+ },
+ "131": {
+  "argumento": "A H4 pede avaliar propostas de intervenção considerando a sustentabilidade; aqui a proposta é trocar pedra e ácido no amaciamento do jeans por celulases de Trichoderma, e o passo é perceber que enzimas geram menos resíduos tóxicos.",
+  "estudante": "Para avaliar um processo novo, compare os resíduos que ele gera com os do processo antigo."
+ },
+ "132": {
+  "argumento": "A H3 pede confrontar interpretações científicas e de senso comum; aqui a expressão popular \"rolou uma química\" é explicada cientificamente por substâncias produzidas no corpo que circulam no sangue: os hormônios.",
+  "estudante": "Quando o texto parte de um ditado popular, procure o conceito científico que ele descreve."
+ },
+ "133": {
+  "argumento": "A H21 pede usar leis da termodinâmica para interpretar processos tecnológicos; aqui o processo é o termostato do ferro, e o passo é aplicar a dilatação térmica: a lâmina curva para cima porque o latão, embaixo, dilata mais que o aço.",
+  "estudante": "Em lâmina bimetálica, o metal que dilata mais fica do lado de fora da curva.",
+  "trocar": [
+   [
+    "habilidade H21; difícil.",
+    "habilidade H21; dificuldade mediana (nota 649)."
+   ]
+  ]
+ },
+ "134": {
+  "argumento": "A H28 pede associar características adaptativas ao ambiente; aqui a característica é o tipo de excreta nitrogenada, e o passo é ligar amônia, ureia e ácido úrico à quantidade de água disponível para eliminá-las.",
+  "estudante": "Para explicar uma adaptação, procure qual recurso do ambiente é escasso ou abundante para aquele animal.",
+  "trocar": [
+   [
+    "habilidade H28; difícil.",
+    "habilidade H28; dificuldade mediana (nota 640)."
+   ]
+  ]
+ },
+ "135": {
+  "argumento": "A H22 pede compreender a interação entre radiação e matéria em processos tecnológicos; aqui é usar o comportamento das ondas, controle da TV bloqueado por obstáculos e drone a quilômetros, para identificar infravermelho e ondas de rádio.",
+  "estudante": "Pelo alcance e pela capacidade de contornar obstáculos, deduza a faixa do espectro usada."
+ },
+ "136": {
+  "argumento": "A H12 pede resolver problemas com medidas de grandezas; aqui as grandezas são área lateral e volume de cilindros, e o passo decisivo é usar rh = RH para reduzir a razão dos volumes a R/r, que vale 9/4.",
+  "estudante": "Quando duas medidas são iguais, escreva essa igualdade e use-a para simplificar a outra razão.",
+  "trocar": [
+   [
+    "habilidade H12; dificílima.",
+    "habilidade H12; difícil (nota 884)."
+   ]
+  ]
+ },
+ "137": {
+  "argumento": "A H1 pede reconhecer representações dos números no contexto social; aqui a representação é \"R$ 31,3 mil\" de uma notícia, e o passo é reescrevê-la como 31.300 para ver que o algarismo 1 ocupa a casa do milhar e vale 1.000.",
+  "estudante": "Ao ver números abreviados com \"mil\" ou \"milhões\", escreva o número inteiro antes de analisá-lo."
+ },
+ "138": {
+  "argumento": "A H7 pede identificar características de figuras planas; aqui a característica é ser polígono regular, e o passo é conferir na malha lados e ângulos de cada figura: só o quadrado amarelo e o quadrado lilás formado pelos triângulos são regulares.",
+  "estudante": "Para dizer se um polígono é regular, meça na malha todos os lados, inclusive os diagonais.",
+  "trocar": [
+   [
+    "habilidade H7; dificílima.",
+    "habilidade H7; difícil (nota 906)."
+   ],
+   [
+    "O INEP classificou a questão como dificílima.",
+    "O INEP classificou a questão como difícil."
+   ]
+  ]
+ },
+ "139": {
+  "argumento": "A H10 pede identificar relações entre grandezas e unidades de medida; aqui é perceber que \"100 passos ao norte\" mede comprimento e que a unidade dessa grandeza no SI é o metro.",
+  "estudante": "Primeiro descubra qual grandeza está sendo medida; depois lembre a unidade padrão dela."
+ },
+ "140": {
+  "argumento": "A H4 pede avaliar a razoabilidade de um resultado em argumentos quantitativos; aqui é contar os escudos possíveis com 3 cores e regiões vizinhas diferentes, obter 18, e julgar correto o argumento que diz que isso basta para 16 equipes.",
+  "estudante": "Antes de aceitar um argumento com números, refaça a contagem e compare com a quantidade necessária."
+ },
+ "141": {
+  "argumento": "A H9 pede usar conhecimentos geométricos para escolher soluções de problemas do cotidiano; aqui é comparar o volume de hélio, 12 vezes o do cilindro, com o volume de cada balão esférico e arredondar para 22 pacotes de 5.",
+  "estudante": "Em problemas de compra, arredonde para cima quando a quantidade tem de dar conta de tudo.",
+  "trocar": [
+   [
+    "habilidade H9; dificílima.",
+    "habilidade H9; difícil (nota 854)."
+   ],
+   [
+    "O INEP classificou a questão como dificílima.",
+    "O INEP classificou a questão como difícil."
+   ]
+  ]
+ },
+ "142": {
+  "argumento": "A H26 pede analisar dados de uma tabela para construir argumentos; aqui é combinar, para cada carro, o gasto com gasolina nos 60.000 km e a manutenção, mostrando que o III tem a menor despesa total, R$ 38.000.",
+  "estudante": "Ao comparar opções numa tabela, calcule o custo total de cada uma em vez de olhar uma coluna só."
+ },
+ "143": {
+  "argumento": "A H29 pede usar estatística para construir argumentos; aqui o argumento é decidir quais personagens avançam, e o passo é calcular a média das cinco habilidades e comparar com 6, aceitando I (6,4) e III (exatamente 6).",
+  "estudante": "Ao usar média como critério, leia com atenção se o limite vale com \"igual\" ou só \"maior\"."
+ },
+ "144": {
+  "argumento": "A H4 pede avaliar a razoabilidade de um resultado numérico; aqui é encontrar o consumo inicial a partir de \"40% a menos dá 30.000 L\", aplicar as reduções sucessivas e verificar que 28.000 L cai na faixa do desconto tipo II.",
+  "estudante": "Porcentagens sucessivas se multiplicam; não some as reduções.",
+  "trocar": [
+   [
+    "habilidade H4; difícil.",
+    "habilidade H4; dificuldade mediana (nota 774)."
+   ]
+  ]
+ },
+ "145": {
+  "argumento": "A H24 pede usar dados de tabelas para fazer inferências; aqui a inferência é estimar os estrangeiros em 2015 a partir dos aumentos de 20% e 25%, usando a média de 22,5% aplicada duas vezes sobre 120.000.",
+  "estudante": "Para projetar um crescimento percentual, aplique a taxa sobre o valor do ano anterior, ano a ano.",
+  "trocar": [
+   [
+    "habilidade H24; difícil.",
+    "habilidade H24; dificuldade mediana (nota 800)."
+   ]
+  ]
+ },
+ "146": {
+  "argumento": "A H8 pede resolver problemas com conhecimentos geométricos; aqui é calcular o comprimento de cada arco da pista pela fração do ângulo central, somar com as retas e dobrar para as duas voltas, chegando a 7.110 m.",
+  "estudante": "Comprimento de arco é a fração da volta (ângulo ÷ 360°) vezes o comprimento da circunferência."
+ },
+ "147": {
+  "argumento": "A H20 pede interpretar gráfico cartesiano entre grandezas; aqui é marcar no gráfico de preços os intervalos em que cada produto sobe e cruzar os dois, sem perder as quedas do produto 1 em fevereiro e do produto 2 em maio.",
+  "estudante": "Em gráfico de duas linhas, analise cada uma separadamente antes de procurar o que têm em comum.",
+  "trocar": [
+   [
+    "habilidade H20; fácil.",
+    "habilidade H20; facílima (nota 562)."
+   ]
+  ]
+ },
+ "148": {
+  "argumento": "A H12 pede resolver problemas com medidas de grandezas; aqui é obter o lado da tampa pelo diâmetro da bola e o raio da abertura pelo triângulo 15² = 12² + a², já que a tampa fica 12 cm acima do centro.",
+  "estudante": "Quando um plano corta uma esfera, use Pitágoras entre o raio da esfera e a distância do plano ao centro."
+ },
+ "149": {
+  "argumento": "A H16 pede resolver problemas com grandezas diretamente proporcionais; aqui é usar a escala da miniatura, 7,4 ÷ 148 = 0,05, e aplicá-la ao diâmetro real de 403 cm, obtendo 20,15 cm.",
+  "estudante": "Em miniatura proporcional, ache a escala com a medida conhecida e aplique a mesma escala às outras."
+ },
+ "150": {
+  "argumento": "A H17 pede analisar a variação de grandezas para argumentar; aqui é calcular o tempo de cada caminho somando distância ÷ velocidade de cada trecho e concluir que o I é o mais rápido, embora o IV seja o mais curto.",
+  "estudante": "Em trajetos com várias velocidades, calcule o tempo de cada trecho e some."
+ },
+ "151": {
+  "argumento": "A H19 pede identificar a representação algébrica da relação entre grandezas; aqui é montar pela semelhança dos triângulos com vértice na chama a proporção H/20 = 140/X, que resulta na relação H · X = 2.800.",
+  "estudante": "Em problema de sombra, desenhe os triângulos semelhantes a partir da fonte de luz."
+ },
+ "152": {
+  "argumento": "A H15 pede identificar a relação de dependência entre grandezas; aqui é reconhecer que, com taxa de variação constante entre área agrícola e florestal, a relação é afim e decrescente, logo um segmento de reta descendo.",
+  "estudante": "Taxa constante gera reta; veja se uma grandeza sobe enquanto a outra desce para saber a inclinação.",
+  "trocar": [
+   [
+    "habilidade H15; dificuldade mediana.",
+    "habilidade H15; fácil (nota 658)."
+   ]
+  ]
+ },
+ "153": {
+  "argumento": "A H22 pede usar conhecimentos algébricos para argumentar; aqui o argumento é qual material forma a parede, e o passo é substituir os dados em q = k · A · ΔT / ℓ e isolar k, obtendo 0,8, o material II.",
+  "estudante": "Para identificar um material, isole na fórmula a grandeza que caracteriza o material."
+ },
+ "154": {
+  "argumento": "A H5 pede avaliar propostas de intervenção com conhecimentos numéricos; aqui a proposta é reprogramar a máquina de café para 50 funcionários com 3 usos, e o passo é dividir os 12.000 mL pelos 150 usos, obtendo 80 mL.",
+  "estudante": "Quando o total é fixo, descubra o novo número de partes e divida o total por ele."
+ },
+ "155": {
+  "argumento": "A H18 pede avaliar propostas envolvendo variação de grandezas; aqui a proposta é reajustar o preço mantendo o lucro de R$ 40 após custos subirem e com desconto de 20%, o que leva a 0,8P = 140, P = 175 e reajuste de R$ 55.",
+  "estudante": "Quando há desconto sobre o preço novo, divida pelo fator do desconto para achar o preço cheio."
+ },
+ "156": {
+  "argumento": "A H25 pede resolver problemas com dados de gráficos; aqui é calcular o limite de 80% de 50 °C, igual a 40 °C, e contar no gráfico as medições que o atingem ou ultrapassam: 45, 43, 42 e 40, quatro acionamentos.",
+  "estudante": "Calcule o valor-limite antes de olhar o gráfico e confira se o caso \"igual\" conta."
+ },
+ "157": {
+  "argumento": "A H1 pede reconhecer diferentes representações dos números; aqui é passar \"1.138,32 milhões de dólares\" para o número inteiro e depois para a notação científica 1,13832 × 10⁹.",
+  "estudante": "Para notação científica, escreva primeiro o número por extenso e conte quantas casas a vírgula anda.",
+  "trocar": [
+   [
+    "habilidade H1; difícil.",
+    "habilidade H1; dificuldade mediana (nota 773)."
+   ]
+  ]
+ },
+ "158": {
+  "argumento": "A H21 pede modelar situações com álgebra; aqui o passo decisivo é transformar a mistura em equação, (1,5 + x) / (10 + x) = 0,25, lembrando que o xarope adicionado aumenta também o volume total, e obter x = 4/3 L.",
+  "estudante": "Em problemas de mistura, escreva a quantidade do componente e o volume total depois da adição."
+ },
+ "159": {
+  "argumento": "A H2 pede identificar padrões numéricos; aqui o padrão é a sequência 32, 64, ..., 512 GB, que são potências de 2, e o passo é ajustar o expoente ao índice, 2ⁿ⁺⁴, e multiplicar por R$ 10.",
+  "estudante": "Para achar o termo geral, teste a fórmula com n = 1 e confira com o primeiro termo.",
+  "trocar": [
+   [
+    "habilidade H2; difícil.",
+    "habilidade H2; dificuldade mediana (nota 756)."
+   ]
+  ]
+ },
+ "160": {
+  "argumento": "A H18 pede avaliar propostas envolvendo variação de grandezas; aqui a proposta é a regra do vendedor, cada R$ 1 a menos na parcela exige R$ 10 a mais de entrada, aplicada à redução de 150 para 120: R$ 300 a mais.",
+  "estudante": "Quando o texto dá uma taxa de troca, calcule a variação e multiplique pela taxa.",
+  "trocar": [
+   [
+    "habilidade H18; dificuldade mediana.",
+    "habilidade H18; fácil (nota 660)."
+   ]
+  ]
+ },
+ "161": {
+  "argumento": "A H29 pede usar estatística para argumentar; aqui o argumento é a classificação de risco do investimento, e o passo é calcular o desvio padrão dos retornos (média 9%, variância 18, dₚ ≈ 4,24%) e enquadrá-lo abaixo de 5%.",
+  "estudante": "Para usar desvio padrão, siga a ordem: média, desvios, quadrados, média dos quadrados, raiz."
+ },
+ "162": {
+  "argumento": "A H10 pede identificar relações entre grandezas e unidades; aqui é transformar a definição do IMC, massa dividida pelo quadrado da altura, na unidade kg ÷ m², escrita como kg · m⁻².",
+  "estudante": "A unidade de uma fórmula se obtém fazendo com as unidades as mesmas contas feitas com os números."
+ },
+ "163": {
+  "argumento": "A H14 pede avaliar uma intervenção usando grandezas geométricas; aqui a intervenção é ampliar a área de isolamento de raio 30 km para 40 km, e o passo é calcular a coroa circular: 3 · 40² − 3 · 30² = 2.100 km².",
+  "estudante": "Aumento de área entre dois círculos é a diferença das áreas, não a área da diferença dos raios."
+ },
+ "164": {
+  "argumento": "A H11 pede usar escalas na leitura de representações; aqui é achar o lado real de 600 m pela raiz da área e representá-lo nas escalas 1:2.500 e 1:1.600, obtendo 0,24 m e 0,375 m, aumento de 0,14 m.",
+  "estudante": "Escala vale para comprimentos: ache o lado antes de aplicar a escala.",
+  "trocar": [
+   [
+    "habilidade H11; difícil.",
+    "habilidade H11; dificuldade mediana (nota 799)."
+   ]
+  ]
+ },
+ "165": {
+  "argumento": "A H17 pede analisar a variação de grandezas para argumentar; aqui o argumento é qual internet compensa, e o passo é converter 50 MB/s em 400 Mbps e comparar o custo por Mbps: R$ 0,25 em Y contra R$ 1,00 em X.",
+  "estudante": "Antes de comparar ofertas, coloque tudo na mesma unidade e calcule o preço por unidade.",
+  "trocar": [
+   [
+    "habilidade H17; dificuldade mediana.",
+    "habilidade H17; fácil (nota 685)."
+   ]
+  ]
+ },
+ "166": {
+  "argumento": "A H19 pede identificar a representação algébrica da relação entre grandezas; aqui é transformar a tarifa de R$ 40 até 5 m³ mais R$ 12 por m³ excedente na expressão V = 40 + 12(x − 5) = 12x − 20.",
+  "estudante": "Em tarifa com franquia, cobre a taxa só sobre o que passa do limite."
+ },
+ "167": {
+  "argumento": "A H27 pede calcular medidas de tendência central a partir de gráficos; aqui é ordenar as dez taxas de pobreza do gráfico e, por ser número par, tirar a média do 5º e do 6º valores: 26,28%.",
+  "estudante": "Para mediana, ordene os dados primeiro; com número par, faça a média dos dois do meio.",
+  "trocar": [
+   [
+    "habilidade H27; dificuldade mediana.",
+    "habilidade H27; fácil (nota 670)."
+   ]
+  ]
+ },
+ "168": {
+  "argumento": "A H30 pede avaliar uma intervenção com conhecimentos de estatística; aqui a intervenção é a nova máquina com média 5,6 cm, e o passo é exigir que o intervalo M ± 3d caiba entre 1,4 e 8,6 cm, o que dá d ≤ 1,0 cm.",
+  "estudante": "Com duas condições ao mesmo tempo, calcule as duas e fique com a mais restritiva.",
+  "trocar": [
+   [
+    "habilidade H30; dificílima.",
+    "habilidade H30; difícil (nota 870)."
+   ],
+   [
+    "O INEP classificou a questão como dificílima.",
+    "O INEP classificou a questão como difícil."
+   ]
+  ]
+ },
+ "169": {
+  "argumento": "A H28 pede resolver problemas de probabilidade; aqui é contar quem é homem ou foi imunizado, 15 homens mais 12 mulheres imunizadas, sem contar duas vezes os homens imunizados, e dividir 27 por 30.",
+  "estudante": "Em probabilidade com \"ou\", junte os dois grupos e retire quem foi contado duas vezes."
+ },
+ "170": {
+  "argumento": "A H3 pede resolver problemas com conhecimentos numéricos; aqui o passo é fazer o saldo por rodada: a caixa 1 perde 2, a 4 ganha 2 e as do meio não mudam. Assim a caixa 4 começou com 24, e a caixa 1 termina com 18.",
+  "estudante": "Em transferências repetidas, calcule o saldo de cada caixa por rodada."
+ },
+ "171": {
+  "argumento": "A H8 pede resolver problemas com conhecimentos geométricos; aqui é usar os pisos paralelos para acompanhar a inclinação de cada lance da escada, 32°, depois 35° e 30°, e obter x = 180° − 30° = 150°.",
+  "estudante": "Entre retas paralelas, trace uma paralela auxiliar em cada vértice para transportar os ângulos."
+ },
+ "172": {
+  "argumento": "A H26 pede analisar dados de tabelas para argumentar; aqui o argumento é quantos garçons contratar, e o passo é usar o pico de mesas de cada dia, dividir por 24 arredondando para cima e descontar os 3 garçons já existentes.",
+  "estudante": "Para dimensionar uma equipe, use o momento de maior demanda, não a média."
+ },
+ "173": {
+  "argumento": "A H28 pede resolver problemas de estatística; aqui é ligar média, soma e quantidade: (1,66n + 3,60) / (n + 2) = 1,67 dá n = 26, e a equipe nova tem 28 estudantes.",
+  "estudante": "Média vezes quantidade dá a soma; use isso para montar a equação.",
+  "trocar": [
+   [
+    "habilidade H28; difícil.",
+    "habilidade H28; dificuldade mediana (nota 805)."
+   ]
+  ]
+ },
+ "174": {
+  "argumento": "A H13 pede avaliar resultados de medições para construir um argumento; aqui é testar combinações das larguras 25, 35, 40, 60 e 75 cm que somem 150 cm com pelo menos dois tipos, mostrando que 2 peças não bastam e 3 (75 + 40 + 35) sim.",
+  "estudante": "Para achar o mínimo, teste primeiro com a menor quantidade possível e só depois aumente.",
+  "trocar": [
+   [
+    "habilidade H13; dificuldade mediana.",
+    "habilidade H13; fácil (nota 690)."
+   ]
+  ]
+ },
+ "175": {
+  "argumento": "A H23 pede avaliar intervenções usando álgebra; aqui a intervenção é abrir um segundo registro às 10 h, e o passo é usar V(t) = 20 + 5t para achar 16 h previstas e 70 m³ às 10 h, faltando 30 m³ em 2 h: 10 m³/h a mais.",
+  "estudante": "Leia os coeficientes da função: o número fixo é o ponto de partida e o que multiplica t é a vazão."
+ },
+ "176": {
+  "argumento": "A H24 pede usar dados de gráficos para fazer inferências; aqui a inferência é estender o crescimento linear de março a maio, 100 mil por mês, ignorando a queda de junho, até julho: 900 mil unidades.",
+  "estudante": "Para extrapolar, use só o trecho indicado no texto e conte quantos passos faltam até a data pedida."
+ },
+ "177": {
+  "argumento": "A H13 pede avaliar o resultado de uma medição para construir um argumento; aqui é calcular a área de cada muro como trapézio, (2,5 + 2) ÷ 2 × 40 = 90 m², dobrar para 180 m² e julgar que só o orçamento III é suficiente e sem sobra.",
+  "estudante": "Ao comparar orçamentos, calcule o valor correto e rejeite tanto o que falta quanto o que sobra.",
+  "trocar": [
+   [
+    "habilidade H13; dificílima.",
+    "habilidade H13; difícil (nota 870)."
+   ],
+   [
+    "O INEP classificou a questão como dificílima.",
+    "O INEP classificou a questão como difícil."
+   ]
+  ]
+ },
+ "178": {
+  "argumento": "A H23 pede avaliar propostas com conhecimentos algébricos; aqui é montar a inequação da nota ponderada, 4,0 + 0,5·F3 ≥ 8,5, sabendo que o empate basta porque o candidato 2 vence no desempate por ter F1 maior.",
+  "estudante": "Em disputa com regra de desempate, verifique se empatar já é suficiente."
+ },
+ "179": {
+  "argumento": "A H25 pede resolver problemas com dados de gráficos; aqui é comparar dia a dia as vendas da equipe Profissional com o dobro da Iniciante, aceitar só os dias 1 e 5 e somar as diferenças, 10 + 35 = 45.",
+  "estudante": "Ao filtrar dados por uma condição, faça uma tabela dia a dia e marque quem passa."
+ },
+ "180": {
+  "argumento": "A H6 pede interpretar a movimentação de objetos no espaço e sua representação no plano; aqui é seguir na planta o percurso do robô, aplicando a cada obstáculo o giro horário, anti-horário ou de 180°, até contar 11 toques.",
+  "estudante": "Em percurso com regras de giro, anote a direção atual a cada passo para não se perder."
+ }
+}
