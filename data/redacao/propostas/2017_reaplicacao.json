@@ -1,0 +1,75 @@
+{
+  "id": "2017_reaplicacao",
+  "ano": 2017,
+  "aplicacao": "reaplicacao",
+  "fonte_pdf": "https://download.inep.gov.br/educacao_basica/enem/provas/2017/P2_01_azul.pdf",
+  "paginas_pdf": [
+    19
+  ],
+  "tema": "Consequências da busca por padrões de beleza idealizados",
+  "instrucoes": [
+    "• O rascunho da redação deve ser feito no espaço apropriado.",
+    "• O texto definitivo deve ser escrito à tinta, na folha própria, em até 30 linhas.",
+    "• A redação que apresentar cópia dos textos da Proposta de Redação ou do Caderno de Questões terá o número de linhas copiadas desconsiderado para efeito de correção.",
+    "Receberá nota zero, em qualquer das situações expressas a seguir, a redação que:",
+    "• desrespeitar os direitos humanos.",
+    "• tiver até 7 (sete) linhas escritas, sendo considerada “texto insuficiente”.",
+    "• fugir ao tema ou que não atender ao tipo dissertativo-argumentativo.",
+    "• apresentar parte do texto deliberadamente desconectada do tema proposto."
+  ],
+  "textos_motivadores": [
+    {
+      "numero": "I",
+      "texto": [
+        "A beleza parece caminhar em uma linha tênue entre as escolhas do indivíduo e a imposição coletiva. Se, por um lado, cada um pode buscar a beleza da maneira que considerar melhor para si, por outro, cuidar da beleza torna-se um imperativo. Modelos funcionam como fonte de comparação social e a exposição às imagens idealizadas da mídia tem como efeito uma redução no nível de satisfação dos indivíduos com relação à própria imagem. Este processo de comparação social também influencia fortemente a autoestima do indivíduo. A percepção de uma discrepância acentuada entre o eu real e o eu ideal gera ansiedade e sentimento de insatisfação com relação ao seu autoconceito e, consequentemente, uma redução na sua autoestima. Na tentativa de atingir um ideal estético socialmente aceito, muitos se dedicam a uma luta incansável para esculpir o corpo perfeito e aproximar-se de um padrão de beleza."
+      ],
+      "fonte": "FONTES, O. A.; BORELLI, F. C.; CASOTTI, L. M. Como ser homem e ser belo? Um estudo exploratório sobre a relação entre masculinidade e o consumo de beleza. Disponível em: http://seer.ufrgs.br. Acesso em: 22 jun. 2015 (adaptado).",
+      "visual": false,
+      "regiao": {
+        "pagina": 1,
+        "x0": 0,
+        "x1": 628.1,
+        "top": 248.2,
+        "bottom": 391.7
+      },
+      "transcrito_da_imagem": false
+    },
+    {
+      "numero": "II",
+      "texto": [
+        "NAYANA JÁ OUVIU QUE QUANDO A MULHER É MAIS ALTA DO QUE O HOMEM, O CASAL FICA “FEIO”.",
+        "A NAYANA E O BETO TRANSBORDAM FELICIDADE, E NÃO ENTENDEM COMO ALGUÉM PODE ACHAR O AMOR ALGO FEIO."
+      ],
+      "fonte": "ROSSETTI, C. Disponível em: www.carolrossetti.com.br. Acesso em: 21 jul. 2017.",
+      "visual": true,
+      "regiao": {
+        "pagina": 1,
+        "x0": 0,
+        "x1": 328.2,
+        "top": 390.2,
+        "bottom": 673.9
+      },
+      "transcrito_da_imagem": true,
+      "descricao": "Ilustração de um casal abraçado e sorridente, em que a mulher é mais alta que o homem.",
+      "imagem": "data/redacao/img/2017_reaplicacao_textoII.png"
+    },
+    {
+      "numero": "III",
+      "texto": [
+        "Os transtornos alimentares mais relevantes em nosso contexto sociocultural são a anorexia e a bulimia nervosas. A anorexia nervosa se caracteriza pelo pavor descabido e inexplicável que a pessoa tem de engordar, com grave distorção da sua imagem corporal. Para atingir esse padrão de “beleza” inatingível, o anoréxico se submete a regimes alimentares bastante rigorosos e agressivos. Já a bulimia nervosa se caracteriza pela ingestão compulsiva e exagerada de alimentos, geralmente muito calóricos, seguida por um enorme sentimento de culpa em função dos “excessos” cometidos. Não podemos perder de vista que a formação da autoimagem corporal de cada pessoa está fortemente influenciada pela maneira como a sociedade “impõe” o que é ter um corpo esteticamente apreciável."
+      ],
+      "fonte": "SILVA, A. B. B. Bullying: mentes perigosas nas escolas. Rio de Janeiro: Objetiva, 2010 (adaptado).",
+      "visual": false,
+      "regiao": {
+        "pagina": 1,
+        "x0": 328.2,
+        "x1": 628.1,
+        "top": 390.2,
+        "bottom": 673.9
+      },
+      "transcrito_da_imagem": false
+    }
+  ],
+  "proposta": "A partir da leitura dos textos motivadores e com base nos conhecimentos construídos ao longo de sua formação, redija texto dissertativo-argumentativo em modalidade escrita formal da língua portuguesa sobre o tema “Consequências da busca por padrões de beleza idealizados”, apresentando proposta de intervenção que respeite os direitos humanos. Selecione, organize e relacione, de forma coerente e coesa, argumentos e fatos para defesa de seu ponto de vista.",
+  "conferido": true
+}

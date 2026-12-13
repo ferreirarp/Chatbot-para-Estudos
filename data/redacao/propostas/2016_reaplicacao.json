@@ -1,0 +1,90 @@
+{
+  "id": "2016_reaplicacao",
+  "ano": 2016,
+  "aplicacao": "reaplicacao",
+  "fonte_pdf": "https://download.inep.gov.br/educacao_basica/enem/provas/2016/2016_PV_reaplicacao_PPL_D2_CD13.pdf",
+  "paginas_pdf": [
+    18
+  ],
+  "tema": "Alternativas para a diminuição do desperdício de alimentos no Brasil",
+  "instrucoes": [
+    "• O rascunho da redação deve ser feito no espaço apropriado.",
+    "• O texto definitivo deve ser escrito à tinta, na folha própria, em até 30 linhas.",
+    "• A redação que apresentar cópia dos textos da Proposta de Redação ou do Caderno de Questões terá o número de linhas copiadas desconsiderado para efeito de correção.",
+    "Receberá nota zero, em qualquer das situações expressas a seguir, a redação que:",
+    "• tiver até 7 (sete) linhas escritas, sendo considerada “texto insuficiente”.",
+    "• fugir ao tema ou que não atender ao tipo dissertativo-argumentativo.",
+    "• apresentar proposta de intervenção que desrespeite os direitos humanos.",
+    "• apresentar parte do texto deliberadamente desconectada do tema proposto."
+  ],
+  "textos_motivadores": [
+    {
+      "numero": "I",
+      "texto": [
+        "Um terço dos alimentos produzidos no mundo é desperdiçado a cada ano – junto com toda a energia, mão de obra, água e produtos químicos envolvidos em sua produção e descarte. O Brasil tem 3,4 milhões de brasileiros que estão em situação de insegurança alimentar, o que representa 1,7% da população. Segundo relatório da FAO (Organização das Nações Unidas para a Alimentação e a Agricultura), de 2013, 805 milhões de pessoas, ou seja, 1 em cada 9 sofre de fome no mundo."
+      ],
+      "fonte": "Disponível em: www.bancodealimentos.org.br. Acesso em: 30 maio 2016 (adaptado).",
+      "visual": false,
+      "regiao": {
+        "pagina": 1,
+        "x0": 0,
+        "x1": 628.1,
+        "top": 264.6,
+        "bottom": 367.7
+      },
+      "transcrito_da_imagem": false
+    },
+    {
+      "numero": "II",
+      "texto": [
+        "O desperdício de alimentos no Brasil chega a 40 mil toneladas por dia, segundo pesquisa da Empresa Brasileira de Pesquisa Agropecuária (Embrapa). Anualmente, a quantia acumulada é suficiente para alimentar cerca de 19 milhões de pessoas diariamente."
+      ],
+      "fonte": "Disponível em: www.redebrasilatual.com.br. Acesso em: 30 de maio 2016.",
+      "visual": false,
+      "regiao": {
+        "pagina": 1,
+        "x0": 0,
+        "x1": 628.1,
+        "top": 366.2,
+        "bottom": 440.5
+      },
+      "transcrito_da_imagem": false
+    },
+    {
+      "numero": "III",
+      "texto": [
+        "O CAMINHO DO DESPERDÍCIO NO BRASIL",
+        "10% de todo o desperdício ocorre ainda na colheita; 50% ocorre no manuseio e transporte; 30% ocorre nas centrais de abastecimento (CEASAS); 10% são diluídos entre supermercados e consumidores."
+      ],
+      "fonte": "Disponível em: http://infograficos.oglobo.globo.com. Acesso em: 24 jun. 2016.",
+      "visual": true,
+      "regiao": {
+        "pagina": 1,
+        "x0": 0,
+        "x1": 323.1,
+        "top": 439.0,
+        "bottom": 663.9
+      },
+      "transcrito_da_imagem": true,
+      "imagem": "data/redacao/img/2016_reaplicacao_textoIII.png"
+    },
+    {
+      "numero": "IV",
+      "texto": [
+        "O desperdício de alimentos nas sociedades ricas resulta de uma combinação entre o comportamento do consumidor e a falta de comunicação ao longo da cadeia de abastecimento. Os consumidores não conseguem planejar suas compras de forma eficaz e, por isso, compram em excesso ou exageram no cumprimento das datas de validade dos produtos. Por outro lado, os padrões estéticos e de qualidade levam os distribuidores a rejeitar grandes quantidades de alimentos perfeitamente comestíveis. Nos países em desenvolvimento, as grandes perdas pós-colheita, ainda na fase inicial da cadeia alimentar, são o principal problema."
+      ],
+      "fonte": "Disponível em: www.onuverde.org.br. Acesso em: 30 maio 2016.",
+      "visual": false,
+      "regiao": {
+        "pagina": 1,
+        "x0": 323.1,
+        "x1": 628.1,
+        "top": 439.0,
+        "bottom": 663.9
+      },
+      "transcrito_da_imagem": false
+    }
+  ],
+  "proposta": "A partir da leitura dos textos motivadores seguintes e com base nos conhecimentos construídos ao longo de sua formação, redija texto dissertativo-argumentativo em modalidade escrita formal da língua portuguesa sobre o tema “Alternativas para a diminuição do desperdício de alimentos no Brasil”, apresentando proposta de intervenção, que respeite os direitos humanos. Selecione, organize e relacione, de forma coerente e coesa, argumentos e fatos para defesa de seu ponto de vista.",
+  "conferido": true
+}

@@ -1,0 +1,58 @@
+#!/usr/bin/env python3
+"""Lista das provas com redação já importadas no banco e o link oficial (INEP)
+do caderno que traz a proposta. Baixa os PDFs para .cache/enem/<ano>/.
+
+Até 2016 a redação ficava no caderno do 2º dia; de 2017 em diante, no 1º.
+Até 2019 os PDFs ficam em pastas diferentes do site do INEP (links tirados da
+página "provas-e-gabaritos/<ano>" do gov.br em 13/12/2026).
+
+Uso: python scripts/redacao/fontes.py   (baixa o que faltar)
+"""
+from __future__ import annotations
+
+import sys
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
+from comum import CACHE, baixar, contexto_ssl  # noqa: E402
+
+ANTIGO = "https://download.inep.gov.br/educacao_basica/enem/provas/"
+NOVO = "https://download.inep.gov.br/enem/provas_e_gabaritos/"
+
+# id da proposta -> (ano, aplicação, URL oficial do caderno, nome no cache)
+PROVAS: dict[str, tuple[int, str, str, str]] = {
+    "2016_regular": (2016, "regular", ANTIGO + "2016/2016_PV_impresso_D2_CD7.pdf", "2016_PV_impresso_D2_CD7.pdf"),
+    "2016_reaplicacao": (2016, "reaplicacao", ANTIGO + "2016/2016_PV_reaplicacao_PPL_D2_CD13.pdf", "2016_PV_reaplicacao_PPL_D2_CD13.pdf"),
+    "2017_regular": (2017, "regular", ANTIGO + "2017/2017_PV_impresso_D1_CD1.pdf", "2017_PV_impresso_D1_CD1.pdf"),
+    "2017_reaplicacao": (2017, "reaplicacao", ANTIGO + "2017/P2_01_azul.pdf", "2017_PV_reaplicacao_PPL_D1_CD1.pdf"),
+    "2018_regular": (2018, "regular", ANTIGO + "2018/2018_PV_impresso_D1_CD1.pdf", "2018_PV_impresso_D1_CD1.pdf"),
+    "2018_reaplicacao": (2018, "reaplicacao", ANTIGO + "2018/2018_PV_reaplicacao_PPL_D1_CD13.pdf", "2018_PV_reaplicacao_PPL_D1_CD13.pdf"),
+    "2019_regular": (2019, "regular", ANTIGO + "2019/2019_PV_impresso_D1_CD1.pdf", "2019_PV_impresso_D1_CD1.pdf"),
+    "2019_reaplicacao": (2019, "reaplicacao", ANTIGO + "2019/2019_PV_reaplicacao_PPL_D1_CD1.pdf", "2019_PV_reaplicacao_PPL_D1_CD1.pdf"),
+}
+for _ano in range(2020, 2025):
+    for _ap, _nome in (("regular", "impresso_D1_CD1"), ("reaplicacao", "reaplicacao_PPL_D1_CD1")):
+        _arq = f"{_ano}_PV_{_nome}.pdf"
+        PROVAS[f"{_ano}_{_ap}"] = (_ano, _ap, NOVO + _arq, _arq)
+# 2025: três aplicações; a de Belém usa os dias 3/4 e a reaplicação os dias 5/6.
+PROVAS["2025_regular"] = (2025, "regular", NOVO + "2025_PV_impresso_D1_CD1.pdf", "2025_PV_impresso_D1_CD1.pdf")
+PROVAS["2025_belem"] = (2025, "belem", NOVO + "2025_PV_impresso_D3_CD1.pdf", "2025_PV_impresso_D3_CD1.pdf")
+PROVAS["2025_reaplicacao"] = (2025, "reaplicacao", NOVO + "2025_PV_impresso_D5_CD1.pdf", "2025_PV_impresso_D5_CD1.pdf")
+PROVAS["2026_regular"] = (2026, "regular", NOVO + "2026_PV_impresso_D1_CD1.pdf", "2026_PV_impresso_D1_CD1.pdf")
+
+
+def caminho(pid: str) -> Path:
+    ano, _, _, nome = PROVAS[pid]
+    return CACHE / str(ano) / nome
+
+
+def baixar_todos() -> None:
+    ctx = contexto_ssl()
+    for pid, (_, _, url, _) in PROVAS.items():
+        destino = caminho(pid)
+        baixar(url, destino, ctx)  # não baixa de novo se já existe
+        print(f"{pid}: {destino.stat().st_size // 1024} KB")
+
+
+if __name__ == "__main__":
+    baixar_todos()
