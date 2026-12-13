@@ -7419,5 +7419,48 @@
     },
     "atualizado": "2026-12-09",
     "nota": "Alternativas A e B eram imagens e as demais texto; todas as expressões passadas para texto."
+  },
+  "2023-regular-D2-CD7-Q129": {
+    "campos": {
+      "blocos": [
+        {
+          "tipo": "texto",
+          "texto": "O Aldrin é um inseticida agrícola organoclorado\nsintético de baixa polaridade, cuja estrutura molecular\nsimétrica, de fórmula C₁₂H₈Cl₆, está representada na\nfigura. Introduzido na agricultura a partir da década de\n1950, esse composto apresenta alta persistência no meio\nambiente e acumulação nos organismos, sendo danoso\npara a saúde."
+        },
+        {
+          "tipo": "figura",
+          "imagem": "data/enem/2023/img/blocos/regular_D2_CD7_Q129_f1_ed.png",
+          "motivo": "figura"
+        },
+        {
+          "tipo": "texto",
+          "texto": "VIEGAS JÚNIOR, C. Terpenos com atividade inseticida: uma alternativa para\no controle químico de insetos. Química Nova, v. 26, n. 3, 2003 (adaptado).\n\nUm pesquisador coletou fluidos biológicos de indivíduos\nde uma população contaminada por esse inseticida agrícola.\nEle analisou amostras de saliva, sangue, lágrima, urina e\nleite quanto à presença dessa substância.\nEm qual dos fluidos o pesquisador provavelmente encontrou\na maior concentração dessa substância?"
+        }
+      ],
+      "enunciado": "O Aldrin é um inseticida agrícola organoclorado\nsintético de baixa polaridade, cuja estrutura molecular\nsimétrica, de fórmula C₁₂H₈Cl₆, está representada na\nfigura. Introduzido na agricultura a partir da década de\n1950, esse composto apresenta alta persistência no meio\nambiente e acumulação nos organismos, sendo danoso\npara a saúde.\nVIEGAS JÚNIOR, C. Terpenos com atividade inseticida: uma alternativa para\no controle químico de insetos. Química Nova, v. 26, n. 3, 2003 (adaptado).\nUm pesquisador coletou fluidos biológicos de indivíduos\nde uma população contaminada por esse inseticida agrícola.\nEle analisou amostras de saliva, sangue, lágrima, urina e\nleite quanto à presença dessa substância.\nEm qual dos fluidos o pesquisador provavelmente encontrou\na maior concentração dessa substância?"
+    },
+    "atualizado": "2026-12-10",
+    "nota": "Figura do Aldrin cortada embaixo (Cl Cl e o nome caíam no texto); recortada de novo."
+  },
+  "2025-regular-D2-CD7-Q107": {
+    "campos": {
+      "blocos": [
+        {
+          "tipo": "texto",
+          "texto": "A figura apresenta a herança genética de uma característica\na partir do cruzamento de insetos de uma mesma espécie."
+        },
+        {
+          "tipo": "figura",
+          "imagem": "data/enem/2025/img/blocos/regular_D2_CD7_Q107_f1_ed.png",
+          "motivo": "figura"
+        },
+        {
+          "tipo": "texto",
+          "texto": "Qual alternativa representa a proporção fenotípica da prole\nresultante do cruzamento entre indivíduos da primeira geração?"
+        }
+      ]
+    },
+    "atualizado": "2026-12-10",
+    "nota": "O texto de abertura estava dentro do recorte da figura; separado. A 4ª joaninha cortada nas alternativas A, B e D vem assim do próprio PDF."
   }
 }
