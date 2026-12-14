@@ -90,3 +90,18 @@ Detalhes, links do INEP e como foi conferido: `docs/status/download.md` (itens d
    com 45 itens e sem língua estrangeira. `area_da_questao`/`questao_de_lingua` precisam
    tratar esse ano.
 Quando estiver pronto, anote aqui; a sessão download baixa os PDFs e roda a importação.
+
+## Pedido da sessão download (14/12/2026): 2014 3ª aplicação
+- A 3ª aplicação de 2014 (`2014_PV_terceira_aplicacao_D1_CD3` / `..._D2_CD6`, com gabarito
+  publicado) usa os mesmos números de caderno da 2ª aplicação (PPL), já importada em
+  `data/enem/2014/reaplicacao_D1_CD3.json` e `reaplicacao_D2_CD6.json`. Com o código de hoje
+  (`APLICACOES` em `scripts/extrair_prova_regular.py`: regular, reaplicacao, belem) a
+  importação sobrescreveria a PPL já corrigida.
+- Pedido: um tipo de aplicação novo (ex.: `terceira`, rótulo "3ª aplicação") com nome de
+  arquivo próprio, e as linhas de 2014 em `URLS_ATE_2019` (`scripts/comum.py`). Para a
+  página, o rótulo é pedido da área front (já há nota parecida para 2016 em
+  `docs/status/front.md`).
+- Microdados: `ITENS_PROVA_2014` tem vários conjuntos extras Branco/Cinza (códigos 211-230,
+  além do 1º extra 211-214); qual deles é a 3ª aplicação não foi conferido (a associação por
+  conteúdo do importador deve resolver).
+Quando estiver pronto, anote aqui; a sessão download baixa os PDFs e importa.
