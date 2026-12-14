@@ -13,3 +13,14 @@
   Ponto de partida: 3 891 fichas a ajustar; sem habilidade do INEP (regra não se aplica):
   2016 3ª aplicação (185), 2026 (185), 2021 regular D2 Q138 (anulada).
 - 13/12/2026: em andamento: 2025 (6 provas) e 2024 (4 provas).
+- 14/12/2026: **Para a sessão 7 — nível de dificuldade é relativo e desalinha as fichas.**
+  `gerar_banco.py` (linhas 43-78) divide a faixa de notas da área em 7 níveis; a faixa muda
+  quando entra prova nova. Teste (sem commit): com 2011-2015 no banco, ~480 questões antigas
+  mudam de nível (2024: 63; 2025: 84; 2016-2023: 28 a 62 por ano), e o texto "Dados do INEP"
+  das fichas passa a contradizer a página. Sugestão: faixas fixas de nota (ex.: cortes a cada
+  100 pontos) ou a ficha citar só a nota. Até decidir, a revisão não alinha nível à mão: o
+  alinhamento será feito por script (`regra10.py checar` lista as divergências) quando o banco
+  estabilizar. O teste também deu 446 avisos "dificuldade sem calibração", inclusive em
+  2019 regular D2 Q177-180 — conferir se é esperado.
+- 14/12/2026: regra 10 concluída em 2024 e 2025 (10 provas, 0 avisos). Em andamento:
+  2016 regular D1/D2 e 2023 (4 provas). Depois: 2022, 2017-2021 e banco de 200.
