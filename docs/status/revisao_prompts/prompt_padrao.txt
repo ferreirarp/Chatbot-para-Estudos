@@ -1,0 +1,34 @@
+PROVA = 2022_reaplicacao_D2_CD7
+
+Você escreve, para uma prova do ENEM, o argumento que liga a habilidade do INEP à explicação de cada ficha de comentário. Repositório: /home/user/Chatbot-para-Estudos (não faça git commit/push; não edite nenhum arquivo além do indicado). Escreva em português do Brasil. Se precisar de arquivo temporário, use /tmp/claude-0/s/993445151978/scratchpad/PROVA_<nome> (outras sessões usam a mesma pasta).
+
+## Contexto
+A regra 10 de docs/comentarios_enem.md (leia as regras 1-10, é curto) exige que a `professor.analise` de cada ficha tenha pelo menos um argumento que diga qual passo da resolução exercita o que a habilidade do INEP descreve, com as palavras da questão. Hoje as fichas só citam o código no parágrafo "**Dados do INEP:**", o que não conta. Rode `checar PROVA` para ver quais faltam ("sem_codigo" e "sem_argumento") e quais têm nível de dificuldade diferente do banco.
+
+As fichas NÃO são editadas à mão nem pelos lotes: você escreve um arquivo de complemento, e o script `scripts/fichas_enem/regra10.py` aplica.
+
+## Ferramentas
+- `python3 scripts/fichas_enem/regra10.py mostrar PROVA [ini fim]` — por ficha: gabarito, código e texto da habilidade, dificuldade do banco, resumo, resolução, análise atual, dica. Leia em blocos de ~10 questões.
+- `python3 scripts/fichas_enem/ver.py <prova-com-hifens> ini fim` (ex.: 2022-reaplicacao-D2-CD7) — enunciado original, se o resumo não bastar.
+- `python3 scripts/fichas_enem/regra10.py aplicar PROVA` e `python3 scripts/fichas_enem/regra10.py checar PROVA` — aplica e confere.
+
+## O que escrever
+Arquivo `scripts/fichas_enem/regra10/PROVA.json` (crie, ou complete se já existir). Chave igual à da ficha. Exemplos prontos: `scripts/fichas_enem/regra10/2025_regular_D2_CD7.json` e `2025_belem_D1_CD1.json`.
+
+```json
+{"91": {"argumento": "A H7 pede selecionar um critério para comparar materiais; aqui o critério certo é a área de superfície dos poros, e não massa, dureza ou densidade, porque a adsorção acontece na superfície. É essa escolha de parâmetro que separa D dos distratores.",
+        "estudante": "Para comparar dois materiais, escolha a propriedade que explica o efeito pedido: aqui, a área de superfície.",
+        "trocar": [["...dificuldade mediana.", "...dificuldade fácil (nota 593)."]]},
+ "92": {"trocar": [["...difícil...", "...mediana..."]]}}
+```
+
+- `argumento` (obrigatório nas fichas que falham no checar): 1 a 3 frases, 25 a 70 palavras. Cita o código exato da habilidade (ex.: "A H7 pede ...") e diz o que, NESTA questão, corresponde à habilidade: o passo decisivo, com elementos concretos do enunciado. Proibido: só repetir o texto da habilidade; frases genéricas que serviriam para qualquer questão; fatos novos não presentes na ficha ou no enunciado (regra 1: nada inventado). Se a habilidade parecer pouco ligada à questão, diga honestamente qual aspecto dela a questão toca. Se citar uma conta, refaça-a em Python antes.
+- `estudante` (opcional, mas faça na maioria): uma frase simples, até 25 palavras, sem o código, que diga ao aluno a "habilidade" a treinar em linguagem direta. Não repita a dica que já existe.
+- `trocar` (opcional): pares [texto antigo exato, texto novo] aplicados à análise. Use para: (a) alinhar o nível de dificuldade do parágrafo "Dados do INEP" ao banco (o checar lista as divergências; o nível do banco é relativo e mudou quando entraram outros anos); (b) alinhar frases de nível em outros parágrafos ("dificílima segundo o INEP", "nível impossível") para que a ficha não se contradiga; (c) remover paráfrase errada da habilidade que não corresponde ao texto oficial. Entrada só com `trocar` (sem argumento) é aceita. O texto antigo precisa existir exatamente na análise. Não mude mais nada.
+
+Questões anuladas ou descartadas da nota com habilidade: faça o argumento normalmente. Fichas sem habilidade no banco: pule.
+
+## Ao terminar
+1. Rode `aplicar` e depois `checar`; corrija até 0 sem código e 0 sem argumento. IGNORE as linhas "nível ... diferente do banco": não faça trocas de nível (tipos a e b); isso será feito por script no fim, porque o banco ainda vai mudar.
+2. Rode `python3 scripts/comentarios.py` e confira "0 erro(s)".
+3. Responda em até 12 linhas: nº de argumentos, nº de trocas por tipo (a/b/c), e problemas vistos nos dados ou na ficha (gabarito estranho, alternativa desalinhada, conta suspeita) com o número da questão — relate, não corrija.

@@ -247,7 +247,14 @@ Regra 10 (habilidade argumentada na análise), sessão de revisão (14/12/2026):
 - Regra 10 concluída: `checar` dá 0 sem código e 0 sem argumento em todas as provas. Sem habilidade do INEP (regra não se aplica): 2016 reaplicação, 2026 e 2021 reg D2 Q138 (anulada).
 - Nível de dificuldade é relativo à faixa de notas do banco: com 2011-2015 no
   banco, ~480 questões antigas mudam de nível e o "Dados do INEP" das fichas
-  fica desatualizado. Decisão pendente da sessão 7 (ver `docs/status/revisao.md`).
+  fica desatualizado.
+- **Decisão (14/12/2026): o nível de dificuldade é calculado no final.**
+  1) Ninguém recalcula nem corrige o nível das fichas até entrarem os anos que faltam
+     (2014, 2011, 2010 e 2009). As outras partes das fichas seguem normalmente.
+  2) Com o banco completo, `calibrar()` (`scripts/gerar_banco.py`) roda uma vez e os cortes
+     das 7 faixas são gravados num arquivo fixo do repositório. Daí em diante `nivel()` usa
+     esses cortes fixos e não recalcula a régua, nem para anos novos.
+  3) Só então o parágrafo de nível das fichas ("Dados do INEP") é gerado, uma vez.
 
 ## 5. Manutenção e pendências técnicas
 - **Botões da página:** testar de ponta a ponta. Abrir a página publicada
@@ -285,3 +292,36 @@ Regra 10 (habilidade argumentada na análise), sessão de revisão (14/12/2026):
 - Fichas no formato novo: campo `dica` (estudante) e bloco `professor` (`analise`, `em_sala`, `atualidades`, `recursos`). Todas as fichas (287) já estão no formato novo.
 - Modo **administrador** (07/12/2026): mesmas pessoas que veem o professor (dono e editores; localmente, quem abre o arquivo). Só nele aparecem "Editar questão/imagem", o grupo "Edições" (+ Nova questão, baixar edições) e "Manutenção do banco". O professor fica só com comentários e montagem de prova.
 - Limite: o conteúdo do professor vai junto no código da página; um aluno com conhecimento técnico consegue lê-lo. Não guardar ali nada que precise ser sigiloso.
+
+## 6. Coordenação das sessões paralelas (estado em 14/12/2026)
+
+Regras e divisão de arquivos: `docs/sessoes.md`. Situação de cada sessão: `docs/status/*.md`.
+Sessões criadas em 10/12/2026 (tag `enem-paralelo`, todas no branch
+`claude/enem-question-extraction-e6x0c5`):
+
+| Sessão | ID |
+|---|---|
+| 1 Download | session_01JkFeWmhFNFaK8uoRpDabAe |
+| 2 Correção | session_01JkFeWoQsAyuBqRxRbH4MJd |
+| 3 Fichas | session_01JkFeWnvmjHjgC9XDpYA2iF |
+| 4 Revisão | session_01JkFeWpNSrMzqRTZfxkEWUn |
+| 5 Redação | session_01JkFeWmDWk7kmWikdDaaS9J |
+| 6 Front | session_01JkFeWnK7dfvS3MVhybQ9CS |
+| 7 Back | session_01JkFeWjzHzMyiggjfN9NvtL |
+
+Pendências de coordenação (o detalhe está nos status):
+- **2011-2015:** importados e corrigidos; banco regenerado com 2011-2026 (5935 questões,
+  commit d1ba09a), ainda não publicado. Faltam fichas (sessão 3), revisão e publicação (sessão 4).
+- **Bloqueados à espera da sessão 7:** 2014 3ª aplicação; 2011 2ª aplicação/PPL (sem gabarito
+  publicado); 2010 (gabarito só marcado no caderno); 2009 (4 cadernos numa tabela); escala de
+  CN 2011 não reproduzida. 2016 2ª aplicação: opcional, não importada.
+- **Nível de dificuldade:** decisão na seção 4 (calcular no final, régua congelada). Não
+  perguntar de novo.
+- **Redação:** 22 comentários com `revisado: false`, aguardando leitura humana.
+- **Back, em aberto:** defeito 7 (alternativa-imagem com título deslocado) não investigado;
+  defeito 6 (rótulo de eixo fora da figura) só em parte; 121 questões editadas à mão não
+  receberam a melhoria do extrator (lista em `docs/status/questoes-editadas-a-mao.md`);
+  `questoes.html` ~linha 1246 tem a restrição `!o.blocos` que saiu do `gerar_banco`.
+- **Fichas:** links pendentes de 2016 (~122) e de 2018/2019 (seção 4) — conferir em `docs/status/fichas.md`.
+- **Front:** teste visual da página no navegador ainda não feito.
+- A coordenadora não repassa relatórios das sessões filhas; a dona lê `docs/status/`.

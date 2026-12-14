@@ -36,6 +36,57 @@
   defeito 6 (rótulo de eixo fora da figura) só em parte.
   **Para a sessão 2/4:** regenerem o banco (`python scripts/gerar_banco.py`); dados e
   `gerar_banco.py` mudaram. **Para a sessão de edições:** as 121 questões editadas podem
-  ganhar com uma revisão contra a extração nova (lista em `/tmp` desta sessão; peçam que eu
-  regenero). **Para quem cuida da página:** `questoes.html` linha ~1246 tem a mesma
+  ganhar com uma revisão contra a extração nova (lista em
+  `docs/status/questoes-editadas-a-mao.md`). **Para quem cuida da página:** `questoes.html` linha ~1246 tem a mesma
   restrição `!o.blocos` que tirei do `gerar_banco`.
+- 14/12/2026: **Decisão (14/12/2026): o nível de dificuldade é calculado no final.**
+  1) Ninguém recalcula nem corrige o nível das fichas até entrarem os anos que faltam
+     (2014, 2011, 2010 e 2009). As outras partes das fichas seguem normalmente.
+  2) Com o banco completo, `calibrar()` (`scripts/gerar_banco.py`) roda uma vez e os cortes
+     das 7 faixas são gravados num arquivo fixo do repositório. Daí em diante `nivel()` usa
+     esses cortes fixos e não recalcula a régua, nem para anos novos.
+  3) Só então o parágrafo de nível das fichas ("Dados do INEP") é gerado, uma vez.
+  (registro em `docs/plano.md`, seção 4).
+
+## Pendências da sessão back (estado em 14/12/2026)
+- **Defeito 6 (rótulo de eixo fora da figura):** só em parte. Uma versão intermediária
+  (absorver linhas miúdas em figuras) resolvia estes casos, mas cortava outras figuras e foi
+  retirada: 2021 reapl D2 Q136, 2019 reapl D2 Q138, 2023 reg D1 Q076, 2017 reg D2 Q119
+  (Lapachol), 2018 reapl D2 Q171. Bom ponto de partida para retomar.
+- **Defeito 7 (alternativa-imagem com título deslocado):** não investigado.
+- **Reconstrução do banco:** `data/banco_questoes.js` ainda não foi regenerado depois das
+  mudanças de 14/12 (código e 73 questões). Pedido às sessões 2/4; o teste local gerou sem erro.
+- **14 questões com conflito** (o dado no repositório já era diferente da extração antiga;
+  a melhoria não foi aplicada, conferir à mão): 2023-reaplicacao-D2-CD7-Q127,
+  2023-regular-D2-CD7-Q110, 2023-regular-D2-CD7-Q145, 2024-reaplicacao-D2-CD7-Q152,
+  2024-reaplicacao-D2-CD7-Q166, 2024-regular-D2-CD7-Q119, 2024-regular-D2-CD7-Q128,
+  2024-regular-D2-CD7-Q131, 2024-regular-D2-CD7-Q132, 2024-regular-D2-CD7-Q148,
+  2025-reaplicacao-D2-CD7-Q121, 2025-regular-D2-CD7-Q130, 2026-regular-D2-CD7-Q104,
+  2026-regular-D2-CD7-Q142.
+- **121 questões editadas à mão** fora da melhoria: `docs/status/questoes-editadas-a-mao.md`.
+- **Página:** `questoes.html` ~linha 1246 ainda tem `!o.blocos` (área front).
+- **Regra 10:** virar erro quando os avisos zerarem (a sessão de fichas avisa aqui).
+- **Nível de dificuldade:** cortes fixos depois de 2014/2011/2010/2009 (decisão acima).
+- **Ferramentas de comparação antes/depois** guardadas em
+  `scripts/ferramentas/comparar_extracao/` (ver `LEIAME.md` lá). Use-as antes de aplicar
+  qualquer nova correção do extrator.
+
+## Pedido da sessão download (14/12/2026): importar 2011 2ª aplicação, 2010 e 2009
+Detalhes, links do INEP e como foi conferido: `docs/status/download.md` (itens de 14/12/2026).
+1. **Gabarito pelos microdados.** Nesses três anos não há gabarito em tabela de texto que
+   `ler_gabarito` leia (2010: só "com_gab" marcado no caderno; 2009: 4 cadernos lado a lado;
+   2011 2ª aplicação: sem gabarito publicado). O `ITENS_PROVA_<ano>.csv` traz o gabarito por
+   posição (`CO_POSICAO`, `TX_GABARITO`; "X" = anulada). Pedido: o importador usar essa tabela
+   como fonte do gabarito quando o PDF não existir. Códigos `CO_PROVA`:
+   - 2011 2ª aplicação: 134 CH e 133 CN (Branco, D1 CD3), 135 LC e 136 MT (Cinza, D2 CD6).
+     O dicionário de 2011 não lista esses códigos: conferir algumas questões ao importar.
+   - 2010: regular 85-100, 2ª aplicação 101-116 (4 cores por área; casar cor com caderno
+     CD1-CD8 pela capa do PDF).
+   - 2009: regular 49-64 (conferida: 45/45 contra o gabarito oficial). 2ª aplicação (65-80)
+     sem PDF publicado: não importar.
+2. **Perfis de página novos:** 2010 (608,9 e 655,9 pt) e 2011 2ª aplicação D1 (623,1 pt,
+   hoje cairia no perfil "2018a" sem medir).
+3. **Ordem das áreas em 2009:** 1º dia CN (1-45) e CH (46-90), o contrário de 2010-2016; LC
+   com 45 itens e sem língua estrangeira. `area_da_questao`/`questao_de_lingua` precisam
+   tratar esse ano.
+Quando estiver pronto, anote aqui; a sessão download baixa os PDFs e roda a importação.
