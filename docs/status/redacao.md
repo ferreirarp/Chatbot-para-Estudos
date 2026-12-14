@@ -9,5 +9,6 @@
     (fora do git: rode antes de publicar).
   - **Para a sessão back:** acrescentar `data/redacao/pacotes/` ao `.gitignore` (o arquivo não é
     da minha área). Até lá, ninguém deve dar `git add` nessa pasta.
-  - Comentários por tema: em produção, de 2026 para trás. Cada lote novo entra em
-    `data/redacao/comentarios/` e no `redacao.js`; o formato já está na seção 5 do documento.
+  - Comentários por tema: **prontos para o front** (22 de 22) em `data/redacao/comentarios/`
+    e no `redacao.js`, no formato da seção 5 do documento. Todos com `revisado: false`:
+    cada repertório tem fonte e link vistos por busca, mas falta revisão humana (professora).
