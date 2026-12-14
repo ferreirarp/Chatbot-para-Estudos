@@ -12,3 +12,11 @@
   Divergências de gabarito: nenhuma. Observações: 3ª aplic. D2 Q156 (a página da Assaad cita C e E,
   conclui E = gabarito) e Q164 (a Assaad parece trocar os eixos; letra D certa).
 - Aguardando 2015 "corrigido" em `docs/status/correcao.md`.
+- 14/12/2026: **Decisão (14/12/2026): o nível de dificuldade é calculado no final.**
+  1) Ninguém recalcula nem corrige o nível das fichas até entrarem os anos que faltam
+     (2014, 2011, 2010 e 2009). As outras partes das fichas seguem normalmente.
+  2) Com o banco completo, `calibrar()` (`scripts/gerar_banco.py`) roda uma vez e os cortes
+     das 7 faixas são gravados num arquivo fixo do repositório. Daí em diante `nivel()` usa
+     esses cortes fixos e não recalcula a régua, nem para anos novos.
+  3) Só então o parágrafo de nível das fichas ("Dados do INEP") é gerado, uma vez.
+  (registro em `docs/plano.md`, seção 4).

@@ -247,7 +247,14 @@ Regra 10 (habilidade argumentada na análise), sessão de revisão (14/12/2026):
 - Regra 10 concluída: `checar` dá 0 sem código e 0 sem argumento em todas as provas. Sem habilidade do INEP (regra não se aplica): 2016 reaplicação, 2026 e 2021 reg D2 Q138 (anulada).
 - Nível de dificuldade é relativo à faixa de notas do banco: com 2011-2015 no
   banco, ~480 questões antigas mudam de nível e o "Dados do INEP" das fichas
-  fica desatualizado. Decisão pendente da sessão 7 (ver `docs/status/revisao.md`).
+  fica desatualizado.
+- **Decisão (14/12/2026): o nível de dificuldade é calculado no final.**
+  1) Ninguém recalcula nem corrige o nível das fichas até entrarem os anos que faltam
+     (2014, 2011, 2010 e 2009). As outras partes das fichas seguem normalmente.
+  2) Com o banco completo, `calibrar()` (`scripts/gerar_banco.py`) roda uma vez e os cortes
+     das 7 faixas são gravados num arquivo fixo do repositório. Daí em diante `nivel()` usa
+     esses cortes fixos e não recalcula a régua, nem para anos novos.
+  3) Só então o parágrafo de nível das fichas ("Dados do INEP") é gerado, uma vez.
 
 ## 5. Manutenção e pendências técnicas
 - **Botões da página:** testar de ponta a ponta. Abrir a página publicada

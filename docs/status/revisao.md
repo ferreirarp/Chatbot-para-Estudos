@@ -100,3 +100,11 @@
 - Pendências antigas para a sessão 2 (2024/2025, ainda não lançadas): 2025 rea D2 Q117
   "1 g/mol" e Q170 unidades a conferir; Q92 tabela; alternativas E coladas à referência;
   enunciados cortados em 2024 reg D2.
+- 14/12/2026: **Decisão (14/12/2026): o nível de dificuldade é calculado no final.**
+  1) Ninguém recalcula nem corrige o nível das fichas até entrarem os anos que faltam
+     (2014, 2011, 2010 e 2009). As outras partes das fichas seguem normalmente.
+  2) Com o banco completo, `calibrar()` (`scripts/gerar_banco.py`) roda uma vez e os cortes
+     das 7 faixas são gravados num arquivo fixo do repositório. Daí em diante `nivel()` usa
+     esses cortes fixos e não recalcula a régua, nem para anos novos.
+  3) Só então o parágrafo de nível das fichas ("Dados do INEP") é gerado, uma vez.
+  (registro em `docs/plano.md`, seção 4).
