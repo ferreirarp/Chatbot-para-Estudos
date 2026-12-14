@@ -65,3 +65,18 @@
   6 paráfrases de habilidade (reg D2 132, 167, 170; rea D2 147, 151, 153). Para a sessão 2:
   reg D2 Q117 resolução publicada traz a alternativa D com outro texto (conferir no PDF).
   Rea D1 Q78: gabarito E depende de conhecimento externo ao texto (o argumento diz isso).
+- 14/12/2026: **2019: revisado e publicado** (regra 10 nas 4 provas, 370 fichas; página
+  versão 74). Rea D2 Q170: nota de bastidor ("o limite de buscas desta sessão acabou")
+  retirada pelo complemento. Relatos (fichas já registram): reg D1 Q42 Agatha Edu aponta C
+  (gabarito D); Q80 resolução cita fatos fora do texto; rea D1 Q25/Q43 resoluções externas
+  divergem; rea D2 Q140 Assaad aponta E (oficial D). Para a sessão 2: reg D2 Q136-Q180 sem
+  nível no banco; reg D2 Q170 dose "500 mg/kg" conferir no PDF.
+- 14/12/2026: **2018: revisado e publicado** (regra 10 nas 4 provas, 370 fichas; página
+  versão 74). Relatos: reg D1 Q51 argumento ontológico atribuído a Tomás (conferir); Q15
+  Descomplica aponta C; rea D1 Q51 o enunciado diz "Pernault"/séc. XVIII (Perrault, 1674);
+  rea D2 Q113 o caso real BRAF-KIAA1549 é duplicação em tandem (gabarito diz translocação).
+  Para a sessão 7: o `checar` lê "fácil" dentro de "muito fácil" (falso aviso de nível em
+  2018 rea D1 2-espanhol); alinhamento de nível segue pendente de script.
+- Pendente (sessão 4): notas de bastidor ("limite de buscas da sessão", "nesta sessão") ainda
+  aparecem em 2019 reg D2, 2018 reg D2, 2017 reg D2, 2017 rea D1 e 2024 reg D1; corrigir por
+  trocas nos complementos depois que 2017 terminar.
