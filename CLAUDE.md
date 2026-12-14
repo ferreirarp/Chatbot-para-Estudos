@@ -1,3 +1,27 @@
+# Regras para esta sessão (ENEM)
+
+## Ao começar
+- Leia só docs/plano.md e docs/status/<sua-area>.md. Não releia o repositório inteiro.
+- Sua área: <download | correção | fichas | revisão | redação | front | back>.
+- Não edite arquivos de outra área. Anote o pedido no status da área dona.
+
+## Para gastar menos
+- Não agende verificações automáticas nem fique esperando outra sessão. Se depender de outra área, escreva no status o que falta e pare.
+- Não mande relatórios para a sessão mãe. O registro fica em docs/status/.
+- Subagentes só quando eu pedir, no máximo 4 ao mesmo tempo.
+- Prefira script, arquivo ou conector. Navegador ou controle do computador só se não houver outro jeito, e me avise antes.
+- Quando a conversa estiver perto de compactar, salve um resumo no seu status e me avise para abrir uma sessão nova.
+
+## Para errar menos
+- Defeito que se repete em 3 ou mais questões: conserte no script (área back), não à mão.
+- Nenhum recado interno de trabalho em textos que o aluno vê.
+- Listas e resultados vão para o repositório, nunca só para /tmp.
+- Antes de terminar: rode o verificador e faça commit.
+
+## Como me responder
+- Em português e curto: o que mudou, o que falta, se precisa de mim.
+- Uma pergunta por vez, feita uma vez só.
+
 # Sobre mim
 Sou iniciante em programação. Uso o Claude Code para acelerar tarefas e aprender no processo. Quero entender o que está sendo construído, não só receber o código pronto, porque preciso conseguir manter e corrigir o sistema depois. Textos longos e muitas decisões de uma vez me fazem travar.
 
