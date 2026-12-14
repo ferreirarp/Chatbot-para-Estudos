@@ -29,3 +29,15 @@
   5. "E vazia" quase não aparece em 2014 (reg. D1 Q68, reap. D2 Q142); título da área no fim da alternativa E (reg. D1 Q45, reg. D2 Q95-ingles, reap. D2 Q95-ingles).
   6. Legendas de foto dentro da imagem da alternativa (reg. D1 Q16).
   7. Continua valendo o item 7 de 2015 (`gerar_banco.py` inclui anos não corrigidos; hoje 2011-2013).
+- 14/12/2026: 2013: corrigido; banco regenerado.
+  - Revisadas: as 208 questões com figura/alternativa-imagem (regular D1 49, regular D2 59, 2ª aplicação D1 51, 2ª aplicação D2 49) + comparação automática texto JSON × PDF em todas + amostra visual de texto ≥15 por prova (18, 15, 16, 19).
+  - 151 corrigidas em `edicoes.json` (regular D1 39, regular D2 32, 2ª aplicação D1 50, 2ª aplicação D2 30); 2013 entrou no banco com 370 questões, 0 "(cid:", todas com gabarito. Banco gerado sem 2011-2012. Outros anos sem nenhuma mudança.
+  - Não corrigido (vem do PDF): reg. D1 Q85 "dispostivo"; reap. D1 Q64 "H₂0" (zero); reap. D2 Q177 glifo "¿"; reap. D2 Q161 "graças á" (dentro da figura). Q126 reap. D2 anulada pelo INEP.
+- Defeitos recorrentes de 2013 (para a sessão 7, back):
+  1. "E vazia" volta forte: ≈91 questões (reap. D1 43 de 90; reg. D1 26; reg. D2 13; reap. D2 13). Título da área no fim da E (Q45, Q95-ingles nas duas aplicações).
+  2. Linha de texto com fração/fórmula/expoente salva como figura, cortando a frase (reg. D1 Q47 Q64 Q83 Q85 Q87; reg. D2 Q152 Q166 Q168 Q171 Q172 Q178; reap. D2 Q158 Q180); alternativas com frações como imagem (reg. D2 Q138 Q145 Q146 Q150 Q153 Q156; reap. D2 Q141 Q159 Q173; reg. D1 Q82).
+  3. Alternativas-imagem deslocadas em uma posição (o topo de uma cai na anterior): reg. D1 Q68, reg. D2 Q151; imagem de alternativa levando o separador (reg. D1 Q58, reap. D2 Q148 Q162).
+  4. Figura cortada ou partida com rótulos soltos no texto (reg. D1 Q01 Q49 Q65; reg. D2 Q141 Q154 Q164 Q180; reap. D1 Q36 Q46 Q63 Q67; reap. D2 Q146 Q160 Q161 Q169).
+  5. `enunciado` com índices soltos do PDF mesmo quando os blocos estão certos (reap. D1 Q54 Q61 Q64 Q74 Q79 Q86; reg. D1 Q59 Q67 Q69; reap. D2 Q149 Q150 Q172 Q178).
+  6. Linhas em branco espúrias e hífen "cartões- postais" / "unindo- se".
+  7. `ver_questao.py` falha em questões sem recorte salvo (reap. D2), segundo o revisor.
