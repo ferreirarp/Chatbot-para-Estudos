@@ -17,3 +17,15 @@
   5. Setas de equação química (⇌, →) somem; íons com carga antes do índice ("NO ⁻₃" em vez de "NO₃⁻") (reg. D1 Q46 Q55 Q71; reap. D1 Q51).
   6. `enunciado` perde expoentes que os blocos têm (reg. D2 Q141 Q146 Q174 Q175 Q178); hífen de fim de linha vira "- " (reg. D2 Q91-espanhol Q109).
   7. `gerar_banco.py` inclui todo ano que tem pasta em `data/enem/`, mesmo sem correção (2011-2014). Sugestão: só incluir anos marcados como corrigidos (ou uma lista de anos liberados).
+- 14/12/2026: 2014: corrigido; banco regenerado.
+  - Revisadas: as 138 questões com figura/alternativa-imagem das 4 provas (regular D1 35, regular D2 40, 2ª aplicação D1 28, 2ª aplicação D2 35) + comparação automática texto JSON × PDF em todas + amostra visual de texto (regular D1 15, regular D2 ≥15, 2ª aplicação D2 14, 2ª aplicação D1 só 5; nesta, as 62 de texto passaram na comparação automática).
+  - 52 corrigidas em `edicoes.json` (regular D1 8, regular D2 12, 2ª aplicação D1 14, 2ª aplicação D2 18); 2014 entrou no banco com 370 questões, 0 "(cid:", todas com gabarito. Banco gerado sem 2011-2013 (cópia sem essas pastas, como em 2015).
+  - Não corrigido (vem do PDF): 2ª aplicação D1 Q36 "liberdadade". Anuladas pelo INEP (sessão 1): regular D1 Q51 Q53; regular D2 Q126 Q159.
+- Defeitos recorrentes de 2014 (para a sessão 7, back):
+  1. Os 19 "(cid:" da 2ª aplicação D1 (fonte sem mapa Unicode) foram corrigidos à mão.
+  2. Frações/fórmulas como imagem continuam (reg. D2 Q139 Q145 Q148 Q163; reap. D2 Q148 Q149 Q154 Q156 Q166 Q175 Q176).
+  3. Figura cortada no topo/base com rótulo solto no texto (reg. D1 Q57 Q69 Q72; reap. D2 Q105 Q138) e quadro/esquema partido (reg. D1 Q61; reap. D2 Q137).
+  4. Linha em branco no meio de frase (reap. D2 Q97 Q113 Q117 Q135 Q152; reg. D2 Q96); hífen "matérias- primas" (reap. D2 Q132).
+  5. "E vazia" quase não aparece em 2014 (reg. D1 Q68, reap. D2 Q142); título da área no fim da alternativa E (reg. D1 Q45, reg. D2 Q95-ingles, reap. D2 Q95-ingles).
+  6. Legendas de foto dentro da imagem da alternativa (reg. D1 Q16).
+  7. Continua valendo o item 7 de 2015 (`gerar_banco.py` inclui anos não corrigidos; hoje 2011-2013).
