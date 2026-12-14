@@ -29,3 +29,10 @@
   `gerar_banco.py` não foi rodado — rodá-lo agora puxaria 2011-2015, ainda não corrigidos).
 - 14/12/2026: 2016 regular D1: regra 10 concluída. Para a sessão 2/3: Q79 com resolução
   externa que aponta C (gabarito B; a ficha já registra).
+- 14/12/2026: **2016 (regular): revisado e publicado** (regra 10 nas 185 fichas, com os links da
+  sessão 3; página versão 69). 3ª aplicação 2016: sem habilidade do INEP, regra não se aplica.
+  Relatos (as fichas já registram): D2 Q160 e Q172 dependem das aproximações dadas (log, √3).
+- 14/12/2026: 2023 regular D2 e reaplicação D2: regra 10 concluída. Relatos para a sessão 2:
+  2023 rea D2 Q179 fração quebrada no banco ("A/A¹ 2"); Q172 rótulos de data do gráfico soltos;
+  Q125/Q157/Q180 alternativas só em figura. Q113 (tritanomalia) a ficha cita literatura contra
+  o gabarito D, não conferida. 2023 reg D2 Q95: resolução do Objetivo defende E (gabarito B).
