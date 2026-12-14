@@ -64,6 +64,11 @@ PERFIS = {
     # 778; linha entre colunas em x = 314,1 (de 74 a 769). Só vale até 2016.
     "2016": {"largura": 628.1, "TOPO": 70.0, "BASE": 773.0, "X_ESQ": 54.0, "X_DIR": 574.0,
              "DIVISORIA": (309.5, 319.5), "COM_LINHA_DIVISORIA": True, "ate_ano": 2016},
+    # 2014 (regular D1): página maior (639,4 x 837,9), o leiaute de 2016
+    # deslocado ~5,65 pt; linha entre colunas em x = 319,7 (de 79 a 775).
+    # Sem este perfil o caderno cairia no de 2024 (636,6). Só vale até 2014.
+    "2014": {"largura": 639.4, "TOPO": 75.7, "BASE": 778.7, "X_ESQ": 59.7, "X_DIR": 579.7,
+             "DIVISORIA": (315.2, 325.2), "COM_LINHA_DIVISORIA": True, "ate_ano": 2014},
     "2024": {"largura": 636.6, "TOPO": 95.0, "BASE": 780.0, "X_ESQ": 50.0, "X_DIR": 578.0,
              "DIVISORIA": (311.5, 324.5), "COM_LINHA_DIVISORIA": False},
 }
