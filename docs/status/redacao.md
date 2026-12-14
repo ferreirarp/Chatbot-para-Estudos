@@ -12,3 +12,8 @@
   - Comentários por tema: **prontos para o front** (22 de 22) em `data/redacao/comentarios/`
     e no `redacao.js`, no formato da seção 5 do documento. Todos com `revisado: false`:
     cada repertório tem fonte e link vistos por busca, mas falta revisão humana (professora).
+  - Antes do /clear (14/12/2026): nada essencial ficou em /tmp (só rascunhos de teste). Nesta
+    máquina os pacotes estão fora do git via `.git/info/exclude` (vale só localmente); o
+    `.gitignore` ainda precisa da linha acima. PDFs do INEP baixados ficam em `.cache/` e são
+    reobtidos por `scripts/redacao/fontes.py`. Pendente: revisão humana dos 22 comentários
+    (mudar `revisado` para `true` depois de conferir) e a linha do `.gitignore`.
