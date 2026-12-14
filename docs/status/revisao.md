@@ -77,6 +77,12 @@
   rea D2 Q113 o caso real BRAF-KIAA1549 é duplicação em tandem (gabarito diz translocação).
   Para a sessão 7: o `checar` lê "fácil" dentro de "muito fácil" (falso aviso de nível em
   2018 rea D1 2-espanhol); alinhamento de nível segue pendente de script.
-- Pendente (sessão 4): notas de bastidor ("limite de buscas da sessão", "nesta sessão") ainda
-  aparecem em 2019 reg D2, 2018 reg D2, 2017 reg D2, 2017 rea D1 e 2024 reg D1; corrigir por
-  trocas nos complementos depois que 2017 terminar.
+- 14/12/2026: **2017: revisado e publicado** (regra 10 nas 4 provas, 370 fichas; página
+  versão 75). Na mesma versão: notas de bastidor ("limite de buscas da sessão", "nesta
+  sessão") retiradas por trocas nos complementos de 2019 reg D2 (41), 2018 reg D2, 2024 reg
+  D1, 2017 reg D2 e 2017 rea D1; nenhuma sobra nas fichas. Relatos (fichas já registram):
+  reg D2 Q137 o gabarito 16 depende da aproximação log 1,013 ≈ 0,005 (exato: n ≥ 13,7);
+  Q160 o 972 depende da leitura de "todas as cores"; rea D2 Q166 enunciado ambíguo (só o
+  mercado A dá 1,5 L); rea D2 Q146 um recurso cita "Opção C" do Descomplica (gabarito D);
+  rea D1 Q49 "desde 1870" (livro de Hobsbawm: 1780). Para a sessão 2: 2017 reg D1 Q46-90 e
+  2017 rea D1/D2 sem dificuldade no banco.
