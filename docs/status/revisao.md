@@ -86,3 +86,17 @@
   mercado A dá 1,5 L); rea D2 Q146 um recurso cita "Opção C" do Descomplica (gabarito D);
   rea D1 Q49 "desde 1870" (livro de Hobsbawm: 1780). Para a sessão 2: 2017 reg D1 Q46-90 e
   2017 rea D1/D2 sem dificuldade no banco.
+- 14/12/2026: **Banco de 200 (proprio_biologia): revisado e publicado** (200 fichas, com a
+  habilidade indicada no banco autoral; página versão 76). Q49: a análise chamava de
+  "experimento com controle" uma comparação observacional (trocado). Relatos: Q129 a dica
+  cita "Capítulo 24" de um livro que a ficha não nomeia; Q168 a dica supõe "2ª série";
+  habilidade pouco ligada em Q24, Q32, Q39 e Q140 (H23, de Física).
+- 14/12/2026: **Regra 10 concluída em todas as fichas.** `regra10.py checar`: 3 899 ok,
+  0 sem código, 0 sem argumento; 371 sem habilidade no banco (2016 reaplicação, 2026, 2021
+  reg D2 Q138), onde a regra não se aplica. Para a sessão 7: os avisos da regra 10 zeraram;
+  ficam só as divergências de nível do "Dados do INEP" (efeito do nível relativo depois do
+  banco com 2015), a alinhar por script ou por decisão sua. Também: o `checar` acusa
+  "fácil" dentro de "muito fácil"/"para não zerar" (falso aviso).
+- Pendências antigas para a sessão 2 (2024/2025, ainda não lançadas): 2025 rea D2 Q117
+  "1 g/mol" e Q170 unidades a conferir; Q92 tabela; alternativas E coladas à referência;
+  enunciados cortados em 2024 reg D2.

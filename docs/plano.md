@@ -243,7 +243,8 @@ Regra 10 (habilidade argumentada na análise), sessão de revisão (14/12/2026):
 - **2019: revisado e publicado** (4 provas, 370 fichas; página versão 74).
 - **2018: revisado e publicado** (4 provas, 370 fichas; página versão 74).
 - **2017: revisado e publicado** (4 provas, 370 fichas; página versão 75).
-- Banco de 200 (proprio_biologia) em andamento.
+- **Banco de 200 (proprio_biologia): revisado e publicado** (200 fichas; página versão 76).
+- Regra 10 concluída: `checar` dá 0 sem código e 0 sem argumento em todas as provas. Sem habilidade do INEP (regra não se aplica): 2016 reaplicação, 2026 e 2021 reg D2 Q138 (anulada).
 - Nível de dificuldade é relativo à faixa de notas do banco: com 2011-2015 no
   banco, ~480 questões antigas mudam de nível e o "Dados do INEP" das fichas
   fica desatualizado. Decisão pendente da sessão 7 (ver `docs/status/revisao.md`).
