@@ -36,3 +36,13 @@
   2023 rea D2 Q179 fração quebrada no banco ("A/A¹ 2"); Q172 rótulos de data do gráfico soltos;
   Q125/Q157/Q180 alternativas só em figura. Q113 (tritanomalia) a ficha cita literatura contra
   o gabarito D, não conferida. 2023 reg D2 Q95: resolução do Objetivo defende E (gabarito B).
+- 14/12/2026: **2023: revisado e publicado** (regra 10 nas 4 provas, 370 fichas; página
+  versão 70, só os 4 `comentarios/*.js`). Relatos (as fichas já registram; nada corrigido):
+  reg D1 Q26 gabarito C contestado (B); Q37 o Poliedro dá D (oficial C); Q18 a referência
+  data "Alegria, alegria" de 1990 (é de 1967). Rea D1 Q81: o "Objetivo" repetia a H23 com
+  código H12 (corrigido pela troca da regra 10). Habilidade com pouca ligação ao enunciado
+  (o argumento diz isso): reg D1 6, 35, 41, 42, 53, 79, 86; rea D1 41, 48, 66, 87.
+- 14/12/2026: 2022 regular D1, reaplicação D1 e D2: regra 10 concluída (falta regular D2).
+  Para a sessão 2: reg D1 Q33 fim do enunciado repetido no banco; rea D1 1-inglês texto das
+  alternativas B, C, D deslocado; rea D1 Q39 enunciado cita "texto" e o banco só tem imagem.
+  Rea D2: Q130 sem nível no "Dados do INEP"; Q137 o gabarito supõe erro fixo de +8% da balança.
