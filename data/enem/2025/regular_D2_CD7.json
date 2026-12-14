@@ -434,7 +434,7 @@
     "blocos": [
       {
         "tipo": "texto",
-        "texto": "Por que os olhos ficam vermelhos\n\nem algumas fotografias?\n\nEm fotos tiradas com câmeras fotográficas antigas, por\nvezes as pessoas aparecem com os olhos vermelhos. Isso\nocorre porque a luz do flash da câmera incide diretamente\nno globo ocular, sendo refletida por uma região repleta de\nvasos sanguíneos.\nDisponível em: www.uol.com.br. Acesso em: 14 jun. 2017 (adaptado).\nEsse efeito é mais comum à noite ou em lugares pouco iluminados\nporque, com a pupila"
+        "texto": "Por que os olhos ficam vermelhos\nem algumas fotografias?\n\nEm fotos tiradas com câmeras fotográficas antigas, por\nvezes as pessoas aparecem com os olhos vermelhos. Isso\nocorre porque a luz do flash da câmera incide diretamente\nno globo ocular, sendo refletida por uma região repleta de\nvasos sanguíneos.\nDisponível em: www.uol.com.br. Acesso em: 14 jun. 2017 (adaptado).\nEsse efeito é mais comum à noite ou em lugares pouco iluminados\nporque, com a pupila"
       }
     ],
     "alternativas_imagem": {},
@@ -1615,8 +1615,13 @@
         "motivo": "figura"
       },
       {
+        "tipo": "figura",
+        "imagem": "img/blocos/regular_D2_CD7_Q126_f2.png",
+        "motivo": "fórmula"
+      },
+      {
         "tipo": "texto",
-        "texto": "Durante a ação do vento, a velocidade v que o piloto deve\nestabelecer em relação ao ar para que o avião chegue à posição\nesperada no tempo indicado tem as componentes"
+        "texto": "estabelecer em relação ao ar para que o avião chegue à posição\nesperada no tempo indicado tem as componentes"
       }
     ],
     "alternativas_imagem": {},
@@ -2105,7 +2110,7 @@
       "E": "img/blocos/regular_D2_CD7_Q135_f11.png"
     },
     "revisar": [
-      "texto difere do PDF; sobram: Oaaccccddeeeeeeffiiiiillmnnnnnnnoooooooo"
+      "texto difere do PDF; sobram: Oaaccccddeeeeeeeffiiiiillmnnnnnnnooooooo"
     ]
   },
   {

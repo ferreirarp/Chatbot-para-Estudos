@@ -899,11 +899,11 @@
     "lingua_estrangeira": null,
     "enunciado": "O elemento nitrogênio é encontrado na atmosfera e na\nlitosfera, participando de importantes ciclos biogeoquímicos\nda vida no planeta. Na figura são apresentadas as espécies\niônicas e moleculares mais comumente encontradas para esse\nelemento, as quais estão em diferentes estados de oxidação.\nMARTINS, Claudia R. et al. Ciclos globais de carbono, nitrogênio\ne enxofre: a importância na química atmosférica. Q uímica\nN ov a na Escola, n. 5, nov. 2003 (adaptado).\nEm quais espécies presentes na atmosfera e na litosfera,\nrespectivamente, o elemento nitrogênio encontra-se no menor\nestado de oxidação?",
     "alternativas": {
-      "A": "NH₃ e NH ⁺₄",
-      "B": "NO₂ e NO ⁻₂",
-      "C": "N₂O e NO ⁻₃",
-      "D": "NH₃ e NO ⁻₃",
-      "E": "NO₂ e NH ⁺₄"
+      "A": "NH₃ e NH₄⁺",
+      "B": "NO₂ e NO₂⁻",
+      "C": "N₂O e NO₃⁻",
+      "D": "NH₃ e NO₃⁻",
+      "E": "NO₂ e NH₄⁺"
     },
     "gabarito": "A",
     "anulada": false,
@@ -1754,7 +1754,7 @@
     "blocos": [
       {
         "tipo": "texto",
-        "texto": "Estratégia de conservação recupera estoque natural\n\nde peixes na região do Médio Solimões\n\nO pirarucu (Arapaima gigas) é um dos maiores peixes de água\ndoce do mundo e um importante recurso pesqueiro para comunidades\nribeirinhas. Ele está na lista da convenção internacional de espécies\ncom risco de extinção. Mas, na região do Médio Solimões, desde\nque o Instituto Mamirauá presta assistência à pesca, a população\nde pirarucu aumentou 620%. A captura do pirarucu é realizada da\nsegunda quinzena de outubro até 30 de novembro, data limite para\na autorização da pesca. Isso porque o período de dezembro a maio\ncompreende o defeso para a reprodução dos peixes. Na região,\no tamanho médio desses animais inclusive aumentou, com a média\npassando de 1,27 m em 1998 para 1,80 m em 2022."
+        "texto": "Estratégia de conservação recupera estoque natural\nde peixes na região do Médio Solimões\n\nO pirarucu (Arapaima gigas) é um dos maiores peixes de água\ndoce do mundo e um importante recurso pesqueiro para comunidades\nribeirinhas. Ele está na lista da convenção internacional de espécies\ncom risco de extinção. Mas, na região do Médio Solimões, desde\nque o Instituto Mamirauá presta assistência à pesca, a população\nde pirarucu aumentou 620%. A captura do pirarucu é realizada da\nsegunda quinzena de outubro até 30 de novembro, data limite para\na autorização da pesca. Isso porque o período de dezembro a maio\ncompreende o defeso para a reprodução dos peixes. Na região,\no tamanho médio desses animais inclusive aumentou, com a média\npassando de 1,27 m em 1998 para 1,80 m em 2022."
       },
       {
         "tipo": "figura",
@@ -2016,10 +2016,10 @@
     "enunciado": "Uma célula a combustível fornece energia elétrica por meio\nde uma reação química, conforme representação a seguir.\nGONICK, Lawrence; CRIDDLE, Craig. The Cartoon Guide to Chemistry.\nNew York: Collins Reference, 2005 (adaptado).\nA equação química global desse processo é:",
     "alternativas": {
       "A": "H₂O → H⁺ ⁺ OH⁻",
-      "B": "H ⁺₂ 2 O₂ → 2 H⁺ ⁺ 4 O²⁻",
-      "C": "2 H₂O → O ⁺₂ 2 H⁺ ⁺ H ⁺₂ 2 e⁻",
+      "B": "H₂ ⁺ 2 O₂ → 2 H⁺ ⁺ 4 O²⁻",
+      "C": "2 H₂O → O₂ ⁺ 2 H⁺ ⁺ H₂ ⁺ 2 e⁻",
       "D": "6 H⁺ ⁺ O₂ → 2 H₂O ⁺ H₂",
-      "E": "2 H ⁺₂ O₂ → 2 H₂O"
+      "E": "2 H₂ ⁺ O₂ → 2 H₂O"
     },
     "gabarito": "E",
     "anulada": false,
@@ -2603,7 +2603,7 @@
     "blocos": [
       {
         "tipo": "texto",
-        "texto": "Uma cafeteria vende cápsulas de café nas intensidades\ntradicional, suave, forte e extraforte. Ela comercializa essas\ncápsulas em kits com 12 unidades, contendo:\n\n• pelo menos duas cápsulas de café na intensidade\n\ntradicional e pelo menos uma cápsula de cada uma das\ndemais intensidades;\n\n• quantidades iguais de cápsulas de café nas intensidades\nsuave e forte.\nQuantos kits diferentes podem ser formados?"
+        "texto": "Uma cafeteria vende cápsulas de café nas intensidades\ntradicional, suave, forte e extraforte. Ela comercializa essas\ncápsulas em kits com 12 unidades, contendo:\n\n• pelo menos duas cápsulas de café na intensidade\ntradicional e pelo menos uma cápsula de cada uma das\ndemais intensidades;\n\n• quantidades iguais de cápsulas de café nas intensidades\nsuave e forte.\nQuantos kits diferentes podem ser formados?"
       }
     ],
     "alternativas_imagem": {},

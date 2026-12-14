@@ -18,3 +18,24 @@
   em `URLS_ATE_2019` em vez de baixar à mão. Ferramenta nova:
   `python scripts/ferramentas/baixar_provas.py [ano ...]` baixa para `.cache/enem/` os PDFs de
   todas as provas importadas, com o nome que o extrator espera.
+- 14/12/2026: **defeitos recorrentes do extrator/estruturador (tarefa 2) e 2016 D1 Q86 (tarefa 4).**
+  Código: commits e546b98 e "corrige pioras da absorção". O que mudou:
+  íons com índice/carga na ordem certa; circunflexo de ângulo não vira mais ⃗; título da área
+  seguinte não entra mais na última alternativa (título de várias linhas); linhas de fração,
+  índice e √ viram texto ou fórmula inteira em vez de recorte cortado; menos linhas em branco
+  espúrias; recorte de figura apara pela tinta (rótulos de eixo entram mais vezes); pedaços de
+  figura lado a lado, separados pelo corredor da coluna, viram uma imagem só (era a causa de
+  2016 D1 Q86). `gerar_banco.py`: a edição `imagem` agora vale também para questões com
+  `blocos` (hoje nenhuma edição usa isso; banco gerado ficou idêntico byte a byte).
+  **Contagem:** comparação antes/depois nas 44 provas importadas (PDFs do `.cache`): 0 falhas,
+  208 questões mudaram; pioras achadas na revisão foram corrigidas antes de aplicar.
+  **Aplicadas aos dados: 73** (66 inteiras, 7 só a imagem da questão inteira). **Puladas:
+  121** porque têm edição manual em `edicoes.json` (os `campos` editados escondem a melhoria) e
+  **14** porque o dado no repositório já difere do que o extrator gerava (alguém mexeu).
+  **Não resolvido:** defeito 7 (alternativa-imagem com título deslocado) não investigado;
+  defeito 6 (rótulo de eixo fora da figura) só em parte.
+  **Para a sessão 2/4:** regenerem o banco (`python scripts/gerar_banco.py`); dados e
+  `gerar_banco.py` mudaram. **Para a sessão de edições:** as 121 questões editadas podem
+  ganhar com uma revisão contra a extração nova (lista em `/tmp` desta sessão; peçam que eu
+  regenero). **Para quem cuida da página:** `questoes.html` linha ~1246 tem a mesma
+  restrição `!o.blocos` que tirei do `gerar_banco`.

@@ -36,7 +36,7 @@
     "blocos": [
       {
         "tipo": "texto",
-        "texto": "A figura ilustra esquematicamente um processo de\nremediação de solos contaminados com tricloroeteno\n(TCE), um agente desengraxante. Em razão de\nvazamentos de tanques de estocagem ou de manejo\ninapropriado de resíduos industriais, ele se encontra\npresente em águas subterrâneas, nas quais forma\numa fase líquida densa não aquosa (DNAPL) que se\ndeposita no fundo do aquífero. Essa tecnologia de\ndescontaminação emprega o íon persulfato (S₂O ²⁻₈), que\né convertido no radical •SO ⁻₄ por minerais que contêm\nFe(III). O esquema representa de forma simplificada o\nmecanismo de ação química sobre o TCE e a formação\ndos produtos de degradação."
+        "texto": "A figura ilustra esquematicamente um processo de\nremediação de solos contaminados com tricloroeteno\n(TCE), um agente desengraxante. Em razão de\nvazamentos de tanques de estocagem ou de manejo\ninapropriado de resíduos industriais, ele se encontra\npresente em águas subterrâneas, nas quais forma\numa fase líquida densa não aquosa (DNAPL) que se\ndeposita no fundo do aquífero. Essa tecnologia de\ndescontaminação emprega o íon persulfato (S₂O₈²⁻), que\né convertido no radical •SO₄⁻ por minerais que contêm\nFe(III). O esquema representa de forma simplificada o\nmecanismo de ação química sobre o TCE e a formação\ndos produtos de degradação."
       },
       {
         "tipo": "figura",
@@ -673,9 +673,9 @@
     "alternativas": {
       "A": "CH₃ H ⁻S C C COO⁻ CH₃ NH₂",
       "B": "CH₃ H ⁻S C C COOH CH₃ NH₂",
-      "C": "CH₃ H HS C C COO⁻ CH₃ NH ⁺₃",
-      "D": "CH₃ H ⁻S C C COOH CH₃ NH ⁺₃ CH₃ H",
-      "E": "HS C C COOH CH₃ NH ⁺₃"
+      "C": "CH₃ H HS C C COO⁻ CH₃ NH₃⁺",
+      "D": "CH₃ H ⁻S C C COOH CH₃ NH₃⁺ CH₃ H",
+      "E": "HS C C COOH CH₃ NH₃⁺"
     },
     "gabarito": "C",
     "anulada": false,
@@ -694,7 +694,7 @@
     "blocos": [
       {
         "tipo": "texto",
-        "texto": "A penicilamina é um medicamento de uso oral\nutilizado no tratamento de várias doenças. Esse\ncomposto é excretado na urina, cujo pH se situa entre\n5 e 7. A penicilamina, cuja fórmula estrutural plana está\napresentada, possui três grupos funcionais que podem\nser ionizados:\n• carboxila: —COOH, cujo pKₐ é igual a 1,8;\n\n• amino: —NH₂, que pode ser convertido em\namínio (—NH ⁺₃, cujo pKₐ é igual a 7,9);\n• tiol: —SH, cujo pKₐ é igual a 10,5.\nSabe-se que pKₐ = −log Kₐ.\nCH₃ H\n\nHS C C COOH\n\nCH₃ NH₂\n\nPenicilamina\n\nQual estrutura derivada da penicilamina é\npredominantemente encontrada na urina?"
+        "texto": "A penicilamina é um medicamento de uso oral\nutilizado no tratamento de várias doenças. Esse\ncomposto é excretado na urina, cujo pH se situa entre\n5 e 7. A penicilamina, cuja fórmula estrutural plana está\napresentada, possui três grupos funcionais que podem\nser ionizados:\n• carboxila: —COOH, cujo pKₐ é igual a 1,8;\n\n• amino: —NH₂, que pode ser convertido em\namínio (—NH₃⁺, cujo pKₐ é igual a 7,9);\n• tiol: —SH, cujo pKₐ é igual a 10,5.\nSabe-se que pKₐ = −log Kₐ.\nCH₃ H\n\nHS C C COOH\n\nCH₃ NH₂\nPenicilamina\n\nQual estrutura derivada da penicilamina é\npredominantemente encontrada na urina?"
       }
     ],
     "alternativas_imagem": {},
@@ -1731,9 +1731,9 @@
     "alternativas": {
       "A": "N₂",
       "B": "NH₃",
-      "C": "NH ⁺₄",
-      "D": "NO ⁻₂",
-      "E": "NO ⁻₃"
+      "C": "NH₄⁺",
+      "D": "NO₂⁻",
+      "E": "NO₃⁻"
     },
     "gabarito": "C",
     "anulada": false,
@@ -2555,7 +2555,7 @@
     "blocos": [
       {
         "tipo": "texto",
-        "texto": "Uma equipe de marketing digital foi contratada para\naumentar as vendas de um produto ofertado em um site\nde comércio eletrônico. Para isso, elaborou um anúncio\nque, quando o cliente clica sobre ele, é direcionado\npara a página de vendas do produto. Esse anúncio foi\ndivulgado em duas redes sociais, A e B, e foram obtidos\nos seguintes resultados:\n\n• rede social A: o anúncio foi visualizado por\n\n3 000 pessoas; 10% delas clicaram sobre o anúncio\n\ne foram redirecionadas para o site; 3% das que\n\nclicaram sobre o anúncio compraram o produto.\n\nO investimento feito para a publicação do anúncio\nnessa rede foi de R$ 100,00;\n\n• rede social B: o anúncio foi visualizado por\n\n1 000 pessoas; 30% delas clicaram sobre o anúncio\n\ne foram redirecionadas para o site; 2% das que\n\nclicaram sobre o anúncio compraram o produto.\n\nO investimento feito para a publicação do anúncio\nnessa rede foi de R$ 200,00.\n\nPor experiência, o pessoal da equipe de marketing\nconsidera que a quantidade de novas pessoas que verão\no anúncio é diretamente proporcional ao investimento\nrealizado, e que a quantidade de pessoas que comprarão\no produto também se manterá proporcional à quantidade\nde pessoas que clicarão sobre o anúncio.\n\nO responsável pelo produto decidiu, então, investir\nmais R$ 300,00 em cada uma das duas redes sociais\npara a divulgação desse anúncio e obteve, de fato, o\naumento proporcional esperado na quantidade de clientes\nque compraram esse produto. Para classificar o aumento\nobtido na quantidade (Q) de compradores desse produto,\nem consequência dessa segunda divulgação, em relação\naos resultados observados na primeira divulgação, o\nresponsável pelo produto adotou o seguinte critério:\n• Q ≤ 60%: não satisfatório;\n• 60% < Q ≤ 100%: regular;\n• 100% < Q ≤ 150%: bom;\n• 150% < Q ≤ 190%: muito bom;\n• 190% < Q ≤ 200%: excelente.\nO aumento na quantidade de compradores, em\nconsequência dessa segunda divulgação, em relação\nao que foi registrado com a primeira divulgação, foi\nclassificado como"
+        "texto": "Uma equipe de marketing digital foi contratada para\naumentar as vendas de um produto ofertado em um site\nde comércio eletrônico. Para isso, elaborou um anúncio\nque, quando o cliente clica sobre ele, é direcionado\npara a página de vendas do produto. Esse anúncio foi\ndivulgado em duas redes sociais, A e B, e foram obtidos\nos seguintes resultados:\n\n• rede social A: o anúncio foi visualizado por\n3 000 pessoas; 10% delas clicaram sobre o anúncio\ne foram redirecionadas para o site; 3% das que\nclicaram sobre o anúncio compraram o produto.\n\nO investimento feito para a publicação do anúncio\nnessa rede foi de R$ 100,00;\n\n• rede social B: o anúncio foi visualizado por\n1 000 pessoas; 30% delas clicaram sobre o anúncio\ne foram redirecionadas para o site; 2% das que\nclicaram sobre o anúncio compraram o produto.\n\nO investimento feito para a publicação do anúncio\nnessa rede foi de R$ 200,00.\n\nPor experiência, o pessoal da equipe de marketing\nconsidera que a quantidade de novas pessoas que verão\no anúncio é diretamente proporcional ao investimento\nrealizado, e que a quantidade de pessoas que comprarão\no produto também se manterá proporcional à quantidade\nde pessoas que clicarão sobre o anúncio.\n\nO responsável pelo produto decidiu, então, investir\nmais R$ 300,00 em cada uma das duas redes sociais\npara a divulgação desse anúncio e obteve, de fato, o\naumento proporcional esperado na quantidade de clientes\nque compraram esse produto. Para classificar o aumento\nobtido na quantidade (Q) de compradores desse produto,\nem consequência dessa segunda divulgação, em relação\naos resultados observados na primeira divulgação, o\nresponsável pelo produto adotou o seguinte critério:\n• Q ≤ 60%: não satisfatório;\n• 60% < Q ≤ 100%: regular;\n• 100% < Q ≤ 150%: bom;\n• 150% < Q ≤ 190%: muito bom;\n• 190% < Q ≤ 200%: excelente.\nO aumento na quantidade de compradores, em\nconsequência dessa segunda divulgação, em relação\nao que foi registrado com a primeira divulgação, foi\nclassificado como"
       }
     ],
     "alternativas_imagem": {},
@@ -3020,7 +3020,7 @@
       },
       {
         "tipo": "texto",
-        "texto": "• Em seguida, no papel dobrado da Figura 3, considerar o ponto R, sobre o segmento OM, sendo M o ponto\n\nmédio do lado do quadrado original, de modo que OR = 1/4 OM, traçar um arco de circunferência de raio\n\nmedindo 1/2 OM com centro no ponto R, obtendo a Figura 4. Por último, recortar o papel ao longo do arco\n\nde circunferência e excluir a parte que contém o setor circular, obtendo o papel dobrado, conforme Figura 5."
+        "texto": "• Em seguida, no papel dobrado da Figura 3, considerar o ponto R, sobre o segmento OM, sendo M o ponto\nmédio do lado do quadrado original, de modo que OR = 1/4 OM, traçar um arco de circunferência de raio\nmedindo 1/2 OM com centro no ponto R, obtendo a Figura 4. Por último, recortar o papel ao longo do arco\nde circunferência e excluir a parte que contém o setor circular, obtendo o papel dobrado, conforme Figura 5."
       },
       {
         "tipo": "figura",
