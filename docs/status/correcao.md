@@ -55,3 +55,18 @@
   5. Hífen de fim de linha vira "- " nas alternativas (reap. D2 Q091-esp D, Q095-ing C, Q105 E, Q128 C); bloco "QUESTÃO 96." dentro da questão (reap. D2 Q096); ligadura "fi" partida (reap. D2 Q137).
   6. Parágrafos: nenhum enunciado da 2ª aplicação D2 tem "\n\n" (só "\n"); sistêmico, não corrigido. Linhas em branco no meio de frase (reg. D2 Q092-esp Q142; reap. D2 Q165 Q171).
   7. `ver_questao.py` falha com "cannot write empty image" em questões sem recorte salvo (reg. D1 Q47 Q64 Q65 Q70 Q71).
+- 14/12/2026: 2011: corrigido; banco regenerado (só regular; a 2ª aplicação de 2011 não foi extraída por falta de gabarito).
+  - Revisadas: as 98 questões com figura/alternativa-imagem (regular D1 40, regular D2 58) + comparação automática texto JSON × PDF em todas + amostra visual de texto (D1 16, D2 21).
+  - 79 corrigidas em `edicoes.json` (regular D1 30, regular D2 49); 2011 entrou no banco com 185 questões, 0 "(cid:", todas com gabarito, nenhuma alternativa vazia sem imagem. Banco agora gerado com todos os anos (2011-2026), sem cópia de exclusão.
+  - Efeito em outros anos: só `dificuldade` (1161 questões), porque a escala passa a incluir 2011.
+  - Não corrigido (vem do PDF): D1 Q65 B "polipoidia", Q71 B "eles oferecerem", Q87 "afinidade ente"; D2 Q137 "Thomas Haks". Q71 (D1) descartada da nota pelo INEP; gabarito mantido.
+  - Detalhe menor não refeito: D2 Q179 alternativa B (imagem nova) tem a borda esquerda dos rótulos do eixo levemente cortada ("9,90" em vez de "89,90"); gráfico legível.
+  - Escolhas dos revisores: texto-base compartilhado copiado nas duas questões (anúncio do Conar em Q122/Q123; charge em Q133/Q134), porque 2011 não usa `textos_base`.
+- Defeitos recorrentes de 2011 (para a sessão 7, back):
+  1. "E vazia" é o defeito principal: 33 questões (D1 12, D2 21); na D1 Q45 a E trazia o cabeçalho da página.
+  2. Figura falsa de 25x25 px (um pontinho) como bloco figura (D1 Q067 Q076; D2 Q092-ingles Q104 Q107 Q110 Q115 Q118 Q128 Q146 Q174).
+  3. Texto-base compartilhado por duas questões não aparece em nenhuma, e a alternativa E da questão anterior engole o texto/legenda do próximo bloco (D2 Q121 Q132; texto faltando em Q122 Q123 Q133 Q134).
+  4. Linhas com sub/sobrescrito ou fórmula salvas como figura (D1 Q002 Q050 Q060 Q081; D2 Q124 Q137 Q144 Q155 Q178); alternativas-imagem que ficaram como blocos do enunciado (D2 Q152) ou numa imagem só (D2 Q179).
+  5. Rótulos de figura, tabela e rodapé de página vazando para o `enunciado` (D1 Q14 Q46 Q49 Q54 Q58 Q62 Q70 Q72 Q73 Q80 Q84; D2 Q150 Q157 Q170 ficaram sem mexer porque os blocos estão certos).
+  6. Fonte/legenda dentro do recorte da figura (D2 Q112 Q127 Q129 Q173); poema em duas colunas com linhas misturadas (D2 Q094-ingles); íons "NO ⁻₃" (D1 Q083).
+  7. `ver_questao.py` grava em /tmp/ver_questoes/PROVA_N.png sem o ano no nome: revisores em paralelo de anos diferentes sobrescrevem as imagens uns dos outros. Sugestão: incluir o ano no nome ou na pasta.
