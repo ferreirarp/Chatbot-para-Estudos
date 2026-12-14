@@ -1,3 +1,24 @@
+## Regras
+- Responda em português, curto: o que mudou, o que falta, se precisa de mim.
+- Uma pergunta por vez, feita uma vez só.
+- Prefira arquivo, script ou conector. Navegador ou controle do computador só se não houver outro jeito, e me avise antes.
+- Não agende verificações automáticas nem fique esperando.
+- Subagentes só quando eu pedir.
+- Nunca grave senhas, códigos ou dados de cartão neste arquivo.
+
+## Situação desta tarefa (sessão coordenadora, 14/12/2026)
+- **Objetivo:** banco de questões do ENEM (todas as provas, regular + reaplicação, 2026 para trás), com metadados do INEP, fichas de comentário (aluno e professor) e página publicada em https://claude.ai/artifact/MYpQXjDMU9jRVsX3QY4oN7. Branch único: `claude/enem-question-extraction-e6x0c5`. Sem PR.
+- **Feito:** 2016-2026 importados, corrigidos, com fichas, revisados e publicados (página v76). Regra 10 (habilidade do INEP argumentada na ficha) aplicada em 3899 fichas. 2011-2015 importados e corrigidos; banco regenerado com 2011-2026 (5935 questões), ainda sem fichas e sem publicar. Redação: 22 propostas com comentários (`data/redacao/`).
+- **Falta:** fichas, revisão e publicação de 2011-2015; anos bloqueados no back (2014 3ª aplicação, 2011 2ª/PPL, 2010, 2009, escala CN 2011); leitura humana dos 22 comentários de redação (`revisado: false`); teste visual da página; links pendentes de fichas de 2016/2018/2019; nível de dificuldade só no final (decisão em docs/plano.md, seção 4 — não perguntar de novo).
+- **Trabalho dividido em 7 sessões** (tag `enem-paralelo`); IDs, pendências e regras: `docs/plano.md` seção 6, `docs/sessoes.md`, `docs/status/*.md`. A dona lê os status; a coordenadora não repassa relatórios.
+- **Arquivos importantes:** `scripts/` (extração, `gerar_banco.py`, `comentarios.py`, `manutencao.py`, `empacotar_recortes.py`), `scripts/ferramentas/` (ver questão, recortar, checar), `data/enem/edicoes/edicoes.json` (correções), `data/enem/comentarios/` (fichas), `docs/comentarios_enem.md` (regras das fichas), `questoes.html` (página).
+- **Só nesta conversa até agora:**
+  - Publicar: enviar só arquivos mudados; nunca passar `capabilities`; máximo 511 arquivos por versão; se recusar por "versão mais nova", comparar e publicar de novo.
+  - Material de livro didático fica em `data/privado/` (fora do git): nunca commitar.
+  - Firecrawl esgotado: usar WebSearch. URL só se apareceu em resultado de busca; nunca montar URL à mão.
+  - PDFs do INEP: baixar com `baixar()` de `scripts/comum.py` (curl falha no certificado).
+  - Não rodar lotes antigos `scripts/fichas_enem/r20*_lote*.py` inteiros: desfazem correções gravadas direto no JSON.
+
 # Regras para esta sessão (ENEM)
 
 ## Ao começar
