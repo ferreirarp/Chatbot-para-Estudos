@@ -70,3 +70,4 @@
   5. Rótulos de figura, tabela e rodapé de página vazando para o `enunciado` (D1 Q14 Q46 Q49 Q54 Q58 Q62 Q70 Q72 Q73 Q80 Q84; D2 Q150 Q157 Q170 ficaram sem mexer porque os blocos estão certos).
   6. Fonte/legenda dentro do recorte da figura (D2 Q112 Q127 Q129 Q173); poema em duas colunas com linhas misturadas (D2 Q094-ingles); íons "NO ⁻₃" (D1 Q083).
   7. `ver_questao.py` grava em /tmp/ver_questoes/PROVA_N.png sem o ano no nome: revisores em paralelo de anos diferentes sobrescrevem as imagens uns dos outros. Sugestão: incluir o ano no nome ou na pasta.
+- 14/12/2026 15:05 UTC: Correção PARADA a pedido da usuária (sem checagens automáticas). Todos os anos marcados "pronto para correção" foram corrigidos. Falta, e depende de outras sessões (1 Download / 7 back) liberarem antes: 2014 terceira aplicação, 2011 2ª aplicação (sem gabarito), 2010, 2009. A sessão 2 só retoma quando a usuária mandar.
