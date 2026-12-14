@@ -41,3 +41,17 @@
   5. `enunciado` com índices soltos do PDF mesmo quando os blocos estão certos (reap. D1 Q54 Q61 Q64 Q74 Q79 Q86; reg. D1 Q59 Q67 Q69; reap. D2 Q149 Q150 Q172 Q178).
   6. Linhas em branco espúrias e hífen "cartões- postais" / "unindo- se".
   7. `ver_questao.py` falha em questões sem recorte salvo (reap. D2), segundo o revisor.
+- 14/12/2026: 2012: corrigido; banco regenerado.
+  - Revisadas: as questões com figura/alternativa-imagem das 4 provas (regular D1 38, regular D2 59, 2ª aplicação D1 41, 2ª aplicação D2 51, contagens dos revisores) + comparação automática texto JSON × PDF + amostra visual de texto (regular D2 17, 2ª aplicação D2 17; nas D1, ≥15).
+  - 144 corrigidas em `edicoes.json` (regular D1 25, regular D2 51, 2ª aplicação D1 33, 2ª aplicação D2 35); 2012 entrou no banco com 370 questões, 0 "(cid:", todas com gabarito, nenhuma alternativa vazia sem imagem. Banco gerado sem 2011.
+  - Efeito em outros anos: só o campo `dificuldade` (883 `posicao`, 24 `nivel`, 1 `fora_da_escala`), porque a escala passa a incluir 2012. Texto, blocos e alternativas dos outros anos não mudaram.
+  - Não corrigido (vem do PDF): reg. D1 Q079 "estuturas", Q054 "respectivamemente"; reap. D1 Q059 "www1.folha.uol.br"; reg. D2 Q092-ingles "sucess", Q095-espanhol "entre e a Argentina"; reap. D2 Q150 "aW".
+  - Ficaram como figura (decisão dos revisores, para avaliar): reg. D1 Q053 (equações); reap. D2 Q108, Q111 (tem referência de linha), Q165 (fórmula do tronco de cone), Q169 (sistemas).
+- Defeitos recorrentes de 2012 (para a sessão 7, back):
+  1. Defeito principal: texto inteiro da questão (ou texto + figura + texto) salvo como uma única figura (reg. D1 13 questões; reg. D2 Q093-esp Q095-esp Q101 Q105 Q107 Q110 Q111 Q116 Q123 Q124 Q128 Q130 Q135 Q180; reap. D1 5 questões inteiras; reap. D2 Q092-ing Q093-esp Q101 Q105 Q106 Q116 Q118 Q122 Q135 Q137 Q146 Q152 Q160 Q161 Q166 Q168 Q172 Q174).
+  2. Figuras partidas em pedaços ou sem título/legenda/fonte (reg. D2 Q108 Q137 Q149 Q153 Q179; reap. D2 Q102 Q113 Q136 Q155).
+  3. Alternativas com fórmula salvas como imagem, às vezes com o texto vazio (reg. D2 Q098 Q143 Q152 Q168; reap. D2 Q098 Q127 Q143 Q168).
+  4. `enunciado` com rótulos de figura soltos e expoentes achatados ("m2" em vez de "m²") (reg. D2 Q094-esp Q109 Q139 Q141 Q146-148 Q155 Q160 Q162 Q169 Q174-176).
+  5. Hífen de fim de linha vira "- " nas alternativas (reap. D2 Q091-esp D, Q095-ing C, Q105 E, Q128 C); bloco "QUESTÃO 96." dentro da questão (reap. D2 Q096); ligadura "fi" partida (reap. D2 Q137).
+  6. Parágrafos: nenhum enunciado da 2ª aplicação D2 tem "\n\n" (só "\n"); sistêmico, não corrigido. Linhas em branco no meio de frase (reg. D2 Q092-esp Q142; reap. D2 Q165 Q171).
+  7. `ver_questao.py` falha com "cannot write empty image" em questões sem recorte salvo (reg. D1 Q47 Q64 Q65 Q70 Q71).
