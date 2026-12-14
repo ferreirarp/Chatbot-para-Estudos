@@ -54,3 +54,8 @@
   63) depois que o banco foi regenerado com 2015 (commit 6790118) — efeito do nível relativo.
 - 14/12/2026: 2021 regular D1: regra 10 concluída. Relatos: Q13 banco dá Impossível com nota
   962 (conferir); Q25 e Q38 Descomplica diverge do gabarito oficial (fichas seguem o oficial).
+- 14/12/2026: **2021: revisado e publicado** (regra 10 nas 4 provas, 369 fichas; reg D2 Q138
+  anulada e sem habilidade, regra não se aplica; página versão 72). 12 paráfrases de
+  habilidade corrigidas (reg D2: 107, 108, 112, 139, 140, 145, 146, 155; rea D2: 91, 98, 143,
+  152). Para a sessão 2: reg D2 Q179 alternativa E corrompida no banco ("_2_1_!_ 7!14!").
+  Nível destoando da nota (sessão 7): reg D2 Q140 "Fácil" com nota 704; Q145 "Mediana" com 821.
