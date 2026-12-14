@@ -9,6 +9,14 @@
   - Alertas do extrator: regular D1 pág. 28 curva cortada entre recortes; PPL D2 pág. 24 curva cortada; regular D2 Q180 e PPL D2 Q179 "fórmula recortada como imagem".
   - Suspeitas do checar.py (39): PPL D1 Q004 Q046 Q049 Q051 Q052 Q059 Q067 Q073 Q082 Q086 Q090; PPL D2 Q134 Q137 Q139 Q149 Q151 Q167 Q168 Q178; regular D1 Q027 Q050 Q059 Q068 Q069 Q070 Q084 Q088 Q090; regular D2 Q131 Q136 Q137 Q147 Q148 Q153 Q154 Q158 Q163 Q169 Q174.
   - Pendência: outros cadernos da PPL (D1 CD10-12, D2 CD14-16; CD14 sem gabarito publicado) não importados.
+- 14/12/2026: 2014: pronto para correção.
+  - Cadernos: regular D1 CD1 azul, D2 CD7 azul; 2ª aplicação (PPL) D1 CD3 branco, D2 CD6 cinza (único caderno publicado por dia).
+  - Código: perfil novo "2014" em scripts/extrair_prova_regular.py (regular D1 tem página 639,4 x 837,9; sem ele cairia no perfil 2024). Conferido antes/depois para larguras 566,9/623,1/628,1/636,6/639,4 em 2014-2026: só (2014, 639,4) muda, de "2024" para "2014". Nota para a sessão back.
+  - Microdados: 90/90 e 95/95 associadas; nenhuma divergência de gabarito; escala reproduzida (erro máx. 0,052). O INEP descartou da nota: regular D1 Q51 e Q53; regular D2 Q126 e Q159. PPL D1: nenhum candidato na amostra para conferir a escala.
+  - 19 "(cid:" na PPL D1 (glifos fora da tabela do fontes_cff.py; não mexi): Q54 (cid:314 "→", cid:239 "−"), Q73 ("10(cid:239)9" = "−"; "(cid:525)(cid:152)" = "Ω·"), Q77 (cid:525 "Ω"), Q78 (cid:237 "−"), Q84 (cid:314 "→"), Q85 (cid:237 "−"), Q88 (cid:237 "−"). Leitura pelo PDF; conferir na correção.
+  - Alertas do extrator: regular D1 Q16 e PPL D1 Q87 com 3 alternativas no texto; PPL D2 pág. 28 curva cortada.
+  - Suspeitas checar.py (38): PPL D1 Q003 Q014 Q017 Q048 Q049 Q054 Q073 Q077 Q084 Q085; PPL D2 Q100 Q110 Q137 Q138 Q148 Q151 Q153 Q160 Q166 Q167 Q171 Q176 Q179; regular D1 Q009 Q057 Q059 Q061 Q072 Q082; regular D2 Q096 Q146 Q151 Q155 Q160 Q165 Q166 Q169 Q176.
+  - Pendência: "terceira aplicação" de 2014 (2014_PV_terceira_aplicacao_D1_CD3 / D2_CD6, com gabarito) não importada.
 - 14/12/2026: scripts/comum.py: links reais de 2011-2015 na tabela URLS_ATE_2019 (só dados). 2015 regerado: só o campo "fonte" mudou (conferido no diff; imagens iguais).
 - 14/12/2026: 2013, 2012 e 2011 (só regular) extraídos e estruturados; microdados ainda não rodados (não marcar como pronto ainda).
   - 2013: regular CD1/CD7 azul; 2ª aplicação D1 CD3 branco, D2 CD6 cinza (o INEP publica a prova do 2º dia com "D1" no nome). 0 "(cid:". Suspeitas checar.py (38): PPL D1 Q009 Q022 Q046 Q063 Q067; PPL D2 Q092 Q117 Q138 Q146 Q158 Q169 Q175 Q180; regular D1 Q001 Q046 Q047 Q049 Q054 Q064 Q065 Q068 Q083 Q085 Q087; regular D2 Q114 Q122 Q137 Q141 Q142 Q145 Q152 Q160 Q164 Q166 Q168 Q172 Q178 Q180.
