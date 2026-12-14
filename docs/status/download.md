@@ -29,3 +29,10 @@
   - 2011 2ª aplicação (PPL_ENEM_2011_03_BRANCO / 06_CINZA): INEP não publica gabarito separado; D1 CD3 tem página 623,1 pt (cairia no perfil "2018a", não medido). Possível fonte do gabarito: ITENS_PROVA dos microdados.
   - 2010: gabarito só como "prova com gabarito" (marcado no caderno, sem tabela de texto); páginas de 608,9/655,9 pt (perfil novo); 2ª aplicação sem gabarito.
   - 2009: gabarito único por dia com os 4 cadernos lado a lado (ler_gabarito não separa colunas); há questões "Anulado".
+- 14/12/2026: links do INEP para as pendências (lidos nas páginas do INEP; base https://download.inep.gov.br/educacao_basica/enem/):
+  - 2011 2ª aplicação: ppl/2011/PPL_ENEM_2011_03_BRANCO.pdf (D1), ppl/2011/PPL_ENEM_2011_06_CINZA.pdf (D2); sem gabarito.
+  - 2010 regular: provas/2010/dia1_caderno1_azul.pdf, dia2_caderno7_azul.pdf; gabarito só em provas/2010/dia1_caderno1_azul_com_gab.pdf e dia2_caderno7_azul_com_gab.pdf. 2ª aplicação: provas/2010/2010_PV_reaplicacao_PPL_D1_CD1..CD4.pdf e D2_CD5..CD8.pdf; sem gabarito.
+  - 2009 regular: provas/2009/dia1_caderno1_azul.pdf, dia2_caderno7_azul.pdf; gabaritos/2009/gabarito_dia1.pdf e gabarito_dia2.pdf (4 cadernos por tabela).
+  - Ainda não conferido para 2009: se existe 2ª aplicação. Para 2010 e 2011: se ITENS_PROVA dos microdados traz o gabarito da 2ª aplicação.
+- Nada mais ficou só fora do git: PDFs e cache de microdados de 2011-2015 estão em .cache/enem/<ano>/ (refazem-se com baixar() e importar_microdados.py). Logs e saídas do checar.py ficaram no rascunho temporário, e os números que importam já estão acima.
+- Fim da sessão download em 14/12/2026: 2015 a 2011 (regular) prontos; 2011 PPL, 2010 e 2009 dependem da sessão back.
