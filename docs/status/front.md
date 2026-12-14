@@ -26,3 +26,39 @@ gerados por `scripts/empacotar_recortes.py`. Nada publicado nesta etapa.
 ### Pendências que dependem da dona
 - Testar os botões de manutenção (fire_trigger) na página publicada, aberta pela dona.
 - Redação: `docs/status/redacao.md` ainda sem "pronto para o front".
+
+## Pendente (aguardando aprovação da dona; nada aplicado nem publicado)
+
+Correções propostas para `questoes.html` e `index.html` (as duas páginas):
+1. **Rótulo da aplicação vindo do dado.** Criar uma função única de rótulo: usa
+   `q.prova.rotulo_aplicacao` quando existir; 2016 com `reaplicacao: true` → "3ª aplicação"
+   enquanto a sessão back não corrige o dado. Usar no filtro (`aplicacao()`, ~linha 669),
+   no cartão (hoje imprime `q.prova.descricao`, ~linha 973), em `origemCurta` (~linha 1866,
+   hoje " – reaplicação") e nos diálogos (`dlgTextoProva` ~1373, `dlgImagemProva` ~1561).
+   Serve também para 2011-2015 ("2ª aplicação"), que entraram em `data/enem/` mas ainda não no banco.
+2. **PDF fora do claude.ai.** Em `imprimir()` (~linha 2022), pôr `im.loading = "eager"` nas
+   imagens de `#impressao` antes de esperar o `load`.
+3. Depois: testar de novo, commit, publicar.
+
+Ideia não proposta ainda (regra 10): o cartão já mostra "Habilidade Hn · texto" no topo
+(todos os perfis); poderia repetir a habilidade no início dos "Comentários da questão",
+junto da análise do professor que cita o Hn.
+
+## Como publicar (o que não está em outro arquivo)
+- Artifact https://claude.ai/artifact/MYpQXjDMU9jRVsX3QY4oN7, última versão vista:
+  1796936920-e925, 284 arquivos (limite 511).
+- **Nunca passar `capabilities`** (a publicação já tem assets, db, downloads, mcp, user).
+- Passar só os arquivos alterados: os omitidos são mantidos. Isso importa porque
+  `data/banco_privado.js`, `data/privado/comentarios/*.js` e `data/privado/img/*` estão
+  publicados mas **não existem no container** (fora do git); publicar a pasta inteira os perderia.
+- Pacotes de imagem (`data/enem/*/blocos/recortes_*`/`originais_*`, fora do git): rodar
+  `python3 scripts/empacotar_recortes.py` antes de publicar se o banco mudou (224 pacotes,
+  164,8 MB em 2026-12-14). Pacote velho = imagem quebrada só na publicada.
+
+## Como testar (scripts não ficam no git)
+- Servidor: `python3 -m http.server 8765 --bind 127.0.0.1` na raiz.
+- Teste Playwright em Node, bloqueando `**/img/**` (404) para imitar a publicada. Cuidado:
+  as imagens têm `loading="lazy"`; o teste precisa pôr `loading="eager"` antes de medir,
+  senão acusa imagens quebradas que não estão.
+- Cobertura dos pacotes: conferir que cada imagem citada no banco está no pacote
+  `<prova>_<numero//30>` (recortes) ou `//90` (originais).

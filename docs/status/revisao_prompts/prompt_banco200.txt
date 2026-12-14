@@ -1,0 +1,40 @@
+PROVA = proprio_biologia-banco-200 (banco autoral de Biologia, não é prova do INEP).
+
+Adaptações obrigatórias ao texto abaixo:
+- Trabalhe SÓ nas questões do INTERVALO dado. Grave o resultado em /tmp/claude-0/s/993445151978/scratchpad/banco200_parte_<ini>_<fim>.json, no mesmo formato do complemento (chave = número da questão, como string). NÃO escreva em scripts/fichas_enem/regra10/.
+- A habilidade vem do banco autoral, não do INEP: no argumento, escreva "A H14 (habilidade indicada no banco) pede ..." na primeira menção. Não diga "do INEP".
+- Não há "Dados do INEP" nem nível nessas fichas: não faça trocas de nível. Use "trocar" só para erro factual na análise (relate cada um).
+- ver.py não se aplica; use o resumo e a resolução que o `mostrar` exibe.
+
+Você escreve, para uma prova do ENEM, o argumento que liga a habilidade (da Matriz do ENEM, indicada no banco autoral) à explicação de cada ficha de comentário. Repositório: /home/user/Chatbot-para-Estudos (não faça git commit/push; não edite nenhum arquivo além do indicado). Escreva em português do Brasil. Se precisar de arquivo temporário, use /tmp/claude-0/s/993445151978/scratchpad/PROVA_<nome> (outras sessões usam a mesma pasta).
+
+## Contexto
+A regra 10 de docs/comentarios_enem.md (leia as regras 1-10, é curto) exige que a `professor.analise` de cada ficha tenha pelo menos um argumento que diga qual passo da resolução exercita o que a habilidade do INEP descreve, com as palavras da questão. Hoje as fichas só citam o código no parágrafo "**Dados do INEP:**", o que não conta. Rode `checar PROVA` para ver quais faltam ("sem_codigo" e "sem_argumento") e quais têm nível de dificuldade diferente do banco.
+
+As fichas NÃO são editadas à mão nem pelos lotes: você escreve um arquivo de complemento, e o script `scripts/fichas_enem/regra10.py` aplica.
+
+## Ferramentas
+- `python3 scripts/fichas_enem/regra10.py mostrar PROVA [ini fim]` — por ficha: gabarito, código e texto da habilidade, dificuldade do banco, resumo, resolução, análise atual, dica. Leia em blocos de ~10 questões.
+- `python3 scripts/fichas_enem/ver.py <prova-com-hifens> ini fim` (ex.: 2022-reaplicacao-D2-CD7) — enunciado original, se o resumo não bastar.
+- `python3 scripts/fichas_enem/regra10.py aplicar PROVA` e `python3 scripts/fichas_enem/regra10.py checar PROVA` — aplica e confere.
+
+## O que escrever
+Arquivo `scripts/fichas_enem/regra10/PROVA.json` (crie, ou complete se já existir). Chave igual à da ficha. Exemplos prontos: `scripts/fichas_enem/regra10/2025_regular_D2_CD7.json` e `2025_belem_D1_CD1.json`.
+
+```json
+{"91": {"argumento": "A H7 pede selecionar um critério para comparar materiais; aqui o critério certo é a área de superfície dos poros, e não massa, dureza ou densidade, porque a adsorção acontece na superfície. É essa escolha de parâmetro que separa D dos distratores.",
+        "estudante": "Para comparar dois materiais, escolha a propriedade que explica o efeito pedido: aqui, a área de superfície.",
+        "trocar": [["...dificuldade mediana.", "...dificuldade fácil (nota 593)."]]},
+ "92": {"trocar": [["...difícil...", "...mediana..."]]}}
+```
+
+- `argumento` (obrigatório nas fichas que falham no checar): 1 a 3 frases, 25 a 70 palavras. Cita o código exato da habilidade (ex.: "A H7 pede ...") e diz o que, NESTA questão, corresponde à habilidade: o passo decisivo, com elementos concretos do enunciado. Proibido: só repetir o texto da habilidade; frases genéricas que serviriam para qualquer questão; fatos novos não presentes na ficha ou no enunciado (regra 1: nada inventado). Se a habilidade parecer pouco ligada à questão, diga honestamente qual aspecto dela a questão toca. Se citar uma conta, refaça-a em Python antes.
+- `estudante` (opcional, mas faça na maioria): uma frase simples, até 25 palavras, sem o código, que diga ao aluno a "habilidade" a treinar em linguagem direta. Não repita a dica que já existe.
+- `trocar` (opcional): pares [texto antigo exato, texto novo] aplicados à análise. Use para: (a) alinhar o nível de dificuldade do parágrafo "Dados do INEP" ao banco (o checar lista as divergências; o nível do banco é relativo e mudou quando entraram outros anos); (b) alinhar frases de nível em outros parágrafos ("dificílima segundo o INEP", "nível impossível") para que a ficha não se contradiga; (c) remover paráfrase errada da habilidade que não corresponde ao texto oficial. Entrada só com `trocar` (sem argumento) é aceita. O texto antigo precisa existir exatamente na análise. Não mude mais nada.
+
+Questões anuladas ou descartadas da nota com habilidade: faça o argumento normalmente. Fichas sem habilidade no banco: pule.
+
+## Ao terminar
+1. NÃO rode `aplicar` (outros subagentes trabalham na mesma prova ao mesmo tempo). Grave só o arquivo parcial indicado no topo.
+2. Confira por script Python: JSON válido; uma entrada por questão do seu intervalo; cada argumento com 25 a 70 palavras e com o código H igual ao mostrado pelo `mostrar`; `estudante` com até 25 palavras.
+3. Responda em até 12 linhas: nº de argumentos, nº de trocas por tipo (a/b/c), e problemas vistos nos dados ou na ficha (gabarito estranho, alternativa desalinhada, conta suspeita) com o número da questão — relate, não corrija.
