@@ -332,10 +332,15 @@ def importar(ano: int) -> None:
     ctx = contexto_ssl()
     pasta_cache = CACHE / str(ano) / "microdados"
     itens_csv = extrair_do_zip(ano, rf"ITENS_PROVA_{ano}\.csv$", pasta_cache / f"ITENS_PROVA_{ano}.csv", ctx)
-    matriz_pdf = extrair_do_zip(ano, r"matriz_referencia.*\.pdf$", pasta_cache / "matriz_referencia_enem.pdf", ctx)
-
-    matriz = ler_matriz(matriz_pdf)
-    (DADOS / "matriz_referencia.json").write_text(json.dumps(matriz, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    # 2011: o pacote não traz o PDF da matriz (a mesma desde 2009); fica a já salva
+    try:
+        matriz_pdf = extrair_do_zip(ano, r"matriz_referencia.*\.pdf$", pasta_cache / "matriz_referencia_enem.pdf", ctx)
+    except SystemExit:
+        matriz_pdf = None
+        print(f"  {ano}: sem PDF da matriz de referência no pacote; mantido {DADOS / 'matriz_referencia.json'}")
+    if matriz_pdf:
+        matriz = ler_matriz(matriz_pdf)
+        (DADOS / "matriz_referencia.json").write_text(json.dumps(matriz, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
 
     itens = list(csv.DictReader(itens_csv.open(encoding="latin-1"), delimiter=";"))
     posicoes_por_area(itens, ano)
@@ -485,7 +490,7 @@ def gravar(ano, arq, questoes, codigos, por_prova, escalas, validacao=None) -> N
                 # gabarito diferente do publicado no PDF: os parâmetros podem
                 # não ser deste item, então a questão não entra na nota
                 "gabarito_microdado": DIVERGENCIAS.get((arq.stem, chave_questao(q))),
-                "item_adaptado": r["IN_ITEM_ADAPTADO"] == "1",
+                "item_adaptado": r.get("IN_ITEM_ADAPTADO") == "1",  # coluna não existe até 2012
             }
     destino = DADOS / "oficial" / f"{ano}_{arq.stem}.json"
     destino.parent.mkdir(parents=True, exist_ok=True)
