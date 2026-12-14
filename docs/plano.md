@@ -231,6 +231,14 @@ PPL D1 CD9 branco e D2 CD13 cinza; 370 questões, 370 fichas). Página versão 6
   ou √ viram figura cortada.
 - Próximo: links de 2016; depois 2015.
 
+Regra 10 (habilidade argumentada na análise), sessão de revisão (14/12/2026):
+- **2024 e 2025: revisado e publicado** (10 provas, 935 fichas; página versão 68,
+  só os arquivos `comentarios/*.js`). Complementos em `scripts/fichas_enem/regra10/`.
+- 2016 regular D1 concluída (commit); demais anos em andamento.
+- Nível de dificuldade é relativo à faixa de notas do banco: com 2011-2015 no
+  banco, ~480 questões antigas mudam de nível e o "Dados do INEP" das fichas
+  fica desatualizado. Decisão pendente da sessão 7 (ver `docs/status/revisao.md`).
+
 ## 5. Manutenção e pendências técnicas
 - **Botões da página:** testar de ponta a ponta. Abrir a página publicada
   como dona, com o conector Claude Code Remote ativo, e disparar.

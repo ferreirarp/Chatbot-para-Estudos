@@ -24,3 +24,8 @@
   2019 regular D2 Q177-180 — conferir se é esperado.
 - 14/12/2026: regra 10 concluída em 2024 e 2025 (10 provas, 0 avisos). Em andamento:
   2016 regular D1/D2 e 2023 (4 provas). Depois: 2022, 2017-2021 e banco de 200.
+- 14/12/2026: **2024: revisado e publicado. 2025: revisado e publicado** (regra 10; página
+  versão 68, enviados só os 10 `comentarios/*.js`; banco e pacotes não mudaram, por isso
+  `gerar_banco.py` não foi rodado — rodá-lo agora puxaria 2011-2015, ainda não corrigidos).
+- 14/12/2026: 2016 regular D1: regra 10 concluída. Para a sessão 2/3: Q79 com resolução
+  externa que aponta C (gabarito B; a ficha já registra).
