@@ -85,6 +85,17 @@ def _caixa(o, r):
     return [max(o["x0"], r[0]), max(o["top"], r[1]), min(o["x1"], r[2]), min(o["bottom"], r[3])]
 
 
+def _sublinha_ordinal(o: dict, chars: list[dict]) -> bool:
+    """Traço curto logo abaixo de uma letra elevada e da mesma largura dela:
+    é o sublinhado de "1ª"/"2º", não traço de fração (2018 D2 Q171: as
+    linhas "• 1ª mudança: 135º" viravam recortes de fórmula)."""
+    for c in chars:
+        if (c["text"] in "aoªº" and -1.5 <= o["top"] - c["bottom"] <= 2.5
+                and abs(c["x0"] - o["x0"]) < 1.5 and abs(c["x1"] - o["x1"]) < 1.5):
+            return True
+    return False
+
+
 def _juntar(caixas: list[list[float]]) -> list[list[float]]:
     caixas = [c[:] for c in caixas]
     mudou = True
@@ -485,21 +496,33 @@ def _conteudo(pg, ip, caixa, faixas_cab, revisar):
                 break
     formulas = [[o["x0"], o["top"] - 1, o["x1"], o["bottom"] + 1] for o in pequenos
                 if id(o) not in tracos_fracao and o["bottom"] - o["top"] < 1.5 and o["x1"] - o["x0"] > 1.5
-                and not any(c[1] - 1 <= o["top"] <= c[3] + 1 for c in caixas)]
+                and not any(c[1] - 1 <= o["top"] <= c[3] + 1 for c in caixas)
+                and not _sublinha_ordinal(o, chars_reg)]
 
     def so_pequenos(ln):  # linha só de índices/expoentes soltos
         return tam_reg and max(c["size"] for c in ln["chars"]) < tam_reg * 0.85
 
-    def absorver(cx):
+    def outro_traco(ln, cx):
+        """A linha encosta no traço de outra fração (fora de cx): é o
+        numerador dela, não deste recorte (2019 reapl. D2 Q104)."""
+        return any(t[0] < ln["x1"] and t[2] > ln["x0"] and t[1] - 1 <= ln["bottom"] and ln["top"] <= t[3] + 1
+                   and not (t[0] >= cx[0] and t[2] <= cx[2] and t[1] >= cx[1] and t[3] <= cx[3])
+                   for t in formulas)
+
+    def absorver(cx, formula=False):
         mudou = True
         while mudou:
             mudou = False
             for ln in linhas:
                 encosta = so_pequenos(ln) and ln["top"] <= cx[3] + 3 and ln["bottom"] >= cx[1] - 3
-                # pedaço de 1-2 letras colado embaixo/em cima e dentro da largura
-                # do recorte: denominador/numerador de fração (o "2" de "3/2",
-                # 2021 reapl. D2 Q116, ficava como linha de texto solta)
-                miuda = (len("".join(c["text"] for c in ln["chars"]).strip()) <= 2
+                # pedaço de 1-2 letras colado embaixo/em cima de um recorte de
+                # fórmula: denominador/numerador (o "2" de "3/2", 2021 reapl.
+                # D2 Q116, ficava como linha de texto solta). Só em fórmulas:
+                # em figuras e tabelas, puxar linhas curtas desmontava o
+                # recorte (2018 D2 Q136, a matriz perdia a última linha).
+                miuda = (formula and not ln.get("usada")
+                         and len("".join(c["text"] for c in ln["chars"]).strip()) <= 2
+                         and not outro_traco(ln, cx)
                          and ln["x0"] >= cx[0] and ln["x1"] <= cx[2]
                          and ln["top"] <= cx[3] + 1 and ln["bottom"] >= cx[1] - 1)
                 encosta = encosta or miuda
@@ -560,9 +583,11 @@ def _conteudo(pg, ip, caixa, faixas_cab, revisar):
         # e o recorte ficava só com o "4".
         t0 = list(f)  # distâncias medidas a partir do traço, sem encadear
         for c in chars_reg:
-            if c["x1"] > t0[0] - 1 and c["x0"] < t0[2] + 1 and (-3 <= t0[1] - c["bottom"] <= 4.5 or -3 <= c["top"] - t0[3] <= 4.5):
+            meio = (c["top"] + c["bottom"]) / 2  # a letra fica de um lado do traço, não atravessada nele (2018 D2 Q171)
+            if c["x1"] > t0[0] - 1 and c["x0"] < t0[2] + 1 and ((-3 <= t0[1] - c["bottom"] <= 4.5 and meio < t0[1])
+                                                               or (-3 <= c["top"] - t0[3] <= 4.5 and meio > t0[3])):
                 f[:] = [min(f[0], c["x0"]), min(f[1], c["top"]), max(f[2], c["x1"]), max(f[3], c["bottom"])]
-        absorver(f)
+        absorver(f, formula=True)
         itens.append((f[1], "figura", (f, "fórmula")))
         revisar.add("fórmula recortada como imagem")
     # um recorte não invade linha que ficou como texto (caixas de imagem
@@ -593,7 +618,7 @@ def _conteudo(pg, ip, caixa, faixas_cab, revisar):
         if complexa:
             ln["usada"] = True
             cx = [ln["x0"], ln["top"], ln["x1"], ln["bottom"]]
-            absorver(cx)
+            absorver(cx, formula=True)
             itens.append((cx[1], "figura", (cx, "fórmula")))
             revisar.add("fórmula recortada como imagem")
     # recortes de fórmula na mesma faixa de altura viram um só
