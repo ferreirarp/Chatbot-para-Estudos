@@ -59,3 +59,9 @@
   habilidade corrigidas (reg D2: 107, 108, 112, 139, 140, 145, 146, 155; rea D2: 91, 98, 143,
   152). Para a sessão 2: reg D2 Q179 alternativa E corrompida no banco ("_2_1_!_ 7!14!").
   Nível destoando da nota (sessão 7): reg D2 Q140 "Fácil" com nota 704; Q145 "Mediana" com 821.
+- 14/12/2026: **2020: revisado e publicado** (regra 10 nas 4 provas, 370 fichas; página
+  versão 73). Correções pelo complemento: reg D2 Q135/Q157 (anuladas) diziam "sem habilidade"
+  mas o banco tem H13/H28; rea D2 Q142 dizia "C é o preço final" (C é o custo; trocado);
+  6 paráfrases de habilidade (reg D2 132, 167, 170; rea D2 147, 151, 153). Para a sessão 2:
+  reg D2 Q117 resolução publicada traz a alternativa D com outro texto (conferir no PDF).
+  Rea D1 Q78: gabarito E depende de conhecimento externo ao texto (o argumento diz isso).

@@ -239,7 +239,8 @@ Regra 10 (habilidade argumentada na análise), sessão de revisão (14/12/2026):
 - **2022: revisado e publicado** (4 provas, 370 fichas; página versão 71).
 - **2021: revisado e publicado** (4 provas, 369 fichas; Q138 reg D2 anulada sem
   habilidade; página versão 72).
-- 2017-2020 e banco de 200 em andamento.
+- **2020: revisado e publicado** (4 provas, 370 fichas; página versão 73).
+- 2017-2019 e banco de 200 em andamento.
 - Nível de dificuldade é relativo à faixa de notas do banco: com 2011-2015 no
   banco, ~480 questões antigas mudam de nível e o "Dados do INEP" das fichas
   fica desatualizado. Decisão pendente da sessão 7 (ver `docs/status/revisao.md`).
