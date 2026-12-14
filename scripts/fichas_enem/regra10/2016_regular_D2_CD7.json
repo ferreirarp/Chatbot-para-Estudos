@@ -1,4 +1,16 @@
 {
+ "91-espanhol": {
+  "argumento": "A H5 pede associar expressões do texto em espanhol ao seu tema; aqui a expressão é *una de cal y otra de arena*, e o passo decisivo é ligá-la à frase seguinte de Carlotto (*quedar bien con Dios y con el diablo*) e à crítica de que há gente *de primera y de segunda*, ou seja, à parcialidade da Justiça.",
+  "estudante": "Para entender uma expressão idiomática, leia a frase que vem logo depois: ela costuma explicar o sentido."
+ },
+ "91-ingles": {
+  "argumento": "A H6 pede usar o inglês para ter acesso a informações e tecnologias; aqui o acesso é a uma tecnologia nova, a bio-tinta, e o passo decisivo é localizar a frase marcada por *At the moment* (*skin and other flat tissues are most promising*), separando-a dos exemplos de fígado e rim, que ainda não são possíveis.",
+  "estudante": "Em texto de ciência, separe o que já funciona hoje do que ainda é só um desafio."
+ },
+ "92-espanhol": {
+  "argumento": "A H6 pede usar o espanhol como acesso a outras culturas; aqui o acesso é a um texto literário de Cortázar, e o passo decisivo é perceber a inversão da frase final (*tú eres el regalado*): quem ganha o relógio passa a servi-lo, o que revela a coisificação do ser humano.",
+  "estudante": "Em texto literário, procure a inversão: quando o objeto manda na pessoa, o texto está criticando algo."
+ },
  "92-ingles": {
   "argumento": "A H7 pede relacionar o texto em inglês ao seu uso social; aqui o passo decisivo é ligar a frase *Learn to live prepared* e o título *Guide to Emergency Preparedness* à função do cartaz, que é orientar a população sobre o que fazer numa catástrofe.",
   "estudante": "Para achar a função de um cartaz em inglês, junte o que a frase pede (*learn to live prepared*) ao material que ele oferece."
@@ -7,36 +19,364 @@
   "argumento": "A H8 pede reconhecer a produção cultural em língua estrangeira como representação da diversidade cultural; aqui isso se faz ao perceber que as estrofes do poema registram uma crença popular mexicana, a de que sonhos anunciam o futuro (*es augurio de enemigos*).",
   "estudante": "O poema mostra um costume do povo mexicano: ler os sonhos como avisos."
  },
+ "93-ingles": {
+  "argumento": "A H6 pede usar o inglês para ter acesso a informações; aqui a informação é a decisão do Politecnico di Milano, e o passo decisivo é ler *taught and assessed entirely in English rather than Italian* junto com o motivo dado (não ficar isolada e competir internacionalmente), o que leva à troca de língua para se inserir na globalização.",
+  "estudante": "Numa notícia em inglês, junte o que foi decidido ao motivo dado: os dois formam a resposta."
+ },
  "94-espanhol": {
   "argumento": "A H5 pede associar expressões do texto em espanhol ao seu tema; aqui o passo decisivo é ligar o título paradoxal *Inestabilidad estable* e a imagem do mundo que nos \"liquefaz\" ao tema da instabilidade como única coisa permanente.",
   "estudante": "Ligue o título às imagens do texto (o mundo que nos \"liquefaz\"): as duas falam da mesma ideia."
  },
- "95-ingles": {
-  "argumento": "A H5 pede associar um vocábulo do texto em inglês ao seu tema; aqui é preciso ligar a palavra *bogof* aos exemplos de uso (*great bogofs at the supermarket*, *bogof offers*) e à menção ao marketing de supermercado, o que leva à ideia de promoção.",
-  "estudante": "Para entender uma palavra nova, olhe os exemplos em que ela aparece: aqui, ofertas de supermercado."
+ "94-ingles": {
+  "argumento": "A H8 pede reconhecer a produção cultural em língua estrangeira como representação da diversidade; aqui o passo decisivo é ler as teclas de ébano e marfim do piano, que convivem lado a lado, como metáfora de pessoas de cores diferentes, ligação feita pela pergunta *why don't we?*.",
+  "estudante": "Numa canção, procure a metáfora: as teclas pretas e brancas do piano falam de pessoas."
  },
  "95-espanhol": {
   "argumento": "A H7 pede relacionar estruturas linguísticas do espanhol à sua função; aqui a estrutura é *ponerse* + adjetivo, e o passo decisivo é ver que em *me puse feliz* ela marca mudança de estado, diferente de *ponerme* (vestir), jogo que produz o humor do grafite.",
   "estudante": "Compare os dois usos do mesmo verbo no grafite: vestir uma roupa e ficar feliz."
  },
+ "95-ingles": {
+  "argumento": "A H5 pede associar um vocábulo do texto em inglês ao seu tema; aqui é preciso ligar a palavra *bogof* aos exemplos de uso (*great bogofs at the supermarket*, *bogof offers*) e à menção ao marketing de supermercado, o que leva à ideia de promoção.",
+  "estudante": "Para entender uma palavra nova, olhe os exemplos em que ela aparece: aqui, ofertas de supermercado."
+ },
+ "96": {
+  "argumento": "A H19 pede analisar a função da linguagem predominante; aqui a função já é dada (metalinguística), e o passo decisivo é justificá-la: o texto de Lajolo usa a linguagem para explicar o próprio ato de ler (\"Ler não é decifrar...\"), por isso só D explica por que ele é metalinguístico.",
+  "estudante": "Para achar a função da linguagem, pergunte sobre o que o texto fala: aqui, sobre a própria leitura."
+ },
+ "97": {
+  "argumento": "A H29 pede identificar tecnologias da comunicação pela análise de suas linguagens; aqui a tecnologia é o hoax na internet, e o passo decisivo é perceber que o texto descreve as marcas da linguagem dessas mensagens (dramáticas, alarmantes, com imagens chocantes), por isso a estratégia sugerida é analisar a linguagem das mensagens recebidas.",
+  "estudante": "Para reconhecer um boato na internet, observe o jeito como a mensagem é escrita: drama e alarme são sinais."
+ },
  "98": {
   "argumento": "A H14 pede reconhecer o valor da diversidade artística e das inter-relações entre manifestações de grupos sociais; aqui é perceber que o mural de Tozzi leva um objeto do artesanato doméstico (a colcha de retalhos) para o espaço público do metrô, valorizando a estética do cotidiano.",
   "estudante": "O mural traz para o metrô uma peça do dia a dia de casa: é isso que ele convida a apreciar."
+ },
+ "99": {
+  "argumento": "A H25 pede identificar marcas linguísticas de variedades regionais; aqui as marcas são \"o peste\" e \"cachorro da molest'a\", e o passo decisivo é reconhecê-las como falar nordestino, coerente com a peça de Suassuna, e não como marca social ou de tom da fala.",
+  "estudante": "Quando aparecer uma expressão típica, pergunte: de que região é esse jeito de falar?"
+ },
+ "100": {
+  "argumento": "A H16 pede relacionar concepções artísticas a procedimentos do texto literário; aqui o procedimento é o último terceto do soneto de Cláudio Manuel da Costa, que liga a paisagem destruída aos \"males\" do eu lírico (\"com que tudo degenera\"), criando a empatia entre o sofrimento do eu e a agonia da terra.",
+  "estudante": "Em soneto, o último terceto costuma trazer a chave: leia-o para ver como o poeta liga a paisagem a si mesmo."
+ },
+ "101": {
+  "argumento": "A H18 pede identificar elementos que organizam o texto; aqui o elemento é a oração reduzida \"Acontecendo de o cientista provocar um dano\", e o passo decisivo é desenvolvê-la com \"Se\", o que mostra que ela estabelece uma condição para a oração seguinte, e não uma causa.",
+  "estudante": "Para descobrir a relação entre orações, troque o gerúndio por uma conjunção (se, porque, embora) e veja qual cabe."
+ },
+ "102": {
+  "argumento": "A H20 pede reconhecer o patrimônio linguístico como memória e identidade; aqui o passo decisivo é ver que o sentido de \"mandinga\" como feitiçaria nasceu nas grandes navegações, quando exploradores portugueses chamaram de bruxos os africanos da costa ocidental, ou seja, a palavra guarda um contexto sócio-histórico.",
+  "estudante": "Algumas palavras guardam história: pergunte em que época e em que situação o sentido delas nasceu."
+ },
+ "103": {
+  "argumento": "A H22 pede relacionar opiniões e temas em diferentes textos; aqui o passo decisivo é testar cada alternativa nos dois textos e achar o ponto comum: no Texto I as pessoas são \"coisificadas\" pelo que possuem e no Texto II felicidade e família viram \"reféns da engrenagem do consumo\", ou seja, o consumismo muda os valores sociais.",
+  "estudante": "Ao comparar dois textos, fique só com a ideia que aparece nos dois, não com a que vale para um só."
+ },
+ "104": {
+  "argumento": "A H18 pede identificar elementos que organizam o texto; aqui o elemento são os dois-pontos depois de \"comete um erro\", e o passo decisivo é ver que o trecho seguinte explica onde procurar a essência do conto (entre o texto e o leitor), ou seja, introduz um argumento esclarecedor.",
+  "estudante": "Diante de dois-pontos, veja o que o trecho seguinte faz com o anterior: explica, enumera ou conclui."
  },
  "105": {
   "argumento": "A H2 pede usar o conhecimento das linguagens da comunicação para tratar um problema social; aqui o problema é o gasto de água, e a resolução depende de ler os números do cartaz (15 mil litros por quilo de carne) junto com o apelo do rodapé, que transforma a informação em proposta de consumo consciente.",
   "estudante": "Os números do cartaz servem para apoiar o pedido final: consumir com consciência."
  },
+ "106": {
+  "argumento": "A H28 pede reconhecer o impacto social das tecnologias da comunicação; aqui o impacto é a internet ter \"acabado com o controle sobre a propriedade\" dos arquivos, e o passo decisivo é juntar isso ao caso de Paulo Coelho, cujas vendas subiram com o download gratuito, o que leva à reavaliação da propriedade intelectual.",
+  "estudante": "Para achar o impacto de uma tecnologia, veja que ideia antiga o texto coloca em dúvida."
+ },
+ "107": {
+  "argumento": "A H15 pede relacionar o texto literário ao contexto social; aqui o contexto é a família de imigrantes japoneses de Hideo, e o passo decisivo é ler a disposição da mesa (pai à cabeceira, filhos por idade, mulheres de pé) como reprodução de uma hierarquia, que Haruo contesta.",
+  "estudante": "Repare como as personagens se organizam no espaço: a posição de cada um pode mostrar quem manda."
+ },
+ "108": {
+  "argumento": "A H3 pede relacionar informações dos sistemas de comunicação à sua função social; aqui o passo decisivo é separar o assunto do livro (madeira e fraudes na Amazônia) da função do texto, que fala da obra (\"o livro\", \"guiado como uma reportagem\") para apresentá-la ao leitor.",
+  "estudante": "Separe o assunto do livro da função do texto: este texto existe para apresentar a obra."
+ },
  "109": {
   "argumento": "A H21 pede reconhecer recursos verbais e não verbais usados para mudar comportamentos; aqui o recurso não verbal é esconder a criança entre fotos de celular, e o verbal é a frase \"Se você não percebeu a criança aqui, imagine no trânsito\", que juntos levam o motorista a largar o celular.",
   "estudante": "A imagem faz você viver a distração; a frase explica a lição: celular e direção não combinam."
+ },
+ "110": {
+  "argumento": "A H16 pede relacionar concepções artísticas a procedimentos do texto literário; aqui o procedimento é a comparação entre a ostra que secreta o nácar \"por anos a fio\" e o ato de escrever (\"É preciso continuar secretando o nácar\"), que revela a criação literária como trabalho contínuo de transformar a própria dor.",
+  "estudante": "Numa metáfora sobre a arte, compare passo a passo: o que a ostra faz e o que o escritor faz."
+ },
+ "111": {
+  "argumento": "A H1 pede identificar linguagens e recursos que caracterizam um sistema de comunicação; aqui o sistema é o gênero diário dentro da canção, e o passo decisivo é reconhecer suas marcas na letra: o \"Hoje...\" que abre o relato e a reflexão sobre si (\"eu não quebro porque sou macio\"), o que forma uma narrativa autorreflexiva.",
+  "estudante": "Para reconhecer um gênero dentro de outro, procure as marcas dele: no diário, o dia contado e a reflexão sobre si."
+ },
+ "112": {
+  "argumento": "A H16 pede relacionar concepções artísticas a procedimentos do texto literário; aqui o procedimento é o foco narrativo, e o passo decisivo é perceber que o conto mostra a cegueira primeiro pelo olhar do dono, que não entende o que acontece, e depois pelo da galinha (\"coitada, não compreendia nada\"), ambos tratados com afeto.",
+  "estudante": "Em narrativa, pergunte a cada parágrafo: pelos olhos de quem estou vendo a cena?"
+ },
+ "113": {
+  "argumento": "A H16 pede relacionar concepções artísticas a procedimentos do texto literário; aqui a concepção de poesia aparece no próprio procedimento descrito, e o passo decisivo é ver que os verbos e ferramentas de corte (\"corto as palavras rentes / com tesoura de jardim / cega e bruta\") mostram a escrita como supressão agressiva.",
+  "estudante": "Num poema sobre escrever poesia, observe o que o poeta diz que faz com as palavras: aqui, cortá-las."
+ },
+ "114": {
+  "argumento": "A H12 pede reconhecer funções da arte e o trabalho dos artistas; aqui o passo decisivo é ver que a obra de Marilá Dardot só se completa quando o visitante compõe palavras com as letras-vaso e as planta no gramado, de modo que o observador passa a atuar como criador.",
+  "estudante": "Em arte contemporânea, pergunte quem completa a obra: às vezes é o próprio público."
+ },
+ "115": {
+  "argumento": "A H25 pede identificar marcas que singularizam variedades de registro; aqui o passo decisivo é ligar o tabu ao nome \"caga-lume\", considerado indecoroso e impróprio para \"papéis sérios\", o que mostra uma restrição social ao uso de um vocábulo e explica a criação de \"pirilampo\".",
+  "estudante": "Quando uma palavra é trocada por outra mais \"educada\", pergunte que regra social levou à troca."
+ },
+ "116": {
+  "argumento": "A H16 pede relacionar concepções artísticas a procedimentos do texto literário; aqui o procedimento é escrever o poema só com definições de manual (\"Lirismo é a tradução de um sentimento subjetivo...\"), e o passo decisivo é ver que esse tom explicativo e contido é a própria forma de expressão poética de Ana Cristina Cesar.",
+  "estudante": "Se um poema imita outro tipo de texto, como um manual, pergunte que efeito essa imitação produz."
+ },
+ "117": {
+  "argumento": "A H24 pede reconhecer estratégias argumentativas, como a comoção; aqui a estratégia é a repetição de \"Você pode não acreditar: mas houve um tempo em que...\", que acumula lembranças de confiança e convivência até \"Houve um tempo em que havia tempo\", para sensibilizar o leitor sobre relações num tempo mais aprazível.",
+  "estudante": "Quando uma frase se repete, pergunte que sentimento o autor quer despertar no leitor."
+ },
+ "118": {
+  "argumento": "A H3 pede relacionar informações à função social do texto; aqui o passo decisivo é perceber que o texto junta um resumo do livro (a disputa entre Tartaglia e Cardano) a avaliações (\"ótima opção\", \"de fácil leitura\"), o que caracteriza a resenha, cuja função é apreciar a obra por uma síntese crítica.",
+  "estudante": "Resumo só conta; resenha conta e avalia. Procure os adjetivos de opinião para diferenciar."
+ },
+ "119": {
+  "argumento": "A H17 pede reconhecer valores humanos permanentes na literatura nacional; aqui o valor é a solidão na velhice, e o passo decisivo é juntar o \"beijo gelado\" da filha, a frase \"Uma velha não pode comunicar-se\" e a desconfiança de Dona Maria Rita diante da gentileza de Angela.",
+  "estudante": "Junte as pistas do conto (o beijo frio, a frase do narrador, a reação da velha) para achar o sentimento central."
+ },
+ "120": {
+  "argumento": "A H17 pede reconhecer valores sociais e humanos permanentes na literatura; aqui o valor é a educação pela violência, e o passo decisivo é ver que a geração do meio bateu e apanhou porque \"achava que era normal\" e só depois soube que era errado, daí a consciência de imperfeições aceitas pelo senso comum.",
+  "estudante": "Pergunte por que o eu lírico se diz \"inocente\": ele fez o que todos achavam normal na época."
+ },
+ "121": {
+  "argumento": "A H16 pede relacionar concepções artísticas a procedimentos do texto literário; aqui a concepção é a poesia que trabalha a própria palavra, e o passo decisivo é ler \"Flor é a palavra / flor\" e ver que o poema recria essa palavra comparando-a ao salto da ave, a uma explosão e a uma máquina.",
+  "estudante": "Quando o poeta diz que \"flor é a palavra flor\", o assunto do poema é a palavra, não a planta."
+ },
+ "122": {
+  "argumento": "A H23 pede inferir objetivos e público pelos procedimentos argumentativos; aqui o público é o doador, e o passo decisivo é ligar o aviso sobre a janela imunológica ao apelo final (\"DA SUA HONESTIDADE DEPENDE A VIDA...\"), que mostra o objetivo de torná-lo corresponsável pela qualidade do sangue.",
+  "estudante": "Para achar o objetivo de um texto, veja a quem ele fala e o que pede no final."
+ },
+ "123": {
+  "argumento": "A H27 pede reconhecer usos da norma padrão em diferentes situações; aqui o passo decisivo é perceber que a mesma professora, entrevistada no rádio, usa a variedade culta nos dois textos e que as pausas e repetições do Texto I são marcas da fala, não desvios, por isso ambos são amostras do português culto urbano.",
+  "estudante": "Hesitação e pausa são normais na fala; não confunda modalidade oral com linguagem \"errada\"."
+ },
+ "124": {
+  "argumento": "A H26 pede relacionar variedades linguísticas a situações de uso; aqui o passo decisivo é notar que \"outrossim\", \"óbice\" e \"desiderato\" pertencem a contextos formais e aparecem numa conversa banal sobre em que dia da semana usá-las, desencontro que produz o humor da crônica.",
+  "estudante": "Palavra formal fora de lugar gera graça: pergunte onde aquela palavra costuma aparecer."
+ },
+ "125": {
+  "argumento": "A H1 pede identificar recursos expressivos que caracterizam sistemas de comunicação; aqui o recurso é a forma da receita dentro do poema, e o passo decisivo é reconhecer seus traços prescritivos: verbos de comando (\"Tome-se\", \"Deita-se\"), quantidades (\"Três gotas\", \"pitada\") e etapas (\"Quando a massa já ferve\").",
+  "estudante": "Para achar a mistura de gêneros, procure no poema as palavras que pertencem a outro tipo de texto, como a receita."
  },
  "126": {
   "argumento": "A H12 pede reconhecer funções da arte e o trabalho dos artistas em seus meios culturais; aqui o passo é ligar o lugar da cena (gramado, plateia no chão) a uma escolha do Grupo Galpão: levar o teatro ao espaço público, sem depender do edifício teatral.",
   "estudante": "Repare onde estão atores e plateia: o lugar da apresentação diz que tipo de teatro é."
  },
+ "127": {
+  "argumento": "A H4 pede reconhecer posições críticas sobre os usos sociais da linguagem; aqui a posição é a de Sírio Possenti, e o passo decisivo é ver que ele trata a piada como material de pesquisa, \"um dos melhores retratos dos valores e problemas de uma sociedade\", capaz de revelar machismo e racismo.",
+  "estudante": "Pergunte o que o autor quer fazer com a piada: rir dela ou estudá-la?"
+ },
+ "128": {
+  "argumento": "A H9 pede reconhecer manifestações corporais ligadas a um grupo social; aqui a questão toca a H9 pelo lado social do boxe, visto como \"esporte de homem\", e o passo decisivo é ler a insistência de Maggie, mesmo recusada por Frankie, como superação de limites impostos à mulher.",
+  "estudante": "Em questões sobre esporte e gênero, veja quem o texto diz que \"pode\" praticar e quem desafia essa regra."
+ },
+ "129": {
+  "argumento": "A H10 pede reconhecer a transformação de hábitos corporais conforme as necessidades do corpo; a questão toca a H10 pela mudança na rotina de treino de Terezinha Guilhermina, e o passo decisivo é ver que o que permitiu treino diário, prevenção de lesões e acompanhamento foi a condição financeira, base da visão ampliada de saúde.",
+  "estudante": "Saúde ampliada inclui dinheiro e apoio: compare a vida da atleta antes e depois dos recursos."
+ },
+ "130": {
+  "argumento": "A H11 pede reconhecer a linguagem corporal como interação social; a questão toca a H11 pela leitura de um gesto do jogo coletivo, e o passo decisivo é classificar o drible do handebol pelos princípios de Daolio: quem dribla tem a bola e avança para o gol adversário, o que é progressão.",
+  "estudante": "Para classificar um gesto do jogo, pergunte: quem tem a bola e para onde ele quer ir?"
+ },
+ "131": {
+  "argumento": "A H30 pede relacionar tecnologias da comunicação ao conhecimento que as sociedades produzem; aqui a tecnologia é o jornal, e o passo decisivo é ler em Machado de Assis que os jornais velhos permitem \"a recomposição do extinto, a revivescência do passado\", ou seja, servem para reconstruir a memória.",
+  "estudante": "Pense no jornal velho como registro: ele guarda o que uma época viveu."
+ },
+ "132": {
+  "argumento": "A H13 pede analisar produções artísticas como explicação de culturas e padrões de beleza; aqui o passo decisivo é ligar os rostos borrados de Bacon e o \"rosto destruído\" de Duras ao contexto do século XX, de guerras e da psicanálise, que abalou a imagem harmoniosa do ser humano.",
+  "estudante": "Para entender uma arte que deforma o rosto, pergunte o que a época viveu: guerras e novas ideias sobre a mente."
+ },
+ "133": {
+  "argumento": "A H1 pede identificar recursos que caracterizam um sistema de comunicação; aqui o sistema é o texto teatral, e o passo decisivo é reconhecer as indicações entre parênteses, como \"(FAZ UMA PAUSA.)\", como rubricas que orientam gestos e movimentos e constroem a ação dramática.",
+  "estudante": "Texto de teatro tem rubricas: as indicações entre parênteses dizem aos atores o que fazer."
+ },
+ "134": {
+  "argumento": "A H24 pede reconhecer estratégias argumentativas de convencimento; aqui a estratégia é o paradoxo anunciado pelo crítico, e o passo decisivo é ver que o contraste entre Túlio Piva ter nascido na fronteira com a Argentina e fazer samba \"com categoria\" aumenta o mérito do artista.",
+  "estudante": "Quando o texto fala em \"paradoxo\", ache as duas coisas que se opõem e veja o que esse contraste valoriza."
+ },
  "135": {
   "argumento": "A H18 pede identificar os elementos que organizam um texto; aqui o elemento é a pontuação, e o passo decisivo é ver que as reticências em \"O PM pensou que…\" cortam a frase e deixam ao leitor completar o sentido, o que estrutura o miniconto pelo implícito.",
   "estudante": "As reticências deixam a frase incompleta de propósito: o leitor completa o que não foi dito."
+ },
+ "136": {
+  "argumento": "A H12 pede resolver problema com medidas de grandezas; aqui a grandeza é o volume do silo, e o passo decisivo é somar cilindro (324 m³) e cone (27 m³, com o fator 1/3) e interpretar 351 ÷ 20 = 17,55 arredondando para cima: 18 viagens.",
+  "estudante": "Em problema de viagens ou embalagens, se a divisão não fecha, arredonde para cima: ninguém deixa carga para trás."
+ },
+ "137": {
+  "argumento": "A H11 pede usar escalas na leitura de representações do cotidiano; aqui o passo decisivo é aplicar a escala 1:8 às medidas do guarda-roupa e, em seguida, a redução de 20% da impressão, o que equivale a dividir cada medida real por 10 (220 cm vira 22 cm).",
+  "estudante": "Quando há escala e depois ampliação ou redução, aplique as duas etapas, uma depois da outra."
+ },
+ "138": {
+  "argumento": "A H10 pede identificar relações entre grandezas e unidades de medida; aqui o passo decisivo é encadear as relações dadas, pé → polegada (× 12) → centímetro (× 2,54) → metro (÷ 100), para levar os 443 pés da London Eye a cerca de 135 m.",
+  "estudante": "Para converter unidades, monte uma corrente de trocas e faça uma de cada vez."
+ },
+ "139": {
+  "argumento": "A H20 pede interpretar gráfico cartesiano que relaciona grandezas; aqui o passo decisivo é ler a inclinação de cada trecho como vazão (1 000 L/h na 1ª hora e 2 500 L/h nas duas seguintes) e lembrar que a primeira bomba continua ligada, o que dá 1 500 L/h para a segunda.",
+  "estudante": "Num gráfico de volume por tempo, a inclinação de cada trecho é a vazão daquele período."
+ },
+ "140": {
+  "argumento": "A H29 pede usar estatística para argumentar; aqui o argumento é escolher o atleta mais e o menos regular, e o passo decisivo é usar o desvio padrão, e não a média ou a mediana, como medida de regularidade: menor em III (4,08) e maior em II (8,49).",
+  "estudante": "Regularidade é pouca variação: para medi-la, olhe o desvio padrão, não a média."
+ },
+ "141": {
+  "argumento": "A H17 pede analisar a variação de grandezas para argumentar; aqui o passo decisivo é perceber que \"de\" é porcentagem da largura e calcular a altura de cada pneu (largura × de/100), o que mostra que o 185/60R15 (111 mm) é mais baixo que o 205/55R15 (112,75 mm).",
+  "estudante": "Antes de comparar números de um código, entenda o que cada um mede; às vezes é preciso fazer a conta."
+ },
+ "142": {
+  "argumento": "A H8 pede resolver problema com conhecimentos geométricos de espaço e forma; aqui o espaço é a malha de ruas, e o passo decisivo é medir a distância por quarteirões na horizontal e na vertical, não em linha reta, e testar o cruzamento 4 com D, a 3 quarteirões dos três destinos.",
+  "estudante": "Em cidade de ruas em grade, conte quarteirões andando pelas ruas, não em linha reta."
+ },
+ "143": {
+  "argumento": "A H14 pede avaliar uma proposta na realidade com geometria de grandezas e medidas; aqui o passo decisivo é dividir a Figura B pela diagonal em dois triângulos retângulos (112,5 m² + 31,5 m² = 144 m²) e achar o retângulo de mesma área com lados x e x + 7: 9 m por 16 m.",
+  "estudante": "Figura estranha? Divida em triângulos ou retângulos que você sabe calcular e some as áreas."
+ },
+ "144": {
+  "argumento": "A H29 pede usar estatística para argumentar; aqui o argumento é escolher o mês de compra, e o passo decisivo é calcular a média dos lucros (217 ÷ 7 = 31) e comparar a distância de cada mês até ela, o que aponta o mês V (30), e não a mediana.",
+  "estudante": "Para achar o valor mais perto da média, calcule a média primeiro e depois a diferença de cada dado até ela."
+ },
+ "145": {
+  "argumento": "A H23 pede avaliar propostas de intervenção com conhecimentos algébricos; aqui a proposta é cumprir a cota de 5%, e o passo decisivo é montar (10 + x) ≥ 0,05·(1 200 + x), lembrando que cada contratação aumenta também o total, o que dá x ≥ 52,6, ou seja, 53.",
+  "estudante": "Quando contratar muda também o total, coloque o x nos dois lados da porcentagem."
+ },
+ "146": {
+  "argumento": "A H5 pede avaliar propostas de intervenção com conhecimentos numéricos; aqui a proposta é aumentar o lucro em 20%, e o passo decisivo é aplicar a porcentagem ao lucro (R$ 40 vira R$ 48), somar ao custo de R$ 64 e dividir R$ 112 por 80 picolés: R$ 1,40.",
+  "estudante": "Antes de aplicar uma porcentagem, pergunte: ela é sobre o lucro, o preço ou o custo?"
+ },
+ "147": {
+  "argumento": "A H2 pede identificar princípios de contagem; aqui o princípio é a combinação, porque a ordem da dupla não importa, e o passo decisivo é contar o total de duplas, C(10,2) = 45, e retirar as duplas só de canhotos, C(4,2) = 6, o que corresponde à expressão de A.",
+  "estudante": "Em contagem com restrição, conte tudo e tire os casos proibidos; antes, pergunte se a ordem importa."
+ },
+ "148": {
+  "argumento": "A H1 pede reconhecer representações dos números; aqui a representação é o ábaco com adesivos fora da ordem usual, e o passo decisivo é reorganizar as hastes pelo valor posicional (CM, DM, M, C, D, U) e não esquecer o zero da haste M vazia, o que dá 460 171.",
+  "estudante": "Num número, cada posição vale uma ordem (unidade, dezena, centena...): organize as posições antes de ler."
+ },
+ "149": {
+  "argumento": "A H26 pede analisar informações de gráficos para argumentar; aqui o passo decisivo é ler no gráfico a altura máxima de A, (4 s, 16 m), e o coeficiente atual da reta de B (12/6 = 2), e concluir que a reta precisa de inclinação 16/4 = 4, ou seja, aumentar 2 unidades.",
+  "estudante": "Coeficiente angular de reta pela origem é altura ÷ tempo do ponto por onde ela deve passar."
+ },
+ "150": {
+  "argumento": "A H15 pede identificar a dependência entre grandezas; aqui o passo decisivo é traduzir as duas relações do enunciado, espessura inversamente proporcional a D² e custo diretamente proporcional ao volume (A × espessura), em C = K·A/D², e só depois usar o caso de 9 m² a 3 m para achar K = 500.",
+  "estudante": "Escreva cada proporcionalidade como fórmula antes de testar números: vários testes podem dar o mesmo valor."
+ },
+ "151": {
+  "argumento": "A H25 pede resolver problema com dados de gráficos; aqui o passo decisivo é localizar 4 anos e 4 meses no eixo, subir até a curva p50 e ler 105 cm, para então calcular o aumento sobre a altura inicial: 20 ÷ 85 ≈ 23,5%.",
+  "estudante": "Em gráfico de curvas, ache o ponto no eixo, suba até a curva certa e só então faça a conta."
+ },
+ "152": {
+  "argumento": "A H28 pede resolver problema de probabilidade; aqui o passo decisivo é multiplicar as chances ao longo de cada caminho até IV (1/2 · 1/2 · 1/3 = 1/12 por cima e 1/2 · 1/2 · 1/2 = 1/8 por baixo) e somar os dois caminhos, o que dá 5/24.",
+  "estudante": "Probabilidade em caminhos: multiplique ao longo de um caminho e some caminhos diferentes."
+ },
+ "153": {
+  "argumento": "A H28 pede resolver problema de estatística; aqui o passo decisivo é calcular a média dos casos de dengue (1 832 ÷ 8 = 229) e usá-la para separar as 5 regiões acima, com 10 funcionários cada, das 3 abaixo, com 7, totalizando 71.",
+  "estudante": "Quando a regra depende da média, calcule a média primeiro e depois classifique cada dado."
+ },
+ "154": {
+  "argumento": "A H13 pede avaliar o resultado de uma medição para argumentar; aqui a medição é a quantidade de fibra, e o passo decisivo é transformá-la em concentração (fibra ÷ pão), o que mostra que B (5/40 = 0,125) supera E, que tem mais gramas de fibra, mas em 70 g de pão.",
+  "estudante": "Para comparar concentrações, divida a parte pelo todo; o maior número de gramas pode enganar."
+ },
+ "155": {
+  "argumento": "A H6 pede interpretar objetos no espaço tridimensional e sua representação no plano; aqui o passo decisivo é perceber que o X da cadeira de diretor fica nos planos da frente e de trás e, visto de lado, vira linha, de modo que a vista lateral mostra só as duas pernas e a barra de apoio.",
+  "estudante": "Para desenhar uma vista, imagine-se olhando de um lado: o que está de frente para você e o que some de perfil?"
+ },
+ "156": {
+  "argumento": "A H16 pede resolver problemas com grandezas proporcionais; aqui o passo decisivo é encadear as proporções: área do quadrado vezes 4 pessoas/m² (1 000 000 às 10 h), mais 120 000 por hora durante 6 horas, e dividir as 1 720 000 pessoas por 2 000 para chegar a 860 policiais.",
+  "estudante": "Em problema de várias etapas, anote cada resultado parcial antes de seguir para o próximo."
+ },
+ "157": {
+  "argumento": "A H27 pede calcular medidas de tendência central; aqui o passo decisivo é usar a média ao contrário: média mínima de 30 em 6 meses exige soma 180, e como janeiro a maio somam 145, junho precisa de 35 mil reais.",
+  "estudante": "Para achar o valor que falta numa média, transforme a média desejada em soma total."
+ },
+ "158": {
+  "argumento": "A H24 pede usar gráficos para fazer inferências; aqui a inferência é prolongar a queda linear do reservatório, e o passo decisivo é ler que o nível cai 4 pontos por mês (de 30% para 10% em 5 meses) e concluir que os 10% restantes acabam em 2,5 meses.",
+  "estudante": "Se o gráfico cai sempre o mesmo tanto, ache quanto cai por mês e use isso para prever o futuro."
+ },
+ "159": {
+  "argumento": "A H30 pede avaliar uma intervenção com estatística; aqui a intervenção é a compra de vacinas, e o passo decisivo é usar a média mensal (120 ÷ 5 = 24) para fixar o estoque de 288 e descontar as 108 vacinas que sobraram das 228, o que dá 180.",
+  "estudante": "Antes de calcular quanto comprar, veja quanto ainda sobra no estoque."
+ },
+ "160": {
+  "argumento": "A H21 pede resolver problema cuja modelagem envolve álgebra; aqui o passo decisivo é transformar \"perde 1% a cada 30 min\" em T = 3 000·0,99ⁿ, igualar a 30 °C e usar log 0,99 = log 9 + log 11 − 2 = −0,005, o que dá 400 intervalos, ou 200 h.",
+  "estudante": "Perder uma porcentagem fixa a cada período é multiplicar sempre pelo mesmo fator: isso vira uma potência."
+ },
+ "161": {
+  "argumento": "A H8 pede resolver problema com geometria de espaço e forma; aqui o passo decisivo é perceber que as placas têm 7 m e o tanque 10 m, separando o óleo em duas camadas: acima das placas vaza tudo (60·10·3 = 1 800 m³) e abaixo só o compartimento C (20·10·7 = 1 400 m³).",
+  "estudante": "Antes de calcular volume, imagine por onde o líquido pode escorrer e o que fica preso."
+ },
+ "162": {
+  "argumento": "A H26 pede analisar informações de gráficos para argumentar; aqui o passo decisivo é testar, para cada par de meses, as três condições do enunciado no gráfico de dois eixos (variação de chuva até 50 mm, mínima acima de 15 °C e leve alta da máxima), e só janeiro → fevereiro atende a todas.",
+  "estudante": "Com várias condições, teste uma de cada vez em cada opção e elimine as que falham."
+ },
+ "163": {
+  "argumento": "A H3 pede resolver problema com conhecimentos numéricos; aqui o passo decisivo é atribuir valores às razões dadas (massa de C = 4, de B = 3, de A = 4,5; volume de C = 1 e de A e B = 1,2) e calcular massa ÷ volume, o que ordena dB = 2,5 < dA = 3,75 < dC = 4.",
+  "estudante": "Quando só há razões entre grandezas, invente números convenientes e faça as contas com eles."
+ },
+ "164": {
+  "argumento": "A H4 pede avaliar a razoabilidade de um resultado numérico; aqui o passo decisivo é calcular a autonomia com 3/4 do tanque (37,5 L × 15 km/L = 562,5 km) e julgar que o posto de 570 km não é alcançável, ficando o de 500 km como limite seguro.",
+  "estudante": "Depois de calcular, confira se a resposta faz sentido: um posto além da autonomia não serve."
+ },
+ "165": {
+  "argumento": "A H3 pede resolver problema com conhecimentos numéricos; aqui o passo decisivo é perceber que os andares de João (de 2 em 2) e de Pedro (de 3 em 3) coincidem de 6 em 6 a partir do 1º, e que o último andar é o 20º termo dessa sequência: 1 + 19·6 = 115.",
+  "estudante": "Para achar o que duas sequências têm em comum, liste os primeiros termos e procure o padrão."
+ },
+ "166": {
+  "argumento": "A H22 pede usar conhecimentos algébricos e geométricos para argumentar; aqui o passo decisivo é calcular os dois trajetos entre F e B (segmento de 2√2 ≈ 2,8 km e semicircunferência de π·√2 ≈ 4,2 km) e multiplicar cada um pelo tempo por metro, o que mostra que o caminho mais longo leva menos tempo: 2 520 h.",
+  "estudante": "Caminho mais curto nem sempre é o mais rápido: multiplique o comprimento pelo tempo de cada tipo de obra."
+ },
+ "167": {
+  "argumento": "A H21 pede resolver problema com modelagem algébrica; aqui o passo decisivo é tirar da equação y = 9 − x² as medidas do túnel: base de 6 m, entre as raízes −3 e 3, e altura de 9 m no vértice, para aplicar 2/3 de 6·9 e obter 36 m².",
+  "estudante": "Numa parábola, as raízes dão a largura e o vértice dá a altura."
+ },
+ "168": {
+  "argumento": "A H2 pede identificar princípios de contagem; aqui o passo decisivo é separar a senha em três escolhas e multiplicá-las: as posições dos algarismos, C(4,2) = 4!/(2!·2!), os algarismos (10²) e as letras, com 52 opções cada por contar maiúsculas e minúsculas (52²).",
+  "estudante": "Em senha, divida em etapas: onde vai cada tipo de caractere e quantas opções cada posição tem."
+ },
+ "169": {
+  "argumento": "A H18 pede avaliar uma intervenção que envolve variação de grandezas; aqui a intervenção é a meta de Gini 0,3, e o passo decisivo é escrever a área B em função da altura y de P (50y + 500), igualá-la a 3 500 e concluir que, se os 90% recebem 60%, os 10% do topo recebem 40%.",
+  "estudante": "Quando a meta é um índice feito de áreas, escreva a área com uma incógnita e iguale ao valor pedido."
+ },
+ "170": {
+  "argumento": "A H27 pede calcular medidas de tendência central; aqui a medida é a moda, e o passo decisivo é construir o dado que a tabela não traz: o número de pessoas no elevador após cada parada (4, 5, 5, 5, 7, 3), em que o 5 se repete mais.",
+  "estudante": "Antes de calcular a moda, veja se a tabela já traz o dado certo ou se você precisa montá-lo."
+ },
+ "171": {
+  "argumento": "A H25 pede resolver problema com dados de tabelas; aqui o passo decisivo é escolher na tabela a linha do Nordeste e a coluna das capitais, dividir 10 162 346 por 1 270 729 (cerca de 8 vezes) e traduzir \"8 vezes maior\" como aumento de 700%, e não de 800%.",
+  "estudante": "Ficar 8 vezes maior é aumentar 700%: do fator, tire 1 antes de passar para porcentagem."
+ },
+ "172": {
+  "argumento": "A H9 pede usar geometria de espaço e forma para escolher a solução de um problema; aqui o passo decisivo é achar o intervalo do diâmetro: maior que os círculos que cabem nos furos (até 4 cm) e menor que a diagonal do retângulo (5 cm), e só a serra II, de 4,7 cm, fica entre eles.",
+  "estudante": "Para encaixe de peças, compare o maior círculo que cabe dentro e a maior medida da peça que precisa ficar de fora."
+ },
+ "173": {
+  "argumento": "A H24 pede usar gráficos para fazer inferências; aqui o passo decisivo é marcar os 4 cruzamentos diários das curvas A e B, descartar os 2 que ocorrem exatamente sobre a linha do mínimo de A, já que o nível deve ser maior, e multiplicar os 2 restantes por 7 dias: 14.",
+  "estudante": "Em gráfico, leia a condição palavra por palavra: \"maior que\" exclui os pontos que ficam em cima da linha."
+ },
+ "174": {
+  "argumento": "A H12 pede resolver problema com medidas de grandezas; aqui o passo decisivo é trabalhar com o que resta depois das 4 primeiras horas: 2 400 mL de soro em 20 h, ou 1 200 min, o que dá 2 mL/min e, com 12 gotas por mL, 24 gotas por minuto.",
+  "estudante": "Quando parte já foi feita, calcule com o que sobra: volume restante e tempo restante."
+ },
+ "175": {
+  "argumento": "A H7 pede identificar características de figuras espaciais; aqui a característica usada é o número de faces da pirâmide de base quadrada (cinco), e o passo decisivo é concluir que um plano pode cortar de 3 a 5 faces, gerando triângulos, quadriláteros variados e até um pentágono.",
+  "estudante": "Um plano corta cada face no máximo uma vez: conte as faces do sólido para saber quantos lados a seção pode ter."
+ },
+ "176": {
+  "argumento": "A H20 pede interpretar gráficos cartesianos que relacionam grandezas; aqui o passo decisivo é combinar os dois gráficos, fazendo entrada menos saída, e procurar o intervalo em que ambos são horizontais com a torneira acima do ralo: de 5 a 10 min, 20 − 5 = 15 L/min.",
+  "estudante": "Com dois gráficos, combine-os: vazão do reservatório é o que entra menos o que sai."
+ },
+ "177": {
+  "argumento": "A H4 pede avaliar a razoabilidade de resultados numéricos; aqui o passo decisivo é perceber que comparar número de focos não basta, porque os bairros têm totais de imóveis diferentes, e calcular o percentual de cada um, o que põe o bairro I (14/400 = 3,5%) à frente do V (3,0%).",
+  "estudante": "Para comparar grupos de tamanhos diferentes, use porcentagem, não o número absoluto."
+ },
+ "178": {
+  "argumento": "A H6 pede interpretar objetos no espaço e sua representação no plano; aqui o passo decisivo é projetar o caminho no plano α, paralelo ao Equador: o trecho AB, num paralelo, vira arco, e o trecho BC, num meridiano, vira um pequeno segmento, porque B e C têm distâncias diferentes ao eixo.",
+  "estudante": "Para uma projeção, imagine a sombra vista de cima: curva horizontal mantém a forma, curva vertical vira segmento."
+ },
+ "179": {
+  "argumento": "A H17 pede analisar a variação de grandezas para argumentar; aqui o argumento é descartar o pior filtro, e o passo decisivo é comparar a massa não capturada por dia (massa ÷ dias), e não a massa sozinha, o que aponta F2 (15/3 = 5 mg/dia).",
+  "estudante": "Testes com tempos diferentes se comparam por taxa: divida o resultado pelo tempo de cada teste."
+ },
+ "180": {
+  "argumento": "A H19 pede identificar representações algébricas que relacionam grandezas; aqui o passo decisivo é escrever M = (2/3)·log(E/E₀) para os dois terremotos e subtrair: 9 − 7 = (2/3)·log(E₁/E₂), o que dá log(E₁/E₂) = 3 e a relação E₁ = 10³·E₂.",
+  "estudante": "Para comparar dois casos de uma fórmula com log, escreva as duas equações e subtraia."
  }
 }
