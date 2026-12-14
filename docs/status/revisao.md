@@ -108,3 +108,11 @@
      esses cortes fixos e não recalcula a régua, nem para anos novos.
   3) Só então o parágrafo de nível das fichas ("Dados do INEP") é gerado, uma vez.
   (registro em `docs/plano.md`, seção 4).
+- Antes do /clear (registro do que estava só na memória da sessão):
+  - Regra 10 ainda falta em 371 fichas sem habilidade do INEP (2016 reaplicação D1/D2,
+    2026 D1/D2, 2021 reg D2 Q138). Aplicar quando a habilidade existir no banco.
+  - Como aplicar: prompts reutilizáveis em `docs/status/revisao_prompts/` (`prompt_padrao.txt`
+    para uma prova; `prompt_banco200.txt` para o banco próprio, dividido em partes de 50 e
+    juntado num único `scripts/fichas_enem/regra10/<prova>.json`). Depois: `regra10.py aplicar`,
+    `regra10.py checar`, `scripts/comentarios.py`, commit por prova, publicar só os .js mudados.
+  - O scratchpad não guarda mais nada único: as parciais do banco de 200 já estão no complemento.
