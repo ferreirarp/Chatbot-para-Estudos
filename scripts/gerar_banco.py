@@ -200,7 +200,9 @@ def aplicar_edicoes(banco: list[dict], avisos: list[str]) -> None:
                 q["alternativas_imagem"][chave[4:]] = r["imagem"]
             elif q.get("blocos") and chave[1:].isdigit() and int(chave[1:]) < len(q["blocos"]):
                 q["blocos"][int(chave[1:])]["imagem"] = r["imagem"]
-        if ed.get("imagem") and q["imagem"] and not q.get("blocos"):
+        # Vale também para questões com blocos: nelas "imagem" é a questão
+        # "como está na prova", que pode precisar de correção (2016 D1 Q86).
+        if ed.get("imagem") and q["imagem"]:
             q["imagem_original"] = q["imagem"]
             q["imagem"] = ed["imagem"]
         invalidas = [d for d in q["disciplinas"] if d not in DISCIPLINAS_VALIDAS]

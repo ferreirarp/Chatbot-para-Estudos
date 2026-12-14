@@ -398,6 +398,15 @@ def titulos_de_secao(pagina) -> list[dict]:
                      and abs(p["x0"] - w["x0"]) < 260 and "bold" in p["fontname"].lower()]
             if acima:
                 topo = min(p["top"] for p in acima)
+                # nome da área em mais de uma linha (2016/2019: "CIÊNCIAS DA
+                # NATUREZA E SUAS" / "TECNOLOGIAS"): sobe linha a linha
+                while True:
+                    mais = [p for p in palavras if topo - 22 <= p["top"] < topo - 2
+                            and p["text"].isupper() and len(p["text"]) > 2 and not p["text"].startswith("QUEST")
+                            and abs(p["x0"] - w["x0"]) < 200 and "bold" in p["fontname"].lower()]
+                    if not mais:
+                        break
+                    topo = min(p["top"] for p in mais)
             achados.append({"x0": w["x0"], "top": topo})
     por_linha = _titulos_por_linhas(pagina)
     for t in por_linha:
@@ -691,6 +700,13 @@ def _juntar_pedacos(pedacos: list) -> list:
         caixa = (min(r[0] for r in grupo), min(r[1] for r in grupo),
                  max(r[2] for r in grupo), max(r[3] for r in grupo))
         area = sum((r[2] - r[0]) * (r[3] - r[1]) for r in grupo)
+        # O corredor entre dois pedaços lado a lado (mesmo topo e base) não
+        # pertence a nenhum deles, mas faz parte do retângulo: conta como
+        # coberto. Sem isso, uma figura cortada pelo corredor (2016 D1 Q86)
+        # tinha a metade direita empilhada embaixo da esquerda, e as setas
+        # apareciam fora do lugar.
+        area += sum((b[0] - a[2]) * (a[3] - a[1]) for a in grupo for b in grupo
+                    if abs(a[1] - b[1]) < 1 and abs(a[3] - b[3]) < 1 and 0 < b[0] - a[2] < 20)
         area_caixa = (caixa[2] - caixa[0]) * (caixa[3] - caixa[1])
         # faixas finas (< 25 pt) lado a lado são sobras do topo da página
         # seguinte, não alternativas: nelas o empilhamento antigo continua

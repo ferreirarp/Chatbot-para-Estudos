@@ -28,6 +28,7 @@ import json
 import re
 import statistics
 import sys
+import unicodedata
 from pathlib import Path
 
 import pdfplumber
@@ -60,6 +61,23 @@ def _decorativo(o, r, chars_pedaco, faixas_cab, ip) -> bool:
     fora = (not ex.X_ESQ <= (o["x0"] + o["x1"]) / 2 <= ex.X_DIR
             or not ex.TOPO <= (o["top"] + o["bottom"]) / 2 <= ex.BASE)
     return vertical_divisoria or no_cabecalho or fecho or fora or ex.faixa_de_titulo(o, chars_pedaco)
+
+
+def _circunflexo(o, chars):
+    """Curva pequena em forma de "^" (sobe até o meio e desce) logo acima de
+    uma letra maiúscula: o acento de ângulo (EÂD). Devolve a letra, ou None."""
+    pts = o.get("pts") or []
+    w, h = o["x1"] - o["x0"], o["bottom"] - o["top"]
+    if len(pts) < 3 or not (2.0 <= w <= 6.0 and 1.2 <= h <= 3.5):
+        return None
+    # o ponto mais alto fica no meio da largura; as pontas, embaixo
+    topo = min(pts, key=lambda p: p[1])
+    if abs(topo[0] - (o["x0"] + o["x1"]) / 2) > w * 0.25:
+        return None
+    meio = (o["x0"] + o["x1"]) / 2
+    cands = [c for c in chars if c["text"].isalpha() and c["text"].isupper()
+             and c["x0"] <= meio <= c["x1"] and c["top"] - 4 <= o["bottom"] <= c["top"] + 1.0]
+    return min(cands, key=lambda c: abs((c["x0"] + c["x1"]) / 2 - meio), default=None)
 
 
 def _caixa(o, r):
@@ -319,7 +337,12 @@ def _texto_linha(ln) -> tuple[str, bool]:
         sups = [c for c in bloco if tipo(c) == "sup"]
         subs = [c for c in bloco if tipo(c) == "sub"]
         empilhado = sups and subs and min(c["x1"] for c in sups + subs) > max(c["x0"] for c in sups + subs) - 6
-        ordem += (sups + subs) if empilhado else bloco
+        # íon (CO₃²⁻, NH₄⁺): a pilha vem DEPOIS do símbolo e o expoente é uma
+        # carga (tem sinal); aí o índice vem primeiro. Sem sinal (C⁴₁₀) ou
+        # antes do símbolo (²₁D) fica o expoente primeiro.
+        ion = (empilhado and ordem and tipo(ordem[-1]) == "n" and ordem[-1]["text"].strip()
+               and any(c["text"] in "+-−–" for c in sups) and all(c["text"].isdigit() for c in subs))
+        ordem += (subs + sups) if ion else (sups + subs) if empilhado else bloco
         i = j
     chars = ordem
     partes, complexa, anterior = [], False, None
@@ -339,14 +362,16 @@ def _texto_linha(ln) -> tuple[str, bool]:
             if conv == t and (c["bottom"] < base - 1.0 or c["bottom"] > base + 0.6):
                 complexa = True  # índice/expoente sem equivalente Unicode
             t = conv
-        partes.append(t + ("\u20d7" if c.get("seta") else ""))
+        partes.append(t + ("\u20d7" if c.get("seta") else "") + ("\u0302" if c.get("circ") else ""))
         anterior = c
     texto = re.sub(r" {2,}", " ", "".join(partes)).strip()
     texto = re.sub(r"(?<=[\d)]) (?=[.,;:](?:\s|$))", "", texto)  # "15/60 ." -> "15/60."
     texto = re.sub(r" (?=[,.;:!?)\]](?:\s|$|[,.;:!?)\]]))", "", texto)   # "F ," -> "F,"
     texto = re.sub(r"(?<=[(\[]) ", "", texto)                            # "( t" -> "(t"
     texto = re.sub(r"([⁰¹²³⁴⁵⁶⁷⁸⁹]+[₀₁₂₃₄₅₆₇₈₉]+) (?=[A-Z])", r"\1", texto)   # "¹²₆ C" -> "¹²₆C"
-    return ex.fontes_cff.desfaz_ligaduras(texto), complexa
+    # A + circunflexo combinante -> Â (uma letra só)
+    texto = ex.fontes_cff.desfaz_ligaduras(texto)
+    return (unicodedata.normalize("NFC", texto) if "\u0302" in texto else texto), complexa
 
 
 FONTE_ALT = ex.FONTE_ALTERNATIVA
@@ -392,6 +417,15 @@ def _conteudo(pg, ip, caixa, faixas_cab, revisar):
     for o in vetores:
         if o["x1"] - o["x0"] > 12 or o["bottom"] - o["top"] > 5:
             continue
+        if o["object_type"] == "curve":
+            # curva sozinha não é seta: a seta tem sempre o traço reto (a
+            # ponta, curva, é tratada depois). Curva em "^" é o circunflexo
+            # de ângulo (EÂD, 2016); outras são letras desenhadas (2021).
+            alvo = _circunflexo(o, chars_reg)
+            if alvo is not None:
+                alvo["circ"] = True
+                setas.add(id(o))
+            continue
         for c in chars_reg:
             if c["text"].isalpha() and o["x0"] < c["x1"] + 3 and o["x1"] > c["x0"] - 3 \
                     and c["top"] - 5 <= o["bottom"] <= c["top"] + 0.5:
@@ -404,6 +438,14 @@ def _conteudo(pg, ip, caixa, faixas_cab, revisar):
                 c["seta"] = True
                 setas.add(id(o))
                 break
+    # ponta da seta (curva pequena encostada no traço já reconhecido)
+    tracos = [o for o in vetores if id(o) in setas and o["object_type"] != "curve"]
+    for o in vetores:
+        if (o["object_type"] == "curve" and id(o) not in setas and o["x1"] - o["x0"] <= 5
+                and o["bottom"] - o["top"] <= 5
+                and any(o["x0"] <= t["x1"] + 1.5 and o["x1"] >= t["x0"] - 1.5
+                        and o["top"] <= t["bottom"] + 1.5 and o["bottom"] >= t["top"] - 1.5 for t in tracos)):
+            setas.add(id(o))
     vetores = [o for o in vetores if id(o) not in setas]
     # traços finos e curtos (barra de fração, de raiz, sublinhado) são de
     # fórmula; formas pequenas (círculo, quadrado de legenda) são figura
@@ -454,6 +496,13 @@ def _conteudo(pg, ip, caixa, faixas_cab, revisar):
             mudou = False
             for ln in linhas:
                 encosta = so_pequenos(ln) and ln["top"] <= cx[3] + 3 and ln["bottom"] >= cx[1] - 3
+                # pedaço de 1-2 letras colado embaixo/em cima e dentro da largura
+                # do recorte: denominador/numerador de fração (o "2" de "3/2",
+                # 2021 reapl. D2 Q116, ficava como linha de texto solta)
+                miuda = (len("".join(c["text"] for c in ln["chars"]).strip()) <= 2
+                         and ln["x0"] >= cx[0] and ln["x1"] <= cx[2]
+                         and ln["top"] <= cx[3] + 1 and ln["bottom"] >= cx[1] - 1)
+                encosta = encosta or miuda
                 if not ln.get("usada") and (encosta or min(ln["bottom"], cx[3]) - max(ln["top"], cx[1]) > 0.4 * (ln["bottom"] - ln["top"])):
                     cx[:] = [min(cx[0], ln["x0"]), min(cx[1], ln["top"]), max(cx[2], ln["x1"]), max(cx[3], ln["bottom"])]
                     ln["usada"] = mudou = True
@@ -505,23 +554,35 @@ def _conteudo(pg, ip, caixa, faixas_cab, revisar):
             continue
         # o traço leva junto o que está colado acima e abaixo (numerador e
         # denominador); depois as linhas inteiras entram pela absorção
+        # A caixa da letra pode passar um pouco do traço (2016 D2 Q163: a do
+        # "3" de "3/4" desce 1 pt abaixo dele), então aceita até 3 pt de
+        # sobreposição (o traço já tem 1 pt de folga em f); sem o numerador, a linha da fração não era absorvida
+        # e o recorte ficava só com o "4".
         t0 = list(f)  # distâncias medidas a partir do traço, sem encadear
         for c in chars_reg:
-            if c["x1"] > t0[0] - 1 and c["x0"] < t0[2] + 1 and (0 <= t0[1] - c["bottom"] <= 4.5 or 0 <= c["top"] - t0[3] <= 4.5):
+            if c["x1"] > t0[0] - 1 and c["x0"] < t0[2] + 1 and (-3 <= t0[1] - c["bottom"] <= 4.5 or -3 <= c["top"] - t0[3] <= 4.5):
                 f[:] = [min(f[0], c["x0"]), min(f[1], c["top"]), max(f[2], c["x1"]), max(f[3], c["bottom"])]
         absorver(f)
         itens.append((f[1], "figura", (f, "fórmula")))
         revisar.add("fórmula recortada como imagem")
     # um recorte não invade linha que ficou como texto (caixas de imagem
     # costumam ser maiores que a parte visível)
+    # O aparo não passa do conteúdo do próprio recorte (2016: o traço da raiz
+    # de "√2" fica dentro da faixa da linha de cima e o aparo cortava o "√2").
+    def conteudo(c):
+        dentro = lambda o: c[0] <= (o["x0"] + o["x1"]) / 2 <= c[2] and c[1] <= (o["top"] + o["bottom"]) / 2 <= c[3]
+        objs = [ch for ln in linhas if ln.get("usada") for ch in ln["chars"] if dentro(ch)]
+        objs += [o for o in pg.lines + pg.curves + pg.rects + pg.images if dentro(o)]
+        return (min(o["top"] for o in objs), max(o["bottom"] for o in objs)) if objs else (c[3], c[1])
     for _, t, (c, _m) in itens:
+        topo_c, base_c = conteudo(c) if _m == "fórmula" else (c[3], c[1])
         for ln in linhas:
             if ln.get("usada") or min(ln["bottom"], c[3] + FOLGA) - max(ln["top"], c[1] - FOLGA) <= 0:
                 continue
             if (ln["top"] + ln["bottom"]) / 2 > (c[1] + c[3]) / 2:
-                c[3] = min(c[3], ln["top"] - 1 - FOLGA)
+                c[3] = min(c[3], max(ln["top"] - 1 - FOLGA, base_c))
             else:
-                c[1] = max(c[1], ln["bottom"] + 1 + FOLGA)
+                c[1] = max(c[1], min(ln["bottom"] + 1 + FOLGA, topo_c))
     # recorte que ficou sem altura depois de aparado não tinha conteúdo próprio
     itens = [it for it in itens if it[1] != "figura" or it[2][0][3] - it[2][0][1] >= 3]
     # 1ª passada: linhas complexas viram recorte e incorporam índices colados
@@ -548,6 +609,8 @@ def _conteudo(pg, ip, caixa, faixas_cab, revisar):
             juntas.append(cx[:])
     itens = outros + [(j[1], "figura", (j, "fórmula")) for j in juntas]
     # 2ª passada: o resto é texto
+    anterior = None  # linha de texto logo acima (sem figura no meio)
+    tops_fig = [t for t, tipo, _d in itens if tipo == "figura"]
     for ln in linhas:
         if ln.get("usada"):
             continue
@@ -555,10 +618,30 @@ def _conteudo(pg, ip, caixa, faixas_cab, revisar):
         # layout: linha centralizada (equação) é parágrafo próprio; recuo
         # de primeira linha abre parágrafo
         esq, dir_ = ln["x0"] - bloco_x0, bloco_x1 - ln["x1"]
-        if esq > 12 and dir_ > 12 and abs(esq - dir_) < 10:
-            texto = "\n" + texto + "\n"
+        centro = esq > 12 and dir_ > 12 and abs(esq - dir_) < 10
+        # linha colada à de cima: espaço entre as duas menor que meia linha
+        # e nenhuma figura entre elas
+        colada = anterior is not None and ln["top"] - anterior["ln"]["bottom"] < 0.5 * (ln["bottom"] - ln["top"]) \
+            and not any(anterior["ln"]["bottom"] <= t <= ln["top"] for t in tops_fig)
+        if centro:
+            if colada and anterior["centro"]:
+                # legenda ou título centralizado em várias linhas (2017-2019):
+                # um parágrafo só, sem linha em branco entre as linhas
+                d = itens[anterior["i"]]
+                itens[anterior["i"]] = (d[0], d[1], d[2].rstrip("\n"))
+                texto = texto + "\n"
+            else:
+                texto = "\n" + texto + "\n"
         elif 8 < esq < 40 and dir_ < 25 and tam_reg and statistics.median(c["size"] for c in ln["chars"]) >= tam_reg * 0.95:
-            texto = "\n" + texto
+            # recuo abre parágrafo só se a linha de cima terminou (pontuação
+            # final ou linha curta); senão é continuação de item de lista
+            # com recuo (2016-2021: "linhas em branco no meio dos itens")
+            fim_ant = anterior["texto"].rstrip() if colada else ""
+            terminou = (not colada or anterior["centro"] or re.search(r"[.:;!?…\"”)]$", fim_ant)
+                        or anterior["ln"]["x1"] < bloco_x1 - 20)
+            if terminou:
+                texto = "\n" + texto
+        anterior = {"ln": ln, "centro": centro, "i": len(itens), "texto": texto}
         itens.append((ln["top"], "linha", texto))
     return sorted(itens, key=lambda t: t[0])
 
@@ -822,12 +905,16 @@ def _conferir(pdf, q, faixas_cab, cortes, blocos, alternativas):
                 if any(v[0] == t and abs(v[1] - c["x0"]) < 1 and abs(v[2] - c["top"]) < 1 for v in vistos[-6:]):
                     continue  # glifo repetido no mesmo lugar
                 vistos.append((t, c["x0"], c["top"]))
-                cont.update(ch for ch in t.translate(NORMALIZA) if ch.isalnum())
+                cont.update(ch for ch in t.translate(NORMALIZA).translate(SEM_CIRCUNFLEXO) if ch.isalnum())
         return cont
     saida = " ".join([b["texto"] for b in blocos if b["tipo"] == "texto"] + list(alternativas.values()))
-    out_chars = Counter(ch for ch in saida.translate(NORMALIZA) if ch.isalnum())
+    # o "Â" do ângulo (A + circunflexo desenhado) conta como A dos dois lados
+    out_chars = Counter(ch for ch in saida.translate(NORMALIZA).translate(SEM_CIRCUNFLEXO) if ch.isalnum())
     fmt = lambda c: "".join(sorted(c.elements()))[:40]
     return fmt(contar(FOLGA) - out_chars), fmt(out_chars - contar(0))
+
+
+SEM_CIRCUNFLEXO = str.maketrans("ÂÊÎÔÛâêîôû", "AEIOUaeiou")
 
 
 def _alternativas_raster(pdf, pedacos) -> dict:
@@ -888,7 +975,7 @@ def estruturar(pdf, q: dict, pasta_img: Path, prefixo: str) -> dict:
         return _cab_pg[ip]
     caixas_de = {}  # caminho do recorte -> (página, caixa)
 
-    def recortar(ip, c, limite=None):
+    def recortar(ip, c, limite=None, motivo=None):
         c = list(c)
         for j, h in q["cabecalhos"]:  # o cabeçalho "QUESTÃO N" nunca entra no recorte
             if j == ip and c[1] < h["bottom"] + 1 < c[3]:
@@ -898,6 +985,18 @@ def estruturar(pdf, q: dict, pasta_img: Path, prefixo: str) -> dict:
         nome = f"{prefixo}_f{n_fig[0]}.png"
         pg = pdf.pages[ip]
         caixa = [max(0, c[0] - FOLGA), max(0, c[1] - FOLGA), min(pg.width, c[2] + FOLGA), min(pg.height, c[3] + FOLGA)]
+        cheia = list(caixa)  # caixa com a folga inteira (antes de aparar pelas letras vizinhas)
+        if motivo == "fórmula":
+            # linha de texto recortada: a folga de cima e de baixo não pega
+            # letras das linhas vizinhas (pedaços de letra cortados na imagem)
+            for ch in pg.chars:
+                cy = (ch["top"] + ch["bottom"]) / 2
+                if not ch["text"].strip() or ch["x1"] <= caixa[0] or ch["x0"] >= caixa[2] or c[1] <= cy <= c[3]:
+                    continue
+                if cy < c[1] and ch["bottom"] > caixa[1]:
+                    caixa[1] = min(c[1], ch["bottom"] + 0.3)
+                elif cy > c[3] and ch["top"] < caixa[3]:
+                    caixa[3] = max(c[3], ch["top"] - 0.3)
         if limite is not None:
             # a folga não passa da área da alternativa quando, na faixa de
             # folga, há objeto da vizinha (bolinha da letra, expoente, rótulo;
@@ -922,6 +1021,33 @@ def estruturar(pdf, q: dict, pasta_img: Path, prefixo: str) -> dict:
         for h in (cabecalhos_pg(ip) if limite is not None else []):
             if c[1] + 5 < h["top"] - 3.5 < caixa[3] and h["x0"] < caixa[2] and h["x1"] > caixa[0]:
                 caixa[3] = h["top"] - 3.5
+        if motivo == "fórmula" and (caixa[1] > cheia[1] or caixa[3] < cheia[3]):
+            # A caixa da letra (char) nem sempre cobre a tinta: acento, raiz e
+            # denominador de fração passam dela, e aparar pelas letras vizinhas
+            # cortava o topo das letras (2020) ou o "2" de "3/2" (2021). Então
+            # olha a tinta: a partir do conteúdo próprio, sobe (e desce) enquanto
+            # houver tinta colada; para na primeira faixa em branco. Só aparece
+            # tinta vizinha se ela encostar; aí fica o aparo pelas letras.
+            esc = RESOLUCAO / 72
+            cinza = pg.crop(tuple(cheia)).to_image(resolution=RESOLUCAO).original.convert("L")
+            w, h = cinza.size
+            px = cinza.load()
+            vazia = lambda y: all(px[x, y] >= 200 for x in range(w))
+            y0, y1 = int((c[1] - cheia[1]) * esc), int((c[3] - cheia[1]) * esc)
+            y = y0 - 1 if caixa[1] > cheia[1] else -1  # só o lado que foi aparado
+            while y >= 0 and not vazia(y):
+                y -= 1  # tinta colada ao conteúdo (acento, traço da raiz)
+            if y >= 0:
+                while y >= 0 and vazia(y):
+                    y -= 1  # faixa em branco até a tinta da linha vizinha
+                caixa[1] = cheia[1] + (y + 2) / esc if y >= 0 else cheia[1]
+            y = y1 + 1 if caixa[3] < cheia[3] else h
+            while y < h and not vazia(y):
+                y += 1  # tinta colada (denominador, índice)
+            if y < h:
+                while y < h and vazia(y):
+                    y += 1
+                caixa[3] = cheia[1] + (y - 1) / esc if y < h else cheia[3]
         caixa = tuple(caixa)
         img = pg.crop(caixa).to_image(resolution=RESOLUCAO).original.convert("RGB")
         # alternativa: objeto escondido por recorte do PDF (2020: letras e
@@ -949,7 +1075,7 @@ def estruturar(pdf, q: dict, pasta_img: Path, prefixo: str) -> dict:
                 else:
                     blocos.append({"tipo": "texto", "texto": d})
             else:
-                blocos.append({"tipo": "figura", "imagem": recortar(ip, d[0]), "motivo": d[1]})
+                blocos.append({"tipo": "figura", "imagem": recortar(ip, d[0], motivo=d[1]), "motivo": d[1]})
 
     ultima = None
     for ip, r in q["pedacos"]:
