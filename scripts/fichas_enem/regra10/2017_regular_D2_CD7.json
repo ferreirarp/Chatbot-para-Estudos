@@ -1,0 +1,362 @@
+{
+ "91": {
+  "argumento": "A H7 pede selecionar um critério para comparar produtos; aqui o critério é a dose por massa do animal: 300 mg ÷ 0,2 kg = 1 500 mg/kg, comparada à DL₅₀ de cada pesticida. Só quem escolhe esse parâmetro vê que diazinon e malation passam do limite e a atrazina não.",
+  "estudante": "Para comparar a toxicidade de produtos, ponha a dose na mesma unidade da tabela (mg por kg) antes de comparar."
+ },
+ "92": {
+  "argumento": "A H2 pede associar a solução de um problema de saúde ao desenvolvimento científico; aqui é ligar o antibiótico ao conhecimento da célula bacteriana: ele ataca a parede de peptidoglicano ou os ribossomos 70S, estruturas ausentes ou diferentes nas células humanas, e não age como vacina ou soro.",
+  "estudante": "Para entender um remédio, pergunte qual estrutura do agente causador ele atinge."
+ },
+ "93": {
+  "argumento": "A H17 pede relacionar representações; aqui é passar do gráfico corrente × tensão para a relação R = U/i, lendo um ponto como 0,5 V e 1,0 × 10⁻⁶ A para obter 5,0 × 10⁵ Ω, e então aplicar a frase do texto (resistência quadruplica) para chegar a 2,0 × 10⁶ Ω.",
+  "estudante": "Ao ler um gráfico, traduza o ponto lido em fórmula e confira a potência de dez escrita no eixo."
+ },
+ "94": {
+  "argumento": "A H11 pede reconhecer benefícios de produtos tecnológicos ligados a estruturas biológicas; aqui o benefício dos nanotubos nos cloroplastos é explicado pela fase clara: eles absorvem comprimentos de onda que os pigmentos não usam, isto é, captam mais fótons, efeito direto que separa B das consequências indiretas.",
+  "estudante": "Ao avaliar uma inovação em ser vivo, ache no texto o que ela faz diretamente e ligue à etapa do processo biológico."
+ },
+ "95": {
+  "argumento": "A H8 pede identificar etapas de um processo de transformação de matéria-prima; aqui, na eletrólise do NaCl aquoso, a etapa pedida é a do cátodo: a água se reduz antes do Na⁺ (2 H₂O + 2 e⁻ → H₂ + 2 OH⁻), e o gás que sai desse lado é o hidrogênio.",
+  "estudante": "Num processo industrial, localize cada saída no esquema e diga que reação acontece ali."
+ },
+ "96": {
+  "argumento": "A H9 pede compreender os ciclos biogeoquímicos; aqui é localizar, no ciclo do nitrogênio, a etapa que produz o mesmo componente do fertilizante, o nitrato: a nitratação (nitrito → nitrato), e não a fixação, que gera amônia, nem a nitrosação, que gera nitrito.",
+  "estudante": "Para cada etapa de um ciclo, saiba o que entra e o que sai."
+ },
+ "97": {
+  "argumento": "A H3 pede confrontar a observação do senso comum com a interpretação científica; aqui o fato cotidiano é a chama azul que fica amarela quando a água do arroz derrama, e a explicação científica é o teste de chama: elétrons do sódio do NaCl, excitados pelo calor, emitem luz amarela ao voltar ao nível original.",
+  "estudante": "Diante de um fato do dia a dia, procure qual substância presente e qual modelo científico o explicam."
+ },
+ "98": {
+  "argumento": "A H16 pede compreender o papel da evolução na organização taxonômica; aqui é perceber que Woese, ao comparar sequências do RNA ribossômico, agrupou os seres por ancestralidade comum (filogenia), enquanto Whittaker usava organização celular e nutrição; por isso arqueias e bactérias ficaram separadas apesar de ambas serem procariontes.",
+  "estudante": "Classificação moderna agrupa por parentesco evolutivo, não só por semelhança de célula ou de nutrição."
+ },
+ "99": {
+  "argumento": "A H2 pede associar a solução de um problema de transporte ao conhecimento científico; aqui o cinto mais seguro é escolhido pela física: com o mesmo Δv para todos, o cinto 2 distribui a frenagem por mais tempo, tem o menor pico de desaceleração (~65 m/s²) e, por F = m·a, aplica a menor força.",
+  "estudante": "Em segurança de veículos, frear em mais tempo significa menor aceleração e menor força sobre o corpo."
+ },
+ "100": {
+  "argumento": "A H30 pede avaliar uma proposta voltada à saúde; aqui é julgar a quem serve a plaqueta artificial: como ela forma uma rede que acelera a coagulação, beneficia quem coagula mal, o portador de hemofilia, e não doenças imunes como a aids, apesar da palavra anticorpos.",
+  "estudante": "Para avaliar um tratamento, ligue o que ele faz no corpo à falha da doença."
+ },
+ "101": {
+  "argumento": "A H22 pede compreender a interação da radiação com a matéria; aqui é ler os espectros de emissão e associar a faixa do infravermelho ao aquecimento do ambiente, escolhendo o LED porque emite quase só entre ~400 e ~750 nm, enquanto tungstênio e xênon emitem muito no IV.",
+  "estudante": "Para iluminar sem esquentar, procure fonte que emita no visível e quase nada no infravermelho."
+ },
+ "102": {
+  "argumento": "A H27 pede aplicar conhecimentos químicos a um contexto ambiental; esta questão toca essa habilidade pelo fenômeno atmosférico da formação de nuvens: o passo decisivo é reconhecer que o núcleo NH₄X é iônico e a água é um dipolo, logo a interação que retém a água é íon-dipolo.",
+  "estudante": "Para achar a interação, classifique cada parte: íon, molécula polar ou apolar."
+ },
+ "103": {
+  "argumento": "A H17 pede relacionar texto e gráfico; aqui o texto dá os limites de 100 dB e 10 dB (perda tolerada de 90 dB) e o gráfico dá a menor perda, 1 dB/km em 1,5 µm; juntar as duas informações em 90 ÷ 1 dá os 90 km.",
+  "estudante": "Junte o dado do texto com o do gráfico antes de fazer a conta."
+ },
+ "104": {
+  "argumento": "A H19 pede avaliar um método científico de diagnóstico; aqui o método é a datação por carbono-14, e aplicá-lo exige pôr a atividade na unidade do padrão: 6 750 por hora vira 3,75 emissões/(min·g), um quarto de 15, ou seja, duas meias-vidas, 11 460 anos.",
+  "estudante": "Em datação radioativa, compare atividades na mesma unidade e conte quantas meias-vidas passaram."
+ },
+ "105": {
+  "argumento": "A H23 pede avaliar a geração e a transformação de energia num ambiente específico; aqui é seguir o esquema da estação híbrida e perceber que, com vento, a eletricidade vira hidrogênio armazenado, e sem vento esse hidrogênio, misturado ao biogás, é queimado para gerar calor e eletricidade.",
+  "estudante": "Fonte intermitente precisa de energia guardada: procure no esquema onde ela fica armazenada."
+ },
+ "106": {
+  "argumento": "A H3 pede confrontar interpretação científica com crença de outra época; aqui a colheita ao raiar do dia, feita na Idade Média por motivos místicos, ganha explicação científica: óleos essenciais são voláteis, e colher na hora mais fria evita que evaporem com o calor do sol.",
+  "estudante": "Quando uma prática antiga funciona, procure a propriedade física ou química que a explica."
+ },
+ "107": {
+  "argumento": "A H22 pede compreender a interação da radiação com a matéria e suas implicações biológicas; aqui é ler no gráfico de absorção o comprimento de onda em que a melanina absorve e a oxi-hemoglobina e a água quase não: 700 nm, o que atinge o pelo sem lesar sangue e tecidos.",
+  "estudante": "Para escolher uma radiação, procure onde o alvo absorve e o resto não."
+ },
+ "108": {
+  "argumento": "A H1 pede reconhecer propriedades de fenômenos oscilatórios; aqui a criança oscila entre hₘᵢₙ e hₘₐₓ, e o passo decisivo é aplicar a conservação de energia em cada trecho: Ec zero nos extremos, linear em h no ar (só peso) e parabólica na lona (peso mais energia elástica).",
+  "estudante": "Em oscilações, a energia cinética é zero nos extremos; a forma do gráfico depende de quais energias potenciais atuam."
+ },
+ "109": {
+  "argumento": "A H12 pede avaliar impactos de atividades humanas em ambientes naturais; aqui o impacto da barragem sobre a piracema é físico: ela bloqueia a subida do rio e reduz o percurso da migração, justamente o esforço que dispara a preparação hormonal para a reprodução.",
+  "estudante": "Para avaliar um impacto ambiental, pergunte qual parte do ciclo de vida a obra interrompe."
+ },
+ "110": {
+  "argumento": "A H5 pede dimensionar um circuito; aqui é partir do limite do fusível (0,5 A no ramo de 120 Ω, ou seja, 60 V), somar 1 A no resistor de 60 Ω em paralelo e os 60 V do resistor de 40 Ω, chegando à tensão máxima de 120 V.",
+  "estudante": "Para dimensionar um circuito, comece pelo componente que tem limite e vá calculando até a fonte."
+ },
+ "111": {
+  "argumento": "A H4 pede avaliar ações de conservação considerando a qualidade de vida; aqui o boto-cinza serve como indicador de poluição, e entender por quê é aplicar a biomagnificação: no topo da cadeia (plâncton → peixes → boto), ele acumula o mercúrio de todos os níveis anteriores.",
+  "estudante": "Substância que não sai do corpo se concentra a cada nível da cadeia; o topo acumula mais."
+ },
+ "112": {
+  "argumento": "A H1 pede reconhecer propriedades ondulatórias e seus usos; aqui é aplicar a interferência destrutiva ao trombone de Quincke: o ramo ADC fica 20 cm mais longo (ida e volta), o primeiro silêncio exige Δ = λ/2, então λ = 0,40 m e f = 320/0,40 = 800 Hz.",
+  "estudante": "Som que some por interferência: diferença de caminho igual a meio comprimento de onda."
+ },
+ "113": {
+  "argumento": "A H25 pede caracterizar substâncias identificando etapas de sua obtenção; aqui é seguir o óleo no fluxograma: por ser lipossolúvel, vai para o extrato etéreo, e na destilação o éter volátil sai no Destilado 1 enquanto o óleo, de massa molecular alta, fica no Resíduo 4.",
+  "estudante": "Num fluxograma de separação, acompanhe uma substância por vez: onde ela dissolve e se evapora ou fica."
+ },
+ "114": {
+  "argumento": "A H24 pede usar códigos e nomenclatura da química para caracterizar substâncias; aqui é ler na equação a fórmula do biodiesel, CH₃–O–CO–R, e reconhecer o grupo –COO– entre dois carbonos como éster, sem confundi-lo com éter nem com o glicerol, outro produto da transesterificação.",
+  "estudante": "Para dar a função de um composto, procure o grupo característico na fórmula e compare com os nomes parecidos."
+ },
+ "115": {
+  "argumento": "A H7 pede selecionar o parâmetro que fundamenta um procedimento de separação; aqui é escolher a densidade como critério da centrifugação: girando, o material mais denso vai para fora e o menos denso fica perto do eixo, como na decantação, só que mais rápido.",
+  "estudante": "Para entender um método de separação, pergunte qual propriedade é diferente entre os componentes."
+ },
+ "116": {
+  "argumento": "A H15 pede interpretar experimentos para explicar processos biológicos; aqui é comparar as etapas 3 e 4 da fusão de células de camundongo e humana: as proteínas marcadas começam em metades separadas e, após 40 min a 37 °C, estão misturadas, o que mostra que se movem lateralmente na bicamada (mosaico fluido).",
+  "estudante": "Num experimento, compare o antes e o depois e pergunte o que mudou e o que isso prova."
+ },
+ "117": {
+  "argumento": "A H13 pede explicar a manifestação de características a partir dos mecanismos de herança; aqui as gêmeas têm o mesmo genótipo XᴰXᵈ, e a diferença se explica pela inativação aleatória de um X em cada célula, ocorrida depois da separação dos embriões, que numa delas silenciou o alelo normal na maioria das células.",
+  "estudante": "Mesmo genótipo com fenótipos diferentes: procure um evento que aconteceu depois da formação do zigoto."
+ },
+ "118": {
+  "argumento": "A H10 pede analisar perturbações ambientais e prever seus efeitos; aqui a perturbação é a impermeabilização do solo pelo concreto comum, que impede a infiltração da chuva e aumenta enxurradas, e o concregrama a evita ao deixar áreas com terra e grama por onde a água penetra.",
+  "estudante": "Para avaliar um piso ou obra, pergunte para onde vai a água da chuva."
+ },
+ "119": {
+  "argumento": "A H8 pede identificar etapas de obtenção de uma matéria-prima; aqui a etapa é a extração do lapachol da serragem do ipê, e o passo decisivo é comparar pH e pKa: o Na₂CO₃ deixa o meio básico, acima do pKa 6, e transforma o ácido em ânion solúvel em água.",
+  "estudante": "Para extrair um ácido fraco com água, use uma base que deixe o pH acima do pKa."
+ },
+ "120": {
+  "argumento": "A H20 pede caracterizar causas de movimentos de substâncias; aqui a causa do movimento da água na osmose reversa é a resultante das pressões: a pressão mecânica precisa ser oposta e maior que a osmótica para empurrar a água do lado salgado para o lado da água pura.",
+  "estudante": "Para saber para onde algo se move, compare as forças ou pressões e veja qual vence."
+ },
+ "121": {
+  "argumento": "A H21 pede usar leis químicas para interpretar processos do eletromagnetismo; aqui é calcular a ddp das pilhas pelos potenciais (Ce/Zn 2,37 V e Cr₂O₇²⁻/Ni 1,58 V) e verificar na montagem C que o Zn (−) liga ao polo positivo da outra pilha, somando 3,95 V, acima dos 3,6 V do LED.",
+  "estudante": "Em pilhas em série, confira a polaridade: negativo de uma ligado ao positivo da outra."
+ },
+ "122": {
+  "argumento": "A H25 pede identificar rendimentos na produção de substâncias; aqui o passo decisivo é aplicar o rendimento de 50% à síntese do AAS: 450 kg de AAS são 2 500 mol, o que exige o dobro, 5 000 mol de ácido salicílico, ou 690 kg.",
+  "estudante": "Com rendimento menor que 100%, você precisa de mais reagente: divida pelo rendimento."
+ },
+ "123": {
+  "argumento": "A H28 pede associar características adaptativas ao modo de vida; aqui é ligar a roseta de folhas das bromélias, que acumula a água da chuva e a absorve por escamas, à vida epífita sobre as árvores, sem raízes no solo e sem retirar água da planta hospedeira.",
+  "estudante": "Para cada adaptação, pergunte qual problema do modo de vida ela resolve."
+ },
+ "124": {
+  "argumento": "A H26 pede identificar as transformações de energia na produção de recursos minerais; aqui a transformação é a redução do FeO no alto-forno, e o passo decisivo é combinar as três equações pela Lei de Hess, com fatores ½, ⅓ e ⅙, para obter ΔH ≈ −17 kJ por mol de FeO.",
+  "estudante": "Na Lei de Hess, ajuste as equações para cancelar intermediários e multiplique cada ΔH pelo mesmo fator."
+ },
+ "125": {
+  "argumento": "A H14 pede identificar padrões em processos vitais; aqui o padrão é a relação entre composição de bases e estabilidade do DNA: contando pares G–C (3 ligações) e A–T (2), o segmento C, com só 2 pares G–C e 18 ligações, é o que se separa primeiro.",
+  "estudante": "No DNA, mais pares G–C significam mais ligações de hidrogênio e mais calor para separar as fitas."
+ },
+ "126": {
+  "argumento": "A H18 pede relacionar propriedades químicas à finalidade a que se destinam; aqui a finalidade é fazer reagir o xenônio, quase inerte, e a propriedade que justifica escolher o flúor é ser o elemento de maior eletronegatividade, capaz de atrair os elétrons externos do gás nobre.",
+  "estudante": "Para explicar por que um reagente foi escolhido, ligue sua propriedade ao que a reação precisa."
+ },
+ "127": {
+  "argumento": "A H6 pede relacionar informações para compreender a utilização de aparelhos; aqui é ler o gráfico ΔT × vazão da ducha e, sabendo que P é proporcional a ΔT na mesma vazão, comparar as posições em 3 L/min: cerca de 12 °C no morno e 32 °C no superquente, razão 3/8.",
+  "estudante": "Ao comparar modos de um aparelho num gráfico, fixe uma grandeza (a vazão) e compare a outra."
+ },
+ "128": {
+  "argumento": "A H14 pede identificar padrões em processos vitais; aqui o padrão é a divisão de funções na retina: os cones convertem diferentes comprimentos de onda em sinais que o cérebro compara para formar as cores, então sua degeneração tira a visão em cores, e os bastonetes restantes não distinguem cores.",
+  "estudante": "Para prever o efeito de perder uma célula, lembre qual função só ela realiza."
+ },
+ "129": {
+  "argumento": "A H5 pede dimensionar um dispositivo elétrico; aqui é dimensionar a resistência interna do gerador da cerca: com 10 000 V e corrente máxima de 0,01 A, a resistência total precisa ser 1 000 000 Ω, logo a interna deve ser cerca de mil vezes a do corpo (1 000 Ω).",
+  "estudante": "Para limitar a corrente, calcule a resistência total U/i e veja quanto falta somar."
+ },
+ "130": {
+  "argumento": "A H18 pede relacionar propriedades químicas à finalidade de um procedimento; aqui o procedimento é a cromatografia, e o passo decisivo é ligar a polaridade de cada pigmento à fase estacionária de água: a capsorubina, com dois –OH e duas C=O, é a mais polar, fica mais retida e migra mais devagar.",
+  "estudante": "Na cromatografia, quem se parece mais com a fase parada (polaridade) anda menos."
+ },
+ "131": {
+  "argumento": "A H20 pede caracterizar causas e efeitos de movimentos; aqui o efeito do segundo de distração é calculado em duas partes: o desatento ainda acelera e percorre 14,5 m, e depois freia de 15 m/s (22,5 m) em vez de 14 m/s (19,6 m), somando 17,4 m a mais.",
+  "estudante": "Em problemas de frenagem, separe o tempo de reação da frenagem e calcule cada parte."
+ },
+ "132": {
+  "argumento": "A H19 pede avaliar procedimentos científicos que resolvem problemas; aqui o procedimento é o salgamento de carnes, e avaliá-lo é explicar pela osmose: o sal torna o meio hipertônico, a água sai das células e os microrganismos, desidratados, não se multiplicam, o que conserva o alimento.",
+  "estudante": "Para explicar um método de conservação, pergunte o que ele tira dos microrganismos."
+ },
+ "133": {
+  "argumento": "A H21 pede usar leis físicas para interpretar processos do eletromagnetismo; aqui é combinar a lei de Faraday (V proporcional a N·B·A·f) com a segunda lei de Ohm: dobrar N dobra V e também o comprimento do fio, logo dobra R e mantém i = V/R constante.",
+  "estudante": "Quando duas grandezas dependem da mesma mudança, escreva as duas fórmulas e veja o efeito em cada uma."
+ },
+ "134": {
+  "argumento": "A H24 pede usar nomenclatura química para caracterizar transformações; aqui é montar, a partir do nome 1-fenil-2-metilprop-1-eno, a estrutura Ph–CH=C(CH₃)₂ e aplicar a regra da ozonólise: o carbono com fenil e H vira benzaldeído, e o com dois metilas vira propanona.",
+  "estudante": "Converta o nome em estrutura antes de aplicar a regra da reação."
+ },
+ "135": {
+  "argumento": "A H29 pede interpretar técnicas que utilizam seres vivos; aqui é perceber que a definição do texto, introduzir novas células num tecido para tratar doenças, já se aplica à transfusão de sangue, em que o paciente recebe hemácias, plaquetas e leucócitos que passam a funcionar no seu sangue.",
+  "estudante": "Compare a definição dada no texto com práticas que você já conhece."
+ },
+ "136": {
+  "argumento": "A H19 pede identificar a representação algébrica de uma relação entre grandezas; aqui é escrever o valor atual das três parcelas restantes na data da 6ª: P sem desconto, a 7ª dividida por (1 + i/100) e a 8ª por (1 + i/100)², o que leva à expressão A.",
+  "estudante": "Em juros compostos, divida cada parcela futura por (1 + i) elevado ao número de meses que faltam."
+ },
+ "137": {
+  "argumento": "A H23 pede avaliar uma proposta usando álgebra; aqui é transformar o limite de R$ 400 por mês na inequação 335·1,013ⁿ ≥ 400 e resolvê-la com os logaritmos dados (n × 0,005 ≥ 0,077), concluindo que n ≥ 15,4 e o menor número de parcelas é 16.",
+  "estudante": "Para achar o mínimo que respeita um limite, monte a desigualdade e arredonde para cima."
+ },
+ "138": {
+  "argumento": "A H8 pede resolver uma situação-problema com conhecimentos geométricos; aqui a geometria está no ângulo de incidência dos raios de sol: a intensidade I = k·sen x é máxima em 90° (sen = 1) e, em 30°, vale k·0,5, ou seja, 50% do máximo.",
+  "estudante": "Para obter um percentual do máximo, ache primeiro o maior valor da função e divida."
+ },
+ "139": {
+  "argumento": "A H20 pede interpretar gráfico cartesiano; aqui é distinguir, no gráfico velocidade × tempo, o trecho sobre o eixo (velocidade zero, de 6 a 8 min) dos trechos apenas horizontais (0–1 e 3–4 min), em que o carro anda com velocidade constante; parado são só 2 minutos.",
+  "estudante": "Antes de ler um gráfico, veja o que o eixo vertical representa."
+ },
+ "140": {
+  "argumento": "A H12 pede resolver um problema com medidas de grandezas; aqui o passo decisivo é usar a medida certa em cada direção: a borda (raio 5 cm) fixa os centros a 10 cm, e a base (raio 4 cm) define as pontas e a largura, dando 38 cm × 8 cm = 304 cm².",
+  "estudante": "Quando um objeto tem duas medidas, decida qual delas limita cada direção."
+ },
+ "141": {
+  "argumento": "A H5 pede avaliar uma proposta de intervenção com conhecimentos numéricos; aqui a proposta é baixar o preço do morango para compensar a acerola, e avaliá-la exige usar os pesos: a alta de R$ 0,60 na acerola pesa 1/3 (R$ 0,20 no suco), e o morango, com peso 2/3, precisa cair R$ 0,30.",
+  "estudante": "Em misturas, cada preço conta na proporção em que o ingrediente entra; compense pelo peso, não real por real."
+ },
+ "142": {
+  "argumento": "A H13 pede avaliar o resultado de medições para construir um argumento; aqui as medidas das caixas sustentam a escolha em duas etapas: eliminar a caixa 2, cujo lado de 75 cm é menor que a aresta de 80 cm, e entre as restantes escolher a de menor volume, a caixa 3.",
+  "estudante": "Antes de otimizar, confira se a opção cumpre a condição básica (aqui, caber)."
+ },
+ "143": {
+  "argumento": "A H2 pede identificar princípios de contagem; aqui o princípio é a combinação com repetição: garantido um carrinho de cada cor, os 6 restantes se distribuem entre 4 cores sem importar a posição, e pelo método de bolas e barras isso dá C(9, 3) = 84 modelos.",
+  "estudante": "Quando só importa quantos de cada tipo, conte com bolas e barras."
+ },
+ "144": {
+  "argumento": "A H14 pede avaliar uma intervenção com geometria e medidas; aqui a intervenção é a dosagem do produto, e o passo decisivo é calcular o volume real de água, com altura 1,7 − 0,5 = 1,2 m: 3 × 5 × 1,2 = 18 m³ = 18 000 L, que pedem 27 mL.",
+  "estudante": "Em dosagem, calcule o volume que realmente recebe o produto e converta para a unidade da receita."
+ },
+ "145": {
+  "argumento": "A H17 pede analisar a variação de grandezas para argumentar; aqui o erro depende de σ e de √N ao mesmo tempo, e o argumento é calcular 1,96·σ/√N para cada pesquisa: só a P4 (≈ 0,0187) fica abaixo de 0,02, embora não tenha a maior amostra nem o menor σ.",
+  "estudante": "Quando o resultado depende de duas grandezas, calcule a fórmula inteira em vez de olhar só uma delas."
+ },
+ "146": {
+  "argumento": "A H3 pede resolver uma situação-problema com conhecimentos numéricos; aqui é usar a velocidade igual dos bondinhos para trabalhar só com tempos: no encontro, A gastou 40 s e B o resto dos 90 s, ou seja, 50 s, então A partiu 10 s depois.",
+  "estudante": "No encontro de dois móveis em sentidos opostos, as partes percorridas somam o trajeto inteiro."
+ },
+ "147": {
+  "argumento": "A H25 pede resolver problema com dados de gráfico; aqui o gráfico não tem escala numérica, e o passo decisivo é contar a queda de 2 m entre 15 h e 16 h e ligá-la aos 10% do texto: a profundidade às 15 h é 20 m, e às 16 h, 18 m.",
+  "estudante": "Se o gráfico não mostra valores, use as diferenças que você consegue contar e a informação do texto."
+ },
+ "148": {
+  "argumento": "A H7 pede identificar características de figuras espaciais; aqui é reconhecer, na estrutura de arestas da cabana, duas faces triangulares iguais e paralelas ligadas por faces retangulares, com 6 vértices, 9 arestas e 5 faces, o que caracteriza um prisma triangular reto.",
+  "estudante": "Para nomear um sólido, ache as bases e veja a forma das faces laterais."
+ },
+ "149": {
+  "argumento": "A H29 pede usar probabilidade para argumentar; aqui o argumento compara a chance de mina em cada quadrado: vizinho do 1 tem 1/8 = 0,125, enquanto R, sem informação, tem cerca de 30 minas em 220 casas (≈ 0,136), um pouco maior; por isso Q é o mais seguro.",
+  "estudante": "Compare probabilidades calculando cada uma; não confie que a casa sem informação é a mais segura."
+ },
+ "150": {
+  "argumento": "A H9 pede usar geometria de espaço e forma para escolher argumentos; aqui é acompanhar a diagonal BA durante o giro em torno de B: ela passou de 135° para 270°, um giro de 135° anti-horário, e a volta pelo menor caminho é 135° no sentido horário.",
+  "estudante": "Para medir uma rotação, siga uma linha fixa da figura e compare a direção dela antes e depois."
+ },
+ "151": {
+  "argumento": "A H30 pede avaliar uma situação usando estatística; aqui o critério é a média ponderada pelos créditos, e o passo decisivo é montar (12x + 195)/42 ≥ 7, que leva a x ≥ 8,25 na disciplina I, a de maior peso.",
+  "estudante": "Para achar a nota mínima numa média ponderada, monte a inequação com os pesos e isole a nota."
+ },
+ "152": {
+  "argumento": "A H15 pede identificar a relação de dependência entre grandezas; aqui é descrever como h no Reservatório 1 depende do volume em três fases: cresce proporcionalmente, fica parado enquanto o Reservatório 2 enche, e volta a subir com metade da inclinação, porque a água se divide entre duas bases iguais.",
+  "estudante": "Em processos com etapas, descreva o que acontece com a grandeza em cada fase."
+ },
+ "153": {
+  "argumento": "A H8 pede resolver uma situação com geometria de espaço e forma; aqui é reconhecer o triângulo equilátero de lado 1,20 m formado pelos centros dos canos, com altura 0,60 × 1,7 = 1,02 m, e somar 1,30 + 0,60 + 1,02 + 0,60 + 0,50 = 4,02 m.",
+  "estudante": "Em círculos encostados, ligue os centros: costuma aparecer um triângulo conhecido."
+ },
+ "154": {
+  "argumento": "A H6 pede interpretar a movimentação de pessoas e sua representação no plano; aqui é seguir as instruções no mapa: de X para oeste até a Rua 3, à direita (norte) até a Rua B, à esquerda (oeste) e chegar ao ponto 1, lembrando que direita e esquerda dependem do sentido em que se anda.",
+  "estudante": "Num mapa, decida direita e esquerda a partir do sentido em que a pessoa está andando."
+ },
+ "155": {
+  "argumento": "A H29 pede usar estatística para argumentar; aqui o argumento é a média aritmética de cada aluno comparada ao critério ≥ 6: Z soma 29 pontos (média 5,8) e é reprovado, enquanto Y, com exatamente 30 (média 6,0), é aprovado.",
+  "estudante": "Transforme o critério de média em soma mínima e compare as somas."
+ },
+ "156": {
+  "argumento": "A H9 pede usar geometria de espaço e forma para escolher a solução de um problema cotidiano; aqui é perceber que o raio desenhado é a distância CB entre as pontas e calculá-la no triângulo isósceles de hastes 10 cm e ângulo 120°: 10√3 ≈ 17 cm, o que leva ao material IV.",
+  "estudante": "Identifique qual distância o problema pede antes de calcular; no compasso, é a abertura entre as pontas."
+ },
+ "157": {
+  "argumento": "A H1 pede reconhecer representações de números racionais no contexto social; aqui o contexto é a pérola da pulseira, e o passo decisivo é comparar decimais de três casas pela distância até 4,000 mm: 4,025 fica a 0,025 e 3,970 a 0,030, então a mais próxima é a de 4,025 mm.",
+  "estudante": "Para achar o valor mais próximo, calcule a diferença de cada um até o alvo, acima ou abaixo."
+ },
+ "158": {
+  "argumento": "A H11 pede usar a noção de escala; aqui é perceber que a escala 1 : 400 vale para comprimentos e que o volume cresce 400³ vezes: 1 cm da miniatura equivale a 4 m reais, 1 cm³ a 64 m³, e os 25 cm³ correspondem a 1 600 m³.",
+  "estudante": "Em escala, áreas multiplicam pelo fator ao quadrado e volumes pelo fator ao cubo."
+ },
+ "159": {
+  "argumento": "A H4 pede avaliar a razoabilidade de resultados numéricos para argumentar; aqui é traduzir mais devagar como menor número de voltas por pedalada e comparar as razões coroa/catraca: a IV, 26/24 ≈ 1,08, menor coroa com maior catraca, é a menor das cinco.",
+  "estudante": "Antes de calcular, traduza a pergunta em qual razão deve ser maior ou menor."
+ },
+ "160": {
+  "argumento": "A H3 pede resolver uma situação-problema com conhecimentos numéricos; aqui é aplicar o princípio multiplicativo à pintura da logomarca: a primeira região tem 4 cores e cada uma das outras 5, vizinha de uma só já pintada, tem 3 opções, dando 4 × 3⁵ = 972.",
+  "estudante": "Em contagem com restrição, escolha uma ordem e conte as opções de cada etapa."
+ },
+ "161": {
+  "argumento": "A H21 pede modelar algebricamente uma situação-problema; aqui é transformar os 100 m de tela no perímetro 2X + 2Y = 100, escrever a área como X(50 − X) e achar o vértice da parábola em X = 25, logo Y = 25, um quadrado.",
+  "estudante": "Para maximizar, escreva a grandeza como função de uma só variável e procure o vértice."
+ },
+ "162": {
+  "argumento": "A H22 pede usar conhecimentos algébricos e geométricos para argumentar; aqui é isolar v na equação de Hill, v = K/(p + a) − b, e reconhecer nela a forma de y = K/x deslocada, cujo gráfico é uma hipérbole.",
+  "estudante": "Se a variável aparece no denominador, o gráfico costuma ser uma hipérbole."
+ },
+ "163": {
+  "argumento": "A H4 pede avaliar a razoabilidade de resultados numéricos; aqui é comparar os roteiros possíveis em vez de aceitar o primeiro: com teleférico sai R$ 4,45 ou R$ 4,40, mas subir e descer cada elevador e ir a pé entre os mirantes custa só R$ 4,35.",
+  "estudante": "Liste todas as opções antes de escolher a mais barata, inclusive a que parece óbvia demais."
+ },
+ "164": {
+  "argumento": "A H16 pede resolver situação com grandezas diretamente proporcionais; aqui, com a mesma velocidade, a distância às cegas é proporcional ao tempo olhando o celular, então a razão d_X/d_Y é igual a t_X/t_Y = 25% = 1/4.",
+  "estudante": "Se uma grandeza é proporcional a outra, a razão entre elas se mantém."
+ },
+ "165": {
+  "argumento": "A H26 pede analisar informações de gráficos para argumentar; aqui é perceber que o corte do eixo em 20 muda as alturas desenhadas para 50 e 10, de modo que a razão B/A cai de 3/7 para 1/5, uma diferença de 8/35 que exagera a vantagem de A.",
+  "estudante": "Antes de comparar colunas, veja onde começa o eixo vertical."
+ },
+ "166": {
+  "argumento": "A H19 pede identificar a representação algébrica de uma relação; aqui é traduzir os dados da pressão em parâmetros de P(t) = A + B·cos(kt): A = 99 e B = 21 vêm de máximo 120 e mínimo 78, e k = 3π vem do período de 2/3 s (90 batimentos por minuto).",
+  "estudante": "Em função periódica, máximo e mínimo dão média e amplitude; a frequência dá o período."
+ },
+ "167": {
+  "argumento": "A H12 pede resolver problema com medidas de grandezas; aqui é relacionar o raio do melão (5 cm), o raio do corte (3 cm) e a distância do centro ao plano pelo triângulo 3-4-5: d = 4 cm, então a calota retirada tem h = 5 − 4 = 1 cm.",
+  "estudante": "Em cortes de esfera, desenhe o triângulo retângulo com o raio como hipotenusa."
+ },
+ "168": {
+  "argumento": "A H21 pede modelar algebricamente uma situação-problema; aqui é pôr a abóbada num sistema de coordenadas com raízes em −5 e 5, escrever y = a(x − 5)(x + 5), achar a = −1/3 pelo ponto (4, 3) e calcular a altura no eixo: H = 25/3 m.",
+  "estudante": "Com as raízes e um ponto de uma parábola, use a forma fatorada para achar a função."
+ },
+ "169": {
+  "argumento": "A H26 pede analisar informações de gráficos para argumentar; aqui o argumento depende de usar a taxa relativa, e não a diferença absoluta: X passa de 12 para 21 minutos (75%), mais que Y (70%), embora Y tenha o maior aumento em minutos e W e U os maiores valores.",
+  "estudante": "Taxa de aumento é aumento dividido pelo valor inicial; não compare só as diferenças."
+ },
+ "170": {
+  "argumento": "A H1 pede reconhecer representações dos números no contexto social; aqui a representação é a escala do termômetro de máxima e mínima, e o passo decisivo é ler a coluna da direita, cujos números crescem de baixo para cima: o filete preto termina logo abaixo do 20, cerca de 19 °C.",
+  "estudante": "Antes de ler um instrumento, confira para que lado a escala cresce."
+ },
+ "171": {
+  "argumento": "A H22 pede usar conhecimentos algébricos e geométricos para argumentar; aqui é calcular a circunferência de cada torre com π ≈ 3 (300, 600 e 900 m para raios de 50, 100 e 150 m) e dividir pelas 25 h da volta, obtendo 12, 24 e 36 m/h.",
+  "estudante": "Em giro completo, cada ponto percorre 2πr no mesmo tempo; quem está mais longe anda mais rápido."
+ },
+ "172": {
+  "argumento": "A H25 pede resolver problema com dados de gráfico; aqui o gráfico tem dois eixos verticais com escalas diferentes, e o passo decisivo é ler A na esquerda e B na direita: só das 8 h às 9 h os dois ficam em 30 000 L, ou seja, 1 hora.",
+  "estudante": "Em gráfico com dois eixos, leia cada curva no seu eixo antes de comparar."
+ },
+ "173": {
+  "argumento": "A H10 pede identificar relações entre grandezas e unidades; aqui é encadear as frações (restam 60 kg, reabastece 20 kg) e converter massa em volume pela densidade, transformando 750 g/L em 0,75 kg/L e dividindo: V = 20/0,75 L.",
+  "estudante": "Para passar de massa para volume, divida pela densidade, com as unidades combinando."
+ },
+ "174": {
+  "argumento": "A H27 pede calcular medidas de tendência central de dados em gráficos; aqui é ordenar as 14 taxas lidas no gráfico e, como a quantidade é par, fazer a média do 7º e do 8º valores, (7,9 + 8,1)/2 = 8,0%.",
+  "estudante": "Para a mediana, ordene os dados primeiro; com quantidade par, faça a média dos dois do meio."
+ },
+ "175": {
+  "argumento": "A H28 pede resolver situação com probabilidade; aqui é combinar eventos independentes, (2/3) × (1/3)⁹ para uma sequência com um verde e nove vermelhos, e multiplicar pelas 10 posições possíveis do sinal verde, chegando a 10 × 2/3¹⁰.",
+  "estudante": "Em exatamente um sucesso, calcule uma sequência e multiplique pelo número de posições."
+ },
+ "176": {
+  "argumento": "A H18 pede avaliar propostas envolvendo variação de grandezas; aqui é calcular a economia da 1ª fase (200 m² elétricos e 200 m² térmicos, 340 kWh), dobrá-la para 680 kWh, descontar os 350 kWh dos elétricos ampliados em 75% e dividir 330 por 0,7: cerca de 472 m².",
+  "estudante": "Em texto longo, organize os dados de cada fase numa lista antes de montar a equação."
+ },
+ "177": {
+  "argumento": "A H5 pede avaliar propostas com conhecimentos numéricos; aqui é contar as senhas de cada formato pelo princípio multiplicativo e conferir o intervalo: só LLLDD, com 26³ × 10² = 1 757 600, fica acima de 1 milhão e até 2 milhões.",
+  "estudante": "Conte as possibilidades de cada formato e confira se o resultado cabe no limite pedido, com atenção ao maior que."
+ },
+ "178": {
+  "argumento": "A H24 pede usar informações de tabelas para fazer inferências; aqui é extrapolar o quadro de partidas para 8 jogadores, percebendo que os aumentos crescem de 1 em 1 (21 + 7) ou que cada partida é um par, C(8, 2) = 28.",
+  "estudante": "Para prever o próximo valor de uma tabela, observe como as diferenças mudam."
+ },
+ "179": {
+  "argumento": "A H28 pede resolver situação com probabilidade; aqui é aplicar a probabilidade total aos dois cenários do tempo: chove e atrasa (0,30 × 0,50 = 0,150) mais não chove e atrasa (0,70 × 0,25 = 0,175), somando 0,325.",
+  "estudante": "Quando o resultado depende de condições, faça uma árvore e some os ramos."
+ },
+ "180": {
+  "argumento": "A H16 pede resolver situação com grandezas proporcionais; aqui as taxas constantes tornam o nível proporcional ao tempo: a chuva sobe 4/9 cm/min, o ralo tira 41/72 cm/min (calculado pela queda de 5 cm em 40 min com chuva) e esvazia os 15 cm em cerca de 26 min, por volta de 19 h 06.",
+  "estudante": "Com entrada e saída ao mesmo tempo, a variação observada é a diferença entre as duas taxas."
+ }
+}
