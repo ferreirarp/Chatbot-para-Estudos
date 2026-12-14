@@ -36,6 +36,6 @@
   defeito 6 (rótulo de eixo fora da figura) só em parte.
   **Para a sessão 2/4:** regenerem o banco (`python scripts/gerar_banco.py`); dados e
   `gerar_banco.py` mudaram. **Para a sessão de edições:** as 121 questões editadas podem
-  ganhar com uma revisão contra a extração nova (lista em `/tmp` desta sessão; peçam que eu
-  regenero). **Para quem cuida da página:** `questoes.html` linha ~1246 tem a mesma
+  ganhar com uma revisão contra a extração nova (lista em
+  `docs/status/questoes-editadas-a-mao.md`). **Para quem cuida da página:** `questoes.html` linha ~1246 tem a mesma
   restrição `!o.blocos` que tirei do `gerar_banco`.
