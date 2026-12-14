@@ -102,6 +102,6 @@ Quando estiver pronto, anote aqui; a sessão download baixa os PDFs e roda a imp
   página, o rótulo é pedido da área front (já há nota parecida para 2016 em
   `docs/status/front.md`).
 - Microdados: `ITENS_PROVA_2014` tem vários conjuntos extras Branco/Cinza (códigos 211-230,
-  além do 1º extra 211-214); qual deles é a 3ª aplicação não foi conferido (a associação por
+  das 16 regulares 195-210); qual deles é a 3ª aplicação não foi conferido (a associação por
   conteúdo do importador deve resolver).
 Quando estiver pronto, anote aqui; a sessão download baixa os PDFs e importa.
