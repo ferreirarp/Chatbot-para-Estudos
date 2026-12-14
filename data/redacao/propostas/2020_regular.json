@@ -1,0 +1,82 @@
+{
+  "id": "2020_regular",
+  "ano": 2020,
+  "aplicacao": "regular",
+  "fonte_pdf": "https://download.inep.gov.br/enem/provas_e_gabaritos/2020_PV_impresso_D1_CD1.pdf",
+  "paginas_pdf": [
+    19
+  ],
+  "tema": "O estigma associado às doenças mentais na sociedade brasileira",
+  "instrucoes": [
+    "1. O rascunho da redação deve ser feito no espaço apropriado.",
+    "2. O texto definitivo deve ser escrito à tinta, na folha própria, em até 30 linhas.",
+    "3. A redação que apresentar cópia dos textos da Proposta de Redação ou do Caderno de Questões terá o número de linhas copiadas desconsiderado para efeito de correção.",
+    "4. Receberá nota zero, em qualquer das situações expressas a seguir, a redação que:",
+    "4.1. tiver até 7 (sete) linhas escritas, sendo considerada “texto insuficiente”.",
+    "4.2. fugir ao tema ou que não atender ao tipo dissertativo-argumentativo.",
+    "4.3. apresentar parte do texto deliberadamente desconectada do tema proposto."
+  ],
+  "textos_motivadores": [
+    {
+      "numero": "I",
+      "texto": [
+        "A maior parte das pessoas, quando ouve falar em “saúde mental”, pensa em “doença mental”. Mas a saúde mental implica muito mais que a ausência de doenças mentais. Pessoas mentalmente saudáveis compreendem que ninguém é perfeito, que todos possuem limites e que não se pode ser tudo para todos. Elas vivenciam diariamente uma série de emoções como alegria, amor, satisfação, tristeza, raiva e frustração. São capazes de enfrentar os desafios e as mudanças da vida cotidiana com equilíbrio e sabem procurar ajuda quando têm dificuldade em lidar com conflitos, perturbações, traumas ou transições importantes nos diferentes ciclos da vida. A saúde mental de uma pessoa está relacionada à forma como ela reage às exigências da vida e ao modo como harmoniza seus desejos, capacidades, ambições, ideias e emoções. Todas as pessoas podem apresentar sinais de sofrimento psíquico em alguma fase da vida."
+      ],
+      "fonte": "Disponível em: http://www.saude.pr.gov.br. Acesso em: 27 jul. 2020 (adaptado).",
+      "visual": false,
+      "regiao": {
+        "pagina": 1,
+        "x0": 0,
+        "x1": 566.9,
+        "top": 200.4,
+        "bottom": 347.4
+      },
+      "transcrito_da_imagem": false
+    },
+    {
+      "numero": "II",
+      "texto": [
+        "A origem da palavra “estigma” aponta para marcas ou cicatrizes deixadas por feridas. Por extensão, em um período que remonta à Grécia Antiga, passou a designar também as marcas feitas com ferro em brasa em criminosos, escravos e outras pessoas que se desejava separar da sociedade “correta” e “honrada”. Essa mesma palavra muitas vezes está presente no universo das doenças psiquiátricas. No lugar da marca de ferro, relegamos preconceito, falta de informação e tratamentos precários a pessoas que sofrem de depressão, ansiedade, transtorno bipolar e outros transtornos mentais graves. Achar que a manifestação de um transtorno mental é “frescura” está relacionado a um ideal de felicidade que não é igual para todo mundo. A tentativa de se encaixar nesse modelo cria distância dos sentimentos reais, e quem os demonstra é rotulado, o que progressivamente dificulta a interação social. É aqui que redes sociais de enorme popularidade mostram uma face cruel, desempenhando um papel de validação da vida perfeita e criando um ambiente em que tudo deve ser mostrado em seu melhor ângulo. Fora dos holofotes da internet, porém, transtornos mentais mostram-se mais presentes do que se imagina."
+      ],
+      "fonte": "http://www.abrata.org.br. Acesso em: 27 jul. 2020 (adaptado).",
+      "visual": false,
+      "regiao": {
+        "pagina": 1,
+        "x0": 0,
+        "x1": 352.2,
+        "top": 345.9,
+        "bottom": 668.7
+      },
+      "transcrito_da_imagem": false
+    },
+    {
+      "numero": "III",
+      "texto": [
+        "SOCORRO, BRASIL! Saiba mais sobre o problema de saúde que afeta mais de 1 em cada 20 pessoas, mas que continuamos ignorando!",
+        "322 milhões de pessoas vivem com depressão em todo o mundo.",
+        "Mais de 11,5 milhões de brasileiros têm depressão.",
+        "O Brasil é o país mais depressivo da América Latina.",
+        "Hoje a depressão é a doença mais incapacitante do mundo.",
+        "Depressão é a 2ª causa de afastamento do trabalho no mundo.",
+        "1 trilhão de dólares é o valor da perda econômica mundial gerada pelas consequências dos transtornos mentais.",
+        "O número de mulheres afetadas pela depressão é 30% mais elevado que o dos homens.",
+        "Todos os dados foram divulgados pela Organização Mundial da Saúde (OMS) em fevereiro de 2017.",
+        "Se você precisa de ajuda, ligue para o Centro de Valorização da Vida (CVV): 188."
+      ],
+      "fonte": "Disponível em: https://zenklub.com.br. Acesso em: 27 jul. 2020 (adaptado).",
+      "visual": true,
+      "regiao": {
+        "pagina": 1,
+        "x0": 352.2,
+        "x1": 566.9,
+        "top": 347.2,
+        "bottom": 668.7
+      },
+      "transcrito_da_imagem": true,
+      "descricao": "Infográfico sobre depressão: mapa do Brasil com um rosto triste no centro, ícones de globo, coração, cédulas e pessoas ao lado de cada número.",
+      "imagem": "data/redacao/img/2020_regular_textoIII.png"
+    }
+  ],
+  "proposta": "A partir da leitura dos textos motivadores e com base nos conhecimentos construídos ao longo de sua formação, redija um texto dissertativo-argumentativo em modalidade escrita formal da língua portuguesa sobre o tema “O estigma associado às doenças mentais na sociedade brasileira”, apresentando proposta de intervenção que respeite os direitos humanos. Selecione, organize e relacione, de forma coerente e coesa, argumentos e fatos para defesa de seu ponto de vista.",
+  "conferido": true
+}

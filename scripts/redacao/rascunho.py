@@ -32,19 +32,32 @@ DPI = 110  # legível na tela sem deixar o arquivo pesado
 
 
 def paginas_da_proposta(pdf) -> list[int]:
-    """Índices (base 0) das páginas entre "INSTRUÇÕES PARA A REDAÇÃO" e a
-    "PROPOSTA DE REDAÇÃO" (a capa também cita a redação, por isso pula a 1ª)."""
+    """Índices (base 0) das páginas com os textos motivadores e a proposta.
+
+    Até 2024 a página começa com "INSTRUÇÕES PARA A REDAÇÃO" e segue com os
+    textos; em 2025-2026 as instruções foram para a página do rascunho, que vem
+    DEPOIS da proposta. Por isso o início é a 1ª página com "TEXTOS MOTIVADORES"
+    (ou com as instruções seguidas de "TEXTO I") e o fim é a página com o
+    parágrafo "... sobre o tema". A capa também cita a redação: pula a 1ª página."""
     inicio = fim = None
     for i, pg in enumerate(pdf.pages[1:], start=1):
         t = (pg.extract_text() or "").upper()
-        if inicio is None and "INSTRUÇÕES PARA A REDAÇÃO" in t:
+        if inicio is None and ("TEXTOS MOTIVADORES" in t or ("INSTRUÇÕES PARA A REDAÇÃO" in t and "TEXTO I" in t)):
             inicio = i
-        if inicio is not None and "PROPOSTA DE REDAÇÃO" in t:
+        if inicio is not None and "SOBRE O TEMA" in " ".join(t.split()):
             fim = i
             break
     if inicio is None or fim is None:
         raise SystemExit("proposta não encontrada")
     return list(range(inicio, fim + 1))
+
+
+def pagina_das_instrucoes(pdf) -> int:
+    """Índice da página com "INSTRUÇÕES PARA A REDAÇÃO" (fora a capa)."""
+    for i, pg in enumerate(pdf.pages[1:], start=1):
+        if "INSTRUÇÕES PARA A REDAÇÃO" in (pg.extract_text() or "").upper():
+            return i
+    raise SystemExit("instruções não encontradas")
 
 
 def processar(pid: str) -> None:

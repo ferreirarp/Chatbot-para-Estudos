@@ -1,0 +1,91 @@
+{
+  "id": "2021_reaplicacao",
+  "ano": 2021,
+  "aplicacao": "reaplicacao",
+  "fonte_pdf": "https://download.inep.gov.br/enem/provas_e_gabaritos/2021_PV_reaplicacao_PPL_D1_CD1.pdf",
+  "paginas_pdf": [
+    20
+  ],
+  "tema": "Reconhecimento da contribuição das mulheres nas ciências da saúde no Brasil",
+  "instrucoes": [
+    "1. O rascunho da redação deve ser feito no espaço apropriado.",
+    "2. O texto defi nitivo deve ser escrito à tinta preta, na folha própria, em até 30 linhas.",
+    "3. A redação que apresentar cópia dos textos da Proposta de Redação ou do Caderno de Questões terá o número de linhas copiadas desconsiderado para a contagem de linhas.",
+    "4. Receberá nota zero, em qualquer das situações expressas a seguir, a redação que:",
+    "4.1. tiver até 7 (sete) linhas escritas, sendo considerada “texto insufi ciente”;",
+    "4.2. fugir ao tema ou que não atender ao tipo dissertativo-argumentativo;",
+    "4.3. apresentar parte do texto deliberadamente desconectada do tema proposto;",
+    "4.4. apresentar nome, assinatura, rubrica ou outras formas de identifi cação no espaço destinado ao texto."
+  ],
+  "textos_motivadores": [
+    {
+      "numero": "I",
+      "texto": [
+        "Vinda de uma família abastada, viúva e irmã de militares, Anna Nery foi contratada como enfermeira para auxiliar o corpo de saúde do Exército Brasileiro e permaneceu atendendo feridos e enfermos durante o conflito da Guerra do Paraguai, até 1870. Na época, doenças ameaçavam a saúde dos soldados. Mas Anna conseguiu transformar a realidade sanitária dos locais onde trabalhava, impondo condições mínimas de higiene para que essas doenças não se alastrassem e para que as pessoas fossem tratadas com segurança. A sua história está documentada no Museu Nacional da Enfermagem, fundado em 2010. A trajetória de Anna Nery é semelhante à de Florence Nightingale, a inglesa que consolidou seu trabalho de cuidado na Guerra da Crimeia e fundou a enfermagem moderna no século XIX."
+      ],
+      "fonte": "Disponível em: https://oglobo.globo.com. Acesso em: 2 jul. 2021 (adaptado).",
+      "visual": false,
+      "regiao": {
+        "pagina": 1,
+        "x0": 0,
+        "x1": 284.3,
+        "top": 211.0,
+        "bottom": 431.7
+      },
+      "transcrito_da_imagem": false
+    },
+    {
+      "numero": "II",
+      "texto": [
+        "A pesquisadora Adriana Melo foi pioneira na identificação da relação do zika com a microcefalia. Cinco anos após o surto no país, ela ajuda famílias com um projeto singular na Paraíba — e diz que ainda há muito a aprender sobre a doença.",
+        "“Infelizmente, o interesse internacional em pesquisa diminuiu muito”, reclama Melo, “porque o zika não chegou ao mundo rico, não chegou à Europa e aos Estados Unidos. Perdeu-se totalmente o interesse pelo assunto.” Para ela, é uma negligência, uma vez que o vírus zika continua causando novos casos de microcefalia em crianças."
+      ],
+      "fonte": "Disponível em: www.dw.com. Acesso em: 22 jul. 2021.",
+      "visual": false,
+      "regiao": {
+        "pagina": 1,
+        "x0": 0,
+        "x1": 284.3,
+        "top": 430.2,
+        "bottom": 650.9
+      },
+      "transcrito_da_imagem": false
+    },
+    {
+      "numero": "III",
+      "texto": [
+        "A vida de uma médica entre seis hospitais e três filhos durante a pandemia",
+        "Entro em casa pela porta dos fundos, higienizo as mãos com álcool-gel. Tiro a roupa na lavanderia, coloco direto na máquina de lavar. Sigo para o banho. Agora essa é minha rotina. A pior parte é a de não chegar perto das crianças.",
+        "Saindo do banho, vejo que há duas ligações não atendidas. Retorno a primeira: uma amiga, cardiologista, conta que não vai conseguir voltar ao hospital para atender um paciente. Ela já vinha apresentando um quadro de moleza desde sábado, mas como nós, médicos, estamos habituados a fazer, ignorou os sintomas por serem leves. Tirou um cochilo hoje à tarde e acordou com febre. Ela me contou que atendeu um paciente, quatro dias atrás, que estava com febre depois de voltar de uma viagem (ele fez o teste e hoje recebeu o resultado: positivo). Até perceber o risco, o contato já havia acontecido. Pedi para ela fazer exame para covid-19 e ficar em isolamento domiciliar."
+      ],
+      "fonte": "Disponível em: https://piaui.folha.uol.com.br. Acesso em: 22 jul. 2021.",
+      "visual": false,
+      "regiao": {
+        "pagina": 1,
+        "x0": 284.3,
+        "x1": 567,
+        "top": 211.0,
+        "bottom": 478.7
+      },
+      "transcrito_da_imagem": false
+    },
+    {
+      "numero": "IV",
+      "texto": [],
+      "fonte": "BANKSY. Disponível em: www.banksy.co.uk. Acesso em: 22 jul. 2021.",
+      "visual": true,
+      "regiao": {
+        "pagina": 1,
+        "x0": 284.3,
+        "x1": 567,
+        "top": 477.2,
+        "bottom": 650.9
+      },
+      "descricao": "Pintura em tons de cinza: um menino ajoelhado ergue um boneco de enfermeira com capa, como um super-herói; ao lado, num cesto, bonecos de super-heróis conhecidos foram deixados de lado.",
+      "transcrito_da_imagem": false,
+      "imagem": "data/redacao/img/2021_reaplicacao_textoIV.png"
+    }
+  ],
+  "proposta": "A partir da leitura dos textos motivadores e com base nos conhecimentos construídos ao longo de sua formação, redija texto dissertativo-argumentativo em modalidade escrita formal da língua portuguesa sobre o tema “Reconhecimento da contribuição das mulheres nas ciências da saúde no Brasil”, apresentando proposta de intervenção que respeite os direitos humanos. Selecione, organize e relacione, de forma coerente e coesa, argumentos e fatos para a defesa de seu ponto de vista.",
+  "conferido": true
+}

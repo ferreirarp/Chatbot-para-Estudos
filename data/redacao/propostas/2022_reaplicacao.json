@@ -1,0 +1,92 @@
+{
+  "id": "2022_reaplicacao",
+  "ano": 2022,
+  "aplicacao": "reaplicacao",
+  "fonte_pdf": "https://download.inep.gov.br/enem/provas_e_gabaritos/2022_PV_reaplicacao_PPL_D1_CD1.pdf",
+  "paginas_pdf": [
+    20
+  ],
+  "tema": "Medidas para o enfrentamento da recorrência da insegurança alimentar no Brasil",
+  "instrucoes": [
+    "1. O rascunho da redação deve ser feito no espaço apropriado.",
+    "2. O texto definitivo deve ser escrito à tinta preta, na folha própria, em até 30 linhas.",
+    "3. A redação que apresentar cópia dos textos da Proposta de Redação ou do Caderno de Questões terá o número de linhas copiadas desconsiderado para a contagem de linhas.",
+    "4. Receberá nota zero, em qualquer das situações expressas a seguir, a redação que:",
+    "4.1. tiver até 7 (sete) linhas escritas, sendo considerada “texto insuficiente”;",
+    "4.2. fugir ao tema ou não atender ao tipo dissertativo-argumentativo;",
+    "4.3. apresentar parte do texto deliberadamente desconectada do tema proposto;",
+    "4.4. apresentar nome, assinatura, rubrica ou outras formas de identificação no espaço destinado ao texto."
+  ],
+  "textos_motivadores": [
+    {
+      "numero": "I",
+      "texto": [
+        "Fragmento do livro Geografia da Fome, de Josué de Castro, publicado em 1946",
+        "A alimentação do brasileiro tem-se revelado, à luz dos inquéritos sociais realizados, com qualidades nutritivas bem precárias, apresentando, nas diferentes regiões do país, padrões dietéticos mais ou menos incompletos e desarmônicos. Numas regiões, os erros e defeitos são mais graves, e vive-se num estado de fome crônica; noutras, são mais discretos, e tem-se a subnutrição. Procurando investigar as causas fundamentais dessa alimentação em regra tão defeituosa e que tem pesado tão duramente na evolução econômico-social do povo, chega-se à conclusão de que elas são mais produto de fatores socioculturais do que de fatores de natureza geográfica."
+      ],
+      "fonte": "CASTRO, J. Geografia da Fome. 9ª ed. Rio de Janeiro: Civilização Brasileira, 2008 (adaptado).",
+      "visual": false,
+      "regiao": {
+        "pagina": 1,
+        "x0": 0,
+        "x1": 284.3,
+        "top": 240.0,
+        "bottom": 479.2
+      },
+      "transcrito_da_imagem": false
+    },
+    {
+      "numero": "II",
+      "texto": [
+        "O sociólogo Herbert de Souza, o Betinho, imortalizado na música de Aldir Blanc e João Bosco, pela voz de Elis Regina, como o “irmão do Henfil”, mobilizou o país na luta pela ética na política, pelo combate à fome e à miséria e na defesa da vida, na década de 1990.",
+        "Quem tem fome tem pressa. A frase era o lema de Betinho durante a campanha da Ação da Cidadania contra a Fome, a Miséria, e pela Vida, que colocou o combate à fome no foco das manifestações populares e das políticas públicas."
+      ],
+      "fonte": "Disponível em: https://agenciabrasil.ebc.com.br. Acesso em: 15 jun. 2022 (adaptado).",
+      "visual": false,
+      "regiao": {
+        "pagina": 1,
+        "x0": 0,
+        "x1": 284.3,
+        "top": 477.7,
+        "bottom": 655.9
+      },
+      "transcrito_da_imagem": false
+    },
+    {
+      "numero": "III",
+      "texto": [
+        "QUEM TEM FOME TEM PRESSA"
+      ],
+      "fonte": "Disponível em: https://atalmineira.com. Acesso em: 15 jun. 2022.",
+      "visual": true,
+      "regiao": {
+        "pagina": 1,
+        "x0": 284.3,
+        "x1": 566.9,
+        "top": 240.0,
+        "bottom": 531.1
+      },
+      "transcrito_da_imagem": true,
+      "descricao": "Cartaz em preto e branco com o desenho do rosto de um homem idoso (Herbert de Souza, o Betinho, citado no Texto II) sobre a frase em letras grandes e o selo \"Ação da Cidadania\".",
+      "imagem": "data/redacao/img/2022_reaplicacao_textoIII.png"
+    },
+    {
+      "numero": "IV",
+      "texto": [
+        "Atualmente, 33 milhões de pessoas passam fome no país, segundo resultado de uma nova pesquisa sobre o tema divulgada em junho de 2022. Em 1993, eram 32 milhões de pessoas nessa situação, segundo dados semelhantes do Ipea (Instituto de Pesquisa Econômica Aplicada)."
+      ],
+      "fonte": "Disponível em: https://www1.folha.uol.com.br. Acesso em: 15 jun. 2022 (adaptado).",
+      "visual": false,
+      "regiao": {
+        "pagina": 1,
+        "x0": 284.3,
+        "x1": 566.9,
+        "top": 529.6,
+        "bottom": 655.9
+      },
+      "transcrito_da_imagem": false
+    }
+  ],
+  "proposta": "A partir da leitura dos textos motivadores e com base nos conhecimentos construídos ao longo de sua formação, redija um texto dissertativo-argumentativo em modalidade escrita formal da língua portuguesa sobre o tema “Medidas para o enfrentamento da recorrência da insegurança alimentar no Brasil”, apresentando proposta de intervenção que respeite os direitos humanos. Selecione, organize e relacione, de forma coerente e coesa, argumentos e fatos para a defesa de seu ponto de vista.",
+  "conferido": true
+}

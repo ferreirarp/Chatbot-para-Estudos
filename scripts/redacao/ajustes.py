@@ -10,6 +10,7 @@ Campos usados em AJUSTES[id][numero_do_texto]:
 - "descricao": descrição da imagem escrita por nós (não é texto do INEP);
   a página deve mostrá-la como "Descrição da imagem".
 - "prefixo": parágrafos que o rascunho perdeu no começo.
+- "pular": quantos parágrafos do começo do rascunho descartar (usado junto com "prefixo").
 Também é possível ajustar campos gerais da proposta com a chave "_proposta".
 """
 
@@ -112,10 +113,403 @@ AJUSTES: dict[str, dict[str, dict]] = {
         "III": {"descricao": "Acima do texto, foto de pessoas indígenas coletando sementes em área de mata.",
                 "visual": True},
     },
+    "2019_regular": {
+        "III": {
+            "visual": True,
+            "transcrito_da_imagem": True,
+            "texto": [
+                "DA TELONA PARA AS TELINHAS",
+                "CRESCE O PERCENTUAL DE BRASILEIROS QUE FREQUENTAM SALAS DE CINEMA E O INTERESSE POR FILMES TEM "
+                "DESTAQUE NO CONSUMO DE TV. ENTENDA!",
+                "Nos últimos cinco anos, a penetração do cinema cresceu 43% entre os brasileiros.",
+                "88% dos telespectadores assistem a filmes na TV, regularmente.",
+                "17% da população frequenta o cinema*, no total.",
+                "19% dos telespectadores de filmes na TV vão ao cinema.",
+                "95% dos que foram ao cinema assistem a filmes na TV.",
+                "*assistiu nos últimos 30 dias",
+            ],
+            "fonte": "Disponível em: www.meioemensagem.com. Acesso em: 12 jun. 2019 (adaptado).",
+            "descricao": "Infográfico em fundo cinza com ícones de televisão, pipoca e claquete ao lado de cada percentual.",
+        },
+    },
+    "2019_reaplicacao": {
+        "II": {
+            "visual": True,
+            "transcrito_da_imagem": True,
+            "texto": [
+                "Riscos e benefícios das novas tecnologias para crianças",
+                "Segundo a Academia Americana de Pediatria (AAP), há claras evidências de que as mídias digitais "
+                "contribuem substancialmente para diferentes problemas de saúde, como a obesidade e comportamentos "
+                "agressivos e/ou alienados. Por outro lado, a AAP reconhece os benefícios da tecnologia na aprendizagem "
+                "e nos relacionamentos sociais, a partir da interatividade possibilitada pelos diferentes dispositivos "
+                "de mídia digital.",
+                "As novas tecnologias de comunicação alteraram a forma de acesso e armazenamento da memória, pois, "
+                "através de imagens, sons e movimentos apresentados nos dispositivos eletrônicos de comunicação é "
+                "possível fixar conteúdos, armazenar sentimentos, aprendizagens e lembranças que não necessariamente "
+                "foram vivenciadas presencialmente pelos espectadores. As mídias digitais propiciam experiências "
+                "culturais através de interações diversificadas, permitindo às crianças apropriarem-se do conteúdo e "
+                "da comunicação baseados em suas necessidades, motivações e interesse.",
+                "COMO AS CRIANÇAS SE COMPORTAM NA INTERNET: 47% disseram ter visto imagens e vídeos com conteúdo "
+                "sexual em redes sociais nos últimos 12 meses; 82% navegam pelo celular diariamente; 9% receberam "
+                "pedidos de foto de partes íntimas ou conversas de conteúdo sexual pela internet.",
+                "COMO AS CRIANÇAS SE COMPORTAM NAS REDES SOCIAIS: 43% das crianças entre 9 e 10 anos têm perfil em "
+                "alguma rede social; 68% das crianças entre 11 e 12 anos têm perfil em alguma rede social; 52% "
+                "informaram que seus perfis são públicos; 30% informaram o telefone; 46% informaram a escola onde "
+                "estudam; 17% informaram o endereço; 32% mentem a idade no Facebook*; 13% adicionam desconhecidos "
+                "nas redes sociais; 13% encontraram-se com alguém que conheceram na internet; 29% tiveram contato "
+                "pela internet com desconhecidos.",
+                "* O Facebook permite a inscrição apenas para maiores de 13 anos",
+            ],
+            "descricao": "À esquerda, texto em coluna; à direita, infográfico com desenhos de duas crianças e os percentuais.",
+        },
+    },
+    "2020_reaplicacao": {
+        "I": {
+            "visual": True,
+            "texto": ["empatia (s.f.)",
+                      "não é sentir pelo outro, mas sentir com o outro, quando a gente lê o roteiro de outra vida. "
+                      "é ser ator em outro palco. é com-preender. é não dizer ‘eu sei como você se sente’. "
+                      "é quando a gente não diminui a dor do outro. é descer até o fundo do poço e fazer companhia "
+                      "para quem não precisa. não é ser herói, é ser amigo.",
+                      "é saber abraçar a alma."],
+            "descricao": "Verbete em forma de cartão, com a palavra “empatia” em letras grandes sobre fundo amarelo-claro.",
+        },
+        "III": {
+            "visual": True,
+            "transcrito_da_imagem": True,
+            "texto": [
+                "CRIMES DE ÓDIO POR ESTADO EM 2018",
+                "Feminicídio foi único crime registrado em todas as unidades federativas (UFs), enquanto preconceito "
+                "por origem aparece em apenas dois estados.",
+                "UFs que registraram cada tipo de crime de ódio: gênero; raça; orientação sexual; religião; origem.",
+                "FONTE: MAPA DO ÓDIO 2018.",
+            ],
+            "fonte": "Disponível em: http://www.generonumero.media. Acesso em: 24 jul. 2020.",
+            "descricao": "Cinco mapas do Brasil lado a lado, um para cada tipo de crime de ódio; os estados que "
+                         "registraram o crime aparecem em verde. O mapa de gênero está todo verde; o de origem tem só dois estados verdes.",
+        },
+    },
+    "2020_regular": {
+        "III": {
+            "visual": True,
+            "transcrito_da_imagem": True,
+            "texto": [
+                "SOCORRO, BRASIL! Saiba mais sobre o problema de saúde que afeta mais de 1 em cada 20 pessoas, "
+                "mas que continuamos ignorando!",
+                "322 milhões de pessoas vivem com depressão em todo o mundo.",
+                "Mais de 11,5 milhões de brasileiros têm depressão.",
+                "O Brasil é o país mais depressivo da América Latina.",
+                "Hoje a depressão é a doença mais incapacitante do mundo.",
+                "Depressão é a 2ª causa de afastamento do trabalho no mundo.",
+                "1 trilhão de dólares é o valor da perda econômica mundial gerada pelas consequências dos transtornos mentais.",
+                "O número de mulheres afetadas pela depressão é 30% mais elevado que o dos homens.",
+                "Todos os dados foram divulgados pela Organização Mundial da Saúde (OMS) em fevereiro de 2017.",
+                "Se você precisa de ajuda, ligue para o Centro de Valorização da Vida (CVV): 188.",
+            ],
+            "fonte": "Disponível em: https://zenklub.com.br. Acesso em: 27 jul. 2020 (adaptado).",
+            "descricao": "Infográfico sobre depressão: mapa do Brasil com um rosto triste no centro, "
+                         "ícones de globo, coração, cédulas e pessoas ao lado de cada número.",
+        },
+    },
+    "2021_reaplicacao": {
+        "III": {"prefixo": ["A vida de uma médica entre seis hospitais e três filhos durante a pandemia"], "pular": 2},
+        "IV": {
+            "visual": True,
+            "texto": [],
+            "fonte": "BANKSY. Disponível em: www.banksy.co.uk. Acesso em: 22 jul. 2021.",
+            "descricao": "Pintura em tons de cinza: um menino ajoelhado ergue um boneco de enfermeira com capa, "
+                         "como um super-herói; ao lado, num cesto, bonecos de super-heróis conhecidos foram deixados de lado.",
+        },
+    },
+    "2021_regular": {
+        "I": {"fonte": "ESCÓSSIA, F. M. Invisíveis: uma etnografia sobre identidade, direitos e cidadania nas trajetórias "
+                       "de brasileiros sem documento. Tese (Doutorado em História, Política e Bens Culturais). "
+                       "Fundação Getúlio Vargas. Rio de Janeiro, 2019."},
+        "II": {
+            "visual": True,
+            "transcrito_da_imagem": True,
+            "texto": [
+                "A Lei Nº 9 534 de 1997 tornou o registro de nascimento gratuito no Brasil. Só que o problema persiste, "
+                "mostrando que essa exclusão é complexa e não se explica apenas pela dificuldade financeira em pagar pelo "
+                "registro, por exemplo.",
+                "MAPA DA INVISIBILIDADE NO BRASIL – Estimativa do número de pessoas sem registro de nascimento: "
+                "Norte 320 mil; Nordeste 828 mil; Centro-Oeste 243 mil; Sudeste 1,15 milhão; Sul 399 mil. "
+                "Fonte: IBGE (Dados de 2015).",
+            ],
+            "descricao": "Abaixo do texto, mapa do Brasil desenhado à mão, dividido nas cinco regiões, com os números em círculos pretos.",
+        },
+        "IV": {
+            "visual": True,
+            "transcrito_da_imagem": True,
+            "texto": ["ONDE EXISTEM PESSOAS, NÓS ENXERGAMOS cidadãos.",
+                      "DEFENSORAS E DEFENSORES PÚBLICOS PELO DIREITO À DOCUMENTAÇÃO PESSOAL."],
+            "descricao": "Cartaz com o rosto de uma pessoa coberto em parte por uma impressão digital ampliada.",
+        },
+    },
+    "2022_reaplicacao": {
+        "I": {"prefixo": ["Fragmento do livro Geografia da Fome, de Josué de Castro, publicado em 1946"], "pular": 2},
+        "III": {
+            "visual": True,
+            "transcrito_da_imagem": True,
+            "texto": ["QUEM TEM FOME TEM PRESSA"],
+            "fonte": "Disponível em: https://atalmineira.com. Acesso em: 15 jun. 2022.",
+            "descricao": "Cartaz em preto e branco com o desenho do rosto de um homem idoso (Herbert de Souza, o Betinho, "
+                         "citado no Texto II) sobre a frase em letras grandes e o selo \"Ação da Cidadania\".",
+        },
+    },
+    "2022_regular": {
+        "II": {
+            "visual": True,
+            "transcrito_da_imagem": True,
+            "texto": [
+                "Povos tradicionais do Brasil",
+                "Estados com a maior concentração de famílias",
+                "Indígena: AM 43.264; MS 21.507; RR 15.316. Quilombola: BA 43.009; MA 39.316; PA 15.282. "
+                "Cigano: BA 1.538; GO 643; MG 556. Extrativista: PA 11.826; AM 9.772; MA 7.190.",
+                "Pescador: PA 40.123; MA 33.085; BA 30.920. Povos de terreiro: BA 1.883; PI 856; CE 603. "
+                "Ribeirinho: PA 50.314; AM 16.507; BA 9.670.",
+                "Fonte: Ministério Público Federal. Infográfico elaborado em: 25/10/2019.",
+            ],
+            "fonte": "Disponível em: https://g1.globo.com. Acesso em: 17 jun. 2022 (adaptado).",
+            "descricao": "Infográfico com gráficos de barras horizontais, um para cada povo, com os três estados de maior número de famílias.",
+        },
+        "IV": {"prefixo": ["Carta da Amazônia 2021",
+                           "Aos participantes da 26ª Conferência das Nações Unidas sobre Mudanças Climáticas (COP26)"],
+               "pular": 1},
+    },
+    "2023_reaplicacao": {
+        "II": {
+            "visual": True,
+            "texto": [],
+            "fonte": "Disponível em: https://archtrends.com/arquitetura-hostil/. Acesso em: 19 de jul. 2023.",
+            "descricao": "Foto sem texto: uma pessoa deitada no chão da calçada, coberta por um pano, ao lado de um banco "
+                         "de praça com divisórias de metal que impedem que alguém se deite nele.",
+        },
+        "V": {
+            "visual": True,
+            "transcrito_da_imagem": True,
+            "texto": [
+                "População em situação de rua no Brasil",
+                "Números estimados ao longo dos últimos dez anos",
+                "Gráfico de linha: 2012: 90 480; 2013: 96 246; 2014: 106 650; 2015: 123 104; 2016: 138 785; "
+                "2017: 160 614; 2018: 184 749; 2019: 204 660; 2020: 214 451; 2021: 232 147; 2022: 281 472.",
+                "Fonte: Instituto de Pesquisa Econômica Aplicada (Ipea)",
+            ],
+            "fonte": "Disponível em: https://g1.globo.com. Acesso em: 30 jun. 2023 (adaptado).",
+        },
+    },
+    "2023_regular": {
+        "I": {"prefixo": ["O trabalho de cuidado não remunerado e mal pago e a crise global da desigualdade"], "pular": 2},
+        "II": {
+            "visual": True,
+            "transcrito_da_imagem": True,
+            "texto": [
+                "Média de horas dedicadas pelas pessoas de 14 anos ou mais de idade aos afazeres domésticos e/ou "
+                "às tarefas de cuidado de pessoas, por sexo",
+                "Tabela – Brasil - 2019. Horas semanais: Homens 11,0; Mulheres 21,4.",
+                "Fonte: IBGE - Pnad contínua anual",
+            ],
+            "fonte": "Disponível em: https://agenciadenoticias.ibge.gov.br. Acesso em: 18 de jul. 2023 (adaptado).",
+        },
+        "IV": {
+            "visual": True,
+            "transcrito_da_imagem": True,
+            "texto": [
+                "Pesquisa FAPESP – Janeiro de 2021 | Ano 22, n. 299",
+                "DESAFIOS DO CUIDADO",
+                "Aumenta o número de pessoas que demandam serviços de assistência, obrigando os países a repensar "
+                "seus sistemas de atenção; no Brasil, protagonismo continua familiar",
+            ],
+            "fonte": "Capa da revista Pesquisa. Disponível em: https://revistapesquisa.fapesp.br. Acesso em: 23 maio 2023 (adaptado).",
+            "descricao": "Capa de revista com a ilustração de uma mulher adulta de mãos dadas com uma criança e com uma "
+                         "mulher idosa de bengala, caminhando de costas. As outras chamadas da capa estão cobertas por faixas brancas.",
+        },
+    },
+    "2024_reaplicacao": {
+        "II": {
+            "visual": True,
+            "prefixo": [
+                "Manifesto da Antropofagia Periférica",
+                "A Periferia nos une pelo amor, pela dor e pela cor.",
+                "Dos becos e vielas há de vir a voz que grita contra o silêncio que nos pune. Eis que surge das ladeiras "
+                "um povo lindo e inteligente galopando contra o passado. A favor de um futuro limpo, para todos os brasileiros.",
+                "A favor de um subúrbio que clama por arte e cultura, e universidade para a diversidade. Agogôs e tamborins "
+                "acompanhados de violinos, só depois da aula.",
+            ],
+            "pular": 14,
+            "descricao": "Ao lado do texto, cartaz com as palavras \"SEMANA DE ARTE MODERNA DA PERIFERIA\", "
+                         "o desenho de uma árvore escura e a inscrição \"ANTROPOFAGIA PERIFÉRICA – S. PAULO 2007\".",
+        },
+        "III": {"visual": True,
+                "descricao": "Entre os parágrafos, foto de um muro grafitado: uma figura vermelha envolta em ramos e "
+                             "uma mulher de cabelos azuis, com símbolos femininos e flores."},
+        "IV": {"prefixo": ["Nascida na periferia da Grande Belo Horizonte (BH), produtora completa 15 anos de história: "
+                           "“Não queremos ser uma exceção”"], "pular": 3},
+    },
+    "2024_regular": {
+        "I": {"visual": False},
+        "III": {
+            "visual": True,
+            "transcrito_da_imagem": True,
+            "texto": ["CAPÍTULO OITO", "Quando não souberes para onde ir, olha para trás e saiba pelo menos de onde vens.",
+                      "Provérbio africano"],
+            "fonte": "PAULINO, R. Ainda a lamentar. In: GONÇALVES, A. M. Um defeito de cor: romance. "
+                     "Rio de Janeiro: Record, 2024 (adaptado).",
+            "descricao": "Obra de arte em forma de livro aberto: na página da esquerda, uma pequena escultura de figura "
+                         "humana negra presa por fios a um feixe de gravetos; na da direita, o texto do provérbio.",
+        },
+        "IV": {"prefixo": ["História afro-brasileira nas escolas: professoras comentam avanços e dificuldades"], "pular": 2},
+        "V": {
+            "texto": [
+                "Histórias para ninar gente grande",
+                "G.R.E.S. Estação Primeira de Mangueira (samba-enredo de 2019)",
+                "Brasil, meu nego / Deixa eu te contar / A história que a história não conta / O avesso do mesmo lugar / "
+                "Na luta é que a gente se encontra / Brasil, meu dengo / A Mangueira chegou / Com versos que o livro apagou / "
+                "Desde 1500 tem mais invasão do que descobrimento / Tem sangue retinto pisado / Atrás do herói emoldurado / "
+                "Mulheres, tamoios, mulatos / Eu quero um país que não está no retrato / Brasil, o teu nome é Dandara / "
+                "E a tua cara é de cariri / Não veio do céu / Nem das mãos de Isabel / "
+                "A liberdade é um dragão no mar de Aracati / Salve os caboclos de julho / Quem foi de aço nos anos de chumbo / "
+                "Brasil, chegou a vez / De ouvir as Marias, Mahins, Marielles, malês",
+            ],
+        },
+        "VI": {
+            "visual": True,
+            "transcrito_da_imagem": True,
+            "texto": ["Alunos de escola municipal conhecem pontos do Rio que retratam relação com a África",
+                      "Legenda: Alunos admiram grafite de Zumbi dos Palmares na Pedra do Sal. (Foto: Brenno Carvalho / O Globo)"],
+            "fonte": "Disponível em: www.oglobo.com. Acesso em: 29 maio 2024 (adaptado).",
+            "descricao": "Foto de estudantes de uniforme, de costas, sentados diante de um muro com grafite do rosto de Zumbi dos Palmares.",
+        },
+    },
+    "2025_regular": {
+        "II": {"visual": True,
+               "descricao": "Abaixo do texto, dois pictogramas em placas azuis: à esquerda, o antigo, uma pessoa curvada "
+                            "apoiada em uma bengala; à direita, o novo, uma pessoa de pé, ereta, com a inscrição \"60+\"."},
+        "IV": {
+            "visual": True,
+            "transcrito_da_imagem": True,
+            "texto": [
+                "Um novo estereótipo: o “velho ativo”, saudável e com recursos pressiona o “velho inativo”, doente e pobre. "
+                "Nem todos os idosos têm recursos à disposição para aderir a essa corrida.",
+                "Idosos são os principais mantenedores dos lares",
+                "65 A 74 ANOS: 34% contribuem para os gastos, mas não são os mantenedores principais; "
+                "28% sustentam a casa sozinhos; 38% são a principal renda, mas contam com outras rendas.",
+            ],
+            "descricao": "O título e os números formam um gráfico de rosca (círculo dividido em três partes) "
+                         "com \"65 A 74 ANOS\" no centro.",
+        },
+    },
+    "2025_belem": {
+        "II": {
+            "visual": True,
+            "transcrito_da_imagem": True,
+            "texto": [
+                "Mão de obra do agronegócio no 1º trimestre de 2025",
+                "Posição na ocupação e categoria de emprego: Empregados c/ carteira 9 957 762; "
+                "Empregados s/ carteira 4 172 688; Empregador 1 084 216; Conta própria 6 862 914; "
+                "Familiar auxiliar 1 388 285; Autoconsumo 5 036 399.",
+                "Níveis de instrução: Até o Fundamental completo 12 206 313; Médio 11 512 822; Superior 4 783 129.",
+                "Gênero: Masculino 17 698 076; Feminino 10 804 188.",
+            ],
+            "descricao": "Tabela.",
+        },
+        "V": {
+            "visual": True,
+            "transcrito_da_imagem": True,
+            "texto": ["A força que movimenta a enxada é a mesma que impulsiona o País", "25 | MAIO DIA DO TRABALHADOR RURAL"],
+            "fonte": "Disponível em: www.catendarr.com. Acesso em: 11 jul. 2025 (adaptado).",
+            "descricao": "Cartaz com a foto de um homem idoso, de chapéu, trabalhando com uma enxada em uma plantação de milho; "
+                         "ao fundo, outra pessoa trabalha na lavoura.",
+        },
+        "VII": {
+            "visual": True,
+            "texto": [
+                "Epígrafe",
+                "Este livro é uma homenagem aos trabalhadores, um adeus ao mundo do trabalho manual, "
+                "que está lentamente desaparecendo. E também um tributo aos homens e às mulheres que continuam "
+                "a trabalhar como trabalharam durante séculos.",
+            ],
+            "fonte": "SALGADO, S. Trabalhadores. São Paulo: Cia. das Letras, 1996.",
+            "descricao": "Abaixo do texto, fotografia em preto e branco de trabalhadores cortando cana com facão.",
+        },
+    },
+    "2025_reaplicacao": {
+        "II": {
+            "visual": True,
+            "transcrito_da_imagem": True,
+            "texto": [
+                "Número de crianças e adolescentes em situação de trabalho infantil (em milhão de pessoas)",
+                "Gráfico de barras: 2016: 2,112; 2017: 1,945; 2018: 1,905; 2019: 1,758; 2020 e 2021: sem dado "
+                "(O IBGE interrompeu a coleta dessas estatísticas em 2020 e 2021 devido à pandemia); 2022: 1,881; 2023: 1,607.",
+                "GÊNERO – dados de 2023: Meninos: 63,8%; Meninas: 36,2%.",
+            ],
+        },
+        "III": {
+            "texto": [
+                "Sementes",
+                "Se tem muita pressão / Não desenvolve a semente / É a mesma coisa com a gente / Que é pra ser gentil / "
+                "Como flor é pra florir / Mas sem água, Sol e tempo / Que botão vai se abrir? / É muito triste, muito cedo / "
+                "É muito covarde / Cortar infâncias pela metade / Pra ser um adulto, sem tumulto, não existe atalho.",
+            ],
+        },
+        "IV": {
+            "visual": True,
+            "texto": [],
+            "fonte": "Disponível em: www.trt24.jus.br. Acesso em: 11 jul. 2025.",
+            "descricao": "Ilustração sem palavras: uma menina carrega na cabeça uma bacia cheia de pedras; "
+                         "na parede atrás dela, sua sombra aparece brincando com uma bola.",
+        },
+        "V": {
+            "visual": True,
+            "transcrito_da_imagem": True,
+            "texto": [
+                "Relação entre trabalho infantil e pobreza",
+                "Esquema em ciclo, com setas: Pobreza → Trabalho infantil → Evasão escolar ou baixo aproveitamento escolar "
+                "→ Insuficiência ou falta de qualificação profissional → Acesso a trabalhos precarizados ou mal remunerados "
+                "→ Pobreza.",
+            ],
+            "fonte": "Disponível em: www.gov.br/trabalho-e-emprego. Acesso em: 15 maio 2025 (adaptado).",
+        },
+        "VI": {
+            "prefixo": ["Manifesto contra a redução da idade mínima para o trabalho"],
+            "pular": 2,
+        },
+    },
+    "2026_regular": {
+        "3": {
+            "visual": True,
+            "transcrito_da_imagem": True,
+            "texto": [
+                "Porcentagem da população que utilizou exclusivamente o SUS, por UF, em 2024",
+                "Mapa do Brasil com os estados coloridos por faixa (> 90%; 90%-80%; 80%-70%; 70%-60%; < 60%). "
+                "Valores: RR 95%; AC 94%; MA 92%; AP 91%; TO 91%; RO 89%; PA 88%; PB 88%; PI 87%; AL 87%; BA 87%; "
+                "SE 84%; CE 83%; PE 83%; AM 82%; RN 81%; MT 81%; SC 77%; RS 76%; MS 75%; GO 72%; PR 72%; MG 71%; "
+                "DF 65%; ES 65%; RJ 65%; SP 59%.",
+                "84% da população é exclusivamente usuária do SUS. A outra parte é beneficiária de plano de saúde "
+                "e o utiliza ocasionalmente.",
+            ],
+            "descricao": "Os estados do Norte e do Nordeste têm as maiores porcentagens (acima de 80%); "
+                         "os do Sudeste, Sul e Centro-Oeste, as menores, com São Paulo abaixo de 60%. "
+                         "No canto, o logotipo do SUS – Sistema Único de Saúde.",
+        },
+        "4": {
+            "visual": True,
+            "descricao": "Abaixo do texto, infográfico \"5 razões para defender o SUS\": 1. Vacinação; "
+                         "2. Transplantes; 3. Tratamentos; 4. Vigilância sanitária; 5. Vigilância epidemiológica.",
+        },
+        "5": {"visual": True, "descricao": "Abaixo do texto, foto dos pés de um bebê."},
+    },
 }
 
 # Propostas já comparadas, texto a texto, com a imagem da página.
 CONFERIDOS: set[str] = {
     "2016_regular", "2016_reaplicacao", "2017_regular", "2017_reaplicacao",
     "2018_regular", "2018_reaplicacao",
+    "2019_regular", "2019_reaplicacao",
+    "2020_regular", "2020_reaplicacao",
+    "2021_regular", "2021_reaplicacao",
+    "2022_regular", "2022_reaplicacao",
+    "2023_regular", "2023_reaplicacao",
+    "2024_regular", "2024_reaplicacao",
+    "2025_regular", "2025_belem", "2025_reaplicacao", "2026_regular",
 }

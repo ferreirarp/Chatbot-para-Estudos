@@ -31,11 +31,12 @@ import pdfplumber  # noqa: E402
 from comum import RAIZ  # noqa: E402
 from fontes import PROVAS, caminho  # noqa: E402
 from ajustes import AJUSTES, CONFERIDOS  # noqa: E402
-from rascunho import paginas_da_proposta  # noqa: E402
+from rascunho import pagina_das_instrucoes, paginas_da_proposta  # noqa: E402
 
 RASCUNHO = RAIZ / ".cache" / "redacao"
 DESTINO = RAIZ / "data" / "redacao" / "propostas"
 ROMANOS = {"I", "II", "III", "IV", "V", "VI", "VII", "VIII"}
+ARABICOS = {str(n) for n in range(1, 10)}  # 2026 numera "TEXTO 1", "TEXTO 2"...
 DESLOCAMENTO = 2000  # soma à altura das páginas seguintes, para tratar tudo como uma página só
 
 
@@ -46,13 +47,17 @@ def palavras(pdf, paginas):
         pg = pdf.pages[i]
         ws = pg.extract_words(extra_attrs=["size"], keep_blank_chars=False)
         # rodapé "LC - 1º dia | Caderno 1 - AZUL - Página 19": corta da linha dele para baixo
-        rodape = [w["top"] for w in ws if w["text"] == "Página" and w["top"] > pg.height - 90]
+        # (2025+: "20 LINGUAGENS, CÓDIGOS... | 1º DIA | CADERNO 1 | AZUL")
+        rodape = [w["top"] for w in ws if w["text"] in ("Página", "CADERNO") and w["top"] > pg.height - 90]
         corte = min(rodape) - 2 if rodape else pg.height
         for w in ws:
             t = w["text"] = w["text"].replace("(cid:120)(cid:3)", "•")
             if not t:
                 continue
             if re.fullmatch(r"\*[A-Z0-9]+\*", t) or w["top"] >= corte:  # código de barras ou rodapé
+                continue
+            # marca d'água "ENEM2024ENEM2024..." (2024+; às vezes com letras trocadas, "ENEN", "20E4")
+            if re.fullmatch(r"ENE[MN]20\w\w", t) or t.count("ENE") >= 2:
                 continue
             w = dict(w, top=w["top"] + n * DESLOCAMENTO, bottom=w["bottom"] + n * DESLOCAMENTO, largura=pg.width)
             todas.append(w)
@@ -93,10 +98,15 @@ def juntar(ls, esquerda):
 
 def achar(ws, frase):
     """Primeira palavra que começa a frase (ex.: "PROPOSTA DE REDAÇÃO")."""
+    # Ignora maiúsculas/minúsculas no meio da palavra (2025 imprime "REDAÇãO"),
+    # mas exige a 1ª letra maiúscula, para não pegar "proposta de redação" no meio das instruções.
+    def igual(w, palavra):
+        return w["text"].upper() == palavra and w["text"][:1].isupper()
+
     primeira, *resto = frase.split()
     for i, w in enumerate(ws):
-        if w["text"] == primeira and all(
-            i + k + 1 < len(ws) and ws[i + k + 1]["text"] == r for k, r in enumerate(resto)
+        if igual(w, primeira) and all(
+            i + k + 1 < len(ws) and igual(ws[i + k + 1], r) for k, r in enumerate(resto)
         ):
             return w
     return None
@@ -107,81 +117,123 @@ def extrair(pid: str) -> dict:
     with pdfplumber.open(caminho(pid)) as pdf:
         paginas = paginas_da_proposta(pdf)
         ws = palavras(pdf, paginas)
+        p_instr = pagina_das_instrucoes(pdf)
+        ws_instr = ws if p_instr in paginas else palavras(pdf, [p_instr])
     ordem = sorted(ws, key=lambda w: (round(w["top"]), w["x0"]))
     largura = ws[0]["largura"]
 
-    w_instr = achar(ordem, "INSTRUÇÕES PARA A REDAÇÃO")
     w_motiv = achar(ordem, "TEXTOS MOTIVADORES")
     w_prop = achar(ordem, "PROPOSTA DE REDAÇÃO")
     # cabeçalhos "TEXTO I", "TEXTO II"... (a palavra seguinte na mesma linha é o número)
     cab = []
     for i, w in enumerate(ordem[:-1]):
         prox = ordem[i + 1]
-        if w["text"] == "TEXTO" and prox["text"] in ROMANOS and abs(prox["top"] - w["top"]) < 2:
+        if w["text"] == "TEXTO" and (prox["text"] in ROMANOS or prox["text"] in ARABICOS) and abs(prox["top"] - w["top"]) < 2:
             cab.append({"numero": prox["text"], "top": w["top"], "bottom": w["bottom"], "x0": w["x0"]})
     if not cab:  # proposta sem textos numerados (texto único)
-        inicio = (w_motiv or w_instr)["bottom"]
+        inicio = (w_motiv or achar(ordem, "INSTRUÇÕES PARA A REDAÇÃO"))["bottom"]
         cab = [{"numero": "I", "top": inicio, "bottom": inicio, "x0": 0}]
 
-    # Linhas de cabeçalho (textos lado a lado ficam na mesma linha)
-    fileiras: list[list[dict]] = []
-    for c in sorted(cab, key=lambda c: (c["top"], c["x0"])):
-        if fileiras and abs(fileiras[-1][0]["top"] - c["top"]) < 3:
-            fileiras[-1].append(c)
-        else:
-            fileiras.append([c])
-    fim_textos = w_prop["top"] - 1
-    textos = []
-    for k, fila in enumerate(fileiras):
-        y0 = fila[0]["bottom"] + 0.5
-        y1 = fileiras[k + 1][0]["top"] - 0.5 if k + 1 < len(fileiras) else fim_textos
-        cortes = [0] + [(a["x0"] + b["x0"]) / 2 for a, b in zip(fila, fila[1:])] + [largura]
-        # Divisão melhor que o ponto médio: começo da coluna da direita = x do cabeçalho dela
-        if len(fila) > 1:
-            cortes = [0] + [b["x0"] - 5 for b in fila[1:]] + [largura]
-        for j, c in enumerate(fila):
-            bloco = [w for w in ws if y0 <= w["top"] < y1 and cortes[j] <= (w["x0"] + w["x1"]) / 2 < cortes[j + 1]]
-            ls = linhas(bloco)
-            if not ls:
-                textos.append({"numero": c["numero"], "texto": [], "fonte": "", "visual": True, "regiao": None})
-                continue
-            # região do bloco no PDF (para recortar a imagem de gráficos e tirinhas)
-            pag = int(y0 // DESLOCAMENTO)
-            regiao = {"pagina": pag + 1, "x0": round(cortes[j], 1), "x1": round(min(cortes[j + 1], largura), 1),
-                      "top": round(fila[0]["top"] - pag * DESLOCAMENTO - 2, 1),
-                      "bottom": round(y1 - pag * DESLOCAMENTO, 1)}
-            corpo_tam = Counter(t for _, _, t, _ in ls).most_common(1)[0][0]
-            # fonte: linhas finais em letra menor que o corpo
-            n = len(ls)
-            while n > 0 and ls[n - 1][2] < corpo_tam - 0.3:
-                n -= 1
-            corpo, fonte = ls[:n], ls[n:]
-            esquerda = min(x for _, x, _, _ in corpo) if corpo else 0
-            pars = juntar(corpo, esquerda)
-            # gráfico/infográfico/tirinha: muitas linhas curtas ou quase nenhum texto
-            curtas = sum(len(p) < 45 for p in pars)
-            visual = sum(map(len, pars)) < 150 or (len(pars) >= 4 and curtas / len(pars) > 0.6)
-            textos.append({
-                "numero": c["numero"],
-                "texto": pars,
-                "fonte": " ".join(t for *_, t in fonte),
-                "visual": visual,
-                "regiao": regiao,
-            })
+    # 2025+: a proposta vem logo abaixo do título, ANTES dos textos;
+    # até 2024 ela vem depois dos textos.
+    primeiro = min(c["top"] for c in cab)
+    proposta_em_cima = w_prop["top"] < primeiro
+    fim_textos = max(w["bottom"] for w in ws) + 1 if proposta_em_cima else w_prop["top"] - 1
 
-    # Instruções: entre o título e "TEXTOS MOTIVADORES" (ou o 1º texto)
-    lim = (w_motiv or ordem[0])["top"] if w_motiv else min(c["top"] for c in cab)
+    # Cada texto vira um bloco (cabeçalho, faixa vertical y0-y1, faixa horizontal xa-xb)
+    blocos = []
+    direita = [c for c in cab if c["x0"] > largura * 0.4]
+    # Duas colunas com cabeçalhos desencontrados (2025+): um cabeçalho da direita
+    # que não tem par na mesma altura do lado esquerdo.
+    desencontrado = any(all(abs(d["top"] - c["top"]) >= 3 for c in cab if c not in direita) for d in direita)
+    if desencontrado:
+        meio = min(d["x0"] for d in direita) - 5
+        for col, (xa, xb) in enumerate([(0, meio), (meio, largura)]):
+            da_col = sorted([c for c in cab if (c["x0"] > largura * 0.4) == bool(col)], key=lambda c: c["top"])
+            for k, c in enumerate(da_col):
+                y1 = da_col[k + 1]["top"] - 0.5 if k + 1 < len(da_col) else fim_textos
+                blocos.append((c, c["bottom"] + 0.5, y1, xa, xb))
+    else:
+        # Linhas de cabeçalho (textos lado a lado ficam na mesma linha)
+        fileiras: list[list[dict]] = []
+        for c in sorted(cab, key=lambda c: (c["top"], c["x0"])):
+            if fileiras and abs(fileiras[-1][0]["top"] - c["top"]) < 3:
+                fileiras[-1].append(c)
+            else:
+                fileiras.append([c])
+        for k, fila in enumerate(fileiras):
+            y0 = fila[0]["bottom"] + 0.5
+            y1 = fileiras[k + 1][0]["top"] - 0.5 if k + 1 < len(fileiras) else fim_textos
+            cortes = [0] + [(a["x0"] + b["x0"]) / 2 for a, b in zip(fila, fila[1:])] + [largura]
+            # Divisão melhor que o ponto médio: começo da coluna da direita = x do cabeçalho dela
+            if len(fila) > 1:
+                cortes = [0] + [b["x0"] - 5 for b in fila[1:]] + [largura]
+            for j, c in enumerate(fila):
+                blocos.append((c, y0, y1, cortes[j], cortes[j + 1]))
+    # ordem do caderno: I, II, III... (ou 1, 2, 3...)
+    def chave(b):
+        n = b[0]["numero"]
+        return int(n) if n.isdigit() else ["I", "II", "III", "IV", "V", "VI", "VII", "VIII"].index(n)
+    blocos.sort(key=chave)
+
+    textos = []
+    for c, y0, y1, xa, xb in blocos:
+        bloco = [w for w in ws if y0 <= w["top"] < y1 and xa <= (w["x0"] + w["x1"]) / 2 < xb]
+        ls = linhas(bloco)
+        if not ls:
+            textos.append({"numero": c["numero"], "texto": [], "fonte": "", "visual": True, "regiao": None})
+            continue
+        # região do bloco no PDF (para recortar a imagem de gráficos e tirinhas)
+        pag = int(y0 // DESLOCAMENTO)
+        regiao = {"pagina": pag + 1, "x0": round(xa, 1), "x1": round(min(xb, largura), 1),
+                  "top": round(c["top"] - pag * DESLOCAMENTO - 2, 1),
+                  "bottom": round(y1 - pag * DESLOCAMENTO, 1)}
+        corpo_tam = Counter(t for _, _, t, _ in ls).most_common(1)[0][0]
+        # fonte: linhas finais em letra menor que o corpo
+        n = len(ls)
+        while n > 0 and ls[n - 1][2] < corpo_tam - 0.3:
+            n -= 1
+        corpo, fonte = ls[:n], ls[n:]
+        esquerda = min(x for _, x, _, _ in corpo) if corpo else 0
+        pars = juntar(corpo, esquerda)
+        # gráfico/infográfico/tirinha: muitas linhas curtas ou quase nenhum texto
+        curtas = sum(len(p) < 45 for p in pars)
+        visual = sum(map(len, pars)) < 150 or (len(pars) >= 4 and curtas / len(pars) > 0.6)
+        textos.append({
+            "numero": c["numero"],
+            "texto": pars,
+            "fonte": " ".join(t for *_, t in fonte),
+            "visual": visual,
+            "regiao": regiao,
+        })
+
+    # Instruções: entre o título e "TEXTOS MOTIVADORES" (ou o 1º texto); em
+    # 2025+ ficam na página do rascunho, até a 1ª linha numerada do rascunho.
+    ordem_i = sorted(ws_instr, key=lambda w: (round(w["top"]), w["x0"]))
+    w_instr = achar(ordem_i, "INSTRUÇÕES PARA A REDAÇÃO")
+    if ws_instr is ws:
+        lim = w_motiv["top"] if w_motiv else min(c["top"] for c in cab)
+    else:
+        lim = 10 ** 6
     instr: list[str] = []
-    for _, _, _, t in linhas([w for w in ws if w_instr["bottom"] < w["top"] < lim]):
+    for _, _, _, t in linhas([w for w in ws_instr if w_instr["top"] + 2 < w["top"] < lim]):
+        if re.fullmatch(r"\d+( \S)*", t):  # "1", "2"... = linhas numeradas da folha de rascunho
+            break
         # item novo começa com marcador ("•", "1.", "4.1."); senão continua o anterior
         if not instr or re.match(r"(•|\d+(\.\d+)*\.|Receberá)", t):
             instr.append(t)
         else:
             instr[-1] += " " + t
-    # Proposta: do título até o fim
-    prop_ls = linhas([w for w in ws if w["top"] > w_prop["bottom"]])
+
+    # Proposta: do título até o fim (até 2024) ou até o 1º texto (2025+)
+    lim_prop = primeiro if proposta_em_cima else 10 ** 6
+    prop_ls = linhas([w for w in ws if w_prop["top"] + 2 < w["top"] < lim_prop])
     proposta = " ".join(t for *_, t in prop_ls)
     proposta = re.sub(r"(\w)- (\w)", r"\1-\2", proposta)
+    # o parágrafo termina em "ponto de vista."; o que vier depois é rodapé
+    fim = re.search(r"ponto de vista\.", proposta)
+    if fim:
+        proposta = proposta[:fim.end()]
     m = re.search(r"sobre o tema\s*[“\"](.+?)[”\"]", proposta)
     return {
         "id": pid,
@@ -201,7 +253,8 @@ def aplicar_ajustes(d: dict) -> dict:
     d.update(aj.get("_proposta", {}))
     for t in d["textos_motivadores"]:
         a = dict(aj.get(t["numero"], {}))
-        t["texto"] = a.pop("prefixo", []) + t["texto"]
+        # "pular": descarta os N primeiros parágrafos do rascunho (ex.: título quebrado em 2 linhas)
+        t["texto"] = a.pop("prefixo", []) + t["texto"][a.pop("pular", 0):]
         t.update(a)
         t.setdefault("transcrito_da_imagem", False)
     d["conferido"] = d["id"] in CONFERIDOS  # True = já comparado com a imagem da página
