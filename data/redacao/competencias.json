@@ -1,18 +1,44 @@
 {
-  "fonte": {
-    "titulo": "A Redação do Enem 2025 – Cartilha do(a) Participante",
-    "editora": "Inep/MEC, Brasília-DF, publicada on-line em setembro de 2025",
-    "url": "https://download.inep.gov.br/publicacoes/institucionais/avaliacoes_e_exames_da_educacao_basica/a_redacao_no_enem_2025_cartilha_do_participante.pdf",
-    "paginas": "5 (competências e nota) e 24 (tangenciamento)",
-    "observacao": "Texto copiado da cartilha oficial; a reprodução é permitida desde que citada a fonte (página de créditos da cartilha)."
+ "fonte": {
+  "titulo": "A Redação do Enem 2025 – Cartilha do(a) Participante",
+  "editora": "Inep/MEC, Brasília-DF, publicada on-line em setembro de 2025",
+  "url": "https://download.inep.gov.br/publicacoes/institucionais/avaliacoes_e_exames_da_educacao_basica/a_redacao_no_enem_2025_cartilha_do_participante.pdf",
+  "paginas": "5 (competências e nota) e 24 (tangenciamento)",
+  "observacao": "Texto copiado da cartilha oficial; a reprodução é permitida desde que citada a fonte (página de créditos da cartilha)."
+ },
+ "competencias": [
+  {
+   "numero": "I",
+   "descricao": "Demonstrar domínio da modalidade escrita formal da língua portuguesa."
   },
-  "competencias": [
-    {"numero": "I", "descricao": "Demonstrar domínio da modalidade escrita formal da língua portuguesa."},
-    {"numero": "II", "descricao": "Compreender a proposta de redação e aplicar conceitos das várias áreas de conhecimento para desenvolver o tema dentro dos limites estruturais do texto dissertativo-argumentativo em prosa."},
-    {"numero": "III", "descricao": "Selecionar, relacionar, organizar e interpretar informações, fatos, opiniões e argumentos em defesa de um ponto de vista."},
-    {"numero": "IV", "descricao": "Demonstrar conhecimento dos mecanismos linguísticos necessários para a construção da argumentação."},
-    {"numero": "V", "descricao": "Elaborar proposta de intervenção para o problema abordado, respeitando os direitos humanos."}
+  {
+   "numero": "II",
+   "descricao": "Compreender a proposta de redação e aplicar conceitos das várias áreas de conhecimento para desenvolver o tema dentro dos limites estruturais do texto dissertativo-argumentativo em prosa."
+  },
+  {
+   "numero": "III",
+   "descricao": "Selecionar, relacionar, organizar e interpretar informações, fatos, opiniões e argumentos em defesa de um ponto de vista."
+  },
+  {
+   "numero": "IV",
+   "descricao": "Demonstrar conhecimento dos mecanismos linguísticos necessários para a construção da argumentação."
+  },
+  {
+   "numero": "V",
+   "descricao": "Elaborar proposta de intervenção para o problema abordado, respeitando os direitos humanos."
+  }
+ ],
+ "nota": "Cada avaliador(a) atribuirá uma nota entre 0 (zero) e 200 (duzentos) pontos para cada uma das cinco competências. A nota total de cada avaliador(a) corresponderá à soma das notas atribuídas a cada uma das competências [...] a média aritmética das notas totais atribuídas pelos(as) dois(duas) avaliadores(as).",
+ "tangenciamento": "Considera-se tangenciamento ao tema uma abordagem parcial baseada somente no assunto mais amplo a que o tema está vinculado.",
+ "intervencao": {
+  "texto": "Para construir uma proposta muito bem elaborada, você deve não apenas propor uma ação interventiva, mas também apontar o(a) agente social competente para executá-la, de acordo com o âmbito da ação escolhida: individual, familiar, comunitário, social, político, governamental. Além disso, você deve determinar o meio de execução da ação e o seu efeito ou a sua finalidade, bem como incluir algum outro detalhamento.",
+  "elementos": [
+   "ação",
+   "agente",
+   "meio de execução",
+   "efeito ou finalidade",
+   "detalhamento"
   ],
-  "nota": "Cada avaliador(a) atribuirá uma nota entre 0 (zero) e 200 (duzentos) pontos para cada uma das cinco competências. A nota total de cada avaliador(a) corresponderá à soma das notas atribuídas a cada uma das competências [...] a média aritmética das notas totais atribuídas pelos(as) dois(duas) avaliadores(as).",
-  "tangenciamento": "Considera-se tangenciamento ao tema uma abordagem parcial baseada somente no assunto mais amplo a que o tema está vinculado."
+  "pagina": "34 (numeração impressa da cartilha)"
+ }
 }
