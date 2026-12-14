@@ -120,6 +120,54 @@ def extrair_do_zip(ano: int, padrao: str, destino: Path, ctx) -> Path:
     return destino
 
 
+# ------------------------------------------- gabarito tirado do ITENS_PROVA
+# Provas sem gabarito em tabela de texto que `ler_gabarito` leia (2009: 4
+# cadernos lado a lado; 2010: só o caderno "com_gab"; 2011 2ª aplicação: sem
+# gabarito publicado). Nesses anos o CO_POSICAO do ITENS_PROVA já é o número
+# da questão no caderno (1-180) e TP_LINGUA marca inglês (0) e espanhol (1).
+# Códigos CO_PROVA conferidos pela sessão download (docs/status/download.md).
+PROVAS_ITENS = {
+    (2009, "regular"): range(49, 65),
+    (2010, "regular"): range(85, 101),
+    (2010, "reaplicacao"): range(101, 117),
+    (2011, "regular"): range(117, 133),  # tem gabarito em PDF; fica para conferência
+    (2011, "reaplicacao"): (133, 134, 135, 136),  # inferido: o dicionário de 2011 não lista
+}
+
+
+def gabarito_dos_itens(ano: int, aplicacao: str, dia: int, cor: str, ctx=None) -> dict:
+    """Gabarito de um caderno a partir do ITENS_PROVA, no mesmo formato de
+    `comum.ler_gabarito`: {"comum": {n: letra}, "linguas": {n: {"ingles", "espanhol"}}}.
+    Questão anulada ("X") vira "Anulado", como no PDF do gabarito."""
+    if (ano, aplicacao) not in PROVAS_ITENS:
+        sys.exit(f"Sem códigos de prova do ITENS_PROVA para {ano} {aplicacao} (ver PROVAS_ITENS).")
+    csv_itens = extrair_do_zip(ano, rf"ITENS_PROVA_{ano}\.csv$",
+                               CACHE / str(ano) / "microdados" / f"ITENS_PROVA_{ano}.csv", ctx or contexto_ssl())
+    faixa = range(1, 91) if dia == 1 else range(91, 181)
+    comum: dict[int, str] = {}
+    linguas: dict[int, dict[str, str]] = {}
+    provas_usadas: dict[str, set] = {}  # área -> códigos de prova usados
+    with csv_itens.open(encoding="latin-1") as f:
+        for r in csv.DictReader(f, delimiter=";"):
+            n = int(r["CO_POSICAO"])
+            if (int(r["CO_PROVA"]) not in PROVAS_ITENS[(ano, aplicacao)] or n not in faixa
+                    or r["TX_COR"].strip().casefold() != cor.casefold()):
+                continue
+            provas_usadas.setdefault(r["SG_AREA"], set()).add(r["CO_PROVA"])
+            letra = "Anulado" if r["TX_GABARITO"].strip().upper() == "X" else r["TX_GABARITO"].strip()
+            lingua = LINGUA.get((r.get("TP_LINGUA") or "").strip())
+            if lingua:
+                linguas.setdefault(n, {})[lingua] = letra
+            elif n in comum:
+                sys.exit(f"Q{n} aparece em mais de uma prova ({provas_usadas}); cor {cor!r} ambígua.")
+            else:
+                comum[n] = letra
+    # Cada área do dia precisa vir de um único código de prova.
+    if not comum or any(len(c) != 1 for c in provas_usadas.values()):
+        sys.exit(f"ITENS_PROVA {ano} {aplicacao} D{dia} cor {cor!r}: provas encontradas {provas_usadas}")
+    return {"comum": comum, "linguas": linguas}
+
+
 # ------------------------------------------------- escala de notas (θ → nota)
 PONTOS = [-4 + 8 * i / 39 for i in range(40)]  # 40 pontos de quadratura
 PRIORI = [math.exp(-t * t / 2) for t in PONTOS]  # normal padrão

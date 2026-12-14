@@ -35,6 +35,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 from comum import (  # noqa: E402
     BASE_DOWNLOAD, BASE_INEP, CACHE, RAIZ, URLS_ATE_2019, baixar, contexto_ssl, ler_gabarito, normalizar_resposta,
 )
+from importar_microdados import URL_MICRODADOS, gabarito_dos_itens  # noqa: E402
 import fontes_cff  # noqa: E402,F401  (2021: fontes sem tabela de letras; ver o módulo)
 
 logging.getLogger("pdfminer").setLevel(logging.ERROR)
@@ -146,7 +147,8 @@ def urls(ano: int, aplicacao: str, dia: int, caderno: int) -> tuple[str, str]:
     """Endereços reais (prova, gabarito) no site do INEP. Até 2019 vêm da
     tabela URLS_ATE_2019 (outras pastas e outros nomes); depois, do padrão."""
     if (ano, aplicacao, dia, caderno) in URLS_ATE_2019:
-        return tuple(BASE_INEP + c for c in URLS_ATE_2019[(ano, aplicacao, dia, caderno)])
+        # gabarito None = sem gabarito em PDF legível; vem do ITENS_PROVA (microdados)
+        return tuple(BASE_INEP + c if c else None for c in URLS_ATE_2019[(ano, aplicacao, dia, caderno)])
     nome_prova, nome_gab = arquivos(ano, aplicacao, dia, caderno)
     return BASE_DOWNLOAD + nome_prova, BASE_DOWNLOAD + nome_gab
 SIMBOLOS_FORMULA = set("√∑∫∞≤≥≠≈±×÷πΔ∆θλμσΩωαβγ⋅·∙")
@@ -743,7 +745,7 @@ def processar(ano: int, dia: int, caderno: int, aplicacao: str = "regular") -> P
     url_prova, url_gab = urls(ano, aplicacao, dia, caderno)
     # no cache, o arquivo fica com o nome padrão (o resto do pipeline procura por ele)
     prova = baixar(url_prova, CACHE / str(ano) / nome_prova, ctx)
-    gab = ler_gabarito(baixar(url_gab, CACHE / str(ano) / nome_gab, ctx))
+    gab = ler_gabarito(baixar(url_gab, CACHE / str(ano) / nome_gab, ctx)) if url_gab else None
 
     fontes_cff.CORRIGIR_CAIXA = ano <= 2019  # ToUnicode com caixa trocada (2019)
     bruto = pdfplumber.open(str(prova))
@@ -752,6 +754,12 @@ def processar(ano: int, dia: int, caderno: int, aplicacao: str = "regular") -> P
     capa = (pdf.pages[0].extract_text() or "").upper()
     cor = next((c for c in ("AZUL", "AMARELO", "BRANCO", "ROSA", "CINZA", "VERDE", "LARANJA")
                 if c in capa), "?").capitalize()
+    if gab is None:
+        # 2009-2011: gabarito pelo ITENS_PROVA, escolhendo a prova pela cor da capa
+        if cor == "?":
+            sys.exit("Cor do caderno não encontrada na capa; não dá para achar o gabarito nos microdados.")
+        gab = gabarito_dos_itens(ano, aplicacao, dia, cor, ctx)
+        url_gab = URL_MICRODADOS.format(ano=ano)
 
     pasta = SAIDA / str(ano)
     saida, alertas_gerais, vistos = [], [], {}

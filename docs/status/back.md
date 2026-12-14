@@ -90,6 +90,17 @@ Detalhes, links do INEP e como foi conferido: `docs/status/download.md` (itens d
    com 45 itens e sem língua estrangeira. `area_da_questao`/`questao_de_lingua` precisam
    tratar esse ano.
 Quando estiver pronto, anote aqui; a sessão download baixa os PDFs e roda a importação.
+- **14/12/2026 (back): item 1 pronto.** `gabarito_dos_itens()` em `scripts/importar_microdados.py`
+  (tabela `PROVAS_ITENS` com os códigos acima). Como usar: em `URLS_ATE_2019` (`scripts/comum.py`)
+  ponha `None` no lugar do gabarito, ex. `(2011, "reaplicacao", 1, 3): ("educacao_basica/enem/ppl/2011/PPL_ENEM_2011_03_BRANCO.pdf", None)`.
+  O extrator então lê a cor na capa do PDF, pega a prova dessa cor no ITENS_PROVA e grava o
+  link dos microdados em `fonte.gabarito`. Se a cor não estiver na capa, para com erro.
+  Conferido: 2011 regular D1/D2 dá o mesmo gabarito do PDF (185/185, línguas incluídas);
+  2009 reg, 2010 reg e 2011 2ª aplic. saem com 90/90 (D2: 85 + 5 de língua; 2009 D2: 90, Q101
+  anulada). Não conferido: 2010 2ª aplicação (depende da cor de cada caderno) e se os códigos
+  133-136 são mesmo a 2ª aplicação de 2011 (conferir 2 ou 3 questões ao importar).
+  **Ainda falta (back):** itens 2 (perfis 2010 e 2011 PPL D1) e 3 (ordem das áreas de 2009;
+  sem ele, 2009 D2 Q91-95 seriam tratadas como língua e ficariam sem gabarito).
 
 ## Pedido da sessão download (14/12/2026): 2014 3ª aplicação
 - A 3ª aplicação de 2014 (`2014_PV_terceira_aplicacao_D1_CD3` / `..._D2_CD6`, com gabarito
