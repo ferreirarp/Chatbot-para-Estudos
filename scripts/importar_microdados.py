@@ -355,7 +355,8 @@ def posicoes_por_area(itens: list[dict], ano: int = 2017) -> None:
     maior = {}
     for r in itens:
         maior[r["SG_AREA"]] = max(maior.get(r["SG_AREA"], 0), int(r["CO_POSICAO"]))
-    if ano <= 2016 and maior.get("CH") == 90:
+    # (2009 tem CH em 46-90 também, mas já na ordem do caderno: LC vai até 135)
+    if ano <= 2016 and maior.get("CH") == 90 and maior.get("LC", 0) <= 50:
         # Até 2016 o caderno trazia CH (1-45) e CN (46-90) no 1º dia e LC
         # (91-135) e MT no 2º; o ITENS_PROVA usa a ordem de 2017+ (LC 1-45,
         # CH 46-90, CN 91-135). Volta para o número da questão no caderno.

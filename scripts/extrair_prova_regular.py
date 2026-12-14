@@ -162,10 +162,20 @@ AREAS_ATE_2016 = {
     (1, "CH"): range(1, 46), (1, "CN"): range(46, 91),
     (2, "LC"): range(91, 136), (2, "MT"): range(136, 181),
 }
+# 2009: 1º dia com CN (1-45) antes de CH (46-90); 2º dia igual a 2010-2016,
+# mas LC com 45 questões e sem língua estrangeira.
+AREAS_2009 = {
+    (1, "CN"): range(1, 46), (1, "CH"): range(46, 91),
+    (2, "LC"): range(91, 136), (2, "MT"): range(136, 181),
+}
+
+
+def tabela_de_areas(ano: int) -> dict:
+    return AREAS_2009 if ano <= 2009 else AREAS_ATE_2016 if ano <= 2016 else AREAS
 
 
 def area_da_questao(dia: int, numero: int, ano: int = 2017) -> str:
-    for (d, area), faixa in (AREAS_ATE_2016 if ano <= 2016 else AREAS).items():
+    for (d, area), faixa in tabela_de_areas(ano).items():
         if d == dia and numero in faixa:
             return area
     return "?"
@@ -173,6 +183,8 @@ def area_da_questao(dia: int, numero: int, ano: int = 2017) -> str:
 
 def questao_de_lingua(ano: int, dia: int, numero: int) -> bool:
     """As 5 primeiras questões de Linguagens têm versão em inglês e em espanhol."""
+    if ano <= 2009:
+        return False  # 2009: sem língua estrangeira (entrou em 2010)
     if ano <= 2016:
         return dia == 2 and 91 <= numero <= 95
     return dia == 1 and numero <= 5
@@ -825,7 +837,8 @@ def processar(ano: int, dia: int, caderno: int, aplicacao: str = "regular") -> P
     destino = pasta / f"{chave}.json"
     destino.write_text(json.dumps(saida, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 
-    dia_da_lingua = 2 if ano <= 2016 else 1  # até 2016 a língua estrangeira ficava no 2º dia
+    # até 2016 a língua estrangeira ficava no 2º dia; em 2009 não havia
+    dia_da_lingua = None if ano <= 2009 else 2 if ano <= 2016 else 1
     esperado = 95 if dia == dia_da_lingua else 90
     numeros = sorted({q["numero"] for q in saida})
     print(f"{ano} dia {dia} caderno {caderno} ({cor}): {len(saida)} questões "

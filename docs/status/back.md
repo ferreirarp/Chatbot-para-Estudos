@@ -99,8 +99,13 @@ Quando estiver pronto, anote aqui; a sessão download baixa os PDFs e roda a imp
   2009 reg, 2010 reg e 2011 2ª aplic. saem com 90/90 (D2: 85 + 5 de língua; 2009 D2: 90, Q101
   anulada). Não conferido: 2010 2ª aplicação (depende da cor de cada caderno) e se os códigos
   133-136 são mesmo a 2ª aplicação de 2011 (conferir 2 ou 3 questões ao importar).
-  **Ainda falta (back):** itens 2 (perfis 2010 e 2011 PPL D1) e 3 (ordem das áreas de 2009;
-  sem ele, 2009 D2 Q91-95 seriam tratadas como língua e ficariam sem gabarito).
+- **14/12/2026 (back): item 3 pronto.** `extrair_prova_regular.py`: tabela `AREAS_2009` (D1 CN
+  1-45, CH 46-90), `questao_de_lingua` falsa em 2009, contagem esperada de 90 no D2 de 2009.
+  `importar_microdados.posicoes_por_area`: 2009 não é mais confundido com o formato de 2016
+  (só converte se LC vai até 50). Conferido: as 1440 linhas do ITENS_PROVA 2009 caem na área
+  certa pela tabela; posições de 2009-2011 não mudam; 2016 converte como antes.
+  **Ainda falta (back):** item 2 (perfis de página 2010 e 2011 PPL D1). Sem ele, 2009 já pode
+  ser tentado (perfil de página de 2009 não medido: se o extrator reclamar, anote aqui).
 
 ## Pedido da sessão download (14/12/2026): 2014 3ª aplicação
 - A 3ª aplicação de 2014 (`2014_PV_terceira_aplicacao_D1_CD3` / `..._D2_CD6`, com gabarito
