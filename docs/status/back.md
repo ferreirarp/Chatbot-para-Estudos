@@ -47,3 +47,26 @@
      esses cortes fixos e não recalcula a régua, nem para anos novos.
   3) Só então o parágrafo de nível das fichas ("Dados do INEP") é gerado, uma vez.
   (registro em `docs/plano.md`, seção 4).
+
+## Pendências da sessão back (estado em 14/12/2026)
+- **Defeito 6 (rótulo de eixo fora da figura):** só em parte. Uma versão intermediária
+  (absorver linhas miúdas em figuras) resolvia estes casos, mas cortava outras figuras e foi
+  retirada: 2021 reapl D2 Q136, 2019 reapl D2 Q138, 2023 reg D1 Q076, 2017 reg D2 Q119
+  (Lapachol), 2018 reapl D2 Q171. Bom ponto de partida para retomar.
+- **Defeito 7 (alternativa-imagem com título deslocado):** não investigado.
+- **Reconstrução do banco:** `data/banco_questoes.js` ainda não foi regenerado depois das
+  mudanças de 14/12 (código e 73 questões). Pedido às sessões 2/4; o teste local gerou sem erro.
+- **14 questões com conflito** (o dado no repositório já era diferente da extração antiga;
+  a melhoria não foi aplicada, conferir à mão): 2023-reaplicacao-D2-CD7-Q127,
+  2023-regular-D2-CD7-Q110, 2023-regular-D2-CD7-Q145, 2024-reaplicacao-D2-CD7-Q152,
+  2024-reaplicacao-D2-CD7-Q166, 2024-regular-D2-CD7-Q119, 2024-regular-D2-CD7-Q128,
+  2024-regular-D2-CD7-Q131, 2024-regular-D2-CD7-Q132, 2024-regular-D2-CD7-Q148,
+  2025-reaplicacao-D2-CD7-Q121, 2025-regular-D2-CD7-Q130, 2026-regular-D2-CD7-Q104,
+  2026-regular-D2-CD7-Q142.
+- **121 questões editadas à mão** fora da melhoria: `docs/status/questoes-editadas-a-mao.md`.
+- **Página:** `questoes.html` ~linha 1246 ainda tem `!o.blocos` (área front).
+- **Regra 10:** virar erro quando os avisos zerarem (a sessão de fichas avisa aqui).
+- **Nível de dificuldade:** cortes fixos depois de 2014/2011/2010/2009 (decisão acima).
+- **Ferramentas de comparação antes/depois** guardadas em
+  `scripts/ferramentas/comparar_extracao/` (ver `LEIAME.md` lá). Use-as antes de aplicar
+  qualquer nova correção do extrator.
