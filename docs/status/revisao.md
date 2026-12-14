@@ -46,3 +46,11 @@
   Para a sessão 2: reg D1 Q33 fim do enunciado repetido no banco; rea D1 1-inglês texto das
   alternativas B, C, D deslocado; rea D1 Q39 enunciado cita "texto" e o banco só tem imagem.
   Rea D2: Q130 sem nível no "Dados do INEP"; Q137 o gabarito supõe erro fixo de +8% da balança.
+- 14/12/2026: **2022: revisado e publicado** (regra 10 nas 4 provas, 370 fichas; página
+  versão 71). Reg D2: 7 paráfrases de habilidade corrigidas (101, 155, 159, 171, 153, 97, 108
+  citavam o texto de outra H). Para a sessão 2: reg D2 Q157 (anulada) nenhuma alternativa bate
+  com a função; Q143, Q156, Q160 sem resolução publicada (revisar com a figura).
+  Para a sessão 7: as divergências de nível do `checar` subiram (ex.: 2022 reg D2 de 27 para
+  63) depois que o banco foi regenerado com 2015 (commit 6790118) — efeito do nível relativo.
+- 14/12/2026: 2021 regular D1: regra 10 concluída. Relatos: Q13 banco dá Impossível com nota
+  962 (conferir); Q25 e Q38 Descomplica diverge do gabarito oficial (fichas seguem o oficial).
