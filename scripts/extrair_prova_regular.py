@@ -18,6 +18,7 @@ Saída:
 from __future__ import annotations
 
 import argparse
+from collections import Counter
 import json
 import logging
 import re
@@ -70,6 +71,11 @@ PERFIS = {
     # Sem este perfil o caderno cairia no de 2024 (636,6). Só vale até 2014.
     "2014": {"largura": 639.4, "TOPO": 75.7, "BASE": 778.7, "X_ESQ": 59.7, "X_DIR": 579.7,
              "DIVISORIA": (315.2, 325.2), "COM_LINHA_DIVISORIA": True, "ate_ano": 2014},
+    # 2009 (medido em 15/12/2026): A4 (595 x 842), sem cabeçalho no alto e sem
+    # linha entre as colunas; texto de ~43 a ~736, rodapé em 746; corredor vazio
+    # entre as colunas em x = 288-307. Só vale até 2009 (o "2010r" tem a mesma largura).
+    "2009": {"largura": 595.0, "TOPO": 38.0, "BASE": 741.0, "X_ESQ": 30.5, "X_DIR": 562.0,
+             "DIVISORIA": (290.0, 305.0), "COM_LINHA_DIVISORIA": False, "ate_ano": 2009},
     # 2010 (medidos em 15/12/2026): três formatos, só valem até 2010.
     # Regular D1: 608,9 x 821,5; cabeçalho "2010" até 73, texto 76-775, rodapé
     # em 782; linha entre colunas em x = 304,4. Regular D2: 613,9 x 826,5, o
@@ -94,7 +100,10 @@ def configurar_geometria(pdf, ano: int | None = None) -> str:
     """Escolhe o perfil pelo tamanho da página e ajusta as constantes."""
     global TOPO, BASE, X_ESQ, X_DIR, DIVISORIA, COM_LINHA_DIVISORIA, CORREDOR_ADAPTATIVO
     CORREDOR_ADAPTATIVO = bool(ano and ano >= 2025)
-    largura = pdf.pages[min(1, len(pdf.pages) - 1)].width
+    # largura mais comum entre as páginas: capa, redação ou uma página avulsa de
+    # outro tamanho (2009 D2: só a 2ª página tem 566 pt) não enganam a escolha
+    larguras = Counter(round(p.width, 1) for p in pdf.pages)
+    largura = max(larguras, key=lambda w: (larguras[w], w == round(pdf.pages[min(1, len(pdf.pages) - 1)].width, 1)))
     # perfis com "ate_ano" só valem até aquele ano (e têm prioridade nele)
     candidatos = {k: v for k, v in PERFIS.items() if not ano or ano <= v.get("ate_ano", 9999)}
     nome, perfil = min(candidatos.items(),
@@ -781,8 +790,9 @@ def processar(ano: int, dia: int, caderno: int, aplicacao: str = "regular") -> P
     if gab is None:
         # 2009-2011: gabarito pelo ITENS_PROVA, escolhendo a prova pela cor da capa.
         # A cor tem de vir logo depois de "CADERNO n": a capa da 2ª aplicação de
-        # 2010 cita "azul" nas instruções mesmo no caderno amarelo.
-        m = re.search(r"CADERNO\s*\d+\s*[-–:]?\s*(AZUL|AMARELO|BRANCO|ROSA|CINZA|VERDE|LARANJA)",
+        # 2010 cita "azul" nas instruções mesmo no caderno amarelo. O número pode
+        # faltar (2009 D2: "Caderno AZUL").
+        m = re.search(r"CADERNO\s*\d*\s*[-–:]?\s*(AZUL|AMARELO|BRANCO|ROSA|CINZA|VERDE|LARANJA)",
                       " ".join(capa.split()))
         if not m:
             sys.exit("Cor do caderno não encontrada na capa; não dá para achar o gabarito nos microdados.")

@@ -148,3 +148,14 @@ Quando estiver pronto, anote aqui; a sessão download baixa os PDFs e importa.
 - Pedido: (1) perfil "2009" para 595,0 pt; (2) escolher o perfil pela largura mais comum
   das páginas, para uma página fora do padrão não enganar a detecção.
 Quando estiver pronto, anote aqui; a sessão download roda de novo.
+- **15/12/2026 (back): pronto.** (1) Perfil "2009" (A4 595 pt, sem linha entre colunas,
+  corredor em x = 288-307, texto 43-736, rodapé 746; `ate_ano` 2009, tem prioridade sobre o
+  "2010r" de mesma largura). (2) `configurar_geometria` usa a largura mais comum das páginas.
+  Conferido em 74 PDFs (2009-2026, todos os do cache, inclusive 2011-2015 baixados para isso):
+  só os 2 de 2009 mudaram de perfil. (3) Capa do D2 de 2009 diz "Caderno AZUL" sem número:
+  a busca da cor aceita isso.
+  **Teste** (`.cache/enem/teste_saida/`, fora do git): D1 90/90 (CN 1-45, CH 46-90), D2 90/90
+  (LC, MT), gabarito em todas (Q101 anulada), Q4 D1 conferida no conteúdo (B).
+  **Mas 2009 regular ainda NÃO deve ser importado:** 0 alternativas em todas as questões. Mesmo
+  leiaute de 2010 regular: letras A-E são bolinhas desenhadas e a moldura de "Questão n" vira
+  "tabela"/figura. Próxima tarefa da back (resolve 2009 e 2010 regular juntos).
