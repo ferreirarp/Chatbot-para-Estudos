@@ -81,9 +81,11 @@ PERFIS = {
     # em 782; linha entre colunas em x = 304,4. Regular D2: 613,9 x 826,5, o
     # mesmo leiaute deslocado ~2,5 pt (linha em x = 306,9).
     "2010a": {"largura": 608.9, "TOPO": 75.0, "BASE": 779.0, "X_ESQ": 41.0, "X_DIR": 568.0,
-              "DIVISORIA": (299.4, 309.4), "COM_LINHA_DIVISORIA": True, "ate_ano": 2010},
+              "DIVISORIA": (299.4, 309.4), "COM_LINHA_DIVISORIA": True, "ate_ano": 2010,
+              "BOLINHAS": True},
     "2010b": {"largura": 613.9, "TOPO": 78.0, "BASE": 782.0, "X_ESQ": 43.5, "X_DIR": 570.5,
-              "DIVISORIA": (301.9, 311.9), "COM_LINHA_DIVISORIA": True, "ate_ano": 2010},
+              "DIVISORIA": (301.9, 311.9), "COM_LINHA_DIVISORIA": True, "ate_ano": 2010,
+              "BOLINHAS": True},
     # 2ª aplicação 2010: A4 (595 x 842); código "*azul75sab2*" em 50 e "2010"
     # em 72-82, texto 87-783, rodapé em 791; linha em x = 297,4-297,9.
     "2010r": {"largura": 595.0, "TOPO": 84.0, "BASE": 787.0, "X_ESQ": 35.0, "X_DIR": 563.0,
@@ -94,11 +96,12 @@ PERFIS = {
 
 
 CORREDOR_ADAPTATIVO = False  # 2025+: o corredor entre colunas muda de página para página
+BOLINHAS = False  # 2010 regular: letras das alternativas desenhadas e fundo de página (ver Documento)
 
 
 def configurar_geometria(pdf, ano: int | None = None) -> str:
     """Escolhe o perfil pelo tamanho da página e ajusta as constantes."""
-    global TOPO, BASE, X_ESQ, X_DIR, DIVISORIA, COM_LINHA_DIVISORIA, CORREDOR_ADAPTATIVO
+    global TOPO, BASE, X_ESQ, X_DIR, DIVISORIA, COM_LINHA_DIVISORIA, CORREDOR_ADAPTATIVO, BOLINHAS
     CORREDOR_ADAPTATIVO = bool(ano and ano >= 2025)
     # largura mais comum entre as páginas: capa, redação ou uma página avulsa de
     # outro tamanho (2009 D2: só a 2ª página tem 566 pt) não enganam a escolha
@@ -112,6 +115,7 @@ def configurar_geometria(pdf, ano: int | None = None) -> str:
         sys.exit(f"Formato de página desconhecido (largura {largura:.1f}); é preciso medir um perfil novo.")
     TOPO, BASE, X_ESQ, X_DIR = perfil["TOPO"], perfil["BASE"], perfil["X_ESQ"], perfil["X_DIR"]
     DIVISORIA, COM_LINHA_DIVISORIA = perfil["DIVISORIA"], perfil["COM_LINHA_DIVISORIA"]
+    BOLINHAS = perfil.get("BOLINHAS", False)
     if COM_LINHA_DIVISORIA and not any(
             DIVISORIA[0] < l["x0"] < DIVISORIA[1] and abs(l["x1"] - l["x0"]) < 1 and l["bottom"] - l["top"] > 300
             for pg in pdf.pages[1:6] for l in pg.lines):
@@ -129,6 +133,50 @@ class Documento:
         self.pdf = pdf
         self.pages = [p.filter(lambda o: o.get("object_type") != "char"
                                or o.get("size", 10) >= TAMANHO_MIN_CARACTERE) for p in pdf.pages]
+        if BOLINHAS:
+            for pg in self.pages:
+                trocar_bolinhas(pg)
+
+
+# 2010 regular: a letra da alternativa é um disco preto (~7 pt) com a letra
+# vazada em branco, feita de curvas, sem caractere. A letra é reconhecida pelo
+# número de pontos das curvas de dentro do disco (medido nos 2 cadernos azuis:
+# 90 e 95 de cada letra, nenhuma outra bolinha com essas formas).
+LETRA_DA_BOLINHA = {(4, 9): "A", (10, 10, 16): "B", (19,): "C", (12, 12): "D", (13,): "E"}
+
+
+def trocar_bolinhas(pg) -> None:
+    """Troca cada bolinha de alternativa por um caractere da letra, na fonte
+    dos marcadores (o resto do extrator e o estruturador passam a vê-la como
+    nos outros anos), e tira as curvas da bolinha (senão viram figura)."""
+    curvas = pg.objects.get("curve", [])
+    modelo = next((c for c in pg.chars if c.get("size", 0) >= 8), None)
+    if modelo is None:
+        return
+    tirar = set()
+    for d in curvas:
+        w, h = d["x1"] - d["x0"], d["bottom"] - d["top"]
+        if not (6 <= w <= 8.5 and 6 <= h <= 8.5 and d.get("fill")):
+            continue
+        dentro = [c for c in curvas if c is not d and c["x0"] >= d["x0"] - .1 and c["x1"] <= d["x1"] + .1
+                  and c["top"] >= d["top"] - .1 and c["bottom"] <= d["bottom"] + .1]
+        letra = LETRA_DA_BOLINHA.get(tuple(sorted(len(c["pts"]) for c in dentro)))
+        if not letra:
+            continue
+        tirar |= {id(d)} | {id(c) for c in dentro}
+        ch = dict(modelo)  # mesmo formato de um caractere real da página
+        ch.update(text=letra, fontname="Bolinha+BundesbahnPi", x0=d["x0"], x1=d["x1"], width=w,
+                  top=d["top"], bottom=d["bottom"], height=h, doctop=d["doctop"], y0=d["y0"], y1=d["y1"])
+        pg.objects["char"].append(ch)
+    # Fundo da página (curvas do tamanho da folha, algumas saindo dela): não é
+    # figura de nenhuma questão, mas encostava em todas.
+    for c in curvas:
+        if (c["bottom"] - c["top"] >= 0.6 * (BASE - TOPO)
+                and (c["x0"] < 0 or c["x1"] > pg.width or c["x1"] - c["x0"] >= 0.9 * (X_DIR - X_ESQ))):
+            tirar.add(id(c))
+    if tirar:
+        pg.objects["curve"] = [c for c in curvas if id(c) not in tirar]
+        pg.objects["char"].sort(key=lambda c: (c["doctop"], c["x0"]))
 
 AREAS = {
     (1, "LC"): range(1, 46), (1, "CH"): range(46, 91),
@@ -175,6 +223,13 @@ def urls(ano: int, aplicacao: str, dia: int, caderno: int) -> tuple[str, str]:
 SIMBOLOS_FORMULA = set("√∑∫∞≤≥≠≈±×÷πΔ∆θλμσΩωαβγ⋅·∙")
 FONTES_FORMULA = ("symbol", "math", "cambria", "euclid", "mt extra", "mtextra")
 FONTE_ALTERNATIVA = "bundesbahnpi"   # fonte dos marcadores (A)...(E)
+# Fontes que só desenham a letra da alternativa: BundesbahnPi (anos recentes) e
+# Circled-Letters (2009: letra dentro de um círculo).
+FONTES_ALTERNATIVA = (FONTE_ALTERNATIVA, "circled-letters")
+
+
+def fonte_de_alternativa(nome: str) -> bool:
+    return any(f in nome.lower() for f in FONTES_ALTERNATIVA)
 
 
 # Até 2016 a ordem dos dias era outra: 1º dia CH (1-45) e CN (46-90);
@@ -566,9 +621,29 @@ def faixa_de_titulo(o, chars) -> bool:
     return bool(re.search(r"Questões\s*de\s*\d+|Textopara|QUESTÃO", dentro.replace(" ", ""), re.I))
 
 
+def faixas_de_cabecalho(pdf, q: dict) -> list[tuple]:
+    """Faixas de altura onde ficam os cabeçalhos "QUESTÃO N" (decoração).
+    (página, topo, base) para o cabeçalho da própria questão; (página, topo,
+    base, x0, x1) para os das outras questões nas mesmas páginas, que só valem
+    na coluna deles. Em 2009 a caixa do "Questão n" começa 2,5-3,6 pt acima do
+    texto e a borda de cima cai no fim da questão anterior."""
+    faixas = [(ip, h["top"] - 3, h["bottom"] + 8) for ip, h in q["cabecalhos"]]
+    meia = (X_DIR - X_ESQ) / 2
+    for ip in sorted({ip for ip, _ in q["pedacos"]}):
+        faixas += [(ip, h["top"] - 5, h["bottom"] + 8, h["x0"] - 5, h["x0"] + meia)
+                   for h in cabecalhos(pdf.pages[ip]) if h["numero"] != q["numero"]]
+    return faixas
+
+
+def na_faixa(f, ip: int, o, base_folga: float = 2) -> bool:
+    """O objeto o (da página ip) está inteiro dentro da faixa de cabeçalho f."""
+    return (f[0] == ip and f[1] <= o["top"] and o["bottom"] <= f[2] + base_folga
+            and (len(f) == 3 or f[3] <= (o["x0"] + o["x1"]) / 2 <= f[4]))
+
+
 def elementos_visuais(pdf, q: dict) -> list[str]:
     tipos: set[str] = set()
-    faixas_cab = [(ip, h["top"] - 3, h["bottom"] + 8) for ip, h in q["cabecalhos"]]
+    faixas_cab = faixas_de_cabecalho(pdf, q)
     for ip, r in q["pedacos"]:
         pg = pdf.pages[ip]
         if any(_fracao_dentro(im, r) >= 0.3 for im in pg.images):
@@ -578,7 +653,9 @@ def elementos_visuais(pdf, q: dict) -> list[str]:
 
         def decorativo(o):
             vertical_divisoria = DIVISORIA[0] < o["x0"] < DIVISORIA[1] and o["x1"] - o["x0"] < 1
-            no_cabecalho = any(i == ip and a <= o["top"] <= z for i, a, z in faixas_cab)
+            # própria: só o topo na faixa (como antes); outras: objeto inteiro na coluna
+            no_cabecalho = any(f[0] == ip and f[1] <= o["top"] <= f[2] if len(f) == 3 else na_faixa(f, ip, o)
+                               for f in faixas_cab)
             # Traço que encerra a questão: horizontal, longo, sem texto abaixo.
             horizontal_longo = (o["bottom"] - o["top"] < 1.5
                                 and o["x1"] - o["x0"] >= 0.7 * (r[2] - r[0]))
@@ -600,7 +677,7 @@ def elementos_visuais(pdf, q: dict) -> list[str]:
                 tipos.add("figura/gráfico")
 
         chars = [c for c in pg.chars if _intersecta(c, r)
-                 and FONTE_ALTERNATIVA not in c["fontname"].lower()]
+                 and not fonte_de_alternativa(c["fontname"])]
         if not chars:
             continue
         if any(c["text"] in SIMBOLOS_FORMULA for c in chars) or any(
@@ -693,7 +770,7 @@ def texto_da_questao(pdf, q: dict) -> tuple[str, dict[str, str]]:
         for ln in pdf.pages[ip].crop(r).extract_text_lines(return_chars=True, strip=True):
             chars = [c for c in ln["chars"] if c["text"].strip()]
             n = 0
-            while n < len(chars) and FONTE_ALTERNATIVA in chars[n]["fontname"].lower():
+            while n < len(chars) and fonte_de_alternativa(chars[n]["fontname"]):
                 n += 1
             letra = chars[0]["text"].upper() if n and chars[0]["text"].upper() in "ABCDE" else None
             texto = ln["text"]

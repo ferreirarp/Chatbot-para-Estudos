@@ -159,3 +159,13 @@ Quando estiver pronto, anote aqui; a sessão download roda de novo.
   **Mas 2009 regular ainda NÃO deve ser importado:** 0 alternativas em todas as questões. Mesmo
   leiaute de 2010 regular: letras A-E são bolinhas desenhadas e a moldura de "Questão n" vira
   "tabela"/figura. Próxima tarefa da back (resolve 2009 e 2010 regular juntos).
+
+## 15/12/2026 (back): alternativas de 2009 e 2010 regular — EM ANDAMENTO
+- 2009: letras A-E em fonte "Circled-Letters" (agora reconhecida por `fonte_de_alternativa()`).
+- 2010 regular: letras desenhadas (bolinha) viram caractere pela forma da letra (`trocar_bolinhas`,
+  só nos perfis 2010a/2010b); fundo de página tamanho folha removido nesses perfis.
+- Moldura do "Questão n" de 2009: faixas dos cabeçalhos das outras questões contam como decoração
+  (`faixas_de_cabecalho()`, usada pelo extrator e pelo estruturador).
+- Teste: 2009 e 2010 regular com 5 alternativas em quase todas (2009 D1 Q42, Q45, Q73 ainda não).
+- **Comparação antes/depois nos 62 cadernos já importados (2011-2026) ainda rodando.** Até ela
+  terminar, não reextrair provas antigas com estes scripts.

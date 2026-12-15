@@ -55,7 +55,7 @@ def _decorativo(o, r, chars_pedaco, faixas_cab, ip) -> bool:
     vertical_divisoria = ex.DIVISORIA[0] < o["x0"] < ex.DIVISORIA[1] and o["x1"] - o["x0"] < 1
     # decoração do cabeçalho: objeto inteiro dentro da faixa do "QUESTÃO N"
     # (um quadro que só começa logo abaixo dela não é decoração)
-    no_cabecalho = any(i == ip and a <= o["top"] and o["bottom"] <= z + 2 for i, a, z in faixas_cab)
+    no_cabecalho = any(ex.na_faixa(f, ip, o) for f in faixas_cab)
     horizontal_longo = o["bottom"] - o["top"] < 1.5 and o["x1"] - o["x0"] >= 0.7 * (r[2] - r[0])
     fecho = horizontal_longo and not any(c["top"] > o["bottom"] for c in chars_pedaco)
     fora = (not ex.X_ESQ <= (o["x0"] + o["x1"]) / 2 <= ex.X_DIR
@@ -310,7 +310,7 @@ def _linhas(pg, r):
 def _texto_linha(ln) -> tuple[str, bool]:
     """Texto da linha com índices/expoentes em Unicode. Retorna (texto, complexa)."""
     chars = ln["chars"]
-    normais = [c for c in chars if FONTE_ALT not in c["fontname"].lower()]
+    normais = [c for c in chars if not ex.fonte_de_alternativa(c["fontname"])]
     if not normais:
         return ex.fontes_cff.desfaz_ligaduras(ln["texto"]), False
     # tamanho "normal" da linha: o maior presente (numa linha como ²₁D os
@@ -334,7 +334,7 @@ def _texto_linha(ln) -> tuple[str, bool]:
         return min(ESPACO * corpo, max(0.06 * corpo, base_letras + 0.11 * corpo))
     # pilha de índice e expoente na mesma posição (²₁D): o expoente vem primeiro
     def tipo(c):
-        if c["size"] >= tam * 0.85 or FONTE_ALT in c["fontname"].lower():
+        if c["size"] >= tam * 0.85 or ex.fonte_de_alternativa(c["fontname"]):
             return "n"
         return "sup" if c["bottom"] < base - 1.0 else "sub" if c["bottom"] > base + 0.6 else "n"
     ordem, i = [], 0
@@ -363,7 +363,7 @@ def _texto_linha(ln) -> tuple[str, bool]:
             complexa = True
         if anterior is not None and c["x0"] - anterior["x1"] > limiar_espaco(anterior, c):
             partes.append(" ")
-        if c["size"] < tam * 0.85 and t.strip() and t not in ",.;:" and FONTE_ALT not in c["fontname"].lower():
+        if c["size"] < tam * 0.85 and t.strip() and t not in ",.;:" and not ex.fonte_de_alternativa(c["fontname"]):
             if c["bottom"] < base - 1.0:
                 conv = t.translate(SOBRESCRITO)
             elif c["bottom"] > base + 0.6:
@@ -402,7 +402,7 @@ def _marcadores(pg, r) -> list[dict]:
     em 2023 a letra vem duplicada, fica só uma)."""
     ms = []
     for c in sorted(pg.chars, key=lambda c: (round(c["top"]), c["x0"])):
-        if FONTE_ALT in c["fontname"].lower() and c["text"].upper() in "ABCDE" and c["text"].strip() \
+        if ex.fonte_de_alternativa(c["fontname"]) and c["text"].upper() in "ABCDE" and c["text"].strip() \
                 and r[0] <= (c["x0"] + c["x1"]) / 2 <= r[2] and r[1] <= (c["top"] + c["bottom"]) / 2 <= r[3]:
             if ms and ms[-1]["letra"] == c["text"].upper() and abs(ms[-1]["top"] - c["top"]) < 3 \
                     and c["x0"] - ms[-1]["x1"] < 3:
@@ -418,7 +418,7 @@ def _conteudo(pg, ip, caixa, faixas_cab, revisar):
     r = caixa
     chars_reg = [c for c in pg.chars if ex._intersecta(c, r) and c["text"].strip()]
     linhas = [ln for ln in _linhas(pg, r)
-              if not all(FONTE_ALT in c["fontname"].lower() for c in ln["chars"])]
+              if not all(ex.fonte_de_alternativa(c["fontname"]) for c in ln["chars"])]
     objetos = [_caixa(im, r) for im in pg.images if ex._fracao_dentro(im, r) >= 0.3]
     centro_dentro = lambda o: r[0] <= (o["x0"] + o["x1"]) / 2 <= r[2] and r[1] <= (o["top"] + o["bottom"]) / 2 <= r[3]
     vetores = [o for o in pg.lines + pg.rects + pg.curves
@@ -695,7 +695,7 @@ def _fronteira(pg, a, b, x0, x1):
     # caso de 2021, com linhas tão juntas que a última linha de a encosta no
     # topo da letra de b. Aí a base da caixa das letras de cima é descontada
     # (é folga de descendente) e, se preciso, mede-se até o texto de b.
-    texto_ab = [o for o in letras if FONTE_ALT not in o["fontname"].lower()]
+    texto_ab = [o for o in letras if not ex.fonte_de_alternativa(o["fontname"])]
     med = statistics.median(o["size"] for o in texto_ab) if texto_ab else 0
     simples = not desenho and texto_ab and all(0.9 * med <= o["size"] <= 1.1 * med for o in texto_ab) \
         and not any(re.search(r"symbol|math", o["fontname"], re.I) for o in texto_ab)
@@ -739,7 +739,7 @@ def _fronteira(pg, a, b, x0, x1):
         mudou = max(c[3] - c[1] for c in cruzam) >= 25
         while mudou:
             mudou = False
-            colados = [o for o in letras if FONTE_ALT not in o["fontname"].lower()
+            colados = [o for o in letras if not ex.fonte_de_alternativa(o["fontname"])
                        and o["top"] < limite <= o["bottom"] + 3 and o["top"] > a["top"] + 1]
             if colados and (len(colados) <= 3 or all(corpo and o["size"] < 0.85 * corpo for o in colados)):
                 limite, mudou = min(o["top"] for o in colados), True
@@ -766,7 +766,7 @@ def _fronteira(pg, a, b, x0, x1):
     # de b (a letra é mais alta que o texto). Se não sobrou espaço vazio logo
     # acima de b, mede até o topo do TEXTO de b, não da letra.
     if simples and (not vazias or vazias[-1][1] < b["top"] - 3):
-        texto_b = [c for c in pg.chars if c["text"].strip() and FONTE_ALT not in c["fontname"].lower()
+        texto_b = [c for c in pg.chars if c["text"].strip() and not ex.fonte_de_alternativa(c["fontname"])
                    and b.get("x1", b["top"]) <= c["x0"] <= b.get("x1", 0) + 20 and abs(c["top"] - b["top"]) < 4] \
             if pg is not None and "x1" in b else []
         inicio = vazias[-1][1] if vazias else a["top"]
@@ -829,7 +829,7 @@ def _faixa_maior(ocup, y_ini, y_fim, solidos, letras=(), corpo=None):
     # texto em tamanho normal entre a faixa e a letra (fórmula com raiz,
     # linha de texto): a regra é só para desenho e rótulo pequeno
     if corpo and any(maior[1] - 0.5 <= o["top"] < y_fim and o["size"] >= 0.85 * corpo
-                     and FONTE_ALT not in o["fontname"].lower() for o in letras):
+                     and not ex.fonte_de_alternativa(o["fontname"]) for o in letras):
         return None
     return (maior[0] + maior[1]) / 2
 
@@ -917,7 +917,7 @@ def _conferir(pdf, q, faixas_cab, cortes, blocos, alternativas):
             vistos = []
             for c in pdf.pages[ip].chars:
                 t = _texto_char(c)
-                if not t.strip() or FONTE_ALT in c["fontname"].lower() or "(cid:" in t:
+                if not t.strip() or ex.fonte_de_alternativa(c["fontname"]) or "(cid:" in t:
                     continue
                 cx, cy = (c["x0"] + c["x1"]) / 2, (c["top"] + c["bottom"]) / 2
                 if not (r[0] <= cx <= r[2] and r[1] <= cy <= r[3]):
@@ -958,7 +958,7 @@ def _alternativas_raster(pdf, pedacos) -> dict:
         esq = min(r[0] for j, r in pedacos if j == ip)
         dir_ = max(r[2] for j, r in pedacos if j == ip)
         for c in pg.chars:
-            if FONTE_ALT not in c["fontname"].lower() or c["text"] not in "ABCDE" or c["text"] in achadas:
+            if not ex.fonte_de_alternativa(c["fontname"]) or c["text"] not in "ABCDE" or c["text"] in achadas:
                 continue
             if not topo <= c["top"] <= base or not esq - 2 <= c["x0"] <= dir_:
                 continue
@@ -971,7 +971,7 @@ def _alternativas_raster(pdf, pedacos) -> dict:
 
 
 def estruturar(pdf, q: dict, pasta_img: Path, prefixo: str) -> dict:
-    faixas_cab = [(ip, h["top"] - 3, h["bottom"] + 8) for ip, h in q["cabecalhos"]]
+    faixas_cab = ex.faixas_de_cabecalho(pdf, q)  # inclui as das outras questões (2009)
     revisar: set[str] = set()
     blocos, alternativas, alt_img = [], {}, {}
     n_fig = [0]
