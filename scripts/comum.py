@@ -27,6 +27,10 @@ RESPOSTA = r"(?:[A-E]|(?i:anulad[ao]))"  # 2021: "anulada" e "ANULADO"
 # (ano, aplicação, dia, caderno) -> (prova, gabarito), relativos a BASE_INEP.
 BASE_INEP = "https://download.inep.gov.br/"
 URLS_ATE_2019 = {
+    # 2009: página do INEP lida em 14/12/2026. O gabarito em PDF traz os 4 cadernos
+    # lado a lado (ler_gabarito não separa); None = gabarito vem do ITENS_PROVA.
+    (2009, "regular", 1, 1): ("educacao_basica/enem/provas/2009/dia1_caderno1_azul.pdf", None),
+    (2009, "regular", 2, 7): ("educacao_basica/enem/provas/2009/dia2_caderno7_azul.pdf", None),
     # 2010: sem gabarito em tabela de texto; None = gabarito pelo ITENS_PROVA
     # dos microdados (importar_microdados.gabarito_dos_itens). Links da sessão download.
     (2010, "regular", 1, 1): ("educacao_basica/enem/provas/2010/dia1_caderno1_azul.pdf", None),
