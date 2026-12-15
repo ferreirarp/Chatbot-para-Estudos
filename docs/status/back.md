@@ -121,3 +121,16 @@ Quando estiver pronto, anote aqui; a sessão download baixa os PDFs e roda a imp
   além das 16 regulares 195-210); qual deles é a 3ª aplicação não foi conferido (a associação por
   conteúdo do importador deve resolver).
 Quando estiver pronto, anote aqui; a sessão download baixa os PDFs e importa.
+
+## Pedido da sessão download (15/12/2026): perfil de página de 2009
+- 2009 regular tentado com os links novos em `URLS_ATE_2019` (gabarito `None`).
+  D1 CD1: parou com "Formato de página desconhecido (largura 595.0)".
+- D2 CD7 **não parou, mas saiu errado** (46/90 questões, todas sem alternativas): a
+  detecção usa a largura da 2ª página (`pdf.pages[1]`, linha ~85 de
+  `extrair_prova_regular.py`), e no D2 de 2009 só essa página tem 566,0 x 765,0 pt, então
+  caiu no perfil "2023". Saída apagada (não foi para o git).
+- Medidas: D1 = 30 páginas 595,0 x 842,0 (A4) + 2 de 765,4 x 1048,8; D2 = 29 de 595,0 x 842,0
+  + 2 de 765,4 x 1048,8 + 1 de 566,0 x 765,0.
+- Pedido: (1) perfil "2009" para 595,0 pt; (2) escolher o perfil pela largura mais comum
+  das páginas, para uma página fora do padrão não enganar a detecção.
+Quando estiver pronto, anote aqui; a sessão download roda de novo.
