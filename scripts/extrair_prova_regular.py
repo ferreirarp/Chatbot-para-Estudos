@@ -70,6 +70,18 @@ PERFIS = {
     # Sem este perfil o caderno cairia no de 2024 (636,6). Só vale até 2014.
     "2014": {"largura": 639.4, "TOPO": 75.7, "BASE": 778.7, "X_ESQ": 59.7, "X_DIR": 579.7,
              "DIVISORIA": (315.2, 325.2), "COM_LINHA_DIVISORIA": True, "ate_ano": 2014},
+    # 2010 (medidos em 15/12/2026): três formatos, só valem até 2010.
+    # Regular D1: 608,9 x 821,5; cabeçalho "2010" até 73, texto 76-775, rodapé
+    # em 782; linha entre colunas em x = 304,4. Regular D2: 613,9 x 826,5, o
+    # mesmo leiaute deslocado ~2,5 pt (linha em x = 306,9).
+    "2010a": {"largura": 608.9, "TOPO": 75.0, "BASE": 779.0, "X_ESQ": 41.0, "X_DIR": 568.0,
+              "DIVISORIA": (299.4, 309.4), "COM_LINHA_DIVISORIA": True, "ate_ano": 2010},
+    "2010b": {"largura": 613.9, "TOPO": 78.0, "BASE": 782.0, "X_ESQ": 43.5, "X_DIR": 570.5,
+              "DIVISORIA": (301.9, 311.9), "COM_LINHA_DIVISORIA": True, "ate_ano": 2010},
+    # 2ª aplicação 2010: A4 (595 x 842); código "*azul75sab2*" em 50 e "2010"
+    # em 72-82, texto 87-783, rodapé em 791; linha em x = 297,4-297,9.
+    "2010r": {"largura": 595.0, "TOPO": 84.0, "BASE": 787.0, "X_ESQ": 35.0, "X_DIR": 563.0,
+              "DIVISORIA": (292.7, 302.7), "COM_LINHA_DIVISORIA": True, "ate_ano": 2010},
     "2024": {"largura": 636.6, "TOPO": 95.0, "BASE": 780.0, "X_ESQ": 50.0, "X_DIR": 578.0,
              "DIVISORIA": (311.5, 324.5), "COM_LINHA_DIVISORIA": False},
 }
@@ -767,9 +779,14 @@ def processar(ano: int, dia: int, caderno: int, aplicacao: str = "regular") -> P
     cor = next((c for c in ("AZUL", "AMARELO", "BRANCO", "ROSA", "CINZA", "VERDE", "LARANJA")
                 if c in capa), "?").capitalize()
     if gab is None:
-        # 2009-2011: gabarito pelo ITENS_PROVA, escolhendo a prova pela cor da capa
-        if cor == "?":
+        # 2009-2011: gabarito pelo ITENS_PROVA, escolhendo a prova pela cor da capa.
+        # A cor tem de vir logo depois de "CADERNO n": a capa da 2ª aplicação de
+        # 2010 cita "azul" nas instruções mesmo no caderno amarelo.
+        m = re.search(r"CADERNO\s*\d+\s*[-–:]?\s*(AZUL|AMARELO|BRANCO|ROSA|CINZA|VERDE|LARANJA)",
+                      " ".join(capa.split()))
+        if not m:
             sys.exit("Cor do caderno não encontrada na capa; não dá para achar o gabarito nos microdados.")
+        cor = m.group(1).capitalize()
         gab = gabarito_dos_itens(ano, aplicacao, dia, cor, ctx)
         url_gab = URL_MICRODADOS.format(ano=ano)
 

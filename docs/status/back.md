@@ -104,8 +104,22 @@ Quando estiver pronto, anote aqui; a sessão download baixa os PDFs e roda a imp
   `importar_microdados.posicoes_por_area`: 2009 não é mais confundido com o formato de 2016
   (só converte se LC vai até 50). Conferido: as 1440 linhas do ITENS_PROVA 2009 caem na área
   certa pela tabela; posições de 2009-2011 não mudam; 2016 converte como antes.
-  **Ainda falta (back):** item 2 (perfis de página 2010 e 2011 PPL D1). Sem ele, 2009 já pode
-  ser tentado (perfil de página de 2009 não medido: se o extrator reclamar, anote aqui).
+  2009 já pode ser tentado (perfil de página de 2009 não medido: se o extrator reclamar, anote aqui).
+- **15/12/2026 (back): perfis de página de 2010 prontos** (item 2, parte de 2010; falta 2011 PPL D1).
+  `PERFIS` em `extrair_prova_regular.py`: "2010a" (regular D1, 608,9 pt), "2010b" (regular D2,
+  613,9 pt), "2010r" (2ª aplicação, A4 595 pt); todos com `ate_ano` 2010, então nenhum ano já
+  importado muda. Links de 2010 (azul) em `URLS_ATE_2019` com gabarito `None` (microdados).
+  **Cor do caderno:** com gabarito pelos microdados, a cor agora vem de "CADERNO n COR" na capa
+  (a capa da 2ª aplicação de 2010 cita "azul" nas instruções; a busca antiga daria azul para o
+  caderno amarelo e o gabarito errado). Outros anos: nada muda (a cor só aparece no log).
+  **Teste** (extração gravada em `.cache/enem/teste_saida/`, fora do git):
+  - todas as questões achadas: regular D1 90/90, D2 95/95; 2ª aplicação D1 90/90, D2 96 (1 a mais);
+  - 2ª aplicação: 89/90 e 86/95 com as 5 alternativas; gabarito conferido no conteúdo (Q1, Q9, Q46 D1);
+    defeitos: D1 Q58 vazia; D2 "Q9" falsa (não existe no 2º dia), Q109 e Q111 vazias, 10 com 0-2 alternativas.
+  - **regular: 0 alternativas em todas as 185.** As letras A-E são bolinhas desenhadas (vetor 7x7),
+    não texto; e a faixa cinza de "Questão n" conta como figura em todas. Precisa de código novo
+    no extrator (próxima tarefa da back). **Não importar 2010 regular antes disso.**
+  - Caderno 4 (rosa) da 2ª aplicação tem 568,4 pt e cairia no perfil 2023; não usado (só azul).
 
 ## Pedido da sessão download (14/12/2026): 2014 3ª aplicação
 - A 3ª aplicação de 2014 (`2014_PV_terceira_aplicacao_D1_CD3` / `..._D2_CD6`, com gabarito
