@@ -160,12 +160,28 @@ Quando estiver pronto, anote aqui; a sessão download roda de novo.
   leiaute de 2010 regular: letras A-E são bolinhas desenhadas e a moldura de "Questão n" vira
   "tabela"/figura. Próxima tarefa da back (resolve 2009 e 2010 regular juntos).
 
-## 15/12/2026 (back): alternativas de 2009 e 2010 regular — EM ANDAMENTO
-- 2009: letras A-E em fonte "Circled-Letters" (agora reconhecida por `fonte_de_alternativa()`).
-- 2010 regular: letras desenhadas (bolinha) viram caractere pela forma da letra (`trocar_bolinhas`,
-  só nos perfis 2010a/2010b); fundo de página tamanho folha removido nesses perfis.
-- Moldura do "Questão n" de 2009: faixas dos cabeçalhos das outras questões contam como decoração
-  (`faixas_de_cabecalho()`, usada pelo extrator e pelo estruturador).
-- Teste: 2009 e 2010 regular com 5 alternativas em quase todas (2009 D1 Q42, Q45, Q73 ainda não).
-- **Comparação antes/depois nos 62 cadernos já importados (2011-2026) ainda rodando.** Até ela
-  terminar, não reextrair provas antigas com estes scripts.
+## 15/12/2026 (back): alternativas de 2009 e 2010 regular — PRONTO
+- 2009: letras A-E em fonte "Circled-Letters", agora reconhecida (`fonte_de_alternativa()` em
+  `extrair_prova_regular.py`, usada também pelo estruturador).
+- 2010 regular: letra da alternativa desenhada (disco preto com a letra vazada). `trocar_bolinhas`
+  reconhece a letra pela forma das curvas brancas (90/95 de cada letra nos 2 cadernos) e põe um
+  caractere no lugar; também tira o fundo de página tamanho folha. Só nos perfis 2010a/2010b
+  (`BOLINHAS`).
+- Moldura do "Questão n" de 2009: a borda da caixa do cabeçalho seguinte caía no fim da questão
+  anterior e virava "fórmula"/"tabela". `faixas_de_cabecalho()` (extrator e estruturador) conta
+  também os cabeçalhos das outras questões da página, só na coluna deles.
+- **Teste** (extrator + estruturador em `.cache/enem/teste_saida/`, fora do git):
+  | caderno | 5 alternativas | revisar | só texto |
+  | 2009 D1 | 87/90 | 16 | 29 |
+  | 2009 D2 | 90/90 | 9 | 31 |
+  | 2010 D1 | 90/90 | 16 | 46 |
+  | 2010 D2 | 95/95 | 19 | 28 |
+- **Comparação antes/depois:** 62 cadernos já importados (2011-2026), 5735 questões: **0 mudaram**
+  (texto, alternativas, blocos, imagens por hash, elementos visuais, gabarito, área).
+- **Para a sessão download:** 2009 regular e 2010 regular (e a 2ª aplicação de 2010) podem ser
+  importados. 2010 2ª aplicação ainda tem defeitos pontuais (ver acima: D1 Q58 vazia; D2 "Q9"
+  falsa, Q109 e Q111 vazias).
+- **Para a sessão de correção (edição pontual):** 2009 D1 Q42, Q45 e Q73 saem sem alternativas
+  completas: páginas 16 e 25 têm um elemento que cruza as duas colunas e o corte em colunas
+  falha. 3 questões em 2 páginas: corrigir em `edicoes.json`.
+- Ainda falta na back: perfil da 2011 2ª aplicação D1 (623,1 pt) e 2014 3ª aplicação.
