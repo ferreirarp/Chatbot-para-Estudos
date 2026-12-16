@@ -421,8 +421,9 @@ def _conteudo(pg, ip, caixa, faixas_cab, revisar):
               if not all(ex.fonte_de_alternativa(c["fontname"]) for c in ln["chars"])]
     objetos = [_caixa(im, r) for im in pg.images if ex._fracao_dentro(im, r) >= 0.3]
     centro_dentro = lambda o: r[0] <= (o["x0"] + o["x1"]) / 2 <= r[2] and r[1] <= (o["top"] + o["bottom"]) / 2 <= r[3]
+    sep = ex.separadores(pg)  # traços do separador de fim de questão (2013-2014)
     vetores = [o for o in pg.lines + pg.rects + pg.curves
-               if centro_dentro(o) and not _decorativo(o, r, chars_reg, faixas_cab, ip)]
+               if centro_dentro(o) and not _decorativo(o, r, chars_reg, faixas_cab, ip) and id(o) not in sep]
     # seta de vetor: traço curto (e a ponta) logo acima de uma letra -> f⃗
     setas = set()
     for o in vetores:
@@ -930,6 +931,9 @@ def _conferir(pdf, q, faixas_cab, cortes, blocos, alternativas):
                 if any(v[0] == t and abs(v[1] - c["x0"]) < 1 and abs(v[2] - c["top"]) < 1 for v in vistos[-6:]):
                     continue  # glifo repetido no mesmo lugar
                 vistos.append((t, c["x0"], c["top"]))
+                # ligadura do PDF ("ﬁ") conta como as letras separadas, como no texto
+                # da questão (desfaz_ligaduras); antes dava "faltam: ﬁ; sobram: fi"
+                t = t.translate(LIGADURAS)
                 cont.update(ch for ch in t.translate(NORMALIZA).translate(SEM_CIRCUNFLEXO) if ch.isalnum())
         return cont
     saida = " ".join([b["texto"] for b in blocos if b["tipo"] == "texto"] + list(alternativas.values()))
@@ -940,6 +944,7 @@ def _conferir(pdf, q, faixas_cab, cortes, blocos, alternativas):
 
 
 SEM_CIRCUNFLEXO = str.maketrans("ÂÊÎÔÛâêîôû", "AEIOUaeiou")
+LIGADURAS = str.maketrans({"ﬀ": "ff", "ﬁ": "fi", "ﬂ": "fl", "ﬃ": "ffi", "ﬄ": "ffl"})
 
 
 def _alternativas_raster(pdf, pedacos) -> dict:

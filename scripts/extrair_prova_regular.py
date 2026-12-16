@@ -76,6 +76,13 @@ PERFIS = {
     # entre as colunas em x = 288-307. Só vale até 2009 (o "2010r" tem a mesma largura).
     "2009": {"largura": 595.0, "TOPO": 38.0, "BASE": 741.0, "X_ESQ": 30.5, "X_DIR": 562.0,
              "DIVISORIA": (290.0, 305.0), "COM_LINHA_DIVISORIA": False, "ate_ano": 2009},
+    # 2014 3ª aplicação (medido em 16/12/2026): A4 (595 x 842). Código e "2014"
+    # no alto (45-62), linha decorativa em 71,8, texto a partir de ~84; rodapé
+    # com linha em 788 e texto em 793. Linha entre colunas em x = 297,5 (73-786)
+    # só nas páginas de 2 colunas; as outras têm 1 coluna (a página toda).
+    # Só vale até 2014 (2009 e 2010r, também A4, têm prioridade nos anos deles).
+    "2014t": {"largura": 595.0, "TOPO": 76.0, "BASE": 785.0, "X_ESQ": 35.5, "X_DIR": 562.0,
+              "DIVISORIA": (292.5, 302.5), "COM_LINHA_DIVISORIA": True, "ate_ano": 2014},
     # 2011 2ª aplicação D1 (medido em 16/12/2026): 623,1 x 821,5, o leiaute do
     # "2016" (2011 regular e D2 da 2ª aplicação, 628,1 pt) deslocado -2,5 pt:
     # linha entre colunas em x = 311,5 (de 100 a 761), texto 101-757. Fora da
@@ -199,6 +206,8 @@ APLICACOES = {
     # aplicação: (trecho do nome do arquivo no INEP até 2024, rótulo)
     "regular": ("impresso", "Aplicação regular"),
     "reaplicacao": ("reaplicacao_PPL", "Reaplicação"),
+    # 2014: 3ª aplicação, com os mesmos números de caderno da PPL (D1 CD3, D2 CD6)
+    "terceira": ("terceira_aplicacao", "3ª aplicação"),
     # 2025: aplicação própria para Belém, Ananindeua e Marituba (outra prova)
     "belem": (None, "Aplicação Belém, Ananindeua e Marituba"),
 }
@@ -647,6 +656,22 @@ def na_faixa(f, ip: int, o, base_folga: float = 2) -> bool:
             and (len(f) == 3 or f[3] <= (o["x0"] + o["x1"]) / 2 <= f[4]))
 
 
+_SEPARADORES: dict = {}
+
+
+def separadores(pg) -> set:
+    """ids dos traços do separador de fim de questão de 2013-2014: 3 traços
+    horizontais curtos (30-60 pt), iguais e empilhados (a 2,7 pt um do outro),
+    ao lado da linha longa. Não são fórmula nem figura."""
+    if id(pg) not in _SEPARADORES:
+        hs = [o for o in pg.lines + pg.rects if o["bottom"] - o["top"] < 1 and 30 < o["x1"] - o["x0"] < 60]
+        _SEPARADORES[id(pg)] = {
+            id(a) for a in hs
+            if sum(1 for b in hs if b is not a and abs(b["x0"] - a["x0"]) < 1 and abs(b["x1"] - a["x1"]) < 1
+                   and 0 < abs(b["top"] - a["top"]) < 6.5) >= 2}
+    return _SEPARADORES[id(pg)]
+
+
 def elementos_visuais(pdf, q: dict) -> list[str]:
     tipos: set[str] = set()
     faixas_cab = faixas_de_cabecalho(pdf, q)
@@ -668,7 +693,8 @@ def elementos_visuais(pdf, q: dict) -> list[str]:
             fecho = horizontal_longo and not any(c["top"] > o["bottom"] for c in texto_pedaco)
             fora_da_area = (not X_ESQ <= (o["x0"] + o["x1"]) / 2 <= X_DIR
                             or not TOPO <= (o["top"] + o["bottom"]) / 2 <= BASE)
-            return vertical_divisoria or no_cabecalho or fecho or fora_da_area or faixa_de_titulo(o, pg.chars)
+            return (vertical_divisoria or no_cabecalho or fecho or fora_da_area or faixa_de_titulo(o, pg.chars)
+                    or id(o) in separadores(pg))
 
         vetores = [o for o in pg.lines + pg.rects + pg.curves if _intersecta(o, r) and not decorativo(o)]
         if vetores:
@@ -919,7 +945,8 @@ def processar(ano: int, dia: int, caderno: int, aplicacao: str = "regular") -> P
             "prova": {
                 "ano": ano,
                 "aplicacao": aplicacao,
-                "reaplicacao": aplicacao == "reaplicacao",
+                # a 3ª aplicação também é reaplicação (a página agrupa por este campo)
+                "reaplicacao": aplicacao in ("reaplicacao", "terceira"),
                 "rotulo_aplicacao": rotulo_aplicacao,
                 "descricao": f"ENEM {ano} · {rotulo_aplicacao}",
             },
@@ -975,7 +1002,7 @@ def main() -> None:
     ap.add_argument("--dia", type=int, choices=(1, 2), required=True)
     ap.add_argument("--caderno", type=int, required=True)
     ap.add_argument("--aplicacao", choices=tuple(APLICACOES), default="regular",
-                    help="regular (padrão) ou reaplicacao (PPL)")
+                    help="regular (padrão), reaplicacao (PPL), belem (2025) ou terceira (2014)")
     a = ap.parse_args()
     processar(a.ano, a.dia, a.caderno, a.aplicacao)
 

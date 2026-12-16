@@ -70,6 +70,11 @@ URLS_ATE_2019 = {
                                   "educacao_basica/enem/provas/2014/2014_PPL_GB_D1_CD3.pdf"),
     (2014, "reaplicacao", 2, 6): ("educacao_basica/enem/provas/2014/2014_PPL_PV_D2_CD6.pdf",
                                   "educacao_basica/enem/provas/2014/2014_PPL_GB_D2_CD6.pdf"),
+    # 2014 3ª aplicação: página do INEP de 2014 lida em 16/12/2026 (sessão back)
+    (2014, "terceira", 1, 3): ("educacao_basica/enem/provas/2014/2014_PV_terceira_aplicacao_D1_CD3.pdf",
+                               "educacao_basica/enem/provas/2014/2014_GB_terceira_aplicacao_D1_CD3.pdf"),
+    (2014, "terceira", 2, 6): ("educacao_basica/enem/provas/2014/2014_PV_terceira_aplicacao_D2_CD6.pdf",
+                               "educacao_basica/enem/provas/2014/2014_GB_terceira_aplicacao_D2_CD6.pdf"),
     (2015, "regular", 1, 1): ("educacao_basica/enem/provas/2015/2015_PV_impresso_D1_CD1.pdf",
                               "educacao_basica/enem/gabaritos/2015/CADERNO_1_AZUL_SABADO.pdf"),
     (2015, "regular", 2, 7): ("educacao_basica/enem/provas/2015/2015_PV_impresso_D2_CD7.pdf",

@@ -23,7 +23,7 @@ from pathlib import Path
 from PIL import Image
 
 RAIZ = Path(__file__).resolve().parent.parent
-RE_IMG = re.compile(r"data/enem/(\d{4})/img/(blocos/)?((?:regular|reaplicacao|belem)_D\d_CD\d+)_([QT])(\d{2,3})[^/]*\.png$")
+RE_IMG = re.compile(r"data/enem/(\d{4})/img/(blocos/)?((?:regular|reaplicacao|belem|terceira)_D\d_CD\d+)_([QT])(\d{2,3})[^/]*\.png$")
 POR_PACOTE = {"recortes": 30, "originais": 90}
 
 

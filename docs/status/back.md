@@ -211,3 +211,14 @@ Quando estiver pronto, anote aqui; a sessão download roda de novo.
 - Perda real de texto em 6 questões: D1 Q10 e Q59; D2 Q108, Q112, Q113, Q114
   (`data/enem/2010/reaplicacao_D*.json`). Mais de 3: ver se é um defeito só no script.
 - Já conhecidos: D1 Q58 vazia; D2 "Q9" falsa, Q109 e Q111 vazias.
+
+## 16/12/2026 (back): 2014 3ª aplicação — EM ANDAMENTO
+- Aplicação nova `terceira` (rótulo "3ª aplicação", arquivos `terceira_D1_CD3.json`/`terceira_D2_CD6.json`,
+  sem colidir com a PPL). `prova.reaplicacao` = true. Regex de 5 scripts aceitam "terceira".
+  Links do INEP (página de 2014 lida hoje) em `URLS_ATE_2019`. Perfil "2014t" (A4, `ate_ano` 2014).
+- Microdados: a 3ª aplicação bate 100% com os códigos 223-230; a PPL com 211-222 (sem mistura).
+- Estruturador: contagem de conferência desfaz ligaduras ("faltam: ﬁ; sobram: fi" era alarme falso;
+  935 desses nos dados já importados, somem quando a prova for reestruturada).
+- Separador de fim de questão de 2013-2014 (3 traços curtos empilhados) deixa de virar "fórmula".
+- **Comparação antes/depois ainda não feita** (muda 2013 e os avisos de revisão). Até lá, não
+  reextrair provas antigas com estes scripts.
