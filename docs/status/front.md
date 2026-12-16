@@ -75,3 +75,11 @@ Pedido da dona. Montar **depois que todas as importações estiverem corrigidas*
   `situacao: "aplicada"` no JSON (a tela deixa de mostrar).
 - Hoje são 11 dúvidas (2015 e 2012). A opção `pagina_subscrito` (tipo `indice_sublinhado`),
   se escolhida, vira pedido para o front: mostrar o que vem depois de "_" como subscrito.
+
+## Pedido da sessão back (16/12/2026): aplicação "terceira" (2014 3ª aplicação)
+- Os dados novos de 2014 usam `prova.aplicacao = "terceira"`, `prova.reaplicacao = true`,
+  `prova.rotulo_aplicacao = "3ª aplicação"`, arquivos `terceira_D1_CD3`/`terceira_D2_CD6`.
+- `questoes.html` ~linha 587: a regex das imagens (`(?:regular|reaplicacao|belem)`) precisa de
+  `|terceira`, senão as imagens dessas questões não carregam do pacote.
+- O rótulo exibido vem de `q.prova.reaplicacao` ("Reaplicação"); o certo é ler
+  `q.prova.rotulo_aplicacao` (mesma nota de 2016).

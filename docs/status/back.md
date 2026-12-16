@@ -212,13 +212,27 @@ Quando estiver pronto, anote aqui; a sessão download roda de novo.
   (`data/enem/2010/reaplicacao_D*.json`). Mais de 3: ver se é um defeito só no script.
 - Já conhecidos: D1 Q58 vazia; D2 "Q9" falsa, Q109 e Q111 vazias.
 
-## 16/12/2026 (back): 2014 3ª aplicação — EM ANDAMENTO
-- Aplicação nova `terceira` (rótulo "3ª aplicação", arquivos `terceira_D1_CD3.json`/`terceira_D2_CD6.json`,
-  sem colidir com a PPL). `prova.reaplicacao` = true. Regex de 5 scripts aceitam "terceira".
-  Links do INEP (página de 2014 lida hoje) em `URLS_ATE_2019`. Perfil "2014t" (A4, `ate_ano` 2014).
-- Microdados: a 3ª aplicação bate 100% com os códigos 223-230; a PPL com 211-222 (sem mistura).
-- Estruturador: contagem de conferência desfaz ligaduras ("faltam: ﬁ; sobram: fi" era alarme falso;
-  935 desses nos dados já importados, somem quando a prova for reestruturada).
-- Separador de fim de questão de 2013-2014 (3 traços curtos empilhados) deixa de virar "fórmula".
-- **Comparação antes/depois ainda não feita** (muda 2013 e os avisos de revisão). Até lá, não
-  reextrair provas antigas com estes scripts.
+## 16/12/2026 (back): 2014 3ª aplicação — PRONTO para a sessão download
+- Aplicação nova `terceira` (rótulo "3ª aplicação"; arquivos `data/enem/2014/terceira_D1_CD3.json` e
+  `terceira_D2_CD6.json`, sem colidir com a PPL). `prova.reaplicacao` = true. As regex de
+  `aplicar_edicoes`, `empacotar_recortes`, `gerar_banco`, `importar_microdados` e
+  `ferramentas/baixar_provas` aceitam "terceira". Comando: `--aplicacao terceira`.
+- Links tirados da página do INEP de 2014 (lida em 16/12) em `URLS_ATE_2019`, com gabarito em PDF.
+- Perfil "2014t" (A4 595 pt, `ate_ano` 2014; 2009 e 2010r têm prioridade nos anos deles). Páginas
+  de 1 coluna (sem linha divisória) viram uma zona só, como já acontecia.
+- Microdados: a 3ª aplicação bate 100% com os códigos 223-230; a PPL com 211-222.
+- Teste (extrator + estruturador, `.cache/enem/teste_saida/`): D1 90/90 com 5 alternativas, 2 para
+  revisar, 61 só texto; D2 95 questões, 93 com 5 alternativas (Q99, Q100 não), 8 para revisar.
+  9 questões com "(cid:" (setas, sinais) como na PPL: conferir na correção.
+- **Duas correções gerais no caminho:**
+  1. Conferência do estruturador desfaz ligaduras do PDF ("faltam: ﬁ; sobram: fi" era alarme falso;
+     935 deles nos dados atuais; somem quando cada prova for reestruturada).
+  2. Separador de fim de questão de 2013-2014 (linha longa + 3 traços curtos empilhados) não vira
+     mais "fórmula" (`separadores()`). Exige a linha longa: os 3 traços sozinhos aparecem em figuras
+     (2014 regular D1, 2022 D1), que não mudam.
+- **Comparação antes/depois** (commit 24d69cd x atual, 8 provas: 2013 ×4, 2012 PPL D2, 2016 reg D1,
+  2017 PPL D1, 2020 reg D1): fora de 2013, só o campo `revisar` mudou (ligaduras). Em 2013, 90
+  questões melhoram (a alternativa E deixava de ser recorte de imagem com texto vazio: 194 → 104
+  alternativas em imagem). As 90 já têm edição manual em `edicoes.json`, então nada a reaplicar.
+  Varredura de `separadores()` em todos os 76 PDFs do cache: só 2013 e 2014 3ª aplicação.
+- **Para o front (anotado em front.md):** a página só acha imagens de "regular|reaplicacao|belem".
