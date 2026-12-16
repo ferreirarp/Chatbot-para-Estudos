@@ -1,0 +1,46 @@
+{
+  "_sobre": "Dúvidas de correção que dependem de decisão da dona. Mantido pela sessão 2 (correção). A página (área do administrador) lista as dúvidas com situacao 'aberta' e grava a escolha; a sessão 2 aplica em edicoes.json e muda situacao para 'aplicada'.",
+  "tipos": {
+    "fonte_na_figura": {
+      "pergunta": "O crédito da fonte (autor, veículo, data) está dentro do recorte da figura. O que fazer?",
+      "opcoes": {
+        "manter": "Manter como está (o crédito continua dentro da imagem).",
+        "separar": "Recortar a figura sem o crédito e escrever o crédito como texto abaixo dela."
+      },
+      "recomendacao": "separar",
+      "motivo": "Texto pode ser buscado e lido por leitor de tela; a imagem fica só com o conteúdo."
+    },
+    "indice_sublinhado": {
+      "pergunta": "A letra do índice (subscrito) não existe em Unicode e foi escrita com '_' (ex.: k_d). O que fazer?",
+      "opcoes": {
+        "manter": "Manter 'k_d' como está.",
+        "pagina_subscrito": "A página mostra o que vem depois de '_' como subscrito (mudança na página; vale para todas as questões).",
+        "sem_indice": "Escrever sem o sublinhado (ex.: 'kd')."
+      },
+      "recomendacao": "pagina_subscrito",
+      "motivo": "Fica igual à prova sem trocar o texto guardado; uma só mudança resolve todos os casos."
+    },
+    "formula_como_figura": {
+      "pergunta": "Os revisores deixaram este trecho como figura (fórmula, sistema ou texto com numeração de linha). O que fazer?",
+      "opcoes": {
+        "manter": "Manter como figura.",
+        "texto": "Passar para texto (perde a diagramação: frações, chaves, numeração de linhas)."
+      },
+      "recomendacao": "manter",
+      "motivo": "Em texto simples a fórmula ou a numeração de linhas fica mais difícil de ler."
+    }
+  },
+  "duvidas": [
+    {"id": "2015-regular-D2-CD7-Q096", "tipo": "fonte_na_figura", "detalhe": "", "situacao": "aberta"},
+    {"id": "2015-regular-D2-CD7-Q110", "tipo": "fonte_na_figura", "detalhe": "", "situacao": "aberta"},
+    {"id": "2015-reaplicacao-D1-CD9-Q028", "tipo": "fonte_na_figura", "detalhe": "", "situacao": "aberta"},
+    {"id": "2015-reaplicacao-D1-CD9-Q040", "tipo": "fonte_na_figura", "detalhe": "", "situacao": "aberta"},
+    {"id": "2015-regular-D1-CD1-Q070", "tipo": "indice_sublinhado", "detalhe": "k_d, D_d e D_m", "situacao": "aberta"},
+    {"id": "2015-reaplicacao-D1-CD9-Q067", "tipo": "indice_sublinhado", "detalhe": "µ_c", "situacao": "aberta"},
+    {"id": "2012-regular-D1-CD1-Q053", "tipo": "formula_como_figura", "detalhe": "equações químicas", "situacao": "aberta"},
+    {"id": "2012-reaplicacao-D2-CD6-Q108", "tipo": "formula_como_figura", "detalhe": "anúncio classificado", "situacao": "aberta"},
+    {"id": "2012-reaplicacao-D2-CD6-Q111", "tipo": "formula_como_figura", "detalhe": "texto com numeração de linhas (as alternativas citam ℓ. 1, ℓ. 7...)", "situacao": "aberta"},
+    {"id": "2012-reaplicacao-D2-CD6-Q165", "tipo": "formula_como_figura", "detalhe": "fórmula do volume do tronco de cone", "situacao": "aberta"},
+    {"id": "2012-reaplicacao-D2-CD6-Q169", "tipo": "formula_como_figura", "detalhe": "sistemas de equações", "situacao": "aberta"}
+  ]
+}

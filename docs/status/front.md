@@ -62,3 +62,16 @@ junto da análise do professor que cita o Hn.
   senão acusa imagens quebradas que não estão.
 - Cobertura dos pacotes: conferir que cada imagem citada no banco está no pacote
   `<prova>_<numero//30>` (recortes) ou `//90` (originais).
+
+## Pedido da sessão 2 (correção), 16/12/2026: tela "Dúvidas de correção" (só administrador)
+Pedido da dona. Montar **depois que todas as importações estiverem corrigidas** (faltam 2009,
+2010, 2011 2ª aplicação e 2014 3ª aplicação); o formato do arquivo já está fixo.
+- Fonte: `data/enem/edicoes/duvidas.json` (dono: sessão 2). `tipos` traz pergunta, opções,
+  recomendação e motivo; `duvidas` traz `id` (= id da questão no banco), `tipo`, `detalhe`, `situacao`.
+- Mostrar só `situacao: "aberta"`. Por dúvida: a questão como está no banco, a imagem
+  "como está na prova", a pergunta, as opções (recomendada marcada) e um campo de observação.
+- Gravar a escolha no db da página, coleção `duvidas_correcao`, doc = `id`:
+  `{escolha, obs, data}`. A sessão 2 lê por ArtifactData, aplica em `edicoes.json` e marca
+  `situacao: "aplicada"` no JSON (a tela deixa de mostrar).
+- Hoje são 11 dúvidas (2015 e 2012). A opção `pagina_subscrito` (tipo `indice_sublinhado`),
+  se escolhida, vira pedido para o front: mostrar o que vem depois de "_" como subscrito.
