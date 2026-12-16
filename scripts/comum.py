@@ -37,6 +37,9 @@ URLS_ATE_2019 = {
     (2010, "regular", 2, 7): ("educacao_basica/enem/provas/2010/dia2_caderno7_azul.pdf", None),
     (2010, "reaplicacao", 1, 1): ("educacao_basica/enem/provas/2010/2010_PV_reaplicacao_PPL_D1_CD1.pdf", None),
     (2010, "reaplicacao", 2, 7): ("educacao_basica/enem/provas/2010/2010_PV_reaplicacao_PPL_D2_CD7.pdf", None),
+    # 2011 2ª aplicação: sem gabarito publicado; gabarito pelo ITENS_PROVA (códigos 133-136)
+    (2011, "reaplicacao", 1, 3): ("educacao_basica/enem/ppl/2011/PPL_ENEM_2011_03_BRANCO.pdf", None),
+    (2011, "reaplicacao", 2, 6): ("educacao_basica/enem/ppl/2011/PPL_ENEM_2011_06_CINZA.pdf", None),
     # 2011-2015: páginas do INEP lidas em 13/12/2026 (sessão download)
     (2011, "regular", 1, 1): ("educacao_basica/enem/provas/2011/dia1_caderno1_azul.pdf",
                               "educacao_basica/enem/gabaritos/2011/01_AZUL_GABARITO.pdf"),

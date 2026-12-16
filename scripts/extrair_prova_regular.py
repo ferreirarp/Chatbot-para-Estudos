@@ -76,6 +76,12 @@ PERFIS = {
     # entre as colunas em x = 288-307. Só vale até 2009 (o "2010r" tem a mesma largura).
     "2009": {"largura": 595.0, "TOPO": 38.0, "BASE": 741.0, "X_ESQ": 30.5, "X_DIR": 562.0,
              "DIVISORIA": (290.0, 305.0), "COM_LINHA_DIVISORIA": False, "ate_ano": 2009},
+    # 2011 2ª aplicação D1 (medido em 16/12/2026): 623,1 x 821,5, o leiaute do
+    # "2016" (2011 regular e D2 da 2ª aplicação, 628,1 pt) deslocado -2,5 pt:
+    # linha entre colunas em x = 311,5 (de 100 a 761), texto 101-757. Fora da
+    # área: linha decorativa em 68,7 e o rodapé (linha em 761,3, texto em 767).
+    "2011r": {"largura": 623.1, "TOPO": 90.0, "BASE": 759.0, "X_ESQ": 51.5, "X_DIR": 571.5,
+              "DIVISORIA": (307.0, 317.0), "COM_LINHA_DIVISORIA": True, "ate_ano": 2011},
     # 2010 (medidos em 15/12/2026): três formatos, só valem até 2010.
     # Regular D1: 608,9 x 821,5; cabeçalho "2010" até 73, texto 76-775, rodapé
     # em 782; linha entre colunas em x = 304,4. Regular D2: 613,9 x 826,5, o

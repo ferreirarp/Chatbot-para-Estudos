@@ -184,4 +184,22 @@ Quando estiver pronto, anote aqui; a sessão download roda de novo.
 - **Para a sessão de correção (edição pontual):** 2009 D1 Q42, Q45 e Q73 saem sem alternativas
   completas: páginas 16 e 25 têm um elemento que cruza as duas colunas e o corte em colunas
   falha. 3 questões em 2 páginas: corrigir em `edicoes.json`.
-- Ainda falta na back: perfil da 2011 2ª aplicação D1 (623,1 pt) e 2014 3ª aplicação.
+- Ainda falta na back: 2014 3ª aplicação.
+
+## 16/12/2026 (back): 2011 2ª aplicação — PRONTO para a sessão download
+- Perfil "2011r" (D1 CD3, 623,1 pt): o leiaute do "2016" deslocado -2,5 pt, com topo 90 e base 759
+  (fora da área: linha decorativa em 68,7 e rodapé em 761,3). Antes caía no "2018a" sem medir,
+  com 32 alertas de rodapé cortado. `ate_ano` 2011; nos 76 PDFs do cache só este caderno mudou.
+- D2 CD6 (628,1 pt) usa o perfil "2016", como 2011 regular; sem mudança.
+- Links em `URLS_ATE_2019` com gabarito `None` (ITENS_PROVA, códigos 133-136). **Códigos
+  confirmados:** D2 Q140 (9 bi × 53% ÷ 12 mil = 397 500 = B) bate com o gabarito; D1 Q2 e D2
+  Q100 coerentes.
+- Teste (extrator + estruturador, `.cache/enem/teste_saida/`): D1 90/90, 89 com 5 alternativas
+  (falta Q85), 65 só texto, 4 para revisar. D2 95/95, 91 com 5 alternativas (faltam Q153, Q163,
+  Q167, Q180), 38 para revisar.
+- **Defeito recorrente achado (back, próxima tarefa possível):** no perfil "2016" a base (773)
+  fica abaixo do rodapé de 2011-2015 (linha em 763,8): a linha e o canto do rodapé entram na
+  questão do pé da coluna e ela ganha "figura/gráfico" falso (2011 PPL D2: 34 com figura, só 18
+  só texto; 2011 regular já importado: 33 e 37 com figura). Em 2016 o rodapé fica em 778 e não
+  acontece. Corrigir pede perfil próprio de 2011-2015 e comparação antes/depois nos 18 cadernos
+  já importados (os dados mudariam).
