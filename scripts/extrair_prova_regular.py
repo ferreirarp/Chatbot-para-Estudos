@@ -66,10 +66,21 @@ PERFIS = {
     # 778; linha entre colunas em x = 314,1 (de 74 a 769). Só vale até 2016.
     "2016": {"largura": 628.1, "TOPO": 70.0, "BASE": 773.0, "X_ESQ": 54.0, "X_DIR": 574.0,
              "DIVISORIA": (309.5, 319.5), "COM_LINHA_DIVISORIA": True, "ate_ano": 2016},
+    # 2012-2015 (medido em 16/12/2026 nos 14 cadernos de 628,1 pt): o leiaute do
+    # "2016", mas a linha do rodapé fica em 769,7-772,0 (acima da BASE 773) e o
+    # texto da prova termina em até 769,9. Com a BASE do "2016" a linha entrava na
+    # questão do pé da coluna como "figura" falsa. Só vale até 2015.
+    "2015": {"largura": 628.1, "TOPO": 70.0, "BASE": 769.5, "X_ESQ": 54.0, "X_DIR": 574.0,
+             "DIVISORIA": (309.5, 319.5), "COM_LINHA_DIVISORIA": True, "ate_ano": 2015},
+    # 2011 regular e D2 da 2ª aplicação (628,1 pt): linha do rodapé em 763,8,
+    # texto da prova até 761,2. Só vale até 2011.
+    "2011": {"largura": 628.1, "TOPO": 70.0, "BASE": 762.5, "X_ESQ": 54.0, "X_DIR": 574.0,
+             "DIVISORIA": (309.5, 319.5), "COM_LINHA_DIVISORIA": True, "ate_ano": 2011},
     # 2014 (regular D1): página maior (639,4 x 837,9), o leiaute de 2016
     # deslocado ~5,65 pt; linha entre colunas em x = 319,7 (de 79 a 775).
     # Sem este perfil o caderno cairia no de 2024 (636,6). Só vale até 2014.
-    "2014": {"largura": 639.4, "TOPO": 75.7, "BASE": 778.7, "X_ESQ": 59.7, "X_DIR": 579.7,
+    # Rodapé: linha em 775,4 e texto da prova até 772,7 (BASE era 778,7 até 16/12/2026).
+    "2014": {"largura": 639.4, "TOPO": 75.7, "BASE": 774.0, "X_ESQ": 59.7, "X_DIR": 579.7,
              "DIVISORIA": (315.2, 325.2), "COM_LINHA_DIVISORIA": True, "ate_ano": 2014},
     # 2009 (medido em 15/12/2026): A4 (595 x 842), sem cabeçalho no alto e sem
     # linha entre as colunas; texto de ~43 a ~736, rodapé em 746; corredor vazio

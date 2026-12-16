@@ -1,3 +1,14 @@
+## 16/12/2026 (back): rodapé de 2011-2015 — passo 1 de 3 (perfis novos, dados ainda não reaplicados)
+- Medido nos 18 cadernos (PDFs em `.cache/enem`): a linha do rodapé fica em 763,8 (2011) e em
+  769,7-772,0 (2012-2015), todas acima da BASE 773 do perfil "2016"; o texto da prova termina em
+  761,2 (2011) e até 769,9 (2012-2015). 2014 regular D1 (639,4 pt): linha em 775,4, texto até
+  772,7, BASE era 778,7. Ou seja, o defeito atinge os 5 anos, não só 2011.
+- `scripts/extrair_prova_regular.py`: perfis novos "2015" (BASE 769,5, `ate_ano` 2015) e "2011"
+  (BASE 762,5, `ate_ano` 2011); perfil "2014" com BASE 774. "2016" não mudou (2016+ não usa os novos).
+  Conferido: 2011 → "2011"; 2014 D1 → "2014"; os outros 15 → "2015".
+- **Falta:** passo 2 (comparar antes/depois com `scripts/ferramentas/comparar_extracao`, só 2011-2015;
+  nenhuma questão pode piorar) e passo 3 (aplicar, sem tocar nas questões de `edicoes.json`).
+
 # Situação: sessão back
 
 - 10/12/2026: **regra 10 no validador (para a sessão 4).** `python scripts/comentarios.py`
