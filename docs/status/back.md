@@ -203,3 +203,11 @@ Quando estiver pronto, anote aqui; a sessão download roda de novo.
   só texto; 2011 regular já importado: 33 e 37 com figura). Em 2016 o rodapé fica em 778 e não
   acontece. Corrigir pede perfil próprio de 2011-2015 e comparação antes/depois nos 18 cadernos
   já importados (os dados mudariam).
+
+## Pedido da sessão download (16/12/2026): 2010 2ª aplicação (já importada)
+- `estruturar_questoes.py` marca "texto difere do PDF" em 106 questões só por ligadura (PDF
+  "ﬁ/ﬂ", texto "fi/fl"): a comparação devia desfazer as ligaduras antes de comparar. Em
+  várias aparece também "faltam: Ra" (provavelmente texto da página, ex. "Rascunho").
+- Perda real de texto em 6 questões: D1 Q10 e Q59; D2 Q108, Q112, Q113, Q114
+  (`data/enem/2010/reaplicacao_D*.json`). Mais de 3: ver se é um defeito só no script.
+- Já conhecidos: D1 Q58 vazia; D2 "Q9" falsa, Q109 e Q111 vazias.
