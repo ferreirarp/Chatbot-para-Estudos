@@ -660,15 +660,26 @@ _SEPARADORES: dict = {}
 
 
 def separadores(pg) -> set:
-    """ids dos traços do separador de fim de questão de 2013-2014: 3 traços
-    horizontais curtos (30-60 pt), iguais e empilhados (a 2,7 pt um do outro),
-    ao lado da linha longa. Não são fórmula nem figura."""
+    """ids dos traços do separador de fim de questão de 2013-2014: exatamente
+    3 traços horizontais curtos (30-60 pt), iguais e empilhados (a ~2,7 pt um
+    do outro), com uma linha longa (> 150 pt) na altura do traço do meio que
+    termina onde eles começam. Não são fórmula nem figura. (Só os 3 traços
+    empilhados também aparecem em figuras: fios de um ímã em 2014 regular D1,
+    linhas de tabela em 2022 D1; por isso a exigência da linha longa.)"""
     if id(pg) not in _SEPARADORES:
-        hs = [o for o in pg.lines + pg.rects if o["bottom"] - o["top"] < 1 and 30 < o["x1"] - o["x0"] < 60]
-        _SEPARADORES[id(pg)] = {
-            id(a) for a in hs
-            if sum(1 for b in hs if b is not a and abs(b["x0"] - a["x0"]) < 1 and abs(b["x1"] - a["x1"]) < 1
-                   and 0 < abs(b["top"] - a["top"]) < 6.5) >= 2}
+        horiz = [o for o in pg.lines + pg.rects if o["bottom"] - o["top"] < 1]
+        curtos = [o for o in horiz if 30 < o["x1"] - o["x0"] < 60]
+        longos = [o for o in horiz if o["x1"] - o["x0"] > 150]
+        ids = set()
+        for a in curtos:
+            irmaos = [b for b in curtos if b is not a and abs(b["x0"] - a["x0"]) < 1 and abs(b["x1"] - a["x1"]) < 1
+                      and 0 < abs(b["top"] - a["top"]) < 6.5]
+            if len(irmaos) != 2 or not (irmaos[0]["top"] < a["top"] < irmaos[1]["top"]
+                                        or irmaos[1]["top"] < a["top"] < irmaos[0]["top"]):
+                continue  # a é o traço do meio de um trio
+            if any(abs(l["top"] - a["top"]) < 1 and a["x0"] - 5 <= l["x1"] <= a["x1"] for l in longos):
+                ids |= {id(a)} | {id(b) for b in irmaos}
+        _SEPARADORES[id(pg)] = ids
     return _SEPARADORES[id(pg)]
 
 
