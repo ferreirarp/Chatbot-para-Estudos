@@ -34,7 +34,7 @@ contam como "presentes" na falta (a continuação de coluna cai no trecho da que
 - [x] Texto repetido entre questões da mesma prova (12 palavras seguidas): só referências bibliográficas. Nenhum defeito.
 - [x] 2026 sem cabeçalho "QUESTÃO" (D1 Q9-15; D2 Q91-92, Q144-147): o script agora reconhece o número pela fonte.
 - [x] checar.py "linha duplicada" (5): refrões; a repetição está no PDF. Nenhum defeito.
-- [ ] checar.py "borda" (50 figuras): folhas de contato geradas, falta olhar.
+- [ ] checar.py "borda" (50 figuras): folhas 1-3 vistas. **Corrigidos (título partido, 2ª linha dentro da figura): 2022 reap D1 Q061 e Q082** (figuras `_ed1.png` recortadas de novo). Folhas 4-9 por olhar.
 - [ ] checar.py "figuras seguidas" (35) e "rótulo?" (166): falta triagem.
 - [ ] Regerar o banco (`gerar_banco.py`) com as correções e rodar o verificador.
 - Para a sessão back: `checar.py` para com KeyError em `*_textos_base.json` (2025, 2026); a cópia usada pula esses arquivos.
