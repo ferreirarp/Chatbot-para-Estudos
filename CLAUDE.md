@@ -20,6 +20,13 @@
   sessão de correção (ENEM 2) revisou e liberou em `docs/status/correcao.md`; nada antes dessa
   revisão, e nada publicado sem o sim da Roberta. A sessão de redação (ENEM 5) só baixa as propostas
   e não comenta mais. Registro em `docs/status/fichas.md`.
+- **Alcance do banco** (decisão da Roberta, 18/12/2026), para todas as sessões: o banco inclui
+  todas as edições do ENEM desde 1998, com questões e redações. Não para em 2009. A ordem de
+  trabalho acima continua valendo, e nada é publicado sem o sim dela.
+- **Matrizes de habilidades** (decisão da Roberta, 18/12/2026), para todas as sessões: o sistema de
+  habilidades precisa aceitar outras matrizes além da atual. Isso inclui a antiga de 1998-2008
+  (5 competências e 21 habilidades), questões de outras fontes no futuro e habilidades definidas
+  por ela. O que exigir mudança no back-end fica em `docs/status/problemas-front-back.md` (Back).
 
 ## Situação desta tarefa (sessão coordenadora, 14/12/2026)
 - **Objetivo:** banco de questões do ENEM (todas as provas, regular + reaplicação, 2026 para trás), com metadados do INEP, fichas de comentário (aluno e professor) e página publicada em https://claude.ai/artifact/MYpQXjDMU9jRVsX3QY4oN7. Branch único: `claude/enem-question-extraction-e6x0c5`. Sem PR.

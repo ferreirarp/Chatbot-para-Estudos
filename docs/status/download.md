@@ -69,3 +69,7 @@
     4. Conferir `git diff data/enem/oficial/`: nenhum arquivo `regular`/`reaplicacao` antigo de 2011/2014 pode mudar. Se mudar, parar e avisar a usuária.
     5. Rodar `python3 scripts/ferramentas/checar.py 2011` e `2014`, registrar aqui as suspeitas dos 4 cadernos novos como "pronto para correção" (com a lista acima de questões sem 5 alt. e "(cid:"), commit e push.
   - Depois disso a área download não tem importação pendente. Opcionais não pedidos: 2016 2ª aplicação (escolas ocupadas) e outros cadernos de cor da PPL.
+- 18/12/2026: **Nova tarefa (decisão da Roberta): baixar as provas de 1998 a 2008, questões e redações**, depois de terminar os microdados 2011/2014 acima. Passos:
+  1. Achar os PDFs no site do Inep (via WebSearch; ainda não confirmado que estão lá).
+  2. Baixar com `baixar()` para `.cache/`.
+  3. Pedir à back o que faltar para extrair (já registrado em `docs/status/problemas-front-back.md`, Back).
