@@ -1,6 +1,6 @@
 # Situação: sessão redacao
 
-**PRONTO PARA O FRONT** desde 14/12/2026: propostas (28, com 2015, 2014 e 2013) e comentários (24) em `data/redacao/redacao.js`,
+**PRONTO PARA O FRONT** desde 14/12/2026: propostas (30, com 2015 a 2012) e comentários (24) em `data/redacao/redacao.js`,
 formato em `docs/redacao.md`. A sessão front pode implementar (o status do front de 16/12 ainda diz o contrário).
 
 - 14/12/2026: **pronto para o front** (propostas e competências). Especificação em `docs/redacao.md`.
@@ -39,4 +39,8 @@ formato em `docs/redacao.md`. A sessão front pode implementar (o status do fron
 - 18/12/2026: **propostas de 2013 baixadas** (regular "Efeitos da implantação da Lei Seca no Brasil";
   reaplicação/PPL "Cooperativismo como alternativa social"), conferidas por mim contra a imagem; revisão pedida
   à correção. Sem comentários. A prova não numera os textos: `extrair.py` ganhou `"_blocos"` em `ajustes.py`
-  (região de cada texto à mão); os 22 temas de 2016-2026 saem idênticos. Próximo: propostas de 2012.
+  (região de cada texto à mão); os 22 temas de 2016-2026 saem idênticos.
+- 18/12/2026: **propostas de 2012 baixadas** (regular "O movimento imigratório para o Brasil no século XXI";
+  reaplicação/PPL "O grupo fortalece o indivíduo?"), conferidas por mim contra a imagem; revisão pedida à
+  correção. Sem comentários. `extrair.py`: tira o espaço antes de vírgula/ponto nas instruções (palavra em
+  negrito); temas antigos sem mudança. Próximo: propostas de 2011 (o banco de questões tem a regular).

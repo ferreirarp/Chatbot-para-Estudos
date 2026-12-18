@@ -21,6 +21,9 @@ NOVO = "https://download.inep.gov.br/enem/provas_e_gabaritos/"
 
 # id da proposta -> (ano, aplicação, URL oficial do caderno, nome no cache)
 PROVAS: dict[str, tuple[int, str, str, str]] = {
+    # 2012: 2º dia (regular caderno 7; reaplicação/PPL caderno 6)
+    "2012_regular": (2012, "regular", ANTIGO + "2012/dia2_caderno7_azul.pdf", "2012_dia2_caderno7_azul.pdf"),
+    "2012_reaplicacao": (2012, "reaplicacao", ANTIGO + "2012/2012_PV_reaplicacao_PPL_D2_CD6.pdf", "2012_PV_reaplicacao_PPL_D2_CD6.pdf"),
     # 2013: 2º dia; o INEP publica o 2º dia da PPL com "D1" no nome (a capa diz 2º dia, caderno 6)
     "2013_regular": (2013, "regular", ANTIGO + "2013/dia2_caderno7_azul.pdf", "2013_dia2_caderno7_azul.pdf"),
     "2013_reaplicacao": (2013, "reaplicacao", ANTIGO + "2013/2013_PV_reaplicacao_PPL_D1_CD6.pdf", "2013_PV_reaplicacao_PPL_D2_CD6.pdf"),

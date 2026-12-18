@@ -15,6 +15,47 @@ Também é possível ajustar campos gerais da proposta com a chave "_proposta".
 """
 
 AJUSTES: dict[str, dict[str, dict]] = {
+    # 2012: textos sem número, como em 2013. A prova imprime o tema em MAIÚSCULAS;
+    # o campo "tema" fica em letra normal (o parágrafo "proposta" mantém o original).
+    "2012_regular": {
+        "_proposta": {"tema": "O movimento imigratório para o Brasil no século XXI"},
+        "_blocos": [
+            ("1", 155, 240, 0, 628.1),    # texto do Museu da Imigração
+            ("2", 258, 540, 58, 255),     # mapa "Novo lar" (rota dos haitianos)
+            ("3", 262, 540, 255, 628.1),  # notícia; o título, centrado sobre o mapa e a notícia, vem no "prefixo"
+            ("4", 545, 664, 0, 628.1),    # "Trilha da Costura"
+        ],
+        "2": {
+            "visual": True,
+            "transcrito_da_imagem": True,
+            "texto": [
+                "NOVO LAR",
+                "Rota de migração dos haitianos para o Brasil: Porto Príncipe (Haiti) → Panamá → Quito (Equador) "
+                "→ Lima (Peru) → Brasileia (AC) → Porto Velho (RO).",
+                "De Porto Velho, os haitianos seguem para São Paulo, Minas Gerais e Paraná.",
+                "Fonte: Ministério da Justiça",
+            ],
+            "fonte": "Disponível em: http://mg1.com.br. Acesso em: 19 jul. 2012.",
+            "descricao": "Mapa do norte da América do Sul e do Caribe com uma linha de setas que sai do Haiti, "
+                         "passa pelo Panamá, desce pelo litoral do Pacífico até Lima e entra no Brasil pelo Acre; "
+                         "de Porto Velho saem duas setas para o interior do país. No canto, a silhueta de uma pessoa.",
+        },
+        "3": {"prefixo": ["Acre sofre com invasão de imigrantes do Haiti"]},
+    },
+    "2012_reaplicacao": {
+        "_proposta": {"tema": "O grupo fortalece o indivíduo?"},
+        "_blocos": [
+            ("1", 153, 428, 58, 628.1),   # "Nasce um grande movimento" + foto da greve (58: sem a moldura da página)
+            ("2", 433, 520, 0, 628.1),    # "Corinthians Campeão da Libertadores..."
+            ("3", 525, 652, 0, 628.1),    # "Marcha das vadias"
+        ],
+        "1": {
+            "visual": True,
+            "descricao": "Abaixo do texto, foto em preto e branco de bancárias sentadas na calçada, em frente a "
+                         "uma agência, sob uma faixa com os dizeres \"ESTAMOS EM GREVE\" e cartazes iguais "
+                         "colados na fachada.",
+        },
+    },
     # 2013: textos sem número na prova; numerados 1, 2, 3... na ordem da página.
     # "_blocos" = (numero, top, bottom, x0, x1) de cada texto, em pontos (ver .cache/redacao/<id>.txt).
     "2013_regular": {
@@ -679,7 +720,7 @@ AJUSTES: dict[str, dict[str, dict]] = {
 
 # Propostas já comparadas, texto a texto, com a imagem da página.
 CONFERIDOS: set[str] = {
-    "2013_regular", "2013_reaplicacao",
+    "2012_regular", "2012_reaplicacao", "2013_regular", "2013_reaplicacao",
     "2014_regular", "2014_reaplicacao", "2015_regular", "2015_reaplicacao",
     "2016_regular", "2016_reaplicacao", "2017_regular", "2017_reaplicacao",
     "2018_regular", "2018_reaplicacao",

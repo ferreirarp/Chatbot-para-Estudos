@@ -238,6 +238,8 @@ def extrair(pid: str) -> dict:
             instr.append(t)
         else:
             instr[-1] += " " + t
+    # 2012: palavra em negrito seguida de vírgula/ponto vira "tinta , na" (palavras separadas no PDF)
+    instr = [re.sub(r" ([,.;:])", r"\1", t) for t in instr]
 
     # Proposta: do título até o fim (até 2024) ou até o 1º texto (2025+)
     lim_prop = primeiro if proposta_em_cima else 10 ** 6
