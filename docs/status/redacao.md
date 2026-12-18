@@ -1,5 +1,8 @@
 # Situação: sessão redacao
 
+**PRONTO PARA O FRONT** desde 14/12/2026: propostas (22) e comentários (22) em `data/redacao/redacao.js`,
+formato em `docs/redacao.md`. A sessão front pode implementar (o status do front de 16/12 ainda diz o contrário).
+
 - 14/12/2026: **pronto para o front** (propostas e competências). Especificação em `docs/redacao.md`.
   - 22 propostas (2016-2026, regular + reaplicação + Belém 2025), todas conferidas à mão contra a
     imagem da prova. 37 textos visuais com recorte em PNG; os que têm texto na imagem estão
