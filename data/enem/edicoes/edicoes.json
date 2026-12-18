@@ -3181,7 +3181,7 @@
       "blocos": [
         {
           "tipo": "texto",
-          "texto": "Uma casa tem um cabo elétrico mal dimensionado,\nde resistência igual a 10 Ω, que a conecta à rede elétrica\nde 120 V. Nessa casa, cinco lâmpadas, de resistência\nigual a 200 Ω, estão conectadas ao mesmo circuito que\numa televisão de resistência igual a 50 Ω, conforme\nilustrado no esquema. A televisão funciona apenas com\ntensão entre 90 V e 130 V.\n10 Ω"
+          "texto": "Uma casa tem um cabo elétrico mal dimensionado,\nde resistência igual a 10 Ω, que a conecta à rede elétrica\nde 120 V. Nessa casa, cinco lâmpadas, de resistência\nigual a 200 Ω, estão conectadas ao mesmo circuito que\numa televisão de resistência igual a 50 Ω, conforme\nilustrado no esquema. A televisão funciona apenas com\ntensão entre 90 V e 130 V."
         },
         {
           "tipo": "figura",
@@ -3196,8 +3196,8 @@
       "enunciado": "Uma casa tem um cabo elétrico mal dimensionado, de resistência igual a 10 Ω, que a conecta à rede elétrica de 120 V. Nessa casa, cinco lâmpadas, de resistência igual a 200 Ω, estão conectadas ao mesmo circuito que uma televisão de resistência igual a 50 Ω, conforme ilustrado no esquema. A televisão funciona apenas com tensão entre 90 V e 130 V. 10 Ω\nO número máximo de lâmpadas que podem ser ligadas sem que a televisão pare de funcionar é:",
       "revisar": []
     },
-    "atualizado": "2026-12-08",
-    "nota": "Rótulo \"10 Ω\" do resistor tinha ficado fora da figura (solto no texto) e o topo do esquema estava cortado; recortado de novo."
+    "atualizado": "2026-12-18",
+    "nota": "Rótulo \"10 Ω\" do resistor tinha ficado fora da figura (solto no texto) e o topo do esquema estava cortado; recortado de novo. | Revisão das publicadas (18/12/2026): '10 Ω' continuava no fim do texto, duplicado com a figura; tirado do texto."
   },
   "2019-regular-D2-CD7-Q143": {
     "campos": {
@@ -16829,5 +16829,26 @@
     },
     "atualizado": "2026-12-18",
     "nota": "Revisão das publicadas: linha com fórmula guardada como figura mostrava metade da linha seguinte na borda de baixo; imagem cortada só na linha."
+  },
+  "2023-reaplicacao-D2-CD7-Q157": {
+    "campos": {
+      "blocos": [
+        {
+          "tipo": "texto",
+          "texto": "A trajetória de um avião durante um voo entre duas\ncidades ocorre dentro de áreas de controle de tráfego.\nDurante um voo, é exigido que o avião sobrevoe pontos\nde controle situados no solo e demarcados entre a\norigem (O) e o destino (D) da aeronave. Assim, embora a\ntrajetória do avião ocorra num espaço tridimensional, para\no controlador de voo, a visualização representativa dessa\ntrajetória é dada por uma linha poligonal plana, em que\ntrês pontos de controle sucessivos, nas representações,\ndevem ser não colineares.\nDisponível em: www.kaspersky.com.br. Acesso em: 21 out. 2019 (adaptado).\n\nAs figuras apresentam algumas possibilidades dessas\nrepresentações, nas quais todos os pontos de controle\nestão representados."
+        },
+        {
+          "tipo": "figura",
+          "imagem": "data/enem/2023/img/blocos/reaplicacao_D2_CD7_Q157_ed1.png",
+          "motivo": "figura"
+        },
+        {
+          "tipo": "texto",
+          "texto": "Suponha que um avião fez um voo com origem\ndiferente do destino final e cuja representação apresente\ntrês pontos de controle.\nNesse voo, qual das figuras apresentadas é compatível\ncom as restrições estabelecidas?"
+        }
+      ]
+    },
+    "atualizado": "2026-12-18",
+    "nota": "Revisão das publicadas: desenho V estava cortado em outra figura e os rótulos 'O' e 'V' tinham caído no texto; os cinco desenhos recortados de novo numa só e rótulos tirados do texto."
   }
 }
