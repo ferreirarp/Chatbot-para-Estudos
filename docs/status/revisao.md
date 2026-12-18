@@ -168,3 +168,25 @@
   - Sugestão (não feita): o teste "ligacao" do auditor ignora números e fórmulas, por isso
     deu 20 falsos alarmes em MT/física; contar também números do enunciado reduziria isso.
   - Problemas de back achados ficam em `docs/status/problemas-front-back.md` (3 itens da revisão).
+- 18/12/2026: **Comentários das redações revisados (24, de 2015 a 2026).** Nenhum estava publicado: a
+  página ainda não tem tela de redação (`questoes.html` não carrega `redacao.js`). Método:
+  (1) `scripts/fichas_enem/auditar_redacao.py` (só lê; relatório em
+  `docs/status/revisao_auditoria/redacao.md`; hoje 0 apontamentos) confere campos, palavras-chave
+  x tema, fonte e link dos repertórios, os 5 elementos marcados da intervenção e recados internos;
+  `--links` testa os links, mas a rede desta sessão bloqueia planalto, ibge, senado etc. (erro de
+  conexão ali não é link quebrado; links **não testados**). (2) Leitura dos 24 contra o tema.
+  (3) Fatos duvidosos conferidos por WebSearch.
+  - 5 correções (direto no JSON + `scripts/redacao/empacotar.py`): 2023 rea, ADPF 976 dizia que o
+    STF "por unanimidade reconheceu o estado de coisas inconstitucional" (não confirmado; agora só o
+    que a fonte diz: referendo, plano da União, proibição do recolhimento de pertences);
+    2017 rea, dado da ISAPS sem ano (agora "dados de 2024"); 2015 rea, nota do professor sobre a
+    Lei do Piso ficou precisa (Lei 15.437/2026, nova fórmula de reajuste); 2025 reg, intervenção
+    com "(ação e meio)" juntos (separados); 2025 rea, "Cuide de" → "Cuidado com".
+  - Confirmados por busca: Lei 15.224/2025 revogou a 14.016 (2016 rea); sequenciamento coordenado
+    por Sacchi e Jaqueline Goes (2021 rea, Agência FAPESP 02/03/2020).
+  - Não conferidos (sem fonte acessível daqui; plausíveis): Ancine "8% dos municípios com cinema"
+    (2019 reg); IBGE sub-registro 2,59%/2,06% (2021 reg); resgatados em café (214) e cebola (194)
+    em 2024 (2025 Belém). Nenhum link testado.
+  - `revisado` segue `false`: o campo é da professora. **Nada publicado.**
+  - Próximo: fichas e redações não publicadas (2011-2015 e comentários de 2014 para trás), quando a
+    sessão de fichas entregar. Até lá esta sessão não tem trabalho pendente.
