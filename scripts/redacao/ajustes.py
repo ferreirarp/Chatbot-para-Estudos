@@ -15,6 +15,73 @@ Também é possível ajustar campos gerais da proposta com a chave "_proposta".
 """
 
 AJUSTES: dict[str, dict[str, dict]] = {
+    # 2007: tema em letras duplicadas no PDF ("OO ddeessaaffiioo..."); letras de música em duas colunas
+    # (versos de cada estrofe separados por " / "). Textos tirados das linhas do PDF, conferidos na imagem.
+    "2007_regular": {
+        "_manual": {
+            "paginas_pdf": [
+                2
+            ],
+            "tema": "O desafio de se conviver com a diferença",
+            "instrucoes": [
+                "Observações:",
+                "• Seu texto deve ser escrito na modalidade padrão da língua portuguesa.",
+                "• O texto não deve ser escrito em forma de poema (versos) ou narração.",
+                "• O texto com até 7 (sete) linhas escritas será considerado texto em branco.",
+                "• O rascunho pode ser feito na última página deste Caderno.",
+                "• A redação deve ser passada a limpo na folha própria e escrita a tinta."
+            ],
+            "textos_motivadores": [
+                {
+                    "numero": "1",
+                    "visual": True,
+                    "transcrito_da_imagem": False,
+                    "texto": [],
+                    "fonte": "",
+                    "descricao": "Faixa de fotos no alto da página, atrás do título: rostos de pessoas de várias idades e origens — uma jovem, um idoso de chapéu, um bebê, crianças negras, um rosto indígena e um homem de traços orientais com chapéu.",
+                    "regiao": {
+                        "pagina": 1,
+                        "x0": 40,
+                        "x1": 552,
+                        "top": 24,
+                        "bottom": 116
+                    }
+                },
+                {
+                    "numero": "2",
+                    "visual": False,
+                    "transcrito_da_imagem": False,
+                    "texto": [
+                        "Ninguém = Ninguém",
+                        "Há tantos quadros na parede / há tantas formas de se ver o mesmo quadro / há tanta gente pelas ruas / há tantas ruas e nenhuma é igual a outra / (ninguém = ninguém) / me espanta que tanta gente sinta / (se é que sente) a mesma indiferença",
+                        "há tantos quadros na parede / há tantas formas de se ver o mesmo quadro / há palavras que nunca são ditas / há muitas vozes repetindo a mesma frase / (ninguém = ninguém) / me espanta que tanta gente minta / (descaradamente) a mesma mentira",
+                        "todos iguais, todos iguais / mas uns mais iguais que os outros"
+                    ],
+                    "fonte": "Engenheiros do Hawaii"
+                },
+                {
+                    "numero": "3",
+                    "visual": False,
+                    "transcrito_da_imagem": False,
+                    "texto": [
+                        "Uns Iguais Aos Outros",
+                        "Os homens são todos iguais / (...) / Brancos, pretos e orientais / Todos são filhos de Deus / (...) / Kaiowas contra xavantes / Árabes, turcos e iraquianos / São iguais os seres humanos / São uns iguais aos outros, são uns iguais aos outros / Americanos contra latinos / Já nascem mortos os nordestinos / Os retirantes e os jagunços / O sertão é do tamanho do mundo / Dessa vida nada se leva / Nesse mundo se ajoelha e se reza / Não importa que língua se fala / Aquilo que une é o que separa / Não julgue pra não ser julgado / (...) / Tanto faz a cor que se herda / (...) / Todos os homens são iguais / São uns iguais aos outros, são uns iguais aos outros"
+                    ],
+                    "fonte": "Titãs"
+                },
+                {
+                    "numero": "4",
+                    "visual": False,
+                    "transcrito_da_imagem": False,
+                    "texto": [
+                        "A cultura adquire formas diversas através do tempo e do espaço. Essa diversidade se manifesta na originalidade e na pluralidade de identidades que caracterizam os grupos e as sociedades que compõem a humanidade. Fonte de intercâmbios, de inovação e de criatividade, a diversidade cultural é, para o gênero humano, tão necessária como a diversidade biológica para a natureza. Nesse sentido, constitui o patrimônio comum da humanidade e deve ser reconhecida e consolidada em benefício das gerações presentes e futuras."
+                    ],
+                    "fonte": "UNESCO. Declaração Universal sobre a Diversidade Cultural."
+                }
+            ],
+            "proposta": "Todos reconhecem a riqueza da diversidade no planeta. Mil aromas, cores, sabores, texturas, sons encantam as pessoas no mundo todo; nem todas, entretanto, conseguem conviver com as diferenças individuais e culturais. Nesse sentido, ser diferente já não parece tão encantador. Considerando a figura e os textos acima como motivadores, redija um texto dissertativo-argumentativo a respeito do seguinte tema. O desafio de se conviver com a diferença. Ao desenvolver o tema proposto, procure utilizar os conhecimentos adquiridos e as reflexões feitas ao longo de sua formação. Selecione, organize e relacione argumentos, fatos e opiniões para defender seu ponto de vista e suas propostas, sem ferir os direitos humanos."
+        },
+    },
     # 2008: só o enunciado de baixo é texto no PDF; o desenho e o texto motivador são imagem.
     # A prova não escreve um "tema": pede que se escolha uma de três ações (o campo tema resume isso).
     "2008_regular": {
@@ -949,7 +1016,7 @@ AJUSTES: dict[str, dict[str, dict]] = {
 
 # Propostas já comparadas, texto a texto, com a imagem da página.
 CONFERIDOS: set[str] = {
-    "2008_regular", "2009_regular",
+    "2007_regular", "2008_regular", "2009_regular",
     "2010_regular", "2010_reaplicacao", "2011_regular", "2011_reaplicacao",
     "2012_regular", "2012_reaplicacao", "2013_regular", "2013_reaplicacao",
     "2014_regular", "2014_reaplicacao", "2015_regular", "2015_reaplicacao",

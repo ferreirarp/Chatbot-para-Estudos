@@ -63,4 +63,20 @@ formato em `docs/redacao.md`. A sessão front pode implementar (o status do fron
   Os 11 PDFs (prova amarela, caderno único) baixam de `download.inep.gov.br/educacao_basica/enem/provas/<ano>/<ano>_amarela.pdf`;
   o padrão apareceu em busca para 1998, 2000 e 2008, e os outros foram aceitos só depois de baixar do INEP com a capa certa.
   Registrados em `fontes.py`; páginas em `rascunho.PAGINAS_FIXAS` (1998-1999: pág. 1; 2000-2008: pág. 2).
-  **2008 pronta** (`_manual`: desenho e texto motivador são imagem; a prova não tem tema escrito). Próximo: 2007.
+  **2008 pronta** (`_manual`: desenho e texto motivador são imagem; a prova não tem tema escrito).
+- 18/12/2026: **2007 pronta** ("O desafio de se conviver com a diferença"; `_manual`; letras de música com versos
+  separados por " / ").
+
+### Resumo para a próxima sessão (antes de compactar, 18/12/2026)
+- Feito: propostas de 2007 a 2026 (37). Revisão pedida à correção (2015 a 2007); comentários são da sessão de
+  fichas (pedido em `fichas.md`). Nada publicado.
+- **Falta: 2006 a 1998** (só a prova amarela). PDFs já registrados em `scripts/redacao/fontes.py` e baixados por
+  `python3 scripts/redacao/fontes.py`; página em `rascunho.PAGINAS_FIXAS` (2000-2006: pág. 2 do PDF; 1998-1999:
+  pág. 1, no topo, dividindo a página com as questões).
+- Método que funcionou em 2007-2009: `python3 scripts/redacao/rascunho.py <id>` (imagem + `.cache/redacao/<id>.txt`),
+  ver a imagem `data/redacao/img/<id>_p1.png`, ampliar com `pdftoppm -r 200 -x -y -W -H` o que for pequeno,
+  escrever a proposta inteira em `ajustes.py` como `"_manual"` (gerada por um script Python com `json.dumps`, para
+  não errar aspas), pôr o id em `CONFERIDOS`, rodar `extrair.py --gravar <id>`, `recortar.py <id>`, olhar o recorte,
+  `empacotar.py` e conferir com o `node` (35+ propostas, todas com tema e imagem).
+- Cuidados: 2006 tem o tema em letras duplicadas ("OO PPOODDEERR..."), como 2007; 1998 tem fonte embaralhada (texto do
+  PDF ilegível, transcrever da imagem); textos sem número na prova recebem 1, 2, 3.

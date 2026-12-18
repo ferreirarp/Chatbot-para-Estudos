@@ -1,4 +1,4 @@
-## Pedido da redação (18/12/2026): revisar as propostas de redação de 2015 a 2008
+## Pedido da redação (18/12/2026): revisar as propostas de redação de 2015 a 2007
 - `data/redacao/propostas/` de 2015 a 2010 (regular e reaplicação) e 2009 (só regular; de 2013 para trás os textos não têm
   número na prova e foram numerados 1, 2, 3... por nós; os temas de 2012 a 2010 vêm em maiúsculas na
   prova e foram gravados em letra normal no campo `tema`; em 2011 regular o tema e o parágrafo da
