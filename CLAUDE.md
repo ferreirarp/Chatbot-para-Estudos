@@ -5,6 +5,7 @@
 - Não agende verificações automáticas nem fique esperando.
 - Subagentes só quando eu pedir.
 - Nunca grave senhas, códigos ou dados de cartão neste arquivo.
+- **Nada é publicado na página do banco** (https://claude.ai/artifact/MYpQXjDMU9jRVsX3QY4oN7) antes da minha revisão completa das questões e dos comentários, e só depois com o meu sim. Vale para todas as sessões e para qualquer arquivo da página (regra de 18/12/2026).
 
 ## Situação desta tarefa (sessão coordenadora, 14/12/2026)
 - **Objetivo:** banco de questões do ENEM (todas as provas, regular + reaplicação, 2026 para trás), com metadados do INEP, fichas de comentário (aluno e professor) e página publicada em https://claude.ai/artifact/MYpQXjDMU9jRVsX3QY4oN7. Branch único: `claude/enem-question-extraction-e6x0c5`. Sem PR.
