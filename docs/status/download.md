@@ -89,3 +89,9 @@
     2. Para provas sem candidatos na amostra (2011 2ª, 2014 3ª), aceitar a escala sem conferir, em vez de ler 6 milhões de linhas pela rede: cerca de 1 h por ano.
     3. Os itens 1998-2008 e matrizes múltiplas estão em `docs/status/problemas-front-back.md` (Back).
   - Mudança feita fora da área (autorizada pela Roberta): `scripts/importar_microdados.py`, linha ~398, `r.get("TP_LINGUA")`.
+- 18/12/2026: **1998-2008: PDFs baixados** (passo 1 e 2 da tarefa nova; a Roberta autorizou o início).
+  - Fonte: páginas `provas-e-gabaritos/<ano>` do Inep (www.gov.br; sem "www" o endereço não resolve daqui). Cada ano tem **um só arquivo**: `https://download.inep.gov.br/educacao_basica/enem/provas/<ano>/<ano>_amarela.pdf` (caderno amarelo, o da correção oficial até 2008). Sem gabarito separado, sem outras cores, sem 2ª aplicação.
+  - Baixados com `baixar()` em `.cache/enem/<ano>/<ano>_amarela.pdf` (fora do git). Todos têm texto selecionável; página A4 (595 x 842 pt), perfil novo para a back.
+  - Páginas: 1998 21, 1999 19, 2000 13, 2001 12, 2002 23, 2003 23, 2004 22, 2005 23, 2006 20, 2007 20, 2008 20. A redação está no mesmo caderno (proposta nas primeiras páginas ou no fim).
+  - **O gabarito NÃO está nos PDFs** (a palavra só aparece nas instruções da capa). Próximo passo: ver se os microdados de 1998-2008 do Inep trazem o gabarito (como o ITENS_PROVA fez em 2009-2011); se não, procurar gabarito oficial em outra página do Inep.
+  - Formato antigo: 63 questões num dia só (contagem por ano a conferir na extração) e matriz de 5 competências / 21 habilidades (já anotado em `problemas-front-back.md`, Back).
