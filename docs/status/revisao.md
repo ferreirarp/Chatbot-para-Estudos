@@ -116,3 +116,7 @@
     juntado num único `scripts/fichas_enem/regra10/<prova>.json`). Depois: `regra10.py aplicar`,
     `regra10.py checar`, `scripts/comentarios.py`, commit por prova, publicar só os .js mudados.
   - O scratchpad não guarda mais nada único: as parciais do banco de 200 já estão no complemento.
+- 18/12/2026: **Nova ordem (dona):** antes das fichas não publicadas (2011-2015), refazer a
+  revisão das fichas já publicadas (2016-2026 e banco de 200; 4 270 fichas, 3 899 com
+  habilidade). Nada vai para a página sem revisão completa e o sim da dona (CLAUDE.md).
+  Escopo da nova revisão: aguardando a escolha da dona.
