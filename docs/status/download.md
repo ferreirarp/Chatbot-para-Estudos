@@ -55,3 +55,17 @@
   - Além do checar: 2009 D1 Q42, Q45, Q73 sem alternativas completas; 2010 2ª aplic. D1 Q58 vazia, D2 "Q9" falsa (apagar), Q109 e Q111 vazias; perdas de texto anotadas para a back (D1 Q10 Q59; D2 Q108 Q112-114).
   - O banco (`gerar_banco.py`) não foi regenerado nesta sessão.
   - Falta na área download: 2011 2ª aplicação e 2014 3ª aplicação (esperando a back).
+- 18/12/2026: **2011 2ª aplicação (D1 CD3, D2 CD6) e 2014 3ª aplicação (D1 CD3, D2 CD6): extraídos e estruturados** (commit "download: 2011 2ª aplicação e 2014 3ª aplicação extraídas e estruturadas"). Números iguais ao teste da back:
+  - 2011 D1 90 questões (Q85 sem 5 alt., 4 a revisar); 2011 D2 95 (Q153 Q163 Q167 Q180 sem 5 alt., 38 a revisar).
+  - 2014 3ª D1 90 (2 a revisar; "(cid:" em Q53 Q56 Q62 Q73 Q80); 2014 3ª D2 95 (Q99 Q100 sem 5 alt., 8 a revisar; "(cid:" em Q95 Q126 Q174).
+- 18/12/2026: **EM ANDAMENTO — microdados de 2011 e 2014.**
+  - 1ª tentativa (`timeout 2400`) parou nas duas sem gravar os arquivos das provas novas. As escalas foram regravadas sem mudança. Motivo: a amostra dirigida lê o arquivo de resultados pela rede e não achou 40 candidatos dos códigos novos em 40 min.
+  - Os caches parciais `amostra_codigos_*` foram apagados. Defeito anotado em `docs/status/back.md`.
+  - 2ª tentativa iniciada às ~16h50 de 18/12, as duas em paralelo, `timeout 7000`; logs em `micro2_<ano>.log`, no scratchpad da sessão (temporário).
+  - **Para retomar (sessão nova):**
+    1. Ver se ainda roda: `pgrep -af importar_microdados`. Se rodando, parar e esperar o aviso.
+    2. Se acabou, conferir `ls data/enem/oficial/ | grep -E "2011_reap|2014_terc"`; devem existir 4 arquivos novos.
+    3. Se não existirem, rodar de novo: `python3 scripts/importar_microdados.py --ano 2011` (depois 2014). Antes, apagar `.cache/enem/<ano>/microdados/amostra_codigos_*` que tenha os códigos novos (133-136 / 223-230) e possa estar pela metade.
+    4. Conferir `git diff data/enem/oficial/`: nenhum arquivo `regular`/`reaplicacao` antigo de 2011/2014 pode mudar. Se mudar, parar e avisar a usuária.
+    5. Rodar `python3 scripts/ferramentas/checar.py 2011` e `2014`, registrar aqui as suspeitas dos 4 cadernos novos como "pronto para correção" (com a lista acima de questões sem 5 alt. e "(cid:"), commit e push.
+  - Depois disso a área download não tem importação pendente. Opcionais não pedidos: 2016 2ª aplicação (escolas ocupadas) e outros cadernos de cor da PPL.

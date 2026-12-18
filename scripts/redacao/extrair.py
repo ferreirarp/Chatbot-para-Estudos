@@ -125,8 +125,12 @@ def extrair(pid: str) -> dict:
     w_motiv = achar(ordem, "TEXTOS MOTIVADORES")
     w_prop = achar(ordem, "PROPOSTA DE REDAÇÃO")
     # cabeçalhos "TEXTO I", "TEXTO II"... (a palavra seguinte na mesma linha é o número)
-    cab = []
-    for i, w in enumerate(ordem[:-1]):
+    # Até 2013 os textos não têm cabeçalho "TEXTO I"; o leiaute é livre (título próprio,
+    # imagens lado a lado). Nesses anos, ajustes.py declara a região de cada texto em "_blocos":
+    # lista de (numero, top, bottom, x0, x1), em pontos da página, na ordem da prova.
+    manuais = AJUSTES.get(pid, {}).get("_blocos")
+    cab = [{"numero": n, "top": t, "bottom": t, "x0": x0} for n, t, _, x0, _ in manuais or []]
+    for i, w in enumerate([] if manuais else ordem[:-1]):
         prox = ordem[i + 1]
         # 2015 imprime "TExTO" (versalete): compara em maiúsculas, mas exige o "T" maiúsculo
         if w["text"].upper() == "TEXTO" and w["text"][0] == "T" and (prox["text"] in ROMANOS or prox["text"] in ARABICOS) and abs(prox["top"] - w["top"]) < 2:
@@ -152,7 +156,9 @@ def extrair(pid: str) -> dict:
     # Duas colunas com cabeçalhos desencontrados (2025+): um cabeçalho da direita
     # que não tem par na mesma altura do lado esquerdo.
     desencontrado = any(all(abs(d["top"] - c["top"]) >= 3 for c in cab if c not in direita) for d in direita)
-    if desencontrado:
+    if manuais:  # regiões declaradas à mão (até 2013): o bloco começa no título do texto
+        blocos = [(c, top, bottom, x0, x1) for c, (_, top, bottom, x0, x1) in zip(cab, manuais)]
+    elif desencontrado:
         meio = min(d["x0"] for d in direita) - 5
         for col, (xa, xb) in enumerate([(0, meio), (meio, largura)]):
             da_col = sorted([c for c in cab if (c["x0"] > largura * 0.4) == bool(col)], key=lambda c: c["top"])
@@ -232,6 +238,8 @@ def extrair(pid: str) -> dict:
             instr.append(t)
         else:
             instr[-1] += " " + t
+    # 2012: palavra em negrito seguida de vírgula/ponto vira "tinta , na" (palavras separadas no PDF)
+    instr = [re.sub(r" ([,.;:])", r"\1", t) for t in instr]
 
     # Proposta: do título até o fim (até 2024) ou até o 1º texto (2025+)
     lim_prop = primeiro if proposta_em_cima else 10 ** 6
@@ -243,6 +251,8 @@ def extrair(pid: str) -> dict:
     if fim:
         proposta = proposta[:fim.end()]
     m = re.search(r"sobre o tema\s*[“\"](.+?)[”\"]", proposta)
+    if not m:  # 2014: tema sem aspas (só em negrito), até ", apresentando"
+        m = re.search(r"sobre o tema\s+(.+?),\s*apresentando", proposta)
     return {
         "id": pid,
         "ano": ano,

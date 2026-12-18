@@ -15,6 +15,152 @@ Também é possível ajustar campos gerais da proposta com a chave "_proposta".
 """
 
 AJUSTES: dict[str, dict[str, dict]] = {
+    # 2012: textos sem número, como em 2013. A prova imprime o tema em MAIÚSCULAS;
+    # o campo "tema" fica em letra normal (o parágrafo "proposta" mantém o original).
+    "2012_regular": {
+        "_proposta": {"tema": "O movimento imigratório para o Brasil no século XXI"},
+        "_blocos": [
+            ("1", 155, 240, 0, 628.1),    # texto do Museu da Imigração
+            ("2", 258, 540, 58, 255),     # mapa "Novo lar" (rota dos haitianos)
+            ("3", 262, 540, 255, 628.1),  # notícia; o título, centrado sobre o mapa e a notícia, vem no "prefixo"
+            ("4", 545, 664, 0, 628.1),    # "Trilha da Costura"
+        ],
+        "2": {
+            "visual": True,
+            "transcrito_da_imagem": True,
+            "texto": [
+                "NOVO LAR",
+                "Rota de migração dos haitianos para o Brasil: Porto Príncipe (Haiti) → Panamá → Quito (Equador) "
+                "→ Lima (Peru) → Brasileia (AC) → Porto Velho (RO).",
+                "De Porto Velho, os haitianos seguem para São Paulo, Minas Gerais e Paraná.",
+                "Fonte: Ministério da Justiça",
+            ],
+            "fonte": "Disponível em: http://mg1.com.br. Acesso em: 19 jul. 2012.",
+            "descricao": "Mapa do norte da América do Sul e do Caribe com uma linha de setas que sai do Haiti, "
+                         "passa pelo Panamá, desce pelo litoral do Pacífico até Lima e entra no Brasil pelo Acre; "
+                         "de Porto Velho saem duas setas para o interior do país. No canto, a silhueta de uma pessoa.",
+        },
+        "3": {"prefixo": ["Acre sofre com invasão de imigrantes do Haiti"]},
+    },
+    "2012_reaplicacao": {
+        "_proposta": {"tema": "O grupo fortalece o indivíduo?"},
+        "_blocos": [
+            ("1", 153, 428, 58, 628.1),   # "Nasce um grande movimento" + foto da greve (58: sem a moldura da página)
+            ("2", 433, 520, 0, 628.1),    # "Corinthians Campeão da Libertadores..."
+            ("3", 525, 652, 0, 628.1),    # "Marcha das vadias"
+        ],
+        "1": {
+            "visual": True,
+            "descricao": "Abaixo do texto, foto em preto e branco de bancárias sentadas na calçada, em frente a "
+                         "uma agência, sob uma faixa com os dizeres \"ESTAMOS EM GREVE\" e cartazes iguais "
+                         "colados na fachada.",
+        },
+    },
+    # 2013: textos sem número na prova; numerados 1, 2, 3... na ordem da página.
+    # "_blocos" = (numero, top, bottom, x0, x1) de cada texto, em pontos (ver .cache/redacao/<id>.txt).
+    "2013_regular": {
+        "_blocos": [
+            ("1", 158, 281, 0, 628.1),    # "Qual o objetivo da 'Lei Seca ao volante'?"
+            ("2", 286, 485, 0, 330),      # cartaz "Não deixe a bebida mudar o seu destino"
+            ("3", 286, 485, 330, 628.1),  # quadro "Lei Seca em números"
+            ("4", 487, 648, 0, 628.1),    # "Repulsão magnética a beber e dirigir"
+        ],
+        "2": {
+            "visual": True,
+            "transcrito_da_imagem": True,
+            "texto": [
+                "NÃO DEIXE A BEBIDA MUDAR O SEU DESTINO",
+                "DIRIGIR ALCOOLIZADO É CRIME E PODE DAR CADEIA",
+                "EMERGÊNCIA: 191 · Polícia Rodoviária Federal · Ministério da Justiça · Governo Federal",
+            ],
+            "fonte": "Disponível em: www.brasil.gov.br. Acesso em: 20 jun. 2013.",
+            "descricao": "Cartaz de campanha: um carro com a frente amassada encostado num grande copo de "
+                         "chope, como se tivesse batido nele, numa estrada sob céu escuro.",
+        },
+        "3": {
+            "visual": True,
+            "transcrito_da_imagem": True,
+            "texto": [
+                "LEI SECA EM NÚMEROS",
+                "-13%: atendimento hospitalar (Fonte: Secretaria Municipal de Saúde (RJ)).",
+                "97%: aprovaram o uso dos bafômetros (Fonte: IBPS).",
+                "-27%: vítimas de acidente no Grande Rio (Fonte: ISP - RJ).",
+                "-6,2%: média nacional de redução de vítimas fatais (Fonte: DataSUS).",
+            ],
+            "fonte": "Disponível em: www.operacaoleisecarj.rj.gov.br. Acesso em: 20 jun. 2013 (adaptado).",
+            "descricao": "Quadro com quatro ícones, cada um sobre o seu número: cruz de hospital, garrafa e "
+                         "taça cortadas por um traço de proibido, ambulância e lápides.",
+        },
+    },
+    "2013_reaplicacao": {
+        "_blocos": [
+            ("1", 172, 320, 0, 628.1),    # "Cooperativas e desenvolvimento sustentável"
+            ("2", 325, 388, 0, 628.1),    # faixa "As cooperativas ajudam a construir um mundo melhor"
+            ("3", 395, 550, 0, 215),      # cartaz "Doe seu lixo"
+            ("4", 395, 550, 215, 628.1),  # depoimento de Marli
+        ],
+        "2": {
+            "visual": True,
+            "transcrito_da_imagem": True,
+            "texto": ["AS COOPERATIVAS AJUDAM A CONSTRUIR UM MUNDO MELHOR"],
+            "descricao": "Faixa com o título escrito sobre uma linha horizontal, com pequenas figuras humanas "
+                         "que parecem empurrar e sustentar a linha.",
+        },
+        "3": {
+            "visual": True,
+            "transcrito_da_imagem": True,
+            "texto": ["DOE SEU LIXO"],
+            "fonte": "Disponível em: www.doeseulixo.org.br. Acesso em: 20 jun. 2013.",
+            "descricao": "Cartaz em preto e branco: silhueta de uma pessoa com a mão sobre uma lixeira onde "
+                         "está escrito \"DOE SEU LIXO\".",
+        },
+        "4": {
+            "texto": [
+                "“Porque nós somos os médicos do planeta, o planeta está doente e o ser humano está adoecendo "
+                "cada vez mais. Quanto menos ele trata o lixo, mais ele adoece o planeta. E nós estamos aqui "
+                "fazendo um trabalho digno. De fazer com que aquelas pessoas que ainda não têm consciência, bem, "
+                "vamos esperar que elas tenham, mas enquanto isso nós vamos fazendo esse trabalho”.",
+                "Marli, membro de uma cooperativa de catadores de lixo instalada no centro de São Paulo.",
+            ],
+        },
+    },
+    "2014_regular": {
+        "II": {
+            "visual": True,
+            "transcrito_da_imagem": True,
+            "texto": [
+                "A PUBLICIDADE PARA CRIANÇAS NO MUNDO",
+                "Proibido (não é permitido nenhum tipo de publicidade para crianças): Québec (Canadá), Noruega.",
+                "Proibição parcial (comerciais são proibidos em certos horários ou para determinadas faixas "
+                "etárias): Reino Unido, Suécia, Irlanda, Dinamarca, Bélgica, Itália, Coreia do Sul, Chile.",
+                "Personagens (famosos e personagens de desenhos não podem aparecer em anúncios de alimentos "
+                "infantis): Reino Unido, Suécia.",
+                "Alerta (mensagens recomendam consumo moderado e alimentação saudável): França, Chile.",
+                "Autorregulamentação (não há leis nacionais, o setor cria normas e faz acordos com o governo): "
+                "Estados Unidos, Brasil, Austrália.",
+                "Fontes: OMS e Conar/2013",
+            ],
+            "fonte": "Disponível em: www1.folha.uol.com.br. Acesso em: 24 jun. 2014 (adaptado).",
+            "descricao": "Mapa-múndi com etiquetas nos países citados; cada etiqueta tem um ou dois ícones "
+                         "(mão aberta = proibido; dedo apontando = proibição parcial; orelhas de camundongo = "
+                         "personagens; sinal de alerta; aperto de mãos = autorregulamentação), explicados na "
+                         "legenda abaixo do mapa.",
+        },
+    },
+    "2014_reaplicacao": {
+        "II": {
+            "visual": True,
+            "transcrito_da_imagem": True,
+            "texto": [
+                "É UM NOVO PROCEDIMENTO PARA EVITAR O “ROLEZINHO” NO SHOPPING. POR FAVOR, A CARTEIRA DE "
+                "IDENTIDADE E O EXTRATO BANCÁRIO!!!",
+            ],
+            "fonte": "Disponível em: http://altamiroborges.blogspot.com.br. Acesso em: 16 jun. 2014.",
+            "descricao": "Charge assinada por Duke: na porta de vidro de um shopping, um segurança de uniforme, "
+                         "óculos escuros e rádio na mão fala a frase do balão para dois rapazes, um de mochila e "
+                         "outro de boné e camiseta listrada, que o olham surpresos.",
+        },
+    },
     "2015_regular": {
         "II": {
             "visual": True,
@@ -574,7 +720,8 @@ AJUSTES: dict[str, dict[str, dict]] = {
 
 # Propostas já comparadas, texto a texto, com a imagem da página.
 CONFERIDOS: set[str] = {
-    "2015_regular", "2015_reaplicacao",
+    "2012_regular", "2012_reaplicacao", "2013_regular", "2013_reaplicacao",
+    "2014_regular", "2014_reaplicacao", "2015_regular", "2015_reaplicacao",
     "2016_regular", "2016_reaplicacao", "2017_regular", "2017_reaplicacao",
     "2018_regular", "2018_reaplicacao",
     "2019_regular", "2019_reaplicacao",

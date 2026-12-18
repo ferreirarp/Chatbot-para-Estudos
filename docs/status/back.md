@@ -307,3 +307,8 @@ Quando estiver pronto, anote aqui; a sessão download roda de novo.
   Varredura de `separadores()` em todos os 76 PDFs do cache: só 2013 e 2014 3ª aplicação.
 - **Para o front (anotado em front.md):** a página só acha imagens de "regular|reaplicacao|belem".
 - **18/12/2026 (download):** `importar_microdados.py` linha ~398: `r["TP_LINGUA"]` → `r.get("TP_LINGUA")` (2009 não tem a coluna; dava KeyError). Mudança mínima, autorizada pela usuária; 2009 importado com ela.
+
+### Nota da sessão download (18/12/2026): `amostra_dirigida` aceita arquivo pela metade
+- Em `scripts/importar_microdados.py`, `amostra_dirigida()` grava o cache `amostra_codigos_*.csv` enquanto lê e, na próxima vez, aceita qualquer arquivo com tamanho > 0. Se o processo for interrompido (aconteceu com `timeout 2400` em 2011 e 2014), sobra um arquivo incompleto que é reaproveitado como se estivesse completo.
+- Sugestão: gravar num arquivo temporário e renomear só no fim.
+- A leitura pela rede do arquivo de resultados é lenta: 40 minutos não bastaram para achar 40 candidatos dos códigos 133-136 (2011) e 223-230 (2014). Apaguei os dois caches parciais e rodei de novo com limite de cerca de 2 h.
