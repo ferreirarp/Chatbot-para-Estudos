@@ -5,7 +5,7 @@ Este documento diz **o que a página mostra** e **onde está cada dado**.
 
 ## 1. O que existe
 
-- 24 propostas de redação, 2015 a 2026: regular e reaplicação de cada ano, mais "Belém" em 2025.
+- 30 propostas de redação, 2012 a 2026: regular e reaplicação de cada ano, mais "Belém" em 2025.
   Tema, instruções, textos motivadores e fontes vêm do PDF oficial do INEP, conferidos à mão
   contra a imagem da página (`conferido: true`).
 - As 5 competências oficiais, a regra da nota e a definição de tangenciamento, copiadas da
@@ -24,7 +24,7 @@ Este documento diz **o que a página mostra** e **onde está cada dado**.
 **Imagens.** Cada caminho `data/redacao/img/<nome>.png` existe como arquivo no repositório.
 Na página publicada (que não serve as PNGs soltas), use o pacote da proposta:
 `data/redacao/pacotes/<id>.json` = `{ "<nome>.png": "data:image/png;base64,..." }`.
-São 24 pacotes (um por proposta, ~20 MB no total). Eles **não vão para o git**: rode
+São 30 pacotes (um por proposta, ~20 MB no total). Eles **não vão para o git**: rode
 `empacotar.py` antes de publicar. Mesma lógica de `pacoteDe()` da página: tente o arquivo; se der
 erro, busque o pacote pelo `id` da proposta e troque o `src` pelo data URL.
 
@@ -38,7 +38,7 @@ erro, busque o pacote pelo `id` da proposta e troque o `src` pelo data URL.
     nota: "texto",            // como se soma a nota (0 a 200 por competência, total 1000)
     tangenciamento: "texto"   // definição oficial
   },
-  propostas: [ ...24, do ano mais recente para o mais antigo... ],
+  propostas: [ ...30, do ano mais recente para o mais antigo... ],
   comentarios: { "<id>": { ... } }   // só os temas que já têm comentário
 }
 ```
@@ -48,9 +48,9 @@ erro, busque o pacote pelo `id` da proposta e troque o `src` pelo data URL.
 | Campo | Tipo | O que é |
 |---|---|---|
 | `id` | texto | `"2026_regular"`, `"2025_belem"`, `"2019_reaplicacao"` |
-| `ano` | número | 2015 a 2026 |
+| `ano` | número | 2012 a 2026 |
 | `aplicacao` | texto | `regular`, `reaplicacao` ou `belem` |
-| `tema` | texto | o tema, sem aspas |
+| `tema` | texto | o tema, sem aspas (2012 imprime em maiúsculas; aqui fica em letra normal) |
 | `proposta` | texto | o parágrafo "A partir da leitura dos textos motivadores..." |
 | `instrucoes` | lista de textos | itens numerados ("1. ...", "4.1. ..."); alguns anos têm 7, outros 8 |
 | `textos_motivadores` | lista | ver abaixo, já em ordem (I, II, III... ou 1, 2, 3...) |
@@ -63,7 +63,7 @@ erro, busque o pacote pelo `id` da proposta e troque o `src` pelo data URL.
 
 | Campo | Tipo | O que é |
 |---|---|---|
-| `numero` | texto | `"I"`, `"II"`... ou `"1"`, `"2"`... (2026 usa algarismos) |
+| `numero` | texto | `"I"`, `"II"`... ou `"1"`, `"2"`... (2026 usa algarismos; até 2013 a prova não numera os textos e eles recebem 1, 2, 3... na ordem da página, com o título do texto no 1º parágrafo) |
 | `texto` | lista de parágrafos | pode ser vazia (foto sem texto) |
 | `fonte` | texto | a referência como está na prova (pode ser vazia) |
 | `visual` | sim/não | o texto é (ou contém) imagem: mapa, gráfico, cartaz, foto, infográfico |
@@ -143,7 +143,8 @@ Na tela: título "Comentário" e, se `revisado` for `false`, o aviso
 scripts/redacao/fontes.py      baixa os PDFs do INEP para .cache/enem/<ano>/
 scripts/redacao/rascunho.py    acha a página da proposta, gera <id>_p1.png e um texto bruto
 scripts/redacao/extrair.py     separa tema, instruções e textos; --gravar aplica ajustes.py
-scripts/redacao/ajustes.py     correções feitas à mão, conferidas na imagem (transcrições, descrições)
+scripts/redacao/ajustes.py     correções feitas à mão, conferidas na imagem (transcrições, descrições);
+                               "_blocos" declara a região de cada texto quando a prova não numera (até 2013)
 scripts/redacao/recortar.py    recorta os textos visuais em PNG
 scripts/redacao/empacotar.py   gera redacao.js e os pacotes de imagens
 ```

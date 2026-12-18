@@ -1,9 +1,12 @@
-## Pedido da redação (18/12/2026): revisar as propostas de redação de 2015
-- `data/redacao/propostas/2015_regular.json` e `2015_reaplicacao.json`, contra as imagens
-  `data/redacao/img/2015_*_p1.png` (tema, instruções, textos, fontes) e os recortes `2015_*_texto*.png`
+## Pedido da redação (18/12/2026): revisar as propostas de redação de 2015 a 2012
+- `data/redacao/propostas/` de 2015, 2014, 2013 e 2012 (regular e reaplicação; 2013 e 2012 têm textos
+  sem número na prova, numerados 1, 2, 3... por nós; o tema de 2012 vem em maiúsculas na prova e foi
+  gravado em letra normal no campo `tema`), contra as imagens `data/redacao/img/<id>_p1.png` (tema, instruções, textos, fontes) e os recortes `2015_*_texto*.png`
   (transcrições e descrições dos textos visuais).
 - Correções: em `scripts/redacao/ajustes.py` (nunca direto no JSON) e depois
-  `python3 scripts/redacao/extrair.py --gravar 2015_regular 2015_reaplicacao`. Ou anote aqui que a redação aplica.
+  `python3 scripts/redacao/extrair.py --gravar <id>` seguido de `python3 scripts/redacao/recortar.py <id>`
+  (o `--gravar` apaga o campo `imagem`; o recorte o devolve) e `python3 scripts/redacao/empacotar.py`. Ou anote aqui que a redação aplica.
+- 2014, 2013 e 2012 ainda sem comentários (esperando esta revisão).
 - Atenção: os comentários de 2015 já foram escritos (antes da nova ordem de trabalho); se a revisão
   mudar algo de conteúdo, avise aqui para a redação ajustar o comentário.
 
