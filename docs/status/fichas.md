@@ -69,8 +69,19 @@
   Regras: só os anos cujas propostas a correção (ENEM 2) revisou e **liberou** em
   `docs/status/correcao.md`; nada antes disso; nada publicado sem o sim da Roberta. A redação (ENEM 5)
   só baixa propostas e não comenta mais.
-  - Situação em 18/12: nenhum ano liberado ainda (em `correcao.md` só está o pedido de revisão de
-    2015 a 2011). Os comentários de 2015 já existem (escritos pela redação antes da nova ordem); se a
-    revisão mudar a proposta, ajustar o comentário aqui.
+  - Situação em 18/12 (atualizada à noite): a correção **liberou 2007 a 2026** (37 propostas; ver
+    `correcao.md`, linha de 18/12). Nenhuma proposta mudou, então os 24 comentários existentes
+    (2015 a 2026, todos `revisado: false`) não precisam ser refeitos por causa da revisão.
+  - **Próximo passo (retomar aqui):** escrever os comentários que faltam, 13 propostas:
+    2007, 2008, 2009 e 2010 a 2014 (regular e reaplicação; 2007-2009 só regular). Formato e regras em
+    `docs/redacao.md`; comparar com um comentário pronto (ex.: `data/redacao/comentarios/2015_regular.json`).
+    Em 2008 o tema é resumo nosso (a prova não tem tema escrito): o comentário deve deixar isso claro.
+    Não publicar nada; a revisão dos comentários é etapa seguinte (ordem de trabalho do CLAUDE.md).
+  - Pendente de outra área: a ENEM 5 (redação) ainda precisa ser avisada de que não comenta mais
+    (pedido feito à sessão que mandou a mudança; não editei `redacao.md`, que é dela).
+- 18/12/2026 (fim do dia, antes do /clear): **nada em andamento, tudo commitado.** Duas frentes abertas,
+  esperando a Roberta escolher a ordem: (a) a pergunta pendente acima (revisar as contas de MT do 2º dia
+  de 2015 e depois fichas do 1º dia de 2015, ainda não escritas); (b) os 13 comentários de redação
+  que faltam (2007-2014).
 
 - 18/12/2026 (correção): propostas de redação de **2007 a 2026 revisadas e liberadas para comentar** (ver `docs/status/correcao.md`). Nenhuma mudou de conteúdo, então os comentários de 2015 não precisam ser refeitos por causa da revisão. Atenção em 2008: o tema é resumo nosso (a prova não tem tema escrito).

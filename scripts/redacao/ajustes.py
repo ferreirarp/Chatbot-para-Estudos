@@ -15,6 +15,73 @@ Também é possível ajustar campos gerais da proposta com a chave "_proposta".
 """
 
 AJUSTES: dict[str, dict[str, dict]] = {
+    # 2006: tema em letras duplicadas no PDF ("OO PPOODDEERR..."); textos sem número (1-4 na ordem da página);
+    # a foto do livro tem fonte própria e virou o texto 2. Texto das linhas do PDF, conferido na imagem.
+    "2006_regular": {
+        "_manual": {
+        "paginas_pdf": [
+            2
+        ],
+        "tema": "O poder de transformação da leitura",
+        "instrucoes": [
+            "Observações:",
+            "• Seu texto deve ser escrito na modalidade padrão da língua portuguesa.",
+            "• O texto não deve ser escrito em forma de poema (versos) ou narração.",
+            "• O texto deve ter, no mínimo, 15 (quinze) linhas escritas.",
+            "• A redação deve ser desenvolvida na folha própria e apresentada a tinta.",
+            "• O rascunho pode ser feito na última página deste Caderno."
+        ],
+        "textos_motivadores": [
+            {
+                "numero": "1",
+                "visual": False,
+                "transcrito_da_imagem": False,
+                "texto": [
+                    "Uma vez que nos tornamos leitores da palavra, invariavelmente estaremos lendo o mundo sob a influência dela, tenhamos consciência disso ou não. A partir de então, mundo e palavra permearão constantemente nossa leitura e inevitáveis serão as correlações, de modo intertextual, simbiótico, entre realidade e ficção.",
+                    "Lemos porque a necessidade de desvendar caracteres, letreiros, números faz com que passemos a olhar, a questionar, a buscar decifrar o desconhecido. Antes mesmo de ler a palavra, já lemos o universo que nos permeia: um cartaz, uma imagem, um som, um olhar, um gesto.",
+                    "São muitas as razões para a leitura. Cada leitor tem a sua maneira de perceber e de atribuir significado ao que lê."
+                ],
+                "fonte": "Inajá Martins de Almeida. O ato de ler. Internet: <www.amigosdolivro.com.br> (com adaptações)."
+            },
+            {
+                "numero": "2",
+                "visual": True,
+                "transcrito_da_imagem": False,
+                "texto": [],
+                "fonte": "Internet: <paineis.org>.",
+                "descricao": "Foto em preto e branco de mãos folheando um livro grosso e antigo, aberto, com as páginas cheias de texto em colunas.",
+                "regiao": {
+                    "pagina": 1,
+                    "x0": 64,
+                    "x1": 212,
+                    "top": 232,
+                    "bottom": 336
+                }
+            },
+            {
+                "numero": "3",
+                "visual": False,
+                "transcrito_da_imagem": False,
+                "texto": [
+                    "Minha mãe muito cedo me introduziu aos livros. Embora nos faltassem móveis e roupas, livros não poderiam faltar. E estava absolutamente certa. Entrei na universidade e tornei-me escritor. Posso garantir: todo escritor é, antes de tudo, um leitor."
+                ],
+                "fonte": "Moacyr Scliar. O poder das letras. In: TAM Magazine, jul./2006, p. 70 (com adaptações)."
+            },
+            {
+                "numero": "4",
+                "visual": False,
+                "transcrito_da_imagem": False,
+                "texto": [
+                    "Existem inúmeros universos coexistindo com o nosso, neste exato instante, e todos bem perto de nós. Eles são bidimensionais e, em geral, neles imperam o branco e o negro.",
+                    "Estes universos bidimensionais que nos rodeiam guardam surpresas incríveis e inimagináveis! Viajamos instantaneamente aos mais remotos pontos da Terra ou do Universo; ficamos sabendo os segredos mais ocultos de vidas humanas e da natureza; atravessamos eras num piscar de olhos; conhecemos civilizações desaparecidas e outras que nunca foram vistas por olhos humanos.",
+                    "Estou falando dos universos a que chamamos de livros. Por uns poucos reais podemos nos transportar a esses universos e sair deles muito mais ricos do que quando entramos."
+                ],
+                "fonte": "Internet: <www.amigosdolivro.com.br> (com adaptações)."
+            }
+        ],
+        "proposta": "Considerando que os textos acima têm caráter apenas motivador, redija um texto dissertativo a respeito do seguinte tema: O PODER DE TRANSFORMAÇÃO DA LEITURA. Ao desenvolver o tema proposto, procure utilizar os conhecimentos adquiridos e as reflexões feitas ao longo de sua formação. Selecione, organize e relacione argumentos, fatos e opiniões para defender seu ponto de vista e suas propostas, sem ferir os direitos humanos."
+    },
+    },
     # 2007: tema em letras duplicadas no PDF ("OO ddeessaaffiioo..."); letras de música em duas colunas
     # (versos de cada estrofe separados por " / "). Textos tirados das linhas do PDF, conferidos na imagem.
     "2007_regular": {
@@ -1016,7 +1083,7 @@ AJUSTES: dict[str, dict[str, dict]] = {
 
 # Propostas já comparadas, texto a texto, com a imagem da página.
 CONFERIDOS: set[str] = {
-    "2007_regular", "2008_regular", "2009_regular",
+    "2006_regular", "2007_regular", "2008_regular", "2009_regular",
     "2010_regular", "2010_reaplicacao", "2011_regular", "2011_reaplicacao",
     "2012_regular", "2012_reaplicacao", "2013_regular", "2013_reaplicacao",
     "2014_regular", "2014_reaplicacao", "2015_regular", "2015_reaplicacao",

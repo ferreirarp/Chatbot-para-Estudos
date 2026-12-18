@@ -6,6 +6,32 @@ dona fazer a revisão completa das questões e dos comentários. Só publicar de
 com o sim dela. A versão 77 (só `questoes.html`, 4 correções do front) foi publicada às
 16:33 UTC com o sim dela, e a ordem de parar chegou às 16:34 UTC, depois da publicação.
 
+## Para retomar depois do /clear (resumo de 18/12/2026)
+- **Estado:** `questoes.html` com as 4 correções de 18/12 (rótulo da aplicação vindo do dado,
+  PDF fora do claude.ai, troca de imagem em questões com blocos, imagens `terceira`), publicado
+  na versão 77. Nada do front está pendente de commit. `index.html` é outra página (chatbot
+  antigo), sem o banco: não precisa das correções do front.
+- **Ordem de trabalho (CLAUDE.md):** o front fica para o fim, salvo necessidade. Nada vai para a
+  página sem a revisão completa da dona e o sim dela.
+- **Fila do front, quando chegar a vez:**
+  1. Tela de redação (dados em `data/redacao/`, especificação em `docs/redacao.md`). Atenção:
+     desde 18/12 os comentários das redações são escritos pela sessão de fichas e só depois da
+     revisão da correção; a tela deve aceitar proposta sem comentário.
+  2. Tela "Dúvidas de correção" (pedido da sessão 2, seção abaixo), depois das importações.
+  3. Itens da seção Front de `docs/status/problemas-front-back.md` (hoje: redação 2008 com tema
+     resumido por nós; a tela deve indicar isso). A dona decide quais entram.
+- **Remover quando a back corrigir o dado:** em `rotuloAplicacao()` (`questoes.html` ~linha 669),
+  a exceção "2016 com reaplicação = 3ª aplicação". Conferir antes no banco gerado.
+- **Ideias não pedidas (só se a dona quiser):** repetir a habilidade (Hn) no início dos
+  "Comentários da questão"; miniatura da página na galeria (ela pode escolher no menu Compartilhar).
+- **Depende da dona:** testar os botões de "Manutenção do banco" na página publicada (conector
+  Claude Code Remote nunca testado de ponta a ponta).
+- **Trabalho de coordenação feito nesta sessão em 18/12, a pedido da dona:** regras novas no
+  `CLAUDE.md` (publicação, ordem de trabalho, registro de problemas); limpeza do `CLAUDE.md`
+  (situação da coordenadora em `docs/status/coordenacao.md`); `docs/plano.md` só com decisões e
+  pendências, histórico em `docs/historico.md`. Os status de fichas, revisão e back ainda citam
+  "plano.md, seção 4": essa seção está igual em `docs/historico.md`.
+
 ## 2026-12-14 · Teste de ponta a ponta (servidor local, /img/ bloqueado, como na publicada)
 
 Página testada: `questoes.html` do commit 95b739a, com os 224 pacotes `recortes_`/`originais_`
@@ -88,7 +114,7 @@ Pedido da dona. Montar **depois que todas as importações estiverem corrigidas*
 - Hoje são 11 dúvidas (2015 e 2012). A opção `pagina_subscrito` (tipo `indice_sublinhado`),
   se escolhida, vira pedido para o front: mostrar o que vem depois de "_" como subscrito.
 
-## Pedido da sessão back (16/12/2026): aplicação "terceira" (2014 3ª aplicação)
+## Pedido da sessão back (16/12/2026): aplicação "terceira" (2014 3ª aplicação) · FEITO em 18/12 (versão 77)
 - Os dados novos de 2014 usam `prova.aplicacao = "terceira"`, `prova.reaplicacao = true`,
   `prova.rotulo_aplicacao = "3ª aplicação"`, arquivos `terceira_D1_CD3`/`terceira_D2_CD6`.
 - `questoes.html` ~linha 587: a regex das imagens (`(?:regular|reaplicacao|belem)`) precisa de
