@@ -16995,5 +16995,38 @@
     },
     "atualizado": "2026-12-18",
     "nota": "Revisão das publicadas: imagem da 2ª linha mostrava o acento de 'mês' da linha seguinte; imagem cortada."
+  },
+  "2023-reaplicacao-D2-CD7-Q179": {
+    "campos": {
+      "blocos": [
+        {
+          "tipo": "texto",
+          "texto": "Em uma sala escura há um ponto luminoso, a mais\nde 3 metros de distância de uma parede, e um disco\npendurado, paralelo à parede, entre ela e o ponto\nluminoso. O disco encontra-se a 1 metro de distância do\nponto luminoso, projetando uma sombra S₁, em formato\nde círculo, na parede. Esse disco é afastado mais 2 m do\nponto luminoso, em direção à sombra e sem encostar na\nparede, projetando outra sombra S₂, também no formato\nde um círculo.\nSejam A₁ a área de S₁ e A₂ a área de S₂.\nO valor de A₁/A₂ é"
+        }
+      ]
+    },
+    "atualizado": "2026-12-18",
+    "nota": "Revisão das publicadas (apontado pela revisão em 14/12): fração 'A₁/A₂' estava quebrada ('A/A¹ é 2')."
+  },
+  "2023-reaplicacao-D2-CD7-Q172": {
+    "campos": {
+      "blocos": [
+        {
+          "tipo": "texto",
+          "texto": "O Torcidômetro é uma ferramenta para se entender\na dinâmica do crescimento ou encolhimento das torcidas\ndos times de futebol no país. O gráfico mostra a variação\npercentual, entre 1993 e 2007, das torcidas de cinco times\nnumerados em: I, II, III, IV e V."
+        },
+        {
+          "tipo": "figura",
+          "imagem": "data/enem/2023/img/blocos/reaplicacao_D2_CD7_Q172_ed1.png",
+          "motivo": "figura"
+        },
+        {
+          "tipo": "texto",
+          "texto": "Disponível em: www.netvasco.com.br. Acesso em: 25 fev. 2009.\nOs dados exibidos no gráfico indicam que a torcida que\napenas cresceu, entre fevereiro de 2006 e agosto de\n2007, foi a torcida do time"
+        }
+      ]
+    },
+    "atualizado": "2026-12-18",
+    "nota": "Revisão das publicadas (apontado pela revisão em 14/12): datas do eixo do gráfico tinham caído no texto; gráfico recortado de novo com o eixo e datas tiradas do texto."
   }
 }
