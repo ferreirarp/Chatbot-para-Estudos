@@ -22,7 +22,7 @@ passa o trabalho para a outra. Leia inteiro antes de começar.
   2019 os nomes no site não seguem o padrão: a página
   `https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos/<ano>`
   lista os links; renomeie para o padrão do extrator (`<ano>_PV_impresso_D1_CD1.pdf`,
-  `<ano>_GB_...`, `<ano>_PV_reaplicacao_PPL_D1_CD<n>.pdf`). Veja `docs/plano.md`, seção 4,
+  `<ano>_GB_...`, `<ano>_PV_reaplicacao_PPL_D1_CD<n>.pdf`). Veja `docs/historico.md`, seção 4,
   para o que foi feito em cada ano.
 - **Ferramentas:** `scripts/ferramentas/` (ver_questao.py, recortar.py, alts2.py,
   checar.py, banco.py) e `scripts/fichas_enem/ver.py`.
@@ -43,7 +43,7 @@ passa o trabalho para a outra. Leia inteiro antes de começar.
 | 1. Download | Baixa e importa os anos que faltam, em ordem decrescente (2015, 2014, ...): PDFs, perfil de página, extração, estruturação, detectores, microdados. | `data/enem/<ano>/` (anos novos), `data/enem/oficial/`, `.cache/` |
 | 2. Correção | Corrige os dados de cada ano importado (comparação visual com o PDF), junta em `edicoes.json` e regenera o banco. | `data/enem/edicoes/edicoes.json`, imagens `*_ed.png` |
 | 3. Fichas | Escreve as fichas dos anos corrigidos e completa os links de resolução que faltam (2016 primeiro). Segue a regra 10. | `scripts/fichas_enem/r<ano>*.py`, `data/enem/comentarios/<ano>_*` dos anos que estiver escrevendo |
-| 4. Revisão | Revisa o resultado final (questão + metadados + ficha), aplica a regra 10 às fichas já existentes (2016-2026 e o banco de 200), roda o fechamento (`comentarios.py`, `manutencao.py`, `gerar_banco.py`, `empacotar_recortes.py`) e **publica os dados**. | fichas já revisadas (depois que a sessão 3 entrega), `docs/plano.md` seção 4 |
+| 4. Revisão | Revisa o resultado final (questão + metadados + ficha), aplica a regra 10 às fichas já existentes (2016-2026 e o banco de 200), roda o fechamento (`comentarios.py`, `manutencao.py`, `gerar_banco.py`, `empacotar_recortes.py`) e **publica os dados** (só depois da revisão completa e com o sim da Roberta; ver `CLAUDE.md`). | fichas já revisadas (depois que a sessão 3 entrega), `docs/historico.md` seção 4 (o feito) e `docs/plano.md` (pendências) |
 | 5. Redação | Trabalha só nas redações (propostas, textos motivadores, competências, comentários). | `data/redacao/`, `scripts/redacao/`, `docs/redacao.md` |
 | 6. Front | A página `questoes.html` (interface, exportações, perfis, testes visuais) e a **publicação da página**. Implementa na página o que a sessão de redação especificar. | `questoes.html`, `index.html` |
 | 7. Back | Os scripts do pipeline (extrator, estruturador, importador, geração do banco, validadores) e os defeitos recorrentes do código. | `scripts/*.py` (exceto `fichas_enem/` e `redacao/`), `scripts/ferramentas/` |

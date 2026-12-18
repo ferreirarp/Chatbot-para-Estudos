@@ -15,6 +15,113 @@ Também é possível ajustar campos gerais da proposta com a chave "_proposta".
 """
 
 AJUSTES: dict[str, dict[str, dict]] = {
+    # 2007: tema em letras duplicadas no PDF ("OO ddeessaaffiioo..."); letras de música em duas colunas
+    # (versos de cada estrofe separados por " / "). Textos tirados das linhas do PDF, conferidos na imagem.
+    "2007_regular": {
+        "_manual": {
+            "paginas_pdf": [
+                2
+            ],
+            "tema": "O desafio de se conviver com a diferença",
+            "instrucoes": [
+                "Observações:",
+                "• Seu texto deve ser escrito na modalidade padrão da língua portuguesa.",
+                "• O texto não deve ser escrito em forma de poema (versos) ou narração.",
+                "• O texto com até 7 (sete) linhas escritas será considerado texto em branco.",
+                "• O rascunho pode ser feito na última página deste Caderno.",
+                "• A redação deve ser passada a limpo na folha própria e escrita a tinta."
+            ],
+            "textos_motivadores": [
+                {
+                    "numero": "1",
+                    "visual": True,
+                    "transcrito_da_imagem": False,
+                    "texto": [],
+                    "fonte": "",
+                    "descricao": "Faixa de fotos no alto da página, atrás do título: rostos de pessoas de várias idades e origens — uma jovem, um idoso de chapéu, um bebê, crianças negras, um rosto indígena e um homem de traços orientais com chapéu.",
+                    "regiao": {
+                        "pagina": 1,
+                        "x0": 40,
+                        "x1": 552,
+                        "top": 24,
+                        "bottom": 116
+                    }
+                },
+                {
+                    "numero": "2",
+                    "visual": False,
+                    "transcrito_da_imagem": False,
+                    "texto": [
+                        "Ninguém = Ninguém",
+                        "Há tantos quadros na parede / há tantas formas de se ver o mesmo quadro / há tanta gente pelas ruas / há tantas ruas e nenhuma é igual a outra / (ninguém = ninguém) / me espanta que tanta gente sinta / (se é que sente) a mesma indiferença",
+                        "há tantos quadros na parede / há tantas formas de se ver o mesmo quadro / há palavras que nunca são ditas / há muitas vozes repetindo a mesma frase / (ninguém = ninguém) / me espanta que tanta gente minta / (descaradamente) a mesma mentira",
+                        "todos iguais, todos iguais / mas uns mais iguais que os outros"
+                    ],
+                    "fonte": "Engenheiros do Hawaii"
+                },
+                {
+                    "numero": "3",
+                    "visual": False,
+                    "transcrito_da_imagem": False,
+                    "texto": [
+                        "Uns Iguais Aos Outros",
+                        "Os homens são todos iguais / (...) / Brancos, pretos e orientais / Todos são filhos de Deus / (...) / Kaiowas contra xavantes / Árabes, turcos e iraquianos / São iguais os seres humanos / São uns iguais aos outros, são uns iguais aos outros / Americanos contra latinos / Já nascem mortos os nordestinos / Os retirantes e os jagunços / O sertão é do tamanho do mundo / Dessa vida nada se leva / Nesse mundo se ajoelha e se reza / Não importa que língua se fala / Aquilo que une é o que separa / Não julgue pra não ser julgado / (...) / Tanto faz a cor que se herda / (...) / Todos os homens são iguais / São uns iguais aos outros, são uns iguais aos outros"
+                    ],
+                    "fonte": "Titãs"
+                },
+                {
+                    "numero": "4",
+                    "visual": False,
+                    "transcrito_da_imagem": False,
+                    "texto": [
+                        "A cultura adquire formas diversas através do tempo e do espaço. Essa diversidade se manifesta na originalidade e na pluralidade de identidades que caracterizam os grupos e as sociedades que compõem a humanidade. Fonte de intercâmbios, de inovação e de criatividade, a diversidade cultural é, para o gênero humano, tão necessária como a diversidade biológica para a natureza. Nesse sentido, constitui o patrimônio comum da humanidade e deve ser reconhecida e consolidada em benefício das gerações presentes e futuras."
+                    ],
+                    "fonte": "UNESCO. Declaração Universal sobre a Diversidade Cultural."
+                }
+            ],
+            "proposta": "Todos reconhecem a riqueza da diversidade no planeta. Mil aromas, cores, sabores, texturas, sons encantam as pessoas no mundo todo; nem todas, entretanto, conseguem conviver com as diferenças individuais e culturais. Nesse sentido, ser diferente já não parece tão encantador. Considerando a figura e os textos acima como motivadores, redija um texto dissertativo-argumentativo a respeito do seguinte tema. O desafio de se conviver com a diferença. Ao desenvolver o tema proposto, procure utilizar os conhecimentos adquiridos e as reflexões feitas ao longo de sua formação. Selecione, organize e relacione argumentos, fatos e opiniões para defender seu ponto de vista e suas propostas, sem ferir os direitos humanos."
+        },
+    },
+    # 2008: só o enunciado de baixo é texto no PDF; o desenho e o texto motivador são imagem.
+    # A prova não escreve um "tema": pede que se escolha uma de três ações (o campo tema resume isso).
+    "2008_regular": {
+        "_manual": {
+            "paginas_pdf": [
+                2
+            ],
+            "tema": "Ações para preservar a floresta amazônica: possibilidades e limitações",
+            "instrucoes": [
+                "Observações:",
+                "• Seu texto deve ser escrito na modalidade padrão da língua portuguesa.",
+                "• O texto não deve ser escrito em forma de poema (versos) ou narração.",
+                "• O texto com até 7 (sete) linhas escritas será considerado texto em branco.",
+                "• O rascunho pode ser feito na última página deste Caderno.",
+                "• A redação deve ser passada a limpo na folha própria e escrita a tinta."
+            ],
+            "textos_motivadores": [
+                {
+                    "numero": "1",
+                    "visual": True,
+                    "transcrito_da_imagem": True,
+                    "texto": [
+                        "Pode parecer que os isótopos de oxigênio e a luta dos seringueiros no Acre tenham pouco em comum. No entanto, ambos estão relacionados ao futuro da Amazônia e a parte significativa da agroindústria e da geração de energia elétrica no Brasil.",
+                        "À época em que Chico Mendes lutava para assegurar o futuro dos seringueiros e da floresta, um dos mais respeitados cientistas brasileiros, Eneas Salati, analisava proporções de isótopos de oxigênio na precipitação pluviométrica amazônica do Atlântico ao Peru. Sua conclusão foi irrefutável: a Amazônia produz a parte maior de sua própria chuva; implicação óbvia desse fenômeno: o excesso de desmatamento pode degradar o ciclo hidrológico.",
+                        "Hoje, imagens obtidas por sensoriamento remoto mostram que o ciclo hidrológico não apenas é essencial para a manutenção da grande floresta, mas também garante parcela significativa da chuva que cai ao sul da Amazônia, em Mato Grosso, São Paulo e até mesmo ao norte da Argentina. Quando a umidade do ciclo, que se desloca em direção ocidental, atinge o paredão dos Andes, parte dela é desviada para o sul. Boa parte da cana-de-açúcar, da soja, de outras safras agroindustriais dessas regiões e parte significativa da geração de energia hidrelétrica dependem da máquina de chuva da Amazônia."
+                    ],
+                    "fonte": "T. Lovejoy e G. Rodrigues. A máquina de chuva da Amazônia. Folha de S.Paulo, 25/7/2007 (com adaptações).",
+                    "descricao": "Acima do texto, desenho em corte do oceano à Cordilheira dos Andes: nuvens se formam sobre o oceano, a umidade segue para o oeste (setas) e, sobre a floresta, as árvores devolvem água às nuvens (setas curvas que sobem e descem), até a cordilheira. Rótulos: \"oceano\", \"floresta\", \"Cordilheira dos Andes\".",
+                    "regiao": {
+                        "pagina": 1,
+                        "x0": 60,
+                        "x1": 535,
+                        "top": 98,
+                        "bottom": 512
+                    }
+                }
+            ],
+            "proposta": "O texto acima, que focaliza a relevância da região amazônica para o meio ambiente e para a economia brasileira, menciona a “máquina de chuva da Amazônia”. Suponha que, para manter essa “máquina de chuva” funcionando, tenham sido sugeridas as ações a seguir: 1 suspender completa e imediatamente o desmatamento na Amazônia, que permaneceria proibido até que fossem identificadas áreas onde se poderia explorar, de maneira sustentável, madeira de florestas nativas; 2 efetuar pagamentos a proprietários de terras para que deixem de desmatar a floresta, utilizando-se recursos financeiros internacionais; 3 aumentar a fiscalização e aplicar pesadas multas àqueles que promoverem desmatamentos não-autorizados. Escolha uma dessas ações e, a seguir, redija um texto dissertativo, ressaltando as possibilidades e as limitações da ação escolhida. Ao desenvolver seu texto, procure utilizar os conhecimentos adquiridos e as reflexões feitas ao longo de sua formação. Selecione, organize e relacione argumentos, fatos e opiniões para defender seu ponto de vista, sem ferir os direitos humanos."
+        },
+    },
     # 2009: a página da proposta é uma imagem escaneada (sem texto no PDF). Tudo transcrito à mão
     # da imagem em 220 dpi; textos sem número na prova (1, 2, 3 na ordem da página).
     "2009_regular": {
@@ -909,7 +1016,7 @@ AJUSTES: dict[str, dict[str, dict]] = {
 
 # Propostas já comparadas, texto a texto, com a imagem da página.
 CONFERIDOS: set[str] = {
-    "2009_regular",
+    "2007_regular", "2008_regular", "2009_regular",
     "2010_regular", "2010_reaplicacao", "2011_regular", "2011_reaplicacao",
     "2012_regular", "2012_reaplicacao", "2013_regular", "2013_reaplicacao",
     "2014_regular", "2014_reaplicacao", "2015_regular", "2015_reaplicacao",
