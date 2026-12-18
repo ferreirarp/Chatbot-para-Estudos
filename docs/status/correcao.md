@@ -158,9 +158,10 @@ tela de redação avisar que o tema de 2008 é resumo nosso.
   - Defeitos de back registrados em `docs/status/problemas-front-back.md` (3 itens de 18/12 sobre a 2014 3ª).
 - 18/12/2026 · pedido da back: o `gerar_banco.py` agora só inclui as provas de `data/enem/provas_liberadas.txt`. Ao liberar uma prova (ex.: 2009, 2010), acrescente a linha `<ano>/<arquivo sem .json>` nessa lista. A cópia sem as pastas (instrução no topo deste arquivo) não é mais necessária.
 
-## Pedido da redação (18/12/2026): revisar a proposta de redação de 2006 (regular)
+## Pedido da redação (18/12/2026): revisar a proposta de redação de 2006 (regular) — CONCLUÍDO em 18/12 (liberada; nenhuma correção)
 - `data/redacao/propostas/2006_regular.json` contra a imagem `data/redacao/img/2006_regular_p1.png` e o recorte
   `2006_regular_texto2.png`. Tema "O poder de transformação da leitura" (no PDF vem em letras duplicadas).
 - A prova não numera os textos: numerados 1 a 4 na ordem da página. A foto do livro tem fonte própria
   ("Internet: <paineis.org>.") e virou o texto 2, com `descricao` escrita por nós; Scliar é o texto 3.
 - Correções: em `scripts/redacao/ajustes.py` (entrada `_manual`), como no pedido anterior.
+- 18/12/2026: **proposta de redação de 2006 (regular) revisada e LIBERADA para comentar.** `comparar_redacao.py 2006 2006`: nenhuma palavra a mais nem trecho perdido (só o tema, que no PDF vem com letras duplicadas); conferida à vista contra `2006_regular_p1.png`: tema, 4 textos e fontes, proposta e 5 observações batem; a descrição da foto (texto 2) corresponde à imagem e o recorte está inteiro. Numeração 1-4 é nossa (a prova não numera). **Nenhuma correção.** Nada publicado.
