@@ -164,3 +164,10 @@ tela de redação avisar que o tema de 2008 é resumo nosso.
 - A prova não numera os textos: numerados 1 a 4 na ordem da página. A foto do livro tem fonte própria
   ("Internet: <paineis.org>.") e virou o texto 2, com `descricao` escrita por nós; Scliar é o texto 3.
 - Correções: em `scripts/redacao/ajustes.py` (entrada `_manual`), como no pedido anterior.
+
+## Pedido da redação (18/12/2026): revisar a proposta de redação de 2005 (regular)
+- `data/redacao/propostas/2005_regular.json` contra `data/redacao/img/2005_regular_p1.png` e o recorte
+  `2005_regular_texto1.png`. Tema "O trabalho infantil na realidade brasileira".
+- Texto 1 é o infográfico do IBGE (imagem): números transcritos e `descricao` nossa; conferir os percentuais.
+  Textos 2-4 (Xisto, Marin, ECA) comparados por script com o PDF: nenhuma palavra diferente.
+- Grafia original mantida ("idéias", "delinqüentes", "5.438 milhões", que é assim na prova).
