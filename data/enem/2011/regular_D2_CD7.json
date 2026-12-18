@@ -285,11 +285,9 @@
     "gabarito": "B",
     "anulada": false,
     "texto_base": null,
-    "elementos_visuais": [
-      "formula"
-    ],
-    "imagem": "img/regular_D2_CD7_Q092_espanhol.png",
-    "texto_fiel": false,
+    "elementos_visuais": [],
+    "imagem": null,
+    "texto_fiel": true,
     "alertas": [],
     "fonte": {
       "prova": "https://download.inep.gov.br/educacao_basica/enem/provas/2011/dia2_caderno7_azul.pdf",
@@ -374,11 +372,9 @@
     "gabarito": "C",
     "anulada": false,
     "texto_base": null,
-    "elementos_visuais": [
-      "figura/gráfico"
-    ],
-    "imagem": "img/regular_D2_CD7_Q094_espanhol.png",
-    "texto_fiel": false,
+    "elementos_visuais": [],
+    "imagem": null,
+    "texto_fiel": true,
     "alertas": [],
     "fonte": {
       "prova": "https://download.inep.gov.br/educacao_basica/enem/provas/2011/dia2_caderno7_azul.pdf",
@@ -545,11 +541,9 @@
     "gabarito": "E",
     "anulada": false,
     "texto_base": null,
-    "elementos_visuais": [
-      "figura/gráfico"
-    ],
-    "imagem": "img/regular_D2_CD7_Q098.png",
-    "texto_fiel": false,
+    "elementos_visuais": [],
+    "imagem": null,
+    "texto_fiel": true,
     "alertas": [],
     "fonte": {
       "prova": "https://download.inep.gov.br/educacao_basica/enem/provas/2011/dia2_caderno7_azul.pdf",
@@ -1223,7 +1217,6 @@
     "anulada": false,
     "texto_base": null,
     "elementos_visuais": [
-      "figura/gráfico",
       "formula"
     ],
     "imagem": "img/regular_D2_CD7_Q113.png",
@@ -1742,11 +1735,9 @@
     "gabarito": "B",
     "anulada": false,
     "texto_base": null,
-    "elementos_visuais": [
-      "formula"
-    ],
-    "imagem": "img/regular_D2_CD7_Q125.png",
-    "texto_fiel": false,
+    "elementos_visuais": [],
+    "imagem": null,
+    "texto_fiel": true,
     "alertas": [],
     "fonte": {
       "prova": "https://download.inep.gov.br/educacao_basica/enem/provas/2011/dia2_caderno7_azul.pdf",
@@ -2372,7 +2363,6 @@
     "anulada": false,
     "texto_base": null,
     "elementos_visuais": [
-      "figura/gráfico",
       "formula",
       "imagem"
     ],
@@ -2458,11 +2448,9 @@
     "gabarito": "B",
     "anulada": false,
     "texto_base": null,
-    "elementos_visuais": [
-      "figura/gráfico"
-    ],
-    "imagem": "img/regular_D2_CD7_Q141.png",
-    "texto_fiel": false,
+    "elementos_visuais": [],
+    "imagem": null,
+    "texto_fiel": true,
     "alertas": [],
     "fonte": {
       "prova": "https://download.inep.gov.br/educacao_basica/enem/provas/2011/dia2_caderno7_azul.pdf",
@@ -2898,7 +2886,7 @@
     "area": "Matemática e suas Tecnologias",
     "numero": 150,
     "lingua_estrangeira": null,
-    "enunciado": "Um bairro de uma cidade foi planejado em uma\nregião plana, com ruas paralelas e perpendiculares,\ndelimitando quadras de mesmo tamanho. No plano\nde coordenadas cartesianas seguinte, esse bairro\nlocaliza-se no segundo quadrante, e as distâncias nos\neixos são dadas em quilômetros.\nMT - 2º dia | Caderno 7 - AZUL - Página 23\nA reta de equação y = x + 4 representa o\nplanejamento do percurso da linha do metrô subterrâneo\nque atravessará o bairro e outras regiões da cidade.\nNo ponto P = (-5, 5), localiza-se um hospital público. A\ncomunidade solicitou ao comitê de planejamento que\nfosse prevista uma estação do metrô de modo que sua\ndistância ao hospital, medida em linha reta, não fosse\nmaior que 5 km.\nAtendendo ao pedido da comunidade, o comitê\nargumentou corretamente que isso seria\nautomaticamente satisfeito, pois já estava prevista a\nconstrução de uma estação no ponto",
+    "enunciado": "Um bairro de uma cidade foi planejado em uma\nregião plana, com ruas paralelas e perpendiculares,\ndelimitando quadras de mesmo tamanho. No plano\nde coordenadas cartesianas seguinte, esse bairro\nlocaliza-se no segundo quadrante, e as distâncias nos\neixos são dadas em quilômetros.\nA reta de equação y = x + 4 representa o\nplanejamento do percurso da linha do metrô subterrâneo\nque atravessará o bairro e outras regiões da cidade.\nNo ponto P = (-5, 5), localiza-se um hospital público. A\ncomunidade solicitou ao comitê de planejamento que\nfosse prevista uma estação do metrô de modo que sua\ndistância ao hospital, medida em linha reta, não fosse\nmaior que 5 km.\nAtendendo ao pedido da comunidade, o comitê\nargumentou corretamente que isso seria\nautomaticamente satisfeito, pois já estava prevista a\nconstrução de uma estação no ponto",
     "alternativas": {
       "A": "(–5, 0).",
       "B": "(–3, 1).",
@@ -3272,7 +3260,7 @@
     "area": "Matemática e suas Tecnologias",
     "numero": 157,
     "lingua_estrangeira": null,
-    "enunciado": "Um jovem investidor precisa escolher qual\ninvestimento lhe trará maior retorno financeiro em uma\naplicação de R$ 500,00. Para isso, pesquisa o rendimento\ne o imposto a ser pago em dois investimentos: poupança\ne CDB (certificado de depósito bancário). As informações\nobtidas estão resumidas no quadro:\nMT - 2º dia | Caderno 7 - AZUL - Página 25\nRendimento IR (imposto de\nmensal (%) renda)\nPOUPANÇA 0,560 ISENTO\nCDB 0,876 4% (sobre o ganho)\nPara o jovem investidor, ao final de um mês, a aplicação\nmais vantajosa é",
+    "enunciado": "Um jovem investidor precisa escolher qual\ninvestimento lhe trará maior retorno financeiro em uma\naplicação de R$ 500,00. Para isso, pesquisa o rendimento\ne o imposto a ser pago em dois investimentos: poupança\ne CDB (certificado de depósito bancário). As informações\nobtidas estão resumidas no quadro:\nRendimento IR (imposto de\nmensal (%) renda)\nPOUPANÇA 0,560 ISENTO\nCDB 0,876 4% (sobre o ganho)\nPara o jovem investidor, ao final de um mês, a aplicação\nmais vantajosa é",
     "alternativas": {
       "A": "a poupança, pois totalizará um montante de R$ 502,80.",
       "B": "a poupança, pois totalizará um montante de R$ 500,56.",
@@ -3284,7 +3272,6 @@
     "anulada": false,
     "texto_base": null,
     "elementos_visuais": [
-      "figura/gráfico",
       "tabela"
     ],
     "imagem": "img/regular_D2_CD7_Q157.png",
@@ -3497,11 +3484,9 @@
     "gabarito": "D",
     "anulada": false,
     "texto_base": null,
-    "elementos_visuais": [
-      "formula"
-    ],
-    "imagem": "img/regular_D2_CD7_Q162.png",
-    "texto_fiel": false,
+    "elementos_visuais": [],
+    "imagem": null,
+    "texto_fiel": true,
     "alertas": [],
     "fonte": {
       "prova": "https://download.inep.gov.br/educacao_basica/enem/provas/2011/dia2_caderno7_azul.pdf",
@@ -3592,7 +3577,6 @@
     "anulada": false,
     "texto_base": null,
     "elementos_visuais": [
-      "figura/gráfico",
       "formula"
     ],
     "imagem": "img/regular_D2_CD7_Q164.png",
@@ -3687,11 +3671,9 @@
     "gabarito": "D",
     "anulada": false,
     "texto_base": null,
-    "elementos_visuais": [
-      "figura/gráfico"
-    ],
-    "imagem": "img/regular_D2_CD7_Q166.png",
-    "texto_fiel": false,
+    "elementos_visuais": [],
+    "imagem": null,
+    "texto_fiel": true,
     "alertas": [],
     "fonte": {
       "prova": "https://download.inep.gov.br/educacao_basica/enem/provas/2011/dia2_caderno7_azul.pdf",
@@ -3816,8 +3798,8 @@
     "anulada": false,
     "texto_base": null,
     "elementos_visuais": [
-      "figura/gráfico",
-      "imagem"
+      "imagem",
+      "tabela"
     ],
     "imagem": "img/regular_D2_CD7_Q169.png",
     "texto_fiel": false,

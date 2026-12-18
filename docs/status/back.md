@@ -1,13 +1,29 @@
-## 16/12/2026 (back): rodapé de 2011-2015 — passo 1 de 3 (perfis novos, dados ainda não reaplicados)
-- Medido nos 18 cadernos (PDFs em `.cache/enem`): a linha do rodapé fica em 763,8 (2011) e em
-  769,7-772,0 (2012-2015), todas acima da BASE 773 do perfil "2016"; o texto da prova termina em
-  761,2 (2011) e até 769,9 (2012-2015). 2014 regular D1 (639,4 pt): linha em 775,4, texto até
-  772,7, BASE era 778,7. Ou seja, o defeito atinge os 5 anos, não só 2011.
-- `scripts/extrair_prova_regular.py`: perfis novos "2015" (BASE 769,5, `ate_ano` 2015) e "2011"
-  (BASE 762,5, `ate_ano` 2011); perfil "2014" com BASE 774. "2016" não mudou (2016+ não usa os novos).
-  Conferido: 2011 → "2011"; 2014 D1 → "2014"; os outros 15 → "2015".
-- **Falta:** passo 2 (comparar antes/depois com `scripts/ferramentas/comparar_extracao`, só 2011-2015;
-  nenhuma questão pode piorar) e passo 3 (aplicar, sem tocar nas questões de `edicoes.json`).
+## 18/12/2026 (back): rodapé de 2011-2015 — PRONTO (perfis novos, comparado e aplicado)
+- Medido nos 18 cadernos: a linha do rodapé fica em 763,8 (2011) e em 769,7-772,0 (2012-2015),
+  todas acima da BASE 773 do perfil "2016"; o texto da prova termina em 761,2 (2011) e até 769,9
+  (2012-2015). 2014 regular D1 (639,4 pt): linha em 775,4, texto até 772,7, BASE era 778,7.
+- `scripts/extrair_prova_regular.py`: perfis "2015" (BASE 769,5, `ate_ano` 2015) e "2011" (BASE
+  762,5, `ate_ano` 2011); perfil "2014" com BASE 774. "2016" não mudou (2016+ não usa os novos).
+  A 2011 2ª aplicação D2 (628,1 pt, ainda não importada) passa a usar o "2011".
+- Comparação (`comparar_extracao`, 18 cadernos): 737 questões mudaram; 644 só na imagem da questão
+  inteira (sem a linha do rodapé). As 93 com conteúdo: alternativa E que era imagem com a linha
+  virou texto (33, todas 2011), questões só texto sem a "figura" falsa e sem o texto do rodapé
+  ("CH - 1º dia | Caderno 1 ..."), 9 avisos "fórmula recortada como imagem" e 1 "alternativa
+  continua em outra coluna" que eram o rodapé saíram. Conferido à vista: as 63 figuras que sumiram
+  são lixo do rodapé ou alternativas-imagem; as 11 recortadas de novo (Guernica, tabela das urnas,
+  globo da morte, etc.) ficaram inteiras. Borda de baixo da imagem com tinta: 0 piores, 467 melhores.
+  Nenhum aviso novo de revisar. **Nenhuma questão piorou.**
+- Aplicado em `data/enem/2011-2015`: 38 JSON mudaram; 575 só o arquivo da imagem da questão (295
+  delas têm edição em `edicoes.json`, que não foi tocada); +104 só a imagem, em questões corrigidas
+  direto no JSON cuja imagem era idêntica à da extração antiga (campos do JSON não mudaram). 20
+  figuras-lixo apagadas. As 74 questões com conteúdo novo não aplicado já estão corrigidas por
+  `edicoes.json` (alternativas/blocos digitados) ou à mão (só texto, `texto_fiel: true`).
+  `checar.py` 2011-2015: mesmos avisos de antes. Listas: `docs/status/listas/rodape_2011_2015.md`.
+- **Fica como estava:** 9 questões cuja imagem da questão alguém já tinha trocado (não mexi);
+  alternativas-imagem com linha em 2012 reaplicação D1 Q006, Q053, Q090 e 2012 regular D1 Q042
+  (defeito anterior, de outra causa no extrator; as 4 já estão corrigidas em `edicoes.json`).
+- **Para a revisão:** o banco (`gerar_banco.py`) e os recortes ainda não foram regerados com essas
+  imagens; entram no próximo fechamento.
 
 # Situação: sessão back
 
@@ -208,7 +224,7 @@ Quando estiver pronto, anote aqui; a sessão download roda de novo.
 - Teste (extrator + estruturador, `.cache/enem/teste_saida/`): D1 90/90, 89 com 5 alternativas
   (falta Q85), 65 só texto, 4 para revisar. D2 95/95, 91 com 5 alternativas (faltam Q153, Q163,
   Q167, Q180), 38 para revisar.
-- **Defeito recorrente achado (back, próxima tarefa possível):** no perfil "2016" a base (773)
+- **Defeito recorrente achado (RESOLVIDO em 18/12/2026, ver entrada do topo):** no perfil "2016" a base (773)
   fica abaixo do rodapé de 2011-2015 (linha em 763,8): a linha e o canto do rodapé entram na
   questão do pé da coluna e ela ganha "figura/gráfico" falso (2011 PPL D2: 34 com figura, só 18
   só texto; 2011 regular já importado: 33 e 37 com figura). Em 2016 o rodapé fica em 778 e não
