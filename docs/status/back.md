@@ -263,3 +263,4 @@ Quando estiver pronto, anote aqui; a sessão download roda de novo.
   alternativas em imagem). As 90 já têm edição manual em `edicoes.json`, então nada a reaplicar.
   Varredura de `separadores()` em todos os 76 PDFs do cache: só 2013 e 2014 3ª aplicação.
 - **Para o front (anotado em front.md):** a página só acha imagens de "regular|reaplicacao|belem".
+- **18/12/2026 (download):** `importar_microdados.py` linha ~398: `r["TP_LINGUA"]` → `r.get("TP_LINGUA")` (2009 não tem a coluna; dava KeyError). Mudança mínima, autorizada pela usuária; 2009 importado com ela.

@@ -395,7 +395,8 @@ def importar(ano: int) -> None:
     posicoes_por_area(itens, ano)
     por_prova: dict[str, dict[str, dict]] = {}
     for r in itens:
-        k = r["CO_POSICAO"] + (f"-{LINGUA[r['TP_LINGUA']]}" if r["TP_LINGUA"] in LINGUA else "")
+        # 2009 não tem a coluna TP_LINGUA (prova sem língua estrangeira)
+        k = r["CO_POSICAO"] + (f"-{LINGUA[r['TP_LINGUA']]}" if r.get("TP_LINGUA") in LINGUA else "")
         por_prova.setdefault(r["CO_PROVA"], {})[k] = r
 
     # 1ª passagem: associar provas a códigos; 2ª: escala por área; 3ª: gravar.
