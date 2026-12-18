@@ -26,3 +26,8 @@ formato em `docs/redacao.md`. A sessão front pode implementar (o status do fron
   7 recortes novos em `data/redacao/img/`. **Para a sessão front:** só entram 2 propostas novas, mesmo formato.
   - 18/12/2026: comentários de 2015 prontos (2 temas, `revisado: false`), repertórios com links vistos por busca
     (leis no Planalto e na Câmara). Próximo: propostas de 2014 para trás (redação no 2º dia).
+- 18/12/2026: **nova ordem de trabalho** (CLAUDE.md): baixar → revisão das propostas pela sessão de correção →
+  comentários → revisão dos comentários pela sessão de revisão → publicar (só com o sim da Roberta).
+  2015: comentários feitos antes da regra; propostas de 2015 pedidas à correção (`docs/status/correcao.md`).
+  Comentários de 2014 para trás só depois da revisão das propostas. `.gitignore` registrado em
+  `docs/status/problemas-front-back.md`.
