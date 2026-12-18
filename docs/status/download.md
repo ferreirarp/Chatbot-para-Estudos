@@ -81,3 +81,11 @@
   - Além do checar: questões sem 5 alternativas (2011 2ª D1 Q85; D2 Q153 Q163 Q167 Q180; 2014 3ª D2 Q99 Q100) e "(cid:" no texto (2014 3ª D1 Q53 Q56 Q62 Q73 Q80; D2 Q95 Q126 Q174).
   - O banco (`gerar_banco.py`) não foi regenerado nesta sessão.
   - Próxima tarefa da área download: provas de 1998 a 2008 (entrada acima).
+- 18/12/2026 (fim da sessão, antes do /clear): **resumo para retomar.**
+  - Nada rodando. Tudo commitado e enviado. Importações feitas: 2009, 2010 (regular e 2ª aplic.), 2011 2ª aplic., 2014 3ª aplic. Todas estão prontas para correção (listas nas entradas acima).
+  - Próxima tarefa: provas de 1998-2008 (questões e redações). A Roberta ainda não confirmou o início. Primeiro passo: WebSearch na página "Provas e gabaritos" do Inep. Ainda não se sabe se tem esses anos.
+  - Sugestões feitas nesta sessão (não aplicadas):
+    1. `amostra_dirigida` gravar num arquivo temporário e renomear no fim (`docs/status/back.md`).
+    2. Para provas sem candidatos na amostra (2011 2ª, 2014 3ª), aceitar a escala sem conferir, em vez de ler 6 milhões de linhas pela rede: cerca de 1 h por ano.
+    3. Os itens 1998-2008 e matrizes múltiplas estão em `docs/status/problemas-front-back.md` (Back).
+  - Mudança feita fora da área (autorizada pela Roberta): `scripts/importar_microdados.py`, linha ~398, `r.get("TP_LINGUA")`.
