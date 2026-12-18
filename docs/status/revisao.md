@@ -136,3 +136,10 @@
   - **Não publicado** (regra da dona). Os 4 `comentarios/*.js` mudados esperam o sim dela.
   - Falta: etapa 2, amostra lida por prova (41 provas + banco de 200), conferindo se o
     argumento descreve de fato o que a questão exige. Começar por 2016 regular D1.
+- 18/12/2026: **Acréscimo (dona):** depois das fichas de questões, esta sessão revisa também os
+  comentários das redações (`data/redacao/comentarios/`), começando pelos já publicados; a
+  sessão redação não revisa o próprio trabalho. Problemas de front/back vão para
+  `docs/status/problemas-front-back.md` (sem consertar). Já registrados lá os defeitos de banco
+  relatados nas revisões de 14/12 e o falso aviso de nível do `regra10.py checar`.
+  Ordem desta sessão: (1) etapa 2 das fichas publicadas (amostra por prova), (2) redações
+  publicadas, (3) fichas e redações não publicadas.
