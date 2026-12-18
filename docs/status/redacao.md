@@ -1,6 +1,6 @@
 # Situação: sessão redacao
 
-**PRONTO PARA O FRONT** desde 14/12/2026: propostas (32, com 2015 a 2011) e comentários (24) em `data/redacao/redacao.js`,
+**PRONTO PARA O FRONT** desde 14/12/2026: propostas (34, com 2015 a 2010) e comentários (24) em `data/redacao/redacao.js`,
 formato em `docs/redacao.md`. A sessão front pode implementar (o status do front de 16/12 ainda diz o contrário).
 
 - 14/12/2026: **pronto para o front** (propostas e competências). Especificação em `docs/redacao.md`.
@@ -47,4 +47,7 @@ formato em `docs/redacao.md`. A sessão front pode implementar (o status do fron
 - 18/12/2026: **propostas de 2011 baixadas** (regular "Viver em rede no século XXI: os limites entre o público e
   o privado"; reaplicação/PPL "Cultura e mudança social"), conferidas por mim contra a imagem; revisão pedida à
   correção. Sem comentários. `extrair.py` acha "inSTRuÇÕES:" em versalete; propostas de 2012-2026 sem mudança.
-  Próximo: 2010 e 2009, se o banco de questões já tiver essas provas (a área download/back as estava liberando).
+- 18/12/2026: **propostas de 2010 baixadas** (regular "O trabalho na construção da dignidade humana";
+  2ª aplicação "Ajuda humanitária"), conferidas por mim contra a imagem; revisão pedida à correção. Sem
+  comentários. `extrair.py`/`rascunho.py` acham o título "nSTRuÇõES" (letra inicial separada); parágrafos sem
+  recuo divididos à mão em `ajustes.py`. Propostas de 2011-2026 sem mudança. Próximo: 2009.

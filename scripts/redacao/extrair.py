@@ -115,7 +115,9 @@ def achar(ws, frase):
 def achar_instrucoes(ws):
     """Título "INSTRUÇÕES:" (2011-2015). Em 2011 vem em versalete ("inSTRuÇÕES:"), com
     a 1ª letra minúscula; com os dois-pontos a palavra não é ambígua, então vale qualquer caixa."""
-    return achar(ws, "INSTRUÇÕES:") or next((w for w in ws if w["text"].upper() == "INSTRUÇÕES:"), None)
+    return (achar(ws, "INSTRUÇÕES:") or next((w for w in ws if w["text"].upper() == "INSTRUÇÕES:"), None)
+            # 2010: o "I" maior do versalete sai como palavra separada e sobra "nSTRuÇõES"
+            or next((w for w in ws if w["text"].upper().rstrip(":") == "NSTRUÇÕES"), None))
 
 
 def extrair(pid: str) -> dict:

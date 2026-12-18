@@ -55,7 +55,8 @@ def paginas_da_proposta(pdf) -> list[int]:
 def pagina_das_instrucoes(pdf) -> int:
     """Índice da página com "INSTRUÇÕES PARA A REDAÇÃO" (fora a capa).
     Em 2015 o título é só "INSTRUÇÕES:", no fim da página da proposta."""
-    for titulo in ("INSTRUÇÕES PARA A REDAÇÃO", "INSTRUÇÕES:"):
+    # 2010 (2ª aplicação): o texto da página sai "I :" + "NSTRUÇÕES" (letra inicial separada)
+    for titulo in ("INSTRUÇÕES PARA A REDAÇÃO", "INSTRUÇÕES:", "NSTRUÇÕES"):
         for i, pg in enumerate(pdf.pages[1:], start=1):
             if titulo in (pg.extract_text() or "").upper():
                 return i

@@ -1,13 +1,14 @@
-## Pedido da redação (18/12/2026): revisar as propostas de redação de 2015 a 2011
-- `data/redacao/propostas/` de 2015 a 2011 (regular e reaplicação; de 2013 para trás os textos não têm
-  número na prova e foram numerados 1, 2, 3... por nós; os temas de 2012 e 2011 vêm em maiúsculas na
+## Pedido da redação (18/12/2026): revisar as propostas de redação de 2015 a 2010
+- `data/redacao/propostas/` de 2015 a 2010 (regular e reaplicação; de 2013 para trás os textos não têm
+  número na prova e foram numerados 1, 2, 3... por nós; os temas de 2012 a 2010 vêm em maiúsculas na
   prova e foram gravados em letra normal no campo `tema`; em 2011 regular o tema e o parágrafo da
-  proposta foram digitados à mão, porque o PDF tem o tema em versalete), contra as imagens `data/redacao/img/<id>_p1.png` (tema, instruções, textos, fontes) e os recortes `2015_*_texto*.png`
+  proposta foram digitados à mão, porque o PDF tem o tema em versalete; em 2010 os parágrafos não têm
+  recuo e foram divididos à mão), contra as imagens `data/redacao/img/<id>_p1.png` (tema, instruções, textos, fontes) e os recortes `2015_*_texto*.png`
   (transcrições e descrições dos textos visuais).
 - Correções: em `scripts/redacao/ajustes.py` (nunca direto no JSON) e depois
   `python3 scripts/redacao/extrair.py --gravar <id>` seguido de `python3 scripts/redacao/recortar.py <id>`
   (o `--gravar` apaga o campo `imagem`; o recorte o devolve) e `python3 scripts/redacao/empacotar.py`. Ou anote aqui que a redação aplica.
-- 2014 a 2011 ainda sem comentários (esperando esta revisão).
+- 2014 a 2010 ainda sem comentários (esperando esta revisão).
 - Atenção: os comentários de 2015 já foram escritos (antes da nova ordem de trabalho); se a revisão
   mudar algo de conteúdo, avise aqui para a redação ajustar o comentário.
 

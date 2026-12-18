@@ -15,6 +15,73 @@ Também é possível ajustar campos gerais da proposta com a chave "_proposta".
 """
 
 AJUSTES: dict[str, dict[str, dict]] = {
+    # 2010: textos sem número; páginas mais estreitas (614 e 595 pt).
+    "2010_regular": {
+        "_proposta": {"tema": "O trabalho na construção da dignidade humana"},
+        "_blocos": [
+            ("1", 164, 381, 42, 572),     # "O que é trabalho escravo" + foto à direita
+            ("2", 389, 690, 42, 572),     # "O futuro do trabalho" + infográfico
+        ],
+        # parágrafos sem recuo (só espaço entre eles): divididos à mão, conferidos na imagem
+        "1": {
+            "visual": True,
+            "texto": [
+                "O que é trabalho escravo",
+                "Escravidão contemporânea é o trabalho degradante que envolve cerceamento da liberdade",
+                "A assinatura da Lei Áurea, em 13 de maio de 1888, representou o fim do direito de propriedade de uma pessoa sobre a outra, acabando com a possibilidade de possuir legalmente um escravo no Brasil. No entanto, persistiram situações que mantêm o trabalhador sem possibilidade de se desligar de seus patrões. Há fazendeiros que, para realizar derrubadas de matas nativas para formação de pastos, produzir carvão para a indústria siderúrgica, preparar o solo para plantio de sementes, entre outras atividades agropecuárias, contratam mão de obra utilizando os contratadores de empreitada, os chamados “gatos”. Eles aliciam os trabalhadores, servindo de fachada para que os fazendeiros não sejam responsabilizados pelo crime.",
+                "Trabalho escravo se configura pelo trabalho degradante aliado ao cerceamento da liberdade. Este segundo fator nem sempre é visível, uma vez que não mais se utilizam correntes para prender o homem à terra, mas sim ameaças físicas, terror psicológico ou mesmo as grandes distâncias que separam a propriedade da cidade mais próxima.",
+            ],
+            "descricao": "À direita do texto, foto em preto e branco das costas e da nuca de um trabalhador, "
+                         "com a camisa rasgada e suja.",
+        },
+        "2": {
+            "visual": True,
+            "transcrito_da_imagem": True,
+            "texto": [
+                "O futuro do trabalho",
+                "Esqueça os escritórios,os salários fixos e a aposentadoria. Em 2020, você trabalhará em casa, seu chefe terá menos de 30 anos e será uma mulher",
+                "Felizmente, nunca houve tantas ferramentas disponíveis para mudar o modo como trabalhamos e, consequentemente, como vivemos. E as transformações estão acontecendo. A crise despedaçou companhias gigantes tidas até então como modelos de administração. Em vez de grandes conglomerados, o futuro será povoado de empresas menores reunidas em torno de projetos em comum. Os próximos anos também vão consolidar mudanças que vêm acontecendo há algum tempo: a busca pela qualidade de vida, a preocupação com o meio ambiente, e a vontade de nos realizarmos como pessoas também em nossos trabalhos. “Falamos tanto em desperdício de recursos naturais e energia, mas e quanto ao desperdício de talentos?”, diz o filósofo e ensaísta suíço Alain de Botton em seu novo livro The Pleasures and Sorrows of Works (Os prazeres e as dores do trabalho, ainda inédito no Brasil).",
+                "Infográfico: T = (ma + Qv + I) × g — o seu trabalho em 2020 = (preocupação com o meio ambiente + busca de qualidade de vida + inovação) × globalização.",
+            ],
+            "descricao": "Abaixo do texto, a fórmula \"T=(ma+Qv+I)×g\" em letras grandes, com balões cinza "
+                         "que explicam cada letra: o seu trabalho em 2020, preocupação com o meio ambiente, "
+                         "busca de qualidade de vida, inovação e globalização.",
+        },
+    },
+    "2010_reaplicacao": {
+        "_proposta": {"tema": "Ajuda humanitária"},
+        "_blocos": [
+            ("1", 172, 300, 0, 595),      # notícia do Comitê de Ajuda Humanitária da UEPB
+            ("2", 366, 572, 30, 335),     # "Terremoto no Haiti"
+            ("3", 318, 644, 335, 595),    # cartaz "O Rio precisa da sua ajuda!"
+        ],
+        "1": {"texto": [
+                "Comitê de Ajuda Humanitária da UEPB treina voluntários para atuar junto às vítimas de Palmares",
+                "Quinta, 01 de julho de 2010 16:19",
+                "Na manhã desta quinta-feira, cerca de 50 pessoas, entre alunos e professores da Universidade Estadual da Paraíba, participaram do 1º Treinamento de Equipe Multidisciplinar para Atuação em Situação de Emergência, oferecido pelo Comitê de Ajuda Humanitária, Social e da Saúde, criado recentemente pela Instituição.",
+                "A primeira atividade da equipe terá início já neste domingo, data em que viajarão para a cidade de Palmares (AL), onde permanecerão por uma semana, para oferecer apoio humanitário aos moradores daquela localidade, uma das tantas atingidas pelas chuvas e enchentes que assolaram os estados de Pernambuco e Alagoas nas últimas semanas.",
+            ]},
+        "2": {"texto": [
+                "TERREMOTO NO HAITI",
+                "Redes Sociais da Internet foram o principal meio de comunicação",
+                "14/01/2010 00:01h",
+                "Durante todo o dia de ontem, a Internet foi o principal meio usado pelo Haiti para se comunicar com o mundo. Mensagens ao exterior foram encaminhadas por estrangeiros no país e por moradores locais. Apesar da instabilidade na rede – os sistemas de luz e telefone também estavam intermitentes –, os sites de relacionamento foram usados para acalmar familiares e clamar por auxílio internacional.",
+                "No Brasil, usuários do Twitter divulgavam a ação da ONG Viva Rio, que abriu uma conta para receber doações aos desabrigados no Haiti. (OT, com Agência Estado)",
+            ]},
+        "3": {
+            "visual": True,
+            "transcrito_da_imagem": True,
+            "texto": [
+                "O RIO PRECISA DA SUA AJUDA!",
+                "FAÇA AQUI A SUA DOAÇÃO PARA AS VÍTIMAS DAS CHUVAS NO RIO DE JANEIRO.",
+                "PRODUTOS DE PRIMEIRA NECESSIDADE: LIMPEZA E HIGIENE PESSOAL | LEITE EM PÓ | ALIMENTOS INFANTIS | "
+                "FRALDAS DESCARTÁVEIS (GERIÁTRICAS E INFANTIS)",
+            ],
+            "fonte": "Disponível em: http://gcmandretavares.blogspot.com. Acesso em: 23 ago. 2010.",
+            "descricao": "Cartaz de campanha de doação: o título dentro de um grande círculo; no rodapé, "
+                         "logotipos dos apoiadores e da Prefeitura de Ribeirão Preto.",
+        },
+    },
     # 2011: textos sem número; o tema da regular está em versalete no PDF ("vivER Em REDE nO..."),
     # por isso tema e parágrafo da proposta são escritos aqui, conferidos na imagem.
     "2011_regular": {
@@ -768,7 +835,7 @@ AJUSTES: dict[str, dict[str, dict]] = {
 
 # Propostas já comparadas, texto a texto, com a imagem da página.
 CONFERIDOS: set[str] = {
-    "2011_regular", "2011_reaplicacao",
+    "2010_regular", "2010_reaplicacao", "2011_regular", "2011_reaplicacao",
     "2012_regular", "2012_reaplicacao", "2013_regular", "2013_reaplicacao",
     "2014_regular", "2014_reaplicacao", "2015_regular", "2015_reaplicacao",
     "2016_regular", "2016_reaplicacao", "2017_regular", "2017_reaplicacao",

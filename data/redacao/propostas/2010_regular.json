@@ -1,0 +1,63 @@
+{
+  "id": "2010_regular",
+  "ano": 2010,
+  "aplicacao": "regular",
+  "fonte_pdf": "https://download.inep.gov.br/educacao_basica/enem/provas/2010/dia2_caderno7_azul.pdf",
+  "paginas_pdf": [
+    2
+  ],
+  "tema": "O trabalho na construção da dignidade humana",
+  "instrucoes": [
+    "• Seu texto tem de ser escrito à tinta, na folha própria.",
+    "• Desenvolva seu texto em prosa: não redija narração, nem poema.",
+    "• O texto com até 7 (sete) linhas escritas será considerado texto em branco.",
+    "• O texto deve ter, no máximo, 30 linhas.",
+    "• O Rascunho da redação deve ser feito no espaço apropriado."
+  ],
+  "textos_motivadores": [
+    {
+      "numero": "1",
+      "texto": [
+        "O que é trabalho escravo",
+        "Escravidão contemporânea é o trabalho degradante que envolve cerceamento da liberdade",
+        "A assinatura da Lei Áurea, em 13 de maio de 1888, representou o fim do direito de propriedade de uma pessoa sobre a outra, acabando com a possibilidade de possuir legalmente um escravo no Brasil. No entanto, persistiram situações que mantêm o trabalhador sem possibilidade de se desligar de seus patrões. Há fazendeiros que, para realizar derrubadas de matas nativas para formação de pastos, produzir carvão para a indústria siderúrgica, preparar o solo para plantio de sementes, entre outras atividades agropecuárias, contratam mão de obra utilizando os contratadores de empreitada, os chamados “gatos”. Eles aliciam os trabalhadores, servindo de fachada para que os fazendeiros não sejam responsabilizados pelo crime.",
+        "Trabalho escravo se configura pelo trabalho degradante aliado ao cerceamento da liberdade. Este segundo fator nem sempre é visível, uma vez que não mais se utilizam correntes para prender o homem à terra, mas sim ameaças físicas, terror psicológico ou mesmo as grandes distâncias que separam a propriedade da cidade mais próxima."
+      ],
+      "fonte": "Disponível em: http://www.reporterbrasil.org.br. Acesso em: 02 set.2010 (fragmento).",
+      "visual": true,
+      "regiao": {
+        "pagina": 1,
+        "x0": 42,
+        "x1": 572,
+        "top": 162,
+        "bottom": 381
+      },
+      "descricao": "À direita do texto, foto em preto e branco das costas e da nuca de um trabalhador, com a camisa rasgada e suja.",
+      "transcrito_da_imagem": false,
+      "imagem": "data/redacao/img/2010_regular_texto1.png"
+    },
+    {
+      "numero": "2",
+      "texto": [
+        "O futuro do trabalho",
+        "Esqueça os escritórios,os salários fixos e a aposentadoria. Em 2020, você trabalhará em casa, seu chefe terá menos de 30 anos e será uma mulher",
+        "Felizmente, nunca houve tantas ferramentas disponíveis para mudar o modo como trabalhamos e, consequentemente, como vivemos. E as transformações estão acontecendo. A crise despedaçou companhias gigantes tidas até então como modelos de administração. Em vez de grandes conglomerados, o futuro será povoado de empresas menores reunidas em torno de projetos em comum. Os próximos anos também vão consolidar mudanças que vêm acontecendo há algum tempo: a busca pela qualidade de vida, a preocupação com o meio ambiente, e a vontade de nos realizarmos como pessoas também em nossos trabalhos. “Falamos tanto em desperdício de recursos naturais e energia, mas e quanto ao desperdício de talentos?”, diz o filósofo e ensaísta suíço Alain de Botton em seu novo livro The Pleasures and Sorrows of Works (Os prazeres e as dores do trabalho, ainda inédito no Brasil).",
+        "Infográfico: T = (ma + Qv + I) × g — o seu trabalho em 2020 = (preocupação com o meio ambiente + busca de qualidade de vida + inovação) × globalização."
+      ],
+      "fonte": "Disponível em: http://revistagalileu.globo.com. Acesso em: 02 set. 2010 (fragmento).",
+      "visual": true,
+      "regiao": {
+        "pagina": 1,
+        "x0": 42,
+        "x1": 572,
+        "top": 387,
+        "bottom": 690
+      },
+      "transcrito_da_imagem": true,
+      "descricao": "Abaixo do texto, a fórmula \"T=(ma+Qv+I)×g\" em letras grandes, com balões cinza que explicam cada letra: o seu trabalho em 2020, preocupação com o meio ambiente, busca de qualidade de vida, inovação e globalização.",
+      "imagem": "data/redacao/img/2010_regular_texto2.png"
+    }
+  ],
+  "proposta": "Com base na leitura dos seguintes textos motivadores e nos conhecimentos construídos ao longo de sua formação, redija texto dissertativo-argumentativo em norma culta escrita da língua portuguesa sobre o tema O Trabalho na Construção da Dignidade Humana, apresentando experiência ou proposta de ação social, que respeite os direitos humanos. Selecione, organize e relacione, de forma coerente e coesa, argumentos e fatos para defesa de seu ponto de vista.",
+  "conferido": true
+}
