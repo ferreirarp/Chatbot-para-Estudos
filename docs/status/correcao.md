@@ -1,21 +1,19 @@
 # Situação: sessão correção (ENEM 2)
 
-## Para retomar depois do /clear (18/12/2026, fim do dia)
+## Para retomar depois do /clear (18/12/2026, depois da 2014 3ª aplicação)
 **Estado:** nada pendente na correção. Nada publicado (regra: só com a revisão completa e o sim da Roberta).
 - Questões **2011-2026** corrigidas. Revisão das **publicadas (2016-2026)** feita em 18/12: 28 questões corrigidas
   em `edicoes.json` (lista e método em `docs/status/listas/revisao_publicadas_2016_2026.md`).
 - Propostas de redação **2007-2026** revisadas e liberadas para a sessão de fichas comentar (nenhuma mudou).
-- Banco `data/banco_questoes.js` regerado em 18/12 (commit 98cd350): 5935 questões, sem os anos não corrigidos.
+- **2014 3ª aplicação corrigida** em 18/12 (35 questões em `edicoes.json`; detalhe no fim do arquivo).
+- Banco `data/banco_questoes.js` regerado em 18/12: 6120 questões (5935 + 185 da 2014 3ª), sem os anos não corrigidos.
 
 **Próximo passo (quando houver):** corrigir o que o download marcar "pronto para correção" em `docs/status/download.md`
-— hoje faltam 2009, 2010, 2011 2ª aplicação e 2014 3ª aplicação (já extraídos, ainda não liberados). Depois:
+— **já liberados e ainda não corrigidos: 2011 2ª aplicação (próximo, ordem descendente), 2010 (regular e 2ª) e 2009
+regular** (listas de suspeitas em `docs/status/download.md`, entradas de 16-18/12). Depois:
 propostas de redação novas que a sessão de redação pedir aqui. Ordem dos anos antigos (1998-2008) vem depois.
 
-**Como regenerar o banco sem incluir provas não corrigidas** (o `gerar_banco.py` pega todo arquivo de `data/enem/`):
-copiar `data` e `scripts` (sem `img`) para o rascunho com `tar --exclude='*/img' --exclude='data/enem/2009'
---exclude='data/enem/2010' --exclude='data/enem/2011/reaplicacao_*' --exclude='data/enem/2014/terceira_*'`, rodar
-`python3 scripts/gerar_banco.py` na cópia, comparar com o banco atual (só as questões editadas podem mudar) e copiar
-de volta só `data/banco_questoes.js`. Tirar da lista de exclusão cada prova à medida que for corrigida.
+**Como regenerar o banco:** desde 18/12 o `gerar_banco.py` só inclui as provas de `data/enem/provas_liberadas.txt`. Ao terminar a correção de uma prova, acrescentar `<ano>/<arquivo sem .json>` nessa lista e rodar `python3 scripts/gerar_banco.py` na raiz (a cópia no rascunho não é mais necessária). Conferir que nos outros anos só mudou `dificuldade`.
 
 **Ferramentas da correção** (em `docs/status/listas/`; rodar da raiz do projeto):
 - `comparar_pdf.py <ano_ini> <ano_fim>`: texto do banco × PDF (precisa dos PDFs em `.cache/enem/<ano>/`).
@@ -145,11 +143,32 @@ tela de redação avisar que o tema de 2008 é resumo nosso.
 - 18/12/2026: revisão das questões publicadas (2016-2026) por ordem da dona: comparação automática texto × PDF em todas (4270), OCR das figuras, folhas de contato dos avisos do checar.py. 26 questões corrigidas em `edicoes.json`; banco regenerado (cópia sem os anos não corrigidos). Detalhe, ferramentas e listas: `docs/status/listas/revisao_publicadas_2016_2026.md`. Defeito recorrente (linha de texto no topo da figura) anotado em `docs/status/back.md`. Próximo: corrigir 2009/2010 quando o download marcar "pronto para correção". Nada publicado.
 - 18/12/2026: defeitos apontados pela revisão (14/12, em `problemas-front-back.md`): 2023 rea D2 Q179 (fração) e Q172 (datas do eixo) corrigidos; os outros 3 já estavam. Total da revisão das publicadas: 28 questões. Problemas de back achados registrados em `docs/status/problemas-front-back.md` (regra nova). Próximo: revisar as propostas de redação (texto guardado × prova), começando pelas publicadas.
 - 18/12/2026: **propostas de redação revisadas e LIBERADAS para comentar: 2007 a 2026 (37 propostas, todas)**. Método: texto guardado (tema, proposta, instruções, textos, fontes) × texto da página do PDF por script (`docs/status/listas/comparar_redacao.py`): nenhuma palavra a mais nem trecho perdido; as 45 transcrições de imagem conferidas por OCR (`ocr_redacao.py`) e à vista nas que o OCR não confirmou (2016 rea III, 2017 rea II, 2017 reg III, 2020 reg III, 2021 reg IV, 2022 rea III, 2024 reg III, 2025 belém V; 2010 rea 3, 2011 reg 3, 2012 reg 2, 2013 rea 2, 2013 reg 2 e 3, 2014 reg II, 2015 rea II e IV, 2015 reg III e IV); as 13 descrições de imagem de 2016-2026 conferidas à vista; 2009 (página escaneada, toda digitada) conferida palavra por palavra contra a imagem. **Nenhuma correção necessária.** Observação: o tema de 2008 ("Ações para preservar a floresta amazônica: possibilidades e limitações") é resumo nosso, a prova não tem tema escrito — a página deveria deixar isso claro ao aluno.
+- 18/12/2026: **2014 3ª aplicação (D1 CD3, D2 CD6) corrigida; banco regenerado** (6120 questões; nos outros anos só muda `dificuldade`,
+  1207 questões, porque a escala passa a incluir a prova nova). Nada publicado.
+  - Método: comparação automática texto × PDF nas 185 (`comparar_pdf.py` numa cópia do banco com a prova); painel PDF × figuras
+    extraídas das 58 questões com figura ou alternativa-imagem, todas conferidas à vista; varredura de texto (linha em branco no
+    meio de frase, hífen partido, cabeçalho, "(cid:", seta U+20D7, carga/índice) nas 185; `checar.py 2014`. Amostra visual de
+    questões só de texto: não feita além das acusadas pela comparação (a comparação de palavras não pegou nada nelas).
+  - 35 corrigidas (D1 15, D2 20): D2 Q099-Q101 embaralhadas entre si (reescritas pelo PDF); "E vazia" D1 Q045 Q054 Q064 Q084, D2
+    Q095-inglês; fórmula/fração como figura → texto D1 Q056 Q062 Q080, D2 Q095-inglês Q139 Q160 Q167 Q174 Q175; recortes refeitos
+    D1 Q031 (fonte) Q049 (transdutor) Q064 Q074 (partidos) Q005 Q032 (fio no topo), D2 Q106 Q110 Q124 Q140 Q148 Q165 Q166 Q173 Q174;
+    texto: D1 Q008 ("aproximar- se"), Q053 Q073 (cid no enunciado), D2 Q097 (linhas em branco no poema), Q126 ("(ℓ. 1)"), Q170 (rodapé
+    da tabela).
+  - Deixadas como figura (decisão minha, igual a 2012): D2 Q176, linhas com numerais egípcios (não há como escrever em texto).
+  - Defeitos de back registrados em `docs/status/problemas-front-back.md` (3 itens de 18/12 sobre a 2014 3ª).
 - 18/12/2026 · pedido da back: o `gerar_banco.py` agora só inclui as provas de `data/enem/provas_liberadas.txt`. Ao liberar uma prova (ex.: 2009, 2010), acrescente a linha `<ano>/<arquivo sem .json>` nessa lista. A cópia sem as pastas (instrução no topo deste arquivo) não é mais necessária.
 
-## Pedido da redação (18/12/2026): revisar a proposta de redação de 2006 (regular)
+## Pedido da redação (18/12/2026): revisar a proposta de redação de 2006 (regular) — CONCLUÍDO em 18/12 (liberada; nenhuma correção)
 - `data/redacao/propostas/2006_regular.json` contra a imagem `data/redacao/img/2006_regular_p1.png` e o recorte
   `2006_regular_texto2.png`. Tema "O poder de transformação da leitura" (no PDF vem em letras duplicadas).
 - A prova não numera os textos: numerados 1 a 4 na ordem da página. A foto do livro tem fonte própria
   ("Internet: <paineis.org>.") e virou o texto 2, com `descricao` escrita por nós; Scliar é o texto 3.
 - Correções: em `scripts/redacao/ajustes.py` (entrada `_manual`), como no pedido anterior.
+- 18/12/2026: **proposta de redação de 2006 (regular) revisada e LIBERADA para comentar.** `comparar_redacao.py 2006 2006`: nenhuma palavra a mais nem trecho perdido (só o tema, que no PDF vem com letras duplicadas); conferida à vista contra `2006_regular_p1.png`: tema, 4 textos e fontes, proposta e 5 observações batem; a descrição da foto (texto 2) corresponde à imagem e o recorte está inteiro. Numeração 1-4 é nossa (a prova não numera). **Nenhuma correção.** Nada publicado.
+
+## Pedido da redação (18/12/2026): revisar a proposta de redação de 2005 (regular)
+- `data/redacao/propostas/2005_regular.json` contra `data/redacao/img/2005_regular_p1.png` e o recorte
+  `2005_regular_texto1.png`. Tema "O trabalho infantil na realidade brasileira".
+- Texto 1 é o infográfico do IBGE (imagem): números transcritos e `descricao` nossa; conferir os percentuais.
+  Textos 2-4 (Xisto, Marin, ECA) comparados por script com o PDF: nenhuma palavra diferente.
+- Grafia original mantida ("idéias", "delinqüentes", "5.438 milhões", que é assim na prova).

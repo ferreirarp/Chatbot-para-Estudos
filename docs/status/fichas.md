@@ -85,3 +85,26 @@
   que faltam (2007-2014).
 
 - 18/12/2026 (correção): propostas de redação de **2007 a 2026 revisadas e liberadas para comentar** (ver `docs/status/correcao.md`). Nenhuma mudou de conteúdo, então os comentários de 2015 não precisam ser refeitos por causa da revisão. Atenção em 2008: o tema é resumo nosso (a prova não tem tema escrito).
+
+- 18/12/2026: **Revisão independente das contas de MT do 2º dia de 2015: concluída** (Q136-180 das duas provas;
+  cada conta refeita em Python e cada figura com dados conferida).
+  - Regular D2 (CD7): 1 erro. Q153: a ficha dizia que no hexágono os carboidratos ficam com 50%; pela figura
+    são 3,5 de 6 triângulos (≈ 58%), gorduras ≈ 33%, proteínas ≈ 8%. Corrigido (lote07). Resposta C não mudou.
+    Melhoria: Q143 alternativa A (20,70 = média do 3º e 4º valores) (lote06).
+  - 2ª aplicação D2 (CD13): 0 erro. Q151 (três distratores = certo − 4,5): origem segue não achada; texto mantido.
+  - Pontos que estavam "a conferir na figura": reg Q164 (9 poltronas livres: confere) e Q153 (faixas do triângulo
+    1/9, 3/9, 5/9: confere; o erro estava no hexágono).
+  - **Próximo passo:** fichas do 1º dia de 2015 (regular D1 CD1 e 2ª aplicação D1 CD9), 2 subagentes com o mesmo
+    briefing do 2º dia. Outra frente aberta: os 13 comentários de redação (2007-2014).
+- 18/12/2026 (correção): proposta de redação de **2006 (regular) revisada e liberada para comentar** (ver `docs/status/correcao.md`). Nenhuma mudança. Os textos não são numerados na prova (1-4 é numeração nossa) e a descrição da foto do texto 2 é nossa.
+
+- 18/12/2026: **2015 1º dia, regular D1 (CD1): fichas Q1-20 escritas**, sem subagentes (a Roberta não pediu).
+  - Scripts: `scripts/fichas_enem/r2015reg_D1_comum.py` (links entram por `registrar()` em cada lote) e
+    `r2015reg_D1_lote01_Q001_010.py`, `r2015reg_D1_lote02_Q011_020.py`. `comentarios.py`: 0 erro.
+  - Regra 10 escrita direto nos lotes (`hab()` confere o código). Sem nível de dificuldade (decisão de 14/12).
+  - Links: Descomplica nas 20; Assaad em 16; Agatha em 5. Sem letra visível na busca (resolvidas por dois
+    caminhos): Q15, Q17, Q18, Q20. Nenhuma divergência de gabarito confirmada. Q6: um resumo de busca
+    atribuiu a letra E à Assaad (página bloqueada, não confirmado); a ficha registra isso.
+  - **Retomar aqui:** lote 3 (Q21-30) com `python3 scripts/fichas_enem/ver.py 2015-regular-D1-CD1 21 30`;
+    buscar "prova azul do primeiro dia do Enem 2015" + trecho do enunciado (o Descomplica aparece quase sempre).
+    Depois Q31-45 (CH) e Q46-90 (CN); em seguida a 2ª aplicação D1 (CD9), com comum próprio.
