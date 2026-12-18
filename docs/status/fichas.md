@@ -54,3 +54,11 @@
     `python3 scripts/comentarios.py` (saída 0) e commit. Ver também Q151 rea (4,5) e figuras reg Q153/Q164.
   - Depois: 1º dia (regular D1 CD1 e 2ª aplicação D1 CD9), 2 subagentes com o mesmo briefing do 2º dia
     (sem nível de dificuldade; Firecrawl esgotado → WebSearch; sem commit pelos subagentes).
+- 18/12/2026: **Nova função: comentários das redações.** Além das fichas das questões, esta sessão
+  escreve os comentários das redações (`data/redacao/comentarios/`, no formato de `docs/redacao.md`).
+  Regras: só os anos cujas propostas a correção (ENEM 2) revisou e **liberou** em
+  `docs/status/correcao.md`; nada antes disso; nada publicado sem o sim da Roberta. A redação (ENEM 5)
+  só baixa propostas e não comenta mais.
+  - Situação em 18/12: nenhum ano liberado ainda (em `correcao.md` só está o pedido de revisão de
+    2015 a 2011). Os comentários de 2015 já existem (escritos pela redação antes da nova ordem); se a
+    revisão mudar a proposta, ajustar o comentário aqui.

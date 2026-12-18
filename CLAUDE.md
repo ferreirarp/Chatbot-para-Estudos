@@ -15,6 +15,11 @@
   6. Publicar (só com a revisão completa e o sim da Roberta).
   7. Só depois mexer no front-end. Exceção: o front-end pode ser mexido antes se aparecer necessidade.
 - **Problemas de front-end ou back-end achados em qualquer etapa** (inclusive nas revisões): registre em `docs/status/problemas-front-back.md`, na seção da área (Front ou Back), sem consertar. A Roberta decide depois quais melhorias fazer.
+- **Comentários das redações** (decisão de 18/12/2026), para todas as sessões: quem escreve é a
+  sessão de fichas (ENEM 3), além das fichas das questões. Ela só comenta os anos cujas propostas a
+  sessão de correção (ENEM 2) revisou e liberou em `docs/status/correcao.md`; nada antes dessa
+  revisão, e nada publicado sem o sim da Roberta. A sessão de redação (ENEM 5) só baixa as propostas
+  e não comenta mais. Registro em `docs/status/fichas.md`.
 
 ## Situação desta tarefa (sessão coordenadora, 14/12/2026)
 - **Objetivo:** banco de questões do ENEM (todas as provas, regular + reaplicação, 2026 para trás), com metadados do INEP, fichas de comentário (aluno e professor) e página publicada em https://claude.ai/artifact/MYpQXjDMU9jRVsX3QY4oN7. Branch único: `claude/enem-question-extraction-e6x0c5`. Sem PR.
