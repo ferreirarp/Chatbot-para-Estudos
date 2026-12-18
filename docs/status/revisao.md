@@ -143,3 +143,8 @@
   relatados nas revisões de 14/12 e o falso aviso de nível do `regra10.py checar`.
   Ordem desta sessão: (1) etapa 2 das fichas publicadas (amostra por prova), (2) redações
   publicadas, (3) fichas e redações não publicadas.
+- 18/12/2026: **Etapa 2 feita** (amostra lida): `scripts/fichas_enem/amostra_habilidade.py`
+  (sorteio fixo, 3 por prova, 6 do banco de 200); resultado em
+  `docs/status/revisao_auditoria/amostra.md`: 126 fichas, todas ok. **Revisão da habilidade nas
+  fichas publicadas concluída** (etapa 1: 5 corrigidas; etapa 2: 0). Próximo: comentários das
+  redações publicadas (`data/redacao/comentarios/`).
