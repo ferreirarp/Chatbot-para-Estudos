@@ -5,6 +5,16 @@
 - Não agende verificações automáticas nem fique esperando.
 - Subagentes só quando eu pedir.
 - Nunca grave senhas, códigos ou dados de cartão neste arquivo.
+- **Nada é publicado na página do banco** (https://claude.ai/artifact/MYpQXjDMU9jRVsX3QY4oN7) antes da minha revisão completa das questões e dos comentários, e só depois com o meu sim. Vale para todas as sessões e para qualquer arquivo da página (regra de 18/12/2026).
+- **Ordem de trabalho do ENEM** (definida pela Roberta, 18/12/2026), para todas as sessões:
+  1. Back-end.
+  2. Baixar questões e redações (propostas).
+  3. Revisar questões e propostas de redação.
+  4. Fazer os comentários.
+  5. Revisar os comentários.
+  6. Publicar (só com a revisão completa e o sim da Roberta).
+  7. Só depois mexer no front-end. Exceção: o front-end pode ser mexido antes se aparecer necessidade.
+- **Problemas de front-end ou back-end achados em qualquer etapa** (inclusive nas revisões): registre em `docs/status/problemas-front-back.md`, na seção da área (Front ou Back), sem consertar. A Roberta decide depois quais melhorias fazer.
 
 ## Situação desta tarefa (sessão coordenadora, 14/12/2026)
 - **Objetivo:** banco de questões do ENEM (todas as provas, regular + reaplicação, 2026 para trás), com metadados do INEP, fichas de comentário (aluno e professor) e página publicada em https://claude.ai/artifact/MYpQXjDMU9jRVsX3QY4oN7. Branch único: `claude/enem-question-extraction-e6x0c5`. Sem PR.

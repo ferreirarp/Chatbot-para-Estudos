@@ -1028,7 +1028,9 @@
       }
     ],
     "alternativas_imagem": {},
-    "revisar": []
+    "revisar": [
+      "alternativa continua em outra coluna: conferir"
+    ]
   },
   {
     "id": "2010-reaplicacao-D2-CD7-Q109",
@@ -1042,8 +1044,14 @@
     "area": "Linguagens, Códigos e suas Tecnologias",
     "numero": 109,
     "lingua_estrangeira": null,
-    "enunciado": "",
-    "alternativas": {},
+    "enunciado": "O American Idol islâmico\nQuem não gosta do Big Brother diz que os reality shows\nsão programas vazios, sem cultura. No mundo árabe,\nesse problema já foi resolvido: em The Millions’ Poet (“O\nPoeta dos Milhões”), líder de audiência no golfo pérsico,\no prêmio vai para o melhor poeta. O programa, que é\ntransmitido pela Abu Dhabi TV e tem 70 milhões de\nespectadores, é uma competição entre 48 poetas de 12\npaíses árabes — em que o vencedor leva um prêmio de\nUS$ 1,3 milhão.\nMas lá, como aqui, o reality gera controvérsia. O BBB\nteve a polêmica dos “coloridos” (grupo em que todos\nos participantes eram homossexuais). E Millions’ Poet\ndetonou uma discussão sobre os direitos da mulher no\nmundo árabe.\nGARATTONI, B. O American Idol islâmico. SuperInteressante. Edição 278, maio 2010 (fragmento).\nNo trecho “Mas lá, como aqui, o reality gera controvérsia”,\no termo destacado foi utilizado para estabelecer uma\nligação com outro termo presente no texto, isto é, fazer\nreferência ao",
+    "alternativas": {
+      "A": "vencedor, que é um poeta árabe.",
+      "B": "poeta, que mora na região da Arábia.",
+      "C": "",
+      "D": "mundo árabe, local em que há o programa. Brasil, lugar onde há o programa BBB.",
+      "E": "programa, que há no Brasil e na Arábia."
+    },
     "gabarito": "C",
     "anulada": false,
     "texto_base": null,
@@ -1052,18 +1060,20 @@
     ],
     "imagem": "img/reaplicacao_D2_CD7_Q109.png",
     "texto_fiel": false,
-    "alertas": [
-      "0 alternativas no texto (esperado 5); ver a imagem",
-      "enunciado vazio"
-    ],
+    "alertas": [],
     "fonte": {
       "prova": "https://download.inep.gov.br/educacao_basica/enem/provas/2010/2010_PV_reaplicacao_PPL_D2_CD7.pdf",
       "gabarito": "https://download.inep.gov.br/microdados/microdados_enem_2010.zip"
     },
-    "blocos": [],
+    "blocos": [
+      {
+        "tipo": "texto",
+        "texto": "O American Idol islâmico\n\nQuem não gosta do Big Brother diz que os reality shows\nsão programas vazios, sem cultura. No mundo árabe,\nesse problema já foi resolvido: em The Millions’ Poet (“O\nPoeta dos Milhões”), líder de audiência no golfo pérsico,\no prêmio vai para o melhor poeta. O programa, que é\ntransmitido pela Abu Dhabi TV e tem 70 milhões de\nespectadores, é uma competição entre 48 poetas de 12\npaíses árabes — em que o vencedor leva um prêmio de\nUS$ 1,3 milhão.\nMas lá, como aqui, o reality gera controvérsia. O BBB\nteve a polêmica dos “coloridos” (grupo em que todos\nos participantes eram homossexuais). E Millions’ Poet\ndetonou uma discussão sobre os direitos da mulher no\nmundo árabe.\nGARATTONI, B. O American Idol islâmico. SuperInteressante. Edição 278, maio 2010 (fragmento).\nNo trecho “Mas lá, como aqui, o reality gera controvérsia”,\no termo destacado foi utilizado para estabelecer uma\nligação com outro termo presente no texto, isto é, fazer\nreferência ao"
+      }
+    ],
     "alternativas_imagem": {},
     "revisar": [
-      "alternativas incompletas: conferir com a imagem original"
+      "alternativa continua em outra coluna: conferir"
     ]
   },
   {
@@ -1078,13 +1088,13 @@
     "area": "Linguagens, Códigos e suas Tecnologias",
     "numero": 108,
     "lingua_estrangeira": null,
-    "enunciado": "Questão 108 Questão 109\nOnde ficam os “artistas”? Onde ficam os “artesãos”? O American Idol islâmico\nSubmergidos no interior da sociedade, sem reconhecimento\nQuem não gosta do Big Brother diz que os reality shows\nformal, esses grupos passam a ser vistos de diferentes\nsão programas vazios, sem cultura. No mundo árabe,\nperspectivas pelos seus intérpretes, a maioria das\nesse problema já foi resolvido: em The Millions’ Poet (“O\nvezes, engajados em discussões que se polarizam entre\nPoeta dos Milhões”), líder de audiência no golfo pérsico,\nartesanato, cultura erudita e cultura popular.\no prêmio vai para o melhor poeta. O programa, que é\nPORTO ALEGRE, M. S. Arte e ofício de artesão. São Paulo, 1985 (adaptado). transmitido pela Abu Dhabi TV e tem 70 milhões de\nO texto aponta para uma discussão antiga e recorrente espectadores, é uma competição entre 48 poetas de 12\nsobre o que é arte. Artesanato é arte ou não? De acordo países árabes — em que o vencedor leva um prêmio de\ncom uma tendência inclusiva sobre a relação entre arte US$ 1,3 milhão.\ne educação,\nMas lá, como aqui, o reality gera controvérsia. O BBB\nteve a polêmica dos “coloridos” (grupo em que todos",
+    "enunciado": "Onde ficam os “artistas”? Onde ficam os “artesãos”?\nSubmergidos no interior da sociedade, sem reconhecimento\nformal, esses grupos passam a ser vistos de diferentes\nperspectivas pelos seus intérpretes, a maioria das\nvezes, engajados em discussões que se polarizam entre\nartesanato, cultura erudita e cultura popular.\nPORTO ALEGRE, M. S. Arte e ofício de artesão. São Paulo, 1985 (adaptado).\nO texto aponta para uma discussão antiga e recorrente\nsobre o que é arte. Artesanato é arte ou não? De acordo\ncom uma tendência inclusiva sobre a relação entre arte\ne educação,",
     "alternativas": {
-      "A": "vencedor, que é um poeta árabe.",
-      "B": "poeta, que mora na região da Arábia.",
-      "C": "",
-      "D": "mundo árabe, local em que há o programa. Brasil, lugar onde há o programa BBB.",
-      "E": "programa, que há no Brasil e na Arábia."
+      "A": "o artesanato é algo do passado e tem sua sobrevivência fadada à extinção por se tratar de trabalho estático produzido por poucos.",
+      "B": "os artistas populares não têm capacidade de pensar e conceber a arte intelectual, visto que muitos deles",
+      "C": "sequer dominam a leitura. o artista popular e o artesão, portadores de saber cultural, têm a capacidade de exprimir, em seus trabalhos, determinada formação cultural.",
+      "D": "os artistas populares produzem suas obras pautados em normas técnicas e educacionais rígidas, aprendidas em escolas preparatórias.",
+      "E": "o artesanato tem seu sentido limitado à região em que está inserido como uma produção particular, sem expansão de seu caráter cultural."
     },
     "gabarito": "C",
     "anulada": false,
@@ -1107,22 +1117,11 @@
       },
       {
         "tipo": "texto",
-        "texto": "sobre o que é arte. Artesanato é arte ou não? De acordo países árabes — em que o vencedor leva um prêmio de\ncom uma tendência inclusiva sobre a relação entre arte US$ 1,3 milhão.\ne educação,\nMas lá, como aqui, o reality gera controvérsia. O BBB\nteve a polêmica dos “coloridos” (grupo em que todos\nA o artesanato é algo do passado e tem sua os participantes eram homossexuais). E Millions’ Poet\nsobrevivência fadada à extinção por se tratar de detonou uma discussão sobre os direitos da mulher no\ntrabalho estático produzido por poucos. mundo árabe.\nB os artistas populares não têm capacidade de pensar"
-      },
-      {
-        "tipo": "figura",
-        "imagem": "img/blocos/reaplicacao_D2_CD7_Q108_f2.png",
-        "motivo": "figura"
-      },
-      {
-        "tipo": "texto",
-        "texto": "trabalhos, determinada formação cultural."
+        "texto": "sobre o que é arte. Artesanato é arte ou não? De acordo\ncom uma tendência inclusiva sobre a relação entre arte\ne educação,"
       }
     ],
     "alternativas_imagem": {},
-    "revisar": [
-      "texto difere do PDF; faltam: 0012278AAEGIIINOORSTTaaaaaaaaaaaaaaaaaaa"
-    ]
+    "revisar": []
   },
   {
     "id": "2010-reaplicacao-D2-CD7-Q110",
@@ -1189,22 +1188,36 @@
     "area": "Linguagens, Códigos e suas Tecnologias",
     "numero": 111,
     "lingua_estrangeira": null,
-    "enunciado": "",
-    "alternativas": {},
+    "enunciado": "Quincas Borba mal podia encobrir a satisfação do triunfo.\nTinha uma asa de frango no prato, e trincava-a com\nfilosófica serenidade. Eu fiz-lhe ainda algumas objeções,\nmas tão frouxas, que ele não gastou muito tempo em\ndestruí-las.\n— Para entender bem o meu sistema, concluiu ele,\nimporta não esquecer nunca o princípio universal,\nrepartido e resumido em cada homem. Olha: a\nguerra, que parece uma calamidade, é uma operação\nconveniente, como se disséssemos o estalar dos dedos\nde Humanitas; a fome (e ele chupava filosoficamente a\nasa do frango), a fome é uma prova a que Humanitas\nsubmete a própria víscera. Mas eu não quero outro\ndocumento da sublimidade do meu sistema, senão este\nmesmo frango. Nutriu-se de milho, que foi plantado por\num africano, suponhamos, importado de Angola. Nasceu\nesse africano, cresceu, foi vendido; um navio o trouxe,\num navio construído de madeira cortada no mato por\ndez ou doze homens, levado por velas, que oito ou\ndez homens teceram, sem contar a cordoalha e outras\npartes do aparelho náutico. Assim, este frango, que eu\nalmocei agora mesmo, é o resultado de uma multidão\nde esforços e lutas, executadas com o único fim de dar\nmate ao meu apetite.\nASSIS, M. Memórias póstumas de Brás Cubas. Rio de Janeiro: Civilização Brasiliense, 1975.\nA filosofia de Quincas Borba — a Humanitas — contém\nprincípios que, conforme a explanação do personagem,\nconsideram a cooperação entre as pessoas uma forma de",
+    "alternativas": {
+      "A": "lutar pelo bem da coletividade.",
+      "B": "atender a interesses pessoais.",
+      "C": "erradicar a desigualdade social.",
+      "D": "minimizar as diferenças individuais.",
+      "E": "estabelecer vínculos sociais profundos."
+    },
     "gabarito": "B",
     "anulada": false,
     "texto_base": null,
-    "elementos_visuais": [],
-    "imagem": null,
-    "texto_fiel": true,
-    "alertas": [
-      "0 alternativas no texto (esperado 5)",
-      "enunciado vazio"
+    "elementos_visuais": [
+      "figura/gráfico"
     ],
+    "imagem": "img/reaplicacao_D2_CD7_Q111.png",
+    "texto_fiel": false,
+    "alertas": [],
     "fonte": {
       "prova": "https://download.inep.gov.br/educacao_basica/enem/provas/2010/2010_PV_reaplicacao_PPL_D2_CD7.pdf",
       "gabarito": "https://download.inep.gov.br/microdados/microdados_enem_2010.zip"
-    }
+    },
+    "blocos": [
+      {
+        "tipo": "figura",
+        "imagem": "img/blocos/reaplicacao_D2_CD7_Q111_f1.png",
+        "motivo": "figura"
+      }
+    ],
+    "alternativas_imagem": {},
+    "revisar": []
   },
   {
     "id": "2010-reaplicacao-D2-CD7-Q112",
@@ -1218,7 +1231,7 @@
     "area": "Linguagens, Códigos e suas Tecnologias",
     "numero": 112,
     "lingua_estrangeira": null,
-    "enunciado": "Questão 111 Questão 112\nQuincas Borba mal podia encobrir a satisfação do triunfo. Segundo o físico da USP, Cláudio Furukawa, é possível\nTinha uma asa de frango no prato, e trincava-a com ser um cidadão ecossustentável adotando atos simples.\nfilosófica serenidade. Eu fiz-lhe ainda algumas objeções, É um argumento utilizado pelo físico, para sustentar\nmas tão frouxas, que ele não gastou muito tempo em a ideia de que podemos contribuir para melhorar a\ndestruí-las. qualidade de vida no planeta,\n— Para entender bem o meu sistema, concluiu ele, A tampar a panela para a comida não esfriar, seguindo\nimporta não esquecer nunca o princípio universal, os conselhos da mãe.\nrepartido e resumido em cada homem. Olha: a\nreduzir a quantidade de calorias, fervendo a água em\nguerra, que parece uma calamidade, é uma operação\nrecipientes tampados.\nconveniente, como se disséssemos o estalar dos dedos\nde Humanitas; a fome (e ele chupava filosoficamente a C analisar o calor do GLP, enquanto a água estiver em\nasa do frango), a fome é uma prova a que Humanitas processo de ebulição.\nsubmete a própria víscera. Mas eu não quero outro D aquecer líquidos utilizando os botijões de 13 quilos,\ndocumento da sublimidade do meu sistema, senão este pois consomem menos.\nmesmo frango. Nutriu-se de milho, que foi plantado por\num africano, suponhamos, importado de Angola. Nasceu E diminuir a chama do fogão, para aquecer quantidades\nesse africano, cresceu, foi vendido; um navio o trouxe, maiores de líquido.\num navio construído de madeira cortada no mato por",
+    "enunciado": "Segundo o físico da USP, Cláudio Furukawa, é possível\nser um cidadão ecossustentável adotando atos simples.\nÉ um argumento utilizado pelo físico, para sustentar\na ideia de que podemos contribuir para melhorar a\nqualidade de vida no planeta,",
     "alternativas": {
       "A": "tampar a panela para a comida não esfriar, seguindo os conselhos da mãe.",
       "B": "reduzir a quantidade de calorias, fervendo a água em recipientes tampados.",
@@ -1228,15 +1241,13 @@
     },
     "gabarito": "B",
     "anulada": false,
-    "texto_base": null,
+    "texto_base": "2010-reaplicacao-D2-CD7-T112",
     "elementos_visuais": [
       "figura/gráfico"
     ],
     "imagem": "img/reaplicacao_D2_CD7_Q112.png",
     "texto_fiel": false,
-    "alertas": [
-      "0 alternativas no texto (esperado 5); ver a imagem"
-    ],
+    "alertas": [],
     "fonte": {
       "prova": "https://download.inep.gov.br/educacao_basica/enem/provas/2010/2010_PV_reaplicacao_PPL_D2_CD7.pdf",
       "gabarito": "https://download.inep.gov.br/microdados/microdados_enem_2010.zip"
@@ -1244,13 +1255,11 @@
     "blocos": [
       {
         "tipo": "texto",
-        "texto": "Questão 111 Questão 112\nQuincas Borba mal podia encobrir a satisfação do triunfo. Segundo o físico da USP, Cláudio Furukawa, é possível\nTinha uma asa de frango no prato, e trincava-a com ser um cidadão ecossustentável adotando atos simples.\nfilosófica serenidade. Eu fiz-lhe ainda algumas objeções, É um argumento utilizado pelo físico, para sustentar\nmas tão frouxas, que ele não gastou muito tempo em a ideia de que podemos contribuir para melhorar a\ndestruí-las. qualidade de vida no planeta,"
+        "texto": "Segundo o físico da USP, Cláudio Furukawa, é possível\nser um cidadão ecossustentável adotando atos simples.\nÉ um argumento utilizado pelo físico, para sustentar\na ideia de que podemos contribuir para melhorar a\nqualidade de vida no planeta,"
       }
     ],
     "alternativas_imagem": {},
-    "revisar": [
-      "texto difere do PDF; faltam: AHHMNNOPaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa; sobram: 111112QQ"
-    ]
+    "revisar": []
   },
   {
     "id": "2010-reaplicacao-D2-CD7-Q113",
@@ -1274,7 +1283,7 @@
     },
     "gabarito": "A",
     "anulada": false,
-    "texto_base": null,
+    "texto_base": "2010-reaplicacao-D2-CD7-T112",
     "elementos_visuais": [
       "figura/gráfico"
     ],
@@ -1312,9 +1321,9 @@
     "area": "Linguagens, Códigos e suas Tecnologias",
     "numero": 114,
     "lingua_estrangeira": null,
-    "enunciado": "erradicar a desigualdade social. Questão 114\nminimizar as diferenças individuais.\nO Arlequim, o Pierrô, a Brighella ou a Colombina são\nestabelecer vínculos sociais profundos. personagens típicos de grupos teatrais da Commedia\ndell’art, que, há anos, encontram-se presentes em\nTexto para as questões 112 e 113.\nmarchinhas e fantasias de carnaval. Esses grupos\nTampe a panela teatrais seguiam, de cidade em cidade, com faces e\ndisfarces, fazendo suas críticas, declarando seu amor\nParece conselho de mãe para a comida não esfriar,\nmas a ciência explica como é possível ser um cidadão por todas as belas jovens e, ao final da apresentação,\necossustentável adotando o simples ato de tampar a despediam-se do público com músicas e poesias.\npanela enquanto esquenta a água para o macarrão ou\nA intenção desses atores era expressar sua mensagem\npara o cafezinho. Segundo o físico Cláudio Furukawa,\nda USP, a cada minuto que a água ferve em uma panela voltada para a\nsem tampa, cerca de 20 gramas do líquido evaporam.",
+    "enunciado": "O Arlequim, o Pierrô, a Brighella ou a Colombina são\npersonagens típicos de grupos teatrais da Commedia\ndell’art, que, há anos, encontram-se presentes em\nmarchinhas e fantasias de carnaval. Esses grupos\nteatrais seguiam, de cidade em cidade, com faces e\ndisfarces, fazendo suas críticas, declarando seu amor\npor todas as belas jovens e, ao final da apresentação,\ndespediam-se do público com músicas e poesias.\nA intenção desses atores era expressar sua mensagem\nvoltada para a",
     "alternativas": {
-      "A": "ntenção desses atores era expressar sua mensagem ltada para a crença na dignidade do clero e na divisão entre o mundo real e o espiritual.",
+      "A": "crença na dignidade do clero e na divisão entre o mundo real e o espiritual.",
       "B": "ideologia de luta social que coloca o homem no centro do processo histórico.",
       "C": "crença na espiritualidade e na busca incansável pela justiça social dos feudos.",
       "D": "ideia de anarquia expressa pelos trovadores iluministas do início do século XVI.",
@@ -1328,9 +1337,7 @@
     ],
     "imagem": "img/reaplicacao_D2_CD7_Q114.png",
     "texto_fiel": false,
-    "alertas": [
-      "1 alternativas no texto (esperado 5); ver a imagem"
-    ],
+    "alertas": [],
     "fonte": {
       "prova": "https://download.inep.gov.br/educacao_basica/enem/provas/2010/2010_PV_reaplicacao_PPL_D2_CD7.pdf",
       "gabarito": "https://download.inep.gov.br/microdados/microdados_enem_2010.zip"
@@ -1338,13 +1345,11 @@
     "blocos": [
       {
         "tipo": "texto",
-        "texto": "C erradicar a desigualdade social. Questão 114\nD minimizar as diferenças individuais.\nO Arlequim, o Pierrô, a Brighella ou a Colombina são\nE estabelecer vínculos sociais profundos. personagens típicos de grupos teatrais da Commedia\ndell’art, que, há anos, encontram-se presentes em\nTexto para as questões 112 e 113.\nmarchinhas e fantasias de carnaval. Esses grupos\nTampe a panela teatrais seguiam, de cidade em cidade, com faces e\ndisfarces, fazendo suas críticas, declarando seu amor\nParece conselho de mãe para a comida não esfriar,\nmas a ciência explica como é possível ser um cidadão por todas as belas jovens e, ao final da apresentação,\necossustentável adotando o simples ato de tampar a despediam-se do público com músicas e poesias."
+        "texto": "O Arlequim, o Pierrô, a Brighella ou a Colombina são\npersonagens típicos de grupos teatrais da Commedia\ndell’art, que, há anos, encontram-se presentes em\nmarchinhas e fantasias de carnaval. Esses grupos\nteatrais seguiam, de cidade em cidade, com faces e\ndisfarces, fazendo suas críticas, declarando seu amor\npor todas as belas jovens e, ao final da apresentação,\ndespediam-se do público com músicas e poesias.\nA intenção desses atores era expressar sua mensagem\nvoltada para a"
       }
     ],
     "alternativas_imagem": {},
-    "revisar": [
-      "texto difere do PDF; faltam: 00000111122223445677AABCCFGILOPPPSSSSUaa; sobram: DEQ"
-    ]
+    "revisar": []
   },
   {
     "id": "2010-reaplicacao-D2-CD7-Q115",

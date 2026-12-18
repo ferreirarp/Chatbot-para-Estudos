@@ -6,6 +6,7 @@ E=json.load(open('data/enem/edicoes/edicoes.json'))
 def borda(p):
     a=np.asarray(Image.open(p).convert('L'))<128; return a[:2].mean(), a[-2:].mean()
 for f in sorted(glob.glob(f'data/enem/{ano}/*_D*_CD*.json')):
+    if f.endswith('_textos_base.json'): continue  # textos-base (2025+, 2009-2011) não são lista de questões
     d=json.load(open(f)); qs=d['questoes'] if isinstance(d,dict) else d
     for q in qs:
         if q['id'] in E: continue

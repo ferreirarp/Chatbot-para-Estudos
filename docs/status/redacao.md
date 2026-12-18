@@ -1,6 +1,6 @@
 # Situação: sessão redacao
 
-**PRONTO PARA O FRONT** desde 14/12/2026: propostas (24, com 2015) e comentários (22) em `data/redacao/redacao.js`,
+**PRONTO PARA O FRONT** desde 14/12/2026: propostas (24, com 2015) e comentários (24) em `data/redacao/redacao.js`,
 formato em `docs/redacao.md`. A sessão front pode implementar (o status do front de 16/12 ainda diz o contrário).
 
 - 14/12/2026: **pronto para o front** (propostas e competências). Especificação em `docs/redacao.md`.
@@ -24,4 +24,10 @@ formato em `docs/redacao.md`. A sessão front pode implementar (o status do fron
   no `redacao.js`. Leiaute novo de 2015 (proposta no topo, "INSTRUÇÕES:" no fim, "TExTO" em versalete)
   tratado em `rascunho.py`/`extrair.py`; os 22 temas antigos saem idênticos (comparado arquivo a arquivo).
   7 recortes novos em `data/redacao/img/`. **Para a sessão front:** só entram 2 propostas novas, mesmo formato.
-  Falta: comentários de 2015 (2 temas); depois as propostas de 2014 para trás (redação no 2º dia).
+  - 18/12/2026: comentários de 2015 prontos (2 temas, `revisado: false`), repertórios com links vistos por busca
+    (leis no Planalto e na Câmara). Próximo: propostas de 2014 para trás (redação no 2º dia).
+- 18/12/2026: **nova ordem de trabalho** (CLAUDE.md): baixar → revisão das propostas pela sessão de correção →
+  comentários → revisão dos comentários pela sessão de revisão → publicar (só com o sim da Roberta).
+  2015: comentários feitos antes da regra; propostas de 2015 pedidas à correção (`docs/status/correcao.md`).
+  Comentários de 2014 para trás só depois da revisão das propostas. `.gitignore` registrado em
+  `docs/status/problemas-front-back.md`.
