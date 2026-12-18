@@ -40,7 +40,7 @@ contam como "presentes" na falta (a continuação de coluna cai no trecho da que
   21 imagens de questão citadas pelo banco antigo foram apagadas na reextração da back (1fd587a) — conferir depois de regerar.
 - [x] 2024 reg D2 Q132: linha-fórmula como figura com meia linha seguinte embaixo; imagem cortada (`_f1_ed1.png`).
   (Q131 conferida: estava certa.)
-- [ ] checar.py "borda" (50 figuras): folhas 1-7 vistas, 8-9 por olhar. **Corrigidos na folha 6 (2023 regular):**
+- [x] checar.py "borda" (50 figuras): todas vistas. **Corrigidos na folha 6 (2023 regular):**
   D1 Q076 (eixo do gráfico tinha caído no texto); D2 Q133 (fórmula partida em 2 figuras); D2 Q136 (desenho partido em 3
   figuras, cota "6 cm" cortada). Ferramenta: `recortar_entre()` em `refazer_figura.py`.
 - [x] **Linha de texto no topo da figura** (título partido ou fim de frase dentro do recorte). Achados pela folha de
@@ -49,12 +49,21 @@ contam como "presentes" na falta (a continuação de coluna cai no trecho da que
   2022 reg D1 Q078; 2021 reg D1 Q014; 2026 reg D2 Q173; 2021 reap D2 Q110, Q124, Q166, Q169.
   Fica (cosmético): 2024 reg D2 Q132 e Q131 (linha-fórmula como figura com meia linha seguinte na borda de baixo);
   2021 reg D2 Q146 (lasca da linha anterior no topo).
-- [ ] checar.py "figuras seguidas" (43 questões, 11 folhas): folhas 1-9 vistas, 10-11 por olhar. **Corrigidos:** 2023 reap D2
+- [x] checar.py "figuras seguidas" (43 questões, 11 folhas): todas vistas. **Corrigidos:** 2023 reap D2
   Q157 (desenho V partido; rótulos "O"/"V" no texto); 2023 reg D2 Q176 (sequência de pentágonos em 4 pedaços fora de
   ordem); figura/tabela da largura da página partida pela linha entre colunas: 2024 reg D2 Q169, 2025 reap D2 Q126 e
-  Q164 (`recortar_largo()`).
+  Q164, Q165 (`recortar_largo()`); 2026 reg D2 Q142 (acento da linha seguinte na imagem).
 - [x] Rótulos vazados (texto curto logo antes/depois de figura, busca no banco): só 2023 reap D2 Q157, 2023 reg D1 Q076 (já
   corrigidas) e **2019 reg D2 Q126** ("10 Ω" duplicado no texto depois de uma edição antiga; tirado).
-- [ ] checar.py "rótulo?" (166): coberto pela busca acima; falta só amostra visual.
-- [ ] Regerar o banco (`gerar_banco.py`) com as correções e rodar o verificador.
+- [x] checar.py "rótulo?" (166): coberto pela busca de rótulos vazados no banco (texto curto antes/depois de figura).
+- [x] Banco regerado (18/12/2026) numa cópia **sem** 2009, 2010, 2011 2ª aplicação e 2014 3ª aplicação (não corrigidos;
+  `gerar_banco.py` pega toda pasta/arquivo de `data/enem/`): 5935 questões. Em 2016-2026 só mudaram as 26 questões
+  corrigidas (blocos/enunciado); dificuldade e classificação iguais. Todas as imagens citadas existem (as 21 de 2011
+  também). Comparação com o PDF refeita: nenhum alerta novo; os das Q006 de 2020 sumiram.
+
+## Resumo
+26 questões publicadas corrigidas em `edicoes.json`: 2019 reg D2 Q126; 2020 reg D1 Q006, reap D1 Q006; 2021 reg D1 Q014,
+reg D2 Q157, reap D2 Q110, Q124, Q166, Q169; 2022 reg D1 Q078, reap D1 Q061, Q082; 2023 reg D1 Q076, reg D2 Q133, Q136,
+Q176, reap D2 Q157; 2024 reg D2 Q132, Q169; 2025 reap D2 Q126, Q164, Q165; 2026 reg D2 Q142, Q173.
+Nada publicado: a página só muda depois da revisão completa e do sim da dona.
 - Para a sessão back: `checar.py` para com KeyError em `*_textos_base.json` (2025, 2026); a cópia usada pula esses arquivos.
