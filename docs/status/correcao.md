@@ -1,3 +1,10 @@
+## Pedido da back (18/12/2026): 2010 2ª aplicação D2 Q111
+- Depois da correção das colunas (back), a alternativa E da `2010-reaplicacao-D2-CD7-Q111` termina
+  em "estabelecer vínculos sociais profundos." e depois traz, por engano, a coletânea das questões
+  112 e 113 ("xto para as questões 112 e 113. Tampe a panela ..."). Cortar a E nesse ponto
+  (`edicoes.json`). A coletânea "Tampe a panela" falta nas Q112 e Q113 (o script ainda não reconhece
+  esse formato; ver `back.md`, 18/12).
+
 # Situação: sessão correcao
 
 

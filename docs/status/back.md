@@ -25,24 +25,32 @@
 - **Para a revisão:** o banco (`gerar_banco.py`) e os recortes ainda não foram regerados com essas
   imagens; entram no próximo fechamento.
 
-## 18/12/2026 (back): diagnóstico da perda de texto na 2010 2ª aplicação (pedido da download de 16/12)
-- **D1 Q59, D2 Q108 (divisória parcial):** p. 19 do D1 e p. 11 do D2 têm 2 colunas no alto (linha
-  divisória só até 412/425 pt) e uma questão de largura total embaixo. `zonas_da_pagina` recusa a
-  divisória porque `atravessa()` conta a **moldura da página** (curva 29-567 x 83-789, em todas as
-  páginas deste caderno) como algo que cruza a linha (com divisória inteira, curvas não contam).
-  A página vira 1 zona e as duas colunas se misturam.
-- **D2 Q112, Q113, Q114 (sem divisória):** a p. 12 do D2 tem 2 colunas e nenhuma linha divisória.
-  Com perfil "com linha", página sem linha vira 1 zona. O corredor vazio existe (0 caracteres em
-  292,7-302,7), mas `zonas_por_corredor` também é bloqueado pela mesma moldura (largura total).
-- **D1 Q10:** outra causa. Linhas da p. 5 em fonte sem mapa de caracteres ("(cid:12)(cid:13)...");
-  a alternativa E já está guardada como imagem. Só com OCR; fora do escopo do extrator.
-- **Conserto proposto:** (1) ignorar a moldura da página (curva/retângulo com altura >= 60% da área
-  de texto e largura >= 90%) em `atravessa()` e em `zonas_por_corredor()`; (2) página sem divisória
-  num perfil "com linha" cair em `zonas_por_corredor()` em vez de virar 1 zona. **Cuidado com (2):**
-  em 2011-2015 há 99 páginas sem divisória; o corredor acha trecho de 2 colunas em 80 delas (muitas
-  são rascunho, p. 32, ou figuras largas com o meio em branco). Limitar (2) primeiro ao perfil
-  "2010r" e ver as outras na comparação antes/depois. Divisória recusada também em 2011 D2 p. 4,
-  2013 PPL D2 p. 22 e 2015 PPL D1 p. 28 (causa ainda não vista).
+## 18/12/2026 (back): colunas da 2010 2ª aplicação — PRONTO (pedido da download de 16/12)
+- **Causa:** a moldura da página (curva 29-567 x 83-789, em todas as páginas deste caderno)
+  (a) fazia `atravessa()` recusar a linha divisória parcial (D1 p. 19, D2 p. 11) e (b) bloqueava
+  o corredor vazio em `zonas_por_corredor()`; a p. 12 do D2 não tem linha divisória e virava 1 zona.
+- **Conserto em `extrair_prova_regular.py`:** `eh_moldura()` (passa das margens da área de texto
+  dos dois lados e ocupa >= 90% da altura) é ignorada nos dois lugares. Primeira versão (>= 60% da
+  altura, >= 90% da largura) partia figuras de largura total em 2 colunas (2024 PPL D1 Q39,
+  2025 Belém D2 Q105): descartada. Hoje só 2009 D2 (1 pág.), 2010 regular D2 (1), 2010 2ª aplicação
+  e 2011 têm moldura. Opção nova de perfil `CORREDOR_SEM_LINHA` (só "2010r"): página sem linha
+  divisória é lida pelo corredor, se houver um trecho de 2 colunas com >= 40% da altura (senão
+  fica inteira: D1 p. 17, tabela e alternativas curtas).
+- **Comparação** (todos os 8 cadernos de 2009-2011 + os 6 com desenho de página inteira em
+  2020-2025): só 11 questões mudaram, nenhuma piorou. 2010 2ª aplicação: D1 Q58 (0 → 5 alternativas),
+  Q59, D2 Q108, Q112, Q114 sem mistura de colunas e sem aviso; Q109 (0 → 4) e Q111 (0 → 5);
+  Q107 e Q57 só a imagem. 2011 D2 Q94 inglês: poema em 2 colunas sem linhas intercaladas (tem
+  edição manual; não aplicada). Aplicadas 8 (Q57 e Q113 puladas: repositório já corrigido à mão).
+  `checar.py` 2010: saem 2 avisos (Q59, Q108), entram 2 (Q58 "borda f0": texto vira figura sob a
+  faixa do cabeçalho; Q111, ver abaixo).
+- **Fica para depois:**
+  1. **Coletânea no formato antigo** ("Texto para as questões 112 e 113."): 12 ocorrências em 4
+     cadernos (2009 D2: 8; 2010 regular D2: 2; 2010 2ª aplicação D2: 1; 2011 D2: 1). O extrator só
+     reconhece "Texto para as Questões de X a Y" (2025+); o texto cai na questão anterior. Na 2010
+     2ª aplicação foi parar na alternativa E da Q111 (pedido à correção em `correcao.md`).
+     Conserto no script: próxima tarefa possível da back.
+  2. D1 Q58 e D2 Q111: parte do texto guardada como figura (legível, não pesquisável).
+  3. D1 Q10: fonte sem mapa de caracteres; só com OCR.
 
 # Situação: sessão back
 

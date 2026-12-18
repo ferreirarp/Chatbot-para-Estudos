@@ -1,0 +1,117 @@
+#!/usr/bin/env python3
+"""ENEM 2015, aplicação regular, 2º dia (caderno 7, azul): fichas das questões 176 a 180 (Matemática).
+
+Todas as contas (resposta e valores dos distratores) foram conferidas em Python antes de gravar.
+"""
+from base import cl, mc, salvar
+from r2015reg_D2_comum import MAT, PROVA, fontes, prof, recs, recsp
+
+NUM = "Conhecimentos numéricos"
+GEO = "Conhecimentos geométricos"
+EST = "Conhecimentos de estatística e probabilidade"
+ALG = "Conhecimentos algébricos"
+
+F = {
+    "176": mc(
+        "Um plano de celular, para quem faz até 500 ligações por mês: **R$ 12,00 fixos até 100 ligações**; da 101ª à 300ª, **R$ 0,10 a mais por ligação**; entre 300 e 500 ligações, **valor fixo de R$ 32,00**. As alternativas mostram gráficos de valor pago × número de ligações.\n\nA pergunta: qual gráfico representa o plano?",
+        "Monte o gráfico por trechos:\n1. De 0 a 100 ligações: **reta horizontal** em R$ 12.\n2. De 100 a 300: sobe R$ 0,10 por ligação → 200·0,10 = R$ 20 a mais → chega a **R$ 32** em 300 (reta inclinada de (100; 12) a (300; 32)).\n3. De 300 a 500: **reta horizontal** em R$ 32.\n\nO gráfico com horizontal em 12, subida até 32 e horizontal em 32 é o **B**. Resposta **B**.",
+        {"A": "Começa em zero e sobe desde a primeira ligação: ignora o valor fixo de R$ 12 até 100 ligações.",
+         "C": "Acerta os dois primeiros trechos, mas continua subindo depois de 300; o valor deveria ficar fixo em R$ 32.",
+         "D": "Começa em 12 já subindo desde 0 e dá um salto em 300: ignora que até 100 ligações o valor é fixo.",
+         "E": "Começa em zero e continua subindo depois de 300: erra o primeiro e o último trechos."},
+        "Divida o plano em três faixas (até 100, de 100 a 300, acima de 300) e desenhe cada uma: fixa, subindo, fixa.\n\nValor fixo = reta horizontal; valor que cresce por ligação = reta inclinada.",
+        recs(176),
+        [cl(MAT, ALG, "gráficos e funções", "Função definida por partes: plano de telefonia"),
+         cl(MAT, NUM, "relações de dependência entre grandezas", "Valor pago × número de ligações")],
+        prof(176,
+             "reconhecer o gráfico de uma função definida por partes.",
+             "os valores-chave (12 e 32) aparecem nos gráficos.",
+             "observar os três trechos; C e D erram só um deles.",
+             "A H15 pede identificar a relação de dependência entre grandezas; aqui o passo decisivo é identificar, em cada faixa de ligações, se o valor pago fica constante ou cresce R$ 0,10 por ligação, e reconhecer isso no formato do gráfico."),
+        "Peça que a turma pesquise um plano real de celular ou internet e desenhe o gráfico do valor pago.",
+        "Planos de celular passaram a cobrar por pacote de dados, mas a lógica de franquia fixa mais excedente continua.",
+        recsp(176),
+        fontes(176)),
+    "177": mc(
+        "Um gato de **3,0 kg** deve receber **250 mg por metro quadrado** de superfície corporal por dia. Tabela massa → área: 1,0 kg → 0,100 m²; 2,0 → 0,159; **3,0 → 0,208**; 4,0 → 0,252; 5,0 → 0,292.\n\nA pergunta: qual a dose diária, em mg?",
+        "1. Pela tabela, um gato de 3,0 kg tem **0,208 m²** de superfície.\n2. Dose: 250 mg/m² · 0,208 m² = **52,0 mg**.\n\nResposta **B**.",
+        {"A": "0,624 = 0,208·3: multiplica a área pela massa, sem usar a dosagem.",
+         "C": "156,0 = 52·3: multiplica a dose certa pela massa do gato.",
+         "D": "750,0 = 250·3: usa a massa (3 kg) no lugar da área.",
+         "E": "1 201,9 = 250 ÷ 0,208: divide em vez de multiplicar."},
+        "A dose é por metro quadrado, não por quilo. Use a tabela para achar a área do gato e multiplique por 250.\n\nConfira a unidade: (mg/m²) × m² = mg.",
+        recs(177),
+        [cl(MAT, NUM, "razões e proporções", "Dosagem proporcional à superfície corporal"),
+         cl(MAT, EST, "representação e análise de dados", "Leitura de tabela")],
+        prof(177,
+             "aplicar uma taxa (mg/m²) a uma grandeza lida em tabela.",
+             "a área está na tabela; conta única.",
+             "usar a área e não a massa; os distratores misturam as duas.",
+             "A H16 pede resolver situação-problema com grandezas diretamente proporcionais; aqui o passo decisivo é perceber que a dose é proporcional à área corporal (250 mg por m²) e multiplicar pela área de 0,208 m² lida na tabela."),
+        "Peça que a turma calcule a dose para gatos de 1 a 5 kg e observe que a dose não cresce na mesma proporção da massa.",
+        "Medicamentos veterinários e quimioterápicos humanos costumam ser dosados pela superfície corporal.",
+        recsp(177),
+        fontes(177)),
+    "178": mc(
+        "Uma família de **10 pessoas** quer um reservatório de água da chuva que a abasteça por **20 dias**. Cada pessoa consome **0,08 m³** por dia.\n\nA pergunta: qual a capacidade mínima, em **litros**?",
+        "1. Consumo diário da família: 10·0,08 = 0,8 m³.\n2. Em 20 dias: 0,8·20 = **16 m³**.\n3. 1 m³ = 1 000 L → 16·1 000 = **16 000 L**.\n\nResposta **E**.",
+        {"A": "16 é o valor em m³; esquece de converter para litros.",
+         "B": "800 L é o consumo da família em **um dia**.",
+         "C": "1 600 L é o consumo de **uma pessoa** em 20 dias.",
+         "D": "8 000 L corresponde a 10 dias, metade do período pedido."},
+        "Multiplique pessoas × dias × consumo e, no fim, transforme m³ em litros (× 1 000).\n\n1 m³ é uma caixa de 1 m de lado: cabem 1 000 litros.",
+        recs(178),
+        [cl(MAT, GEO, "grandezas, unidades de medida e escalas", "Conversão de m³ para litros"),
+         cl(MAT, NUM, "relações de dependência entre grandezas", "Consumo de água por pessoa e por dia")],
+        prof(178,
+             "calcular um consumo total e converter unidades de volume.",
+             "contas simples.",
+             "lembrar as duas multiplicações e a conversão; cada distrator para em uma etapa.",
+             "A H10 pede identificar relações entre grandezas e unidades de medida; aqui o passo decisivo é reconhecer que 1 m³ = 1 000 L e aplicar a conversão ao consumo total de 16 m³."),
+        "Peça que a turma estime o consumo de água da própria casa pela conta de água (em m³) e converta para litros.",
+        "Cisternas de captação de chuva ajudam famílias do Semiárido; a ONU recomenda cerca de 110 litros por pessoa por dia.",
+        recsp(178),
+        fontes(178)),
+    "179": mc(
+        "Uma competição tem **20 equipes de 10 atletas** (200 atletas). Um atleta usou substância proibida. Três modos de sorteio para o exame: **I:** sortear 3 atletas entre todos; **II:** sortear uma equipe e, dela, 3 atletas; **III:** sortear 3 equipes e um atleta de cada.\n\nA pergunta: como se comparam as probabilidades de o atleta culpado ser escolhido?",
+        "- **Modo I:** 3 vagas entre 200 atletas → P = 3/200.\n- **Modo II:** a equipe dele precisa ser sorteada (1/20) e ele precisa estar entre os 3 de 10 (3/10) → P = (1/20)·(3/10) = 3/200.\n- **Modo III:** a equipe dele precisa estar entre as 3 de 20 (3/20) e ele ser o sorteado dela (1/10) → P = (3/20)·(1/10) = 3/200.\n\nAs três são iguais: **P(I) = P(II) = P(III)**. Resposta **E**.",
+        {"A": "Supõe que sortear por equipes favorece o modo II; as contas mostram que todos dão 3/200.",
+         "B": "Supõe que o modo II reduz a chance; (1/20)·(3/10) também é 3/200.",
+         "C": "Supõe que o modo I é pior; 3 entre 200 dá a mesma chance dos outros modos.",
+         "D": "Supõe que o modo III é melhor; (3/20)·(1/10) dá o mesmo 3/200."},
+        "Calcule cada modo como \"chance de a equipe dele ser escolhida\" × \"chance de ele ser escolhido na equipe\". Compare os três resultados.\n\nIntuição engana em probabilidade: faça a conta antes de comparar.",
+        recs(179),
+        [cl(MAT, EST, "noções de probabilidade", "Probabilidade em sorteios por etapas"),
+         cl(MAT, EST, "noções de probabilidade", "Regra do produto: (1/20)·(3/10)")],
+        prof(179,
+             "calcular e comparar probabilidades de três procedimentos de sorteio.",
+             "as frações se simplificam para o mesmo valor.",
+             "a intuição sugere que algum modo favorece; é preciso fazer as três contas.",
+             "A H29 pede usar conhecimentos de probabilidade para construir argumentação; aqui o passo decisivo é argumentar com as três contas (3/200, (1/20)·(3/10) e (3/20)·(1/10)) que nenhum modo de sorteio dá vantagem."),
+        "Simule os três modos com papéis numerados em sala e compare as frequências obtidas.",
+        "A Agência Mundial Antidoping (WADA) combina sorteios e testes direcionados em competições internacionais.",
+        recsp(179),
+        fontes(179)),
+    "180": mc(
+        "O preço P (R$/kg) de um produto sazonal é **P(x) = 8 + 5·cos((πx − π)/6)**, com x = 1 para janeiro, ..., x = 12 para dezembro. No mês de **produção máxima** da safra, o produto é abundante e o preço é o **mais baixo**.\n\nA pergunta: qual é o mês de produção máxima?",
+        "1. O preço é mínimo quando o cosseno vale **−1**: P = 8 − 5 = 3.\n2. cos θ = −1 quando θ = π: (πx − π)/6 = π → πx − π = 6π → x = **7**.\n3. x = 7 é **julho**.\n\nConferência: P(7) = 8 + 5·cos(π) = 3, o menor valor do ano (P(1) = 13 é o maior). Resposta **D**.",
+        {"A": "Janeiro (x = 1) dá cos 0 = 1 e o preço **máximo** (R$ 13): é o mês de escassez.",
+         "B": "Abril (x = 4) dá cos(π/2) = 0 e preço médio (R$ 8), nem máximo nem mínimo.",
+         "C": "Junho (x = 6) dá preço baixo (cerca de R$ 3,67), mas não o menor.",
+         "E": "Outubro (x = 10) dá cos(3π/2) = 0 e preço médio (R$ 8)."},
+        "Produção máxima = preço mínimo. O preço é menor quando o cosseno vale −1. Para que ângulo o cosseno vale −1?\n\nFunções trigonométricas descrevem bem fenômenos que se repetem todo ano.",
+        recs(180),
+        [cl(MAT, ALG, "relações no ciclo trigonométrico e funções trigonométricas", "Função cosseno: preço sazonal"),
+         cl(MAT, ALG, "equações e inequações", "Equação (πx − π)/6 = π")],
+        prof(180,
+             "interpretar o mínimo de uma função cosseno num contexto econômico.",
+             "a função é dada e x varia só de 1 a 12.",
+             "ligar produção máxima a preço **mínimo** (não máximo) e achar onde cos = −1.",
+             "A H22 pede usar conhecimentos algébricos/geométricos para construir argumentação; aqui o passo decisivo é argumentar que a produção máxima corresponde ao preço mínimo e que, no ciclo trigonométrico, o cosseno atinge −1 em π, o que leva a x = 7 (julho)."),
+        "Peça que a turma calcule P(x) para os 12 meses numa planilha e desenhe o gráfico do preço ao longo do ano.",
+        "O IBGE e a Conab acompanham a sazonalidade de preços de alimentos, que influencia a inflação mês a mês.",
+        recsp(180),
+        fontes(180)),
+}
+
+salvar(PROVA, F)
