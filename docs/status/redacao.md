@@ -1,6 +1,6 @@
 # Situação: sessão redacao
 
-**PRONTO PARA O FRONT** desde 14/12/2026: propostas (24, com 2015) e comentários (24) em `data/redacao/redacao.js`,
+**PRONTO PARA O FRONT** desde 14/12/2026: propostas (26, com 2015 e 2014) e comentários (24) em `data/redacao/redacao.js`,
 formato em `docs/redacao.md`. A sessão front pode implementar (o status do front de 16/12 ainda diz o contrário).
 
 - 14/12/2026: **pronto para o front** (propostas e competências). Especificação em `docs/redacao.md`.
@@ -31,3 +31,9 @@ formato em `docs/redacao.md`. A sessão front pode implementar (o status do fron
   2015: comentários feitos antes da regra; propostas de 2015 pedidas à correção (`docs/status/correcao.md`).
   Comentários de 2014 para trás só depois da revisão das propostas. `.gitignore` registrado em
   `docs/status/problemas-front-back.md`.
+- 18/12/2026: **propostas de 2014 baixadas** (regular "Publicidade infantil em questão no Brasil";
+  reaplicação/PPL "O que o fenômeno social dos “rolezinhos” representa?"), conferidas por mim contra a imagem;
+  revisão pedida à correção. `extrair.py`: tema sem aspas (2014) lido até ", apresentando"; os outros temas
+  não mudam. 3ª aplicação de 2014 fora (não está no banco de questões). **Sem comentários** até a revisão.
+  Cuidado: `extrair.py --gravar` apaga o campo `imagem`; rode `recortar.py` depois.
+  Próximo: propostas de 2013.

@@ -243,6 +243,8 @@ def extrair(pid: str) -> dict:
     if fim:
         proposta = proposta[:fim.end()]
     m = re.search(r"sobre o tema\s*[“\"](.+?)[”\"]", proposta)
+    if not m:  # 2014: tema sem aspas (só em negrito), até ", apresentando"
+        m = re.search(r"sobre o tema\s+(.+?),\s*apresentando", proposta)
     return {
         "id": pid,
         "ano": ano,

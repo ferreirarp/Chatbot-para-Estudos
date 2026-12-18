@@ -15,6 +15,43 @@ Também é possível ajustar campos gerais da proposta com a chave "_proposta".
 """
 
 AJUSTES: dict[str, dict[str, dict]] = {
+    "2014_regular": {
+        "II": {
+            "visual": True,
+            "transcrito_da_imagem": True,
+            "texto": [
+                "A PUBLICIDADE PARA CRIANÇAS NO MUNDO",
+                "Proibido (não é permitido nenhum tipo de publicidade para crianças): Québec (Canadá), Noruega.",
+                "Proibição parcial (comerciais são proibidos em certos horários ou para determinadas faixas "
+                "etárias): Reino Unido, Suécia, Irlanda, Dinamarca, Bélgica, Itália, Coreia do Sul, Chile.",
+                "Personagens (famosos e personagens de desenhos não podem aparecer em anúncios de alimentos "
+                "infantis): Reino Unido, Suécia.",
+                "Alerta (mensagens recomendam consumo moderado e alimentação saudável): França, Chile.",
+                "Autorregulamentação (não há leis nacionais, o setor cria normas e faz acordos com o governo): "
+                "Estados Unidos, Brasil, Austrália.",
+                "Fontes: OMS e Conar/2013",
+            ],
+            "fonte": "Disponível em: www1.folha.uol.com.br. Acesso em: 24 jun. 2014 (adaptado).",
+            "descricao": "Mapa-múndi com etiquetas nos países citados; cada etiqueta tem um ou dois ícones "
+                         "(mão aberta = proibido; dedo apontando = proibição parcial; orelhas de camundongo = "
+                         "personagens; sinal de alerta; aperto de mãos = autorregulamentação), explicados na "
+                         "legenda abaixo do mapa.",
+        },
+    },
+    "2014_reaplicacao": {
+        "II": {
+            "visual": True,
+            "transcrito_da_imagem": True,
+            "texto": [
+                "É UM NOVO PROCEDIMENTO PARA EVITAR O “ROLEZINHO” NO SHOPPING. POR FAVOR, A CARTEIRA DE "
+                "IDENTIDADE E O EXTRATO BANCÁRIO!!!",
+            ],
+            "fonte": "Disponível em: http://altamiroborges.blogspot.com.br. Acesso em: 16 jun. 2014.",
+            "descricao": "Charge assinada por Duke: na porta de vidro de um shopping, um segurança de uniforme, "
+                         "óculos escuros e rádio na mão fala a frase do balão para dois rapazes, um de mochila e "
+                         "outro de boné e camiseta listrada, que o olham surpresos.",
+        },
+    },
     "2015_regular": {
         "II": {
             "visual": True,
@@ -574,7 +611,7 @@ AJUSTES: dict[str, dict[str, dict]] = {
 
 # Propostas já comparadas, texto a texto, com a imagem da página.
 CONFERIDOS: set[str] = {
-    "2015_regular", "2015_reaplicacao",
+    "2014_regular", "2014_reaplicacao", "2015_regular", "2015_reaplicacao",
     "2016_regular", "2016_reaplicacao", "2017_regular", "2017_reaplicacao",
     "2018_regular", "2018_reaplicacao",
     "2019_regular", "2019_reaplicacao",
