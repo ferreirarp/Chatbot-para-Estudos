@@ -172,3 +172,10 @@ tela de redação avisar que o tema de 2008 é resumo nosso.
 - Texto 1 é o infográfico do IBGE (imagem): números transcritos e `descricao` nossa; conferir os percentuais.
   Textos 2-4 (Xisto, Marin, ECA) comparados por script com o PDF: nenhuma palavra diferente.
 - Grafia original mantida ("idéias", "delinqüentes", "5.438 milhões", que é assim na prova).
+
+## Pedido da redação (18/12/2026): revisar a proposta de redação de 2004 (regular)
+- `data/redacao/propostas/2004_regular.json` contra `data/redacao/img/2004_regular_p1.png` e o recorte
+  `2004_regular_texto1.png`. Tema "Como garantir a liberdade de informação e evitar abusos nos meios de comunicação?".
+- Texto 1: quadrinho de Caco Galhardo, sem falas; só `descricao` nossa (conferir se está fiel).
+  Textos 2-5 comparados por script com o PDF: nenhuma palavra diferente. Numeração 1-5 é nossa.
+- Texto 5 (incisos do art. 5º da Constituição) ficou com `fonte` vazia: a prova põe a referência na frase de abertura.
