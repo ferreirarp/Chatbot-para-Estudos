@@ -34,7 +34,13 @@ contam como "presentes" na falta (a continuação de coluna cai no trecho da que
 - [x] Texto repetido entre questões da mesma prova (12 palavras seguidas): só referências bibliográficas. Nenhum defeito.
 - [x] 2026 sem cabeçalho "QUESTÃO" (D1 Q9-15; D2 Q91-92, Q144-147): o script agora reconhece o número pela fonte.
 - [x] checar.py "linha duplicada" (5): refrões; a repetição está no PDF. Nenhum defeito.
-- [ ] checar.py "borda" (50 figuras): folhas 1-6 vistas, 7-9 por olhar. **Corrigidos na folha 6 (2023 regular):**
+- [x] **Imagem quebrada já publicada: 2021 regular D2 Q157** (edição de 08/12 com caminho relativo "img/blocos/..."; as
+  edições entram depois do prefixo `data/enem/<ano>/`, então todo caminho de figura dentro de uma edição tem de ser
+  completo). Corrigido. Checagem "toda imagem citada no banco existe": no publicado só essa; em 2011 (não publicado)
+  21 imagens de questão citadas pelo banco antigo foram apagadas na reextração da back (1fd587a) — conferir depois de regerar.
+- [x] 2024 reg D2 Q132: linha-fórmula como figura com meia linha seguinte embaixo; imagem cortada (`_f1_ed1.png`).
+  (Q131 conferida: estava certa.)
+- [ ] checar.py "borda" (50 figuras): folhas 1-7 vistas, 8-9 por olhar. **Corrigidos na folha 6 (2023 regular):**
   D1 Q076 (eixo do gráfico tinha caído no texto); D2 Q133 (fórmula partida em 2 figuras); D2 Q136 (desenho partido em 3
   figuras, cota "6 cm" cortada). Ferramenta: `recortar_entre()` em `refazer_figura.py`.
 - [x] **Linha de texto no topo da figura** (título partido ou fim de frase dentro do recorte). Achados pela folha de
