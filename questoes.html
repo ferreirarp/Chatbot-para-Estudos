@@ -584,7 +584,7 @@ dialog.editor::backdrop { background: rgba(10, 14, 20, .55); }
   let MODO_PACOTE = false;  // a página não tem as imagens como arquivo (publicada)
   function pacoteDe(src) {
     // mesma regra de nomes de scripts/empacotar_recortes.py
-    const m = (src || "").match(/data\/enem\/(\d{4})\/img\/(blocos\/)?((?:regular|reaplicacao|belem)_D\d_CD\d+)_[QT](\d{2,3})[^/]*\.png$/);
+    const m = (src || "").match(/data\/enem\/(\d{4})\/img\/(blocos\/)?((?:regular|reaplicacao|belem|terceira)_D\d_CD\d+)_[QT](\d{2,3})[^/]*\.png$/);
     if (!m) return null;
     const [tipo, n] = m[2] ? ["recortes", 30] : ["originais", 90];
     const url = `data/enem/${m[1]}/blocos/${tipo}_${m[3]}_${String(Math.floor(Number(m[4]) / n)).padStart(2, "0")}.json`;
@@ -666,7 +666,15 @@ dialog.editor::backdrop { background: rgba(10, 14, 20, .55); }
 
   const formato = (q) => (q.propria ? (q.blocos.some((b) => b.tipo === "figura") ? "Texto + recortes (nova versão)" : "Só texto")
     : q.blocos ? "Texto + recortes (nova versão)" : q.imagem ? "Com figura, tabela ou fórmula" : "Só texto");
-  const aplicacao = (q) => (q.autoral ? "Questões autorais" : q.propria ? (q.origem === "outra" ? "Outra fonte" : "Questão autoral") : q.prova.aplicacao === "belem" ? "Aplicação Belém, Ananindeua e Marituba" : q.prova.reaplicacao ? "Reaplicação" : "Aplicação regular");
+  // Nome da aplicação de uma prova do ENEM. Usa o rótulo gravado no dado (rotulo_aplicacao).
+  // Exceção provisória: em 2016 a "reaplicação" do banco é a 3ª aplicação (PPL), e o dado
+  // ainda diz "Reaplicação" (pedido à sessão back). 2023 e 2024 não têm o rótulo no dado.
+  const rotuloAplicacao = (p) => (p.ano === 2016 && p.reaplicacao ? "3ª aplicação"
+    : p.rotulo_aplicacao || (p.aplicacao === "belem" ? "Aplicação Belém, Ananindeua e Marituba"
+      : p.aplicacao === "terceira" ? "3ª aplicação" : p.reaplicacao ? "Reaplicação" : "Aplicação regular"));
+  // Texto "ENEM ano · aplicação"; questões autorais e próprias mantêm a descrição que já têm.
+  const descricaoProva = (q) => (q.autoral || q.propria || !q.prova.ano ? q.prova.descricao : `ENEM ${q.prova.ano} · ${rotuloAplicacao(q.prova)}`);
+  const aplicacao = (q) => (q.autoral ? "Questões autorais" : q.propria ? (q.origem === "outra" ? "Outra fonte" : "Questão autoral") : rotuloAplicacao(q.prova));
   const campos = {
     area: (q) => [q.area], disc: (q) => q.disciplinas, cont: chavesClassif,
     ano: (q) => [q.prova.ano ? String(q.prova.ano) : "Sem ano"], serie: (q) => (q.serie ? [`${q.serie}º ano do ensino médio`] : []), apl: (q) => [aplicacao(q)], fmt: (q) => [formato(q)],
@@ -938,7 +946,7 @@ dialog.editor::backdrop { background: rgba(10, 14, 20, .55); }
       .concat(q.editada ? ['<span class="chip editada" title="Texto, classificação ou imagem alterados nesta página">Editada</span>'] : [])
       .concat(q.anulada ? ['<span class="chip warn">Anulada pelo INEP</span>'] : [])
       .concat(!q.anulada && q.descartada_da_nota ? ['<span class="chip warn" title="O INEP não usou esta questão no cálculo da nota">Descartada da nota</span>'] : []);
-    const original = ORIGINAL.get(q.id).imagem || q.imagem;
+    const original = q.imagem || ORIGINAL.get(q.id).imagem;  // a imagem trocada em "Editar imagem" vale também aqui
     const tb = q.texto_base && TEXTOS_BASE[q.texto_base];
     const base = tb ? `<details class="texto-base" open><summary>Texto compartilhado por ${tb.questoes[1] - tb.questoes[0] + 1} questões desta prova</summary><div class="enunciado">${htmlBlocos(tb.blocos)}</div></details>` : "";
     const corpo = q.blocos
@@ -970,7 +978,7 @@ dialog.editor::backdrop { background: rgba(10, 14, 20, .55); }
         : `<span class="feedback bad">Você marcou ${r}. A resposta é ${q.gabarito}.</span>`;
     }
     return `<article class="card" id="${esc(q.id)}">
-      <div class="meta">${chips.join("")}<span class="prova">${esc(q.prova.descricao)}</span>${q.habilidade ? `<span class="hab"><b>Habilidade ${esc(q.habilidade.codigo)}</b> · ${esc(q.habilidade.texto)}</span>` : ""}${q.observacao ? `<span class="obs">Por que ${q.disciplinas.length > 1 ? "estas disciplinas" : "esta classificação"}: ${esc(q.observacao)}</span>` : ""}</div>
+      <div class="meta">${chips.join("")}<span class="prova">${esc(descricaoProva(q))}</span>${q.habilidade ? `<span class="hab"><b>Habilidade ${esc(q.habilidade.codigo)}</b> · ${esc(q.habilidade.texto)}</span>` : ""}${q.observacao ? `<span class="obs">Por que ${q.disciplinas.length > 1 ? "estas disciplinas" : "esta classificação"}: ${esc(q.observacao)}</span>` : ""}</div>
       ${barraDificuldade(q)}
       ${base}
       ${corpo}
@@ -1243,7 +1251,7 @@ dialog.editor::backdrop { background: rgba(10, 14, 20, .55); }
         q.editada = Object.keys(reg.campos).length > 0;
       }
       const img = fonteImagem(reg);
-      if (img && o.imagem && !o.blocos) { q.imagem = img; q.editada = true; }
+      if (img && o.imagem) { q.imagem = img; q.editada = true; }
       if (temRecortes(reg) && q.blocos) {
         Object.entries(reg.recortes).forEach(([k, r]) => {
           const src = fonteImagem(r); if (!src) return;
@@ -1370,7 +1378,7 @@ dialog.editor::backdrop { background: rgba(10, 14, 20, .55); }
     const q = BANCO.find((x) => x.id === id); if (!q) return;
     emEdicao = id;
     EB = q.blocos ? JSON.parse(JSON.stringify(q.blocos)) : null;
-    $("dlgTextoProva").textContent = q.prova.descricao + (q.lingua ? ` · ${q.lingua === "ingles" ? "Inglês" : "Espanhol"}` : "");
+    $("dlgTextoProva").textContent = descricaoProva(q) + (q.lingua ? ` · ${q.lingua === "ingles" ? "Inglês" : "Espanhol"}` : "");
     $("edEnunciado").value = q.enunciado || "";
     $("edEnunciadoCampo").hidden = !!EB;
     $("edConverterLinha").hidden = !!EB;
@@ -1558,7 +1566,7 @@ dialog.editor::backdrop { background: rgba(10, 14, 20, .55); }
     IM.id = id; IM.alvo = escolhido.chave; IM.img = null; IM.previa = null; IM.comparar = false; $("imgComparar").setAttribute("aria-pressed", "false"); $("imgComparar").textContent = "Ver original";
     const reg = novo ? {} : registroImagem(edicoes[id], IM.alvo, id);
     IM.receita = Object.assign(RECEITA0(), reg.receita || {});
-    $("dlgImagemProva").textContent = q.prova.descricao;
+    $("dlgImagemProva").textContent = descricaoProva(q);
     $("imgErro").hidden = true;
     $("imgRestaurar").hidden = !!novo || !fonteImagem(registroImagem(edicoes[id], IM.alvo, id));
     sincronizarControles();
@@ -1863,7 +1871,7 @@ dialog.editor::backdrop { background: rgba(10, 14, 20, .55); }
   const questoesDaProva = () => MONT.questoes.map((id) => BANCO.find((x) => x.id === id)).filter(Boolean);
   const textoCurto = (q) => curto(((q.blocos ? q.blocos.filter((b) => b.tipo === "texto").map((b) => b.texto).join(" ") : q.enunciado) || "").replace(/\*\*|__/g, "").replace(/\s+/g, " ").trim(), 90);
   const origemCurta = (q) => (q.autoral ? `${q.prova.descricao}, nº ${q.numero}` : q.propria ? (q.fonte || ORIGEM[q.origem] || "Questão própria") + (q.prova.ano ? " " + q.prova.ano : "")
-    : `ENEM ${q.prova.ano}${q.prova.reaplicacao ? " – reaplicação" : q.prova.aplicacao === "belem" ? " – aplicação Belém/PA" : ""}`);
+    : `ENEM ${q.prova.ano}${q.prova.aplicacao === "belem" ? " – aplicação Belém/PA" : q.prova.aplicacao === "regular" ? "" : " – " + rotuloAplicacao(q.prova).toLowerCase()}`);
   function desenharPainelProva() {
     const o = MONT.opcoes;
     $("pvTitulo").value = MONT.titulo; $("pvColunas").value = String(o.colunas);
@@ -2024,6 +2032,7 @@ dialog.editor::backdrop { background: rgba(10, 14, 20, .55); }
     if (EM_QUADRO) return baixarHTML(qs, true, $("pvImprimir"));  // sem impressão automática: o arquivo tem o botão
     $("impressao").innerHTML = htmlProvaDoc(qs, MONT.opcoes, MONT.titulo);
     const imgs = [...$("impressao").querySelectorAll("img")];
+    imgs.forEach((im) => { im.loading = "eager"; });  // o quadro está escondido: "lazy" nunca carregaria
     estadoProva("Preparando a impressão…");
     Promise.all(imgs.map((im) => (im.complete ? Promise.resolve() : new Promise((r) => { im.addEventListener("load", r); im.addEventListener("error", r); }))))
       .then(() => {
