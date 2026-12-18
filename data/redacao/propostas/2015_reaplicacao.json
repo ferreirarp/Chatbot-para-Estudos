@@ -1,0 +1,95 @@
+{
+  "id": "2015_reaplicacao",
+  "ano": 2015,
+  "aplicacao": "reaplicacao",
+  "fonte_pdf": "https://download.inep.gov.br/educacao_basica/enem/provas/2015/2015_PV_reaplicacao_PPL_D2_CD13.pdf",
+  "paginas_pdf": [
+    2
+  ],
+  "tema": "O histórico desafio de se valorizar o professor",
+  "instrucoes": [
+    "• O rascunho da redação deve ser feito no espaço apropriado.",
+    "• O texto definitivo deve ser escrito à tinta, na folha própria, em até 30 linhas.",
+    "• A redação que apresentar cópia dos textos da Proposta de Redação ou do Caderno de Questões terá o número de linhas copiadas desconsiderado para efeito de correção.",
+    "Receberá nota zero, em qualquer das situações expressas a seguir, a redação que:",
+    "• tiver até 7 (sete) linhas escritas, sendo considerada “texto insuficiente”.",
+    "• fugir ao tema ou que não atender ao tipo dissertativo-argumentativo.",
+    "• apresentar proposta de intervenção que desrespeite os direitos humanos.",
+    "• apresentar parte do texto deliberadamente desconectada do tema proposto."
+  ],
+  "textos_motivadores": [
+    {
+      "numero": "I",
+      "texto": [
+        "A escolha profissional passava necessariamente pela ideia de frequentar um curso de qualidade, que dava uma excelente cultura geral e preparo adequado para exercer uma profissão que era reputada como digna e prestigiada, fosse ela exercida por homens ou por mulheres. A figura da mulher que lecionava era bem aceita e apontada às moças como exemplo de honestidade e ideal a ser seguido. O mesmo acontecia com o professor. A família tinha a figura da professora e do professor em grande consideração e estes detinham um prestígio social que estava em claro desacordo com a remuneração salarial percebida. Eles desfrutavam um prestígio advindo do saber, e não do poder aquisitivo."
+      ],
+      "fonte": "ALMEIDA, J. S. D. Mulher e educação: a paixão pelo possível. São Paulo: Unesp, 1998 (adaptado).",
+      "visual": false,
+      "regiao": {
+        "pagina": 1,
+        "x0": 0,
+        "x1": 326.0,
+        "top": 168.0,
+        "bottom": 359.8
+      },
+      "transcrito_da_imagem": false
+    },
+    {
+      "numero": "II",
+      "texto": [
+        "Em Educação não tem mágica",
+        "tem trabalho de Professor"
+      ],
+      "fonte": "Disponível em: http://www.sinpro-rs.org.br. Acesso em: 26 jun. 2015 (adaptado).",
+      "visual": true,
+      "regiao": {
+        "pagina": 1,
+        "x0": 326.0,
+        "x1": 628.1,
+        "top": 168.0,
+        "bottom": 359.8
+      },
+      "transcrito_da_imagem": true,
+      "descricao": "Cartaz: um homem de terno e barba, em pose de mágico, segura um livro aberto com uma das mãos e mantém a outra aberta embaixo dele.",
+      "imagem": "data/redacao/img/2015_reaplicacao_textoII.png"
+    },
+    {
+      "numero": "III",
+      "texto": [
+        "O estatuto social e econômico é a chave para o estudo dos professores e da sua profissão. Num olhar rápido temos a impressão que a imagem social e a condição econômica dos professores se encontram num estado de grande degradação, sentimento que é confirmado por certos discursos das organizações sindicais e mesmo das autoridades estatais. Mas, cada vez que a análise é mais fina, os resultados são menos concludentes e a profissão docente continua a revelar facetas atrativas. É evidente que há uma perda de prestígio, associada à alteração do papel tradicional dos professores no meio local: os professores do ensino primário já não são, ao lado dos párocos, os únicos agentes culturais nas aldeias e vilas da província; os professores do ensino secundário já não pertencem à elite social das cidades."
+      ],
+      "fonte": "NÓVOA, A. O passado e o presente dos professores. In NÓVOA, A. (Ed.). Profissão professor. Porto: Porto Editora, 1995 (adaptado).",
+      "visual": false,
+      "regiao": {
+        "pagina": 1,
+        "x0": 0,
+        "x1": 628.1,
+        "top": 358.3,
+        "bottom": 480.4
+      },
+      "transcrito_da_imagem": false
+    },
+    {
+      "numero": "IV",
+      "texto": [
+        "FELIZ DIA DAS(OS) PROFESSORAS(ES)",
+        "#SOUPROFESSORAEMUITO+ #SOUPROFESSOREMUITO+",
+        "UMA HOMENAGEM AOS MESTRES QUE SEMPRE VÃO ALÉM"
+      ],
+      "fonte": "Disponível em: http://www.sinprodf.org.br. Acesso em: 26 jun.2015.",
+      "visual": true,
+      "regiao": {
+        "pagina": 1,
+        "x0": 0,
+        "x1": 628.1,
+        "top": 478.9,
+        "bottom": 661.5
+      },
+      "transcrito_da_imagem": true,
+      "descricao": "Faixa com quatro professores e professoras sorrindo, lado a lado, cada um com um objeto da sua área (violão, pincel, máquina fotográfica, máscaras de teatro), diante de um fundo com linhas horizontais, como uma régua de altura.",
+      "imagem": "data/redacao/img/2015_reaplicacao_textoIV.png"
+    }
+  ],
+  "proposta": "A partir da leitura dos textos motivadores seguintes e com base nos conhecimentos construídos ao longo de sua formação, redija texto dissertativo-argumentativo em modalidade escrita formal da língua portuguesa sobre o tema “O histórico desafio de se valorizar o professor”, apresentando proposta de intervenção que respeite os direitos humanos. Selecione, organize e relacione, de forma coerente e coesa, argumentos e fatos para defesa de seu ponto de vista.",
+  "conferido": true
+}

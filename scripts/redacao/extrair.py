@@ -128,7 +128,8 @@ def extrair(pid: str) -> dict:
     cab = []
     for i, w in enumerate(ordem[:-1]):
         prox = ordem[i + 1]
-        if w["text"] == "TEXTO" and (prox["text"] in ROMANOS or prox["text"] in ARABICOS) and abs(prox["top"] - w["top"]) < 2:
+        # 2015 imprime "TExTO" (versalete): compara em maiúsculas, mas exige o "T" maiúsculo
+        if w["text"].upper() == "TEXTO" and w["text"][0] == "T" and (prox["text"] in ROMANOS or prox["text"] in ARABICOS) and abs(prox["top"] - w["top"]) < 2:
             cab.append({"numero": prox["text"], "top": w["top"], "bottom": w["bottom"], "x0": w["x0"]})
     if not cab:  # proposta sem textos numerados (texto único)
         inicio = (w_motiv or achar(ordem, "INSTRUÇÕES PARA A REDAÇÃO"))["bottom"]
@@ -139,6 +140,11 @@ def extrair(pid: str) -> dict:
     primeiro = min(c["top"] for c in cab)
     proposta_em_cima = w_prop["top"] < primeiro
     fim_textos = max(w["bottom"] for w in ws) + 1 if proposta_em_cima else w_prop["top"] - 1
+    # 2015: as instruções ("INSTRUÇÕES:") vêm depois dos textos; o último texto acaba antes delas
+    w_instr_fim = achar(ordem, "INSTRUÇÕES:")
+    if w_instr_fim and w_instr_fim["top"] > primeiro:
+        # -4: o til de "INSTRUÇÕES" fica acima da linha da palavra e entraria no recorte
+        fim_textos = min(fim_textos, w_instr_fim["top"] - 4)
 
     # Cada texto vira um bloco (cabeçalho, faixa vertical y0-y1, faixa horizontal xa-xb)
     blocos = []
@@ -210,8 +216,10 @@ def extrair(pid: str) -> dict:
     # Instruções: entre o título e "TEXTOS MOTIVADORES" (ou o 1º texto); em
     # 2025+ ficam na página do rascunho, até a 1ª linha numerada do rascunho.
     ordem_i = sorted(ws_instr, key=lambda w: (round(w["top"]), w["x0"]))
-    w_instr = achar(ordem_i, "INSTRUÇÕES PARA A REDAÇÃO")
-    if ws_instr is ws:
+    w_instr = achar(ordem_i, "INSTRUÇÕES PARA A REDAÇÃO") or achar(ordem_i, "INSTRUÇÕES:")
+    if w_instr["top"] > primeiro:  # 2015: instruções no fim da página, depois dos textos
+        lim = 10 ** 6
+    elif ws_instr is ws:
         lim = w_motiv["top"] if w_motiv else min(c["top"] for c in cab)
     else:
         lim = 10 ** 6

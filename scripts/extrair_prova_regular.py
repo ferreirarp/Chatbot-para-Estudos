@@ -112,20 +112,24 @@ PERFIS = {
               "BOLINHAS": True},
     # 2ª aplicação 2010: A4 (595 x 842); código "*azul75sab2*" em 50 e "2010"
     # em 72-82, texto 87-783, rodapé em 791; linha em x = 297,4-297,9.
+    # Toda página tem uma moldura (curva 29-567 x 83-789) e algumas páginas de 2 colunas
+    # não têm a linha divisória (D2 p. 12): essas são lidas pelo corredor vazio.
     "2010r": {"largura": 595.0, "TOPO": 84.0, "BASE": 787.0, "X_ESQ": 35.0, "X_DIR": 563.0,
-              "DIVISORIA": (292.7, 302.7), "COM_LINHA_DIVISORIA": True, "ate_ano": 2010},
+              "DIVISORIA": (292.7, 302.7), "COM_LINHA_DIVISORIA": True, "ate_ano": 2010,
+              "CORREDOR_SEM_LINHA": True},
     "2024": {"largura": 636.6, "TOPO": 95.0, "BASE": 780.0, "X_ESQ": 50.0, "X_DIR": 578.0,
              "DIVISORIA": (311.5, 324.5), "COM_LINHA_DIVISORIA": False},
 }
 
 
 CORREDOR_ADAPTATIVO = False  # 2025+: o corredor entre colunas muda de página para página
+CORREDOR_SEM_LINHA = False  # página sem linha divisória (num perfil com linha) é lida pelo corredor vazio
 BOLINHAS = False  # 2010 regular: letras das alternativas desenhadas e fundo de página (ver Documento)
 
 
 def configurar_geometria(pdf, ano: int | None = None) -> str:
     """Escolhe o perfil pelo tamanho da página e ajusta as constantes."""
-    global TOPO, BASE, X_ESQ, X_DIR, DIVISORIA, COM_LINHA_DIVISORIA, CORREDOR_ADAPTATIVO, BOLINHAS
+    global TOPO, BASE, X_ESQ, X_DIR, DIVISORIA, COM_LINHA_DIVISORIA, CORREDOR_ADAPTATIVO, BOLINHAS, CORREDOR_SEM_LINHA
     CORREDOR_ADAPTATIVO = bool(ano and ano >= 2025)
     # largura mais comum entre as páginas: capa, redação ou uma página avulsa de
     # outro tamanho (2009 D2: só a 2ª página tem 566 pt) não enganam a escolha
@@ -140,6 +144,7 @@ def configurar_geometria(pdf, ano: int | None = None) -> str:
     TOPO, BASE, X_ESQ, X_DIR = perfil["TOPO"], perfil["BASE"], perfil["X_ESQ"], perfil["X_DIR"]
     DIVISORIA, COM_LINHA_DIVISORIA = perfil["DIVISORIA"], perfil["COM_LINHA_DIVISORIA"]
     BOLINHAS = perfil.get("BOLINHAS", False)
+    CORREDOR_SEM_LINHA = perfil.get("CORREDOR_SEM_LINHA", False)
     if COM_LINHA_DIVISORIA and not any(
             DIVISORIA[0] < l["x0"] < DIVISORIA[1] and abs(l["x1"] - l["x0"]) < 1 and l["bottom"] - l["top"] > 300
             for pg in pdf.pages[1:6] for l in pg.lines):
@@ -321,6 +326,15 @@ def corredor_da_pagina(pagina) -> tuple[float, float]:
     return (melhor[0] - 0.5, melhor[-1] + 0.5)
 
 
+def eh_moldura(o) -> bool:
+    """Moldura da página (2010 2ª aplicação: curva 29-567 x 83-789): passa das margens
+    da área de texto dos dois lados e ocupa quase toda a altura. Não separa nem junta
+    colunas. Figura grande de largura total (infográfico de 2024 PPL D1 Q39, estruturas
+    de 2025 Belém D2 Q105) fica dentro das margens e continua contando."""
+    return (o["x0"] < X_ESQ - 2 and o["x1"] > X_DIR + 2
+            and o["bottom"] - o["top"] >= 0.9 * (BASE - TOPO))
+
+
 def zonas_por_corredor(pagina) -> list[tuple[float, float, float, float]]:
     """Sem linha divisória: tudo o que atravessa o corredor entre as colunas
     (linha de texto ou figura de largura total) marca uma faixa de largura
@@ -336,6 +350,8 @@ def zonas_por_corredor(pagina) -> list[tuple[float, float, float, float]]:
         elif c["text"].strip() and TOPO <= c["top"] < BASE and c["x0"] < (g0 + g1) / 2 - 1 < (g0 + g1) / 2 + 1 < c["x1"]:
             bloqueios.append((c["top"] - 2, c["bottom"] + 2))
     for o in pagina.rects + pagina.curves + pagina.images + pagina.lines:
+        if eh_moldura(o):
+            continue
         # só é largura total se avançar bem nas duas colunas (imagens podem
         # ter a caixa maior que a parte visível)
         if o["x0"] < g0 - 20 and o["x1"] > g1 + 20 and o["bottom"] > TOPO and o["top"] < BASE \
@@ -392,7 +408,7 @@ def zonas_da_pagina(pagina) -> list[tuple[float, float, float, float]]:
         # vetoriais podem ter partes escondidas (recortadas) que "cruzam" a
         # linha sem aparecer (2020 D2 CD7, página 27). Aí só texto conta.
         if b - t < 0.8 * (BASE - TOPO):
-            objs += pagina.rects + pagina.curves
+            objs += [o for o in pagina.rects + pagina.curves if not eh_moldura(o)]
         # A faixa decorativa do cabeçalho "Questão N" pode encostar na ponta
         # da divisória (2020 D2 CD7, página 27): só conta o que cruza o meio.
         return any(o["x0"] < DIVISORIA[0] - 1 and o["x1"] > DIVISORIA[1] + 1
@@ -400,6 +416,13 @@ def zonas_da_pagina(pagina) -> list[tuple[float, float, float, float]]:
 
     trechos = sorted((t, b) for t, b in candidatas if not atravessa(t, b))
     if not trechos:
+        if CORREDOR_SEM_LINHA and not candidatas:
+            # Só se houver um trecho alto em 2 colunas (D2 p. 12: a página toda). Página de
+            # 1 coluna com tabela ou alternativas curtas tem o meio vazio em trechos baixos
+            # (D1 p. 17): essa continua inteira.
+            zonas = zonas_por_corredor(pagina)
+            if any(z[2] - z[0] < 0.7 * (X_DIR - X_ESQ) and z[3] - z[1] >= 0.4 * (BASE - TOPO) for z in zonas):
+                return zonas
         return [(X_ESQ, TOPO, X_DIR, BASE)]
     y0, y1 = min(t for t, _ in trechos), max(b for _, b in trechos)
     # A divisória termina alguns pontos antes da última linha de texto

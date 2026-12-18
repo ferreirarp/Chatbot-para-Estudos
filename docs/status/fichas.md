@@ -31,3 +31,16 @@
     Quando estiver: 4 subagentes (1 por prova, ~45 buscas), scripts `r2015{reg,rea}_D{1,2}_*.py`
     no padrão de 2016/2017, regra 10 via `regra10/<prova>.json`, contas em Python,
     `comentarios.py` com saída 0, commit só dos meus arquivos.
+- 18/12/2026: **2015 2º dia: fichas escritas** (2 subagentes, 1 por prova; `comentarios.py` 0 erro).
+  - 2ª aplicação D2 (CD13): 95 fichas, scripts `r2015rea_D2_*`. Sem habilidade do INEP (sem regra 10 nem
+    "Dados do INEP"). Links: Descomplica nas 95 (chama de "Segunda Aplicação, caderno cinza"), Assaad 34, Agatha 1.
+  - Regular D2 (CD7): 95 fichas, scripts `r2015reg_D2_*`. Regra 10 escrita direto nos lotes (`regra10.py checar`:
+    95 ok); sem arquivo `regra10/2015_regular_D2_CD7.json` (não é preciso). "Dados do INEP" só com a habilidade.
+    Q157 só com link da Assaad. 17 fichas com link sem a letra visível na busca (95-esp, 105, 107, 109-112, 126,
+    129, 131, 154, 161, 169, 176-178, 180): resolvidas por dois caminhos.
+  - Nenhum nível de dificuldade escrito (decisão de 14/12). Nenhuma divergência de gabarito.
+  - Distratores sem origem achada (ficha diz isso): rea Q137, 143, 147, 148, 150, 151 (três = certo − 4,5),
+    157, 160, 161, 171, 175; reg Q136, 139, 141, 144, 147, 149, 155, 156, 158-160, 162-165, 168, 169, 171, 174.
+  - A conferir na figura: reg Q164 (9 poltronas, número das resoluções), Q153 (faixas do triângulo).
+  - **Falta:** minha revisão independente das contas de MT (Q136-180 das 2 provas) e amostra de LC;
+    depois, 1º dia (regular D1 CD1 e 2ª aplicação D1 CD9), 2 subagentes.
