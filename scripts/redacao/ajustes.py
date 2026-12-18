@@ -15,6 +15,54 @@ Também é possível ajustar campos gerais da proposta com a chave "_proposta".
 """
 
 AJUSTES: dict[str, dict[str, dict]] = {
+    # 2011: textos sem número; o tema da regular está em versalete no PDF ("vivER Em REDE nO..."),
+    # por isso tema e parágrafo da proposta são escritos aqui, conferidos na imagem.
+    "2011_regular": {
+        "_proposta": {
+            "tema": "Viver em rede no século XXI: os limites entre o público e o privado",
+            "proposta": "Com base na leitura dos textos motivadores seguintes e nos conhecimentos construídos ao "
+                        "longo de sua formação, redija texto dissertativo-argumentativo em norma padrão da língua "
+                        "portuguesa sobre o tema VIVER EM REDE NO SÉCULO XXI: OS LIMITES ENTRE O PÚBLICO E O "
+                        "PRIVADO, apresentando proposta de conscientização social que respeite os direitos humanos. "
+                        "Selecione, organize e relacione, de forma coerente e coesa, argumentos e fatos para defesa "
+                        "de seu ponto de vista.",
+        },
+        "_blocos": [
+            ("1", 190, 263, 58, 628.1),   # "Liberdade sem fio"
+            ("2", 268, 457, 58, 628.1),   # "A internet tem ouvidos e memória"
+            ("3", 460, 632, 58, 628.1),   # tirinha "Quadrinhos dos anos 10"
+        ],
+        "3": {
+            "visual": True,
+            "transcrito_da_imagem": True,
+            "texto": [
+                "QUADRINHOS DOS ANOS 10",
+                "1º quadro: — Malditas câmeras, somos monitorados o tempo todo!",
+                "2º quadro: — Se você está me ouvindo, saiba que podemos lutar contra a Sociedade do Controle juntos!",
+                "3º quadro: sem fala.",
+            ],
+            "fonte": "DAHMER, A. Disponível em: http://malvados.wordpress.com. Acesso em: 30 jun. 2011.",
+            "descricao": "Tirinha em três quadros. Nos dois primeiros, um homem fala olhando para uma câmera de "
+                         "vigilância presa no alto; no terceiro, um vigia de quepe o observa por um monitor de "
+                         "computador.",
+        },
+    },
+    "2011_reaplicacao": {
+        "_proposta": {"tema": "Cultura e mudança social"},
+        "_blocos": [
+            ("1", 180, 328, 58, 628.1),   # texto do AfroReggae (sem título)
+            ("2", 335, 523, 58, 628.1),   # foto de Betinho com citação e assinatura
+            ("3", 535, 640, 58, 628.1),   # "Betinho: uma trajetória de luta"
+        ],
+        "2": {
+            "visual": True,
+            # citação centralizada: o rascunho a partia em duas linhas
+            "texto": ["“Um país não muda pela sua economia, sua política e nem mesmo sua ciência; muda sim, "
+                      "pela sua cultura.”"],
+            "descricao": "À esquerda, foto em preto e branco de Betinho, homem idoso de óculos, falando ao "
+                         "microfone; à direita, a citação e, abaixo dela, a assinatura \"Betinho\" à mão.",
+        },
+    },
     # 2012: textos sem número, como em 2013. A prova imprime o tema em MAIÚSCULAS;
     # o campo "tema" fica em letra normal (o parágrafo "proposta" mantém o original).
     "2012_regular": {
@@ -720,6 +768,7 @@ AJUSTES: dict[str, dict[str, dict]] = {
 
 # Propostas já comparadas, texto a texto, com a imagem da página.
 CONFERIDOS: set[str] = {
+    "2011_regular", "2011_reaplicacao",
     "2012_regular", "2012_reaplicacao", "2013_regular", "2013_reaplicacao",
     "2014_regular", "2014_reaplicacao", "2015_regular", "2015_reaplicacao",
     "2016_regular", "2016_reaplicacao", "2017_regular", "2017_reaplicacao",

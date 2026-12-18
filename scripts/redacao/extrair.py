@@ -112,6 +112,12 @@ def achar(ws, frase):
     return None
 
 
+def achar_instrucoes(ws):
+    """Título "INSTRUÇÕES:" (2011-2015). Em 2011 vem em versalete ("inSTRuÇÕES:"), com
+    a 1ª letra minúscula; com os dois-pontos a palavra não é ambígua, então vale qualquer caixa."""
+    return achar(ws, "INSTRUÇÕES:") or next((w for w in ws if w["text"].upper() == "INSTRUÇÕES:"), None)
+
+
 def extrair(pid: str) -> dict:
     ano, aplicacao, url, _ = PROVAS[pid]
     with pdfplumber.open(caminho(pid)) as pdf:
@@ -145,7 +151,7 @@ def extrair(pid: str) -> dict:
     proposta_em_cima = w_prop["top"] < primeiro
     fim_textos = max(w["bottom"] for w in ws) + 1 if proposta_em_cima else w_prop["top"] - 1
     # 2015: as instruções ("INSTRUÇÕES:") vêm depois dos textos; o último texto acaba antes delas
-    w_instr_fim = achar(ordem, "INSTRUÇÕES:")
+    w_instr_fim = achar_instrucoes(ordem)
     if w_instr_fim and w_instr_fim["top"] > primeiro:
         # -4: o til de "INSTRUÇÕES" fica acima da linha da palavra e entraria no recorte
         fim_textos = min(fim_textos, w_instr_fim["top"] - 4)
@@ -222,7 +228,7 @@ def extrair(pid: str) -> dict:
     # Instruções: entre o título e "TEXTOS MOTIVADORES" (ou o 1º texto); em
     # 2025+ ficam na página do rascunho, até a 1ª linha numerada do rascunho.
     ordem_i = sorted(ws_instr, key=lambda w: (round(w["top"]), w["x0"]))
-    w_instr = achar(ordem_i, "INSTRUÇÕES PARA A REDAÇÃO") or achar(ordem_i, "INSTRUÇÕES:")
+    w_instr = achar(ordem_i, "INSTRUÇÕES PARA A REDAÇÃO") or achar_instrucoes(ordem_i)
     if w_instr["top"] > primeiro:  # 2015: instruções no fim da página, depois dos textos
         lim = 10 ** 6
     elif ws_instr is ws:
