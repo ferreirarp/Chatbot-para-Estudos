@@ -25,6 +25,25 @@
 - **Para a revisão:** o banco (`gerar_banco.py`) e os recortes ainda não foram regerados com essas
   imagens; entram no próximo fechamento.
 
+## 18/12/2026 (back): diagnóstico da perda de texto na 2010 2ª aplicação (pedido da download de 16/12)
+- **D1 Q59, D2 Q108 (divisória parcial):** p. 19 do D1 e p. 11 do D2 têm 2 colunas no alto (linha
+  divisória só até 412/425 pt) e uma questão de largura total embaixo. `zonas_da_pagina` recusa a
+  divisória porque `atravessa()` conta a **moldura da página** (curva 29-567 x 83-789, em todas as
+  páginas deste caderno) como algo que cruza a linha (com divisória inteira, curvas não contam).
+  A página vira 1 zona e as duas colunas se misturam.
+- **D2 Q112, Q113, Q114 (sem divisória):** a p. 12 do D2 tem 2 colunas e nenhuma linha divisória.
+  Com perfil "com linha", página sem linha vira 1 zona. O corredor vazio existe (0 caracteres em
+  292,7-302,7), mas `zonas_por_corredor` também é bloqueado pela mesma moldura (largura total).
+- **D1 Q10:** outra causa. Linhas da p. 5 em fonte sem mapa de caracteres ("(cid:12)(cid:13)...");
+  a alternativa E já está guardada como imagem. Só com OCR; fora do escopo do extrator.
+- **Conserto proposto:** (1) ignorar a moldura da página (curva/retângulo com altura >= 60% da área
+  de texto e largura >= 90%) em `atravessa()` e em `zonas_por_corredor()`; (2) página sem divisória
+  num perfil "com linha" cair em `zonas_por_corredor()` em vez de virar 1 zona. **Cuidado com (2):**
+  em 2011-2015 há 99 páginas sem divisória; o corredor acha trecho de 2 colunas em 80 delas (muitas
+  são rascunho, p. 32, ou figuras largas com o meio em branco). Limitar (2) primeiro ao perfil
+  "2010r" e ver as outras na comparação antes/depois. Divisória recusada também em 2011 D2 p. 4,
+  2013 PPL D2 p. 22 e 2015 PPL D1 p. 28 (causa ainda não vista).
+
 # Situação: sessão back
 
 - 10/12/2026: **regra 10 no validador (para a sessão 4).** `python scripts/comentarios.py`

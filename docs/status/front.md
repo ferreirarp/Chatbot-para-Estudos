@@ -25,24 +25,28 @@ gerados por `scripts/empacotar_recortes.py`. Nada publicado nesta etapa.
 
 ### Pendências que dependem da dona
 - Testar os botões de manutenção (fire_trigger) na página publicada, aberta pela dona.
-- Redação: `docs/status/redacao.md` ainda sem "pronto para o front".
 
-## Pendente (aguardando aprovação da dona; nada aplicado nem publicado)
+## 2026-12-18 · 4 correções aplicadas em `questoes.html` (testadas; ainda não publicadas)
+`index.html` é outra página (chatbot antigo), sem o banco: não precisa das correções.
+1. **Rótulo da aplicação vindo do dado:** `rotuloAplicacao()` e `descricaoProva()` (~linha 669)
+   usam `prova.rotulo_aplicacao`; 2016 com `reaplicacao: true` → "3ª aplicação" (exceção
+   provisória até a back corrigir o dado); `aplicacao: "terceira"` → "3ª aplicação". Usado no
+   filtro, no cartão, em `origemCurta` e nos diálogos de edição. O filtro passou a ter
+   "3ª aplicação" (185 questões de 2016) separada de "Reaplicação".
+2. **PDF fora do claude.ai:** `imprimir()` põe `loading = "eager"` nas imagens do quadro escondido.
+3. **Troca da imagem "como está na prova" em questões com blocos** (igual ao `gerar_banco.py`):
+   saiu o `!o.blocos`, e o "Ver a questão como está na prova" mostra a imagem trocada.
+4. **Imagens da 3ª aplicação de 2014:** a regex de `pacoteDe()` aceita `terceira` (igual a
+   `scripts/empacotar_recortes.py`). Só testada com nomes de arquivo: o banco ainda não tem 2014 3ª.
 
-Correções propostas para `questoes.html` e `index.html` (as duas páginas):
-1. **Rótulo da aplicação vindo do dado.** Criar uma função única de rótulo: usa
-   `q.prova.rotulo_aplicacao` quando existir; 2016 com `reaplicacao: true` → "3ª aplicação"
-   enquanto a sessão back não corrige o dado. Usar no filtro (`aplicacao()`, ~linha 669),
-   no cartão (hoje imprime `q.prova.descricao`, ~linha 973), em `origemCurta` (~linha 1866,
-   hoje " – reaplicação") e nos diálogos (`dlgTextoProva` ~1373, `dlgImagemProva` ~1561).
-   Serve também para 2011-2015 ("2ª aplicação"), que entraram em `data/enem/` mas ainda não no banco.
-2. **PDF fora do claude.ai.** Em `imprimir()` (~linha 2022), pôr `im.loading = "eager"` nas
-   imagens de `#impressao` antes de esperar o `load`.
-3. Depois: testar de novo, commit, publicar.
+Teste (Playwright, repositório servido por `page.route`, `/img/` bloqueado): cartões de 2016
+reaplicação mostram "ENEM 2016 · 3ª aplicação"; Imprimir fora de quadro chama `window.print`
+com as 3 imagens carregadas; edição de imagem simulada em 2016-reaplicacao-D1-CD9-Q002 aparece
+no cartão com o selo "Editada"; nenhum erro de JavaScript.
 
-Ideia não proposta ainda (regra 10): o cartão já mostra "Habilidade Hn · texto" no topo
-(todos os perfis); poderia repetir a habilidade no início dos "Comentários da questão",
-junto da análise do professor que cita o Hn.
+**Fila do front:** (1) publicar `questoes.html` (precisa do sim da dona); (2) tela de redação
+(`docs/status/redacao.md` diz "pronto para o front" desde 14/12; especificação em
+`docs/redacao.md`); (3) tela "Dúvidas de correção", depois das importações (seção abaixo).
 
 ## Como publicar (o que não está em outro arquivo)
 - Artifact https://claude.ai/artifact/MYpQXjDMU9jRVsX3QY4oN7, última versão vista:

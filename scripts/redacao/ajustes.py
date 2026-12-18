@@ -15,6 +15,77 @@ Também é possível ajustar campos gerais da proposta com a chave "_proposta".
 """
 
 AJUSTES: dict[str, dict[str, dict]] = {
+    "2015_regular": {
+        "II": {
+            "visual": True,
+            "transcrito_da_imagem": True,
+            "texto": [
+                "TIPO DE VIOLÊNCIA RELATADA",
+                "Violência física: 51,68%; violência psicológica: 31,81%; violência moral: 9,68%; "
+                "violência sexual: 2,86%; violência patrimonial: 1,94%; cárcere privado: 1,76%; "
+                "tráfico de pessoas: 0,26%.",
+            ],
+            "descricao": "Gráfico de barras com os sete tipos de violência, da maior para a menor; "
+                         "a barra da violência física é bem mais alta que as outras.",
+        },
+        "III": {
+            "visual": True,
+            "transcrito_da_imagem": True,
+            "texto": ["FEMINICÍDIO", "BASTA"],
+            "fonte": "Disponível em: www.compromissoeatitude.org.br. Acesso em: 24 jun. 2015 (adaptado).",
+            "descricao": "Cartaz em preto e branco: a palavra \"FEMINICÍDIO\" no alto e \"BASTA\" embaixo; "
+                         "no meio, a marca de uma mão espalmada com um alvo de tiro na palma e o símbolo feminino (♀) no centro do alvo.",
+        },
+        "IV": {
+            "visual": True,
+            "transcrito_da_imagem": True,
+            "texto": [
+                "O IMPACTO EM NÚMEROS",
+                "Com base na Lei Maria da Penha, mais de 330 mil processos foram instaurados apenas nos "
+                "juizados e varas especializados",
+                "332.216 processos que envolvem a Lei Maria da Penha chegaram, entre setembro de 2006 e março "
+                "de 2011, aos 52 juizados e varas especializados em Violência Doméstica e Familiar contra a "
+                "Mulher existentes no País. O que resultou em:",
+                "33,4% de processos julgados",
+                "9.715 prisões em flagrante",
+                "1.577 prisões preventivas decretadas",
+                "58 mulheres e 2.777 homens enquadrados na Lei Maria da Penha estavam presos no País em "
+                "dezembro de 2010. Ceará, Rio de Janeiro e Rio Grande do Sul não constam desse levantamento "
+                "feito pelo Departamento Penitenciário Nacional",
+                "237 mil relatos de violência foram feitos ao Ligue 180, serviço telefônico da Secretaria de "
+                "Políticas para as Mulheres",
+                "Sete de cada dez vítimas que telefonaram para o Ligue 180 afirmaram ter sido agredidas pelos "
+                "companheiros",
+            ],
+            "descricao": "Infográfico em três colunas, com ícones ao lado dos números: gráfico de pizza "
+                         "(processos julgados), algemas (prisões em flagrante), martelo de juiz (prisões "
+                         "preventivas), silhueta com alvo (presos), telefone (Ligue 180) e dez figuras de "
+                         "mulher, sete escuras e três claras (sete de cada dez vítimas).",
+        },
+    },
+    "2015_reaplicacao": {
+        "II": {
+            "visual": True,
+            "transcrito_da_imagem": True,
+            "texto": ["Em Educação não tem mágica", "tem trabalho de Professor"],
+            "fonte": "Disponível em: http://www.sinpro-rs.org.br. Acesso em: 26 jun. 2015 (adaptado).",
+            "descricao": "Cartaz: um homem de terno e barba, em pose de mágico, segura um livro aberto "
+                         "com uma das mãos e mantém a outra aberta embaixo dele.",
+        },
+        "IV": {
+            "visual": True,
+            "transcrito_da_imagem": True,
+            "texto": [
+                "FELIZ DIA DAS(OS) PROFESSORAS(ES)",
+                "#SOUPROFESSORAEMUITO+ #SOUPROFESSOREMUITO+",
+                "UMA HOMENAGEM AOS MESTRES QUE SEMPRE VÃO ALÉM",
+            ],
+            "fonte": "Disponível em: http://www.sinprodf.org.br. Acesso em: 26 jun.2015.",
+            "descricao": "Faixa com quatro professores e professoras sorrindo, lado a lado, cada um com um "
+                         "objeto da sua área (violão, pincel, máquina fotográfica, máscaras de teatro), diante "
+                         "de um fundo com linhas horizontais, como uma régua de altura.",
+        },
+    },
     "2016_regular": {
         "IV": {
             "visual": True,
@@ -503,6 +574,7 @@ AJUSTES: dict[str, dict[str, dict]] = {
 
 # Propostas já comparadas, texto a texto, com a imagem da página.
 CONFERIDOS: set[str] = {
+    "2015_regular", "2015_reaplicacao",
     "2016_regular", "2016_reaplicacao", "2017_regular", "2017_reaplicacao",
     "2018_regular", "2018_reaplicacao",
     "2019_regular", "2019_reaplicacao",
