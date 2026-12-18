@@ -312,3 +312,13 @@ Quando estiver pronto, anote aqui; a sessão download roda de novo.
 - Em `scripts/importar_microdados.py`, `amostra_dirigida()` grava o cache `amostra_codigos_*.csv` enquanto lê e, na próxima vez, aceita qualquer arquivo com tamanho > 0. Se o processo for interrompido (aconteceu com `timeout 2400` em 2011 e 2014), sobra um arquivo incompleto que é reaproveitado como se estivesse completo.
 - Sugestão: gravar num arquivo temporário e renomear só no fim.
 - A leitura pela rede do arquivo de resultados é lenta: 40 minutos não bastaram para achar 40 candidatos dos códigos 133-136 (2011) e 223-230 (2014). Apaguei os dois caches parciais e rodei de novo com limite de cerca de 2 h.
+
+## Pedido da sessão correção (18/12/2026): linha de texto no topo da figura (defeito recorrente)
+- Em 10 questões publicadas o recorte da figura começava com a última linha do texto anterior (2ª linha de um título
+  centralizado, ou o fim de uma frase antes de tabela): 2021 reg D1 Q014; 2021 reap D2 Q110, Q124, Q166, Q169;
+  2022 reg D1 Q078; 2022 reap D1 Q061, Q082; 2026 reg D2 Q173 (corrigidas à mão em `edicoes.json`).
+  Sinal no banco: bloco de texto antes da figura termina em "de/da/no/em..." ou a figura tem texto do corpo no topo.
+- Os recortes novos pegavam a linha vertical entre colunas quando a palavra começa perto do meio da página
+  (2021: x0=289 com meio em ~297); vale conferir no extrator.
+- `scripts/ferramentas/checar.py` para com KeyError em `*_textos_base.json` (2025, 2026): o glob `*_D*_CD*.json` pega
+  esses arquivos.

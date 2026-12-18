@@ -34,7 +34,13 @@ contam como "presentes" na falta (a continuação de coluna cai no trecho da que
 - [x] Texto repetido entre questões da mesma prova (12 palavras seguidas): só referências bibliográficas. Nenhum defeito.
 - [x] 2026 sem cabeçalho "QUESTÃO" (D1 Q9-15; D2 Q91-92, Q144-147): o script agora reconhece o número pela fonte.
 - [x] checar.py "linha duplicada" (5): refrões; a repetição está no PDF. Nenhum defeito.
-- [ ] checar.py "borda" (50 figuras): folhas 1-3 vistas. **Corrigidos (título partido, 2ª linha dentro da figura): 2022 reap D1 Q061 e Q082** (figuras `_ed1.png` recortadas de novo). Folhas 4-9 por olhar.
+- [ ] checar.py "borda" (50 figuras): folhas 1-5 vistas, 6-9 por olhar.
+- [x] **Linha de texto no topo da figura** (título partido ou fim de frase dentro do recorte). Achados pela folha de
+  contato e pela busca "texto antes de figura termina em de/da/no/em...". **Corrigidos (10)**, figura recortada de novo
+  (`*_ed1.png`, `refazer_figura.py` + `limpar_bordas`) e a linha passada para o texto: 2022 reap D1 Q061, Q082;
+  2022 reg D1 Q078; 2021 reg D1 Q014; 2026 reg D2 Q173; 2021 reap D2 Q110, Q124, Q166, Q169.
+  Fica (cosmético): 2024 reg D2 Q132 e Q131 (linha-fórmula como figura com meia linha seguinte na borda de baixo);
+  2021 reg D2 Q146 (lasca da linha anterior no topo).
 - [ ] checar.py "figuras seguidas" (35) e "rótulo?" (166): falta triagem.
 - [ ] Regerar o banco (`gerar_banco.py`) com as correções e rodar o verificador.
 - Para a sessão back: `checar.py` para com KeyError em `*_textos_base.json` (2025, 2026); a cópia usada pula esses arquivos.
