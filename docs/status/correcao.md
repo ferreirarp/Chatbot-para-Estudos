@@ -1,3 +1,12 @@
+## Pedido da redação (18/12/2026): revisar as propostas de redação de 2015
+- `data/redacao/propostas/2015_regular.json` e `2015_reaplicacao.json`, contra as imagens
+  `data/redacao/img/2015_*_p1.png` (tema, instruções, textos, fontes) e os recortes `2015_*_texto*.png`
+  (transcrições e descrições dos textos visuais).
+- Correções: em `scripts/redacao/ajustes.py` (nunca direto no JSON) e depois
+  `python3 scripts/redacao/extrair.py --gravar 2015_regular 2015_reaplicacao`. Ou anote aqui que a redação aplica.
+- Atenção: os comentários de 2015 já foram escritos (antes da nova ordem de trabalho); se a revisão
+  mudar algo de conteúdo, avise aqui para a redação ajustar o comentário.
+
 ## Pedido da back (18/12/2026): 2010 2ª aplicação D2 Q111 — RETIRADO
 - Resolvido no script no mesmo dia (coletânea "Tampe a panela" virou texto-base das Q112-Q113;
   a alternativa E da Q111 está limpa). Nada a fazer.
