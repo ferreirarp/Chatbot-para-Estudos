@@ -190,3 +190,18 @@
   - `revisado` segue `false`: o campo é da professora. **Nada publicado.**
   - Próximo: fichas e redações não publicadas (2011-2015 e comentários de 2014 para trás), quando a
     sessão de fichas entregar. Até lá esta sessão não tem trabalho pendente.
+- 18/12/2026: **2015 2º dia revisado (Linguagens e Matemática; regular CD7 e reaplicação CD13, 190 fichas).**
+  Nada corrigido, nada publicado.
+  - Habilidade: `auditar_habilidade.py 2015_regular_D2_CD7` deu 4 apontamentos "ligacao" (Q121, Q154,
+    Q162, Q178), todos falsos alarmes (argumento cita dados do enunciado; as 3 de MT usam números).
+    Contas de Q154 e Q162 refeitas: conferem. Atenção: o script grava por cima de
+    `revisao_auditoria/habilidade.md`; restaurado o relatório das publicadas com `git checkout`.
+    A reaplicação 2015 não tem habilidade do INEP no banco (regra 10 não se aplica, como 2016 rea).
+  - Amostra lida (sorteio `random.Random(2015)`, 10 questões de Linguagens por prova, Q91-135;
+    MT já tinha revisão independente da sessão fichas): reg 93-esp, 93-ing, 96, 97, 99, 102, 104,
+    105, 108, 132; rea as mesmas posições. 20 de 20 ok (gabarito, distratores, dica).
+    Observação sem correção: rea Q97 distrator C diz que a influência estrangeira não aparece no
+    Texto II; vale para o trecho (o romance de Hatoum tem imigrantes, mas o fragmento não diz).
+  - `scripts/comentarios.py`: 4 460 fichas, 0 erro.
+  - Próximo: 2015 1º dia (CH e CN), quando a sessão fichas entregar; e os 13 comentários de
+    redação 2007-2014, quando escritos.
