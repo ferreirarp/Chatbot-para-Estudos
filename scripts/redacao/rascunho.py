@@ -53,10 +53,12 @@ def paginas_da_proposta(pdf) -> list[int]:
 
 
 def pagina_das_instrucoes(pdf) -> int:
-    """Índice da página com "INSTRUÇÕES PARA A REDAÇÃO" (fora a capa)."""
-    for i, pg in enumerate(pdf.pages[1:], start=1):
-        if "INSTRUÇÕES PARA A REDAÇÃO" in (pg.extract_text() or "").upper():
-            return i
+    """Índice da página com "INSTRUÇÕES PARA A REDAÇÃO" (fora a capa).
+    Em 2015 o título é só "INSTRUÇÕES:", no fim da página da proposta."""
+    for titulo in ("INSTRUÇÕES PARA A REDAÇÃO", "INSTRUÇÕES:"):
+        for i, pg in enumerate(pdf.pages[1:], start=1):
+            if titulo in (pg.extract_text() or "").upper():
+                return i
     raise SystemExit("instruções não encontradas")
 
 
