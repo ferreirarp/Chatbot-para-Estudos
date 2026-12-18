@@ -44,3 +44,13 @@
   - A conferir na figura: reg Q164 (9 poltronas, número das resoluções), Q153 (faixas do triângulo).
   - **Falta:** minha revisão independente das contas de MT (Q136-180 das 2 provas) e amostra de LC;
     depois, 1º dia (regular D1 CD1 e 2ª aplicação D1 CD9), 2 subagentes.
+- 18/12/2026: **Pausa para /clear. Nada em andamento** (os 2 subagentes do 2º dia terminaram; tudo commitado e no GitHub).
+  - **Pergunta pendente para a dona:** fazer agora a revisão independente das contas de Matemática do 2º dia
+    de 2015 (Q136-180 da regular D2 CD7 e da 2ª aplicação D2 CD13; ~30-60 min) ou ir direto para o 1º dia?
+    Recomendação: revisar antes (é onde a revisão de anos anteriores achou erros, sempre nos distratores).
+  - Como revisar: `python3 scripts/fichas_enem/ver.py 2015-regular-D2-CD7 136 180` + ler `correta`/`distratores`
+    no JSON; refazer cada conta em Python; corrigir no lote `r2015{reg,rea}_D2_loteNN_*.py` e rodar o lote
+    (os de 2015 ainda não têm correção gravada direto no JSON, então rodar o lote é seguro); depois
+    `python3 scripts/comentarios.py` (saída 0) e commit. Ver também Q151 rea (4,5) e figuras reg Q153/Q164.
+  - Depois: 1º dia (regular D1 CD1 e 2ª aplicação D1 CD9), 2 subagentes com o mesmo briefing do 2º dia
+    (sem nível de dificuldade; Firecrawl esgotado → WebSearch; sem commit pelos subagentes).
