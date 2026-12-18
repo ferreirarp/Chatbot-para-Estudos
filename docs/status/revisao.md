@@ -120,3 +120,19 @@
   revisão das fichas já publicadas (2016-2026 e banco de 200; 4 270 fichas, 3 899 com
   habilidade). Nada vai para a página sem revisão completa e o sim da dona (CLAUDE.md).
   Escopo da nova revisão: aguardando a escolha da dona.
+- 18/12/2026: **Escopo escolhido (dona): opção A**, script em todas as fichas publicadas, depois
+  leitura das apontadas e uma amostra por prova.
+  - Etapa 1 feita: `scripts/fichas_enem/auditar_habilidade.py` (só lê; relatório em
+    `docs/status/revisao_auditoria/habilidade.md`). Confere código do banco x "Dados do INEP",
+    outro Hn citado, paráfrase parecida com outra H da área, e se o argumento usa palavras
+    do enunciado. 3 899 fichas com habilidade: 26 apontadas, todas lidas.
+  - 5 defeitos reais corrigidos por complemento (`regra10/<prova>.json`, "trocar"):
+    2020 rea D1 Q62 (paráfrase da H29 era de outra H); 2021 rea D1 Q6 e Q7 (paráfrase da
+    H30 era a da H28); 2021 rea D2 Q115 (argumento da H10 inventava "origem de substâncias";
+    agora diz que a ligação é fraca); 2025 reg D2 Q94 ("Dados do INEP" sem código, agora H5).
+  - 21 falsos alarmes que ficam no relatório (não reler): 20 "ligacao" de MT/física cujo
+    argumento usa números e fórmulas do enunciado (o script só conta palavras) e 2020 rea D2
+    Q177 "H4", que é nome de hotel.
+  - **Não publicado** (regra da dona). Os 4 `comentarios/*.js` mudados esperam o sim dela.
+  - Falta: etapa 2, amostra lida por prova (41 provas + banco de 200), conferindo se o
+    argumento descreve de fato o que a questão exige. Começar por 2016 regular D1.
