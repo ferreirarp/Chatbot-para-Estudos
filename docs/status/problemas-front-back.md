@@ -10,8 +10,10 @@ Formato de cada item (uma linha ou poucas):
 Quando um item for resolvido, marque `(resolvido em AAAA-MM-DD, commit xxxxxxx)` no fim da linha.
 
 ## Front (página `questoes.html`)
+- 2026-12-18 · correção · redação 2008 · o tema de 2008 é resumo nosso (a prova não tem tema escrito); a tela de redação deveria indicar isso (ex.: "tema resumido a partir da proposta") · `data/redacao/propostas/2008_regular.json`
 
 ## Back (scripts e dados gerados)
+- 2026-12-18 · correção · `data/redacao/propostas/` (2025, 2026) · `paginas_pdf` só traz a página dos textos; as instruções estão na página seguinte (a do rascunho). Não muda o que o aluno vê, mas quem conferir pela página indicada não acha as instruções · `comparar_redacao.py` precisou olhar a página seguinte
 - 2026-12-18 · revisão · banco (extração) · defeitos de texto no banco vistos na revisão de 14/12 e enviados à correção; conferir se já resolvidos: 2021 reg D2 Q179 alternativa E corrompida ("_2_1_!_ 7!14!"); 2023 rea D2 Q179 fração quebrada ("A/A¹ 2"); 2023 rea D2 Q172 rótulos de data do gráfico soltos; 2022 reg D1 Q33 fim do enunciado repetido; 2022 rea D1 Q1-inglês texto das alternativas B, C, D deslocado · ver a questão na página ou com `scripts/ferramentas/` (conferido pela correção em 2026-12-18: 2021 Q179, 2022 Q33 e 2022 rea Q1-inglês já estavam corrigidos; 2023 rea D2 Q179 e Q172 corrigidos agora em `edicoes.json`)
 - 2026-12-18 · revisão · banco (metadados) · provas sem nível de dificuldade no banco: 2019 reg D2 Q136-180; 2017 reg D1 Q46-90; 2017 rea D1 e D2 · `regra10.py checar` mostra "sem nível"
 - 2026-12-18 · revisão · `scripts/fichas_enem/regra10.py` (checar) · acusa "fácil" dentro de "muito fácil" e de "para não zerar" (falso aviso de nível), ex.: 2018 rea D1 2-espanhol · `python3 scripts/fichas_enem/regra10.py checar 2018_reaplicacao_D1_CD13`

@@ -72,3 +72,5 @@
   - Situação em 18/12: nenhum ano liberado ainda (em `correcao.md` só está o pedido de revisão de
     2015 a 2011). Os comentários de 2015 já existem (escritos pela redação antes da nova ordem); se a
     revisão mudar a proposta, ajustar o comentário aqui.
+
+- 18/12/2026 (correção): propostas de redação de **2007 a 2026 revisadas e liberadas para comentar** (ver `docs/status/correcao.md`). Nenhuma mudou de conteúdo, então os comentários de 2015 não precisam ser refeitos por causa da revisão. Atenção em 2008: o tema é resumo nosso (a prova não tem tema escrito).
