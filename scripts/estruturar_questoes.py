@@ -943,6 +943,7 @@ def _conferir(pdf, q, faixas_cab, cortes, blocos, alternativas):
     return fmt(contar(FOLGA) - out_chars), fmt(out_chars - contar(0))
 
 
+TITULO_TEXTO_BASE = re.compile(r"^\s*Textos? para as? [Qq]uestões? (?:de )?\d+ (?:a|e) \d+\.?\s*")
 SEM_CIRCUNFLEXO = str.maketrans("ÂÊÎÔÛâêîôû", "AEIOUaeiou")
 LIGADURAS = str.maketrans({"ﬀ": "ff", "ﬁ": "fi", "ﬂ": "fl", "ﬃ": "ffi", "ﬄ": "ffl"})
 
@@ -1175,6 +1176,10 @@ def estruturar(pdf, q: dict, pasta_img: Path, prefixo: str) -> dict:
         if b["tipo"] == "texto":
             b["texto"] = re.sub(r"\n{3,}", "\n\n", b["texto"]).strip("\n")
             b["texto"] = re.sub(r"\n?(CIÊNCIAS DA NATUREZA|MATEMÁTICA|LINGUAGENS|CIÊNCIAS HUMANAS)[^\n]*Questões de \d+ a \d+\s*$", "", b["texto"]).strip()
+    if q.get("texto_base") and blocos and blocos[0]["tipo"] == "texto":
+        # título do texto-base ("Texto para as Questões de 06 a 10", "Texto para as questões
+        # 112 e 113."): sai antes da conferência, senão as letras dele "sobram"
+        blocos[0]["texto"] = TITULO_TEXTO_BASE.sub("", blocos[0]["texto"]).strip()
     blocos = [b for b in blocos if b["tipo"] != "texto" or b["texto"]]
     falta, sobra = _conferir(pdf, q, faixas_cab, cortes, blocos, alternativas)
     if falta or sobra:
@@ -1232,11 +1237,10 @@ def main() -> None:
     bases = {}
     for t in ex.TEXTOS_BASE:
         a0, a1 = t["texto_base"]
-        tid = f"{a.ano}-{a.aplicacao}-D{a.dia}-CD{a.caderno}-T{a0:02d}"
-        res = estruturar(pdf, t, pasta / "img" / "blocos", f"{chave}_T{a0:02d}")
-        blocos = res["blocos"]
-        if blocos and blocos[0]["tipo"] == "texto":  # tira o título, a interface mostra o seu
-            blocos[0]["texto"] = re.sub(r"^\s*Texto para as? Questões? de \d+ a \d+\.?\s*", "", blocos[0]["texto"]).strip()
+        tid = ex.id_texto_base(a.ano, a.aplicacao, a.dia, a.caderno, t)
+        sufixo = f"_{t['lingua']}" if t.get("lingua") else ""
+        res = estruturar(pdf, t, pasta / "img" / "blocos", f"{chave}_T{a0:02d}{sufixo}")
+        blocos = res["blocos"]  # o título já saiu em estruturar (a interface mostra o seu)
         for b in blocos:
             if b["tipo"] != "texto":
                 continue

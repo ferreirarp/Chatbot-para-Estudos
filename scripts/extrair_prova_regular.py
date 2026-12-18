@@ -507,6 +507,14 @@ def _titulos_por_linhas(pagina) -> list[dict]:
         if m:
             achados.append({"x0": ln["x0"], "top": ln["top"], "texto_base": (int(m.group(1)), int(m.group(2)))})
             continue
+        # 2009-2011: "Texto para as questões 112 e 113." / "Textos para as questões 107 e 108",
+        # em qualquer ponto da linha (a linha extraída junta as duas colunas)
+        m = re.search(r"Textos?paraas?questões(?:de)?(\d+)(?:e|a)(\d+)", sem)
+        if m:
+            letras = [c for c in ln["chars"] if c["text"].strip()]
+            c0 = letras[m.start()] if m.start() < len(letras) else ln
+            achados.append({"x0": c0["x0"], "top": c0["top"], "texto_base": (int(m.group(1)), int(m.group(2)))})
+            continue
         if re.match(r"Questõesde\d+a\d+", sem):
             topo = ln["top"]
             for ac in linhas[max(0, i - 2):i]:  # nome da área logo acima
@@ -566,7 +574,13 @@ def pedaco_vazio(pagina, caixa) -> bool:
     return not tem_texto and not tem_figura
 
 
-TEXTOS_BASE: list[dict] = []  # preenchido por segmentar (2025+)
+TEXTOS_BASE: list[dict] = []  # preenchido por segmentar (2025+ e 2009-2011)
+
+
+def id_texto_base(ano, aplicacao, dia, caderno, t) -> str:
+    """Id do texto-base; o de língua estrangeira leva a língua (há um por versão)."""
+    lingua = f"-{t['lingua']}" if t.get("lingua") else ""
+    return f"{ano}-{aplicacao}-D{dia}-CD{caderno}-T{t['texto_base'][0]:02d}{lingua}"
 
 
 def segmentar(pdf) -> list[dict]:
@@ -610,7 +624,9 @@ def segmentar(pdf) -> list[dict]:
                         a, z = h["texto_base"]
                         # o título funciona como cabeçalho (a faixa colorida dele é decoração)
                         cab = {"numero": f"T{a}-{z}", "x0": h["x0"], "top": h["top"] - 5, "bottom": h["top"] + 12}
-                        atual = {"numero": f"T{a}-{z}", "texto_base": (a, z), "pedacos": [], "cabecalhos": [(ip, cab)]}
+                        # "apos": índice da questão seguinte (dá a língua do texto, 2009-2011)
+                        atual = {"numero": f"T{a}-{z}", "texto_base": (a, z), "pedacos": [], "cabecalhos": [(ip, cab)],
+                                 "apos": len(questoes)}
                         TEXTOS_BASE.append(atual)
                     elif tipo == "titulo":
                         atual = None  # título de seção: o que vem até a próxima questão não é de ninguém
@@ -636,6 +652,15 @@ def segmentar(pdf) -> list[dict]:
     ultima_pag = max(ip for q in questoes for ip, _ in q["cabecalhos"])
     if questoes:
         questoes[-1]["pedacos"] = [(ip, r) for ip, r in questoes[-1]["pedacos"] if ip <= ultima_pag]
+    # Texto-base na parte de língua estrangeira (2010 regular D2: "Texto para as questões
+    # 92 e 93" só na versão em espanhol): tem a língua da questão que vem depois dele. Número
+    # que aparece duas vezes = questão de língua (1ª vez inglês, 2ª espanhol, como em processar).
+    numeros = [q["numero"] for q in questoes]
+    for tb in TEXTOS_BASE:
+        i = tb.get("apos", len(questoes))
+        n = numeros[i] if i < len(numeros) else None
+        tb["lingua"] = (("ingles" if numeros.index(n) == i else "espanhol")
+                        if n is not None and numeros.count(n) > 1 else None)
     return questoes
 
 
@@ -1003,9 +1028,9 @@ def processar(ano: int, dia: int, caderno: int, aplicacao: str = "regular") -> P
             "alternativas": alternativas,
             "gabarito": resposta,
             "anulada": anulada,
-            "texto_base": next((f"{ano}-{aplicacao}-D{dia}-CD{caderno}-T{t['texto_base'][0]:02d}"
+            "texto_base": next((id_texto_base(ano, aplicacao, dia, caderno, t)
                                 for t in TEXTOS_BASE if t["texto_base"][0] <= n <= t["texto_base"][1]
-                                and not lingua), None),
+                                and t.get("lingua") == lingua), None),
             "elementos_visuais": visuais,
             "imagem": imagem,
             "texto_fiel": not visuais,

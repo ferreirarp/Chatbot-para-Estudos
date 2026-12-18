@@ -47,10 +47,26 @@
   1. **Coletânea no formato antigo** ("Texto para as questões 112 e 113."): 12 ocorrências em 4
      cadernos (2009 D2: 8; 2010 regular D2: 2; 2010 2ª aplicação D2: 1; 2011 D2: 1). O extrator só
      reconhece "Texto para as Questões de X a Y" (2025+); o texto cai na questão anterior. Na 2010
-     2ª aplicação foi parar na alternativa E da Q111 (pedido à correção em `correcao.md`).
-     Conserto no script: próxima tarefa possível da back.
+     2ª aplicação foi parar na alternativa E da Q111. RESOLVIDO em 18/12 (entrada acima).
   2. D1 Q58 e D2 Q111: parte do texto guardada como figura (legível, não pesquisável).
   3. D1 Q10: fonte sem mapa de caracteres; só com OCR.
+
+## 18/12/2026 (back): coletânea no formato antigo (2009-2011) — PRONTO
+- "Texto para as questões 112 e 113." / "Textos para as questões 107 e 108" agora vira texto-base,
+  como o "Texto para as Questões de 06 a 10" de 2025+: `_titulos_por_linhas` acha o título em
+  qualquer ponto da linha; o estruturador tira o título antes de conferir com o PDF (antes as
+  letras dele davam "sobram"). Texto-base dentro da parte de língua leva a língua da questão
+  seguinte (id `...-T92-espanhol`, 2010 regular D2): `segmentar` calcula, `id_texto_base()` monta.
+- Comparação (2009-2011 D2 + 2025-2026 todos): 12 questões mudaram (a anterior a cada coletânea
+  deixa de levar o texto dela), nenhuma piorou; 11 avisos de revisar saíram; 2025/2026 idênticos.
+- Aplicado: 12 coletâneas em `data/enem/{2009,2010,2011}/*_textos_base.json` (2009 D2: 8; 2010
+  regular D2: 2; 2010 2ª aplicação D2: 1; 2011 D2: 1), 24 questões com `texto_base`. 11 questões
+  pelo `aplicar.py`; 2011 D2 Q121 à mão só enunciado/blocos/imagem (a edição dela é só nas
+  alternativas). Nenhuma das 24 tinha a coletânea colada à mão (sem duplicar).
+- A alternativa E da 2010 2ª aplicação D2 Q111 saiu limpa: pedido à correção retirado.
+- `ferramentas/checar.py` pula `*_textos_base.json` (quebrava em 2025 e agora em 2009-2011).
+  2009-2011: mesmos avisos, menos 1 (Q111 "alt E desalinhada").
+- **Para a revisão:** banco/recortes ainda não regerados (próximo fechamento).
 
 # Situação: sessão back
 
