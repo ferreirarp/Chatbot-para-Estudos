@@ -1,4 +1,51 @@
-## Pedido da redação (18/12/2026): revisar as propostas de redação de 2015 a 2007
+# Situação: sessão correção (ENEM 2)
+
+## Para retomar depois do /clear (18/12/2026, fim do dia)
+**Estado:** nada pendente na correção. Nada publicado (regra: só com a revisão completa e o sim da Roberta).
+- Questões **2011-2026** corrigidas. Revisão das **publicadas (2016-2026)** feita em 18/12: 28 questões corrigidas
+  em `edicoes.json` (lista e método em `docs/status/listas/revisao_publicadas_2016_2026.md`).
+- Propostas de redação **2007-2026** revisadas e liberadas para a sessão de fichas comentar (nenhuma mudou).
+- Banco `data/banco_questoes.js` regerado em 18/12 (commit 98cd350): 5935 questões, sem os anos não corrigidos.
+
+**Próximo passo (quando houver):** corrigir o que o download marcar "pronto para correção" em `docs/status/download.md`
+— hoje faltam 2009, 2010, 2011 2ª aplicação e 2014 3ª aplicação (já extraídos, ainda não liberados). Depois:
+propostas de redação novas que a sessão de redação pedir aqui. Ordem dos anos antigos (1998-2008) vem depois.
+
+**Como regenerar o banco sem incluir provas não corrigidas** (o `gerar_banco.py` pega todo arquivo de `data/enem/`):
+copiar `data` e `scripts` (sem `img`) para o rascunho com `tar --exclude='*/img' --exclude='data/enem/2009'
+--exclude='data/enem/2010' --exclude='data/enem/2011/reaplicacao_*' --exclude='data/enem/2014/terceira_*'`, rodar
+`python3 scripts/gerar_banco.py` na cópia, comparar com o banco atual (só as questões editadas podem mudar) e copiar
+de volta só `data/banco_questoes.js`. Tirar da lista de exclusão cada prova à medida que for corrigida.
+
+**Ferramentas da correção** (em `docs/status/listas/`; rodar da raiz do projeto):
+- `comparar_pdf.py <ano_ini> <ano_fim>`: texto do banco × PDF (precisa dos PDFs em `.cache/enem/<ano>/`).
+- `ocr_figuras.py`, `ocr_redacao.py`: OCR (precisa `apt-get install -y tesseract-ocr tesseract-ocr-por`, some a cada container).
+- `folha_figuras.py`: folhas de contato; `ver_pdf.py`: imagem da coluna da questão no PDF.
+- `editar.py` (`editar(id, campos, nota)`, `origem(id)`): grava em `edicoes.json`.
+- `refazer_figura.py`: `refazer()` (tira linha de texto do topo da figura), `recortar_entre()` (recorta entre dois
+  textos na coluna), `recortar_largo()` (figura da largura da página), `limpar_bordas()`.
+- `comparar_redacao.py`: proposta de redação × PDF.
+
+**Cuidados aprendidos (para não repetir erro):**
+- Dentro de uma edição, todo caminho de figura tem de ser completo (`data/enem/<ano>/img/...`): as edições entram
+  depois do prefixo, e caminho relativo sai quebrado na página.
+- Ao conferir um bloco de texto, ler o começo E o fim (duas vezes hoje o recorte `[-200:]` escondeu o início).
+- Imagens `*_ed1.png` vão para o git junto com o `edicoes.json`.
+- `checar.py` para em 2025/2026 por causa de `*_textos_base.json` (usar cópia que pula esses arquivos).
+
+**Sugestões registradas para a Roberta decidir** (em `docs/status/problemas-front-back.md`): recorte de figura que
+leva a linha de texto do topo; figura larga cortada pela linha entre colunas; `gerar_banco.py` com lista de provas
+liberadas; caminhos relativos nas edições; `checar.py` com `textos_base`; `paginas_pdf` das redações 2025-2026;
+tela de redação avisar que o tema de 2008 é resumo nosso.
+
+**Decisão pendente da Roberta** (não depende de mim): as 11 dúvidas de `data/enem/edicoes/duvidas.json`, pela tela
+"Dúvidas de correção" que o front vai montar depois das importações. Quando ela responder, ler a coleção
+`duvidas_correcao` do db da página, aplicar em `edicoes.json` e marcar `situacao: "aplicada"`. A decisão sobre
+"fonte dentro da figura" vale também para casos parecidos vistos na revisão (ex.: 2025 rea D1 Q042).
+
+---
+
+## Pedido da redação (18/12/2026): revisar as propostas de redação de 2015 a 2007 — CONCLUÍDO em 18/12 (2007-2026 liberadas; ver fim do arquivo)
 - `data/redacao/propostas/` de 2015 a 2010 (regular e reaplicação) e 2009 (só regular; de 2013 para trás os textos não têm
   número na prova e foram numerados 1, 2, 3... por nós; os temas de 2012 a 2010 vêm em maiúsculas na
   prova e foram gravados em letra normal no campo `tema`; em 2011 regular o tema e o parágrafo da
