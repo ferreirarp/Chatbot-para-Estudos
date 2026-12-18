@@ -122,6 +122,9 @@ def achar_instrucoes(ws):
 
 def extrair(pid: str) -> dict:
     ano, aplicacao, url, _ = PROVAS[pid]
+    manual = AJUSTES.get(pid, {}).get("_manual")
+    if manual:  # página escaneada (2009): proposta inteira transcrita à mão em ajustes.py
+        return {"id": pid, "ano": ano, "aplicacao": aplicacao, "fonte_pdf": url, **manual}
     with pdfplumber.open(caminho(pid)) as pdf:
         paginas = paginas_da_proposta(pdf)
         ws = palavras(pdf, paginas)

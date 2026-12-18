@@ -63,13 +63,18 @@ def pagina_das_instrucoes(pdf) -> int:
     raise SystemExit("instruções não encontradas")
 
 
+# Provas cuja página da proposta é só uma imagem escaneada (sem texto no PDF): a busca por
+# palavras não funciona, então a página é dada aqui (índice base 0). A transcrição fica em ajustes.py ("_manual").
+PAGINAS_FIXAS = {"2009_regular": [1]}
+
+
 def processar(pid: str) -> None:
     arq = caminho(pid)
     IMG.mkdir(parents=True, exist_ok=True)
     RASCUNHO.mkdir(parents=True, exist_ok=True)
     saida = []
     with pdfplumber.open(arq) as pdf:
-        paginas = paginas_da_proposta(pdf)
+        paginas = PAGINAS_FIXAS.get(pid) or paginas_da_proposta(pdf)
         for n, i in enumerate(paginas, start=1):
             pg = pdf.pages[i]
             saida.append(f"===== página {i + 1} do PDF (largura {pg.width:.0f}, altura {pg.height:.0f})")

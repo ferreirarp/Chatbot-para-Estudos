@@ -4,7 +4,7 @@
 - Formato e regras: `docs/redacao.md`, seção 5 (arquivo `data/redacao/comentarios/<id>.json`, com
   `revisado: false`; repertórios com fonte e link vistos em busca). Depois de gravar, rode
   `python3 scripts/redacao/empacotar.py` para atualizar `data/redacao/redacao.js`.
-- Prontos: 2026 a 2015 (24). **Falta comentar:** 2014, 2013, 2012, 2011 e 2010 (regular e reaplicação),
+- Prontos: 2026 a 2015 (24). **Falta comentar:** 2014, 2013, 2012, 2011 e 2010 (regular e reaplicação) e 2009 (só regular),
   mas só depois que a sessão de correção revisar as propostas (pedido em `docs/status/correcao.md`).
 - 2015 foi comentado antes da revisão: se a correção mudar algo de conteúdo, ajuste o comentário.
 

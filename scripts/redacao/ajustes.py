@@ -15,6 +15,80 @@ Também é possível ajustar campos gerais da proposta com a chave "_proposta".
 """
 
 AJUSTES: dict[str, dict[str, dict]] = {
+    # 2009: a página da proposta é uma imagem escaneada (sem texto no PDF). Tudo transcrito à mão
+    # da imagem em 220 dpi; textos sem número na prova (1, 2, 3 na ordem da página).
+    "2009_regular": {
+        "_manual": {
+            "paginas_pdf": [
+                2
+            ],
+            "tema": "O indivíduo frente à ética nacional",
+            "instrucoes": [
+                "• Seu texto tem de ser escrito à tinta, na folha própria.",
+                "• Desenvolva seu texto em prosa: não redija narração, nem poema.",
+                "• O texto com até 7 (sete) linhas escritas será considerado texto em branco.",
+                "• O texto deve ter, no máximo, 30 linhas.",
+                "• O rascunho da redação deve ser feito no espaço apropriado."
+            ],
+            "textos_motivadores": [
+                {
+                    "numero": "1",
+                    "visual": True,
+                    "transcrito_da_imagem": True,
+                    "texto": [
+                        "SÓ LIDAR COM GENTE HONESTA, MEU DEUS, QUE SOLIDÃO!"
+                    ],
+                    "fonte": "Millôr Fernandes. Disponível em http://www2.uol.com.br/millor. Acesso em 14 jul.2009.",
+                    "descricao": "Desenho a traço de Millôr Fernandes: uma pequena figura humana sozinha no alto de um morro, numa paisagem de colinas riscadas; a frase está escrita à mão no céu.",
+                    "regiao": {
+                        "pagina": 1,
+                        "x0": 0,
+                        "x1": 566,
+                        "top": 140,
+                        "bottom": 386
+                    }
+                },
+                {
+                    "numero": "2",
+                    "visual": False,
+                    "transcrito_da_imagem": True,
+                    "texto": [
+                        "Andamos demais acomodados, todo mundo reclamando em voz baixa como se fosse errado indignar-se.",
+                        "Sem ufanismo, porque dele estou cansada, sem dizer que este é um país rico, de gente boa e cordata, com natureza (a que sobrou) belíssima e generosa, sem fantasiar nem botar óculos cor-de-rosa, que o momento não permite, eu me pergunto o que anda acontecendo com a gente.",
+                        "Tenho medo disso que nos tornamos ou em que estamos nos transformando, achando bonita a ignorância eloqüente, engraçado o cinismo bem-vestido, interessante o banditismo arrojado, normal o abismo em cuja beira nos equilibramos — não malabaristas, mas palhaços."
+                    ],
+                    "fonte": "LUFT, L. Ponto de vista. Veja. Ed. 1988, 27 dez. 2006 (adaptado).",
+                    "regiao": {
+                        "pagina": 1,
+                        "x0": 0,
+                        "x1": 566,
+                        "top": 389,
+                        "bottom": 500
+                    }
+                },
+                {
+                    "numero": "3",
+                    "visual": False,
+                    "transcrito_da_imagem": True,
+                    "texto": [
+                        "Qual é o efeito em nós do \"eles são todos corruptos\"?",
+                        "As denúncias que assolam nosso cotidiano podem dar lugar a uma vontade de transformar o mundo só se nossa indignação não afetar o mundo inteiro. \"Eles são TODOS corruptos\" é um pensamento que serve apenas para \"confirmar\" a \"integridade\" de quem se indigna.",
+                        "O lugar-comum sobre a corrupção generalizada não é uma armadilha para os corruptos: eles continuam iguais e livres, enquanto, fechados em casa, festejamos nossa esplendorosa retidão.",
+                        "O dito lugar-comum é uma armadilha que amarra e imobiliza os mesmos que denunciam a imperfeição do mundo inteiro."
+                    ],
+                    "fonte": "CALLIGARIS, C. A armadilha da corrupção. Disponível em: http://www1.folha.uol.com.br (adaptado).",
+                    "regiao": {
+                        "pagina": 1,
+                        "x0": 0,
+                        "x1": 566,
+                        "top": 502,
+                        "bottom": 637
+                    }
+                }
+            ],
+            "proposta": "Com base na leitura dos textos motivadores seguintes e nos conhecimentos construídos ao longo de sua formação, redija texto dissertativo-argumentativo em norma culta escrita da língua portuguesa sobre o tema O indivíduo frente à ética nacional, apresentando proposta de ação social, que respeite os direitos humanos. Selecione, organize e relacione coerentemente argumentos e fatos para defesa de seu ponto de vista."
+        },
+    },
     # 2010: textos sem número; páginas mais estreitas (614 e 595 pt).
     "2010_regular": {
         "_proposta": {"tema": "O trabalho na construção da dignidade humana"},
@@ -835,6 +909,7 @@ AJUSTES: dict[str, dict[str, dict]] = {
 
 # Propostas já comparadas, texto a texto, com a imagem da página.
 CONFERIDOS: set[str] = {
+    "2009_regular",
     "2010_regular", "2010_reaplicacao", "2011_regular", "2011_reaplicacao",
     "2012_regular", "2012_reaplicacao", "2013_regular", "2013_reaplicacao",
     "2014_regular", "2014_reaplicacao", "2015_regular", "2015_reaplicacao",
