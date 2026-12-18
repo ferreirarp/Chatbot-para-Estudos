@@ -65,7 +65,10 @@ def pagina_das_instrucoes(pdf) -> int:
 
 # Provas cuja página da proposta é só uma imagem escaneada (sem texto no PDF): a busca por
 # palavras não funciona, então a página é dada aqui (índice base 0). A transcrição fica em ajustes.py ("_manual").
-PAGINAS_FIXAS = {"2009_regular": [1]}
+PAGINAS_FIXAS = {"2009_regular": [1],
+                 # 1998-2008: a proposta divide a página com as questões; a busca por palavras não serve
+                 "1998_regular": [0], "1999_regular": [0],
+                 **{f"{a}_regular": [1] for a in range(2000, 2009)}}
 
 
 def processar(pid: str) -> None:

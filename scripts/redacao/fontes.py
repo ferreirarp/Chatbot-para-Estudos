@@ -21,6 +21,19 @@ NOVO = "https://download.inep.gov.br/enem/provas_e_gabaritos/"
 
 # id da proposta -> (ano, aplicação, URL oficial do caderno, nome no cache)
 PROVAS: dict[str, tuple[int, str, str, str]] = {
+    # 1998-2008: prova única (um dia, caderno amarelo), redação no mesmo caderno. Links conferidos em
+    # 18/12/2026: o arquivo baixa do servidor do INEP e a capa é do ano certo (1998, 2000 e 2008 vistos em busca).
+    "1998_regular": (1998, "regular", ANTIGO + "1998/1998_amarela.pdf", "1998_amarela.pdf"),
+    "1999_regular": (1999, "regular", ANTIGO + "1999/1999_amarela.pdf", "1999_amarela.pdf"),
+    "2000_regular": (2000, "regular", ANTIGO + "2000/2000_amarela.pdf", "2000_amarela.pdf"),
+    "2001_regular": (2001, "regular", ANTIGO + "2001/2001_amarela.pdf", "2001_amarela.pdf"),
+    "2002_regular": (2002, "regular", ANTIGO + "2002/2002_amarela.pdf", "2002_amarela.pdf"),
+    "2003_regular": (2003, "regular", ANTIGO + "2003/2003_amarela.pdf", "2003_amarela.pdf"),
+    "2004_regular": (2004, "regular", ANTIGO + "2004/2004_amarela.pdf", "2004_amarela.pdf"),
+    "2005_regular": (2005, "regular", ANTIGO + "2005/2005_amarela.pdf", "2005_amarela.pdf"),
+    "2006_regular": (2006, "regular", ANTIGO + "2006/2006_amarela.pdf", "2006_amarela.pdf"),
+    "2007_regular": (2007, "regular", ANTIGO + "2007/2007_amarela.pdf", "2007_amarela.pdf"),
+    "2008_regular": (2008, "regular", ANTIGO + "2008/2008_amarela.pdf", "2008_amarela.pdf"),
     # 2009: só a regular está no banco de questões (2º dia, caderno 7)
     "2009_regular": (2009, "regular", ANTIGO + "2009/dia2_caderno7_azul.pdf", "2009_dia2_caderno7_azul.pdf"),
     # 2010: 2º dia, caderno 7 nas duas aplicações (links de scripts/comum.py)
