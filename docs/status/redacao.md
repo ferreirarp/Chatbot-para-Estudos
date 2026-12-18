@@ -80,3 +80,21 @@ formato em `docs/redacao.md`. A sessão front pode implementar (o status do fron
   `empacotar.py` e conferir com o `node` (35+ propostas, todas com tema e imagem).
 - Cuidados: 2006 tem o tema em letras duplicadas ("OO PPOODDEERR..."), como 2007; 1998 tem fonte embaralhada (texto do
   PDF ilegível, transcrever da imagem); textos sem número na prova recebem 1, 2, 3.
+
+### Decisões pendentes e sugestões que só estavam no chat (18/12/2026, antes do /clear)
+- **Precisa do sim da Roberta (links de 1999, 2001-2007):** o padrão `.../provas/<ano>/<ano>_amarela.pdf` só apareceu
+  em busca para 1998, 2000 e 2008. Para os outros anos o link foi testado no servidor do INEP e aceito porque o PDF
+  baixou e a capa é do ano certo — exceção à regra "nunca montar URL à mão". Se ela não aceitar, trocar `fonte_pdf`
+  desses anos por um link visto em busca (ou deixar sem link). **1998:** a capa tem fonte embaralhada; o ano ainda
+  precisa ser conferido na imagem da página quando 1998 for feito.
+- **2008 sem tema escrito na prova:** o campo `tema` ("Ações para preservar a floresta amazônica: possibilidades e
+  limitações") é resumo nosso do pedido. Avisado no pedido à correção.
+- **Temas em maiúsculas (2010-2012) e com Iniciais Maiúsculas (2010):** gravados em letra normal no campo `tema`; o
+  parágrafo `proposta` mantém o texto original.
+- **Poemas/letras de música (2007):** cada estrofe virou um parágrafo, com os versos separados por " / ". Sugestão
+  para o front, quando chegar a vez dele: mostrar " / " como quebra de linha. Se a Roberta preferir outro formato
+  (ex.: um verso por parágrafo), mudar em `ajustes.py` (2007) e rodar `extrair.py --gravar 2007_regular`.
+- **Cuidado técnico:** `extrair.py --gravar <id>` regrava a proposta e apaga o campo `imagem`; rode sempre
+  `recortar.py <id>` e `empacotar.py` depois.
+- **Pendência de back** (já em `problemas-front-back.md`): linha `data/redacao/pacotes/` no `.gitignore`.
+- **Fora do banco, não baixadas:** 2014 3ª aplicação e 2016 2ª aplicação (a redação acompanha o banco de questões).
