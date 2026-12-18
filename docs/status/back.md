@@ -1,3 +1,45 @@
+## RESUMO PARA RETOMAR (sessão back de 16-18/12/2026, antes do /clear)
+**Feito nesta sessão (detalhes nas entradas logo abaixo):**
+1. Rodapé de 2011-2015: perfis "2011" e "2015" e BASE do "2014"; aplicado (commits 2e9355b, 1fd587a).
+2. Colunas da 2010 2ª aplicação: moldura da página ignorada (`eh_moldura`), opção de perfil
+   `CORREDOR_SEM_LINHA` ("2010r"); aplicado (e3fd186).
+3. Coletânea no formato antigo (2009-2011) vira texto-base, com língua quando preciso
+   (`id_texto_base`); `checar.py` pula `*_textos_base.json` (d6c6fab).
+Em todas: comparação antes/depois com `scripts/ferramentas/comparar_extracao`, nenhuma questão pior.
+
+**Pendências da back (sugestões, em ordem):**
+1. **Divisória recusada por causa ainda não vista:** 2011 D2 p. 4, 2013 PPL D2 p. 22, 2015 PPL D1
+   p. 28 (página lida como 1 coluna). Diagnosticar como foi feito com a 2010 2ª aplicação.
+2. **Páginas sem linha divisória em 2011-2015:** 99 páginas; o corredor acha trecho de 2 colunas em
+   80 (muitas são rascunho ou figura larga). Hoje `CORREDOR_SEM_LINHA` só vale no "2010r". Avaliar
+   ligar em outros perfis, sempre com comparação (lista do levantamento: entrada de 18/12, colunas).
+3. **Texto guardado como figura sob a faixa "Questão N"** (2010 2ª aplicação D1 Q58, D2 Q111):
+   legível, mas não pesquisável. Ver por que a faixa do cabeçalho vira figura nesse caderno.
+4. 2010 2ª aplicação D1 Q10: fonte sem mapa de caracteres; só com OCR (fora do extrator).
+5. 9 questões de 2011-2015 ficaram com a imagem antiga da questão inteira (com rodapé), porque
+   alguém já tinha trocado essa imagem: não mexer sem olhar (lista em `listas/rodape_2011_2015.md`).
+6. Pedido antigo ainda aberto nesta página: nível de dificuldade só no final (plano, seção 4).
+
+**Avisos para quem continuar:**
+- `aplicar.py` não conhece o campo `texto_base` nem os arquivos `*_textos_base.json`: ao reaplicar
+  coletâneas, ligar e copiar à parte (como em 18/12).
+- O banco (`gerar_banco.py`) e os recortes **não** foram regerados depois destas mudanças; isso é do
+  fechamento da revisão. **Regra nova (18/12):** nada é publicado na página antes da revisão
+  completa da Roberta e do sim dela.
+- A sessão download usa o mesmo extrator: avisar no status dela antes de mudança grande.
+- PDFs ficam em `.cache/enem` (fora do git); baixar com `scripts/ferramentas/baixar_provas.py`.
+
+## 18/12/2026 (back): lista de provas liberadas no banco — PRONTO (pedido da Roberta)
+- `scripts/gerar_banco.py` só inclui as provas listadas em `data/enem/provas_liberadas.txt`
+  (uma por linha, `<ano>/<arquivo sem .json>`; textos-base seguem a mesma lista). Provas extraídas
+  fora da lista saem como "fora do banco" na saída do script; linha sem arquivo vira aviso.
+- Lista inicial: 62 provas (2011 regular, 2012-2026), sem 2009, 2010, 2011 2ª aplicação e 2014 3ª
+  aplicação. Banco gerado: 5935 questões, idêntico ao atual (0 questões diferentes). Arquivo do
+  banco não mudou. `manutencao.py --so-verificar`: nada novo (as 733 pendências são da extração,
+  inclusive dos anos não liberados).
+- Quem atualiza a lista: a correção, ao liberar uma prova (pedido anotado em `correcao.md`). Não é
+  mais preciso gerar o banco numa cópia sem as pastas.
+
 ## 18/12/2026 (back): rodapé de 2011-2015 — PRONTO (perfis novos, comparado e aplicado)
 - Medido nos 18 cadernos: a linha do rodapé fica em 763,8 (2011) e em 769,7-772,0 (2012-2015),
   todas acima da BASE 773 do perfil "2016"; o texto da prova termina em 761,2 (2011) e até 769,9
@@ -322,3 +364,20 @@ Quando estiver pronto, anote aqui; a sessão download roda de novo.
   (2021: x0=289 com meio em ~297); vale conferir no extrator.
 - `scripts/ferramentas/checar.py` para com KeyError em `*_textos_base.json` (2025, 2026): o glob `*_D*_CD*.json` pega
   esses arquivos.
+
+## 18/12/2026: resumo da sessão back de 14-16/12 (encerrada; pode dar /clear)
+- Feito e registrado acima: gabarito pelo ITENS_PROVA (`gabarito_dos_itens`), ordem das áreas de
+  2009, perfis 2009/2010a/2010b/2010r/2011r/2014t, perfil pela largura mais comum, cor do caderno
+  lida em "CADERNO n COR", alternativas de 2009 (Circled-Letters) e de 2010 regular (bolinhas),
+  moldura do cabeçalho de 2009, aplicação `terceira` (2014), ligaduras na conferência do
+  estruturador, separador de fim de questão de 2013-2014. Todas comparadas antes/depois.
+- O pedido da download sobre ligaduras na 2010 2ª aplicação (seção de 16/12) já está resolvido no
+  código (commit b41510d): os avisos somem quando a prova for reestruturada. Continuam abertos
+  ali as 6 questões com perda real de texto e D1 Q58 / D2 "Q9", Q109, Q111.
+- O rodapé de 2011-2015 foi feito pela sessão seguinte (seção de 18/12 acima).
+- Sugestões que ficaram:
+  1. Reestruturar as provas já importadas para limpar os ~935 avisos falsos de ligadura do campo
+     `revisar` (só muda avisos; comparar antes com `comparar_extracao`).
+  2. 2009 D1 Q42, Q45, Q73 (páginas 16 e 25 sem corredor entre colunas): edição pontual (correção).
+  3. Front: aceitar "terceira" na regex de imagens e mostrar `rotulo_aplicacao` (pedido em front.md).
+  4. Regra 10 virar erro quando os avisos zerarem; nível de dificuldade só no final (plano, seção 4).
