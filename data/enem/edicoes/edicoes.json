@@ -16740,5 +16740,64 @@
     },
     "atualizado": "2026-12-18",
     "nota": "Revisão das publicadas: fim da frase ('quadro.') estava dentro da tabela (linha no topo da figura); figura recortada de novo e a linha passada para o texto."
+  },
+  "2023-regular-D2-CD7-Q133": {
+    "campos": {
+      "blocos": [
+        {
+          "tipo": "texto",
+          "texto": "O descarte de detergentes comuns nos esgotos\ndomésticos ocasiona a formação de uma camada\nde espuma que impede a entrada de oxigênio na\nágua. Os microrganismos que vivem nessas águas\nnão são capazes de quebrar moléculas ramificadas,\nocorrendo assim um desequilíbrio ambiental nos rios.\nA fórmula a seguir representa a estrutura química de um\ntensoativo presente na composição de um detergente\nnão biodegradável."
+        },
+        {
+          "tipo": "figura",
+          "imagem": "data/enem/2023/img/blocos/regular_D2_CD7_Q133_ed1.png",
+          "motivo": "figura"
+        },
+        {
+          "tipo": "texto",
+          "texto": "Tensoativo não biodegradável\n\nQual modificação química na estrutura desse tensoativo\no tornaria um detergente biodegradável?"
+        }
+      ]
+    },
+    "atualizado": "2026-12-18",
+    "nota": "Revisão das publicadas: fórmula estrutural estava partida em duas figuras; recortada de novo inteira."
+  },
+  "2023-regular-D2-CD7-Q136": {
+    "campos": {
+      "blocos": [
+        {
+          "tipo": "texto",
+          "texto": "Um artista plástico esculpe uma escultura a partir\nde um bloco de madeira de lei, em etapas. Inicialmente,\nesculpe um cone reto com 36 cm de altura e diâmetro da\nbase medindo 18 cm. Em seguida, remove desse cone um\ncone menor, cujo diâmetro da base mede 6 cm, obtendo,\nassim, um tronco de cone, conforme ilustrado na figura.\n6 cm"
+        },
+        {
+          "tipo": "figura",
+          "imagem": "data/enem/2023/img/blocos/regular_D2_CD7_Q136_ed1.png",
+          "motivo": "figura"
+        },
+        {
+          "tipo": "texto",
+          "texto": "Em seguida, perfura esse tronco de cone, removendo\num cilindro reto, de diâmetro 6 cm, cujo eixo de simetria é o\nmesmo do cone original. Dessa forma, ao final, a escultura\ntem a forma de um tronco de cone com uma perfuração\ncilíndrica de base a base.\n\nO tipo de madeira utilizada para produzir essa escultura\ntem massa igual a 0,6 g por centímetro cúbico de volume.\nUtilize 3 como aproximação para π.\nQual é a massa, em grama, dessa escultura?"
+        }
+      ]
+    },
+    "atualizado": "2026-12-18",
+    "nota": "Revisão das publicadas: desenho estava partido em três figuras (a cota '6 cm' cortada); recortado de novo inteiro."
+  },
+  "2023-regular-D1-CD1-Q076": {
+    "campos": {
+      "blocos": [
+        {
+          "tipo": "figura",
+          "imagem": "data/enem/2023/img/blocos/regular_D1_CD1_Q076_ed1.png",
+          "motivo": "figura"
+        },
+        {
+          "tipo": "texto",
+          "texto": "Fonte: IBGE\nDisponível em: www.insper.edu.br. Acesso em: 27 set. 2021 (adaptado).\nQual fator foi determinante para a mudança do indicador\napresentado no gráfico?"
+        }
+      ]
+    },
+    "atualizado": "2026-12-18",
+    "nota": "Revisão das publicadas: eixo do gráfico ('0', anos 1960-2050, 'Décadas') tinha caído no texto; gráfico recortado de novo com o eixo."
   }
 }

@@ -8,6 +8,11 @@ import fontes_cff  # noqa: E402  (2021: fontes sem tabela de letras)
 sys.path.insert(0, "docs/status/listas")
 from editar import origem
 
+def _limites(col):
+    """Borda esquerda/direita da coluna: percentis 2 e 98 (ignora palavra solta na margem, como "CADERNO")."""
+    xs0 = sorted(w["x0"] for w in col); xs1 = sorted(w["x1"] for w in col)
+    return xs0[int(len(xs0) * 0.02)], xs1[min(len(xs1) - 1, int(len(xs1) * 0.98))]
+
 def _pdf(qid):
     ano, apl, dia, cd = qid.split("-")[:4]
     q = origem(qid); url = q["fonte"]["prova"]
@@ -27,8 +32,8 @@ def refazer(qid, bloco, linha, depois, sufixo="ed1", regex=False):
             m = pg.width / 2
             esq = (a["x0"] + a["x1"]) / 2 < m  # centro da palavra (a borda pode passar do meio)
             # largura da coluna pelas palavras da mesma coluna
-            col = [w for w in pg.extract_words() if (w["x1"] < m + 3 if esq else w["x0"] > m - 3)]
-            x0, x1 = min(w["x0"] for w in col), max(w["x1"] for w in col)
+            col = [w for w in pg.extract_words() if (w["x1"] - w["x0"]) < m * 0.95 and (w["x1"] < m + 3 if esq else w["x0"] > m - 3)]  # sem a marca-d'água larga
+            x0, x1 = _limites(col)
             b = [r for r in pg.search(depois, regex=False) if r["top"] > a["bottom"] and (((r["x0"] + r["x1"]) / 2 < m) == esq)]
             if not b:
                 continue
@@ -53,3 +58,27 @@ def limpar_bordas(caminho):
     cols = np.where(b.any(axis=0))[0]; rows = np.where(b.any(axis=1))[0]
     x0, x1 = esq + cols[0], esq + cols[-1] + 1; y0, y1 = rows[0], rows[-1] + 1
     im.crop((max(x0 - 4, esq), max(y0 - 4, 0), min(x1 + 4, dir_), min(y1 + 4, h))).save(caminho, optimize=True)
+
+
+def recortar_entre(qid, nome, acima, abaixo, regex=False, incluir_abaixo=False, apos=None):
+    """Recorta a região da coluna entre o texto `acima` (fica fora) e o texto `abaixo` (fica fora, ou dentro com
+    incluir_abaixo=True). `apos` (opcional): texto que precisa aparecer antes na mesma coluna (para achar a página
+    certa). Salva data/enem/<ano>/img/blocos/<nome>.png e limpa as bordas. Devolve o caminho."""
+    caminho, ano = _pdf(qid)
+    novo = f"data/enem/{ano}/img/blocos/{nome}.png"
+    with pdfplumber.open(caminho) as p:
+        for pg in p.pages:
+            for a in pg.search(acima, regex=regex):
+                m = pg.width / 2
+                esq = (a["x0"] + a["x1"]) / 2 < m
+                bs = [r for r in pg.search(abaixo, regex=regex) if r["top"] > a["bottom"] and (((r["x0"] + r["x1"]) / 2 < m) == esq)]
+                if not bs:
+                    continue
+                b = bs[0]
+                col = [w for w in pg.extract_words() if (w["x1"] - w["x0"]) < m * 0.95 and (((w["x0"] + w["x1"]) / 2 < m) == esq)]  # sem a marca-d'água larga
+                x0, x1 = _limites(col)
+                fim = b["bottom"] + 3 if incluir_abaixo else b["top"] - 3
+                pg.crop((x0 - 2, a["bottom"] + 2, x1 + 2, fim)).to_image(resolution=200).original.convert("RGB").save(novo, optimize=True)
+                limpar_bordas(novo)
+                return novo
+    raise SystemExit(f"não achei: {acima!r} / {abaixo!r}")

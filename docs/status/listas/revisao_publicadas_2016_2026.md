@@ -34,7 +34,9 @@ contam como "presentes" na falta (a continuação de coluna cai no trecho da que
 - [x] Texto repetido entre questões da mesma prova (12 palavras seguidas): só referências bibliográficas. Nenhum defeito.
 - [x] 2026 sem cabeçalho "QUESTÃO" (D1 Q9-15; D2 Q91-92, Q144-147): o script agora reconhece o número pela fonte.
 - [x] checar.py "linha duplicada" (5): refrões; a repetição está no PDF. Nenhum defeito.
-- [ ] checar.py "borda" (50 figuras): folhas 1-5 vistas, 6-9 por olhar.
+- [ ] checar.py "borda" (50 figuras): folhas 1-6 vistas, 7-9 por olhar. **Corrigidos na folha 6 (2023 regular):**
+  D1 Q076 (eixo do gráfico tinha caído no texto); D2 Q133 (fórmula partida em 2 figuras); D2 Q136 (desenho partido em 3
+  figuras, cota "6 cm" cortada). Ferramenta: `recortar_entre()` em `refazer_figura.py`.
 - [x] **Linha de texto no topo da figura** (título partido ou fim de frase dentro do recorte). Achados pela folha de
   contato e pela busca "texto antes de figura termina em de/da/no/em...". **Corrigidos (10)**, figura recortada de novo
   (`*_ed1.png`, `refazer_figura.py` + `limpar_bordas`) e a linha passada para o texto: 2022 reap D1 Q061, Q082;
