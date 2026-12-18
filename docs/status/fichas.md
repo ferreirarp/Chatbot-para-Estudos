@@ -96,3 +96,4 @@
     1/9, 3/9, 5/9: confere; o erro estava no hexágono).
   - **Próximo passo:** fichas do 1º dia de 2015 (regular D1 CD1 e 2ª aplicação D1 CD9), 2 subagentes com o mesmo
     briefing do 2º dia. Outra frente aberta: os 13 comentários de redação (2007-2014).
+- 18/12/2026 (correção): proposta de redação de **2006 (regular) revisada e liberada para comentar** (ver `docs/status/correcao.md`). Nenhuma mudança. Os textos não são numerados na prova (1-4 é numeração nossa) e a descrição da foto do texto 2 é nossa.

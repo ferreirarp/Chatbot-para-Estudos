@@ -15,6 +15,79 @@ Também é possível ajustar campos gerais da proposta com a chave "_proposta".
 """
 
 AJUSTES: dict[str, dict[str, dict]] = {
+    # 2005: infográfico do IBGE é imagem (transcrito); dois textos em colunas; textos sem número (1-4 na ordem
+    # da página). Grafia original mantida ("idéias", "delinqüentes", "5.438 milhões").
+    "2005_regular": {
+        "_manual": {
+        "paginas_pdf": [
+            2
+        ],
+        "tema": "O trabalho infantil na realidade brasileira",
+        "instrucoes": [
+            "Observações:",
+            "• Seu texto deve ser escrito na modalidade padrão da língua portuguesa.",
+            "• O texto não deve ser escrito em forma de poema (versos) ou narração.",
+            "• O texto deve ter, no mínimo, 15 (quinze) linhas escritas.",
+            "• A redação deve ser desenvolvida na folha própria e apresentada a tinta.",
+            "• O rascunho pode ser feito na última folha deste Caderno."
+        ],
+        "textos_motivadores": [
+            {
+                "numero": "1",
+                "visual": True,
+                "transcrito_da_imagem": True,
+                "texto": [
+                    "TRABALHO INFANTIL NO BRASIL",
+                    "Onde estão as crianças trabalhadoras",
+                    "Há 5.438 milhões de crianças e adolescentes entre 5 e 17 anos que trabalham no país",
+                    "NORTE: 5,25% (285 mil)",
+                    "NORDESTE: 42,2% (2,296 milhões)",
+                    "CENTRO-OESTE: 7,02% (382 mil)",
+                    "SUDESTE: 27,82% (1,513 milhão)",
+                    "SUL: 17,25% (938 mil)",
+                    "IBGE"
+                ],
+                "fonte": "O Globo. Megazine, 11/05/2004.",
+                "descricao": "Mapa do Brasil dividido nas cinco regiões, cada uma com seu percentual e com desenhos de crianças: quanto mais crianças trabalhando na região, mais bonecos (o Nordeste tem o maior grupo; o Norte, um só).",
+                "regiao": {
+                    "pagina": 1,
+                    "x0": 156,
+                    "x1": 452,
+                    "top": 88,
+                    "bottom": 313
+                }
+            },
+            {
+                "numero": "2",
+                "visual": False,
+                "transcrito_da_imagem": False,
+                "texto": [
+                    "“A crueldade do trabalho infantil é um pecado social grave em nosso País. A dignidade de milhões de crianças brasileiras está sendo roubada diante do desrespeito aos direitos humanos fundamentais que não lhes são reconhecidos: por culpa do poder público, quando não atua de forma prioritária e efetiva, e por culpa da família e da sociedade, quando se omitem diante do problema ou quando simplesmente o ignoram em decorrência da postura individualista que caracteriza os regimes sociais e políticos do capitalismo contemporâneo, sem pátria e sem conteúdo ético.”"
+                ],
+                "fonte": "Xisto T. de Medeiros Neto. A crueldade do trabalho infantil. Diário de Natal. 21/10/2000."
+            },
+            {
+                "numero": "3",
+                "visual": False,
+                "transcrito_da_imagem": False,
+                "texto": [
+                    "“Submetidas aos constrangimentos da miséria e da falta de alternativas de integração social, as famílias optam por preservar a integridade moral dos filhos, incutindo-lhes valores, tais como a dignidade, a honestidade e a honra do trabalhador. Há um investimento no caráter moralizador e disciplinador do trabalho, como tentativa de evitar que os filhos se incorporem aos grupos de jovens marginais e delinqüentes, ameaça que parece estar cada vez mais próxima das portas das casas.”"
+                ],
+                "fonte": "Joel B. Marin. O trabalho infantil na agricultura moderna. www.proec.ufg.br."
+            },
+            {
+                "numero": "4",
+                "visual": False,
+                "transcrito_da_imagem": False,
+                "texto": [
+                    "“Art. 4º. – É dever da família, da comunidade, da sociedade em geral e do Poder Público assegurar, com absoluta prioridade, a efetivação dos direitos referentes à vida, à saúde, à alimentação, à educação, ao esporte, ao lazer, à profissionalização, à cultura, à dignidade, ao respeito, à liberdade e à convivência familiar e comunitária.”"
+                ],
+                "fonte": "Estatuto da Criança e do Adolescente. Lei nº 8.069, de 13 de julho de 1990."
+            }
+        ],
+        "proposta": "Com base nas idéias presentes nos textos acima, redija uma dissertação sobre o tema: O trabalho infantil na realidade brasileira. Ao desenvolver o tema proposto, procure utilizar os conhecimentos adquiridos e as reflexões feitas ao longo de sua formação. Selecione, organize e relacione argumentos, fatos e opiniões para defender seu ponto de vista e suas propostas, sem ferir os direitos humanos."
+    },
+    },
     # 2006: tema em letras duplicadas no PDF ("OO PPOODDEERR..."); textos sem número (1-4 na ordem da página);
     # a foto do livro tem fonte própria e virou o texto 2. Texto das linhas do PDF, conferido na imagem.
     "2006_regular": {
@@ -1083,7 +1156,7 @@ AJUSTES: dict[str, dict[str, dict]] = {
 
 # Propostas já comparadas, texto a texto, com a imagem da página.
 CONFERIDOS: set[str] = {
-    "2006_regular", "2007_regular", "2008_regular", "2009_regular",
+    "2005_regular", "2006_regular", "2007_regular", "2008_regular", "2009_regular",
     "2010_regular", "2010_reaplicacao", "2011_regular", "2011_reaplicacao",
     "2012_regular", "2012_reaplicacao", "2013_regular", "2013_reaplicacao",
     "2014_regular", "2014_reaplicacao", "2015_regular", "2015_reaplicacao",
