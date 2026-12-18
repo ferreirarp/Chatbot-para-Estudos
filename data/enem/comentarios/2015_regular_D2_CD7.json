@@ -3490,7 +3490,7 @@
   "enunciado": "Tempos (em segundos) dos atletas numa seletiva de 100 m livres: raias 1 a 8 → **20,90; 20,90; 20,50; 20,80; 20,60; 20,60; 20,90; 20,96**.\n\nA pergunta: qual é a mediana dos tempos?",
   "correta": "1. Em ordem: 20,50; 20,60; 20,60; **20,80**; **20,90**; 20,90; 20,90; 20,96.\n2. São 8 valores (número par): a mediana é a média dos dois do meio (4º e 5º).\n3. (20,80 + 20,90)/2 = **20,85**.\n\nResposta **D**.",
   "distratores": {
-   "A": "20,70 é o ponto médio entre o menor e o maior valor \"redondo\" (20,50 e 20,90), não a mediana.",
+   "A": "20,70 = (20,60 + 20,80)/2 é a média do 3º e do 4º valores em ordem: pega os dois do meio errados. Com 8 valores, os do meio são o 4º e o 5º.",
    "B": "20,77 é a **média** aritmética dos oito tempos (166,16 ÷ 8 = 20,77).",
    "C": "20,80 é o 4º valor sozinho; esquece de fazer a média com o 5º.",
    "E": "20,90 é a **moda** (aparece três vezes)."

@@ -85,3 +85,14 @@
   que faltam (2007-2014).
 
 - 18/12/2026 (correção): propostas de redação de **2007 a 2026 revisadas e liberadas para comentar** (ver `docs/status/correcao.md`). Nenhuma mudou de conteúdo, então os comentários de 2015 não precisam ser refeitos por causa da revisão. Atenção em 2008: o tema é resumo nosso (a prova não tem tema escrito).
+
+- 18/12/2026: **Revisão independente das contas de MT do 2º dia de 2015: concluída** (Q136-180 das duas provas;
+  cada conta refeita em Python e cada figura com dados conferida).
+  - Regular D2 (CD7): 1 erro. Q153: a ficha dizia que no hexágono os carboidratos ficam com 50%; pela figura
+    são 3,5 de 6 triângulos (≈ 58%), gorduras ≈ 33%, proteínas ≈ 8%. Corrigido (lote07). Resposta C não mudou.
+    Melhoria: Q143 alternativa A (20,70 = média do 3º e 4º valores) (lote06).
+  - 2ª aplicação D2 (CD13): 0 erro. Q151 (três distratores = certo − 4,5): origem segue não achada; texto mantido.
+  - Pontos que estavam "a conferir na figura": reg Q164 (9 poltronas livres: confere) e Q153 (faixas do triângulo
+    1/9, 3/9, 5/9: confere; o erro estava no hexágono).
+  - **Próximo passo:** fichas do 1º dia de 2015 (regular D1 CD1 e 2ª aplicação D1 CD9), 2 subagentes com o mesmo
+    briefing do 2º dia. Outra frente aberta: os 13 comentários de redação (2007-2014).
