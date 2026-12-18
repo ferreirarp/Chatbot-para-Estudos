@@ -15,6 +15,74 @@ Também é possível ajustar campos gerais da proposta com a chave "_proposta".
 """
 
 AJUSTES: dict[str, dict[str, dict]] = {
+    # 2013: textos sem número na prova; numerados 1, 2, 3... na ordem da página.
+    # "_blocos" = (numero, top, bottom, x0, x1) de cada texto, em pontos (ver .cache/redacao/<id>.txt).
+    "2013_regular": {
+        "_blocos": [
+            ("1", 158, 281, 0, 628.1),    # "Qual o objetivo da 'Lei Seca ao volante'?"
+            ("2", 286, 485, 0, 330),      # cartaz "Não deixe a bebida mudar o seu destino"
+            ("3", 286, 485, 330, 628.1),  # quadro "Lei Seca em números"
+            ("4", 487, 648, 0, 628.1),    # "Repulsão magnética a beber e dirigir"
+        ],
+        "2": {
+            "visual": True,
+            "transcrito_da_imagem": True,
+            "texto": [
+                "NÃO DEIXE A BEBIDA MUDAR O SEU DESTINO",
+                "DIRIGIR ALCOOLIZADO É CRIME E PODE DAR CADEIA",
+                "EMERGÊNCIA: 191 · Polícia Rodoviária Federal · Ministério da Justiça · Governo Federal",
+            ],
+            "fonte": "Disponível em: www.brasil.gov.br. Acesso em: 20 jun. 2013.",
+            "descricao": "Cartaz de campanha: um carro com a frente amassada encostado num grande copo de "
+                         "chope, como se tivesse batido nele, numa estrada sob céu escuro.",
+        },
+        "3": {
+            "visual": True,
+            "transcrito_da_imagem": True,
+            "texto": [
+                "LEI SECA EM NÚMEROS",
+                "-13%: atendimento hospitalar (Fonte: Secretaria Municipal de Saúde (RJ)).",
+                "97%: aprovaram o uso dos bafômetros (Fonte: IBPS).",
+                "-27%: vítimas de acidente no Grande Rio (Fonte: ISP - RJ).",
+                "-6,2%: média nacional de redução de vítimas fatais (Fonte: DataSUS).",
+            ],
+            "fonte": "Disponível em: www.operacaoleisecarj.rj.gov.br. Acesso em: 20 jun. 2013 (adaptado).",
+            "descricao": "Quadro com quatro ícones, cada um sobre o seu número: cruz de hospital, garrafa e "
+                         "taça cortadas por um traço de proibido, ambulância e lápides.",
+        },
+    },
+    "2013_reaplicacao": {
+        "_blocos": [
+            ("1", 172, 320, 0, 628.1),    # "Cooperativas e desenvolvimento sustentável"
+            ("2", 325, 388, 0, 628.1),    # faixa "As cooperativas ajudam a construir um mundo melhor"
+            ("3", 395, 550, 0, 215),      # cartaz "Doe seu lixo"
+            ("4", 395, 550, 215, 628.1),  # depoimento de Marli
+        ],
+        "2": {
+            "visual": True,
+            "transcrito_da_imagem": True,
+            "texto": ["AS COOPERATIVAS AJUDAM A CONSTRUIR UM MUNDO MELHOR"],
+            "descricao": "Faixa com o título escrito sobre uma linha horizontal, com pequenas figuras humanas "
+                         "que parecem empurrar e sustentar a linha.",
+        },
+        "3": {
+            "visual": True,
+            "transcrito_da_imagem": True,
+            "texto": ["DOE SEU LIXO"],
+            "fonte": "Disponível em: www.doeseulixo.org.br. Acesso em: 20 jun. 2013.",
+            "descricao": "Cartaz em preto e branco: silhueta de uma pessoa com a mão sobre uma lixeira onde "
+                         "está escrito \"DOE SEU LIXO\".",
+        },
+        "4": {
+            "texto": [
+                "“Porque nós somos os médicos do planeta, o planeta está doente e o ser humano está adoecendo "
+                "cada vez mais. Quanto menos ele trata o lixo, mais ele adoece o planeta. E nós estamos aqui "
+                "fazendo um trabalho digno. De fazer com que aquelas pessoas que ainda não têm consciência, bem, "
+                "vamos esperar que elas tenham, mas enquanto isso nós vamos fazendo esse trabalho”.",
+                "Marli, membro de uma cooperativa de catadores de lixo instalada no centro de São Paulo.",
+            ],
+        },
+    },
     "2014_regular": {
         "II": {
             "visual": True,
@@ -611,6 +679,7 @@ AJUSTES: dict[str, dict[str, dict]] = {
 
 # Propostas já comparadas, texto a texto, com a imagem da página.
 CONFERIDOS: set[str] = {
+    "2013_regular", "2013_reaplicacao",
     "2014_regular", "2014_reaplicacao", "2015_regular", "2015_reaplicacao",
     "2016_regular", "2016_reaplicacao", "2017_regular", "2017_reaplicacao",
     "2018_regular", "2018_reaplicacao",
