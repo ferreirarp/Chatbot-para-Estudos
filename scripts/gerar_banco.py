@@ -8,6 +8,9 @@ Lê:   data/enem/<ano>/<aplicacao>_D<dia>_CD<caderno>.json
       data/enem/classificacao/<ano>_<aplicacao>_D<dia>_CD<caderno>.json
 Gera: data/banco_questoes.js  (window.BANCO_QUESTOES = [...])
 
+Só entram as provas listadas em data/enem/provas_liberadas.txt (as que a
+correção já liberou); as outras extraídas aparecem como aviso.
+
 Um arquivo .js (e não .json) permite abrir questoes.html direto do disco,
 sem servidor: navegadores bloqueiam fetch() de arquivos locais.
 """
@@ -21,6 +24,7 @@ from pathlib import Path
 RAIZ = Path(__file__).resolve().parent.parent
 DADOS = RAIZ / "data" / "enem"
 SAIDA = RAIZ / "data" / "banco_questoes.js"
+LIBERADAS = DADOS / "provas_liberadas.txt"
 RE_PROVA = re.compile(r"^(regular|reaplicacao|belem|terceira)_D\d_CD\d+\.json$")
 SIGLA = {
     "Linguagens, Códigos e suas Tecnologias": "LC",
@@ -235,14 +239,24 @@ def enunciado_dos_blocos(banco: list[dict]) -> None:
             q["enunciado"] = novo
 
 
+def provas_liberadas() -> set[str]:
+    """Lê a lista de provas liberadas: uma por linha, "<ano>/<arquivo sem .json>"."""
+    linhas = LIBERADAS.read_text(encoding="utf-8").splitlines()
+    return {l.strip() for l in linhas if l.strip() and not l.strip().startswith("#")}
+
+
 def main() -> None:
     banco, avisos = [], []
+    liberadas = provas_liberadas()
+    fora = []  # provas extraídas que ainda não estão na lista (não entram no banco)
     matriz_arq = DADOS / "matriz_referencia.json"
     matriz = json.loads(matriz_arq.read_text(encoding="utf-8")) if matriz_arq.exists() else {}
     escalas_nota = {}  # "ano|área" -> {k, m}: conversão θ → nota usada pela calculadora
     textos_base = {}   # id -> {questoes, blocos}: textos compartilhados (2025+)
     for arq in sorted(DADOS.glob("*/*_textos_base.json")):
         ano = arq.parent.name
+        if f"{ano}/{arq.name.removesuffix('_textos_base.json')}" not in liberadas:
+            continue  # textos-base de prova não liberada
         for tid, t in json.loads(arq.read_text(encoding="utf-8")).items():
             t["blocos"] = [dict(b, imagem=f"data/enem/{ano}/{b['imagem']}") if b["tipo"] == "figura" else b for b in t["blocos"]]
             textos_base[tid] = t
@@ -250,6 +264,9 @@ def main() -> None:
         if not RE_PROVA.match(arq.name):
             continue
         ano = arq.parent.name
+        if f"{ano}/{arq.stem}" not in liberadas:
+            fora.append(f"{ano}/{arq.stem}")
+            continue
         coment_arq = DADOS / "comentarios" / f"{ano}_{arq.name}"
         comentarios = json.loads(coment_arq.read_text(encoding="utf-8")) if coment_arq.exists() else {}
         classif_arq = DADOS / "classificacao" / f"{ano}_{arq.name}"
@@ -373,6 +390,11 @@ def main() -> None:
         encoding="utf-8",
     )
     print(f"{len(banco)} questões -> {SAIDA.relative_to(RAIZ)}")
+    if fora:
+        print(f"  fora do banco (não estão em {LIBERADAS.relative_to(RAIZ)}): {', '.join(fora)}")
+    sem_arquivo = sorted(l for l in liberadas if not (DADOS / f"{l}.json").exists())
+    if sem_arquivo:
+        print(f"  aviso: na lista de liberadas, mas sem arquivo: {', '.join(sem_arquivo)}")
     for area, e in escalas.items():
         largura = (e["max"] - e["min"]) / len(NIVEIS)
         cortes = " | ".join(f"{n}: {e['min'] + i * largura:.0f}–{e['min'] + (i + 1) * largura:.0f}" for i, n in enumerate(NIVEIS))
