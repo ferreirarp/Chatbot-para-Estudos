@@ -16850,5 +16850,98 @@
     },
     "atualizado": "2026-12-18",
     "nota": "Revisão das publicadas: desenho V estava cortado em outra figura e os rótulos 'O' e 'V' tinham caído no texto; os cinco desenhos recortados de novo numa só e rótulos tirados do texto."
+  },
+  "2023-regular-D2-CD7-Q176": {
+    "campos": {
+      "blocos": [
+        {
+          "tipo": "texto",
+          "texto": "Os números figurados pentagonais provavelmente\nforam introduzidos pelos pitagóricos por volta do\nséculo V a.C. As figuras ilustram como obter os seis\nprimeiros deles, sendo os demais obtidos seguindo o\nmesmo padrão geométrico."
+        },
+        {
+          "tipo": "figura",
+          "imagem": "data/enem/2023/img/blocos/regular_D2_CD7_Q176_ed1.png",
+          "motivo": "figura"
+        },
+        {
+          "tipo": "texto",
+          "texto": "O oitavo número pentagonal é"
+        }
+      ]
+    },
+    "atualizado": "2026-12-18",
+    "nota": "Revisão das publicadas: sequência de números pentagonais estava partida em 4 figuras fora de ordem (rótulos soltos, ponto do '1' perdido); recortada de novo numa só."
+  },
+  "2024-regular-D2-CD7-Q169": {
+    "campos": {
+      "blocos": [
+        {
+          "tipo": "texto",
+          "texto": "A criptografia refere-se à construção e análise de protocolos que impedem terceiros de lerem mensagens privadas.\nJúlio César, imperador romano, utilizava um código para proteger as mensagens enviadas a seus generais. Assim,\nse a mensagem caísse em mãos inimigas, a informação não poderia ser compreendida. Nesse código, cada letra do\nalfabeto era substituída pela letra três posições à frente, ou seja, o “A” era substituído pelo “D”, o “B” pelo “E”, o “C”\npelo “F”, e assim sucessivamente."
+        },
+        {
+          "tipo": "figura",
+          "imagem": "data/enem/2024/img/blocos/regular_D2_CD7_Q169_ed1.png",
+          "motivo": "figura"
+        },
+        {
+          "tipo": "texto",
+          "texto": "Disponível em: www.codifica.ibict.br. Acesso em: 15 out. 2019.\n\nQualquer código que tenha um padrão de substituição de letras como o descrito é considerado uma Cifra de César\nou um Código de César. Note que, para decifrar uma Cifra de César, basta descobrir por qual letra o “A” foi substituído,\npois isso define todas as demais substituições a serem feitas.\n\nUma mensagem, em um alfabeto de 26 letras, foi codificada usando uma Cifra de César. Considere a probabilidade\nde se descobrir, aleatoriamente, o padrão utilizado nessa codificação, e que uma tentativa frustrada deverá ser eliminada\nnas tentativas seguintes.\nA probabilidade de se descobrir o padrão dessa Cifra de César apenas na terceira tentativa é dada por"
+        }
+      ]
+    },
+    "atualizado": "2026-12-18",
+    "nota": "Revisão das publicadas: diagrama da cifra (largura da página) estava partido em 4 pedaços pela linha entre colunas; recortado de novo inteiro."
+  },
+  "2025-reaplicacao-D2-CD7-Q126": {
+    "campos": {
+      "blocos": [
+        {
+          "tipo": "texto",
+          "texto": "o lado sombrio da luz\n\nA poluição luminosa causa malefícios para diversos seres vivos, como os vaga-lumes, insetos que emitem a própria luz como\nsinal para corte, afugentar predadores e até para predar outros insetos. Em situação hipotética, num campo de futebol, ao redor\nde um holofote, foram alocadas cinco populações de diferentes espécies de vaga-lumes, posicionadas de forma equidistante a\n20 m da fonte luminosa. Verificou-se que cada espécie era afetada de forma distinta pela intensidade luminosa, e a sua dinâmica\npopulacional foi verificada pelo período de um ano, sendo a população inicial de todas as espécies de 2 000 indivíduos, conforme\napresentado na tabela."
+        },
+        {
+          "tipo": "figura",
+          "imagem": "data/enem/2025/img/blocos/reaplicacao_D2_CD7_Q126_ed1.png",
+          "motivo": "figura"
+        },
+        {
+          "tipo": "texto",
+          "texto": "Disponível em: http://cienciahoje.org.br. Acesso em: 3 dez. 2018 (adaptado)\nQual espécie de vaga-lume foi mais afetada pela poluição luminosa?"
+        }
+      ]
+    },
+    "atualizado": "2026-12-18",
+    "nota": "Revisão das publicadas: tabela (largura da página) estava partida em duas metades pela linha entre colunas; recortado de novo inteiro."
+  },
+  "2025-reaplicacao-D2-CD7-Q164": {
+    "campos": {
+      "blocos": [
+        {
+          "tipo": "texto",
+          "texto": "Uma pessoa irá de carro retirar uma mercadoria em uma loja. Pesquisou no aplicativo do seu celular as opções de loja onde\npoderá retirar essa mercadoria e obteve como resposta o mapa da região onde ele se encontra e as cinco possibilidades de lojas."
+        },
+        {
+          "tipo": "figura",
+          "imagem": "data/enem/2025/img/blocos/reaplicacao_D2_CD7_Q164_f1.png",
+          "motivo": "figura"
+        },
+        {
+          "tipo": "texto",
+          "texto": "Ao escolher uma das cinco lojas, o aplicativo identificou sua localização e apresentou a seguinte descrição de trajeto:\n\n1º) siga em frente até a rotatória, nela pegue a segunda saída;\n2º) siga em frente até a rotatória, nela pegue a segunda saída;\n3º) siga em frente até a rotatória, nela pegue a segunda saída e chegue ao seu destino final.\n\nAs rotatórias são percorridas no sentido anti-horário e, no trajeto descrito pelo aplicativo, a distância entre a segunda e\na terceira rotatórias é o dobro da distância entre a primeira e a segunda. As distâncias entre as rotatórias estão apresentadas\nno quadro."
+        },
+        {
+          "tipo": "figura",
+          "imagem": "data/enem/2025/img/blocos/reaplicacao_D2_CD7_Q164_ed1.png",
+          "motivo": "figura"
+        },
+        {
+          "tipo": "texto",
+          "texto": "Seguindo as instruções recebidas do aplicativo, ela irá retirar a mercadoria na loja"
+        }
+      ]
+    },
+    "atualizado": "2026-12-18",
+    "nota": "Revisão das publicadas: quadro (largura da página) estava partido em duas colunas separadas; recortado de novo inteiro."
   }
 }

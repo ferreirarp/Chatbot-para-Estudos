@@ -82,3 +82,21 @@ def recortar_entre(qid, nome, acima, abaixo, regex=False, incluir_abaixo=False, 
                 limpar_bordas(novo)
                 return novo
     raise SystemExit(f"não achei: {acima!r} / {abaixo!r}")
+
+
+def recortar_largo(qid, nome, acima, abaixo, regex=False):
+    """Como recortar_entre, mas na largura da página (figura ou tabela que passa por cima das duas colunas)."""
+    caminho, ano = _pdf(qid)
+    novo = f"data/enem/{ano}/img/blocos/{nome}.png"
+    with pdfplumber.open(caminho) as p:
+        for pg in p.pages:
+            for a in pg.search(acima, regex=regex):
+                bs = [r for r in pg.search(abaixo, regex=regex) if r["top"] > a["bottom"]]
+                if not bs:
+                    continue
+                ws = [w for w in pg.extract_words() if (w["x1"] - w["x0"]) < pg.width * 0.45]
+                x0, x1 = _limites(ws)
+                pg.crop((x0 - 2, a["bottom"] + 2, x1 + 2, bs[0]["top"] - 3)).to_image(resolution=200).original.convert("RGB").save(novo, optimize=True)
+                limpar_bordas(novo)
+                return novo
+    raise SystemExit(f"não achei: {acima!r} / {abaixo!r}")

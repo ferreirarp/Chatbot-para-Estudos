@@ -49,8 +49,10 @@ contam como "presentes" na falta (a continuação de coluna cai no trecho da que
   2022 reg D1 Q078; 2021 reg D1 Q014; 2026 reg D2 Q173; 2021 reap D2 Q110, Q124, Q166, Q169.
   Fica (cosmético): 2024 reg D2 Q132 e Q131 (linha-fórmula como figura com meia linha seguinte na borda de baixo);
   2021 reg D2 Q146 (lasca da linha anterior no topo).
-- [ ] checar.py "figuras seguidas" (43 questões, 11 folhas): folhas 1-7 vistas, 8-11 por olhar. **Corrigido:** 2023 reap D2
-  Q157 (desenho V partido; rótulos "O"/"V" no texto).
+- [ ] checar.py "figuras seguidas" (43 questões, 11 folhas): folhas 1-9 vistas, 10-11 por olhar. **Corrigidos:** 2023 reap D2
+  Q157 (desenho V partido; rótulos "O"/"V" no texto); 2023 reg D2 Q176 (sequência de pentágonos em 4 pedaços fora de
+  ordem); figura/tabela da largura da página partida pela linha entre colunas: 2024 reg D2 Q169, 2025 reap D2 Q126 e
+  Q164 (`recortar_largo()`).
 - [x] Rótulos vazados (texto curto logo antes/depois de figura, busca no banco): só 2023 reap D2 Q157, 2023 reg D1 Q076 (já
   corrigidas) e **2019 reg D2 Q126** ("10 Ω" duplicado no texto depois de uma edição antiga; tirado).
 - [ ] checar.py "rótulo?" (166): coberto pela busca acima; falta só amostra visual.
