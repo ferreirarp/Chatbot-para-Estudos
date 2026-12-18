@@ -13,11 +13,7 @@
 regular** (listas de suspeitas em `docs/status/download.md`, entradas de 16-18/12). Depois:
 propostas de redação novas que a sessão de redação pedir aqui. Ordem dos anos antigos (1998-2008) vem depois.
 
-**Como regenerar o banco sem incluir provas não corrigidas** (o `gerar_banco.py` pega todo arquivo de `data/enem/`):
-copiar `data` e `scripts` (sem `img`) para o rascunho com `tar --exclude='*/img' --exclude='data/enem/2009'
---exclude='data/enem/2010' --exclude='data/enem/2011/reaplicacao_*'`, rodar
-`python3 scripts/gerar_banco.py` na cópia, comparar com o banco atual (só as questões editadas podem mudar) e copiar
-de volta só `data/banco_questoes.js`. Tirar da lista de exclusão cada prova à medida que for corrigida.
+**Como regenerar o banco:** desde 18/12 o `gerar_banco.py` só inclui as provas de `data/enem/provas_liberadas.txt`. Ao terminar a correção de uma prova, acrescentar `<ano>/<arquivo sem .json>` nessa lista e rodar `python3 scripts/gerar_banco.py` na raiz (a cópia no rascunho não é mais necessária). Conferir que nos outros anos só mudou `dificuldade`.
 
 **Ferramentas da correção** (em `docs/status/listas/`; rodar da raiz do projeto):
 - `comparar_pdf.py <ano_ini> <ano_fim>`: texto do banco × PDF (precisa dos PDFs em `.cache/enem/<ano>/`).
@@ -160,3 +156,11 @@ tela de redação avisar que o tema de 2008 é resumo nosso.
     da tabela).
   - Deixadas como figura (decisão minha, igual a 2012): D2 Q176, linhas com numerais egípcios (não há como escrever em texto).
   - Defeitos de back registrados em `docs/status/problemas-front-back.md` (3 itens de 18/12 sobre a 2014 3ª).
+- 18/12/2026 · pedido da back: o `gerar_banco.py` agora só inclui as provas de `data/enem/provas_liberadas.txt`. Ao liberar uma prova (ex.: 2009, 2010), acrescente a linha `<ano>/<arquivo sem .json>` nessa lista. A cópia sem as pastas (instrução no topo deste arquivo) não é mais necessária.
+
+## Pedido da redação (18/12/2026): revisar a proposta de redação de 2006 (regular)
+- `data/redacao/propostas/2006_regular.json` contra a imagem `data/redacao/img/2006_regular_p1.png` e o recorte
+  `2006_regular_texto2.png`. Tema "O poder de transformação da leitura" (no PDF vem em letras duplicadas).
+- A prova não numera os textos: numerados 1 a 4 na ordem da página. A foto do livro tem fonte própria
+  ("Internet: <paineis.org>.") e virou o texto 2, com `descricao` escrita por nós; Scliar é o texto 3.
+- Correções: em `scripts/redacao/ajustes.py` (entrada `_manual`), como no pedido anterior.

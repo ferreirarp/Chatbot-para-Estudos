@@ -155,10 +155,10 @@ F = {
         fontes(152)),
     "153": mc(
         "Uma nutricionista quer representar **60% de carboidratos, 10% de proteínas e 30% de gorduras** num polígono dividido em regiões de áreas proporcionais. Ela desenhou um triângulo equilátero (cortado em faixas de mesma altura), um losango (cortado pela diagonal), um pentágono regular, um hexágono regular e um octógono regular (os três últimos com segmentos ligando o centro aos vértices e a pontos médios dos lados).\n\nA pergunta: qual polígono representa corretamente as porcentagens?",
-        "No **pentágono regular**, os segmentos do centro aos vértices formam 5 triângulos iguais de **20%** cada:\n- carboidratos: 3 triângulos = 60%;\n- proteínas: meio triângulo = 10%;\n- gorduras: um triângulo e meio = 30%.\n\nResposta **C**.\n\nNos outros: no triângulo, faixas de mesma altura têm áreas 1/9, 3/9 e 5/9 (≈ 11%, 33%, 56%); no losango e no hexágono, os carboidratos ficam com 50%; no octógono, com 75%.",
+        "No **pentágono regular**, os segmentos do centro aos vértices formam 5 triângulos iguais de **20%** cada:\n- carboidratos: 3 triângulos = 60%;\n- proteínas: meio triângulo = 10%;\n- gorduras: um triângulo e meio = 30%.\n\nResposta **C**.\n\nNos outros: no triângulo, faixas de mesma altura têm áreas 1/9, 3/9 e 5/9 (≈ 11%, 33%, 56%); no losango, os carboidratos ficam com 50%; no hexágono, com cerca de 58% (3 triângulos e meio de 6); no octógono, com 75%.",
         {"A": "Faixas de mesma altura num triângulo **não** têm a mesma área: dão cerca de 11%, 33% e 56%.",
          "B": "No losango, os carboidratos ocupam metade (50%), não 60%.",
-         "D": "No hexágono, os carboidratos ocupam 3 dos 6 triângulos: 50%.",
+         "D": "No hexágono, os carboidratos ocupam 3 triângulos e meio dos 6 (cerca de 58%), as gorduras 2 (cerca de 33%) e as proteínas meio triângulo (cerca de 8%): nenhuma fatia bate com 60%, 30% e 10%.",
          "E": "No octógono, os carboidratos ocupam 6 dos 8 triângulos: 75%."},
         "Divida cada polígono em triângulos iguais a partir do centro. Quantos por cento vale cada um? Em qual deles 60, 10 e 30 aparecem certinho?\n\nNum polígono regular, ligar o centro aos vértices gera triângulos de mesma área.",
         recs(153),
