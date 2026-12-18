@@ -51,6 +51,37 @@
   2. D1 Q58 e D2 Q111: parte do texto guardada como figura (legível, não pesquisável).
   3. D1 Q10: fonte sem mapa de caracteres; só com OCR.
 
+## RESUMO PARA RETOMAR (sessão back de 16-18/12/2026, antes do /clear)
+**Feito nesta sessão (detalhes nas entradas logo abaixo):**
+1. Rodapé de 2011-2015: perfis "2011" e "2015" e BASE do "2014"; aplicado (commits 2e9355b, 1fd587a).
+2. Colunas da 2010 2ª aplicação: moldura da página ignorada (`eh_moldura`), opção de perfil
+   `CORREDOR_SEM_LINHA` ("2010r"); aplicado (e3fd186).
+3. Coletânea no formato antigo (2009-2011) vira texto-base, com língua quando preciso
+   (`id_texto_base`); `checar.py` pula `*_textos_base.json` (d6c6fab).
+Em todas: comparação antes/depois com `scripts/ferramentas/comparar_extracao`, nenhuma questão pior.
+
+**Pendências da back (sugestões, em ordem):**
+1. **Divisória recusada por causa ainda não vista:** 2011 D2 p. 4, 2013 PPL D2 p. 22, 2015 PPL D1
+   p. 28 (página lida como 1 coluna). Diagnosticar como foi feito com a 2010 2ª aplicação.
+2. **Páginas sem linha divisória em 2011-2015:** 99 páginas; o corredor acha trecho de 2 colunas em
+   80 (muitas são rascunho ou figura larga). Hoje `CORREDOR_SEM_LINHA` só vale no "2010r". Avaliar
+   ligar em outros perfis, sempre com comparação (lista do levantamento: entrada de 18/12, colunas).
+3. **Texto guardado como figura sob a faixa "Questão N"** (2010 2ª aplicação D1 Q58, D2 Q111):
+   legível, mas não pesquisável. Ver por que a faixa do cabeçalho vira figura nesse caderno.
+4. 2010 2ª aplicação D1 Q10: fonte sem mapa de caracteres; só com OCR (fora do extrator).
+5. 9 questões de 2011-2015 ficaram com a imagem antiga da questão inteira (com rodapé), porque
+   alguém já tinha trocado essa imagem: não mexer sem olhar (lista em `listas/rodape_2011_2015.md`).
+6. Pedido antigo ainda aberto nesta página: nível de dificuldade só no final (plano, seção 4).
+
+**Avisos para quem continuar:**
+- `aplicar.py` não conhece o campo `texto_base` nem os arquivos `*_textos_base.json`: ao reaplicar
+  coletâneas, ligar e copiar à parte (como em 18/12).
+- O banco (`gerar_banco.py`) e os recortes **não** foram regerados depois destas mudanças; isso é do
+  fechamento da revisão. **Regra nova (18/12):** nada é publicado na página antes da revisão
+  completa da Roberta e do sim dela.
+- A sessão download usa o mesmo extrator: avisar no status dela antes de mudança grande.
+- PDFs ficam em `.cache/enem` (fora do git); baixar com `scripts/ferramentas/baixar_provas.py`.
+
 ## 18/12/2026 (back): coletânea no formato antigo (2009-2011) — PRONTO
 - "Texto para as questões 112 e 113." / "Textos para as questões 107 e 108" agora vira texto-base,
   como o "Texto para as Questões de 06 a 10" de 2025+: `_titulos_por_linhas` acha o título em
