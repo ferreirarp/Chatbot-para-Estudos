@@ -322,3 +322,20 @@ Quando estiver pronto, anote aqui; a sessão download roda de novo.
   (2021: x0=289 com meio em ~297); vale conferir no extrator.
 - `scripts/ferramentas/checar.py` para com KeyError em `*_textos_base.json` (2025, 2026): o glob `*_D*_CD*.json` pega
   esses arquivos.
+
+## 18/12/2026: resumo da sessão back de 14-16/12 (encerrada; pode dar /clear)
+- Feito e registrado acima: gabarito pelo ITENS_PROVA (`gabarito_dos_itens`), ordem das áreas de
+  2009, perfis 2009/2010a/2010b/2010r/2011r/2014t, perfil pela largura mais comum, cor do caderno
+  lida em "CADERNO n COR", alternativas de 2009 (Circled-Letters) e de 2010 regular (bolinhas),
+  moldura do cabeçalho de 2009, aplicação `terceira` (2014), ligaduras na conferência do
+  estruturador, separador de fim de questão de 2013-2014. Todas comparadas antes/depois.
+- O pedido da download sobre ligaduras na 2010 2ª aplicação (seção de 16/12) já está resolvido no
+  código (commit b41510d): os avisos somem quando a prova for reestruturada. Continuam abertos
+  ali as 6 questões com perda real de texto e D1 Q58 / D2 "Q9", Q109, Q111.
+- O rodapé de 2011-2015 foi feito pela sessão seguinte (seção de 18/12 acima).
+- Sugestões que ficaram:
+  1. Reestruturar as provas já importadas para limpar os ~935 avisos falsos de ligadura do campo
+     `revisar` (só muda avisos; comparar antes com `comparar_extracao`).
+  2. 2009 D1 Q42, Q45, Q73 (páginas 16 e 25 sem corredor entre colunas): edição pontual (correção).
+  3. Front: aceitar "terceira" na regex de imagens e mostrar `rotulo_aplicacao` (pedido em front.md).
+  4. Regra 10 virar erro quando os avisos zerarem; nível de dificuldade só no final (plano, seção 4).
