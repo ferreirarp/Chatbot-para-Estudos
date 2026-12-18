@@ -58,7 +58,7 @@
 - 18/12/2026: **2011 2ª aplicação (D1 CD3, D2 CD6) e 2014 3ª aplicação (D1 CD3, D2 CD6): extraídos e estruturados** (commit "download: 2011 2ª aplicação e 2014 3ª aplicação extraídas e estruturadas"). Números iguais ao teste da back:
   - 2011 D1 90 questões (Q85 sem 5 alt., 4 a revisar); 2011 D2 95 (Q153 Q163 Q167 Q180 sem 5 alt., 38 a revisar).
   - 2014 3ª D1 90 (2 a revisar; "(cid:" em Q53 Q56 Q62 Q73 Q80); 2014 3ª D2 95 (Q99 Q100 sem 5 alt., 8 a revisar; "(cid:" em Q95 Q126 Q174).
-- 18/12/2026: **EM ANDAMENTO — microdados de 2011 e 2014.**
+- 18/12/2026: **(CONCLUÍDO, ver entrada seguinte) microdados de 2011 e 2014.**
   - 1ª tentativa (`timeout 2400`) parou nas duas sem gravar os arquivos das provas novas. As escalas foram regravadas sem mudança. Motivo: a amostra dirigida lê o arquivo de resultados pela rede e não achou 40 candidatos dos códigos novos em 40 min.
   - Os caches parciais `amostra_codigos_*` foram apagados. Defeito anotado em `docs/status/back.md`.
   - 2ª tentativa iniciada às ~16h50 de 18/12, as duas em paralelo, `timeout 7000`; logs em `micro2_<ano>.log`, no scratchpad da sessão (temporário).
@@ -73,3 +73,11 @@
   1. Achar os PDFs no site do Inep (via WebSearch; ainda não confirmado que estão lá).
   2. Baixar com `baixar()` para `.cache/`.
   3. Pedir à back o que faltar para extrair (já registrado em `docs/status/problemas-front-back.md`, Back).
+- 18/12/2026: **2011 2ª aplicação e 2014 3ª aplicação: prontos para correção.**
+  - Microdados: 2011 2ª aplic. D1 90/90 (CH 134, CN 133), D2 95/95 (LC 135, MT 136); 2014 3ª aplic. D1 90/90 (CH 228/223, CN 227/224), D2 95/95 (LC 229/225, MT 230/226). Nenhuma divergência de gabarito. As provas antigas de 2011 e 2014 não mudaram (`git status` só mostra os 4 arquivos novos).
+  - Descartadas da nota pelo INEP: 2011 2ª D1 Q14 Q24 Q44 Q60 Q73 Q75; 2011 2ª D2 Q93-espanhol Q103 Q126 Q144 Q151 Q153 Q155 Q163 Q168. 2014 3ª: nenhuma.
+  - Escala não conferida nas provas novas: a amostra dirigida leu 5,4 milhões de linhas (2011) e 6 milhões (2014, o limite) e não achou nenhum candidato desses códigos.
+  - Suspeitas do checar.py: 2011 2ª D1 Q50 Q51 Q73 Q77 Q85; 2011 2ª D2 Q104 Q124 Q126 Q135 Q137 Q144 Q153 Q156 Q159 Q163 Q167 Q170 Q171 Q172 Q174 Q177 Q180; 2014 3ª D1 Q5 Q32 Q49 Q62 Q64 Q66 Q74; 2014 3ª D2 Q97 Q101 Q106 Q110 Q121 Q126 Q149 Q152 Q169 Q170 Q173 Q174 Q176.
+  - Além do checar: questões sem 5 alternativas (2011 2ª D1 Q85; D2 Q153 Q163 Q167 Q180; 2014 3ª D2 Q99 Q100) e "(cid:" no texto (2014 3ª D1 Q53 Q56 Q62 Q73 Q80; D2 Q95 Q126 Q174).
+  - O banco (`gerar_banco.py`) não foi regenerado nesta sessão.
+  - Próxima tarefa da área download: provas de 1998 a 2008 (entrada acima).
