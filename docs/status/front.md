@@ -1,5 +1,11 @@
 # Situação: sessão front
 
+## REGRA DA DONA (18/12/2026): nada vai para a página do banco antes da revisão completa
+Nada é publicado na página do banco (https://claude.ai/artifact/MYpQXjDMU9jRVsX3QY4oN7) antes de a
+dona fazer a revisão completa das questões e dos comentários. Só publicar depois dessa revisão,
+com o sim dela. A versão 77 (só `questoes.html`, 4 correções do front) foi publicada às
+16:33 UTC com o sim dela, e a ordem de parar chegou às 16:34 UTC, depois da publicação.
+
 ## 2026-12-14 · Teste de ponta a ponta (servidor local, /img/ bloqueado, como na publicada)
 
 Página testada: `questoes.html` do commit 95b739a, com os 224 pacotes `recortes_`/`originais_`
