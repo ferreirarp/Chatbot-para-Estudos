@@ -15,6 +15,154 @@ Também é possível ajustar campos gerais da proposta com a chave "_proposta".
 """
 
 AJUSTES: dict[str, dict[str, dict]] = {
+    # 2004: quadrinho de Caco Galhardo é imagem sem falas (só descrição); textos sem número (1-5 na ordem da página).
+    # Texto 5 (incisos da Constituição) não tem fonte separada: a referência está no próprio texto.
+    "2004_regular": {
+        "_manual": {
+        "paginas_pdf": [
+            2
+        ],
+        "tema": "Como garantir a liberdade de informação e evitar abusos nos meios de comunicação?",
+        "instrucoes": [
+            "Observações:",
+            "• Seu texto deve ser escrito na modalidade culta da língua portuguesa.",
+            "• O texto não deve ser escrito em forma de poema (versos) ou narração.",
+            "• O texto deverá ter no mínimo 15 (quinze) linhas escritas.",
+            "• A redação deverá ser apresentada a tinta e desenvolvida na folha própria.",
+            "• O rascunho poderá ser feito na última folha deste Caderno."
+        ],
+        "textos_motivadores": [
+            {
+                "numero": "1",
+                "visual": True,
+                "transcrito_da_imagem": False,
+                "texto": [],
+                "fonte": "Caco Galhardo. 2001.",
+                "descricao": "Quadrinho sem falas: três pessoas afundadas num sofá, de olhos semicerrados e sorriso satisfeito, assistem a uma \"televisão\" que é uma lata de lixo tombada, com antena e ligada na tomada, despejando lixo no chão, com moscas e cheiro ruim subindo.",
+                "regiao": {
+                    "pagina": 1,
+                    "x0": 154,
+                    "x1": 440,
+                    "top": 125,
+                    "bottom": 213
+                }
+            },
+            {
+                "numero": "2",
+                "visual": False,
+                "transcrito_da_imagem": False,
+                "texto": [
+                    "Os programas sensacionalistas do rádio e os programas policiais de final da tarde em televisão saciam curiosidades perversas e até mórbidas tirando sua matéria-prima do drama de cidadãos humildes que aparecem nas delegacias como suspeitos de pequenos crimes. Ali, são entrevistados por intimidação. As câmeras invadem barracos e cortiços, e gravam sem pedir licença a estupefação de famílias de baixíssima renda que não sabem direito o que se passa: um parente é suspeito de estupro, ou o vizinho acaba de ser preso por tráfico, ou o primo morreu no massacre de fim de semana no bar da esquina. A polícia chega atirando; a mídia chega filmando."
+                ],
+                "fonte": "Eugênio Bucci. Sobre ética e imprensa. São Paulo: Companhia das Letras, 2000."
+            },
+            {
+                "numero": "3",
+                "visual": False,
+                "transcrito_da_imagem": False,
+                "texto": [
+                    "Quem fiscaliza [a imprensa]? Trata-se de tema complexo porque remete para a questão da responsabilidade não só das empresas de comunicação como também dos jornalistas. Alguns países, como a Suécia e a Grã-Bretanha, vêm há anos tentando resolver o problema da responsabilidade do jornalismo por meio de mecanismos que incentivam a auto-regulação da mídia."
+                ],
+                "fonte": "http://www.eticanatv.org.br Acesso em 30/05/2004."
+            },
+            {
+                "numero": "4",
+                "visual": False,
+                "transcrito_da_imagem": False,
+                "texto": [
+                    "No Brasil, entre outras organizações, existe o Observatório da Imprensa – entidade civil, não-governamental e não-partidária –, que pretende acompanhar o desempenho da mídia brasileira. Em sua página eletrônica, lê-se:",
+                    "Os meios de comunicação de massa são majoritariamente produzidos por empresas privadas cujas decisões atendem legitimamente aos desígnios de seus acionistas ou representantes. Mas o produto jornalístico é, inquestionavelmente, um serviço público, com garantias e privilégios específicos previstos na Constituição Federal, o que pressupõe contrapartidas em deveres e responsabilidades sociais."
+                ],
+                "fonte": "http://www.observatorio.ultimosegundo.ig.com.br (adaptado) Acesso em 30/05/04."
+            },
+            {
+                "numero": "5",
+                "visual": False,
+                "transcrito_da_imagem": False,
+                "texto": [
+                    "Incisos do Artigo 5º da Constituição Federal de 1988:",
+                    "IX – é livre a expressão da atividade intelectual, artística, científica e de comunicação, independentemente de censura ou licença;",
+                    "X – são invioláveis a intimidade, a vida privada, a honra e a imagem das pessoas, assegurado o direito a indenização pelo dano material ou moral decorrente de sua violação."
+                ],
+                "fonte": ""
+            }
+        ],
+        "proposta": "Com base nas idéias presentes nos textos acima, redija uma dissertação em prosa sobre o seguinte tema: Como garantir a liberdade de informação e evitar abusos nos meios de comunicação? Ao desenvolver o tema proposto, procure utilizar os conhecimentos adquiridos e as reflexões feitas ao longo de sua formação. Selecione, organize e relacione argumentos, fatos e opiniões para defender seu ponto de vista e suas propostas."
+    },
+    },
+    # 2005: infográfico do IBGE é imagem (transcrito); dois textos em colunas; textos sem número (1-4 na ordem
+    # da página). Grafia original mantida ("idéias", "delinqüentes", "5.438 milhões").
+    "2005_regular": {
+        "_manual": {
+        "paginas_pdf": [
+            2
+        ],
+        "tema": "O trabalho infantil na realidade brasileira",
+        "instrucoes": [
+            "Observações:",
+            "• Seu texto deve ser escrito na modalidade padrão da língua portuguesa.",
+            "• O texto não deve ser escrito em forma de poema (versos) ou narração.",
+            "• O texto deve ter, no mínimo, 15 (quinze) linhas escritas.",
+            "• A redação deve ser desenvolvida na folha própria e apresentada a tinta.",
+            "• O rascunho pode ser feito na última folha deste Caderno."
+        ],
+        "textos_motivadores": [
+            {
+                "numero": "1",
+                "visual": True,
+                "transcrito_da_imagem": True,
+                "texto": [
+                    "TRABALHO INFANTIL NO BRASIL",
+                    "Onde estão as crianças trabalhadoras",
+                    "Há 5.438 milhões de crianças e adolescentes entre 5 e 17 anos que trabalham no país",
+                    "NORTE: 5,25% (285 mil)",
+                    "NORDESTE: 42,2% (2,296 milhões)",
+                    "CENTRO-OESTE: 7,02% (382 mil)",
+                    "SUDESTE: 27,82% (1,513 milhão)",
+                    "SUL: 17,25% (938 mil)",
+                    "IBGE"
+                ],
+                "fonte": "O Globo. Megazine, 11/05/2004.",
+                "descricao": "Mapa do Brasil dividido nas cinco regiões, cada uma com seu percentual e com desenhos de crianças: quanto mais crianças trabalhando na região, mais bonecos (o Nordeste tem o maior grupo; o Norte, um só).",
+                "regiao": {
+                    "pagina": 1,
+                    "x0": 156,
+                    "x1": 452,
+                    "top": 88,
+                    "bottom": 313
+                }
+            },
+            {
+                "numero": "2",
+                "visual": False,
+                "transcrito_da_imagem": False,
+                "texto": [
+                    "“A crueldade do trabalho infantil é um pecado social grave em nosso País. A dignidade de milhões de crianças brasileiras está sendo roubada diante do desrespeito aos direitos humanos fundamentais que não lhes são reconhecidos: por culpa do poder público, quando não atua de forma prioritária e efetiva, e por culpa da família e da sociedade, quando se omitem diante do problema ou quando simplesmente o ignoram em decorrência da postura individualista que caracteriza os regimes sociais e políticos do capitalismo contemporâneo, sem pátria e sem conteúdo ético.”"
+                ],
+                "fonte": "Xisto T. de Medeiros Neto. A crueldade do trabalho infantil. Diário de Natal. 21/10/2000."
+            },
+            {
+                "numero": "3",
+                "visual": False,
+                "transcrito_da_imagem": False,
+                "texto": [
+                    "“Submetidas aos constrangimentos da miséria e da falta de alternativas de integração social, as famílias optam por preservar a integridade moral dos filhos, incutindo-lhes valores, tais como a dignidade, a honestidade e a honra do trabalhador. Há um investimento no caráter moralizador e disciplinador do trabalho, como tentativa de evitar que os filhos se incorporem aos grupos de jovens marginais e delinqüentes, ameaça que parece estar cada vez mais próxima das portas das casas.”"
+                ],
+                "fonte": "Joel B. Marin. O trabalho infantil na agricultura moderna. www.proec.ufg.br."
+            },
+            {
+                "numero": "4",
+                "visual": False,
+                "transcrito_da_imagem": False,
+                "texto": [
+                    "“Art. 4º. – É dever da família, da comunidade, da sociedade em geral e do Poder Público assegurar, com absoluta prioridade, a efetivação dos direitos referentes à vida, à saúde, à alimentação, à educação, ao esporte, ao lazer, à profissionalização, à cultura, à dignidade, ao respeito, à liberdade e à convivência familiar e comunitária.”"
+                ],
+                "fonte": "Estatuto da Criança e do Adolescente. Lei nº 8.069, de 13 de julho de 1990."
+            }
+        ],
+        "proposta": "Com base nas idéias presentes nos textos acima, redija uma dissertação sobre o tema: O trabalho infantil na realidade brasileira. Ao desenvolver o tema proposto, procure utilizar os conhecimentos adquiridos e as reflexões feitas ao longo de sua formação. Selecione, organize e relacione argumentos, fatos e opiniões para defender seu ponto de vista e suas propostas, sem ferir os direitos humanos."
+    },
+    },
     # 2006: tema em letras duplicadas no PDF ("OO PPOODDEERR..."); textos sem número (1-4 na ordem da página);
     # a foto do livro tem fonte própria e virou o texto 2. Texto das linhas do PDF, conferido na imagem.
     "2006_regular": {
@@ -1083,7 +1231,7 @@ AJUSTES: dict[str, dict[str, dict]] = {
 
 # Propostas já comparadas, texto a texto, com a imagem da página.
 CONFERIDOS: set[str] = {
-    "2006_regular", "2007_regular", "2008_regular", "2009_regular",
+    "2004_regular", "2005_regular", "2006_regular", "2007_regular", "2008_regular", "2009_regular",
     "2010_regular", "2010_reaplicacao", "2011_regular", "2011_reaplicacao",
     "2012_regular", "2012_reaplicacao", "2013_regular", "2013_reaplicacao",
     "2014_regular", "2014_reaplicacao", "2015_regular", "2015_reaplicacao",

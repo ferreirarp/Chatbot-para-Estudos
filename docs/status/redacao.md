@@ -67,12 +67,16 @@ formato em `docs/redacao.md`. A sessão front pode implementar (o status do fron
 - 18/12/2026: **2007 pronta** ("O desafio de se conviver com a diferença"; `_manual`; letras de música com versos
   separados por " / ").
 - 18/12/2026: **2006 pronta** ("O poder de transformação da leitura"; `_manual`, texto das linhas do PDF conferido na
-  imagem; 4 textos, a foto do livro é o texto 2 com fonte própria). Revisão pedida à correção. Próximo: 2005.
+  imagem; 4 textos, a foto do livro é o texto 2 com fonte própria). Revisão pedida à correção.
+- 18/12/2026: **2005 pronta** ("O trabalho infantil na realidade brasileira"; `_manual`; infográfico do IBGE
+  transcrito; textos conferidos por script contra o PDF). Revisão pedida à correção.
+- 18/12/2026: **2004 pronta** ("Como garantir a liberdade de informação e evitar abusos nos meios de comunicação?";
+  `_manual`; quadrinho só com descrição; textos conferidos por script). Revisão pedida à correção. Próximo: 2003.
 
 ### Resumo para a próxima sessão (antes de compactar, 18/12/2026)
-- Feito: propostas de 2006 a 2026 (38; 2006 depois deste resumo). Revisão pedida à correção (2015 a 2007); comentários são da sessão de
+- Feito: propostas de 2006 a 2026 (40; 2006, 2005 e 2004 depois deste resumo). Revisão pedida à correção (2015 a 2007); comentários são da sessão de
   fichas (pedido em `fichas.md`). Nada publicado.
-- **Falta: 2005 a 1998** (só a prova amarela). PDFs já registrados em `scripts/redacao/fontes.py` e baixados por
+- **Falta: 2003 a 1998** (só a prova amarela). PDFs já registrados em `scripts/redacao/fontes.py` e baixados por
   `python3 scripts/redacao/fontes.py`; página em `rascunho.PAGINAS_FIXAS` (2000-2006: pág. 2 do PDF; 1998-1999:
   pág. 1, no topo, dividindo a página com as questões).
 - Método que funcionou em 2007-2009: `python3 scripts/redacao/rascunho.py <id>` (imagem + `.cache/redacao/<id>.txt`),

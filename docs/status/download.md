@@ -95,3 +95,10 @@
   - Páginas: 1998 21, 1999 19, 2000 13, 2001 12, 2002 23, 2003 23, 2004 22, 2005 23, 2006 20, 2007 20, 2008 20. A redação está no mesmo caderno (proposta nas primeiras páginas ou no fim).
   - **O gabarito NÃO está nos PDFs** (a palavra só aparece nas instruções da capa). Próximo passo: ver se os microdados de 1998-2008 do Inep trazem o gabarito (como o ITENS_PROVA fez em 2009-2011); se não, procurar gabarito oficial em outra página do Inep.
   - Formato antigo: 63 questões num dia só (contagem por ano a conferir na extração) e matriz de 5 competências / 21 habilidades (já anotado em `problemas-front-back.md`, Back).
+- 18/12/2026: **1998-2008: gabarito encontrado e conferido.**
+  - Cada pacote de microdados (`microdados_enem_<ano>.zip`, mesmo link de `URL_MICRODADOS`) traz a pasta "PROVAS E GABARITOS" com a prova amarela e o **gabarito amarelo em PDF**. Lidos sem baixar o pacote (`ArquivoRemoto`); gabaritos e dicionários gravados em `.cache/enem/<ano>/microdados/` (fora do git).
+  - Conferência: os microdados trazem `TX_GABARITO_OBJETIVA` por candidato e `CO_PROVA` (cor: "A" = amarela até 2004; "1" = Prova 1 amarela de 2005 em diante). 1998-2007: PDF e microdados batem 63/63 em todos os anos. 2008: o PDF do gabarito é imagem; lido na imagem, bate 63/63 com o código "1".
+  - Resultado no repositório: `docs/status/listas/gabaritos_1998_2008.json` (63 respostas por ano, nenhuma anulada).
+  - Cuidados: o pacote de 2004 tem o gabarito com nome errado (`ENEM_2005_GAB1_AMARELA.pdf`), mas o conteúdo é de 2004. Formatos diferentes por ano (2006 em linhas horizontais; 2008 imagem): por isso a lista em JSON, para a back não precisar ler esses PDFs.
+  - Os pacotes também têm o "Relatório pedagógico" de cada ano (útil para a habilidade de cada questão na matriz antiga de 21 habilidades); não baixado.
+  - A área download não tem mais nada de 1998-2008 a buscar: provas, redações (no mesmo caderno) e gabaritos localizados. Próximo passo é da back: perfil de página A4 e extrator para 63 questões num dia (já pedido em `problemas-front-back.md`, Back).
