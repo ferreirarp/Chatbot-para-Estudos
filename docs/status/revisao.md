@@ -148,3 +148,23 @@
   `docs/status/revisao_auditoria/amostra.md`: 126 fichas, todas ok. **Revisão da habilidade nas
   fichas publicadas concluída** (etapa 1: 5 corrigidas; etapa 2: 0). Próximo: comentários das
   redações publicadas (`data/redacao/comentarios/`).
+- 18/12/2026, **antes do /clear (resumo para a próxima sessão revisão):**
+  - Feito hoje: revisão da habilidade nas 4 270 fichas publicadas (opção A da dona). Etapa 1
+    (script em todas): 5 corrigidas. Etapa 2 (amostra lida de 126): 0 corrigidas. Nada publicado.
+    As 4 provas mudadas (2020 rea D1, 2021 rea D1, 2021 rea D2, 2025 reg D2: `.json` e `.js`)
+    esperam a revisão completa e o sim da dona para ir à página.
+  - **Próximo passo:** revisar os comentários das redações já publicadas
+    (`data/redacao/comentarios/`, regras em `docs/redacao.md`); a dona ainda não deu o "pode
+    começar" (pergunta feita no chat, sem resposta). Depois: fichas e redações não publicadas
+    (2011-2015), quando a área fichas/redação as entregar.
+  - Ferramentas desta área: `scripts/fichas_enem/auditar_habilidade.py` (auditoria só de
+    leitura; relatório em `docs/status/revisao_auditoria/habilidade.md`, hoje com 21 falsos
+    alarmes já conferidos) e `scripts/fichas_enem/amostra_habilidade.py` (`listar` /
+    `mostrar <ano>`; sorteio fixo). Correções sempre por `regra10/<prova>.json` ("trocar") +
+    `regra10.py aplicar` + `scripts/comentarios.py` (deve dar 0 erro).
+  - Para rodar nas fichas de 2011-2015: `auditar_habilidade.py 2015_regular_D1_CD1 ...`
+    (com nomes de prova ele não filtra por ano) e ajustar `amostra_habilidade.py`, que hoje
+    sorteia só provas de 2016 em diante.
+  - Sugestão (não feita): o teste "ligacao" do auditor ignora números e fórmulas, por isso
+    deu 20 falsos alarmes em MT/física; contar também números do enunciado reduziria isso.
+  - Problemas de back achados ficam em `docs/status/problemas-front-back.md` (3 itens da revisão).
