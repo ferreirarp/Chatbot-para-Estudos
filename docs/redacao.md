@@ -7,7 +7,7 @@ Este documento diz **o que a página mostra** e **onde está cada dado**.
 
 ## 1. O que existe
 
-- 35 propostas de redação, 2009 a 2026 (em 2009, só a regular): regular e reaplicação de cada ano, mais "Belém" em 2025.
+- 36 propostas de redação, 2008 a 2026 (de 2009 para trás, só a regular): regular e reaplicação de cada ano, mais "Belém" em 2025.
   Tema, instruções, textos motivadores e fontes vêm do PDF oficial do INEP, conferidos à mão
   contra a imagem da página (`conferido: true`).
 - As 5 competências oficiais, a regra da nota e a definição de tangenciamento, copiadas da
@@ -27,7 +27,7 @@ Este documento diz **o que a página mostra** e **onde está cada dado**.
 **Imagens.** Cada caminho `data/redacao/img/<nome>.png` existe como arquivo no repositório.
 Na página publicada (que não serve as PNGs soltas), use o pacote da proposta:
 `data/redacao/pacotes/<id>.json` = `{ "<nome>.png": "data:image/png;base64,..." }`.
-São 35 pacotes (um por proposta, ~20 MB no total). Eles **não vão para o git**: rode
+São 36 pacotes (um por proposta, ~20 MB no total). Eles **não vão para o git**: rode
 `empacotar.py` antes de publicar. Mesma lógica de `pacoteDe()` da página: tente o arquivo; se der
 erro, busque o pacote pelo `id` da proposta e troque o `src` pelo data URL.
 
@@ -41,7 +41,7 @@ erro, busque o pacote pelo `id` da proposta e troque o `src` pelo data URL.
     nota: "texto",            // como se soma a nota (0 a 200 por competência, total 1000)
     tangenciamento: "texto"   // definição oficial
   },
-  propostas: [ ...35, do ano mais recente para o mais antigo... ],
+  propostas: [ ...36, do ano mais recente para o mais antigo... ],
   comentarios: { "<id>": { ... } }   // só os temas que já têm comentário
 }
 ```
@@ -51,7 +51,7 @@ erro, busque o pacote pelo `id` da proposta e troque o `src` pelo data URL.
 | Campo | Tipo | O que é |
 |---|---|---|
 | `id` | texto | `"2026_regular"`, `"2025_belem"`, `"2019_reaplicacao"` |
-| `ano` | número | 2009 a 2026 |
+| `ano` | número | 2008 a 2026 |
 | `aplicacao` | texto | `regular`, `reaplicacao` ou `belem` |
 | `tema` | texto | o tema, sem aspas (de 2010 a 2012 a prova usa maiúsculas no tema; aqui fica em letra normal) |
 | `proposta` | texto | o parágrafo "A partir da leitura dos textos motivadores..." |

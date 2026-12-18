@@ -1,10 +1,11 @@
-## Pedido da redação (18/12/2026): revisar as propostas de redação de 2015 a 2009
+## Pedido da redação (18/12/2026): revisar as propostas de redação de 2015 a 2008
 - `data/redacao/propostas/` de 2015 a 2010 (regular e reaplicação) e 2009 (só regular; de 2013 para trás os textos não têm
   número na prova e foram numerados 1, 2, 3... por nós; os temas de 2012 a 2010 vêm em maiúsculas na
   prova e foram gravados em letra normal no campo `tema`; em 2011 regular o tema e o parágrafo da
   proposta foram digitados à mão, porque o PDF tem o tema em versalete; em 2010 os parágrafos não têm
   recuo e foram divididos à mão; **2009 regular foi toda digitada a partir da imagem**, porque a
-  página é escaneada, sem texto no PDF: confira palavra por palavra), contra as imagens `data/redacao/img/<id>_p1.png` (tema, instruções, textos, fontes) e os recortes `2015_*_texto*.png`
+  página é escaneada, sem texto no PDF: confira palavra por palavra; **2008**: o texto motivador é imagem e foi
+  digitado; a prova não tem tema escrito, e o campo `tema` resume o pedido — confira se a redação está boa), contra as imagens `data/redacao/img/<id>_p1.png` (tema, instruções, textos, fontes) e os recortes `2015_*_texto*.png`
   (transcrições e descrições dos textos visuais).
 - Correções: em `scripts/redacao/ajustes.py` (nunca direto no JSON) e depois
   `python3 scripts/redacao/extrair.py --gravar <id>` seguido de `python3 scripts/redacao/recortar.py <id>`

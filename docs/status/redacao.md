@@ -59,3 +59,8 @@ formato em `docs/redacao.md`. A sessão front pode implementar (o status do fron
   `ajustes.py`; página fixa em `rascunho.PAGINAS_FIXAS`). Revisão pedida à correção, com destaque.
   **Propostas concluídas: 2009 a 2026 (35)**, as mesmas provas do banco de questões, exceto as fora do banco
   (2014 3ª aplicação, 2016 2ª aplicação). Nada mais a baixar até entrar prova nova no banco.
+- 18/12/2026: **nova ordem: seguir de 2008 até 1998** (só propostas; questões desses anos ainda não estão no banco).
+  Os 11 PDFs (prova amarela, caderno único) baixam de `download.inep.gov.br/educacao_basica/enem/provas/<ano>/<ano>_amarela.pdf`;
+  o padrão apareceu em busca para 1998, 2000 e 2008, e os outros foram aceitos só depois de baixar do INEP com a capa certa.
+  Registrados em `fontes.py`; páginas em `rascunho.PAGINAS_FIXAS` (1998-1999: pág. 1; 2000-2008: pág. 2).
+  **2008 pronta** (`_manual`: desenho e texto motivador são imagem; a prova não tem tema escrito). Próximo: 2007.
