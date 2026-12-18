@@ -1,6 +1,8 @@
 # Redação do ENEM: dados e especificação para a página
 
-Dona dos dados: sessão 5 (redação). Dona da página: sessão 6 (front).
+Dona das propostas: sessão 5 (redação), que baixa e confere. Dona dos comentários: sessão 3 (fichas),
+desde 18/12/2026; comenta cada ano depois que a sessão de correção revisa as propostas. Dona da página:
+sessão 6 (front).
 Este documento diz **o que a página mostra** e **onde está cada dado**.
 
 ## 1. O que existe
@@ -10,8 +12,9 @@ Este documento diz **o que a página mostra** e **onde está cada dado**.
   contra a imagem da página (`conferido: true`).
 - As 5 competências oficiais, a regra da nota e a definição de tangenciamento, copiadas da
   cartilha do participante do INEP de 2025 (fonte e link dentro do arquivo).
-- Comentários por tema (para o estudante e para o professor): **em produção**, de 2026 para trás.
-  Um tema sem comentário simplesmente não tem a seção.
+- Comentários por tema (para o estudante e para o professor): 24 prontos (2026 a 2015), todos com
+  `revisado: false`. Os de 2014 para trás são escritos pela sessão de fichas, depois da revisão das
+  propostas. Um tema sem comentário simplesmente não tem a seção.
 
 ## 2. Como a página carrega
 

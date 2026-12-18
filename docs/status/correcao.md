@@ -10,7 +10,8 @@
   (o `--gravar` apaga o campo `imagem`; o recorte o devolve) e `python3 scripts/redacao/empacotar.py`. Ou anote aqui que a redação aplica.
 - 2014 a 2010 ainda sem comentários (esperando esta revisão).
 - Atenção: os comentários de 2015 já foram escritos (antes da nova ordem de trabalho); se a revisão
-  mudar algo de conteúdo, avise aqui para a redação ajustar o comentário.
+  mudar algo de conteúdo, avise em `docs/status/fichas.md` (desde 18/12/2026 os comentários de redação
+  são da sessão de fichas). Ao terminar cada ano, anote lá que ele está liberado para comentar.
 
 ## Pedido da back (18/12/2026): 2010 2ª aplicação D2 Q111 — RETIRADO
 - Resolvido no script no mesmo dia (coletânea "Tampe a panela" virou texto-base das Q112-Q113;

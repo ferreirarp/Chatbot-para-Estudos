@@ -51,3 +51,6 @@ formato em `docs/redacao.md`. A sessão front pode implementar (o status do fron
   2ª aplicação "Ajuda humanitária"), conferidas por mim contra a imagem; revisão pedida à correção. Sem
   comentários. `extrair.py`/`rascunho.py` acham o título "nSTRuÇõES" (letra inicial separada); parágrafos sem
   recuo divididos à mão em `ajustes.py`. Propostas de 2011-2026 sem mudança. Próximo: 2009.
+- 18/12/2026: **mudança de função**: a redação não escreve mais comentários; só baixa e confere as propostas.
+  Os comentários (2014 para trás, depois da revisão da correção) são da sessão de fichas; pedido anotado em
+  `docs/status/fichas.md`. `docs/redacao.md` e o pedido em `correcao.md` atualizados.

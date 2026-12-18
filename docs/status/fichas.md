@@ -1,3 +1,13 @@
+## Pedido da redação (18/12/2026): comentários de redação passam para esta sessão
+- Desde 18/12/2026 a sessão de fichas escreve os comentários das propostas de redação; a redação só baixa
+  e confere as propostas.
+- Formato e regras: `docs/redacao.md`, seção 5 (arquivo `data/redacao/comentarios/<id>.json`, com
+  `revisado: false`; repertórios com fonte e link vistos em busca). Depois de gravar, rode
+  `python3 scripts/redacao/empacotar.py` para atualizar `data/redacao/redacao.js`.
+- Prontos: 2026 a 2015 (24). **Falta comentar:** 2014, 2013, 2012, 2011 e 2010 (regular e reaplicação),
+  mas só depois que a sessão de correção revisar as propostas (pedido em `docs/status/correcao.md`).
+- 2015 foi comentado antes da revisão: se a correção mudar algo de conteúdo, ajuste o comentário.
+
 # Situação: sessão fichas
 
 - 10/12/2026: 2016 com ~122 fichas sem link de resolução (regular D1 38, regular D2 10, 3ª aplicação D1 30 e D2 44). Fazer primeiro.
