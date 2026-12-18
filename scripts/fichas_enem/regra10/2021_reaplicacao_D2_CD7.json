@@ -108,8 +108,14 @@
   "estudante": "Em cada etapa de produção, pergunte: surgiu substância nova (química) ou só se separou algo (física)?"
  },
  "115": {
-  "argumento": "A H10 pede identificar a origem de substâncias liberadas no ambiente; aqui é refazer o caminho de volta: os óxidos que formam Ca(OH)₂ e H₂CO₃ com água são CaO e CO₂, logo o material das conchas dos sambaquis é CaCO₃.",
-  "estudante": "Quando o problema dá os produtos, monte o reagente juntando as peças de trás para frente."
+  "argumento": "A H10 pede analisar perturbações ambientais, identificando fontes, transporte e destino de poluentes; aqui a ligação é fraca, porque a questão não trata de poluição, só da origem química do material das conchas. O passo decisivo é refazer o caminho de volta: os óxidos que formam Ca(OH)₂ e H₂CO₃ com água são CaO e CO₂, logo o material das conchas dos sambaquis é CaCO₃.",
+  "estudante": "Quando o problema dá os produtos, monte o reagente juntando as peças de trás para frente.",
+  "trocar": [
+   [
+    "A H10 pede identificar a origem de substâncias liberadas no ambiente; aqui é refazer o caminho de volta:",
+    "A H10 pede analisar perturbações ambientais, identificando fontes, transporte e destino de poluentes; aqui a ligação é fraca, porque a questão não trata de poluição, só da origem química do material das conchas. O passo decisivo é refazer o caminho de volta:"
+   ]
+  ]
  },
  "116": {
   "argumento": "A H26 pede identificar transformações químicas no uso de recursos minerais; aqui a transformação é a oxidação do ferro do prego, e o passo decisivo é usar a proporção 2 Fe : 1 Fe₂O₃·H₂O com 0,05 mol de ferro (metade de 5,6 g) para obter 4,45 g de ferrugem.",

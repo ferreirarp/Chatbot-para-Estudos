@@ -112,20 +112,24 @@ PERFIS = {
               "BOLINHAS": True},
     # 2ª aplicação 2010: A4 (595 x 842); código "*azul75sab2*" em 50 e "2010"
     # em 72-82, texto 87-783, rodapé em 791; linha em x = 297,4-297,9.
+    # Toda página tem uma moldura (curva 29-567 x 83-789) e algumas páginas de 2 colunas
+    # não têm a linha divisória (D2 p. 12): essas são lidas pelo corredor vazio.
     "2010r": {"largura": 595.0, "TOPO": 84.0, "BASE": 787.0, "X_ESQ": 35.0, "X_DIR": 563.0,
-              "DIVISORIA": (292.7, 302.7), "COM_LINHA_DIVISORIA": True, "ate_ano": 2010},
+              "DIVISORIA": (292.7, 302.7), "COM_LINHA_DIVISORIA": True, "ate_ano": 2010,
+              "CORREDOR_SEM_LINHA": True},
     "2024": {"largura": 636.6, "TOPO": 95.0, "BASE": 780.0, "X_ESQ": 50.0, "X_DIR": 578.0,
              "DIVISORIA": (311.5, 324.5), "COM_LINHA_DIVISORIA": False},
 }
 
 
 CORREDOR_ADAPTATIVO = False  # 2025+: o corredor entre colunas muda de página para página
+CORREDOR_SEM_LINHA = False  # página sem linha divisória (num perfil com linha) é lida pelo corredor vazio
 BOLINHAS = False  # 2010 regular: letras das alternativas desenhadas e fundo de página (ver Documento)
 
 
 def configurar_geometria(pdf, ano: int | None = None) -> str:
     """Escolhe o perfil pelo tamanho da página e ajusta as constantes."""
-    global TOPO, BASE, X_ESQ, X_DIR, DIVISORIA, COM_LINHA_DIVISORIA, CORREDOR_ADAPTATIVO, BOLINHAS
+    global TOPO, BASE, X_ESQ, X_DIR, DIVISORIA, COM_LINHA_DIVISORIA, CORREDOR_ADAPTATIVO, BOLINHAS, CORREDOR_SEM_LINHA
     CORREDOR_ADAPTATIVO = bool(ano and ano >= 2025)
     # largura mais comum entre as páginas: capa, redação ou uma página avulsa de
     # outro tamanho (2009 D2: só a 2ª página tem 566 pt) não enganam a escolha
@@ -140,6 +144,7 @@ def configurar_geometria(pdf, ano: int | None = None) -> str:
     TOPO, BASE, X_ESQ, X_DIR = perfil["TOPO"], perfil["BASE"], perfil["X_ESQ"], perfil["X_DIR"]
     DIVISORIA, COM_LINHA_DIVISORIA = perfil["DIVISORIA"], perfil["COM_LINHA_DIVISORIA"]
     BOLINHAS = perfil.get("BOLINHAS", False)
+    CORREDOR_SEM_LINHA = perfil.get("CORREDOR_SEM_LINHA", False)
     if COM_LINHA_DIVISORIA and not any(
             DIVISORIA[0] < l["x0"] < DIVISORIA[1] and abs(l["x1"] - l["x0"]) < 1 and l["bottom"] - l["top"] > 300
             for pg in pdf.pages[1:6] for l in pg.lines):
@@ -321,6 +326,15 @@ def corredor_da_pagina(pagina) -> tuple[float, float]:
     return (melhor[0] - 0.5, melhor[-1] + 0.5)
 
 
+def eh_moldura(o) -> bool:
+    """Moldura da página (2010 2ª aplicação: curva 29-567 x 83-789): passa das margens
+    da área de texto dos dois lados e ocupa quase toda a altura. Não separa nem junta
+    colunas. Figura grande de largura total (infográfico de 2024 PPL D1 Q39, estruturas
+    de 2025 Belém D2 Q105) fica dentro das margens e continua contando."""
+    return (o["x0"] < X_ESQ - 2 and o["x1"] > X_DIR + 2
+            and o["bottom"] - o["top"] >= 0.9 * (BASE - TOPO))
+
+
 def zonas_por_corredor(pagina) -> list[tuple[float, float, float, float]]:
     """Sem linha divisória: tudo o que atravessa o corredor entre as colunas
     (linha de texto ou figura de largura total) marca uma faixa de largura
@@ -336,6 +350,8 @@ def zonas_por_corredor(pagina) -> list[tuple[float, float, float, float]]:
         elif c["text"].strip() and TOPO <= c["top"] < BASE and c["x0"] < (g0 + g1) / 2 - 1 < (g0 + g1) / 2 + 1 < c["x1"]:
             bloqueios.append((c["top"] - 2, c["bottom"] + 2))
     for o in pagina.rects + pagina.curves + pagina.images + pagina.lines:
+        if eh_moldura(o):
+            continue
         # só é largura total se avançar bem nas duas colunas (imagens podem
         # ter a caixa maior que a parte visível)
         if o["x0"] < g0 - 20 and o["x1"] > g1 + 20 and o["bottom"] > TOPO and o["top"] < BASE \
@@ -392,7 +408,7 @@ def zonas_da_pagina(pagina) -> list[tuple[float, float, float, float]]:
         # vetoriais podem ter partes escondidas (recortadas) que "cruzam" a
         # linha sem aparecer (2020 D2 CD7, página 27). Aí só texto conta.
         if b - t < 0.8 * (BASE - TOPO):
-            objs += pagina.rects + pagina.curves
+            objs += [o for o in pagina.rects + pagina.curves if not eh_moldura(o)]
         # A faixa decorativa do cabeçalho "Questão N" pode encostar na ponta
         # da divisória (2020 D2 CD7, página 27): só conta o que cruza o meio.
         return any(o["x0"] < DIVISORIA[0] - 1 and o["x1"] > DIVISORIA[1] + 1
@@ -400,6 +416,13 @@ def zonas_da_pagina(pagina) -> list[tuple[float, float, float, float]]:
 
     trechos = sorted((t, b) for t, b in candidatas if not atravessa(t, b))
     if not trechos:
+        if CORREDOR_SEM_LINHA and not candidatas:
+            # Só se houver um trecho alto em 2 colunas (D2 p. 12: a página toda). Página de
+            # 1 coluna com tabela ou alternativas curtas tem o meio vazio em trechos baixos
+            # (D1 p. 17): essa continua inteira.
+            zonas = zonas_por_corredor(pagina)
+            if any(z[2] - z[0] < 0.7 * (X_DIR - X_ESQ) and z[3] - z[1] >= 0.4 * (BASE - TOPO) for z in zonas):
+                return zonas
         return [(X_ESQ, TOPO, X_DIR, BASE)]
     y0, y1 = min(t for t, _ in trechos), max(b for _, b in trechos)
     # A divisória termina alguns pontos antes da última linha de texto
@@ -484,6 +507,14 @@ def _titulos_por_linhas(pagina) -> list[dict]:
         if m:
             achados.append({"x0": ln["x0"], "top": ln["top"], "texto_base": (int(m.group(1)), int(m.group(2)))})
             continue
+        # 2009-2011: "Texto para as questões 112 e 113." / "Textos para as questões 107 e 108",
+        # em qualquer ponto da linha (a linha extraída junta as duas colunas)
+        m = re.search(r"Textos?paraas?questões(?:de)?(\d+)(?:e|a)(\d+)", sem)
+        if m:
+            letras = [c for c in ln["chars"] if c["text"].strip()]
+            c0 = letras[m.start()] if m.start() < len(letras) else ln
+            achados.append({"x0": c0["x0"], "top": c0["top"], "texto_base": (int(m.group(1)), int(m.group(2)))})
+            continue
         if re.match(r"Questõesde\d+a\d+", sem):
             topo = ln["top"]
             for ac in linhas[max(0, i - 2):i]:  # nome da área logo acima
@@ -543,7 +574,13 @@ def pedaco_vazio(pagina, caixa) -> bool:
     return not tem_texto and not tem_figura
 
 
-TEXTOS_BASE: list[dict] = []  # preenchido por segmentar (2025+)
+TEXTOS_BASE: list[dict] = []  # preenchido por segmentar (2025+ e 2009-2011)
+
+
+def id_texto_base(ano, aplicacao, dia, caderno, t) -> str:
+    """Id do texto-base; o de língua estrangeira leva a língua (há um por versão)."""
+    lingua = f"-{t['lingua']}" if t.get("lingua") else ""
+    return f"{ano}-{aplicacao}-D{dia}-CD{caderno}-T{t['texto_base'][0]:02d}{lingua}"
 
 
 def segmentar(pdf) -> list[dict]:
@@ -587,7 +624,9 @@ def segmentar(pdf) -> list[dict]:
                         a, z = h["texto_base"]
                         # o título funciona como cabeçalho (a faixa colorida dele é decoração)
                         cab = {"numero": f"T{a}-{z}", "x0": h["x0"], "top": h["top"] - 5, "bottom": h["top"] + 12}
-                        atual = {"numero": f"T{a}-{z}", "texto_base": (a, z), "pedacos": [], "cabecalhos": [(ip, cab)]}
+                        # "apos": índice da questão seguinte (dá a língua do texto, 2009-2011)
+                        atual = {"numero": f"T{a}-{z}", "texto_base": (a, z), "pedacos": [], "cabecalhos": [(ip, cab)],
+                                 "apos": len(questoes)}
                         TEXTOS_BASE.append(atual)
                     elif tipo == "titulo":
                         atual = None  # título de seção: o que vem até a próxima questão não é de ninguém
@@ -613,6 +652,15 @@ def segmentar(pdf) -> list[dict]:
     ultima_pag = max(ip for q in questoes for ip, _ in q["cabecalhos"])
     if questoes:
         questoes[-1]["pedacos"] = [(ip, r) for ip, r in questoes[-1]["pedacos"] if ip <= ultima_pag]
+    # Texto-base na parte de língua estrangeira (2010 regular D2: "Texto para as questões
+    # 92 e 93" só na versão em espanhol): tem a língua da questão que vem depois dele. Número
+    # que aparece duas vezes = questão de língua (1ª vez inglês, 2ª espanhol, como em processar).
+    numeros = [q["numero"] for q in questoes]
+    for tb in TEXTOS_BASE:
+        i = tb.get("apos", len(questoes))
+        n = numeros[i] if i < len(numeros) else None
+        tb["lingua"] = (("ingles" if numeros.index(n) == i else "espanhol")
+                        if n is not None and numeros.count(n) > 1 else None)
     return questoes
 
 
@@ -980,9 +1028,9 @@ def processar(ano: int, dia: int, caderno: int, aplicacao: str = "regular") -> P
             "alternativas": alternativas,
             "gabarito": resposta,
             "anulada": anulada,
-            "texto_base": next((f"{ano}-{aplicacao}-D{dia}-CD{caderno}-T{t['texto_base'][0]:02d}"
+            "texto_base": next((id_texto_base(ano, aplicacao, dia, caderno, t)
                                 for t in TEXTOS_BASE if t["texto_base"][0] <= n <= t["texto_base"][1]
-                                and not lingua), None),
+                                and t.get("lingua") == lingua), None),
             "elementos_visuais": visuais,
             "imagem": imagem,
             "texto_fiel": not visuais,

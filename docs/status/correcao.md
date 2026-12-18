@@ -1,3 +1,19 @@
+## Pedido da redação (18/12/2026): revisar as propostas de redação de 2015 a 2012
+- `data/redacao/propostas/` de 2015, 2014, 2013 e 2012 (regular e reaplicação; 2013 e 2012 têm textos
+  sem número na prova, numerados 1, 2, 3... por nós; o tema de 2012 vem em maiúsculas na prova e foi
+  gravado em letra normal no campo `tema`), contra as imagens `data/redacao/img/<id>_p1.png` (tema, instruções, textos, fontes) e os recortes `2015_*_texto*.png`
+  (transcrições e descrições dos textos visuais).
+- Correções: em `scripts/redacao/ajustes.py` (nunca direto no JSON) e depois
+  `python3 scripts/redacao/extrair.py --gravar <id>` seguido de `python3 scripts/redacao/recortar.py <id>`
+  (o `--gravar` apaga o campo `imagem`; o recorte o devolve) e `python3 scripts/redacao/empacotar.py`. Ou anote aqui que a redação aplica.
+- 2014, 2013 e 2012 ainda sem comentários (esperando esta revisão).
+- Atenção: os comentários de 2015 já foram escritos (antes da nova ordem de trabalho); se a revisão
+  mudar algo de conteúdo, avise aqui para a redação ajustar o comentário.
+
+## Pedido da back (18/12/2026): 2010 2ª aplicação D2 Q111 — RETIRADO
+- Resolvido no script no mesmo dia (coletânea "Tampe a panela" virou texto-base das Q112-Q113;
+  a alternativa E da Q111 está limpa). Nada a fazer.
+
 # Situação: sessão correcao
 
 
@@ -73,3 +89,4 @@
 - 14/12/2026 15:05 UTC: Correção PARADA a pedido da usuária (sem checagens automáticas). Todos os anos marcados "pronto para correção" foram corrigidos. Falta, e depende de outras sessões (1 Download / 7 back) liberarem antes: 2014 terceira aplicação, 2011 2ª aplicação (sem gabarito), 2010, 2009. A sessão 2 só retoma quando a usuária mandar.
 - 16/12/2026: dúvidas de correção que dependem da dona reunidas em `data/enem/edicoes/duvidas.json` (11: 2015 créditos de fonte na figura ×4 e índices com "_" ×2; 2012 trechos deixados como figura ×5). Pedido ao front (tela no administrador, depois de todas as importações) anotado em `docs/status/front.md`. Ao corrigir 2009/2010/2011 2ª apl./2014 3ª apl., acrescentar as dúvidas novas no mesmo arquivo. Para aplicar: ler a coleção `duvidas_correcao` do db da página, aplicar em `edicoes.json`, marcar `situacao: "aplicada"`.
 - 16/12/2026: nada novo pronto para correção. 2009 regular e 2010 (regular e 2ª aplicação) estão no passo 1 de 3 do download (falta microdados e checar.py).
+- 18/12/2026: ordem recebida (mensagem de outra sessão, com o "Allow" da dona): antes de revisar questões não publicadas, refazer a revisão das já publicadas (2016-2026); nada vai para a página sem a revisão completa e o sim da dona (regra no CLAUDE.md, commit 2c8d1d9). A correção não publica nada. Aguardando a dona dizer se a ordem vale para a correção (rechecar os dados de 2016-2026 contra o PDF) ou só para a sessão 4 (revisão). Nada novo pronto para correção (2010 sem "pronto"; microdados de 2009 parados).

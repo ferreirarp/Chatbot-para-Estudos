@@ -2585,22 +2585,40 @@
     "area": "Ciências da Natureza e suas Tecnologias",
     "numero": 58,
     "lingua_estrangeira": null,
-    "enunciado": "",
-    "alternativas": {},
+    "enunciado": "Um garoto que passeia de carro com seu pai pela\ncidade, ao ouvir o rádio, percebe que a sua estação\nde rádio preferida, a 94,9 FM, que opera na banda de\nfrequência de megahertz, tem seu sinal de transmissão\nsuperposto pela transmissão de uma rádio pirata de\nmesma frequência que interfere no sinal da emissora do\ncentro em algumas regiões da cidade.\nConsiderando a situação apresentada, a rádio pirata\ninterfere no sinal da rádio do centro devido à",
+    "alternativas": {
+      "A": "atenuação promovida pelo ar nas radiações emitidas.",
+      "B": "maior amplitude da radiação emitida pela estação do centro.",
+      "C": "diferença de intensidade entre as fontes emissoras de ondas.",
+      "D": "menor potência de transmissão das ondas da emissora pirata.",
+      "E": "semelhança dos comprimentos de onda das radiações emitidas."
+    },
     "gabarito": "E",
     "anulada": false,
     "texto_base": null,
-    "elementos_visuais": [],
-    "imagem": null,
-    "texto_fiel": true,
-    "alertas": [
-      "0 alternativas no texto (esperado 5)",
-      "enunciado vazio"
+    "elementos_visuais": [
+      "figura/gráfico"
     ],
+    "imagem": "img/reaplicacao_D1_CD1_Q058.png",
+    "texto_fiel": false,
+    "alertas": [],
     "fonte": {
       "prova": "https://download.inep.gov.br/educacao_basica/enem/provas/2010/2010_PV_reaplicacao_PPL_D1_CD1.pdf",
       "gabarito": "https://download.inep.gov.br/microdados/microdados_enem_2010.zip"
-    }
+    },
+    "blocos": [
+      {
+        "tipo": "figura",
+        "imagem": "img/blocos/reaplicacao_D1_CD1_Q058_f1.png",
+        "motivo": "figura"
+      },
+      {
+        "tipo": "texto",
+        "texto": "centro em algumas regiões da cidade.\nConsiderando a situação apresentada, a rádio pirata\ninterfere no sinal da rádio do centro devido à"
+      }
+    ],
+    "alternativas_imagem": {},
+    "revisar": []
   },
   {
     "id": "2010-reaplicacao-D1-CD1-Q059",
@@ -2614,7 +2632,7 @@
     "area": "Ciências da Natureza e suas Tecnologias",
     "numero": 59,
     "lingua_estrangeira": null,
-    "enunciado": "Questão 58 Questão 59\nUm garoto que passeia de carro com seu pai pela A resistência elétrica de um fio é determinada pela\nsuas dimensões e pelas propriedades estruturais do\ncidade, ao ouvir o rádio, percebe que a sua estação\nmaterial. A condutividade (w) caracteriza a estrutura do\nde rádio preferida, a 94,9 FM, que opera na banda de material, de tal forma que a resistência de um fio pode\nfrequência de megahertz, tem seu sinal de transmissão ser determinada conhecendo-se L, o comprimento do fio\ne A, a área de seção reta. A tabela relaciona o material\nsuperposto pela transmissão de uma rádio pirata de\nà sua respectiva resistividade em temperatura ambiente.\nmesma frequência que interfere no sinal da emissora do\ncentro em algumas regiões da cidade. Tabela de condutividade\nConsiderando a situação apresentada, a rádio pirata Material Condutividade (S·m/mm|)\ninterfere no sinal da rádio do centro devido à Alumínio 34,2\nCobre 61,7",
+    "enunciado": "A resistência elétrica de um fio é determinada pela\nsuas dimensões e pelas propriedades estruturais do\nmaterial. A condutividade (w) caracteriza a estrutura do\nmaterial, de tal forma que a resistência de um fio pode\nser determinada conhecendo-se L, o comprimento do fio\ne A, a área de seção reta. A tabela relaciona o material\nà sua respectiva resistividade em temperatura ambiente.\nTabela de condutividade\nMaterial Condutividade (S·m/mm|)\nAlumínio 34,2\nCobre 61,7\nFerro 10,2\nPrata 62,5\nTungstênio 18,8\nMantendo-se as mesmas dimensões geométricas, o fio\nque apresenta menor resistência elétrica é aquele feito de",
     "alternativas": {
       "A": "tungstênio.",
       "B": "alumínio.",
@@ -2638,20 +2656,21 @@
     },
     "blocos": [
       {
+        "tipo": "texto",
+        "texto": "A resistência elétrica de um fio é determinada pela\nsuas dimensões e pelas propriedades estruturais do\nmaterial. A condutividade (w) caracteriza a estrutura do\nmaterial, de tal forma que a resistência de um fio pode\nser determinada conhecendo-se L, o comprimento do fio\ne A, a área de seção reta. A tabela relaciona o material\nà sua respectiva resistividade em temperatura ambiente."
+      },
+      {
         "tipo": "figura",
         "imagem": "img/blocos/reaplicacao_D1_CD1_Q059_f1.png",
         "motivo": "figura"
       },
       {
-        "tipo": "figura",
-        "imagem": "img/blocos/reaplicacao_D1_CD1_Q059_f2.png",
-        "motivo": "figura"
+        "tipo": "texto",
+        "texto": "Mantendo-se as mesmas dimensões geométricas, o fio\nque apresenta menor resistência elétrica é aquele feito de"
       }
     ],
     "alternativas_imagem": {},
-    "revisar": [
-      "texto difere do PDF; faltam: aaaaaaaaaaaaaaaccddddddddddeeeeeeeeeehii"
-    ]
+    "revisar": []
   },
   {
     "id": "2010-reaplicacao-D1-CD1-Q060",

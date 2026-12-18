@@ -1564,28 +1564,17 @@
     "gabarito": "B",
     "anulada": false,
     "texto_base": null,
-    "elementos_visuais": [
-      "figura/gráfico",
-      "imagem"
-    ],
-    "imagem": "img/regular_D2_CD7_Q121.png",
-    "texto_fiel": false,
+    "elementos_visuais": [],
+    "imagem": null,
+    "texto_fiel": true,
     "alertas": [],
     "fonte": {
       "prova": "https://download.inep.gov.br/educacao_basica/enem/provas/2011/dia2_caderno7_azul.pdf",
       "gabarito": "https://download.inep.gov.br/educacao_basica/enem/gabaritos/2011/07_AZUL_GABARITO.pdf"
     },
-    "blocos": [
-      {
-        "tipo": "texto",
-        "texto": "É água que não acaba mais\n\nDados preliminares divulgados por pesquisadores\nda Universidade Federal do Pará (UFPA) apontaram\no Aquífero Alter do Chão como o maior depósito de\nágua potável do planeta. Com volume estimado em\n86 000 quilômetros cúbicos de água doce, a reserva\nsubterrânea está localizada sob os estados do\nAmazonas, Pará e Amapá. “Essa quantidade de água\nseria suficiente para abastecer a população mundial\ndurante 500 anos”, diz Milton Matta, geólogo da UFPA.\nEm termos comparativos, Alter do Chão tem quase o\ndobro do volume de água do Aquífero Guarani (com\n45 000 quilômetros cúbicos). Até então, Guarani era a\nmaior reserva subterrânea do mundo, distribuída por\nBrasil, Argentina, Paraguai e Uruguai.\nÉpoca. Nº 623, 26 abr. 2010.\nEssa notícia, publicada em uma revista de grande\ncirculação, apresenta resultados de uma pesquisa\ncientífica realizada por uma universidade brasileira.\nNessa situação específica de comunicação, a função\nreferencial da linguagem predomina, porque o autor do\ntexto prioriza"
-      }
-    ],
+    "blocos": null,
     "alternativas_imagem": {},
-    "revisar": [
-      "alternativa continua em outra coluna: conferir",
-      "texto difere do PDF; faltam: 112223Taaaeeeeopqrsssttuxõ"
-    ]
+    "revisar": null
   },
   {
     "id": "2011-regular-D2-CD7-Q122",
@@ -1609,7 +1598,7 @@
     },
     "gabarito": "D",
     "anulada": false,
-    "texto_base": null,
+    "texto_base": "2011-regular-D2-CD7-T122",
     "elementos_visuais": [],
     "imagem": null,
     "texto_fiel": true,
@@ -1641,7 +1630,7 @@
     },
     "gabarito": "A",
     "anulada": false,
-    "texto_base": null,
+    "texto_base": "2011-regular-D2-CD7-T122",
     "elementos_visuais": [
       "formula"
     ],

@@ -116,3 +116,30 @@
     juntado num único `scripts/fichas_enem/regra10/<prova>.json`). Depois: `regra10.py aplicar`,
     `regra10.py checar`, `scripts/comentarios.py`, commit por prova, publicar só os .js mudados.
   - O scratchpad não guarda mais nada único: as parciais do banco de 200 já estão no complemento.
+- 18/12/2026: **Nova ordem (dona):** antes das fichas não publicadas (2011-2015), refazer a
+  revisão das fichas já publicadas (2016-2026 e banco de 200; 4 270 fichas, 3 899 com
+  habilidade). Nada vai para a página sem revisão completa e o sim da dona (CLAUDE.md).
+  Escopo da nova revisão: aguardando a escolha da dona.
+- 18/12/2026: **Escopo escolhido (dona): opção A**, script em todas as fichas publicadas, depois
+  leitura das apontadas e uma amostra por prova.
+  - Etapa 1 feita: `scripts/fichas_enem/auditar_habilidade.py` (só lê; relatório em
+    `docs/status/revisao_auditoria/habilidade.md`). Confere código do banco x "Dados do INEP",
+    outro Hn citado, paráfrase parecida com outra H da área, e se o argumento usa palavras
+    do enunciado. 3 899 fichas com habilidade: 26 apontadas, todas lidas.
+  - 5 defeitos reais corrigidos por complemento (`regra10/<prova>.json`, "trocar"):
+    2020 rea D1 Q62 (paráfrase da H29 era de outra H); 2021 rea D1 Q6 e Q7 (paráfrase da
+    H30 era a da H28); 2021 rea D2 Q115 (argumento da H10 inventava "origem de substâncias";
+    agora diz que a ligação é fraca); 2025 reg D2 Q94 ("Dados do INEP" sem código, agora H5).
+  - 21 falsos alarmes que ficam no relatório (não reler): 20 "ligacao" de MT/física cujo
+    argumento usa números e fórmulas do enunciado (o script só conta palavras) e 2020 rea D2
+    Q177 "H4", que é nome de hotel.
+  - **Não publicado** (regra da dona). Os 4 `comentarios/*.js` mudados esperam o sim dela.
+  - Falta: etapa 2, amostra lida por prova (41 provas + banco de 200), conferindo se o
+    argumento descreve de fato o que a questão exige. Começar por 2016 regular D1.
+- 18/12/2026: **Acréscimo (dona):** depois das fichas de questões, esta sessão revisa também os
+  comentários das redações (`data/redacao/comentarios/`), começando pelos já publicados; a
+  sessão redação não revisa o próprio trabalho. Problemas de front/back vão para
+  `docs/status/problemas-front-back.md` (sem consertar). Já registrados lá os defeitos de banco
+  relatados nas revisões de 14/12 e o falso aviso de nível do `regra10.py checar`.
+  Ordem desta sessão: (1) etapa 2 das fichas publicadas (amostra por prova), (2) redações
+  publicadas, (3) fichas e redações não publicadas.
