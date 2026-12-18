@@ -29,6 +29,17 @@ Em todas: comparação antes/depois com `scripts/ferramentas/comparar_extracao`,
 - A sessão download usa o mesmo extrator: avisar no status dela antes de mudança grande.
 - PDFs ficam em `.cache/enem` (fora do git); baixar com `scripts/ferramentas/baixar_provas.py`.
 
+## 18/12/2026 (back): lista de provas liberadas no banco — PRONTO (pedido da Roberta)
+- `scripts/gerar_banco.py` só inclui as provas listadas em `data/enem/provas_liberadas.txt`
+  (uma por linha, `<ano>/<arquivo sem .json>`; textos-base seguem a mesma lista). Provas extraídas
+  fora da lista saem como "fora do banco" na saída do script; linha sem arquivo vira aviso.
+- Lista inicial: 62 provas (2011 regular, 2012-2026), sem 2009, 2010, 2011 2ª aplicação e 2014 3ª
+  aplicação. Banco gerado: 5935 questões, idêntico ao atual (0 questões diferentes). Arquivo do
+  banco não mudou. `manutencao.py --so-verificar`: nada novo (as 733 pendências são da extração,
+  inclusive dos anos não liberados).
+- Quem atualiza a lista: a correção, ao liberar uma prova (pedido anotado em `correcao.md`). Não é
+  mais preciso gerar o banco numa cópia sem as pastas.
+
 ## 18/12/2026 (back): rodapé de 2011-2015 — PRONTO (perfis novos, comparado e aplicado)
 - Medido nos 18 cadernos: a linha do rodapé fica em 763,8 (2011) e em 769,7-772,0 (2012-2015),
   todas acima da BASE 773 do perfil "2016"; o texto da prova termina em 761,2 (2011) e até 769,9
