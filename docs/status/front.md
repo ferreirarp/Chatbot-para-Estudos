@@ -26,7 +26,7 @@ gerados por `scripts/empacotar_recortes.py`. Nada publicado nesta etapa.
 ### Pendências que dependem da dona
 - Testar os botões de manutenção (fire_trigger) na página publicada, aberta pela dona.
 
-## 2026-12-18 · 4 correções aplicadas em `questoes.html` (testadas; ainda não publicadas)
+## 2026-12-18 · 4 correções aplicadas em `questoes.html` (testadas; página atualizada, versão 77)
 `index.html` é outra página (chatbot antigo), sem o banco: não precisa das correções.
 1. **Rótulo da aplicação vindo do dado:** `rotuloAplicacao()` e `descricaoProva()` (~linha 669)
    usam `prova.rotulo_aplicacao`; 2016 com `reaplicacao: true` → "3ª aplicação" (exceção
@@ -44,13 +44,15 @@ reaplicação mostram "ENEM 2016 · 3ª aplicação"; Imprimir fora de quadro ch
 com as 3 imagens carregadas; edição de imagem simulada em 2016-reaplicacao-D1-CD9-Q002 aparece
 no cartão com o selo "Editada"; nenhum erro de JavaScript.
 
-**Fila do front:** (1) publicar `questoes.html` (precisa do sim da dona); (2) tela de redação
+**Fila do front:** (1) tela de redação
 (`docs/status/redacao.md` diz "pronto para o front" desde 14/12; especificação em
-`docs/redacao.md`); (3) tela "Dúvidas de correção", depois das importações (seção abaixo).
+`docs/redacao.md`); (2) tela "Dúvidas de correção", depois das importações (seção abaixo).
 
 ## Como publicar (o que não está em outro arquivo)
-- Artifact https://claude.ai/artifact/MYpQXjDMU9jRVsX3QY4oN7, última versão vista:
-  1796936920-e925, 284 arquivos (limite 511).
+- Artifact https://claude.ai/artifact/MYpQXjDMU9jRVsX3QY4oN7, última versão: 77
+  (1797611634-0b6a, 18/12/2026, só `questoes.html`), 284 arquivos (limite 511).
+- Se a publicação for recusada por "não viu a versão ao vivo" e o diff mostrar só as suas
+  mudanças, publique de novo o mesmo arquivo (na 2ª recusa, mais uma vez: a 3ª passa).
 - **Nunca passar `capabilities`** (a publicação já tem assets, db, downloads, mcp, user).
 - Passar só os arquivos alterados: os omitidos são mantidos. Isso importa porque
   `data/banco_privado.js`, `data/privado/comentarios/*.js` e `data/privado/img/*` estão
