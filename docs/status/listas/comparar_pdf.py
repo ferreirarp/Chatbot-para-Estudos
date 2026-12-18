@@ -68,19 +68,35 @@ def janelas_pdf(pdf_path):
         por_pag = Counter()
         for ip, pg in enumerate(pdf.pages):
             meio = pg.width / 2
-            ws = pg.extract_words(keep_blank_chars=False, use_text_flow=False)
+            ws = pg.extract_words(keep_blank_chars=False, use_text_flow=False, extra_attrs=["fontname", "size"])
             for w in ws:
                 col = 0 if (w["x0"] + w["x1"]) / 2 < meio else 1
                 margem = w["top"] < 70 or w["bottom"] > pg.height - 60
-                itens.append((ip, col, round(w["top"]), w["x0"], w["text"], margem))
+                itens.append((ip, col, round(w["top"]), w["x0"], w["text"], margem, (w["fontname"].split("+")[-1], round(w["size"], 1))))
             # só conta palavras das margens de cima/baixo (cabeçalho e rodapé da página)
             for t in set(norm(w["text"]) for w in ws if w["top"] < 70 or w["bottom"] > pg.height - 60):
                 por_pag[t] += 1
     # palavras de cabeçalho/rodapé: aparecem em muitas páginas
     mobilia = {t for t, n in por_pag.items() if n >= max(4, npag * 0.3)}
     itens.sort(key=lambda x: (x[0], x[1], x[2], x[3]))
+    # 2026: em algumas questões o PDF só traz o número do cabeçalho (a palavra QUESTÃO não
+    # vem como texto). Reconhece esses números pela fonte e tamanho dos números de cabeçalho.
+    fonte_num, achados = set(), set()
+    for i, it in enumerate(itens[:-1]):
+        if CAB.match(it[4]) and re.fullmatch(r"\d{1,3}", itens[i + 1][4]):
+            fonte_num.add(itens[i + 1][6]); achados.add(int(itens[i + 1][4]))
+    lo, hi = (min(achados) - 5, max(achados)) if achados else (0, -1)
+    def so_numero(i):
+        it = itens[i]
+        return (re.fullmatch(r"\d{2,3}", it[4]) and it[6] in fonte_num and int(it[4]) not in achados
+                and lo <= int(it[4]) <= hi
+                and not (i > 0 and CAB.match(itens[i - 1][4])))
     janelas, atual = [], None
-    for i, (ip, col, top, x0, t, margem) in enumerate(itens):
+    for i, (ip, col, top, x0, t, margem, fonte) in enumerate(itens):
+        if so_numero(i):
+            atual = [int(t), []]
+            janelas.append(atual)
+            continue
         if CAB.match(t) and i + 1 < len(itens) and re.fullmatch(r"\d{1,3}", itens[i + 1][4]):
             atual = [int(itens[i + 1][4]), []]
             janelas.append(atual)
@@ -99,9 +115,11 @@ def janelas_pdf(pdf_path):
     return janelas
 
 
-def comparar(final, janela_pal, vizinhas_pal, todo_pdf=""):
+def comparar(final, janela_pal, vizinhas_pal, todo_pdf="", texto_vizinhas=""):
     ft = tokens(final)
-    fset = set(ft)
+    # falta: aceita palavra que está no texto das questões vizinhas do banco (a continuação
+    # de uma questão em outra coluna/página pode cair no trecho da seguinte)
+    fset = set(ft) | set(tokens(texto_vizinhas))
     # tokens do PDF, juntando palavra partida por hífen no fim da linha ("conheci-" + "da")
     pdf_tokens = []
     pal = janela_pal
@@ -199,7 +217,8 @@ def main():
                 continue
             k = ks[1] if (q["id"].endswith("-espanhol") and len(ks) > 1) else ks[0]
             viz = [jan[j][1] for j in (k - 1, k + 1) if 0 <= j < len(jan)]
-            ausente, fora, faltas = comparar(texto_final(q, TB), jan[k][1], viz, todo)
+            tv = " ".join(texto_final(x, TB) for x in qs if x is not q and abs(x["numero"] - n) <= 3)
+            ausente, fora, faltas = comparar(texto_final(q, TB), jan[k][1], viz, todo, tv)
             fig = any(b.get("tipo") == "figura" for b in (q.get("blocos") or [])) or bool(q.get("alternativas_imagem"))
             if ausente or fora or faltas:
                 print(f"{q['id']}\t{'fig' if fig else 'texto'}\t{' '.join(ausente)[:300]}\t{len(fora)}\t{' '.join(fora)[:150]}\t{' || '.join(faltas)[:400]}")

@@ -13,12 +13,28 @@ Nada vai para a página sem a revisão completa e o sim da dona.
    403 com figura e falta (quase sempre texto de dentro da figura); 13 sem cabeçalho achado (2026).
 3. Conferir as suspeitas ao lado da prova; corrigir em `edicoes.json` com `editar.py`.
 
-## Andamento
-- [x] Sobra ausente do PDF (22): 20 são notação partida no PDF (fórmulas, índices, ângulos, ligadura "ff"); 2 defeitos reais corrigidos:
-  - 2020 regular D1 Q006 e 2020 reaplicação D1 Q006: enunciado começava com "QQuueessttõãoes 6 d e 0 6 a 45" (título em negrito falso). Corrigido.
-  - A conferir na prova: 2026 regular D2 Q117 ("Microbiologia ... Rio de Janeiro: Artmed" não está no texto do PDF); 2022 reaplicação D2 Q155 ("N0").
-- [x] Busca de letras dobradas no banco inteiro: lixo de figura só no campo `enunciado` (não aparece na página quando há blocos; não corrigido): 2016 reap D1 Q031; 2021 reap D1 Q003-espanhol, Q058; 2022 reg D1 Q009, Q082; 2023 reap D2 Q097.
-- [ ] Sobra fora do trecho (71)
-- [ ] Falta em questões só de texto (103)
-- [ ] Sem cabeçalho (13, 2026)
-- [ ] Figura com falta (403) e avisos do checar.py (262): por amostra/triagem
+## Andamento (18/12/2026)
+Ferramentas nesta pasta: `comparar_pdf.py` (texto × PDF), `ocr_figuras.py` (tesseract, filtra faltas que estão
+dentro das figuras; precisa de `apt-get install tesseract-ocr tesseract-ocr-por`), `folha_figuras.py` (folhas de
+contato), `ver_pdf.py` (imagem da coluna da questão no PDF), `editar.py` (grava em edicoes.json).
+Resultado final da comparação (`comparar_pdf_2016_2026.tsv`, 291 linhas): sobra ausente 30; falta em questão só
+de texto 39; falta em questão com figura 142 (43 depois do OCR: `ocr_figuras_restantes.tsv`). Questões vizinhas
+contam como "presentes" na falta (a continuação de coluna cai no trecho da questão seguinte).
+
+- [x] Sobra ausente do PDF (30): notação partida no PDF (fórmulas, índices, expoentes, ângulos, ligadura "ff") ou
+  palavra que está no PDF fora do trecho. **Defeito real: 2020 regular D1 Q006 e 2020 reaplicação D1 Q006** (enunciado
+  começava com "QQuueessttõãoes 6 d e 0 6 a 45"): **corrigido** em edicoes.json. Conferidas à vista e certas: 2026 reg D2 Q117; 2022 reap D2 Q155.
+- [x] Letras dobradas no banco inteiro: lixo de figura só no campo `enunciado` de questões com blocos (a página não
+  mostra; não corrigido): 2016 reap D1 Q031; 2021 reap D1 Q003-espanhol, Q058; 2022 reg D1 Q009, Q082; 2023 reap D2 Q097.
+- [x] Falta em questões só de texto (39): 27 são a última questão do bloco (Q45/Q90/Q180: redação, rascunho,
+  contracapa); 11 conferidas no banco (texto e alternativas completos; o trecho era figura/tabela de questão vizinha);
+  2026 D2 Q145 é o cabeçalho espaçado. Nenhum defeito.
+- [x] Falta em questões com figura (142 → 43 após OCR): rótulos de gráfico/fórmula/mapa que o OCR não lê e fim de
+  bloco. Conferidas 2021 reg D2 Q107 e 2021 reap D2 Q147 (texto completo). Nenhum defeito.
+- [x] Texto repetido entre questões da mesma prova (12 palavras seguidas): só referências bibliográficas. Nenhum defeito.
+- [x] 2026 sem cabeçalho "QUESTÃO" (D1 Q9-15; D2 Q91-92, Q144-147): o script agora reconhece o número pela fonte.
+- [x] checar.py "linha duplicada" (5): refrões; a repetição está no PDF. Nenhum defeito.
+- [ ] checar.py "borda" (50 figuras): folhas de contato geradas, falta olhar.
+- [ ] checar.py "figuras seguidas" (35) e "rótulo?" (166): falta triagem.
+- [ ] Regerar o banco (`gerar_banco.py`) com as correções e rodar o verificador.
+- Para a sessão back: `checar.py` para com KeyError em `*_textos_base.json` (2025, 2026); a cópia usada pula esses arquivos.
