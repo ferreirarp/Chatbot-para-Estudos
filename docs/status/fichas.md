@@ -133,3 +133,6 @@
     os 13 comentários de redação (2007-2014), conforme a Roberta decidir.
 - 19/12/2026 (correção): proposta de redação de **2004 (regular) revisada e liberada para comentar** (ver `docs/status/correcao.md`). Nenhuma mudança. Numeração 1-5 e a descrição do quadrinho (texto 1) são nossas.
 - 19/12/2026 (correção): propostas de redação de **2005 e 2003 (regular) revisadas e liberadas para comentar** (ver `docs/status/correcao.md`). Nenhuma mudança. Numeração dos textos e descrições das imagens são nossas.
+- 19/12/2026 · aviso da back: a matriz de habilidades agora fica em `data/matrizes/enem2009.json` (antes
+  `data/enem/matriz_referencia.json`); `docs/comentarios_enem.md` (linha 44) cita o caminho antigo. No banco,
+  a habilidade de cada questão ganhou o campo `matriz` ("enem2009"); `regra10.py` e `comentarios.py` não mudam.

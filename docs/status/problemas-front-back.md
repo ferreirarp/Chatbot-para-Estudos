@@ -11,6 +11,7 @@ Quando um item for resolvido, marque `(resolvido em AAAA-MM-DD, commit xxxxxxx)`
 
 ## Front (página `questoes.html`)
 - 2026-12-18 · correção · redação 2008 · o tema de 2008 é resumo nosso (a prova não tem tema escrito); a tela de redação deveria indicar isso (ex.: "tema resumido a partir da proposta") · `data/redacao/propostas/2008_regular.json`
+- 2026-12-19 · back · `questoes.html` (habilidades) · o banco passou a ter `habilidade.matriz` (hoje sempre "enem2009"). Quando entrar questão de outra matriz (1998-2008 ou da Roberta), a `chave` vira "<matriz> H<n>" sem sigla de área: o filtro "Habilidade (Matriz de Referência)", a área deduzida de `chave.split(" ")[0]` e o editor (lista H1-H30 da área) precisam separar por matriz. Nada quebra enquanto só houver enem2009 · `scripts/gerar_banco.py`, `montar_habilidade()`
 
 ## Back (scripts e dados gerados)
 - 2026-12-18 · correção · `data/redacao/propostas/` (2025, 2026) · `paginas_pdf` só traz a página dos textos; as instruções estão na página seguinte (a do rascunho). Não muda o que o aluno vê, mas quem conferir pela página indicada não acha as instruções · `comparar_redacao.py` precisou olhar a página seguinte
