@@ -15,6 +15,36 @@ Também é possível ajustar campos gerais da proposta com a chave "_proposta".
 """
 
 AJUSTES: dict[str, dict[str, dict]] = {
+    # 1998: texto do PDF em fonte embaralhada (letras deslocadas 29 posições; acentos ilegíveis): transcrito da
+    # imagem e conferido pela decodificação. Um só texto (letra de música, versos separados por " / ", como 2007).
+    # "Dê um título..." ficou nas instruções. Tema em Iniciais Maiúsculas na prova; no campo tema, letra normal.
+    "1998_regular": {
+        "_manual": {
+        "paginas_pdf": [
+            1
+        ],
+        "tema": "Viver e aprender",
+        "instrucoes": [
+            "Dê um título à sua redação, que deverá ser apresentada a tinta e desenvolvida na folha anexa ao Cartão-Resposta.",
+            "Você poderá utilizar a última página deste Caderno de Questões para rascunho."
+        ],
+        "textos_motivadores": [
+            {
+                "numero": "1",
+                "visual": False,
+                "transcrito_da_imagem": False,
+                "texto": [
+                    "O Que É O Que É",
+                    "(...)",
+                    "Viver / e não ter a vergonha de ser feliz / Cantar e cantar e cantar / a beleza de ser um eterno aprendiz / Eu sei / que a vida devia ser bem melhor / e será / Mas isso não impede que eu repita / É bonita, é bonita e é bonita",
+                    "(...)"
+                ],
+                "fonte": "Luiz Gonzaga Jr. (Gonzaguinha)"
+            }
+        ],
+        "proposta": "Redija um texto dissertativo, sobre o tema “Viver e Aprender”, no qual você exponha suas idéias de forma clara, coerente e em conformidade com a norma culta da língua, sem se remeter a nenhuma expressão do texto motivador “O Que É O Que É”."
+    },
+    },
     # 1999: página 1 do PDF, só a redação. Tirinha de Henfil (5 quadros; "cosita mas" transcrito como está no
     # balão). Prova sem "Observações": as duas frases finais viraram as instruções. Textos sem número (1-3).
     "1999_regular": {
@@ -1583,7 +1613,7 @@ AJUSTES: dict[str, dict[str, dict]] = {
 
 # Propostas já comparadas, texto a texto, com a imagem da página.
 CONFERIDOS: set[str] = {
-    "1999_regular", "2000_regular", "2001_regular", "2002_regular", "2003_regular", "2004_regular", "2005_regular", "2006_regular", "2007_regular", "2008_regular", "2009_regular",
+    "1998_regular", "1999_regular", "2000_regular", "2001_regular", "2002_regular", "2003_regular", "2004_regular", "2005_regular", "2006_regular", "2007_regular", "2008_regular", "2009_regular",
     "2010_regular", "2010_reaplicacao", "2011_regular", "2011_reaplicacao",
     "2012_regular", "2012_reaplicacao", "2013_regular", "2013_reaplicacao",
     "2014_regular", "2014_reaplicacao", "2015_regular", "2015_reaplicacao",

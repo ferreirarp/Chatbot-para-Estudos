@@ -239,3 +239,11 @@ tela de redação avisar que o tema de 2008 é resumo nosso.
   "cosita mas" (transcrito assim; conferir na imagem). Textos 2-3 (matéria e depoimentos da Folha) e instruções
   comparados por script com o PDF: nenhuma palavra diferente. Numeração 1-3 é nossa.
 - A prova não tem "Observações": as duas frases finais (tinta azul ou preta; rascunho) ficaram em `instrucoes`.
+
+## Pedido da redação (19/12/2026): revisar a proposta de redação de 1998 (regular) — a última
+- `data/redacao/propostas/1998_regular.json` contra `data/redacao/img/1998_regular_p1.png` (pág. 1 do PDF, metade de
+  cima; a de baixo são as questões 1 e 2). Tema "Viver e Aprender" (gravado como "Viver e aprender").
+- O texto do PDF está em fonte embaralhada (letras deslocadas 29 posições; acentos perdidos): transcrito da imagem
+  e comparado por script com o texto decodificado (só diferem os acentos). Um só texto: letra de "O Que É O Que É",
+  de Gonzaguinha, com versos separados por " / " (como 2007). Sem recorte (não há imagem a mostrar).
+- "Dê um título à sua redação..." ficou em `instrucoes`. Cabeçalho da página: "ENEM/98" (ano conferido).
