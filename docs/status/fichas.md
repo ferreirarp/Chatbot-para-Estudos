@@ -189,8 +189,8 @@
   - Feito nesta sessão: comentários de redação de **2001 a 2006** (6, todos regulares, `revisado: false`), script
     `scripts/fichas_enem/redacao_2001_2006.py`. Com os de 2007-2014 (`redacao_2007_2014.py`), todas as propostas de 2001 a 2026
     têm comentário (43 no `redacao.js`). Nada publicado.
-  - Próximo passo: comentar **1998, 1999 e 2000** quando a correção liberar em `docs/status/correcao.md` (até agora não
-    liberou). Acrescentar no mesmo `redacao_2001_2006.py` (ou num script novo), repertórios só com URL vista em busca;
+  - Próximo passo: comentar **2000** (liberada pela correção em 19/12, ver `correcao.md`). Depois **1998 e 1999**, quando a
+    correção liberar (ainda não liberou). Acrescentar no mesmo `redacao_2001_2006.py` (ou num script novo), repertórios só com URL vista em busca;
     depois `python3 scripts/redacao/empacotar.py`, `python3 scripts/comentarios.py` e commit.
   - Atenção: `data/redacao/pacotes/` (gerado pelo empacotador) não vai para o git; se aparecer como não rastreado, rode
     `echo "data/redacao/pacotes/" >> .git/info/exclude` (o `.gitignore` está pendente com a back).
