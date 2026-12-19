@@ -170,7 +170,7 @@ tela de redação avisar que o tema de 2008 é resumo nosso.
 - Correções: em `scripts/redacao/ajustes.py` (entrada `_manual`), como no pedido anterior.
 - 18/12/2026: **proposta de redação de 2006 (regular) revisada e LIBERADA para comentar.** `comparar_redacao.py 2006 2006`: nenhuma palavra a mais nem trecho perdido (só o tema, que no PDF vem com letras duplicadas); conferida à vista contra `2006_regular_p1.png`: tema, 4 textos e fontes, proposta e 5 observações batem; a descrição da foto (texto 2) corresponde à imagem e o recorte está inteiro. Numeração 1-4 é nossa (a prova não numera). **Nenhuma correção.** Nada publicado.
 
-## Pedido da redação (18/12/2026): revisar a proposta de redação de 2005 (regular)
+## Pedido da redação (18/12/2026): revisar a proposta de redação de 2005 (regular) — CONCLUÍDO em 19/12 (liberada; nenhuma correção)
 - `data/redacao/propostas/2005_regular.json` contra `data/redacao/img/2005_regular_p1.png` e o recorte
   `2005_regular_texto1.png`. Tema "O trabalho infantil na realidade brasileira".
 - Texto 1 é o infográfico do IBGE (imagem): números transcritos e `descricao` nossa; conferir os percentuais.
@@ -196,7 +196,7 @@ tela de redação avisar que o tema de 2008 é resumo nosso.
   Textos 2-5 comparados por script com o PDF: nenhuma palavra diferente. Numeração 1-5 é nossa.
 - Texto 5 (incisos do art. 5º da Constituição) ficou com `fonte` vazia: a prova põe a referência na frase de abertura.
 
-## Pedido da redação (19/12/2026): revisar a proposta de redação de 2003 (regular)
+## Pedido da redação (19/12/2026): revisar a proposta de redação de 2003 (regular) — CONCLUÍDO em 19/12 (liberada; nenhuma correção)
 - `data/redacao/propostas/2003_regular.json` contra `data/redacao/img/2003_regular_p1.png` e o recorte
   `2003_regular_texto1.png`. Tema "A violência na sociedade brasileira: como mudar as regras desse jogo?".
 - Texto 1: quadro "Números do pânico" (Época), imagem transcrita; conferir os números. Textos 2-3 (Kehl, Jurandir
@@ -211,3 +211,4 @@ tela de redação avisar que o tema de 2008 é resumo nosso.
 - Texto 1: foto do comício das Diretas Já; a legenda da prova virou `fonte`; `descricao` nossa. Textos 2-5
   (Iara Bernardi, Chauí, Bobbio, Forastieri) comparados por script com o PDF: só diferem "vota-do" e
   "re-presentantes", hifenização de fim de linha desfeita. Numeração 1-5 é nossa.
+- 19/12/2026: **propostas de redação de 2005 e 2003 (regular) revisadas e LIBERADAS para comentar.** `comparar_redacao.py 2003 2005`: nenhuma diferença; conferidas à vista contra `<ano>_regular_p1.png`: tema, textos e fontes, proposta e instruções batem. Números transcritos das imagens conferidos um a um (2005: infográfico do IBGE, total e 5 regiões; 2003: quadro "Números do pânico", 54/102 e as 5 comparações). Descrições das imagens correspondem (2005: o Norte tem mesmo um boneco só). **Nenhuma correção.** Nada publicado.

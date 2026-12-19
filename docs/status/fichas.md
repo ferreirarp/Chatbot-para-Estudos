@@ -132,3 +132,4 @@
   - **2015 completo nas fichas** (D1 e D2, regular e 2ª aplicação), todas `revisado: false`. Próxima frente:
     os 13 comentários de redação (2007-2014), conforme a Roberta decidir.
 - 19/12/2026 (correção): proposta de redação de **2004 (regular) revisada e liberada para comentar** (ver `docs/status/correcao.md`). Nenhuma mudança. Numeração 1-5 e a descrição do quadrinho (texto 1) são nossas.
+- 19/12/2026 (correção): propostas de redação de **2005 e 2003 (regular) revisadas e liberadas para comentar** (ver `docs/status/correcao.md`). Nenhuma mudança. Numeração dos textos e descrições das imagens são nossas.
