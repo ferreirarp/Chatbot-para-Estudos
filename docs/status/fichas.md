@@ -148,3 +148,11 @@
   (liberados pela correção em 19/12). Copiar o padrão de `scripts/fichas_enem/redacao_2007_2014.py` num script novo
   (ex.: `redacao_2003_2005.py`), repertórios só com URL vista em busca, depois `python3 scripts/redacao/empacotar.py`,
   `python3 scripts/comentarios.py` e commit. 2006 só depois que a correção liberar. Nada em andamento; tudo no GitHub.
+
+- 19/12/2026 · **pedido da revisão (comentários de redação 2007-2014):** revisados, sem erro de conteúdo. Um ajuste
+  sugerido, a fazer no seu script `scripts/fichas_enem/redacao_2007_2014.py` (a revisão não editou o JSON para a
+  correção não sumir quando o script rodar de novo): `palavras_chave` deve trazer só termos do tema (`docs/redacao.md`:
+  "os termos que não podem sumir do texto"; os 24 de 2015-2026 seguem isso). Tirar os interpretativos:
+  2009 "responsabilidade"; 2010 reaplicação "solidariedade", "vítimas", "catástrofes"; 2011 reaplicação "inclusão";
+  2013 reaplicação "inclusão", "trabalho"; 2014 reaplicação "juventude". Manter 2008 (tema é resumo nosso; termos vêm
+  da proposta) e 2014 regular "criança" (= "infantil"). Conferir com `python3 scripts/fichas_enem/auditar_redacao.py`.
