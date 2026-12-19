@@ -78,12 +78,15 @@ formato em `docs/redacao.md`. A sessão front pode implementar (o status do fron
   transformações sociais de que o Brasil necessita?"; `_manual`; foto das Diretas Já; textos conferidos por script).
   Revisão pedida à correção.
 - 19/12/2026: **2001 pronta** ("Desenvolvimento e preservação ambiental: como conciliar os interesses em conflito?";
-  `_manual`; tirinha de Caulos transcrita; textos conferidos por script). Revisão pedida à correção. Próximo: 2000.
+  `_manual`; tirinha de Caulos transcrita; textos conferidos por script). Revisão pedida à correção.
+- 19/12/2026: **2000 pronta** ("Direitos da criança e do adolescente: como enfrentar esse desafio nacional?";
+  `_manual`; charge de Angeli transcrita; textos conferidos por script). Revisão pedida à correção. Próximo: 1999
+  (pág. 1 do PDF, dividindo a página com questões).
 
 ### Resumo para a próxima sessão (antes de compactar, 18/12/2026)
-- Feito: propostas de 2006 a 2026 (43; 2006 a 2001 depois deste resumo). Revisão pedida à correção (2015 a 2007); comentários são da sessão de
+- Feito: propostas de 2006 a 2026 (44; 2006 a 2000 depois deste resumo). Revisão pedida à correção (2015 a 2007); comentários são da sessão de
   fichas (pedido em `fichas.md`). Nada publicado.
-- **Falta: 2000 a 1998** (só a prova amarela). PDFs já registrados em `scripts/redacao/fontes.py` e baixados por
+- **Falta: 1999 e 1998** (só a prova amarela). PDFs já registrados em `scripts/redacao/fontes.py` e baixados por
   `python3 scripts/redacao/fontes.py`; página em `rascunho.PAGINAS_FIXAS` (2000-2006: pág. 2 do PDF; 1998-1999:
   pág. 1, no topo, dividindo a página com as questões).
 - Método que funcionou em 2007-2009: `python3 scripts/redacao/rascunho.py <id>` (imagem + `.cache/redacao/<id>.txt`),

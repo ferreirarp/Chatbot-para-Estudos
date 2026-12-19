@@ -222,3 +222,11 @@ tela de redação avisar que o tema de 2008 é resumo nosso.
 - A nota sobre a carta do chefe Seattle ("Trecho de uma das várias versões...") ficou como 3º parágrafo do texto 4.
 - "...modalidade escrita culta da língua." (sem "portuguesa") está assim na prova; não corrigido.
 - 19/12/2026: **proposta de redação de 2002 (regular) revisada e LIBERADA para comentar.** `comparar_redacao.py 2002 2002`: nenhuma diferença; conferida à vista contra `2002_regular_p1.png`: tema, 5 textos (com parágrafos e o "(...)" da Chauí), fontes, proposta e 5 observações batem; a foto (texto 1) está inteira e a descrição corresponde (faixa "DIRETAS JÁ", catedral). A legenda da foto como `fonte` está certa. **Nenhuma correção.** Nada publicado.
+
+## Pedido da redação (19/12/2026): revisar a proposta de redação de 2000 (regular)
+- `data/redacao/propostas/2000_regular.json` contra `data/redacao/img/2000_regular_p1.png` e o recorte
+  `2000_regular_texto1.png`. Tema "Direitos da criança e do adolescente: como enfrentar esse desafio nacional?".
+- Texto 1: charge de Angeli; fala transcrita e `descricao` nossa ("Dia das Mães" é leitura nossa dos cartazes e da
+  data, 14/05/2000). Textos 2-4 (art. 227, A Gazeta, Dimenstein) e instruções comparados por script com o PDF:
+  nenhuma palavra diferente. Numeração 1-4 é nossa, na ordem da frase da proposta.
+- "...da língua." e "porque um menino vai" estão assim na prova; não corrigidos.
