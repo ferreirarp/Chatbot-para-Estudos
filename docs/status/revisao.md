@@ -248,3 +248,7 @@
   - 2 ajustes pedidos no status de fichas (script dela): 2003 "a expressão ‘regras desse jogo’ vem do texto 3"
     (o texto 3 só fala em "jogo"); 2005 palavra-chave "direitos" (interpretativa).
   - Próximo: comentário de 2001 (e 1998-2000) quando escritos.
+- 19/12/2026: **Comentário de redação 2001 revisado.** Sem erro; nenhum ajuste; nada publicado. Proposta, os 5 textos
+  motivadores (tirinha do sabiá, Greenpeace, WWF/Gandhi, chefe Seattle, carta sobre Bush), CF arts. 225 e 170, VI e
+  Lei 6.938/1981 art. 4º, I conferidos; palavras-chave todas do tema. Comentários revisados: 2001-2026 (43).
+  Próximo: 1998-2000 quando escritos.
