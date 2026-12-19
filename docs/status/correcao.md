@@ -6,7 +6,7 @@
   em `edicoes.json` (lista e método em `docs/status/listas/revisao_publicadas_2016_2026.md`).
 - Propostas de redação **2007-2026** revisadas e liberadas para a sessão de fichas comentar (nenhuma mudou).
 - **2014 3ª aplicação corrigida** em 18/12 (35 questões em `edicoes.json`; detalhe no fim do arquivo).
-- **2011 2ª aplicação corrigida** em 19/12 (34 questões em `edicoes.json`; detalhe no fim do arquivo).
+- **2011 2ª aplicação corrigida** em 19/12 (32 questões em `edicoes.json`; detalhe no fim do arquivo).
 - Proposta de redação **2006** revisada e liberada (18/12, sem mudanças).
 - Banco `data/banco_questoes.js` regerado em 19/12: 6305 questões (6120 + 185 da 2011 2ª), sem os anos não corrigidos.
 
@@ -180,7 +180,7 @@ tela de redação avisar que o tema de 2008 é resumo nosso.
   e entram 20 comentários de 2015 regular D1 que a sessão de fichas já tinha gravado). Prova acrescentada a `provas_liberadas.txt`. Nada publicado.
   - Método: comparação texto × PDF nas 185 (11 avisos, alarmes falsos de página larga); painel PDF × figuras das 72 questões com figura ou
     alternativa-imagem, todas vistas; varredura de texto nas 185; `checar.py 2011` (avisos conferidos). Sem amostra visual extra das só-texto.
-  - 34 corrigidas (D1 8, D2 26). Graves: D2 Q107-Q108 sem a pintura de Léger (o texto-base foi parar na alternativa E da Q106; figura
+  - 32 corrigidas (D1 6, D2 26). Graves: D2 Q107-Q108 sem a pintura de Léger (o texto-base foi parar na alternativa E da Q106; figura
     recortada e copiada nas duas); alternativas inteiras dentro do enunciado como figura(s), recortadas por alternativa: D1 Q085 Q090, D2
     Q153 Q163 Q167 Q180. Fórmula/fração/potência como figura → texto: D1 Q050 Q082, D2 Q146 Q148 Q149 Q159 Q162 Q165 Q171 Q176.
     Fonte ou rótulo dentro do recorte: D1 Q027, D2 Q091-inglês Q092-inglês Q092-espanhol Q112 Q123 Q128 Q134 Q137. Outros: D1 Q073 (fórmula do
@@ -188,3 +188,10 @@ tela de redação avisar que o tema de 2008 é resumo nosso.
   - **Dúvida para a Roberta** (em `data/enem/edicoes/duvidas.json`, tipo novo `gabarito_divergente`): D2 Q163, gabarito oficial B (= 1), mas a
     razão dos volumes dá 1/4 (D); o INEP descartou o item da nota. Gabarito mantido. A tela de dúvidas (front) precisa aceitar o tipo novo.
   - Defeitos de back registrados em `docs/status/problemas-front-back.md` (19/12).
+
+## Pedido da redação (18/12/2026): revisar a proposta de redação de 2004 (regular)
+- `data/redacao/propostas/2004_regular.json` contra `data/redacao/img/2004_regular_p1.png` e o recorte
+  `2004_regular_texto1.png`. Tema "Como garantir a liberdade de informação e evitar abusos nos meios de comunicação?".
+- Texto 1: quadrinho de Caco Galhardo, sem falas; só `descricao` nossa (conferir se está fiel).
+  Textos 2-5 comparados por script com o PDF: nenhuma palavra diferente. Numeração 1-5 é nossa.
+- Texto 5 (incisos do art. 5º da Constituição) ficou com `fonte` vazia: a prova põe a referência na frase de abertura.

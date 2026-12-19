@@ -1,0 +1,77 @@
+{
+  "id": "2004_regular",
+  "ano": 2004,
+  "aplicacao": "regular",
+  "fonte_pdf": "https://download.inep.gov.br/educacao_basica/enem/provas/2004/2004_amarela.pdf",
+  "paginas_pdf": [
+    2
+  ],
+  "tema": "Como garantir a liberdade de informação e evitar abusos nos meios de comunicação?",
+  "instrucoes": [
+    "Observações:",
+    "• Seu texto deve ser escrito na modalidade culta da língua portuguesa.",
+    "• O texto não deve ser escrito em forma de poema (versos) ou narração.",
+    "• O texto deverá ter no mínimo 15 (quinze) linhas escritas.",
+    "• A redação deverá ser apresentada a tinta e desenvolvida na folha própria.",
+    "• O rascunho poderá ser feito na última folha deste Caderno."
+  ],
+  "textos_motivadores": [
+    {
+      "numero": "1",
+      "visual": true,
+      "transcrito_da_imagem": false,
+      "texto": [],
+      "fonte": "Caco Galhardo. 2001.",
+      "descricao": "Quadrinho sem falas: três pessoas afundadas num sofá, de olhos semicerrados e sorriso satisfeito, assistem a uma \"televisão\" que é uma lata de lixo tombada, com antena e ligada na tomada, despejando lixo no chão, com moscas e cheiro ruim subindo.",
+      "regiao": {
+        "pagina": 1,
+        "x0": 154,
+        "x1": 440,
+        "top": 125,
+        "bottom": 213
+      },
+      "imagem": "data/redacao/img/2004_regular_texto1.png"
+    },
+    {
+      "numero": "2",
+      "visual": false,
+      "transcrito_da_imagem": false,
+      "texto": [
+        "Os programas sensacionalistas do rádio e os programas policiais de final da tarde em televisão saciam curiosidades perversas e até mórbidas tirando sua matéria-prima do drama de cidadãos humildes que aparecem nas delegacias como suspeitos de pequenos crimes. Ali, são entrevistados por intimidação. As câmeras invadem barracos e cortiços, e gravam sem pedir licença a estupefação de famílias de baixíssima renda que não sabem direito o que se passa: um parente é suspeito de estupro, ou o vizinho acaba de ser preso por tráfico, ou o primo morreu no massacre de fim de semana no bar da esquina. A polícia chega atirando; a mídia chega filmando."
+      ],
+      "fonte": "Eugênio Bucci. Sobre ética e imprensa. São Paulo: Companhia das Letras, 2000."
+    },
+    {
+      "numero": "3",
+      "visual": false,
+      "transcrito_da_imagem": false,
+      "texto": [
+        "Quem fiscaliza [a imprensa]? Trata-se de tema complexo porque remete para a questão da responsabilidade não só das empresas de comunicação como também dos jornalistas. Alguns países, como a Suécia e a Grã-Bretanha, vêm há anos tentando resolver o problema da responsabilidade do jornalismo por meio de mecanismos que incentivam a auto-regulação da mídia."
+      ],
+      "fonte": "http://www.eticanatv.org.br Acesso em 30/05/2004."
+    },
+    {
+      "numero": "4",
+      "visual": false,
+      "transcrito_da_imagem": false,
+      "texto": [
+        "No Brasil, entre outras organizações, existe o Observatório da Imprensa – entidade civil, não-governamental e não-partidária –, que pretende acompanhar o desempenho da mídia brasileira. Em sua página eletrônica, lê-se:",
+        "Os meios de comunicação de massa são majoritariamente produzidos por empresas privadas cujas decisões atendem legitimamente aos desígnios de seus acionistas ou representantes. Mas o produto jornalístico é, inquestionavelmente, um serviço público, com garantias e privilégios específicos previstos na Constituição Federal, o que pressupõe contrapartidas em deveres e responsabilidades sociais."
+      ],
+      "fonte": "http://www.observatorio.ultimosegundo.ig.com.br (adaptado) Acesso em 30/05/04."
+    },
+    {
+      "numero": "5",
+      "visual": false,
+      "transcrito_da_imagem": false,
+      "texto": [
+        "Incisos do Artigo 5º da Constituição Federal de 1988:",
+        "IX – é livre a expressão da atividade intelectual, artística, científica e de comunicação, independentemente de censura ou licença;",
+        "X – são invioláveis a intimidade, a vida privada, a honra e a imagem das pessoas, assegurado o direito a indenização pelo dano material ou moral decorrente de sua violação."
+      ],
+      "fonte": ""
+    }
+  ],
+  "proposta": "Com base nas idéias presentes nos textos acima, redija uma dissertação em prosa sobre o seguinte tema: Como garantir a liberdade de informação e evitar abusos nos meios de comunicação? Ao desenvolver o tema proposto, procure utilizar os conhecimentos adquiridos e as reflexões feitas ao longo de sua formação. Selecione, organize e relacione argumentos, fatos e opiniões para defender seu ponto de vista e suas propostas.",
+  "conferido": true
+}

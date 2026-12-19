@@ -102,3 +102,13 @@
   - Cuidados: o pacote de 2004 tem o gabarito com nome errado (`ENEM_2005_GAB1_AMARELA.pdf`), mas o conteúdo é de 2004. Formatos diferentes por ano (2006 em linhas horizontais; 2008 imagem): por isso a lista em JSON, para a back não precisar ler esses PDFs.
   - Os pacotes também têm o "Relatório pedagógico" de cada ano (útil para a habilidade de cada questão na matriz antiga de 21 habilidades); não baixado.
   - A área download não tem mais nada de 1998-2008 a buscar: provas, redações (no mesmo caderno) e gabaritos localizados. Próximo passo é da back: perfil de página A4 e extrator para 63 questões num dia (já pedido em `problemas-front-back.md`, Back).
+- 18/12/2026: **1998-2008: relatórios pedagógicos baixados** (pedido da Roberta).
+  - Tirados do pacote de microdados de cada ano (`ArquivoRemoto`, sem baixar o pacote inteiro) para `.cache/enem/<ano>/microdados/Relatorio_pedagogico_enem_<ano>.pdf` (fora do git; refazem-se do mesmo jeito).
+  - Todos com texto selecionável. Páginas: 1998 77, 1999 174, 2000 161, 2001 155, 2002 192, 2003 198, 2004 174, 2005 188, 2006 181, 2007 201, 2008 307.
+  - Tabela habilidade → questões (prova amarela), achada por busca automática, ainda não lida por inteiro:
+    - 2008 pág. 148: "Questões (prova amarela)" por habilidade, com as 5 competências (ex.: H1 = Q22, Q44, Q50).
+    - 2007 pág. 114: "Quadro 18", questões por habilidade, prova amarela.
+    - 1998 pág. 19: questões da prova amarela por competência (I, II, ...); conferir se há também por habilidade.
+    - 2003 pág. 106: tabela por questão com F/M/D (provavelmente fácil/médio/difícil, não habilidade).
+    - 1999-2002 e 2004-2006: não achada pela busca; pode estar em formato que a busca não pegou. Ler o sumário de cada um.
+  - Uso: preencher a habilidade da matriz antiga (5 competências, 21 habilidades) nas questões de 1998-2008. Quem extrair as questões (back) ou fizer as fichas decide como usar; o sistema de várias matrizes já está pedido em `problemas-front-back.md` (Back).
