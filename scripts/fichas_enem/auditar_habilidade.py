@@ -26,7 +26,10 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 from regra10 import COM, RAIZ, _banco, id_da_ficha  # noqa: E402
 
 SAIDA = RAIZ / "docs" / "status" / "revisao_auditoria"
-MATRIZ = json.loads((RAIZ / "data" / "enem" / "matriz_referencia.json").read_text(encoding="utf-8"))
+# Matriz do ENEM 2009 em diante (habilidades por área, dentro de "areas").
+# Pendente: questões de outras matrizes (1998-2008, autorais) devem escolher o arquivo pela
+# habilidade.matriz da questão no banco; por enquanto o auditor só cobre a matriz de 2009.
+MATRIZ = json.loads((RAIZ / "data" / "matrizes" / "enem2009.json").read_text(encoding="utf-8"))["areas"]
 AREAS = {"Ciências da Natureza": "CN", "Ciências Humanas": "CH", "Matemática": "MT", "Linguagens": "LC"}
 
 # Palavras comuns demais para indicar semelhança (comparadas já sem acento e cortadas)

@@ -1,7 +1,64 @@
 # Auditoria dos comentários de redação
 
 Gerado por `python3 scripts/fichas_enem/auditar_redacao.py` (só leitura).
-Comentários: 24; apontamentos: 0.
+Comentários: 37; apontamentos: 12.
+
+## 2007_regular — O desafio de se conviver com a diferença
+
+- ok
+
+## 2008_regular — Ações para preservar a floresta amazônica: possibilidades e limitações
+
+- palavra-chave fora do tema: “escolher uma ação”
+- palavra-chave fora do tema: “Amazônia”
+- palavra-chave fora do tema: “desmatamento”
+
+## 2009_regular — O indivíduo frente à ética nacional
+
+- palavra-chave fora do tema: “responsabilidade”
+
+## 2010_reaplicacao — Ajuda humanitária
+
+- palavra-chave fora do tema: “solidariedade”
+- palavra-chave fora do tema: “vítimas”
+- palavra-chave fora do tema: “catástrofes”
+
+## 2010_regular — O trabalho na construção da dignidade humana
+
+- ok
+
+## 2011_reaplicacao — Cultura e mudança social
+
+- palavra-chave fora do tema: “inclusão”
+
+## 2011_regular — Viver em rede no século XXI: os limites entre o público e o privado
+
+- ok
+
+## 2012_reaplicacao — O grupo fortalece o indivíduo?
+
+- ok
+
+## 2012_regular — O movimento imigratório para o Brasil no século XXI
+
+- ok
+
+## 2013_reaplicacao — Cooperativismo como alternativa social
+
+- palavra-chave fora do tema: “inclusão”
+- palavra-chave fora do tema: “trabalho”
+
+## 2013_regular — Efeitos da implantação da Lei Seca no Brasil
+
+- ok
+
+## 2014_reaplicacao — O que o fenômeno social dos “rolezinhos” representa?
+
+- palavra-chave fora do tema: “juventude”
+
+## 2014_regular — Publicidade infantil em questão no Brasil
+
+- palavra-chave fora do tema: “criança”
 
 ## 2015_reaplicacao — O histórico desafio de se valorizar o professor
 
