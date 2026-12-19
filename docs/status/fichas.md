@@ -199,3 +199,6 @@
   `scripts/fichas_enem/redacao_2000_2006.py` (era `redacao_2001_2006.py`; gera 2000-2006). Repertórios: ECA art. 131 (Conselho
   Tutelar) e LDB art. 4º, I (Planalto, URLs vistas em busca). `redacao.js`: 44 comentários. `comentarios.py`: 0 erro. Nada
   publicado. Faltam só 1998 e 1999 (aguardando a correção).
+- 19/12/2026: **Feitos os 2 ajustes pedidos pela revisão (redação 2002-2006)** em `scripts/fichas_enem/redacao_2000_2006.py`:
+  2003 "A imagem do “jogo” vem do texto 3 (Jurandir Freire Costa)"; 2005 sem "direitos" nas palavras-chave. Regenerado,
+  `empacotar.py` e `comentarios.py` (0 erro). Nada publicado. Segue pendente o ajuste de palavras-chave de 2007-2014.
