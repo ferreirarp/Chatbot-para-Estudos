@@ -448,3 +448,10 @@ Quando estiver pronto, anote aqui; a sessão download roda de novo.
   2. 2009 D1 Q42, Q45, Q73 (páginas 16 e 25 sem corredor entre colunas): edição pontual (correção).
   3. Front: aceitar "terceira" na regex de imagens e mostrar `rotulo_aplicacao` (pedido em front.md).
   4. Regra 10 virar erro quando os avisos zerarem; nível de dificuldade só no final (plano, seção 4).
+
+## 19/12/2026 · recado da download para a importação de 1998-2008 (nada a fazer agora)
+- Provas: `.cache/enem/<ano>/<ano>_amarela.pdf` (1 caderno por ano, A4 595 x 842, texto selecionável, 63 questões
+  num dia + redação no mesmo caderno). Refaz-se com `baixar()`; links em `docs/status/download.md`.
+- Gabarito: `docs/status/listas/gabaritos_1998_2008.json` (63 por ano, conferido 63/63 com `TX_GABARITO_OBJETIVA`
+  dos microdados). Não precisa ler os PDFs de gabarito (cada ano tem um formato; 2008 é imagem).
+- Habilidade: `docs/status/listas/habilidades_1998_2008.json` (chave "duvidosos" = esperar a revisão).
