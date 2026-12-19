@@ -189,7 +189,7 @@ tela de redação avisar que o tema de 2008 é resumo nosso.
     razão dos volumes dá 1/4 (D); o INEP descartou o item da nota. Gabarito mantido. A tela de dúvidas (front) precisa aceitar o tipo novo.
   - Defeitos de back registrados em `docs/status/problemas-front-back.md` (19/12).
 
-## Pedido da redação (18/12/2026): revisar a proposta de redação de 2004 (regular)
+## Pedido da redação (18/12/2026): revisar a proposta de redação de 2004 (regular) — CONCLUÍDO em 19/12 (liberada; nenhuma correção)
 - `data/redacao/propostas/2004_regular.json` contra `data/redacao/img/2004_regular_p1.png` e o recorte
   `2004_regular_texto1.png`. Tema "Como garantir a liberdade de informação e evitar abusos nos meios de comunicação?".
 - Texto 1: quadrinho de Caco Galhardo, sem falas; só `descricao` nossa (conferir se está fiel).
@@ -202,3 +202,12 @@ tela de redação avisar que o tema de 2008 é resumo nosso.
 - Texto 1: quadro "Números do pânico" (Época), imagem transcrita; conferir os números. Textos 2-3 (Kehl, Jurandir
   Costa) e instruções comparados por script com o PDF: nenhuma palavra diferente. Numeração 1-3 é nossa.
 - Nesta prova, "Ao desenvolver o tema..." é o 1º item das Instruções (ficou em `instrucoes`, não em `proposta`).
+- 19/12/2026: **proposta de redação de 2004 (regular) revisada e LIBERADA para comentar.** `comparar_redacao.py 2004 2004`: nenhuma diferença; conferida à vista contra `2004_regular_p1.png`: tema, 5 textos e fontes, proposta e 5 observações batem; a descrição do quadrinho (texto 1) corresponde à imagem e o recorte está inteiro. Texto 5 sem `fonte` está certo (a referência vem na frase de abertura). Numeração 1-5 é nossa. **Nenhuma correção.** Nada publicado.
+
+## Pedido da redação (19/12/2026): revisar a proposta de redação de 2002 (regular)
+- `data/redacao/propostas/2002_regular.json` contra `data/redacao/img/2002_regular_p1.png` e o recorte
+  `2002_regular_texto1.png`. Tema "O direito de votar: como fazer dessa conquista um meio para promover as
+  transformações sociais de que o Brasil necessita?".
+- Texto 1: foto do comício das Diretas Já; a legenda da prova virou `fonte`; `descricao` nossa. Textos 2-5
+  (Iara Bernardi, Chauí, Bobbio, Forastieri) comparados por script com o PDF: só diferem "vota-do" e
+  "re-presentantes", hifenização de fim de linha desfeita. Numeração 1-5 é nossa.
