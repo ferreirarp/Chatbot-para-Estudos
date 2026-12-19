@@ -29,6 +29,24 @@ Em todas: comparação antes/depois com `scripts/ferramentas/comparar_extracao`,
 - A sessão download usa o mesmo extrator: avisar no status dela antes de mudança grande.
 - PDFs ficam em `.cache/enem` (fora do git); baixar com `scripts/ferramentas/baixar_provas.py`.
 
+## 19/12/2026 (back): várias matrizes de habilidades — ETAPA 2 PRONTA (pasta de matrizes e campo `matriz`)
+- `data/enem/matriz_referencia.json` → `data/matrizes/enem2009.json` (git mv), com `id`, `nome`, `fonte`,
+  `por_area: true` e as habilidades em `"areas"`. Matriz nova = arquivo novo na pasta (sem área: `por_area:
+  false` e `"habilidades": {código: {texto, competencia}}`).
+- `scripts/gerar_banco.py`: `carregar_matrizes()`, `matriz_da_prova(ano)` (<= 2008 → enem1998, senão
+  enem2009) e `montar_habilidade()`; a habilidade ganha `matriz`. Para enem2009 a `chave` continua "CN H17";
+  outras matrizes usam "<matriz> H<n>". Autorais: `"matriz"` na questão ou na coleção (padrão enem2009).
+  Matriz ou código inexistente vira aviso.
+- `scripts/importar_microdados.py`: grava em `data/matrizes/enem2009.json`, trocando só `"areas"` (não
+  testado com download real: o container não baixa os pacotes do INEP agora; lógica simples).
+- **Comparação:** banco gerado com o código antigo × novo, mesmas fichas: 6305 questões nas duas; 5194 com
+  habilidade só ganharam `matriz: "enem2009"`; 1111 idênticas; resto do arquivo igual; nenhum aviso novo.
+  Banco salvo não foi regerado (fica para o fechamento da revisão).
+- Pedidos: revisão (`auditar_habilidade.py` lê o caminho antigo), fichas (`comentarios_enem.md` cita o
+  caminho antigo), front (`problemas-front-back.md`, só quando houver outra matriz).
+- **Próximo (etapa 3):** criar `data/matrizes/enem1998.json` a partir do documento oficial da matriz de
+  1998-2008 (5 competências, 21 habilidades); verificar o formato dos códigos no documento.
+
 ## 19/12/2026 (back): várias matrizes de habilidades — ETAPA 1 (levantamento) PRONTA, nada mudado
 Pedido da Roberta (18-19/12): o sistema de habilidades precisa aceitar outras matrizes (1998-2008, outras
 fontes, as dela). Começo por aqui, antes das provas de 1998-2008.

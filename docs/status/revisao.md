@@ -205,3 +205,7 @@
   - `scripts/comentarios.py`: 4 460 fichas, 0 erro.
   - Próximo: 2015 1º dia (CH e CN), quando a sessão fichas entregar; e os 13 comentários de
     redação 2007-2014, quando escritos.
+- 19/12/2026 · pedido da back: a matriz de habilidades mudou de lugar: `data/enem/matriz_referencia.json` →
+  `data/matrizes/enem2009.json`, com as habilidades dentro de `"areas"`. `scripts/fichas_enem/auditar_habilidade.py`
+  (linha 29) ainda lê o caminho antigo e para com erro. Conserto: ler `data/matrizes/enem2009.json` e usar `["areas"]`.
+  Com outras matrizes (1998-2008, autorais), usar `habilidade.matriz` da questão no banco para escolher o arquivo.

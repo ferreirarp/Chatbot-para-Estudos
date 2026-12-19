@@ -131,3 +131,6 @@
   - Para revisar (escolha do subagente): Q24 classificada como Geografia/"Vida urbana" com Era Vargas em segundo.
   - **2015 completo nas fichas** (D1 e D2, regular e 2ª aplicação), todas `revisado: false`. Próxima frente:
     os 13 comentários de redação (2007-2014), conforme a Roberta decidir.
+- 19/12/2026 · aviso da back: a matriz de habilidades agora fica em `data/matrizes/enem2009.json` (antes
+  `data/enem/matriz_referencia.json`); `docs/comentarios_enem.md` (linha 44) cita o caminho antigo. No banco,
+  a habilidade de cada questão ganhou o campo `matriz` ("enem2009"); `regra10.py` e `comentarios.py` não mudam.
