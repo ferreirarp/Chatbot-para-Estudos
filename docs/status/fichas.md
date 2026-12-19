@@ -200,3 +200,6 @@
   Tutelar) e LDB art. 4º, I (Planalto, URLs vistas em busca). `redacao.js`: 44 comentários. `comentarios.py`: 0 erro. Nada
   publicado. Faltam só 1998 e 1999 (aguardando a correção).
 - 19/12/2026 (correção): propostas de redação de **1999 e 1998 (regular) revisadas e liberadas para comentar** (ver `docs/status/correcao.md`). Nenhuma mudança. Com isso, todas as propostas de 1998 a 2026 estão liberadas.
+- 19/12/2026: **Feitos os 2 ajustes pedidos pela revisão (redação 2002-2006)** em `scripts/fichas_enem/redacao_2000_2006.py`:
+  2003 "A imagem do “jogo” vem do texto 3 (Jurandir Freire Costa)"; 2005 sem "direitos" nas palavras-chave. Regenerado,
+  `empacotar.py` e `comentarios.py` (0 erro). Nada publicado. Segue pendente o ajuste de palavras-chave de 2007-2014.
