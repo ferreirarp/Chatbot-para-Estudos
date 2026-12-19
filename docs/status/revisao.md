@@ -205,6 +205,21 @@
   - `scripts/comentarios.py`: 4 460 fichas, 0 erro.
   - Próximo: 2015 1º dia (CH e CN), quando a sessão fichas entregar; e os 13 comentários de
     redação 2007-2014, quando escritos.
+- 19/12/2026: **2015 1º dia revisado (CH e CN; regular CD1 e 2ª aplicação CD9, 180 fichas).**
+  Nada corrigido, nada publicado. **Com isso, 2015 inteiro está revisado** (4 provas, 370 fichas);
+  falta só o sim da dona para publicar.
+  - Habilidade: `auditar_habilidade.py 2015_regular_D1_CD1`: 90 com habilidade, 0 apontadas
+    (relatório das publicadas restaurado com `git checkout` depois). 2ª aplicação: sem habilidade
+    do INEP no banco (regra 10 não se aplica).
+  - Amostra lida (`random.Random(2015)`: 8 de CH e 2 de CN por prova; CN já tinha contas
+    refeitas pela sessão fichas): reg 5, 6, 11, 13, 14, 17, 33, 39, 54, 84; rea as mesmas
+    posições + Q24 (pedido da sessão fichas). 21 de 21 ok. Rea Q11: valores da tabela conferidos
+    na imagem (70 827 em 1849; 1 234 em 1852).
+  - Rea Q24 (classificação): Geografia "Formas de organização social... ação do Estado" e História
+    em segundo. O tema (código de posturas, disciplina do tempo urbano nos anos 1930-40) cabe nos
+    dois; mantida. Não é erro.
+  - `scripts/comentarios.py`: 0 erro.
+  - Próximo: os 13 comentários de redação 2007-2014, quando a sessão fichas escrever.
 - 19/12/2026 · pedido da back: a matriz de habilidades mudou de lugar: `data/enem/matriz_referencia.json` →
   `data/matrizes/enem2009.json`, com as habilidades dentro de `"areas"`. `scripts/fichas_enem/auditar_habilidade.py`
   (linha 29) ainda lê o caminho antigo e para com erro. Conserto: ler `data/matrizes/enem2009.json` e usar `["areas"]`.
