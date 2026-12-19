@@ -203,3 +203,8 @@
 - 19/12/2026: **Feitos os 2 ajustes pedidos pela revisão (redação 2002-2006)** em `scripts/fichas_enem/redacao_2000_2006.py`:
   2003 "A imagem do “jogo” vem do texto 3 (Jurandir Freire Costa)"; 2005 sem "direitos" nas palavras-chave. Regenerado,
   `empacotar.py` e `comentarios.py` (0 erro). Nada publicado. Segue pendente o ajuste de palavras-chave de 2007-2014.
+- 19/12/2026: **Feito o ajuste de palavras-chave de 2007-2014** pedido pela revisão, em `scripts/fichas_enem/redacao_2007_2014.py`:
+  tirados 2009 "responsabilidade"; 2010 rea "solidariedade", "vítimas", "catástrofes"; 2011 rea "inclusão"; 2013 rea "inclusão",
+  "trabalho"; 2014 rea "juventude". `auditar_redacao.py`: esses 5 agora "ok" (relatório da revisão não commitado aqui, é da área
+  revisão). `comentarios.py`: 0 erro. Nada publicado. Aviso: o auditor aponta "criança e adolescente" em 2000 e "direitos" em 2001
+  (fora do pedido; a revisão decide).
