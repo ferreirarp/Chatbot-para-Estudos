@@ -149,3 +149,38 @@
   (todos liberados pela correção; ver `correcao.md`). Copiar o padrão de `scripts/fichas_enem/redacao_2007_2014.py` num script novo
   (ex.: `redacao_2002_2006.py`), repertórios só com URL vista em busca, depois `python3 scripts/redacao/empacotar.py`,
   `python3 scripts/comentarios.py` e commit.  Nada em andamento; tudo no GitHub.
+
+- 19/12/2026: **Comentários de redação 2002-2006 escritos (5, todos regulares)** em `data/redacao/comentarios/<id>.json`,
+  todos `revisado: false`. Script: `scripts/fichas_enem/redacao_2001_2006.py` (era `redacao_2002_2006.py`) (rodar e depois `python3 scripts/redacao/empacotar.py`).
+  `redacao.js`: 42 comentários (eram 37); propostas inalteradas. `comentarios.py`: 0 erro.
+  - Repertórios só com URL vista em busca: Constituição (TSE), Ficha Limpa, Estatuto do Desarmamento (compilado), Marco Civil,
+    ECA, Política Nacional do Livro (Lei 10.753) e Política Nacional de Leitura e Escrita (Lei 13.696), todos no Planalto.
+  - Cada comentário avisa ao professor que os critérios de correção mudaram desde a prova; os repertórios posteriores à prova
+    estão sinalizados no "Para o professor".
+  - Sobra: 1999, 2000 e 2001 têm proposta sem comentário. 2001 feita depois (entrada abaixo). `data/redacao/pacotes/` aparece
+    como não rastreado no git (a doc diz "fora do git"; falta no .gitignore; já registrado em `problemas-front-back.md`, Back, 18/12). Não commitado. Nada publicado.
+- 19/12/2026 (correção): proposta de redação de **2001 (regular) revisada e liberada para comentar** (ver `docs/status/correcao.md`). Falas da tirinha conferidas. Lembrete: 2006 também já está liberada (desde 18/12).
+- 19/12/2026 (correção): proposta de redação de **2000 (regular) revisada e liberada para comentar** (ver `docs/status/correcao.md`). Nenhuma mudança.
+- 19/12/2026: **Pausa (sessão longa). Retomar aqui numa sessão nova:** comentários de redação de 2003, 2004 e 2005
+  (liberados pela correção em 19/12). Copiar o padrão de `scripts/fichas_enem/redacao_2007_2014.py` num script novo
+  (ex.: `redacao_2003_2005.py`), repertórios só com URL vista em busca, depois `python3 scripts/redacao/empacotar.py`,
+  `python3 scripts/comentarios.py` e commit. 2006 só depois que a correção liberar. Nada em andamento; tudo no GitHub.
+
+- 19/12/2026 · **pedido da revisão (comentários de redação 2007-2014):** revisados, sem erro de conteúdo. Um ajuste
+  sugerido, a fazer no seu script `scripts/fichas_enem/redacao_2007_2014.py` (a revisão não editou o JSON para a
+  correção não sumir quando o script rodar de novo): `palavras_chave` deve trazer só termos do tema (`docs/redacao.md`:
+  "os termos que não podem sumir do texto"; os 24 de 2015-2026 seguem isso). Tirar os interpretativos:
+  2009 "responsabilidade"; 2010 reaplicação "solidariedade", "vítimas", "catástrofes"; 2011 reaplicação "inclusão";
+  2013 reaplicação "inclusão", "trabalho"; 2014 reaplicação "juventude". Manter 2008 (tema é resumo nosso; termos vêm
+  da proposta) e 2014 regular "criança" (= "infantil"). Conferir com `python3 scripts/fichas_enem/auditar_redacao.py`.
+- 19/12/2026: **Comentário de redação 2001 (regular) escrito**, `revisado: false`, no mesmo script (renomeado para
+  `scripts/fichas_enem/redacao_2001_2006.py`). Repertórios: Constituição (TSE) e Lei 6.938/1981, Política Nacional do Meio
+  Ambiente (Planalto, URL vista em busca). `redacao.js`: 43 comentários. `comentarios.py`: 0 erro. Nada publicado.
+  - Faltam comentários de 1999, 2000 e de outras propostas antigas que a correção ainda for liberando.
+
+- 19/12/2026 · **pedido da revisão (comentários de redação 2002-2006):** revisados; sem erro de fato. Dois ajustes,
+  no seu script de geração (não editei o JSON):
+  - 2003 `entender_o_tema`: "A expressão “regras desse jogo” vem do texto 3" é impreciso: o texto 3 (Jurandir
+    Freire Costa) fala em "jogo da violência" e "parar um jogo"; "regras" só aparece no tema. Sugestão: "A imagem
+    do “jogo” vem do texto 3 (Jurandir Freire Costa): ...".
+  - 2005 `palavras_chave`: tirar "direitos" (interpretativo, como os 7 de 2007-2014 acima). Manter "criança".

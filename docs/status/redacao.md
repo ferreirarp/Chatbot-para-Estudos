@@ -80,13 +80,17 @@ formato em `docs/redacao.md`. A sessão front pode implementar (o status do fron
 - 19/12/2026: **2001 pronta** ("Desenvolvimento e preservação ambiental: como conciliar os interesses em conflito?";
   `_manual`; tirinha de Caulos transcrita; textos conferidos por script). Revisão pedida à correção.
 - 19/12/2026: **2000 pronta** ("Direitos da criança e do adolescente: como enfrentar esse desafio nacional?";
-  `_manual`; charge de Angeli transcrita; textos conferidos por script). Revisão pedida à correção. Próximo: 1999
-  (pág. 1 do PDF, dividindo a página com questões).
+  `_manual`; charge de Angeli transcrita; textos conferidos por script). Revisão pedida à correção.
+- 19/12/2026: **1999 pronta** ("Cidadania e participação social"; `_manual`; tirinha de Henfil transcrita; textos
+  conferidos por script). A pág. 1 do PDF é só da redação (não divide com questões). Revisão pedida à correção.
+- 19/12/2026: **1998 pronta** ("Viver e aprender"; `_manual`; fonte do PDF deslocada 29 posições, decodificada só
+  para conferir; cabeçalho "ENEM/98" confirma o ano). Revisão pedida à correção.
+  **Propostas concluídas: 1998 a 2026 (46).** Nada mais a baixar até entrar prova nova no banco.
 
 ### Resumo para a próxima sessão (antes de compactar, 18/12/2026)
-- Feito: propostas de 2006 a 2026 (44; 2006 a 2000 depois deste resumo). Revisão pedida à correção (2015 a 2007); comentários são da sessão de
+- Feito: propostas de 2006 a 2026 (46; 2006 a 1998 depois deste resumo). Revisão pedida à correção (2015 a 2007); comentários são da sessão de
   fichas (pedido em `fichas.md`). Nada publicado.
-- **Falta: 1999 e 1998** (só a prova amarela). PDFs já registrados em `scripts/redacao/fontes.py` e baixados por
+- **Falta: nada** (1998 a 2026 prontas) (só a prova amarela). PDFs já registrados em `scripts/redacao/fontes.py` e baixados por
   `python3 scripts/redacao/fontes.py`; página em `rascunho.PAGINAS_FIXAS` (2000-2006: pág. 2 do PDF; 1998-1999:
   pág. 1, no topo, dividindo a página com as questões).
 - Método que funcionou em 2007-2009: `python3 scripts/redacao/rascunho.py <id>` (imagem + `.cache/redacao/<id>.txt`),
@@ -98,11 +102,9 @@ formato em `docs/redacao.md`. A sessão front pode implementar (o status do fron
   PDF ilegível, transcrever da imagem); textos sem número na prova recebem 1, 2, 3.
 
 ### Decisões pendentes e sugestões que só estavam no chat (18/12/2026, antes do /clear)
-- **Precisa do sim da Roberta (links de 1999, 2001-2007):** o padrão `.../provas/<ano>/<ano>_amarela.pdf` só apareceu
-  em busca para 1998, 2000 e 2008. Para os outros anos o link foi testado no servidor do INEP e aceito porque o PDF
-  baixou e a capa é do ano certo — exceção à regra "nunca montar URL à mão". Se ela não aceitar, trocar `fonte_pdf`
-  desses anos por um link visto em busca (ou deixar sem link). **1998:** a capa tem fonte embaralhada; o ano ainda
-  precisa ser conferido na imagem da página quando 1998 for feito.
+- **Links de 1999, 2001-2007: ACEITOS pela Roberta em 19/12/2026.** O padrão `.../provas/<ano>/<ano>_amarela.pdf`
+  só apareceu em busca para 1998, 2000 e 2008; nos outros anos o link foi testado no INEP (PDF baixou, capa do ano
+  certo). Exceção à regra "nunca montar URL à mão" aprovada só para esses links. **1998:** ano conferido ("ENEM/98").
 - **2008 sem tema escrito na prova:** o campo `tema` ("Ações para preservar a floresta amazônica: possibilidades e
   limitações") é resumo nosso do pedido. Avisado no pedido à correção.
 - **Temas em maiúsculas (2010-2012) e com Iniciais Maiúsculas (2010):** gravados em letra normal no campo `tema`; o
@@ -114,3 +116,4 @@ formato em `docs/redacao.md`. A sessão front pode implementar (o status do fron
   `recortar.py <id>` e `empacotar.py` depois.
 - **Pendência de back** (já em `problemas-front-back.md`): linha `data/redacao/pacotes/` no `.gitignore`.
 - **Fora do banco, não baixadas:** 2014 3ª aplicação e 2016 2ª aplicação (a redação acompanha o banco de questões).
+- 19/12/2026 (correção): 2001 revisada e liberada. Sugestão (opcional): em `2001_regular.json`, texto 1, `descricao`: "pousa diante de um toco de árvore cortada" → "chega voando diante de um toco de árvore cortada" (no último quadro o pássaro está voando). Se mudar, avise em `docs/status/fichas.md`.

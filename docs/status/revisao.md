@@ -229,3 +229,22 @@
   - 2002: uma destas H2 deve ser H3: Q3, Q12, Q13, Q61.
   - 2004: Q22 sem número; ela é H5 ou H16, e uma destas H18 é a outra: Q21, Q23, Q24, Q49.
   - 2000: uma destas H18 deve ser H19: Q17, Q29, Q31, Q33.
+- 19/12/2026: **`auditar_habilidade.py` consertado** (pedido da back): lê `data/matrizes/enem2009.json` ["areas"]
+  (conteúdo idêntico à matriz antiga, conferido). Mesmo resultado de antes em 2015 reg D1 (0 apontadas). Fica
+  pendente escolher a matriz pela `habilidade.matriz` da questão quando entrarem 1998-2008 e as autorais.
+- 19/12/2026: **Comentários de redação 2007-2014 revisados (13).** Sem erro de conteúdo; nada editado; nada
+  publicado. Método igual ao de 2015-2026: `auditar_redacao.py` + leitura de cada um contra a proposta (2008:
+  conferido com o texto inteiro da proposta: 3 ações, "possibilidades e limitações", "sem ferir os direitos
+  humanos"; o comentário avisa que o tema é resumo nosso). Fatos dos repertórios conferidos pelo conhecimento geral
+  (datas e artigos de leis); não houve afirmação duvidosa que pedisse busca. Links não testados (rede bloqueada).
+  - Auditor: 12 "palavra-chave fora do tema". 7 interpretativas viraram pedido no status de fichas (ajuste no
+    script dela, `redacao_2007_2014.py`, para a correção não ser desfeita); 2008 e "criança" mantidas.
+  - Minhas 5 correções de 18/12 (2015-2026) continuam no JSON (conferido).
+  - Próximo: comentários de 2003-2006 quando escritos; 1998-2008 (questões) quando importados.
+- 19/12/2026: **Comentários de redação 2002-2006 revisados (5).** Sem erro de fato; nada editado; nada publicado.
+  Leitura contra a proposta; números e citações dos textos motivadores conferidos nos arquivos das propostas
+  (2003: R$ 102 bi = 5× MEC; 2005: 5,438 milhões, Nordeste 42,2%; 2006: Scliar "entrei na universidade";
+  2004: art. 5º IX e X). Leis citadas conferidas pelo conhecimento geral. Links não testados.
+  - 2 ajustes pedidos no status de fichas (script dela): 2003 "a expressão ‘regras desse jogo’ vem do texto 3"
+    (o texto 3 só fala em "jogo"); 2005 palavra-chave "direitos" (interpretativa).
+  - Próximo: comentário de 2001 (e 1998-2000) quando escritos.
