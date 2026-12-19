@@ -131,3 +131,10 @@
   - Para revisar (escolha do subagente): Q24 classificada como Geografia/"Vida urbana" com Era Vargas em segundo.
   - **2015 completo nas fichas** (D1 e D2, regular e 2ª aplicação), todas `revisado: false`. Próxima frente:
     os 13 comentários de redação (2007-2014), conforme a Roberta decidir.
+
+- 19/12/2026: **Comentários de redação 2007-2014 escritos (13)**: 2007, 2008, 2009 (regular) e 2010-2014 (regular e
+  reaplicação), em `data/redacao/comentarios/<id>.json`, todos `revisado: false`. Script: `scripts/fichas_enem/redacao_2007_2014.py`
+  (rodar e depois `python3 scripts/redacao/empacotar.py`). `redacao.js`: 37 comentários (eram 24); propostas inalteradas.
+  - Repertórios só com leis e documentos vistos em busca (Planalto, TSE para a Constituição, MPF, Conanda via MPBA,
+    CDC art. 37 via LegJur). 2008: o comentário avisa que o tema é resumo nosso e que a prova pede escolher 1 de 3 ações.
+  - Faltam: 2003-2006 (propostas ainda em revisão na correção; ver `correcao.md`). Nada publicado.
