@@ -95,3 +95,26 @@
   - Páginas: 1998 21, 1999 19, 2000 13, 2001 12, 2002 23, 2003 23, 2004 22, 2005 23, 2006 20, 2007 20, 2008 20. A redação está no mesmo caderno (proposta nas primeiras páginas ou no fim).
   - **O gabarito NÃO está nos PDFs** (a palavra só aparece nas instruções da capa). Próximo passo: ver se os microdados de 1998-2008 do Inep trazem o gabarito (como o ITENS_PROVA fez em 2009-2011); se não, procurar gabarito oficial em outra página do Inep.
   - Formato antigo: 63 questões num dia só (contagem por ano a conferir na extração) e matriz de 5 competências / 21 habilidades (já anotado em `problemas-front-back.md`, Back).
+- 18/12/2026: **1998-2008: gabarito encontrado e conferido.**
+  - Cada pacote de microdados (`microdados_enem_<ano>.zip`, mesmo link de `URL_MICRODADOS`) traz a pasta "PROVAS E GABARITOS" com a prova amarela e o **gabarito amarelo em PDF**. Lidos sem baixar o pacote (`ArquivoRemoto`); gabaritos e dicionários gravados em `.cache/enem/<ano>/microdados/` (fora do git).
+  - Conferência: os microdados trazem `TX_GABARITO_OBJETIVA` por candidato e `CO_PROVA` (cor: "A" = amarela até 2004; "1" = Prova 1 amarela de 2005 em diante). 1998-2007: PDF e microdados batem 63/63 em todos os anos. 2008: o PDF do gabarito é imagem; lido na imagem, bate 63/63 com o código "1".
+  - Resultado no repositório: `docs/status/listas/gabaritos_1998_2008.json` (63 respostas por ano, nenhuma anulada).
+  - Cuidados: o pacote de 2004 tem o gabarito com nome errado (`ENEM_2005_GAB1_AMARELA.pdf`), mas o conteúdo é de 2004. Formatos diferentes por ano (2006 em linhas horizontais; 2008 imagem): por isso a lista em JSON, para a back não precisar ler esses PDFs.
+  - Os pacotes também têm o "Relatório pedagógico" de cada ano (útil para a habilidade de cada questão na matriz antiga de 21 habilidades); não baixado.
+  - A área download não tem mais nada de 1998-2008 a buscar: provas, redações (no mesmo caderno) e gabaritos localizados. Próximo passo é da back: perfil de página A4 e extrator para 63 questões num dia (já pedido em `problemas-front-back.md`, Back).
+- 18/12/2026: **1998-2008: relatórios pedagógicos baixados** (pedido da Roberta).
+  - Tirados do pacote de microdados de cada ano (`ArquivoRemoto`, sem baixar o pacote inteiro) para `.cache/enem/<ano>/microdados/Relatorio_pedagogico_enem_<ano>.pdf` (fora do git; refazem-se do mesmo jeito).
+  - Todos com texto selecionável. Páginas: 1998 77, 1999 174, 2000 161, 2001 155, 2002 192, 2003 198, 2004 174, 2005 188, 2006 181, 2007 201, 2008 307.
+  - Tabela habilidade → questões (prova amarela), achada por busca automática, ainda não lida por inteiro:
+    - 2008 pág. 148: "Questões (prova amarela)" por habilidade, com as 5 competências (ex.: H1 = Q22, Q44, Q50).
+    - 2007 pág. 114: "Quadro 18", questões por habilidade, prova amarela.
+    - 1998 pág. 19: questões da prova amarela por competência (I, II, ...); conferir se há também por habilidade.
+    - 2003 pág. 106: tabela por questão com F/M/D (provavelmente fácil/médio/difícil, não habilidade).
+    - 1999-2002 e 2004-2006: não achada pela busca; pode estar em formato que a busca não pegou. Ler o sumário de cada um.
+  - Uso: preencher a habilidade da matriz antiga (5 competências, 21 habilidades) nas questões de 1998-2008. Quem extrair as questões (back) ou fizer as fichas decide como usar; o sistema de várias matrizes já está pedido em `problemas-front-back.md` (Back).
+- 19/12/2026: **habilidade (matriz antiga) por questão, 1998-2008**, tirada dos relatórios pedagógicos → `docs/status/listas/habilidades_1998_2008.json`.
+  - Onde está: seção "Análise pedagógica dos itens"; depois de cada questão vem a linha "Habilidade N" (2001-2008), na ordem da prova amarela.
+  - **Confirmados:** 2003 (63 linhas, cada habilidade 3 vezes), 2007 (igual ao Quadro 18, 63/63) e 2008 (igual à tabela da pág. 148, 63/63).
+  - **Provisórios** (sequência lida, com desvio na contagem de 3 por habilidade; falta conferir questão por questão): 2001, 2002, 2004, 2005 e 2006 (2005 e 2006 com só 62 linhas).
+  - **Não extraídos:** 1998 (tabela pág. 19 e menções "H1".."H21"), 1999 (Anexo 4, pág. 175; análise dos itens, pág. 85), 2000 (a busca não achou).
+  - Próximo passo, se a Roberta quiser: resolver os provisórios casando o número da questão com a linha "Habilidade N" na própria página (e não pela ordem), depois 1998-2000.

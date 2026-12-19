@@ -1,15 +1,17 @@
 # Situação: sessão correção (ENEM 2)
 
-## Para retomar depois do /clear (18/12/2026, depois da 2014 3ª aplicação)
+## Para retomar depois do /clear (19/12/2026, depois da 2011 2ª aplicação)
 **Estado:** nada pendente na correção. Nada publicado (regra: só com a revisão completa e o sim da Roberta).
 - Questões **2011-2026** corrigidas. Revisão das **publicadas (2016-2026)** feita em 18/12: 28 questões corrigidas
   em `edicoes.json` (lista e método em `docs/status/listas/revisao_publicadas_2016_2026.md`).
 - Propostas de redação **2007-2026** revisadas e liberadas para a sessão de fichas comentar (nenhuma mudou).
 - **2014 3ª aplicação corrigida** em 18/12 (35 questões em `edicoes.json`; detalhe no fim do arquivo).
-- Banco `data/banco_questoes.js` regerado em 18/12: 6120 questões (5935 + 185 da 2014 3ª), sem os anos não corrigidos.
+- **2011 2ª aplicação corrigida** em 19/12 (32 questões em `edicoes.json`; detalhe no fim do arquivo).
+- Proposta de redação **2006** revisada e liberada (18/12, sem mudanças).
+- Banco `data/banco_questoes.js` regerado em 19/12: 6305 questões (6120 + 185 da 2011 2ª), sem os anos não corrigidos.
 
 **Próximo passo (quando houver):** corrigir o que o download marcar "pronto para correção" em `docs/status/download.md`
-— **já liberados e ainda não corrigidos: 2011 2ª aplicação (próximo, ordem descendente), 2010 (regular e 2ª) e 2009
+— **já liberados e ainda não corrigidos: 2010 (regular e 2ª aplicação; próximo, ordem descendente) e 2009
 regular** (listas de suspeitas em `docs/status/download.md`, entradas de 16-18/12). Depois:
 propostas de redação novas que a sessão de redação pedir aqui. Ordem dos anos antigos (1998-2008) vem depois.
 
@@ -20,6 +22,8 @@ propostas de redação novas que a sessão de redação pedir aqui. Ordem dos an
 - `ocr_figuras.py`, `ocr_redacao.py`: OCR (precisa `apt-get install -y tesseract-ocr tesseract-ocr-por`, some a cada container).
 - `folha_figuras.py`: folhas de contato; `ver_pdf.py`: imagem da coluna da questão no PDF.
 - `editar.py` (`editar(id, campos, nota)`, `origem(id)`): grava em `edicoes.json`.
+- `aj.py`: `blocos(id)` (caminhos completos), `gravar_blocos(id, blocos, nota)`, `alt_texto(id, {letra: texto}, nota)`.
+- `painel.py [pasta/] <ids>`: imagem com a coluna do PDF ao lado das figuras extraídas (conferência à vista).
 - `refazer_figura.py`: `refazer()` (tira linha de texto do topo da figura), `recortar_entre()` (recorta entre dois
   textos na coluna), `recortar_largo()` (figura da largura da página), `limpar_bordas()`.
 - `comparar_redacao.py`: proposta de redação × PDF.
@@ -172,3 +176,29 @@ tela de redação avisar que o tema de 2008 é resumo nosso.
 - Texto 1 é o infográfico do IBGE (imagem): números transcritos e `descricao` nossa; conferir os percentuais.
   Textos 2-4 (Xisto, Marin, ECA) comparados por script com o PDF: nenhuma palavra diferente.
 - Grafia original mantida ("idéias", "delinqüentes", "5.438 milhões", que é assim na prova).
+- 19/12/2026: **2011 2ª aplicação (D1 CD3, D2 CD6) corrigida; banco regenerado** (6305 questões; nos outros anos só muda `dificuldade`, 1065,
+  e entram 20 comentários de 2015 regular D1 que a sessão de fichas já tinha gravado). Prova acrescentada a `provas_liberadas.txt`. Nada publicado.
+  - Método: comparação texto × PDF nas 185 (11 avisos, alarmes falsos de página larga); painel PDF × figuras das 72 questões com figura ou
+    alternativa-imagem, todas vistas; varredura de texto nas 185; `checar.py 2011` (avisos conferidos). Sem amostra visual extra das só-texto.
+  - 32 corrigidas (D1 6, D2 26). Graves: D2 Q107-Q108 sem a pintura de Léger (o texto-base foi parar na alternativa E da Q106; figura
+    recortada e copiada nas duas); alternativas inteiras dentro do enunciado como figura(s), recortadas por alternativa: D1 Q085 Q090, D2
+    Q153 Q163 Q167 Q180. Fórmula/fração/potência como figura → texto: D1 Q050 Q082, D2 Q146 Q148 Q149 Q159 Q162 Q165 Q171 Q176.
+    Fonte ou rótulo dentro do recorte: D1 Q027, D2 Q091-inglês Q092-inglês Q092-espanhol Q112 Q123 Q128 Q134 Q137. Outros: D1 Q073 (fórmula do
+    PVC partida), D2 Q102 (legendas misturadas), Q170 (figura duplicada), Q179 (setas U+20D7).
+  - **Dúvida para a Roberta** (em `data/enem/edicoes/duvidas.json`, tipo novo `gabarito_divergente`): D2 Q163, gabarito oficial B (= 1), mas a
+    razão dos volumes dá 1/4 (D); o INEP descartou o item da nota. Gabarito mantido. A tela de dúvidas (front) precisa aceitar o tipo novo.
+  - Defeitos de back registrados em `docs/status/problemas-front-back.md` (19/12).
+
+## Pedido da redação (18/12/2026): revisar a proposta de redação de 2004 (regular)
+- `data/redacao/propostas/2004_regular.json` contra `data/redacao/img/2004_regular_p1.png` e o recorte
+  `2004_regular_texto1.png`. Tema "Como garantir a liberdade de informação e evitar abusos nos meios de comunicação?".
+- Texto 1: quadrinho de Caco Galhardo, sem falas; só `descricao` nossa (conferir se está fiel).
+  Textos 2-5 comparados por script com o PDF: nenhuma palavra diferente. Numeração 1-5 é nossa.
+- Texto 5 (incisos do art. 5º da Constituição) ficou com `fonte` vazia: a prova põe a referência na frase de abertura.
+
+## Pedido da redação (19/12/2026): revisar a proposta de redação de 2003 (regular)
+- `data/redacao/propostas/2003_regular.json` contra `data/redacao/img/2003_regular_p1.png` e o recorte
+  `2003_regular_texto1.png`. Tema "A violência na sociedade brasileira: como mudar as regras desse jogo?".
+- Texto 1: quadro "Números do pânico" (Época), imagem transcrita; conferir os números. Textos 2-3 (Kehl, Jurandir
+  Costa) e instruções comparados por script com o PDF: nenhuma palavra diferente. Numeração 1-3 é nossa.
+- Nesta prova, "Ao desenvolver o tema..." é o 1º item das Instruções (ficou em `instrucoes`, não em `proposta`).
