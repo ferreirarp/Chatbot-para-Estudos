@@ -143,3 +143,4 @@
   - Repertórios só com leis e documentos vistos em busca (Planalto, TSE para a Constituição, MPF, Conanda via MPBA,
     CDC art. 37 via LegJur). 2008: o comentário avisa que o tema é resumo nosso e que a prova pede escolher 1 de 3 ações.
   - Faltam: 2003, 2004 e 2005 (liberadas pela correção em 19/12, ver abaixo) e 2006 (ainda em revisão). Nada publicado.
+- 19/12/2026 (correção): proposta de redação de **2002 (regular) revisada e liberada para comentar** (ver `docs/status/correcao.md`). Nenhuma mudança. Numeração 1-5 e a descrição da foto são nossas.
