@@ -20,6 +20,12 @@ com o sim dela. A versão 77 (só `questoes.html`, 4 correções do front) foi p
   2. Tela "Dúvidas de correção" (pedido da sessão 2, seção abaixo), depois das importações.
   3. Itens da seção Front de `docs/status/problemas-front-back.md` (hoje: redação 2008 com tema
      resumido por nós; a tela deve indicar isso). A dona decide quais entram.
+  4. (19/12, da back) Habilidades com várias matrizes: o banco tem `habilidade.matriz` (hoje só
+     "enem2009"). Quando entrar outra matriz, o filtro de habilidade, a área tirada de
+     `chave.split(" ")[0]` e o editor (H1-H30) precisam separar por matriz. Nada quebra antes disso.
+  5. (19/12, da correção; está na seção Back de `problemas-front-back.md` por engano) Tela
+     "Dúvidas de correção": listar os tipos a partir de `tipos` do `duvidas.json`, não de lista
+     fixa (entrou `gabarito_divergente`).
 - **Remover quando a back corrigir o dado:** em `rotuloAplicacao()` (`questoes.html` ~linha 669),
   a exceção "2016 com reaplicação = 3ª aplicação". Conferir antes no banco gerado.
 - **Ideias não pedidas (só se a dona quiser):** repetir a habilidade (Hn) no início dos
