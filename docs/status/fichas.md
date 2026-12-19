@@ -143,3 +143,8 @@
   - Repertórios só com leis e documentos vistos em busca (Planalto, TSE para a Constituição, MPF, Conanda via MPBA,
     CDC art. 37 via LegJur). 2008: o comentário avisa que o tema é resumo nosso e que a prova pede escolher 1 de 3 ações.
   - Faltam: 2003, 2004 e 2005 (liberadas pela correção em 19/12, ver abaixo) e 2006 (ainda em revisão). Nada publicado.
+
+- 19/12/2026: **Pausa (sessão longa). Retomar aqui numa sessão nova:** comentários de redação de 2003, 2004 e 2005
+  (liberados pela correção em 19/12). Copiar o padrão de `scripts/fichas_enem/redacao_2007_2014.py` num script novo
+  (ex.: `redacao_2003_2005.py`), repertórios só com URL vista em busca, depois `python3 scripts/redacao/empacotar.py`,
+  `python3 scripts/comentarios.py` e commit. 2006 só depois que a correção liberar. Nada em andamento; tudo no GitHub.
