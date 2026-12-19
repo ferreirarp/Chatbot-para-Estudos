@@ -29,6 +29,38 @@ Em todas: comparação antes/depois com `scripts/ferramentas/comparar_extracao`,
 - A sessão download usa o mesmo extrator: avisar no status dela antes de mudança grande.
 - PDFs ficam em `.cache/enem` (fora do git); baixar com `scripts/ferramentas/baixar_provas.py`.
 
+## 19/12/2026 (back): várias matrizes de habilidades — ETAPA 1 (levantamento) PRONTA, nada mudado
+Pedido da Roberta (18-19/12): o sistema de habilidades precisa aceitar outras matrizes (1998-2008, outras
+fontes, as dela). Começo por aqui, antes das provas de 1998-2008.
+
+**O que hoje supõe a matriz atual (ENEM 2009+, 4 áreas, H1-H30):**
+- `data/enem/matriz_referencia.json`: só uma matriz, `{área: {"H1": {texto, competencia}}}`.
+- `scripts/importar_microdados.py`: lê o PDF da matriz e exige 30 habilidades por área; grava
+  `habilidade: "H<n>"` a partir de `CO_HABILIDADE` (não existe para 1998-2008).
+- `scripts/gerar_banco.py` (2 lugares: provas e autorais): monta `habilidade = {codigo, chave: "<área> H<n>",
+  texto, competencia}` buscando na matriz única pela sigla da área.
+- `scripts/comentarios.py` (aviso da regra 10) e `scripts/fichas_enem/regra10.py`: procuram "H<n>" na
+  análise. Só dependem do número; servem para qualquer matriz com códigos "H<n>".
+- `scripts/fichas_enem/auditar_habilidade.py`: compara com as outras habilidades da mesma área na matriz
+  única (área revisão; quebraria em matriz sem área).
+- `questoes.html` (área front, não mexo): filtro "Habilidade (Matriz de Referência)", área deduzida da
+  `chave` ("CN H17".split(" ")[0]), editor com lista H1-H30 da área, ordenação por número.
+- Não dependem: os lotes `r20*_lote*.py` (só texto das fichas antigas), `taxonomia.py` (conteúdos, não
+  habilidades), `fichas_enem/base.py` e `fichas_banco200/base.py` (só o nome do arquivo da regra 10).
+
+**Proposta (a mais simples, sem quebrar nada do que existe):**
+1. Pasta `data/matrizes/`, um arquivo por matriz: `enem2009.json` (o conteúdo atual, movido; o caminho
+   antigo some), depois `enem1998.json` e as da Roberta. Cada arquivo diz nome, fonte e se tem áreas.
+2. No banco, `habilidade` ganha o campo `matriz` (ex.: "enem2009"). `codigo`, `chave`, `texto` e
+   `competencia` continuam iguais para a matriz atual: a página segue funcionando sem mudança.
+3. Qual matriz: provas do INEP pelo ano (2009+ → enem2009; 1998-2008 → enem1998); questões autorais
+   aceitam `"matriz"` no JSON (sem ele, enem2009).
+4. Regra 10 e `comentarios.py`: sem mudança (já só usam o número). `auditar_habilidade.py`: passar a
+   olhar a matriz certa (pedido para a área revisão, dona do script).
+5. Página: pedido para a front em `problemas-front-back.md` (filtro e editor por matriz), só quando
+   entrar a primeira questão de outra matriz.
+Teste de cada etapa: banco gerado igual ao atual, exceto o campo novo `matriz`.
+
 ## 18/12/2026 (back): lista de provas liberadas no banco — PRONTO (pedido da Roberta)
 - `scripts/gerar_banco.py` só inclui as provas listadas em `data/enem/provas_liberadas.txt`
   (uma por linha, `<ano>/<arquivo sem .json>`; textos-base seguem a mesma lista). Provas extraídas

@@ -28,19 +28,89 @@
       },
       "recomendacao": "manter",
       "motivo": "Em texto simples a fórmula ou a numeração de linhas fica mais difícil de ler."
+    },
+    "gabarito_divergente": {
+      "pergunta": "O gabarito oficial não bate com a resolução da questão (e o INEP descartou o item da nota). O que fazer?",
+      "opcoes": {
+        "manter": "Manter o gabarito oficial e avisar na ficha que a resposta matemática é outra.",
+        "corrigir": "Trocar o gabarito do banco pela resposta da resolução, com nota de que o oficial era outro."
+      },
+      "recomendacao": "manter",
+      "motivo": "O banco reproduz a prova oficial; a ficha explica a divergência ao aluno."
     }
   },
   "duvidas": [
-    {"id": "2015-regular-D2-CD7-Q096", "tipo": "fonte_na_figura", "detalhe": "", "situacao": "aberta"},
-    {"id": "2015-regular-D2-CD7-Q110", "tipo": "fonte_na_figura", "detalhe": "", "situacao": "aberta"},
-    {"id": "2015-reaplicacao-D1-CD9-Q028", "tipo": "fonte_na_figura", "detalhe": "", "situacao": "aberta"},
-    {"id": "2015-reaplicacao-D1-CD9-Q040", "tipo": "fonte_na_figura", "detalhe": "", "situacao": "aberta"},
-    {"id": "2015-regular-D1-CD1-Q070", "tipo": "indice_sublinhado", "detalhe": "k_d, D_d e D_m", "situacao": "aberta"},
-    {"id": "2015-reaplicacao-D1-CD9-Q067", "tipo": "indice_sublinhado", "detalhe": "µ_c", "situacao": "aberta"},
-    {"id": "2012-regular-D1-CD1-Q053", "tipo": "formula_como_figura", "detalhe": "equações químicas", "situacao": "aberta"},
-    {"id": "2012-reaplicacao-D2-CD6-Q108", "tipo": "formula_como_figura", "detalhe": "anúncio classificado", "situacao": "aberta"},
-    {"id": "2012-reaplicacao-D2-CD6-Q111", "tipo": "formula_como_figura", "detalhe": "texto com numeração de linhas (as alternativas citam ℓ. 1, ℓ. 7...)", "situacao": "aberta"},
-    {"id": "2012-reaplicacao-D2-CD6-Q165", "tipo": "formula_como_figura", "detalhe": "fórmula do volume do tronco de cone", "situacao": "aberta"},
-    {"id": "2012-reaplicacao-D2-CD6-Q169", "tipo": "formula_como_figura", "detalhe": "sistemas de equações", "situacao": "aberta"}
+    {
+      "id": "2015-regular-D2-CD7-Q096",
+      "tipo": "fonte_na_figura",
+      "detalhe": "",
+      "situacao": "aberta"
+    },
+    {
+      "id": "2015-regular-D2-CD7-Q110",
+      "tipo": "fonte_na_figura",
+      "detalhe": "",
+      "situacao": "aberta"
+    },
+    {
+      "id": "2015-reaplicacao-D1-CD9-Q028",
+      "tipo": "fonte_na_figura",
+      "detalhe": "",
+      "situacao": "aberta"
+    },
+    {
+      "id": "2015-reaplicacao-D1-CD9-Q040",
+      "tipo": "fonte_na_figura",
+      "detalhe": "",
+      "situacao": "aberta"
+    },
+    {
+      "id": "2015-regular-D1-CD1-Q070",
+      "tipo": "indice_sublinhado",
+      "detalhe": "k_d, D_d e D_m",
+      "situacao": "aberta"
+    },
+    {
+      "id": "2015-reaplicacao-D1-CD9-Q067",
+      "tipo": "indice_sublinhado",
+      "detalhe": "µ_c",
+      "situacao": "aberta"
+    },
+    {
+      "id": "2012-regular-D1-CD1-Q053",
+      "tipo": "formula_como_figura",
+      "detalhe": "equações químicas",
+      "situacao": "aberta"
+    },
+    {
+      "id": "2012-reaplicacao-D2-CD6-Q108",
+      "tipo": "formula_como_figura",
+      "detalhe": "anúncio classificado",
+      "situacao": "aberta"
+    },
+    {
+      "id": "2012-reaplicacao-D2-CD6-Q111",
+      "tipo": "formula_como_figura",
+      "detalhe": "texto com numeração de linhas (as alternativas citam ℓ. 1, ℓ. 7...)",
+      "situacao": "aberta"
+    },
+    {
+      "id": "2012-reaplicacao-D2-CD6-Q165",
+      "tipo": "formula_como_figura",
+      "detalhe": "fórmula do volume do tronco de cone",
+      "situacao": "aberta"
+    },
+    {
+      "id": "2012-reaplicacao-D2-CD6-Q169",
+      "tipo": "formula_como_figura",
+      "detalhe": "sistemas de equações",
+      "situacao": "aberta"
+    },
+    {
+      "id": "2011-reaplicacao-D2-CD6-Q163",
+      "tipo": "gabarito_divergente",
+      "detalhe": "gabarito oficial B (= 1); a razão entre os volumes de C₁ e C₂ (raio dobrado, mesma altura) é 1/4, alternativa D. Item descartado da nota pelo INEP.",
+      "situacao": "aberta"
+    }
   ]
 }
