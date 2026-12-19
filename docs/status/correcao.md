@@ -179,3 +179,10 @@ tela de redação avisar que o tema de 2008 é resumo nosso.
 - Texto 1: quadrinho de Caco Galhardo, sem falas; só `descricao` nossa (conferir se está fiel).
   Textos 2-5 comparados por script com o PDF: nenhuma palavra diferente. Numeração 1-5 é nossa.
 - Texto 5 (incisos do art. 5º da Constituição) ficou com `fonte` vazia: a prova põe a referência na frase de abertura.
+
+## Pedido da redação (19/12/2026): revisar a proposta de redação de 2003 (regular)
+- `data/redacao/propostas/2003_regular.json` contra `data/redacao/img/2003_regular_p1.png` e o recorte
+  `2003_regular_texto1.png`. Tema "A violência na sociedade brasileira: como mudar as regras desse jogo?".
+- Texto 1: quadro "Números do pânico" (Época), imagem transcrita; conferir os números. Textos 2-3 (Kehl, Jurandir
+  Costa) e instruções comparados por script com o PDF: nenhuma palavra diferente. Numeração 1-3 é nossa.
+- Nesta prova, "Ao desenvolver o tema..." é o 1º item das Instruções (ficou em `instrucoes`, não em `proposta`).
