@@ -1,0 +1,301 @@
+#!/usr/bin/env python3
+"""Extrai as questões das provas do ENEM de 1998 a 2008 (um caderno por ano, 63 questões).
+
+Extrator à parte do `extrair_prova_regular.py` (decisão de 19/12/2026): os cadernos antigos marcam
+a questão de um jeito por ano, e mudar o extrator atual arriscaria as provas de 2009 em diante.
+Este script NÃO altera o extrator atual: reaproveita as funções dele (colunas, recorte das figuras,
+imagem da questão) e só troca, enquanto roda, a forma de achar o número da questão.
+
+Uso:
+    python3 scripts/extrair_prova_antiga.py 2008            # um ano
+    python3 scripts/extrair_prova_antiga.py 1998-2008       # vários
+    python3 scripts/extrair_prova_antiga.py 2008 --saida <pasta>   # grava fora de data/enem (teste)
+
+Lê:   .cache/enem/<ano>/<ano>_amarela.pdf (baixar com scripts/comum.py, endereço em docs/status/download.md)
+      docs/status/listas/gabaritos_1998_2008.json (gabarito da prova amarela)
+Gera: <saida>/<ano>/amarela.json e <saida>/<ano>/img/amarela_Q<nn>.png (só quando há figura)
+
+O nome "amarela.json" é provisório: não casa com o padrão do gerar_banco.py, então estas provas não
+entram no banco até a decisão sobre prova sem área nem dia (docs/status/back.md).
+Medições de cada ano: docs/status/listas/leiaute_1998_2008.md.
+"""
+
+from __future__ import annotations
+
+import argparse
+from collections import Counter
+import json
+import re
+import sys
+from pathlib import Path
+
+import pdfplumber
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import extrair_prova_regular as E  # noqa: E402
+from comum import CACHE, RAIZ  # noqa: E402
+
+URL_PROVA = "https://download.inep.gov.br/educacao_basica/enem/provas/{ano}/{ano}_amarela.pdf"
+GABARITOS = RAIZ / "docs" / "status" / "listas" / "gabaritos_1998_2008.json"
+
+# Geometria (pontos PDF, página A4 595 x 842) e marca do número de cada ano.
+# marca: (fonte, corpos aceitos, regex do texto). "Questão" = palavra "Questão" seguida do número.
+# TOPO/BASE deixam de fora o cabeçalho ("ENEM 2003") e o rodapé ("PROVA 1 - AMARELA").
+# A linha entre colunas fica em x = 297 nos anos de 2 colunas; página sem a linha = 1 coluna.
+PERFIS = {
+    # alt: como a letra da alternativa aparece ("parenteses" = "(A)"; "circulo" = fonte de letras em
+    # círculo; "isolada" = letra sozinha com espaço largo depois)
+    1998: {"TOPO": 32, "BASE": 803, "X_ESQ": 28, "X_DIR": 566, "marca": (r"Helvetica-Bold", (10,), r"(\d{1,2})"), "alt": "parenteses"},
+    1999: {"TOPO": 45, "BASE": 805, "X_ESQ": 22, "X_DIR": 575, "marca": (r"Arial-Bold", (12,), r"(\d{1,2})"), "alt": "parenteses"},
+    2000: {"TOPO": 50, "BASE": 808, "X_ESQ": 22, "X_DIR": 575,
+           "marca": (r"Franklin Gothic Heavy|Courier New", (12,), r"(\d{1,2})"), "alt": "parenteses"},
+    # 2001: cada algarismo do número vem repetido 4 vezes ("8888" = 8; "22227777" = 27)
+    2001: {"TOPO": 45, "BASE": 806, "X_ESQ": 24, "X_DIR": 570, "marca": (r"FuturaBdCnBT", (11, 12), r"(\d{4}|\d{8})"), "alt": "parenteses"},
+    2002: {"TOPO": 48, "BASE": 797, "X_ESQ": 24, "X_DIR": 570, "marca": (r"Arial,Bold", (18,), r"(\d{1,2})"), "alt": "parenteses"},
+    2003: {"TOPO": 68, "BASE": 777, "X_ESQ": 30, "X_DIR": 568, "marca": (r"GaramondITCbyBT-Bold", (11, 12), r"(\d{1,2})"), "alt": "parenteses"},
+    2004: {"TOPO": 67, "BASE": 777, "X_ESQ": 34, "X_DIR": 562, "marca": (r"TimesNewRoman,Bold", (14,), r"(\d{1,2})\."), "alt": "parenteses"},
+    2005: {"TOPO": 38, "BASE": 738, "X_ESQ": 34, "X_DIR": 570, "marca": (r"Arial,Bold", (12,), r"(\d{1,2})"), "alt": "parenteses"},
+    2006: {"TOPO": 28, "BASE": 740, "X_ESQ": 27, "X_DIR": 568, "marca": "Questão", "alt": "isolada"},
+    2007: {"TOPO": 28, "BASE": 740, "X_ESQ": 27, "X_DIR": 568, "marca": "Questão", "alt": "circulo"},
+    2008: {"TOPO": 60, "BASE": 770, "X_ESQ": 28, "X_DIR": 566, "marca": "Questão", "alt": "circulo"},
+}
+
+MARCAS: dict[int, list[dict]] = {}  # página -> marcas aceitas (preenchido por achar_marcas)
+ANO = 0  # ano em processamento
+_zonas_originais = E.zonas_da_pagina
+
+
+def zonas_da_pagina(pagina) -> list[tuple]:
+    """A linha entre as colunas muda de lugar em algumas páginas (2008: x = 297, mas 315 na p. 13
+    e 275 na p. 18). Antes de dividir a página, centra a faixa da divisória na linha desta página."""
+    linhas = [l["x0"] for l in pagina.lines if 250 < l["x0"] < 345 and abs(l["x1"] - l["x0"]) < 1
+              and l["bottom"] - l["top"] > 200]
+    x = linhas[0] if linhas else 297.0
+    E.DIVISORIA = (x - 5, x + 5)
+    if not linhas:
+        # 2000-2001 (e outros): a divisória é um retângulo fino, não uma linha. Divide a página
+        # na altura do retângulo; acima e abaixo dele, largura total.
+        rets = [r for r in pagina.rects if 250 < r["x0"] < 345 and r["x1"] - r["x0"] < 2
+                and r["bottom"] - r["top"] > 200 and not E.eh_moldura(r)]
+        if rets:
+            x = (rets[0]["x0"] + rets[0]["x1"]) / 2
+            y0 = max(E.TOPO, min(r["top"] for r in rets))
+            y1 = min(E.BASE, max(r["bottom"] for r in rets))
+            y0 = E.TOPO if y0 - E.TOPO < 20 else y0
+            y1 = E.BASE if E.BASE - y1 < 20 else y1
+            zonas = [(E.X_ESQ, E.TOPO, E.X_DIR, y0)] if y0 - E.TOPO > 12 else []
+            zonas += [(E.X_ESQ, y0, x - 5, y1), (x + 5, y0, E.X_DIR, y1)]
+            zonas += [(E.X_ESQ, y1, E.X_DIR, E.BASE)] if E.BASE - y1 > 12 else []
+            return zonas
+    return _zonas_originais(pagina)
+
+
+def configurar(ano: int) -> None:
+    """Ajusta as constantes de geometria do extrator atual para o caderno antigo."""
+    p = PERFIS[ano]
+    E.TOPO, E.BASE, E.X_ESQ, E.X_DIR = p["TOPO"], p["BASE"], p["X_ESQ"], p["X_DIR"]
+    E.DIVISORIA, E.COM_LINHA_DIVISORIA = (292.0, 302.0), True
+    E.CORREDOR_ADAPTATIVO = E.BOLINHAS = E.CORREDOR_SEM_LINHA = False
+
+
+def separadores_1998(pagina) -> list[float]:
+    """1998: as questões são separadas por uma fileira de imagens de 1 pt (não por uma linha).
+    Devolve a altura de cada fileira com mais de 300 pt de largura."""
+    largura: Counter = Counter()
+    for im in pagina.images:
+        if im["bottom"] - im["top"] < 2:
+            largura[round(im["top"])] += im["x1"] - im["x0"]
+    return sorted(y for y, w in largura.items() if w > 300)
+
+
+def candidatas(ano: int, pagina) -> list[dict]:
+    """Palavras que podem ser o número da questão, pela fonte e corpo do ano."""
+    marca = PERFIS[ano]["marca"]
+    ws = pagina.extract_words(extra_attrs=["fontname", "size"])
+    achadas = []
+    for i, w in enumerate(ws):
+        fonte = w["fontname"].split("+")[-1]
+        if marca == "Questão":
+            prox = ws[i + 1] if i + 1 < len(ws) else None
+            if w["text"].upper() in ("QUESTÃO", "QUESTAO") and prox and prox["text"].isdigit() \
+                    and abs(prox["top"] - w["top"]) < 3:
+                achadas.append({"numero": int(prox["text"]), "x0": w["x0"], "top": w["top"],
+                                "bottom": w["bottom"], "caixa": (w["x0"], w["top"], prox["x1"], prox["bottom"])})
+            continue
+        rx_fonte, corpos, rx = marca
+        if not re.fullmatch(rx_fonte, fonte) or round(w["size"]) not in corpos:
+            continue
+        m = re.fullmatch(rx, w["text"])
+        if not m:
+            continue
+        t = m.group(1)
+        if ano == 2001:
+            t = t[::4]  # "22227777" -> "27"
+        achadas.append({"numero": int(t), "x0": w["x0"], "top": w["top"], "bottom": w["bottom"],
+                        "caixa": (w["x0"], w["top"], w["x1"], w["bottom"])})
+    return [a for a in achadas if 1 <= a["numero"] <= 63]
+
+
+def achar_marcas(ano: int, pdf) -> None:
+    """Acha as marcas de todas as páginas e descarta as que estão fora das posições habituais
+    (ex.: 1998, números de itens soltos nas p. 17 e 19). Posição habitual = coluna x (de 10 em 10 pt)
+    onde caem pelo menos 5 marcas."""
+    todas = [(ip, a) for ip, pg in enumerate(pdf.pages) for a in candidatas(ano, pg)]
+    colunas = Counter(round(a["x0"] / 10) for _, a in todas)
+    boas = {c for c, n in colunas.items() if n >= 5}
+    MARCAS.clear()
+    vistos = set()
+    for ip, a in todas:
+        if not set(range(round(a["x0"] / 10) - 4, round(a["x0"] / 10) + 5)) & boas:
+            continue
+        if a["numero"] in vistos:
+            continue  # o mesmo número duas vezes: fica o primeiro (ordem de leitura)
+        vistos.add(a["numero"])
+        if ano == 1998:
+            # a questão começa na fileira separadora acima do número (o texto de apoio fica acima dele)
+            acima = [y for y in separadores_1998(pdf.pages[ip]) if y < a["top"] - 2]
+            a = dict(a, top=(max(acima) + 2) if acima else E.TOPO)
+        MARCAS.setdefault(ip, []).append(a)
+
+
+def cabecalhos_antigos(pagina) -> list[dict]:
+    """Substitui E.cabecalhos enquanto este script roda: devolve as marcas da página."""
+    ip = getattr(pagina, "page_number", 0) - 1
+    return sorted(MARCAS.get(ip, []), key=lambda h: (h["top"], h["x0"]))
+
+
+def nao_e_pagina_de_redacao(pagina) -> bool:
+    return False  # as páginas sem marca (capa, redação) já ficam de fora por não ter questão
+
+
+RE_ALT = re.compile(r"^\(([A-E])\)\s*(.*)$")
+
+
+def texto_da_questao(pdf, q: dict) -> tuple[str, dict[str, str]]:
+    """Enunciado e alternativas. A letra da alternativa vem como "(A)" (1998-2005), em fonte de
+    letras em círculo (2007-2008) ou sozinha, com espaço largo depois (2006)."""
+    linhas = []
+    caixas = [(ip, h["caixa"]) for ip, hs in MARCAS.items() for h in hs if h["numero"] == q["numero"]]
+    for ip, r in q["pedacos"]:
+        caixas_pag = [c for i, c in caixas if i == ip]
+        # tira o número da questão (e o "Questão") do texto
+        pg = pdf.pages[ip].crop(r).filter(lambda o: o.get("object_type") != "char" or not any(
+            c[0] - 1 <= (o["x0"] + o["x1"]) / 2 <= c[2] + 1 and c[1] - 1 <= (o["top"] + o["bottom"]) / 2 <= c[3] + 1
+            for c in caixas_pag))
+        for ln in pg.extract_text_lines(return_chars=True, strip=True):
+            chars = [c for c in ln["chars"] if c["text"].strip()]
+            if not chars:
+                continue
+            texto, letra = ln["text"].strip(), None
+            m = RE_ALT.match(texto)
+            c0 = chars[0]
+            modo = PERFIS[ANO]["alt"]
+            if modo == "parenteses" and m:
+                letra, texto = m.group(1), m.group(2)
+            elif c0["text"] in "ABCDE" and len(chars) > 1 and (
+                    modo == "circulo" and "circled" in c0["fontname"].lower()
+                    or modo == "isolada" and chars[1]["x0"] - c0["x1"] > 4.5 and c0["x0"] - r[0] < 25):
+                letra, texto = c0["text"], texto[1:].strip()
+            linhas.append((texto, letra))
+    corpo, alternativas, atual = [], {}, None
+    for t, letra in linhas:
+        # só aceita a letra na sequência A, B, C, D, E (evita "A lei ..." no meio do enunciado)
+        if letra and (atual is None and letra == "A" or atual and ord(letra) == ord(atual) + 1):
+            atual = letra
+            alternativas[atual] = t
+        elif atual:
+            alternativas[atual] = (alternativas[atual] + " " + t).strip()
+        else:
+            corpo.append(t)
+    return "\n".join(corpo).strip(), alternativas
+
+
+def processar(ano: int, saida_raiz: Path) -> Path:
+    prova = CACHE / str(ano) / f"{ano}_amarela.pdf"
+    if not prova.exists():
+        sys.exit(f"Falta {prova}: baixe com baixar() de scripts/comum.py (ver docs/status/download.md).")
+    gab = json.loads(GABARITOS.read_text(encoding="utf-8"))["gabaritos"][str(ano)]
+    global ANO
+    ANO = ano
+    configurar(ano)
+    pdf = E.Documento(pdfplumber.open(str(prova)))
+    achar_marcas(ano, pdf)
+    # troca, só durante este script, as funções do extrator atual que dependem da marca "QUESTÃO N"
+    E.cabecalhos = cabecalhos_antigos
+    E.e_pagina_de_redacao = nao_e_pagina_de_redacao
+    E.zonas_da_pagina = zonas_da_pagina
+    questoes = E.segmentar(pdf)
+
+    pasta = saida_raiz / str(ano)
+    saida, alertas_gerais = [], []
+    for q in questoes:
+        n = q["numero"]
+        enunciado, alternativas = texto_da_questao(pdf, q)
+        visuais = E.elementos_visuais(pdf, q)
+        imagem = None
+        if visuais:
+            arq = pasta / "img" / f"amarela_Q{n:03d}.png"
+            E.salvar_imagem(pdf, q, arq)
+            imagem = arq.relative_to(pasta).as_posix()
+        resposta = gab.get(str(n))
+        alertas = []
+        if len(alternativas) != 5:
+            alertas.append(f"{len(alternativas)} alternativas no texto (esperado 5)" + ("; ver a imagem" if visuais else ""))
+        if not resposta:
+            alertas.append("sem resposta no gabarito")
+        if not enunciado:
+            alertas.append("enunciado vazio")
+        if "(cid:" in enunciado + " ".join(alternativas.values()):
+            alertas.append("caractere sem mapa (cid) no texto")
+        alertas_gerais += [f"Q{n}: {a}" for a in alertas]
+        saida.append({
+            "id": f"{ano}-amarela-Q{n:03d}",  # provisório (ver docstring)
+            "prova": {"ano": ano, "aplicacao": "regular", "reaplicacao": False,
+                      "rotulo_aplicacao": "Aplicação regular", "descricao": f"ENEM {ano} · Prova amarela"},
+            "area": None,  # 1998-2008: prova sem área
+            "numero": n,
+            "lingua_estrangeira": None,
+            "enunciado": enunciado,
+            "alternativas": alternativas,
+            "gabarito": resposta,
+            "anulada": False,
+            # "Texto para as questões 12 e 13": o texto em si é montado depois (estruturar), como em 2009+
+            "texto_base": next((f"{ano}-amarela-T{t['texto_base'][0]:02d}" for t in E.TEXTOS_BASE
+                                if t["texto_base"][0] <= n <= t["texto_base"][1]), None),
+            "elementos_visuais": visuais,
+            "imagem": imagem,
+            "texto_fiel": not visuais,
+            "alertas": alertas,
+            "fonte": {"prova": URL_PROVA.format(ano=ano), "gabarito": "docs/status/listas/gabaritos_1998_2008.json"},
+        })
+    alertas_gerais += E.verificar_cobertura(pdf, questoes + E.TEXTOS_BASE)
+    pasta.mkdir(parents=True, exist_ok=True)
+    destino = pasta / "amarela.json"
+    destino.write_text(json.dumps(saida, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    numeros = [q["numero"] for q in saida]
+    faltando = sorted(set(range(1, 64)) - set(numeros))
+    cinco = sum(1 for q in saida if len(q["alternativas"]) == 5)
+    print(f"{ano}: {len(saida)} questões (esperado 63), {cinco} com 5 alternativas no texto, "
+          f"{sum(1 for q in saida if q['imagem'])} com imagem -> {destino}")
+    if faltando:
+        print("  FALTANDO:", faltando)
+    if E.TEXTOS_BASE:
+        print("  textos compartilhados:", ", ".join(f"{a}-{b}" for a, b in (t["texto_base"] for t in E.TEXTOS_BASE)))
+    print(f"  alertas: {len(alertas_gerais)}")
+    for a in alertas_gerais:
+        print("   -", a)
+    return destino
+
+
+def main() -> None:
+    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    ap.add_argument("anos", help="ano (2008) ou faixa (1998-2008)")
+    ap.add_argument("--saida", type=Path, default=RAIZ / "data" / "enem", help="pasta raiz da saída")
+    a = ap.parse_args()
+    ini, _, fim = a.anos.partition("-")
+    for ano in range(int(ini), int(fim or ini) + 1):
+        processar(ano, a.saida)
+
+
+if __name__ == "__main__":
+    main()

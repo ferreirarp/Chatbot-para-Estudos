@@ -29,6 +29,33 @@ Em todas: comparação antes/depois com `scripts/ferramentas/comparar_extracao`,
 - A sessão download usa o mesmo extrator: avisar no status dela antes de mudança grande.
 - PDFs ficam em `.cache/enem` (fora do git); baixar com `scripts/ferramentas/baixar_provas.py`.
 
+## 19/12/2026 (back): provas de 1998-2008 — ETAPA 4b (extrator à parte) EM ANDAMENTO
+- Decisão da Roberta (19/12): extrator à parte. `scripts/extrair_prova_antiga.py` reaproveita o
+  `extrair_prova_regular.py` sem mudá-lo (só troca, enquanto roda, a busca do número da questão e a divisão
+  em colunas). Por isso não precisa de aviso à download nem de comparação nos anos já importados.
+- Perfil por ano (`PERFIS`): área do texto, marca do número (fonte/corpo/regex; 2001 "8888"; 1998 começa na
+  fileira separadora acima do número) e jeito da alternativa ("(A)", letra em círculo, letra isolada).
+  Divisória lida por página (linha ou retângulo fino; 2008 p. 13 em x 315).
+- Saída provisória `data/enem/<ano>/amarela.json` (nome fora do padrão do banco: não entra no banco nem no
+  `checar.py`). **Até agora só gravada no rascunho, nada em `data/`.**
+- Resultado atual (rascunho): 63/63 questões em todos os anos; 5 alternativas no texto: 1998 61, 1999 54,
+  2000 55, 2001 60, 2002 49, 2003 60, 2004 52, 2005 45, 2006 54, 2007 53, 2008 56 (as outras têm imagem
+  salva ou precisam de ajuste). Gabarito de `listas/gabaritos_1998_2008.json`.
+- **Falta:** (1) 2001 (e talvez 2000/2002): linha horizontal sem número abre texto de apoio da questão
+  seguinte; hoje esse texto cai na alternativa E da anterior (ex.: 2001 Q9). (2) Olhar as questões sem 5
+  alternativas por ano. (3) Textos compartilhados ("Texto para as questões 12 e 13", 2005-2008): só ligados
+  por id; montar o texto (passo do `estruturar_questoes.py`, ainda sem suporte aos anos antigos).
+  (4) Decisão da Roberta: nome de arquivo e campos do banco para prova sem área nem dia.
+- **PERGUNTA PARA A ROBERTA (parado aqui nesse ponto):** como o banco guarda e mostra a prova de 1998-2008,
+  que não tem área nem dia?
+  **Recomendação da back:** arquivo `data/enem/<ano>/regular_D1_CD1.json` (a prova amarela é a "Prova 1" de
+  um dia só; encaixa no padrão do `gerar_banco.py` sem mudar nada) e id `<ano>-regular-D1-CD1-Q<nnn>`;
+  `area: null` (não inventar área: a prova antiga não tinha), com a disciplina vindo da classificação, como
+  nos outros anos; habilidade da matriz `enem1998`. Na página (pedido para a front): mostrar "Prova geral
+  (1998-2008)" onde hoje aparece a área, e o filtro de área ganhar essa opção.
+  Alternativa: atribuir uma área a cada questão pela disciplina (mais fácil para a página, mas não é dado
+  oficial e mistura critérios).
+
 ## 19/12/2026 (back): provas de 1998-2008 — ETAPA 4a (medição do leiaute) PRONTA, extrator não mudado
 - 11 cadernos amarelos baixados com `baixar()` para `.cache/enem/<ano>/` (fora do git).
 - Medição em `docs/status/listas/leiaute_1998_2008.md` (script `listas/medir_leiaute_antigo.py`): todos A4,
