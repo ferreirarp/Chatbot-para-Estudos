@@ -214,3 +214,7 @@
   - Atenção: `data/redacao/pacotes/` (gerado pelo empacotador) não vai para o git; se aparecer como não rastreado, rode
     `echo "data/redacao/pacotes/" >> .git/info/exclude` (o `.gitignore` está pendente com a back).
   - Fichas de questões: 2015 completo; a próxima frente segue a ordem do `docs/plano.md`.
+
+- 19/12/2026 · **Sessão ativa da área fichas: session_01JkFeWmuNNCj17UXJNvndd8** (decisão da Roberta). Outras sessões de fichas:
+  não comecem trabalho novo da área sem ela pedir. Motivo: duas sessões fizeram o mesmo trabalho duas vezes hoje (2002-2006 e 1999).
+  - Provas liberadas sem fichas: 2011-2014 (18 provas: 2011-2013 regular e reaplicação; 2014 regular, reaplicação e 3ª aplicação).
