@@ -139,8 +139,11 @@ def montar_habilidade(matrizes: dict, mid: str, sigla: str | None, hab: str | No
             avisos.append(f"{onde}: habilidade {hab} não existe na matriz {mid}")
             info = {}
     chave = f"{sigla} {hab}" if mid == "enem2009" else f"{mid} {hab}"
-    return {"codigo": hab, "chave": chave, "texto": info.get("texto"),
-            "competencia": info.get("competencia"), "matriz": mid}
+    h = {"codigo": hab, "chave": chave, "texto": info.get("texto"),
+         "competencia": info.get("competencia"), "matriz": mid}
+    if "competencias" in info:  # matriz de 1998-2008: a habilidade se liga a várias competências
+        h["competencias"] = [(m or {}).get("competencias", {}).get(c, {"romano": c}) for c in info["competencias"]]
+    return h
 
 
 def carregar_autorais(banco: list, textos_base: dict, matrizes: dict, avisos: list, pasta: Path | None = None) -> None:
