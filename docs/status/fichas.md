@@ -199,3 +199,4 @@
   `scripts/fichas_enem/redacao_2000_2006.py` (era `redacao_2001_2006.py`; gera 2000-2006). Repertórios: ECA art. 131 (Conselho
   Tutelar) e LDB art. 4º, I (Planalto, URLs vistas em busca). `redacao.js`: 44 comentários. `comentarios.py`: 0 erro. Nada
   publicado. Faltam só 1998 e 1999 (aguardando a correção).
+- 19/12/2026 (correção): propostas de redação de **1999 e 1998 (regular) revisadas e liberadas para comentar** (ver `docs/status/correcao.md`). Nenhuma mudança. Com isso, todas as propostas de 1998 a 2026 estão liberadas.

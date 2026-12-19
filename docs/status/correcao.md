@@ -232,7 +232,7 @@ tela de redação avisar que o tema de 2008 é resumo nosso.
 - "...da língua." e "porque um menino vai" estão assim na prova; não corrigidos.
 - 19/12/2026: **proposta de redação de 2001 (regular) revisada e LIBERADA para comentar.** `comparar_redacao.py 2001 2001`: nenhuma diferença; conferida à vista contra `2001_regular_p1.png`: tema, 5 textos e fontes, proposta e 5 observações batem; as falas dos 6 quadros da tirinha de Caulos conferem. **Nenhuma correção de texto.** Sugestão para a redação (não bloqueia): na `descricao` do texto 1, "pousa diante de um toco" → "chega voando diante de um toco" (no último quadro o pássaro ainda está voando). Nada publicado.
 
-## Pedido da redação (19/12/2026): revisar a proposta de redação de 1999 (regular)
+## Pedido da redação (19/12/2026): revisar a proposta de redação de 1999 (regular) — CONCLUÍDO em 19/12 (liberada; nenhuma correção)
 - `data/redacao/propostas/1999_regular.json` contra `data/redacao/img/1999_regular_p1.png` (pág. 1 do PDF) e o
   recorte `1999_regular_texto1.png`. Tema "Cidadania e participação social".
 - Texto 1: tirinha de Henfil (5 quadros); falas transcritas e `descricao` nossa. No 1º balão está escrito
@@ -241,10 +241,11 @@ tela de redação avisar que o tema de 2008 é resumo nosso.
 - A prova não tem "Observações": as duas frases finais (tinta azul ou preta; rascunho) ficaram em `instrucoes`.
 - 19/12/2026: **proposta de redação de 2000 (regular) revisada e LIBERADA para comentar.** `comparar_redacao.py 2000 2000`: nenhuma diferença; conferida à vista contra `2000_regular_p1.png`: tema, 4 textos e fontes, proposta e 4 observações batem; a fala da charge de Angeli confere e a descrição corresponde à imagem (cartazes "MÃE"/"Mães", crianças na calçada). **Nenhuma correção.** Nada publicado.
 
-## Pedido da redação (19/12/2026): revisar a proposta de redação de 1998 (regular) — a última
+## Pedido da redação (19/12/2026): revisar a proposta de redação de 1998 (regular) — a última — CONCLUÍDO em 19/12 (liberada; nenhuma correção)
 - `data/redacao/propostas/1998_regular.json` contra `data/redacao/img/1998_regular_p1.png` (pág. 1 do PDF, metade de
   cima; a de baixo são as questões 1 e 2). Tema "Viver e Aprender" (gravado como "Viver e aprender").
 - O texto do PDF está em fonte embaralhada (letras deslocadas 29 posições; acentos perdidos): transcrito da imagem
   e comparado por script com o texto decodificado (só diferem os acentos). Um só texto: letra de "O Que É O Que É",
   de Gonzaguinha, com versos separados por " / " (como 2007). Sem recorte (não há imagem a mostrar).
 - "Dê um título à sua redação..." ficou em `instrucoes`. Cabeçalho da página: "ENEM/98" (ano conferido).
+- 19/12/2026: **propostas de redação de 1999 e 1998 (regular) revisadas e LIBERADAS para comentar.** 1999: `comparar_redacao.py` sem diferença; à vista: tema, 3 textos e fontes, proposta e instruções batem; falas dos 5 quadros de Henfil conferem ("cosita mas" está assim na imagem); descrição corresponde. 1998: o PDF tem fonte embaralhada (o script acusa diferenças falsas); decodifiquei o texto (letras deslocadas 29 posições) e conferi com o guardado: igual, só sem acentos no PDF; à vista contra `1998_regular_p1.png`: letra de Gonzaguinha verso a verso, fonte, tema, comando e instruções batem. **Nenhuma correção.** Com isso, **todas as propostas de 1998 a 2026 estão revisadas e liberadas.** Nada publicado.
