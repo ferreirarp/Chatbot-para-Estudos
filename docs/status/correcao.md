@@ -202,3 +202,11 @@ tela de redação avisar que o tema de 2008 é resumo nosso.
 - Texto 1: quadro "Números do pânico" (Época), imagem transcrita; conferir os números. Textos 2-3 (Kehl, Jurandir
   Costa) e instruções comparados por script com o PDF: nenhuma palavra diferente. Numeração 1-3 é nossa.
 - Nesta prova, "Ao desenvolver o tema..." é o 1º item das Instruções (ficou em `instrucoes`, não em `proposta`).
+
+## Pedido da redação (19/12/2026): revisar a proposta de redação de 2002 (regular)
+- `data/redacao/propostas/2002_regular.json` contra `data/redacao/img/2002_regular_p1.png` e o recorte
+  `2002_regular_texto1.png`. Tema "O direito de votar: como fazer dessa conquista um meio para promover as
+  transformações sociais de que o Brasil necessita?".
+- Texto 1: foto do comício das Diretas Já; a legenda da prova virou `fonte`; `descricao` nossa. Textos 2-5
+  (Iara Bernardi, Chauí, Bobbio, Forastieri) comparados por script com o PDF: só diferem "vota-do" e
+  "re-presentantes", hifenização de fim de linha desfeita. Numeração 1-5 é nossa.

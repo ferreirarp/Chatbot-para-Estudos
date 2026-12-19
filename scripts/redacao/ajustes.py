@@ -15,6 +15,82 @@ Também é possível ajustar campos gerais da proposta com a chave "_proposta".
 """
 
 AJUSTES: dict[str, dict[str, dict]] = {
+    # 2002: foto do comício das Diretas Já (legenda como fonte); textos sem número (1-5 na ordem da página);
+    # Chauí e Bobbio em colunas; hifenização de fim de linha desfeita ("vota-do", "re-presentantes").
+    "2002_regular": {
+        "_manual": {
+        "paginas_pdf": [
+            2
+        ],
+        "tema": "O direito de votar: como fazer dessa conquista um meio para promover as transformações sociais de que o Brasil necessita?",
+        "instrucoes": [
+            "Observações:",
+            "• Lembre-se de que a situação de produção de seu texto requer o uso da modalidade escrita culta da língua portuguesa.",
+            "• O texto não deve ser escrito em forma de poema (versos) ou narração.",
+            "• O texto deverá ter no mínimo 15 (quinze) linhas escritas.",
+            "• A redação deverá ser apresentada a tinta e desenvolvida na folha própria.",
+            "• O rascunho poderá ser feito na última página deste Caderno."
+        ],
+        "textos_motivadores": [
+            {
+                "numero": "1",
+                "visual": True,
+                "transcrito_da_imagem": False,
+                "texto": [],
+                "fonte": "Comício pelas Diretas Já, em São Paulo, 1984.",
+                "descricao": "Foto aérea em preto e branco de uma praça tomada por uma multidão, com faixas (numa delas se lê \"DIRETAS JÁ\"), cercada de prédios e da lateral de uma catedral.",
+                "regiao": {
+                    "pagina": 1,
+                    "x0": 56,
+                    "x1": 327,
+                    "top": 84,
+                    "bottom": 327
+                }
+            },
+            {
+                "numero": "2",
+                "visual": False,
+                "transcrito_da_imagem": False,
+                "texto": [
+                    "Para que existam hoje os direitos políticos, o direito de votar e ser votado, de escolher seus governantes e representantes, a sociedade lutou muito."
+                ],
+                "fonte": "www.iarabernardi.gov.br. 01/03/02."
+            },
+            {
+                "numero": "3",
+                "visual": False,
+                "transcrito_da_imagem": False,
+                "texto": [
+                    "A política foi inventada pelos humanos como o modo pelo qual pudessem expressar suas diferenças e conflitos sem transformá-los em guerra total, em uso da força e extermínio recíproco. (...)",
+                    "A política foi inventada como o modo pelo qual a sociedade, internamente dividida, discute, delibera e decide em comum para aprovar ou reiterar ações que dizem respeito a todos os seus membros."
+                ],
+                "fonte": "Marilena Chauí. Convite à filosofia. São Paulo: Ática, 1994."
+            },
+            {
+                "numero": "4",
+                "visual": False,
+                "transcrito_da_imagem": False,
+                "texto": [
+                    "A democracia é subversiva. É subversiva no sentido mais radical da palavra.",
+                    "Em relação à perspectiva política, a razão da preferência pela democracia reside no fato de ser ela o principal remédio contra o abuso do poder. Uma das formas (não a única) é o controle pelo voto popular que o método democrático permite pôr em prática. Vox populi vox dei."
+                ],
+                "fonte": "Norberto Bobbio. Qual socialismo? Discussão de uma alternativa. Rio de Janeiro: Paz e Terra, 1983. Texto adaptado."
+            },
+            {
+                "numero": "5",
+                "visual": False,
+                "transcrito_da_imagem": False,
+                "texto": [
+                    "Se você tem mais de 18 anos, vai ter de votar nas próximas eleições. Se você tem 16 ou 17 anos, pode votar ou não.",
+                    "O mundo exige dos jovens que se arrisquem. Que alucinem. Que se metam onde não são chamados. Que sejam encrenqueiros e barulhentos. Que, enfim, exijam o impossível.",
+                    "Resta construir o mundo do amanhã. Parte desse trabalho é votar. Não só cumprir uma obrigação. Tem de votar com hormônios, com ambição, com sangue fervendo nas veias. Para impor aos vitoriosos suas exigências – antes e principalmente depois das eleições."
+                ],
+                "fonte": "André Forastieri. Muito além do voto. Época. 6 de maio de 2002. Texto adaptado."
+            }
+        ],
+        "proposta": "Considerando a foto e os textos apresentados, redija um texto dissertativo-argumentativo sobre o tema O direito de votar: como fazer dessa conquista um meio para promover as transformações sociais de que o Brasil necessita? Ao desenvolver o tema, procure utilizar os conhecimentos adquiridos e as reflexões feitas ao longo de sua formação. Selecione, organize e relacione argumentos, fatos e opiniões, e elabore propostas para defender seu ponto de vista."
+    },
+    },
     # 2003: quadro "Números do pânico" (Época) é imagem, transcrito; dois textos em colunas; textos sem número (1-3).
     # "Ao desenvolver o tema..." aparece como item das Instruções (não depois do tema, como em 2004-2006).
     "2003_regular": {
@@ -1297,7 +1373,7 @@ AJUSTES: dict[str, dict[str, dict]] = {
 
 # Propostas já comparadas, texto a texto, com a imagem da página.
 CONFERIDOS: set[str] = {
-    "2003_regular", "2004_regular", "2005_regular", "2006_regular", "2007_regular", "2008_regular", "2009_regular",
+    "2002_regular", "2003_regular", "2004_regular", "2005_regular", "2006_regular", "2007_regular", "2008_regular", "2009_regular",
     "2010_regular", "2010_reaplicacao", "2011_regular", "2011_reaplicacao",
     "2012_regular", "2012_reaplicacao", "2013_regular", "2013_reaplicacao",
     "2014_regular", "2014_reaplicacao", "2015_regular", "2015_reaplicacao",
