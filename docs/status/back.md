@@ -477,3 +477,25 @@ Quando estiver pronto, anote aqui; a sessão download roda de novo.
   posições LC 1-45, CH 46-90, CN 91-135, MT 136-180.
 - `ler_gabarito` no gabarito do D2 (`GAB_ENEM_2016_DIA_2_07_AZUL_2.pdf`) devolve uma entrada falsa `2: "A"` em
   "comum" (o resto bate). Só aviso; a download ignora ao conferir.
+
+## Pedido da sessão correção (19/12/2026): 2010 — defeitos recorrentes no extrator (correção de 2010 PARADA)
+Regra do CLAUDE.md: defeito em 3+ questões se conserta no script, não à mão. Levantamento por varredura do texto
+guardado (`data/enem/2010/*.json`), antes de qualquer correção; nada foi editado nessas provas.
+1. **Alternativa desalinhada:** a 2ª linha de uma alternativa vai para o começo da alternativa seguinte (ex.: regular
+   D2 Q091-espanhol A "consultar as autoridades para verificar a possibilidade" / B "de viagem. ter um certificado...").
+   Regular D1 Q019 Q043 Q048 Q053 Q062 Q067 Q069 Q071 Q074 Q082; regular D2 Q091-espanhol Q095-ingles Q118 Q119 Q123 Q124
+   Q125 Q135 Q150 Q151; 2ª apl. D1 Q011 Q013 Q019 Q039 Q040 Q051 Q063 Q065 Q072 Q080 Q081 Q082 Q083 Q089; 2ª apl. D2
+   Q091-espanhol Q091-ingles Q094-ingles Q095-ingles Q103 Q104 Q108 Q115 Q117 Q127 Q135 Q166 Q168 Q176 Q180.
+2. **"Rascunho" da página entra na alternativa E** (sai "ascunho" ou "Rascunho Rascunho"): regular D1 Q019 Q043 Q045 Q048
+   Q053 Q062 Q067 Q068 Q069 Q070 Q071 Q074 Q081 Q085 Q090; regular D2 Q093-espanhol Q094-espanhol Q145; 2ª apl. D2 Q091-espanhol.
+3. **Texto com "_" intercalado** (linha sublinhada/de resposta do caderno misturada às letras: "pe_lo__h_á_b_it_o",
+   "__O_ _S_a_lt_o_ T_r_ip_lo_") e linhas "_____" no texto ou na alternativa: regular D2 Q096 Q101 Q104 Q106 Q120 Q122
+   Q123 Q136 Q138 Q152 Q154 Q161 Q162 Q164 Q165 Q169 Q177 Q178 Q179 (regular D1 Q041 é URL, falso).
+4. **Rodapé/cabeçalho e números soltos da página no texto** ("MT - PROVA I", "45", "30"): regular D2 Q146 Q152 Q177 Q179
+   (rodapé); Q105 Q106 Q122 Q155 Q176 Q177 Q179 (números); 2ª apl. D2 Q147 Q153 Q175.
+5. Menos frequentes (corrijo à mão depois): alternativa vazia (regular D1 Q084; D2 Q138 Q142 Q165; 2ª apl. D1 Q011 Q039
+   Q056 Q065 Q073 Q084; D2 Q104 Q109 Q155 Q166 Q179), hífen partido, 2ª apl. D2 "Q9" falsa e Q121 com "(cid:".
+Comparação texto × PDF (`docs/status/listas/comparar_pdf.py`) da regular: 17 avisos, salvos na cópia de trabalho; não pega
+os itens 1-4 porque as palavras existem no PDF. Quando a back reextrair, marcar aqui "pronto para correção" e a correção
+retoma (figuras: 167 questões a conferir à vista).
+
