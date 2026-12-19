@@ -212,3 +212,12 @@ tela de redação avisar que o tema de 2008 é resumo nosso.
   (Iara Bernardi, Chauí, Bobbio, Forastieri) comparados por script com o PDF: só diferem "vota-do" e
   "re-presentantes", hifenização de fim de linha desfeita. Numeração 1-5 é nossa.
 - 19/12/2026: **propostas de redação de 2005 e 2003 (regular) revisadas e LIBERADAS para comentar.** `comparar_redacao.py 2003 2005`: nenhuma diferença; conferidas à vista contra `<ano>_regular_p1.png`: tema, textos e fontes, proposta e instruções batem. Números transcritos das imagens conferidos um a um (2005: infográfico do IBGE, total e 5 regiões; 2003: quadro "Números do pânico", 54/102 e as 5 comparações). Descrições das imagens correspondem (2005: o Norte tem mesmo um boneco só). **Nenhuma correção.** Nada publicado.
+
+## Pedido da redação (19/12/2026): revisar a proposta de redação de 2001 (regular)
+- `data/redacao/propostas/2001_regular.json` contra `data/redacao/img/2001_regular_p1.png` e o recorte
+  `2001_regular_texto1.png`. Tema "Desenvolvimento e preservação ambiental: como conciliar os interesses em conflito?".
+- Texto 1: tirinha de Caulos (6 quadros); falas transcritas em letra normal ("ERA" mantido em maiúsculas, como
+  destaque) e `descricao` nossa. Textos 2-5 (Greenpeace, WWF, carta do chefe Seattle, leitor da Galileu) e
+  instruções comparados por script com o PDF: nenhuma palavra diferente. Numeração 1-5 é nossa.
+- A nota sobre a carta do chefe Seattle ("Trecho de uma das várias versões...") ficou como 3º parágrafo do texto 4.
+- "...modalidade escrita culta da língua." (sem "portuguesa") está assim na prova; não corrigido.
