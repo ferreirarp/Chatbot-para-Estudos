@@ -189,9 +189,13 @@
   - Feito nesta sessão: comentários de redação de **2001 a 2006** (6, todos regulares, `revisado: false`), script
     `scripts/fichas_enem/redacao_2001_2006.py`. Com os de 2007-2014 (`redacao_2007_2014.py`), todas as propostas de 2001 a 2026
     têm comentário (43 no `redacao.js`). Nada publicado.
-  - Próximo passo: comentar **2000** (liberada pela correção em 19/12, ver `correcao.md`). Depois **1998 e 1999**, quando a
-    correção liberar (ainda não liberou). Acrescentar no mesmo `redacao_2001_2006.py` (ou num script novo), repertórios só com URL vista em busca;
+  - Próximo passo: **1998 e 1999**, quando a correção liberar (ainda não liberou; 2000 já foi feita, entrada abaixo).
+    Acrescentar no mesmo `redacao_2000_2006.py` (ou num script novo), repertórios só com URL vista em busca;
     depois `python3 scripts/redacao/empacotar.py`, `python3 scripts/comentarios.py` e commit.
   - Atenção: `data/redacao/pacotes/` (gerado pelo empacotador) não vai para o git; se aparecer como não rastreado, rode
     `echo "data/redacao/pacotes/" >> .git/info/exclude` (o `.gitignore` está pendente com a back).
   - Fichas de questões: 2015 completo; seguir a ordem do `docs/plano.md` para a próxima frente.
+- 19/12/2026: **Comentário de redação 2000 (regular) escrito**, `revisado: false`. Script renomeado para
+  `scripts/fichas_enem/redacao_2000_2006.py` (era `redacao_2001_2006.py`; gera 2000-2006). Repertórios: ECA art. 131 (Conselho
+  Tutelar) e LDB art. 4º, I (Planalto, URLs vistas em busca). `redacao.js`: 44 comentários. `comentarios.py`: 0 erro. Nada
+  publicado. Faltam só 1998 e 1999 (aguardando a correção).

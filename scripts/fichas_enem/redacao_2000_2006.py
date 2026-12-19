@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Comentários das propostas de redação do ENEM 2001 a 2006 (6 propostas, todas regulares), no formato de
+"""Comentários das propostas de redação do ENEM 2000 a 2006 (7 propostas, todas regulares), no formato de
 docs/redacao.md, seção 5.
 
 Grava data/redacao/comentarios/<id>.json com revisado: false. Depois rode:
@@ -27,6 +27,8 @@ LIVRO = ("BRASIL. Lei nº 10.753, de 30 de outubro de 2003 (Política Nacional d
          "https://www.planalto.gov.br/ccivil_03/leis/2003/l10.753.htm")
 PNMA = ("BRASIL. Lei nº 6.938, de 31 de agosto de 1981 (Política Nacional do Meio Ambiente). Presidência da República.",
         "https://www.planalto.gov.br/ccivil_03/leis/l6938.htm")
+LDB = ("BRASIL. Lei nº 9.394, de 20 de dezembro de 1996 (Lei de Diretrizes e Bases da Educação Nacional). Presidência da República.",
+       "https://www.planalto.gov.br/ccivil_03/leis/l9394.htm")
 LEITURA = ("BRASIL. Lei nº 13.696, de 12 de julho de 2018 (Política Nacional de Leitura e Escrita). Presidência da República.",
            "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13696.htm")
 
@@ -47,6 +49,20 @@ def com(id_, tema, palavras, tang, reps, interv, prof):
 
 
 C = [
+    com("2000_regular",
+        "O tema pede que você discuta **como enfrentar** o desafio de garantir os **direitos da criança e do adolescente** no Brasil. Repare que os direitos já existem na lei: o texto 2 é o art. 227 da Constituição, que manda família, sociedade e Estado assegurá-los com absoluta prioridade. O **desafio nacional** é a distância entre a lei e a realidade. A charge de Angeli (texto 1) mostra crianças de rua diante de vitrines do Dia das Mães, para quem “mãe” parece tão irreal quanto Papai Noel; o depoimento de A.J. (texto 3) mostra um menino de 13 anos vendendo balas no semáforo; o texto 4 (Gilberto Dimenstein) resume a questão: entender por que um menino vai para a rua e não para a escola.",
+        ["direitos", "criança e adolescente", "desafio nacional", "como enfrentar"],
+        ["Repetir que a criança tem direitos, sem discutir por que eles não são cumpridos nem como enfrentar o problema.",
+         "Escrever só sobre um direito (por exemplo, só educação) sem ligá-lo ao conjunto de direitos do tema.",
+         "Tratar crianças e adolescentes de rua como ameaça e propor só repressão ou internação; isso contraria os direitos que o tema defende.",
+         "Culpar apenas a família, sem considerar o dever da sociedade e do Estado citado no texto 2."],
+        [rep("O Estatuto da Criança e do Adolescente (Lei 8.069/1990) criou o Conselho Tutelar, órgão permanente e autônomo, não jurisdicional, encarregado pela sociedade de zelar pelo cumprimento dos direitos da criança e do adolescente (art. 131). É um instrumento concreto para transformar a lei em prática em cada município.", ECA),
+         rep("A Lei de Diretrizes e Bases da Educação (Lei 9.394/1996) determina que o Estado garanta educação básica obrigatória e gratuita dos 4 aos 17 anos (art. 4º, I, na redação atual). Ajuda a responder à pergunta do texto 4: o lugar da criança é a escola, e o Estado tem o dever de garanti-lo.", LDB)],
+        "Os municípios, com apoio financeiro dos governos estadual e federal (agente), devem fortalecer a rede de proteção à infância (ação), equipando os conselhos tutelares, ampliando as escolas em tempo integral e criando programas de busca ativa de crianças fora da escola ou em situação de rua, com acompanhamento das famílias por assistentes sociais (meio), a fim de garantir na prática os direitos previstos no art. 227 da Constituição e no ECA (finalidade). Cada município deve publicar todo ano quantas crianças foram localizadas e voltaram à escola (detalhamento).",
+        ["O ponto do tema é a distância entre lei e realidade: os textos 2 (lei) e 3 (depoimento) funcionam juntos; peça que o aluno explore esse contraste.",
+         "A charge exige leitura da ironia: a fala do menino compara “mãe” a Papai Noel e ao coelhinho da Páscoa, figuras que não existem; bom exercício de interpretação de texto não verbal.",
+         "A redação atual do art. 4º da LDB (educação obrigatória dos 4 aos 17 anos) é posterior à prova; avise os alunos ao usá-la.",
+         CRITERIOS]),
     com("2001_regular",
         "O tema pede que você discuta **como conciliar** dois interesses que entram em **conflito**: o **desenvolvimento** (econômico e social) e a **preservação ambiental**. A pergunta “como conciliar” já diz que a resposta não é escolher um lado: é mostrar caminhos para que os dois convivam. A tirinha (texto 1) mostra o sabiá da “Canção do exílio” chegando ao toco da palmeira cortada; o texto 2 traz números do desmatamento no mundo e na Amazônia; o texto 3 mostra que os países ricos consomem a maior parte dos recursos e lembra a frase atribuída a Gandhi sobre quantos planetas seriam precisos para todos viverem assim; o texto 4 (carta atribuída ao chefe Seattle) diz que o ser humano é um fio da teia da vida; o texto 5 critica um presidente que aceita poluir mais para evitar recessão.",
         ["desenvolvimento", "preservação ambiental", "conciliar", "interesses em conflito"],
