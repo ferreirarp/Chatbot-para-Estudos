@@ -157,7 +157,19 @@
     ECA, Política Nacional do Livro (Lei 10.753) e Política Nacional de Leitura e Escrita (Lei 13.696), todos no Planalto.
   - Cada comentário avisa ao professor que os critérios de correção mudaram desde a prova; os repertórios posteriores à prova
     estão sinalizados no "Para o professor".
-  - Sobra: 1999, 2000 e 2001 têm proposta sem comentário (dependem da liberação da correção). `data/redacao/pacotes/` aparece
+  - Sobra: 1999, 2000 e 2001 têm proposta sem comentário. 2001 já foi liberada (entrada abaixo) e é a próxima a comentar; 1999 e 2000 dependem da correção. `data/redacao/pacotes/` aparece
     como não rastreado no git (a doc diz "fora do git"; falta no .gitignore; já registrado em `problemas-front-back.md`, Back, 18/12). Não commitado. Nada publicado.
 - 19/12/2026 (correção): proposta de redação de **2001 (regular) revisada e liberada para comentar** (ver `docs/status/correcao.md`). Falas da tirinha conferidas. Lembrete: 2006 também já está liberada (desde 18/12).
 - 19/12/2026 (correção): proposta de redação de **2000 (regular) revisada e liberada para comentar** (ver `docs/status/correcao.md`). Nenhuma mudança.
+- 19/12/2026: **Pausa (sessão longa). Retomar aqui numa sessão nova:** comentários de redação de 2003, 2004 e 2005
+  (liberados pela correção em 19/12). Copiar o padrão de `scripts/fichas_enem/redacao_2007_2014.py` num script novo
+  (ex.: `redacao_2003_2005.py`), repertórios só com URL vista em busca, depois `python3 scripts/redacao/empacotar.py`,
+  `python3 scripts/comentarios.py` e commit. 2006 só depois que a correção liberar. Nada em andamento; tudo no GitHub.
+
+- 19/12/2026 · **pedido da revisão (comentários de redação 2007-2014):** revisados, sem erro de conteúdo. Um ajuste
+  sugerido, a fazer no seu script `scripts/fichas_enem/redacao_2007_2014.py` (a revisão não editou o JSON para a
+  correção não sumir quando o script rodar de novo): `palavras_chave` deve trazer só termos do tema (`docs/redacao.md`:
+  "os termos que não podem sumir do texto"; os 24 de 2015-2026 seguem isso). Tirar os interpretativos:
+  2009 "responsabilidade"; 2010 reaplicação "solidariedade", "vítimas", "catástrofes"; 2011 reaplicação "inclusão";
+  2013 reaplicação "inclusão", "trabalho"; 2014 reaplicação "juventude". Manter 2008 (tema é resumo nosso; termos vêm
+  da proposta) e 2014 regular "criança" (= "infantil"). Conferir com `python3 scripts/fichas_enem/auditar_redacao.py`.
