@@ -112,3 +112,9 @@
     - 2003 pág. 106: tabela por questão com F/M/D (provavelmente fácil/médio/difícil, não habilidade).
     - 1999-2002 e 2004-2006: não achada pela busca; pode estar em formato que a busca não pegou. Ler o sumário de cada um.
   - Uso: preencher a habilidade da matriz antiga (5 competências, 21 habilidades) nas questões de 1998-2008. Quem extrair as questões (back) ou fizer as fichas decide como usar; o sistema de várias matrizes já está pedido em `problemas-front-back.md` (Back).
+- 19/12/2026: **habilidade (matriz antiga) por questão, 1998-2008**, tirada dos relatórios pedagógicos → `docs/status/listas/habilidades_1998_2008.json`.
+  - Onde está: seção "Análise pedagógica dos itens"; depois de cada questão vem a linha "Habilidade N" (2001-2008), na ordem da prova amarela.
+  - **Confirmados:** 2003 (63 linhas, cada habilidade 3 vezes), 2007 (igual ao Quadro 18, 63/63) e 2008 (igual à tabela da pág. 148, 63/63).
+  - **Provisórios** (sequência lida, com desvio na contagem de 3 por habilidade; falta conferir questão por questão): 2001, 2002, 2004, 2005 e 2006 (2005 e 2006 com só 62 linhas).
+  - **Não extraídos:** 1998 (tabela pág. 19 e menções "H1".."H21"), 1999 (Anexo 4, pág. 175; análise dos itens, pág. 85), 2000 (a busca não achou).
+  - Próximo passo, se a Roberta quiser: resolver os provisórios casando o número da questão com a linha "Habilidade N" na própria página (e não pela ordem), depois 1998-2000.
