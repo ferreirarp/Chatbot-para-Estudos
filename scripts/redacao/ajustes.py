@@ -15,6 +15,167 @@ Também é possível ajustar campos gerais da proposta com a chave "_proposta".
 """
 
 AJUSTES: dict[str, dict[str, dict]] = {
+    # 2001: tirinha de Caulos (falas em maiúsculas na imagem, transcritas em letra normal, "ERA" mantido);
+    # textos sem número (1-5 na ordem da página). A nota sobre a carta do chefe Seattle é parágrafo do texto 4.
+    # "...da língua." (sem "portuguesa") está assim na prova.
+    "2001_regular": {
+        "_manual": {
+        "paginas_pdf": [
+            2
+        ],
+        "tema": "Desenvolvimento e preservação ambiental: como conciliar os interesses em conflito?",
+        "instrucoes": [
+            "Observações:",
+            "• Lembre-se de que a situação de produção de seu texto requer o uso da modalidade escrita culta da língua.",
+            "• O texto não deve ser escrito em forma de poema (versos) ou narrativa.",
+            "• O texto deverá ter no mínimo 15 (quinze) linhas escritas.",
+            "• A redação deverá ser apresentada a tinta e desenvolvida na folha própria.",
+            "• O rascunho poderá ser feito na última página deste Caderno."
+        ],
+        "textos_motivadores": [
+            {
+                "numero": "1",
+                "visual": True,
+                "transcrito_da_imagem": True,
+                "texto": [
+                    "Quadro 1: Gonçalves Dias: “Nosso céu tem mais estrelas...",
+                    "Quadro 2: Nossas várzeas têm mais flores...",
+                    "Quadro 3: ...nossa vida mais amores",
+                    "Quadro 4: Minha terra tem palmeiras onde canta o sabiá.”",
+                    "Quadro 5: O sabiá sou eu.",
+                    "Quadro 6: Essa ERA a palmeira."
+                ],
+                "fonte": "Caulos, Jornal do Brasil, Rio de Janeiro, 1978.",
+                "descricao": "Tirinha em seis quadros: um pássaro voa sob um céu estrelado e sobre um campo de flores recitando versos da \"Canção do exílio\", de Gonçalves Dias; no último quadro, pousa diante de um toco de árvore cortada e conclui que ali era a palmeira.",
+                "regiao": {
+                    "pagina": 1,
+                    "x0": 56,
+                    "x1": 322,
+                    "top": 85,
+                    "bottom": 346
+                }
+            },
+            {
+                "numero": "2",
+                "visual": False,
+                "transcrito_da_imagem": False,
+                "texto": [
+                    "Conter a destruição das florestas se tornou uma prioridade mundial, e não apenas um problema brasileiro. (...) Restam hoje, em todo o planeta, apenas 22% da cobertura florestal original. A Europa Ocidental perdeu 99,7% de suas florestas primárias; a Ásia, 94%; a África, 92%; a Oceania, 78%; a América do Norte, 66%; e a América do Sul, 54%. Cerca de 45% das florestas tropicais, que cobriam originalmente 14 milhões de km quadrados (1,4 bilhão de hectares), desapareceram nas últimas décadas. No caso da Amazônia Brasileira, o desmatamento da região, que até 1970 era de apenas 1%, saltou para quase 15% em 1999. Uma área do tamanho da França desmatada em apenas 30 anos. Chega."
+                ],
+                "fonte": "Paulo Adário, Coordenador da Campanha da Amazônia do Greenpeace. http://greenpeace.terra.com.br"
+            },
+            {
+                "numero": "3",
+                "visual": False,
+                "transcrito_da_imagem": False,
+                "texto": [
+                    "Embora os países do Hemisfério Norte possuam apenas um quinto da população do planeta, eles detêm quatro quintos dos rendimentos mundiais e consomem 70% da energia, 75% dos metais e 85% da produção de madeira mundial. (...)",
+                    "Conta-se que Mahatma Gandhi, ao ser perguntado se, depois da independência, a Índia perseguiria o estilo de vida britânico, teria respondido: \"(...) a Grã-Bretanha precisou de metade dos recursos do planeta para alcançar sua prosperidade; quantos planetas não seriam necessários para que um país como a Índia alcançasse o mesmo patamar?\"",
+                    "A sabedoria de Gandhi indicava que os modelos de desenvolvimento precisam mudar."
+                ],
+                "fonte": "O planeta é um problema pessoal - Desenvolvimento sustentável. www.wwf.org.br"
+            },
+            {
+                "numero": "4",
+                "visual": False,
+                "transcrito_da_imagem": False,
+                "texto": [
+                    "De uma coisa temos certeza: a terra não pertence ao homem branco; o homem branco é que pertence à terra. Disso temos certeza. Todas as coisas estão relacionadas como o sangue que une uma família. Tudo está associado.",
+                    "O que fere a terra, fere também os filhos da terra. O homem não tece a teia da vida; é antes um de seus fios. O que quer que faça a essa teia, faz a si próprio.",
+                    "Trecho de uma das várias versões de carta atribuída ao chefe Seattle, da tribo Suquamish. A carta teria sido endereçada ao presidente norte-americano, Franklin Pierce, em 1854, a propósito de uma oferta de compra do território da tribo feita pelo governo dos Estados Unidos."
+                ],
+                "fonte": "PINSKY, Jaime e outros (Org.). História da América através de textos. 3ª ed. São Paulo: Contexto, 1991."
+            },
+            {
+                "numero": "5",
+                "visual": False,
+                "transcrito_da_imagem": False,
+                "texto": [
+                    "Estou indignado com a frase do presidente dos Estados Unidos, George Bush.",
+                    "“Somos os maiores poluidores do mundo, mas se for preciso poluiremos mais para evitar uma recessão na economia americana”."
+                ],
+                "fonte": "R. K., Ourinhos, SP. (Carta enviada à seção Correio da Revista Galileu. Ano 10, junho de 2001)."
+            }
+        ],
+        "proposta": "Com base na leitura dos quadrinhos e dos textos, redija um texto dissertativo-argumentativo sobre o tema: Desenvolvimento e preservação ambiental: como conciliar os interesses em conflito? Ao desenvolver o tema proposto, procure utilizar os conhecimentos adquiridos e as reflexões feitas ao longo de sua formação. Selecione, organize e relacione argumentos, fatos e opiniões para defender o seu ponto de vista, elaborando propostas para a solução do problema discutido em seu texto. Suas propostas devem demonstrar respeito aos direitos humanos."
+    },
+    },
+    # 2002: foto do comício das Diretas Já (legenda como fonte); textos sem número (1-5 na ordem da página);
+    # Chauí e Bobbio em colunas; hifenização de fim de linha desfeita ("vota-do", "re-presentantes").
+    "2002_regular": {
+        "_manual": {
+        "paginas_pdf": [
+            2
+        ],
+        "tema": "O direito de votar: como fazer dessa conquista um meio para promover as transformações sociais de que o Brasil necessita?",
+        "instrucoes": [
+            "Observações:",
+            "• Lembre-se de que a situação de produção de seu texto requer o uso da modalidade escrita culta da língua portuguesa.",
+            "• O texto não deve ser escrito em forma de poema (versos) ou narração.",
+            "• O texto deverá ter no mínimo 15 (quinze) linhas escritas.",
+            "• A redação deverá ser apresentada a tinta e desenvolvida na folha própria.",
+            "• O rascunho poderá ser feito na última página deste Caderno."
+        ],
+        "textos_motivadores": [
+            {
+                "numero": "1",
+                "visual": True,
+                "transcrito_da_imagem": False,
+                "texto": [],
+                "fonte": "Comício pelas Diretas Já, em São Paulo, 1984.",
+                "descricao": "Foto aérea em preto e branco de uma praça tomada por uma multidão, com faixas (numa delas se lê \"DIRETAS JÁ\"), cercada de prédios e da lateral de uma catedral.",
+                "regiao": {
+                    "pagina": 1,
+                    "x0": 56,
+                    "x1": 327,
+                    "top": 84,
+                    "bottom": 327
+                }
+            },
+            {
+                "numero": "2",
+                "visual": False,
+                "transcrito_da_imagem": False,
+                "texto": [
+                    "Para que existam hoje os direitos políticos, o direito de votar e ser votado, de escolher seus governantes e representantes, a sociedade lutou muito."
+                ],
+                "fonte": "www.iarabernardi.gov.br. 01/03/02."
+            },
+            {
+                "numero": "3",
+                "visual": False,
+                "transcrito_da_imagem": False,
+                "texto": [
+                    "A política foi inventada pelos humanos como o modo pelo qual pudessem expressar suas diferenças e conflitos sem transformá-los em guerra total, em uso da força e extermínio recíproco. (...)",
+                    "A política foi inventada como o modo pelo qual a sociedade, internamente dividida, discute, delibera e decide em comum para aprovar ou reiterar ações que dizem respeito a todos os seus membros."
+                ],
+                "fonte": "Marilena Chauí. Convite à filosofia. São Paulo: Ática, 1994."
+            },
+            {
+                "numero": "4",
+                "visual": False,
+                "transcrito_da_imagem": False,
+                "texto": [
+                    "A democracia é subversiva. É subversiva no sentido mais radical da palavra.",
+                    "Em relação à perspectiva política, a razão da preferência pela democracia reside no fato de ser ela o principal remédio contra o abuso do poder. Uma das formas (não a única) é o controle pelo voto popular que o método democrático permite pôr em prática. Vox populi vox dei."
+                ],
+                "fonte": "Norberto Bobbio. Qual socialismo? Discussão de uma alternativa. Rio de Janeiro: Paz e Terra, 1983. Texto adaptado."
+            },
+            {
+                "numero": "5",
+                "visual": False,
+                "transcrito_da_imagem": False,
+                "texto": [
+                    "Se você tem mais de 18 anos, vai ter de votar nas próximas eleições. Se você tem 16 ou 17 anos, pode votar ou não.",
+                    "O mundo exige dos jovens que se arrisquem. Que alucinem. Que se metam onde não são chamados. Que sejam encrenqueiros e barulhentos. Que, enfim, exijam o impossível.",
+                    "Resta construir o mundo do amanhã. Parte desse trabalho é votar. Não só cumprir uma obrigação. Tem de votar com hormônios, com ambição, com sangue fervendo nas veias. Para impor aos vitoriosos suas exigências – antes e principalmente depois das eleições."
+                ],
+                "fonte": "André Forastieri. Muito além do voto. Época. 6 de maio de 2002. Texto adaptado."
+            }
+        ],
+        "proposta": "Considerando a foto e os textos apresentados, redija um texto dissertativo-argumentativo sobre o tema O direito de votar: como fazer dessa conquista um meio para promover as transformações sociais de que o Brasil necessita? Ao desenvolver o tema, procure utilizar os conhecimentos adquiridos e as reflexões feitas ao longo de sua formação. Selecione, organize e relacione argumentos, fatos e opiniões, e elabore propostas para defender seu ponto de vista."
+    },
+    },
     # 2003: quadro "Números do pânico" (Época) é imagem, transcrito; dois textos em colunas; textos sem número (1-3).
     # "Ao desenvolver o tema..." aparece como item das Instruções (não depois do tema, como em 2004-2006).
     "2003_regular": {
@@ -1297,7 +1458,7 @@ AJUSTES: dict[str, dict[str, dict]] = {
 
 # Propostas já comparadas, texto a texto, com a imagem da página.
 CONFERIDOS: set[str] = {
-    "2003_regular", "2004_regular", "2005_regular", "2006_regular", "2007_regular", "2008_regular", "2009_regular",
+    "2001_regular", "2002_regular", "2003_regular", "2004_regular", "2005_regular", "2006_regular", "2007_regular", "2008_regular", "2009_regular",
     "2010_regular", "2010_reaplicacao", "2011_regular", "2011_reaplicacao",
     "2012_regular", "2012_reaplicacao", "2013_regular", "2013_reaplicacao",
     "2014_regular", "2014_reaplicacao", "2015_regular", "2015_reaplicacao",

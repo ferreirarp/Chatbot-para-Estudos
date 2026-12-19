@@ -25,6 +25,7 @@ RAIZ = Path(__file__).resolve().parent.parent
 DADOS = RAIZ / "data" / "enem"
 SAIDA = RAIZ / "data" / "banco_questoes.js"
 LIBERADAS = DADOS / "provas_liberadas.txt"
+MATRIZES = RAIZ / "data" / "matrizes"  # uma matriz de habilidades por arquivo (enem2009.json, ...)
 RE_PROVA = re.compile(r"^(regular|reaplicacao|belem|terceira)_D\d_CD\d+\.json$")
 SIGLA = {
     "Linguagens, Códigos e suas Tecnologias": "LC",
@@ -111,10 +112,42 @@ def taxonomia_compacta() -> dict:
             for sig, a in TAXONOMIA["areas"].items()}
 
 
-def carregar_autorais(banco: list, textos_base: dict, matriz: dict, avisos: list, pasta: Path | None = None) -> None:
+def carregar_matrizes() -> dict:
+    """Todas as matrizes de habilidades: {"enem2009": {...}, ...}. Cada arquivo tem id, nome,
+    fonte, por_area e as habilidades ("areas": {sigla: {código: ...}} ou "habilidades": {código: ...})."""
+    return {arq.stem: json.loads(arq.read_text(encoding="utf-8")) for arq in sorted(MATRIZES.glob("*.json"))}
+
+
+def matriz_da_prova(ano: int) -> str:
+    """Matriz das provas do INEP: a de 1998-2008 (5 competências, 21 habilidades) ou a atual."""
+    return "enem1998" if ano <= 2008 else "enem2009"
+
+
+def montar_habilidade(matrizes: dict, mid: str, sigla: str | None, hab: str | None, avisos: list, onde: str) -> dict | None:
+    """Habilidade como vai para o banco. Para a matriz atual o formato é o de sempre
+    (chave "CN H17"), mais o campo `matriz`; outras matrizes levam o id na chave."""
+    if not hab:
+        return None
+    m = matrizes.get(mid)
+    if m is None:
+        avisos.append(f"{onde}: matriz {mid} não encontrada em data/matrizes/")
+        info = {}
+    else:
+        tabela = m.get("areas", {}).get(sigla, {}) if m.get("por_area") else m.get("habilidades", {})
+        info = tabela.get(hab)
+        if info is None:
+            avisos.append(f"{onde}: habilidade {hab} não existe na matriz {mid}")
+            info = {}
+    chave = f"{sigla} {hab}" if mid == "enem2009" else f"{mid} {hab}"
+    return {"codigo": hab, "chave": chave, "texto": info.get("texto"),
+            "competencia": info.get("competencia"), "matriz": mid}
+
+
+def carregar_autorais(banco: list, textos_base: dict, matrizes: dict, avisos: list, pasta: Path | None = None) -> None:
     """Questões autorais (data/proprias/<colecao>.json): entram no banco com
     `autoral: true`, o estímulo como texto compartilhado e a habilidade da
-    Matriz. Não têm dados do INEP (dificuldade, TRI)."""
+    Matriz. Não têm dados do INEP (dificuldade, TRI). A matriz vem de "matriz"
+    na questão ou na coleção; sem isso, a atual (enem2009)."""
     for arq in sorted((pasta or RAIZ / "data" / "proprias").glob("*.json")):
         if arq.stem.endswith("_comentarios"):
             continue
@@ -135,8 +168,8 @@ def carregar_autorais(banco: list, textos_base: dict, matriz: dict, avisos: list
         for q in d["questoes"]:
             chave = str(q["numero"])
             ficha = fichas.get(chave)
-            hab = q.get("habilidade")
-            hab_info = matriz.get(sigla, {}).get(hab, {}) if hab else {}
+            mid = q.get("matriz") or d.get("matriz") or "enem2009"
+            habilidade = montar_habilidade(matrizes, mid, sigla, q.get("habilidade"), avisos, f"autoral {col} {chave}")
             classificacao = (ficha or {}).get("classificacao") or q.get("classificacao") or []
             for item in classificacao:
                 problema = validar_item(item)
@@ -168,8 +201,7 @@ def carregar_autorais(banco: list, textos_base: dict, matriz: dict, avisos: list
                 "resposta_esperada": q.get("resposta_esperada"),
                 "texto_base": f"proprio-{col}-{q['texto_base']}" if q.get("texto_base") else None,
                 "imagem": None, "texto_fiel": True, "elementos_visuais": [], "revisar": [],
-                "habilidade": ({"codigo": hab, "chave": f"{sigla} {hab}", "texto": hab_info.get("texto"),
-                                "competencia": hab_info.get("competencia")} if hab else None),
+                "habilidade": habilidade,
                 "dificuldade": None, "tri": None, "descartada_da_nota": False, "motivo_descarte": None,
             })
 
@@ -249,8 +281,7 @@ def main() -> None:
     banco, avisos = [], []
     liberadas = provas_liberadas()
     fora = []  # provas extraídas que ainda não estão na lista (não entram no banco)
-    matriz_arq = DADOS / "matriz_referencia.json"
-    matriz = json.loads(matriz_arq.read_text(encoding="utf-8")) if matriz_arq.exists() else {}
+    matrizes = carregar_matrizes()
     escalas_nota = {}  # "ano|área" -> {k, m}: conversão θ → nota usada pela calculadora
     textos_base = {}   # id -> {questoes, blocos}: textos compartilhados (2025+)
     for arq in sorted(DADOS.glob("*/*_textos_base.json")):
@@ -305,8 +336,7 @@ def main() -> None:
             if oficial and not of:
                 avisos.append(f"{q['id']}: sem dados dos microdados")
             sigla = SIGLA.get(q["area"])
-            hab = of.get("habilidade")
-            hab_info = matriz.get(sigla, {}).get(hab, {}) if hab else {}
+            habilidade = montar_habilidade(matrizes, matriz_da_prova(int(ano)), sigla, of.get("habilidade"), avisos, q["id"])
             b = of.get("param_b")
             banco.append({
                 "id": q["id"],
@@ -336,12 +366,7 @@ def main() -> None:
                                         if q.get("alternativas_imagem") else None),
                 # "fórmula recortada como imagem" é nota de extração, não erro
                 "revisar": [r for r in q.get("revisar") or [] if r != "fórmula recortada como imagem"],
-                "habilidade": ({
-                    "codigo": hab,
-                    "chave": f"{sigla} {hab}",
-                    "texto": hab_info.get("texto"),
-                    "competencia": hab_info.get("competencia"),
-                } if hab else None),
+                "habilidade": habilidade,
                 "dificuldade": ({
                     "b": round(b, 3),
                     "nota_equivalente": of.get("nota_equivalente"),
@@ -354,12 +379,12 @@ def main() -> None:
                 "descartada_da_nota": of.get("descartada_da_nota", False),
                 "motivo_descarte": of.get("motivo_descarte"),
             })
-    carregar_autorais(banco, textos_base, matriz, avisos)
+    carregar_autorais(banco, textos_base, matrizes, avisos)
     # coleções privadas (material de livro didático): fora do git, só na página publicada
     privado, textos_privados = [], {}
     pasta_privada = RAIZ / "data" / "privado" / "proprias"
     if pasta_privada.exists():
-        carregar_autorais(privado, textos_privados, matriz, avisos, pasta_privada)
+        carregar_autorais(privado, textos_privados, matrizes, avisos, pasta_privada)
         (RAIZ / "data" / "banco_privado.js").write_text(
             "// Gerado por scripts/gerar_banco.py a partir de data/privado/ (fora do git).\n"
             "window.BANCO_PRIVADO = " + json.dumps({"questoes": privado, "textos_base": textos_privados}, ensure_ascii=False) + ";\n",
