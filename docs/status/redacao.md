@@ -114,3 +114,4 @@ formato em `docs/redacao.md`. A sessão front pode implementar (o status do fron
   `recortar.py <id>` e `empacotar.py` depois.
 - **Pendência de back** (já em `problemas-front-back.md`): linha `data/redacao/pacotes/` no `.gitignore`.
 - **Fora do banco, não baixadas:** 2014 3ª aplicação e 2016 2ª aplicação (a redação acompanha o banco de questões).
+- 19/12/2026 (correção): 2001 revisada e liberada. Sugestão (opcional): em `2001_regular.json`, texto 1, `descricao`: "pousa diante de um toco de árvore cortada" → "chega voando diante de um toco de árvore cortada" (no último quadro o pássaro está voando). Se mudar, avise em `docs/status/fichas.md`.

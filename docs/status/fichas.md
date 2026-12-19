@@ -149,3 +149,4 @@
   (todos liberados pela correção; ver `correcao.md`). Copiar o padrão de `scripts/fichas_enem/redacao_2007_2014.py` num script novo
   (ex.: `redacao_2002_2006.py`), repertórios só com URL vista em busca, depois `python3 scripts/redacao/empacotar.py`,
   `python3 scripts/comentarios.py` e commit.  Nada em andamento; tudo no GitHub.
+- 19/12/2026 (correção): proposta de redação de **2001 (regular) revisada e liberada para comentar** (ver `docs/status/correcao.md`). Falas da tirinha conferidas. Lembrete: 2006 também já está liberada (desde 18/12).
