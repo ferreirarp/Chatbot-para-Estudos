@@ -29,6 +29,23 @@ Em todas: comparação antes/depois com `scripts/ferramentas/comparar_extracao`,
 - A sessão download usa o mesmo extrator: avisar no status dela antes de mudança grande.
 - PDFs ficam em `.cache/enem` (fora do git); baixar com `scripts/ferramentas/baixar_provas.py`.
 
+## 19/12/2026 (back): várias matrizes de habilidades — ETAPA 3 PRONTA (matriz de 1998-2008)
+- `data/matrizes/enem1998.json`: 5 competências (I-V, com nome curto e texto) e 21 habilidades (H1-H21), cada
+  uma com a lista das competências a que se liga (`"competencias": ["I", "II", "III"]`). `por_area: false`.
+- Fonte: Relatório Pedagógico ENEM 2008 (`.cache/enem/2008/microdados/`, baixado do pacote do INEP como fez a
+  download): competências na pág. 52-53, habilidades na seção 5.2 (pág. 142-145, grafia revisada), ligação na
+  tabela da pág. 146 (pág. 148 do PDF). Tabela lida por posição das colunas e **conferida na imagem da página,
+  21/21**. No PDF a 5ª competência sai como "VI" (erro de digitação): gravada como V.
+- Limite: a ligação habilidade-competência foi conferida só no relatório de 2008 (os de 1998-2007 não foram lidos).
+- `gerar_banco.py`: `montar_habilidade()` leva para o banco `competencias` (lista com número, romano, nome e
+  texto) quando a matriz tem essa ligação; para a enem2009 nada muda. Banco gerado idêntico ao da etapa 2 (ainda
+  não há questão de 1998-2008). Verificador: nada novo.
+- Para a importação de 1998-2008: `docs/status/listas/habilidades_1998_2008.json` (da download) guarda o número
+  (1-21); no banco vira "H<n>". 1998-2000 ainda sem habilidade por questão; 2004 Q22 sem habilidade.
+- **Próximo:** provas de 1998-2008 (perfil de página A4, extração de 63 questões, nome de arquivo e campos do
+  banco para prova sem área nem dia). Antes de mexer no extrator: aviso no status da download e comparação
+  antes/depois nos anos já importados.
+
 ## 19/12/2026 (back): várias matrizes de habilidades — ETAPA 2 PRONTA (pasta de matrizes e campo `matriz`)
 - `data/enem/matriz_referencia.json` → `data/matrizes/enem2009.json` (git mv), com `id`, `nome`, `fonte`,
   `por_area: true` e as habilidades em `"areas"`. Matriz nova = arquivo novo na pasta (sem área: `por_area:
