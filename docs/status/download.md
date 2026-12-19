@@ -118,3 +118,13 @@
   - **Provisórios** (sequência lida, com desvio na contagem de 3 por habilidade; falta conferir questão por questão): 2001, 2002, 2004, 2005 e 2006 (2005 e 2006 com só 62 linhas).
   - **Não extraídos:** 1998 (tabela pág. 19 e menções "H1".."H21"), 1999 (Anexo 4, pág. 175; análise dos itens, pág. 85), 2000 (a busca não achou).
   - Próximo passo, se a Roberta quiser: resolver os provisórios casando o número da questão com a linha "Habilidade N" na própria página (e não pela ordem), depois 1998-2000.
+- 19/12/2026: **habilidades 2001-2008: provisórios resolvidos** (`docs/status/listas/habilidades_1998_2008.json`, script `docs/status/listas/habilidades_relatorio.py`).
+  - Método: `pdftotext -layout` liga cada número de questão à sua linha "Habilidade N"; `pypdf` dá a mesma sequência. As faltas foram conferidas nas imagens das páginas.
+  - 2001-2008 gravados: 63 questões por ano, exceto 2004 (62; Q22 fica sem habilidade).
+  - **Inferidos** (em branco no próprio relatório, preenchidos pela regra "cada habilidade em 3 questões"): 2005 Q36 = H16; 2006 Q53 = H3.
+  - **Duvidosos (erro no próprio relatório; precisam de revisão humana comparando a questão com a descrição da habilidade):**
+    - 2001: H8 em Q7, Q13, Q17, Q47 e H16 só em Q3, Q35. Uma das H8 deve ser H16.
+    - 2002: H2 em Q3, Q12, Q13, Q61 e H3 só em Q6, Q48. Uma das H2 deve ser H3.
+    - 2004: Q22 sem número ("Habilidade" em branco). H18 em Q21, Q23, Q24, Q49; H5 só em Q18, Q26; H16 só em Q48, Q50. A Q22 é H5 ou H16, e uma das H18 é a outra.
+  - Pedido para a área revisão anotado em `docs/status/revisao.md`.
+  - Falta: 1998, 1999 e 2000 (formato diferente).

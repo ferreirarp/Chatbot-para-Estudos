@@ -205,3 +205,7 @@
   - `scripts/comentarios.py`: 4 460 fichas, 0 erro.
   - Próximo: 2015 1º dia (CH e CN), quando a sessão fichas entregar; e os 13 comentários de
     redação 2007-2014, quando escritos.
+- 19/12/2026 (pedido da área download): **habilidade da matriz antiga com erro no próprio relatório do Inep**, para decidir lendo a questão e a descrição da habilidade (lista em `docs/status/listas/habilidades_1998_2008.json`, chave "duvidosos"). Só quando 1998-2008 forem importados.
+  - 2001: uma destas H8 deve ser H16: Q7, Q13, Q17, Q47.
+  - 2002: uma destas H2 deve ser H3: Q3, Q12, Q13, Q61.
+  - 2004: Q22 sem número; ela é H5 ou H16, e uma destas H18 é a outra: Q21, Q23, Q24, Q49.
