@@ -108,3 +108,12 @@
   - **Retomar aqui:** lote 3 (Q21-30) com `python3 scripts/fichas_enem/ver.py 2015-regular-D1-CD1 21 30`;
     buscar "prova azul do primeiro dia do Enem 2015" + trecho do enunciado (o Descomplica aparece quase sempre).
     Depois Q31-45 (CH) e Q46-90 (CN); em seguida a 2ª aplicação D1 (CD9), com comum próprio.
+
+- 19/12/2026: **2015 regular D1 (CD1): 90 fichas prontas** (Q1-20 nesta sessão; Q21-90 por 1 subagente, autorizado
+  pela Roberta, lotes `r2015reg_D1_lote03` a `lote09`). `comentarios.py`: 0 erro. Sem nível de dificuldade.
+  - Links: Descomplica e Assaad em todas as Q21-90 (letra visível); Agatha na maioria (Q89 sem Agatha: o endereço
+    visto era de 2012). Divergência: só aparente na Q61 (resumo da Assaad com marca na A, raciocínio na D; ficha segue D).
+  - Minha revisão: refeitas em Python as contas das Q49, 50, 53, 55, 64, 65, 70, 71, 76, 81, 82, 84 (resolução e
+    distratores) e conferidas as figuras de Q50, 65, 81, 82, 84. Corrigido 1 texto: Q81 alternativa A (usava o par
+    Cu⁺/Cu para uma reação que oxida Cu⁺ a Cu²⁺; conclusão mantida). Varredura sem recados internos.
+  - Falta: revisar a 2ª aplicação D1 (CD9) quando o 2º subagente terminar.
