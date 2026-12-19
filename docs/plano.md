@@ -97,6 +97,7 @@ Situação da coordenadora: `docs/status/coordenacao.md`. Sessões criadas em 10
 | 1 Download | session_01JkFeWmhFNFaK8uoRpDabAe |
 | 2 Correção | session_01JkFeWoQsAyuBqRxRbH4MJd |
 | 3 Fichas | session_01JkFeWnvmjHjgC9XDpYA2iF |
+| 3b Fichas (desde 19/12, sucede a 3) | session_01JkFeWmsaU8UkMH6vDV4rc5 |
 | 4 Revisão | session_01JkFeWpNSrMzqRTZfxkEWUn |
 | 5 Redação | session_01JkFeWmDWk7kmWikdDaaS9J |
 | 6 Front | session_01JkFeWnK7dfvS3MVhybQ9CS |
