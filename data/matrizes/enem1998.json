@@ -1,0 +1,214 @@
+{
+ "id": "enem1998",
+ "nome": "Matriz de Competências e Habilidades do ENEM (1998-2008)",
+ "fonte": "INEP, Relatório Pedagógico ENEM 2008 (pacote de microdados de 2008): competências na pág. 52-53 do relatório, habilidades na seção 5.2 (pág. 142-145) e ligação habilidade-competência na tabela 'Referencial de análise de desempenho na parte objetiva da prova - ENEM 2008' (pág. 146; página 148 do PDF). No PDF a 5ª competência aparece como 'VI' (erro de digitação; o resto do relatório a chama de V). Prova de 63 questões: cada habilidade em 3 questões.",
+ "observacao": "Cada habilidade se liga a uma ou mais competências (não há área). A ligação foi conferida só no relatório de 2008.",
+ "por_area": false,
+ "competencias": {
+  "I": {
+   "numero": 1,
+   "romano": "I",
+   "nome": "Dominar linguagens",
+   "texto": "Dominar a norma culta da Língua Portuguesa e fazer uso das linguagens matemática, artística e científica."
+  },
+  "II": {
+   "numero": 2,
+   "romano": "II",
+   "nome": "Compreender fenômenos",
+   "texto": "Construir e aplicar conceitos das várias áreas do conhecimento para a compreensão de fenômenos naturais, de processos histórico-geográficos, da produção tecnológica e das manifestações artísticas."
+  },
+  "III": {
+   "numero": 3,
+   "romano": "III",
+   "nome": "Enfrentar situações-problema",
+   "texto": "Selecionar, organizar, relacionar, interpretar dados e informações representados de diferentes formas, para tomar decisões e enfrentar situações-problema."
+  },
+  "IV": {
+   "numero": 4,
+   "romano": "IV",
+   "nome": "Construir argumentações",
+   "texto": "Relacionar informações, representadas em diferentes formas, e conhecimentos disponíveis em situações concretas, para construir argumentação consistente."
+  },
+  "V": {
+   "numero": 5,
+   "romano": "V",
+   "nome": "Elaborar propostas",
+   "texto": "Recorrer aos conhecimentos desenvolvidos na escola para elaboração de propostas de intervenção solidária na realidade, respeitando os valores humanos e considerando a diversidade sociocultural."
+  }
+ },
+ "habilidades": {
+  "H1": {
+   "texto": "Dada a descrição discursiva ou por ilustração de um experimento ou fenômeno, de natureza científica, tecnológica ou social, identificar variáveis relevantes e selecionar os instrumentos necessários para a realização ou interpretação do mesmo.",
+   "competencias": [
+    "I",
+    "II",
+    "III"
+   ]
+  },
+  "H2": {
+   "texto": "Em um gráfico cartesiano de variável socioeconômica ou técnico-científica, identificar e analisar valores das variáveis, intervalos de crescimento ou decréscimo e taxas de variação.",
+   "competencias": [
+    "I",
+    "II",
+    "III"
+   ]
+  },
+  "H3": {
+   "texto": "Dada uma distribuição estatística de variável social, econômica, física, química ou biológica, traduzir e interpretar as informações disponíveis, ou reorganizá-las, objetivando interpolações ou extrapolações.",
+   "competencias": [
+    "I",
+    "III",
+    "IV",
+    "V"
+   ]
+  },
+  "H4": {
+   "texto": "Dada uma situação-problema, apresentada em uma linguagem de determinada área de conhecimento, relacioná-la com sua formulação em outras linguagens ou vice-versa.",
+   "competencias": [
+    "I",
+    "III",
+    "IV"
+   ]
+  },
+  "H5": {
+   "texto": "A partir da leitura de textos literários consagrados e de informações sobre concepções artísticas, estabelecer relações entre eles e seu contexto histórico, social, político ou cultural, inferindo as escolhas dos temas, gêneros discursivos e recursos expressivos dos autores.",
+   "competencias": [
+    "I",
+    "IV",
+    "V"
+   ]
+  },
+  "H6": {
+   "texto": "Com base em um texto, analisar as funções da linguagem, identificar marcas de variantes lingüísticas de natureza sociocultural, regional, de registro ou de estilo, e explorar as relações entre as linguagens coloquial e formal.",
+   "competencias": [
+    "I",
+    "II",
+    "IV"
+   ]
+  },
+  "H7": {
+   "texto": "Identificar e caracterizar a conservação e as transformações de energia em diferentes processos de sua geração e uso social, e comparar diferentes recursos e opções energéticas.",
+   "competencias": [
+    "II",
+    "III",
+    "V"
+   ]
+  },
+  "H8": {
+   "texto": "Analisar criticamente, de forma qualitativa ou quantitativa, as implicações ambientais, sociais e econômicas dos processos de utilização dos recursos naturais, materiais ou energéticos.",
+   "competencias": [
+    "II",
+    "IV",
+    "V"
+   ]
+  },
+  "H9": {
+   "texto": "Compreender o significado e a importância da água e de seu ciclo para a manutenção da vida, em sua relação com condições socioambientais, sabendo quantificar variações de temperatura e mudanças de fase em processos naturais e de intervenção humana.",
+   "competencias": [
+    "II",
+    "III",
+    "V"
+   ]
+  },
+  "H10": {
+   "texto": "Utilizar e interpretar diferentes escalas de tempo para situar e descrever transformações na atmosfera, biosfera, hidrosfera e litosfera, origem e evolução da vida, variações populacionais e modificações no espaço geográfico.",
+   "competencias": [
+    "II",
+    "III",
+    "V"
+   ]
+  },
+  "H11": {
+   "texto": "Diante da diversidade da vida, analisar, do ponto de vista biológico, físico ou químico, padrões comuns nas estruturas e nos processos que garantem a continuidade e a evolução dos seres vivos.",
+   "competencias": [
+    "I",
+    "II",
+    "V"
+   ]
+  },
+  "H12": {
+   "texto": "Analisar fatores socioeconômicos e ambientais associados ao desenvolvimento, às condições de vida e saúde de populações humanas, por meio da interpretação de diferentes indicadores.",
+   "competencias": [
+    "I",
+    "II",
+    "III",
+    "V"
+   ]
+  },
+  "H13": {
+   "texto": "Compreender o caráter sistêmico do planeta e reconhecer a importância da biodiversidade para a preservação da vida, relacionando condições do meio e intervenção humana.",
+   "competencias": [
+    "I",
+    "II",
+    "IV",
+    "V"
+   ]
+  },
+  "H14": {
+   "texto": "Diante da diversidade de formas geométricas planas e espaciais, presentes na natureza ou imaginadas, caracterizá-las por meio de propriedades, relacionar seus elementos, calcular comprimentos, áreas ou volumes, e utilizar o conhecimento geométrico para leitura, compreensão e ação sobre a realidade.",
+   "competencias": [
+    "I",
+    "II",
+    "III",
+    "IV",
+    "V"
+   ]
+  },
+  "H15": {
+   "texto": "Reconhecer o caráter aleatório de fenômenos naturais ou não e utilizar em situações-problema processos de contagem, representação de freqüências relativas, construção de espaços amostrais, distribuição e cálculo de probabilidades.",
+   "competencias": [
+    "II",
+    "III",
+    "IV"
+   ]
+  },
+  "H16": {
+   "texto": "Analisar, de forma qualitativa ou quantitativa, situações-problema referentes a perturbações ambientais, identificando fonte, transporte e destino dos poluentes, reconhecendo suas transformações; prever efeitos nos ecossistemas e no sistema produtivo e propor formas de intervenção para reduzir e controlar os efeitos da poluição ambiental.",
+   "competencias": [
+    "II",
+    "III",
+    "V"
+   ]
+  },
+  "H17": {
+   "texto": "Na obtenção e produção de materiais e de insumos energéticos, identificar etapas, calcular rendimentos, taxas e índices, e analisar implicações sociais, econômicas e ambientais.",
+   "competencias": [
+    "II",
+    "III",
+    "V"
+   ]
+  },
+  "H18": {
+   "texto": "Valorizar a diversidade dos patrimônios etnoculturais e artísticos, identificando-a em suas manifestações e representações em diferentes sociedades, épocas e lugares.",
+   "competencias": [
+    "I",
+    "II",
+    "V"
+   ]
+  },
+  "H19": {
+   "texto": "Confrontar interpretações diversas de situações ou fatos de natureza histórico-geográfica, técnico-científica, artístico-cultural ou do cotidiano, comparando diferentes pontos de vista, identificando os pressupostos de cada interpretação e analisando a validade dos argumentos utilizados.",
+   "competencias": [
+    "III",
+    "IV",
+    "V"
+   ]
+  },
+  "H20": {
+   "texto": "Comparar processos de formação socioeconômica, relacionando-os com seu contexto histórico e geográfico.",
+   "competencias": [
+    "II",
+    "IV",
+    "V"
+   ]
+  },
+  "H21": {
+   "texto": "Dado um conjunto de informações sobre uma realidade histórico-geográfica, contextualizar e ordenar os eventos registrados, compreendendo a importância dos fatores sociais, econômicos, políticos ou culturais.",
+   "competencias": [
+    "II",
+    "III",
+    "IV"
+   ]
+  }
+ }
+}

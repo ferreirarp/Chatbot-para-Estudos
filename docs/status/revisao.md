@@ -228,6 +228,7 @@
   - 2001: uma destas H8 deve ser H16: Q7, Q13, Q17, Q47.
   - 2002: uma destas H2 deve ser H3: Q3, Q12, Q13, Q61.
   - 2004: Q22 sem número; ela é H5 ou H16, e uma destas H18 é a outra: Q21, Q23, Q24, Q49.
+  - 2000: uma destas H18 deve ser H19: Q17, Q29, Q31, Q33.
 - 19/12/2026: **`auditar_habilidade.py` consertado** (pedido da back): lê `data/matrizes/enem2009.json` ["areas"]
   (conteúdo idêntico à matriz antiga, conferido). Mesmo resultado de antes em 2015 reg D1 (0 apontadas). Fica
   pendente escolher a matriz pela `habilidade.matriz` da questão quando entrarem 1998-2008 e as autorais.

@@ -204,7 +204,7 @@ tela de redação avisar que o tema de 2008 é resumo nosso.
 - Nesta prova, "Ao desenvolver o tema..." é o 1º item das Instruções (ficou em `instrucoes`, não em `proposta`).
 - 19/12/2026: **proposta de redação de 2004 (regular) revisada e LIBERADA para comentar.** `comparar_redacao.py 2004 2004`: nenhuma diferença; conferida à vista contra `2004_regular_p1.png`: tema, 5 textos e fontes, proposta e 5 observações batem; a descrição do quadrinho (texto 1) corresponde à imagem e o recorte está inteiro. Texto 5 sem `fonte` está certo (a referência vem na frase de abertura). Numeração 1-5 é nossa. **Nenhuma correção.** Nada publicado.
 
-## Pedido da redação (19/12/2026): revisar a proposta de redação de 2002 (regular)
+## Pedido da redação (19/12/2026): revisar a proposta de redação de 2002 (regular) — CONCLUÍDO em 19/12 (liberada; nenhuma correção)
 - `data/redacao/propostas/2002_regular.json` contra `data/redacao/img/2002_regular_p1.png` e o recorte
   `2002_regular_texto1.png`. Tema "O direito de votar: como fazer dessa conquista um meio para promover as
   transformações sociais de que o Brasil necessita?".
@@ -213,7 +213,7 @@ tela de redação avisar que o tema de 2008 é resumo nosso.
   "re-presentantes", hifenização de fim de linha desfeita. Numeração 1-5 é nossa.
 - 19/12/2026: **propostas de redação de 2005 e 2003 (regular) revisadas e LIBERADAS para comentar.** `comparar_redacao.py 2003 2005`: nenhuma diferença; conferidas à vista contra `<ano>_regular_p1.png`: tema, textos e fontes, proposta e instruções batem. Números transcritos das imagens conferidos um a um (2005: infográfico do IBGE, total e 5 regiões; 2003: quadro "Números do pânico", 54/102 e as 5 comparações). Descrições das imagens correspondem (2005: o Norte tem mesmo um boneco só). **Nenhuma correção.** Nada publicado.
 
-## Pedido da redação (19/12/2026): revisar a proposta de redação de 2001 (regular)
+## Pedido da redação (19/12/2026): revisar a proposta de redação de 2001 (regular) — CONCLUÍDO em 19/12 (liberada; sugestão de ajuste na descrição)
 - `data/redacao/propostas/2001_regular.json` contra `data/redacao/img/2001_regular_p1.png` e o recorte
   `2001_regular_texto1.png`. Tema "Desenvolvimento e preservação ambiental: como conciliar os interesses em conflito?".
 - Texto 1: tirinha de Caulos (6 quadros); falas transcritas em letra normal ("ERA" mantido em maiúsculas, como
@@ -221,3 +221,21 @@ tela de redação avisar que o tema de 2008 é resumo nosso.
   instruções comparados por script com o PDF: nenhuma palavra diferente. Numeração 1-5 é nossa.
 - A nota sobre a carta do chefe Seattle ("Trecho de uma das várias versões...") ficou como 3º parágrafo do texto 4.
 - "...modalidade escrita culta da língua." (sem "portuguesa") está assim na prova; não corrigido.
+- 19/12/2026: **proposta de redação de 2002 (regular) revisada e LIBERADA para comentar.** `comparar_redacao.py 2002 2002`: nenhuma diferença; conferida à vista contra `2002_regular_p1.png`: tema, 5 textos (com parágrafos e o "(...)" da Chauí), fontes, proposta e 5 observações batem; a foto (texto 1) está inteira e a descrição corresponde (faixa "DIRETAS JÁ", catedral). A legenda da foto como `fonte` está certa. **Nenhuma correção.** Nada publicado.
+
+## Pedido da redação (19/12/2026): revisar a proposta de redação de 2000 (regular)
+- `data/redacao/propostas/2000_regular.json` contra `data/redacao/img/2000_regular_p1.png` e o recorte
+  `2000_regular_texto1.png`. Tema "Direitos da criança e do adolescente: como enfrentar esse desafio nacional?".
+- Texto 1: charge de Angeli; fala transcrita e `descricao` nossa ("Dia das Mães" é leitura nossa dos cartazes e da
+  data, 14/05/2000). Textos 2-4 (art. 227, A Gazeta, Dimenstein) e instruções comparados por script com o PDF:
+  nenhuma palavra diferente. Numeração 1-4 é nossa, na ordem da frase da proposta.
+- "...da língua." e "porque um menino vai" estão assim na prova; não corrigidos.
+- 19/12/2026: **proposta de redação de 2001 (regular) revisada e LIBERADA para comentar.** `comparar_redacao.py 2001 2001`: nenhuma diferença; conferida à vista contra `2001_regular_p1.png`: tema, 5 textos e fontes, proposta e 5 observações batem; as falas dos 6 quadros da tirinha de Caulos conferem. **Nenhuma correção de texto.** Sugestão para a redação (não bloqueia): na `descricao` do texto 1, "pousa diante de um toco" → "chega voando diante de um toco" (no último quadro o pássaro ainda está voando). Nada publicado.
+
+## Pedido da redação (19/12/2026): revisar a proposta de redação de 1999 (regular)
+- `data/redacao/propostas/1999_regular.json` contra `data/redacao/img/1999_regular_p1.png` (pág. 1 do PDF) e o
+  recorte `1999_regular_texto1.png`. Tema "Cidadania e participação social".
+- Texto 1: tirinha de Henfil (5 quadros); falas transcritas e `descricao` nossa. No 1º balão está escrito
+  "cosita mas" (transcrito assim; conferir na imagem). Textos 2-3 (matéria e depoimentos da Folha) e instruções
+  comparados por script com o PDF: nenhuma palavra diferente. Numeração 1-3 é nossa.
+- A prova não tem "Observações": as duas frases finais (tinta azul ou preta; rascunho) ficaram em `instrucoes`.

@@ -15,6 +15,131 @@ Também é possível ajustar campos gerais da proposta com a chave "_proposta".
 """
 
 AJUSTES: dict[str, dict[str, dict]] = {
+    # 1999: página 1 do PDF, só a redação. Tirinha de Henfil (5 quadros; "cosita mas" transcrito como está no
+    # balão). Prova sem "Observações": as duas frases finais viraram as instruções. Textos sem número (1-3).
+    "1999_regular": {
+        "_manual": {
+        "paginas_pdf": [
+            1
+        ],
+        "tema": "Cidadania e participação social",
+        "instrucoes": [
+            "A redação deverá ser apresentada a tinta na cor azul ou preta e desenvolvida na folha grampeada ao Cartão-Resposta.",
+            "Você poderá utilizar a última página deste Caderno de Questões para rascunho."
+        ],
+        "textos_motivadores": [
+            {
+                "numero": "1",
+                "visual": True,
+                "transcrito_da_imagem": True,
+                "texto": [
+                    "Quadro 1: Graúna, tem outra cosita mas que torna inviável teu sonho de voar...",
+                    "Quadro 2: Você é da geração das graúnas que já nasceu sem asas...",
+                    "Quadro 3: (sem fala)",
+                    "Quadro 4: (sem fala)",
+                    "Quadro 5: A juventude é uma caixinha de segredos..."
+                ],
+                "fonte": "HENFIL. Fradim. Ed. Codecri, 1997, n. 20.",
+                "descricao": "Tirinha em cinco quadros no sertão (cactos e sol): um cangaceiro diz à Graúna, pássaro pousado num cacto, que ela não vai conseguir voar; ele vai embora; no quarto quadro a Graúna abre de repente asas enormes, de ponta a ponta do quadro; no último, de novo pequena, ela faz o comentário final.",
+                "regiao": {
+                    "pagina": 1,
+                    "x0": 71,
+                    "x1": 520,
+                    "top": 105,
+                    "bottom": 489
+                }
+            },
+            {
+                "numero": "2",
+                "visual": False,
+                "transcrito_da_imagem": False,
+                "texto": [
+                    "O encontro “Vem ser cidadão” reuniu 380 jovens de 13 Estados, em Faxinal do Céu (PR). Eles foram trocar experiências sobre o chamado protagonismo juvenil.",
+                    "O termo pode até parecer feio, mas essas duas palavras significam que o jovem não precisa de adulto para encontrar o seu lugar e a sua forma de intervir na sociedade. Ele pode ser protagonista."
+                ],
+                "fonte": "([Adaptado de] ”Para quem se revolta e quer agir”, Folha de S. Paulo, 16/11/1998)"
+            },
+            {
+                "numero": "3",
+                "visual": False,
+                "transcrito_da_imagem": False,
+                "texto": [
+                    "Depoimentos de jovens participantes do encontro:",
+                    "• Eu não sinto vergonha de ser brasileiro. Eu sinto muito orgulho. Mas eu sinto vergonha por existirem muitas pessoas acomodadas. A realidade está nua e crua. (...) Tem de parar com o comodismo. Não dá para passar e ver uma criança na rua e achar que não é problema seu. (E.M.O.S., 18 anos, Minas Gerais)",
+                    "• A maior dica é querer fazer. Se você é acomodado, fica esperando cair no colo, não vai acontecer nada. Existe muita coisa para fazer. Mas primeiro você precisa se interessar. (C.S.Jr., 16 anos, Paraná)",
+                    "• Ser cidadão não é só conhecer os seus direitos. É participar, ser dinâmico na sua escola, no seu bairro. (H.A., 19 anos, Amazonas)"
+                ],
+                "fonte": "(Depoimentos extraídos de “Para quem se revolta e quer agir”, Folha de S. Paulo, 16/11/1998)"
+            }
+        ],
+        "proposta": "Com base na leitura dos quadrinhos e depoimentos, redija um texto em prosa, do tipo dissertativo-argumentativo, sobre o tema: Cidadania e participação social. Ao desenvolver o tema proposto, procure utilizar os conhecimentos adquiridos ao longo de sua formação. Depois de selecionar, organizar e relacionar os argumentos, fatos e opiniões apresentados em defesa de seu ponto de vista, elabore uma proposta de ação social."
+    },
+    },
+    # 2000: charge de Angeli (fala transcrita; "MÃE" em destaque); textos sem número (1-4 na ordem da página,
+    # a mesma da frase da proposta). "...da língua." e "porque" (por que) estão assim na prova.
+    "2000_regular": {
+        "_manual": {
+        "paginas_pdf": [
+            2
+        ],
+        "tema": "Direitos da criança e do adolescente: como enfrentar esse desafio nacional?",
+        "instrucoes": [
+            "Observações:",
+            "• Lembre-se de que a situação de produção de seu texto requer o uso da modalidade escrita culta da língua.",
+            "• Espera-se que o seu texto tenha mais do que 15 (quinze) linhas.",
+            "• A redação deverá ser apresentada a tinta na cor preta e desenvolvida na folha própria.",
+            "• Você poderá utilizar a última folha deste Caderno de Questões para rascunho."
+        ],
+        "textos_motivadores": [
+            {
+                "numero": "1",
+                "visual": True,
+                "transcrito_da_imagem": True,
+                "texto": [
+                    "Papai Noel, coelhinho da Páscoa... Panaca! Daqui a pouco vai dizer que MÃE existe!"
+                ],
+                "fonte": "Angeli, Folha de S. Paulo, 14.05.2000.",
+                "descricao": "Charge: numa calçada em frente a vitrines e cartazes do Dia das Mães (\"MÃE\", \"Mães\"), crianças de rua maltrapilhas dormem e conversam no chão; um menino debocha de outro com a fala transcrita.",
+                "regiao": {
+                    "pagina": 1,
+                    "x0": 29,
+                    "x1": 297,
+                    "top": 166,
+                    "bottom": 416
+                }
+            },
+            {
+                "numero": "2",
+                "visual": False,
+                "transcrito_da_imagem": False,
+                "texto": [
+                    "“É dever da família, da sociedade e do Estado assegurar à criança e ao adolescente, com absoluta prioridade, o direito à saúde, à alimentação, à cultura, à dignidade, ao respeito, à liberdade e à convivência familiar e comunitária, além de colocá-los a salvo de toda forma de negligência, discriminação, exploração, crueldade e opressão”."
+                ],
+                "fonte": "Artigo 227, Constituição da República Federativa do Brasil."
+            },
+            {
+                "numero": "3",
+                "visual": False,
+                "transcrito_da_imagem": False,
+                "texto": [
+                    "(...) Esquina da Avenida Desembargador Santos Neves com Rua José Teixeira, na Praia do Canto, área nobre de Vitória. A.J., 13 anos, morador de Cariacica, tenta ganhar algum trocado vendendo balas para os motoristas. (...)",
+                    "“Venho para a rua desde os 12 anos. Não gosto de trabalhar aqui, mas não tem outro jeito. Quero ser mecânico”."
+                ],
+                "fonte": "A Gazeta, Vitória (ES), 9 de junho de 2000."
+            },
+            {
+                "numero": "4",
+                "visual": False,
+                "transcrito_da_imagem": False,
+                "texto": [
+                    "Entender a infância marginal significa entender porque um menino vai para a rua e não à escola. Essa é, em essência, a diferença entre o garoto que está dentro do carro, de vidros fechados, e aquele que se aproxima do carro para vender chiclete ou pedir esmola. E essa é a diferença entre um país desenvolvido e um país de Terceiro Mundo."
+                ],
+                "fonte": "Gilberto Dimenstein. O cidadão de papel. São Paulo, Ática, 2000. 19a. edição."
+            }
+        ],
+        "proposta": "Com base na leitura da charge, do artigo da Constituição, do depoimento de A.J. e do trecho do livro O cidadão de papel, redija um texto em prosa, do tipo dissertativo-argumentativo, sobre o tema: Direitos da criança e do adolescente: como enfrentar esse desafio nacional? Ao desenvolver o tema proposto, procure utilizar os conhecimentos adquiridos e as reflexões feitas ao longo de sua formação. Selecione, organize e relacione argumentos, fatos e opiniões para defender o seu ponto de vista, elaborando propostas para a solução do problema discutido em seu texto."
+    },
+    },
     # 2001: tirinha de Caulos (falas em maiúsculas na imagem, transcritas em letra normal, "ERA" mantido);
     # textos sem número (1-5 na ordem da página). A nota sobre a carta do chefe Seattle é parágrafo do texto 4.
     # "...da língua." (sem "portuguesa") está assim na prova.
@@ -1458,7 +1583,7 @@ AJUSTES: dict[str, dict[str, dict]] = {
 
 # Propostas já comparadas, texto a texto, com a imagem da página.
 CONFERIDOS: set[str] = {
-    "2001_regular", "2002_regular", "2003_regular", "2004_regular", "2005_regular", "2006_regular", "2007_regular", "2008_regular", "2009_regular",
+    "1999_regular", "2000_regular", "2001_regular", "2002_regular", "2003_regular", "2004_regular", "2005_regular", "2006_regular", "2007_regular", "2008_regular", "2009_regular",
     "2010_regular", "2010_reaplicacao", "2011_regular", "2011_reaplicacao",
     "2012_regular", "2012_reaplicacao", "2013_regular", "2013_reaplicacao",
     "2014_regular", "2014_reaplicacao", "2015_regular", "2015_reaplicacao",
