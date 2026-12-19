@@ -223,7 +223,7 @@ tela de redação avisar que o tema de 2008 é resumo nosso.
 - "...modalidade escrita culta da língua." (sem "portuguesa") está assim na prova; não corrigido.
 - 19/12/2026: **proposta de redação de 2002 (regular) revisada e LIBERADA para comentar.** `comparar_redacao.py 2002 2002`: nenhuma diferença; conferida à vista contra `2002_regular_p1.png`: tema, 5 textos (com parágrafos e o "(...)" da Chauí), fontes, proposta e 5 observações batem; a foto (texto 1) está inteira e a descrição corresponde (faixa "DIRETAS JÁ", catedral). A legenda da foto como `fonte` está certa. **Nenhuma correção.** Nada publicado.
 
-## Pedido da redação (19/12/2026): revisar a proposta de redação de 2000 (regular)
+## Pedido da redação (19/12/2026): revisar a proposta de redação de 2000 (regular) — CONCLUÍDO em 19/12 (liberada; nenhuma correção)
 - `data/redacao/propostas/2000_regular.json` contra `data/redacao/img/2000_regular_p1.png` e o recorte
   `2000_regular_texto1.png`. Tema "Direitos da criança e do adolescente: como enfrentar esse desafio nacional?".
 - Texto 1: charge de Angeli; fala transcrita e `descricao` nossa ("Dia das Mães" é leitura nossa dos cartazes e da
@@ -239,3 +239,4 @@ tela de redação avisar que o tema de 2008 é resumo nosso.
   "cosita mas" (transcrito assim; conferir na imagem). Textos 2-3 (matéria e depoimentos da Folha) e instruções
   comparados por script com o PDF: nenhuma palavra diferente. Numeração 1-3 é nossa.
 - A prova não tem "Observações": as duas frases finais (tinta azul ou preta; rascunho) ficaram em `instrucoes`.
+- 19/12/2026: **proposta de redação de 2000 (regular) revisada e LIBERADA para comentar.** `comparar_redacao.py 2000 2000`: nenhuma diferença; conferida à vista contra `2000_regular_p1.png`: tema, 4 textos e fontes, proposta e 4 observações batem; a fala da charge de Angeli confere e a descrição corresponde à imagem (cartazes "MÃE"/"Mães", crianças na calçada). **Nenhuma correção.** Nada publicado.

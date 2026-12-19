@@ -160,3 +160,4 @@
   - Sobra: 1999, 2000 e 2001 têm proposta sem comentário (dependem da liberação da correção). `data/redacao/pacotes/` aparece
     como não rastreado no git (a doc diz "fora do git"; falta no .gitignore; já registrado em `problemas-front-back.md`, Back, 18/12). Não commitado. Nada publicado.
 - 19/12/2026 (correção): proposta de redação de **2001 (regular) revisada e liberada para comentar** (ver `docs/status/correcao.md`). Falas da tirinha conferidas. Lembrete: 2006 também já está liberada (desde 18/12).
+- 19/12/2026 (correção): proposta de redação de **2000 (regular) revisada e liberada para comentar** (ver `docs/status/correcao.md`). Nenhuma mudança.
