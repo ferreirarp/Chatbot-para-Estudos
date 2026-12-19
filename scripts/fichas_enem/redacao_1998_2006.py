@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Comentários das propostas de redação do ENEM 2000 a 2006 (7 propostas, todas regulares), no formato de
+"""Comentários das propostas de redação do ENEM 1998 a 2006 (9 propostas, todas regulares), no formato de
 docs/redacao.md, seção 5.
 
 Grava data/redacao/comentarios/<id>.json com revisado: false. Depois rode:
@@ -29,6 +29,8 @@ PNMA = ("BRASIL. Lei nº 6.938, de 31 de agosto de 1981 (Política Nacional do M
         "https://www.planalto.gov.br/ccivil_03/leis/l6938.htm")
 LDB = ("BRASIL. Lei nº 9.394, de 20 de dezembro de 1996 (Lei de Diretrizes e Bases da Educação Nacional). Presidência da República.",
        "https://www.planalto.gov.br/ccivil_03/leis/l9394.htm")
+JUV = ("BRASIL. Lei nº 12.852, de 5 de agosto de 2013 (Estatuto da Juventude). Presidência da República.",
+       "https://planalto.gov.br/ccivil_03/_Ato2011-2014/2013/Lei/L12852.htm")
 LEITURA = ("BRASIL. Lei nº 13.696, de 12 de julho de 2018 (Política Nacional de Leitura e Escrita). Presidência da República.",
            "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13696.htm")
 
@@ -49,9 +51,37 @@ def com(id_, tema, palavras, tang, reps, interv, prof):
 
 
 C = [
+    com("1998_regular",
+        "O tema “Viver e aprender” pede que você discuta a relação entre a **vida** e a **aprendizagem**: aprendemos a vida inteira, e não só na escola; e viver é, em boa parte, aprender com as experiências. O texto motivador é um trecho da canção “O que é, o que é?”, de Gonzaguinha, que fala de ser um eterno aprendiz. **Atenção à regra desta prova:** a proposta proíbe usar qualquer expressão da canção. Você precisa construir o texto com suas próprias palavras e pedir um **título** (as instruções mandam dar título à redação).",
+        ["viver", "aprender"],
+        ["Copiar ou parafrasear de perto a letra da canção; a proposta proíbe se remeter a qualquer expressão dela.",
+         "Falar só da escola e das notas, como se aprender fosse apenas estudar para provas.",
+         "Escrever um relato pessoal ou uma narrativa; a prova pede texto dissertativo.",
+         "Tratar só de “viver bem” ou de felicidade, sem ligar à aprendizagem."],
+        [rep("A Constituição de 1988 diz que a educação visa ao pleno desenvolvimento da pessoa, ao seu preparo para o exercício da cidadania e à sua qualificação para o trabalho (art. 205). Aprender, nessa visão, serve para viver em todas as dimensões, e não só para a profissão.", CF),
+         rep("A Lei de Diretrizes e Bases da Educação (Lei 9.394/1996) garante a educação de jovens e adultos a quem não estudou na idade própria (art. 37) e, na redação atual, a trata como instrumento para a educação e a aprendizagem ao longo da vida. A lei reconhece que nunca é tarde para aprender.", LDB)],
+        "As secretarias municipais de educação e cultura (agente) devem ampliar a oferta de cursos gratuitos para todas as idades (ação), abrindo escolas e bibliotecas à noite e nos fins de semana para educação de jovens e adultos, oficinas e cursos livres, inclusive para pessoas idosas (meio), a fim de que aprender seja possível em qualquer fase da vida, e não só na infância e na juventude (finalidade). A oferta deve ser divulgada nos postos de saúde e centros comunitários, onde está o público que mais se afastou da escola (detalhamento).",
+        ["A proposta de 1998 é muito aberta e proíbe usar expressões da canção: ótimo treino para o aluno criar o próprio recorte (aprender com os erros, educação ao longo da vida, aprender com os mais velhos, aprender fora da escola).",
+         "A prova de 1998 não pedia proposta de intervenção; o exemplo acima serve para treinar pela matriz atual.",
+         "Peça título, como exigia a prova; é um bom exercício de síntese do ponto de vista.",
+         CRITERIOS]),
+    com("1999_regular",
+        "O tema pede que você discuta a relação entre **cidadania** e **participação social**: ser cidadão não é só ter direitos, é agir para melhorar a vida coletiva. A tirinha de Henfil (texto 1) mostra a Graúna, a quem dizem que ela é de uma geração “que já nasceu sem asas”, abrindo asas enormes: a juventude surpreende quem a julga acomodada. O texto 2 apresenta o **protagonismo juvenil** (o jovem que encontra sua própria forma de intervir na sociedade), e os depoimentos do texto 3 criticam o comodismo e dizem que cidadania é participar na escola e no bairro. A proposta pede, no fim, uma **proposta de ação social**.",
+        ["cidadania", "participação social"],
+        ["Definir cidadania só como votar e ter documentos, sem falar de participação.",
+         "Escrever só sobre política partidária ou eleições.",
+         "Reclamar da acomodação dos jovens sem propor ação; a prova pede uma proposta de ação social.",
+         "Falar de voluntariado ou caridade sem ligar à ideia de cidadania."],
+        [rep("A Constituição de 1988 diz que todo o poder emana do povo, que o exerce por meio de representantes eleitos ou diretamente (art. 1º, parágrafo único). A participação direta (plebiscito, referendo, iniciativa popular, conselhos) também é exercício de cidadania.", CF),
+         rep("O Estatuto da Juventude (Lei 12.852/2013) reconhece aos jovens de 15 a 29 anos o direito à participação social e política e à representação juvenil (arts. 4º a 6º). O protagonismo juvenil do texto 2 virou direito previsto em lei.", JUV)],
+        "As escolas, com apoio das secretarias de educação (agente), devem criar e fortalecer grêmios estudantis e projetos de intervenção no bairro (ação), em que os alunos identifiquem um problema local, como uma praça abandonada ou a falta de iluminação, e o levem às associações de moradores e à câmara de vereadores (meio), a fim de que o jovem aprenda, na prática, que participar transforma a comunidade (finalidade). Os projetos podem ser apresentados numa mostra anual aberta à comunidade (detalhamento).",
+        ["A tirinha de Henfil pede leitura atenta: as asas enormes no quarto quadro desmentem a fala do cangaceiro; bom exercício de leitura de texto não verbal e de ironia.",
+         "A prova de 1999 já pedia uma “proposta de ação social”: compare com a proposta de intervenção exigida hoje (agente, ação, meio, finalidade, detalhamento).",
+         "O Estatuto da Juventude (2013) é posterior à prova; avise os alunos ao usá-lo.",
+         CRITERIOS]),
     com("2000_regular",
         "O tema pede que você discuta **como enfrentar** o desafio de garantir os **direitos da criança e do adolescente** no Brasil. Repare que os direitos já existem na lei: o texto 2 é o art. 227 da Constituição, que manda família, sociedade e Estado assegurá-los com absoluta prioridade. O **desafio nacional** é a distância entre a lei e a realidade. A charge de Angeli (texto 1) mostra crianças de rua diante de vitrines do Dia das Mães, para quem “mãe” parece tão irreal quanto Papai Noel; o depoimento de A.J. (texto 3) mostra um menino de 13 anos vendendo balas no semáforo; o texto 4 (Gilberto Dimenstein) resume a questão: entender por que um menino vai para a rua e não para a escola.",
-        ["direitos", "criança e adolescente", "desafio nacional", "como enfrentar"],
+        ["direitos", "criança", "adolescente", "desafio nacional", "como enfrentar"],
         ["Repetir que a criança tem direitos, sem discutir por que eles não são cumpridos nem como enfrentar o problema.",
          "Escrever só sobre um direito (por exemplo, só educação) sem ligá-lo ao conjunto de direitos do tema.",
          "Tratar crianças e adolescentes de rua como ameaça e propor só repressão ou internação; isso contraria os direitos que o tema defende.",

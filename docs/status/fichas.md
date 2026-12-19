@@ -199,16 +199,18 @@
   revisão). `comentarios.py`: 0 erro. Nada publicado. Aviso: o auditor aponta "criança e adolescente" em 2000 e "direitos" em 2001
   (fora do pedido; a revisão decide).
 
+- 19/12/2026: **Comentários de redação 1998 e 1999 (regular) escritos**, `revisado: false`. Script renomeado para
+  `scripts/fichas_enem/redacao_1998_2006.py` (era `redacao_2000_2006.py`; gera 1998-2006). Repertórios: 1998 Constituição
+  art. 205 (TSE) e LDB art. 37 (Planalto); 1999 Constituição art. 1º, parágrafo único, e Estatuto da Juventude (Planalto);
+  URLs já vistas em busca. Palavras-chave só do tema. Também corrigido 2000: "criança e adolescente" virou "criança" e
+  "adolescente". `auditar_redacao.py`: 1998, 1999 e 2000 "ok" (relatório não commitado; é da revisão). `redacao.js`:
+  46 comentários (todas as propostas, 1998-2026). `comentarios.py`: 0 erro. Nada publicado.
+
 - 19/12/2026: **Pausa. Retomar aqui numa sessão nova** (substitui os avisos de pausa anteriores):
-  - Situação: comentários de redação de **2000 a 2026** escritos (44 no `redacao.js`), todos `revisado: false`. Scripts:
-    `scripts/fichas_enem/redacao_2000_2006.py` (2000-2006) e `redacao_2007_2014.py` (2007-2014). Nada publicado.
-  - Próximos passos, nesta ordem:
-    1. **Comentar 1998 e 1999** (já liberadas pela correção, entrada acima): acrescentar no `redacao_2000_2006.py`
-       (e renomear para `redacao_1998_2006.py`), repertórios só com URL vista em busca; `palavras_chave` só com termos
-       do tema. Depois `empacotar.py`, `comentarios.py`, commit. (~30 min)
-    2. Avisar a revisão no status dela (`docs/status/revisao.md`) que 1998-2000 estão prontos para revisar.
-  - O ajuste de palavras-chave de 2007-2014 já foi feito (entrada acima). O auditor ainda aponta "criança e adolescente"
-    (2000) e "direitos" (2001): a revisão decide; se pedir, ajustar em `redacao_2000_2006.py`.
+  - Situação: **todas as 46 propostas de redação (1998-2026) têm comentário**, todos `revisado: false`. Scripts:
+    `scripts/fichas_enem/redacao_1998_2006.py` (1998-2006) e `redacao_2007_2014.py` (2007-2014). Nada publicado.
+  - Próximo passo: esperar a revisão dos comentários de 1998, 1999 e 2000 (pedido anotado em `docs/status/revisao.md`)
+    e fazer os ajustes que ela pedir no script. O auditor ainda aponta "direitos" (2001) e "criança" (2005): a revisão decide.
   - Atenção: `data/redacao/pacotes/` (gerado pelo empacotador) não vai para o git; se aparecer como não rastreado, rode
     `echo "data/redacao/pacotes/" >> .git/info/exclude` (o `.gitignore` está pendente com a back).
   - Fichas de questões: 2015 completo; a próxima frente segue a ordem do `docs/plano.md`.

@@ -252,3 +252,6 @@
   motivadores (tirinha do sabiá, Greenpeace, WWF/Gandhi, chefe Seattle, carta sobre Bush), CF arts. 225 e 170, VI e
   Lei 6.938/1981 art. 4º, I conferidos; palavras-chave todas do tema. Comentários revisados: 2001-2026 (43).
   Próximo: 1998-2000 quando escritos.
+- 19/12/2026 · **pedido da sessão de fichas:** comentários de redação de **1998, 1999 e 2000** escritos e prontos para revisar
+  (`data/redacao/comentarios/`, script `scripts/fichas_enem/redacao_1998_2006.py`). 2000 teve "criança e adolescente" trocado
+  por "criança" e "adolescente" nas palavras-chave. `auditar_redacao.py`: os três "ok". Nada publicado.
