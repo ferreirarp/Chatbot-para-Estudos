@@ -1,0 +1,235 @@
+#!/usr/bin/env python3
+"""ENEM 2015, 2ª aplicação, 1º dia (caderno 9): fichas das questões 51 a 60 (Ciências da Natureza)."""
+from base import cl, mc, salvar
+from r2015rea_D1_comum import BIO, FIS, PROVA, QUI, fontes, prof, recs, recsp, registrar
+
+AS = "https://plataformaassaad.com.br/?p="
+AG = "https://projetoagathaedu.com.br/resolucao-questoes-enem/"
+
+# Links vistos nos resultados de busca desta sessão (WebSearch, 19/12/2026).
+registrar(51, "o-cobre-presente-nos-fios-eletricos-e-instrumentos-musicais-e-obtido-partir-da-ustulacao/", AS + "25873",
+          AG + "quimica/estequiometria/07-enem-ppl-2015-o-cobre-presente-nos-fios-eletricos-e-instrumentos-musicais-e-obtido-a-partir-da-ustulacao-do.php")
+registrar(52, "sais-de-amonio-sao-solidos-ionicos-com-alto-ponto-de-fusao-muito-mais-soluveis-em-agua-que-amina/", AS + "25876",
+          AG + "quimica/compostos-organicos/09-enem-ppl-2015-sais-de-amonio-sao-solidos-ionicos-com-alto-ponto-de-fusao-muito-mais-soluveis-em-agua-que-as.php")
+registrar(53, "alem-de-ser-uma-pratica-ilegal-adulteracao-de-combustiveis-e-prejudicial-ao-meio-ambiente/", AS + "25888",
+          AG + "quimica/compostos-organicos/08-enem-ppl-2015-alem-de-ser-uma-pratica-ilegal-a-adulteracao-de-combustiveis-e-prejudicial-ao-meio-ambiente.php")
+registrar(54, "sabe-se-que-nas-proximidades-dos-polos-planeta-terra-e-comum-formacao-dos-icebergs/", AS + "25890",
+          AG + "fisica/hidrostatica/08-enem-2015-ppl-sabe-se-que-nas-proximidades-dos-polos-do-planeta-terra-e-comum-a-formacao-dos-icebergs-que-sao.php")
+registrar(55, "rede-eletrica-de-uma-residencia-tem-tensao-de-110-v-e-o-morador-compra-por-engano-uma-lampada/", AS + "25893",
+          AG + "fisica/eletricidade-2/11-enem-2015-a-rede-eletrica-de-uma-residencia-tem-tensao-de-110-v-e-o-morador-compra-por-engano.php")
+registrar(56, "obtencao-de-sistemas-coloidais-estaveis-depende-das-interacoes-entre-particulas-dispersas/", AS + "25933",
+          AG + "quimica/solucoes-quimicas/05-enem-ppl-2015-a-obtencao-de-sistemas-coloidais-estaveis-depende-das-interacoes-entre-as-particulas-dispersas.php")
+registrar(57, "dentre-outras-caracteristicas-uma-determinada-vegetacao-apresenta-folhas-durante-tres-quatro/", AS + "25935")
+registrar(58, "o-avanco-tecnologico-da-medicina-propicia-o-desenvolvimento-de-tratamento-para-diversas-doencas/", AS + "25942",
+          AG + "fisica/optica/11-enem-2015-ppl-o-avanco-tecnologico-da-medicina-propicia-o-desenvolvimento-de-tratamento-para-diversas-doencas.php")
+registrar(59, "o-papel-tem-na-celulose-sua-materia-prima-e-uma-das-etapas-de-sua-producao-e-o-branqueamento/", AS + "25937",
+          AG + "quimica/reacoes-organicas/09-enem-ppl-2015-o-papel-tem-na-celulose-sua-materia-prima-e-uma-das-etapas-de-sua-producao-e-o.php")
+registrar(60, "remocao-de-petroleo-derramado-em-ecossistemas-marinhos-e-complexa-e-muitas-vezes-envolve-adicao/", AS + "25940")
+
+REPQ = "Representação das transformações químicas"
+MAT = "Materiais, suas propriedades e usos"
+CARB = "Compostos de Carbono"
+AGUA = "Água"
+REL = "Relações da Química com as Tecnologias, a Sociedade e o Meio Ambiente"
+ELE = "Fenômenos Elétricos e Magnéticos"
+MOV = "O movimento, o equilíbrio e a descoberta de leis físicas"
+OND = "Oscilações, ondas, óptica e radiação"
+ECO = "Ecologia e ciências ambientais"
+IDS = "Identidade dos seres vivos"
+MCT = "Moléculas, células e tecidos"
+
+F = {
+    "51": mc(
+        "O cobre é obtido pela ustulação da calcosita: Cu₂S(s) + O₂(g) → 2 Cu(l) + SO₂(g). Massas molares: Cu = 63,5 g/mol; S = 32 g/mol.\n\nA pergunta: para obter 16 mol de cobre numa reação com rendimento de 80%, qual é a massa de minério necessária?",
+        "1) Massa molar do Cu₂S: 2 × 63,5 + 32 = 159 g/mol. 2) Pela equação, 1 mol de Cu₂S dá 2 mol de Cu; para 16 mol de Cu, são necessários 8 mol de Cu₂S, ou seja, 8 × 159 = 1 272 g se o rendimento fosse 100%. 3) Como só 80% reage como esperado, é preciso **mais** minério: 1 272 ÷ 0,8 = **1 590 g**. Resposta **C**.",
+        {"A": "955 g sai de usar a massa molar do CuS (63,5 + 32 = 95,5 g/mol), esquecendo o índice 2 do cobre: 8 × 95,5 ÷ 0,8 = 955.",
+         "B": "1 018 g sai de multiplicar por 0,8 em vez de dividir (8 × 159 × 0,8 ≈ 1 018); com rendimento menor, é preciso mais minério, não menos.",
+         "D": "2 035 g sai de ignorar a proporção 1 : 2 (usar 16 mol de Cu₂S) e ainda multiplicar por 0,8: 16 × 159 × 0,8 ≈ 2 035.",
+         "E": "3 180 g sai de ignorar a proporção 1 : 2 (16 mol de Cu₂S): 16 × 159 ÷ 0,8 = 3 180."},
+        "Cada Cu₂S tem dois átomos de cobre. Quantos mols de minério dão 16 mol de cobre? E, se o rendimento é menor que 100%, você precisa de mais ou de menos minério?",
+        recs(51),
+        [cl(QUI, REPQ, "Cálculos estequiométricos", "Estequiometria com rendimento: ustulação da calcosita"),
+         cl(QUI, REL, "Mineração e Metalurgia", "Obtenção do cobre a partir do sulfeto")],
+        prof(51,
+             "resolver um cálculo estequiométrico com proporção molar e rendimento.",
+             "a equação já está balanceada e as massas molares são dadas.",
+             "três armadilhas geram distratores: esquecer o índice 2 do Cu (A), multiplicar pelo rendimento em vez de dividir (B) e ignorar a proporção 1 : 2 (D e E)."),
+        "Peça que a turma resolva a questão e depois classifique os próprios erros usando as alternativas: qual passo cada distrator pula?",
+        "A ustulação de sulfetos libera SO₂, gás que causa chuva ácida; por isso as metalúrgicas modernas costumam capturar esse gás e transformá-lo em ácido sulfúrico.",
+        recsp(51),
+        fontes(51)),
+    "52": mc(
+        "Sais de amônio são sólidos iônicos com alto ponto de fusão, muito mais solúveis em água que as aminas de origem. A efedrina funde a 79 °C, tem odor desagradável e oxida no ar; o cloridrato de efedrina funde a 217 °C, não oxida e é inodoro. A figura mostra efedrina (com o grupo NHCH₃) + HCl → cloridrato de efedrina (com ⁺NH₂CH₃ e Cl⁻).\n\nA pergunta: que propriedade química das aminas permite formar sais de amônio estáveis?",
+        "Na reação da figura, o nitrogênio da amina usa seu par de elétrons livre para receber o H⁺ do HCl, formando o íon amônio (⁺NH₂CH₃), que se junta ao Cl⁻. Receber H⁺ é o comportamento de uma **base**. É a **basicidade** das aminas que permite formar o sal. Resposta **B**.",
+        {"A": "Na reação, quem doa H⁺ é o HCl (o ácido); a amina recebe, por isso é base, não ácido.",
+         "C": "A maior solubilidade em água é uma propriedade do sal formado, não a causa da sua formação.",
+         "D": "Volatilidade é a facilidade de evaporar; não explica a reação com HCl.",
+         "E": "O anel aromático da efedrina não participa da reação; o grupo que reage é o NH."},
+        "Na figura, o que acontece com o nitrogênio da efedrina quando ela reage com HCl? Ganha ou perde H⁺? Que tipo de substância faz isso?",
+        recs(52),
+        [cl(QUI, CARB, "Estrutura e propriedades de compostos orgânicos nitrogenados", "Basicidade das aminas e sais de amônio"),
+         cl(QUI, AGUA, "Conceitos de ácidos e base", "Amina como base: reação com HCl")],
+        prof(52,
+             "reconhecer a basicidade das aminas como responsável pela formação de sais com ácidos.",
+             "a figura mostra a amina reagindo com HCl e ganhando um H.",
+             "C atrai porque o texto fala muito de solubilidade; o aluno precisa separar a causa (reação ácido-base) da consequência (sal solúvel)."),
+        "Compare no quadro amônia + HCl → NH₄Cl com efedrina + HCl → cloridrato de efedrina. Depois peça que os alunos procurem \"cloridrato\" em bulas de remédios da casa.",
+        "Muitos medicamentos comuns são vendidos na forma de cloridrato (como o cloridrato de metformina e o de sertralina), justamente porque o sal é mais estável e solúvel que a amina livre.",
+        recsp(52),
+        fontes(52)),
+    "53": mc(
+        "A adulteração de combustíveis costuma usar compostos com propriedades físicas parecidas com as do combustível, mas mais baratos.\n\nA pergunta: com 20% de adulterante, em qual mistura a adulteração seria percebida a olho nu?",
+        "Só dá para ver a adulteração se a mistura formar **duas fases**, como óleo e água. Isso acontece quando os líquidos não se misturam por terem polaridades muito diferentes. A gasolina é formada por hidrocarbonetos apolares; a água é muito polar. Com 20% de água, formam-se duas camadas visíveis. Resposta **C**: **gasolina e água**.",
+        {"A": "Etanol e água se misturam em qualquer proporção (ambos são polares e fazem ligações de hidrogênio); a mistura fica homogênea.",
+         "B": "Etanol e acetona também se misturam totalmente; não há separação visível.",
+         "D": "Gasolina e benzeno são hidrocarbonetos apolares e se misturam bem.",
+         "E": "Gasolina e querosene são misturas de hidrocarbonetos; formam uma só fase."},
+        "Para ver a adulteração, a mistura precisa se separar em camadas. Qual par tem um líquido apolar e outro muito polar?",
+        recs(53),
+        [cl(QUI, MAT, "Misturas: tipos e métodos de separação", "Misturas homogêneas e heterogêneas de combustíveis"),
+         cl(QUI, MAT, "Polaridade de moléculas", "Miscibilidade e polaridade: gasolina e água")],
+        prof(53,
+             "prever a miscibilidade de líquidos pela polaridade e reconhecer a mistura heterogênea.",
+             "a ideia de que óleo e água não se misturam é familiar.",
+             "A atrai quem lembra que adicionar água ao etanol é uma fraude comum, mas essa fraude não é visível, pois a mistura fica homogênea."),
+        "Faça o teste da proveta: misture água com óleo de cozinha e água com álcool (com corante) e compare. Relacione com o teste do teor de álcool na gasolina feito nos postos.",
+        "A Agência Nacional do Petróleo (ANP) fiscaliza a qualidade dos combustíveis, e os postos são obrigados a fazer o teste do teor de etanol na gasolina quando o consumidor pede.",
+        recsp(53),
+        fontes(53)),
+    "54": mc(
+        "Cerca de 10% do volume de um iceberg fica acima da água. Um estudante coloca um bloquinho de gelo num recipiente com água e observa o nível desde a introdução do gelo até o derretimento completo.\n\nA pergunta: o que acontece com o nível da água?",
+        "Quando o gelo é colocado, ele flutua e empurra para cima uma quantidade de água com o **mesmo peso** que ele (princípio de Arquimedes): o nível sobe. Quando derrete, o gelo vira água com essa mesma massa, que ocupa exatamente o volume que a parte submersa ocupava. Por isso, depois do derretimento, o nível **não muda**. Resposta **C**.",
+        {"A": "O nível só subiria mais se a água do derretimento ocupasse mais volume que a parte submersa; mas ela ocupa exatamente esse volume.",
+         "B": "O nível não volta ao inicial: a massa do gelo continua no recipiente, agora como água.",
+         "D": "O nível sobe logo ao colocar o gelo, porque ele desloca água; e o gelo derretido não aumenta o volume.",
+         "E": "Os 90% e 10% se referem à fração submersa e emersa do gelo, não à variação do nível da água."},
+        "Um corpo que flutua desloca uma quantidade de água com o mesmo peso dele. Quando o gelo derrete, vira água com que peso?",
+        recs(54),
+        [cl(FIS, MOV, "Empuxo", "Flutuação do gelo e nível da água após o derretimento"),
+         cl(FIS, MOV, "Princípios de Pascal, Arquimedes e Stevin: condições de flutuação, relação entre diferença de nível e pressão hidrostática", "Princípio de Arquimedes aplicado a icebergs")],
+        prof(54,
+             "aplicar o princípio de Arquimedes para prever o nível da água antes e depois do derretimento de um corpo flutuante.",
+             "a experiência é simples e pode ser feita em casa.",
+             "muitos alunos acham que o gelo derretido faz o nível subir (A ou D), confundindo com o gelo apoiado em terra; outros se prendem aos números 90% e 10% (E)."),
+        "Faça o experimento com um copo cheio até a borda e um cubo de gelo: a água não transborda quando o gelo derrete. Depois compare com gelo apoiado sobre uma pedra dentro do copo.",
+        "O derretimento do gelo marinho do Ártico quase não eleva o nível do mar; já o derretimento do gelo que está sobre a terra, como na Groenlândia e na Antártida, eleva.",
+        recsp(54),
+        fontes(54)),
+    "55": mc(
+        "A rede de uma casa tem 110 V, e o morador compra por engano uma lâmpada incandescente de 100 W e 220 V.\n\nA pergunta: o que acontece se essa lâmpada for ligada na rede de 110 V?",
+        "A resistência do filamento vem dos valores nominais: R = U²/P = 220² ÷ 100 = 484 Ω. Ligada em 110 V (considerando R constante), a corrente é 110 ÷ 484 ≈ 0,23 A (menor que a nominal, 100 ÷ 220 ≈ 0,45 A), e a potência é P = 110² ÷ 484 = **25 W**, um quarto da nominal. A lâmpada acende, mas **brilha fracamente**, com corrente menor e potência menor que a metade da nominal. Resposta **D**.",
+        {"A": "Com a mesma resistência, metade da tensão dá metade da corrente, não o dobro; a potência não se mantém.",
+         "B": "A lâmpada acende com qualquer tensão capaz de aquecer o filamento; com 110 V ela acende, só que fraca.",
+         "C": "50 W seria o resultado se a corrente ficasse igual à nominal; mas a corrente também cai pela metade, e P = U²/R cai para um quarto (25 W).",
+         "E": "Com tensão menor, a corrente é menor (U = R·i); a lâmpada não queima."},
+        "A resistência do filamento é a mesma nas duas redes. Se a tensão cai pela metade, o que acontece com a corrente? E com a potência, que depende de tensão × corrente?",
+        recs(55),
+        [cl(FIS, ELE, "Potência e consumo de energia em dispositivos elétricos", "Lâmpada de 220 V ligada em 110 V"),
+         cl(FIS, ELE, "Lei de Ohm", "Resistência constante e potência P = U²/R")],
+        prof(55,
+             "calcular o efeito de ligar um aparelho em tensão menor que a nominal, mantendo a resistência.",
+             "a ideia de que a lâmpada fica fraca é intuitiva.",
+             "C é o distrator forte: quem acha que a potência cai na mesma proporção da tensão marca 50 W; é preciso perceber que tensão e corrente caem juntas.",
+             "Uma das resoluções publicadas chega a 50 W ao supor a corrente nominal; com a resistência constante, como pede a Lei de Ohm, a potência é 25 W, coerente com a alternativa D do gabarito."),
+        "Peça que os alunos calculem a potência de uma lâmpada de 220 V/60 W ligada em 110 V e de uma de 110 V/60 W ligada em 220 V, e discutam o que acontece em cada caso.",
+        "No Brasil convivem redes de 127 V e de 220 V conforme a região, e aparelhos ligados na tensão errada podem funcionar mal ou queimar.",
+        recsp(55),
+        fontes(55)),
+    "56": mc(
+        "A estabilidade de um coloide depende das interações entre as partículas e o meio. Num coloide aquoso de partículas hidrofílicas, a adição de um solvente orgânico miscível em água, como o etanol, desestabiliza o sistema, e as partículas podem se agregar.\n\nA pergunta: por que o etanol provoca essa desestabilização?",
+        "Partículas hidrofílicas ficam dispersas porque estão envolvidas por uma \"capa\" de moléculas de água (a camada de solvatação), que impede que elas se encostem. O etanol se liga fortemente à água por ligações de hidrogênio e \"rouba\" parte dessas moléculas. Com menos água ao redor, as partículas se aproximam e se agregam. Resposta **C**: **as camadas de solvatação de água nas partículas são diminuídas**.",
+        {"A": "A polaridade é uma propriedade de cada molécula de água; ela não muda com a adição de etanol.",
+         "B": "O etanol é uma molécula neutra; ele não neutraliza as cargas das partículas, como faria a adição de um sal (eletrólito).",
+         "D": "O calor liberado na mistura é pequeno e não explica a agregação das partículas.",
+         "E": "O movimento browniano depende da temperatura e ajuda a manter as partículas dispersas; o etanol não o reduz de forma relevante."},
+        "O que mantém uma partícula hidrofílica separada das outras na água? Se o etanol \"puxa\" as moléculas de água para si, o que sobra em volta das partículas?",
+        recs(56),
+        [cl(QUI, AGUA, "Sistemas em Solução Aquosa: Soluções verdadeiras, soluções coloidais e suspensões", "Estabilidade de coloides hidrofílicos e camada de solvatação"),
+         cl(QUI, MAT, "Forças intermoleculares", "Ligações de hidrogênio entre etanol e água")],
+        prof(56,
+             "explicar a desestabilização de um coloide hidrofílico pela redução da camada de solvatação.",
+             "o enunciado destaca que as partículas são hidrofílicas e que o etanol é miscível em água.",
+             "B atrai quem estudou a coagulação de coloides por eletrólitos (cargas superficiais); o aluno precisa perceber que o etanol não é eletrólito."),
+        "Mostre a extração de DNA de morango com detergente, sal e álcool gelado: o álcool faz o DNA se agregar e aparecer, como na questão.",
+        "A extração caseira de DNA de frutas com álcool é um experimento comum em feiras de ciências e usa o mesmo princípio da questão.",
+        recsp(56),
+        fontes(56)),
+    "57": mc(
+        "Uma vegetação tem folhas só três a quatro meses por ano, limbo (lâmina da folha) reduzido, abertura e fechamento rápido dos estômatos e caule suculento. São adaptações das plantas ao bioma onde vivem.\n\nA pergunta: que fator ambiental explica essas adaptações?",
+        "Todas as características servem para **economizar ou guardar água**: perder as folhas na estação seca e ter folhas pequenas diminuem a transpiração; fechar rápido os estômatos evita perda de vapor; o caule suculento armazena água. Isso é típico de ambientes secos, como a Caatinga. O fator é a **escassez de água**. Resposta **E**.",
+        {"A": "Solos pobres em nutrientes levam a outras adaptações (como as do Cerrado); não explicam caule suculento e queda das folhas.",
+         "B": "Estratificação é a organização da vegetação em andares (como na floresta); não é um fator ambiental que cause essas adaptações.",
+         "C": "A insolação forte existe nesses ambientes, mas o que as adaptações combatem é a perda de água; com água à vontade, o sol forte não exigiria caule suculento.",
+         "D": "Solo ácido está ligado a outras adaptações (comuns no Cerrado), não a reservas de água."},
+        "Para que serve um caule suculento? E por que uma planta perderia as folhas durante boa parte do ano?",
+        recs(57),
+        [cl(BIO, ECO, "Biomas brasileiros", "Caatinga: adaptações das plantas à seca"),
+         cl(BIO, IDS, "Funções vitais dos seres vivos e sua relação com a adaptação desses organismos a diferentes ambientes", "Xerofitismo: estômatos, folhas reduzidas e caule suculento")],
+        prof(57,
+             "relacionar adaptações vegetais à escassez de água.",
+             "o caule suculento e a queda de folhas são pistas clássicas de ambiente seco.",
+             "C atrai porque a insolação também é alta nesses ambientes; o aluno precisa ver que o ponto comum das adaptações é a água."),
+        "Mostre fotos da Caatinga na seca e na época das chuvas e peça que os alunos expliquem cada adaptação citada na questão.",
+        "A Caatinga, bioma exclusivamente brasileiro, sofre com desmatamento e processos de desertificação, que são monitorados por órgãos como o INSA (Instituto Nacional do Semiárido).",
+        recsp(57),
+        fontes(57)),
+    "58": mc(
+        "Cirurgias a laser para miopia são seguras até 12 dioptrias; acima disso, indica-se o implante de lentes fácicas (LF), colocadas junto à córnea, antes do cristalino (C), sem removê-lo, para formar a imagem correta na retina (R). As alternativas mostram esquemas de feixes de luz paralelos passando por LF, C e chegando a R.\n\nA pergunta: qual esquema representa o olho com a lente fácica corrigindo o problema?",
+        "Na miopia, o olho converge demais a luz, e a imagem se forma antes da retina. Para corrigir, a lente fácica precisa ser **divergente**: ela abre um pouco o feixe, e o cristalino, depois, o faz convergir exatamente sobre a retina. O esquema B mostra isso: os raios se afastam ao passar pela LF e se encontram num ponto da retina. Resposta **B**.",
+        {"A": "Em A, a luz atravessa a LF sem desvio; a lente não estaria corrigindo nada.",
+         "C": "Em C, a LF converge os raios e a imagem não se forma num ponto da retina (os raios chegam separados); piora a miopia.",
+         "D": "Em D, a LF é convergente; esse tipo de lente corrige hipermetropia, não miopia.",
+         "E": "Em E, os raios terminam separados na retina; não há imagem nítida."},
+        "Na miopia, a imagem se forma antes ou depois da retina? Para empurrá-la para trás, a lente precisa abrir ou fechar o feixe de luz?",
+        recs(58),
+        [cl(FIS, OND, "Óptica geométrica: lentes e espelhos", "Lente divergente na correção da miopia"),
+         cl(FIS, OND, "Formação de imagens", "Formação da imagem na retina")],
+        prof(58,
+             "identificar o comportamento da luz numa lente divergente que corrige a miopia.",
+             "o texto informa que a lente é para miopia e que a imagem deve se formar na retina.",
+             "D atrai porque mostra a imagem na retina, mas com lente convergente; o aluno precisa conferir o desvio na LF, não só o ponto final."),
+        "Use lentes de óculos de alunos míopes e hipermetropes para projetar a luz de uma lanterna e comparar: qual abre e qual fecha o feixe?",
+        "A miopia está aumentando entre crianças e jovens em vários países, e oftalmologistas associam isso ao pouco tempo ao ar livre e ao uso prolongado de telas.",
+        recsp(58),
+        fontes(58)),
+    "59": mc(
+        "O branqueamento do papel remove a lignina da celulose, usando por exemplo cloro (Cl₂), hipoclorito de sódio (NaClO), oxigênio (O₂), ozônio (O₃) ou peróxido de hidrogênio (H₂O₂). Alguns processos formam compostos organoclorados, como o tetracloroguaiacol (um anel aromático com OH, OCH₃ e quatro átomos de Cl), formado a partir de fragmentos da lignina.\n\nA pergunta: quais reagentes podem formar organoclorados?",
+        "Organoclorados são compostos orgânicos com átomos de **cloro** ligados ao carbono. Para que o cloro entre na molécula da lignina, ele precisa estar no reagente. Entre os listados, só o **NaClO** e o **Cl₂** têm cloro. Resposta **E**.",
+        {"A": "O₂ e O₃ não têm cloro; podem oxidar a lignina, mas não formam organoclorados.",
+         "B": "O Cl₂ tem cloro, mas o O₂ não; a alternativa precisa trazer dois reagentes clorados.",
+         "C": "O H₂O₂ não tem cloro.",
+         "D": "O O₃ não tem cloro."},
+        "Olhe a fórmula do tetracloroguaiacol: de onde vieram os quatro átomos de Cl? Quais reagentes da lista têm cloro?",
+        recs(59),
+        [cl(QUI, REL, "Aspectos científico-tecnológicos, socioeconômicos e ambientais associados à obtenção ou produção de substâncias químicas", "Branqueamento do papel e formação de organoclorados"),
+         cl(QUI, CARB, "Características gerais dos compostos orgânicos", "Lignina e compostos organoclorados")],
+        prof(59,
+             "identificar, pela composição dos reagentes, quais podem formar compostos organoclorados.",
+             "basta procurar o cloro nas fórmulas.",
+             "as estruturas grandes da lignina assustam, mas não são necessárias; B e C trazem um reagente clorado e outro não, e enganam quem não confere os dois."),
+        "Peça que os alunos procurem embalagens de papel com a sigla \"ECF\" (livre de cloro elementar) ou \"TCF\" (totalmente livre de cloro) e expliquem o que ela significa.",
+        "A indústria de celulose substituiu grande parte do cloro elementar por dióxido de cloro, oxigênio e peróxido de hidrogênio para reduzir a formação de organoclorados.",
+        recsp(59),
+        fontes(59)),
+    "60": mc(
+        "Texto da *Ciência Hoje*: retirar petróleo derramado no mar é complexo. Pesquisadores estudam bactérias de locais sujeitos a esse impacto que usam as moléculas de hidrocarbonetos como fonte de energia, removendo o óleo do ambiente (biorremediação).\n\nA pergunta: para serem eficientes nessa biorremediação, o que as espécies escolhidas devem ter?",
+        "Para usar o petróleo como alimento, a bactéria precisa quebrar as grandes moléculas de hidrocarbonetos em moléculas menores, que entram no seu metabolismo e liberam energia. Quem faz essa quebra são **enzimas**, que catalisam (aceleram) as reações. Resposta **C**.",
+        {"A": "Flagelos servem para a bactéria se mover; não capturam nem digerem o óleo.",
+         "B": "Mutações são aleatórias e não garantem a degradação do óleo; o que interessa são enzimas que já fazem isso.",
+         "D": "Uma parede que impedisse o contato com o óleo impediria a bactéria de usá-lo como alimento.",
+         "E": "Fotossíntese produz alimento a partir de luz; não degrada petróleo."},
+        "Se a bactéria usa o petróleo como \"comida\", o que ela precisa fazer com essas moléculas grandes? Que tipo de proteína faz isso?",
+        recs(60),
+        [cl(BIO, ECO, "Tecnologias ambientais", "Biorremediação de petróleo por bactérias"),
+         cl(BIO, MCT, "Aspectos gerais do metabolismo celular", "Enzimas na degradação de hidrocarbonetos")],
+        prof(60,
+             "relacionar a biorremediação à ação de enzimas bacterianas que degradam hidrocarbonetos.",
+             "o texto diz que as bactérias usam o óleo como fonte de energia, o que exige digeri-lo.",
+             "B atrai quem associa adaptação a mutação; A e D tratam de estruturas que não degradam o óleo."),
+        "Discuta com a turma outros exemplos de biorremediação (compostagem, tratamento de esgoto) e o papel das enzimas em cada um.",
+        "O derramamento de óleo que atingiu as praias do Nordeste brasileiro em 2019 mostrou como é difícil remover petróleo do ambiente e reacendeu o interesse por técnicas de biorremediação.",
+        recsp(60),
+        fontes(60)),
+}
+
+salvar(PROVA, F)

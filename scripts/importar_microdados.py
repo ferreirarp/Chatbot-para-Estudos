@@ -22,7 +22,7 @@ erro máximo de reprodução da nota oficial foi de 0,05 ponto.
 Gera:
   data/enem/oficial/<ano>_<aplicacao>_D<dia>_CD<caderno>.json
   data/enem/oficial/<ano>_escala_notas.json   (k e m por área)
-  data/enem/matriz_referencia.json   (texto das habilidades H1–H30 por área)
+  data/matrizes/enem2009.json        (texto das habilidades H1–H30 por área)
 """
 
 from __future__ import annotations
@@ -53,6 +53,7 @@ SIGLA = {
     "Ciências da Natureza e suas Tecnologias": "CN",
     "Matemática e suas Tecnologias": "MT",
 }
+MATRIZ_ARQ = RAIZ / "data" / "matrizes" / "enem2009.json"
 ORDEM_MATRIZ = ["LC", "MT", "CN", "CH"]  # ordem dos blocos H1–H30 no PDF da matriz
 LINGUA = {"0": "ingles", "1": "espanhol"}
 
@@ -386,10 +387,12 @@ def importar(ano: int) -> None:
         matriz_pdf = extrair_do_zip(ano, r"matriz_referencia.*\.pdf$", pasta_cache / "matriz_referencia_enem.pdf", ctx)
     except SystemExit:
         matriz_pdf = None
-        print(f"  {ano}: sem PDF da matriz de referência no pacote; mantido {DADOS / 'matriz_referencia.json'}")
+        print(f"  {ano}: sem PDF da matriz de referência no pacote; mantido {MATRIZ_ARQ}")
     if matriz_pdf:
-        matriz = ler_matriz(matriz_pdf)
-        (DADOS / "matriz_referencia.json").write_text(json.dumps(matriz, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+        # só troca as habilidades; nome, fonte e demais campos do arquivo ficam
+        arq = json.loads(MATRIZ_ARQ.read_text(encoding="utf-8"))
+        arq["areas"] = ler_matriz(matriz_pdf)
+        MATRIZ_ARQ.write_text(json.dumps(arq, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
 
     itens = list(csv.DictReader(itens_csv.open(encoding="latin-1"), delimiter=";"))
     posicoes_por_area(itens, ano)

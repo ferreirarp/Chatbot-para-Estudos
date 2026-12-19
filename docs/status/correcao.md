@@ -170,7 +170,7 @@ tela de redação avisar que o tema de 2008 é resumo nosso.
 - Correções: em `scripts/redacao/ajustes.py` (entrada `_manual`), como no pedido anterior.
 - 18/12/2026: **proposta de redação de 2006 (regular) revisada e LIBERADA para comentar.** `comparar_redacao.py 2006 2006`: nenhuma palavra a mais nem trecho perdido (só o tema, que no PDF vem com letras duplicadas); conferida à vista contra `2006_regular_p1.png`: tema, 4 textos e fontes, proposta e 5 observações batem; a descrição da foto (texto 2) corresponde à imagem e o recorte está inteiro. Numeração 1-4 é nossa (a prova não numera). **Nenhuma correção.** Nada publicado.
 
-## Pedido da redação (18/12/2026): revisar a proposta de redação de 2005 (regular)
+## Pedido da redação (18/12/2026): revisar a proposta de redação de 2005 (regular) — CONCLUÍDO em 19/12 (liberada; nenhuma correção)
 - `data/redacao/propostas/2005_regular.json` contra `data/redacao/img/2005_regular_p1.png` e o recorte
   `2005_regular_texto1.png`. Tema "O trabalho infantil na realidade brasileira".
 - Texto 1 é o infográfico do IBGE (imagem): números transcritos e `descricao` nossa; conferir os percentuais.
@@ -189,16 +189,35 @@ tela de redação avisar que o tema de 2008 é resumo nosso.
     razão dos volumes dá 1/4 (D); o INEP descartou o item da nota. Gabarito mantido. A tela de dúvidas (front) precisa aceitar o tipo novo.
   - Defeitos de back registrados em `docs/status/problemas-front-back.md` (19/12).
 
-## Pedido da redação (18/12/2026): revisar a proposta de redação de 2004 (regular)
+## Pedido da redação (18/12/2026): revisar a proposta de redação de 2004 (regular) — CONCLUÍDO em 19/12 (liberada; nenhuma correção)
 - `data/redacao/propostas/2004_regular.json` contra `data/redacao/img/2004_regular_p1.png` e o recorte
   `2004_regular_texto1.png`. Tema "Como garantir a liberdade de informação e evitar abusos nos meios de comunicação?".
 - Texto 1: quadrinho de Caco Galhardo, sem falas; só `descricao` nossa (conferir se está fiel).
   Textos 2-5 comparados por script com o PDF: nenhuma palavra diferente. Numeração 1-5 é nossa.
 - Texto 5 (incisos do art. 5º da Constituição) ficou com `fonte` vazia: a prova põe a referência na frase de abertura.
 
-## Pedido da redação (19/12/2026): revisar a proposta de redação de 2003 (regular)
+## Pedido da redação (19/12/2026): revisar a proposta de redação de 2003 (regular) — CONCLUÍDO em 19/12 (liberada; nenhuma correção)
 - `data/redacao/propostas/2003_regular.json` contra `data/redacao/img/2003_regular_p1.png` e o recorte
   `2003_regular_texto1.png`. Tema "A violência na sociedade brasileira: como mudar as regras desse jogo?".
 - Texto 1: quadro "Números do pânico" (Época), imagem transcrita; conferir os números. Textos 2-3 (Kehl, Jurandir
   Costa) e instruções comparados por script com o PDF: nenhuma palavra diferente. Numeração 1-3 é nossa.
 - Nesta prova, "Ao desenvolver o tema..." é o 1º item das Instruções (ficou em `instrucoes`, não em `proposta`).
+- 19/12/2026: **proposta de redação de 2004 (regular) revisada e LIBERADA para comentar.** `comparar_redacao.py 2004 2004`: nenhuma diferença; conferida à vista contra `2004_regular_p1.png`: tema, 5 textos e fontes, proposta e 5 observações batem; a descrição do quadrinho (texto 1) corresponde à imagem e o recorte está inteiro. Texto 5 sem `fonte` está certo (a referência vem na frase de abertura). Numeração 1-5 é nossa. **Nenhuma correção.** Nada publicado.
+
+## Pedido da redação (19/12/2026): revisar a proposta de redação de 2002 (regular)
+- `data/redacao/propostas/2002_regular.json` contra `data/redacao/img/2002_regular_p1.png` e o recorte
+  `2002_regular_texto1.png`. Tema "O direito de votar: como fazer dessa conquista um meio para promover as
+  transformações sociais de que o Brasil necessita?".
+- Texto 1: foto do comício das Diretas Já; a legenda da prova virou `fonte`; `descricao` nossa. Textos 2-5
+  (Iara Bernardi, Chauí, Bobbio, Forastieri) comparados por script com o PDF: só diferem "vota-do" e
+  "re-presentantes", hifenização de fim de linha desfeita. Numeração 1-5 é nossa.
+- 19/12/2026: **propostas de redação de 2005 e 2003 (regular) revisadas e LIBERADAS para comentar.** `comparar_redacao.py 2003 2005`: nenhuma diferença; conferidas à vista contra `<ano>_regular_p1.png`: tema, textos e fontes, proposta e instruções batem. Números transcritos das imagens conferidos um a um (2005: infográfico do IBGE, total e 5 regiões; 2003: quadro "Números do pânico", 54/102 e as 5 comparações). Descrições das imagens correspondem (2005: o Norte tem mesmo um boneco só). **Nenhuma correção.** Nada publicado.
+
+## Pedido da redação (19/12/2026): revisar a proposta de redação de 2001 (regular)
+- `data/redacao/propostas/2001_regular.json` contra `data/redacao/img/2001_regular_p1.png` e o recorte
+  `2001_regular_texto1.png`. Tema "Desenvolvimento e preservação ambiental: como conciliar os interesses em conflito?".
+- Texto 1: tirinha de Caulos (6 quadros); falas transcritas em letra normal ("ERA" mantido em maiúsculas, como
+  destaque) e `descricao` nossa. Textos 2-5 (Greenpeace, WWF, carta do chefe Seattle, leitor da Galileu) e
+  instruções comparados por script com o PDF: nenhuma palavra diferente. Numeração 1-5 é nossa.
+- A nota sobre a carta do chefe Seattle ("Trecho de uma das várias versões...") ficou como 3º parágrafo do texto 4.
+- "...modalidade escrita culta da língua." (sem "portuguesa") está assim na prova; não corrigido.

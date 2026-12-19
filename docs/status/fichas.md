@@ -108,3 +108,38 @@
   - **Retomar aqui:** lote 3 (Q21-30) com `python3 scripts/fichas_enem/ver.py 2015-regular-D1-CD1 21 30`;
     buscar "prova azul do primeiro dia do Enem 2015" + trecho do enunciado (o Descomplica aparece quase sempre).
     Depois Q31-45 (CH) e Q46-90 (CN); em seguida a 2ª aplicação D1 (CD9), com comum próprio.
+
+- 19/12/2026: **2015 regular D1 (CD1): 90 fichas prontas** (Q1-20 nesta sessão; Q21-90 por 1 subagente, autorizado
+  pela Roberta, lotes `r2015reg_D1_lote03` a `lote09`). `comentarios.py`: 0 erro. Sem nível de dificuldade.
+  - Links: Descomplica e Assaad em todas as Q21-90 (letra visível); Agatha na maioria (Q89 sem Agatha: o endereço
+    visto era de 2012). Divergência: só aparente na Q61 (resumo da Assaad com marca na A, raciocínio na D; ficha segue D).
+  - Minha revisão: refeitas em Python as contas das Q49, 50, 53, 55, 64, 65, 70, 71, 76, 81, 82, 84 (resolução e
+    distratores) e conferidas as figuras de Q50, 65, 81, 82, 84. Corrigido 1 texto: Q81 alternativa A (usava o par
+    Cu⁺/Cu para uma reação que oxida Cu⁺ a Cu²⁺; conclusão mantida). Varredura sem recados internos.
+  - Falta: revisar a 2ª aplicação D1 (CD9) quando o 2º subagente terminar.
+
+- 19/12/2026: **2015 2ª aplicação D1 (CD9): 90 fichas prontas** (1 subagente, autorizado pela Roberta;
+  `r2015rea_D1_comum.py` e lotes `r2015rea_D1_lote01` a `lote09`). `comentarios.py`: 0 erro.
+  - Sem habilidade do INEP nas 90 (ver.py: "INEP None"): sem regra 10 nem "Dados do INEP". Sem nível de dificuldade.
+  - Links: Descomplica nas 90 (".../2015-segunda-aplicacao/primeiro-dia/"); Assaad em quase todas (chama de
+    "ENEM PPL 2015, caderno branco (09)"); Agatha em várias. Sem letra visível: Q7, 9, 10, 11, 18, 20, 21, 23, 27, 35, 37, 40.
+  - Divergências registradas no extra= (ficha segue o gabarito): Q31 (Assaad marca B e conclui C), Q55 (uma
+    resolução chega a 50 W supondo corrente nominal; o certo é 25 W).
+  - Minha revisão: refeitas em Python as contas das Q46, 49, 50, 51, 55, 63, 67, 74, 77, 80, 82, 85, 86, 89 e
+    conferidas as figuras de Q46, 49, 50, 74, 80, 89. Corrigido 1 texto: Q77 alternativa D (citava um segundo
+    caminho, "não converter kPa", que dá 0,0018 m e não 18 m). Varredura sem recados internos.
+  - Para revisar (escolha do subagente): Q24 classificada como Geografia/"Vida urbana" com Era Vargas em segundo.
+  - **2015 completo nas fichas** (D1 e D2, regular e 2ª aplicação), todas `revisado: false`. Próxima frente:
+    os 13 comentários de redação (2007-2014), conforme a Roberta decidir.
+- 19/12/2026 (correção): proposta de redação de **2004 (regular) revisada e liberada para comentar** (ver `docs/status/correcao.md`). Nenhuma mudança. Numeração 1-5 e a descrição do quadrinho (texto 1) são nossas.
+- 19/12/2026 (correção): propostas de redação de **2005 e 2003 (regular) revisadas e liberadas para comentar** (ver `docs/status/correcao.md`). Nenhuma mudança. Numeração dos textos e descrições das imagens são nossas.
+- 19/12/2026 · aviso da back: a matriz de habilidades agora fica em `data/matrizes/enem2009.json` (antes
+  `data/enem/matriz_referencia.json`); `docs/comentarios_enem.md` (linha 44) cita o caminho antigo. No banco,
+  a habilidade de cada questão ganhou o campo `matriz` ("enem2009"); `regra10.py` e `comentarios.py` não mudam.
+
+- 19/12/2026: **Comentários de redação 2007-2014 escritos (13)**: 2007, 2008, 2009 (regular) e 2010-2014 (regular e
+  reaplicação), em `data/redacao/comentarios/<id>.json`, todos `revisado: false`. Script: `scripts/fichas_enem/redacao_2007_2014.py`
+  (rodar e depois `python3 scripts/redacao/empacotar.py`). `redacao.js`: 37 comentários (eram 24); propostas inalteradas.
+  - Repertórios só com leis e documentos vistos em busca (Planalto, TSE para a Constituição, MPF, Conanda via MPBA,
+    CDC art. 37 via LegJur). 2008: o comentário avisa que o tema é resumo nosso e que a prova pede escolher 1 de 3 ações.
+  - Faltam: 2003, 2004 e 2005 (liberadas pela correção em 19/12, ver abaixo) e 2006 (ainda em revisão). Nada publicado.
