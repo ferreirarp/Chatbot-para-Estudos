@@ -1,7 +1,32 @@
 # Auditoria dos comentários de redação
 
 Gerado por `python3 scripts/fichas_enem/auditar_redacao.py` (só leitura).
-Comentários: 37; apontamentos: 12.
+Comentários: 43; apontamentos: 15.
+
+## 2001_regular — Desenvolvimento e preservação ambiental: como conciliar os interesses em conflito?
+
+- ok
+
+## 2002_regular — O direito de votar: como fazer dessa conquista um meio para promover as transformações sociais de que o Brasil necessita?
+
+- ok
+
+## 2003_regular — A violência na sociedade brasileira: como mudar as regras desse jogo?
+
+- palavra-chave fora do tema: “regras do jogo”
+
+## 2004_regular — Como garantir a liberdade de informação e evitar abusos nos meios de comunicação?
+
+- ok
+
+## 2005_regular — O trabalho infantil na realidade brasileira
+
+- palavra-chave fora do tema: “criança”
+- palavra-chave fora do tema: “direitos”
+
+## 2006_regular — O poder de transformação da leitura
+
+- ok
 
 ## 2007_regular — O desafio de se conviver com a diferença
 
