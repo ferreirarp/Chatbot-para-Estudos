@@ -29,6 +29,17 @@ Em todas: comparação antes/depois com `scripts/ferramentas/comparar_extracao`,
 - A sessão download usa o mesmo extrator: avisar no status dela antes de mudança grande.
 - PDFs ficam em `.cache/enem` (fora do git); baixar com `scripts/ferramentas/baixar_provas.py`.
 
+## 19/12/2026 (back): provas de 1998-2008 — ETAPA 4a (medição do leiaute) PRONTA, extrator não mudado
+- 11 cadernos amarelos baixados com `baixar()` para `.cache/enem/<ano>/` (fora do git).
+- Medição em `docs/status/listas/leiaute_1998_2008.md` (script `listas/medir_leiaute_antigo.py`): todos A4,
+  63 questões com marca achada em todos os anos, mas **cada ano marca a questão de um jeito** (fonte, corpo,
+  "8888", "4.", número ao lado do comando em 1998); 1998, 1999, 2003-2005 têm 1 coluna; 2000-2001 2 colunas;
+  2002 misto; 2006-2008 iguais ao formato de 2009 ("Questão N", 2 colunas, moldura).
+- **Conclusão:** encaixar 1998-2005 nos perfis do `extrair_prova_regular.py` exigiria mudar o reconhecimento
+  da questão (hoje só "QUESTÃO N" em negrito), com risco para 2009+. Proposta: extrator à parte para os anos
+  antigos (reaproveita funções do atual sem mudá-lo); 2006-2008 talvez sirvam no extrator atual com perfil novo.
+- Decisão pendente (Roberta): campos do banco para prova sem área nem dia (ver pergunta na conversa).
+
 ## 19/12/2026 (back): várias matrizes de habilidades — ETAPA 3 PRONTA (matriz de 1998-2008)
 - `data/matrizes/enem1998.json`: 5 competências (I-V, com nome curto e texto) e 21 habilidades (H1-H21), cada
   uma com a lista das competências a que se liga (`"competencias": ["I", "II", "III"]`). `por_area: false`.
