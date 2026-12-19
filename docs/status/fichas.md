@@ -193,20 +193,22 @@
 - 19/12/2026: **Feitos os 2 ajustes pedidos pela revisão (redação 2002-2006)** em `scripts/fichas_enem/redacao_2000_2006.py`:
   2003 "A imagem do “jogo” vem do texto 3 (Jurandir Freire Costa)"; 2005 sem "direitos" nas palavras-chave. Regenerado,
   `empacotar.py` e `comentarios.py` (0 erro). Nada publicado. Segue pendente o ajuste de palavras-chave de 2007-2014.
+- 19/12/2026: **Feito o ajuste de palavras-chave de 2007-2014** pedido pela revisão, em `scripts/fichas_enem/redacao_2007_2014.py`:
+  tirados 2009 "responsabilidade"; 2010 rea "solidariedade", "vítimas", "catástrofes"; 2011 rea "inclusão"; 2013 rea "inclusão",
+  "trabalho"; 2014 rea "juventude". `auditar_redacao.py`: esses 5 agora "ok" (relatório da revisão não commitado aqui, é da área
+  revisão). `comentarios.py`: 0 erro. Nada publicado. Aviso: o auditor aponta "criança e adolescente" em 2000 e "direitos" em 2001
+  (fora do pedido; a revisão decide).
 
 - 19/12/2026: **Pausa. Retomar aqui numa sessão nova** (substitui os avisos de pausa anteriores):
   - Situação: comentários de redação de **2000 a 2026** escritos (44 no `redacao.js`), todos `revisado: false`. Scripts:
     `scripts/fichas_enem/redacao_2000_2006.py` (2000-2006) e `redacao_2007_2014.py` (2007-2014). Nada publicado.
   - Próximos passos, nesta ordem:
-    1. **Ajuste pedido pela revisão em `redacao_2007_2014.py`** (entrada "pedido da revisão (comentários de redação
-       2007-2014)" acima): tirar das `palavras_chave` os termos interpretativos — 2009 "responsabilidade"; 2010 reaplicação
-       "solidariedade", "vítimas", "catástrofes"; 2011 reaplicação "inclusão"; 2013 reaplicação "inclusão", "trabalho";
-       2014 reaplicação "juventude". Rodar o script, `python3 scripts/fichas_enem/auditar_redacao.py`, `empacotar.py`,
-       `comentarios.py`, commit. (~10 min)
-    2. **Comentar 1998 e 1999** (já liberadas pela correção, entrada acima): acrescentar no `redacao_2000_2006.py`
+    1. **Comentar 1998 e 1999** (já liberadas pela correção, entrada acima): acrescentar no `redacao_2000_2006.py`
        (e renomear para `redacao_1998_2006.py`), repertórios só com URL vista em busca; `palavras_chave` só com termos
        do tema. Depois `empacotar.py`, `comentarios.py`, commit. (~30 min)
-    3. Avisar a revisão no status dela (`docs/status/revisao.md`) que 1998-2000 estão prontos para revisar.
+    2. Avisar a revisão no status dela (`docs/status/revisao.md`) que 1998-2000 estão prontos para revisar.
+  - O ajuste de palavras-chave de 2007-2014 já foi feito (entrada acima). O auditor ainda aponta "criança e adolescente"
+    (2000) e "direitos" (2001): a revisão decide; se pedir, ajustar em `redacao_2000_2006.py`.
   - Atenção: `data/redacao/pacotes/` (gerado pelo empacotador) não vai para o git; se aparecer como não rastreado, rode
     `echo "data/redacao/pacotes/" >> .git/info/exclude` (o `.gitignore` está pendente com a back).
   - Fichas de questões: 2015 completo; a próxima frente segue a ordem do `docs/plano.md`.
