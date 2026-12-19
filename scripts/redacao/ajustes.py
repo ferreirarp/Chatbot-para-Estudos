@@ -15,6 +15,66 @@ Também é possível ajustar campos gerais da proposta com a chave "_proposta".
 """
 
 AJUSTES: dict[str, dict[str, dict]] = {
+    # 1999: página 1 do PDF, só a redação. Tirinha de Henfil (5 quadros; "cosita mas" transcrito como está no
+    # balão). Prova sem "Observações": as duas frases finais viraram as instruções. Textos sem número (1-3).
+    "1999_regular": {
+        "_manual": {
+        "paginas_pdf": [
+            1
+        ],
+        "tema": "Cidadania e participação social",
+        "instrucoes": [
+            "A redação deverá ser apresentada a tinta na cor azul ou preta e desenvolvida na folha grampeada ao Cartão-Resposta.",
+            "Você poderá utilizar a última página deste Caderno de Questões para rascunho."
+        ],
+        "textos_motivadores": [
+            {
+                "numero": "1",
+                "visual": True,
+                "transcrito_da_imagem": True,
+                "texto": [
+                    "Quadro 1: Graúna, tem outra cosita mas que torna inviável teu sonho de voar...",
+                    "Quadro 2: Você é da geração das graúnas que já nasceu sem asas...",
+                    "Quadro 3: (sem fala)",
+                    "Quadro 4: (sem fala)",
+                    "Quadro 5: A juventude é uma caixinha de segredos..."
+                ],
+                "fonte": "HENFIL. Fradim. Ed. Codecri, 1997, n. 20.",
+                "descricao": "Tirinha em cinco quadros no sertão (cactos e sol): um cangaceiro diz à Graúna, pássaro pousado num cacto, que ela não vai conseguir voar; ele vai embora; no quarto quadro a Graúna abre de repente asas enormes, de ponta a ponta do quadro; no último, de novo pequena, ela faz o comentário final.",
+                "regiao": {
+                    "pagina": 1,
+                    "x0": 71,
+                    "x1": 520,
+                    "top": 105,
+                    "bottom": 489
+                }
+            },
+            {
+                "numero": "2",
+                "visual": False,
+                "transcrito_da_imagem": False,
+                "texto": [
+                    "O encontro “Vem ser cidadão” reuniu 380 jovens de 13 Estados, em Faxinal do Céu (PR). Eles foram trocar experiências sobre o chamado protagonismo juvenil.",
+                    "O termo pode até parecer feio, mas essas duas palavras significam que o jovem não precisa de adulto para encontrar o seu lugar e a sua forma de intervir na sociedade. Ele pode ser protagonista."
+                ],
+                "fonte": "([Adaptado de] ”Para quem se revolta e quer agir”, Folha de S. Paulo, 16/11/1998)"
+            },
+            {
+                "numero": "3",
+                "visual": False,
+                "transcrito_da_imagem": False,
+                "texto": [
+                    "Depoimentos de jovens participantes do encontro:",
+                    "• Eu não sinto vergonha de ser brasileiro. Eu sinto muito orgulho. Mas eu sinto vergonha por existirem muitas pessoas acomodadas. A realidade está nua e crua. (...) Tem de parar com o comodismo. Não dá para passar e ver uma criança na rua e achar que não é problema seu. (E.M.O.S., 18 anos, Minas Gerais)",
+                    "• A maior dica é querer fazer. Se você é acomodado, fica esperando cair no colo, não vai acontecer nada. Existe muita coisa para fazer. Mas primeiro você precisa se interessar. (C.S.Jr., 16 anos, Paraná)",
+                    "• Ser cidadão não é só conhecer os seus direitos. É participar, ser dinâmico na sua escola, no seu bairro. (H.A., 19 anos, Amazonas)"
+                ],
+                "fonte": "(Depoimentos extraídos de “Para quem se revolta e quer agir”, Folha de S. Paulo, 16/11/1998)"
+            }
+        ],
+        "proposta": "Com base na leitura dos quadrinhos e depoimentos, redija um texto em prosa, do tipo dissertativo-argumentativo, sobre o tema: Cidadania e participação social. Ao desenvolver o tema proposto, procure utilizar os conhecimentos adquiridos ao longo de sua formação. Depois de selecionar, organizar e relacionar os argumentos, fatos e opiniões apresentados em defesa de seu ponto de vista, elabore uma proposta de ação social."
+    },
+    },
     # 2000: charge de Angeli (fala transcrita; "MÃE" em destaque); textos sem número (1-4 na ordem da página,
     # a mesma da frase da proposta). "...da língua." e "porque" (por que) estão assim na prova.
     "2000_regular": {
@@ -1523,7 +1583,7 @@ AJUSTES: dict[str, dict[str, dict]] = {
 
 # Propostas já comparadas, texto a texto, com a imagem da página.
 CONFERIDOS: set[str] = {
-    "2000_regular", "2001_regular", "2002_regular", "2003_regular", "2004_regular", "2005_regular", "2006_regular", "2007_regular", "2008_regular", "2009_regular",
+    "1999_regular", "2000_regular", "2001_regular", "2002_regular", "2003_regular", "2004_regular", "2005_regular", "2006_regular", "2007_regular", "2008_regular", "2009_regular",
     "2010_regular", "2010_reaplicacao", "2011_regular", "2011_reaplicacao",
     "2012_regular", "2012_reaplicacao", "2013_regular", "2013_reaplicacao",
     "2014_regular", "2014_reaplicacao", "2015_regular", "2015_reaplicacao",
