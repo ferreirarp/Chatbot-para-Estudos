@@ -128,3 +128,9 @@
     - 2004: Q22 sem número ("Habilidade" em branco). H18 em Q21, Q23, Q24, Q49; H5 só em Q18, Q26; H16 só em Q48, Q50. A Q22 é H5 ou H16, e uma das H18 é a outra.
   - Pedido para a área revisão anotado em `docs/status/revisao.md`.
   - Falta: 1998, 1999 e 2000 (formato diferente).
+- 19/12/2026: **habilidades 1998, 1999 e 2000 extraídas.** Com isso os 11 anos estão em `docs/status/listas/habilidades_1998_2008.json` (63 questões por ano; 2004 tem 62).
+  - 1998: tabela "questão, habilidade, dificuldade, % de acerto" do próprio relatório; 63/63, cada habilidade 3 vezes.
+  - 1999: o PDF do relatório de 1999 no pacote **não traz** a seção "Análise pedagógica dos itens" (pula da pág. 84 para os anexos). A análise de 1999 está no relatório de **2000**, seção 4.4 "A prova do Enem 99" (pág. 80 do arquivo em diante). 63/63, cada habilidade 3 vezes.
+  - 2000: relatório de 2000, seção 4.3, linha "Habilidade: N" por questão; 63/63. Erro no próprio relatório: H18 em Q17, Q29, Q31, Q33 e H19 só em Q4, Q24. Duvidoso, anotado para a revisão.
+  - Conferido que as seções de 1999 e 2000 seguem a numeração da prova amarela (Q2/Q30/Q63 achadas com o mesmo número na prova).
+  - A área download não tem mais pendências de 1998-2008: provas, propostas de redação, gabaritos e habilidades localizados. Próximo passo é da back (extrator para 63 questões, página A4 e matriz antiga).

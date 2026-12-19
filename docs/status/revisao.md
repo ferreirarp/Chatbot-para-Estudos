@@ -228,3 +228,4 @@
   - 2001: uma destas H8 deve ser H16: Q7, Q13, Q17, Q47.
   - 2002: uma destas H2 deve ser H3: Q3, Q12, Q13, Q61.
   - 2004: Q22 sem número; ela é H5 ou H16, e uma destas H18 é a outra: Q21, Q23, Q24, Q49.
+  - 2000: uma destas H18 deve ser H19: Q17, Q29, Q31, Q33.
