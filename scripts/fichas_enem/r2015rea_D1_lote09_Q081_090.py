@@ -1,0 +1,230 @@
+#!/usr/bin/env python3
+"""ENEM 2015, 2ª aplicação, 1º dia (caderno 9): fichas das questões 81 a 90 (Ciências da Natureza)."""
+from base import cl, mc, salvar
+from r2015rea_D1_comum import BIO, FIS, PROVA, QUI, fontes, prof, recs, recsp, registrar
+
+AS = "https://plataformaassaad.com.br/?p="
+AG = "https://projetoagathaedu.com.br/resolucao-questoes-enem/"
+
+# Links vistos nos resultados de busca desta sessão (WebSearch, 19/12/2026).
+registrar(81, "toxina-botulinica-produzida-pelo-bacilo-clostridium-botulinum-pode-ser-encontrada-em-alimentos/", AS + "26073")
+registrar(82, "cafeina-e-um-alcaloide-identificado-como-137-trimetilxantina-massa-molar-igual-194-gmol/", AS + "26075",
+          AG + "quimica/solucoes-quimicas/07-enem-ppl-2015-a-cafeina-e-um-alcaloide-identificado-como-1-3-7-trimetilxantina-massa-molar-igual-a-194.php")
+registrar(83, "reproducao-vegetativa-de-plantas-por-meio-de-estacas-e-um-processo-natural-o-homem-observando/", AS + "26080")
+registrar(84, "o-acumulo-de-plasticos-na-natureza-pode-levar-impactos-ambientais-negativos-tanto-em-ambientes/", AS + "26082",
+          AG + "quimica/propriedades-da-materia/09-enem-ppl-2015-o-acumulo-de-plasticos-na-natureza-pode-levar-a-impactos-ambientais-negativos-tanto.php")
+registrar(85, "para-irrigar-sua-plantacao-um-produtor-rural-construiu-um-reservatorio-20-metros-de-altura/", AS + "26085",
+          AG + "fisica/energia-e-trabalho/10-enem-2015-2-aplicacao-para-irrigar-sua-plantacao-um-produtor-rural-construiu-um-reservatorio-a-20-metros-de.php")
+registrar(86, "fotografia-feita-sob-luz-polarizada-e-usada-por-dermatologistas-para-diagnosticos-isso-permite/", AS + "26088",
+          AG + "fisica/optica/13-enem-ppl-2015-a-fotografia-feita-sob-luz-polarizada-e-usada-por-dermatologistas-para-diagnosticos-isso-permite.php")
+registrar(87, "na-natureza-materia-e-constantemente-transformada-por-meio-dos-ciclos-biogeoquimicos/", AS + "26091")
+registrar(88, "bioindicador-ou-indicador-biologico-e-uma-especie-ou-grupo-de-especies-que-reflete-o-estado-biotico/", AS + "26093")
+registrar(89, "durante-uma-aula-experimental-de-fisica-os-estudantes-construiram-um-sistema-ressonante-com-pendulo/", AS + "26096",
+          AG + "fisica/ondulatoria-2/07-enem-2015-durante-uma-aula-experimental-de-fisica-os-estudantes-construiram-um-sistema-ressonante.php")
+registrar(90, "no-esquema-representado-o-processo-identificado-pelo-numero-2-e-realizado-por/", AS + "26099")
+
+MCT = "Moléculas, células e tecidos"
+IDS = "Identidade dos seres vivos"
+ECO = "Ecologia e ciências ambientais"
+AGUA = "Água"
+REPQ = "Representação das transformações químicas"
+CARB = "Compostos de Carbono"
+MAT = "Materiais, suas propriedades e usos"
+REL = "Relações da Química com as Tecnologias, a Sociedade e o Meio Ambiente"
+EN = "Energia, trabalho e potência"
+OND = "Oscilações, ondas, óptica e radiação"
+
+F = {
+    "81": mc(
+        "Texto: a toxina botulínica, produzida pela bactéria *Clostridium botulinum*, pode estar em alimentos mal conservados e matar quem os consome. Modificada em laboratório, ela é usada para tratar problemas físicos e estéticos, como o blefaroespasmo, que provoca contrações involuntárias das pálpebras.\n\nA pergunta: o alívio do blefaroespasmo resulta da ação da toxina sobre qual tecido?",
+        "O blefaroespasmo são contrações involuntárias dos músculos das pálpebras. A toxina botulínica bloqueia a liberação de acetilcolina, a substância que o nervo usa para mandar o músculo contrair. Sem esse sinal, as fibras musculares ficam paralisadas e as contrações param. A ação é sobre o **tecido muscular**, que fica paralisado. Resposta **B**.",
+        {"A": "O problema são contrações, não secreções; a toxina não age para reduzir a produção de glândulas da pele.",
+         "C": "A toxina não aumenta a queratina da pele; a queratina não tem relação com as contrações.",
+         "D": "O tecido conjuntivo não se contrai; aumentar a substância intercelular não pararia os espasmos.",
+         "E": "Gordura não se contrai; a toxina não reduz o tecido adiposo."},
+        "O que se contrai sem querer no blefaroespasmo? Que tecido do corpo é capaz de se contrair?",
+        recs(81),
+        [cl(BIO, MCT, "Principais tecidos animais e vegetais", "Tecido muscular e toxina botulínica"),
+         cl(BIO, IDS, "Embriologia, anatomia e fisiologia humana", "Transmissão neuromuscular e paralisia")],
+        prof(81,
+             "relacionar a ação da toxina botulínica à paralisia do tecido muscular.",
+             "o texto fala em \"contrações involuntárias\", pista direta para o tecido muscular.",
+             "A atrai quem associa o \"botox\" a tratamentos estéticos de pele; o aluno precisa focar no sintoma descrito."),
+        "Explique a sinapse neuromuscular com um esquema simples (nervo, acetilcolina, músculo) e mostre onde a toxina age.",
+        "A toxina botulínica é usada pelo SUS no tratamento de distonias e espasticidade, conforme protocolos do Ministério da Saúde, além do uso estético.",
+        recsp(81),
+        fontes(81)),
+    "82": mc(
+        "A cafeína (1,3,7-trimetilxantina, massa molar 194 g/mol) é um alcaloide presente no café e no chá-verde. Uma xícara de café contém, em média, 80 mg de cafeína.\n\nA pergunta: se a xícara tem 200 mL de café, qual é a concentração de cafeína, em mol/L, aproximadamente?",
+        "1) Massa em gramas: 80 mg = 0,080 g. 2) Quantidade: 0,080 ÷ 194 ≈ 4,1×10⁻⁴ mol. 3) Volume em litros: 200 mL = 0,2 L. 4) Concentração: 4,1×10⁻⁴ ÷ 0,2 ≈ **0,002 mol/L**. Resposta **B**.",
+        {"A": "0,0004 é a quantidade de cafeína em mol (0,080 ÷ 194), sem dividir pelo volume de 0,2 L.",
+         "C": "0,4 é a concentração em gramas por litro (0,080 g ÷ 0,2 L = 0,4 g/L), sem dividir pela massa molar; também é o valor de 80 ÷ 194 se os miligramas forem tratados como gramas.",
+         "D": "2 sai de não converter miligramas em gramas: 80 ÷ 194 ÷ 0,2 ≈ 2,06.",
+         "E": "4 não sai de nenhum erro simples conferido aqui. Seria cerca de 2 000 vezes o valor certo: 4 mol/L de cafeína seriam cerca de 776 g de cafeína em cada litro (4 × 194), quantidade impossível de dissolver num café."},
+        "Converta tudo antes: mg para g e mL para L. Depois: mol = massa ÷ massa molar; concentração = mol ÷ litros.",
+        recs(82),
+        [cl(QUI, AGUA, "Concentração das soluções", "Concentração molar da cafeína no café"),
+         cl(QUI, REPQ, "Grandezas Químicas: massa, volume, mol, massa molar, constante de Avogadro", "Conversão de mg em mol")],
+        prof(82,
+             "calcular a concentração em mol/L com conversões de unidade.",
+             "a massa molar é dada e as contas são curtas.",
+             "cada distrator corresponde a uma etapa esquecida: sem dividir pelo volume (A), sem dividir pela massa molar (C), sem converter mg em g (D)."),
+        "Peça que os alunos calculem a concentração de cafeína em outras bebidas a partir dos rótulos (refrigerante de cola, energético) e comparem com o café.",
+        "Bebidas energéticas informam o teor de cafeína no rótulo, e órgãos de saúde alertam para o consumo excessivo por adolescentes.",
+        recsp(82),
+        fontes(82)),
+    "83": mc(
+        "A reprodução vegetativa por estacas (pedaços de caule que enraízam) é um processo natural das plantas. O ser humano usou essa observação para criar uma técnica de propagar plantas em escala comercial.\n\nA pergunta: a base genética dessa técnica é semelhante à de qual outra técnica?",
+        "A estaca é um pedaço da própria planta e cresce por divisões celulares comuns (mitose), sem fecundação e sem mistura de genes. A nova planta tem exatamente o mesmo material genético da planta-mãe: é um **clone**. A base genética é a mesma da **clonagem**. Resposta **B**.",
+        {"A": "Transgenia é inserir um gene de outra espécie no DNA da planta; a estaca não recebe genes novos.",
+         "C": "Hibridização é cruzar indivíduos diferentes, misturando genes; a estaca não envolve cruzamento.",
+         "D": "Controle biológico é usar seres vivos para combater pragas; não tem relação com propagar plantas.",
+         "E": "Melhoramento genético seleciona e cruza plantas ao longo de gerações; a estaca só copia uma planta já existente."},
+        "A planta que nasce da estaca tem os genes de quem? Houve mistura com os genes de outra planta?",
+        recs(83),
+        [cl(BIO, MCT, "Noções sobre células-tronco, clonagem e tecnologia do DNA recombinante", "Propagação vegetativa por estacas como clonagem"),
+         cl(BIO, IDS, "Tipos de ciclo de vida", "Reprodução assexuada em plantas")],
+        prof(83,
+             "reconhecer a propagação por estacas como reprodução assexuada que gera clones.",
+             "a palavra \"vegetativa\" e a ausência de cruzamento apontam para a clonagem.",
+             "E atrai porque a técnica é usada na agricultura comercial; o aluno precisa ver que a estaca copia, não melhora, a planta."),
+        "Faça com a turma estacas de plantas fáceis (como manjericão ou espada-de-são-jorge) em copos com água e acompanhe o enraizamento.",
+        "Grande parte dos plantios comerciais de eucalipto no Brasil é feita com mudas clonadas por estacas, o que garante árvores iguais à planta-mãe selecionada.",
+        recsp(83),
+        fontes(83)),
+    "84": mc(
+        "Para reciclar plásticos é preciso separá-los por tipo. Foi proposto: I) colocar os plásticos picados num tanque com água; II) deixar em repouso por 10 minutos; III) retirar os pedaços que flutuaram e colocá-los noutro tanque com solução de álcool; IV) colocar os pedaços que afundaram noutro tanque com solução de sal e agitar.\n\nA pergunta: que propriedade da matéria permite esse procedimento?",
+        "Um material flutua num líquido mais denso que ele e afunda num líquido menos denso. A água separa os plásticos em dois grupos; a solução de álcool (menos densa que a água) e a de sal (mais densa) separam cada grupo de novo. Todo o procedimento se baseia na **densidade**. Resposta **C**.",
+        {"A": "A massa de um pedaço não decide se ele afunda: um pedaço grande e um pequeno do mesmo plástico se comportam igual.",
+         "B": "O volume também não decide sozinho; o que importa é a relação massa/volume (a densidade).",
+         "D": "A porosidade não é a base do procedimento; os plásticos são separados por afundar ou boiar.",
+         "E": "Maleabilidade (deixar-se moldar) não interfere em boiar ou afundar."},
+        "Por que um pedaço de plástico boia e outro afunda na água? E por que trocar a água por álcool ou água com sal muda o resultado?",
+        recs(84),
+        [cl(QUI, MAT, "Propriedades de materiais", "Separação de plásticos por densidade"),
+         cl(QUI, REL, "Contaminação e proteção do ambiente", "Reciclagem de plásticos")],
+        prof(84,
+             "reconhecer a densidade como base da separação de plásticos por flotação.",
+             "flutuar e afundar são pistas diretas de densidade.",
+             "A e B atraem quem pensa que objetos \"pesados\" afundam; o aluno precisa relacionar massa e volume."),
+        "Leve pedaços de plásticos diferentes (tampa de garrafa, garrafa PET, copo descartável) e teste em água, álcool e água com sal.",
+        "As cooperativas de catadores separam plásticos por tipo, e o símbolo de reciclagem com um número (1 a 7) nas embalagens indica o tipo de plástico.",
+        recsp(84),
+        fontes(84)),
+    "85": mc(
+        "Um produtor rural bombeia água para um reservatório 20 m acima da barragem, usando um motor alimentado por um painel fotovoltaico. O pico de potência é 80 W ao meio-dia, mas entre 11h30 e 12h30 a potência média é de 50 W. Use g = 10 m/s² e eficiência de 100%.\n\nA pergunta: quantos litros de água são bombeados nesse intervalo?",
+        "1) Energia fornecida: E = P × t = 50 W × 3 600 s (uma hora) = 180 000 J. 2) Essa energia vira energia potencial da água: E = m·g·h, então m = 180 000 ÷ (10 × 20) = 900 kg. 3) Como 1 kg de água ocupa 1 L, são **900 litros**. Resposta **D**.",
+        {"A": "150 L sai de dois erros juntos: usar o tempo em minutos (60) em vez de segundos e esquecer o g: 50 × 60 ÷ 20 = 150.",
+         "B": "250 L não sai de nenhum erro simples conferido aqui; corresponderia a 50 000 J, energia que o painel de 50 W fornece em cerca de 17 minutos, não em uma hora.",
+         "C": "450 L sai de usar meia hora (1 800 s) em vez de uma hora: o intervalo vai de 11h30 a 12h30.",
+         "E": "1 440 L sai de usar a potência de pico (80 W) em vez da média (50 W): 80 × 3 600 ÷ 200 = 1 440."},
+        "Quanto tempo vai de 11h30 a 12h30, em segundos? Energia = potência × tempo; essa energia sobe a água: m·g·h.",
+        recs(85),
+        [cl(FIS, EN, "Trabalho da força gravitacional e energia potencial gravitacional", "Energia solar para bombear água a um reservatório"),
+         cl(FIS, EN, "Conceituação de trabalho, energia e potência", "Energia = potência × tempo")],
+        prof(85,
+             "relacionar potência, tempo e energia potencial gravitacional para calcular a massa de água elevada.",
+             "a eficiência de 100% simplifica a conta.",
+             "o enunciado traz um dado que distrai (pico de 80 W), que leva a E; errar a duração do intervalo leva a C."),
+        "Peça que a turma calcule quanta água o mesmo painel bombearia a 10 m e a 40 m de altura, e discuta a relação inversa entre altura e volume.",
+        "Sistemas de bombeamento com energia solar são usados na agricultura familiar e no semiárido para irrigação e abastecimento sem depender da rede elétrica.",
+        recsp(85),
+        fontes(85)),
+    "86": mc(
+        "Fotos sob luz polarizada ajudam dermatologistas no diagnóstico. Uma forma de obter luz polarizada é pela reflexão na condição de Brewster: o feixe refletido forma 90° com o feixe refratado; o ângulo de incidência θp e o de refração θr obedecem à Lei de Snell. Dados: sen 30° = cos 60° = 1/2; sen 60° = cos 30° = √3/2. Um feixe vem de um meio de índice 1 e é refratado na lâmina com θr = 30°.\n\nA pergunta: qual deve ser o índice de refração da lâmina para que o feixe refletido seja polarizado?",
+        "1) Como o refletido e o refratado formam 90°, θp + θr = 90°, então θp = 60°. 2) Snell: n₁·sen θp = n₂·sen θr → 1 × sen 60° = n × sen 30° → √3/2 = n × 1/2 → **n = √3**. Resposta **A**.",
+        {"B": "√3/3 sai de inverter a razão: sen 30° ÷ sen 60° = (1/2) ÷ (√3/2) = 1/√3 = √3/3. Um índice menor que 1 seria impossível para uma lâmina.",
+         "C": "2 sai de usar o ângulo de incidência de 90° (sen 90° = 1) em vez de 60°: 1 ÷ (1/2) = 2.",
+         "D": "1/2 é só o seno de 30°; além disso, índice de refração de material não pode ser menor que 1.",
+         "E": "√3/2 é só o seno de 60°; também daria índice menor que 1, o que é impossível."},
+        "Se o refletido e o refratado formam 90°, quanto vale θp? Depois aplique a Lei de Snell com os senos dados.",
+        recs(86),
+        [cl(FIS, OND, "Reflexão e refração", "Ângulo de Brewster e Lei de Snell"),
+         cl(FIS, OND, "Fenômenos ondulatórios", "Polarização da luz por reflexão")],
+        prof(86,
+             "combinar a condição de Brewster com a Lei de Snell para calcular um índice de refração.",
+             "os senos estão no enunciado e a conta é curta.",
+             "o passo decisivo é perceber que θp = 60° (complemento de 30°); quem inverte a razão de Snell cai em B; D e E são índices impossíveis (menores que 1)."),
+        "Mostre com dois filtros polarizadores (ou lentes de óculos escuros polarizados) a mudança de brilho de um reflexo numa mesa ao girar o filtro.",
+        "Óculos de sol polarizados reduzem o reflexo da luz na água e no asfalto, usando o mesmo fenômeno da questão.",
+        recsp(86),
+        fontes(86)),
+    "87": mc(
+        "Na natureza, a matéria é transformada pelos ciclos biogeoquímicos: além do ciclo da água, há os do carbono, do enxofre, do fósforo, do nitrogênio e do oxigênio.\n\nA pergunta: qual elemento está presente em todos esses ciclos?",
+        "O **oxigênio** aparece em todos: na água (H₂O), no CO₂ do ciclo do carbono, nos sulfatos (SO₄²⁻) e no SO₂ do ciclo do enxofre, nos fosfatos (PO₄³⁻) do ciclo do fósforo, nos nitratos (NO₃⁻) do ciclo do nitrogênio e, claro, no próprio ciclo do oxigênio. Resposta **D**.",
+        {"A": "O fósforo não participa do ciclo da água nem do ciclo do carbono na forma de CO₂.",
+         "B": "O enxofre não aparece no ciclo da água nem no do fósforo.",
+         "C": "O carbono é central nos seres vivos, mas não aparece no ciclo da água nem nos fosfatos do ciclo do fósforo.",
+         "E": "O nitrogênio não participa do ciclo da água nem do ciclo do fósforo."},
+        "Escreva a fórmula de uma substância importante de cada ciclo (água, CO₂, sulfato, fosfato, nitrato). Que elemento se repete em todas?",
+        recs(87),
+        [cl(BIO, ECO, "Ciclos biogeoquímicos", "Oxigênio presente em todos os ciclos biogeoquímicos"),
+         cl(QUI, MAT, "Substâncias químicas: classificação e características gerais", "Compostos oxigenados: água, CO₂, sulfatos, fosfatos e nitratos")],
+        prof(87,
+             "identificar o elemento comum aos ciclos biogeoquímicos pelas substâncias envolvidas.",
+             "basta lembrar as fórmulas das principais substâncias de cada ciclo.",
+             "C atrai porque o carbono é o elemento \"da vida\"; o aluno precisa conferir o ciclo da água e o do fósforo."),
+        "Divida a turma em grupos, um por ciclo, para desenhar o ciclo e circular o oxigênio em cada substância. Depois junte os desenhos.",
+        "O monitoramento do CO₂ atmosférico, que segue em alta, mostra como as atividades humanas alteram o ciclo do carbono.",
+        recsp(87),
+        fontes(87)),
+    "88": mc(
+        "Texto: bioindicador é uma espécie que reflete o estado de um ambiente ou o impacto sobre ele. Sua posição na cadeia trófica é muito importante: quanto mais baixo o nível trófico, maior a utilidade, pois se supõe que toda a cadeia é contaminada a partir dele.\n\nA pergunta: qual grupo de organismos é o mais adequado, pela posição na cadeia trófica?",
+        "O texto diz que o melhor bioindicador está no nível trófico **mais baixo**, a base da cadeia. Entre as alternativas, só as **algas** são produtoras (fazem fotossíntese) e ocupam o primeiro nível trófico. Resposta **A**.",
+        {"B": "Peixes são consumidores, em níveis tróficos mais altos.",
+         "C": "Baleias estão em níveis altos da cadeia alimentar marinha.",
+         "D": "Camarões são consumidores (comem algas, detritos ou pequenos animais), acima dos produtores.",
+         "E": "Anêmonas são animais predadores, consumidores."},
+        "Qual é o primeiro nível trófico de uma cadeia alimentar? Quem, entre as alternativas, faz fotossíntese?",
+        recs(88),
+        [cl(BIO, ECO, "A comunidade biológica: teia alimentar, sucessão e comunidade clímax", "Bioindicadores e nível trófico"),
+         cl(BIO, ECO, "Problemas ambientais: mudanças climáticas, efeito estufa; desmatamento; erosão; poluição da água, do solo e do ar", "Contaminação ao longo da cadeia alimentar")],
+        prof(88,
+             "relacionar a utilidade de um bioindicador à posição na base da cadeia trófica.",
+             "o texto dá o critério (nível trófico mais baixo).",
+             "B e C atraem quem lembra que a contaminação se acumula nos topos da cadeia (bioacumulação); mas o critério pedido é outro."),
+        "Monte uma cadeia marinha com as cinco alternativas e discuta onde a contaminação começa e onde se acumula mais.",
+        "Florações de algas (marés vermelhas) e a presença de algas e liquens sensíveis são usadas por órgãos ambientais para monitorar a qualidade da água e do ar.",
+        recsp(88),
+        fontes(88)),
+    "89": mc(
+        "Em uma aula, estudantes montaram um sistema ressonante com pêndulos simples. Quadro (massa; comprimento do barbante): A (M; L); 1 (M; L); 2 (M/2; 2L); 3 (2M; L/2); 4 (M/2; L/2); 5 (2M; L). No início, só o pêndulo A foi posto para oscilar.\n\nA pergunta: além de A, quais pêndulos passaram a oscilar?",
+        "Um pêndulo entra em **ressonância** quando recebe energia na sua própria frequência natural. O período de um pêndulo simples é T = 2π√(L/g): depende só do **comprimento**, não da massa. Os pêndulos com o mesmo comprimento L de A têm a mesma frequência: **1 e 5**. Resposta **D**.",
+        {"A": "Nem todos entram em ressonância: os de comprimento 2L e L/2 têm frequências diferentes da de A.",
+         "B": "1, 2 e 3 são os que têm o mesmo produto massa × comprimento de A (M·L); isso sai de supor que o período depende da massa e do comprimento juntos, o que não é verdade.",
+         "C": "1 e 4 são os que têm a mesma razão massa ÷ comprimento de A (M/L); também supõe, erradamente, que a massa influi no período.",
+         "E": "3 e 4 são os de barbante mais curto (L/2); eles oscilam mais rápido que A, não na mesma frequência."},
+        "Do que depende o período de um pêndulo simples: da massa, do comprimento ou dos dois? Procure no quadro quem tem o mesmo comprimento de A.",
+        recs(89),
+        [cl(FIS, OND, "Período, frequência, ciclo", "Pêndulo simples e ressonância"),
+         cl(FIS, OND, "Fenômenos ondulatórios", "Frequência natural e ressonância")],
+        prof(89,
+             "reconhecer que a frequência natural do pêndulo simples depende só do comprimento e aplicar a ideia de ressonância.",
+             "o quadro é curto e a fórmula do período é conhecida.",
+             "a massa no quadro é o grande distrator: quem acha que ela influi no período combina massa e comprimento e cai em B ou C."),
+        "Monte o pêndulo de Barton: vários pêndulos de comprimentos diferentes pendurados num barbante comum, e um pêndulo \"motor\". Mostre que só o de mesmo comprimento oscila forte.",
+        "A ressonância explica por que pontes e passarelas podem balançar perigosamente com o passo sincronizado de pessoas ou com o vento, como no caso da Millennium Bridge, em Londres, que precisou de reforço logo após a inauguração em 2000.",
+        recsp(89),
+        fontes(89)),
+    "90": mc(
+        "Esquema em ciclo: uma seta (1) vai de C₆H₁₂O₆ (glicose) para CO₂; outra seta (2) vai de CO₂ para C₆H₁₂O₆.\n\nA pergunta: o processo indicado pelo número 2 é realizado por quem?",
+        "A seta 2 transforma CO₂ em glicose: é a **fotossíntese**, em que a energia da luz é usada para montar glicose a partir de gás carbônico e água. Quem faz fotossíntese são os **organismos produtores** (plantas, algas e algumas bactérias). A seta 1 é a respiração (ou a fermentação), que devolve o CO₂. Resposta **D**.",
+        {"A": "Herbívoros comem plantas e respiram, liberando CO₂ (seta 1); não transformam CO₂ em glicose.",
+         "B": "Fungos fermentadores quebram a glicose e liberam CO₂: participam da seta 1.",
+         "C": "Bactérias heterótrofas se alimentam de matéria orgânica e liberam CO₂ (seta 1).",
+         "E": "Decompositores quebram a matéria orgânica e liberam CO₂ (seta 1)."},
+        "A seta 2 parte do CO₂ e chega à glicose. Que processo faz isso? Quem é capaz de realizá-lo?",
+        recs(90),
+        [cl(BIO, MCT, "Metabolismo energético: fotossíntese e respiração", "Fotossíntese e respiração no ciclo do carbono"),
+         cl(BIO, ECO, "Ciclos biogeoquímicos", "Ciclo do carbono: produtores e consumidores")],
+        prof(90,
+             "identificar a fotossíntese no esquema do ciclo do carbono e associá-la aos produtores.",
+             "o esquema é simples e as fórmulas são conhecidas.",
+             "o aluno precisa ler o sentido da seta; todas as alternativas erradas descrevem organismos que fazem o caminho inverso (seta 1)."),
+        "Peça que a turma escreva as equações da fotossíntese e da respiração lado a lado e marque o que é reagente e o que é produto em cada uma.",
+        "A recuperação de florestas e o plantio de árvores são discutidos como formas de retirar CO₂ da atmosfera pela fotossíntese.",
+        recsp(90),
+        fontes(90)),
+}
+
+salvar(PROVA, F)

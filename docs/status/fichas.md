@@ -117,3 +117,17 @@
     distratores) e conferidas as figuras de Q50, 65, 81, 82, 84. Corrigido 1 texto: Q81 alternativa A (usava o par
     Cu⁺/Cu para uma reação que oxida Cu⁺ a Cu²⁺; conclusão mantida). Varredura sem recados internos.
   - Falta: revisar a 2ª aplicação D1 (CD9) quando o 2º subagente terminar.
+
+- 19/12/2026: **2015 2ª aplicação D1 (CD9): 90 fichas prontas** (1 subagente, autorizado pela Roberta;
+  `r2015rea_D1_comum.py` e lotes `r2015rea_D1_lote01` a `lote09`). `comentarios.py`: 0 erro.
+  - Sem habilidade do INEP nas 90 (ver.py: "INEP None"): sem regra 10 nem "Dados do INEP". Sem nível de dificuldade.
+  - Links: Descomplica nas 90 (".../2015-segunda-aplicacao/primeiro-dia/"); Assaad em quase todas (chama de
+    "ENEM PPL 2015, caderno branco (09)"); Agatha em várias. Sem letra visível: Q7, 9, 10, 11, 18, 20, 21, 23, 27, 35, 37, 40.
+  - Divergências registradas no extra= (ficha segue o gabarito): Q31 (Assaad marca B e conclui C), Q55 (uma
+    resolução chega a 50 W supondo corrente nominal; o certo é 25 W).
+  - Minha revisão: refeitas em Python as contas das Q46, 49, 50, 51, 55, 63, 67, 74, 77, 80, 82, 85, 86, 89 e
+    conferidas as figuras de Q46, 49, 50, 74, 80, 89. Corrigido 1 texto: Q77 alternativa D (citava um segundo
+    caminho, "não converter kPa", que dá 0,0018 m e não 18 m). Varredura sem recados internos.
+  - Para revisar (escolha do subagente): Q24 classificada como Geografia/"Vida urbana" com Era Vargas em segundo.
+  - **2015 completo nas fichas** (D1 e D2, regular e 2ª aplicação), todas `revisado: false`. Próxima frente:
+    os 13 comentários de redação (2007-2014), conforme a Roberta decidir.
