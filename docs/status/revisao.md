@@ -241,3 +241,10 @@
     script dela, `redacao_2007_2014.py`, para a correção não ser desfeita); 2008 e "criança" mantidas.
   - Minhas 5 correções de 18/12 (2015-2026) continuam no JSON (conferido).
   - Próximo: comentários de 2003-2006 quando escritos; 1998-2008 (questões) quando importados.
+- 19/12/2026: **Comentários de redação 2002-2006 revisados (5).** Sem erro de fato; nada editado; nada publicado.
+  Leitura contra a proposta; números e citações dos textos motivadores conferidos nos arquivos das propostas
+  (2003: R$ 102 bi = 5× MEC; 2005: 5,438 milhões, Nordeste 42,2%; 2006: Scliar "entrei na universidade";
+  2004: art. 5º IX e X). Leis citadas conferidas pelo conhecimento geral. Links não testados.
+  - 2 ajustes pedidos no status de fichas (script dela): 2003 "a expressão ‘regras desse jogo’ vem do texto 3"
+    (o texto 3 só fala em "jogo"); 2005 palavra-chave "direitos" (interpretativa).
+  - Próximo: comentário de 2001 (e 1998-2000) quando escritos.

@@ -172,3 +172,10 @@
   2009 "responsabilidade"; 2010 reaplicação "solidariedade", "vítimas", "catástrofes"; 2011 reaplicação "inclusão";
   2013 reaplicação "inclusão", "trabalho"; 2014 reaplicação "juventude". Manter 2008 (tema é resumo nosso; termos vêm
   da proposta) e 2014 regular "criança" (= "infantil"). Conferir com `python3 scripts/fichas_enem/auditar_redacao.py`.
+
+- 19/12/2026 · **pedido da revisão (comentários de redação 2002-2006):** revisados; sem erro de fato. Dois ajustes,
+  no seu script de geração (não editei o JSON):
+  - 2003 `entender_o_tema`: "A expressão “regras desse jogo” vem do texto 3" é impreciso: o texto 3 (Jurandir
+    Freire Costa) fala em "jogo da violência" e "parar um jogo"; "regras" só aparece no tema. Sugestão: "A imagem
+    do “jogo” vem do texto 3 (Jurandir Freire Costa): ...".
+  - 2005 `palavras_chave`: tirar "direitos" (interpretativo, como os 7 de 2007-2014 acima). Manter "criança".
