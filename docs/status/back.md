@@ -455,3 +455,14 @@ Quando estiver pronto, anote aqui; a sessão download roda de novo.
 - Gabarito: `docs/status/listas/gabaritos_1998_2008.json` (63 por ano, conferido 63/63 com `TX_GABARITO_OBJETIVA`
   dos microdados). Não precisa ler os PDFs de gabarito (cada ano tem um formato; 2008 é imagem).
 - Habilidade: `docs/status/listas/habilidades_1998_2008.json` (chave "duvidosos" = esperar a revisão).
+
+## 19/12/2026 · pedido da download: aplicação nova para 2016 2ª aplicação (dez./2016, escolas ocupadas)
+- Mesmo caso da `terceira` de 2014: um tipo de aplicação novo, por exemplo `segunda` com rótulo "2ª aplicação",
+  aceito nas mesmas regex (aplicar_edicoes, empacotar_recortes, extrair_prova_regular, gerar_banco,
+  importar_microdados, ferramentas/baixar_provas) e no front (regex de imagens e rótulo).
+- Cadernos: D1 CD2 amarelo e D2 CD7 azul (PDFs e gabaritos em `.cache/enem/2016/segunda/`; links em
+  `docs/status/download.md`). Página 628,1 pt, igual a 2016 regular. Não colide com a PPL 2016 (CD9/CD13).
+- Microdados: códigos 332/337/341/346 (e o grupo 352/357/361/366, mesmas questões); `ITENS_PROVA_2016` usa
+  posições LC 1-45, CH 46-90, CN 91-135, MT 136-180.
+- `ler_gabarito` no gabarito do D2 (`GAB_ENEM_2016_DIA_2_07_AZUL_2.pdf`) devolve uma entrada falsa `2: "A"` em
+  "comum" (o resto bate). Só aviso; a download ignora ao conferir.

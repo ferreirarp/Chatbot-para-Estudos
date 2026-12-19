@@ -134,3 +134,11 @@
   - 2000: relatório de 2000, seção 4.3, linha "Habilidade: N" por questão; 63/63. Erro no próprio relatório: H18 em Q17, Q29, Q31, Q33 e H19 só em Q4, Q24. Duvidoso, anotado para a revisão.
   - Conferido que as seções de 1999 e 2000 seguem a numeração da prova amarela (Q2/Q30/Q63 achadas com o mesmo número na prova).
   - A área download não tem mais pendências de 1998-2008: provas, propostas de redação, gabaritos e habilidades localizados. Próximo passo é da back (extrator para 63 questões, página A4 e matriz antiga).
+- 19/12/2026: **2016 2ª aplicação (dez./2016, escolas ocupadas): PDFs baixados e gabaritos conferidos; extração PARADA esperando a back.**
+  - Na página do Inep de 2016: arquivos `P2_<nº>_<COR>_..._2016_REG.pdf` (8 cadernos), gabaritos `GAB_ENEM_2016_DIA_<d>_<nº>_<COR>_2.pdf`.
+  - Escolhidos (com gabarito próprio): D1 **CD2 amarelo** `educacao_basica/enem/provas/2016/P2_02_AMARELO_CH_CN_2016_REG.pdf` + `educacao_basica/enem/gabaritos/2016/GAB_ENEM_2016_DIA_1_02_AMARELO_2.pdf`; D2 **CD7 azul** `educacao_basica/enem/provas/2016/P2_07_AZUL_LC_MT_2016_REG.pdf` + `educacao_basica/enem/gabaritos/2016/GAB_ENEM_2016_DIA_2_07_AZUL_2.pdf`. O CD1 azul não serve: na página, o link do gabarito dele aponta para o gabarito rosa do 2º dia (erro do site).
+  - Baixados em `.cache/enem/2016/segunda/` (fora do git). 32 páginas cada, 628,1 x 826,5 pt (mesmo perfil de 2016 regular).
+  - Gabarito: `ler_gabarito` lê 90 (D1) e 85 + 5 línguas (D2). No D2 aparece uma entrada falsa "2: A" (ignorar). D1 Q52 anulada.
+  - Microdados 2016 (`ITENS_PROVA_2016`, posições LC 1-45, CH 46-90, CN 91-135, MT 136-180): os gabaritos batem 100% com os códigos 337/357 (CH amarela), 332/352 (CN amarela; Q52 = "X" anulada), 341/361 (LC azul) e 346/366 (MT azul). Os grupos 331-349 e 351-370 têm as mesmas questões. A PPL 2016 importada não tem código nos microdados.
+  - **Bloqueio:** o sistema só aceita as aplicações regular, reaplicacao, belem e terceira. Reusar "reaplicacao" (rótulo PPL) ou "terceira" (rótulo 3ª aplicação) seria errado. Pedido em `docs/status/back.md`.
+  - Depois da back: entradas em `URLS_ATE_2019` (scripts/comum.py) com a aplicação nova, extrair, estruturar, importar microdados, checar.py.

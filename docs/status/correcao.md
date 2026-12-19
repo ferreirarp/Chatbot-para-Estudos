@@ -240,3 +240,11 @@ tela de redação avisar que o tema de 2008 é resumo nosso.
   comparados por script com o PDF: nenhuma palavra diferente. Numeração 1-3 é nossa.
 - A prova não tem "Observações": as duas frases finais (tinta azul ou preta; rascunho) ficaram em `instrucoes`.
 - 19/12/2026: **proposta de redação de 2000 (regular) revisada e LIBERADA para comentar.** `comparar_redacao.py 2000 2000`: nenhuma diferença; conferida à vista contra `2000_regular_p1.png`: tema, 4 textos e fontes, proposta e 4 observações batem; a fala da charge de Angeli confere e a descrição corresponde à imagem (cartazes "MÃE"/"Mães", crianças na calçada). **Nenhuma correção.** Nada publicado.
+
+## Pedido da redação (19/12/2026): revisar a proposta de redação de 1998 (regular) — a última
+- `data/redacao/propostas/1998_regular.json` contra `data/redacao/img/1998_regular_p1.png` (pág. 1 do PDF, metade de
+  cima; a de baixo são as questões 1 e 2). Tema "Viver e Aprender" (gravado como "Viver e aprender").
+- O texto do PDF está em fonte embaralhada (letras deslocadas 29 posições; acentos perdidos): transcrito da imagem
+  e comparado por script com o texto decodificado (só diferem os acentos). Um só texto: letra de "O Que É O Que É",
+  de Gonzaguinha, com versos separados por " / " (como 2007). Sem recorte (não há imagem a mostrar).
+- "Dê um título à sua redação..." ficou em `instrucoes`. Cabeçalho da página: "ENEM/98" (ano conferido).
