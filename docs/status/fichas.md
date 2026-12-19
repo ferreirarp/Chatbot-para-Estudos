@@ -151,13 +151,13 @@
   `python3 scripts/comentarios.py` e commit.  Nada em andamento; tudo no GitHub.
 
 - 19/12/2026: **Comentários de redação 2002-2006 escritos (5, todos regulares)** em `data/redacao/comentarios/<id>.json`,
-  todos `revisado: false`. Script: `scripts/fichas_enem/redacao_2002_2006.py` (rodar e depois `python3 scripts/redacao/empacotar.py`).
+  todos `revisado: false`. Script: `scripts/fichas_enem/redacao_2001_2006.py` (era `redacao_2002_2006.py`) (rodar e depois `python3 scripts/redacao/empacotar.py`).
   `redacao.js`: 42 comentários (eram 37); propostas inalteradas. `comentarios.py`: 0 erro.
   - Repertórios só com URL vista em busca: Constituição (TSE), Ficha Limpa, Estatuto do Desarmamento (compilado), Marco Civil,
     ECA, Política Nacional do Livro (Lei 10.753) e Política Nacional de Leitura e Escrita (Lei 13.696), todos no Planalto.
   - Cada comentário avisa ao professor que os critérios de correção mudaram desde a prova; os repertórios posteriores à prova
     estão sinalizados no "Para o professor".
-  - Sobra: 1999, 2000 e 2001 têm proposta sem comentário. 2001 já foi liberada (entrada abaixo) e é a próxima a comentar; 1999 e 2000 dependem da correção. `data/redacao/pacotes/` aparece
+  - Sobra: 1999, 2000 e 2001 têm proposta sem comentário. 2001 feita depois (entrada abaixo). `data/redacao/pacotes/` aparece
     como não rastreado no git (a doc diz "fora do git"; falta no .gitignore; já registrado em `problemas-front-back.md`, Back, 18/12). Não commitado. Nada publicado.
 - 19/12/2026 (correção): proposta de redação de **2001 (regular) revisada e liberada para comentar** (ver `docs/status/correcao.md`). Falas da tirinha conferidas. Lembrete: 2006 também já está liberada (desde 18/12).
 - 19/12/2026 (correção): proposta de redação de **2000 (regular) revisada e liberada para comentar** (ver `docs/status/correcao.md`). Nenhuma mudança.
@@ -173,3 +173,7 @@
   2009 "responsabilidade"; 2010 reaplicação "solidariedade", "vítimas", "catástrofes"; 2011 reaplicação "inclusão";
   2013 reaplicação "inclusão", "trabalho"; 2014 reaplicação "juventude". Manter 2008 (tema é resumo nosso; termos vêm
   da proposta) e 2014 regular "criança" (= "infantil"). Conferir com `python3 scripts/fichas_enem/auditar_redacao.py`.
+- 19/12/2026: **Comentário de redação 2001 (regular) escrito**, `revisado: false`, no mesmo script (renomeado para
+  `scripts/fichas_enem/redacao_2001_2006.py`). Repertórios: Constituição (TSE) e Lei 6.938/1981, Política Nacional do Meio
+  Ambiente (Planalto, URL vista em busca). `redacao.js`: 43 comentários. `comentarios.py`: 0 erro. Nada publicado.
+  - Faltam comentários de 1999, 2000 e de outras propostas antigas que a correção ainda for liberando.

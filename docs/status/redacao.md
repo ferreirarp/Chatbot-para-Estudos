@@ -102,10 +102,9 @@ formato em `docs/redacao.md`. A sessão front pode implementar (o status do fron
   PDF ilegível, transcrever da imagem); textos sem número na prova recebem 1, 2, 3.
 
 ### Decisões pendentes e sugestões que só estavam no chat (18/12/2026, antes do /clear)
-- **Precisa do sim da Roberta (links de 1999, 2001-2007):** o padrão `.../provas/<ano>/<ano>_amarela.pdf` só apareceu
-  em busca para 1998, 2000 e 2008. Para os outros anos o link foi testado no servidor do INEP e aceito porque o PDF
-  baixou e a capa é do ano certo — exceção à regra "nunca montar URL à mão". Se ela não aceitar, trocar `fonte_pdf`
-  desses anos por um link visto em busca (ou deixar sem link). **1998:** ano conferido na página ("ENEM/98").
+- **Links de 1999, 2001-2007: ACEITOS pela Roberta em 19/12/2026.** O padrão `.../provas/<ano>/<ano>_amarela.pdf`
+  só apareceu em busca para 1998, 2000 e 2008; nos outros anos o link foi testado no INEP (PDF baixou, capa do ano
+  certo). Exceção à regra "nunca montar URL à mão" aprovada só para esses links. **1998:** ano conferido ("ENEM/98").
 - **2008 sem tema escrito na prova:** o campo `tema` ("Ações para preservar a floresta amazônica: possibilidades e
   limitações") é resumo nosso do pedido. Avisado no pedido à correção.
 - **Temas em maiúsculas (2010-2012) e com Iniciais Maiúsculas (2010):** gravados em letra normal no campo `tema`; o

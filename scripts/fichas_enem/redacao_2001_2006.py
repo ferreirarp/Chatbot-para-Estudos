@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Comentários das propostas de redação do ENEM 2002 a 2006 (5 propostas, todas regulares), no formato de
+"""Comentários das propostas de redação do ENEM 2001 a 2006 (6 propostas, todas regulares), no formato de
 docs/redacao.md, seção 5.
 
 Grava data/redacao/comentarios/<id>.json com revisado: false. Depois rode:
@@ -25,6 +25,8 @@ ECA = ("BRASIL. Lei nº 8.069, de 13 de julho de 1990 (Estatuto da Criança e do
        "https://www.planalto.gov.br/ccivil_03/leis/l8069.htm")
 LIVRO = ("BRASIL. Lei nº 10.753, de 30 de outubro de 2003 (Política Nacional do Livro). Presidência da República.",
          "https://www.planalto.gov.br/ccivil_03/leis/2003/l10.753.htm")
+PNMA = ("BRASIL. Lei nº 6.938, de 31 de agosto de 1981 (Política Nacional do Meio Ambiente). Presidência da República.",
+        "https://www.planalto.gov.br/ccivil_03/leis/l6938.htm")
 LEITURA = ("BRASIL. Lei nº 13.696, de 12 de julho de 2018 (Política Nacional de Leitura e Escrita). Presidência da República.",
            "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13696.htm")
 
@@ -45,6 +47,20 @@ def com(id_, tema, palavras, tang, reps, interv, prof):
 
 
 C = [
+    com("2001_regular",
+        "O tema pede que você discuta **como conciliar** dois interesses que entram em **conflito**: o **desenvolvimento** (econômico e social) e a **preservação ambiental**. A pergunta “como conciliar” já diz que a resposta não é escolher um lado: é mostrar caminhos para que os dois convivam. A tirinha (texto 1) mostra o sabiá da “Canção do exílio” chegando ao toco da palmeira cortada; o texto 2 traz números do desmatamento no mundo e na Amazônia; o texto 3 mostra que os países ricos consomem a maior parte dos recursos e lembra a frase atribuída a Gandhi sobre quantos planetas seriam precisos para todos viverem assim; o texto 4 (carta atribuída ao chefe Seattle) diz que o ser humano é um fio da teia da vida; o texto 5 critica um presidente que aceita poluir mais para evitar recessão.",
+        ["desenvolvimento", "preservação ambiental", "conciliar", "interesses em conflito"],
+        ["Escrever só sobre a importância da natureza, sem falar do desenvolvimento.",
+         "Defender que o desenvolvimento deve parar para salvar o meio ambiente (ou o contrário); o tema pede conciliação, não a vitória de um lado.",
+         "Falar só da Amazônia ou só de poluição, sem ligar ao conflito entre os dois interesses.",
+         "Fazer um texto de denúncia com muitos números e nenhuma proposta de como conciliar."],
+        [rep("A Constituição de 1988 garante a todos o direito ao meio ambiente ecologicamente equilibrado e impõe ao Poder Público e à coletividade o dever de defendê-lo e preservá-lo para as presentes e futuras gerações (art. 225). Também põe a defesa do meio ambiente entre os princípios da ordem econômica (art. 170, VI).", CF),
+         rep("A Política Nacional do Meio Ambiente (Lei 6.938/1981) tem como objetivo a compatibilização do desenvolvimento econômico-social com a preservação da qualidade do meio ambiente e do equilíbrio ecológico (art. 4º, I). A conciliação pedida pelo tema já está escrita na lei há décadas.", PNMA)],
+        "O governo federal, junto aos estados (agente), deve condicionar o crédito público e os incentivos fiscais a atividades econômicas que cumpram as normas ambientais (ação), exigindo licenciamento em dia, recuperação de áreas degradadas e uso de tecnologias menos poluentes, e oferecendo juros menores a quem produz sem desmatar (meio), a fim de tornar a preservação lucrativa e o desenvolvimento compatível com o equilíbrio ecológico (finalidade). Os resultados devem ser acompanhados por monitoramento por satélite e divulgados em relatórios públicos anuais (detalhamento).",
+        ["Insista no verbo “conciliar”: redações que só condenam o desenvolvimento ou só defendem o crescimento fogem do tema.",
+         "A tirinha dialoga com a “Canção do exílio” (Gonçalves Dias): bom momento para trabalhar intertextualidade e a ironia do “Essa ERA a palmeira”.",
+         "O texto 3 abre a discussão sobre desigualdade no consumo entre países ricos e pobres; o texto 5, sobre o conflito entre economia e poluição. Ambos ajudam a fugir da visão de que o problema é só do Brasil.",
+         CRITERIOS]),
     com("2002_regular",
         "O tema faz uma pergunta: **como** usar o **direito de votar** para promover as **transformações sociais** de que o Brasil precisa. Ele parte de uma ideia já aceita, a de que o voto é uma **conquista** (a foto do comício das Diretas Já, de 1984, e o texto 2 lembram que a sociedade lutou por ele), e pede que você vá além: o que fazer para que o voto produza mudanças reais. Os textos 3 e 4 (Marilena Chauí e Norberto Bobbio) mostram a política como forma de resolver conflitos sem violência e o voto como controle contra o abuso do poder; o texto 5 chama o jovem a votar com exigência e a cobrar os eleitos **depois** das eleições.",
         ["direito de votar", "conquista", "transformações sociais", "como"],
