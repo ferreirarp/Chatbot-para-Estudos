@@ -300,10 +300,17 @@ def _linhas(pg, r):
     for g in grupos:
         cs = sorted(g["chars"], key=lambda c: c["x0"])
         texto = "".join(c["text"] for c in cs)
-        if re.fullmatch(r"\s*QUESTÃO\s*\d+\s*", texto, re.I) or re.fullmatch(r"\s*Textoparaas?Questões?de\d+a\d+\.?\s*", texto):
-            continue
+        if re.fullmatch(r"\s*QUESTÃO\s*\d+\.?\s*", texto, re.I) or re.fullmatch(r"\s*Textoparaas?Questões?de\d+a\d+\.?\s*", texto):
+            continue  # "QUESTÃO 96." com ponto: 2012 PPL D2
         out.append({"top": min(c["top"] for c in cs), "bottom": max(c["bottom"] for c in cs),
                     "x0": min(c["x0"] for c in cs), "x1": max(c["x1"] for c in cs), "chars": cs, "texto": texto})
+    # "Questão" e o número em linhas separadas (corpos 7 e 8 pt, bases diferentes;
+    # 2009 D1 Q14 e Q83): o par, colado lado a lado, é o cabeçalho
+    for a in [ln for ln in out if re.fullmatch(r"QUESTÃO", ln["texto"], re.I)]:
+        num = next((b for b in out if re.fullmatch(r"\d+\.?", b["texto"]) and abs(b["top"] - a["top"]) < 6
+                    and 0 <= b["x0"] - a["x1"] < 20), None)
+        if num is not None:
+            out = [ln for ln in out if ln is not a and ln is not num]
     return sorted(out, key=lambda l: l["top"])
 
 

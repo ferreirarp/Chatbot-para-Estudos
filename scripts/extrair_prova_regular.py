@@ -987,6 +987,12 @@ def texto_da_questao(pdf, q: dict) -> tuple[str, dict[str, str]]:
             linhas.append((texto.strip(), letra))
     # remove o cabeçalho "QUESTÃO N"
     linhas = [(t, l) for t, l in linhas if not re.fullmatch(r"QUESTÃO\d+", t.replace(" ", ""), re.I)]
+    # cabeçalho da própria questão colado no começo da 1ª linha de texto
+    # (2014 3ª aplicação D2: "QUESTÃO 99 Nessa introdução...")
+    # (2012 PPL D2: "QUESTÃO 96 .", com espaço antes do ponto)
+    proprio = re.compile(rf"^\s*QUESTÃO\s*0*{q['numero']}(?!\d)\s*\.?\s*", re.I)
+    linhas = [(proprio.sub("", t), l) for t, l in linhas]
+    linhas = [(t, l) for t, l in linhas if t or l]
     corpo, alternativas, atual = [], {}, None
     for l, letra in linhas:
         if letra and (atual is None and letra == "A" or atual and ord(letra) == ord(atual) + 1):

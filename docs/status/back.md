@@ -31,22 +31,37 @@ Também aberto (correção, 20/12): 2009 regular D1 págs. 16 e 25 lidas como 1 
 **Pendências da back (sugestão de ordem):**
 1. **FEITO em 20/12.** 1998-2008: montar os textos compartilhados ("Texto para as questões ...", 2005-2008), hoje só ligados por id
    (`estruturar_questoes.py` não aceita os anos antigos).
-2. 1998-2008: olhar as questões sem 5 alternativas no texto (por ano: 98 61/63, 99 54, 00 55, 01 60, 02 49,
+2. 1998-2008: olhar as questões sem 5 alternativas no texto (inclui 2007 Q31-Q33 e Q39-Q41: divisão trocada,
+   a Q31 e a Q39 saem vazias e o texto delas, com "Questão 31"/"Questão 39", fica na Q33/Q41) (por ano: 98 61/63, 99 54, 00 55, 01 60, 02 49,
    03 60, 04 52, 05 45, 06 54, 07 53, 08 56) e as 7 "alternativa E longa".
 3. **FEITO em 20/12** (aviso em `download.md`; pedido à front em `problemas-front-back.md`). Pedido da download (19/12): tipo de aplicação `segunda` ("2ª aplicação") para a 2016
    2ª aplicação (dez./2016), como a `terceira` de 2014; detalhes na entrada "pedido da download: aplicação
    nova para 2016 2ª aplicação" abaixo. O código ainda não tem `segunda`.
 4. **FEITO em 20/12 (pronto para correção).** Pedido da correção (19/12): defeitos recorrentes do extrator em 2010 (correção de 2010
    parada esperando a back); entrada "Pedido da sessão correção (19/12/2026): 2010" abaixo.
-6. (20/12) Rótulo "Questão N" no começo do texto quando "Questão" e o número caem em linhas diferentes no
-   estruturador (tamanhos 7 e 8 pt): 2007 Q33 Q41; 2009 D1 Q14 Q83; 2012 PPL D2 Q96; 2014 3ª apl. D2 Q99 Q100.
-   7 questões → script (`_linhas` em `estruturar_questoes.py`). Não feito; a Roberta decide quando.
+6. **FEITO em 20/12** (entrada "20/12/2026 (back): rótulo Questão N no texto"), menos 2007 Q33 Q41, que são
+   divisão trocada das questões 31-33 e 39-41 (vai para a pendência 2).
 5. Antigas do resumo anterior: divisória recusada (2011 D2 p. 4, 2013 PPL D2 p. 22, 2015 PPL D1 p. 28);
    páginas sem linha divisória em 2011-2015; texto como figura sob "Questão N" (2010 2ª aplic. D1 Q58, D2 Q111).
 
 **Avisos:** `aplicar.py` não conhece `texto_base` nem `*_textos_base.json`. O banco salvo não foi regerado
 (fica para o fechamento da revisão). PDFs em `.cache/enem` (fora do git): 1998-2008 em `<ano>/<ano>_amarela.pdf`.
 `auditar_habilidade.py` (revisão) ainda lê o caminho antigo da matriz (pedido em `revisao.md`).
+
+## 20/12/2026 (back): rótulo "Questão N" no texto (pendência 6)
+- Eram 3 causas, não 1: (a) estruturador, "Questão" e o número em linhas separadas (corpos 7 e 8 pt; 2009 D1 Q14
+  Q83): `_linhas` tira o par colado lado a lado; (b) "QUESTÃO 96." com ponto (2012 PPL D2 Q96): a regra aceita o
+  ponto; (c) extrator, rótulo colado no começo da linha ("QUESTÃO 99 Nessa...", 2014 3ª apl. D2 Q99 Q100):
+  `texto_da_questao` tira o rótulo da própria questão do começo da linha (também "QUESTÃO 96 .").
+- 2007 Q33 Q41 não é rótulo: divisão trocada das questões (pendência 2).
+- Teste nas 3 provas (código antigo × novo): mudam só as 5 questões. 1998-2008 (2005-2008, com os textos
+  compartilhados) idênticos. Gravadas só as 5 questões, campo a campo e só onde o repositório era igual à saída
+  antiga: 2012 PPL D2 e 2014 3ª apl. D2 diferem da extração atual em outras questões e não foram sobrescritos.
+  Q96, Q99 e Q100 têm edição manual em `edicoes.json` que substitui esses campos (continua valendo). A figura
+  `reaplicacao_D2_CD6_Q096_f1.png` (citada na edição) é a mesma pintura, agora sem a borda de cima cortada.
+- **Falta:** conferência de todas as 72 provas de 2009+ (código antigo × novo), rodando no rascunho da sessão
+  quando este commit foi feito; resultado anotado abaixo quando terminar.
+- Verificador: 656 → 651 pendências.
 
 ## 20/12/2026 (back): 2009 reextraído — pedido da correção (pág. 16 e 25; faixa "Questão N")
 - Colunas misturadas: as páginas 5, 16 e 25 do D1 não têm o corredor no lugar de sempre (coluna da esquerda até
