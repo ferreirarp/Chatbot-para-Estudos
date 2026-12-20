@@ -205,4 +205,5 @@
   - **2014 reaplicação D1 completo: 90 fichas.**
 - **2014 reaplicação, 2º dia (CD6):** comum `r2014rea_D2_comum.py` (prefixos 14r2; chaves sempre em texto, "91-ingles", "96").
   - Lote 1 (Q91-95, inglês e espanhol): 10 fichas, `r2014rea_D2_lote01_Q091_095_LE.py`. Todas com Descomplica e Assaad, sem divergência de gabarito. Verificador: 4925 fichas, 0 erro.
-  - **Retomar aqui:** lote 2 (Q96-105) com `python3 scripts/fichas_enem/ver.py 2014-reaplicacao-D2-CD6 96 105`.
+  - Lote 2 (Q96-105): 10 fichas, `r2014rea_D2_lote02_Q096_105.py`. Todas com Descomplica e Assaad (Q100 também Agatha), sem divergência de gabarito. Q105: a página do Descomplica aparece sem número na busca ("Questão da prova azul"), com este enunciado e a opção C. Verificador: 4935 fichas, 0 erro.
+  - **Retomar aqui:** lote 3 (Q106-115) com `python3 scripts/fichas_enem/ver.py 2014-reaplicacao-D2-CD6 106 115`.
