@@ -4132,5 +4132,1371 @@
    "https://plataformaassaad.com.br/?p=27869",
    "https://descomplica.com.br/gabarito-enem/questoes/2014-segunda-aplicacao/segundo-dia"
   ]
+ },
+ "156": {
+  "enunciado": "Numa cidade, os impostos sobre a conta de luz são de **30% sobre o custo do consumo**. O valor total da conta é o consumo **mais** os impostos. Seja **x** o valor total da conta e **y** o valor dos impostos.\n\nA pergunta: que expressão relaciona x e y?",
+  "correta": "Chame de c o custo do consumo.\n- Impostos: y = 0,3c.\n- Conta total: x = c + 0,3c = 1,3c, ou seja, c = x/1,3.\nSubstituindo: **y = 0,3 · x/1,3**. Resposta **A**.",
+  "distratores": {
+   "B": "y = 0,3x calcula 30% sobre o total da conta, mas o imposto incide sobre o consumo, que é menor que o total.",
+   "C": "x/1,3 é o custo do consumo (sem impostos), e não o valor dos impostos.",
+   "D": "y = 1,3x/0,3 daria um imposto maior que a própria conta.",
+   "E": "y = 0,7x seria o consumo se o imposto fosse 30% do total; e nem isso é o valor do imposto."
+  },
+  "dica": "Chame o custo do consumo de c. Escreva x e y em função de c e depois elimine c.",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 156 do 2º dia do ENEM 2014, 2ª aplicação (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2014-segunda-aplicacao/segundo-dia/em-uma-cidade-os-impostos-que-incidem-sobre-o-consumo-de-energia-eletrica-residencial-sao-de-30/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "porcentagem e juros",
+    "subtopico": "Imposto sobre o valor sem imposto (\"por fora\")"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos algébricos",
+    "topico": "equações e inequações",
+    "subtopico": "Relação algébrica entre total e imposto"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** relacionar algebricamente o total de uma conta e o imposto calculado sobre o consumo.\n\n**O que facilita:** o caminho é curto com uma variável auxiliar para o consumo.\n\n**O que dificulta:** B atrai quem aplica os 30% sobre o total, e não sobre o consumo.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.",
+   "em_sala": "Peça que a turma pegue uma conta de luz real e identifique o valor do consumo, dos impostos e do total.",
+   "atualidades": "As contas de luz no Brasil trazem impostos como ICMS, PIS e Cofins, além da bandeira tarifária, discriminados na fatura.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 156 do 2º dia do ENEM 2014, 2ª aplicação (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2014-segunda-aplicacao/segundo-dia/em-uma-cidade-os-impostos-que-incidem-sobre-o-consumo-de-energia-eletrica-residencial-sao-de-30/",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Resolução comentada da questão 156, ENEM PPL 2014 (Plataforma Assaad)",
+     "url": "https://plataformaassaad.com.br/?p=27871",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2014-segunda-aplicacao/segundo-dia/em-uma-cidade-os-impostos-que-incidem-sobre-o-consumo-de-energia-eletrica-residencial-sao-de-30/",
+   "https://plataformaassaad.com.br/?p=27871",
+   "https://descomplica.com.br/gabarito-enem/questoes/2014-segunda-aplicacao/segundo-dia"
+  ]
+ },
+ "157": {
+  "enunciado": "Um cliente orçou **10 centos de quibe e 15 de coxinha** por **R$ 680,00**. Depois comprou **20 centos de quibe e 30 de coxinha**, com **10% de desconto** no cento de quibe e **15%** no de coxinha, pagando **R$ 1 182,00**.\n\nA pergunta: quanto o cliente pagou pelo cento de coxinha?",
+  "correta": "Seja q o preço do cento de quibe e c o da coxinha (sem desconto).\n- 1ª compra: 10q + 15c = 680.\n- 2ª compra: 20 × 0,9q + 30 × 0,85c = 1 182 → 18q + 25,5c = 1 182.\nMultiplicando a 1ª por 1,8: 18q + 27c = 1 224. Subtraindo: 1,5c = 42 → **c = 28** (e q = 26).\nCom o desconto de 15%: 28 × 0,85 = **R$ 23,80**. Resposta **B**.",
+  "distratores": {
+   "A": "R$ 23,40 é o preço do cento de **quibe** com desconto (26 × 0,9).",
+   "C": "Não identificamos a conta que leva a esse valor com os dados do enunciado.",
+   "D": "Não identificamos a conta que leva a esse valor com os dados do enunciado.",
+   "E": "Não identificamos a conta que leva a esse valor com os dados do enunciado."
+  },
+  "dica": "Monte duas equações, uma para cada compra. Lembre que a pergunta é o preço pago, já com desconto.",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 157 do 2º dia do ENEM 2014, 2ª aplicação (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2014-segunda-aplicacao/segundo-dia/um-cliente-fez-um-orcamento-com-uma-cozinheira-para-comprar-10-centos-de-quibe-e-15-centos/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos algébricos/geométricos",
+    "topico": "paralelismo e perpendicularidade, sistemas de equações",
+    "subtopico": "Sistema de equações do 1º grau"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "porcentagem e juros",
+    "subtopico": "Descontos de 10% e 15%"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** montar e resolver um sistema de equações com descontos percentuais.\n\n**O que facilita:** o sistema tem números que se eliminam com uma multiplicação simples.\n\n**O que dificulta:** é preciso lembrar que a pergunta é o preço com desconto, e A atrai quem confunde quibe com coxinha.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.",
+   "em_sala": "Peça que a turma confira a solução substituindo q = 26 e c = 28 nas duas compras.",
+   "atualidades": "Descontos por quantidade, como no atacado, são comuns na compra de salgados para festas.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 157 do 2º dia do ENEM 2014, 2ª aplicação (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2014-segunda-aplicacao/segundo-dia/um-cliente-fez-um-orcamento-com-uma-cozinheira-para-comprar-10-centos-de-quibe-e-15-centos/",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Resolução comentada da questão 157, ENEM PPL 2014 (Plataforma Assaad)",
+     "url": "https://plataformaassaad.com.br/?p=27874",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2014-segunda-aplicacao/segundo-dia/um-cliente-fez-um-orcamento-com-uma-cozinheira-para-comprar-10-centos-de-quibe-e-15-centos/",
+   "https://plataformaassaad.com.br/?p=27874",
+   "https://descomplica.com.br/gabarito-enem/questoes/2014-segunda-aplicacao/segundo-dia"
+  ]
+ },
+ "158": {
+  "enunciado": "Um programa desenha uma onda sonora com a equação **y = a · sen[b(x + c)]**, com a, b e c positivos. A pessoa quer tornar o som **mais agudo**, e para isso precisa **diminuir o período** da onda.\n\nA pergunta: que parâmetro(s) precisa(m) ser alterado(s)?",
+  "correta": "Em y = a · sen[b(x + c)]:\n- **a** muda a **amplitude** (a altura da onda, ligada ao volume);\n- **c** desloca a onda para os lados (fase), sem mudar seu formato;\n- **b** muda o **período**: T = 2π/b.\nPara diminuir o período, basta **aumentar b**. Resposta **B**.",
+  "distratores": {
+   "A": "a muda só a amplitude, não o período.",
+   "C": "c só desloca a onda horizontalmente, sem mudar o período.",
+   "D": "Só b altera o período; mudar a não é necessário.",
+   "E": "Só b altera o período; mudar c não é necessário."
+  },
+  "dica": "Qual é a fórmula do período da função seno? Que parâmetro aparece nela?",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 158 do 2º dia do ENEM 2014, 2ª aplicação (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2014-segunda-aplicacao/segundo-dia/uma-pessoa-usa-um-programa-de-computador-que-descreve-o-desenho-da-onda-sonora-correspondente/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos algébricos",
+    "topico": "relações no ciclo trigonométrico e funções trigonométricas",
+    "subtopico": "Período da função seno: T = 2π/b"
+   },
+   {
+    "disciplina": "Física",
+    "conteudo": "Oscilações, ondas, óptica e radiação",
+    "topico": "Período, frequência, ciclo",
+    "subtopico": "Som agudo: frequência maior, período menor"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** identificar o parâmetro que altera o período de uma função seno.\n\n**O que facilita:** a pergunta já diz que é preciso mudar o período.\n\n**O que dificulta:** o aluno precisa conhecer o papel de cada parâmetro da função trigonométrica.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.",
+   "em_sala": "Use um aplicativo de gráficos para mostrar à turma o efeito de mudar a, b e c em y = a · sen[b(x + c)].",
+   "atualidades": "Aplicativos de afinação de instrumentos medem a frequência do som, que é o inverso do período.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 158 do 2º dia do ENEM 2014, 2ª aplicação (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2014-segunda-aplicacao/segundo-dia/uma-pessoa-usa-um-programa-de-computador-que-descreve-o-desenho-da-onda-sonora-correspondente/",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Resolução comentada da questão 158, ENEM PPL 2014 (Plataforma Assaad)",
+     "url": "https://plataformaassaad.com.br/?p=27876",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2014-segunda-aplicacao/segundo-dia/uma-pessoa-usa-um-programa-de-computador-que-descreve-o-desenho-da-onda-sonora-correspondente/",
+   "https://plataformaassaad.com.br/?p=27876",
+   "https://descomplica.com.br/gabarito-enem/questoes/2014-segunda-aplicacao/segundo-dia"
+  ]
+ },
+ "159": {
+  "enunciado": "Táxi na cidade **A**: bandeirada R$ 3,45 + R$ 2,05 por km. Na cidade **B**: bandeirada R$ 3,60 + R$ 1,90 por km. Uma pessoa percorreu **6 km** em cada cidade.\n\nA pergunta: qual valor mais se aproxima da diferença entre as **médias do custo por quilômetro** das duas corridas?",
+  "correta": "1) Corrida em A: 3,45 + 6 × 2,05 = **R$ 15,75**; média por km: 15,75 ÷ 6 = **R$ 2,625**.\n2) Corrida em B: 3,60 + 6 × 1,90 = **R$ 15,00**; média por km: 15,00 ÷ 6 = **R$ 2,50**.\n3) Diferença: 2,625 − 2,50 = **0,125 ≈ 0,13**. Resposta **E**.",
+  "distratores": {
+   "A": "0,75 é a diferença entre os valores totais das corridas (15,75 − 15,00), sem dividir por 6 km.",
+   "B": "Não identificamos a conta que leva a esse valor com os dados do enunciado.",
+   "C": "Não identificamos a conta que leva a esse valor com os dados do enunciado.",
+   "D": "Não identificamos a conta que leva a esse valor com os dados do enunciado."
+  },
+  "dica": "Calcule o valor total de cada corrida. Depois divida cada total pelos 6 km e compare.",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 159 do 2º dia do ENEM 2014, 2ª aplicação (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2014-segunda-aplicacao/segundo-dia/os-sistemas-de-cobranca-dos-servicos-de-taxi-nas-cidades-e-b-sao-distintos/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos algébricos",
+    "topico": "gráficos e funções",
+    "subtopico": "Função afim: bandeirada mais valor por quilômetro"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos de estatística e probabilidade",
+    "topico": "medidas de tendência central (médias, moda e mediana)",
+    "subtopico": "Custo médio por quilômetro"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** calcular o custo médio por quilômetro de duas corridas e compará-los.\n\n**O que facilita:** as contas usam multiplicação e divisão simples.\n\n**O que dificulta:** A atrai quem para na diferença dos totais, sem dividir pelos quilômetros.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.",
+   "em_sala": "Peça que a turma descubra a partir de quantos quilômetros a corrida da cidade B fica mais barata que a da A.",
+   "atualidades": "Aplicativos de transporte cobram por distância e por tempo, e a comparação de preços segue a mesma lógica da função afim.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 159 do 2º dia do ENEM 2014, 2ª aplicação (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2014-segunda-aplicacao/segundo-dia/os-sistemas-de-cobranca-dos-servicos-de-taxi-nas-cidades-e-b-sao-distintos/",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Resolução comentada da questão 159, ENEM PPL 2014 (Plataforma Assaad)",
+     "url": "https://plataformaassaad.com.br/?p=27879",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2014-segunda-aplicacao/segundo-dia/os-sistemas-de-cobranca-dos-servicos-de-taxi-nas-cidades-e-b-sao-distintos/",
+   "https://plataformaassaad.com.br/?p=27879",
+   "https://descomplica.com.br/gabarito-enem/questoes/2014-segunda-aplicacao/segundo-dia"
+  ]
+ },
+ "160": {
+  "enunciado": "Preço da gasolina (em reais, por litro): **Brasil R$ 2,80** = refinaria 1,37 + tributos 1,00 + distribuição e revenda 0,43. **EUA R$ 2,00** = refinaria 1,52 + tributos 0,26 + distribuição e revenda 0,22. Suponha que o Brasil reduza tributos, distribuição e revenda, **sem mudar a refinaria**, até o preço final ficar igual ao dos EUA.\n\nA pergunta: qual seria, aproximadamente, o percentual de redução de tributos, distribuição e revenda?",
+  "correta": "1) Hoje, no Brasil, tributos + distribuição e revenda = 1,00 + 0,43 = **R$ 1,43**.\n2) Para o preço final ser R$ 2,00 com a refinaria em R$ 1,37, essa parte tem de cair para 2,00 − 1,37 = **R$ 0,63**.\n3) Redução: 1,43 − 0,63 = **R$ 0,80**, que em relação a 1,43 é 0,80 ÷ 1,43 ≈ **56%**. Resposta **C**.",
+  "distratores": {
+   "A": "29% é a redução de 0,80 calculada sobre o preço total (2,80), e não sobre a parte que seria reduzida.",
+   "B": "44% é a fração que **sobra** (0,63 ÷ 1,43), e não a que é reduzida.",
+   "D": "63 é o valor que deveria sobrar (R$ 0,63), lido como se fosse porcentagem.",
+   "E": "80 é a redução em centavos (R$ 0,80), lida como se fosse porcentagem."
+  },
+  "dica": "Qual parte do preço brasileiro pode mudar? Quanto ela vale hoje e quanto deveria valer?",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 160 do 2º dia do ENEM 2014, 2ª aplicação (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2014-segunda-aplicacao/segundo-dia/figura-mostra-os-precos-da-gasolina-no-brasil-e-nos-estados-unidos-eua-feita-conversao-para/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "porcentagem e juros",
+    "subtopico": "Percentual de redução sobre uma parcela do preço"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos de estatística e probabilidade",
+    "topico": "representação e análise de dados",
+    "subtopico": "Leitura de gráfico de composição de preço"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** calcular o percentual de redução de uma parcela do preço a partir de um gráfico.\n\n**O que facilita:** o gráfico traz todos os valores escritos.\n\n**O que dificulta:** o percentual precisa ser calculado sobre a parcela certa (1,43), e cada distrator usa uma base ou valor errado.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.",
+   "em_sala": "Peça que a turma pesquise a composição atual do preço da gasolina no site da Petrobras ou da ANP e refaça a conta.",
+   "atualidades": "A Petrobras e a ANP divulgam a composição do preço dos combustíveis, que inclui refinaria, tributos federais e estaduais, etanol anidro e margens de distribuição e revenda.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 160 do 2º dia do ENEM 2014, 2ª aplicação (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2014-segunda-aplicacao/segundo-dia/figura-mostra-os-precos-da-gasolina-no-brasil-e-nos-estados-unidos-eua-feita-conversao-para/",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Resolução comentada da questão 160, ENEM PPL 2014 (Plataforma Assaad)",
+     "url": "https://plataformaassaad.com.br/?p=27881",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2014-segunda-aplicacao/segundo-dia/figura-mostra-os-precos-da-gasolina-no-brasil-e-nos-estados-unidos-eua-feita-conversao-para/",
+   "https://plataformaassaad.com.br/?p=27881",
+   "https://descomplica.com.br/gabarito-enem/questoes/2014-segunda-aplicacao/segundo-dia"
+  ]
+ },
+ "161": {
+  "enunciado": "Gráfico dos tipos sanguíneos na população brasileira (%): **grupo A**: Rh+ 36, Rh− 6; **AB**: Rh+ 3, Rh− 2; **B**: Rh+ 8, Rh− 2; **O**: Rh+ 34, Rh− 9. O editor quer um gráfico de setores em que **cada grupo** (A, AB, B, O) seja um setor.\n\nA pergunta: quanto medirá, em graus, o ângulo do maior setor?",
+  "correta": "1) Percentual de cada grupo (somando Rh+ e Rh−): A = 42%; AB = 5%; B = 10%; **O = 43%**.\n2) O maior é o grupo O: 43% de 360° = 0,43 × 360 = **154,8°**. Resposta **E**.",
+  "distratores": {
+   "A": "Não identificamos a conta que leva a esse valor com os dados do enunciado.",
+   "B": "122,4° corresponde a 34% (só O Rh+), sem somar o O Rh−.",
+   "C": "129,6° corresponde a 36% (só A Rh+), a maior barra do gráfico, sem somar por grupo.",
+   "D": "151,2° corresponde ao grupo A (42%), que é o segundo maior, e não o maior."
+  },
+  "dica": "Os setores são por grupo (A, AB, B, O). Some Rh+ e Rh− de cada grupo antes de comparar.",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 161 do 2º dia do ENEM 2014, 2ª aplicação (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2014-segunda-aplicacao/segundo-dia/uma-revista-publicara-os-dados-apresentados-no-grafico-sobre-como-os-tipos-sanguineos/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos de estatística e probabilidade",
+    "topico": "representação e análise de dados",
+    "subtopico": "Conversão de gráfico de barras em gráfico de setores"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos geométricos",
+    "topico": "ângulos",
+    "subtopico": "Ângulo central proporcional ao percentual"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** converter percentuais de um gráfico de barras em ângulos de um gráfico de setores.\n\n**O que facilita:** a conta (percentual × 360) é direta.\n\n**O que dificulta:** é preciso somar Rh+ e Rh− de cada grupo, e C atrai quem pega a maior barra isolada.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.",
+   "em_sala": "Peça que a turma desenhe o gráfico de setores completo, com transferidor, a partir dos percentuais dos quatro grupos.",
+   "atualidades": "Os hemocentros divulgam campanhas quando os estoques de certos tipos sanguíneos, como O negativo, ficam baixos.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 161 do 2º dia do ENEM 2014, 2ª aplicação (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2014-segunda-aplicacao/segundo-dia/uma-revista-publicara-os-dados-apresentados-no-grafico-sobre-como-os-tipos-sanguineos/",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Resolução comentada da questão 161, ENEM PPL 2014 (Plataforma Assaad)",
+     "url": "https://plataformaassaad.com.br/?p=27884",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2014-segunda-aplicacao/segundo-dia/uma-revista-publicara-os-dados-apresentados-no-grafico-sobre-como-os-tipos-sanguineos/",
+   "https://plataformaassaad.com.br/?p=27884",
+   "https://descomplica.com.br/gabarito-enem/questoes/2014-segunda-aplicacao/segundo-dia"
+  ]
+ },
+ "162": {
+  "enunciado": "A vazão de água (m³/h) numa tubulação é o produto da **área da seção transversal** (m²) pela **velocidade** da água (m/h). Uma tubulação cilíndrica de raio r enche um reservatório em **4 horas**. A companhia vai **dobrar o raio**, mantendo a velocidade.\n\nA pergunta: em quanto tempo o reservatório passa a encher?",
+  "correta": "A seção é um círculo: área = πr². Com raio 2r, a área passa a π(2r)² = **4πr²**, ou seja, **4 vezes maior**. Com a mesma velocidade, a vazão também fica **4 vezes maior**, e o tempo para encher o mesmo reservatório fica **4 vezes menor**: 4 ÷ 4 = **1 hora**. Resposta **A**.",
+  "distratores": {
+   "B": "2 horas supõe que dobrar o raio dobra a vazão, mas a área depende do quadrado do raio.",
+   "C": "4 horas supõe que nada muda, mas a vazão aumenta.",
+   "D": "8 horas inverte o raciocínio: mais vazão diminui o tempo, não aumenta.",
+   "E": "16 horas multiplica o tempo por 4, quando deveria dividir."
+  },
+  "dica": "Qual é a área de um círculo? O que acontece com ela quando o raio dobra?",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 162 do 2º dia do ENEM 2014, 2ª aplicação (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2014-segunda-aplicacao/segundo-dia/vazao-de-agua-em-m3-h-em-tubulacoes-pode-ser-medida-pelo-produto-da-area-da-secao-transversal/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos geométricos",
+    "topico": "comprimentos, áreas e volumes",
+    "subtopico": "Área do círculo e efeito de dobrar o raio"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "relações de dependência entre grandezas",
+    "subtopico": "Tempo inversamente proporcional à vazão"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** relacionar a variação do raio à variação da área, da vazão e do tempo.\n\n**O que facilita:** a fórmula da vazão é dada no enunciado.\n\n**O que dificulta:** B atrai quem acha que dobrar o raio dobra a área; D e E, quem inverte a proporção.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.",
+   "em_sala": "Encha uma garrafa com dois canudos de grossuras diferentes e compare o tempo para a turma verificar a relação.",
+   "atualidades": "O dimensionamento de tubulações de água e esgoto segue esse cálculo, e as normas técnicas definem diâmetros mínimos.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 162 do 2º dia do ENEM 2014, 2ª aplicação (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2014-segunda-aplicacao/segundo-dia/vazao-de-agua-em-m3-h-em-tubulacoes-pode-ser-medida-pelo-produto-da-area-da-secao-transversal/",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Resolução comentada da questão 162, ENEM PPL 2014 (Plataforma Assaad)",
+     "url": "https://plataformaassaad.com.br/?p=27887",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2014-segunda-aplicacao/segundo-dia/vazao-de-agua-em-m3-h-em-tubulacoes-pode-ser-medida-pelo-produto-da-area-da-secao-transversal/",
+   "https://plataformaassaad.com.br/?p=27887",
+   "https://descomplica.com.br/gabarito-enem/questoes/2014-segunda-aplicacao/segundo-dia"
+  ]
+ },
+ "163": {
+  "enunciado": "O número de bactérias X **dobra a cada quarto de hora** (15 minutos). Um aluno começou com **10⁵ bactérias** e observou por **uma hora**, confirmando a duplicação.\n\nA pergunta: quantas bactérias havia ao final de uma hora?",
+  "correta": "Uma hora tem **4 quartos de hora**, então a população dobrou **4 vezes**:\n10⁵ → 2 · 10⁵ → 2² · 10⁵ → 2³ · 10⁵ → **2⁴ · 10⁵**. Resposta **E**.",
+  "distratores": {
+   "A": "2⁻² · 10⁵ seria a população reduzida à quarta parte; a população aumentou.",
+   "B": "2⁻¹ · 10⁵ seria a metade da população inicial; ela aumentou.",
+   "C": "2² · 10⁵ corresponde a só duas duplicações (meia hora).",
+   "D": "2³ · 10⁵ corresponde a três duplicações; em uma hora são quatro."
+  },
+  "dica": "Quantos quartos de hora há em uma hora? Cada um multiplica a população por quanto?",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 163 do 2º dia do ENEM 2014, 2ª aplicação (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2014-segunda-aplicacao/segundo-dia/pesquisas-indicam-que-o-numero-de-bacterias-x-e-duplicado-cada-quarto-de-hora-um-aluno-resolveu/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos algébricos",
+    "topico": "funções algébricas do 1.º e do 2.º graus, polinomiais, racionais, exponenciais e logarítmicas",
+    "subtopico": "Crescimento exponencial: duplicação a cada período"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "operações em conjuntos numéricos (naturais, inteiros, racionais e reais)",
+    "subtopico": "Potências de 2 e de 10"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** aplicar o crescimento exponencial com duplicação em intervalos fixos.\n\n**O que facilita:** basta contar as duplicações em uma hora.\n\n**O que dificulta:** D atrai quem conta três intervalos em vez de quatro.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.",
+   "em_sala": "Peça que a turma faça uma tabela com o número de bactérias a cada 15 minutos durante duas horas e observe o crescimento.",
+   "atualidades": "O crescimento exponencial de bactérias explica por que alimentos fora da geladeira estragam rapidamente.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 163 do 2º dia do ENEM 2014, 2ª aplicação (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2014-segunda-aplicacao/segundo-dia/pesquisas-indicam-que-o-numero-de-bacterias-x-e-duplicado-cada-quarto-de-hora-um-aluno-resolveu/",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Resolução comentada da questão 163, ENEM PPL 2014 (Plataforma Assaad)",
+     "url": "https://plataformaassaad.com.br/?p=27889",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2014-segunda-aplicacao/segundo-dia/pesquisas-indicam-que-o-numero-de-bacterias-x-e-duplicado-cada-quarto-de-hora-um-aluno-resolveu/",
+   "https://plataformaassaad.com.br/?p=27889",
+   "https://descomplica.com.br/gabarito-enem/questoes/2014-segunda-aplicacao/segundo-dia"
+  ]
+ },
+ "164": {
+  "enunciado": "Salários de uma empresa: **R$ 622,00** — 24 funcionários; **R$ 1 244,00** — 1 funcionário; **R$ 3 110,00** — 20 funcionários; **R$ 6 220,00** — 3 funcionários.\n\nA pergunta: qual é a mediana dos salários?",
+  "correta": "1) Total de funcionários: 24 + 1 + 20 + 3 = **48** (número par).\n2) A mediana é a média dos dois valores centrais, o **24º e o 25º** em ordem crescente.\n3) Do 1º ao 24º, o salário é R$ 622,00; o 25º é R$ 1 244,00.\n4) Mediana: (622 + 1 244) ÷ 2 = **R$ 933,00**. Resposta **B**.",
+  "distratores": {
+   "A": "R$ 622,00 é o 24º valor, só um dos dois centrais.",
+   "C": "R$ 1 244,00 é o 25º valor, só um dos dois centrais.",
+   "D": "R$ 2 021,50 é a média ponderada dos salários, e não a mediana.",
+   "E": "R$ 2 799,00 é a média simples dos quatro valores de salário, sem considerar quantos recebem cada um."
+  },
+  "dica": "Quantos funcionários há ao todo? Quais posições ficam no meio da lista em ordem crescente?",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 164 do 2º dia do ENEM 2014, 2ª aplicação (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2014-segunda-aplicacao/segundo-dia/os-salarios-em-reais-dos-funcionarios-de-uma-empresa-sao-distribuidos-conforme-o-quadro/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos de estatística e probabilidade",
+    "topico": "medidas de tendência central (médias, moda e mediana)",
+    "subtopico": "Mediana em tabela de frequências com número par de dados"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** calcular a mediana de dados agrupados em tabela de frequências.\n\n**O que facilita:** os salários já estão em ordem crescente.\n\n**O que dificulta:** com 48 dados, a mediana é a média de dois valores diferentes, e D e E atraem quem confunde mediana com média.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.",
+   "em_sala": "Peça que a turma calcule também a média e discuta por que, nessa empresa, média e mediana ficam tão diferentes.",
+   "atualidades": "Pesquisas de renda do IBGE divulgam a mediana além da média, porque ela é menos afetada pelos salários muito altos.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 164 do 2º dia do ENEM 2014, 2ª aplicação (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2014-segunda-aplicacao/segundo-dia/os-salarios-em-reais-dos-funcionarios-de-uma-empresa-sao-distribuidos-conforme-o-quadro/",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Resolução comentada da questão 164, ENEM PPL 2014 (Plataforma Assaad)",
+     "url": "https://plataformaassaad.com.br/?p=27891",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2014-segunda-aplicacao/segundo-dia/os-salarios-em-reais-dos-funcionarios-de-uma-empresa-sao-distribuidos-conforme-o-quadro/",
+   "https://plataformaassaad.com.br/?p=27891",
+   "https://descomplica.com.br/gabarito-enem/questoes/2014-segunda-aplicacao/segundo-dia"
+  ]
+ },
+ "165": {
+  "enunciado": "Um ciclista pedala **60 km** no primeiro dia e, a cada dia, a distância do dia anterior **mais r km**. No último dia, pedala **180 km**, e o total do treino é **1 560 km**.\n\nA pergunta: quanto vale r?",
+  "correta": "As distâncias formam uma **progressão aritmética** de razão r.\n1) Soma: Sₙ = n(a₁ + aₙ)/2 → 1 560 = n(60 + 180)/2 → **n = 13 dias**.\n2) Termo geral: aₙ = a₁ + (n − 1)r → 180 = 60 + 12r → **r = 10 km**. Resposta **C**.",
+  "distratores": {
+   "A": "Não identificamos a conta que leva a esse valor com os dados do enunciado.",
+   "B": "Não identificamos a conta que leva a esse valor com os dados do enunciado.",
+   "D": "13 é o número de dias de treino (n), não a razão r.",
+   "E": "Não identificamos a conta que leva a esse valor com os dados do enunciado."
+  },
+  "dica": "Use a soma da PA para achar o número de dias. Depois use o termo geral para achar r.",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 165 do 2º dia do ENEM 2014, 2ª aplicação (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2014-segunda-aplicacao/segundo-dia/um-ciclista-participara-de-uma-competicao-e-treinara-alguns-dias-da-seguinte-maneira-no-primeiro/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "sequências e progressões",
+    "subtopico": "Progressão aritmética: soma e termo geral"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** usar a soma e o termo geral da progressão aritmética para encontrar a razão.\n\n**O que facilita:** os números se dividem exatamente (n = 13, r = 10).\n\n**O que dificulta:** são duas fórmulas em sequência, e D atrai quem para no número de dias.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.",
+   "em_sala": "Peça que a turma escreva a lista dos 13 dias de treino e confira que a soma dá 1 560 km.",
+   "atualidades": "Planilhas de treino de corrida e ciclismo costumam aumentar a distância de forma gradual, como numa progressão aritmética.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 165 do 2º dia do ENEM 2014, 2ª aplicação (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2014-segunda-aplicacao/segundo-dia/um-ciclista-participara-de-uma-competicao-e-treinara-alguns-dias-da-seguinte-maneira-no-primeiro/",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Resolução comentada da questão 165, ENEM PPL 2014 (Plataforma Assaad)",
+     "url": "https://plataformaassaad.com.br/?p=27894",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2014-segunda-aplicacao/segundo-dia/um-ciclista-participara-de-uma-competicao-e-treinara-alguns-dias-da-seguinte-maneira-no-primeiro/",
+   "https://plataformaassaad.com.br/?p=27894",
+   "https://descomplica.com.br/gabarito-enem/questoes/2014-segunda-aplicacao/segundo-dia"
+  ]
+ },
+ "166": {
+  "enunciado": "Um artesão vai fazer um pião a partir de um cilindro de madeira de **6 cm de diâmetro e 7 cm de altura**. A parte de cima do pião será uma **semiesfera** e a de baixo, um **cone de 4 cm de altura**, com o vértice no centro da base do cilindro. Use **π = 3**; volume da esfera = (4/3)πr³; do cilindro = S·h; do cone = (1/3)·S·h.\n\nA pergunta: quanta madeira será descartada, em cm³?",
+  "correta": "O raio é 3 cm (metade do diâmetro), e a área da base é S = 3 × 3² = **27 cm²**.\n1) Cilindro: 27 × 7 = **189 cm³**.\n2) Semiesfera: metade de (4/3) × 3 × 3³ = **54 cm³** (a semiesfera tem altura 3 cm, e 3 + 4 = 7 cm, a altura do cilindro).\n3) Cone: (1/3) × 27 × 4 = **36 cm³**.\n4) Pião: 54 + 36 = 90 cm³. Descarte: 189 − 90 = **99 cm³**. Resposta **E**.",
+  "distratores": {
+   "A": "45 cm³ usa a esfera inteira (108 cm³) no lugar da semiesfera: 189 − 108 − 36.",
+   "B": "Não identificamos a conta que leva a esse valor com os dados do enunciado.",
+   "C": "Não identificamos a conta que leva a esse valor com os dados do enunciado.",
+   "D": "90 cm³ é o volume do pião, e não o da madeira descartada."
+  },
+  "dica": "Calcule o volume do cilindro e o do pião (semiesfera + cone). A madeira descartada é a diferença.",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 166 do 2º dia do ENEM 2014, 2ª aplicação (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2014-segunda-aplicacao/segundo-dia/para-fazer-um-piao-brinquedo-muito-apreciado-pelas-criancas-um-artesao-utilizara-o-torno-mecanico/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos geométricos",
+    "topico": "comprimentos, áreas e volumes",
+    "subtopico": "Volumes de cilindro, cone e semiesfera"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** calcular o volume descartado a partir dos volumes de cilindro, semiesfera e cone.\n\n**O que facilita:** todas as fórmulas são dadas e π = 3 simplifica as contas.\n\n**O que dificulta:** são três volumes, e é fácil usar a esfera inteira em vez da semiesfera (A) ou parar no volume do pião (D).\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.",
+   "em_sala": "Peça que a turma modele um pião com massinha a partir de um cilindro e pese a sobra para comparar com o cálculo.",
+   "atualidades": "Tornos mecânicos e impressoras 3D trabalham com o mesmo cálculo de volumes para estimar material usado e descartado.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 166 do 2º dia do ENEM 2014, 2ª aplicação (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2014-segunda-aplicacao/segundo-dia/para-fazer-um-piao-brinquedo-muito-apreciado-pelas-criancas-um-artesao-utilizara-o-torno-mecanico/",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Resolução comentada da questão 166, ENEM PPL 2014 (Plataforma Assaad)",
+     "url": "https://plataformaassaad.com.br/?p=27896",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2014-segunda-aplicacao/segundo-dia/para-fazer-um-piao-brinquedo-muito-apreciado-pelas-criancas-um-artesao-utilizara-o-torno-mecanico/",
+   "https://plataformaassaad.com.br/?p=27896",
+   "https://descomplica.com.br/gabarito-enem/questoes/2014-segunda-aplicacao/segundo-dia"
+  ]
+ },
+ "167": {
+  "enunciado": "Rentabilidade anual da caderneta de poupança (%): 2005: **7,0**; 2006: **4,9**; 2007: **6,4**; 2008: **6,2**; 2009: **7,2**; 2010: **6,8**; 2011: **7,0**.\n\nA pergunta: qual é a mediana dos percentuais?",
+  "correta": "Em ordem crescente: 4,9; 6,2; 6,4; **6,8**; 7,0; 7,0; 7,2.\nSão 7 valores (número ímpar), e a mediana é o do meio, o **4º**: **6,8**. Resposta **D**.",
+  "distratores": {
+   "A": "6,2 é o 4º valor da tabela na ordem dos anos, sem colocar os dados em ordem crescente.",
+   "B": "6,5 é a média dos sete percentuais, e não a mediana.",
+   "C": "Não identificamos a conta que leva a esse valor com os dados do enunciado.",
+   "E": "7,0 é a moda (o valor que mais se repete), e não a mediana."
+  },
+  "dica": "Coloque os valores em ordem crescente. Qual fica exatamente no meio?",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 167 do 2º dia do ENEM 2014, 2ª aplicação (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2014-segunda-aplicacao/segundo-dia/para-pessoas-que-nao-gostam-de-correr-grandes-riscos-no-mercado-financeiro-aplicacao/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos de estatística e probabilidade",
+    "topico": "medidas de tendência central (médias, moda e mediana)",
+    "subtopico": "Mediana com número ímpar de dados"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** calcular a mediana de um conjunto de dados de uma tabela.\n\n**O que facilita:** são só sete valores.\n\n**O que dificulta:** A atrai quem pega o valor do meio da tabela sem ordenar; B e E, quem confunde mediana com média ou moda.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.",
+   "em_sala": "Peça que a turma calcule média, moda e mediana dos mesmos dados e compare os três valores.",
+   "atualidades": "A rentabilidade da poupança depende da taxa Selic, e desde 2012 segue uma regra que a liga a essa taxa.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 167 do 2º dia do ENEM 2014, 2ª aplicação (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2014-segunda-aplicacao/segundo-dia/para-pessoas-que-nao-gostam-de-correr-grandes-riscos-no-mercado-financeiro-aplicacao/",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Resolução comentada da questão 167, ENEM PPL 2014 (Plataforma Assaad)",
+     "url": "https://plataformaassaad.com.br/?p=27899",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2014-segunda-aplicacao/segundo-dia/para-pessoas-que-nao-gostam-de-correr-grandes-riscos-no-mercado-financeiro-aplicacao/",
+   "https://plataformaassaad.com.br/?p=27899",
+   "https://descomplica.com.br/gabarito-enem/questoes/2014-segunda-aplicacao/segundo-dia"
+  ]
+ },
+ "168": {
+  "enunciado": "Um aquário tem **40 cm × 15 cm × 20 cm** (altura 20 cm). Ele foi enchido até a **metade** da capacidade. Serão colocadas pedrinhas de **50 cm³** cada, que ficarão submersas, até o nível da água ficar a **6 cm do topo**.\n\nA pergunta: quantas pedrinhas devem ser colocadas?",
+  "correta": "1) Metade da capacidade = água até **10 cm** de altura.\n2) Nível final: 20 − 6 = **14 cm**. A água sobe **4 cm**.\n3) Volume que as pedrinhas ocupam: 40 × 15 × 4 = **2 400 cm³**.\n4) Número de pedrinhas: 2 400 ÷ 50 = **48**. Resposta **A**.",
+  "distratores": {
+   "B": "72 usa os 6 cm (distância até o topo) como se fosse a subida da água: 40 × 15 × 6 ÷ 50.",
+   "C": "Não identificamos a conta que leva a esse valor com os dados do enunciado.",
+   "D": "120 corresponde ao volume de água já colocado (metade do aquário, 6 000 cm³) dividido por 50.",
+   "E": "168 corresponde ao volume até o nível final de 14 cm (8 400 cm³) dividido por 50, sem descontar a água."
+  },
+  "dica": "Até que altura estava a água? Até que altura deve chegar? Quanto o nível sobe?",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 168 do 2º dia do ENEM 2014, 2ª aplicação (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2014-segunda-aplicacao/segundo-dia/uma-pessoa-comprou-um-aquario-em-forma-de-um-paralelepipedo-retangulo-reto-com-40-cm-de-comprimento/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos geométricos",
+    "topico": "comprimentos, áreas e volumes",
+    "subtopico": "Volume de paralelepípedo e deslocamento de água"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** relacionar a subida do nível da água ao volume dos objetos submersos.\n\n**O que facilita:** as medidas dão contas inteiras.\n\n**O que dificulta:** é preciso descobrir a altura inicial (10 cm) e a final (14 cm), e B atrai quem usa os 6 cm como subida.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.",
+   "em_sala": "Faça o experimento com um copo graduado e objetos pequenos, medindo quanto o nível sobe.",
+   "atualidades": "O mesmo princípio do deslocamento de água é usado para medir o volume de objetos de forma irregular.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 168 do 2º dia do ENEM 2014, 2ª aplicação (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2014-segunda-aplicacao/segundo-dia/uma-pessoa-comprou-um-aquario-em-forma-de-um-paralelepipedo-retangulo-reto-com-40-cm-de-comprimento/",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Resolução comentada da questão 168, ENEM PPL 2014 (Plataforma Assaad)",
+     "url": "https://plataformaassaad.com.br/?p=27902",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2014-segunda-aplicacao/segundo-dia/uma-pessoa-comprou-um-aquario-em-forma-de-um-paralelepipedo-retangulo-reto-com-40-cm-de-comprimento/",
+   "https://plataformaassaad.com.br/?p=27902",
+   "https://descomplica.com.br/gabarito-enem/questoes/2014-segunda-aplicacao/segundo-dia"
+  ]
+ },
+ "169": {
+  "enunciado": "Em 2010, cerca de **3,24 milhões** de passageiros foram transportados entre os **Estados Unidos** e o Brasil. Gráfico de setores com a distribuição dos passageiros entre o Brasil e os cinco destinos mais procurados: **EUA 35%**, Argentina 30%, **Portugal 16%**, **França 11%**, Chile 8%.\n\nA pergunta: qual é o valor mais próximo do total de passageiros entre o Brasil e os países europeus do gráfico?",
+  "correta": "1) Os 3,24 milhões correspondem aos **35%** dos EUA. Total: 3 240 000 ÷ 0,35 ≈ **9 257 143** passageiros.\n2) Europeus: Portugal + França = 16% + 11% = **27%**.\n3) 27% do total: 0,27 × 9 257 143 ≈ **2 499 428**. Resposta **D**.",
+  "distratores": {
+   "A": "874 800 é 27% de 3,24 milhões: aplica a porcentagem sobre os passageiros dos EUA, e não sobre o total.",
+   "B": "1 018 285 corresponde só à França (11% do total).",
+   "C": "1 481 142 corresponde só a Portugal (16% do total).",
+   "E": "3 240 000 é o número de passageiros dos Estados Unidos."
+  },
+  "dica": "Os 3,24 milhões correspondem a qual porcentagem do gráfico? Com isso, descubra o total antes de calcular os europeus.",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 169 do 2º dia do ENEM 2014, 2ª aplicação (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2014-segunda-aplicacao/segundo-dia/em-2010-cerca-de-324-milhoes-de-passageiros-foram-transportados-entre-os-estados-unidos-e-o-brasil/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "porcentagem e juros",
+    "subtopico": "Descobrir o total a partir de uma parte percentual"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos de estatística e probabilidade",
+    "topico": "representação e análise de dados",
+    "subtopico": "Leitura de gráfico de setores"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** calcular o total a partir de uma parte percentual e depois a soma de outros setores.\n\n**O que facilita:** o gráfico traz os percentuais escritos.\n\n**O que dificulta:** A atrai quem aplica os 27% sobre os 3,24 milhões, que são só a parte dos EUA.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.",
+   "em_sala": "Peça que a turma calcule o número de passageiros de cada destino do gráfico e confira que a soma dá o total.",
+   "atualidades": "A Anac divulga anualmente as estatísticas de passageiros por destino no transporte aéreo internacional.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 169 do 2º dia do ENEM 2014, 2ª aplicação (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2014-segunda-aplicacao/segundo-dia/em-2010-cerca-de-324-milhoes-de-passageiros-foram-transportados-entre-os-estados-unidos-e-o-brasil/",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Resolução comentada da questão 169, ENEM PPL 2014 (Plataforma Assaad)",
+     "url": "https://plataformaassaad.com.br/?p=27904",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2014-segunda-aplicacao/segundo-dia/em-2010-cerca-de-324-milhoes-de-passageiros-foram-transportados-entre-os-estados-unidos-e-o-brasil/",
+   "https://plataformaassaad.com.br/?p=27904",
+   "https://descomplica.com.br/gabarito-enem/questoes/2014-segunda-aplicacao/segundo-dia"
+  ]
+ },
+ "170": {
+  "enunciado": "Na safra 2010/2011, o Brasil produziu **624 milhões de toneladas** de cana em **8,1 milhões de hectares**. Na safra 1974/1975, a produtividade foi de **47 toneladas por hectare**.\n\nA pergunta: qual foi, aproximadamente, a taxa de crescimento da produtividade entre as duas safras?",
+  "correta": "1) Produtividade 2010/2011: 624 ÷ 8,1 ≈ **77 t/ha**.\n2) Crescimento: (77 − 47) ÷ 47 ≈ 30 ÷ 47 ≈ **0,64 = 64%**. Resposta **C**.",
+  "distratores": {
+   "A": "Não identificamos a conta que leva a esse valor com os dados do enunciado.",
+   "B": "30 é o aumento em toneladas por hectare (77 − 47), e não a taxa percentual.",
+   "D": "77 é a produtividade atual em t/ha, e não a taxa de crescimento.",
+   "E": "164% é a razão entre as produtividades (77 ÷ 47 ≈ 1,64), e não o crescimento; faltou descontar os 100% iniciais."
+  },
+  "dica": "Calcule a produtividade atual (toneladas ÷ hectares). Depois compare com 47: quanto aumentou, em porcentagem?",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 170 do 2º dia do ENEM 2014, 2ª aplicação (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2014-segunda-aplicacao/segundo-dia/o-brasil-desenvolveu-tecnicas-proprias-de-plantio-e-colheita-de-cana-de-acucar-tornando-se-o-maior/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "porcentagem e juros",
+    "subtopico": "Taxa de crescimento percentual"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "razões e proporções",
+    "subtopico": "Produtividade em toneladas por hectare"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** calcular a produtividade e sua taxa de crescimento percentual.\n\n**O que facilita:** a divisão 624 ÷ 8,1 dá um número próximo de 77.\n\n**O que dificulta:** E atrai quem esquece de descontar os 100% da razão 1,64, e B, quem para na diferença absoluta.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.",
+   "em_sala": "Peça que a turma calcule a taxa de crescimento de outro dado conhecido (preço de um produto, população da cidade) com o mesmo método.",
+   "atualidades": "O Brasil segue como maior produtor mundial de cana-de-açúcar, usada para açúcar e etanol.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 170 do 2º dia do ENEM 2014, 2ª aplicação (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2014-segunda-aplicacao/segundo-dia/o-brasil-desenvolveu-tecnicas-proprias-de-plantio-e-colheita-de-cana-de-acucar-tornando-se-o-maior/",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Resolução comentada da questão 170, ENEM PPL 2014 (Plataforma Assaad)",
+     "url": "https://plataformaassaad.com.br/?p=27907",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2014-segunda-aplicacao/segundo-dia/o-brasil-desenvolveu-tecnicas-proprias-de-plantio-e-colheita-de-cana-de-acucar-tornando-se-o-maior/",
+   "https://plataformaassaad.com.br/?p=27907",
+   "https://descomplica.com.br/gabarito-enem/questoes/2014-segunda-aplicacao/segundo-dia"
+  ]
+ },
+ "171": {
+  "enunciado": "Probabilidade do número de frutos de uma planta: 0 frutos: **0,65**; 1: **0,15**; 2: **0,13**; 3: **0,03**; 4: **0,03**; 5 ou mais: **0,01**.\n\nA pergunta: qual é a probabilidade de a planta ter **pelo menos dois** frutos?",
+  "correta": "\"Pelo menos dois\" significa 2, 3, 4 ou 5 ou mais frutos:\n0,13 + 0,03 + 0,03 + 0,01 = **0,20 = 20%**.\n(Outra forma: 1 − 0,65 − 0,15 = 0,20.) Resposta **E**.",
+  "distratores": {
+   "A": "3% é a probabilidade de exatamente 3 frutos (ou de exatamente 4).",
+   "B": "7% soma só os casos de 3 ou mais frutos (0,03 + 0,03 + 0,01), deixando de fora os 2 frutos.",
+   "C": "13% é a probabilidade de exatamente 2 frutos.",
+   "D": "16% soma só 2 e 3 frutos (0,13 + 0,03), deixando de fora 4 e 5 ou mais."
+  },
+  "dica": "Que números de frutos entram em \"pelo menos dois\"? Some as probabilidades deles.",
+  "recursos": [
+   {
+    "titulo": "Resolução comentada da questão 171, ENEM PPL 2014 (Plataforma Assaad)",
+    "url": "https://plataformaassaad.com.br/?p=27909",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Plataforma Assaad"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos de estatística e probabilidade",
+    "topico": "noções de probabilidade",
+    "subtopico": "Probabilidade de \"pelo menos\" e evento complementar"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** somar probabilidades de eventos que atendem à condição \"pelo menos dois\".\n\n**O que facilita:** a tabela já traz as probabilidades.\n\n**O que dificulta:** é preciso incluir todos os casos de 2 para cima, e C e D atraem quem esquece alguns.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.",
+   "em_sala": "Peça que a turma resolva também pelo complementar (1 menos 0 e 1 fruto) e confira que o resultado é o mesmo.",
+   "atualidades": "Previsões de safra usam probabilidades parecidas para estimar a produção de frutos por planta.",
+   "recursos": [
+    {
+     "titulo": "Resolução comentada da questão 171, ENEM PPL 2014 (Plataforma Assaad)",
+     "url": "https://plataformaassaad.com.br/?p=27909",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://plataformaassaad.com.br/?p=27909",
+   "https://descomplica.com.br/gabarito-enem/questoes/2014-segunda-aplicacao/segundo-dia"
+  ]
+ },
+ "172": {
+  "enunciado": "Um banco quer acrescentar **dois novos caracteres** à senha, um no início e outro no final. Eles devem ser **vogais**, e o sistema diferencia **maiúsculas de minúsculas**.\n\nA pergunta: por quanto fica multiplicado o número de senhas possíveis?",
+  "correta": "Há 5 vogais, e cada uma pode ser maiúscula ou minúscula: **10 opções** para cada novo caractere (a, e, i, o, u, A, E, I, O, U).\nPelo princípio multiplicativo, com dois caracteres: 10 × 10 = **100**. O número de senhas fica multiplicado por **100**. Resposta **A**.",
+  "distratores": {
+   "B": "Não identificamos a conta que leva a esse valor com os dados do enunciado.",
+   "C": "Não identificamos a conta que leva a esse valor com os dados do enunciado.",
+   "D": "25 ignora a diferença entre maiúsculas e minúsculas: 5 × 5.",
+   "E": "20 soma as possibilidades (10 + 10) em vez de multiplicar."
+  },
+  "dica": "Quantas opções há para cada novo caractere? Como se combinam as opções de duas posições?",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 172 do 2º dia do ENEM 2014, 2ª aplicação (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2014-segunda-aplicacao/segundo-dia/um-procedimento-padrao-para-aumentar-capacidade-numero-de-senhas-de-banco-e-acrescentar-mais/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "princípios de contagem",
+    "subtopico": "Princípio multiplicativo em senhas"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** aplicar o princípio multiplicativo para contar novas combinações de senha.\n\n**O que facilita:** o número de opções por posição é pequeno e fácil de listar.\n\n**O que dificulta:** D atrai quem esquece as maiúsculas; E, quem soma em vez de multiplicar.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.",
+   "em_sala": "Peça que a turma calcule quantas senhas de 4 dígitos existem e por quanto esse número muda ao acrescentar um dígito.",
+   "atualidades": "Senhas mais longas e com tipos variados de caracteres são mais seguras porque multiplicam o número de combinações possíveis.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 172 do 2º dia do ENEM 2014, 2ª aplicação (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2014-segunda-aplicacao/segundo-dia/um-procedimento-padrao-para-aumentar-capacidade-numero-de-senhas-de-banco-e-acrescentar-mais/",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Resolução comentada da questão 172, ENEM PPL 2014 (Plataforma Assaad)",
+     "url": "https://plataformaassaad.com.br/?p=27912",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2014-segunda-aplicacao/segundo-dia/um-procedimento-padrao-para-aumentar-capacidade-numero-de-senhas-de-banco-e-acrescentar-mais/",
+   "https://plataformaassaad.com.br/?p=27912",
+   "https://descomplica.com.br/gabarito-enem/questoes/2014-segunda-aplicacao/segundo-dia"
+  ]
+ },
+ "173": {
+  "enunciado": "André mora a **cinco vinte avos** (5/20) de um quilômetro da escola. Carlos mora a **seis quartos** (6/4) de um quilômetro. Fábio, a **quatro sextos** (4/6) de um quilômetro.\n\nA pergunta: qual é a ordem dos estudantes da maior para a menor distância até a escola?",
+  "correta": "Transformando em decimais:\n- André: 5/20 = **0,25 km**;\n- Carlos: 6/4 = **1,5 km**;\n- Fábio: 4/6 ≈ **0,67 km**.\nDa maior para a menor: **Carlos, Fábio, André**. Resposta **D**.",
+  "distratores": {
+   "A": "Coloca André em primeiro, mas ele é o que mora mais perto (0,25 km).",
+   "B": "André, Fábio e Carlos é a ordem **crescente** (da menor para a maior distância).",
+   "C": "Carlos, André e Fábio coloca André (0,25 km) antes de Fábio (0,67 km).",
+   "E": "Fábio, Carlos e André coloca Fábio antes de Carlos, mas 4/6 é menor que 6/4."
+  },
+  "dica": "Transforme cada fração em número decimal (ou em frações de mesmo denominador) e compare.",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 173 do 2º dia do ENEM 2014, 2ª aplicação (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2014-segunda-aplicacao/segundo-dia/andre-carlos-e-fabio-estudam-em-uma-mesma-escola-e-desejam-saber-quem-mora-mais-perto-da-escola/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "operações em conjuntos numéricos (naturais, inteiros, racionais e reais)",
+    "subtopico": "Comparação de frações"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** comparar frações escritas por extenso e ordená-las.\n\n**O que facilita:** as frações se convertem facilmente em decimais.\n\n**O que dificulta:** B atrai quem ordena em ordem crescente quando a pergunta pede decrescente.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.",
+   "em_sala": "Peça que a turma coloque as três frações numa reta numérica de 0 a 2 km.",
+   "atualidades": "Aplicativos de mapa mostram distâncias em quilômetros com decimais, e a leitura de frações ajuda a compará-las.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 173 do 2º dia do ENEM 2014, 2ª aplicação (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2014-segunda-aplicacao/segundo-dia/andre-carlos-e-fabio-estudam-em-uma-mesma-escola-e-desejam-saber-quem-mora-mais-perto-da-escola/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2014-segunda-aplicacao/segundo-dia/andre-carlos-e-fabio-estudam-em-uma-mesma-escola-e-desejam-saber-quem-mora-mais-perto-da-escola/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2014-segunda-aplicacao/segundo-dia"
+  ]
+ },
+ "174": {
+  "enunciado": "Um robô salta só nas direções norte, sul, leste e oeste. Norte é o sentido em que **y cresce**; leste, o sentido em que **x cresce**. A posição inicial **P** está no ponto **(−1, 1)** do plano cartesiano. Cada salto vale uma unidade. Comandos: **4 norte, 2 leste e 3 sul**.\n\nA pergunta: qual será a posição final do robô?",
+  "correta": "Partindo de P = (−1, 1):\n- 4 norte: y aumenta 4 → (−1, 5);\n- 2 leste: x aumenta 2 → (1, 5);\n- 3 sul: y diminui 3 → **(1, 2)**. Resposta **C**.",
+  "distratores": {
+   "A": "Não identificamos a conta que leva a esse valor com os dados do enunciado.",
+   "B": "Não identificamos a conta que leva a esse valor com os dados do enunciado.",
+   "D": "Não identificamos a conta que leva a esse valor com os dados do enunciado.",
+   "E": "Não identificamos a conta que leva a esse valor com os dados do enunciado."
+  },
+  "dica": "Leia as coordenadas de P no gráfico. Norte e sul mudam qual coordenada? E leste e oeste?",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 174 do 2º dia do ENEM 2014, 2ª aplicação (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2014-segunda-aplicacao/segundo-dia/alunos-de-um-curso-de-engenharia-desenvolveram-um-robo-anfibio-que-executa-saltos-somente/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos algébricos/geométricos",
+    "topico": "plano cartesiano",
+    "subtopico": "Deslocamentos no plano cartesiano"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** aplicar deslocamentos nas direções norte, sul, leste e oeste a partir de um ponto do plano cartesiano.\n\n**O que facilita:** cada comando muda só uma coordenada.\n\n**O que dificulta:** o aluno precisa ler corretamente as coordenadas de P (que tem x negativo) no gráfico.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.",
+   "em_sala": "Desenhe um plano cartesiano no chão da quadra e peça que alunos executem comandos de \"robô\" para chegar a pontos dados.",
+   "atualidades": "Robôs de entrega e aspiradores automáticos se orientam por coordenadas parecidas com as do plano cartesiano.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 174 do 2º dia do ENEM 2014, 2ª aplicação (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2014-segunda-aplicacao/segundo-dia/alunos-de-um-curso-de-engenharia-desenvolveram-um-robo-anfibio-que-executa-saltos-somente/",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Resolução comentada da questão 174, ENEM PPL 2014 (Plataforma Assaad)",
+     "url": "https://plataformaassaad.com.br/?p=27916",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2014-segunda-aplicacao/segundo-dia/alunos-de-um-curso-de-engenharia-desenvolveram-um-robo-anfibio-que-executa-saltos-somente/",
+   "https://plataformaassaad.com.br/?p=27916",
+   "https://descomplica.com.br/gabarito-enem/questoes/2014-segunda-aplicacao/segundo-dia"
+  ]
+ },
+ "175": {
+  "enunciado": "Um clube teve **48 candidatos**. **7/8** têm mais de 14 anos e foram pré-selecionados. Desses, **1/2** tem a estatura mínima e, desses, **2/3** têm bom preparo físico.\n\nA pergunta: quantos candidatos foram selecionados?",
+  "correta": "Aplicando as frações em sequência:\n1) 7/8 de 48 = **42** pré-selecionados.\n2) 1/2 de 42 = **21** com estatura mínima.\n3) 2/3 de 21 = **14** selecionados. Resposta **B**.",
+  "distratores": {
+   "A": "Não identificamos a conta que leva a esse valor com os dados do enunciado.",
+   "C": "Não identificamos a conta que leva a esse valor com os dados do enunciado.",
+   "D": "32 é 2/3 de 48: aplica só a última fração ao total de candidatos.",
+   "E": "42 é o número de pré-selecionados, só a primeira etapa."
+  },
+  "dica": "Aplique cada fração sobre o resultado da etapa anterior, e não sobre os 48.",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 175 do 2º dia do ENEM 2014, 2ª aplicação (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2014-segunda-aplicacao/segundo-dia/um-clube-de-futebol-abriu-inscricoes-para-novos-jogadores-inscreveram-se-48-candidatos/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "operações em conjuntos numéricos (naturais, inteiros, racionais e reais)",
+    "subtopico": "Fração de fração em etapas sucessivas"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** aplicar frações sucessivas sobre resultados de etapas anteriores.\n\n**O que facilita:** os números se dividem exatamente em cada etapa.\n\n**O que dificulta:** D atrai quem aplica uma fração direto aos 48; E, quem para na primeira etapa.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.",
+   "em_sala": "Peça que a turma calcule a fração total (7/8 × 1/2 × 2/3 = 7/24) e confira que 7/24 de 48 também dá 14.",
+   "atualidades": "Processos seletivos com várias etapas, como as peneiras dos clubes, eliminam candidatos em cada fase.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 175 do 2º dia do ENEM 2014, 2ª aplicação (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2014-segunda-aplicacao/segundo-dia/um-clube-de-futebol-abriu-inscricoes-para-novos-jogadores-inscreveram-se-48-candidatos/",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Resolução comentada da questão 175, ENEM PPL 2014 (Plataforma Assaad)",
+     "url": "https://plataformaassaad.com.br/?p=27919",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2014-segunda-aplicacao/segundo-dia/um-clube-de-futebol-abriu-inscricoes-para-novos-jogadores-inscreveram-se-48-candidatos/",
+   "https://plataformaassaad.com.br/?p=27919",
+   "https://descomplica.com.br/gabarito-enem/questoes/2014-segunda-aplicacao/segundo-dia"
+  ]
+ },
+ "176": {
+  "enunciado": "Uma barra de cobre cilíndrica de aterramento tem densidade ρ, massa m, diâmetro D = 2R e altura h. Uma nova barra tem a **mesma densidade**, mas o **dobro da massa** e o **dobro do diâmetro**. Dados: ρ = m/V e V = π · R² · h.\n\nA pergunta: como a altura da nova barra se compara à da primeira?",
+  "correta": "1) Mesma densidade e o dobro da massa → o **volume dobra**: V' = 2V.\n2) Dobro do diâmetro → o raio dobra → a área da base fica **4 vezes maior**: π(2R)² = 4πR².\n3) V' = 4πR² · h' = 2πR²h → h' = **h/2**. A nova barra tem **metade** da altura. Resposta **B**.",
+  "distratores": {
+   "A": "A quarta parte considera só que a área quadruplicou, esquecendo que o volume dobrou.",
+   "C": "Altura igual exigiria que o volume crescesse 4 vezes, mas ele só dobra.",
+   "D": "O dobro considera só que a massa dobrou, esquecendo o aumento da base.",
+   "E": "O quádruplo inverte a relação entre a área da base e a altura."
+  },
+  "dica": "O que acontece com o volume se a massa dobra e a densidade é a mesma? E com a área da base se o raio dobra?",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 176 do 2º dia do ENEM 2014, 2ª aplicação (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2014-segunda-aplicacao/segundo-dia/barras-de-cobre-cilindricas-sao-utilizadas-para-fazer-aterramentos-eletricos-durante-instalacao/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos geométricos",
+    "topico": "comprimentos, áreas e volumes",
+    "subtopico": "Volume do cilindro e efeito de mudar raio e altura"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "relações de dependência entre grandezas",
+    "subtopico": "Densidade, massa e volume"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** relacionar densidade, massa, volume e dimensões de um cilindro para comparar alturas.\n\n**O que facilita:** as fórmulas são dadas no enunciado.\n\n**O que dificulta:** é preciso combinar dois efeitos (volume dobra, base quadruplica), e A e D atraem quem considera só um deles.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.",
+   "em_sala": "Peça que a turma encha de água dois copos cilíndricos de diâmetros diferentes com o mesmo volume e compare as alturas.",
+   "atualidades": "O aterramento elétrico é exigido pela norma NBR 5410 nas instalações residenciais, principalmente para chuveiros e tomadas de três pinos.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 176 do 2º dia do ENEM 2014, 2ª aplicação (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2014-segunda-aplicacao/segundo-dia/barras-de-cobre-cilindricas-sao-utilizadas-para-fazer-aterramentos-eletricos-durante-instalacao/",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Resolução comentada da questão 176, ENEM PPL 2014 (Plataforma Assaad)",
+     "url": "https://plataformaassaad.com.br/?p=27921",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2014-segunda-aplicacao/segundo-dia/barras-de-cobre-cilindricas-sao-utilizadas-para-fazer-aterramentos-eletricos-durante-instalacao/",
+   "https://plataformaassaad.com.br/?p=27921",
+   "https://descomplica.com.br/gabarito-enem/questoes/2014-segunda-aplicacao/segundo-dia"
+  ]
+ },
+ "177": {
+  "enunciado": "De cada 100 toneladas de alimentos produzidas no Brasil, cerca de **64 toneladas são perdidas**: 20 na colheita, 8 no transporte e armazenamento, 15 na indústria de processamento, 1 no varejo e **20 no processamento culinário e nos hábitos alimentares**.\n\nA pergunta: as perdas no processamento culinário e nos hábitos alimentares representam que porcentagem do **total perdido**?",
+  "correta": "A base da porcentagem é o **total perdido**, 64 toneladas (e não as 100 produzidas):\n20 ÷ 64 = 0,3125 = **31,25%**. Resposta **C**.",
+  "distratores": {
+   "A": "Não identificamos a conta que leva a esse valor com os dados do enunciado.",
+   "B": "20% usa como base as 100 toneladas produzidas, mas a pergunta é sobre o total perdido.",
+   "D": "36% é a parte que **não** é perdida (100 − 64), e não a perda culinária.",
+   "E": "44% subtrai a perda culinária do total perdido (64 − 20)."
+  },
+  "dica": "A pergunta pede a porcentagem em relação a quê: ao total produzido ou ao total perdido?",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 177 do 2º dia do ENEM 2014, 2ª aplicação (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2014-segunda-aplicacao/segundo-dia/o-brasil-e-o-quarto-produtor-mundial-de-alimentos-mas-aproximadamente-64-toneladas/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "porcentagem e juros",
+    "subtopico": "Porcentagem de uma parte em relação a um subtotal"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** calcular uma porcentagem tomando como base o total de perdas, e não o total produzido.\n\n**O que facilita:** a conta é uma divisão simples (20 ÷ 64).\n\n**O que dificulta:** B atrai quem usa 100 como base sem ler com atenção o \"em relação ao total de alimentos que são perdidos\".\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.",
+   "em_sala": "Peça que a turma calcule a porcentagem de cada etapa em relação às 64 toneladas e monte um gráfico de setores.",
+   "atualidades": "O desperdício de alimentos é tema de campanhas e de lei no Brasil, como a Lei 14.016/2020, que facilita a doação de alimentos excedentes.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 177 do 2º dia do ENEM 2014, 2ª aplicação (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2014-segunda-aplicacao/segundo-dia/o-brasil-e-o-quarto-produtor-mundial-de-alimentos-mas-aproximadamente-64-toneladas/",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Resolução comentada da questão 177, ENEM PPL 2014 (Plataforma Assaad)",
+     "url": "https://plataformaassaad.com.br/?p=27923",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2014-segunda-aplicacao/segundo-dia/o-brasil-e-o-quarto-produtor-mundial-de-alimentos-mas-aproximadamente-64-toneladas/",
+   "https://plataformaassaad.com.br/?p=27923",
+   "https://descomplica.com.br/gabarito-enem/questoes/2014-segunda-aplicacao/segundo-dia"
+  ]
+ },
+ "178": {
+  "enunciado": "Uma xícara comporta **120 g de farinha de trigo**. **Três** xícaras de açúcar correspondem, em gramas, a **quatro** xícaras de farinha.\n\nA pergunta: quantos gramas de açúcar cabem numa xícara?",
+  "correta": "1) Quatro xícaras de farinha: 4 × 120 = **480 g**.\n2) Isso equivale a três xícaras de açúcar: 480 ÷ 3 = **160 g** por xícara. Resposta **D**.",
+  "distratores": {
+   "A": "30 g divide 120 por 4, invertendo a relação.",
+   "B": "40 g divide 120 por 3, sem considerar as 4 xícaras de farinha.",
+   "C": "90 g multiplica 120 por 3/4, invertendo a proporção (o açúcar é mais pesado que a farinha por xícara).",
+   "E": "360 g é o peso de três xícaras de farinha (3 × 120)."
+  },
+  "dica": "Quantos gramas pesam 4 xícaras de farinha? Esse peso cabe em quantas xícaras de açúcar?",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 178 do 2º dia do ENEM 2014, 2ª aplicação (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2014-segunda-aplicacao/segundo-dia/um-confeiteiro-deseja-fazer-um-bolo-cuja-receita-indica-utilizacao-de-acucar-e-farinha-de-trigo/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "razões e proporções",
+    "subtopico": "Equivalência entre medidas de xícara"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** usar a proporção entre xícaras de açúcar e de farinha para achar a massa de açúcar por xícara.\n\n**O que facilita:** os números se dividem exatamente.\n\n**O que dificulta:** C atrai quem inverte a proporção e conclui que a xícara de açúcar pesa menos que a de farinha.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.",
+   "em_sala": "Peça que a turma pese, numa balança de cozinha, uma xícara de farinha e uma de açúcar e compare com o enunciado.",
+   "atualidades": "Receitas profissionais preferem medidas em gramas, porque uma xícara de ingredientes diferentes tem massas diferentes.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 178 do 2º dia do ENEM 2014, 2ª aplicação (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2014-segunda-aplicacao/segundo-dia/um-confeiteiro-deseja-fazer-um-bolo-cuja-receita-indica-utilizacao-de-acucar-e-farinha-de-trigo/",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Resolução comentada da questão 178, ENEM PPL 2014 (Plataforma Assaad)",
+     "url": "https://plataformaassaad.com.br/?p=27925",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2014-segunda-aplicacao/segundo-dia/um-confeiteiro-deseja-fazer-um-bolo-cuja-receita-indica-utilizacao-de-acucar-e-farinha-de-trigo/",
+   "https://plataformaassaad.com.br/?p=27925",
+   "https://descomplica.com.br/gabarito-enem/questoes/2014-segunda-aplicacao/segundo-dia"
+  ]
+ },
+ "179": {
+  "enunciado": "Gráfico de resfriamento do alumínio no molde (temperatura em °C × tempo em segundos), partindo de cerca de 680 °C, para três fluidos refrigerantes (I, II e III) e sem fluido. A peça só sai do molde a **100 °C**, e o desmolde não pode passar de **8 segundos**. No gráfico: a curva **III** chega a 100 °C em cerca de 4 s; a **II** chega a 100 °C perto de 14 s; a **I** e a sem fluido ainda estão acima de 300 °C aos 20 s.\n\nA pergunta: que fluido(s) pode(m) ser usado(s)?",
+  "correta": "Basta ver qual curva chega a **100 °C antes de 8 s**:\n- III: chega a 100 °C por volta de 4 s (atende);\n- II: só chega perto de 14 s (não atende);\n- I e sem fluido: nem chegam a 100 °C no tempo do gráfico.\nSó o fluido **III** atende. Resposta **C**.",
+  "distratores": {
+   "A": "Os fluidos I e II não resfriam a peça até 100 °C em 8 segundos.",
+   "B": "O fluido II só chega a 100 °C por volta de 14 segundos.",
+   "D": "Sem fluido, a peça ainda está acima de 500 °C aos 20 segundos.",
+   "E": "O fluido III atende: chega a 100 °C antes de 8 segundos."
+  },
+  "dica": "Trace uma linha horizontal em 100 °C e uma vertical em 8 s. Que curva passa por 100 °C antes dos 8 s?",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 179 do 2º dia do ENEM 2014, 2ª aplicação (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2014-segunda-aplicacao/segundo-dia/uma-fundicao-de-aluminio-utiliza-como-materiaprima-lingotes-de-aluminio-para-fabricacao-de-pecas/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos algébricos",
+    "topico": "gráficos e funções",
+    "subtopico": "Leitura de curvas de resfriamento"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos de estatística e probabilidade",
+    "topico": "representação e análise de dados",
+    "subtopico": "Comparação de curvas num mesmo gráfico"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** ler um gráfico com várias curvas para verificar qual atende a duas condições (100 °C e 8 s).\n\n**O que facilita:** a curva III cai bem mais rápido que as outras.\n\n**O que dificulta:** B atrai quem vê a curva II chegar a 100 °C sem conferir o tempo.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.",
+   "em_sala": "Peça que a turma meça a temperatura de um copo de água quente a cada minuto e desenhe a curva de resfriamento.",
+   "atualidades": "A fundição sob pressão de alumínio é usada na fabricação de peças de carros e eletrodomésticos.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 179 do 2º dia do ENEM 2014, 2ª aplicação (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2014-segunda-aplicacao/segundo-dia/uma-fundicao-de-aluminio-utiliza-como-materiaprima-lingotes-de-aluminio-para-fabricacao-de-pecas/",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Resolução comentada da questão 179, ENEM PPL 2014 (Plataforma Assaad)",
+     "url": "https://plataformaassaad.com.br/?p=27928",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2014-segunda-aplicacao/segundo-dia/uma-fundicao-de-aluminio-utiliza-como-materiaprima-lingotes-de-aluminio-para-fabricacao-de-pecas/",
+   "https://plataformaassaad.com.br/?p=27928",
+   "https://descomplica.com.br/gabarito-enem/questoes/2014-segunda-aplicacao/segundo-dia"
+  ]
+ },
+ "180": {
+  "enunciado": "O modelo de Kirschner e Webb descreve a interação entre as células não infectadas do sistema imunológico e o vírus HIV. Cinco gráficos (A a E) mostram a quantidade dessas células (células/mL) ao longo do tempo (dias) em cinco pacientes. Quando as células não infectadas são **extintas**, o paciente fica mais suscetível à morte. Nos gráficos: A chega a zero perto de 3 500 dias; B, perto de 2 800; **D, perto de 2 000 a 2 500 dias, após uma queda brusca por volta de 1 200**; C e E estabilizam acima de zero.\n\nA pergunta: que gráfico representa o paciente que ficou mais rapidamente suscetível à morte?",
+  "correta": "O paciente fica suscetível quando a curva **chega a zero** (células extintas). O mais rápido é aquele cuja curva **toca o eixo do tempo primeiro**. No gráfico **D**, as células caem bruscamente por volta de 1 200 dias e se extinguem antes das dos outros pacientes. Resposta **D**.",
+  "distratores": {
+   "A": "No gráfico A, as células só se extinguem perto de 3 500 dias.",
+   "B": "No gráfico B, a extinção ocorre perto de 2 800 dias, depois da do D.",
+   "C": "No gráfico C, as células caem, mas se estabilizam acima de zero; não há extinção.",
+   "E": "No gráfico E, as células também se estabilizam acima de zero."
+  },
+  "dica": "Em qual gráfico a curva chega a zero primeiro, olhando o eixo do tempo?",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 180 do 2º dia do ENEM 2014, 2ª aplicação (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2014-segunda-aplicacao/segundo-dia/o-modelo-matematico-desenvolvido-por-kirschner-e-webb-descreve-dinamica-da-interacao-das-celulas/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos algébricos",
+    "topico": "gráficos e funções",
+    "subtopico": "Comparação de gráficos: momento em que a função chega a zero"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos de estatística e probabilidade",
+    "topico": "representação e análise de dados",
+    "subtopico": "Leitura de gráficos de um modelo matemático"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** comparar gráficos para identificar em qual a função atinge zero mais cedo.\n\n**O que facilita:** o critério (células extintas) é dado no enunciado.\n\n**O que dificulta:** C e E começam a cair cedo, mas não chegam a zero, e o aluno precisa olhar o fim das curvas.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.",
+   "em_sala": "Mostre à turma como modelos matemáticos com gráficos são usados para prever a evolução de doenças.",
+   "atualidades": "Com o tratamento antirretroviral, distribuído gratuitamente pelo SUS desde 1996, pessoas com HIV mantêm o sistema imunológico preservado por décadas.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 180 do 2º dia do ENEM 2014, 2ª aplicação (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2014-segunda-aplicacao/segundo-dia/o-modelo-matematico-desenvolvido-por-kirschner-e-webb-descreve-dinamica-da-interacao-das-celulas/",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Resolução comentada da questão 180, ENEM PPL 2014 (Plataforma Assaad)",
+     "url": "https://plataformaassaad.com.br/?p=27931",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2014-segunda-aplicacao/segundo-dia/o-modelo-matematico-desenvolvido-por-kirschner-e-webb-descreve-dinamica-da-interacao-das-celulas/",
+   "https://plataformaassaad.com.br/?p=27931",
+   "https://descomplica.com.br/gabarito-enem/questoes/2014-segunda-aplicacao/segundo-dia"
+  ]
  }
 }
