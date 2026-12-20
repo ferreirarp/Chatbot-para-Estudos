@@ -193,4 +193,6 @@
   - Varredura de todos os arquivos de fichas por recursos vazios: 2015 rea sem o problema; aparecem 2017 rea D2 (1), 2017 reg
     D1 (1), 2019 rea D1 (1) e 2021 rea D2 (20 de 90) com `recursos` vazio. Não investigado; conferir se é falta de resolução
     publicada (aceitável) ou o mesmo erro de chave.
-  - **Retomar aqui:** lote 4 (Q31-40) com `python3 scripts/fichas_enem/ver.py 2014-reaplicacao-D1-CD3 31 40`.
+  - Lote 4 (Q31-40): `r2014rea_D1_lote04_Q031_040.py`. Descomplica e Assaad nas 10; nenhuma divergência. Conferido: as 40
+    fichas têm recursos e frase de fonte certa. Humanas (Q1-45) termina no lote 5 (Q41-45), seguido de Natureza.
+  - **Retomar aqui:** lote 5 (Q41-50) com `python3 scripts/fichas_enem/ver.py 2014-reaplicacao-D1-CD3 41 50`.
