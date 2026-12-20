@@ -66,6 +66,16 @@ tela de redação avisar que o tema de 2008 é resumo nosso.
      `docs/status/back.md` ("Pedido da correção (20/12/2026): 2010"). PDFs de 2009 e 2010 em `.cache/enem/`.
      Comparação texto × PDF (2009-2010) feita com banco temporário fora do repositório: 46 avisos, a conferir.
      **2009 não tem o defeito** (só D1 Q039 e D2 Q137, texto ao lado da figura: à mão) e pode ser corrigida já.
+   - **20/12 (back): 2010 PRONTO para correção de novo.** Faixa cinza do "Questão N" consertada no script (detalhe em
+     `docs/status/back.md`, "2010: faixa cinza do Questão N"). Mudaram (o texto inicial voltou a ser texto; figuras
+     renomeadas/apagadas nessas questões):
+     regular D1: Q004 Q012 Q013 Q019 Q020 Q026 Q027 Q035 Q036 Q043 Q044 Q048 Q049 Q055 Q056 Q062 Q063 Q067 Q068 Q071
+     Q072 Q077 Q078 Q082 Q083 Q086 Q087; regular D2: Q091-espanhol Q096 Q102 Q103 Q108 Q109 Q112 Q113 Q119 Q120 Q124
+     Q130 Q131 Q135 Q136 Q142 Q143 Q150 Q151 Q159 Q166 Q167 Q175 Q176 e texto-base T125; 2ª apl. D1: Q004 Q018 Q024 Q032
+     Q058 Q064 Q070 Q076 Q081 Q085; 2ª apl. D2: Q103 Q108 Q115 Q121 Q127 Q133 Q139 Q147 Q155 Q163 Q169 Q177.
+     À mão: reg. D1 Q083 (texto parcial; a imagem inteira está certa), reg. D2 Q167 (2ª linha do título cortada), 2ª apl.
+     D2 Q121 (linha recortada como fórmula), 2ª apl. D2 Q111 (texto inteiro como figura). **Ainda com a back** (questão
+     inteira numa imagem só): reg. D2 Q160 Q162 Q164 Q173, 2ª apl. D1 Q060.
 3. **Depois, 1998-2008** (`data/enem/<ano>/regular_D1_CD1.json`, ainda fora de `provas_liberadas.txt`): 665 de 693
    questões com 5 alternativas de texto. Conferir à vista as 12 com o alerta "alternativa sem texto" (alternativas em
    desenho) e as 5 com "alternativa E longa". Textos compartilhados de 2005-2008 em `*_textos_base.json`.

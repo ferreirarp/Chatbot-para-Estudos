@@ -2,10 +2,8 @@
 **Estado:** a back parou em 20/12 por decisão da Roberta. Tudo commitado e enviado. Nada publicado.
 
 **Pedidos abertos da correção (fazer primeiro, nesta ordem sugerida):**
-1. "Pedido da correção (20/12/2026): 2010" (logo abaixo): 1º parágrafo depois do "Questão N" salvo como figura junto
-   com a ponta da faixa cinza do cabeçalho; dezenas de questões nos 4 cadernos (inclui 2ª apl. D1 Q058 e D2 Q111, que
-   eu tinha deixado para a mão: a correção mostrou que são 3+, então é script). Correção de 2010 PARADA. Suspeita
-   (não testada): a faixa em degradê não é descartada em 2010; ver a `FOLGA_CABECALHO` de 2009.
+1. ~~2010~~ **PRONTO em 20/12** (entrada "2010: faixa cinza do Questão N" abaixo). Sobrou, com outra causa: 5 questões
+   inteiras (texto + figura) numa imagem só (regular D2 Q160 Q162 Q164 Q173; 2ª apl. D1 Q060) e 2ª apl. D2 Q111.
 2. "Pedido da correção (20/12/2026): 1998-2008" (logo abaixo): recorte da imagem da questão — faixa "ENEM/98" no topo
    (1998), alternativa E cortada embaixo, texto de apoio compartilhado só na 1ª questão (e o da seguinte no pé da
    anterior), faixa "RASCUNHO" no recorte (2006-2008). 1998 PARADA.
@@ -29,8 +27,8 @@ Ao terminar cada um: marcar "pronto para correção" em `docs/status/correcao.md
 extrator à parte para 1998-2008; prova de 1998-2008 como `regular_D1_CD1` com `area: null`; ordem de 20/12 (segunda →
 2010 → textos de 1998-2008) cumprida; back parada no fim de 20/12.
 
-**Próximo passo exato:** com o sim da Roberta, o "Pedido da correção (20/12/2026): 2010" (só perfis de 2010; testar num
-caderno; conferir 2009 e 2011+ idênticos; ver as figuras que mudarem). Depois o de 1998-2008.
+**Próximo passo exato:** 2010 feito em 20/12. Agora, com o sim da Roberta, o "Pedido da correção (20/12/2026): 1998-2008".
+Depois (a Roberta decide): as 5 questões de 2010 inteiras numa imagem só.
 
 **Outras pendências da back (grandes, em anos já corrigidos à mão; a Roberta decide):** divisória recusada (2011 D2
 p. 4, 2013 PPL D2 p. 22, 2015 PPL D1 p. 28) e páginas sem divisória em 2011-2015; recortes de figura de 2021-2026
@@ -44,6 +42,28 @@ com o gabarito tirado do JSON atual para 2009-2011 em vez dos microdados).
 **Avisos:** `aplicar.py` não conhece `texto_base` nem `*_textos_base.json`. O banco salvo não foi regerado (fica para o
 fechamento da revisão). PDFs em `.cache/enem` (fora do git; baixar com `scripts/ferramentas/baixar_provas.py`; 1998-2008
 em `<ano>/<ano>_amarela.pdf`). `auditar_habilidade.py` (revisão) ainda lê o caminho antigo da matriz (pedido em `revisao.md`).
+
+## 20/12/2026 (back): 2010: faixa cinza do "Questão N" virava figura — PRONTO para correção
+- Causa: a faixa cinza do cabeçalho (e o logotipo do alto) é desenhada como curvas preenchidas cujas caixas passam da
+  margem e descem 55-300 pt abaixo do rótulo. O estruturador só descarta decoração que caiba inteira na faixa do
+  cabeçalho, então ela contava como desenho: virava figura e levava junto o 1º parágrafo (ou a questão marcada como
+  "figura/gráfico" sem ter figura).
+- Conserto (`extrair_prova_regular.py`, `tirar_faixas_da_borda()`, só perfis de 2010 com `FUNDO_2010`): tira da página
+  as curvas preenchidas no cinza da decoração (`CINZA_DECORACAO_2010`: CMYK 30% no regular, RGB na 2ª aplicação) que
+  passam da área do texto (margem ou alto). Os outros anos não passam por esse código.
+- Resultado (4 cadernos; código antigo × novo, gabarito tirado do JSON atual): 73 questões + texto-base T125 (reg. D2)
+  mudaram. 26 viraram só texto (eram "figura" só pela faixa); nas outras o texto do início voltou e a figura ficou só
+  com o desenho. Nenhuma palavra perdida (só "identificar -se" → "identificar-se" em reg. D2 Q109). Vistas à vista as
+  13 com figura que mudou: Q063 (célula a combustível), 2ª apl. Q076 Q081 Q155 certas. Verificador 595 → 594; imagens
+  órfãs 42 → 41. Gravado direto (2010 sem edição em `edicoes.json`; JSON do repositório = extração antiga).
+- Tentado e desfeito: rejeitar em `_alternativas_raster()` a mesma imagem para várias letras (11 questões de 2010 têm as
+  5 "alternativas em imagem" iguais). Piorou reg. D1 Q083 (texto sumia sem alerta) e 2ª apl. D2 Q146. Fica pendente.
+- Para a correção, à mão: reg. D1 Q083 (foto com caixa transparente sobre o texto; sai com "texto difere do PDF"; a
+  imagem inteira está certa); reg. D2 Q167 (2ª linha do título "das Copas do Mundo" cortada no topo da figura e fora
+  do texto); 2ª apl. D2 Q121 (uma linha com travessão recortada como fórmula, com alerta).
+- **Sobrou, outra causa (não investigada):** questão inteira numa imagem só, sem alerta — reg. D2 Q160 Q162 Q164 Q173,
+  2ª apl. D1 Q060 (5: pela regra, script); 2ª apl. D2 Q111 (texto inteiro como figura; perto do rótulo só um traço
+  horizontal em 96 pt e o logotipo em outro cinza).
 
 ## Pedido da correção (20/12/2026): 1998-2008 — recorte da imagem da questão (defeitos repetidos)
 Em 1998 a página mostra a **imagem inteira da questão** (49 de 63 têm `imagem`, sem `blocos`), então o recorte é o que o

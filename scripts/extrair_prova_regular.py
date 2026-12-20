@@ -207,6 +207,16 @@ def tirar_faixas_da_borda(pg) -> None:
                 and o["x1"] - o["x0"] < 0.5 * pg.width and (o["x0"] < X_ESQ - 1 or o["x1"] > X_DIR + 1)]
         if fora:
             pg.objects[tipo] = [o for o in objs if not any(o is f for f in fora)]
+    # faixa cinza do "Questão N" e logotipo do alto: curvas preenchidas no cinza
+    # da decoração que passam da área do texto (pela margem ou pelo alto). A
+    # caixa delas desce 55-300 pt abaixo do rótulo, então não cabiam na faixa do
+    # cabeçalho e viravam "figura", levando junto o 1º parágrafo da questão
+    # (regular D1 Q013, 2ª apl. D2 Q147). Figura de questão não sai da coluna.
+    curvas = pg.objects.get("curve", [])
+    decoracao = [o for o in curvas if o.get("fill") and str(o.get("non_stroking_color")) in CINZA_DECORACAO_2010
+                 and (o["x0"] < X_ESQ - 1 or o["x1"] > X_DIR + 1 or o["top"] < TOPO - 1)]
+    if decoracao:
+        pg.objects["curve"] = [o for o in curvas if not any(o is d for d in decoracao)]
     # imagem que passa da borda da página (regular D2 Q144: figura em 567-1097
     # numa página de 826): conta só a parte visível. Sem isso, a parte dentro
     # da questão ficava abaixo de 30% da caixa e a figura não era vista.
@@ -216,6 +226,9 @@ def tirar_faixas_da_borda(pg) -> None:
             im.update(x0=x0, top=top, x1=x1, bottom=bottom, width=x1 - x0, height=bottom - top)
     tirar_rotulos_2010(pg)
 
+
+# cinza da faixa do "Questão N": 30% de preto (CMYK) no regular, RGB na 2ª aplicação
+CINZA_DECORACAO_2010 = {"(0.0, 0.0, 0.0, 0.3)", "(0.73333, 0.74118, 0.74902)"}
 
 ROTULO_ESCONDIDO_2010 = re.compile(r"Rascunho|(MT|CN|CH|LC)-PROVAI+")
 
