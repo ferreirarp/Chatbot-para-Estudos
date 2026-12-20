@@ -195,4 +195,7 @@
     publicada (aceitável) ou o mesmo erro de chave.
   - Lote 4 (Q31-40): `r2014rea_D1_lote04_Q031_040.py`. Descomplica e Assaad nas 10; nenhuma divergência. Conferido: as 40
     fichas têm recursos e frase de fonte certa. Humanas (Q1-45) termina no lote 5 (Q41-45), seguido de Natureza.
-  - **Retomar aqui:** lote 5 (Q41-50) com `python3 scripts/fichas_enem/ver.py 2014-reaplicacao-D1-CD3 41 50`.
+  - Lote 5 (Q41-50): `r2014rea_D1_lote05_Q041_050.py`. Humanas completa (Q1-45); Natureza começou (Q46-50). Descomplica e
+    Assaad nas 10; Agatha em 48. Nenhuma divergência. Q47: o Descomplica fala em "reflexão total"; a ficha explica que a causa
+    é a refração nas camadas de ar (gabarito A) e registra isso para o professor. 50 fichas conferidas (recursos e fonte).
+  - **Retomar aqui:** lote 6 (Q51-60) com `python3 scripts/fichas_enem/ver.py 2014-reaplicacao-D1-CD3 51 60`.
