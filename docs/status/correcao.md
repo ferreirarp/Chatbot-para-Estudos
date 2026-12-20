@@ -76,6 +76,11 @@ tela de redação avisar que o tema de 2008 é resumo nosso.
      À mão: reg. D1 Q083 (texto parcial; a imagem inteira está certa), reg. D2 Q167 (2ª linha do título cortada), 2ª apl.
      D2 Q121 (linha recortada como fórmula), 2ª apl. D2 Q111 (texto inteiro como figura). **Ainda com a back** (questão
      inteira numa imagem só): reg. D2 Q160 Q162 Q164 Q173, 2ª apl. D1 Q060.
+   - **20/12 (back): 1998-2008, 1ª parte PRONTA para correção** (detalhe em `docs/status/back.md`). Cabeçalho "ENEM/98"
+     fora da imagem (1998 Q01 Q06 Q13 Q24 Q26 Q36 Q50 Q54 Q56 Q63; a Q01 começa em "Observe nas questões 1 e 2...", sem a
+     redação) e do texto (+ Q03 Q09 Q16 Q19 Q30 Q33 Q39 Q42 Q46 Q58 Q60). Faixa "RASCUNHO" fora: 2006 Q20 Q27 Q55, 2007 Q12
+     Q24, 2008 Q31 (2006 Q20 Q55, 2007 Q24 e 2008 Q31 ficaram só texto, sem imagem). 2007 Q37: resto mínimo do quadro no
+     canto de baixo. **Ainda com a back:** alternativa E cortada e texto de apoio compartilhado (itens 2-4 do pedido).
 3. **Depois, 1998-2008** (`data/enem/<ano>/regular_D1_CD1.json`, ainda fora de `provas_liberadas.txt`): 665 de 693
    questões com 5 alternativas de texto. Conferir à vista as 12 com o alerta "alternativa sem texto" (alternativas em
    desenho) e as 5 com "alternativa E longa". Textos compartilhados de 2005-2008 em `*_textos_base.json`.

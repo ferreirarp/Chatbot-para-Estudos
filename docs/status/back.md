@@ -4,7 +4,9 @@
 **Pedidos abertos da correção (fazer primeiro, nesta ordem sugerida):**
 1. ~~2010~~ **PRONTO em 20/12** (entrada "2010: faixa cinza do Questão N" abaixo). Sobrou, com outra causa: 5 questões
    inteiras (texto + figura) numa imagem só (regular D2 Q160 Q162 Q164 Q173; 2ª apl. D1 Q060) e 2ª apl. D2 Q111.
-2. "Pedido da correção (20/12/2026): 1998-2008" (logo abaixo): recorte da imagem da questão — faixa "ENEM/98" no topo
+2. 1998-2008: **1ª parte PRONTA em 20/12** (cabeçalho "ENEM/98" + Q01 com a redação; faixa "RASCUNHO" de 2006-2008;
+   entrada abaixo). Faltam, em rodadas separadas: alternativa E cortada; texto de apoio compartilhado. Pedido original:
+   "Pedido da correção (20/12/2026): 1998-2008" (logo abaixo): recorte da imagem da questão — faixa "ENEM/98" no topo
    (1998), alternativa E cortada embaixo, texto de apoio compartilhado só na 1ª questão (e o da seguinte no pé da
    anterior), faixa "RASCUNHO" no recorte (2006-2008). 1998 PARADA.
 Ao terminar cada um: marcar "pronto para correção" em `docs/status/correcao.md`, com os nomes de figura que mudarem.
@@ -27,7 +29,8 @@ Ao terminar cada um: marcar "pronto para correção" em `docs/status/correcao.md
 extrator à parte para 1998-2008; prova de 1998-2008 como `regular_D1_CD1` com `area: null`; ordem de 20/12 (segunda →
 2010 → textos de 1998-2008) cumprida; back parada no fim de 20/12.
 
-**Próximo passo exato:** 2010 feito em 20/12. Agora, com o sim da Roberta, o "Pedido da correção (20/12/2026): 1998-2008".
+**Próximo passo exato:** 2010 e a 1ª parte de 1998-2008 feitos em 20/12. Com o sim da Roberta: 1998-2008, alternativa E
+cortada (1998 Q02 Q23 Q29 Q32 Q55; 2002 Q13 Q35; 2005 Q26 Q36); depois o texto de apoio compartilhado.
 Depois (a Roberta decide): as 5 questões de 2010 inteiras numa imagem só.
 
 **Outras pendências da back (grandes, em anos já corrigidos à mão; a Roberta decide):** divisória recusada (2011 D2
@@ -42,6 +45,20 @@ com o gabarito tirado do JSON atual para 2009-2011 em vez dos microdados).
 **Avisos:** `aplicar.py` não conhece `texto_base` nem `*_textos_base.json`. O banco salvo não foi regerado (fica para o
 fechamento da revisão). PDFs em `.cache/enem` (fora do git; baixar com `scripts/ferramentas/baixar_provas.py`; 1998-2008
 em `<ano>/<ano>_amarela.pdf`). `auditar_habilidade.py` (revisão) ainda lê o caminho antigo da matriz (pedido em `revisao.md`).
+
+## 20/12/2026 (back): 1998-2008, 1ª parte (cabeçalho de 1998, Q01 com a redação, faixa "RASCUNHO") — PRONTO para correção
+- `extrair_prova_antiga.py`: (1) 1998 `TOPO` 32 → 48 (o cabeçalho "ENEM/98", texto e fios, vai de 19,8 a 45,5; o texto
+  da prova começa em 53). (2) 1998: o título "QUESTÕES OBJETIVAS" conta como fileira separadora no `achar_marcas()`
+  (`fim_do_titulo_objetivas()`): a Q01 começa em "Observe nas questões 1 e 2" e não leva mais a proposta de redação.
+  (3) 2006-2008: `cortar_no_rascunho()` termina a questão logo acima do rótulo "RASCUNHO" (quadrinho + traço + branco) e
+  descarta os pedaços seguintes (2007 Q12 levava o alto da página seguinte). Só ano ≥ 2006: em 1999 p. 3 o "RASCUNHO"
+  fica no meio da página e cortava 113 palavras da Q07.
+- Resultado (código antigo × novo, 1998-2008 inteiros; repositório = extração antiga): 27 questões mudaram, nenhuma
+  palavra perdida além do lixo do cabeçalho ("(1(0îäå" em 21 de 1998; a letra da redação em Q01) e de "RASCUNHO" na
+  alternativa E. 1999-2005 idênticos; `*_textos_base.json` idênticos. 2006 Q20 Q55, 2007 Q24, 2008 Q31 viraram só texto
+  (eram "tabela/fórmula" só pelo quadro do rascunho; imagem apagada). Conferido à vista: 10 imagens de 1998 e as 6 de
+  2006-2008. Verificador 594 → 594.
+- Resto mínimo: 2007 Q37 (o rótulo fica abaixo da área da questão; um traço do quadro aparece no canto de baixo).
 
 ## 20/12/2026 (back): 2010: faixa cinza do "Questão N" virava figura — PRONTO para correção
 - Causa: a faixa cinza do cabeçalho (e o logotipo do alto) é desenhada como curvas preenchidas cujas caixas passam da

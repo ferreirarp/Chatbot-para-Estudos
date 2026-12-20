@@ -50,7 +50,8 @@ CHAVE = "regular_D1_CD1"
 PERFIS = {
     # alt: como a letra da alternativa aparece ("parenteses" = "(A)"; "circulo" = fonte de letras em
     # círculo; "isolada" = letra sozinha com espaço largo depois)
-    1998: {"TOPO": 32, "BASE": 803, "X_ESQ": 28, "X_DIR": 566, "marca": (r"Helvetica-Bold", (10,), r"(\d{1,2})"), "alt": "parenteses"},
+    # 1998: o cabeçalho "ENEM/98" (texto e fios) vai de 19,8 a 45,5; o texto da prova começa em 53
+    1998: {"TOPO": 48, "BASE": 803, "X_ESQ": 28, "X_DIR": 566, "marca": (r"Helvetica-Bold", (10,), r"(\d{1,2})"), "alt": "parenteses"},
     1999: {"TOPO": 45, "BASE": 805, "X_ESQ": 22, "X_DIR": 575, "marca": (r"Arial-Bold", (12,), r"(\d{1,2})"), "alt": "parenteses"},
     2000: {"TOPO": 50, "BASE": 808, "X_ESQ": 22, "X_DIR": 575,
            "marca": (r"Franklin Gothic Heavy|Courier New", (12,), r"(\d{1,2})"), "alt": "parenteses"},
@@ -113,6 +114,13 @@ def zonas_da_pagina(pagina) -> list[tuple]:
             zonas += [(E.X_ESQ, y1, E.X_DIR, E.BASE)] if E.BASE - y1 > 12 else []
             return zonas
     return _zonas_originais(pagina)
+
+
+def fim_do_titulo_objetivas(pagina) -> list[float]:
+    """1998: a proposta de redação e as primeiras questões dividem a página 1; as questões começam
+    no título "QUESTÕES OBJETIVAS". Devolve a base do título (ou nada), usada como separador."""
+    return [l["bottom"] for l in pagina.extract_text_lines()
+            if re.fullmatch(r"QUEST[ÕO]ES\s*OBJETIVAS", l["text"].strip())]
 
 
 def configurar(ano: int) -> None:
@@ -179,7 +187,9 @@ def achar_marcas(ano: int, pdf) -> None:
         vistos.add(a["numero"])
         if ano == 1998:
             # a questão começa na fileira separadora acima do número (o texto de apoio fica acima dele)
-            acima = [y for y in separadores_1998(pdf.pages[ip]) if y < a["top"] - 2]
+            # (ou no título "QUESTÕES OBJETIVAS": sem ele, a Q01 levava a proposta de redação inteira)
+            acima = [y for y in separadores_1998(pdf.pages[ip]) + fim_do_titulo_objetivas(pdf.pages[ip])
+                     if y < a["top"] - 2]
             a = dict(a, top=(max(acima) + 2) if acima else E.TOPO)
         NUMEROS[a["numero"]] = (ip, a["caixa"])
         MARCAS.setdefault(ip, []).append(a)
@@ -243,6 +253,25 @@ def mover_inicios(pdf, questoes: list[dict]) -> int:
                 continue
             break
     return mudou
+
+
+RE_RASCUNHO = re.compile(r"(?i)R\s*A\s*S\s*C\s*U\s*N\s*H\s*O")
+
+
+def cortar_no_rascunho(pdf, questoes: list[dict]) -> None:
+    """2006-2008: depois da alternativa E vem a faixa "RASCUNHO" (quadrinho com a palavra e um traço até
+    a margem) e um espaço em branco. A questão termina logo acima dela; pedaços seguintes (ex.: 2007
+    Q12, o alto da página seguinte, com a borda do quadro da Q13) saem."""
+    for q in questoes:
+        for k, (ip, r) in enumerate(q["pedacos"]):
+            pg = pdf.pages[ip]
+            achados = [m for m in pg.search(RE_RASCUNHO, regex=True)
+                       if r[0] - 2 <= m["x0"] and m["x1"] <= r[2] + 2 and r[1] < m["top"] < r[3]]
+            if not achados:
+                continue
+            topo = min(m["top"] for m in achados) - 4  # o quadrinho sobe ~2,5 pt acima da palavra
+            q["pedacos"] = q["pedacos"][:k] + ([(ip, (r[0], r[1], r[2], topo))] if topo - r[1] > 5 else [])
+            break
 
 
 def cabecalhos_antigos(pagina) -> list[dict]:
@@ -412,6 +441,8 @@ def processar(ano: int, saida_raiz: Path) -> Path:
     questoes = E.segmentar(pdf)
     if mover_inicios(pdf, questoes):
         questoes = E.segmentar(pdf)  # de novo, com os inícios corrigidos
+    if ano >= 2006:  # 1999 p. 3: "RASCUNHO" no meio da página, com texto da Q07 abaixo dele
+        cortar_no_rascunho(pdf, questoes)
 
     pasta = saida_raiz / str(ano)
     saida, alertas_gerais = [], []
