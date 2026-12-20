@@ -131,4 +131,18 @@
     65 (5 grupos), 69.
   - Contas refeitas em Python: Q64 (quantidade de movimento e energia em D e E), Q68 (30° → 20,9° e 15,3°), Q70 (pH 4).
   - Q61 (dificílima): a escolha entre árvores 2 e 5 depende de "cera = Cerrado, espinhos = semiárido"; conferir na revisão.
-  - **Retomar aqui:** lote 8 (Q71-80) com `python3 scripts/fichas_enem/ver.py 2014-regular-D1-CD1 71 80`.
+- 20/12/2026: **2014 regular D1: fichas Q71-80 escritas** (`r2014reg_D1_lote08_Q071_080.py`, CN). `comentarios.py`: 0 erro.
+  - Links: Descomplica e Assaad nas 10 (Assaad `?p=` com título "Questão NN, caderno azul" na busca); Agatha em Q73, 76, 78, 79, 80
+    (Q74: página do Agatha com título e endereço trocados; não usada). Nenhuma divergência de gabarito.
+  - Figuras conferidas: Q71, 72, 74 (heredograma recontado), 79, 80. Contas: Q76 (Wien, ~9,3 µm), Q79 (25 L; 55 = II+III ou I+V).
+- 20/12/2026: **2014 regular D1 (CD1): 90 fichas prontas** (lote 9 `r2014reg_D1_lote09_Q081_090.py`). `comentarios.py`: 0 erro.
+  Todas `revisado: false`, sem nível de dificuldade, com regra 10. Nada publicado.
+  - Lote 9: Descomplica e Assaad (`?p=28693`...`28684`) nas 10; Agatha em 9 (falta Q85). Nenhuma divergência de gabarito.
+    Contas refeitas: Q83 (20 e 40 mg/kg; 0,07-0,09 mg/L), Q88 (0,9 × 136 = 122,4; distratores 64, 108 = 0,9 × 120, 136, 245 = 0,9 × 272).
+  - Prova inteira: nenhuma divergência de gabarito em 90 questões; varredura sem recados internos no texto do aluno.
+  - **Para a revisão olhar primeiro:** Q34 (usinas nomeadas a partir de pontos sem legenda), Q61 (árvore 2 × 5), Q55 B (origem do 17 280
+    não identificada; a ficha diz isso).
+  - **Retomar aqui (próxima prova):** 2014 regular D2 (CD7), Q91-180. Criar `r2014reg_D2_comum.py` (copiar o do D1 trocando
+    `2014_regular_D1_CD1`/`primeiro-dia`/prefixos `d14d1` → D2/`segundo-dia`/`d14d2`) e seguir em lotes de 10 com
+    `python3 scripts/fichas_enem/ver.py 2014-regular-D2-CD7 91 100`. No D2 há língua estrangeira (Q91-95, inglês e espanhol: chaves
+    "91-ingles", "91-espanhol" etc.) e Matemática (refazer contas em Python).
