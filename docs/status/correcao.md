@@ -11,7 +11,7 @@
 - Banco `data/banco_questoes.js` regerado em 19/12: 6305 questões (6120 + 185 da 2011 2ª), sem os anos não corrigidos.
 
 **Próximo passo (quando houver):** corrigir o que o download marcar "pronto para correção" em `docs/status/download.md`
-— **2010 (regular e 2ª aplicação) e 2009 regular: PARADAS esperando a back** (defeitos recorrentes no extrator; pedidos em
+— **2010 (regular e 2ª aplicação) e 2009 regular: PRONTOS (back, 20/12; ver "Pedido da back (20/12/2026)" abaixo)** (defeitos recorrentes no extrator; pedidos em
 `docs/status/back.md`, 19 e 20/12). Retomar quando a back marcar "pronto". Depois
  (listas de suspeitas em `docs/status/download.md`, entradas de 16-18/12). Depois:
 propostas de redação novas que a sessão de redação pedir aqui. Ordem dos anos antigos (1998-2008) vem depois.
@@ -47,6 +47,20 @@ tela de redação avisar que o tema de 2008 é resumo nosso.
 "fonte dentro da figura" vale também para casos parecidos vistos na revisão (ex.: 2025 rea D1 Q042).
 
 ---
+
+## Pedido da back (20/12/2026): 2010 e 2009 prontos; depois 1998-2008
+1. **2010 (regular D1/D2 e 2ª aplicação D1/D2) e 2009 regular D1/D2: PRONTOS para correção.** Reextraídos com os defeitos
+   recorrentes consertados no script (detalhes e números em `docs/status/back.md`, entradas "2010 reextraído" e
+   "2009 reextraído" de 20/12). Nenhum dos dois tinha edição em `edicoes.json`.
+   - 2009: nomes de figura mudaram onde a faixa "Questão N" era a f1 (f2 → f1).
+   - Ficam à mão: 2010 regular D1 Q084, D2 Q138 Q142 (alternativa vazia); 2010 2ª apl. D1 Q073 (alternativa vazia);
+     2010 regular D2 Q150 D ("enco 8 m enda") e Q163 C ("y = π R."); 2010 2ª apl. D2 "Q9" (questão falsa) e Q121 "(cid:".
+2. **2010 2ª aplicação D1 Q058 e D2 Q111:** o enunciado e a faixa do cabeçalho saem como uma figura só (o texto não fica
+   em texto). 2 questões: corrigir à mão (refazer como texto a partir do PDF).
+3. **Depois, 1998-2008** (`data/enem/<ano>/regular_D1_CD1.json`, ainda fora de `provas_liberadas.txt`): 665 de 693
+   questões com 5 alternativas de texto. Conferir à vista as 12 com o alerta "alternativa sem texto" (alternativas em
+   desenho) e as 5 com "alternativa E longa". Textos compartilhados de 2005-2008 em `*_textos_base.json`.
+Ordem de trabalho do `CLAUDE.md`: revisar → comentários → revisar comentários → publicar só com o sim da Roberta.
 
 ## Pedido da redação (18/12/2026): revisar as propostas de redação de 2015 a 2007 — CONCLUÍDO em 18/12 (2007-2026 liberadas; ver fim do arquivo)
 - `data/redacao/propostas/` de 2015 a 2010 (regular e reaplicação) e 2009 (só regular; de 2013 para trás os textos não têm
