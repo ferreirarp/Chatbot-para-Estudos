@@ -183,5 +183,7 @@
   Scripts: `scripts/fichas_enem/r2014rea_D1_comum.py` (cópia do comum de 2015 rea, prefixos `14r1`) e
   `r2014rea_D1_lote01_Q001_010.py`. Descomplica ("prova cinza do primeiro dia do Enem 2014 Segunda Aplicação") e Assaad
   ("caderno branco (3) do ENEM 2014 PPL") nas 10, com a mesma numeração do banco; Agatha em 2 e 4. Nenhuma divergência.
-  - **Retomar aqui:** lote 2 (Q11-20) com `python3 scripts/fichas_enem/ver.py 2014-reaplicacao-D1-CD3 11 20`.
-    Chaves em texto ("11"); `prof(k, objetivo, facilita, dificulta, extra)` sem habilidade.
+  - Lote 2 (Q11-20): `r2014rea_D1_lote02_Q011_020.py`. Descomplica nas 10; Assaad em 9; Agatha em 13, 19, 20. Nenhuma
+    divergência com o gabarito oficial, mas duas resoluções discordam e ficaram fora dos recursos (nota ao professor):
+    Q12 (Agatha diz A; oficial D) e Q19 (Assaad diz A; oficial C). Q11: a prova grafa "Hawls" (a ficha corrige para Rawls).
+  - **Retomar aqui:** lote 3 (Q21-30) com `python3 scripts/fichas_enem/ver.py 2014-reaplicacao-D1-CD3 21 30`.
