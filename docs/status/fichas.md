@@ -223,8 +223,12 @@
   de dificuldade (decisão de 14/12). Regra 10 nos 10 (habilidades H3-H29 vindas do banco).
   - Links: Descomplica nas 10 (letra visível); Assaad em 9 (Q2 não apareceu). Q4: o Projeto Agatha marca E porque usa outra ordem
     de alternativas ("conhecimento inabalável" = D no azul); não usado. Nenhuma divergência de gabarito.
-  - **Retomar aqui:** lote 2 (Q11-20) com `python3 scripts/fichas_enem/ver.py 2014-regular-D1-CD1 11 20`; buscar o início do enunciado
-    + "ENEM 2014" (o Descomplica aparece quase sempre; endereços da Assaad `?p=268xx` descem 1 por questão a partir de Q3 = 26849).
 - 20/12/2026: sessão session_01JkFeWmsaU8UkMH6vDV4rc5 (redação 1998-2006) **encerrada**; nada em andamento, tudo no GitHub. Os
   comentários de redação estão completos (1998-2026); só voltar a eles quando a revisão pedir ajustes (ver "Redação — resumo
   para retomar" acima).
+- 20/12/2026: **2014 regular D1: fichas Q11-20 escritas** (`r2014reg_D1_lote02_Q011_020.py`). `comentarios.py`: 0 erro.
+  - Links: Descomplica nas 10; Assaad em 9 (Q11: o `?p=` que apareceu não bate com a sequência, não usado); Agatha em Q11, 15, 18, 19.
+    Nenhuma divergência de gabarito. Q16: alternativas são fotos (conferidas à vista; C = mãos modelando panela de barro).
+  - **Retomar aqui:** lote 3 (Q21-30) com `python3 scripts/fichas_enem/ver.py 2014-regular-D1-CD1 21 30`; buscar início do enunciado
+    + "ENEM 2014" (Descomplica quase sempre; Assaad `?p=` em blocos que descem 1 por questão: Q3-10 = 26849-26842, Q12-15 =
+    27373-27370, Q16-20 = 27382-27378; confirmar pelo resumo da busca).
