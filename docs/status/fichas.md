@@ -154,5 +154,8 @@
   - Lote 4 (Q116-125): `r2014reg_D2_lote04_Q116_125.py`. Descomplica e Assaad nas 10; Agatha em 119, 121, 124.
     Q116: página do Descomplica sem a letra visível (`sem_letra`); um resumo de busca sugeria C, mas o gabarito oficial é D
     (impacto social × ganho técnico), e a ficha explica a diferença. Nenhuma divergência nas demais.
-  - **Retomar aqui:** lote 5 (Q126-135) com `python3 scripts/fichas_enem/ver.py 2014-regular-D2-CD7 126 135`.
-    Copiar constantes de taxonomia do lote 4.
+  - Lote 5 (Q126-135): `r2014reg_D2_lote05_Q126_135.py`. Descomplica e Assaad nas 10; Agatha em 126, 127, 128.
+    Nenhuma divergência de gabarito. Q126 foi descartada da nota pelo INEP (TRI não convergiu): nota ao professor na ficha.
+    Linguagens do D2 completa (Q91-135, 55 fichas). Conferi as paráfrases de habilidade das 55 contra o banco: todas fiéis.
+  - **Retomar aqui:** Matemática, lote 6 (Q136-145) com `python3 scripts/fichas_enem/ver.py 2014-regular-D2-CD7 136 145`.
+    Refazer as contas em Python antes de escrever (regras 6 e 7); taxonomia da área MT em `data/enem/taxonomia.json`.
