@@ -232,3 +232,4 @@
   - **Retomar aqui:** lote 3 (Q21-30) com `python3 scripts/fichas_enem/ver.py 2014-regular-D1-CD1 21 30`; buscar início do enunciado
     + "ENEM 2014" (Descomplica quase sempre; Assaad `?p=` em blocos que descem 1 por questão: Q3-10 = 26849-26842, Q12-15 =
     27373-27370, Q16-20 = 27382-27378; confirmar pelo resumo da busca).
+- 20/12/2026 (correção) · **pedido da Roberta:** 2011 2ª aplicação D2 Q163 teve o gabarito trocado de B (oficial) para **D** (1/4: mesma altura e raio dobrado → volume 4 vezes maior; razão C₁/C₂ = 1/4). No comentário dessa questão, explicar ao aluno que o gabarito oficial do INEP era B, que a conta dá D e que o INEP descartou o item da nota. Ainda não há ficha dessa prova; vale quando ela for comentada.
