@@ -18,7 +18,8 @@ os anos, o texto depois da alternativa E que volta à margem passa para a quest�
 **Próximo passo exato:** ordem da Roberta (20/12): (1) tipo `segunda` — FEITO; (2) defeitos de 2010 (pendência 4) —
 FEITO em 20/12 (entrada "20/12/2026 (back): 2010 reextraído" abaixo); (3) textos compartilhados de 1998-2008
 (pendência 1) — FEITO em 20/12 (entrada "20/12/2026 (back): textos compartilhados de 2005-2008"). Ordem da Roberta
-cumprida; próximo da back: pendência 2 (1998-2008 sem 5 alternativas) ou o pedido de 2009 da correção, a escolher.
+cumprida. Depois, a Roberta escolheu o pedido de 2009 da correção — FEITO em 20/12 (entrada "20/12/2026 (back):
+2009 reextraído"). Próximo da back: pendência 2 (1998-2008 sem 5 alternativas), esperando o sim da Roberta.
 Plano da etapa 2 (2010), ainda não começado: consertar no `extrair_prova_regular.py` os 4 defeitos do pedido da
 correção — (a) 2ª linha da alternativa indo para a seguinte, (b) "Rascunho" na alternativa E, (c) "_" de linha
 sublinhada no texto, (d) rodapé e números soltos — só nos perfis de 2010 ("2010a", "2010b", "2010r", com
@@ -43,6 +44,29 @@ Também aberto (correção, 20/12): 2009 regular D1 págs. 16 e 25 lidas como 1 
 **Avisos:** `aplicar.py` não conhece `texto_base` nem `*_textos_base.json`. O banco salvo não foi regerado
 (fica para o fechamento da revisão). PDFs em `.cache/enem` (fora do git): 1998-2008 em `<ano>/<ano>_amarela.pdf`.
 `auditar_habilidade.py` (revisão) ainda lê o caminho antigo da matriz (pedido em `revisao.md`).
+
+## 20/12/2026 (back): 2009 reextraído — pedido da correção (pág. 16 e 25; faixa "Questão N")
+- Colunas misturadas: as páginas 5, 16 e 25 do D1 não têm o corredor no lugar de sempre (coluna da esquerda até
+  x 305, ou a da direita começando em 299) e saíam em uma coluna. Perfil "2009" com `CORREDOR_DE_RESERVA`: se mais
+  da metade da página fica em largura total, usa o corredor medido na página (`corredor_da_pagina`) quando ele
+  deixa a página em 2 colunas. Só essas 3 páginas mudam. A pág. 5 (Q12-Q14) não estava no pedido; tinha o mesmo defeito.
+- A linha entre as colunas de 2009 é um retângulo fino (x 297 ou 316), não uma linha: virava "desenho" dentro da
+  coluna (D1 Q42: alternativa E salva como imagem). `tirar_divisoria_desenhada()` tira esses retângulos em 2009.
+- Faixa "Questão N" como 1ª figura (54 questões, com a D1 Q045): a caixa sobe até 3,6 pt acima do texto e a
+  faixa descartada só cobria 3 pt. `FOLGA_CABECALHO` = 4 pt no perfil de 2009 (outros anos: 3, sem mudança). 54 → 0.
+  Em 39 questões a faixa era a única "figura" (classificada como fórmula): passam a ser só texto (sem imagem).
+  **Nomes de figura:** onde a faixa era a f1, as figuras seguintes foram renumeradas (f2 → f1). 2009 não tem edição
+  em `edicoes.json`, então nada aponta para os nomes antigos. 93 imagens antigas apagadas.
+- Alternativas de texto pela leitura linha a linha (`ALTERNATIVAS_POR_LINHA`, antes só em 2010) agora também em
+  2009. Critério refeito: troca se alguma alternativa saiu vazia ou se as primeiras letras (até 6, sem algarismos
+  nem índices) diferem. Assim "CO₂", frações e "10 doses. Rascunho" não disparam a troca. Questão só de texto sem 5
+  alternativas (D2 Q154, alternativas em grade) também passa pelo estruturador em 2009-2010.
+- Resultado 2009: D1 Q12 Q13 Q14 Q42 Q43 Q44 Q45 Q73 Q74 Q75 com 5 alternativas e sem alerta (antes Q42 e Q73 vazias,
+  Q43-Q45 e Q75 entrelaçadas). Conferidas à vista as 5 que perderam a imagem por serem só texto (Q42 Q44 Q72 Q74 Q75).
+- 2010 refeito com o critério novo: igual ao commit anterior, menos 2010 regular D2 Q163 C ("y = π R.", espaço a
+  mais; conferir à mão) e 2ª apl. D2 "Q9" (a falsa) agora com "alternativas incompletas: conferir".
+- Sem mudança fora de 2009-2010: 2011 (4 provas), 2017 (D1, D2) e 1998-2008 idênticos ao código anterior.
+- Verificador: 667 → 656 pendências.
 
 ## 20/12/2026 (back): textos compartilhados de 2005-2008 montados (pendência 1)
 - O trecho do `estruturar_questoes.py` que grava os textos-base virou a função `gravar_textos_base()` (mesmo código;
@@ -607,4 +631,7 @@ retoma (figuras: 167 questões a conferir à vista).
   Q153 Q154 Q155 Q156 Q157 Q164 Q167 Q170 Q172 Q175 Q177 Q178 (sinal: 1º bloco figura com largura/altura > 2,5 e
   altura < 120 px). Com isso a correção de 2009 também fica PARADA até a reextração (para não editar duas vezes).
   Vistos também: D1 Q013 figura cortada em cima; D1 Q014 figura com texto de outra questão (página larga).
+- **2009 D1 pág. 16 e 25 pronto (back, 20/12/2026).** Também a faixa "Questão N" (54 questões, nenhuma sobrou) e a
+  pág. 5 (Q12-Q14, mesmo defeito). D1 Q013 e Q014 ficaram corretas depois do conserto da pág. 5 (conferir). Nomes de
+  figura mudaram onde a faixa era a f1; detalhes na entrada "20/12/2026 (back): 2009 reextraído".
 

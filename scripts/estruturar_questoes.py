@@ -1151,17 +1151,26 @@ def estruturar(pdf, q: dict, pasta_img: Path, prefixo: str) -> dict:
             else:
                 alternativas[letra] = " ".join(d.strip() for _, t, d in itens).strip()
             ultima = letra
-    if ex.FUNDO_2010 and not alt_img:
-        # 2010: linhas tão juntas que a caixa de uma linha encosta na da
+    if ex.ALTERNATIVAS_POR_LINHA and not alt_img:
+        # 2009-2010: linhas tão juntas que a caixa de uma linha encosta na da
         # seguinte; a divisão pela faixa vazia entre as letras errava e a 2ª
         # linha de uma alternativa ia para o começo da seguinte (ou a deixava
         # vazia). Sem alternativa em desenho, vale a leitura linha a linha do
         # extrator (a linha que começa com a letra abre a alternativa).
         bruto = ex.texto_da_questao(pdf, q)[1]
-        # índices e expoentes contam como algarismos comuns ("10⁹" = "109")
-        palavras = lambda t: re.findall(r"[^\W_]+", t.translate(NORMALIZA).lower())[:2]
-        if sorted(bruto) == list("ABCDE") and all(bruto.values()) and \
-                any(palavras(bruto[L]) != palavras(alternativas.get(L, "")) for L in "ABCDE"):
+        # Troca se alguma alternativa saiu vazia ou se o começo (só as letras, sem
+        # algarismos, índices nem pontuação) difere. Algarismos ficam de fora: a
+        # leitura linha a linha solta índices e frações ("CO₂" vira "CO ... 2",
+        # "1/2" vira ". 2"), e alternativa só de números não é comparada.
+        def letras(t):
+            return re.sub(r"[\W\d_]", "", t.translate(NORMALIZA)).lower()
+
+        def difere(a, b):  # compara até 6 letras, no máximo o tamanho da mais curta
+            a, b = letras(a), letras(b)
+            n = min(6, len(a), len(b))
+            return n > 0 and a[:n] != b[:n]
+        if sorted(bruto) == list("ABCDE") and all(bruto.values()) and any(
+                not alternativas.get(L) or difere(bruto[L], alternativas[L]) for L in "ABCDE"):
             alternativas = dict(bruto)
     for L, t in alternativas.items():  # título de seção colado na última alternativa
         alternativas[L] = re.sub(r"\s*Questões de \d+ a \d+\s*(\(opção [a-zçê]+\))?\s*$", "", t)
@@ -1272,7 +1281,10 @@ def main() -> None:
         lingua = ("ingles" if vistos[n] == 1 else "espanhol") if ex.questao_de_lingua(a.ano, a.dia, n) else None
         k = str(n) + (f"-{lingua}" if lingua else "")
         alvo = por_chave.get(k)
-        if not alvo or not alvo["imagem"] or (pedidas and k not in pedidas and str(n) not in pedidas):
+        # 2009-2010: questão só de texto sem as 5 alternativas (alternativas em grade,
+        # 2009 D2 Q154) também passa por aqui, que lê a grade pela posição das letras
+        grade = ex.ALTERNATIVAS_POR_LINHA and alvo is not None and len(alvo["alternativas"]) != 5
+        if not alvo or not (alvo["imagem"] or grade) or (pedidas and k not in pedidas and str(n) not in pedidas):
             continue
         prefixo = f"{chave}_Q{n:03d}" + (f"_{lingua}" if lingua else "")
         res = estruturar(pdf, q, pasta / "img" / "blocos", prefixo)

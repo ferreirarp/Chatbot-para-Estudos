@@ -86,7 +86,8 @@ PERFIS = {
     # linha entre as colunas; texto de ~43 a ~736, rodapé em 746; corredor vazio
     # entre as colunas em x = 288-307. Só vale até 2009 (o "2010r" tem a mesma largura).
     "2009": {"largura": 595.0, "TOPO": 38.0, "BASE": 741.0, "X_ESQ": 30.5, "X_DIR": 562.0,
-             "DIVISORIA": (290.0, 305.0), "COM_LINHA_DIVISORIA": False, "ate_ano": 2009},
+             "DIVISORIA": (290.0, 305.0), "COM_LINHA_DIVISORIA": False, "ate_ano": 2009,
+             "CORREDOR_DE_RESERVA": True, "ALTERNATIVAS_POR_LINHA": True, "FOLGA_CABECALHO": 4.0},
     # 2014 3ª aplicação (medido em 16/12/2026): A4 (595 x 842). Código e "2014"
     # no alto (45-62), linha decorativa em 71,8, texto a partir de ~84; rodapé
     # com linha em 788 e texto em 793. Linha entre colunas em x = 297,5 (73-786)
@@ -106,17 +107,17 @@ PERFIS = {
     # mesmo leiaute deslocado ~2,5 pt (linha em x = 306,9).
     "2010a": {"largura": 608.9, "TOPO": 75.0, "BASE": 779.0, "X_ESQ": 41.0, "X_DIR": 568.0,
               "DIVISORIA": (299.4, 309.4), "COM_LINHA_DIVISORIA": True, "ate_ano": 2010,
-              "BOLINHAS": True, "FUNDO_2010": True},
+              "BOLINHAS": True, "FUNDO_2010": True, "ALTERNATIVAS_POR_LINHA": True},
     "2010b": {"largura": 613.9, "TOPO": 78.0, "BASE": 782.0, "X_ESQ": 43.5, "X_DIR": 570.5,
               "DIVISORIA": (301.9, 311.9), "COM_LINHA_DIVISORIA": True, "ate_ano": 2010,
-              "BOLINHAS": True, "FUNDO_2010": True},
+              "BOLINHAS": True, "FUNDO_2010": True, "ALTERNATIVAS_POR_LINHA": True},
     # 2ª aplicação 2010: A4 (595 x 842); código "*azul75sab2*" em 50 e "2010"
     # em 72-82, texto 87-783, rodapé em 791; linha em x = 297,4-297,9.
     # Toda página tem uma moldura (curva 29-567 x 83-789) e algumas páginas de 2 colunas
     # não têm a linha divisória (D2 p. 12): essas são lidas pelo corredor vazio.
     "2010r": {"largura": 595.0, "TOPO": 84.0, "BASE": 787.0, "X_ESQ": 35.0, "X_DIR": 563.0,
               "DIVISORIA": (292.7, 302.7), "COM_LINHA_DIVISORIA": True, "ate_ano": 2010,
-              "CORREDOR_SEM_LINHA": True, "FUNDO_2010": True},
+              "CORREDOR_SEM_LINHA": True, "FUNDO_2010": True, "ALTERNATIVAS_POR_LINHA": True},
     "2024": {"largura": 636.6, "TOPO": 95.0, "BASE": 780.0, "X_ESQ": 50.0, "X_DIR": 578.0,
              "DIVISORIA": (311.5, 324.5), "COM_LINHA_DIVISORIA": False},
 }
@@ -125,12 +126,16 @@ PERFIS = {
 CORREDOR_ADAPTATIVO = False  # 2025+: o corredor entre colunas muda de página para página
 CORREDOR_SEM_LINHA = False  # página sem linha divisória (num perfil com linha) é lida pelo corredor vazio
 BOLINHAS = False  # 2010 regular: letras das alternativas desenhadas e fundo de página (ver Documento)
+FOLGA_CABECALHO = 3.0  # quanto a caixa do "Questão N" sobe acima do texto dele (2009: até 3,6 pt)
+ALTERNATIVAS_POR_LINHA = False  # 2009-2010: alternativas de texto pela leitura linha a linha quando o estruturador erra
+CORREDOR_DE_RESERVA = False  # 2009: página com as colunas deslocadas usa o corredor medido nela
 FUNDO_2010 = False  # 2010: faixas decorativas na borda da página e limpeza do texto (só perfis de 2010)
 
 
 def configurar_geometria(pdf, ano: int | None = None) -> str:
     """Escolhe o perfil pelo tamanho da página e ajusta as constantes."""
-    global TOPO, BASE, X_ESQ, X_DIR, DIVISORIA, COM_LINHA_DIVISORIA, CORREDOR_ADAPTATIVO, BOLINHAS, CORREDOR_SEM_LINHA, FUNDO_2010
+    global TOPO, BASE, X_ESQ, X_DIR, DIVISORIA, COM_LINHA_DIVISORIA, CORREDOR_ADAPTATIVO, BOLINHAS, CORREDOR_SEM_LINHA, FUNDO_2010, \
+        CORREDOR_DE_RESERVA, ALTERNATIVAS_POR_LINHA, FOLGA_CABECALHO
     CORREDOR_ADAPTATIVO = bool(ano and ano >= 2025)
     # largura mais comum entre as páginas: capa, redação ou uma página avulsa de
     # outro tamanho (2009 D2: só a 2ª página tem 566 pt) não enganam a escolha
@@ -146,6 +151,9 @@ def configurar_geometria(pdf, ano: int | None = None) -> str:
     DIVISORIA, COM_LINHA_DIVISORIA = perfil["DIVISORIA"], perfil["COM_LINHA_DIVISORIA"]
     BOLINHAS = perfil.get("BOLINHAS", False)
     FUNDO_2010 = perfil.get("FUNDO_2010", False)
+    CORREDOR_DE_RESERVA = perfil.get("CORREDOR_DE_RESERVA", False)
+    ALTERNATIVAS_POR_LINHA = perfil.get("ALTERNATIVAS_POR_LINHA", False)
+    FOLGA_CABECALHO = perfil.get("FOLGA_CABECALHO", 3.0)
     CORREDOR_SEM_LINHA = perfil.get("CORREDOR_SEM_LINHA", False)
     if COM_LINHA_DIVISORIA and not any(
             DIVISORIA[0] < l["x0"] < DIVISORIA[1] and abs(l["x1"] - l["x0"]) < 1 and l["bottom"] - l["top"] > 300
@@ -170,6 +178,21 @@ class Documento:
         if FUNDO_2010:
             for pg in self.pages:
                 tirar_faixas_da_borda(pg)
+        if CORREDOR_DE_RESERVA:
+            for pg in self.pages:
+                tirar_divisoria_desenhada(pg)
+
+
+def tirar_divisoria_desenhada(pg) -> None:
+    """2009: a linha entre as colunas vem desenhada como retângulo fino (x 297 ou
+    316, da altura da página), não como linha. Não é conteúdo de questão: no
+    recorte de uma coluna ela virava "desenho" (2009 D1 Q42: a alternativa E
+    inteira salva como imagem por causa dela)."""
+    rects = pg.objects.get("rect", [])
+    fora = [r for r in rects if r["x1"] - r["x0"] < 2 and r["bottom"] - r["top"] >= 0.6 * (BASE - TOPO)
+            and X_ESQ + 100 < r["x0"] < X_DIR - 100]
+    if fora:
+        pg.objects["rect"] = [r for r in rects if not any(r is f for f in fora)]
 
 
 def tirar_faixas_da_borda(pg) -> None:
@@ -399,11 +422,28 @@ def eh_moldura(o) -> bool:
             and o["bottom"] - o["top"] >= 0.9 * (BASE - TOPO))
 
 
-def zonas_por_corredor(pagina) -> list[tuple[float, float, float, float]]:
+def _largura_total(zonas) -> float:
+    """Altura somada das zonas de largura total (página lida em uma coluna)."""
+    return sum(z[3] - z[1] for z in zonas if z[2] - z[0] > 0.7 * (X_DIR - X_ESQ))
+
+
+def zonas_por_corredor(pagina, corredor=None) -> list[tuple[float, float, float, float]]:
     """Sem linha divisória: tudo o que atravessa o corredor entre as colunas
     (linha de texto ou figura de largura total) marca uma faixa de largura
     total; o resto da página é lido em duas colunas."""
-    g0, g1 = corredor_da_pagina(pagina) if CORREDOR_ADAPTATIVO else DIVISORIA
+    if corredor is None and CORREDOR_DE_RESERVA:
+        # 2009 D1 p. 16 e 25: as colunas estão deslocadas (texto da esquerda até
+        # x 305, ou o da direita começando em 299) e invadem o corredor fixo; a
+        # página saía inteira em uma coluna, com as linhas das duas misturadas.
+        # Se mais da metade da página fica em largura total, tenta o corredor
+        # medido nela e fica com ele se a página passar a ter duas colunas.
+        fixas = zonas_por_corredor(pagina, DIVISORIA)
+        if _largura_total(fixas) > 0.5 * (BASE - TOPO):
+            medidas = zonas_por_corredor(pagina, corredor_da_pagina(pagina))
+            if _largura_total(medidas) < 0.5 * _largura_total(fixas):
+                return medidas
+        return fixas
+    g0, g1 = corredor or (corredor_da_pagina(pagina) if CORREDOR_ADAPTATIVO else DIVISORIA)
     bloqueios = []
     for c in pagina.chars:
         # folga de 1,5 pt: texto alinhado à direita termina encostado no corredor
@@ -765,7 +805,8 @@ def faixas_de_cabecalho(pdf, q: dict) -> list[tuple]:
     base, x0, x1) para os das outras questões nas mesmas páginas, que só valem
     na coluna deles. Em 2009 a caixa do "Questão n" começa 2,5-3,6 pt acima do
     texto e a borda de cima cai no fim da questão anterior."""
-    faixas = [(ip, h["top"] - 3, h["bottom"] + 8) for ip, h in q["cabecalhos"]]
+    # 2009: com folga de 3 pt, a caixa de 54 questões ficava fora e virava a 1ª figura
+    faixas = [(ip, h["top"] - FOLGA_CABECALHO, h["bottom"] + 8) for ip, h in q["cabecalhos"]]
     meia = (X_DIR - X_ESQ) / 2
     for ip in sorted({ip for ip, _ in q["pedacos"]}):
         faixas += [(ip, h["top"] - 5, h["bottom"] + 8, h["x0"] - 5, h["x0"] + meia)

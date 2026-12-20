@@ -23,7 +23,6 @@
     "anulada": false,
     "texto_base": null,
     "elementos_visuais": [
-      "formula",
       "imagem"
     ],
     "imagem": "img/regular_D1_CD1_Q001.png",
@@ -34,11 +33,6 @@
       "gabarito": "https://download.inep.gov.br/microdados/microdados_enem_2009.zip"
     },
     "blocos": [
-      {
-        "tipo": "figura",
-        "imagem": "img/blocos/regular_D1_CD1_Q001_f1.png",
-        "motivo": "figura"
-      },
       {
         "tipo": "texto",
         "texto": "A atmosfera terrestre é composta pelos gases\nnitrogênio (N₂) e oxigênio (O₂), que somam cerca de 99%,\ne por gases traços, entre eles o gás carbônico (CO₂), vapor\nde água (H₂O), metano (CH₄), ozônio (O₃) e o óxido nitroso\n(N₂O), que compõem o restante 1% do ar que respiramos.\nOs gases traços, por serem constituídos por pelo menos\ntrês átomos, conseguem absorver o calor irradiado pela\nTerra, aquecendo o planeta. Esse fenômeno, que acontece\nhá bilhões de anos, é chamado de efeito estufa. A partir da\nRevolução Industrial (século XIX), a concentração de\ngases traços na atmosfera, em particular o CO₂, tem\naumentado significativamente, o que resultou no aumento\nda temperatura em escala global. Mais recentemente,\noutro fator tornou-se diretamente envolvido no aumento da\nconcentração de CO₂ na atmosfera: o desmatamento.\nBROWN, I. F.; ALECHANDRE, A. S. Conceitos básicos sobre clima,\ncarbono, florestas e comunidades. A.G. Moreira & S.\nSchwartzman. As mudanças climáticas globais e os\necossistemas brasileiros. Brasília: Instituto de Pesquisa\nAmbiental da Amazônia, 2000 (adaptado).\nConsiderando o texto, uma alternativa viável para\ncombater o efeito estufa é"
@@ -73,7 +67,6 @@
     "anulada": false,
     "texto_base": null,
     "elementos_visuais": [
-      "formula",
       "imagem"
     ],
     "imagem": "img/regular_D1_CD1_Q002.png",
@@ -85,17 +78,12 @@
     },
     "blocos": [
       {
-        "tipo": "figura",
-        "imagem": "img/blocos/regular_D1_CD1_Q002_f1.png",
-        "motivo": "figura"
-      },
-      {
         "tipo": "texto",
         "texto": "Analise a figura."
       },
       {
         "tipo": "figura",
-        "imagem": "img/blocos/regular_D1_CD1_Q002_f2.png",
+        "imagem": "img/blocos/regular_D1_CD1_Q002_f1.png",
         "motivo": "figura"
       },
       {
@@ -257,29 +245,14 @@
     "gabarito": "D",
     "anulada": false,
     "texto_base": null,
-    "elementos_visuais": [
-      "formula"
-    ],
-    "imagem": "img/regular_D1_CD1_Q007.png",
-    "texto_fiel": false,
+    "elementos_visuais": [],
+    "imagem": null,
+    "texto_fiel": true,
     "alertas": [],
     "fonte": {
       "prova": "https://download.inep.gov.br/educacao_basica/enem/provas/2009/dia1_caderno1_azul.pdf",
       "gabarito": "https://download.inep.gov.br/microdados/microdados_enem_2009.zip"
-    },
-    "blocos": [
-      {
-        "tipo": "figura",
-        "imagem": "img/blocos/regular_D1_CD1_Q007_f1.png",
-        "motivo": "figura"
-      },
-      {
-        "tipo": "texto",
-        "texto": "Um novo método para produzir insulina artificial\nque utiliza tecnologia de DNA recombinante foi\ndesenvolvido por pesquisadores do Departamento de\nBiologia Celular da Universidade de Brasília (UnB) em\nparceria com a iniciativa privada. Os pesquisadores\nmodificaram geneticamente a bactéria Escherichia coli\npara torná-la capaz de sintetizar o hormônio. O processo\npermitiu fabricar insulina em maior quantidade e em\napenas 30 dias, um terço do tempo necessário para obtê-la\npelo método tradicional, que consiste na extração do\nhormônio a partir do pâncreas de animais abatidos.\nCiência Hoje, 24 abr. 2001. Disponível em: http://cienciahoje.uol.com.br (adaptado).\nA produção de insulina pela técnica do DNA recombinante\ntem, como consequência,"
-      }
-    ],
-    "alternativas_imagem": {},
-    "revisar": []
+    }
   },
   {
     "id": "2009-regular-D1-CD1-Q008",
@@ -410,30 +383,14 @@
     "gabarito": "C",
     "anulada": false,
     "texto_base": null,
-    "elementos_visuais": [
-      "figura/gráfico",
-      "formula"
-    ],
-    "imagem": "img/regular_D1_CD1_Q011.png",
-    "texto_fiel": false,
+    "elementos_visuais": [],
+    "imagem": null,
+    "texto_fiel": true,
     "alertas": [],
     "fonte": {
       "prova": "https://download.inep.gov.br/educacao_basica/enem/provas/2009/dia1_caderno1_azul.pdf",
       "gabarito": "https://download.inep.gov.br/microdados/microdados_enem_2009.zip"
-    },
-    "blocos": [
-      {
-        "tipo": "figura",
-        "imagem": "img/blocos/regular_D1_CD1_Q011_f1.png",
-        "motivo": "figura"
-      },
-      {
-        "tipo": "texto",
-        "texto": "Para que todos os órgãos do corpo humano\nfuncionem em boas condições, é necessário que a\ntemperatura do corpo fique sempre entre 36 ºC e 37 ºC.\nPara manter-se dentro dessa faixa, em dias de muito calor\nou durante intensos exercícios físicos, uma série de\nmecanismos fisiológicos é acionada.\nPode-se citar como o principal responsável pela\nmanutenção da temperatura corporal humana o sistema"
-      }
-    ],
-    "alternativas_imagem": {},
-    "revisar": []
+    }
   },
   {
     "id": "2009-regular-D1-CD1-Q012",
@@ -447,57 +404,7 @@
     "area": "Ciências da Natureza e suas Tecnologias",
     "numero": 12,
     "lingua_estrangeira": null,
-    "enunciado": "Questão 12 Nesse contexto, para conciliar os interesses aparentemente\ncontraditórios entre o progresso social e urbano e a\nSabões são sais de ácidos carboxílicos de\nconservação do meio ambiente, seria razoável\ncadeia longa utilizados com a finalidade de facilitar,",
-    "alternativas": {
-      "A": "impedir a abertura e a pavimentação de rodovias em durante processos de lavagem, a remoção de substâncias de baixa solubilidade em água, por áreas rurais e em regiões preservadas, pois a qualidade de vida e as tecnologias encontradas nos centros urbanos são prescindíveis às populações rurais.",
-      "B": "impedir a abertura e a pavimentação de rodovias em a estrutura de uma molécula de sabão. áreas rurais e em regiões preservadas, promovendo a migração das populações rurais para os centros urbanos, onde a qualidade de vida é melhor.",
-      "C": "permitir a abertura e a pavimentação de rodovias apenas Em solução, os ânions do sabão podem em áreas rurais produtivas, haja vista que nas demais áreas o retorno financeiro necessário para produzir uma melhoria na qualidade de vida da região não é garantido.",
-      "D": "permitir a abertura e a pavimentação de rodovias, desde carboxílico correspondente. Por exemplo, para o estearato de sódio, é estabelecido o seguinte equilíbrio: que comprovada a sua real necessidade e após a realização de estudos que demonstrem ser possível contornar ou compensar seus impactos ambientais.",
-      "E": "permitir a abertura e a pavimentação de rodovias, haja Uma vez que o ácido carboxílico formado é vista que os impactos ao meio ambiente são temporários e podem ser facilmente revertidos com as tecnologias existentes para recuperação de áreas degradadas."
-    },
-    "gabarito": "A",
-    "anulada": false,
-    "texto_base": null,
-    "elementos_visuais": [
-      "figura/gráfico",
-      "formula",
-      "imagem"
-    ],
-    "imagem": "img/regular_D1_CD1_Q012.png",
-    "texto_fiel": false,
-    "alertas": [
-      "1 alternativas no texto (esperado 5); ver a imagem"
-    ],
-    "fonte": {
-      "prova": "https://download.inep.gov.br/educacao_basica/enem/provas/2009/dia1_caderno1_azul.pdf",
-      "gabarito": "https://download.inep.gov.br/microdados/microdados_enem_2009.zip"
-    },
-    "blocos": [
-      {
-        "tipo": "texto",
-        "texto": "Nesse contexto, para conciliar os interesses aparentemente\ncontraditórios entre o progresso social e urbano e a\nSabões são sais de ácidos carboxílicos de\nconservação do meio ambiente, seria razoável"
-      }
-    ],
-    "alternativas_imagem": {},
-    "revisar": [
-      "alternativa continua em outra coluna: conferir",
-      "fórmula recortada como imagem",
-      "texto difere do PDF; faltam: 112223366ACCCCCCHHHHHHHOOOOOOaaaaaaaaaaa; sobram: Nnntt"
-    ]
-  },
-  {
-    "id": "2009-regular-D1-CD1-Q014",
-    "prova": {
-      "ano": 2009,
-      "aplicacao": "regular",
-      "reaplicacao": false,
-      "rotulo_aplicacao": "Aplicação regular",
-      "descricao": "ENEM 2009 · Aplicação regular"
-    },
-    "area": "Ciências da Natureza e suas Tecnologias",
-    "numero": 14,
-    "lingua_estrangeira": null,
-    "enunciado": "pouco solúvel em água e menos eficiente na remoção Questão 14\nde gorduras, o pH do meio deve ser controlado de A eficiência de um processo de conversão de energia\nmaneira a evitar que o equilíbrio acima seja deslocado é definida como a razão entre a produção de energia ou\ntrabalho útil e o total de entrada de energia no processo. A\npara a direita.\nfigura mostra um processo com diversas etapas. Nesse caso,\na eficiência geral será igual ao produto das eficiências das\nCom base nas informações do texto, é correto concluir\netapas individuais. A entrada de energia que não se\nque os sabões atuam de maneira transforma em trabalho útil é perdida sob formas não\nutilizáveis (como resíduos de calor).",
+    "enunciado": "Sabões são sais de ácidos carboxílicos de\ncadeia longa utilizados com a finalidade de facilitar,\ndurante processos de lavagem, a remoção de\nsubstâncias de baixa solubilidade em água, por\nexemplo, óleos e gorduras. A figura a seguir representa\na estrutura de uma molécula de sabão.\nEm solução, os ânions do sabão podem\nhidrolisar a água e, desse modo, formar o ácido\ncarboxílico correspondente. Por exemplo, para o\nestearato de sódio, é estabelecido o seguinte equilíbrio:\nCH (CH ) COO– + H O CH (CH ) COOH + OH–\n3 2 16 2 3 2 16\nUma vez que o ácido carboxílico formado é\npouco solúvel em água e menos eficiente na remoção\nde gorduras, o pH do meio deve ser controlado de\nmaneira a evitar que o equilíbrio acima seja deslocado\npara a direita.\nCom base nas informações do texto, é correto concluir\nque os sabões atuam de maneira",
     "alternativas": {
       "A": "mais eficiente em pH básico.",
       "B": "mais eficiente em pH ácido.",
@@ -505,13 +412,14 @@
       "D": "eficiente em qualquer faixa de pH.",
       "E": "mais eficiente em pH ácido ou neutro."
     },
-    "gabarito": "E",
+    "gabarito": "A",
     "anulada": false,
     "texto_base": null,
     "elementos_visuais": [
-      "figura/gráfico"
+      "formula",
+      "imagem"
     ],
-    "imagem": "img/regular_D1_CD1_Q014.png",
+    "imagem": "img/regular_D1_CD1_Q012.png",
     "texto_fiel": false,
     "alertas": [],
     "fonte": {
@@ -520,13 +428,32 @@
     },
     "blocos": [
       {
+        "tipo": "texto",
+        "texto": "Sabões são sais de ácidos carboxílicos de\ncadeia longa utilizados com a finalidade de facilitar,\ndurante processos de lavagem, a remoção de\nsubstâncias de baixa solubilidade em água, por\nexemplo, óleos e gorduras. A figura a seguir representa\na estrutura de uma molécula de sabão."
+      },
+      {
         "tipo": "figura",
-        "imagem": "img/blocos/regular_D1_CD1_Q014_f1.png",
+        "imagem": "img/blocos/regular_D1_CD1_Q012_f1.png",
         "motivo": "figura"
+      },
+      {
+        "tipo": "texto",
+        "texto": "Em solução, os ânions do sabão podem\nhidrolisar a água e, desse modo, formar o ácido\ncarboxílico correspondente. Por exemplo, para o\nestearato de sódio, é estabelecido o seguinte equilíbrio:"
+      },
+      {
+        "tipo": "figura",
+        "imagem": "img/blocos/regular_D1_CD1_Q012_f2.png",
+        "motivo": "fórmula"
+      },
+      {
+        "tipo": "texto",
+        "texto": "Uma vez que o ácido carboxílico formado é\npouco solúvel em água e menos eficiente na remoção\nde gorduras, o pH do meio deve ser controlado de\nmaneira a evitar que o equilíbrio acima seja deslocado\npara a direita.\nCom base nas informações do texto, é correto concluir\nque os sabões atuam de maneira"
       }
     ],
     "alternativas_imagem": {},
-    "revisar": []
+    "revisar": [
+      "fórmula recortada como imagem"
+    ]
   },
   {
     "id": "2009-regular-D1-CD1-Q013",
@@ -540,53 +467,77 @@
     "area": "Ciências da Natureza e suas Tecnologias",
     "numero": 13,
     "lingua_estrangeira": null,
-    "enunciado": "A abertura e a pavimentação de rodovias em\nzonas rurais e regiões afastadas dos centros urbanos,\npor um lado, possibilita melhor acesso e maior\nintegração entre as comunidades, contribuindo com o\ndesenvolvimento social e urbano de populações\nHINRICHS, R. A. Energia e Meio Ambiente. São Paulo: Pioneira\nThomson Learning, 2003 (adaptado).\ndesenvolvimento social e urbano de populações Aumentar a eficiência dos processos de conversão de energia\nisoladas. Por outro lado, a construção de rodovias pode\nimplica economizar recursos e combustíveis. Das propostas\ntrazer impactos indesejáveis ao meio ambiente, visto seguintes, qual resultará em maior aumento da eficiência geral\ndo processo?\nque a abertura de estradas pode resultar na\nfragmentação de habitats, comprometendo o fluxo A Aumentar a quantidade de combustível para queima na\nusina de força.\ngênico e as interações entre espécies silvestres, além B Utilizar lâmpadas incandescentes, que geram pouco calor\nde prejudicar o fluxo natural de rios e riachos, e muita luminosidade.\nManter o menor número possível de aparelhos elétricos\npossibilitar o ingresso de espécies exóticas em\nem funcionamento nas moradias.\nambientes naturais e aumentar a pressão antrópica D Utilizar cabos com menor diâmetro nas linhas de\ntransmissão a fim de economizar o material condutor.\nsobre os ecossistemas nativos.\nUtilizar materiais com melhores propriedades condutoras\nBARBOSA, N. P. U.; FERNANDES, G. W. A destruição do jardim. Scientific American\nBrasil. Ano 7, número 80, dez. 2008 (adaptado).\nnas linhas de transmissão e lâmpadas fluorescentes nas\nmoradias.",
+    "enunciado": "A abertura e a pavimentação de rodovias em\nzonas rurais e regiões afastadas dos centros urbanos,\npor um lado, possibilita melhor acesso e maior\nintegração entre as comunidades, contribuindo com o\ndesenvolvimento social e urbano de populações\nisoladas. Por outro lado, a construção de rodovias pode\ntrazer impactos indesejáveis ao meio ambiente, visto\nque a abertura de estradas pode resultar na\nfragmentação de habitats, comprometendo o fluxo\ngênico e as interações entre espécies silvestres, além\nde prejudicar o fluxo natural de rios e riachos,\npossibilitar o ingresso de espécies exóticas em\nambientes naturais e aumentar a pressão antrópica\nsobre os ecossistemas nativos.\nBARBOSA, N. P. U.; FERNANDES, G. W. A destruição do jardim. Scientific American\nBrasil. Ano 7, número 80, dez. 2008 (adaptado).\nNesse contexto, para conciliar os interesses aparentemente\ncontraditórios entre o progresso social e urbano e a\nconservação do meio ambiente, seria razoável",
+    "alternativas": {
+      "A": "impedir a abertura e a pavimentação de rodovias em áreas rurais e em regiões preservadas, pois a qualidade de vida e as tecnologias encontradas nos centros urbanos são prescindíveis às populações rurais.",
+      "B": "impedir a abertura e a pavimentação de rodovias em áreas rurais e em regiões preservadas, promovendo a migração das populações rurais para os centros urbanos, onde a qualidade de vida é melhor.",
+      "C": "permitir a abertura e a pavimentação de rodovias apenas em áreas rurais produtivas, haja vista que nas demais áreas o retorno financeiro necessário para produzir uma melhoria na qualidade de vida da região não é garantido.",
+      "D": "permitir a abertura e a pavimentação de rodovias, desde que comprovada a sua real necessidade e após a realização de estudos que demonstrem ser possível contornar ou compensar seus impactos ambientais.",
+      "E": "permitir a abertura e a pavimentação de rodovias, haja vista que os impactos ao meio ambiente são temporários e podem ser facilmente revertidos com as tecnologias existentes para recuperação de áreas degradadas."
+    },
+    "gabarito": "D",
+    "anulada": false,
+    "texto_base": null,
+    "elementos_visuais": [],
+    "imagem": null,
+    "texto_fiel": true,
+    "alertas": [],
+    "fonte": {
+      "prova": "https://download.inep.gov.br/educacao_basica/enem/provas/2009/dia1_caderno1_azul.pdf",
+      "gabarito": "https://download.inep.gov.br/microdados/microdados_enem_2009.zip"
+    }
+  },
+  {
+    "id": "2009-regular-D1-CD1-Q014",
+    "prova": {
+      "ano": 2009,
+      "aplicacao": "regular",
+      "reaplicacao": false,
+      "rotulo_aplicacao": "Aplicação regular",
+      "descricao": "ENEM 2009 · Aplicação regular"
+    },
+    "area": "Ciências da Natureza e suas Tecnologias",
+    "numero": 14,
+    "lingua_estrangeira": null,
+    "enunciado": "A eficiência de um processo de conversão de energia\né definida como a razão entre a produção de energia ou\ntrabalho útil e o total de entrada de energia no processo. A\nfigura mostra um processo com diversas etapas. Nesse caso,\na eficiência geral será igual ao produto das eficiências das\netapas individuais. A entrada de energia que não se\ntransforma em trabalho útil é perdida sob formas não\nutilizáveis (como resíduos de calor).\nHINRICHS, R. A. Energia e Meio Ambiente. São Paulo: Pioneira\nThomson Learning, 2003 (adaptado).\nAumentar a eficiência dos processos de conversão de energia\nimplica economizar recursos e combustíveis. Das propostas\nseguintes, qual resultará em maior aumento da eficiência geral\ndo processo?",
     "alternativas": {
       "A": "Aumentar a quantidade de combustível para queima na usina de força.",
       "B": "Utilizar lâmpadas incandescentes, que geram pouco calor e muita luminosidade.",
       "C": "Manter o menor número possível de aparelhos elétricos em funcionamento nas moradias.",
       "D": "Utilizar cabos com menor diâmetro nas linhas de transmissão a fim de economizar o material condutor.",
-      "E": "Utilizar materiais com melhores propriedades condutoras BARBOSA, N. P. U.; FERNANDES, G. W. A destruição do jardim. Scientific American Brasil. Ano 7, número 80, dez. 2008 (adaptado). nas linhas de transmissão e lâmpadas fluorescentes nas moradias."
+      "E": "Utilizar materiais com melhores propriedades condutoras nas linhas de transmissão e lâmpadas fluorescentes nas moradias."
     },
-    "gabarito": "D",
+    "gabarito": "E",
     "anulada": false,
     "texto_base": null,
     "elementos_visuais": [
-      "figura/gráfico",
       "imagem"
     ],
-    "imagem": "img/regular_D1_CD1_Q013.png",
+    "imagem": "img/regular_D1_CD1_Q014.png",
     "texto_fiel": false,
-    "alertas": [
-      "0 alternativas no texto (esperado 5); ver a imagem"
-    ],
+    "alertas": [],
     "fonte": {
       "prova": "https://download.inep.gov.br/educacao_basica/enem/provas/2009/dia1_caderno1_azul.pdf",
       "gabarito": "https://download.inep.gov.br/microdados/microdados_enem_2009.zip"
     },
     "blocos": [
       {
+        "tipo": "texto",
+        "texto": "Questão\n14\n\nA eficiência de um processo de conversão de energia\né definida como a razão entre a produção de energia ou\ntrabalho útil e o total de entrada de energia no processo. A\nfigura mostra um processo com diversas etapas. Nesse caso,\na eficiência geral será igual ao produto das eficiências das\netapas individuais. A entrada de energia que não se\ntransforma em trabalho útil é perdida sob formas não\nutilizáveis (como resíduos de calor)."
+      },
+      {
         "tipo": "figura",
-        "imagem": "img/blocos/regular_D1_CD1_Q013_f1.png",
+        "imagem": "img/blocos/regular_D1_CD1_Q014_f1.png",
         "motivo": "figura"
       },
       {
         "tipo": "texto",
-        "texto": "A abertura e a pavimentação de rodovias em\nzonas rurais e regiões afastadas dos centros urbanos,\npor um lado, possibilita melhor acesso e maior\nintegração entre as comunidades, contribuindo com o\ndesenvolvimento social e urbano de populações"
-      },
-      {
-        "tipo": "figura",
-        "imagem": "img/blocos/regular_D1_CD1_Q013_f2.png",
-        "motivo": "figura"
-      },
-      {
-        "tipo": "texto",
-        "texto": "HINRICHS, R. A. Energia e Meio Ambiente. São Paulo: Pioneira\nThomson Learning, 2003 (adaptado).\nAumentar a eficiência dos processos de conversão de energia\nisoladas. Por outro lado, a construção de rodovias pode\nimplica economizar recursos e combustíveis. Das propostas\ntrazer impactos indesejáveis ao meio ambiente, visto seguintes, qual resultará em maior aumento da eficiência geral\ndo processo?\nque a abertura de estradas pode resultar na"
+        "texto": "HINRICHS, R. A. Energia e Meio Ambiente. São Paulo: Pioneira\nThomson Learning, 2003 (adaptado).\nAumentar a eficiência dos processos de conversão de energia\nimplica economizar recursos e combustíveis. Das propostas\nseguintes, qual resultará em maior aumento da eficiência geral\ndo processo?"
       }
     ],
     "alternativas_imagem": {},
     "revisar": [
-      "texto difere do PDF; faltam: aaaaaaaaaaaaaaaaaaaaaaabbbbcccccccccdddd"
+      "texto difere do PDF; sobram: 14Qeostuã"
     ]
   },
   {
@@ -769,17 +720,12 @@
     },
     "blocos": [
       {
-        "tipo": "figura",
-        "imagem": "img/blocos/regular_D1_CD1_Q018_f1.png",
-        "motivo": "figura"
-      },
-      {
         "tipo": "texto",
         "texto": "O manual de instruções de um aparelho de ar-\ncondicionado apresenta a seguinte tabela, com dados\ntécnicos para diversos modelos:"
       },
       {
         "tipo": "figura",
-        "imagem": "img/blocos/regular_D1_CD1_Q018_f2.png",
+        "imagem": "img/blocos/regular_D1_CD1_Q018_f1.png",
         "motivo": "figura"
       },
       {
@@ -1183,11 +1129,6 @@
       "gabarito": "https://download.inep.gov.br/microdados/microdados_enem_2009.zip"
     },
     "blocos": [
-      {
-        "tipo": "figura",
-        "imagem": "img/blocos/regular_D1_CD1_Q026_f1.png",
-        "motivo": "figura"
-      },
       {
         "tipo": "texto",
         "texto": "O processo de industrialização tem gerado sérios\nproblemas de ordem ambiental, econômica e social, entre\nos quais se pode citar a chuva ácida. Os ácidos\nusualmente presentes em maiores proporções na água da\nchuva são o H₂CO₃, formado pela reação do CO₂\natmosférico com a água, o HNO₃, o HNO₂, o H₂SO₄ e o\nH₂SO₃. Esses quatro últimos são formados principalmente\na partir da reação da água com os óxidos de nitrogênio e\nde enxofre gerados pela queima de combustíveis fósseis.\nA formação de chuva mais ou menos ácida depende não\nsó da concentração do ácido formado, como também do\ntipo de ácido. Essa pode ser uma informação útil na\nelaboração de estratégias para minimizar esse problema\nambiental. Se consideradas concentrações idênticas, quais\ndos ácidos citados no texto conferem maior acidez às\náguas das chuvas?"
@@ -1652,21 +1593,16 @@
     },
     "blocos": [
       {
-        "tipo": "figura",
-        "imagem": "img/blocos/regular_D1_CD1_Q036_f1.png",
-        "motivo": "figura"
-      },
-      {
         "tipo": "texto",
         "texto": "O uso de protetores solares em situações de\ngrande exposição aos raios solares como, por exemplo,\nnas praias, é de grande importância para a saúde. As\nmoléculas ativas de um protetor apresentam, usualmente,\nanéis aromáticos conjugados com grupos carbonila, pois\nesses sistemas são capazes de absorver a radiação\nultravioleta mais nociva aos seres humanos. A conjugação\né definida como a ocorrência de alternância entre ligações\nsimples e duplas em uma molécula. Outra propriedade das\nmoléculas em questão é apresentar, em uma de suas\nextremidades, uma parte apolar responsável por reduzir a\nsolubilidade do composto em água, o que impede sua\nrápida remoção quando do contato com a água.\nDe acordo com as considerações do texto, qual das\nmoléculas apresentadas a seguir é a mais adequada para\nfuncionar como molécula ativa de protetores solares?\n\nO"
       }
     ],
     "alternativas_imagem": {
-      "A": "img/blocos/regular_D1_CD1_Q036_f2.png",
-      "B": "img/blocos/regular_D1_CD1_Q036_f3.png",
-      "C": "img/blocos/regular_D1_CD1_Q036_f4.png",
-      "D": "img/blocos/regular_D1_CD1_Q036_f5.png",
-      "E": "img/blocos/regular_D1_CD1_Q036_f6.png"
+      "A": "img/blocos/regular_D1_CD1_Q036_f1.png",
+      "B": "img/blocos/regular_D1_CD1_Q036_f2.png",
+      "C": "img/blocos/regular_D1_CD1_Q036_f3.png",
+      "D": "img/blocos/regular_D1_CD1_Q036_f4.png",
+      "E": "img/blocos/regular_D1_CD1_Q036_f5.png"
     },
     "revisar": []
   },
@@ -1693,29 +1629,14 @@
     "gabarito": "D",
     "anulada": false,
     "texto_base": null,
-    "elementos_visuais": [
-      "formula"
-    ],
-    "imagem": "img/regular_D1_CD1_Q037.png",
-    "texto_fiel": false,
+    "elementos_visuais": [],
+    "imagem": null,
+    "texto_fiel": true,
     "alertas": [],
     "fonte": {
       "prova": "https://download.inep.gov.br/educacao_basica/enem/provas/2009/dia1_caderno1_azul.pdf",
       "gabarito": "https://download.inep.gov.br/microdados/microdados_enem_2009.zip"
-    },
-    "blocos": [
-      {
-        "tipo": "figura",
-        "imagem": "img/blocos/regular_D1_CD1_Q037_f1.png",
-        "motivo": "figura"
-      },
-      {
-        "tipo": "texto",
-        "texto": "Sabe-se que o olho humano não consegue diferenciar\ncomponentes de cores e vê apenas a cor resultante,\ndiferentemente do ouvido, que consegue distinguir, por\nexemplo, dois instrumentos diferentes tocados\nsimultaneamente. Os raios luminosos do espectro visível, que\ntêm comprimento de onda entre 380 nm e 780 nm, incidem na\ncórnea, passam pelo cristalino e são projetados na retina. Na\nretina, encontram-se dois tipos de fotorreceptores, os cones e\nos bastonetes, que convertem a cor e a intensidade da luz\nrecebida em impulsos nervosos. Os cones distinguem as cores\nprimárias: vermelho, verde e azul, e os bastonetes diferenciam\napenas níveis de intensidade, sem separar comprimentos de\nonda. Os impulsos nervosos produzidos são enviados ao\ncérebro por meio do nervo óptico, para que se dê a percepção\nda imagem.\nUm indivíduo que, por alguma deficiência, não consegue\ncaptar as informações transmitidas pelos cones, perceberá\num objeto branco, iluminado apenas por luz vermelha,\ncomo"
-      }
-    ],
-    "alternativas_imagem": {},
-    "revisar": []
+    }
   },
   {
     "id": "2009-regular-D1-CD1-Q038",
@@ -1751,11 +1672,6 @@
       "gabarito": "https://download.inep.gov.br/microdados/microdados_enem_2009.zip"
     },
     "blocos": [
-      {
-        "tipo": "figura",
-        "imagem": "img/blocos/regular_D1_CD1_Q038_f1.png",
-        "motivo": "figura"
-      },
       {
         "tipo": "texto",
         "texto": "Durante uma ação de fiscalização em postos de\ncombustíveis, foi encontrado um mecanismo inusitado para\nenganar o consumidor. Durante o inverno, o responsável\npor um posto de combustível compra álcool por\nR$ 0,50/litro, a uma temperatura de 5 °C. Para revender o\nlíquido aos motoristas, instalou um mecanismo na bomba\nde combustível para aquecê-lo, para que atinja a\ntemperatura de 35 °C, sendo o litro de álcool revendido a\nR$ 1,60. Diariamente o posto compra 20 mil litros de álcool\na 5 ºC e os revende.\nCom relação à situação hipotética descrita no texto e dado\nque o coeficiente de dilatação volumétrica do álcool é de\n1×10⁻³ ºC⁻¹, desprezando-se o custo da energia gasta no\naquecimento do combustível, o ganho financeiro que o\ndono do posto teria obtido devido ao aquecimento do\nálcool após uma semana de vendas estaria entre"
@@ -1887,117 +1803,25 @@
     "area": "Ciências da Natureza e suas Tecnologias",
     "numero": 42,
     "lingua_estrangeira": null,
-    "enunciado": "",
-    "alternativas": {},
+    "enunciado": "O cultivo de camarões de água salgada vem se\ndesenvolvendo muito nos últimos anos na região Nordeste do\nBrasil e, em algumas localidades, passou a ser a principal\natividade econômica. Uma das grandes preocupações dos\nimpactos negativos dessa atividade está relacionada à\ndescarga, sem nenhum tipo de tratamento, dos efluentes dos\nviveiros diretamente no ambiente marinho, em estuários ou em\nmanguezais. Esses efluentes possuem matéria orgânica\nparticulada e dissolvida, amônia, nitrito, nitrato, fosfatos,\npartículas de sólidos em suspensão e outras substâncias que\npodem ser consideradas contaminantes potenciais.\nCASTRO, C. B.; ARAGÃO, J. S.; COSTA-LOTUFO, L. V. Monitoramento da toxicidade de efluentes\nde uma fazenda de cultivo de camarão marinho. Anais do IX Congresso Brasileiro de\nEcotoxicologia, 2006 (adaptado).\nSuponha que tenha sido construída uma fazenda de\ncarcinicultura próximo a um manguezal. Entre as perturbações\nambientais causadas pela fazenda, espera-se que",
+    "alternativas": {
+      "A": "a atividade microbiana se torne responsável pela reciclagem do fósforo orgânico excedente no ambiente marinho.",
+      "B": "a relativa instabilidade das condições marinhas torne as alterações de fatores físico-químicos pouco críticas à vida no mar.",
+      "C": "a amônia excedente seja convertida em nitrito, por meio do processo de nitrificação, e em nitrato, formado como produto intermediário desse processo.",
+      "D": "os efluentes promovam o crescimento excessivo de plantas aquáticas devido à alta diversidade de espécies vegetais permanentes no manguezal.",
+      "E": "o impedimento da penetração da luz pelas partículas em suspensão venha a comprometer a produtividade primária do ambiente marinho, que resulta da atividade metabólica do fitoplâncton."
+    },
     "gabarito": "E",
     "anulada": false,
     "texto_base": null,
-    "elementos_visuais": [
-      "figura/gráfico"
-    ],
-    "imagem": "img/regular_D1_CD1_Q042.png",
-    "texto_fiel": false,
-    "alertas": [
-      "0 alternativas no texto (esperado 5); ver a imagem",
-      "enunciado vazio"
-    ],
+    "elementos_visuais": [],
+    "imagem": null,
+    "texto_fiel": true,
+    "alertas": [],
     "fonte": {
       "prova": "https://download.inep.gov.br/educacao_basica/enem/provas/2009/dia1_caderno1_azul.pdf",
       "gabarito": "https://download.inep.gov.br/microdados/microdados_enem_2009.zip"
-    },
-    "blocos": [],
-    "alternativas_imagem": {},
-    "revisar": [
-      "alternativas incompletas: conferir com a imagem original"
-    ]
-  },
-  {
-    "id": "2009-regular-D1-CD1-Q044",
-    "prova": {
-      "ano": 2009,
-      "aplicacao": "regular",
-      "reaplicacao": false,
-      "rotulo_aplicacao": "Aplicação regular",
-      "descricao": "ENEM 2009 · Aplicação regular"
-    },
-    "area": "Ciências da Natureza e suas Tecnologias",
-    "numero": 44,
-    "lingua_estrangeira": null,
-    "enunciado": "O cultivo de camarões de água salgada vem se O álcool hidratado utilizado como combustível\ndesenvolvendo muito nos últimos anos na região Nordeste do\nveicular é obtido por meio da destilação fracionada de\nBrasil e, em algumas localidades, passou a ser a principal\nsoluções aquosas geradas a partir da fermentação de\natividade econômica. Uma das grandes preocupações dos\nimpactos negativos dessa atividade está relacionada à biomassa. Durante a destilação, o teor de etanol da\ndescarga, sem nenhum tipo de tratamento, dos efluentes dos\nmistura é aumentado, até o limite de 96% em massa.\nviveiros diretamente no ambiente marinho, em estuários ou em\nmanguezais. Esses efluentes possuem matéria orgânica\nparticulada e dissolvida, amônia, nitrito, nitrato, fosfatos, Considere que, em uma usina de produção de etanol,\npartículas de sólidos em suspensão e outras substâncias que\n800 kg de uma mistura etanol/água com concentração\npodem ser consideradas contaminantes potenciais.\n20% em massa de etanol foram destilados, sendo\nCASTRO, C. B.; ARAGÃO, J. S.; COSTA-LOTUFO, L. V. Monitoramento da toxicidade de efluentes\nde uma fazenda de cultivo de camarão marinho. Anais do IX Congresso Brasileiro de\nEcotoxicologia, 2006 (adaptado). obtidos 100 kg de álcool hidratado 96% em massa de\nSuponha que tenha sido construída uma fazenda de etanol. A partir desses dados, é correto concluir que a\ncarcinicultura próximo a um manguezal. Entre as perturbações destilação em questão gerou um resíduo com uma\nambientais causadas pela fazenda, espera-se que\nconcentração de etanol em massa",
-    "alternativas": {
-      "A": "de 0%.",
-      "B": "de 8,0%.",
-      "C": "entre 8,4% e 8,6%.",
-      "D": "entre 9,0% e 9,2%.",
-      "E": "entre 13% e 14%."
-    },
-    "gabarito": "D",
-    "anulada": false,
-    "texto_base": null,
-    "elementos_visuais": [
-      "figura/gráfico"
-    ],
-    "imagem": "img/regular_D1_CD1_Q044.png",
-    "texto_fiel": false,
-    "alertas": [
-      "3 alternativas no texto (esperado 5); ver a imagem"
-    ],
-    "fonte": {
-      "prova": "https://download.inep.gov.br/educacao_basica/enem/provas/2009/dia1_caderno1_azul.pdf",
-      "gabarito": "https://download.inep.gov.br/microdados/microdados_enem_2009.zip"
-    },
-    "blocos": [
-      {
-        "tipo": "texto",
-        "texto": "O cultivo de camarões de água salgada vem se O álcool hidratado utilizado como combustível\ndesenvolvendo muito nos últimos anos na região Nordeste do\nveicular é obtido por meio da destilação fracionada de\nBrasil e, em algumas localidades, passou a ser a principal\nsoluções aquosas geradas a partir da fermentação de\natividade econômica. Uma das grandes preocupações dos\nimpactos negativos dessa atividade está relacionada à biomassa. Durante a destilação, o teor de etanol da\ndescarga, sem nenhum tipo de tratamento, dos efluentes dos\nmistura é aumentado, até o limite de 96% em massa.\nviveiros diretamente no ambiente marinho, em estuários ou em\nmanguezais. Esses efluentes possuem matéria orgânica\nparticulada e dissolvida, amônia, nitrito, nitrato, fosfatos, Considere que, em uma usina de produção de etanol,\npartículas de sólidos em suspensão e outras substâncias que\n800 kg de uma mistura etanol/água com concentração\npodem ser consideradas contaminantes potenciais.\n20% em massa de etanol foram destilados, sendo\nCASTRO, C. B.; ARAGÃO, J. S.; COSTA-LOTUFO, L. V. Monitoramento da toxicidade de efluentes\nde uma fazenda de cultivo de camarão marinho. Anais do IX Congresso Brasileiro de\nobtidos 100 kg de álcool hidratado 96% em massa de\nEcotoxicologia, 2006 (adaptado).\nSuponha que tenha sido construída uma fazenda de etanol. A partir desses dados, é correto concluir que a\ncarcinicultura próximo a um manguezal. Entre as perturbações destilação em questão gerou um resíduo com uma\nambientais causadas pela fazenda, espera-se que\nconcentração de etanol em massa"
-      }
-    ],
-    "alternativas_imagem": {},
-    "revisar": [
-      "texto difere do PDF; faltam: aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaabbbcccc"
-    ]
-  },
-  {
-    "id": "2009-regular-D1-CD1-Q045",
-    "prova": {
-      "ano": 2009,
-      "aplicacao": "regular",
-      "reaplicacao": false,
-      "rotulo_aplicacao": "Aplicação regular",
-      "descricao": "ENEM 2009 · Aplicação regular"
-    },
-    "area": "Ciências da Natureza e suas Tecnologias",
-    "numero": 45,
-    "lingua_estrangeira": null,
-    "enunciado": "p o r s o e d f u lu to e n in te te s r m pr e o d m iá o r v io a m de o s s c e re p s r c o im ce e s n s t o o . excessivo de plantas Questão 45\naquáticas devido à alta diversidade de espécies vegetais Considere a seguinte situação hipotética: ao\npermanentes no manguezal.\npreparar o palco para a apresentação de uma peça de\no impedimento da penetração da luz pelas partículas em\nsuspensão venha a comprometer a produtividade primária teatro, o iluminador deveria colocar três atores sob\ndo ambiente marinho, que resulta da atividade metabólica\nluzes que tinham igual brilho e os demais, sob luzes\ndo fitoplâncton.\ndo fitoplâncton.\nluzes que tinham igual brilho e os demais, sob luzes\nde menor brilho. O iluminador determinou, então, aos",
-    "alternativas": {
-      "D": "",
-      "E": " do fitoplâncton. de menor brilho. O iluminador determinou, então, aos"
-    },
-    "gabarito": "B",
-    "anulada": false,
-    "texto_base": null,
-    "elementos_visuais": [
-      "figura/gráfico"
-    ],
-    "imagem": "img/regular_D1_CD1_Q045.png",
-    "texto_fiel": false,
-    "alertas": [
-      "0 alternativas no texto (esperado 5); ver a imagem"
-    ],
-    "fonte": {
-      "prova": "https://download.inep.gov.br/educacao_basica/enem/provas/2009/dia1_caderno1_azul.pdf",
-      "gabarito": "https://download.inep.gov.br/microdados/microdados_enem_2009.zip"
-    },
-    "blocos": [],
-    "alternativas_imagem": {
-      "D": "img/blocos/regular_D1_CD1_Q045_f1.png",
-      "E": "img/blocos/regular_D1_CD1_Q045_f2.png"
-    },
-    "revisar": [
-      "alternativas incompletas: conferir com a imagem original",
-      "texto difere do PDF; faltam: ddeeeeeiimooprrrrssssuá"
-    ]
+    }
   },
   {
     "id": "2009-regular-D1-CD1-Q043",
@@ -2011,21 +1835,19 @@
     "area": "Ciências da Natureza e suas Tecnologias",
     "numero": 43,
     "lingua_estrangeira": null,
-    "enunciado": "Questão 43 d té e c n m ic e o n s o , r q b u ri e lh o i . n s O ta i l l a u s m s i e n m ad o n r o d e p t a e l r c m o i n o o i u to , e l n â t m ão p , a d a a o s s\nNas últimas décadas, o efeito estufa tem-se incandescentes com a mesma especificação (L1 a L8),\nintensificado de maneira preocupante, sendo esse efeito muitas\ninterligadas em um circuito com uma bateria, conforme\nvezes atribuído à intensa liberação de CO durante a queima\n2\nde combustíveis fósseis para geração de energia. O quadro mostra a figura.\ntraz as entalpias-padrão de combustão a 25 ºC (ΔH0 ) do\n25\nmetano, do butano e do octano.\nfórmula massa molar\nΔH0\ncomposto 25\nmolecular (g/mol)\n(kJ/mol)\nmetano CH 16 - 890\n4\nbutano C H 58 - 2.878\n4 10\noctano C H 114 - 5.471\n8 18\nÀ medida que aumenta a consciência sobre os impactos\nambientais relacionados ao uso da energia, cresce a\nimportância de se criar políticas de incentivo ao uso de Nessa situação, quais são as três lâmpadas que\ncombustíveis mais eficientes. Nesse sentido, considerando-se\nacendem com o mesmo brilho por apresentarem igual\nque o metano, o butano e o octano sejam representativos do\ngás natural, do gás liquefeito de petróleo (GLP) e da gasolina, valor de corrente fluindo nelas, sob as quais devem se\nrespectivamente, então, a partir dos dados fornecidos, é\nposicionar os três atores?\npossível concluir que, do ponto de vista da quantidade de calor\nobtido por mol de CO gerado, a ordem crescente desses três\n2 A L1, L2 e L3.\ncombustíveis é\ncombustíveis é",
+    "enunciado": "Nas últimas décadas, o efeito estufa tem-se\nintensificado de maneira preocupante, sendo esse efeito muitas\nvezes atribuído à intensa liberação de CO durante a queima\n2\nde combustíveis fósseis para geração de energia. O quadro\ntraz as entalpias-padrão de combustão a 25 ºC (ΔH0 ) do\n25\nmetano, do butano e do octano.\nfórmula massa molar\nΔH0\ncomposto 25\nmolecular (g/mol)\n(kJ/mol)\nmetano CH 16 - 890\n4\nbutano C H 58 - 2.878\n4 10\noctano C H 114 - 5.471\n8 18\nÀ medida que aumenta a consciência sobre os impactos\nambientais relacionados ao uso da energia, cresce a\nimportância de se criar políticas de incentivo ao uso de\ncombustíveis mais eficientes. Nesse sentido, considerando-se\nque o metano, o butano e o octano sejam representativos do\ngás natural, do gás liquefeito de petróleo (GLP) e da gasolina,\nrespectivamente, então, a partir dos dados fornecidos, é\npossível concluir que, do ponto de vista da quantidade de calor\nobtido por mol de CO gerado, a ordem crescente desses três\n2\ncombustíveis é",
     "alternativas": {
-      "A": "L1, L2 e L3.",
+      "A": "gasolina, GLP e gás natural.",
       "B": "gás natural, gasolina e GLP.",
       "C": "gasolina, gás natural e GLP.",
       "D": "gás natural, GLP e gasolina.",
-      "E": "GLP, gás natural e gasolina. B L2, L3 e L4. C L2, L5 e L7. D L4, L5 e L6. E L4, L7 e L8."
+      "E": "GLP, gás natural e gasolina."
     },
     "gabarito": "A",
     "anulada": false,
     "texto_base": null,
     "elementos_visuais": [
-      "figura/gráfico",
       "formula",
-      "imagem",
       "tabela"
     ],
     "imagem": "img/regular_D1_CD1_Q043.png",
@@ -2038,7 +1860,7 @@
     "blocos": [
       {
         "tipo": "texto",
-        "texto": "técnicos, que instalassem no palco oito lâmpadas\nNas últimas décadas, o efeito estufa tem-se incandescentes com a mesma especificação (L1 a L8),\nintensificado de maneira preocupante, sendo esse efeito muitas\ninterligadas em um circuito com uma bateria, conforme\nvezes atribuído à intensa liberação de CO₂ durante a queima\nde combustíveis fósseis para geração de energia. O quadro mostra a figura.\ntraz as entalpias-padrão de combustão a 25 ºC (ΔH ⁰₂₅) do\nmetano, do butano e do octano."
+        "texto": "Nas últimas décadas, o efeito estufa tem-se\nintensificado de maneira preocupante, sendo esse efeito muitas\nvezes atribuído à intensa liberação de CO₂ durante a queima\nde combustíveis fósseis para geração de energia. O quadro\ntraz as entalpias-padrão de combustão a 25 ºC (ΔH ⁰₂₅) do\nmetano, do butano e do octano."
       },
       {
         "tipo": "figura",
@@ -2046,19 +1868,95 @@
         "motivo": "figura"
       },
       {
+        "tipo": "texto",
+        "texto": "À medida que aumenta a consciência sobre os impactos\nambientais relacionados ao uso da energia, cresce a\nimportância de se criar políticas de incentivo ao uso de\ncombustíveis mais eficientes. Nesse sentido, considerando-se\nque o metano, o butano e o octano sejam representativos do\ngás natural, do gás liquefeito de petróleo (GLP) e da gasolina,\nrespectivamente, então, a partir dos dados fornecidos, é\npossível concluir que, do ponto de vista da quantidade de calor\nobtido por mol de CO₂ gerado, a ordem crescente desses três\ncombustíveis é"
+      }
+    ],
+    "alternativas_imagem": {},
+    "revisar": []
+  },
+  {
+    "id": "2009-regular-D1-CD1-Q044",
+    "prova": {
+      "ano": 2009,
+      "aplicacao": "regular",
+      "reaplicacao": false,
+      "rotulo_aplicacao": "Aplicação regular",
+      "descricao": "ENEM 2009 · Aplicação regular"
+    },
+    "area": "Ciências da Natureza e suas Tecnologias",
+    "numero": 44,
+    "lingua_estrangeira": null,
+    "enunciado": "O álcool hidratado utilizado como combustível\nveicular é obtido por meio da destilação fracionada de\nsoluções aquosas geradas a partir da fermentação de\nbiomassa. Durante a destilação, o teor de etanol da\nmistura é aumentado, até o limite de 96% em massa.\nConsidere que, em uma usina de produção de etanol,\n800 kg de uma mistura etanol/água com concentração\n20% em massa de etanol foram destilados, sendo\nobtidos 100 kg de álcool hidratado 96% em massa de\netanol. A partir desses dados, é correto concluir que a\ndestilação em questão gerou um resíduo com uma\nconcentração de etanol em massa",
+    "alternativas": {
+      "A": "de 0%.",
+      "B": "de 8,0%.",
+      "C": "entre 8,4% e 8,6%.",
+      "D": "entre 9,0% e 9,2%.",
+      "E": "entre 13% e 14%."
+    },
+    "gabarito": "D",
+    "anulada": false,
+    "texto_base": null,
+    "elementos_visuais": [],
+    "imagem": null,
+    "texto_fiel": true,
+    "alertas": [],
+    "fonte": {
+      "prova": "https://download.inep.gov.br/educacao_basica/enem/provas/2009/dia1_caderno1_azul.pdf",
+      "gabarito": "https://download.inep.gov.br/microdados/microdados_enem_2009.zip"
+    }
+  },
+  {
+    "id": "2009-regular-D1-CD1-Q045",
+    "prova": {
+      "ano": 2009,
+      "aplicacao": "regular",
+      "reaplicacao": false,
+      "rotulo_aplicacao": "Aplicação regular",
+      "descricao": "ENEM 2009 · Aplicação regular"
+    },
+    "area": "Ciências da Natureza e suas Tecnologias",
+    "numero": 45,
+    "lingua_estrangeira": null,
+    "enunciado": "Considere a seguinte situação hipotética: ao\npreparar o palco para a apresentação de uma peça de\nteatro, o iluminador deveria colocar três atores sob\nluzes que tinham igual brilho e os demais, sob luzes\nde menor brilho. O iluminador determinou, então, aos\ntécnicos, que instalassem no palco oito lâmpadas\nincandescentes com a mesma especificação (L1 a L8),\ninterligadas em um circuito com uma bateria, conforme\nmostra a figura.\nNessa situação, quais são as três lâmpadas que\nacendem com o mesmo brilho por apresentarem igual\nvalor de corrente fluindo nelas, sob as quais devem se\nposicionar os três atores?",
+    "alternativas": {
+      "A": "L1, L2 e L3.",
+      "B": "L2, L3 e L4.",
+      "C": "L2, L5 e L7.",
+      "D": "L4, L5 e L6.",
+      "E": "L4, L7 e L8."
+    },
+    "gabarito": "B",
+    "anulada": false,
+    "texto_base": null,
+    "elementos_visuais": [
+      "imagem"
+    ],
+    "imagem": "img/regular_D1_CD1_Q045.png",
+    "texto_fiel": false,
+    "alertas": [],
+    "fonte": {
+      "prova": "https://download.inep.gov.br/educacao_basica/enem/provas/2009/dia1_caderno1_azul.pdf",
+      "gabarito": "https://download.inep.gov.br/microdados/microdados_enem_2009.zip"
+    },
+    "blocos": [
+      {
+        "tipo": "texto",
+        "texto": "Considere a seguinte situação hipotética: ao\npreparar o palco para a apresentação de uma peça de\nteatro, o iluminador deveria colocar três atores sob\nluzes que tinham igual brilho e os demais, sob luzes\nde menor brilho. O iluminador determinou, então, aos\ntécnicos, que instalassem no palco oito lâmpadas\nincandescentes com a mesma especificação (L1 a L8),\ninterligadas em um circuito com uma bateria, conforme\nmostra a figura."
+      },
+      {
         "tipo": "figura",
-        "imagem": "img/blocos/regular_D1_CD1_Q043_f2.png",
+        "imagem": "img/blocos/regular_D1_CD1_Q045_f1.png",
         "motivo": "figura"
       },
       {
         "tipo": "texto",
-        "texto": "À medida que aumenta a consciência sobre os impactos\nambientais relacionados ao uso da energia, cresce a\nimportância de se criar políticas de incentivo ao uso de Nessa situação, quais são as três lâmpadas que\ncombustíveis mais eficientes. Nesse sentido, considerando-se\nacendem com o mesmo brilho por apresentarem igual\nque o metano, o butano e o octano sejam representativos do\ngás natural, do gás liquefeito de petróleo (GLP) e da gasolina, valor de corrente fluindo nelas, sob as quais devem se\nrespectivamente, então, a partir dos dados fornecidos, é\nposicionar os três atores?\npossível concluir que, do ponto de vista da quantidade de calor\ncombustíveis é\nA gasolina, GLP e gás natural."
+        "texto": "Nessa situação, quais são as três lâmpadas que\nacendem com o mesmo brilho por apresentarem igual\nvalor de corrente fluindo nelas, sob as quais devem se\nposicionar os três atores?"
       }
     ],
     "alternativas_imagem": {},
-    "revisar": [
-      "texto difere do PDF; faltam: 2Obddddeeeeeeegorrrrr; sobram: ABDEaaaaciillnnpqué"
-    ]
+    "revisar": []
   },
   {
     "id": "2009-regular-D1-CD1-Q046",
@@ -2116,7 +2014,6 @@
     "anulada": false,
     "texto_base": null,
     "elementos_visuais": [
-      "formula",
       "imagem"
     ],
     "imagem": "img/regular_D1_CD1_Q047.png",
@@ -2127,11 +2024,6 @@
       "gabarito": "https://download.inep.gov.br/microdados/microdados_enem_2009.zip"
     },
     "blocos": [
-      {
-        "tipo": "figura",
-        "imagem": "img/blocos/regular_D1_CD1_Q047_f1.png",
-        "motivo": "figura"
-      },
       {
         "tipo": "texto",
         "texto": "O que se entende por Corte do antigo regime é,\nem primeiro lugar, a casa de habitação dos reis de França,\nde suas famílias, de todas as pessoas que, de perto ou de\nlonge, dela fazem parte. As despesas da Corte, da imensa\ncasa dos reis, são consignadas no registro das despesas\ndo reino da França sob a rubrica significativa de Casas\nReais.\nELIAS, N. A sociedade de corte. Lisboa: Estampa, 1987.\nAlgumas casas de habitação dos reis tiveram grande\nefetividade política e terminaram por se transformar em\npatrimônio artístico e cultural, cujo exemplo é"
@@ -2197,29 +2089,14 @@
     "gabarito": "A",
     "anulada": false,
     "texto_base": null,
-    "elementos_visuais": [
-      "formula"
-    ],
-    "imagem": "img/regular_D1_CD1_Q049.png",
-    "texto_fiel": false,
+    "elementos_visuais": [],
+    "imagem": null,
+    "texto_fiel": true,
     "alertas": [],
     "fonte": {
       "prova": "https://download.inep.gov.br/educacao_basica/enem/provas/2009/dia1_caderno1_azul.pdf",
       "gabarito": "https://download.inep.gov.br/microdados/microdados_enem_2009.zip"
-    },
-    "blocos": [
-      {
-        "tipo": "figura",
-        "imagem": "img/blocos/regular_D1_CD1_Q049_f1.png",
-        "motivo": "figura"
-      },
-      {
-        "tipo": "texto",
-        "texto": "A Idade Média é um extenso período da História\ndo Ocidente cuja memória é construída e reconstruída\nsegundo as circunstâncias das épocas posteriores. Assim,\ndesde o Renascimento, esse período vem sendo alvo de\ndiversas interpretações que dizem mais sobre o contexto\nhistórico em que são produzidas do que propriamente\nsobre o Medievo.\nUm exemplo acerca do que está exposto no texto acima é"
-      }
-    ],
-    "alternativas_imagem": {},
-    "revisar": []
+    }
   },
   {
     "id": "2009-regular-D1-CD1-Q050",
@@ -2308,29 +2185,14 @@
     "gabarito": "A",
     "anulada": false,
     "texto_base": null,
-    "elementos_visuais": [
-      "formula"
-    ],
-    "imagem": "img/regular_D1_CD1_Q052.png",
-    "texto_fiel": false,
+    "elementos_visuais": [],
+    "imagem": null,
+    "texto_fiel": true,
     "alertas": [],
     "fonte": {
       "prova": "https://download.inep.gov.br/educacao_basica/enem/provas/2009/dia1_caderno1_azul.pdf",
       "gabarito": "https://download.inep.gov.br/microdados/microdados_enem_2009.zip"
-    },
-    "blocos": [
-      {
-        "tipo": "figura",
-        "imagem": "img/blocos/regular_D1_CD1_Q052_f1.png",
-        "motivo": "figura"
-      },
-      {
-        "tipo": "texto",
-        "texto": "Do ponto de vista geopolítico, a Guerra Fria dividiu\na Europa em dois blocos. Essa divisão propiciou a\nformação de alianças antagônicas de caráter militar, como\na OTAN, que aglutinava os países do bloco ocidental, e o\nPacto de Varsóvia, que concentrava os do bloco oriental. É\nimportante destacar que, na formação da OTAN, estão\npresentes, além dos países do oeste europeu, os EUA e o\nCanadá. Essa divisão histórica atingiu igualmente os\nâmbitos político e econômico que se refletia pela opção\nentre os modelos capitalista e socialista.\nEssa divisão europeia ficou conhecida como"
-      }
-    ],
-    "alternativas_imagem": {},
-    "revisar": []
+    }
   },
   {
     "id": "2009-regular-D1-CD1-Q053",
@@ -2355,29 +2217,14 @@
     "gabarito": "E",
     "anulada": false,
     "texto_base": null,
-    "elementos_visuais": [
-      "formula"
-    ],
-    "imagem": "img/regular_D1_CD1_Q053.png",
-    "texto_fiel": false,
+    "elementos_visuais": [],
+    "imagem": null,
+    "texto_fiel": true,
     "alertas": [],
     "fonte": {
       "prova": "https://download.inep.gov.br/educacao_basica/enem/provas/2009/dia1_caderno1_azul.pdf",
       "gabarito": "https://download.inep.gov.br/microdados/microdados_enem_2009.zip"
-    },
-    "blocos": [
-      {
-        "tipo": "figura",
-        "imagem": "img/blocos/regular_D1_CD1_Q053_f1.png",
-        "motivo": "figura"
-      },
-      {
-        "tipo": "texto",
-        "texto": "O ano de 1968 ficou conhecido pela efervescência\nsocial, tal como se pode comprovar pelo seguinte trecho,\nretirado de texto sobre propostas preliminares para uma\nrevolução cultural: “É preciso discutir em todos os lugares\ne com todos. O dever de ser responsável e pensar\npoliticamente diz respeito a todos, não é privilégio de uma\nminoria de iniciados. Não devemos nos surpreender com o\ncaos das ideias, pois essa é a condição para a emergência\nde novas ideias. Os pais do regime devem compreender\nque autonomia não é uma palavra vã; ela supõe a partilha\ndo poder, ou seja, a mudança de sua natureza. Que\nninguém tente rotular o movimento atual; ele não tem\netiquetas e não precisa delas”.\nJournal de la comune étudiante. Textes et\ndocuments. Paris: Seuil, 1969 (adaptado).\nOs movimentos sociais, que marcaram o ano de 1968,"
-      }
-    ],
-    "alternativas_imagem": {},
-    "revisar": []
+    }
   },
   {
     "id": "2009-regular-D1-CD1-Q054",
@@ -2434,29 +2281,14 @@
     "gabarito": "A",
     "anulada": false,
     "texto_base": null,
-    "elementos_visuais": [
-      "formula"
-    ],
-    "imagem": "img/regular_D1_CD1_Q055.png",
-    "texto_fiel": false,
+    "elementos_visuais": [],
+    "imagem": null,
+    "texto_fiel": true,
     "alertas": [],
     "fonte": {
       "prova": "https://download.inep.gov.br/educacao_basica/enem/provas/2009/dia1_caderno1_azul.pdf",
       "gabarito": "https://download.inep.gov.br/microdados/microdados_enem_2009.zip"
-    },
-    "blocos": [
-      {
-        "tipo": "figura",
-        "imagem": "img/blocos/regular_D1_CD1_Q055_f1.png",
-        "motivo": "figura"
-      },
-      {
-        "tipo": "texto",
-        "texto": "O fim da Guerra Fria e da bipolaridade, entre as\ndécadas de 1980 e 1990, gerou expectativas de que seria\ninstaurada uma ordem internacional marcada pela redução\nde conflitos e pela multipolaridade.\nO panorama estratégico do mundo pós-Guerra Fria\napresenta"
-      }
-    ],
-    "alternativas_imagem": {},
-    "revisar": []
+    }
   },
   {
     "id": "2009-regular-D1-CD1-Q056",
@@ -2481,29 +2313,14 @@
     "gabarito": "D",
     "anulada": false,
     "texto_base": null,
-    "elementos_visuais": [
-      "formula"
-    ],
-    "imagem": "img/regular_D1_CD1_Q056.png",
-    "texto_fiel": false,
+    "elementos_visuais": [],
+    "imagem": null,
+    "texto_fiel": true,
     "alertas": [],
     "fonte": {
       "prova": "https://download.inep.gov.br/educacao_basica/enem/provas/2009/dia1_caderno1_azul.pdf",
       "gabarito": "https://download.inep.gov.br/microdados/microdados_enem_2009.zip"
-    },
-    "blocos": [
-      {
-        "tipo": "figura",
-        "imagem": "img/blocos/regular_D1_CD1_Q056_f1.png",
-        "motivo": "figura"
-      },
-      {
-        "tipo": "texto",
-        "texto": "Na democracia estado-unidense, os cidadãos são\nincluídos na sociedade pelo exercício pleno dos direitos\npolíticos e também pela ideia geral de direito de\npropriedade. Compete ao governo garantir que esse direito\nnão seja violado. Como consequência, mesmo aqueles\nque possuem uma pequena propriedade sentem-se\ncidadãos de pleno direito.\nNa tradição política dos EUA, uma forma de incluir\nsocialmente os cidadãos é"
-      }
-    ],
-    "alternativas_imagem": {},
-    "revisar": []
+    }
   },
   {
     "id": "2009-regular-D1-CD1-Q057",
@@ -2528,29 +2345,14 @@
     "gabarito": "D",
     "anulada": false,
     "texto_base": null,
-    "elementos_visuais": [
-      "formula"
-    ],
-    "imagem": "img/regular_D1_CD1_Q057.png",
-    "texto_fiel": false,
+    "elementos_visuais": [],
+    "imagem": null,
+    "texto_fiel": true,
     "alertas": [],
     "fonte": {
       "prova": "https://download.inep.gov.br/educacao_basica/enem/provas/2009/dia1_caderno1_azul.pdf",
       "gabarito": "https://download.inep.gov.br/microdados/microdados_enem_2009.zip"
-    },
-    "blocos": [
-      {
-        "tipo": "figura",
-        "imagem": "img/blocos/regular_D1_CD1_Q057_f1.png",
-        "motivo": "figura"
-      },
-      {
-        "tipo": "texto",
-        "texto": "Na década de 30 do século XIX, Tocqueville\nescreveu as seguintes linhas a respeito da moralidade nos\nEUA: “A opinião pública norte-americana é particularmente\ndura com a falta de moral, pois esta desvia a atenção\nfrente à busca do bem-estar e prejudica a harmonia\ndoméstica, que é tão essencial ao sucesso dos negócios.\nNesse sentido, pode-se dizer que ser casto é uma questão\nde honra”.\nTOCQUEVILLE, A. Democracy in America. Chicago: Encyclopædia\nBritannica, Inc., Great Books 44, 1990 (adaptado).\nDo trecho, infere-se que, para Tocqueville, os norte-\namericanos do seu tempo"
-      }
-    ],
-    "alternativas_imagem": {},
-    "revisar": []
+    }
   },
   {
     "id": "2009-regular-D1-CD1-Q058",
@@ -2575,29 +2377,14 @@
     "gabarito": "B",
     "anulada": false,
     "texto_base": null,
-    "elementos_visuais": [
-      "formula"
-    ],
-    "imagem": "img/regular_D1_CD1_Q058.png",
-    "texto_fiel": false,
+    "elementos_visuais": [],
+    "imagem": null,
+    "texto_fiel": true,
     "alertas": [],
     "fonte": {
       "prova": "https://download.inep.gov.br/educacao_basica/enem/provas/2009/dia1_caderno1_azul.pdf",
       "gabarito": "https://download.inep.gov.br/microdados/microdados_enem_2009.zip"
-    },
-    "blocos": [
-      {
-        "tipo": "figura",
-        "imagem": "img/blocos/regular_D1_CD1_Q058_f1.png",
-        "motivo": "figura"
-      },
-      {
-        "tipo": "texto",
-        "texto": "Segundo Aristóteles, “na cidade com o melhor\nconjunto de normas e naquela dotada de homens\nabsolutamente justos, os cidadãos não devem viver uma\nvida de trabalho trivial ou de negócios — esses tipos de\nvida são desprezíveis e incompatíveis com as qualidades\nmorais —, tampouco devem ser agricultores os aspirantes\nà cidadania, pois o lazer é indispensável ao\ndesenvolvimento das qualidades morais e à prática das\natividades políticas”.\nVAN ACKER, T. Grécia. A vida cotidiana na cidade-Estado.\nSão Paulo: Atual, 1994.\nO trecho, retirado da obra Política, de Aristóteles, permite\ncompreender que a cidadania"
-      }
-    ],
-    "alternativas_imagem": {},
-    "revisar": []
+    }
   },
   {
     "id": "2009-regular-D1-CD1-Q059",
@@ -2686,29 +2473,14 @@
     "gabarito": "E",
     "anulada": false,
     "texto_base": null,
-    "elementos_visuais": [
-      "formula"
-    ],
-    "imagem": "img/regular_D1_CD1_Q061.png",
-    "texto_fiel": false,
+    "elementos_visuais": [],
+    "imagem": null,
+    "texto_fiel": true,
     "alertas": [],
     "fonte": {
       "prova": "https://download.inep.gov.br/educacao_basica/enem/provas/2009/dia1_caderno1_azul.pdf",
       "gabarito": "https://download.inep.gov.br/microdados/microdados_enem_2009.zip"
-    },
-    "blocos": [
-      {
-        "tipo": "figura",
-        "imagem": "img/blocos/regular_D1_CD1_Q061_f1.png",
-        "motivo": "figura"
-      },
-      {
-        "tipo": "texto",
-        "texto": "O autor da constituição de 1937, Francisco\nCampos, afirma no seu livro, O Estado Nacional, que o\neleitor seria apático; a democracia de partidos conduziria à\ndesordem; a independência do Poder Judiciário acabaria\nem injustiça e ineficiência; e que apenas o Poder\nExecutivo, centralizado em Getúlio Vargas, seria capaz de\ndar racionalidade imparcial ao Estado, pois Vargas teria\nprovidencial intuição do bem e da verdade, além de ser um\ngênio político.\nCAMPOS, F. O Estado nacional. Rio de Janeiro:\nJosé Olympio, 1940 (adaptado).\nSegundo as ideias de Francisco Campos,"
-      }
-    ],
-    "alternativas_imagem": {},
-    "revisar": []
+    }
   },
   {
     "id": "2009-regular-D1-CD1-Q062",
@@ -2925,29 +2697,14 @@
     "gabarito": "C",
     "anulada": false,
     "texto_base": null,
-    "elementos_visuais": [
-      "formula"
-    ],
-    "imagem": "img/regular_D1_CD1_Q068.png",
-    "texto_fiel": false,
+    "elementos_visuais": [],
+    "imagem": null,
+    "texto_fiel": true,
     "alertas": [],
     "fonte": {
       "prova": "https://download.inep.gov.br/educacao_basica/enem/provas/2009/dia1_caderno1_azul.pdf",
       "gabarito": "https://download.inep.gov.br/microdados/microdados_enem_2009.zip"
-    },
-    "blocos": [
-      {
-        "tipo": "figura",
-        "imagem": "img/blocos/regular_D1_CD1_Q068_f1.png",
-        "motivo": "figura"
-      },
-      {
-        "tipo": "texto",
-        "texto": "Até o século XVII, as paisagens rurais eram\nmarcadas por atividades rudimentares e de baixa\nprodutividade. A partir da Revolução Industrial, porém,\nsobretudo com o advento da revolução tecnológica, houve\num desenvolvimento contínuo do setor agropecuário.\nSão, portanto, observadas consequências econômicas,\nsociais e ambientais inter-relacionadas no período\nposterior à Revolução Industrial, as quais incluem"
-      }
-    ],
-    "alternativas_imagem": {},
-    "revisar": []
+    }
   },
   {
     "id": "2009-regular-D1-CD1-Q069",
@@ -3068,24 +2825,14 @@
     "gabarito": "A",
     "anulada": false,
     "texto_base": null,
-    "elementos_visuais": [
-      "figura/gráfico"
-    ],
-    "imagem": "img/regular_D1_CD1_Q072.png",
-    "texto_fiel": false,
+    "elementos_visuais": [],
+    "imagem": null,
+    "texto_fiel": true,
     "alertas": [],
     "fonte": {
       "prova": "https://download.inep.gov.br/educacao_basica/enem/provas/2009/dia1_caderno1_azul.pdf",
       "gabarito": "https://download.inep.gov.br/microdados/microdados_enem_2009.zip"
-    },
-    "blocos": [
-      {
-        "tipo": "texto",
-        "texto": "Populações inteiras, nas cidades e na zona rural,\ndispõem da parafernália digital global como fonte de\neducação e de formação cultural. Essa simultaneidade de\ncultura e informação eletrônica com as formas tradicionais\ne orais é um desafio que necessita ser discutido. A\nexposição, via mídia eletrônica, com estilos e valores\nculturais de outras sociedades, pode inspirar apreço, mas\ntambém distorções e ressentimentos. Tanto quanto há\nnecessidade de uma cultura tradicional de posse da\neducação letrada, também é necessário criar estratégias\nde alfabetização eletrônica, que passam a ser o grande\ncanal de informação das culturas segmentadas no interior\ndos grandes centros urbanos e das zonas rurais. Um novo\nmodelo de educação.\nBRIGAGÃO, C. E.; RODRIGUES, G. A globalização a olho nu: o\nmundo conectado. São Paulo: Moderna, 1998 (adaptado).\nCom base no texto e considerando os impactos culturais\nda difusão das tecnologias de informação no marco da\nglobalização, depreende-se que"
-      }
-    ],
-    "alternativas_imagem": {},
-    "revisar": []
+    }
   },
   {
     "id": "2009-regular-D1-CD1-Q073",
@@ -3099,29 +2846,40 @@
     "area": "Ciências Humanas e suas Tecnologias",
     "numero": 73,
     "lingua_estrangeira": null,
-    "enunciado": "",
-    "alternativas": {},
+    "enunciado": "CIATTONI, A. Géographie. L’espace mondial.\nParis: Hatier, 2008 (adaptado).\nA partir do mapa apresentado, é possível inferir que nas\núltimas décadas do século XX, registraram-se processos\nque resultaram em transformações na distribuição das\natividades econômicas e da população sobre o território\nbrasileiro, com reflexos no PIB por habitante. Assim,",
+    "alternativas": {
+      "A": "as desigualdades econômicas existentes entre regiões brasileiras desapareceram, tendo em vista a modernização tecnológica e o crescimento vivido pelo país.",
+      "B": "os novos fluxos migratórios instaurados em direção ao Norte e ao Centro-Oeste do país prejudicaram o desenvolvimento socioeconômico dessas regiões, incapazes de atender ao crescimento da demanda por postos de trabalho.",
+      "C": "o Sudeste brasileiro deixou de ser a região com o maior PIB industrial a partir do processo de desconcentração espacial do setor, em direção a outras regiões do país.",
+      "D": "o avanço da fronteira econômica sobre os estados da região Norte e do Centro-Oeste resultou no desenvolvimento e na introdução de novas atividades econômicas, tanto nos setores primário e secundário, como no terciário.",
+      "E": "o Nordeste tem vivido, ao contrário do restante do país, um período de retração econômica, como consequência da falta de investimentos no setor industrial com base na moderna tecnologia."
+    },
     "gabarito": "D",
     "anulada": false,
     "texto_base": null,
     "elementos_visuais": [
-      "figura/gráfico"
+      "imagem"
     ],
     "imagem": "img/regular_D1_CD1_Q073.png",
     "texto_fiel": false,
-    "alertas": [
-      "0 alternativas no texto (esperado 5); ver a imagem",
-      "enunciado vazio"
-    ],
+    "alertas": [],
     "fonte": {
       "prova": "https://download.inep.gov.br/educacao_basica/enem/provas/2009/dia1_caderno1_azul.pdf",
       "gabarito": "https://download.inep.gov.br/microdados/microdados_enem_2009.zip"
     },
-    "blocos": [],
+    "blocos": [
+      {
+        "tipo": "figura",
+        "imagem": "img/blocos/regular_D1_CD1_Q073_f1.png",
+        "motivo": "figura"
+      },
+      {
+        "tipo": "texto",
+        "texto": "CIATTONI, A. Géographie. L’espace mondial.\nParis: Hatier, 2008 (adaptado).\nA partir do mapa apresentado, é possível inferir que nas\núltimas décadas do século XX, registraram-se processos\nque resultaram em transformações na distribuição das\natividades econômicas e da população sobre o território\nbrasileiro, com reflexos no PIB por habitante. Assim,"
+      }
+    ],
     "alternativas_imagem": {},
-    "revisar": [
-      "alternativas incompletas: conferir com a imagem original"
-    ]
+    "revisar": []
   },
   {
     "id": "2009-regular-D1-CD1-Q074",
@@ -3135,7 +2893,7 @@
     "area": "Ciências Humanas e suas Tecnologias",
     "numero": 74,
     "lingua_estrangeira": null,
-    "enunciado": "No período 750-338 a. C., a Grécia antiga era\ncompostNa op opre rcíioddaod e7s5-E0s-3ta3d8o , ac. oCm.o, ap orG eréxceima palon tiAgtae nearsa,\nEsparta, Tebas, que eram independentes umas das outras,\nmas partilhavam algumas características culturais, como a\nlíngua grega. No centro da Grécia, Delfos era um lugar de\nculto religioso frequentado por habitantes de todas as\ncidades-Estado.\nNo período 1200-1600 d. C., na parte da Amazônia\nbrasileira onde hoje está o Parque Nacional do Xingu, há\nvestígios de quinze cidades que eram cercadas por muros de\nmadeira e que tinham até dois mil e quinhentos habitantes\ncada uma. Essas cidades eram ligadas por estradas a\ncentros cerimoniais com grandes praças. Em torno delas\nhavia roças, pomares e tanques para a criação de tartarugas.\nAparentemente, epidemias dizimaram grande parte da\npopulação que lá vivia.\nFolha de S. Paulo, ago. 2008 (adaptado).\nApesar das diferenças históricas e geográficas existentes\nentre as duas civilizações elas são semelhantes pois\nCIATTONI, A. Géographie. L’espace mondial.\nParis: Hatier, 2008 (adaptado). A as ruínas das cidades mencionadas atestam que\ngrandes epidemias dizimaram suas populações.\nA partir do mapa apresentado, é possível inferir que nas B as cidades do Xingu desenvolveram a democracia, tal\ncomo foi concebida em Tebas.\núltimas décadas do século XX, registraram-se processos C as duas civilizações tinham cidades autônomas e\nque resultaram em transformações na distribuição das independentes entre si.\nos povos do Xingu falavam uma mesma língua, tal como\natividades econômicas e da população sobre o território nas cidades-Estado da Grécia.\nas cidades do Xingu dedicavam-se à arte e à filosofia tal\nbrasileiro, com reflexos no PIB por habitante. Assim,\nbrasileiro, com reflexos no PIB por habitante. Assim,",
+    "enunciado": "No período 750-338 a. C., a Grécia antiga era\ncomposta por cidades-Estado, como por exemplo Atenas,\nEsparta, Tebas, que eram independentes umas das outras,\nmas partilhavam algumas características culturais, como a\nlíngua grega. No centro da Grécia, Delfos era um lugar de\nculto religioso frequentado por habitantes de todas as\ncidades-Estado.\nNo período 1200-1600 d. C., na parte da Amazônia\nbrasileira onde hoje está o Parque Nacional do Xingu, há\nvestígios de quinze cidades que eram cercadas por muros de\nmadeira e que tinham até dois mil e quinhentos habitantes\ncada uma. Essas cidades eram ligadas por estradas a\ncentros cerimoniais com grandes praças. Em torno delas\nhavia roças, pomares e tanques para a criação de tartarugas.\nAparentemente, epidemias dizimaram grande parte da\npopulação que lá vivia.\nFolha de S. Paulo, ago. 2008 (adaptado).\nApesar das diferenças históricas e geográficas existentes\nentre as duas civilizações elas são semelhantes pois",
     "alternativas": {
       "A": "as ruínas das cidades mencionadas atestam que grandes epidemias dizimaram suas populações.",
       "B": "as cidades do Xingu desenvolveram a democracia, tal como foi concebida em Tebas.",
@@ -3146,35 +2904,14 @@
     "gabarito": "C",
     "anulada": false,
     "texto_base": null,
-    "elementos_visuais": [
-      "figura/gráfico",
-      "imagem"
-    ],
-    "imagem": "img/regular_D1_CD1_Q074.png",
-    "texto_fiel": false,
-    "alertas": [
-      "1 alternativas no texto (esperado 5); ver a imagem"
-    ],
+    "elementos_visuais": [],
+    "imagem": null,
+    "texto_fiel": true,
+    "alertas": [],
     "fonte": {
       "prova": "https://download.inep.gov.br/educacao_basica/enem/provas/2009/dia1_caderno1_azul.pdf",
       "gabarito": "https://download.inep.gov.br/microdados/microdados_enem_2009.zip"
-    },
-    "blocos": [
-      {
-        "tipo": "texto",
-        "texto": "No período 750-338 a. C., a Grécia antiga era"
-      },
-      {
-        "tipo": "figura",
-        "imagem": "img/blocos/regular_D1_CD1_Q074_f1.png",
-        "motivo": "figura"
-      }
-    ],
-    "alternativas_imagem": {},
-    "revisar": [
-      "alternativa continua em outra coluna: conferir",
-      "texto difere do PDF; faltam: 0028AAAABCGHIIILNOPPTTXXaaaaaaaaaaaaaaaa"
-    ]
+    }
   },
   {
     "id": "2009-regular-D1-CD1-Q075",
@@ -3188,39 +2925,25 @@
     "area": "Ciências Humanas e suas Tecnologias",
     "numero": 75,
     "lingua_estrangeira": null,
-    "enunciado": "O movimento migratório no Brasil é significativo,\nregiões brasileiras desapareceram, tendo em vista a principalmO enmteo veimme nfuton çãmoi gdraot óvroiolu mneo dBer apseils séo assi gqnuiefic saatievom,\nmodernização tecnológica e o crescimento vivido\nde uma região com destino a outras regiões. Um desses\nmovimentos ficou famoso nos anos 80, quando muitos\npelo país.\nnordestinos deixaram a região Nordeste em direção ao\nos novos fluxos migratórios instaurados em direção Sudeste do Brasil. Segundo os dados do IBGE de 2000, este\nprocesso continuou crescente no período seguinte, os anos\nao Norte e ao Centro-Oeste do país prejudicaram o\n90, com um acréscimo de 7,6% nas migrações deste mesmo\ndesenvolvimento socioeconômico dessas regiões, fluxo. A Pesquisa de Padrão de Vida, feita pelo IBGE, em\n1996, aponta que, entre os nordestinos que chegam ao\nincapazes de atender ao crescimento da demanda Sudeste, 48,6% exercem trabalhos manuais não qualificados,\n18,5% são trabalhadores manuais qualificados, enquanto\npor postos de trabalho.\n13,5%, embora não sejam trabalhadores manuais, se\no Sudeste brasileiro deixou de ser a região com o encontram em áreas que não exigem formação profissional.\nO mesmo estudo indica também que esses migrantes\nmaior PIB industrial a partir do processo de possuem, em média, condição de vida e nível educacional\nacima dos de seus conterrâneos e abaixo dos de cidadãos\ndesconcentração espacial do setor, em direção a\nestáveis do Sudeste.\noutras regiões do país.\nDisponível em: http://www.ibge.gov.br. Acesso em: 30 jul. 2009 (adaptado).\no avanço da fronteira econômica sobre os estados\nCom base nas informações contidas no texto, depreende-se\nda região Norte e do Centro-Oeste resultou no que\ndesenvolvimento e na introdução de novas A o processo migratório foi desencadeado por ações de\ngoverno para viabilizar a produção industrial no Sudeste.\natividades econômicas, tanto nos setores primário e B os governos estaduais do Sudeste priorizaram a\nqualificação da mão-de-obra migrante.\nsecundário, como no terciário.\no processo de migração para o Sudeste contribui para o\no Nordeste tem vivido, ao contrário do restante do fenômeno conhecido como inchaço urbano.\nas migrações para o sudeste desencadearam a valorização\npaís, um período de retração econômica, como do trabalho manual, sobretudo na década de 80.\na falta de especialização dos migrantes é positiva para\nconsequência da falta de investimentos no setor\nconsequência da falta de investimentos no setor\nindustrial com base na moderna tecnologia.\nos empregadores, pois significa maior versatilidade\nprofissional.",
+    "enunciado": "O movimento migratório no Brasil é significativo,\nprincipalmente em função do volume de pessoas que saem\nde uma região com destino a outras regiões. Um desses\nmovimentos ficou famoso nos anos 80, quando muitos\nnordestinos deixaram a região Nordeste em direção ao\nSudeste do Brasil. Segundo os dados do IBGE de 2000, este\nprocesso continuou crescente no período seguinte, os anos\n90, com um acréscimo de 7,6% nas migrações deste mesmo\nfluxo. A Pesquisa de Padrão de Vida, feita pelo IBGE, em\n1996, aponta que, entre os nordestinos que chegam ao\nSudeste, 48,6% exercem trabalhos manuais não qualificados,\n18,5% são trabalhadores manuais qualificados, enquanto\n13,5%, embora não sejam trabalhadores manuais, se\nencontram em áreas que não exigem formação profissional.\nO mesmo estudo indica também que esses migrantes\npossuem, em média, condição de vida e nível educacional\nacima dos de seus conterrâneos e abaixo dos de cidadãos\nestáveis do Sudeste.\nDisponível em: http://www.ibge.gov.br. Acesso em: 30 jul. 2009 (adaptado).\nCom base nas informações contidas no texto, depreende-se\nque",
     "alternativas": {
       "A": "o processo migratório foi desencadeado por ações de governo para viabilizar a produção industrial no Sudeste.",
       "B": "os governos estaduais do Sudeste priorizaram a qualificação da mão-de-obra migrante.",
       "C": "o processo de migração para o Sudeste contribui para o fenômeno conhecido como inchaço urbano.",
       "D": "as migrações para o sudeste desencadearam a valorização do trabalho manual, sobretudo na década de 80.",
-      "E": "a falta de especialização dos migrantes é positiva para industrial com base na moderna tecnologia. os empregadores, pois significa maior versatilidade profissional."
+      "E": "a falta de especialização dos migrantes é positiva para os empregadores, pois significa maior versatilidade profissional."
     },
     "gabarito": "C",
     "anulada": false,
     "texto_base": null,
-    "elementos_visuais": [
-      "figura/gráfico"
-    ],
-    "imagem": "img/regular_D1_CD1_Q075.png",
-    "texto_fiel": false,
-    "alertas": [
-      "0 alternativas no texto (esperado 5); ver a imagem"
-    ],
+    "elementos_visuais": [],
+    "imagem": null,
+    "texto_fiel": true,
+    "alertas": [],
     "fonte": {
       "prova": "https://download.inep.gov.br/educacao_basica/enem/provas/2009/dia1_caderno1_azul.pdf",
       "gabarito": "https://download.inep.gov.br/microdados/microdados_enem_2009.zip"
-    },
-    "blocos": [
-      {
-        "tipo": "texto",
-        "texto": "O movimento migratório no Brasil é significativo,\nprincipalmente em função do volume de pessoas que saem\nmodernização tecnológica e o crescimento vivido\nde uma região com destino a outras regiões. Um desses\nmovimentos ficou famoso nos anos 80, quando muitos\npelo país.\nnordestinos deixaram a região Nordeste em direção ao\nB os novos fluxos migratórios instaurados em direção Sudeste do Brasil. Segundo os dados do IBGE de 2000, este\nprocesso continuou crescente no período seguinte, os anos\nao Norte e ao Centro-Oeste do país prejudicaram o\n90, com um acréscimo de 7,6% nas migrações deste mesmo\ndesenvolvimento socioeconômico dessas regiões, fluxo. A Pesquisa de Padrão de Vida, feita pelo IBGE, em\n1996, aponta que, entre os nordestinos que chegam ao\nincapazes de atender ao crescimento da demanda Sudeste, 48,6% exercem trabalhos manuais não qualificados,\n18,5% são trabalhadores manuais qualificados, enquanto\npor postos de trabalho.\n13,5%, embora não sejam trabalhadores manuais, se\nC o Sudeste brasileiro deixou de ser a região com o encontram em áreas que não exigem formação profissional.\nO mesmo estudo indica também que esses migrantes\nmaior PIB industrial a partir do processo de possuem, em média, condição de vida e nível educacional\nacima dos de seus conterrâneos e abaixo dos de cidadãos\ndesconcentração espacial do setor, em direção a\nestáveis do Sudeste.\noutras regiões do país.\nDisponível em: http://www.ibge.gov.br. Acesso em: 30 jul. 2009 (adaptado).\nD o avanço da fronteira econômica sobre os estados\nCom base nas informações contidas no texto, depreende-se\nda região Norte e do Centro-Oeste resultou no que"
-      }
-    ],
-    "alternativas_imagem": {},
-    "revisar": [
-      "texto difere do PDF; faltam: Naaaaaaaaaaaaaaacccccccccccddddddddddddd; sobram: BCD"
-    ]
+    }
   },
   {
     "id": "2009-regular-D1-CD1-Q076",
@@ -3245,29 +2968,14 @@
     "gabarito": "C",
     "anulada": false,
     "texto_base": null,
-    "elementos_visuais": [
-      "formula"
-    ],
-    "imagem": "img/regular_D1_CD1_Q076.png",
-    "texto_fiel": false,
+    "elementos_visuais": [],
+    "imagem": null,
+    "texto_fiel": true,
     "alertas": [],
     "fonte": {
       "prova": "https://download.inep.gov.br/educacao_basica/enem/provas/2009/dia1_caderno1_azul.pdf",
       "gabarito": "https://download.inep.gov.br/microdados/microdados_enem_2009.zip"
-    },
-    "blocos": [
-      {
-        "tipo": "figura",
-        "imagem": "img/blocos/regular_D1_CD1_Q076_f1.png",
-        "motivo": "figura"
-      },
-      {
-        "tipo": "texto",
-        "texto": "Apesar do aumento da produção no campo e da\nintegração entre a indústria e a agricultura, parte da\npopulação da América do Sul ainda sofre com a\nsubalimentação, o que gera conflitos pela posse de terra\nque podem ser verificados em várias áreas e que\nfrequentemente chegam a provocar mortes.\nUm dos fatores que explica a subalimentação na América\ndo Sul é"
-      }
-    ],
-    "alternativas_imagem": {},
-    "revisar": []
+    }
   },
   {
     "id": "2009-regular-D1-CD1-Q077",
@@ -3344,7 +3052,6 @@
     "anulada": false,
     "texto_base": null,
     "elementos_visuais": [
-      "formula",
       "imagem"
     ],
     "imagem": "img/regular_D1_CD1_Q078.png",
@@ -3356,17 +3063,12 @@
     },
     "blocos": [
       {
-        "tipo": "figura",
-        "imagem": "img/blocos/regular_D1_CD1_Q078_f1.png",
-        "motivo": "figura"
-      },
-      {
         "tipo": "texto",
         "texto": "O gráfico mostra o percentual de áreas ocupadas, segundo\no tipo de propriedade rural no Brasil, no ano de 2006."
       },
       {
         "tipo": "figura",
-        "imagem": "img/blocos/regular_D1_CD1_Q078_f2.png",
+        "imagem": "img/blocos/regular_D1_CD1_Q078_f1.png",
         "motivo": "figura"
       },
       {
@@ -3432,29 +3134,14 @@
     "gabarito": "B",
     "anulada": false,
     "texto_base": null,
-    "elementos_visuais": [
-      "formula"
-    ],
-    "imagem": "img/regular_D1_CD1_Q080.png",
-    "texto_fiel": false,
+    "elementos_visuais": [],
+    "imagem": null,
+    "texto_fiel": true,
     "alertas": [],
     "fonte": {
       "prova": "https://download.inep.gov.br/educacao_basica/enem/provas/2009/dia1_caderno1_azul.pdf",
       "gabarito": "https://download.inep.gov.br/microdados/microdados_enem_2009.zip"
-    },
-    "blocos": [
-      {
-        "tipo": "figura",
-        "imagem": "img/blocos/regular_D1_CD1_Q080_f1.png",
-        "motivo": "figura"
-      },
-      {
-        "tipo": "texto",
-        "texto": "O homem construiu sua história por meio do\nconstante processo de ocupação e transformação do\nespaço natural. Na verdade, o que variou, nos diversos\nmomentos da experiência humana, foi a intensidade dessa\nexploração.\nDisponível em: http://www.simposioreformaagraria.propp.ufu.br.\nAcesso em: 09 jul. 2009 (adaptado).\nUma das consequências que pode ser atribuída à\ncrescente intensificação da exploração de recursos\nnaturais, facilitada pelo desenvolvimento tecnológico ao\nlongo da história, é"
-      }
-    ],
-    "alternativas_imagem": {},
-    "revisar": []
+    }
   },
   {
     "id": "2009-regular-D1-CD1-Q081",
@@ -3479,29 +3166,14 @@
     "gabarito": "E",
     "anulada": false,
     "texto_base": null,
-    "elementos_visuais": [
-      "formula"
-    ],
-    "imagem": "img/regular_D1_CD1_Q081.png",
-    "texto_fiel": false,
+    "elementos_visuais": [],
+    "imagem": null,
+    "texto_fiel": true,
     "alertas": [],
     "fonte": {
       "prova": "https://download.inep.gov.br/educacao_basica/enem/provas/2009/dia1_caderno1_azul.pdf",
       "gabarito": "https://download.inep.gov.br/microdados/microdados_enem_2009.zip"
-    },
-    "blocos": [
-      {
-        "tipo": "figura",
-        "imagem": "img/blocos/regular_D1_CD1_Q081_f1.png",
-        "motivo": "figura"
-      },
-      {
-        "tipo": "texto",
-        "texto": "No presente, observa-se crescente atenção aos efeitos da\natividade humana, em diferentes áreas, sobre o meio\nambiente, sendo constante, nos fóruns internacionais e\nnas instâncias nacionais, a referência à sustentabilidade\ncomo princípio orientador de ações e propostas que deles\nemanam. A sustentabilidade explica-se pela"
-      }
-    ],
-    "alternativas_imagem": {},
-    "revisar": []
+    }
   },
   {
     "id": "2009-regular-D1-CD1-Q082",
@@ -3526,29 +3198,14 @@
     "gabarito": "A",
     "anulada": false,
     "texto_base": null,
-    "elementos_visuais": [
-      "formula"
-    ],
-    "imagem": "img/regular_D1_CD1_Q082.png",
-    "texto_fiel": false,
+    "elementos_visuais": [],
+    "imagem": null,
+    "texto_fiel": true,
     "alertas": [],
     "fonte": {
       "prova": "https://download.inep.gov.br/educacao_basica/enem/provas/2009/dia1_caderno1_azul.pdf",
       "gabarito": "https://download.inep.gov.br/microdados/microdados_enem_2009.zip"
-    },
-    "blocos": [
-      {
-        "tipo": "figura",
-        "imagem": "img/blocos/regular_D1_CD1_Q082_f1.png",
-        "motivo": "figura"
-      },
-      {
-        "tipo": "texto",
-        "texto": "Com a perspectiva do desaparecimento das\ngeleiras no Polo Norte, grandes reservas de petróleo e\nminérios, hoje inacessíveis, poderão ser exploradas. E já\natiçam a cobiça das potências.\nKOPP, D. Guerra Fria sobre o Ártico. Le monde diplomatique Brasil.\nSetembro, n. 2, 2007 (adaptado).\nNo cenário de que trata o texto, a exploração de jazidas de\npetróleo, bem como de minérios – diamante, ouro, prata,\ncobre, chumbo, zinco – torna-se atraente não só em\nfunção de seu formidável potencial, mas também por"
-      }
-    ],
-    "alternativas_imagem": {},
-    "revisar": []
+    }
   },
   {
     "id": "2009-regular-D1-CD1-Q083",
@@ -3862,29 +3519,14 @@
     "gabarito": "E",
     "anulada": false,
     "texto_base": null,
-    "elementos_visuais": [
-      "formula"
-    ],
-    "imagem": "img/regular_D1_CD1_Q089.png",
-    "texto_fiel": false,
+    "elementos_visuais": [],
+    "imagem": null,
+    "texto_fiel": true,
     "alertas": [],
     "fonte": {
       "prova": "https://download.inep.gov.br/educacao_basica/enem/provas/2009/dia1_caderno1_azul.pdf",
       "gabarito": "https://download.inep.gov.br/microdados/microdados_enem_2009.zip"
-    },
-    "blocos": [
-      {
-        "tipo": "figura",
-        "imagem": "img/blocos/regular_D1_CD1_Q089_f1.png",
-        "motivo": "figura"
-      },
-      {
-        "tipo": "texto",
-        "texto": "A mais profunda objeção que se faz à ideia da\ncriação de uma cidade, como Brasília, é que o seu\ndesenvolvimento não poderá jamais ser natural. É uma\nobjeção muito séria, pois provém de uma concepção de\nvida fundamental: a de que a atividade social e cultural não\npode ser uma construção. Esquecem-se, porém, aqueles\nque fazem tal crítica, que o Brasil, como praticamente toda\na América, é criação do homem ocidental.\nPEDROSA, M. Utopia: obra de arte. Vis – Revista do Programa de\nPós-graduação em Arte (UnB), Vol. 5, n. 1, 2006 (adaptado).\nAs ideias apontadas no texto estão em oposição, porque"
-      }
-    ],
-    "alternativas_imagem": {},
-    "revisar": []
+    }
   },
   {
     "id": "2009-regular-D1-CD1-Q090",
