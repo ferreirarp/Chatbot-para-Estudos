@@ -61,6 +61,7 @@ PERFIS = {
 }
 
 MARCAS: dict[int, list[dict]] = {}  # página -> marcas aceitas (preenchido por achar_marcas)
+NUMEROS: dict[int, tuple] = {}  # questão -> (página, caixa do número), para tirar o número do texto
 ANO = 0  # ano em processamento
 _zonas_originais = E.zonas_da_pagina
 
@@ -144,6 +145,7 @@ def achar_marcas(ano: int, pdf) -> None:
     colunas = Counter(round(a["x0"] / 10) for _, a in todas)
     boas = {c for c, n in colunas.items() if n >= 5}
     MARCAS.clear()
+    NUMEROS.clear()
     vistos = set()
     for ip, a in todas:
         if not set(range(round(a["x0"] / 10) - 4, round(a["x0"] / 10) + 5)) & boas:
@@ -155,7 +157,68 @@ def achar_marcas(ano: int, pdf) -> None:
             # a questão começa na fileira separadora acima do número (o texto de apoio fica acima dele)
             acima = [y for y in separadores_1998(pdf.pages[ip]) if y < a["top"] - 2]
             a = dict(a, top=(max(acima) + 2) if acima else E.TOPO)
+        NUMEROS[a["numero"]] = (ip, a["caixa"])
         MARCAS.setdefault(ip, []).append(a)
+    if ano == 2001:
+        abrir_blocos_2001(pdf)
+
+
+def separadores_2001(pagina) -> list[dict]:
+    """2001: linha sem número que ocupa a coluna inteira (x 27-293 ou a direita) abre um bloco
+    (texto de apoio) da questão seguinte. As linhas com número ficam coladas ao número."""
+    achadas = []
+    for o in pagina.lines + pagina.rects:
+        if o["bottom"] - o["top"] >= 3 or not E.TOPO < o["top"] < E.BASE - 5:
+            continue
+        coluna_esq = o["x0"] <= 32 and o["x1"] >= 288
+        coluna_dir = 295 <= o["x0"] <= 312 and o["x1"] >= 565
+        if coluna_esq or coluna_dir:
+            achadas.append({"x0": o["x0"], "top": o["top"] + 3, "dir": coluna_dir})  # +3: o recorte começa 2 pt acima
+    return achadas
+
+
+def abrir_blocos_2001(pdf) -> None:
+    """Uma questão cujo bloco começa numa linha sem número (antes dela, na ordem de leitura) passa a
+    começar nessa linha: o texto de apoio entre a linha e o número é dela, não da questão anterior."""
+    def chave(ip, x0, top):
+        return (ip, 1 if x0 > 297 else 0, top)
+    marcas = sorted(((ip, h) for ip, hs in MARCAS.items() for h in hs), key=lambda t: chave(t[0], t[1]["x0"], t[1]["top"]))
+    linhas = [(ip, l) for ip, pg in enumerate(pdf.pages) for l in separadores_2001(pg)
+              if not any(abs(h["top"] - l["top"]) < 15 for h in MARCAS.get(ip, []))]
+    for k in range(1, len(marcas)):
+        ant, (ip, h) = marcas[k - 1], marcas[k]
+        entre = [(il, l) for il, l in linhas
+                 if chave(ant[0], ant[1]["x0"], ant[1]["top"]) < chave(il, l["x0"], l["top"]) < chave(ip, h["x0"], h["top"])]
+        if not entre:
+            continue
+        il, l = min(entre, key=lambda t: chave(t[0], t[1]["x0"], t[1]["top"]))
+        MARCAS[ip].remove(h)  # a questão passa a começar na linha
+        MARCAS.setdefault(il, []).append(dict(h, x0=l["x0"] + 2, top=l["top"]))
+
+
+def mover_inicios(pdf, questoes: list[dict]) -> int:
+    """Onde sobra texto depois da alternativa E (texto de apoio da questão seguinte, que vem antes
+    do número dela), a questão seguinte passa a começar ali. Devolve quantas mudaram."""
+    mudou = 0
+    for q, prox in zip(questoes, questoes[1:]):
+        if "texto_base" in q or "texto_base" in prox:
+            continue
+        ln = fim_das_alternativas(pdf, q)
+        if ln is None:
+            continue
+        for ip, hs in MARCAS.items():
+            for h in hs:
+                if h["numero"] == prox["numero"]:
+                    hs.remove(h)
+                    zona_x = min((r[0] for i, r in q["pedacos"] if i == ln["ip"] and r[0] <= ln["x0"] <= r[2]),
+                                 default=ln["x0"])
+                    MARCAS.setdefault(ln["ip"], []).append(dict(h, x0=zona_x + 2, top=ln["top"] - 1))
+                    mudou += 1
+                    break
+            else:
+                continue
+            break
+    return mudou
 
 
 def cabecalhos_antigos(pagina) -> list[dict]:
@@ -171,11 +234,12 @@ def nao_e_pagina_de_redacao(pagina) -> bool:
 RE_ALT = re.compile(r"^\(([A-E])\)\s*(.*)$")
 
 
-def texto_da_questao(pdf, q: dict) -> tuple[str, dict[str, str]]:
-    """Enunciado e alternativas. A letra da alternativa vem como "(A)" (1998-2005), em fonte de
-    letras em círculo (2007-2008) ou sozinha, com espaço largo depois (2006)."""
+def linhas_da_questao(pdf, q: dict) -> list[dict]:
+    """Linhas de texto da questão, em ordem, com a letra da alternativa (se houver) e a posição.
+    A letra vem como "(A)" (1998-2005), em fonte de letras em círculo (2007-2008) ou sozinha,
+    com espaço largo depois (2006)."""
     linhas = []
-    caixas = [(ip, h["caixa"]) for ip, hs in MARCAS.items() for h in hs if h["numero"] == q["numero"]]
+    caixas = [NUMEROS[q["numero"]]] if q["numero"] in NUMEROS else []
     for ip, r in q["pedacos"]:
         caixas_pag = [c for i, c in caixas if i == ip]
         # tira o número da questão (e o "Questão") do texto
@@ -196,9 +260,30 @@ def texto_da_questao(pdf, q: dict) -> tuple[str, dict[str, str]]:
                     modo == "circulo" and "circled" in c0["fontname"].lower()
                     or modo == "isolada" and chars[1]["x0"] - c0["x1"] > 4.5 and c0["x0"] - r[0] < 25):
                 letra, texto = c0["text"], texto[1:].strip()
-            linhas.append((texto, letra))
+            linhas.append({"texto": texto, "letra": letra, "ip": ip, "x0": c0["x0"], "top": ln["top"]})
+    return linhas
+
+
+def fim_das_alternativas(pdf, q: dict) -> dict | None:
+    """Primeira linha depois da alternativa E que volta para a margem da letra (as linhas de
+    continuação da alternativa ficam recuadas). Daí em diante o texto é da questão seguinte
+    (texto de apoio dela, com ou sem título "Texto para as questões ..."). None se não houver."""
+    atual, x_letra = None, None
+    for ln in linhas_da_questao(pdf, q):
+        letra = ln["letra"]
+        if letra and (atual is None and letra == "A" or atual and ord(letra) == ord(atual) + 1):
+            atual, x_letra = letra, ln["x0"]
+            continue
+        if atual == "E" and ln["x0"] <= x_letra + 3:
+            return ln
+    return None
+
+
+def texto_da_questao(pdf, q: dict) -> tuple[str, dict[str, str]]:
+    """Enunciado e alternativas."""
     corpo, alternativas, atual = [], {}, None
-    for t, letra in linhas:
+    for ln in linhas_da_questao(pdf, q):
+        t, letra = ln["texto"], ln["letra"]
         # só aceita a letra na sequência A, B, C, D, E (evita "A lei ..." no meio do enunciado)
         if letra and (atual is None and letra == "A" or atual and ord(letra) == ord(atual) + 1):
             atual = letra
@@ -225,6 +310,8 @@ def processar(ano: int, saida_raiz: Path) -> Path:
     E.e_pagina_de_redacao = nao_e_pagina_de_redacao
     E.zonas_da_pagina = zonas_da_pagina
     questoes = E.segmentar(pdf)
+    if mover_inicios(pdf, questoes):
+        questoes = E.segmentar(pdf)  # de novo, com os inícios corrigidos
 
     pasta = saida_raiz / str(ano)
     saida, alertas_gerais = [], []
@@ -245,6 +332,10 @@ def processar(ano: int, saida_raiz: Path) -> Path:
             alertas.append("sem resposta no gabarito")
         if not enunciado:
             alertas.append("enunciado vazio")
+        if len(alternativas) == 5:
+            tamanhos = sorted(len(v) for v in alternativas.values())
+            if len(alternativas["E"]) > max(200, 4 * tamanhos[2]):
+                alertas.append("alternativa E longa: pode ter puxado texto da questão seguinte; conferir")
         if "(cid:" in enunciado + " ".join(alternativas.values()):
             alertas.append("caractere sem mapa (cid) no texto")
         alertas_gerais += [f"Q{n}: {a}" for a in alertas]

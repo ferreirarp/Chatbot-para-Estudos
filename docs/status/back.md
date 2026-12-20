@@ -41,8 +41,12 @@ Em todas: comparação antes/depois com `scripts/ferramentas/comparar_extracao`,
 - Resultado atual (rascunho): 63/63 questões em todos os anos; 5 alternativas no texto: 1998 61, 1999 54,
   2000 55, 2001 60, 2002 49, 2003 60, 2004 52, 2005 45, 2006 54, 2007 53, 2008 56 (as outras têm imagem
   salva ou precisam de ajuste). Gabarito de `listas/gabaritos_1998_2008.json`.
-- **Falta:** (1) 2001 (e talvez 2000/2002): linha horizontal sem número abre texto de apoio da questão
-  seguinte; hoje esse texto cai na alternativa E da anterior (ex.: 2001 Q9). (2) Olhar as questões sem 5
+- 20/12: **texto de apoio antes do número** resolvido em duas regras: (a) 2001, linha sem número na largura
+  da coluna abre o bloco da questão seguinte; (b) todos os anos, a 1ª linha depois da alternativa E que volta
+  para a margem da letra passa a ser o início da questão seguinte (2ª passada da segmentação). Alternativas E
+  suspeitas (muito longas): de 29 para 7 (1999 Q25, Q38; 2000 Q47; 2001 Q29; 2007 Q34, Q40; 2008 Q47), agora
+  com o alerta "alternativa E longa ... conferir".
+- **Falta:** (2) Olhar as questões sem 5
   alternativas por ano. (3) Textos compartilhados ("Texto para as questões 12 e 13", 2005-2008): só ligados
   por id; montar o texto (passo do `estruturar_questoes.py`, ainda sem suporte aos anos antigos).
   (4) Decisão da Roberta: nome de arquivo e campos do banco para prova sem área nem dia.
