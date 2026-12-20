@@ -53,7 +53,7 @@ Também aberto (correção, 20/12): 2009 regular D1 págs. 16 e 25 lidas como 1 
   texto e as 17 figuras à vista. Um aviso: 2006 T52 "fórmula recortada como imagem" (a fórmula fica como figura).
 - Negrito falso (cada letra desenhada 2 ou 4 vezes): `dedupe_chars(tolerance=1.0)` no extrator antigo, depois de
   achar as marcas (a marca "8888" de 2001 depende das cópias). Cópias a até 0,7 pt; letras dobradas legítimas a
-  1,2 pt ou mais ("Lello", "William" ficam). Corrigiu 2 textos (2007 T10, T35) e 15 questões: 1998 Q025 Q031 Q063;
+  1,2 pt ou mais ("Lello", "William" ficam). Corrigiu 2 textos (2007 T10, T35) e 13 questões: 1998 Q025 Q031 Q063;
   2001 Q027 Q036 Q039 Q052 Q063; 2005 Q050; 2006 Q022; 2007 Q014 Q026 Q041 (só texto; imagens iguais).
 - Teste do banco com lista temporária (2005-2008 liberadas, saída fora do repositório): os textos entram e ficam
   ligados às questões. Nada publicado; `provas_liberadas.txt` não mudou.
