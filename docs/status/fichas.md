@@ -148,5 +148,8 @@
   - Lote 2 (Q96-105): `r2014reg_D2_lote02_Q096_105.py`. Descomplica e Assaad (`?p=29441`...`29455`, título genérico; o resumo
     da busca confirma o conteúdo) nas 10; Agatha em 96, 101, 102, 103. Nenhuma divergência de gabarito. Chaves gravadas como
     texto (`str(k)`): `salvar()` não ordena chaves int misturadas com "91-ingles".
-  - **Retomar aqui:** lote 3 (Q106-115) com `python3 scripts/fichas_enem/ver.py 2014-regular-D2-CD7 106 115`.
-    Tópicos LC: ver `data/enem/taxonomia.json` (área LC); copiar constantes do lote 2.
+  - Lote 3 (Q106-115): `r2014reg_D2_lote03_Q106_115.py`. Descomplica e Assaad nas 10 (110 e 111 com endereço
+    `questao-NNN-caderno-azul-do-enem-2014/`); Agatha em 106, 108, 109, 113, 114. Nenhuma divergência de gabarito.
+    Q110: a resolução do Agatha diz "função fática" (as outras dizem metalinguística); ficou fora dos recursos, com nota ao professor.
+  - **Retomar aqui:** lote 4 (Q116-125) com `python3 scripts/fichas_enem/ver.py 2014-regular-D2-CD7 116 125`.
+    Copiar constantes de taxonomia do lote 3.
