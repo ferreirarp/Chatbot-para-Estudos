@@ -157,5 +157,8 @@
   - Lote 5 (Q126-135): `r2014reg_D2_lote05_Q126_135.py`. Descomplica e Assaad nas 10; Agatha em 126, 127, 128.
     Nenhuma divergência de gabarito. Q126 foi descartada da nota pelo INEP (TRI não convergiu): nota ao professor na ficha.
     Linguagens do D2 completa (Q91-135, 55 fichas). Conferi as paráfrases de habilidade das 55 contra o banco: todas fiéis.
-  - **Retomar aqui:** Matemática, lote 6 (Q136-145) com `python3 scripts/fichas_enem/ver.py 2014-regular-D2-CD7 136 145`.
-    Refazer as contas em Python antes de escrever (regras 6 e 7); taxonomia da área MT em `data/enem/taxonomia.json`.
+  - Lote 6 (Q136-145, Matemática): `r2014reg_D2_lote06_Q136_145.py`. Descomplica e Assaad nas 10; sem Agatha.
+    Contas refeitas em Python; nenhuma divergência de gabarito. Distratores sem origem identificada (a ficha diz isso):
+    Q136 B (3,5), Q137 A (1,14) e E (1,80); Q137 D (1,70) explicado como provável 1,90 − 0,20.
+  - **Retomar aqui:** lote 7 (Q146-155) com `python3 scripts/fichas_enem/ver.py 2014-regular-D2-CD7 146 155`.
+    `MAT` não existe no comum de 2014: definir no lote (ver lote 6).
