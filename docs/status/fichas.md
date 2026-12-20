@@ -224,4 +224,6 @@
   - Lote 6 (Q51-60, Natureza): `r2014ter_D1_lote06_Q051_060.py`. Só Assaad, todas com a mesma letra do gabarito.
   - Lote 7 (Q61-70, Natureza): `r2014ter_D1_lote07_Q061_070.py`. Só Assaad, todas com a mesma letra do gabarito.
   - Lote 8 (Q71-80, Natureza): `r2014ter_D1_lote08_Q071_080.py`. Só Assaad. Q78: o resumo da página parecia marcar D (gabarito C); ficou `sem_letra=True`.
-  - **Retomar aqui:** lote 9 (Q81-90, fim do 1º dia) com `python3 scripts/fichas_enem/ver.py 2014-terceira-D1-CD3 81 90`.
+  - Lote 9 (Q81-90, Natureza): `r2014ter_D1_lote09_Q081_090.py`. Só Assaad. Q83 e Q85: letra não vista nos resumos (`sem_letra=True`). Q87: a ficha avisa que carnes em decomposição também podem formar aminas (básicas), mas a questão parte da formação de ácidos.
+  - **2014 terceira aplicação D1 completo: 90 fichas.**
+  - **Retomar aqui:** 2014 terceira aplicação, 2º dia (CD6), lote 1 com `python3 scripts/fichas_enem/ver.py 2014-terceira-D2-CD6 91 95` (criar `r2014ter_D2_comum.py` a partir de `r2014ter_D1_comum.py` e de `r2014rea_D2_comum.py`, por causa das questões de língua estrangeira).
