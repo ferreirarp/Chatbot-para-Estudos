@@ -115,5 +115,10 @@
     Q31, 39, 40. Nenhuma divergência de gabarito. Figuras conferidas: Q34, 36, 37, 38.
   - Q34: os três pontos (PA, RO, litoral sul do RJ) foram lidos como usinas (Belo Monte, rio Madeira, Angra); o Descomplica
     confirma "RJ, RO e PA, áreas produtoras de energia", mas não nomeia as usinas. Conferir na revisão.
-  - **Retomar aqui:** lote 5 (Q41-45, fim de Ciências Humanas, e Q46-50, começo de Ciências da Natureza) com
-    `python3 scripts/fichas_enem/ver.py 2014-regular-D1-CD1 41 50`. Em CN, refazer as contas em Python (regras 6 e 7).
+- 20/12/2026: **2014 regular D1: fichas Q41-50 escritas** (`r2014reg_D1_lote05_Q041_050.py`; Q41-45 CH, Q46-50 CN).
+  `comentarios.py`: 0 erro.
+  - Links: Descomplica nas 10; Assaad nas 10 (Q42-50 em sequência `?p=27648`...`27640`; Q41 `?p=27638` confirmado pelo resumo);
+    Agatha em 9 (falta só Q42). Nenhuma divergência de gabarito. Figuras conferidas: Q45 (charge de Agostini), Q48 (ciclo do cloro).
+  - Conta refeita em Python: Q46 (haste de aço, +10 °C → período 0,006% maior, ~5 s/dia).
+  - **Retomar aqui:** lote 6 (Q51-60, CN) com `python3 scripts/fichas_enem/ver.py 2014-regular-D1-CD1 51 60`. Assaad deve seguir
+    `?p=27639`, `27638`...? (conferir: Q41 já usou 27638); classificação CN: conferir tópicos em `data/enem/taxonomia.json` antes de escrever.
