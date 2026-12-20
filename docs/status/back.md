@@ -42,7 +42,9 @@ Também aberto (correção, 20/12): 2009 regular D1 págs. 16 e 25 lidas como 1 
 6. **FEITO em 20/12** (entrada "20/12/2026 (back): rótulo Questão N no texto"), menos 2007 Q33 Q41, que são
    divisão trocada das questões 31-33 e 39-41 (vai para a pendência 2).
 5. Antigas do resumo anterior: divisória recusada (2011 D2 p. 4, 2013 PPL D2 p. 22, 2015 PPL D1 p. 28);
-   páginas sem linha divisória em 2011-2015; texto como figura sob "Questão N" (2010 2ª aplic. D1 Q58, D2 Q111).
+   páginas sem linha divisória em 2011-2015. Texto como figura sob "Questão N" (2010 2ª aplic. D1 Q58, D2 Q111):
+   conferido em 20/12, continua (o enunciado e a faixa do cabeçalho saem como uma figura só); 2 questões → à mão,
+   pela correção.
 
 **Avisos:** `aplicar.py` não conhece `texto_base` nem `*_textos_base.json`. O banco salvo não foi regerado
 (fica para o fechamento da revisão). PDFs em `.cache/enem` (fora do git): 1998-2008 em `<ano>/<ano>_amarela.pdf`.
