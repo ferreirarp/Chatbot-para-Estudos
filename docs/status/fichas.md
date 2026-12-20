@@ -221,4 +221,5 @@
   - Lote 3 (Q21-30, Humanas): `r2014ter_D1_lote03_Q021_030.py`. Assaad em todas, com a mesma letra do gabarito; Agatha na 27 (título do Agatha com número 08, texto igual).
   - Lote 4 (Q31-40, Humanas): `r2014ter_D1_lote04_Q031_040.py`. Só Assaad (Agatha não apareceu nas buscas). Q37, Q39 e Q40: letra não vista nos resumos (`sem_letra=True`).
   - Lote 5 (Q41-50: 41-45 Humanas, 46-50 Natureza): `r2014ter_D1_lote05_Q041_050.py`. Só Assaad. Q45: dois resumos da mesma página se contradizem sobre a alternativa C (`sem_letra=True`).
-  - **Retomar aqui:** lote 6 (Q51-60) com `python3 scripts/fichas_enem/ver.py 2014-terceira-D1-CD3 51 60`.
+  - Lote 6 (Q51-60, Natureza): `r2014ter_D1_lote06_Q051_060.py`. Só Assaad, todas com a mesma letra do gabarito.
+  - **Retomar aqui:** lote 7 (Q61-70) com `python3 scripts/fichas_enem/ver.py 2014-terceira-D1-CD3 61 70`.
