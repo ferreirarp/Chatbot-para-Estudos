@@ -87,8 +87,12 @@ _zonas_originais = E.zonas_da_pagina
 def zonas_da_pagina(pagina) -> list[tuple]:
     """A linha entre as colunas muda de lugar em algumas páginas (2008: x = 297, mas 315 na p. 13
     e 275 na p. 18). Antes de dividir a página, centra a faixa da divisória na linha desta página."""
-    linhas = [l["x0"] for l in pagina.lines if 250 < l["x0"] < 345 and abs(l["x1"] - l["x0"]) < 1
-              and l["bottom"] - l["top"] > 200]
+    # a mais alta (e, no empate, a mais perto do meio): a borda de um quadro de figura também é
+    # uma linha vertical alta perto do meio (2007 p. 12-14: x 343, 260, 341; divisória em 297)
+    cand = sorted((l for l in pagina.lines if 250 < l["x0"] < 345 and abs(l["x1"] - l["x0"]) < 1
+                   and l["bottom"] - l["top"] > 200),
+                  key=lambda l: (-(l["bottom"] - l["top"]), abs(l["x0"] - 297)))
+    linhas = [l["x0"] for l in cand]
     x = linhas[0] if linhas else 297.0
     E.DIVISORIA = (x - 5, x + 5)
     if not linhas:
@@ -96,6 +100,8 @@ def zonas_da_pagina(pagina) -> list[tuple]:
         # na altura do retângulo; acima e abaixo dele, largura total.
         rets = [r for r in pagina.rects if 250 < r["x0"] < 345 and r["x1"] - r["x0"] < 2
                 and r["bottom"] - r["top"] > 200 and not E.eh_moldura(r)]
+        # o mais alto primeiro (mesmo motivo das linhas acima); a altura usada é a dele
+        rets = sorted(rets, key=lambda r: (-(r["bottom"] - r["top"]), abs(r["x0"] - 297)))[:1]
         if rets:
             x = (rets[0]["x0"] + rets[0]["x1"]) / 2
             y0 = max(E.TOPO, min(r["top"] for r in rets))

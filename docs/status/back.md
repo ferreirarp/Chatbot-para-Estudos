@@ -32,8 +32,8 @@ Também aberto (correção, 20/12): 2009 regular D1 págs. 16 e 25 lidas como 1 
 1. **FEITO em 20/12.** 1998-2008: montar os textos compartilhados ("Texto para as questões ...", 2005-2008), hoje só ligados por id
    (`estruturar_questoes.py` não aceita os anos antigos).
 2. **FEITA em grande parte em 20/12** (entrada "20/12/2026 (back): 1998-2008, alternativas na mesma linha").
-   Sobra: 2007 Q31-Q33 e Q39-Q41 (divisão trocada: a Q31 e a Q39 saem vazias e o texto delas, com
-   "Questão 31"/"Questão 39", fica na Q33/Q41) e as 12 com "alternativa sem texto" (desenho), à mão ou à vista. (por ano: 98 61/63, 99 54, 00 55, 01 60, 02 49,
+   2007 Q31-Q41 (divisão trocada) FEITO em 20/12 (entrada "20/12/2026 (back): 2007, divisória das colunas").
+   Sobram as 12 com "alternativa sem texto" (desenho): conferência à vista, não script. (por ano: 98 61/63, 99 54, 00 55, 01 60, 02 49,
    03 60, 04 52, 05 45, 06 54, 07 53, 08 56) e as 7 "alternativa E longa".
 3. **FEITO em 20/12** (aviso em `download.md`; pedido à front em `problemas-front-back.md`). Pedido da download (19/12): tipo de aplicação `segunda` ("2ª aplicação") para a 2016
    2ª aplicação (dez./2016), como a `terceira` de 2014; detalhes na entrada "pedido da download: aplicação
@@ -48,6 +48,16 @@ Também aberto (correção, 20/12): 2009 regular D1 págs. 16 e 25 lidas como 1 
 **Avisos:** `aplicar.py` não conhece `texto_base` nem `*_textos_base.json`. O banco salvo não foi regerado
 (fica para o fechamento da revisão). PDFs em `.cache/enem` (fora do git): 1998-2008 em `<ano>/<ano>_amarela.pdf`.
 `auditar_habilidade.py` (revisão) ainda lê o caminho antigo da matriz (pedido em `revisao.md`).
+
+## 20/12/2026 (back): 2007, divisória das colunas (resto da pendência 2)
+- 2007 p. 12, 13 e 14: o extrator antigo pegava a 1ª linha vertical alta perto do meio, que era a borda de um
+  quadro de figura (x 343, 260, 341), e não a divisória (x 297, quase a página toda). As colunas se misturavam e
+  as questões 31-41 saíam trocadas (Q31 e Q39 vazias). `zonas_da_pagina` agora fica com a mais alta (no empate,
+  a mais perto do meio), para linha e para retângulo fino.
+- Resultado: só 2007 muda (12 questões; os outros 10 anos idênticos). 2007: com 5 alternativas 55 → 59;
+  enunciado vazio 3 → 0; "alternativa E longa" 2 → 0; com alerta 11 → 4. Total 1998-2008: 5 alternativas 665
+  de 693, com alerta 41. Conferidas à vista as 10 imagens que mudaram (Q30-Q34, Q37, Q38, Q40, Q42, T35).
+- Verificador: 598 → 595 pendências.
 
 ## 20/12/2026 (back): 1998-2008, alternativas na mesma linha (pendência 2)
 - Causa principal: alternativas curtas na mesma linha ("(A) I. (B) II. (C) III.") ou em grade (A e D numa linha,
