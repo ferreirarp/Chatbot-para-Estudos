@@ -17,7 +17,8 @@ os anos, o texto depois da alternativa E que volta à margem passa para a quest�
 
 **Próximo passo exato:** ordem da Roberta (20/12): (1) tipo `segunda` — FEITO; (2) defeitos de 2010 (pendência 4) —
 FEITO em 20/12 (entrada "20/12/2026 (back): 2010 reextraído" abaixo); (3) textos compartilhados de 1998-2008
-(pendência 1) — PRÓXIMO, esperando o sim da Roberta.
+(pendência 1) — FEITO em 20/12 (entrada "20/12/2026 (back): textos compartilhados de 2005-2008"). Ordem da Roberta
+cumprida; próximo da back: pendência 2 (1998-2008 sem 5 alternativas) ou o pedido de 2009 da correção, a escolher.
 Plano da etapa 2 (2010), ainda não começado: consertar no `extrair_prova_regular.py` os 4 defeitos do pedido da
 correção — (a) 2ª linha da alternativa indo para a seguinte, (b) "Rascunho" na alternativa E, (c) "_" de linha
 sublinhada no texto, (d) rodapé e números soltos — só nos perfis de 2010 ("2010a", "2010b", "2010r", com
@@ -27,7 +28,7 @@ Também aberto (correção, 20/12): 2009 regular D1 págs. 16 e 25 lidas como 1 
 1ª figura em 53 questões de 2009 (entrada "Pedido da sessão correção (20/12/2026): 2009" abaixo).
 
 **Pendências da back (sugestão de ordem):**
-1. 1998-2008: montar os textos compartilhados ("Texto para as questões ...", 2005-2008), hoje só ligados por id
+1. **FEITO em 20/12.** 1998-2008: montar os textos compartilhados ("Texto para as questões ...", 2005-2008), hoje só ligados por id
    (`estruturar_questoes.py` não aceita os anos antigos).
 2. 1998-2008: olhar as questões sem 5 alternativas no texto (por ano: 98 61/63, 99 54, 00 55, 01 60, 02 49,
    03 60, 04 52, 05 45, 06 54, 07 53, 08 56) e as 7 "alternativa E longa".
@@ -42,6 +43,21 @@ Também aberto (correção, 20/12): 2009 regular D1 págs. 16 e 25 lidas como 1 
 **Avisos:** `aplicar.py` não conhece `texto_base` nem `*_textos_base.json`. O banco salvo não foi regerado
 (fica para o fechamento da revisão). PDFs em `.cache/enem` (fora do git): 1998-2008 em `<ano>/<ano>_amarela.pdf`.
 `auditar_habilidade.py` (revisão) ainda lê o caminho antigo da matriz (pedido em `revisao.md`).
+
+## 20/12/2026 (back): textos compartilhados de 2005-2008 montados (pendência 1)
+- O trecho do `estruturar_questoes.py` que grava os textos-base virou a função `gravar_textos_base()` (mesmo código;
+  2009, 2011 e 2017 reconferidos: JSON e imagens idênticos). `extrair_prova_antiga.py` chama essa função no fim de
+  cada ano: `data/enem/<ano>/regular_D1_CD1_textos_base.json` + figuras em `img/blocos/*_T*.png`.
+- 18 textos: 2005 T17 T20; 2006 T05 T23 T52 T56; 2007 T03 T10 T23 T27 T35 T45 T49 T58; 2008 T01 T12 T30 T50.
+  Ligados às questões pelo `texto_base` que já existia (1998-2004 não têm "Texto para as questões"). Conferidos o
+  texto e as 17 figuras à vista. Um aviso: 2006 T52 "fórmula recortada como imagem" (a fórmula fica como figura).
+- Negrito falso (cada letra desenhada 2 ou 4 vezes): `dedupe_chars(tolerance=1.0)` no extrator antigo, depois de
+  achar as marcas (a marca "8888" de 2001 depende das cópias). Cópias a até 0,7 pt; letras dobradas legítimas a
+  1,2 pt ou mais ("Lello", "William" ficam). Corrigiu 2 textos (2007 T10, T35) e 15 questões: 1998 Q025 Q031 Q063;
+  2001 Q027 Q036 Q039 Q052 Q063; 2005 Q050; 2006 Q022; 2007 Q014 Q026 Q041 (só texto; imagens iguais).
+- Teste do banco com lista temporária (2005-2008 liberadas, saída fora do repositório): os textos entram e ficam
+  ligados às questões. Nada publicado; `provas_liberadas.txt` não mudou.
+- Verificador: 671 → 667 pendências.
 
 ## 20/12/2026 (back): 2010 reextraído — defeitos do pedido da correção consertados no script
 - Causas achadas (todas só nos perfis de 2010; flag nova `FUNDO_2010` nos perfis "2010a", "2010b", "2010r"):

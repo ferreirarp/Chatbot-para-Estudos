@@ -35,6 +35,7 @@ import pdfplumber
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import extrair_prova_regular as E  # noqa: E402
+import estruturar_questoes as ES  # noqa: E402  (textos compartilhados, como em 2009+)
 from comum import CACHE, RAIZ  # noqa: E402
 
 URL_PROVA = "https://download.inep.gov.br/educacao_basica/enem/provas/{ano}/{ano}_amarela.pdf"
@@ -309,6 +310,11 @@ def processar(ano: int, saida_raiz: Path) -> Path:
     configurar(ano)
     pdf = E.Documento(pdfplumber.open(str(prova)))
     achar_marcas(ano, pdf)
+    # Negrito "falso" (cada letra desenhada 2 ou 4 vezes no mesmo lugar): o texto saía
+    # "ÁÁllccooooll" (2007) e "aaaannnnoooossss" (2001). Tira as cópias depois de achar as
+    # marcas, porque a marca de 2001 ("8888") depende delas.
+    # Cópias ficam a até 0,7 pt; letras dobradas de verdade ("ll" de "William") a 1,2 pt ou mais.
+    pdf.pages = [pg.dedupe_chars(tolerance=1.0) for pg in pdf.pages]
     # troca, só durante este script, as funções do extrator atual que dependem da marca "QUESTÃO N"
     E.cabecalhos = cabecalhos_antigos
     E.e_pagina_de_redacao = nao_e_pagina_de_redacao
@@ -368,6 +374,9 @@ def processar(ano: int, saida_raiz: Path) -> Path:
     destino = pasta / f"{CHAVE}.json"
     destino.write_text(json.dumps(saida, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     gravar_habilidades(ano, saida_raiz)
+    # "Texto para as questões 12 e 13" (2005-2008): o texto em si vai para
+    # regular_D1_CD1_textos_base.json, pela mesma função de 2009+
+    ES.gravar_textos_base(pdf, ano, "regular", 1, 1, pasta)
     numeros = [q["numero"] for q in saida]
     faltando = sorted(set(range(1, 64)) - set(numeros))
     cinco = sum(1 for q in saida if len(q["alternativas"]) == 5)

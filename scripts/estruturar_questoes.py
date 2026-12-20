@@ -1199,6 +1199,50 @@ def estruturar(pdf, q: dict, pasta_img: Path, prefixo: str) -> dict:
     return {"blocos": blocos, "alternativas": alternativas, "alternativas_imagem": alt_img, "revisar": sorted(revisar)}
 
 
+def gravar_textos_base(pdf, ano: int, aplicacao: str, dia: int, caderno: int, pasta: Path) -> None:
+    """Textos compartilhados ("Texto para as Questões de 06 a 10", "Texto para as questões 12 e 13"),
+    guardados uma vez em <chave>_textos_base.json. Usa ex.TEXTOS_BASE, preenchido pelo segmentar()
+    (2009+ por este script; 2005-2008 pelo extrair_prova_antiga.py)."""
+    chave = f"{aplicacao}_D{dia}_CD{caderno}"
+    bases = {}
+    for t in ex.TEXTOS_BASE:
+        a0, a1 = t["texto_base"]
+        tid = ex.id_texto_base(ano, aplicacao, dia, caderno, t)
+        sufixo = f"_{t['lingua']}" if t.get("lingua") else ""
+        res = estruturar(pdf, t, pasta / "img" / "blocos", f"{chave}_T{a0:02d}{sufixo}")
+        blocos = res["blocos"]  # o título já saiu em estruturar (a interface mostra o seu)
+        for b in blocos:
+            if b["tipo"] != "texto":
+                continue
+            # linhas numeradas (1, 2, 3...) são citadas pelas questões: mantêm a quebra
+            ls = [l for l in b["texto"].split("\n") if l.strip()]
+            numeradas = sum(bool(re.match(r"^\d{1,3}\s", l)) for l in ls)
+            if len(ls) >= 5 and numeradas >= 0.6 * len(ls):
+                b["estilo"] = "linhas"
+        # linhas sem número antes da linha 1 (título, subtítulo) viram blocos próprios
+        novos = []
+        for b in blocos:
+            if b.get("estilo") == "linhas":
+                ls = b["texto"].split("\n")
+                i = next((k for k, l in enumerate(ls) if re.match(r"^\d{1,3}\s", l)), 0)
+                if i:
+                    novos.append({"tipo": "texto", "estilo": "titulo", "texto": ls[0]})
+                    if i > 1:
+                        novos.append({"tipo": "texto", "estilo": "centro", "texto": " ".join(ls[1:i])})
+                    b = dict(b, texto="\n".join(ls[i:]))
+            novos.append(b)
+        blocos = [b for b in novos if b["tipo"] != "texto" or b["texto"]]
+        bases[tid] = {"id": tid, "questoes": [a0, a1], "blocos": blocos,
+                      "revisar": [r for r in res["revisar"] if "alternativas" not in r]}
+        print(f"  texto-base {tid}: {len(blocos)} blocos{' | revisar: ' + '; '.join(bases[tid]['revisar']) if bases[tid]['revisar'] else ''}")
+    arq_bases = pasta / f"{chave}_textos_base.json"
+    if bases:
+        arq_bases.write_text(json.dumps(bases, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    elif arq_bases.exists():
+        arq_bases.unlink()
+
+
+
 def main() -> None:
     ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     ap.add_argument("--ano", type=int, required=True)
@@ -1245,43 +1289,7 @@ def main() -> None:
     arq_json.write_text(json.dumps(questoes_json, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print(f"{feitas} questões estruturadas em {arq_json.relative_to(ex.RAIZ)}")
 
-    # textos-base (2025+): "Texto para as Questões de 06 a 10", guardados uma vez
-    bases = {}
-    for t in ex.TEXTOS_BASE:
-        a0, a1 = t["texto_base"]
-        tid = ex.id_texto_base(a.ano, a.aplicacao, a.dia, a.caderno, t)
-        sufixo = f"_{t['lingua']}" if t.get("lingua") else ""
-        res = estruturar(pdf, t, pasta / "img" / "blocos", f"{chave}_T{a0:02d}{sufixo}")
-        blocos = res["blocos"]  # o título já saiu em estruturar (a interface mostra o seu)
-        for b in blocos:
-            if b["tipo"] != "texto":
-                continue
-            # linhas numeradas (1, 2, 3...) são citadas pelas questões: mantêm a quebra
-            ls = [l for l in b["texto"].split("\n") if l.strip()]
-            numeradas = sum(bool(re.match(r"^\d{1,3}\s", l)) for l in ls)
-            if len(ls) >= 5 and numeradas >= 0.6 * len(ls):
-                b["estilo"] = "linhas"
-        # linhas sem número antes da linha 1 (título, subtítulo) viram blocos próprios
-        novos = []
-        for b in blocos:
-            if b.get("estilo") == "linhas":
-                ls = b["texto"].split("\n")
-                i = next((k for k, l in enumerate(ls) if re.match(r"^\d{1,3}\s", l)), 0)
-                if i:
-                    novos.append({"tipo": "texto", "estilo": "titulo", "texto": ls[0]})
-                    if i > 1:
-                        novos.append({"tipo": "texto", "estilo": "centro", "texto": " ".join(ls[1:i])})
-                    b = dict(b, texto="\n".join(ls[i:]))
-            novos.append(b)
-        blocos = [b for b in novos if b["tipo"] != "texto" or b["texto"]]
-        bases[tid] = {"id": tid, "questoes": [a0, a1], "blocos": blocos,
-                      "revisar": [r for r in res["revisar"] if "alternativas" not in r]}
-        print(f"  texto-base {tid}: {len(blocos)} blocos{' | revisar: ' + '; '.join(bases[tid]['revisar']) if bases[tid]['revisar'] else ''}")
-    arq_bases = pasta / f"{chave}_textos_base.json"
-    if bases:
-        arq_bases.write_text(json.dumps(bases, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-    elif arq_bases.exists():
-        arq_bases.unlink()
+    gravar_textos_base(pdf, a.ano, a.aplicacao, a.dia, a.caderno, pasta)
 
 
 if __name__ == "__main__":
