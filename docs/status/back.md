@@ -55,6 +55,26 @@ Também aberto (correção, 20/12): 2009 regular D1 págs. 16 e 25 lidas como 1 
 (fica para o fechamento da revisão). PDFs em `.cache/enem` (fora do git): 1998-2008 em `<ano>/<ano>_amarela.pdf`.
 `auditar_habilidade.py` (revisão) ainda lê o caminho antigo da matriz (pedido em `revisao.md`).
 
+## Pedido da correção (20/12/2026): 2010 — início do texto salvo como figura junto com a faixa "Questão N"
+- **2010 volta para a back; a correção de 2010 está PARADA** (nenhuma edição em `edicoes.json`).
+- Defeito: em 2010 o 1º parágrafo (às vezes o texto todo até a fonte) depois do cabeçalho sai como **figura**, com a
+  ponta direita da faixa cinza "Questão N" no topo da imagem; no texto do banco esse trecho **falta** (o PDF tem o
+  texto como texto; conferido com pdfplumber em regular D1 Q013 e Q020). É o mesmo das 2ª apl. D1 Q058 e D2 Q111,
+  que a back deixou para a mão, mas não são 2: são dezenas, então vale a regra das 3+ questões (script).
+- Vistas no painel (PDF × figura), defeito confirmado: regular D1 Q013 Q020 Q027 Q036 Q044 Q063; 2ª apl. D1 Q058;
+  2ª apl. D2 Q147. Em Q063 a figura leva o parágrafo **e** o esquema da célula a combustível juntos.
+- Candidatas pela medição (questão abre com figura e as primeiras palavras do PDF não estão no texto do banco;
+  algumas podem ser tabela/mapa legítimo, ex.: reg. D2 Q136 Q143, 2ª apl. D1 Q076):
+  - regular D1: Q013 Q020 Q027 Q036 Q044 Q063 Q068 Q072 Q078 Q087
+  - regular D2: Q113 Q131 Q136 Q143 Q159 Q160 Q162 Q164 Q166 Q173 Q176
+  - 2ª apl. D1: Q018 Q024 Q058 Q060 Q076 Q081 Q085 (Q058 não sai na medição, mas está no painel)
+  - 2ª apl. D2: Q103 Q108 Q111 Q121 Q133 Q139 Q147 Q155 Q163 Q169 Q177
+- Suspeita (não testada): a faixa cinza do cabeçalho (desenho em degradê) não é descartada em 2010 e se junta ao texto
+  logo abaixo numa região de "desenho"; em 2009 a `FOLGA_CABECALHO` resolveu caso parecido.
+- 2009 não tem esse defeito (só D1 Q039 e D2 Q137, texto ao lado da figura; a correção faz à mão).
+- Ferramenta de medição (rascunho da correção, não versionada): janela de 60 pt abaixo do cabeçalho no PDF × texto do banco.
+- Ao terminar, marcar "pronto para correção" em `docs/status/correcao.md`, com os nomes de figura que mudarem.
+
 ## 20/12/2026 (back): 3 consertos pequenos de `problemas-front-back.md` (Back)
 - `.gitignore`: linha `data/redacao/pacotes/` (pacotes de imagens do `scripts/redacao/empacotar.py`).
 - `gerar_banco.py`: `completar_caminhos()` nas edições: figura com caminho relativo ganha `data/enem/<ano>/` e vira

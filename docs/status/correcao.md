@@ -57,6 +57,11 @@ tela de redação avisar que o tema de 2008 é resumo nosso.
      2010 regular D2 Q150 D ("enco 8 m enda") e Q163 C ("y = π R."); 2010 2ª apl. D2 "Q9" (questão falsa) e Q121 "(cid:".
 2. **2010 2ª aplicação D1 Q058 e D2 Q111:** o enunciado e a faixa do cabeçalho saem como uma figura só (o texto não fica
    em texto). 2 questões: corrigir à mão (refazer como texto a partir do PDF).
+   - **20/12 (correção): 2010 PARADA de novo, devolvida à back** (nenhuma edição). Em ~35 questões das 4 provas o início
+     do texto sai como figura com a faixa do cabeçalho (o caso de Q058/Q111 não é isolado). Pedido com a lista em
+     `docs/status/back.md` ("Pedido da correção (20/12/2026): 2010"). PDFs de 2009 e 2010 em `.cache/enem/`.
+     Comparação texto × PDF (2009-2010) feita com banco temporário fora do repositório: 46 avisos, a conferir.
+     **2009 não tem o defeito** (só D1 Q039 e D2 Q137, texto ao lado da figura: à mão) e pode ser corrigida já.
 3. **Depois, 1998-2008** (`data/enem/<ano>/regular_D1_CD1.json`, ainda fora de `provas_liberadas.txt`): 665 de 693
    questões com 5 alternativas de texto. Conferir à vista as 12 com o alerta "alternativa sem texto" (alternativas em
    desenho) e as 5 com "alternativa E longa". Textos compartilhados de 2005-2008 em `*_textos_base.json`.
