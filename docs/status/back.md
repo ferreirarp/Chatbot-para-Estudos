@@ -38,6 +38,9 @@ Também aberto (correção, 20/12): 2009 regular D1 págs. 16 e 25 lidas como 1 
    nova para 2016 2ª aplicação" abaixo. O código ainda não tem `segunda`.
 4. **FEITO em 20/12 (pronto para correção).** Pedido da correção (19/12): defeitos recorrentes do extrator em 2010 (correção de 2010
    parada esperando a back); entrada "Pedido da sessão correção (19/12/2026): 2010" abaixo.
+6. (20/12) Rótulo "Questão N" no começo do texto quando "Questão" e o número caem em linhas diferentes no
+   estruturador (tamanhos 7 e 8 pt): 2007 Q33 Q41; 2009 D1 Q14 Q83; 2012 PPL D2 Q96; 2014 3ª apl. D2 Q99 Q100.
+   7 questões → script (`_linhas` em `estruturar_questoes.py`). Não feito; a Roberta decide quando.
 5. Antigas do resumo anterior: divisória recusada (2011 D2 p. 4, 2013 PPL D2 p. 22, 2015 PPL D1 p. 28);
    páginas sem linha divisória em 2011-2015; texto como figura sob "Questão N" (2010 2ª aplic. D1 Q58, D2 Q111).
 
@@ -632,6 +635,7 @@ retoma (figuras: 167 questões a conferir à vista).
   altura < 120 px). Com isso a correção de 2009 também fica PARADA até a reextração (para não editar duas vezes).
   Vistos também: D1 Q013 figura cortada em cima; D1 Q014 figura com texto de outra questão (página larga).
 - **2009 D1 pág. 16 e 25 pronto (back, 20/12/2026).** Também a faixa "Questão N" (54 questões, nenhuma sobrou) e a
-  pág. 5 (Q12-Q14, mesmo defeito). D1 Q013 e Q014 ficaram corretas depois do conserto da pág. 5 (conferir). Nomes de
+  pág. 5 (Q12-Q14, mesmo defeito). D1 Q013 agora é só texto (sem figura). D1 Q014 e Q083: o texto começa com
+  "Questão 14"/"Questão 83" (corrigir à mão; ver pendência 6 da back). Nomes de
   figura mudaram onde a faixa era a f1; detalhes na entrada "20/12/2026 (back): 2009 reextraído".
 
