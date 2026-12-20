@@ -13,8 +13,8 @@
     "lingua_estrangeira": "ingles",
     "enunciado": "The record industry\nThe record industry is undoubtedly in crisis, with labels\nlaying off employees in continuation. This is because CD\nsales are plummeting as youngsters prefer to download\ntheir music from the Internet, usually free of charge.\nAnd yet it´s not all gloom and doom. Some labels are\nin fact thriving. Putumayo World Music, for example, is\ngrowing, thanks to its catalogue of ethnic compilation\nalbums, featuring work by largely unknown artists from\naround the planet.\nPutumayo, which takes its name from a valley in\nColombia, was founded in New York in 1993. It began life\nas an alternative clothing company, but soon decided to\nconcentrate on music. Indeed its growth appears to have\ncoincided with that of world music as a genre.\nSpeak Up. Ano XXIII, nº 275 (fragmento).\nA indústria fonográfica passou por várias mudanças\nno século XX e, como consequência, as empresas\nenfrentaram crises. Entre as causas, o texto da revista\nSpeak Up aponta",
     "alternativas": {
-      "A": "o baixo interesse dos jovens por alguns gêneros",
-      "B": "musicais. o acesso a músicas, geralmente sem custo, pela Internet.",
+      "A": "o baixo interesse dos jovens por alguns gêneros musicais.",
+      "B": "o acesso a músicas, geralmente sem custo, pela Internet.",
       "C": "a compilação de álbuns com diferentes estilos musicais.",
       "D": "a ausência de artistas populares entre as pessoas mais jovens.",
       "E": "o aumento do número de cantores desconhecidos."
@@ -34,9 +34,8 @@
     },
     "blocos": [
       {
-        "tipo": "figura",
-        "imagem": "img/blocos/reaplicacao_D2_CD7_Q091_ingles_f1.png",
-        "motivo": "figura"
+        "tipo": "texto",
+        "texto": "The record industry\n\nThe record industry is undoubtedly in crisis, with labels\nlaying off employees in continuation. This is because CD\nsales are plummeting as youngsters prefer to download\ntheir music from the Internet, usually free of charge.\nAnd yet it´s not all gloom and doom. Some labels are\nin fact thriving. Putumayo World Music, for example, is\ngrowing, thanks to its catalogue of ethnic compilation\nalbums, featuring work by largely unknown artists from\naround the planet.\nPutumayo, which takes its name from a valley in\nColombia, was founded in New York in 1993. It began life\nas an alternative clothing company, but soon decided to\nconcentrate on music. Indeed its growth appears to have\ncoincided with that of world music as a genre.\nSpeak Up. Ano XXIII, nº 275 (fragmento).\nA indústria fonográfica passou por várias mudanças\nno século XX e, como consequência, as empresas\nenfrentaram crises. Entre as causas, o texto da revista\nSpeak Up aponta"
       }
     ],
     "alternativas_imagem": {},
@@ -82,9 +81,7 @@
       }
     ],
     "alternativas_imagem": {},
-    "revisar": [
-      "texto difere do PDF; faltam: ﬁﬁ; sobram: ffii"
-    ]
+    "revisar": []
   },
   {
     "id": "2010-reaplicacao-D2-CD7-Q093-ingles",
@@ -126,9 +123,7 @@
       }
     ],
     "alternativas_imagem": {},
-    "revisar": [
-      "texto difere do PDF; faltam: ﬁﬁﬂﬂﬂﬂ; sobram: ffffffiillll"
-    ]
+    "revisar": []
   },
   {
     "id": "2010-reaplicacao-D2-CD7-Q094-ingles",
@@ -148,7 +143,7 @@
       "B": "ganhou um colar de pedras.",
       "C": "se sujou durante o almoço.",
       "D": "comprou vestidos novos.",
-      "E": "encontrou uma moeda. scunho"
+      "E": "encontrou uma moeda."
     },
     "gabarito": "C",
     "anulada": false,
@@ -170,9 +165,7 @@
       }
     ],
     "alternativas_imagem": {},
-    "revisar": [
-      "texto difere do PDF; faltam: Raﬁﬁ; sobram: ffii"
-    ]
+    "revisar": []
   },
   {
     "id": "2010-reaplicacao-D2-CD7-Q095-ingles",
@@ -192,7 +185,7 @@
       "B": "apresenta uma opinião sarcástica com relação aos aparelhos celulares repletos de recursos adicionais.",
       "C": "escolhe seus aparelhos celulares conforme o tamanho das teclas, facilitando o manuseio.",
       "D": "acredita que o uso de aparelhos telefônicos portáteis seja essencial para que a comunicação se dê a qualquer instante.",
-      "E": "julga essencial a presença de editores de textos nos celulares, pois ele pode concluir seus trabalhos pendentes fora do escritório. scunho"
+      "E": "julga essencial a presença de editores de textos nos celulares, pois ele pode concluir seus trabalhos pendentes fora do escritório."
     },
     "gabarito": "B",
     "anulada": false,
@@ -213,12 +206,14 @@
         "tipo": "figura",
         "imagem": "img/blocos/reaplicacao_D2_CD7_Q095_ingles_f1.png",
         "motivo": "figura"
+      },
+      {
+        "tipo": "texto",
+        "texto": "Disponível em: http://www.weblogcartoons.com. Acesso em: 13 jul. 2010.\nOs aparelhos eletrônicos contam com um número cada\nvez maior de recursos. O autor do desenho detalha os\ndiferentes acessórios e características de um celular e, a\njulgar pela maneira como os descreve, ele"
       }
     ],
     "alternativas_imagem": {},
-    "revisar": [
-      "texto difere do PDF; faltam: Raﬂ; sobram: fl"
-    ]
+    "revisar": []
   },
   {
     "id": "2010-reaplicacao-D2-CD7-Q009",
@@ -268,7 +263,7 @@
       "B": "à origem espanhola da dança.",
       "C": "ao cortejo entre galo e galinha.",
       "D": "ao entusiasmo do homem.",
-      "E": "ao nacionalismo chileno. ascunho"
+      "E": "ao nacionalismo chileno."
     },
     "gabarito": "C",
     "anulada": false,
@@ -286,15 +281,21 @@
     },
     "blocos": [
       {
+        "tipo": "texto",
+        "texto": "La cueca chilena\n\nLa cueca es la danza nacional de Chile, la protagonista\nde las celebraciones y festividades criollas. Su origen\nno está claramente definida, ya que investigadores la\nvinculan a culturas como la española, africana, peruana,\nasí como también a la chilena."
+      },
+      {
         "tipo": "figura",
         "imagem": "img/blocos/reaplicacao_D2_CD7_Q091_espanhol_f1.png",
         "motivo": "figura"
+      },
+      {
+        "tipo": "texto",
+        "texto": "asemeja a la rueda y al\nentusiasmo que pone el gallo en su conquista amorosa.\nLa mujer, en cambio, sostiene una conducta más\ndefensiva y esquiva.\nDisponível em: http://www.chile.com. Acesso em: 27 abr. 2010 (adaptado).\nTodos os países têm costumes, músicas e danças\ntípicos, que compõem o seu folclore e diferenciam a\nsua cultura. Segundo o texto, na cueca, dança típica do\nChile, o comportamento e os passos do homem e da\nmulher, estão associados"
       }
     ],
     "alternativas_imagem": {},
-    "revisar": [
-      "texto difere do PDF; faltam: R"
-    ]
+    "revisar": []
   },
   {
     "id": "2010-reaplicacao-D2-CD7-Q092-espanhol",
@@ -342,9 +343,7 @@
       }
     ],
     "alternativas_imagem": {},
-    "revisar": [
-      "texto difere do PDF; faltam: ﬁﬁﬁﬁﬁﬁ; sobram: ffffffiiiiii"
-    ]
+    "revisar": []
   },
   {
     "id": "2010-reaplicacao-D2-CD7-Q093-espanhol",
@@ -434,9 +433,7 @@
       }
     ],
     "alternativas_imagem": {},
-    "revisar": [
-      "texto difere do PDF; faltam: ﬁ; sobram: fi"
-    ]
+    "revisar": []
   },
   {
     "id": "2010-reaplicacao-D2-CD7-Q095-espanhol",
@@ -473,15 +470,12 @@
     },
     "blocos": [
       {
-        "tipo": "figura",
-        "imagem": "img/blocos/reaplicacao_D2_CD7_Q095_espanhol_f1.png",
-        "motivo": "figura"
+        "tipo": "texto",
+        "texto": "El Camino de la lengua nos lleva hasta el siglo X,\népoca en la que aparecen las Glosas Emilianenses\nen el monasterio de Suso en San Millán (La Rioja).\nLas Glosas Emilianenses están consideradas como\nel testimonio escrito más antiguo del castellano. Paso\na paso y pueblo a pueblo, el viajero llegará al siglo XV\npara asistir al nacimiento de la primera Gramática de la\nLengua Castellana, la de Nebrija. Más tarde, escritores\ncomo Miguel de Cervantes, Calderón de la Barca, Miguel\nde Unamuno, Santa Teresa de Jesús o el contemporáneo\nMiguel Delibes irán apareciendo a lo largo del itinerario.\nPero la literatura no es el único atractivo de este viaje\nque acaba de comenzar.\nNuestra ruta está llena de palacios, conventos, teatros y\nrestaurantes. La riqueza gastronómica de esta región es\nalgo que el viajero debe tener muy en cuenta.\nRevista Punto y Coma. Espanha, n°9, nov./dez. 2007.\nO “Camino de la lengua”, um percurso para turistas na\nEspanha, conduz o viajante por um roteiro que, além da\ntemática original sobre a língua e a literatura espanholas,\nenvolve também os aspectos"
       }
     ],
     "alternativas_imagem": {},
-    "revisar": [
-      "texto difere do PDF; faltam: ﬂ; sobram: fl"
-    ]
+    "revisar": []
   },
   {
     "id": "2010-reaplicacao-D2-CD7-Q096",
@@ -500,8 +494,8 @@
       "A": "é realizado para cima, sem que a impulsão determine o tempo de perda de contato com o solo.",
       "B": "é na fase de voo que se inicia o impulso, que, dado pelos braços, determina o tipo e o tempo de duração do salto.",
       "C": "é verificado o mesmo tempo de perda de contato com o solo nas situações em que é praticado.",
-      "D": "é realizado após uma breve corrida para local mais",
-      "E": ""
+      "D": "é realizado após uma breve corrida para local mais alto, sem que se utilize apoio para o impulso.",
+      "E": "é a perda momentânea de contato dos pés com o solo e apresenta as fases de impulsão, voo e queda."
     },
     "gabarito": "E",
     "anulada": false,
@@ -528,12 +522,8 @@
         "texto": "Figura I. Disponível em: http://zuperdido.wordpress.com. Acesso em: 27 abr. 2010.\nFigura II. Disponível em: http://jornale.com.br. Acesso em: 27 abr. 2010.\n\nFigura III. Disponível em: http://www.alamedavirtual.com. Acesso em: 27 abr. 2010.\nO salto, movimento natural do homem, está presente\nem ações cotidianas e também nas artes, nas lutas, nos\nesportes, entre outras atividades. Com relação a esse\nmovimento, considera-se que"
       }
     ],
-    "alternativas_imagem": {
-      "E": "img/blocos/reaplicacao_D2_CD7_Q096_f2.png"
-    },
-    "revisar": [
-      "texto difere do PDF; faltam: ﬁ; sobram: fi"
-    ]
+    "alternativas_imagem": {},
+    "revisar": []
   },
   {
     "id": "2010-reaplicacao-D2-CD7-Q097",
@@ -575,9 +565,7 @@
       }
     ],
     "alternativas_imagem": {},
-    "revisar": [
-      "texto difere do PDF; faltam: ﬁﬂ; sobram: ffil"
-    ]
+    "revisar": []
   },
   {
     "id": "2010-reaplicacao-D2-CD7-Q098",
@@ -661,9 +649,7 @@
       }
     ],
     "alternativas_imagem": {},
-    "revisar": [
-      "texto difere do PDF; faltam: ﬂ; sobram: fl"
-    ]
+    "revisar": []
   },
   {
     "id": "2010-reaplicacao-D2-CD7-Q100",
@@ -705,9 +691,7 @@
       }
     ],
     "alternativas_imagem": {},
-    "revisar": [
-      "texto difere do PDF; faltam: ﬁﬁ; sobram: ffii"
-    ]
+    "revisar": []
   },
   {
     "id": "2010-reaplicacao-D2-CD7-Q101",
@@ -755,9 +739,7 @@
       }
     ],
     "alternativas_imagem": {},
-    "revisar": [
-      "texto difere do PDF; faltam: ﬁﬁ; sobram: ffii"
-    ]
+    "revisar": []
   },
   {
     "id": "2010-reaplicacao-D2-CD7-Q102",
@@ -798,6 +780,10 @@
         "tipo": "figura",
         "imagem": "img/blocos/reaplicacao_D2_CD7_Q102_f1.png",
         "motivo": "figura"
+      },
+      {
+        "tipo": "texto",
+        "texto": "APADRINHE. IGUAL AO JOÃO, MILHARES DE\nCRIANÇAS TAMBÉM PRECISAM DE UM MELHOR\nAMIGO. SEJA O MELHOR AMIGO DE UMA CRIANÇA.\nAnúncio assinado pelo Fundo Cristão para Crianças CCF-Brasil. Revista IstoÉ. São Paulo:\nTrês, ano 32, n° 2079, 16 set. 2009.\nPela forma como as informações estão organizadas, observa-\nse que, nessa peça publicitária, predominantemente, busca-se"
       }
     ],
     "alternativas_imagem": {},
@@ -820,8 +806,8 @@
       "A": "pelo interesse dos indígenas em aprender a religião dos portugueses.",
       "B": "pelo interesse dos portugueses em aprimorar o saber linguístico dos índios.",
       "C": "pela percepção dos indígenas de que as suas línguas precisavam aperfeiçoar-se.",
-      "D": "pelo interesse unilateral dos indígenas em aprender",
-      "E": "uma nova língua com os portugueses. pela distribuição espacial das línguas indígenas, que era anterior à chegada dos portugueses."
+      "D": "pelo interesse unilateral dos indígenas em aprender uma nova língua com os portugueses.",
+      "E": "pela distribuição espacial das línguas indígenas, que era anterior à chegada dos portugueses."
     },
     "gabarito": "E",
     "anulada": false,
@@ -865,8 +851,8 @@
     "enunciado": "Por volta do ano de 700 a.C., ocorreu um importante\ninvento na Grécia: o alfabeto. Com isso, tornou-se\npossível o preenchimento da lacuna entre o discurso\noral e o escrito. Esse momento histórico foi preparado\nao longo de aproximadamente três mil anos de evolução\ne da comunicação não alfabética até a sociedade grega\nalcançar o que Havelock chama de um novo estado\nde espírito, “o espírito alfabético”, que originou uma\ntransformação qualitativa da comunicação humana.\nAs tecnologias da informação com base na eletrônica\n(inclusive a imprensa eletrônica) apresentam uma\ncapacidade de armazenamento. Hoje, os textos\neletrônicos permitem flexibilidade e feedback, interação\ne reconfiguração de texto muito maiores e, dessa forma,\ntambém alteram o próprio processo de comunicação.\nCASTELLS, M. A. Era da informação: economia, sociedade e cultura. São Paulo:\nPaz e Terra, 1999 (adaptado).\nCom o advento do alfabeto, ocorreram, ao longo da\nhistória, várias implicações socioculturais. Com a Internet,\nas transformações na comunicação humana resultam",
     "alternativas": {
       "A": "da descoberta da mídia impressa, por meio da produção de livros, revistas, jornais.",
-      "B": "",
-      "C": "do esvaziamento da cultura alfabetizada, que, na era da informação, está centrada no mundo dos sons e das imagens. da quebra das fronteiras do tempo e do espaço na integração das modalidades escrita, oral e audiovisual.",
+      "B": "do esvaziamento da cultura alfabetizada, que, na era da informação, está centrada no mundo dos sons e das imagens.",
+      "C": "da quebra das fronteiras do tempo e do espaço na integração das modalidades escrita, oral e audiovisual.",
       "D": "da audiência da informação difundida por meio da TV e do rádio, cuja dinâmica favorece o crescimento da eletrônica.",
       "E": "da penetrabilidade da informação visual, predominante na mídia impressa, meio de comunicação de massa."
     },
@@ -885,9 +871,8 @@
     },
     "blocos": [
       {
-        "tipo": "figura",
-        "imagem": "img/blocos/reaplicacao_D2_CD7_Q104_f1.png",
-        "motivo": "figura"
+        "tipo": "texto",
+        "texto": "Por volta do ano de 700 a.C., ocorreu um importante\ninvento na Grécia: o alfabeto. Com isso, tornou-se\npossível o preenchimento da lacuna entre o discurso\noral e o escrito. Esse momento histórico foi preparado\nao longo de aproximadamente três mil anos de evolução\ne da comunicação não alfabética até a sociedade grega\nalcançar o que Havelock chama de um novo estado\nde espírito, “o espírito alfabético”, que originou uma\ntransformação qualitativa da comunicação humana.\nAs tecnologias da informação com base na eletrônica\n(inclusive a imprensa eletrônica) apresentam uma\ncapacidade de armazenamento. Hoje, os textos\neletrônicos permitem flexibilidade e feedback, interação\ne reconfiguração de texto muito maiores e, dessa forma,\ntambém alteram o próprio processo de comunicação.\nCASTELLS, M. A. Era da informação: economia, sociedade e cultura. São Paulo:\nPaz e Terra, 1999 (adaptado).\nCom o advento do alfabeto, ocorreram, ao longo da\nhistória, várias implicações socioculturais. Com a Internet,\nas transformações na comunicação humana resultam"
       }
     ],
     "alternativas_imagem": {},
@@ -933,9 +918,7 @@
       }
     ],
     "alternativas_imagem": {},
-    "revisar": [
-      "texto difere do PDF; faltam: ﬁﬁﬁﬁﬁﬁﬁﬁ; sobram: ffffffffiiiiiiii"
-    ]
+    "revisar": []
   },
   {
     "id": "2010-reaplicacao-D2-CD7-Q106",
@@ -983,9 +966,7 @@
       }
     ],
     "alternativas_imagem": {},
-    "revisar": [
-      "texto difere do PDF; faltam: ﬁ; sobram: fi"
-    ]
+    "revisar": []
   },
   {
     "id": "2010-reaplicacao-D2-CD7-Q107",
@@ -1022,53 +1003,8 @@
     },
     "blocos": [
       {
-        "tipo": "figura",
-        "imagem": "img/blocos/reaplicacao_D2_CD7_Q107_f1.png",
-        "motivo": "figura"
-      }
-    ],
-    "alternativas_imagem": {},
-    "revisar": [
-      "alternativa continua em outra coluna: conferir"
-    ]
-  },
-  {
-    "id": "2010-reaplicacao-D2-CD7-Q109",
-    "prova": {
-      "ano": 2010,
-      "aplicacao": "reaplicacao",
-      "reaplicacao": true,
-      "rotulo_aplicacao": "Reaplicação",
-      "descricao": "ENEM 2010 · Reaplicação"
-    },
-    "area": "Linguagens, Códigos e suas Tecnologias",
-    "numero": 109,
-    "lingua_estrangeira": null,
-    "enunciado": "O American Idol islâmico\nQuem não gosta do Big Brother diz que os reality shows\nsão programas vazios, sem cultura. No mundo árabe,\nesse problema já foi resolvido: em The Millions’ Poet (“O\nPoeta dos Milhões”), líder de audiência no golfo pérsico,\no prêmio vai para o melhor poeta. O programa, que é\ntransmitido pela Abu Dhabi TV e tem 70 milhões de\nespectadores, é uma competição entre 48 poetas de 12\npaíses árabes — em que o vencedor leva um prêmio de\nUS$ 1,3 milhão.\nMas lá, como aqui, o reality gera controvérsia. O BBB\nteve a polêmica dos “coloridos” (grupo em que todos\nos participantes eram homossexuais). E Millions’ Poet\ndetonou uma discussão sobre os direitos da mulher no\nmundo árabe.\nGARATTONI, B. O American Idol islâmico. SuperInteressante. Edição 278, maio 2010 (fragmento).\nNo trecho “Mas lá, como aqui, o reality gera controvérsia”,\no termo destacado foi utilizado para estabelecer uma\nligação com outro termo presente no texto, isto é, fazer\nreferência ao",
-    "alternativas": {
-      "A": "vencedor, que é um poeta árabe.",
-      "B": "poeta, que mora na região da Arábia.",
-      "C": "",
-      "D": "mundo árabe, local em que há o programa. Brasil, lugar onde há o programa BBB.",
-      "E": "programa, que há no Brasil e na Arábia."
-    },
-    "gabarito": "C",
-    "anulada": false,
-    "texto_base": null,
-    "elementos_visuais": [
-      "figura/gráfico"
-    ],
-    "imagem": "img/reaplicacao_D2_CD7_Q109.png",
-    "texto_fiel": false,
-    "alertas": [],
-    "fonte": {
-      "prova": "https://download.inep.gov.br/educacao_basica/enem/provas/2010/2010_PV_reaplicacao_PPL_D2_CD7.pdf",
-      "gabarito": "https://download.inep.gov.br/microdados/microdados_enem_2010.zip"
-    },
-    "blocos": [
-      {
         "tipo": "texto",
-        "texto": "O American Idol islâmico\n\nQuem não gosta do Big Brother diz que os reality shows\nsão programas vazios, sem cultura. No mundo árabe,\nesse problema já foi resolvido: em The Millions’ Poet (“O\nPoeta dos Milhões”), líder de audiência no golfo pérsico,\no prêmio vai para o melhor poeta. O programa, que é\ntransmitido pela Abu Dhabi TV e tem 70 milhões de\nespectadores, é uma competição entre 48 poetas de 12\npaíses árabes — em que o vencedor leva um prêmio de\nUS$ 1,3 milhão.\nMas lá, como aqui, o reality gera controvérsia. O BBB\nteve a polêmica dos “coloridos” (grupo em que todos\nos participantes eram homossexuais). E Millions’ Poet\ndetonou uma discussão sobre os direitos da mulher no\nmundo árabe.\nGARATTONI, B. O American Idol islâmico. SuperInteressante. Edição 278, maio 2010 (fragmento).\nNo trecho “Mas lá, como aqui, o reality gera controvérsia”,\no termo destacado foi utilizado para estabelecer uma\nligação com outro termo presente no texto, isto é, fazer\nreferência ao"
+        "texto": "Texto I\nSe eu tenho de morrer na flor dos anos,\nMeu Deus! não seja já;\nEu quero ouvir na laranjeira, à tarde,\nCantar o sabiá!\nMeu Deus, eu sinto e bem vês que eu morro\nRespirando esse ar;\nFaz que eu viva, Senhor! dá-me de novo\nOs gozos do meu lar!\nDá-me os sítios gentis onde eu brincava\nLá na quadra infantil;\nDá que eu veja uma vez o céu da pátria,\nO céu de meu Brasil!\nSe eu tenho de morrer na flor dos anos,\nMeu Deus! Não seja já!\nEu quero ouvir cantar na laranjeira, à tarde,\nCantar o sabiá!\nABREU, C. Poetas românticos brasileiros. São Paulo: Scipione, 1993.\nTexto II\nA ideologia romântica, argamassada ao longo do século\nXVIII e primeira metade do século XIX, introduziu-\nse em 1836. Durante quatro decênios, imperaram o\n“eu”, a anarquia, o liberalismo, o sentimentalismo, o\nnacionalismo, através da poesia, do romance, do teatro\ne do jornalismo (que fazia sua aparição nessa época).\nMOISÉS, M. A literatura brasileira através dos textos. São Paulo: Cultrix, 1971 (fragmento).\nDe acordo com as considerações de Massaud Moisés\nno Texto II, o Texto I centra-se"
       }
     ],
     "alternativas_imagem": {},
@@ -1091,8 +1027,8 @@
     "enunciado": "Onde ficam os “artistas”? Onde ficam os “artesãos”?\nSubmergidos no interior da sociedade, sem reconhecimento\nformal, esses grupos passam a ser vistos de diferentes\nperspectivas pelos seus intérpretes, a maioria das\nvezes, engajados em discussões que se polarizam entre\nartesanato, cultura erudita e cultura popular.\nPORTO ALEGRE, M. S. Arte e ofício de artesão. São Paulo, 1985 (adaptado).\nO texto aponta para uma discussão antiga e recorrente\nsobre o que é arte. Artesanato é arte ou não? De acordo\ncom uma tendência inclusiva sobre a relação entre arte\ne educação,",
     "alternativas": {
       "A": "o artesanato é algo do passado e tem sua sobrevivência fadada à extinção por se tratar de trabalho estático produzido por poucos.",
-      "B": "os artistas populares não têm capacidade de pensar e conceber a arte intelectual, visto que muitos deles",
-      "C": "sequer dominam a leitura. o artista popular e o artesão, portadores de saber cultural, têm a capacidade de exprimir, em seus trabalhos, determinada formação cultural.",
+      "B": "os artistas populares não têm capacidade de pensar e conceber a arte intelectual, visto que muitos deles sequer dominam a leitura.",
+      "C": "o artista popular e o artesão, portadores de saber cultural, têm a capacidade de exprimir, em seus trabalhos, determinada formação cultural.",
       "D": "os artistas populares produzem suas obras pautados em normas técnicas e educacionais rígidas, aprendidas em escolas preparatórias.",
       "E": "o artesanato tem seu sentido limitado à região em que está inserido como uma produção particular, sem expansão de seu caráter cultural."
     },
@@ -1122,6 +1058,51 @@
     ],
     "alternativas_imagem": {},
     "revisar": []
+  },
+  {
+    "id": "2010-reaplicacao-D2-CD7-Q109",
+    "prova": {
+      "ano": 2010,
+      "aplicacao": "reaplicacao",
+      "reaplicacao": true,
+      "rotulo_aplicacao": "Reaplicação",
+      "descricao": "ENEM 2010 · Reaplicação"
+    },
+    "area": "Linguagens, Códigos e suas Tecnologias",
+    "numero": 109,
+    "lingua_estrangeira": null,
+    "enunciado": "O American Idol islâmico\nQuem não gosta do Big Brother diz que os reality shows\nsão programas vazios, sem cultura. No mundo árabe,\nesse problema já foi resolvido: em The Millions’ Poet (“O\nPoeta dos Milhões”), líder de audiência no golfo pérsico,\no prêmio vai para o melhor poeta. O programa, que é\ntransmitido pela Abu Dhabi TV e tem 70 milhões de\nespectadores, é uma competição entre 48 poetas de 12\npaíses árabes — em que o vencedor leva um prêmio de\nUS$ 1,3 milhão.\nMas lá, como aqui, o reality gera controvérsia. O BBB\nteve a polêmica dos “coloridos” (grupo em que todos\nos participantes eram homossexuais). E Millions’ Poet\ndetonou uma discussão sobre os direitos da mulher no\nmundo árabe.\nGARATTONI, B. O American Idol islâmico. SuperInteressante. Edição 278, maio 2010 (fragmento).\nNo trecho “Mas lá, como aqui, o reality gera controvérsia”,\no termo destacado foi utilizado para estabelecer uma\nligação com outro termo presente no texto, isto é, fazer\nreferência ao",
+    "alternativas": {
+      "A": "vencedor, que é um poeta árabe.",
+      "B": "poeta, que mora na região da Arábia.",
+      "C": "mundo árabe, local em que há o programa.",
+      "D": "Brasil, lugar onde há o programa BBB.",
+      "E": "programa, que há no Brasil e na Arábia. sem expansão de seu caráter cultural. E programa, que há no Brasil e na Arábia."
+    },
+    "gabarito": "C",
+    "anulada": false,
+    "texto_base": null,
+    "elementos_visuais": [
+      "figura/gráfico"
+    ],
+    "imagem": "img/reaplicacao_D2_CD7_Q109.png",
+    "texto_fiel": false,
+    "alertas": [],
+    "fonte": {
+      "prova": "https://download.inep.gov.br/educacao_basica/enem/provas/2010/2010_PV_reaplicacao_PPL_D2_CD7.pdf",
+      "gabarito": "https://download.inep.gov.br/microdados/microdados_enem_2010.zip"
+    },
+    "blocos": [
+      {
+        "tipo": "texto",
+        "texto": "O American Idol islâmico\n\nQuem não gosta do Big Brother diz que os reality shows\nsão programas vazios, sem cultura. No mundo árabe,\nesse problema já foi resolvido: em The Millions’ Poet (“O\nPoeta dos Milhões”), líder de audiência no golfo pérsico,\no prêmio vai para o melhor poeta. O programa, que é\ntransmitido pela Abu Dhabi TV e tem 70 milhões de\nespectadores, é uma competição entre 48 poetas de 12\npaíses árabes — em que o vencedor leva um prêmio de\nUS$ 1,3 milhão.\nMas lá, como aqui, o reality gera controvérsia. O BBB\nteve a polêmica dos “coloridos” (grupo em que todos\nos participantes eram homossexuais). E Millions’ Poet\ndetonou uma discussão sobre os direitos da mulher no\nmundo árabe.\nGARATTONI, B. O American Idol islâmico. SuperInteressante. Edição 278, maio 2010 (fragmento).\nNo trecho “Mas lá, como aqui, o reality gera controvérsia”,\no termo destacado foi utilizado para estabelecer uma\nligação com outro termo presente no texto, isto é, fazer\nreferência ao"
+      }
+    ],
+    "alternativas_imagem": {},
+    "revisar": [
+      "alternativa continua em outra coluna: conferir",
+      "texto difere do PDF; sobram: ABEaaaaaaaabccdeeeeeeeghiilllmmnnnoooppq"
+    ]
   },
   {
     "id": "2010-reaplicacao-D2-CD7-Q110",
@@ -1273,12 +1254,12 @@
     "area": "Linguagens, Códigos e suas Tecnologias",
     "numero": 113,
     "lingua_estrangeira": null,
-    "enunciado": "um navio construído de madeira cortada no mato por Questão 113\ndez ou doze homens, levado por velas, que oito ou\ndez homens teceram, sem contar a cordoalha e outras\nO contato com textos exercita a capacidade de\npartes do aparelho náutico. Assim, este frango, que eu\nreconhecer os fins para os quais este ou aquele texto é\nalmocei agora mesmo, é o resultado de uma multidão\nproduzido. Esse texto tem por finalidade\nde esforços e lutas, executadas com o único fim de dar\nmate ao meu apetite. A apresentar um conteúdo de natureza científica.\nASSIS, M. Memórias póstumas de Brás Cubas. Rio de Janeiro: Civilização Brasiliense, 1975.\ndivulgar informações da vida pessoal do pesquisador.\nA filosofia de Quincas Borba — a Humanitas — contém\nprincípios que, conforme a explanação do personagem,\nanunciar um determinado tipo de botijão de gás.\nconsideram a cooperação entre as pessoas uma forma de\nsolicitar soluções para os problemas apresentados.",
+    "enunciado": "O contato com textos exercita a capacidade de\nreconhecer os fins para os quais este ou aquele texto é\nproduzido. Esse texto tem por finalidade",
     "alternativas": {
       "A": "apresentar um conteúdo de natureza científica.",
       "B": "divulgar informações da vida pessoal do pesquisador.",
       "C": "anunciar um determinado tipo de botijão de gás.",
-      "D": "",
+      "D": "solicitar soluções para os problemas apresentados.",
       "E": "instruir o leitor sobre como utilizar corretamente o botijão."
     },
     "gabarito": "A",
@@ -1289,9 +1270,7 @@
     ],
     "imagem": "img/reaplicacao_D2_CD7_Q113.png",
     "texto_fiel": false,
-    "alertas": [
-      "2 alternativas no texto (esperado 5); ver a imagem"
-    ],
+    "alertas": [],
     "fonte": {
       "prova": "https://download.inep.gov.br/educacao_basica/enem/provas/2010/2010_PV_reaplicacao_PPL_D2_CD7.pdf",
       "gabarito": "https://download.inep.gov.br/microdados/microdados_enem_2010.zip"
@@ -1299,15 +1278,11 @@
     "blocos": [
       {
         "tipo": "texto",
-        "texto": "um navio construído de madeira cortada no mato por\ndez ou doze homens, levado por velas, que oito ou\ndez homens teceram, sem contar a cordoalha e outras\nO contato com textos exercita a capacidade de\npartes do aparelho náutico. Assim, este frango, que eu\nreconhecer os fins para os quais este ou aquele texto é\nalmocei agora mesmo, é o resultado de uma multidão\nproduzido. Esse texto tem por finalidade\nde esforços e lutas, executadas com o único fim de dar"
+        "texto": "O contato com textos exercita a capacidade de\nreconhecer os fins para os quais este ou aquele texto é\nproduzido. Esse texto tem por finalidade"
       }
     ],
-    "alternativas_imagem": {
-      "D": "img/blocos/reaplicacao_D2_CD7_Q113_f1.png"
-    },
-    "revisar": [
-      "texto difere do PDF; faltam: 1579AABBBCCHIJMMQRSSSaaaaaaaaaaaaaaaaaaa; sobram: ffhvz"
-    ]
+    "alternativas_imagem": {},
+    "revisar": []
   },
   {
     "id": "2010-reaplicacao-D2-CD7-Q114",
@@ -1365,11 +1340,11 @@
     "lingua_estrangeira": null,
     "enunciado": "As doze cores do vermelho\nVocê volta para casa depois de ter ido jantar com sua\namiga dos olhos verdes. Verdes. Às vezes quando você\nsai do escritório você quer se distrair um pouco. Você\nnão suporta mais tem seu trabalho de desenhista. Cópias\nplantas réguas milímetros nanquim compasso 360º.\nde cercado cerco. Antes de dormir você quer estudar\npara a prova de história da arte mas sua menina menor\ntem febre e chama você. A mão dela na sua mão é um\npeixe sem sol em irradiações noturnas. Quentes ondas.\nSeu marido se aproxima os pés calçados de meias nos\nchinelos folgados. Ele olha as horas nos dois relógios\nde pulso. Ele acusa você de ter ficado fora de casa o\ndia todo até tarde da noite enquanto a menina ardia em\nfebre. Ponto e ponta. Dor perfume crescente...\nCUNHA, H. P. As doze cores do vermelho. Rio de Janeiro: Tempo Brasileiro, 2009.\nA literatura brasileira contemporânea tem abordado,\nsob diferentes perspectivas, questões relacionadas\nao universo feminino. No fragmento, entre os recursos\nexpressivos utilizados na construção da narrativa,\ndestaca-se a",
     "alternativas": {
-      "A": "repetição de “você”, que se refere ao interlocutor da",
-      "B": "personagem. ausência de vírgulas, que marca o discurso irritado da personagem.",
-      "C": "descrição minuciosa do espaço do trabalho, que se",
-      "D": "opõe ao da casa. autoironia, que ameniza o sentimento de opressão",
-      "E": ""
+      "A": "repetição de “você”, que se refere ao interlocutor da personagem.",
+      "B": "ausência de vírgulas, que marca o discurso irritado da personagem.",
+      "C": "descrição minuciosa do espaço do trabalho, que se opõe ao da casa.",
+      "D": "autoironia, que ameniza o sentimento de opressão da personagem.",
+      "E": "ausência de metáforas, que é responsável pela objetividade do texto."
     },
     "gabarito": "B",
     "anulada": false,
@@ -1396,12 +1371,8 @@
         "texto": "peixe sem sol em irradiações noturnas. Quentes ondas.\nSeu marido se aproxima os pés calçados de meias nos\nchinelos folgados. Ele olha as horas nos dois relógios\nde pulso. Ele acusa você de ter ficado fora de casa o\ndia todo até tarde da noite enquanto a menina ardia em\nfebre. Ponto e ponta. Dor perfume crescente...\nCUNHA, H. P. As doze cores do vermelho. Rio de Janeiro: Tempo Brasileiro, 2009.\nA literatura brasileira contemporânea tem abordado,\nsob diferentes perspectivas, questões relacionadas\nao universo feminino. No fragmento, entre os recursos\nexpressivos utilizados na construção da narrativa,\ndestaca-se a"
       }
     ],
-    "alternativas_imagem": {
-      "E": "img/blocos/reaplicacao_D2_CD7_Q115_f2.png"
-    },
-    "revisar": [
-      "texto difere do PDF; faltam: ﬁ; sobram: fi"
-    ]
+    "alternativas_imagem": {},
+    "revisar": []
   },
   {
     "id": "2010-reaplicacao-D2-CD7-Q116",
@@ -1418,8 +1389,8 @@
     "enunciado": "Diante do número de óbitos provocados pela gripe H1N1\n– gripe suína – no Brasil, em 2009, o Ministro da Saúde\nfez um pronunciamento público na TV e no rádio. Seu\nobjetivo era esclarecer a população e as autoridades\nlocais sobre a necessidade do adiamento do retorno às\naulas, em agosto, para que se evitassem a aglomeração\nde pessoas e a propagação do vírus.\nFazendo uso da norma padrão da língua, que se pauta\npela correção gramatical, seria correto o Ministro ler, em\nseu pronunciamento, o seguinte trecho:",
     "alternativas": {
       "A": "Diante da gravidade da situação e do risco de que nos expomos, há a necessidade de se evitar aglomerações de pessoas, para que se possa conter o avanço da epidemia.",
-      "B": "Diante da gravidade da situação e do risco a que",
-      "C": "nos expomos, há a necessidade de se evitarem aglomerações de pessoas, para que se possam conter o avanço da epidemia. Diante da gravidade da situação e do risco a que nos expomos, há a necessidade de se evitarem aglomerações de pessoas, para que se possa conter o avanço da epidemia.",
+      "B": "Diante da gravidade da situação e do risco a que nos expomos, há a necessidade de se evitarem aglomerações de pessoas, para que se possam conter o avanço da epidemia.",
+      "C": "Diante da gravidade da situação e do risco a que nos expomos, há a necessidade de se evitarem aglomerações de pessoas, para que se possa conter o avanço da epidemia.",
       "D": "Diante da gravidade da situação e do risco os quais nos expomos, há a necessidade de se evitar aglomerações de pessoas, para que se possa conter o avanço da epidemia.",
       "E": "Diante da gravidade da situação e do risco com que nos expomos, tem a necessidade de se evitarem aglomerações de pessoas, para que se possa conter o avanço da epidemia."
     },
@@ -1459,8 +1430,8 @@
     "lingua_estrangeira": null,
     "enunciado": "Estamos em plena “Idade Mídia” desde os anos de\n1990, plugados durante muitas horas semanais (jovens\nentre 13 e 24 anos passam 3h30 diárias na Internet,\ngarante pesquisa Studio Ideias para o núcleo Jovem da\nEditora Abril), substituímos as cartas pelos e-mails, os\ndiários intímos pelos blogs, os telegramas pelo Twitter,\na enciclopédia pela Wikipédia, o álbum de fotos pelo\nFlickr. O YouTube é mais atraente do que a TV.\nPERISSÉ, G. A escrita na Internet. Especial Sala de Aula. São Paulo, 2010 (fragmento).\nCada sistema de comunicação tem suas especificidades.\nNo ciberespaço, os textos virtuais são produzidos\ncombinando-se características de gêneros tradicionais.\nEssa combinação representa,",
     "alternativas": {
-      "A": "na redação do e-mail, o abandono da formalidade e",
-      "B": "do rigor gramatical. no uso do Twitter, a presença da concisão, que aproxima os textos às manchetes jornalísticas.",
+      "A": "na redação do e-mail, o abandono da formalidade e do rigor gramatical.",
+      "B": "no uso do Twitter, a presença da concisão, que aproxima os textos às manchetes jornalísticas.",
       "C": "na produção de um blog, a perda da privacidade, pois o blog se identifica com o diário íntimo.",
       "D": "no uso do Twitter, a falta de coerência nas mensagens ali veiculadas, provocada pela economia de palavras.",
       "E": "na produção de textos em geral, a soberania da autoria colaborativa no ciberespaço."
@@ -1486,9 +1457,7 @@
       }
     ],
     "alternativas_imagem": {},
-    "revisar": [
-      "texto difere do PDF; faltam: ﬁﬁ; sobram: ffii"
-    ]
+    "revisar": []
   },
   {
     "id": "2010-reaplicacao-D2-CD7-Q118",
@@ -1531,9 +1500,7 @@
       }
     ],
     "alternativas_imagem": {},
-    "revisar": [
-      "texto difere do PDF; faltam: ﬁﬁﬂﬂ; sobram: ffffiill"
-    ]
+    "revisar": []
   },
   {
     "id": "2010-reaplicacao-D2-CD7-Q119",
@@ -1581,9 +1548,7 @@
       }
     ],
     "alternativas_imagem": {},
-    "revisar": [
-      "texto difere do PDF; faltam: ﬁﬁ; sobram: ffii"
-    ]
+    "revisar": []
   },
   {
     "id": "2010-reaplicacao-D2-CD7-Q120",
@@ -1620,9 +1585,8 @@
     },
     "blocos": [
       {
-        "tipo": "figura",
-        "imagem": "img/blocos/reaplicacao_D2_CD7_Q120_f1.png",
-        "motivo": "figura"
+        "tipo": "texto",
+        "texto": "Texto I\nChão de esmeralda\nMe sinto pisando\nUm chão de esmeraldas\nQuando levo meu coração\nÀ Mangueira\nSob uma chuva de rosas\nMeu sangue jorra das veias\nE tinge um tapete\nPra ela sambar\nÉ a realeza dos bambas\nQue quer se mostrar\nSoberba, garbosa\nMinha escola é um catavento a girar\nÉ verde, é rosa\nOh, abre alas pra Mangueira passar\nBUARQUE, C.; CARVALHO, H. B. Chico Buarque de Mangueira. Marola Edições Musicais\nLtda. BMG. 1997. Disponível em: www.chicobuarque.com.br. Acesso em: 30 abr. 2010.\nTexto II\nQuando a escola de samba entra na Marquês de Sapucaí,\na plateia delira, o coração dos componentes bate mais\nforte e o que vale é a emoção. Mas, para que esse\nverdadeiro espetáculo entre em cena, por trás da cortina\nde fumaça dos fogos de artifício, existe um verdadeiro\nbatalhão de alegria: são costureiras, aderecistas,\ndiretores de ala e de harmonia, pesquisador de enredo e\numa infinidade de profissionais que garantem que tudo\nesteja perfeito na hora do desfile.\nAMORIM, M.; MACEDO, G. O espetáculo dos bastidores. Revista de Carnaval 2010:\nMangueira. Rio de Janeiro: Estação Primeira de Mangueira, 2010.\nAmbos os textos exaltam o brilho, a beleza, a tradição e o\ncompromisso dos dirigentes e de todos os componentes\ncom a escola de samba Estação Primeira de Mangueira.\nUma das diferenças que se estabelece entre os textos\né que"
       }
     ],
     "alternativas_imagem": {},
@@ -1666,12 +1630,14 @@
         "tipo": "figura",
         "imagem": "img/blocos/reaplicacao_D2_CD7_Q121_f1.png",
         "motivo": "figura"
+      },
+      {
+        "tipo": "texto",
+        "texto": "pureza de seu idioma (caracterizado por uma diferença\nmarcante entre a fala masculina e a feminina), lá no\nAmazonas, no Alto Solimões. Outro Kokama, o professor\nLeonel, da região de Santo Antônio do Içá (AM), mostra\no problema atual: “Nosso povo se rendeu às pessoas\nbrancas pelas dificuldades de sobrevivência. O contato\ncom a língua portuguesa foi exterminando e dificultando\na prática da nossa língua. Há poucos falantes, e com\nvergonha de falar. A língua é muito preconceituada entre\nnós mesmos”.\nRevista Língua Portuguesa. São Paulo: Segmento, nº 26, 2007.\nO desaparecimento gradual ou abrupto de partes\nimportantes do patrimônio linguístico e cultural do país\npossui causas variadas. Segundo o professor Leonel,\nda região de Santo Antônio do Içá (AM), os idiomas\nindígenas sobreviventes estão ameaçados de extinção\ndevido ao"
       }
     ],
     "alternativas_imagem": {},
-    "revisar": [
-      "texto difere do PDF; faltam: ﬂ; sobram: fl"
-    ]
+    "revisar": []
   },
   {
     "id": "2010-reaplicacao-D2-CD7-Q122",
@@ -1713,9 +1679,7 @@
       }
     ],
     "alternativas_imagem": {},
-    "revisar": [
-      "texto difere do PDF; faltam: ﬁﬁ; sobram: ffii"
-    ]
+    "revisar": []
   },
   {
     "id": "2010-reaplicacao-D2-CD7-Q123",
@@ -1757,9 +1721,7 @@
       }
     ],
     "alternativas_imagem": {},
-    "revisar": [
-      "texto difere do PDF; faltam: ﬁﬁﬁﬁﬁﬁ; sobram: ffffffiiiiii"
-    ]
+    "revisar": []
   },
   {
     "id": "2010-reaplicacao-D2-CD7-Q124",
@@ -1801,9 +1763,7 @@
       }
     ],
     "alternativas_imagem": {},
-    "revisar": [
-      "texto difere do PDF; faltam: ﬂﬂ; sobram: ffll"
-    ]
+    "revisar": []
   },
   {
     "id": "2010-reaplicacao-D2-CD7-Q125",
@@ -1845,9 +1805,7 @@
       }
     ],
     "alternativas_imagem": {},
-    "revisar": [
-      "texto difere do PDF; faltam: ﬁﬁﬁ; sobram: fffiii"
-    ]
+    "revisar": []
   },
   {
     "id": "2010-reaplicacao-D2-CD7-Q126",
@@ -1884,9 +1842,8 @@
     },
     "blocos": [
       {
-        "tipo": "figura",
-        "imagem": "img/blocos/reaplicacao_D2_CD7_Q126_f1.png",
-        "motivo": "figura"
+        "tipo": "texto",
+        "texto": "Quando vou a São Paulo, ando na rua ou vou ao mercado,\napuro o ouvido; não espero só o sotaque geral dos\nnordestinos, onipresentes, mas para conferir a pronúncia\nde cada um; os paulistas pensam que todo nordestino\nfala igual; contudo as variações são mais numerosas\nque as notas de uma escala musical. Pernambuco,\nParaíba, Rio Grande do Norte, Ceará, Piauí têm no falar\nde seus nativos muito mais variantes do que se imagina.\nE a gente se goza uns dos outros, imita o vizinho, e todo\nmundo ri, porque parece impossível que um praiano de\nbeira-mar não chegue sequer perto de um sertanejo\nde Quixeramobim. O pessoal do Cariri, então, até se\norgulha do falar deles. Têm uns tês doces, quase um the;\njá nós, ásperos sertanejos, fazemos um duro au ou eu\nde todos os terminais em al ou el – carnavau, Raqueu...\nJá os paraibanos trocam o l pelo r. José Américo só me\nchamava, afetuosamente, de Raquer.\nQueiroz, R. O Estado de São Paulo. 09 maio 1998 (fragmento adaptado).\nRaquel de Queiroz comenta, em seu texto, um tipo de\nvariação linguística que se percebe no falar de pessoas\nde diferentes regiões. As características regionais\nexploradas no texto manifestam-se"
       }
     ],
     "alternativas_imagem": {},
@@ -1907,9 +1864,9 @@
     "enunciado": "Saúde\nAfinal, abrindo um jornal, lendo uma revista ou assistindo\nà TV, insistentes são os apelos feitos em prol da atividade\nfísica. A mídia não descansa; quer vender roupas\nesportivas, propagandas de academias, tênis, aparelhos\nde ginástica e musculação, vitaminas, dietas... uma\nrelação infindável de materiais, equipamentos e produtos\nalimentares que, por trás de toda essa “parafernália”,\nimpõe um discurso do convencimento e do desejo de\num corpo belo, saudável e, em sua grande maioria, de\nmelhor saúde.\nRODRIGUES,L. H.; GALVÃO, Z. Educação Física na escola: implicações para a prática\npedagógica. Rio de Janeiro: Guanabara Koogan, 2008.\nEm razão da influência da mídia no comportamento das\npessoas, no que diz respeito ao padrão de corpo exigido,\npodem ocorrer mudanças de hábitos corporais. A esse\nrespeito, infere-se do texto que é necessário",
     "alternativas": {
       "A": "reconhecer o que é indicado pela mídia como referência para alcançar o objetivo de ter um corpo belo e saudável.",
-      "B": "valorizar o discurso da mídia, entendendo-o como",
-      "C": "incentivo à prática da atividade física, para o culto do corpo perfeito. diferenciar as práticas corporais veiculadas pela mídia daquelas praticadas no dia a dia, considerando a saúde e a integridade corporal.",
-      "D": "",
+      "B": "valorizar o discurso da mídia, entendendo-o como incentivo à prática da atividade física, para o culto do corpo perfeito.",
+      "C": "diferenciar as práticas corporais veiculadas pela mídia daquelas praticadas no dia a dia, considerando a saúde e a integridade corporal.",
+      "D": "atender aos apelos midiáticos em prol da prática exacerbada de exercícios físicos, como garantia de beleza.",
       "E": "identificar os materiais, equipamentos e produtos alimentares como o caminho para atingir o padrão de corpo idealizado pela mídia."
     },
     "gabarito": "C",
@@ -1936,12 +1893,8 @@
         "texto": "um corpo belo, saudável e, em sua grande maioria, de\nmelhor saúde.\nRODRIGUES,L. H.; GALVÃO, Z. Educação Física na escola: implicações para a prática\npedagógica. Rio de Janeiro: Guanabara Koogan, 2008.\nEm razão da influência da mídia no comportamento das\npessoas, no que diz respeito ao padrão de corpo exigido,\npodem ocorrer mudanças de hábitos corporais. A esse\nrespeito, infere-se do texto que é necessário"
       }
     ],
-    "alternativas_imagem": {
-      "D": "img/blocos/reaplicacao_D2_CD7_Q127_f2.png"
-    },
-    "revisar": [
-      "texto difere do PDF; faltam: ﬁﬂ; sobram: ffil"
-    ]
+    "alternativas_imagem": {},
+    "revisar": []
   },
   {
     "id": "2010-reaplicacao-D2-CD7-Q128",
@@ -1983,9 +1936,7 @@
       }
     ],
     "alternativas_imagem": {},
-    "revisar": [
-      "texto difere do PDF; faltam: ﬁﬁﬁﬁ; sobram: ffffiiii"
-    ]
+    "revisar": []
   },
   {
     "id": "2010-reaplicacao-D2-CD7-Q129",
@@ -2027,9 +1978,7 @@
       }
     ],
     "alternativas_imagem": {},
-    "revisar": [
-      "texto difere do PDF; faltam: ﬁﬁﬁﬂ; sobram: ffffiiil"
-    ]
+    "revisar": []
   },
   {
     "id": "2010-reaplicacao-D2-CD7-Q130",
@@ -2077,9 +2026,7 @@
       }
     ],
     "alternativas_imagem": {},
-    "revisar": [
-      "texto difere do PDF; faltam: ﬁ; sobram: fi"
-    ]
+    "revisar": []
   },
   {
     "id": "2010-reaplicacao-D2-CD7-Q131",
@@ -2177,6 +2124,10 @@
         "tipo": "figura",
         "imagem": "img/blocos/reaplicacao_D2_CD7_Q132_f1.png",
         "motivo": "figura"
+      },
+      {
+        "tipo": "texto",
+        "texto": "AMARAL, Tarsila do. O mamoeiro. 1925, óleo sobre tela, 65x70, IEB//USP.\nO modernismo brasileiro teve forte influência das\nvanguardas europeias. A partir da Semana de Arte\nModerna, esses conceitos passaram a fazer parte da\narte brasileira definitivamente. Tomando como referência\no quadro O mamoeiro, identifica-se que, nas artes\nplásticas, a"
       }
     ],
     "alternativas_imagem": {},
@@ -2198,7 +2149,7 @@
     "alternativas": {
       "A": "a falta de uma legislação que discipline o uso da Internet e a forma de punição dos infratores.",
       "B": "a liberdade que cada político tem de poder atingir um número expressivo de eleitores via Internet.",
-      "C": "",
+      "C": "o constante crescimento do número de pessoas que possuem acesso à Internet no Brasil.",
       "D": "o ponto de vista de parlamentares e da sociedade civil que defendem um controle na Internet.",
       "E": "os possíveis prejuízos que a Internet traz, apesar dos benefícios proporcionados pelas redes sociais."
     },
@@ -2226,12 +2177,8 @@
         "texto": "O marco regulatório da Internet no Brasil é discutido pela\nsociedade civil e parlamentares no Congresso Nacional,\nnuma queda de braço pela garantia de um controle do\nque alguns consideram “uma terra sem lei”.\nPor abrir um canal, apresentar instrumentos e diversificar\nas ferramentas de interação na troca de informações, a\nInternet levanta preocupações em relação aos crimes\ncibernéticos, como roubos de senha e pedofilia.\nF. JÚNIOR, H. Internet cresce no país e preocupa. Jornal Hoje em Dia. Brasília, 25 abr.\n2010 (adaptado).\nAo tratar do controle à Internet, o autor usou a expressão\n“uma terra sem lei” para indicar opinião sobre"
       }
     ],
-    "alternativas_imagem": {
-      "C": "img/blocos/reaplicacao_D2_CD7_Q133_f2.png"
-    },
-    "revisar": [
-      "texto difere do PDF; faltam: ﬁﬁ; sobram: ffii"
-    ]
+    "alternativas_imagem": {},
+    "revisar": []
   },
   {
     "id": "2010-reaplicacao-D2-CD7-Q134",
@@ -2273,9 +2220,7 @@
       }
     ],
     "alternativas_imagem": {},
-    "revisar": [
-      "texto difere do PDF; faltam: ﬂﬂ; sobram: ffll"
-    ]
+    "revisar": []
   },
   {
     "id": "2010-reaplicacao-D2-CD7-Q135",
@@ -2295,7 +2240,7 @@
       "B": "palavras de origem estrangeira.",
       "C": "variantes linguísticas regionais.",
       "D": "termos técnicos e científicos.",
-      "E": "formas da norma padrão da língua. scunho"
+      "E": "formas da norma padrão da língua."
     },
     "gabarito": "E",
     "anulada": false,
@@ -2317,9 +2262,7 @@
       }
     ],
     "alternativas_imagem": {},
-    "revisar": [
-      "texto difere do PDF; faltam: Raﬁﬁﬁﬁﬁﬁﬁﬁ; sobram: ffffffffiiiiiiii"
-    ]
+    "revisar": []
   },
   {
     "id": "2010-reaplicacao-D2-CD7-Q136",
@@ -2368,9 +2311,7 @@
       "D": "img/blocos/reaplicacao_D2_CD7_Q136_f4.png",
       "E": "img/blocos/reaplicacao_D2_CD7_Q136_f5.png"
     },
-    "revisar": [
-      "texto difere do PDF; faltam: ﬁ; sobram: fi"
-    ]
+    "revisar": []
   },
   {
     "id": "2010-reaplicacao-D2-CD7-Q137",
@@ -2428,9 +2369,7 @@
       "D": "img/blocos/reaplicacao_D2_CD7_Q137_f5.png",
       "E": "img/blocos/reaplicacao_D2_CD7_Q137_f6.png"
     },
-    "revisar": [
-      "texto difere do PDF; faltam: ﬁﬁﬁ; sobram: fffiii"
-    ]
+    "revisar": []
   },
   {
     "id": "2010-reaplicacao-D2-CD7-Q138",
@@ -2519,9 +2458,7 @@
       }
     ],
     "alternativas_imagem": {},
-    "revisar": [
-      "texto difere do PDF; faltam: ﬁ; sobram: fi"
-    ]
+    "revisar": []
   },
   {
     "id": "2010-reaplicacao-D2-CD7-Q140",
@@ -2574,7 +2511,7 @@
     ],
     "alternativas_imagem": {},
     "revisar": [
-      "texto difere do PDF; faltam: Gﬁﬁ; sobram: ffiiĜ"
+      "texto difere do PDF; faltam: G; sobram: Ĝ"
     ]
   },
   {
@@ -2617,9 +2554,7 @@
       }
     ],
     "alternativas_imagem": {},
-    "revisar": [
-      "texto difere do PDF; faltam: ﬁﬁﬁ; sobram: fffiii"
-    ]
+    "revisar": []
   },
   {
     "id": "2010-reaplicacao-D2-CD7-Q142",
@@ -2671,9 +2606,7 @@
       }
     ],
     "alternativas_imagem": {},
-    "revisar": [
-      "texto difere do PDF; faltam: ﬁ; sobram: fi"
-    ]
+    "revisar": []
   },
   {
     "id": "2010-reaplicacao-D2-CD7-Q143",
@@ -2715,9 +2648,7 @@
       }
     ],
     "alternativas_imagem": {},
-    "revisar": [
-      "texto difere do PDF; faltam: ﬁﬁﬁ; sobram: fffiii"
-    ]
+    "revisar": []
   },
   {
     "id": "2010-reaplicacao-D2-CD7-Q144",
@@ -2769,9 +2700,7 @@
       }
     ],
     "alternativas_imagem": {},
-    "revisar": [
-      "texto difere do PDF; faltam: ﬁﬁ; sobram: ffii"
-    ]
+    "revisar": []
   },
   {
     "id": "2010-reaplicacao-D2-CD7-Q145",
@@ -2871,9 +2800,7 @@
       "D": "img/blocos/reaplicacao_D2_CD7_Q146_f6.png",
       "E": "img/blocos/reaplicacao_D2_CD7_Q146_f7.png"
     },
-    "revisar": [
-      "texto difere do PDF; faltam: Rachnosuﬁ; sobram: fi"
-    ]
+    "revisar": []
   },
   {
     "id": "2010-reaplicacao-D2-CD7-Q147",
@@ -2962,9 +2889,7 @@
       }
     ],
     "alternativas_imagem": {},
-    "revisar": [
-      "texto difere do PDF; faltam: ﬁﬁ; sobram: ffii"
-    ]
+    "revisar": []
   },
   {
     "id": "2010-reaplicacao-D2-CD7-Q149",
@@ -3048,9 +2973,7 @@
       }
     ],
     "alternativas_imagem": {},
-    "revisar": [
-      "texto difere do PDF; faltam: ﬂ; sobram: fl"
-    ]
+    "revisar": []
   },
   {
     "id": "2010-reaplicacao-D2-CD7-Q151",
@@ -3092,9 +3015,7 @@
       }
     ],
     "alternativas_imagem": {},
-    "revisar": [
-      "texto difere do PDF; faltam: ﬁ; sobram: fi"
-    ]
+    "revisar": []
   },
   {
     "id": "2010-reaplicacao-D2-CD7-Q152",
@@ -3143,9 +3064,7 @@
       "D": "img/blocos/reaplicacao_D2_CD7_Q152_f4.png",
       "E": "img/blocos/reaplicacao_D2_CD7_Q152_f5.png"
     },
-    "revisar": [
-      "texto difere do PDF; faltam: ﬁ; sobram: fi"
-    ]
+    "revisar": []
   },
   {
     "id": "2010-reaplicacao-D2-CD7-Q153",
@@ -3257,9 +3176,7 @@
       "D": "img/blocos/reaplicacao_D2_CD7_Q154_f5.png",
       "E": "img/blocos/reaplicacao_D2_CD7_Q154_f6.png"
     },
-    "revisar": [
-      "texto difere do PDF; faltam: Rachnosuﬁ; sobram: fi"
-    ]
+    "revisar": []
   },
   {
     "id": "2010-reaplicacao-D2-CD7-Q155",
@@ -3278,8 +3195,8 @@
       "A": "7,03%.",
       "B": "3,00%.",
       "C": "2,65%.",
-      "D": "",
-      "E": "1,15%. 0,66%."
+      "D": "1,15%.",
+      "E": "0,66%."
     },
     "gabarito": "D",
     "anulada": false,
@@ -3359,9 +3276,7 @@
       }
     ],
     "alternativas_imagem": {},
-    "revisar": [
-      "texto difere do PDF; faltam: ﬁﬁﬂ; sobram: fffiil"
-    ]
+    "revisar": []
   },
   {
     "id": "2010-reaplicacao-D2-CD7-Q157",
@@ -3465,9 +3380,7 @@
       }
     ],
     "alternativas_imagem": {},
-    "revisar": [
-      "texto difere do PDF; faltam: ﬁﬁ; sobram: ffii"
-    ]
+    "revisar": []
   },
   {
     "id": "2010-reaplicacao-D2-CD7-Q159",
@@ -3526,8 +3439,7 @@
     ],
     "alternativas_imagem": {},
     "revisar": [
-      "fórmula recortada como imagem",
-      "texto difere do PDF; faltam: ﬁ; sobram: fi"
+      "fórmula recortada como imagem"
     ]
   },
   {
@@ -3581,8 +3493,7 @@
     ],
     "alternativas_imagem": {},
     "revisar": [
-      "fórmula recortada como imagem",
-      "texto difere do PDF; faltam: ﬂ; sobram: fl"
+      "fórmula recortada como imagem"
     ]
   },
   {
@@ -3626,9 +3537,7 @@
       }
     ],
     "alternativas_imagem": {},
-    "revisar": [
-      "texto difere do PDF; faltam: ﬁ; sobram: fi"
-    ]
+    "revisar": []
   },
   {
     "id": "2010-reaplicacao-D2-CD7-Q162",
@@ -3648,7 +3557,7 @@
       "B": "f(x) = 24",
       "C": "f(x) = 27",
       "D": "f(x) = 3x + 24",
-      "E": "f(x) = 24x + 3 scunho"
+      "E": "f(x) = 24x + 3"
     },
     "gabarito": "D",
     "anulada": false,
@@ -3670,9 +3579,7 @@
       }
     ],
     "alternativas_imagem": {},
-    "revisar": [
-      "texto difere do PDF; faltam: Ra"
-    ]
+    "revisar": []
   },
   {
     "id": "2010-reaplicacao-D2-CD7-Q163",
@@ -3726,9 +3633,7 @@
       "D": "img/blocos/reaplicacao_D2_CD7_Q163_f6.png",
       "E": "img/blocos/reaplicacao_D2_CD7_Q163_f7.png"
     },
-    "revisar": [
-      "texto difere do PDF; faltam: ﬁ; sobram: fi"
-    ]
+    "revisar": []
   },
   {
     "id": "2010-reaplicacao-D2-CD7-Q164",
@@ -3795,9 +3700,7 @@
       "D": "img/blocos/reaplicacao_D2_CD7_Q164_f7.png",
       "E": "img/blocos/reaplicacao_D2_CD7_Q164_f8.png"
     },
-    "revisar": [
-      "texto difere do PDF; faltam: ﬁﬁ; sobram: ffii"
-    ]
+    "revisar": []
   },
   {
     "id": "2010-reaplicacao-D2-CD7-Q165",
@@ -3871,8 +3774,8 @@
     "lingua_estrangeira": null,
     "enunciado": "Com o intuito de tentar prever a data e o valor do\nreajuste do próximo salário mínimo, José primeiramente\nobservou o quadro dos reajustes do salário mínimo de\nabril de 2000 até fevereiro de 2009, mostrada a seguir.\nEle procedeu da seguinte maneira: computou o menor\ne o maior intervalo entre dois reajustes e computou a\nmédia dos valores encontrados, e usou este resultado\npara predizer a data do próximo aumento. Em seguida,\ndeterminou o menor e o maior reajuste percentual\nocorrido, tomou a média e usou este resultado para\ndeterminar o valor aproximado do próximo salário.\nMês Ano Valor\nAbril 2000 R$ 151,00\nAbril 2001 R$ 180,00\nAbril 2002 R$ 200,00\nAbril 2003 R$ 240,00\nMaio 2004 R$ 260,00\nMaio 2005 R$ 300,00\nAbril 2006 R$ 350,00\nAbril 2007 R$ 380,00\nMarço 2008 R$ 415,00\nFevereiro 2009 R$ 465,00\nTabela de Salário mínimo nominal vigente. Disponível em: www.ipeadata.gov.br.\nAcesso em: 03 maio 2009.\nDe acordo com os cálculos de José, a data do novo\nreajuste do salário mínimo e o novo valor aproximado do\nmesmo seriam, respectivamente,",
     "alternativas": {
-      "A": "",
-      "B": "fevereiro de 2010 e R$ 530,89. fevereiro de 2010 e R$ 500,00.",
+      "A": "fevereiro de 2010 e R$ 530,89.",
+      "B": "fevereiro de 2010 e R$ 500,00.",
       "C": "fevereiro de 2010 e R$ 527,27.",
       "D": "janeiro de 2010 e R$ 530,89.",
       "E": "janeiro de 2010 e R$ 500,00."
@@ -3958,9 +3861,7 @@
       }
     ],
     "alternativas_imagem": {},
-    "revisar": [
-      "texto difere do PDF; faltam: ﬁ; sobram: fi"
-    ]
+    "revisar": []
   },
   {
     "id": "2010-reaplicacao-D2-CD7-Q168",
@@ -3976,7 +3877,7 @@
     "lingua_estrangeira": null,
     "enunciado": "Um arquiteto está fazendo um projeto de iluminação de\nambiente e necessita saber a altura que deverá instalar\na luminária ilustrada na figura.\n(cid:4)\nSabendo-se que a luminária deverá iluminar uma área\ncircular de 28,26 m§, considerando ¤ (cid:2) 3,14, a altura h\nserá igual a",
     "alternativas": {
-      "A": "3 m. scunho",
+      "A": "3 m.",
       "B": "4 m.",
       "C": "5 m.",
       "D": "9 m.",
@@ -4025,8 +3926,7 @@
     ],
     "alternativas_imagem": {},
     "revisar": [
-      "fórmula recortada como imagem",
-      "texto difere do PDF; faltam: Raﬁ; sobram: fi"
+      "fórmula recortada como imagem"
     ]
   },
   {
@@ -4216,9 +4116,7 @@
       "D": "img/blocos/reaplicacao_D2_CD7_Q172_f4.png",
       "E": "img/blocos/reaplicacao_D2_CD7_Q172_f5.png"
     },
-    "revisar": [
-      "texto difere do PDF; faltam: Rﬁ; sobram: fi"
-    ]
+    "revisar": []
   },
   {
     "id": "2010-reaplicacao-D2-CD7-Q173",
@@ -4308,9 +4206,7 @@
       }
     ],
     "alternativas_imagem": {},
-    "revisar": [
-      "texto difere do PDF; faltam: ﬁﬁ; sobram: ffii"
-    ]
+    "revisar": []
   },
   {
     "id": "2010-reaplicacao-D2-CD7-Q175",
@@ -4383,7 +4279,7 @@
       "B": "17 m³ de água.",
       "C": "18 m³ de água.",
       "D": "19 m³ de água.",
-      "E": "20 m³ de água. scunho"
+      "E": "20 m³ de água."
     },
     "gabarito": "B",
     "anulada": false,
@@ -4416,9 +4312,7 @@
       }
     ],
     "alternativas_imagem": {},
-    "revisar": [
-      "texto difere do PDF; faltam: Raﬁﬁ; sobram: ffii"
-    ]
+    "revisar": []
   },
   {
     "id": "2010-reaplicacao-D2-CD7-Q177",
@@ -4531,8 +4425,8 @@
     "lingua_estrangeira": null,
     "enunciado": "Lucas precisa estacionar o carro pelo período\nde 40 minutos, e sua irmã Clara também precisa\nestacionar o carro pelo período de 6 horas.\nO estacionamento Verde cobra R$ 5,00 por hora de\npermanência. O estacionamento Amarelo cobra R$ 6,00\npor 4 horas de permanência e mais R$ 2,50 por hora ou\nfração de hora ultrapassada. O estacionamento Preto\ncobra R$ 7,00 por 3 horas de permanência e mais R$ 1,00\npor hora ou fração de hora ultrapassada.\nOs estacionamentos mais econômicos para Lucas e\nClara, respectivamente, são",
     "alternativas": {
-      "A": "",
-      "B": "Verde e Preto. Verde e Amarelo.",
+      "A": "Verde e Preto.",
+      "B": "Verde e Amarelo.",
       "C": "Amarelo e Amarelo.",
       "D": "Preto e Preto.",
       "E": "Verde e Verde."
@@ -4573,7 +4467,7 @@
     "lingua_estrangeira": null,
     "enunciado": "Em março de 2010, o Conselho Nacional de\nDesenvolvimento Científico e Tecnológico (CNPq)\nreajustou os valores de bolsas de estudo concedidas a\nalunos de iniciação científica, que passaram a receber\nR$ 360,00 mensais, um aumento de 20% com relação\nao que era pago até então. O órgão concedia 29 mil\nbolsas de iniciação científica até 2009, e esse número\naumentou em 48% em 2010.\nO Globo. 11 mar. 2010.\nCaso o CNPq decidisse não aumentar o valor dos\npagamentos dos bolsistas, utilizando o montante\ndestinado a tal aumento para incrementar ainda mais\no número de bolsas de iniciação científica no país,\nquantas bolsas a mais que em 2009, aproximadamente,\npoderiam ser oferecidas em 2010?",
     "alternativas": {
-      "A": "5,8 mil. scunho",
+      "A": "5,8 mil.",
       "B": "13,9 mil.",
       "C": "22,5 mil.",
       "D": "51,5 mil.",
@@ -4601,8 +4495,6 @@
       }
     ],
     "alternativas_imagem": {},
-    "revisar": [
-      "texto difere do PDF; faltam: Raﬁﬁﬁﬁ; sobram: ffffiiii"
-    ]
+    "revisar": []
   }
 ]

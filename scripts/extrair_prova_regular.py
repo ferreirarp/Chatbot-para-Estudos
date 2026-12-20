@@ -106,17 +106,17 @@ PERFIS = {
     # mesmo leiaute deslocado ~2,5 pt (linha em x = 306,9).
     "2010a": {"largura": 608.9, "TOPO": 75.0, "BASE": 779.0, "X_ESQ": 41.0, "X_DIR": 568.0,
               "DIVISORIA": (299.4, 309.4), "COM_LINHA_DIVISORIA": True, "ate_ano": 2010,
-              "BOLINHAS": True},
+              "BOLINHAS": True, "FUNDO_2010": True},
     "2010b": {"largura": 613.9, "TOPO": 78.0, "BASE": 782.0, "X_ESQ": 43.5, "X_DIR": 570.5,
               "DIVISORIA": (301.9, 311.9), "COM_LINHA_DIVISORIA": True, "ate_ano": 2010,
-              "BOLINHAS": True},
+              "BOLINHAS": True, "FUNDO_2010": True},
     # 2ª aplicação 2010: A4 (595 x 842); código "*azul75sab2*" em 50 e "2010"
     # em 72-82, texto 87-783, rodapé em 791; linha em x = 297,4-297,9.
     # Toda página tem uma moldura (curva 29-567 x 83-789) e algumas páginas de 2 colunas
     # não têm a linha divisória (D2 p. 12): essas são lidas pelo corredor vazio.
     "2010r": {"largura": 595.0, "TOPO": 84.0, "BASE": 787.0, "X_ESQ": 35.0, "X_DIR": 563.0,
               "DIVISORIA": (292.7, 302.7), "COM_LINHA_DIVISORIA": True, "ate_ano": 2010,
-              "CORREDOR_SEM_LINHA": True},
+              "CORREDOR_SEM_LINHA": True, "FUNDO_2010": True},
     "2024": {"largura": 636.6, "TOPO": 95.0, "BASE": 780.0, "X_ESQ": 50.0, "X_DIR": 578.0,
              "DIVISORIA": (311.5, 324.5), "COM_LINHA_DIVISORIA": False},
 }
@@ -125,11 +125,12 @@ PERFIS = {
 CORREDOR_ADAPTATIVO = False  # 2025+: o corredor entre colunas muda de página para página
 CORREDOR_SEM_LINHA = False  # página sem linha divisória (num perfil com linha) é lida pelo corredor vazio
 BOLINHAS = False  # 2010 regular: letras das alternativas desenhadas e fundo de página (ver Documento)
+FUNDO_2010 = False  # 2010: faixas decorativas na borda da página e limpeza do texto (só perfis de 2010)
 
 
 def configurar_geometria(pdf, ano: int | None = None) -> str:
     """Escolhe o perfil pelo tamanho da página e ajusta as constantes."""
-    global TOPO, BASE, X_ESQ, X_DIR, DIVISORIA, COM_LINHA_DIVISORIA, CORREDOR_ADAPTATIVO, BOLINHAS, CORREDOR_SEM_LINHA
+    global TOPO, BASE, X_ESQ, X_DIR, DIVISORIA, COM_LINHA_DIVISORIA, CORREDOR_ADAPTATIVO, BOLINHAS, CORREDOR_SEM_LINHA, FUNDO_2010
     CORREDOR_ADAPTATIVO = bool(ano and ano >= 2025)
     # largura mais comum entre as páginas: capa, redação ou uma página avulsa de
     # outro tamanho (2009 D2: só a 2ª página tem 566 pt) não enganam a escolha
@@ -144,6 +145,7 @@ def configurar_geometria(pdf, ano: int | None = None) -> str:
     TOPO, BASE, X_ESQ, X_DIR = perfil["TOPO"], perfil["BASE"], perfil["X_ESQ"], perfil["X_DIR"]
     DIVISORIA, COM_LINHA_DIVISORIA = perfil["DIVISORIA"], perfil["COM_LINHA_DIVISORIA"]
     BOLINHAS = perfil.get("BOLINHAS", False)
+    FUNDO_2010 = perfil.get("FUNDO_2010", False)
     CORREDOR_SEM_LINHA = perfil.get("CORREDOR_SEM_LINHA", False)
     if COM_LINHA_DIVISORIA and not any(
             DIVISORIA[0] < l["x0"] < DIVISORIA[1] and abs(l["x1"] - l["x0"]) < 1 and l["bottom"] - l["top"] > 300
@@ -165,6 +167,66 @@ class Documento:
         if BOLINHAS:
             for pg in self.pages:
                 trocar_bolinhas(pg)
+        if FUNDO_2010:
+            for pg in self.pages:
+                tirar_faixas_da_borda(pg)
+
+
+def tirar_faixas_da_borda(pg) -> None:
+    """2010: faixa decorativa alta na borda da página (curva ou retângulo que
+    passa da margem do texto, mais estreito que meia página; ex.: regular D2,
+    x 493-605). Não é figura, mas entrava na coluna: virava "figura" falsa e
+    tapava o espaço entre as alternativas (a 2ª linha de uma ia para a outra).
+    A moldura da 2ª aplicação (quase a página toda) fica."""
+    for tipo in ("curve", "rect"):
+        objs = pg.objects.get(tipo, [])
+        fora = [o for o in objs if o["bottom"] - o["top"] >= 0.6 * (BASE - TOPO)
+                and o["x1"] - o["x0"] < 0.5 * pg.width and (o["x0"] < X_ESQ - 1 or o["x1"] > X_DIR + 1)]
+        if fora:
+            pg.objects[tipo] = [o for o in objs if not any(o is f for f in fora)]
+    # imagem que passa da borda da página (regular D2 Q144: figura em 567-1097
+    # numa página de 826): conta só a parte visível. Sem isso, a parte dentro
+    # da questão ficava abaixo de 30% da caixa e a figura não era vista.
+    for im in pg.objects.get("image", []):
+        x0, top, x1, bottom = max(im["x0"], 0), max(im["top"], 0), min(im["x1"], pg.width), min(im["bottom"], pg.height)
+        if (x0, top, x1, bottom) != (im["x0"], im["top"], im["x1"], im["bottom"]) and x1 > x0 and bottom > top:
+            im.update(x0=x0, top=top, x1=x1, bottom=bottom, width=x1 - x0, height=bottom - top)
+    tirar_rotulos_2010(pg)
+
+
+ROTULO_ESCONDIDO_2010 = re.compile(r"Rascunho|(MT|CN|CH|LC)-PROVAI+")
+
+
+def tirar_rotulos_2010(pg) -> None:
+    """2010: tira da página caracteres que não são texto da questão:
+    - fonte Courier (só no regular D2): marcas de arquivo das figuras, escondidas,
+      com linhas de 80 "_" e números ("006", "45"), que se misturavam ao texto
+      ("pe_lo__h_á_b_it_o") e viravam números soltos;
+    - linha de 40 ou mais "_" seguidos na mesma fonte (regular D2 p. 27);
+    - rótulo "MT - PROVA I" escondido nas figuras;
+    - rótulo "Rascunho" do espaço de rascunho (entrava na alternativa E).
+    Os grupos são feitos por fonte e altura, para não pegar letras de outra linha."""
+    chars = pg.objects.get("char", [])
+    tirar = {id(c) for c in chars if c["fontname"].split("+")[-1] == "Courier"}
+    grupos: dict[tuple, list] = {}
+    for c in chars:
+        if id(c) not in tirar:
+            grupos.setdefault((c["fontname"], round(c["top"])), []).append(c)
+    for cs in grupos.values():
+        cs = sorted((c for c in cs if c["text"].strip()), key=lambda c: c["x0"])
+        texto = "".join(c["text"] for c in cs)
+        for m in re.finditer(r"_{40,}", texto):
+            tirar |= {id(c) for c in cs[m.start():m.end()]}
+        for m in ROTULO_ESCONDIDO_2010.finditer(texto):
+            # "Rascunho" só quando é a palavra solta (o rótulo; pode dividir a
+            # altura com o "Questão N" da outra coluna), não dentro de uma frase
+            a, b = m.start(), m.end()
+            if m.group() == "Rascunho" and (a and cs[a]["x0"] - cs[a - 1]["x1"] < 20
+                                            or b < len(cs) and cs[b]["x0"] - cs[b - 1]["x1"] < 20):
+                continue
+            tirar |= {id(c) for c in cs[m.start():m.end()]}
+    if tirar:
+        pg.objects["char"] = [c for c in chars if id(c) not in tirar]
 
 
 # 2010 regular: a letra da alternativa é um disco preto (~7 pt) com a letra

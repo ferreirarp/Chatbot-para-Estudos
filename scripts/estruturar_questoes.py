@@ -1151,6 +1151,18 @@ def estruturar(pdf, q: dict, pasta_img: Path, prefixo: str) -> dict:
             else:
                 alternativas[letra] = " ".join(d.strip() for _, t, d in itens).strip()
             ultima = letra
+    if ex.FUNDO_2010 and not alt_img:
+        # 2010: linhas tão juntas que a caixa de uma linha encosta na da
+        # seguinte; a divisão pela faixa vazia entre as letras errava e a 2ª
+        # linha de uma alternativa ia para o começo da seguinte (ou a deixava
+        # vazia). Sem alternativa em desenho, vale a leitura linha a linha do
+        # extrator (a linha que começa com a letra abre a alternativa).
+        bruto = ex.texto_da_questao(pdf, q)[1]
+        # índices e expoentes contam como algarismos comuns ("10⁹" = "109")
+        palavras = lambda t: re.findall(r"[^\W_]+", t.translate(NORMALIZA).lower())[:2]
+        if sorted(bruto) == list("ABCDE") and all(bruto.values()) and \
+                any(palavras(bruto[L]) != palavras(alternativas.get(L, "")) for L in "ABCDE"):
+            alternativas = dict(bruto)
     for L, t in alternativas.items():  # título de seção colado na última alternativa
         alternativas[L] = re.sub(r"\s*Questões de \d+ a \d+\s*(\(opção [a-zçê]+\))?\s*$", "", t)
     if alt_img or sorted(alternativas) != list("ABCDE") or any(not alternativas.get(L) and L not in alt_img for L in "ABCDE"):

@@ -15,8 +15,9 @@ como `regular_D1_CD1` com `area: null`. Nada publicado.
 "Extrator 1998-2008: texto de apoio antes do número..."): linha sem número abre a questão seguinte e, em todos
 os anos, o texto depois da alternativa E que volta à margem passa para a questão seguinte.
 
-**Próximo passo exato:** ordem da Roberta (20/12): (1) tipo `segunda` — FEITO; (2) defeitos de 2010 (pendência 4),
-sem mudar o resultado de 2011 em diante; (3) textos compartilhados de 1998-2008 (pendência 1).
+**Próximo passo exato:** ordem da Roberta (20/12): (1) tipo `segunda` — FEITO; (2) defeitos de 2010 (pendência 4) —
+FEITO em 20/12 (entrada "20/12/2026 (back): 2010 reextraído" abaixo); (3) textos compartilhados de 1998-2008
+(pendência 1) — PRÓXIMO, esperando o sim da Roberta.
 Plano da etapa 2 (2010), ainda não começado: consertar no `extrair_prova_regular.py` os 4 defeitos do pedido da
 correção — (a) 2ª linha da alternativa indo para a seguinte, (b) "Rascunho" na alternativa E, (c) "_" de linha
 sublinhada no texto, (d) rodapé e números soltos — só nos perfis de 2010 ("2010a", "2010b", "2010r", com
@@ -33,7 +34,7 @@ Também aberto (correção, 20/12): 2009 regular D1 págs. 16 e 25 lidas como 1 
 3. **FEITO em 20/12** (aviso em `download.md`; pedido à front em `problemas-front-back.md`). Pedido da download (19/12): tipo de aplicação `segunda` ("2ª aplicação") para a 2016
    2ª aplicação (dez./2016), como a `terceira` de 2014; detalhes na entrada "pedido da download: aplicação
    nova para 2016 2ª aplicação" abaixo. O código ainda não tem `segunda`.
-4. **Pedido da correção (19/12), NÃO feito:** defeitos recorrentes do extrator em 2010 (correção de 2010
+4. **FEITO em 20/12 (pronto para correção).** Pedido da correção (19/12): defeitos recorrentes do extrator em 2010 (correção de 2010
    parada esperando a back); entrada "Pedido da sessão correção (19/12/2026): 2010" abaixo.
 5. Antigas do resumo anterior: divisória recusada (2011 D2 p. 4, 2013 PPL D2 p. 22, 2015 PPL D1 p. 28);
    páginas sem linha divisória em 2011-2015; texto como figura sob "Questão N" (2010 2ª aplic. D1 Q58, D2 Q111).
@@ -41,6 +42,31 @@ Também aberto (correção, 20/12): 2009 regular D1 págs. 16 e 25 lidas como 1 
 **Avisos:** `aplicar.py` não conhece `texto_base` nem `*_textos_base.json`. O banco salvo não foi regerado
 (fica para o fechamento da revisão). PDFs em `.cache/enem` (fora do git): 1998-2008 em `<ano>/<ano>_amarela.pdf`.
 `auditar_habilidade.py` (revisão) ainda lê o caminho antigo da matriz (pedido em `revisao.md`).
+
+## 20/12/2026 (back): 2010 reextraído — defeitos do pedido da correção consertados no script
+- Causas achadas (todas só nos perfis de 2010; flag nova `FUNDO_2010` nos perfis "2010a", "2010b", "2010r"):
+  1. Faixa decorativa alta na borda da página (regular D2, x 493-605 e 9-105) contava como desenho: virava figura
+     falsa e tapava o espaço entre as alternativas. `tirar_faixas_da_borda()` tira curva/retângulo alto, mais estreito
+     que meia página, que passa da margem do texto (a moldura da 2ª aplicação fica).
+  2. Texto escondido das figuras no regular D2: fonte Courier (linhas de 80 "_" e marcas "006", "45") e rótulos
+     "MT - PROVA I" em Helvetica; também o rótulo "Rascunho". `tirar_rotulos_2010()` tira esses caracteres.
+  3. Linhas muito juntas (caixa de uma linha encosta na da seguinte): o estruturador dividia as alternativas no
+     lugar errado. Em 2010, sem alternativa em desenho, quando as 2 primeiras palavras de alguma alternativa diferem,
+     vale a leitura linha a linha do extrator (`estruturar_questoes.py`; índices como "10⁹" contam como "109").
+  4. Imagem que passa da borda da página (D2 Q144) passa a contar só a parte visível (senão a figura sumia).
+- Resultado (4 cadernos): "Rascunho" 19 → 0; "_" 16 → 0; rodapé 3 → 0; alternativas desalinhadas 56 → 0 (as 5
+  que o medidor ainda acusa estão certas: índices e texto que não é da alternativa); alternativa vazia 15 → 4
+  (regular D1 Q084; D2 Q138 Q142; 2ª apl. D1 Q073); questões com "revisar" 65 → 26. Figuras: regular D2 perdeu a
+  figura falsa em 6 questões só de texto (Q093-ingles Q106 Q123 Q125 Q134 Q137) e ganhou a figura real que faltava
+  em 4 (Q147 Q160 Q162 Q164); conferido à vista. 35 imagens antigas apagadas.
+- Sem mudança fora de 2010: código antigo × novo em 2009 (D1, D2), 2011 (4 provas) e 2017 (D1, D2): JSON e 931
+  imagens idênticos. Extrator de 1998-2008 não liga a flag (não testado à parte).
+- 2010 não tinha edição em `edicoes.json`; o JSON do repositório era igual à extração antiga (reaplicação: só avisos
+  de ligadura de versão anterior). Verificador: 823 → 671 pendências.
+- Fica para a correção, à mão: as 4 alternativas vazias acima, regular D2 Q150 D ("enco 8 m enda", caractere solto no
+  PDF), 2ª apl. D2 "Q9" e Q121 "(cid:". Rodapé citado em 2ª apl. D2 Q147 Q153 Q175 não aparece mais no texto atual.
+- Ferramentas de medição usadas (rascunho da sessão, não versionadas): contagem dos sinais e comparação das
+  alternativas com a leitura linha a linha.
 
 ## 19/12/2026 (back): provas de 1998-2008 — ETAPA 4b (extrator à parte) EM ANDAMENTO
 - Decisão da Roberta (19/12): extrator à parte. `scripts/extrair_prova_antiga.py` reaproveita o
@@ -548,6 +574,8 @@ guardado (`data/enem/2010/*.json`), antes de qualquer correção; nada foi edita
 Comparação texto × PDF (`docs/status/listas/comparar_pdf.py`) da regular: 17 avisos, salvos na cópia de trabalho; não pega
 os itens 1-4 porque as palavras existem no PDF. Quando a back reextrair, marcar aqui "pronto para correção" e a correção
 retoma (figuras: 167 questões a conferir à vista).
+- **PRONTO PARA CORREÇÃO (back, 20/12/2026):** 2010 reextraído (4 cadernos) com os itens 1-4 consertados no script;
+  detalhes e o que sobra para conferir à mão na entrada "20/12/2026 (back): 2010 reextraído".
 
 ## Pedido da sessão correção (20/12/2026): 2009 regular D1 — 2 páginas lidas como 1 coluna
 - `dia1_caderno1_azul.pdf`, páginas 16 (Q42-Q45) e 25 (Q73-Q75): as duas colunas saem misturadas linha a linha.
