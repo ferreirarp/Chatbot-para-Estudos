@@ -79,7 +79,11 @@
     "lingua_estrangeira": null,
     "enunciado": "O excesso de peso pode prejudicar o desempenho de um atleta profissional em corridas de longa distância como a maratona\n(42,2 km), a meia-maratona (21,1 km) ou uma prova de 10 km. Para saber uma aproximação do intervalo de tempo a mais\nperdido para completar uma corrida devido ao excesso de peso, muitos atletas utilizam os dados apresentados na tabela e no\ngráfico:\nUsando essas informações, um atleta de ossatura grande, pesando 63 kg e com altura igual a 1,59m, que tenha corrido uma meia-\nmaratona, pode estimar que, em condições de peso ideal, teria melhorado seu tempo na prova em",
     "alternativas": {
-      "A": "0,32 minuto. (B) 0,67 minuto. (C) 1,60 minuto. (D) 2,68 minutos. (E) 3,35 minutos."
+      "A": "0,32 minuto.",
+      "B": "0,67 minuto.",
+      "C": "1,60 minuto.",
+      "D": "2,68 minutos.",
+      "E": "3,35 minutos."
     },
     "gabarito": "E",
     "anulada": false,
@@ -89,9 +93,7 @@
     ],
     "imagem": "img/regular_D1_CD1_Q003.png",
     "texto_fiel": false,
-    "alertas": [
-      "1 alternativas no texto (esperado 5); ver a imagem"
-    ],
+    "alertas": [],
     "fonte": {
       "prova": "https://download.inep.gov.br/educacao_basica/enem/provas/2002/2002_amarela.pdf",
       "gabarito": "docs/status/listas/gabaritos_1998_2008.json"
@@ -181,7 +183,11 @@
     "lingua_estrangeira": null,
     "enunciado": "A tabela mostra a evolução da frota de veículos leves, e o gráfico, a emissão média do poluente monóxido de carbono (em\ng/km) por veículo da frota, na região metropolitana de São Paulo, no período de 1992 a 2000.\nComparando-se a emissão média de monóxido de carbono dos veículos a gasolina e a álcool, pode-se afirmar que\nI. no transcorrer do período 1992-2000, a frota a álcool emitiu menos monóxido de carbono.\nII. em meados de 1997, o veículo a gasolina passou a poluir menos que o veículo a álcool.\nIII. o veículo a álcool passou por um aprimoramento tecnológico.\nÉ correto o que se afirma apenas em",
     "alternativas": {
-      "A": "I. (B) I e II. (C) II. (D) III. (E) II e III."
+      "A": "I.",
+      "B": "I e II.",
+      "C": "II.",
+      "D": "III.",
+      "E": "II e III."
     },
     "gabarito": "B",
     "anulada": false,
@@ -191,9 +197,7 @@
     ],
     "imagem": "img/regular_D1_CD1_Q006.png",
     "texto_fiel": false,
-    "alertas": [
-      "1 alternativas no texto (esperado 5); ver a imagem"
-    ],
+    "alertas": [],
     "fonte": {
       "prova": "https://download.inep.gov.br/educacao_basica/enem/provas/2002/2002_amarela.pdf",
       "gabarito": "docs/status/listas/gabaritos_1998_2008.json"
@@ -480,7 +484,11 @@
     "lingua_estrangeira": null,
     "enunciado": "Na construção civil, é muito comum a utilização de ladrilhos ou azulejos com a forma de polígonos para o revestimento de pisos ou\nparedes. Entretanto, não são todas as combinações de polígonos que se prestam a pavimentar uma superfície plana, sem que haja\nfalhas ou superposições de ladrilhos, como ilustram as figuras:\nFigura 1: Ladrilhos retangulares Figura 2: Heptágonos regulares não pavimentam\npavimentando o plano o plano (há falhas ou superposição)\nA tabela traz uma relação de alguns polígonos regulares, com as respectivas medidas de seus ângulos internos.\nSe um arquiteto deseja utilizar uma combinação de dois tipos diferentes de ladrilhos entre os polígonos da tabela, sendo um\ndeles octogonal, o outro tipo escolhido deverá ter a forma de um",
     "alternativas": {
-      "A": "triângulo. (B) quadrado. (C) pentágono. (D) hexágono. (E) eneágono."
+      "A": "triângulo.",
+      "B": "quadrado.",
+      "C": "pentágono.",
+      "D": "hexágono.",
+      "E": "eneágono."
     },
     "gabarito": "B",
     "anulada": false,
@@ -490,9 +498,7 @@
     ],
     "imagem": "img/regular_D1_CD1_Q015.png",
     "texto_fiel": false,
-    "alertas": [
-      "1 alternativas no texto (esperado 5); ver a imagem"
-    ],
+    "alertas": [],
     "fonte": {
       "prova": "https://download.inep.gov.br/educacao_basica/enem/provas/2002/2002_amarela.pdf",
       "gabarito": "docs/status/listas/gabaritos_1998_2008.json"
@@ -576,7 +582,11 @@
     "lingua_estrangeira": null,
     "enunciado": "Os níveis de irradiância ultravioleta efetiva (IUV) indicam o risco de exposição ao Sol para pessoas de pele do tipo II – pele de\npigmentação clara. O tempo de exposição segura (TES) corresponde ao tempo de exposição aos raios solares sem que\nocorram queimaduras de pele. A tabela mostra a correlação entre riscos de exposição, IUV e TES.\nUma das maneiras de se proteger contra queimaduras provocadas pela radiação ultravioleta é o uso dos cremes protetores\nsolares, cujo Fator de Proteção Solar (FPS) é calculado da seguinte maneira:\nTPP = tempo de exposição mínima para produção de vermelhidão na pele protegida (em minutos).\nTPD = tempo de exposição mínima para produção de vermelhidão na pele desprotegida (em minutos).\nO FPS mínimo que uma pessoa de pele tipo II necessita para evitar queimaduras ao se expor ao Sol, considerando TPP o\nintervalo das 12:00 às 14:00 h, num dia em que a irradiância efetiva é maior que 8, de acordo com os dados fornecidos, é",
     "alternativas": {
-      "A": "5. (B) 6. (C) 8. (D) 10. (E) 20."
+      "A": "5.",
+      "B": "6.",
+      "C": "8.",
+      "D": "10.",
+      "E": "20."
     },
     "gabarito": "B",
     "anulada": false,
@@ -586,9 +596,7 @@
     ],
     "imagem": "img/regular_D1_CD1_Q018.png",
     "texto_fiel": false,
-    "alertas": [
-      "1 alternativas no texto (esperado 5); ver a imagem"
-    ],
+    "alertas": [],
     "fonte": {
       "prova": "https://download.inep.gov.br/educacao_basica/enem/provas/2002/2002_amarela.pdf",
       "gabarito": "docs/status/listas/gabaritos_1998_2008.json"
@@ -872,7 +880,11 @@
     "lingua_estrangeira": null,
     "enunciado": "O código de barras, contido na maior parte dos produtos\nindustrializados, consiste num conjunto de várias barras que\npodem estar preenchidas com cor escura ou não. Quando um\nleitor óptico passa sobre essas barras, a leitura de uma barra\nclara é convertida no número 0 e a de uma barra escura, no\nnúmero 1. Observe abaixo um exemplo simplificado de um\ncódigo em um sistema de código com 20 barras.\nSe o leitor óptico for passado da esquerda para a direita irá ler: 01011010111010110001\nSe o leitor óptico for passado da direita para a esquerda irá ler: 10001101011101011010\nNo sistema de código de barras, para se organizar o processo de leitura óptica de cada código, deve-se levar em consideração\nque alguns códigos podem ter leitura da esquerda para a direita igual à da direita para a esquerda, como o código\n00000000111100000000, no sistema descrito acima.\nEm um sistema de códigos que utilize apenas cinco barras, a quantidade de códigos com leitura da esquerda para a direita\nigual à da direita para a esquerda, desconsiderando-se todas as barras claras ou todas as escuras, é",
     "alternativas": {
-      "A": "14. (B) 12. (C) 8. (D) 6. (E) 4."
+      "A": "14.",
+      "B": "12.",
+      "C": "8.",
+      "D": "6.",
+      "E": "4."
     },
     "gabarito": "D",
     "anulada": false,
@@ -882,9 +894,7 @@
     ],
     "imagem": "img/regular_D1_CD1_Q027.png",
     "texto_fiel": false,
-    "alertas": [
-      "1 alternativas no texto (esperado 5); ver a imagem"
-    ],
+    "alertas": [],
     "fonte": {
       "prova": "https://download.inep.gov.br/educacao_basica/enem/provas/2002/2002_amarela.pdf",
       "gabarito": "docs/status/listas/gabaritos_1998_2008.json"
@@ -936,7 +946,11 @@
     "lingua_estrangeira": null,
     "enunciado": "Os números e cifras envolvidos, quando lidamos com dados sobre produção e consumo de energia em nosso país, são sempre\nmuito grandes. Apenas no setor residencial, em um único dia, o consumo de energia elétrica é da ordem de 200 mil MWh. Para\navaliar esse consumo, imagine uma situação em que o Brasil não dispusesse de hidrelétricas e tivesse de depender somente\nde termoelétricas, onde cada kg de carvão, ao ser queimado, permite obter uma quantidade de energia da ordem de 10 kWh.\nConsiderando que um caminhão transporta, em média, 10 toneladas de carvão, a quantidade de caminhões de carvão\nnecessária para abastecer as termoelétricas, a cada dia, seria da ordem de",
     "alternativas": {
-      "A": "20. (B) 200. (C) 1.000. (D) 2.000. (E) 10.000."
+      "A": "20.",
+      "B": "200.",
+      "C": "1.000.",
+      "D": "2.000.",
+      "E": "10.000."
     },
     "gabarito": "D",
     "anulada": false,
@@ -946,9 +960,7 @@
     ],
     "imagem": "img/regular_D1_CD1_Q029.png",
     "texto_fiel": false,
-    "alertas": [
-      "1 alternativas no texto (esperado 5); ver a imagem"
-    ],
+    "alertas": [],
     "fonte": {
       "prova": "https://download.inep.gov.br/educacao_basica/enem/provas/2002/2002_amarela.pdf",
       "gabarito": "docs/status/listas/gabaritos_1998_2008.json"
@@ -998,7 +1010,7 @@
     "area": null,
     "numero": 31,
     "lingua_estrangeira": null,
-    "enunciado": "A corvina é um peixe carnívoro que se alimenta de crustáceos, mo luscos e pequenos peixes que vivem no fundo do mar. É bastante\nutilizada na alimentação humana, sendo encontrada em toda a costa brasileira, embora seja mais abundante no sul do País. A tabela\nregistra a concentração média anual de mercúrio no tecido muscular de corvinas capturadas em quatro áreas.\nKEHRIG, H. A. & MALM, O. Mercúrio: uma avaliação na costa brasileira. Ciência Hoje, outubro, 1997.\nComparando as características das quatro áreas de coleta às respectivas concentrações médias anuais de mercúrio nas\ncorvinas capturadas, pode-se considerar que, à primeira vista, os resultados",
+    "enunciado": "A corvina é um peixe carnívoro que se alimenta de crustáceos, moluscos e pequenos peixes que vivem no fundo do mar. É bastante\nutilizada na alimentação humana, sendo encontrada em toda a costa brasileira, embora seja mais abundante no sul do País. A tabela\nregistra a concentração média anual de mercúrio no tecido muscular de corvinas capturadas em quatro áreas.\nKEHRIG, H. A. & MALM, O. Mercúrio: uma avaliação na costa brasileira. Ciência Hoje, outubro, 1997.\nComparando as características das quatro áreas de coleta às respectivas concentrações médias anuais de mercúrio nas\ncorvinas capturadas, pode-se considerar que, à primeira vista, os resultados",
     "alternativas": {
       "A": "correspondem ao esperado, uma vez que o nível de contaminação é proporcional ao aumento da atividade industrial e do volume de esgotos domésticos.",
       "B": "não correspondem ao esperado, especialmente no caso da Lagoa da Conceição, que não apresenta contaminação industrial por mercúrio.",
@@ -1232,7 +1244,11 @@
     "lingua_estrangeira": null,
     "enunciado": "A capa de uma revista de grande circulação trazia a seguinte informação, relativa a uma reportagem daquela edição:\n“O brasileiro diz que é feliz na cama, mas debaixo dos lençóis 47% não sentem vontade de fazer sexo”.\nO texto abaixo, no entanto, adaptado da mesma reportagem, mostra que o dado acima está errado:\n“Outro problema predominantemente feminino é a falta de desejo − 35% das mulheres não sentem nenhuma vontade de ter\nrelações. Já entre os homens, apenas 12% se queixam de falta de desejo”.\nConsiderando que o número de homens na população seja igual ao de mulheres, a porcentagem aproximada de brasileiros\nque não sentem vontade de fazer sexo, de acordo com a reportagem, é",
     "alternativas": {
-      "A": "12%. (B) 24%. (C) 29%. (D) 35%. (E) 50%."
+      "A": "12%.",
+      "B": "24%.",
+      "C": "29%.",
+      "D": "35%.",
+      "E": "50%."
     },
     "gabarito": "B",
     "anulada": false,
@@ -1242,9 +1258,7 @@
     ],
     "imagem": "img/regular_D1_CD1_Q038.png",
     "texto_fiel": false,
-    "alertas": [
-      "1 alternativas no texto (esperado 5); ver a imagem"
-    ],
+    "alertas": [],
     "fonte": {
       "prova": "https://download.inep.gov.br/educacao_basica/enem/provas/2002/2002_amarela.pdf",
       "gabarito": "docs/status/listas/gabaritos_1998_2008.json"
@@ -1296,7 +1310,11 @@
     "lingua_estrangeira": null,
     "enunciado": "Para testar o uso do algicida sulfato de cobre em tanques para criação de camarões, estudou-se, em aquário, a resistência\ndesses organismos a diferentes concentrações de íons cobre (representados por Cu ). Os gráficos relacionam a mortandade\n2+\nde camarões com a concentração de Cu e com o tempo de exposição a esses íons.\n2+\nSe os camarões utilizados na experiência fossem introduzidos num tanque de criação contendo 20.000 L de água tratada com\nsulfato de cobre, em quantidade suficiente para fornecer 50 g de íons cobre, estariam vivos, após 24 horas, cerca de",
     "alternativas": {
-      "A": "1/5. (B) 1/4. (C) 1/2. (D) 2/3. (E) 3/4. Existem muitas diferenças entre as culturas cristã e islâmica. Uma das principais diz respeito ao Calendário. Enquanto o Calendário Cristão (Gregoriano) considera um ano como o período correspondente ao movimento de translação da Terra em torno do Sol – aproximadamente 365 dias, o Calendário Muçulmano se baseia nos movimentos de translação da Lua em torno da Terra – aproximadamente 12 por ano, o que corresponde a anos intercalados de 254 e 255 dias."
+      "A": "1/5.",
+      "B": "1/4.",
+      "C": "1/2.",
+      "D": "2/3.",
+      "E": "3/4."
     },
     "gabarito": "C",
     "anulada": false,
@@ -1307,9 +1325,7 @@
     ],
     "imagem": "img/regular_D1_CD1_Q040.png",
     "texto_fiel": false,
-    "alertas": [
-      "1 alternativas no texto (esperado 5); ver a imagem"
-    ],
+    "alertas": [],
     "fonte": {
       "prova": "https://download.inep.gov.br/educacao_basica/enem/provas/2002/2002_amarela.pdf",
       "gabarito": "docs/status/listas/gabaritos_1998_2008.json"
@@ -1327,7 +1343,7 @@
     "area": null,
     "numero": 41,
     "lingua_estrangeira": null,
-    "enunciado": "Considerando que o Calendário Muçulmano teve início em 622\nda era cristã e que cada 33 anos muçulmanos correspondem a\n32 anos cristãos, é possível estabelecer uma correspondência\naproximada de anos entre os dois calendários, dada por:\n(C = Anos Cristãos e M = Anos Muçulmanos)",
+    "enunciado": "Existem muitas diferenças entre as culturas cristã e islâmica.\nUma das principais diz respeito ao Calendário. Enquanto o\nCalendário Cristão (Gregoriano) considera um ano como o\nperíodo correspondente ao movimento de translação da Terra\nem torno do Sol – aproximadamente 365 dias, o Calendário\nMuçulmano se baseia nos movimentos de translação da Lua em\ntorno da Terra – aproximadamente 12 por ano, o que\ncorresponde a anos intercalados de 254 e 255 dias.\nConsiderando que o Calendário Muçulmano teve início em 622\nda era cristã e que cada 33 anos muçulmanos correspondem a\n32 anos cristãos, é possível estabelecer uma correspondência\naproximada de anos entre os dois calendários, dada por:\n(C = Anos Cristãos e M = Anos Muçulmanos)",
     "alternativas": {
       "A": "C = M + 622 – (M/33).",
       "B": "C = M – 622 + (C - 622/32).",
@@ -1491,7 +1507,11 @@
     "lingua_estrangeira": null,
     "enunciado": "A leitura do poema Descrição da guerra em Guernica traz à lembrança o famoso quadro de Picasso.\nEntra pela janela\no anjo camponês;\ncom a terceira luz na mão;\nminucioso, habituado\naos interiores de cereal,\naos utensílios que dormem na fuligem;\nos seus olhos rurais\nnão compreendem bem os símbolos\ndesta colheita: hélices,\nmotores furiosos;\ne estende mais o braço; planta\nno ar, como uma árvore\na chama do candeeiro.\n(...)\nCarlos de Oliveira in ANDRADE, Eugénio. Antologia Pessoal da Poesia Portuguesa. Porto: Campo das Letras, 1999.\nUma análise cuidadosa do quadro permite que se identifiquem as cenas referidas nos trechos do poema.\nPodem ser relacionadas ao texto lido as partes:",
     "alternativas": {
-      "A": "a1, a2, a3 (B) f1, e1, d1 (C) e1, d1, c1 (D) c1, c2, c3 (E) e1, e2, e3"
+      "A": "a1, a2, a3",
+      "B": "f1, e1, d1",
+      "C": "e1, d1, c1",
+      "D": "c1, c2, c3",
+      "E": "e1, e2, e3"
     },
     "gabarito": "C",
     "anulada": false,
@@ -1501,9 +1521,7 @@
     ],
     "imagem": "img/regular_D1_CD1_Q046.png",
     "texto_fiel": false,
-    "alertas": [
-      "1 alternativas no texto (esperado 5); ver a imagem"
-    ],
+    "alertas": [],
     "fonte": {
       "prova": "https://download.inep.gov.br/educacao_basica/enem/provas/2002/2002_amarela.pdf",
       "gabarito": "docs/status/listas/gabaritos_1998_2008.json"
@@ -1557,7 +1575,11 @@
     "lingua_estrangeira": null,
     "enunciado": "Em março de 2001, o presidente dos Estados Unidos da\nAmérica, George W. Bush, causou polêmica ao contestar o pacto\nde Kyoto, dizendo que o acordo é prejudicial à economia norte-\namericana em um momento em que o país passa por uma crise\nde energia (...) O protocolo de Kyoto prevê que os países\nindustrializados reduzam suas emissões de CO2 até 2012 em\n5,2%, em relação aos níveis de 1990.\nAdaptado da Folha de São Paulo, 11/04/2001.\nO gráfico mostra o total de CO2 emitido nos últimos 50 anos por\nalguns países, juntamente com os valores de emissão máxima\nde CO2 por habitante no ano de 1999.\nDados populacionais aproximados (nº de habitantes):\n- EUA: 240 milhões\n- BRASIL: 160 milhões\nSe o Brasil mantivesse constante a sua população e o seu índice\nanual máximo de emissão de CO2, o tempo necessário para o\nBrasil atingir o acumulado atual dos EUA seria,\naproximadamente, igual a",
     "alternativas": {
-      "A": "60 anos. (B) 230 anos. (C) 460 anos. (D) 850 anos. (E) 1340 anos."
+      "A": "60 anos.",
+      "B": "230 anos.",
+      "C": "460 anos.",
+      "D": "850 anos.",
+      "E": "1340 anos."
     },
     "gabarito": "C",
     "anulada": false,
@@ -1567,9 +1589,7 @@
     ],
     "imagem": "img/regular_D1_CD1_Q048.png",
     "texto_fiel": false,
-    "alertas": [
-      "1 alternativas no texto (esperado 5); ver a imagem"
-    ],
+    "alertas": [],
     "fonte": {
       "prova": "https://download.inep.gov.br/educacao_basica/enem/provas/2002/2002_amarela.pdf",
       "gabarito": "docs/status/listas/gabaritos_1998_2008.json"
@@ -1753,7 +1773,11 @@
     "lingua_estrangeira": null,
     "enunciado": "A tabela refere-se a um estudo realizado entre 1994 e 1999 sobre violência sexual com pessoas do sexo feminino no Brasil.\nA partir dos dados da tabela e para o grupo feminino estudado, são feitas as seguintes afirmações:\nI. A mulher não é poupada da violência sexual doméstica em nenhuma das faixas etárias indicadas.\nII. A maior parte das mulheres adultas é agredida por parentes consangüíneos.\nIII. As adolescentes são vítimas de quase todos os tipos de agressores.\nIV. Os pais, biológicos, adotivos e padrastos, são autores de mais de 1/3 dos casos de violência sexual envolvendo crianças.\nÉ verdadeiro apenas o que se afirma em",
     "alternativas": {
-      "A": "I e III. (B) I e IV. (C) II e IV. (D) I, III e IV. (E) II, III e IV."
+      "A": "I e III.",
+      "B": "I e IV.",
+      "C": "II e IV.",
+      "D": "I, III e IV.",
+      "E": "II, III e IV."
     },
     "gabarito": "D",
     "anulada": false,
@@ -1764,9 +1788,7 @@
     ],
     "imagem": "img/regular_D1_CD1_Q054.png",
     "texto_fiel": false,
-    "alertas": [
-      "1 alternativas no texto (esperado 5); ver a imagem"
-    ],
+    "alertas": [],
     "fonte": {
       "prova": "https://download.inep.gov.br/educacao_basica/enem/provas/2002/2002_amarela.pdf",
       "gabarito": "docs/status/listas/gabaritos_1998_2008.json"
@@ -1987,7 +2009,11 @@
     "lingua_estrangeira": null,
     "enunciado": "No que se refere à composição em volume da atmosfera terrestre há 2,5 bilhões de anos, pode-se afirmar que o volume de\noxigênio, em valores percentuais, era de, aproximadamente,",
     "alternativas": {
-      "A": "95%. (B) 77%. (C) 45%. (D) 21%. (E) 5%."
+      "A": "95%.",
+      "B": "77%.",
+      "C": "45%.",
+      "D": "21%.",
+      "E": "5%."
     },
     "gabarito": "E",
     "anulada": false,
@@ -1995,9 +2021,7 @@
     "elementos_visuais": [],
     "imagem": null,
     "texto_fiel": true,
-    "alertas": [
-      "1 alternativas no texto (esperado 5)"
-    ],
+    "alertas": [],
     "fonte": {
       "prova": "https://download.inep.gov.br/educacao_basica/enem/provas/2002/2002_amarela.pdf",
       "gabarito": "docs/status/listas/gabaritos_1998_2008.json"

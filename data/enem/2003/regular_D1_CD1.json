@@ -1061,7 +1061,11 @@
     "lingua_estrangeira": null,
     "enunciado": "Visando adotar um sistema de reutilização de água, uma indústria testou cinco sistemas com diferentes fluxos de\nentrada de água suja e fluxos de saída de água purificada.\nSistema I Sistema II Sistema III Sistema IV Sistema V\nFluxo de entrada (água suja) 45 L/h 40 L/h 40 L/h 20 L/h 20 L/h\nFluxo de saída (água purificada) 15 L/h 10 L/h 5 L/h 10 L/h 5 L/h\nSupondo que o custo por litro de água purificada seja o mesmo, obtém-se maior eficiência na purificação por meio do\nsistema",
     "alternativas": {
-      "A": "I (B) II (C) III (D) IV (E) V"
+      "A": "I",
+      "B": "II",
+      "C": "III",
+      "D": "IV",
+      "E": "V"
     },
     "gabarito": "D",
     "anulada": false,
@@ -1071,9 +1075,7 @@
     ],
     "imagem": "img/regular_D1_CD1_Q033.png",
     "texto_fiel": false,
-    "alertas": [
-      "1 alternativas no texto (esperado 5); ver a imagem"
-    ],
+    "alertas": [],
     "fonte": {
       "prova": "https://download.inep.gov.br/educacao_basica/enem/provas/2003/2003_amarela.pdf",
       "gabarito": "docs/status/listas/gabaritos_1998_2008.json"
@@ -1127,7 +1129,11 @@
     "lingua_estrangeira": null,
     "enunciado": "Prevenindo-se contra o período anual de seca, um agricultor pretende construir um reservatório fechado, que\nacumule toda a água proveniente da chuva que cair no telhado de sua casa, ao longo de um período anual chuvoso.\nAs ilustrações a seguir apresentam as dimensões da casa, a quantidade média mensal de chuva na região, em\nmilímetros, e a forma do reservatório a ser construído.\nSabendo que 100 milímetros de chuva equivalem ao acúmulo de 100 litros de água em uma superfície plana\nhorizontal de um metro quadrado, a profundidade (p) do reservatório deverá medir",
     "alternativas": {
-      "A": "4m (B) 5m (C) 6m (D) 7m (E) 8m"
+      "A": "4m",
+      "B": "5m",
+      "C": "6m",
+      "D": "7m",
+      "E": "8m"
     },
     "gabarito": "D",
     "anulada": false,
@@ -1137,9 +1143,7 @@
     ],
     "imagem": "img/regular_D1_CD1_Q035.png",
     "texto_fiel": false,
-    "alertas": [
-      "1 alternativas no texto (esperado 5); ver a imagem"
-    ],
+    "alertas": [],
     "fonte": {
       "prova": "https://download.inep.gov.br/educacao_basica/enem/provas/2003/2003_amarela.pdf",
       "gabarito": "docs/status/listas/gabaritos_1998_2008.json"
@@ -2064,7 +2068,8 @@
     "lingua_estrangeira": null,
     "enunciado": "(Tarsila do Amaral, Operários.) (Nádia Gotlib. Tarsila do Amaral, a modernista.)\nO texto aponta no quadro de Tarsila do Amaral um tema que também se encontra nos versos transcritos em:",
     "alternativas": {
-      "A": "“Pensem nas meninas (D) “Não sou nada. Cegas inexatas Nunca serei nada. Pensem nas mulheres Não posso querer ser nada. Rotas alteradas.” À parte isso, tenho em mim todos os (Vinícius de Moraes) sonhos do mundo.” (Fernando Pessoa)",
+      "A": "“Pensem nas meninas",
+      "D": "“Não sou nada. Cegas inexatas Nunca serei nada. Pensem nas mulheres Não posso querer ser nada. Rotas alteradas.” À parte isso, tenho em mim todos os (Vinícius de Moraes) sonhos do mundo.” (Fernando Pessoa)",
       "B": "“Somos muitos severinos iguais em tudo e na sina: (E) “Os inocentes do Leblon a de abrandar estas pedras Não viram o navio entrar (...) suando-se muito em cima.” Os inocentes, definitivamente inocentes tudo (João Cabral de Melo Neto) ignoravam, mas a areia é quente, e há um óleo suave",
       "C": "“O funcionário público que eles passam pelas costas, e aquecem.” não cabe no poema (Carlos Drummond de Andrade) com seu salário de fome sua vida fechada em arquivos.” (Ferreira Gullar)"
     },
@@ -2077,7 +2082,7 @@
     "imagem": "img/regular_D1_CD1_Q063.png",
     "texto_fiel": false,
     "alertas": [
-      "3 alternativas no texto (esperado 5); ver a imagem"
+      "4 alternativas no texto (esperado 5); ver a imagem"
     ],
     "fonte": {
       "prova": "https://download.inep.gov.br/educacao_basica/enem/provas/2003/2003_amarela.pdf",

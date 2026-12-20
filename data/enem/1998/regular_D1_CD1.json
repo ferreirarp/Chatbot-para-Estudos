@@ -11,7 +11,7 @@
     "area": null,
     "numero": 1,
     "lingua_estrangeira": null,
-    "enunciado": "(1(0îäå\nREDAÇÃO\n2#4XH#e#2#4XH#e\n+111,\n###9LYHU\n###H#QmR#WHU#D#YHUJRQKD#GH#VHU#IHOL]\n###&DQWDU#H#FDQWDU#H#FDQWDU\n###D#EHOH]D#GH#VHU#XP#HWHUQR#DSUHQGL]\n###(X#VHL\n###TXH#D#YLGD#GHYLD#VHU#EHP#PHOKRU\n###H#VHUi\n###0DV#LVVR#QmR#LPSHGH#TXH#HX#UHSLWD\n###e#ERQLWD/#p#ERQLWD#H#p#ERQLWD\n+111,\nLuiz Gonzaga Jr. (Gonzaguinha)\nRedija um texto dissertativo, sobre o tema “Viver e Aprender”, no qual você exponha suas idéias d\nforma clara, coerente e em conformidade com a norma culta da língua, sem se remeter a nenhum\nexpressão do texto motivador “O Que É O Que É”.\nDê um título à sua redação, que deverá ser apresentada a tinta e desenvolvida na folha anexa a\nCartão-Resposta. Você poderá utilizar a última página deste Caderno de Questões para rascunho.\nQUESTÕES OBJETIVAS\nObserve nas questões 1 e 2 o que foi feito para colocar bolinhas de gude de 1 cm de diâmetro numa\ncaixa cúbica com 10 cm de aresta.\nUma pessoa arrumou as bolinhas em camadas superpostas iguais,\ntendo assim empregado:",
+    "enunciado": "(1(0îäå\nREDAÇÃO\n2#4XH#e#2#4XH#e\n+111,\n###9LYHU\n###H#QmR#WHU#D#YHUJRQKD#GH#VHU#IHOL]\n###&DQWDU#H#FDQWDU#H#FDQWDU\n###D#EHOH]D#GH#VHU#XP#HWHUQR#DSUHQGL]\n###(X#VHL\n###TXH#D#YLGD#GHYLD#VHU#EHP#PHOKRU\n###H#VHUi\n###0DV#LVVR#QmR#LPSHGH#TXH#HX#UHSLWD\n###e#ERQLWD/#p#ERQLWD#H#p#ERQLWD\n+111,\nLuiz Gonzaga Jr. (Gonzaguinha)\nRedija um texto dissertativo, sobre o tema “Viver e Aprender”, no qual você exponha suas idéias\nforma clara, coerente e em conformidade com a norma culta da língua, sem se remeter a nenhum\nexpressão do texto motivador “O Que É O Que É”.\nDê um título à sua redação, que deverá ser apresentada a tinta e desenvolvida na folha anexa\nCartão-Resposta. Você poderá utilizar a última página deste Caderno de Questões para rascunho.\nQUESTÕES OBJETIVAS\nObserve nas questões 1 e 2 o que foi feito para colocar bolinhas de gude de 1 cm de diâmetro numa\ncaixa cúbica com 10 cm de aresta.\nUma pessoa arrumou as bolinhas em camadas superpostas iguais,\ntendo assim empregado:",
     "alternativas": {
       "A": "100 bolinhas.",
       "B": "300 bolinhas.",
@@ -789,7 +789,11 @@
     "lingua_estrangeira": null,
     "enunciado": "(1(0îäå\nDos gráficos abaixo, o que melhor representa o valor da conta de água, de acordo com o consumo, é:",
     "alternativas": {
-      "A": "R$ (B) R$ m3 m3 R$ (D) R$ m3 m3 R$ m3"
+      "A": "R$",
+      "B": "R$ m3 m3",
+      "C": "R$",
+      "D": "R$ m3 m3",
+      "E": "R$ m3"
     },
     "gabarito": "A",
     "anulada": false,
@@ -799,9 +803,7 @@
     ],
     "imagem": "img/regular_D1_CD1_Q024.png",
     "texto_fiel": false,
-    "alertas": [
-      "1 alternativas no texto (esperado 5); ver a imagem"
-    ],
+    "alertas": [],
     "fonte": {
       "prova": "https://download.inep.gov.br/educacao_basica/enem/provas/1998/1998_amarela.pdf",
       "gabarito": "docs/status/listas/gabaritos_1998_2008.json"
@@ -923,7 +925,11 @@
     "lingua_estrangeira": null,
     "enunciado": "As bicicletas possuem uma corrente que liga uma coroa dentada\ndianteira, movimentada pelos pedais, a uma coroa localizada no\neixo da roda traseira, como mostra a figura.\nO número de voltas dadas pela roda traseira a cada pedalada\ndepende do tamanho relativo destas coroas.\nEm que opção abaixo a roda traseira dá o maior número de voltas por pedalada?",
     "alternativas": {
-      "A": "(B) (D)"
+      "A": "",
+      "B": "",
+      "C": "",
+      "D": "",
+      "E": ""
     },
     "gabarito": "A",
     "anulada": false,
@@ -934,7 +940,7 @@
     "imagem": "img/regular_D1_CD1_Q028.png",
     "texto_fiel": false,
     "alertas": [
-      "1 alternativas no texto (esperado 5); ver a imagem"
+      "alternativa sem texto (ABCDE); ver a imagem"
     ],
     "fonte": {
       "prova": "https://download.inep.gov.br/educacao_basica/enem/provas/1998/1998_amarela.pdf",

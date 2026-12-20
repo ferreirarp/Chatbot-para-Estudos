@@ -47,21 +47,22 @@
     "lingua_estrangeira": null,
     "enunciado": "Vinte anos depois da formatura, cinco colegas de turma decidem organizar uma confraternização. Para marcar o dia e o local\nda confraternização, precisam comunicar-se por telefone. Cada um conhece o telefone de alguns colegas e desconhece o de\noutros. No quadro abaixo, o número 1 indica que o colega da linha correspondente conhece o telefone do colega da coluna\ncorrespondente; o número 0 indica que o colega da linha não conhece o telefone do colega da coluna. Exemplo: Beto sabe o\ntelefone do Dino que não conhece o telefone do Aldo.\nAldo Beto Carlos Dino Ênio\nAldo 1 1 0 1 0\nBeto 0 1 0 1 0\nCarlos 1 0 1 1 0\nDino 0 0 0 1 1\nÊnio 1 1 1 1 1\nO número mínimo de telefonemas que Aldo deve fazer para se comunicar com Carlos é:",
     "alternativas": {
-      "A": "1 (B) 2 (C) 3 (D) 4 (E) 5 Se compararmos a idade do planeta Terra, avaliada em quatro e meio bilhões de anos (4,5 ´ 109 anos), com a de uma pessoa de 45 anos, então, quando começaram a florescer os primeiros vegetais, a Terra já teria 42 anos. Ela só conviveu com o homem moderno nas últimas quatro horas e, há cerca de uma hora, viu-o começar a plantar e a colher. Há menos de um minuto percebeu o ruído de máquinas e de indústrias e, como denuncia uma ONG de defesa do meio ambiente, foi nesses últimos sessenta segundos que se produziu todo o lixo do planeta!"
+      "A": "1",
+      "B": "2",
+      "C": "3",
+      "D": "4",
+      "E": "5"
     },
     "gabarito": "C",
     "anulada": false,
     "texto_base": null,
     "elementos_visuais": [
-      "formula",
       "imagem",
       "tabela"
     ],
     "imagem": "img/regular_D1_CD1_Q002.png",
     "texto_fiel": false,
-    "alertas": [
-      "1 alternativas no texto (esperado 5); ver a imagem"
-    ],
+    "alertas": [],
     "fonte": {
       "prova": "https://download.inep.gov.br/educacao_basica/enem/provas/1999/1999_amarela.pdf",
       "gabarito": "docs/status/listas/gabaritos_1998_2008.json"
@@ -79,7 +80,7 @@
     "area": null,
     "numero": 3,
     "lingua_estrangeira": null,
-    "enunciado": "O texto acima, ao estabelecer um paralelo entre a idade da Terra e a de uma pessoa, pretende mostrar que",
+    "enunciado": "Se compararmos a idade do planeta Terra, avaliada em quatro e meio bilhões de anos (4,5 ´ 109 anos), com a de\numa pessoa de 45 anos, então, quando começaram a florescer os primeiros vegetais, a Terra já teria 42 anos. Ela só\nconviveu com o homem moderno nas últimas quatro horas e, há cerca de uma hora, viu-o começar a plantar e a colher. Há\nmenos de um minuto percebeu o ruído de máquinas e de indústrias e, como denuncia uma ONG de defesa do meio ambiente,\nfoi nesses últimos sessenta segundos que se produziu todo o lixo do planeta!\nO texto acima, ao estabelecer um paralelo entre a idade da Terra e a de uma pessoa, pretende mostrar que",
     "alternativas": {
       "A": "a agricultura surgiu logo em seguida aos vegetais, perturbando desde então seu desenvolvimento.",
       "B": "o ser humano só se tornou moderno ao dominar a agricultura e a indústria, em suma, ao poluir.",
@@ -91,6 +92,7 @@
     "anulada": false,
     "texto_base": null,
     "elementos_visuais": [
+      "formula",
       "imagem"
     ],
     "imagem": "img/regular_D1_CD1_Q003.png",
@@ -115,8 +117,10 @@
     "lingua_estrangeira": null,
     "enunciado": "O texto permite concluir que a agricultura começou a ser praticada há cerca de",
     "alternativas": {
-      "A": "365 anos. (D) 10 000 anos.",
-      "B": "460 anos. (E) 460 000 anos.",
+      "A": "365 anos.",
+      "D": "10 000 anos.",
+      "B": "460 anos.",
+      "E": "460 000 anos.",
       "C": "900 anos."
     },
     "gabarito": "D",
@@ -127,9 +131,7 @@
     ],
     "imagem": "img/regular_D1_CD1_Q004.png",
     "texto_fiel": false,
-    "alertas": [
-      "3 alternativas no texto (esperado 5); ver a imagem"
-    ],
+    "alertas": [],
     "fonte": {
       "prova": "https://download.inep.gov.br/educacao_basica/enem/provas/1999/1999_amarela.pdf",
       "gabarito": "docs/status/listas/gabaritos_1998_2008.json"
@@ -149,8 +151,10 @@
     "lingua_estrangeira": null,
     "enunciado": "Na teoria do Big Bang, o Universo surgiu há cerca de 15 bilhões de anos, a partir da explosão e expansão de uma densíssima\ngota. De acordo com a escala proposta no texto, essa teoria situaria o início do Universo há cerca de",
     "alternativas": {
-      "A": "100 anos. (D) 1 500 anos.",
-      "B": "150 anos. (E) 2 000 anos.",
+      "A": "100 anos.",
+      "D": "1 500 anos.",
+      "B": "150 anos.",
+      "E": "2 000 anos.",
       "C": "1 000 anos."
     },
     "gabarito": "B",
@@ -161,9 +165,7 @@
     ],
     "imagem": "img/regular_D1_CD1_Q005.png",
     "texto_fiel": false,
-    "alertas": [
-      "3 alternativas no texto (esperado 5); ver a imagem"
-    ],
+    "alertas": [],
     "fonte": {
       "prova": "https://download.inep.gov.br/educacao_basica/enem/provas/1999/1999_amarela.pdf",
       "gabarito": "docs/status/listas/gabaritos_1998_2008.json"
@@ -286,7 +288,11 @@
     "lingua_estrangeira": null,
     "enunciado": "Suponha que um agricultor esteja interessado em fazer uma plantação de girassóis. Procurando informação, leu a seguinte\nreportagem:\nSolo ácido não favorece plantio\nAlguns cuidados devem ser tomados por quem decide iniciar o cultivo do girassol. A oleaginosa deve ser plantada em solos\ndescompactados, com pH acima de 5,2 (que indica menor acidez da terra). Conforme as recomendações da Embrapa, o\nagricultor deve colocar, por hectare, 40 kg a 60 kg de nitrogênio, 40 kg a 80 kg de potássio e 40 kg a 80 kg de fósforo.\nO pH do solo, na região do agricultor, é de 4,8. Dessa forma, o agricultor deverá fazer a “calagem”.\n(Folha de S. Paulo, 25/09/1996)\nSuponha que o agricultor vá fazer calagem (aumento do pH do solo por adição de cal virgem – CaO). De maneira simplificada,\na diminuição da acidez se dá pela interação da cal (CaO) com a água presente no solo, gerando hidróxido de cálcio\n(Ca(OH) ), que reage com os ions H+ (dos ácidos), ocorrendo, então, a formação de água e deixando ions Ca2+ no solo.\n2\nConsidere as seguintes equações:\nI. CaO + 2H O ® Ca(OH)\n2 3\nII. CaO + H O ® Ca(OH)\n2 2\nIII. Ca(OH) + 2H+ ® Ca2+ + 2H O\n2 2\nIV. Ca(OH) + H+ ® CaO + H O\n2 2\nO processo de calagem descrito acima pode ser representado pelas equações:",
     "alternativas": {
-      "A": "I e II (B) I e IV (C) II e III (D) II e IV (E) III e IV"
+      "A": "I e II",
+      "B": "I e IV",
+      "C": "II e III",
+      "D": "II e IV",
+      "E": "III e IV"
     },
     "gabarito": "C",
     "anulada": false,
@@ -297,9 +303,7 @@
     ],
     "imagem": "img/regular_D1_CD1_Q009.png",
     "texto_fiel": false,
-    "alertas": [
-      "1 alternativas no texto (esperado 5); ver a imagem"
-    ],
+    "alertas": [],
     "fonte": {
       "prova": "https://download.inep.gov.br/educacao_basica/enem/provas/1999/1999_amarela.pdf",
       "gabarito": "docs/status/listas/gabaritos_1998_2008.json"
@@ -357,7 +361,7 @@
       "B": "II é correta.",
       "C": "III é correta.",
       "D": "I e II são corretas.",
-      "E": "II e III são corretas. o"
+      "E": "II e III são corretas."
     },
     "gabarito": "E",
     "anulada": false,
@@ -665,7 +669,11 @@
     "lingua_estrangeira": null,
     "enunciado": "Uma garrafa cilíndrica está fechada, contendo um líquido que ocupa quase completamente\nseu corpo, conforme mostra a figura. Suponha que, para fazer medições, você disponha\napenas de uma régua milimetrada.\nPara calcular o volume do líquido contido na garrafa, o número mínimo de medições a serem\nrealizadas é:",
     "alternativas": {
-      "A": "1 (B) 2 (C) 3 (D) 4 (E) 5"
+      "A": "1",
+      "B": "2",
+      "C": "3",
+      "D": "4",
+      "E": "5"
     },
     "gabarito": "B",
     "anulada": false,
@@ -675,9 +683,7 @@
     ],
     "imagem": "img/regular_D1_CD1_Q020.png",
     "texto_fiel": false,
-    "alertas": [
-      "1 alternativas no texto (esperado 5); ver a imagem"
-    ],
+    "alertas": [],
     "fonte": {
       "prova": "https://download.inep.gov.br/educacao_basica/enem/provas/1999/1999_amarela.pdf",
       "gabarito": "docs/status/listas/gabaritos_1998_2008.json"
@@ -697,7 +703,11 @@
     "lingua_estrangeira": null,
     "enunciado": "Para calcular a capacidade total da garrafa, lembrando que você pode virá-la, o número\nmínimo de medições a serem realizadas é:",
     "alternativas": {
-      "A": "1 (B) 2 (C) 3 (D) 4 (E) 5 Em material para análise de determinado marketing político, lê-se a seguinte conclusão: A explosão demográfica que ocorreu a partir dos anos 50, especialmente no Terceiro Mundo, suscitou teorias ou políticas demográficas divergentes. Uma primeira teoria, dos neomalthusianos, defende que o crescimento demográfico dificulta o desenvolvimento econômico, já que provoca uma diminuição na renda nacional per capita e desvia os investimentos do Estado para setores menos produtivos. Diante disso, o país deveria desenvolver uma rígida política de controle de natalidade. Uma segunda, a teoria reformista, argumenta que o problema não está na renda per capita e sim na distribuição irregular da renda, que não permite o acesso à educação e saúde. Diante disso o país deve promover a igualdade econômica e a justiça social."
+      "A": "1",
+      "B": "2",
+      "C": "3",
+      "D": "4",
+      "E": "5"
     },
     "gabarito": "C",
     "anulada": false,
@@ -707,9 +717,7 @@
     ],
     "imagem": "img/regular_D1_CD1_Q021.png",
     "texto_fiel": false,
-    "alertas": [
-      "1 alternativas no texto (esperado 5); ver a imagem"
-    ],
+    "alertas": [],
     "fonte": {
       "prova": "https://download.inep.gov.br/educacao_basica/enem/provas/1999/1999_amarela.pdf",
       "gabarito": "docs/status/listas/gabaritos_1998_2008.json"
@@ -727,7 +735,7 @@
     "area": null,
     "numero": 22,
     "lingua_estrangeira": null,
-    "enunciado": "Qual dos slogans abaixo poderia ser utilizado para defender o ponto de vista neomalthusiano?",
+    "enunciado": "Em material para análise de determinado marketing político, lê-se a seguinte conclusão:\nA explosão demográfica que ocorreu a partir dos anos 50, especialmente no Terceiro Mundo, suscitou teorias ou políticas\ndemográficas divergentes. Uma primeira teoria, dos neomalthusianos, defende que o crescimento demográfico dificulta o\ndesenvolvimento econômico, já que provoca uma diminuição na renda nacional per capita e desvia os investimentos do\nEstado para setores menos produtivos. Diante disso, o país deveria desenvolver uma rígida política de controle de natalidade.\nUma segunda, a teoria reformista, argumenta que o problema não está na renda per capita e sim na distribuição irregular da\nrenda, que não permite o acesso à educação e saúde. Diante disso o país deve promover a igualdade econômica e a justiça\nsocial.\nQual dos slogans abaixo poderia ser utilizado para defender o ponto de vista neomalthusiano?",
     "alternativas": {
       "A": "“Controle populacional – nosso passaporte para o desenvolvimento.”",
       "B": "“Sem reformas sociais o país se reproduz e não produz.”",
@@ -904,7 +912,11 @@
     "lingua_estrangeira": null,
     "enunciado": "Pelos resultados da experiência, num mesmo instante, em Recife a sombra se projeta à direita e nas outras duas cidades à\nesquerda da linha pontilhada na cartolina. É razoável, então, afirmar que existe uma localidade em que a sombra deverá estar\nbem mais próxima da linha pontilhada, em vias de passar de um lado para o outro. Em que localidade, dentre as listadas\nabaixo, seria mais provável que isso ocorresse?",
     "alternativas": {
-      "A": "Natal. (B) Manaus. (C) Cuiabá. (D) Brasília. (E) Boa Vista. A seqüência abaixo indica de maneira simplificada os passos seguidos por um grupo de cientistas para a clonagem de uma vaca: I. Retirou-se um óvulo da vaca Z. O núcleo foi desprezado, obtendo-se um óvulo anucleado. II. Retirou-se uma célula da glândula mamária da vaca W. O núcleo foi isolado e conservado, desprezando-se o resto da célula. III. O núcleo da célula da glândula mamária foi introduzido no óvulo anucleado. A célula reconstituída foi estimulada para entrar em divisão. IV. Após algumas divisões, o embrião foi implantado no útero de uma terceira vaca Y, mãe de aluguel. O embrião se desenvolveu e deu origem ao clone."
+      "A": "Natal.",
+      "B": "Manaus.",
+      "C": "Cuiabá.",
+      "D": "Brasília.",
+      "E": "Boa Vista."
     },
     "gabarito": "D",
     "anulada": false,
@@ -914,9 +926,7 @@
     ],
     "imagem": "img/regular_D1_CD1_Q027.png",
     "texto_fiel": false,
-    "alertas": [
-      "1 alternativas no texto (esperado 5); ver a imagem"
-    ],
+    "alertas": [],
     "fonte": {
       "prova": "https://download.inep.gov.br/educacao_basica/enem/provas/1999/1999_amarela.pdf",
       "gabarito": "docs/status/listas/gabaritos_1998_2008.json"
@@ -934,7 +944,7 @@
     "area": null,
     "numero": 28,
     "lingua_estrangeira": null,
-    "enunciado": "Considerando-se que os animais Z, W e Y não têm parentesco, pode-se afirmar que o animal resultante da clonagem tem as\ncaracterísticas genéticas da vaca",
+    "enunciado": "A seqüência abaixo indica de maneira simplificada os passos seguidos por um grupo de cientistas para a clonagem de uma\nvaca:\nI. Retirou-se um óvulo da vaca Z. O núcleo foi desprezado, obtendo-se um óvulo anucleado.\nII. Retirou-se uma célula da glândula mamária da vaca W. O núcleo foi isolado e conservado, desprezando-se o resto da\ncélula.\nIII. O núcleo da célula da glândula mamária foi introduzido no óvulo anucleado. A célula reconstituída foi estimulada para\nentrar em divisão.\nIV. Após algumas divisões, o embrião foi implantado no útero de uma terceira vaca Y, mãe de aluguel. O embrião se\ndesenvolveu e deu origem ao clone.\nConsiderando-se que os animais Z, W e Y não têm parentesco, pode-se afirmar que o animal resultante da clonagem tem as\ncaracterísticas genéticas da vaca",
     "alternativas": {
       "A": "Z, apenas.",
       "B": "W, apenas.",
@@ -1315,7 +1325,11 @@
     "lingua_estrangeira": null,
     "enunciado": "A conclusão está correta apenas em:",
     "alternativas": {
-      "A": "I (B) II (C) III (D) I e II (E) I e III"
+      "A": "I",
+      "B": "II",
+      "C": "III",
+      "D": "I e II",
+      "E": "I e III"
     },
     "gabarito": "E",
     "anulada": false,
@@ -1325,9 +1339,7 @@
     ],
     "imagem": "img/regular_D1_CD1_Q039.png",
     "texto_fiel": false,
-    "alertas": [
-      "1 alternativas no texto (esperado 5); ver a imagem"
-    ],
+    "alertas": [],
     "fonte": {
       "prova": "https://download.inep.gov.br/educacao_basica/enem/provas/1999/1999_amarela.pdf",
       "gabarito": "docs/status/listas/gabaritos_1998_2008.json"
@@ -1451,8 +1463,10 @@
     "lingua_estrangeira": null,
     "enunciado": "A variação da quantidade de anticorpos específicos foi medida por meio de uma experiência controlada, em duas crianças\ndurante um certo período de tempo. Para a imunização de cada uma das crianças foram utilizados dois procedimentos\ndiferentes:\nCriança I: aplicação de soro imune.\nCriança II: vacinação.\nO gráfico que melhor representa as taxas de variação da quantidade de anticorpos nas crianças I e II é:",
     "alternativas": {
-      "A": "(D)",
-      "B": "(E)",
+      "A": "",
+      "D": "",
+      "B": "",
+      "E": "",
       "C": ""
     },
     "gabarito": "B",
@@ -1464,7 +1478,7 @@
     "imagem": "img/regular_D1_CD1_Q043.png",
     "texto_fiel": false,
     "alertas": [
-      "3 alternativas no texto (esperado 5); ver a imagem"
+      "alternativa sem texto (ABCDE); ver a imagem"
     ],
     "fonte": {
       "prova": "https://download.inep.gov.br/educacao_basica/enem/provas/1999/1999_amarela.pdf",
@@ -1900,7 +1914,7 @@
       "B": "se não tivesse sido usado o inseticida no momento marcado pela seta , a população de praga continuaria aumentando rapidamente e causaria grandes danos à lavoura.",
       "C": "o uso do inseticida tornou-se necessário, uma vez que o controle biológico aplicado no momento ¬ não resultou na diminuição da densidade da população da praga.",
       "D": "o inseticida atacou tanto as pragas quanto os seus predadores; entretanto, a população de pragas recuperou-se mais rápido voltando a causar dano à lavoura.",
-      "E": "o controle de pragas por meio do uso de inseticidas é muito mais eficaz que o controle biológico, pois os seus efeitos são muito mais rápidos e têm maior durabilidade. ´ 6"
+      "E": "o controle de pragas por meio do uso de inseticidas é muito mais eficaz que o controle biológico, pois os seus efeitos são muito mais rápidos e têm maior durabilidade."
     },
     "gabarito": "D",
     "anulada": false,

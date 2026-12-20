@@ -763,7 +763,11 @@
     "lingua_estrangeira": null,
     "enunciado": "A passagem de uma quantidade adequada de\ncorrente elétrica pelo filamento de uma lâmpada deixa-o\nincandescente, produzindo luz. O gráfico abaixo mostra\ncomo a intensidade da luz emitida pela lâmpada está\ndistribuída no espectro eletromagnético, estendendo-se\ndesde a região do ultravioleta (UV) até a região do\ninfravermelho.\n0,2 0,4 0,6 0,8 1,0 1,2 1,4 1,6 1,8 2,0\noã\nada\nadedad\nnen\nUV visível infravermelho\n(calor)\nComprimento de onda ((cid:80) m)\nA eficiência luminosa de uma lâmpada pode ser definida\ncomo a razão entre a quantidade de energia emitida na\nforma de luz visível e a quantidade total de energia gasta\npara o seu funcionamento. Admitindo-se que essas duas\nquantidades possam ser estimadas, respectivamente, pela\nárea abaixo da parte da curva correspondente à faixa de\nluz visível e pela área abaixo de toda a curva, a eficiência\nluminosa dessa lâmpada seria de aproximadamente",
     "alternativas": {
-      "A": "10%. B 15%. C 25%. D 50%. E 75%."
+      "A": "10%.",
+      "B": "15%.",
+      "C": "25%.",
+      "D": "50%.",
+      "E": "75%."
     },
     "gabarito": "C",
     "anulada": false,
@@ -775,7 +779,6 @@
     "imagem": "img/regular_D1_CD1_Q024.png",
     "texto_fiel": false,
     "alertas": [
-      "1 alternativas no texto (esperado 5); ver a imagem",
       "caractere sem mapa (cid) no texto"
     ],
     "fonte": {
@@ -1195,8 +1198,10 @@
     "lingua_estrangeira": null,
     "enunciado": "Os signos visuais, como meios de comunicação, são\nclassificados em categorias de acordo com seus significados.\nA categoria denominada indício corresponde aos signos\nvisuais que têm origem em formas ou situações naturais ou\ncasuais, as quais, devido à ocorrência em circunstâncias\nidênticas, muitas vezes repetidas, indicam algo e adquirem\nsignificado. Por exemplo, nuvens negras indicam tempestade.\nCom base nesse conceito, escolha a opção que representa\num signo da categoria dos indícios.",
     "alternativas": {
-      "A": "D",
-      "B": "E C"
+      "A": "",
+      "D": "",
+      "B": "",
+      "E": "C"
     },
     "gabarito": "B",
     "anulada": false,
@@ -1208,7 +1213,7 @@
     "imagem": "img/regular_D1_CD1_Q037.png",
     "texto_fiel": false,
     "alertas": [
-      "2 alternativas no texto (esperado 5); ver a imagem"
+      "4 alternativas no texto (esperado 5); ver a imagem"
     ],
     "fonte": {
       "prova": "https://download.inep.gov.br/educacao_basica/enem/provas/2008/2008_amarela.pdf",
@@ -1394,7 +1399,11 @@
     "lingua_estrangeira": null,
     "enunciado": "Defende-se que a inclusão da carne bovina na\ndieta é importante, por ser uma excelente fonte de\nproteínas. Por outro lado, pesquisas apontam efeitos\nprejudiciais que a carne bovina traz à saúde, como o risco\nde doenças cardiovasculares. Devido aos teores de\ncolesterol e de gordura, há quem decida substituí-la por\noutros tipos de carne, como a de frango e a suína.\nO quadro abaixo apresenta a quantidade de colesterol em\ndiversos tipos de carne crua e cozida.\ncolesterol (mg/100 g)\nalimento\ncru cozido\ncarne de frango (branca) sem pele 58 75\ncarne de frango (escura) sem pele 80 124\npele de frango 104 139\ncarne suína (bisteca) 49 97\ncarne suína (toucinho) 54 56\ncarne bovina (contrafilé) 51 66\ncarne bovina (músculo) 52 67\nRevista PRO TESTE, n.º 54, dez./2006 (com adaptações).\nCom base nessas informações, avalie as afirmativas a\nseguir.\nI O risco de ocorrerem doenças cardiovasculares por\ningestões habituais da mesma quantidade de carne é\nmenor se esta for carne branca de frango do que se for\ntoucinho.\nII Uma porção de contrafilé cru possui, aproximadamente,\n50% de sua massa constituída de colesterol.\nIII A retirada da pele de uma porção cozida de carne\nescura de frango altera a quantidade de colesterol a ser\ningerida.\nIV A pequena diferença entre os teores de colesterol\nencontrados no toucinho cru e no cozido indica que\nesse tipo de alimento é pobre em água.\nÉ correto apenas o que se afirma em",
     "alternativas": {
-      "A": "I e II. B I e III. C II e III. D II e IV. E III e IV."
+      "A": "I e II.",
+      "B": "I e III.",
+      "C": "II e III.",
+      "D": "II e IV.",
+      "E": "III e IV."
     },
     "gabarito": "E",
     "anulada": false,
@@ -1404,9 +1413,7 @@
     ],
     "imagem": "img/regular_D1_CD1_Q043.png",
     "texto_fiel": false,
-    "alertas": [
-      "1 alternativas no texto (esperado 5); ver a imagem"
-    ],
+    "alertas": [],
     "fonte": {
       "prova": "https://download.inep.gov.br/educacao_basica/enem/provas/2008/2008_amarela.pdf",
       "gabarito": "docs/status/listas/gabaritos_1998_2008.json"
@@ -1460,7 +1467,11 @@
     "lingua_estrangeira": null,
     "enunciado": "Uma pesquisa da ONU estima que, já em 2008,\npela primeira vez na história das civilizações, a maioria das\npessoas viverá na zona urbana. O gráfico a seguir mostra\no crescimento da população urbana desde 1950, quando\nessa população era de 700 milhões de pessoas, e\napresenta uma previsão para 2030, baseada em\ncrescimento linear no período de 2008 a 2030.\nem bilhões de pessoas previsão\n5,0\n5,0\n4,0\n3,5\n2,9\n3,0\n2,3\n2,0 1,7\n1,3\n1,0\n1,0\n0,7\n0\n1950 1960 1970 1980 1990 2000 2010 2020 2030\nAlmanaque Abril, 2008, p. 128 (com adaptações)\nDe acordo com o gráfico, a população urbana mundial em\n2020 corresponderá, aproximadamente, a quantos bilhões\nde pessoas?",
     "alternativas": {
-      "A": "4,00. B 4,10. C 4,15. D 4,25. E 4,50."
+      "A": "4,00.",
+      "B": "4,10.",
+      "C": "4,15.",
+      "D": "4,25.",
+      "E": "4,50."
     },
     "gabarito": "D",
     "anulada": false,
@@ -1470,9 +1481,7 @@
     ],
     "imagem": "img/regular_D1_CD1_Q045.png",
     "texto_fiel": false,
-    "alertas": [
-      "1 alternativas no texto (esperado 5); ver a imagem"
-    ],
+    "alertas": [],
     "fonte": {
       "prova": "https://download.inep.gov.br/educacao_basica/enem/provas/2008/2008_amarela.pdf",
       "gabarito": "docs/status/listas/gabaritos_1998_2008.json"
@@ -2047,7 +2056,11 @@
     "lingua_estrangeira": null,
     "enunciado": "Suponha que o universo tenha 15 bilhões de anos\nde idade e que toda a sua história seja distribuída ao longo\nde 1 ano — o calendário cósmico —, de modo que cada\nsegundo corresponda a 475 anos reais e, assim, 24 dias\ndo calendário cósmico equivaleriam a cerca de 1 bilhão de\nanos reais. Suponha, ainda, que o universo comece em\n1.º de janeiro a zero hora no calendário cósmico e o tempo\npresente esteja em 31 de dezembro às 23 h 59 min 59,99 s.\nA escala abaixo traz o período em que ocorreram alguns\neventos importantes nesse calendário.\norigem do\norigem do universo sistema solar\n1/1 (9/9)\no e n a o e e e m o a b a m o a o h n u o h u o o g a m b o e e o b u u o m o b e o n m o b e e d\norigem de nossa\ngaláxia (24/1) início da vida\nna Terra\n(30/9)\nSe a arte rupestre\nrepresentada ao lado fosse\ninserida na escala, de\nacordo com o período em\nque foi produzida, ela\ndeveria ser colocada na\nposição indicada pela seta\nde número",
     "alternativas": {
-      "A": "1. B 2. C 3. D 4. E 5."
+      "A": "1.",
+      "B": "2.",
+      "C": "3.",
+      "D": "4.",
+      "E": "5."
     },
     "gabarito": "E",
     "anulada": false,
@@ -2058,9 +2071,7 @@
     ],
     "imagem": "img/regular_D1_CD1_Q063.png",
     "texto_fiel": false,
-    "alertas": [
-      "1 alternativas no texto (esperado 5); ver a imagem"
-    ],
+    "alertas": [],
     "fonte": {
       "prova": "https://download.inep.gov.br/educacao_basica/enem/provas/2008/2008_amarela.pdf",
       "gabarito": "docs/status/listas/gabaritos_1998_2008.json"

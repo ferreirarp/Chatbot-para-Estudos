@@ -31,8 +31,9 @@ Também aberto (correção, 20/12): 2009 regular D1 págs. 16 e 25 lidas como 1 
 **Pendências da back (sugestão de ordem):**
 1. **FEITO em 20/12.** 1998-2008: montar os textos compartilhados ("Texto para as questões ...", 2005-2008), hoje só ligados por id
    (`estruturar_questoes.py` não aceita os anos antigos).
-2. 1998-2008: olhar as questões sem 5 alternativas no texto (inclui 2007 Q31-Q33 e Q39-Q41: divisão trocada,
-   a Q31 e a Q39 saem vazias e o texto delas, com "Questão 31"/"Questão 39", fica na Q33/Q41) (por ano: 98 61/63, 99 54, 00 55, 01 60, 02 49,
+2. **FEITA em grande parte em 20/12** (entrada "20/12/2026 (back): 1998-2008, alternativas na mesma linha").
+   Sobra: 2007 Q31-Q33 e Q39-Q41 (divisão trocada: a Q31 e a Q39 saem vazias e o texto delas, com
+   "Questão 31"/"Questão 39", fica na Q33/Q41) e as 12 com "alternativa sem texto" (desenho), à mão ou à vista. (por ano: 98 61/63, 99 54, 00 55, 01 60, 02 49,
    03 60, 04 52, 05 45, 06 54, 07 53, 08 56) e as 7 "alternativa E longa".
 3. **FEITO em 20/12** (aviso em `download.md`; pedido à front em `problemas-front-back.md`). Pedido da download (19/12): tipo de aplicação `segunda` ("2ª aplicação") para a 2016
    2ª aplicação (dez./2016), como a `terceira` de 2014; detalhes na entrada "pedido da download: aplicação
@@ -47,6 +48,27 @@ Também aberto (correção, 20/12): 2009 regular D1 págs. 16 e 25 lidas como 1 
 **Avisos:** `aplicar.py` não conhece `texto_base` nem `*_textos_base.json`. O banco salvo não foi regerado
 (fica para o fechamento da revisão). PDFs em `.cache/enem` (fora do git): 1998-2008 em `<ano>/<ano>_amarela.pdf`.
 `auditar_habilidade.py` (revisão) ainda lê o caminho antigo da matriz (pedido em `revisao.md`).
+
+## 20/12/2026 (back): 1998-2008, alternativas na mesma linha (pendência 2)
+- Causa principal: alternativas curtas na mesma linha ("(A) I. (B) II. (C) III.") ou em grade (A e D numa linha,
+  B e E na outra); o extrator só via a letra no começo da linha. `partes_da_linha()` quebra a linha que começa
+  com letra nas outras letras dela ("(B)" de 1998-2005; letra em círculo de 2007-2008; letra isolada de 2006, só
+  na fonte das letras de alternativa, `FONTE_LETRA`, porque os rótulos A-E do desenho da 2006 Q10 têm outra
+  fonte). Depois da A, a montagem aceita as letras fora de ordem (grade).
+- Achados no caminho, também consertados:
+  (a) linha na fronteira entre duas questões entrava nas duas (o recorte do pdfplumber corta a caixa do caractere
+  e o centro mudava): agora cada caractere fica na questão onde está o centro, medido antes do recorte. Isso
+  tirou do começo de muitas questões a última linha da anterior e o cabeçalho "ENEM 2005", e acertou 2000 Q44-Q52
+  (o texto de cada uma estava empurrado para a seguinte);
+  (b) fim das alternativas (que acha o início da questão seguinte): margem = letra mais à esquerda; linha que
+  começa com letra ou sem palavras (índices "1 2 1 3", 2004 Q38) não é início de questão;
+  (c) alerta novo "alternativa sem texto (X)": letras achadas e texto vazio (alternativas em desenho).
+- Resultado (11 anos, 693 questões): com 5 alternativas de texto 599 → 661; com algum alerta 109 → 48; enunciado
+  vazio 5 → 3; "alternativa E longa" 7 → 7; "alternativa sem texto" 12 (alerta novo). Nenhuma questão que tinha 5
+  alternativas piorou. Mudaram 160 questões (2000: 41, 2005: 37); conferidas por amostra (as linhas que saíram do
+  começo de uma questão estavam duplicadas e continuam na anterior) e 8 imagens de questão à vista (o recorte
+  deixou de incluir o começo da seguinte). Textos compartilhados, habilidades e as outras imagens iguais.
+- 1998-2008 não têm edição em `edicoes.json`. Verificador: 651 → 598 pendências.
 
 ## 20/12/2026 (back): rótulo "Questão N" no texto (pendência 6)
 - Eram 3 causas, não 1: (a) estruturador, "Questão" e o número em linhas separadas (corpos 7 e 8 pt; 2009 D1 Q14

@@ -68,6 +68,19 @@ PERFIS = {
 MARCAS: dict[int, list[dict]] = {}  # página -> marcas aceitas (preenchido por achar_marcas)
 NUMEROS: dict[int, tuple] = {}  # questão -> (página, caixa do número), para tirar o número do texto
 ANO = 0  # ano em processamento
+# 2006: fonte das letras de alternativa (a mais comum no início das linhas de alternativa);
+# rótulos A-E de desenho (2006 Q10, outra fonte) não quebram a linha
+FONTE_LETRA = None
+
+
+def achar_fonte_letra(pdf) -> str | None:
+    cont = Counter()
+    for pg in pdf.pages:
+        for ln in pg.extract_text_lines(return_chars=True, strip=True):
+            cs = [c for c in ln["chars"] if c["text"].strip()]
+            if len(cs) > 1 and cs[0]["text"] in "ABCDE" and cs[1]["x0"] - cs[0]["x1"] > 4.5:
+                cont[cs[0]["fontname"]] += 1
+    return cont.most_common(1)[0][0] if cont else None
 _zonas_originais = E.zonas_da_pagina
 
 
@@ -239,7 +252,7 @@ def nao_e_pagina_de_redacao(pagina) -> bool:
 RE_ALT = re.compile(r"^\(([A-E])\)\s*(.*)$")
 
 
-def linhas_da_questao(pdf, q: dict) -> list[dict]:
+def linhas_da_questao(pdf, q: dict, dividir: bool = True) -> list[dict]:
     """Linhas de texto da questão, em ordem, com a letra da alternativa (se houver) e a posição.
     A letra vem como "(A)" (1998-2005), em fonte de letras em círculo (2007-2008) ou sozinha,
     com espaço largo depois (2006)."""
@@ -248,9 +261,13 @@ def linhas_da_questao(pdf, q: dict) -> list[dict]:
     for ip, r in q["pedacos"]:
         caixas_pag = [c for i, c in caixas if i == ip]
         # tira o número da questão (e o "Questão") do texto
-        pg = pdf.pages[ip].crop(r).filter(lambda o: o.get("object_type") != "char" or not any(
-            c[0] - 1 <= (o["x0"] + o["x1"]) / 2 <= c[2] + 1 and c[1] - 1 <= (o["top"] + o["bottom"]) / 2 <= c[3] + 1
-            for c in caixas_pag))
+        # caractere só entra se o centro dele está na região: a linha na fronteira entre duas
+        # questões (2000 Q44/Q45) entrava nas duas e empurrava o texto para a seguinte
+        # (filtra antes de recortar: o recorte corta a caixa do caractere na borda e o centro mudava)
+        pg = pdf.pages[ip].filter(lambda o: o.get("object_type") != "char" or (
+            r[0] <= (o["x0"] + o["x1"]) / 2 <= r[2] and r[1] <= (o["top"] + o["bottom"]) / 2 <= r[3]
+            and not any(c[0] - 1 <= (o["x0"] + o["x1"]) / 2 <= c[2] + 1 and c[1] - 1 <= (o["top"] + o["bottom"]) / 2 <= c[3] + 1
+                        for c in caixas_pag))).crop(r)
         for ln in pg.extract_text_lines(return_chars=True, strip=True):
             chars = [c for c in ln["chars"] if c["text"].strip()]
             if not chars:
@@ -265,8 +282,64 @@ def linhas_da_questao(pdf, q: dict) -> list[dict]:
                     modo == "circulo" and "circled" in c0["fontname"].lower()
                     or modo == "isolada" and chars[1]["x0"] - c0["x1"] > 4.5 and c0["x0"] - r[0] < 25):
                 letra, texto = c0["text"], texto[1:].strip()
+            if letra and dividir:
+                # alternativas curtas na mesma linha ("(A) I. (B) II. (C) III.") ou em grade
+                # (A e D numa linha, B e E na outra): a linha é quebrada nas outras letras
+                partes = partes_da_linha(pg, ln, chars, modo, r)
+                if len(partes) > 1:
+                    for k, (l2, t2, x2) in enumerate(partes):
+                        linhas.append({"texto": t2 if k else texto_ate(pg, ln, chars, partes, r),
+                                       "letra": l2 if k else letra, "ip": ip, "x0": x2, "top": ln["top"]})
+                    continue
             linhas.append({"texto": texto, "letra": letra, "ip": ip, "x0": c0["x0"], "top": ln["top"]})
     return linhas
+
+
+def _marcas_na_linha(chars, modo) -> list[tuple[int, int, str]]:
+    """(início, fim, letra) de cada letra de alternativa depois da 1ª, no meio da linha."""
+    marcas = []
+    for i, c in enumerate(chars):
+        if i == 0:
+            continue
+        t = c["text"]
+        if modo == "parenteses":
+            if t == "(" and i + 2 < len(chars) and chars[i + 1]["text"] in "ABCDE" and chars[i + 2]["text"] == ")":
+                marcas.append((i, i + 2, chars[i + 1]["text"]))
+        elif t in "ABCDE" and (
+                modo == "circulo" and "circled" in c["fontname"].lower()
+                or modo == "isolada" and c["x0"] - chars[i - 1]["x1"] > 4 and i + 1 < len(chars)
+                and chars[i + 1]["x0"] - c["x1"] > 4.5 and c["fontname"] == chars[0]["fontname"] == FONTE_LETRA):
+            marcas.append((i, i, t))
+    # só vale se as letras forem diferentes entre si e da 1ª (senão é texto comum)
+    letras = [m[2] for m in marcas]
+    return marcas if len(set(letras)) == len(letras) else []
+
+
+def _texto_entre(pg, ln, x0, x1, r) -> str:
+    caixa = (max(r[0], x0), max(r[1], ln["top"] - 1), min(r[2], x1), min(r[3], ln["bottom"] + 1))
+    if caixa[2] - caixa[0] < 1:
+        return ""
+    return (pg.crop(caixa).extract_text() or "").replace("\n", " ").strip()
+
+
+def partes_da_linha(pg, ln, chars, modo, r) -> list[tuple[str, str, float]]:
+    """[(letra, texto, x0)] das alternativas que começam no meio da linha (a 1ª entra vazia,
+    o texto dela vem de texto_ate)."""
+    marcas = _marcas_na_linha(chars, modo)
+    if not marcas:
+        return []
+    partes = [(None, "", chars[0]["x0"])]
+    for k, (i, j, letra) in enumerate(marcas):
+        fim = chars[marcas[k + 1][0]]["x0"] - 0.5 if k + 1 < len(marcas) else r[2]
+        partes.append((letra, _texto_entre(pg, ln, chars[j]["x1"] + 0.5, fim, r), chars[i]["x0"]))
+    return partes
+
+
+def texto_ate(pg, ln, chars, partes, r) -> str:
+    """Texto da 1ª alternativa da linha: depois da letra dela até a 2ª letra."""
+    modo = PERFIS[ANO]["alt"]
+    ini = chars[2]["x1"] + 0.5 if modo == "parenteses" else chars[0]["x1"] + 0.5
+    return _texto_entre(pg, ln, ini, partes[1][2] - 0.5, r)
 
 
 def fim_das_alternativas(pdf, q: dict) -> dict | None:
@@ -274,12 +347,20 @@ def fim_das_alternativas(pdf, q: dict) -> dict | None:
     continuação da alternativa ficam recuadas). Daí em diante o texto é da questão seguinte
     (texto de apoio dela, com ou sem título "Texto para as questões ..."). None se não houver."""
     atual, x_letra = None, None
+    # linhas quebradas nas letras do meio ("(A) 1. (B) 2. ... (E) 5." numa linha: o texto
+    # da linha seguinte, na margem, já é da questão seguinte; 2000 Q45 e Q51). Os rótulos
+    # A-E de desenho de 2006 (Q10) não quebram a linha (fonte da letra, FONTE_LETRA).
     for ln in linhas_da_questao(pdf, q):
         letra = ln["letra"]
         if letra and (atual is None and letra == "A" or atual and ord(letra) == ord(atual) + 1):
-            atual, x_letra = letra, ln["x0"]
+            # margem = a letra mais à esquerda (com as letras na mesma linha, a E fica no meio)
+            atual, x_letra = letra, ln["x0"] if x_letra is None else min(x_letra, ln["x0"])
             continue
-        if atual == "E" and ln["x0"] <= x_letra + 3:
+        # linha que começa com letra de alternativa (cópia da linha "(A) 1. (B) 2. ...", 2000
+        # Q44) não é o começo da questão seguinte
+        # e linha sem palavras (índices "1 2 1 3" de uma fórmula, 2004 Q38) também não
+        if atual == "E" and ln["x0"] <= x_letra + 3 and not letra \
+                and sum(ch.isalpha() for ch in ln["texto"]) >= 3:
             return ln
     return None
 
@@ -289,8 +370,9 @@ def texto_da_questao(pdf, q: dict) -> tuple[str, dict[str, str]]:
     corpo, alternativas, atual = [], {}, None
     for ln in linhas_da_questao(pdf, q):
         t, letra = ln["texto"], ln["letra"]
-        # só aceita a letra na sequência A, B, C, D, E (evita "A lei ..." no meio do enunciado)
-        if letra and (atual is None and letra == "A" or atual and ord(letra) == ord(atual) + 1):
+        # começa na letra A (evita "A lei ..." no meio do enunciado); depois dela, qualquer
+        # letra ainda não usada (alternativas em grade vêm na ordem A, D, B, E, C)
+        if letra and (atual is None and letra == "A" or atual and letra not in alternativas and letra > "A"):
             atual = letra
             alternativas[atual] = t
         elif atual:
@@ -315,6 +397,8 @@ def processar(ano: int, saida_raiz: Path) -> Path:
     # marcas, porque a marca de 2001 ("8888") depende delas.
     # Cópias ficam a até 0,7 pt; letras dobradas de verdade ("ll" de "William") a 1,2 pt ou mais.
     pdf.pages = [pg.dedupe_chars(tolerance=1.0) for pg in pdf.pages]
+    global FONTE_LETRA
+    FONTE_LETRA = achar_fonte_letra(pdf) if PERFIS[ano]["alt"] == "isolada" else None
     # troca, só durante este script, as funções do extrator atual que dependem da marca "QUESTÃO N"
     E.cabecalhos = cabecalhos_antigos
     E.e_pagina_de_redacao = nao_e_pagina_de_redacao
@@ -338,6 +422,10 @@ def processar(ano: int, saida_raiz: Path) -> Path:
         alertas = []
         if len(alternativas) != 5:
             alertas.append(f"{len(alternativas)} alternativas no texto (esperado 5)" + ("; ver a imagem" if visuais else ""))
+        elif any(not v for v in alternativas.values()):
+            # letras achadas, texto vazio: as alternativas são desenhos (ou o texto se perdeu)
+            vazias = "".join(k for k, v in sorted(alternativas.items()) if not v)
+            alertas.append(f"alternativa sem texto ({vazias})" + ("; ver a imagem" if visuais else ""))
         if not resposta:
             alertas.append("sem resposta no gabarito")
         if not enunciado:
