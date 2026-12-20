@@ -1,6 +1,6 @@
 # Situação: sessão correção (ENEM 2)
 
-## Para retomar depois do /clear (19/12/2026, depois da 2011 2ª aplicação)
+## Para retomar depois do /clear (20/12/2026, depois da 2009 regular)
 **Estado:** nada pendente na correção. Nada publicado (regra: só com a revisão completa e o sim da Roberta).
 - Questões **2011-2026** corrigidas. Revisão das **publicadas (2016-2026)** feita em 18/12: 28 questões corrigidas
   em `edicoes.json` (lista e método em `docs/status/listas/revisao_publicadas_2016_2026.md`).
@@ -8,7 +8,9 @@
 - **2014 3ª aplicação corrigida** em 18/12 (35 questões em `edicoes.json`; detalhe no fim do arquivo).
 - **2011 2ª aplicação corrigida** em 19/12 (32 questões em `edicoes.json`; detalhe no fim do arquivo).
 - Proposta de redação **2006** revisada e liberada (18/12, sem mudanças).
-- Banco `data/banco_questoes.js` regerado em 19/12: 6305 questões (6120 + 185 da 2011 2ª), sem os anos não corrigidos.
+- **2009 regular D1/D2 corrigida** em 20/12 (detalhe no fim do arquivo) e liberada em `provas_liberadas.txt`.
+- Banco `data/banco_questoes.js` regerado em 20/12: 6485 questões (6305 + 180 de 2009), sem os anos não corrigidos.
+- **2010 parada, com a back** (pedido de 20/12 em `docs/status/back.md`). **Próximo: 1998-2008** (pedido da back de 20/12).
 
 **Próximo passo (quando houver):** corrigir o que o download marcar "pronto para correção" em `docs/status/download.md`
 — **2010 (regular e 2ª aplicação) e 2009 regular: PRONTOS (back, 20/12; ver "Pedido da back (20/12/2026)" abaixo)** (defeitos recorrentes no extrator; pedidos em
@@ -280,3 +282,11 @@ Ordem de trabalho do `CLAUDE.md`: revisar → comentários → revisar comentár
   têm alternativas em figura); 7 "alternativa E longa" (1999 Q25, Q38; 2000 Q47; 2001 Q29; 2007 Q34, Q40; 2008 Q47); textos
   compartilhados ("Texto para as questões ...", 2005-2008) só ligados por id, sem o texto montado (falta passo da back);
   habilidades marcadas `habilidade_conferir` (inferidas ou duvidosas no relatório do Inep). Extrator: `scripts/extrair_prova_antiga.py`.
+- 20/12/2026: **2009 regular D1 e D2 corrigida e liberada** (`2009/regular_D1_CD1` e `2009/regular_D2_CD7` em `provas_liberadas.txt`; banco regerado: 6485 questões; fora de 2009 só mudaram `dificuldade` e os comentários de 2014 já gravados pela sessão de fichas). Método: varredura do texto (cid, Rascunho, "_", cabeçalho, hífen, alternativa vazia, alertas), comparação texto × PDF com banco temporário, painéis das 65 questões com figura ou alerta, folha de contato dos 27 recortes novos, `checar.py 2009`. Correções em `edicoes.json` (data 2026-12-20):
+  - Crédito fora da figura e passado para texto: D1 Q022 Q078 Q086; D2 Q093 Q105 (também o título "La Vie en Rose") Q109 Q142 Q143 Q169.
+  - Texto ao lado da figura passado para texto: D1 Q039; D2 Q137 Q173. D1 Q019: 3 figuras novas (duas tabelas e a planta), nota "*Eletrodutos" e "Obs." em texto.
+  - Figuras: D1 Q028 figura repetida tirada; D1 Q036 alternativas-imagem recortadas de novo e "O" solto tirado; D1 Q084 mapa que faltava; D1 Q085 fotos sem legenda (legenda virou o texto das alternativas); D2 Q091 créditos das obras como texto das alternativas; D2 Q164 "(considere √3/3 = 0,58)" em texto e figura quebrada tirada; D2 Q179 duas linhas de fórmula em texto (V_c, V_d, N_dia com "_").
+  - Alternativas: D2 Q144 E e Q148 E (eram imagem com "Rascunho") em texto; D2 Q171 A-C e Q174 A-E reescritas em texto; D1 Q034 E " adubo." repetido tirado; hífen de fim de linha em D1 Q061 A, Q064 B, D2 Q129 D.
+  - Mantidos como estão: D2 Q172 (nota da tabela dentro da figura), D2 Q086 ";" (vem do PDF), D1 Q073 (borrão do PDF), D2 Q143 linha FONTE (está na imagem). D2 Q101 é anulada (sem gabarito).
+  - **Regra dos 3:** crédito na figura (9), texto ao lado da figura (3) e fórmula como figura (3) foram corrigidos à mão; registrados para a back em `problemas-front-back.md` (Back, 20/12).
+  - Não feito: amostra visual das questões só de texto que a comparação não acusou. **Nada publicado.**
