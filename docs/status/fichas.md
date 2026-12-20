@@ -142,7 +142,8 @@
   - Prova inteira: nenhuma divergência de gabarito em 90 questões; varredura sem recados internos no texto do aluno.
   - **Para a revisão olhar primeiro:** Q34 (usinas nomeadas a partir de pontos sem legenda), Q61 (árvore 2 × 5), Q55 B (origem do 17 280
     não identificada; a ficha diz isso).
-  - **Retomar aqui (próxima prova):** 2014 regular D2 (CD7), Q91-180. Criar `r2014reg_D2_comum.py` (copiar o do D1 trocando
-    `2014_regular_D1_CD1`/`primeiro-dia`/prefixos `d14d1` → D2/`segundo-dia`/`d14d2`) e seguir em lotes de 10 com
-    `python3 scripts/fichas_enem/ver.py 2014-regular-D2-CD7 91 100`. No D2 há língua estrangeira (Q91-95, inglês e espanhol: chaves
-    "91-ingles", "91-espanhol" etc.) e Matemática (refazer contas em Python).
+- 20/12/2026: **2014 regular D2 (CD7): fichas de língua estrangeira escritas** (Q91-95, inglês e espanhol = 10 fichas).
+  Scripts: `scripts/fichas_enem/r2014reg_D2_comum.py` (cópia do D1 com `_qid`/`rotulo` aceitando "91-ingles"; prefixos `d14d2`...)
+  e `r2014reg_D2_lote01_Q091_095_LE.py`. `comentarios.py`: 0 erro. Descomplica e Assaad nas 10; sem Agatha. Nenhuma divergência.
+  - **Retomar aqui:** lote 2 (Q96-105, Linguagens) com `python3 scripts/fichas_enem/ver.py 2014-regular-D2-CD7 96 105`.
+    Assaad do D2: título "Questão NN, caderno azul do ENEM 2014" com `?p=29xxx`. Tópicos LC: ver `data/enem/taxonomia.json` (área LC).
