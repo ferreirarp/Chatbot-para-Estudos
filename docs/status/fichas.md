@@ -217,4 +217,5 @@
   - **2014 reaplicação D2 completo: 95 chaves (100 fichas com inglês e espanhol).**
 - **2014 terceira aplicação, 1º dia (CD3):** comum `r2014ter_D1_comum.py` (só Assaad e Agatha; o Descomplica não cobre a 3ª aplicação).
   - Lote 1 (Q1-10, Humanas): `r2014ter_D1_lote01_Q001_010.py`. Assaad em todas; Agatha em 4, 6 e 10. Q7: letra não vista no resumo da Assaad (`sem_letra=True`).
-  - **Retomar aqui:** lote 2 (Q11-20) com `python3 scripts/fichas_enem/ver.py 2014-terceira-D1-CD3 11 20`.
+  - Lote 2 (Q11-20, Humanas): `r2014ter_D1_lote02_Q011_020.py`. Assaad em todas; Agatha na 17 (título do Agatha com número 13, texto igual). Q13 e Q19: letra não vista nos resumos (`sem_letra=True`); na Q13 usei o endereço por extenso, porque o `?p=40193` aparece com título de propaganda.
+  - **Retomar aqui:** lote 3 (Q21-30) com `python3 scripts/fichas_enem/ver.py 2014-terceira-D1-CD3 21 30`.
