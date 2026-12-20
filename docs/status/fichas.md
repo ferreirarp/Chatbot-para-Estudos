@@ -200,4 +200,5 @@
     é a refração nas camadas de ar (gabarito A) e registra isso para o professor. 50 fichas conferidas (recursos e fonte).
   - Lote 6 (Q51-60): 10 fichas (Natureza), `r2014rea_D1_lote06_Q051_060.py`. Todas com Descomplica e Assaad, sem divergência de gabarito. Q57: origens dos distratores refeitas em Python (59, 493, 987, 2 960). Verificador: 4885 fichas, 0 erro.
   - Lote 7 (Q61-70): 10 fichas (Natureza), `r2014rea_D1_lote07_Q061_070.py`. Todas com Descomplica e Assaad (Q67 também Agatha), sem divergência de gabarito. Distratores sem conta identificada: Q63 E (5,01) e Q66 D (1 632). Verificador: 4895 fichas, 0 erro.
-  - **Retomar aqui:** lote 8 (Q71-80) com `python3 scripts/fichas_enem/ver.py 2014-reaplicacao-D1-CD3 71 80`.
+  - Lote 8 (Q71-80): 10 fichas (Natureza), `r2014rea_D1_lote08_Q071_080.py`. Todas com Descomplica e Assaad (Q72 e Q76 também Agatha), sem divergência de gabarito. Distratores sem conta identificada: Q73 B (0,17 Ω) e Q79 C e D (0,40 e 0,50 m/s). Verificador: 4905 fichas, 0 erro.
+  - **Retomar aqui:** lote 9 (Q81-90) com `python3 scripts/fichas_enem/ver.py 2014-reaplicacao-D1-CD3 81 90`.
