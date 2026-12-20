@@ -59,8 +59,9 @@ Também aberto (correção, 20/12): 2009 regular D1 págs. 16 e 25 lidas como 1 
   antiga: 2012 PPL D2 e 2014 3ª apl. D2 diferem da extração atual em outras questões e não foram sobrescritos.
   Q96, Q99 e Q100 têm edição manual em `edicoes.json` que substitui esses campos (continua valendo). A figura
   `reaplicacao_D2_CD6_Q096_f1.png` (citada na edição) é a mesma pintura, agora sem a borda de cima cortada.
-- **Falta:** conferência de todas as 72 provas de 2009+ (código antigo × novo), rodando no rascunho da sessão
-  quando este commit foi feito; resultado anotado abaixo quando terminar.
+- Conferência completa (20/12): as 72 provas de 2009-2026 (79 arquivos), código antigo × novo: mudam só as 5
+  questões; imagens iguais, menos 2 (a da Q96 acima e 2009 D1 `regular_D1_CD1_Q039_f1.png`, que perdeu a faixa
+  "Questão 39" no topo do recorte; trocada no repositório).
 - Verificador: 656 → 651 pendências.
 
 ## 20/12/2026 (back): 2009 reextraído — pedido da correção (pág. 16 e 25; faixa "Questão N")
