@@ -115,5 +115,20 @@
     Q31, 39, 40. Nenhuma divergência de gabarito. Figuras conferidas: Q34, 36, 37, 38.
   - Q34: os três pontos (PA, RO, litoral sul do RJ) foram lidos como usinas (Belo Monte, rio Madeira, Angra); o Descomplica
     confirma "RJ, RO e PA, áreas produtoras de energia", mas não nomeia as usinas. Conferir na revisão.
-  - **Retomar aqui:** lote 5 (Q41-45, fim de Ciências Humanas, e Q46-50, começo de Ciências da Natureza) com
-    `python3 scripts/fichas_enem/ver.py 2014-regular-D1-CD1 41 50`. Em CN, refazer as contas em Python (regras 6 e 7).
+- 20/12/2026: **2014 regular D1: fichas Q41-50 escritas** (`r2014reg_D1_lote05_Q041_050.py`; Q41-45 CH, Q46-50 CN).
+  `comentarios.py`: 0 erro.
+  - Links: Descomplica nas 10; Assaad nas 10 (Q42-50 em sequência `?p=27648`...`27640`; Q41 `?p=27638` confirmado pelo resumo);
+    Agatha em 9 (falta só Q42). Nenhuma divergência de gabarito. Figuras conferidas: Q45 (charge de Agostini), Q48 (ciclo do cloro).
+  - Conta refeita em Python: Q46 (haste de aço, +10 °C → período 0,006% maior, ~5 s/dia).
+- 20/12/2026: **2014 regular D1: fichas Q51-60 escritas** (`r2014reg_D1_lote06_Q051_060.py`, CN). `comentarios.py`: 0 erro.
+  - Links: Descomplica, Assaad e Agatha nas 10. Nenhuma divergência de gabarito. Figuras conferidas: Q54, 55, 57, 59.
+  - Contas refeitas em Python: Q54 (soma dos saturados), Q55 (12 L/min × 960 min; distratores), Q56 (reduções entre os pares de
+    teores; E = S10), Q57 (Req R/2 × 3R/2; tensão na lâmpada 1 V × V/3), Q59 (ddp Sn +0,16 V).
+  - Q55 B (17 280): uma resolução na busca dizia "18 L/min em 8 mca", mas o gráfico dá ~13,7; a ficha diz que nenhum erro comum
+    explica bem esse valor (regra 6).
+- 20/12/2026: **2014 regular D1: fichas Q61-70 escritas** (`r2014reg_D1_lote07_Q061_070.py`, CN). `comentarios.py`: 0 erro.
+  - Links: Descomplica, Assaad e Agatha nas 10. Nenhuma divergência de gabarito. Figuras conferidas: Q61, 62, 63, 64 (6 desenhos),
+    65 (5 grupos), 69.
+  - Contas refeitas em Python: Q64 (quantidade de movimento e energia em D e E), Q68 (30° → 20,9° e 15,3°), Q70 (pH 4).
+  - Q61 (dificílima): a escolha entre árvores 2 e 5 depende de "cera = Cerrado, espinhos = semiárido"; conferir na revisão.
+  - **Retomar aqui:** lote 8 (Q71-80) com `python3 scripts/fichas_enem/ver.py 2014-regular-D1-CD1 71 80`.
