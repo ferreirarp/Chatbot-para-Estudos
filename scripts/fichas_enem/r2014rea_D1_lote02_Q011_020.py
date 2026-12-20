@@ -9,19 +9,19 @@ AG = "https://projetoagathaedu.com.br/resolucao-questoes-enem/"
 # Links vistos nos resultados de busca desta sessão (WebSearch, 20/12/2026).
 # Q12: a resolução do Projeto Agatha indica a letra A (gabarito oficial D) e ficou fora dos recursos.
 # Q19: a resolução da Plataforma Assaad indica a letra A (gabarito oficial C) e ficou fora dos recursos.
-registrar(11, "justica-e-primeira-virtude-das-instituicoes-sociais-como-verdade-o-e-dos-sistemas/", AS + "?p=26899")
-registrar(12, "sendo-os-homens-por-natureza-todos-livres-iguais-e-independentes/", AS + "?p=26901")
-registrar(13, "introducao-da-organizacao-cientifica-taylorista-trabalho-e-sua-fusao-com-o-fordismo/", AS + "?p=26902",
+registrar("11", "justica-e-primeira-virtude-das-instituicoes-sociais-como-verdade-o-e-dos-sistemas/", AS + "?p=26899")
+registrar("12", "sendo-os-homens-por-natureza-todos-livres-iguais-e-independentes/", AS + "?p=26901")
+registrar("13", "introducao-da-organizacao-cientifica-taylorista-trabalho-e-sua-fusao-com-o-fordismo/", AS + "?p=26902",
           AG + "sociologia/trabalho-1/12-enem-ppl-enem-2014-a-introducao-da-organizacao-cientifica-taylorista-do-trabalho-e-sua-fusao-com-o-fordismo.php")
-registrar(14, "nas-ultimas-decadas-tem-se-observado-um-incremento-no-comercio-entre-o-brasil-e-china/", AS + "?p=26908")
-registrar(15, "variacao-numero-de-imigrantes-internacionais-no-brasil-verificada-pela-analise-grafico/", AS + "?p=26907")
-registrar(16, "trajetorias-de-participacao-das-regioes-sudeste-e-nordeste-apresentadas-no-mapa/",
+registrar("14", "nas-ultimas-decadas-tem-se-observado-um-incremento-no-comercio-entre-o-brasil-e-china/", AS + "?p=26908")
+registrar("15", "variacao-numero-de-imigrantes-internacionais-no-brasil-verificada-pela-analise-grafico/", AS + "?p=26907")
+registrar("16", "trajetorias-de-participacao-das-regioes-sudeste-e-nordeste-apresentadas-no-mapa/",
           AS + "questao-16-caderno-branco-3-do-enem-2014-ppl/")
-registrar(17, "em-janeiro-de-1928-tarsila-queria-dar-um-presente-de-aniversario-especial-ao-seu-marido/", AS + "?p=26927")
-registrar(18, "mitologia-comparada-surge-no-seculo-xviii-essa-tendencia-influenciou/", AS + "?p=26934")
-registrar(19, "areas-em-estabelecimento-de-atividades-economicas-sempre-se-colocaram/",
+registrar("17", "em-janeiro-de-1928-tarsila-queria-dar-um-presente-de-aniversario-especial-ao-seu-marido/", AS + "?p=26927")
+registrar("18", "mitologia-comparada-surge-no-seculo-xviii-essa-tendencia-influenciou/", AS + "?p=26934")
+registrar("19", "areas-em-estabelecimento-de-atividades-economicas-sempre-se-colocaram/",
           agatha=AG + "historia/colonia-1/32-enem-ppl-2014-areas-em-estabelecimento-de-atividades-economicas-sempre-se-colocaram-como-grande.php")
-registrar(20, "em-dezembro-de-1945-comecou-uma-greve-de-dois-meses-no-principal/", AS + "?p=26939",
+registrar("20", "em-dezembro-de-1945-comecou-uma-greve-de-dois-meses-no-principal/", AS + "?p=26939",
           AG + "historia/contemporanea-3/02-enem-2014-ppl-em-dezembro-de-1945-comecou-uma-greve-de-dois-meses-no-principal-porto-da-africa.php")
 
 ORG = "Formas de organização social, movimentos sociais, pensamento político e ação do Estado"
