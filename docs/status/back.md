@@ -1,59 +1,49 @@
 ## RESUMO PARA RETOMAR (sessão back de 18-20/12/2026; ler antes de continuar)
-**Feito nesta sessão (detalhes nas entradas abaixo, mais novas primeiro):**
-1. `gerar_banco.py` só inclui provas de `data/enem/provas_liberadas.txt` (a correção edita a lista).
-2. Várias matrizes de habilidades: `data/matrizes/enem2009.json` (atual) e `enem1998.json` (5 competências,
-   21 habilidades); a habilidade no banco leva `matriz` (e `competencias` na de 1998).
-3. Provas de 1998-2008: extrator à parte `scripts/extrair_prova_antiga.py` (não muda o atual); gravadas em
-   `data/enem/<ano>/regular_D1_CD1.json` com `area: null` (decisão da Roberta) e habilidade em `oficial/`.
-   Ainda fora de `provas_liberadas.txt` (pedido à correção). Pedido à front em `problemas-front-back.md`.
+**Estado:** a back parou em 20/12 por decisão da Roberta. Tudo commitado e enviado. Nada publicado.
 
-**Decisões da Roberta nesta sessão:** lista de provas liberadas no banco; várias matrizes (pasta
-`data/matrizes/`, campo `matriz`); extrator à parte para 1998-2008 (sem mudar o atual); prova de 1998-2008
-como `regular_D1_CD1` com `area: null`. Nada publicado.
+**Pedidos abertos da correção (fazer primeiro, nesta ordem sugerida):**
+1. "Pedido da correção (20/12/2026): 2010" (logo abaixo): 1º parágrafo depois do "Questão N" salvo como figura junto
+   com a ponta da faixa cinza do cabeçalho; dezenas de questões nos 4 cadernos (inclui 2ª apl. D1 Q058 e D2 Q111, que
+   eu tinha deixado para a mão: a correção mostrou que são 3+, então é script). Correção de 2010 PARADA. Suspeita
+   (não testada): a faixa em degradê não é descartada em 2010; ver a `FOLGA_CABECALHO` de 2009.
+2. "Pedido da correção (20/12/2026): 1998-2008" (logo abaixo): recorte da imagem da questão — faixa "ENEM/98" no topo
+   (1998), alternativa E cortada embaixo, texto de apoio compartilhado só na 1ª questão (e o da seguinte no pé da
+   anterior), faixa "RASCUNHO" no recorte (2006-2008). 1998 PARADA.
+Ao terminar cada um: marcar "pronto para correção" em `docs/status/correcao.md`, com os nomes de figura que mudarem.
 
-**Já feito (não refazer):** o conserto dos textos de apoio de 2001 no extrator antigo está PRONTO (20/12, commit
-"Extrator 1998-2008: texto de apoio antes do número..."): linha sem número abre a questão seguinte e, em todos
-os anos, o texto depois da alternativa E que volta à margem passa para a questão seguinte.
+**Feito em 20/12 (detalhes nas entradas datadas abaixo, mais novas primeiro):**
+- Tipo de aplicação `segunda` (2ª aplicação de 2016).
+- 2010 reextraído: faixas da borda, rótulos escondidos (Courier, "MT - PROVA I", "Rascunho"), alternativas
+  desalinhadas (leitura linha a linha, `ALTERNATIVAS_POR_LINHA`), imagem que passa da página. Só perfis de 2010.
+- 2009 reextraído: colunas deslocadas (p. 5, 16, 25; `CORREDOR_DE_RESERVA`), divisória desenhada como retângulo,
+  faixa "Questão N" como 1ª figura (`FOLGA_CABECALHO` 4 pt; 54 → 0). Só perfil de 2009.
+- Rótulo "Questão N" fora do texto (2009 D1 Q14 Q83; 2012 PPL D2 Q96; 2014 3ª D2 Q99 Q100); conferido em 72 provas.
+- 1998-2008: textos compartilhados de 2005-2008 (`gravar_textos_base()`); negrito falso (`dedupe_chars`); alternativas
+  na mesma linha e em grade; linha da fronteira entre questões; divisória mais alta (2007 Q31-Q41). 5 alternativas de
+  texto: 599 → 665 de 693. Alerta novo "alternativa sem texto".
+- `.gitignore` (`data/redacao/pacotes/`), `gerar_banco.py` (`completar_caminhos()` nas edições), `regra10.py` (faixa).
+- Pedido escrito em `docs/status/correcao.md` ("Pedido da back (20/12/2026)"): a correção já respondeu com os 2 pedidos acima.
+- Sempre conferido: código antigo × novo nos outros anos (2009-2026 e 1998-2008) sem mudança fora do alvo.
 
-**Parada em 20/12/2026 por decisão da Roberta.** Feito na sessão: tipo `segunda`; 2010 e 2009 reextraídos (prontos
-para correção); textos compartilhados 2005-2008; 1998-2008 com 5 alternativas 599 → 665 de 693; rótulo "Questão N";
-`.gitignore`, caminhos das edições, faixa no `regra10.py`. Abertas (grandes, em anos já corrigidos à mão): pendência 5
-(extrator 2011-2015) e recortes de figura 2021-2026. À mão (correção): 2010 2ª apl. D1 Q58, D2 Q111.
+**Decisões da Roberta (18-20/12):** lista de provas liberadas; várias matrizes (`data/matrizes/`, campo `matriz`);
+extrator à parte para 1998-2008; prova de 1998-2008 como `regular_D1_CD1` com `area: null`; ordem de 20/12 (segunda →
+2010 → textos de 1998-2008) cumprida; back parada no fim de 20/12.
 
-**Próximo passo exato (histórico):** ordem da Roberta (20/12): (1) tipo `segunda` — FEITO; (2) defeitos de 2010 (pendência 4) —
-FEITO em 20/12 (entrada "20/12/2026 (back): 2010 reextraído" abaixo); (3) textos compartilhados de 1998-2008
-(pendência 1) — FEITO em 20/12 (entrada "20/12/2026 (back): textos compartilhados de 2005-2008"). Ordem da Roberta
-cumprida. Depois, a Roberta escolheu o pedido de 2009 da correção — FEITO em 20/12 (entrada "20/12/2026 (back):
-2009 reextraído"). Próximo da back: pendência 2 (1998-2008 sem 5 alternativas), esperando o sim da Roberta.
-Plano da etapa 2 (2010), ainda não começado: consertar no `extrair_prova_regular.py` os 4 defeitos do pedido da
-correção — (a) 2ª linha da alternativa indo para a seguinte, (b) "Rascunho" na alternativa E, (c) "_" de linha
-sublinhada no texto, (d) rodapé e números soltos — só nos perfis de 2010 ("2010a", "2010b", "2010r", com
-`ate_ano` 2010), testar num caderno de 2010 e comparar com `scripts/ferramentas/comparar_extracao` em 2011+
-(nenhuma questão pode mudar). Ao terminar, marcar "pronto para correção" no pedido de 2010.
-Também aberto (correção, 20/12): 2009 regular D1 págs. 16 e 25 lidas como 1 coluna e a faixa "Questão N" como
-1ª figura em 53 questões de 2009 (entrada "Pedido da sessão correção (20/12/2026): 2009" abaixo).
+**Próximo passo exato:** com o sim da Roberta, o "Pedido da correção (20/12/2026): 2010" (só perfis de 2010; testar num
+caderno; conferir 2009 e 2011+ idênticos; ver as figuras que mudarem). Depois o de 1998-2008.
 
-**Pendências da back (sugestão de ordem):**
-1. **FEITO em 20/12.** 1998-2008: montar os textos compartilhados ("Texto para as questões ...", 2005-2008), hoje só ligados por id
-   (`estruturar_questoes.py` não aceita os anos antigos).
-2. **FEITA em grande parte em 20/12** (entrada "20/12/2026 (back): 1998-2008, alternativas na mesma linha").
-   2007 Q31-Q41 (divisão trocada) FEITO em 20/12 (entrada "20/12/2026 (back): 2007, divisória das colunas").
-   Sobram as 12 com "alternativa sem texto" (desenho) e as 5 "alternativa E longa": conferência à vista, não script.
-3. **FEITO em 20/12** (aviso em `download.md`; pedido à front em `problemas-front-back.md`). Pedido da download (19/12): tipo de aplicação `segunda` ("2ª aplicação") para a 2016
-   2ª aplicação (dez./2016), como a `terceira` de 2014; detalhes na entrada "pedido da download: aplicação
-   nova para 2016 2ª aplicação" abaixo. O código ainda não tem `segunda`.
-4. **FEITO em 20/12 (pronto para correção).** Pedido da correção (19/12): defeitos recorrentes do extrator em 2010 (correção de 2010
-   parada esperando a back); entrada "Pedido da sessão correção (19/12/2026): 2010" abaixo.
-6. **FEITO em 20/12** (entrada "20/12/2026 (back): rótulo Questão N no texto"), menos 2007 Q33 Q41, que são
-   divisão trocada das questões 31-33 e 39-41 (vai para a pendência 2).
-5. Antigas do resumo anterior: divisória recusada (2011 D2 p. 4, 2013 PPL D2 p. 22, 2015 PPL D1 p. 28);
-   páginas sem linha divisória em 2011-2015. Texto como figura sob "Questão N" (2010 2ª aplic. D1 Q58, D2 Q111):
-   conferido em 20/12, continua (o enunciado e a faixa do cabeçalho saem como uma figura só); 2 questões → à mão,
-   pela correção.
+**Outras pendências da back (grandes, em anos já corrigidos à mão; a Roberta decide):** divisória recusada (2011 D2
+p. 4, 2013 PPL D2 p. 22, 2015 PPL D1 p. 28) e páginas sem divisória em 2011-2015; recortes de figura de 2021-2026
+(linha de texto no topo, figura larga partida). Sem script (correção, à vista): 12 "alternativa sem texto" e 5
+"alternativa E longa" de 1998-2008.
 
-**Avisos:** `aplicar.py` não conhece `texto_base` nem `*_textos_base.json`. O banco salvo não foi regerado
-(fica para o fechamento da revisão). PDFs em `.cache/enem` (fora do git): 1998-2008 em `<ano>/<ano>_amarela.pdf`.
-`auditar_habilidade.py` (revisão) ainda lê o caminho antigo da matriz (pedido em `revisao.md`).
+**Ferramentas de conferência** (rascunho da sessão, não versionadas): rodar extrator+estruturador numa pasta fora do
+repositório com o código antigo e o novo e comparar JSON e imagens (como `scripts/ferramentas/comparar_extracao/`,
+com o gabarito tirado do JSON atual para 2009-2011 em vez dos microdados).
+
+**Avisos:** `aplicar.py` não conhece `texto_base` nem `*_textos_base.json`. O banco salvo não foi regerado (fica para o
+fechamento da revisão). PDFs em `.cache/enem` (fora do git; baixar com `scripts/ferramentas/baixar_provas.py`; 1998-2008
+em `<ano>/<ano>_amarela.pdf`). `auditar_habilidade.py` (revisão) ainda lê o caminho antigo da matriz (pedido em `revisao.md`).
 
 ## Pedido da correção (20/12/2026): 1998-2008 — recorte da imagem da questão (defeitos repetidos)
 Em 1998 a página mostra a **imagem inteira da questão** (49 de 63 têm `imagem`, sem `blocos`), então o recorte é o que o
