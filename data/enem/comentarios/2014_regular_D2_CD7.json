@@ -4253,5 +4253,1469 @@
    "https://plataformaassaad.com.br/?p=31799",
    "https://descomplica.com.br/gabarito-enem/questoes/2014/segundo-dia"
   ]
+ },
+ "156": {
+  "enunciado": "O projeto de uma garagem está na escala **1 : 100**. Nele, um armário em forma de paralelepípedo tem dimensões **3 cm, 1 cm e 2 cm**.\n\nA pergunta: qual será o volume real do armário, em centímetros cúbicos?",
+  "correta": "1. Escala 1 : 100: cada 1 cm do projeto vale **100 cm** na realidade.\n2. Dimensões reais: 3 × 100 = **300 cm**, 1 × 100 = **100 cm**, 2 × 100 = **200 cm**.\n3. Volume real: 300 × 100 × 200 = **6 000 000 cm³** (6 m³).\n\nAtalho: o volume no projeto é 6 cm³, e o volume é multiplicado por 100³ = 1 000 000. Resposta **E**.",
+  "distratores": {
+   "A": "6 cm³ é o volume **no projeto**, sem aplicar a escala.",
+   "B": "600 = 6 × 100: aplica a escala uma vez só, como se volume variasse como comprimento.",
+   "C": "6 000 = 6 × 1 000: o fator 10³ corresponderia a uma escala 1 : 10. Com 1 : 100, o fator do volume é 100³.",
+   "D": "60 000 = 6 × 100²: usa o fator de **área** (100²) em vez do fator de volume (100³)."
+  },
+  "dica": "Transforme cada medida do projeto em medida real antes de multiplicar. Ou lembre: se o comprimento é multiplicado por 100, o volume é multiplicado por 100 × 100 × 100.\n\nNa escala 1 : 100, comprimento ×100, área ×100², volume ×100³.",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 156 da prova azul do 2º dia do ENEM 2014 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2014/segundo-dia/o-condominio-de-um-edificio-permite-que-cada-proprietario-de-apartamento-construa-um-armario-em-sua/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   },
+   {
+    "titulo": "Resolução da questão 156 do ENEM 2014 (Projeto Agatha)",
+    "url": "https://projetoagathaedu.com.br/resolucao-algebra/grandezas-proporcionais/09-enem-2014-o-condominio-de-um-edificio-permite-que-cada-proprietario-de-apartamento-construa-um-armario.php",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Projeto Agatha"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos geométricos",
+    "topico": "grandezas, unidades de medida e escalas",
+    "subtopico": "Escala e volume: fator 100³"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos geométricos",
+    "topico": "comprimentos, áreas e volumes",
+    "subtopico": "Volume do paralelepípedo"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** aplicar a escala às três dimensões para obter o volume real.\n\n**O que facilita:** as medidas do projeto são números pequenos e a escala é redonda.\n\n**O que dificulta:** lembrar que o fator do volume é o cubo da escala; B e D atraem quem aplica o fator uma ou duas vezes.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H11 de Matemática e suas Tecnologias (utilizar a noção de escalas na leitura de representação de situação do cotidiano).\n\n**Habilidade na questão:** A H11 pede utilizar a noção de escalas na leitura de representação de situação do cotidiano; aqui o passo decisivo é aplicar a escala 1 : 100 a cada uma das três dimensões (ou usar o fator 100³) para obter o volume real.",
+   "em_sala": "Peça que a turma meça um móvel da sala, faça um desenho em escala 1 : 10 e compare o volume real com o do desenho (fator 1 000).",
+   "atualidades": "Projetos de arquitetura e plantas de imóveis usam escalas como 1 : 50 e 1 : 100; saber lê-las ajuda a conferir a área anunciada de um apartamento.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 156 da prova azul do 2º dia do ENEM 2014 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2014/segundo-dia/o-condominio-de-um-edificio-permite-que-cada-proprietario-de-apartamento-construa-um-armario-em-sua/",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Resolução comentada da questão 156, caderno azul do ENEM 2014 (Plataforma Assaad)",
+     "url": "https://plataformaassaad.com.br/?p=31811",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Resolução da questão 156 do ENEM 2014 (Projeto Agatha)",
+     "url": "https://projetoagathaedu.com.br/resolucao-algebra/grandezas-proporcionais/09-enem-2014-o-condominio-de-um-edificio-permite-que-cada-proprietario-de-apartamento-construa-um-armario.php",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2014/segundo-dia/o-condominio-de-um-edificio-permite-que-cada-proprietario-de-apartamento-construa-um-armario-em-sua/",
+   "https://plataformaassaad.com.br/?p=31811",
+   "https://projetoagathaedu.com.br/resolucao-algebra/grandezas-proporcionais/09-enem-2014-o-condominio-de-um-edificio-permite-que-cada-proprietario-de-apartamento-construa-um-armario.php",
+   "https://descomplica.com.br/gabarito-enem/questoes/2014/segundo-dia"
+  ]
+ },
+ "157": {
+  "enunciado": "Uma loja anotou a numeração dos sapatos com defeito. Tabela: **média 36**, **mediana 37**, **moda 38**. Para as cores, representou **branca por 0** e **preta por 1**; a média desses zeros e uns foi **0,45**. A loja vai deixar de vender a numeração e a cor com **mais reclamações**.\n\nA pergunta: que sapatos deixarão de ser encomendados?",
+  "correta": "1. **Numeração:** a que aparece mais vezes é a **moda**, **38**.\n2. **Cor:** a média de zeros e uns é a proporção de uns. Média 0,45 significa que **45%** dos sapatos com defeito eram pretos e **55%** brancos. A cor com mais reclamações é a **branca**.\n\nResposta **A**: branca e número 38.",
+  "distratores": {
+   "B": "37 é a **mediana**, não a numeração mais frequente.",
+   "C": "36 é a **média**, não a numeração mais frequente.",
+   "D": "Acerta a numeração, mas inverte a cor: 0,45 < 0,5 indica menos sapatos pretos (1) que brancos (0).",
+   "E": "Usa a mediana e inverte a cor."
+  },
+  "dica": "\"Maior número de reclamações\" é a medida que indica o valor mais frequente. E a média 0,45 diz que proporção dos sapatos é 1 (preto)?\n\nA média de uma lista de zeros e uns é a proporção de uns.",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 157 da prova azul do 2º dia do ENEM 2014 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2014/segundo-dia/uma-loja-que-vende-sapatos-recebeu-diversas-reclamacoes-de-seus-clientes-relacionadas-a-venda/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos de estatística e probabilidade",
+    "topico": "medidas de tendência central (médias, moda e mediana)",
+    "subtopico": "Moda como valor mais frequente"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos de estatística e probabilidade",
+    "topico": "medidas de tendência central (médias, moda e mediana)",
+    "subtopico": "Média de variável 0/1 como proporção"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** escolher a medida adequada (moda) e interpretar a média de uma variável 0/1 como proporção.\n\n**O que facilita:** a tabela já traz as três medidas.\n\n**O que dificulta:** perceber que a média de zeros e uns indica a proporção de uns; quem lê 0,45 como \"perto de 1\" escolhe preta.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H29 de Matemática e suas Tecnologias (utilizar conhecimentos de estatística e probabilidade como recurso para a construção de argumentação).\n\n**Habilidade na questão:** A H29 pede utilizar conhecimentos de estatística e probabilidade como recurso para a construção de argumentação; aqui o passo decisivo é argumentar com a moda (numeração mais frequente) e com a média 0,45 (55% de brancos) para decidir o que deixar de vender.",
+   "em_sala": "Peça que a turma codifique uma pergunta de sim/não da sala com 0 e 1, calcule a média e confira que ela é a proporção de \"sim\".",
+   "atualidades": "Lojas e fabricantes usam dados de devoluções e reclamações para decidir quais produtos manter; os sites de compra mostram essas estatísticas para o consumidor.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 157 da prova azul do 2º dia do ENEM 2014 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2014/segundo-dia/uma-loja-que-vende-sapatos-recebeu-diversas-reclamacoes-de-seus-clientes-relacionadas-a-venda/",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Resolução comentada da questão 157, caderno azul do ENEM 2014 (Plataforma Assaad)",
+     "url": "https://plataformaassaad.com.br/?p=31810",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2014/segundo-dia/uma-loja-que-vende-sapatos-recebeu-diversas-reclamacoes-de-seus-clientes-relacionadas-a-venda/",
+   "https://plataformaassaad.com.br/?p=31810",
+   "https://descomplica.com.br/gabarito-enem/questoes/2014/segundo-dia"
+  ]
+ },
+ "158": {
+  "enunciado": "A **sensibilidade** de um teste diagnóstico é a probabilidade de o resultado ser **positivo** quando o paciente **tem** a doença. Quadro de um teste aplicado em 200 pessoas:\n- doença presente: **95 positivos** e **5 negativos**;\n- doença ausente: **15 positivos** e **85 negativos**.\n\nA pergunta: qual é a sensibilidade do teste?",
+  "correta": "A sensibilidade olha só para quem **tem a doença**:\n1. Doentes: 95 + 5 = **100**.\n2. Desses, positivos: **95**.\n3. Sensibilidade = 95 ÷ 100 = **95,0%**.\n\nResposta **E**.",
+  "distratores": {
+   "A": "47,5% = 95 ÷ 200: divide pelo total de pessoas, e não só pelos doentes.",
+   "B": "85% = 85 ÷ 100 é a **especificidade** (negativos entre os sadios), não a sensibilidade.",
+   "C": "86,3% ≈ 95 ÷ 110: divide pelos positivos (é a chance de estar doente dado que o teste deu positivo).",
+   "D": "94,4% ≈ 85 ÷ 90: divide os sadios negativos pelo total de negativos (chance de estar sadio dado teste negativo)."
+  },
+  "dica": "A definição diz \"se o paciente estiver com a doença\": olhe só a coluna dos doentes. Quantos são? Quantos deram positivo?\n\nEm probabilidade condicional, o \"se\" define o grupo que vai no denominador.",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 158 da prova azul do 2º dia do ENEM 2014 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2014/segundo-dia/para-analisar-o-desempenho-de-um-metodo-diagnostico-realizam-se-estudos-em-populacoes-contendo/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos de estatística e probabilidade",
+    "topico": "noções de probabilidade",
+    "subtopico": "Probabilidade condicional: sensibilidade de teste diagnóstico"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos de estatística e probabilidade",
+    "topico": "representação e análise de dados",
+    "subtopico": "Leitura de tabela de dupla entrada"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** calcular uma probabilidade condicional a partir de uma tabela de dupla entrada.\n\n**O que facilita:** a definição de sensibilidade está no enunciado e as contas são simples.\n\n**O que dificulta:** escolher o denominador certo (doentes = 100); as quatro alternativas erradas são as outras razões possíveis da tabela.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H28 de Matemática e suas Tecnologias (resolver situação-problema que envolva conhecimentos de estatística e probabilidade).\n\n**Habilidade na questão:** A H28 pede resolver situação-problema que envolva conhecimentos de estatística e probabilidade; aqui o passo decisivo é restringir o cálculo ao grupo dos doentes, como manda a definição de sensibilidade.",
+   "em_sala": "Mostre que as quatro alternativas erradas são outras razões da mesma tabela (especificidade, valores preditivos) e discuta o que cada uma significa para um paciente.",
+   "atualidades": "Durante a pandemia de covid-19, a sensibilidade e a especificidade dos testes rápidos e do RT-PCR foram muito discutidas na imprensa.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 158 da prova azul do 2º dia do ENEM 2014 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2014/segundo-dia/para-analisar-o-desempenho-de-um-metodo-diagnostico-realizam-se-estudos-em-populacoes-contendo/",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Resolução comentada da questão 158, caderno azul do ENEM 2014 (Plataforma Assaad)",
+     "url": "https://plataformaassaad.com.br/?p=31809",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2014/segundo-dia/para-analisar-o-desempenho-de-um-metodo-diagnostico-realizam-se-estudos-em-populacoes-contendo/",
+   "https://plataformaassaad.com.br/?p=31809",
+   "https://descomplica.com.br/gabarito-enem/questoes/2014/segundo-dia"
+  ]
+ },
+ "159": {
+  "enunciado": "Um terreno retangular mede **11,5 m × 14 m**. Mudas de maçã devem ficar a pelo menos **3 m** umas das outras e das laterais do terreno, e as covas serão dispostas em **filas paralelas ao lado maior** (14 m).\n\nA pergunta: qual é o número máximo de mudas?",
+  "correta": "1. **Área útil:** as covas precisam ficar a 3 m das laterais. Sobra uma faixa de 14 − 6 = **8 m** por 11,5 − 6 = **5,5 m**.\n2. **Uma fila** ao longo dos 8 m: covas a cada 3 m → posições 0, 3 e 6 (a próxima, em 9, passaria de 8) → **3 mudas** por fila.\n3. **Filas intercaladas:** deslocando a fila seguinte 1,5 m para o lado, a distância entre covas de filas vizinhas é 3 m com as filas separadas por só 3 · √3/2 ≈ **2,6 m**. Nos 5,5 m cabem **3 filas** (0; 2,6; 5,2).\n4. A fila do meio, deslocada 1,5 m, fica nas posições 1,5; 4,5 e 7,5, ainda dentro dos 8 m: também tem 3 mudas.\n\nTotal: 3 × 3 = **9 mudas**. Resposta **C**.\n\n(Numa grade quadrada, com filas a 3 m, caberiam só 2 filas de 3, ou seja, 6 mudas, valor que não está entre as alternativas.)",
+  "distratores": {
+   "A": "Não identificamos a conta que leva a esse valor com os dados do enunciado.",
+   "B": "Não identificamos a conta que leva a esse valor com os dados do enunciado.",
+   "D": "12 = 4 × 3: divide 14 e 11,5 por 3 sem descontar a distância mínima às laterais.",
+   "E": "Não identificamos a conta que leva a esse valor com os dados do enunciado."
+  },
+  "dica": "Primeiro desconte 3 m de cada lateral. Depois pense: se a segunda fila for deslocada para o meio dos espaços da primeira, ela pode ficar mais perto do que 3 m?\n\nDisposição em triângulo (intercalada) aproveita melhor o espaço do que a grade quadrada.",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 159 da prova azul do 2º dia do ENEM 2014 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2014/segundo-dia/uma-pessoa-possui-um-espaco-retangular-de-lados-115-m-e-14-m-no-quintal-de-sua-casa-e-pretende/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos geométricos",
+    "topico": "comprimentos, áreas e volumes",
+    "subtopico": "Área útil e espaçamento mínimo"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos geométricos",
+    "topico": "relações métricas nos triângulos",
+    "subtopico": "Altura do triângulo equilátero no arranjo intercalado (3·√3/2)"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** organizar covas com espaçamento mínimo dentro de um retângulo, descontando a distância às bordas.\n\n**O que facilita:** o enunciado indica a direção das filas.\n\n**O que dificulta:** a grade quadrada dá 6, valor ausente das alternativas; chegar a 9 exige o arranjo intercalado, que o enunciado não descreve. A distância mínima às laterais também costuma ser esquecida (D).\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\nObservação: o INEP descartou esta questão do cálculo da nota (o modelo estatístico da TRI não convergiu para ela). Ela continua valendo como exercício.\n\n**Dados do INEP:** habilidade H13 de Matemática e suas Tecnologias (avaliar o resultado de uma medição na construção de um argumento consistente).\n\n**Habilidade na questão:** A H13 pede avaliar o resultado de uma medição na construção de um argumento consistente; aqui o passo decisivo é avaliar as medidas úteis (8 m × 5,5 m) e argumentar que o arranjo intercalado permite 3 filas de 3 mudas.",
+   "em_sala": "Dê à turma um retângulo de papel quadriculado em escala e moedas representando as covas; peça que testem a grade e o arranjo intercalado.",
+   "atualidades": "Pomares comerciais e reflorestamentos usam o plantio em quincôncio (covas intercaladas) para aproveitar melhor o terreno.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 159 da prova azul do 2º dia do ENEM 2014 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2014/segundo-dia/uma-pessoa-possui-um-espaco-retangular-de-lados-115-m-e-14-m-no-quintal-de-sua-casa-e-pretende/",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Resolução comentada da questão 159, caderno azul do ENEM 2014 (Plataforma Assaad)",
+     "url": "https://plataformaassaad.com.br/?p=31808",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2014/segundo-dia/uma-pessoa-possui-um-espaco-retangular-de-lados-115-m-e-14-m-no-quintal-de-sua-casa-e-pretende/",
+   "https://plataformaassaad.com.br/?p=31808",
+   "https://descomplica.com.br/gabarito-enem/questoes/2014/segundo-dia"
+  ]
+ },
+ "160": {
+  "enunciado": "Uma escada caracol tem um corrimão com cinco pontos **A, B, C, D, E** igualmente espaçados; **P, A e E** estão numa mesma reta vertical (E fica bem acima de A, uma volta completa depois). Uma pessoa sobe deslizando a mão de **A até D**.\n\nA pergunta: qual figura representa a projeção ortogonal, no piso, do caminho da mão? (As alternativas mostram: A, um arco de cerca de um quarto de circunferência; B, uma semicircunferência; C, um arco de três quartos de circunferência; D, um arco que termina enrolando para dentro; E, um traçado que se cruza formando um laço.)",
+  "correta": "1. O corrimão gira em torno do eixo da escada sempre à **mesma distância** dele: projetado no piso, vira um **arco de circunferência** (o raio não muda).\n2. Como E está bem acima de A, de A a E é **uma volta completa**, dividida em 4 partes iguais (A-B, B-C, C-D, D-E).\n3. De A até D são **3 partes**, ou seja, **3/4 de volta**.\n\nA projeção é um arco de **três quartos de circunferência**. Resposta **C**.",
+  "distratores": {
+   "A": "Um quarto de volta corresponde ao trecho de A até B.",
+   "B": "Meia volta corresponde ao trecho de A até C.",
+   "D": "O arco que se enrola para dentro tem raio variável (espiral); o corrimão gira a uma distância constante do eixo.",
+   "E": "Um traçado que se cruza indicaria mais de uma volta ou mudança de raio; de A a D são só 3/4 de volta."
+  },
+  "dica": "Olhe a escada de cima: o corrimão faz que desenho no chão? E, se de A a E é uma volta inteira, quanto é de A a D?\n\nProjeção ortogonal no piso é a \"sombra\" do objeto com a luz vindo bem de cima.",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 160 da prova azul do 2º dia do ENEM 2014 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2014/segundo-dia/o-acesso-entre-os-dois-andares-de-uma-casa-e-feito-atraves-de-uma-escada-circular-escada-caracol/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos geométricos",
+    "topico": "características das figuras geométricas planas e espaciais",
+    "subtopico": "Projeção ortogonal de uma hélice"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos geométricos",
+    "topico": "circunferências",
+    "subtopico": "Arco de 3/4 de circunferência"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** interpretar a projeção ortogonal de um corrimão em hélice sobre o plano do piso.\n\n**O que facilita:** as alternativas são visuais e diferentes entre si.\n\n**O que dificulta:** perceber que E está sobre A (uma volta inteira) e contar 3 das 4 partes; D atrai quem confunde hélice com espiral.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H6 de Matemática e suas Tecnologias (interpretar a localização e a movimentação de pessoas/objetos no espaço tridimensional e sua representação no espaço bidimensional).\n\n**Habilidade na questão:** A H6 pede interpretar a localização e a movimentação de pessoas/objetos no espaço tridimensional e sua representação no espaço bidimensional; aqui o passo decisivo é representar no plano o movimento em hélice como arco de circunferência de 3/4 de volta.",
+   "em_sala": "Enrole um barbante em espiral num rolo de papel-toalha, marque quatro pontos igualmente espaçados numa volta e observe a sombra com uma lanterna vinda de cima.",
+   "atualidades": "Programas de arquitetura e engenharia geram automaticamente as vistas de cima (plantas) de escadas e rampas a partir do modelo 3D.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 160 da prova azul do 2º dia do ENEM 2014 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2014/segundo-dia/o-acesso-entre-os-dois-andares-de-uma-casa-e-feito-atraves-de-uma-escada-circular-escada-caracol/",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Resolução comentada da questão 160, caderno azul do ENEM 2014 (Plataforma Assaad)",
+     "url": "https://plataformaassaad.com.br/?p=31807",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2014/segundo-dia/o-acesso-entre-os-dois-andares-de-uma-casa-e-feito-atraves-de-uma-escada-circular-escada-caracol/",
+   "https://plataformaassaad.com.br/?p=31807",
+   "https://descomplica.com.br/gabarito-enem/questoes/2014/segundo-dia"
+  ]
+ },
+ "161": {
+  "enunciado": "Um pesquisador testou 5 reagentes em 5 experimentos cada. Ele procura o reagente com **mais resultados acima da média** do próprio reagente. Resultados (experimentos 1 a 5):\n- Reagente 1: 1, 6, 6, 6, 11\n- Reagente 2: 0, 6, 7, 6, 5\n- Reagente 3: 2, 3, 8, 10, 11\n- Reagente 4: 2, 4, 7, 8, 12\n- Reagente 5: 1, 2, 9, 10, 11\n\nA pergunta: qual reagente atende ao pesquisador?",
+  "correta": "Calcule a média de cada reagente e conte os resultados acima dela:\n- R1: média 30 ÷ 5 = **6**; acima de 6: só o 11 → **1**.\n- R2: média 24 ÷ 5 = **4,8**; acima: 6, 7, 6, 5 → **4**.\n- R3: média 34 ÷ 5 = **6,8**; acima: 8, 10, 11 → **3**.\n- R4: média 33 ÷ 5 = **6,6**; acima: 7, 8, 12 → **3**.\n- R5: média 33 ÷ 5 = **6,6**; acima: 9, 10, 11 → **3**.\n\nO reagente **2** tem mais resultados acima da média. Resposta **B**.",
+  "distratores": {
+   "A": "R1 tem três resultados **iguais** à média (6), que não contam como \"acima\"; só 1 resultado fica acima.",
+   "C": "R3 tem a **maior média** (6,8), mas só 3 resultados acima dela.",
+   "D": "R4 tem o maior resultado isolado (12), mas só 3 resultados acima da média.",
+   "E": "R5 também tem só 3 resultados acima da média."
+  },
+  "dica": "O critério não é a maior média: é quantos resultados de cada reagente ficam acima da média dele mesmo. Calcule as cinco médias e conte.\n\nUm valor muito baixo (como o 0 do reagente 2) puxa a média para baixo e deixa mais resultados acima dela.",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 161 da prova azul do 2º dia do ENEM 2014 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2014/segundo-dia/um-pesquisador-esta-realizando-varias-series-de-experimentos-com-alguns-reagentes-para-verificar/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos de estatística e probabilidade",
+    "topico": "medidas de tendência central (médias, moda e mediana)",
+    "subtopico": "Média aritmética e comparação dos dados com a média"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos de estatística e probabilidade",
+    "topico": "representação e análise de dados",
+    "subtopico": "Leitura de tabela de resultados"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** calcular a média de cada série e contar os valores acima dela.\n\n**O que facilita:** os números são pequenos e as médias saem rápido.\n\n**O que dificulta:** não confundir o critério com \"maior média\" (C) e não contar valores iguais à média (A).\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H27 de Matemática e suas Tecnologias (calcular medidas de tendência central ou de dispersão de um conjunto de dados expressos em uma tabela de frequências de dados agrupados (não em classes) ou em gráficos).\n\n**Habilidade na questão:** A H27 pede calcular medidas de tendência central ou de dispersão de um conjunto de dados expressos em uma tabela; aqui o passo decisivo é calcular a média de cada reagente e comparar cada resultado com a média do próprio reagente.",
+   "em_sala": "Peça que a turma crie um conjunto de 5 notas em que 4 fiquem acima da média e explique por que isso é possível.",
+   "atualidades": "Laboratórios e indústrias usam esse tipo de análise para escolher matérias-primas e processos mais estáveis.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 161 da prova azul do 2º dia do ENEM 2014 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2014/segundo-dia/um-pesquisador-esta-realizando-varias-series-de-experimentos-com-alguns-reagentes-para-verificar/",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Resolução comentada da questão 161, caderno azul do ENEM 2014 (Plataforma Assaad)",
+     "url": "https://plataformaassaad.com.br/?p=31817",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2014/segundo-dia/um-pesquisador-esta-realizando-varias-series-de-experimentos-com-alguns-reagentes-para-verificar/",
+   "https://plataformaassaad.com.br/?p=31817",
+   "https://descomplica.com.br/gabarito-enem/questoes/2014/segundo-dia"
+  ]
+ },
+ "162": {
+  "enunciado": "Conta de luz = valor do kWh (com tributos) × consumo + **Cosip** (taxa fixa por faixa). Faixas da Cosip: até 80 kWh → R$ 0,00; acima de 80 até 100 → R$ 2,00; acima de 100 até 140 → **R$ 3,00**; acima de 140 até 200 → **R$ 4,50**. Uma casa consome **150 kWh** por mês, a **R$ 0,50** o kWh, e quer reduzir a conta em **pelo menos 10%**.\n\nA pergunta: qual deve ser o consumo máximo?",
+  "correta": "1. Conta atual: 150 × 0,50 + 4,50 = 75 + 4,50 = **R$ 79,50**.\n2. Meta (10% menor): 0,9 × 79,50 = **R$ 71,55** ou menos.\n3. Testando a faixa de 140 a 200 (Cosip R$ 4,50): 0,5c + 4,50 ≤ 71,55 → c ≤ 134,1. Mas 134,1 kWh **não está nessa faixa**, então essa conta não vale.\n4. Na faixa de 100 a 140 (Cosip R$ 3,00): 0,5c + 3,00 ≤ 71,55 → 0,5c ≤ 68,55 → c ≤ **137,1 kWh**, que está dentro da faixa ✔.\n\nResposta **C**.",
+  "distratores": {
+   "A": "134,1 usa a Cosip de R$ 4,50, mas com 134,1 kWh a casa já estaria na faixa de R$ 3,00; o resultado contradiz a própria suposição.",
+   "B": "135 = 90% de 150: reduz o **consumo** em 10%, mas a pergunta é reduzir a **conta** em 10%, e a conta inclui a Cosip.",
+   "D": "Não identificamos a conta que leva a esse valor com os dados do enunciado.",
+   "E": "143,1 = 71,55 ÷ 0,5: esquece de descontar a Cosip na nova conta."
+  },
+  "dica": "Calcule a conta de hoje e a meta. Depois, ao diminuir o consumo, confira em que faixa da Cosip a casa vai cair.\n\nEm tarifas por faixa, sempre confira se o resultado ficou na faixa que você usou na conta.",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 162 da prova azul do 2º dia do ENEM 2014 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2014/segundo-dia/em-uma-cidade-o-valor-total-da-conta-de-energia-eletrica-e-obtido-pelo-produto-entre-o-consumo/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "porcentagem e juros",
+    "subtopico": "Redução de 10% no valor da conta"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos algébricos",
+    "topico": "equações e inequações",
+    "subtopico": "Inequação com tarifa por faixas"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** resolver uma inequação com uma taxa que depende da faixa de consumo.\n\n**O que facilita:** os números são simples e o quadro das faixas é claro.\n\n**O que dificulta:** conferir a faixa: a primeira conta (com Cosip de R$ 4,50) dá 134,1, que cai em outra faixa; quem não confere marca A.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H5 de Matemática e suas Tecnologias (avaliar propostas de intervenção na realidade utilizando conhecimentos numéricos).\n\n**Habilidade na questão:** A H5 pede avaliar propostas de intervenção na realidade utilizando conhecimentos numéricos; aqui o passo decisivo é avaliar a meta de economia testando as faixas da Cosip e verificando que 137,1 kWh está na faixa de R$ 3,00 usada na conta.",
+   "em_sala": "Leve contas de luz reais (sem dados pessoais) e peça que a turma identifique o valor do kWh, os tributos e a contribuição de iluminação pública.",
+   "atualidades": "As bandeiras tarifárias (verde, amarela, vermelha) mudam o valor do kWh ao longo do ano, e a contribuição de iluminação pública segue cobrada por faixa em muitas cidades.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 162 da prova azul do 2º dia do ENEM 2014 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2014/segundo-dia/em-uma-cidade-o-valor-total-da-conta-de-energia-eletrica-e-obtido-pelo-produto-entre-o-consumo/",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Resolução comentada da questão 162, caderno azul do ENEM 2014 (Plataforma Assaad)",
+     "url": "https://plataformaassaad.com.br/?p=31818",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2014/segundo-dia/em-uma-cidade-o-valor-total-da-conta-de-energia-eletrica-e-obtido-pelo-produto-entre-o-consumo/",
+   "https://plataformaassaad.com.br/?p=31818",
+   "https://descomplica.com.br/gabarito-enem/questoes/2014/segundo-dia"
+  ]
+ },
+ "163": {
+  "enunciado": "Um cliente aluga **dois filmes por vez**. Há **8 de ação**, **5 de comédia** e **3 de drama**. Estratégia: primeiro, a cada vez, um de ação e um de comédia; quando acabarem as comédias, um de ação e um de drama, até ver todos, sem repetir.\n\nA pergunta: de quantas formas distintas a estratégia pode ser posta em prática?",
+  "correta": "As 8 locações têm sempre um filme de ação. Basta decidir três ordens:\n1. **Ordem dos filmes de ação** nas 8 locações: **8!**.\n2. **Ordem das comédias** nas 5 primeiras locações: **5!**.\n3. **Ordem dos dramas** nas 3 últimas locações: **3!**.\n\nPelo princípio multiplicativo: **8! × 5! × 3!**. Resposta **B**.",
+  "distratores": {
+   "A": "Não identificamos a conta que leva a esse valor com os dados do enunciado.",
+   "C": "Dividir por 2⁸ seria descontar a ordem dos dois filmes dentro de cada locação, mas eles são alugados juntos e cada um tem um papel fixo (ação + outro); não há contagem dupla.",
+   "D": "Dividir por 2² também desconta uma ordem que não foi contada duas vezes.",
+   "E": "16! ÷ 2⁸ conta todas as formas de formar 8 pares ordenados com os 16 filmes, sem respeitar a estratégia (ação com comédia, depois ação com drama)."
+  },
+  "dica": "Cada locação tem um filme de ação. De quantas formas dá para ordenar os 8 de ação? E as 5 comédias? E os 3 dramas?\n\nQuando escolhas independentes se combinam, multiplique as possibilidades.",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 163 da prova azul do 2º dia do ENEM 2014 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2014/segundo-dia/um-cliente-de-uma-videolocadora-tem-o-habito-de-alugar-dois-filmes-por-vez/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "princípios de contagem",
+    "subtopico": "Permutações e princípio multiplicativo"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "operações em conjuntos numéricos (naturais, inteiros, racionais e reais)",
+    "subtopico": "Cálculo com fatoriais"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** modelar a estratégia como produto de três permutações independentes.\n\n**O que facilita:** a resposta tem forma simples (produto de fatoriais).\n\n**O que dificulta:** perceber que a estratégia fixa a estrutura dos pares e que não há contagem dupla a descontar; alternativas com divisões atraem quem decora \"dividir pelas repetições\".\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H2 de Matemática e suas Tecnologias (identificar padrões numéricos ou princípios de contagem).\n\n**Habilidade na questão:** A H2 pede identificar padrões numéricos ou princípios de contagem; aqui o passo decisivo é identificar que a contagem se reduz a ordenar separadamente ação (8!), comédia (5!) e drama (3!) e multiplicar.",
+   "em_sala": "Faça uma versão pequena com a turma (3 de ação, 2 de comédia, 1 de drama), liste todas as possibilidades e confira que são 3! × 2! × 1! = 12.",
+   "atualidades": "Plataformas de streaming substituíram as videolocadoras, mas problemas de ordenar listas (como montar uma playlist) usam o mesmo princípio de contagem.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 163 da prova azul do 2º dia do ENEM 2014 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2014/segundo-dia/um-cliente-de-uma-videolocadora-tem-o-habito-de-alugar-dois-filmes-por-vez/",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Resolução comentada da questão 163, caderno azul do ENEM 2014 (Plataforma Assaad)",
+     "url": "https://plataformaassaad.com.br/?p=31819",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2014/segundo-dia/um-cliente-de-uma-videolocadora-tem-o-habito-de-alugar-dois-filmes-por-vez/",
+   "https://plataformaassaad.com.br/?p=31819",
+   "https://descomplica.com.br/gabarito-enem/questoes/2014/segundo-dia"
+  ]
+ },
+ "164": {
+  "enunciado": "Um teste de verdadeiro ou falso termina na **10ª pergunta** ou quando o candidato der a **segunda resposta errada**. A probabilidade de errar cada resposta é **0,20**.\n\nA pergunta: qual é a probabilidade de o teste terminar na **5ª pergunta**?",
+  "correta": "Terminar na 5ª pergunta significa: **exatamente 1 erro** nas 4 primeiras e **erro na 5ª**.\n1. Uma sequência possível (E, C, C, C, E): 0,2 × 0,8³ × 0,2 = 0,02048.\n2. O primeiro erro pode estar em qualquer uma das **4** primeiras posições: 4 × 0,02048 = **0,08192**.\n\nResposta **B**.",
+  "distratores": {
+   "A": "0,02048 é a probabilidade de **uma** sequência só; esquece que o primeiro erro pode estar em 4 posições.",
+   "C": "Não identificamos a conta que leva a esse valor com os dados do enunciado.",
+   "D": "0,4096 = 0,8⁴ é a probabilidade de acertar as 4 primeiras; não inclui os dois erros.",
+   "E": "Não identificamos a conta que leva a esse valor com os dados do enunciado."
+  },
+  "dica": "Para o teste acabar na 5ª, quantos erros devem ter acontecido antes? Em que posições pode estar o primeiro erro?\n\nQuando o mesmo evento pode acontecer em posições diferentes, multiplique pelo número de posições.",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 164 da prova azul do 2º dia do ENEM 2014 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2014/segundo-dia/o-psicologo-de-uma-empresa-aplica-um-teste-para-analisar-a-aptidao-de-um-candidato-a-determinado/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos de estatística e probabilidade",
+    "topico": "noções de probabilidade",
+    "subtopico": "Eventos independentes e princípio multiplicativo"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "princípios de contagem",
+    "subtopico": "Posições possíveis do primeiro erro"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** calcular a probabilidade de o segundo erro ocorrer exatamente na 5ª pergunta.\n\n**O que facilita:** as probabilidades são potências de 0,8 e 0,2, fáceis de calcular.\n\n**O que dificulta:** traduzir \"terminar na 5ª\" (1 erro antes + erro na 5ª) e multiplicar pelas 4 posições do primeiro erro; quem esquece o fator 4 marca A.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H28 de Matemática e suas Tecnologias (resolver situação-problema que envolva conhecimentos de estatística e probabilidade).\n\n**Habilidade na questão:** A H28 pede resolver situação-problema que envolva conhecimentos de estatística e probabilidade; aqui o passo decisivo é descrever o evento (um erro nas quatro primeiras e erro na quinta) e contar as 4 posições possíveis do primeiro erro.",
+   "em_sala": "Simule o teste com um dado (erro = sair 1 num dado de 5 faces, ou use sorteio de papéis) e compare a frequência de \"terminar na 5ª\" com 8,2%.",
+   "atualidades": "Processos seletivos e jogos com eliminação por erros usam esse tipo de modelo para estimar quanto tempo uma etapa vai durar.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 164 da prova azul do 2º dia do ENEM 2014 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2014/segundo-dia/o-psicologo-de-uma-empresa-aplica-um-teste-para-analisar-a-aptidao-de-um-candidato-a-determinado/",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Resolução comentada da questão 164, caderno azul do ENEM 2014 (Plataforma Assaad)",
+     "url": "https://plataformaassaad.com.br/?p=31826",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2014/segundo-dia/o-psicologo-de-uma-empresa-aplica-um-teste-para-analisar-a-aptidao-de-um-candidato-a-determinado/",
+   "https://plataformaassaad.com.br/?p=31826",
+   "https://descomplica.com.br/gabarito-enem/questoes/2014/segundo-dia"
+  ]
+ },
+ "165": {
+  "enunciado": "A CET de São Paulo testou radares de velocidade média: o sistema mede o tempo entre dois radares, que ficavam a **2,1 km** um do outro. O tempo mínimo seguro entre eles é **1 min 24 s**. A placa antes do primeiro radar deve mostrar a **maior velocidade média permitida** que respeite esse tempo. Opções de placa: 25, 69, 90, 102 e 110 km/h.\n\nA pergunta: que placa atende a essas condições?",
+  "correta": "1. Tempo mínimo: 1 min 24 s = 60 + 24 = **84 s** = 84 ÷ 3 600 h.\n2. Velocidade máxima: 2,1 km ÷ (84/3 600 h) = 2,1 × 3 600 ÷ 84 = **90 km/h**.\n3. Velocidade maior que 90 faria o carro passar em menos de 84 s.\n\nA placa deve indicar **90 km/h**. Resposta **C**.",
+  "distratores": {
+   "A": "25 é a velocidade em **m/s** (2 100 m ÷ 84 s); a placa está em km/h (25 × 3,6 = 90).",
+   "B": "Não identificamos a conta que leva a esse valor com os dados do enunciado. Além disso, 69 km/h respeita o tempo, mas não é o maior valor possível.",
+   "D": "102 ≈ 2,1 ÷ (1,24 ÷ 60): lê 1 min 24 s como 1,24 minuto (o certo é 1,4 minuto).",
+   "E": "Não identificamos a conta que leva a esse valor com os dados do enunciado. Com 110 km/h, o carro passaria em menos de 84 s."
+  },
+  "dica": "Converta 1 min 24 s em segundos e depois em horas. Velocidade média = distância ÷ tempo.\n\n1 min 24 s não é 1,24 min: 24 s = 0,4 min.",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 165 da prova azul do 2º dia do ENEM 2014 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2014/segundo-dia/a-companhia-de-engenharia-de-trafego-cet-de-sao-paulo-testou-em-2013-novos-radares/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   },
+   {
+    "titulo": "Resolução da questão 165 do ENEM 2014 (Projeto Agatha)",
+    "url": "https://projetoagathaedu.com.br/resolucao-questoes-enem/fisica/cinematica-3/12-enem-2014-a-companhia-de-engenharia-de-trafego-cet-de-sao-paulo-testou-em-2013-novos-radares-que-permitem-o.php",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Projeto Agatha"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "razões e proporções",
+    "subtopico": "Velocidade média como razão distância/tempo"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos geométricos",
+    "topico": "grandezas, unidades de medida e escalas",
+    "subtopico": "Conversão de unidades: min e s para h; m/s para km/h"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** calcular a velocidade média máxima a partir da distância e do tempo mínimo, com conversões de unidade.\n\n**O que facilita:** o resultado é um número redondo (90 km/h).\n\n**O que dificulta:** converter o tempo corretamente (84 s, não 1,24 min) e dar a resposta em km/h; A e D atraem quem erra uma das conversões.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H13 de Matemática e suas Tecnologias (avaliar o resultado de uma medição na construção de um argumento consistente).\n\n**Habilidade na questão:** A H13 pede avaliar o resultado de uma medição na construção de um argumento consistente; aqui o passo decisivo é avaliar que o tempo mínimo de 84 s nos 2,1 km corresponde a 90 km/h e argumentar que esse é o maior valor seguro.",
+   "em_sala": "Peça que a turma meça com cronômetro o tempo de caminhada num trecho de 50 m e calcule a velocidade média em m/s e em km/h.",
+   "atualidades": "Radares de velocidade média são usados em rodovias de vários países, como Reino Unido e Itália, e desestimulam quem só freia na frente do radar.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 165 da prova azul do 2º dia do ENEM 2014 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2014/segundo-dia/a-companhia-de-engenharia-de-trafego-cet-de-sao-paulo-testou-em-2013-novos-radares/",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Resolução comentada da questão 165, caderno azul do ENEM 2014 (Plataforma Assaad)",
+     "url": "https://plataformaassaad.com.br/?p=31825",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Resolução da questão 165 do ENEM 2014 (Projeto Agatha)",
+     "url": "https://projetoagathaedu.com.br/resolucao-questoes-enem/fisica/cinematica-3/12-enem-2014-a-companhia-de-engenharia-de-trafego-cet-de-sao-paulo-testou-em-2013-novos-radares-que-permitem-o.php",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2014/segundo-dia/a-companhia-de-engenharia-de-trafego-cet-de-sao-paulo-testou-em-2013-novos-radares/",
+   "https://plataformaassaad.com.br/?p=31825",
+   "https://projetoagathaedu.com.br/resolucao-questoes-enem/fisica/cinematica-3/12-enem-2014-a-companhia-de-engenharia-de-trafego-cet-de-sao-paulo-testou-em-2013-novos-radares-que-permitem-o.php",
+   "https://descomplica.com.br/gabarito-enem/questoes/2014/segundo-dia"
+  ]
+ },
+ "166": {
+  "enunciado": "Um gráfico mostra o valor mensal (em reais) de cinco planos de celular (A, B, C, D e E) em função do tempo de chamadas (em minutos), de 0 a 60 min:\n- A: reta que começa em cerca de R$ 24 e sobe devagar (até cerca de R$ 44 em 60 min);\n- B: linha horizontal em R$ 50;\n- C: reta que começa em cerca de R$ 5 e sobe até cerca de R$ 56 em 60 min;\n- D: reta que começa em R$ 30 e sobe até cerca de R$ 62;\n- E: reta que começa em R$ 0 e sobe depressa (cerca de R$ 78 em 60 min).\n\nA pessoa quer gastar **exatamente R$ 30** por mês.\n\nA pergunta: qual plano dá mais tempo de chamada por esse valor?",
+  "correta": "Trace uma linha horizontal em **R$ 30** e veja onde ela corta cada plano. Quanto mais à **direita**, mais minutos:\n- D: corta em **0 min** (R$ 30 é a mensalidade sem ligar);\n- A: corta perto de **18 min**;\n- E: corta perto de **23 min**;\n- C: corta perto de **30 min**, o ponto mais à direita;\n- B: nunca vale R$ 30 (custa sempre R$ 50).\n\nO plano mais vantajoso para R$ 30 é o **C**. Resposta **C**.",
+  "distratores": {
+   "A": "A tem a menor inclinação (fica barato para muito tempo), mas começa em cerca de R$ 24; com R$ 30, dá só uns 18 minutos.",
+   "B": "B custa sempre R$ 50; não há como gastar exatamente R$ 30.",
+   "D": "D já começa em R$ 30: com esse valor, não sobra tempo de chamada.",
+   "E": "E começa em R$ 0, mas sobe muito depressa; com R$ 30, dá cerca de 23 minutos."
+  },
+  "dica": "Imagine uma régua horizontal na altura de R$ 30. Qual reta ela corta mais à direita (mais minutos)?\n\nNum gráfico de custo × tempo, para o mesmo custo, o ponto mais à direita dá mais tempo.",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 166 da prova azul do 2º dia do ENEM 2014 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2014/segundo-dia/no-brasil-ha-varias-operadoras-e-planos-de-telefonia-celular/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos algébricos",
+    "topico": "gráficos e funções",
+    "subtopico": "Leitura de gráficos de funções afins"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos algébricos",
+    "topico": "equações e inequações",
+    "subtopico": "Interseção com a reta y = 30"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** comparar várias retas num gráfico a partir de um valor fixo no eixo vertical.\n\n**O que facilita:** basta traçar uma linha em R$ 30 e comparar os pontos de corte.\n\n**O que dificulta:** não se deixar levar pela reta que começa mais baixo (E) ou pela de menor inclinação (A); o que importa é o corte com R$ 30.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H20 de Matemática e suas Tecnologias (interpretar gráfico cartesiano que represente relações entre grandezas).\n\n**Habilidade na questão:** A H20 pede interpretar gráfico cartesiano que represente relações entre grandezas; aqui o passo decisivo é interpretar o ponto em que cada reta atinge R$ 30 como o tempo de chamada que esse valor permite.",
+   "em_sala": "Peça que a turma pesquise planos de celular reais e monte um gráfico parecido, decidindo qual vale mais a pena para diferentes perfis de uso.",
+   "atualidades": "Hoje os planos cobram principalmente pelo pacote de dados, mas a comparação de custo por uso continua sendo a mesma ideia.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 166 da prova azul do 2º dia do ENEM 2014 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2014/segundo-dia/no-brasil-ha-varias-operadoras-e-planos-de-telefonia-celular/",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Resolução comentada da questão 166, caderno azul do ENEM 2014 (Plataforma Assaad)",
+     "url": "https://plataformaassaad.com.br/?p=31824",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2014/segundo-dia/no-brasil-ha-varias-operadoras-e-planos-de-telefonia-celular/",
+   "https://plataformaassaad.com.br/?p=31824",
+   "https://descomplica.com.br/gabarito-enem/questoes/2014/segundo-dia"
+  ]
+ },
+ "167": {
+  "enunciado": "Uma pílula tem forma de **cilindro com uma semiesfera em cada ponta**, do mesmo raio do cilindro. O cilindro tem sempre **10 mm** de comprimento. O raio vai passar de **5 mm** para **4 mm**. Use π = 3.\n\nA pergunta: de quanto será a redução do volume, em mm³?",
+  "correta": "As duas semiesferas juntas formam **uma esfera**. Então o volume é: cilindro + esfera = π·r²·10 + (4/3)·π·r³.\n1. Raio 5: 3 × 25 × 10 + (4/3) × 3 × 125 = 750 + 500 = **1 250 mm³**.\n2. Raio 4: 3 × 16 × 10 + (4/3) × 3 × 64 = 480 + 256 = **736 mm³**.\n3. Redução: 1 250 − 736 = **514 mm³**.\n\nResposta **E**.",
+  "distratores": {
+   "A": "Não identificamos a conta que leva a esse valor com os dados do enunciado. Para comparar: só a redução do cilindro dá 270 mm³, e só a da esfera, 244 mm³.",
+   "B": "Não identificamos a conta que leva a esse valor com os dados do enunciado.",
+   "C": "Não identificamos a conta que leva a esse valor com os dados do enunciado.",
+   "D": "Não identificamos a conta que leva a esse valor com os dados do enunciado."
+  },
+  "dica": "Junte as duas semiesferas: que sólido elas formam? Calcule o volume da pílula com raio 5 e com raio 4 e subtraia.\n\nVolume do cilindro: π·r²·h. Volume da esfera: (4/3)·π·r³.",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 167 da prova azul do 2º dia do ENEM 2014 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2014/segundo-dia/uma-empresa-farmaceutica-produz-medicamentos-em-pilulas-cada-uma-na-forma-de-um-cilindro/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos geométricos",
+    "topico": "comprimentos, áreas e volumes",
+    "subtopico": "Volume de cilindro e esfera (sólido composto)"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos geométricos",
+    "topico": "características das figuras geométricas planas e espaciais",
+    "subtopico": "Cilindro com semiesferas nas extremidades"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** calcular a variação de volume de um sólido composto (cilindro + duas semiesferas).\n\n**O que facilita:** π = 3 deixa as contas inteiras.\n\n**O que dificulta:** perceber que as duas semiesferas formam uma esfera e lembrar que o comprimento do cilindro não muda; é comum esquecer uma das partes.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H14 de Matemática e suas Tecnologias (avaliar proposta de intervenção na realidade utilizando conhecimentos geométricos relacionados a grandezas e medidas).\n\n**Habilidade na questão:** A H14 pede avaliar proposta de intervenção na realidade utilizando conhecimentos geométricos relacionados a grandezas e medidas; aqui o passo decisivo é avaliar a mudança de raio calculando o volume da pílula antes e depois (1 250 e 736 mm³).",
+   "em_sala": "Peça que a turma modele a pílula com massinha (cilindro + duas meias bolas) e discuta por que diminuir o raio reduz tanto o volume.",
+   "atualidades": "A indústria farmacêutica ajusta forma e tamanho de comprimidos para facilitar a deglutição, especialmente para crianças e idosos.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 167 da prova azul do 2º dia do ENEM 2014 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2014/segundo-dia/uma-empresa-farmaceutica-produz-medicamentos-em-pilulas-cada-uma-na-forma-de-um-cilindro/",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Resolução comentada da questão 167, caderno azul do ENEM 2014 (Plataforma Assaad)",
+     "url": "https://plataformaassaad.com.br/?p=31823",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2014/segundo-dia/uma-empresa-farmaceutica-produz-medicamentos-em-pilulas-cada-uma-na-forma-de-um-cilindro/",
+   "https://plataformaassaad.com.br/?p=31823",
+   "https://descomplica.com.br/gabarito-enem/questoes/2014/segundo-dia"
+  ]
+ },
+ "168": {
+  "enunciado": "Segundo um texto de jornal (2011), dos **853 milhões de hectares** do Brasil, cerca de 470 milhões são cidades, reservas indígenas e áreas de preservação; cerca de **280 milhões** vão para a agropecuária, sendo **200 milhões** de pastagens e **80 milhões** de agricultura.\n\nA pergunta: que percentual do território a agricultura ocupa, aproximadamente?",
+  "correta": "Percentual = parte ÷ todo:\n80 milhões ÷ 853 milhões ≈ **0,0938**, ou seja, cerca de **9,4%**.\n\nEstimativa rápida: 10% de 853 é 85,3; como 80 é um pouco menos, o resultado fica um pouco abaixo de 10%. Resposta **D**.",
+  "distratores": {
+   "A": "32,8% ≈ 280 ÷ 853 é a área de **agropecuária** (pastagem + agricultura), não só de agricultura.",
+   "B": "28,6% ≈ 80 ÷ 280 é a agricultura em relação à **agropecuária**, não ao território.",
+   "C": "10,7 ≈ 853 ÷ 80: inverte a divisão (todo ÷ parte).",
+   "E": "8,0% trata 80 milhões como se fossem 80 em 1 000; o território tem 853 milhões, não 1 000 milhões."
+  },
+  "dica": "Qual é a parte (agricultura) e qual é o todo (território)? Divida a parte pelo todo.\n\nPara conferir uma porcentagem, compare com 10% do todo.",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 168 da prova azul do 2º dia do ENEM 2014 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2014/segundo-dia/o-brasil-e-um-pais-com-uma-vantagem-economica-clara-no-terreno-dos-recursos-naturais/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "porcentagem e juros",
+    "subtopico": "Percentual de uma parte em relação ao todo"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "razões e proporções",
+    "subtopico": "Razão entre áreas"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** calcular o percentual da área agrícola em relação ao território.\n\n**O que facilita:** a conta é uma divisão simples e pode ser estimada.\n\n**O que dificulta:** escolher a parte e o todo certos entre vários números do texto (80, 280, 853); A e B atraem quem usa a agropecuária.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H3 de Matemática e suas Tecnologias (resolver situação-problema envolvendo conhecimentos numéricos).\n\n**Habilidade na questão:** A H3 pede resolver situação-problema envolvendo conhecimentos numéricos; aqui o passo decisivo é identificar a parte (80 milhões) e o todo (853 milhões) e calcular a razão.",
+   "em_sala": "Peça que a turma calcule, com os mesmos dados, o percentual de pastagens e o de áreas protegidas, e monte um gráfico de setores.",
+   "atualidades": "A recuperação de pastagens degradadas é apontada por pesquisadores como forma de ampliar a agricultura sem desmatar novas áreas.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 168 da prova azul do 2º dia do ENEM 2014 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2014/segundo-dia/o-brasil-e-um-pais-com-uma-vantagem-economica-clara-no-terreno-dos-recursos-naturais/",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Resolução comentada da questão 168, caderno azul do ENEM 2014 (Plataforma Assaad)",
+     "url": "https://plataformaassaad.com.br/?p=31822",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2014/segundo-dia/o-brasil-e-um-pais-com-uma-vantagem-economica-clara-no-terreno-dos-recursos-naturais/",
+   "https://plataformaassaad.com.br/?p=31822",
+   "https://descomplica.com.br/gabarito-enem/questoes/2014/segundo-dia"
+  ]
+ },
+ "169": {
+  "enunciado": "Uma gravura retangular mede **8 m × 6 m**. Ela será reproduzida numa folha de **42 cm × 30 cm**, deixando **3 cm** livres em cada margem, ocupando o máximo possível da região disponível e mantendo as proporções.\n\nA pergunta: qual será a escala da reprodução?",
+  "correta": "1. **Região disponível:** 42 − 6 = **36 cm** por 30 − 6 = **24 cm**.\n2. **Gravura em cm:** 800 cm × 600 cm (proporção 4 : 3).\n3. **Testando os lados:**\n- pela largura: 36 ÷ 800 = 1 : 22,2, mas aí a altura seria 600 ÷ 22,2 = 27 cm, maior que 24 → **não cabe**;\n- pela altura: 24 ÷ 600 = **1 : 25**; a largura fica 800 ÷ 25 = 32 cm ≤ 36 ✔.\n\nA escala é **1 : 25**. Resposta **D**.",
+  "distratores": {
+   "A": "Não identificamos a conta que leva a esse valor com os dados do enunciado.",
+   "B": "Não identificamos a conta que leva a esse valor com os dados do enunciado.",
+   "C": "1 : 20 = 30 ÷ 600: usa a altura total da folha (30 cm), sem descontar as margens; a gravura não caberia na região disponível.",
+   "E": "32 é a **largura** da reprodução em centímetros (800 ÷ 25), não a escala."
+  },
+  "dica": "Desconte as margens. Depois teste: se a largura da gravura ocupar os 36 cm, a altura cabe nos 24 cm? E se a altura ocupar os 24 cm?\n\nPara caber, vale a escala do lado mais \"apertado\".",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 169 da prova azul do 2º dia do ENEM 2014 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2014/segundo-dia/a-figura-1-representa-uma-gravura-retangular-com-8-m-de-comprimento-e-6-m-de-altura/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos geométricos",
+    "topico": "grandezas, unidades de medida e escalas",
+    "subtopico": "Escala de redução com proporções mantidas"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "razões e proporções",
+    "subtopico": "Razão entre medidas do desenho e reais"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** determinar a maior escala que faz a gravura caber na região disponível, mantendo a proporção.\n\n**O que facilita:** as contas são divisões simples (24 ÷ 600, 36 ÷ 800).\n\n**O que dificulta:** descontar as margens nos dois lados e testar qual dimensão limita a reprodução; quem usa só a largura chega a 1 : 22,2 e a figura não cabe.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H11 de Matemática e suas Tecnologias (utilizar a noção de escalas na leitura de representação de situação do cotidiano).\n\n**Habilidade na questão:** A H11 pede utilizar a noção de escalas na leitura de representação de situação do cotidiano; aqui o passo decisivo é perceber que a altura (24 cm para 600 cm) limita a reprodução e dá a escala 1 : 25.",
+   "em_sala": "Peça que cada aluno reproduza uma foto retangular numa folha com margens, escolhendo a maior escala possível.",
+   "atualidades": "Gráficas e programas de impressão fazem esse cálculo ao \"ajustar à página\" uma imagem sem distorcê-la.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 169 da prova azul do 2º dia do ENEM 2014 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2014/segundo-dia/a-figura-1-representa-uma-gravura-retangular-com-8-m-de-comprimento-e-6-m-de-altura/",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Resolução comentada da questão 169, caderno azul do ENEM 2014 (Plataforma Assaad)",
+     "url": "https://plataformaassaad.com.br/?p=31821",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2014/segundo-dia/a-figura-1-representa-uma-gravura-retangular-com-8-m-de-comprimento-e-6-m-de-altura/",
+   "https://plataformaassaad.com.br/?p=31821",
+   "https://descomplica.com.br/gabarito-enem/questoes/2014/segundo-dia"
+  ]
+ },
+ "170": {
+  "enunciado": "Canudos de diploma são feitos com folhas de papel **quadradas**, enroladas sem folga em torno de um cilindro de madeira de **diâmetro d**, dando **5 voltas completas**. A espessura do papel é desprezível.\n\nA pergunta: quanto mede o lado da folha?",
+  "correta": "1. Uma volta em torno do cilindro tem o comprimento da circunferência: **π·d** (ou 2·π·r, com r = d/2).\n2. Cinco voltas: **5·π·d**.\n3. Esse é o lado da folha que é enrolado; como a folha é quadrada, o lado mede **5πd**.\n\nResposta **D**.",
+  "distratores": {
+   "A": "π·d é o comprimento de **uma** volta só.",
+   "B": "Não identificamos a conta que leva a esse valor com os dados do enunciado.",
+   "C": "Não identificamos a conta que leva a esse valor com os dados do enunciado.",
+   "E": "10πd = 5 × 2πd: usa a fórmula 2πr com o **diâmetro** no lugar do raio."
+  },
+  "dica": "Quanto mede uma volta em torno de um cilindro de diâmetro d? E cinco voltas?\n\nComprimento da circunferência = π × diâmetro = 2 × π × raio.",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 170 da prova azul do 2º dia do ENEM 2014 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2014/segundo-dia/uma-empresa-que-organiza-eventos-de-formatura-confecciona-canudos-de-diplomas-a-partir-de-folhas-de/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos geométricos",
+    "topico": "circunferências",
+    "subtopico": "Comprimento da circunferência: πd"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos algébricos",
+    "topico": "funções algébricas do 1.º e do 2.º graus, polinomiais, racionais, exponenciais e logarítmicas",
+    "subtopico": "Expressão algébrica em função de d"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** relacionar o lado da folha ao comprimento de cinco voltas em torno do cilindro.\n\n**O que facilita:** a ideia de \"enrolar\" leva diretamente ao comprimento da circunferência.\n\n**O que dificulta:** usar o diâmetro corretamente (πd, não 2πd); quem aplica 2πr com d marca E.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H19 de Matemática e suas Tecnologias (identificar representações algébricas que expressem a relação entre grandezas).\n\n**Habilidade na questão:** A H19 pede identificar representações algébricas que expressem a relação entre grandezas; aqui o passo decisivo é identificar 5πd como a expressão que relaciona o lado da folha ao diâmetro do cilindro.",
+   "em_sala": "Peça que os alunos enrolem uma tira de papel em volta de um copo cinco vezes, meçam a tira e comparem com 5 × π × diâmetro do copo.",
+   "atualidades": "Bobinas de papel, fios e cabos são vendidos por comprimento, calculado a partir do número de voltas e do diâmetro do carretel.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 170 da prova azul do 2º dia do ENEM 2014 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2014/segundo-dia/uma-empresa-que-organiza-eventos-de-formatura-confecciona-canudos-de-diplomas-a-partir-de-folhas-de/",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Resolução comentada da questão 170, caderno azul do ENEM 2014 (Plataforma Assaad)",
+     "url": "https://plataformaassaad.com.br/?p=31820",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2014/segundo-dia/uma-empresa-que-organiza-eventos-de-formatura-confecciona-canudos-de-diplomas-a-partir-de-folhas-de/",
+   "https://plataformaassaad.com.br/?p=31820",
+   "https://descomplica.com.br/gabarito-enem/questoes/2014/segundo-dia"
+  ]
+ },
+ "171": {
+  "enunciado": "Uma ponte terá **três pontos de sustentação** e carga máxima de **12 t**. O ponto central recebe **60%** da carga, e o restante é dividido **igualmente** entre os outros dois.\n\nA pergunta: com carga máxima, quanto recebe cada ponto (lateral, central, lateral)?",
+  "correta": "1. Ponto central: 60% de 12 = **7,2 t**.\n2. Restante: 12 − 7,2 = 4,8 t.\n3. Cada ponto lateral: 4,8 ÷ 2 = **2,4 t**.\n\nConferindo: 2,4 + 7,2 + 2,4 = 12 ✔. Resposta **C**: 2,4 t; 7,2 t; 2,4 t.",
+  "distratores": {
+   "A": "8,4 t é 70% de 12; o central recebe 60%.",
+   "B": "6,0 t é 50% de 12 no ponto central.",
+   "D": "4,8 t no centro é 40% de 12 (troca o central pelo restante); cada lateral teria 30%.",
+   "E": "Inverte a distribuição: o central fica com menos carga que os laterais."
+  },
+  "dica": "Calcule 60% de 12. O que sobra é dividido em duas partes iguais.\n\n60% = 60/100 = 0,6.",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 171 da prova azul do 2º dia do ENEM 2014 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2014/segundo-dia/uma-ponte-precisa-ser-dimensionada-de-forma-que-possa-ter-tres-pontos-de-sustentacao/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "porcentagem e juros",
+    "subtopico": "Porcentagem de uma quantidade"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "operações em conjuntos numéricos (naturais, inteiros, racionais e reais)",
+    "subtopico": "Divisão do restante em partes iguais"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** aplicar uma porcentagem e dividir o restante igualmente.\n\n**O que facilita:** as contas são diretas e a soma confere o resultado.\n\n**O que dificulta:** poucos obstáculos; atenção à ordem pedida (lateral, central, lateral).\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H3 de Matemática e suas Tecnologias (resolver situação-problema envolvendo conhecimentos numéricos).\n\n**Habilidade na questão:** A H3 pede resolver situação-problema envolvendo conhecimentos numéricos; aqui o passo decisivo é calcular 60% de 12 t e repartir os 40% restantes entre os dois apoios laterais.",
+   "em_sala": "Monte com a turma uma \"ponte\" de régua apoiada em três pilhas de livros e discuta onde a carga se concentra.",
+   "atualidades": "Engenheiros calculam a distribuição de carga em pontes e viadutos; inspeções periódicas verificam se os apoios suportam o tráfego atual.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 171 da prova azul do 2º dia do ENEM 2014 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2014/segundo-dia/uma-ponte-precisa-ser-dimensionada-de-forma-que-possa-ter-tres-pontos-de-sustentacao/",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Resolução comentada da questão 171, caderno azul do ENEM 2014 (Plataforma Assaad)",
+     "url": "https://plataformaassaad.com.br/?p=31846",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2014/segundo-dia/uma-ponte-precisa-ser-dimensionada-de-forma-que-possa-ter-tres-pontos-de-sustentacao/",
+   "https://plataformaassaad.com.br/?p=31846",
+   "https://descomplica.com.br/gabarito-enem/questoes/2014/segundo-dia"
+  ]
+ },
+ "172": {
+  "enunciado": "Os incas registravam números com o **quipus**: uma corda principal com cordas pendentes, em que os nós, conforme a posição, valem **milhares, centenas, dezenas e unidades**; o **zero** é representado por **nenhum nó**. Na Figura 1, o quipus representa 2 453. Na Figura 2, a corda tem, de cima para baixo: **3 nós** na faixa dos milhares, **nenhum nó** nas centenas, **6 nós** nas dezenas e **4 nós** nas unidades.\n\nA pergunta: que número a Figura 2 representa?",
+  "correta": "Leia posição por posição:\n- milhares: 3 → 3 000;\n- centenas: nenhum nó → **0**;\n- dezenas: 6 → 60;\n- unidades: 4 → 4.\n\nNúmero: **3 064**. Resposta **C**.",
+  "distratores": {
+   "A": "364 ignora o zero das centenas e junta os algarismos.",
+   "B": "463 lê os algarismos na ordem inversa e ignora o zero.",
+   "D": "3 640 põe o zero no lugar errado (nas unidades, em vez das centenas).",
+   "E": "4 603 lê as posições de baixo para cima."
+  },
+  "dica": "Use a Figura 1 para entender qual faixa é de milhares, centenas, dezenas e unidades. Uma faixa sem nós vale zero.\n\nNum sistema posicional, o lugar do algarismo define seu valor.",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 172 da prova azul do 2º dia do ENEM 2014 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2014/segundo-dia/os-incas-desenvolveram-uma-maneira-de-registrar-quantidades-e-representar-numeros-utilizando-um/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "operações em conjuntos numéricos (naturais, inteiros, racionais e reais)",
+    "subtopico": "Sistema de numeração decimal posicional"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** ler um número num sistema posicional diferente (quipus), incluindo o zero.\n\n**O que facilita:** a Figura 1 serve de modelo e o enunciado explica a regra do zero.\n\n**O que dificulta:** não esquecer a posição vazia (zero nas centenas); A e D atraem quem não marca o zero no lugar certo.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H1 de Matemática e suas Tecnologias (reconhecer, no contexto social, diferentes significados e representações dos números e operações - naturais, inteiros, racionais ou reais).\n\n**Habilidade na questão:** A H1 pede reconhecer, no contexto social, diferentes significados e representações dos números e operações; aqui o passo decisivo é reconhecer no quipus um sistema decimal posicional em que a faixa sem nós representa o zero.",
+   "em_sala": "Peça que a turma represente com barbante e nós números como 1 005 e 2 340 e troque com colegas para a leitura.",
+   "atualidades": "Pesquisadores ainda estudam os quipus incas: parte deles registrava números, mas alguns podem guardar outras informações que não foram decifradas.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 172 da prova azul do 2º dia do ENEM 2014 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2014/segundo-dia/os-incas-desenvolveram-uma-maneira-de-registrar-quantidades-e-representar-numeros-utilizando-um/",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Resolução comentada da questão 172, caderno azul do ENEM 2014 (Plataforma Assaad)",
+     "url": "https://plataformaassaad.com.br/?p=31837",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2014/segundo-dia/os-incas-desenvolveram-uma-maneira-de-registrar-quantidades-e-representar-numeros-utilizando-um/",
+   "https://plataformaassaad.com.br/?p=31837",
+   "https://descomplica.com.br/gabarito-enem/questoes/2014/segundo-dia"
+  ]
+ },
+ "173": {
+  "enunciado": "A maior piscina do mundo, em San Alfonso del Mar (Chile), cobre um terreno de **8 hectares**. **1 hectare = 1 hectômetro quadrado**.\n\nA pergunta: qual é a área do terreno em metros quadrados?",
+  "correta": "1. 1 hectômetro = **100 m**.\n2. 1 hectômetro quadrado = 100 m × 100 m = **10 000 m²**.\n3. 8 hectares = 8 × 10 000 = **80 000 m²**.\n\nResposta **E**.",
+  "distratores": {
+   "A": "8 é o número de hectares, sem conversão.",
+   "B": "80 = 8 × 10: usa o fator de conversão do decâmetro (1 dam = 10 m) para comprimento.",
+   "C": "800 = 8 × 100: converte como se fosse comprimento (1 hm = 100 m), sem elevar ao quadrado.",
+   "D": "8 000 = 8 × 1 000: usa um fator que não corresponde nem ao comprimento (100) nem à área (10 000)."
+  },
+  "dica": "Quantos metros tem 1 hectômetro? Um quadrado de 1 hm de lado tem quantos m²?\n\nEm unidades de área, o fator de conversão é o quadrado do fator de comprimento.",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 173 da prova azul do 2º dia do ENEM 2014 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2014/segundo-dia/a-maior-piscina-do-mundo-registrada-no-livro-guiness-esta-localizada-no-chile-em-san-alfonso-del/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos geométricos",
+    "topico": "grandezas, unidades de medida e escalas",
+    "subtopico": "Conversão de unidades de área: hectare e metro quadrado"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos geométricos",
+    "topico": "comprimentos, áreas e volumes",
+    "subtopico": "Área do quadrado de 1 hm de lado"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** converter hectares em metros quadrados.\n\n**O que facilita:** o enunciado dá a equivalência 1 ha = 1 hm².\n\n**O que dificulta:** elevar ao quadrado o fator de conversão (100² = 10 000); C atrai quem converte área como comprimento.\n\n**Fonte:** há resolução publicada desta questão (ver recursos); a resposta foi refeita aqui por dois caminhos (a leitura da alternativa certa e a eliminação das outras) e coincide com o gabarito oficial.\n\n**Dados do INEP:** habilidade H10 de Matemática e suas Tecnologias (identificar relações entre grandezas e unidades de medida).\n\n**Habilidade na questão:** A H10 pede identificar relações entre grandezas e unidades de medida; aqui o passo decisivo é identificar que 1 hm² = (100 m)² = 10 000 m².",
+   "em_sala": "Marque no pátio um quadrado de 10 m × 10 m (100 m²) e peça que a turma estime quantos caberiam num hectare.",
+   "atualidades": "O hectare é a unidade usada para medir áreas de lavouras, desmatamento e queimadas nos relatórios oficiais.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 173 da prova azul do 2º dia do ENEM 2014 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2014/segundo-dia/a-maior-piscina-do-mundo-registrada-no-livro-guiness-esta-localizada-no-chile-em-san-alfonso-del/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2014/segundo-dia/a-maior-piscina-do-mundo-registrada-no-livro-guiness-esta-localizada-no-chile-em-san-alfonso-del/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2014/segundo-dia"
+  ]
+ },
+ "174": {
+  "enunciado": "O secretário de saúde comprou **16 galões de 4 litros** de álcool em gel para dividir igualmente entre **10 escolas**. Cada escola receberá **20 recipientes** iguais, cheios até a capacidade máxima, usando todo o gel. Recipientes à venda: I 0,125 L; II 0,250 L; III **0,320 L**; IV 0,500 L; V 0,800 L.\n\nA pergunta: que recipiente ele deve comprar?",
+  "correta": "1. Total de gel: 16 × 4 = **64 litros**.\n2. Total de recipientes: 10 × 20 = **200**.\n3. Capacidade de cada recipiente: 64 ÷ 200 = **0,32 litro**.\n\nO recipiente III (0,320 L) usa todo o gel. Resposta **C**.",
+  "distratores": {
+   "A": "0,125 L × 200 = 25 L: sobrariam 39 litros de gel.",
+   "B": "0,250 L × 200 = 50 L: sobrariam 14 litros.",
+   "D": "0,500 L × 200 = 100 L: faltariam 36 litros para encher todos.",
+   "E": "0,800 L × 200 = 160 L: faltaria muito gel."
+  },
+  "dica": "Quanto gel há ao todo? Quantos recipientes serão enchidos no total? Divida um pelo outro.\n\nConfira sempre: capacidade × número de recipientes = total de gel.",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 174 da prova azul do 2º dia do ENEM 2014 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2014/segundo-dia/durante-uma-epidemia-de-uma-gripe-viral-o-secretario-de-saude-de-um-municipio-comprou-16-galoes-de/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "operações em conjuntos numéricos (naturais, inteiros, racionais e reais)",
+    "subtopico": "Divisão com decimais"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "razões e proporções",
+    "subtopico": "Distribuição igual de um volume"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** dividir um volume total igualmente entre recipientes e escolher a capacidade adequada.\n\n**O que facilita:** as contas são simples e a resposta é exata.\n\n**O que dificulta:** dividir pelo total de recipientes (200), e não só pelos 20 de uma escola (que daria 3,2 L).\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H18 de Matemática e suas Tecnologias (avaliar propostas de intervenção na realidade envolvendo variação de grandezas).\n\n**Habilidade na questão:** A H18 pede avaliar propostas de intervenção na realidade envolvendo variação de grandezas; aqui o passo decisivo é avaliar cada tipo de recipiente pela conta 64 L ÷ 200 = 0,32 L, que usa todo o gel.",
+   "em_sala": "Peça que a turma refaça o problema com outro número de escolas e veja se algum recipiente da lista continua servindo.",
+   "atualidades": "Durante a pandemia de covid-19, a distribuição de álcool em gel para escolas e serviços públicos exigiu exatamente esse tipo de planejamento.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 174 da prova azul do 2º dia do ENEM 2014 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2014/segundo-dia/durante-uma-epidemia-de-uma-gripe-viral-o-secretario-de-saude-de-um-municipio-comprou-16-galoes-de/",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Resolução comentada da questão 174, caderno azul do ENEM 2014 (Plataforma Assaad)",
+     "url": "https://plataformaassaad.com.br/?p=31839",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2014/segundo-dia/durante-uma-epidemia-de-uma-gripe-viral-o-secretario-de-saude-de-um-municipio-comprou-16-galoes-de/",
+   "https://plataformaassaad.com.br/?p=31839",
+   "https://descomplica.com.br/gabarito-enem/questoes/2014/segundo-dia"
+  ]
+ },
+ "175": {
+  "enunciado": "Os vidros de um fabricante deixam passar entre **70% e 90%** da luz, conforme o lote. As películas instaladas deixam passar entre **50% e 70%**. Uma porcentagem **P** da luz atravessa o vidro **e** a película.\n\nA pergunta: qual é o intervalo possível de P?",
+  "correta": "A luz passa primeiro pelo vidro e depois pela película: as porcentagens se **multiplicam**.\n- **Mínimo:** vidro menos transparente × película menos transparente = 0,70 × 0,50 = **0,35 = 35%**.\n- **Máximo:** vidro mais transparente × película mais transparente = 0,90 × 0,70 = **0,63 = 63%**.\n\nP varia de **35% a 63%**. Resposta **A**: [35; 63].",
+  "distratores": {
+   "B": "Não identificamos a conta que leva a esse valor com os dados do enunciado. O mínimo correto é 0,70 × 0,50 = 35%.",
+   "C": "[50; 70] é só a transparência da película; ignora a perda no vidro.",
+   "D": "[50; 90] junta o menor valor da película e o maior do vidro, sem multiplicar.",
+   "E": "[70; 90] é só a transparência do vidro; ignora a película."
+  },
+  "dica": "Se o vidro deixa passar 70% e a película deixa passar 50% do que chegou nela, quanto da luz original atravessa os dois?\n\nPorcentagens aplicadas em sequência se multiplicam.",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 175 da prova azul do 2º dia do ENEM 2014 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2014/segundo-dia/os-vidros-para-veiculos-produzidos-por-certo-fabricante-tem-transparencias-entre-70-e-90/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "porcentagem e juros",
+    "subtopico": "Porcentagens sucessivas (produto)"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "desigualdades",
+    "subtopico": "Intervalo de valores mínimo e máximo"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** obter o intervalo de um produto de porcentagens a partir dos intervalos de cada fator.\n\n**O que facilita:** as contas são produtos simples (0,7 × 0,5 e 0,9 × 0,7).\n\n**O que dificulta:** perceber que as porcentagens se multiplicam (não se somam nem se escolhem); C, D e E atraem quem não combina os dois efeitos.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H4 de Matemática e suas Tecnologias (avaliar a razoabilidade de um resultado numérico na construção de argumentos sobre afirmações quantitativas).\n\n**Habilidade na questão:** A H4 pede avaliar a razoabilidade de um resultado numérico na construção de argumentos sobre afirmações quantitativas; aqui o passo decisivo é avaliar que, com vidro e película, a luz que passa tem de ser menor que a de cada um sozinho, o que leva ao produto (35% a 63%).",
+   "em_sala": "Use duas folhas de papel-celofane e um luxímetro de celular para medir quanta luz atravessa uma, a outra e as duas juntas.",
+   "atualidades": "As regras de trânsito brasileiras fixam uma transparência mínima para os vidros com película, e a fiscalização usa medidores para conferir.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 175 da prova azul do 2º dia do ENEM 2014 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2014/segundo-dia/os-vidros-para-veiculos-produzidos-por-certo-fabricante-tem-transparencias-entre-70-e-90/",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Resolução comentada da questão 175, caderno azul do ENEM 2014 (Plataforma Assaad)",
+     "url": "https://plataformaassaad.com.br/?p=31838",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2014/segundo-dia/os-vidros-para-veiculos-produzidos-por-certo-fabricante-tem-transparencias-entre-70-e-90/",
+   "https://plataformaassaad.com.br/?p=31838",
+   "https://descomplica.com.br/gabarito-enem/questoes/2014/segundo-dia"
+  ]
+ },
+ "176": {
+  "enunciado": "Um gráfico de linhas mostra, de segunda a domingo, a quantidade de bactérias de duas espécies:\n- Espécie I: 350 (seg), 800 (ter), 1 450 (qua), 650 (qui), 300 (sex), 290 (sáb), 0 (dom).\n- Espécie II: 1 250 (seg), 1 100 (ter), 300 (qua), 850 (qui), 1 400 (sex), 1 000 (sáb), 1 350 (dom).\n\nA pergunta: em que dia a quantidade **total** de bactérias foi máxima?",
+  "correta": "Some as duas espécies em cada dia:\n- seg: 350 + 1 250 = 1 600\n- **ter: 800 + 1 100 = 1 900**\n- qua: 1 450 + 300 = 1 750\n- qui: 650 + 850 = 1 500\n- sex: 300 + 1 400 = 1 700\n- sáb: 290 + 1 000 = 1 290\n- dom: 0 + 1 350 = 1 350\n\nO maior total é na **terça-feira**. Resposta **A**.",
+  "distratores": {
+   "B": "Quarta-feira é o pico da espécie I (1 450), mas a espécie II cai para 300: total 1 750.",
+   "C": "Quinta-feira é quando as linhas se cruzam; o total (1 500) não é o maior.",
+   "D": "Sexta-feira é o pico da espécie II (1 400), mas a espécie I está em 300: total 1 700.",
+   "E": "Domingo tem só a espécie II (1 350); a espécie I chega a zero."
+  },
+  "dica": "Não procure o ponto mais alto de uma linha só: some os dois valores de cada dia.\n\nO máximo de uma soma não precisa coincidir com o máximo de cada parcela.",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 176 da prova azul do 2º dia do ENEM 2014 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2014/segundo-dia/um-cientista-trabalha-com-as-especies-i-e-ii-de-bacterias-em-um-ambiente-de-cultura/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos de estatística e probabilidade",
+    "topico": "representação e análise de dados",
+    "subtopico": "Leitura de gráfico de linhas com duas séries"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos algébricos",
+    "topico": "gráficos e funções",
+    "subtopico": "Soma de duas funções lidas no gráfico"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** somar duas séries de um gráfico de linhas e achar o maior total.\n\n**O que facilita:** os valores estão escritos no gráfico.\n\n**O que dificulta:** não confundir o pico de uma espécie (B ou D) com o maior total.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H20 de Matemática e suas Tecnologias (interpretar gráfico cartesiano que represente relações entre grandezas).\n\n**Habilidade na questão:** A H20 pede interpretar gráfico cartesiano que represente relações entre grandezas; aqui o passo decisivo é interpretar o gráfico somando as duas séries dia a dia, em vez de olhar o pico de cada linha.",
+   "em_sala": "Peça que a turma desenhe a linha do total no mesmo gráfico e observe onde ela atinge o máximo.",
+   "atualidades": "Laboratórios e vigilâncias sanitárias acompanham populações de microrganismos com gráficos como esse, por exemplo no controle de qualidade da água.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 176 da prova azul do 2º dia do ENEM 2014 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2014/segundo-dia/um-cientista-trabalha-com-as-especies-i-e-ii-de-bacterias-em-um-ambiente-de-cultura/",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Resolução comentada da questão 176, caderno azul do ENEM 2014 (Plataforma Assaad)",
+     "url": "https://plataformaassaad.com.br/questao-176-caderno-azul-do-enem-2014/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2014/segundo-dia/um-cientista-trabalha-com-as-especies-i-e-ii-de-bacterias-em-um-ambiente-de-cultura/",
+   "https://plataformaassaad.com.br/questao-176-caderno-azul-do-enem-2014/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2014/segundo-dia"
+  ]
+ },
+ "177": {
+  "enunciado": "Um depósito de leite é formado por **dois cubos** que se comunicam: a aresta do cubo de baixo é o **dobro** da aresta do cubo de cima. Uma torneira de vazão constante levou **8 minutos** para encher **metade** do cubo de baixo.\n\nA pergunta: quantos minutos a torneira levará para encher o **restante** do depósito?",
+  "correta": "Chame de **a** a aresta do cubo de cima; a de baixo é **2a**.\n1. Volumes: cubo de cima = **a³**; cubo de baixo = (2a)³ = **8a³**.\n2. Metade do cubo de baixo = **4a³**, em 8 min → a torneira enche **a³ a cada 2 min**.\n3. Falta encher: a outra metade de baixo (4a³) + o cubo de cima (a³) = **5a³**.\n4. Tempo: 5 × 2 = **10 min**.\n\nResposta **B**.",
+  "distratores": {
+   "A": "8 minutos encheria só a outra metade do cubo de baixo; falta também o cubo de cima.",
+   "C": "16 aparece se o cubo de cima tiver metade do volume do de baixo (como se dobrar a aresta dobrasse o volume); na verdade, ele tem 1/8.",
+   "D": "18 = 8 + 10 é o tempo **total** para encher o depósito; a pergunta pede só o restante.",
+   "E": "24 aparece se o cubo de cima tiver o mesmo volume do de baixo; como a aresta é a metade, o volume é 1/8."
+  },
+  "dica": "Se a aresta dobra, o volume do cubo é multiplicado por quanto? Compare o volume que falta com o que já foi enchido em 8 minutos.\n\nVolume do cubo = aresta³: dobrar a aresta multiplica o volume por 8.",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 177 da prova azul do 2º dia do ENEM 2014 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2014/segundo-dia/um-fazendeiro-tem-um-deposito-para-armazenar-leite-formado-por-duas-partes-cubicas-que-se-comunicam/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos geométricos",
+    "topico": "comprimentos, áreas e volumes",
+    "subtopico": "Volume do cubo e razão entre volumes"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "razões e proporções",
+    "subtopico": "Vazão constante: tempo proporcional ao volume"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** comparar volumes de cubos semelhantes e usar a proporção entre volume e tempo.\n\n**O que facilita:** o enunciado dá a relação entre as arestas.\n\n**O que dificulta:** lembrar que o volume vai ao cubo (8 vezes) e responder só o tempo restante; D atrai quem calcula o tempo total.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H16 de Matemática e suas Tecnologias (resolver situação-problema envolvendo a variação de grandezas, direta ou inversamente proporcionais).\n\n**Habilidade na questão:** A H16 pede resolver situação-problema envolvendo a variação de grandezas, direta ou inversamente proporcionais; aqui o passo decisivo é usar a proporção direta entre volume e tempo (4a³ em 8 min, logo 5a³ em 10 min).",
+   "em_sala": "Use cubinhos de montar para construir um cubo de aresta 1 e outro de aresta 2 e conte quantos cubinhos cada um tem.",
+   "atualidades": "Reservatórios de água e silos são dimensionados assim: dobrar as medidas aumenta muito a capacidade, o que é levado em conta no projeto.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 177 da prova azul do 2º dia do ENEM 2014 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2014/segundo-dia/um-fazendeiro-tem-um-deposito-para-armazenar-leite-formado-por-duas-partes-cubicas-que-se-comunicam/",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Resolução comentada da questão 177, caderno azul do ENEM 2014 (Plataforma Assaad)",
+     "url": "https://plataformaassaad.com.br/?p=31844",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2014/segundo-dia/um-fazendeiro-tem-um-deposito-para-armazenar-leite-formado-por-duas-partes-cubicas-que-se-comunicam/",
+   "https://plataformaassaad.com.br/?p=31844",
+   "https://descomplica.com.br/gabarito-enem/questoes/2014/segundo-dia"
+  ]
+ },
+ "178": {
+  "enunciado": "Uma casa consome **20 160 Wh** por dia. Ela tem **100 células solares** retangulares de **6 cm × 8 cm**, e cada célula produz **24 Wh por centímetro de diagonal** por dia. O dono quer produzir **exatamente** o que consome.\n\nA pergunta: o que ele deve fazer?",
+  "correta": "1. Diagonal de cada célula: √(6² + 8²) = √100 = **10 cm**.\n2. Produção de cada célula: 10 × 24 = **240 Wh** por dia.\n3. Células necessárias: 20 160 ÷ 240 = **84**.\n4. Ele tem 100, então deve **retirar 16** células.\n\nConferindo: 84 × 240 = 20 160 ✔. Resposta **A**.",
+  "distratores": {
+   "B": "Retirar 40 corresponde a usar a soma dos lados (6 + 8 = 14 cm) como diagonal: 14 × 24 = 336 Wh e 20 160 ÷ 336 = 60 células.",
+   "C": "Acrescentar 5 corresponde a usar o lado de 8 cm como diagonal: 8 × 24 = 192 Wh e 20 160 ÷ 192 = 105 células.",
+   "D": "Acrescentar 20 corresponde a usar 7 cm (média dos lados) como diagonal: 7 × 24 = 168 Wh e 20 160 ÷ 168 = 120 células.",
+   "E": "Acrescentar 40 corresponde a usar o lado de 6 cm como diagonal: 6 × 24 = 144 Wh e 20 160 ÷ 144 = 140 células."
+  },
+  "dica": "A diagonal de um retângulo 6 × 8 forma um triângulo retângulo com os lados. Use o teorema de Pitágoras. Depois calcule quantas células bastam.\n\n6, 8 e 10 é um trio pitagórico (como 3, 4 e 5).",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 178 da prova azul do 2º dia do ENEM 2014 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2014/segundo-dia/diariamente-uma-residencia-consome-20-160-wh-essa-residencia-possui-100-celulas-solares-retangular/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos geométricos",
+    "topico": "relações métricas nos triângulos",
+    "subtopico": "Teorema de Pitágoras: diagonal do retângulo"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "razões e proporções",
+    "subtopico": "Produção de energia proporcional à diagonal"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** calcular a diagonal do retângulo e o número de células que produz exatamente o consumo.\n\n**O que facilita:** 6-8-10 é um trio pitagórico conhecido.\n\n**O que dificulta:** calcular a diagonal (e não usar um lado ou a soma dos lados); cada erro leva a uma das alternativas erradas.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H14 de Matemática e suas Tecnologias (avaliar proposta de intervenção na realidade utilizando conhecimentos geométricos relacionados a grandezas e medidas).\n\n**Habilidade na questão:** A H14 pede avaliar proposta de intervenção na realidade utilizando conhecimentos geométricos relacionados a grandezas e medidas; aqui o passo decisivo é avaliar a quantidade de células a partir da diagonal (10 cm) e concluir que 84 bastam.",
+   "em_sala": "Peça que os alunos meçam a diagonal de cadernos e telas e confiram com o teorema de Pitágoras.",
+   "atualidades": "A energia solar em residências cresceu muito no Brasil, e o dimensionamento dos painéis parte do consumo mensal informado na conta de luz.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 178 da prova azul do 2º dia do ENEM 2014 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2014/segundo-dia/diariamente-uma-residencia-consome-20-160-wh-essa-residencia-possui-100-celulas-solares-retangular/",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Resolução comentada da questão 178, caderno azul do ENEM 2014 (Plataforma Assaad)",
+     "url": "https://plataformaassaad.com.br/?p=31843",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2014/segundo-dia/diariamente-uma-residencia-consome-20-160-wh-essa-residencia-possui-100-celulas-solares-retangular/",
+   "https://plataformaassaad.com.br/?p=31843",
+   "https://descomplica.com.br/gabarito-enem/questoes/2014/segundo-dia"
+  ]
+ },
+ "179": {
+  "enunciado": "Uma pessoa compra toda semana a mesma quantidade de um produto que custa **R$ 10,00** e leva sempre **R$ 6,00 a mais** do que precisa. Um dia, o preço subiu **20%**, e o dinheiro levado deu exatamente para comprar **duas unidades a menos** do que o habitual.\n\nA pergunta: quanto ela levava por semana?",
+  "correta": "Seja **n** a quantidade habitual.\n1. Dinheiro levado: **10n + 6**.\n2. Novo preço: 10 + 20% de 10 = **R$ 12,00**.\n3. O dinheiro dá exatamente para n − 2 unidades: 12(n − 2) = 10n + 6 → 12n − 24 = 10n + 6 → 2n = 30 → **n = 15**.\n4. Dinheiro levado: 10 × 15 + 6 = **R$ 156,00**.\n\nConferindo: 12 × 13 = 156 ✔. Resposta **B**.",
+  "distratores": {
+   "A": "Não identificamos a conta que leva a esse valor com os dados do enunciado.",
+   "C": "Não identificamos a conta que leva a esse valor com os dados do enunciado.",
+   "D": "Não identificamos a conta que leva a esse valor com os dados do enunciado.",
+   "E": "R$ 24,00 é o valor das duas unidades a menos ao novo preço (2 × 12), uma parte da equação, não a quantia levada."
+  },
+  "dica": "Chame de n a quantidade habitual. Escreva quanto ela leva (10n + 6) e quanto custam n − 2 unidades com o novo preço. Iguale.\n\nConfira a resposta voltando ao enunciado.",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 179 da prova azul do 2º dia do ENEM 2014 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2014/segundo-dia/uma-pessoa-compra-semanalmente-numa-mesma-loja-sempre-a-mesma-quantidade-de-um-produto-que-custa/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos algébricos",
+    "topico": "equações e inequações",
+    "subtopico": "Equação do 1.º grau a partir de um problema"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "porcentagem e juros",
+    "subtopico": "Aumento de 20% no preço"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** modelar o problema com uma equação do 1.º grau.\n\n**O que facilita:** o aumento de 20% sobre R$ 10 dá um valor inteiro (R$ 12).\n\n**O que dificulta:** montar a equação certa (12(n − 2) = 10n + 6) e responder a quantia, não o número de unidades.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H21 de Matemática e suas Tecnologias (resolver situação-problema cuja modelagem envolva conhecimentos algébricos).\n\n**Habilidade na questão:** A H21 pede resolver situação-problema cuja modelagem envolva conhecimentos algébricos; aqui o passo decisivo é traduzir o enunciado na equação 12(n − 2) = 10n + 6.",
+   "em_sala": "Peça que a turma crie um problema parecido com outros valores e troque com um colega para resolver.",
+   "atualidades": "A inflação de alimentos faz muitas famílias reduzirem a quantidade comprada para manter o mesmo gasto, como na situação do problema.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 179 da prova azul do 2º dia do ENEM 2014 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2014/segundo-dia/uma-pessoa-compra-semanalmente-numa-mesma-loja-sempre-a-mesma-quantidade-de-um-produto-que-custa/",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Resolução comentada da questão 179, caderno azul do ENEM 2014 (Plataforma Assaad)",
+     "url": "https://plataformaassaad.com.br/?p=31842",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2014/segundo-dia/uma-pessoa-compra-semanalmente-numa-mesma-loja-sempre-a-mesma-quantidade-de-um-produto-que-custa/",
+   "https://plataformaassaad.com.br/?p=31842",
+   "https://descomplica.com.br/gabarito-enem/questoes/2014/segundo-dia"
+  ]
+ },
+ "180": {
+  "enunciado": "Um executivo viaja entre as cidades A e B, em fusos diferentes. O voo dura **6 horas**. Ele sempre sai de A às **15h** e chega a B às **18h** (horários locais). Um dia, precisa estar de volta em A até, no máximo, **13h do dia seguinte** (horário de A).\n\nA pergunta: até que horário (local de B) ele deve sair de B?",
+  "correta": "1. **Diferença de fuso:** sai de A às 15h e voa 6 h, ou seja, chega às 21h no horário de A. Em B, são 18h. Então **B está 3 h atrás de A**.\n2. **Chegada em A:** até 13h (horário de A).\n3. **Saída:** 6 h antes, às **7h no horário de A**.\n4. **Convertendo para B:** 7h − 3h = **4h**, horário de B.\n\nResposta **D**.",
+  "distratores": {
+   "A": "16h = 13h + 3h: soma a diferença de fuso no sentido errado e não desconta as 6 h de voo.",
+   "B": "10h é o horário de B no momento da chegada a A (13h em A = 10h em B), não o da partida.",
+   "C": "7h é o horário de partida no fuso de **A**; a pergunta pede o horário local de B.",
+   "E": "1h aplica a diferença de fuso no sentido errado ou duas vezes (4h − 3h)."
+  },
+  "dica": "Primeiro descubra a diferença de fuso usando o voo de ida (15h + 6 h de voo = 21h em A, mas são 18h em B). Depois calcule a volta.\n\nTrabalhe sempre num fuso só e converta no final.",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 180 da prova azul do 2º dia do ENEM 2014 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2014/segundo-dia/um-executivo-sempre-viaja-entre-as-cidades-a-e-b-que-estao-localizadas-em-fusos-horarios-distintos/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos geométricos",
+    "topico": "grandezas, unidades de medida e escalas",
+    "subtopico": "Operações com horas e fusos horários"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "operações em conjuntos numéricos (naturais, inteiros, racionais e reais)",
+    "subtopico": "Adição e subtração de horas"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** calcular a diferença de fuso e o horário de partida, convertendo entre os dois fusos.\n\n**O que facilita:** os números são pequenos e inteiros.\n\n**O que dificulta:** não misturar os fusos; B e C atraem quem para no horário de A ou no de chegada.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H23 de Matemática e suas Tecnologias (avaliar propostas de intervenção na realidade utilizando conhecimentos algébricos).\n\n**Habilidade na questão:** A H23 pede avaliar propostas de intervenção na realidade utilizando conhecimentos algébricos; aqui o passo decisivo é avaliar o horário de partida trabalhando num fuso só (chegada 13h em A, partida 7h em A) e convertendo para B (4h).",
+   "em_sala": "Peça que a turma planeje uma viagem real entre duas cidades de fusos diferentes, calculando horários de saída e chegada em cada fuso.",
+   "atualidades": "O Brasil tem quatro fusos horários; o fim do horário de verão, em 2019, mudou a diferença de horário entre várias capitais durante parte do ano.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 180 da prova azul do 2º dia do ENEM 2014 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2014/segundo-dia/um-executivo-sempre-viaja-entre-as-cidades-a-e-b-que-estao-localizadas-em-fusos-horarios-distintos/",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Resolução comentada da questão 180, caderno azul do ENEM 2014 (Plataforma Assaad)",
+     "url": "https://plataformaassaad.com.br/?p=31841",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2014/segundo-dia/um-executivo-sempre-viaja-entre-as-cidades-a-e-b-que-estao-localizadas-em-fusos-horarios-distintos/",
+   "https://plataformaassaad.com.br/?p=31841",
+   "https://descomplica.com.br/gabarito-enem/questoes/2014/segundo-dia"
+  ]
  }
 }
