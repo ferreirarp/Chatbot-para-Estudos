@@ -4859,5 +4859,573 @@
    "https://projetoagathaedu.com.br/resolucao-questoes-enem/fisica/cinematica-3/12-enem-2014-a-companhia-de-engenharia-de-trafego-cet-de-sao-paulo-testou-em-2013-novos-radares-que-permitem-o.php",
    "https://descomplica.com.br/gabarito-enem/questoes/2014/segundo-dia"
   ]
+ },
+ "166": {
+  "enunciado": "Um gráfico mostra o valor mensal (em reais) de cinco planos de celular (A, B, C, D e E) em função do tempo de chamadas (em minutos), de 0 a 60 min:\n- A: reta que começa em cerca de R$ 24 e sobe devagar (até cerca de R$ 44 em 60 min);\n- B: linha horizontal em R$ 50;\n- C: reta que começa em cerca de R$ 5 e sobe até cerca de R$ 56 em 60 min;\n- D: reta que começa em R$ 30 e sobe até cerca de R$ 62;\n- E: reta que começa em R$ 0 e sobe depressa (cerca de R$ 78 em 60 min).\n\nA pessoa quer gastar **exatamente R$ 30** por mês.\n\nA pergunta: qual plano dá mais tempo de chamada por esse valor?",
+  "correta": "Trace uma linha horizontal em **R$ 30** e veja onde ela corta cada plano. Quanto mais à **direita**, mais minutos:\n- D: corta em **0 min** (R$ 30 é a mensalidade sem ligar);\n- A: corta perto de **18 min**;\n- E: corta perto de **23 min**;\n- C: corta perto de **30 min**, o ponto mais à direita;\n- B: nunca vale R$ 30 (custa sempre R$ 50).\n\nO plano mais vantajoso para R$ 30 é o **C**. Resposta **C**.",
+  "distratores": {
+   "A": "A tem a menor inclinação (fica barato para muito tempo), mas começa em cerca de R$ 24; com R$ 30, dá só uns 18 minutos.",
+   "B": "B custa sempre R$ 50; não há como gastar exatamente R$ 30.",
+   "D": "D já começa em R$ 30: com esse valor, não sobra tempo de chamada.",
+   "E": "E começa em R$ 0, mas sobe muito depressa; com R$ 30, dá cerca de 23 minutos."
+  },
+  "dica": "Imagine uma régua horizontal na altura de R$ 30. Qual reta ela corta mais à direita (mais minutos)?\n\nNum gráfico de custo × tempo, para o mesmo custo, o ponto mais à direita dá mais tempo.",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 166 da prova azul do 2º dia do ENEM 2014 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2014/segundo-dia/no-brasil-ha-varias-operadoras-e-planos-de-telefonia-celular/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos algébricos",
+    "topico": "gráficos e funções",
+    "subtopico": "Leitura de gráficos de funções afins"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos algébricos",
+    "topico": "equações e inequações",
+    "subtopico": "Interseção com a reta y = 30"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** comparar várias retas num gráfico a partir de um valor fixo no eixo vertical.\n\n**O que facilita:** basta traçar uma linha em R$ 30 e comparar os pontos de corte.\n\n**O que dificulta:** não se deixar levar pela reta que começa mais baixo (E) ou pela de menor inclinação (A); o que importa é o corte com R$ 30.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H20 de Matemática e suas Tecnologias (interpretar gráfico cartesiano que represente relações entre grandezas).\n\n**Habilidade na questão:** A H20 pede interpretar gráfico cartesiano que represente relações entre grandezas; aqui o passo decisivo é interpretar o ponto em que cada reta atinge R$ 30 como o tempo de chamada que esse valor permite.",
+   "em_sala": "Peça que a turma pesquise planos de celular reais e monte um gráfico parecido, decidindo qual vale mais a pena para diferentes perfis de uso.",
+   "atualidades": "Hoje os planos cobram principalmente pelo pacote de dados, mas a comparação de custo por uso continua sendo a mesma ideia.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 166 da prova azul do 2º dia do ENEM 2014 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2014/segundo-dia/no-brasil-ha-varias-operadoras-e-planos-de-telefonia-celular/",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Resolução comentada da questão 166, caderno azul do ENEM 2014 (Plataforma Assaad)",
+     "url": "https://plataformaassaad.com.br/?p=31824",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2014/segundo-dia/no-brasil-ha-varias-operadoras-e-planos-de-telefonia-celular/",
+   "https://plataformaassaad.com.br/?p=31824",
+   "https://descomplica.com.br/gabarito-enem/questoes/2014/segundo-dia"
+  ]
+ },
+ "167": {
+  "enunciado": "Uma pílula tem forma de **cilindro com uma semiesfera em cada ponta**, do mesmo raio do cilindro. O cilindro tem sempre **10 mm** de comprimento. O raio vai passar de **5 mm** para **4 mm**. Use π = 3.\n\nA pergunta: de quanto será a redução do volume, em mm³?",
+  "correta": "As duas semiesferas juntas formam **uma esfera**. Então o volume é: cilindro + esfera = π·r²·10 + (4/3)·π·r³.\n1. Raio 5: 3 × 25 × 10 + (4/3) × 3 × 125 = 750 + 500 = **1 250 mm³**.\n2. Raio 4: 3 × 16 × 10 + (4/3) × 3 × 64 = 480 + 256 = **736 mm³**.\n3. Redução: 1 250 − 736 = **514 mm³**.\n\nResposta **E**.",
+  "distratores": {
+   "A": "Não identificamos a conta que leva a esse valor com os dados do enunciado. Para comparar: só a redução do cilindro dá 270 mm³, e só a da esfera, 244 mm³.",
+   "B": "Não identificamos a conta que leva a esse valor com os dados do enunciado.",
+   "C": "Não identificamos a conta que leva a esse valor com os dados do enunciado.",
+   "D": "Não identificamos a conta que leva a esse valor com os dados do enunciado."
+  },
+  "dica": "Junte as duas semiesferas: que sólido elas formam? Calcule o volume da pílula com raio 5 e com raio 4 e subtraia.\n\nVolume do cilindro: π·r²·h. Volume da esfera: (4/3)·π·r³.",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 167 da prova azul do 2º dia do ENEM 2014 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2014/segundo-dia/uma-empresa-farmaceutica-produz-medicamentos-em-pilulas-cada-uma-na-forma-de-um-cilindro/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos geométricos",
+    "topico": "comprimentos, áreas e volumes",
+    "subtopico": "Volume de cilindro e esfera (sólido composto)"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos geométricos",
+    "topico": "características das figuras geométricas planas e espaciais",
+    "subtopico": "Cilindro com semiesferas nas extremidades"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** calcular a variação de volume de um sólido composto (cilindro + duas semiesferas).\n\n**O que facilita:** π = 3 deixa as contas inteiras.\n\n**O que dificulta:** perceber que as duas semiesferas formam uma esfera e lembrar que o comprimento do cilindro não muda; é comum esquecer uma das partes.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H14 de Matemática e suas Tecnologias (avaliar proposta de intervenção na realidade utilizando conhecimentos geométricos relacionados a grandezas e medidas).\n\n**Habilidade na questão:** A H14 pede avaliar proposta de intervenção na realidade utilizando conhecimentos geométricos relacionados a grandezas e medidas; aqui o passo decisivo é avaliar a mudança de raio calculando o volume da pílula antes e depois (1 250 e 736 mm³).",
+   "em_sala": "Peça que a turma modele a pílula com massinha (cilindro + duas meias bolas) e discuta por que diminuir o raio reduz tanto o volume.",
+   "atualidades": "A indústria farmacêutica ajusta forma e tamanho de comprimidos para facilitar a deglutição, especialmente para crianças e idosos.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 167 da prova azul do 2º dia do ENEM 2014 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2014/segundo-dia/uma-empresa-farmaceutica-produz-medicamentos-em-pilulas-cada-uma-na-forma-de-um-cilindro/",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Resolução comentada da questão 167, caderno azul do ENEM 2014 (Plataforma Assaad)",
+     "url": "https://plataformaassaad.com.br/?p=31823",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2014/segundo-dia/uma-empresa-farmaceutica-produz-medicamentos-em-pilulas-cada-uma-na-forma-de-um-cilindro/",
+   "https://plataformaassaad.com.br/?p=31823",
+   "https://descomplica.com.br/gabarito-enem/questoes/2014/segundo-dia"
+  ]
+ },
+ "168": {
+  "enunciado": "Segundo um texto de jornal (2011), dos **853 milhões de hectares** do Brasil, cerca de 470 milhões são cidades, reservas indígenas e áreas de preservação; cerca de **280 milhões** vão para a agropecuária, sendo **200 milhões** de pastagens e **80 milhões** de agricultura.\n\nA pergunta: que percentual do território a agricultura ocupa, aproximadamente?",
+  "correta": "Percentual = parte ÷ todo:\n80 milhões ÷ 853 milhões ≈ **0,0938**, ou seja, cerca de **9,4%**.\n\nEstimativa rápida: 10% de 853 é 85,3; como 80 é um pouco menos, o resultado fica um pouco abaixo de 10%. Resposta **D**.",
+  "distratores": {
+   "A": "32,8% ≈ 280 ÷ 853 é a área de **agropecuária** (pastagem + agricultura), não só de agricultura.",
+   "B": "28,6% ≈ 80 ÷ 280 é a agricultura em relação à **agropecuária**, não ao território.",
+   "C": "10,7 ≈ 853 ÷ 80: inverte a divisão (todo ÷ parte).",
+   "E": "8,0% trata 80 milhões como se fossem 80 em 1 000; o território tem 853 milhões, não 1 000 milhões."
+  },
+  "dica": "Qual é a parte (agricultura) e qual é o todo (território)? Divida a parte pelo todo.\n\nPara conferir uma porcentagem, compare com 10% do todo.",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 168 da prova azul do 2º dia do ENEM 2014 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2014/segundo-dia/o-brasil-e-um-pais-com-uma-vantagem-economica-clara-no-terreno-dos-recursos-naturais/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "porcentagem e juros",
+    "subtopico": "Percentual de uma parte em relação ao todo"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "razões e proporções",
+    "subtopico": "Razão entre áreas"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** calcular o percentual da área agrícola em relação ao território.\n\n**O que facilita:** a conta é uma divisão simples e pode ser estimada.\n\n**O que dificulta:** escolher a parte e o todo certos entre vários números do texto (80, 280, 853); A e B atraem quem usa a agropecuária.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H3 de Matemática e suas Tecnologias (resolver situação-problema envolvendo conhecimentos numéricos).\n\n**Habilidade na questão:** A H3 pede resolver situação-problema envolvendo conhecimentos numéricos; aqui o passo decisivo é identificar a parte (80 milhões) e o todo (853 milhões) e calcular a razão.",
+   "em_sala": "Peça que a turma calcule, com os mesmos dados, o percentual de pastagens e o de áreas protegidas, e monte um gráfico de setores.",
+   "atualidades": "A recuperação de pastagens degradadas é apontada por pesquisadores como forma de ampliar a agricultura sem desmatar novas áreas.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 168 da prova azul do 2º dia do ENEM 2014 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2014/segundo-dia/o-brasil-e-um-pais-com-uma-vantagem-economica-clara-no-terreno-dos-recursos-naturais/",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Resolução comentada da questão 168, caderno azul do ENEM 2014 (Plataforma Assaad)",
+     "url": "https://plataformaassaad.com.br/?p=31822",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2014/segundo-dia/o-brasil-e-um-pais-com-uma-vantagem-economica-clara-no-terreno-dos-recursos-naturais/",
+   "https://plataformaassaad.com.br/?p=31822",
+   "https://descomplica.com.br/gabarito-enem/questoes/2014/segundo-dia"
+  ]
+ },
+ "169": {
+  "enunciado": "Uma gravura retangular mede **8 m × 6 m**. Ela será reproduzida numa folha de **42 cm × 30 cm**, deixando **3 cm** livres em cada margem, ocupando o máximo possível da região disponível e mantendo as proporções.\n\nA pergunta: qual será a escala da reprodução?",
+  "correta": "1. **Região disponível:** 42 − 6 = **36 cm** por 30 − 6 = **24 cm**.\n2. **Gravura em cm:** 800 cm × 600 cm (proporção 4 : 3).\n3. **Testando os lados:**\n- pela largura: 36 ÷ 800 = 1 : 22,2, mas aí a altura seria 600 ÷ 22,2 = 27 cm, maior que 24 → **não cabe**;\n- pela altura: 24 ÷ 600 = **1 : 25**; a largura fica 800 ÷ 25 = 32 cm ≤ 36 ✔.\n\nA escala é **1 : 25**. Resposta **D**.",
+  "distratores": {
+   "A": "Não identificamos a conta que leva a esse valor com os dados do enunciado.",
+   "B": "Não identificamos a conta que leva a esse valor com os dados do enunciado.",
+   "C": "1 : 20 = 30 ÷ 600: usa a altura total da folha (30 cm), sem descontar as margens; a gravura não caberia na região disponível.",
+   "E": "32 é a **largura** da reprodução em centímetros (800 ÷ 25), não a escala."
+  },
+  "dica": "Desconte as margens. Depois teste: se a largura da gravura ocupar os 36 cm, a altura cabe nos 24 cm? E se a altura ocupar os 24 cm?\n\nPara caber, vale a escala do lado mais \"apertado\".",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 169 da prova azul do 2º dia do ENEM 2014 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2014/segundo-dia/a-figura-1-representa-uma-gravura-retangular-com-8-m-de-comprimento-e-6-m-de-altura/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos geométricos",
+    "topico": "grandezas, unidades de medida e escalas",
+    "subtopico": "Escala de redução com proporções mantidas"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "razões e proporções",
+    "subtopico": "Razão entre medidas do desenho e reais"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** determinar a maior escala que faz a gravura caber na região disponível, mantendo a proporção.\n\n**O que facilita:** as contas são divisões simples (24 ÷ 600, 36 ÷ 800).\n\n**O que dificulta:** descontar as margens nos dois lados e testar qual dimensão limita a reprodução; quem usa só a largura chega a 1 : 22,2 e a figura não cabe.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H11 de Matemática e suas Tecnologias (utilizar a noção de escalas na leitura de representação de situação do cotidiano).\n\n**Habilidade na questão:** A H11 pede utilizar a noção de escalas na leitura de representação de situação do cotidiano; aqui o passo decisivo é perceber que a altura (24 cm para 600 cm) limita a reprodução e dá a escala 1 : 25.",
+   "em_sala": "Peça que cada aluno reproduza uma foto retangular numa folha com margens, escolhendo a maior escala possível.",
+   "atualidades": "Gráficas e programas de impressão fazem esse cálculo ao \"ajustar à página\" uma imagem sem distorcê-la.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 169 da prova azul do 2º dia do ENEM 2014 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2014/segundo-dia/a-figura-1-representa-uma-gravura-retangular-com-8-m-de-comprimento-e-6-m-de-altura/",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Resolução comentada da questão 169, caderno azul do ENEM 2014 (Plataforma Assaad)",
+     "url": "https://plataformaassaad.com.br/?p=31821",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2014/segundo-dia/a-figura-1-representa-uma-gravura-retangular-com-8-m-de-comprimento-e-6-m-de-altura/",
+   "https://plataformaassaad.com.br/?p=31821",
+   "https://descomplica.com.br/gabarito-enem/questoes/2014/segundo-dia"
+  ]
+ },
+ "170": {
+  "enunciado": "Canudos de diploma são feitos com folhas de papel **quadradas**, enroladas sem folga em torno de um cilindro de madeira de **diâmetro d**, dando **5 voltas completas**. A espessura do papel é desprezível.\n\nA pergunta: quanto mede o lado da folha?",
+  "correta": "1. Uma volta em torno do cilindro tem o comprimento da circunferência: **π·d** (ou 2·π·r, com r = d/2).\n2. Cinco voltas: **5·π·d**.\n3. Esse é o lado da folha que é enrolado; como a folha é quadrada, o lado mede **5πd**.\n\nResposta **D**.",
+  "distratores": {
+   "A": "π·d é o comprimento de **uma** volta só.",
+   "B": "Não identificamos a conta que leva a esse valor com os dados do enunciado.",
+   "C": "Não identificamos a conta que leva a esse valor com os dados do enunciado.",
+   "E": "10πd = 5 × 2πd: usa a fórmula 2πr com o **diâmetro** no lugar do raio."
+  },
+  "dica": "Quanto mede uma volta em torno de um cilindro de diâmetro d? E cinco voltas?\n\nComprimento da circunferência = π × diâmetro = 2 × π × raio.",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 170 da prova azul do 2º dia do ENEM 2014 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2014/segundo-dia/uma-empresa-que-organiza-eventos-de-formatura-confecciona-canudos-de-diplomas-a-partir-de-folhas-de/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos geométricos",
+    "topico": "circunferências",
+    "subtopico": "Comprimento da circunferência: πd"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos algébricos",
+    "topico": "funções algébricas do 1.º e do 2.º graus, polinomiais, racionais, exponenciais e logarítmicas",
+    "subtopico": "Expressão algébrica em função de d"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** relacionar o lado da folha ao comprimento de cinco voltas em torno do cilindro.\n\n**O que facilita:** a ideia de \"enrolar\" leva diretamente ao comprimento da circunferência.\n\n**O que dificulta:** usar o diâmetro corretamente (πd, não 2πd); quem aplica 2πr com d marca E.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H19 de Matemática e suas Tecnologias (identificar representações algébricas que expressem a relação entre grandezas).\n\n**Habilidade na questão:** A H19 pede identificar representações algébricas que expressem a relação entre grandezas; aqui o passo decisivo é identificar 5πd como a expressão que relaciona o lado da folha ao diâmetro do cilindro.",
+   "em_sala": "Peça que os alunos enrolem uma tira de papel em volta de um copo cinco vezes, meçam a tira e comparem com 5 × π × diâmetro do copo.",
+   "atualidades": "Bobinas de papel, fios e cabos são vendidos por comprimento, calculado a partir do número de voltas e do diâmetro do carretel.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 170 da prova azul do 2º dia do ENEM 2014 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2014/segundo-dia/uma-empresa-que-organiza-eventos-de-formatura-confecciona-canudos-de-diplomas-a-partir-de-folhas-de/",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Resolução comentada da questão 170, caderno azul do ENEM 2014 (Plataforma Assaad)",
+     "url": "https://plataformaassaad.com.br/?p=31820",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2014/segundo-dia/uma-empresa-que-organiza-eventos-de-formatura-confecciona-canudos-de-diplomas-a-partir-de-folhas-de/",
+   "https://plataformaassaad.com.br/?p=31820",
+   "https://descomplica.com.br/gabarito-enem/questoes/2014/segundo-dia"
+  ]
+ },
+ "171": {
+  "enunciado": "Uma ponte terá **três pontos de sustentação** e carga máxima de **12 t**. O ponto central recebe **60%** da carga, e o restante é dividido **igualmente** entre os outros dois.\n\nA pergunta: com carga máxima, quanto recebe cada ponto (lateral, central, lateral)?",
+  "correta": "1. Ponto central: 60% de 12 = **7,2 t**.\n2. Restante: 12 − 7,2 = 4,8 t.\n3. Cada ponto lateral: 4,8 ÷ 2 = **2,4 t**.\n\nConferindo: 2,4 + 7,2 + 2,4 = 12 ✔. Resposta **C**: 2,4 t; 7,2 t; 2,4 t.",
+  "distratores": {
+   "A": "8,4 t é 70% de 12; o central recebe 60%.",
+   "B": "6,0 t é 50% de 12 no ponto central.",
+   "D": "4,8 t no centro é 40% de 12 (troca o central pelo restante); cada lateral teria 30%.",
+   "E": "Inverte a distribuição: o central fica com menos carga que os laterais."
+  },
+  "dica": "Calcule 60% de 12. O que sobra é dividido em duas partes iguais.\n\n60% = 60/100 = 0,6.",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 171 da prova azul do 2º dia do ENEM 2014 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2014/segundo-dia/uma-ponte-precisa-ser-dimensionada-de-forma-que-possa-ter-tres-pontos-de-sustentacao/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "porcentagem e juros",
+    "subtopico": "Porcentagem de uma quantidade"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "operações em conjuntos numéricos (naturais, inteiros, racionais e reais)",
+    "subtopico": "Divisão do restante em partes iguais"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** aplicar uma porcentagem e dividir o restante igualmente.\n\n**O que facilita:** as contas são diretas e a soma confere o resultado.\n\n**O que dificulta:** poucos obstáculos; atenção à ordem pedida (lateral, central, lateral).\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H3 de Matemática e suas Tecnologias (resolver situação-problema envolvendo conhecimentos numéricos).\n\n**Habilidade na questão:** A H3 pede resolver situação-problema envolvendo conhecimentos numéricos; aqui o passo decisivo é calcular 60% de 12 t e repartir os 40% restantes entre os dois apoios laterais.",
+   "em_sala": "Monte com a turma uma \"ponte\" de régua apoiada em três pilhas de livros e discuta onde a carga se concentra.",
+   "atualidades": "Engenheiros calculam a distribuição de carga em pontes e viadutos; inspeções periódicas verificam se os apoios suportam o tráfego atual.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 171 da prova azul do 2º dia do ENEM 2014 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2014/segundo-dia/uma-ponte-precisa-ser-dimensionada-de-forma-que-possa-ter-tres-pontos-de-sustentacao/",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Resolução comentada da questão 171, caderno azul do ENEM 2014 (Plataforma Assaad)",
+     "url": "https://plataformaassaad.com.br/?p=31846",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2014/segundo-dia/uma-ponte-precisa-ser-dimensionada-de-forma-que-possa-ter-tres-pontos-de-sustentacao/",
+   "https://plataformaassaad.com.br/?p=31846",
+   "https://descomplica.com.br/gabarito-enem/questoes/2014/segundo-dia"
+  ]
+ },
+ "172": {
+  "enunciado": "Os incas registravam números com o **quipus**: uma corda principal com cordas pendentes, em que os nós, conforme a posição, valem **milhares, centenas, dezenas e unidades**; o **zero** é representado por **nenhum nó**. Na Figura 1, o quipus representa 2 453. Na Figura 2, a corda tem, de cima para baixo: **3 nós** na faixa dos milhares, **nenhum nó** nas centenas, **6 nós** nas dezenas e **4 nós** nas unidades.\n\nA pergunta: que número a Figura 2 representa?",
+  "correta": "Leia posição por posição:\n- milhares: 3 → 3 000;\n- centenas: nenhum nó → **0**;\n- dezenas: 6 → 60;\n- unidades: 4 → 4.\n\nNúmero: **3 064**. Resposta **C**.",
+  "distratores": {
+   "A": "364 ignora o zero das centenas e junta os algarismos.",
+   "B": "463 lê os algarismos na ordem inversa e ignora o zero.",
+   "D": "3 640 põe o zero no lugar errado (nas unidades, em vez das centenas).",
+   "E": "4 603 lê as posições de baixo para cima."
+  },
+  "dica": "Use a Figura 1 para entender qual faixa é de milhares, centenas, dezenas e unidades. Uma faixa sem nós vale zero.\n\nNum sistema posicional, o lugar do algarismo define seu valor.",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 172 da prova azul do 2º dia do ENEM 2014 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2014/segundo-dia/os-incas-desenvolveram-uma-maneira-de-registrar-quantidades-e-representar-numeros-utilizando-um/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "operações em conjuntos numéricos (naturais, inteiros, racionais e reais)",
+    "subtopico": "Sistema de numeração decimal posicional"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** ler um número num sistema posicional diferente (quipus), incluindo o zero.\n\n**O que facilita:** a Figura 1 serve de modelo e o enunciado explica a regra do zero.\n\n**O que dificulta:** não esquecer a posição vazia (zero nas centenas); A e D atraem quem não marca o zero no lugar certo.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H1 de Matemática e suas Tecnologias (reconhecer, no contexto social, diferentes significados e representações dos números e operações - naturais, inteiros, racionais ou reais).\n\n**Habilidade na questão:** A H1 pede reconhecer, no contexto social, diferentes significados e representações dos números e operações; aqui o passo decisivo é reconhecer no quipus um sistema decimal posicional em que a faixa sem nós representa o zero.",
+   "em_sala": "Peça que a turma represente com barbante e nós números como 1 005 e 2 340 e troque com colegas para a leitura.",
+   "atualidades": "Pesquisadores ainda estudam os quipus incas: parte deles registrava números, mas alguns podem guardar outras informações que não foram decifradas.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 172 da prova azul do 2º dia do ENEM 2014 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2014/segundo-dia/os-incas-desenvolveram-uma-maneira-de-registrar-quantidades-e-representar-numeros-utilizando-um/",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Resolução comentada da questão 172, caderno azul do ENEM 2014 (Plataforma Assaad)",
+     "url": "https://plataformaassaad.com.br/?p=31837",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2014/segundo-dia/os-incas-desenvolveram-uma-maneira-de-registrar-quantidades-e-representar-numeros-utilizando-um/",
+   "https://plataformaassaad.com.br/?p=31837",
+   "https://descomplica.com.br/gabarito-enem/questoes/2014/segundo-dia"
+  ]
+ },
+ "173": {
+  "enunciado": "A maior piscina do mundo, em San Alfonso del Mar (Chile), cobre um terreno de **8 hectares**. **1 hectare = 1 hectômetro quadrado**.\n\nA pergunta: qual é a área do terreno em metros quadrados?",
+  "correta": "1. 1 hectômetro = **100 m**.\n2. 1 hectômetro quadrado = 100 m × 100 m = **10 000 m²**.\n3. 8 hectares = 8 × 10 000 = **80 000 m²**.\n\nResposta **E**.",
+  "distratores": {
+   "A": "8 é o número de hectares, sem conversão.",
+   "B": "80 = 8 × 10: usa o fator de conversão do decâmetro (1 dam = 10 m) para comprimento.",
+   "C": "800 = 8 × 100: converte como se fosse comprimento (1 hm = 100 m), sem elevar ao quadrado.",
+   "D": "8 000 = 8 × 1 000: usa um fator que não corresponde nem ao comprimento (100) nem à área (10 000)."
+  },
+  "dica": "Quantos metros tem 1 hectômetro? Um quadrado de 1 hm de lado tem quantos m²?\n\nEm unidades de área, o fator de conversão é o quadrado do fator de comprimento.",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 173 da prova azul do 2º dia do ENEM 2014 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2014/segundo-dia/a-maior-piscina-do-mundo-registrada-no-livro-guiness-esta-localizada-no-chile-em-san-alfonso-del/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos geométricos",
+    "topico": "grandezas, unidades de medida e escalas",
+    "subtopico": "Conversão de unidades de área: hectare e metro quadrado"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos geométricos",
+    "topico": "comprimentos, áreas e volumes",
+    "subtopico": "Área do quadrado de 1 hm de lado"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** converter hectares em metros quadrados.\n\n**O que facilita:** o enunciado dá a equivalência 1 ha = 1 hm².\n\n**O que dificulta:** elevar ao quadrado o fator de conversão (100² = 10 000); C atrai quem converte área como comprimento.\n\n**Fonte:** há resolução publicada desta questão (ver recursos); a resposta foi refeita aqui por dois caminhos (a leitura da alternativa certa e a eliminação das outras) e coincide com o gabarito oficial.\n\n**Dados do INEP:** habilidade H10 de Matemática e suas Tecnologias (identificar relações entre grandezas e unidades de medida).\n\n**Habilidade na questão:** A H10 pede identificar relações entre grandezas e unidades de medida; aqui o passo decisivo é identificar que 1 hm² = (100 m)² = 10 000 m².",
+   "em_sala": "Marque no pátio um quadrado de 10 m × 10 m (100 m²) e peça que a turma estime quantos caberiam num hectare.",
+   "atualidades": "O hectare é a unidade usada para medir áreas de lavouras, desmatamento e queimadas nos relatórios oficiais.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 173 da prova azul do 2º dia do ENEM 2014 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2014/segundo-dia/a-maior-piscina-do-mundo-registrada-no-livro-guiness-esta-localizada-no-chile-em-san-alfonso-del/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2014/segundo-dia/a-maior-piscina-do-mundo-registrada-no-livro-guiness-esta-localizada-no-chile-em-san-alfonso-del/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2014/segundo-dia"
+  ]
+ },
+ "174": {
+  "enunciado": "O secretário de saúde comprou **16 galões de 4 litros** de álcool em gel para dividir igualmente entre **10 escolas**. Cada escola receberá **20 recipientes** iguais, cheios até a capacidade máxima, usando todo o gel. Recipientes à venda: I 0,125 L; II 0,250 L; III **0,320 L**; IV 0,500 L; V 0,800 L.\n\nA pergunta: que recipiente ele deve comprar?",
+  "correta": "1. Total de gel: 16 × 4 = **64 litros**.\n2. Total de recipientes: 10 × 20 = **200**.\n3. Capacidade de cada recipiente: 64 ÷ 200 = **0,32 litro**.\n\nO recipiente III (0,320 L) usa todo o gel. Resposta **C**.",
+  "distratores": {
+   "A": "0,125 L × 200 = 25 L: sobrariam 39 litros de gel.",
+   "B": "0,250 L × 200 = 50 L: sobrariam 14 litros.",
+   "D": "0,500 L × 200 = 100 L: faltariam 36 litros para encher todos.",
+   "E": "0,800 L × 200 = 160 L: faltaria muito gel."
+  },
+  "dica": "Quanto gel há ao todo? Quantos recipientes serão enchidos no total? Divida um pelo outro.\n\nConfira sempre: capacidade × número de recipientes = total de gel.",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 174 da prova azul do 2º dia do ENEM 2014 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2014/segundo-dia/durante-uma-epidemia-de-uma-gripe-viral-o-secretario-de-saude-de-um-municipio-comprou-16-galoes-de/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "operações em conjuntos numéricos (naturais, inteiros, racionais e reais)",
+    "subtopico": "Divisão com decimais"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "razões e proporções",
+    "subtopico": "Distribuição igual de um volume"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** dividir um volume total igualmente entre recipientes e escolher a capacidade adequada.\n\n**O que facilita:** as contas são simples e a resposta é exata.\n\n**O que dificulta:** dividir pelo total de recipientes (200), e não só pelos 20 de uma escola (que daria 3,2 L).\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H18 de Matemática e suas Tecnologias (avaliar propostas de intervenção na realidade envolvendo variação de grandezas).\n\n**Habilidade na questão:** A H18 pede avaliar propostas de intervenção na realidade envolvendo variação de grandezas; aqui o passo decisivo é avaliar cada tipo de recipiente pela conta 64 L ÷ 200 = 0,32 L, que usa todo o gel.",
+   "em_sala": "Peça que a turma refaça o problema com outro número de escolas e veja se algum recipiente da lista continua servindo.",
+   "atualidades": "Durante a pandemia de covid-19, a distribuição de álcool em gel para escolas e serviços públicos exigiu exatamente esse tipo de planejamento.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 174 da prova azul do 2º dia do ENEM 2014 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2014/segundo-dia/durante-uma-epidemia-de-uma-gripe-viral-o-secretario-de-saude-de-um-municipio-comprou-16-galoes-de/",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Resolução comentada da questão 174, caderno azul do ENEM 2014 (Plataforma Assaad)",
+     "url": "https://plataformaassaad.com.br/?p=31839",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2014/segundo-dia/durante-uma-epidemia-de-uma-gripe-viral-o-secretario-de-saude-de-um-municipio-comprou-16-galoes-de/",
+   "https://plataformaassaad.com.br/?p=31839",
+   "https://descomplica.com.br/gabarito-enem/questoes/2014/segundo-dia"
+  ]
+ },
+ "175": {
+  "enunciado": "Os vidros de um fabricante deixam passar entre **70% e 90%** da luz, conforme o lote. As películas instaladas deixam passar entre **50% e 70%**. Uma porcentagem **P** da luz atravessa o vidro **e** a película.\n\nA pergunta: qual é o intervalo possível de P?",
+  "correta": "A luz passa primeiro pelo vidro e depois pela película: as porcentagens se **multiplicam**.\n- **Mínimo:** vidro menos transparente × película menos transparente = 0,70 × 0,50 = **0,35 = 35%**.\n- **Máximo:** vidro mais transparente × película mais transparente = 0,90 × 0,70 = **0,63 = 63%**.\n\nP varia de **35% a 63%**. Resposta **A**: [35; 63].",
+  "distratores": {
+   "B": "Não identificamos a conta que leva a esse valor com os dados do enunciado. O mínimo correto é 0,70 × 0,50 = 35%.",
+   "C": "[50; 70] é só a transparência da película; ignora a perda no vidro.",
+   "D": "[50; 90] junta o menor valor da película e o maior do vidro, sem multiplicar.",
+   "E": "[70; 90] é só a transparência do vidro; ignora a película."
+  },
+  "dica": "Se o vidro deixa passar 70% e a película deixa passar 50% do que chegou nela, quanto da luz original atravessa os dois?\n\nPorcentagens aplicadas em sequência se multiplicam.",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 175 da prova azul do 2º dia do ENEM 2014 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2014/segundo-dia/os-vidros-para-veiculos-produzidos-por-certo-fabricante-tem-transparencias-entre-70-e-90/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "porcentagem e juros",
+    "subtopico": "Porcentagens sucessivas (produto)"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "desigualdades",
+    "subtopico": "Intervalo de valores mínimo e máximo"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** obter o intervalo de um produto de porcentagens a partir dos intervalos de cada fator.\n\n**O que facilita:** as contas são produtos simples (0,7 × 0,5 e 0,9 × 0,7).\n\n**O que dificulta:** perceber que as porcentagens se multiplicam (não se somam nem se escolhem); C, D e E atraem quem não combina os dois efeitos.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H4 de Matemática e suas Tecnologias (avaliar a razoabilidade de um resultado numérico na construção de argumentos sobre afirmações quantitativas).\n\n**Habilidade na questão:** A H4 pede avaliar a razoabilidade de um resultado numérico na construção de argumentos sobre afirmações quantitativas; aqui o passo decisivo é avaliar que, com vidro e película, a luz que passa tem de ser menor que a de cada um sozinho, o que leva ao produto (35% a 63%).",
+   "em_sala": "Use duas folhas de papel-celofane e um luxímetro de celular para medir quanta luz atravessa uma, a outra e as duas juntas.",
+   "atualidades": "As regras de trânsito brasileiras fixam uma transparência mínima para os vidros com película, e a fiscalização usa medidores para conferir.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 175 da prova azul do 2º dia do ENEM 2014 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2014/segundo-dia/os-vidros-para-veiculos-produzidos-por-certo-fabricante-tem-transparencias-entre-70-e-90/",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Resolução comentada da questão 175, caderno azul do ENEM 2014 (Plataforma Assaad)",
+     "url": "https://plataformaassaad.com.br/?p=31838",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2014/segundo-dia/os-vidros-para-veiculos-produzidos-por-certo-fabricante-tem-transparencias-entre-70-e-90/",
+   "https://plataformaassaad.com.br/?p=31838",
+   "https://descomplica.com.br/gabarito-enem/questoes/2014/segundo-dia"
+  ]
  }
 }

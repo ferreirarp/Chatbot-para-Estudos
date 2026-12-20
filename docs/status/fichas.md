@@ -167,4 +167,7 @@
     em Python; nenhuma divergência de gabarito. Q159 descartada da nota pelo INEP (TRI não convergiu); a grade quadrada dá 6
     (fora das alternativas) e o gabarito 9 só sai com covas intercaladas, explicado na ficha. Distratores sem origem
     identificada: Q159 A, B, E; Q162 D; Q163 A; Q164 C, E; Q165 B, E.
-  - **Retomar aqui:** lote 9 (Q166-175) com `python3 scripts/fichas_enem/ver.py 2014-regular-D2-CD7 166 175`.
+  - Lote 9 (Q166-175): `r2014reg_D2_lote09_Q166_175.py`. Descomplica nas 10 (Q173 sem a letra visível: `sem_letra`) e
+    Assaad em 9 (sem Q173). Contas refeitas em Python; nenhuma divergência de gabarito. Distratores sem origem identificada:
+    Q167 A, B, C, D (nenhuma conta encontrada); Q169 A, B; Q170 B, C; Q175 B.
+  - **Retomar aqui:** último lote do D2, lote 10 (Q176-180) com `python3 scripts/fichas_enem/ver.py 2014-regular-D2-CD7 176 180`.
