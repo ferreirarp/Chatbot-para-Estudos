@@ -15,14 +15,15 @@ como `regular_D1_CD1` com `area: null`. Nada publicado.
 "Extrator 1998-2008: texto de apoio antes do número..."): linha sem número abre a questão seguinte e, em todos
 os anos, o texto depois da alternativa E que volta à margem passa para a questão seguinte.
 
-**Próximo passo exato:** pendência 1 abaixo (textos compartilhados de 1998-2008).
+**Próximo passo exato:** ordem da Roberta (20/12): (1) tipo `segunda` — FEITO; (2) defeitos de 2010 (pendência 4),
+sem mudar o resultado de 2011 em diante; (3) textos compartilhados de 1998-2008 (pendência 1).
 
 **Pendências da back (sugestão de ordem):**
 1. 1998-2008: montar os textos compartilhados ("Texto para as questões ...", 2005-2008), hoje só ligados por id
    (`estruturar_questoes.py` não aceita os anos antigos).
 2. 1998-2008: olhar as questões sem 5 alternativas no texto (por ano: 98 61/63, 99 54, 00 55, 01 60, 02 49,
    03 60, 04 52, 05 45, 06 54, 07 53, 08 56) e as 7 "alternativa E longa".
-3. **Pedido da download (19/12), NÃO feito:** tipo de aplicação `segunda` ("2ª aplicação") para a 2016
+3. **FEITO em 20/12** (aviso em `download.md`; pedido à front em `problemas-front-back.md`). Pedido da download (19/12): tipo de aplicação `segunda` ("2ª aplicação") para a 2016
    2ª aplicação (dez./2016), como a `terceira` de 2014; detalhes na entrada "pedido da download: aplicação
    nova para 2016 2ª aplicação" abaixo. O código ainda não tem `segunda`.
 4. **Pedido da correção (19/12), NÃO feito:** defeitos recorrentes do extrator em 2010 (correção de 2010

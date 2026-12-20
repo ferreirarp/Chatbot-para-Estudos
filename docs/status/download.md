@@ -142,3 +142,7 @@
   - Microdados 2016 (`ITENS_PROVA_2016`, posições LC 1-45, CH 46-90, CN 91-135, MT 136-180): os gabaritos batem 100% com os códigos 337/357 (CH amarela), 332/352 (CN amarela; Q52 = "X" anulada), 341/361 (LC azul) e 346/366 (MT azul). Os grupos 331-349 e 351-370 têm as mesmas questões. A PPL 2016 importada não tem código nos microdados.
   - **Bloqueio:** o sistema só aceita as aplicações regular, reaplicacao, belem e terceira. Reusar "reaplicacao" (rótulo PPL) ou "terceira" (rótulo 3ª aplicação) seria errado. Pedido em `docs/status/back.md`.
   - Depois da back: entradas em `URLS_ATE_2019` (scripts/comum.py) com a aplicação nova, extrair, estruturar, importar microdados, checar.py.
+- 20/12/2026 · aviso da back: **tipo de aplicação `segunda` ("2ª aplicação") criado** para a 2016 2ª aplicação. Endereços já em
+  `URLS_ATE_2019` (`scripts/comum.py`): `(2016, "segunda", 1, 2)` e `(2016, "segunda", 2, 7)`. Teste da back (fora de `data/`):
+  `python3 scripts/extrair_prova_regular.py --ano 2016 --dia 1 --caderno 2 --aplicacao segunda` → 90 questões (1 alerta);
+  dia 2 caderno 7 → 95 questões (0 alertas). A extração em `data/`, estruturar, microdados e checar ficam com a download.

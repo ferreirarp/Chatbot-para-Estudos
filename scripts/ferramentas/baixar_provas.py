@@ -16,7 +16,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 import extrair_prova_regular as ex  # noqa: E402
 from comum import CACHE, baixar, contexto_ssl  # noqa: E402
 
-RE = re.compile(r"^(regular|reaplicacao|belem|terceira)_D(\d)_CD(\d+)\.json$")
+RE = re.compile(r"^(regular|reaplicacao|belem|terceira|segunda)_D(\d)_CD(\d+)\.json$")
 anos = set(sys.argv[1:])
 ctx = contexto_ssl()
 for arq in sorted(ex.SAIDA.glob("*/*.json")):

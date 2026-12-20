@@ -224,6 +224,8 @@ APLICACOES = {
     "reaplicacao": ("reaplicacao_PPL", "Reaplicação"),
     # 2014: 3ª aplicação, com os mesmos números de caderno da PPL (D1 CD3, D2 CD6)
     "terceira": ("terceira_aplicacao", "3ª aplicação"),
+    # 2016: 2ª aplicação (dez./2016, escolas ocupadas); só para o nome no cache (endereço em URLS_ATE_2019)
+    "segunda": ("segunda_aplicacao", "2ª aplicação"),
     # 2025: aplicação própria para Belém, Ananindeua e Marituba (outra prova)
     "belem": (None, "Aplicação Belém, Ananindeua e Marituba"),
 }
@@ -1015,8 +1017,8 @@ def processar(ano: int, dia: int, caderno: int, aplicacao: str = "regular") -> P
             "prova": {
                 "ano": ano,
                 "aplicacao": aplicacao,
-                # a 3ª aplicação também é reaplicação (a página agrupa por este campo)
-                "reaplicacao": aplicacao in ("reaplicacao", "terceira"),
+                # a 2ª e a 3ª aplicação também são reaplicação (a página agrupa por este campo)
+                "reaplicacao": aplicacao in ("reaplicacao", "terceira", "segunda"),
                 "rotulo_aplicacao": rotulo_aplicacao,
                 "descricao": f"ENEM {ano} · {rotulo_aplicacao}",
             },
@@ -1072,7 +1074,7 @@ def main() -> None:
     ap.add_argument("--dia", type=int, choices=(1, 2), required=True)
     ap.add_argument("--caderno", type=int, required=True)
     ap.add_argument("--aplicacao", choices=tuple(APLICACOES), default="regular",
-                    help="regular (padrão), reaplicacao (PPL), belem (2025) ou terceira (2014)")
+                    help="regular (padrão), reaplicacao (PPL), belem (2025), terceira (2014) ou segunda (2016)")
     a = ap.parse_args()
     processar(a.ano, a.dia, a.caderno, a.aplicacao)
 

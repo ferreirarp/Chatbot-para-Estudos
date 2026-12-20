@@ -26,7 +26,7 @@ DADOS = RAIZ / "data" / "enem"
 SAIDA = RAIZ / "data" / "banco_questoes.js"
 LIBERADAS = DADOS / "provas_liberadas.txt"
 MATRIZES = RAIZ / "data" / "matrizes"  # uma matriz de habilidades por arquivo (enem2009.json, ...)
-RE_PROVA = re.compile(r"^(regular|reaplicacao|belem|terceira)_D\d_CD\d+\.json$")
+RE_PROVA = re.compile(r"^(regular|reaplicacao|belem|terceira|segunda)_D\d_CD\d+\.json$")
 SIGLA = {
     "Linguagens, Códigos e suas Tecnologias": "LC",
     "Ciências Humanas e suas Tecnologias": "CH",

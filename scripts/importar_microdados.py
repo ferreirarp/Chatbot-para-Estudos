@@ -405,7 +405,7 @@ def importar(ano: int) -> None:
     # 1ª passagem: associar provas a códigos; 2ª: escala por área; 3ª: gravar.
     associacoes = []
     for arq in sorted((DADOS / str(ano)).glob("*_D*_CD*.json")):
-        if not re.fullmatch(r"(regular|reaplicacao|belem|terceira)_D\d_CD\d+\.json", arq.name):
+        if not re.fullmatch(r"(regular|reaplicacao|belem|terceira|segunda)_D\d_CD\d+\.json", arq.name):
             continue  # textos-base e outros arquivos auxiliares
         questoes = json.loads(arq.read_text(encoding="utf-8"))
         associacoes.append((arq, questoes, associar(arq, questoes, por_prova)))

@@ -75,6 +75,12 @@ URLS_ATE_2019 = {
                                "educacao_basica/enem/provas/2014/2014_GB_terceira_aplicacao_D1_CD3.pdf"),
     (2014, "terceira", 2, 6): ("educacao_basica/enem/provas/2014/2014_PV_terceira_aplicacao_D2_CD6.pdf",
                                "educacao_basica/enem/provas/2014/2014_GB_terceira_aplicacao_D2_CD6.pdf"),
+    # 2016 2ª aplicação (dez./2016, escolas ocupadas): links da página do INEP de 2016, conferidos pela
+    # sessão download em 19/12/2026. D1 caderno 2 amarelo e D2 caderno 7 azul, com gabarito próprio.
+    (2016, "segunda", 1, 2): ("educacao_basica/enem/provas/2016/P2_02_AMARELO_CH_CN_2016_REG.pdf",
+                              "educacao_basica/enem/gabaritos/2016/GAB_ENEM_2016_DIA_1_02_AMARELO_2.pdf"),
+    (2016, "segunda", 2, 7): ("educacao_basica/enem/provas/2016/P2_07_AZUL_LC_MT_2016_REG.pdf",
+                              "educacao_basica/enem/gabaritos/2016/GAB_ENEM_2016_DIA_2_07_AZUL_2.pdf"),
     (2015, "regular", 1, 1): ("educacao_basica/enem/provas/2015/2015_PV_impresso_D1_CD1.pdf",
                               "educacao_basica/enem/gabaritos/2015/CADERNO_1_AZUL_SABADO.pdf"),
     (2015, "regular", 2, 7): ("educacao_basica/enem/provas/2015/2015_PV_impresso_D2_CD7.pdf",
