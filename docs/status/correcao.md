@@ -1,6 +1,6 @@
 # Situação: sessão correção (ENEM 2)
 
-## Para retomar depois do /clear (20/12/2026, depois da 2009 regular)
+## Para retomar depois do /clear (20/12/2026, depois da 2009 e da varredura 1998-2008)
 **Estado:** nada pendente na correção. Nada publicado (regra: só com a revisão completa e o sim da Roberta).
 - Questões **2011-2026** corrigidas. Revisão das **publicadas (2016-2026)** feita em 18/12: 28 questões corrigidas
   em `edicoes.json` (lista e método em `docs/status/listas/revisao_publicadas_2016_2026.md`).
@@ -12,11 +12,13 @@
 - Banco `data/banco_questoes.js` regerado em 20/12: 6485 questões (6305 + 180 de 2009), sem os anos não corrigidos.
 - **2010 parada, com a back** (pedido de 20/12 em `docs/status/back.md`). **1998-2008 com a back** (pedido de 20/12 em `docs/status/back.md`).
 
-**Próximo passo (quando houver):** corrigir o que o download marcar "pronto para correção" em `docs/status/download.md`
-— **2010 (regular e 2ª aplicação) e 2009 regular: PRONTOS (back, 20/12; ver "Pedido da back (20/12/2026)" abaixo)** (defeitos recorrentes no extrator; pedidos em
-`docs/status/back.md`, 19 e 20/12). Retomar quando a back marcar "pronto". Depois
- (listas de suspeitas em `docs/status/download.md`, entradas de 16-18/12). Depois:
-propostas de redação novas que a sessão de redação pedir aqui. Ordem dos anos antigos (1998-2008) vem depois.
+**Próximo passo (quando houver):** nada a corrigir até a back (sessão ENEM 7) marcar "pronto para correção" em
+`docs/status/back.md`: (1) 2010, pedido "Pedido da correção (20/12/2026): 2010" (texto inicial salvo como figura com a faixa
+"Questão N", ~35 questões; inclui 2010 2ª apl. D1 Q058 e D2 Q111); (2) 1998-2008, pedido "Pedido da correção (20/12/2026):
+1998-2008" (recorte da imagem da questão: cabeçalho em 1998, alternativa E cortada, apoio no recorte errado ou não ligado,
+faixa "RASCUNHO" em 2006-2008). Quando voltar: conferir à vista as imagens (folhas de contato), as questões só de texto e os
+`texto_base` de 2005-2008; liberar cada ano em `provas_liberadas.txt` (`<ano>/regular_D1_CD1`). PDFs de 1998-2010 já em
+`.cache/enem/`. Depois: propostas de redação novas que a sessão de redação pedir aqui.
 
 **Como regenerar o banco:** desde 18/12 o `gerar_banco.py` só inclui as provas de `data/enem/provas_liberadas.txt`. Ao terminar a correção de uma prova, acrescentar `<ano>/<arquivo sem .json>` nessa lista e rodar `python3 scripts/gerar_banco.py` na raiz (a cópia no rascunho não é mais necessária). Conferir que nos outros anos só mudou `dificuldade`.
 
