@@ -107,7 +107,7 @@
     "area": null,
     "numero": 4,
     "lingua_estrangeira": null,
-    "enunciado": "O tempo que um ônibus gasta para ir do ponto inicial ao ponto final de uma linha varia, durante o dia, conforme as condições\ndo trânsito, demorando mais nos horários de maior movimento. A empresa que opera essa linha forneceu, no gráfico abaixo,\no tempo médio de duração da viagem conforme o horário de saída do ponto inicial, no período da manhã.\nDe acordo com as informações do gráfico, um passageiro que necessita chegar até as 10h30min ao ponto final dessa\nlinha, deve tomar o ônibus no ponto inicial, no máximo, até as:",
+    "enunciado": "De acordo com as informações do gráfico, um passageiro que necessita chegar até as 10h30min ao ponto final dessa\nlinha, deve tomar o ônibus no ponto inicial, no máximo, até as:",
     "alternativas": {
       "A": "9h20min",
       "B": "9h30min",
@@ -117,10 +117,9 @@
     },
     "gabarito": "E",
     "anulada": false,
-    "texto_base": null,
+    "texto_base": "2003-regular-D1-CD1-T04",
     "elementos_visuais": [
-      "imagem",
-      "tabela"
+      "formula"
     ],
     "imagem": "img/regular_D1_CD1_Q004.png",
     "texto_fiel": false,
@@ -152,7 +151,7 @@
     },
     "gabarito": "C",
     "anulada": false,
-    "texto_base": null,
+    "texto_base": "2003-regular-D1-CD1-T04",
     "elementos_visuais": [
       "formula"
     ],
@@ -306,7 +305,7 @@
     "area": null,
     "numero": 10,
     "lingua_estrangeira": null,
-    "enunciado": "Instruções: As questões de números 10 e 11 referem-se ao poema abaixo.\nEpígrafe*\nMurmúrio de água na clepsidra** gotejante,\nLentas gotas de som no relógio da torre,\nFio de areia na ampulheta vigilante,\nLeve sombra azulando a pedra do quadrante***\nAssim se escoa a hora, assim se vive e morre...\nHomem, que fazes tu? Para que tanta lida,\nTão doidas ambições, tanto ódio e tanta ameaça?\nProcuremos somente a Beleza, que a vida\nÉ um punhado infantil de areia ressequida,\nUm som de água ou de bronze e uma sombra que passa...\n(Eugênio de Castro. Antologia pessoal da poesia portuguesa)\n(*) Epígrafe: inscrição colocada no ponto mais alto; tema.\n(**) Clepsidra: relógio de água.\n(***) Pedra do quadrante: parte superior de um relógio de sol.\nA imagem contida em “lentas gotas de som” (verso 2) é retomada na segunda estrofe por meio da expressão:",
+    "enunciado": "A imagem contida em “lentas gotas de som” (verso 2) é retomada na segunda estrofe por meio da expressão:",
     "alternativas": {
       "A": "tanta ameaça.",
       "B": "som de bronze.",
@@ -316,7 +315,7 @@
     },
     "gabarito": "B",
     "anulada": false,
-    "texto_base": null,
+    "texto_base": "2003-regular-D1-CD1-T10",
     "elementos_visuais": [],
     "imagem": null,
     "texto_fiel": true,
@@ -348,7 +347,7 @@
     },
     "gabarito": "E",
     "anulada": false,
-    "texto_base": null,
+    "texto_base": "2003-regular-D1-CD1-T10",
     "elementos_visuais": [],
     "imagem": null,
     "texto_fiel": true,
@@ -763,7 +762,7 @@
     "area": null,
     "numero": 24,
     "lingua_estrangeira": null,
-    "enunciado": "Produtos de limpeza, indevidamente guardados ou manipulados, estão entre as principais causas de\nacidentes domésticos. Leia o relato de uma pessoa que perdeu o olfato por ter misturado água sanitária,\namoníaco e sabão em pó para limpar um banheiro:\nA mistura ferveu e começou a sair uma fumaça asfixiante. Não conseguia respirar e meus olhos, nariz e\ngarganta começaram a arder de maneira insuportável. Saí correndo à procura de uma janela aberta para\npoder voltar a respirar.\nO trecho sublinhado poderia ser reescrito, em linguagem científica, da seguinte forma:",
+    "enunciado": "O trecho sublinhado poderia ser reescrito, em linguagem científica, da seguinte forma:",
     "alternativas": {
       "A": "As substâncias químicas presentes nos produtos de limpeza evaporaram.",
       "B": "Com a mistura química, houve produção de uma solução aquosa asfixiante.",
@@ -773,12 +772,10 @@
     },
     "gabarito": "D",
     "anulada": false,
-    "texto_base": null,
-    "elementos_visuais": [
-      "figura/gráfico"
-    ],
-    "imagem": "img/regular_D1_CD1_Q024.png",
-    "texto_fiel": false,
+    "texto_base": "2003-regular-D1-CD1-T24",
+    "elementos_visuais": [],
+    "imagem": null,
+    "texto_fiel": true,
     "alertas": [],
     "fonte": {
       "prova": "https://download.inep.gov.br/educacao_basica/enem/provas/2003/2003_amarela.pdf",
@@ -807,7 +804,7 @@
     },
     "gabarito": "B",
     "anulada": false,
-    "texto_base": null,
+    "texto_base": "2003-regular-D1-CD1-T24",
     "elementos_visuais": [
       "figura/gráfico"
     ],
@@ -1860,7 +1857,7 @@
     "area": null,
     "numero": 57,
     "lingua_estrangeira": null,
-    "enunciado": "O quadro abaixo mostra a taxa de crescimento natural da população brasileira no século XX.\nPeríodo Taxa anual média de\ncrescimento natural (%)\n1920-1940 1,90\n1940-1950 2,40\n1950-1960 2,99\n1960-1970 2,89\n1970-1980 2,48\n1980-1991 1,93\n1991-2000 1,64\nFonte: IBGE, Anuários Estatísticos do Brasil\nAnalisando os dados podemos caracterizar o período entre",
+    "enunciado": "Analisando os dados podemos caracterizar o período entre",
     "alternativas": {
       "A": "1920 e 1960, como de crescimento do planejamento familiar.",
       "B": "1950 e 1970, como de nítida explosão demográfica.",
@@ -1870,12 +1867,10 @@
     },
     "gabarito": "B",
     "anulada": false,
-    "texto_base": null,
-    "elementos_visuais": [
-      "tabela"
-    ],
-    "imagem": "img/regular_D1_CD1_Q057.png",
-    "texto_fiel": false,
+    "texto_base": "2003-regular-D1-CD1-T57",
+    "elementos_visuais": [],
+    "imagem": null,
+    "texto_fiel": true,
     "alertas": [],
     "fonte": {
       "prova": "https://download.inep.gov.br/educacao_basica/enem/provas/2003/2003_amarela.pdf",
@@ -1904,7 +1899,7 @@
     },
     "gabarito": "A",
     "anulada": false,
-    "texto_base": null,
+    "texto_base": "2003-regular-D1-CD1-T57",
     "elementos_visuais": [
       "figura/gráfico"
     ],

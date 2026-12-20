@@ -41,6 +41,8 @@ from comum import CACHE, RAIZ  # noqa: E402
 URL_PROVA = "https://download.inep.gov.br/educacao_basica/enem/provas/{ano}/{ano}_amarela.pdf"
 GABARITOS = RAIZ / "docs" / "status" / "listas" / "gabaritos_1998_2008.json"
 HABILIDADES = RAIZ / "docs" / "status" / "listas" / "habilidades_1998_2008.json"
+# textos de apoio compartilhados sem título reconhecido (lista conferida; ver "tipos" no arquivo)
+COMPARTILHADOS = RAIZ / "docs" / "status" / "listas" / "textos_compartilhados_1998_2008.json"
 CHAVE = "regular_D1_CD1"
 
 # Geometria (pontos PDF, página A4 595 x 842) e marca do número de cada ano.
@@ -258,6 +260,151 @@ def mover_inicios(pdf, questoes: list[dict]) -> int:
     return mudou
 
 
+TITULOS_EXTRA: dict[int, list[dict]] = {}  # página -> títulos de texto compartilhado achados por este script
+# (1ª, última questão) -> cabeçalho do texto compartilhado novo: None = sem faixa de cabeçalho (a 1ª linha é
+# conteúdo); (página, caixa) = só o número da questão (tipo "dentro"). Sem entrada: faixa de sempre (título).
+CABECALHO_EXTRA: dict[tuple, tuple | None] = {}
+_TITULO_ORIGINAL = ES.TITULO_TEXTO_BASE
+# avisos que são só título (saem do texto, como "Texto para as questões ..."); "Para responder às questões 9 e
+# 10, analise o quadro..." fica no texto (é instrução)
+RE_AVISO_TITULO = (r"(?:Diagrama|Gr[áa]fico|Figura|Quadro) para as quest[õo]es \d+ e \d+\.?\s*"
+                   r"|(?:Instruções:\s*)?As quest[õo]es (?:de n[úu]meros )?\d+ e \d+ referem-\s?se ao [^.\n]*\.\s*")
+_titulos_originais = E.titulos_de_secao
+# avisos de texto compartilhado que o extrator atual não reconhece (ele só conhece "Texto(s) para as questões"):
+# 2008 "Diagrama/Gráfico/Figura para as questões 22 e 23"; 2003-2004 "Instruções: As questões de números 20 e 21
+# referem-se ao poema"; 2005 "As questões 1 e 2 referem-se ao poema"; 2006 "Para responder às questões 9 e 10"
+RE_AVISO = re.compile(r"(?:(?:Diagrama|Gr[áa]fico|Figura|Quadro)\s*para\s*as\s*quest[õo]es\s*(\d+)\s*e\s*(\d+)"
+                      r"|(?:Instruções:\s*)?As\s*quest[õo]es\s*(?:de\s*n[úu]meros\s*)?(\d+)\s*e\s*(\d+)\s*referem"
+                      r"|Para\s*responder\s*[àa]s\s*quest[õo]es\s*(\d+)\s*e\s*(\d+))", re.I)
+
+
+def titulos_antigos(pagina) -> list[dict]:
+    """Substitui E.titulos_de_secao: os títulos de sempre e os deste script (TITULOS_EXTRA)."""
+    ip = getattr(pagina, "page_number", 0) - 1
+    return _titulos_originais(pagina) + TITULOS_EXTRA.get(ip, [])
+
+
+def _avisos(pdf) -> list[tuple[int, dict]]:
+    """(página, título) dos avisos de RE_AVISO, com o texto_base (1ª, última questão)."""
+    achados = []
+    for ip, pg in enumerate(pdf.pages):
+        for ln in pg.extract_text_lines(return_chars=True):
+            m = RE_AVISO.search(ln["text"])
+            if not m:
+                continue
+            a, z = [int(g) for g in m.groups() if g][:2]
+            letras = [c for c in ln["chars"]]
+            c0 = letras[min(m.start(), len(letras) - 1)]
+            achados.append((ip, {"x0": c0["x0"], "top": ln["top"], "texto_base": (a, z)}))
+    return achados
+
+
+def _marca(numero: int):
+    """(página, marca) da questão numero."""
+    for ip, hs in MARCAS.items():
+        for h in hs:
+            if h["numero"] == numero:
+                return ip, h
+    return None, None
+
+
+def _linha_que_comeca(pdf, q: dict, prefixo: str):
+    alvo = re.sub(r"\s+", "", prefixo)
+    return next((ln for ln in linhas_da_questao(pdf, q, dividir=False)
+                 if re.sub(r"\s+", "", ln["texto"]).startswith(alvo)), None)
+
+
+def marcar_textos_compartilhados(ano: int, pdf, questoes: list[dict]) -> bool:
+    """Põe os títulos (invisíveis) dos textos de apoio compartilhados e acerta as marcas das questões.
+    O segmentar faz o resto: do título até o número seguinte vira texto compartilhado (texto_base),
+    ligado às questões da faixa, como os "Texto para as questões" de 2005-2008. Devolve se mudou algo.
+    - aviso (RE_AVISO): título no aviso; a 1ª questão passa a começar no próprio número;
+    - "acima": título onde a 1ª questão começa hoje; ela passa a começar no número;
+    - "dentro": título no número da 1ª questão; ela recomeça na linha "ate";
+    - "pe": a questão passa a começar na linha "comeca_em" (no pé da anterior; se ela não for texto,
+      logo abaixo da alternativa E da anterior)."""
+    por_numero = {q["numero"]: q for q in questoes}
+    lista = json.loads(COMPARTILHADOS.read_text(encoding="utf-8"))["textos"].get(str(ano), [])
+    mudou = False
+
+    def descer_ao_numero(n: int) -> None:
+        ip, h = _marca(n)
+        nip, caixa = NUMEROS[n]
+        if ip is None:
+            return
+        if ip != nip:  # a marca tinha subido para a página anterior (apoio no pé dela)
+            MARCAS[ip].remove(h)
+            MARCAS.setdefault(nip, []).append(h)
+        h["top"] = caixa[1] - 1
+
+    for ip, t in _avisos(pdf):
+        a = t["texto_base"][0]
+        if _marca(a)[1] is None:
+            continue
+        if any(abs(o["top"] - t["top"]) < 20 and abs(o["x0"] - t["x0"]) < 60 for o in _titulos_originais(pdf.pages[ip])):
+            continue  # já reconhecido pelo extrator atual
+        TITULOS_EXTRA.setdefault(ip, []).append(t)
+        if not re.match(RE_AVISO_TITULO, " ".join(pdf.pages[ip].crop(
+                (t["x0"] - 1, t["top"] - 1, pdf.pages[ip].width, t["top"] + 14)).extract_text().split())):
+            CABECALHO_EXTRA[t["texto_base"]] = None
+        descer_ao_numero(a)
+        mudou = True
+    for item in lista:
+        if item["tipo"] == "pe":
+            n = item["questao"]
+            ln = _linha_que_comeca(pdf, por_numero[n - 1], item["comeca_em"])
+            if ln is None:
+                # o começo é desenho, não texto (2004 Q25: título da tirinha na imagem): logo abaixo da alternativa E
+                es = [x for x in linhas_da_questao(pdf, por_numero[n - 1]) if x["letra"] == "E"]
+                ln = dict(es[-1], top=es[-1]["bottom"] + 2) if es else None
+            ip, h = _marca(n)
+            if ln is None or h is None:
+                print(f"  AVISO: {ano} Q{n}: linha \"{item['comeca_em']}\" não achada na Q{n - 1}")
+                continue
+            zona_x = min((r[0] for i, r in por_numero[n - 1]["pedacos"] if i == ln["ip"] and r[0] <= ln["x0"] <= r[2]),
+                         default=ln["x0"])
+            MARCAS[ip].remove(h)
+            MARCAS.setdefault(ln["ip"], []).append(dict(h, x0=zona_x + 2, top=ln["top"] - 1))
+            mudou = True
+            continue
+        a, z = item["questoes"][0], item["questoes"][-1]
+        ip, h = _marca(a)
+        if item["tipo"] == "acima":
+            TITULOS_EXTRA.setdefault(ip, []).append({"x0": h["x0"], "top": h["top"], "texto_base": (a, z)})
+            CABECALHO_EXTRA[(a, z)] = None
+            descer_ao_numero(a)
+        else:  # "dentro"
+            ln = _linha_que_comeca(pdf, por_numero[a], item["ate"])
+            if ln is None:
+                print(f"  AVISO: {ano} Q{a}: linha \"{item['ate']}\" não achada")
+                continue
+            nip, caixa = NUMEROS[a]
+            TITULOS_EXTRA.setdefault(nip, []).append({"x0": h["x0"], "top": caixa[1] - 1, "texto_base": (a, z)})
+            CABECALHO_EXTRA[(a, z)] = (nip, caixa)
+            MARCAS[ip].remove(h)
+            MARCAS.setdefault(ln["ip"], []).append(dict(h, top=ln["top"] - 1))
+        mudou = True
+    return mudou
+
+
+def acertar_textos_compartilhados(ano: int) -> None:
+    """Cabeçalho dos textos compartilhados novos (ver CABECALHO_EXTRA) e o que sai do começo do texto deles:
+    o título dos avisos e, no tipo "dentro", o número da questão."""
+    numeros = []
+    for tb in E.TEXTOS_BASE:
+        if tb["texto_base"] not in CABECALHO_EXTRA:
+            continue
+        info = CABECALHO_EXTRA[tb["texto_base"]]
+        if info is None:
+            tb["cabecalhos"] = []
+        else:
+            ip, (x0, top, x1, bottom) = info
+            tb["cabecalhos"] = [(ip, {"numero": tb["numero"], "x0": x0, "top": top, "bottom": bottom})]
+            numeros.append(tb["texto_base"][0])
+    extra = RE_AVISO_TITULO + "".join(f"|{n:02d}\\s+" for n in numeros)
+    ES.TITULO_TEXTO_BASE = re.compile(rf"^\s*(?:{_TITULO_ORIGINAL.pattern.removeprefix(r"^\s*")}|{extra})")
+
+
 RE_RASCUNHO = re.compile(r"(?i)R\s*A\s*S\s*C\s*U\s*N\s*H\s*O")
 
 
@@ -447,9 +594,16 @@ def processar(ano: int, saida_raiz: Path) -> Path:
     E.cabecalhos = cabecalhos_antigos
     E.e_pagina_de_redacao = nao_e_pagina_de_redacao
     E.zonas_da_pagina = zonas_da_pagina
+    E.titulos_de_secao = titulos_antigos
+    TITULOS_EXTRA.clear()
     questoes = E.segmentar(pdf)
     if mover_inicios(pdf, questoes):
         questoes = E.segmentar(pdf)  # de novo, com os inícios corrigidos
+    # textos de apoio compartilhados: depois do mover_inicios (que subiria de novo a marca da questão)
+    CABECALHO_EXTRA.clear()
+    if marcar_textos_compartilhados(ano, pdf, questoes):
+        questoes = E.segmentar(pdf)
+    acertar_textos_compartilhados(ano)
     if ano >= 2006:  # 1999 p. 3: "RASCUNHO" no meio da página, com texto da Q07 abaixo dele
         cortar_no_rascunho(pdf, questoes)
 

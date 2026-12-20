@@ -86,6 +86,14 @@ tela de redação avisar que o tema de 2008 é resumo nosso.
      Q59 Q63; 2005 Q06 Q12 Q15 Q24 Q36 Q39 Q42 Q49 Q52 Q57 Q60 Q63 (só a imagem mudou). 2005 Q26 agora tem a tabela e as 5
      alternativas; Q27 sem o resto da Q26 (virou só texto). À mão: 2005 Q26 E = "R$ 230. Lâmpadas 0,10 6" (tirar
      "Lâmpadas 0,10 6"). **Ainda com a back:** texto de apoio compartilhado (itens 3-4 do pedido).
+   - **20/12 (back): 1998-2008, 3ª parte (texto de apoio) PRONTA para correção. Pedido de 1998-2008 todo atendido.**
+     31 textos compartilhados novos em `<ano>/regular_D1_CD1_textos_base.json` (novos arquivos em 1998-2004), ligados às
+     questões: 1998 Q01-02 Q11-12 Q20-21 Q22-23 Q25-27 Q31-32 Q33-34 Q37-38 Q41-42 Q47-49 Q50-51 Q52-53 Q55-56; 1999 Q03-05
+     Q24-25 Q35-36; 2000 Q41-42 Q52-53; 2003 Q04-05 Q10-11 Q24-25 Q57-58; 2004 Q20-21 Q26-27; 2005 Q01-02 (poema antes
+     perdido) Q58-59; 2006 Q09-10; 2008 Q22-23 Q35-36 Q48-49. A questão-fonte perde o apoio do próprio texto/imagem
+     (fica no texto compartilhado). Apoio no pé da anterior: 1999 Q39, 2001 Q30, 2004 Q25 começam nele. Lista dos casos
+     sem título: `docs/status/listas/textos_compartilhados_1998_2008.json`. À mão: 1998 T31 (quadro do DNA em texto),
+     1999 T24 (2 fios soltos como figura), 1999 T03 (1ª linha como fórmula).
 3. **Depois, 1998-2008** (`data/enem/<ano>/regular_D1_CD1.json`, ainda fora de `provas_liberadas.txt`): 665 de 693
    questões com 5 alternativas de texto. Conferir à vista as 12 com o alerta "alternativa sem texto" (alternativas em
    desenho) e as 5 com "alternativa E longa". Textos compartilhados de 2005-2008 em `*_textos_base.json`.

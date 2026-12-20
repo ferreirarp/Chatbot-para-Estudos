@@ -4,7 +4,7 @@
 **Pedidos abertos da correção (fazer primeiro, nesta ordem sugerida):**
 1. ~~2010~~ **PRONTO em 20/12** (entrada "2010: faixa cinza do Questão N" abaixo). Sobrou, com outra causa: 5 questões
    inteiras (texto + figura) numa imagem só (regular D2 Q160 Q162 Q164 Q173; 2ª apl. D1 Q060) e 2ª apl. D2 Q111.
-2. 1998-2008: **1ª parte PRONTA em 20/12** (cabeçalho "ENEM/98" + Q01 com a redação; faixa "RASCUNHO" de 2006-2008;
+2. 1998-2008: **as 3 partes PRONTAS em 20/12** (3ª: texto de apoio; entrada abaixo). **1ª parte PRONTA em 20/12** (cabeçalho "ENEM/98" + Q01 com a redação; faixa "RASCUNHO" de 2006-2008;
    entrada abaixo). **2ª parte (alternativa E cortada) PRONTA em 20/12.** Falta: texto de apoio compartilhado. Pedido original:
    "Pedido da correção (20/12/2026): 1998-2008" (logo abaixo): recorte da imagem da questão — faixa "ENEM/98" no topo
    (1998), alternativa E cortada embaixo, texto de apoio compartilhado só na 1ª questão (e o da seguinte no pé da
@@ -29,17 +29,8 @@ Ao terminar cada um: marcar "pronto para correção" em `docs/status/correcao.md
 extrator à parte para 1998-2008; prova de 1998-2008 como `regular_D1_CD1` com `area: null`; ordem de 20/12 (segunda →
 2010 → textos de 1998-2008) cumprida; back parada no fim de 20/12.
 
-**Próximo passo exato:** 1998-2008, 3ª parte (texto de apoio). **Passo 1 de 3 PRONTO (20/12):** lista conferida em
-`docs/status/listas/textos_compartilhados_1998_2008.json` (25 entradas: tipos "acima", "dentro", "pe"; ver "tipos" no
-arquivo). **Passo 2 (falta, com o sim da Roberta):** em `extrair_prova_antiga.py` — (a) reconhecer como título de texto
-compartilhado também "Diagrama/Gráfico/Figura/Quadro para as questões X e Y", "As questões (de números) X e Y referem-se",
-"Para responder às questões X e Y" (só no extrator antigo, embrulhando `E.titulos_de_secao`; cobre 2003 Q10-11, 2004
-Q20-21 Q26-27, 2005 Q01-02 — poema hoje fora de qualquer questão —, 2006 Q09-10, 2008 Q22-23 Q35-36 Q48-49); (b) ler a
-lista depois do `mover_inicios`: "acima" = título invisível no começo da 1ª questão e a marca dela desce para o número;
-"dentro" = título no número e a questão recomeça na linha "ate"; "pe" = a marca da questão sobe para a linha
-"comeca_em"; segmentar de novo. **Passo 3:** antigo × novo, folha visual dos textos novos, commit, "pronto para correção".
-Mecanismo: o mesmo título com `texto_base` do `segmentar()` (tudo até o próximo número vira texto compartilhado).
-Depois (a Roberta decide): as 5 questões de 2010 inteiras numa imagem só.
+**Próximo passo exato:** nada aberto da correção. 1998-2008 (3 partes) e 2010 PRONTOS em 20/12. Pendências da back
+abaixo ("Outras pendências") e, de 2010, as 5 questões inteiras numa imagem só (a Roberta decide).
 
 **Outras pendências da back (grandes, em anos já corrigidos à mão; a Roberta decide):** divisória recusada (2011 D2
 p. 4, 2013 PPL D2 p. 22, 2015 PPL D1 p. 28) e páginas sem divisória em 2011-2015; recortes de figura de 2021-2026
@@ -53,6 +44,24 @@ com o gabarito tirado do JSON atual para 2009-2011 em vez dos microdados).
 **Avisos:** `aplicar.py` não conhece `texto_base` nem `*_textos_base.json`. O banco salvo não foi regerado (fica para o
 fechamento da revisão). PDFs em `.cache/enem` (fora do git; baixar com `scripts/ferramentas/baixar_provas.py`; 1998-2008
 em `<ano>/<ano>_amarela.pdf`). `auditar_habilidade.py` (revisão) ainda lê o caminho antigo da matriz (pedido em `revisao.md`).
+
+## 20/12/2026 (back): 1998-2008, 3ª parte (texto de apoio compartilhado) — PRONTO para correção
+- Lista conferida: `docs/status/listas/textos_compartilhados_1998_2008.json` (25 casos: "acima" do número da 1ª questão,
+  "dentro" da questão anterior até uma linha, "pe" = no pé da anterior).
+- `extrair_prova_antiga.py`: `marcar_textos_compartilhados()` (depois do `mover_inicios`) põe títulos invisíveis
+  (`TITULOS_EXTRA`, via `titulos_antigos()` no lugar de `E.titulos_de_secao`) e acerta as marcas; o `segmentar()` faz do
+  título ao número seguinte um texto compartilhado, como os "Texto para as questões" de 2005-2008. Avisos que o extrator
+  atual não conhecia (`RE_AVISO`): "Diagrama/Gráfico/Figura/Quadro para as questões", "(Instruções:) As questões (de
+  números) X e Y referem-se", "Para responder às questões X e Y". `acertar_textos_compartilhados()`: sem faixa de
+  cabeçalho nos títulos invisíveis (a 1ª linha é conteúdo), só o número no tipo "dentro", e o título do aviso sai do texto
+  (`ES.TITULO_TEXTO_BASE` trocado durante o script).
+- Resultado: 31 textos compartilhados novos (1998: 13; 1999: 3; 2000: 2; 2003: 4; 2004: 2; 2005: 2; 2006: 1; 2008: 3),
+  nenhum com alerta além de "fórmula recortada" (1998 T31, 1999 T03). As questões-fonte perdem o apoio do próprio texto
+  (10 ficam só texto; imagem apagada). "pe": 1999 Q39, 2001 Q30, 2004 Q25 começam no apoio (sai do pé da Q38/Q29/Q24).
+  2005 T01: o poema "A Dança e a Alma", antes fora de qualquer questão. 2008 Q47 e Q34 perdem a figura das Q48-49 e
+  Q35-36. 2002 e 2007 idênticos. Conferidas à vista as 20 figuras novas. Verificador 593 → 593.
+- À mão (correção): 1998 T31 (quadro do DNA em texto, com "____" e setas "⇓" como recortes minúsculos; talvez trocar
+  por imagem); 1999 T24 (2 fios duplos de separação como figuras soltas); 1999 T03 (1ª linha recortada como fórmula).
 
 ## 20/12/2026 (back): 1998-2008, 2ª parte (alternativa E cortada embaixo) — PRONTO para correção
 - Causas (`extrair_prova_antiga.py`): (1) a E da última linha da página desce até 803 (1998), 798 (2002) e 738 (2005); a

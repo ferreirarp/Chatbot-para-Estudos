@@ -41,6 +41,29 @@
     ],
     "revisar": []
   },
+  "2008-regular-D1-CD1-T22": {
+    "id": "2008-regular-D1-CD1-T22",
+    "questoes": [
+      22,
+      23
+    ],
+    "blocos": [
+      {
+        "tipo": "texto",
+        "texto": "O diagrama abaixo representa, de forma\nesquemática e simplificada, a distribuição da energia\nproveniente do Sol sobre a atmosfera e a superfície\nterrestre. Na área delimitada pela linha tracejada, são\ndestacados alguns processos envolvidos no fluxo de\nenergia na atmosfera."
+      },
+      {
+        "tipo": "figura",
+        "imagem": "img/blocos/regular_D1_CD1_T22_f1.png",
+        "motivo": "figura"
+      },
+      {
+        "tipo": "texto",
+        "texto": "de Física, v. 2, fig. 18.12 (com adaptações)."
+      }
+    ],
+    "revisar": []
+  },
   "2008-regular-D1-CD1-T30": {
     "id": "2008-regular-D1-CD1-T30",
     "questoes": [
@@ -55,6 +78,44 @@
       {
         "tipo": "figura",
         "imagem": "img/blocos/regular_D1_CD1_T30_f1.png",
+        "motivo": "figura"
+      }
+    ],
+    "revisar": []
+  },
+  "2008-regular-D1-CD1-T35": {
+    "id": "2008-regular-D1-CD1-T35",
+    "questoes": [
+      35,
+      36
+    ],
+    "blocos": [
+      {
+        "tipo": "texto",
+        "texto": "No gráfico a seguir, estão especificados a\nprodução brasileira de café, em toneladas; a área\nplantada, em hectares (ha); e o rendimento médio do\nplantio, em kg/ha, no período de 2001 a 2008."
+      },
+      {
+        "tipo": "figura",
+        "imagem": "img/blocos/regular_D1_CD1_T35_f1.png",
+        "motivo": "figura"
+      }
+    ],
+    "revisar": []
+  },
+  "2008-regular-D1-CD1-T48": {
+    "id": "2008-regular-D1-CD1-T48",
+    "questoes": [
+      48,
+      49
+    ],
+    "blocos": [
+      {
+        "tipo": "texto",
+        "texto": "A figura abaixo apresenta dados percentuais que\nintegram os Indicadores Básicos para a Saúde, relativos às\nprincipais causas de mortalidade de pessoas do sexo\nmasculino."
+      },
+      {
+        "tipo": "figura",
+        "imagem": "img/blocos/regular_D1_CD1_T48_f1.png",
         "motivo": "figura"
       }
     ],
