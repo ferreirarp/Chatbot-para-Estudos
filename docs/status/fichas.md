@@ -218,3 +218,10 @@
 - 19/12/2026 · **Sessão ativa da área fichas: session_01JkFeWmuNNCj17UXJNvndd8** (decisão da Roberta). Outras sessões de fichas:
   não comecem trabalho novo da área sem ela pedir. Motivo: duas sessões fizeram o mesmo trabalho duas vezes hoje (2002-2006 e 1999).
   - Provas liberadas sem fichas: 2011-2014 (18 provas: 2011-2013 regular e reaplicação; 2014 regular, reaplicação e 3ª aplicação).
+- 20/12/2026: **2014 regular D1 (CD1): fichas Q1-10 escritas** (sem subagentes). Scripts: `scripts/fichas_enem/r2014reg_D1_comum.py`
+  (cópia do comum de 2015, prefixos `d14d1`/`a14d1`/`g14d1`) e `r2014reg_D1_lote01_Q001_010.py`. `comentarios.py`: 0 erro. Sem nível
+  de dificuldade (decisão de 14/12). Regra 10 nos 10 (habilidades H3-H29 vindas do banco).
+  - Links: Descomplica nas 10 (letra visível); Assaad em 9 (Q2 não apareceu). Q4: o Projeto Agatha marca E porque usa outra ordem
+    de alternativas ("conhecimento inabalável" = D no azul); não usado. Nenhuma divergência de gabarito.
+  - **Retomar aqui:** lote 2 (Q11-20) com `python3 scripts/fichas_enem/ver.py 2014-regular-D1-CD1 11 20`; buscar o início do enunciado
+    + "ENEM 2014" (o Descomplica aparece quase sempre; endereços da Assaad `?p=268xx` descem 1 por questão a partir de Q3 = 26849).
