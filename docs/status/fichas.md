@@ -223,4 +223,10 @@
   - Lote 5 (Q41-50: 41-45 Humanas, 46-50 Natureza): `r2014ter_D1_lote05_Q041_050.py`. Só Assaad. Q45: dois resumos da mesma página se contradizem sobre a alternativa C (`sem_letra=True`).
   - Lote 6 (Q51-60, Natureza): `r2014ter_D1_lote06_Q051_060.py`. Só Assaad, todas com a mesma letra do gabarito.
   - Lote 7 (Q61-70, Natureza): `r2014ter_D1_lote07_Q061_070.py`. Só Assaad, todas com a mesma letra do gabarito.
-  - **Retomar aqui:** lote 8 (Q71-80) com `python3 scripts/fichas_enem/ver.py 2014-terceira-D1-CD3 71 80`.
+  - Lote 8 (Q71-80, Natureza): `r2014ter_D1_lote08_Q071_080.py`. Só Assaad. Q78: o resumo da página parecia marcar D (gabarito C); ficou `sem_letra=True`.
+  - Lote 9 (Q81-90, Natureza): `r2014ter_D1_lote09_Q081_090.py`. Só Assaad. Q83 e Q85: letra não vista nos resumos (`sem_letra=True`). Q87: a ficha avisa que carnes em decomposição também podem formar aminas (básicas), mas a questão parte da formação de ácidos.
+  - **2014 terceira aplicação D1 completo: 90 fichas.**
+- **2014 terceira aplicação, 2º dia (CD6):** comum `r2014ter_D2_comum.py` (só Assaad, "caderno cinza ... terceira aplicação 2° Dia"; chaves "91-ingles" etc.).
+  - Lote 1 (Q91-95, inglês e espanhol): `r2014ter_D2_lote01_Q091_095_LE.py`. Assaad em todas; sem letra visível em 91, 93 e 95 (inglês) e 92, 93 e 94 (espanhol). Vários textos de espanhol desta aplicação já tinham saído em provas PPL de 2012 e 2013 (os sites de resolução mostram as duas versões).
+  - Lote 2 (Q96-105, Linguagens): `r2014ter_D2_lote02_Q096_105.py`. Assaad em todas; Agatha em 96 e 98. Sem letra visível em 97, 99, 101, 102 e 104. Artes usa a disciplina "Artes" (como na reaplicação), não "Língua Portuguesa".
+  - **Retomar aqui:** lote 3 (Q106-115) com `python3 scripts/fichas_enem/ver.py 2014-terceira-D2-CD6 106 115`.
