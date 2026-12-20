@@ -1,0 +1,222 @@
+#!/usr/bin/env python3
+"""ENEM 2014, 2ª aplicação, 1º dia (caderno 3): fichas das questões 51 a 60 (Natureza)."""
+from base import cl, mc, salvar
+from r2014rea_D1_comum import BIO, FIS, PROVA, QUI, fontes, prof, recs, recsp, registrar
+
+AS = "https://plataformaassaad.com.br/?p="
+
+# Links vistos nos resultados de busca desta sessão (WebSearch, 20/12/2026). Chaves em texto.
+registrar("51", "particulas-beta-ao-atravessarem-materia-viva-colidem-com-uma-pequena-porcentagem-de-moleculas/", AS + "27167")
+registrar("52", "no-ano-de-2009-registrou-se-um-surto-global-de-gripe-causada-por-um-variante-virus-influenza/", AS + "27169")
+registrar("53", "o-sonar-e-um-equipamento-eletronico-que-permite-localizacao-de-objetos-e-medida-de-distancias/", AS + "27171")
+registrar("54", "os-bafometros-etilometros-indicam-quantidade-de-alcool-c2h6o-etanol-presente-no-organismo/", AS + "27173")
+registrar("55", "os-gemeos-sempre-exerceram-um-fascinio-para-maioria-das-pessoas-principalmente-os-monozigoticos/", AS + "27175")
+registrar("56", "um-engenheiro-decidiu-instalar-um-aquecedor-solar-em-sua-casa-conforme-mostra-o-esquema/", AS + "27177")
+registrar("57", "agua-potavel-precisa-ser-limpida-ou-seja-nao-deve-conter-particulas-em-suspensao/", AS + "27179")
+registrar("58", "na-tecnica-de-plantio-conhecida-por-hidroponia-os-vegetais-sao-cultivados-em-uma-solucao/", AS + "27181")
+registrar("59", "para-protecao-contra-curtos-circuitos-em-residencias-sao-utilizados-disjuntores/", AS + "27183")
+registrar("60", "folhas-de-papel-como-utilizadas-para-impressao-de-documentos-sao-opacas-e-permeaveis/", AS + "27185")
+
+ONDAS = "Oscilações, ondas, óptica e radiação"
+CALOR = "O calor e os fenômenos térmicos"
+TQE = "Transformações Químicas e Energia"
+REPR = "Representação das transformações químicas"
+QAMB = "Relações da Química com as Tecnologias, a Sociedade e o Meio Ambiente"
+ECO = "Ecologia e ciências ambientais"
+IDENT = "Identidade dos seres vivos"
+QV = "Qualidade de vida das populações humanas"
+DOENCAS = "Principais doenças que afetam a população brasileira: caracterização, prevenção e profilaxia"
+
+F = {
+    "51": mc(
+        "Trecho de Hewitt (*Física conceitual*): as **partículas beta**, ao atravessarem a matéria viva, colidem com uma pequena parte das moléculas e deixam um rastro de **radicais livres e íons** quimicamente ativos, que podem romper outras ligações e causar danos às células.\n\nA pergunta: por que essa partícula consegue causar esses efeitos?",
+        "A partícula beta é um **elétron** emitido pelo núcleo em altíssima velocidade. Como sua massa é muito pequena (cerca de 1/1836 da massa do próton), ela sai do núcleo muito rápida e carrega **grande energia cinética**. Ao colidir com moléculas, transfere energia e arranca elétrons, formando íons e radicais livres. Resposta **A**.",
+        {"B": "O nêutron não é a partícula beta. Ele não tem carga, e o texto fala de colisões que geram íons, efeito típico de partícula com carga.",
+         "C": "O núcleo de hélio é a partícula **alfa**, não a beta.",
+         "D": "O fóton de alta energia é a radiação **gama**, que não é uma partícula com massa como a beta.",
+         "E": "O núcleo de hidrogênio é o próton; ele não é a partícula beta."},
+        "Quais são as três emissões radioativas mais conhecidas (alfa, beta, gama)? Qual delas é um elétron?",
+        recs("51"),
+        [cl(QUI, TQE, "Conceitos fundamentais da radioatividade", "Partícula beta: natureza e interação com a matéria"),
+         cl(FIS, ONDAS, "Pulsos e ondas", "Radiação ionizante e danos celulares")],
+        prof("51",
+             "identificar a partícula beta como um elétron e ligar sua energia cinética à formação de radicais livres.",
+             "quem lembra que beta é elétron elimina B, C, D e E de imediato.",
+             "o aluno que confunde as emissões pode escolher C (alfa) ou D (gama, fóton)."),
+        "Monte com a turma um quadro com alfa, beta e gama: o que é cada uma, carga, massa relativa e poder de penetração.",
+        "A radioterapia usa radiações ionizantes para destruir células de tumores; a mesma capacidade de formar radicais livres explica os efeitos colaterais.",
+        recsp("51"),
+        fontes("51")),
+    "52": mc(
+        "Em 2009 houve um surto global de gripe causada pelo vírus **Influenza A (H1N1)**. A OMS pediu aos países que reforçassem a prevenção e recomendou, entre as ações mais importantes, a **higienização das mãos**, sobretudo depois de tossir e espirrar.\n\nA pergunta: qual era o objetivo dessa ação?",
+        "Ao tossir ou espirrar, a pessoa leva gotículas com vírus às mãos. Depois, toca maçanetas, corrimãos e outras pessoas, e o vírus passa adiante. Lavar as mãos remove os vírus antes que cheguem a essas superfícies. O objetivo é **reduzir a transmissão do vírus no ambiente**. Resposta **D**.",
+        {"A": "Lavar as mãos não interfere na reprodução do vírus dentro das células de quem já está infectado.",
+         "B": "O vírus da gripe entra pelas mucosas do nariz, da boca e dos olhos, não atravessando a pele íntegra.",
+         "C": "A pessoa que tossiu já está infectada; o cuidado protege principalmente os outros.",
+         "E": "Lavar as mãos não seleciona nem impede a seleção de vírus resistentes."},
+        "Quem a pessoa protege ao lavar as mãos depois de tossir: ela mesma ou quem está por perto?",
+        recs("52"),
+        [cl(BIO, QV, DOENCAS, "Gripe H1N1: transmissão e prevenção")],
+        prof("52",
+             "relacionar a higienização das mãos à interrupção da cadeia de transmissão do vírus.",
+             "o texto fala de \"propagação da doença\" e destaca o momento depois de tossir e espirrar.",
+             "B atrai quem imagina que o vírus entra pela pele das mãos."),
+        "Faça a demonstração com tinta ou purpurina nas mãos de um aluno e peça que ele cumprimente colegas: a turma vê como o contato espalha o que está nas mãos.",
+        "A higiene das mãos voltou ao centro das campanhas de saúde na pandemia de covid-19 e segue recomendada contra gripe e outras viroses respiratórias.",
+        recsp("52"),
+        fontes("52")),
+    "53": mc(
+        "O sonar localiza objetos emitindo sons e recebendo os **ecos**. O ouvido humano distingue dois sons separados por, no mínimo, **0,1 s**. A velocidade do som no ar é **340 m/s**.\n\nA pergunta: qual é a distância mínima até um anteparo para que uma pessoa distinga o eco do som que emitiu?",
+        "Em 0,1 s o som percorre 340 × 0,1 = **34 m**. Mas esse caminho é de **ida e volta**: o som vai até o anteparo e retorna. Então a distância até o anteparo é metade: 34 ÷ 2 = **17 m**. Resposta **A**.",
+        {"B": "34 m é o caminho total de ida e volta; faltou dividir por 2.",
+         "C": "68 m sai de usar 0,2 s (340 × 0,2), dobrando o tempo em vez de dividir a distância.",
+         "D": "1 700 m sai de dividir 340 por 0,1 e depois por 2 (340 ÷ 0,1 ÷ 2), invertendo a conta.",
+         "E": "3 400 m sai de dividir 340 por 0,1, em vez de multiplicar."},
+        "O som que você ouve como eco fez qual caminho? Quantas vezes ele percorreu a distância até o anteparo?",
+        recs("53"),
+        [cl(FIS, ONDAS, "Pulsos e ondas", "Eco e reflexão do som"),
+         cl(FIS, ONDAS, "Propagação: relação entre velocidade, frequência e comprimento de onda", "Distância, velocidade e tempo de ida e volta")],
+        prof("53",
+             "calcular a distância mínima para o eco usando velocidade do som e tempo de ida e volta.",
+             "a conta é curta (d = v·t/2).",
+             "B é a armadilha principal: quem esquece a volta do som marca 34 m."),
+        "Leve a turma a um pátio ou quadra e meça a distância até um muro; peça que batam palmas e verifiquem se o eco é percebido separado.",
+        "Sonares e ecobatímetros seguem a mesma ideia para mapear o fundo do mar e localizar cardumes.",
+        recsp("53"),
+        fontes("53")),
+    "54": mc(
+        "Os bafômetros usam **células a combustível** com duas reações:\n\n(I) C₂H₆O → C₂H₄O + 2 H⁺ + 2 e⁻\n(II) 1/2 O₂ + 2 H⁺ + 2 e⁻ → H₂O\n\nA pergunta: na reação global, quais são os reagentes e os produtos?",
+        "Somando (I) e (II), os **2 H⁺** e os **2 e⁻** aparecem como produto em (I) e como reagente em (II), então se cancelam. Sobra a reação global: **C₂H₆O + 1/2 O₂ → C₂H₄O + H₂O**. Os reagentes são o **álcool expirado e o oxigênio do ar**; os produtos são **água e C₂H₄O** (acetaldeído). Resposta **E**.",
+        {"A": "Considera só a reação (I) e esquece que H⁺ e elétrons são consumidos em (II).",
+         "B": "Considera só a reação (II), deixando o álcool de fora; além disso, elétrons não sobram como produto.",
+         "C": "O oxigênio não é o único reagente (o álcool também reage) e elétrons não são produto da reação global.",
+         "D": "O oxigênio também é reagente e o H⁺ se cancela na soma das reações."},
+        "Some as duas equações. O que aparece dos dois lados e pode ser cancelado?",
+        recs("54"),
+        [cl(QUI, TQE, "Reação de oxirredução", "Etanol oxidado a acetaldeído; oxigênio reduzido a água"),
+         cl(QUI, TQE, "Pilha", "Célula a combustível do bafômetro")],
+        prof("54",
+             "obter a reação global somando as semirreações e identificar reagentes e produtos.",
+             "basta somar as duas equações e cancelar o que se repete.",
+             "A e D atraem quem olha só a primeira equação."),
+        "Peça que a turma escreva as duas semirreações em papéis separados e as \"some\" fisicamente, riscando o que se cancela.",
+        "A Lei Seca (Lei 11.705/2008, endurecida em 2012) tornou o bafômetro parte da fiscalização de trânsito no Brasil.",
+        recsp("54"),
+        fontes("54")),
+    "55": mc(
+        "Texto: os gêmeos **monozigóticos** (idênticos) despertam interesse porque são a manifestação natural mais próxima da **clonagem** na espécie humana.\n\nA pergunta: que mecanismo forma esses gêmeos?",
+        "Gêmeos monozigóticos vêm de **um único zigoto** (um óvulo fecundado por um espermatozoide). Nas primeiras etapas do desenvolvimento, o **embrião se divide em dois grupos de células independentes**, e cada grupo forma um indivíduo. Por isso eles têm o mesmo material genético. Resposta **B**.",
+        {"A": "A separação acontece no embrião, nas fases iniciais, não no feto, que já tem órgãos em formação.",
+         "C": "Na espécie humana, a fecundação de um óvulo por dois espermatozoides não forma gêmeos viáveis.",
+         "D": "Duas fecundações (dois óvulos e dois espermatozoides) formam gêmeos **dizigóticos** (fraternos), não idênticos.",
+         "E": "Um espermatozoide fecunda apenas um óvulo."},
+        "Monozigótico quer dizer \"de um zigoto\". Se há um só zigoto e dois bebês, o que precisou se dividir?",
+        recs("55"),
+        [cl(BIO, IDENT, "Embriologia, anatomia e fisiologia humana", "Formação de gêmeos monozigóticos"),
+         cl(BIO, "Moléculas, células e tecidos", "Noções sobre células-tronco, clonagem e tecnologia do DNA recombinante", "Gêmeos idênticos como clones naturais")],
+        prof("55",
+             "explicar a formação de gêmeos monozigóticos pela divisão do embrião inicial.",
+             "o próprio termo \"monozigótico\" indica um só zigoto.",
+             "A atrai quem confunde embrião e feto."),
+        "Monte um quadro comparando gêmeos monozigóticos e dizigóticos: número de óvulos, de espermatozoides, de zigotos e semelhança genética.",
+        "Estudos com gêmeos são usados para separar a influência dos genes e do ambiente em doenças e características humanas.",
+        recsp("55"),
+        fontes("55")),
+    "56": mc(
+        "Esquema de um aquecedor solar doméstico: caixa fria, boiler e **coletor solar** inclinado. Segundo as instruções, para o melhor aproveitamento da luz do Sol, as placas do coletor devem ter um ângulo de inclinação determinado.\n\nA pergunta: que parâmetro define esse ângulo?",
+        "O coletor aproveita mais energia quando os raios do Sol chegam **o mais perpendicular possível** à placa. A altura do Sol no céu ao longo do ano depende da **latitude** do lugar (a distância até a linha do Equador). Por isso, a regra prática é inclinar a placa num ângulo próximo da latitude local, voltada para o norte no Hemisfério Sul. Resposta **B**.",
+        {"A": "A altitude muda a intensidade da radiação, mas não a direção de onde vêm os raios do Sol.",
+         "C": "A longitude muda o horário do nascer do Sol, mas não sua altura no céu.",
+         "D": "A nebulosidade reduz a radiação que chega, mas não muda o ângulo dos raios.",
+         "E": "A umidade relativa do ar não define a direção dos raios solares."},
+        "Em uma cidade perto do Equador e em outra no extremo sul, o Sol do meio-dia fica igualmente alto no céu?",
+        recs("56"),
+        [cl(FIS, CALOR, "Aplicações e fenômenos térmicos de uso cotidiano", "Aquecedor solar e inclinação do coletor"),
+         cl(FIS, ONDAS, "Feixes e frentes de ondas", "Incidência da radiação solar e latitude")],
+        prof("56",
+             "relacionar o ângulo ideal do coletor solar à latitude do local.",
+             "é a única alternativa ligada à posição do Sol no céu.",
+             "A atrai quem pensa que estar mais alto (altitude) muda a direção dos raios."),
+        "Com uma lanterna e uma folha, mostre como a mesma luz se espalha mais quando a folha é inclinada em relação ao feixe.",
+        "A geração solar em telhados (geração distribuída) cresceu muito no Brasil desde 2012, e a inclinação dos painéis segue o mesmo critério.",
+        recsp("56"),
+        fontes("56")),
+    "57": mc(
+        "No tratamento de água, Al₂(SO₄)₃ reage com Ca(OH)₂ formando **Al(OH)₃**, flocos que carregam as partículas em suspensão. Cada **10 g de Al(OH)₃ carregam 2 g de partículas**. 1 000 L de água do rio têm **45 g de partículas**. Massas molares: H = 1, O = 16, Al = 27, S = 32, Ca = 40 g/mol.\n\nA pergunta: qual é a massa mínima de Al₂(SO₄)₃ para tratar **3 000 L** de uma só vez?",
+        "1) Partículas em 3 000 L: 45 × 3 = **135 g**.\n2) Al(OH)₃ necessário: 135 g × (10/2) = **675 g**. Com M(Al(OH)₃) = 78 g/mol, isso dá 675 ÷ 78 ≈ 8,65 mol.\n3) Cada Al₂(SO₄)₃ fornece **2** Al(OH)₃ (há 2 Al na fórmula). Então são 8,65 ÷ 2 ≈ 4,33 mol de Al₂(SO₄)₃.\n4) M(Al₂(SO₄)₃) = 2·27 + 3·(32 + 64) = 342 g/mol. Massa: 4,33 × 342 ≈ **1 480 g**. Resposta **D**.",
+        {"A": "59 g sai de inverter a proporção (2 g de Al(OH)₃ para cada 10 g de partículas) e seguir a conta com 135 g.",
+         "B": "493 g é a massa para apenas 1 000 L; faltou multiplicar por 3.",
+         "C": "987 g junta dois erros: usa só 1 000 L e esquece que cada Al₂(SO₄)₃ gera 2 Al(OH)₃.",
+         "E": "2 960 g esquece que cada Al₂(SO₄)₃ gera 2 Al(OH)₃ (o dobro do valor certo)."},
+        "Siga a corrente: litros → partículas → Al(OH)₃ → mols de Al(OH)₃ → mols de Al₂(SO₄)₃ → gramas. Quantos Al há em Al₂(SO₄)₃?",
+        recs("57"),
+        [cl(QUI, REPR, "Cálculos estequiométricos", "Massa de sulfato de alumínio no tratamento de água"),
+         cl(QUI, QAMB, "Poluição e tratamento de água", "Floculação com hidróxido de alumínio")],
+        prof("57",
+             "encadear proporções e estequiometria para calcular a massa de sulfato de alumínio.",
+             "cada passo é uma regra de três simples.",
+             "são várias etapas, e cada erro comum (esquecer o ×3, o fator 2 dos Al ou inverter a razão) leva a uma alternativa."),
+        "Resolva a questão com a turma em forma de \"trilha\", escrevendo cada grandeza numa caixa e a conversão em cada seta.",
+        "O sulfato de alumínio segue entre os coagulantes mais usados nas estações de tratamento de água do Brasil.",
+        recsp("57"),
+        fontes("57")),
+    "58": mc(
+        "Na **hidroponia**, as plantas crescem numa solução de nutrientes, no lugar do solo, rica em **nitrato e ureia**. Assim, a técnica dispensa o trabalho das bactérias fixadoras do solo.\n\nA pergunta: de que ciclo essas bactérias participam na natureza?",
+        "Nitrato e ureia são **compostos nitrogenados**. No solo, bactérias fixadoras transformam o gás nitrogênio do ar (N₂), que as plantas não conseguem usar, em formas aproveitáveis como amônia e, depois, nitrato. Elas participam do **ciclo do nitrogênio**. Resposta **C**.",
+        {"A": "O ciclo da água não depende de bactérias fixadoras.",
+         "B": "No ciclo do carbono, as plantas captam CO₂ do ar pela fotossíntese, sem bactérias fixadoras.",
+         "D": "O oxigênio circula pela fotossíntese e pela respiração, não por bactérias fixadoras.",
+         "E": "O fósforo vem das rochas e do solo; não há fixação a partir do ar."},
+        "Que elemento químico aparece no nitrato (NO₃⁻) e na ureia? De onde as bactérias tiram esse elemento?",
+        recs("58"),
+        [cl(BIO, ECO, "Ciclos biogeoquímicos", "Ciclo do nitrogênio e bactérias fixadoras"),
+         cl(QUI, QAMB, "Química na agricultura e na saúde", "Hidroponia e nutrientes nitrogenados")],
+        prof("58",
+             "relacionar nitrato, ureia e bactérias fixadoras ao ciclo do nitrogênio.",
+             "o enunciado cita nitrato e ureia, ambos com nitrogênio.",
+             "quem não associa as bactérias fixadoras ao N₂ do ar pode hesitar entre as alternativas."),
+        "Desenhe o ciclo do nitrogênio com a turma e peça que marquem em que ponto a solução hidropônica \"pula\" etapas.",
+        "A fixação biológica de nitrogênio (inoculação de bactérias na soja) é uma tecnologia em que a pesquisa brasileira é referência e reduz o uso de adubo nitrogenado.",
+        recsp("58"),
+        fontes("58")),
+    "59": mc(
+        "Disjuntores residenciais usam uma **lâmina bimetálica** (dois metais diferentes soldados). Quando passa corrente acima do limite, a lâmina **se curva**, afasta-se do contato e interrompe o circuito, porque os metais respondem de forma diferente à mesma corrente.\n\nA pergunta: que característica física deve ser considerada na escolha dos dois metais?",
+        "A corrente aquece a lâmina (efeito Joule). Se os dois metais **dilatam de forma diferente** com o aquecimento, um fica mais comprido que o outro e, como estão soldados, a lâmina **se curva**. A característica que importa é o **coeficiente de dilatação térmica**. Resposta **C**.",
+        {"A": "A dureza não muda com a passagem da corrente e não faz a lâmina se curvar.",
+         "B": "A elasticidade não explica a curvatura provocada pelo aquecimento.",
+         "D": "Ninguém comprime a lâmina; a compressibilidade não é o que faz ela se curvar.",
+         "E": "A corrente é a mesma nos dois metais; o que se curva a lâmina é a dilatação diferente causada pelo calor."},
+        "O que a corrente elétrica produz num fio metálico? E o que acontece com um metal quando ele esquenta?",
+        recs("59"),
+        [cl(FIS, CALOR, "Dilatação térmica", "Lâmina bimetálica em disjuntores"),
+         cl(FIS, "Fenômenos Elétricos e Magnéticos", "Efeito Joule", "Aquecimento da lâmina pela corrente e proteção de circuitos")],
+        prof("59",
+             "relacionar a curvatura da lâmina bimetálica às diferentes dilatações térmicas dos metais.",
+             "a expressão \"lâmina bimetálica\" é um exemplo clássico de dilatação nos livros.",
+             "E atrai quem pensa só em eletricidade e não liga a corrente ao aquecimento."),
+        "Aqueça com uma vela uma tira de papel-alumínio colada a uma tira de papel e mostre a curvatura (o papel quase não dilata).",
+        "Lâminas bimetálicas também estão em ferros de passar, termostatos e alguns piscas de lâmpadas de Natal.",
+        recsp("59"),
+        fontes("59")),
+    "60": mc(
+        "Folhas de papel são **opacas** e feitas de microfibras de **celulose**, que são transparentes. Com **glicerina**, o papel fica **translúcido**. Quadro de índices de refração (n): celulose **1,46**, glicerina **1,47**, ar **1,00**.\n\nA pergunta: por que o papel ficou translúcido?",
+        "No papel seco, a luz passa de fibra (n = 1,46) para ar (n = 1,00) muitas vezes. A cada troca, ela muda de direção (refração) e é desviada para todos os lados, e o papel parece opaco. Com glicerina no lugar do ar, os índices ficam **quase iguais** (1,46 e 1,47): a luz quase não muda de direção ao passar da fibra para a glicerina. Ela é **menos refratada** e atravessa o papel. Resposta **D**.",
+        {"A": "Com índices quase iguais, a luz é menos refletida, não mais.",
+         "B": "A glicerina e a celulose são transparentes; não passam a absorver mais luz.",
+         "C": "Mais espalhamento deixaria o papel mais opaco, e não translúcido.",
+         "E": "O papel ficou translúcido justamente porque passa a transmitir mais luz."},
+        "Compare os números do quadro. Quando a luz passa entre dois materiais de índices quase iguais, ela muda muito de direção?",
+        recs("60"),
+        [cl(FIS, ONDAS, "Reflexão e refração", "Índices de refração próximos e transparência"),
+         cl(FIS, ONDAS, "Ondas em diferentes meios de propagação", "Papel opaco e papel translúcido")],
+        prof("60",
+             "explicar a translucidez do papel com glicerina pela proximidade dos índices de refração.",
+             "o quadro mostra os índices quase iguais da celulose e da glicerina.",
+             "C pode atrair quem associa a mudança ao espalhamento sem perceber que ele diminui."),
+        "Mergulhe um bastão de vidro em glicerina (ou óleo de soja) e mostre que ele quase \"desaparece\"; depois compare com a água.",
+        "O mesmo princípio explica por que uma camiseta branca molhada fica mais transparente.",
+        recsp("60"),
+        fontes("60")),
+}
+
+salvar(PROVA, F)
