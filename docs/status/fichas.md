@@ -126,5 +126,9 @@
     teores; E = S10), Q57 (Req R/2 × 3R/2; tensão na lâmpada 1 V × V/3), Q59 (ddp Sn +0,16 V).
   - Q55 B (17 280): uma resolução na busca dizia "18 L/min em 8 mca", mas o gráfico dá ~13,7; a ficha diz que nenhum erro comum
     explica bem esse valor (regra 6).
-  - **Retomar aqui:** lote 7 (Q61-70) com `python3 scripts/fichas_enem/ver.py 2014-regular-D1-CD1 61 70`. Assaad: preferir
-    `questao-NN-caderno-azul-do-enem-2014/`. Conferir tópicos CN em `data/enem/taxonomia.json`.
+- 20/12/2026: **2014 regular D1: fichas Q61-70 escritas** (`r2014reg_D1_lote07_Q061_070.py`, CN). `comentarios.py`: 0 erro.
+  - Links: Descomplica, Assaad e Agatha nas 10. Nenhuma divergência de gabarito. Figuras conferidas: Q61, 62, 63, 64 (6 desenhos),
+    65 (5 grupos), 69.
+  - Contas refeitas em Python: Q64 (quantidade de movimento e energia em D e E), Q68 (30° → 20,9° e 15,3°), Q70 (pH 4).
+  - Q61 (dificílima): a escolha entre árvores 2 e 5 depende de "cera = Cerrado, espinhos = semiárido"; conferir na revisão.
+  - **Retomar aqui:** lote 8 (Q71-80) com `python3 scripts/fichas_enem/ver.py 2014-regular-D1-CD1 71 80`.
