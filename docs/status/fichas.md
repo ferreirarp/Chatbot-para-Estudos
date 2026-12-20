@@ -226,4 +226,6 @@
   - Lote 8 (Q71-80, Natureza): `r2014ter_D1_lote08_Q071_080.py`. Só Assaad. Q78: o resumo da página parecia marcar D (gabarito C); ficou `sem_letra=True`.
   - Lote 9 (Q81-90, Natureza): `r2014ter_D1_lote09_Q081_090.py`. Só Assaad. Q83 e Q85: letra não vista nos resumos (`sem_letra=True`). Q87: a ficha avisa que carnes em decomposição também podem formar aminas (básicas), mas a questão parte da formação de ácidos.
   - **2014 terceira aplicação D1 completo: 90 fichas.**
-  - **Retomar aqui:** 2014 terceira aplicação, 2º dia (CD6), lote 1 com `python3 scripts/fichas_enem/ver.py 2014-terceira-D2-CD6 91 95` (criar `r2014ter_D2_comum.py` a partir de `r2014ter_D1_comum.py` e de `r2014rea_D2_comum.py`, por causa das questões de língua estrangeira).
+- **2014 terceira aplicação, 2º dia (CD6):** comum `r2014ter_D2_comum.py` (só Assaad, "caderno cinza ... terceira aplicação 2° Dia"; chaves "91-ingles" etc.).
+  - Lote 1 (Q91-95, inglês e espanhol): `r2014ter_D2_lote01_Q091_095_LE.py`. Assaad em todas; sem letra visível em 91, 93 e 95 (inglês) e 92, 93 e 94 (espanhol). Vários textos de espanhol desta aplicação já tinham saído em provas PPL de 2012 e 2013 (os sites de resolução mostram as duas versões).
+  - **Retomar aqui:** lote 2 (Q96-105) com `python3 scripts/fichas_enem/ver.py 2014-terceira-D2-CD6 96 105`.
