@@ -206,14 +206,14 @@
   "adolescente". `auditar_redacao.py`: 1998, 1999 e 2000 "ok" (relatório não commitado; é da revisão). `redacao.js`:
   46 comentários (todas as propostas, 1998-2026). `comentarios.py`: 0 erro. Nada publicado.
 
-- 19/12/2026: **Pausa. Retomar aqui numa sessão nova** (substitui os avisos de pausa anteriores):
+- 19/12/2026: **Redação — resumo para retomar** (substitui os avisos de pausa anteriores sobre redação):
   - Situação: **todas as 46 propostas de redação (1998-2026) têm comentário**, todos `revisado: false`. Scripts:
     `scripts/fichas_enem/redacao_1998_2006.py` (1998-2006) e `redacao_2007_2014.py` (2007-2014). Nada publicado.
   - Próximo passo: esperar a revisão dos comentários de 1998, 1999 e 2000 (pedido anotado em `docs/status/revisao.md`)
     e fazer os ajustes que ela pedir no script. O auditor ainda aponta "direitos" (2001) e "criança" (2005): a revisão decide.
   - Atenção: `data/redacao/pacotes/` (gerado pelo empacotador) não vai para o git; se aparecer como não rastreado, rode
     `echo "data/redacao/pacotes/" >> .git/info/exclude` (o `.gitignore` está pendente com a back).
-  - Fichas de questões: 2015 completo; a próxima frente segue a ordem do `docs/plano.md`.
+  - Fichas de questões: seguir o "Retomar aqui" de 2014 regular D1 (entrada de 20/12 abaixo), da sessão ativa da área.
 
 - 19/12/2026 · **Sessão ativa da área fichas: session_01JkFeWmuNNCj17UXJNvndd8** (decisão da Roberta). Outras sessões de fichas:
   não comecem trabalho novo da área sem ela pedir. Motivo: duas sessões fizeram o mesmo trabalho duas vezes hoje (2002-2006 e 1999).
@@ -225,3 +225,6 @@
     de alternativas ("conhecimento inabalável" = D no azul); não usado. Nenhuma divergência de gabarito.
   - **Retomar aqui:** lote 2 (Q11-20) com `python3 scripts/fichas_enem/ver.py 2014-regular-D1-CD1 11 20`; buscar o início do enunciado
     + "ENEM 2014" (o Descomplica aparece quase sempre; endereços da Assaad `?p=268xx` descem 1 por questão a partir de Q3 = 26849).
+- 20/12/2026: sessão session_01JkFeWmsaU8UkMH6vDV4rc5 (redação 1998-2006) **encerrada**; nada em andamento, tudo no GitHub. Os
+  comentários de redação estão completos (1998-2026); só voltar a eles quando a revisão pedir ajustes (ver "Redação — resumo
+  para retomar" acima).
