@@ -145,5 +145,8 @@
 - 20/12/2026: **2014 regular D2 (CD7): fichas de língua estrangeira escritas** (Q91-95, inglês e espanhol = 10 fichas).
   Scripts: `scripts/fichas_enem/r2014reg_D2_comum.py` (cópia do D1 com `_qid`/`rotulo` aceitando "91-ingles"; prefixos `d14d2`...)
   e `r2014reg_D2_lote01_Q091_095_LE.py`. `comentarios.py`: 0 erro. Descomplica e Assaad nas 10; sem Agatha. Nenhuma divergência.
-  - **Retomar aqui:** lote 2 (Q96-105, Linguagens) com `python3 scripts/fichas_enem/ver.py 2014-regular-D2-CD7 96 105`.
-    Assaad do D2: título "Questão NN, caderno azul do ENEM 2014" com `?p=29xxx`. Tópicos LC: ver `data/enem/taxonomia.json` (área LC).
+  - Lote 2 (Q96-105): `r2014reg_D2_lote02_Q096_105.py`. Descomplica e Assaad (`?p=29441`...`29455`, título genérico; o resumo
+    da busca confirma o conteúdo) nas 10; Agatha em 96, 101, 102, 103. Nenhuma divergência de gabarito. Chaves gravadas como
+    texto (`str(k)`): `salvar()` não ordena chaves int misturadas com "91-ingles".
+  - **Retomar aqui:** lote 3 (Q106-115) com `python3 scripts/fichas_enem/ver.py 2014-regular-D2-CD7 106 115`.
+    Tópicos LC: ver `data/enem/taxonomia.json` (área LC); copiar constantes do lote 2.
