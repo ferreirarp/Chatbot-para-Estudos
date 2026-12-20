@@ -8324,10 +8324,22 @@
         "D": "para a imprensa gerar informação, ela deve fundamentar-se em opinião.",
         "E": "para o cidadão formar sua opinião, ele deve ter acesso à informação."
       },
-      "alternativas_imagem": {}
+      "alternativas_imagem": {},
+      "blocos": [
+        {
+          "tipo": "figura",
+          "imagem": "data/enem/2015/img/blocos/regular_D2_CD7_Q096_f1_ed1.png",
+          "motivo": "figura"
+        },
+        {
+          "tipo": "texto",
+          "texto": "Zero Hora, jun. 2008 (adaptado).\nDia do Músico, do Professor, da Secretária, do\nVeterinário... Muitas são as datas comemoradas ao\nlongo do ano e elas, ao darem visibilidade a segmentos\nespecíficos da sociedade, oportunizam uma reflexão\nsobre a responsabilidade social desses segmentos. Nesse\ncontexto, está inserida a propaganda da Associação\nBrasileira de Imprensa (ABI), em que se combinam\nelementos verbais e não verbais para se abordar a estreita\nrelação entre imprensa, cidadania, informação e opinião.\nSobre essa relação, depreende-se do texto da ABI que,"
+        }
+      ],
+      "enunciado": "Zero Hora, jun. 2008 (adaptado).\nDia do Músico, do Professor, da Secretária, do\nVeterinário... Muitas são as datas comemoradas ao\nlongo do ano e elas, ao darem visibilidade a segmentos\nespecíficos da sociedade, oportunizam uma reflexão\nsobre a responsabilidade social desses segmentos. Nesse\ncontexto, está inserida a propaganda da Associação\nBrasileira de Imprensa (ABI), em que se combinam\nelementos verbais e não verbais para se abordar a estreita\nrelação entre imprensa, cidadania, informação e opinião.\nSobre essa relação, depreende-se do texto da ABI que,"
     },
-    "atualizado": "2026-12-14",
-    "nota": "Alternativa E estava só como imagem (texto vazio); passada para texto."
+    "atualizado": "2026-12-20",
+    "nota": "Alternativa E estava só como imagem (texto vazio); passada para texto. | Dúvida \"fonte na figura\" decidida pela Roberta (20/12/2026): figura recortada sem o crédito e crédito passado para o texto."
   },
   "2015-regular-D2-CD7-Q098": {
     "campos": {
@@ -8889,10 +8901,22 @@
         "D": "universalização de direitos e reconhecimento das diferenças.",
         "E": "crescimento econômico e flexibilização dos processos seletivos."
       },
-      "alternativas_imagem": {}
+      "alternativas_imagem": {},
+      "blocos": [
+        {
+          "tipo": "figura",
+          "imagem": "data/enem/2015/img/blocos/reaplicacao_D1_CD9_Q040_f1_ed1.png",
+          "motivo": "figura"
+        },
+        {
+          "tipo": "texto",
+          "texto": "GILMAR. Disponível em: www.deficientefisico.com. Acesso em: 6 dez. 2012.\nO cartum evidencia um desafio que o tema da inclusão\nsocial impõe às democracias contemporâneas. Esse\ndesafio exige a combinação entre"
+        }
+      ],
+      "enunciado": "GILMAR. Disponível em: www.deficientefisico.com. Acesso em: 6 dez. 2012.\nO cartum evidencia um desafio que o tema da inclusão\nsocial impõe às democracias contemporâneas. Esse\ndesafio exige a combinação entre"
     },
-    "atualizado": "2026-12-14",
-    "nota": "Alternativa E estava como imagem (com a linha decorativa); passada para texto conforme o PDF."
+    "atualizado": "2026-12-20",
+    "nota": "Alternativa E estava como imagem (com a linha decorativa); passada para texto conforme o PDF. | Dúvida \"fonte na figura\" decidida pela Roberta (20/12/2026): figura recortada sem o crédito e crédito passado para o texto."
   },
   "2015-reaplicacao-D1-CD9-Q042": {
     "campos": {
@@ -18248,5 +18272,41 @@
     },
     "atualizado": "2026-12-18",
     "nota": "As 5 alternativas (gráficos) estavam numa figura só no enunciado, com as alternativas vazias; cada gráfico recortado como imagem da sua alternativa."
+  },
+  "2015-regular-D2-CD7-Q110": {
+    "campos": {
+      "blocos": [
+        {
+          "tipo": "figura",
+          "imagem": "data/enem/2015/img/blocos/regular_D2_CD7_Q110_f1_ed1.png",
+          "motivo": "figura"
+        },
+        {
+          "tipo": "texto",
+          "texto": "Máscara senufo, Mali. Madeira e fibra vegetal. Acervo do MAE/USP.\nAs formas plásticas nas produções africanas conduziram\nartistas modernos do início do século XX, como Pablo\nPicasso, a algumas proposições artísticas denominadas\nvanguardas. A máscara remete à"
+        }
+      ],
+      "enunciado": "Máscara senufo, Mali. Madeira e fibra vegetal. Acervo do MAE/USP.\nAs formas plásticas nas produções africanas conduziram\nartistas modernos do início do século XX, como Pablo\nPicasso, a algumas proposições artísticas denominadas\nvanguardas. A máscara remete à"
+    },
+    "atualizado": "2026-12-20",
+    "nota": "Dúvida \"fonte na figura\" decidida pela Roberta (20/12/2026): figura recortada sem o crédito e crédito passado para o texto."
+  },
+  "2015-reaplicacao-D1-CD9-Q028": {
+    "campos": {
+      "blocos": [
+        {
+          "tipo": "figura",
+          "imagem": "data/enem/2015/img/blocos/reaplicacao_D1_CD9_Q028_f1_ed1.png",
+          "motivo": "figura"
+        },
+        {
+          "tipo": "texto",
+          "texto": "DUARTE, P. A. Fundamentos de cartografia. Florianópolis: UFSC, 2002.\nAs diferentes representações cartográficas trazem\nconsigo as ideologias de uma época. A representação\ndestacada se insere no contexto das Cruzadas por"
+        }
+      ],
+      "enunciado": "DUARTE, P. A. Fundamentos de cartografia. Florianópolis: UFSC, 2002.\nAs diferentes representações cartográficas trazem\nconsigo as ideologias de uma época. A representação\ndestacada se insere no contexto das Cruzadas por"
+    },
+    "atualizado": "2026-12-20",
+    "nota": "Dúvida \"fonte na figura\" decidida pela Roberta (20/12/2026): figura recortada sem o crédito e crédito passado para o texto."
   }
 }
