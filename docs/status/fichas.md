@@ -178,5 +178,12 @@
     Q159 (gabarito 9 só com covas intercaladas), Q157 (resolução do Descomplica diz "mais pretos", contra a conta),
     distratores sem origem listados por lote acima; atualidades escritas de memória a conferir: Q123 (choro no Iphan),
     Q117 (cordel patrimônio em 2018), Q129 (forró no Iphan), Q152 (meta do Marco do Saneamento).
-  - **Retomar aqui:** próxima prova sem fichas, 2014 reaplicação (2ª aplicação), D1. Conferir antes em `docs/plano.md`
-    a ordem e se outra sessão de fichas já a pegou.
+- 20/12/2026: **2014 reaplicação (2ª aplicação/PPL) D1 (CD3): lote 1 (Q1-10, Humanas)**. Prova corrigida em 14/12
+  (`docs/status/correcao.md`). Sem dados do INEP no banco (sem habilidade nem dificuldade), como a 2ª aplicação de 2015.
+  Scripts: `scripts/fichas_enem/r2014rea_D1_comum.py` (cópia do comum de 2015 rea, prefixos `14r1`) e
+  `r2014rea_D1_lote01_Q001_010.py`. Descomplica ("prova cinza do primeiro dia do Enem 2014 Segunda Aplicação") e Assaad
+  ("caderno branco (3) do ENEM 2014 PPL") nas 10, com a mesma numeração do banco; Agatha em 2 e 4. Nenhuma divergência.
+  - Lote 2 (Q11-20): `r2014rea_D1_lote02_Q011_020.py`. Descomplica nas 10; Assaad em 9; Agatha em 13, 19, 20. Nenhuma
+    divergência com o gabarito oficial, mas duas resoluções discordam e ficaram fora dos recursos (nota ao professor):
+    Q12 (Agatha diz A; oficial D) e Q19 (Assaad diz A; oficial C). Q11: a prova grafa "Hawls" (a ficha corrige para Rawls).
+  - **Retomar aqui:** lote 3 (Q21-30) com `python3 scripts/fichas_enem/ver.py 2014-reaplicacao-D1-CD3 21 30`.

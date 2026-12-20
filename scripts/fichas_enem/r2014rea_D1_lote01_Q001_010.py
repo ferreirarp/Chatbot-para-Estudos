@@ -1,0 +1,227 @@
+#!/usr/bin/env python3
+"""ENEM 2014, 2ª aplicação, 1º dia (caderno 3): fichas das questões 1 a 10 (Ciências Humanas)."""
+from base import cl, mc, salvar
+from r2014rea_D1_comum import FIL, HIS, PROVA, SOC, fontes, prof, recs, recsp, registrar
+
+AS = "https://plataformaassaad.com.br/"
+AG = "https://projetoagathaedu.com.br/resolucao-questoes-enem/"
+
+# Links vistos nos resultados de busca desta sessão (WebSearch, 20/12/2026).
+# Descomplica: "Questão NN da prova cinza do primeiro dia do Enem 2014 Segunda Aplicação" (mesma numeração do banco).
+# Assaad: "Questão NN, caderno branco (3) do ENEM 2014 PPL" (mesma numeração).
+registrar(1, "maria-da-penha-voce-nao-vai-ter-sossego-na-vida-seu-moco-se-der-um-tapa-da-dona-maria-da-penha/",
+          AS + "questao-01-caderno-branco-3-do-enem-2014-ppl/")
+registrar(2, "sempre-teceremos-panos-de-seda-e-nem-por-isso-vestiremos-melhor/", AS + "?p=26808",
+          AG + "sociologia/trabalho-1/10-enem-ppl-2014-o-tema-do-trabalho-feminino-vem-sendo-abordado-pelos-estudos-historicos-mais-recentes-algumas.php")
+registrar(3, "figuras-indicam-mudancas-no-universo-feminino-como/", AS + "?p=26811")
+registrar(4, "quem-acompanhasse-os-debates-na-camara-dos-deputados-em-1884/", AS + "?p=26815",
+          AG + "sociologia/trabalho-1/11-enem-ppl-enem-2014-quem-acompanhasse-os-debates-na-camara-dos-deputados-em-1884-poderia-ouvir-a-leitura-de.php")
+registrar(5, "o-proprio-movimento-operario-nao-pode-ser-reduzido-um-conflito-de-interesses-economicos-ou/", AS + "?p=26819")
+registrar(6, "ao-falar-carater-de-um-homem-nao-dizemos-que-ele-e-sabio-ou-que-possui-entendimento/", AS + "?p=26874")
+registrar(7, "no-sistema-democratico-de-schumpeter-os-unicos-participantes-plenos/", AS + "?p=26880")
+registrar(8, "relacoes-estado-brasileiro-com-o-movimento-operario-e-sindical/", AS + "?p=26884")
+registrar(9, "mudanca-mais-significativa-no-sentido-da-palavra-deputado-entre-o-seculo-xviii/", AS + "?p=26885")
+registrar(10, "desde-2002-o-instituto-patrimonio-historico-e-artistico-nacional-iphan/", AS + "?p=26889")
+
+ORG = "Formas de organização social, movimentos sociais, pensamento político e ação do Estado"
+PROD = "Características e transformações das estruturas produtivas"
+DIV = "Diversidade cultural, conflitos e vida em sociedade"
+CSOC = "Sociologia: conceitos e temas (complemento)"
+CHIS = "História: períodos e historiografia (complemento)"
+CFIL = "Filosofia: períodos e temas (complemento)"
+DIR = "A luta pela conquista de direitos pelos cidadãos"
+
+F = {
+    "1": mc(
+        "Trecho da canção \"Maria da Penha\", gravada por Alcione (2007). A narradora avisa ao homem que, se ele lhe der um tapa, não escapará da \"dona Maria da Penha\"; que não adianta mais \"dar cesta básica\", porque quem vacila \"tá na tranca\"; que ela não é mulher de \"ficar escutando esculacho\".\n\nA pergunta: a canção se refere a uma iniciativa contra um tipo de desrespeito e exclusão social associado, principalmente, a quê?",
+        "A \"dona Maria da Penha\" é a **Lei Maria da Penha** (Lei 11.340/2006), que combate a **violência doméstica e familiar contra a mulher**. Essa violência tem raiz nas **relações de gênero**: a ideia, construída ao longo da história, de que o homem pode mandar na mulher e puni-la. Por isso, o desrespeito que a lei enfrenta está ligado, principalmente, às **relações de gênero socialmente construídas ao longo da história**. Resposta **C**.",
+        {"A": "A entrada da mulher no mercado de trabalho não é a causa apontada; a violência doméstica atinge mulheres empregadas ou não.",
+         "B": "A lei e a canção vão além da agressão física: falam também de \"esculacho\" (violência psicológica e moral).",
+         "D": "A violência contra a mulher ocorre em todas as classes sociais; não está ligada principalmente à pobreza.",
+         "E": "O álcool pode aparecer em casos de agressão, mas não é a causa principal nem é citado na canção."},
+        "Quem é a \"dona Maria da Penha\" da canção? Pense em por que essa lei foi criada: de onde vem a ideia de que um homem pode agredir a mulher com quem vive?",
+        recs("1"),
+        [cl(SOC, CSOC, "Gênero e sexualidade", "Violência contra a mulher e relações de gênero"),
+         cl(SOC, ORG, DIR, "Lei Maria da Penha (2006)")],
+        prof("1",
+             "relacionar a canção à Lei Maria da Penha e identificar a violência de gênero como raiz do problema.",
+             "a referência à lei está explícita na letra.",
+             "D e E atraem quem procura uma causa social imediata (pobreza, álcool); o aluno precisa reconhecer a violência como construção histórica das relações de gênero."),
+        "Peça que a turma pesquise os tipos de violência previstos na Lei Maria da Penha (física, psicológica, sexual, patrimonial e moral) e identifique quais aparecem na canção. Trate o tema com cuidado e informe os canais de ajuda (Ligue 180).",
+        "A Lei Maria da Penha segue sendo ampliada por novas leis, e o Ligue 180 é o canal nacional de atendimento à mulher em situação de violência.",
+        recsp("1"),
+        fontes("1")),
+    "2": mc(
+        "Versos de Chrétien de Troyes (século XII), em que tecelãs dizem: \"Sempre teceremos panos de seda / E nem por isso vestiremos melhor / Seremos sempre pobres e nuas / E teremos sempre fome e sede / Nunca seremos capazes de ganhar tanto / Que possamos ter melhor comida.\"\n\nA pergunta: o poema, usado como fonte para estudar o trabalho feminino, alude a quê?",
+        "As mulheres do poema **tecem seda**, um produto de luxo, mas continuam **pobres, com fome e mal vestidas**: o que ganham não basta para viver melhor. Isso mostra a **exploração das mulheres** no trabalho das **oficinas têxteis** das cidades medievais (no século XII, as cidades e o comércio de tecidos cresciam na Europa). Resposta **D**.",
+        {"A": "Tecer era uma atividade tradicionalmente feita por mulheres; o poema não fala de entrada em atividades masculinas.",
+         "B": "O poema não fala de ambição de ocupar lugar de destaque; fala de pobreza e falta de saída.",
+         "C": "É o contrário: \"nunca seremos capazes de ganhar tanto\" mostra que não há mobilidade social.",
+         "E": "A servidão era o vínculo dos camponeses com o senhor no campo; o poema trata do trabalho mal pago nas oficinas, não de servidão."},
+        "O que as mulheres produzem? E o que elas conseguem comprar com o que ganham? O que isso diz sobre o trabalho delas?",
+        recs("2"),
+        [cl(HIS, CHIS, "Idade Média", "Trabalho feminino nas manufaturas têxteis medievais"),
+         cl(HIS, PROD, "Diferentes formas de organização da produção", "Oficinas urbanas e exploração do trabalho")],
+        prof("2",
+             "usar um poema medieval como fonte histórica sobre o trabalho feminino.",
+             "o poema é curto e repete a ideia de pobreza.",
+             "E atrai quem associa Idade Média a servidão; o aluno precisa distinguir servidão (campo) de trabalho assalariado mal pago (cidade)."),
+        "Peça que a turma compare o poema com relatos atuais sobre trabalhadoras da indústria têxtil e da moda em regime de exploração.",
+        "Fiscalizações seguem encontrando trabalho análogo à escravidão em oficinas de costura no Brasil, muitas vezes com mulheres imigrantes.",
+        recsp("2"),
+        fontes("2")),
+    "3": mc(
+        "Duas fotos. Figura 1: a Princesa Alexandra (século XIX), sentada, com vestido longo e escuro, mangas compridas, chapéu, segurando um livro, num ambiente fechado. Figura 2: Kate Middleton, Duquesa de Cambridge, em fotos atuais, ao ar livre, de saia curta, botas e camiseta, com postura descontraída e sorrindo.\n\nA pergunta: que mudança no universo feminino as figuras indicam?",
+        "A comparação mostra duas formas de apresentar o **corpo feminino**: no século XIX, o corpo coberto (vestido longo, mangas, chapéu) e a postura contida; hoje, **roupas mais curtas**, pernas à mostra e **postura relaxada**, mesmo numa integrante da família real. A mudança é a **valorização do corpo**. Resposta **E**.",
+        {"A": "As duas são da realeza e a monarquia britânica continua; as fotos não indicam decadência.",
+         "B": "Nada nas fotos indica redução da escolaridade; o livro da Figura 1 não permite essa conclusão.",
+         "C": "A Figura 1 não mostra local rústico, e a mudança visível é na roupa e na postura, não no status.",
+         "D": "As fotos não tratam de participação política."},
+        "Compare as roupas e a postura das duas mulheres. O que mudou na forma de mostrar o corpo?",
+        recs("3"),
+        [cl(SOC, CSOC, "Gênero e sexualidade", "Mudanças nos padrões de vestuário e no corpo feminino"),
+         cl(HIS, DIV, "Movimentos culturais no mundo ocidental e seus impactos na vida política e social", "Moda e comportamento do século XIX ao XXI")],
+        prof("3",
+             "comparar duas imagens e identificar a mudança na exposição do corpo feminino.",
+             "a diferença de roupa e postura é evidente.",
+             "as alternativas falam de política e status, que atraem quem tenta ler demais as imagens; a resposta está no que se vê."),
+        "Peça que a turma reúna fotos de mulheres de diferentes décadas (de família ou de revistas) e discuta o que mudou na roupa e no comportamento.",
+        "O debate sobre regras de vestimenta (em escolas, empresas e esportes) mostra que a exposição do corpo feminino continua em discussão.",
+        recsp("3"),
+        fontes("3")),
+    "4": mc(
+        "Trecho de Elio Gaspari (2009). Em 1884, fazendeiros diziam na Câmara que libertar os escravizados traria desorganização do trabalho, cidades invadidas por \"turbas ignaras\" e ameaça às famílias. Veio a Abolição e \"o Apocalipse ficou para depois\". Dez anos depois do início do debate sobre as cotas raciais nas universidades, o autor diz que a ameaça de que elas acirrariam a questão racial não se confirmou.\n\nA pergunta: o argumento do autor sugere que as críticas às cotas são o quê?",
+        "Gaspari compara dois momentos: os **argumentos contra a Abolição** (caos, ameaça social) e os **argumentos contra as cotas** (acirrar o racismo). Nos dois casos, o tempo mostrou que as previsões **não se confirmaram**. Assim, ele sugere que as críticas às cotas, como as feitas à Abolição, são **historicamente equivocadas**. Resposta **D**.",
+        {"A": "O texto não diz que as críticas foram ignoradas pelos políticos; diz que elas não se confirmaram.",
+         "B": "O autor diz o contrário: as críticas não têm justificativa nos fatos.",
+         "C": "O autor não qualifica as críticas como culturalmente válidas.",
+         "E": "O texto não discute fundamentos econômicos das críticas; usa a comparação histórica."},
+        "Que relação o autor faz entre o que diziam os fazendeiros em 1884 e o que se dizia contra as cotas? As previsões se confirmaram?",
+        recs("4"),
+        [cl(SOC, CSOC, "Relações étnico-raciais", "Cotas raciais e ações afirmativas"),
+         cl(HIS, ORG, DIR, "Abolição e ações afirmativas: comparação histórica")],
+        prof("4",
+             "identificar o argumento por analogia histórica usado pelo autor.",
+             "a ironia (\"o Apocalipse ficou para depois\") deixa clara a posição do autor.",
+             "o aluno precisa perceber que a comparação com 1884 é o centro do argumento; sem ela, as alternativas parecem equivalentes."),
+        "Peça que a turma pesquise dados recentes sobre cotistas nas universidades públicas (desempenho e conclusão) e discuta se confirmam ou não o argumento do texto.",
+        "A Lei de Cotas (Lei 12.711/2012) foi revisada em 2023, que manteve e ampliou as ações afirmativas no ensino superior federal.",
+        recsp("4"),
+        fontes("4")),
+    "5": mc(
+        "Trecho de Alain Touraine: o movimento operário não se reduz a interesses econômicos ou à reação contra a proletarização. Ele é animado por uma imagem de \"civilização\" industrial, pela ideia de um progresso das forças de produção usado para o bem de todos, o que é bem diferente da utopia igualitarista simples, pouco preocupada com as condições de crescimento.\n\nA pergunta: segundo a caracterização do texto, a busca pela igualdade pressupõe o quê?",
+        "Touraine opõe duas ideias de igualdade: a **utopia igualitarista simples**, que só quer dividir e não se preocupa com o crescimento, e a do **movimento operário**, que quer o **progresso das forças de produção** em benefício de todos. Para o movimento operário, a igualdade depende de **produzir mais** e distribuir os ganhos. Por isso, a busca pela igualdade pressupõe a **intensificação do crescimento econômico**. Resposta **E**.",
+        {"A": "O texto não apresenta a luta política como pressuposto da igualdade.",
+         "B": "O texto não menciona a ideologia marxista.",
+         "C": "A coletivização dos meios de produção não aparece; o texto fala do progresso da produção para o bem de todos.",
+         "D": "O texto diz que o movimento não se reduz a conflito; não propõe aprofundar os conflitos sociais."},
+        "Releia o fim do texto: a que tipo de igualdade o movimento operário se opõe? A outra igualdade \"se preocupa com\" o quê?",
+        recs("5"),
+        [cl(SOC, CSOC, "Movimentos sociais", "Movimento operário segundo Touraine"),
+         cl(SOC, PROD, "Revolução Industrial", "Civilização industrial e progresso das forças produtivas")],
+        prof("5",
+             "interpretar a distinção de Touraine entre o movimento operário e a utopia igualitarista simples.",
+             "a última frase do texto contém a chave (\"condições de crescimento\").",
+             "B e C atraem quem associa movimento operário a marxismo e coletivização, ideias que o texto não traz."),
+        "Peça que a turma pesquise as principais reivindicações do movimento operário brasileiro no início do século XX e discuta se elas estavam ligadas a distribuir ou a produzir mais.",
+        "O debate entre crescimento econômico e redução da desigualdade aparece nas discussões atuais sobre salário mínimo e reforma tributária.",
+        recsp("5"),
+        fontes("5")),
+    "6": mc(
+        "Trecho da \"Ética a Nicômaco\", de Aristóteles: ao falar do caráter de um homem, não dizemos que ele é sábio, mas que é calmo ou temperante; no entanto, louvamos também o sábio, referindo-nos ao hábito, e aos hábitos dignos de louvor chamamos virtude.\n\nA pergunta: em Aristóteles, o que expressa o conceito de virtude ética?",
+        "Para Aristóteles, a **virtude ética** é um **hábito** bom, adquirido pela prática (ser calmo, temperante, justo), que torna excelentes as ações humanas. E o homem, para ele, é um animal político: a vida virtuosa se realiza na **comunidade**, voltada ao **bem comum**. Por isso, a virtude ética expressa a **excelência de atividades praticadas em consonância com o bem comum**. Resposta **A**.",
+        {"B": "A virtude não é utilitária nem voltada a propósitos privados; é excelência no agir em comunidade.",
+         "C": "A ética de Aristóteles não se baseia em mandamentos divinos.",
+         "D": "A paz interior não é o centro da virtude ética aristotélica; ela trata de agir bem.",
+         "E": "Virtude ética não é questão de estética ou beleza."},
+        "O texto liga virtude a quê: a saber muito, ou a hábitos? E para Aristóteles a vida boa se realiza sozinha ou na comunidade?",
+        recs("6"),
+        [cl(FIL, CFIL, "Ética e moral", "Virtude ética em Aristóteles"),
+         cl(FIL, CFIL, "Filosofia antiga", "Ética a Nicômaco")],
+        prof("6",
+             "reconhecer a virtude ética aristotélica como hábito excelente voltado ao bem comum.",
+             "o texto liga virtude a hábito e as alternativas erradas têm termos claramente estranhos a Aristóteles (divindade, estética).",
+             "o texto não fala de bem comum; o aluno precisa saber que a ética de Aristóteles está ligada à política."),
+        "Peça que a turma liste hábitos que considera virtuosos na escola e discuta, com Aristóteles, como eles se formam pela repetição.",
+        "Discussões sobre ética na política e no esporte ainda retomam a ideia de que caráter se forma por hábitos.",
+        recsp("6"),
+        fontes("6")),
+    "7": mc(
+        "Trecho de David Held sobre o modelo de democracia de Schumpeter: os únicos participantes plenos são os membros das elites políticas, em partidos e instituições públicas. O papel dos cidadãos comuns é muito limitado e muitas vezes visto como uma intrusão indesejada no funcionamento tranquilo do processo de decisão.\n\nA pergunta: esse modelo de democracia pressupõe o quê?",
+        "No modelo de Schumpeter, quem decide são os **líderes políticos**; o povo só escolhe, nas eleições, quem vai governar, e depois deve deixar que eles decidam. A participação popular é vista como **intrusão**. Ou seja, o modelo pressupõe a **deliberação dos líderes políticos com restrição da participação das massas**. Resposta **E**.",
+        {"A": "Racionalidade comunicativa (debate livre entre cidadãos) é ideia de Habermas, oposta ao modelo elitista.",
+         "B": "Plebiscito e referendo ampliam a participação direta, o contrário do modelo descrito.",
+         "C": "O texto diz que os cidadãos não são participantes plenos; não há debate entre iguais.",
+         "D": "É o contrário: o modelo restringe a participação e mantém a representação pelas elites."},
+        "Segundo o texto, quem participa plenamente das decisões? E como é visto o cidadão comum?",
+        recs("7"),
+        [cl(SOC, CSOC, "Poder, Estado e cidadania", "Democracia elitista (Schumpeter)"),
+         cl(FIL, CFIL, "Filosofia política", "Modelos de democracia")],
+        prof("7",
+             "identificar as características do modelo elitista de democracia de Schumpeter.",
+             "o texto diz claramente que a participação dos cidadãos é limitada.",
+             "A e C usam termos de outros modelos de democracia; quem não os conhece pode se confundir."),
+        "Monte com a turma um quadro comparando democracia elitista, participativa e deliberativa, com exemplos de mecanismos de cada uma.",
+        "Conselhos municipais, orçamentos participativos e consultas públicas são exemplos de mecanismos que ampliam a participação além do voto.",
+        recsp("7"),
+        fontes("7")),
+    "8": mc(
+        "Trecho de Maria Celina D'Araújo: as relações do Estado com o movimento operário e sindical e as políticas sociais do primeiro governo Vargas (1930-1945) são muito estudadas e são os temas mais lembrados quando se pensa no legado varguista.\n\nA pergunta: que ação de cunho social se destaca no governo Vargas?",
+        "O primeiro governo Vargas criou o **Ministério do Trabalho** (1930) e uma série de **leis trabalhistas** (salário mínimo, jornada de 8 horas, férias, carteira de trabalho), reunidas na **CLT** (1943). Ao mesmo tempo, os **sindicatos** passaram a depender de reconhecimento do Estado e a ser controlados por ele. Por isso se destaca a **criação de leis trabalhistas associadas ao controle das representações sindicais**. Resposta **C**.",
+        {"A": "Grupos paramilitares fascistas (como os integralistas) existiram, mas não foram ação social do governo; o integralismo foi reprimido em 1938.",
+         "B": "Vargas não fez reforma agrária para garantir terras a pequenos agricultores.",
+         "D": "Os direitos trabalhistas e previdenciários de Vargas atingiram sobretudo os trabalhadores urbanos; os rurais ficaram de fora.",
+         "E": "A aproximação com as classes médias não foi feita por associações civis criadas pelo governo; o destaque é a política trabalhista."},
+        "Qual é o legado de Vargas mais lembrado até hoje no mundo do trabalho? E o que aconteceu com os sindicatos nesse período?",
+        recs("8"),
+        [cl(HIS, CHIS, "Era Vargas", "Legislação trabalhista e sindicalismo controlado"),
+         cl(HIS, PROD, "A industrialização brasileira, a urbanização e as transformações sociais e trabalhistas", "CLT e Ministério do Trabalho")],
+        prof("8",
+             "identificar a política trabalhista de Vargas e seu caráter de controle sindical.",
+             "a CLT é um legado muito conhecido.",
+             "D atrai quem associa Vargas a todos os trabalhadores; os rurais ficaram fora da legislação na época."),
+        "Peça que os alunos verifiquem numa carteira de trabalho (ou na versão digital) quais direitos remontam à Era Vargas.",
+        "A reforma trabalhista de 2017 alterou vários pontos da CLT, mantendo o debate sobre o legado varguista.",
+        recsp("8"),
+        fontes("8")),
+    "9": mc(
+        "Duas definições de \"deputado\". Texto I (dicionário de 1789): aquele a quem se deu uma comissão de jurisdição; mandado da parte de uma República ou de um soberano; o que tem comissão de um ministro. Texto II (dicionário de 2010): aquele que representa os interesses de outrem em decisões oficiais; aquele que é **eleito para legislar e representar os interesses dos cidadãos**; aquele que é comissionado para tratar de negócios alheios.\n\nA pergunta: qual é a mudança mais significativa no sentido da palavra?",
+        "No século XVIII, o deputado era alguém **mandado por um soberano** ou por uma autoridade para cumprir uma tarefa. No século XXI, aparece um sentido que não existia: o deputado é **eleito** para **legislar e representar os cidadãos**. A mudança mais significativa é o **aumento da importância como representação política dos cidadãos**. Resposta **A**.",
+        {"B": "Nenhuma das definições trata de funcionários participando do poder do Estado.",
+         "C": "A intermediação de negócios alheios aparece só como um dos sentidos atuais; não é a mudança principal.",
+         "D": "\"República\" no Texto I significa Estado; não há criação de cidades-repúblicas.",
+         "E": "As definições não falam de perda de poder das assembleias."},
+        "Que definição do Texto II não tem nenhuma parecida no Texto I? O que ela diz sobre quem escolhe o deputado?",
+        recs("9"),
+        [cl(SOC, CSOC, "Poder, Estado e cidadania", "Representação política: o sentido de \"deputado\""),
+         cl(HIS, ORG, DIR, "Do Antigo Regime à democracia representativa")],
+        prof("9",
+             "comparar definições de épocas diferentes e identificar a mudança para a representação política.",
+             "a definição \"eleito para legislar e representar os cidadãos\" se destaca.",
+             "C atrai porque também aparece no Texto II; o aluno precisa escolher a mudança mais significativa."),
+        "Peça que a turma procure em dicionários antigos e atuais outras palavras políticas (cidadão, eleitor, república) e compare os sentidos.",
+        "A Câmara dos Deputados tem 513 representantes eleitos pelo voto proporcional, distribuídos entre os estados conforme a população.",
+        recsp("9"),
+        fontes("9")),
+    "10": mc(
+        "Trecho de Rodrigo Kaz (2006): desde 2002 o Iphan registra bens imateriais como patrimônio cultural; entre eles, o **ofício das baianas do acarajé** (o ofício, não a receita). Quando a baiana prepara o acarajé, há códigos imperceptíveis para quem olha de fora: a cor da roupa, a amarra dos panos e os adereços mudam de acordo com o santo e com a hierarquia dela no **candomblé**.\n\nA pergunta: o que se destaca nesse caso, segundo o autor?",
+        "O texto insiste que o registro é do **ofício**, e não da receita, e explica por quê: preparar o acarajé envolve **códigos ligados ao candomblé** (roupas, panos, adereços conforme o santo e a hierarquia religiosa). O que se destaca é a **relação com o sagrado** no ato de preparar o alimento, com o **uso de símbolos e insígnias** pelas baianas. Resposta **B**.",
+        {"A": "A mistura de tradições pode existir, mas o texto destaca os códigos religiosos do candomblé, não a mistura de origens.",
+         "C": "O texto não fala de ingredientes raros; diz justamente que o registro não é da receita.",
+         "D": "Os locais de preparo e as transformações urbanas não são mencionados.",
+         "E": "O texto não fala em treinar cozinheiras nem em resgatar um modo de preparo."},
+        "Por que o autor insiste: \"o ofício das baianas, não a receita do acarajé\"? O que a roupa e os adereços mudam de acordo com?",
+        recs("10"),
+        [cl(HIS, DIV, "Cultura Material e imaterial", "Ofício das baianas de acarajé como patrimônio imaterial"),
+         cl(SOC, CSOC, "Relações étnico-raciais", "Candomblé e herança afro-brasileira")],
+        prof("10",
+             "identificar o que o registro do ofício das baianas protege: os saberes e símbolos ligados ao sagrado.",
+             "o texto descreve os códigos religiosos com detalhes.",
+             "A atrai por soar como resposta \"cultural\" genérica; o aluno precisa ficar com o que o texto destaca."),
+        "Peça que a turma pesquise outros bens imateriais registrados pelo Iphan na sua região e identifique o que cada registro protege.",
+        "O ofício das baianas de acarajé passou por revalidação do registro no Iphan, e as baianas seguem como símbolo de Salvador.",
+        recsp("10"),
+        fontes("10")),
+}
+
+salvar(PROVA, F)
