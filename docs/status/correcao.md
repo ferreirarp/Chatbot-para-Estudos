@@ -254,3 +254,10 @@ tela de redação avisar que o tema de 2008 é resumo nosso.
 - 20/12/2026: **correção de 2009 PARADA** (nenhuma edição). Comparação texto × PDF e 7 painéis vistos: D1 pág. 16 (Q42-Q45) e 25 (Q73-Q75) lidas como 1 coluna (texto misturado; Q42 e Q73 vazias) e faixa "Questão N" salva como figura em 53 questões. Pedido à back em `docs/status/back.md` (20/12). PDFs em `.cache/enem/2009/`; painéis podem ser refeitos com `painel.py`. **Correção sem prova liberada para trabalhar agora**; pedidos de redação: nenhum aberto.
 - 20/12/2026: dúvida da 2011 2ª aplicação D2 Q163 decidida pela Roberta: **gabarito D** (era B, oficial). Aplicado em `edicoes.json`, `duvidas.json` marcada "aplicada", banco regerado (só essa questão mudou). Pedido de explicação no comentário anotado em `docs/status/fichas.md`.
 - 20/12/2026: **as 11 dúvidas de correção decididas pela Roberta (aceitou as recomendações).** Fonte na figura (2015 reg D2 Q096 Q110; 2015 rea D1 Q028 Q040): figuras recortadas sem o crédito, crédito passado para texto. Fórmula como figura (2012, 5): mantidas. Índice com "_" (2015 reg D1 Q070, rea D1 Q067): fica para o front mostrar como subscrito (pedido em `docs/status/front.md`; em `duvidas.json` como "aguardando_front"). Banco regerado. Nenhuma dúvida aberta.
+- 20/12/2026 · pedido da back: **provas de 1998 a 2008 extraídas e prontas para correção** (decisão da Roberta: área vazia, nome
+  `data/enem/<ano>/regular_D1_CD1.json`, 63 questões por ano, gabarito da prova amarela, habilidade da matriz de 1998-2008 em
+  `data/enem/oficial/<ano>_regular_D1_CD1.json`). Ainda **fora** de `provas_liberadas.txt`: acrescente `<ano>/regular_D1_CD1` ao
+  liberar cada ano. Pontos de atenção (alertas no JSON e no `checar.py`): questões com menos de 5 alternativas no texto (algumas
+  têm alternativas em figura); 7 "alternativa E longa" (1999 Q25, Q38; 2000 Q47; 2001 Q29; 2007 Q34, Q40; 2008 Q47); textos
+  compartilhados ("Texto para as questões ...", 2005-2008) só ligados por id, sem o texto montado (falta passo da back);
+  habilidades marcadas `habilidade_conferir` (inferidas ou duvidosas no relatório do Inep). Extrator: `scripts/extrair_prova_antiga.py`.

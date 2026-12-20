@@ -13,10 +13,12 @@ Uso:
 
 Lê:   .cache/enem/<ano>/<ano>_amarela.pdf (baixar com scripts/comum.py, endereço em docs/status/download.md)
       docs/status/listas/gabaritos_1998_2008.json (gabarito da prova amarela)
-Gera: <saida>/<ano>/amarela.json e <saida>/<ano>/img/amarela_Q<nn>.png (só quando há figura)
+Gera: <saida>/<ano>/regular_D1_CD1.json e <saida>/<ano>/img/regular_D1_CD1_Q<nnn>.png (só com figura)
+      <saida>/oficial/<ano>_regular_D1_CD1.json (habilidade da matriz de 1998-2008 por questão)
 
-O nome "amarela.json" é provisório: não casa com o padrão do gerar_banco.py, então estas provas não
-entram no banco até a decisão sobre prova sem área nem dia (docs/status/back.md).
+Decisão da Roberta (20/12/2026): a prova amarela é a "Prova 1" de um dia só, então fica com o nome
+padrão regular_D1_CD1 (entra no gerar_banco.py sem mudança) e `area: null` (a prova não tinha área).
+Só entra no banco quando a correção a liberar em data/enem/provas_liberadas.txt.
 Medições de cada ano: docs/status/listas/leiaute_1998_2008.md.
 """
 
@@ -37,6 +39,8 @@ from comum import CACHE, RAIZ  # noqa: E402
 
 URL_PROVA = "https://download.inep.gov.br/educacao_basica/enem/provas/{ano}/{ano}_amarela.pdf"
 GABARITOS = RAIZ / "docs" / "status" / "listas" / "gabaritos_1998_2008.json"
+HABILIDADES = RAIZ / "docs" / "status" / "listas" / "habilidades_1998_2008.json"
+CHAVE = "regular_D1_CD1"
 
 # Geometria (pontos PDF, página A4 595 x 842) e marca do número de cada ano.
 # marca: (fonte, corpos aceitos, regex do texto). "Questão" = palavra "Questão" seguida do número.
@@ -321,7 +325,7 @@ def processar(ano: int, saida_raiz: Path) -> Path:
         visuais = E.elementos_visuais(pdf, q)
         imagem = None
         if visuais:
-            arq = pasta / "img" / f"amarela_Q{n:03d}.png"
+            arq = pasta / "img" / f"{CHAVE}_Q{n:03d}.png"
             E.salvar_imagem(pdf, q, arq)
             imagem = arq.relative_to(pasta).as_posix()
         resposta = gab.get(str(n))
@@ -340,9 +344,9 @@ def processar(ano: int, saida_raiz: Path) -> Path:
             alertas.append("caractere sem mapa (cid) no texto")
         alertas_gerais += [f"Q{n}: {a}" for a in alertas]
         saida.append({
-            "id": f"{ano}-amarela-Q{n:03d}",  # provisório (ver docstring)
+            "id": f"{ano}-regular-D1-CD1-Q{n:03d}",
             "prova": {"ano": ano, "aplicacao": "regular", "reaplicacao": False,
-                      "rotulo_aplicacao": "Aplicação regular", "descricao": f"ENEM {ano} · Prova amarela"},
+                      "rotulo_aplicacao": "Aplicação regular", "descricao": f"ENEM {ano} · Aplicação regular"},
             "area": None,  # 1998-2008: prova sem área
             "numero": n,
             "lingua_estrangeira": None,
@@ -351,7 +355,7 @@ def processar(ano: int, saida_raiz: Path) -> Path:
             "gabarito": resposta,
             "anulada": False,
             # "Texto para as questões 12 e 13": o texto em si é montado depois (estruturar), como em 2009+
-            "texto_base": next((f"{ano}-amarela-T{t['texto_base'][0]:02d}" for t in E.TEXTOS_BASE
+            "texto_base": next((E.id_texto_base(ano, "regular", 1, 1, t) for t in E.TEXTOS_BASE
                                 if t["texto_base"][0] <= n <= t["texto_base"][1]), None),
             "elementos_visuais": visuais,
             "imagem": imagem,
@@ -361,8 +365,9 @@ def processar(ano: int, saida_raiz: Path) -> Path:
         })
     alertas_gerais += E.verificar_cobertura(pdf, questoes + E.TEXTOS_BASE)
     pasta.mkdir(parents=True, exist_ok=True)
-    destino = pasta / "amarela.json"
+    destino = pasta / f"{CHAVE}.json"
     destino.write_text(json.dumps(saida, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    gravar_habilidades(ano, saida_raiz)
     numeros = [q["numero"] for q in saida]
     faltando = sorted(set(range(1, 64)) - set(numeros))
     cinco = sum(1 for q in saida if len(q["alternativas"]) == 5)
@@ -376,6 +381,25 @@ def processar(ano: int, saida_raiz: Path) -> Path:
     for a in alertas_gerais:
         print("   -", a)
     return destino
+
+
+def gravar_habilidades(ano: int, saida_raiz: Path) -> None:
+    """Habilidade (matriz enem1998, "H1"-"H21") de cada questão, tirada pela download dos relatórios
+    pedagógicos, no lugar onde o gerar_banco.py procura (oficial/<ano>_regular_D1_CD1.json).
+    Questões inferidas ou duvidosas no relatório levam "habilidade_conferir"."""
+    d = json.loads(HABILIDADES.read_text(encoding="utf-8"))
+    por_questao = d["habilidade_por_questao"].get(str(ano)) or {}
+    conferir = {str(n) for n in (d.get("duvidosos") or {}).get(str(ano), [])}
+    conferir |= set((d.get("inferidos") or {}).get(str(ano), {}))
+    if not por_questao:
+        return  # ano ainda sem habilidade por questão
+    questoes = {n: {"habilidade": f"H{h}", **({"habilidade_conferir": True} if n in conferir else {})}
+                for n, h in por_questao.items() if h}
+    arq = saida_raiz / "oficial" / f"{ano}_{CHAVE}.json"
+    arq.parent.mkdir(parents=True, exist_ok=True)
+    arq.write_text(json.dumps({"prova": f"{ano} {CHAVE}", "matriz": "enem1998",
+                               "fonte": "docs/status/listas/habilidades_1998_2008.json (relatórios pedagógicos do Inep)",
+                               "questoes": questoes}, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
 
 
 def main() -> None:

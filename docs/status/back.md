@@ -50,7 +50,13 @@ Em todas: comparação antes/depois com `scripts/ferramentas/comparar_extracao`,
   alternativas por ano. (3) Textos compartilhados ("Texto para as questões 12 e 13", 2005-2008): só ligados
   por id; montar o texto (passo do `estruturar_questoes.py`, ainda sem suporte aos anos antigos).
   (4) Decisão da Roberta: nome de arquivo e campos do banco para prova sem área nem dia.
-- **PERGUNTA PARA A ROBERTA (parado aqui nesse ponto):** como o banco guarda e mostra a prova de 1998-2008,
+- 20/12: **Roberta escolheu a recomendada.** Extração gravada: `data/enem/<ano>/regular_D1_CD1.json` (1998-2008, 63 cada,
+  `area: null`, id `<ano>-regular-D1-CD1-Q<nnn>`), imagens em `img/`, habilidade em `data/enem/oficial/<ano>_regular_D1_CD1.json`
+  (matriz enem1998; inferidas/duvidosas com `habilidade_conferir`). Fora de `provas_liberadas.txt` (pedido à correção). Teste com
+  lista temporária: banco com 693 questões a mais, habilidade enem1998, sem erro (banco e lista desfeitos). Verificador: 823
+  pendências (733 antes; as novas são dos anos antigos). Pedido à front em `problemas-front-back.md`.
+  Ainda falta (back): montar os textos compartilhados (estruturar) e olhar as questões sem 5 alternativas.
+- Pergunta respondida (20/12, ficou registrada): como o banco guarda e mostra a prova de 1998-2008,
   que não tem área nem dia?
   **Recomendação da back:** arquivo `data/enem/<ano>/regular_D1_CD1.json` (a prova amarela é a "Prova 1" de
   um dia só; encaixa no padrão do `gerar_banco.py` sem mudar nada) e id `<ano>-regular-D1-CD1-Q<nnn>`;
