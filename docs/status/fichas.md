@@ -110,5 +110,10 @@
   - Links: Descomplica nas 10; Assaad só em Q22, 25, 27, 29 (neste bloco os `?p=` não seguem sequência; só entrou endereço com o
     número da questão ou com o resumo da Assaad na busca); Agatha em Q23, 24, 28. Nenhuma divergência de gabarito.
   - Figuras conferidas: Q25 (afresco de Rafael), Q26 (mapa de deslocamento pendular da RMBH).
-  - **Retomar aqui:** lote 4 (Q31-40) com `python3 scripts/fichas_enem/ver.py 2014-regular-D1-CD1 31 40`; buscar início do enunciado
-    + "ENEM 2014". Assaad: preferir endereços `questao-NN-caderno-azul-do-enem-2014/`; `?p=` só com o resumo da Assaad confirmando.
+- 20/12/2026: **2014 regular D1: fichas Q31-40 escritas** (`r2014reg_D1_lote04_Q031_040.py`). `comentarios.py`: 0 erro.
+  - Links: Descomplica nas 10; Assaad em Q32-40 (`?p=27627`...`27619`, em sequência; Q31 fora da sequência, não usado); Agatha em
+    Q31, 39, 40. Nenhuma divergência de gabarito. Figuras conferidas: Q34, 36, 37, 38.
+  - Q34: os três pontos (PA, RO, litoral sul do RJ) foram lidos como usinas (Belo Monte, rio Madeira, Angra); o Descomplica
+    confirma "RJ, RO e PA, áreas produtoras de energia", mas não nomeia as usinas. Conferir na revisão.
+  - **Retomar aqui:** lote 5 (Q41-45, fim de Ciências Humanas, e Q46-50, começo de Ciências da Natureza) com
+    `python3 scripts/fichas_enem/ver.py 2014-regular-D1-CD1 41 50`. Em CN, refazer as contas em Python (regras 6 e 7).
