@@ -1,0 +1,49 @@
+{
+  "descricao": "Textos de apoio compartilhados de 1998-2008 que a prova não anuncia com um título reconhecido. Lida por scripts/extrair_prova_antiga.py. Conferida pela back em 20/12/2026 (enunciado da questão × texto do PDF). Os anunciados por título ('Texto/Diagrama/Gráfico/Figura para as questões X e Y', 'As questões (de números) X e Y referem-se', 'Para responder às questões X e Y') não entram aqui: o script os acha sozinho (2003 Q10-11; 2004 Q20-21 Q26-27; 2005 Q01-02; 2006 Q09-10; 2008 Q22-23 Q35-36 Q48-49).",
+  "tipos": {
+    "acima": "o apoio fica acima do número da 1ª questão (do começo dela até o número); vira texto compartilhado das questões listadas",
+    "dentro": "o apoio fica dentro da 1ª questão, do número dela até a linha que começa com 'ate'; vira texto compartilhado das questões listadas",
+    "pe": "o apoio da questão está no pé da anterior, depois da alternativa E; a questão passa a começar na linha que começa com 'comeca_em'"
+  },
+  "textos": {
+    "1998": [
+      {"tipo": "acima", "questoes": [1, 2], "obs": "Observe nas questões 1 e 2 (bolinhas de gude)"},
+      {"tipo": "acima", "questoes": [11, 12], "obs": "Q12: 'figura da questão anterior' (usina)"},
+      {"tipo": "acima", "questoes": [20, 21], "obs": "concurso das fichas T, V, E"},
+      {"tipo": "acima", "questoes": [22, 23], "obs": "contas de luz e água"},
+      {"tipo": "acima", "questoes": [25, 26, 27], "obs": "árvore filogenética"},
+      {"tipo": "acima", "questoes": [31, 32], "obs": "quadro do DNA"},
+      {"tipo": "acima", "questoes": [33, 34], "obs": "poema 'Amor é fogo que arde sem se ver'"},
+      {"tipo": "acima", "questoes": [37, 38], "obs": "Lagoa Azul (Ascaridíase)"},
+      {"tipo": "acima", "questoes": [41, 42], "obs": "Q42: 'O texto anterior' (Jurubatiba)"},
+      {"tipo": "acima", "questoes": [47, 48, 49], "obs": "trechos I e II da Superinteressante"},
+      {"tipo": "acima", "questoes": [50, 51], "obs": "gráfico de audiência"},
+      {"tipo": "acima", "questoes": [52, 53], "obs": "chuva ácida"},
+      {"tipo": "acima", "questoes": [55, 56], "obs": "depoimentos 1 e 2 (terra em MS)"}
+    ],
+    "1999": [
+      {"tipo": "acima", "questoes": [3, 4, 5], "obs": "idade da Terra × pessoa de 45 anos"},
+      {"tipo": "acima", "questoes": [24, 25], "obs": "gráfico de José e Antônio (apoio no pé da p. 7)"},
+      {"tipo": "acima", "questoes": [35, 36], "obs": "diagrama da energia solar"},
+      {"tipo": "pe", "questao": 39, "comeca_em": "Diante da visão", "obs": "SAPATARIA PAPALIA, no pé da Q38"}
+    ],
+    "2000": [
+      {"tipo": "acima", "questoes": [41, 42], "obs": "modelo do boato"},
+      {"tipo": "acima", "questoes": [52, 53], "obs": "texto de John Locke"}
+    ],
+    "2001": [
+      {"tipo": "pe", "questao": 30, "comeca_em": "I - Para o filósofo", "obs": "textos I (Hobbes) e II (Bobbio), no pé da Q29"}
+    ],
+    "2003": [
+      {"tipo": "dentro", "questoes": [4, 5], "ate": "De acordo com as informações do gráfico", "obs": "Q05: 'linha mencionada na questão anterior'"},
+      {"tipo": "dentro", "questoes": [24, 25], "ate": "O trecho sublinhado", "obs": "Q25: 'na situação discutida na questão anterior'"},
+      {"tipo": "dentro", "questoes": [57, 58], "ate": "Analisando os dados", "obs": "Q58: 'tabela da questão anterior'"}
+    ],
+    "2004": [
+      {"tipo": "pe", "questao": 25, "comeca_em": "FRANK & ERNEST", "obs": "título da tirinha no pé da Q24"}
+    ],
+    "2005": [
+      {"tipo": "acima", "questoes": [58, 59], "obs": "Leia estes poemas (textos 1 e 2)"}
+    ]
+  }
+}

@@ -29,8 +29,16 @@ Ao terminar cada um: marcar "pronto para correção" em `docs/status/correcao.md
 extrator à parte para 1998-2008; prova de 1998-2008 como `regular_D1_CD1` com `area: null`; ordem de 20/12 (segunda →
 2010 → textos de 1998-2008) cumprida; back parada no fim de 20/12.
 
-**Próximo passo exato:** 2010 e as partes 1 e 2 de 1998-2008 feitas em 20/12. Com o sim da Roberta: 1998-2008, texto de
-apoio compartilhado (itens 3 e 4 do pedido: o da questão seguinte no pé da anterior; o compartilhado não ligado).
+**Próximo passo exato:** 1998-2008, 3ª parte (texto de apoio). **Passo 1 de 3 PRONTO (20/12):** lista conferida em
+`docs/status/listas/textos_compartilhados_1998_2008.json` (25 entradas: tipos "acima", "dentro", "pe"; ver "tipos" no
+arquivo). **Passo 2 (falta, com o sim da Roberta):** em `extrair_prova_antiga.py` — (a) reconhecer como título de texto
+compartilhado também "Diagrama/Gráfico/Figura/Quadro para as questões X e Y", "As questões (de números) X e Y referem-se",
+"Para responder às questões X e Y" (só no extrator antigo, embrulhando `E.titulos_de_secao`; cobre 2003 Q10-11, 2004
+Q20-21 Q26-27, 2005 Q01-02 — poema hoje fora de qualquer questão —, 2006 Q09-10, 2008 Q22-23 Q35-36 Q48-49); (b) ler a
+lista depois do `mover_inicios`: "acima" = título invisível no começo da 1ª questão e a marca dela desce para o número;
+"dentro" = título no número e a questão recomeça na linha "ate"; "pe" = a marca da questão sobe para a linha
+"comeca_em"; segmentar de novo. **Passo 3:** antigo × novo, folha visual dos textos novos, commit, "pronto para correção".
+Mecanismo: o mesmo título com `texto_base` do `segmentar()` (tudo até o próximo número vira texto compartilhado).
 Depois (a Roberta decide): as 5 questões de 2010 inteiras numa imagem só.
 
 **Outras pendências da back (grandes, em anos já corrigidos à mão; a Roberta decide):** divisória recusada (2011 D2
