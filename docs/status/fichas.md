@@ -170,4 +170,13 @@
   - Lote 9 (Q166-175): `r2014reg_D2_lote09_Q166_175.py`. Descomplica nas 10 (Q173 sem a letra visível: `sem_letra`) e
     Assaad em 9 (sem Q173). Contas refeitas em Python; nenhuma divergência de gabarito. Distratores sem origem identificada:
     Q167 A, B, C, D (nenhuma conta encontrada); Q169 A, B; Q170 B, C; Q175 B.
-  - **Retomar aqui:** último lote do D2, lote 10 (Q176-180) com `python3 scripts/fichas_enem/ver.py 2014-regular-D2-CD7 176 180`.
+  - Lote 10 (Q176-180): `r2014reg_D2_lote10_Q176_180.py`. Descomplica e Assaad nas 5; contas refeitas; nenhuma divergência.
+    Distratores sem origem identificada: Q179 A, C, D.
+  - **Prova inteira (D2): 95 chaves = 100 fichas** (Q91-95 em inglês e espanhol). Nenhuma divergência de gabarito; varredura
+    sem recados internos no texto do aluno. Q126 e Q159 descartadas da nota pelo INEP (nota ao professor nas fichas).
+  - **Para a revisão olhar primeiro:** Q110 (resolução do Agatha diz "fática"; fora dos recursos), Q116 e Q173 (`sem_letra`),
+    Q159 (gabarito 9 só com covas intercaladas), Q157 (resolução do Descomplica diz "mais pretos", contra a conta),
+    distratores sem origem listados por lote acima; atualidades escritas de memória a conferir: Q123 (choro no Iphan),
+    Q117 (cordel patrimônio em 2018), Q129 (forró no Iphan), Q152 (meta do Marco do Saneamento).
+  - **Retomar aqui:** próxima prova sem fichas, 2014 reaplicação (2ª aplicação), D1. Conferir antes em `docs/plano.md`
+    a ordem e se outra sessão de fichas já a pegou.

@@ -5427,5 +5427,295 @@
    "https://plataformaassaad.com.br/?p=31838",
    "https://descomplica.com.br/gabarito-enem/questoes/2014/segundo-dia"
   ]
+ },
+ "176": {
+  "enunciado": "Um gráfico de linhas mostra, de segunda a domingo, a quantidade de bactérias de duas espécies:\n- Espécie I: 350 (seg), 800 (ter), 1 450 (qua), 650 (qui), 300 (sex), 290 (sáb), 0 (dom).\n- Espécie II: 1 250 (seg), 1 100 (ter), 300 (qua), 850 (qui), 1 400 (sex), 1 000 (sáb), 1 350 (dom).\n\nA pergunta: em que dia a quantidade **total** de bactérias foi máxima?",
+  "correta": "Some as duas espécies em cada dia:\n- seg: 350 + 1 250 = 1 600\n- **ter: 800 + 1 100 = 1 900**\n- qua: 1 450 + 300 = 1 750\n- qui: 650 + 850 = 1 500\n- sex: 300 + 1 400 = 1 700\n- sáb: 290 + 1 000 = 1 290\n- dom: 0 + 1 350 = 1 350\n\nO maior total é na **terça-feira**. Resposta **A**.",
+  "distratores": {
+   "B": "Quarta-feira é o pico da espécie I (1 450), mas a espécie II cai para 300: total 1 750.",
+   "C": "Quinta-feira é quando as linhas se cruzam; o total (1 500) não é o maior.",
+   "D": "Sexta-feira é o pico da espécie II (1 400), mas a espécie I está em 300: total 1 700.",
+   "E": "Domingo tem só a espécie II (1 350); a espécie I chega a zero."
+  },
+  "dica": "Não procure o ponto mais alto de uma linha só: some os dois valores de cada dia.\n\nO máximo de uma soma não precisa coincidir com o máximo de cada parcela.",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 176 da prova azul do 2º dia do ENEM 2014 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2014/segundo-dia/um-cientista-trabalha-com-as-especies-i-e-ii-de-bacterias-em-um-ambiente-de-cultura/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos de estatística e probabilidade",
+    "topico": "representação e análise de dados",
+    "subtopico": "Leitura de gráfico de linhas com duas séries"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos algébricos",
+    "topico": "gráficos e funções",
+    "subtopico": "Soma de duas funções lidas no gráfico"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** somar duas séries de um gráfico de linhas e achar o maior total.\n\n**O que facilita:** os valores estão escritos no gráfico.\n\n**O que dificulta:** não confundir o pico de uma espécie (B ou D) com o maior total.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H20 de Matemática e suas Tecnologias (interpretar gráfico cartesiano que represente relações entre grandezas).\n\n**Habilidade na questão:** A H20 pede interpretar gráfico cartesiano que represente relações entre grandezas; aqui o passo decisivo é interpretar o gráfico somando as duas séries dia a dia, em vez de olhar o pico de cada linha.",
+   "em_sala": "Peça que a turma desenhe a linha do total no mesmo gráfico e observe onde ela atinge o máximo.",
+   "atualidades": "Laboratórios e vigilâncias sanitárias acompanham populações de microrganismos com gráficos como esse, por exemplo no controle de qualidade da água.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 176 da prova azul do 2º dia do ENEM 2014 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2014/segundo-dia/um-cientista-trabalha-com-as-especies-i-e-ii-de-bacterias-em-um-ambiente-de-cultura/",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Resolução comentada da questão 176, caderno azul do ENEM 2014 (Plataforma Assaad)",
+     "url": "https://plataformaassaad.com.br/questao-176-caderno-azul-do-enem-2014/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2014/segundo-dia/um-cientista-trabalha-com-as-especies-i-e-ii-de-bacterias-em-um-ambiente-de-cultura/",
+   "https://plataformaassaad.com.br/questao-176-caderno-azul-do-enem-2014/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2014/segundo-dia"
+  ]
+ },
+ "177": {
+  "enunciado": "Um depósito de leite é formado por **dois cubos** que se comunicam: a aresta do cubo de baixo é o **dobro** da aresta do cubo de cima. Uma torneira de vazão constante levou **8 minutos** para encher **metade** do cubo de baixo.\n\nA pergunta: quantos minutos a torneira levará para encher o **restante** do depósito?",
+  "correta": "Chame de **a** a aresta do cubo de cima; a de baixo é **2a**.\n1. Volumes: cubo de cima = **a³**; cubo de baixo = (2a)³ = **8a³**.\n2. Metade do cubo de baixo = **4a³**, em 8 min → a torneira enche **a³ a cada 2 min**.\n3. Falta encher: a outra metade de baixo (4a³) + o cubo de cima (a³) = **5a³**.\n4. Tempo: 5 × 2 = **10 min**.\n\nResposta **B**.",
+  "distratores": {
+   "A": "8 minutos encheria só a outra metade do cubo de baixo; falta também o cubo de cima.",
+   "C": "16 aparece se o cubo de cima tiver metade do volume do de baixo (como se dobrar a aresta dobrasse o volume); na verdade, ele tem 1/8.",
+   "D": "18 = 8 + 10 é o tempo **total** para encher o depósito; a pergunta pede só o restante.",
+   "E": "24 aparece se o cubo de cima tiver o mesmo volume do de baixo; como a aresta é a metade, o volume é 1/8."
+  },
+  "dica": "Se a aresta dobra, o volume do cubo é multiplicado por quanto? Compare o volume que falta com o que já foi enchido em 8 minutos.\n\nVolume do cubo = aresta³: dobrar a aresta multiplica o volume por 8.",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 177 da prova azul do 2º dia do ENEM 2014 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2014/segundo-dia/um-fazendeiro-tem-um-deposito-para-armazenar-leite-formado-por-duas-partes-cubicas-que-se-comunicam/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos geométricos",
+    "topico": "comprimentos, áreas e volumes",
+    "subtopico": "Volume do cubo e razão entre volumes"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "razões e proporções",
+    "subtopico": "Vazão constante: tempo proporcional ao volume"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** comparar volumes de cubos semelhantes e usar a proporção entre volume e tempo.\n\n**O que facilita:** o enunciado dá a relação entre as arestas.\n\n**O que dificulta:** lembrar que o volume vai ao cubo (8 vezes) e responder só o tempo restante; D atrai quem calcula o tempo total.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H16 de Matemática e suas Tecnologias (resolver situação-problema envolvendo a variação de grandezas, direta ou inversamente proporcionais).\n\n**Habilidade na questão:** A H16 pede resolver situação-problema envolvendo a variação de grandezas, direta ou inversamente proporcionais; aqui o passo decisivo é usar a proporção direta entre volume e tempo (4a³ em 8 min, logo 5a³ em 10 min).",
+   "em_sala": "Use cubinhos de montar para construir um cubo de aresta 1 e outro de aresta 2 e conte quantos cubinhos cada um tem.",
+   "atualidades": "Reservatórios de água e silos são dimensionados assim: dobrar as medidas aumenta muito a capacidade, o que é levado em conta no projeto.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 177 da prova azul do 2º dia do ENEM 2014 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2014/segundo-dia/um-fazendeiro-tem-um-deposito-para-armazenar-leite-formado-por-duas-partes-cubicas-que-se-comunicam/",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Resolução comentada da questão 177, caderno azul do ENEM 2014 (Plataforma Assaad)",
+     "url": "https://plataformaassaad.com.br/?p=31844",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2014/segundo-dia/um-fazendeiro-tem-um-deposito-para-armazenar-leite-formado-por-duas-partes-cubicas-que-se-comunicam/",
+   "https://plataformaassaad.com.br/?p=31844",
+   "https://descomplica.com.br/gabarito-enem/questoes/2014/segundo-dia"
+  ]
+ },
+ "178": {
+  "enunciado": "Uma casa consome **20 160 Wh** por dia. Ela tem **100 células solares** retangulares de **6 cm × 8 cm**, e cada célula produz **24 Wh por centímetro de diagonal** por dia. O dono quer produzir **exatamente** o que consome.\n\nA pergunta: o que ele deve fazer?",
+  "correta": "1. Diagonal de cada célula: √(6² + 8²) = √100 = **10 cm**.\n2. Produção de cada célula: 10 × 24 = **240 Wh** por dia.\n3. Células necessárias: 20 160 ÷ 240 = **84**.\n4. Ele tem 100, então deve **retirar 16** células.\n\nConferindo: 84 × 240 = 20 160 ✔. Resposta **A**.",
+  "distratores": {
+   "B": "Retirar 40 corresponde a usar a soma dos lados (6 + 8 = 14 cm) como diagonal: 14 × 24 = 336 Wh e 20 160 ÷ 336 = 60 células.",
+   "C": "Acrescentar 5 corresponde a usar o lado de 8 cm como diagonal: 8 × 24 = 192 Wh e 20 160 ÷ 192 = 105 células.",
+   "D": "Acrescentar 20 corresponde a usar 7 cm (média dos lados) como diagonal: 7 × 24 = 168 Wh e 20 160 ÷ 168 = 120 células.",
+   "E": "Acrescentar 40 corresponde a usar o lado de 6 cm como diagonal: 6 × 24 = 144 Wh e 20 160 ÷ 144 = 140 células."
+  },
+  "dica": "A diagonal de um retângulo 6 × 8 forma um triângulo retângulo com os lados. Use o teorema de Pitágoras. Depois calcule quantas células bastam.\n\n6, 8 e 10 é um trio pitagórico (como 3, 4 e 5).",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 178 da prova azul do 2º dia do ENEM 2014 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2014/segundo-dia/diariamente-uma-residencia-consome-20-160-wh-essa-residencia-possui-100-celulas-solares-retangular/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos geométricos",
+    "topico": "relações métricas nos triângulos",
+    "subtopico": "Teorema de Pitágoras: diagonal do retângulo"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "razões e proporções",
+    "subtopico": "Produção de energia proporcional à diagonal"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** calcular a diagonal do retângulo e o número de células que produz exatamente o consumo.\n\n**O que facilita:** 6-8-10 é um trio pitagórico conhecido.\n\n**O que dificulta:** calcular a diagonal (e não usar um lado ou a soma dos lados); cada erro leva a uma das alternativas erradas.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H14 de Matemática e suas Tecnologias (avaliar proposta de intervenção na realidade utilizando conhecimentos geométricos relacionados a grandezas e medidas).\n\n**Habilidade na questão:** A H14 pede avaliar proposta de intervenção na realidade utilizando conhecimentos geométricos relacionados a grandezas e medidas; aqui o passo decisivo é avaliar a quantidade de células a partir da diagonal (10 cm) e concluir que 84 bastam.",
+   "em_sala": "Peça que os alunos meçam a diagonal de cadernos e telas e confiram com o teorema de Pitágoras.",
+   "atualidades": "A energia solar em residências cresceu muito no Brasil, e o dimensionamento dos painéis parte do consumo mensal informado na conta de luz.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 178 da prova azul do 2º dia do ENEM 2014 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2014/segundo-dia/diariamente-uma-residencia-consome-20-160-wh-essa-residencia-possui-100-celulas-solares-retangular/",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Resolução comentada da questão 178, caderno azul do ENEM 2014 (Plataforma Assaad)",
+     "url": "https://plataformaassaad.com.br/?p=31843",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2014/segundo-dia/diariamente-uma-residencia-consome-20-160-wh-essa-residencia-possui-100-celulas-solares-retangular/",
+   "https://plataformaassaad.com.br/?p=31843",
+   "https://descomplica.com.br/gabarito-enem/questoes/2014/segundo-dia"
+  ]
+ },
+ "179": {
+  "enunciado": "Uma pessoa compra toda semana a mesma quantidade de um produto que custa **R$ 10,00** e leva sempre **R$ 6,00 a mais** do que precisa. Um dia, o preço subiu **20%**, e o dinheiro levado deu exatamente para comprar **duas unidades a menos** do que o habitual.\n\nA pergunta: quanto ela levava por semana?",
+  "correta": "Seja **n** a quantidade habitual.\n1. Dinheiro levado: **10n + 6**.\n2. Novo preço: 10 + 20% de 10 = **R$ 12,00**.\n3. O dinheiro dá exatamente para n − 2 unidades: 12(n − 2) = 10n + 6 → 12n − 24 = 10n + 6 → 2n = 30 → **n = 15**.\n4. Dinheiro levado: 10 × 15 + 6 = **R$ 156,00**.\n\nConferindo: 12 × 13 = 156 ✔. Resposta **B**.",
+  "distratores": {
+   "A": "Não identificamos a conta que leva a esse valor com os dados do enunciado.",
+   "C": "Não identificamos a conta que leva a esse valor com os dados do enunciado.",
+   "D": "Não identificamos a conta que leva a esse valor com os dados do enunciado.",
+   "E": "R$ 24,00 é o valor das duas unidades a menos ao novo preço (2 × 12), uma parte da equação, não a quantia levada."
+  },
+  "dica": "Chame de n a quantidade habitual. Escreva quanto ela leva (10n + 6) e quanto custam n − 2 unidades com o novo preço. Iguale.\n\nConfira a resposta voltando ao enunciado.",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 179 da prova azul do 2º dia do ENEM 2014 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2014/segundo-dia/uma-pessoa-compra-semanalmente-numa-mesma-loja-sempre-a-mesma-quantidade-de-um-produto-que-custa/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos algébricos",
+    "topico": "equações e inequações",
+    "subtopico": "Equação do 1.º grau a partir de um problema"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "porcentagem e juros",
+    "subtopico": "Aumento de 20% no preço"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** modelar o problema com uma equação do 1.º grau.\n\n**O que facilita:** o aumento de 20% sobre R$ 10 dá um valor inteiro (R$ 12).\n\n**O que dificulta:** montar a equação certa (12(n − 2) = 10n + 6) e responder a quantia, não o número de unidades.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H21 de Matemática e suas Tecnologias (resolver situação-problema cuja modelagem envolva conhecimentos algébricos).\n\n**Habilidade na questão:** A H21 pede resolver situação-problema cuja modelagem envolva conhecimentos algébricos; aqui o passo decisivo é traduzir o enunciado na equação 12(n − 2) = 10n + 6.",
+   "em_sala": "Peça que a turma crie um problema parecido com outros valores e troque com um colega para resolver.",
+   "atualidades": "A inflação de alimentos faz muitas famílias reduzirem a quantidade comprada para manter o mesmo gasto, como na situação do problema.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 179 da prova azul do 2º dia do ENEM 2014 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2014/segundo-dia/uma-pessoa-compra-semanalmente-numa-mesma-loja-sempre-a-mesma-quantidade-de-um-produto-que-custa/",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Resolução comentada da questão 179, caderno azul do ENEM 2014 (Plataforma Assaad)",
+     "url": "https://plataformaassaad.com.br/?p=31842",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2014/segundo-dia/uma-pessoa-compra-semanalmente-numa-mesma-loja-sempre-a-mesma-quantidade-de-um-produto-que-custa/",
+   "https://plataformaassaad.com.br/?p=31842",
+   "https://descomplica.com.br/gabarito-enem/questoes/2014/segundo-dia"
+  ]
+ },
+ "180": {
+  "enunciado": "Um executivo viaja entre as cidades A e B, em fusos diferentes. O voo dura **6 horas**. Ele sempre sai de A às **15h** e chega a B às **18h** (horários locais). Um dia, precisa estar de volta em A até, no máximo, **13h do dia seguinte** (horário de A).\n\nA pergunta: até que horário (local de B) ele deve sair de B?",
+  "correta": "1. **Diferença de fuso:** sai de A às 15h e voa 6 h, ou seja, chega às 21h no horário de A. Em B, são 18h. Então **B está 3 h atrás de A**.\n2. **Chegada em A:** até 13h (horário de A).\n3. **Saída:** 6 h antes, às **7h no horário de A**.\n4. **Convertendo para B:** 7h − 3h = **4h**, horário de B.\n\nResposta **D**.",
+  "distratores": {
+   "A": "16h = 13h + 3h: soma a diferença de fuso no sentido errado e não desconta as 6 h de voo.",
+   "B": "10h é o horário de B no momento da chegada a A (13h em A = 10h em B), não o da partida.",
+   "C": "7h é o horário de partida no fuso de **A**; a pergunta pede o horário local de B.",
+   "E": "1h aplica a diferença de fuso no sentido errado ou duas vezes (4h − 3h)."
+  },
+  "dica": "Primeiro descubra a diferença de fuso usando o voo de ida (15h + 6 h de voo = 21h em A, mas são 18h em B). Depois calcule a volta.\n\nTrabalhe sempre num fuso só e converta no final.",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 180 da prova azul do 2º dia do ENEM 2014 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2014/segundo-dia/um-executivo-sempre-viaja-entre-as-cidades-a-e-b-que-estao-localizadas-em-fusos-horarios-distintos/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos geométricos",
+    "topico": "grandezas, unidades de medida e escalas",
+    "subtopico": "Operações com horas e fusos horários"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "operações em conjuntos numéricos (naturais, inteiros, racionais e reais)",
+    "subtopico": "Adição e subtração de horas"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** calcular a diferença de fuso e o horário de partida, convertendo entre os dois fusos.\n\n**O que facilita:** os números são pequenos e inteiros.\n\n**O que dificulta:** não misturar os fusos; B e C atraem quem para no horário de A ou no de chegada.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H23 de Matemática e suas Tecnologias (avaliar propostas de intervenção na realidade utilizando conhecimentos algébricos).\n\n**Habilidade na questão:** A H23 pede avaliar propostas de intervenção na realidade utilizando conhecimentos algébricos; aqui o passo decisivo é avaliar o horário de partida trabalhando num fuso só (chegada 13h em A, partida 7h em A) e convertendo para B (4h).",
+   "em_sala": "Peça que a turma planeje uma viagem real entre duas cidades de fusos diferentes, calculando horários de saída e chegada em cada fuso.",
+   "atualidades": "O Brasil tem quatro fusos horários; o fim do horário de verão, em 2019, mudou a diferença de horário entre várias capitais durante parte do ano.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 180 da prova azul do 2º dia do ENEM 2014 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2014/segundo-dia/um-executivo-sempre-viaja-entre-as-cidades-a-e-b-que-estao-localizadas-em-fusos-horarios-distintos/",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Resolução comentada da questão 180, caderno azul do ENEM 2014 (Plataforma Assaad)",
+     "url": "https://plataformaassaad.com.br/?p=31841",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2014/segundo-dia/um-executivo-sempre-viaja-entre-as-cidades-a-e-b-que-estao-localizadas-em-fusos-horarios-distintos/",
+   "https://plataformaassaad.com.br/?p=31841",
+   "https://descomplica.com.br/gabarito-enem/questoes/2014/segundo-dia"
+  ]
  }
 }
