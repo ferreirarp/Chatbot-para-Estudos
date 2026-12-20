@@ -3558,5 +3558,579 @@
    "https://plataformaassaad.com.br/?p=27840",
    "https://descomplica.com.br/gabarito-enem/questoes/2014-segunda-aplicacao/segundo-dia"
   ]
+ },
+ "146": {
+  "enunciado": "Um homem caminha todo dia em volta de uma **praça circular de 50 m de raio**, dando exatamente **15 voltas**. Use **π = 3**.\n\nA pergunta: que distância ele percorre por dia?",
+  "correta": "1) Comprimento de uma volta: C = 2πr = 2 × 3 × 50 = **300 m**.\n2) Em 15 voltas: 15 × 300 = **4 500 m = 4,5 km**. Resposta **E**.",
+  "distratores": {
+   "A": "0,30 km é o comprimento de uma volta só (300 m); faltou multiplicar por 15.",
+   "B": "0,75 km sai de 15 × 50 m: usa o raio no lugar do comprimento da circunferência.",
+   "C": "1,50 km sai de 15 × 100 m: usa o diâmetro, sem multiplicar por π.",
+   "D": "2,25 km sai de 15 × 3 × 50: usa πr, esquecendo o 2 da fórmula 2πr."
+  },
+  "dica": "Qual é a fórmula do comprimento da circunferência? Quanto mede uma volta? E quinze?",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 146 do 2º dia do ENEM 2014, 2ª aplicação (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2014-segunda-aplicacao/segundo-dia/um-homem-determinado-melhorar-sua-saude-resolveu-andar-diariamente-numa-praca-circular/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos geométricos",
+    "topico": "comprimentos, áreas e volumes",
+    "subtopico": "Comprimento da circunferência"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos geométricos",
+    "topico": "grandezas, unidades de medida e escalas",
+    "subtopico": "Conversão de metros para quilômetros"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** calcular a distância percorrida em várias voltas de uma circunferência.\n\n**O que facilita:** π = 3 deixa a conta inteira e simples.\n\n**O que dificulta:** cada alternativa errada corresponde a um erro na fórmula 2πr ou a esquecer as 15 voltas.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.",
+   "em_sala": "Peça que a turma meça com barbante o contorno de objetos redondos e divida pelo diâmetro, para encontrar um valor próximo de π.",
+   "atualidades": "Pistas de caminhada em praças costumam ter placas com a distância de uma volta, calculada da mesma forma.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 146 do 2º dia do ENEM 2014, 2ª aplicação (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2014-segunda-aplicacao/segundo-dia/um-homem-determinado-melhorar-sua-saude-resolveu-andar-diariamente-numa-praca-circular/",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Resolução comentada da questão 146, ENEM PPL 2014 (Plataforma Assaad)",
+     "url": "https://plataformaassaad.com.br/?p=27842",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2014-segunda-aplicacao/segundo-dia/um-homem-determinado-melhorar-sua-saude-resolveu-andar-diariamente-numa-praca-circular/",
+   "https://plataformaassaad.com.br/?p=27842",
+   "https://descomplica.com.br/gabarito-enem/questoes/2014-segunda-aplicacao/segundo-dia"
+  ]
+ },
+ "147": {
+  "enunciado": "Lâmpadas comuns duram **8 mil horas**; lâmpadas LED, **50 mil horas**.\n\nA pergunta: desprezando a parte decimal, quantos dias a mais dura a lâmpada LED?",
+  "correta": "1) Diferença em horas: 50 000 − 8 000 = **42 000 horas**.\n2) Em dias: 42 000 ÷ 24 = **1 750 dias**. Resposta **A**.",
+  "distratores": {
+   "B": "Não identificamos a conta que leva a esse valor com os dados do enunciado.",
+   "C": "2 083 dias é a duração total da LED (50 000 ÷ 24), sem descontar a da lâmpada comum.",
+   "D": "42 000 é a diferença em horas, não em dias.",
+   "E": "1 008 000 multiplica as 42 000 horas por 24, quando deveria dividir."
+  },
+  "dica": "Primeiro calcule quantas horas a mais a LED dura. Depois, transforme horas em dias.",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 147 do 2º dia do ENEM 2014, 2ª aplicação (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2014-segunda-aplicacao/segundo-dia/enquanto-lampadas-comuns-tem-8-mil-horas-de-vida-util-lampadas-led-tem-50-mil-horas/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos geométricos",
+    "topico": "grandezas, unidades de medida e escalas",
+    "subtopico": "Conversão de horas em dias"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "operações em conjuntos numéricos (naturais, inteiros, racionais e reais)",
+    "subtopico": "Diferença e divisão"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** calcular a diferença de durabilidade e convertê-la de horas para dias.\n\n**O que facilita:** as contas são diretas.\n\n**O que dificulta:** D e E atraem quem esquece de converter ou converte no sentido errado.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.",
+   "em_sala": "Peça que a turma estime quantos anos dura cada lâmpada se ficar acesa 6 horas por dia.",
+   "atualidades": "A substituição das lâmpadas comuns por LED reduziu o consumo de energia na iluminação de casas e ruas no Brasil.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 147 do 2º dia do ENEM 2014, 2ª aplicação (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2014-segunda-aplicacao/segundo-dia/enquanto-lampadas-comuns-tem-8-mil-horas-de-vida-util-lampadas-led-tem-50-mil-horas/",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Resolução comentada da questão 147, ENEM PPL 2014 (Plataforma Assaad)",
+     "url": "https://plataformaassaad.com.br/?p=27844",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2014-segunda-aplicacao/segundo-dia/enquanto-lampadas-comuns-tem-8-mil-horas-de-vida-util-lampadas-led-tem-50-mil-horas/",
+   "https://plataformaassaad.com.br/?p=27844",
+   "https://descomplica.com.br/gabarito-enem/questoes/2014-segunda-aplicacao/segundo-dia"
+  ]
+ },
+ "148": {
+  "enunciado": "Um terreno está desenhado no plano cartesiano, em escala **1 : 500** (medidas do desenho em cm). Os vértices são (1, 1), (1, 6), (7, 6), (9, 4) e (9, 1). Use **√8 = 2,8**.\n\nA pergunta: qual é o perímetro do terreno, em metros?",
+  "correta": "1) Lados no desenho: esquerdo 6 − 1 = **5**; de cima 7 − 1 = **6**; direito 4 − 1 = **3**; de baixo 9 − 1 = **8**; lado inclinado, de (7, 6) a (9, 4): √(2² + 2²) = √8 = **2,8** cm.\n2) Perímetro no desenho: 5 + 6 + 2,8 + 3 + 8 = **24,8 cm**.\n3) Na realidade: 24,8 × 500 = 12 400 cm = **124 m**. Resposta **C**.",
+  "distratores": {
+   "A": "110 m sai de somar só os lados horizontais e verticais (22 cm), esquecendo o lado inclinado.",
+   "B": "120 m sai de tomar o lado inclinado como 2 cm (24 cm no desenho), em vez de √8.",
+   "D": "130 m sai de somar os dois catetos (2 + 2 = 4 cm) no lugar do lado inclinado (26 cm no desenho).",
+   "E": "Não identificamos a conta que leva a esse valor com os dados do enunciado."
+  },
+  "dica": "Quanto mede no desenho cada lado reto? E o lado inclinado (use Pitágoras)? Depois aplique a escala.",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 148 do 2º dia do ENEM 2014, 2ª aplicação (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2014-segunda-aplicacao/segundo-dia/um-construtor-pretende-murar-um-terreno-e-para-isso-precisa-calcular-o-seu-perimetro/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos algébricos/geométricos",
+    "topico": "plano cartesiano",
+    "subtopico": "Distância entre pontos e perímetro de polígono"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos geométricos",
+    "topico": "grandezas, unidades de medida e escalas",
+    "subtopico": "Escala 1 : 500"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** calcular o perímetro de um polígono no plano cartesiano e convertê-lo pela escala.\n\n**O que facilita:** os lados horizontais e verticais são lidos direto nos eixos.\n\n**O que dificulta:** é preciso usar Pitágoras no lado inclinado e converter cm para m na escala.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.",
+   "em_sala": "Peça que a turma desenhe a planta da sala de aula em escala e calcule o perímetro real a partir do desenho.",
+   "atualidades": "Plantas de terrenos e de imóveis usam escalas como 1 : 100 e 1 : 500, e a medida real se obtém multiplicando pela escala.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 148 do 2º dia do ENEM 2014, 2ª aplicação (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2014-segunda-aplicacao/segundo-dia/um-construtor-pretende-murar-um-terreno-e-para-isso-precisa-calcular-o-seu-perimetro/",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Resolução comentada da questão 148, ENEM PPL 2014 (Plataforma Assaad)",
+     "url": "https://plataformaassaad.com.br/?p=27848",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2014-segunda-aplicacao/segundo-dia/um-construtor-pretende-murar-um-terreno-e-para-isso-precisa-calcular-o-seu-perimetro/",
+   "https://plataformaassaad.com.br/?p=27848",
+   "https://descomplica.com.br/gabarito-enem/questoes/2014-segunda-aplicacao/segundo-dia"
+  ]
+ },
+ "149": {
+  "enunciado": "A probabilidade de um empregado ficar numa empresa por **10 anos ou mais** é **1/6**. Um homem e uma mulher começam a trabalhar no mesmo dia, e seus tempos de permanência são **independentes**.\n\nA pergunta: qual é a probabilidade de **ambos** ficarem **menos de 10 anos**?",
+  "correta": "1) Probabilidade de cada um ficar menos de 10 anos (evento complementar): 1 − 1/6 = **5/6**.\n2) Como os eventos são independentes, multiplica-se: 5/6 × 5/6 = **25/36**. Resposta **B**.",
+  "distratores": {
+   "A": "60/36 soma as probabilidades (5/6 + 5/6), e uma probabilidade nunca passa de 1.",
+   "C": "Não identificamos a conta que leva a esse valor com os dados do enunciado.",
+   "D": "12/36 soma as probabilidades de ficar 10 anos ou mais (1/6 + 1/6).",
+   "E": "1/36 é a probabilidade de os dois ficarem 10 anos ou mais (1/6 × 1/6)."
+  },
+  "dica": "Qual é a chance de uma pessoa ficar menos de 10 anos? Para os dois ao mesmo tempo, soma-se ou multiplica-se?",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 149 do 2º dia do ENEM 2014, 2ª aplicação (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2014-segunda-aplicacao/segundo-dia/probabilidade-de-um-empregado-permanecer-em-uma-dada-empresa-particular-por-10-anos-ou-mais/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos de estatística e probabilidade",
+    "topico": "noções de probabilidade",
+    "subtopico": "Evento complementar e eventos independentes"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** calcular a probabilidade de dois eventos independentes a partir do evento complementar.\n\n**O que facilita:** a pergunta é direta, e 1/6 gera um complementar simples.\n\n**O que dificulta:** A e D atraem quem soma em vez de multiplicar; E, quem esquece o complementar.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.",
+   "em_sala": "Peça que a turma simule a situação com dois dados (sair 6 = ficar 10 anos) e conte quantas vezes nenhum dos dois dá 6 em 36 jogadas.",
+   "atualidades": "Estatísticas de permanência no emprego são acompanhadas pelo IBGE e pelo Ministério do Trabalho.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 149 do 2º dia do ENEM 2014, 2ª aplicação (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2014-segunda-aplicacao/segundo-dia/probabilidade-de-um-empregado-permanecer-em-uma-dada-empresa-particular-por-10-anos-ou-mais/",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Resolução comentada da questão 149, ENEM PPL 2014 (Plataforma Assaad)",
+     "url": "https://plataformaassaad.com.br/?p=27851",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2014-segunda-aplicacao/segundo-dia/probabilidade-de-um-empregado-permanecer-em-uma-dada-empresa-particular-por-10-anos-ou-mais/",
+   "https://plataformaassaad.com.br/?p=27851",
+   "https://descomplica.com.br/gabarito-enem/questoes/2014-segunda-aplicacao/segundo-dia"
+  ]
+ },
+ "150": {
+  "enunciado": "Um criador tem **7 tanques**, cada um com **14 600 litros** de água. Há em média **5 peixes por m³**, e cada peixe come **1 litro de ração por semana**.\n\nA pergunta: qual é a capacidade mínima do silo, em litros, para a ração de uma semana?",
+  "correta": "1) Volume de cada tanque em m³: 14 600 L ÷ 1 000 = **14,6 m³**.\n2) Peixes por tanque: 14,6 × 5 = **73**.\n3) Total de peixes: 73 × 7 = **511**.\n4) Ração por semana: 511 × 1 L = **511 litros**. Resposta **A**.",
+  "distratores": {
+   "B": "5 110 sai de converter litros em m³ dividindo por 100, em vez de 1 000.",
+   "C": "51 100 sai de converter litros em m³ dividindo por 10, em vez de 1 000.",
+   "D": "511 000 trata os litros como se fossem m³ (7 × 14 600 × 5), sem converter.",
+   "E": "Não identificamos a conta que leva a esse valor com os dados do enunciado."
+  },
+  "dica": "Quantos litros há em 1 m³? Converta o volume dos tanques antes de contar os peixes.",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 150 do 2º dia do ENEM 2014, 2ª aplicação (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2014-segunda-aplicacao/segundo-dia/o-criador-de-uma-especie-de-peixe-tem-sete-tanques-sendo-que-cada-tanque-contem-14-600-litros/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos geométricos",
+    "topico": "grandezas, unidades de medida e escalas",
+    "subtopico": "Conversão de litros em metros cúbicos"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "razões e proporções",
+    "subtopico": "Densidade de peixes por metro cúbico"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** converter litros em m³ e usar a densidade de peixes para calcular a ração semanal.\n\n**O que facilita:** depois da conversão, as contas são multiplicações simples.\n\n**O que dificulta:** as alternativas erradas vêm de converter litros em m³ com o fator errado.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.",
+   "em_sala": "Peça que a turma descubra quantos litros cabem na caixa-d'água da escola a partir das medidas em metros.",
+   "atualidades": "O Brasil tem a tilápia como principal peixe de criação, e a piscicultura em tanques cresceu nos últimos anos.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 150 do 2º dia do ENEM 2014, 2ª aplicação (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2014-segunda-aplicacao/segundo-dia/o-criador-de-uma-especie-de-peixe-tem-sete-tanques-sendo-que-cada-tanque-contem-14-600-litros/",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Resolução comentada da questão 150, ENEM PPL 2014 (Plataforma Assaad)",
+     "url": "https://plataformaassaad.com.br/?p=27853",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2014-segunda-aplicacao/segundo-dia/o-criador-de-uma-especie-de-peixe-tem-sete-tanques-sendo-que-cada-tanque-contem-14-600-litros/",
+   "https://plataformaassaad.com.br/?p=27853",
+   "https://descomplica.com.br/gabarito-enem/questoes/2014-segunda-aplicacao/segundo-dia"
+  ]
+ },
+ "151": {
+  "enunciado": "Um silo tem forma de paralelepípedo, com base quadrada de lado **L** e altura **h**. O agricultor quer um silo novo, do mesmo formato, com o **dobro da capacidade**. Tipos disponíveis (lado; altura): I (L; 2h), II (2L; h), III (2L; 2h), IV (4L; h), V (L; 4h).\n\nA pergunta: que tipo de silo ele deve escolher?",
+  "correta": "Volume do silo atual: V = L × L × h = **L²h**. O novo precisa de **2L²h**.\n- I: L² × 2h = **2L²h** (dobro).\n- II: (2L)² × h = 4L²h.\n- III: (2L)² × 2h = 8L²h.\n- IV: (4L)² × h = 16L²h.\n- V: L² × 4h = 4L²h.\nSó o tipo **I** dobra a capacidade. Resposta **A**.",
+  "distratores": {
+   "B": "Dobrar o lado da base multiplica o volume por 4 (o lado entra ao quadrado): 4L²h.",
+   "C": "Dobrar lado e altura multiplica o volume por 8: 8L²h.",
+   "D": "Lado 4L multiplica o volume por 16: 16L²h.",
+   "E": "Altura 4h multiplica o volume por 4: 4L²h."
+  },
+  "dica": "Escreva o volume de cada silo em função de L e h. Qual deles é exatamente 2L²h?",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 151 do 2º dia do ENEM 2014, 2ª aplicação (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2014-segunda-aplicacao/segundo-dia/um-agricultor-possui-em-sua-fazenda-um-silo-para-armazenar-sua-producao-de-milho/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos geométricos",
+    "topico": "comprimentos, áreas e volumes",
+    "subtopico": "Volume de paralelepípedo e efeito de mudar as dimensões"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "relações de dependência entre grandezas",
+    "subtopico": "Volume proporcional ao quadrado do lado e à altura"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** relacionar mudanças nas dimensões de um paralelepípedo à variação do volume.\n\n**O que facilita:** basta escrever o volume de cada tipo com L e h.\n\n**O que dificulta:** B atrai quem acha que dobrar o lado dobra o volume, esquecendo que a base tem dois lados.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.",
+   "em_sala": "Peça que a turma monte dois cubos de papel, um com o dobro da aresta do outro, e conte quantos cubos pequenos cabem no grande.",
+   "atualidades": "Silos de grãos são essenciais para a armazenagem da safra, e a falta de armazéns é um gargalo conhecido da agricultura brasileira.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 151 do 2º dia do ENEM 2014, 2ª aplicação (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2014-segunda-aplicacao/segundo-dia/um-agricultor-possui-em-sua-fazenda-um-silo-para-armazenar-sua-producao-de-milho/",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Resolução comentada da questão 151, ENEM PPL 2014 (Plataforma Assaad)",
+     "url": "https://plataformaassaad.com.br/?p=27858",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2014-segunda-aplicacao/segundo-dia/um-agricultor-possui-em-sua-fazenda-um-silo-para-armazenar-sua-producao-de-milho/",
+   "https://plataformaassaad.com.br/?p=27858",
+   "https://descomplica.com.br/gabarito-enem/questoes/2014-segunda-aplicacao/segundo-dia"
+  ]
+ },
+ "152": {
+  "enunciado": "Para revestir uma sala de **5 m × 6 m**, há dois tipos de cerâmica: **quadrada** de lado 20 cm, a **R$ 8,00** a peça, e **triangular** (triângulo retângulo isósceles de catetos de 20 cm), a **R$ 6,00** a peça. Sejam x o número de peças quadradas e y o de triangulares. É preciso ter 0,04x + 0,02y ≥ 30 e gastar o mínimo possível.\n\nA pergunta: que expressão deve ser a menor possível?",
+  "correta": "A restrição já trata da área: cada quadrada cobre 0,2 × 0,2 = 0,04 m², cada triangular cobre metade disso (0,02 m²), e a sala tem 30 m². O que se quer minimizar é o **gasto**: x peças a R$ 8,00 e y peças a R$ 6,00 custam **8x + 6y**. Resposta **A**.",
+  "distratores": {
+   "B": "6x + 8y troca os preços: a quadrada custa R$ 8,00 e a triangular, R$ 6,00.",
+   "C": "0,32x + 0,12y multiplica cada preço pela área da peça; isso não é o gasto em reais.",
+   "D": "0,32x + 0,02y mistura preço vezes área para a quadrada com só a área para a triangular.",
+   "E": "0,04x + 0,12y mistura área da quadrada com preço vezes área da triangular."
+  },
+  "dica": "O que o construtor quer gastar pouco: área ou dinheiro? Quanto custa cada peça?",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 152 do 2º dia do ENEM 2014, 2ª aplicação (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2014-segunda-aplicacao/segundo-dia/um-construtor-precisa-revestir-o-piso-de-uma-sala-retangular-para-essa-tarefa-ele-dispoe-de-dois/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos algébricos",
+    "topico": "equações e inequações",
+    "subtopico": "Função custo e restrição de área"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos geométricos",
+    "topico": "comprimentos, áreas e volumes",
+    "subtopico": "Área de quadrado e de triângulo retângulo"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** montar a função custo a ser minimizada num problema com restrição de área.\n\n**O que facilita:** os preços das peças são dados diretamente.\n\n**O que dificulta:** C, D e E misturam a área das peças com o preço, e B troca os preços.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.",
+   "em_sala": "Peça que a turma calcule o custo de revestir a sala só com quadradas e só com triangulares e compare.",
+   "atualidades": "Problemas de minimizar custo com restrições, como este, são a base da programação linear, usada na logística e na indústria.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 152 do 2º dia do ENEM 2014, 2ª aplicação (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2014-segunda-aplicacao/segundo-dia/um-construtor-precisa-revestir-o-piso-de-uma-sala-retangular-para-essa-tarefa-ele-dispoe-de-dois/",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Resolução comentada da questão 152, ENEM PPL 2014 (Plataforma Assaad)",
+     "url": "https://plataformaassaad.com.br/?p=27861",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2014-segunda-aplicacao/segundo-dia/um-construtor-precisa-revestir-o-piso-de-uma-sala-retangular-para-essa-tarefa-ele-dispoe-de-dois/",
+   "https://plataformaassaad.com.br/?p=27861",
+   "https://descomplica.com.br/gabarito-enem/questoes/2014-segunda-aplicacao/segundo-dia"
+  ]
+ },
+ "153": {
+  "enunciado": "Tabela da estimativa da população brasileira (milhões) por faixa etária: **até 14 anos**: 49 (2020), 48 (2030), 48 (2045). **Total**: 210 (2020), 223 (2030), 236 (2045).\n\nA pergunta: qual valor mais se aproxima da **média dos percentuais** da população até 14 anos nesses três anos?",
+  "correta": "1) Percentual em cada ano:\n- 2020: 49 ÷ 210 ≈ **23,3%**;\n- 2030: 48 ÷ 223 ≈ **21,5%**;\n- 2045: 48 ÷ 236 ≈ **20,3%**.\n2) Média dos percentuais: (23,3 + 21,5 + 20,3) ÷ 3 ≈ **21,7%**. Resposta **B**.",
+  "distratores": {
+   "A": "21,5% é o percentual de um ano só (2030), não a média dos três.",
+   "C": "48,0 é a mediana dos números absolutos (49, 48, 48), em milhões, e não um percentual.",
+   "D": "48,3 é a média dos números absolutos (49 + 48 + 48) ÷ 3, em milhões, e não um percentual.",
+   "E": "Não identificamos a conta que leva a esse valor com os dados do enunciado."
+  },
+  "dica": "A pergunta pede percentuais. Divida a população até 14 anos pelo total de cada ano antes de tirar a média.",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 153 do 2º dia do ENEM 2014, 2ª aplicação (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2014-segunda-aplicacao/segundo-dia/tabela-apresenta-uma-estimativa-da-evolucao-da-populacao-brasileira-por-faixa-etaria-em-milhoes/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos de estatística e probabilidade",
+    "topico": "medidas de tendência central (médias, moda e mediana)",
+    "subtopico": "Média de percentuais"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "porcentagem e juros",
+    "subtopico": "Percentual de uma faixa etária no total"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** calcular percentuais a partir de uma tabela e tirar a média deles.\n\n**O que facilita:** a tabela traz os totais de cada ano.\n\n**O que dificulta:** C e D atraem quem tira a média dos valores absolutos, sem calcular os percentuais.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.",
+   "em_sala": "Peça que a turma calcule também o percentual da faixa de 50 anos ou mais e discuta o envelhecimento da população.",
+   "atualidades": "O Censo de 2022 confirmou o envelhecimento da população brasileira, com queda da proporção de crianças e aumento da de idosos.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 153 do 2º dia do ENEM 2014, 2ª aplicação (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2014-segunda-aplicacao/segundo-dia/tabela-apresenta-uma-estimativa-da-evolucao-da-populacao-brasileira-por-faixa-etaria-em-milhoes/",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Resolução comentada da questão 153, ENEM PPL 2014 (Plataforma Assaad)",
+     "url": "https://plataformaassaad.com.br/?p=27863",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2014-segunda-aplicacao/segundo-dia/tabela-apresenta-uma-estimativa-da-evolucao-da-populacao-brasileira-por-faixa-etaria-em-milhoes/",
+   "https://plataformaassaad.com.br/?p=27863",
+   "https://descomplica.com.br/gabarito-enem/questoes/2014-segunda-aplicacao/segundo-dia"
+  ]
+ },
+ "154": {
+  "enunciado": "Um artista pinta um **triângulo equilátero ABC de lado 1 m**. Ele liga os pontos médios D, E e F dos lados, formando quatro triângulos menores, e pinta o do meio, **DEF**.\n\nA pergunta: qual é a área pintada, em m²?",
+  "correta": "Ligando os pontos médios, o triângulo fica dividido em **4 triângulos equiláteros iguais**, de lado 1/2.\n- Área de ABC: (√3/4) × 1² = **√3/4**.\n- Área de DEF: um quarto disso, ou (√3/4) × (1/2)² = **√3/16** m². Resposta **B**.",
+  "distratores": {
+   "A": "1/16 esquece o √3 da fórmula da área do triângulo equilátero.",
+   "C": "1/8 esquece o √3 e divide a área por 2, em vez de por 4.",
+   "D": "√3/8 é a metade da área do triângulo grande, mas o triângulo do meio é um quarto dela.",
+   "E": "√3/4 é a área do triângulo inteiro ABC."
+  },
+  "dica": "Em quantos triângulos iguais o grande fica dividido? Qual é a fórmula da área de um triângulo equilátero?",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 154 do 2º dia do ENEM 2014, 2ª aplicação (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2014-segunda-aplicacao/segundo-dia/um-artista-deseja-pintar-em-um-quadro-uma-figura-na-forma-de-triangulo-equilatero-abc-de-lado/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos geométricos",
+    "topico": "comprimentos, áreas e volumes",
+    "subtopico": "Área do triângulo equilátero"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos geométricos",
+    "topico": "congruência e semelhança de triângulos",
+    "subtopico": "Triângulo formado pelos pontos médios"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** calcular a área do triângulo formado pelos pontos médios de um triângulo equilátero.\n\n**O que facilita:** a figura mostra os quatro triângulos iguais.\n\n**O que dificulta:** o aluno precisa lembrar a fórmula com √3, e D atrai quem divide por 2 em vez de por 4.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.",
+   "em_sala": "Peça que a turma recorte um triângulo equilátero de papel, dobre nos pontos médios e confira que os quatro triângulos menores se sobrepõem.",
+   "atualidades": "Repetir esse processo em cada triângulo menor gera o triângulo de Sierpinski, um exemplo famoso de fractal.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 154 do 2º dia do ENEM 2014, 2ª aplicação (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2014-segunda-aplicacao/segundo-dia/um-artista-deseja-pintar-em-um-quadro-uma-figura-na-forma-de-triangulo-equilatero-abc-de-lado/",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Resolução comentada da questão 154, ENEM PPL 2014 (Plataforma Assaad)",
+     "url": "https://plataformaassaad.com.br/?p=27866",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2014-segunda-aplicacao/segundo-dia/um-artista-deseja-pintar-em-um-quadro-uma-figura-na-forma-de-triangulo-equilatero-abc-de-lado/",
+   "https://plataformaassaad.com.br/?p=27866",
+   "https://descomplica.com.br/gabarito-enem/questoes/2014-segunda-aplicacao/segundo-dia"
+  ]
+ },
+ "155": {
+  "enunciado": "Uma caixa-d'água tem forma de paralelepípedo, com dimensões externas **4,0 m × 3,0 m × 2,5 m**. Todas as faces externas, incluindo a tampa, serão impermeabilizadas. Cada **litro** cobre **17 700 cm²**; são necessárias **3 demãos**; o produto vem em **galões de 4 litros**.\n\nA pergunta: qual é o número mínimo de galões?",
+  "correta": "1) Área das 6 faces: 2 × (4 × 3 + 4 × 2,5 + 3 × 2,5) = 2 × (12 + 10 + 7,5) = **59 m²** = 590 000 cm².\n2) Litros por demão: 590 000 ÷ 17 700 ≈ **33,3 L**.\n3) Três demãos: 33,3 × 3 = **100 L**.\n4) Galões: 100 ÷ 4 = **25**. Resposta **D**.",
+  "distratores": {
+   "A": "9 galões cobrem só uma demão (33,3 ÷ 4 ≈ 8,3, arredondado para 9).",
+   "B": "Não identificamos a conta que leva a esse valor com os dados do enunciado.",
+   "C": "Não identificamos a conta que leva a esse valor com os dados do enunciado.",
+   "E": "Não identificamos a conta que leva a esse valor com os dados do enunciado."
+  },
+  "dica": "Calcule a área das seis faces. Quantos litros cobrem essa área uma vez? E três vezes?",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 155 do 2º dia do ENEM 2014, 2ª aplicação (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2014-segunda-aplicacao/segundo-dia/caixa-dagua-de-uma-casa-tem-forma-de-um-paralelepipedo-reto-retangulo-e-possui-dimensoes/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos geométricos",
+    "topico": "comprimentos, áreas e volumes",
+    "subtopico": "Área total de paralelepípedo"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos geométricos",
+    "topico": "grandezas, unidades de medida e escalas",
+    "subtopico": "Conversão de m² para cm² e cálculo de quantidade de produto"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** calcular a área total de um paralelepípedo e a quantidade de produto para três demãos.\n\n**O que facilita:** o resultado final dá um número inteiro de galões.\n\n**O que dificulta:** são várias etapas, com conversão de unidades (m² para cm²), e A atrai quem esquece as três demãos.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.",
+   "em_sala": "Peça que a turma calcule quanta tinta seria necessária para pintar as paredes da sala de aula, com duas demãos.",
+   "atualidades": "A Lei 14.026/2020 (novo marco do saneamento) estabeleceu metas de acesso à água tratada até 2033.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 155 do 2º dia do ENEM 2014, 2ª aplicação (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2014-segunda-aplicacao/segundo-dia/caixa-dagua-de-uma-casa-tem-forma-de-um-paralelepipedo-reto-retangulo-e-possui-dimensoes/",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Resolução comentada da questão 155, ENEM PPL 2014 (Plataforma Assaad)",
+     "url": "https://plataformaassaad.com.br/?p=27869",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2014-segunda-aplicacao/segundo-dia/caixa-dagua-de-uma-casa-tem-forma-de-um-paralelepipedo-reto-retangulo-e-possui-dimensoes/",
+   "https://plataformaassaad.com.br/?p=27869",
+   "https://descomplica.com.br/gabarito-enem/questoes/2014-segunda-aplicacao/segundo-dia"
+  ]
  }
 }
