@@ -10,7 +10,7 @@
 - Proposta de redação **2006** revisada e liberada (18/12, sem mudanças).
 - **2009 regular D1/D2 corrigida** em 20/12 (detalhe no fim do arquivo) e liberada em `provas_liberadas.txt`.
 - Banco `data/banco_questoes.js` regerado em 20/12: 6485 questões (6305 + 180 de 2009), sem os anos não corrigidos.
-- **2010 parada, com a back** (pedido de 20/12 em `docs/status/back.md`). **Próximo: 1998-2008** (pedido da back de 20/12).
+- **2010 parada, com a back** (pedido de 20/12 em `docs/status/back.md`). **1998 devolvida à back** (20/12); 1999-2008 a conferir.
 
 **Próximo passo (quando houver):** corrigir o que o download marcar "pronto para correção" em `docs/status/download.md`
 — **2010 (regular e 2ª aplicação) e 2009 regular: PRONTOS (back, 20/12; ver "Pedido da back (20/12/2026)" abaixo)** (defeitos recorrentes no extrator; pedidos em
@@ -290,3 +290,4 @@ Ordem de trabalho do `CLAUDE.md`: revisar → comentários → revisar comentár
   - Mantidos como estão: D2 Q172 (nota da tabela dentro da figura), D2 Q086 ";" (vem do PDF), D1 Q073 (borrão do PDF), D2 Q143 linha FONTE (está na imagem). D2 Q101 é anulada (sem gabarito).
   - **Regra dos 3:** crédito na figura (9), texto ao lado da figura (3) e fórmula como figura (3) foram corrigidos à mão; registrados para a back em `problemas-front-back.md` (Back, 20/12).
   - Não feito: amostra visual das questões só de texto que a comparação não acusou. **Nada publicado.**
+- 20/12/2026: **1998 PARADA e devolvida à back** (nenhuma edição). Nas 49 imagens de questão: faixa "ENEM/98" no topo (10), alternativa E cortada (5), texto de apoio compartilhado só na 1ª questão (12+). Pedido com a lista em `docs/status/back.md` ("Pedido da correção (20/12/2026): 1998"). PDF de 1998 em `.cache/enem/1998/`. 1999-2008 não conferidos (provavelmente o mesmo defeito).

@@ -55,6 +55,20 @@ Também aberto (correção, 20/12): 2009 regular D1 págs. 16 e 25 lidas como 1 
 (fica para o fechamento da revisão). PDFs em `.cache/enem` (fora do git): 1998-2008 em `<ano>/<ano>_amarela.pdf`.
 `auditar_habilidade.py` (revisão) ainda lê o caminho antigo da matriz (pedido em `revisao.md`).
 
+## Pedido da correção (20/12/2026): 1998 — recorte da imagem da questão (3 defeitos repetidos)
+Em 1998 a página mostra a **imagem inteira da questão** (49 de 63 têm `imagem`, sem `blocos`), então o recorte é o que o
+aluno vê. Conferidas as 49 imagens em folhas de contato (PDF em `.cache/enem/1998/1998_amarela.pdf`). Nenhuma edição feita;
+1998 fica fora de `provas_liberadas.txt` até o conserto. Provavelmente vale para 1999-2008 (mesmo extrator): não conferido.
+1. **Faixa do cabeçalho "ENEM/98" no topo da imagem** (10): Q01 Q06 Q13 Q24 Q26 Q36 Q50 Q54 Q56 Q63. A Q01 ainda leva
+   toda a proposta de redação e a faixa "QUESTÕES OBJETIVAS" (deve começar em "Observe nas questões 1 e 2...").
+2. **Alternativa E cortada embaixo** (5): Q02 Q23 Q29 Q32 Q55.
+3. **Texto de apoio compartilhado só na 1ª questão** (a seguinte fica sem o texto, quadro ou gráfico a que se refere) (12+):
+   Q02 (de Q01: "Observe nas questões 1 e 2..."), Q21 (de Q20), Q23 (tabela da Q22), Q26 e Q27 (árvore da Q25), Q32 (quadro da
+   Q31), Q34 (poema, a localizar), Q38 (texto da Q37), Q48 e Q49 (trechos da Q47), Q51 (gráfico da Q50), Q53 (texto da Q52),
+   Q56 (depoimentos da Q55). Sugestão: texto-base em imagem, como os de 2005-2008.
+- Menor: Q63 com grande área em branco embaixo. Texto extraído (oculto em "Ver texto extraído") com "(cid:" em Q17 Q31 Q50 Q63.
+- Ainda não conferido em 1998: as 14 questões só de texto (ficam para depois do conserto, porque a reextração pode mudá-las).
+
 ## Pedido da correção (20/12/2026): 2010 — início do texto salvo como figura junto com a faixa "Questão N"
 - **2010 volta para a back; a correção de 2010 está PARADA** (nenhuma edição em `edicoes.json`).
 - Defeito: em 2010 o 1º parágrafo (às vezes o texto todo até a fonte) depois do cabeçalho sai como **figura**, com a
