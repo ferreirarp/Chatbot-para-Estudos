@@ -1,0 +1,236 @@
+#!/usr/bin/env python3
+"""ENEM 2014, aplicação regular, 2º dia (caderno 7, azul): fichas das questões 146 a 155 (Matemática).
+
+Todas as contas (resposta e valores dos distratores) foram conferidas em Python antes de gravar.
+"""
+from base import cl, mc, salvar
+from r2014reg_D2_comum import PROVA, fontes, prof, recs, recsp, registrar
+
+AS = "https://plataformaassaad.com.br/?p="
+
+# Links vistos nos resultados de busca desta sessão (WebSearch, 20/12/2026).
+# Assaad: 146-150 com título genérico e resumo da busca descrevendo a questão; 151-155 com "Questão NNN, caderno azul".
+registrar(146, "durante-a-segunda-guerra-mundial-para-decifrarem-as-mensagens-secretas-foi-utilizada-a/", AS + "31618")
+registrar(147, "uma-crianca-deseja-criar-triangulos-utilizando-palitos-de-fosforo-de-mesmo-comprimento/", AS + "31621")
+registrar(148, "a-figura-mostra-uma-crianca-brincando-em-um-balanco-no-parque/", AS + "31623")
+registrar(149, "um-show-especial-de-natal-teve-45-000-ingressos-vendidos/", AS + "31625")
+registrar(150, "conforme-regulamento-da-agencia-nacional-de-aviacao-civil-anac-o-passageiro-que-embarcar/", AS + "31627")
+registrar(151, "uma-lata-de-tinta-com-a-forma-de-um-paralelepipedo-retangular-reto-tem-as-dimensoes/", AS + "31797")
+registrar(152, "uma-organizacao-nao-governamental-divulgou-um-levantamento-de-dados-realizado-em-algumas-cidades/", AS + "31802")
+registrar(153, "uma-empresa-de-alimentos-oferece-tres-valores-diferentes-de-remuneracao-a-seus-funcionarios/", AS + "31801")
+registrar(154, "boliche-e-um-jogo-em-que-se-arremessa-uma-bola-sobre-uma-pista-para-atingir-dez-pinos/", AS + "31800")
+registrar(155, "ao-final-de-uma-competicao-de-ciencias-em-uma-escola-restaram-apenas-tres-candidatos/", AS + "31799")
+
+MAT = "Matemática"
+NUM = "Conhecimentos numéricos"
+GEO = "Conhecimentos geométricos"
+EST = "Conhecimentos de estatística e probabilidade"
+ALG = "Conhecimentos algébricos"
+AGE = "Conhecimentos algébricos/geométricos"
+VOL = "comprimentos, áreas e volumes"
+SEMORIGEM = "Não identificamos a conta que leva a esse valor com os dados do enunciado."
+
+F = {
+    146: mc(
+        "Um número N é dado por **N = 2ˣ · 5ʸ · 7ᶻ**, com x, y e z inteiros não negativos. Sabe-se que N é **múltiplo de 10** e **não é múltiplo de 7**.\n\nA pergunta: quantos divisores de N são **diferentes de N**?",
+        "1. **Total de divisores:** para N = 2ˣ · 5ʸ · 7ᶻ, cada divisor escolhe um expoente de 2 (de 0 a x: x + 1 opções), um de 5 (y + 1 opções) e um de 7 (z + 1 opções). Total: **(x + 1)(y + 1)(z + 1)**.\n2. **Tirando o próprio N:** os divisores diferentes de N são **(x + 1)(y + 1)(z + 1) − 1**.\n3. **As condições:** como N não é múltiplo de 7, z = 0 (e z + 1 = 1); como N é múltiplo de 10, x ≥ 1 e y ≥ 1. A expressão continua valendo.\n\nResposta **E**.",
+        {"A": "Com z = 0 (N não é múltiplo de 7), x · y · z = 0; não conta divisores. E esquece o \"+1\" de cada expoente (o expoente zero).",
+         "B": "(x + 1)(y + 1) é o total de divisores **incluindo N** (já que z = 0); faltou subtrair o próprio N.",
+         "C": "x · y · z − 1 daria −1 com z = 0; esquece o \"+1\" de cada expoente.",
+         "D": "(x + 1)(y + 1) · z daria 0 com z = 0; usa z em vez de z + 1."},
+        "Um divisor de 2ˣ · 5ʸ · 7ᶻ pode ter o 2 com expoente 0, 1, ..., x: são x + 1 escolhas. Faça o mesmo para 5 e 7 e multiplique. Depois, tire o próprio N.\n\nO expoente zero também conta: 2⁰ = 1.",
+        recs(146),
+        [cl(MAT, NUM, "divisibilidade", "Número de divisores a partir da fatoração"),
+         cl(MAT, NUM, "princípios de contagem", "Princípio multiplicativo na escolha dos expoentes")],
+        prof(146,
+             "contar os divisores de um número a partir de sua fatoração e excluir o próprio número.",
+             "a fórmula (x + 1)(y + 1)(z + 1) é conhecida de muitos alunos.",
+             "lembrar de subtrair N e perceber que as condições (z = 0) não mudam a escolha; B atrai quem esquece de excluir N.",
+             "A H2 pede identificar padrões numéricos ou princípios de contagem; aqui o passo decisivo é aplicar o princípio multiplicativo aos expoentes de cada fator primo e depois excluir o próprio N."),
+        "Peça que a turma liste todos os divisores de 2² · 5¹ = 20 e confira que são (2 + 1)(1 + 1) = 6.",
+        "A criptografia usada hoje na internet (como o RSA) depende da dificuldade de fatorar números muito grandes em primos.",
+        recsp(146),
+        fontes(146)),
+    147: mc(
+        "Uma criança quer montar triângulos com palitos de fósforo de mesmo tamanho. Cada triângulo usa **exatamente 17 palitos**, e pelo menos um lado tem **exatamente 6 palitos**.\n\nA pergunta: quantos triângulos diferentes (não congruentes) podem ser montados, no máximo?",
+        "1. Fixando um lado com 6 palitos, sobram 17 − 6 = **11** para os outros dois lados (a e b, com a ≤ b).\n2. **Desigualdade triangular:** cada lado precisa ser menor que a soma dos outros dois. Como a + b = 11 > 6, falta verificar que b < a + 6.\n3. Testando os pares:\n- (1, 10): 10 < 7? Não.\n- (2, 9): 9 < 8? Não.\n- (3, 8): 8 < 9 ✔ → triângulo 3, 6, 8.\n- (4, 7): 7 < 10 ✔ → triângulo 4, 6, 7.\n- (5, 6): 6 < 11 ✔ → triângulo 5, 6, 6.\n\nSão **3** triângulos. Resposta **A**.",
+        {"B": SEMORIGEM + " Contar todos os pares que somam 11, sem testar a desigualdade triangular, dá 5 pares, mas 2 deles não formam triângulo.",
+         "C": SEMORIGEM,
+         "D": "8 é o número de triângulos com perímetro 17 **sem** a exigência de um lado de 6 palitos.",
+         "E": SEMORIGEM},
+        "Fixe o lado de 6. Os outros dois somam 11. Quais pares formam triângulo? Lembre: o maior lado tem de ser menor que a soma dos outros dois.\n\nSem a desigualdade triangular, os palitos não fecham o triângulo.",
+        recs(147),
+        [cl(MAT, GEO, "relações métricas nos triângulos", "Condição de existência do triângulo (desigualdade triangular)"),
+         cl(MAT, NUM, "princípios de contagem", "Contagem de casos sem repetição")],
+        prof(147,
+             "contar triângulos com perímetro fixo e um lado fixo usando a desigualdade triangular.",
+             "os casos são poucos e podem ser listados.",
+             "lembrar da condição de existência e não contar pares repetidos (3, 8 e 8, 3 são o mesmo triângulo).",
+             "A H8 pede resolver situação-problema que envolva conhecimentos geométricos de espaço e forma; aqui o passo decisivo é usar a desigualdade triangular para eliminar os pares (1, 10) e (2, 9)."),
+        "Dê 17 palitos a cada grupo e peça que montem todos os triângulos possíveis com um lado de 6; depois comparem com a lista feita no papel.",
+        "A desigualdade triangular é usada em sistemas de navegação e em algoritmos de rotas, para descartar caminhos impossíveis.",
+        recsp(147),
+        fontes(147)),
+    148: mc(
+        "Uma criança brinca num balanço. A corda, do topo do suporte ao assento, mede **2 m**, e ela não deixa a corda chegar à posição horizontal. Considere um plano cartesiano com a **origem no topo do suporte**, o eixo X paralelo ao chão e o eixo Y para cima.\n\nA pergunta: a trajetória do assento é parte do gráfico de qual função?",
+        "1. O assento fica sempre a **2 m** do topo do suporte (a origem): a trajetória é parte da **circunferência de raio 2** centrada na origem: x² + y² = 4.\n2. O assento está **abaixo** do topo, então y < 0.\n3. Isolando y: y² = 4 − x² → y = −√(4 − x²) (sinal negativo porque y < 0).\n\nResposta **D**: f(x) = −√(4 − x²).",
+        {"A": "−√(2 − x²) corresponde a raio √2; o raio é 2, então o número dentro da raiz é 2² = 4.",
+         "B": "√(2 − x²) erra o raio e também o sinal: daria pontos acima do topo do suporte.",
+         "C": "x² − 2 é uma parábola, não um arco de circunferência.",
+         "E": "√(4 − x²) tem o raio certo, mas y positivo: seria a metade de cima da circunferência, acima do suporte."},
+        "Que figura o assento descreve, se a corda tem sempre 2 m? Escreva a equação dessa figura com centro na origem e veja se y é positivo ou negativo.\n\nNa equação x² + y² = r², o número que aparece é r², não r.",
+        recs(148),
+        [cl(MAT, AGE, "circunferências", "Equação da circunferência com centro na origem"),
+         cl(MAT, ALG, "gráficos e funções", "Semicircunferência como gráfico de função")],
+        prof(148,
+             "reconhecer a trajetória do balanço como arco de circunferência e escrever a função da metade inferior.",
+             "a figura mostra a corda de 2 m e o arco tracejado.",
+             "lembrar que dentro da raiz vai r² (4, não 2) e escolher o sinal negativo.",
+             "A H19 pede identificar representações algébricas que expressem a relação entre grandezas; aqui o passo decisivo é identificar y = −√(4 − x²) como a representação algébrica da metade inferior da circunferência de raio 2."),
+        "Amarre um peso a um barbante de comprimento fixo e desenhe no quadro a trajetória; depois marque os eixos com origem no ponto de apoio.",
+        "Pêndulos e balanços são modelos usados na física e na engenharia, de relógios a amortecedores de prédios altos.",
+        recsp(148),
+        fontes(148)),
+    149: mc(
+        "Um show teve **45 000** ingressos vendidos. O estádio terá **5 portões**, com **4 catracas** cada; em cada catraca passa **uma pessoa a cada 2 segundos**. O público foi dividido igualmente entre portões e catracas.\n\nA pergunta: qual é o tempo mínimo para todos passarem?",
+        "1. Total de catracas: 5 × 4 = **20**.\n2. Pessoas por catraca: 45 000 ÷ 20 = **2 250**.\n3. Tempo em cada catraca (todas funcionam ao mesmo tempo): 2 250 × 2 = **4 500 s**.\n4. Convertendo: 4 500 ÷ 60 = 75 min = **1 h 15 min**.\n\nResposta **B**.",
+        {"A": SEMORIGEM,
+         "C": "5 horas: divide o público só pelos 5 portões, como se cada portão tivesse uma catraca (45 000 ÷ 5 × 2 = 18 000 s).",
+         "D": SEMORIGEM,
+         "E": "6 h 15 min: divide o público só pelas 4 catracas de um portão (45 000 ÷ 4 × 2 = 22 500 s), esquecendo os 5 portões."},
+        "Quantas catracas existem ao todo? Elas funcionam ao mesmo tempo. Quantas pessoas passam por cada uma?\n\nPara converter segundos em horas, divida por 3 600.",
+        recs(149),
+        [cl(MAT, NUM, "razões e proporções", "Divisão do público e tempo por catraca"),
+         cl(MAT, GEO, "grandezas, unidades de medida e escalas", "Conversão de segundos em horas e minutos")],
+        prof(149,
+             "calcular o tempo de entrada do público com catracas funcionando em paralelo.",
+             "as contas são diretas e a conversão é simples.",
+             "perceber que as 20 catracas funcionam ao mesmo tempo; quem usa só os portões ou só as catracas de um portão marca C ou E.",
+             "A H4 pede avaliar a razoabilidade de um resultado numérico na construção de argumentos sobre afirmações quantitativas; aqui o passo decisivo é avaliar que 1 h 15 min é razoável porque as 20 catracas trabalham em paralelo, e não uma depois da outra."),
+        "Peça que a turma calcule quanto tempo levaria a entrada na escola se só um portão estivesse aberto, e com todos abertos.",
+        "Grandes eventos usam esse tipo de cálculo para definir o horário de abertura dos portões e o número de catracas e de pessoal.",
+        recsp(149),
+        fontes(149)),
+    150: mc(
+        "Pela regra da Anac, a soma das dimensões da bagagem de mão (altura + comprimento + largura) não pode passar de **115 cm**. A figura mostra a planificação de uma caixa em forma de paralelepípedo: a coluna da esquerda mede **90 cm** de altura total (uma face menor em cima, uma face grande no meio e outra face menor embaixo); na fileira do meio, as faces alternam larguras **x** e **24 cm**.\n\nA pergunta: qual é o maior valor de x para a caixa ficar dentro da regra?",
+        "1. As abas de cima e de baixo têm altura igual à menor dimensão, **24 cm**. Então a altura da faixa do meio é 90 − 24 − 24 = **42 cm**.\n2. As três dimensões da caixa são **x**, **24** e **42**.\n3. Regra: x + 24 + 42 ≤ 115 → x ≤ **49**.\n\nResposta **E**.",
+        {"A": "25 = 115 − 90: usa os 90 cm da planificação como se fossem uma dimensão da caixa.",
+         "B": SEMORIGEM,
+         "C": "42 cm é a outra dimensão da caixa (a altura da faixa do meio), não o maior x.",
+         "D": "45 é a metade de 90; a altura da faixa do meio não é 90 ÷ 2, porque as duas abas medem 24 cm cada."},
+        "Os 90 cm incluem as duas abas (de cima e de baixo). Quanto mede cada aba? Quanto sobra para o meio? Depois some as três dimensões.\n\nNuma planificação, a mesma aresta aparece em mais de um lugar: use isso para achar as medidas que faltam.",
+        recs(150),
+        [cl(MAT, GEO, "características das figuras geométricas planas e espaciais", "Planificação do paralelepípedo"),
+         cl(MAT, NUM, "desigualdades", "Inequação: x + 24 + 42 ≤ 115")],
+        prof(150,
+             "obter as dimensões de um paralelepípedo a partir da planificação e aplicar uma restrição de soma.",
+             "a regra é uma inequação simples depois de achar as medidas.",
+             "descobrir que os 90 cm = 24 + 42 + 24, usando que a aba tem a medida da menor aresta.",
+             "A H9 pede utilizar conhecimentos geométricos de espaço e forma na seleção de argumentos propostos como solução de problemas do cotidiano; aqui o passo decisivo é ler a planificação para obter as dimensões 24 cm e 42 cm e usar a regra da Anac para escolher o maior x."),
+        "Desmonte uma caixa de papelão, meça a planificação e peça que a turma reconstrua as três dimensões só pelas medidas da caixa aberta.",
+        "As companhias aéreas também limitam o peso da bagagem de mão, e as regras mudaram várias vezes nos últimos anos; vale conferir antes de viajar.",
+        recsp(150),
+        fontes(150)),
+    151: mc(
+        "Uma lata de tinta tem forma de paralelepípedo com base **24 cm × 24 cm** e altura **40 cm**. Uma nova lata terá o **mesmo volume**, com as dimensões da base **25% maiores**.\n\nA pergunta: em quanto a altura deve ser reduzida?",
+        "1. Nova base: 24 × 1,25 = **30 cm** em cada lado; área 30 × 30 = **900 cm²** (antes: 576 cm²).\n2. Volume: 24 × 24 × 40 = **23 040 cm³**.\n3. Nova altura: 23 040 ÷ 900 = **25,6 cm**.\n4. Redução: (40 − 25,6) ÷ 40 = 14,4 ÷ 40 = **0,36 = 36%**.\n\nAtalho: a área da base é multiplicada por 1,25² = 1,5625; a altura é multiplicada por 1 ÷ 1,5625 = 0,64, ou seja, cai **36%**. Resposta **D**.",
+        {"A": "14,4 é a redução em **centímetros** (40 − 25,6), não em porcentagem.",
+         "B": "20% = 1 − 1/1,25: compensa o aumento de só **uma** dimensão da base; as duas aumentam 25%.",
+         "C": SEMORIGEM,
+         "E": "64% é quanto a nova altura representa da antiga (25,6 ÷ 40); a redução é 100% − 64% = 36%."},
+        "Quando os dois lados da base aumentam 25%, por quanto a área da base é multiplicada? A altura precisa ser dividida por esse mesmo número.\n\nAumentar 25% é multiplicar por 1,25.",
+        recs(151),
+        [cl(MAT, GEO, VOL, "Volume do paralelepípedo constante"),
+         cl(MAT, NUM, "porcentagem e juros", "Aumentos e reduções percentuais sucessivos")],
+        prof(151,
+             "calcular a redução percentual da altura para manter o volume quando a base aumenta.",
+             "as medidas são números inteiros e 24 × 1,25 = 30 é exato.",
+             "perceber que as duas dimensões da base aumentam (fator 1,5625) e transformar 0,64 em redução de 36%; E e B atraem quem para no meio.",
+             "A H18 pede avaliar propostas de intervenção na realidade envolvendo variação de grandezas; aqui o passo decisivo é avaliar a nova lata calculando o fator 1 ÷ 1,25² = 0,64 da altura e traduzi-lo como redução de 36%."),
+        "Peça que a turma construa, com papel, duas caixas de mesmo volume (uma alta e estreita, outra baixa e larga) e confira os volumes enchendo-as com arroz.",
+        "Fabricantes mudam o formato de embalagens mantendo o volume (ou reduzindo-o sem avisar), prática que órgãos de defesa do consumidor acompanham.",
+        recsp(151),
+        fontes(151)),
+    152: mc(
+        "Em algumas cidades, só **36%** do esgoto gerado é tratado, e **8 bilhões de litros** sem tratamento são lançados nas águas todos os dias. Uma campanha quer reduzir o esgoto sem tratamento para **4 bilhões de litros** por dia, com o mesmo volume total gerado.\n\nA pergunta: se a meta for atingida, qual será o percentual de esgoto tratado?",
+        "1. Se 36% é tratado, **64%** não é tratado, e esses 64% são 8 bilhões de litros.\n2. Total gerado: 8 ÷ 0,64 = **12,5 bilhões** de litros.\n3. Com a meta: sem tratamento = 4 bilhões; tratado = 12,5 − 4 = **8,5 bilhões**.\n4. Percentual tratado: 8,5 ÷ 12,5 = **0,68 = 68%**.\n\nOutra forma: o não tratado cai pela metade (64% → 32%), então o tratado passa a 100% − 32% = 68%. Resposta **B**.",
+        {"A": "72% = 2 × 36%: dobra o percentual tratado, como se a redução pela metade do não tratado dobrasse o tratado.",
+         "C": "64% é o percentual **não tratado** de hoje.",
+         "D": "54% = 36% × 1,5: aumenta o tratado em 50%, sem usar o total gerado.",
+         "E": "18% = 36% ÷ 2: aplica a redução pela metade ao esgoto **tratado**."},
+        "Os 8 bilhões são que porcentagem do total? Com isso, ache o total. Depois veja quanto passa a ser tratado se só 4 bilhões ficarem sem tratamento.\n\nPorcentagens só se comparam quando se referem ao mesmo total.",
+        recs(152),
+        [cl(MAT, NUM, "porcentagem e juros", "Cálculo do total a partir de uma parte percentual"),
+         cl(MAT, NUM, "razões e proporções", "Nova razão tratado/total")],
+        prof(152,
+             "calcular o novo percentual de esgoto tratado a partir de uma meta em volume.",
+             "os números são redondos (8 bilhões, metade = 4 bilhões).",
+             "relacionar os 8 bilhões aos 64% (e não aos 36%); quem opera diretamente sobre 36% marca A, D ou E.",
+             "A H18 pede avaliar propostas de intervenção na realidade envolvendo variação de grandezas; aqui o passo decisivo é avaliar a meta da campanha traduzindo a redução de 8 para 4 bilhões de litros em aumento do percentual tratado (de 36% para 68%)."),
+        "Peça que os alunos procurem, no Painel de Saneamento do governo ou do Instituto Trata Brasil, o percentual de esgoto tratado da sua cidade.",
+        "O Novo Marco Legal do Saneamento (2020) fixou a meta de 90% da população com coleta e tratamento de esgoto até 2033.",
+        recsp(152),
+        fontes(152)),
+    153: mc(
+        "Uma empresa tinha receita de **R$ 10 milhões** por mês e folha salarial de **R$ 400 000** (2013), dividida assim (Gráfico 1): ensino fundamental **12,5%**, ensino médio **75%**, ensino superior **12,5%**. O Gráfico 2 mostra o número de funcionários: fundamental **50** (2013) e **70** (2014); médio **150** e **180**; superior **10** e **20**. Os salários de cada categoria e os demais custos não mudam.\n\nA pergunta: quanto a receita deve aumentar para o lucro mensal de 2014 ser igual ao de 2013?",
+        "1. **Salário de cada categoria em 2013:**\n- fundamental: 12,5% de 400 000 = 50 000 ÷ 50 = **R$ 1 000**;\n- médio: 75% de 400 000 = 300 000 ÷ 150 = **R$ 2 000**;\n- superior: 12,5% de 400 000 = 50 000 ÷ 10 = **R$ 5 000**.\n2. **Folha de 2014:** 70 × 1 000 + 180 × 2 000 + 20 × 5 000 = 70 000 + 360 000 + 100 000 = **R$ 530 000**.\n3. **Aumento da folha:** 530 000 − 400 000 = **R$ 130 000**.\n4. Como os demais custos não mudam, a receita precisa aumentar o mesmo valor para manter o lucro.\n\nResposta **B**.",
+        {"A": "114 285 ≈ 400 000 × 60 ÷ 210: supõe que todos ganham o mesmo salário médio e aumenta a folha na proporção dos 60 funcionários novos.",
+         "C": SEMORIGEM,
+         "D": SEMORIGEM,
+         "E": SEMORIGEM},
+        "Primeiro descubra o salário de cada categoria (parte da folha ÷ número de funcionários em 2013). Depois calcule a folha de 2014.\n\nLucro = receita − custos: se os custos sobem, a receita precisa subir o mesmo tanto.",
+        recs(153),
+        [cl(MAT, EST, "representação e análise de dados", "Leitura de gráfico de setores e de barras"),
+         cl(MAT, NUM, "porcentagem e juros", "Partes percentuais da folha salarial")],
+        prof(153,
+             "combinar dois gráficos para calcular salários por categoria e a nova folha.",
+             "os percentuais e os números de funcionários dão divisões exatas.",
+             "perceber que é preciso calcular o salário de cada categoria (e não um salário médio); quem usa a média marca A.",
+             "A H25 pede resolver problema com dados apresentados em tabelas ou gráficos; aqui o passo decisivo é cruzar o gráfico de setores (quanto da folha vai para cada grupo) com o de barras (quantos funcionários) para achar o salário de cada categoria."),
+        "Peça que a turma refaça o problema supondo que só os funcionários de ensino superior dobrassem e compare o impacto na folha.",
+        "Empresas fazem esse cálculo ao planejar contratações: a receita precisa crescer para cobrir a nova folha e os encargos.",
+        recsp(153),
+        fontes(153)),
+    154: mc(
+        "No boliche, o desempenho de um jogador é a razão entre o número de vezes em que derrubou todos os pinos e o número de jogadas. Resultados:\n- I: 50 em 85\n- II: 40 em 65\n- III: 20 em 65\n- IV: 30 em 40\n- V: 48 em 90\n\nA pergunta: quem teve o maior desempenho?",
+        "Calcule cada razão:\n- I: 50/85 ≈ **0,59**\n- II: 40/65 ≈ **0,62**\n- III: 20/65 ≈ **0,31**\n- IV: 30/40 = **0,75**\n- V: 48/90 ≈ **0,53**\n\nO maior desempenho é o do jogador **IV**. Resposta **D**.",
+        {"A": "I derrubou todos os pinos mais vezes (50), mas em 85 jogadas: razão ≈ 0,59.",
+         "B": "II tem o segundo maior desempenho (≈ 0,62), abaixo de IV.",
+         "C": "III tem o menor desempenho (≈ 0,31).",
+         "E": "V tem muitos acertos (48), mas em 90 jogadas: razão ≈ 0,53."},
+        "Não compare só o número de acertos: divida acertos por jogadas para cada jogador.\n\nUma razão compara uma parte com o total.",
+        recs(154),
+        [cl(MAT, NUM, "razões e proporções", "Comparação de razões (desempenho)"),
+         cl(MAT, NUM, "operações em conjuntos numéricos (naturais, inteiros, racionais e reais)", "Frações e decimais")],
+        prof(154,
+             "comparar razões para identificar o maior desempenho.",
+             "o critério está definido no enunciado e IV tem uma razão fácil (3/4).",
+             "não se deixar levar pelo maior número absoluto de acertos (I e V).",
+             "A H17 pede analisar informações envolvendo a variação de grandezas como recurso para a construção de argumentação; aqui o passo decisivo é argumentar com a razão acertos/jogadas, e não com o número de acertos, para comparar os jogadores."),
+        "Peça que a turma compare estatísticas de esportes (aproveitamento de arremessos, de pênaltis) e discuta por que o percentual é mais justo que o total.",
+        "Estatísticas de aproveitamento são usadas em todos os esportes, como o percentual de acertos de lances livres no basquete.",
+        recsp(154),
+        fontes(154)),
+    155: mc(
+        "Numa competição, vence quem tiver a maior **média ponderada** entre química (peso **4**) e física (peso **6**). As notas são inteiras. Quadro:\n- Candidato I: química 20, física 23\n- Candidato II: química **X** (ainda não feita), física 25\n- Candidato III: química 21, física 18\n\nA pergunta: qual é a menor nota de química que o candidato II precisa tirar para vencer?",
+        "1. Média de I: (4 × 20 + 6 × 23) ÷ 10 = (80 + 138) ÷ 10 = **21,8**.\n2. Média de III: (4 × 21 + 6 × 18) ÷ 10 = (84 + 108) ÷ 10 = **19,2**.\n3. II precisa superar 21,8: (4X + 6 × 25) ÷ 10 > 21,8 → 4X + 150 > 218 → 4X > 68 → **X > 17**.\n4. Com X = 17, a média de II seria exatamente 21,8 (empate, não vence). A menor nota inteira que vence é **18** (média 22,2).\n\nResposta **A**.",
+        {"B": "19 resulta de usar média **simples**: (X + 25) ÷ 2 > (20 + 23) ÷ 2 = 21,5 → X > 18 → X = 19. Ignora os pesos 4 e 6.",
+         "C": SEMORIGEM,
+         "D": SEMORIGEM,
+         "E": SEMORIGEM},
+        "Calcule a média ponderada do candidato que está na frente. Depois monte a inequação para II passar dessa média.\n\nMédia ponderada: multiplique cada nota pelo peso, some e divida pela soma dos pesos.",
+        recs(155),
+        [cl(MAT, EST, "medidas de tendência central (médias, moda e mediana)", "Média ponderada"),
+         cl(MAT, ALG, "equações e inequações", "Inequação do 1.º grau: 4X + 150 > 218")],
+        prof(155,
+             "usar a média ponderada para calcular a nota mínima necessária para vencer.",
+             "as contas são pequenas e o quadro é claro.",
+             "usar os pesos e perceber que a vitória exige média maior (não igual); quem empata em 17 ou usa média simples erra.",
+             "A H30 pede avaliar propostas de intervenção na realidade utilizando conhecimentos de estatística e probabilidade; aqui o passo decisivo é avaliar a situação do candidato II com a média ponderada e concluir que ele precisa de nota maior que 17, ou seja, 18."),
+        "Peça que os alunos calculem a média ponderada das próprias notas com os pesos da escola e descubram quanto precisam tirar na próxima prova para atingir uma meta.",
+        "O próprio SISU usa pesos diferentes para cada área do ENEM conforme o curso, e saber calcular média ponderada ajuda a escolher a opção.",
+        recsp(155),
+        fontes(155)),
+}
+
+salvar(PROVA, {str(k): v for k, v in F.items()})  # o JSON guarda chaves em texto
