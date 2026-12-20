@@ -17,6 +17,13 @@ os anos, o texto depois da alternativa E que volta à margem passa para a quest�
 
 **Próximo passo exato:** ordem da Roberta (20/12): (1) tipo `segunda` — FEITO; (2) defeitos de 2010 (pendência 4),
 sem mudar o resultado de 2011 em diante; (3) textos compartilhados de 1998-2008 (pendência 1).
+Plano da etapa 2 (2010), ainda não começado: consertar no `extrair_prova_regular.py` os 4 defeitos do pedido da
+correção — (a) 2ª linha da alternativa indo para a seguinte, (b) "Rascunho" na alternativa E, (c) "_" de linha
+sublinhada no texto, (d) rodapé e números soltos — só nos perfis de 2010 ("2010a", "2010b", "2010r", com
+`ate_ano` 2010), testar num caderno de 2010 e comparar com `scripts/ferramentas/comparar_extracao` em 2011+
+(nenhuma questão pode mudar). Ao terminar, marcar "pronto para correção" no pedido de 2010.
+Também aberto (correção, 20/12): 2009 regular D1 págs. 16 e 25 lidas como 1 coluna e a faixa "Questão N" como
+1ª figura em 53 questões de 2009 (entrada "Pedido da sessão correção (20/12/2026): 2009" abaixo).
 
 **Pendências da back (sugestão de ordem):**
 1. 1998-2008: montar os textos compartilhados ("Texto para as questões ...", 2005-2008), hoje só ligados por id
