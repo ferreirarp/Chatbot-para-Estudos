@@ -2996,5 +2996,567 @@
    "https://plataformaassaad.com.br/?p=27802",
    "https://descomplica.com.br/gabarito-enem/questoes/2014-segunda-aplicacao/segundo-dia"
   ]
+ },
+ "136": {
+  "enunciado": "Cinco atletas disputam a medalha de ouro no salto em distância; ela vai para o atleta **mais regular** numa série de três saltos. Quadro (saltos em metros; média; mediana; desvio padrão):\n\n- I: 2,9; 3,4; 3,1 — média 3,1; mediana 3,1; desvio 0,25\n- II: 3,3; 2,8; 3,6 — média 3,2; mediana 3,3; desvio 0,40\n- III: 3,6; 3,3; 3,3 — média 3,4; mediana 3,3; desvio **0,17**\n- IV: 2,3; 3,3; 3,4 — média 3,0; mediana 3,3; desvio 0,60\n- V: 3,7; 3,5; 2,2 — média 3,1; mediana 3,5; desvio 0,81\n\nA pergunta: quem ganhou a medalha de ouro?",
+  "correta": "**Regularidade** é ter resultados parecidos entre si, com pouca variação. A medida que indica isso é o **desvio padrão**: quanto **menor**, mais regular. O menor desvio é o do atleta **III** (0,17). Resposta **C**.",
+  "distratores": {
+   "A": "O atleta I tem média igual à mediana, mas seu desvio padrão (0,25) é maior que o do III.",
+   "B": "O atleta II tem desvio padrão 0,40, maior que o do III.",
+   "D": "O atleta IV tem desvio padrão 0,60; seus saltos variam bastante (de 2,3 a 3,4).",
+   "E": "O atleta V tem a maior mediana (3,5), mas também o maior desvio padrão (0,81): é o menos regular."
+  },
+  "dica": "Qual medida do quadro mostra se os saltos ficaram parecidos entre si? Ela deve ser grande ou pequena?",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 136 do 2º dia do ENEM 2014, 2ª aplicação (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2014-segunda-aplicacao/segundo-dia/em-uma-escola-cinco-atletas-disputam-medalha-de-ouro-em-uma-competicao-de-salto-em-distancia/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos de estatística e probabilidade",
+    "topico": "desvios e variância",
+    "subtopico": "Desvio padrão como medida de regularidade"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos de estatística e probabilidade",
+    "topico": "medidas de tendência central (médias, moda e mediana)",
+    "subtopico": "Média e mediana no quadro de saltos"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** usar o desvio padrão para identificar o atleta mais regular.\n\n**O que facilita:** o quadro já traz o desvio padrão calculado.\n\n**O que dificulta:** E atrai quem escolhe a maior mediana, e o aluno precisa saber que regularidade se mede pela dispersão.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.",
+   "em_sala": "Peça que a turma meça três vezes o tempo de uma tarefa simples, calcule o desvio padrão de cada aluno e veja quem foi mais regular.",
+   "atualidades": "O desvio padrão é usado no controle de qualidade de fábricas para verificar se os produtos saem com medidas regulares.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 136 do 2º dia do ENEM 2014, 2ª aplicação (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2014-segunda-aplicacao/segundo-dia/em-uma-escola-cinco-atletas-disputam-medalha-de-ouro-em-uma-competicao-de-salto-em-distancia/",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Resolução comentada da questão 136, ENEM PPL 2014 (Plataforma Assaad)",
+     "url": "https://plataformaassaad.com.br/?p=27804",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2014-segunda-aplicacao/segundo-dia/em-uma-escola-cinco-atletas-disputam-medalha-de-ouro-em-uma-competicao-de-salto-em-distancia/",
+   "https://plataformaassaad.com.br/?p=27804",
+   "https://descomplica.com.br/gabarito-enem/questoes/2014-segunda-aplicacao/segundo-dia"
+  ]
+ },
+ "137": {
+  "enunciado": "A molécula de **hexafluoreto de enxofre** (SF₆) tem forma de octaedro: o enxofre fica no centro, e seis átomos de flúor ficam nos vértices (um em cima, um embaixo e quatro ao redor, no plano do meio). O ângulo entre ligações vizinhas é 90°. Um olho desenhado acima da molécula indica a vista de cima.\n\nA pergunta: qual figura mostra a vista superior da molécula?",
+  "correta": "Olhando de cima:\n- os **quatro flúor do plano do meio** aparecem em cruz ao redor do enxofre;\n- o **flúor de cima** fica exatamente sobre o enxofre, e aparece **sobreposto** a ele, no centro;\n- o **flúor de baixo** fica escondido embaixo do enxofre.\nA figura com a cruz de quatro átomos e um átomo menor sobre o central é a **B**. Resposta **B**.",
+  "distratores": {
+   "A": "Mostra só o enxofre e os quatro flúor do meio, sem o flúor de cima, que deveria aparecer sobre o centro.",
+   "C": "Mostra ligações entre os flúor, que não existem: os flúor só se ligam ao enxofre.",
+   "D": "Mostra seis flúor ao redor do enxofre, como se a molécula fosse plana.",
+   "E": "Mostra seis flúor ligados entre si numa espécie de prisma, o que não é a vista de cima de um octaedro."
+  },
+  "dica": "Quantos flúor ficam no plano do meio? E onde ficam os outros dois quando se olha de cima?",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 137 do 2º dia do ENEM 2014, 2ª aplicação (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2014-segunda-aplicacao/segundo-dia/figura-e-uma-representacao-tridimensional-da-molecula-hexafluoreto-de-enxofre/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos geométricos",
+    "topico": "características das figuras geométricas planas e espaciais",
+    "subtopico": "Octaedro e vista superior (projeção ortogonal)"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos geométricos",
+    "topico": "posições de retas",
+    "subtopico": "Ligações perpendiculares e sobreposição na projeção"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** identificar a vista superior de um sólido (octaedro) a partir de sua representação em perspectiva.\n\n**O que facilita:** a figura indica com um olho de onde se observa a molécula.\n\n**O que dificulta:** A atrai quem esquece que o átomo de cima aparece sobreposto ao central na vista superior.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.",
+   "em_sala": "Monte um octaedro com bolinhas de isopor e palitos e peça que a turma desenhe as vistas de cima, de frente e de lado.",
+   "atualidades": "O hexafluoreto de enxofre é usado como isolante em equipamentos elétricos de alta tensão e é um gás de efeito estufa muito potente.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 137 do 2º dia do ENEM 2014, 2ª aplicação (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2014-segunda-aplicacao/segundo-dia/figura-e-uma-representacao-tridimensional-da-molecula-hexafluoreto-de-enxofre/",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Resolução comentada da questão 137, ENEM PPL 2014 (Plataforma Assaad)",
+     "url": "https://plataformaassaad.com.br/?p=27807",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2014-segunda-aplicacao/segundo-dia/figura-e-uma-representacao-tridimensional-da-molecula-hexafluoreto-de-enxofre/",
+   "https://plataformaassaad.com.br/?p=27807",
+   "https://descomplica.com.br/gabarito-enem/questoes/2014-segunda-aplicacao/segundo-dia"
+  ]
+ },
+ "138": {
+  "enunciado": "Um cubo ABCDEFGH é cortado por um plano perpendicular às faces de cima (ABCD) e de baixo (EFGH), que passa pelos **pontos médios I e J** das arestas CD e BC. Retira-se o prisma triangular IJCLKG (o \"canto\" do cubo), e sobra o prisma **ABJIDEFKLH**.\n\nA pergunta: qual figura é a planificação da superfície do prisma que sobrou?",
+  "correta": "O prisma que sobrou tem:\n- **duas bases iguais em forma de pentágono** (o quadrado de cima e o de baixo, cada um sem o canto triangular);\n- **cinco faces laterais retangulares**: duas do tamanho da face inteira do cubo (AB e AD), duas com metade da largura (BJ e DI) e uma com largura igual à diagonal do corte (IJ), um pouco maior que a metade.\nA planificação correta tem esses cinco retângulos lado a lado, na ordem certa, e os dois pentágonos presos em posições que, ao dobrar, caem como topo e base. É a figura **E**. Resposta **E**.",
+  "distratores": {
+   "A": "Os dois pentágonos estão do mesmo lado (em cima) da faixa de retângulos: ao dobrar, os dois iriam para a mesma base e a outra ficaria aberta.",
+   "B": "Os dois pentágonos estão do mesmo lado (embaixo) da faixa: ao dobrar, os dois iriam para a mesma base e a outra ficaria aberta.",
+   "C": "Ao dobrar, os lados dos pentágonos não coincidem, na ordem certa, com as larguras dos retângulos (duas faces inteiras, duas de meia largura e a do corte).",
+   "D": "Ao dobrar, os lados dos pentágonos não coincidem, na ordem certa, com as larguras dos retângulos (duas faces inteiras, duas de meia largura e a do corte)."
+  },
+  "dica": "Quantas faces laterais o prisma tem? Quais delas são inteiras, quais são metade e qual é a do corte?",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 138 do 2º dia do ENEM 2014, 2ª aplicação (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2014-segunda-aplicacao/segundo-dia/corta-se-um-cubo-abcdefgh-por-um-plano-ortogonal-faces-abcd-e-efgh-que-contem-os-pontos-medios/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos geométricos",
+    "topico": "características das figuras geométricas planas e espaciais",
+    "subtopico": "Planificação de prisma de base pentagonal"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos geométricos",
+    "topico": "comprimentos, áreas e volumes",
+    "subtopico": "Pontos médios e corte de um cubo"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** identificar a planificação de um prisma obtido pelo corte de um cubo.\n\n**O que facilita:** as bases pentagonais aparecem em todas as alternativas, o que ajuda a reconhecer o sólido.\n\n**O que dificulta:** é preciso imaginar a dobra de cada planificação, comparando larguras e posições das faces.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.",
+   "em_sala": "Dê a cada aluno a planificação recortada e peça que monte o sólido; depois, compare com um cubo de papel cortado no canto.",
+   "atualidades": "A visualização de planificações é usada no desenho de embalagens, em que a caixa é impressa plana e depois dobrada.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 138 do 2º dia do ENEM 2014, 2ª aplicação (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2014-segunda-aplicacao/segundo-dia/corta-se-um-cubo-abcdefgh-por-um-plano-ortogonal-faces-abcd-e-efgh-que-contem-os-pontos-medios/",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Resolução comentada da questão 138, ENEM PPL 2014 (Plataforma Assaad)",
+     "url": "https://plataformaassaad.com.br/?p=27809",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2014-segunda-aplicacao/segundo-dia/corta-se-um-cubo-abcdefgh-por-um-plano-ortogonal-faces-abcd-e-efgh-que-contem-os-pontos-medios/",
+   "https://plataformaassaad.com.br/?p=27809",
+   "https://descomplica.com.br/gabarito-enem/questoes/2014-segunda-aplicacao/segundo-dia"
+  ]
+ },
+ "139": {
+  "enunciado": "Gráfico das vendas de carros novos de uma concessionária no 2º semestre de 2012: julho **5**, agosto **6**, setembro **14**, outubro **35**, novembro **35**, dezembro **25**. O gerente fixou como meta para janeiro de 2013 vender **20% a mais que a média mensal** do semestre.\n\nA pergunta: qual é a quantidade mínima de carros a vender em janeiro?",
+  "correta": "1) Total do semestre: 5 + 6 + 14 + 35 + 35 + 25 = **120** carros.\n2) Média mensal: 120 ÷ 6 = **20** carros.\n3) 20% a mais: 20 × 1,2 = **24** carros. Resposta **D**.",
+  "distratores": {
+   "A": "Não identificamos a conta que leva a esse valor com os dados do enunciado.",
+   "B": "20 é a média mensal; faltou acrescentar os 20%.",
+   "C": "Não identificamos a conta que leva a esse valor com os dados do enunciado.",
+   "E": "30 é 20% a mais sobre dezembro (25 × 1,2), e não sobre a média do semestre."
+  },
+  "dica": "Some as vendas dos seis meses e divida por 6. Depois, acrescente 20%.",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 139 do 2º dia do ENEM 2014, 2ª aplicação (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2014-segunda-aplicacao/segundo-dia/apos-encerrar-o-periodo-de-vendas-de-2012-uma-concessionaria-fez-um-levantamento-das-vendas/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos de estatística e probabilidade",
+    "topico": "medidas de tendência central (médias, moda e mediana)",
+    "subtopico": "Média mensal de vendas"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "porcentagem e juros",
+    "subtopico": "Aumento de 20% sobre a média"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** calcular a média de dados de um gráfico e aplicar um aumento percentual.\n\n**O que facilita:** os valores estão escritos sobre as barras.\n\n**O que dificulta:** B e E correspondem a esquecer os 20% ou aplicá-los ao último mês.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.",
+   "em_sala": "Peça que a turma refaça a conta com a mediana em vez da média e discuta qual das duas seria uma meta mais realista.",
+   "atualidades": "Metas de vendas baseadas em médias de períodos anteriores são comuns no comércio, que costuma vender mais no fim do ano.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 139 do 2º dia do ENEM 2014, 2ª aplicação (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2014-segunda-aplicacao/segundo-dia/apos-encerrar-o-periodo-de-vendas-de-2012-uma-concessionaria-fez-um-levantamento-das-vendas/",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Resolução comentada da questão 139, ENEM PPL 2014 (Plataforma Assaad)",
+     "url": "https://plataformaassaad.com.br/?p=27811",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2014-segunda-aplicacao/segundo-dia/apos-encerrar-o-periodo-de-vendas-de-2012-uma-concessionaria-fez-um-levantamento-das-vendas/",
+   "https://plataformaassaad.com.br/?p=27811",
+   "https://descomplica.com.br/gabarito-enem/questoes/2014-segunda-aplicacao/segundo-dia"
+  ]
+ },
+ "140": {
+  "enunciado": "Uma loja dá brindes aos clientes conforme a ordem de chegada, em ciclo de seis: **bola, chaveiro, caneta, refrigerante, sorvete, CD**. O 1º cliente ganha bola, o 6º ganha CD, o 7º volta a ganhar bola, e assim por diante.\n\nA pergunta: que brinde recebe o milésimo cliente?",
+  "correta": "A sequência se repete a cada **6** clientes. Basta ver o **resto** da divisão de 1 000 por 6:\n1 000 = 6 × 166 + **4**.\nDepois de 166 ciclos completos (996 clientes), o 1 000º cliente é o **4º** do ciclo seguinte: **refrigerante**. Resposta **C**.",
+  "distratores": {
+   "A": "Bola corresponde a resto 1 (por exemplo, o 997º cliente).",
+   "B": "Caneta corresponde a resto 3 (o 999º cliente); é o erro de contar um a menos.",
+   "D": "Sorvete corresponde a resto 5.",
+   "E": "CD corresponde a resto 0, ou seja, a um número de clientes múltiplo de 6, e 1 000 não é."
+  },
+  "dica": "A cada quantos clientes os brindes se repetem? Qual é o resto de 1 000 dividido por esse número?",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 140 do 2º dia do ENEM 2014, 2ª aplicação (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2014-segunda-aplicacao/segundo-dia/uma-loja-decide-premiar-seus-clientes-cada-cliente-recebera-um-dos-seis-possiveis-brindes/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "sequências e progressões",
+    "subtopico": "Sequência periódica"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "divisibilidade",
+    "subtopico": "Resto da divisão por 6"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** usar o resto da divisão para localizar um termo numa sequência periódica.\n\n**O que facilita:** o ciclo de seis brindes é dado de forma explícita.\n\n**O que dificulta:** o aluno precisa interpretar corretamente o resto (resto 0 corresponde ao último do ciclo).\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.",
+   "em_sala": "Peça que a turma descubra o dia da semana de uma data futura usando o resto da divisão por 7.",
+   "atualidades": "Calendários, escalas de plantão e rodízios de carro usam a mesma ideia de sequência periódica.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 140 do 2º dia do ENEM 2014, 2ª aplicação (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2014-segunda-aplicacao/segundo-dia/uma-loja-decide-premiar-seus-clientes-cada-cliente-recebera-um-dos-seis-possiveis-brindes/",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Resolução comentada da questão 140, ENEM PPL 2014 (Plataforma Assaad)",
+     "url": "https://plataformaassaad.com.br/?p=27813",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2014-segunda-aplicacao/segundo-dia/uma-loja-decide-premiar-seus-clientes-cada-cliente-recebera-um-dos-seis-possiveis-brindes/",
+   "https://plataformaassaad.com.br/?p=27813",
+   "https://descomplica.com.br/gabarito-enem/questoes/2014-segunda-aplicacao/segundo-dia"
+  ]
+ },
+ "141": {
+  "enunciado": "Meninos de 9 a 13 anos devem ingerir **pelo menos 8 mg de ferro** por dia. Tabela (ferro em 100 g): coração de frango 6,5 mg; sardinha em conserva 3,5; amêndoa 3,1; caldo de cana 2,3; lentilha 1,5; batata-doce 1,5; feijão carioca 1,3; filé de frango 0,3. Cada **porção** tem 100 g e cada **copo**, 50 g. Cardápios:\n\n- **1:** 2 porções de feijão carioca, 1 de coração de frango, 1 de amêndoa.\n- **2:** 2 copos de caldo de cana, 1 porção de sardinha, 2 porções de feijão carioca.\n- **3:** 2 porções de lentilha, 3 de filé de frango, 2 de batata-doce.\n\nA pergunta: quais cardápios garantem o mínimo de ferro?",
+  "correta": "- **Cardápio 1:** 2 × 1,3 + 6,5 + 3,1 = **12,2 mg** (atende).\n- **Cardápio 2:** 2 copos de 50 g = 100 g de caldo de cana → 2,3; mais 3,5 + 2 × 1,3 = **8,4 mg** (atende).\n- **Cardápio 3:** 2 × 1,5 + 3 × 0,3 + 2 × 1,5 = **6,9 mg** (não atende).\nA diretora pode escolher o cardápio **1 ou 2**. Resposta **D**.",
+  "distratores": {
+   "A": "O cardápio 2 também atinge o mínimo (8,4 mg).",
+   "B": "O cardápio 1 também atinge o mínimo (12,2 mg).",
+   "C": "O cardápio 3 tem só 6,9 mg, abaixo dos 8 mg.",
+   "E": "O cardápio 3 não atinge o mínimo."
+  },
+  "dica": "Calcule o ferro de cada cardápio. Atenção: o copo tem 50 g, metade dos 100 g da tabela.",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 141 do 2º dia do ENEM 2014, 2ª aplicação (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2014-segunda-aplicacao/segundo-dia/o-ferro-e-um-mineral-fundamental-para-que-celulas-mantenham-seu-bom-funcionamento/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "operações em conjuntos numéricos (naturais, inteiros, racionais e reais)",
+    "subtopico": "Soma de quantidades de ferro com decimais"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "desigualdades",
+    "subtopico": "Critério \"pelo menos 8 mg\""
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** calcular a quantidade de ferro de cada cardápio e comparar com o mínimo recomendado.\n\n**O que facilita:** as contas usam números decimais simples.\n\n**O que dificulta:** é preciso lembrar que o copo tem 50 g e conferir os três cardápios.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.",
+   "em_sala": "Peça que a turma monte um cardápio próprio com os alimentos da tabela que atinja pelo menos 8 mg de ferro.",
+   "atualidades": "A anemia por falta de ferro segue entre as carências nutricionais mais comuns em crianças no Brasil, e o feijão é uma das principais fontes de ferro na dieta brasileira.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 141 do 2º dia do ENEM 2014, 2ª aplicação (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2014-segunda-aplicacao/segundo-dia/o-ferro-e-um-mineral-fundamental-para-que-celulas-mantenham-seu-bom-funcionamento/",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Resolução comentada da questão 141, ENEM PPL 2014 (Plataforma Assaad)",
+     "url": "https://plataformaassaad.com.br/?p=27833",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2014-segunda-aplicacao/segundo-dia/o-ferro-e-um-mineral-fundamental-para-que-celulas-mantenham-seu-bom-funcionamento/",
+   "https://plataformaassaad.com.br/?p=27833",
+   "https://descomplica.com.br/gabarito-enem/questoes/2014-segunda-aplicacao/segundo-dia"
+  ]
+ },
+ "142": {
+  "enunciado": "Uma rede social mostra o **índice de popularidade**: a razão entre o número de admiradores e o número de visitantes do perfil. O índice de um estudante é **0,3121212...**\n\nA pergunta: que quantidades relativas de admiradores e visitantes esse índice revela?",
+  "correta": "É preciso transformar a **dízima periódica** em fração. Em 0,3121212..., o \"3\" não se repete e o \"12\" se repete.\n- Fração geratriz: (312 − 3) ÷ 990 = 309 ÷ 990.\n- Simplificando por 3: **103/330**.\nOu seja, **103 admiradores em cada 330 visitantes**. Resposta **A**.",
+  "distratores": {
+   "B": "104/333 = 0,312312..., em que se repete \"312\", e não \"12\".",
+   "C": "104/3 333 = 0,0312..., dez vezes menor que o índice.",
+   "D": "139/330 = 0,42121..., que não é o índice dado.",
+   "E": "1 039/3 330 = 0,312012..., em que se repete \"012\", e não \"12\"."
+  },
+  "dica": "Qual parte da dízima se repete? Monte a fração geratriz e simplifique.",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 142 do 2º dia do ENEM 2014, 2ª aplicação (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2014-segunda-aplicacao/segundo-dia/um-estudante-se-cadastrou-numa-rede-social-na-internet-que-exibe-o-indice-de-popularidade-usuario/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "operações em conjuntos numéricos (naturais, inteiros, racionais e reais)",
+    "subtopico": "Dízima periódica composta e fração geratriz"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "razões e proporções",
+    "subtopico": "Índice como razão entre admiradores e visitantes"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** converter uma dízima periódica composta em fração e interpretá-la como razão.\n\n**O que facilita:** basta dividir 103 por 330 na calculadora (ou à mão) para conferir as alternativas.\n\n**O que dificulta:** a fração geratriz de dízima composta é pouco praticada, e B e E imitam o começo da dízima.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.",
+   "em_sala": "Peça que a turma divida, à mão, cada fração das alternativas e veja qual produz exatamente 0,3121212...",
+   "atualidades": "Índices de engajamento em redes sociais também são razões, como curtidas divididas por visualizações.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 142 do 2º dia do ENEM 2014, 2ª aplicação (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2014-segunda-aplicacao/segundo-dia/um-estudante-se-cadastrou-numa-rede-social-na-internet-que-exibe-o-indice-de-popularidade-usuario/",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Resolução comentada da questão 142, ENEM PPL 2014 (Plataforma Assaad)",
+     "url": "https://plataformaassaad.com.br/?p=27835",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2014-segunda-aplicacao/segundo-dia/um-estudante-se-cadastrou-numa-rede-social-na-internet-que-exibe-o-indice-de-popularidade-usuario/",
+   "https://plataformaassaad.com.br/?p=27835",
+   "https://descomplica.com.br/gabarito-enem/questoes/2014-segunda-aplicacao/segundo-dia"
+  ]
+ },
+ "143": {
+  "enunciado": "Uma fábrica vende rapaduras em caixas de **25 cm × 10 cm × 15 cm**. O lote mínimo é um agrupamento de **125 caixas** (a figura mostra um bloco de 5 × 5 × 5 caixas).\n\nA pergunta: qual é o volume do lote mínimo?",
+  "correta": "1) Volume de uma caixa: 25 × 10 × 15 = **3 750 cm³**.\n2) Volume do lote: 3 750 × 125 = **468 750 cm³**. Resposta **D**.",
+  "distratores": {
+   "A": "3 750 cm³ é o volume de uma caixa só.",
+   "B": "18 750 cm³ é o volume de 5 caixas (uma fileira).",
+   "C": "93 750 cm³ é o volume de 25 caixas (uma camada).",
+   "E": "2 343 750 cm³ seria o volume de 625 caixas (5 vezes o lote)."
+  },
+  "dica": "Calcule o volume de uma caixa e multiplique pelo número de caixas do lote.",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 143 do 2º dia do ENEM 2014, 2ª aplicação (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2014-segunda-aplicacao/segundo-dia/uma-fabrica-de-rapadura-vende-seus-produtos-empacotados-em-uma-caixa-com-seguintes-dimensoes/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos geométricos",
+    "topico": "comprimentos, áreas e volumes",
+    "subtopico": "Volume de paralelepípedo e de um agrupamento de caixas"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** calcular o volume de um agrupamento de caixas em forma de paralelepípedo.\n\n**O que facilita:** as contas são diretas e o número de caixas é dado.\n\n**O que dificulta:** as alternativas erradas correspondem a volumes de partes do lote (uma caixa, uma fileira, uma camada).\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.",
+   "em_sala": "Peça que a turma calcule as medidas externas do bloco de 5 × 5 × 5 caixas e confira o volume por esse outro caminho.",
+   "atualidades": "A rapadura é produzida em engenhos do Nordeste e de Minas Gerais e foi incluída em programas de merenda escolar em alguns estados.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 143 do 2º dia do ENEM 2014, 2ª aplicação (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2014-segunda-aplicacao/segundo-dia/uma-fabrica-de-rapadura-vende-seus-produtos-empacotados-em-uma-caixa-com-seguintes-dimensoes/",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Resolução comentada da questão 143, ENEM PPL 2014 (Plataforma Assaad)",
+     "url": "https://plataformaassaad.com.br/?p=27837",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2014-segunda-aplicacao/segundo-dia/uma-fabrica-de-rapadura-vende-seus-produtos-empacotados-em-uma-caixa-com-seguintes-dimensoes/",
+   "https://plataformaassaad.com.br/?p=27837",
+   "https://descomplica.com.br/gabarito-enem/questoes/2014-segunda-aplicacao/segundo-dia"
+  ]
+ },
+ "144": {
+  "enunciado": "Uma concessionária vende as marcas A, B e C, que respondem por **50%, 30% e 20%** da arrecadação. O faturamento médio mensal é **R$ 150 000,00**. Depois de uma campanha, espera-se aumento de **20%, 30% e 10%** na arrecadação de A, B e C.\n\nA pergunta: qual passará a ser o faturamento médio mensal?",
+  "correta": "1) Parte de cada marca hoje: A = 75 000; B = 45 000; C = 30 000.\n2) Depois do aumento: A = 75 000 × 1,2 = 90 000; B = 45 000 × 1,3 = 58 500; C = 30 000 × 1,1 = 33 000.\n3) Total: 90 000 + 58 500 + 33 000 = **R$ 181 500,00**. Resposta **B**.",
+  "distratores": {
+   "A": "R$ 180 000,00 aplica 20% sobre o total, como se todas as marcas tivessem o aumento de A.",
+   "C": "Não identificamos a conta que leva a esse valor com os dados do enunciado.",
+   "D": "R$ 240 000,00 soma os três aumentos (20% + 30% + 10% = 60%) e os aplica ao total.",
+   "E": "R$ 257 400,00 aplica os três aumentos em sequência ao total (150 000 × 1,2 × 1,3 × 1,1)."
+  },
+  "dica": "Calcule primeiro quanto cada marca arrecada hoje. Depois, aplique o aumento de cada uma e some.",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 144 do 2º dia do ENEM 2014, 2ª aplicação (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2014-segunda-aplicacao/segundo-dia/uma-concessionaria-de-automoveis-revende-atualmente-tres-marcas-de-veiculos-b-e-c/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "porcentagem e juros",
+    "subtopico": "Aumentos percentuais diferentes sobre as partes de um total"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** aplicar aumentos percentuais diferentes às partes de um faturamento e somar o resultado.\n\n**O que facilita:** as porcentagens de cada marca dão valores redondos.\n\n**O que dificulta:** D e E aplicam os aumentos ao total, erro comum com porcentagens.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.",
+   "em_sala": "Peça que a turma calcule o aumento percentual total (21%) e discuta por que ele não é a média simples dos três aumentos.",
+   "atualidades": "O mercado de veículos no Brasil oscila com juros e crédito, e as concessionárias acompanham o faturamento por marca.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 144 do 2º dia do ENEM 2014, 2ª aplicação (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2014-segunda-aplicacao/segundo-dia/uma-concessionaria-de-automoveis-revende-atualmente-tres-marcas-de-veiculos-b-e-c/",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Resolução comentada da questão 144, ENEM PPL 2014 (Plataforma Assaad)",
+     "url": "https://plataformaassaad.com.br/?p=27855",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2014-segunda-aplicacao/segundo-dia/uma-concessionaria-de-automoveis-revende-atualmente-tres-marcas-de-veiculos-b-e-c/",
+   "https://plataformaassaad.com.br/?p=27855",
+   "https://descomplica.com.br/gabarito-enem/questoes/2014-segunda-aplicacao/segundo-dia"
+  ]
+ },
+ "145": {
+  "enunciado": "Um lojista recebeu embalagens para montar. A planificação mostra **cinco retângulos** lado a lado e **dois pentágonos**, um em cima e outro embaixo da faixa de retângulos.\n\nA pergunta: depois de montada, quantas arestas tem a embalagem?",
+  "correta": "A planificação forma um **prisma de base pentagonal**. Arestas:\n- 5 no pentágono de cima;\n- 5 no pentágono de baixo;\n- 5 arestas laterais, ligando as duas bases.\nTotal: 5 + 5 + 5 = **15 arestas**. Resposta **D**.",
+  "distratores": {
+   "A": "10 é o número de vértices do prisma (ou só as arestas das duas bases).",
+   "B": "Não identificamos a conta que leva a esse valor com os dados do enunciado.",
+   "C": "Não identificamos a conta que leva a esse valor com os dados do enunciado.",
+   "E": "16 conta as arestas laterais como 6, contando duas vezes a aresta em que a faixa de retângulos se fecha."
+  },
+  "dica": "Que sólido se forma? Conte as arestas de cada base e as que ligam as bases.",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 145 do 2º dia do ENEM 2014, 2ª aplicação (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2014-segunda-aplicacao/segundo-dia/um-lojista-adquiriu-novas-embalagens-para-presentes-que-serao-distribuidas-aos-seus-clientes/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos geométricos",
+    "topico": "características das figuras geométricas planas e espaciais",
+    "subtopico": "Prisma pentagonal: planificação e número de arestas"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** identificar o prisma pentagonal pela planificação e contar suas arestas.\n\n**O que facilita:** a planificação é clássica e fácil de reconhecer.\n\n**O que dificulta:** ao contar na planificação, há o risco de contar duas vezes a aresta em que a faixa se fecha.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.",
+   "em_sala": "Peça que a turma confira a relação de Euler (V − A + F = 2) com o prisma pentagonal: 10 − 15 + 7 = 2.",
+   "atualidades": "Embalagens de presente em formatos variados são feitas a partir de planificações impressas em papelão.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 145 do 2º dia do ENEM 2014, 2ª aplicação (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2014-segunda-aplicacao/segundo-dia/um-lojista-adquiriu-novas-embalagens-para-presentes-que-serao-distribuidas-aos-seus-clientes/",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Resolução comentada da questão 145, ENEM PPL 2014 (Plataforma Assaad)",
+     "url": "https://plataformaassaad.com.br/?p=27840",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2014-segunda-aplicacao/segundo-dia/um-lojista-adquiriu-novas-embalagens-para-presentes-que-serao-distribuidas-aos-seus-clientes/",
+   "https://plataformaassaad.com.br/?p=27840",
+   "https://descomplica.com.br/gabarito-enem/questoes/2014-segunda-aplicacao/segundo-dia"
+  ]
  }
 }
