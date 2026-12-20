@@ -163,5 +163,8 @@
   - Lote 7 (Q146-155): `r2014reg_D2_lote07_Q146_155.py`. Descomplica e Assaad nas 10; contas refeitas em Python; nenhuma
     divergência de gabarito. Distratores sem origem identificada (a ficha diz isso): Q147 B, C, E; Q149 A, D; Q150 B; Q151 C;
     Q153 C, D, E; Q155 C, D, E.
-  - **Retomar aqui:** lote 8 (Q156-165) com `python3 scripts/fichas_enem/ver.py 2014-regular-D2-CD7 156 165`.
-    `MAT` e `SEMORIGEM` definidos no próprio lote (ver lote 7).
+  - Lote 8 (Q156-165): `r2014reg_D2_lote08_Q156_165.py`. Descomplica e Assaad nas 10; Agatha em 156 e 165. Contas refeitas
+    em Python; nenhuma divergência de gabarito. Q159 descartada da nota pelo INEP (TRI não convergiu); a grade quadrada dá 6
+    (fora das alternativas) e o gabarito 9 só sai com covas intercaladas, explicado na ficha. Distratores sem origem
+    identificada: Q159 A, B, E; Q162 D; Q163 A; Q164 C, E; Q165 B, E.
+  - **Retomar aqui:** lote 9 (Q166-175) com `python3 scripts/fichas_enem/ver.py 2014-regular-D2-CD7 166 175`.
