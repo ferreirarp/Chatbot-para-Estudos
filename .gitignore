@@ -4,3 +4,5 @@ data/enem/*/blocos/
 data/privado/
 data/banco_privado.js
 .claude/worktrees/
+# pacotes de imagens gerados por scripts/redacao/empacotar.py (~20 MB; não vão para o git)
+data/redacao/pacotes/

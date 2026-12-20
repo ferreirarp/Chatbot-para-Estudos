@@ -33,8 +33,7 @@ Também aberto (correção, 20/12): 2009 regular D1 págs. 16 e 25 lidas como 1 
    (`estruturar_questoes.py` não aceita os anos antigos).
 2. **FEITA em grande parte em 20/12** (entrada "20/12/2026 (back): 1998-2008, alternativas na mesma linha").
    2007 Q31-Q41 (divisão trocada) FEITO em 20/12 (entrada "20/12/2026 (back): 2007, divisória das colunas").
-   Sobram as 12 com "alternativa sem texto" (desenho): conferência à vista, não script. (por ano: 98 61/63, 99 54, 00 55, 01 60, 02 49,
-   03 60, 04 52, 05 45, 06 54, 07 53, 08 56) e as 7 "alternativa E longa".
+   Sobram as 12 com "alternativa sem texto" (desenho) e as 5 "alternativa E longa": conferência à vista, não script.
 3. **FEITO em 20/12** (aviso em `download.md`; pedido à front em `problemas-front-back.md`). Pedido da download (19/12): tipo de aplicação `segunda` ("2ª aplicação") para a 2016
    2ª aplicação (dez./2016), como a `terceira` de 2014; detalhes na entrada "pedido da download: aplicação
    nova para 2016 2ª aplicação" abaixo. O código ainda não tem `segunda`.
@@ -48,6 +47,15 @@ Também aberto (correção, 20/12): 2009 regular D1 págs. 16 e 25 lidas como 1 
 **Avisos:** `aplicar.py` não conhece `texto_base` nem `*_textos_base.json`. O banco salvo não foi regerado
 (fica para o fechamento da revisão). PDFs em `.cache/enem` (fora do git): 1998-2008 em `<ano>/<ano>_amarela.pdf`.
 `auditar_habilidade.py` (revisão) ainda lê o caminho antigo da matriz (pedido em `revisao.md`).
+
+## 20/12/2026 (back): 3 consertos pequenos de `problemas-front-back.md` (Back)
+- `.gitignore`: linha `data/redacao/pacotes/` (pacotes de imagens do `scripts/redacao/empacotar.py`).
+- `gerar_banco.py`: `completar_caminhos()` nas edições: figura com caminho relativo ganha `data/enem/<ano>/` e vira
+  aviso; figura citada que não existe também vira aviso. Hoje nenhuma das 1054 edições tem caminho relativo e
+  nenhuma figura falta: banco gerado idêntico ao anterior (6305 questões). Testado com edição de mentira.
+- `fichas_enem/regra10.py` (`checar`): "muito fácil (faixa "para não zerar")" era lido como "fácil" (o parêntese da
+  faixa saía junto com o da habilidade); agora vale a faixa entre aspas. 2018 PPL D1: avisos de nível 25 → 21; no
+  total 1044 → 1042 (2 fichas passam a mostrar a diferença real). As outras contagens do `checar` iguais.
 
 ## 20/12/2026 (back): 2007, divisória das colunas (resto da pendência 2)
 - 2007 p. 12, 13 e 14: o extrator antigo pegava a 1ª linha vertical alta perto do meio, que era a borda de um

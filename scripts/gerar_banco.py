@@ -209,6 +209,42 @@ def carregar_autorais(banco: list, textos_base: dict, matrizes: dict, avisos: li
             })
 
 
+def completar_caminhos(qid: str, ed: dict, avisos: list[str]) -> None:
+    """Figura citada numa edição com caminho relativo ("img/blocos/x.png") ganha o prefixo
+    data/enem/<ano>/, como as figuras da extração; sem isso a figura saía quebrada na página
+    (2021 reg D2 Q157). Avisa quando o arquivo citado não existe."""
+    ano = qid[:4] if qid[:4].isdigit() else None
+
+    def corrigir(c, onde):
+        if not isinstance(c, str) or not c or c.startswith(("data/", "http:", "https:")):
+            if isinstance(c, str) and c.startswith("data/") and not (RAIZ / c).exists():
+                avisos.append(f"edição de {qid}: figura não existe ({onde}: {c})")
+            return c
+        if not ano:
+            avisos.append(f"edição de {qid}: caminho relativo sem ano ({onde}: {c})")
+            return c
+        novo = f"data/enem/{ano}/{c}"
+        avisos.append(f"edição de {qid}: caminho relativo completado ({onde}: {c})")
+        if not (RAIZ / novo).exists():
+            avisos.append(f"edição de {qid}: figura não existe ({onde}: {novo})")
+        return novo
+
+    campos = ed.get("campos", {})
+    for i, b in enumerate(campos.get("blocos") or []):
+        if isinstance(b, dict) and b.get("tipo") == "figura":
+            b["imagem"] = corrigir(b.get("imagem"), f"bloco {i}")
+    if isinstance(campos.get("alternativas_imagem"), dict):
+        for L, c in campos["alternativas_imagem"].items():
+            campos["alternativas_imagem"][L] = corrigir(c, f"alternativa {L}")
+    if "imagem" in campos:
+        campos["imagem"] = corrigir(campos["imagem"], "imagem")
+    for chave, r in (ed.get("recortes") or {}).items():
+        if isinstance(r, dict) and "imagem" in r:
+            r["imagem"] = corrigir(r["imagem"], f"recorte {chave}")
+    if ed.get("imagem"):
+        ed["imagem"] = corrigir(ed["imagem"], "imagem da questão")
+
+
 def aplicar_edicoes(banco: list[dict], avisos: list[str]) -> None:
     """Edições feitas na interface e incorporadas por aplicar_edicoes.py."""
     arq = DADOS / "edicoes" / "edicoes.json"
@@ -221,6 +257,7 @@ def aplicar_edicoes(banco: list[dict], avisos: list[str]) -> None:
         if not q:
             avisos.append(f"edição de {qid}: questão não existe no banco")
             continue
+        completar_caminhos(qid, ed, avisos)
         for k, v in ed.get("campos", {}).items():
             q[k] = v
         if "enunciado" in ed.get("campos", {}):

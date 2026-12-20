@@ -89,6 +89,14 @@ def nivel_escrito(analise):
     """Nível de dificuldade escrito no parágrafo "Dados do INEP" (None se não houver)."""
     for p in analise.split("\n\n"):
         if p.lstrip().startswith("**Dados do INEP"):
+            # "muito fácil (faixa "para não zerar")": vale a faixa escrita entre aspas. Sem isso,
+            # o parêntese saía junto com o da habilidade e sobrava "fácil" (aviso falso)
+            faixa = re.search(r'faixa\s*["“]([^"”]+)["”]', p.lower())
+            if faixa:
+                nome = faixa.group(1).strip()
+                for w, n in _NIVEIS:
+                    if re.fullmatch(rf"{w}", nome):
+                        return n
             t = re.sub(r"\([^()]*\)", " ", p.lower())  # ignora o texto da habilidade entre parênteses
             achados = [(t.find(w), n) for w, n in _NIVEIS if re.search(rf"\b{w}\b", t)]
             return min(achados)[1] if achados else None
