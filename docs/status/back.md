@@ -7,12 +7,27 @@
    `data/enem/<ano>/regular_D1_CD1.json` com `area: null` (decisão da Roberta) e habilidade em `oficial/`.
    Ainda fora de `provas_liberadas.txt` (pedido à correção). Pedido à front em `problemas-front-back.md`.
 
+**Decisões da Roberta nesta sessão:** lista de provas liberadas no banco; várias matrizes (pasta
+`data/matrizes/`, campo `matriz`); extrator à parte para 1998-2008 (sem mudar o atual); prova de 1998-2008
+como `regular_D1_CD1` com `area: null`. Nada publicado.
+
+**Já feito (não refazer):** o conserto dos textos de apoio de 2001 no extrator antigo está PRONTO (20/12, commit
+"Extrator 1998-2008: texto de apoio antes do número..."): linha sem número abre a questão seguinte e, em todos
+os anos, o texto depois da alternativa E que volta à margem passa para a questão seguinte.
+
+**Próximo passo exato:** pendência 1 abaixo (textos compartilhados de 1998-2008).
+
 **Pendências da back (sugestão de ordem):**
 1. 1998-2008: montar os textos compartilhados ("Texto para as questões ...", 2005-2008), hoje só ligados por id
    (`estruturar_questoes.py` não aceita os anos antigos).
 2. 1998-2008: olhar as questões sem 5 alternativas no texto (por ano: 98 61/63, 99 54, 00 55, 01 60, 02 49,
    03 60, 04 52, 05 45, 06 54, 07 53, 08 56) e as 7 "alternativa E longa".
-3. Antigas do resumo anterior: divisória recusada (2011 D2 p. 4, 2013 PPL D2 p. 22, 2015 PPL D1 p. 28);
+3. **Pedido da download (19/12), NÃO feito:** tipo de aplicação `segunda` ("2ª aplicação") para a 2016
+   2ª aplicação (dez./2016), como a `terceira` de 2014; detalhes na entrada "pedido da download: aplicação
+   nova para 2016 2ª aplicação" abaixo. O código ainda não tem `segunda`.
+4. **Pedido da correção (19/12), NÃO feito:** defeitos recorrentes do extrator em 2010 (correção de 2010
+   parada esperando a back); entrada "Pedido da sessão correção (19/12/2026): 2010" abaixo.
+5. Antigas do resumo anterior: divisória recusada (2011 D2 p. 4, 2013 PPL D2 p. 22, 2015 PPL D1 p. 28);
    páginas sem linha divisória em 2011-2015; texto como figura sob "Questão N" (2010 2ª aplic. D1 Q58, D2 Q111).
 
 **Avisos:** `aplicar.py` não conhece `texto_base` nem `*_textos_base.json`. O banco salvo não foi regerado
