@@ -81,6 +81,11 @@ tela de redação avisar que o tema de 2008 é resumo nosso.
      redação) e do texto (+ Q03 Q09 Q16 Q19 Q30 Q33 Q39 Q42 Q46 Q58 Q60). Faixa "RASCUNHO" fora: 2006 Q20 Q27 Q55, 2007 Q12
      Q24, 2008 Q31 (2006 Q20 Q55, 2007 Q24 e 2008 Q31 ficaram só texto, sem imagem). 2007 Q37: resto mínimo do quadro no
      canto de baixo. **Ainda com a back:** alternativa E cortada e texto de apoio compartilhado (itens 2-4 do pedido).
+   - **20/12 (back): 1998-2008, 2ª parte (alternativa E cortada) PRONTA para correção.** Pé da imagem inteiro em 1998 Q02
+     Q05 Q08 Q15 Q23 Q25 Q29 Q32 Q35 Q38 Q41 Q49 Q53 Q55 Q57 Q59 Q62 Q63; 2002 Q02 Q04 Q05 Q11 Q13 Q19 Q27 Q35 Q40 Q47 Q56
+     Q59 Q63; 2005 Q06 Q12 Q15 Q24 Q36 Q39 Q42 Q49 Q52 Q57 Q60 Q63 (só a imagem mudou). 2005 Q26 agora tem a tabela e as 5
+     alternativas; Q27 sem o resto da Q26 (virou só texto). À mão: 2005 Q26 E = "R$ 230. Lâmpadas 0,10 6" (tirar
+     "Lâmpadas 0,10 6"). **Ainda com a back:** texto de apoio compartilhado (itens 3-4 do pedido).
 3. **Depois, 1998-2008** (`data/enem/<ano>/regular_D1_CD1.json`, ainda fora de `provas_liberadas.txt`): 665 de 693
    questões com 5 alternativas de texto. Conferir à vista as 12 com o alerta "alternativa sem texto" (alternativas em
    desenho) e as 5 com "alternativa E longa". Textos compartilhados de 2005-2008 em `*_textos_base.json`.

@@ -51,16 +51,19 @@ PERFIS = {
     # alt: como a letra da alternativa aparece ("parenteses" = "(A)"; "circulo" = fonte de letras em
     # círculo; "isolada" = letra sozinha com espaço largo depois)
     # 1998: o cabeçalho "ENEM/98" (texto e fios) vai de 19,8 a 45,5; o texto da prova começa em 53
-    1998: {"TOPO": 48, "BASE": 803, "X_ESQ": 28, "X_DIR": 566, "marca": (r"Helvetica-Bold", (10,), r"(\d{1,2})"), "alt": "parenteses"},
+    # BASE: a alternativa E da última linha da página desce até 803 (1998), 798 (2002) e 738 (2005); o pedaço
+    # que encosta na BASE perde 2 pt (MARGEM do segmentar). Rodapé: fio em 805 (1998), fio em 799,2 (2002),
+    # texto em 740,2 (2005).
+    1998: {"TOPO": 48, "BASE": 805, "X_ESQ": 28, "X_DIR": 566, "marca": (r"Helvetica-Bold", (10,), r"(\d{1,2})"), "alt": "parenteses"},
     1999: {"TOPO": 45, "BASE": 805, "X_ESQ": 22, "X_DIR": 575, "marca": (r"Arial-Bold", (12,), r"(\d{1,2})"), "alt": "parenteses"},
     2000: {"TOPO": 50, "BASE": 808, "X_ESQ": 22, "X_DIR": 575,
            "marca": (r"Franklin Gothic Heavy|Courier New", (12,), r"(\d{1,2})"), "alt": "parenteses"},
     # 2001: cada algarismo do número vem repetido 4 vezes ("8888" = 8; "22227777" = 27)
     2001: {"TOPO": 45, "BASE": 806, "X_ESQ": 24, "X_DIR": 570, "marca": (r"FuturaBdCnBT", (11, 12), r"(\d{4}|\d{8})"), "alt": "parenteses"},
-    2002: {"TOPO": 48, "BASE": 797, "X_ESQ": 24, "X_DIR": 570, "marca": (r"Arial,Bold", (18,), r"(\d{1,2})"), "alt": "parenteses"},
+    2002: {"TOPO": 48, "BASE": 800, "X_ESQ": 24, "X_DIR": 570, "marca": (r"Arial,Bold", (18,), r"(\d{1,2})"), "alt": "parenteses"},
     2003: {"TOPO": 68, "BASE": 777, "X_ESQ": 30, "X_DIR": 568, "marca": (r"GaramondITCbyBT-Bold", (11, 12), r"(\d{1,2})"), "alt": "parenteses"},
     2004: {"TOPO": 67, "BASE": 777, "X_ESQ": 34, "X_DIR": 562, "marca": (r"TimesNewRoman,Bold", (14,), r"(\d{1,2})\."), "alt": "parenteses"},
-    2005: {"TOPO": 38, "BASE": 738, "X_ESQ": 34, "X_DIR": 570, "marca": (r"Arial,Bold", (12,), r"(\d{1,2})"), "alt": "parenteses"},
+    2005: {"TOPO": 38, "BASE": 740, "X_ESQ": 34, "X_DIR": 570, "marca": (r"Arial,Bold", (12,), r"(\d{1,2})"), "alt": "parenteses"},
     2006: {"TOPO": 28, "BASE": 740, "X_ESQ": 27, "X_DIR": 568, "marca": "Questão", "alt": "isolada"},
     2007: {"TOPO": 28, "BASE": 740, "X_ESQ": 27, "X_DIR": 568, "marca": "Questão", "alt": "circulo"},
     2008: {"TOPO": 60, "BASE": 770, "X_ESQ": 28, "X_DIR": 566, "marca": "Questão", "alt": "circulo"},
@@ -324,9 +327,11 @@ def linhas_da_questao(pdf, q: dict, dividir: bool = True) -> list[dict]:
                 if len(partes) > 1:
                     for k, (l2, t2, x2) in enumerate(partes):
                         linhas.append({"texto": t2 if k else texto_ate(pg, ln, chars, partes, r),
-                                       "letra": l2 if k else letra, "ip": ip, "x0": x2, "top": ln["top"]})
+                                       "letra": l2 if k else letra, "ip": ip, "x0": x2, "top": ln["top"],
+                                       "bottom": ln["bottom"]})
                     continue
-            linhas.append({"texto": texto, "letra": letra, "ip": ip, "x0": c0["x0"], "top": ln["top"]})
+            linhas.append({"texto": texto, "letra": letra, "ip": ip, "x0": c0["x0"], "top": ln["top"],
+                           "bottom": ln["bottom"]})
     return linhas
 
 
@@ -381,7 +386,7 @@ def fim_das_alternativas(pdf, q: dict) -> dict | None:
     """Primeira linha depois da alternativa E que volta para a margem da letra (as linhas de
     continuação da alternativa ficam recuadas). Daí em diante o texto é da questão seguinte
     (texto de apoio dela, com ou sem título "Texto para as questões ..."). None se não houver."""
-    atual, x_letra = None, None
+    atual, x_letra, base_e = None, None, (-1, 0.0)  # base_e: (página, base) da linha da E
     # linhas quebradas nas letras do meio ("(A) 1. (B) 2. ... (E) 5." numa linha: o texto
     # da linha seguinte, na margem, já é da questão seguinte; 2000 Q45 e Q51). Os rótulos
     # A-E de desenho de 2006 (Q10) não quebram a linha (fonte da letra, FONTE_LETRA).
@@ -390,11 +395,15 @@ def fim_das_alternativas(pdf, q: dict) -> dict | None:
         if letra and (atual is None and letra == "A" or atual and ord(letra) == ord(atual) + 1):
             # margem = a letra mais à esquerda (com as letras na mesma linha, a E fica no meio)
             atual, x_letra = letra, ln["x0"] if x_letra is None else min(x_letra, ln["x0"])
+            base_e = (ln["ip"], ln["bottom"]) if letra == "E" else base_e
             continue
         # linha que começa com letra de alternativa (cópia da linha "(A) 1. (B) 2. ...", 2000
         # Q44) não é o começo da questão seguinte
         # e linha sem palavras (índices "1 2 1 3" de uma fórmula, 2004 Q38) também não
+        # e linha ao lado da alternativa E (tabela à esquerda das alternativas, 2005 Q26: a linha
+        # "Lâmpadas" começa na altura da E) ainda é da questão: só vale o que começa abaixo dela
         if atual == "E" and ln["x0"] <= x_letra + 3 and not letra \
+                and (ln["ip"] != base_e[0] or ln["top"] >= base_e[1] - 1) \
                 and sum(ch.isalpha() for ch in ln["texto"]) >= 3:
             return ln
     return None

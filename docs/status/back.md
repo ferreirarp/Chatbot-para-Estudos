@@ -5,7 +5,7 @@
 1. ~~2010~~ **PRONTO em 20/12** (entrada "2010: faixa cinza do Questão N" abaixo). Sobrou, com outra causa: 5 questões
    inteiras (texto + figura) numa imagem só (regular D2 Q160 Q162 Q164 Q173; 2ª apl. D1 Q060) e 2ª apl. D2 Q111.
 2. 1998-2008: **1ª parte PRONTA em 20/12** (cabeçalho "ENEM/98" + Q01 com a redação; faixa "RASCUNHO" de 2006-2008;
-   entrada abaixo). Faltam, em rodadas separadas: alternativa E cortada; texto de apoio compartilhado. Pedido original:
+   entrada abaixo). **2ª parte (alternativa E cortada) PRONTA em 20/12.** Falta: texto de apoio compartilhado. Pedido original:
    "Pedido da correção (20/12/2026): 1998-2008" (logo abaixo): recorte da imagem da questão — faixa "ENEM/98" no topo
    (1998), alternativa E cortada embaixo, texto de apoio compartilhado só na 1ª questão (e o da seguinte no pé da
    anterior), faixa "RASCUNHO" no recorte (2006-2008). 1998 PARADA.
@@ -29,8 +29,8 @@ Ao terminar cada um: marcar "pronto para correção" em `docs/status/correcao.md
 extrator à parte para 1998-2008; prova de 1998-2008 como `regular_D1_CD1` com `area: null`; ordem de 20/12 (segunda →
 2010 → textos de 1998-2008) cumprida; back parada no fim de 20/12.
 
-**Próximo passo exato:** 2010 e a 1ª parte de 1998-2008 feitos em 20/12. Com o sim da Roberta: 1998-2008, alternativa E
-cortada (1998 Q02 Q23 Q29 Q32 Q55; 2002 Q13 Q35; 2005 Q26 Q36); depois o texto de apoio compartilhado.
+**Próximo passo exato:** 2010 e as partes 1 e 2 de 1998-2008 feitas em 20/12. Com o sim da Roberta: 1998-2008, texto de
+apoio compartilhado (itens 3 e 4 do pedido: o da questão seguinte no pé da anterior; o compartilhado não ligado).
 Depois (a Roberta decide): as 5 questões de 2010 inteiras numa imagem só.
 
 **Outras pendências da back (grandes, em anos já corrigidos à mão; a Roberta decide):** divisória recusada (2011 D2
@@ -45,6 +45,17 @@ com o gabarito tirado do JSON atual para 2009-2011 em vez dos microdados).
 **Avisos:** `aplicar.py` não conhece `texto_base` nem `*_textos_base.json`. O banco salvo não foi regerado (fica para o
 fechamento da revisão). PDFs em `.cache/enem` (fora do git; baixar com `scripts/ferramentas/baixar_provas.py`; 1998-2008
 em `<ano>/<ano>_amarela.pdf`). `auditar_habilidade.py` (revisão) ainda lê o caminho antigo da matriz (pedido em `revisao.md`).
+
+## 20/12/2026 (back): 1998-2008, 2ª parte (alternativa E cortada embaixo) — PRONTO para correção
+- Causas (`extrair_prova_antiga.py`): (1) a E da última linha da página desce até 803 (1998), 798 (2002) e 738 (2005); a
+  `BASE` era 803/797/738 e o pedaço que encosta nela perde 2 pt (`MARGEM` do `segmentar`). `BASE` → 805/800/740, logo
+  acima do rodapé (fio em 805; fio em 799,2; texto em 740,2). (2) 2005 Q26: tabela ao lado das alternativas; a linha
+  "Lâmpadas" (na altura da E) era lida como início da Q27. `fim_das_alternativas()` agora só aceita a sobra que começa
+  abaixo da linha da E na mesma página (as linhas de `linhas_da_questao()` ganharam `bottom`).
+- Resultado (1998-2008 inteiros, antigo × novo): 45 questões; 43 só ganham 2-3 pt no pé da imagem (as do pé da página;
+  conferido à vista: E inteira, sem rodapé). Texto: 2005 Q26 com as 5 alternativas (era 4) e Q27 começando em "As
+  cobras..." (virou só texto; imagem apagada). 1999-2001, 2003-2004, 2006-2008 idênticos. Verificador 594 → 593.
+- À mão: 2005 Q26 E = "R$ 230. Lâmpadas 0,10 6" (a linha da tabela ao lado entra no texto da alternativa).
 
 ## 20/12/2026 (back): 1998-2008, 1ª parte (cabeçalho de 1998, Q01 com a redação, faixa "RASCUNHO") — PRONTO para correção
 - `extrair_prova_antiga.py`: (1) 1998 `TOPO` 32 → 48 (o cabeçalho "ENEM/98", texto e fios, vai de 19,8 a 45,5; o texto
