@@ -199,4 +199,5 @@
     Assaad nas 10; Agatha em 48. Nenhuma divergência. Q47: o Descomplica fala em "reflexão total"; a ficha explica que a causa
     é a refração nas camadas de ar (gabarito A) e registra isso para o professor. 50 fichas conferidas (recursos e fonte).
   - Lote 6 (Q51-60): 10 fichas (Natureza), `r2014rea_D1_lote06_Q051_060.py`. Todas com Descomplica e Assaad, sem divergência de gabarito. Q57: origens dos distratores refeitas em Python (59, 493, 987, 2 960). Verificador: 4885 fichas, 0 erro.
-  - **Retomar aqui:** lote 7 (Q61-70) com `python3 scripts/fichas_enem/ver.py 2014-reaplicacao-D1-CD3 61 70`.
+  - Lote 7 (Q61-70): 10 fichas (Natureza), `r2014rea_D1_lote07_Q061_070.py`. Todas com Descomplica e Assaad (Q67 também Agatha), sem divergência de gabarito. Distratores sem conta identificada: Q63 E (5,01) e Q66 D (1 632). Verificador: 4895 fichas, 0 erro.
+  - **Retomar aqui:** lote 8 (Q71-80) com `python3 scripts/fichas_enem/ver.py 2014-reaplicacao-D1-CD3 71 80`.
