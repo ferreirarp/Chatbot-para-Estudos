@@ -4511,5 +4511,650 @@
    "https://projetoagathaedu.com.br/resolucao-questoes-enem/quimica/ph/03-enem-2014-visando-minimizar-impactos-ambientais-a-legislacao-brasileira-determina-que-residuos-quimicos.php",
    "https://descomplica.com.br/gabarito-enem/questoes/2014/primeiro-dia"
   ]
+ },
+ "71": {
+  "enunciado": "Esquema (fonte: BBC): (1) o CO₂ da atmosfera se dissolve na água do mar; (2) com a água, forma ácido carbônico (H₂CO₃); (3) o ácido libera íons H⁺ e bicarbonato (HCO₃⁻), que pode virar carbonato (CO₃²⁻). Uma faixa indica que a água fica \"mais ácida\" e há \"conchas deformadas\". O texto diz que o excesso de CO₂ pode afetar os recifes de corais.\n\nA pergunta: qual é o resultado desse processo nos corais?",
+  "correta": "Mais CO₂ dissolvido → mais ácido carbônico → mais **íons H⁺** (a água fica mais ácida). Esses H⁺ reagem com o **carbonato** (H⁺ + CO₃²⁻ → HCO₃⁻), que é justamente o que os corais usam para construir o esqueleto de **carbonato de cálcio** (CaCO₃). Com menos carbonato disponível e água mais ácida, os esqueletos se formam com dificuldade e podem até se dissolver. Corais mais frágeis crescem menos e morrem mais: as populações diminuem. Resposta **E**.",
+  "distratores": {
+   "A": "O branqueamento é causado principalmente pelo aquecimento da água, que faz o coral expulsar as algas que vivem nele; e o texto não fala em extinção.",
+   "B": "É o contrário: a acidez reduz a disponibilidade de carbonato e dificulta a calcificação.",
+   "C": "Os corais não obtêm energia do carbonato; o problema é a construção do esqueleto.",
+   "D": "A acidificação causa descalcificação, não a evita."
+  },
+  "dica": "Siga o esquema até o fim: o que aumenta na água? O que acontece com o carbonato que os corais usam para fazer o esqueleto?",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 71 da prova azul do 1º dia do ENEM 2014 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2014/primeiro-dia/parte-do-gas-carbonico-da-atmosfera-e-absorvida-pela-agua-do-mar-o-esquema-representa/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Ecologia e ciências ambientais",
+    "topico": "Problemas ambientais: mudanças climáticas, efeito estufa; desmatamento; erosão; poluição da água, do solo e do ar",
+    "subtopico": "Acidificação dos oceanos e corais"
+   },
+   {
+    "disciplina": "Química",
+    "conteudo": "Transformação Química e Equilíbrio",
+    "topico": "Fatores que alteram o sistema em equilíbrio",
+    "subtopico": "Equilíbrio do CO₂ na água do mar"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** relacionar o aumento de CO₂ dissolvido à acidificação da água e ao dano nos esqueletos calcários dos corais.\n\n**O que facilita:** o esquema mostra a água ficando mais ácida e as \"conchas deformadas\".\n\n**O que dificulta:** A atrai porque o branqueamento é o problema mais conhecido dos corais; o aluno precisa distinguir acidificação (CO₂) de branqueamento (aquecimento).\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H12 de Ciências da Natureza (avaliar impactos em ambientes naturais decorrentes de atividades sociais ou econômicas, considerando interesses contraditórios).\n\n**Habilidade na questão:** A H12 pede avaliar impactos em ambientes naturais decorrentes de atividades humanas; aqui o passo decisivo é seguir o esquema da emissão de CO₂ até a acidificação do mar e ver que ela prejudica a construção dos esqueletos calcários dos corais.",
+   "em_sala": "Coloque um pedaço de giz ou casca de ovo (carbonato de cálcio) em vinagre e outro em água. Compare depois de um dia e relacione com o esqueleto dos corais.",
+   "atualidades": "A acidificação e o aquecimento dos oceanos ameaçam recifes no mundo todo, inclusive no litoral brasileiro, como os de Abrolhos (BA).",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 71 da prova azul do 1º dia do ENEM 2014 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2014/primeiro-dia/parte-do-gas-carbonico-da-atmosfera-e-absorvida-pela-agua-do-mar-o-esquema-representa/",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Resolução comentada da questão 71, caderno azul do ENEM 2014 (Plataforma Assaad)",
+     "url": "https://plataformaassaad.com.br/questao-71-caderno-azul-do-enem-2014/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2014/primeiro-dia/parte-do-gas-carbonico-da-atmosfera-e-absorvida-pela-agua-do-mar-o-esquema-representa/",
+   "https://plataformaassaad.com.br/questao-71-caderno-azul-do-enem-2014/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2014/primeiro-dia"
+  ]
+ },
+ "72": {
+  "enunciado": "Figura: um ímã (polo norte voltado para uma bobina) se afasta para a esquerda com velocidade v, enquanto a bobina se afasta para a direita, também com velocidade v. Um amperímetro indica uma corrente induzida i.\n\nA pergunta: para obter corrente no mesmo sentido, com os mesmos materiais, que outro movimento serve?",
+  "correta": "Pela lei de Lenz, a corrente induzida cria um polo que **se opõe à mudança**. Na figura, o norte do ímã se **afasta** da bobina: para segurá-lo, a face da bobina voltada para o ímã vira um **polo sul** (atrai). Para repetir esse mesmo polo sul na mesma face (e, portanto, a mesma corrente), outra forma é **aproximar** um **polo sul**: a bobina cria um sul para repelir. Isso acontece com a espira indo para a **esquerda** e o ímã para a **direita**, com a **polaridade invertida** (o sul voltado para a bobina). Resposta **A**.",
+  "distratores": {
+   "B": "Espira e ímã se afastando com o sul voltado para a bobina: a bobina cria um norte para atrair o sul, e a corrente se inverte.",
+   "C": "Os dois indo para a esquerda com a mesma velocidade: a distância entre eles não muda, o fluxo não varia e não há corrente.",
+   "D": "A espira se afasta de um polo sul: a bobina cria um norte nessa face, corrente invertida.",
+   "E": "A espira se aproxima do polo norte: a bobina cria um norte para repelir, corrente invertida."
+  },
+  "dica": "Na figura, o polo norte está chegando perto ou se afastando da bobina? Que polo a bobina cria para reagir a isso? Agora procure outra situação que faça a bobina criar o mesmo polo.",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 72 da prova azul do 1º dia do ENEM 2014 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2014/primeiro-dia/o-funcionamento-dos-geradores-de-usinas-eletricas-baseia-se-no-fenomeno-da-inducao-eletromagnetica/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Física",
+    "conteudo": "Fenômenos Elétricos e Magnéticos",
+    "topico": "Campo magnético",
+    "subtopico": "Indução eletromagnética e lei de Lenz"
+   },
+   {
+    "disciplina": "Física",
+    "conteudo": "Fenômenos Elétricos e Magnéticos",
+    "topico": "Imãs permanentes",
+    "subtopico": "Movimento relativo entre ímã e bobina"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** aplicar a lei de Lenz para identificar outra situação que gere corrente no mesmo sentido.\n\n**O que facilita:** quem raciocina com o polo criado na face da bobina resolve sem calcular nada.\n\n**O que dificulta:** as alternativas combinam três variáveis (movimento da espira, do ímã e polaridade); o aluno precisa analisar o movimento relativo. C é armadilha para quem esquece que velocidades iguais não geram variação de fluxo.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H21 de Ciências da Natureza (utilizar leis físicas e (ou) químicas para interpretar processos naturais ou tecnológicos inseridos no contexto da termodinâmica e(ou) do eletromagnetismo).\n\n**Habilidade na questão:** A H21 pede usar leis físicas para interpretar processos no contexto do eletromagnetismo; aqui o passo decisivo é aplicar a lei de Lenz: afastar um norte e aproximar um sul fazem a bobina criar o mesmo polo e, por isso, a mesma corrente.",
+   "em_sala": "Ligue uma bobina a um amperímetro de ponteiro (ou a um LED bicolor) e mova um ímã para dentro e para fora, trocando os polos. Peça que os alunos prevejam o sentido do ponteiro antes de cada movimento.",
+   "atualidades": "Geradores de usinas hidrelétricas, eólicas e termelétricas funcionam pelo mesmo princípio; a energia eólica, por exemplo, cresceu muito no Nordeste brasileiro.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 72 da prova azul do 1º dia do ENEM 2014 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2014/primeiro-dia/o-funcionamento-dos-geradores-de-usinas-eletricas-baseia-se-no-fenomeno-da-inducao-eletromagnetica/",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Resolução comentada da questão 72, caderno azul do ENEM 2014 (Plataforma Assaad)",
+     "url": "https://plataformaassaad.com.br/?p=28341",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2014/primeiro-dia/o-funcionamento-dos-geradores-de-usinas-eletricas-baseia-se-no-fenomeno-da-inducao-eletromagnetica/",
+   "https://plataformaassaad.com.br/?p=28341",
+   "https://descomplica.com.br/gabarito-enem/questoes/2014/primeiro-dia"
+  ]
+ },
+ "73": {
+  "enunciado": "Texto: segundo a teoria mais aceita, as mitocôndrias (que produzem ATP nas células eucariotas) e os cloroplastos se originaram de procariontes ancestrais incorporados por células mais complexas.\n\nA pergunta: que característica da mitocôndria sustenta essa teoria?",
+  "correta": "A teoria é a da **endossimbiose**: as mitocôndrias teriam sido bactérias que passaram a viver dentro de outra célula. A melhor evidência é que elas têm **DNA próprio, circular**, como o das bactérias, e **se duplicam sozinhas**, dividindo-se dentro da célula, como uma bactéria. Resposta **D**.",
+  "distratores": {
+   "A": "Produzir ATP é uma função da mitocôndria, não uma prova de sua origem; muitas estruturas e células produzem ATP.",
+   "B": "As mitocôndrias não têm parede celular.",
+   "C": "Ter membranas não é característica exclusiva de bactérias; a evidência usada é a dupla membrana, mas a alternativa não fala dela, apenas de separar a matriz do citoplasma.",
+   "E": "Ter enzimas eficientes para o metabolismo aeróbio é a função da mitocôndria, não uma evidência de origem bacteriana."
+  },
+  "dica": "Que característica uma bactéria tem e a mitocôndria também tem, que nenhuma outra organela costuma ter? Pense no material genético.",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 73 da prova azul do 1º dia do ENEM 2014 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2014/primeiro-dia/segundo-a-teoria-evolutiva-mais-aceita-hoje-as-mitocondrias-organelas-celulares/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   },
+   {
+    "titulo": "Resolução da questão 73 do ENEM 2014 (Projeto Agatha)",
+    "url": "https://projetoagathaedu.com.br/resolucao-questoes-enem/biologia/evolucao/18-enem-2014-segundo-a-teoria-evolutiva-mais-aceita-hoje-as-mitocondrias-organelas-celulares-responsaveis-pela.php",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Projeto Agatha"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Moléculas, células e tecidos",
+    "topico": "Origem e evolução das células",
+    "subtopico": "Teoria endossimbiótica"
+   },
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Moléculas, células e tecidos",
+    "topico": "Estrutura e fisiologia celular: membrana, citoplasma e núcleo",
+    "subtopico": "Mitocôndria: DNA próprio e autoduplicação"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** identificar a evidência da origem bacteriana das mitocôndrias (teoria endossimbiótica).\n\n**O que facilita:** a alternativa D cita \"DNA circular semelhante ao bacteriano\", ligação direta com procariontes.\n\n**O que dificulta:** A e E descrevem a função da mitocôndria, que o aluno conhece bem; ele precisa separar função de evidência de origem.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H16 de Ciências da Natureza (compreender o papel da evolução na produção de padrões, processos biológicos ou na organização taxonômica dos seres vivos).\n\n**Habilidade na questão:** A H16 pede compreender o papel da evolução na produção de padrões biológicos; aqui o passo decisivo é reconhecer, no DNA circular e na autoduplicação da mitocôndria, um traço herdado de um ancestral bacteriano.",
+   "em_sala": "Monte com a turma uma tabela comparando bactéria, mitocôndria e núcleo: tipo de DNA, ribossomos, membranas, forma de reprodução.",
+   "atualidades": "O DNA mitocondrial, herdado só da mãe, é usado em estudos de ancestralidade e na identificação de pessoas em investigações e desastres.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 73 da prova azul do 1º dia do ENEM 2014 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2014/primeiro-dia/segundo-a-teoria-evolutiva-mais-aceita-hoje-as-mitocondrias-organelas-celulares/",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Resolução comentada da questão 73, caderno azul do ENEM 2014 (Plataforma Assaad)",
+     "url": "https://plataformaassaad.com.br/questao-73-caderno-azul-do-enem-2014/",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Resolução da questão 73 do ENEM 2014 (Projeto Agatha)",
+     "url": "https://projetoagathaedu.com.br/resolucao-questoes-enem/biologia/evolucao/18-enem-2014-segundo-a-teoria-evolutiva-mais-aceita-hoje-as-mitocondrias-organelas-celulares-responsaveis-pela.php",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2014/primeiro-dia/segundo-a-teoria-evolutiva-mais-aceita-hoje-as-mitocondrias-organelas-celulares/",
+   "https://plataformaassaad.com.br/questao-73-caderno-azul-do-enem-2014/",
+   "https://projetoagathaedu.com.br/resolucao-questoes-enem/biologia/evolucao/18-enem-2014-segundo-a-teoria-evolutiva-mais-aceita-hoje-as-mitocondrias-organelas-celulares-responsaveis-pela.php",
+   "https://descomplica.com.br/gabarito-enem/questoes/2014/primeiro-dia"
+  ]
+ },
+ "74": {
+  "enunciado": "Heredograma de uma doença genética rara (símbolos cheios = afetados; quadrados = homens; círculos = mulheres). Duas famílias. Na primeira, um homem afetado casado com mulher não afetada tem três filhas, todas afetadas, e dois filhos não afetados. Na segunda, uma mulher afetada tem filhos afetados e não afetados de ambos os sexos; um filho afetado, casado com mulher não afetada, tem 10 filhos: as 5 filhas afetadas e os 5 filhos não afetados. Uma dessas filhas afetadas, casada com homem não afetado, tem filhos dos dois sexos, afetados e não afetados.\n\nA pergunta: qual é o padrão de herança?",
+  "correta": "O padrão que salta aos olhos: **todo homem afetado tem todas as filhas afetadas e nenhum filho afetado**. O pai passa o cromossomo X para todas as filhas e o Y para todos os filhos. Se a doença está no X e basta uma cópia para se manifestar, todas as filhas de um pai afetado ficam doentes, e os filhos não. Já a mulher afetada (com um X alterado) passa a doença para cerca de metade dos filhos, de ambos os sexos, como se vê. É herança **dominante ligada ao X**. Resposta **D**.",
+  "distratores": {
+   "A": "Se fosse autossômica dominante, filhos homens de pais afetados também seriam afetados em cerca de metade dos casos; aqui nenhum dos filhos dos dois homens afetados tem a doença.",
+   "B": "Na recessiva ligada ao X, as filhas de um pai afetado com mãe não portadora seriam apenas portadoras, sem a doença.",
+   "C": "Herança ligada ao Y só aparece em homens, passada de pai para todos os filhos; aqui há mulheres afetadas e os filhos de pais afetados são normais.",
+   "E": "Codominância é a expressão de dois alelos ao mesmo tempo (como no tipo sanguíneo AB); não explica o padrão de pais afetados com todas as filhas afetadas."
+  },
+  "dica": "Olhe só para os homens afetados: o que acontece com as filhas deles? E com os filhos? Que cromossomo o pai passa para as filhas e qual passa para os filhos?",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 74 da prova azul do 1º dia do ENEM 2014 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2014/primeiro-dia/no-heredograma-os-simbolos-preenchidos-representam-pessoas-portadoras-de-um-tipo-raro/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Hereditariedade e diversidade da vida",
+    "topico": "Princípios básicos que regem a transmissão de características hereditárias",
+    "subtopico": "Herança dominante ligada ao X"
+   },
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Hereditariedade e diversidade da vida",
+    "topico": "Aspectos genéticos do funcionamento do corpo humano",
+    "subtopico": "Leitura de heredograma"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** identificar no heredograma o padrão de herança dominante ligada ao X.\n\n**O que facilita:** a regra \"pai afetado → todas as filhas afetadas\" aparece duas vezes, com muitos filhos.\n\n**O que dificulta:** A atrai porque a doença aparece nos dois sexos; o aluno precisa perceber que os filhos homens de pais afetados nunca são afetados.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H13 de Ciências da Natureza (reconhecer mecanismos de transmissão da vida, prevendo ou explicando a manifestação de características dos seres vivos).\n\n**Habilidade na questão:** A H13 pede reconhecer mecanismos de transmissão da vida explicando a manifestação de características; aqui o passo decisivo é explicar, pela herança do X paterno, por que todas as filhas de homens afetados manifestam a doença e nenhum filho a herda do pai.",
+   "em_sala": "Peça que os alunos montem o quadro de cruzamento (XᴬY × XX e XᴬX × XY) e comparem as proporções esperadas com o que aparece no heredograma.",
+   "atualidades": "O raquitismo hipofosfatêmico ligado ao X é um exemplo de doença com herança dominante ligada ao X; o aconselhamento genético ajuda famílias a entender esses padrões.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 74 da prova azul do 1º dia do ENEM 2014 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2014/primeiro-dia/no-heredograma-os-simbolos-preenchidos-representam-pessoas-portadoras-de-um-tipo-raro/",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Resolução comentada da questão 74, caderno azul do ENEM 2014 (Plataforma Assaad)",
+     "url": "https://plataformaassaad.com.br/questao-74-caderno-azul-do-enem-2014/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2014/primeiro-dia/no-heredograma-os-simbolos-preenchidos-representam-pessoas-portadoras-de-um-tipo-raro/",
+   "https://plataformaassaad.com.br/questao-74-caderno-azul-do-enem-2014/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2014/primeiro-dia"
+  ]
+ },
+ "75": {
+  "enunciado": "Texto: um pesquisador não sabe que enzima está num frasco, mas desconfia de que seja uma **protease gástrica** (que digere proteínas no estômago). A digestão no estômago é ácida, e no intestino, básica. Ele monta cinco tubos com alimentos diferentes, em soluções de pH conhecido.\n\nA pergunta: em qual tubo a enzima deve agir para confirmar a hipótese?",
+  "correta": "Para confirmar que é uma protease gástrica, a enzima precisa agir sobre **proteína** em meio **ácido**, como no estômago. O pedaço de **carne** é rico em proteína, e **pH 5** é ácido (abaixo de 7). Resposta **B**.",
+  "distratores": {
+   "A": "Batata é rica em amido (carboidrato), e pH 9 é básico: nem o alimento nem o meio servem.",
+   "C": "A clara de ovo tem proteína, mas pH 9 é básico, ambiente do intestino; se agisse aí, indicaria uma protease intestinal.",
+   "D": "O meio é ácido, mas o macarrão é rico em amido, não em proteína.",
+   "E": "Manteiga é gordura, e o meio é básico: condições de uma lipase intestinal."
+  },
+  "dica": "Uma protease digere o quê? E o estômago é ácido ou básico? Procure o tubo que atende às duas condições.",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 75 da prova azul do 1º dia do ENEM 2014 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2014/primeiro-dia/um-pesquisador-percebe-que-o-rotulo-de-um-dos-vidros-em-que-guarda/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Identidade dos seres vivos",
+    "topico": "Embriologia, anatomia e fisiologia humana",
+    "subtopico": "Digestão de proteínas no estômago (pepsina)"
+   },
+   {
+    "disciplina": "Química",
+    "conteudo": "Compostos de Carbono",
+    "topico": "Proteínas e enzimas",
+    "subtopico": "Especificidade enzimática e pH ótimo"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** planejar a condição experimental (substrato e pH) que confirma a hipótese de uma protease gástrica.\n\n**O que facilita:** basta combinar proteína com meio ácido.\n\n**O que dificulta:** C atrai porque tem proteína; o aluno precisa lembrar que o pH também é condição para a enzima agir.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H15 de Ciências da Natureza (interpretar modelos e experimentos para explicar fenômenos ou processos biológicos em qualquer nível de organização dos sistemas biológicos).\n\n**Habilidade na questão:** A H15 pede interpretar modelos e experimentos para explicar processos biológicos; aqui o passo decisivo é perceber que, para testar a hipótese, o experimento precisa reproduzir as duas condições do estômago: substrato proteico e meio ácido.",
+   "em_sala": "Faça o teste com abacaxi ou mamão (que têm proteases) sobre gelatina, em meios com limão e com bicarbonato. Discuta como o pH afeta a ação das enzimas.",
+   "atualidades": "Remédios que reduzem a acidez do estômago, muito usados, podem interferir na digestão de proteínas e na absorção de alguns nutrientes quando tomados por muito tempo.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 75 da prova azul do 1º dia do ENEM 2014 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2014/primeiro-dia/um-pesquisador-percebe-que-o-rotulo-de-um-dos-vidros-em-que-guarda/",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Resolução comentada da questão 75, caderno azul do ENEM 2014 (Plataforma Assaad)",
+     "url": "https://plataformaassaad.com.br/?p=28338",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2014/primeiro-dia/um-pesquisador-percebe-que-o-rotulo-de-um-dos-vidros-em-que-guarda/",
+   "https://plataformaassaad.com.br/?p=28338",
+   "https://descomplica.com.br/gabarito-enem/questoes/2014/primeiro-dia"
+  ]
+ },
+ "76": {
+  "enunciado": "Texto: sensores de movimento de sistemas de segurança têm uma substância que se polariza quando recebe radiação eletromagnética de certa faixa de frequência, gerando uma tensão. Quando uma pessoa se aproxima, a radiação emitida pelo corpo dela é detectada.\n\nA pergunta: em que região de frequência está a radiação captada?",
+  "correta": "Todo corpo emite radiação conforme a temperatura. O corpo humano, a cerca de 37 °C (310 K), emite principalmente no **infravermelho**: pela lei de Wien, o pico fica perto de 2 898 ÷ 310 ≈ **9,3 micrômetros**, bem além do vermelho visível. Por isso esses sensores (chamados PIR, de infravermelho passivo) detectam o calor da pessoa. Resposta **C**.",
+  "distratores": {
+   "A": "O corpo humano não emite luz visível; só a reflete. No escuro, não brilhamos.",
+   "B": "O ultravioleta é emitido por corpos muito quentes, como o Sol, não pelo corpo humano.",
+   "D": "O corpo emite muito pouco em micro-ondas; o grosso da emissão está no infravermelho.",
+   "E": "Ondas longas de rádio têm frequência muito baixa e não correspondem à emissão térmica do corpo."
+  },
+  "dica": "Que tipo de radiação as câmeras térmicas captam para \"ver\" pessoas no escuro?",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 76 da prova azul do 1º dia do ENEM 2014 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2014/primeiro-dia/alguns-sistemas-de-seguranca-incluem-detectores-de-movimento-nesses-sensores-existe-uma-substancia/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   },
+   {
+    "titulo": "Resolução da questão 76 do ENEM 2014 (Projeto Agatha)",
+    "url": "https://projetoagathaedu.com.br/resolucao-questoes-enem/fisica/ondulatoria-2/12-enem-2014-alguns-sistemas-de-seguranca-incluem-detectores-de-movimento-nesses-sensores-existe-uma-substancia.php",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Projeto Agatha"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Física",
+    "conteudo": "Oscilações, ondas, óptica e radiação",
+    "topico": "Fenômenos ondulatórios",
+    "subtopico": "Espectro eletromagnético e radiação infravermelha"
+   },
+   {
+    "disciplina": "Física",
+    "conteudo": "O calor e os fenômenos térmicos",
+    "topico": "Transferência de calor e equilíbrio térmico",
+    "subtopico": "Radiação térmica do corpo humano"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** identificar o infravermelho como a radiação térmica emitida pelo corpo humano.\n\n**O que facilita:** câmeras térmicas e sensores de presença são do cotidiano.\n\n**O que dificulta:** D atrai quem associa micro-ondas a calor (forno); o aluno precisa saber que o forno usa micro-ondas para aquecer, mas o corpo emite no infravermelho.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H22 de Ciências da Natureza (compreender fenômenos decorrentes da interação entre a radiação e a matéria em suas manifestações em processos naturais ou tecnológicos, ou em suas implicações biológicas, sociais, econômicas ou ambientais).\n\n**Habilidade na questão:** A H22 pede compreender fenômenos da interação entre radiação e matéria em processos tecnológicos; aqui o passo decisivo é ligar a temperatura do corpo à emissão de infravermelho e reconhecer que o sensor transforma essa radiação em sinal elétrico.",
+   "em_sala": "Aponte o controle remoto da TV para a câmera do celular e aperte um botão: a câmera mostra o infravermelho que o olho não vê. Relacione com os sensores de presença.",
+   "atualidades": "Termômetros sem contato e câmeras térmicas, muito usados na pandemia de covid-19, medem a temperatura pela radiação infravermelha emitida pela pele.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 76 da prova azul do 1º dia do ENEM 2014 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2014/primeiro-dia/alguns-sistemas-de-seguranca-incluem-detectores-de-movimento-nesses-sensores-existe-uma-substancia/",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Resolução comentada da questão 76, caderno azul do ENEM 2014 (Plataforma Assaad)",
+     "url": "https://plataformaassaad.com.br/?p=28674",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Resolução da questão 76 do ENEM 2014 (Projeto Agatha)",
+     "url": "https://projetoagathaedu.com.br/resolucao-questoes-enem/fisica/ondulatoria-2/12-enem-2014-alguns-sistemas-de-seguranca-incluem-detectores-de-movimento-nesses-sensores-existe-uma-substancia.php",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2014/primeiro-dia/alguns-sistemas-de-seguranca-incluem-detectores-de-movimento-nesses-sensores-existe-uma-substancia/",
+   "https://plataformaassaad.com.br/?p=28674",
+   "https://projetoagathaedu.com.br/resolucao-questoes-enem/fisica/ondulatoria-2/12-enem-2014-alguns-sistemas-de-seguranca-incluem-detectores-de-movimento-nesses-sensores-existe-uma-substancia.php",
+   "https://descomplica.com.br/gabarito-enem/questoes/2014/primeiro-dia"
+  ]
+ },
+ "77": {
+  "enunciado": "Texto: um laboratório investiga moléculas **quirais** cuja cadeia carbônica seja **insaturada, heterogênea e ramificada**. Alternativas: (A) CH₃–(CH)₂–CH(OH)–CO–NH–CH₃; (B) CH₃–(CH)₂–CH(CH₃)–CO–NH–CH₃; (C) CH₃–(CH)₂–CH(CH₃)–CO–NH₂; (D) CH₃–CH₂–CH(CH₃)–CO–NH–CH₃; (E) C₆H₅–CH₂–CO–NH–CH₃.\n\nA pergunta: qual fórmula tem as quatro características?",
+  "correta": "Verifique uma por uma em B, CH₃–CH=CH–CH(CH₃)–CO–NH–CH₃: **insaturada** (a parte (CH)₂ indica a ligação dupla CH=CH); **heterogênea** (o N está entre dois carbonos, no meio da cadeia); **ramificada** (o CH₃ pendurado no carbono do meio); **quiral** (esse carbono tem quatro grupos diferentes: H, CH₃, CH=CH–CH₃ e CO–NH–CH₃). Resposta **B**.",
+  "distratores": {
+   "A": "Tem carbono quiral, dupla e N no meio, mas o OH é um grupo funcional, não um ramo de carbono: a cadeia não é ramificada.",
+   "C": "O NH₂ fica na ponta da cadeia; o N não está entre carbonos, então a cadeia é homogênea.",
+   "D": "Não tem ligação dupla na cadeia (CH₃–CH₂–): a cadeia é saturada.",
+   "E": "O CH₂ não é carbono quiral (tem dois H iguais), e a cadeia não é ramificada."
+  },
+  "dica": "Teste cada fórmula com quatro perguntas: tem dupla? O N está entre carbonos? Tem um carbono pendurado na cadeia? Algum carbono tem quatro grupos diferentes?",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 77 da prova azul do 1º dia do ENEM 2014 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2014/primeiro-dia/o-estudo-de-compostos-organicos-permite-aos-analistas-definir-propriedades-fisicas-e-quimicas/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Química",
+    "conteudo": "Compostos de Carbono",
+    "topico": "Características gerais dos compostos orgânicos",
+    "subtopico": "Classificação de cadeias e carbono quiral"
+   },
+   {
+    "disciplina": "Química",
+    "conteudo": "Compostos de Carbono",
+    "topico": "Estrutura e propriedades de compostos orgânicos nitrogenados",
+    "subtopico": "Amidas"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** classificar cadeias carbônicas e identificar carbono quiral.\n\n**O que facilita:** D e E caem rapidamente (saturada; sem quiral).\n\n**O que dificulta:** A exige saber que heteroátomo ou grupo funcional (OH) não torna a cadeia ramificada; C exige saber que o N na ponta não torna a cadeia heterogênea. Além disso, a notação (CH)₂ precisa ser lida como CH=CH.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H24 de Ciências da Natureza (utilizar códigos e nomenclatura da química para caracterizar materiais, substâncias ou transformações químicas).\n\n**Habilidade na questão:** A H24 pede usar códigos e nomenclatura da química para caracterizar substâncias; aqui o passo decisivo é ler cada fórmula e aplicar os critérios de classificação de cadeia (insaturada, heterogênea, ramificada) e de quiralidade.",
+   "em_sala": "Peça que os alunos desenhem as fórmulas estruturais das cinco alternativas e marquem com cores a dupla, o heteroátomo, o ramo e o carbono quiral.",
+   "atualidades": "Muitos medicamentos são moléculas quirais, e a indústria farmacêutica produz cada vez mais versões com um só enantiômero, mais eficazes e com menos efeitos colaterais.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 77 da prova azul do 1º dia do ENEM 2014 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2014/primeiro-dia/o-estudo-de-compostos-organicos-permite-aos-analistas-definir-propriedades-fisicas-e-quimicas/",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Resolução comentada da questão 77, caderno azul do ENEM 2014 (Plataforma Assaad)",
+     "url": "https://plataformaassaad.com.br/?p=28675",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2014/primeiro-dia/o-estudo-de-compostos-organicos-permite-aos-analistas-definir-propriedades-fisicas-e-quimicas/",
+   "https://plataformaassaad.com.br/?p=28675",
+   "https://descomplica.com.br/gabarito-enem/questoes/2014/primeiro-dia"
+  ]
+ },
+ "78": {
+  "enunciado": "Texto: para substituir as sacolas de polietileno, alguns supermercados usam um plástico \"ecológico\" feito de amido de milho e de uma resina termoplástica de origem petroquímica.\n\nA pergunta: por que os carboidratos presentes facilitam a fragmentação da resina?",
+  "correta": "O **amido** é um carboidrato que fungos e bactérias conseguem **digerir**. No ambiente, os **decompositores** consomem o amido misturado ao plástico, abrindo buracos na estrutura. A resina, sozinha, se degradaria muito devagar; sem o amido entre suas partes, ela se quebra em pedaços menores. Resposta **D**.",
+  "distratores": {
+   "A": "O amido praticamente não se dissolve em água fria; e a sacola não se desfaz quando molhada.",
+   "B": "O amido absorve um pouco de água, mas isso não quebra a resina; quem degrada o amido são os microrganismos.",
+   "C": "Caramelizar exige aquecimento forte, o que não acontece no ambiente.",
+   "E": "Carboidratos não se decompõem espontaneamente em contato com água e CO₂; a decomposição precisa dos microrganismos."
+  },
+  "dica": "Quem \"come\" o amido no ambiente? O que acontece com o plástico quando a parte de amido desaparece?",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 78 da prova azul do 1º dia do ENEM 2014 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2014/primeiro-dia/com-o-objetivo-de-substituir-as-sacolas-de-polietileno-alguns-supermercados/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   },
+   {
+    "titulo": "Resolução da questão 78 do ENEM 2014 (Projeto Agatha)",
+    "url": "https://projetoagathaedu.com.br/resolucao-questoes-enem/quimica/polimeros/04-enem-2014-com-o-objetivo-de-substituir-as-sacolas-de-polietileno-alguns-supermercados-tem-utilizado-um-novo.php",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Projeto Agatha"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Química",
+    "conteudo": "Compostos de Carbono",
+    "topico": "Noções básicas sobre polímeros",
+    "subtopico": "Plásticos com amido e fragmentação"
+   },
+   {
+    "disciplina": "Química",
+    "conteudo": "Compostos de Carbono",
+    "topico": "Amido, glicogênio e celulose",
+    "subtopico": "Biodegradação do amido por decompositores"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** relacionar a presença de amido à biodegradação parcial do plástico.\n\n**O que facilita:** \"organismos decompositores\" lembra biodegradação.\n\n**O que dificulta:** o aluno precisa perceber que o plástico só se fragmenta: a resina petroquímica continua no ambiente em pedaços menores, os microplásticos. Isso é bom ponto de crítica ao rótulo \"ecológico\".\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H25 de Ciências da Natureza (caracterizar materiais ou substâncias, identificando etapas, rendimentos ou implicações biológicas, sociais, econômicas ou ambientais de sua obtenção ou produção).\n\n**Habilidade na questão:** A H25 pede caracterizar materiais identificando implicações ambientais de sua produção; aqui o passo decisivo é ver que o amido é consumido pelos decompositores e que, por isso, a resina se fragmenta, mas não desaparece.",
+   "em_sala": "Enterre pedaços de sacola comum, de sacola com amido e de papel em vasos com terra úmida e acompanhe por algumas semanas. Discuta o que significa \"biodegradável\" e \"fragmentável\".",
+   "atualidades": "Os microplásticos já foram encontrados em oceanos, alimentos e no corpo humano; leis estaduais e municipais restringem sacolas plásticas descartáveis.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 78 da prova azul do 1º dia do ENEM 2014 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2014/primeiro-dia/com-o-objetivo-de-substituir-as-sacolas-de-polietileno-alguns-supermercados/",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Resolução comentada da questão 78, caderno azul do ENEM 2014 (Plataforma Assaad)",
+     "url": "https://plataformaassaad.com.br/?p=28680",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Resolução da questão 78 do ENEM 2014 (Projeto Agatha)",
+     "url": "https://projetoagathaedu.com.br/resolucao-questoes-enem/quimica/polimeros/04-enem-2014-com-o-objetivo-de-substituir-as-sacolas-de-polietileno-alguns-supermercados-tem-utilizado-um-novo.php",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2014/primeiro-dia/com-o-objetivo-de-substituir-as-sacolas-de-polietileno-alguns-supermercados/",
+   "https://plataformaassaad.com.br/?p=28680",
+   "https://projetoagathaedu.com.br/resolucao-questoes-enem/quimica/polimeros/04-enem-2014-com-o-objetivo-de-substituir-as-sacolas-de-polietileno-alguns-supermercados-tem-utilizado-um-novo.php",
+   "https://descomplica.com.br/gabarito-enem/questoes/2014/primeiro-dia"
+  ]
+ },
+ "79": {
+  "enunciado": "Quadro: cinco lotes de bolsas de sangue testados com soros anti-A e anti-B. Lote I (22 L): anti-A não aglutinou, anti-B aglutinou. Lote II (25 L): anti-A aglutinou, anti-B não. Lote III (30 L): os dois aglutinaram. Lote IV (15 L): nenhum aglutinou. Lote V (33 L): anti-A não, anti-B aglutinou.\n\nA pergunta: quantos litros eram de sangue tipo A?",
+  "correta": "O soro anti-A aglutina hemácias que têm o antígeno A; o anti-B, as que têm o antígeno B. **Tipo A** tem só o antígeno A: aglutina com anti-A e **não** com anti-B. Isso só acontece no **lote II**: **25 L**. Os outros: I e V são tipo B; III é AB; IV é O. Resposta **B**.",
+  "distratores": {
+   "A": "15 L é o lote IV, que não aglutinou com nenhum soro: tipo O.",
+   "C": "30 L é o lote III, que aglutinou com os dois soros: tipo AB.",
+   "D": "33 L é o lote V, que aglutinou só com anti-B: tipo B.",
+   "E": "55 L soma os lotes II e III (todos que aglutinaram com anti-A, incluindo o AB) ou os lotes I e V (os dois de tipo B); em nenhum caso é só tipo A."
+  },
+  "dica": "Para ser tipo A, o sangue precisa aglutinar com qual soro? E não aglutinar com qual?",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 79 da prova azul do 1º dia do ENEM 2014 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2014/primeiro-dia/em-um-hospital-havia-cinco-lotes-de-bolsas-de-sangue-rotulados-com-os-codigos/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   },
+   {
+    "titulo": "Resolução da questão 79 do ENEM 2014 (Projeto Agatha)",
+    "url": "https://projetoagathaedu.com.br/resolucao-questoes-enem/biologia/genetica-2/04-enem-2014-em-um-hospital-havia-cinco-lotes-de-bolsas-de-sangue-rotulados-com-os-codigos-i-ii.php",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Projeto Agatha"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Hereditariedade e diversidade da vida",
+    "topico": "Grupos sanguíneos, transplantes e doenças autoimunes",
+    "subtopico": "Tipagem ABO com soros anti-A e anti-B"
+   },
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Hereditariedade e diversidade da vida",
+    "topico": "Antígenos e anticorpos",
+    "subtopico": "Aglutinação como reação antígeno-anticorpo"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** identificar o tipo sanguíneo pelo resultado da aglutinação com os soros.\n\n**O que facilita:** o quadro é direto; só um lote aglutina apenas com anti-A.\n\n**O que dificulta:** E atrai quem soma todos os lotes que aglutinaram com anti-A, esquecendo que o AB também aglutina com ele.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H18 de Ciências da Natureza (relacionar propriedades físicas, químicas ou biológicas de produtos, sistemas ou procedimentos tecnológicos às finalidades a que se destinam).\n\n**Habilidade na questão:** A H18 pede relacionar propriedades biológicas de procedimentos às suas finalidades; aqui o passo decisivo é usar a reação dos antígenos das hemácias com os soros (a propriedade) para classificar cada lote e achar o volume de sangue tipo A.",
+   "em_sala": "Simule a tipagem com cartões: cada aluno recebe um tipo e a turma prevê o resultado com anti-A e anti-B. Depois discuta quem pode doar para quem.",
+   "atualidades": "Os hemocentros brasileiros fazem campanhas frequentes, principalmente em férias e feriados, quando os estoques de sangue caem, sobretudo dos tipos O.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 79 da prova azul do 1º dia do ENEM 2014 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2014/primeiro-dia/em-um-hospital-havia-cinco-lotes-de-bolsas-de-sangue-rotulados-com-os-codigos/",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Resolução comentada da questão 79, caderno azul do ENEM 2014 (Plataforma Assaad)",
+     "url": "https://plataformaassaad.com.br/?p=28678",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Resolução da questão 79 do ENEM 2014 (Projeto Agatha)",
+     "url": "https://projetoagathaedu.com.br/resolucao-questoes-enem/biologia/genetica-2/04-enem-2014-em-um-hospital-havia-cinco-lotes-de-bolsas-de-sangue-rotulados-com-os-codigos-i-ii.php",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2014/primeiro-dia/em-um-hospital-havia-cinco-lotes-de-bolsas-de-sangue-rotulados-com-os-codigos/",
+   "https://plataformaassaad.com.br/?p=28678",
+   "https://projetoagathaedu.com.br/resolucao-questoes-enem/biologia/genetica-2/04-enem-2014-em-um-hospital-havia-cinco-lotes-de-bolsas-de-sangue-rotulados-com-os-codigos-i-ii.php",
+   "https://descomplica.com.br/gabarito-enem/questoes/2014/primeiro-dia"
+  ]
+ },
+ "80": {
+  "enunciado": "Texto e equação: o fenol é produzido industrialmente pela oxidação do cumeno (isopropilbenzeno), que forma o hidroperóxido de cumila; este se decompõe em **fenol** e **acetona**. Depois, os dois precisam ser separados.\n\nA pergunta: considerando as características dos dois produtos, que método separa a mistura em escala industrial?",
+  "correta": "Fenol e acetona formam uma **mistura homogênea líquida**. Eles têm **pontos de ebulição bem diferentes**: cerca de 56 °C a acetona e cerca de 182 °C o fenol (o fenol faz ligações de hidrogênio, que elevam seu ponto de ebulição). O método que separa líquidos misturados pela diferença de ponto de ebulição, recolhendo cada um, é a **destilação fracionada**. Resposta **E**.",
+  "distratores": {
+   "A": "Filtração separa sólidos de líquidos; aqui não há sólido em suspensão.",
+   "B": "Ventilação separa partículas leves de pesadas (como palha de grãos); não serve para líquidos misturados.",
+   "C": "Decantação separa líquidos que não se misturam ou sólidos que se depositam; fenol e acetona se misturam.",
+   "D": "Evaporação perderia a acetona para o ar; serve para recuperar um sólido dissolvido, não para separar e guardar dois produtos líquidos."
+  },
+  "dica": "Fenol e acetona se misturam ou formam camadas? Qual propriedade diferente deles pode ser usada para separá-los, recolhendo os dois?",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 80 da prova azul do 1º dia do ENEM 2014 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2014/primeiro-dia/o-principal-processo-industrial-utilizado-na-producao-de-fenol-e-a-oxidacao-do-cumeno/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   },
+   {
+    "titulo": "Resolução da questão 80 do ENEM 2014 (Projeto Agatha)",
+    "url": "https://projetoagathaedu.com.br/resolucao-questoes-enem/quimica/separacao-de-misturas/07-enem-2014-o-principal-processo-industrial-utilizado-na-producao-de-fenol-e-a-oxidacao-do-cumeno.php",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Projeto Agatha"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Química",
+    "conteudo": "Materiais, suas propriedades e usos",
+    "topico": "Misturas: tipos e métodos de separação",
+    "subtopico": "Destilação fracionada de fenol e acetona"
+   },
+   {
+    "disciplina": "Química",
+    "conteudo": "Relações da Química com as Tecnologias, a Sociedade e o Meio Ambiente",
+    "topico": "Aspectos científico-tecnológicos, socioeconômicos e ambientais associados à obtenção ou produção de substâncias químicas",
+    "subtopico": "Processo do cumeno para produzir fenol e acetona"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** escolher o método de separação adequado para uma mistura homogênea de dois líquidos.\n\n**O que facilita:** destilação fracionada é o método mais lembrado para líquidos miscíveis.\n\n**O que dificulta:** D atrai quem pensa só em \"aquecer\"; o aluno precisa notar que a indústria quer recuperar os dois produtos, não perder um deles.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H19 de Ciências da Natureza (avaliar métodos, processos ou procedimentos das ciências naturais que contribuam para diagnosticar ou solucionar problemas de ordem social, econômica ou ambiental).\n\n**Habilidade na questão:** A H19 pede avaliar métodos das ciências naturais para resolver problemas econômicos; aqui o passo decisivo é avaliar os métodos de separação e escolher o que aproveita a diferença de ponto de ebulição para recuperar os dois produtos vendáveis.",
+   "em_sala": "Monte com a turma um quadro com os métodos de separação, o tipo de mistura e um exemplo industrial de cada (destilação do petróleo, decantação no tratamento de água, filtração).",
+   "atualidades": "As refinarias de petróleo usam a destilação fracionada em grandes colunas para separar gasolina, diesel, querosene e outros derivados.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 80 da prova azul do 1º dia do ENEM 2014 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2014/primeiro-dia/o-principal-processo-industrial-utilizado-na-producao-de-fenol-e-a-oxidacao-do-cumeno/",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Resolução comentada da questão 80, caderno azul do ENEM 2014 (Plataforma Assaad)",
+     "url": "https://plataformaassaad.com.br/?p=28679",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Resolução da questão 80 do ENEM 2014 (Projeto Agatha)",
+     "url": "https://projetoagathaedu.com.br/resolucao-questoes-enem/quimica/separacao-de-misturas/07-enem-2014-o-principal-processo-industrial-utilizado-na-producao-de-fenol-e-a-oxidacao-do-cumeno.php",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2014/primeiro-dia/o-principal-processo-industrial-utilizado-na-producao-de-fenol-e-a-oxidacao-do-cumeno/",
+   "https://plataformaassaad.com.br/?p=28679",
+   "https://projetoagathaedu.com.br/resolucao-questoes-enem/quimica/separacao-de-misturas/07-enem-2014-o-principal-processo-industrial-utilizado-na-producao-de-fenol-e-a-oxidacao-do-cumeno.php",
+   "https://descomplica.com.br/gabarito-enem/questoes/2014/primeiro-dia"
+  ]
  }
 }

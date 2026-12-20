@@ -131,4 +131,8 @@
     65 (5 grupos), 69.
   - Contas refeitas em Python: Q64 (quantidade de movimento e energia em D e E), Q68 (30° → 20,9° e 15,3°), Q70 (pH 4).
   - Q61 (dificílima): a escolha entre árvores 2 e 5 depende de "cera = Cerrado, espinhos = semiárido"; conferir na revisão.
-  - **Retomar aqui:** lote 8 (Q71-80) com `python3 scripts/fichas_enem/ver.py 2014-regular-D1-CD1 71 80`.
+- 20/12/2026: **2014 regular D1: fichas Q71-80 escritas** (`r2014reg_D1_lote08_Q071_080.py`, CN). `comentarios.py`: 0 erro.
+  - Links: Descomplica e Assaad nas 10 (Assaad `?p=` com título "Questão NN, caderno azul" na busca); Agatha em Q73, 76, 78, 79, 80
+    (Q74: página do Agatha com título e endereço trocados; não usada). Nenhuma divergência de gabarito.
+  - Figuras conferidas: Q71, 72, 74 (heredograma recontado), 79, 80. Contas: Q76 (Wien, ~9,3 µm), Q79 (25 L; 55 = II+III ou I+V).
+  - **Retomar aqui:** lote 9 (Q81-90, último desta prova) com `python3 scripts/fichas_enem/ver.py 2014-regular-D1-CD1 81 90`.
