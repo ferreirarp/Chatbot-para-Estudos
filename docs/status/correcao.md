@@ -11,9 +11,9 @@
 - Banco `data/banco_questoes.js` regerado em 19/12: 6305 questões (6120 + 185 da 2011 2ª), sem os anos não corrigidos.
 
 **Próximo passo (quando houver):** corrigir o que o download marcar "pronto para correção" em `docs/status/download.md`
-— **2010 (regular e 2ª aplicação): PARADA em 19/12 esperando a back** (defeitos recorrentes no extrator; pedido em
-`docs/status/back.md`, 19/12). Depois 2009
-regular (listas de suspeitas em `docs/status/download.md`, entradas de 16-18/12). Depois:
+— **2010 (regular e 2ª aplicação) e 2009 regular: PARADAS esperando a back** (defeitos recorrentes no extrator; pedidos em
+`docs/status/back.md`, 19 e 20/12). Retomar quando a back marcar "pronto". Depois
+ (listas de suspeitas em `docs/status/download.md`, entradas de 16-18/12). Depois:
 propostas de redação novas que a sessão de redação pedir aqui. Ordem dos anos antigos (1998-2008) vem depois.
 
 **Como regenerar o banco:** desde 18/12 o `gerar_banco.py` só inclui as provas de `data/enem/provas_liberadas.txt`. Ao terminar a correção de uma prova, acrescentar `<ano>/<arquivo sem .json>` nessa lista e rodar `python3 scripts/gerar_banco.py` na raiz (a cópia no rascunho não é mais necessária). Conferir que nos outros anos só mudou `dificuldade`.
@@ -251,3 +251,5 @@ tela de redação avisar que o tema de 2008 é resumo nosso.
 - "Dê um título à sua redação..." ficou em `instrucoes`. Cabeçalho da página: "ENEM/98" (ano conferido).
 - 19/12/2026: **propostas de redação de 1999 e 1998 (regular) revisadas e LIBERADAS para comentar.** 1999: `comparar_redacao.py` sem diferença; à vista: tema, 3 textos e fontes, proposta e instruções batem; falas dos 5 quadros de Henfil conferem ("cosita mas" está assim na imagem); descrição corresponde. 1998: o PDF tem fonte embaralhada (o script acusa diferenças falsas); decodifiquei o texto (letras deslocadas 29 posições) e conferi com o guardado: igual, só sem acentos no PDF; à vista contra `1998_regular_p1.png`: letra de Gonzaguinha verso a verso, fonte, tema, comando e instruções batem. **Nenhuma correção.** Com isso, **todas as propostas de 1998 a 2026 estão revisadas e liberadas.** Nada publicado.
 - 19/12/2026: **correção de 2010 PARADA antes de começar** (nenhuma edição). Varredura do texto das 4 provas achou defeitos em massa (alternativas desalinhadas em ~49 questões, "Rascunho" na alternativa E em ~19, texto com "_" intercalado em ~19, rodapé/números da página no texto). Pela regra (3+ questões → script), pedido à back em `docs/status/back.md` (19/12) com a lista por prova. Retomo quando a back marcar "pronto para correção". PDFs de 2010 já baixados em `.cache/enem/2010/`. 2009 regular: mesma varredura sem defeito em massa (D1: Q042 Q045 Q073 com menos de 5 alternativas, Q012 Q034 alternativa desalinhada, Q083 número solto; D2: Q129 Q164 número solto, Q094 "_") — pode ser corrigida à mão sem esperar a back.
+- 20/12/2026: **correção de 2009 PARADA** (nenhuma edição). Comparação texto × PDF e 7 painéis vistos: D1 pág. 16 (Q42-Q45) e 25 (Q73-Q75) lidas como 1 coluna (texto misturado; Q42 e Q73 vazias) e faixa "Questão N" salva como figura em 53 questões. Pedido à back em `docs/status/back.md` (20/12). PDFs em `.cache/enem/2009/`; painéis podem ser refeitos com `painel.py`. **Correção sem prova liberada para trabalhar agora**; pedidos de redação: nenhum aberto.
+- 20/12/2026: dúvida da 2011 2ª aplicação D2 Q163 decidida pela Roberta: **gabarito D** (era B, oficial). Aplicado em `edicoes.json`, `duvidas.json` marcada "aplicada", banco regerado (só essa questão mudou). Pedido de explicação no comentário anotado em `docs/status/fichas.md`.

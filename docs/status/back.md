@@ -530,3 +530,18 @@ Comparação texto × PDF (`docs/status/listas/comparar_pdf.py`) da regular: 17 
 os itens 1-4 porque as palavras existem no PDF. Quando a back reextrair, marcar aqui "pronto para correção" e a correção
 retoma (figuras: 167 questões a conferir à vista).
 
+## Pedido da sessão correção (20/12/2026): 2009 regular D1 — 2 páginas lidas como 1 coluna
+- `dia1_caderno1_azul.pdf`, páginas 16 (Q42-Q45) e 25 (Q73-Q75): as duas colunas saem misturadas linha a linha.
+  Q42 e Q73 ficaram sem texto e sem alternativas; Q43, Q44, Q45 e Q75 têm o texto entrelaçado com o da vizinha
+  (alternativas de uma dentro do enunciado da outra); Q74 provavelmente perdeu texto. Mesmo tipo da pendência 1
+  ("divisória recusada"). 7 questões → script (regra do CLAUDE.md).
+- A correção segue com as outras questões de 2009 (edições em `edicoes.json` por id). Ao reextrair, por favor
+  mantenha os nomes das figuras das outras questões (as edições apontam para elas) ou avise aqui o que mudou.
+- Marque aqui "2009 D1 pág. 16 e 25 pronto" quando terminar; a correção confere essas 7 e libera 2009.
+- **Acréscimo (20/12): faixa "Questão N" do cabeçalho guardada como 1º bloco figura** (pendência 3 da back) em 53 das
+  180 questões de 2009: D1 Q001 Q002 Q007 Q011 Q013 Q018 Q026 Q036 Q037 Q038 Q047 Q049 Q052 Q053 Q055 Q056 Q057 Q058
+  Q061 Q068 Q076 Q078 Q080 Q081 Q082 Q089; D2 Q100 Q101 Q110 Q116 Q117 Q128 Q133 Q136 Q137 Q140 Q141 Q146 Q148 Q151 Q152
+  Q153 Q154 Q155 Q156 Q157 Q164 Q167 Q170 Q172 Q175 Q177 Q178 (sinal: 1º bloco figura com largura/altura > 2,5 e
+  altura < 120 px). Com isso a correção de 2009 também fica PARADA até a reextração (para não editar duas vezes).
+  Vistos também: D1 Q013 figura cortada em cima; D1 Q014 figura com texto de outra questão (página larga).
+
