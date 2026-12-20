@@ -120,5 +120,11 @@
   - Links: Descomplica nas 10; Assaad nas 10 (Q42-50 em sequência `?p=27648`...`27640`; Q41 `?p=27638` confirmado pelo resumo);
     Agatha em 9 (falta só Q42). Nenhuma divergência de gabarito. Figuras conferidas: Q45 (charge de Agostini), Q48 (ciclo do cloro).
   - Conta refeita em Python: Q46 (haste de aço, +10 °C → período 0,006% maior, ~5 s/dia).
-  - **Retomar aqui:** lote 6 (Q51-60, CN) com `python3 scripts/fichas_enem/ver.py 2014-regular-D1-CD1 51 60`. Assaad deve seguir
-    `?p=27639`, `27638`...? (conferir: Q41 já usou 27638); classificação CN: conferir tópicos em `data/enem/taxonomia.json` antes de escrever.
+- 20/12/2026: **2014 regular D1: fichas Q51-60 escritas** (`r2014reg_D1_lote06_Q051_060.py`, CN). `comentarios.py`: 0 erro.
+  - Links: Descomplica, Assaad e Agatha nas 10. Nenhuma divergência de gabarito. Figuras conferidas: Q54, 55, 57, 59.
+  - Contas refeitas em Python: Q54 (soma dos saturados), Q55 (12 L/min × 960 min; distratores), Q56 (reduções entre os pares de
+    teores; E = S10), Q57 (Req R/2 × 3R/2; tensão na lâmpada 1 V × V/3), Q59 (ddp Sn +0,16 V).
+  - Q55 B (17 280): uma resolução na busca dizia "18 L/min em 8 mca", mas o gráfico dá ~13,7; a ficha diz que nenhum erro comum
+    explica bem esse valor (regra 6).
+  - **Retomar aqui:** lote 7 (Q61-70) com `python3 scripts/fichas_enem/ver.py 2014-regular-D1-CD1 61 70`. Assaad: preferir
+    `questao-NN-caderno-azul-do-enem-2014/`. Conferir tópicos CN em `data/enem/taxonomia.json`.
