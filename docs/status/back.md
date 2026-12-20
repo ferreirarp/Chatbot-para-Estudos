@@ -15,7 +15,12 @@ como `regular_D1_CD1` com `area: null`. Nada publicado.
 "Extrator 1998-2008: texto de apoio antes do número..."): linha sem número abre a questão seguinte e, em todos
 os anos, o texto depois da alternativa E que volta à margem passa para a questão seguinte.
 
-**Próximo passo exato:** ordem da Roberta (20/12): (1) tipo `segunda` — FEITO; (2) defeitos de 2010 (pendência 4) —
+**Parada em 20/12/2026 por decisão da Roberta.** Feito na sessão: tipo `segunda`; 2010 e 2009 reextraídos (prontos
+para correção); textos compartilhados 2005-2008; 1998-2008 com 5 alternativas 599 → 665 de 693; rótulo "Questão N";
+`.gitignore`, caminhos das edições, faixa no `regra10.py`. Abertas (grandes, em anos já corrigidos à mão): pendência 5
+(extrator 2011-2015) e recortes de figura 2021-2026. À mão (correção): 2010 2ª apl. D1 Q58, D2 Q111.
+
+**Próximo passo exato (histórico):** ordem da Roberta (20/12): (1) tipo `segunda` — FEITO; (2) defeitos de 2010 (pendência 4) —
 FEITO em 20/12 (entrada "20/12/2026 (back): 2010 reextraído" abaixo); (3) textos compartilhados de 1998-2008
 (pendência 1) — FEITO em 20/12 (entrada "20/12/2026 (back): textos compartilhados de 2005-2008"). Ordem da Roberta
 cumprida. Depois, a Roberta escolheu o pedido de 2009 da correção — FEITO em 20/12 (entrada "20/12/2026 (back):
