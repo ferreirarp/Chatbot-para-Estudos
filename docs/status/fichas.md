@@ -223,4 +223,5 @@
   - Lote 5 (Q41-50: 41-45 Humanas, 46-50 Natureza): `r2014ter_D1_lote05_Q041_050.py`. Só Assaad. Q45: dois resumos da mesma página se contradizem sobre a alternativa C (`sem_letra=True`).
   - Lote 6 (Q51-60, Natureza): `r2014ter_D1_lote06_Q051_060.py`. Só Assaad, todas com a mesma letra do gabarito.
   - Lote 7 (Q61-70, Natureza): `r2014ter_D1_lote07_Q061_070.py`. Só Assaad, todas com a mesma letra do gabarito.
-  - **Retomar aqui:** lote 8 (Q71-80) com `python3 scripts/fichas_enem/ver.py 2014-terceira-D1-CD3 71 80`.
+  - Lote 8 (Q71-80, Natureza): `r2014ter_D1_lote08_Q071_080.py`. Só Assaad. Q78: o resumo da página parecia marcar D (gabarito C); ficou `sem_letra=True`.
+  - **Retomar aqui:** lote 9 (Q81-90, fim do 1º dia) com `python3 scripts/fichas_enem/ver.py 2014-terceira-D1-CD3 81 90`.
