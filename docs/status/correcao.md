@@ -10,7 +10,7 @@
 - Proposta de redação **2006** revisada e liberada (18/12, sem mudanças).
 - **2009 regular D1/D2 corrigida** em 20/12 (detalhe no fim do arquivo) e liberada em `provas_liberadas.txt`.
 - Banco `data/banco_questoes.js` regerado em 20/12: 6485 questões (6305 + 180 de 2009), sem os anos não corrigidos.
-- **2010 parada, com a back** (pedido de 20/12 em `docs/status/back.md`). **1998 devolvida à back** (20/12); 1999-2008 a conferir.
+- **2010 parada, com a back** (pedido de 20/12 em `docs/status/back.md`). **1998-2008 com a back** (pedido de 20/12 em `docs/status/back.md`).
 
 **Próximo passo (quando houver):** corrigir o que o download marcar "pronto para correção" em `docs/status/download.md`
 — **2010 (regular e 2ª aplicação) e 2009 regular: PRONTOS (back, 20/12; ver "Pedido da back (20/12/2026)" abaixo)** (defeitos recorrentes no extrator; pedidos em
@@ -291,3 +291,4 @@ Ordem de trabalho do `CLAUDE.md`: revisar → comentários → revisar comentár
   - **Regra dos 3:** crédito na figura (9), texto ao lado da figura (3) e fórmula como figura (3) foram corrigidos à mão; registrados para a back em `problemas-front-back.md` (Back, 20/12).
   - Não feito: amostra visual das questões só de texto que a comparação não acusou. **Nada publicado.**
 - 20/12/2026: **1998 PARADA e devolvida à back** (nenhuma edição). Nas 49 imagens de questão: faixa "ENEM/98" no topo (10), alternativa E cortada (5), texto de apoio compartilhado só na 1ª questão (12+). Pedido com a lista em `docs/status/back.md` ("Pedido da correção (20/12/2026): 1998"). PDF de 1998 em `.cache/enem/1998/`. 1999-2008 não conferidos (provavelmente o mesmo defeito).
+- 20/12/2026: **varredura de 1999-2008** (nenhuma edição): sem o cabeçalho de 1998, mas com alternativa E cortada (4), apoio da questão seguinte no pé da anterior (1999 Q38, 2001 Q29, 2005 Q26/27), apoio compartilhado não ligado (~16 candidatas) e faixa "RASCUNHO" com área em branco em 2006-2008. Somado ao pedido de 1998 em `docs/status/back.md` ("1998-2008"). **1998-2008 esperam a back**; PDFs de todos os anos em `.cache/enem/`.

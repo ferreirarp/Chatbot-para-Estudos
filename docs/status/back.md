@@ -55,7 +55,7 @@ Também aberto (correção, 20/12): 2009 regular D1 págs. 16 e 25 lidas como 1 
 (fica para o fechamento da revisão). PDFs em `.cache/enem` (fora do git): 1998-2008 em `<ano>/<ano>_amarela.pdf`.
 `auditar_habilidade.py` (revisão) ainda lê o caminho antigo da matriz (pedido em `revisao.md`).
 
-## Pedido da correção (20/12/2026): 1998 — recorte da imagem da questão (3 defeitos repetidos)
+## Pedido da correção (20/12/2026): 1998-2008 — recorte da imagem da questão (defeitos repetidos)
 Em 1998 a página mostra a **imagem inteira da questão** (49 de 63 têm `imagem`, sem `blocos`), então o recorte é o que o
 aluno vê. Conferidas as 49 imagens em folhas de contato (PDF em `.cache/enem/1998/1998_amarela.pdf`). Nenhuma edição feita;
 1998 fica fora de `provas_liberadas.txt` até o conserto. Provavelmente vale para 1999-2008 (mesmo extrator): não conferido.
@@ -68,6 +68,22 @@ aluno vê. Conferidas as 49 imagens em folhas de contato (PDF em `.cache/enem/19
    Q56 (depoimentos da Q55). Sugestão: texto-base em imagem, como os de 2005-2008.
 - Menor: Q63 com grande área em branco embaixo. Texto extraído (oculto em "Ver texto extraído") com "(cid:" em Q17 Q31 Q50 Q63.
 - Ainda não conferido em 1998: as 14 questões só de texto (ficam para depois do conserto, porque a reextração pode mudá-las).
+
+**Varredura de 1999-2008 (correção, 20/12; sem edição).** Vistos o topo e o pé dos 381 recortes em folhas de contato e as
+imagens inteiras das ~25 suspeitas. PDFs em `.cache/enem/<ano>/<ano>_amarela.pdf`.
+1. Cabeçalho da página no topo: **só em 1998** (nos outros anos os recortes começam no número da questão).
+2. **Alternativa E cortada embaixo:** 2002 Q13 Q35; 2005 Q26 (tabela e alternativa E cortadas: o resto — linha "Lâmpadas" e
+   "(E) R$ 230." — está no topo da Q27) Q36.
+3. **Texto de apoio da questão seguinte no pé da anterior** (a seguinte fica sem ele): 1999 Q38 (texto "SAPATARIA PAPALIA" e
+   foto são da Q39, que ficou só com o comando e as alternativas); 2001 Q29 (textos I e II de Hobbes/Bobbio são da Q30, que é
+   só texto e diz "Hobbes (texto I)"). 2004 Q24 leva no pé o título "FRANK & ERNEST/Bob Thaves" da tirinha da Q25 (menor).
+4. **Texto de apoio compartilhado não ligado** (questão sem `texto_base` que cita o texto, gráfico ou tabela de outra) —
+   candidatas por busca no enunciado, a confirmar: 1999 Q04 Q05 (texto da Q03), Q25 (gráfico da Q24), Q36 (diagrama da Q35);
+   2000 Q42 (modelo da Q41), Q53; 2001 Q30; 2003 Q25 ("questão anterior"), Q58 ("tabela da questão anterior"); 2004 Q21
+   (poema); 2005 Q01 Q02 (poema), Q59 ("texto 2"); 2008 Q36 (o PDF diz "Gráfico para as questões 35 e 36"). Em 2005-2008 os
+   `texto_base` já montados não foram conferidos.
+5. **2006-2008: a faixa "RASCUNHO" e a área em branco abaixo dela entram no recorte** (vistos 2006 Q20 Q27 Q55; 2007 Q12
+   Q24 Q37; 2008 Q31; parece ser o padrão desses anos). Não esconde nada, mas ocupa até metade da imagem.
 
 ## Pedido da correção (20/12/2026): 2010 — início do texto salvo como figura junto com a faixa "Questão N"
 - **2010 volta para a back; a correção de 2010 está PARADA** (nenhuma edição em `edicoes.json`).
