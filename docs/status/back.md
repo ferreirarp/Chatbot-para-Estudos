@@ -1,33 +1,23 @@
-## RESUMO PARA RETOMAR (sessão back de 16-18/12/2026, antes do /clear)
-**Feito nesta sessão (detalhes nas entradas logo abaixo):**
-1. Rodapé de 2011-2015: perfis "2011" e "2015" e BASE do "2014"; aplicado (commits 2e9355b, 1fd587a).
-2. Colunas da 2010 2ª aplicação: moldura da página ignorada (`eh_moldura`), opção de perfil
-   `CORREDOR_SEM_LINHA` ("2010r"); aplicado (e3fd186).
-3. Coletânea no formato antigo (2009-2011) vira texto-base, com língua quando preciso
-   (`id_texto_base`); `checar.py` pula `*_textos_base.json` (d6c6fab).
-Em todas: comparação antes/depois com `scripts/ferramentas/comparar_extracao`, nenhuma questão pior.
+## RESUMO PARA RETOMAR (sessão back de 18-20/12/2026; ler antes de continuar)
+**Feito nesta sessão (detalhes nas entradas abaixo, mais novas primeiro):**
+1. `gerar_banco.py` só inclui provas de `data/enem/provas_liberadas.txt` (a correção edita a lista).
+2. Várias matrizes de habilidades: `data/matrizes/enem2009.json` (atual) e `enem1998.json` (5 competências,
+   21 habilidades); a habilidade no banco leva `matriz` (e `competencias` na de 1998).
+3. Provas de 1998-2008: extrator à parte `scripts/extrair_prova_antiga.py` (não muda o atual); gravadas em
+   `data/enem/<ano>/regular_D1_CD1.json` com `area: null` (decisão da Roberta) e habilidade em `oficial/`.
+   Ainda fora de `provas_liberadas.txt` (pedido à correção). Pedido à front em `problemas-front-back.md`.
 
-**Pendências da back (sugestões, em ordem):**
-1. **Divisória recusada por causa ainda não vista:** 2011 D2 p. 4, 2013 PPL D2 p. 22, 2015 PPL D1
-   p. 28 (página lida como 1 coluna). Diagnosticar como foi feito com a 2010 2ª aplicação.
-2. **Páginas sem linha divisória em 2011-2015:** 99 páginas; o corredor acha trecho de 2 colunas em
-   80 (muitas são rascunho ou figura larga). Hoje `CORREDOR_SEM_LINHA` só vale no "2010r". Avaliar
-   ligar em outros perfis, sempre com comparação (lista do levantamento: entrada de 18/12, colunas).
-3. **Texto guardado como figura sob a faixa "Questão N"** (2010 2ª aplicação D1 Q58, D2 Q111):
-   legível, mas não pesquisável. Ver por que a faixa do cabeçalho vira figura nesse caderno.
-4. 2010 2ª aplicação D1 Q10: fonte sem mapa de caracteres; só com OCR (fora do extrator).
-5. 9 questões de 2011-2015 ficaram com a imagem antiga da questão inteira (com rodapé), porque
-   alguém já tinha trocado essa imagem: não mexer sem olhar (lista em `listas/rodape_2011_2015.md`).
-6. Pedido antigo ainda aberto nesta página: nível de dificuldade só no final (plano, seção 4).
+**Pendências da back (sugestão de ordem):**
+1. 1998-2008: montar os textos compartilhados ("Texto para as questões ...", 2005-2008), hoje só ligados por id
+   (`estruturar_questoes.py` não aceita os anos antigos).
+2. 1998-2008: olhar as questões sem 5 alternativas no texto (por ano: 98 61/63, 99 54, 00 55, 01 60, 02 49,
+   03 60, 04 52, 05 45, 06 54, 07 53, 08 56) e as 7 "alternativa E longa".
+3. Antigas do resumo anterior: divisória recusada (2011 D2 p. 4, 2013 PPL D2 p. 22, 2015 PPL D1 p. 28);
+   páginas sem linha divisória em 2011-2015; texto como figura sob "Questão N" (2010 2ª aplic. D1 Q58, D2 Q111).
 
-**Avisos para quem continuar:**
-- `aplicar.py` não conhece o campo `texto_base` nem os arquivos `*_textos_base.json`: ao reaplicar
-  coletâneas, ligar e copiar à parte (como em 18/12).
-- O banco (`gerar_banco.py`) e os recortes **não** foram regerados depois destas mudanças; isso é do
-  fechamento da revisão. **Regra nova (18/12):** nada é publicado na página antes da revisão
-  completa da Roberta e do sim dela.
-- A sessão download usa o mesmo extrator: avisar no status dela antes de mudança grande.
-- PDFs ficam em `.cache/enem` (fora do git); baixar com `scripts/ferramentas/baixar_provas.py`.
+**Avisos:** `aplicar.py` não conhece `texto_base` nem `*_textos_base.json`. O banco salvo não foi regerado
+(fica para o fechamento da revisão). PDFs em `.cache/enem` (fora do git): 1998-2008 em `<ano>/<ano>_amarela.pdf`.
+`auditar_habilidade.py` (revisão) ainda lê o caminho antigo da matriz (pedido em `revisao.md`).
 
 ## 19/12/2026 (back): provas de 1998-2008 — ETAPA 4b (extrator à parte) EM ANDAMENTO
 - Decisão da Roberta (19/12): extrator à parte. `scripts/extrair_prova_antiga.py` reaproveita o
