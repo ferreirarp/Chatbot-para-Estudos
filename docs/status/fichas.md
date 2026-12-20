@@ -186,4 +186,11 @@
   - Lote 2 (Q11-20): `r2014rea_D1_lote02_Q011_020.py`. Descomplica nas 10; Assaad em 9; Agatha em 13, 19, 20. Nenhuma
     divergência com o gabarito oficial, mas duas resoluções discordam e ficaram fora dos recursos (nota ao professor):
     Q12 (Agatha diz A; oficial D) e Q19 (Assaad diz A; oficial C). Q11: a prova grafa "Hawls" (a ficha corrige para Rawls).
-  - **Retomar aqui:** lote 3 (Q21-30) com `python3 scripts/fichas_enem/ver.py 2014-reaplicacao-D1-CD3 21 30`.
+  - Lote 3 (Q21-30): `r2014rea_D1_lote03_Q021_030.py`. Descomplica e Assaad nas 10; Agatha em 24, 25, 26. Nenhuma divergência.
+  - **Erro corrigido (lotes 1 e 2):** `registrar(1, ...)` com número e `recs("1")` com texto, então os links não entravam e as
+    20 fichas diziam "sem resolução publicada". Agora `registrar("1", ...)`; os 3 lotes foram rodados de novo e as 30 fichas
+    conferidas (recursos e frase de fonte). **Usar sempre chave em texto nos lotes `r2014rea_*`.**
+  - Varredura de todos os arquivos de fichas por recursos vazios: 2015 rea sem o problema; aparecem 2017 rea D2 (1), 2017 reg
+    D1 (1), 2019 rea D1 (1) e 2021 rea D2 (20 de 90) com `recursos` vazio. Não investigado; conferir se é falta de resolução
+    publicada (aceitável) ou o mesmo erro de chave.
+  - **Retomar aqui:** lote 4 (Q31-40) com `python3 scripts/fichas_enem/ver.py 2014-reaplicacao-D1-CD3 31 40`.

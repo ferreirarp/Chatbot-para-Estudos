@@ -9,19 +9,19 @@ AG = "https://projetoagathaedu.com.br/resolucao-questoes-enem/"
 # Links vistos nos resultados de busca desta sessão (WebSearch, 20/12/2026).
 # Descomplica: "Questão NN da prova cinza do primeiro dia do Enem 2014 Segunda Aplicação" (mesma numeração do banco).
 # Assaad: "Questão NN, caderno branco (3) do ENEM 2014 PPL" (mesma numeração).
-registrar(1, "maria-da-penha-voce-nao-vai-ter-sossego-na-vida-seu-moco-se-der-um-tapa-da-dona-maria-da-penha/",
+registrar("1", "maria-da-penha-voce-nao-vai-ter-sossego-na-vida-seu-moco-se-der-um-tapa-da-dona-maria-da-penha/",
           AS + "questao-01-caderno-branco-3-do-enem-2014-ppl/")
-registrar(2, "sempre-teceremos-panos-de-seda-e-nem-por-isso-vestiremos-melhor/", AS + "?p=26808",
+registrar("2", "sempre-teceremos-panos-de-seda-e-nem-por-isso-vestiremos-melhor/", AS + "?p=26808",
           AG + "sociologia/trabalho-1/10-enem-ppl-2014-o-tema-do-trabalho-feminino-vem-sendo-abordado-pelos-estudos-historicos-mais-recentes-algumas.php")
-registrar(3, "figuras-indicam-mudancas-no-universo-feminino-como/", AS + "?p=26811")
-registrar(4, "quem-acompanhasse-os-debates-na-camara-dos-deputados-em-1884/", AS + "?p=26815",
+registrar("3", "figuras-indicam-mudancas-no-universo-feminino-como/", AS + "?p=26811")
+registrar("4", "quem-acompanhasse-os-debates-na-camara-dos-deputados-em-1884/", AS + "?p=26815",
           AG + "sociologia/trabalho-1/11-enem-ppl-enem-2014-quem-acompanhasse-os-debates-na-camara-dos-deputados-em-1884-poderia-ouvir-a-leitura-de.php")
-registrar(5, "o-proprio-movimento-operario-nao-pode-ser-reduzido-um-conflito-de-interesses-economicos-ou/", AS + "?p=26819")
-registrar(6, "ao-falar-carater-de-um-homem-nao-dizemos-que-ele-e-sabio-ou-que-possui-entendimento/", AS + "?p=26874")
-registrar(7, "no-sistema-democratico-de-schumpeter-os-unicos-participantes-plenos/", AS + "?p=26880")
-registrar(8, "relacoes-estado-brasileiro-com-o-movimento-operario-e-sindical/", AS + "?p=26884")
-registrar(9, "mudanca-mais-significativa-no-sentido-da-palavra-deputado-entre-o-seculo-xviii/", AS + "?p=26885")
-registrar(10, "desde-2002-o-instituto-patrimonio-historico-e-artistico-nacional-iphan/", AS + "?p=26889")
+registrar("5", "o-proprio-movimento-operario-nao-pode-ser-reduzido-um-conflito-de-interesses-economicos-ou/", AS + "?p=26819")
+registrar("6", "ao-falar-carater-de-um-homem-nao-dizemos-que-ele-e-sabio-ou-que-possui-entendimento/", AS + "?p=26874")
+registrar("7", "no-sistema-democratico-de-schumpeter-os-unicos-participantes-plenos/", AS + "?p=26880")
+registrar("8", "relacoes-estado-brasileiro-com-o-movimento-operario-e-sindical/", AS + "?p=26884")
+registrar("9", "mudanca-mais-significativa-no-sentido-da-palavra-deputado-entre-o-seculo-xviii/", AS + "?p=26885")
+registrar("10", "desde-2002-o-instituto-patrimonio-historico-e-artistico-nacional-iphan/", AS + "?p=26889")
 
 ORG = "Formas de organização social, movimentos sociais, pensamento político e ação do Estado"
 PROD = "Características e transformações das estruturas produtivas"
