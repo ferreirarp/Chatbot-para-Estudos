@@ -201,4 +201,6 @@
   - Lote 6 (Q51-60): 10 fichas (Natureza), `r2014rea_D1_lote06_Q051_060.py`. Todas com Descomplica e Assaad, sem divergência de gabarito. Q57: origens dos distratores refeitas em Python (59, 493, 987, 2 960). Verificador: 4885 fichas, 0 erro.
   - Lote 7 (Q61-70): 10 fichas (Natureza), `r2014rea_D1_lote07_Q061_070.py`. Todas com Descomplica e Assaad (Q67 também Agatha), sem divergência de gabarito. Distratores sem conta identificada: Q63 E (5,01) e Q66 D (1 632). Verificador: 4895 fichas, 0 erro.
   - Lote 8 (Q71-80): 10 fichas (Natureza), `r2014rea_D1_lote08_Q071_080.py`. Todas com Descomplica e Assaad (Q72 e Q76 também Agatha), sem divergência de gabarito. Distratores sem conta identificada: Q73 B (0,17 Ω) e Q79 C e D (0,40 e 0,50 m/s). Verificador: 4905 fichas, 0 erro.
-  - **Retomar aqui:** lote 9 (Q81-90) com `python3 scripts/fichas_enem/ver.py 2014-reaplicacao-D1-CD3 81 90`.
+  - Lote 9 (Q81-90): 10 fichas (Natureza), `r2014rea_D1_lote09_Q081_090.py`. Q89: a página do Descomplica apareceu com a letra A, embora a explicação aponte o nitrato de amônio (C oficial); ficou só a Assaad. Distratores sem conta identificada: Q84 E. Verificador: 4915 fichas, 0 erro.
+  - **2014 reaplicação D1 completo: 90 fichas.**
+  - **Retomar aqui:** 2014 reaplicação D2 (CD6), lote 1 (Q91-100); criar `r2014rea_D2_comum.py` a partir de `r2014rea_D1_comum.py` e de `r2014reg_D2_comum.py` (inglês/espanhol).
