@@ -151,5 +151,8 @@
   - Lote 3 (Q106-115): `r2014reg_D2_lote03_Q106_115.py`. Descomplica e Assaad nas 10 (110 e 111 com endereço
     `questao-NNN-caderno-azul-do-enem-2014/`); Agatha em 106, 108, 109, 113, 114. Nenhuma divergência de gabarito.
     Q110: a resolução do Agatha diz "função fática" (as outras dizem metalinguística); ficou fora dos recursos, com nota ao professor.
-  - **Retomar aqui:** lote 4 (Q116-125) com `python3 scripts/fichas_enem/ver.py 2014-regular-D2-CD7 116 125`.
-    Copiar constantes de taxonomia do lote 3.
+  - Lote 4 (Q116-125): `r2014reg_D2_lote04_Q116_125.py`. Descomplica e Assaad nas 10; Agatha em 119, 121, 124.
+    Q116: página do Descomplica sem a letra visível (`sem_letra`); um resumo de busca sugeria C, mas o gabarito oficial é D
+    (impacto social × ganho técnico), e a ficha explica a diferença. Nenhuma divergência nas demais.
+  - **Retomar aqui:** lote 5 (Q126-135) com `python3 scripts/fichas_enem/ver.py 2014-regular-D2-CD7 126 135`.
+    Copiar constantes de taxonomia do lote 4.
