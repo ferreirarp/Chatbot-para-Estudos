@@ -31,6 +31,12 @@ certos (→, ≤, ×, ↑): `regular_D1_CD1_Q009/Q025/Q035/Q056/Q057.png`, `bloc
 `blocos/regular_D1_CD1_T14_f2.png` (quadro dos indicadores, usado pela Q014). Nomes iguais; nada apagado. Ainda faltam
 em 1999 a linha separadora no pé (conserto 4).
 
+**AVISO DA BACK (21/12/2026) — conserto 5 feito (crédito fora da figura, textos de apoio):** o crédito que ficava
+dentro da imagem agora é texto, logo abaixo (ou acima) da figura, em 12 textos de apoio: 2003 T57, 2005 T17, 2006
+T56, 2007 T23, T35, T45, T58, 2008 T01, T22, T30, T35, T48. Regravados `data/enem/<ano>/regular_D1_CD1_textos_base.json`
+desses anos e 13 figuras `img/blocos/regular_D1_CD1_T..._f1.png` (e T01_f2 de 2008), mesmos nomes. Nenhuma questão
+mudou. Fica na figura o crédito que faz parte do desenho (ex.: fonte impressa dentro do gráfico da 2008 T48).
+
 **AVISO DA BACK (21/12/2026) — conserto 4 feito (pé e topo das imagens inteiras, 1998-2008):** 410 imagens
 `data/enem/<ano>/img/regular_D1_CD1_QNNN.png` regravadas (mesmos nomes): saem os fios de separação (1998, 1999, 2000,
 2001, 2002 Q009, 2005), o traço do bloco seguinte (2007, 26 questões; 2006 Q021), o pedaço da balança no topo da 1998
