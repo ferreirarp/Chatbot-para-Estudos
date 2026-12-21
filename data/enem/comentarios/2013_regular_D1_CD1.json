@@ -4449,5 +4449,676 @@
    "https://plataformaassaad.com.br/?p=29258",
    "https://descomplica.com.br/gabarito-enem/questoes/2013/primeiro-dia"
   ]
+ },
+ "71": {
+  "enunciado": "Texto: a varfarina é um anticoagulante: diminui a agregação das plaquetas quando sua concentração no plasma passa de 1,0 mg/L. Mas acima de 4,0 mg/L pode causar hemorragias. A varfarina fica só no plasma, que é cerca de 60% do volume do sangue. O medicamento é uma solução injetável na veia, com 3,0 mg/mL. Um adulto com 5,0 L de sangue vai receber esse tratamento.\n\nA pergunta: qual é o volume máximo da solução que pode ser aplicado, pela veia, sem causar hemorragias?",
+  "correta": "Siga três passos:\n\n1. Volume de plasma: 60% de 5,0 L = 3,0 L.\n2. Massa máxima de varfarina no plasma: 4,0 mg/L × 3,0 L = 12 mg.\n3. Volume da solução que contém 12 mg: 12 mg ÷ 3,0 mg/mL = **4,0 mL**.\n\nResposta **D**.",
+  "distratores": {
+   "A": "1,0 mL usa o limite mínimo de eficácia (1,0 mg/L × 3 L = 3 mg), e não o limite máximo de 4,0 mg/L.",
+   "B": "1,7 mL usa o limite mínimo (1,0 mg/L) com o volume total de sangue: 1 × 5 ÷ 3 ≈ 1,7.",
+   "C": "2,7 mL usa 40% do sangue (2 L) em vez dos 60% de plasma: 4 × 2 ÷ 3 ≈ 2,7.",
+   "E": "6,7 mL corresponde a usar o volume total de sangue (5 L) em vez do plasma: 4 × 5 ÷ 3 ≈ 6,7. A varfarina fica só no plasma."
+  },
+  "dica": "Em quanto volume a varfarina se dissolve: no sangue todo ou só no plasma? Quantos miligramas cabem até o limite de 4,0 mg/L?",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 71 da prova azul do 1º dia do ENEM 2013 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2013/primeiro-dia/a-varfarina-e-um-farmaco-que-diminui-a-agregacao-plaquetaria-e-por-isso-e-utilizada/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   },
+   {
+    "titulo": "Resolução da questão 71 do ENEM 2013 (Projeto Agatha)",
+    "url": "https://projetoagathaedu.com.br/resolucao-questoes-enem/quimica/solucoes-quimicas/10-enem-2013-a-varfarina-e-um-farmaco-que-diminui-a-agregacao-plaquetaria-e-por-isso-e-utilizada-como.php",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Projeto Agatha"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Química",
+    "conteudo": "Água",
+    "topico": "Concentração das soluções",
+    "subtopico": "Concentração de medicamento no plasma"
+   },
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Qualidade de vida das populações humanas",
+    "topico": "Principais doenças que afetam a população brasileira: caracterização, prevenção e profilaxia",
+    "subtopico": "Anticoagulantes e dose segura"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** calcular a dose máxima de um medicamento a partir da concentração limite e do volume de plasma.\n\n**O que facilita:** as contas são simples (porcentagem e divisão).\n\n**O que dificulta:** o aluno precisa perceber que o volume de diluição é o do plasma (3 L), não o do sangue todo; E atrai quem usa 5 L.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H25 de Ciências da Natureza (caracterizar materiais ou substâncias, identificando etapas, rendimentos ou implicações biológicas, sociais, econômicas ou ambientais de sua obtenção ou produção).\n\n**Habilidade na questão:** A H25 de Ciências da Natureza pede caracterizar materiais ou substâncias, identificando etapas, rendimentos ou implicações biológicas de sua produção ou uso; aqui o passo decisivo é usar a concentração limite no plasma para dimensionar a dose segura.",
+   "em_sala": "Faça com a turma uma diluição com corante alimentício em volumes diferentes de água e relacione a cor (concentração) com o volume. Depois, discuta por que a dose de medicamentos depende do volume do corpo.",
+   "atualidades": "O uso de anticoagulantes exige acompanhamento com exames de sangue periódicos, e a automedicação com esses fármacos é perigosa.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 71 da prova azul do 1º dia do ENEM 2013 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2013/primeiro-dia/a-varfarina-e-um-farmaco-que-diminui-a-agregacao-plaquetaria-e-por-isso-e-utilizada/",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Resolução comentada da questão 71, caderno azul do ENEM 2013 (Plataforma Assaad)",
+     "url": "https://plataformaassaad.com.br/?p=29264",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Resolução da questão 71 do ENEM 2013 (Projeto Agatha)",
+     "url": "https://projetoagathaedu.com.br/resolucao-questoes-enem/quimica/solucoes-quimicas/10-enem-2013-a-varfarina-e-um-farmaco-que-diminui-a-agregacao-plaquetaria-e-por-isso-e-utilizada-como.php",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2013/primeiro-dia/a-varfarina-e-um-farmaco-que-diminui-a-agregacao-plaquetaria-e-por-isso-e-utilizada/",
+   "https://plataformaassaad.com.br/?p=29264",
+   "https://projetoagathaedu.com.br/resolucao-questoes-enem/quimica/solucoes-quimicas/10-enem-2013-a-varfarina-e-um-farmaco-que-diminui-a-agregacao-plaquetaria-e-por-isso-e-utilizada-como.php",
+   "https://descomplica.com.br/gabarito-enem/questoes/2013/primeiro-dia"
+  ]
+ },
+ "72": {
+  "enunciado": "Texto: um eletricista quer medir, numa cozinha, a tensão aplicada à geladeira (G), a corrente total e a corrente na lâmpada (L). No diagrama, a geladeira, uma tomada (T) e a lâmpada estão ligadas em paralelo entre os fios fase e neutro. Ele tem um voltímetro (V) e dois amperímetros (A).\n\nA pergunta: qual esquema mostra a ligação correta dos instrumentos? (As alternativas mostram cinco circuitos.)",
+  "correta": "Duas regras:\n\n- **Voltímetro em paralelo** com o aparelho cuja tensão se quer medir.\n- **Amperímetro em série** com o trecho cuja corrente se quer medir.\n\nEntão: o voltímetro fica entre fase e neutro, ao lado da geladeira; um amperímetro fica no ramo da lâmpada, em série com ela; o outro fica num fio principal (fase ou neutro), antes da divisão em ramos, para medir a corrente total. O esquema E mostra exatamente isso: voltímetro em paralelo com a geladeira, um amperímetro em série com a lâmpada e outro no fio neutro, por onde passa toda a corrente. Resposta **E**.",
+  "distratores": {
+   "A": "O voltímetro está em série com a geladeira; assim ele não mede a tensão e a geladeira não funciona.",
+   "B": "O voltímetro está em série com a geladeira, e os amperímetros estão em paralelo, o que causaria curto-circuito.",
+   "C": "O voltímetro está certo, mas os dois amperímetros estão ligados em paralelo, como se fossem voltímetros.",
+   "D": "O amperímetro da corrente total está ligado sozinho entre fase e neutro, em paralelo, o que causaria curto-circuito."
+  },
+  "dica": "Para medir tensão, o instrumento fica ao lado do aparelho ou no caminho da corrente? E para medir corrente?",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 72 da prova azul do 1º dia do ENEM 2013 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2013/primeiro-dia/um-eletricista-analisa-o-diagrama-de-uma-instalacao-eletrica-residencial-para-planejar-medicoes/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   },
+   {
+    "titulo": "Resolução da questão 72 do ENEM 2013 (Projeto Agatha)",
+    "url": "https://projetoagathaedu.com.br/resolucao-questoes-enem/fisica/eletricidade-2/16-enem-2013-um-eletricista-analisa-o-diagrama-de-uma-instalacao-eletrica-residencial-para-planejar.php",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Projeto Agatha"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Física",
+    "conteudo": "Fenômenos Elétricos e Magnéticos",
+    "topico": "Medidores elétricos",
+    "subtopico": "Ligação de voltímetro e amperímetro"
+   },
+   {
+    "disciplina": "Física",
+    "conteudo": "Fenômenos Elétricos e Magnéticos",
+    "topico": "Circuitos elétricos simples",
+    "subtopico": "Instalação residencial em paralelo"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** ligar corretamente voltímetro e amperímetros num circuito residencial.\n\n**O que facilita:** as regras de ligação dos medidores são poucas e diretas.\n\n**O que dificulta:** os esquemas são parecidos; o aluno precisa analisar cada instrumento de cada alternativa e localizar onde passa a corrente total.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H5 de Ciências da Natureza (dimensionar circuitos ou dispositivos elétricos de uso cotidiano).\n\n**Habilidade na questão:** A H5 de Ciências da Natureza pede dimensionar circuitos ou dispositivos elétricos de uso cotidiano; aqui o passo decisivo é aplicar as regras de ligação em série e em paralelo para posicionar os medidores.",
+   "em_sala": "Monte um circuito com pilhas e lâmpadas pequenas e um multímetro. Peça que os alunos meçam tensão e corrente e mostre o que acontece com a leitura quando o instrumento é ligado do jeito errado (com cuidado para não queimar o fusível do multímetro).",
+   "atualidades": "Instalações elétricas malfeitas podem causar choques e incêndios, o que reforça a importância de serviços feitos por profissionais.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 72 da prova azul do 1º dia do ENEM 2013 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2013/primeiro-dia/um-eletricista-analisa-o-diagrama-de-uma-instalacao-eletrica-residencial-para-planejar-medicoes/",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Resolução comentada da questão 72, caderno azul do ENEM 2013 (Plataforma Assaad)",
+     "url": "https://plataformaassaad.com.br/?p=29267",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Resolução da questão 72 do ENEM 2013 (Projeto Agatha)",
+     "url": "https://projetoagathaedu.com.br/resolucao-questoes-enem/fisica/eletricidade-2/16-enem-2013-um-eletricista-analisa-o-diagrama-de-uma-instalacao-eletrica-residencial-para-planejar.php",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2013/primeiro-dia/um-eletricista-analisa-o-diagrama-de-uma-instalacao-eletrica-residencial-para-planejar-medicoes/",
+   "https://plataformaassaad.com.br/?p=29267",
+   "https://projetoagathaedu.com.br/resolucao-questoes-enem/fisica/eletricidade-2/16-enem-2013-um-eletricista-analisa-o-diagrama-de-uma-instalacao-eletrica-residencial-para-planejar.php",
+   "https://descomplica.com.br/gabarito-enem/questoes/2013/primeiro-dia"
+  ]
+ },
+ "73": {
+  "enunciado": "Texto: uma indústria quer escolher a linhagem de microalgas que mais secreta polímeros comestíveis, recolhidos do meio de cultura. O gráfico mostra a proporção de organelas no citoplasma de cada linhagem:\n\n| Linhagem | Núcleo | Retículo endoplasmático | Complexo golgiense | Mitocôndrias |\n|---|---|---|---|---|\n| I | 20 | 20 | 50 | 10 |\n| II | 20 | 35 | 40 | 5 |\n| III | 20 | 15 | 35 | 30 |\n| IV | 20 | 40 | 20 | 20 |\n| V | 20 | 35 | 15 | 30 |\n\nA pergunta: qual linhagem dá o maior rendimento de polímeros secretados no meio de cultura?",
+  "correta": "A organela responsável por empacotar e secretar substâncias para fora da célula é o **complexo golgiense**: ele modifica as moléculas, forma vesículas e as envia para a membrana. A palavra-chave da pergunta é \"secretados\". A linhagem com a maior proporção de complexo golgiense é a **I** (50%). Resposta **A**.",
+  "distratores": {
+   "B": "A linhagem II tem bastante complexo golgiense (40%), mas menos que a I.",
+   "C": "A linhagem III tem muitas mitocôndrias, que produzem energia, mas menos complexo golgiense que a I.",
+   "D": "A linhagem IV tem o maior retículo endoplasmático, mas a etapa de secreção depende do complexo golgiense, que nela é baixo.",
+   "E": "A linhagem V tem pouco complexo golgiense (15%)."
+  },
+  "dica": "Qual organela empacota e manda substâncias para fora da célula? Qual linhagem tem mais dela?",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 73 da prova azul do 1º dia do ENEM 2013 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2013/primeiro-dia/uma-industria-esta-escolhendo-uma-linhagem-de-microalgas-que-otimize/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Moléculas, células e tecidos",
+    "topico": "Estrutura e fisiologia celular: membrana, citoplasma e núcleo",
+    "subtopico": "Complexo golgiense e secreção celular"
+   },
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Moléculas, células e tecidos",
+    "topico": "Aplicações de biotecnologia na produção de alimentos, fármacos e componentes biológicos",
+    "subtopico": "Microalgas na indústria"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** relacionar a secreção celular ao complexo golgiense e ler a tabela do gráfico.\n\n**O que facilita:** os valores estão na tabela abaixo do gráfico; basta achar o maior valor numa linha.\n\n**O que dificulta:** D atrai quem associa produção de polímeros ao retículo endoplasmático; o aluno precisa notar que a pergunta fala de secreção.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H29 de Ciências da Natureza (interpretar experimentos ou técnicas que utilizam seres vivos, analisando implicações para o ambiente, a saúde, a produção de alimentos, matérias primas ou produtos industriais).\n\n**Habilidade na questão:** A H29 de Ciências da Natureza pede interpretar experimentos ou técnicas que utilizam seres vivos, analisando implicações para o ambiente, a saúde ou a produção; aqui o passo decisivo é usar a função do complexo golgiense para escolher a linhagem mais adequada à produção industrial.",
+   "em_sala": "Monte com a turma uma \"linha de produção\" da célula: núcleo (instrução), retículo (fabricação), complexo golgiense (embalagem e envio) e mitocôndria (energia). Peça que os alunos escolham a linhagem de cada pergunta: mais secreção, mais energia, mais síntese.",
+   "atualidades": "Microalgas são estudadas como fonte de alimentos, suplementos e biocombustíveis.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 73 da prova azul do 1º dia do ENEM 2013 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2013/primeiro-dia/uma-industria-esta-escolhendo-uma-linhagem-de-microalgas-que-otimize/",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Resolução comentada da questão 73, caderno azul do ENEM 2013 (Plataforma Assaad)",
+     "url": "https://plataformaassaad.com.br/?p=29271",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2013/primeiro-dia/uma-industria-esta-escolhendo-uma-linhagem-de-microalgas-que-otimize/",
+   "https://plataformaassaad.com.br/?p=29271",
+   "https://descomplica.com.br/gabarito-enem/questoes/2013/primeiro-dia"
+  ]
+ },
+ "74": {
+  "enunciado": "Texto (Oliver Sacks, *Tio Tungstênio*): \"Eu também podia decompor a água, se fosse salgada ou acidulada, usando a pilha de Daniell como fonte de força. [...] vendo-a separar-se em seus elementos, o oxigênio em um eletrodo, o hidrogênio no outro.\"\n\nA pergunta: o princípio do método descrito é usado industrialmente em qual processo?",
+  "correta": "O autor descreve uma **eletrólise**: usar corrente elétrica para decompor uma substância. Na indústria, a eletrólise é a base da produção de **alumínio**: a alumina (Al₂O₃), extraída da bauxita, é fundida e submetida a corrente elétrica, e o alumínio se deposita num dos eletrodos. Resposta **C**.",
+  "distratores": {
+   "A": "O ouro das pepitas já está na forma de metal; é separado por processos físicos, não por eletrólise.",
+   "B": "O calcário é extraído de rochas por mineração e moagem, sem eletrólise.",
+   "D": "O ferro é obtido em alto-forno, por redução com carvão, e não por eletrólise.",
+   "E": "A amônia é produzida pela reação direta entre hidrogênio e nitrogênio com catalisador, sem eletrólise."
+  },
+  "dica": "O que o autor usa para separar a água em seus elementos? Qual metal é produzido na indústria usando esse mesmo recurso?",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 74 da prova azul do 1º dia do ENEM 2013 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2013/primeiro-dia/eu-tambem-podia-decompor-a-agua-se-fosse-salgada-ou-acidulada/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   },
+   {
+    "titulo": "Resolução da questão 74 do ENEM 2013 (Projeto Agatha)",
+    "url": "https://projetoagathaedu.com.br/resolucao-questoes-enem/quimica/eletroquimica/07-enem-2013-eu-tambem-podia-decompor-a-agua-se-fosse-salgada-ou-acidulada-usando-a-pilha-de-daniell-como.php",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Projeto Agatha"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Química",
+    "conteudo": "Transformações Químicas e Energia",
+    "topico": "Eletrólise",
+    "subtopico": "Eletrólise da água e produção de alumínio"
+   },
+   {
+    "disciplina": "Química",
+    "conteudo": "Relações da Química com as Tecnologias, a Sociedade e o Meio Ambiente",
+    "topico": "Mineração e Metalurgia",
+    "subtopico": "Obtenção de alumínio a partir da bauxita"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** reconhecer a eletrólise no texto e associá-la à produção industrial de alumínio.\n\n**O que facilita:** o texto descreve com clareza o uso de uma pilha para decompor a água.\n\n**O que dificulta:** D atrai porque o ferro também é obtido de óxidos; o aluno precisa saber que no ferro o processo é químico (alto-forno), não elétrico.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H8 de Ciências da Natureza (identificar etapas em processos de obtenção, transformação, utilização ou reciclagem de recursos naturais, energéticos ou matérias-primas, considerando processos biológicos, químicos ou físicos neles envolvidos).\n\n**Habilidade na questão:** A H8 de Ciências da Natureza pede identificar etapas em processos de obtenção, transformação, utilização ou reciclagem de recursos naturais; aqui o passo decisivo é ligar o princípio da eletrólise à etapa de obtenção do alumínio.",
+   "em_sala": "Faça a eletrólise da água com uma bateria de 9 V, dois lápis apontados nas duas pontas (grafite como eletrodos) e água com sal ou bicarbonato. Observe as bolhas nos eletrodos e compare os volumes.",
+   "atualidades": "A reciclagem de latas de alumínio economiza boa parte da energia elétrica que seria gasta na eletrólise.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 74 da prova azul do 1º dia do ENEM 2013 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2013/primeiro-dia/eu-tambem-podia-decompor-a-agua-se-fosse-salgada-ou-acidulada/",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Resolução comentada da questão 74, caderno azul do ENEM 2013 (Plataforma Assaad)",
+     "url": "https://plataformaassaad.com.br/?p=29276",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Resolução da questão 74 do ENEM 2013 (Projeto Agatha)",
+     "url": "https://projetoagathaedu.com.br/resolucao-questoes-enem/quimica/eletroquimica/07-enem-2013-eu-tambem-podia-decompor-a-agua-se-fosse-salgada-ou-acidulada-usando-a-pilha-de-daniell-como.php",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2013/primeiro-dia/eu-tambem-podia-decompor-a-agua-se-fosse-salgada-ou-acidulada/",
+   "https://plataformaassaad.com.br/?p=29276",
+   "https://projetoagathaedu.com.br/resolucao-questoes-enem/quimica/eletroquimica/07-enem-2013-eu-tambem-podia-decompor-a-agua-se-fosse-salgada-ou-acidulada-usando-a-pilha-de-daniell-como.php",
+   "https://descomplica.com.br/gabarito-enem/questoes/2013/primeiro-dia"
+  ]
+ },
+ "75": {
+  "enunciado": "Texto: o chuveiro elétrico transforma energia elétrica em energia térmica, aquecendo a água. Um chuveiro feito para 110 V pode ser adaptado para 220 V, mantendo a mesma potência. Uma forma de fazer isso é trocar a resistência por outra, do mesmo material.\n\nA pergunta: a nova resistência deve ter qual característica?",
+  "correta": "Dois passos:\n\n1. Potência: P = V² ÷ R. Para manter P com a tensão dobrada (110 V → 220 V), V² fica 4 vezes maior, então R precisa ficar **4 vezes maior**.\n2. Resistência do fio: R = ρ · L ÷ A (ρ é a resistividade do material, L o comprimento e A a área da seção reta). Com o mesmo material, R fica 4 vezes maior se o comprimento for 4 vezes maior ou se a área for 4 vezes menor.\n\nEntre as alternativas, a que dá isso é a **quarta parte da área da seção reta do fio**. Resposta **E**.",
+  "distratores": {
+   "A": "Dobrar o comprimento só dobra a resistência; é preciso quadruplicá-la.",
+   "B": "Reduzir o comprimento pela metade diminui a resistência, o contrário do necessário.",
+   "C": "Reduzir a área pela metade só dobra a resistência.",
+   "D": "Quadruplicar a área diminui a resistência para um quarto, o contrário do necessário."
+  },
+  "dica": "Se a tensão dobra e a potência deve ficar igual, o que precisa acontecer com a resistência? Como se muda a resistência de um fio?",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 75 da prova azul do 1º dia do ENEM 2013 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2013/primeiro-dia/o-chuveiro-eletrico-e-um-dispositivo-capaz-de-transformar-energia-eletrica-em-energia-termica/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   },
+   {
+    "titulo": "Resolução da questão 75 do ENEM 2013 (Projeto Agatha)",
+    "url": "https://projetoagathaedu.com.br/resolucao-questoes-enem/fisica/eletricidade-2/15-enem-2013-o-chuveiro-eletrico-e-um-dispositivo-capaz-de-transformar-energia-eletrica-em-energia.php",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Projeto Agatha"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Física",
+    "conteudo": "Fenômenos Elétricos e Magnéticos",
+    "topico": "Resistência elétrica e resistividade",
+    "subtopico": "Adaptação de chuveiro de 110 V para 220 V"
+   },
+   {
+    "disciplina": "Física",
+    "conteudo": "Fenômenos Elétricos e Magnéticos",
+    "topico": "Potência e consumo de energia em dispositivos elétricos",
+    "subtopico": "P = V²/R"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** combinar a relação de potência com a segunda lei de Ohm para dimensionar um resistor.\n\n**O que facilita:** as alternativas mostram mudanças simples de comprimento e área.\n\n**O que dificulta:** o aluno precisa perceber que dobrar a tensão exige quadruplicar (e não dobrar) a resistência; A e C atraem quem pensa que basta dobrar.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H5 de Ciências da Natureza (dimensionar circuitos ou dispositivos elétricos de uso cotidiano).\n\n**Habilidade na questão:** A H5 de Ciências da Natureza pede dimensionar circuitos ou dispositivos elétricos de uso cotidiano; aqui o passo decisivo é calcular a nova resistência pela potência e traduzi-la em mudança na geometria do fio.",
+   "em_sala": "Leve a resistência de um chuveiro (nova ou velha) para a sala e mostre o fio enrolado. Compare as resistências de chuveiros de 127 V e 220 V e discuta por que a espessura do fio muda.",
+   "atualidades": "O chuveiro elétrico tem potência alta, e o tempo de banho influi bastante na conta de luz.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 75 da prova azul do 1º dia do ENEM 2013 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2013/primeiro-dia/o-chuveiro-eletrico-e-um-dispositivo-capaz-de-transformar-energia-eletrica-em-energia-termica/",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Resolução comentada da questão 75, caderno azul do ENEM 2013 (Plataforma Assaad)",
+     "url": "https://plataformaassaad.com.br/?p=29278",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Resolução da questão 75 do ENEM 2013 (Projeto Agatha)",
+     "url": "https://projetoagathaedu.com.br/resolucao-questoes-enem/fisica/eletricidade-2/15-enem-2013-o-chuveiro-eletrico-e-um-dispositivo-capaz-de-transformar-energia-eletrica-em-energia.php",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2013/primeiro-dia/o-chuveiro-eletrico-e-um-dispositivo-capaz-de-transformar-energia-eletrica-em-energia-termica/",
+   "https://plataformaassaad.com.br/?p=29278",
+   "https://projetoagathaedu.com.br/resolucao-questoes-enem/fisica/eletricidade-2/15-enem-2013-o-chuveiro-eletrico-e-um-dispositivo-capaz-de-transformar-energia-eletrica-em-energia.php",
+   "https://descomplica.com.br/gabarito-enem/questoes/2013/primeiro-dia"
+  ]
+ },
+ "76": {
+  "enunciado": "Texto: uma pessoa precisa da força de atrito nos pés para andar sobre uma superfície. Assim, quem sobe uma rampa em linha reta é ajudado pela força de atrito que o chão exerce nos seus pés.\n\nA pergunta: quais são a direção e o sentido dessa força de atrito, em relação ao movimento da pessoa?",
+  "correta": "Para andar, o pé empurra o chão **para trás**, ao longo da rampa. Pela terceira lei de Newton (ação e reação), o chão empurra o pé **para a frente**. Essa força é o atrito, e é ela que faz a pessoa avançar. O atrito sempre age ao longo da superfície de contato. Então a força é **paralela ao plano e no mesmo sentido do movimento**. Resposta **C**.",
+  "distratores": {
+   "A": "Perpendicular ao plano é a direção da força normal, não do atrito.",
+   "B": "O atrito se opõe ao escorregamento do pé, que tende a deslizar para trás; por isso a força sobre o pé aponta para a frente, e não contra o movimento da pessoa.",
+   "D": "Na rampa, a superfície é inclinada; a força de atrito acompanha a rampa, e não a horizontal.",
+   "E": "Vertical para cima seria uma combinação de normal e atrito, ou o peso invertido; não é a direção do atrito."
+  },
+  "dica": "Quando você anda, empurra o chão para que lado? Para que lado o chão empurra você?",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 76 da prova azul do 1º dia do ENEM 2013 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2013/primeiro-dia/uma-pessoa-necessita-da-forca-de-atrito-em-seus-pes-para-se-deslocar-sobre-uma-superficie/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   },
+   {
+    "titulo": "Resolução da questão 76 do ENEM 2013 (Projeto Agatha)",
+    "url": "https://projetoagathaedu.com.br/resolucao-fisica-1/forca-de-atrito/07-enem-2013-uma-pessoa-necessita-da-forca-de-atrito-em-seus-pes-para-se-deslocar-sobre-uma-superficie-logo-uma.php",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Projeto Agatha"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Física",
+    "conteudo": "O movimento, o equilíbrio e a descoberta de leis físicas",
+    "topico": "Força de atrito, força peso, força normal de contato e tração",
+    "subtopico": "Atrito na caminhada"
+   },
+   {
+    "disciplina": "Física",
+    "conteudo": "O movimento, o equilíbrio e a descoberta de leis físicas",
+    "topico": "Leis de Newton",
+    "subtopico": "Ação e reação entre pé e chão"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** identificar a direção e o sentido da força de atrito na caminhada.\n\n**O que facilita:** o texto já diz que o atrito ajuda a pessoa a subir.\n\n**O que dificulta:** B atrai quem decorou que o atrito é sempre contrário ao movimento; o aluno precisa perceber que o atrito se opõe ao deslizamento do pé, não ao movimento da pessoa.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H20 de Ciências da Natureza (caracterizar causas ou efeitos dos movimentos de partículas, substâncias, objetos ou corpos celestes).\n\n**Habilidade na questão:** A H20 de Ciências da Natureza pede caracterizar causas ou efeitos dos movimentos de partículas, substâncias, objetos ou corpos celestes; aqui o passo decisivo é aplicar ação e reação para concluir que o atrito no pé aponta para a frente, ao longo da rampa.",
+   "em_sala": "Peça que um aluno tente andar de meias num chão encerado ou sobre um skate parado. Discuta o que muda quando o atrito diminui e para que lado o pé empurra o chão.",
+   "atualidades": "Pisos antiderrapantes em rampas e calçadas são usados para aumentar o atrito e evitar quedas.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 76 da prova azul do 1º dia do ENEM 2013 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2013/primeiro-dia/uma-pessoa-necessita-da-forca-de-atrito-em-seus-pes-para-se-deslocar-sobre-uma-superficie/",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Resolução comentada da questão 76, caderno azul do ENEM 2013 (Plataforma Assaad)",
+     "url": "https://plataformaassaad.com.br/?p=29289",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Resolução da questão 76 do ENEM 2013 (Projeto Agatha)",
+     "url": "https://projetoagathaedu.com.br/resolucao-fisica-1/forca-de-atrito/07-enem-2013-uma-pessoa-necessita-da-forca-de-atrito-em-seus-pes-para-se-deslocar-sobre-uma-superficie-logo-uma.php",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2013/primeiro-dia/uma-pessoa-necessita-da-forca-de-atrito-em-seus-pes-para-se-deslocar-sobre-uma-superficie/",
+   "https://plataformaassaad.com.br/?p=29289",
+   "https://projetoagathaedu.com.br/resolucao-fisica-1/forca-de-atrito/07-enem-2013-uma-pessoa-necessita-da-forca-de-atrito-em-seus-pes-para-se-deslocar-sobre-uma-superficie-logo-uma.php",
+   "https://descomplica.com.br/gabarito-enem/questoes/2013/primeiro-dia"
+  ]
+ },
+ "77": {
+  "enunciado": "Texto: a produção de aço envolve aquecer o minério de ferro com carvão (carbono) e ar. O produto, o ferro-gusa, tem cerca de 3,3% de carbono. Para tirar o excesso de carbono, o ferro-gusa é aquecido com gás oxigênio puro. Os dois produtos principais são o aço doce (liga de ferro com 0,3% de carbono restante) e o gás carbônico. Massas molares: C = 12 g/mol e O = 16 g/mol.\n\nA pergunta: se um forno recebeu 2,5 toneladas de ferro-gusa, a massa de gás carbônico formada na produção de aço doce, em quilogramas, é mais próxima de qual valor?",
+  "correta": "1. Carbono que sai: o teor cai de 3,3% para 0,3%, então sai cerca de 3,0% da massa: 3,0% de 2 500 kg = **75 kg de carbono**.\n2. Reação: C + O₂ → CO₂. Cada 12 g de carbono formam 44 g de CO₂ (12 + 2 × 16).\n3. Massa de CO₂: 75 kg × 44 ÷ 12 = **275 kg**.\n\nResposta **D**.\n\n(Uma conta mais exata, considerando que a massa do material diminui quando o carbono sai, dá cerca de 276 kg; o valor mais próximo continua sendo 275.)",
+  "distratores": {
+   "A": "28 kg não corresponde à massa de carbono nem à de CO₂.",
+   "B": "75 kg é a massa de carbono que sai, e não a de gás carbônico.",
+   "C": "175 kg pode vir de usar uma proporção errada entre carbono e CO₂.",
+   "E": "303 kg corresponde a usar todo o carbono do ferro-gusa (3,3%, cerca de 82,5 kg), mas 0,3% fica no aço doce."
+  },
+  "dica": "Quanto carbono sai do ferro-gusa? Cada 12 g de carbono viram quantos gramas de CO₂?",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 77 da prova azul do 1º dia do ENEM 2013 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2013/primeiro-dia/a-producao-de-aco-envolve-o-aquecimento-do-minerio-de-ferro/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   },
+   {
+    "titulo": "Resolução da questão 77 do ENEM 2013 (Projeto Agatha)",
+    "url": "https://projetoagathaedu.com.br/resolucao-questoes-enem/quimica/estequiometria/13-enem-2013-a-producao-de-aco-envolve-o-aquecimento-do-minerio-de-ferro-junto-com-carvao-carbono-e-ar-a.php",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Projeto Agatha"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Química",
+    "conteudo": "Representação das transformações químicas",
+    "topico": "Cálculos estequiométricos",
+    "subtopico": "Massa de CO₂ na produção de aço"
+   },
+   {
+    "disciplina": "Química",
+    "conteudo": "Relações da Química com as Tecnologias, a Sociedade e o Meio Ambiente",
+    "topico": "Mineração e Metalurgia",
+    "subtopico": "Siderurgia: ferro-gusa e aço"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** calcular a massa de CO₂ formada a partir da variação do teor de carbono.\n\n**O que facilita:** a reação é simples (C + O₂ → CO₂) e as massas molares são dadas.\n\n**O que dificulta:** o aluno precisa usar a diferença dos teores (3,3% − 0,3%), e não o teor total; E atrai quem usa os 3,3%, e B quem para na massa de carbono.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H26 de Ciências da Natureza (avaliar implicações sociais, ambientais e/ou econômicas na produção ou no consumo de recursos energéticos ou minerais, identificando transformações químicas ou de energia envolvidas nesses processos).\n\n**Habilidade na questão:** A H26 de Ciências da Natureza pede avaliar implicações sociais, ambientais e/ou econômicas na produção ou no consumo de recursos energéticos ou minerais; aqui o passo decisivo é quantificar o CO₂ liberado na etapa de transformação do ferro-gusa em aço.",
+   "em_sala": "Resolva a conta com a turma em etapas e depois amplie: estime o CO₂ emitido por uma siderúrgica que produz milhares de toneladas por dia e discuta alternativas de redução de emissões.",
+   "atualidades": "A produção de aço com menos emissões de gás carbônico é tema de pesquisa e de debate sobre o clima.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 77 da prova azul do 1º dia do ENEM 2013 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2013/primeiro-dia/a-producao-de-aco-envolve-o-aquecimento-do-minerio-de-ferro/",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Resolução comentada da questão 77, caderno azul do ENEM 2013 (Plataforma Assaad)",
+     "url": "https://plataformaassaad.com.br/?p=29292",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Resolução da questão 77 do ENEM 2013 (Projeto Agatha)",
+     "url": "https://projetoagathaedu.com.br/resolucao-questoes-enem/quimica/estequiometria/13-enem-2013-a-producao-de-aco-envolve-o-aquecimento-do-minerio-de-ferro-junto-com-carvao-carbono-e-ar-a.php",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2013/primeiro-dia/a-producao-de-aco-envolve-o-aquecimento-do-minerio-de-ferro/",
+   "https://plataformaassaad.com.br/?p=29292",
+   "https://projetoagathaedu.com.br/resolucao-questoes-enem/quimica/estequiometria/13-enem-2013-a-producao-de-aco-envolve-o-aquecimento-do-minerio-de-ferro-junto-com-carvao-carbono-e-ar-a.php",
+   "https://descomplica.com.br/gabarito-enem/questoes/2013/primeiro-dia"
+  ]
+ },
+ "78": {
+  "enunciado": "Texto (Ministério da Saúde): o vírus da rubéola preocupa especialmente nas grávidas, por causa da síndrome da rubéola congênita (SRC), que pode levar a aborto e malformações. Com campanhas de vacinação, os casos entre mulheres diminuíram muito nas últimas décadas; a partir de 2008, as campanhas se intensificaram e passaram a dar mais enfoque à vacinação de homens jovens.\n\nA pergunta: considerando a preocupação com a SRC, por que as campanhas passaram a vacinar os homens?",
+  "correta": "A SRC acontece quando uma gestante é infectada e o vírus chega ao feto. As mulheres já estavam bastante vacinadas, mas os homens não, e podiam pegar o vírus e passá-lo para gestantes (parceiras, familiares, colegas). Vacinando os homens, corta-se essa fonte de contágio. Os homens são vacinados porque **transmitem o vírus a mulheres gestantes**. Resposta **B**.",
+  "distratores": {
+   "A": "O texto não diz que os homens ficam mais expostos; o ponto é que eles podem transmitir o vírus às gestantes.",
+   "C": "O homem não infecta o feto diretamente; o vírus chega ao feto pela mãe infectada.",
+   "D": "A vacina protege quem é vacinado; o homem não transfere imunidade à parceira.",
+   "E": "Não há indicação de que os homens sejam mais suscetíveis que as mulheres."
+  },
+  "dica": "Como o vírus chega ao feto? Quem pode levar o vírus até a gestante?",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 78 da prova azul do 1º dia do ENEM 2013 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2013/primeiro-dia/a-contaminacao-pelo-virus-da-rubeola-e-especialmente-preocupante-em-gravidas/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   },
+   {
+    "titulo": "Resolução da questão 78 do ENEM 2013 (Projeto Agatha)",
+    "url": "https://projetoagathaedu.com.br/resolucao-questoes-enem/biologia/programas-de-saude-1/26-enem-2013-a-contaminacao-pelo-virus-da-rubeola-e-especialmente-preocupante-em-gravidas-devido-a-sindrome-da.php",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Projeto Agatha"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Qualidade de vida das populações humanas",
+    "topico": "Principais doenças que afetam a população brasileira: caracterização, prevenção e profilaxia",
+    "subtopico": "Rubéola e síndrome da rubéola congênita"
+   },
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Qualidade de vida das populações humanas",
+    "topico": "Legislação e cidadania",
+    "subtopico": "Campanhas de vacinação"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** explicar a estratégia de vacinar homens para proteger gestantes da rubéola.\n\n**O que facilita:** o texto informa que os casos entre mulheres já haviam caído.\n\n**O que dificulta:** C e D trazem ideias erradas, mas comuns, sobre transmissão e imunidade; o aluno precisa entender a vacinação como proteção coletiva.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H30 de Ciências da Natureza (avaliar propostas de alcance individual ou coletivo, identificando aquelas que visam à preservação e a implementação da saúde individual, coletiva ou do ambiente).\n\n**Habilidade na questão:** A H30 de Ciências da Natureza pede avaliar propostas de alcance individual ou coletivo, identificando aquelas que visam à preservação e à implementação da saúde; aqui o passo decisivo é ver a vacinação dos homens como medida coletiva que interrompe a transmissão às gestantes.",
+   "em_sala": "Simule a transmissão de uma doença na sala com cartões (vacinado/não vacinado) e mostre como a vacinação de uma parte do grupo protege os não vacinados. Relacione com a imunidade coletiva.",
+   "atualidades": "Manter altas as coberturas vacinais continua sendo um desafio de saúde pública no Brasil.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 78 da prova azul do 1º dia do ENEM 2013 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2013/primeiro-dia/a-contaminacao-pelo-virus-da-rubeola-e-especialmente-preocupante-em-gravidas/",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Resolução comentada da questão 78, caderno azul do ENEM 2013 (Plataforma Assaad)",
+     "url": "https://plataformaassaad.com.br/?p=29295",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Resolução da questão 78 do ENEM 2013 (Projeto Agatha)",
+     "url": "https://projetoagathaedu.com.br/resolucao-questoes-enem/biologia/programas-de-saude-1/26-enem-2013-a-contaminacao-pelo-virus-da-rubeola-e-especialmente-preocupante-em-gravidas-devido-a-sindrome-da.php",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2013/primeiro-dia/a-contaminacao-pelo-virus-da-rubeola-e-especialmente-preocupante-em-gravidas/",
+   "https://plataformaassaad.com.br/?p=29295",
+   "https://projetoagathaedu.com.br/resolucao-questoes-enem/biologia/programas-de-saude-1/26-enem-2013-a-contaminacao-pelo-virus-da-rubeola-e-especialmente-preocupante-em-gravidas-devido-a-sindrome-da.php",
+   "https://descomplica.com.br/gabarito-enem/questoes/2013/primeiro-dia"
+  ]
+ },
+ "79": {
+  "enunciado": "Texto: um circuito em série tem uma pilha, uma lâmpada incandescente e uma chave. Ao ligar a chave, a lâmpada acende quase na hora, irradiando calor e luz. Popularmente, associa-se a irradiação de energia a um \"desgaste da corrente\" ao atravessar o filamento, e à rapidez com que a lâmpada começa a brilhar. Essa explicação está em desacordo com o modelo clássico de corrente.\n\nA pergunta: de acordo com esse modelo, o fato de a lâmpada acender quase instantaneamente está relacionado à rapidez com que o quê?",
+  "correta": "Os fios e o filamento já estão cheios de elétrons livres. Eles se movem devagar (frações de milímetro por segundo), então não é preciso que um elétron saia da pilha e chegue à lâmpada. Quando a chave fecha, o que se espalha quase instantaneamente pelo circuito é o **campo elétrico**, que põe em movimento, ao mesmo tempo, os elétrons de todos os pontos, inclusive os do filamento. Por isso a lâmpada acende quase na hora. Resposta **D**.",
+  "distratores": {
+   "A": "\"Fluido elétrico\" é uma ideia antiga; e a corrente não precisa se deslocar da pilha até a lâmpada para acendê-la.",
+   "B": "Os elétrons livres se movem devagar no fio; não atravessam o circuito rapidamente.",
+   "C": "A bateria não envia cargas até o filamento; os elétrons livres já estão lá.",
+   "E": "Não há choque entre cargas positivas e negativas no filamento; a corrente nos metais é de elétrons."
+  },
+  "dica": "Os elétrons que fazem a lâmpada acender vêm da pilha ou já estão no filamento? O que coloca todos eles em movimento ao mesmo tempo?",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 79 da prova azul do 1º dia do ENEM 2013 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2013/primeiro-dia/um-circuito-em-serie-e-formado-por-uma-pilha-uma-lampada-incandescente-e-uma-chave-interruptora/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Física",
+    "conteudo": "Fenômenos Elétricos e Magnéticos",
+    "topico": "Carga elétrica e corrente elétrica",
+    "subtopico": "Modelo clássico de corrente elétrica"
+   },
+   {
+    "disciplina": "Física",
+    "conteudo": "Fenômenos Elétricos e Magnéticos",
+    "topico": "Campo elétrico e potencial elétrico",
+    "subtopico": "Estabelecimento do campo elétrico no circuito"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** explicar o acendimento quase instantâneo pela propagação do campo elétrico, contrapondo-a ao senso comum.\n\n**O que facilita:** o texto já indica que a explicação popular está errada.\n\n**O que dificulta:** B parece correta para quem imagina os elétrons correndo pelo fio; o aluno precisa saber que a velocidade dos elétrons é baixa.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H3 de Ciências da Natureza (confrontar interpretações científicas com interpretações baseadas no senso comum, ao longo do tempo ou em diferentes culturas).\n\n**Habilidade na questão:** A H3 de Ciências da Natureza pede confrontar interpretações científicas com interpretações baseadas no senso comum; aqui o passo decisivo é separar a velocidade dos elétrons (baixa) da propagação do campo elétrico (muito rápida).",
+   "em_sala": "Use a analogia de uma mangueira já cheia de água: ao abrir a torneira, a água sai na ponta quase na hora, mas a água que sai não é a que acabou de entrar. Discuta os limites da analogia.",
+   "atualidades": "A substituição das lâmpadas incandescentes por lâmpadas de LED, mais eficientes, reduziu o desperdício de energia em forma de calor.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 79 da prova azul do 1º dia do ENEM 2013 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2013/primeiro-dia/um-circuito-em-serie-e-formado-por-uma-pilha-uma-lampada-incandescente-e-uma-chave-interruptora/",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Resolução comentada da questão 79, caderno azul do ENEM 2013 (Plataforma Assaad)",
+     "url": "https://plataformaassaad.com.br/?p=29297",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2013/primeiro-dia/um-circuito-em-serie-e-formado-por-uma-pilha-uma-lampada-incandescente-e-uma-chave-interruptora/",
+   "https://plataformaassaad.com.br/?p=29297",
+   "https://descomplica.com.br/gabarito-enem/questoes/2013/primeiro-dia"
+  ]
+ },
+ "80": {
+  "enunciado": "Texto: estudos de fluxo de energia mostram que a alta produtividade dos manguezais está diretamente relacionada às taxas de produção primária líquida e à rápida reciclagem dos nutrientes. Exemplos de seres vivos desse ambiente: aves, caranguejos, insetos, peixes e algas.\n\nA pergunta: desses grupos, quais contribuem diretamente para manter essa produtividade?",
+  "correta": "Produção primária é a fabricação de matéria orgânica pelos **produtores**, os seres que fazem fotossíntese. A produção primária líquida é o que sobra dessa produção depois da respiração dos próprios produtores, e é ela que alimenta todo o ecossistema. Entre os grupos citados, o único produtor é o das **algas**. Resposta **B**.",
+  "distratores": {
+   "A": "As aves são consumidoras; dependem da produção primária, não a realizam.",
+   "C": "Os peixes são consumidores.",
+   "D": "Os insetos são consumidores (ou decompositores, em alguns casos), não produtores.",
+   "E": "Os caranguejos são consumidores e participam da reciclagem de nutrientes, mas não fazem produção primária."
+  },
+  "dica": "Quem, nessa lista, faz fotossíntese?",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 80 da prova azul do 1º dia do ENEM 2013 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2013/primeiro-dia/estudos-de-fluxo-de-energia-em-ecossistemas-demonstram-que-a-alta-produtividade-nos-manguezais/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Ecologia e ciências ambientais",
+    "topico": "Fluxo de energia no ecossistema",
+    "subtopico": "Produção primária líquida em manguezais"
+   },
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Ecologia e ciências ambientais",
+    "topico": "Biomas brasileiros",
+    "subtopico": "Manguezal"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** identificar os produtores como responsáveis pela produção primária líquida.\n\n**O que facilita:** só um dos grupos faz fotossíntese.\n\n**O que dificulta:** o texto também fala de reciclagem de nutrientes, o que pode levar o aluno a escolher os caranguejos; vale discutir que a pergunta enfatiza a produção primária.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\nO texto atribui a produtividade também à reciclagem de nutrientes, papel em que caranguejos e decompositores participam. O gabarito oficial considera apenas a contribuição direta para a produção primária (algas); vale explicitar essa leitura com a turma.\n\n**Dados do INEP:** habilidade H14 de Ciências da Natureza (identificar padrões em fenômenos e processos vitais dos organismos, como manutenção do equilíbrio interno, defesa, relações com o ambiente, sexualidade, entre outros).\n\n**Habilidade na questão:** A H14 de Ciências da Natureza pede identificar padrões em fenômenos e processos vitais dos organismos; aqui o passo decisivo é reconhecer as algas como produtoras que sustentam o fluxo de energia do manguezal.",
+   "em_sala": "Monte com a turma a teia alimentar do manguezal com os seres citados e marque produtores, consumidores e decompositores. Discuta por que a energia que chega às aves depende das algas.",
+   "atualidades": "Os manguezais sofrem com aterros, ocupação urbana e poluição, e sua conservação é tema ambiental no litoral brasileiro.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 80 da prova azul do 1º dia do ENEM 2013 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2013/primeiro-dia/estudos-de-fluxo-de-energia-em-ecossistemas-demonstram-que-a-alta-produtividade-nos-manguezais/",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Resolução comentada da questão 80, caderno azul do ENEM 2013 (Plataforma Assaad)",
+     "url": "https://plataformaassaad.com.br/?p=29300",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2013/primeiro-dia/estudos-de-fluxo-de-energia-em-ecossistemas-demonstram-que-a-alta-produtividade-nos-manguezais/",
+   "https://plataformaassaad.com.br/?p=29300",
+   "https://descomplica.com.br/gabarito-enem/questoes/2013/primeiro-dia"
+  ]
  }
 }
