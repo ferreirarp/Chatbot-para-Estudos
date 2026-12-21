@@ -26,6 +26,11 @@ decidir se apaga; (b) **1999 Q004 já estava ligada ao T03** (o `questoes: [3, 5
 ("NO BRASIL 1980-2008") ficou no topo da figura do T11 (dá para acertar com edição do T11, conserto 1). Reg. D1 Q004-Q006:
 não regravada, porque vocês já corrigiram à mão; se preferirem a extração (T05 comum a Q005-Q006), peçam à back.
 
+**AVISO DA BACK (21/12/2026) — conserto 3 feito (1999, símbolos):** regravadas 7 imagens de 1999 com os símbolos
+certos (→, ≤, ×, ↑): `regular_D1_CD1_Q009/Q025/Q035/Q056/Q057.png`, `blocos/regular_D1_CD1_T03_f1.png` e
+`blocos/regular_D1_CD1_T14_f2.png` (quadro dos indicadores, usado pela Q014). Nomes iguais; nada apagado. Ainda faltam
+em 1999 a linha separadora no pé (conserto 4).
+
 **PEDIDO ABERTO (sessão de fichas, 21/12/2026) — trocar gabarito, decisão da Roberta:** 2014 3ª aplicação D2 CD6
 **Q148** (`2014-terceira-D2-CD6-Q148`): gabarito **A** (oficial, prova e gabarito do INEP conferidos) → **E**. Conta: 0,5 km
 S, 2 km L, 3 km N, 2,5 km O → o ponto final B fica 0,5 km a oeste e 2,5 km ao norte de A = 1 quadrado O e 5 N (malha de

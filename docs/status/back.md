@@ -30,7 +30,16 @@ linhas em branco); 7. detalhes de texto (aspas 2000, hífen+espaço, espaço em 
   `edicoes.json` (regra: não gravar por cima); a extração nova dela daria T05 (figura da erosão) ligado a Q005-Q006 e
   a Q004 E sem a figura. Se a correção quiser trocar a edição à mão pela extração, pede aqui. Limite: o T11 tem a 2ª
   linha do título ("NO BRASIL 1980-2008") dentro da figura (mesmo defeito da reg. D2 Q167).
-- 3 a 8: a fazer.
+- **3 (1999, símbolos da fonte Symbol nas imagens): PRONTO.** `extrair_prova_antiga.py` (`symbol_padrao`): a Symbol de
+  1999 vem sem a fonte embutida; o script grava no cache uma cópia do PDF com ela declarada como fonte padrão
+  (`.cache/enem/1999/1999_amarela_symbol.pdf`) e desenha as imagens por essa cópia; o texto continua lido do
+  original (lido pela cópia piorava). Antes × depois 1998-2008: todos os JSON iguais; mudaram só 7 imagens de 1999
+  (Q009, Q025, Q035, Q056, Q057, T03_f1, T14_f2 — quadro dos indicadores da Q014), conferidas à vista: →, ≤, ×, ↑
+  certos. Gravadas (1999 sem correção à mão). 3 imagens de 2003/2007 saíram com ~50-550 pixels de borda de letra
+  diferentes, mas o script antigo rodado sozinho dá o mesmo: é efeito da ordem de execução no desenho, não do
+  conserto; não gravadas. Resto (vai com o 7): o texto escondido de busca de Q009/Q025/Q035/Q057 ainda tem "®",
+  "£", "´" no lugar de →, ≤, ×.
+- 4 a 8: a fazer.
 
 **Estado (antes do pedido acima):** nenhum pedido aberto da correção. Tudo commitado e enviado. Nada publicado (só com a revisão completa e o
 sim da Roberta). Verificador (`python3 scripts/manutencao.py --so-verificar`): **593 pendências**, estável.
