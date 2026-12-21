@@ -5120,5 +5120,676 @@
    "https://plataformaassaad.com.br/?p=29300",
    "https://descomplica.com.br/gabarito-enem/questoes/2013/primeiro-dia"
   ]
+ },
+ "81": {
+  "enunciado": "Texto: entre as substâncias usadas no tratamento de água está o sulfato de alumínio. Em meio alcalino, ele forma partículas em suspensão na água, às quais as impurezas presentes no meio se aderem.\n\nA pergunta: qual método de separação é comumente usado para retirar o sulfato de alumínio com as impurezas aderidas?",
+  "correta": "O sulfato de alumínio forma flocos (aglomerados de partículas) que \"pegam\" a sujeira da água. Depois, é preciso separar esses flocos da água. Entre as opções, o método usado em estações de tratamento é a **flotação**: bolhas de ar bem pequenas são injetadas na água, grudam nos flocos e os levam até a superfície, de onde são raspados. Resposta **A**.",
+  "distratores": {
+   "B": "Levigação usa uma corrente de água para arrastar partículas mais leves (como na separação do ouro da areia); não serve para retirar flocos da água.",
+   "C": "Ventilação separa sólidos de densidades diferentes com corrente de ar, como na separação de cascas de grãos.",
+   "D": "Os flocos são pequenos e moles demais para ficarem retidos numa peneira.",
+   "E": "A centrifugação separa por rotação, mas não é usada para grandes volumes de água em estações de tratamento."
+  },
+  "dica": "Os flocos com sujeira estão misturados a uma grande quantidade de água. Que método, entre os listados, consegue levá-los até a superfície para serem retirados?",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 81 da prova azul do 1º dia do ENEM 2013 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2013/primeiro-dia/entre-as-substancias-usadas-para-o-tratamento-de-agua-esta-o-sulfato-de-aluminio-que/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Química",
+    "conteudo": "Materiais, suas propriedades e usos",
+    "topico": "Misturas: tipos e métodos de separação",
+    "subtopico": "Floculação e flotação no tratamento de água"
+   },
+   {
+    "disciplina": "Química",
+    "conteudo": "Relações da Química com as Tecnologias, a Sociedade e o Meio Ambiente",
+    "topico": "Poluição e tratamento de água",
+    "subtopico": "Etapas do tratamento de água"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** reconhecer o método de separação usado para retirar os flocos no tratamento de água.\n\n**O que facilita:** as demais alternativas são métodos usados em outros contextos e fáceis de descartar quando se conhecem.\n\n**O que dificulta:** muitos livros apresentam a decantação como etapa após a floculação, e ela não está entre as alternativas; o aluno precisa conhecer a flotação.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\nAlgumas resoluções comentam a redação: quem agrega as impurezas é o hidróxido de alumínio formado a partir do sulfato, e a decantação é a etapa mais citada nos livros. Vale mostrar à turma que estações de tratamento podem usar decantação ou flotação.\n\n**Dados do INEP:** habilidade H4 de Ciências da Natureza (avaliar propostas de intervenção no ambiente, considerando a qualidade da vida humana ou medidas de conservação, recuperação ou utilização sustentável da biodiversidade).\n\n**Habilidade na questão:** A H4 de Ciências da Natureza pede avaliar propostas de intervenção no ambiente, considerando a qualidade da vida humana ou medidas de conservação; aqui o passo decisivo é identificar a etapa de separação que retira os flocos e torna a água própria para consumo.",
+   "em_sala": "Com supervisão, faça em sala uma floculação com água barrenta, um pouco de sulfato de alumínio (vendido em lojas de piscina) e cal. Observe os flocos se formando e discuta como eles podem ser separados.",
+   "atualidades": "O acesso a água tratada ainda não é universal no Brasil, e as etapas do tratamento são tema de educação ambiental.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 81 da prova azul do 1º dia do ENEM 2013 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2013/primeiro-dia/entre-as-substancias-usadas-para-o-tratamento-de-agua-esta-o-sulfato-de-aluminio-que/",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Resolução comentada da questão 81, caderno azul do ENEM 2013 (Plataforma Assaad)",
+     "url": "https://plataformaassaad.com.br/?p=29357",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2013/primeiro-dia/entre-as-substancias-usadas-para-o-tratamento-de-agua-esta-o-sulfato-de-aluminio-que/",
+   "https://plataformaassaad.com.br/?p=29357",
+   "https://descomplica.com.br/gabarito-enem/questoes/2013/primeiro-dia"
+  ]
+ },
+ "82": {
+  "enunciado": "Texto: num piano, o Dó central e a próxima nota Dó (Dó maior) têm sons parecidos, mas não idênticos. Um programa de computador mostra o formato dessas ondas sonoras. Nas figuras, está marcado o mesmo intervalo de tempo (T): nele, a onda do Dó central completa um ciclo, e a do Dó maior completa dois.\n\nA pergunta: qual é a razão entre as frequências do Dó central e do Dó maior?",
+  "correta": "Frequência é o número de ciclos por unidade de tempo. No mesmo intervalo T:\n\n- o Dó central faz 1 ciclo;\n- o Dó maior faz 2 ciclos.\n\nLogo, a frequência do Dó maior é o dobro, e a razão f(Dó central) ÷ f(Dó maior) = 1 ÷ 2 = **1/2**. Na música, essa relação de dobro de frequência entre duas notas de mesmo nome se chama oitava. Resposta **A**.",
+  "distratores": {
+   "B": "2 é a razão invertida (Dó maior ÷ Dó central).",
+   "C": "Razão 1 significaria frequências iguais, mas as figuras mostram números de ciclos diferentes no mesmo tempo.",
+   "D": "1/4 corresponderia a quatro ciclos do Dó maior para cada ciclo do Dó central.",
+   "E": "4 inverte a razão e ainda erra a contagem de ciclos."
+  },
+  "dica": "No mesmo intervalo T, quantos ciclos completa cada onda? Qual delas tem mais ciclos por segundo?",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 82 da prova azul do 1º dia do ENEM 2013 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2013/primeiro-dia/em-um-piano-o-do-central-e-a-proxima-nota-do-do-maior-apresentam-sons-parecidos-mas-nao-identico/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   },
+   {
+    "titulo": "Resolução da questão 82 do ENEM 2013 (Projeto Agatha)",
+    "url": "https://projetoagathaedu.com.br/resolucao-questoes-enem/fisica/ondulatoria-2/16-enem-2013-em-um-piano-o-do-central-e-a-proxima-nota-do-do-maior-apresentam-sons-parecidos-mas-nao.php",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Projeto Agatha"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Física",
+    "conteudo": "Oscilações, ondas, óptica e radiação",
+    "topico": "Período, frequência, ciclo",
+    "subtopico": "Frequência das notas musicais"
+   },
+   {
+    "disciplina": "Física",
+    "conteudo": "Oscilações, ondas, óptica e radiação",
+    "topico": "Ondas em diferentes meios de propagação",
+    "subtopico": "Ondas sonoras e oitava"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** comparar frequências a partir da contagem de ciclos num mesmo intervalo de tempo.\n\n**O que facilita:** a figura marca o mesmo intervalo T nas duas ondas.\n\n**O que dificulta:** o aluno precisa contar ciclos em ondas de formato irregular e não inverter a razão pedida (Dó central ÷ Dó maior).\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H1 de Ciências da Natureza (reconhecer características ou propriedades de fenômenos ondulatórios ou oscilatórios, relacionando-os a seus usos em diferentes contextos).\n\n**Habilidade na questão:** A H1 de Ciências da Natureza pede reconhecer características ou propriedades de fenômenos ondulatórios ou oscilatórios, relacionando-os a seus usos; aqui o passo decisivo é ler nas figuras o número de ciclos e relacioná-lo à frequência do som.",
+   "em_sala": "Use um aplicativo de afinador ou de análise de áudio no celular e toque (ou cante) duas notas separadas por uma oitava. Compare as frequências mostradas.",
+   "atualidades": "Aplicativos de celular que medem a frequência do som são usados por músicos para afinar instrumentos.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 82 da prova azul do 1º dia do ENEM 2013 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2013/primeiro-dia/em-um-piano-o-do-central-e-a-proxima-nota-do-do-maior-apresentam-sons-parecidos-mas-nao-identico/",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Resolução comentada da questão 82, caderno azul do ENEM 2013 (Plataforma Assaad)",
+     "url": "https://plataformaassaad.com.br/?p=29359",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Resolução da questão 82 do ENEM 2013 (Projeto Agatha)",
+     "url": "https://projetoagathaedu.com.br/resolucao-questoes-enem/fisica/ondulatoria-2/16-enem-2013-em-um-piano-o-do-central-e-a-proxima-nota-do-do-maior-apresentam-sons-parecidos-mas-nao.php",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2013/primeiro-dia/em-um-piano-o-do-central-e-a-proxima-nota-do-do-maior-apresentam-sons-parecidos-mas-nao-identico/",
+   "https://plataformaassaad.com.br/?p=29359",
+   "https://projetoagathaedu.com.br/resolucao-questoes-enem/fisica/ondulatoria-2/16-enem-2013-em-um-piano-o-do-central-e-a-proxima-nota-do-do-maior-apresentam-sons-parecidos-mas-nao.php",
+   "https://descomplica.com.br/gabarito-enem/questoes/2013/primeiro-dia"
+  ]
+ },
+ "83": {
+  "enunciado": "Texto: termômetros digitais funcionam pela relação entre temperatura e diferença de potencial elétrico. No circuito mostrado, o sensor de temperatura (Rs) ocupa um dos braços. A fonte é de 10 V. O braço da esquerda tem 470 Ω em cima e Rs embaixo; o da direita tem 470 Ω em cima e 120 Ω embaixo. O voltímetro liga o ponto entre os resistores da esquerda (terminal +) ao ponto entre os resistores da direita (terminal −).\n\nA pergunta: para uma temperatura em que Rs = 100 Ω, qual será a leitura do voltímetro?",
+  "correta": "Cada braço é um divisor de tensão ligado aos 10 V. Calcule a tensão em cada ponto medido, em relação ao fio de baixo:\n\n- Esquerda (terminal +): 10 × 100 ÷ (470 + 100) = 1 000 ÷ 570 ≈ 1,75 V.\n- Direita (terminal −): 10 × 120 ÷ (470 + 120) = 1 200 ÷ 590 ≈ 2,03 V.\n\nO voltímetro mostra (+) − (−) = 1,75 − 2,03 ≈ **−0,3 V**. O sinal negativo indica que o terminal + está num potencial menor que o terminal −. Resposta **D**.",
+  "distratores": {
+   "A": "+6,2 V não corresponde à diferença de potencial entre os dois pontos ligados ao voltímetro.",
+   "B": "+1,7 V é só a tensão no ponto da esquerda; falta subtrair a do ponto da direita.",
+   "C": "+0,3 V tem o valor certo, mas o sinal errado: o terminal + está no potencial menor.",
+   "E": "−6,2 V também não corresponde à diferença entre os pontos medidos; o valor correto é bem menor."
+  },
+  "dica": "Calcule a tensão no meio de cada braço como um divisor de tensão. Depois faça (terminal +) menos (terminal −).",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 83 da prova azul do 1º dia do ENEM 2013 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2013/primeiro-dia/medir-temperatura-e-fundamental-em-muitas-aplicacoes-e-apresentar-a-leitura-em-mostradores-digitais/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   },
+   {
+    "titulo": "Resolução da questão 83 do ENEM 2013 (Projeto Agatha)",
+    "url": "https://projetoagathaedu.com.br/resolucao-questoes-enem/fisica/eletricidade-2/13-enem-2013-medir-temperatura-e-fundamental-em-muitas-aplicacoes-e-apresentar-a-leitura-em.php",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Projeto Agatha"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Física",
+    "conteudo": "Fenômenos Elétricos e Magnéticos",
+    "topico": "Circuitos elétricos simples",
+    "subtopico": "Ponte de resistores e sensor de temperatura"
+   },
+   {
+    "disciplina": "Física",
+    "conteudo": "Fenômenos Elétricos e Magnéticos",
+    "topico": "Medidores elétricos",
+    "subtopico": "Leitura de voltímetro com sinal"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** calcular a diferença de potencial numa ponte de resistores usando divisores de tensão.\n\n**O que facilita:** os valores são dados e as contas são de proporção.\n\n**O que dificulta:** o aluno precisa identificar os dois divisores, calcular cada potencial e respeitar o sinal da leitura; C atrai quem acerta o valor e erra o sinal.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H5 de Ciências da Natureza (dimensionar circuitos ou dispositivos elétricos de uso cotidiano).\n\n**Habilidade na questão:** A H5 de Ciências da Natureza pede dimensionar circuitos ou dispositivos elétricos de uso cotidiano; aqui o passo decisivo é tratar cada braço como divisor de tensão e calcular a diferença lida pelo voltímetro.",
+   "em_sala": "Monte a ponte com resistores e um multímetro (ou num simulador de circuitos on-line) e troque o resistor de 100 Ω por outros valores, mostrando como a leitura muda de sinal.",
+   "atualidades": "Sensores de temperatura eletrônicos estão presentes em termômetros digitais, celulares, carros e eletrodomésticos.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 83 da prova azul do 1º dia do ENEM 2013 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2013/primeiro-dia/medir-temperatura-e-fundamental-em-muitas-aplicacoes-e-apresentar-a-leitura-em-mostradores-digitais/",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Resolução comentada da questão 83, caderno azul do ENEM 2013 (Plataforma Assaad)",
+     "url": "https://plataformaassaad.com.br/?p=29370",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Resolução da questão 83 do ENEM 2013 (Projeto Agatha)",
+     "url": "https://projetoagathaedu.com.br/resolucao-questoes-enem/fisica/eletricidade-2/13-enem-2013-medir-temperatura-e-fundamental-em-muitas-aplicacoes-e-apresentar-a-leitura-em.php",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2013/primeiro-dia/medir-temperatura-e-fundamental-em-muitas-aplicacoes-e-apresentar-a-leitura-em-mostradores-digitais/",
+   "https://plataformaassaad.com.br/?p=29370",
+   "https://projetoagathaedu.com.br/resolucao-questoes-enem/fisica/eletricidade-2/13-enem-2013-medir-temperatura-e-fundamental-em-muitas-aplicacoes-e-apresentar-a-leitura-em.php",
+   "https://descomplica.com.br/gabarito-enem/questoes/2013/primeiro-dia"
+  ]
+ },
+ "84": {
+  "enunciado": "Texto (*Ciência Hoje*): corais exóticos encontrados na Ilha Grande podem ameaçar o equilíbrio dos ecossistemas do litoral do Rio de Janeiro. Vindos do Oceano Pacífico, foram trazidos por plataformas de petróleo e outras embarcações, provavelmente na década de 1980, e disputam com as espécies nativas espaço e alimento. Organismos invasores são a segunda maior causa de perda de biodiversidade, atrás só da destruição direta de hábitats. As populações de espécies invasoras crescem indefinidamente e ocupam o espaço dos organismos nativos.\n\nA pergunta: as populações de espécies invasoras crescem bastante por terem qual vantagem?",
+  "correta": "No lugar de origem, a população de uma espécie é controlada por predadores, parasitas e doenças que evoluíram junto com ela. Quando a espécie chega a um ambiente novo, esses inimigos naturais ficaram para trás. Sem eles, a população cresce sem freio e toma o espaço das nativas. A vantagem é **não possuírem parasitas e predadores naturais presentes no ambiente exótico**. Resposta **B**.",
+  "distratores": {
+   "A": "Toda espécie tem genes deletérios em seu conjunto gênico; não é isso que explica o crescimento.",
+   "C": "Nenhuma espécie se adapta a qualquer clima ou condição; a invasora encontrou um ambiente favorável.",
+   "D": "O texto fala em disputa por alimento, não em capacidade de consumir todo tipo de alimento.",
+   "E": "Tamanho corporal não é o fator que explica o sucesso das invasoras."
+  },
+  "dica": "No ambiente de origem, o que controla o tamanho da população dessa espécie? Esses controles vieram junto para o Brasil?",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 84 da prova azul do 1º dia do ENEM 2013 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2013/primeiro-dia/apesar-de-belos-e-impressionantes-corais-exoticos-encontrados-na-ilha-grande/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   },
+   {
+    "titulo": "Resolução da questão 84 do ENEM 2013 (Projeto Agatha)",
+    "url": "https://projetoagathaedu.com.br/resolucao-questoes-enem/biologia/ecologia-4/13-enem-2013-apesar-de-belos-e-impressionantes-corais-exoticos-encontrados-na-ilha-grande-podem-ser-uma-ameaca-ao.php",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Projeto Agatha"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Ecologia e ciências ambientais",
+    "topico": "Interações entre os seres vivos",
+    "subtopico": "Espécies invasoras e ausência de inimigos naturais"
+   },
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Ecologia e ciências ambientais",
+    "topico": "Conservação da biodiversidade",
+    "subtopico": "Bioinvasão no litoral brasileiro"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** explicar o crescimento das populações invasoras pela ausência de inimigos naturais.\n\n**O que facilita:** a ideia de \"falta de predadores\" é intuitiva para muitos alunos.\n\n**O que dificulta:** as alternativas C e D usam exageros (\"qualquer clima\", \"toda a variedade\") que podem parecer plausíveis; o aluno precisa reconhecer generalizações indevidas.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H12 de Ciências da Natureza (avaliar impactos em ambientes naturais decorrentes de atividades sociais ou econômicas, considerando interesses contraditórios).\n\n**Habilidade na questão:** A H12 de Ciências da Natureza pede avaliar impactos em ambientes naturais decorrentes de atividades sociais ou econômicas; aqui o passo decisivo é relacionar o transporte por plataformas e embarcações à chegada de uma espécie sem controle biológico no novo ambiente.",
+   "em_sala": "Mostre o exemplo do coral-sol e de outras espécies invasoras conhecidas e peça que os alunos identifiquem, em cada caso, como a espécie chegou e por que se espalhou.",
+   "atualidades": "O coral-sol, espécie invasora citada em estudos sobre a Baía da Ilha Grande, é exemplo de bioinvasão no litoral brasileiro.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 84 da prova azul do 1º dia do ENEM 2013 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2013/primeiro-dia/apesar-de-belos-e-impressionantes-corais-exoticos-encontrados-na-ilha-grande/",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Resolução comentada da questão 84, caderno azul do ENEM 2013 (Plataforma Assaad)",
+     "url": "https://plataformaassaad.com.br/?p=29379",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Resolução da questão 84 do ENEM 2013 (Projeto Agatha)",
+     "url": "https://projetoagathaedu.com.br/resolucao-questoes-enem/biologia/ecologia-4/13-enem-2013-apesar-de-belos-e-impressionantes-corais-exoticos-encontrados-na-ilha-grande-podem-ser-uma-ameaca-ao.php",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2013/primeiro-dia/apesar-de-belos-e-impressionantes-corais-exoticos-encontrados-na-ilha-grande/",
+   "https://plataformaassaad.com.br/?p=29379",
+   "https://projetoagathaedu.com.br/resolucao-questoes-enem/biologia/ecologia-4/13-enem-2013-apesar-de-belos-e-impressionantes-corais-exoticos-encontrados-na-ilha-grande-podem-ser-uma-ameaca-ao.php",
+   "https://descomplica.com.br/gabarito-enem/questoes/2013/primeiro-dia"
+  ]
+ },
+ "85": {
+  "enunciado": "Texto: num dispositivo para abrir portas, um botão faz uma corrente i = 6 A percorrer uma barra condutora de comprimento L = 5 cm. O ponto médio da barra está preso a uma mola de constante elástica k = 5 × 10⁻² N/cm. O conjunto está num campo magnético uniforme perpendicular ao plano. Ao apertar o botão, a barra sai do equilíbrio com velocidade média de 5 m/s e atinge a catraca em 6 milissegundos, abrindo a porta.\n\nA pergunta: qual deve ser a intensidade do campo magnético para o dispositivo funcionar?",
+  "correta": "1. Distância até a catraca: x = v · t = 5 m/s × 0,006 s = 0,03 m = **3 cm**.\n2. Força da mola nessa posição: F = k · x = 5 × 10⁻² N/cm × 3 cm = **0,15 N**.\n3. A força magnética na barra (F = B · i · L) precisa equilibrar a força da mola para levar a barra até a catraca:\n\nB × 6 × 0,05 = 0,15 → B × 0,3 = 0,15 → B = **0,5 T = 5 × 10⁻¹ T**.\n\nResposta **A**.",
+  "distratores": {
+   "B": "5 × 10⁻² T é dez vezes menor; sai de errar a conversão de unidades (cm e m).",
+   "C": "5 × 10¹ T é cem vezes maior; outro erro de conversão de unidades.",
+   "D": "2 × 10⁻² T não corresponde à igualdade entre a força magnética e a força da mola com os dados do enunciado.",
+   "E": "2 × 10⁰ T sai de inverter a conta: 0,3 ÷ 0,15 em vez de 0,15 ÷ 0,3."
+  },
+  "dica": "Quanto a barra anda até a catraca? Que força a mola faz nessa posição? Que força magnética equilibra essa força?",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 85 da prova azul do 1º dia do ENEM 2013 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2013/primeiro-dia/desenvolve-se-um-dispositivo-para-abrir-automaticamente-uma-porta-no-qual-um-botao/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   },
+   {
+    "titulo": "Resolução da questão 85 do ENEM 2013 (Projeto Agatha)",
+    "url": "https://projetoagathaedu.com.br/resolucao-questoes-enem/fisica/eletromagnetismo/10-enem-2013-desenvolve-se-um-dispositivo-para-abrir-automaticamente-uma-porta-no-qual-um-botao-quando-acionado.php",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Projeto Agatha"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Física",
+    "conteudo": "Fenômenos Elétricos e Magnéticos",
+    "topico": "Campo magnético",
+    "subtopico": "Força magnética sobre condutor com corrente"
+   },
+   {
+    "disciplina": "Física",
+    "conteudo": "O movimento, o equilíbrio e a descoberta de leis físicas",
+    "topico": "Condições de equilíbrio estático de ponto material e de corpos rígidos",
+    "subtopico": "Equilíbrio entre força magnética e força elástica"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** calcular o campo magnético igualando a força magnética sobre a barra à força elástica da mola.\n\n**O que facilita:** todos os dados numéricos estão no enunciado.\n\n**O que dificulta:** o aluno precisa usar a velocidade e o tempo só para achar a deformação da mola, e converter unidades (cm, m, ms) com cuidado.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H21 de Ciências da Natureza (utilizar leis físicas e (ou) químicas para interpretar processos naturais ou tecnológicos inseridos no contexto da termodinâmica e(ou) do eletromagnetismo).\n\n**Habilidade na questão:** A H21 de Ciências da Natureza pede utilizar leis físicas para interpretar processos naturais ou tecnológicos; aqui o passo decisivo é combinar a lei de Hooke com a força magnética sobre um fio com corrente.",
+   "em_sala": "Mostre a força magnética com um ímã forte e um pedaço de papel-alumínio ligado a uma pilha: ao fechar o circuito, a tira se move. Relacione o sentido do movimento com o da corrente e do campo.",
+   "atualidades": "Fechaduras e travas eletromagnéticas são usadas em portas automáticas, catracas e sistemas de controle de acesso.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 85 da prova azul do 1º dia do ENEM 2013 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2013/primeiro-dia/desenvolve-se-um-dispositivo-para-abrir-automaticamente-uma-porta-no-qual-um-botao/",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Resolução comentada da questão 85, caderno azul do ENEM 2013 (Plataforma Assaad)",
+     "url": "https://plataformaassaad.com.br/?p=29384",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Resolução da questão 85 do ENEM 2013 (Projeto Agatha)",
+     "url": "https://projetoagathaedu.com.br/resolucao-questoes-enem/fisica/eletromagnetismo/10-enem-2013-desenvolve-se-um-dispositivo-para-abrir-automaticamente-uma-porta-no-qual-um-botao-quando-acionado.php",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2013/primeiro-dia/desenvolve-se-um-dispositivo-para-abrir-automaticamente-uma-porta-no-qual-um-botao/",
+   "https://plataformaassaad.com.br/?p=29384",
+   "https://projetoagathaedu.com.br/resolucao-questoes-enem/fisica/eletromagnetismo/10-enem-2013-desenvolve-se-um-dispositivo-para-abrir-automaticamente-uma-porta-no-qual-um-botao-quando-acionado.php",
+   "https://descomplica.com.br/gabarito-enem/questoes/2013/primeiro-dia"
+  ]
+ },
+ "86": {
+  "enunciado": "Texto (*Química Nova na Escola*): fraldas descartáveis com o polímero poliacrilato de sódio (1) retêm água melhor que fraldas de pano, feitas de fibras de celulose (2). As fórmulas mostram: no poliacrilato, grupos –COO⁻ Na⁺ (carboxilato de sódio, com carga elétrica) ao longo da cadeia; na celulose, vários grupos –OH.\n\nA pergunta: a que se deve a maior eficiência das fraldas descartáveis em relação às de pano?",
+  "correta": "A água é uma molécula polar (um dipolo): tem um lado parcialmente positivo e outro parcialmente negativo.\n\n- O poliacrilato tem **íons** (–COO⁻ e Na⁺). Íons atraem fortemente as moléculas de água: é a interação **íon-dipolo**.\n- A celulose tem grupos –OH, que fazem **ligações de hidrogênio** com a água, uma interação mais fraca que a íon-dipolo.\n\nPor isso, o poliacrilato segura mais água. A resposta é: **interações íon-dipolo mais fortes entre o poliacrilato e as moléculas de água, em relação às ligações de hidrogênio entre a celulose e as moléculas de água**. Resposta **E**.",
+  "distratores": {
+   "A": "O poliacrilato tem íons; a interação com a água é íon-dipolo, não dipolo-dipolo.",
+   "B": "A água não é um íon; a interação íon-íon seria entre duas espécies com carga.",
+   "C": "Inverte as interações: a celulose faz ligações de hidrogênio, e o poliacrilato, íon-dipolo.",
+   "D": "A celulose não faz interações dipolo induzido com a água; faz ligações de hidrogênio pelos grupos –OH."
+  },
+  "dica": "Qual dos dois polímeros tem íons? Que tipo de interação um íon faz com a água? E os grupos –OH da celulose?",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 86 da prova azul do 1º dia do ENEM 2013 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2013/primeiro-dia/as-fraldas-descartaveis-que-contem-o-polimero-poliacrilato-de-sodio-1/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   },
+   {
+    "titulo": "Resolução da questão 86 do ENEM 2013 (Projeto Agatha)",
+    "url": "https://projetoagathaedu.com.br/resolucao-questoes-enem/quimica/ligacoes-quimicas/04-enem-2013-as-fraldas-descartaveis-que-contem-o-polimero-poliacrilato-de-sodio-1-sao-mais-eficientes-na.php",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Projeto Agatha"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Química",
+    "conteudo": "Materiais, suas propriedades e usos",
+    "topico": "Forças intermoleculares",
+    "subtopico": "Interação íon-dipolo e ligação de hidrogênio"
+   },
+   {
+    "disciplina": "Química",
+    "conteudo": "Compostos de Carbono",
+    "topico": "Macromoléculas naturais e sintéticas",
+    "subtopico": "Poliacrilato de sódio e celulose"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** comparar interações intermoleculares para explicar a absorção de água.\n\n**O que facilita:** as fórmulas mostram claramente o íon carboxilato no poliacrilato e os –OH na celulose.\n\n**O que dificulta:** as alternativas trocam os tipos de interação de lugar; o aluno precisa identificar a interação certa para cada polímero e saber qual é mais forte.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H18 de Ciências da Natureza (relacionar propriedades físicas, químicas ou biológicas de produtos, sistemas ou procedimentos tecnológicos às finalidades a que se destinam).\n\n**Habilidade na questão:** A H18 de Ciências da Natureza pede relacionar propriedades físicas, químicas ou biológicas de produtos, sistemas ou procedimentos tecnológicos às finalidades a que se destinam; aqui o passo decisivo é ligar a estrutura iônica do poliacrilato à sua capacidade de reter água.",
+   "em_sala": "Abra uma fralda descartável, retire o pó (poliacrilato) e coloque um pouco num copo com água. Compare com a mesma quantidade de algodão. Depois, acrescente sal e observe o gel liberar água.",
+   "atualidades": "O descarte de fraldas descartáveis gera grande volume de lixo, o que faz parte do debate sobre resíduos sólidos.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 86 da prova azul do 1º dia do ENEM 2013 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2013/primeiro-dia/as-fraldas-descartaveis-que-contem-o-polimero-poliacrilato-de-sodio-1/",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Resolução comentada da questão 86, caderno azul do ENEM 2013 (Plataforma Assaad)",
+     "url": "https://plataformaassaad.com.br/?p=29390",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Resolução da questão 86 do ENEM 2013 (Projeto Agatha)",
+     "url": "https://projetoagathaedu.com.br/resolucao-questoes-enem/quimica/ligacoes-quimicas/04-enem-2013-as-fraldas-descartaveis-que-contem-o-polimero-poliacrilato-de-sodio-1-sao-mais-eficientes-na.php",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2013/primeiro-dia/as-fraldas-descartaveis-que-contem-o-polimero-poliacrilato-de-sodio-1/",
+   "https://plataformaassaad.com.br/?p=29390",
+   "https://projetoagathaedu.com.br/resolucao-questoes-enem/quimica/ligacoes-quimicas/04-enem-2013-as-fraldas-descartaveis-que-contem-o-polimero-poliacrilato-de-sodio-1-sao-mais-eficientes-na.php",
+   "https://descomplica.com.br/gabarito-enem/questoes/2013/primeiro-dia"
+  ]
+ },
+ "87": {
+  "enunciado": "Texto: num dia sem vento, um paraquedista salta do avião e cai verticalmente até atingir a velocidade limite. No instante em que o paraquedas abre (instante TA), a velocidade de queda diminui. Algum tempo depois, ele passa a cair com velocidade constante, o que permite aterrissar com segurança.\n\nA pergunta: qual gráfico representa a força resultante sobre o paraquedista durante a queda? (Os gráficos mostram: A, força positiva diminuindo até zero, cruzando o eixo em TA e ficando cada vez mais negativa; B, força positiva diminuindo até zero antes de TA, depois um salto para um valor negativo grande em TA, que volta a zero; C, força subindo até TA e depois caindo a zero; D, força diminuindo até zero e permanecendo nula; E, força subindo e ficando constante.)",
+  "correta": "Considere a força resultante = peso − resistência do ar (positiva para baixo):\n\n1. **Logo após o salto:** a velocidade é baixa, a resistência é pequena e a resultante é grande, para baixo.\n2. **Até a velocidade limite:** a resistência cresce com a velocidade, e a resultante diminui até **zero**.\n3. **Abertura do paraquedas (TA):** a resistência aumenta de repente e fica maior que o peso: a resultante passa a ser **negativa** (para cima), e o paraquedista desacelera.\n4. **Depois:** com a velocidade menor, a resistência diminui até igualar o peso de novo, e a resultante volta a **zero** (velocidade constante).\n\nO gráfico que mostra essa sequência é o **B**. Resposta **B**.",
+  "distratores": {
+   "A": "Mostra a resultante ficando cada vez mais negativa após TA, sem voltar a zero; mas o paraquedista atinge uma nova velocidade constante.",
+   "C": "Mostra a resultante aumentando no início; na verdade ela diminui à medida que a resistência do ar cresce.",
+   "D": "Ignora a abertura do paraquedas, quando a resultante fica negativa por um tempo.",
+   "E": "Mostra uma resultante crescente e constante, que significaria aceleração permanente."
+  },
+  "dica": "Logo depois do salto, a resistência do ar é grande ou pequena? E no instante em que o paraquedas abre, ela fica maior ou menor que o peso?",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 87 da prova azul do 1º dia do ENEM 2013 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2013/primeiro-dia/em-um-dia-sem-vento-ao-saltar-de-um-aviao-um-paraquedista-cai-verticalmente-ate-atingir/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Física",
+    "conteudo": "O movimento, o equilíbrio e a descoberta de leis físicas",
+    "topico": "Leis de Newton",
+    "subtopico": "Força resultante na queda com paraquedas"
+   },
+   {
+    "disciplina": "Física",
+    "conteudo": "O movimento, o equilíbrio e a descoberta de leis físicas",
+    "topico": "Descrições do movimento e sua interpretação: quantificação do movimento e sua descrição matemática e gráfica",
+    "subtopico": "Gráfico de força resultante e velocidade limite"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** interpretar a variação da força resultante numa queda com resistência do ar e abertura do paraquedas.\n\n**O que facilita:** o texto descreve as etapas do movimento em ordem.\n\n**O que dificulta:** o aluno precisa entender que a resultante fica negativa (para cima) após a abertura, mesmo com o paraquedista ainda caindo; A e D atraem quem não considera essa etapa.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H17 de Ciências da Natureza (relacionar informações apresentadas em diferentes formas de linguagem e representação usadas nas ciências físicas, químicas ou biológicas, como texto discursivo, gráficos, tabelas, relações matemáticas ou linguagem simbólica).\n\n**Habilidade na questão:** A H17 de Ciências da Natureza pede relacionar informações apresentadas em diferentes formas de linguagem e representação, como textos e gráficos; aqui o passo decisivo é traduzir as etapas descritas no texto para o gráfico de força resultante.",
+   "em_sala": "Solte um filtro de café e depois dois filtros empilhados, e observe a velocidade constante. Discuta com a turma, em cada etapa do salto, qual força é maior e para onde aponta a resultante.",
+   "atualidades": "O paraquedismo exige treinamento e equipamento de segurança, e o paraquedas é um exemplo cotidiano do uso da resistência do ar.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 87 da prova azul do 1º dia do ENEM 2013 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2013/primeiro-dia/em-um-dia-sem-vento-ao-saltar-de-um-aviao-um-paraquedista-cai-verticalmente-ate-atingir/",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Resolução comentada da questão 87, caderno azul do ENEM 2013 (Plataforma Assaad)",
+     "url": "https://plataformaassaad.com.br/?p=29393",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2013/primeiro-dia/em-um-dia-sem-vento-ao-saltar-de-um-aviao-um-paraquedista-cai-verticalmente-ate-atingir/",
+   "https://plataformaassaad.com.br/?p=29393",
+   "https://descomplica.com.br/gabarito-enem/questoes/2013/primeiro-dia"
+  ]
+ },
+ "88": {
+  "enunciado": "Texto: para identificar um rapaz vítima de acidente, tecidos foram retirados para extrair DNA nuclear e compará-lo com o DNA de possíveis familiares (pai, avô materno, avó materna, filho e filha). Como o teste com DNA nuclear não foi conclusivo, os peritos usaram também o DNA mitocondrial.\n\nA pergunta: para identificar o corpo, os peritos devem verificar se o DNA mitocondrial do rapaz é igual (homólogo) ao de qual parente?",
+  "correta": "As mitocôndrias vêm do óvulo, ou seja, da **mãe**. O espermatozoide praticamente não passa mitocôndrias para o filho. Então:\n\n- o rapaz tem o DNA mitocondrial da mãe dele;\n- a mãe dele tem o DNA mitocondrial da mãe dela, a **avó materna** do rapaz.\n\nO pai, o avô materno e os filhos do rapaz (que recebem mitocôndrias da mãe deles) não compartilham esse DNA. Resposta **D**.",
+  "distratores": {
+   "A": "O pai não passa DNA mitocondrial aos filhos.",
+   "B": "O filho recebeu o DNA mitocondrial da mãe dele, não do rapaz.",
+   "C": "A filha também recebeu o DNA mitocondrial da mãe dela, não do rapaz.",
+   "E": "O avô materno não passou DNA mitocondrial à filha (mãe do rapaz); quem passou foi a avó."
+  },
+  "dica": "Quem passa mitocôndrias para o filho: o óvulo ou o espermatozoide? Siga essa linha da família para trás.",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 88 da prova azul do 1º dia do ENEM 2013 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2013/primeiro-dia/para-a-identificacao-de-um-rapaz-vitima-de-acidente-fragmentos-de-tecidos-foram-retirados/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Moléculas, células e tecidos",
+    "topico": "Aplicações de tecnologias relacionadas ao DNA a investigações científicas, determinação da paternidade, investigação criminal e identificação de indivíduos",
+    "subtopico": "DNA mitocondrial na identificação de pessoas"
+   },
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Hereditariedade e diversidade da vida",
+    "topico": "Princípios básicos que regem a transmissão de características hereditárias",
+    "subtopico": "Herança materna do DNA mitocondrial"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** aplicar a herança materna do DNA mitocondrial para escolher o parente adequado à comparação.\n\n**O que facilita:** a regra da herança materna é bastante conhecida.\n\n**O que dificulta:** B e C atraem quem pensa em herança de pai para filho; o aluno precisa lembrar que os filhos do rapaz receberam mitocôndrias da mãe deles.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H13 de Ciências da Natureza (reconhecer mecanismos de transmissão da vida, prevendo ou explicando a manifestação de características dos seres vivos).\n\n**Habilidade na questão:** A H13 de Ciências da Natureza pede reconhecer mecanismos de transmissão da vida, prevendo ou explicando a manifestação de características dos seres vivos; aqui o passo decisivo é seguir a linha materna do DNA mitocondrial até a avó.",
+   "em_sala": "Desenhe a árvore genealógica do rapaz e peça que os alunos pintem de uma cor as pessoas que têm o mesmo DNA mitocondrial que ele. Depois compare com o DNA nuclear.",
+   "atualidades": "O DNA mitocondrial é usado na identificação de restos mortais e em estudos sobre a origem e as migrações das populações humanas.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 88 da prova azul do 1º dia do ENEM 2013 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2013/primeiro-dia/para-a-identificacao-de-um-rapaz-vitima-de-acidente-fragmentos-de-tecidos-foram-retirados/",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Resolução comentada da questão 88, caderno azul do ENEM 2013 (Plataforma Assaad)",
+     "url": "https://plataformaassaad.com.br/?p=29397",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2013/primeiro-dia/para-a-identificacao-de-um-rapaz-vitima-de-acidente-fragmentos-de-tecidos-foram-retirados/",
+   "https://plataformaassaad.com.br/?p=29397",
+   "https://descomplica.com.br/gabarito-enem/questoes/2013/primeiro-dia"
+  ]
+ },
+ "89": {
+  "enunciado": "Texto: aquecedores solares residenciais aquecem a água até 70 °C. Mas a temperatura ideal para o banho é 30 °C. Por isso, a água aquecida é misturada com água de outro reservatório, a 25 °C (temperatura ambiente).\n\nA pergunta: qual é a razão entre a massa de água quente e a massa de água fria na mistura para um banho a 30 °C?",
+  "correta": "Na mistura, o calor que a água quente perde é igual ao calor que a água fria ganha (Q = m · c · ΔT, com o mesmo c para as duas):\n\n- água quente: esfria de 70 °C para 30 °C, ΔT = 40 °C;\n- água fria: esquenta de 25 °C para 30 °C, ΔT = 5 °C.\n\nm(quente) × 40 = m(fria) × 5 → m(quente) ÷ m(fria) = 5 ÷ 40 = **0,125**. Ou seja, para cada 1 kg de água quente, entram 8 kg de água fria. Resposta **B**.",
+  "distratores": {
+   "A": "0,111 é 1/9; corresponde a dividir 5 por 45, misturando as variações de temperatura.",
+   "C": "0,357 é 25/70; usa as temperaturas iniciais em vez das variações.",
+   "D": "0,428 é 30/70; usa temperaturas, e não variações de temperatura.",
+   "E": "0,833 é 25/30; também usa temperaturas em vez das variações."
+  },
+  "dica": "Quantos graus a água quente perde até 30 °C? Quantos a fria ganha? O calor perdido é igual ao ganho.",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 89 da prova azul do 1º dia do ENEM 2013 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2013/primeiro-dia/aquecedores-solares-usados-em-residencias-tem-o-objetivo-de-elevar-a-temperatura-da-agua-ate-70-c/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   },
+   {
+    "titulo": "Resolução da questão 89 do ENEM 2013 (Projeto Agatha)",
+    "url": "https://projetoagathaedu.com.br/resolucao-questoes-enem/fisica/temperatura-e-calor-1/24-enem-2013-aquecedores-solares-usados-em-residencias-tem-o-objetivo-de-elevar-a-temperatura-da-agua-ate.php",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Projeto Agatha"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Física",
+    "conteudo": "O calor e os fenômenos térmicos",
+    "topico": "Transferência de calor e equilíbrio térmico",
+    "subtopico": "Mistura de água quente e fria"
+   },
+   {
+    "disciplina": "Física",
+    "conteudo": "O calor e os fenômenos térmicos",
+    "topico": "Capacidade calorífica e calor específico",
+    "subtopico": "Calor sensível Q = m·c·ΔT"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** aplicar o equilíbrio térmico para calcular a proporção de massas numa mistura.\n\n**O que facilita:** o calor específico é o mesmo para as duas massas e se cancela.\n\n**O que dificulta:** o aluno precisa usar variações de temperatura, e não as temperaturas, e montar a razão na ordem pedida (quente ÷ fria).\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H21 de Ciências da Natureza (utilizar leis físicas e (ou) químicas para interpretar processos naturais ou tecnológicos inseridos no contexto da termodinâmica e(ou) do eletromagnetismo).\n\n**Habilidade na questão:** A H21 de Ciências da Natureza pede utilizar leis físicas para interpretar processos naturais ou tecnológicos; aqui o passo decisivo é aplicar a conservação de energia na troca de calor entre as águas.",
+   "em_sala": "Misture em sala volumes conhecidos de água quente e fria, meça a temperatura final com termômetro e compare com a previsão do cálculo.",
+   "atualidades": "O aquecimento solar de água é uma alternativa ao chuveiro elétrico para reduzir o consumo de energia elétrica nas residências.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 89 da prova azul do 1º dia do ENEM 2013 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2013/primeiro-dia/aquecedores-solares-usados-em-residencias-tem-o-objetivo-de-elevar-a-temperatura-da-agua-ate-70-c/",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Resolução comentada da questão 89, caderno azul do ENEM 2013 (Plataforma Assaad)",
+     "url": "https://plataformaassaad.com.br/?p=29400",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Resolução da questão 89 do ENEM 2013 (Projeto Agatha)",
+     "url": "https://projetoagathaedu.com.br/resolucao-questoes-enem/fisica/temperatura-e-calor-1/24-enem-2013-aquecedores-solares-usados-em-residencias-tem-o-objetivo-de-elevar-a-temperatura-da-agua-ate.php",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2013/primeiro-dia/aquecedores-solares-usados-em-residencias-tem-o-objetivo-de-elevar-a-temperatura-da-agua-ate-70-c/",
+   "https://plataformaassaad.com.br/?p=29400",
+   "https://projetoagathaedu.com.br/resolucao-questoes-enem/fisica/temperatura-e-calor-1/24-enem-2013-aquecedores-solares-usados-em-residencias-tem-o-objetivo-de-elevar-a-temperatura-da-agua-ate.php",
+   "https://descomplica.com.br/gabarito-enem/questoes/2013/primeiro-dia"
+  ]
+ },
+ "90": {
+  "enunciado": "Texto (*The Journal of Organic Chemistry*): as moléculas *nanoputians* lembram figuras humanas e foram criadas para despertar o interesse dos jovens pela linguagem das fórmulas estruturais. Um exemplo é o NanoKid: a cabeça é um anel com dois oxigênios; o tronco são dois anéis benzênicos ligados por uma ligação tripla; os braços terminam em grupos com um carbono ligado a três metilas (as mãos); as pernas terminam em cadeias de três carbonos (os pés).\n\nA pergunta: em que parte do corpo do NanoKid existe carbono quaternário?",
+  "correta": "Carbono quaternário é o que está ligado a **quatro outros carbonos**. Nas mãos do NanoKid, cada extremidade dos braços tem um carbono ligado a três grupos metila (CH₃) e ao carbono da ligação tripla do braço: são quatro carbonos ligados a ele. É o grupo terc-butila. Nas outras partes, os carbonos fazem ligações com no máximo três carbonos (ou com oxigênio e hidrogênio). Resposta **A**.",
+  "distratores": {
+   "B": "Na cabeça, os carbonos do anel estão ligados a oxigênios e hidrogênios; nenhum tem quatro carbonos vizinhos.",
+   "C": "No tórax, os carbonos do anel benzênico se ligam a no máximo três carbonos.",
+   "D": "No abdômen (segundo anel e ligação tripla), também não há carbono ligado a quatro carbonos.",
+   "E": "Nos pés, as cadeias são lineares: cada carbono se liga a no máximo dois carbonos."
+  },
+  "dica": "Em fórmula de bastão, cada ponta e cada vértice é um carbono. Procure um carbono de onde saem quatro traços para outros carbonos.",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 90 da prova azul do 1º dia do ENEM 2013 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2013/primeiro-dia/as-moleculas-de-nanoputians-lembram-figuras-humanas-e-foram-criadas/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   },
+   {
+    "titulo": "Resolução da questão 90 do ENEM 2013 (Projeto Agatha)",
+    "url": "https://projetoagathaedu.com.br/resolucao-questoes-enem/quimica/quimica-organica/08-enem-2013-as-moleculas-de-nanoputians-lembram-figuras-humanas-e-foram-criadas-para.php",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Projeto Agatha"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Química",
+    "conteudo": "Compostos de Carbono",
+    "topico": "Características gerais dos compostos orgânicos",
+    "subtopico": "Classificação de carbonos: quaternário"
+   },
+   {
+    "disciplina": "Química",
+    "conteudo": "Compostos de Carbono",
+    "topico": "Estrutura e propriedades de Hidrocarbonetos",
+    "subtopico": "Leitura de fórmula em bastão"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** classificar carbonos numa fórmula de bastão e localizar o carbono quaternário.\n\n**O que facilita:** a molécula tem um desenho lúdico e só uma região com quatro ramificações.\n\n**O que dificulta:** o aluno precisa saber ler fórmula de bastão (vértices e pontas são carbonos) e contar apenas ligações com outros carbonos.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H17 de Ciências da Natureza (relacionar informações apresentadas em diferentes formas de linguagem e representação usadas nas ciências físicas, químicas ou biológicas, como texto discursivo, gráficos, tabelas, relações matemáticas ou linguagem simbólica).\n\n**Habilidade na questão:** A H17 de Ciências da Natureza pede relacionar informações apresentadas em diferentes formas de linguagem e representação usadas nas ciências, como fórmulas e símbolos; aqui o passo decisivo é interpretar a fórmula em bastão para reconhecer o carbono quaternário.",
+   "em_sala": "Peça que os alunos desenhem seu próprio \"nanoputian\" em fórmula de bastão e troquem com um colega para que ele classifique os carbonos (primário, secundário, terciário e quaternário).",
+   "atualidades": "Moléculas desenhadas com formatos curiosos continuam sendo usadas na divulgação científica e no ensino de química.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 90 da prova azul do 1º dia do ENEM 2013 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2013/primeiro-dia/as-moleculas-de-nanoputians-lembram-figuras-humanas-e-foram-criadas/",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Resolução comentada da questão 90, caderno azul do ENEM 2013 (Plataforma Assaad)",
+     "url": "https://plataformaassaad.com.br/?p=29402",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Resolução da questão 90 do ENEM 2013 (Projeto Agatha)",
+     "url": "https://projetoagathaedu.com.br/resolucao-questoes-enem/quimica/quimica-organica/08-enem-2013-as-moleculas-de-nanoputians-lembram-figuras-humanas-e-foram-criadas-para.php",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2013/primeiro-dia/as-moleculas-de-nanoputians-lembram-figuras-humanas-e-foram-criadas/",
+   "https://plataformaassaad.com.br/?p=29402",
+   "https://projetoagathaedu.com.br/resolucao-questoes-enem/quimica/quimica-organica/08-enem-2013-as-moleculas-de-nanoputians-lembram-figuras-humanas-e-foram-criadas-para.php",
+   "https://descomplica.com.br/gabarito-enem/questoes/2013/primeiro-dia"
+  ]
  }
 }
