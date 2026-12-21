@@ -20,7 +20,16 @@ linhas em branco); 7. detalhes de texto (aspas 2000, hífen+espaço, espaço em 
   sombras); 63/63 com 5 alternativas nos 4 anos. Figuras novas conferidas à vista. Imagens apagadas: 1998 Q059 e
   2000 Q011 (sem referências). Limites: 1998 T18 e 1999 T26 têm texto ao lado de desenho dentro da figura; 1998 Q018
   com um pedaço da base da balança no topo da imagem (conserto 4).
-- 2b (2010, "Figura para as questões N e M"): a fazer.
+- **2b (2010): PRONTO.** `extrair_prova_regular.py`: "Figura/Gráfico/Quadro para as questões N e M" vira título de
+  texto de apoio (só perfis de 2010, `FUNDO_2010`); nova lista conferida `docs/status/listas/titulos_texto_base_conferidos.json`
+  para avisos ilegíveis no PDF (fonte "(cid:N)"): 2010 2ª apl. D1 "A partir do gráfico a seguir, responda às questões 11
+  e 12" (p. 4). `estruturar_questoes.py`: `TITULO_TEXTO_BASE` tira também esses dois títulos do texto. Antes × depois: 2010
+  D2 (os dois) iguais; 1998-2008 iguais ao repositório; só mudaram Q004-Q006 (reg. D1) e Q010-Q012 (2ª apl. D1).
+  **Gravado só a 2ª apl. D1** (Q010 E volta a ser texto; T11 com o gráfico, ligado a Q011-Q012; imagem apagada
+  `reaplicacao_D1_CD1_Q010_f2.png`, sem referências). **Reg. D1 não gravada**: Q004-Q006 têm correção à mão em
+  `edicoes.json` (regra: não gravar por cima); a extração nova dela daria T05 (figura da erosão) ligado a Q005-Q006 e
+  a Q004 E sem a figura. Se a correção quiser trocar a edição à mão pela extração, pede aqui. Limite: o T11 tem a 2ª
+  linha do título ("NO BRASIL 1980-2008") dentro da figura (mesmo defeito da reg. D2 Q167).
 - 3 a 8: a fazer.
 
 **Estado (antes do pedido acima):** nenhum pedido aberto da correção. Tudo commitado e enviado. Nada publicado (só com a revisão completa e o

@@ -950,7 +950,11 @@ def _conferir(pdf, q, faixas_cab, cortes, blocos, alternativas):
     return fmt(contar(FOLGA) - out_chars), fmt(out_chars - contar(0))
 
 
-TITULO_TEXTO_BASE = re.compile(r"^\s*Textos? para as? [Qq]uestões? (?:de )?\d+ (?:a|e) \d+\.?\s*")
+# títulos de texto de apoio que saem do texto: "Texto para as questões ..." e, em 2010, "Figura para as
+# questões 5 e 6" e "A partir do gráfico a seguir, responda às questões 11 e 12." (este, de fonte ilegível no PDF)
+TITULO_TEXTO_BASE = re.compile(r"^\s*(?:Textos? para as? [Qq]uestões? (?:de )?\d+ (?:a|e) \d+\.?"
+                               r"|(?:Figura|Gráfico|Quadro) para as questões \d+ e \d+\.?"
+                               r"|A partir d[oa] [^,\n]{1,40}, responda às questões \d+ e \d+\.?)\s*")
 SEM_CIRCUNFLEXO = str.maketrans("ÂÊÎÔÛâêîôû", "AEIOUaeiou")
 LIGADURAS = str.maketrans({"ﬀ": "ff", "ﬁ": "fi", "ﬂ": "fl", "ﬃ": "ffi", "ﬄ": "ffl"})
 
