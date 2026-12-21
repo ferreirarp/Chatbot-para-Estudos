@@ -53,6 +53,8 @@
 - Revisados pela sessão de revisão: 2001-2026. 1998-2000 revisados em 21/12 (3 ajustes pedidos abaixo; 1999 sem ajuste).
 - Os 9 ajustes pedidos pela revisão estão **feitos**: 7 palavras-chave de 2007-2014 (commit d46747f) e 2003 ("regras desse
   jogo" → imagem do "jogo" do texto 3) e 2005 (palavra-chave "direitos" tirada) (commit 4a3c39a).
+- **FEITOS (21/12/2026; auditor "ok" em 1998 e 2000; `empacotar.py` rodado):** os 3 ajustes abaixo, aplicados em
+  `redacao_1998_2006.py` e JSON regerado pelo script.
 - **Pedido da revisão (21/12/2026), 1998** — ajustar em `redacao_1998_2006.py` (o JSON é gerado pelo script):
   1. `entender_o_tema`: "construir o texto com suas próprias palavras e pedir um **título**" → "... e dar um **título**"
      (quem pede é a prova; o aluno dá o título).
