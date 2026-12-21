@@ -2596,5 +2596,515 @@
   "fontes_consultadas": [
    "https://plataformaassaad.com.br/questao-135-caderno-cinza-enem-2014-terceira-aplicacao-2-dia/"
   ]
+ },
+ "136": {
+  "enunciado": "Um atleta deve correr **1 000 m no primeiro dia** e, em cada dia seguinte, **200 m a mais** que no dia anterior. O treinador quer que, no fim do programa, a **média** seja de **1 700 m por dia**.\n\nA pergunta: por quantos dias o atleta deve participar do programa?",
+  "correta": "As distâncias formam uma progressão aritmética: 1 000, 1 200, 1 400, ... No dia n, ele corre 1 000 + 200·(n − 1). Numa progressão aritmética, a **média** é a média entre o primeiro e o último termo:\n\n(1 000 + 1 000 + 200·(n − 1)) ÷ 2 = 1 000 + 100·(n − 1) = 1 700 → n − 1 = 7 → **n = 8**.\n\nConferindo: em 8 dias ele corre de 1 000 a 2 400 m; a soma é 13 600 m e 13 600 ÷ 8 = 1 700 m. Resposta **B**.",
+  "distratores": {
+   "A": "Em 9 dias a média seria 1 000 + 100 × 8 = 1 800 m, acima do desejado.",
+   "C": "Em 5 dias a média seria 1 000 + 100 × 4 = 1 400 m.",
+   "D": "Em 4 dias a média seria 1 000 + 100 × 3 = 1 300 m.",
+   "E": "Em 2 dias a média seria (1 000 + 1 200) ÷ 2 = 1 100 m."
+  },
+  "dica": "Qual é a média de dois números quando eles crescem sempre do mesmo jeito? Teste: com 2 dias, qual é a média?",
+  "recursos": [
+   {
+    "titulo": "Resolução comentada da questão 136, ENEM 2014, 3ª aplicação, 2º dia (Plataforma Assaad)",
+    "url": "https://plataformaassaad.com.br/questao-136-caderno-cinza-enem-2014-3a-aplicacao-2-dia/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Plataforma Assaad"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "sequências e progressões",
+    "subtopico": "Progressão aritmética: distâncias de treino"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos de estatística e probabilidade",
+    "topico": "medidas de tendência central (médias, moda e mediana)",
+    "subtopico": "Média dos termos de uma PA"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** usar a média dos termos de uma progressão aritmética.\n\n**O que facilita:** é possível testar as alternativas calculando a média para cada número de dias.\n\n**O que dificulta:** o aluno que soma só as distâncias, sem dividir pelo número de dias, se perde nas contas.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.",
+   "em_sala": "Peça que a turma monte uma tabela dia a dia (distância e soma acumulada) e confira em que dia a média chega a 1 700 m.",
+   "atualidades": "Aplicativos de corrida montam planos de treino com aumentos graduais de distância, como no programa da questão.",
+   "recursos": [
+    {
+     "titulo": "Resolução comentada da questão 136, ENEM 2014, 3ª aplicação, 2º dia (Plataforma Assaad)",
+     "url": "https://plataformaassaad.com.br/questao-136-caderno-cinza-enem-2014-3a-aplicacao-2-dia/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://plataformaassaad.com.br/questao-136-caderno-cinza-enem-2014-3a-aplicacao-2-dia/"
+  ]
+ },
+ "137": {
+  "enunciado": "Um medidor de velocidade tem dois sensores no asfalto, a **0,5 m** um do outro, e calcula v = distância ÷ tempo. Numa avenida com limite de **60 km/h**, o primeiro medidor registrou que o carro passou entre os sensores em **0,024 s**. Logo depois, o motorista **reduziu 10 km/h** e passou pelo segundo medidor. Multas: **média** (acima de 60 até 72 km/h), **grave** (acima de 72 até 90 km/h), **gravíssima** (acima de 90 km/h). Para passar de m/s para km/h, multiplica-se por 3,6.\n\nA pergunta: que multa(s) o infrator recebeu?",
+  "correta": "**Primeiro medidor:** v = 0,5 ÷ 0,024 ≈ 20,83 m/s; × 3,6 = **75 km/h** → está entre 72 e 90 → multa **grave**.\n\n**Segundo medidor:** 75 − 10 = **65 km/h** → está entre 60 e 72 → multa **média**.\n\nResposta **C**.",
+  "distratores": {
+   "A": "Considera só o segundo medidor e esquece a multa do primeiro.",
+   "B": "Considera só o primeiro medidor; a 65 km/h o carro ainda passa do limite e leva outra multa.",
+   "D": "Nenhuma das velocidades (75 e 65 km/h) passa de 90 km/h; não há multa gravíssima.",
+   "E": "As duas velocidades ficam abaixo de 90 km/h; não há multa gravíssima."
+  },
+  "dica": "Quanto dá 0,5 ÷ 0,024 em m/s? E em km/h? Depois de reduzir 10 km/h, o carro ficou abaixo de 60 km/h?",
+  "recursos": [
+   {
+    "titulo": "Resolução comentada da questão 137, ENEM 2014, 3ª aplicação, 2º dia (Plataforma Assaad)",
+    "url": "https://plataformaassaad.com.br/?p=41438",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Plataforma Assaad"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "razões e proporções",
+    "subtopico": "Velocidade média: distância ÷ tempo"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos geométricos",
+    "topico": "grandezas, unidades de medida e escalas",
+    "subtopico": "Conversão de m/s para km/h"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** calcular velocidade, converter unidades e classificar o resultado em faixas.\n\n**O que facilita:** o enunciado dá a fórmula e o fator de conversão (3,6).\n\n**O que dificulta:** a divisão por 0,024 assusta; e o enunciado diz que o velocímetro está descalibrado, mas a resolução supõe que a redução de 10 km/h foi real, o que pode confundir.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.",
+   "em_sala": "Peça que a turma meça a distância entre duas marcas no pátio, cronometre um colega andando e calcule a velocidade em m/s e em km/h.",
+   "atualidades": "Muitos radares fixos calculam a velocidade com sensores instalados no asfalto, pelo mesmo princípio de distância ÷ tempo da questão.",
+   "recursos": [
+    {
+     "titulo": "Resolução comentada da questão 137, ENEM 2014, 3ª aplicação, 2º dia (Plataforma Assaad)",
+     "url": "https://plataformaassaad.com.br/?p=41438",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://plataformaassaad.com.br/?p=41438"
+  ]
+ },
+ "138": {
+  "enunciado": "Uma pessoa foi condenada a **10 anos** de prisão. O juiz informou que, trabalhando na marcenaria da penitenciária, **a cada 3 dias de trabalho, 1 dia é \"perdoado\"** na pena. Ela trabalha todos os dias da semana e não há outra forma de redução.\n\nA pergunta: quanto tempo ela deverá ficar presa?",
+  "correta": "A cada **3 dias** na prisão (trabalhando), a pena diminui **4 dias**: os 3 cumpridos mais 1 perdoado. Então o tempo preso T vale 3/4 da pena:\n\nT = 10 × 3/4 = **7,5 anos** (ou: T + T/3 = 10 → 4T/3 = 10 → T = 7,5).\n\n7,5 anos está entre 7 e 8 anos. Resposta **E**.",
+  "distratores": {
+   "A": "2,5 anos é o total de dias perdoados (10 − 7,5), não o tempo que a pessoa fica presa.",
+   "B": "Cerca de 3,3 anos é 10 ÷ 3, como se a pena fosse dividida por 3.",
+   "C": "Não identificamos a conta que leva a esse valor com os dados do enunciado.",
+   "D": "Cerca de 6,7 anos é 10 − 10/3, como se se descontasse um terço da pena inteira; mas o perdão é de 1 dia para cada 3 dias efetivamente trabalhados."
+  },
+  "dica": "Depois de 3 dias trabalhando, quantos dias da pena já foram \"pagos\"? Que fração da pena a pessoa cumpre de fato?",
+  "recursos": [
+   {
+    "titulo": "Resolução comentada da questão 138, ENEM 2014, 3ª aplicação, 2º dia (Plataforma Assaad)",
+    "url": "https://plataformaassaad.com.br/?p=41439",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Plataforma Assaad"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "razões e proporções",
+    "subtopico": "Remição de pena: 3 dias de trabalho por 1 perdoado"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos algébricos",
+    "topico": "equações e inequações",
+    "subtopico": "Equação T + T/3 = 10"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** montar a proporção entre dias cumpridos e dias descontados da pena.\n\n**O que facilita:** as alternativas são faixas, o que tolera pequenos erros de arredondamento.\n\n**O que dificulta:** D atrai quem desconta um terço da pena inteira (6,7 anos), em vez de um terço do tempo efetivamente trabalhado.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.",
+   "em_sala": "Peça que a turma simule a contagem em uma tabela (dias presos × dias descontados) para uma pena de 12 dias e depois generalize.",
+   "atualidades": "A Lei de Execução Penal (Lei 7.210/1984, art. 126) prevê a remição de 1 dia de pena a cada 3 dias de trabalho; desde 2011, também por estudo.",
+   "recursos": [
+    {
+     "titulo": "Resolução comentada da questão 138, ENEM 2014, 3ª aplicação, 2º dia (Plataforma Assaad)",
+     "url": "https://plataformaassaad.com.br/?p=41439",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://plataformaassaad.com.br/?p=41439"
+  ]
+ },
+ "139": {
+  "enunciado": "Uma escola vai comprar lapiseiras. Sabe-se que **x lapiseiras custam y reais**.\n\nA pergunta: o número máximo de lapiseiras que a escola consegue comprar com **z reais** é o maior inteiro menor ou igual a qual expressão?",
+  "correta": "O preço de **uma** lapiseira é y ÷ x reais. Com z reais, compra-se z ÷ (y/x) = **(x · z) ÷ y** lapiseiras; como não se compra pedaço de lapiseira, pega-se o maior inteiro menor ou igual a esse valor. Exemplo: se 3 lapiseiras custam 6 reais (2 reais cada), com 20 reais compram-se 3 × 20 ÷ 6 = 10. Resposta **A**.",
+  "distratores": {
+   "B": "(y · z) ÷ x inverte a relação: no exemplo daria 6 × 20 ÷ 3 = 40 lapiseiras.",
+   "C": "z ÷ (y · x) multiplica preço e quantidade; no exemplo daria 20 ÷ 18, pouco mais de 1.",
+   "D": "z ÷ y seria o número de pacotes de x lapiseiras, não de lapiseiras (no exemplo, 20 ÷ 6 ≈ 3 pacotes).",
+   "E": "z ÷ x não usa o preço; no exemplo daria 20 ÷ 3 ≈ 6."
+  },
+  "dica": "Quanto custa uma lapiseira? Teste com números: 3 lapiseiras por 6 reais; quantas se compram com 20 reais?",
+  "recursos": [
+   {
+    "titulo": "Resolução comentada da questão 139, ENEM 2014, 3ª aplicação, 2º dia (Plataforma Assaad)",
+    "url": "https://plataformaassaad.com.br/questao-139-caderno-cinza-enem-2014-3a-aplicacao-2-dia/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Plataforma Assaad"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "razões e proporções",
+    "subtopico": "Preço unitário e regra de três com letras"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "relações de dependência entre grandezas",
+    "subtopico": "Quantidade comprada em função do dinheiro"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** expressar uma proporção com letras (preço unitário y/x).\n\n**O que facilita:** testar com números simples resolve a questão.\n\n**O que dificulta:** trabalhar só com letras confunde quem não está acostumado; B (a inversão) é o erro mais comum.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.",
+   "em_sala": "Peça que a turma resolva primeiro com números (3 lapiseiras por R$ 6,00; R$ 20,00) e só depois troque os números pelas letras.",
+   "atualidades": "Planilhas eletrônicas têm uma função que arredonda para baixo (o \"maior inteiro menor ou igual\"), usada em cálculos de compra como este.",
+   "recursos": [
+    {
+     "titulo": "Resolução comentada da questão 139, ENEM 2014, 3ª aplicação, 2º dia (Plataforma Assaad)",
+     "url": "https://plataformaassaad.com.br/questao-139-caderno-cinza-enem-2014-3a-aplicacao-2-dia/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://plataformaassaad.com.br/questao-139-caderno-cinza-enem-2014-3a-aplicacao-2-dia/"
+  ]
+ },
+ "140": {
+  "enunciado": "Gráfico do Ipea (revista Nova Escola): \"A influência de cada área no crescimento e na igualdade\". O eixo vertical é o **crescimento econômico** (mais alto = maior crescimento); o horizontal é a **distribuição de renda** (mais à **esquerda** = **maior igualdade**). Do alto para baixo: Educação, Saúde, investimento em construção civil, investimento em exportação, Bolsa Família, Previdência Social e, abaixo do eixo, pagamento de juros da dívida pública. Da esquerda para a direita: Bolsa Família, Saúde, Educação, Previdência, construção civil, exportação, juros.\n\nA pergunta: entre as áreas que contribuem para o crescimento **mais do que o investimento em exportação**, qual mais influencia a **maior igualdade**?",
+  "correta": "**1º filtro (vertical):** ficam só as áreas **acima** do ponto \"investimento em exportação\": Educação, Saúde e construção civil.\n**2º filtro (horizontal):** entre elas, a mais à **esquerda** (maior igualdade) é a **Saúde**. Resposta **E**.",
+  "distratores": {
+   "A": "O Bolsa Família é a área de maior igualdade, mas fica abaixo da exportação no crescimento; não passa no primeiro filtro.",
+   "B": "A Educação gera o maior crescimento, mas está à direita da Saúde, ou seja, influencia menos a igualdade.",
+   "C": "A construção civil passa no primeiro filtro, mas está à direita do eixo vertical (menor igualdade).",
+   "D": "A Previdência Social fica abaixo da exportação no crescimento; não passa no primeiro filtro."
+  },
+  "dica": "Primeiro, quais pontos estão mais altos que \"investimento em exportação\"? Depois, qual desses está mais à esquerda?",
+  "recursos": [
+   {
+    "titulo": "Resolução comentada da questão 140, ENEM 2014, 3ª aplicação, 2º dia (Plataforma Assaad)",
+    "url": "https://plataformaassaad.com.br/?p=41447",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Plataforma Assaad"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos de estatística e probabilidade",
+    "topico": "representação e análise de dados",
+    "subtopico": "Gráfico de dispersão com dois critérios"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos algébricos/geométricos",
+    "topico": "plano cartesiano",
+    "subtopico": "Leitura de posições nos dois eixos"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** ler um gráfico com dois eixos e aplicar dois critérios em sequência.\n\n**O que facilita:** não há contas; basta comparar posições.\n\n**O que dificulta:** A atrai porque o Bolsa Família é rotulado como \"política que gera maior redução de desigualdade\"; B atrai pelo rótulo \"política que gera maior crescimento\".\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.",
+   "em_sala": "Peça que a turma escreva, para cada ponto do gráfico, se ele está acima ou abaixo da exportação e à esquerda ou à direita do eixo, antes de responder.",
+   "atualidades": "O Bolsa Família foi reformulado em 2023, com valor mínimo de R$ 600 por família, e continua no centro do debate sobre desigualdade.",
+   "recursos": [
+    {
+     "titulo": "Resolução comentada da questão 140, ENEM 2014, 3ª aplicação, 2º dia (Plataforma Assaad)",
+     "url": "https://plataformaassaad.com.br/?p=41447",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://plataformaassaad.com.br/?p=41447"
+  ]
+ },
+ "141": {
+  "enunciado": "Tabela: pessoas com 10 anos ou mais, por sexo e anos de estudo (em %).\n\n- Homens: menos de 1 = 10,3; 1 a 3 = 13,5; 4 a 7 = 29,1; **8 a 10 = 17,4**; **11 ou mais = 29,6**\n- Mulheres: menos de 1 = 10,0; 1 a 3 = 11,8; 4 a 7 = 27,4; **8 a 10 = 17,1**; **11 ou mais = 33,4**\n\nA pergunta: escolhida ao acaso uma **brasileira** com mais de 10 anos, qual é a probabilidade de ela ter **oito anos ou mais** de estudo?",
+  "correta": "\"Oito anos ou mais\" reúne duas faixas: 8 a 10 e 11 ou mais. Na linha das **mulheres**: 17,1% + 33,4% = **50,5%**. Resposta **D**.",
+  "distratores": {
+   "A": "17,1% é só a faixa de 8 a 10 anos; falta somar a de 11 ou mais.",
+   "B": "29,6% é a faixa de 11 ou mais dos homens.",
+   "C": "34,5% é a soma da faixa de 8 a 10 de homens e mulheres (17,4 + 17,1).",
+   "E": "63,0% é a soma da faixa de 11 ou mais de homens e mulheres (29,6 + 33,4)."
+  },
+  "dica": "Quais colunas têm \"oito anos ou mais\"? Em que linha está a brasileira?",
+  "recursos": [
+   {
+    "titulo": "Resolução comentada da questão 141, ENEM 2014, 3ª aplicação, 2º dia (Plataforma Assaad)",
+    "url": "https://plataformaassaad.com.br/?p=41667",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Plataforma Assaad"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos de estatística e probabilidade",
+    "topico": "noções de probabilidade",
+    "subtopico": "Probabilidade a partir de porcentagens"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos de estatística e probabilidade",
+    "topico": "representação e análise de dados",
+    "subtopico": "Leitura de tabela de dupla entrada"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** somar porcentagens de faixas que não se sobrepõem para obter uma probabilidade.\n\n**O que facilita:** a conta é uma soma simples.\n\n**O que dificulta:** C e E misturam as linhas de homens e mulheres; A esquece uma das faixas.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.",
+   "em_sala": "Peça que a turma calcule a mesma probabilidade para os homens e compare com o texto (\"as mulheres são maioria em todos os níveis de ensino\").",
+   "atualidades": "Pesquisas do IBGE seguem mostrando que, em média, as mulheres têm mais anos de estudo que os homens no Brasil.",
+   "recursos": [
+    {
+     "titulo": "Resolução comentada da questão 141, ENEM 2014, 3ª aplicação, 2º dia (Plataforma Assaad)",
+     "url": "https://plataformaassaad.com.br/?p=41667",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://plataformaassaad.com.br/?p=41667"
+  ]
+ },
+ "142": {
+  "enunciado": "Um fabricante vai lançar duas linhas de **cerâmicas para revestir pisos**. O conjunto P de formas possíveis só tem **polígonos regulares**.\n\nA pergunta: que duas formas fazem parte de P?",
+  "correta": "Para cobrir um piso **sem buracos e sem sobreposição** com peças iguais, os ângulos que se encontram em cada vértice precisam somar **360°**. Isso só funciona se o ângulo interno do polígono regular dividir 360° exatamente:\n\n- triângulo: 60° (6 peças por vértice) ✔\n- quadrado: 90° (4 peças) ✔\n- hexágono: 120° (3 peças) ✔\n- pentágono: 108°; heptágono: ≈ 128,6°; octógono: 135° ✘\n\nDas opções, só **triângulo e hexágono** servem. Resposta **B**.",
+  "distratores": {
+   "A": "O pentágono regular (108°) não divide 360°: sobram buracos.",
+   "C": "O octógono regular (135°) não divide 360°; sozinho, não cobre o piso.",
+   "D": "O heptágono regular (cerca de 128,6°) não divide 360°.",
+   "E": "O octógono regular (135°) não divide 360°."
+  },
+  "dica": "Quanto mede o ângulo interno de cada polígono regular? Quantas peças cabem em volta de um ponto, somando 360°?",
+  "recursos": [
+   {
+    "titulo": "Resolução comentada da questão 142, ENEM 2014, 3ª aplicação, 2º dia (Plataforma Assaad)",
+    "url": "https://plataformaassaad.com.br/?p=41675",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Plataforma Assaad"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos geométricos",
+    "topico": "características das figuras geométricas planas e espaciais",
+    "subtopico": "Pavimentação do plano com polígonos regulares"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos geométricos",
+    "topico": "ângulos",
+    "subtopico": "Ângulo interno de polígonos regulares"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** relacionar a pavimentação do plano ao ângulo interno dos polígonos regulares.\n\n**O que facilita:** triângulo e hexágono aparecem juntos em pisos e favos de mel, o que é familiar.\n\n**O que dificulta:** o enunciado não diz \"sem deixar espaços\"; o aluno precisa entender que \"revestimento de pisos\" exige isso. Também precisa calcular ângulos internos (180°·(n − 2)/n).\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.",
+   "em_sala": "Peça que a turma recorte polígonos regulares de papel e tente cobrir uma folha com cada tipo.",
+   "atualidades": "Os favos das abelhas têm células hexagonais, um exemplo natural de pavimentação com hexágonos.",
+   "recursos": [
+    {
+     "titulo": "Resolução comentada da questão 142, ENEM 2014, 3ª aplicação, 2º dia (Plataforma Assaad)",
+     "url": "https://plataformaassaad.com.br/?p=41675",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://plataformaassaad.com.br/?p=41675"
+  ]
+ },
+ "143": {
+  "enunciado": "Para alugar um carro, paga-se **R$ 60,00 por dia** e mais **R$ 1,50 por quilômetro** rodado. O valor pago P (em reais) depende dos quilômetros rodados x.\n\nA pergunta: que expressão representa o valor pago em função dos quilômetros rodados?",
+  "correta": "Há uma parte **fixa** (a diária, R$ 60,00) e uma parte que **cresce com os quilômetros** (R$ 1,50 por km, ou seja, 1,50x). Para um dia de aluguel: **P = 60 + 1,50x**, uma função afim. Resposta **C**.",
+  "distratores": {
+   "A": "Soma 1,50 à diária (61,50), como se o primeiro quilômetro fizesse parte da taxa fixa; o 1,50 já está em 1,50x.",
+   "B": "Troca os papéis: multiplica a diária pelos quilômetros e trata o preço do quilômetro como fixo.",
+   "D": "Junta tudo e multiplica pelos quilômetros; com x = 0, o valor seria zero, sem a diária.",
+   "E": "Esquece a diária de R$ 60,00."
+  },
+  "dica": "Quanto a pessoa paga se não rodar nenhum quilômetro? E a cada quilômetro a mais?",
+  "recursos": [
+   {
+    "titulo": "Resolução comentada da questão 143, ENEM 2014, 3ª aplicação, 2º dia (Plataforma Assaad)",
+    "url": "https://plataformaassaad.com.br/?p=41672",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Plataforma Assaad"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos algébricos",
+    "topico": "funções algébricas do 1.º e do 2.º graus, polinomiais, racionais, exponenciais e logarítmicas",
+    "subtopico": "Função afim: parte fixa e parte variável"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos algébricos",
+    "topico": "gráficos e funções",
+    "subtopico": "Modelagem de custo de aluguel"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** modelar uma situação de custo com uma função afim.\n\n**O que facilita:** o contexto é do dia a dia e as partes fixa e variável são claras.\n\n**O que dificulta:** A e D juntam os dois valores (61,50) e atraem quem não separa o que é fixo do que varia. A questão supõe um único dia de aluguel.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.",
+   "em_sala": "Peça que a turma calcule o custo para 0, 100 e 200 km e desenhe o gráfico, observando onde a reta corta o eixo vertical.",
+   "atualidades": "Aplicativos de transporte cobram uma tarifa com parte fixa e parte por quilômetro e minuto, modelo parecido com a função da questão.",
+   "recursos": [
+    {
+     "titulo": "Resolução comentada da questão 143, ENEM 2014, 3ª aplicação, 2º dia (Plataforma Assaad)",
+     "url": "https://plataformaassaad.com.br/?p=41672",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://plataformaassaad.com.br/?p=41672"
+  ]
+ },
+ "144": {
+  "enunciado": "Segundo uma pesquisadora citada pelo Jornal do Comércio, o ideal é ingerir **35 mL de água por quilo** de peso por dia. Uma pessoa de **80 kg** consome **6 galões de 20 litros em 60 dias**.\n\nA pergunta: quantos litros, no mínimo, ela deve acrescentar à sua ingestão **diária média** para atingir o ideal?",
+  "correta": "**Ideal por dia:** 35 mL × 80 = 2 800 mL = **2,8 L**.\n**Consumo atual por dia:** 6 × 20 = 120 L em 60 dias → 120 ÷ 60 = **2,0 L**.\n**Falta por dia:** 2,8 − 2,0 = **0,8 L**. Resposta **D**.",
+  "distratores": {
+   "A": "4,8 L é a soma do ideal com o consumo atual (2,8 + 2,0), em vez da diferença.",
+   "B": "2,8 L é o consumo ideal por dia, não o que falta acrescentar.",
+   "C": "2,0 L é o consumo atual por dia.",
+   "E": "Não identificamos a conta que leva a esse valor com os dados do enunciado."
+  },
+  "dica": "Quanto ela deveria beber por dia? Quanto bebe hoje, por dia? Qual é a diferença?",
+  "recursos": [
+   {
+    "titulo": "Resolução comentada da questão 144, ENEM 2014, 3ª aplicação, 2º dia (Plataforma Assaad)",
+    "url": "https://plataformaassaad.com.br/?p=41717",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Plataforma Assaad"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "razões e proporções",
+    "subtopico": "Consumo por quilo e média diária"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos geométricos",
+    "topico": "grandezas, unidades de medida e escalas",
+    "subtopico": "Conversão de mililitros para litros"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** calcular consumo ideal e consumo médio diário e comparar.\n\n**O que facilita:** as contas são simples e as alternativas erradas são etapas do raciocínio.\n\n**O que dificulta:** é preciso converter mL em L; e a expressão \"no mesmo período de dias\" pode levar a calcular o total de 60 dias (48 L), que não está nas alternativas.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.",
+   "em_sala": "Peça que cada aluno calcule o próprio consumo ideal de água (35 mL × peso) e compare com uma estimativa do que bebe por dia.",
+   "atualidades": "Garrafas e aplicativos que lembram de beber água ficaram populares; a necessidade real varia com o peso, o clima e a atividade física.",
+   "recursos": [
+    {
+     "titulo": "Resolução comentada da questão 144, ENEM 2014, 3ª aplicação, 2º dia (Plataforma Assaad)",
+     "url": "https://plataformaassaad.com.br/?p=41717",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://plataformaassaad.com.br/?p=41717"
+  ]
+ },
+ "145": {
+  "enunciado": "Plano atual de dois celulares: **franquia de 90 min**, **R$ 0,20 por minuto adicional** e **R$ 30,00 fixos**. O funcionário 1 usa **170 min** por mês; o funcionário 2, **195 min**. Novos planos:\n\n- **Dourado:** franquia 120 min; R$ 0,22 por minuto adicional; R$ 20,00 fixos.\n- **Parceria:** franquia 110 min; R$ 0,25 por minuto adicional; R$ 15,00 fixos.\n\nSó uma das linhas pode mudar de plano.\n\nA pergunta: qual é a melhor atitude para ter o menor custo?",
+  "correta": "**Custos no plano atual:** funcionário 1: 30 + 0,20 × 80 = **R$ 46,00**; funcionário 2: 30 + 0,20 × 105 = **R$ 51,00**.\n\n**Mudando uma linha:**\n- Dourado para o 1: 20 + 0,22 × 50 = R$ 31,00 (economia de R$ 15,00)\n- **Parceria para o 1: 15 + 0,25 × 60 = R$ 30,00 (economia de R$ 16,00)**\n- Dourado para o 2: 20 + 0,22 × 75 = R$ 36,50 (economia de R$ 14,50)\n- Parceria para o 2: 15 + 0,25 × 85 = R$ 36,25 (economia de R$ 14,75)\n\nA maior economia é passar o funcionário 1 para o Plano Parceria. Resposta **B**.",
+  "distratores": {
+   "A": "O Plano Dourado para o funcionário 1 economiza R$ 15,00, um pouco menos que o Parceria (R$ 16,00).",
+   "C": "O Plano Dourado para o funcionário 2 economiza R$ 14,50.",
+   "D": "O Plano Parceria para o funcionário 2 economiza R$ 14,75.",
+   "E": "Manter os planos custa R$ 97,00; qualquer mudança barateia a conta."
+  },
+  "dica": "Quanto custa cada linha hoje? Quanto custaria cada linha em cada plano novo? Qual troca economiza mais?",
+  "recursos": [
+   {
+    "titulo": "Resolução comentada da questão 145, ENEM 2014, 3ª aplicação, 2º dia (Plataforma Assaad)",
+    "url": "https://plataformaassaad.com.br/questao-145-caderno-cinza-enem-2014-3a-aplicacao-2-dia/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Plataforma Assaad"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "operações em conjuntos numéricos (naturais, inteiros, racionais e reais)",
+    "subtopico": "Comparação de custos de planos"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos algébricos",
+    "topico": "funções algébricas do 1.º e do 2.º graus, polinomiais, racionais, exponenciais e logarítmicas",
+    "subtopico": "Função de custo com franquia"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** calcular custos com franquia e comparar quatro possibilidades.\n\n**O que facilita:** as contas são simples e organizadas numa tabela.\n\n**O que dificulta:** as diferenças entre as opções são pequenas (R$ 14,50 a R$ 16,00) e exigem atenção; é fácil esquecer de descontar a franquia.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.",
+   "em_sala": "Peça que a turma organize as quatro possibilidades numa tabela (plano, funcionário, minutos excedentes, custo) antes de comparar.",
+   "atualidades": "Hoje a maioria dos planos de celular é vendida por pacote de dados de internet, com ligações ilimitadas, e não mais por minuto de ligação.",
+   "recursos": [
+    {
+     "titulo": "Resolução comentada da questão 145, ENEM 2014, 3ª aplicação, 2º dia (Plataforma Assaad)",
+     "url": "https://plataformaassaad.com.br/questao-145-caderno-cinza-enem-2014-3a-aplicacao-2-dia/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://plataformaassaad.com.br/questao-145-caderno-cinza-enem-2014-3a-aplicacao-2-dia/"
+  ]
  }
 }
