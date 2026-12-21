@@ -573,6 +573,59 @@ def texto_da_questao(pdf, q: dict) -> tuple[str, dict[str, str]]:
     return "\n".join(corpo).strip(), alternativas
 
 
+def ajustar_bordas(pdf, q: dict) -> dict:
+    """Cópia da questão com o topo e o pé de cada pedaço ajustados ao conteúdo dela, só para a imagem
+    inteira. Corrige (pedido da correção de 21/12): fio ou linha tracejada de separação no pé (1998-2002,
+    2008), resto da faixa "Questão N"/"RASCUNHO" do bloco seguinte (2005-2007), pedaço de figura de
+    cima no topo (1998 Q018) e a última linha cortada (2000, 2001: o corte fica 2 pt acima do número
+    da questão seguinte e a descida das letras passava dele).
+    Conta como conteúdo: letras, imagens e desenhos com o centro dentro do pedaço. Não conta: fio fino
+    horizontal (até 1,5 pt de altura), que é separação; um quadro continua inteiro porque os lados
+    verticais dele contam. O topo só sobe e o pé só desce até 1,8 pt além do corte original.
+    No 1º pedaço, desenho que começa acima da borda é da questão de cima (1998 Q018: base da balança).
+    Pedaços lado a lado que formam um retângulo são juntados antes (senão o ajuste os desalinharia)."""
+    novos = []
+    for i, (ip, (x0, t, x1, b)) in enumerate(E._juntar_pedacos(q["pedacos"])):
+        pg = pdf.pages[ip]
+        # Fio de separação: traços finos (até 1,5 pt de altura) na mesma altura que, somados, cobrem ao menos
+        # 10% da largura do pedaço (1998: fileira de imagens de 0,5 pt; 1999: fio duplo do cabeçalho, 0,7 e
+        # 1,44 pt; 2002: linha tracejada, 11%; 2007: borda da faixa "Questão N" do bloco seguinte, 13%).
+        # Traço fino curto (marca de régua, sinal de menos) continua contando como conteúdo.
+        graficos = list(pg.images) + list(pg.curves) + list(pg.rects) + list(pg.lines)
+        finos: dict[int, float] = {}
+        for o in graficos:
+            if o["bottom"] - o["top"] <= 1.5 and o["x1"] > x0 and o["x0"] < x1:
+                y = round((o["top"] + o["bottom"]) / 2)
+                finos[y] = finos.get(y, 0) + min(o["x1"], x1) - max(o["x0"], x0)
+        # borda de quadro ou tabela não é fio: altura em que começa ou termina um traço vertical da
+        # própria questão (centro dentro do pedaço; 2006 Q035 e Q044: linha de baixo da tabela)
+        pontas = {round(y) + d for o in graficos if o["bottom"] - o["top"] > 1.5 and o["x1"] - o["x0"] <= 1.5
+                  and x0 <= (o["x0"] + o["x1"]) / 2 <= x1 and t <= (o["top"] + o["bottom"]) / 2 <= b
+                  for y in (o["top"], o["bottom"]) for d in (-1, 0, 1)}
+        fios = {y for y, w in finos.items() if w >= 0.1 * (x1 - x0) and y not in pontas}
+        objs = list(pg.chars) + [o for o in graficos if (o["bottom"] - o["top"] > 1.5
+                                 or round((o["top"] + o["bottom"]) / 2) not in fios)
+                                 and not (i == 0 and o["top"] < t - 0.1)]
+        # fios dentro do pedaço (topo e base de cada um), para a folga não alcançá-los
+        linhas_fio = [(o["top"], o["bottom"]) for o in graficos if o["bottom"] - o["top"] <= 1.5
+                      and round((o["top"] + o["bottom"]) / 2) in fios and t <= o["top"] and o["bottom"] <= b + 2]
+        dentro = [o for o in objs
+                  if x0 <= (o["x0"] + o["x1"]) / 2 <= x1 and t <= (o["top"] + o["bottom"]) / 2 <= b
+                  and (o.get("text") or "x").strip()]
+        if not dentro:
+            # nada da questão aqui (2007: só a borda da faixa "Questão N" do bloco seguinte, no topo da
+            # outra coluna): o pedaço sai da imagem
+            continue
+        cima = min(o["top"] for o in dentro)
+        topo = max([t, cima - 1.5] + [fb + 0.1 for ft, fb in linhas_fio if fb <= cima])
+        fundo = max(o["bottom"] for o in dentro)
+        # só desce além do corte quando o conteúdo passa dele (descida das letras), e no mínimo possível
+        pe = min(b + 1.8, fundo + 0.3) if fundo > b else min(b, fundo + 1.5)
+        pe = min([pe] + [ft - 0.1 for ft, fb in linhas_fio if ft >= fundo])
+        novos.append((ip, (x0, topo, x1, max(pe, topo + 1))))
+    return dict(q, pedacos=novos or q["pedacos"])
+
+
 def symbol_padrao(prova: Path) -> Path:
     """1999: a fonte Symbol vem como TrueType sem o arquivo da fonte embutido. O desenho das imagens usa
     então uma fonte comum no lugar e troca os símbolos pela letra do mesmo código ("→" vira "Æ", "×" vira
@@ -649,7 +702,7 @@ def processar(ano: int, saida_raiz: Path) -> Path:
         imagem = None
         if visuais:
             arq = pasta / "img" / f"{CHAVE}_Q{n:03d}.png"
-            E.salvar_imagem(pdf, q, arq)
+            E.salvar_imagem(pdf, ajustar_bordas(pdf, q), arq)  # topo e pé pelo conteúdo (sem fio de separação)
             imagem = arq.relative_to(pasta).as_posix()
         resposta = gab.get(str(n))
         alertas = []
