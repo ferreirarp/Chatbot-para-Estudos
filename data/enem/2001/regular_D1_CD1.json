@@ -512,7 +512,7 @@
     "area": null,
     "numero": 16,
     "lingua_estrangeira": null,
-    "enunciado": "A distribuição média, por tipo de equipamento, do consumo de energia elétrica nas\nresidências no Brasil é apresentada no gráfico.\nMáquina de\nlavar Outros Chuveiro\nTV 5% 5% 25%\n10%\nFerro\nelétrico\nLâmpadas 5%\nincandescentes\n20%\nGeladeira\n30%\nEm associação com os dados do gráfico, considere as variáveis:\nI. Potência do equipamento.\nII. Horas de funcionamento.\nIII. Número de equipamentos.\nO valor das frações percentuais do consumo de energia depende de",
+    "enunciado": "Em associação com os dados do gráfico, considere as variáveis:\nI. Potência do equipamento.\nII. Horas de funcionamento.\nIII. Número de equipamentos.\nO valor das frações percentuais do consumo de energia depende de",
     "alternativas": {
       "A": "I, apenas.",
       "B": "II, apenas.",
@@ -522,10 +522,12 @@
     },
     "gabarito": "E",
     "anulada": false,
-    "texto_base": null,
-    "elementos_visuais": [],
-    "imagem": null,
-    "texto_fiel": true,
+    "texto_base": "2001-regular-D1-CD1-T16",
+    "elementos_visuais": [
+      "figura/gráfico"
+    ],
+    "imagem": "img/regular_D1_CD1_Q016.png",
+    "texto_fiel": false,
     "alertas": [],
     "fonte": {
       "prova": "https://download.inep.gov.br/educacao_basica/enem/provas/2001/2001_amarela.pdf",
@@ -554,7 +556,7 @@
     },
     "gabarito": "C",
     "anulada": false,
-    "texto_base": null,
+    "texto_base": "2001-regular-D1-CD1-T16",
     "elementos_visuais": [
       "figura/gráfico"
     ],

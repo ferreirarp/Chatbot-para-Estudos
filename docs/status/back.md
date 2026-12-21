@@ -13,7 +13,15 @@ linhas em branco); 7. detalhes de texto (aspas 2000, hífen+espaço, espaço em 
   avisado no topo de `correcao.md`. Anos ainda não liberados: nada muda no banco até a correção gravar as edições.
 - Verificador: 593 pendências antes (último registro), 588 agora; a queda vem das correções à mão já gravadas pela
   correção, não desta mudança (Q009 sai da conta quando a correção gravar o `apagar`).
-- 2 a 8: a fazer.
+- **2a (1998-2001): PRONTO.** Só a lista conferida `docs/status/listas/textos_compartilhados_1998_2008.json` mudou
+  (tipo "acima": nesses anos o número fica ao lado da pergunta, abaixo do apoio; "dentro" não serve). 13 textos novos
+  ou ampliados: 1998 T18 T45 T59 (novos), T22→Q24, T37→Q39; 1999 T14 T20 T22 T26 T28 T32; 2000 T11 T37 T39; 2001 T16
+  (2001 passa a ter `textos_base`). Antes × depois: só as questões da lista mudaram (e 1999 Q25 E perdeu o texto das
+  sombras); 63/63 com 5 alternativas nos 4 anos. Figuras novas conferidas à vista. Imagens apagadas: 1998 Q059 e
+  2000 Q011 (sem referências). Limites: 1998 T18 e 1999 T26 têm texto ao lado de desenho dentro da figura; 1998 Q018
+  com um pedaço da base da balança no topo da imagem (conserto 4).
+- 2b (2010, "Figura para as questões N e M"): a fazer.
+- 3 a 8: a fazer.
 
 **Estado (antes do pedido acima):** nenhum pedido aberto da correção. Tudo commitado e enviado. Nada publicado (só com a revisão completa e o
 sim da Roberta). Verificador (`python3 scripts/manutencao.py --so-verificar`): **593 pendências**, estável.

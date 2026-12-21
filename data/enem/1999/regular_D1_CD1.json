@@ -458,7 +458,7 @@
     "area": null,
     "numero": 14,
     "lingua_estrangeira": null,
-    "enunciado": "As informações abaixo foram extraídas do rótulo da água mineral de determinada fonte.\nÁGUA MINERAL NATURAL\nComposição química provável em mg/L\nSulfato de estrôncio .............................0,04\nSulfato de cálcio...................................2,29\nSulfato de potássio ..............................2,16\nSulfato de sódio .................................65,71\nCarbonato de sódio..........................143,68\nBicarbonato de sódio .........................42,20\nCloreto de sódio...................................4,07\nFluoreto de sódio .................................1,24\nVanádio................................................0,07\nCaracterísticas físico-químicas\npH a 25oC.................................................10,00\nTemperatura da água na fonte ................24oC\nCondutividade elétrica .............................4,40x10-4ohms/cm\nResíduo de evaporação a 180oC.............288,00 mg/L\nCLASSIFICAÇÃO:\n“ALCALINO-BICARBONATADA, FLUORETADA, VANÁDICA”\nIndicadores ácido base são substâncias que em solução aquosa apresentam cores diferentes conforme o pH da solução.\nO quadro abaixo fornece as cores que alguns indicadores apresentam à temperatura de 25°C\nIndicador Cores conforme o pH\nAzul de bromotimol amarelo em pH £ 6,0; azul em pH ³ 7,6\nVermelho de metila vermelho em pH £ 4,8; amarelo em pH ³ 6,0\nFenolftaleína incolor em pH £ 8,2; vermelho em pH ³ 10,0\nAlaranjado de metila vermelho em pH £ 3,2; amarelo em pH ³ 4,4\nSuponha que uma pessoa inescrupulosa guardou garrafas vazias dessa água mineral, enchendo-as com água de torneira (pH\nentre 6,5 e 7,5) para serem vendidas como água mineral. Tal fraude pode ser facilmente comprovada pingando-se na “água\nmineral fraudada”, à temperatura de 25°C, gotas de",
+    "enunciado": "Suponha que uma pessoa inescrupulosa guardou garrafas vazias dessa água mineral, enchendo-as com água de torneira (pH\nentre 6,5 e 7,5) para serem vendidas como água mineral. Tal fraude pode ser facilmente comprovada pingando-se na “água\nmineral fraudada”, à temperatura de 25°C, gotas de",
     "alternativas": {
       "A": "azul de bromotimol ou fenolftaleína.",
       "B": "alaranjado de metila ou fenolftaleína.",
@@ -468,9 +468,8 @@
     },
     "gabarito": "A",
     "anulada": false,
-    "texto_base": null,
+    "texto_base": "1999-regular-D1-CD1-T14",
     "elementos_visuais": [
-      "formula",
       "imagem"
     ],
     "imagem": "img/regular_D1_CD1_Q014.png",
@@ -503,7 +502,7 @@
     },
     "gabarito": "A",
     "anulada": false,
-    "texto_base": null,
+    "texto_base": "1999-regular-D1-CD1-T14",
     "elementos_visuais": [
       "figura/gráfico"
     ],
@@ -666,7 +665,7 @@
     "area": null,
     "numero": 20,
     "lingua_estrangeira": null,
-    "enunciado": "Uma garrafa cilíndrica está fechada, contendo um líquido que ocupa quase completamente\nseu corpo, conforme mostra a figura. Suponha que, para fazer medições, você disponha\napenas de uma régua milimetrada.\nPara calcular o volume do líquido contido na garrafa, o número mínimo de medições a serem\nrealizadas é:",
+    "enunciado": "Para calcular o volume do líquido contido na garrafa, o número mínimo de medições a serem\nrealizadas é:",
     "alternativas": {
       "A": "1",
       "B": "2",
@@ -676,7 +675,7 @@
     },
     "gabarito": "B",
     "anulada": false,
-    "texto_base": null,
+    "texto_base": "1999-regular-D1-CD1-T20",
     "elementos_visuais": [
       "imagem"
     ],
@@ -710,7 +709,7 @@
     },
     "gabarito": "C",
     "anulada": false,
-    "texto_base": null,
+    "texto_base": "1999-regular-D1-CD1-T20",
     "elementos_visuais": [
       "imagem"
     ],
@@ -734,7 +733,7 @@
     "area": null,
     "numero": 22,
     "lingua_estrangeira": null,
-    "enunciado": "Em material para análise de determinado marketing político, lê-se a seguinte conclusão:\nA explosão demográfica que ocorreu a partir dos anos 50, especialmente no Terceiro Mundo, suscitou teorias ou políticas\ndemográficas divergentes. Uma primeira teoria, dos neomalthusianos, defende que o crescimento demográfico dificulta o\ndesenvolvimento econômico, já que provoca uma diminuição na renda nacional per capita e desvia os investimentos do\nEstado para setores menos produtivos. Diante disso, o país deveria desenvolver uma rígida política de controle de natalidade.\nUma segunda, a teoria reformista, argumenta que o problema não está na renda per capita e sim na distribuição irregular da\nrenda, que não permite o acesso à educação e saúde. Diante disso o país deve promover a igualdade econômica e a justiça\nsocial.\nQual dos slogans abaixo poderia ser utilizado para defender o ponto de vista neomalthusiano?",
+    "enunciado": "Qual dos slogans abaixo poderia ser utilizado para defender o ponto de vista neomalthusiano?",
     "alternativas": {
       "A": "“Controle populacional – nosso passaporte para o desenvolvimento.”",
       "B": "“Sem reformas sociais o país se reproduz e não produz.”",
@@ -744,7 +743,7 @@
     },
     "gabarito": "A",
     "anulada": false,
-    "texto_base": null,
+    "texto_base": "1999-regular-D1-CD1-T22",
     "elementos_visuais": [
       "imagem"
     ],
@@ -778,7 +777,7 @@
     },
     "gabarito": "B",
     "anulada": false,
-    "texto_base": null,
+    "texto_base": "1999-regular-D1-CD1-T22",
     "elementos_visuais": [
       "imagem"
     ],
@@ -842,21 +841,18 @@
       "B": "25%",
       "C": "50%",
       "D": "75%",
-      "E": "100% No primeiro dia do inverno no Hemisfério Sul, uma Boa Vista atividade de observação de sombras é realizada por Macapá alunos de Macapá, Porto Alegre e Recife. Para isso, Equador utiliza-se uma vareta de 30 cm fincada no chão na posição Manaus Belém São Luís vertical. Para marcar o tamanho e a posição da sombra, o chão é forrado com uma folha de cartolina, como mostra a Fortaleza Teresina figura: Natal Porto Velho Recife Aracaju Salvador Cuiabá Brasília Goiânia Belo Horizonte Vitória Trópico de Capricórnio São Paulo Curitiba Rio de Janeiro Florianópolis Porto Alegre"
+      "E": "100%"
     },
     "gabarito": "D",
     "anulada": false,
     "texto_base": "1999-regular-D1-CD1-T24",
     "elementos_visuais": [
-      "figura/gráfico",
       "formula",
       "imagem"
     ],
     "imagem": "img/regular_D1_CD1_Q025.png",
     "texto_fiel": false,
-    "alertas": [
-      "alternativa E longa: pode ter puxado texto da questão seguinte; conferir"
-    ],
+    "alertas": [],
     "fonte": {
       "prova": "https://download.inep.gov.br/educacao_basica/enem/provas/1999/1999_amarela.pdf",
       "gabarito": "docs/status/listas/gabaritos_1998_2008.json"
@@ -874,7 +870,7 @@
     "area": null,
     "numero": 26,
     "lingua_estrangeira": null,
-    "enunciado": "Nas figuras abaixo, estão representadas as sombras projetadas pelas varetas nas três cidades, no mesmo instante, ao meio-\ndia. A linha pontilhada indica a direção Norte-Sul.\nNORTE NORTE NORTE\nPorto Alegre Macapá\nRecife\nSUL SUL SUL\nLevando-se em conta a localização destas três cidades no mapa, podemos afirmar que os comprimentos das sombras serão\ntanto maiores quanto maior for o afastamento da cidade em relação ao",
+    "enunciado": "Levando-se em conta a localização destas três cidades no mapa, podemos afirmar que os comprimentos das sombras serão\ntanto maiores quanto maior for o afastamento da cidade em relação ao",
     "alternativas": {
       "A": "litoral.",
       "B": "Equador.",
@@ -884,7 +880,7 @@
     },
     "gabarito": "B",
     "anulada": false,
-    "texto_base": null,
+    "texto_base": "1999-regular-D1-CD1-T26",
     "elementos_visuais": [
       "imagem"
     ],
@@ -918,7 +914,7 @@
     },
     "gabarito": "D",
     "anulada": false,
-    "texto_base": null,
+    "texto_base": "1999-regular-D1-CD1-T26",
     "elementos_visuais": [
       "figura/gráfico"
     ],
@@ -942,7 +938,7 @@
     "area": null,
     "numero": 28,
     "lingua_estrangeira": null,
-    "enunciado": "A seqüência abaixo indica de maneira simplificada os passos seguidos por um grupo de cientistas para a clonagem de uma\nvaca:\nI. Retirou-se um óvulo da vaca Z. O núcleo foi desprezado, obtendo-se um óvulo anucleado.\nII. Retirou-se uma célula da glândula mamária da vaca W. O núcleo foi isolado e conservado, desprezando-se o resto da\ncélula.\nIII. O núcleo da célula da glândula mamária foi introduzido no óvulo anucleado. A célula reconstituída foi estimulada para\nentrar em divisão.\nIV. Após algumas divisões, o embrião foi implantado no útero de uma terceira vaca Y, mãe de aluguel. O embrião se\ndesenvolveu e deu origem ao clone.\nConsiderando-se que os animais Z, W e Y não têm parentesco, pode-se afirmar que o animal resultante da clonagem tem as\ncaracterísticas genéticas da vaca",
+    "enunciado": "Considerando-se que os animais Z, W e Y não têm parentesco, pode-se afirmar que o animal resultante da clonagem tem as\ncaracterísticas genéticas da vaca",
     "alternativas": {
       "A": "Z, apenas.",
       "B": "W, apenas.",
@@ -952,7 +948,7 @@
     },
     "gabarito": "B",
     "anulada": false,
-    "texto_base": null,
+    "texto_base": "1999-regular-D1-CD1-T28",
     "elementos_visuais": [
       "imagem"
     ],
@@ -986,7 +982,7 @@
     },
     "gabarito": "C",
     "anulada": false,
-    "texto_base": null,
+    "texto_base": "1999-regular-D1-CD1-T28",
     "elementos_visuais": [
       "imagem"
     ],
@@ -1079,7 +1075,7 @@
     "area": null,
     "numero": 32,
     "lingua_estrangeira": null,
-    "enunciado": "A panela de pressão permite que os alimentos sejam cozidos em água muito mais rapidamente do que em panelas\nconvencionais. Sua tampa possui uma borracha de vedação que não deixa o vapor escapar, a não ser através de um orifício\ncentral sobre o qual assenta um peso que controla a pressão. Quando em uso, desenvolve-se uma pressão elevada no seu\ninterior. Para a sua operação segura, é necessário observar a limpeza do orifício central e a existência de uma válvula de\nsegurança, normalmente situada na tampa.\nO esquema da panela de pressão e um diagrama de fase da água são apresentados abaixo.\nA vantagem do uso de panela de pressão é a rapidez para o cozimento de alimentos e isto se deve",
+    "enunciado": "A vantagem do uso de panela de pressão é a rapidez para o cozimento de alimentos e isto se deve",
     "alternativas": {
       "A": "à pressão no seu interior, que é igual à pressão externa.",
       "B": "à temperatura de seu interior, que está acima da temperatura de ebulição da água no local.",
@@ -1089,7 +1085,7 @@
     },
     "gabarito": "B",
     "anulada": false,
-    "texto_base": null,
+    "texto_base": "1999-regular-D1-CD1-T32",
     "elementos_visuais": [
       "imagem"
     ],
@@ -1123,7 +1119,7 @@
     },
     "gabarito": "E",
     "anulada": false,
-    "texto_base": null,
+    "texto_base": "1999-regular-D1-CD1-T32",
     "elementos_visuais": [
       "imagem"
     ],
