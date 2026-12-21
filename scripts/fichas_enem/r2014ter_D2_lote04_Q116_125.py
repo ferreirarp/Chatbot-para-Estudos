@@ -56,7 +56,7 @@ F = {
              "o último verso (\"As palavras continuam com seus deslimites\") explica o próprio recurso.",
              "D e C usam nomes de outros fenômenos do léxico, que o aluno precisa distinguir."),
         "Peça que a turma crie neologismos com o prefixo \"des-\" (como \"desmoçou\") e escreva um verso com cada um.",
-        "Manoel de Barros, poeta de Mato Grosso do Sul conhecido pelas palavras inventadas, morreu em novembro de 2014 e continua entre os poetas mais lidos nas escolas.",
+        "Manoel de Barros, poeta de Mato Grosso do Sul conhecido pelas palavras inventadas, continua entre os poetas mais lidos nas escolas.",
         recsp("116"),
         fontes("116")),
     "117": mc(
@@ -113,7 +113,7 @@ F = {
              "as expressões \"aceitou ser dispensável\" e \"sem uivos\" apontam a resposta.",
              "a palavra \"condição social imposta\" exige que o aluno ligue a vida de Leonora (filhos, netos, casa) ao papel tradicional da mulher, o que o poema não diz com todas as letras."),
         "Peça que a turma escreva um \"resumo\" em versos da vida de uma mulher da família, de outra geração, e compare com o poema.",
-        "Adélia Prado, poeta mineira, recebeu o Prêmio Camões em 2024, o mais importante da literatura em língua portuguesa.",
+        "Adélia Prado, poeta mineira, é uma das vozes mais conhecidas da poesia brasileira contemporânea e segue presente em antologias e vestibulares.",
         recsp("119"),
         fontes("119")),
     "120": mc(
@@ -151,7 +151,7 @@ F = {
              "o \"Tem, mas...\" e a cena do segundo quadro deixam a crítica clara.",
              "C atrai porque fala de escolas, mas contradiz o quadrinho (a escola tem computador)."),
         "Peça que a turma levante, na própria escola, quantos computadores há por aluno e quantos colegas têm internet em casa.",
-        "Na pandemia de covid-19 (2020-2021), a falta de computador e de internet em casa dificultou o ensino remoto de muitos estudantes de escola pública.",
+        "Na pandemia de covid-19, a falta de computador e de internet em casa atrapalhou o ensino remoto de muitos estudantes de escola pública.",
         recsp("121"),
         fontes("121")),
     "122": mc(
@@ -170,7 +170,7 @@ F = {
              "as perguntas repetidas mostram a dúvida.",
              "o vocabulário de Guimarães Rosa (\"roupilhando\", \"toleima\", \"broreiro\") pode assustar; B, D e E exageram o sentimento do narrador."),
         "Peça que a turma reescreva o trecho em linguagem atual e discuta o que se perde e o que se ganha com a troca.",
-        "\"Grande sertão: veredas\", de 1956, já foi adaptado para minissérie de TV (1985) e para o cinema (2024).",
+        "\"Grande sertão: veredas\" já ganhou adaptações para a televisão e para o cinema e segue entre os livros mais estudados da literatura brasileira.",
         recsp("122"),
         fontes("122")),
     "123": mc(
@@ -189,7 +189,7 @@ F = {
              "o travessão e as falas aparecem com destaque.",
              "C, D e E descrevem traços que parecem narrativos; o aluno precisa conferir cada detalhe (E falha na pessoa do narrador)."),
         "Peça que a turma reescreva o poema como um parágrafo de prosa e discuta o que muda no ritmo e no efeito.",
-        "\"Bagagem\" (1976) foi o livro de estreia de Adélia Prado, publicado com o incentivo de Carlos Drummond de Andrade.",
+        "A poesia de Adélia Prado, que fala do cotidiano da casa e da família, aparece com frequência em antologias escolares.",
         recsp("123"),
         fontes("123")),
     "124": mc(
@@ -208,7 +208,7 @@ F = {
              "a resposta do sobrinho e a reação do tio são visuais e engraçadas.",
              "C é a armadilha: parece correta, mas a tirinha mostra falta de familiaridade do tio com o código, não um impedimento causado pela informalidade."),
         "Peça que a turma \"traduza\" a mensagem do sobrinho para a norma-padrão e discuta em que situações cada registro é adequado.",
-        "O Novo Acordo Ortográfico, tema da tirinha, passou a ser obrigatório no Brasil em 1º de janeiro de 2016.",
+        "O Novo Acordo Ortográfico, tema da tirinha, já está em vigor no Brasil, e a linguagem de internet continua convivendo com a norma-padrão.",
         recsp("124"),
         fontes("124")),
     "125": mc(
@@ -227,7 +227,7 @@ F = {
              "o próprio enunciado fala em objetividade, ligada ao sentido literal.",
              "A, B, D e E citam aspectos gramaticais que o aluno precisa conferir no texto; D atrai porque o artigo parece \"simples\"."),
         "Peça que a turma reescreva o art. 5º com uma metáfora e discuta por que isso tornaria a lei ambígua.",
-        "Em 2022, a Emenda Constitucional 115 acrescentou ao art. 5º o direito à proteção dos dados pessoais, inclusive nos meios digitais.",
+        "O art. 5º da Constituição, que reúne os direitos e garantias fundamentais, é citado com frequência em debates sobre igualdade e privacidade.",
         recsp("125"),
         fontes("125")),
 }

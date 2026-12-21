@@ -83,7 +83,7 @@ F = {
              "as alternativas são faixas, o que tolera pequenos erros de arredondamento.",
              "D atrai quem desconta um terço da pena inteira (6,7 anos), em vez de um terço do tempo efetivamente trabalhado."),
         "Peça que a turma simule a contagem em uma tabela (dias presos × dias descontados) para uma pena de 12 dias e depois generalize.",
-        "A Lei de Execução Penal (Lei 7.210/1984, art. 126) prevê a remição de 1 dia de pena a cada 3 dias de trabalho; desde 2011, também por estudo.",
+        "A Lei de Execução Penal prevê a remição: a pessoa presa pode reduzir a pena trabalhando ou estudando.",
         recsp("138"),
         fontes("138")),
     "139": mc(
@@ -121,7 +121,7 @@ F = {
              "não há contas; basta comparar posições.",
              "A atrai porque o Bolsa Família é rotulado como \"política que gera maior redução de desigualdade\"; B atrai pelo rótulo \"política que gera maior crescimento\"."),
         "Peça que a turma escreva, para cada ponto do gráfico, se ele está acima ou abaixo da exportação e à esquerda ou à direita do eixo, antes de responder.",
-        "O Bolsa Família foi reformulado em 2023, com valor mínimo de R$ 600 por família, e continua no centro do debate sobre desigualdade.",
+        "Programas de transferência de renda, como o Bolsa Família, continuam no centro do debate sobre desigualdade no Brasil.",
         recsp("140"),
         fontes("140")),
     "141": mc(
@@ -214,7 +214,7 @@ F = {
         prof("145",
              "calcular custos com franquia e comparar quatro possibilidades.",
              "as contas são simples e organizadas numa tabela.",
-             "as diferenças entre as opções são pequenas (R$ 14,50 a R$ 16,00) e exigem atenção; é fácil esquecer de descontar a franquia."),
+             "as diferenças entre as opções são pequenas (R$ 14,50 a R$ 16,00) e exigem atenção; é comum esquecer de descontar a franquia."),
         "Peça que a turma organize as quatro possibilidades numa tabela (plano, funcionário, minutos excedentes, custo) antes de comparar.",
         "Hoje a maioria dos planos de celular é vendida por pacote de dados de internet, com ligações ilimitadas, e não mais por minuto de ligação.",
         recsp("145"),

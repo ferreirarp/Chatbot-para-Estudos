@@ -46,7 +46,7 @@ F = {
              "as contas são exatas (900, 1 440, 2,5).",
              "o aluno precisa perceber que o supersônico começa em M = 1,2 (não em 1,0) e responder a redução, não o novo tempo (E). O texto da prova repete o intervalo da supersônica para a hipersônica (\"1,2 ≤ M < 5,0\"; o certo seria M ≥ 5,0), o que não muda a resposta."),
         "Peça que a turma calcule o número de Mach de um avião comercial (cerca de 900 km/h) e de um carro de corrida.",
-        "Os aviões comerciais de hoje voam a cerca de 900 km/h, abaixo da velocidade do som; o Concorde, supersônico, deixou de voar em 2003.",
+        "Os aviões comerciais de hoje voam abaixo da velocidade do som; os voos supersônicos de passageiros foram abandonados por causa do custo e do barulho.",
         recsp("156"),
         fontes("156")),
     "157": mc(
@@ -65,7 +65,7 @@ F = {
              "as contas são curtas.",
              "o aluno precisa entender que \"alimentos para 5,5 bilhões\" é a medida da produção; C e D usam números do caminho."),
         "Peça que a turma calcule quanto a produção teria de crescer, em porcentagem, para não haver fome em 2050.",
-        "A FAO publica todos os anos um relatório sobre a fome no mundo; o Brasil saiu do Mapa da Fome da FAO pela primeira vez em 2014.",
+        "A FAO publica todos os anos um relatório sobre a fome no mundo, e o combate à fome segue entre as metas da ONU.",
         recsp("157"),
         fontes("157")),
     "158": mc(
@@ -160,7 +160,7 @@ F = {
              "as contas são simples.",
              "as alternativas misturam meses e anos e mínimo e máximo; o aluno precisa conferir as duas coisas."),
         "Peça que a turma calcule a durabilidade máxima da moeda em anos e compare com a mínima.",
-        "A cédula de 1 real deixou de ser fabricada em 2005; em 2020 o Banco Central lançou a nota de 200 reais.",
+        "Com o Pix e os cartões, o uso de dinheiro em espécie diminuiu, mas o Banco Central segue produzindo moedas e cédulas.",
         recsp("162"),
         fontes("162")),
     "163": mc(

@@ -122,7 +122,7 @@ F = {
              "a subtração é simples quando os números são escritos por extenso.",
              "a conversão de área (10⁶, e não 10³) é o erro mais comum; e \"milhões\" e \"mil\" precisam ser alinhados antes de subtrair."),
         "Peça que a turma desenhe um quadrado de 1 km de lado dividido em metros e conte quantos quadradinhos de 1 m² cabem nele.",
-        "A extensão mínima do gelo marinho do Ártico continua sendo monitorada por satélite todo mês de setembro e é um dos indicadores do aquecimento global.",
+        "A extensão do gelo marinho do Ártico continua sendo monitorada por satélite e é um dos indicadores do aquecimento global.",
         recsp("151"),
         fontes("151")),
     "152": mc(

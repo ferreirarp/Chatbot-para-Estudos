@@ -46,10 +46,10 @@ F = {
          cl(POR, FUN, "Linguagem verbal e não verbal", "Imagem e texto na persuasão")],
         prof("106",
              "reconhecer o objetivo persuasivo de uma peça publicitária que une imagem e texto.",
-             "a imagem da tesoura de folhas é fácil de interpretar.",
+             "a imagem da tesoura de folhas é direta.",
              "A e C falam em agir contra os desmatadores, o que pode parecer coerente com uma campanha ambiental."),
         "Peça que a turma crie uma peça curta (imagem e uma frase) sobre um problema ambiental da cidade e explique a estratégia escolhida.",
-        "O desmatamento da Amazônia é medido por satélite pelo INPE, nos sistemas Prodes e Deter, e seus números aparecem com frequência no noticiário.",
+        "O desmatamento da Amazônia é acompanhado por satélite pelo INPE, e seus números aparecem com frequência no noticiário.",
         recsp("106"),
         fontes("106")),
     "107": mc(
@@ -68,7 +68,7 @@ F = {
              "o texto destaca costumes, tradições e integração social.",
              "B mistura exemplos corretos (maracatu, catira) com danças urbanas (funk, hip hop); o aluno precisa notar a diferença."),
         "Peça que cada grupo pesquise uma dança folclórica da região e apresente que situação da vida cotidiana seus gestos representam.",
-        "O frevo e o Complexo Cultural do Bumba meu boi do Maranhão estão registrados pelo Iphan como patrimônio cultural imaterial do Brasil.",
+        "Danças populares brasileiras, como o frevo e o bumba meu boi, seguem vivas nas festas regionais e são transmitidas de geração a geração.",
         recsp("107"),
         fontes("107")),
     "108": mc(
@@ -106,7 +106,7 @@ F = {
              "o texto menciona \"preconceitos e rejeições\".",
              "a alternativa correta exige conhecimento histórico (a associação com vadiagem e o marco da década de 1930) que o texto não traz."),
         "Peça que a turma pesquise a trajetória de um mestre de capoeira (por exemplo, Mestre Bimba ou Mestre Pastinha) e o papel das academias no reconhecimento da prática.",
-        "O Iphan registrou a roda de capoeira e o ofício dos mestres de capoeira como patrimônio imaterial do Brasil em 2008, e a Unesco inscreveu a roda de capoeira como patrimônio imaterial da humanidade em 2014.",
+        "Hoje a capoeira é reconhecida como patrimônio cultural e é praticada em escolas, academias e em vários países do mundo.",
         recsp("109"),
         fontes("109")),
     "110": mc(
@@ -221,7 +221,7 @@ F = {
              "A, C e D trazem dados que o texto não apresenta.",
              "E atrai porque critica padrões de beleza, mas inclui a atividade física entre os itens questionados."),
         "Peça que a turma registre por uma semana o tempo diário de atividade física e o compare com a recomendação de saúde.",
-        "O Ministério da Saúde publica o Guia Alimentar para a População Brasileira (edição de 2014), que orienta uma alimentação baseada em comida de verdade.",
+        "O Ministério da Saúde publica o Guia Alimentar para a População Brasileira, que orienta uma alimentação baseada em alimentos pouco processados.",
         recsp("115"),
         fontes("115")),
 }

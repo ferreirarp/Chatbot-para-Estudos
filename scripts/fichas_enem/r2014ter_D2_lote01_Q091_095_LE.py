@@ -33,7 +33,7 @@ F = {
          cl(ING, LE, "Vocabulário e expressões em contexto", "\"Stupid\", \"what's mine is my own\"")],
         prof("91-ingles",
              "identificar na letra a visão da guerra como fruto da insensatez e do individualismo.",
-             "o verso \"War war is stupid\" se repete e é fácil de entender.",
+             "o verso \"War war is stupid\" se repete e tem palavras conhecidas.",
              "E atrai quem lê \"What's mine is my own\" como inveja, e não como egoísmo."),
         "Peça que a turma compare a letra com outra canção de protesto contra a guerra (em inglês ou português) e identifique as causas apontadas em cada uma.",
         "Conflitos como os da Ucrânia e de Gaza mantêm o tema da guerra presente na música e nas artes.",
@@ -74,7 +74,7 @@ F = {
              "o título já reúne terremoto, tsunami e crise nuclear.",
              "D e E retomam informações do texto, mas de forma distorcida."),
         "Peça que a turma escreva, em inglês, um título alternativo para a notícia e compare as escolhas.",
-        "Em 2023, o Japão começou a liberar no mar a água tratada da usina de Fukushima, o que gerou protestos de países vizinhos.",
+        "O acidente nuclear de Fukushima, no Japão, continua sendo lembrado nos debates sobre a segurança das usinas nucleares.",
         recsp("93-ingles"),
         fontes("93-ingles")),
     "94-ingles": mc(
@@ -90,10 +90,10 @@ F = {
          cl(ING, ARG, "papéis sociais e comunicativos dos interlocutores", "Quebra de expectativa no diálogo")],
         prof("94-ingles",
              "identificar a quebra de expectativa que produz o humor da tira.",
-             "a última fala é curta e fácil de traduzir.",
+             "a última fala é curta e de tradução direta.",
              "o aluno precisa identificar quem fala no último quadro; D exige atenção a \"every year\"."),
         "Peça que a turma crie uma nova resposta para Linus no último quadro e compare os efeitos de humor.",
-        "As tiras de Peanuts, de Charles Schulz, completaram 75 anos em 2025 e continuam sendo publicadas e adaptadas.",
+        "As tiras de Peanuts, de Charles Schulz, continuam sendo publicadas e adaptadas para filmes e desenhos animados.",
         recsp("94-ingles"),
         fontes("94-ingles")),
     "95-ingles": mc(
@@ -131,7 +131,7 @@ F = {
              "a frase \"yo no gasto lo que no tengo\" e a acusação final aos políticos são claras.",
              "C e D trazem informações verdadeiras do texto, mas não expressam a opinião pedida."),
         "Peça que a turma separe, no texto, os fatos das opiniões do autor.",
-        "A crise econômica espanhola de 2008 a 2014 levou a desemprego alto, sobretudo entre os jovens.",
+        "O desemprego entre os jovens segue como tema de debate em vários países, inclusive na Espanha e no Brasil.",
         recsp("91-espanhol"),
         fontes("91-espanhol")),
     "92-espanhol": mc(
@@ -169,7 +169,7 @@ F = {
              "o texto lista os costumes mantidos.",
              "B atrai quem associa judeus ao hebraico; D, quem lê \"llaves\" sem atenção."),
         "Peça que a turma pesquise o judeu-espanhol (ladino) e compare palavras com o espanhol atual.",
-        "A Espanha aprovou em 2015 uma lei que facilitava a nacionalidade espanhola a descendentes de sefarditas.",
+        "A história dos judeus sefarditas expulsos da Península Ibérica continua sendo estudada e lembrada na Espanha e em Portugal.",
         recsp("93-espanhol"),
         fontes("93-espanhol")),
     "94-espanhol": mc(
@@ -207,7 +207,7 @@ F = {
              "o texto destaca a opinião cidadã e o debate democrático.",
              "B atrai quem confunde \"baja potencia\" com baixo custo; E inverte o sentido de \"condicionamientos\"."),
         "Peça que a turma pesquise se há rádios comunitárias na cidade e que tipo de programa elas oferecem.",
-        "No Brasil, as rádios comunitárias são regulamentadas por lei desde 1998 e funcionam com baixa potência e sem fins lucrativos.",
+        "No Brasil, as rádios comunitárias funcionam com baixa potência e sem fins lucrativos, dando voz a bairros e pequenas cidades.",
         recsp("95-espanhol"),
         fontes("95-espanhol")),
 }

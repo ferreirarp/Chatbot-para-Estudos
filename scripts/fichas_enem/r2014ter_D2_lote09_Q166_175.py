@@ -67,7 +67,7 @@ F = {
              "dá para testar as alternativas com x = 2004 e x = 2008.",
              "o \"− 2004\" é o detalhe que separa A de B; D e E confundem o aumento total com o anual."),
         "Peça que a turma substitua x = 2004, 2006 e 2008 em cada alternativa e veja qual dá valores coerentes.",
-        "O trânsito segue entre as principais causas de morte de jovens no Brasil; a Lei Seca, de 2008, endureceu as regras sobre álcool ao volante.",
+        "O trânsito segue entre as principais causas de morte de jovens no Brasil, e a Lei Seca proíbe dirigir depois de beber.",
         recsp("167"),
         fontes("167")),
     "168": mc(
@@ -86,7 +86,7 @@ F = {
              "os valores de 2010 e 2011 estão escritos sobre as barras.",
              "a ordem dos termos na proporção é o ponto delicado; invertê-la leva a E."),
         "Peça que a turma calcule, pela mesma regra, a taxa de 2013 e discuta se a previsão faz sentido.",
-        "O IBGE passou a medir o desemprego pela PNAD Contínua, que cobre todo o país, no lugar da antiga pesquisa das seis regiões metropolitanas.",
+        "O IBGE divulga a taxa de desemprego do país regularmente, e ela é um dos principais indicadores da economia.",
         recsp("168"),
         fontes("168")),
     "169": mc(
@@ -105,7 +105,7 @@ F = {
              "a lista é curta e tem número ímpar de valores.",
              "esquecer de ordenar os valores antes de achar a mediana; E confunde mediana com moda."),
         "Peça que a turma acrescente os resultados de Olimpíadas mais recentes e recalcule a mediana e a média.",
-        "Nos Jogos de Paris 2024, o Brasil conquistou 20 medalhas.",
+        "A cada edição dos Jogos Olímpicos, a contagem de medalhas do Brasil volta a ser assunto e permite comparar o desempenho ao longo do tempo.",
         recsp("169"),
         fontes("169")),
     "170": mc(
@@ -124,7 +124,7 @@ F = {
              "as duas taxas são iguais (12%), o que simplifica a conta.",
              "D é a armadilha clássica de somar porcentagens em vez de multiplicar os fatores (1,12 × 1,12)."),
         "Peça que a turma calcule a arrecadação até 2010 numa planilha, ano a ano.",
-        "A reforma tributária aprovada em 2023 (Emenda Constitucional 132) prevê substituir vários impostos sobre o consumo por dois novos tributos, o IBS e a CBS.",
+        "A reforma tributária sobre o consumo, em fase de implantação, segue em debate no país.",
         recsp("170"),
         fontes("170")),
     "171": mc(
