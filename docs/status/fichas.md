@@ -15,7 +15,9 @@
   alternativa). Verificador: 5389 fichas, 0 erro; manutenção: 587. **10 de 90.**
   Lote 2 (Q11-20, `..._lote02_Q011_020.py`): só texto. Letra vista: Q12, Q13, Q16, Q17, Q19; Q11 (campo de
   gabarito vazio no trecho), Q14, Q15, Q18, Q20 `sem_letra`. Verificador: 5399 fichas, 0 erro; manutenção: 587.
-  **20 de 90.** **Próximo passo:** lote 3 (Q21-30), páginas 9-12.
+  **20 de 90.** Lote 3 (Q21-30, `..._lote03_Q021_030.py`; Q22 mapas dos Bálcãs vistos no PDF). Letra vista: Q22,
+  Q23, Q26, Q27, Q28; Q21, Q24, Q25 (campo vazio), Q29, Q30 `sem_letra`. Verificador: 5409 fichas, 0 erro;
+  manutenção: 587. **30 de 90.** **Próximo passo:** lote 4 (Q31-40), páginas 12-15.
 - **2013 regular D2 completo (21/12):** caderno 7 azul, id `2013-regular-D2-CD7`, prova `2013_regular_D2_CD7`.
   Prontos: lote 1 (Q91-100 = 15 fichas: 91-95 inglês e espanhol, chaves `"91-ingles"`/`"91-espanhol"`, e Q96-100)
   lote 2 (Q101-110, `r2013reg_D2_lote02_Q101_110.py`) lote 3 (Q111-120, `..._lote03_Q111_120.py`)
