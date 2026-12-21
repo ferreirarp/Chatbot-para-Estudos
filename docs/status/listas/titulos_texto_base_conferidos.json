@@ -1,0 +1,8 @@
+{
+  "descricao": "Avisos de texto de apoio que o PDF não deixa ler (fonte sem tabela de letras: o texto sai como '(cid:N)'). Lida por scripts/extrair_prova_regular.py: o aviso vira título de texto de apoio das questões listadas, como 'Texto para as questões N e M'. Página contada do 0; top e x0 em pontos do PDF, medidos na linha do aviso. Conferida pela back em 21/12/2026.",
+  "provas": {
+    "2010/reaplicacao_D1_CD1": [
+      {"pagina": 4, "top": 536, "x0": 37, "questoes": [11, 12], "obs": "'A partir do gráfico a seguir, responda às questões 11 e 12.' (gráfico da produção × área plantada); pedido da correção de 21/12"}
+    ]
+  }
+}

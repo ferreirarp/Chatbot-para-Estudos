@@ -411,7 +411,7 @@
       "B": "Sudeste em direção às regiões Sul e Centro-Oeste.",
       "C": "Centro-Oeste em direção às regiões Sudeste e Nordeste.",
       "D": "Norte em direção às regiões Sul e Nordeste.",
-      "E": ""
+      "E": "Nordeste em direção às regiões Norte e Centro- Oeste."
     },
     "gabarito": "A",
     "anulada": false,
@@ -438,12 +438,8 @@
         "texto": "A interpretação do mapa indica que, entre 1990 e 2006,\na expansão territorial da produção brasileira de soja\nocorreu da região"
       }
     ],
-    "alternativas_imagem": {
-      "E": "img/blocos/reaplicacao_D1_CD1_Q010_f2.png"
-    },
-    "revisar": [
-      "texto difere do PDF; faltam: AR"
-    ]
+    "alternativas_imagem": {},
+    "revisar": []
   },
   {
     "id": "2010-reaplicacao-D1-CD1-Q011",
@@ -467,7 +463,7 @@
     },
     "gabarito": "C",
     "anulada": false,
-    "texto_base": null,
+    "texto_base": "2010-reaplicacao-D1-CD1-T11",
     "elementos_visuais": [
       "figura/gráfico"
     ],
@@ -509,7 +505,7 @@
     },
     "gabarito": "C",
     "anulada": false,
-    "texto_base": null,
+    "texto_base": "2010-reaplicacao-D1-CD1-T11",
     "elementos_visuais": [
       "figura/gráfico"
     ],

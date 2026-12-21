@@ -19,6 +19,13 @@ Imagens que mudaram: 1999 Q014 Q020 Q022 Q025 Q026 Q028 Q032; 2000 Q037 Q039; no
 (a) a edição à mão da **2001 Q016** (valores do gráfico em lista) continua valendo e agora repete o gráfico do T16:
 decidir se apaga; (b) **1999 Q004 já estava ligada ao T03** (o `questoes: [3, 5]` do texto é a faixa 3 a 5, não a lista).
 
+**AVISO DA BACK (21/12/2026) — conserto 2b feito (2010):** 2ª apl. D1 regravada: o gráfico "Relação entre produção e
+área plantada" virou o texto de apoio `2010-reaplicacao-D1-CD1-T11`, ligado a Q011 e Q012; a Q010 E voltou a ser texto
+("Nordeste em direção às regiões Norte e Centro-Oeste."); imagens mudadas: `reaplicacao_D1_CD1_Q010.png` (inteira) e
+`blocos/reaplicacao_D1_CD1_T11_f1.png` (nova); apagada `blocos/reaplicacao_D1_CD1_Q010_f2.png`. A 2ª linha do título
+("NO BRASIL 1980-2008") ficou no topo da figura do T11 (dá para acertar com edição do T11, conserto 1). Reg. D1 Q004-Q006:
+não regravada, porque vocês já corrigiram à mão; se preferirem a extração (T05 comum a Q005-Q006), peçam à back.
+
 **PEDIDO ABERTO (sessão de fichas, 21/12/2026) — trocar gabarito, decisão da Roberta:** 2014 3ª aplicação D2 CD6
 **Q148** (`2014-terceira-D2-CD6-Q148`): gabarito **A** (oficial, prova e gabarito do INEP conferidos) → **E**. Conta: 0,5 km
 S, 2 km L, 3 km N, 2,5 km O → o ponto final B fica 0,5 km a oeste e 2,5 km ao norte de A = 1 quadrado O e 5 N (malha de

@@ -42,6 +42,10 @@ import fontes_cff  # noqa: E402,F401  (2021: fontes sem tabela de letras; ver o 
 logging.getLogger("pdfminer").setLevel(logging.ERROR)
 
 SAIDA = RAIZ / "data" / "enem"
+# Avisos de texto de apoio que o PDF não deixa ler (fonte sem tabela de letras: "(cid:31)(cid:9)..."),
+# com página e posição conferidas à mão. Chave "<ano>/<aplicacao>_D<dia>_CD<caderno>".
+TITULOS_CONFERIDOS_ARQ = RAIZ / "docs" / "status" / "listas" / "titulos_texto_base_conferidos.json"
+TITULOS_CONFERIDOS: dict[int, list[dict]] = {}  # página (0 = 1ª) -> títulos da prova em processamento
 RESOLUCAO = 150  # dpi das imagens recortadas
 
 # Geometria do caderno do ENEM (pontos PDF; página 567 x 780). Medida em 2023.
@@ -632,12 +636,21 @@ def _titulos_por_linhas(pagina) -> list[dict]:
             c0 = letras[m.start()] if m.start() < len(letras) else ln
             achados.append({"x0": c0["x0"], "top": c0["top"], "texto_base": (int(m.group(1)), int(m.group(2)))})
             continue
+        # 2010 regular D1: "Figura para as questões 5 e 6" (só nos perfis de 2010, para não mexer nos outros anos)
+        m = re.search(r"(?:Figura|Gráfico|Quadro)paraas?questões(\d+)e(\d+)", sem) if FUNDO_2010 else None
+        if m:
+            letras = [c for c in ln["chars"] if c["text"].strip()]
+            c0 = letras[m.start()] if m.start() < len(letras) else ln
+            achados.append({"x0": c0["x0"], "top": c0["top"], "texto_base": (int(m.group(1)), int(m.group(2)))})
+            continue
         if re.match(r"Questõesde\d+a\d+", sem):
             topo = ln["top"]
             for ac in linhas[max(0, i - 2):i]:  # nome da área logo acima
                 if ln["top"] - ac["top"] < 25 and re.match(r"(LINGUAGENS|CIÊNCIAS|MATEMÁTICA)", ac["text"], re.I):
                     topo = ac["top"]
             achados.append({"x0": ln["x0"], "top": topo})
+    ip = getattr(pagina, "page_number", 0) - 1
+    achados += [dict(ti) for ti in TITULOS_CONFERIDOS.get(ip, [])]
     return achados
 
 
@@ -1103,6 +1116,12 @@ def processar(ano: int, dia: int, caderno: int, aplicacao: str = "regular") -> P
         gab = gabarito_dos_itens(ano, aplicacao, dia, cor, ctx)
         url_gab = URL_MICRODADOS.format(ano=ano)
 
+    TITULOS_CONFERIDOS.clear()
+    if TITULOS_CONFERIDOS_ARQ.exists():
+        lista = json.loads(TITULOS_CONFERIDOS_ARQ.read_text(encoding="utf-8"))["provas"].get(f"{ano}/{chave}", [])
+        for ti in lista:
+            TITULOS_CONFERIDOS.setdefault(ti["pagina"], []).append(
+                {"x0": ti["x0"], "top": ti["top"], "texto_base": tuple(ti["questoes"])})
     pasta = SAIDA / str(ano)
     saida, alertas_gerais, vistos = [], [], {}
     questoes = segmentar(pdf)
