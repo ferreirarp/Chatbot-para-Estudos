@@ -10,7 +10,10 @@
   Q63-65 p23, Q66-67 p24, Q68-70 p25, Q71-73 p26, Q74-76 p27, Q77-78 p28, Q79-82 p29, Q83-85 p30, Q86-90 p31.
   Firecrawl sem créditos (renova 22/12): índice do Descomplica (`.../2013-segunda-aplicacao/primeiro-dia`, visto em
   busca) não aberto; endereço de cada questão só pelo WebSearch, conferindo o texto (o Descomplica pode usar outro
-  caderno). **Próximo passo:** lote 1 (Q1-10), páginas 2-4.
+  caderno). Lote 1 (Q1-10, `r2013rea_D1_lote01_Q001_010.py`): Descomplica rotula "caderno cinza", mas texto e
+  numeração batem com o caderno 3 branco. Letra vista: Q1-4 e Q10; Q5-9 `sem_letra` (só comentário ou texto da
+  alternativa). Verificador: 5389 fichas, 0 erro; manutenção: 587. **10 de 90.**
+  **Próximo passo:** lote 2 (Q11-20), páginas 5-9.
 - **2013 regular D2 completo (21/12):** caderno 7 azul, id `2013-regular-D2-CD7`, prova `2013_regular_D2_CD7`.
   Prontos: lote 1 (Q91-100 = 15 fichas: 91-95 inglês e espanhol, chaves `"91-ingles"`/`"91-espanhol"`, e Q96-100)
   lote 2 (Q101-110, `r2013reg_D2_lote02_Q101_110.py`) lote 3 (Q111-120, `..._lote03_Q111_120.py`)
