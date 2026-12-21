@@ -48,8 +48,12 @@ de 21/12 (2002) em `problemas-front-back.md`.
 back (texto de apoio comum ficou só na questão anterior); pé das imagens cortado e aspas trocadas: item de 21/12 (2000)
 em `problemas-front-back.md`.
 
-**Próximo passo exato: corrigir 1999** (depois 1998: lá o `cab_sem_palavra.py` não acha os números 1 e 2, olhar a
-página; depois 2010; `data/enem/<ano>/regular_D1_CD1.json`, fora de
+**21/12: 1999 conferida, NÃO liberada** (registro no fim): nenhuma correção possível à mão (defeitos nas imagens e nos
+textos de apoio); símbolos trocados nas imagens (Q025, Q035, Q057 ilegíveis) e 7 questões sem o texto de apoio comum:
+item de 21/12 (1999) em `problemas-front-back.md`. T03 e T24 não dão para fazer pela correção (textos de apoio).
+
+**Próximo passo exato: corrigir 1998** (lá o `cab_sem_palavra.py` não acha os números 1 e 2, olhar a página; T31 é
+texto de apoio, então também não dá à mão; depois 2010; `data/enem/<ano>/regular_D1_CD1.json`, fora de
 `provas_liberadas.txt`). Por ano:
 1. Ver à vista todas as imagens de questão (folha de contato). Sem `blocos`, a página mostra a **imagem inteira da questão**
    (o texto fica escondido em "Ver texto extraído"): o recorte é o que o aluno vê. Conferir também os `texto_base`
@@ -200,3 +204,10 @@ Sugestão à redação (não bloqueia): 2001, `descricao` do texto 1 — "pousa 
   flúor e afirmações I-III estavam na alternativa E escondida da Q047) e Q047 (alternativa E). Para a back: Q012, Q038,
   Q040 sem o texto de apoio comum; aspas “ ” trocadas por "―"/"‖" em 10 questões e T52; pé cortado nas imagens de 2000 e
   2001 (este último não tinha sido visto na conferência de 2001). Verificador: 593 antes e depois.
+- 21/12: **1999 conferida (não liberada).** 61 das 63 questões são imagem inteira; vistas todas (6 por folha). Q049 e
+  Q063 (só texto) iguais ao PDF. Achados (todos para a back, nada à mão): (1) a fonte Symbol não vem embutida no PDF e as
+  imagens saíram com símbolos trocados ("→" como "Æ" na Q009, "≤" como "£" na Q014 e Q025, "×" como "¥" na Q035, Q057
+  e na 1ª linha do T03, setas como "≠" na Q056); Q025, Q035 e Q057 ficam ilegíveis; (2) texto de apoio comum sem
+  rótulo fica só na primeira questão: Q004 (T03), Q015, Q021, Q023, Q026/Q027 (o texto das sombras foi parar no pé da
+  imagem da Q025), Q029, Q033; (3) pedaço de linha separadora no pé de várias imagens; (4) T03 e T24 não podem ser
+  feitos pela correção (`edicoes.json` não edita textos de apoio). Verificador: 593 antes e depois.
