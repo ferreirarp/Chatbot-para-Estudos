@@ -1,0 +1,262 @@
+#!/usr/bin/env python3
+"""ENEM 2013, aplicação regular, 1º dia (caderno 1, azul): fichas das questões 51 a 60 (Ciências da Natureza)."""
+from base import cl, mc, salvar
+from r2013reg_D1_comum import BIO, FIS, GEO, PROVA, QUI, fontes, prof, recs, recsp, registrar
+
+AS = "https://plataformaassaad.com.br/"
+AG = "https://projetoagathaedu.com.br/resolucao-questoes-enem/"
+
+# Links vistos nos resultados de busca desta sessão (WebSearch, 21/12/2026). Q51-Q58 e Q60: a letra do
+# Descomplica apareceu no resultado e é a do gabarito oficial (o PDF do INEP também marca a alternativa). Q59: o
+# resumo do Descomplica fala da decomposição aeróbica, sem a letra; a letra A apareceu na resolução da
+# Plataforma Assaad. Q57: um artigo do Caderno Brasileiro de Ensino de Física critica o enunciado (recurso do
+# professor).
+registrar("51", "quimica-verde-pode-ser-definida-como-a-criacao-o-desenvolvimento-e-a-aplicacao-de-produtos/",
+          AS + "?p=29196",
+          AG + "quimica/quimica-ambiental-1/11-enem-2013-quimica-verde-pode-ser-definida-como-a-criacao-o-desenvolvimento-e-a-aplicacao-de-produtos-e.php")
+registrar("52", "em-viagens-de-aviao-e-solicitado-aos-passageiros-o-desligamento-de-todos-o-aparelhos/", AS + "?p=29198",
+          AG + "fisica/ondulatoria-2/11-enem-2013-em-viagens-de-aviao-e-solicitado-aos-passageiros-o-desligamento-de-todos-os-aparelhos-cujo.php")
+registrar("53", "as-serpentes-que-habitam-regioes-de-seca-podem-ficar-em-jejum-por-um-longo-periodo-de-tempo/",
+          AS + "?p=29200")
+registrar("54", "o-uso-de-embalagens-plasticas-descartaveis-vem-crescendo-em-todo-o-mundo-juntamente-com-o-problema/",
+          AS + "?p=29205",
+          AG + "quimica/polimeros/06-enem-2013-o-uso-de-embalagens-plasticas-descartaveis-vem-crescendo-em-todo-o-mundo-juntamente-com-o.php")
+registrar("55", "a-pilula-anticoncepcional-e-um-dos-metodos-contraceptivos-de-maior-seguranca-sendo-constituida/",
+          AS + "?p=29230",
+          AG + "biologia/fisiologia/13-enem-2013-a-pilula-anticoncepcional-e-um-dos-metodos-contraceptivos-de-maior-seguranca-sendo-constituida.php")
+registrar("56", "a-imagem-representa-uma-ilustracao-retirada-do-livro-de-motu-cordis-de-autoria-do-medico-ingles/",
+          AS + "?p=29246",
+          AG + "biologia/fisiologia/14-enem-2013-a-imagem-representa-uma-ilustracao-retirada-do-livro-de-motu-cordis-de-autoria-do-medico-ingles.php")
+registrar("57", "para-realizar-um-experimento-com-uma-garrafa-pet-cheia-dagua-perfurou-se-a-lateral-da-garrafa/",
+          AS + "?p=29265",
+          AG + "fisica/hidrostatica/10-enem-2013-para-realizar-um-experimento-com-uma-garrafa-pet-cheia-d-agua-perfurou-se-a-lateral-da-garrafa-em.php",
+          outra=("Análise crítica da questão da garrafa furada (Caderno Brasileiro de Ensino de Física)",
+                 "https://periodicos.ufsc.br/index.php/fisica/article/download/2175-7941.2014v31n2p421/27327/114909",
+                 "artigo"))
+registrar("58", "o-citral-substancia-de-odor-fortemente-citrico-e-obtido-a-partir-de-algumas-plantas-como-o-capim/",
+          AS + "?p=29274",
+          AG + "quimica/quimica-organica/11-enem-2013-o-citral-substancia-de-odor-fortemente-citrico-e-obtido-a-partir-de-algumas-p.php")
+registrar("59", "plantas-terrestres-que-ainda-estao-em-fase-de-crescimento-fixam-grandes-quantidades-de-co2/",
+          AS + "?p=29285")
+registrar("60", "as-femeas-de-algumas-especies-de-aranhas-escorpioes-e-de-outros-invertebrados/", AS + "?p=29305",
+          AG + "biologia/ecologia-4/15-enem-2013-as-femeas-de-algumas-especies-de-aranhas-escorpioes-e-de-outros-invertebrados-predam-os-machos-apos.php")
+
+AMB = "Os domínios naturais e a relação do ser humano com o ambiente"
+QAMB = "Relações da Química com as Tecnologias, a Sociedade e o Meio Ambiente"
+QFON = "Energias Químicas no Cotidiano"
+QCAR = "Compostos de Carbono"
+ONDAS = "Oscilações, ondas, óptica e radiação"
+MOV = "O movimento, o equilíbrio e a descoberta de leis físicas"
+IDENT = "Identidade dos seres vivos"
+ECO = "Ecologia e ciências ambientais"
+MOL = "Moléculas, células e tecidos"
+ORIG = "Origem e evolução da vida"
+SAUDE = "Qualidade de vida das populações humanas"
+HERED = "Hereditariedade e diversidade da vida"
+
+F = {
+    "51": mc(
+        "Texto: a Química Verde é a criação, o desenvolvimento e a aplicação de produtos e processos químicos para reduzir ou eliminar o uso e a geração de substâncias nocivas à saúde e ao ambiente. Algumas fontes de energia exercem, ou podem exercer, impactos ambientais negativos.\n\nA pergunta: à luz da Química Verde, devem ser desenvolvidos métodos para eliminar ou reduzir a poluição do ar causada especialmente por quais fontes?",
+        "A pergunta fala de poluição do **ar**. Entre as fontes listadas, só as termelétricas queimam combustíveis (carvão, óleo, gás natural) para aquecer água e mover turbinas. A combustão lança no ar gás carbônico, óxidos de enxofre e de nitrogênio e partículas. As demais fontes não queimam nada para gerar energia. A resposta é **termelétricas**. Resposta **B**.",
+        {"A": "Hidrelétricas causam impactos como alagamento de áreas, mas não poluem o ar com queima de combustível.",
+         "C": "Usinas geotérmicas aproveitam o calor do interior da Terra; podem liberar alguns gases, mas não queimam combustível.",
+         "D": "A energia solar não emite poluentes durante a geração.",
+         "E": "A energia eólica usa o vento e não emite poluentes durante a geração."},
+        "Qual dessas usinas precisa queimar alguma coisa para gerar energia?",
+        recs("51"),
+        [cl(QUI, QAMB, "Poluição atmosférica", "Química Verde e emissões de termelétricas"),
+         cl(QUI, QFON, "Impactos ambientais de combustíveis fosseis", "Termelétricas e combustão")],
+        prof("51",
+             "identificar as termelétricas como a fonte que mais polui o ar entre as listadas.",
+             "a pergunta especifica poluição do ar, o que aponta para queima de combustíveis.",
+             "o aluno pode hesitar com as geotérmicas, que também têm algum impacto; vale destacar a palavra \"especialmente\".",
+             "A H23 de Ciências da Natureza pede avaliar possibilidades de geração, uso ou transformação de energia, considerando implicações ambientais; aqui o passo decisivo é comparar as fontes e reconhecer que só a termelétrica polui o ar pela combustão."),
+        "Monte com a turma um quadro com cada fonte de energia, o recurso que usa e o principal impacto ambiental. Destaque quais impactos atingem o ar, a água ou o solo.",
+        "O acionamento de usinas termelétricas em períodos de seca aumenta as emissões e o custo da energia no Brasil.",
+        recsp("51"),
+        fontes("51")),
+    "52": mc(
+        "Texto: em viagens de avião, pede-se que os passageiros desliguem todos os aparelhos que emitem ou recebem ondas eletromagnéticas. O objetivo é eliminar fontes de radiação que possam interferir nas comunicações por rádio entre os pilotos e a torre de controle.\n\nA pergunta: que propriedade das ondas emitidas justifica esse procedimento?",
+        "Duas ondas só atrapalham uma à outra de forma importante quando têm frequências iguais ou próximas: o receptor do rádio é sintonizado numa faixa de frequência e capta também o sinal parecido do celular, que vira ruído. Se as frequências fossem muito diferentes, o rádio simplesmente ignoraria o outro sinal. A propriedade é o fato de as ondas **terem frequências próximas**. Resposta **E**.",
+        {"A": "Ondas de fontes diferentes não têm uma relação de fase fixa; isso não explica a interferência na comunicação.",
+         "B": "Ondas eletromagnéticas de rádio e celular não são audíveis; som é onda mecânica.",
+         "C": "A intensidade de cada sinal varia com a distância; não é uma propriedade que justifique o procedimento.",
+         "D": "A amplitude pode ser diferente; o que faz um receptor captar o sinal errado é a frequência."},
+        "Quando você sintoniza uma estação de rádio, escolhe o quê? O que aconteceria se outro aparelho emitisse perto dessa mesma faixa?",
+        recs("52"),
+        [cl(FIS, ONDAS, "Período, frequência, ciclo", "Interferência entre sinais de rádio e celular"),
+         cl(FIS, ONDAS, "Fenômenos ondulatórios", "Ondas eletromagnéticas na comunicação")],
+        prof("52",
+             "relacionar a interferência entre aparelhos à proximidade das frequências das ondas.",
+             "a ideia de sintonia de rádio é familiar.",
+             "B atrai quem confunde onda eletromagnética com som; A e C usam termos técnicos que parecem plausíveis.",
+             "A H18 de Ciências da Natureza pede relacionar propriedades físicas de produtos e sistemas com seus usos; aqui o passo decisivo é associar a frequência das ondas emitidas pelos aparelhos ao risco de interferir na comunicação do avião."),
+        "Mostre o espectro eletromagnético e localize as faixas de rádio FM, telefonia celular e wi-fi. Peça que os alunos expliquem por que um aparelho só capta a faixa em que está sintonizado.",
+        "O \"modo avião\" dos celulares desliga a emissão e a recepção de sinais de telefonia, justamente para evitar esse tipo de interferência.",
+        recsp("52"),
+        fontes("52")),
+    "53": mc(
+        "Texto: serpentes de regiões secas podem ficar muito tempo em jejum. Sua sobrevivência depende de aproveitar ao máximo os nutrientes da presa capturada. Elas apresentam alterações como o aumento das vilosidades intestinais e mais irrigação sanguínea dentro dessas estruturas.\n\nA pergunta: qual a função do aumento das vilosidades intestinais para essas serpentes?",
+        "As vilosidades são pequenas dobras na parede interna do intestino, como os dedos de uma luva. Quanto maiores e mais numerosas, maior a superfície que encosta no alimento digerido. É por essa superfície que os nutrientes passam para o sangue, por isso o aumento da irrigação sanguínea. Mais área significa mais absorção. A função é maximizar a **área de contato com o conteúdo intestinal para absorção dos nutrientes**. Resposta **B**.",
+        {"A": "As vilosidades aumentam a superfície interna, não o comprimento do intestino.",
+         "C": "O sangue nas vilosidades serve para levar os nutrientes absorvidos, não para controlar a temperatura.",
+         "D": "As vilosidades ficam no intestino, não no estômago, e sua função principal é absorver, não secretar enzimas.",
+         "E": "Para aproveitar ao máximo a presa, interessa absorver bem, não fazer o alimento passar mais rápido."},
+        "O que acontece com a área de uma superfície quando ela ganha muitas dobras?",
+        recs("53"),
+        [cl(BIO, IDENT, "Funções vitais dos seres vivos e sua relação com a adaptação desses organismos a diferentes ambientes", "Vilosidades intestinais e absorção em serpentes"),
+         cl(BIO, IDENT, "Embriologia, anatomia e fisiologia humana", "Absorção de nutrientes no intestino delgado")],
+        prof("53",
+             "relacionar o aumento das vilosidades à maior superfície de absorção.",
+             "o texto fala em \"aproveitamento máximo dos nutrientes\", o que aponta para absorção.",
+             "D e E misturam etapas da digestão; o aluno precisa saber onde ficam as vilosidades e qual é a sua função.",
+             "A H28 de Ciências da Natureza pede associar características adaptativas dos organismos com seu modo de vida; aqui o passo decisivo é ligar o aumento das vilosidades ao jejum prolongado: mais área de absorção para aproveitar cada presa."),
+        "Use uma toalha de rosto para mostrar como as dobras aumentam a superfície: compare a área da toalha esticada com a de uma folha de papel do mesmo tamanho. Relacione com as vilosidades e as microvilosidades.",
+        "Doenças que danificam as vilosidades, como a doença celíaca, prejudicam a absorção de nutrientes em humanos.",
+        recsp("53"),
+        fontes("53")),
+    "54": mc(
+        "Texto: o uso de embalagens plásticas descartáveis cresce no mundo, com o problema do descarte inadequado. O PET (politereftalato de etileno), usado em garrafas de refrigerante, pode ser reciclado; uma opção é produzir matérias-primas como o etilenoglicol (1,2-etanodiol) a partir de PET usado. A fórmula mostra a unidade que se repete: um anel benzênico entre dois grupos C=O, ligados a oxigênios, e o trecho –O–CH₂–CH₂–O–.\n\nA pergunta: com base no texto, qual é uma alternativa para obter etilenoglicol a partir do PET?",
+        "O PET é um poliéster: suas unidades estão unidas por ligações do tipo éster (C=O ligado a O). O etilenoglicol é o pedaço –O–CH₂–CH₂–O– da cadeia, que só se solta se essas ligações forem quebradas. A reação que quebra ésteres com água é a hidrólise, que devolve o ácido (ácido tereftálico) e o álcool (etilenoglicol) que formaram o polímero. A alternativa é a **hidrólise dos objetos**. Resposta **D**.",
+        {"A": "Dissolver o plástico não quebra as ligações químicas da cadeia; o etilenoglicol continuaria preso ao polímero.",
+         "B": "A combustão transforma o PET em gás carbônico e água, destruindo o etilenoglicol.",
+         "C": "Triturar só reduz o tamanho dos pedaços, sem mudar a substância.",
+         "E": "Fundir só muda o estado físico; a cadeia continua a mesma."},
+        "Que tipo de ligação une as partes do PET? Que reação quebra essa ligação usando água?",
+        recs("54"),
+        [cl(QUI, QCAR, "Macromoléculas naturais e sintéticas", "Hidrólise do PET e reciclagem química"),
+         cl(QUI, QAMB, "Contaminação e proteção do ambiente", "Reciclagem de plásticos")],
+        prof("54",
+             "reconhecer a hidrólise como reação que quebra o poliéster e libera o etilenoglicol.",
+             "as alternativas A, C e E são processos físicos, fáceis de descartar quando se sabe que é preciso quebrar ligações.",
+             "o aluno precisa reconhecer a função éster na fórmula e saber que ésteres sofrem hidrólise.",
+             "A H27 de Ciências da Natureza pede avaliar propostas de intervenção no meio ambiente aplicando conhecimentos químicos; aqui o passo decisivo é ver a hidrólise do PET como forma de reciclagem química que recupera matérias-primas."),
+        "Escreva no quadro a reação de esterificação (ácido + álcool → éster + água) e peça que os alunos escrevam o caminho inverso. Depois, aplique ao PET e identifique o etilenoglicol na fórmula.",
+        "A reciclagem de garrafas PET no Brasil é feita principalmente por coleta seletiva e trabalho de catadores, e a reciclagem química é estudada como alternativa.",
+        recsp("54"),
+        fontes("54")),
+    "55": mc(
+        "Texto: a pílula anticoncepcional contém dois hormônios sintéticos semelhantes aos produzidos pelo corpo feminino, o estrogênio (E) e a progesterona (P). Num experimento, analisou-se o sangue de uma mulher que tomou um comprimido por dia, sem interrupção, durante seis meses.\n\nA pergunta: qual gráfico representa a concentração sanguínea desses hormônios durante o experimento? (Os gráficos mostram: A, duas linhas retas e horizontais, E um pouco acima de P; B, as duas curvas subindo e se cruzando, sem ciclo; C, as curvas subindo e descendo, como num ciclo menstrual; D, as duas linhas subindo sem parar; E, as duas linhas constantes no início e depois subindo.)",
+        "Tomando um comprimido por dia, a mulher repõe a cada dia a quantidade de hormônio que o corpo eliminou. Assim, a concentração no sangue fica praticamente constante, sem os picos e quedas do ciclo menstrual natural. É exatamente essa estabilidade dos hormônios que impede a ovulação. O gráfico certo mostra as duas concentrações estáveis ao longo do tempo: **gráfico A**. Resposta **A**.",
+        {"B": "As curvas variam e se cruzam; com dose diária constante, as concentrações não mudam assim.",
+         "C": "Picos e quedas lembram o ciclo menstrual natural, que a pílula justamente suprime.",
+         "D": "O corpo elimina os hormônios todo dia; eles não se acumulam sem parar.",
+         "E": "Não há motivo para as concentrações subirem depois de um tempo com a mesma dose diária."},
+        "Se a mulher toma a mesma dose todo dia, a quantidade de hormônio no sangue sobe, desce ou fica estável?",
+        recs("55"),
+        [cl(BIO, IDENT, "Embriologia, anatomia e fisiologia humana", "Hormônios sexuais femininos e pílula anticoncepcional"),
+         cl(BIO, SAUDE, "Aspectos sociais da biologia: uso indevido de drogas; gravidez na adolescência; obesidade", "Métodos contraceptivos")],
+        prof("55",
+             "interpretar o efeito da ingestão diária e contínua da pílula sobre os níveis hormonais.",
+             "a ideia de \"um comprimido por dia\" sugere estabilidade.",
+             "C atrai quem lembra dos gráficos do ciclo menstrual; o aluno precisa perceber que a pílula elimina o ciclo.",
+             "A H14 de Ciências da Natureza pede identificar padrões em processos vitais dos organismos, como a manutenção do equilíbrio interno; aqui o passo decisivo é ver que a dose diária mantém os hormônios em nível constante, o que bloqueia a ovulação."),
+        "Compare no quadro o gráfico do ciclo menstrual natural (com picos de estrogênio e progesterona) com o gráfico de quem usa pílula. Explique por que níveis constantes impedem a ovulação.",
+        "O acesso a métodos contraceptivos e a prevenção da gravidez não planejada continuam em discussão nas políticas públicas de saúde.",
+        recsp("55"),
+        fontes("55")),
+    "56": mc(
+        "Texto e ilustração do livro *De Motu Cordis*, do médico inglês William Harvey: ele amarrou um torniquete (A) no braço de um voluntário, esperou alguns vasos incharem e pressionou um ponto (H). Mantendo o ponto pressionado, empurrava o sangue em direção ao cotovelo e percebia que um trecho do vaso (H–O) permanecia vazio.\n\nA pergunta: a demonstração de Harvey permite relacionar a circulação sanguínea a quê?",
+        "Os vasos que incham abaixo do torniquete são veias. Quando Harvey empurra o sangue em direção ao cotovelo, ele passa até o ponto O, mas não volta para preencher o trecho H–O. Algo dentro da veia impede o retorno: são as válvulas venosas, pequenas \"portinholas\" que deixam o sangue seguir só em direção ao coração. A demonstração relaciona a circulação às **válvulas venosas**. Resposta **B**.",
+        {"A": "O experimento não mede pressão arterial; trata de veias e do sentido do fluxo.",
+         "C": "A circulação linfática não aparece no experimento.",
+         "D": "O experimento é feito no braço e não envolve as contrações do coração.",
+         "E": "Nada no experimento mostra troca ou transporte de gases."},
+        "Por que o trecho H–O fica vazio? O que impede o sangue de voltar?",
+        recs("56"),
+        [cl(BIO, IDENT, "Embriologia, anatomia e fisiologia humana", "Válvulas venosas e sentido da circulação"),
+         cl(BIO, ORIG, "A biologia como ciência: história, métodos, técnicas e experimentação", "O experimento de William Harvey")],
+        prof("56",
+             "interpretar o experimento de Harvey como evidência das válvulas venosas.",
+             "o trecho vazio é descrito com clareza no texto.",
+             "o aluno precisa reconhecer que os vasos inchados são veias e relacionar o trecho vazio a algo que impede o refluxo.",
+             "A H15 de Ciências da Natureza pede interpretar modelos e experimentos para explicar fenômenos biológicos; aqui o passo decisivo é concluir, a partir do trecho que não volta a encher, que as veias têm válvulas que só deixam o sangue seguir num sentido."),
+        "Reproduza o experimento com um voluntário: com o braço para baixo, as veias do dorso da mão ou do antebraço ficam visíveis; pressione e deslize o dedo para mostrar o trecho vazio.",
+        "Varizes, comuns em adultos, estão relacionadas ao mau funcionamento das válvulas venosas das pernas.",
+        recsp("56"),
+        fontes("56")),
+    "57": mc(
+        "Experimento: uma garrafa PET cheia de água foi furada na lateral em três alturas diferentes. Com a garrafa tampada, a água não vazou por nenhum furo; destampada, a água escoou pelos três furos, como mostra a figura (jatos que alcançam distâncias diferentes).\n\nA pergunta: como a pressão atmosférica interfere no escoamento da água com a garrafa tampada e destampada, respectivamente?",
+        "Tampada: o ar de fora empurra a água pelos furos para dentro, e não há ar entrando por cima para ocupar o lugar da água que sairia; segundo o enunciado, a pressão atmosférica impede a saída de água por ser maior que a pressão interna.\n\nDestampada: a pressão atmosférica age igualmente em cima da água (pela boca da garrafa) e do lado de fora dos furos. Os dois efeitos se cancelam, e o que empurra a água para fora é só o peso da coluna de água acima de cada furo. Por isso o furo mais baixo, com mais água acima, tem o jato mais forte.\n\nA pressão atmosférica **impede a saída de água, por ser maior que a pressão interna; não muda a velocidade de escoamento, que só depende da pressão da coluna de água**. Resposta **A**.",
+        {"B": "Com a garrafa aberta, a pressão atmosférica age dos dois lados e se cancela; a velocidade não é proporcional a ela.",
+         "C": "Tampada, o que acontece é a água não sair; a pressão atmosférica não é menor que a interna.",
+         "D": "Destampada, a velocidade depende da altura da água acima do furo, não da pressão atmosférica.",
+         "E": "A primeira parte está errada: tampada, a pressão atmosférica impede a saída de água, conforme o enunciado."},
+        "Com a garrafa aberta, o ar empurra a água por cima e por fora dos furos. Esses empurrões se somam ou se cancelam?",
+        recs("57"),
+        [cl(FIS, MOV, "Princípios de Pascal, Arquimedes e Stevin: condições de flutuação, relação entre diferença de nível e pressão hidrostática", "Pressão da coluna de água e escoamento"),
+         cl(FIS, MOV, "A hidrostática: aspectos históricos e variáveis relevantes", "Pressão atmosférica")],
+        prof("57",
+             "distinguir o papel da pressão atmosférica e o da pressão da coluna de água no escoamento.",
+             "a figura mostra jatos diferentes em alturas diferentes, o que sugere a dependência da coluna de água.",
+             "as alternativas são longas e combinam duas afirmações; o aluno precisa avaliar as duas partes de cada uma.",
+             "A H18 de Ciências da Natureza pede relacionar propriedades físicas de sistemas com seus efeitos; aqui o passo decisivo é perceber que, com a garrafa aberta, a pressão atmosférica age dos dois lados e se cancela, e o escoamento passa a depender só da coluna de água.",
+             extra="**Atenção, professor:** um artigo do *Caderno Brasileiro de Ensino de Física* (ver recursos) critica esta questão. Segundo o artigo, com a garrafa tampada haveria vazamento de água pelos três furos, o que contraria o enunciado, e as trajetórias desenhadas dos jatos com a garrafa aberta têm um erro. Vale usar a questão para discutir os limites do modelo, sem mudar o gabarito oficial."),
+        "Faça o experimento em sala com uma garrafa furada em três alturas. Teste com a garrafa aberta e tampada, observe o que acontece e compare com o que o enunciado descreve.",
+        "Caixas-d'água instaladas no alto das casas usam a mesma ideia: quanto maior a altura da coluna de água, maior a pressão na torneira.",
+        recsp("57"),
+        fontes("57")),
+    "58": mc(
+        "Texto: o citral, de cheiro fortemente cítrico, é obtido de plantas como o capim-limão e é usado em produtos que atraem abelhas do gênero *Apis*, porque seu cheiro lembra um dos feromônios delas. Fórmula molecular C₁₀H₁₆O: cadeia de oito carbonos, duas ligações duplas (nos carbonos 2 e 6) e dois grupos metila (nos carbonos 3 e 7). O citral tem dois isômeros geométricos, e o trans é o que mais contribui para o odor forte.\n\nA pergunta: para atrair mais abelhas, qual molécula deve estar em alta concentração no produto? (As alternativas mostram cinco fórmulas em bastão com um grupo aldeído na ponta.)",
+        "Basta conferir cada estrutura com a descrição do texto. Numerando a cadeia a partir do carbono do aldeído (carbono 1):\n\n- duplas ligações entre os carbonos 2 e 3 e entre 6 e 7;\n- metilas nos carbonos 3 e 7;\n- na dupla do carbono 2, os grupos maiores em lados opostos (forma trans).\n\nA estrutura A cumpre as três condições: é o isômero trans do citral. Resposta **A**.",
+        {"B": "A metila perto do aldeído está no carbono 2, e não no carbono 3.",
+         "C": "Tem as posições certas, mas na dupla do carbono 2 os grupos maiores estão do mesmo lado: é o isômero cis, que contribui menos para o odor.",
+         "D": "A segunda dupla ligação está no carbono 5, e não no carbono 6.",
+         "E": "É cis e ainda tem a segunda dupla ligação no carbono 5."},
+        "Numere a cadeia a partir do carbono do aldeído. Onde ficam as duplas ligações e as metilas em cada estrutura?",
+        recs("58"),
+        [cl(QUI, QCAR, "Características gerais dos compostos orgânicos", "Isomeria geométrica do citral"),
+         cl(QUI, QCAR, "Estrutura e propriedades de compostos orgânicos oxigenados", "Aldeídos e feromônios")],
+        prof("58",
+             "identificar a estrutura correta do citral trans a partir da descrição em texto.",
+             "o texto dá todas as informações necessárias: posições das duplas, das metilas e o tipo de isômero.",
+             "as estruturas são muito parecidas; o aluno precisa numerar a cadeia com cuidado e reconhecer cis e trans em fórmula de bastão.",
+             "A H24 de Ciências da Natureza pede utilizar códigos e nomenclatura da química para caracterizar substâncias; aqui o passo decisivo é traduzir a descrição do texto (posições e isomeria) para a fórmula em bastão e escolher a que corresponde ao citral trans."),
+        "Entregue a descrição do citral e peça que os alunos desenhem a fórmula antes de ver as alternativas. Depois, compare os desenhos e discuta as diferenças entre cis e trans.",
+        "Feromônios sintéticos são usados na agricultura para atrair ou confundir insetos, como alternativa a inseticidas.",
+        recsp("58"),
+        fontes("58")),
+    "59": mc(
+        "Texto: plantas em crescimento fixam muito CO₂ e liberam muito O₂. Já em florestas maduras, o consumo de O₂ pela respiração tende a igualar a produção pela fotossíntese. A morte natural de árvores nessas florestas afeta temporariamente a concentração de O₂ e de CO₂ perto do solo onde elas caíram.\n\nA pergunta: como será a concentração de O₂ próximo ao solo, no local da queda?",
+        "A árvore caída passa a ser alimento para decompositores, como fungos e bactérias. A maioria deles respira oxigênio (são aeróbicos) e, ao decompor a madeira e as folhas, consome O₂ e libera CO₂. Por isso, perto do solo onde a árvore caiu, o oxigênio diminui temporariamente. A concentração será **menor, pois haverá consumo de O₂ durante a decomposição dessas árvores**. Resposta **A**.",
+        {"B": "A árvore morta deixa de respirar, mas a decomposição consome muito mais oxigênio do que essa economia.",
+         "C": "Árvores jovens podem crescer depois, mas o efeito imediato no local da queda é o consumo pela decomposição.",
+         "D": "O equilíbrio da floresta madura é quebrado no local da queda; a concentração não fica igual.",
+         "E": "A concentração diminui, mas o motivo principal é o consumo pelos decompositores; a árvore madura já não produzia oxigênio a mais."},
+        "O que acontece com uma árvore depois que ela cai? Quem se alimenta dela, e esses seres usam ou liberam oxigênio?",
+        recs("59"),
+        [cl(BIO, ECO, "Ciclos biogeoquímicos", "Decomposição e balanço de O₂ e CO₂ na floresta"),
+         cl(BIO, MOL, "Metabolismo energético: fotossíntese e respiração", "Respiração aeróbica dos decompositores")],
+        prof("59",
+             "relacionar a decomposição aeróbica ao consumo de oxigênio no local da queda.",
+             "o texto explica o equilíbrio da floresta madura, o que ajuda a perceber que a queda o rompe.",
+             "E parece certa porque também diz \"menor\"; o aluno precisa identificar a causa correta (decomposição).",
+             "A H9 de Ciências da Natureza pede compreender a importância dos ciclos biogeoquímicos e do fluxo de energia; aqui o passo decisivo é ver a decomposição da árvore como etapa do ciclo do carbono que consome O₂ e devolve CO₂ ao ambiente.",
+             extra="Sobre a fonte: no resumo do Descomplica que apareceu na busca, a explicação (decomposição por organismos aeróbicos) aparece sem a letra; a letra A apareceu na resolução da Plataforma Assaad."),
+        "Monte um experimento com dois potes fechados, um com folhas em decomposição e outro vazio, e uma vela acesa dentro de cada um. Compare quanto tempo cada vela fica acesa.",
+        "O papel das florestas maduras como estoque de carbono e o balanço de gases na Amazônia são temas de pesquisas sobre mudanças climáticas.",
+        recsp("59"),
+        fontes("59")),
+    "60": mc(
+        "Texto (*Ciência Hoje*): fêmeas de algumas espécies de aranhas, escorpiões e outros invertebrados devoram os machos depois da cópula. Em fêmeas do louva-a-deus *Tenodera aridofolia*, até 63% da dieta pode ser formada por machos parceiros. O canibalismo garante nutrientes importantes para a reprodução, e as fêmeas geralmente produzem mais ovos.\n\nA pergunta: apesar de parecer desvantajoso para os machos, por que o canibalismo sexual evoluiu nesses grupos de animais?",
+        "Na evolução, o que conta é deixar descendentes. A fêmea que come o macho ganha nutrientes e produz mais ovos: mais filhotes para ela. Esses filhotes também carregam os genes do macho que acabou de fecundá-la. Ou seja, mesmo morrendo, o macho deixa mais descendentes do que deixaria se a fêmea tivesse menos ovos. O comportamento **favorece o sucesso reprodutivo individual de ambos os parentais**. Resposta **B**.",
+        {"A": "O texto não fala de ocupação de novos ambientes; o ganho é na quantidade de ovos.",
+         "C": "O macho já fecundou a fêmea; seus genes vão para a prole.",
+         "D": "É verdade que o macho morre, mas isso não explica por que o comportamento foi favorecido pela evolução.",
+         "E": "Mais ovos não reduzem a variabilidade genética; o texto não trata disso."},
+        "O macho devorado já tinha fecundado a fêmea? De quem são os genes dos ovos que ela vai produzir?",
+        recs("60"),
+        [cl(BIO, ORIG, "Teorias de evolução", "Canibalismo sexual e sucesso reprodutivo"),
+         cl(BIO, ECO, "Interações entre os seres vivos", "Canibalismo em invertebrados")],
+        prof("60",
+             "explicar a evolução do canibalismo sexual pelo sucesso reprodutivo de machos e fêmeas.",
+             "o texto informa que as fêmeas produzem mais ovos.",
+             "D é verdadeira como fato, mas não explica a evolução; o aluno precisa entender que o critério evolutivo é o número de descendentes, não a sobrevivência do indivíduo.",
+             "A H16 de Ciências da Natureza pede compreender o papel da evolução na produção de padrões e processos biológicos; aqui o passo decisivo é avaliar o comportamento pelo número de descendentes deixados, o que mostra vantagem também para o macho."),
+        "Proponha um debate: \"o macho louva-a-deus sai perdendo?\". Peça que os alunos usem o conceito de sucesso reprodutivo para responder e deem outros exemplos de comportamentos que parecem prejudicar o indivíduo, mas favorecem a reprodução.",
+        "Pesquisas sobre comportamento animal continuam a descobrir estratégias reprodutivas inesperadas, divulgadas em revistas de divulgação científica.",
+        recsp("60"),
+        fontes("60")),
+}
+
+salvar(PROVA, F)
