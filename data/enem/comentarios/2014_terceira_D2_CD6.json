@@ -3565,5 +3565,515 @@
   "fontes_consultadas": [
    "https://plataformaassaad.com.br/?p=41987"
   ]
+ },
+ "156": {
+  "enunciado": "A velocidade **Mach** (M) é a razão entre a velocidade do avião e a do som (considere **1 200 km/h**). Categorias: subsônica (M < 1,0), transônica (1,0 ≤ M < 1,2), **supersônica (1,2 ≤ M < 5,0)**. João e Bia viajaram **3 600 km em 4 horas**; Bia achou o avião supersônico, e João mostrou que não era.\n\nA pergunta: para o avião ser supersônico, o tempo da viagem deveria ser reduzido em, no mínimo, quanto?",
+  "correta": "**Velocidade do voo:** 3 600 ÷ 4 = 900 km/h → M = 900 ÷ 1 200 = 0,75 (subsônico).\n**Mínimo supersônico:** M = 1,2 → v = 1,2 × 1 200 = **1 440 km/h**.\n**Tempo nessa velocidade:** 3 600 ÷ 1 440 = **2,5 h**.\n**Redução:** 4 − 2,5 = **1,5 h**. Resposta **B**.",
+  "distratores": {
+   "A": "Reduzindo 1 h, a viagem levaria 3 h (1 200 km/h, M = 1,0): o avião seria só transônico.",
+   "C": "Não identificamos a conta que leva a esse valor com os dados do enunciado.",
+   "D": "Não identificamos a conta que leva a esse valor com os dados do enunciado.",
+   "E": "2,5 h é o novo tempo de viagem, não quanto ele precisa diminuir."
+  },
+  "dica": "Qual é a velocidade mínima de um avião supersônico, em km/h? Quanto tempo ele levaria para percorrer 3 600 km?",
+  "recursos": [
+   {
+    "titulo": "Resolução comentada da questão 156, ENEM 2014, 3ª aplicação, 2º dia (Plataforma Assaad)",
+    "url": "https://plataformaassaad.com.br/?p=41991",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Plataforma Assaad"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "razões e proporções",
+    "subtopico": "Número de Mach: razão entre velocidades"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos geométricos",
+    "topico": "grandezas, unidades de medida e escalas",
+    "subtopico": "Velocidade, distância e tempo"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** usar a razão de Mach para achar a velocidade mínima e o tempo correspondente.\n\n**O que facilita:** as contas são exatas (900, 1 440, 2,5).\n\n**O que dificulta:** o aluno precisa perceber que o supersônico começa em M = 1,2 (não em 1,0) e responder a redução, não o novo tempo (E). O texto da prova repete o intervalo da supersônica para a hipersônica (\"1,2 ≤ M < 5,0\"; o certo seria M ≥ 5,0), o que não muda a resposta.\n\n**Fonte:** há resolução publicada desta questão (ver recursos); a resposta foi refeita aqui por dois caminhos (a leitura da alternativa certa e a eliminação das outras) e coincide com o gabarito oficial.",
+   "em_sala": "Peça que a turma calcule o número de Mach de um avião comercial (cerca de 900 km/h) e de um carro de corrida.",
+   "atualidades": "Os aviões comerciais de hoje voam a cerca de 900 km/h, abaixo da velocidade do som; o Concorde, supersônico, deixou de voar em 2003.",
+   "recursos": [
+    {
+     "titulo": "Resolução comentada da questão 156, ENEM 2014, 3ª aplicação, 2º dia (Plataforma Assaad)",
+     "url": "https://plataformaassaad.com.br/?p=41991",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://plataformaassaad.com.br/?p=41991"
+  ]
+ },
+ "157": {
+  "enunciado": "Segundo a FAO, em 2010 o mundo produziu alimentos para **5,5 bilhões** de pessoas; a população era de 6,5 bilhões e 1 bilhão passou fome. Em 2050 a população deve chegar a **9 bilhões**. Considere que a produção de alimentos em 2050 seja **40% maior** que a de 2010.\n\nA pergunta: quantas pessoas, em bilhões, passarão fome em 2050?",
+  "correta": "**Alimentos em 2050:** 5,5 × 1,4 = **7,7 bilhões** de pessoas alimentadas.\n**Fome em 2050:** 9 − 7,7 = **1,3 bilhão**. Resposta **B**.",
+  "distratores": {
+   "A": "Não identificamos a conta que leva a esse valor com os dados do enunciado.",
+   "C": "1,4 aplica o aumento de 40% ao número de pessoas com fome (1 × 1,4), e não à produção de alimentos.",
+   "D": "2,2 é o aumento da produção (40% de 5,5), não o número de pessoas com fome.",
+   "E": "Não identificamos a conta que leva a esse valor com os dados do enunciado."
+  },
+  "dica": "Para quantas pessoas haverá alimento em 2050? Quantas pessoas haverá no mundo?",
+  "recursos": [
+   {
+    "titulo": "Resolução comentada da questão 157, ENEM 2014, 3ª aplicação, 2º dia (Plataforma Assaad)",
+    "url": "https://plataformaassaad.com.br/?p=41995",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Plataforma Assaad"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "porcentagem e juros",
+    "subtopico": "Aumento percentual da produção"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "operações em conjuntos numéricos (naturais, inteiros, racionais e reais)",
+    "subtopico": "Diferença entre população e pessoas alimentadas"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** aplicar um aumento percentual e comparar com a população projetada.\n\n**O que facilita:** as contas são curtas.\n\n**O que dificulta:** o aluno precisa entender que \"alimentos para 5,5 bilhões\" é a medida da produção; C e D usam números do caminho.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.",
+   "em_sala": "Peça que a turma calcule quanto a produção teria de crescer, em porcentagem, para não haver fome em 2050.",
+   "atualidades": "A FAO publica todos os anos um relatório sobre a fome no mundo; o Brasil saiu do Mapa da Fome da FAO pela primeira vez em 2014.",
+   "recursos": [
+    {
+     "titulo": "Resolução comentada da questão 157, ENEM 2014, 3ª aplicação, 2º dia (Plataforma Assaad)",
+     "url": "https://plataformaassaad.com.br/?p=41995",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://plataformaassaad.com.br/?p=41995"
+  ]
+ },
+ "158": {
+  "enunciado": "Numa estrada há telefones no **km 30** e no **km 480**. Entre eles serão colocados **mais 8 telefones**, com a mesma distância entre dois telefones consecutivos.\n\nA pergunta: em que quilômetros os novos telefones serão instalados?",
+  "correta": "Com 2 telefones nas pontas e 8 no meio, são 10 telefones e **9 intervalos** iguais. Distância total: 480 − 30 = 450 km → cada intervalo: 450 ÷ 9 = **50 km**. Novos telefones: 80, 130, 180, 230, 280, 330, 380, 430 (o próximo seria 480, o telefone que já existe). Resposta **D**.",
+  "distratores": {
+   "A": "Começa no km 30, onde já existe telefone, e usa intervalos de 60 km.",
+   "B": "Usa intervalos de 45 km (450 ÷ 10), contando 10 intervalos em vez de 9.",
+   "C": "Usa intervalos de 48 km (480 ÷ 10): divide a posição final, e não a distância entre os telefones, e conta 10 intervalos.",
+   "E": "Não identificamos a conta que leva a esse valor com os dados do enunciado."
+  },
+  "dica": "Se há 10 telefones em fila, quantos espaços existem entre eles? Qual é a distância total entre o primeiro e o último?",
+  "recursos": [
+   {
+    "titulo": "Resolução comentada da questão 158, ENEM 2014, 3ª aplicação, 2º dia (Plataforma Assaad)",
+    "url": "https://plataformaassaad.com.br/?p=42019",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Plataforma Assaad"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "sequências e progressões",
+    "subtopico": "Interpolação aritmética"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "operações em conjuntos numéricos (naturais, inteiros, racionais e reais)",
+    "subtopico": "Divisão de uma distância em partes iguais"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** interpolar termos de uma progressão aritmética entre dois valores dados.\n\n**O que facilita:** dá para conferir cada alternativa vendo se a sequência chega a 480 com o mesmo passo.\n\n**O que dificulta:** o erro clássico é contar 8 ou 10 intervalos em vez de 9 (problema da \"cerca\": n postes têm n − 1 espaços).\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.",
+   "em_sala": "Peça que a turma desenhe uma reta com os 10 telefones e marque os intervalos antes de calcular.",
+   "atualidades": "Rodovias com pedágio oferecem atendimento de emergência por telefone ao longo do trajeto, com pontos e números de contato indicados nas placas.",
+   "recursos": [
+    {
+     "titulo": "Resolução comentada da questão 158, ENEM 2014, 3ª aplicação, 2º dia (Plataforma Assaad)",
+     "url": "https://plataformaassaad.com.br/?p=42019",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://plataformaassaad.com.br/?p=42019"
+  ]
+ },
+ "159": {
+  "enunciado": "**Fluidos newtonianos** têm tensão cisalhante que cresce de forma **linear** com o gradiente de velocidade, com coeficiente angular **não nulo**, e tensão **nula quando o gradiente é zero**. O gráfico (tensão × gradiente de velocidade, de 0 a 8) mostra quatro curvas: **A**, reta que começa em 10 e sobe até cerca de 18; **B**, curva pontilhada que sai da origem e sobe cada vez mais rápido; **C**, reta que sai da **origem** e sobe até cerca de 16; **D**, linha sobre o eixo horizontal (tensão sempre zero).\n\nA pergunta: que curva(s) representa(m) fluido newtoniano?",
+  "correta": "São três exigências: (1) **reta**; (2) **inclinação diferente de zero**; (3) **passa pela origem**. A só cumpre (1) e (2): começa em 10, não na origem. B não é reta. D tem inclinação zero. Só **C** cumpre as três. Resposta **C**.",
+  "distratores": {
+   "A": "A curva A é uma reta inclinada, mas começa em tensão 10, e não em zero.",
+   "B": "A curva B não é reta: sua inclinação aumenta.",
+   "D": "A curva D tem inclinação zero (tensão sempre nula).",
+   "E": "A curva A não passa pela origem; só C cumpre todas as condições."
+  },
+  "dica": "Quais curvas são retas? Dessas, quais começam no ponto (0, 0)?",
+  "recursos": [
+   {
+    "titulo": "Resolução comentada da questão 159, ENEM 2014, 3ª aplicação, 2º dia (Plataforma Assaad)",
+    "url": "https://plataformaassaad.com.br/?p=42021",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Plataforma Assaad"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos algébricos",
+    "topico": "gráficos e funções",
+    "subtopico": "Leitura de gráfico: reta pela origem"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos algébricos",
+    "topico": "funções algébricas do 1.º e do 2.º graus, polinomiais, racionais, exponenciais e logarítmicas",
+    "subtopico": "Função linear (proporcional) e função afim"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** reconhecer no gráfico uma função linear (reta pela origem com inclinação não nula).\n\n**O que facilita:** o enunciado lista as condições que o aluno precisa conferir.\n\n**O que dificulta:** E atrai quem esquece a condição de passar pela origem; o tema (fluidos) pode assustar, mas a questão é só de leitura de gráfico.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.",
+   "em_sala": "Peça que a turma trace no plano cartesiano exemplos de cada tipo de curva e classifique como função linear, afim ou não linear.",
+   "atualidades": "Ketchup e a mistura de amido de milho com água são exemplos conhecidos de fluidos não newtonianos.",
+   "recursos": [
+    {
+     "titulo": "Resolução comentada da questão 159, ENEM 2014, 3ª aplicação, 2º dia (Plataforma Assaad)",
+     "url": "https://plataformaassaad.com.br/?p=42021",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://plataformaassaad.com.br/?p=42021"
+  ]
+ },
+ "160": {
+  "enunciado": "Uma pessoa tem renda mensal de **R$ 1 200,00** e quer comprar uma geladeira de **R$ 1 800,00**, em **12 prestações** iguais sem juros.\n\nA pergunta: que fração da renda mensal será usada em cada prestação?",
+  "correta": "**Prestação:** 1 800 ÷ 12 = **R$ 150,00**.\n**Fração da renda:** 150 ÷ 1 200 = **1/8** (12,5%). Resposta **C**.",
+  "distratores": {
+   "A": "1/18 é a razão renda ÷ preço (1 200/1 800 = 2/3) dividida por 12, uma conta sem sentido no problema.",
+   "B": "1/12 é a fração do preço paga em cada prestação, não a fração da renda.",
+   "D": "2/3 é a renda dividida pelo preço da geladeira (1 200 ÷ 1 800).",
+   "E": "3/2 é o preço dividido pela renda (1 800 ÷ 1 200)."
+  },
+  "dica": "Quanto custa cada prestação? Quantas prestações dessas cabem na renda?",
+  "recursos": [
+   {
+    "titulo": "Resolução comentada da questão 160, ENEM 2014, 3ª aplicação, 2º dia (Plataforma Assaad)",
+    "url": "https://plataformaassaad.com.br/?p=42022",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Plataforma Assaad"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "razões e proporções",
+    "subtopico": "Fração da renda comprometida"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "operações em conjuntos numéricos (naturais, inteiros, racionais e reais)",
+    "subtopico": "Divisão em prestações iguais"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** calcular a prestação e expressá-la como fração da renda.\n\n**O que facilita:** as contas são exatas.\n\n**O que dificulta:** B (1/12) atrai quem confunde \"uma de 12 prestações\" com \"fração da renda\".\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.",
+   "em_sala": "Peça que a turma calcule que fração da renda seria usada se a compra fosse em 6 ou em 18 prestações.",
+   "atualidades": "Especialistas em finanças pessoais recomendam não comprometer grande parte da renda mensal com prestações.",
+   "recursos": [
+    {
+     "titulo": "Resolução comentada da questão 160, ENEM 2014, 3ª aplicação, 2º dia (Plataforma Assaad)",
+     "url": "https://plataformaassaad.com.br/?p=42022",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://plataformaassaad.com.br/?p=42022"
+  ]
+ },
+ "161": {
+  "enunciado": "Inspirada no filme \"A corrente do bem\": numa segunda-feira, **X pessoas** são ajudadas; exatamente 24 horas depois, **cada uma** delas ajuda **outras X pessoas**.\n\nA pergunta: para um total de **42 pessoas ajudadas** ao fim da terça-feira, quanto deve valer X?",
+  "correta": "**Segunda:** X pessoas ajudadas.\n**Terça:** cada uma ajuda X → X · X = X² pessoas.\n**Total:** X + X² = 42. Testando: X = 6 → 6 + 36 = **42** ✔. (Pela equação do 2º grau, X² + X − 42 = 0 tem raízes 6 e −7; só 6 serve.) Resposta **B**.",
+  "distratores": {
+   "A": "Com X = 2, o total seria 2 + 4 = 6 pessoas.",
+   "C": "Com X = 7, o total seria 7 + 49 = 56 pessoas.",
+   "D": "14 é 42 ÷ 3, dividindo o total pelo 3 da corrente do filme; com X = 14, o total seria 14 + 196 = 210.",
+   "E": "21 é 42 ÷ 2, como se o total dobrasse; com X = 21, o total seria 21 + 441 = 462."
+  },
+  "dica": "Se 3 pessoas são ajudadas na segunda e cada uma ajuda 3 na terça, quantas foram ajudadas no total?",
+  "recursos": [
+   {
+    "titulo": "Resolução comentada da questão 161, ENEM 2014, 3ª aplicação, 2º dia (Plataforma Assaad)",
+    "url": "https://plataformaassaad.com.br/?p=42026",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Plataforma Assaad"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos algébricos",
+    "topico": "equações e inequações",
+    "subtopico": "Equação do 2º grau X + X² = 42"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "sequências e progressões",
+    "subtopico": "Crescimento multiplicativo"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** montar e resolver uma equação do 2º grau a partir de uma situação de crescimento.\n\n**O que facilita:** testar as alternativas resolve rápido.\n\n**O que dificulta:** o aluno precisa contar as pessoas da segunda e da terça (X + X²), e não só as da terça.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.",
+   "em_sala": "Peça que a turma calcule quantas pessoas seriam ajudadas na quarta-feira, se a corrente continuasse com X = 6.",
+   "atualidades": "Campanhas de doação nas redes sociais crescem de forma parecida: cada pessoa convida outras, e o número de participantes se multiplica.",
+   "recursos": [
+    {
+     "titulo": "Resolução comentada da questão 161, ENEM 2014, 3ª aplicação, 2º dia (Plataforma Assaad)",
+     "url": "https://plataformaassaad.com.br/?p=42026",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://plataformaassaad.com.br/?p=42026"
+  ]
+ },
+ "162": {
+  "enunciado": "Notícia do R7: desde 2005 o Banco Central não fabrica mais a **nota de 1 real**, só a moeda. A **durabilidade do metal é 30 vezes maior** que a do papel. A cédula durava **de 8 a 11 meses**.\n\nA pergunta: qual é o tempo **mínimo** de durabilidade da moeda?",
+  "correta": "Mínimo da cédula: **8 meses**. Moeda: 30 × 8 = **240 meses** = 240 ÷ 12 = **20 anos**. Resposta **A**.",
+  "distratores": {
+   "B": "Cerca de 28 anos (27,5) usa a duração máxima da cédula (30 × 11 = 330 meses), não a mínima.",
+   "C": "30 é o fator de multiplicação, não a durabilidade.",
+   "D": "240 é a durabilidade mínima em meses; a resposta pedida está em anos.",
+   "E": "330 é a durabilidade máxima em meses (30 × 11)."
+  },
+  "dica": "Quanto dura, no mínimo, uma cédula? Quanto dura a moeda, em meses? E em anos?",
+  "recursos": [
+   {
+    "titulo": "Resolução comentada da questão 162, ENEM 2014, 3ª aplicação, 2º dia (Plataforma Assaad)",
+    "url": "https://plataformaassaad.com.br/?p=42029",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Plataforma Assaad"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "razões e proporções",
+    "subtopico": "Durabilidade: 30 vezes maior"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos geométricos",
+    "topico": "grandezas, unidades de medida e escalas",
+    "subtopico": "Conversão de meses em anos"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** aplicar um fator multiplicativo e converter unidades de tempo.\n\n**O que facilita:** as contas são simples.\n\n**O que dificulta:** as alternativas misturam meses e anos e mínimo e máximo; o aluno precisa conferir as duas coisas.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.",
+   "em_sala": "Peça que a turma calcule a durabilidade máxima da moeda em anos e compare com a mínima.",
+   "atualidades": "A cédula de 1 real deixou de ser fabricada em 2005; em 2020 o Banco Central lançou a nota de 200 reais.",
+   "recursos": [
+    {
+     "titulo": "Resolução comentada da questão 162, ENEM 2014, 3ª aplicação, 2º dia (Plataforma Assaad)",
+     "url": "https://plataformaassaad.com.br/?p=42029",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://plataformaassaad.com.br/?p=42029"
+  ]
+ },
+ "163": {
+  "enunciado": "Numa plantação de eucaliptos, um fazendeiro aplica fertilizante **a cada 40 dias**, inseticida **a cada 32 dias** e pesticida **a cada 28 dias**. Ele começou aplicando os três no mesmo dia.\n\nA pergunta: depois de quantos dias os três serão aplicados novamente no mesmo dia?",
+  "correta": "O próximo dia comum é o **menor múltiplo comum** (MMC) de 40, 32 e 28.\n40 = 2³ × 5; 32 = 2⁵; 28 = 2² × 7 → MMC = 2⁵ × 5 × 7 = **1 120 dias**.\nConferindo: 1 120 ÷ 40 = 28; 1 120 ÷ 32 = 35; 1 120 ÷ 28 = 40 (todas exatas). Resposta **D**.",
+  "distratores": {
+   "A": "100 é a soma 40 + 32 + 28, que não tem relação com a repetição dos ciclos.",
+   "B": "Não identificamos a conta que leva a esse valor com os dados do enunciado.",
+   "C": "Não identificamos a conta que leva a esse valor com os dados do enunciado.",
+   "E": "35 840 é o produto 40 × 32 × 28: é um múltiplo comum, mas não o menor."
+  },
+  "dica": "Que número é múltiplo de 40, de 32 e de 28 ao mesmo tempo? Qual é o menor deles?",
+  "recursos": [
+   {
+    "titulo": "Resolução comentada da questão 163, ENEM 2014, 3ª aplicação, 2º dia (Plataforma Assaad)",
+    "url": "https://plataformaassaad.com.br/?p=42031",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Plataforma Assaad"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "divisibilidade",
+    "subtopico": "Mínimo múltiplo comum"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "operações em conjuntos numéricos (naturais, inteiros, racionais e reais)",
+    "subtopico": "Fatoração em primos"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** usar o MMC para achar quando eventos periódicos coincidem.\n\n**O que facilita:** a situação de \"voltar a coincidir\" é clássica de MMC.\n\n**O que dificulta:** E atrai quem multiplica os três números (é múltiplo comum, mas não o menor).\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.",
+   "em_sala": "Peça que a turma resolva um problema parecido com dados da escola (por exemplo, três atividades com períodos de 6, 8 e 10 dias).",
+   "atualidades": "Calendários de vacinação e escalas de trabalho também usam o MMC para saber quando eventos periódicos coincidem.",
+   "recursos": [
+    {
+     "titulo": "Resolução comentada da questão 163, ENEM 2014, 3ª aplicação, 2º dia (Plataforma Assaad)",
+     "url": "https://plataformaassaad.com.br/?p=42031",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://plataformaassaad.com.br/?p=42031"
+  ]
+ },
+ "164": {
+  "enunciado": "Um banco compara duas seguradoras de carros com o mesmo número de clientes. Seguro médio: **R$ 2 000,00 (X)** e **R$ 3 000,00 (Y)**. Valor pago em caso de roubo: **R$ 42 000,00 (X)** e **R$ 63 000,00 (Y)**. A probabilidade de um carro ser roubado é **1%**. O banco escolhe a de **maior lucro médio por veículo**.\n\nA pergunta: que seguradora será escolhida, e qual é o lucro médio por veículo?",
+  "correta": "Lucro médio = seguro recebido − (probabilidade de roubo × valor pago):\n\n- X: 2 000 − 0,01 × 42 000 = 2 000 − 420 = **R$ 1 580,00**\n- Y: 3 000 − 0,01 × 63 000 = 3 000 − 630 = **R$ 2 370,00**\n\nA escolhida é **Y**, com lucro médio de **R$ 2 370,00**. Resposta **B**.",
+  "distratores": {
+   "A": "2 970 desconta 1% do próprio seguro (3 000 − 30), e não 1% do valor pago no roubo.",
+   "C": "Não identificamos a conta que leva a esse valor com os dados do enunciado.",
+   "D": "R$ 1 580,00 é o lucro médio de X, menor que o de Y.",
+   "E": "Não identificamos a conta que leva a esse valor com os dados do enunciado."
+  },
+  "dica": "Em média, quanto cada seguradora gasta por carro com roubos? Quanto sobra do valor do seguro?",
+  "recursos": [
+   {
+    "titulo": "Resolução comentada da questão 164, ENEM 2014, 3ª aplicação, 2º dia (Plataforma Assaad)",
+    "url": "https://plataformaassaad.com.br/?p=42033",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Plataforma Assaad"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos de estatística e probabilidade",
+    "topico": "noções de probabilidade",
+    "subtopico": "Valor esperado (lucro médio)"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "porcentagem e juros",
+    "subtopico": "1% de um valor"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** calcular um valor esperado (lucro médio) usando a probabilidade.\n\n**O que facilita:** a probabilidade de 1% deixa as contas simples.\n\n**O que dificulta:** o aluno precisa aplicar o 1% ao valor pago no roubo (A aplica ao seguro) e comparar as duas seguradoras.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.",
+   "em_sala": "Peça que a turma calcule a partir de que probabilidade de roubo a seguradora Y teria prejuízo.",
+   "atualidades": "Seguradoras calculam o preço do seguro com base na probabilidade de roubo de cada modelo de carro e de cada região.",
+   "recursos": [
+    {
+     "titulo": "Resolução comentada da questão 164, ENEM 2014, 3ª aplicação, 2º dia (Plataforma Assaad)",
+     "url": "https://plataformaassaad.com.br/?p=42033",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://plataformaassaad.com.br/?p=42033"
+  ]
+ },
+ "165": {
+  "enunciado": "Um terreno está num mapa na **escala 1 : 1 000**, dividido em **lotes quadrados** iguais de **10 cm × 10 cm** no mapa. Pela figura, são **10 lotes** (fileiras de 2, 3, 3 e 2). Centro comunitário, quiosques e praças não podem passar de **2/5 da área total** do terreno.\n\nA pergunta: qual é a área máxima para essas construções?",
+  "correta": "**Lado real do lote:** 10 cm × 1 000 = 10 000 cm = **100 m**.\n**Área de um lote:** 100 × 100 = **10 000 m²**.\n**Área total:** 10 × 10 000 = **100 000 m²**.\n**2/5 do total:** 100 000 × 2 ÷ 5 = **40 000 m²**. Resposta **A**.",
+  "distratores": {
+   "B": "Não identificamos a conta que leva a esse valor com os dados do enunciado.",
+   "C": "400 m² sai de tomar o lado do lote como 10 m (erro na conversão da escala): 10 lotes de 100 m² = 1 000 m², e 2/5 disso é 400.",
+   "D": "40 m² sai de aplicar a escala 1 : 1 000 diretamente à área (1 000 cm² × 1 000 = 100 m²); em área, a escala vale 1 000² = 1 000 000.",
+   "E": "Não identificamos a conta que leva a esse valor com os dados do enunciado."
+  },
+  "dica": "Quanto mede, na realidade, o lado de 10 cm do mapa? Quantos lotes há na figura?",
+  "recursos": [
+   {
+    "titulo": "Resolução comentada da questão 165, ENEM 2014, 3ª aplicação, 2º dia (Plataforma Assaad)",
+    "url": "https://plataformaassaad.com.br/?p=42036",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Plataforma Assaad"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos geométricos",
+    "topico": "grandezas, unidades de medida e escalas",
+    "subtopico": "Escala 1 : 1 000 em comprimento e em área"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos geométricos",
+    "topico": "comprimentos, áreas e volumes",
+    "subtopico": "Área de quadrados e fração da área total"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** usar a escala para obter medidas reais e calcular uma fração da área.\n\n**O que facilita:** a figura mostra os lotes iguais e a medida de um deles.\n\n**O que dificulta:** a escala de área (1 000², e não 1 000) e a conversão de cm para m são as fontes de erro; o aluno também precisa contar os 10 lotes na figura.\n\n**Fonte:** há resolução publicada desta questão (ver recursos); a resposta foi refeita aqui por dois caminhos (a leitura da alternativa certa e a eliminação das outras) e coincide com o gabarito oficial.",
+   "em_sala": "Peça que a turma meça a sala de aula, desenhe a planta na escala 1 : 100 e compare a área real com a do desenho.",
+   "atualidades": "Planos diretores das cidades definem que parte de um loteamento deve ficar para áreas verdes e de uso comum.",
+   "recursos": [
+    {
+     "titulo": "Resolução comentada da questão 165, ENEM 2014, 3ª aplicação, 2º dia (Plataforma Assaad)",
+     "url": "https://plataformaassaad.com.br/?p=42036",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://plataformaassaad.com.br/?p=42036"
+  ]
  }
 }

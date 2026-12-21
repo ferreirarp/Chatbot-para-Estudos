@@ -1,0 +1,225 @@
+#!/usr/bin/env python3
+"""ENEM 2014, 3ª aplicação, 2º dia (caderno 6): fichas das questões 156 a 165 (Matemática).
+
+Números conferidos nas páginas 26-28 do PDF do INEP renderizadas como imagem. Contas refeitas antes de gravar.
+"""
+from base import cl, mc, salvar
+from r2014ter_D2_comum import MAT, PROVA, fontes, prof, recs, recsp, registrar
+
+AS = "https://plataformaassaad.com.br/"
+
+# Links vistos nos resultados de busca desta sessão (WebSearch, 21/12/2026). Chaves em texto.
+# Letra vista nos resumos da Assaad, igual ao gabarito oficial: 157 B, 159 C, 160 C, 161 B, 162 A, 163 D, 164 B;
+# 158: o resumo cita a sequência da alternativa correta (80, 130, ..., 430).
+# 156: os resumos da mesma página se contradizem (B num trecho, C noutro); 165: letra não vista.
+for k, u in [("157", "?p=41995"), ("158", "?p=42019"), ("159", "?p=42021"), ("160", "?p=42022"),
+             ("161", "?p=42026"), ("162", "?p=42029"), ("163", "?p=42031"), ("164", "?p=42033")]:
+    registrar(k, AS + u)
+for k, u in [("156", "?p=41991"), ("165", "?p=42036")]:
+    registrar(k, AS + u, sem_letra=True)
+
+SEMORIGEM = "Não identificamos a conta que leva a esse valor com os dados do enunciado."
+NUM = "Conhecimentos numéricos"
+GEO = "Conhecimentos geométricos"
+EST = "Conhecimentos de estatística e probabilidade"
+ALG = "Conhecimentos algébricos"
+PCT = "porcentagem e juros"
+RP = "razões e proporções"
+VOL = "comprimentos, áreas e volumes"
+UNI = "grandezas, unidades de medida e escalas"
+FUN1 = "funções algébricas do 1.º e do 2.º graus, polinomiais, racionais, exponenciais e logarítmicas"
+
+F = {
+    "156": mc(
+        "A velocidade **Mach** (M) é a razão entre a velocidade do avião e a do som (considere **1 200 km/h**). Categorias: subsônica (M < 1,0), transônica (1,0 ≤ M < 1,2), **supersônica (1,2 ≤ M < 5,0)**. João e Bia viajaram **3 600 km em 4 horas**; Bia achou o avião supersônico, e João mostrou que não era.\n\nA pergunta: para o avião ser supersônico, o tempo da viagem deveria ser reduzido em, no mínimo, quanto?",
+        "**Velocidade do voo:** 3 600 ÷ 4 = 900 km/h → M = 900 ÷ 1 200 = 0,75 (subsônico).\n**Mínimo supersônico:** M = 1,2 → v = 1,2 × 1 200 = **1 440 km/h**.\n**Tempo nessa velocidade:** 3 600 ÷ 1 440 = **2,5 h**.\n**Redução:** 4 − 2,5 = **1,5 h**. Resposta **B**.",
+        {"A": "Reduzindo 1 h, a viagem levaria 3 h (1 200 km/h, M = 1,0): o avião seria só transônico.",
+         "C": SEMORIGEM,
+         "D": SEMORIGEM,
+         "E": "2,5 h é o novo tempo de viagem, não quanto ele precisa diminuir."},
+        "Qual é a velocidade mínima de um avião supersônico, em km/h? Quanto tempo ele levaria para percorrer 3 600 km?",
+        recs("156"),
+        [cl(MAT, NUM, RP, "Número de Mach: razão entre velocidades"),
+         cl(MAT, GEO, UNI, "Velocidade, distância e tempo")],
+        prof("156",
+             "usar a razão de Mach para achar a velocidade mínima e o tempo correspondente.",
+             "as contas são exatas (900, 1 440, 2,5).",
+             "o aluno precisa perceber que o supersônico começa em M = 1,2 (não em 1,0) e responder a redução, não o novo tempo (E). O texto da prova repete o intervalo da supersônica para a hipersônica (\"1,2 ≤ M < 5,0\"; o certo seria M ≥ 5,0), o que não muda a resposta."),
+        "Peça que a turma calcule o número de Mach de um avião comercial (cerca de 900 km/h) e de um carro de corrida.",
+        "Os aviões comerciais de hoje voam a cerca de 900 km/h, abaixo da velocidade do som; o Concorde, supersônico, deixou de voar em 2003.",
+        recsp("156"),
+        fontes("156")),
+    "157": mc(
+        "Segundo a FAO, em 2010 o mundo produziu alimentos para **5,5 bilhões** de pessoas; a população era de 6,5 bilhões e 1 bilhão passou fome. Em 2050 a população deve chegar a **9 bilhões**. Considere que a produção de alimentos em 2050 seja **40% maior** que a de 2010.\n\nA pergunta: quantas pessoas, em bilhões, passarão fome em 2050?",
+        "**Alimentos em 2050:** 5,5 × 1,4 = **7,7 bilhões** de pessoas alimentadas.\n**Fome em 2050:** 9 − 7,7 = **1,3 bilhão**. Resposta **B**.",
+        {"A": SEMORIGEM,
+         "C": "1,4 aplica o aumento de 40% ao número de pessoas com fome (1 × 1,4), e não à produção de alimentos.",
+         "D": "2,2 é o aumento da produção (40% de 5,5), não o número de pessoas com fome.",
+         "E": SEMORIGEM},
+        "Para quantas pessoas haverá alimento em 2050? Quantas pessoas haverá no mundo?",
+        recs("157"),
+        [cl(MAT, NUM, PCT, "Aumento percentual da produção"),
+         cl(MAT, NUM, "operações em conjuntos numéricos (naturais, inteiros, racionais e reais)", "Diferença entre população e pessoas alimentadas")],
+        prof("157",
+             "aplicar um aumento percentual e comparar com a população projetada.",
+             "as contas são curtas.",
+             "o aluno precisa entender que \"alimentos para 5,5 bilhões\" é a medida da produção; C e D usam números do caminho."),
+        "Peça que a turma calcule quanto a produção teria de crescer, em porcentagem, para não haver fome em 2050.",
+        "A FAO publica todos os anos um relatório sobre a fome no mundo; o Brasil saiu do Mapa da Fome da FAO pela primeira vez em 2014.",
+        recsp("157"),
+        fontes("157")),
+    "158": mc(
+        "Numa estrada há telefones no **km 30** e no **km 480**. Entre eles serão colocados **mais 8 telefones**, com a mesma distância entre dois telefones consecutivos.\n\nA pergunta: em que quilômetros os novos telefones serão instalados?",
+        "Com 2 telefones nas pontas e 8 no meio, são 10 telefones e **9 intervalos** iguais. Distância total: 480 − 30 = 450 km → cada intervalo: 450 ÷ 9 = **50 km**. Novos telefones: 80, 130, 180, 230, 280, 330, 380, 430 (o próximo seria 480, o telefone que já existe). Resposta **D**.",
+        {"A": "Começa no km 30, onde já existe telefone, e usa intervalos de 60 km.",
+         "B": "Usa intervalos de 45 km (450 ÷ 10), contando 10 intervalos em vez de 9.",
+         "C": "Usa intervalos de 48 km (480 ÷ 10): divide a posição final, e não a distância entre os telefones, e conta 10 intervalos.",
+         "E": SEMORIGEM},
+        "Se há 10 telefones em fila, quantos espaços existem entre eles? Qual é a distância total entre o primeiro e o último?",
+        recs("158"),
+        [cl(MAT, NUM, "sequências e progressões", "Interpolação aritmética"),
+         cl(MAT, NUM, "operações em conjuntos numéricos (naturais, inteiros, racionais e reais)", "Divisão de uma distância em partes iguais")],
+        prof("158",
+             "interpolar termos de uma progressão aritmética entre dois valores dados.",
+             "dá para conferir cada alternativa vendo se a sequência chega a 480 com o mesmo passo.",
+             "o erro clássico é contar 8 ou 10 intervalos em vez de 9 (problema da \"cerca\": n postes têm n − 1 espaços)."),
+        "Peça que a turma desenhe uma reta com os 10 telefones e marque os intervalos antes de calcular.",
+        "Rodovias com pedágio oferecem atendimento de emergência por telefone ao longo do trajeto, com pontos e números de contato indicados nas placas.",
+        recsp("158"),
+        fontes("158")),
+    "159": mc(
+        "**Fluidos newtonianos** têm tensão cisalhante que cresce de forma **linear** com o gradiente de velocidade, com coeficiente angular **não nulo**, e tensão **nula quando o gradiente é zero**. O gráfico (tensão × gradiente de velocidade, de 0 a 8) mostra quatro curvas: **A**, reta que começa em 10 e sobe até cerca de 18; **B**, curva pontilhada que sai da origem e sobe cada vez mais rápido; **C**, reta que sai da **origem** e sobe até cerca de 16; **D**, linha sobre o eixo horizontal (tensão sempre zero).\n\nA pergunta: que curva(s) representa(m) fluido newtoniano?",
+        "São três exigências: (1) **reta**; (2) **inclinação diferente de zero**; (3) **passa pela origem**. A só cumpre (1) e (2): começa em 10, não na origem. B não é reta. D tem inclinação zero. Só **C** cumpre as três. Resposta **C**.",
+        {"A": "A curva A é uma reta inclinada, mas começa em tensão 10, e não em zero.",
+         "B": "A curva B não é reta: sua inclinação aumenta.",
+         "D": "A curva D tem inclinação zero (tensão sempre nula).",
+         "E": "A curva A não passa pela origem; só C cumpre todas as condições."},
+        "Quais curvas são retas? Dessas, quais começam no ponto (0, 0)?",
+        recs("159"),
+        [cl(MAT, ALG, "gráficos e funções", "Leitura de gráfico: reta pela origem"),
+         cl(MAT, ALG, FUN1, "Função linear (proporcional) e função afim")],
+        prof("159",
+             "reconhecer no gráfico uma função linear (reta pela origem com inclinação não nula).",
+             "o enunciado lista as condições que o aluno precisa conferir.",
+             "E atrai quem esquece a condição de passar pela origem; o tema (fluidos) pode assustar, mas a questão é só de leitura de gráfico."),
+        "Peça que a turma trace no plano cartesiano exemplos de cada tipo de curva e classifique como função linear, afim ou não linear.",
+        "Ketchup e a mistura de amido de milho com água são exemplos conhecidos de fluidos não newtonianos.",
+        recsp("159"),
+        fontes("159")),
+    "160": mc(
+        "Uma pessoa tem renda mensal de **R$ 1 200,00** e quer comprar uma geladeira de **R$ 1 800,00**, em **12 prestações** iguais sem juros.\n\nA pergunta: que fração da renda mensal será usada em cada prestação?",
+        "**Prestação:** 1 800 ÷ 12 = **R$ 150,00**.\n**Fração da renda:** 150 ÷ 1 200 = **1/8** (12,5%). Resposta **C**.",
+        {"A": "1/18 é a razão renda ÷ preço (1 200/1 800 = 2/3) dividida por 12, uma conta sem sentido no problema.",
+         "B": "1/12 é a fração do preço paga em cada prestação, não a fração da renda.",
+         "D": "2/3 é a renda dividida pelo preço da geladeira (1 200 ÷ 1 800).",
+         "E": "3/2 é o preço dividido pela renda (1 800 ÷ 1 200)."},
+        "Quanto custa cada prestação? Quantas prestações dessas cabem na renda?",
+        recs("160"),
+        [cl(MAT, NUM, RP, "Fração da renda comprometida"),
+         cl(MAT, NUM, "operações em conjuntos numéricos (naturais, inteiros, racionais e reais)", "Divisão em prestações iguais")],
+        prof("160",
+             "calcular a prestação e expressá-la como fração da renda.",
+             "as contas são exatas.",
+             "B (1/12) atrai quem confunde \"uma de 12 prestações\" com \"fração da renda\"."),
+        "Peça que a turma calcule que fração da renda seria usada se a compra fosse em 6 ou em 18 prestações.",
+        "Especialistas em finanças pessoais recomendam não comprometer grande parte da renda mensal com prestações.",
+        recsp("160"),
+        fontes("160")),
+    "161": mc(
+        "Inspirada no filme \"A corrente do bem\": numa segunda-feira, **X pessoas** são ajudadas; exatamente 24 horas depois, **cada uma** delas ajuda **outras X pessoas**.\n\nA pergunta: para um total de **42 pessoas ajudadas** ao fim da terça-feira, quanto deve valer X?",
+        "**Segunda:** X pessoas ajudadas.\n**Terça:** cada uma ajuda X → X · X = X² pessoas.\n**Total:** X + X² = 42. Testando: X = 6 → 6 + 36 = **42** ✔. (Pela equação do 2º grau, X² + X − 42 = 0 tem raízes 6 e −7; só 6 serve.) Resposta **B**.",
+        {"A": "Com X = 2, o total seria 2 + 4 = 6 pessoas.",
+         "C": "Com X = 7, o total seria 7 + 49 = 56 pessoas.",
+         "D": "14 é 42 ÷ 3, dividindo o total pelo 3 da corrente do filme; com X = 14, o total seria 14 + 196 = 210.",
+         "E": "21 é 42 ÷ 2, como se o total dobrasse; com X = 21, o total seria 21 + 441 = 462."},
+        "Se 3 pessoas são ajudadas na segunda e cada uma ajuda 3 na terça, quantas foram ajudadas no total?",
+        recs("161"),
+        [cl(MAT, ALG, "equações e inequações", "Equação do 2º grau X + X² = 42"),
+         cl(MAT, NUM, "sequências e progressões", "Crescimento multiplicativo")],
+        prof("161",
+             "montar e resolver uma equação do 2º grau a partir de uma situação de crescimento.",
+             "testar as alternativas resolve rápido.",
+             "o aluno precisa contar as pessoas da segunda e da terça (X + X²), e não só as da terça."),
+        "Peça que a turma calcule quantas pessoas seriam ajudadas na quarta-feira, se a corrente continuasse com X = 6.",
+        "Campanhas de doação nas redes sociais crescem de forma parecida: cada pessoa convida outras, e o número de participantes se multiplica.",
+        recsp("161"),
+        fontes("161")),
+    "162": mc(
+        "Notícia do R7: desde 2005 o Banco Central não fabrica mais a **nota de 1 real**, só a moeda. A **durabilidade do metal é 30 vezes maior** que a do papel. A cédula durava **de 8 a 11 meses**.\n\nA pergunta: qual é o tempo **mínimo** de durabilidade da moeda?",
+        "Mínimo da cédula: **8 meses**. Moeda: 30 × 8 = **240 meses** = 240 ÷ 12 = **20 anos**. Resposta **A**.",
+        {"B": "Cerca de 28 anos (27,5) usa a duração máxima da cédula (30 × 11 = 330 meses), não a mínima.",
+         "C": "30 é o fator de multiplicação, não a durabilidade.",
+         "D": "240 é a durabilidade mínima em meses; a resposta pedida está em anos.",
+         "E": "330 é a durabilidade máxima em meses (30 × 11)."},
+        "Quanto dura, no mínimo, uma cédula? Quanto dura a moeda, em meses? E em anos?",
+        recs("162"),
+        [cl(MAT, NUM, RP, "Durabilidade: 30 vezes maior"),
+         cl(MAT, GEO, UNI, "Conversão de meses em anos")],
+        prof("162",
+             "aplicar um fator multiplicativo e converter unidades de tempo.",
+             "as contas são simples.",
+             "as alternativas misturam meses e anos e mínimo e máximo; o aluno precisa conferir as duas coisas."),
+        "Peça que a turma calcule a durabilidade máxima da moeda em anos e compare com a mínima.",
+        "A cédula de 1 real deixou de ser fabricada em 2005; em 2020 o Banco Central lançou a nota de 200 reais.",
+        recsp("162"),
+        fontes("162")),
+    "163": mc(
+        "Numa plantação de eucaliptos, um fazendeiro aplica fertilizante **a cada 40 dias**, inseticida **a cada 32 dias** e pesticida **a cada 28 dias**. Ele começou aplicando os três no mesmo dia.\n\nA pergunta: depois de quantos dias os três serão aplicados novamente no mesmo dia?",
+        "O próximo dia comum é o **menor múltiplo comum** (MMC) de 40, 32 e 28.\n40 = 2³ × 5; 32 = 2⁵; 28 = 2² × 7 → MMC = 2⁵ × 5 × 7 = **1 120 dias**.\nConferindo: 1 120 ÷ 40 = 28; 1 120 ÷ 32 = 35; 1 120 ÷ 28 = 40 (todas exatas). Resposta **D**.",
+        {"A": "100 é a soma 40 + 32 + 28, que não tem relação com a repetição dos ciclos.",
+         "B": SEMORIGEM,
+         "C": SEMORIGEM,
+         "E": "35 840 é o produto 40 × 32 × 28: é um múltiplo comum, mas não o menor."},
+        "Que número é múltiplo de 40, de 32 e de 28 ao mesmo tempo? Qual é o menor deles?",
+        recs("163"),
+        [cl(MAT, NUM, "divisibilidade", "Mínimo múltiplo comum"),
+         cl(MAT, NUM, "operações em conjuntos numéricos (naturais, inteiros, racionais e reais)", "Fatoração em primos")],
+        prof("163",
+             "usar o MMC para achar quando eventos periódicos coincidem.",
+             "a situação de \"voltar a coincidir\" é clássica de MMC.",
+             "E atrai quem multiplica os três números (é múltiplo comum, mas não o menor)."),
+        "Peça que a turma resolva um problema parecido com dados da escola (por exemplo, três atividades com períodos de 6, 8 e 10 dias).",
+        "Calendários de vacinação e escalas de trabalho também usam o MMC para saber quando eventos periódicos coincidem.",
+        recsp("163"),
+        fontes("163")),
+    "164": mc(
+        "Um banco compara duas seguradoras de carros com o mesmo número de clientes. Seguro médio: **R$ 2 000,00 (X)** e **R$ 3 000,00 (Y)**. Valor pago em caso de roubo: **R$ 42 000,00 (X)** e **R$ 63 000,00 (Y)**. A probabilidade de um carro ser roubado é **1%**. O banco escolhe a de **maior lucro médio por veículo**.\n\nA pergunta: que seguradora será escolhida, e qual é o lucro médio por veículo?",
+        "Lucro médio = seguro recebido − (probabilidade de roubo × valor pago):\n\n- X: 2 000 − 0,01 × 42 000 = 2 000 − 420 = **R$ 1 580,00**\n- Y: 3 000 − 0,01 × 63 000 = 3 000 − 630 = **R$ 2 370,00**\n\nA escolhida é **Y**, com lucro médio de **R$ 2 370,00**. Resposta **B**.",
+        {"A": "2 970 desconta 1% do próprio seguro (3 000 − 30), e não 1% do valor pago no roubo.",
+         "C": SEMORIGEM,
+         "D": "R$ 1 580,00 é o lucro médio de X, menor que o de Y.",
+         "E": SEMORIGEM},
+        "Em média, quanto cada seguradora gasta por carro com roubos? Quanto sobra do valor do seguro?",
+        recs("164"),
+        [cl(MAT, EST, "noções de probabilidade", "Valor esperado (lucro médio)"),
+         cl(MAT, NUM, PCT, "1% de um valor")],
+        prof("164",
+             "calcular um valor esperado (lucro médio) usando a probabilidade.",
+             "a probabilidade de 1% deixa as contas simples.",
+             "o aluno precisa aplicar o 1% ao valor pago no roubo (A aplica ao seguro) e comparar as duas seguradoras."),
+        "Peça que a turma calcule a partir de que probabilidade de roubo a seguradora Y teria prejuízo.",
+        "Seguradoras calculam o preço do seguro com base na probabilidade de roubo de cada modelo de carro e de cada região.",
+        recsp("164"),
+        fontes("164")),
+    "165": mc(
+        "Um terreno está num mapa na **escala 1 : 1 000**, dividido em **lotes quadrados** iguais de **10 cm × 10 cm** no mapa. Pela figura, são **10 lotes** (fileiras de 2, 3, 3 e 2). Centro comunitário, quiosques e praças não podem passar de **2/5 da área total** do terreno.\n\nA pergunta: qual é a área máxima para essas construções?",
+        "**Lado real do lote:** 10 cm × 1 000 = 10 000 cm = **100 m**.\n**Área de um lote:** 100 × 100 = **10 000 m²**.\n**Área total:** 10 × 10 000 = **100 000 m²**.\n**2/5 do total:** 100 000 × 2 ÷ 5 = **40 000 m²**. Resposta **A**.",
+        {"B": SEMORIGEM,
+         "C": "400 m² sai de tomar o lado do lote como 10 m (erro na conversão da escala): 10 lotes de 100 m² = 1 000 m², e 2/5 disso é 400.",
+         "D": "40 m² sai de aplicar a escala 1 : 1 000 diretamente à área (1 000 cm² × 1 000 = 100 m²); em área, a escala vale 1 000² = 1 000 000.",
+         "E": SEMORIGEM},
+        "Quanto mede, na realidade, o lado de 10 cm do mapa? Quantos lotes há na figura?",
+        recs("165"),
+        [cl(MAT, GEO, UNI, "Escala 1 : 1 000 em comprimento e em área"),
+         cl(MAT, GEO, VOL, "Área de quadrados e fração da área total")],
+        prof("165",
+             "usar a escala para obter medidas reais e calcular uma fração da área.",
+             "a figura mostra os lotes iguais e a medida de um deles.",
+             "a escala de área (1 000², e não 1 000) e a conversão de cm para m são as fontes de erro; o aluno também precisa contar os 10 lotes na figura."),
+        "Peça que a turma meça a sala de aula, desenhe a planta na escala 1 : 100 e compare a área real com a do desenho.",
+        "Planos diretores das cidades definem que parte de um loteamento deve ficar para áreas verdes e de uso comum.",
+        recsp("165"),
+        fontes("165")),
+}
+
+salvar(PROVA, F)
