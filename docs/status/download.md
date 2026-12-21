@@ -1,17 +1,27 @@
 # Situação: sessão download (ENEM 1)
 
-## RESUMO PARA RETOMAR (21/12/2026, antes do /clear)
+## RESUMO PARA RETOMAR (21/12/2026)
 **Estado:** nada rodando. Tudo commitado e enviado. Nada publicado.
 
-**Próximo passo exato: 2016 2ª aplicação (dez./2016, escolas ocupadas).** A back já criou o tipo de aplicação
-`segunda` (rótulo "2ª aplicação") e gravou os links em `URLS_ATE_2019` (`scripts/comum.py`): `(2016, "segunda", 1, 2)` e
-`(2016, "segunda", 2, 7)`. O teste dela, fora de `data/`, deu D1 CD2: 90 questões (1 alerta) e D2 CD7: 95 questões
-(0 alertas). Falta, nesta ordem:
-1. Extrair em `data/`: `python3 scripts/extrair_prova_regular.py --ano 2016 --dia 1 --caderno 2 --aplicacao segunda`
-   (e `--dia 2 --caderno 7`). Depois estruturar, como nos outros anos.
-2. Importar microdados: `python3 scripts/importar_microdados.py --ano 2016`. Conferir com `git diff data/enem/oficial/`
-   que nenhum arquivo `regular`/`reaplicacao` de 2016 mudou; se mudar, parar e avisar a Roberta.
-3. `python3 scripts/ferramentas/checar.py 2016`, registrar aqui "pronto para correção" com as suspeitas, commit e push.
+**2016 2ª aplicação: extraída e importada, pronta para correção** (21/12). Arquivos: `data/enem/2016/segunda_D1_CD2.json`
+(90 questões) e `segunda_D2_CD7.json` (95), imagens em `data/enem/2016/img/`, oficiais em
+`data/enem/oficial/2016_segunda_D1_CD2.json` e `..._D2_CD7.json`. Não está em `provas_liberadas.txt` (a correção libera).
+- Gabaritos: D1 89 + Q52 anulada (`anulada: true`, sem gabarito); D2 95/95. Nenhuma divergência com os microdados.
+  A resposta falsa "2: A" do gabarito do 2º dia não entrou (o D2 só tem Q91-180).
+- Microdados: 90/90 e 95/95 associadas (códigos CH 337/357, CN 332/352, LC 341/361, MT 346/366). Escala conferida em
+  360 (D1 CH) e 340 (D2 LC/MT) candidatos, erro máx. 0,054. Descartada da nota pelo Inep: D2 Q111.
+- **Falta nota equivalente de CN no D1 (45 questões com `nota_equivalente: null`)**: o importador refaz a escala por
+  amostra a cada execução; nesta vez a de CN saiu imprecisa (38 de 1500 com erro > 1 ponto) e não foi usada. Ela
+  também apagou a escala de CN e as notas de CN da regular 2016; **desfiz isso** (`git checkout` dos 3 arquivos
+  `2016_escala_notas.json`, `2016_regular_D1_CD1.json`, `2016_regular_D2_CD7.json`). Pedido à back em
+  `docs/status/problemas-front-back.md`.
+- Alertas da extração: D1 Q6 (alternativas são 5 mapas, salvas como imagem; texto vazio é esperado); D2 Q176 "fórmula
+  recortada como imagem".
+- Suspeitas do `checar.py 2016` (só 2ª aplic.): D1 Q053 Q070 Q082 (rótulo); D2 Q096 Q136 Q137 Q156 Q158 Q172 Q175
+  (rótulo), Q105 Q151 Q167 (figuras seguidas), Q105 Q151 Q161 Q171 (borda de figura).
+- Outros anos: nenhum arquivo já importado mudou (conferido com `git status`).
+
+**Próximo passo desta área:** nenhum obrigatório. Ver "O que falta de 1998 a 2015" abaixo.
 
 **O que já se sabe da 2016 2ª aplicação** (19/12):
 - Cadernos: D1 **CD2 amarelo** e D2 **CD7 azul**. O CD1 azul não serve: na página do Inep, o link do gabarito dele

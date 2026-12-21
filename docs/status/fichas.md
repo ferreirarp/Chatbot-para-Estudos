@@ -1,15 +1,18 @@
 ## RESUMO PARA RETOMAR (sessão fichas, 21/12/2026; ler antes de continuar)
 
 - **Em andamento:** 2014 terceira aplicação, 2º dia (CD6), id no banco `2014-terceira-D2-CD6`, prova `2014_terceira_D2_CD6`.
-  Prontos: lote 1 (Q91-95, inglês e espanhol; chaves `"91-ingles"`, `"91-espanhol"`) e lote 2 (Q96-105) = 20 fichas.
-  **Próximo passo:** lote 3 (Q106-115) com `python3 scripts/fichas_enem/ver.py 2014-terceira-D2-CD6 106 115`;
-  depois Q116-135 (Linguagens) e Q136-180 (Matemática), 10 por lote.
+  Prontos: lote 1 (Q91-95, inglês e espanhol; chaves `"91-ingles"`, `"91-espanhol"`), lote 2 (Q96-105) e lote 3
+  (Q106-115) = 30 fichas.
+  **Próximo passo:** lote 4 (Q116-125) com `python3 scripts/fichas_enem/ver.py 2014-terceira-D2-CD6 116 125`;
+  depois Q126-135 (Linguagens) e Q136-180 (Matemática), 10 por lote. Texto original: PDF do INEP baixado com
+  `baixar()` (`scripts/comum.py`, chave `(2014, "terceira", 2, 6)`), para conferir alternativas e figuras.
 - Arquivo comum: `scripts/fichas_enem/r2014ter_D2_comum.py` (só Plataforma Assaad, "Questão NN caderno cinza ENEM 2014
   terceira aplicação 2° Dia"; Agatha quando aparece; o Descomplica não cobre a 3ª aplicação). Exporta ING, ESP, POR, MAT.
-  Lotes: `r2014ter_D2_lote01_Q091_095_LE.py`, `r2014ter_D2_lote02_Q096_105.py`. Artes: definir `ARTES = "Artes"` no lote.
-- Verificador (`python3 scripts/comentarios.py`): **5120 fichas, 0 erro** (21/12). **Nada publicado.** Tudo commitado.
+  Lotes: `r2014ter_D2_lote01_Q091_095_LE.py`, `r2014ter_D2_lote02_Q096_105.py`, `r2014ter_D2_lote03_Q106_115.py`. Artes: definir `ARTES = "Artes"` no lote;
+  Educação Física: `EF = "Educação Física"` (conteúdo "Estudo das práticas corporais").
+- Verificador (`python3 scripts/comentarios.py`): **5130 fichas, 0 erro** (21/12, após o lote 3). **Nada publicado.** Tudo commitado.
 - Banco de fichas 2014-2015: 2015 completo (4 provas); 2014 regular D1 90 e D2 95; reaplicação D1 90 e D2 95;
-  terceira D1 90; terceira D2 20 de 95.
+  terceira D1 90; terceira D2 30 de 95.
 - Ordem depois de 2014: 2013, 2012, 2011 (regular e reaplicação), 2010 e 2009 (ver `docs/plano.md`).
   Ao fazer 2011 2ª aplicação D2 Q163: gabarito trocado de B (oficial) para **D** (decisão da Roberta, 20/12; 1/4: mesma
   altura e raio dobrado → volume 4 vezes maior). A ficha deve explicar ao aluno que o oficial era B, que a conta dá D e que
@@ -18,7 +21,7 @@
 ### Letra não confirmada nas fontes (`sem_letra=True`; resposta refeita por dois caminhos)
 - 2014 terceira D1: Q7, Q13, Q19, Q37, Q39, Q40, Q45 (dois resumos da mesma página se contradizem), Q78 (o resumo parecia
   marcar D; oficial C), Q83, Q85.
-- 2014 terceira D2: 91, 93 e 95 (inglês); 92, 93 e 94 (espanhol); 97, 99, 101, 102, 104.
+- 2014 terceira D2: 91, 93 e 95 (inglês); 92, 93 e 94 (espanhol); 97, 99, 101, 102, 104, 107, 111, 114.
 - Vários textos de espanhol da terceira D2 já tinham saído em provas PPL de 2012 e 2013: os sites mostram as duas versões;
   só vale a página que identifica a questão como da 3ª aplicação de 2014.
 - 2014 regular D2: Q116 e Q173. 2014 reaplicação D2: Q119. 2015 regular D2: 95-esp, 105, 107, 109-112, 126, 129, 131, 154,
@@ -35,7 +38,8 @@
 - Reaplicação D2: Q171 (Descomplica A; oficial E). Títulos do Descomplica com número trocado (endereço e texto certos): Q108,
   Q158, Q168, Q175, Q177.
 - Terceira D1: Q87 (a ficha avisa que carnes em decomposição também formam aminas, básicas; a questão parte de ácidos).
-  Terceira D2: Q98 (um site atribui a obra a Duchamp; a prova credita Max Ernst).
+  Terceira D2: Q98 (um site atribui a obra a Duchamp; a prova credita Max Ernst); Q110 (a prova traz "entre a saia",
+  provavelmente "entre e saia"; a ficha não usa o trecho; nota só na análise do professor).
 - Distratores sem origem achada (a ficha diz isso):
   - Regular D2: Q136 B; Q137 A, E; Q147 B, C, E; Q149 A, D; Q150 B; Q151 C; Q153 C, D, E; Q155 C, D, E; Q159 A, B, E;
     Q162 D; Q163 A; Q164 C, E; Q165 B, E; Q167 A-D; Q169 A, B; Q170 B, C; Q175 B; Q179 A, C, D.
@@ -46,9 +50,19 @@
 ### Comentários de redação
 - Escritos (46, todos `revisado: false`): 1998 a 2026 (regular; reaplicação 2010-2025; 2025 Belém). Scripts:
   `scripts/fichas_enem/redacao_1998_2006.py`, `redacao_2007_2014.py`.
-- Revisados pela sessão de revisão: 2001-2026. **Falta a revisão de 1998, 1999 e 2000** (pedido feito em `revisao.md`, 19/12).
+- Revisados pela sessão de revisão: 2001-2026. 1998-2000 revisados em 21/12 (3 ajustes pedidos abaixo; 1999 sem ajuste).
 - Os 9 ajustes pedidos pela revisão estão **feitos**: 7 palavras-chave de 2007-2014 (commit d46747f) e 2003 ("regras desse
   jogo" → imagem do "jogo" do texto 3) e 2005 (palavra-chave "direitos" tirada) (commit 4a3c39a).
+- **Pedido da revisão (21/12/2026), 1998** — ajustar em `redacao_1998_2006.py` (o JSON é gerado pelo script):
+  1. `entender_o_tema`: "construir o texto com suas próprias palavras e pedir um **título**" → "... e dar um **título**"
+     (quem pede é a prova; o aluno dá o título).
+  2. `professor`: "A prova de 1998 não pedia proposta de intervenção; ..." está incorreto como está. O enunciado não pedia,
+     mas a competência V da matriz de 1998-2008 (`data/matrizes/enem1998.json`) já tratava de "propostas de intervenção
+     solidária na realidade". Sugestão: "O enunciado de 1998 não pedia proposta de intervenção de forma explícita, mas a
+     competência V da matriz da época já tratava de propostas de intervenção solidária na realidade; o exemplo acima segue
+     os cinco elementos cobrados hoje."
+- **Pedido da revisão (21/12/2026), 2000** — em `redacao_1998_2006.py`, `entender_o_tema`: "um menino de 13 anos vendendo
+  balas no semáforo" → "um menino de 13 anos vendendo balas a motoristas numa esquina" (o texto 3 não fala em semáforo).
 - 2008: o tema é resumo nosso (a prova não tem tema escrito); o comentário diz isso. 2006: textos numerados 1-4 por nós.
 - Depois de gravar um comentário: `python3 scripts/redacao/empacotar.py` (atualiza `data/redacao/redacao.js`).
 

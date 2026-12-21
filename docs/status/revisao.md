@@ -5,10 +5,9 @@ página) está no git: `git show 3e3fe00:docs/status/revisao.md`.
 
 ## RESUMO PARA RETOMAR (21/12/2026)
 
-- **Próximo trabalho:** revisar os comentários de redação de **1998, 1999 e 2000**, que já foram entregues
-  pela sessão de fichas (`data/redacao/comentarios/`, gerados por `scripts/fichas_enem/redacao_1998_2006.py`;
-  `auditar_redacao.py` dá "ok" nos três). Mesmo método dos outros anos (ver "Como revisar redação").
-- **Comentários de redação:** 43 revisados (2001 a 2026). 5 corrigidos direto no JSON em 18/12 (2015-2026,
+- **Feito (21/12):** revisão dos comentários de redação de **1998, 1999 e 2000**; 3 ajustes pedidos à sessão de fichas (seção própria abaixo). Falta conferir quando ela aplicar
+  (rodar `auditar_redacao.py` e ler os três trechos).
+- **Comentários de redação:** 46 revisados (1998 a 2026). 5 corrigidos direto no JSON em 18/12 (2015-2026,
   que não são gerados por script). Os 9 ajustes pedidos à sessão de fichas para 2003-2014 (palavras-chave
   interpretativas e a frase "regras desse jogo" de 2003) **já foram aplicados** por ela (conferido em 21/12;
   `auditar_redacao.py` agora dá 6 apontamentos, todos mantidos de propósito: 2003 "regras do jogo",
@@ -27,6 +26,10 @@ página) está no git: `git show 3e3fe00:docs/status/revisao.md`.
 - **Publicar:** só depois da revisão completa e com o sim da Roberta (CLAUDE.md). Nada desta sessão foi
   publicado desde 14/12 (página versão 76). O que espera o sim: as 4 provas acima, 2015 inteiro e os 43
   comentários de redação (a página ainda não tem tela de redação).
+- **Decisão da Roberta (21/12/2026): não publicar os 46 comentários de redação** (1998-2026) até as três condições:
+  (1) a sessão de fichas aplicar os 3 ajustes de 1998 e 2000 (pedidos em `docs/status/fichas.md`);
+  (2) esta sessão conferir com `auditar_redacao.py` e ler os três trechos; (3) a página ter a tela de redação.
+  Mesmo com as três cumpridas, publicar só com o sim dela.
 - **Pendente de decisão de outras áreas** (não fazer aqui): nível de dificuldade só no final (decisão em
   `docs/plano.md`); problemas de banco e de scripts estão em `docs/status/problemas-front-back.md`.
 
@@ -72,6 +75,26 @@ página) está no git: `git show 3e3fe00:docs/status/revisao.md`.
    os textos motivadores. Números e citações atribuídos aos textos: conferir no arquivo da proposta.
 3. Fatos dos repertórios: conhecimento geral; o que for duvidoso, WebSearch (Firecrawl esgotado).
 4. Corrigir conforme a regra acima (JSON + `empacotar.py`, ou pedido à sessão de fichas). Registrar aqui.
+
+## Revisão dos comentários de redação 1998-2000 (21/12/2026)
+
+Método de 2001-2026: `auditar_redacao.py` ("ok" nos três), leitura contra a proposta e cada texto motivador, leis
+conferidas pelo conhecimento geral. Comentários gerados por `redacao_1998_2006.py`: ajustes pedidos em
+`docs/status/fichas.md` (não editei o JSON). Links: nenhum testado (rede bloqueia planalto e tse).
+
+- **1998 (Viver e aprender): 2 ajustes pedidos.** (1) "pedir um título" → "dar um título". (2) Nota ao professor dizia que
+  a prova de 1998 não pedia proposta de intervenção; a competência V da matriz 1998-2008 já tratava de "propostas de
+  intervenção solidária na realidade" (`data/matrizes/enem1998.json`), então a frase foi reescrita no pedido. Conferidos
+  sem erro: canção de Gonzaguinha; CF art. 205 (fins da educação); LDB art. 37 (EJA; o trecho "aprendizagem ao longo da
+  vida" é da redação atual, e o comentário diz isso).
+- **1999 (Cidadania e participação social): sem ajuste.** Conferidos: tirinha de Henfil (fala e asas no 4º quadro, como
+  na transcrição), protagonismo juvenil (texto 2), depoimentos (texto 3), "proposta de ação social" pedida no enunciado;
+  CF art. 1º, parágrafo único; Estatuto da Juventude (Lei 12.852, 5/8/2013; 15 a 29 anos; participação nos arts. 4º a 6º).
+- **2000 (Direitos da criança e do adolescente): 1 ajuste pedido.** O comentário diz que A.J. vende balas "no semáforo";
+  o texto 3 diz "para os motoristas" numa esquina. Conferidos sem erro: charge de Angeli, art. 227 (como no texto 2),
+  texto de Dimenstein; ECA (Lei 8.069, 13/7/1990) art. 131 (Conselho Tutelar); LDB art. 4º, I (4 a 17 anos, redação
+  atual, e a nota ao professor avisa).
+- **Resultado:** 3 comentários revisados, 3 ajustes pedidos à sessão de fichas (2 em 1998, 1 em 2000). Nada publicado.
 
 ## Pontos a conferir relatados nas revisões (não resolvidos; as fichas já registram)
 
