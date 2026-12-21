@@ -18878,5 +18878,26 @@
     },
     "atualizado": "2026-12-21",
     "nota": "correção 2006: as 5 alternativas estavam coladas no fim do enunciado e o campo alternativas vinha vazio"
+  },
+  "2005-regular-D1-CD1-Q026": {
+    "campos": {
+      "enunciado": "Podemos estimar o consumo de energia elétrica de uma casa considerando as principais fontes desse consumo.\nPense na situação em que apenas os aparelhos que constam da tabela abaixo fossem utilizados diariamente da\nmesma forma.\nTabela: A tabela fornece a potência e o tempo efetivo\nde uso diário de cada aparelho doméstico.\nAparelho | Potência (KW) | Tempo de uso diário (horas)\nAr condicionado | 1,5 | 8\nChuveiro elétrico | 3,3 | 1/3\nFreezer | 0,2 | 10\nGeladeira | 0,35 | 10\nLâmpadas | 0,10 | 6\nSupondo que o mês tenha 30 dias e que o custo de 1 KWh é de R$ 0,40, o consumo de energia elétrica mensal dessa casa,\né de aproximadamente",
+      "alternativas": {
+        "A": "R$ 135.",
+        "B": "R$ 165.",
+        "C": "R$ 190.",
+        "D": "R$ 210.",
+        "E": "R$ 230."
+      }
+    },
+    "atualizado": "2026-12-21",
+    "nota": "correção 2005: linhas da tabela (Freezer, Geladeira, Lâmpadas) tinham ido para as alternativas B, D, E; tabela e texto ao lado intercalados no enunciado"
+  },
+  "2005-regular-D1-CD1-Q046": {
+    "campos": {
+      "enunciado": "A escrita Braile para cegos é um sistema de símbolos no qual cada caráter é um conjunto de 6 pontos dispostos em\nforma retangular, dos quais pelo menos um se destaca em relação aos demais.\nPor exemplo, a letra A é representada por\n● ·\n· ·\n· ·\nO número total de caracteres que podem ser representados no sistema Braile é"
+    },
+    "atualizado": "2026-12-21",
+    "nota": "correção 2005: os 6 pontos da letra A em Braile vinham como (cid:121); no PDF um ponto é grande (destacado) e cinco pequenos → ● e ·"
   }
 }

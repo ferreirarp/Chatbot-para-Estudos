@@ -23,7 +23,10 @@ Para conferir: `painel.py` agora mostra a imagem inteira da questão (1998-2008)
 **21/12: 2006 conferida, NÃO liberada** (registro no fim): 1 correção à mão (Q049); defeitos de script no item de 21/12
 (2006) em `problemas-front-back.md`.
 
-**Próximo passo exato: corrigir 2005** (depois 2004 ... 1998; `data/enem/<ano>/regular_D1_CD1.json`, fora de
+**21/12: 2005 conferida, NÃO liberada** (registro no fim): 2 correções à mão (Q026, Q046); defeitos de script no item de
+21/12 (2005) em `problemas-front-back.md`.
+
+**Próximo passo exato: corrigir 2004** (depois 2003 ... 1998; `data/enem/<ano>/regular_D1_CD1.json`, fora de
 `provas_liberadas.txt`). Por ano:
 1. Ver à vista todas as imagens de questão (folha de contato). Sem `blocos`, a página mostra a **imagem inteira da questão**
    (o texto fica escondido em "Ver texto extraído"): o recorte é o que o aluno vê. Conferir também os `texto_base`
@@ -121,6 +124,16 @@ Sugestão à redação (não bloqueia): 2001, `descricao` do texto 1 — "pousa 
   `checar.py` e Q044 "alt A desalinhada" ficam: são imagem inteira (padrão da figura e tabela). Para a back: T05 e Q008
   (números de verso/linha intercalados), T52 f2 (linha de texto virou figura por causa do ε), T56 (crédito na figura),
   Q021 (traço no pé); hífen + espaço da Q056 já listado.
+- 21/12: **2005 conferida (não liberada).** O PDF de 2005 não tem a palavra "Questão": cada questão abre com um fio e
+  o número à direita (x0 entre 138 e 148, coluna única). `painel.py` (função `recorte_sem_palavra`) e `comparar_pdf.py`
+  (`sem_cab`, quando há menos de 10 "Questão" no PDF) agora leem esse formato; 2006-2008 continuam com 0 "SEM JANELA".
+  39 imagens inteiras fiéis ao PDF (Q12, Q30, Q35 vistas de perto; Q44 e Q61, "alternativas sem texto", são pinturas e
+  fórmulas que a imagem mostra). 4 textos de apoio vistos. Comparação texto × PDF: só textos compartilhados e Q036 (imagem).
+  Corrigido em `edicoes.json`: **Q026** (linhas Freezer, Geladeira e Lâmpadas da tabela tinham ido para as alternativas
+  B, D, E; enunciado reescrito com a tabela em linhas " | ") e **Q046** (pontos Braile "(cid:121)" → "●" e "·", como no
+  PDF). `checar.py`: Q033 e Q036 "alt desalinhada" são imagem inteira; Q055 cid fica para a back. Para a back: poemas
+  de duas colunas misturados (T01 T20 T58), pedaço de fio no pé (Q014 Q016 Q019 Q023), crédito na figura (T17), hífen +
+  espaço (Q053 A).
 
 ## Propostas para o CLAUDE.md (não editado agora: outras sessões salvam no mesmo branch)
 - Correção só em `edicoes.json` (nunca no JSON de origem); caminho de figura completo dentro da edição; `*_ed1.png` no git.

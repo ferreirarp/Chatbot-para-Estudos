@@ -32,6 +32,17 @@ def recorte_pdf(pdf, n):
                     if re.match(r"(?i)^quest[ãa]o$",w2["text"]) and w2["top"]>w["top"]+5 and ((w2["x0"]<meio)==(w["x0"]<meio)): fim=min(fim,w2["top"]-4)
                 x0,x1=(0,meio+5) if w["x0"]<meio else (meio-5,pg.width)
                 return pg.crop((x0,max(0,w["top"]-8),x1,fim)).to_image(resolution=110).original.convert("RGB")
+    return recorte_sem_palavra(p, n)
+
+def recorte_sem_palavra(p, n, xmin=138, xmax=148):
+    """2005: sem a palavra "Questão"; cada questão abre com um fio e o número à direita dele
+    (x0 entre 138 e 148, coluna única). Recorta do número até o próximo número da página."""
+    for pg in p.pages:
+        cabs=[w for w in pg.extract_words() if w["text"].isdigit() and xmin<w["x0"]<xmax and w["top"]<pg.height-60]
+        for w in cabs:
+            if int(w["text"])==n:
+                fim=min([c["top"]-4 for c in cabs if c["top"]>w["top"]+5]+[pg.height-40])
+                return pg.crop((0,max(0,w["top"]-8),pg.width,fim)).to_image(resolution=90).original.convert("RGB")
 for qid in sys.argv[1:]:
     q=origem(qid); ano=qid[:4]; url=q["fonte"]["prova"].rsplit("/",1)[1]
     esq=recorte_pdf(f".cache/enem/{ano}/{url}", int(qid.split("-")[4][1:4]))
