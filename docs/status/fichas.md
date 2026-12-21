@@ -4,7 +4,7 @@
   Prontos: lote 1 (Q91-100 = 15 fichas: 91-95 inglês e espanhol, chaves `"91-ingles"`/`"91-espanhol"`, e Q96-100)
   lote 2 (Q101-110, `r2013reg_D2_lote02_Q101_110.py`) lote 3 (Q111-120, `..._lote03_Q111_120.py`)
   lote 4 (Q121-130, `..._lote04_Q121_130.py`), lote 5 (Q131-135, `..._lote05_Q131_135.py`; Linguagens completo)
-  e lote 6 (Q136-145, `..._lote06_Q136_145.py`) = **60 de 95**. Comum: `scripts/fichas_enem/r2013reg_D2_comum.py` (mesmo modelo do D1; aceita chaves de língua).
+  lote 6 (Q136-145, `..._lote06_Q136_145.py`) e lote 7 (Q146-155, `..._lote07_Q146_155.py`) = **70 de 95**. Comum: `scripts/fichas_enem/r2013reg_D2_comum.py` (mesmo modelo do D1; aceita chaves de língua).
   Lote: `r2013reg_D2_lote01_Q091_100.py`. PDF: `.cache/enem/2013/2013_PV_impresso_D2_CD7.pdf` (baixado com
   `baixar()`, chave `(2013, "regular", 2, 7)`; não vem com a alternativa marcada, ao contrário do D1). Páginas: inglês
   3-4, espanhol 5-6, Q96 6, Q97-100 7, Q101-135 8-18, Matemática a partir da 19 (Q136-139 p. 19, Q140-143 p. 20).
@@ -37,8 +37,11 @@
   poltronas escuras contadas na figura ampliada, 7 fileiras de 10). Letras de 9 questões lidas no WebSearch; Q143 só
   trouxe a conta (40 km), sem a letra => `sem_letra`. "mediana" só aparece no nome do tópico da taxonomia (igual aos
   lotes anteriores). Verificador após o lote 6: 5344 fichas, 0 erro; manutenção: 587 pendências.
-  **Próximo passo:** lote 7 (Q146-155), páginas 21-24. Sem Firecrawl, a letra só entra se aparecer no WebSearch;
-  senão `sem_letra` e conta refeita.
+  Lote 7 (Q146-155): páginas 21-25 renderizadas e lidas (Q151: figuras D e E ampliadas; D tem o vértice da parábola
+  em (0, 1)); contas refeitas, todas iguais ao gabarito. Letras de 9 questões lidas no WebSearch; Q153 com campo do
+  gabarito em branco na busca => `sem_letra`. Verificador após o lote 7: 5354 fichas, 0 erro; manutenção: 587.
+  **Próximo passo:** lote 8 (Q156-165), a partir da página 25. Sem Firecrawl, a letra só entra se aparecer no
+  WebSearch; senão `sem_letra` e conta refeita.
 - **2013 iniciado (21/12); regular D1 completo:** regular D1 (caderno 1 azul), id `2013-regular-D1-CD1`, prova `2013_regular_D1_CD1`.
   Prontos: lotes 1 a 9 (Q1-90) = **90 de 90, D1 completo** (Q46 em diante é Ciências da Natureza; o comum já trata a área). Arquivo comum `scripts/fichas_enem/r2013reg_D1_comum.py` (chaves em texto;
   Descomplica como recurso principal, com endereço `.../questoes/2013/primeiro-dia/<final visto na busca>`; Assaad
