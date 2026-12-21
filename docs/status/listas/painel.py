@@ -5,10 +5,26 @@ from PIL import Image, ImageDraw
 sys.path.insert(0,"docs/status/listas"); from editar import origem
 SC=sys.argv.pop(1) if len(sys.argv)>1 and sys.argv[1].endswith("/") else "/tmp/painel/"; os.makedirs(SC,exist_ok=True)
 PDFS={}
+def separar_cab(ws):
+    """2007: o PDF traz "Questão11" numa palavra só; separa em "Questão" + "11"."""
+    out = []
+    for w in ws:
+        m = re.fullmatch(r"(?i)(quest[ãa]o)(\d{1,3})", w["text"])
+        if m:
+            out += [dict(w, text=m.group(1)), dict(w, text=m.group(2), x0=w["x0"] + 1)]
+        else:
+            out.append(w)
+    # 2007: o número do cabeçalho fica 2 pt acima de "Questão"; alinha para a ordem de leitura
+    for c in [w for w in out if re.fullmatch(r"(?i)quest[ãa]o", w["text"])]:
+        for w in out:
+            if re.fullmatch(r"\d{1,3}", w["text"]) and 0 < w["x0"] - c["x1"] < 30 and abs(w["top"] - c["top"]) < 5:
+                w["top"] = c["top"]
+    return out
+
 def recorte_pdf(pdf, n):
     p=PDFS.setdefault(pdf,pdfplumber.open(pdf))
     for ip,pg in enumerate(p.pages):
-        ws=pg.extract_words()
+        ws=separar_cab(pg.extract_words())
         for i,w in enumerate(ws[:-1]):
             if re.match(r"(?i)^quest[ãa]o$",w["text"]) and ws[i+1]["text"].lstrip("0")==str(n):
                 meio=pg.width/2; fim=pg.height-40
@@ -19,6 +35,7 @@ def recorte_pdf(pdf, n):
 for qid in sys.argv[1:]:
     q=origem(qid); ano=qid[:4]; url=q["fonte"]["prova"].rsplit("/",1)[1]
     esq=recorte_pdf(f".cache/enem/{ano}/{url}", int(qid.split("-")[4][1:4]))
+    if esq is None: print("sem recorte do PDF:",qid); continue
     figs=[(f"bloco{i}",b["imagem"]) for i,b in enumerate(q.get("blocos") or []) if b.get("tipo")=="figura"]
     if q.get("imagem") and not q.get("blocos"): figs.insert(0,("imagem inteira",q["imagem"]))  # 1998-2008: a página mostra a imagem inteira
     figs+=[(f"alt {k}",v) for k,v in (q.get("alternativas_imagem") or {}).items()]

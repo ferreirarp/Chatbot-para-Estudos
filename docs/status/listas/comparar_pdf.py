@@ -27,6 +27,22 @@ def norm(t):
     t = unicodedata.normalize("NFC", t.translate(LIG)).translate(SUB).lower()
     return t
 
+def separar_cab(ws):
+    """2007: o PDF traz "Questão11" numa palavra só; separa em "Questão" + "11"."""
+    out = []
+    for w in ws:
+        m = re.fullmatch(r"(?i)(quest[ãa]o)(\d{1,3})", w["text"])
+        if m:
+            out += [dict(w, text=m.group(1)), dict(w, text=m.group(2), x0=w["x0"] + 1)]
+        else:
+            out.append(w)
+    # 2007: o número do cabeçalho fica 2 pt acima de "Questão"; alinha para a ordem de leitura
+    for c in [w for w in out if re.fullmatch(r"(?i)quest[ãa]o", w["text"])]:
+        for w in out:
+            if re.fullmatch(r"\d{1,3}", w["text"]) and 0 < w["x0"] - c["x1"] < 30 and abs(w["top"] - c["top"]) < 5:
+                w["top"] = c["top"]
+    return out
+
 
 def tokens(t):
     # separa em palavras de letras/dígitos (hífen e pontuação separam)
@@ -68,7 +84,7 @@ def janelas_pdf(pdf_path):
         por_pag = Counter()
         for ip, pg in enumerate(pdf.pages):
             meio = pg.width / 2
-            ws = pg.extract_words(keep_blank_chars=False, use_text_flow=False, extra_attrs=["fontname", "size"])
+            ws = separar_cab(pg.extract_words(keep_blank_chars=False, use_text_flow=False, extra_attrs=["fontname", "size"]))
             for w in ws:
                 col = 0 if (w["x0"] + w["x1"]) / 2 < meio else 1
                 margem = w["top"] < 70 or w["bottom"] > pg.height - 60
@@ -109,7 +125,7 @@ def janelas_pdf(pdf_path):
             continue  # código do caderno
         if re.fullmatch(r"(?i)(mene|\d{4}|enem\d{4}|enen\d{4}|2202)+", t) and len(t) >= 4 and not t.isdigit() or t in ("MENE", "2202"):
             continue  # marca-d'água do fundo ("ENEM2026ENEM2026...", em 2022 espelhada: "MENE 2202")
-        if margem and norm(t) in mobilia:
+        if margem and norm(t) in mobilia and not CAB.match(t):  # 2007: "Questão" no alto da página
             continue
         atual[1].append(t)
     return janelas

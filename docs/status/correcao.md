@@ -17,7 +17,10 @@ dos textos de apoio, espaços em créditos, hífen + espaço, "(cid:", fio no p�
 anos (2007 → 1998), juntar os defeitos de script num pedido só à back, e liberar 1998-2008 juntos depois do conserto.
 Para conferir: `painel.py` agora mostra a imagem inteira da questão (1998-2008); detectores de texto no registro de 21/12.
 
-**Próximo passo exato: corrigir 2007** (depois 2006 ... 1998; `data/enem/<ano>/regular_D1_CD1.json`, fora de
+**21/12: 2007 conferida, NÃO liberada** (registro no fim): 1 correção à mão (Q048); defeitos de script no item de 21/12
+(2007) em `problemas-front-back.md`.
+
+**Próximo passo exato: corrigir 2006** (depois 2005 ... 1998; `data/enem/<ano>/regular_D1_CD1.json`, fora de
 `provas_liberadas.txt`). Por ano:
 1. Ver à vista todas as imagens de questão (folha de contato). Sem `blocos`, a página mostra a **imagem inteira da questão**
    (o texto fica escondido em "Ver texto extraído"): o recorte é o que o aluno vê. Conferir também os `texto_base`
@@ -100,6 +103,14 @@ Sugestão à redação (não bloqueia): 2001, `descricao` do texto 1 — "pousa 
   impossível por `edicoes.json`): T12 (soneto com números de verso intercalados), T22 (crédito partido entre figura e texto),
   créditos dentro das figuras de T01 T30 T35 T48, Q006 Q047 Q055 Q020 (espaço faltando em créditos), Q020 Q061 (hífen +
   espaço), Q007 (marcador "(cid:377)"; o aluno vê), Q034 (fio no pé).
+- 21/12: **2007 conferida (não liberada).** Ferramentas ajustadas: `comparar_pdf.py` e `painel.py` agora leem o cabeçalho
+  de 2007 ("Questão11" colado; "Questão" no alto da página, que o comparador descartava como cabeçalho de página; número
+  2 pt acima da palavra). Comparação texto × PDF: só textos compartilhados e títulos com letras dobradas no próprio PDF
+  ("ÁÁllccooooll"). 31 imagens inteiras fiéis ao PDF, com o traço no pé (back). 8 textos de apoio vistos ao lado da página.
+  Corrigido em `edicoes.json`: **Q048** nota de rodapé "“Torta II”1" e "1Torta II" → "¹" (único caso em 1998-2008). Q002
+  (alternativas A e B vazias no texto) fica: são pinturas e a página mostra a imagem inteira. Para a back: traço no pé (26
+  questões + T58), T27 (poema de duas colunas misturado), créditos em T23 T35 T45 T58; hífen + espaço já listado (Q017
+  Q021 Q022 só-texto).
 
 ## Propostas para o CLAUDE.md (não editado agora: outras sessões salvam no mesmo branch)
 - Correção só em `edicoes.json` (nunca no JSON de origem); caminho de figura completo dentro da edição; `*_ed1.png` no git.
