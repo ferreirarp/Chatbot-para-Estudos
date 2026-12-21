@@ -19101,5 +19101,241 @@
     },
     "atualizado": "2026-12-21",
     "nota": "correção 21/12: faltava a figura comum às questões 5 e 6 (recortada do PDF, com o crédito em texto)"
+  },
+  "2010-regular-D2-CD7-Q100": {
+    "campos": {
+      "alternativas": {
+        "A": "Romero Brito. “Gisele e Tom”.",
+        "B": "Andy Warhol. “Michael Jackson”.",
+        "C": "Funny Filez. “Monabean”.",
+        "D": "Andy Warhol. “Marlyn Monroe”.",
+        "E": "Pablo Picasso. “Retrato de Jaqueline Roque com as Mãos Cruzadas”."
+      },
+      "alternativas_imagem": {
+        "A": "data/enem/2010/img/blocos/regular_D2_CD7_Q100_altA_ed1.png",
+        "B": "data/enem/2010/img/blocos/regular_D2_CD7_Q100_altB_ed1.png",
+        "C": "data/enem/2010/img/blocos/regular_D2_CD7_Q100_altC_ed1.png",
+        "D": "data/enem/2010/img/blocos/regular_D2_CD7_Q100_altD_ed1.png",
+        "E": "data/enem/2010/img/blocos/regular_D2_CD7_Q100_altE_ed1.png"
+      }
+    },
+    "atualizado": "2026-12-21",
+    "nota": "correção 21/12: imagens das alternativas recortadas de novo (sem a legenda e sem pedaço da imagem vizinha); legendas em texto"
+  },
+  "2010-regular-D2-CD7-Q108": {
+    "campos": {
+      "blocos": [
+        {
+          "tipo": "texto",
+          "texto": "Texto I"
+        },
+        {
+          "tipo": "figura",
+          "imagem": "data/enem/2010/img/blocos/regular_D2_CD7_Q108_f1.png",
+          "motivo": "figura"
+        },
+        {
+          "tipo": "texto",
+          "texto": "Época. 12 out. 2009 (adaptado)."
+        },
+        {
+          "tipo": "figura",
+          "imagem": "data/enem/2010/img/blocos/regular_D2_CD7_Q108_f3.png",
+          "motivo": "figura"
+        },
+        {
+          "tipo": "texto",
+          "texto": "A capa da revista Época de 12 de outubro de 2009 traz\num anúncio sobre o lançamento do livro digital no Brasil.\nJá o texto II traz informações referentes à abrangência de\nacessibilidade das tecnologias de comunicação e informação\nnas diferentes regiões do país. A partir da leitura dos dois\ntextos, infere-se que o advento do livro digital no Brasil"
+        }
+      ]
+    },
+    "atualizado": "2026-12-21",
+    "nota": "correção 21/12: tirado um recorte em branco entre a capa e o crédito"
+  },
+  "2010-regular-D2-CD7-Q121": {
+    "campos": {
+      "alternativas": {
+        "A": "“A Academia (Brasileira de Letras) encara essa aprovação como um marco histórico. Inscreve-se, finalmente, a Língua Portuguesa no rol daquelas que conseguiram beneficiar-se há mais tempo da unificação de seu sistema de grafar, numa demonstração de consciência da política do idioma e de maturidade na defesa, difusão e ilustração da língua da Lusofonia.” SANDRONI, C. Presidente da ABL. Disponível em: http://www.academia.org.br. Acesso em: 10 nov. 2008.",
+        "B": "“Acordo ortográfico? Não, obrigado. Sou contra. Visceralmente contra. Filosoficamente contra. Linguisticamente contra. Eu gosto do “c” do “actor” e o “p” de “cepticismo”. Representam um património, uma pegada etimológica que faz parte de uma identidade cultural. A pluralidade é um valor que deve ser estudado e respeitado. Aceitar essa aberração significa apenas que a irmandade entre Portugal e o Brasil continua a ser a irmandade do atraso.” COUTINHO, J. P. Folha de São Paulo. Ilustrada. 28 set. 2008, E1 (adaptado).",
+        "C": "“Há um conjunto de necessidades políticas e econômicas com vista à internacionalização do português como identidade e marca econômica.” “É possível que o (Fernando) Pessoa, como produto de exportação, valha mais do que a PT (Portugal Telecom). Tem um valor econômico único.” RIBEIRO, J. A. P. Ministro da Cultura de Portugal. Disponível em: http://ultimahora.publico.clix.pt. Acesso em: 10 nov. 2008.",
+        "D": "“É um acto cívico batermo-nos contra o Acordo Ortográfico.” “O acordo não leva a unidade nenhuma.” “Não se pode aplicar na ordem interna um instrumento que não está aceito internacionalmente” e nem assegura “a defesa da língua como património, como prevê a Constituição nos artigos 9º e 68º.” MOURA, V. G. Escritor e eurodeputado. Disponível em: www.mundoportugues.org. Acesso em: 10 nov. 2008.",
+        "E": "“Se é para ter uma lusofonia, o conceito [unificação da língua] deve ser mais abrangente e temos de estar em paridade. Unidade não significa que temos que andar todos ao mesmo passo. Não é necessário que nos tornemos homogéneos. Até porque o que enriquece a língua portuguesa são as diversas literaturas e formas de utilização.” RODRIGUES, M. H. Presidente do Instituto Português do Oriente, sediado em Macau. Disponível em: http://taichungpou.blogspot.com. Acesso em: 10 nov. 2008 (adaptado)."
+      },
+      "alternativas_imagem": {}
+    },
+    "atualizado": "2026-12-21",
+    "nota": "correção 21/12: alternativa B em texto (era recorte), como as outras"
+  },
+  "2010-regular-D2-CD7-Q153": {
+    "campos": {
+      "alternativas": {
+        "A": "I, pela relação área/capacidade de armazenamento de 1/3.",
+        "B": "I, pela relação área/capacidade de armazenamento de 4/3.",
+        "C": "II, pela relação área/capacidade de armazenamento de 3/4.",
+        "D": "III, pela relação área/capacidade de armazenamento de 2/3.",
+        "E": "III, pela relação área/capacidade de armazenamento de 7/12."
+      },
+      "alternativas_imagem": {}
+    },
+    "atualizado": "2026-12-21",
+    "nota": "correção 21/12: alternativas conferidas no PDF (B-E eram recortes deslocados, com a fração de uma e o começo da outra)"
+  },
+  "2010-regular-D2-CD7-Q152": {
+    "campos": {
+      "blocos": [
+        {
+          "tipo": "texto",
+          "texto": "Um satélite de telecomunicações, t minutos após ter\natingido sua órbita, está a r quilômetros de distância\ndo centro da Terra. Quando r assume seus valores\nmáximo e mínimo, diz-se que o satélite atingiu o apogeu\ne o perigeu, respectivamente. Suponha que, para esse\nsatélite, o valor de r em função de t seja dado por"
+        },
+        {
+          "tipo": "figura",
+          "imagem": "data/enem/2010/img/blocos/regular_D2_CD7_Q152_ed1.png",
+          "motivo": "figura"
+        },
+        {
+          "tipo": "texto",
+          "texto": "Um cientista monitora o movimento desse satélite para\ncontrolar o seu afastamento do centro da Terra. Para\nisso, ele precisa calcular a soma dos valores de r, no\napogeu e no perigeu, representada por S.\nO cientista deveria concluir que, periodicamente, S\natinge o valor de"
+        }
+      ],
+      "enunciado": "Um satélite de telecomunicações, t minutos após ter\natingido sua órbita, está a r quilômetros de distância\ndo centro da Terra. Quando r assume seus valores\nmáximo e mínimo, diz-se que o satélite atingiu o apogeu\ne o perigeu, respectivamente. Suponha que, para esse\nsatélite, o valor de r em função de t seja dado por\nUm cientista monitora o movimento desse satélite para\ncontrolar o seu afastamento do centro da Terra. Para\nisso, ele precisa calcular a soma dos valores de r, no\napogeu e no perigeu, representada por S.\nO cientista deveria concluir que, periodicamente, S\natinge o valor de"
+    },
+    "atualizado": "2026-12-21",
+    "nota": "correção 21/12: fórmula r(t) recortada inteira (estava partida entre texto e figura)"
+  },
+  "2010-regular-D2-CD7-Q148": {
+    "campos": {
+      "blocos": [
+        {
+          "tipo": "texto",
+          "texto": "O gráfico a seguir apresenta o gasto militar dos Estados\nUnidos, no período de 1988 a 2006."
+        },
+        {
+          "tipo": "figura",
+          "imagem": "data/enem/2010/img/blocos/regular_D2_CD7_Q148_ed1.png",
+          "motivo": "figura"
+        },
+        {
+          "tipo": "texto",
+          "texto": "Almanaque Abril 2008. Editora Abril."
+        },
+        {
+          "tipo": "texto",
+          "texto": "Com base no gráfico, o gasto militar no início da guerra\nno Iraque foi de"
+        }
+      ],
+      "enunciado": "O gráfico a seguir apresenta o gasto militar dos Estados\nUnidos, no período de 1988 a 2006.\nAlmanaque Abril 2008. Editora Abril.\nCom base no gráfico, o gasto militar no início da guerra\nno Iraque foi de"
+    },
+    "atualizado": "2026-12-21",
+    "nota": "correção 21/12: crédito tirado da figura e passado para texto"
+  },
+  "2010-regular-D2-CD7-Q165": {
+    "campos": {
+      "blocos": [
+        {
+          "tipo": "texto",
+          "texto": "Nos processos industriais, como na indústria de cerâmica,\né necessário o uso de fornos capazes de produzir elevadas\ntemperaturas e, em muitas situações, o tempo de elevação\ndessa temperatura deve ser controlado, para garantir a\nqualidade do produto final e a economia no processo.\nEm uma indústria de cerâmica, o forno é programado\npara elevar a temperatura ao longo do tempo de acordo com a função"
+        },
+        {
+          "tipo": "figura",
+          "imagem": "data/enem/2010/img/blocos/regular_D2_CD7_Q165_ed1.png",
+          "motivo": "figura"
+        },
+        {
+          "tipo": "texto",
+          "texto": "em que T é o valor da temperatura atingida pelo forno,\nem graus Celsius, e t é o tempo, em minutos, decorrido\ndesde o instante em que o forno é ligado.\nUma peça deve ser colocada nesse forno quando a\ntemperatura for 48 °C e retirada quando a temperatura for\n200 °C.\nO tempo de permanência dessa peça no forno é, em\nminutos, igual a"
+        }
+      ],
+      "enunciado": "Nos processos industriais, como na indústria de cerâmica,\né necessário o uso de fornos capazes de produzir elevadas\ntemperaturas e, em muitas situações, o tempo de elevação\ndessa temperatura deve ser controlado, para garantir a\nqualidade do produto final e a economia no processo.\nEm uma indústria de cerâmica, o forno é programado\npara elevar a temperatura ao longo do tempo de acordo com a função\nem que T é o valor da temperatura atingida pelo forno,\nem graus Celsius, e t é o tempo, em minutos, decorrido\ndesde o instante em que o forno é ligado.\nUma peça deve ser colocada nesse forno quando a\ntemperatura for 48 °C e retirada quando a temperatura for\n200 °C.\nO tempo de permanência dessa peça no forno é, em\nminutos, igual a"
+    },
+    "atualizado": "2026-12-21",
+    "nota": "correção 21/12: função T(t) recortada inteira (estava partida em dois recortes, com 'com a função' dentro)"
+  },
+  "2010-regular-D2-CD7-Q167": {
+    "campos": {
+      "blocos": [
+        {
+          "tipo": "texto",
+          "texto": "O gráfico apresenta a quantidade de gols marcados\npelos artilheiros das Copas do Mundo desde a Copa de\n1930 até a de 2006.\nQuantidades de Gols dos Artilheiros das Copas do Mundo"
+        },
+        {
+          "tipo": "figura",
+          "imagem": "data/enem/2010/img/blocos/regular_D2_CD7_Q167_ed1.png",
+          "motivo": "figura"
+        },
+        {
+          "tipo": "texto",
+          "texto": "Disponível em: http://www.suapesquisa.com. Acesso em: 23 abr. 2010 (adaptado).\nA partir dos dados apresentados, qual a mediana das\nquantidades de gols marcados pelos artilheiros das\nCopas do Mundo?"
+        }
+      ],
+      "enunciado": "O gráfico apresenta a quantidade de gols marcados\npelos artilheiros das Copas do Mundo desde a Copa de\n1930 até a de 2006.\nQuantidades de Gols dos Artilheiros das Copas do Mundo\nDisponível em: http://www.suapesquisa.com. Acesso em: 23 abr. 2010 (adaptado).\nA partir dos dados apresentados, qual a mediana das\nquantidades de gols marcados pelos artilheiros das\nCopas do Mundo?"
+    },
+    "atualizado": "2026-12-21",
+    "nota": "correção 21/12: 2ª linha do título ('das Copas do Mundo') passada para o texto; gráfico recortado sem ela"
+  },
+  "2010-regular-D2-CD7-Q180": {
+    "campos": {
+      "blocos": [
+        {
+          "tipo": "texto",
+          "texto": "Para conseguir chegar a um número recorde de\nprodução de ovos de Páscoa, as empresas brasileiras\ncomeçam a se planejar para esse período com um ano\nde antecedência. O gráfico a seguir mostra o número\nde ovos de Páscoa produzidos no Brasil no período de\n2005 a 2009."
+        },
+        {
+          "tipo": "figura",
+          "imagem": "data/enem/2010/img/blocos/regular_D2_CD7_Q180_ed1.png",
+          "motivo": "figura"
+        },
+        {
+          "tipo": "texto",
+          "texto": "Revista Veja. São Paulo: Abril, ed. 2107, nº 14, ano 42."
+        },
+        {
+          "tipo": "texto",
+          "texto": "De acordo com o gráfico, o biênio que apresentou maior\nprodução acumulada foi"
+        }
+      ],
+      "enunciado": "Para conseguir chegar a um número recorde de\nprodução de ovos de Páscoa, as empresas brasileiras\ncomeçam a se planejar para esse período com um ano\nde antecedência. O gráfico a seguir mostra o número\nde ovos de Páscoa produzidos no Brasil no período de\n2005 a 2009.\nRevista Veja. São Paulo: Abril, ed. 2107, nº 14, ano 42.\nDe acordo com o gráfico, o biênio que apresentou maior\nprodução acumulada foi"
+    },
+    "atualizado": "2026-12-21",
+    "nota": "correção 21/12: crédito tirado do gráfico e passado para texto"
+  },
+  "2010-regular-D2-CD7-Q168": {
+    "campos": {
+      "blocos": [
+        {
+          "tipo": "texto",
+          "texto": "Em um casamento, os donos da festa serviam champanhe\naos seus convidados em taças com formato de um\nhemisfério (Figura 1), porém um acidente na cozinha\nculminou na quebra de grande parte desses recipientes.\nPara substituir as taças quebradas, utilizou-se um outro\ntipo com formato de cone (Figura 2). No entanto, os\nnoivos solicitaram que o volume de champanhe nos dois\ntipos de taças fosse igual."
+        },
+        {
+          "tipo": "figura",
+          "imagem": "data/enem/2010/img/blocos/regular_D2_CD7_Q168_f1.png",
+          "motivo": "figura"
+        },
+        {
+          "tipo": "texto",
+          "texto": "Considere:"
+        },
+        {
+          "tipo": "figura",
+          "imagem": "data/enem/2010/img/blocos/regular_D2_CD7_Q168_f3.png",
+          "motivo": "figura"
+        },
+        {
+          "tipo": "texto",
+          "texto": "e"
+        },
+        {
+          "tipo": "figura",
+          "imagem": "data/enem/2010/img/blocos/regular_D2_CD7_Q168_f2.png",
+          "motivo": "figura"
+        },
+        {
+          "tipo": "texto",
+          "texto": "Sabendo que a taça com o formato de hemisfério é\nservida completamente cheia, a altura do volume de\nchampanhe que deve ser colocado na outra taça, em\ncentímetros, é de"
+        }
+      ],
+      "enunciado": "Em um casamento, os donos da festa serviam champanhe\naos seus convidados em taças com formato de um\nhemisfério (Figura 1), porém um acidente na cozinha\nculminou na quebra de grande parte desses recipientes.\nPara substituir as taças quebradas, utilizou-se um outro\ntipo com formato de cone (Figura 2). No entanto, os\nnoivos solicitaram que o volume de champanhe nos dois\ntipos de taças fosse igual.\nConsidere:\ne\nSabendo que a taça com o formato de hemisfério é\nservida completamente cheia, a altura do volume de\nchampanhe que deve ser colocado na outra taça, em\ncentímetros, é de"
+    },
+    "atualizado": "2026-12-21",
+    "nota": "correção 21/12: o 'e' entre as duas fórmulas era um recorte no fim; virou texto no lugar certo"
   }
 }
