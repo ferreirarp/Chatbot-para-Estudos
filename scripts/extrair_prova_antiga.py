@@ -36,6 +36,8 @@ import pdfplumber
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import extrair_prova_regular as E  # noqa: E402
 import estruturar_questoes as ES  # noqa: E402  (textos compartilhados, como em 2009+)
+ES.CREDITO_FORA = True  # crédito colado na figura dos textos de apoio vira texto (pedido de 21/12)
+ES.FIO_DE_TABELA_NAO_E_FRACAO = True  # borda de célula não é traço de fração (2007 T23)
 from comum import CACHE, RAIZ  # noqa: E402
 
 URL_PROVA = "https://download.inep.gov.br/educacao_basica/enem/provas/{ano}/{ano}_amarela.pdf"

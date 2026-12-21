@@ -42,6 +42,14 @@ ESPACO = 0.15        # intervalo máximo (fração do corpo da letra) que ainda 
 MODO_ESPACO = "relativo"
 FOLGA = 3.0           # pontos de margem em volta de cada recorte
 JUNTAR = 8.0          # objetos mais próximos que isso viram um recorte só
+# 1998-2008 (ligado por extrair_prova_antiga.py; decisão da Roberta: crédito é texto, não figura): a
+# linha de crédito colada na borda de baixo ou de cima de uma figura sai do recorte e vira texto
+CREDITO_FORA = False
+# 1998-2008 (também ligado por extrair_prova_antiga.py): traço que encosta, na mesma altura, em outro traço
+# é borda de célula de tabela, não traço de fração (2007 T23: "38.962" sobre "20, n.º 5," do crédito)
+FIO_DE_TABELA_NAO_E_FRACAO = False
+RE_CREDITO = re.compile(r"adapta|Fonte:|Dispon[ií]vel|Acesso em|Internet:|\bIn:|Minist[ée]rio|[,/]\s?(?:19|20)\d{2}\b"
+                        r"|\bvol\.|n\.\s?º|\bp\.\s?\d|\bpp\.\s?\d")
 
 SOBRESCRITO = str.maketrans("0123456789+-−=()niaxyboc", "⁰¹²³⁴⁵⁶⁷⁸⁹⁺⁻⁻⁼⁽⁾ⁿⁱᵃˣʸᵇᵒᶜ")
 SUBSCRITO = str.maketrans("0123456789+-−=()aeoxhklmnpstrijuv", "₀₁₂₃₄₅₆₇₈₉₊₋₋₌₍₎ₐₑₒₓₕₖₗₘₙₚₛₜᵣᵢⱼᵤᵥ")
@@ -127,6 +135,10 @@ def _fracoes(pg, r, chars):
     for o in tracos:
         # fração dentro de fração: nenhuma delas vira texto (fica o recorte)
         if any(t is not o and t["x0"] < o["x1"] and o["x0"] < t["x1"] and abs(t["top"] - o["top"]) < 15 for t in tracos):
+            continue
+        if FIO_DE_TABELA_NAO_E_FRACAO and any(
+                t is not o and t["bottom"] - t["top"] < 1.5 and abs(t["top"] - o["top"]) < 0.5
+                and (abs(t["x1"] - o["x0"]) < 1.5 or abs(t["x0"] - o["x1"]) < 1.5) for t in pg.lines + pg.rects):
             continue
         na_largura = [c for c in chars if c["x0"] >= o["x0"] - 1.5 and c["x1"] <= o["x1"] + 1.5]
         num = [c for c in na_largura if 0 <= o["top"] - c["bottom"] < 4.5]
@@ -578,6 +590,9 @@ def _conteudo(pg, ip, caixa, faixas_cab, revisar):
         if len(juntas) == len(caixas):
             break
         caixas = juntas
+    sem_credito = []  # figuras de onde saiu crédito: o aparo abaixo não corta o desenho delas (2007 T45)
+    if CREDITO_FORA:
+        sem_credito = [c for c in caixas if _tirar_credito(pg, c, linhas, tam_reg)]
     for c in caixas:
         itens.append((c[1], "figura", (c, "figura")))
     for f in _juntar(formulas):
@@ -608,7 +623,7 @@ def _conteudo(pg, ip, caixa, faixas_cab, revisar):
         objs += [o for o in pg.lines + pg.curves + pg.rects + pg.images if dentro(o)]
         return (min(o["top"] for o in objs), max(o["bottom"] for o in objs)) if objs else (c[3], c[1])
     for _, t, (c, _m) in itens:
-        topo_c, base_c = conteudo(c) if _m == "fórmula" else (c[3], c[1])
+        topo_c, base_c = conteudo(c) if _m == "fórmula" or any(c is s for s in sem_credito) else (c[3], c[1])
         for ln in linhas:
             if ln.get("usada") or min(ln["bottom"], c[3] + FOLGA) - max(ln["top"], c[1] - FOLGA) <= 0:
                 continue
@@ -677,6 +692,76 @@ def _conteudo(pg, ip, caixa, faixas_cab, revisar):
         anterior = {"ln": ln, "centro": centro, "i": len(itens), "texto": texto}
         itens.append((ln["top"], "linha", texto))
     return sorted(itens, key=lambda t: t[0])
+
+
+def _tirar_credito(pg, c, linhas, tam_reg) -> bool:
+    """Tira da figura c as linhas de crédito da borda de baixo (ou de cima) e as devolve ao texto.
+    Crédito: linha com marca de fonte ("(com adaptações)", "Fonte:", "Disponível", ", 2003"...), linha
+    menor que o texto e alinhada à direita da figura, ou 1ª linha de um crédito cuja 2ª linha já está
+    fora, terminando no mesmo ponto à direita (2008 T22: "Raymong A. Serway e John W. Jewett. Princípios").
+    Só sai linha que fica fora do desenho: nenhum traço ou imagem da figura na altura dela ou além (a
+    linha "total" de uma tabela fica entre os fios dela). Repete para crédito em mais de uma linha.
+    Devolve True se tirou algum crédito."""
+    tirou = False
+    desenho = [o for o in pg.images + pg.lines + pg.rects + pg.curves
+               if c[0] <= (o["x0"] + o["x1"]) / 2 <= c[2] and c[1] <= (o["top"] + o["bottom"]) / 2 <= c[3]]
+    # desenho na mesma faixa horizontal da linha (2005 T17: a molécula começa na altura do crédito, à esquerda)
+    # (traço miúdo dentro da altura da própria linha, como o sublinhado do "º" de "nº", é da linha)
+    debaixo = lambda ln: [o for o in desenho if o["x1"] > ln["x0"] and o["x0"] < ln["x1"]
+                          and not (o["x1"] - o["x0"] < 6 and o["top"] >= ln["top"] - 1 and o["bottom"] <= ln["bottom"] + 1)]
+    texto = lambda ln: "".join(ch["text"] for ch in ln["chars"])
+    miuda = lambda ln: len(texto(ln).strip()) <= 2  # "º" de "nº" solto numa linha própria
+
+    def eh_credito(ln):
+        pequena = tam_reg and statistics.median(ch["size"] for ch in ln["chars"]) < tam_reg * 0.9
+        if RE_CREDITO.search(texto(ln)) or (pequena and abs(ln["x1"] - c[2]) < 4):
+            return True
+        return any(not o.get("usada") and RE_CREDITO.search(texto(o)) and 0 <= o["top"] - ln["bottom"] <= 4
+                   and abs(o["x1"] - ln["x1"]) < 2 for o in linhas)
+
+    def soltar(ln, corte, abaixo):
+        """Devolve ln ao texto, com os "º" soltos colados nela; o que outra linha da figura tiver do
+        outro lado do corte (2007 T23: "20, n.º 5," na mesma linha que "total" da tabela) vem junto."""
+        ln["usada"] = False
+        for o in list(linhas):  # cópia: a linha que fica vazia sai da lista
+            if o is ln or not o.get("usada"):
+                continue
+            na_linha = lambda ch: ln["top"] - 1 <= (ch["top"] + ch["bottom"]) / 2 <= ln["bottom"] + 1
+            if miuda(o) and all(na_linha(ch) for ch in o["chars"]):
+                lado = list(o["chars"])  # o "º" entra no crédito; a linha dele fica vazia
+            else:
+                lado = [ch for ch in o["chars"] if ((ch["top"] + ch["bottom"]) / 2 > corte) == abaixo]
+                if not (lado and len(lado) < len(o["chars"]) and all(na_linha(ch) for ch in lado)):
+                    continue
+            if lado:
+                o["chars"] = [ch for ch in o["chars"] if ch not in lado]
+                ln["chars"] = sorted(ln["chars"] + lado, key=lambda ch: ch["x0"])
+                if not o["chars"]:
+                    linhas.remove(o)
+                for d in (o, ln) if o["chars"] else (ln,):
+                    d["top"] = min(ch["top"] for ch in d["chars"]); d["bottom"] = max(ch["bottom"] for ch in d["chars"])
+                    d["x0"] = min(ch["x0"] for ch in d["chars"]); d["x1"] = max(ch["x1"] for ch in d["chars"])
+                    d["texto"] = texto(d)
+
+    while True:
+        dentro = [ln for ln in linhas if ln.get("usada") and not miuda(ln) and ln["top"] >= c[1] - 1
+                  and ln["bottom"] <= c[3] + 1 and ln["x0"] >= c[0] - 1 and ln["x1"] <= c[2] + 1]
+        if not dentro:
+            return tirou
+        baixo = max(dentro, key=lambda ln: (round(ln["bottom"]), ln["top"]))
+        cima = min(dentro, key=lambda ln: (round(ln["top"]), -ln["bottom"]))
+        if (baixo["bottom"] >= c[3] - 6 and eh_credito(baixo)
+                and not any(o["bottom"] > baixo["top"] + 0.5 for o in debaixo(baixo))):
+            # o corte não sobe acima do desenho (a linha de baixo da tabela fica, 2003 T57)
+            c[3] = max([baixo["top"] - 1] + [o["bottom"] + 0.5 for o in desenho if o["bottom"] <= baixo["top"] + 0.5])
+            soltar(baixo, c[3], True)
+        elif (cima["top"] <= c[1] + 6 and eh_credito(cima)
+                and not any(o["top"] < cima["bottom"] - 0.5 for o in debaixo(cima))):
+            c[1] = min([cima["bottom"] + 1] + [o["top"] - 0.5 for o in desenho if o["top"] >= cima["bottom"] - 0.5])
+            soltar(cima, c[1], False)
+        else:
+            return tirou
+        tirou = True
 
 
 def _fronteira(pg, a, b, x0, x1):

@@ -51,7 +51,15 @@ linhas em branco); 7. detalhes de texto (aspas 2000, hífen+espaço, espaço em 
   ~45 (incl. as listadas pela correção e tabelas de 2006). Gravadas 410 (5 de 2003/2007 diferiam do repositório só
   pelo ruído de desenho do conserto 3). **Não gravadas (correção à mão no texto):** 2000 Q047 (última linha
   cortada), 2001 Q016, 2005 Q026. Não incluído: figuras recortadas dos blocos (ex.: pé da figura da 2007 T58).
-- 5 a 8: a fazer.
+- **5 PRONTO (21/12):** crédito dentro da figura dos textos de apoio (1998-2008) vira texto, abaixo (ou acima) da
+  figura. `estruturar_questoes.py`: `CREDITO_FORA` e `FIO_DE_TABELA_NAO_E_FRACAO` (desligados por padrão; ligados só
+  em `extrair_prova_antiga.py`) e `_tirar_credito` (linha com marca de fonte, linha menor alinhada à direita, ou 1ª
+  linha de crédito de duas; só sai se não houver desenho embaixo dela, para não tirar linha de tabela). Mudaram 12
+  textos de apoio: 2003 T57, 2005 T17 (crédito no topo), 2006 T56, 2007 T23/T35/T45/T58, 2008 T01 (f1 e f2)/T22/
+  T30/T35/T48; 13 figuras regravadas (mesmos nomes), nenhuma apagada. Questões (JSON) de 1998-2008 iguais; 2010
+  regular D1 igual ao commit anterior. Conferidas à vista as 13 figuras (topo e pé). Verificador: 587 antes e depois.
+  Fica na figura: crédito que é parte do desenho (ex.: "Fonte: Ministério da Saúde/SUS" dentro do gráfico da 2008 T48).
+- 6 a 8: a fazer.
 
 **Estado (antes do pedido acima):** nenhum pedido aberto da correção. Tudo commitado e enviado. Nada publicado (só com a revisão completa e o
 sim da Roberta). Verificador (`python3 scripts/manutencao.py --so-verificar`): **593 pendências**, estável.
