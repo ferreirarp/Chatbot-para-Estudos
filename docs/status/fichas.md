@@ -1,5 +1,56 @@
 ## RESUMO PARA RETOMAR (sessão fichas, 21/12/2026; ler antes de continuar)
 
+- **2013 regular D2 em andamento (21/12):** caderno 7 azul, id `2013-regular-D2-CD7`, prova `2013_regular_D2_CD7`.
+  Prontos: lote 1 (Q91-100 = 15 fichas: 91-95 inglês e espanhol, chaves `"91-ingles"`/`"91-espanhol"`, e Q96-100)
+  lote 2 (Q101-110, `r2013reg_D2_lote02_Q101_110.py`) lote 3 (Q111-120, `..._lote03_Q111_120.py`)
+  lote 4 (Q121-130, `..._lote04_Q121_130.py`), lote 5 (Q131-135, `..._lote05_Q131_135.py`; Linguagens completo)
+  lote 6 (Q136-145, `..._lote06_Q136_145.py`), lote 7 (Q146-155, `..._lote07_Q146_155.py`) e lote 8 (Q156-165,
+  `..._lote08_Q156_165.py`) e lote 9 (Q166-175, `..._lote09_Q166_175.py`) = **90 de 95**. Comum: `scripts/fichas_enem/r2013reg_D2_comum.py` (mesmo modelo do D1; aceita chaves de língua).
+  Lote: `r2013reg_D2_lote01_Q091_100.py`. PDF: `.cache/enem/2013/2013_PV_impresso_D2_CD7.pdf` (baixado com
+  `baixar()`, chave `(2013, "regular", 2, 7)`; não vem com a alternativa marcada, ao contrário do D1). Páginas: inglês
+  3-4, espanhol 5-6, Q96 6, Q97-100 7, Q101-135 8-18, Matemática a partir da 19 (Q136-139 p. 19, Q140-143 p. 20).
+  Endereços do Descomplica: `docs/status/listas/descomplica_2013_D2.txt` (todas as questões 91-180, copiados da lista
+  de links do índice do 2º dia, que apareceu na busca); cada página foi aberta com firecrawl (um job com vários
+  scrapes sai mais barato) e a letra lida: Q91-100 todas iguais ao gabarito, nenhum `sem_letra`. Atualidades
+  conferidas em busca (20/11 feriado nacional, Lei 14.759/2023; malinchismo; art. 6º da CF e lazer; ASALE e a Nova
+  gramática; Gloria Fuertes e poesia infantil; resgates de trabalho análogo à escravidão no campo; versos de Castro
+  Alves em "O navio negreiro"). Verificador após o lote 1: 5299 fichas, 0 erro; `manutencao.py --so-verificar`:
+  comentários "ok", 587 pendências (eram 588 antes; a diferença não vem das fichas). Lote 2: letras do Descomplica
+  todas iguais ao gabarito (nenhum `sem_letra`); figuras das Q103, Q109 e Q110 conferidas na página renderizada;
+  atualidades conferidas em busca (Acordo de Paris, Acordo Ortográfico obrigatório desde 2016, tombamento federal/
+  estadual/municipal, PeNSE do IBGE, 12/6 Dia Mundial contra o Trabalho Infantil da OIT). Verificador após o lote 2:
+  5309 fichas, 0 erro; manutenção: comentários "ok", 587 pendências (antes 587). Lote 3: letras todas iguais ao
+  gabarito; figuras das Q114 (Portinari), Q119 e Q120 vistas na página; atualidades conferidas em busca (forró
+  Patrimônio Cultural do Brasil em 2021, Lei Pelé e fim do passe, Lei 12.587/2012, painéis Guerra e Paz na ONU,
+  medidas socioeducativas do ECA). Atenção: a alternativa correta da Q120 tem a palavra proibida ("dificuldade");
+  a ficha a parafraseia. Verificador após o lote 3: 5319 fichas, 0 erro; manutenção: 587 pendências.
+  Lote 4: letras todas iguais ao gabarito; figuras das Q127 (Paulo Nazareth), Q128 (quadrinho) e Q129 (painel do
+  poema de Oswald) vistas na página 16; no PDF as Q127-129 aparecem nessa ordem na página 16 (não confundir com o
+  número impresso na coluna). Atualidades conferidas em busca (Censo 2022: 391 etnias e 295 línguas indígenas;
+  reinauguração do Museu da Língua Portuguesa em 2021; vitamina D produzida na pele). Verificador após o lote 4:
+  5329 fichas, 0 erro; manutenção: 587 pendências. Lote 5: **créditos do Firecrawl esgotados** (21/12); páginas do
+  Descomplica não abertas. Letras de Q131, Q132, Q134 e Q135 lidas no resultado do WebSearch para a página de cada
+  questão (iguais ao gabarito); Q133 sem letra na busca (o resumo da busca chegou a sugerir outra letra) =>
+  `sem_letra`. Figuras da página 18 vistas (Q133 cabeça vendada; Q135 gráficos 44%/28% e 31%/38%; Q131 tirinha na
+  p. 17). Atualidade da Q134 (Lei 14.811/2024, bullying no Código Penal) conferida no WebSearch; sem números de pena.
+  Verificador após o lote 5: 5334 fichas, 0 erro; manutenção: 587 pendências.
+  Lote 6 (Q136-145): páginas 19-21 renderizadas e lidas; contas refeitas, todas iguais ao gabarito (Q145: 17
+  poltronas escuras contadas na figura ampliada, 7 fileiras de 10). Letras de 9 questões lidas no WebSearch; Q143 só
+  trouxe a conta (40 km), sem a letra => `sem_letra`. "mediana" só aparece no nome do tópico da taxonomia (igual aos
+  lotes anteriores). Verificador após o lote 6: 5344 fichas, 0 erro; manutenção: 587 pendências.
+  Lote 7 (Q146-155): páginas 21-25 renderizadas e lidas (Q151: figuras D e E ampliadas; D tem o vértice da parábola
+  em (0, 1)); contas refeitas, todas iguais ao gabarito. Letras de 9 questões lidas no WebSearch; Q153 com campo do
+  gabarito em branco na busca => `sem_letra`. Verificador após o lote 7: 5354 fichas, 0 erro; manutenção: 587.
+  Lote 8 (Q156-165): páginas 25-27 renderizadas (Q161 gráfico em degraus e Q164 figuras ampliados); contas
+  refeitas, todas iguais ao gabarito. Letras das 10 vistas no WebSearch. Q157: o resumo da busca deu a letra A, mas
+  trocou o valor (1,7 em vez de 1,6); a conta (r ≤ 1,63) confirma 1,6 = A. Q165: página do gabarito dá B (12, joias
+  iguais por simetria contadas uma vez); um blog do mesmo site conta 18 sem a simetria; a ficha explica por que C
+  (18) conta repetidas. Verificador após o lote 8: 5364 fichas, 0 erro; manutenção: 587.
+  Lote 9 (Q166-175): páginas 27-30 renderizadas e lidas; contas refeitas, todas iguais ao gabarito. Letras de 9
+  vistas no WebSearch; Q169 só com a resposta (Caio e Eduardo) e a busca disse que a letra não aparecia => `sem_letra`.
+  Verificador após o lote 9: 5374 fichas, 0 erro; manutenção: 587.
+  **Próximo passo:** lote 10 (Q176-180, fim do D2), páginas 30-31. Sem Firecrawl, a letra só entra se aparecer no
+  WebSearch; senão `sem_letra` e conta refeita.
 - **2013 iniciado (21/12); regular D1 completo:** regular D1 (caderno 1 azul), id `2013-regular-D1-CD1`, prova `2013_regular_D1_CD1`.
   Prontos: lotes 1 a 9 (Q1-90) = **90 de 90, D1 completo** (Q46 em diante é Ciências da Natureza; o comum já trata a área). Arquivo comum `scripts/fichas_enem/r2013reg_D1_comum.py` (chaves em texto;
   Descomplica como recurso principal, com endereço `.../questoes/2013/primeiro-dia/<final visto na busca>`; Assaad
@@ -8,7 +59,7 @@
   busca e é a do gabarito. `sem_letra`: Q20 (letra C vista na busca sem saber de qual site) Q37 (resumo do Descomplica fala das hidrelétricas, sem a letra) e Q43 (página do Descomplica sem a letra). Q59: letra A vista só na Plataforma Assaad (a ficha avisa). Q57: artigo do Caderno Brasileiro de Ensino de Física critica o enunciado (recurso e aviso ao professor). Q61: a palavra "dificuldades" aparece só no endereço (slug) do Descomplica, que não pode mudar; o texto da ficha não a usa. Q80: aviso ao professor (o texto cita reciclagem de nutrientes; o gabarito considera só a produção primária). Q81: aviso ao professor sobre a redação (decantação é a etapa mais citada nos livros e não está nas alternativas). Q34 (urbanização, gabarito C): a ficha avisa o professor que A também é plausível. Q15: o resumo do
   Descomplica não justifica bem a B (a ficha avisa o professor). O PDF do INEP de 2013 D1 vem com a alternativa certa marcada (círculo verde): serve para conferir o
   gabarito. Q1-10 estão nas páginas 2-4 do PDF. Atualidades escritas sem data nem número.
-  Atualidades é campo obrigatório (o verificador acusa vazio). **Próximo passo:** 2013 regular D2 (caderno 7 azul, prova `2013_regular_D2_CD7`): criar o arquivo comum do D2 (Linguagens Q91-135 e Matemática Q136-180) e o lote 1 (Q91-100). Verificador após o lote 9 do D1: 5284 fichas, 0 erro; `manutencao.py
+  Atualidades é campo obrigatório (o verificador acusa vazio). Depois do D1: 2013 regular D2 (item acima). Verificador após o lote 9 do D1: 5284 fichas, 0 erro; `manutencao.py
   --so-verificar`: comentários "ok", 588 pendências, sem mudança nos lotes 7 a 9 (eram 593 no início; a queda veio do merge com outras sessões, não das fichas). Q148 de 2014 3ª apl. ainda espera a correção.
 - **Em andamento:** 2014 terceira aplicação, 2º dia (CD6), id no banco `2014-terceira-D2-CD6`, prova `2014_terceira_D2_CD6`.
   Prontos: lote 1 (Q91-95, inglês e espanhol; chaves `"91-ingles"`, `"91-espanhol"`), lote 2 (Q96-105), lote 3
