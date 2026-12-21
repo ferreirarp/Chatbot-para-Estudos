@@ -81,6 +81,8 @@ def janelas_pdf(pdf_path):
     itens = []  # (pagina, coluna, top, x0, texto)
     with pdfplumber.open(pdf_path) as pdf:
         npag = len(pdf.pages)
+        from cab_sem_palavra import cabecalhos
+        cab_estilo = {(ip, round(w["top"]), round(w["x0"], 1)) for ip, ws in cabecalhos(pdf).items() for w in ws}
         por_pag = Counter()
         for ip, pg in enumerate(pdf.pages):
             meio = pg.width / 2
@@ -94,8 +96,8 @@ def janelas_pdf(pdf_path):
                 por_pag[t] += 1
     # palavras de cabeçalho/rodapé: aparecem em muitas páginas
     mobilia = {t for t, n in por_pag.items() if n >= max(4, npag * 0.3)}
-    # 2004-2005: sem a palavra "Questão"; cada questão abre com o número ("4" ou "4.") em letra grande
-    # (tamanho >= 12), em coluna única. Nesse caso tudo vira uma coluna só; a capa (página 1) fica de fora.
+    # 1998-2005 sem a palavra "Questão": o número da questão é achado pelo estilo de letra
+    # (cab_sem_palavra.py), em coluna única. Nesse caso tudo vira uma coluna só.
     sem_cab = sum(1 for it in itens if CAB.match(it[4])) < 10  # 2005 tem um "questão" solto no texto
     if sem_cab:
         itens = [(ip, 0, top, x0, t, m, f) for ip, col, top, x0, t, m, f in itens]
@@ -114,7 +116,7 @@ def janelas_pdf(pdf_path):
                 and not (i > 0 and CAB.match(itens[i - 1][4])))
     janelas, atual = [], None
     for i, (ip, col, top, x0, t, margem, fonte) in enumerate(itens):
-        if sem_cab and ip > 0 and re.fullmatch(r"\d{1,2}\.?", t) and fonte[1] >= 12 and not (margem and top > 400):
+        if sem_cab and (ip, top, round(x0, 1)) in cab_estilo:
             t = t.rstrip(".")
             atual = [int(t), []]
             janelas.append(atual)

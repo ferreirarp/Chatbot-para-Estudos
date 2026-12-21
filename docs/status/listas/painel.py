@@ -34,14 +34,15 @@ def recorte_pdf(pdf, n):
                 return pg.crop((x0,max(0,w["top"]-8),x1,fim)).to_image(resolution=110).original.convert("RGB")
     return recorte_sem_palavra(p, n)
 
+CABS={}
 def recorte_sem_palavra(p, n):
-    """2004-2005: sem a palavra "Questão"; cada questão abre com o número (2005: "4"; 2004: "4.") em letra
-    grande (tamanho >= 12), coluna única. A capa (página 1) fica de fora. Recorta do número até o próximo."""
-    for ip, pg in enumerate(p.pages):
-        if ip == 0:
-            continue
-        cabs=[w for w in pg.extract_words(extra_attrs=["size"])
-              if re.fullmatch(r"\d{1,2}\.?", w["text"]) and w["size"] >= 12 and w["top"] < pg.height-60]
+    """1998-2005 sem a palavra "Questão": o número da questão é achado pelo estilo de letra
+    (ver cab_sem_palavra.py). Coluna única: recorta do número até o próximo número da página."""
+    if id(p) not in CABS:
+        from cab_sem_palavra import cabecalhos
+        CABS[id(p)] = cabecalhos(p)
+    for ip, cabs in CABS[id(p)].items():
+        pg = p.pages[ip]
         for w in cabs:
             if int(w["text"].rstrip("."))==n:
                 fim=min([c["top"]-4 for c in cabs if c["top"]>w["top"]+5]+[pg.height-40])

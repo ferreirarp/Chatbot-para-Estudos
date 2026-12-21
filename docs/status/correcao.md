@@ -35,7 +35,10 @@ Para conferir: `painel.py` agora mostra a imagem inteira da questão (1998-2008)
 **21/12: 2004 conferida, NÃO liberada** (registro no fim): nenhuma correção à mão; 1 defeito de script (T20, T26) no item
 de 21/12 (2004) em `problemas-front-back.md`.
 
-**Próximo passo exato: corrigir 2003** (depois 2002 ... 1998; `data/enem/<ano>/regular_D1_CD1.json`, fora de
+**21/12: 2003 conferida, NÃO liberada** (registro no fim): nenhuma correção à mão; T10, T57 (e sobrescritos no texto
+escondido) no item de 21/12 (2003) em `problemas-front-back.md`.
+
+**Próximo passo exato: corrigir 2002** (depois 2001 ... 1998; `data/enem/<ano>/regular_D1_CD1.json`, fora de
 `provas_liberadas.txt`). Por ano:
 1. Ver à vista todas as imagens de questão (folha de contato). Sem `blocos`, a página mostra a **imagem inteira da questão**
    (o texto fica escondido em "Ver texto extraído"): o recorte é o que o aluno vê. Conferir também os `texto_base`
@@ -152,3 +155,13 @@ Sugestão à redação (não bloqueia): 2001, `descricao` do texto 1 — "pousa 
   pinturas na imagem). 17 questões só de texto iguais ao PDF. Textos de apoio T20 e T26: poema inteiro virou só figura,
   com o crédito dentro (para a back). `checar.py 2004`: nada. Verificador `manutencao.py --so-verificar`: 593 pendências
   antes e depois (2 da 2004: Q14 e Q23, alternativas na imagem).
+- 21/12: **2003 conferida (não liberada).** O PDF de 2003 abre cada questão com "04" em Garamond negrito tamanho 11 (sem
+  "Questão", sem letra grande). Nova regra em `docs/status/listas/cab_sem_palavra.py`, usada por `painel.py` e
+  `comparar_pdf.py`: o estilo de letra (fonte + tamanho) em que mais números de 1 a 63 aparecem é o do cabeçalho. Acha
+  os 63 números, sem repetição, em 2003, 2004, 2005, 2002 e 1999 (em 2000 faltam 8, 10, 13: olhar antes). Conferido com
+  2003-2008 liberadas de forma temporária: 0 "SEM JANELA"; 2005-2008 com as mesmas marcações; 2004 caiu de 4 para 1 (a
+  regra anterior abria janela também no "20 e 21" das instruções; só afetava questões só de texto). 31 imagens
+  inteiras fiéis ao PDF (Q35 e Q47 vistas de perto). 32 questões só de texto iguais ao PDF (Q003 e Q015 sem ponto de
+  milhar, como no PDF). Textos de apoio: T04 (abertura e gráfico da Q04, usados também na Q05) ok; T24 ok; T10 (estrofes)
+  e T57 (crédito na figura) para a back. Verificador: 593 antes e depois; a pendência da 2003 é Q063 "alternativa E
+  vazia", que fica: questão em imagem inteira, a alternativa E (poema) aparece na imagem.
