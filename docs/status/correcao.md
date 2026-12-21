@@ -20,7 +20,10 @@ Para conferir: `painel.py` agora mostra a imagem inteira da questão (1998-2008)
 **21/12: 2007 conferida, NÃO liberada** (registro no fim): 1 correção à mão (Q048); defeitos de script no item de 21/12
 (2007) em `problemas-front-back.md`.
 
-**Próximo passo exato: corrigir 2006** (depois 2005 ... 1998; `data/enem/<ano>/regular_D1_CD1.json`, fora de
+**21/12: 2006 conferida, NÃO liberada** (registro no fim): 1 correção à mão (Q049); defeitos de script no item de 21/12
+(2006) em `problemas-front-back.md`.
+
+**Próximo passo exato: corrigir 2005** (depois 2004 ... 1998; `data/enem/<ano>/regular_D1_CD1.json`, fora de
 `provas_liberadas.txt`). Por ano:
 1. Ver à vista todas as imagens de questão (folha de contato). Sem `blocos`, a página mostra a **imagem inteira da questão**
    (o texto fica escondido em "Ver texto extraído"): o recorte é o que o aluno vê. Conferir também os `texto_base`
@@ -111,6 +114,13 @@ Sugestão à redação (não bloqueia): 2001, `descricao` do texto 1 — "pousa 
   (alternativas A e B vazias no texto) fica: são pinturas e a página mostra a imagem inteira. Para a back: traço no pé (26
   questões + T58), T27 (poema de duas colunas misturado), créditos em T23 T35 T45 T58; hífen + espaço já listado (Q017
   Q021 Q022 só-texto).
+- 21/12: **2006 conferida (não liberada).** 33 imagens inteiras fiéis ao PDF (Q1, Q3, Q39 têm título-sombra, igual
+  ao PDF; Q021 com traço no pé). 5 textos de apoio vistos ao lado da página (T09 e T23 ok). Questões só de texto: linhas
+  curtas e marcas conferidas. Corrigido em `edicoes.json`: **Q049** vinha com as 5 alternativas coladas no fim do
+  enunciado e `alternativas` vazio (único caso só-texto nos 11 anos) → separadas. Q036 "linha duplicada" do
+  `checar.py` e Q044 "alt A desalinhada" ficam: são imagem inteira (padrão da figura e tabela). Para a back: T05 e Q008
+  (números de verso/linha intercalados), T52 f2 (linha de texto virou figura por causa do ε), T56 (crédito na figura),
+  Q021 (traço no pé); hífen + espaço da Q056 já listado.
 
 ## Propostas para o CLAUDE.md (não editado agora: outras sessões salvam no mesmo branch)
 - Correção só em `edicoes.json` (nunca no JSON de origem); caminho de figura completo dentro da edição; `*_ed1.png` no git.
