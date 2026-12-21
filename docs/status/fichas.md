@@ -1,5 +1,16 @@
 ## RESUMO PARA RETOMAR (sessão fichas, 21/12/2026; ler antes de continuar)
 
+- **2013 reaplicação D1 iniciado (21/12):** caderno 3 branco ("2ª aplicação"), id `2013-reaplicacao-D1-CD3`, prova
+  `2013_reaplicacao_D1_CD3`. PDF baixado com `baixar()` (chave `(2013, "reaplicacao", 1, 3)`):
+  `.cache/enem/2013/2013_PV_reaplicacao_PPL_D1_CD3.pdf`, 32 páginas. Comum: `scripts/fichas_enem/r2013rea_D1_comum.py`
+  (cópia do `r2014rea_D1_comum.py`; chaves em texto). **Banco sem habilidade do INEP nas 90 questões**: fichas sem
+  habilidade (regra 10 não se aplica), `prof(k, objetivo, facilita, dificulta, extra="")`. Páginas: Q1-4 p2, Q5-7 p3,
+  Q8-10 p4, Q11-12 p5, Q13-14 p6, Q15-17 p7, Q18-19 p8, Q20-21 p9, Q22-24 p10, Q25-29 p11, Q30-31 p12, Q32-35 p13,
+  Q36-38 p14, Q39-41 p15, Q42-45 p16, Q46-48 p17, Q49 p18, Q50-52 p19, Q53-55 p20, Q56-59 p21, Q60-62 p22,
+  Q63-65 p23, Q66-67 p24, Q68-70 p25, Q71-73 p26, Q74-76 p27, Q77-78 p28, Q79-82 p29, Q83-85 p30, Q86-90 p31.
+  Firecrawl sem créditos (renova 22/12): índice do Descomplica (`.../2013-segunda-aplicacao/primeiro-dia`, visto em
+  busca) não aberto; endereço de cada questão só pelo WebSearch, conferindo o texto (o Descomplica pode usar outro
+  caderno). **Próximo passo:** lote 1 (Q1-10), páginas 2-4.
 - **2013 regular D2 completo (21/12):** caderno 7 azul, id `2013-regular-D2-CD7`, prova `2013_regular_D2_CD7`.
   Prontos: lote 1 (Q91-100 = 15 fichas: 91-95 inglês e espanhol, chaves `"91-ingles"`/`"91-espanhol"`, e Q96-100)
   lote 2 (Q101-110, `r2013reg_D2_lote02_Q101_110.py`) lote 3 (Q111-120, `..._lote03_Q111_120.py`)
