@@ -16,6 +16,11 @@
   números; renderizar as páginas com `pdftoppm -f N -l M -r 70 -png` e conferir na imagem (Q136-145: pág. 20-22;
   Q146-155: pág. 22-26; Q156-165: pág. 26-28; Q166-175: pág. 28-31; Q176-180: pág. 32-33). Texto original: PDF do INEP baixado com
   `baixar()` (`scripts/comum.py`, chave `(2014, "terceira", 2, 6)`), para conferir alternativas e figuras.
+- **Ajuste às regras de `docs/regras/fichas.md` (21/12):** nos lotes 1 e 3-10, tiradas as palavras proibidas ("fácil" em
+  91-ing, 94-ing, 106, 145; "dificuldade" em 134) e trocadas por fatos gerais, sem data, as atualidades com data ou número
+  escritas de memória (29 fichas). "Mediana" (estatística) mantida em 169 e 172, porque a questão cobra o conceito.
+  **Não revisado:** lote 2 (sessão anterior) tem atualidades com data (97 Conanda 2014, 99 cordel 2018, 104 lei de 2022)
+  que podem ter sido conferidas na época; ficam para a revisão olhar.
 - Arquivo comum: `scripts/fichas_enem/r2014ter_D2_comum.py` (só Plataforma Assaad, "Questão NN caderno cinza ENEM 2014
   terceira aplicação 2° Dia"; Agatha quando aparece; o Descomplica não cobre a 3ª aplicação). Exporta ING, ESP, POR, MAT.
   Lotes: `r2014ter_D2_lote01_Q091_095_LE.py`, `r2014ter_D2_lote02_Q096_105.py`, `r2014ter_D2_lote03_Q106_115.py`, `r2014ter_D2_lote04_Q116_125.py`, `r2014ter_D2_lote05_Q126_135.py`, `r2014ter_D2_lote06_Q136_145.py`, `r2014ter_D2_lote07_Q146_155.py`, `r2014ter_D2_lote08_Q156_165.py`, `r2014ter_D2_lote09_Q166_175.py`, `r2014ter_D2_lote10_Q176_180.py`. Artes: definir `ARTES = "Artes"` no lote;

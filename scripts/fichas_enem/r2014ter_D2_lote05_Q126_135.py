@@ -70,7 +70,7 @@ F = {
              "basta contar os símbolos da legenda sobre os países vizinhos.",
              "D exige localizar o rio Eufrates no mapa e comparar números; E exige ler a legenda de Israel."),
         "Peça que a turma monte um infográfico simples (mapa, legenda e números) sobre um tema da cidade.",
-        "A guerra civil na Síria, iniciada em 2011, gerou milhões de refugiados; o governo de Bashar al-Assad caiu em dezembro de 2024.",
+        "A guerra civil na Síria gerou milhões de refugiados e mudou o mapa político do Oriente Médio.",
         recsp("127"),
         fontes("127")),
     "128": mc(
@@ -89,7 +89,7 @@ F = {
              "o processo judicial e o \"oferecimento da obra ao conhecimento público\" apontam o tema.",
              "B e D tratam de aspectos reais do texto (circulação, local da tatuagem), mas secundários."),
         "Peça que a turma pesquise quando uma obra cai em domínio público no Brasil e discuta se a família do texto teria razão.",
-        "Pela Lei de Direitos Autorais (Lei 9.610/1998), os direitos sobre a obra duram 70 anos depois da morte do autor; depois disso ela entra em domínio público.",
+        "A Lei de Direitos Autorais protege as obras por um tempo depois da morte do autor; depois disso elas entram em domínio público e podem ser usadas livremente.",
         recsp("128"),
         fontes("128")),
     "129": mc(
@@ -108,7 +108,7 @@ F = {
              "as expressões \"renuncia à alegria\" e \"atrofia a fantasia\" são diretas.",
              "B e E começam com ideias do texto (mercadorização, espetacularização) e terminam com conclusões que o texto contradiz."),
         "Peça que a turma compare uma partida de futebol de rua ou de várzea com uma partida profissional transmitida pela TV: quem decide as regras, o horário e o ritmo?",
-        "A Lei da Sociedade Anônima do Futebol (Lei 14.193/2021) permitiu que clubes brasileiros se tornassem empresas, o que reacendeu o debate sobre o futebol como negócio.",
+        "Clubes brasileiros de futebol vêm se transformando em empresas, o que reacendeu o debate sobre o futebol como negócio.",
         recsp("129"),
         fontes("129")),
     "130": mc(
@@ -146,7 +146,7 @@ F = {
              "as duas comparações (o castigo ao bebê e a sopa com água) vêm da vida familiar.",
              "B e E também usam a imagem da família; C lê \"doméstica\" ao pé da letra."),
         "Peça que a turma relacione o trecho ao contexto histórico do governo Floriano (Revolta da Armada, Revolução Federalista).",
-        "Floriano Peixoto, presidente de 1891 a 1894, ficou conhecido como \"Marechal de Ferro\" pela forma dura com que reprimiu revoltas.",
+        "Floriano Peixoto ficou conhecido como \"Marechal de Ferro\" pela forma dura com que reprimiu revoltas no início da República.",
         recsp("131"),
         fontes("131")),
     "132": mc(
@@ -165,7 +165,7 @@ F = {
              "o narrador anuncia que vai fazer uma transição.",
              "C atrai quem associa a repetição de \"Virgília\" à ênfase no amor; E atrai porque há datas."),
         "Peça que a turma crie uma corrente de frases encadeadas (cada uma retomando a última palavra da anterior) que ligue dois assuntos distantes.",
-        "Em 2020, uma nova tradução em inglês de \"Memórias póstumas de Brás Cubas\" esgotou em poucas horas nos Estados Unidos e levou Machado de Assis a novos leitores.",
+        "\"Memórias póstumas de Brás Cubas\" ganhou traduções recentes em outras línguas e levou Machado de Assis a novos leitores no exterior.",
         recsp("132"),
         fontes("132")),
     "133": mc(
@@ -184,11 +184,11 @@ F = {
              "a menção ao Oscar indica que a canção foi feita para o filme.",
              "E é a armadilha: o texto descreve a música tocando na cena das aves; o aluno precisa ver que ela é o tema do filme inteiro, e não só da cena."),
         "Peça que a turma assista a um trecho de Rio e discuta quais clichês sobre o Brasil a música e as imagens reforçam.",
-        "\"Real in Rio\" foi indicada ao Oscar de melhor canção original de 2012, mas não venceu.",
+        "Animações estrangeiras ambientadas no Brasil costumam repetir imagens prontas do país, como samba, praia e floresta, o que rende debate sobre estereótipos.",
         recsp("133"),
         fontes("133")),
     "134": mc(
-        "Editorial da Folha de S.Paulo, \"Tragédia anunciada\": burocracia, incompetência e conveniências políticas fazem o Estado ter **dificuldade de transformar recursos do Orçamento em investimentos**. Exemplo dessa \"**inépcia**\": a baixa execução de verbas para **prevenção de desastres naturais** (controle de cheias, contenção de encostas). Remediar sai mais caro do que prevenir. Nota positiva: o Cenad foi inaugurado e já emitiu alertas, mas \"de pouco valerão esses esforços se o **descaso** e a **omissão** continuarem\".\n\nA pergunta: que característica do editorial é exemplificada por esse texto?",
+        "Editorial da Folha de S.Paulo, \"Tragédia anunciada\": burocracia, incompetência e conveniências políticas fazem o Estado ter **problemas para transformar recursos do Orçamento em investimentos**. Exemplo dessa \"**inépcia**\": a baixa execução de verbas para **prevenção de desastres naturais** (controle de cheias, contenção de encostas). Remediar sai mais caro do que prevenir. Nota positiva: o Cenad foi inaugurado e já emitiu alertas, mas \"de pouco valerão esses esforços se o **descaso** e a **omissão** continuarem\".\n\nA pergunta: que característica do editorial é exemplificada por esse texto?",
         "O editorial é a **opinião do próprio jornal**, publicada num **espaço fixo** (a página de editoriais), sobre **assuntos atuais**. O texto opina sobre um tema do momento (a prevenção de desastres) com palavras como \"inépcia\", \"descaso\" e \"omissão\". Resposta **B**.",
         {"A": "O editorial não é assinado: expressa a opinião do veículo, não de um jornalista.",
          "C": "O texto não apresenta estudos científicos.",
@@ -203,7 +203,7 @@ F = {
              "o próprio enunciado define o editorial como ponto de vista do jornal.",
              "A atrai quem confunde editorial com artigo de opinião assinado ou coluna."),
         "Peça que a turma compare um editorial e um artigo de opinião do mesmo dia: quem assina, onde aparece e como argumenta.",
-        "As enchentes no Rio Grande do Sul em 2024 reacenderam o debate sobre investimento em prevenção de desastres e sistemas de alerta.",
+        "Enchentes e deslizamentos recentes em vários estados reacenderam o debate sobre investimento em prevenção de desastres e sistemas de alerta.",
         recsp("134"),
         fontes("134")),
     "135": mc(
