@@ -1,7 +1,19 @@
 # Auditoria dos comentários de redação
 
 Gerado por `python3 scripts/fichas_enem/auditar_redacao.py` (só leitura).
-Comentários: 43; apontamentos: 15.
+Comentários: 46; apontamentos: 6.
+
+## 1998_regular — Viver e aprender
+
+- ok
+
+## 1999_regular — Cidadania e participação social
+
+- ok
+
+## 2000_regular — Direitos da criança e do adolescente: como enfrentar esse desafio nacional?
+
+- ok
 
 ## 2001_regular — Desenvolvimento e preservação ambiental: como conciliar os interesses em conflito?
 
@@ -22,7 +34,6 @@ Comentários: 43; apontamentos: 15.
 ## 2005_regular — O trabalho infantil na realidade brasileira
 
 - palavra-chave fora do tema: “criança”
-- palavra-chave fora do tema: “direitos”
 
 ## 2006_regular — O poder de transformação da leitura
 
@@ -40,13 +51,11 @@ Comentários: 43; apontamentos: 15.
 
 ## 2009_regular — O indivíduo frente à ética nacional
 
-- palavra-chave fora do tema: “responsabilidade”
+- ok
 
 ## 2010_reaplicacao — Ajuda humanitária
 
-- palavra-chave fora do tema: “solidariedade”
-- palavra-chave fora do tema: “vítimas”
-- palavra-chave fora do tema: “catástrofes”
+- ok
 
 ## 2010_regular — O trabalho na construção da dignidade humana
 
@@ -54,7 +63,7 @@ Comentários: 43; apontamentos: 15.
 
 ## 2011_reaplicacao — Cultura e mudança social
 
-- palavra-chave fora do tema: “inclusão”
+- ok
 
 ## 2011_regular — Viver em rede no século XXI: os limites entre o público e o privado
 
@@ -70,8 +79,7 @@ Comentários: 43; apontamentos: 15.
 
 ## 2013_reaplicacao — Cooperativismo como alternativa social
 
-- palavra-chave fora do tema: “inclusão”
-- palavra-chave fora do tema: “trabalho”
+- ok
 
 ## 2013_regular — Efeitos da implantação da Lei Seca no Brasil
 
@@ -79,7 +87,7 @@ Comentários: 43; apontamentos: 15.
 
 ## 2014_reaplicacao — O que o fenômeno social dos “rolezinhos” representa?
 
-- palavra-chave fora do tema: “juventude”
+- ok
 
 ## 2014_regular — Publicidade infantil em questão no Brasil
 

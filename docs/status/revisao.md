@@ -5,7 +5,7 @@ página) está no git: `git show 3e3fe00:docs/status/revisao.md`.
 
 ## RESUMO PARA RETOMAR (21/12/2026)
 
-- **Próximo trabalho:** revisar os comentários de redação de **1998, 1999 e 2000**, que já foram entregues
+- **Em andamento (21/12):** revisão dos comentários de redação de **1998, 1999 e 2000** (resultado na seção própria abaixo), que já foram entregues
   pela sessão de fichas (`data/redacao/comentarios/`, gerados por `scripts/fichas_enem/redacao_1998_2006.py`;
   `auditar_redacao.py` dá "ok" nos três). Mesmo método dos outros anos (ver "Como revisar redação").
 - **Comentários de redação:** 43 revisados (2001 a 2026). 5 corrigidos direto no JSON em 18/12 (2015-2026,
@@ -72,6 +72,18 @@ página) está no git: `git show 3e3fe00:docs/status/revisao.md`.
    os textos motivadores. Números e citações atribuídos aos textos: conferir no arquivo da proposta.
 3. Fatos dos repertórios: conhecimento geral; o que for duvidoso, WebSearch (Firecrawl esgotado).
 4. Corrigir conforme a regra acima (JSON + `empacotar.py`, ou pedido à sessão de fichas). Registrar aqui.
+
+## Revisão dos comentários de redação 1998-2000 (21/12/2026)
+
+Método de 2001-2026: `auditar_redacao.py` ("ok" nos três), leitura contra a proposta e cada texto motivador, leis
+conferidas pelo conhecimento geral. Comentários gerados por `redacao_1998_2006.py`: ajustes pedidos em
+`docs/status/fichas.md` (não editei o JSON). Links: nenhum testado (rede bloqueia planalto e tse).
+
+- **1998 (Viver e aprender): 2 ajustes pedidos.** (1) "pedir um título" → "dar um título". (2) Nota ao professor dizia que
+  a prova de 1998 não pedia proposta de intervenção; a competência V da matriz 1998-2008 já tratava de "propostas de
+  intervenção solidária na realidade" (`data/matrizes/enem1998.json`), então a frase foi reescrita no pedido. Conferidos
+  sem erro: canção de Gonzaguinha; CF art. 205 (fins da educação); LDB art. 37 (EJA; o trecho "aprendizagem ao longo da
+  vida" é da redação atual, e o comentário diz isso).
 
 ## Pontos a conferir relatados nas revisões (não resolvidos; as fichas já registram)
 
