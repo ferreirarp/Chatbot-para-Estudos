@@ -82,7 +82,9 @@ def janelas_pdf(pdf_path):
     with pdfplumber.open(pdf_path) as pdf:
         npag = len(pdf.pages)
         from cab_sem_palavra import cabecalhos
-        cab_estilo = {(ip, round(w["top"]), round(w["x0"], 1)) for ip, ws in cabecalhos(pdf).items() for w in ws}
+        # chave (página, topo, x0) -> número já limpo (2001 repete cada dígito 4 vezes)
+        cab_estilo = {(ip, round(w["top"]), round(w["x0"], 1)): int(w["text"].rstrip("."))
+                      for ip, ws in cabecalhos(pdf).items() for w in ws}
         por_pag = Counter()
         for ip, pg in enumerate(pdf.pages):
             meio = pg.width / 2
@@ -117,8 +119,7 @@ def janelas_pdf(pdf_path):
     janelas, atual = [], None
     for i, (ip, col, top, x0, t, margem, fonte) in enumerate(itens):
         if sem_cab and (ip, top, round(x0, 1)) in cab_estilo:
-            t = t.rstrip(".")
-            atual = [int(t), []]
+            atual = [cab_estilo[(ip, top, round(x0, 1))], []]
             janelas.append(atual)
             continue
         if so_numero(i):
