@@ -84,6 +84,9 @@ conferidas pelo conhecimento geral. Comentários gerados por `redacao_1998_2006.
   intervenção solidária na realidade" (`data/matrizes/enem1998.json`), então a frase foi reescrita no pedido. Conferidos
   sem erro: canção de Gonzaguinha; CF art. 205 (fins da educação); LDB art. 37 (EJA; o trecho "aprendizagem ao longo da
   vida" é da redação atual, e o comentário diz isso).
+- **1999 (Cidadania e participação social): sem ajuste.** Conferidos: tirinha de Henfil (fala e asas no 4º quadro, como
+  na transcrição), protagonismo juvenil (texto 2), depoimentos (texto 3), "proposta de ação social" pedida no enunciado;
+  CF art. 1º, parágrafo único; Estatuto da Juventude (Lei 12.852, 5/8/2013; 15 a 29 anos; participação nos arts. 4º a 6º).
 
 ## Pontos a conferir relatados nas revisões (não resolvidos; as fichas já registram)
 
