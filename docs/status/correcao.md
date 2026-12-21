@@ -44,8 +44,12 @@ de 21/12 (2002) em `problemas-front-back.md`.
 **21/12: 2001 conferida, NÃO liberada** (registro no fim): 2 correções à mão (Q001, Q016); a Q017 depende da back
 (gráfico comum à Q16 e Q17), item de 21/12 (2001) em `problemas-front-back.md`.
 
-**Próximo passo exato: corrigir 2000** (antes: o `cab_sem_palavra.py` não acha os números 8, 10 e 13 de 2000, olhar essas
-páginas; em 1998 ele acha 1 e 2 duas vezes; depois 1999, 1998; `data/enem/<ano>/regular_D1_CD1.json`, fora de
+**21/12: 2000 conferida, NÃO liberada** (registro no fim): 2 correções à mão (Q047, Q048); Q012, Q038 e Q040 dependem da
+back (texto de apoio comum ficou só na questão anterior); pé das imagens cortado e aspas trocadas: item de 21/12 (2000)
+em `problemas-front-back.md`.
+
+**Próximo passo exato: corrigir 1999** (depois 1998: lá o `cab_sem_palavra.py` não acha os números 1 e 2, olhar a
+página; depois 2010; `data/enem/<ano>/regular_D1_CD1.json`, fora de
 `provas_liberadas.txt`). Por ano:
 1. Ver à vista todas as imagens de questão (folha de contato). Sem `blocos`, a página mostra a **imagem inteira da questão**
    (o texto fica escondido em "Ver texto extraído"): o recorte é o que o aluno vê. Conferir também os `texto_base`
@@ -187,3 +191,12 @@ Sugestão à redação (não bloqueia): 2001, `descricao` do texto 1 — "pousa 
   pizza embaralhados viraram lista: Geladeira 30%, Chuveiro 25%, Lâmpadas 20%, TV 10%, Máquina de lavar 5%, Ferro 5%,
   Outros 5%). Para a back: o gráfico serve à Q16 e à Q17 e não aparece em nenhuma; a Q17 não se resolve sem ele.
   Verificador: 593 antes e depois.
+- 21/12: **2000 conferida (não liberada).** Os números 8, 10 e 13 saem em Courier New no próprio PDF; o
+  `cab_sem_palavra.py` agora aceita outra fonte do mesmo tamanho na coluna para os números que faltam, e só usa a coluna
+  para desempatar número repetido (63/63 em 1999-2005; 1998 ainda sem 1 e 2). 2005 conferida de novo pelo comparador: 7
+  marcações, 0 "SEM JANELA". 35 imagens inteiras: completas, mas muitas com a última linha cortada no pé (back); Q041 e
+  Q043 "alternativas vazias" são gráficos/figuras na imagem (ficam). 28 questões só de texto: todas as palavras existem
+  no PDF; Q001 e Q020 "palavras coladas" são linhas de pontos do próprio PDF (ficam). Corrigidas à mão: Q048 (texto do
+  flúor e afirmações I-III estavam na alternativa E escondida da Q047) e Q047 (alternativa E). Para a back: Q012, Q038,
+  Q040 sem o texto de apoio comum; aspas “ ” trocadas por "―"/"‖" em 10 questões e T52; pé cortado nas imagens de 2000 e
+  2001 (este último não tinha sido visto na conferência de 2001). Verificador: 593 antes e depois.

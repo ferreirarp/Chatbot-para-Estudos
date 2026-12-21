@@ -4,10 +4,11 @@ Cada ano usa um formato ("04" em Garamond negrito em 2003, "4." em Times negrito
 negrito 12 em 2005...). Em vez de uma regra por ano, a função procura o estilo de letra (fonte + tamanho)
 em que mais números de 1 a 63 aparecem: esse é o estilo do cabeçalho. Ficam só os números nesse estilo
 (tamanho com folga de 1,2 pt), fora da capa (página 1) e do rodapé.
-Em 2001 o número vem com cada dígito repetido 4 vezes (ver desdobrar).
+Só valem números na posição horizontal das colunas; número que falta pode vir em outra fonte
+(2000). Em 2001 o número vem com cada dígito repetido 4 vezes (ver desdobrar).
 Usado por painel.py e comparar_pdf.py."""
 import re
-from collections import defaultdict
+from collections import Counter, defaultdict
 
 NUM = re.compile(r"\d{1,2}\.?")
 
@@ -36,8 +37,26 @@ def cabecalhos(pdf, nmax=63):
     for ip, w in cand:
         estilos[(w["fontname"], round(w["size"]))].add(int(w["text"].rstrip(".")))
     (fonte, tam), _ = max(estilos.items(), key=lambda kv: len(kv[1]))
+    no_estilo = [(ip, w) for ip, w in cand if w["fontname"] == fonte and abs(w["size"] - tam) <= 1.2]
+    # Colunas: posições horizontais (x0) onde os cabeçalhos se repetem (3 vezes ou mais).
+    # Só quando o mesmo número aparece mais de uma vez no estilo certo, fica o que está numa coluna
+    # (1998: "1" e "2" soltos no texto da questão 2).
+    cont = Counter(round(w["x0"]) for _, w in no_estilo)
+    colunas = [x for x, n in cont.items() if n >= 3]
+    na_coluna = lambda w: any(abs(w["x0"] - x) <= 3 for x in colunas)
+    vezes = Counter(int(w["text"].rstrip(".")) for _, w in no_estilo)
     por_pag = defaultdict(list)
+    achados = set()
+    for ip, w in no_estilo:
+        n = int(w["text"].rstrip("."))
+        if vezes[n] == 1 or na_coluna(w):
+            por_pag[ip].append(w); achados.add(n)
+    # 2000: alguns números saíram em outra fonte (Courier New) no próprio PDF; aceita o mesmo tamanho na
+    # mesma coluna, só para os números que ainda faltam.
     for ip, w in cand:
-        if w["fontname"] == fonte and abs(w["size"] - tam) <= 1.2:
-            por_pag[ip].append(w)
+        n = int(w["text"].rstrip("."))
+        if n not in achados and w["fontname"] != fonte and abs(w["size"] - tam) <= 1.2 and na_coluna(w):
+            por_pag[ip].append(w); achados.add(n)
+    for ip in por_pag:
+        por_pag[ip].sort(key=lambda w: (w["x0"], w["top"]))
     return por_pag
