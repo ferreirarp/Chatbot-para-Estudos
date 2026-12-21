@@ -1,18 +1,18 @@
 ## RESUMO PARA RETOMAR (sessão fichas, 21/12/2026; ler antes de continuar)
 
 - **Em andamento:** 2014 terceira aplicação, 2º dia (CD6), id no banco `2014-terceira-D2-CD6`, prova `2014_terceira_D2_CD6`.
-  Prontos: lote 1 (Q91-95, inglês e espanhol; chaves `"91-ingles"`, `"91-espanhol"`), lote 2 (Q96-105) e lote 3
-  (Q106-115) = 30 fichas.
-  **Próximo passo:** lote 4 (Q116-125) com `python3 scripts/fichas_enem/ver.py 2014-terceira-D2-CD6 116 125`;
-  depois Q126-135 (Linguagens) e Q136-180 (Matemática), 10 por lote. Texto original: PDF do INEP baixado com
+  Prontos: lote 1 (Q91-95, inglês e espanhol; chaves `"91-ingles"`, `"91-espanhol"`), lote 2 (Q96-105), lote 3
+  (Q106-115) e lote 4 (Q116-125) = 40 fichas.
+  **Próximo passo:** lote 5 (Q126-135, fim de Linguagens) com `python3 scripts/fichas_enem/ver.py 2014-terceira-D2-CD6 126 135`;
+  depois Q136-180 (Matemática), 10 por lote. Texto original: PDF do INEP baixado com
   `baixar()` (`scripts/comum.py`, chave `(2014, "terceira", 2, 6)`), para conferir alternativas e figuras.
 - Arquivo comum: `scripts/fichas_enem/r2014ter_D2_comum.py` (só Plataforma Assaad, "Questão NN caderno cinza ENEM 2014
   terceira aplicação 2° Dia"; Agatha quando aparece; o Descomplica não cobre a 3ª aplicação). Exporta ING, ESP, POR, MAT.
-  Lotes: `r2014ter_D2_lote01_Q091_095_LE.py`, `r2014ter_D2_lote02_Q096_105.py`, `r2014ter_D2_lote03_Q106_115.py`. Artes: definir `ARTES = "Artes"` no lote;
+  Lotes: `r2014ter_D2_lote01_Q091_095_LE.py`, `r2014ter_D2_lote02_Q096_105.py`, `r2014ter_D2_lote03_Q106_115.py`, `r2014ter_D2_lote04_Q116_125.py`. Artes: definir `ARTES = "Artes"` no lote;
   Educação Física: `EF = "Educação Física"` (conteúdo "Estudo das práticas corporais").
-- Verificador (`python3 scripts/comentarios.py`): **5130 fichas, 0 erro** (21/12, após o lote 3). **Nada publicado.** Tudo commitado.
+- Verificador (`python3 scripts/comentarios.py`): **5140 fichas, 0 erro** (21/12, após o lote 4). **Nada publicado.** Tudo commitado.
 - Banco de fichas 2014-2015: 2015 completo (4 provas); 2014 regular D1 90 e D2 95; reaplicação D1 90 e D2 95;
-  terceira D1 90; terceira D2 30 de 95.
+  terceira D1 90; terceira D2 40 de 95.
 - Ordem depois de 2014: 2013, 2012, 2011 (regular e reaplicação), 2010 e 2009 (ver `docs/plano.md`).
   Ao fazer 2011 2ª aplicação D2 Q163: gabarito trocado de B (oficial) para **D** (decisão da Roberta, 20/12; 1/4: mesma
   altura e raio dobrado → volume 4 vezes maior). A ficha deve explicar ao aluno que o oficial era B, que a conta dá D e que
