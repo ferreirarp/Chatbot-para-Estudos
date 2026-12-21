@@ -573,15 +573,48 @@ def texto_da_questao(pdf, q: dict) -> tuple[str, dict[str, str]]:
     return "\n".join(corpo).strip(), alternativas
 
 
+def symbol_padrao(prova: Path) -> Path:
+    """1999: a fonte Symbol vem como TrueType sem o arquivo da fonte embutido. O desenho das imagens usa
+    então uma fonte comum no lugar e troca os símbolos pela letra do mesmo código ("→" vira "Æ", "×" vira
+    "¥", "≤" vira "£"). Declarada como Type1, a Symbol passa a ser a fonte padrão do PDF (vem com o
+    leitor), com os símbolos certos. Grava uma cópia corrigida ao lado do original no cache e devolve o
+    caminho dela; sem essa fonte no PDF, devolve o original. A cópia serve só para DESENHAR as imagens:
+    lido pela cópia, o texto piora ("→" sai "fi"), então o texto continua vindo do original."""
+    from pypdf import PdfReader, PdfWriter
+    from pypdf.generic import NameObject
+
+    copia = prova.with_name(prova.stem + "_symbol.pdf")
+    if copia.exists():
+        return copia
+    escritor = PdfWriter(clone_from=PdfReader(str(prova)))
+    trocou = False
+    for pg in escritor.pages:
+        fontes = pg["/Resources"].get_object().get("/Font") if "/Resources" in pg else None
+        for ref in (fontes.get_object().values() if fontes else []):
+            f = ref.get_object()
+            fd = f.get("/FontDescriptor")
+            embutida = fd is not None and any(k in fd.get_object() for k in ("/FontFile", "/FontFile2", "/FontFile3"))
+            if f.get("/BaseFont") == "/Symbol" and f.get("/Subtype") == "/TrueType" and not embutida:
+                f[NameObject("/Subtype")] = NameObject("/Type1")
+                trocou = True
+    if not trocou:
+        return prova
+    escritor.write(str(copia))
+    return copia
+
+
 def processar(ano: int, saida_raiz: Path) -> Path:
     prova = CACHE / str(ano) / f"{ano}_amarela.pdf"
     if not prova.exists():
         sys.exit(f"Falta {prova}: baixe com baixar() de scripts/comum.py (ver docs/status/download.md).")
+    para_desenhar = symbol_padrao(prova)
     gab = json.loads(GABARITOS.read_text(encoding="utf-8"))["gabaritos"][str(ano)]
     global ANO
     ANO = ano
     configurar(ano)
-    pdf = E.Documento(pdfplumber.open(str(prova)))
+    bruto = pdfplumber.open(str(prova))
+    bruto.path = para_desenhar  # o pdfplumber desenha as imagens a partir deste arquivo (texto: original)
+    pdf = E.Documento(bruto)
     achar_marcas(ano, pdf)
     # Negrito "falso" (cada letra desenhada 2 ou 4 vezes no mesmo lugar): o texto saía
     # "ÁÁllccooooll" (2007) e "aaaannnnoooossss" (2001). Tira as cópias depois de achar as
