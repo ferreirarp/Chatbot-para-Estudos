@@ -3,7 +3,7 @@
 Cada ano usa um formato ("04" em Garamond negrito em 2003, "4." em Times negrito 14 em 2004, "4" em Arial
 negrito 12 em 2005...). Em vez de uma regra por ano, a função procura o estilo de letra (fonte + tamanho)
 em que mais números de 1 a 63 aparecem: esse é o estilo do cabeçalho. Ficam só os números nesse estilo
-(tamanho com folga de 1,2 pt), fora da capa (página 1) e do rodapé.
+(tamanho com folga de 1,2 pt), fora do rodapé. A 1ª página entra (1998 começa as questões nela).
 Só valem números na posição horizontal das colunas; número que falta pode vir em outra fonte
 (2000). Em 2001 o número vem com cada dígito repetido 4 vezes (ver desdobrar).
 Usado por painel.py e comparar_pdf.py."""
@@ -25,8 +25,6 @@ def cabecalhos(pdf, nmax=63):
     """pdf: objeto pdfplumber aberto. Devolve {página: [palavra, ...]} só com os números de cabeçalho."""
     cand = []
     for ip, pg in enumerate(pdf.pages):
-        if ip == 0:
-            continue  # capa e instruções
         for w in pg.extract_words(extra_attrs=["size", "fontname"]):
             w = dict(w, text=desdobrar(w["text"]))
             if NUM.fullmatch(w["text"]) and w["top"] < pg.height - 60 and 1 <= int(w["text"].rstrip(".")) <= nmax:

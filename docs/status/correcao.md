@@ -52,8 +52,12 @@ em `problemas-front-back.md`.
 textos de apoio); símbolos trocados nas imagens (Q025, Q035, Q057 ilegíveis) e 7 questões sem o texto de apoio comum:
 item de 21/12 (1999) em `problemas-front-back.md`. T03 e T24 não dão para fazer pela correção (textos de apoio).
 
-**Próximo passo exato: corrigir 1998** (lá o `cab_sem_palavra.py` não acha os números 1 e 2, olhar a página; T31 é
-texto de apoio, então também não dá à mão; depois 2010; `data/enem/<ano>/regular_D1_CD1.json`, fora de
+**21/12: 1998 conferida, NÃO liberada** (registro no fim): 1 correção à mão (Q025); 5 questões sem o texto de apoio
+comum (Q019, Q024, Q039, Q046, Q060) e T31 (não dá pela correção): item de 21/12 (1998) em `problemas-front-back.md`.
+**1998-2008 conferidas; nenhuma liberada** (esperam a back; a lista de pendências por ano está em
+`problemas-front-back.md`, itens de 21/12).
+
+**Próximo passo exato: corrigir 2010** (as 5 questões de 2010 numa imagem só ficam com a back; `data/enem/<ano>/regular_D1_CD1.json`, fora de
 `provas_liberadas.txt`). Por ano:
 1. Ver à vista todas as imagens de questão (folha de contato). Sem `blocos`, a página mostra a **imagem inteira da questão**
    (o texto fica escondido em "Ver texto extraído"): o recorte é o que o aluno vê. Conferir também os `texto_base`
@@ -211,3 +215,9 @@ Sugestão à redação (não bloqueia): 2001, `descricao` do texto 1 — "pousa 
   rótulo fica só na primeira questão: Q004 (T03), Q015, Q021, Q023, Q026/Q027 (o texto das sombras foi parar no pé da
   imagem da Q025), Q029, Q033; (3) pedaço de linha separadora no pé de várias imagens; (4) T03 e T24 não podem ser
   feitos pela correção (`edicoes.json` não edita textos de apoio). Verificador: 593 antes e depois.
+- 21/12: **1998 conferida (não liberada).** Os números 01 e 02 estão na 1ª página, que o `cab_sem_palavra.py` pulava;
+  agora ela entra (63/63 em 1998-2005; 2005 conferida de novo pelo comparador: 7 marcações, 0 "SEM JANELA"). 43
+  imagens inteiras completas; Q028 "alternativas vazias" são desenhos (fica); símbolos Symbol nas imagens certos. 20
+  questões só de texto: todas as palavras no PDF. Corrigida à mão: Q025 (algarismos romanos lidos como ",1", ",,1",
+  ",,,1", ",91"). Para a back: Q019, Q024, Q039, Q046, Q060 sem o texto de apoio comum; T31 não dá pela correção.
+  Verificador: 593 antes e depois.
