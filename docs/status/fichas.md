@@ -1,11 +1,11 @@
 ## RESUMO PARA RETOMAR (sessão fichas, 21/12/2026; ler antes de continuar)
 
-- **2013 regular D2 em andamento (21/12):** caderno 7 azul, id `2013-regular-D2-CD7`, prova `2013_regular_D2_CD7`.
+- **2013 regular D2 completo (21/12):** caderno 7 azul, id `2013-regular-D2-CD7`, prova `2013_regular_D2_CD7`.
   Prontos: lote 1 (Q91-100 = 15 fichas: 91-95 inglês e espanhol, chaves `"91-ingles"`/`"91-espanhol"`, e Q96-100)
   lote 2 (Q101-110, `r2013reg_D2_lote02_Q101_110.py`) lote 3 (Q111-120, `..._lote03_Q111_120.py`)
   lote 4 (Q121-130, `..._lote04_Q121_130.py`), lote 5 (Q131-135, `..._lote05_Q131_135.py`; Linguagens completo)
   lote 6 (Q136-145, `..._lote06_Q136_145.py`), lote 7 (Q146-155, `..._lote07_Q146_155.py`) e lote 8 (Q156-165,
-  `..._lote08_Q156_165.py`) e lote 9 (Q166-175, `..._lote09_Q166_175.py`) = **90 de 95**. Comum: `scripts/fichas_enem/r2013reg_D2_comum.py` (mesmo modelo do D1; aceita chaves de língua).
+  `..._lote08_Q156_165.py`), lote 9 (Q166-175, `..._lote09_Q166_175.py`) e lote 10 (Q176-180, `..._lote10_Q176_180.py`) = **95 de 95, D2 completo**. Comum: `scripts/fichas_enem/r2013reg_D2_comum.py` (mesmo modelo do D1; aceita chaves de língua).
   Lote: `r2013reg_D2_lote01_Q091_100.py`. PDF: `.cache/enem/2013/2013_PV_impresso_D2_CD7.pdf` (baixado com
   `baixar()`, chave `(2013, "regular", 2, 7)`; não vem com a alternativa marcada, ao contrário do D1). Páginas: inglês
   3-4, espanhol 5-6, Q96 6, Q97-100 7, Q101-135 8-18, Matemática a partir da 19 (Q136-139 p. 19, Q140-143 p. 20).
@@ -49,8 +49,14 @@
   Lote 9 (Q166-175): páginas 27-30 renderizadas e lidas; contas refeitas, todas iguais ao gabarito. Letras de 9
   vistas no WebSearch; Q169 só com a resposta (Caio e Eduardo) e a busca disse que a letra não aparecia => `sem_letra`.
   Verificador após o lote 9: 5374 fichas, 0 erro; manutenção: 587.
-  **Próximo passo:** lote 10 (Q176-180, fim do D2), páginas 30-31. Sem Firecrawl, a letra só entra se aparecer no
-  WebSearch; senão `sem_letra` e conta refeita.
+  Lote 10 (Q176-180): páginas 30-31 renderizadas (Q177 gráfico do Pisa e Q180 alternativas ampliados); contas
+  refeitas e letras das 5 vistas no WebSearch, todas iguais ao gabarito. Q178: a resolução publicada usa l = 2BD + 2AC
+  (bases dentro da bandeja, partes largas encostadas) = 24/5 = D; a ficha explica essa leitura e por que 28/5 (E) e 4
+  (C) não são o mínimo. Q177: horas de cada país não escritas em número (só a posição no gráfico).
+  Verificador após o lote 10: 5379 fichas, 0 erro; manutenção: 587.
+  `sem_letra` no D2: Q133, Q143, Q153 e Q169 (letra não vista na busca; conta ou leitura refeita).
+  **Próximo passo:** 2013 reaplicação D1 (`2013-reaplicacao-D1-CD3`, 90 questões), depois a reaplicação D2. Q148
+  de 2014 3ª apl. continua esperando "pronto" em `correcao.md` (conferido em 21/12, ainda aberto).
 - **2013 iniciado (21/12); regular D1 completo:** regular D1 (caderno 1 azul), id `2013-regular-D1-CD1`, prova `2013_regular_D1_CD1`.
   Prontos: lotes 1 a 9 (Q1-90) = **90 de 90, D1 completo** (Q46 em diante é Ciências da Natureza; o comum já trata a área). Arquivo comum `scripts/fichas_enem/r2013reg_D1_comum.py` (chaves em texto;
   Descomplica como recurso principal, com endereço `.../questoes/2013/primeiro-dia/<final visto na busca>`; Assaad
