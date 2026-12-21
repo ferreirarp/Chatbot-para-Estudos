@@ -13,7 +13,9 @@
   caderno). Lote 1 (Q1-10, `r2013rea_D1_lote01_Q001_010.py`): Descomplica rotula "caderno cinza", mas texto e
   numeração batem com o caderno 3 branco. Letra vista: Q1-4 e Q10; Q5-9 `sem_letra` (só comentário ou texto da
   alternativa). Verificador: 5389 fichas, 0 erro; manutenção: 587. **10 de 90.**
-  **Próximo passo:** lote 2 (Q11-20), páginas 5-9.
+  Lote 2 (Q11-20, `..._lote02_Q011_020.py`): só texto. Letra vista: Q12, Q13, Q16, Q17, Q19; Q11 (campo de
+  gabarito vazio no trecho), Q14, Q15, Q18, Q20 `sem_letra`. Verificador: 5399 fichas, 0 erro; manutenção: 587.
+  **20 de 90.** **Próximo passo:** lote 3 (Q21-30), páginas 9-12.
 - **2013 regular D2 completo (21/12):** caderno 7 azul, id `2013-regular-D2-CD7`, prova `2013_regular_D2_CD7`.
   Prontos: lote 1 (Q91-100 = 15 fichas: 91-95 inglês e espanhol, chaves `"91-ingles"`/`"91-espanhol"`, e Q96-100)
   lote 2 (Q101-110, `r2013reg_D2_lote02_Q101_110.py`) lote 3 (Q111-120, `..._lote03_Q111_120.py`)
