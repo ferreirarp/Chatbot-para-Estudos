@@ -38,7 +38,10 @@ de 21/12 (2004) em `problemas-front-back.md`.
 **21/12: 2003 conferida, NÃO liberada** (registro no fim): nenhuma correção à mão; T10, T57 (e sobrescritos no texto
 escondido) no item de 21/12 (2003) em `problemas-front-back.md`.
 
-**Próximo passo exato: corrigir 2002** (depois 2001 ... 1998; `data/enem/<ano>/regular_D1_CD1.json`, fora de
+**21/12: 2002 conferida, NÃO liberada** (registro no fim): 1 correção à mão (Q030); Q009 (linha tracejada no pé) no item
+de 21/12 (2002) em `problemas-front-back.md`.
+
+**Próximo passo exato: corrigir 2001** (antes, testar nela o `cab_sem_palavra.py`; depois 2000 ... 1998; `data/enem/<ano>/regular_D1_CD1.json`, fora de
 `provas_liberadas.txt`). Por ano:
 1. Ver à vista todas as imagens de questão (folha de contato). Sem `blocos`, a página mostra a **imagem inteira da questão**
    (o texto fica escondido em "Ver texto extraído"): o recorte é o que o aluno vê. Conferir também os `texto_base`
@@ -165,3 +168,9 @@ Sugestão à redação (não bloqueia): 2001, `descricao` do texto 1 — "pousa 
   milhar, como no PDF). Textos de apoio: T04 (abertura e gráfico da Q04, usados também na Q05) ok; T24 ok; T10 (estrofes)
   e T57 (crédito na figura) para a back. Verificador: 593 antes e depois; a pendência da 2003 é Q063 "alternativa E
   vazia", que fica: questão em imagem inteira, a alternativa E (poema) aparece na imagem.
+- 21/12: **2002 conferida (não liberada).** Cabeçalhos achados pelo `cab_sem_palavra.py` (63/63). 38 questões em imagem
+  inteira, todas fiéis ao PDF (painéis lado a lado); Q020 e Q022 "alternativas vazias" são figuras na imagem (ficam).
+  Só texto: iguais ao PDF; Q041 e Q044 marcadas pelo comparador só porque começam acima do número no PDF (texto certo,
+  inclusive "254 e 255 dias", como no PDF); Q045 "palavras coladas" é a linha de pontos do próprio PDF (fica).
+  Corrigida à mão: Q030 (4 marcadores • viraram "!"; único caso em 1998-2008). Para a back: Q009 termina com linha
+  tracejada que pertence ao texto seguinte. Verificador: 593 antes e depois.
