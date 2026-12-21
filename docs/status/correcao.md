@@ -11,8 +11,14 @@ prontos para correção** (`docs/status/back.md`, RESUMO e entradas de 20/12). N
 - Propostas de redação **1998-2026** revisadas e liberadas para a sessão de fichas comentar (nenhuma mudou).
 - As 11 dúvidas de `data/enem/edicoes/duvidas.json` decididas pela Roberta e aplicadas (20/12). Nenhuma aberta.
 
-**Próximo passo exato: corrigir 1998-2008** (11 provas, 693 questões, `data/enem/<ano>/regular_D1_CD1.json`, ainda fora
-de `provas_liberadas.txt`), **começando por 2008** e descendo. Por ano:
+**21/12: 2008 conferida, NÃO liberada** (registro no fim). Só 1 correção à mão (Q006); o resto depende da back (item de
+21/12 em `problemas-front-back.md`, Back: textos de apoio não editáveis por `edicoes.json`, soneto T12, créditos nas figuras
+dos textos de apoio, espaços em créditos, hífen + espaço, "(cid:", fio no pé da imagem). **Sugestão:** conferir todos os
+anos (2007 → 1998), juntar os defeitos de script num pedido só à back, e liberar 1998-2008 juntos depois do conserto.
+Para conferir: `painel.py` agora mostra a imagem inteira da questão (1998-2008); detectores de texto no registro de 21/12.
+
+**Próximo passo exato: corrigir 2007** (depois 2006 ... 1998; `data/enem/<ano>/regular_D1_CD1.json`, fora de
+`provas_liberadas.txt`). Por ano:
 1. Ver à vista todas as imagens de questão (folha de contato). Sem `blocos`, a página mostra a **imagem inteira da questão**
    (o texto fica escondido em "Ver texto extraído"): o recorte é o que o aluno vê. Conferir também os `texto_base`
    (`<ano>/regular_D1_CD1_textos_base.json`) e as questões só de texto (comparação com o PDF).
@@ -83,6 +89,17 @@ Sugestão à redação (não bloqueia): 2001, `descricao` do texto 1 — "pousa 
   só-texto não acusadas.
 - 20/12: 1998 conferida e devolvida à back; varredura de 1999-2008; pedido único "1998-2008" em `back.md`, atendido pela
   back no mesmo dia (cabeçalho "ENEM/98", alternativa E cortada, "RASCUNHO" em 2006-2008, 31 textos de apoio novos).
+
+- 21/12: **2008 conferida (não liberada).** Método: banco temporário com 2008 (linha em `provas_liberadas.txt`, depois
+  desfeita), `comparar_pdf.py 2008 2008` (Q001-Q008 saem "SEM JANELA": conferidas lendo o PDF), `painel.py` nas 22 questões
+  com imagem inteira (todas fiéis ao PDF, só a Q034 com fio no pé), os 7 textos de apoio ao lado da página do PDF, e
+  detectores de texto (alternativas no enunciado, "(cid:", ponto sem espaço, dígito solto, alternativa vazia/longa, linhas
+  curtas). Gabaritos de 1998-2008 iguais a `gabaritos_1998_2008.json` (63/63 em todos os anos). Corrigido em `edicoes.json`:
+  **Q006** A "CO oriundo da respiração das 2 árvores" → "CO₂ oriundo da respiração das árvores". Q037 (alternativas A, B, D
+  vazias no texto) fica: são desenhos e a página mostra a imagem inteira. Para a back (não consertado à mão, 3+ casos ou
+  impossível por `edicoes.json`): T12 (soneto com números de verso intercalados), T22 (crédito partido entre figura e texto),
+  créditos dentro das figuras de T01 T30 T35 T48, Q006 Q047 Q055 Q020 (espaço faltando em créditos), Q020 Q061 (hífen +
+  espaço), Q007 (marcador "(cid:377)"; o aluno vê), Q034 (fio no pé).
 
 ## Propostas para o CLAUDE.md (não editado agora: outras sessões salvam no mesmo branch)
 - Correção só em `edicoes.json` (nunca no JSON de origem); caminho de figura completo dentro da edição; `*_ed1.png` no git.
