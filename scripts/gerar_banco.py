@@ -245,14 +245,51 @@ def completar_caminhos(qid: str, ed: dict, avisos: list[str]) -> None:
         ed["imagem"] = corrigir(ed["imagem"], "imagem da questão")
 
 
-def aplicar_edicoes(banco: list[dict], avisos: list[str]) -> None:
-    """Edições feitas na interface e incorporadas por aplicar_edicoes.py."""
+RE_ID_TEXTO = re.compile(r"^\d{4}-.+-T\d+$")  # id de texto de apoio: "1998-regular-D1-CD1-T31"
+
+
+def aplicar_edicao_texto(tid: str, ed: dict, textos_base: dict, avisos: list[str]) -> None:
+    """Edição de um texto de apoio (arquivos *_textos_base.json). Só os campos "blocos",
+    "questoes" e "revisar" podem ser trocados; a figura com caminho relativo ganha o
+    prefixo do ano, como nas questões."""
+    t = textos_base.get(tid)
+    if not t:
+        avisos.append(f"edição de {tid}: texto de apoio não existe no banco")
+        return
+    completar_caminhos(tid, ed, avisos)
+    campos = ed.get("campos", {})
+    outros = set(campos) - {"blocos", "questoes", "revisar"}
+    if outros:
+        avisos.append(f"edição de {tid}: campos ignorados em texto de apoio: {sorted(outros)}")
+    for k in ("blocos", "questoes", "revisar"):
+        if k in campos:
+            t[k] = campos[k]
+    t["editado_no_repositorio"] = True
+
+
+def aplicar_edicoes(banco: list[dict], avisos: list[str], textos_base: dict | None = None) -> None:
+    """Edições feitas na interface e incorporadas por aplicar_edicoes.py.
+    Além das questões, aceita (21/12/2026, pedido da correção):
+    - id de texto de apoio ("...-T31"): troca os blocos do texto;
+    - {"apagar": true, "motivo": "..."} numa questão: tira a questão do banco
+      (questão falsa da extração; o JSON de origem não muda)."""
     arq = DADOS / "edicoes" / "edicoes.json"
     if not arq.exists():
         return
     edicoes = json.loads(arq.read_text(encoding="utf-8"))
     por_id = {q["id"]: q for q in banco}
     for qid, ed in edicoes.items():
+        if RE_ID_TEXTO.match(qid):
+            aplicar_edicao_texto(qid, ed, textos_base or {}, avisos)
+            continue
+        if ed.get("apagar"):
+            if qid in por_id:
+                banco.remove(por_id.pop(qid))
+                if not ed.get("motivo"):
+                    avisos.append(f"edição de {qid}: questão apagada sem motivo")
+            else:
+                avisos.append(f"edição de {qid}: questão a apagar não existe no banco")
+            continue
         q = por_id.get(qid)
         if not q:
             avisos.append(f"edição de {qid}: questão não existe no banco")
@@ -430,7 +467,7 @@ def main() -> None:
             "window.BANCO_PRIVADO = " + json.dumps({"questoes": privado, "textos_base": textos_privados}, ensure_ascii=False) + ";\n",
             encoding="utf-8")
         print(f"{len(privado)} questões privadas -> data/banco_privado.js")
-    aplicar_edicoes(banco, avisos)
+    aplicar_edicoes(banco, avisos, textos_base)
     enunciado_dos_blocos(banco)
     escalas = calibrar(banco)
     for q in banco:

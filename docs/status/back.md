@@ -3,6 +3,18 @@
 ## RESUMO PARA RETOMAR (atualizado em 21/12/2026; ler antes de continuar)
 **PEDIDO ABERTO (correção, 21/12/2026):** consertar no script os defeitos achados na correção de **1998-2008 e 2010** (nenhum desses anos foi liberado). Lista completa e exemplos: itens de 21/12 em `docs/status/problemas-front-back.md` (seção Back, um por ano). Principais: texto/figura de apoio comum que fica só na 1ª questão (1998-2001; 2010 "Figura para as questões" / "responda às questões N e M"); símbolos da fonte Symbol trocados nas imagens de 1999; pé da imagem cortando a última linha (2000, 2001); aspas trocadas em 2000; questão inteira numa imagem (2010, 10 questões); alternativas-imagem repetidas (2010, 9); questão falsa 2010 2ª apl. D2 Q9; textos de apoio 1998 T31, 1999 T03 e T24 (a correção não edita textos de apoio). Ao terminar, marcar "pronto" aqui, por ano. A correção já corrigiu à mão o que está listado em cada item (não desfazer).
 
+**Andamento do pedido (21/12):** consertos em ordem combinada com a Roberta: 1. `edicoes.json` edita textos de apoio e
+apaga questão; 2. texto/figura comum só na 1ª questão (1998-2001, 2010); 3. Symbol nas imagens de 1999; 4. pé da imagem
+(fios, traços, última linha cortada); 5. crédito na figura dos textos de apoio; 6. poemas (colunas, números de verso,
+linhas em branco); 7. detalhes de texto (aspas 2000, hífen+espaço, espaço em crédito, cid, linha com ε/π como figura);
+8. 2010 (questão inteira numa imagem, alternativas-imagem repetidas).
+- **1: PRONTO** (`gerar_banco.py`: `aplicar_edicao_texto()` e `apagar` em `aplicar_edicoes()`; `manutencao.py` pula a
+  questão apagada). Banco gerado idêntico ao do script antigo; testado com edições fictícias fora do repositório. Formato
+  avisado no topo de `correcao.md`. Anos ainda não liberados: nada muda no banco até a correção gravar as edições.
+- Verificador: 593 pendências antes (último registro), 588 agora; a queda vem das correções à mão já gravadas pela
+  correção, não desta mudança (Q009 sai da conta quando a correção gravar o `apagar`).
+- 2 a 8: a fazer.
+
 **Estado (antes do pedido acima):** nenhum pedido aberto da correção. Tudo commitado e enviado. Nada publicado (só com a revisão completa e o
 sim da Roberta). Verificador (`python3 scripts/manutencao.py --so-verificar`): **593 pendências**, estável.
 

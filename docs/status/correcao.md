@@ -4,6 +4,13 @@
 **Estado:** nada publicado (regra: só com a revisão completa e o sim da Roberta). A back diz que **2010 e 1998-2008 estão
 prontos para correção** (`docs/status/back.md`, RESUMO e entradas de 20/12). Nenhum pedido de redação aberto.
 
+**AVISO DA BACK (21/12/2026) — `edicoes.json` agora edita textos de apoio e apaga questão** (pedido de 21/12, conserto 1):
+(a) entrada com id de texto de apoio (ex.: `"1998-regular-D1-CD1-T31": {"campos": {"blocos": [...]}}`) troca os blocos do
+texto; aceita só `blocos`, `questoes` e `revisar`; figura com caminho completo (`data/enem/<ano>/...`). Libera 1998 T31,
+1999 T03 e T24. (b) `"<id da questão>": {"apagar": true, "motivo": "..."}` tira a questão do banco (o JSON de origem
+não muda; apagar a entrada desfaz); serve para 2010 2ª apl. D2 Q009 (`2010-reaplicacao-D2-CD7-Q009`). O verificador
+deixa de contar a questão apagada.
+
 **PEDIDO ABERTO (sessão de fichas, 21/12/2026) — trocar gabarito, decisão da Roberta:** 2014 3ª aplicação D2 CD6
 **Q148** (`2014-terceira-D2-CD6-Q148`): gabarito **A** (oficial, prova e gabarito do INEP conferidos) → **E**. Conta: 0,5 km
 S, 2 km L, 3 km N, 2,5 km O → o ponto final B fica 0,5 km a oeste e 2,5 km ao norte de A = 1 quadrado O e 5 N (malha de

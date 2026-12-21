@@ -38,6 +38,8 @@ def anomalias() -> list[str]:
             continue
         ano = Path(f).parent.name
         for q in json.loads(Path(f).read_text(encoding="utf-8")):
+            if (edicoes.get(q["id"]) or {}).get("apagar"):
+                continue  # questão falsa apagada por edição: não entra no banco
             ed = (edicoes.get(q["id"]) or {}).get("campos", {})
             alts = ed.get("alternativas") or q.get("alternativas") or {}
             imgs = ed.get("alternativas_imagem", q.get("alternativas_imagem")) or {}
