@@ -1,7 +1,9 @@
 # Situação: sessão back
 
 ## RESUMO PARA RETOMAR (atualizado em 21/12/2026; ler antes de continuar)
-**Estado:** nenhum pedido aberto da correção. Tudo commitado e enviado. Nada publicado (só com a revisão completa e o
+**PEDIDO ABERTO (correção, 21/12/2026):** consertar no script os defeitos achados na correção de **1998-2008 e 2010** (nenhum desses anos foi liberado). Lista completa e exemplos: itens de 21/12 em `docs/status/problemas-front-back.md` (seção Back, um por ano). Principais: texto/figura de apoio comum que fica só na 1ª questão (1998-2001; 2010 "Figura para as questões" / "responda às questões N e M"); símbolos da fonte Symbol trocados nas imagens de 1999; pé da imagem cortando a última linha (2000, 2001); aspas trocadas em 2000; questão inteira numa imagem (2010, 10 questões); alternativas-imagem repetidas (2010, 9); questão falsa 2010 2ª apl. D2 Q9; textos de apoio 1998 T31, 1999 T03 e T24 (a correção não edita textos de apoio). Ao terminar, marcar "pronto" aqui, por ano. A correção já corrigiu à mão o que está listado em cada item (não desfazer).
+
+**Estado (antes do pedido acima):** nenhum pedido aberto da correção. Tudo commitado e enviado. Nada publicado (só com a revisão completa e o
 sim da Roberta). Verificador (`python3 scripts/manutencao.py --so-verificar`): **593 pendências**, estável.
 
 **Feito em 18-20/12 (detalhes técnicos em "Referência técnica" abaixo):**
