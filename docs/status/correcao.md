@@ -26,7 +26,10 @@ Para conferir: `painel.py` agora mostra a imagem inteira da questão (1998-2008)
 **21/12: 2005 conferida, NÃO liberada** (registro no fim): 2 correções à mão (Q026, Q046); defeitos de script no item de
 21/12 (2005) em `problemas-front-back.md`.
 
-**Próximo passo exato: corrigir 2004** (depois 2003 ... 1998; `data/enem/<ano>/regular_D1_CD1.json`, fora de
+**21/12: 2004 conferida, NÃO liberada** (registro no fim): nenhuma correção à mão; 1 defeito de script (T20, T26) no item
+de 21/12 (2004) em `problemas-front-back.md`.
+
+**Próximo passo exato: corrigir 2003** (depois 2002 ... 1998; `data/enem/<ano>/regular_D1_CD1.json`, fora de
 `provas_liberadas.txt`). Por ano:
 1. Ver à vista todas as imagens de questão (folha de contato). Sem `blocos`, a página mostra a **imagem inteira da questão**
    (o texto fica escondido em "Ver texto extraído"): o recorte é o que o aluno vê. Conferir também os `texto_base`
@@ -134,4 +137,12 @@ Sugestão à redação (não bloqueia): 2001, `descricao` do texto 1 — "pousa 
   PDF). `checar.py`: Q033 e Q036 "alt desalinhada" são imagem inteira; Q055 cid fica para a back. Para a back: poemas
   de duas colunas misturados (T01 T20 T58), pedaço de fio no pé (Q014 Q016 Q019 Q023), crédito na figura (T17), hífen +
   espaço (Q053 A).
-
+- 21/12: **2004 conferida (não liberada).** O PDF de 2004 abre cada questão com "4." (número e ponto) em letra grande.
+  `painel.py` e `comparar_pdf.py` passaram a reconhecer o número da questão pelo tamanho da letra (>= 12, fora da capa),
+  regra que vale para 2004 e 2005; conferido com 2004-2008 liberadas de forma temporária: 0 "SEM JANELA" em todas, 2005
+  com as mesmas 7 marcações de antes. (Atenção: o comparador só lê provas que estão em `provas_liberadas.txt`; a frase do
+  registro de 2005 sobre 2006-2008 só foi testada de verdade agora.) Para 2003, 2001 e 1998 a regra não acha os números:
+  olhar a página antes. 46 imagens inteiras fiéis ao PDF (Q14 e Q23, "alternativas sem texto", são gráficos e
+  pinturas na imagem). 17 questões só de texto iguais ao PDF. Textos de apoio T20 e T26: poema inteiro virou só figura,
+  com o crédito dentro (para a back). `checar.py 2004`: nada. Verificador `manutencao.py --so-verificar`: 593 pendências
+  antes e depois (2 da 2004: Q14 e Q23, alternativas na imagem).

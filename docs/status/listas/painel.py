@@ -34,13 +34,16 @@ def recorte_pdf(pdf, n):
                 return pg.crop((x0,max(0,w["top"]-8),x1,fim)).to_image(resolution=110).original.convert("RGB")
     return recorte_sem_palavra(p, n)
 
-def recorte_sem_palavra(p, n, xmin=138, xmax=148):
-    """2005: sem a palavra "Questão"; cada questão abre com um fio e o número à direita dele
-    (x0 entre 138 e 148, coluna única). Recorta do número até o próximo número da página."""
-    for pg in p.pages:
-        cabs=[w for w in pg.extract_words() if w["text"].isdigit() and xmin<w["x0"]<xmax and w["top"]<pg.height-60]
+def recorte_sem_palavra(p, n):
+    """2004-2005: sem a palavra "Questão"; cada questão abre com o número (2005: "4"; 2004: "4.") em letra
+    grande (tamanho >= 12), coluna única. A capa (página 1) fica de fora. Recorta do número até o próximo."""
+    for ip, pg in enumerate(p.pages):
+        if ip == 0:
+            continue
+        cabs=[w for w in pg.extract_words(extra_attrs=["size"])
+              if re.fullmatch(r"\d{1,2}\.?", w["text"]) and w["size"] >= 12 and w["top"] < pg.height-60]
         for w in cabs:
-            if int(w["text"])==n:
+            if int(w["text"].rstrip("."))==n:
                 fim=min([c["top"]-4 for c in cabs if c["top"]>w["top"]+5]+[pg.height-40])
                 return pg.crop((0,max(0,w["top"]-8),pg.width,fim)).to_image(resolution=90).original.convert("RGB")
 for qid in sys.argv[1:]:
