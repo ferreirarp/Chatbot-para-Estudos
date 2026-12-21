@@ -1,15 +1,15 @@
 ## RESUMO PARA RETOMAR (sessão fichas, 21/12/2026; ler antes de continuar)
 
 - **2013 iniciado (21/12):** regular D1 (caderno 1 azul), id `2013-regular-D1-CD1`, prova `2013_regular_D1_CD1`.
-  Prontos: lotes 1 a 6 (Q1-60) = **60 de 90** (Q46 em diante é Ciências da Natureza; o comum já trata a área). Arquivo comum `scripts/fichas_enem/r2013reg_D1_comum.py` (chaves em texto;
+  Prontos: lotes 1 a 7 (Q1-70) = **70 de 90** (Q46 em diante é Ciências da Natureza; o comum já trata a área). Arquivo comum `scripts/fichas_enem/r2013reg_D1_comum.py` (chaves em texto;
   Descomplica como recurso principal, com endereço `.../questoes/2013/primeiro-dia/<final visto na busca>`; Assaad
   `?p=` só no professor; Agatha quando aparece; habilidade do INEP lida do banco, sem nível). Lote:
-  `r2013reg_D1_lote01_Q001_010.py`, `r2013reg_D1_lote02_Q011_020.py`, `r2013reg_D1_lote03_Q021_030.py`, `r2013reg_D1_lote04_Q031_040.py`, `r2013reg_D1_lote05_Q041_050.py`, `r2013reg_D1_lote06_Q051_060.py`. Q1-19, Q21-36, Q38-42, Q44-58 e Q60: a letra do Descomplica apareceu na
-  busca e é a do gabarito. `sem_letra`: Q20 (letra C vista na busca sem saber de qual site) Q37 (resumo do Descomplica fala das hidrelétricas, sem a letra) e Q43 (página do Descomplica sem a letra). Q59: letra A vista só na Plataforma Assaad (a ficha avisa). Q57: artigo do Caderno Brasileiro de Ensino de Física critica o enunciado (recurso e aviso ao professor). Q34 (urbanização, gabarito C): a ficha avisa o professor que A também é plausível. Q15: o resumo do
+  `r2013reg_D1_lote01_Q001_010.py`, `r2013reg_D1_lote02_Q011_020.py`, `r2013reg_D1_lote03_Q021_030.py`, `r2013reg_D1_lote04_Q031_040.py`, `r2013reg_D1_lote05_Q041_050.py`, `r2013reg_D1_lote06_Q051_060.py`, `r2013reg_D1_lote07_Q061_070.py`. Q1-19, Q21-36, Q38-42, Q44-58 e Q60-70: a letra do Descomplica apareceu na
+  busca e é a do gabarito. `sem_letra`: Q20 (letra C vista na busca sem saber de qual site) Q37 (resumo do Descomplica fala das hidrelétricas, sem a letra) e Q43 (página do Descomplica sem a letra). Q59: letra A vista só na Plataforma Assaad (a ficha avisa). Q57: artigo do Caderno Brasileiro de Ensino de Física critica o enunciado (recurso e aviso ao professor). Q61: a palavra "dificuldades" aparece só no endereço (slug) do Descomplica, que não pode mudar; o texto da ficha não a usa. Q34 (urbanização, gabarito C): a ficha avisa o professor que A também é plausível. Q15: o resumo do
   Descomplica não justifica bem a B (a ficha avisa o professor). O PDF do INEP de 2013 D1 vem com a alternativa certa marcada (círculo verde): serve para conferir o
   gabarito. Q1-10 estão nas páginas 2-4 do PDF. Atualidades escritas sem data nem número.
-  Atualidades é campo obrigatório (o verificador acusa vazio). **Próximo passo:** lote 7 (Q61-70, a partir da página 20; Q61 é a do elevador hidráulico). Verificador após o lote 6: 5254 fichas, 0 erro; `manutencao.py
-  --so-verificar`: comentários "ok", 588 pendências (eram 593 no início; a queda veio do merge com outras sessões, não das fichas). Q148 de 2014 3ª apl. ainda espera a correção.
+  Atualidades é campo obrigatório (o verificador acusa vazio). **Próximo passo:** lote 8 (Q71-80, a partir da página 23; Q71 é a da varfarina, conta de diluição). Verificador após o lote 7: 5264 fichas, 0 erro; `manutencao.py
+  --so-verificar`: comentários "ok", 588 pendências, sem mudança no lote 7 (eram 593 no início; a queda veio do merge com outras sessões, não das fichas). Q148 de 2014 3ª apl. ainda espera a correção.
 - **Em andamento:** 2014 terceira aplicação, 2º dia (CD6), id no banco `2014-terceira-D2-CD6`, prova `2014_terceira_D2_CD6`.
   Prontos: lote 1 (Q91-95, inglês e espanhol; chaves `"91-ingles"`, `"91-espanhol"`), lote 2 (Q96-105), lote 3
   (Q106-115), lote 4 (Q116-125) lote 5 (Q126-135), lote 6
