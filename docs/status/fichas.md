@@ -46,9 +46,19 @@
 ### Comentários de redação
 - Escritos (46, todos `revisado: false`): 1998 a 2026 (regular; reaplicação 2010-2025; 2025 Belém). Scripts:
   `scripts/fichas_enem/redacao_1998_2006.py`, `redacao_2007_2014.py`.
-- Revisados pela sessão de revisão: 2001-2026. **Falta a revisão de 1998, 1999 e 2000** (pedido feito em `revisao.md`, 19/12).
+- Revisados pela sessão de revisão: 2001-2026. 1998-2000 revisados em 21/12 (3 ajustes pedidos abaixo; 1999 sem ajuste).
 - Os 9 ajustes pedidos pela revisão estão **feitos**: 7 palavras-chave de 2007-2014 (commit d46747f) e 2003 ("regras desse
   jogo" → imagem do "jogo" do texto 3) e 2005 (palavra-chave "direitos" tirada) (commit 4a3c39a).
+- **Pedido da revisão (21/12/2026), 1998** — ajustar em `redacao_1998_2006.py` (o JSON é gerado pelo script):
+  1. `entender_o_tema`: "construir o texto com suas próprias palavras e pedir um **título**" → "... e dar um **título**"
+     (quem pede é a prova; o aluno dá o título).
+  2. `professor`: "A prova de 1998 não pedia proposta de intervenção; ..." está incorreto como está. O enunciado não pedia,
+     mas a competência V da matriz de 1998-2008 (`data/matrizes/enem1998.json`) já tratava de "propostas de intervenção
+     solidária na realidade". Sugestão: "O enunciado de 1998 não pedia proposta de intervenção de forma explícita, mas a
+     competência V da matriz da época já tratava de propostas de intervenção solidária na realidade; o exemplo acima segue
+     os cinco elementos cobrados hoje."
+- **Pedido da revisão (21/12/2026), 2000** — em `redacao_1998_2006.py`, `entender_o_tema`: "um menino de 13 anos vendendo
+  balas no semáforo" → "um menino de 13 anos vendendo balas a motoristas numa esquina" (o texto 3 não fala em semáforo).
 - 2008: o tema é resumo nosso (a prova não tem tema escrito); o comentário diz isso. 2006: textos numerados 1-4 por nós.
 - Depois de gravar um comentário: `python3 scripts/redacao/empacotar.py` (atualiza `data/redacao/redacao.js`).
 
