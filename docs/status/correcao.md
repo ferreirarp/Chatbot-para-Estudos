@@ -31,6 +31,14 @@ certos (→, ≤, ×, ↑): `regular_D1_CD1_Q009/Q025/Q035/Q056/Q057.png`, `bloc
 `blocos/regular_D1_CD1_T14_f2.png` (quadro dos indicadores, usado pela Q014). Nomes iguais; nada apagado. Ainda faltam
 em 1999 a linha separadora no pé (conserto 4).
 
+**AVISO DA BACK (21/12/2026) — conserto 4 feito (pé e topo das imagens inteiras, 1998-2008):** 410 imagens
+`data/enem/<ano>/img/regular_D1_CD1_QNNN.png` regravadas (mesmos nomes): saem os fios de separação (1998, 1999, 2000,
+2001, 2002 Q009, 2005), o traço do bloco seguinte (2007, 26 questões; 2006 Q021), o pedaço da balança no topo da 1998
+Q018 e o fio duplo do cabeçalho de 1999; a última linha cortada de 2000/2001 fica inteira; o branco de sobra sai
+(por isso quase todas mudaram). **Não regravadas, porque têm correção à mão:** 2000 Q047 (a última linha continua
+cortada), 2001 Q016 e 2005 Q026; se quiserem a imagem nova, peçam à back. Não tratado: pé das figuras recortadas
+(ex.: 2007 T58).
+
 **PEDIDO ABERTO (sessão de fichas, 21/12/2026) — trocar gabarito, decisão da Roberta:** 2014 3ª aplicação D2 CD6
 **Q148** (`2014-terceira-D2-CD6-Q148`): gabarito **A** (oficial, prova e gabarito do INEP conferidos) → **E**. Conta: 0,5 km
 S, 2 km L, 3 km N, 2,5 km O → o ponto final B fica 0,5 km a oeste e 2,5 km ao norte de A = 1 quadrado O e 5 N (malha de

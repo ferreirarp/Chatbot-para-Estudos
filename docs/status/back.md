@@ -39,7 +39,19 @@ linhas em branco); 7. detalhes de texto (aspas 2000, hífen+espaço, espaço em 
   diferentes, mas o script antigo rodado sozinho dá o mesmo: é efeito da ordem de execução no desenho, não do
   conserto; não gravadas. Resto (vai com o 7): o texto escondido de busca de Q009/Q025/Q035/Q057 ainda tem "®",
   "£", "´" no lugar de →, ≤, ×.
-- 4 a 8: a fazer.
+- **4 (pé e topo das imagens inteiras, 1998-2008): PRONTO.** `extrair_prova_antiga.py` (`ajustar_bordas`, só para a
+  imagem inteira; o texto não muda): topo e pé de cada pedaço pelo conteúdo da questão (letras e desenhos com centro
+  dentro). Não conta: fio de separação (traços de até 1,5 pt que, na mesma altura, somam 10% da largura ou mais),
+  exceto borda de quadro (ponta de traço vertical da questão); no 1º pedaço, desenho que começa acima da borda;
+  pedaço sem conteúdo sai (faixa de topo de coluna: 2006-2008). O pé desce até 1,8 pt quando a letra passa do corte
+  (2000, 2001). Resolve: fios de 1998, 1999, 2000 Q059, 2001, 2002 Q009, 2005 Q014/Q016/Q019/Q023; traço de 2007
+  (26 questões) e 2006 Q021; última linha cortada (2000, 2001); 1998 Q018 (base da balança); fio duplo do cabeçalho
+  de 1999 no fim das questões que mudam de página. Antes × depois 1998-2008: JSON todos iguais; ~410 imagens
+  mudaram (quase todas só perdem branco de sobra); medidas as faixas tiradas e postas com tinta e conferidas à vista
+  ~45 (incl. as listadas pela correção e tabelas de 2006). Gravadas 410 (5 de 2003/2007 diferiam do repositório só
+  pelo ruído de desenho do conserto 3). **Não gravadas (correção à mão no texto):** 2000 Q047 (última linha
+  cortada), 2001 Q016, 2005 Q026. Não incluído: figuras recortadas dos blocos (ex.: pé da figura da 2007 T58).
+- 5 a 8: a fazer.
 
 **Estado (antes do pedido acima):** nenhum pedido aberto da correção. Tudo commitado e enviado. Nada publicado (só com a revisão completa e o
 sim da Roberta). Verificador (`python3 scripts/manutencao.py --so-verificar`): **593 pendências**, estável.
