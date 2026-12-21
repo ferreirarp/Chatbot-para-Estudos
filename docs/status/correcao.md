@@ -121,14 +121,3 @@ Sugestão à redação (não bloqueia): 2001, `descricao` do texto 1 — "pousa 
   `checar.py` e Q044 "alt A desalinhada" ficam: são imagem inteira (padrão da figura e tabela). Para a back: T05 e Q008
   (números de verso/linha intercalados), T52 f2 (linha de texto virou figura por causa do ε), T56 (crédito na figura),
   Q021 (traço no pé); hífen + espaço da Q056 já listado.
-
-## Propostas para o CLAUDE.md (não editado agora: outras sessões salvam no mesmo branch)
-- Correção só em `edicoes.json` (nunca no JSON de origem); caminho de figura completo dentro da edição; `*_ed1.png` no git.
-- Liberar prova = linha em `data/enem/provas_liberadas.txt` + `gerar_banco.py`; conferir que fora dela só muda `dificuldade`.
-- Decisões de correção da Roberta (20/12): crédito na figura → texto; fórmula impossível em texto → figura; índice com "_".
-- 1998-2008: a página mostra a imagem inteira da questão quando não há `blocos`; o recorte é o que o aluno vê e precisa
-  ser conferido à vista.
-- PDFs de 1998-2008: `https://download.inep.gov.br/educacao_basica/enem/provas/<ano>/<ano>_amarela.pdf` com `baixar()`
-  e `contexto_ssl()` de `scripts/comum.py`.
-- Antes de cada etapa, dizer à Roberta em 3 linhas o que vai fazer e esperar o sim.
-- Quem acha defeito para outra área só registra no status da área dona e para; a área dona marca "pronto" no próprio status.

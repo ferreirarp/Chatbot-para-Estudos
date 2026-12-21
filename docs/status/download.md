@@ -87,17 +87,3 @@
   aplicadas): gravar em arquivo temporário e renomear no fim; aceitar a escala sem conferir quando não houver candidatos.
 - Mudança feita fora da área, autorizada pela Roberta: `scripts/importar_microdados.py` (~linha 398) usa
   `r.get("TP_LINGUA")` (2009 não tem a coluna); `item_adaptado` usa `r.get("IN_ITEM_ADAPTADO")` (não existe até 2012).
-
-## Propostas para o CLAUDE.md
-Regras que valeram nesta área e ainda não estão no `CLAUDE.md`. Não foram escritas lá porque outras sessões salvam no
-mesmo branch; a Roberta decide.
-1. Páginas do Inep: usar `www.gov.br/inep/...`; sem "www" o endereço não resolve neste ambiente.
-2. Pacotes de microdados (até 2 GB): ler só os arquivos necessários do zip remoto com `ArquivoRemoto`
-   (`scripts/importar_microdados.py`), sem baixar o pacote inteiro.
-3. Gabarito e habilidade de qualquer fonte nova: conferir com os microdados (`ITENS_PROVA` ou `TX_GABARITO_OBJETIVA`)
-   antes de usar. "Anulado" no PDF corresponde a "X" nos microdados.
-4. Se o link de um gabarito na página do Inep estiver errado, escolher outro caderno com gabarito próprio (nunca montar
-   o link à mão).
-5. Aplicação nova (2ª, 3ª, Belém...): pedir à back um tipo próprio; nunca reaproveitar o rótulo de outra aplicação.
-6. Tabelas em PDF de relatório: ler com `pdftotext -layout` (respeita a ordem visual); `pypdf` pode trocar a ordem do
-   texto. Valores que faltam ou divergem: conferir na imagem da página antes de concluir.

@@ -123,17 +123,7 @@ repositório é igual à saída antiga).
 azul, microdados 332/337/341/346, `ler_gabarito` do D2 devolve entrada falsa `2: "A"`; num ano novo até 2019,
 acrescentar a linha em `URLS_ATE_2019` em vez de baixar à mão.
 
-## Propostas para o CLAUDE.md (a Roberta decide; não editei o CLAUDE.md porque outras sessões salvam no mesmo branch)
-1. **Nome do verificador:** "rode o verificador" = `python3 scripts/manutencao.py --so-verificar` (anotar o número de
-   pendências antes e depois no status).
-2. **Mudança no extrator/estruturador:** sempre comparar código antigo × novo em todos os anos que passam pelo trecho
-   (`scripts/ferramentas/comparar_extracao/`) e conferir à vista as imagens que mudaram; gravar só onde o repositório é
-   igual à saída antiga e a questão não tem edição em `edicoes.json`.
-3. **Conserto específico de um ano** vai atrás de uma opção do perfil daquele ano (`ate_ano`, flags como `FUNDO_2010`)
-   ou do extrator antigo, para os outros anos não mudarem por construção.
-4. **Ao reextrair:** apagar as imagens que deixaram de existir e buscar referências a elas no repositório; avisar a
-   correção dos nomes de figura que mudaram ("pronto para correção" em `correcao.md`).
-5. **Branch compartilhado:** antes de cada push, `git fetch` + `git merge` (várias sessões enviam ao mesmo tempo);
-   nunca forçar. Edição de arquivo comum a todas (como o `CLAUDE.md`) só com combinação prévia.
-6. **Listas conferidas à mão que um script lê** (ex.: textos compartilhados de 1998-2008) ficam em
-   `docs/status/listas/` e contam como conserto no script (não como edição questão a questão).
+## Registro 21/12 (tarde)
+- CLAUDE.md juntado e compactado (106 → 90 linhas) com as propostas dos 5 status; regras por área em
+  `docs/regras/` (download, extracao, correcao, fichas). Seções de propostas apagadas dos status. Verificador: 593
+  pendências antes e depois.

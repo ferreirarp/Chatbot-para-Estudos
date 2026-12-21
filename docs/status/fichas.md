@@ -75,6 +75,13 @@
 - 2016 3ª aplic. D1 Q25: a página da Assaad cita "Argentina"; conferir se for revisar.
 - Pedido à ENEM 5 (redação) de que não comenta mais: feito à sessão que mandou a mudança; `redacao.md` não é desta área.
 
+## Pedido aberto (da back, 21/12/2026)
+- Ajustar `docs/comentarios_enem.md`, item 4 ("Números do INEP ... nível de dificuldade só se `ver.py` mostrar"):
+  a Roberta aprovou que fichas nunca citam o nível de dificuldade (regra em `docs/regras/fichas.md`). Tirar o nível
+  desse item.
+- Regras permanentes desta área agora ficam em `docs/regras/fichas.md` (ler ao começar). As propostas antigas
+  deste arquivo foram juntadas lá e no `CLAUDE.md`.
+
 ## Decisões em vigor
 - Nível de dificuldade só no final (decisão de 14/12, `docs/plano.md` seção 4): ninguém escreve nem recalcula nível;
   com o banco completo, `calibrar()` roda uma vez e grava os cortes; só então entra o parágrafo "Dados do INEP".
@@ -89,16 +96,3 @@
 4. Rodar o lote e `comentarios.py` (0 erro); conferir recursos não vazios e nenhuma palavra de nível no JSON.
 5. Atualizar este arquivo (apagar o "Retomar aqui" antigo, escrever o novo), commit "Fichas de comentário: <PROVA>, questões
    X a Y" e push.
-
-## Propostas para o CLAUDE.md (regras permanentes ainda não escritas lá; não editei o CLAUDE.md)
-- Fichas nunca trazem nível de dificuldade nem as palavras "Fácil", "Mediana", "Difícil", "dificuldade" (nem no sentido
-  comum); `ver.py` mostra o nível, mas ele não deve ser copiado.
-- Chaves das fichas sempre em texto (`"1"`, `"91-ingles"`), iguais em `registrar()` e `recs()`; chave numérica deixa os
-  recursos vazios sem erro no verificador.
-- Fonte cuja letra difere do gabarito oficial: fica fora dos recursos (ou entra com `sem_letra`), com nota ao professor;
-  nunca dizer que ela concorda.
-- Letra não vista no resumo da busca: `sem_letra=True`; a ficha diz que a resposta foi refeita por dois caminhos.
-- Classificação: usar a disciplina dona do conteúdo e o nome completo do tópico de `data/enem/taxonomia.json`; artes visuais e
-  música usam a disciplina "Artes", não "Língua Portuguesa".
-- Fato de atualidade que não foi conferido em busca: retirar ou trocar por um fato seguro; não escrever de memória sem aviso.
-- Distrator sem conta identificada: a ficha diz "Não identificamos a conta que leva a esse valor com os dados do enunciado."

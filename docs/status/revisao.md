@@ -115,21 +115,3 @@ Decidir lendo a questão e a descrição da habilidade, só quando 1998-2008 for
 
 Também pendente: `auditar_habilidade.py` escolher a matriz pela `habilidade.matriz` da questão quando
 entrarem 1998-2008 (`enem1998`) e as habilidades autorais.
-
-## Propostas para o CLAUDE.md
-
-(Não editado agora porque várias sessões salvam no mesmo branch. A Roberta decide.)
-
-- Arquivo gerado por script de outra área (fichas, comentários de redação, `redacao.js`) não se edita à
-  mão: pede-se o ajuste no status da área dona, senão a próxima execução desfaz a correção.
-- Conflito de merge em `docs/status/*.md`: os dois lados costumam ser acréscimos; manter os dois, nunca
-  descartar o texto da outra sessão. Em arquivo gerado (ex.: `data/redacao/redacao.js`), resolver gerando
-  de novo (`python3 scripts/redacao/empacotar.py`), não editando o conflito.
-- Nunca `git add .` nem `git add -A`: `data/redacao/pacotes/` (~20 MB) e outros gerados ficam fora do git;
-  adicionar os arquivos pelo nome.
-- Teste de links (curl/urllib) na nuvem dá erro de rede para sites do governo: não é link quebrado; não
-  afirmar que um link funciona ou não sem ter aberto.
-- Scripts de auditoria que gravam relatório fixo sobrescrevem o relatório anterior: restaurar com
-  `git checkout` depois de rodar em outro escopo.
-- Em 2009 em diante, o 2º dia do ENEM é Linguagens + Matemática e o 1º é Humanas + Natureza (não confundir
-  ao planejar amostras).
