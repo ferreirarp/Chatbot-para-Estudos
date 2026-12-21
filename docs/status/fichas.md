@@ -2,7 +2,7 @@
 
 - **2013 regular D2 em andamento (21/12):** caderno 7 azul, id `2013-regular-D2-CD7`, prova `2013_regular_D2_CD7`.
   Prontos: lote 1 (Q91-100 = 15 fichas: 91-95 inglês e espanhol, chaves `"91-ingles"`/`"91-espanhol"`, e Q96-100)
-  e lote 2 (Q101-110, `r2013reg_D2_lote02_Q101_110.py`) = **25 de 95**. Comum: `scripts/fichas_enem/r2013reg_D2_comum.py` (mesmo modelo do D1; aceita chaves de língua).
+  lote 2 (Q101-110, `r2013reg_D2_lote02_Q101_110.py`) e lote 3 (Q111-120, `..._lote03_Q111_120.py`) = **35 de 95**. Comum: `scripts/fichas_enem/r2013reg_D2_comum.py` (mesmo modelo do D1; aceita chaves de língua).
   Lote: `r2013reg_D2_lote01_Q091_100.py`. PDF: `.cache/enem/2013/2013_PV_impresso_D2_CD7.pdf` (baixado com
   `baixar()`, chave `(2013, "regular", 2, 7)`; não vem com a alternativa marcada, ao contrário do D1). Páginas: inglês
   3-4, espanhol 5-6, Q96 6, Q97-100 7, Q101-135 8-18, Matemática a partir da 19 (Q136-139 p. 19, Q140-143 p. 20).
@@ -16,7 +16,12 @@
   todas iguais ao gabarito (nenhum `sem_letra`); figuras das Q103, Q109 e Q110 conferidas na página renderizada;
   atualidades conferidas em busca (Acordo de Paris, Acordo Ortográfico obrigatório desde 2016, tombamento federal/
   estadual/municipal, PeNSE do IBGE, 12/6 Dia Mundial contra o Trabalho Infantil da OIT). Verificador após o lote 2:
-  5309 fichas, 0 erro; manutenção: comentários "ok", 587 pendências (antes 587). **Próximo passo:** lote 3 (Q111-120).
+  5309 fichas, 0 erro; manutenção: comentários "ok", 587 pendências (antes 587). Lote 3: letras todas iguais ao
+  gabarito; figuras das Q114 (Portinari), Q119 e Q120 vistas na página; atualidades conferidas em busca (forró
+  Patrimônio Cultural do Brasil em 2021, Lei Pelé e fim do passe, Lei 12.587/2012, painéis Guerra e Paz na ONU,
+  medidas socioeducativas do ECA). Atenção: a alternativa correta da Q120 tem a palavra proibida ("dificuldade");
+  a ficha a parafraseia. Verificador após o lote 3: 5319 fichas, 0 erro; manutenção: 587 pendências.
+  **Próximo passo:** lote 4 (Q121-130).
 - **2013 iniciado (21/12); regular D1 completo:** regular D1 (caderno 1 azul), id `2013-regular-D1-CD1`, prova `2013_regular_D1_CD1`.
   Prontos: lotes 1 a 9 (Q1-90) = **90 de 90, D1 completo** (Q46 em diante é Ciências da Natureza; o comum já trata a área). Arquivo comum `scripts/fichas_enem/r2013reg_D1_comum.py` (chaves em texto;
   Descomplica como recurso principal, com endereço `.../questoes/2013/primeiro-dia/<final visto na busca>`; Assaad
