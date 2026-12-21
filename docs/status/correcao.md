@@ -57,6 +57,12 @@ comum (Q019, Q024, Q039, Q046, Q060) e T31 (não dá pela correção): item de 2
 **1998-2008 conferidas; nenhuma liberada** (esperam a back; a lista de pendências por ano está em
 `problemas-front-back.md`, itens de 21/12).
 
+**2010 em andamento (21/12):** regular D1 conferido (à mão: Q004 E, Q005/Q006 figura comum, Q066, Q080, Q082, Q083, Q084;
+Q075 = questão inteira numa imagem, vai para a back). Regular D2 conferido (à mão: Q100, Q108, Q121, Q148, Q152, Q153,
+Q165, Q167, Q168, Q180; para a back: Q095-ingles/espanhol e Q166 inteiras numa imagem; Q144, Q147, Q156, Q158 com
+texto dentro da figura). Falta: 2ª apl. D1 e D2 (folhas de contato e as 21
+marcações do comparador; script `folha.py` no scratchpad). Nada liberado.
+
 **Próximo passo exato: corrigir 2010** (as 5 questões de 2010 numa imagem só ficam com a back; `data/enem/<ano>/regular_D1_CD1.json`, fora de
 `provas_liberadas.txt`). Por ano:
 1. Ver à vista todas as imagens de questão (folha de contato). Sem `blocos`, a página mostra a **imagem inteira da questão**
