@@ -2,17 +2,19 @@
 
 - **Em andamento:** 2014 terceira aplicação, 2º dia (CD6), id no banco `2014-terceira-D2-CD6`, prova `2014_terceira_D2_CD6`.
   Prontos: lote 1 (Q91-95, inglês e espanhol; chaves `"91-ingles"`, `"91-espanhol"`), lote 2 (Q96-105), lote 3
-  (Q106-115), lote 4 (Q116-125) e lote 5 (Q126-135) = 50 fichas (Linguagens completa).
-  **Próximo passo:** lote 6 (Q136-145, Matemática) com `python3 scripts/fichas_enem/ver.py 2014-terceira-D2-CD6 136 145`;
-  depois até Q180, 10 por lote (usar `MAT` do arquivo comum). Texto original: PDF do INEP baixado com
+  (Q106-115), lote 4 (Q116-125) lote 5 (Q126-135) e lote 6
+  (Q136-145) = 60 fichas (Linguagens completa).
+  **Próximo passo:** lote 7 (Q146-155) com `python3 scripts/fichas_enem/ver.py 2014-terceira-D2-CD6 146 155`;
+  depois até Q180, 10 por lote (usar `MAT` do arquivo comum). Matemática: o texto extraído do PDF perde os
+  números; renderizar as páginas com `pdftoppm -f N -l M -r 70 -png` e conferir na imagem (Q136-145: pág. 20-22). Texto original: PDF do INEP baixado com
   `baixar()` (`scripts/comum.py`, chave `(2014, "terceira", 2, 6)`), para conferir alternativas e figuras.
 - Arquivo comum: `scripts/fichas_enem/r2014ter_D2_comum.py` (só Plataforma Assaad, "Questão NN caderno cinza ENEM 2014
   terceira aplicação 2° Dia"; Agatha quando aparece; o Descomplica não cobre a 3ª aplicação). Exporta ING, ESP, POR, MAT.
-  Lotes: `r2014ter_D2_lote01_Q091_095_LE.py`, `r2014ter_D2_lote02_Q096_105.py`, `r2014ter_D2_lote03_Q106_115.py`, `r2014ter_D2_lote04_Q116_125.py`, `r2014ter_D2_lote05_Q126_135.py`. Artes: definir `ARTES = "Artes"` no lote;
+  Lotes: `r2014ter_D2_lote01_Q091_095_LE.py`, `r2014ter_D2_lote02_Q096_105.py`, `r2014ter_D2_lote03_Q106_115.py`, `r2014ter_D2_lote04_Q116_125.py`, `r2014ter_D2_lote05_Q126_135.py`, `r2014ter_D2_lote06_Q136_145.py`. Artes: definir `ARTES = "Artes"` no lote;
   Educação Física: `EF = "Educação Física"` (conteúdo "Estudo das práticas corporais").
-- Verificador (`python3 scripts/comentarios.py`): **5150 fichas, 0 erro** (21/12, após o lote 5). **Nada publicado.** Tudo commitado.
+- Verificador (`python3 scripts/comentarios.py`): **5160 fichas, 0 erro** (21/12, após o lote 6). **Nada publicado.** Tudo commitado.
 - Banco de fichas 2014-2015: 2015 completo (4 provas); 2014 regular D1 90 e D2 95; reaplicação D1 90 e D2 95;
-  terceira D1 90; terceira D2 50 de 95.
+  terceira D1 90; terceira D2 60 de 95.
 - Ordem depois de 2014: 2013, 2012, 2011 (regular e reaplicação), 2010 e 2009 (ver `docs/plano.md`).
   Ao fazer 2011 2ª aplicação D2 Q163: gabarito trocado de B (oficial) para **D** (decisão da Roberta, 20/12; 1/4: mesma
   altura e raio dobrado → volume 4 vezes maior). A ficha deve explicar ao aluno que o oficial era B, que a conta dá D e que
@@ -44,6 +46,7 @@
 - Distratores sem origem achada (a ficha diz isso):
   - Regular D2: Q136 B; Q137 A, E; Q147 B, C, E; Q149 A, D; Q150 B; Q151 C; Q153 C, D, E; Q155 C, D, E; Q159 A, B, E;
     Q162 D; Q163 A; Q164 C, E; Q165 B, E; Q167 A-D; Q169 A, B; Q170 B, C; Q175 B; Q179 A, C, D.
+  - Terceira D2: Q138 C, Q144 E.
   - Reaplicação D1: Q63 E, Q66 D, Q73 B, Q79 C e D, Q84 E. Reaplicação D2: Q139 A, C; Q144 C; Q145 B, C; Q147 B; Q148 E;
     Q149 C; Q150 E; Q153 E; Q155 B, C, E; Q157 C, D, E; Q159 B, C, D; Q161 A; Q165 A, B, E; Q166 B, C; Q167 C; Q168 C;
     Q170 A; Q172 B, C; Q174 A, B, D, E; Q175 A, C; Q177 A.
@@ -75,6 +78,13 @@
 - 2016 3ª aplic. D1 Q25: a página da Assaad cita "Argentina"; conferir se for revisar.
 - Pedido à ENEM 5 (redação) de que não comenta mais: feito à sessão que mandou a mudança; `redacao.md` não é desta área.
 
+## Pedido aberto (da back, 21/12/2026)
+- Ajustar `docs/comentarios_enem.md`, item 4 ("Números do INEP ... nível de dificuldade só se `ver.py` mostrar"):
+  a Roberta aprovou que fichas nunca citam o nível de dificuldade (regra em `docs/regras/fichas.md`). Tirar o nível
+  desse item.
+- Regras permanentes desta área agora ficam em `docs/regras/fichas.md` (ler ao começar). As propostas antigas
+  deste arquivo foram juntadas lá e no `CLAUDE.md`.
+
 ## Decisões em vigor
 - Nível de dificuldade só no final (decisão de 14/12, `docs/plano.md` seção 4): ninguém escreve nem recalcula nível;
   com o banco completo, `calibrar()` roda uma vez e grava os cortes; só então entra o parágrafo "Dados do INEP".
@@ -89,16 +99,3 @@
 4. Rodar o lote e `comentarios.py` (0 erro); conferir recursos não vazios e nenhuma palavra de nível no JSON.
 5. Atualizar este arquivo (apagar o "Retomar aqui" antigo, escrever o novo), commit "Fichas de comentário: <PROVA>, questões
    X a Y" e push.
-
-## Propostas para o CLAUDE.md (regras permanentes ainda não escritas lá; não editei o CLAUDE.md)
-- Fichas nunca trazem nível de dificuldade nem as palavras "Fácil", "Mediana", "Difícil", "dificuldade" (nem no sentido
-  comum); `ver.py` mostra o nível, mas ele não deve ser copiado.
-- Chaves das fichas sempre em texto (`"1"`, `"91-ingles"`), iguais em `registrar()` e `recs()`; chave numérica deixa os
-  recursos vazios sem erro no verificador.
-- Fonte cuja letra difere do gabarito oficial: fica fora dos recursos (ou entra com `sem_letra`), com nota ao professor;
-  nunca dizer que ela concorda.
-- Letra não vista no resumo da busca: `sem_letra=True`; a ficha diz que a resposta foi refeita por dois caminhos.
-- Classificação: usar a disciplina dona do conteúdo e o nome completo do tópico de `data/enem/taxonomia.json`; artes visuais e
-  música usam a disciplina "Artes", não "Língua Portuguesa".
-- Fato de atualidade que não foi conferido em busca: retirar ou trocar por um fato seguro; não escrever de memória sem aviso.
-- Distrator sem conta identificada: a ficha diz "Não identificamos a conta que leva a esse valor com os dados do enunciado."
