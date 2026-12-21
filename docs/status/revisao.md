@@ -5,9 +5,8 @@ página) está no git: `git show 3e3fe00:docs/status/revisao.md`.
 
 ## RESUMO PARA RETOMAR (21/12/2026)
 
-- **Feito (21/12):** revisão dos comentários de redação de **1998, 1999 e 2000**; 3 ajustes pedidos à sessão de fichas (seção própria abaixo). Falta conferir quando ela aplicar, que já foram entregues
-  pela sessão de fichas (`data/redacao/comentarios/`, gerados por `scripts/fichas_enem/redacao_1998_2006.py`;
-  `auditar_redacao.py` dá "ok" nos três). Mesmo método dos outros anos (ver "Como revisar redação").
+- **Feito (21/12):** revisão dos comentários de redação de **1998, 1999 e 2000**; 3 ajustes pedidos à sessão de fichas (seção própria abaixo). Falta conferir quando ela aplicar
+  (rodar `auditar_redacao.py` e ler os três trechos).
 - **Comentários de redação:** 46 revisados (1998 a 2026). 5 corrigidos direto no JSON em 18/12 (2015-2026,
   que não são gerados por script). Os 9 ajustes pedidos à sessão de fichas para 2003-2014 (palavras-chave
   interpretativas e a frase "regras desse jogo" de 2003) **já foram aplicados** por ela (conferido em 21/12;
