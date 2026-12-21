@@ -41,7 +41,11 @@ escondido) no item de 21/12 (2003) em `problemas-front-back.md`.
 **21/12: 2002 conferida, NÃO liberada** (registro no fim): 1 correção à mão (Q030); Q009 (linha tracejada no pé) no item
 de 21/12 (2002) em `problemas-front-back.md`.
 
-**Próximo passo exato: corrigir 2001** (antes, testar nela o `cab_sem_palavra.py`; depois 2000 ... 1998; `data/enem/<ano>/regular_D1_CD1.json`, fora de
+**21/12: 2001 conferida, NÃO liberada** (registro no fim): 2 correções à mão (Q001, Q016); a Q017 depende da back
+(gráfico comum à Q16 e Q17), item de 21/12 (2001) em `problemas-front-back.md`.
+
+**Próximo passo exato: corrigir 2000** (antes: o `cab_sem_palavra.py` não acha os números 8, 10 e 13 de 2000, olhar essas
+páginas; em 1998 ele acha 1 e 2 duas vezes; depois 1999, 1998; `data/enem/<ano>/regular_D1_CD1.json`, fora de
 `provas_liberadas.txt`). Por ano:
 1. Ver à vista todas as imagens de questão (folha de contato). Sem `blocos`, a página mostra a **imagem inteira da questão**
    (o texto fica escondido em "Ver texto extraído"): o recorte é o que o aluno vê. Conferir também os `texto_base`
@@ -174,3 +178,12 @@ Sugestão à redação (não bloqueia): 2001, `descricao` do texto 1 — "pousa 
   inclusive "254 e 255 dias", como no PDF); Q045 "palavras coladas" é a linha de pontos do próprio PDF (fica).
   Corrigida à mão: Q030 (4 marcadores • viraram "!"; único caso em 1998-2008). Para a back: Q009 termina com linha
   tracejada que pertence ao texto seguinte. Verificador: 593 antes e depois.
+- 21/12: **2001 conferida (não liberada).** O número da questão em 2001 vem com cada dígito repetido 4 vezes ("8888");
+  `cab_sem_palavra.py` agora junta (função `desdobrar`) e acha 63/63; `comparar_pdf.py` passou a usar o número já
+  limpo (2005 conferida de novo: 7 marcações, 0 "SEM JANELA", igual a antes). 36 questões em imagem inteira, todas
+  completas (número, enunciado, A-E); Q032 e Q058 "alternativas vazias" são figuras na imagem (ficam). 27 questões só de
+  texto: todas as palavras existem no PDF; marcações do comparador em Q016/Q019/Q033/Q054/Q062 são da leitura em duas
+  colunas (texto certo). Corrigidas à mão: Q001 (linha em branco após o título do poema), Q016 (rótulos do gráfico de
+  pizza embaralhados viraram lista: Geladeira 30%, Chuveiro 25%, Lâmpadas 20%, TV 10%, Máquina de lavar 5%, Ferro 5%,
+  Outros 5%). Para a back: o gráfico serve à Q16 e à Q17 e não aparece em nenhuma; a Q17 não se resolve sem ele.
+  Verificador: 593 antes e depois.
