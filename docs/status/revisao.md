@@ -26,6 +26,10 @@ página) está no git: `git show 3e3fe00:docs/status/revisao.md`.
 - **Publicar:** só depois da revisão completa e com o sim da Roberta (CLAUDE.md). Nada desta sessão foi
   publicado desde 14/12 (página versão 76). O que espera o sim: as 4 provas acima, 2015 inteiro e os 43
   comentários de redação (a página ainda não tem tela de redação).
+- **Decisão da Roberta (21/12/2026): não publicar os 46 comentários de redação** (1998-2026) até as três condições:
+  (1) a sessão de fichas aplicar os 3 ajustes de 1998 e 2000 (pedidos em `docs/status/fichas.md`);
+  (2) esta sessão conferir com `auditar_redacao.py` e ler os três trechos; (3) a página ter a tela de redação.
+  Mesmo com as três cumpridas, publicar só com o sim dela.
 - **Pendente de decisão de outras áreas** (não fazer aqui): nível de dificuldade só no final (decisão em
   `docs/plano.md`); problemas de banco e de scripts estão em `docs/status/problemas-front-back.md`.
 
