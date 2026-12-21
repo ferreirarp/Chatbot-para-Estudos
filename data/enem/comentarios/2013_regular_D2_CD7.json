@@ -3638,5 +3638,525 @@
    "https://descomplica.com.br/gabarito-enem/questoes/2013/segundo-dia/uma-industria-tem-um-reservatorio-de-agua-com-capacidade-para-900-m3-quando-ha-necessidade/",
    "https://descomplica.com.br/gabarito-enem/questoes/2013/segundo-dia"
   ]
+ },
+ "156": {
+  "enunciado": "Uma fábrica produz placas quadradas de fórmica com lado **y** cm, vendidas em caixas com **N** placas; na caixa vem a área máxima **S** que as N placas cobrem. A fábrica **triplicou o lado** das placas e montou uma nova caixa que cobre a **mesma área S**.\n\nQuantas placas X do novo modelo vêm em cada nova caixa?",
+  "correta": "**Área de uma placa antiga:** y². **Área de uma placa nova:** (3y)² = **9y²** — triplicar o lado multiplica a área por 9.\n\nComo a área total S não muda: N·y² = X·9y², então **X = N/9**. Resposta **A**.",
+  "distratores": {
+   "B": "Não identificamos a conta que leva a esse valor com os dados do enunciado.",
+   "C": "Divide por 3, como se a área triplicasse junto com o lado; mas a área do quadrado cresce com o quadrado do lado (9 vezes).",
+   "D": "Multiplica por 3: além de confundir área com lado, aumenta o número de placas, quando placas maiores exigem menos placas.",
+   "E": "Usa o fator 9 certo, mas multiplica: placas maiores cobrindo a mesma área exigem menos placas, não mais."
+  },
+  "dica": "Se o lado de um quadrado triplica, quantas vezes a área aumenta? Com placas maiores, a caixa vai precisar de mais ou de menos placas?",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 156 da prova azul do 2º dia do ENEM 2013 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2013/segundo-dia/uma-fabrica-de-formicas-produz-placas-quadradas-de-lados-de-medida-igual-y-centimetros/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos geométricos",
+    "topico": "comprimentos, áreas e volumes",
+    "subtopico": "Área do quadrado quando o lado é multiplicado"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "relações de dependência entre grandezas",
+    "subtopico": "Grandezas inversamente proporcionais"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** relacionar a ampliação do lado de um quadrado com a variação da área e com o número de placas.\n\n**O que facilita:** a situação é concreta e as alternativas mostram as possibilidades de fator.\n\n**O que dificulta:** o aluno precisa perceber que a área cresce com o quadrado do lado (fator 9, e não 3) e que o número de placas é inversamente proporcional à área de cada uma.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H15 de Matemática e suas Tecnologias (identificar a relação de dependência entre grandezas).\n\n**Habilidade na questão:** A H15 pede identificar a relação de dependência entre grandezas: o aluno reconhece que o número de placas depende da área de cada placa de forma inversa.",
+   "em_sala": "Peça que os alunos cubram uma folha com quadradinhos de 1 cm e depois de 3 cm de lado e comparem quantos de cada cabem.",
+   "atualidades": "Pisos e revestimentos são vendidos em caixas que informam a área coberta em metros quadrados, o que permite calcular quantas caixas comprar.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 156 da prova azul do 2º dia do ENEM 2013 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2013/segundo-dia/uma-fabrica-de-formicas-produz-placas-quadradas-de-lados-de-medida-igual-y-centimetros/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2013/segundo-dia/uma-fabrica-de-formicas-produz-placas-quadradas-de-lados-de-medida-igual-y-centimetros/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2013/segundo-dia"
+  ]
+ },
+ "157": {
+  "enunciado": "Uma piscina infantil tem forma de cilindro circular reto, com **1 m de profundidade** e **volume de 12 m³**; a base tem raio R e centro O. No centro dela será construída uma **ilha de lazer** seca, também cilíndrica, com a mesma altura e raio **r** (a figura mostra a ilha no centro e a água em volta). Depois da ilha, a água deve ter volume de **no mínimo 4 m³**. Use **π ≈ 3**.\n\nO raio máximo r da ilha estará mais próximo de quanto, em metros?",
+  "correta": "O volume de um cilindro é π·r²·h. Com h = 1 m e π ≈ 3, a ilha ocupa **3r²** m³.\n\nA água que sobra precisa ser pelo menos 4 m³: 12 − 3r² ≥ 4 → 3r² ≤ 8 → r² ≤ 8/3 ≈ 2,67 → r ≤ √2,67 ≈ **1,63 m**.\n\nO valor mais próximo é **1,6**. Resposta **A**.",
+  "distratores": {
+   "B": "1,7 passa do limite: 3 × 1,7² = 8,67 m³ de ilha deixaria só 3,33 m³ de água, menos que os 4 m³ exigidos.",
+   "C": "2,0 é o raio R da própria piscina (3R² = 12 → R = 2); a ilha ocuparia a piscina toda.",
+   "D": "Não identificamos a conta que leva a esse valor com os dados do enunciado.",
+   "E": "Não identificamos a conta que leva a esse valor com os dados do enunciado."
+  },
+  "dica": "Quanto de volume a ilha pode ocupar no máximo, se a água precisa ficar com pelo menos 4 m³? Qual é o volume de um cilindro de altura 1 m?",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 157 da prova azul do 2º dia do ENEM 2013 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2013/segundo-dia/num-parque-aquatico-existe-uma-piscina-infantil-na-forma-de-um-cilindro-circular-reto-de-1-m/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos geométricos",
+    "topico": "comprimentos, áreas e volumes",
+    "subtopico": "Volume do cilindro"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos algébricos",
+    "topico": "equações e inequações",
+    "subtopico": "Inequação para o raio máximo"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** usar o volume do cilindro e uma inequação para encontrar o maior raio possível da ilha.\n\n**O que facilita:** a altura é 1 m e π vale 3, o que simplifica as contas.\n\n**O que dificulta:** é preciso montar a condição \"no mínimo 4 m³ de água\" e calcular uma raiz não exata (√2,67); arredondar para 1,7 ultrapassa o limite.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H14 de Matemática e suas Tecnologias (avaliar proposta de intervenção na realidade utilizando conhecimentos geométricos relacionados a grandezas e medidas).\n\n**Habilidade na questão:** A H14 pede avaliar proposta de intervenção na realidade utilizando conhecimentos geométricos relacionados a grandezas e medidas: o aluno avalia até que tamanho a ilha pode ser construída.",
+   "em_sala": "Peça que os alunos calculem o volume de água de uma piscina ou caixa-d'água conhecida e quanto ele muda se um objeto ocupar parte do espaço.",
+   "atualidades": "Projetos de piscinas e reservatórios calculam volumes de água para dimensionar bombas, filtros e o tratamento químico.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 157 da prova azul do 2º dia do ENEM 2013 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2013/segundo-dia/num-parque-aquatico-existe-uma-piscina-infantil-na-forma-de-um-cilindro-circular-reto-de-1-m/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2013/segundo-dia/num-parque-aquatico-existe-uma-piscina-infantil-na-forma-de-um-cilindro-circular-reto-de-1-m/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2013/segundo-dia"
+  ]
+ },
+ "158": {
+  "enunciado": "Quem vende mais de R$ 20 mil em ações na Bolsa num mês paga Imposto de Renda de **15% do lucro** obtido com a venda (Folha, 2010).\n\nUm contribuinte vende por **R$ 34 mil** um lote de ações que custou **R$ 26 mil**. Quanto pagará de imposto?",
+  "correta": "**Lucro:** 34 000 − 26 000 = **R$ 8 000**.\n\n**Imposto:** 15% de 8 000 = 0,15 × 8 000 = **R$ 1 200,00**. Resposta **B**.",
+  "distratores": {
+   "A": "Calcula 15% de 6 000 (26 000 − 20 000), misturando o custo com o limite de isenção.",
+   "C": "Calcula 15% de 14 000 (34 000 − 20 000), descontando o limite de R$ 20 mil em vez do custo das ações.",
+   "D": "Calcula 15% de 26 000, o custo das ações, e não do lucro.",
+   "E": "Calcula 15% de 34 000, o valor da venda, e não do lucro."
+  },
+  "dica": "O imposto é 15% de quê: da venda, do custo ou do lucro? Quanto o contribuinte lucrou?",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 158 da prova azul do 2º dia do ENEM 2013 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2013/segundo-dia/o-contribuinte-que-vende-mais-de-r-20-mil-de-acoes-em-bolsa-de-valores-em-um-mes-devera-pagar/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "porcentagem e juros",
+    "subtopico": "Porcentagem sobre o lucro"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "operações em conjuntos numéricos (naturais, inteiros, racionais e reais)",
+    "subtopico": "Cálculo de lucro"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** calcular uma porcentagem aplicada sobre o lucro de uma operação.\n\n**O que facilita:** os números são redondos e o texto diz que o imposto incide sobre o lucro.\n\n**O que dificulta:** o valor de R$ 20 mil aparece no texto como limite de isenção e atrai quem o usa na conta (A e C).\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H3 de Matemática e suas Tecnologias (resolver situação-problema envolvendo conhecimentos numéricos).\n\n**Habilidade na questão:** A H3 pede resolver situação-problema envolvendo conhecimentos numéricos: o aluno calcula o lucro e aplica a porcentagem do imposto.",
+   "em_sala": "Simule com a turma uma compra e venda fictícia de produtos e calcule o lucro e um imposto percentual sobre ele.",
+   "atualidades": "A Receita Federal cobra Imposto de Renda sobre o lucro na venda de ações; as regras de isenção e as alíquotas são definidas em lei e podem mudar.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 158 da prova azul do 2º dia do ENEM 2013 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2013/segundo-dia/o-contribuinte-que-vende-mais-de-r-20-mil-de-acoes-em-bolsa-de-valores-em-um-mes-devera-pagar/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2013/segundo-dia/o-contribuinte-que-vende-mais-de-r-20-mil-de-acoes-em-bolsa-de-valores-em-um-mes-devera-pagar/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2013/segundo-dia"
+  ]
+ },
+ "159": {
+  "enunciado": "No concreto de um contrapiso usa-se **1 parte de cimento, 4 partes de areia e 2 partes de brita**. Uma construtora encomendou um caminhão betoneira com **14 m³** de concreto.\n\nQual é o volume de cimento, em m³, nessa carga?",
+  "correta": "**Total de partes:** 1 + 4 + 2 = **7**.\n\n**Cada parte:** 14 ÷ 7 = 2 m³.\n\n**Cimento** (1 parte): **2,00 m³**. Resposta **B**.",
+  "distratores": {
+   "A": "Não identificamos a conta que leva a esse valor com os dados do enunciado.",
+   "C": "Divide 14 por 6 (só areia e brita), esquecendo que o cimento também é uma das partes da mistura.",
+   "D": "4 m³ é o volume da brita (2 partes de 2 m³).",
+   "E": "8 m³ é o volume da areia (4 partes de 2 m³)."
+  },
+  "dica": "Quantas partes há ao todo na mistura? Quanto vale cada parte, se o total é 14 m³?",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 159 da prova azul do 2º dia do ENEM 2013 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2013/segundo-dia/para-se-construir-um-contrapiso-e-comum-na-constituicao-concreto-se-utilizar-cimento-areia/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "razões e proporções",
+    "subtopico": "Divisão em partes proporcionais"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "relações de dependência entre grandezas",
+    "subtopico": "Proporção numa mistura"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** dividir um total em partes proporcionais.\n\n**O que facilita:** as partes somam 7, que divide 14 exatamente.\n\n**O que dificulta:** o aluno precisa somar as partes antes de dividir; as alternativas D e E trazem os volumes da brita e da areia.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H16 de Matemática e suas Tecnologias (resolver situação-problema envolvendo a variação de grandezas, direta ou inversamente proporcionais).\n\n**Habilidade na questão:** A H16 pede resolver situação-problema envolvendo a variação de grandezas, direta ou inversamente proporcionais: cada componente é proporcional ao seu número de partes.",
+   "em_sala": "Proponha uma receita (de suco ou de massa) em partes e peça que os alunos calculem as quantidades para volumes diferentes.",
+   "atualidades": "Traços de concreto, como 1 : 4 : 2, são usados na construção civil para indicar a proporção entre cimento, areia e brita.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 159 da prova azul do 2º dia do ENEM 2013 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2013/segundo-dia/para-se-construir-um-contrapiso-e-comum-na-constituicao-concreto-se-utilizar-cimento-areia/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2013/segundo-dia/para-se-construir-um-contrapiso-e-comum-na-constituicao-concreto-se-utilizar-cimento-areia/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2013/segundo-dia"
+  ]
+ },
+ "160": {
+  "enunciado": "Um empresário quer comprar a empresa com **maior lucro médio anual**. Quadro (lucro acumulado em milhões de reais; tempo de existência em anos):\n\n- F: 24; 3,0\n- G: 24; 2,0\n- H: 25; 2,5\n- M: 15; 1,5\n- P: 9; 1,5\n\nQual empresa ele comprou?",
+  "correta": "**Lucro médio anual** = lucro acumulado ÷ tempo:\n\n- F: 24 ÷ 3 = 8\n- G: 24 ÷ 2 = **12**\n- H: 25 ÷ 2,5 = 10\n- M: 15 ÷ 1,5 = 10\n- P: 9 ÷ 1,5 = 6\n\nO maior é o de **G**. Resposta **B**.",
+  "distratores": {
+   "A": "F empata com G no lucro acumulado (24), mas levou 3 anos para obtê-lo; a média anual é 8.",
+   "C": "H tem o maior lucro acumulado (25), mas a média anual é 10, menor que a de G.",
+   "D": "M tem média de 10 milhões por ano, menor que os 12 de G.",
+   "E": "P tem a menor média anual (6)."
+  },
+  "dica": "Lucro médio anual é o lucro de quanto tempo? Divida o lucro de cada empresa pelo tempo dela.",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 160 da prova azul do 2º dia do ENEM 2013 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2013/segundo-dia/cinco-empresas-de-generos-alimenticios-encontram-se-venda-um-empresario-almejando-ampliar-os-seu/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos de estatística e probabilidade",
+    "topico": "medidas de tendência central (médias, moda e mediana)",
+    "subtopico": "Média por unidade de tempo"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos de estatística e probabilidade",
+    "topico": "representação e análise de dados",
+    "subtopico": "Leitura de tabela"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** calcular a média anual de lucro a partir de valores acumulados e compará-las.\n\n**O que facilita:** as divisões são exatas e a tabela é curta.\n\n**O que dificulta:** o aluno precisa dividir pelo tempo e não escolher pelo maior lucro acumulado (H) — e as divisões por 1,5 e 2,5 pedem atenção.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H25 de Matemática e suas Tecnologias (resolver problema com dados apresentados em tabelas ou gráficos).\n\n**Habilidade na questão:** A H25 pede resolver problema com dados apresentados em tabelas ou gráficos: o aluno usa os dados da tabela para calcular e comparar médias.",
+   "em_sala": "Dê à turma dados de dois atletas (pontos totais e número de jogos) e peça que decidam quem tem melhor média por jogo.",
+   "atualidades": "Investidores comparam empresas por indicadores como o lucro anual, divulgados em balanços.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 160 da prova azul do 2º dia do ENEM 2013 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2013/segundo-dia/cinco-empresas-de-generos-alimenticios-encontram-se-venda-um-empresario-almejando-ampliar-os-seu/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2013/segundo-dia/cinco-empresas-de-generos-alimenticios-encontram-se-venda-um-empresario-almejando-ampliar-os-seu/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2013/segundo-dia"
+  ]
+ },
+ "161": {
+  "enunciado": "Deseja-se postar cartas não comerciais: **duas de 100 g, três de 200 g e uma de 350 g**. Um gráfico em degraus mostra o custo de envio por massa (Correios, 2012): de mais de 50 g até 100 g custa R$ 1,70; de mais de 150 g até 200 g, R$ 2,65; de mais de 300 g até 350 g, R$ 4,00 (o degrau seguinte de cada faixa custa R$ 2,15, R$ 3,10 e R$ 4,45, respectivamente). Cada degrau tem uma bolinha aberta no início (valor não incluído) e uma fechada no fim (valor incluído).\n\nQual é o valor total gasto para postar essas cartas?",
+  "correta": "Lendo o gráfico (cada degrau inclui a massa do seu final):\n\n- carta de 100 g: R$ 1,70 → duas: 3,40;\n- carta de 200 g: R$ 2,65 → três: 7,95;\n- carta de 350 g: R$ 4,00.\n\nTotal: 3,40 + 7,95 + 4,00 = **R$ 15,35**. Resposta **D**.",
+  "distratores": {
+   "A": "Soma o custo de uma carta de cada massa (1,70 + 2,65 + 4,00 = 8,35), esquecendo as quantidades.",
+   "B": "Não identificamos a conta que leva a esse valor com os dados do enunciado.",
+   "C": "Não identificamos a conta que leva a esse valor com os dados do enunciado.",
+   "E": "Usa o degrau seguinte em cada massa (2,15; 3,10; 4,45): 2 × 2,15 + 3 × 3,10 + 4,45 = 18,05. No gráfico, 100 g, 200 g e 350 g ficam no final do degrau anterior."
+  },
+  "dica": "No gráfico, a massa de 100 g está no fim de qual degrau? Quantas cartas de cada massa serão enviadas?",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 161 da prova azul do 2º dia do ENEM 2013 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2013/segundo-dia/deseja-se-postar-cartas-nao-comerciais-sendo-duas-de-100-g-tres-de-200-g-e-uma-de-350-g-o-grafico/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos algébricos",
+    "topico": "gráficos e funções",
+    "subtopico": "Gráfico em degraus (função definida por partes)"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos de estatística e probabilidade",
+    "topico": "representação e análise de dados",
+    "subtopico": "Leitura de gráfico de custo"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** ler um gráfico em degraus e calcular um custo total.\n\n**O que facilita:** as quantidades de cartas são poucas e os valores estão marcados no eixo.\n\n**O que dificulta:** o aluno precisa identificar em qual degrau caem as massas exatas dos limites (100, 200 e 350 g); quem pega o degrau de cima marca E.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H25 de Matemática e suas Tecnologias (resolver problema com dados apresentados em tabelas ou gráficos).\n\n**Habilidade na questão:** A H25 pede resolver problema com dados apresentados em tabelas ou gráficos: o aluno lê o preço no gráfico e calcula o total.",
+   "em_sala": "Use a tabela de preços de um serviço por faixa (entrega, estacionamento, ingresso por idade) e peça que os alunos montem o gráfico em degraus.",
+   "atualidades": "Os preços de envio de cartas e encomendas pelos Correios variam por faixas de massa, como no gráfico da questão.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 161 da prova azul do 2º dia do ENEM 2013 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2013/segundo-dia/deseja-se-postar-cartas-nao-comerciais-sendo-duas-de-100-g-tres-de-200-g-e-uma-de-350-g-o-grafico/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2013/segundo-dia/deseja-se-postar-cartas-nao-comerciais-sendo-duas-de-100-g-tres-de-200-g-e-uma-de-350-g-o-grafico/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2013/segundo-dia"
+  ]
+ },
+ "162": {
+  "enunciado": "Num levantamento dos **200 hotéis** de uma cidade, anotou-se o valor da diária de um quarto de casal: A = R$ 200, B = R$ 300, C = R$ 400 e D = R$ 600. Um gráfico de setores mostra a porcentagem de hotéis em cada valor: A 25%, B 25%, C 40% e D 10%.\n\nQual é o **valor mediano** da diária, em reais?",
+  "correta": "**Número de hotéis em cada valor:** A: 25% de 200 = 50; B: 50; C: 40% de 200 = 80; D: 20.\n\nEm ordem crescente: posições 1 a 50 → R$ 200; 51 a 100 → R$ 300; 101 a 180 → R$ 400; 181 a 200 → R$ 600.\n\nCom 200 valores (número par), o valor mediano é a média dos dois do meio, o **100º** e o **101º**: (300 + 400) ÷ 2 = **R$ 350,00**. Resposta **C**.",
+  "distratores": {
+   "A": "300 é só o 100º valor; com quantidade par de dados, é preciso tirar a média entre o 100º e o 101º.",
+   "B": "345 é a média ponderada das diárias (0,25 × 200 + 0,25 × 300 + 0,40 × 400 + 0,10 × 600), e não o valor central.",
+   "D": "375 é a média simples dos quatro valores de diária ((200 + 300 + 400 + 600) ÷ 4), sem considerar quantos hotéis há em cada um.",
+   "E": "400 é a diária mais frequente (a moda) e também o 101º valor; falta a média com o 100º."
+  },
+  "dica": "Coloque os 200 valores em ordem. Quais são os dois do meio? Quantos hotéis cobram R$ 200 e R$ 300 juntos?",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 162 da prova azul do 2º dia do ENEM 2013 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2013/segundo-dia/foi-realizado-um-levantamento-nos-200-hoteis-de-uma-cidade-no-qual-foram-anotados-os-valores/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos de estatística e probabilidade",
+    "topico": "medidas de tendência central (médias, moda e mediana)",
+    "subtopico": "Valor mediano em dados agrupados"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos de estatística e probabilidade",
+    "topico": "representação e análise de dados",
+    "subtopico": "Gráfico de setores"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** calcular o valor mediano de dados apresentados em um gráfico de setores.\n\n**O que facilita:** as porcentagens são redondas e o total de hotéis é 200.\n\n**O que dificulta:** o aluno precisa converter porcentagens em quantidades, ordenar e, com número par de dados, tirar a média dos dois centrais; as alternativas B, D e E trazem a média ponderada, a média simples e a moda.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H27 de Matemática e suas Tecnologias (calcular medidas de tendência central ou de dispersão de um conjunto de dados expressos em uma tabela de frequências de dados agrupados (não em classes) ou em gráficos).\n\n**Habilidade na questão:** A H27 pede calcular medidas de tendência central ou de dispersão de um conjunto de dados expressos em uma tabela de frequências ou gráficos: o aluno calcula o valor mediano a partir do gráfico de setores.",
+   "em_sala": "Peça que os alunos organizem em fila as idades de 10 colegas e encontrem o valor central; depois comparem com a média e a moda.",
+   "atualidades": "O valor central de um conjunto de preços sofre menos influência de valores muito altos do que a média, por isso é usado em pesquisas de preços.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 162 da prova azul do 2º dia do ENEM 2013 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2013/segundo-dia/foi-realizado-um-levantamento-nos-200-hoteis-de-uma-cidade-no-qual-foram-anotados-os-valores/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2013/segundo-dia/foi-realizado-um-levantamento-nos-200-hoteis-de-uma-cidade-no-qual-foram-anotados-os-valores/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2013/segundo-dia"
+  ]
+ },
+ "163": {
+  "enunciado": "Uma loja remarcou os preços **20% abaixo** do preço original. No caixa, quem tem o **cartão fidelidade** ganha um desconto adicional de **10% sobre o valor total** da compra.\n\nUm cliente quer um produto que custava **R$ 50,00** antes da remarcação e não tem o cartão. Se tivesse o cartão, qual seria a economia adicional, em reais?",
+  "correta": "**Preço remarcado:** 50 − 20% de 50 = 50 − 10 = **R$ 40,00** (é o que ele paga sem cartão).\n\n**Desconto do cartão:** 10% **sobre o valor da compra** (R$ 40) = **R$ 4,00**. Resposta **E**.",
+  "distratores": {
+   "A": "Soma os descontos (20% + 10% = 30%) e calcula sobre o preço original: 30% de 50 = 15.",
+   "B": "14 é a economia total com o cartão em relação ao preço original (50 − 36); a pergunta é só a economia adicional do cartão.",
+   "C": "10 é o desconto da remarcação (20% de 50), que o cliente já tem sem o cartão.",
+   "D": "Calcula os 10% sobre o preço original (50), e não sobre o preço remarcado (40)."
+  },
+  "dica": "Quanto o cliente paga sem o cartão? Os 10% do cartão são calculados sobre qual valor?",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 163 da prova azul do 2º dia do ENEM 2013 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2013/segundo-dia/para-aumentar-vendas-no-inicio-ano-uma-loja-de-departamentos-remarcou-os-precos-de-seus/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "porcentagem e juros",
+    "subtopico": "Descontos sucessivos"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "relações de dependência entre grandezas",
+    "subtopico": "Variação percentual de preço"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** calcular descontos sucessivos e identificar a base de cálculo de cada um.\n\n**O que facilita:** os valores são redondos (50 → 40 → 36).\n\n**O que dificulta:** o aluno precisa perceber que o segundo desconto incide sobre o preço já remarcado e que a pergunta é só a economia adicional; cada confusão leva a um distrator.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H17 de Matemática e suas Tecnologias (analisar informações envolvendo a variação de grandezas como recurso para a construção de argumentação).\n\n**Habilidade na questão:** A H17 pede analisar informações envolvendo a variação de grandezas como recurso para a construção de argumentação: o aluno analisa os descontos para calcular a vantagem do cartão.",
+   "em_sala": "Mostre anúncios reais de \"desconto de 20% + 10%\" e peça que os alunos calculem o desconto total e verifiquem se é 30%.",
+   "atualidades": "Lojas costumam combinar promoções e descontos de cartões de fidelidade; o desconto total nunca é a simples soma das porcentagens.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 163 da prova azul do 2º dia do ENEM 2013 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2013/segundo-dia/para-aumentar-vendas-no-inicio-ano-uma-loja-de-departamentos-remarcou-os-precos-de-seus/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2013/segundo-dia/para-aumentar-vendas-no-inicio-ano-uma-loja-de-departamentos-remarcou-os-precos-de-seus/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2013/segundo-dia"
+  ]
+ },
+ "164": {
+  "enunciado": "Um programa de edição de imagens vai construir uma nova figura a partir de uma original, com **simetria em relação ao ponto O**. A figura original é um quadrado que fica acima e à esquerda de O (O é o canto inferior direito do quadrado); a metade de cima do quadrado é dividida por uma diagonal em um triângulo escuro (embaixo, à esquerda) e um triângulo cinza (em cima, à direita).\n\nAs alternativas mostram a original junto com uma cópia em posições diferentes: ao lado e girada um quarto de volta (A), à direita e abaixo sem passar pelo outro lado de O (B), espelhada ao lado (C) e abaixo e à direita de O, com duas pinturas diferentes (D e E).\n\nQual imagem representa a nova figura?",
+  "correta": "Simetria em relação a um ponto (simetria central) equivale a **girar a figura meia-volta (180°)** em torno de O: cada ponto vai para o lado oposto de O, à mesma distância.\n\n- A original está **acima e à esquerda** de O; a cópia fica **abaixo e à direita** de O. Ficam D e E.\n- No giro de 180°, a faixa pintada, que estava em cima, vai para **baixo**; o triângulo escuro, que estava embaixo à esquerda, vai para **cima à direita**; o cinza vai para **baixo à esquerda**.\n\nSó a figura **E** mostra isso. Resposta **E**.",
+  "distratores": {
+   "A": "A cópia foi girada só um quarto de volta (90°) e colocada ao lado; a simetria central é um giro de meia-volta.",
+   "B": "A cópia está à direita e abaixo, mas encostada ao lado da original, e não do outro lado do ponto O.",
+   "C": "A cópia é um espelhamento em relação a uma reta vertical, e não um giro em torno do ponto O.",
+   "D": "A posição está certa, mas a pintura foi espelhada (reflexão numa reta horizontal): o triângulo escuro deveria ficar em cima, à direita."
+  },
+  "dica": "Imagine um alfinete no ponto O e gire a figura meia-volta. Para onde vai a faixa pintada? E o triângulo escuro?",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 164 da prova azul do 2º dia do ENEM 2013 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2013/segundo-dia/um-programa-de-edicao-de-imagens-possibilita-transformar-figuras-em-outras-mais-complexas-deseja-se/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos geométricos",
+    "topico": "simetrias de figuras planas ou espaciais",
+    "subtopico": "Simetria central (rotação de 180°)"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos geométricos",
+    "topico": "características das figuras geométricas planas e espaciais",
+    "subtopico": "Posição e orientação de figuras"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** reconhecer a simetria em relação a um ponto como uma rotação de 180°.\n\n**O que facilita:** a posição da cópia (do outro lado de O) elimina três alternativas.\n\n**O que dificulta:** D e E diferem só na pintura; o aluno precisa distinguir a simetria central (giro) da reflexão numa reta (espelho).\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H7 de Matemática e suas Tecnologias (identificar características de figuras planas ou espaciais).\n\n**Habilidade na questão:** A H7 pede identificar características de figuras planas ou espaciais: o aluno identifica a figura obtida por simetria central.",
+   "em_sala": "Peça que os alunos recortem uma figura em papel, prendam um alfinete num canto e girem meia-volta para desenhar a figura simétrica.",
+   "atualidades": "Programas de edição de imagens têm ferramentas de girar e espelhar que aplicam exatamente essas transformações geométricas.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 164 da prova azul do 2º dia do ENEM 2013 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2013/segundo-dia/um-programa-de-edicao-de-imagens-possibilita-transformar-figuras-em-outras-mais-complexas-deseja-se/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2013/segundo-dia/um-programa-de-edicao-de-imagens-possibilita-transformar-figuras-em-outras-mais-complexas-deseja-se/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2013/segundo-dia"
+  ]
+ },
+ "165": {
+  "enunciado": "Um artesão tem pedras de **três cores**: vermelhas, azuis e verdes. Ele faz joias num molde de **losango não quadrado**, com pedras nos vértices A, B, C e D, de modo que **dois vértices consecutivos tenham sempre cores diferentes**. Na figura, A e C são os vértices das pontas da diagonal maior (em cima e embaixo) e B e D os da diagonal menor (dos lados).\n\nQuantas joias diferentes, nesse formato, o artesão poderá obter?",
+  "correta": "Duas pinturas que se tornam iguais quando a joia é **virada ou girada** são a **mesma joia**. Como o losango não é quadrado, as pontas da diagonal maior (A e C) nunca trocam de lugar com as da diagonal menor (B e D). Separando em casos:\n\n- **A = C e B = D:** cor de A e C (3) × cor de B e D (2) = **6** joias.\n- **A = C e B ≠ D:** cor de A e C (3); B e D ficam com as outras duas cores. Trocar B com D é só virar a joia, então dá **3** joias.\n- **B = D e A ≠ C:** pelo mesmo raciocínio, **3** joias.\n- A ≠ C e B ≠ D é impossível com três cores: B precisa ser diferente de A e de C, então só sobra uma cor para B e para D.\n\nTotal: 6 + 3 + 3 = **12**. Resposta **B**.",
+  "distratores": {
+   "A": "6 conta só as joias com A = C e B = D.",
+   "C": "18 conta as pinturas como se a joia tivesse posição fixa; parte delas são a mesma joia virada ou girada.",
+   "D": "Escolhe A (3), B (2), C (2) e D (2) sem exigir que D seja diferente de A: 3 × 2 × 2 × 2 = 24.",
+   "E": "Não identificamos a conta que leva a esse valor com os dados do enunciado."
+  },
+  "dica": "Pinte uma joia e depois gire-a meia-volta ou vire-a: ela continua sendo a mesma joia? Separe os casos em que A e C têm a mesma cor ou não.",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 165 da prova azul do 2º dia do ENEM 2013 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2013/segundo-dia/um-artesao-de-joias-tem-sua-disposicao-pedras-brasileiras-de-tres-cores-vermelhas-azuis-e-verdes/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "princípios de contagem",
+    "subtopico": "Contagem com restrições e simetrias"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos geométricos",
+    "topico": "simetrias de figuras planas ou espaciais",
+    "subtopico": "Simetrias do losango"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** contar configurações com restrição de vizinhança, considerando iguais as que coincidem por simetria.\n\n**O que facilita:** há só três cores e quatro vértices, o que permite separar os casos à mão.\n\n**O que dificulta:** o aluno precisa perceber que pinturas que coincidem ao girar ou virar o losango formam a mesma joia; quem conta posições fixas chega a 18 (alternativa C).\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H2 de Matemática e suas Tecnologias (identificar padrões numéricos ou princípios de contagem).\n\n**Habilidade na questão:** A H2 pede identificar padrões numéricos ou princípios de contagem: o aluno organiza a contagem em casos e elimina as repetições.",
+   "em_sala": "Dê aos alunos losangos de papel e lápis de três cores para pintarem todas as joias possíveis e depois agruparem as que são iguais ao girar ou virar.",
+   "atualidades": "Problemas de colorir mapas, em que regiões vizinhas recebem cores diferentes, são um tema clássico da matemática, parecido com o desta questão.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 165 da prova azul do 2º dia do ENEM 2013 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2013/segundo-dia/um-artesao-de-joias-tem-sua-disposicao-pedras-brasileiras-de-tres-cores-vermelhas-azuis-e-verdes/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2013/segundo-dia/um-artesao-de-joias-tem-sua-disposicao-pedras-brasileiras-de-tres-cores-vermelhas-azuis-e-verdes/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2013/segundo-dia"
+  ]
  }
 }
