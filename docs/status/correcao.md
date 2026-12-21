@@ -11,6 +11,14 @@ texto; aceita só `blocos`, `questoes` e `revisar`; figura com caminho completo 
 não muda; apagar a entrada desfaz); serve para 2010 2ª apl. D2 Q009 (`2010-reaplicacao-D2-CD7-Q009`). O verificador
 deixa de contar a questão apagada.
 
+**AVISO DA BACK (21/12/2026) — conserto 2a feito: apoio comum de 1998-2001 virou texto de apoio** (extração
+regravada em `data/enem/1998..2001`): 1998 Q18-19 (T18), Q22-24 (T22), Q37-39 (T37), Q45-46 (T45), Q59-60 (T59); 1999
+Q14-15, Q20-21, Q22-23, Q26-27, Q28-29, Q32-33; 2000 Q11-12, Q37-38, Q39-40; 2001 Q16-17 (T16, gráfico de pizza).
+Imagens que mudaram: 1999 Q014 Q020 Q022 Q025 Q026 Q028 Q032; 2000 Q037 Q039; novas 1998 Q018 e 2001 Q016; apagadas
+1998 Q059 e 2000 Q011 (as duas agora sem imagem inteira; o gráfico/esquema está no texto de apoio). Para conferir:
+(a) a edição à mão da **2001 Q016** (valores do gráfico em lista) continua valendo e agora repete o gráfico do T16:
+decidir se apaga; (b) **1999 Q004 já estava ligada ao T03** (o `questoes: [3, 5]` do texto é a faixa 3 a 5, não a lista).
+
 **PEDIDO ABERTO (sessão de fichas, 21/12/2026) — trocar gabarito, decisão da Roberta:** 2014 3ª aplicação D2 CD6
 **Q148** (`2014-terceira-D2-CD6-Q148`): gabarito **A** (oficial, prova e gabarito do INEP conferidos) → **E**. Conta: 0,5 km
 S, 2 km L, 3 km N, 2,5 km O → o ponto final B fica 0,5 km a oeste e 2,5 km ao norte de A = 1 quadrado O e 5 N (malha de

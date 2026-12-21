@@ -343,7 +343,7 @@
     "area": null,
     "numero": 11,
     "lingua_estrangeira": null,
-    "enunciado": "A energia térmica liberada em processos de fissão nuclear pode ser utilizada na\ngeração de vapor para produzir energia mecânica que, por sua vez, será\nconvertida em energia elétrica. Abaixo está representado um esquema básico\nde uma usina de energia nuclear.\nCom relação ao impacto ambiental causado pela poluição térmica no processo\nde refrigeração da usina nuclear, são feitas as seguintes afirmações:\nI o aumento na temperatura reduz, na água do rio, a quantidade de\noxigênio nela dissolvido, que é essencial para a vida aquática e para a\ndecomposição da matéria orgânica.\nII o aumento da temperatura da água modifica o metabolismo dos peixes.\nIII o aumento na temperatura da água diminui o crescimento de bactérias e\nde algas, favorecendo o desenvolvimento da vegetação.\nDas afirmativas acima, somente está(ão) correta(s):",
+    "enunciado": "Com relação ao impacto ambiental causado pela poluição térmica no processo\nde refrigeração da usina nuclear, são feitas as seguintes afirmações:\nI o aumento na temperatura reduz, na água do rio, a quantidade de\noxigênio nela dissolvido, que é essencial para a vida aquática e para a\ndecomposição da matéria orgânica.\nII o aumento da temperatura da água modifica o metabolismo dos peixes.\nIII o aumento na temperatura da água diminui o crescimento de bactérias e\nde algas, favorecendo o desenvolvimento da vegetação.\nDas afirmativas acima, somente está(ão) correta(s):",
     "alternativas": {
       "A": "I.",
       "B": "II.",
@@ -353,12 +353,10 @@
     },
     "gabarito": "D",
     "anulada": false,
-    "texto_base": null,
-    "elementos_visuais": [
-      "imagem"
-    ],
-    "imagem": "img/regular_D1_CD1_Q011.png",
-    "texto_fiel": false,
+    "texto_base": "2000-regular-D1-CD1-T11",
+    "elementos_visuais": [],
+    "imagem": null,
+    "texto_fiel": true,
     "alertas": [],
     "fonte": {
       "prova": "https://download.inep.gov.br/educacao_basica/enem/provas/2000/2000_amarela.pdf",
@@ -387,7 +385,7 @@
     },
     "gabarito": "D",
     "anulada": false,
-    "texto_base": null,
+    "texto_base": "2000-regular-D1-CD1-T11",
     "elementos_visuais": [],
     "imagem": null,
     "texto_fiel": true,
@@ -1209,7 +1207,7 @@
     "area": null,
     "numero": 37,
     "lingua_estrangeira": null,
-    "enunciado": "O ferro pode ser obtido a partir da hematita, minério rico em óxido de ferro, pela\nreação com carvão e oxigênio. A tabela a seguir apresenta dados da análise de\nminério de ferro (hematita) obtido de várias regiões da Serra de Carajás.\nTeor de enxofre Teor de ferro (Fe) Teor de sílica\nMinério da\nregião (S) / % em massa / % em massa (SiO2) / % em\nmassa\n1 0,019 63,5 0,97\n2 0,020 68,1 0,47\n3 0,003 67,6 0,61\nFonte: ABREU, S . F. Recursos minerais do Brasil, vol. 2.\nSão Paulo: Edusp, 1973\nNo processo de produção do ferro, dependendo do minério utilizado, forma-se\nmais ou menos SO2, um gás que contribui para o aumento da acidez da chuva.\nConsiderando esse impacto ambiental e a quantidade de ferro produzida, pode-\nse afirmar que seria mais conveniente o processamento do minério da(s)\nregião(ões):",
+    "enunciado": "No processo de produção do ferro, dependendo do minério utilizado, forma-se\nmais ou menos SO2, um gás que contribui para o aumento da acidez da chuva.\nConsiderando esse impacto ambiental e a quantidade de ferro produzida, pode-\nse afirmar que seria mais conveniente o processamento do minério da(s)\nregião(ões):",
     "alternativas": {
       "A": "1, apenas.",
       "B": "2, apenas.",
@@ -1219,7 +1217,7 @@
     },
     "gabarito": "C",
     "anulada": false,
-    "texto_base": null,
+    "texto_base": "2000-regular-D1-CD1-T37",
     "elementos_visuais": [
       "formula"
     ],
@@ -1253,7 +1251,7 @@
     },
     "gabarito": "B",
     "anulada": false,
-    "texto_base": null,
+    "texto_base": "2000-regular-D1-CD1-T37",
     "elementos_visuais": [
       "formula"
     ],
@@ -1277,7 +1275,7 @@
     "area": null,
     "numero": 39,
     "lingua_estrangeira": null,
-    "enunciado": "Um apostador tem três opções para participar de certa modalidade de\njogo, que consiste no sorteio aleatório de um número dentre dez.\n1a opção: comprar três números para um único sorteio.\n2a opção: comprar dois números para um sorteio e um número para um\nsegundo sorteio.\n3a opção: comprar um número para cada sorteio, num total de três\nsorteios.\nSe X, Y, Z representam as probabilidades de o apostador ganhar algum prêmio,\nescolhendo, respectivamente, a 1a, a 2a ou a 3a opções, é correto afirmar que:",
+    "enunciado": "Se X, Y, Z representam as probabilidades de o apostador ganhar algum prêmio,\nescolhendo, respectivamente, a 1a, a 2a ou a 3a opções, é correto afirmar que:",
     "alternativas": {
       "A": "X < Y < Z.",
       "B": "X = Y = Z.",
@@ -1287,7 +1285,7 @@
     },
     "gabarito": "E",
     "anulada": false,
-    "texto_base": null,
+    "texto_base": "2000-regular-D1-CD1-T39",
     "elementos_visuais": [
       "formula"
     ],
@@ -1321,7 +1319,7 @@
     },
     "gabarito": "C",
     "anulada": false,
-    "texto_base": null,
+    "texto_base": "2000-regular-D1-CD1-T39",
     "elementos_visuais": [
       "formula"
     ],

@@ -10,29 +10,43 @@
       {"tipo": "acima", "questoes": [1, 2], "obs": "Observe nas questões 1 e 2 (bolinhas de gude)"},
       {"tipo": "acima", "questoes": [11, 12], "obs": "Q12: 'figura da questão anterior' (usina)"},
       {"tipo": "acima", "questoes": [20, 21], "obs": "concurso das fichas T, V, E"},
-      {"tipo": "acima", "questoes": [22, 23], "obs": "contas de luz e água"},
+      {"tipo": "acima", "questoes": [22, 23, 24], "obs": "contas de luz e água · Q24 (gráficos da conta de água) usa o quadro; correção 21/12"},
       {"tipo": "acima", "questoes": [25, 26, 27], "obs": "árvore filogenética"},
       {"tipo": "acima", "questoes": [31, 32], "obs": "quadro do DNA"},
       {"tipo": "acima", "questoes": [33, 34], "obs": "poema 'Amor é fogo que arde sem se ver'"},
-      {"tipo": "acima", "questoes": [37, 38], "obs": "Lagoa Azul (Ascaridíase)"},
+      {"tipo": "acima", "questoes": [37, 38, 39], "obs": "Lagoa Azul (Ascaridíase) · Q39 cita o texto 'A Lagoa Azul Está Doente'; correção 21/12"},
       {"tipo": "acima", "questoes": [41, 42], "obs": "Q42: 'O texto anterior' (Jurubatiba)"},
       {"tipo": "acima", "questoes": [47, 48, 49], "obs": "trechos I e II da Superinteressante"},
       {"tipo": "acima", "questoes": [50, 51], "obs": "gráfico de audiência"},
       {"tipo": "acima", "questoes": [52, 53], "obs": "chuva ácida"},
-      {"tipo": "acima", "questoes": [55, 56], "obs": "depoimentos 1 e 2 (terra em MS)"}
+      {"tipo": "acima", "questoes": [55, 56], "obs": "depoimentos 1 e 2 (terra em MS)"},
+      {"tipo": "acima", "questoes": [18, 19], "obs": "balança de 2 pratos; Q19 'duas pesagens'; correção 21/12"},
+      {"tipo": "acima", "questoes": [45, 46], "obs": "'A sociedade global'; Q46 'A leitura do texto'; correção 21/12"},
+      {"tipo": "acima", "questoes": [59, 60], "obs": "gráfico do corredor de 100 m; correção 21/12"}
     ],
     "1999": [
       {"tipo": "acima", "questoes": [3, 4, 5], "obs": "idade da Terra × pessoa de 45 anos"},
       {"tipo": "acima", "questoes": [24, 25], "obs": "gráfico de José e Antônio (apoio no pé da p. 7)"},
       {"tipo": "acima", "questoes": [35, 36], "obs": "diagrama da energia solar"},
-      {"tipo": "pe", "questao": 39, "comeca_em": "Diante da visão", "obs": "SAPATARIA PAPALIA, no pé da Q38"}
+      {"tipo": "pe", "questao": 39, "comeca_em": "Diante da visão", "obs": "SAPATARIA PAPALIA, no pé da Q38"},
+      {"tipo": "acima", "questoes": [14, 15], "obs": "rótulo da água mineral e quadro dos indicadores; correção 21/12"},
+      {"tipo": "acima", "questoes": [20, 21], "obs": "garrafa cilíndrica; correção 21/12"},
+      {"tipo": "acima", "questoes": [22, 23], "obs": "neomalthusianos e reformistas; correção 21/12"},
+      {"tipo": "pe", "questao": 26, "comeca_em": "No primeiro dia do inverno", "obs": "mapa e texto das sombras, no pé da Q25 (vem antes do 'acima' 26-27); correção 21/12"},
+      {"tipo": "acima", "questoes": [26, 27], "obs": "sombras em Macapá, Porto Alegre e Recife; correção 21/12"},
+      {"tipo": "acima", "questoes": [28, 29], "obs": "clonagem da vaca; correção 21/12"},
+      {"tipo": "acima", "questoes": [32, 33], "obs": "panela de pressão; correção 21/12"}
     ],
     "2000": [
       {"tipo": "acima", "questoes": [41, 42], "obs": "modelo do boato"},
-      {"tipo": "acima", "questoes": [52, 53], "obs": "texto de John Locke"}
+      {"tipo": "acima", "questoes": [52, 53], "obs": "texto de John Locke"},
+      {"tipo": "acima", "questoes": [11, 12], "obs": "esquema da usina nuclear; Q12 'A partir do esquema'; correção 21/12"},
+      {"tipo": "acima", "questoes": [37, 38], "obs": "tabela da hematita; Q38 'região 1'; correção 21/12"},
+      {"tipo": "acima", "questoes": [39, 40], "obs": "3 opções do apostador; correção 21/12"}
     ],
     "2001": [
-      {"tipo": "pe", "questao": 30, "comeca_em": "I - Para o filósofo", "obs": "textos I (Hobbes) e II (Bobbio), no pé da Q29"}
+      {"tipo": "pe", "questao": 30, "comeca_em": "I - Para o filósofo", "obs": "textos I (Hobbes) e II (Bobbio), no pé da Q29"},
+      {"tipo": "acima", "questoes": [16, 17], "obs": "gráfico de pizza do consumo; Q17 precisa do 'Chuveiro 25%'; correção 21/12"}
     ],
     "2003": [
       {"tipo": "dentro", "questoes": [4, 5], "ate": "De acordo com as informações do gráfico", "obs": "Q05: 'linha mencionada na questão anterior'"},
