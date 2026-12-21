@@ -19,7 +19,9 @@
   Q23, Q26, Q27, Q28; Q21, Q24, Q25 (campo vazio), Q29, Q30 `sem_letra`. Verificador: 5409 fichas, 0 erro;
   manutenção: 587. **30 de 90.** Lote 4 (Q31-40, `..._lote04_Q031_040.py`; Q36 gráfico ampliado e conferido).
   Letra vista: Q32-Q36, Q38-Q40; Q31 (campo vazio) e Q37 `sem_letra`. Verificador: 5419 fichas, 0 erro;
-  manutenção: 587. **40 de 90.** **Próximo passo:** lote 5 (Q41-50), páginas 15-19 (Q46 em diante: Natureza).
+  manutenção: 587. **40 de 90.** Lote 5 (Q41-50, `..._lote05_Q041_050.py`; Q46 gráfico e Q49 figura vistos no
+  PDF). Letra vista: Q41-Q44, Q46-Q50; Q45 `sem_letra`. Verificador: 5429 fichas, 0 erro; manutenção: 587.
+  **50 de 90.** **Próximo passo:** lote 6 (Q51-60), páginas 19-22.
 - **2013 regular D2 completo (21/12):** caderno 7 azul, id `2013-regular-D2-CD7`, prova `2013_regular_D2_CD7`.
   Prontos: lote 1 (Q91-100 = 15 fichas: 91-95 inglês e espanhol, chaves `"91-ingles"`/`"91-espanhol"`, e Q96-100)
   lote 2 (Q101-110, `r2013reg_D2_lote02_Q101_110.py`) lote 3 (Q111-120, `..._lote03_Q111_120.py`)
