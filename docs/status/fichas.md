@@ -2,19 +2,24 @@
 
 - **Em andamento:** 2014 terceira aplicação, 2º dia (CD6), id no banco `2014-terceira-D2-CD6`, prova `2014_terceira_D2_CD6`.
   Prontos: lote 1 (Q91-95, inglês e espanhol; chaves `"91-ingles"`, `"91-espanhol"`), lote 2 (Q96-105), lote 3
-  (Q106-115), lote 4 (Q116-125) lote 5 (Q126-135) e lote 6
-  (Q136-145) = 60 fichas (Linguagens completa).
-  **Próximo passo:** lote 7 (Q146-155) com `python3 scripts/fichas_enem/ver.py 2014-terceira-D2-CD6 146 155`;
+  (Q106-115), lote 4 (Q116-125) lote 5 (Q126-135), lote 6
+  (Q136-145) e lote 7 (Q146-155 sem a Q148) = 69 fichas (Linguagens completa).
+  **Q148 PENDENTE (pergunta feita à Roberta, 21/12):** gabarito oficial A (prova e gabarito do INEP conferidos), mas a
+  conta dá a malha **E**: 0,5 km S, 2 km L, 3 km N, 2,5 km O → B fica 0,5 km a oeste e 2,5 km ao norte de A (1 quadrado
+  O e 5 N; malha de 500 m). Na malha A, B está 5 quadrados a oeste e 2 ao sul. A Assaad repete o gabarito A. Não há
+  ficha da Q148 até a decisão (seguir o oficial, como manda a regra 3, ou trocar para E, como em 2011 Q163).
+  **Próximo passo:** lote 8 (Q156-165) com `python3 scripts/fichas_enem/ver.py 2014-terceira-D2-CD6 156 165`;
   depois até Q180, 10 por lote (usar `MAT` do arquivo comum). Matemática: o texto extraído do PDF perde os
-  números; renderizar as páginas com `pdftoppm -f N -l M -r 70 -png` e conferir na imagem (Q136-145: pág. 20-22). Texto original: PDF do INEP baixado com
+  números; renderizar as páginas com `pdftoppm -f N -l M -r 70 -png` e conferir na imagem (Q136-145: pág. 20-22;
+  Q146-155: pág. 22-26; Q156-159 começam na pág. 26). Texto original: PDF do INEP baixado com
   `baixar()` (`scripts/comum.py`, chave `(2014, "terceira", 2, 6)`), para conferir alternativas e figuras.
 - Arquivo comum: `scripts/fichas_enem/r2014ter_D2_comum.py` (só Plataforma Assaad, "Questão NN caderno cinza ENEM 2014
   terceira aplicação 2° Dia"; Agatha quando aparece; o Descomplica não cobre a 3ª aplicação). Exporta ING, ESP, POR, MAT.
-  Lotes: `r2014ter_D2_lote01_Q091_095_LE.py`, `r2014ter_D2_lote02_Q096_105.py`, `r2014ter_D2_lote03_Q106_115.py`, `r2014ter_D2_lote04_Q116_125.py`, `r2014ter_D2_lote05_Q126_135.py`, `r2014ter_D2_lote06_Q136_145.py`. Artes: definir `ARTES = "Artes"` no lote;
+  Lotes: `r2014ter_D2_lote01_Q091_095_LE.py`, `r2014ter_D2_lote02_Q096_105.py`, `r2014ter_D2_lote03_Q106_115.py`, `r2014ter_D2_lote04_Q116_125.py`, `r2014ter_D2_lote05_Q126_135.py`, `r2014ter_D2_lote06_Q136_145.py`, `r2014ter_D2_lote07_Q146_155.py`. Artes: definir `ARTES = "Artes"` no lote;
   Educação Física: `EF = "Educação Física"` (conteúdo "Estudo das práticas corporais").
-- Verificador (`python3 scripts/comentarios.py`): **5160 fichas, 0 erro** (21/12, após o lote 6). **Nada publicado.** Tudo commitado.
+- Verificador (`python3 scripts/comentarios.py`): **5169 fichas, 0 erro** (21/12, após o lote 7). **Nada publicado.** Tudo commitado.
 - Banco de fichas 2014-2015: 2015 completo (4 provas); 2014 regular D1 90 e D2 95; reaplicação D1 90 e D2 95;
-  terceira D1 90; terceira D2 60 de 95.
+  terceira D1 90; terceira D2 69 de 95 (falta a Q148).
 - Ordem depois de 2014: 2013, 2012, 2011 (regular e reaplicação), 2010 e 2009 (ver `docs/plano.md`).
   Ao fazer 2011 2ª aplicação D2 Q163: gabarito trocado de B (oficial) para **D** (decisão da Roberta, 20/12; 1/4: mesma
   altura e raio dobrado → volume 4 vezes maior). A ficha deve explicar ao aluno que o oficial era B, que a conta dá D e que
@@ -41,12 +46,13 @@
 - Reaplicação D2: Q171 (Descomplica A; oficial E). Títulos do Descomplica com número trocado (endereço e texto certos): Q108,
   Q158, Q168, Q175, Q177.
 - Terceira D1: Q87 (a ficha avisa que carnes em decomposição também formam aminas, básicas; a questão parte de ácidos).
-  Terceira D2: Q98 (um site atribui a obra a Duchamp; a prova credita Max Ernst); Q110 (a prova traz "entre a saia",
+  Terceira D2: Q153 (a alternativa C diz "aumento de 38%": são 38 pontos percentuais; o enunciado diz "três
+  hotéis" e lista cinco; a ficha do professor avisa); Q98 (um site atribui a obra a Duchamp; a prova credita Max Ernst); Q110 (a prova traz "entre a saia",
   provavelmente "entre e saia"; a ficha não usa o trecho; nota só na análise do professor).
 - Distratores sem origem achada (a ficha diz isso):
   - Regular D2: Q136 B; Q137 A, E; Q147 B, C, E; Q149 A, D; Q150 B; Q151 C; Q153 C, D, E; Q155 C, D, E; Q159 A, B, E;
     Q162 D; Q163 A; Q164 C, E; Q165 B, E; Q167 A-D; Q169 A, B; Q170 B, C; Q175 B; Q179 A, C, D.
-  - Terceira D2: Q138 C, Q144 E.
+  - Terceira D2: Q138 C, Q144 E, Q150 A e B, Q155 A.
   - Reaplicação D1: Q63 E, Q66 D, Q73 B, Q79 C e D, Q84 E. Reaplicação D2: Q139 A, C; Q144 C; Q145 B, C; Q147 B; Q148 E;
     Q149 C; Q150 E; Q153 E; Q155 B, C, E; Q157 C, D, E; Q159 B, C, D; Q161 A; Q165 A, B, E; Q166 B, C; Q167 C; Q168 C;
     Q170 A; Q172 B, C; Q174 A, B, D, E; Q175 A, C; Q177 A.
