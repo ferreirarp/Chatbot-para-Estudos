@@ -1,5 +1,18 @@
 ## RESUMO PARA RETOMAR (sessão fichas, 21/12/2026; ler antes de continuar)
 
+- **2013 regular D2 em andamento (21/12):** caderno 7 azul, id `2013-regular-D2-CD7`, prova `2013_regular_D2_CD7`.
+  Prontos: lote 1 (Q91-100 = 15 fichas: 91-95 inglês e espanhol, chaves `"91-ingles"`/`"91-espanhol"`, e Q96-100)
+  = **15 de 95**. Comum: `scripts/fichas_enem/r2013reg_D2_comum.py` (mesmo modelo do D1; aceita chaves de língua).
+  Lote: `r2013reg_D2_lote01_Q091_100.py`. PDF: `.cache/enem/2013/2013_PV_impresso_D2_CD7.pdf` (baixado com
+  `baixar()`, chave `(2013, "regular", 2, 7)`; não vem com a alternativa marcada, ao contrário do D1). Páginas: inglês
+  3-4, espanhol 5-6, Q96 6, Q97-100 7, Q101-135 8-18, Matemática a partir da 19 (Q136-139 p. 19, Q140-143 p. 20).
+  Endereços do Descomplica: `docs/status/listas/descomplica_2013_D2.txt` (todas as questões 91-180, copiados da lista
+  de links do índice do 2º dia, que apareceu na busca); cada página foi aberta com firecrawl (um job com vários
+  scrapes sai mais barato) e a letra lida: Q91-100 todas iguais ao gabarito, nenhum `sem_letra`. Atualidades
+  conferidas em busca (20/11 feriado nacional, Lei 14.759/2023; malinchismo; art. 6º da CF e lazer; ASALE e a Nova
+  gramática; Gloria Fuertes e poesia infantil; resgates de trabalho análogo à escravidão no campo; versos de Castro
+  Alves em "O navio negreiro"). Verificador após o lote 1: 5299 fichas, 0 erro; `manutencao.py --so-verificar`:
+  comentários "ok", 587 pendências (eram 588 antes; a diferença não vem das fichas). **Próximo passo:** lote 2 (Q101-110).
 - **2013 iniciado (21/12); regular D1 completo:** regular D1 (caderno 1 azul), id `2013-regular-D1-CD1`, prova `2013_regular_D1_CD1`.
   Prontos: lotes 1 a 9 (Q1-90) = **90 de 90, D1 completo** (Q46 em diante é Ciências da Natureza; o comum já trata a área). Arquivo comum `scripts/fichas_enem/r2013reg_D1_comum.py` (chaves em texto;
   Descomplica como recurso principal, com endereço `.../questoes/2013/primeiro-dia/<final visto na busca>`; Assaad
@@ -8,7 +21,7 @@
   busca e é a do gabarito. `sem_letra`: Q20 (letra C vista na busca sem saber de qual site) Q37 (resumo do Descomplica fala das hidrelétricas, sem a letra) e Q43 (página do Descomplica sem a letra). Q59: letra A vista só na Plataforma Assaad (a ficha avisa). Q57: artigo do Caderno Brasileiro de Ensino de Física critica o enunciado (recurso e aviso ao professor). Q61: a palavra "dificuldades" aparece só no endereço (slug) do Descomplica, que não pode mudar; o texto da ficha não a usa. Q80: aviso ao professor (o texto cita reciclagem de nutrientes; o gabarito considera só a produção primária). Q81: aviso ao professor sobre a redação (decantação é a etapa mais citada nos livros e não está nas alternativas). Q34 (urbanização, gabarito C): a ficha avisa o professor que A também é plausível. Q15: o resumo do
   Descomplica não justifica bem a B (a ficha avisa o professor). O PDF do INEP de 2013 D1 vem com a alternativa certa marcada (círculo verde): serve para conferir o
   gabarito. Q1-10 estão nas páginas 2-4 do PDF. Atualidades escritas sem data nem número.
-  Atualidades é campo obrigatório (o verificador acusa vazio). **Próximo passo:** 2013 regular D2 (caderno 7 azul, prova `2013_regular_D2_CD7`): criar o arquivo comum do D2 (Linguagens Q91-135 e Matemática Q136-180) e o lote 1 (Q91-100). Verificador após o lote 9 do D1: 5284 fichas, 0 erro; `manutencao.py
+  Atualidades é campo obrigatório (o verificador acusa vazio). Depois do D1: 2013 regular D2 (item acima). Verificador após o lote 9 do D1: 5284 fichas, 0 erro; `manutencao.py
   --so-verificar`: comentários "ok", 588 pendências, sem mudança nos lotes 7 a 9 (eram 593 no início; a queda veio do merge com outras sessões, não das fichas). Q148 de 2014 3ª apl. ainda espera a correção.
 - **Em andamento:** 2014 terceira aplicação, 2º dia (CD6), id no banco `2014-terceira-D2-CD6`, prova `2014_terceira_D2_CD6`.
   Prontos: lote 1 (Q91-95, inglês e espanhol; chaves `"91-ingles"`, `"91-espanhol"`), lote 2 (Q96-105), lote 3

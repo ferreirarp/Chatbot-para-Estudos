@@ -3,9 +3,9 @@
 
 Em 2013 o 2º dia tem Linguagens (Q91-135; Q91-95 em inglês ou espanhol) e Matemática (Q136-180).
 Chaves sempre em texto ("96", "91-ingles", "91-espanhol"), iguais em registrar(), recs() e no dicionário de fichas.
-Todas as URLs registradas pelos lotes apareceram em resultados de busca desta sessão (dez. 2026); nenhuma foi
-montada à mão. O índice do Descomplica do 2º dia apareceu na busca (firecrawl, 21/12/2026); o endereço de cada
-questão é o índice + o final que apareceu na busca (o endereço completo apareceu no resultado). As páginas da
+Nenhuma URL foi montada à mão. O índice do Descomplica do 2º dia apareceu na busca (firecrawl, 21/12/2026); o
+final do endereço de cada questão foi copiado da lista de links desse índice (aberta com firecrawl; lista salva em
+docs/status/listas/descomplica_2013_D2.txt), e cada página foi aberta para ler a letra e o comentário. As páginas da
 Plataforma Assaad não podem ser abertas (o proxy bloqueia o site): entram a partir do título e do resumo vistos na busca.
 Texto e figuras conferidos no PDF do INEP (baixar() de scripts/comum.py, chave (2013, "regular", 2, 7);
 arquivo .cache/enem/2013/2013_PV_impresso_D2_CD7.pdf). Matemática: o texto extraído perde números; conferir na
