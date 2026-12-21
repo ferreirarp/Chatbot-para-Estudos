@@ -4,6 +4,12 @@
 **Estado:** nada publicado (regra: só com a revisão completa e o sim da Roberta). A back diz que **2010 e 1998-2008 estão
 prontos para correção** (`docs/status/back.md`, RESUMO e entradas de 20/12). Nenhum pedido de redação aberto.
 
+**PEDIDO ABERTO (sessão de fichas, 21/12/2026) — trocar gabarito, decisão da Roberta:** 2014 3ª aplicação D2 CD6
+**Q148** (`2014-terceira-D2-CD6-Q148`): gabarito **A** (oficial, prova e gabarito do INEP conferidos) → **E**. Conta: 0,5 km
+S, 2 km L, 3 km N, 2,5 km O → o ponto final B fica 0,5 km a oeste e 2,5 km ao norte de A = 1 quadrado O e 5 N (malha de
+500 m); só a malha E mostra isso (na A, B está 5 quadrados a oeste e 2 ao sul). Mesmo tipo de caso que 2011 2ª apl. D2
+Q163. Quando aplicar, marcar "pronto" aqui; a sessão de fichas escreve então a ficha (que explica o oficial A).
+
 **Feito (corrigido e no banco):**
 - Questões **2011-2026** (2011 2ª apl. e 2014 3ª apl. incluídas) e **2009 regular D1/D2** (20/12; liberada em
   `provas_liberadas.txt`). Banco `data/banco_questoes.js` com **6485 questões**.

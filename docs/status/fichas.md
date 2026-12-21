@@ -4,10 +4,12 @@
   Prontos: lote 1 (Q91-95, inglês e espanhol; chaves `"91-ingles"`, `"91-espanhol"`), lote 2 (Q96-105), lote 3
   (Q106-115), lote 4 (Q116-125) lote 5 (Q126-135), lote 6
   (Q136-145) e lote 7 (Q146-155 sem a Q148) = 69 fichas (Linguagens completa).
-  **Q148 PENDENTE (pergunta feita à Roberta, 21/12):** gabarito oficial A (prova e gabarito do INEP conferidos), mas a
+  **Q148: Roberta decidiu (21/12) trocar o gabarito para E.** Pedido aberto em `correcao.md` (RESUMO). Ficha só
+  depois que a correção marcar "pronto" (o verificador compara com o gabarito do banco); explicar ao aluno que o oficial
+  era A e que a conta dá E. Detalhes: gabarito oficial A (prova e gabarito do INEP conferidos), mas a
   conta dá a malha **E**: 0,5 km S, 2 km L, 3 km N, 2,5 km O → B fica 0,5 km a oeste e 2,5 km ao norte de A (1 quadrado
   O e 5 N; malha de 500 m). Na malha A, B está 5 quadrados a oeste e 2 ao sul. A Assaad repete o gabarito A. Não há
-  ficha da Q148 até a decisão (seguir o oficial, como manda a regra 3, ou trocar para E, como em 2011 Q163).
+  ficha da Q148 ainda.
   **Próximo passo:** lote 8 (Q156-165) com `python3 scripts/fichas_enem/ver.py 2014-terceira-D2-CD6 156 165`;
   depois até Q180, 10 por lote (usar `MAT` do arquivo comum). Matemática: o texto extraído do PDF perde os
   números; renderizar as páginas com `pdftoppm -f N -l M -r 70 -png` e conferir na imagem (Q136-145: pág. 20-22;
@@ -17,7 +19,8 @@
   terceira aplicação 2° Dia"; Agatha quando aparece; o Descomplica não cobre a 3ª aplicação). Exporta ING, ESP, POR, MAT.
   Lotes: `r2014ter_D2_lote01_Q091_095_LE.py`, `r2014ter_D2_lote02_Q096_105.py`, `r2014ter_D2_lote03_Q106_115.py`, `r2014ter_D2_lote04_Q116_125.py`, `r2014ter_D2_lote05_Q126_135.py`, `r2014ter_D2_lote06_Q136_145.py`, `r2014ter_D2_lote07_Q146_155.py`. Artes: definir `ARTES = "Artes"` no lote;
   Educação Física: `EF = "Educação Física"` (conteúdo "Estudo das práticas corporais").
-- Verificador (`python3 scripts/comentarios.py`): **5169 fichas, 0 erro** (21/12, após o lote 7). **Nada publicado.** Tudo commitado.
+- Verificador (`python3 scripts/comentarios.py`): **5169 fichas, 0 erro** (21/12, após o lote 7); `manutencao.py --so-verificar`: comentários "ok",
+  593 pendências de outras áreas (antes e depois do pedido da Q148: iguais). **Nada publicado.** Tudo commitado.
 - Banco de fichas 2014-2015: 2015 completo (4 provas); 2014 regular D1 90 e D2 95; reaplicação D1 90 e D2 95;
   terceira D1 90; terceira D2 69 de 95 (falta a Q148).
 - Ordem depois de 2014: 2013, 2012, 2011 (regular e reaplicação), 2010 e 2009 (ver `docs/plano.md`).
