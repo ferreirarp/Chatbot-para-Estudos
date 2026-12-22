@@ -28,7 +28,7 @@
 5. Pedido da sessão de fichas (21/12), decisão da Roberta: 2014 3ª apl. D2 **Q148** (`2014-terceira-D2-CD6-Q148`)
    gabarito A (oficial) → **E** (só a malha E dá 1 quadrado O e 5 N); ao aplicar, marcar "pronto" aqui.
 
-**Próximo passo exato:** `git pull`. **2002 parada** à espera da Roberta: as 4 questões sem o texto comum (Q011, Q032,
+**Próximo passo exato:** `git pull`. **2002 parada** à espera da back: as 4 questões sem o texto comum (Q011, Q032,
 Q042, Q061) e a 2003 Q021 foram pedidas à back (sessão nova, 22/12; item 1 das pendências em `back.md`): quando ela
 marcar "pronto", reconferir 2002 e a 2003 Q021. Enquanto isso, reconferir **2004** do mesmo jeito (`comparar_pdf.py`, começo de cada
 enunciado, folhas de contato com `docs/status/listas/folha_inteiras.py`, varredura de caracteres; ao fim verificador,
