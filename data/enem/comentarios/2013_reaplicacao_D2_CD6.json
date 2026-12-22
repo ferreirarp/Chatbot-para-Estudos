@@ -3378,5 +3378,1045 @@
    "https://descomplica.com.br/gabarito-enem/questoes/2013-segunda-aplicacao/segundo-dia/uma-pequena-fabrica-vende-seus-bones-em-pacotes-com-quantidades-de-unidades-variaveis/",
    "https://descomplica.com.br/gabarito-enem/questoes/2013-segunda-aplicacao/segundo-dia"
   ]
+ },
+ "151": {
+  "enunciado": "Cotação de uma moeda em outra é quanto custa comprar uma unidade da primeira usando a segunda. Suponha: 1 dólar = **1,6 real**; 1 euro = **2,4 reais**; 1 libra = **1,1 euro**.\n\nA pergunta: qual é a cotação da libra, em dólares?",
+  "correta": "1. Libra em reais: 1 libra = 1,1 euro = 1,1 × 2,4 = **2,64 reais**.\n2. Libra em dólares: quantos dólares cabem em 2,64 reais? 2,64 ÷ 1,6 = **1,65 dólar**. Resposta **C**.",
+  "distratores": {
+   "A": "4,224 é 1,1 × 2,4 × 1,6: multiplica pela cotação do dólar em vez de dividir.",
+   "B": "2,64 é a cotação da libra em reais, não em dólares.",
+   "D": "1,50 é o euro em dólares (2,4 ÷ 1,6); esquece que a libra vale 1,1 euro.",
+   "E": "1,36 é 2,4 ÷ 1,6 ÷ 1,1: divide por 1,1 em vez de multiplicar."
+  },
+  "dica": "Passe tudo para reais primeiro. Quanto vale 1 libra em reais? Depois, quantos dólares compram esse valor?",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 151 do 2º dia do ENEM 2013, 2ª aplicação (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2013-segunda-aplicacao/segundo-dia/cotacao-de-uma-moeda-em-relacao-uma-segunda-moeda-e-o-valor-que-custa-para-comprar-uma-unidade/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "razões e proporções",
+    "subtopico": "Conversão de moedas (câmbio)"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "operações em conjuntos numéricos (naturais, inteiros, racionais e reais)",
+    "subtopico": "Multiplicação e divisão com decimais"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** converter valores usando cotações encadeadas (libra → euro → real → dólar).\n\n**O que facilita:** o enunciado dá um exemplo do que é cotação, e as contas são uma multiplicação e uma divisão.\n\n**O que dificulta:** decidir quando multiplicar e quando dividir; A e E são exatamente as trocas entre multiplicar e dividir.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.",
+   "em_sala": "Peça que os alunos montem uma tabela de conversão entre três moedas e confiram as contas fazendo o caminho de volta.",
+   "atualidades": "As cotações de moedas mudam todos os dias; os valores da questão servem só de exemplo.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 151 do 2º dia do ENEM 2013, 2ª aplicação (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2013-segunda-aplicacao/segundo-dia/cotacao-de-uma-moeda-em-relacao-uma-segunda-moeda-e-o-valor-que-custa-para-comprar-uma-unidade/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2013-segunda-aplicacao/segundo-dia/cotacao-de-uma-moeda-em-relacao-uma-segunda-moeda-e-o-valor-que-custa-para-comprar-uma-unidade/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2013-segunda-aplicacao/segundo-dia"
+  ]
+ },
+ "152": {
+  "enunciado": "Dois pacotes de telefonia: **laranja**, R$ 143,00 por mês com 300 minutos, e R$ 0,40 por minuto a mais; **azul**, R$ 80,00 por mês com 100 minutos, e R$ 0,90 por minuto a mais.\n\nA pergunta: qual é o número mínimo de minutos para o pacote laranja ser mais vantajoso que o azul?",
+  "correta": "1. Até 300 minutos, o laranja custa sempre R$ 143,00.\n2. O azul custa 80 + 0,90 × (minutos − 100) acima de 100 minutos. Ele empata com o laranja quando 80 + 0,90 × (m − 100) = 143 → 0,90 × (m − 100) = 63 → m − 100 = 70 → **m = 170**.\n3. Com 170 minutos os dois custam R$ 143,00; a partir de **171 minutos** o azul fica mais caro. Resposta **C**.",
+  "distratores": {
+   "A": "70 são só os minutos excedentes do azul no empate; falta somar os 100 minutos da franquia.",
+   "B": "126 é 63 ÷ 0,5: usa a diferença entre as tarifas extras (0,90 − 0,40), mas o laranja ainda não cobra minuto extra nessa faixa.",
+   "D": "300 é a franquia do laranja; o laranja já é mais vantajoso bem antes disso.",
+   "E": "Não identificamos a conta que leva a esse valor com os dados do enunciado."
+  },
+  "dica": "Até 300 minutos, quanto custa o laranja? Com quantos minutos o azul chega a esse mesmo valor?",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 152 do 2º dia do ENEM 2013, 2ª aplicação (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2013-segunda-aplicacao/segundo-dia/certa-empresa-de-telefonia-oferece-seus-clientes-dois-pacotes-de-servico/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos algébricos",
+    "topico": "funções algébricas do 1.º e do 2.º graus, polinomiais, racionais, exponenciais e logarítmicas",
+    "subtopico": "Funções do 1º grau por partes (planos de tarifa)"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos algébricos",
+    "topico": "equações e inequações",
+    "subtopico": "Equação do 1º grau e comparação de custos"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** comparar dois planos de preço montando e resolvendo uma equação do 1º grau.\n\n**O que facilita:** o laranja tem preço fixo até 300 minutos, o que simplifica a comparação.\n\n**O que dificulta:** é preciso somar os 100 minutos da franquia ao resultado e entender que \"mais vantajoso\" pede um minuto a mais que o empate; A e B atraem quem para no meio da conta.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.",
+   "em_sala": "Peça que os alunos façam o gráfico do custo dos dois pacotes num mesmo plano e localizem o ponto de empate.",
+   "atualidades": "Muitos planos de celular hoje cobram principalmente pelo pacote de dados de internet.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 152 do 2º dia do ENEM 2013, 2ª aplicação (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2013-segunda-aplicacao/segundo-dia/certa-empresa-de-telefonia-oferece-seus-clientes-dois-pacotes-de-servico/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2013-segunda-aplicacao/segundo-dia/certa-empresa-de-telefonia-oferece-seus-clientes-dois-pacotes-de-servico/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2013-segunda-aplicacao/segundo-dia"
+  ]
+ },
+ "153": {
+  "enunciado": "Camile caminha numa calçada em volta de uma praça circular de **500 m** de extensão. A figura mostra o ponto de partida embaixo e, em volta da praça: Centro cultural (embaixo, à direita), Padaria (à direita), Sorveteria (em cima, à direita), Academia (em cima, à esquerda), Drogaria (à esquerda) e Lan house (embaixo, à esquerda). Ela andou **4 125 m** no sentido anti-horário.\n\nA pergunta: qual local é o mais próximo de onde ela parou?",
+  "correta": "1. Número de voltas: 4 125 ÷ 500 = **8,25**, ou seja, 8 voltas completas e mais **1/4 de volta**.\n2. As 8 voltas completas a deixam no ponto de partida.\n3. Do ponto de partida (embaixo), 1/4 de volta no sentido anti-horário leva ao lado direito da praça: a **Padaria**. Resposta **E**.",
+  "distratores": {
+   "A": "O Centro cultural fica a 1/8 de volta da partida; ela andou 1/4.",
+   "B": "A Drogaria fica a 1/4 de volta no sentido horário; o enunciado diz anti-horário.",
+   "C": "A Lan house fica a 1/8 de volta no sentido horário.",
+   "D": "O ponto de partida seria a resposta se ela tivesse dado só voltas completas; sobram 125 m."
+  },
+  "dica": "Quantas voltas inteiras cabem em 4 125 m? Quantos metros sobram, e que fração da volta é isso?",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 153 do 2º dia do ENEM 2013, 2ª aplicação (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2013-segunda-aplicacao/segundo-dia/camile-gosta-de-caminhar-em-uma-calcada-em-torno-de-uma-praca-circular-que-possui-500-metros/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos geométricos",
+    "topico": "circunferências",
+    "subtopico": "Voltas e frações da circunferência"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "divisibilidade",
+    "subtopico": "Divisão com resto"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** usar divisão com resto para localizar um ponto após várias voltas numa circunferência.\n\n**O que facilita:** 4 125 ÷ 500 dá um número decimal simples (8,25).\n\n**O que dificulta:** o aluno precisa saber o sentido anti-horário a partir de um ponto embaixo; B é o mesmo 1/4 de volta no sentido contrário.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.",
+   "em_sala": "Peça que os alunos marquem no chão um círculo e testem caminhar frações de volta nos dois sentidos.",
+   "atualidades": "Aplicativos de corrida e caminhada medem a distância percorrida por GPS.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 153 do 2º dia do ENEM 2013, 2ª aplicação (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2013-segunda-aplicacao/segundo-dia/camile-gosta-de-caminhar-em-uma-calcada-em-torno-de-uma-praca-circular-que-possui-500-metros/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2013-segunda-aplicacao/segundo-dia/camile-gosta-de-caminhar-em-uma-calcada-em-torno-de-uma-praca-circular-que-possui-500-metros/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2013-segunda-aplicacao/segundo-dia"
+  ]
+ },
+ "154": {
+  "enunciado": "A quatro dias do fim do prazo, a Receita Federal tinha recebido **16,2 milhões** de declarações, cerca de **60%** do total estimado. A média de chegada era de **90 000 declarações por hora**, 24 horas por dia.\n\nA pergunta: mantida essa média, quantas pessoas terão de pagar multa por atraso?",
+  "correta": "1. Total estimado: 16,2 ÷ 0,6 = **27 milhões**.\n2. Faltam: 27 − 16,2 = **10,8 milhões**.\n3. Nos 4 dias restantes chegam: 90 000 × 24 × 4 = **8,64 milhões**.\n4. Ficam de fora: 10,8 − 8,64 = **2,16 milhões** de pessoas. Resposta **A**.",
+  "distratores": {
+   "B": "Não identificamos a conta que leva a esse valor com os dados do enunciado.",
+   "C": "Não identificamos a conta que leva a esse valor com os dados do enunciado.",
+   "D": "Não identificamos a conta que leva a esse valor com os dados do enunciado.",
+   "E": "8,64 milhões é o número de declarações que chegam nos 4 dias, não o das que ficam de fora."
+  },
+  "dica": "Primeiro descubra o total esperado. Depois, quantas declarações ainda faltam e quantas chegam em 4 dias?",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 154 do 2º dia do ENEM 2013, 2ª aplicação (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2013-segunda-aplicacao/segundo-dia/todos-os-anos-receita-federal-alerta-os-contribuintes-para-nao-deixarem-o-envio-de-seus-dados/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "porcentagem e juros",
+    "subtopico": "Cálculo do total a partir de uma porcentagem"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "razões e proporções",
+    "subtopico": "Taxa por hora e tempo total"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** resolver um problema de várias etapas com porcentagem e taxa por unidade de tempo.\n\n**O que facilita:** cada etapa é uma conta simples, e os resultados são números exatos.\n\n**O que dificulta:** são quatro etapas encadeadas; quem para em uma delas encontra valores intermediários, como E.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.",
+   "em_sala": "Peça que os alunos escrevam cada etapa numa linha, com o que foi calculado e a unidade, antes de responder.",
+   "atualidades": "A declaração do Imposto de Renda é enviada pela internet, e quem entrega depois do prazo paga multa.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 154 do 2º dia do ENEM 2013, 2ª aplicação (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2013-segunda-aplicacao/segundo-dia/todos-os-anos-receita-federal-alerta-os-contribuintes-para-nao-deixarem-o-envio-de-seus-dados/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2013-segunda-aplicacao/segundo-dia/todos-os-anos-receita-federal-alerta-os-contribuintes-para-nao-deixarem-o-envio-de-seus-dados/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2013-segunda-aplicacao/segundo-dia"
+  ]
+ },
+ "155": {
+  "enunciado": "Entre 2002 e 2006, o número de pessoas que trabalham no turismo aumentou 15% e chegou a **1,8 milhão**. Cerca de **60%** desses trabalhadores estão no mercado informal, sem carteira assinada.\n\nA pergunta: quantos trabalhadores terão de ter a carteira assinada para regularizar os informais?",
+  "correta": "Os informais são 60% de 1,8 milhão: 0,6 × 1,8 = **1,08 milhão**. Resposta **D**.",
+  "distratores": {
+   "A": "270 mil é 15% de 1,8 milhão: usa a porcentagem do aumento, que não serve para a pergunta.",
+   "B": "720 mil é 40% de 1,8 milhão: são os trabalhadores formais, que já têm carteira.",
+   "C": "Não identificamos a conta que leva a esse valor com os dados do enunciado.",
+   "E": "Não identificamos a conta que leva a esse valor com os dados do enunciado."
+  },
+  "dica": "Qual das duas porcentagens do texto fala dos trabalhadores sem carteira assinada?",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 155 do 2º dia do ENEM 2013, 2ª aplicação (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2013-segunda-aplicacao/segundo-dia/o-turismo-brasileiro-atravessa-um-periodo-de-franca-expansao/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "porcentagem e juros",
+    "subtopico": "Porcentagem de um total"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "operações em conjuntos numéricos (naturais, inteiros, racionais e reais)",
+    "subtopico": "Milhão e milhar"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** calcular a porcentagem de um total escolhendo o dado certo do texto.\n\n**O que facilita:** é uma multiplicação só (0,6 × 1,8).\n\n**O que dificulta:** o texto traz duas porcentagens (15% e 60%); A usa a errada, e B calcula o grupo complementar.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.",
+   "em_sala": "Peça que os alunos sublinhem no texto o que cada número representa antes de calcular.",
+   "atualidades": "A informalidade no trabalho continua sendo tema de pesquisas e políticas públicas no Brasil.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 155 do 2º dia do ENEM 2013, 2ª aplicação (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2013-segunda-aplicacao/segundo-dia/o-turismo-brasileiro-atravessa-um-periodo-de-franca-expansao/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2013-segunda-aplicacao/segundo-dia/o-turismo-brasileiro-atravessa-um-periodo-de-franca-expansao/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2013-segunda-aplicacao/segundo-dia"
+  ]
+ },
+ "156": {
+  "enunciado": "No filme O colecionador de ossos, uma personagem fotografa a marca de uma pegada ao lado de uma nota de dólar, que mede cerca de **15 cm**. Na foto revelada, a nota mede **3 cm** e a pegada mede **6 cm**.\n\nA pergunta: qual é a relação entre a marca no chão e a marca na foto?",
+  "correta": "1. A nota real tem 15 cm e na foto tem 3 cm: 15 ÷ 3 = **5**. Tudo na foto está 5 vezes menor que na realidade.\n2. A pegada na foto mede 6 cm, então no chão mede 6 × 5 = 30 cm.\n3. A marca no chão é **5 vezes maior** que a da foto. Resposta **A**.",
+  "distratores": {
+   "B": "5 é um fator de multiplicação (vezes), não uma diferença em centímetros: no chão a pegada tem 30 cm, 24 cm a mais que na foto.",
+   "C": "9 cm sai de 15 − 6: compara a nota real com a pegada na foto.",
+   "D": "12 cm é 15 − 3, a diferença de tamanho da nota, não da pegada.",
+   "E": "Não identificamos a conta que leva a esse valor com os dados do enunciado."
+  },
+  "dica": "Quantas vezes a nota real é maior que a nota na foto? A pegada segue a mesma proporção?",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 156 do 2º dia do ENEM 2013, 2ª aplicação (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2013-segunda-aplicacao/segundo-dia/no-filme-o-colecionador-de-ossos-produzido-pela-columbia-pictures-corporation/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos geométricos",
+    "topico": "grandezas, unidades de medida e escalas",
+    "subtopico": "Escala em fotografia"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "razões e proporções",
+    "subtopico": "Razão entre medidas reais e na imagem"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** usar um objeto de tamanho conhecido para descobrir a escala de uma imagem.\n\n**O que facilita:** a conta é 15 ÷ 3 = 5.\n\n**O que dificulta:** o aluno precisa distinguir relação multiplicativa (vezes) de diferença (centímetros a mais); B usa o 5 como diferença.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.",
+   "em_sala": "Peça que os alunos fotografem objetos ao lado de uma régua ou moeda e calculem o tamanho real a partir da foto.",
+   "atualidades": "Fotografias de perícia costumam incluir uma régua ou outro objeto de tamanho conhecido como escala.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 156 do 2º dia do ENEM 2013, 2ª aplicação (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2013-segunda-aplicacao/segundo-dia/no-filme-o-colecionador-de-ossos-produzido-pela-columbia-pictures-corporation/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2013-segunda-aplicacao/segundo-dia/no-filme-o-colecionador-de-ossos-produzido-pela-columbia-pictures-corporation/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2013-segunda-aplicacao/segundo-dia"
+  ]
+ },
+ "157": {
+  "enunciado": "Uma fábrica distribui **90 toneladas** por semana em caminhões iguais. Para aumentar a vida útil da frota, reduziu a carga máxima de cada caminhão em **meia tonelada**; com isso, precisa de **6 caminhões a mais** do que precisaria usando a carga máxima.\n\nA pergunta: quantos caminhões a fábrica usa hoje, com a redução de carga?",
+  "correta": "Seja x o número de caminhões com a carga máxima c: x · c = 90.\nCom a redução: (x + 6) · (c − 0,5) = 90.\n1. Testando as alternativas (número atual = x + 6): se forem **36** caminhões, cada um leva 90 ÷ 36 = 2,5 t. Antes seriam 30 caminhões com 90 ÷ 30 = **3 t**. De fato, 3 − 2,5 = 0,5 t. ✓\n2. Pela álgebra: x² + 6x − 1 080 = 0, cuja raiz positiva é x = 30; hoje são 30 + 6 = **36**. Resposta **A**.",
+  "distratores": {
+   "B": "30 é o número de caminhões com a carga máxima, antes da redução; a pergunta pede o número atual.",
+   "C": "Não identificamos a conta que leva a esse valor com os dados do enunciado.",
+   "D": "Não identificamos a conta que leva a esse valor com os dados do enunciado.",
+   "E": "Não identificamos a conta que leva a esse valor com os dados do enunciado."
+  },
+  "dica": "Teste as alternativas: se hoje são N caminhões, quanto cada um leva? E com N − 6 caminhões, quanto cada um levaria?",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 157 do 2º dia do ENEM 2013, 2ª aplicação (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2013-segunda-aplicacao/segundo-dia/uma-fabrica-utiliza-sua-frota-particular-de-caminhoes-para-distribuir-90-toneladas/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos algébricos",
+    "topico": "equações e inequações",
+    "subtopico": "Equação do 2º grau em problema"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "razões e proporções",
+    "subtopico": "Grandezas inversamente proporcionais"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** montar um sistema com duas incógnitas que leva a uma equação do 2º grau, ou testar as alternativas com divisões.\n\n**O que facilita:** testar as alternativas resolve rápido: 90 ÷ 36 = 2,5 e 90 ÷ 30 = 3.\n\n**O que dificulta:** montar a equação exige duas incógnitas; e B (30) é o número antes da redução, que aparece no meio da conta.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.",
+   "em_sala": "Mostre as duas estratégias (álgebra e teste das alternativas) e discuta quando cada uma é mais rápida.",
+   "atualidades": "Empresas de transporte planejam a frota considerando carga, desgaste e custos de manutenção.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 157 do 2º dia do ENEM 2013, 2ª aplicação (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2013-segunda-aplicacao/segundo-dia/uma-fabrica-utiliza-sua-frota-particular-de-caminhoes-para-distribuir-90-toneladas/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2013-segunda-aplicacao/segundo-dia/uma-fabrica-utiliza-sua-frota-particular-de-caminhoes-para-distribuir-90-toneladas/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2013-segunda-aplicacao/segundo-dia"
+  ]
+ },
+ "158": {
+  "enunciado": "Um terreno retangular mede **10 m por 31,5 m**. Lâmpadas nos pontos C e D (C no lado de baixo, a 2,5 m do canto A; D no lado de cima, a 2,5 m do canto B, no outro extremo) iluminam regiões circulares de **5 m de raio**. Use √3 = 1,7 e π = 3.\n\nA pergunta: qual é a área aproximada do terreno iluminada pelas lâmpadas?",
+  "correta": "Cada lâmpada está numa borda, então ilumina no máximo meio círculo; e, como está a 2,5 m da lateral, parte desse meio círculo fica fora do terreno.\n1. O círculo corta a lateral num ponto P a uma altura h: h² = 5² − 2,5² → h = 5√3/2 ≈ 4,25 m.\n2. A parte iluminada de cada lâmpada = triângulo (C, A, P) + setor circular.\n- Triângulo: 2,5 × 4,25 ÷ 2 ≈ **5,3 m²**.\n- O ângulo entre o lado do terreno e CP é 60° (cos = 2,5/5 = 1/2), então o setor tem 180° − 60° = **120°**: área = π · 5² / 3 = 3 × 25 ÷ 3 = **25 m²**.\n3. Por lâmpada: 5,3 + 25 ≈ 30,3 m². Duas lâmpadas (longe uma da outra, sem sobreposição): ≈ **60,6 m²** ≈ 61. Resposta **D**.",
+  "distratores": {
+   "A": "30 m² é a área iluminada por uma lâmpada só; são duas.",
+   "B": "Não identificamos a conta que leva a esse valor com os dados do enunciado.",
+   "C": "50 m² é a soma dos dois setores de 120° (25 + 25), sem os dois triângulos.",
+   "E": "Não identificamos a conta que leva a esse valor com os dados do enunciado."
+  },
+  "dica": "Desenhe o círculo de uma lâmpada. Ele fica inteiro dentro do terreno? Que partes da figura são triângulo e que partes são setor?",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 158 do 2º dia do ENEM 2013, 2ª aplicação (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2013-segunda-aplicacao/segundo-dia/o-proprietario-de-um-terreno-retangular-medindo-10-m-por-315-m-deseja-instalar-lampadas-nos-pontos/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos geométricos",
+    "topico": "comprimentos, áreas e volumes",
+    "subtopico": "Área de setor circular e de triângulo"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos geométricos",
+    "topico": "trigonometria do ângulo agudo",
+    "subtopico": "Cosseno de 60° e teorema de Pitágoras"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** decompor uma região circular cortada por retas em triângulo e setor, usando Pitágoras e trigonometria.\n\n**O que facilita:** o enunciado dá as aproximações de √3 e π, e as lâmpadas estão longe uma da outra (não há sobreposição).\n\n**O que dificulta:** é preciso enxergar a decomposição em triângulo e setor de 120°; muitos alunos usam meio círculo inteiro e esquecem o corte da lateral.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.",
+   "em_sala": "Peça que os alunos desenhem a situação em escala no papel quadriculado e comparem a área contada com a calculada.",
+   "atualidades": "Projetos de iluminação pública calculam a área atendida por cada poste para decidir a distância entre eles.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 158 do 2º dia do ENEM 2013, 2ª aplicação (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2013-segunda-aplicacao/segundo-dia/o-proprietario-de-um-terreno-retangular-medindo-10-m-por-315-m-deseja-instalar-lampadas-nos-pontos/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2013-segunda-aplicacao/segundo-dia/o-proprietario-de-um-terreno-retangular-medindo-10-m-por-315-m-deseja-instalar-lampadas-nos-pontos/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2013-segunda-aplicacao/segundo-dia"
+  ]
+ },
+ "159": {
+  "enunciado": "A máquina M produz 2 000 peças por dia, das quais **60** têm defeito. A máquina N produz 3 000, das quais **120** têm defeito. Um trabalhador escolhe ao acaso uma peça, e ela é defeituosa.\n\nA pergunta: qual é a probabilidade de que ela tenha sido produzida pela máquina M?",
+  "correta": "Já se sabe que a peça é defeituosa, então o grupo de possibilidades são só as **peças defeituosas**: 60 + 120 = **180**.\nDessas, 60 são da máquina M: 60 ÷ 180 = **1/3**. Resposta **C**.",
+  "distratores": {
+   "A": "3/100 é 60 ÷ 2 000: a chance de uma peça de M ter defeito, não a chance de uma peça defeituosa ser de M.",
+   "B": "1/25 é 120 ÷ 3 000: a taxa de defeitos da máquina N.",
+   "D": "3/7 compara as taxas de defeito (3% e 4%) em vez das quantidades: 3 ÷ (3 + 4). As máquinas produzem quantidades diferentes.",
+   "E": "2/3 é a probabilidade de a peça defeituosa ser da máquina N (120 ÷ 180)."
+  },
+  "dica": "Se você já sabe que a peça tem defeito, de quantas peças ela pode ter vindo?",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 159 do 2º dia do ENEM 2013, 2ª aplicação (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2013-segunda-aplicacao/segundo-dia/uma-fabrica-possui-duas-maquinas-que-produzem-o-mesmo-tipo-de-peca-diariamente-maquina-m-produz-2/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos de estatística e probabilidade",
+    "topico": "noções de probabilidade",
+    "subtopico": "Probabilidade condicional"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "razões e proporções",
+    "subtopico": "Razão entre casos favoráveis e possíveis"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** calcular uma probabilidade condicional, restringindo o espaço amostral às peças defeituosas.\n\n**O que facilita:** as quantidades de peças defeituosas são dadas diretamente (60 e 120).\n\n**O que dificulta:** o aluno tende a usar o total produzido (A e B) ou as taxas de defeito (D) em vez de restringir às defeituosas.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.",
+   "em_sala": "Monte com a turma uma tabela de dupla entrada (máquina × com/sem defeito) e calcule probabilidades lendo linhas e colunas.",
+   "atualidades": "O controle de qualidade nas indústrias usa amostragem e estatística para acompanhar a taxa de defeitos.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 159 do 2º dia do ENEM 2013, 2ª aplicação (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2013-segunda-aplicacao/segundo-dia/uma-fabrica-possui-duas-maquinas-que-produzem-o-mesmo-tipo-de-peca-diariamente-maquina-m-produz-2/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2013-segunda-aplicacao/segundo-dia/uma-fabrica-possui-duas-maquinas-que-produzem-o-mesmo-tipo-de-peca-diariamente-maquina-m-produz-2/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2013-segunda-aplicacao/segundo-dia"
+  ]
+ },
+ "160": {
+  "enunciado": "Gráfico da frota de veículos no Brasil: **30 milhões** em 2000 e **66 milhões** em 2010. Supõe-se que a taxa de crescimento relativo da década 2000-2010 se mantenha na década seguinte.\n\nA pergunta: qual será o número de veículos em 2020?",
+  "correta": "1. Crescimento relativo da década: 66 ÷ 30 = **2,2** (a frota foi multiplicada por 2,2, um aumento de 120%).\n2. Mantida a taxa: 66 × 2,2 = **145,2 milhões**. Resposta **E**.",
+  "distratores": {
+   "A": "79,2 é 66 × 1,2: usa só o aumento de 120% como multiplicador, esquecendo de somar a frota que já existia.",
+   "B": "102,0 é 66 + 36: repete o aumento absoluto (36 milhões), não a taxa relativa.",
+   "C": "132,0 é 66 × 2: arredonda a taxa para o dobro.",
+   "D": "Não identificamos a conta que leva a esse valor com os dados do enunciado."
+  },
+  "dica": "Quantas vezes a frota cresceu de 2000 para 2010? Aplique esse mesmo fator de 2010 para 2020.",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 160 do 2º dia do ENEM 2013, 2ª aplicação (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2013-segunda-aplicacao/segundo-dia/nos-ultimos-anos-frota-de-veiculos-no-brasil-tem-crescido-de-forma-acentuada/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "porcentagem e juros",
+    "subtopico": "Taxa de crescimento relativo"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos de estatística e probabilidade",
+    "topico": "representação e análise de dados",
+    "subtopico": "Leitura de gráfico de linha"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** calcular uma taxa de crescimento relativo e projetá-la para o período seguinte.\n\n**O que facilita:** o gráfico destaca os dois valores necessários (30 e 66 milhões).\n\n**O que dificulta:** o aluno precisa distinguir crescimento relativo (multiplicar) de absoluto (somar); B repete o aumento absoluto.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.",
+   "em_sala": "Compare com a turma as projeções absoluta e relativa e discuta qual é mais realista para a frota de veículos.",
+   "atualidades": "Projeções como a da questão supõem que a taxa se mantém; na prática, o crescimento pode mudar com a economia e as políticas de transporte.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 160 do 2º dia do ENEM 2013, 2ª aplicação (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2013-segunda-aplicacao/segundo-dia/nos-ultimos-anos-frota-de-veiculos-no-brasil-tem-crescido-de-forma-acentuada/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2013-segunda-aplicacao/segundo-dia/nos-ultimos-anos-frota-de-veiculos-no-brasil-tem-crescido-de-forma-acentuada/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2013-segunda-aplicacao/segundo-dia"
+  ]
+ },
+ "161": {
+  "enunciado": "Gráfico de setores \"A doença em números\" (Veja, 2010): dos 2 milhões de brasileiros com epilepsia, **70%** conseguem se recuperar com medicamentos; **15%** se curam com cirurgia para retirar a porção doente do cérebro; 6% só encontram remissão com eletrodos implantados no cérebro; 9% não conseguem se livrar das crises.\n\nA pergunta: num estado com 400 000 pessoas com epilepsia, quantas se recuperam com medicamentos **ou** se curam com a cirurgia?",
+  "correta": "1. \"Ou\" junta os dois grupos: 70% + 15% = **85%**.\n2. 85% de 400 000 = 0,85 × 400 000 = **340 000** pessoas. Resposta **E**.",
+  "distratores": {
+   "A": "42 000 é 0,70 × 0,15 × 400 000: multiplica as porcentagens em vez de somar os dois grupos.",
+   "B": "60 000 é só o grupo da cirurgia (15%).",
+   "C": "Não identificamos a conta que leva a esse valor com os dados do enunciado.",
+   "D": "280 000 é só o grupo dos medicamentos (70%)."
+  },
+  "dica": "Quais são as duas fatias que a pergunta pede? Some as porcentagens e depois calcule sobre 400 000.",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 161 do 2º dia do ENEM 2013, 2ª aplicação (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2013-segunda-aplicacao/segundo-dia/existem-hoje-no-brasil-cerca-de-2-milhoes-de-pessoas-que-sofrem-de-epilepsia/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "porcentagem e juros",
+    "subtopico": "Soma de porcentagens de grupos separados"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos de estatística e probabilidade",
+    "topico": "representação e análise de dados",
+    "subtopico": "Leitura de gráfico de setores"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** somar porcentagens de grupos que não se sobrepõem e aplicar o resultado a outro total.\n\n**O que facilita:** as porcentagens estão escritas no gráfico, e a conta final é simples.\n\n**O que dificulta:** o aluno precisa notar que o total do estado (400 000) substitui o do país (2 milhões); A atrai quem multiplica as porcentagens.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\nO comentário publicado pelo Descomplica escreve a conta como (0,7 · 0,15) · 400 000, mas o resultado que ele dá (340 000) corresponde a (0,7 + 0,15) · 400 000.",
+   "em_sala": "Peça que os alunos calculem quantas pessoas do estado há em cada fatia do gráfico e confiram se a soma dá 400 000.",
+   "atualidades": "Campanhas de informação sobre epilepsia ensinam como agir para ajudar uma pessoa durante uma crise.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 161 do 2º dia do ENEM 2013, 2ª aplicação (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2013-segunda-aplicacao/segundo-dia/existem-hoje-no-brasil-cerca-de-2-milhoes-de-pessoas-que-sofrem-de-epilepsia/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2013-segunda-aplicacao/segundo-dia/existem-hoje-no-brasil-cerca-de-2-milhoes-de-pessoas-que-sofrem-de-epilepsia/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2013-segunda-aplicacao/segundo-dia"
+  ]
+ },
+ "162": {
+  "enunciado": "Num jogo, o tabuleiro é uma reta numérica em que as linhas pontilhadas marcam cada unidade. Clara recebe as fichas X = **√3**, Y = **−1/2**, Z = **3/2** e T = **−2,5**, e precisa posicionar as quatro corretamente para fazer 40 pontos.\n\nA pergunta: qual figura mostra o jogo certo?",
+  "correta": "1. Escrever todos como decimais: X = √3 ≈ **1,73**; Y = **−0,5**; Z = **1,5**; T = **−2,5**.\n2. Ordem na reta: T (−2,5) < Y (−0,5) < Z (1,5) < X (1,73).\n3. Na alternativa D: T entre −3 e −2, Y logo antes do 0, e Z e X juntos entre 1 e 2, com Z à esquerda de X. Resposta **D**.",
+  "distratores": {
+   "A": "Coloca X em 3; mas √3 ≈ 1,73 fica entre 1 e 2.",
+   "B": "Coloca X e Z do lado negativo e T do lado positivo: troca os sinais.",
+   "C": "Coloca Y perto de −1,5 e Z perto de 3,5; os valores corretos são −0,5 e 1,5.",
+   "E": "Coloca T (−2,5) logo à esquerda do 0, junto de Y; ele deveria estar entre −3 e −2."
+  },
+  "dica": "Escreva cada ficha como número decimal. Entre quais inteiros fica √3?",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 162 do 2º dia do ENEM 2013, 2ª aplicação (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2013-segunda-aplicacao/segundo-dia/em-um-jogo-educativo-o-tabuleiro-e-uma-representacao-da-reta-numerica-e-o-jogador-deve-posicionar/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "operações em conjuntos numéricos (naturais, inteiros, racionais e reais)",
+    "subtopico": "Números reais na reta numérica"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "desigualdades",
+    "subtopico": "Comparação e ordenação de números reais"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** localizar números reais (inteiros, frações, decimais e raízes) na reta numérica.\n\n**O que facilita:** frações e decimais simples (−1/2, 3/2, −2,5) se convertem rápido.\n\n**O que dificulta:** √3 e 3/2 ficam muito próximos (1,73 e 1,5), e é preciso decidir qual vem primeiro; o aluno também precisa contar as linhas pontilhadas a partir do 0.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.",
+   "em_sala": "Faça o jogo com a turma usando fita crepe no chão como reta numérica e fichas com raízes, frações e decimais.",
+   "atualidades": "Jogos educativos digitais também usam a reta numérica para treinar a comparação de números.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 162 do 2º dia do ENEM 2013, 2ª aplicação (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2013-segunda-aplicacao/segundo-dia/em-um-jogo-educativo-o-tabuleiro-e-uma-representacao-da-reta-numerica-e-o-jogador-deve-posicionar/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2013-segunda-aplicacao/segundo-dia/em-um-jogo-educativo-o-tabuleiro-e-uma-representacao-da-reta-numerica-e-o-jogador-deve-posicionar/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2013-segunda-aplicacao/segundo-dia"
+  ]
+ },
+ "163": {
+  "enunciado": "O símbolo internacional de acesso (figura branca de uma pessoa em cadeira de rodas sobre fundo preto) foi desenhado com elementos geométricos elementares.\n\nA pergunta: que elementos geométricos formam os contornos das partes claras da figura?",
+  "correta": "Os contornos são **linhas**, não regiões. As partes retas do desenho (tronco, braço, perna) têm começo e fim: são **segmentos de reta**. A roda é uma linha curva aberta, um pedaço de circunferência: um **arco de circunferência**; a cabeça é contornada por uma linha curva fechada. Das alternativas, só a E usa elementos com começo e fim (segmentos) junto com as curvas. Resposta **E**.",
+  "distratores": {
+   "A": "Retas são infinitas, e círculos são regiões (a parte de dentro); o contorno é feito de segmentos e de linhas curvas.",
+   "B": "As retas não têm fim, e o desenho tem trechos com começo e fim; além disso, a roda não é uma circunferência completa, e sim um arco.",
+   "C": "Os arcos estão certos, mas \"retas\" são infinitas; o desenho usa segmentos.",
+   "D": "Coroa circular é uma região (o espaço entre duas circunferências), não um contorno."
+  },
+  "dica": "Uma reta tem fim? E o contorno da roda é uma circunferência inteira ou só um pedaço dela?",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 163 do 2º dia do ENEM 2013, 2ª aplicação (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2013-segunda-aplicacao/segundo-dia/o-simbolo-internacional-de-acesso-mostrado-na-figura-anuncia-local-acessivel-para-o-portador/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos geométricos",
+    "topico": "características das figuras geométricas planas e espaciais",
+    "subtopico": "Reta, segmento, circunferência, círculo e arco"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos geométricos",
+    "topico": "circunferências",
+    "subtopico": "Arco de circunferência"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** distinguir entes geométricos: reta × segmento, circunferência × círculo × arco, contorno × região.\n\n**O que facilita:** o símbolo é conhecido e as formas são simples.\n\n**O que dificulta:** as alternativas usam termos parecidos; o aluno precisa saber a diferença exata entre reta e segmento, e entre circunferência, círculo e coroa.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.",
+   "em_sala": "Peça que os alunos redesenhem o símbolo com régua e compasso e nomeiem cada traço.",
+   "atualidades": "O símbolo internacional de acesso aparece em vagas de estacionamento, banheiros e entradas acessíveis.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 163 do 2º dia do ENEM 2013, 2ª aplicação (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2013-segunda-aplicacao/segundo-dia/o-simbolo-internacional-de-acesso-mostrado-na-figura-anuncia-local-acessivel-para-o-portador/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2013-segunda-aplicacao/segundo-dia/o-simbolo-internacional-de-acesso-mostrado-na-figura-anuncia-local-acessivel-para-o-portador/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2013-segunda-aplicacao/segundo-dia"
+  ]
+ },
+ "164": {
+  "enunciado": "Depois da compra mensal, sobraram **R$ 88,00** para uma dona de casa. O gráfico mostra a porcentagem do valor reservado gasta em cada tipo de produto: carnes e embutidos **30,2%**; produtos de limpeza **17,5%**; frutas e verduras **12,4%**; massas e enlatados **22,3%**.\n\nA pergunta: qual era o valor total reservado para a compra?",
+  "correta": "1. Total gasto: 30,2 + 17,5 + 12,4 + 22,3 = **82,4%**.\n2. Sobrou: 100% − 82,4% = **17,6%**, que corresponde a R$ 88,00.\n3. Total: 88 ÷ 0,176 = **R$ 500,00**. Resposta **D**.",
+  "distratores": {
+   "A": "106,80 é 88 ÷ 0,824: trata os R$ 88,00 como se fossem os 82,4% gastos.",
+   "B": "Não identificamos a conta que leva a esse valor com os dados do enunciado.",
+   "C": "412,00 é o valor gasto (500 − 88), não o total reservado.",
+   "E": "588,00 é 500 + 88: soma a sobra ao total."
+  },
+  "dica": "Que porcentagem do dinheiro sobrou? Se essa porcentagem vale R$ 88,00, quanto vale 100%?",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 164 do 2º dia do ENEM 2013, 2ª aplicação (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2013-segunda-aplicacao/segundo-dia/uma-dona-de-casa-vai-ao-supermercado-fazer-compra-mensal-ao-concluir-compra-observa-que-ainda/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "porcentagem e juros",
+    "subtopico": "Cálculo do todo a partir de uma porcentagem"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos de estatística e probabilidade",
+    "topico": "representação e análise de dados",
+    "subtopico": "Leitura de gráfico de colunas"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** encontrar o valor total a partir da porcentagem que sobrou.\n\n**O que facilita:** as porcentagens estão escritas no gráfico e o resultado dá um número redondo (500).\n\n**O que dificulta:** o aluno precisa perceber que os R$ 88,00 correspondem à parte que sobrou (17,6%), e não ao que foi gasto; A e C atraem quem troca as partes.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.",
+   "em_sala": "Peça que os alunos montem o orçamento de uma compra mensal e representem os gastos num gráfico de colunas.",
+   "atualidades": "Aplicativos de controle financeiro mostram os gastos por categoria em gráficos.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 164 do 2º dia do ENEM 2013, 2ª aplicação (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2013-segunda-aplicacao/segundo-dia/uma-dona-de-casa-vai-ao-supermercado-fazer-compra-mensal-ao-concluir-compra-observa-que-ainda/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2013-segunda-aplicacao/segundo-dia/uma-dona-de-casa-vai-ao-supermercado-fazer-compra-mensal-ao-concluir-compra-observa-que-ainda/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2013-segunda-aplicacao/segundo-dia"
+  ]
+ },
+ "165": {
+  "enunciado": "Um espaço retangular de **4 m × 6 m** vai receber piso de cerâmica. Opções: I, quadrado de 20 cm, R$ 15,00 a peça; II, retângulo de 30 cm × 20 cm, R$ 20,00; III, quadrado de 25 cm, R$ 25,00; IV, retângulo de 16 cm × 25 cm, R$ 20,00; V, quadrado de 40 cm, R$ 60,00.\n\nA pergunta: sem perda de material, qual piso dá o menor custo?",
+  "correta": "1. Área do espaço: 4 × 6 = 24 m² = **240 000 cm²**.\n2. Custo de cada opção (número de peças × preço):\n- I: 240 000 ÷ 400 = 600 peças × 15 = R$ 9 000.\n- **II: 240 000 ÷ 600 = 400 peças × 20 = R$ 8 000.**\n- III: 240 000 ÷ 625 = 384 peças × 25 = R$ 9 600.\n- IV: 240 000 ÷ 400 = 600 peças × 20 = R$ 12 000.\n- V: 240 000 ÷ 1 600 = 150 peças × 60 = R$ 9 000.\nO menor custo é o do piso II. Resposta **B**.",
+  "distratores": {
+   "A": "O piso I é o mais barato por peça (R$ 15,00), mas custa R$ 9 000 no total, porque cada peça cobre só 400 cm².",
+   "C": "O piso III custa R$ 9 600 no total.",
+   "D": "O piso IV é o mais caro: R$ 12 000 (peça de 400 cm² por R$ 20,00).",
+   "E": "O piso V custa R$ 9 000; a peça grande é cara demais para compensar."
+  },
+  "dica": "Compare o preço por centímetro quadrado de cada piso: divida o preço da peça pela área dela.",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 165 do 2º dia do ENEM 2013, 2ª aplicação (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2013-segunda-aplicacao/segundo-dia/em-uma-casa-ha-um-espaco-retangular-medindo-4-m-por-6-m-onde-se-pretende-colocar-um-piso-de-cerami/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos geométricos",
+    "topico": "comprimentos, áreas e volumes",
+    "subtopico": "Área de retângulos e conversão de m² para cm²"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "razões e proporções",
+    "subtopico": "Preço por unidade de área"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** comparar custos totais a partir da área de cada peça e do preço por peça.\n\n**O que facilita:** todas as divisões dão números inteiros.\n\n**O que dificulta:** é preciso converter 24 m² para cm² (× 10 000); A atrai quem escolhe a peça mais barata sem considerar a área.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.",
+   "em_sala": "Peça que os alunos pesquisem preços reais de pisos por m² e calculem o custo para a sala de aula.",
+   "atualidades": "Lojas de material de construção costumam vender pisos por caixa, informando quantos m² cada caixa cobre.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 165 do 2º dia do ENEM 2013, 2ª aplicação (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2013-segunda-aplicacao/segundo-dia/em-uma-casa-ha-um-espaco-retangular-medindo-4-m-por-6-m-onde-se-pretende-colocar-um-piso-de-cerami/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2013-segunda-aplicacao/segundo-dia/em-uma-casa-ha-um-espaco-retangular-medindo-4-m-por-6-m-onde-se-pretende-colocar-um-piso-de-cerami/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2013-segunda-aplicacao/segundo-dia"
+  ]
+ },
+ "166": {
+  "enunciado": "Num jogo de dardo, o alvo tem quatro círculos que se cruzam (torradeira, liquidificador, cafeteira e batedeira). Cada região dá os prêmios dos círculos em que está. Quem acerta o quadrado ABCD, no centro, ganha também um prêmio extra. Os vértices A, B, C e D são pontos onde os círculos se cruzam. Quem acerta fora dos círculos joga de novo.\n\nA pergunta: que quantidade de prêmios João tem a menor probabilidade de ganhar, jogando o dardo ao acaso?",
+  "correta": "A chance de cada quantidade de prêmios depende da **área** das regiões que dão aquela quantidade.\n1. A região central, que está dentro dos quatro círculos, tem forma de quadrado de lados curvos, com vértices em A, B, C e D.\n2. Quase toda ela é ocupada pelo quadrado ABCD: ali o jogador ganha 4 prêmios + o extra = 5.\n3. Para ganhar **exatamente 4**, o dardo precisa cair dentro dos quatro círculos, mas fora do quadrado: são só as quatro faixas finas entre os lados do quadrado e os arcos. Essa é a menor área. Resposta **D**.",
+  "distratores": {
+   "A": "As regiões que dão 1 prêmio são as partes externas dos círculos, as maiores do alvo.",
+   "B": "As regiões de 2 prêmios (onde dois círculos se cruzam) são bem maiores que as faixas finas de 4 prêmios.",
+   "C": "As regiões de 3 prêmios também têm área maior que as faixas em volta do quadrado.",
+   "E": "Os 5 prêmios vêm do quadrado ABCD inteiro, que ocupa quase toda a região central; as faixas de 4 prêmios são menores."
+  },
+  "dica": "Onde o dardo precisa cair para ganhar 4 prêmios, sem ganhar o extra? Essa região é grande ou pequena?",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 166 do 2º dia do ENEM 2013, 2ª aplicação (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2013-segunda-aplicacao/segundo-dia/ao-realizar-uma-compra-em-uma-loja-de-departamentos-o-cliente-tem-o-direito-de-participar/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos de estatística e probabilidade",
+    "topico": "noções de probabilidade",
+    "subtopico": "Probabilidade geométrica (proporcional à área)"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos geométricos",
+    "topico": "circunferências",
+    "subtopico": "Regiões formadas por círculos que se cruzam"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** relacionar probabilidade e área numa figura formada por círculos que se cruzam.\n\n**O que facilita:** não há contas: basta comparar áreas olhando a figura.\n\n**O que dificulta:** o aluno precisa perceber que o quadrado ABCD dá o prêmio extra e por isso tira dos 4 prêmios a maior parte da região central; muitos escolhem 5, pensando que o centro é sempre o mais raro.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.",
+   "em_sala": "Peça que os alunos pintem cada região do alvo com uma cor por quantidade de prêmios e comparem as áreas.",
+   "atualidades": "Promoções com jogos de sorte são comuns no comércio; a chance de cada prêmio depende do tamanho de cada região do alvo.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 166 do 2º dia do ENEM 2013, 2ª aplicação (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2013-segunda-aplicacao/segundo-dia/ao-realizar-uma-compra-em-uma-loja-de-departamentos-o-cliente-tem-o-direito-de-participar/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2013-segunda-aplicacao/segundo-dia/ao-realizar-uma-compra-em-uma-loja-de-departamentos-o-cliente-tem-o-direito-de-participar/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2013-segunda-aplicacao/segundo-dia"
+  ]
+ },
+ "167": {
+  "enunciado": "Segundo a Superinteressante, só pode ser chamado de suco o produto com pelo menos **50% de polpa**; o néctar de frutas tem de 20% a 30%. Uma pessoa compra 1 litro de \"néctar de frutas com **30%** de polpa\".\n\nA pergunta: para ser suco, de quanto, aproximadamente, deveria ser o aumento percentual de polpa?",
+  "correta": "1. A polpa teria de passar de 30% para 50%: aumento de 20 pontos.\n2. Em relação ao que já existe: 20 ÷ 30 ≈ 0,667, ou seja, cerca de **67%** de aumento. Resposta **B**.",
+  "distratores": {
+   "A": "20% é a diferença em pontos percentuais (50 − 30), não o aumento relativo à quantidade que já existe.",
+   "C": "Não identificamos a conta que leva a esse valor com os dados do enunciado.",
+   "D": "167% é 50 ÷ 30: é quanto a nova quantidade representa da antiga; o aumento é o que passa de 100%.",
+   "E": "Não identificamos a conta que leva a esse valor com os dados do enunciado."
+  },
+  "dica": "A polpa precisa crescer quanto, em relação aos 30% que já existem?",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 167 do 2º dia do ENEM 2013, 2ª aplicação (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2013-segunda-aplicacao/segundo-dia/o-tipo-mais-comum-de-bebida-encontrado-nos-supermercados-nao-e-o-suco-mas-o-nectar-de-frutas/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "porcentagem e juros",
+    "subtopico": "Aumento percentual × pontos percentuais"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "razões e proporções",
+    "subtopico": "Razão entre a variação e o valor inicial"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** calcular um aumento percentual relativo e distingui-lo da diferença em pontos percentuais.\n\n**O que facilita:** os números são simples (de 30 para 50).\n\n**O que dificulta:** A e D são os dois erros clássicos: usar a diferença de pontos (20) ou a razão sem tirar os 100% (167%).\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.",
+   "em_sala": "Dê aos alunos outros exemplos de \"passar de x% para y%\" e peça que calculem a diferença em pontos e o aumento percentual.",
+   "atualidades": "As embalagens de bebidas de fruta indicam se o produto é suco, néctar ou refresco.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 167 do 2º dia do ENEM 2013, 2ª aplicação (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2013-segunda-aplicacao/segundo-dia/o-tipo-mais-comum-de-bebida-encontrado-nos-supermercados-nao-e-o-suco-mas-o-nectar-de-frutas/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2013-segunda-aplicacao/segundo-dia/o-tipo-mais-comum-de-bebida-encontrado-nos-supermercados-nao-e-o-suco-mas-o-nectar-de-frutas/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2013-segunda-aplicacao/segundo-dia"
+  ]
+ },
+ "168": {
+  "enunciado": "O matemático Kasner pediu ao filho um nome para o número formado pelo algarismo 1 seguido de **100 zeros**; o filho o chamou de **gugol**. Depois, o matemático criou o **gugolplex**: 10 elevado a um gugol.\n\nA pergunta: quantos algarismos tem um gugolplex?",
+  "correta": "1. Padrão: 10² = 100 tem 3 algarismos; 10³ = 1 000 tem 4. Uma potência 10ⁿ tem **n + 1** algarismos (o 1 e mais n zeros).\n2. Gugol = 10¹⁰⁰. Gugolplex = 10^(gugol) = 10^(10¹⁰⁰).\n3. Número de algarismos: gugol + 1 = **10¹⁰⁰ + 1**. Resposta **D**.",
+  "distratores": {
+   "A": "100 é o número de zeros do gugol, não do gugolplex.",
+   "B": "101 é o número de algarismos do gugol (o 1 e os 100 zeros).",
+   "C": "10¹⁰⁰ é o número de zeros do gugolplex; falta contar o algarismo 1.",
+   "E": "Usa o expoente 1 000 no lugar de 100; o gugol é 10¹⁰⁰."
+  },
+  "dica": "Quantos algarismos tem 10³? E 10⁵? Qual é a regra? Agora aplique ao expoente gugol.",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 168 do 2º dia do ENEM 2013, 2ª aplicação (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2013-segunda-aplicacao/segundo-dia/o-matematico-americano-eduardo-kasner-pediu-ao-filho-que-desse-um-nome-um-numero-muito-grande-que/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "operações em conjuntos numéricos (naturais, inteiros, racionais e reais)",
+    "subtopico": "Potências de 10 e número de algarismos"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "operações em conjuntos numéricos (naturais, inteiros, racionais e reais)",
+    "subtopico": "Notação de potência com expoente grande"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** generalizar a relação entre o expoente de uma potência de 10 e o número de algarismos.\n\n**O que facilita:** o padrão (10ⁿ tem n + 1 algarismos) aparece com exemplos pequenos.\n\n**O que dificulta:** o aluno precisa lidar com uma potência cujo expoente já é uma potência; B e C atraem quem confunde gugol com gugolplex ou esquece o algarismo 1.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.",
+   "em_sala": "Peça que os alunos escrevam potências de 10 por extenso até 10⁶ e descubram a regra antes de aplicá-la ao gugolplex.",
+   "atualidades": "Números muito grandes, como distâncias no universo, são escritos em notação científica, com potências de 10.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 168 do 2º dia do ENEM 2013, 2ª aplicação (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2013-segunda-aplicacao/segundo-dia/o-matematico-americano-eduardo-kasner-pediu-ao-filho-que-desse-um-nome-um-numero-muito-grande-que/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2013-segunda-aplicacao/segundo-dia/o-matematico-americano-eduardo-kasner-pediu-ao-filho-que-desse-um-nome-um-numero-muito-grande-que/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2013-segunda-aplicacao/segundo-dia"
+  ]
+ },
+ "169": {
+  "enunciado": "Numa promoção, as poltronas de um avião são sorteadas ao acaso. O mapa mostra 38 fileiras com poltronas de A a F, divididas em dois lados (ABC e DEF). Um passageiro só viaja se a chance de cair numa poltrona entre duas pessoas for menor que 30%.\n\nA pergunta: qual é, aproximadamente, a chance de ele ser sorteado para uma poltrona entre duas pessoas?",
+  "correta": "1. Contando no mapa: as fileiras 10, 11, 24 e 25 têm 2 + 2 poltronas (4 por fileira, sem poltrona do meio). As outras **34 fileiras** têm 3 + 3 (6 por fileira).\n2. Total: 34 × 6 + 4 × 4 = 204 + 16 = **220** poltronas.\n3. Poltronas do meio (B e E) só nas fileiras de 6: 34 × 2 = **68**.\n4. Chance: 68 ÷ 220 ≈ 0,309 ≈ **31%**. Como é mais de 30%, ele desiste. Resposta **A**.",
+  "distratores": {
+   "B": "33% é 2 ÷ 6: supõe que todas as fileiras têm 6 poltronas, mas quatro têm só 4.",
+   "C": "Não identificamos a conta que leva a esse valor com os dados do enunciado.",
+   "D": "68 é o número de poltronas do meio, não a porcentagem.",
+   "E": "69% é a chance de não cair entre duas pessoas (100% − 31%)."
+  },
+  "dica": "Olhe o mapa com atenção: todas as fileiras têm 6 poltronas? Em quais fileiras não existe poltrona do meio?",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 169 do 2º dia do ENEM 2013, 2ª aplicação (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2013-segunda-aplicacao/segundo-dia/uma-empresa-aerea-lanca-uma-promocao-de-final-de-semana-para-um-voo-comercial/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos de estatística e probabilidade",
+    "topico": "noções de probabilidade",
+    "subtopico": "Probabilidade como casos favoráveis ÷ casos possíveis"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "princípios de contagem",
+    "subtopico": "Contagem de poltronas por fileira"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** contar casos favoráveis e possíveis numa figura e calcular uma probabilidade.\n\n**O que facilita:** a ideia (poltronas do meio ÷ total) é direta.\n\n**O que dificulta:** o detalhe das quatro fileiras com 4 poltronas é pequeno no mapa; quem não o vê chega a 33% (B).\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.",
+   "em_sala": "Peça que os alunos calculem a mesma chance para a poltrona da janela e para a do corredor.",
+   "atualidades": "Muitos sistemas de reserva de passagens mostram o mapa de assentos para o passageiro escolher.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 169 do 2º dia do ENEM 2013, 2ª aplicação (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2013-segunda-aplicacao/segundo-dia/uma-empresa-aerea-lanca-uma-promocao-de-final-de-semana-para-um-voo-comercial/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2013-segunda-aplicacao/segundo-dia/uma-empresa-aerea-lanca-uma-promocao-de-final-de-semana-para-um-voo-comercial/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2013-segunda-aplicacao/segundo-dia"
+  ]
+ },
+ "170": {
+  "enunciado": "Um corredor iniciante corre **300 m** no 1º dia e aumenta **200 m** por dia a partir do 2º. Um chip no tênis registra a distância e guarda no máximo **9,5 km**; é colocado no 1º dia e descartado quando enche.\n\nA pergunta: por quantos dias seguidos o chip consegue registrar o treino?",
+  "correta": "1. Distâncias diárias: 300, 500, 700, 900, ... (progressão aritmética de razão 200).\n2. Somando dia a dia: 300; 800; 1 500; 2 400; 3 500; 4 800; 6 300; **8 000** (8º dia).\n3. O 9º dia (1 900 m) levaria o total a 9 900 m, mais que 9 500 m.\n4. O chip registra **8 dias** completos. Resposta **B**.",
+  "distratores": {
+   "A": "Em 7 dias o total é 6 300 m; ainda cabe o 8º dia (1 700 m), que leva a 8 000 m.",
+   "C": "No 9º dia o total chegaria a 9 900 m, acima do limite de 9 500 m.",
+   "D": "Não identificamos a conta que leva a esse valor com os dados do enunciado.",
+   "E": "Não identificamos a conta que leva a esse valor com os dados do enunciado."
+  },
+  "dica": "Some as distâncias dia a dia. Em que dia o total passa de 9 500 m?",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 170 do 2º dia do ENEM 2013, 2ª aplicação (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2013-segunda-aplicacao/segundo-dia/para-um-principiante-em-corrida-foi-estipulado-o-seguinte-plano-de-treinamento-diario-correr-300-m/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "sequências e progressões",
+    "subtopico": "Soma dos termos de uma progressão aritmética"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos geométricos",
+    "topico": "grandezas, unidades de medida e escalas",
+    "subtopico": "Conversão de km para m"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** somar os termos de uma progressão aritmética e comparar com um limite.\n\n**O que facilita:** somar dia a dia, sem fórmula, resolve em poucas linhas.\n\n**O que dificulta:** é preciso somar as distâncias acumuladas, e não olhar só a distância de um dia; também é preciso converter 9,5 km em 9 500 m.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.",
+   "em_sala": "Peça que os alunos montem uma tabela com a distância do dia e o total acumulado e depois comparem com a fórmula da soma da PA.",
+   "atualidades": "Relógios e aplicativos com GPS registram a distância percorrida nos treinos de corrida.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 170 do 2º dia do ENEM 2013, 2ª aplicação (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2013-segunda-aplicacao/segundo-dia/para-um-principiante-em-corrida-foi-estipulado-o-seguinte-plano-de-treinamento-diario-correr-300-m/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2013-segunda-aplicacao/segundo-dia/para-um-principiante-em-corrida-foi-estipulado-o-seguinte-plano-de-treinamento-diario-correr-300-m/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2013-segunda-aplicacao/segundo-dia"
+  ]
  }
 }

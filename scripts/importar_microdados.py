@@ -378,7 +378,7 @@ def chave_questao(q: dict) -> str:
     return f"{q['numero']}" + (f"-{q['lingua_estrangeira']}" if q.get("lingua_estrangeira") else "")
 
 
-def importar(ano: int) -> None:
+def importar(ano: int, refazer_escala: bool = False) -> None:
     ctx = contexto_ssl()
     pasta_cache = CACHE / str(ano) / "microdados"
     itens_csv = extrair_do_zip(ano, rf"ITENS_PROVA_{ano}\.csv$", pasta_cache / f"ITENS_PROVA_{ano}.csv", ctx)
@@ -415,14 +415,24 @@ def importar(ano: int) -> None:
         for sigla, lista in cods.items():
             codigos_area.setdefault(sigla, set()).update(lista)
     participantes = list(csv.DictReader(amostra_participantes(ano, ctx).open(encoding="latin-1"), delimiter=";"))
-    escalas = {}
+    destino_escala = DADOS / "oficial" / f"{ano}_escala_notas.json"
+    # Escala já gravada: reaproveitada área por área. A estimativa nova depende
+    # das provas incluídas (uma prova nova muda os candidatos usados) e pode
+    # sair pior; por isso uma área gravada nunca é apagada nem trocada, a não
+    # ser com --refazer-escala, e mesmo assim só se a nova der certo.
+    gravadas = json.loads(destino_escala.read_text(encoding="utf-8"))["areas"] if destino_escala.exists() else {}
+    escalas = dict(gravadas)
     for sigla, cods in sorted(codigos_area.items()):
+        if sigla in gravadas and not refazer_escala:
+            print(f"escala {sigla} {ano}: reaproveitada de {destino_escala.name}")
+            continue
         e = estimar_escala(sigla, sorted(cods), por_prova, participantes)
         if e:
             escalas[sigla] = e
             print(f"escala {sigla} {ano}: nota = {e['k']:.2f}·θ + {e['m']:.2f} "
                   f"(validação em {e['n_validacao']} candidatos: erro mediano {e['erro_mediano']}, máx {e['erro_maximo']})")
-    destino_escala = DADOS / "oficial" / f"{ano}_escala_notas.json"
+        elif sigla in gravadas:
+            print(f"  escala {sigla}: mantida a gravada (a nova não reproduziu as notas)")
     destino_escala.parent.mkdir(parents=True, exist_ok=True)
     destino_escala.write_text(json.dumps({"ano": ano, "modelo": "TRI 3PL, D=1, EAP, priori N(0,1), 40 pontos em [-4, 4]; nota = k*theta + m",
                                           "areas": escalas}, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
@@ -557,7 +567,10 @@ def gravar(ano, arq, questoes, codigos, por_prova, escalas, validacao=None) -> N
 def main() -> None:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--ano", type=int, required=True)
-    importar(ap.parse_args().ano)
+    ap.add_argument("--refazer-escala", action="store_true",
+                    help="estima de novo as áreas já gravadas (a gravada fica se a nova falhar)")
+    a = ap.parse_args()
+    importar(a.ano, a.refazer_escala)
 
 
 if __name__ == "__main__":

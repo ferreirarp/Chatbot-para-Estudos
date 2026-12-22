@@ -22,7 +22,7 @@ página) está no git: `git show 3e3fe00:docs/status/revisao.md`.
     (2020 rea D1, 2021 rea D1, 2021 rea D2, 2025 reg D2; `.json` e `.js`) **não foram publicadas**.
   - **2015 inteiro revisado** (4 provas, 370 fichas; 18 e 19/12): auditor + amostra lida de 41, nada
     corrigido. Não publicado.
-  - **2014 em revisão** (regular D1 feita em 22/12; seção própria abaixo). Ainda não revisadas: 2009-2013 e 1998-2008.
+  - **2014 em revisão** (regular D1 e D2 e reaplicação D1 feitas em 22/12; seção própria abaixo). Ainda não revisadas: 2009-2013 e 1998-2008.
 - **Publicar:** só depois da revisão completa e com o sim da Roberta (CLAUDE.md). Nada desta sessão foi
   publicado desde 14/12 (página versão 76). O que espera o sim: as 4 provas acima, 2015 inteiro e os 43
   comentários de redação (a página ainda não tem tela de redação).
@@ -108,7 +108,23 @@ fichas pediu para olhar primeiro (`docs/status/fichas.md`, "Para a revisão olha
   Q34 (os três pontos do mapa ficam no PA/Xingu, em RO/rio Madeira e no litoral sul do RJ: Belo Monte, Madeira e Angra),
   Q56 (as quatro contas dos distratores refeitas), Q61 (quadro visto: só a árvore 2 tem cera e raiz profunda).
   Verificador: 586 pendências antes e depois.
-- Faltam: regular D2, reaplicação D1 e D2, terceira D1 e D2 (a Q148 da terceira D2 espera a sessão de correção).
+- **Regular D2 (`2014_regular_D2_CD7`, 95 fichas): revisada.** Auditor: 7 apontamentos "ligacao" (Q145, 149, 173, 174,
+  177, 178, 179), o falso alarme conhecido de MT; Q173 lida e o argumento está certo. Lidas 15 contra a questão (Q110,
+  112, 117, 123, 126, 128, 129, 137, 140, 141, 152, 157, 159, 160, 173; oito eram os pontos pedidos). **1 ajuste pedido**
+  à sessão de fichas: Q141 distrator B (diz que L tem "a maior nota isolada", 39; N tem 40 e P tem 41). Conferidos sem
+  erro: Q110 (metalinguagem; a fonte que diz "fática" está fora dos recursos), Q157 (média 0,45 = 55% brancos; a
+  ficha está certa contra o Descomplica), Q159 (9 só com covas intercaladas; a ficha explica e diz que o INEP descartou),
+  atualidades Q117 (cordel no Iphan, 2018), Q123 (choro no Iphan; samba de roda na Unesco), Q129 (forró no Iphan),
+  Q152 (Marco do Saneamento, 90% de esgoto até 2033), todas de conhecimento geral, sem busca. Q128: o banco traz
+  "E quando em muitos a não pulsar"; o PDF do INEP traz o mesmo texto (conferido), então nada a corrigir no banco.
+- **Reaplicação D1 (`2014_reaplicacao_D1_CD3`, 90 fichas): revisada.** Banco sem habilidade do INEP nesta prova: o
+  auditor não tem o que comparar (0 de 90 com habilidade) e a regra 10 não se aplica. Lidas 13 contra a questão
+  (Q11, 12, 19, 25, 27, 41, 43, 47, 52, 55, 56, 75, 89; Q11, 12, 19, 47 e 89 eram os pontos pedidos). **1 ajuste
+  pedido** à sessão de fichas: Q41, atualidade sobre barcos solares no transporte escolar, não confirmada em busca.
+  Conferidos sem erro: Q11 (Rawls; a prova grafa "Hawls" e a ficha avisa), Q12, Q19 e Q89 (fontes que discordam do
+  oficial ficaram fora dos recursos), Q47 (refração), Q19 atualidade (26,6% da população em municípios da zona
+  costeira, IBGE, Atlas das Zonas Costeiras; conferido em busca), Q43 (mapa visto).
+- Faltam: reaplicação D2, terceira D1 e D2 (a Q148 da terceira D2 espera a sessão de correção).
 
 ## Pontos a conferir relatados nas revisões (não resolvidos; as fichas já registram)
 

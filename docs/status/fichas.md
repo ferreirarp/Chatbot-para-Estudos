@@ -48,8 +48,19 @@
   e E). **Q145:** a fórmula da figura da prova traz "M3/M5", mas a medida dada é M2; a ficha do professor avisa. A
   Q143 usa o tópico "medidas de tendência central (médias, moda e mediana)", como a Q138. Verificador: 5534 fichas,
   0 erro. **65 de 95.**
-- **Próximo lote exato:** 2013 reaplicação D2, lote 7 (Q151-160), arquivo
-  `scripts/fichas_enem/r2013rea_D2_lote07_Q151_160.py`; endereços na lista acima.
+  Lote 7 (Q151-160, `r2013rea_D2_lote07_Q151_160.py`; Matemática; figuras das Q153, Q158 e Q160 vistas): letras do
+  Descomplica todas iguais ao gabarito (job do firecrawl, 10 créditos), nenhum `sem_letra`. Contas dos distratores
+  refeitas; frase padrão onde a conta não foi achada (152 E, 154 B-D, 155 C e E, 156 E, 157 C-E, 158 B e E, 160 D).
+  Verificador: 5544 fichas, 0 erro. **75 de 95.**
+  Lote 8 (Q161-170, `r2013rea_D2_lote08_Q161_170.py`; Matemática; figuras das Q161-166 e Q169 vistas, inclusive as
+  5 retas da Q162; mapa da Q169 ampliado: fileiras 10, 11, 24 e 25 com 4 poltronas): letras do Descomplica todas
+  iguais ao gabarito (job do firecrawl, 10 créditos), nenhum `sem_letra`. **Q161:** o comentário do Descomplica
+  escreve (0,7 · 0,15) · 400 000, mas o resultado (340 000) é da soma; a ficha do professor avisa. Para a revisão:
+  Q163 (o gabarito "arcos e segmentos" ignora que a cabeça é uma circunferência inteira; a ficha não discute isso) e
+  Q166 (resposta por comparação de áreas, sem conta). Frase padrão em 161 C, 164 B, 167 C e E, 169 C, 170 D e E.
+  Verificador: 5554 fichas, 0 erro. **85 de 95.**
+- **Próximo lote exato:** 2013 reaplicação D2, lote 9 (Q171-180, último), arquivo
+  `scripts/fichas_enem/r2013rea_D2_lote09_Q171_180.py`; endereços na lista acima.
 - **Questões com dúvida (2013 reaplicação D1):**
   - Q59: a página do Descomplica diz B no texto e 288/A no dado estruturado; a conta refeita dá B (gabarito).
   - Q79: página de resolução não achada em duas buscas; ficha sem link de resolução, resposta refeita (E).
@@ -258,6 +269,13 @@
   de leitura explica bem" 17 280, mas a conta existe: 12 × 8 × 30 × **6** = 17 280 (usa a altura de 6 m no lugar das
   4 pessoas). Sugestão: "17 280 = 12 × 8 × 30 × 6: usa a altura da instalação (6 m) no lugar do número de pessoas (4)."
   Ajustar no lote dela (não editei o JSON). Marcar "pronto" aqui quando aplicar.
+- **Pedido da revisão (22/12/2026), ficha de questão 2014 regular D2 Q141, distrator B:** diz "L tem a maior nota isolada
+  (39 em matemática)", mas N tem 40 (direito) e P tem 41 (informática); a própria ficha diz em E que P tem a maior nota.
+  Sugestão: "L tem a maior nota de matemática (39), mas mediana 33,5." Ajustar no lote dela; marcar "pronto" aqui.
+- **Pedido da revisão (22/12/2026), ficha de questão 2014 reaplicação D1 Q41, `atualidades`:** "...inclusive para
+  transporte escolar em comunidades ribeirinhas" não foi confirmado: a busca (WebSearch, 22/12) só achou um projeto de
+  barco solar escolar anunciado em 2013 (IHU/Unisinos), sem notícia de que operou. Sugestão: tirar esse trecho e manter
+  só "Projetos de barcos solares e elétricos se espalharam pela Amazônia." Ajustar no lote dela; marcar "pronto" aqui.
 - 2008: o tema é resumo nosso (a prova não tem tema escrito); o comentário diz isso. 2006: textos numerados 1-4 por nós.
 - Depois de gravar um comentário: `python3 scripts/redacao/empacotar.py` (atualiza `data/redacao/redacao.js`).
 
