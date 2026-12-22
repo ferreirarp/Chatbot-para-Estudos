@@ -1,4 +1,18 @@
 {
+  "2001-regular-D1-CD1-T10": {
+    "id": "2001-regular-D1-CD1-T10",
+    "questoes": [
+      10,
+      11
+    ],
+    "blocos": [
+      {
+        "tipo": "texto",
+        "texto": "A possível escassez de água é uma das maiores preocupações da atualidade, considerada\npor alguns especialistas como o desafio maior do novo século. No entanto, tão importante\nquanto aumentar a oferta é investir na preservação da qualidade e no reaproveitamento da\nágua de que dispomos hoje."
+      }
+    ],
+    "revisar": []
+  },
   "2001-regular-D1-CD1-T16": {
     "id": "2001-regular-D1-CD1-T16",
     "questoes": [
@@ -14,6 +28,20 @@
         "tipo": "figura",
         "imagem": "img/blocos/regular_D1_CD1_T16_f1.png",
         "motivo": "figura"
+      }
+    ],
+    "revisar": []
+  },
+  "2001-regular-D1-CD1-T49": {
+    "id": "2001-regular-D1-CD1-T49",
+    "questoes": [
+      49,
+      50
+    ],
+    "blocos": [
+      {
+        "tipo": "texto",
+        "texto": "A refrigeração e o congelamento de alimentos são responsáveis por uma parte significativa\ndo consumo de energia elétrica numa residência típica."
       }
     ],
     "revisar": []

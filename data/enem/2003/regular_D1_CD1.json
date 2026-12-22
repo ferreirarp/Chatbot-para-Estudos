@@ -632,7 +632,7 @@
     "area": null,
     "numero": 20,
     "lingua_estrangeira": null,
-    "enunciado": "O botulismo, intoxicação alimentar que pode levar à morte, é causado por toxinas produzidas por certas bactérias,\ncuja reprodução ocorre nas seguintes condições: é inibida por pH inferior a 4,5 (meio ácido), temperaturas próximas\na 1000C, concentrações de sal superiores a 10% e presença de nitritos e nitratos como aditivos.\nA ocorrência de casos recentes de botulismo em consumidores de palmito em conserva levou a Agência Nacional de\nVigilância Sanitária (ANVISA) a implementar normas para a fabricação e comercialização do produto.\nNo rótulo de uma determinada marca de palmito em conserva, encontram-se as seguintes informações:\nI. Ingredientes: Palmito açaí, sal diluído a 12% em água, ácido cítrico;\nII. Produto fabricado conforme as normas da ANVISA;\nIII. Ecologicamente correto.\nAs informações do rótulo que têm relação com as medidas contra o botulismo estão contidas em:",
+    "enunciado": "A ocorrência de casos recentes de botulismo em consumidores de palmito em conserva levou a Agência Nacional de\nVigilância Sanitária (ANVISA) a implementar normas para a fabricação e comercialização do produto.\nNo rótulo de uma determinada marca de palmito em conserva, encontram-se as seguintes informações:\nI. Ingredientes: Palmito açaí, sal diluído a 12% em água, ácido cítrico;\nII. Produto fabricado conforme as normas da ANVISA;\nIII. Ecologicamente correto.\nAs informações do rótulo que têm relação com as medidas contra o botulismo estão contidas em:",
     "alternativas": {
       "A": "II, apenas.",
       "B": "III, apenas.",
@@ -642,12 +642,10 @@
     },
     "gabarito": "C",
     "anulada": false,
-    "texto_base": null,
-    "elementos_visuais": [
-      "formula"
-    ],
-    "imagem": "img/regular_D1_CD1_Q020.png",
-    "texto_fiel": false,
+    "texto_base": "2003-regular-D1-CD1-T20",
+    "elementos_visuais": [],
+    "imagem": null,
+    "texto_fiel": true,
     "alertas": [],
     "fonte": {
       "prova": "https://download.inep.gov.br/educacao_basica/enem/provas/2003/2003_amarela.pdf",
@@ -676,7 +674,7 @@
     },
     "gabarito": "A",
     "anulada": false,
-    "texto_base": null,
+    "texto_base": "2003-regular-D1-CD1-T20",
     "elementos_visuais": [],
     "imagem": null,
     "texto_fiel": true,

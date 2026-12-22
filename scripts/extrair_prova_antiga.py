@@ -391,6 +391,42 @@ def marcar_textos_compartilhados(ano: int, pdf, questoes: list[dict]) -> bool:
     return mudou
 
 
+def figura_ao_lado(ano: int, pdf, questoes: list[dict]) -> None:
+    """Item "acima" com "figura_ao_lado": a figura (imagem do PDF) começa ao lado do texto de apoio e desce
+    ao lado da 1ª questão (2002 Q60: gráfico da atmosfera ao lado do nº 60). Sem isto, o corte no número
+    partia a figura: o topo se perdia e o resto ficava só na 1ª questão.
+    O texto de apoio fica com o lado esquerdo (até o número) e com o lado direito inteiro (figura e legenda);
+    a 1ª questão fica só com o lado esquerdo do seu 1º pedaço."""
+    lista = json.loads(COMPARTILHADOS.read_text(encoding="utf-8"))["textos"].get(str(ano), [])
+    por_numero = {q["numero"]: q for q in questoes}
+    for item in lista:
+        if not item.get("figura_ao_lado"):
+            continue
+        a, z = item["questoes"][0], item["questoes"][-1]
+        tb = next((t for t in E.TEXTOS_BASE if t["texto_base"] == (a, z)), None)
+        q = por_numero.get(a)
+        if tb is None or q is None or not tb["pedacos"]:
+            print(f"  AVISO: {ano} Q{a}: texto de apoio da figura ao lado não achado")
+            continue
+        ip, (x0, top, x1, fim_tb) = tb["pedacos"][-1]
+        qip, (qx0, qtop, qx1, qfim) = q["pedacos"][0]
+        pg = pdf.pages[ip]
+        # a imagem que atravessa o corte do número (começa no texto de apoio e termina na questão)
+        ims = [im for im in pg.images if im["top"] < fim_tb < im["bottom"] and x0 < im["x0"] < x1]
+        if qip != ip or not ims:
+            print(f"  AVISO: {ano} Q{a}: figura ao lado não achada")
+            continue
+        im = max(ims, key=lambda o: (o["x1"] - o["x0"]) * (o["bottom"] - o["top"]))
+        corte = im["x0"] - 2
+        # legenda e rótulos logo abaixo da imagem, do lado direito ("Data atual", "Adaptado de ...")
+        legenda = [c["bottom"] for c in pg.chars
+                   if c["x0"] >= corte and im["bottom"] <= c["top"] < min(im["bottom"] + 30, qfim)]
+        baixo = max(legenda + [im["bottom"]]) + 2
+        tb["pedacos"][-1] = (ip, (x0, top, corte, fim_tb))
+        tb["pedacos"].append((ip, (corte, top, x1, baixo)))
+        q["pedacos"][0] = (qip, (qx0, qtop, corte, qfim))
+
+
 def acertar_textos_compartilhados(ano: int) -> None:
     """Cabeçalho dos textos compartilhados novos (ver CABECALHO_EXTRA) e o que sai do começo do texto deles:
     o título dos avisos e, no tipo "dentro", o número da questão."""
@@ -737,6 +773,7 @@ def processar(ano: int, saida_raiz: Path) -> Path:
     CABECALHO_EXTRA.clear()
     if marcar_textos_compartilhados(ano, pdf, questoes):
         questoes = E.segmentar(pdf)
+    figura_ao_lado(ano, pdf, questoes)  # 2002 Q60: o gráfico ao lado do número vai inteiro para o texto de apoio
     acertar_textos_compartilhados(ano)
     if ano >= 2006:  # 1999 p. 3: "RASCUNHO" no meio da página, com texto da Q07 abaixo dele
         cortar_no_rascunho(pdf, questoes)

@@ -1,6 +1,9 @@
 # Situação: sessão back
 
 ## RESUMO PARA RETOMAR (atualizado em 22/12/2026; ler antes de continuar)
+**22/12, sessão nova (pedido da correção): texto comum sem rótulo em 1998-2008: PRONTO** (1998 Q03-05, 2001 Q10-11 e
+Q49-50, 2002 Q10-11, Q31-32, Q41-42, Q60-61, 2003 Q20-21; detalhes no 1º item de "Pendências abertas"). Nada liberado.
+
 **Sessão de 21-22/12 encerrada.** Pedido da correção de 21/12 (1998-2008 e 2010) feito e enviado (consertos 1-8,
 último commit 9bed04d). Nada em andamento, nada sem commit. Próximo passo da back: só quando a Roberta escolher um item
 de "Pendências abertas" (abaixo) ou chegar pedido novo. Verificador: 586 pendências (22/12).
@@ -180,6 +183,32 @@ inteiras numa imagem só, por ser defeito em 3+ questões de um ano ainda em cor
   da corvina, acima do nº 31), Q042 (texto do Calendário Muçulmano, acima do nº 41), Q061 (gráfico da atmosfera, com a
   Q060). Já corrigidos à mão pela correção (não regravar): 2000 Q033 Q055, 2001 Q023. Pedido: consertar no script e
   varrer 1998-2008 atrás de outros casos. Ao terminar, marcar "pronto" aqui.
+  **PRONTO (22/12/2026, nada liberado; a correção reconfere).** Conserto na lista conferida
+  `docs/status/listas/textos_compartilhados_1998_2008.json` (lida por `extrair_prova_antiga.py`) e uma opção nova no
+  script, `"figura_ao_lado": true` (função `figura_ao_lado()`): a imagem que começa ao lado do texto de apoio e desce
+  ao lado da 1ª questão vai inteira, com a legenda, para o texto de apoio; a questão fica só com o lado esquerdo.
+  Questões consertadas (texto de apoio novo ligado a todas):
+  - **1998:** Q003-Q005 → T03 (texto "Aí, Galera"; Q04 "O texto mostra", Q05 "pegá eles sem calça"). Achado na varredura.
+  - **2001:** Q010-Q011 → T10 ("A possível escassez de água"); Q049-Q050 → T49 ("A refrigeração e o congelamento de
+    alimentos"; Q50 "também… geladeira"). Achados na varredura.
+  - **2002:** Q010-Q011 → T10 (fava-d'anta); Q031-Q032 → T31 (texto e tabela da corvina); Q041-Q042 → T41 (Calendário
+    Muçulmano); Q060-Q061 → T60 (texto e gráfico da atmosfera inteiro, com `figura_ao_lado`). 2002 passa a ter
+    `textos_base`.
+  - **2003:** Q020-Q021 → T20 (tipo "dentro": condições do botulismo; Q21 "mencionadas no item anterior"). Achado na varredura.
+  - 2000 Q033, Q055 e 2001 Q023: o conserto **não** cria texto de apoio para elas; a edição à mão da correção continua
+    valendo.
+  Varredura: detector de texto acima do número dentro do bloco da questão, em 1998-2008 (em 2003-2008 o número fica no
+  topo; só apareceram os já listados), e busca por "o texto/a tabela/o gráfico/o esquema/a figura/questão anterior/item
+  anterior" em questões sem texto de apoio. Cada candidato foi conferido no PDF. Não entraram (a questão se resolve
+  sozinha): 1998 Q029 (bicicleta; tem a própria figura e dados), 1998 Q044, 1999 Q040 e Q062, 2001 Q031, 2002 Q045,
+  2007 Q041.
+  Antes × depois (1998-2008, saída antiga igual ao repositório): mudaram só as questões acima; 63/63 questões e o mesmo
+  número de questões com 5 alternativas em cada ano; 1999, 2000 e 2004-2008 iguais. Figuras novas conferidas à vista
+  (2002 T31_f1 tabela, T60_f1 gráfico com legenda; 2001 Q010 sem o texto de cima). Imagens apagadas, sem referências:
+  2002 Q031 e Q060, 2003 Q020. Gravado só onde o repositório era igual à saída antiga e sem edição em `edicoes.json`.
+  Banco temporário de 2002 gerado e desfeito: T10/T31/T41/T60 chegam ligados às questões. Verificador: 586 antes, 586
+  depois.
+  Visto de passagem (não consertado): 2005 Q024, imagem com o título do gráfico ("Produção de grãos") cortado no topo.
 - ~~2010, questão inteira numa imagem / alternativas-imagem repetidas~~: feitos em 22/12 (consertos 8a e 8b), menos
   a reg. D2 Q095-ingles (edição à mão pedida à correção).
 - **Divisória recusada** (2011 D2 p. 4, 2013 PPL D2 p. 22, 2015 PPL D1 p. 28) e páginas sem divisória em 2011-2015

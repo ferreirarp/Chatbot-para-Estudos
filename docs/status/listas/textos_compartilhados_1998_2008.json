@@ -1,7 +1,7 @@
 {
   "descricao": "Textos de apoio compartilhados de 1998-2008 que a prova não anuncia com um título reconhecido. Lida por scripts/extrair_prova_antiga.py. Conferida pela back em 20/12/2026 (enunciado da questão × texto do PDF). Os anunciados por título ('Texto/Diagrama/Gráfico/Figura para as questões X e Y', 'As questões (de números) X e Y referem-se', 'Para responder às questões X e Y') não entram aqui: o script os acha sozinho (2003 Q10-11; 2004 Q20-21 Q26-27; 2005 Q01-02; 2006 Q09-10; 2008 Q22-23 Q35-36 Q48-49).",
   "tipos": {
-    "acima": "o apoio fica acima do número da 1ª questão (do começo dela até o número); vira texto compartilhado das questões listadas",
+    "acima": "o apoio fica acima do número da 1ª questão (do começo dela até o número); vira texto compartilhado das questões listadas; com \"figura_ao_lado\": true, a imagem que começa ao lado do texto e desce ao lado da 1ª questão vai inteira (com a legenda) para o texto, e a questão fica só com o lado esquerdo (2002 Q60)",
     "dentro": "o apoio fica dentro da 1ª questão, do número dela até a linha que começa com 'ate'; vira texto compartilhado das questões listadas",
     "pe": "o apoio da questão está no pé da anterior, depois da alternativa E; a questão passa a começar na linha que começa com 'comeca_em'"
   },
@@ -22,7 +22,8 @@
       {"tipo": "acima", "questoes": [55, 56], "obs": "depoimentos 1 e 2 (terra em MS)"},
       {"tipo": "acima", "questoes": [18, 19], "obs": "balança de 2 pratos; Q19 'duas pesagens'; correção 21/12"},
       {"tipo": "acima", "questoes": [45, 46], "obs": "'A sociedade global'; Q46 'A leitura do texto'; correção 21/12"},
-      {"tipo": "acima", "questoes": [59, 60], "obs": "gráfico do corredor de 100 m; correção 21/12"}
+      {"tipo": "acima", "questoes": [59, 60], "obs": "gráfico do corredor de 100 m; correção 21/12"},
+      {"tipo": "acima", "questoes": [3, 4, 5], "obs": "texto 'Aí, Galera' (Verissimo); Q04 'O texto mostra', Q05 'pegá eles sem calça'; varredura da back 22/12"}
     ],
     "1999": [
       {"tipo": "acima", "questoes": [3, 4, 5], "obs": "idade da Terra × pessoa de 45 anos"},
@@ -46,12 +47,21 @@
     ],
     "2001": [
       {"tipo": "pe", "questao": 30, "comeca_em": "I - Para o filósofo", "obs": "textos I (Hobbes) e II (Bobbio), no pé da Q29"},
-      {"tipo": "acima", "questoes": [16, 17], "obs": "gráfico de pizza do consumo; Q17 precisa do 'Chuveiro 25%'; correção 21/12"}
+      {"tipo": "acima", "questoes": [16, 17], "obs": "gráfico de pizza do consumo; Q17 precisa do 'Chuveiro 25%'; correção 21/12"},
+      {"tipo": "acima", "questoes": [10, 11], "obs": "'A possível escassez de água'; Q11 'problemas da água'; varredura da back 22/12"},
+      {"tipo": "acima", "questoes": [49, 50], "obs": "'A refrigeração e o congelamento de alimentos'; Q50 'também ... geladeira'; varredura da back 22/12"}
+    ],
+    "2002": [
+      {"tipo": "acima", "questoes": [10, 11], "obs": "'Nativas do Brasil' (fava-d'anta), acima do nº 10 após linha tracejada; Q11 III (atravessadores); correção 22/12"},
+      {"tipo": "acima", "questoes": [31, 32], "obs": "texto e tabela da corvina; Q32 'dados da tabela'; correção 22/12"},
+      {"tipo": "acima", "questoes": [41, 42], "obs": "Calendário Muçulmano; Q42 'características do Calendário Muçulmano'; correção 22/12"},
+      {"tipo": "acima", "questoes": [60, 61], "figura_ao_lado": true, "obs": "gráfico da atmosfera ao lado do nº 60 (figura_ao_lado: vai inteiro para o texto); Q61 'há 2,5 bilhões de anos'; correção 22/12"}
     ],
     "2003": [
       {"tipo": "dentro", "questoes": [4, 5], "ate": "De acordo com as informações do gráfico", "obs": "Q05: 'linha mencionada na questão anterior'"},
       {"tipo": "dentro", "questoes": [24, 25], "ate": "O trecho sublinhado", "obs": "Q25: 'na situação discutida na questão anterior'"},
-      {"tipo": "dentro", "questoes": [57, 58], "ate": "Analisando os dados", "obs": "Q58: 'tabela da questão anterior'"}
+      {"tipo": "dentro", "questoes": [57, 58], "ate": "Analisando os dados", "obs": "Q58: 'tabela da questão anterior'"},
+      {"tipo": "dentro", "questoes": [20, 21], "ate": "A ocorrência de casos recentes", "obs": "condições do botulismo; Q21 'mencionadas no item anterior'; varredura da back 22/12"}
     ],
     "2004": [
       {"tipo": "pe", "questao": 25, "comeca_em": "FRANK & ERNEST", "obs": "título da tirinha no pé da Q24"}
