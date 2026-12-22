@@ -59,11 +59,18 @@ TEXTO_ANTIGO = False
 # 2010 (ligado em main): as 5 alternativas numa imagem só, em coluna (2ª aplicação D2: cubos, frações, raízes);
 # cada letra pegava a imagem inteira e as 5 saíam iguais. Ligado, a imagem é cortada em faixas, uma por letra.
 ALTERNATIVAS_FATIADAS = False
+# Linhas que o PDF não deixa ler (fórmula gravada como imagem, fonte sem tabela de letras) e viravam figura no meio
+# da frase: texto conferido à vista em docs/status/listas/linhas_texto_conferidas.json. Carregado em main:
+# {página: [(top, x0, texto)]} da prova em curso.
+LINHAS_CONFERIDAS_ARQ = ex.RAIZ / "docs" / "status" / "listas" / "linhas_texto_conferidas.json"
+LINHAS_FIXAS: dict[int, list] = {}
+CAIXAS_FIXAS: dict[int, list] = {}  # caixas dessas linhas, por página (a conferência com o PDF as pula)
 RE_CREDITO = re.compile(r"adapta|Fonte:|Dispon[ií]vel|Acesso em|Internet:|\bIn:|Minist[ée]rio|[,/]\s?(?:19|20)\d{2}\b"
                         r"|\bvol\.|n\.\s?º|\bp\.\s?\d|\bpp\.\s?\d")
 
 SOBRESCRITO = str.maketrans("0123456789+-−=()niaxyboc", "⁰¹²³⁴⁵⁶⁷⁸⁹⁺⁻⁻⁼⁽⁾ⁿⁱᵃˣʸᵇᵒᶜ")
 SUBSCRITO = str.maketrans("0123456789+-−=()aeoxhklmnpstrijuv", "₀₁₂₃₄₅₆₇₈₉₊₋₋₌₍₎ₐₑₒₓₕₖₗₘₙₚₛₜᵣᵢⱼᵤᵥ")
+DE_SUBSCRITO = str.maketrans("ₐₑₒₓₕₖₗₘₙₚₛₜᵣᵢⱼᵤᵥ", "aeoxhklmnpstrijuv")
 
 
 def _privado(ch: str) -> bool:
@@ -152,8 +159,10 @@ def _fracoes(pg, r, chars):
                 and (abs(t["x1"] - o["x0"]) < 1.5 or abs(t["x0"] - o["x1"]) < 1.5) for t in pg.lines + pg.rects):
             continue
         na_largura = [c for c in chars if c["x0"] >= o["x0"] - 1.5 and c["x1"] <= o["x1"] + 1.5]
-        num = [c for c in na_largura if 0 <= o["top"] - c["bottom"] < 4.5]
-        den = [c for c in na_largura if 0 <= c["top"] - o["bottom"] < 4.5]
+        # 2016: a letra pode encostar no traço (o "M" de "M/m" desce 0,1 pt além dele, 2ª apl. D1 Q090)
+        tol = -0.5 if getattr(ex, "LINHA_2016", False) else 0
+        num = [c for c in na_largura if tol <= o["top"] - c["bottom"] < 4.5]
+        den = [c for c in na_largura if tol <= c["top"] - o["bottom"] < 4.5]
         # fração dentro de expoente (letras pequenas, como em 3^(t/2)) não vira
         # texto: fica para o recorte de fórmula
         # conservador: tudo o que está em volta do traço (na largura dele, até
@@ -339,6 +348,8 @@ def _linhas(pg, r):
 
 def _texto_linha(ln) -> tuple[str, bool]:
     """Texto da linha com índices/expoentes em Unicode. Retorna (texto, complexa)."""
+    if ln.get("fixo"):  # linha conferida à vista (LINHAS_FIXAS)
+        return ln["fixo"], False
     chars = ln["chars"]
     normais = [c for c in chars if not ex.fonte_de_alternativa(c["fontname"])]
     if not normais:
@@ -346,7 +357,7 @@ def _texto_linha(ln) -> tuple[str, bool]:
     # tamanho "normal" da linha: o maior presente (numa linha como ²₁D os
     # caracteres pequenos são maioria)
     tam = max([round(c["size"], 1) for c in normais if c["fontname"] != "fracao"] or [round(normais[0]["size"], 1)])
-    if TEXTO_ANTIGO:
+    if TEXTO_ANTIGO or getattr(ex, "LINHA_2016", False):  # 2016: o "·" da Symbol (12,7) numa linha de 9,8
         grandes = [c for c in normais if round(c["size"], 1) == tam]
         resto = [round(c["size"], 1) for c in normais if round(c["size"], 1) < tam and c["fontname"] != "fracao"]
         if len(grandes) <= 2 and len(resto) >= 10 and not any(c["text"].isascii() and c["text"].isalnum() for c in grandes):
@@ -392,6 +403,9 @@ def _texto_linha(ln) -> tuple[str, bool]:
         i = j
     chars = ordem
     partes, complexa, anterior = [], False, None
+    # 2010: linha de frase (15 ou mais minúsculas no tamanho normal), não fórmula sozinha na linha
+    frase = getattr(ex, "FUNDO_2010", False) and sum(
+        c["text"].islower() and c["size"] >= tam * 0.85 for c in chars) >= 15
     for k, c in enumerate(chars):
         t = _texto_char(c)
         # sublinhado (marcado só pelo extrator de 1998-2008): ++trecho++
@@ -411,7 +425,11 @@ def _texto_linha(ln) -> tuple[str, bool]:
                 conv = t.translate(SUBSCRITO)
             else:
                 conv = t
-            if conv == t and (c["bottom"] < base - 1.0 or c["bottom"] > base + 0.6):
+            # estado físico "(g)", "(l)", "(s)", "(v)" em índice numa linha de frase (2010): não há "g" em índice
+            # no Unicode; a linha fica texto, com "(g)" normal (abaixo). Fórmula sozinha na linha segue recorte.
+            estado = (frase and t in "glsv" and c["bottom"] > base + 0.6 and 0 < k < len(chars) - 1
+                      and chars[k - 1]["text"] == "(" and chars[k + 1]["text"] == ")")
+            if conv == t and (c["bottom"] < base - 1.0 or c["bottom"] > base + 0.6) and not estado:
                 complexa = True  # índice/expoente sem equivalente Unicode
             t = conv
         partes.append(t + ("\u20d7" if c.get("seta") else "") + ("\u0302" if c.get("circ") else ""))
@@ -423,6 +441,9 @@ def _texto_linha(ln) -> tuple[str, bool]:
     texto = re.sub(r" (?=[,.;:!?)\]](?:\s|$|[,.;:!?)\]]))", "", texto)   # "F ," -> "F,"
     texto = re.sub(r"(?<=[(\[]) ", "", texto)                            # "( t" -> "(t"
     texto = re.sub(r"([⁰¹²³⁴⁵⁶⁷⁸⁹]+[₀₁₂₃₄₅₆₇₈₉]+) (?=[A-Z])", r"\1", texto)   # "¹²₆ C" -> "¹²₆C"
+    if getattr(ex, "FUNDO_2010", False):
+        # 2010: estado físico em índice ("CH₄₍g₎", "H₂O₍ᵥ₎"): não há "g" em índice no Unicode; sai "CH₄(g)", "H₂O(v)"
+        texto = re.sub(r"₍([glsᵥ])₎", lambda m: "(" + m.group(1).translate(DE_SUBSCRITO) + ")", texto)
     # A + circunflexo combinante -> Â (uma letra só)
     texto = ex.fontes_cff.desfaz_ligaduras(texto)
     return (unicodedata.normalize("NFC", texto) if "\u0302" in texto else texto), complexa
@@ -437,6 +458,10 @@ SYMBOL = str.maketrans("ABCDEFGHIKLMNOPQRSTUWXYZabcdefghijklmnopqrstuvwxyz",
 
 def _texto_char(c) -> str:
     t = c["text"]
+    if getattr(ex, "LINHA_2016", False) and t == "." and "symbol" in c["fontname"].lower():
+        return "·"  # 2016: ponto de multiplicação da Symbol ("Al₂O₃·3H₂O", 2ª apl. D1 Q055)
+    if getattr(ex, "FUNDO_2010", False) and t == "\x83" and "extra" in c["fontname"].lower():
+        return "⇌"  # 2010: seta de equilíbrio da fonte MT-Extra (1º dia regular, Q067)
     return t.translate(SYMBOL) if "symbol" in c["fontname"].lower() and len(t) == 1 and t.isascii() and t.isalpha() else t
 
 
@@ -463,7 +488,17 @@ def _conteudo(pg, ip, caixa, faixas_cab, revisar):
     linhas = [ln for ln in _linhas(pg, r)
               if not all(ex.fonte_de_alternativa(c["fontname"]) for c in ln["chars"])]
     numerado = POEMA_ANTIGO and _numeros_de_verso(linhas)
-    objetos = [_caixa(im, r) for im in pg.images if ex._fracao_dentro(im, r) >= 0.3]
+    fixas = []  # caixas das linhas conferidas à vista (LINHAS_FIXAS)
+    for top, x0, texto in LINHAS_FIXAS.get(ip, []):
+        for ln in linhas:
+            if abs(ln["top"] - top) <= 3 and abs(ln["x0"] - x0) <= 3:
+                ln["fixo"] = texto
+                fixas.append((ln["x0"], ln["top"], ln["x1"], ln["bottom"]))
+    CAIXAS_FIXAS.setdefault(ip, []).extend(f for f in fixas if f not in CAIXAS_FIXAS.get(ip, []))
+    # imagem pequena (fórmula) cujo centro cai na linha conferida
+    dentro_fixa = lambda o: any(f[0] - 3 <= (o["x0"] + o["x1"]) / 2 <= f[2] + 3
+                                and f[1] - 3 <= (o["top"] + o["bottom"]) / 2 <= f[3] + 3 for f in fixas)
+    objetos = [_caixa(im, r) for im in pg.images if ex._fracao_dentro(im, r) >= 0.3 and not dentro_fixa(im)]
     centro_dentro = lambda o: r[0] <= (o["x0"] + o["x1"]) / 2 <= r[2] and r[1] <= (o["top"] + o["bottom"]) / 2 <= r[3]
     sep = ex.separadores(pg)  # traços do separador de fim de questão (2013-2014)
     vetores = [o for o in pg.lines + pg.rects + pg.curves
@@ -1203,6 +1238,8 @@ def _conferir(pdf, q, faixas_cab, cortes, blocos, alternativas):
                 if any(i == ip and b[0] - margem <= cx <= b[2] + margem and b[1] - margem <= cy <= b[3] + margem
                        for i, b in cortes):
                     continue  # aparece na imagem de um recorte
+                if any(f[0] - 1 <= cx <= f[2] + 1 and f[1] - 1 <= cy <= f[3] + 1 for f in CAIXAS_FIXAS.get(ip, [])):
+                    continue  # linha conferida à vista: o PDF não deixa ler as letras dela
                 if any(v[0] == t and abs(v[1] - c["x0"]) < 1 and abs(v[2] - c["top"]) < 1 for v in vistos[-6:]):
                     continue  # glifo repetido no mesmo lugar
                 vistos.append((t, c["x0"], c["top"]))
@@ -1212,6 +1249,9 @@ def _conferir(pdf, q, faixas_cab, cortes, blocos, alternativas):
                 cont.update(ch for ch in t.translate(NORMALIZA).translate(SEM_CIRCUNFLEXO) if ch.isalnum())
         return cont
     saida = " ".join([b["texto"] for b in blocos if b["tipo"] == "texto"] + list(alternativas.values()))
+    for ip in {ip for ip, _r in q["pedacos"]}:  # linhas conferidas à vista: fora da conta (pulo acima)
+        for _top, _x0, texto in LINHAS_FIXAS.get(ip, []):
+            saida = saida.replace(texto, " ")
     # o "Â" do ângulo (A + circunflexo desenhado) conta como A dos dois lados
     out_chars = Counter(ch for ch in saida.translate(NORMALIZA).translate(SEM_CIRCUNFLEXO) if ch.isalnum())
     fmt = lambda c: "".join(sorted(c.elements()))[:40]
@@ -1595,6 +1635,11 @@ def main() -> None:
     ex.fontes_cff.CORRIGIR_CAIXA = a.ano <= 2019  # ToUnicode com caixa trocada (2019)
     global ALTERNATIVAS_FATIADAS
     ALTERNATIVAS_FATIADAS = a.ano == 2010
+    LINHAS_FIXAS.clear()
+    CAIXAS_FIXAS.clear()
+    if LINHAS_CONFERIDAS_ARQ.exists():
+        for e in json.loads(LINHAS_CONFERIDAS_ARQ.read_text(encoding="utf-8"))["provas"].get(f"{a.ano}/{chave}", []):
+            LINHAS_FIXAS.setdefault(e["pagina"], []).append((e["top"], e["x0"], e["texto"]))
     bruto = pdfplumber.open(str(pdf_arq))
     # recortes desenhados da cópia sem o gabarito marcado (ver ex.sem_gabarito); texto: original
     bruto.path = ex.sem_gabarito(pdf_arq, a.ano, a.aplicacao, a.dia, a.caderno)

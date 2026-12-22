@@ -287,7 +287,7 @@ Saída em `docs/status/listas/diagnostico_escalas_faltantes_2026-12-22.txt`. Res
 ## Pendências abertas da back (a Roberta decide a ordem)
 - **Pedidos da correção, 22/12 (reconferência de 2010), detalhes em `problemas-front-back.md` (Back, 22/12):** (1)
   **gabarito marcado em verde** nas imagens de 2013 regular D1 (liberado) e da 2010 2ª aplicação (imagens inteiras e 3
-  recortes); (2) **2010: linha de texto virou figura no meio da frase** em reg. D1 Q053, Q067, Q073 e 2ª apl. D2 Q159, Q160, Q164, Q168. **Também em 2016 2ª apl. D1 (correção, 22/12):** Q055 (2 primeiras linhas, com "Al₂O₃·3H₂O") e Q090 (a pergunta "A razão das massas M/m é" ficou dentro da figura da balança).
+  recortes); (2) **2010: linha de texto virou figura no meio da frase** em reg. D1 Q053, Q067, Q073 e 2ª apl. D2 Q159, Q160, Q164, Q168. **Também em 2016 2ª apl. D1 (correção, 22/12):** Q055 (2 primeiras linhas, com "Al₂O₃·3H₂O") e Q090 (a pergunta "A razão das massas M/m é" ficou dentro da figura da balança). Também em 2016 2ª apl. D2: Q156 (2 linhas com "4/3·π·(R)³" e "π(R/3)²·h"), Q171 (2 linhas com "T_M" e "T_C"; o rótulo "Temperatura (ºC)" ficou fora do gráfico) e Q176 (linha com "y(t) = a^(t−1)").
   Nenhuma dessas questões tem edição à mão em `edicoes.json`. Ao terminar, marcar "pronto" aqui.
   - **(1) gabarito marcado: PRONTO (22/12).** Varridos os 82 cadernos de 2009-2026 (anotações do PDF e círculos
     coloridos pequenos): só 3 têm a resposta marcada. 2010 2ª apl. D1 e D2: círculo desenhado com traço verde
@@ -302,6 +302,32 @@ Saída em `docs/status/listas/diagnostico_escalas_faltantes_2026-12-22.txt`. Res
     mais altas): nelas foram trocados só os pixels do círculo (parte de cima igual pixel a pixel ao desenho atual;
     Q045 achada por posição). Resultado: 473 imagens das 3 provas, nenhuma com verde. Nomes de figura não mudaram.
     Verificador: 586 antes e depois.
+  - **(2) linha de texto que virou figura, 2010: PRONTO (22/12)** nas 8 questões (reg. D1 Q053, Q067, Q073; 2ª apl.
+    D2 Q159, Q160, Q164, Q168). Três causas, consertos em `estruturar_questoes.py`: (a) estado físico em índice
+    ("CH₄₍g₎"): não existe "g" em índice no Unicode e a linha virava fórmula; em 2010 (só `FUNDO_2010`), g/l/s/v entre
+    parênteses em índice numa linha de frase (15+ minúsculas de tamanho normal) não faz mais a linha virar fórmula e
+    sai "CH₄(g)", "H₂O(v)"; fórmula sozinha na linha continua recorte (2ª apl. D1 Q062, Q073, Q083 e reg. D1 Q082
+    conferidas, sem mudança); (b) seta ⇌ da fonte MT-Extra ("\x83") vira "⇌" (2010); (c) fórmula gravada como imagem
+    dentro da linha (Q053, Q164) ou fonte sem tabela de letras ("(cid:N)": Q159, Q160, Q168): texto conferido à vista
+    em `docs/status/listas/linhas_texto_conferidas.json` (página, top, x0, texto); a imagem pequena dentro da linha é
+    ignorada e a conferência com o PDF pula essas linhas. Antes × depois nas 4 provas de 2010: só as 8 mudaram;
+    marca "fórmula recortada" saiu delas. Gravado: reg. D1 só as 3 questões (o repo já diferia da saída nas Q004-Q006
+    e T05, edição antiga; não mexi); 2ª apl. D2 o arquivo inteiro (repo = saída antiga). Figuras apagadas: reg. D1
+    Q053_f1, Q067_f1, Q073_f1; 2ª apl. D2 Q159_f2, Q160_f1, Q168_f2. **Renumeradas: 2ª apl. D2 Q164 f3-f8 → f2-f7**
+    (a f2 era a linha; nenhuma edição em `edicoes.json` cita essas figuras). Teste do banco com 2010 (desfeito): os 8
+    textos aparecem. Verificador: 586 antes, 585 depois.
+  - **2016 2ª apl. D1 Q055 e Q090: PRONTO (22/12).** Opção `LINHA_2016` no perfil "2016" (só 2016): (a) o ponto
+    de multiplicação da Symbol (corpo 12,7 numa linha de 9,8) definia o tamanho da linha e tudo virava índice →
+    fórmula; agora vale a regra de 1998-2008 (símbolo solto maior não define o tamanho) e o "." da Symbol sai "·"
+    (Q055: "bauxita (Al₂O₃·3H₂O)"); (b) o "M" de "M/m" descia 0,1 pt além do traço e a fração não era reconhecida;
+    a linha ficava com um buraco e entrava na figura como "rótulo" (Q090); agora a letra pode encostar no traço (até
+    0,5 pt). Antes × depois nos 6 cadernos de 2016: 9 questões mudaram, todas para melhor (conferido à vista com as
+    figuras antigas); gravadas só as 3 da 2ª apl. D1 sem edição e com repo = saída antiga: Q055, Q090 e Q073
+    ("²³⁵U + n →", antes "⁺"). As outras 6 já têm edição à mão e ficaram como estão: reg. D1 Q058 e Q076 (fórmula
+    em texto), Q064 (2 equações viram texto; falta o espaço em "e⁻ →CH₃COO⁻"), reg. D2 Q168 e Q180 ("10² · 26²"),
+    2ª apl. D2 Q149 (alternativas 1/2 … 3/2 em texto). Figura apagada: Q055_f1; Q090_f1 regravada só com as
+    balanças. Prova já liberada: o banco (`banco_questoes.js`) precisa ser gerado de novo por quem publica.
+    Verificador: 585 antes e depois.
 - **PEDIDO DA CORREÇÃO, 22/12 (a Roberta mandou fazer agora): texto comum sem rótulo que fica só na 1ª questão, 1998-2008.**
   Detalhes e lista em `problemas-front-back.md` (Back, item de 22/12) e `correcao.md` (registro 22/12, 2002). Casos
   conhecidos não consertados: 2002 Q011 (precisa do texto "Nativas do Brasil…", acima do nº 10), Q032 (texto e tabela

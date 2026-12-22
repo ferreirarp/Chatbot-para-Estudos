@@ -1,7 +1,16 @@
 # Situação: sessão correção (ENEM 2)
 
 ## RESUMO PARA RETOMAR (22/12/2026; ler antes de continuar)
-**Estado:** nada publicado (só com a revisão completa e o sim da Roberta). Verificador 22/12: 586 pendências (588 em 21/12). 1998-2001 reconferidas em 22/12. Liberados no banco: 2009 regular D1/D2 e
+**FEITO 22/12:** 2010 reconferido inteiro (4 cadernos; não liberado); 2016 2ª apl. conferida (D1+D2) e **liberada**
+(decisão da Roberta); pedidos 5 e 6 (2014 3ª apl. Q148 gab. E; Q052 "AlI₃"). Nada publicado. Verificador: 585.
+**Espera a BACK** (`back.md`, `problemas-front-back.md`): (1) gabarito em verde nas imagens dos PDFs "PV"; (2) linha de
+texto que virou figura: 2010 reg. D1 Q053 Q067 Q073, 2ª apl. D2 Q159 Q160 Q164 Q168; 2016 2ª apl. D1 Q055 Q090, D2 Q156
+Q171 Q176; (3) cosmético: fiapos nas alternativas fatiadas 2010 2ª apl. D2 Q136/Q137.
+**Espera o FRONT** (`front.md`): aviso na 2016 2ª apl. D1 Q052 ("anulada no caderno; o Inep a contou como A"); cuidado
+com "_sublinhar_"/"*grifar*" literais da 2016 2ª apl. D2 Q121 no pedido do subscrito.
+**Próximo passo exato:** quando a back marcar "pronto" no item (2), regerar o banco (2010 em banco temporário) e
+reconferir só essas 12 questões. Liberar 1998-2010 só com a revisão e o sim da Roberta. Nada mais obrigatório agora.
+**Estado:** nada publicado (só com a revisão completa e o sim da Roberta). Verificador 22/12: 585 pendências. 1998-2001 reconferidas em 22/12. Liberados no banco: 2009 regular D1/D2 e
 2011-2026. **Não liberados:** 1998-2008 e 2010 (4 cadernos), todos já conferidos uma vez. A back atendeu o pedido de
 21/12 (`back.md`, "PEDIDO DE 21/12 ATENDIDO", 22/12) e regravou a extração desses anos. O que sobrou para a back está em
 `problemas-front-back.md` (Back, item de 22/12). A sessão de consertos da back foi arquivada; não há resposta a esperar.
@@ -35,9 +44,7 @@
    como A"); o script não muda.
 
 **Próximo passo exato:** `git pull` e seguir o item 4 (2010): **partes 1, 2 e 3 feitas em 22/12** (2010 reconferido inteiro; não liberado:
-depende da revisão e do sim da Roberta). **2016 2ª aplicação** (pedido da download, 22/12): **1º dia conferido em 22/12**; falta o 2º dia
-(suspeitas em `download.md`: D2 Q096 Q136 Q137 Q156 Q158 Q172 Q175 rótulo; Q105 Q151 Q167 figuras seguidas; Q105 Q151
-Q161 Q171 borda; Q176 fórmula como imagem). Liberar só com o sim da Roberta. PDFs: `P2_02_AMARELO_CH_CN_2016_REG.pdf`
+depende da revisão e do sim da Roberta). **2016 2ª aplicação** (pedido da download, 22/12): **1º e 2º dias conferidos e LIBERADA em 22/12** (decisão da Roberta: liberar já, antes da revisão dela; publicar continua dependendo da revisão e do sim). PDFs: `P2_02_AMARELO_CH_CN_2016_REG.pdf`
 e `P2_07_AZUL_LC_MT_2016_REG.pdf` (chaves `(2016, "segunda", d, cd)` em `URLS_ATE_2019`). Dois pedidos à back de 22/12 (gabarito em verde; linha que virou figura) em
 `back.md`.
 1998-2008 está reconferido; a liberação desses anos depende da revisão e do sim da Roberta.
@@ -338,3 +345,16 @@ Sugestão à redação (não bloqueia): 2001, `descricao` do texto 1 — "pousa 
   viraram figura, mesmo pedido de 2010. **Item 7 (Q052)**: a página mostra "Anulada pelo INEP / sem resposta
   oficial"; dizer que o Inep pontuou como A exige mudança de front; **decisão da Roberta: pedir aviso ao
   front** (pedido em `front.md` e `problemas-front-back.md`). Verificador: 585 antes e depois.
+- 22/12: **2016 2ª aplicação, 2º dia (CD7 azul; não liberada).** Comparador e `checar.py`: avisos de texto dentro de
+  figura (Q122, Q167, Q168 com números dos mosaicos da Q167, Q175, Q177) e "rótulo?" falsos (Q096, Q136, Q137, Q156,
+  Q158, Q172, Q175). Certas: Q096, Q105 (infográfico em 2 figuras + texto), Q121 ("_sublinhar_" e "*grifar*" são
+  literais; aviso no pedido do subscrito em `front.md`), Q165 e Q169 (alternativas-imagem), Q167, Q168, Q175 (tabela
+  como figura) e as outras 49 figuras na folha de contato. Corrigido à mão em `edicoes.json`: **Q122** carta passada
+  de figura para texto; **Q150** alt. D recortada inteira (`..._Q150_altD_ed1.png`); **Q151** desenho do terreno e do
+  rio em uma figura só (`..._Q151_ed1.png`); **Q161** "x (metro)" de volta na figura (`..._Q161_ed1.png`) e linha em
+  branco tirada da lista. **Para a back**: Q156, Q171, Q176 (linha com fórmula virou figura; Q176 é o alerta
+  "fórmula recortada como imagem" da extração). Verificador: 585 antes e depois.
+- 22/12: **2016 2ª aplicação LIBERADA** (decisão da Roberta). `provas_liberadas.txt` + `gerar_banco.py`: entraram 185
+  questões (90 + 95), nenhuma sumiu. Fora de 2016 mudaram só `dificuldade` (1 573, reescala), os campos de fichas já
+  commitados pela sessão de fichas (639 de 2013-2014) e os pedidos 5 e 6 (2014 3ª apl. Q148 e Q052). Nada publicado.
+  Verificador: 585 antes e depois.

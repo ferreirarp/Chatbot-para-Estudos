@@ -69,7 +69,7 @@ PERFIS = {
     # 2016: mesma largura do 2018b, mas texto a partir de ~79 pt e rodapé em
     # 778; linha entre colunas em x = 314,1 (de 74 a 769). Só vale até 2016.
     "2016": {"largura": 628.1, "TOPO": 70.0, "BASE": 773.0, "X_ESQ": 54.0, "X_DIR": 574.0,
-             "DIVISORIA": (309.5, 319.5), "COM_LINHA_DIVISORIA": True, "ate_ano": 2016},
+             "DIVISORIA": (309.5, 319.5), "COM_LINHA_DIVISORIA": True, "ate_ano": 2016, "LINHA_2016": True},
     # 2012-2015 (medido em 16/12/2026 nos 14 cadernos de 628,1 pt): o leiaute do
     # "2016", mas a linha do rodapé fica em 769,7-772,0 (acima da BASE 773) e o
     # texto da prova termina em até 769,9. Com a BASE do "2016" a linha entrava na
@@ -134,12 +134,15 @@ FOLGA_CABECALHO = 3.0  # quanto a caixa do "Questão N" sobe acima do texto dele
 ALTERNATIVAS_POR_LINHA = False  # 2009-2010: alternativas de texto pela leitura linha a linha quando o estruturador erra
 CORREDOR_DE_RESERVA = False  # 2009: página com as colunas deslocadas usa o corredor medido nela
 FUNDO_2010 = False  # 2010: faixas decorativas na borda da página e limpeza do texto (só perfis de 2010)
+# 2016 (lido pelo estruturador): ponto "·" da Symbol maior que a linha não define o tamanho dela (2ª apl. D1 Q055,
+# "Al₂O₃·3H₂O") e letra que encosta no traço da fração ainda é numerador (2ª apl. D1 Q090, "M/m")
+LINHA_2016 = False
 
 
 def configurar_geometria(pdf, ano: int | None = None) -> str:
     """Escolhe o perfil pelo tamanho da página e ajusta as constantes."""
     global TOPO, BASE, X_ESQ, X_DIR, DIVISORIA, COM_LINHA_DIVISORIA, CORREDOR_ADAPTATIVO, BOLINHAS, CORREDOR_SEM_LINHA, FUNDO_2010, \
-        CORREDOR_DE_RESERVA, ALTERNATIVAS_POR_LINHA, FOLGA_CABECALHO
+        CORREDOR_DE_RESERVA, ALTERNATIVAS_POR_LINHA, FOLGA_CABECALHO, LINHA_2016
     CORREDOR_ADAPTATIVO = bool(ano and ano >= 2025)
     # largura mais comum entre as páginas: capa, redação ou uma página avulsa de
     # outro tamanho (2009 D2: só a 2ª página tem 566 pt) não enganam a escolha
@@ -155,6 +158,7 @@ def configurar_geometria(pdf, ano: int | None = None) -> str:
     DIVISORIA, COM_LINHA_DIVISORIA = perfil["DIVISORIA"], perfil["COM_LINHA_DIVISORIA"]
     BOLINHAS = perfil.get("BOLINHAS", False)
     FUNDO_2010 = perfil.get("FUNDO_2010", False)
+    LINHA_2016 = perfil.get("LINHA_2016", False)
     CORREDOR_DE_RESERVA = perfil.get("CORREDOR_DE_RESERVA", False)
     ALTERNATIVAS_POR_LINHA = perfil.get("ALTERNATIVAS_POR_LINHA", False)
     FOLGA_CABECALHO = perfil.get("FOLGA_CABECALHO", 3.0)

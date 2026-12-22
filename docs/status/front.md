@@ -130,6 +130,7 @@ Pedido da dona. Montar **depois que todas as importações estiverem corrigidas*
 
 ## Pedido da correção (20/12/2026): índice escrito com "_" vira subscrito na página (decisão da Roberta)
 - Dúvida `indice_sublinhado` decidida como `pagina_subscrito`: onde o texto guardado tiver `letra_índice` (ex.: "k_d", "D_d", "D_m", "µ_c"), a página deve mostrar o que vem depois do "_" como subscrito (k<sub>d</sub>). Casos hoje: 2015 regular D1 Q070 e 2015 2ª aplicação D1 Q067. Cuidado para não pegar URLs e nomes de arquivo com "_" (ex.: "ultimas_noticias.php"): sugestão, só converter quando o "_" vier entre uma letra/símbolo isolado e 1-2 letras, fora de URL.
+- **Cuidado (correção, 22/12):** 2016 2ª apl. D2 Q121 (`2016-segunda-D2-CD7-Q121`) ensina netiqueta e traz "_sublinhar_" e "*grifar*" com os sinais literais; eles têm de continuar aparecendo como estão.
 - Em `data/enem/edicoes/duvidas.json` essas duas estão com `situacao: "aguardando_front"`; ao terminar, anote aqui e a correção marca "aplicada".
 
 ## Mudança feita pela sessão back com autorização da Roberta (22/12/2026): sublinhado no texto das questões
