@@ -41,8 +41,15 @@
   `sem_letra`. Contas dos distratores refeitas; frase padrão em 137 C e E e 140 E. A Q138 usa o nome do tópico da
   taxonomia "medidas de tendência central (médias, moda e mediana)" (termo estatístico, já usado em 29 provas;
   `regra10.py` não acusa). Verificador: 5524 fichas, 0 erro. **55 de 95.**
-- **Próximo lote exato:** 2013 reaplicação D2, lote 6 (Q141-150), arquivo
-  `scripts/fichas_enem/r2013rea_D2_lote06_Q141_150.py`; endereços na lista acima.
+  Lote 6 (Q141-150, `r2013rea_D2_lote06_Q141_150.py`; Matemática; figuras das Q141, Q142, Q143, Q145, Q146 e
+  Q148, inclusive os 5 gráficos das alternativas, vistas): letras do Descomplica todas iguais ao gabarito (job do
+  firecrawl, 10 créditos), nenhum `sem_letra`; a página da Q143 só traz a letra, sem comentário. Contas dos
+  distratores refeitas; frase padrão onde a conta não foi achada (143 B e D, 146 A e B, 147 A-D, 149 C e E, 150 A, C
+  e E). **Q145:** a fórmula da figura da prova traz "M3/M5", mas a medida dada é M2; a ficha do professor avisa. A
+  Q143 usa o tópico "medidas de tendência central (médias, moda e mediana)", como a Q138. Verificador: 5534 fichas,
+  0 erro. **65 de 95.**
+- **Próximo lote exato:** 2013 reaplicação D2, lote 7 (Q151-160), arquivo
+  `scripts/fichas_enem/r2013rea_D2_lote07_Q151_160.py`; endereços na lista acima.
 - **Questões com dúvida (2013 reaplicação D1):**
   - Q59: a página do Descomplica diz B no texto e 288/A no dado estruturado; a conta refeita dá B (gabarito).
   - Q79: página de resolução não achada em duas buscas; ficha sem link de resolução, resposta refeita (E).
@@ -247,6 +254,10 @@
      os cinco elementos cobrados hoje."
 - **Pedido da revisão (21/12/2026), 2000** — em `redacao_1998_2006.py`, `entender_o_tema`: "um menino de 13 anos vendendo
   balas no semáforo" → "um menino de 13 anos vendendo balas a motoristas numa esquina" (o texto 3 não fala em semáforo).
+- **Pedido da revisão (22/12/2026), ficha de questão 2014 regular D1 Q55, distrator B:** a ficha diz que "nenhum erro comum
+  de leitura explica bem" 17 280, mas a conta existe: 12 × 8 × 30 × **6** = 17 280 (usa a altura de 6 m no lugar das
+  4 pessoas). Sugestão: "17 280 = 12 × 8 × 30 × 6: usa a altura da instalação (6 m) no lugar do número de pessoas (4)."
+  Ajustar no lote dela (não editei o JSON). Marcar "pronto" aqui quando aplicar.
 - 2008: o tema é resumo nosso (a prova não tem tema escrito); o comentário diz isso. 2006: textos numerados 1-4 por nós.
 - Depois de gravar um comentário: `python3 scripts/redacao/empacotar.py` (atualiza `data/redacao/redacao.js`).
 
