@@ -1,7 +1,18 @@
 # Situação: sessão back
 
 ## RESUMO PARA RETOMAR (atualizado em 21/12/2026; ler antes de continuar)
-**PEDIDO ABERTO (correção, 21/12/2026):** consertar no script os defeitos achados na correção de **1998-2008 e 2010** (nenhum desses anos foi liberado). Lista completa e exemplos: itens de 21/12 em `docs/status/problemas-front-back.md` (seção Back, um por ano). Principais: texto/figura de apoio comum que fica só na 1ª questão (1998-2001; 2010 "Figura para as questões" / "responda às questões N e M"); símbolos da fonte Symbol trocados nas imagens de 1999; pé da imagem cortando a última linha (2000, 2001); aspas trocadas em 2000; questão inteira numa imagem (2010, 10 questões); alternativas-imagem repetidas (2010, 9); questão falsa 2010 2ª apl. D2 Q9; textos de apoio 1998 T31, 1999 T03 e T24 (a correção não edita textos de apoio). Ao terminar, marcar "pronto" aqui, por ano. A correção já corrigiu à mão o que está listado em cada item (não desfazer).
+**PEDIDO DE 21/12 ATENDIDO (22/12/2026), pronto por ano** (detalhes nos consertos 1-8 abaixo; a correção confere e
+libera):
+- **1998: pronto.** Textos de apoio T31 etc.: a correção já pode editar pelo `edicoes.json` (conserto 1).
+- **1999: pronto.** T03 e T24 idem.
+- **2000: pronto**, exceto a imagem inteira da Q047 (última linha cortada), não regravada porque tem correção à mão.
+- **2001: pronto**, exceto a imagem inteira da Q016 (mesmo motivo).
+- **2002, 2003, 2004, 2006, 2007, 2008: pronto.**
+- **2005: pronto**, exceto a imagem inteira da Q026 (mesmo motivo).
+- **2010: pronto**, exceto a reg. D2 Q095-ingles (uma questão só; pedida à correção como edição à mão). Questão falsa
+  2ª apl. D2 Q9: sai com o `apagar` do `edicoes.json` (conserto 1), gravado pela correção.
+
+**Pedido original (correção, 21/12/2026):** consertar no script os defeitos achados na correção de **1998-2008 e 2010** (nenhum desses anos foi liberado). Lista completa e exemplos: itens de 21/12 em `docs/status/problemas-front-back.md` (seção Back, um por ano). Principais: texto/figura de apoio comum que fica só na 1ª questão (1998-2001; 2010 "Figura para as questões" / "responda às questões N e M"); símbolos da fonte Symbol trocados nas imagens de 1999; pé da imagem cortando a última linha (2000, 2001); aspas trocadas em 2000; questão inteira numa imagem (2010, 10 questões); alternativas-imagem repetidas (2010, 9); questão falsa 2010 2ª apl. D2 Q9; textos de apoio 1998 T31, 1999 T03 e T24 (a correção não edita textos de apoio). Ao terminar, marcar "pronto" aqui, por ano. A correção já corrigiu à mão o que está listado em cada item (não desfazer).
 
 **Andamento do pedido (21/12):** consertos em ordem combinada com a Roberta: 1. `edicoes.json` edita textos de apoio e
 apaga questão; 2. texto/figura comum só na 1ª questão (1998-2001, 2010); 3. Symbol nas imagens de 1999; 4. pé da imagem
