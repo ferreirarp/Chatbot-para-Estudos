@@ -19528,5 +19528,47 @@
     },
     "atualizado": "2026-12-21",
     "nota": "correção 21/12: figura recortada com os pontos A e G (que tinham ido para o texto como 'Â Ĝ')"
+  },
+  "1998-regular-D1-CD1-Q013": {
+    "campos": {
+      "texto_base": "1998-regular-D1-CD1-T11"
+    },
+    "atualizado": "2026-12-22",
+    "nota": "Q013 diz 'Analisando o esquema': é o da usina do T11 (PDF p. 4-5); sem ele não tem resposta"
+  },
+  "1998-regular-D1-CD1-T11": {
+    "campos": {
+      "questoes": [
+        11,
+        12,
+        13
+      ]
+    },
+    "atualizado": "2026-12-22",
+    "nota": "T11 serve também à Q013"
+  },
+  "1998-regular-D1-CD1-T31": {
+    "campos": {
+      "blocos": [
+        {
+          "tipo": "texto",
+          "texto": "João ficou intrigado com a grande quantidade de notícias envolvendo DNA: clonagem da ovelha\nDolly, terapia gênica, testes de paternidade, engenharia genética, etc. Para conseguir entender as\nnotícias, estudou a estrutura da molécula de DNA e seu funcionamento e analisou os dados do quadro\na seguir.\n\nI\nA T C C G G A T G C T T\nT A G G C C T A C G A A\n\nII\nA T C C G G A T G C T T\n⇓\nU A G G C C U A C G A A\n\nIII\nU A G G C C U A C G A A\n⇓\nMetionina Alanina Leucina Glutamato\n\nIV\nBases nitrogenadas:\nA = Adenina\nT = Timina\nC = Citosina\nG = Guanina\nU = Uracila"
+        }
+      ]
+    },
+    "atualizado": "2026-12-22",
+    "nota": "T31: quadro do DNA sem as linhas '____' e com a lista de bases em linhas (conteúdo igual ao PDF p. 10)"
+  },
+  "1998-regular-D1-CD1-T52": {
+    "campos": {
+      "blocos": [
+        {
+          "tipo": "texto",
+          "texto": "Um dos problemas ambientais decorrentes da industrialização é a poluição atmosférica. Chaminés\naltas lançam ao ar, entre outros materiais, o dióxido de enxofre (SO₂) que pode ser transportado por\nmuitos quilômetros em poucos dias. Dessa forma, podem ocorrer precipitações ácidas em regiões\ndistantes, causando vários danos ao meio ambiente (chuva ácida)."
+        }
+      ]
+    },
+    "atualizado": "2026-12-22",
+    "nota": "T52: (SO2) -> (SO₂), subscrito como no PDF"
   }
 }
