@@ -5,12 +5,11 @@
 (decisão da Roberta); pedidos 5 e 6 (2014 3ª apl. Q148 gab. E; Q052 "AlI₃"). Nada publicado. Verificador: 585.
 **RECONFERIDO 22/12 (depois da back):** gabarito em verde e as 10 questões da linha que virou figura (2010 e 2016 2ª
 apl. D1) certos; banco regerado. Detalhes no fim do Registro.
-**Espera a BACK** (`back.md`, "Pendências abertas", 1º item): (1) 2016 2ª apl. D2 Q156 Q171 Q176, linha de texto que
-ainda é figura; (2) cosmético: fiapos nas alternativas fatiadas 2010 2ª apl. D2 Q136/Q137.
+As 3 da 2016 2ª apl. D2 (Q156 Q171 Q176) também foram consertadas e conferidas em 22/12.
+**Espera a BACK:** só o cosmético, fiapos nas alternativas fatiadas 2010 2ª apl. D2 Q136/Q137.
 **Espera o FRONT** (`front.md`): aviso na 2016 2ª apl. D1 Q052 ("anulada no caderno; o Inep a contou como A"); cuidado
 com "_sublinhar_"/"*grifar*" literais da 2016 2ª apl. D2 Q121 no pedido do subscrito.
-**Próximo passo exato:** quando a back marcar "pronto" nas 3 da 2016 2ª apl. D2, regerar o banco e reconferir só elas.
-Liberar 1998-2010 só com a revisão e o sim da Roberta. Nada mais obrigatório agora.
+**Próximo passo exato:** nenhum obrigatório. Liberar 1998-2010 só com a revisão e o sim da Roberta.
 **Estado:** nada publicado (só com a revisão completa e o sim da Roberta). Verificador 22/12: 585 pendências. 1998-2001 reconferidas em 22/12. Liberados no banco: 2009 regular D1/D2 e
 2011-2026. **Não liberados:** 1998-2008 e 2010 (4 cadernos), todos já conferidos uma vez. A back atendeu o pedido de
 21/12 (`back.md`, "PEDIDO DE 21/12 ATENDIDO", 22/12) e regravou a extração desses anos. O que sobrou para a back está em
@@ -368,3 +367,6 @@ Sugestão à redação (não bloqueia): 2001, `descricao` do texto 1 — "pousa 
   sinal antes do 3, está assim no PDF), Q067, Q073; 2ª apl. D2 Q159, Q160, Q164 (alternativas renumeradas, cada letra com
   a sua), Q168; 2016 2ª apl. D1 Q055, Q073, Q090 (figura só com as balanças). Todas as imagens citadas existem.
   **Não consertadas:** 2016 2ª apl. D2 Q156, Q171, Q176 (pedido detalhado em `back.md`). Verificador: 585 antes e depois.
+- 22/12: **2016 2ª apl. D2 Q156, Q171, Q176 certas** (a Roberta pediu que esta sessão fizesse também a parte da back; como
+  foi feito: `back.md`). Texto × PDF e as 2 figuras à vista; no banco regerado (6 670) só elas mudaram; todas as
+  imagens da 2016 2ª apl. existem. Nada liberado nem publicado. Verificador: 585 antes e depois.

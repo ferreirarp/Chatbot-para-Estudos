@@ -2836,31 +2836,11 @@
     "blocos": [
       {
         "tipo": "texto",
-        "texto": "Uma indústria de perfumes embala seus produtos,\natualmente, em frascos esféricos de raio R, com volume"
-      },
-      {
-        "tipo": "figura",
-        "imagem": "img/blocos/segunda_D2_CD7_Q156_f1.png",
-        "motivo": "fórmula"
-      },
-      {
-        "tipo": "texto",
-        "texto": "Observou-se que haverá redução de custos se forem"
-      },
-      {
-        "tipo": "figura",
-        "imagem": "img/blocos/segunda_D2_CD7_Q156_f2.png",
-        "motivo": "fórmula"
-      },
-      {
-        "tipo": "texto",
-        "texto": "embalagem.\nPara que seja mantida a mesma capacidade do frasco\nesférico, a altura do frasco cilíndrico (em termos de R)\ndeverá ser igual a"
+        "texto": "Uma indústria de perfumes embala seus produtos,\natualmente, em frascos esféricos de raio R, com volume\ndado por 4/3 π·(R)³.\n\nObservou-se que haverá redução de custos se forem\nutilizados frascos cilíndricos com raio da base R/3, cujo\nvolume será dado por π(R/3)² · h, sendo h a altura da nova\nembalagem.\nPara que seja mantida a mesma capacidade do frasco\nesférico, a altura do frasco cilíndrico (em termos de R)\ndeverá ser igual a"
       }
     ],
     "alternativas_imagem": {},
-    "revisar": [
-      "fórmula recortada como imagem"
-    ]
+    "revisar": []
   },
   {
     "id": "2016-segunda-D2-CD7-Q157",
@@ -3567,29 +3547,11 @@
     "blocos": [
       {
         "tipo": "texto",
-        "texto": "Alguns equipamentos eletrônicos podem “queimar”\ndurante o funcionamento quando sua temperatura interna"
+        "texto": "Alguns equipamentos eletrônicos podem “queimar”\ndurante o funcionamento quando sua temperatura interna\natinge um valor máximo T_M. Para maior durabilidade dos\nseus produtos, a indústria de eletrônicos conecta sensores\nde temperatura a esses equipamentos, os quais acionam\num sistema de resfriamento interno, ligando-o quando a\ntemperatura do eletrônico ultrapassa um nível crítico T_C,\ne desligando-o somente quando a temperatura cai para\nvalores inferiores a Tₘ. O gráfico ilustra a oscilação da\ntemperatura interna de um aparelho eletrônico durante as\nseis primeiras horas de funcionamento, mostrando que seu\nsistema de resfriamento interno foi acionado algumas vezes."
       },
       {
         "tipo": "figura",
         "imagem": "img/blocos/segunda_D2_CD7_Q171_f1.png",
-        "motivo": "fórmula"
-      },
-      {
-        "tipo": "texto",
-        "texto": "seus produtos, a indústria de eletrônicos conecta sensores\nde temperatura a esses equipamentos, os quais acionam\num sistema de resfriamento interno, ligando-o quando a"
-      },
-      {
-        "tipo": "figura",
-        "imagem": "img/blocos/segunda_D2_CD7_Q171_f2.png",
-        "motivo": "fórmula"
-      },
-      {
-        "tipo": "texto",
-        "texto": "e desligando-o somente quando a temperatura cai para\nvalores inferiores a Tₘ. O gráfico ilustra a oscilação da\ntemperatura interna de um aparelho eletrônico durante as\nseis primeiras horas de funcionamento, mostrando que seu\nsistema de resfriamento interno foi acionado algumas vezes.\nTemperatura (ºC)"
-      },
-      {
-        "tipo": "figura",
-        "imagem": "img/blocos/segunda_D2_CD7_Q171_f3.png",
         "motivo": "figura"
       },
       {
@@ -3598,9 +3560,7 @@
       }
     ],
     "alternativas_imagem": {},
-    "revisar": [
-      "fórmula recortada como imagem"
-    ]
+    "revisar": []
   },
   {
     "id": "2016-segunda-D2-CD7-Q172",
@@ -3843,20 +3803,11 @@
     "blocos": [
       {
         "tipo": "texto",
-        "texto": "Admita que um tipo de eucalipto tenha expectativa de crescimento exponencial, nos primeiros anos após seu"
+        "texto": "Admita que um tipo de eucalipto tenha expectativa de crescimento exponencial, nos primeiros anos após seu\nplantio, modelado pela função y(t) = aᵗ⁻¹, na qual y representa a altura da planta em metro, t é considerado em ano, e\na é uma constante maior que 1. O gráfico representa a função y."
       },
       {
         "tipo": "figura",
         "imagem": "img/blocos/segunda_D2_CD7_Q176_f1.png",
-        "motivo": "fórmula"
-      },
-      {
-        "tipo": "texto",
-        "texto": "a é uma constante maior que 1. O gráfico representa a função y."
-      },
-      {
-        "tipo": "figura",
-        "imagem": "img/blocos/segunda_D2_CD7_Q176_f2.png",
         "motivo": "figura"
       },
       {
@@ -3865,9 +3816,7 @@
       }
     ],
     "alternativas_imagem": {},
-    "revisar": [
-      "fórmula recortada como imagem"
-    ]
+    "revisar": []
   },
   {
     "id": "2016-segunda-D2-CD7-Q177",

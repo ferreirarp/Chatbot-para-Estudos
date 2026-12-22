@@ -61,7 +61,10 @@ TEXTO_ANTIGO = False
 ALTERNATIVAS_FATIADAS = False
 # Linhas que o PDF não deixa ler (fórmula gravada como imagem, fonte sem tabela de letras) e viravam figura no meio
 # da frase: texto conferido à vista em docs/status/listas/linhas_texto_conferidas.json. Carregado em main:
-# {página: [(top, x0, texto)]} da prova em curso.
+# {página: [(top, x0, texto, caixa, rotulo)]} da prova em curso. Opcionais: "caixa" [x0, top, x1, bottom] = área da
+# linha quando a fração dela vem em pedaços soltos (algarismos, traço, parênteses): o que está nela não vira figura
+# nem outra linha (2016 2ª apl. D2 Q156); "rotulo": true = a linha é o título do eixo e entra na figura logo abaixo
+# (2016 2ª apl. D2 Q171), sem "texto".
 LINHAS_CONFERIDAS_ARQ = ex.RAIZ / "docs" / "status" / "listas" / "linhas_texto_conferidas.json"
 LINHAS_FIXAS: dict[int, list] = {}
 CAIXAS_FIXAS: dict[int, list] = {}  # caixas dessas linhas, por página (a conferência com o PDF as pula)
@@ -489,11 +492,21 @@ def _conteudo(pg, ip, caixa, faixas_cab, revisar):
               if not all(ex.fonte_de_alternativa(c["fontname"]) for c in ln["chars"])]
     numerado = POEMA_ANTIGO and _numeros_de_verso(linhas)
     fixas = []  # caixas das linhas conferidas à vista (LINHAS_FIXAS)
-    for top, x0, texto in LINHAS_FIXAS.get(ip, []):
+    areas = []     # áreas "caixa": os pedaços soltos da fração saem (já estão no texto conferido)
+    for top, x0, texto, area, rotulo in LINHAS_FIXAS.get(ip, []):
         for ln in linhas:
             if abs(ln["top"] - top) <= 3 and abs(ln["x0"] - x0) <= 3:
+                if rotulo:
+                    ln["rotulo"] = True
+                    continue
                 ln["fixo"] = texto
                 fixas.append((ln["x0"], ln["top"], ln["x1"], ln["bottom"]))
+                if area:
+                    areas.append(area)
+    na_area = lambda o: any(a[0] <= (o["x0"] + o["x1"]) / 2 <= a[2] and a[1] <= (o["top"] + o["bottom"]) / 2 <= a[3]
+                            for a in areas)
+    linhas = [ln for ln in linhas if ln.get("fixo") or not na_area(ln)]
+    fixas += [tuple(a) for a in areas]
     CAIXAS_FIXAS.setdefault(ip, []).extend(f for f in fixas if f not in CAIXAS_FIXAS.get(ip, []))
     # imagem pequena (fórmula) cujo centro cai na linha conferida
     dentro_fixa = lambda o: any(f[0] - 3 <= (o["x0"] + o["x1"]) / 2 <= f[2] + 3
@@ -502,7 +515,8 @@ def _conteudo(pg, ip, caixa, faixas_cab, revisar):
     centro_dentro = lambda o: r[0] <= (o["x0"] + o["x1"]) / 2 <= r[2] and r[1] <= (o["top"] + o["bottom"]) / 2 <= r[3]
     sep = ex.separadores(pg)  # traços do separador de fim de questão (2013-2014)
     vetores = [o for o in pg.lines + pg.rects + pg.curves
-               if centro_dentro(o) and not _decorativo(o, r, chars_reg, faixas_cab, ip) and id(o) not in sep]
+               if centro_dentro(o) and not _decorativo(o, r, chars_reg, faixas_cab, ip) and id(o) not in sep
+               and not na_area(o)]
     if POEMA_ANTIGO:
         vetores = _sem_moldura(vetores, pg, chars_reg)
     # seta de vetor: traço curto (e a ponta) logo acima de uma letra -> f⃗
@@ -644,7 +658,7 @@ def _conteudo(pg, ip, caixa, faixas_cab, revisar):
                     continue
                 txt = "".join(ch["text"] for ch in ln["chars"]).strip()
                 curta = ln["x1"] - ln["x0"] < 0.6 * (bloco_x1 - bloco_x0)
-                fora_da_margem = ln["x0"] > bloco_x0 + 8
+                fora_da_margem = ln["x0"] > bloco_x0 + 8 or ln.get("rotulo")
                 sem_ponto = not re.search(r"[.:;?!]$", txt)
                 # rótulos de figuras lado a lado ficam numa linha só, com
                 # buracos grandes entre as palavras ("Terreno 1    Terreno 2")
@@ -1250,8 +1264,9 @@ def _conferir(pdf, q, faixas_cab, cortes, blocos, alternativas):
         return cont
     saida = " ".join([b["texto"] for b in blocos if b["tipo"] == "texto"] + list(alternativas.values()))
     for ip in {ip for ip, _r in q["pedacos"]}:  # linhas conferidas à vista: fora da conta (pulo acima)
-        for _top, _x0, texto in LINHAS_FIXAS.get(ip, []):
-            saida = saida.replace(texto, " ")
+        for _top, _x0, texto, _area, _rotulo in LINHAS_FIXAS.get(ip, []):
+            if texto:
+                saida = saida.replace(texto, " ")
     # o "Â" do ângulo (A + circunflexo desenhado) conta como A dos dois lados
     out_chars = Counter(ch for ch in saida.translate(NORMALIZA).translate(SEM_CIRCUNFLEXO) if ch.isalnum())
     fmt = lambda c: "".join(sorted(c.elements()))[:40]
@@ -1639,7 +1654,8 @@ def main() -> None:
     CAIXAS_FIXAS.clear()
     if LINHAS_CONFERIDAS_ARQ.exists():
         for e in json.loads(LINHAS_CONFERIDAS_ARQ.read_text(encoding="utf-8"))["provas"].get(f"{a.ano}/{chave}", []):
-            LINHAS_FIXAS.setdefault(e["pagina"], []).append((e["top"], e["x0"], e["texto"]))
+            LINHAS_FIXAS.setdefault(e["pagina"], []).append(
+                (e["top"], e["x0"], e.get("texto"), e.get("caixa"), e.get("rotulo", False)))
     bruto = pdfplumber.open(str(pdf_arq))
     # recortes desenhados da cópia sem o gabarito marcado (ver ex.sem_gabarito); texto: original
     bruto.path = ex.sem_gabarito(pdf_arq, a.ano, a.aplicacao, a.dia, a.caderno)

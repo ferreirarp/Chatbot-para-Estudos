@@ -1,5 +1,5 @@
 {
-  "descricao": "Linhas de texto que o PDF não deixa ler e que viravam figura no meio da frase: a fórmula está gravada como imagem pequena dentro da linha, ou a fonte não tem tabela de letras (o texto sai como '(cid:N)'). Lida por scripts/estruturar_questoes.py: a linha sai com o texto dado e a imagem pequena que cai dentro dela é ignorada. Página contada do 0; top e x0 em pontos do PDF, do 1º caractere da linha na coluna dela, com folga de 3 pt. Texto copiado à vista do PDF, sem corrigir o que vem nele. Conferida pela back em 22/12/2026 (pedido da correção de 22/12).",
+  "descricao": "Linhas de texto que o PDF não deixa ler e que viravam figura no meio da frase: a fórmula está gravada como imagem pequena dentro da linha, ou a fonte não tem tabela de letras (o texto sai como '(cid:N)'). Lida por scripts/estruturar_questoes.py: a linha sai com o texto dado e a imagem pequena que cai dentro dela é ignorada. Página contada do 0; top e x0 em pontos do PDF, do 1º caractere da linha na coluna dela, com folga de 3 pt. Campos opcionais: caixa [x0, top, x1, bottom] = área com pedaços soltos da fração, que deixam de virar figura; rotulo = a linha entra na figura logo abaixo (sem texto). Texto copiado à vista do PDF, sem corrigir o que vem nele. Conferida pela back em 22/12/2026 (pedido da correção de 22/12).",
   "provas": {
     "2010/regular_D1_CD1": [
       {"pagina": 15, "top": 111, "x0": 44, "texto": "(PO₄⁻³), é um ingrediente insubstituível da vida, já que", "obs": "Q053; a fórmula é imagem; no PDF o sinal vem antes do 3"}
@@ -10,6 +10,15 @@
       {"pagina": 26, "top": 100, "x0": 309, "texto": "respectivamente, 24 m e 6√2 m e o lado da base da", "obs": "Q164; 6√2 é imagem"},
       {"pagina": 26, "top": 113, "x0": 309, "texto": "plataforma mede 19√2 m, então a medida, em metros,", "obs": "Q164; 19√2 é imagem"},
       {"pagina": 27, "top": 567, "x0": 309, "texto": "circular de 28,26 m², considerando π ≅ 3,14, a altura h", "obs": "Q168; fonte sem tabela de letras"}
+    ],
+    "2016/segunda_D2_CD7": [
+      {"pagina": 23, "top": 540, "x0": 60, "texto": "dado por 4/3 π·(R)³.", "obs": "Q156; o topo da linha é o do numerador"},
+      {"pagina": 23, "top": 579, "x0": 60, "texto": "utilizados frascos cilíndricos com raio da base R/3, cujo", "obs": "Q156; fração R/3"},
+      {"pagina": 23, "top": 597, "x0": 60, "caixa": [160, 592, 190, 621], "texto": "volume será dado por π(R/3)² · h, sendo h a altura da nova", "obs": "Q156; fração entre parênteses altos, ao quadrado"},
+      {"pagina": 28, "top": 122, "x0": 60, "texto": "atinge um valor máximo T_M. Para maior durabilidade dos", "obs": "Q171; índice M maiúsculo, sem Unicode (o Tₘ do texto é outra grandeza)"},
+      {"pagina": 28, "top": 166, "x0": 60, "texto": "temperatura do eletrônico ultrapassa um nível crítico T_C,", "obs": "Q171; índice C maiúsculo, sem Unicode"},
+      {"pagina": 28, "top": 235, "x0": 60, "rotulo": true, "obs": "Q171; \"Temperatura (ºC)\", título do eixo: entra na figura"},
+      {"pagina": 29, "top": 435, "x0": 60, "texto": "plantio, modelado pela função y(t) = aᵗ⁻¹, na qual y representa a altura da planta em metro, t é considerado em ano, e", "obs": "Q176; expoente t−1"}
     ]
   }
 }
