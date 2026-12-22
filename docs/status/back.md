@@ -1,6 +1,10 @@
 # Situação: sessão back
 
-## RESUMO PARA RETOMAR (atualizado em 21/12/2026; ler antes de continuar)
+## RESUMO PARA RETOMAR (atualizado em 22/12/2026; ler antes de continuar)
+**Sessão de 21-22/12 encerrada.** Pedido da correção de 21/12 (1998-2008 e 2010) feito e enviado (consertos 1-8,
+último commit 9bed04d). Nada em andamento, nada sem commit. Próximo passo da back: só quando a Roberta escolher um item
+de "Pendências abertas" (abaixo) ou chegar pedido novo. Verificador: 586 pendências (22/12).
+
 **PEDIDO DE 21/12 ATENDIDO (22/12/2026), pronto por ano** (detalhes nos consertos 1-8 abaixo; a correção confere e
 libera):
 - **1998: pronto.** Textos de apoio T31 etc.: a correção já pode editar pelo `edicoes.json` (conserto 1).
@@ -170,12 +174,8 @@ ao fim de cada pedido, sem trabalho novo sem o sim dela.
 inteiras numa imagem só, por ser defeito em 3+ questões de um ano ainda em correção).
 
 ## Pendências abertas da back (a Roberta decide a ordem)
-- **2010, questão inteira (texto + figura) numa imagem só, sem alerta:** reg. D2 Q160 Q162 Q164 Q173; 2ª apl. D1 Q060.
-  Causa não investigada (não é a faixa cinza). 5 questões → script.
-- **2010 "alternativas em imagem" repetidas:** 11 questões de 2010 (e só 2010) têm as 5 alternativas-imagem iguais (uma
-  foto/figura cuja caixa passa sobre as letras): 2ª apl. D2 Q136 Q137 Q146 Q154 Q163 Q164 Q165 Q177; reg. D1 Q080 Q083;
-  reg. D2 Q136. Conserto tentado em `_alternativas_raster()` (rejeitar a mesma imagem para várias letras) **piorou**
-  reg. D1 Q083 (texto sumia sem alerta) e 2ª apl. D2 Q146; desfeito. Precisa de outra abordagem.
+- ~~2010, questão inteira numa imagem / alternativas-imagem repetidas~~: feitos em 22/12 (consertos 8a e 8b), menos
+  a reg. D2 Q095-ingles (edição à mão pedida à correção).
 - **Divisória recusada** (2011 D2 p. 4, 2013 PPL D2 p. 22, 2015 PPL D1 p. 28) e páginas sem divisória em 2011-2015
   (anos já corrigidos à mão: comparar antes de aplicar).
 - **Recorte de figura de 2021-2026** (pedido da correção, 18/12): linha de texto do topo dentro da figura (2ª linha de
