@@ -25,9 +25,14 @@
   Atualidade da Q103 (limite do Twitter de 140 para 280 caracteres) conferida em busca. Q102: a alternativa B da
   prova tem a palavra "dificulta"; a ficha não a repete. Verificador: 5494 fichas, 0 erro; manutenção: 586.
   **25 de 95.**
-- **Próximo lote exato:** 2013 reaplicação D2, lote 3 (Q111-120), arquivo
-  `scripts/fichas_enem/r2013rea_D2_lote03_Q111_120.py`; endereços na lista acima (o índice não lista a Q112:
-  procurar na busca).
+  Lote 3 (Q111-120, `r2013rea_D2_lote03_Q111_120.py`; figuras das Q113, Q117 e Q119 vistas nos blocos): letras do
+  Descomplica todas iguais ao gabarito (job do firecrawl, 10 créditos), nenhum `sem_letra`. **Q112:** é a "segunda
+  Questão 100" do índice (página `nos-versos-1-e-2-hiperbole-...`, que diz "questão 100"); texto (Mar português) e
+  letra A batem com a Q112 do caderno 6; a ficha do professor avisa da numeração. Para a revisão: a prova cita o livro
+  de Pessoa como "Mensagens" (o título conhecido é "Mensagem", de memória, não conferido); a ficha não cita o livro.
+  Verificador: 5504 fichas, 0 erro; manutenção: 586. **35 de 95.**
+- **Próximo lote exato:** 2013 reaplicação D2, lote 4 (Q121-130), arquivo
+  `scripts/fichas_enem/r2013rea_D2_lote04_Q121_130.py`; endereços na lista acima.
 - **Questões com dúvida (2013 reaplicação D1):**
   - Q59: a página do Descomplica diz B no texto e 288/A no dado estruturado; a conta refeita dá B (gabarito).
   - Q79: página de resolução não achada em duas buscas; ficha sem link de resolução, resposta refeita (E).
