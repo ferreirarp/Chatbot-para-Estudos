@@ -351,8 +351,15 @@ Saída em `docs/status/listas/diagnostico_escalas_faltantes_2026-12-22.txt`. Res
     96 trechos em 1998, 2000-2005 (ênfase como "apenas", "respectivamente", "nunca"; 2003 T24 inteiro); 2006-2008
     sem sublinhado detectado. Conferidos no PDF: 2003 T24, 2005 Q33, 2004 Q37. Banco temporário com 2003 liberada:
     Q024 mostra o trecho sublinhado (Playwright); banco e `provas_liberadas.txt` restaurados. Verificador: 586.
-  - Não feito: 2009 em diante (extrator atual) não marca sublinhado; a varredura por "sublinhad" achou só 2016
-    segunda D2 Q104 (tem imagem) e Q121, não conferidas.
+  - Não feito: 2009 em diante (extrator atual) não marca sublinhado. Conferidas no PDF (22/12; PDF da prova em
+    `.cache/enem/2016/P2_07_AZUL_LC_MT_2016_REG.pdf`, endereço do campo `fonte` da questão):
+    - 2016 segunda D2 Q104: **defeito**. A pergunta é pelo "elemento de coesão sublinhado" e o sublinhado está nas
+      alternativas: A "daquilo", B "tudo isso", C "que", D "la" (de "conquistá-la"), E "essa". No texto gravado
+      as alternativas saem sem sublinhado. Prova não liberada. Não consertado: espera a decisão da Roberta (levar
+      `marcar_sublinhados` ao extrator de 2009+ ou correção à mão pela sessão de correção).
+    - 2016 segunda D2 Q121: sem defeito. O texto fala da palavra "_sublinhar_" escrita com sublinhados de teclado,
+      e isso está no PDF assim; não há traço de sublinhado. Atenção para o front: se um dia o "_" virar subscrito
+      (dúvida `indice_sublinhado`), esta questão não pode ser afetada.
 - ~~2010, questão inteira numa imagem / alternativas-imagem repetidas~~: feitos em 22/12 (consertos 8a e 8b), menos
   a reg. D2 Q095-ingles (edição à mão pedida à correção).
 - **Divisória recusada** (2011 D2 p. 4, 2013 PPL D2 p. 22, 2015 PPL D1 p. 28) e páginas sem divisória em 2011-2015
