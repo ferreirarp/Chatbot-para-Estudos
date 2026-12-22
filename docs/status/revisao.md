@@ -23,7 +23,8 @@ página) está no git: `git show 3e3fe00:docs/status/revisao.md`.
   - **2015 inteiro revisado** (4 provas, 370 fichas; 18 e 19/12): auditor + amostra lida de 41, nada
     corrigido. Não publicado.
   - **2014 revisado** (6 provas, 22/12; 4 ajustes pedidos; falta só a Q148 da 3ª D2, que espera correção e ficha;
-    seção própria abaixo). Ainda não revisadas: 2009-2013 e 1998-2008.
+    seção própria abaixo).
+  - **2013 em revisão** (regular D1 feita em 22/12). Ainda não revisadas: 2009-2012 e 1998-2008.
 - **Publicar:** só depois da revisão completa e com o sim da Roberta (CLAUDE.md). Nada desta sessão foi
   publicado desde 14/12 (página versão 76). O que espera o sim: as 4 provas acima, 2015 inteiro e os 43
   comentários de redação (a página ainda não tem tela de redação).
@@ -142,6 +143,17 @@ fichas pediu para olhar primeiro (`docs/status/fichas.md`, "Para a revisão olha
 - **2014 concluído (22/12):** 6 provas, 554 fichas, 67 lidas. Ajustes pedidos à sessão de fichas: 3 (reg. D1 Q55,
   reg. D2 Q141, reap. D1 Q41). À sessão de correção: 1 (3ª D1 Q52, alternativa E). Pendente fora desta área: a Q148 da
   3ª D2 (gabarito A → E na correção; depois a ficha; depois revisar só ela). Nada publicado.
+
+## Revisão das fichas de 2013 (iniciada em 22/12/2026)
+
+Mesmo método de 2014 (`random.Random(2013)`, 8 por prova, mais as fichas com observação ou "dois caminhos").
+Prontas pela sessão de fichas: regular D1 e D2, reaplicação D1. Reaplicação D2 ainda em andamento (não revisar antes
+de ela terminar).
+
+- **Regular D1 (`2013_regular_D1_CD1`, 90 fichas): revisada, nada a corrigir.** Auditor: 1 "ligacao" (Q89, lida:
+  argumento certo). Lidas 13 (Q7, 15, 20, 37, 43, 44, 50, 52, 55, 58, 66, 74, 89). Figuras vistas: Q55 (5 gráficos),
+  Q58 (5 estruturas: posições e cis/trans conferidas), Q66 (montagens P e Q). Q43: o banco diz "sudeste da Bahia"
+  e o PDF do INEP também (conferido); nada a corrigir no banco.
 
 ## Pontos a conferir relatados nas revisões (não resolvidos; as fichas já registram)
 
