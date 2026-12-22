@@ -19734,5 +19734,59 @@
     },
     "atualizado": "2026-12-22",
     "nota": "foto inteira do cartão-postal como figura (o script cortava a metade de baixo e levava o parágrafo da direita); crédito e parágrafo como texto; alt. B sem o espaço em 'cartões- postais'"
+  },
+  "2010-reaplicacao-D1-CD1-Q010": {
+    "campos": {
+      "blocos": [
+        {
+          "tipo": "figura",
+          "imagem": "data/enem/2010/img/blocos/reaplicacao_D1_CD1_Q010_ed1.png",
+          "motivo": "figura"
+        },
+        {
+          "tipo": "texto",
+          "texto": "Disponível em: http://www4.fct.unesp.br. Acesso em: 20 abr. 2010."
+        },
+        {
+          "tipo": "texto",
+          "texto": "A interpretação do mapa indica que, entre 1990 e 2006,\na expansão territorial da produção brasileira de soja\nocorreu da região"
+        }
+      ],
+      "alternativas": {
+        "A": "Sul em direção às regiões Centro-Oeste e Nordeste.",
+        "B": "Sudeste em direção às regiões Sul e Centro-Oeste.",
+        "C": "Centro-Oeste em direção às regiões Sudeste e Nordeste.",
+        "D": "Norte em direção às regiões Sul e Nordeste.",
+        "E": "Nordeste em direção às regiões Norte e Centro-Oeste."
+      }
+    },
+    "atualizado": "2026-12-22",
+    "nota": "crédito 'Disponível em...' saiu de dentro do mapa e virou texto; alt. E 'Centro-Oeste' sem espaço"
+  },
+  "2010-reaplicacao-D1-CD1-T11": {
+    "campos": {
+      "blocos": [
+        {
+          "tipo": "texto",
+          "texto": "RELAÇÃO ENTRE PRODUÇÃO E ÁREA PLANTADA\nNO BRASIL 1980-2008"
+        },
+        {
+          "tipo": "figura",
+          "imagem": "data/enem/2010/img/blocos/reaplicacao_D1_CD1_T11_ed1.png",
+          "motivo": "figura"
+        },
+        {
+          "tipo": "texto",
+          "texto": "Disponível em: http://www.ibge.gov.br. Acesso em: 20 jul. 2010."
+        }
+      ]
+    },
+    "atualizado": "2026-12-22",
+    "nota": "2ª linha do título 'NO BRASIL 1980-2008' saiu do topo da figura e foi para o título"
+  },
+  "2010-reaplicacao-D2-CD7-Q009": {
+    "apagar": true,
+    "motivo": "questão falsa: o extrator leu o cabeçalho 'Questão 91' da 2ª apl. D2 (espanhol) como 'Questão 9'; vazia, sem alternativas nem gabarito; a Q091-espanhol está completa",
+    "atualizado": "2026-12-22"
   }
 }

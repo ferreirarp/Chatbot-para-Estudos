@@ -18,10 +18,9 @@
    Symbol de 1999, pé das imagens, aspas, poemas, créditos). Edições à mão antigas continuam valendo.
 2. À mão, agora possível pelo `edicoes.json` (a back passou a aceitar id de texto de apoio e `"apagar": true`):
    ~~1998 T31, 1999 T03 e T24~~ (feitos 22/12); 2010 2ª apl. D2 Q9 →
-   `"2010-reaplicacao-D2-CD7-Q009": {"apagar": true, "motivo": "..."}`; 2010 2ª apl. D1 T11 (2ª linha do título
-   "NO BRASIL 1980-2008" no topo da figura).
+   ~~2010 2ª apl. D2 Q009 `apagar` e 2ª apl. D1 T11~~ (feitos 22/12).
 3. ~~2005 Q026~~: resolvido em 22/12 (imagem inteira completa; a edição à mão do texto escondido continua necessária).
-4. 2010: conferir de novo o que a back regravou em 22/12 (reg. D1 Q075 Q082; reg. D2 inteiro; 2ª apl. D1 Q010-Q012,
+4. ~~(feito 22/12, partes 1-3)~~ 2010: conferir de novo o que a back regravou em 22/12 (reg. D1 Q075 Q082; reg. D2 inteiro; 2ª apl. D1 Q010-Q012,
    Q052, Q060; alternativas da 2ª apl. D2) e fazer à mão a reg. D2 **Q095-ingles** (pedido da back: foto inteira do
    cartão-postal como figura + parágrafo "Os cartões-postais costumam ser ... tem o propósito de" como texto).
 5. Pedido da sessão de fichas (21/12), decisão da Roberta: 2014 3ª apl. D2 **Q148** (`2014-terceira-D2-CD6-Q148`)
@@ -35,8 +34,8 @@
    "Escala de notas"). Ao conferir a 2016 2ª aplicação, decidir se a página mostra isso (ex.: "anulada; o Inep pontuou
    como A"); o script não muda.
 
-**Próximo passo exato:** `git pull` e seguir o item 4 (2010): **partes 1 (regular D1) e 2 (regular D2) feitas em 22/12**; falta a parte 3 (2ª aplicação D1 Q010-Q012, Q052,
-Q060, T11; D2 alternativas e Q009 `apagar`). Dois pedidos à back de 22/12 (gabarito em verde; linha que virou figura) em
+**Próximo passo exato:** `git pull` e seguir o item 4 (2010): **partes 1, 2 e 3 feitas em 22/12** (2010 reconferido inteiro; não liberado:
+depende da revisão e do sim da Roberta). Dois pedidos à back de 22/12 (gabarito em verde; linha que virou figura) em
 `back.md`.
 1998-2008 está reconferido; a liberação desses anos depende da revisão e do sim da Roberta.
 
@@ -312,3 +311,14 @@ Sugestão à redação (não bloqueia): 2001, `descricao` do texto 1 — "pousa 
   inteira do cartão-postal (`regular_D2_CD7_Q095_ingles_ed1.png`), crédito e parágrafo "Os cartões-postais
   costumam ser ... tem o propósito de" como texto, alt. B "cartões-postais" sem espaço; **Q153** "π ~= 3" ->
   "π ≅ 3" (único caso em 2010). Verificador: 586 antes e depois.
+- 22/12: **2010, parte 3 da reconferência (2ª aplicação; não liberada).** Mesmo banco temporário. 1º dia: Q011,
+  Q012, Q052 (tabela de fios agora figura com texto em volta) e Q060 (só o fluxograma é figura) certas depois do
+  conserto 8b. Corrigido à mão em `edicoes.json`: **Q010** crédito "Disponível em: http://www4.fct.unesp.br…" saiu
+  de dentro do mapa e virou texto (`reaplicacao_D1_CD1_Q010_ed1.png`), alt. E "Centro-Oeste" sem espaço; **T11**
+  título em 2 linhas "RELAÇÃO ENTRE PRODUÇÃO E ÁREA PLANTADA / NO BRASIL 1980-2008" e gráfico sem a 2ª linha
+  (`reaplicacao_D1_CD1_T11_ed1.png`). 2º dia: alternativas-imagem das Q136 Q137 Q146 Q154 Q163 Q164 Q165 Q177
+  certas (cada letra com a sua); **Q009** falsa apagada (`"apagar": true`; a Q091-espanhol está completa). Comparador
+  e `checar.py`: só os conhecidos (texto-base dividido, números de tabela em figura, "rótulo?" em fim de frase); Q110
+  são duas tirinhas seguidas, como no PDF. **Para a back** (anotado em `back.md` e `problemas-front-back.md`): 2ª apl.
+  D2 Q159, Q160, Q164 também têm linha de texto que virou figura (mesmo pedido da Q168); fiapos cosméticos nas
+  alternativas fatiadas das Q136 B/D e Q137 A-D. Verificador: 586 antes, 585 depois (saiu a Q009 falsa).
