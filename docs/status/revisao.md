@@ -22,7 +22,7 @@ página) está no git: `git show 3e3fe00:docs/status/revisao.md`.
     (2020 rea D1, 2021 rea D1, 2021 rea D2, 2025 reg D2; `.json` e `.js`) **não foram publicadas**.
   - **2015 inteiro revisado** (4 provas, 370 fichas; 18 e 19/12): auditor + amostra lida de 41, nada
     corrigido. Não publicado.
-  - Ainda não revisadas: 2009-2014 e 1998-2008, quando a sessão de fichas entregar.
+  - **2014 em revisão** (regular D1 feita em 22/12; seção própria abaixo). Ainda não revisadas: 2009-2013 e 1998-2008.
 - **Publicar:** só depois da revisão completa e com o sim da Roberta (CLAUDE.md). Nada desta sessão foi
   publicado desde 14/12 (página versão 76). O que espera o sim: as 4 provas acima, 2015 inteiro e os 43
   comentários de redação (a página ainda não tem tela de redação).
@@ -96,6 +96,19 @@ conferidas pelo conhecimento geral. Comentários gerados por `redacao_1998_2006.
   texto de Dimenstein; ECA (Lei 8.069, 13/7/1990) art. 131 (Conselho Tutelar); LDB art. 4º, I (4 a 17 anos, redação
   atual, e a nota ao professor avisa).
 - **Resultado:** 3 comentários revisados, 3 ajustes pedidos à sessão de fichas (2 em 1998, 1 em 2000). Nada publicado.
+
+## Revisão das fichas de 2014 (iniciada em 22/12/2026)
+
+Método de 2015: `auditar_habilidade.py` + amostra lida (`random.Random(2014)`, 8 por prova) + os pontos que a sessão de
+fichas pediu para olhar primeiro (`docs/status/fichas.md`, "Para a revisão olhar primeiro (2014)").
+
+- **Regular D1 (`2014_regular_D1_CD1`, 90 fichas): revisada.** Auditor: 0 apontamentos. Lidas 10 contra a questão
+  original (Q25, 27, 34, 41, 43, 52, 55, 56, 61, 75; Q34, Q55 e Q61 eram os pontos pedidos). **1 ajuste pedido** à
+  sessão de fichas: Q55 distrator B (a conta 12 × 8 × 30 × 6 = 17 280 existe; a ficha diz que não). Conferidos sem erro:
+  Q34 (os três pontos do mapa ficam no PA/Xingu, em RO/rio Madeira e no litoral sul do RJ: Belo Monte, Madeira e Angra),
+  Q56 (as quatro contas dos distratores refeitas), Q61 (quadro visto: só a árvore 2 tem cera e raiz profunda).
+  Verificador: 586 pendências antes e depois.
+- Faltam: regular D2, reaplicação D1 e D2, terceira D1 e D2 (a Q148 da terceira D2 espera a sessão de correção).
 
 ## Pontos a conferir relatados nas revisões (não resolvidos; as fichas já registram)
 

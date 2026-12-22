@@ -23,6 +23,12 @@
 
 **Próximo passo desta área:** nenhum obrigatório. Ver "O que falta de 1998 a 2015" abaixo.
 
+**Sessão de 21-22/12 encerrada.** Nada rodando, nada sem commit. Em 22/12, a pedido da Roberta, abri a sessão
+"ENEM 7 · Back: escala de notas CN 2016" (a back anterior foi arquivada) com pedido de **só analisar** o problema da
+escala de CN no `importar_microdados.py` e propor o conserto em `docs/status/back.md`; ela pergunta à Roberta antes de
+mudar código. Quando a back preencher a CN da 2016 2ª aplic. D1, conferir com `git diff data/enem/oficial/` que só os
+arquivos `2016_segunda_*` mudaram. Depois disso a 2016 2ª aplicação segue para a correção (ENEM 2).
+
 **O que já se sabe da 2016 2ª aplicação** (19/12):
 - Cadernos: D1 **CD2 amarelo** e D2 **CD7 azul**. O CD1 azul não serve: na página do Inep, o link do gabarito dele
   aponta para o gabarito rosa do 2º dia (erro do site; não montar o link à mão).

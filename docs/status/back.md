@@ -4,6 +4,8 @@
 **Sessão de 21-22/12 encerrada.** Pedido da correção de 21/12 (1998-2008 e 2010) feito e enviado (consertos 1-8,
 último commit 9bed04d). Nada em andamento, nada sem commit. Próximo passo da back: só quando a Roberta escolher um item
 de "Pendências abertas" (abaixo) ou chegar pedido novo. Verificador: 586 pendências (22/12).
+**22/12 (nova sessão back): escala de notas do `importar_microdados.py` analisada, conserto proposto e esperando o sim
+da Roberta** (seção "Escala de notas" abaixo). Código não mudado. Verificador: 586 antes e depois.
 
 **PEDIDO DE 21/12 ATENDIDO (22/12/2026), pronto por ano** (detalhes nos consertos 1-8 abaixo; a correção confere e
 libera):
@@ -173,7 +175,60 @@ ao fim de cada pedido, sem trabalho novo sem o sim dela.
 **Próximo passo:** nenhum obrigatório. A Roberta escolhe entre as pendências abaixo (sugestão: 2010, 5 questões
 inteiras numa imagem só, por ser defeito em 3+ questões de um ano ainda em correção).
 
+## Escala de notas em `importar_microdados.py` (pedido da download, 21/12; análise de 22/12, código NÃO mudado)
+**Situação:** só análise. Aguarda o sim da Roberta para o conserto abaixo.
+
+**Por que a escala é refeita e descartada (lido no código):**
+- A cada `--ano N`, `importar()` junta os códigos de prova de **todos** os arquivos do ano (regular, reaplicação,
+  segunda...) por área (`codigos_area`) e chama `estimar_escala()` de novo para cada área. Não lê o
+  `N_escala_notas.json` já gravado.
+- A amostra **não é aleatória**: são as primeiras 60.000 linhas do arquivo de resultados (`amostra_participantes`, em
+  cache) e, dentro delas, os primeiros 3.000 candidatos com código da área (`pares_theta_nota`). Metade ajusta k e m,
+  metade (1.500) valida. O que muda entre execuções é o **conjunto de códigos**: com a 2016 2ª aplicação, a CN passou
+  de [291] para [291, 332, 352], e candidatos dessas provas entraram na conta.
+- Critério: mais de 0,5% dos 1.500 com erro > 1 ponto (> 7) → `return None` ("não usada"). Foram 38.
+- O que é gravado quando falha: a área **some** de `N_escala_notas.json` (o arquivo é reescrito só com as que deram
+  certo) e `gravar()` põe `nota_equivalente: null` em **todas** as provas do ano nessa área, inclusive as que já
+  tinham nota (por isso a regular 2016 perdeu as de CN).
+- Causa dos 38 (hipótese, não conferida: o cache dos microdados não está neste contêiner): os 38 são candidatos da 2ª
+  aplicação, cuja nota não bate com o θ calculado. Suspeita: a D1 Q52 (CN) anulada, que o script tira do cálculo
+  (gabarito "X"); o Inep pode tê-la tratado de outro jeito. Isso afetaria a conferência das notas dos candidatos, não
+  a escala em si (k e m valem para o ano; os parâmetros b das provas do ano estão na mesma escala — inferência).
+
+**Outros anos (conferido nos arquivos gravados):**
+- Escalas boas hoje: todas as áreas de 2009, 2010, 2012, 2014-2016, 2020-2025. Todas correm o mesmo risco se o ano for
+  reimportado (por exemplo, ao incluir uma prova nova).
+- **Faltam** (área sem escala, `nota_equivalente: null` nas questões com parâmetro b): 2011 CN (regular e reaplicação),
+  2013 MT (regular e reaplicação), 2017 CH, CN e MT (regular e reaplicação), 2018 CN (regular e reaplicação), 2019 MT
+  (regular e reaplicação), 2016 CN só na 2ª aplicação D1 (45). Nesses anos a reaplicação também tem códigos, então a
+  mesma mistura pode ser a causa; não conferido.
+- 2024 LC: aceita com 1 candidato com erro de 8 pontos (dentro do limite de 0,5%). Não é defeito.
+
+**Conserto proposto (o mais simples):**
+1. `importar()` lê `N_escala_notas.json` se existir e **reaproveita** cada área já gravada (não estima de novo).
+   Só estima as áreas que faltam. Uma área já gravada nunca é apagada. Opção `--refazer-escala` para forçar o cálculo
+   novo, e mesmo assim, se o novo falhar, fica o antigo.
+2. A conferência por prova (`validar_prova`) continua: na 2016 2ª aplic. CN ela vai dizer se a escala da regular
+   reproduz as notas desses candidatos (se não reproduzir, aparece "ATENÇÃO" na saída, mas a nota equivalente é
+   gravada, porque depende só de k, m e b).
+3. Fica para depois (outro pedido, se a Roberta quiser): estimar as escalas que faltam (2011 CN, 2013 MT, 2017,
+   2018 CN, 2019 MT) só com os candidatos da regular.
+
+**Como preencher a CN da 2016 2ª aplic. D1 sem mexer na regular:** depois do conserto, `python3
+scripts/importar_microdados.py --ano 2016` (baixa os microdados de novo: o cache não está neste contêiner). A CN é
+reaproveitada de `2016_escala_notas.json`; os arquivos da regular são regravados iguais.
+**Como conferir:** `git status data/` e `git diff --stat data/enem/oficial/` devem mostrar só
+`2016_segunda_D1_CD2.json` (45 `nota_equivalente` preenchidas e `validacao_escala` com CN). Se aparecer
+`2016_escala_notas.json`, `2016_regular_*` ou `data/matrizes/enem2009.json` mudados, desfazer com `git checkout` desses
+arquivos e não gravar.
+
 ## Pendências abertas da back (a Roberta decide a ordem)
+- **PEDIDO DA CORREÇÃO, 22/12 (a Roberta mandou fazer agora): texto comum sem rótulo que fica só na 1ª questão, 1998-2008.**
+  Detalhes e lista em `problemas-front-back.md` (Back, item de 22/12) e `correcao.md` (registro 22/12, 2002). Casos
+  conhecidos não consertados: 2002 Q011 (precisa do texto "Nativas do Brasil…", acima do nº 10), Q032 (texto e tabela
+  da corvina, acima do nº 31), Q042 (texto do Calendário Muçulmano, acima do nº 41), Q061 (gráfico da atmosfera, com a
+  Q060). Já corrigidos à mão pela correção (não regravar): 2000 Q033 Q055, 2001 Q023. Pedido: consertar no script e
+  varrer 1998-2008 atrás de outros casos. Ao terminar, marcar "pronto" aqui.
 - ~~2010, questão inteira numa imagem / alternativas-imagem repetidas~~: feitos em 22/12 (consertos 8a e 8b), menos
   a reg. D2 Q095-ingles (edição à mão pedida à correção).
 - **Divisória recusada** (2011 D2 p. 4, 2013 PPL D2 p. 22, 2015 PPL D1 p. 28) e páginas sem divisória em 2011-2015

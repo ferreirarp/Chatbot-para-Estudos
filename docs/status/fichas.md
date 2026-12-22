@@ -258,6 +258,10 @@
      os cinco elementos cobrados hoje."
 - **Pedido da revisão (21/12/2026), 2000** — em `redacao_1998_2006.py`, `entender_o_tema`: "um menino de 13 anos vendendo
   balas no semáforo" → "um menino de 13 anos vendendo balas a motoristas numa esquina" (o texto 3 não fala em semáforo).
+- **Pedido da revisão (22/12/2026), ficha de questão 2014 regular D1 Q55, distrator B:** a ficha diz que "nenhum erro comum
+  de leitura explica bem" 17 280, mas a conta existe: 12 × 8 × 30 × **6** = 17 280 (usa a altura de 6 m no lugar das
+  4 pessoas). Sugestão: "17 280 = 12 × 8 × 30 × 6: usa a altura da instalação (6 m) no lugar do número de pessoas (4)."
+  Ajustar no lote dela (não editei o JSON). Marcar "pronto" aqui quando aplicar.
 - 2008: o tema é resumo nosso (a prova não tem tema escrito); o comentário diz isso. 2006: textos numerados 1-4 por nós.
 - Depois de gravar um comentário: `python3 scripts/redacao/empacotar.py` (atualiza `data/redacao/redacao.js`).
 
