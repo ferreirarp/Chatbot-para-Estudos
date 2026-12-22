@@ -22,7 +22,7 @@ página) está no git: `git show 3e3fe00:docs/status/revisao.md`.
     (2020 rea D1, 2021 rea D1, 2021 rea D2, 2025 reg D2; `.json` e `.js`) **não foram publicadas**.
   - **2015 inteiro revisado** (4 provas, 370 fichas; 18 e 19/12): auditor + amostra lida de 41, nada
     corrigido. Não publicado.
-  - **2014 em revisão** (regular D1 e D2 e reaplicação D1 feitas em 22/12; seção própria abaixo). Ainda não revisadas: 2009-2013 e 1998-2008.
+  - **2014 em revisão** (regular e reaplicação, D1 e D2, feitas em 22/12; seção própria abaixo). Ainda não revisadas: 2009-2013 e 1998-2008.
 - **Publicar:** só depois da revisão completa e com o sim da Roberta (CLAUDE.md). Nada desta sessão foi
   publicado desde 14/12 (página versão 76). O que espera o sim: as 4 provas acima, 2015 inteiro e os 43
   comentários de redação (a página ainda não tem tela de redação).
@@ -124,7 +124,12 @@ fichas pediu para olhar primeiro (`docs/status/fichas.md`, "Para a revisão olha
   Conferidos sem erro: Q11 (Rawls; a prova grafa "Hawls" e a ficha avisa), Q12, Q19 e Q89 (fontes que discordam do
   oficial ficaram fora dos recursos), Q47 (refração), Q19 atualidade (26,6% da população em municípios da zona
   costeira, IBGE, Atlas das Zonas Costeiras; conferido em busca), Q43 (mapa visto).
-- Faltam: reaplicação D2, terceira D1 e D2 (a Q148 da terceira D2 espera a sessão de correção).
+- **Reaplicação D2 (`2014_reaplicacao_D2_CD6`, 95 fichas): revisada, nada a corrigir.** Banco sem habilidade do INEP
+  (auditor sem o que comparar). Lidas 9 contra a questão (Q110, 112, 126, 128, 137, 140, 141, 160, 171; Q171 era o ponto
+  pedido: a fonte que dá A está fora dos recursos e a conta dá E, 20%). Figuras conferidas: Q110 (Banksy), Q137
+  (alternativas), Q141 (tabela e cardápios: 12,2 / 8,4 / 6,9 mg), Q160 (gráfico: 1,43 → 0,63, 56%), Q171 (tabela).
+  Títulos de recurso das Q108, 158, 168, 175 e 177: usam o nosso número da questão e o endereço certo; nada a mudar.
+- Faltam: terceira D1 e D2 (a Q148 da terceira D2 espera a sessão de correção).
 
 ## Pontos a conferir relatados nas revisões (não resolvidos; as fichas já registram)
 
