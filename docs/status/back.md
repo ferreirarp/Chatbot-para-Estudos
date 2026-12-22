@@ -263,6 +263,8 @@ Saída em `docs/status/listas/diagnostico_escalas_faltantes_2026-12-22.txt`. Res
   2011 CN e 2013 MT.
 - Recomendação mantida: deixar `nota_equivalente: null`. Caminhos restantes, mais caros: pedir os parâmetros ao Inep
   (Lei de Acesso à Informação) ou reestimar os parâmetros a partir das respostas (projeto grande, fora do escopo).
+- **22/12: a Roberta escolheu pedir ao Inep.** Rascunho pronto em `docs/status/pedido-inep-parametros.md` (ela envia
+  pelo Fala.BR). Quando chegar a resposta: rodar `--refazer-escala` com os parâmetros novos só nas áreas listadas.
 
 ## Pendências abertas da back (a Roberta decide a ordem)
 - **PEDIDO DA CORREÇÃO, 22/12 (a Roberta mandou fazer agora): texto comum sem rótulo que fica só na 1ª questão, 1998-2008.**
