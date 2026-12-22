@@ -28,7 +28,7 @@
 6. **PRONTO (22/12)** Pedido da sessão de revisão (22/12): 2014 3ª apl. D1 **Q052** (`2014-terceira-D1-CD3-Q052`), alternativa E grafada
    "I Al ₃" no banco; o certo é "AlI₃" (iodeto de alumínio; a ficha já usa AlI₃). Corrigir em `edicoes.json`; marcar
    "pronto" aqui.
-7. Aviso da back (22/12), decisão da Roberta de só avisar: 2016 2ª apl. D1 **Q52** (`2016-segunda-D1-CD2-Q052`, CN)
+7. **PRONTO (22/12): pedido ao front em `front.md`** Aviso da back (22/12), decisão da Roberta de só avisar: 2016 2ª apl. D1 **Q52** (`2016-segunda-D1-CD2-Q052`, CN)
    está "Anulado" no PDF e gravada como `anulada: true` sem gabarito, mas **o Inep a contou na nota com gabarito A**
    (conferido nos microdados: com A, a nota de 300 candidatos bate com erro máx 0,05; detalhes em `back.md`, seção
    "Escala de notas"). Ao conferir a 2016 2ª aplicação, decidir se a página mostra isso (ex.: "anulada; o Inep pontuou
@@ -336,5 +336,5 @@ Sugestão à redação (não bloqueia): 2001, `descricao` do texto 1 — "pousa 
   (`segunda_D1_CD2_Q070_ed1.png`). Demais 30 figuras e alternativas-imagem (Q050 óculos, Q066 tabelas) conferidas em
   folha de contato: certas. **Para a back**: Q055 (2 primeiras linhas) e Q090 (pergunta "A razão das massas M/m é")
   viraram figura, mesmo pedido de 2010. **Item 7 (Q052)**: a página mostra "Anulada pelo INEP / sem resposta
-  oficial"; dizer que o Inep pontuou como A exige mudança de front (anotado em `problemas-front-back.md`, Front);
-  decisão da Roberta pendente. Verificador: 585 antes e depois.
+  oficial"; dizer que o Inep pontuou como A exige mudança de front; **decisão da Roberta: pedir aviso ao
+  front** (pedido em `front.md` e `problemas-front-back.md`). Verificador: 585 antes e depois.

@@ -137,3 +137,13 @@ Pedido da dona. Montar **depois que todas as importações estiverem corrigidas*
   no trecho, sem espaço nem outro "+" dos lados, para não pegar "++"/"+++++" de verdade de 2006 Q036 e 2014 Q148).
   `indexar` (busca) e `textoCurto` tiram a marca. O Word já exportava `<u>`. Quem gera a marca: o extrator de
   1998-2008 (detalhes em `docs/status/back.md`). Testado com Playwright (2003 Q024); página publicada não mudou.
+
+## Pedido da correção (22/12/2026): aviso na questão anulada que o Inep pontuou (decisão da Roberta)
+- Questão: `2016-segunda-D1-CD2-Q052` (2016 2ª aplicação, CN). O caderno traz "Anulado" e o banco a grava com
+  `anulada: true` e sem gabarito, mas **o Inep a contou na nota com gabarito A** (conferido pela back nos microdados;
+  ver `back.md`, "Escala de notas").
+- Hoje a página mostra "Anulada pelo INEP" e "Questão anulada: sem resposta oficial." Pedido: mostrar um aviso curto,
+  por exemplo "Anulada no caderno; o Inep a contou na nota com gabarito A." O banco não muda.
+- Hoje não há campo para isso (`observacao` aparece como "Por que esta classificação"); se precisar de campo novo no
+  banco, combinar com a back. Pela ordem de trabalho, o front vem depois da publicação, salvo necessidade.
+- Ao fazer: marcar "pronto" aqui.
