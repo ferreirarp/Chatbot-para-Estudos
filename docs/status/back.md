@@ -7,8 +7,19 @@ Q49-50, 2002 Q10-11, Q31-32, Q41-42, Q60-61, 2003 Q20-21; detalhes no 1º item d
 **Sessão de 21-22/12 encerrada.** Pedido da correção de 21/12 (1998-2008 e 2010) feito e enviado (consertos 1-8,
 último commit 9bed04d). Nada em andamento, nada sem commit. Próximo passo da back: só quando a Roberta escolher um item
 de "Pendências abertas" (abaixo) ou chegar pedido novo. Verificador: 586 pendências (22/12).
-**22/12 (nova sessão back): escala de notas do `importar_microdados.py`: conserto feito e rodado na 2016 (CN da 2ª aplic.
-D1 preenchida)** (seção "Escala de notas" abaixo). Verificador: 586 antes e depois.
+**22/12, sessão nova (pedido da download): escala de notas do `importar_microdados.py`: ENCERRADO.** Nada em
+andamento, nada sem commit (último commit 460de26). Detalhes na seção "Escala de notas" abaixo. Em resumo:
+- Conserto: o script reaproveita a escala gravada de cada área e nunca apaga uma área (`--refazer-escala` força o
+  cálculo; se falhar, fica a antiga). Rodado na 2016: só `2016_segunda_D1_CD2.json` mudou (45 notas de CN).
+- Achado: a 2016 2ª aplic. D1 Q52 ("Anulado" no PDF) foi contada pelo Inep com gabarito A. Aviso deixado em
+  `correcao.md` (item 7); decisão da Roberta: só avisar, o script não muda.
+- Escalas que faltam (2011 CN, 2013 MT, 2017 CH/CN/MT, 2018 CN, 2019 MT): diagnóstico e investigação extra sem
+  conserto possível (parâmetros publicados não reproduzem as notas). **Decisão da Roberta: ficam sem nota
+  equivalente**; motivo no código (`SEM_ESCALA`) e no campo `sem_escala` dos arquivos de escala. Rascunho de pedido ao
+  Inep (`docs/status/pedido-inep-parametros.md`) guardado, sem uso.
+- Pedido à front registrado em `problemas-front-back.md` (Front, 22/12): trocar a mensagem "Ainda não calibrada" nessas
+  ~620 questões. A Roberta decide quando.
+- Verificador: 586 antes e depois. Próximo passo da back: nenhum; só quando chegar pedido novo.
 
 **PEDIDO DE 21/12 ATENDIDO (22/12/2026), pronto por ano** (detalhes nos consertos 1-8 abaixo; a correção confere e
 libera):
