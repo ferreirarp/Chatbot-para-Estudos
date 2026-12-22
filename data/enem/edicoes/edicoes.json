@@ -19169,10 +19169,25 @@
         "D": "III, pela relação área/capacidade de armazenamento de 2/3.",
         "E": "III, pela relação área/capacidade de armazenamento de 7/12."
       },
-      "alternativas_imagem": {}
+      "alternativas_imagem": {},
+      "blocos": [
+        {
+          "tipo": "texto",
+          "texto": "Uma empresa vende tanques de combustíveis de\nformato cilíndrico, em três tamanhos, com medidas\nindicadas nas figuras. O preço do tanque é diretamente\nproporcional à medida da área da superfície lateral do\ntanque. O dono de um posto de combustível deseja\nencomendar um tanque com menor custo por metro\ncúbico de capacidade de armazenamento."
+        },
+        {
+          "tipo": "figura",
+          "imagem": "data/enem/2010/img/blocos/regular_D2_CD7_Q153_f1.png",
+          "motivo": "figura"
+        },
+        {
+          "tipo": "texto",
+          "texto": "Qual dos tanques deverá ser escolhido pelo dono do\nposto? (Considere π ≅ 3)"
+        }
+      ]
     },
-    "atualizado": "2026-12-21",
-    "nota": "correção 21/12: alternativas conferidas no PDF (B-E eram recortes deslocados, com a fração de uma e o começo da outra)"
+    "atualizado": "2026-12-22",
+    "nota": "correção 21/12: alternativas conferidas no PDF (B-E eram recortes deslocados, com a fração de uma e o começo da outra) | 'π ~= 3' -> 'π ≅ 3' (como no PDF)"
   },
   "2010-regular-D2-CD7-Q152": {
     "campos": {
@@ -19691,5 +19706,33 @@
     },
     "atualizado": "2026-12-22",
     "nota": "correção 2010 (22/12): linha em branco no meio do título \"Vilhena descreveu… no / século XVIII…\" tirada"
+  },
+  "2010-regular-D2-CD7-Q095-ingles": {
+    "campos": {
+      "blocos": [
+        {
+          "tipo": "figura",
+          "imagem": "data/enem/2010/img/blocos/regular_D2_CD7_Q095_ingles_ed1.png",
+          "motivo": "figura"
+        },
+        {
+          "tipo": "texto",
+          "texto": "Disponível em: http://www.meganbergdesigns.com/andrill/iceberg07/postcards/index.html.\nAcesso em: 29 jul. 2010 (adaptado)."
+        },
+        {
+          "tipo": "texto",
+          "texto": "Os cartões-postais costumam ser\nutilizados por viajantes que desejam\nenviar notícias dos lugares que visitam\na parentes e amigos. Publicado no\nsite do projeto ANDRILL, o texto\nem formato de cartão-postal tem o\npropósito de"
+        }
+      ],
+      "alternativas": {
+        "A": "comunicar o endereço da nova sede do projeto nos Estados Unidos.",
+        "B": "convidar colecionadores de cartões-postais a se reunirem em um evento.",
+        "C": "anunciar uma nova coleção de selos para angariar fundos para a Antártica.",
+        "D": "divulgar às pessoas a possibilidade de receberem um cartão-postal da Antártica.",
+        "E": "solicitar que as pessoas visitem o site do mencionado projeto com maior frequência."
+      }
+    },
+    "atualizado": "2026-12-22",
+    "nota": "foto inteira do cartão-postal como figura (o script cortava a metade de baixo e levava o parágrafo da direita); crédito e parágrafo como texto; alt. B sem o espaço em 'cartões- postais'"
   }
 }

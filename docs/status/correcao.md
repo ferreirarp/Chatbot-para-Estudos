@@ -35,8 +35,7 @@
    "Escala de notas"). Ao conferir a 2016 2ª aplicação, decidir se a página mostra isso (ex.: "anulada; o Inep pontuou
    como A"); o script não muda.
 
-**Próximo passo exato:** `git pull` e seguir o item 4 (2010): **parte 1 (regular D1) feita em 22/12**; falta a parte 2
-(regular D2 inteiro, regravado pela back, e a edição à mão da Q095-inglês) e a parte 3 (2ª aplicação D1 Q010-Q012, Q052,
+**Próximo passo exato:** `git pull` e seguir o item 4 (2010): **partes 1 (regular D1) e 2 (regular D2) feitas em 22/12**; falta a parte 3 (2ª aplicação D1 Q010-Q012, Q052,
 Q060, T11; D2 alternativas e Q009 `apagar`). Dois pedidos à back de 22/12 (gabarito em verde; linha que virou figura) em
 `back.md`.
 1998-2008 está reconferido; a liberação desses anos depende da revisão e do sim da Roberta.
@@ -304,3 +303,12 @@ Sugestão à redação (não bloqueia): 2001, `descricao` do texto 1 — "pousa 
   (ver `back.md`): linha de texto que virou figura (reg. D1 Q053, Q067, Q073; 2ª apl. D2 Q168; minha edição da Q073
   foi desfeita pela regra dos 3 casos) e **gabarito marcado em verde** nas imagens do PDF "PV" (2013 regular D1, 52 de
   52 imagens, **já liberado**; 2010 2ª aplicação, todas; 3 recortes). Verificador: 586 antes e depois.
+- 22/12: **2010, parte 2 da reconferência (regular D2; não liberada).** Mesmo banco temporário. `comparar_pdf.py`:
+  só textos de figura e falsos alarmes (Q093-espanhol e Q126: texto-base dividido com a questão anterior; Q131
+  "fi elmente" partido no PDF; Q177 expoentes colados). `checar.py`: só "rótulo?" em fim de frase antes de figura.
+  "as homens" (Q132 D) está assim no PDF. Conferidas à vista as 16 questões mudadas pelo conserto 8a (painel PDF ×
+  figuras) e as outras 33 figuras do D2 (folha de contato): certas. Figuras baixas e largas (Q152, Q168, Q170) são
+  fórmulas e tabela; linhas em branco só depois de título. Corrigido à mão em `edicoes.json`: **Q095-inglês** foto
+  inteira do cartão-postal (`regular_D2_CD7_Q095_ingles_ed1.png`), crédito e parágrafo "Os cartões-postais
+  costumam ser ... tem o propósito de" como texto, alt. B "cartões-postais" sem espaço; **Q153** "π ~= 3" ->
+  "π ≅ 3" (único caso em 2010). Verificador: 586 antes e depois.
