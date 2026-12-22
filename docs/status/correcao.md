@@ -29,8 +29,8 @@
    gabarito A (oficial) → **E** (só a malha E dá 1 quadrado O e 5 N); ao aplicar, marcar "pronto" aqui.
 
 **Próximo passo exato:** `git pull`. **2002 parada** à espera da Roberta: as 4 questões sem o texto comum (Q011, Q032,
-Q042, Q061) vão para a back (script) ou são feitas à mão como 2000 Q033/Q055 e 2001 Q023? (registro de 22/12 e
-`problemas-front-back.md`, Back). Depois, reconferir **2003** do mesmo jeito (`comparar_pdf.py`, começo de cada
+Q042, Q061) e a 2003 Q021 foram pedidas à back (sessão nova, 22/12; item 1 das pendências em `back.md`): quando ela
+marcar "pronto", reconferir 2002 e a 2003 Q021. Enquanto isso, reconferir **2004** do mesmo jeito (`comparar_pdf.py`, começo de cada
 enunciado, folhas de contato com `docs/status/listas/folha_inteiras.py`, varredura de caracteres; ao fim verificador,
 registro, commit e push, e parar).
 
@@ -230,3 +230,12 @@ Sugestão à redação (não bloqueia): 2001, `descricao` do texto 1 — "pousa 
   disse em 21/12), Q032 (texto e tabela da corvina, acima do nº 31), Q042 (texto do Calendário Muçulmano, acima do
   nº 41), Q061 (gráfico da atmosfera, com a Q060). São 4 numa prova (7 com 2000-2001): pela regra, vão para a back;
   registrado em `problemas-front-back.md` (Back). Não corrigidas à mão. Verificador: 586 antes e depois.
+- 22/12: a Roberta mandou o caso do texto comum para a back; abri uma sessão nova de back com o pedido (item 1 das
+  pendências em `back.md`).
+- 22/12: **2003 reconferida (não liberada).** Banco temporário com 2003; `comparar_pdf.py 2003 2003`: Q011 (poema do
+  T10 contado fora do trecho), Q020 "1000c" e Q036 "106" (sobrescrito perdido no texto escondido, já registrado).
+  31 imagens inteiras completas. Textos de apoio: T04 (texto + gráfico), T10 (estrofes agora certas: consertado pela
+  back), T24, T57 (crédito agora como texto: consertado). `checar.py 2003` e varredura de caracteres: nada.
+  **Achados (registrados, não corrigidos à mão):** Q021 precisa do texto do botulismo, que está só na Q020 (para a
+  back, junto com 2002); a Q024 pergunta pelo "trecho sublinhado" e o sublinhado some no T24 (front e back:
+  `problemas-front-back.md`). Q023, Q030, Q041 se leem sozinhas. Verificador: 586 antes e depois.
