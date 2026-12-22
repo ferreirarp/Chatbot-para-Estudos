@@ -260,7 +260,12 @@ arquivos e não gravar.
   2002 Q031 e Q060, 2003 Q020. Gravado só onde o repositório era igual à saída antiga e sem edição em `edicoes.json`.
   Banco temporário de 2002 gerado e desfeito: T10/T31/T41/T60 chegam ligados às questões. Verificador: 586 antes, 586
   depois.
-  Visto de passagem (não consertado): 2005 Q024, imagem com o título do gráfico ("Produção de grãos") cortado no topo.
+  **2005 Q024 (título do gráfico "Produção de grãos" cortado no topo): PRONTO (22/12, pedido da Roberta).**
+  `ajustar_bordas()` em `extrair_prova_antiga.py`: no 1º pedaço, imagem que começa até 20 pt acima da borda, com o centro
+  dentro do pedaço e nada visível entre o topo dela e a borda, entra inteira (o gráfico começava 9 pt acima do "24").
+  Antes × depois 1998-2008: todos os JSON iguais; mudaram só 2 imagens inteiras, conferidas à vista e gravadas (sem
+  edição em `edicoes.json`): 2005 Q024 (título inteiro) e 2005 Q015 (moldura de cima da tirinha, que saía cortada).
+  Verificador: 586.
 - ~~2010, questão inteira numa imagem / alternativas-imagem repetidas~~: feitos em 22/12 (consertos 8a e 8b), menos
   a reg. D2 Q095-ingles (edição à mão pedida à correção).
 - **Divisória recusada** (2011 D2 p. 4, 2013 PPL D2 p. 22, 2015 PPL D1 p. 28) e páginas sem divisória em 2011-2015

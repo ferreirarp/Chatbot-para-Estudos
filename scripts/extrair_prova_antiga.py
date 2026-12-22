@@ -663,6 +663,22 @@ def ajustar_bordas(pdf, q: dict) -> dict:
             continue
         cima = min(o["top"] for o in dentro)
         topo = max([t, cima - 1.5] + [fb + 0.1 for ft, fb in linhas_fio if fb <= cima])
+        if i == 0:
+            # Imagem da própria questão que começa um pouco acima do número (2005 Q024: o gráfico começa 9 pt
+            # acima do "24" e saía com o título cortado). Conta se começa até 20 pt acima da borda, tem o
+            # centro dentro do pedaço e não há nada visível (letra ou desenho) entre o topo dela e a borda,
+            # na largura do pedaço: assim não pega conteúdo da questão de cima (1998 Q018).
+            for im in pg.images:
+                if not (t - 20 <= im["top"] < t - 0.1 and x0 <= (im["x0"] + im["x1"]) / 2 <= x1
+                        and t <= (im["top"] + im["bottom"]) / 2 <= b):
+                    continue
+                faixa = (x0, im["top"] - 1.5, x1, t)
+                outros = [o for o in list(pg.chars) + graficos if o is not im and E._intersecta(o, faixa)
+                          and (o.get("text") or "x").strip()
+                          and not (E._intersecta(o, (im["x0"], im["top"], im["x1"], im["bottom"]))
+                                   and o["top"] >= im["top"] - 0.1)]
+                if not outros:
+                    topo = min(topo, im["top"] - 1.5)
         fundo = max(o["bottom"] for o in dentro)
         # só desce além do corte quando o conteúdo passa dele (descida das letras), e no mínimo possível
         pe = min(b + 1.8, fundo + 0.3) if fundo > b else min(b, fundo + 1.5)
