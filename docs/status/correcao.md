@@ -1,7 +1,7 @@
 # Situação: sessão correção (ENEM 2)
 
 ## RESUMO PARA RETOMAR (22/12/2026; ler antes de continuar)
-**Estado:** nada publicado (só com a revisão completa e o sim da Roberta). Verificador 22/12: 586 pendências (588 em 21/12). 1998, 1999 e 2000 reconferidas em 22/12. Liberados no banco: 2009 regular D1/D2 e
+**Estado:** nada publicado (só com a revisão completa e o sim da Roberta). Verificador 22/12: 586 pendências (588 em 21/12). 1998-2001 reconferidas em 22/12. Liberados no banco: 2009 regular D1/D2 e
 2011-2026. **Não liberados:** 1998-2008 e 2010 (4 cadernos), todos já conferidos uma vez. A back atendeu o pedido de
 21/12 (`back.md`, "PEDIDO DE 21/12 ATENDIDO", 22/12) e regravou a extração desses anos. O que sobrou para a back está em
 `problemas-front-back.md` (Back, item de 22/12). A sessão de consertos da back foi arquivada; não há resposta a esperar.
@@ -14,26 +14,24 @@
   2005 Q026 Q046; 2006 Q049; 2007 Q048; 2008 Q006). Não liberadas.
 
 **Pela metade / falta fazer (correção):**
-1. Reconferir 1998-2008 depois dos consertos da back (**1998, 1999 e 2000 feitas em 22/12**; falta 2001-2008) (extração regravada em 21-22/12: textos de apoio comuns,
+1. Reconferir 1998-2008 depois dos consertos da back (**1998-2001 feitas em 22/12**; falta 2002-2008) (extração regravada em 21-22/12: textos de apoio comuns,
    Symbol de 1999, pé das imagens, aspas, poemas, créditos). Edições à mão antigas continuam valendo.
 2. À mão, agora possível pelo `edicoes.json` (a back passou a aceitar id de texto de apoio e `"apagar": true`):
    ~~1998 T31, 1999 T03 e T24~~ (feitos 22/12); 2010 2ª apl. D2 Q9 →
    `"2010-reaplicacao-D2-CD7-Q009": {"apagar": true, "motivo": "..."}`; 2010 2ª apl. D1 T11 (2ª linha do título
    "NO BRASIL 1980-2008" no topo da figura).
-3. Decidir com a Roberta: 2001 Q016 (minha edição repete o gráfico que agora está no T16: apagar a edição?);
-   2001 Q016, 2005 Q026 (a back não regravou a imagem inteira por causa da edição à mão). 2000 Q047 resolvida em 22/12
-   (imagem refeita do PDF, como a 1999 Q041); na 2001 e 2005 o mesmo caminho serve.
+3. 2005 Q026: a back não regravou a imagem inteira por causa da edição à mão; ver na reconferência de 2005 (2000 Q047
+   e 2001 Q016 resolvidas em 22/12: imagem refeita do PDF / edição antiga retirada).
 4. 2010: conferir de novo o que a back regravou em 22/12 (reg. D1 Q075 Q082; reg. D2 inteiro; 2ª apl. D1 Q010-Q012,
    Q052, Q060; alternativas da 2ª apl. D2) e fazer à mão a reg. D2 **Q095-ingles** (pedido da back: foto inteira do
    cartão-postal como figura + parágrafo "Os cartões-postais costumam ser ... tem o propósito de" como texto).
 5. Pedido da sessão de fichas (21/12), decisão da Roberta: 2014 3ª apl. D2 **Q148** (`2014-terceira-D2-CD6-Q148`)
    gabarito A (oficial) → **E** (só a malha E dá 1 quadrado O e 5 N); ao aplicar, marcar "pronto" aqui.
 
-**Próximo passo exato:** `git pull` e reconferir **2001** do mesmo jeito que 1998-2000 (registros de 22/12 no fim):
-folhas de contato (`docs/status/listas/folha_inteiras.py`, duas colunas), pé cortado (back), T16 novo (gráfico de
-pizza das Q16-Q17), começo de cada enunciado para achar questão que depende do texto de outra (como 2000 Q033 e Q055),
-`comparar_pdf.py 2001 2001` num banco temporário. Item 3: Q016 (decidir com a Roberta ou refazer a imagem). Ao fim:
-verificador, registro, commit e push, e parar.
+**Próximo passo exato:** `git pull` e reconferir **2002** do mesmo jeito que 1998-2001 (registros de 22/12 no fim):
+`comparar_pdf.py 2002 2002` num banco temporário, começo de cada enunciado (questão que depende de texto/figura de
+outra, leiaute "acima"), folhas de contato (`docs/status/listas/folha_inteiras.py`), textos de apoio, varredura de
+caracteres. Ao fim: verificador, registro, commit e push, e parar.
 
 **Para conferir um ano não liberado:** acrescentar `<ano>/<arquivo>` em `data/enem/provas_liberadas.txt`, rodar
 `python3 scripts/gerar_banco.py` e o comparador; antes do commit, `git checkout data/enem/provas_liberadas.txt
@@ -215,3 +213,12 @@ Sugestão à redação (não bloqueia): 2001, `descricao` do texto 1 — "pousa 
   tabela + questão 55, `..._Q055_ed1.png`); **Q032** aspas simples "‗…‘" → "‘…’" (único caso em 1998-2008);
   **Q047** imagem inteira refeita só com a Q047 (`..._Q047_ed1.png`, chave `imagem`; tirava o texto do flúor da Q048
   e cortava a última linha). `checar.py 2000`: nada. Verificador: 586 antes e depois. Não testado na página.
+- 22/12: **2001 reconferida depois dos consertos da back (não liberada).** Banco temporário com 2001; `comparar_pdf.py
+  2001 2001`: só texto da própria questão acima do número e janelas vizinhas (ex.: nomes do gráfico da Q015). 36
+  imagens inteiras completas, pé sem corte. T16 (gráfico de pizza, Q16-Q17) certo. Corrigido em `edicoes.json` (data
+  2026-12-22): **Q023** imagem inteira nova (esquema do ciclo do enxofre, acima do nº 22, + questão 23,
+  `regular_D1_CD1_Q023_ed1.png`) e enunciado com o texto do esquema ("as substâncias indicadas no esquema");
+  **Q016**: retirada a minha edição de 21/12 (lista dos rótulos do gráfico no enunciado), que ficou repetida depois do
+  T16; a extração nova está limpa e a imagem inteira completa. Q050 ("podem também resultar") lida inteira: tem
+  texto e tabela próprios (fica). `checar.py 2001` e varredura de caracteres: nada. Verificador: 586 antes e depois.
+  Não testado na página.
