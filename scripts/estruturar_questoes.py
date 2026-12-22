@@ -48,6 +48,10 @@ CREDITO_FORA = False
 # 1998-2008 (também ligado por extrair_prova_antiga.py): traço que encosta, na mesma altura, em outro traço
 # é borda de célula de tabela, não traço de fração (2007 T23: "38.962" sobre "20, n.º 5," do crédito)
 FIO_DE_TABELA_NAO_E_FRACAO = False
+# 1998-2008 (ligado por extrair_prova_antiga.py): poemas. Número de verso da margem entra na linha dele, duas
+# colunas saem uma depois da outra, linha em branco só onde há espaço maior (estrofe) e moldura de traços finos
+# em volta de texto não é figura (2003 T10, 2004 T20/T26, 2005 T01/T20/T58, 2006 T05, 2007 T27, 2008 T12)
+POEMA_ANTIGO = False
 RE_CREDITO = re.compile(r"adapta|Fonte:|Dispon[ií]vel|Acesso em|Internet:|\bIn:|Minist[ée]rio|[,/]\s?(?:19|20)\d{2}\b"
                         r"|\bvol\.|n\.\s?º|\bp\.\s?\d|\bpp\.\s?\d")
 
@@ -438,11 +442,14 @@ def _conteudo(pg, ip, caixa, faixas_cab, revisar):
     chars_reg = [c for c in pg.chars if ex._intersecta(c, r) and c["text"].strip()]
     linhas = [ln for ln in _linhas(pg, r)
               if not all(ex.fonte_de_alternativa(c["fontname"]) for c in ln["chars"])]
+    numerado = POEMA_ANTIGO and _numeros_de_verso(linhas)
     objetos = [_caixa(im, r) for im in pg.images if ex._fracao_dentro(im, r) >= 0.3]
     centro_dentro = lambda o: r[0] <= (o["x0"] + o["x1"]) / 2 <= r[2] and r[1] <= (o["top"] + o["bottom"]) / 2 <= r[3]
     sep = ex.separadores(pg)  # traços do separador de fim de questão (2013-2014)
     vetores = [o for o in pg.lines + pg.rects + pg.curves
                if centro_dentro(o) and not _decorativo(o, r, chars_reg, faixas_cab, ip) and id(o) not in sep]
+    if POEMA_ANTIGO:
+        vetores = _sem_moldura(vetores, pg, chars_reg)
     # seta de vetor: traço curto (e a ponta) logo acima de uma letra -> f⃗
     setas = set()
     for o in vetores:
@@ -659,6 +666,13 @@ def _conteudo(pg, ip, caixa, faixas_cab, revisar):
     # 2ª passada: o resto é texto
     anterior = None  # linha de texto logo acima (sem figura no meio)
     tops_fig = [t for t, tipo, _d in itens if tipo == "figura"]
+    if POEMA_ANTIGO:
+        livres = [ln for ln in linhas if not ln.get("usada")]
+        ordem = _colunas(livres)
+        normais = [ln for ln in livres if tam_reg and statistics.median(c["size"] for c in ln["chars"]) >= tam_reg * 0.95]
+        curtas = sum(ln["x1"] < bloco_x1 - 0.15 * (bloco_x1 - bloco_x0) for ln in normais)
+        if numerado or ordem is not None or (len(normais) >= 4 and curtas >= 0.6 * len(normais)):
+            return sorted(itens + _versos(ordem or [(ln["top"], ln) for ln in livres], tops_fig), key=lambda t: t[0])
     for ln in linhas:
         if ln.get("usada"):
             continue
@@ -692,6 +706,140 @@ def _conteudo(pg, ip, caixa, faixas_cab, revisar):
         anterior = {"ln": ln, "centro": centro, "i": len(itens), "texto": texto}
         itens.append((ln["top"], "linha", texto))
     return sorted(itens, key=lambda t: t[0])
+
+
+def _sem_moldura(vetores, pg, chars_reg):
+    """Tira de vetores a moldura de um quadro só de texto: traços finos ligados entre si, todos na borda de um
+    retângulo que tem letras dentro e nenhum outro desenho (2004 T20 e T26: poema em quadro virava figura)."""
+    fino = lambda o: min(o["x1"] - o["x0"], o["bottom"] - o["top"]) <= 1.5
+    finos = [o for o in vetores if fino(o)]
+    grupos = []
+    for o in finos:  # agrupa os traços que se encostam
+        toca = [g for g in grupos if any(o["x0"] <= q["x1"] + 1.5 and q["x0"] <= o["x1"] + 1.5
+                                         and o["top"] <= q["bottom"] + 1.5 and q["top"] <= o["bottom"] + 1.5 for q in g)]
+        novo = [o] + [q for g in toca for q in g]
+        grupos = [g for g in grupos if not any(g is h for h in toca)] + [novo]
+    fora = set()
+    for g in grupos:
+        x0, x1 = min(o["x0"] for o in g), max(o["x1"] for o in g)
+        t0, t1 = min(o["top"] for o in g), max(o["bottom"] for o in g)
+        if x1 - x0 < 50 or t1 - t0 < 30:
+            continue
+        borda = lambda o: o["x1"] <= x0 + 2 or o["x0"] >= x1 - 2 or o["bottom"] <= t0 + 2 or o["top"] >= t1 - 2
+        dentro = lambda o: x0 + 2 < (o["x0"] + o["x1"]) / 2 < x1 - 2 and t0 + 2 < (o["top"] + o["bottom"]) / 2 < t1 - 2
+        ids = {id(o) for o in g}
+        # quadro isolado: nenhum outro desenho dentro nem a menos de 10 pt (o quadro de baixo de uma tabela dupla,
+        # 1998 T22, continua figura)
+        perto = lambda o: o["x0"] < x1 + 10 and o["x1"] > x0 - 10 and o["top"] < t1 + 10 and o["bottom"] > t0 - 10
+        if (all(borda(o) for o in g) and sum(dentro(c) for c in chars_reg) >= 20
+                and not any(perto(o) for o in pg.lines + pg.rects + pg.curves + pg.images if id(o) not in ids)):
+            fora |= ids
+    return [o for o in vetores if id(o) not in fora]
+
+
+def _numeros_de_verso(linhas) -> bool:
+    """Número de verso/linha na margem esquerda (letra menor, outra linha de base: vinha como linha própria no meio
+    do poema, 2008 T12 e 2006 T05) vai para a linha de texto à direita dele, em ln["num"]. Pelo menos 2 números."""
+    if not linhas:
+        return False
+    tam = statistics.median(c["size"] for ln in linhas for c in ln["chars"])
+    meio = lambda ln: (ln["top"] + ln["bottom"]) / 2
+    nums = [ln for ln in linhas if re.fullmatch(r"\d{1,3}", ln["texto"])
+            and statistics.median(c["size"] for c in ln["chars"]) < tam * 0.85]
+    pares = []
+    for n in nums:
+        alvos = [ln for ln in linhas if ln not in nums and ln["x0"] > n["x1"] + 2 and abs(meio(ln) - meio(n)) < 3]
+        if alvos:
+            pares.append((n, min(alvos, key=lambda ln: (round(abs(meio(ln) - meio(n))), ln["x0"]))))
+    if len(pares) < 2:
+        return False
+    for n, alvo in pares:
+        alvo["num"] = n["texto"]
+        linhas.remove(n)
+    return True
+
+
+def _colunas(livres):
+    """Poema em duas colunas (2005 T01, T20, T58; 2007 T27): versos na mesma altura vinham juntos numa linha.
+    Acha o corredor entre as colunas (o ponto coberto por mais vãos de 10 pt ou mais) e, em cada sequência de
+    linhas que não atravessam o corredor (com 3 ou mais linhas partidas por ele), põe a coluna da esquerda
+    inteira e depois a da direita. Devolve [(chave de ordem, linha)] ou None se não há colunas."""
+    vaos = []
+    for ln in livres:
+        cs = sorted(ln["chars"], key=lambda c: c["x0"])
+        vaos += [(a["x1"], b["x0"]) for a, b in zip(cs, cs[1:]) if b["x0"] - a["x1"] >= 10]
+    if len(vaos) < 3:
+        return None
+    pts = sorted({v for par in vaos for v in par})
+    n, xc = max(((sum(a <= (p + q) / 2 <= b for a, b in vaos), (p + q) / 2) for p, q in zip(pts, pts[1:])),
+                default=(0, 0))
+    if n < 3:
+        return None
+
+    def partes(ln):
+        e = [c for c in ln["chars"] if (c["x0"] + c["x1"]) / 2 < xc]
+        d = [c for c in ln["chars"] if (c["x0"] + c["x1"]) / 2 >= xc]
+        if e and d:
+            # partida só com vão de verdade no corredor (o espaço entre palavras de uma linha corrida é menor)
+            if min(c["x0"] for c in d) - max(c["x1"] for c in e) < 5:
+                return "X", None, None
+            return "S", e, d
+        return ("L", e, None) if e else ("R", None, d)
+
+    def pedaco(ln, cs, com_num):
+        cs = sorted(cs, key=lambda c: c["x0"])
+        novo = {k: v for k, v in ln.items() if com_num or k != "num"}
+        novo.update(chars=cs, texto="".join(c["text"] for c in cs), x0=min(c["x0"] for c in cs),
+                    x1=max(c["x1"] for c in cs), top=min(c["top"] for c in cs), bottom=max(c["bottom"] for c in cs))
+        return novo
+
+    ordem, corrida, achou = [], [], False
+
+    def fecha():
+        nonlocal achou
+        # coluna da esquerda só de rótulos curtos ("Proposta 1:", 1998 T37) é quadro de itens, não poema
+        esq_txt = ["".join(c["text"] for c in e) for k, _ln, e, _d in corrida if k == "S"]
+        if len(esq_txt) >= 3 and statistics.median(len(s) for s in esq_txt) >= 12:
+            achou = True
+            esq = [pedaco(ln, e, True) for k, ln, e, d in corrida if e]
+            dir_ = [pedaco(ln, d, False) for k, ln, e, d in corrida if d]
+            base = corrida[0][1]["top"]
+            ordem.extend((base + i * 1e-3, ln) for i, ln in enumerate(esq + dir_))
+        else:
+            ordem.extend((ln["top"], ln) for _k, ln, _e, _d in corrida)
+        corrida.clear()
+
+    for ln in sorted(livres, key=lambda l: l["top"]):
+        k, e, d = partes(ln)
+        if k == "X":
+            fecha()
+            ordem.append((ln["top"], ln))
+        else:
+            corrida.append((k, ln, e, d))
+    fecha()
+    return ordem if achou else None
+
+
+def _versos(ordem, tops_fig):
+    """Itens de texto de um poema: uma linha por verso, número do verso na frente; linha em branco só onde o
+    espaço até a linha de cima é maior que o comum (estrofe), na volta para o alto (2ª coluna) ou depois de figura."""
+    vaos = [b["top"] - a["bottom"] for (_x, a), (_y, b) in zip(ordem, ordem[1:]) if b["top"] - a["bottom"] >= -2]
+    comum = statistics.median(vaos) if vaos else 0.0
+    itens, ant = [], None
+    for chave, ln in ordem:
+        texto, _ = _texto_linha(ln)
+        if ln.get("num"):
+            texto = f"{ln['num']} {texto}"
+        if ant is not None:
+            vao = ln["top"] - ant["bottom"]
+            figura = any(ant["bottom"] <= t <= ln["top"] for t in tops_fig)
+            # troca de letra pequena (crédito) para a normal: começa outro texto (2007 T27: "Gonçalves Dias." / "Macunaíma")
+            tam = lambda l: statistics.median(c["size"] for c in l["chars"])
+            if figura or vao < -2 or vao > comum + 0.4 * (ln["bottom"] - ln["top"]) or tam(ant) < 0.85 * tam(ln):
+                texto = "\n" + texto
+        ant = ln
+        itens.append((chave, "linha", texto))
+    return itens
 
 
 def _tirar_credito(pg, c, linhas, tam_reg) -> bool:
@@ -1324,6 +1472,11 @@ def gravar_textos_base(pdf, ano: int, aplicacao: str, dia: int, caderno: int, pa
             numeradas = sum(bool(re.match(r"^\d{1,3}\s", l)) for l in ls)
             if len(ls) >= 5 and numeradas >= 0.6 * len(ls):
                 b["estilo"] = "linhas"
+            elif POEMA_ANTIGO:
+                # poema numerado de 3 em 3 (1, 4, 7...): números em ordem crescente bastam
+                nums = [int(m.group(1)) for m in (re.match(r"^(\d{1,3})\s", l) for l in ls) if m]
+                if len(nums) >= 2 and nums == sorted(set(nums)) and nums[-1] <= len(ls) + 1:
+                    b["estilo"] = "linhas"
         # linhas sem número antes da linha 1 (título, subtítulo) viram blocos próprios
         novos = []
         for b in blocos:
@@ -1335,6 +1488,11 @@ def gravar_textos_base(pdf, ano: int, aplicacao: str, dia: int, caderno: int, pa
                     if i > 1:
                         novos.append({"tipo": "texto", "estilo": "centro", "texto": " ".join(ls[1:i])})
                     b = dict(b, texto="\n".join(ls[i:]))
+                # crédito depois da última estrofe numerada fica fora das linhas numeradas
+                cauda = b["texto"].rsplit("\n\n", 1)
+                if POEMA_ANTIGO and len(cauda) == 2 and not re.search(r"(?m)^\d{1,3}\s", cauda[1]):
+                    novos.append(dict(b, texto=cauda[0]))
+                    b = {"tipo": "texto", "texto": cauda[1]}
             novos.append(b)
         blocos = [b for b in novos if b["tipo"] != "texto" or b["texto"]]
         bases[tid] = {"id": tid, "questoes": [a0, a1], "blocos": blocos,

@@ -59,7 +59,18 @@ linhas em branco); 7. detalhes de texto (aspas 2000, hífen+espaço, espaço em 
   T30/T35/T48; 13 figuras regravadas (mesmos nomes), nenhuma apagada. Questões (JSON) de 1998-2008 iguais; 2010
   regular D1 igual ao commit anterior. Conferidas à vista as 13 figuras (topo e pé). Verificador: 587 antes e depois.
   Fica na figura: crédito que é parte do desenho (ex.: "Fonte: Ministério da Saúde/SUS" dentro do gráfico da 2008 T48).
-- 6 a 8: a fazer.
+- **6 PRONTO (22/12):** poemas (1998-2008). `estruturar_questoes.py`: `POEMA_ANTIGO` (desligado por padrão; ligado
+  só em `extrair_prova_antiga.py`) com `_numeros_de_verso` (número da margem vai para a frente do verso), `_colunas`
+  (coluna da esquerda inteira, depois a da direita), `_versos` (linha em branco só onde o espaço vertical é maior, na
+  volta para a 2ª coluna ou depois de crédito) e `_sem_moldura` (quadro isolado só de texto não é figura); em
+  `gravar_textos_base`, poema numerado de 3 em 3 ganha `estilo: "linhas"` e o crédito vira bloco próprio. Mudaram 10
+  textos de apoio: 2003 T10, 2004 T20 e T26 (agora texto; figuras `T20_f1` e `T26_f1` apagadas, sem outras
+  referências), 2005 T01, T20, T58, 2006 T05, 2007 T27, 2008 T12 e 1998 T31 (saíram 2 linhas em branco soltas da
+  lista "Bases nitrogenadas"). Questões (JSON) e demais imagens de 1998-2008 iguais; 2010 regular D1 igual.
+  Conferidos no PDF os espaços de 2005 T20 e T58 (as linhas em branco seguem o original, mesmo onde o poema não tem
+  estrofe). Verificador: 587 antes e depois. Fora: 2006 Q008 e a linha vazia no estilo "linhas" (Front, registrados
+  em `problemas-front-back.md`).
+- 7 e 8: a fazer.
 
 **Estado (antes do pedido acima):** nenhum pedido aberto da correção. Tudo commitado e enviado. Nada publicado (só com a revisão completa e o
 sim da Roberta). Verificador (`python3 scripts/manutencao.py --so-verificar`): **593 pendências**, estável.

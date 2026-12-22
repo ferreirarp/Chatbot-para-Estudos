@@ -31,6 +31,15 @@ certos (→, ≤, ×, ↑): `regular_D1_CD1_Q009/Q025/Q035/Q056/Q057.png`, `bloc
 `blocos/regular_D1_CD1_T14_f2.png` (quadro dos indicadores, usado pela Q014). Nomes iguais; nada apagado. Ainda faltam
 em 1999 a linha separadora no pé (conserto 4).
 
+**AVISO DA BACK (22/12/2026) — conserto 6 feito (poemas):** regravados os `regular_D1_CD1_textos_base.json` de
+1998, 2003, 2004, 2005, 2006, 2007 e 2008. Mudaram: 2003 T10 (estrofes), 2004 T20 e T26 (o poema do quadro agora é
+texto, com o crédito; as figuras `T20_f1` e `T26_f1` foram apagadas), 2005 T01, T20 e T58 (coluna da esquerda inteira
+e depois a da direita), 2006 T05 e 2008 T12 (número do verso na frente da linha, estilo "linhas"; o crédito virou bloco
+próprio), 2007 T27 (as duas colunas do "Canto do guerreiro"; a linha em branco solta do Macunaíma saiu) e 1998 T31
+(saíram 2 linhas em branco soltas da lista "Bases nitrogenadas"). As linhas em branco seguem o espaço do PDF: em 2005
+T20 e T58 o PDF tem intervalos onde o poema original não tem estrofe, e eles ficaram. Nenhuma questão mudou. 2006 Q008
+(número na margem) depende da página: registrado em `problemas-front-back.md` (Front).
+
 **AVISO DA BACK (21/12/2026) — conserto 5 feito (crédito fora da figura, textos de apoio):** o crédito que ficava
 dentro da imagem agora é texto, logo abaixo (ou acima) da figura, em 12 textos de apoio: 2003 T57, 2005 T17, 2006
 T56, 2007 T23, T35, T45, T58, 2008 T01, T22, T30, T35, T48. Regravados `data/enem/<ano>/regular_D1_CD1_textos_base.json`
