@@ -22,7 +22,7 @@ página) está no git: `git show 3e3fe00:docs/status/revisao.md`.
     (2020 rea D1, 2021 rea D1, 2021 rea D2, 2025 reg D2; `.json` e `.js`) **não foram publicadas**.
   - **2015 inteiro revisado** (4 provas, 370 fichas; 18 e 19/12): auditor + amostra lida de 41, nada
     corrigido. Não publicado.
-  - **2014 em revisão** (regular D1 e D2 feitas em 22/12; seção própria abaixo). Ainda não revisadas: 2009-2013 e 1998-2008.
+  - **2014 em revisão** (regular D1 e D2 e reaplicação D1 feitas em 22/12; seção própria abaixo). Ainda não revisadas: 2009-2013 e 1998-2008.
 - **Publicar:** só depois da revisão completa e com o sim da Roberta (CLAUDE.md). Nada desta sessão foi
   publicado desde 14/12 (página versão 76). O que espera o sim: as 4 provas acima, 2015 inteiro e os 43
   comentários de redação (a página ainda não tem tela de redação).
@@ -117,7 +117,14 @@ fichas pediu para olhar primeiro (`docs/status/fichas.md`, "Para a revisão olha
   atualidades Q117 (cordel no Iphan, 2018), Q123 (choro no Iphan; samba de roda na Unesco), Q129 (forró no Iphan),
   Q152 (Marco do Saneamento, 90% de esgoto até 2033), todas de conhecimento geral, sem busca. Q128: o banco traz
   "E quando em muitos a não pulsar"; o PDF do INEP traz o mesmo texto (conferido), então nada a corrigir no banco.
-- Faltam: reaplicação D1 e D2, terceira D1 e D2 (a Q148 da terceira D2 espera a sessão de correção).
+- **Reaplicação D1 (`2014_reaplicacao_D1_CD3`, 90 fichas): revisada.** Banco sem habilidade do INEP nesta prova: o
+  auditor não tem o que comparar (0 de 90 com habilidade) e a regra 10 não se aplica. Lidas 13 contra a questão
+  (Q11, 12, 19, 25, 27, 41, 43, 47, 52, 55, 56, 75, 89; Q11, 12, 19, 47 e 89 eram os pontos pedidos). **1 ajuste
+  pedido** à sessão de fichas: Q41, atualidade sobre barcos solares no transporte escolar, não confirmada em busca.
+  Conferidos sem erro: Q11 (Rawls; a prova grafa "Hawls" e a ficha avisa), Q12, Q19 e Q89 (fontes que discordam do
+  oficial ficaram fora dos recursos), Q47 (refração), Q19 atualidade (26,6% da população em municípios da zona
+  costeira, IBGE, Atlas das Zonas Costeiras; conferido em busca), Q43 (mapa visto).
+- Faltam: reaplicação D2, terceira D1 e D2 (a Q148 da terceira D2 espera a sessão de correção).
 
 ## Pontos a conferir relatados nas revisões (não resolvidos; as fichas já registram)
 

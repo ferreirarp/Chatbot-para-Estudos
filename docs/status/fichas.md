@@ -272,6 +272,10 @@
 - **Pedido da revisão (22/12/2026), ficha de questão 2014 regular D2 Q141, distrator B:** diz "L tem a maior nota isolada
   (39 em matemática)", mas N tem 40 (direito) e P tem 41 (informática); a própria ficha diz em E que P tem a maior nota.
   Sugestão: "L tem a maior nota de matemática (39), mas mediana 33,5." Ajustar no lote dela; marcar "pronto" aqui.
+- **Pedido da revisão (22/12/2026), ficha de questão 2014 reaplicação D1 Q41, `atualidades`:** "...inclusive para
+  transporte escolar em comunidades ribeirinhas" não foi confirmado: a busca (WebSearch, 22/12) só achou um projeto de
+  barco solar escolar anunciado em 2013 (IHU/Unisinos), sem notícia de que operou. Sugestão: tirar esse trecho e manter
+  só "Projetos de barcos solares e elétricos se espalharam pela Amazônia." Ajustar no lote dela; marcar "pronto" aqui.
 - 2008: o tema é resumo nosso (a prova não tem tema escrito); o comentário diz isso. 2006: textos numerados 1-4 por nós.
 - Depois de gravar um comentário: `python3 scripts/redacao/empacotar.py` (atualiza `data/redacao/redacao.js`).
 

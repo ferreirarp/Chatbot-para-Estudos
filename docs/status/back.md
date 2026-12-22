@@ -4,8 +4,8 @@
 **Sessão de 21-22/12 encerrada.** Pedido da correção de 21/12 (1998-2008 e 2010) feito e enviado (consertos 1-8,
 último commit 9bed04d). Nada em andamento, nada sem commit. Próximo passo da back: só quando a Roberta escolher um item
 de "Pendências abertas" (abaixo) ou chegar pedido novo. Verificador: 586 pendências (22/12).
-**22/12 (nova sessão back): escala de notas do `importar_microdados.py` analisada, conserto proposto e esperando o sim
-da Roberta** (seção "Escala de notas" abaixo). Código não mudado. Verificador: 586 antes e depois.
+**22/12 (nova sessão back): escala de notas do `importar_microdados.py`: conserto feito no código; falta rodar a 2016
+e conferir** (seção "Escala de notas" abaixo). Verificador: 586 antes e depois.
 
 **PEDIDO DE 21/12 ATENDIDO (22/12/2026), pronto por ano** (detalhes nos consertos 1-8 abaixo; a correção confere e
 libera):
@@ -176,7 +176,10 @@ ao fim de cada pedido, sem trabalho novo sem o sim dela.
 inteiras numa imagem só, por ser defeito em 3+ questões de um ano ainda em correção).
 
 ## Escala de notas em `importar_microdados.py` (pedido da download, 21/12; análise de 22/12, código NÃO mudado)
-**Situação:** só análise. Aguarda o sim da Roberta para o conserto abaixo.
+**Situação (22/12):** conserto 1 FEITO no código (Roberta aprovou): `importar()` reaproveita cada área de
+`N_escala_notas.json`, estima só as que faltam, nunca apaga área gravada; `--refazer-escala` força o cálculo e mantém a
+gravada se a nova falhar. Testado só que compila (sem microdados no contêiner, não rodado de ponta a ponta).
+**Falta:** rodar `--ano 2016` (baixa os microdados) e conferir o diff; esperando o sim da Roberta para o download.
 
 **Por que a escala é refeita e descartada (lido no código):**
 - A cada `--ano N`, `importar()` junta os códigos de prova de **todos** os arquivos do ano (regular, reaplicação,
@@ -227,7 +230,7 @@ arquivos e não gravar.
   Detalhes e lista em `problemas-front-back.md` (Back, item de 22/12) e `correcao.md` (registro 22/12, 2002). Casos
   conhecidos não consertados: 2002 Q011 (precisa do texto "Nativas do Brasil…", acima do nº 10), Q032 (texto e tabela
   da corvina, acima do nº 31), Q042 (texto do Calendário Muçulmano, acima do nº 41), Q061 (gráfico da atmosfera, com a
-  Q060). Já corrigidos à mão pela correção (não regravar): 2000 Q033 Q055, 2001 Q023. Pedido: consertar no script e
+  Q060); 2003 Q021 (texto do botulismo, só na Q020, p. 9). Já corrigidos à mão pela correção (não regravar): 2000 Q033 Q055, 2001 Q023. Pedido: consertar no script e
   varrer 1998-2008 atrás de outros casos. Ao terminar, marcar "pronto" aqui.
 - ~~2010, questão inteira numa imagem / alternativas-imagem repetidas~~: feitos em 22/12 (consertos 8a e 8b), menos
   a reg. D2 Q095-ingles (edição à mão pedida à correção).
