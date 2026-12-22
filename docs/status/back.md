@@ -1,8 +1,17 @@
 # Situação: sessão back
 
 ## RESUMO PARA RETOMAR (atualizado em 22/12/2026; ler antes de continuar)
-**22/12: 2005 Q024 (título do gráfico), 2003 Q024 e 2016 segunda D2 Q104 (sublinhado, back + página): PRONTOS** (detalhes no 1º item de
-"Pendências abertas").
+**Sessão de 22/12 (pedidos diretos da Roberta) encerrada. Nada em andamento, nada sem commit.** Feito (detalhes no
+1º item de "Pendências abertas"):
+- 2005 Q024: título do gráfico cortado no topo (e moldura da 2005 Q015): `ajustar_bordas()`.
+- Sublinhado do PDF vira `++trecho++` no texto e a página (`questoes.html`, autorizada pela Roberta) mostra
+  sublinhado: 1998-2008 em todo texto (2003 T24/Q024 e outros ~95 trechos); 2009+ só em questão que cita
+  "sublinhad" (hoje só 2016 segunda D2 Q104). Função `marcar_sublinhados()` em `extrair_prova_regular.py`.
+- Conferidas 2016 segunda D2 Q104 (consertada) e Q121 (sem defeito).
+Pendências que ficaram (decisão da Roberta): item (2) da correção em `problemas-front-back.md` (sublinhado) pode
+ser marcado resolvido por ela; sublinhado de ênfase em 2009+ fora das questões que citam "sublinhad" não é marcado
+(de propósito). PDFs de 2009+ estão em `.cache/enem/` (não vão para o git); rascunho de comparação em
+`.cache/rascunho/` (pode apagar). Verificador: 585 (22/12). Próximo passo: só com pedido novo.
 **22/12, sessão nova (pedido da correção): texto comum sem rótulo em 1998-2008: PRONTO** (1998 Q03-05, 2001 Q10-11 e
 Q49-50, 2002 Q10-11, Q31-32, Q41-42, Q60-61, 2003 Q20-21; detalhes no 1º item de "Pendências abertas"). Nada liberado.
 
