@@ -23,7 +23,10 @@
   PDF). Letra vista: Q41-Q44, Q46-Q50; Q45 `sem_letra`. Verificador: 5429 fichas, 0 erro; manutenção: 587.
   **50 de 90.** Lote 6 (Q51-60, `..._lote06_Q051_060.py`; só texto). Letra vista: Q52-Q60 (Q59: texto da página
   diz B, dado estruturado da mesma página diz 288/A; conta refeita dá B); Q51 `sem_letra`. Verificador: 5439
-  fichas, 0 erro; manutenção: 587. **60 de 90.** **Próximo passo:** lote 7 (Q61-70), páginas 22-25.
+  fichas, 0 erro; manutenção: 587. **60 de 90.** Lote 7 (Q61-70, `..._lote07_Q061_070.py`; Q63 tabela, Q66 chaves,
+  Q67 fórmulas e Q69 tirinha vistas no PDF). Letra vista: Q61, Q64, Q65, Q67, Q68, Q70; Q62, Q63, Q66, Q69
+  `sem_letra`. Verificador: 5449 fichas, 0 erro; manutenção: 587. **70 de 90.** **Próximo passo:** lote 8
+  (Q71-80), páginas 26-29.
 - **2013 regular D2 completo (21/12):** caderno 7 azul, id `2013-regular-D2-CD7`, prova `2013_regular_D2_CD7`.
   Prontos: lote 1 (Q91-100 = 15 fichas: 91-95 inglês e espanhol, chaves `"91-ingles"`/`"91-espanhol"`, e Q96-100)
   lote 2 (Q101-110, `r2013reg_D2_lote02_Q101_110.py`) lote 3 (Q111-120, `..._lote03_Q111_120.py`)
