@@ -14,14 +14,13 @@
   2005 Q026 Q046; 2006 Q049; 2007 Q048; 2008 Q006). Não liberadas.
 
 **Pela metade / falta fazer (correção):**
-1. Reconferir 1998-2008 depois dos consertos da back (**1998-2001 feitas em 22/12**; falta 2002-2008) (extração regravada em 21-22/12: textos de apoio comuns,
+1. Reconferir 1998-2008 depois dos consertos da back (**1998-2001 e 2003-2005 feitas em 22/12; 2002 espera conferir o conserto da back**; falta 2006-2008) (extração regravada em 21-22/12: textos de apoio comuns,
    Symbol de 1999, pé das imagens, aspas, poemas, créditos). Edições à mão antigas continuam valendo.
 2. À mão, agora possível pelo `edicoes.json` (a back passou a aceitar id de texto de apoio e `"apagar": true`):
    ~~1998 T31, 1999 T03 e T24~~ (feitos 22/12); 2010 2ª apl. D2 Q9 →
    `"2010-reaplicacao-D2-CD7-Q009": {"apagar": true, "motivo": "..."}`; 2010 2ª apl. D1 T11 (2ª linha do título
    "NO BRASIL 1980-2008" no topo da figura).
-3. 2005 Q026: a back não regravou a imagem inteira por causa da edição à mão; ver na reconferência de 2005 (2000 Q047
-   e 2001 Q016 resolvidas em 22/12: imagem refeita do PDF / edição antiga retirada).
+3. ~~2005 Q026~~: resolvido em 22/12 (imagem inteira completa; a edição à mão do texto escondido continua necessária).
 4. 2010: conferir de novo o que a back regravou em 22/12 (reg. D1 Q075 Q082; reg. D2 inteiro; 2ª apl. D1 Q010-Q012,
    Q052, Q060; alternativas da 2ª apl. D2) e fazer à mão a reg. D2 **Q095-ingles** (pedido da back: foto inteira do
    cartão-postal como figura + parágrafo "Os cartões-postais costumam ser ... tem o propósito de" como texto).
@@ -36,9 +35,8 @@
    "Escala de notas"). Ao conferir a 2016 2ª aplicação, decidir se a página mostra isso (ex.: "anulada; o Inep pontuou
    como A"); o script não muda.
 
-**Próximo passo exato:** `git pull` e reconferir **2005** do mesmo jeito (`comparar_pdf.py`, começo de cada
-enunciado, folhas de contato com `docs/status/listas/folha_inteiras.py`, textos de apoio, varredura de caracteres; item
-3: 2005 Q026). Ao fim: verificador, registro, commit e push, e parar. **Pendente (a Roberta escolheu seguir os anos
+**Próximo passo exato:** `git pull` e reconferir **2006** do mesmo jeito (`comparar_pdf.py`, começo de cada
+enunciado, folhas de contato com `docs/status/listas/folha_inteiras.py`, textos de apoio, varredura de caracteres). Ao fim: verificador, registro, commit e push, e parar. **Pendente (a Roberta escolheu seguir os anos
 antes):** conferir o conserto da back de 22/12 (commit 9dc1c41: textos de apoio novos em 1998 Q03-05, 2001 Q10-11 e
 Q49-50, 2002 Q10-11 Q31-32 Q41-42 Q60-61, 2003 Q20-21; imagens apagadas 2002 Q031 Q060, 2003 Q020) e fechar 2002.
 
@@ -255,3 +253,13 @@ Sugestão à redação (não bloqueia): 2001, `descricao` do texto 1 — "pousa 
   travessão "―" (U+2015) do T20 é o do próprio PDF (fica). Enunciados lidos: nenhuma questão depende de texto de
   outra. `checar.py 2004` e varredura de caracteres: nada. Nenhuma correção à mão. Verificador: 586 antes e
   depois.
+- 22/12: **2005 reconferida (não liberada).** Banco temporário com 2005; `comparar_pdf.py 2005 2005`: Q001/Q002 e
+  Q059 acusam o poema do texto de apoio (no PDF ele está em duas colunas e a camada de texto mistura as linhas; no
+  banco agora sai coluna por coluna: consertado pela back em T01, T20 e T58, achado de 21/12); Q036 "sexepedoemún" é
+  o texto escondido dos gráficos (o aluno vê a imagem). 41 imagens inteiras completas, **inclusive a Q026** (item 3
+  resolvido: a imagem está certa; a edição à mão do texto escondido segue necessária, porque a extração continua
+  misturando a tabela com as alternativas). Q046 (Braile) também segue precisando da edição à mão ("(cid:121)").
+  T17: crédito agora como texto (consertado); a linha "Dados: pesos moleculares…" continua dentro da figura (fica;
+  o aluno vê). "nᵒ 6" do T17 é o "º" do PDF. `checar.py 2005`: Q033 e Q036 "alternativa desalinhada?" são questões em
+  imagem inteira, certas na folha de contato. Varredura de caracteres: nada. Nenhuma correção nova. Verificador:
+  586 antes e depois.
