@@ -239,6 +239,19 @@ reaproveitada de `2016_escala_notas.json`; os arquivos da regular são regravado
 `2016_escala_notas.json`, `2016_regular_*` ou `data/matrizes/enem2009.json` mudados, desfazer com `git checkout` desses
 arquivos e não gravar.
 
+**Escalas que faltam (2011 CN, 2013 MT, 2017 CH/CN/MT, 2018 CN, 2019 MT): diagnóstico de 22/12, só leitura.**
+Saída em `docs/status/listas/diagnostico_escalas_faltantes_2026-12-22.txt`. Resultado:
+- Não é mistura de provas: só com a prova regular a escala também falha (~95% dos candidatos com erro > 1 ponto;
+  erro mediano de 8 a 43 pontos, máximo de 50 a 180). A reaplicação nem tem candidatos na amostra.
+- Não é ordem das questões: o gabarito montado pelo `ITENS_PROVA` é igual ao `TX_GABARITO_<área>` de cada candidato.
+- Não é a constante D da TRI: com D = 1,7 fica pior; a área de controle (2016 CN) só bate com D = 1 (erro máx 0,1).
+- Não é questão "X" nem descartada (só 2011 CN tem 1 descartada; 2013, 2017 e 2018 CN não têm nenhuma).
+- Os parâmetros são os mesmos em todas as cores da mesma prova.
+- Conclusão (inferência): nesses anos e áreas, os parâmetros a, b, c publicados no `ITENS_PROVA` não são os usados
+  pelo Inep no cálculo da nota, ou o cálculo usou outro modelo. Não há conserto simples no script. Gravar uma escala
+  "aproximada" daria nota equivalente com erro de dezenas de pontos.
+- Recomendação: deixar `nota_equivalente: null` nessas áreas (como está). Nada gravado; código não mudado.
+
 ## Pendências abertas da back (a Roberta decide a ordem)
 - **PEDIDO DA CORREÇÃO, 22/12 (a Roberta mandou fazer agora): texto comum sem rótulo que fica só na 1ª questão, 1998-2008.**
   Detalhes e lista em `problemas-front-back.md` (Back, item de 22/12) e `correcao.md` (registro 22/12, 2002). Casos
