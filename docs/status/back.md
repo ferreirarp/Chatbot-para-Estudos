@@ -192,7 +192,8 @@ gravadas valem. A `validacao_escala` CN do arquivo (348 de 360 acima de 1 ponto)
 o "X" ao conferir candidatos; não afeta nenhuma nota gravada.
 **Em aberto (decisão da Roberta):** (a) o script continua tratando "X" como fora do cálculo na conferência; ensinar
 "anulada no PDF, contada com A pelo Inep" só serve para a conferência ficar limpa; (b) a download marcou a Q52 como
-`anulada: true`, sem gabarito; o Inep pontuou com A. Não mudei nada disso.
+`anulada: true`, sem gabarito; o Inep pontuou com A. **Decisão da Roberta (22/12): só avisar; script não muda.**
+Aviso registrado em `correcao.md` (item 7 da lista "Pela metade").
 
 **Por que a escala é refeita e descartada (lido no código):**
 - A cada `--ano N`, `importar()` junta os códigos de prova de **todos** os arquivos do ano (regular, reaplicação,

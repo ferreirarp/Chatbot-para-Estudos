@@ -30,6 +30,11 @@
 6. Pedido da sessão de revisão (22/12): 2014 3ª apl. D1 **Q052** (`2014-terceira-D1-CD3-Q052`), alternativa E grafada
    "I Al ₃" no banco; o certo é "AlI₃" (iodeto de alumínio; a ficha já usa AlI₃). Corrigir em `edicoes.json`; marcar
    "pronto" aqui.
+7. Aviso da back (22/12), decisão da Roberta de só avisar: 2016 2ª apl. D1 **Q52** (`2016-segunda-D1-CD2-Q052`, CN)
+   está "Anulado" no PDF e gravada como `anulada: true` sem gabarito, mas **o Inep a contou na nota com gabarito A**
+   (conferido nos microdados: com A, a nota de 300 candidatos bate com erro máx 0,05; detalhes em `back.md`, seção
+   "Escala de notas"). Ao conferir a 2016 2ª aplicação, decidir se a página mostra isso (ex.: "anulada; o Inep pontuou
+   como A"); o script não muda.
 
 **Próximo passo exato:** `git pull` e reconferir **2005** do mesmo jeito (`comparar_pdf.py`, começo de cada
 enunciado, folhas de contato com `docs/status/listas/folha_inteiras.py`, textos de apoio, varredura de caracteres; item
