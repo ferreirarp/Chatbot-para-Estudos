@@ -1,4 +1,31 @@
-## RESUMO PARA RETOMAR (sessão fichas, 21/12/2026; ler antes de continuar)
+## RESUMO PARA RETOMAR (sessão fichas, 22/12/2026; ler antes de continuar)
+
+- **NADA É PUBLICADO SEM O SIM DA ROBERTA.** Fichas e comentários de redação ficam só no repositório; a página do
+  banco não recebe nada antes da revisão completa dela e do sim explícito (regra do `CLAUDE.md`).
+- **2013, prontos:** regular D1 (90 de 90), regular D2 (95 de 95, com inglês e espanhol), reaplicação D1 (90 de 90,
+  lotes 1-9, terminada em 22/12, commit d64bf8f).
+- **2013, falta:** reaplicação D2 (id `2013-reaplicacao-D2-CD6`, caderno 6; 95 fichas: Q91-95 em inglês e espanhol +
+  Q96-180). O PDF ainda não está em `.cache/enem/2013/`: baixar com `baixar()` antes (a chave
+  `(2013, "reaplicacao", 2, 6)` já existe em `scripts/comum.py`; o arquivo do INEP se chama `..._D1_CD6.pdf`) e criar o comum `r2013rea_D2_comum.py` a partir do `r2013rea_D1_comum.py`.
+- **Próximo lote exato:** 2013 reaplicação D2, lote 1 (Q91-100, com as 5 de inglês e as 5 de espanhol), arquivo
+  `scripts/fichas_enem/r2013rea_D2_lote01_Q091_100.py`.
+- **Questões com dúvida (2013 reaplicação D1):**
+  - Q59: a página do Descomplica diz B no texto e 288/A no dado estruturado; a conta refeita dá B (gabarito).
+  - Q79: página de resolução não achada em duas buscas; ficha sem link de resolução, resposta refeita (E).
+  - `sem_letra` (letra não vista na busca; resposta refeita e igual ao gabarito): Q5-9, Q11, Q14, Q15, Q18, Q20,
+    Q21, Q24, Q25, Q29, Q30, Q31, Q37, Q45, Q51, Q62, Q63, Q66, Q69.
+  - Q77: o texto da prova chama o autismo de "doença genética"; a ficha não repete essa afirmação.
+- **Auditor (22/12):** `comentarios.py`: 5469 fichas, 0 erro. `manutencao.py --so-verificar`: 587 anomalias
+  (igual a antes; comentários "ok"). `auditar_redacao.py`: 46 comentários, 6 apontamentos, todos "palavra-chave fora
+  do tema" (2003 "regras do jogo"; 2005 "criança"; 2008 "escolher uma ação", "Amazônia", "desmatamento"; 2014
+  "criança"); 1998, 1999 e 2000 "ok". Relatório: `docs/status/revisao_auditoria/redacao.md`.
+- **Ajustes de redação de 1998 e 2000 (pedidos pela revisão em 21/12): os 3 estão aplicados** em
+  `scripts/fichas_enem/redacao_1998_2006.py` (commit b8661e1), conferido em 22/12: 1998 "dar um **título**";
+  1998 professor com a competência V da matriz da época; 2000 "vendendo balas a motoristas numa esquina" (sem
+  "semáforo"). Nenhuma pendência aqui.
+- **Parado, esperando outra área:** Q148 de 2014 3ª aplicação, até `docs/status/correcao.md` marcar "pronto".
+
+## Histórico da reaplicação D1 de 2013 (detalhe por lote)
 
 - **2013 reaplicação D1 iniciado (21/12):** caderno 3 branco ("2ª aplicação"), id `2013-reaplicacao-D1-CD3`, prova
   `2013_reaplicacao_D1_CD3`. PDF baixado com `baixar()` (chave `(2013, "reaplicacao", 1, 3)`):
