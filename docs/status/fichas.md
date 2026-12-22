@@ -4,11 +4,23 @@
   banco não recebe nada antes da revisão completa dela e do sim explícito (regra do `CLAUDE.md`).
 - **2013, prontos:** regular D1 (90 de 90), regular D2 (95 de 95, com inglês e espanhol), reaplicação D1 (90 de 90,
   lotes 1-9, terminada em 22/12, commit d64bf8f).
-- **2013, falta:** reaplicação D2 (id `2013-reaplicacao-D2-CD6`, caderno 6; 95 fichas: Q91-95 em inglês e espanhol +
-  Q96-180). O PDF ainda não está em `.cache/enem/2013/`: baixar com `baixar()` antes (a chave
-  `(2013, "reaplicacao", 2, 6)` já existe em `scripts/comum.py`; o arquivo do INEP se chama `..._D1_CD6.pdf`) e criar o comum `r2013rea_D2_comum.py` a partir do `r2013rea_D1_comum.py`.
-- **Próximo lote exato:** 2013 reaplicação D2, lote 1 (Q91-100, com as 5 de inglês e as 5 de espanhol), arquivo
-  `scripts/fichas_enem/r2013rea_D2_lote01_Q091_100.py`.
+- **2013 reaplicação D2, em andamento (22/12):** id `2013-reaplicacao-D2-CD6`, prova `2013_reaplicacao_D2_CD6`
+  (caderno 6 cinza; 95 fichas: Q91-95 em inglês e espanhol + Q96-180). PDF baixado com `baixar()` (chave
+  `(2013, "reaplicacao", 2, 6)`): `.cache/enem/2013/2013_PV_reaplicacao_PPL_D1_CD6.pdf` (o INEP põe "D1" no nome; a
+  capa diz 2º dia), 32 páginas. Comum: `scripts/fichas_enem/r2013rea_D2_comum.py` (sem habilidade do INEP: `ver.py`
+  mostra "INEP None"; `prof(k, objetivo, facilita, dificulta, extra="")`). Firecrawl voltou a ter créditos (22/12):
+  índice do Descomplica (`.../2013-segunda-aplicacao/segundo-dia/`, visto na busca) aberto; links de todas as
+  questões em `docs/status/listas/descomplica_2013rea_D2.txt` (o índice tem duas "Questão 100", uma delas com
+  "Nos versos 1 e 2, a hipérbole...", e não lista a 112: conferir o texto). Páginas abertas num job do firecrawl
+  (15 scrapes, 15 créditos).
+  Lote 1 (Q91-100 = 15 fichas, `r2013rea_D2_lote01_Q091_100.py`): letras do Descomplica todas iguais ao gabarito,
+  nenhum `sem_letra`. Atualidade da 95-ingles (Suprema Corte da Índia, 2014, terceiro gênero) conferida em busca;
+  93-ingles usa a Lei 14.811/2024 (já conferida no lote 5 do 2013 regular D2). Q93-ingles: a prova diz "mais
+  difícil"; a ficha diz "mais complicado" (regra das palavras de nível). Verificador: 5484 fichas, 0 erro;
+  manutenção: 586 pendências (eram 587; a diferença não vem das fichas; relatório restaurado com `git checkout`).
+  **15 de 95.**
+- **Próximo lote exato:** 2013 reaplicação D2, lote 2 (Q101-110), arquivo
+  `scripts/fichas_enem/r2013rea_D2_lote02_Q101_110.py`; endereços na lista acima.
 - **Questões com dúvida (2013 reaplicação D1):**
   - Q59: a página do Descomplica diz B no texto e 288/A no dado estruturado; a conta refeita dá B (gabarito).
   - Q79: página de resolução não achada em duas buscas; ficha sem link de resolução, resposta refeita (E).
