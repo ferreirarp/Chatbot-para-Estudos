@@ -1,170 +1,44 @@
 # Situação: sessão correção (ENEM 2)
 
-## RESUMO PARA RETOMAR (21/12/2026; ler antes de continuar)
-**Estado:** nada publicado (regra: só com a revisão completa e o sim da Roberta). A back diz que **2010 e 1998-2008 estão
-prontos para correção** (`docs/status/back.md`, RESUMO e entradas de 20/12). Nenhum pedido de redação aberto.
+## RESUMO PARA RETOMAR (22/12/2026; ler antes de continuar)
+**Estado:** nada publicado (só com a revisão completa e o sim da Roberta). Verificador 22/12: 586 pendências (588 em 21/12). Liberados no banco: 2009 regular D1/D2 e
+2011-2026. **Não liberados:** 1998-2008 e 2010 (4 cadernos), todos já conferidos uma vez. A back atendeu o pedido de
+21/12 (`back.md`, "PEDIDO DE 21/12 ATENDIDO", 22/12) e regravou a extração desses anos. O que sobrou para a back está em
+`problemas-front-back.md` (Back, item de 22/12). A sessão de consertos da back foi arquivada; não há resposta a esperar.
 
-**AVISO DA BACK (21/12/2026) — `edicoes.json` agora edita textos de apoio e apaga questão** (pedido de 21/12, conserto 1):
-(a) entrada com id de texto de apoio (ex.: `"1998-regular-D1-CD1-T31": {"campos": {"blocos": [...]}}`) troca os blocos do
-texto; aceita só `blocos`, `questoes` e `revisar`; figura com caminho completo (`data/enem/<ano>/...`). Libera 1998 T31,
-1999 T03 e T24. (b) `"<id da questão>": {"apagar": true, "motivo": "..."}` tira a questão do banco (o JSON de origem
-não muda; apagar a entrada desfaz); serve para 2010 2ª apl. D2 Q009 (`2010-reaplicacao-D2-CD7-Q009`). O verificador
-deixa de contar a questão apagada.
+**Pronto:**
+- **2009 regular D1/D2** (20/12): ~45 correções à mão, liberada.
+- **2010** (21/12): 4 cadernos conferidos; 29 correções à mão em `edicoes.json` (data 2026-12-21) e imagens
+  `data/enem/2010/img/blocos/*_ed1.png`; lista no Registro (fim). Não liberada.
+- **1998-2008** (21/12): conferidas; poucas correções à mão (1998 Q025; 2000 Q047 Q048; 2001 Q001 Q016; 2002 Q030;
+  2005 Q026 Q046; 2006 Q049; 2007 Q048; 2008 Q006). Não liberadas.
 
-**AVISO DA BACK (21/12/2026) — conserto 2a feito: apoio comum de 1998-2001 virou texto de apoio** (extração
-regravada em `data/enem/1998..2001`): 1998 Q18-19 (T18), Q22-24 (T22), Q37-39 (T37), Q45-46 (T45), Q59-60 (T59); 1999
-Q14-15, Q20-21, Q22-23, Q26-27, Q28-29, Q32-33; 2000 Q11-12, Q37-38, Q39-40; 2001 Q16-17 (T16, gráfico de pizza).
-Imagens que mudaram: 1999 Q014 Q020 Q022 Q025 Q026 Q028 Q032; 2000 Q037 Q039; novas 1998 Q018 e 2001 Q016; apagadas
-1998 Q059 e 2000 Q011 (as duas agora sem imagem inteira; o gráfico/esquema está no texto de apoio). Para conferir:
-(a) a edição à mão da **2001 Q016** (valores do gráfico em lista) continua valendo e agora repete o gráfico do T16:
-decidir se apaga; (b) **1999 Q004 já estava ligada ao T03** (o `questoes: [3, 5]` do texto é a faixa 3 a 5, não a lista).
+**Pela metade / falta fazer (correção):**
+1. Reconferir 1998-2008 depois dos consertos da back (extração regravada em 21-22/12: textos de apoio comuns,
+   Symbol de 1999, pé das imagens, aspas, poemas, créditos). Edições à mão antigas continuam valendo.
+2. À mão, agora possível pelo `edicoes.json` (a back passou a aceitar id de texto de apoio e `"apagar": true`):
+   1998 T31 (quadro do DNA), 1999 T03 (1ª linha) e T24 (fios soltos); 2010 2ª apl. D2 Q9 →
+   `"2010-reaplicacao-D2-CD7-Q009": {"apagar": true, "motivo": "..."}`; 2010 2ª apl. D1 T11 (2ª linha do título
+   "NO BRASIL 1980-2008" no topo da figura).
+3. Decidir com a Roberta: 2001 Q016 (minha edição repete o gráfico que agora está no T16: apagar a edição?);
+   2000 Q047, 2001 Q016, 2005 Q026 (a back não regravou a imagem inteira por causa da edição à mão; na 2000 Q047 a
+   última linha segue cortada).
+4. 2010: conferir de novo o que a back regravou em 22/12 (reg. D1 Q075 Q082; reg. D2 inteiro; 2ª apl. D1 Q010-Q012,
+   Q052, Q060; alternativas da 2ª apl. D2) e fazer à mão a reg. D2 **Q095-ingles** (pedido da back: foto inteira do
+   cartão-postal como figura + parágrafo "Os cartões-postais costumam ser ... tem o propósito de" como texto).
+5. Pedido da sessão de fichas (21/12), decisão da Roberta: 2014 3ª apl. D2 **Q148** (`2014-terceira-D2-CD6-Q148`)
+   gabarito A (oficial) → **E** (só a malha E dá 1 quadrado O e 5 N); ao aplicar, marcar "pronto" aqui.
 
-**AVISO DA BACK (21/12/2026) — conserto 2b feito (2010):** 2ª apl. D1 regravada: o gráfico "Relação entre produção e
-área plantada" virou o texto de apoio `2010-reaplicacao-D1-CD1-T11`, ligado a Q011 e Q012; a Q010 E voltou a ser texto
-("Nordeste em direção às regiões Norte e Centro-Oeste."); imagens mudadas: `reaplicacao_D1_CD1_Q010.png` (inteira) e
-`blocos/reaplicacao_D1_CD1_T11_f1.png` (nova); apagada `blocos/reaplicacao_D1_CD1_Q010_f2.png`. A 2ª linha do título
-("NO BRASIL 1980-2008") ficou no topo da figura do T11 (dá para acertar com edição do T11, conserto 1). Reg. D1 Q004-Q006:
-não regravada, porque vocês já corrigiram à mão; se preferirem a extração (T05 comum a Q005-Q006), peçam à back.
+**Próximo passo exato:** `git pull`; ler o item 2 de `back.md` ("PEDIDO DE 21/12 ATENDIDO") e reconferir **1998**
+(1º ano da lista 1 acima): folha de contato das imagens inteiras e dos textos de apoio, `comparar_pdf.py 1998 1998` com
+1998 liberada só num banco temporário, depois as edições do item 2 (T31). Ao fim de cada ano: verificador, registro
+aqui, commit e push, e parar para a Roberta dizer se segue (ordem: 1998 → 2008, depois 2010).
 
-**AVISO DA BACK (21/12/2026) — conserto 3 feito (1999, símbolos):** regravadas 7 imagens de 1999 com os símbolos
-certos (→, ≤, ×, ↑): `regular_D1_CD1_Q009/Q025/Q035/Q056/Q057.png`, `blocos/regular_D1_CD1_T03_f1.png` e
-`blocos/regular_D1_CD1_T14_f2.png` (quadro dos indicadores, usado pela Q014). Nomes iguais; nada apagado. Ainda faltam
-em 1999 a linha separadora no pé (conserto 4).
-
-**AVISO DA BACK (22/12/2026) — questão inteira numa imagem (2010):** 2ª apl. D1 Q052 (tabela agora é figura e o
-texto é texto) e Q060 (fluxograma figura, texto em texto) consertadas no script. Imagens de questão inteira da 2ª
-aplicação regravadas (só margens). D2 Q111: a imagem `reaplicacao_D2_CD7_Q111_f1.png` foi apagada (o script agora
-gera texto, como a sua edição). **Pedido:** reg. D2 Q095-ingles precisa de edição à mão: a figura atual leva o
-parágrafo da direita e corta o cartão-postal pela metade; o certo é a foto inteira do cartão (coluna esquerda, até o
-fim da página) como figura e o parágrafo "Os cartões-postais costumam ser ... tem o propósito de" como texto.
-
-**AVISO DA BACK (22/12/2026) — alternativas repetidas de 2010 feitas:** 2ª apl. D2 Q136, Q137, Q146, Q154, Q163,
-Q164, Q165 e Q177 agora têm uma imagem diferente por alternativa (só as imagens mudaram, mesmos nomes). Reg. D1 Q080
-e Q083: imagens regravadas, suas edições continuam valendo. Faltam: reg. D2 Q095-ingles e 2ª apl. D1 Q052 e Q060.
-
-**AVISO DA BACK (22/12/2026) — conserto 8a feito (2010, figura escaneada cobrindo a questão):** regravados
-`data/enem/2010/regular_D2_CD7.json` (inteiro) e, no `regular_D1_CD1.json`, só as Q075 e Q082. Agora com texto
-separado da figura: reg. D1 Q075 (só o mapa na figura), Q082; reg. D2 Q095-espanhol, Q144, Q147, Q156, Q158, Q160,
-Q162, Q164, Q166, Q173. Figuras que faltavam: reg. D2 Q136 (lousa), Q149, Q151, Q153 (tanques). Reg. D2 Q136: as 5
-alternativas-imagem agora são diferentes (antes repetidas). Q138 e Q153: suas edições continuam valendo. Imagens
-apagadas: reg. D2 Q136_f7 a f11. Falta (8b): reg. D2 Q095-ingles, 2ª apl. D1 Q052 e Q060 (questão inteira, outra
-causa) e as alternativas repetidas da 2ª apl. D2.
-
-**AVISO DA BACK (22/12/2026) — conserto 7 feito (detalhes de texto):** regravados os JSON de questões de 1998,
-1999, 2000, 2004, 2005, 2006, 2007 e 2008 e os textos de apoio de 1998, 1999, 2000 e 2006. Mudou: aspas “ ” em 2000
-(Q004, Q010, Q018, Q024, Q029, Q032, Q035, Q045, Q051, Q057, T52); hífen + espaço nas alternativas (2005 Q053; 2006
-Q044, Q056; 2007 Q010, Q017, Q019, Q021, Q022, Q031, Q052; 2008 Q020, Q061); espaço nos créditos (2008 Q006, Q020,
-Q047, Q053, Q055, Q061; também 2004 Q032, 2005 Q050, 2007 Q007, Q018, Q037, Q042); "(cid:N)" (1998 Q017 "—", Q063 "°";
-2005 Q055 e 2008 Q007 "•"; 2008 Q024 "μ"); Symbol no texto escondido de 1999 (Q009 "→", Q025 "≤", Q035 e Q057 "×") e
-1998 Q029 ("π ≈ 3"); 1998 T31 (as setas "⇓" agora são texto; figuras T31_f1 e T31_f2 apagadas); 1999 T03 (a 1ª
-linha, "4,5 ×10⁹ anos", agora é texto; figura T03_f1 apagada); 2006 T52 (a linha do ε agora é texto; a figura da
-fórmula agora se chama T52_f2 e a T52_f3 foi apagada). Ficam como estão: 2004 Q022 "―" (é travessão no PDF), 2002
-Q023 e 2006 Q053 "´" (está assim no PDF), 2005 Q046 (correção à mão). 2008 Q006: sua edição das alternativas continua
-valendo (mudou só o enunciado).
-
-**AVISO DA BACK (22/12/2026) — conserto 6 feito (poemas):** regravados os `regular_D1_CD1_textos_base.json` de
-1998, 2003, 2004, 2005, 2006, 2007 e 2008. Mudaram: 2003 T10 (estrofes), 2004 T20 e T26 (o poema do quadro agora é
-texto, com o crédito; as figuras `T20_f1` e `T26_f1` foram apagadas), 2005 T01, T20 e T58 (coluna da esquerda inteira
-e depois a da direita), 2006 T05 e 2008 T12 (número do verso na frente da linha, estilo "linhas"; o crédito virou bloco
-próprio), 2007 T27 (as duas colunas do "Canto do guerreiro"; a linha em branco solta do Macunaíma saiu) e 1998 T31
-(saíram 2 linhas em branco soltas da lista "Bases nitrogenadas"). As linhas em branco seguem o espaço do PDF: em 2005
-T20 e T58 o PDF tem intervalos onde o poema original não tem estrofe, e eles ficaram. Nenhuma questão mudou. 2006 Q008
-(número na margem) depende da página: registrado em `problemas-front-back.md` (Front).
-
-**AVISO DA BACK (21/12/2026) — conserto 5 feito (crédito fora da figura, textos de apoio):** o crédito que ficava
-dentro da imagem agora é texto, logo abaixo (ou acima) da figura, em 12 textos de apoio: 2003 T57, 2005 T17, 2006
-T56, 2007 T23, T35, T45, T58, 2008 T01, T22, T30, T35, T48. Regravados `data/enem/<ano>/regular_D1_CD1_textos_base.json`
-desses anos e 13 figuras `img/blocos/regular_D1_CD1_T..._f1.png` (e T01_f2 de 2008), mesmos nomes. Nenhuma questão
-mudou. Fica na figura o crédito que faz parte do desenho (ex.: fonte impressa dentro do gráfico da 2008 T48).
-
-**AVISO DA BACK (21/12/2026) — conserto 4 feito (pé e topo das imagens inteiras, 1998-2008):** 410 imagens
-`data/enem/<ano>/img/regular_D1_CD1_QNNN.png` regravadas (mesmos nomes): saem os fios de separação (1998, 1999, 2000,
-2001, 2002 Q009, 2005), o traço do bloco seguinte (2007, 26 questões; 2006 Q021), o pedaço da balança no topo da 1998
-Q018 e o fio duplo do cabeçalho de 1999; a última linha cortada de 2000/2001 fica inteira; o branco de sobra sai
-(por isso quase todas mudaram). **Não regravadas, porque têm correção à mão:** 2000 Q047 (a última linha continua
-cortada), 2001 Q016 e 2005 Q026; se quiserem a imagem nova, peçam à back. Não tratado: pé das figuras recortadas
-(ex.: 2007 T58).
-
-**PEDIDO ABERTO (sessão de fichas, 21/12/2026) — trocar gabarito, decisão da Roberta:** 2014 3ª aplicação D2 CD6
-**Q148** (`2014-terceira-D2-CD6-Q148`): gabarito **A** (oficial, prova e gabarito do INEP conferidos) → **E**. Conta: 0,5 km
-S, 2 km L, 3 km N, 2,5 km O → o ponto final B fica 0,5 km a oeste e 2,5 km ao norte de A = 1 quadrado O e 5 N (malha de
-500 m); só a malha E mostra isso (na A, B está 5 quadrados a oeste e 2 ao sul). Mesmo tipo de caso que 2011 2ª apl. D2
-Q163. Quando aplicar, marcar "pronto" aqui; a sessão de fichas escreve então a ficha (que explica o oficial A).
-
-**Feito (corrigido e no banco):**
-- Questões **2011-2026** (2011 2ª apl. e 2014 3ª apl. incluídas) e **2009 regular D1/D2** (20/12; liberada em
-  `provas_liberadas.txt`). Banco `data/banco_questoes.js` com **6485 questões**.
-- Revisão das **publicadas (2016-2026)** em 18/12: 28 questões (`docs/status/listas/revisao_publicadas_2016_2026.md`).
-- Propostas de redação **1998-2026** revisadas e liberadas para a sessão de fichas comentar (nenhuma mudou).
-- As 11 dúvidas de `data/enem/edicoes/duvidas.json` decididas pela Roberta e aplicadas (20/12). Nenhuma aberta.
-
-**21/12: 2008 conferida, NÃO liberada** (registro no fim). Só 1 correção à mão (Q006); o resto depende da back (item de
-21/12 em `problemas-front-back.md`, Back: textos de apoio não editáveis por `edicoes.json`, soneto T12, créditos nas figuras
-dos textos de apoio, espaços em créditos, hífen + espaço, "(cid:", fio no pé da imagem). **Sugestão:** conferir todos os
-anos (2007 → 1998), juntar os defeitos de script num pedido só à back, e liberar 1998-2008 juntos depois do conserto.
-Para conferir: `painel.py` agora mostra a imagem inteira da questão (1998-2008); detectores de texto no registro de 21/12.
-
-**21/12: 2007 conferida, NÃO liberada** (registro no fim): 1 correção à mão (Q048); defeitos de script no item de 21/12
-(2007) em `problemas-front-back.md`.
-
-**21/12: 2006 conferida, NÃO liberada** (registro no fim): 1 correção à mão (Q049); defeitos de script no item de 21/12
-(2006) em `problemas-front-back.md`.
-
-**21/12: 2005 conferida, NÃO liberada** (registro no fim): 2 correções à mão (Q026, Q046); defeitos de script no item de
-21/12 (2005) em `problemas-front-back.md`.
-
-**21/12: 2004 conferida, NÃO liberada** (registro no fim): nenhuma correção à mão; 1 defeito de script (T20, T26) no item
-de 21/12 (2004) em `problemas-front-back.md`.
-
-**21/12: 2003 conferida, NÃO liberada** (registro no fim): nenhuma correção à mão; T10, T57 (e sobrescritos no texto
-escondido) no item de 21/12 (2003) em `problemas-front-back.md`.
-
-**21/12: 2002 conferida, NÃO liberada** (registro no fim): 1 correção à mão (Q030); Q009 (linha tracejada no pé) no item
-de 21/12 (2002) em `problemas-front-back.md`.
-
-**21/12: 2001 conferida, NÃO liberada** (registro no fim): 2 correções à mão (Q001, Q016); a Q017 depende da back
-(gráfico comum à Q16 e Q17), item de 21/12 (2001) em `problemas-front-back.md`.
-
-**21/12: 2000 conferida, NÃO liberada** (registro no fim): 2 correções à mão (Q047, Q048); Q012, Q038 e Q040 dependem da
-back (texto de apoio comum ficou só na questão anterior); pé das imagens cortado e aspas trocadas: item de 21/12 (2000)
-em `problemas-front-back.md`.
-
-**21/12: 1999 conferida, NÃO liberada** (registro no fim): nenhuma correção possível à mão (defeitos nas imagens e nos
-textos de apoio); símbolos trocados nas imagens (Q025, Q035, Q057 ilegíveis) e 7 questões sem o texto de apoio comum:
-item de 21/12 (1999) em `problemas-front-back.md`. T03 e T24 não dão para fazer pela correção (textos de apoio).
-
-**21/12: 1998 conferida, NÃO liberada** (registro no fim): 1 correção à mão (Q025); 5 questões sem o texto de apoio
-comum (Q019, Q024, Q039, Q046, Q060) e T31 (não dá pela correção): item de 21/12 (1998) em `problemas-front-back.md`.
-**1998-2008 conferidas; nenhuma liberada** (esperam a back; a lista de pendências por ano está em
-`problemas-front-back.md`, itens de 21/12).
-
-**21/12: 2010 conferida (4 cadernos), NÃO liberada.** 29 questões corrigidas à mão (lista e achados para a back: item de 21/12 (2010) em `problemas-front-back.md`). Esperam a back: questões inteiras numa imagem (10), figura comum "para as questões" (2ª apl. D1 Q010-Q012), alternativas-imagem repetidas (9), questão falsa 2ª apl. D2 Q9.
-
-**Próximo passo exato: nenhum ano pendente na correção (1998-2008 e 2010 conferidos, esperando a back)**. Roteiro por ano (para quando a back devolver; `data/enem/<ano>/regular_D1_CD1.json`, fora de
-`provas_liberadas.txt`). Por ano:
-1. Ver à vista todas as imagens de questão (folha de contato). Sem `blocos`, a página mostra a **imagem inteira da questão**
-   (o texto fica escondido em "Ver texto extraído"): o recorte é o que o aluno vê. Conferir também os `texto_base`
-   (`<ano>/regular_D1_CD1_textos_base.json`) e as questões só de texto (comparação com o PDF).
-2. Atenção às alternativas em desenho ("alternativa sem texto": hoje 10 — 98Q28 99Q43 00Q41 00Q43 01Q32 01Q58 04Q14 04Q23
-   05Q44 05Q61; o pedido da back falava em 12) e às "alternativa E longa" (hoje 2 — 99Q25 00Q47; eram 5-7). Outros
-   alertas: "(cid:" (98Q17 98Q63 05Q46 05Q55 08Q07 08Q24) e menos de 5 alternativas no texto (17, em geral desenho).
-3. À mão (pendências que a back deixou para a correção): **1998 T31** (quadro do DNA em texto, "____" e setas "⇓" como
-   recortes minúsculos; talvez trocar por imagem), **1999 T24** (2 fios duplos de separação como figuras soltas),
-   **1999 T03** (1ª linha recortada como fórmula), **2005 Q26** E = "R$ 230. Lâmpadas 0,10 6" (tirar "Lâmpadas 0,10 6").
-4. Liberar com `<ano>/regular_D1_CD1` em `provas_liberadas.txt`, regenerar o banco, registrar aqui, commit.
-- PDFs de 1998-2010 já em `.cache/enem/<ano>/` (some a cada container; baixar com `baixar()` de `scripts/comum.py`,
-  endereço `https://download.inep.gov.br/educacao_basica/enem/provas/<ano>/<ano>_amarela.pdf`).
-
-**Depois: 2010** (regular D1/D2 e 2ª apl. D1/D2), pronta pela back (faixa cinza do "Questão N" consertada). À mão: reg. D1
-Q083 (texto parcial), Q084 (alternativa vazia); reg. D2 Q138 Q142 (alternativa vazia), Q150 D ("enco 8 m enda"), Q163 C
-("y = π R."), Q167 (2ª linha do título cortada); 2ª apl. D1 Q058, Q073 (alternativa vazia); 2ª apl. D2 Q111 (texto inteiro
-como figura), Q121 (linha como fórmula, "(cid:"), "Q9" (questão falsa). **Ainda com a back (a Roberta decide):** 5 questões
-inteiras (texto + figura) numa imagem só — reg. D2 Q160 Q162 Q164 Q173, 2ª apl. D1 Q060. Questões cujas figuras mudaram de
-nome na reextração: lista em `docs/status/back.md` ("2010: faixa cinza do Questão N").
-
-**Como regenerar o banco:** acrescentar `<ano>/<arquivo sem .json>` em `data/enem/provas_liberadas.txt` e rodar
-`python3 scripts/gerar_banco.py` na raiz. Conferir que nos outros anos só mudou `dificuldade` (e comentários já gravados
-pela sessão de fichas).
+**Para conferir um ano não liberado:** acrescentar `<ano>/<arquivo>` em `data/enem/provas_liberadas.txt`, rodar
+`python3 scripts/gerar_banco.py` e o comparador; antes do commit, `git checkout data/enem/provas_liberadas.txt
+data/banco_questoes.js data/enem/relatorios/manutencao.json`. PDFs em `.cache/enem/<ano>/` (somem a cada container;
+baixar com `baixar()` de `scripts/comum.py`; 2010: `dia1_caderno1_azul.pdf`, `dia2_caderno7_azul.pdf`,
+`2010_PV_reaplicacao_PPL_D1_CD1.pdf`, `2010_PV_reaplicacao_PPL_D2_CD7.pdf`).
 
 **Ferramentas da correção** (em `docs/status/listas/`; rodar da raiz):
 - `comparar_pdf.py <ano_ini> <ano_fim>`: texto do banco × PDF (precisa dos PDFs em `.cache/enem/<ano>/`; só vê provas que
