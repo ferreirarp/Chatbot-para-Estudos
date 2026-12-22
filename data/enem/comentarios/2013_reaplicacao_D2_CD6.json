@@ -4418,5 +4418,525 @@
    "https://descomplica.com.br/gabarito-enem/questoes/2013-segunda-aplicacao/segundo-dia/para-um-principiante-em-corrida-foi-estipulado-o-seguinte-plano-de-treinamento-diario-correr-300-m/",
    "https://descomplica.com.br/gabarito-enem/questoes/2013-segunda-aplicacao/segundo-dia"
   ]
+ },
+ "171": {
+  "enunciado": "O Conselho Monetário Nacional mudou as regras do pagamento mínimo da fatura do cartão: 15% a partir de agosto de 2011 e **20%** a partir de dezembro daquele ano. Um consumidor tinha, no vencimento de 01/03/2012, uma dívida de **R$ 1 000,00**. Sem pagamento total, são cobrados juros de **10%** sobre o saldo para a fatura seguinte. Ele paga sempre o mínimo e não faz novas compras.\n\nA pergunta: qual será a dívida em 01/05/2012?",
+  "correta": "Em 2012 vale o mínimo de **20%**.\n1. Março: paga 20% de 1 000 = 200; sobram 800. Com juros de 10%: 800 × 1,1 = **880** (fatura de abril).\n2. Abril: paga 20% de 880 = 176; sobram 704. Com juros: 704 × 1,1 = **774,40** (fatura de maio).\nResposta **D**.",
+  "distratores": {
+   "A": "600 é 1 000 − 2 × 200: tira 20% do valor inicial duas vezes e esquece os juros.",
+   "B": "640 é 1 000 × 0,8 × 0,8: aplica os pagamentos de 20%, mas esquece os juros de 10%.",
+   "C": "722,50 é 1 000 × 0,85 × 0,85: usa o mínimo antigo de 15% e esquece os juros.",
+   "E": "874,22 é 1 000 × (0,85 × 1,1)²: aplica os juros, mas usa o mínimo antigo de 15%, que não vale mais em 2012."
+  },
+  "dica": "Qual porcentagem mínima vale em março de 2012? Faça mês a mês: pagar o mínimo, depois aplicar os juros sobre o que sobrou.",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 171 do 2º dia do ENEM 2013, 2ª aplicação (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2013-segunda-aplicacao/segundo-dia/o-conselho-monetario-nacional-cmn-determinou-novas-regras-sobre-o-pagamento-minimo-da-fatura/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "porcentagem e juros",
+    "subtopico": "Juros compostos e pagamento mínimo do cartão"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "porcentagem e juros",
+    "subtopico": "Porcentagens sucessivas"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** aplicar porcentagens sucessivas (pagamento e juros) mês a mês.\n\n**O que facilita:** são só dois meses, e as contas dão valores exatos.\n\n**O que dificulta:** o aluno precisa escolher a regra certa pela data (20% em 2012) e aplicar o pagamento antes dos juros; cada distrator troca uma dessas escolhas.\n\n**Fonte:** há resolução publicada desta questão (ver recursos); a resposta foi refeita aqui por dois caminhos (a leitura da alternativa certa e a eliminação das outras) e coincide com o gabarito oficial.",
+   "em_sala": "Peça que os alunos simulem numa tabela a dívida de R$ 1 000 por 12 meses pagando só o mínimo e discutam o resultado.",
+   "atualidades": "Os juros do rotativo do cartão de crédito costumam ser altos; pagar só o mínimo faz a dívida durar muito mais.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 171 do 2º dia do ENEM 2013, 2ª aplicação (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2013-segunda-aplicacao/segundo-dia/o-conselho-monetario-nacional-cmn-determinou-novas-regras-sobre-o-pagamento-minimo-da-fatura/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2013-segunda-aplicacao/segundo-dia/o-conselho-monetario-nacional-cmn-determinou-novas-regras-sobre-o-pagamento-minimo-da-fatura/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2013-segunda-aplicacao/segundo-dia"
+  ]
+ },
+ "172": {
+  "enunciado": "A planta de um apartamento de **6 m × 8 m** foi desenhada num folheto na escala **1 : 50**. Como sobrou espaço, decidiram aumentar o desenho para a escala **1 : 40**.\n\nA pergunta: quanto aumentou, em cm², a área do desenho?",
+  "correta": "1. Escala 1 : 50: 600 cm ÷ 50 = 12 cm e 800 cm ÷ 50 = 16 cm. Área: 12 × 16 = **192 cm²**.\n2. Escala 1 : 40: 600 ÷ 40 = 15 cm e 800 ÷ 40 = 20 cm. Área: 15 × 20 = **300 cm²**.\n3. Aumento: 300 − 192 = **108 cm²**. Resposta **B**.",
+  "distratores": {
+   "A": "0,0108 é o mesmo aumento em m² (108 cm² = 0,0108 m²); a pergunta pede cm².",
+   "C": "Não identificamos a conta que leva a esse valor com os dados do enunciado.",
+   "D": "300 cm² é a área nova do desenho, não o aumento.",
+   "E": "Não identificamos a conta que leva a esse valor com os dados do enunciado."
+  },
+  "dica": "Calcule as medidas do desenho em cada escala, em centímetros. Depois compare as duas áreas.",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 172 do 2º dia do ENEM 2013, 2ª aplicação (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2013-segunda-aplicacao/segundo-dia/em-um-folheto-de-propaganda-foi-desenhada-uma-planta-de-um-apartamento-medindo-6-m-x-8-m-na-escala/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos geométricos",
+    "topico": "grandezas, unidades de medida e escalas",
+    "subtopico": "Escala de plantas"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos geométricos",
+    "topico": "comprimentos, áreas e volumes",
+    "subtopico": "Área de retângulo"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** aplicar escalas em comprimentos e comparar as áreas resultantes.\n\n**O que facilita:** as divisões dão números inteiros (12, 16, 15, 20).\n\n**O que dificulta:** é preciso converter metros para centímetros e calcular as duas áreas antes de subtrair; D atrai quem para na área nova.\n\n**Fonte:** há resolução publicada desta questão (ver recursos); a resposta foi refeita aqui por dois caminhos (a leitura da alternativa certa e a eliminação das outras) e coincide com o gabarito oficial.",
+   "em_sala": "Peça que os alunos desenhem a planta da sala em duas escalas e comparem as áreas no papel.",
+   "atualidades": "Anúncios de imóveis costumam trazer plantas desenhadas em escala.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 172 do 2º dia do ENEM 2013, 2ª aplicação (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2013-segunda-aplicacao/segundo-dia/em-um-folheto-de-propaganda-foi-desenhada-uma-planta-de-um-apartamento-medindo-6-m-x-8-m-na-escala/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2013-segunda-aplicacao/segundo-dia/em-um-folheto-de-propaganda-foi-desenhada-uma-planta-de-um-apartamento-medindo-6-m-x-8-m-na-escala/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2013-segunda-aplicacao/segundo-dia"
+  ]
+ },
+ "173": {
+  "enunciado": "Com a entrada a **R$ 10,00**, uma casa de espetáculos sempre recebe **1 000 pessoas** e fatura R$ 10 000,00. A partir daí, a cada **R$ 2,00** de aumento no ingresso, vêm **40 pessoas a menos**. P é o número de pessoas e F, o faturamento.\n\nA pergunta: qual expressão dá F em função de P?",
+  "correta": "1. Com n aumentos de R$ 2,00: preço v = 10 + 2n e público P = 1 000 − 40n.\n2. Da segunda: n = (1 000 − P) ÷ 40. Substituindo: v = 10 + 2 × (1 000 − P)/40 = 10 + 50 − P/20 = **60 − P/20**.\n3. Faturamento = preço × pessoas: F = (60 − P/20) · P = **−P²/20 + 60P**.\nConferindo com P = 1 000: F = −50 000 + 60 000 = 10 000. ✓ Resposta **A**.",
+  "distratores": {
+   "B": "Tem os sinais trocados: com P = 1 000 daria F = −10 000, um faturamento negativo.",
+   "C": "Esquece de dividir P² por 20: com P = 1 000 daria F = 200 000, e não 10 000.",
+   "D": "O segundo termo perdeu o P: 60 não é faturamento; com P = 1 000 daria F = −49 940.",
+   "E": "Esquece a divisão por 20 e troca os sinais."
+  },
+  "dica": "Escreva o preço em função do número de aumentos e depois em função de P. Teste cada alternativa com P = 1 000: deve dar F = 10 000.",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 173 do 2º dia do ENEM 2013, 2ª aplicação (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2013-segunda-aplicacao/segundo-dia/o-proprietario-de-uma-casa-de-espetaculos-observou-que-colocando-o-valor-da-entrada-r-1000/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos algébricos",
+    "topico": "funções algébricas do 1.º e do 2.º graus, polinomiais, racionais, exponenciais e logarítmicas",
+    "subtopico": "Função do 2º grau: faturamento = preço × quantidade"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "relações de dependência entre grandezas",
+    "subtopico": "Preço e público em relação linear"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** modelar uma situação com duas grandezas ligadas linearmente e obter uma função do 2º grau.\n\n**O que facilita:** testar as alternativas com P = 1 000 (F = 10 000) elimina todas menos A.\n\n**O que dificulta:** montar a expressão exige escrever o preço em função de P, passo que muitos alunos não sabem fazer.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\nNo comentário publicado pelo Descomplica há um passo escrito como \"v = 60 – (P/2)\"; o resultado final (P/20) está certo.",
+   "em_sala": "Mostre as duas estratégias: montar a expressão e testar as alternativas com um valor conhecido.",
+   "atualidades": "Empresas de shows e eventos ajustam o preço dos ingressos conforme a procura esperada.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 173 do 2º dia do ENEM 2013, 2ª aplicação (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2013-segunda-aplicacao/segundo-dia/o-proprietario-de-uma-casa-de-espetaculos-observou-que-colocando-o-valor-da-entrada-r-1000/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2013-segunda-aplicacao/segundo-dia/o-proprietario-de-uma-casa-de-espetaculos-observou-que-colocando-o-valor-da-entrada-r-1000/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2013-segunda-aplicacao/segundo-dia"
+  ]
+ },
+ "174": {
+  "enunciado": "Uma dona de casa compara, em 30 dias com **2 lavagens por dia**, a lavagem manual de louça e a máquina. À mão: **90 L** de água por lavagem. Na máquina: **16 L** de água e **0,9 kWh** por lavagem. A água custa **R$ 6,25 por m³** e a energia, **R$ 0,45 por kWh**. O detergente não entra na conta.\n\nA pergunta: em 30 dias, quanto a lavagem manual fica mais cara que a da máquina?",
+  "correta": "São 30 × 2 = **60 lavagens**.\n1. Manual: 60 × 90 = 5 400 L = 5,4 m³ → 5,4 × 6,25 = **R$ 33,75**.\n2. Máquina, água: 60 × 16 = 960 L = 0,96 m³ → 0,96 × 6,25 = **R$ 6,00**.\n3. Máquina, energia: 60 × 0,9 = 54 kWh → 54 × 0,45 = **R$ 24,30**.\n4. Máquina total: 6,00 + 24,30 = R$ 30,30. Diferença: 33,75 − 30,30 = **R$ 3,45**. Resposta **B**.",
+  "distratores": {
+   "A": "1,72 é a metade da diferença: considera só uma lavagem por dia (30 lavagens).",
+   "C": "Não identificamos a conta que leva a esse valor com os dados do enunciado.",
+   "D": "9,45 é 33,75 − 24,30: esquece a água gasta pela máquina.",
+   "E": "27,75 é 33,75 − 6,00: esquece a energia gasta pela máquina."
+  },
+  "dica": "Quantas lavagens há em 30 dias? Lembre que a máquina gasta água e energia. Quantos litros há em 1 m³?",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 174 do 2º dia do ENEM 2013, 2ª aplicação (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2013-segunda-aplicacao/segundo-dia/uma-dona-de-casa-faz-um-comparativo-de-custos-para-decidir-se-ira-adquirir-uma-maquina-lavadora/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos geométricos",
+    "topico": "grandezas, unidades de medida e escalas",
+    "subtopico": "Conversão de litros em metros cúbicos"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "razões e proporções",
+    "subtopico": "Custo por unidade (m³ e kWh)"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** calcular e comparar custos com várias grandezas (água em m³, energia em kWh).\n\n**O que facilita:** cada conta é simples e o resultado é exato.\n\n**O que dificulta:** é preciso lembrar das duas lavagens por dia, converter litros em m³ e somar água e energia da máquina; cada distrator esquece uma dessas etapas.\n\n**Fonte:** há resolução publicada desta questão (ver recursos); a resposta foi refeita aqui por dois caminhos (a leitura da alternativa certa e a eliminação das outras) e coincide com o gabarito oficial.",
+   "em_sala": "Peça que os alunos leiam contas reais de água e luz e calculem o custo de uma atividade doméstica.",
+   "atualidades": "As contas de água costumam cobrar pelo consumo em metros cúbicos, e as de luz, em quilowatts-hora.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 174 do 2º dia do ENEM 2013, 2ª aplicação (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2013-segunda-aplicacao/segundo-dia/uma-dona-de-casa-faz-um-comparativo-de-custos-para-decidir-se-ira-adquirir-uma-maquina-lavadora/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2013-segunda-aplicacao/segundo-dia/uma-dona-de-casa-faz-um-comparativo-de-custos-para-decidir-se-ira-adquirir-uma-maquina-lavadora/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2013-segunda-aplicacao/segundo-dia"
+  ]
+ },
+ "175": {
+  "enunciado": "Tabela de afastamentos por acidente de trabalho em julho de 2001 (valores aproximados), com o número de empregados e de afastamentos por atividade. Entre elas: crédito, **524 000** empregados e **6 000** afastamentos; administração pública, **1 138 000** e **2 000**; serviços, 6 241 000 e 34 000; indústria pesada, 2 455 000 e 33 000; não classificado, 33 000 e 30.\n\nA pergunta: o grau de risco é a probabilidade de acidente na atividade. Qual atividade tem o menor risco?",
+  "correta": "Risco = afastamentos ÷ empregados.\n- Administração pública: 2 000 ÷ 1 138 000 ≈ **0,18%**.\n- Crédito: 6 000 ÷ 524 000 ≈ 1,15%.\n- As demais atividades da tabela ficam entre cerca de 0,5% e 1,3%.\nA atividade de menor risco é a **administração pública**, com cerca de 0,18%. Resposta **D**.",
+  "distratores": {
+   "A": "1,15% é de fato o risco do crédito, mas não é o menor.",
+   "B": "Não identificamos a conta que leva a esse valor com os dados do enunciado.",
+   "C": "O número de empregados não mede o risco; o que importa é a proporção de afastamentos.",
+   "E": "A conclusão está certa, mas o motivo não: o número absoluto de afastamentos não mede risco, e sim a proporção."
+  },
+  "dica": "Grau de risco é uma probabilidade. Divida os afastamentos pelos empregados em cada atividade e compare.",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 175 do 2º dia do ENEM 2013, 2ª aplicação (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2013-segunda-aplicacao/segundo-dia/tabela-apresenta-os-registros-de-ocorrencia-de-acidentes-de-trabalho-por-categorias-economicas-no/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos de estatística e probabilidade",
+    "topico": "noções de probabilidade",
+    "subtopico": "Probabilidade como frequência relativa"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos de estatística e probabilidade",
+    "topico": "representação e análise de dados",
+    "subtopico": "Leitura de tabela"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** comparar riscos usando frequências relativas, e não valores absolutos.\n\n**O que facilita:** a administração pública tem poucos afastamentos e muitos empregados, o que se percebe sem fazer todas as contas.\n\n**O que dificulta:** E chega à atividade certa com o argumento errado (valor absoluto); o aluno precisa avaliar também a justificativa.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\nA linha \"Não classificado\" (30 em 33 000, cerca de 0,09%) tem proporção menor, mas não é uma atividade em que se possa trabalhar; a resolução do Descomplica também a deixa de fora.",
+   "em_sala": "Peça que os alunos calculem o risco de todas as atividades e as ordenem, discutindo a diferença entre número absoluto e proporção.",
+   "atualidades": "Normas de segurança do trabalho e equipamentos de proteção individual ajudam a reduzir acidentes.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 175 do 2º dia do ENEM 2013, 2ª aplicação (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2013-segunda-aplicacao/segundo-dia/tabela-apresenta-os-registros-de-ocorrencia-de-acidentes-de-trabalho-por-categorias-economicas-no/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2013-segunda-aplicacao/segundo-dia/tabela-apresenta-os-registros-de-ocorrencia-de-acidentes-de-trabalho-por-categorias-economicas-no/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2013-segunda-aplicacao/segundo-dia"
+  ]
+ },
+ "176": {
+  "enunciado": "Num experimento, a população de uma cultura de bactérias cai **pela metade a cada hora**, por causa de um bactericida.\n\nA pergunta: que tipo de função modela o número de bactérias em função do tempo?",
+  "correta": "Cair pela metade a cada hora é multiplicar sempre por 1/2: N(t) = N₀ · (1/2)ᵗ. A variável t está no expoente, por isso é uma função **exponencial** (decrescente). Resposta **E**.",
+  "distratores": {
+   "A": "Na função afim a população diminuiria sempre a mesma quantidade por hora; aqui ela diminui sempre na mesma proporção.",
+   "B": "Seno é uma função periódica, que sobe e desce; a população só diminui.",
+   "C": "Cosseno também é periódica, como o seno.",
+   "D": "A população diminui com o tempo; uma função crescente não serve. E a logarítmica não tem a variável no expoente."
+  },
+  "dica": "Se a população cai pela metade a cada hora, quanto sobra depois de 1, 2 e 3 horas? Onde aparece o tempo nessa conta?",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 176 do 2º dia do ENEM 2013, 2ª aplicação (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2013-segunda-aplicacao/segundo-dia/em-um-experimento-uma-cultura-de-bacterias-tem-sua-populacao-reduzida-pela-metade-cada-hora/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos algébricos",
+    "topico": "funções algébricas do 1.º e do 2.º graus, polinomiais, racionais, exponenciais e logarítmicas",
+    "subtopico": "Função exponencial decrescente"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos algébricos",
+    "topico": "gráficos e funções",
+    "subtopico": "Escolha do modelo de função"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** reconhecer uma situação de crescimento ou decrescimento exponencial.\n\n**O que facilita:** a expressão \"pela metade a cada hora\" é um caso clássico de exponencial.\n\n**O que dificulta:** A atrai quem confunde diminuir \"a mesma quantidade\" (afim) com diminuir \"na mesma proporção\" (exponencial).\n\n**Fonte:** há resolução publicada desta questão (ver recursos); a resposta foi refeita aqui por dois caminhos (a leitura da alternativa certa e a eliminação das outras) e coincide com o gabarito oficial.",
+   "em_sala": "Peça que os alunos façam a tabela e o gráfico da população por 6 horas, partindo de 6 400 bactérias.",
+   "atualidades": "Modelos exponenciais também descrevem o decaimento de substâncias radioativas e a eliminação de medicamentos pelo corpo.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 176 do 2º dia do ENEM 2013, 2ª aplicação (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2013-segunda-aplicacao/segundo-dia/em-um-experimento-uma-cultura-de-bacterias-tem-sua-populacao-reduzida-pela-metade-cada-hora/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2013-segunda-aplicacao/segundo-dia/em-um-experimento-uma-cultura-de-bacterias-tem-sua-populacao-reduzida-pela-metade-cada-hora/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2013-segunda-aplicacao/segundo-dia"
+  ]
+ },
+ "177": {
+  "enunciado": "Uma caixa de fichas pretas e brancas ensina a montar uma sequência de barcos. Cada figura tem uma vela em forma de triângulo e um casco em forma de retângulo. Na 1ª figura: vela com 1 ficha, casco com 1 fileira de 2. Na 2ª: vela com 1 + 2 = 3, casco com 2 fileiras de 3. Na 3ª: vela com 1 + 2 + 3 = 6, casco com 3 fileiras de 4. Na 4ª: vela com 10, casco com 4 fileiras de 5.\n\nA pergunta: quantas fichas são necessárias para formar a 15ª figura?",
+  "correta": "Na figura n:\n- **Vela:** 1 + 2 + ... + n = n(n + 1)/2.\n- **Casco:** n fileiras de (n + 1) fichas = n(n + 1).\nPara n = 15: vela = 15 × 16 ÷ 2 = **120**; casco = 15 × 16 = **240**. Total: 120 + 240 = **360**. Resposta **E**.",
+  "distratores": {
+   "A": "Não identificamos a conta que leva a esse valor com os dados do enunciado.",
+   "B": "Não identificamos a conta que leva a esse valor com os dados do enunciado.",
+   "C": "120 é só a vela da 15ª figura; falta o casco.",
+   "D": "240 é só o casco da 15ª figura; falta a vela."
+  },
+  "dica": "Conte separadamente a vela e o casco nas quatro figuras. Que padrão cada parte segue?",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 177 do 2º dia do ENEM 2013, 2ª aplicação (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2013-segunda-aplicacao/segundo-dia/uma-fabrica-de-brinquedos-educativos-vende-uma-caixa-com-fichas-pretas-e-fichas-brancas-para-compor/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "sequências e progressões",
+    "subtopico": "Padrão de figuras e números triangulares"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos algébricos",
+    "topico": "equações e inequações",
+    "subtopico": "Generalização com expressão algébrica"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** generalizar um padrão de figuras dividindo-o em partes (triângulo e retângulo).\n\n**O que facilita:** separar vela e casco deixa cada padrão simples.\n\n**O que dificulta:** o aluno precisa ver duas regras diferentes, uma para cada parte do barco; C e D são cada uma das partes sozinha.\n\n**Fonte:** há resolução publicada desta questão (ver recursos); a resposta foi refeita aqui por dois caminhos (a leitura da alternativa certa e a eliminação das outras) e coincide com o gabarito oficial.\n\nNa figura do banco, as fichas aparecem como o sinal \"¿\" no lugar de círculos; a contagem não muda, mas vale avisar a turma.",
+   "em_sala": "Peça que os alunos montem as quatro primeiras figuras com tampinhas e registrem numa tabela as fichas da vela, do casco e o total.",
+   "atualidades": "Atividades com padrões de figuras são usadas para introduzir a álgebra nas escolas.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 177 do 2º dia do ENEM 2013, 2ª aplicação (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2013-segunda-aplicacao/segundo-dia/uma-fabrica-de-brinquedos-educativos-vende-uma-caixa-com-fichas-pretas-e-fichas-brancas-para-compor/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2013-segunda-aplicacao/segundo-dia/uma-fabrica-de-brinquedos-educativos-vende-uma-caixa-com-fichas-pretas-e-fichas-brancas-para-compor/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2013-segunda-aplicacao/segundo-dia"
+  ]
+ },
+ "178": {
+  "enunciado": "Efeito Doppler: quando a fonte de som se aproxima do ouvinte, ele ouve uma frequência maior que a da fonte parada (ƒ); quando ela se afasta, uma frequência menor. Em quatro experimentos, as frequências ouvidas foram: ƒ₁ = 1,1ƒ; ƒ₂ = 0,99ƒ₁; ƒ₁ = 0,9ƒ₃; ƒ₄ = 0,9ƒ.\n\nA pergunta: em quais experimentos a fonte se afastou do ouvinte?",
+  "correta": "Basta comparar cada frequência com ƒ (fonte parada): menor que ƒ = afastou.\n1. ƒ₁ = **1,1ƒ** > ƒ → aproximou.\n2. ƒ₂ = 0,99 × 1,1ƒ = **1,089ƒ** > ƒ → aproximou.\n3. ƒ₃ = ƒ₁ ÷ 0,9 = 1,1ƒ ÷ 0,9 ≈ **1,22ƒ** > ƒ → aproximou.\n4. ƒ₄ = **0,9ƒ** < ƒ → afastou.\nSó no experimento 4. Resposta **E**.",
+  "distratores": {
+   "A": "Nos experimentos 1, 2 e 3 a frequência ouvida é maior que ƒ: a fonte se aproximou.",
+   "B": "ƒ₂ e ƒ₃ são maiores que ƒ; o fator 0,99 e o 0,9 comparam com ƒ₁, não com ƒ.",
+   "C": "ƒ₂ é menor que ƒ₁, mas ainda é maior que ƒ (1,089ƒ); a comparação deve ser feita com ƒ.",
+   "D": "ƒ₁ = 0,9ƒ₃ quer dizer que ƒ₃ é maior que ƒ₁, e não menor."
+  },
+  "dica": "Escreva cada frequência como um número vezes ƒ. Quais ficaram menores que 1 vez ƒ?",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 178 do 2º dia do ENEM 2013, 2ª aplicação (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2013-segunda-aplicacao/segundo-dia/uma-caracteristica-interessante-som-e-sua-frequencia-quando-uma-fonte-sonora-se-aproxima/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "razões e proporções",
+    "subtopico": "Comparação de grandezas por fatores multiplicativos"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "desigualdades",
+    "subtopico": "Comparação com um valor de referência"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** comparar grandezas escritas em relação umas às outras, reduzindo todas a uma mesma referência (ƒ).\n\n**O que facilita:** o enunciado explica o efeito Doppler, e as contas são multiplicações e uma divisão.\n\n**O que dificulta:** as relações estão encadeadas (ƒ₂ depende de ƒ₁; ƒ₁ é escrita a partir de ƒ₃); quem compara com a frequência errada cai em B, C ou D.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.",
+   "em_sala": "Peça que os alunos escrevam todas as frequências na forma k · ƒ e as ordenem numa reta.",
+   "atualidades": "O efeito Doppler é usado em radares de velocidade e em exames de ultrassom que medem o fluxo do sangue.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 178 do 2º dia do ENEM 2013, 2ª aplicação (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2013-segunda-aplicacao/segundo-dia/uma-caracteristica-interessante-som-e-sua-frequencia-quando-uma-fonte-sonora-se-aproxima/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2013-segunda-aplicacao/segundo-dia/uma-caracteristica-interessante-som-e-sua-frequencia-quando-uma-fonte-sonora-se-aproxima/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2013-segunda-aplicacao/segundo-dia"
+  ]
+ },
+ "179": {
+  "enunciado": "Um trabalhador ficou 6 meses sem pagar a fatura do cartão, sem fazer novas compras, com juros e encargos a cada mês. O gráfico mostra o saldo devedor: começa em **R$ 500** (mês 0), passa por cerca de R$ 560 (mês 1), R$ 635, R$ 725, R$ 825, R$ 930 e chega a cerca de **R$ 1 040** no mês 6. Os pontos formam uma curva que sobe cada vez mais rápido.\n\nA pergunta: como são o saldo devedor inicial, a parcela mensal de juros e a taxa de juros?",
+  "correta": "1. **Saldo inicial:** o gráfico começa em **R$ 500,00**.\n2. **Parcela de juros:** os aumentos mensais crescem (cerca de 60, 75, 90, 100...), então a parcela é **variável** (juros compostos).\n3. **Taxa:** com 10% ao mês, a dívida seria 500 × 1,1⁶ ≈ R$ 886 em 6 meses. Como chegou a cerca de R$ 1 040, a taxa é **superior a 10%** ao mês.\nResposta **C**.",
+  "distratores": {
+   "A": "Os aumentos mensais crescem, então a parcela não é constante; e a taxa passa de 10%.",
+   "B": "R$ 560,00 é o saldo depois do 1º mês, não o inicial.",
+   "D": "R$ 560,00 é o saldo do 1º mês, e a parcela não é constante.",
+   "E": "Com 10% ao mês a dívida chegaria a cerca de R$ 886, abaixo dos cerca de R$ 1 040 do gráfico; a taxa é maior que 10%."
+  },
+  "dica": "Onde o gráfico começa? Os aumentos de um mês para outro são iguais ou crescem? Quanto seria a dívida com 10% ao mês?",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 179 do 2º dia do ENEM 2013, 2ª aplicação (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2013-segunda-aplicacao/segundo-dia/um-trabalhador-possui-um-cartao-de-credito-que-em-determinado-mes-apresenta-o-saldo-devedor/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "porcentagem e juros",
+    "subtopico": "Juros compostos"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos algébricos",
+    "topico": "gráficos e funções",
+    "subtopico": "Leitura de gráfico de crescimento"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** interpretar o gráfico de uma dívida com juros compostos e estimar a taxa comparando com um valor de referência.\n\n**O que facilita:** o saldo inicial e o crescimento cada vez maior se veem no gráfico.\n\n**O que dificulta:** para saber se a taxa passa de 10%, é preciso calcular 1,1⁶ (ou testar mês a mês); E atrai quem acerta as duas primeiras partes e chuta a taxa.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.",
+   "em_sala": "Peça que os alunos simulem a dívida de R$ 500 com taxas de 10% e 15% ao mês e comparem com o gráfico.",
+   "atualidades": "Programas de renegociação de dívidas costumam oferecer descontos nos juros acumulados por atraso.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 179 do 2º dia do ENEM 2013, 2ª aplicação (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2013-segunda-aplicacao/segundo-dia/um-trabalhador-possui-um-cartao-de-credito-que-em-determinado-mes-apresenta-o-saldo-devedor/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2013-segunda-aplicacao/segundo-dia/um-trabalhador-possui-um-cartao-de-credito-que-em-determinado-mes-apresenta-o-saldo-devedor/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2013-segunda-aplicacao/segundo-dia"
+  ]
+ },
+ "180": {
+  "enunciado": "Para estimar o tamanho de uma população de animais, captura-se e marca-se um grupo, que é solto. Depois, faz-se uma segunda captura e vê-se quantos já estavam marcados. A fórmula é **m₂/n₂ = n₁/N**: n₁ = marcados na 1ª amostragem; n₂ = capturados na 2ª amostragem (o texto diz \"marcados na segunda amostragem\"); m₂ = indivíduos da 2ª amostragem que já tinham marca; N = população estimada. Na contagem: n₁ = **120**; n₂ = **150**; m₂ = **100**.\n\nA pergunta: qual é o número estimado de indivíduos da população?",
+  "correta": "Substituindo na fórmula: 100/150 = 120/N.\nN = 120 × 150 ÷ 100 = 18 000 ÷ 100 = **180**. Resposta **B**.\n(Ideia: na 2ª captura, 2/3 já tinham marca; então os 120 marcados devem ser cerca de 2/3 da população.)",
+  "distratores": {
+   "A": "Não identificamos a conta que leva a esse valor com os dados do enunciado.",
+   "C": "125 é 100 × 150 ÷ 120: troca n₁ por m₂ na fórmula.",
+   "D": "Não identificamos a conta que leva a esse valor com os dados do enunciado.",
+   "E": "80 é 120 × 100 ÷ 150: inverte a fração da fórmula."
+  },
+  "dica": "Que fração da segunda captura já tinha marca? Se os 120 marcados representam essa mesma fração da população, quanto é a população?",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 180 do 2º dia do ENEM 2013, 2ª aplicação (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2013-segunda-aplicacao/segundo-dia/estimativa-numero-de-individuos-de-uma-populacao-de-animais-frequentemente-envolve-captura/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "razões e proporções",
+    "subtopico": "Proporção e regra de três"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos de estatística e probabilidade",
+    "topico": "noções de probabilidade",
+    "subtopico": "Estimativa por amostragem (captura e recaptura)"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** aplicar uma fórmula de proporção dada no enunciado a um contexto de biologia.\n\n**O que facilita:** a fórmula já vem pronta, e a conta é uma regra de três.\n\n**O que dificulta:** as definições de n₂ e m₂ são parecidas (e o texto chama n₂ de \"marcados\" na 2ª amostragem); quem troca os valores de lugar chega a C ou E.\n\n**Fonte:** há resolução publicada desta questão (ver recursos); a resposta foi refeita aqui por dois caminhos (a leitura da alternativa certa e a eliminação das outras) e coincide com o gabarito oficial.\n\nO enunciado define n₂ como \"número de indivíduos marcados na segunda amostragem\"; pelo método, é o número de indivíduos capturados nela. Vale explicar à turma.",
+   "em_sala": "Simule a captura e recaptura com feijões num pote: marque alguns, misture, retire uma amostra e estime o total.",
+   "atualidades": "O método de captura e recaptura é usado em estudos de fauna para estimar o tamanho de populações de animais.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 180 do 2º dia do ENEM 2013, 2ª aplicação (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2013-segunda-aplicacao/segundo-dia/estimativa-numero-de-individuos-de-uma-populacao-de-animais-frequentemente-envolve-captura/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2013-segunda-aplicacao/segundo-dia/estimativa-numero-de-individuos-de-uma-populacao-de-animais-frequentemente-envolve-captura/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2013-segunda-aplicacao/segundo-dia"
+  ]
  }
 }
