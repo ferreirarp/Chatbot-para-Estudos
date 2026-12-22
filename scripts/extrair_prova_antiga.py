@@ -38,6 +38,7 @@ import extrair_prova_regular as E  # noqa: E402
 import estruturar_questoes as ES  # noqa: E402  (textos compartilhados, como em 2009+)
 ES.CREDITO_FORA = True  # crédito colado na figura dos textos de apoio vira texto (pedido de 21/12)
 ES.FIO_DE_TABELA_NAO_E_FRACAO = True  # borda de célula não é traço de fração (2007 T23)
+ES.TEXTO_ANTIGO = True  # letra grega maior que a linha não a torna fórmula (2006 T52)
 ES.POEMA_ANTIGO = True  # números de verso, duas colunas, estrofes e quadro de poema (pedido de 21/12)
 from comum import CACHE, RAIZ  # noqa: E402
 
@@ -456,7 +457,9 @@ def linhas_da_questao(pdf, q: dict, dividir: bool = True) -> list[dict]:
             r[0] <= (o["x0"] + o["x1"]) / 2 <= r[2] and r[1] <= (o["top"] + o["bottom"]) / 2 <= r[3]
             and not any(c[0] - 1 <= (o["x0"] + o["x1"]) / 2 <= c[2] + 1 and c[1] - 1 <= (o["top"] + o["bottom"]) / 2 <= c[3] + 1
                         for c in caixas_pag))).crop(r)
-        for ln in pg.extract_text_lines(return_chars=True, strip=True):
+        # tolerância proporcional à letra: no crédito em corpo 6 de 2008 o espaço não vem como caractere e o
+        # vão é de 1,6 pt ("et al.O mecanismo", "Chronicle.In:"); com a tolerância fixa de 3 pt sumia
+        for ln in pg.extract_text_lines(return_chars=True, strip=True, x_tolerance_ratio=0.25):
             chars = [c for c in ln["chars"] if c["text"].strip()]
             if not chars:
                 continue
@@ -570,7 +573,10 @@ def texto_da_questao(pdf, q: dict) -> tuple[str, dict[str, str]]:
             atual = letra
             alternativas[atual] = t
         elif atual:
-            alternativas[atual] = (alternativas[atual] + " " + t).strip()
+            # "cana-de-" no fim da linha + "açúcar": palavra composta, junta sem espaço (o "I-" de "I- a
+            # afirmativa", 1998 Q013, fica: antes do hífen tem de haver letra minúscula)
+            junta = "" if re.search(r"[a-zà-ÿ]-$", alternativas[atual]) else " "
+            alternativas[atual] = (alternativas[atual] + junta + t).strip()
         else:
             corpo.append(t)
     return "\n".join(corpo).strip(), alternativas
@@ -659,6 +665,44 @@ def symbol_padrao(prova: Path) -> Path:
     return copia
 
 
+# Fonte Symbol (Adobe), códigos 0x22-0x7E fora das letras e 0xA0-0xFF: o PDF guarda o código e o pdfplumber o
+# lê como Latin-1 ("®" no lugar de "→", 1999) ou como "(cid:N)" (1998). As letras (a -> α) vêm do
+# estruturar_questoes.SYMBOL. O 0xBE (extensor de seta) é usado como travessão (1998 Q017): vira "—".
+SYMBOL_ALTO = dict(zip(
+    [0x22, 0x24, 0x27, 0x2A, 0x2D, 0x40, 0x5C, 0x5E, 0x7E] + list(range(0xA1, 0xC0)) + list(range(0xC0, 0xE0)),
+    "∀∃∋∗−≅∴⊥∼" "ϒ′≤⁄∞ƒ♣♦♥♠↔←↑→↓°±″≥×∝∂•÷≠≡≈…⏐—↵" "ℵℑℜ℘⊗⊕∅∩∪⊃⊇⊄⊂⊆∈∉∠∇®©™∏√⋅¬∧∨⇔⇐⇑⇒⇓"))
+# "(cid:N)" de outras fontes, conferidos no PDF (pedido da correção de 21/12)
+CID_CONHECIDO = {
+    (2005, "Wingdings", 131): "•",        # marcador de lista (Q055)
+    (2008, "ArialMT-Identity-H", 377): "•",  # marcador de lista dos projetos I-III (Q007)
+    (2008, "SymbolMT-Identity-H", 80): "μ",  # "(μm)" no eixo do gráfico (Q024)
+}
+
+
+def corrigir_caracteres(ano: int, pdf) -> None:
+    """Acerta o texto dos caracteres antes de qualquer leitura (questões e textos de apoio): fonte Symbol
+    (1998, 1999), "(cid:N)" conhecidos (2005, 2008) e as aspas de 2000 (a fonte Franklin Gothic traz “ ” como
+    "―" e "‖"; em 2004 o "―" é travessão de verdade e fica). Não muda as imagens."""
+    for pg in pdf.pages:
+        for c in pg.chars:
+            t, fonte = c["text"], c["fontname"]
+            m = re.fullmatch(r"\(cid:(\d+)\)", t)
+            if m:
+                n = int(m.group(1))
+                novo = next((v for (a, f, k), v in CID_CONHECIDO.items() if a == ano and f in fonte and k == n), None)
+                if novo is None and fonte.split("+")[-1] == "Symbol":
+                    novo = SYMBOL_ALTO.get(n)
+                if novo:
+                    c["text"] = novo
+            elif fonte.split("+")[-1] == "Symbol" and len(t) == 1:
+                if ord(t) in SYMBOL_ALTO:
+                    c["text"] = SYMBOL_ALTO[ord(t)]
+                elif t.isascii() and t.isalpha():
+                    c["text"] = t.translate(ES.SYMBOL)
+            elif ano == 2000 and "Franklin Gothic" in fonte and t in "―‖":
+                c["text"] = "“" if t == "―" else "”"
+
+
 def processar(ano: int, saida_raiz: Path) -> Path:
     prova = CACHE / str(ano) / f"{ano}_amarela.pdf"
     if not prova.exists():
@@ -677,6 +721,7 @@ def processar(ano: int, saida_raiz: Path) -> Path:
     # marcas, porque a marca de 2001 ("8888") depende delas.
     # Cópias ficam a até 0,7 pt; letras dobradas de verdade ("ll" de "William") a 1,2 pt ou mais.
     pdf.pages = [pg.dedupe_chars(tolerance=1.0) for pg in pdf.pages]
+    corrigir_caracteres(ano, pdf)
     global FONTE_LETRA
     FONTE_LETRA = achar_fonte_letra(pdf) if PERFIS[ano]["alt"] == "isolada" else None
     # troca, só durante este script, as funções do extrator atual que dependem da marca "QUESTÃO N"

@@ -549,7 +549,7 @@
     "area": null,
     "numero": 17,
     "lingua_estrangeira": null,
-    "enunciado": "A discussão sobre gramática na classe está “quente”. Será que os brasileiros sabem gramática? A\nprofessora de Português propõe para debate o seguinte texto:\nPRA MIM BRINCAR\nNão há nada mais gostoso do que o mim sujeito de verbo no infinito. Pra mim brincar. As cariocas\nque não sabem gramática falam assim. Todos os brasileiros deviam de querer falar como as cariocas que\nnão sabem gramática.\n(cid:190) As palavras mais feias da língua portuguesa são quiçá, alhures e miúde.\n(BANDEIRA, Manuel. Seleta em prosa e verso. Org: Emanuel de Moraes.\n4ª ed. Rio de Janeiro, José Olympio, 1986. Pág. 19)\nCom a orientação da professora e após o debate sobre o texto de Manuel Bandeira, os alunos chegaram à\nseguinte conclusão:",
+    "enunciado": "A discussão sobre gramática na classe está “quente”. Será que os brasileiros sabem gramática? A\nprofessora de Português propõe para debate o seguinte texto:\nPRA MIM BRINCAR\nNão há nada mais gostoso do que o mim sujeito de verbo no infinito. Pra mim brincar. As cariocas\nque não sabem gramática falam assim. Todos os brasileiros deviam de querer falar como as cariocas que\nnão sabem gramática.\n— As palavras mais feias da língua portuguesa são quiçá, alhures e miúde.\n(BANDEIRA, Manuel. Seleta em prosa e verso. Org: Emanuel de Moraes.\n4ª ed. Rio de Janeiro, José Olympio, 1986. Pág. 19)\nCom a orientação da professora e após o debate sobre o texto de Manuel Bandeira, os alunos chegaram à\nseguinte conclusão:",
     "alternativas": {
       "A": "uma das propostas mais ousadas do Modernismo foi a busca da identidade do povo brasileiro e o registro, no texto literário, da diversidade das falas brasileiras.",
       "B": "apesar de os modernistas registrarem as falas regionais do Brasil, ainda foram preconceituosos em relação às cariocas.",
@@ -566,9 +566,7 @@
     ],
     "imagem": "img/regular_D1_CD1_Q017.png",
     "texto_fiel": false,
-    "alertas": [
-      "caractere sem mapa (cid) no texto"
-    ],
+    "alertas": [],
     "fonte": {
       "prova": "https://download.inep.gov.br/educacao_basica/enem/provas/1998/1998_amarela.pdf",
       "gabarito": "docs/status/listas/gabaritos_1998_2008.json"
@@ -958,7 +956,7 @@
     "area": null,
     "numero": 29,
     "lingua_estrangeira": null,
-    "enunciado": "Quando se dá uma pedalada na bicicleta ao lado (isto é,\nquando a coroa acionada pelos pedais dá uma volta\ncompleta), qual é a distância aproximada percorrida pela\nbicicleta, sabendo-se que o comprimento de um círculo de raio\nR é igual a 2p R, onde p » 3?",
+    "enunciado": "Quando se dá uma pedalada na bicicleta ao lado (isto é,\nquando a coroa acionada pelos pedais dá uma volta\ncompleta), qual é a distância aproximada percorrida pela\nbicicleta, sabendo-se que o comprimento de um círculo de raio\nR é igual a 2π R, onde π ≈ 3?",
     "alternativas": {
       "A": "1,2 m",
       "B": "2,4 m 80 cm 10 cm 30 cm",
@@ -2089,7 +2087,7 @@
     "area": null,
     "numero": 63,
     "lingua_estrangeira": null,
-    "enunciado": "O pH informa a acidez ou a basicidade de uma solução. A escala abaixo apresenta a natureza e o pH\nde algumas soluções e da água pura, a 25(cid:176) C.\nácido neutro básico\n0 1 2 3 4 5 6 7 8 9 10 11 12 13 14\nsuco de saliva água clara de sabão\nlimão pura ovo\nUma solução desconhecida estava sendo testada no laboratório por um grupo de alunos. Esses alunos\ndecidiram que deveriam medir o pH dessa solução como um dos parâmetros escolhidos na\nidentificação da solução. Os resultados obtidos estão na tabela abaixo.\nAluno Valor de pH\nCarlos 4,5\nGustavo 5,5\nSimone 5,0\nValéria 6,0\nPaulo 4,5\nWagner 5,0\nRenata 5,0\nRodrigo 5,5\nAugusta 5,0\nEliane 5,5\nDa solução testada pelos alunos, o professor retirou 100ml e adicionou água até completar 200ml de\nsolução diluída. O próximo grupo de alunos a medir o pH deverá encontrar para o mesmo:",
+    "enunciado": "O pH informa a acidez ou a basicidade de uma solução. A escala abaixo apresenta a natureza e o pH\nde algumas soluções e da água pura, a 25° C.\nácido neutro básico\n0 1 2 3 4 5 6 7 8 9 10 11 12 13 14\nsuco de saliva água clara de sabão\nlimão pura ovo\nUma solução desconhecida estava sendo testada no laboratório por um grupo de alunos. Esses alunos\ndecidiram que deveriam medir o pH dessa solução como um dos parâmetros escolhidos na\nidentificação da solução. Os resultados obtidos estão na tabela abaixo.\nAluno Valor de pH\nCarlos 4,5\nGustavo 5,5\nSimone 5,0\nValéria 6,0\nPaulo 4,5\nWagner 5,0\nRenata 5,0\nRodrigo 5,5\nAugusta 5,0\nEliane 5,5\nDa solução testada pelos alunos, o professor retirou 100ml e adicionou água até completar 200ml de\nsolução diluída. O próximo grupo de alunos a medir o pH deverá encontrar para o mesmo:",
     "alternativas": {
       "A": "valores inferiores a 1,0.",
       "B": "os mesmos valores.",
@@ -2105,9 +2103,7 @@
     ],
     "imagem": "img/regular_D1_CD1_Q063.png",
     "texto_fiel": false,
-    "alertas": [
-      "caractere sem mapa (cid) no texto"
-    ],
+    "alertas": [],
     "fonte": {
       "prova": "https://download.inep.gov.br/educacao_basica/enem/provas/1998/1998_amarela.pdf",
       "gabarito": "docs/status/listas/gabaritos_1998_2008.json"

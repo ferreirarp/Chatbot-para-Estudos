@@ -31,6 +31,18 @@ certos (→, ≤, ×, ↑): `regular_D1_CD1_Q009/Q025/Q035/Q056/Q057.png`, `bloc
 `blocos/regular_D1_CD1_T14_f2.png` (quadro dos indicadores, usado pela Q014). Nomes iguais; nada apagado. Ainda faltam
 em 1999 a linha separadora no pé (conserto 4).
 
+**AVISO DA BACK (22/12/2026) — conserto 7 feito (detalhes de texto):** regravados os JSON de questões de 1998,
+1999, 2000, 2004, 2005, 2006, 2007 e 2008 e os textos de apoio de 1998, 1999, 2000 e 2006. Mudou: aspas “ ” em 2000
+(Q004, Q010, Q018, Q024, Q029, Q032, Q035, Q045, Q051, Q057, T52); hífen + espaço nas alternativas (2005 Q053; 2006
+Q044, Q056; 2007 Q010, Q017, Q019, Q021, Q022, Q031, Q052; 2008 Q020, Q061); espaço nos créditos (2008 Q006, Q020,
+Q047, Q053, Q055, Q061; também 2004 Q032, 2005 Q050, 2007 Q007, Q018, Q037, Q042); "(cid:N)" (1998 Q017 "—", Q063 "°";
+2005 Q055 e 2008 Q007 "•"; 2008 Q024 "μ"); Symbol no texto escondido de 1999 (Q009 "→", Q025 "≤", Q035 e Q057 "×") e
+1998 Q029 ("π ≈ 3"); 1998 T31 (as setas "⇓" agora são texto; figuras T31_f1 e T31_f2 apagadas); 1999 T03 (a 1ª
+linha, "4,5 ×10⁹ anos", agora é texto; figura T03_f1 apagada); 2006 T52 (a linha do ε agora é texto; a figura da
+fórmula agora se chama T52_f2 e a T52_f3 foi apagada). Ficam como estão: 2004 Q022 "―" (é travessão no PDF), 2002
+Q023 e 2006 Q053 "´" (está assim no PDF), 2005 Q046 (correção à mão). 2008 Q006: sua edição das alternativas continua
+valendo (mudou só o enunciado).
+
 **AVISO DA BACK (22/12/2026) — conserto 6 feito (poemas):** regravados os `regular_D1_CD1_textos_base.json` de
 1998, 2003, 2004, 2005, 2006, 2007 e 2008. Mudaram: 2003 T10 (estrofes), 2004 T20 e T26 (o poema do quadro agora é
 texto, com o crédito; as figuras `T20_f1` e `T26_f1` foram apagadas), 2005 T01, T20 e T58 (coluna da esquerda inteira

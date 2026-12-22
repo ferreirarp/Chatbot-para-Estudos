@@ -70,7 +70,20 @@ linhas em branco); 7. detalhes de texto (aspas 2000, hífen+espaço, espaço em 
   Conferidos no PDF os espaços de 2005 T20 e T58 (as linhas em branco seguem o original, mesmo onde o poema não tem
   estrofe). Verificador: 587 antes e depois. Fora: 2006 Q008 e a linha vazia no estilo "linhas" (Front, registrados
   em `problemas-front-back.md`).
-- 7 e 8: a fazer.
+- **7 PRONTO (22/12):** detalhes de texto (1998-2008). `extrair_prova_antiga.py`: `corrigir_caracteres` (antes de
+  qualquer leitura; não muda imagens): fonte Symbol pela tabela Adobe (`SYMBOL_ALTO`: 1999 "®"→"→", "£"→"≤", "´"→"×";
+  1998 "(cid:176)"→"°", "(cid:223)"→"⇓", "(cid:190)"→"—"; letras gregas, 1998 Q029 "2p R"→"2π R"), "(cid:N)"
+  conferidos no PDF (`CID_CONHECIDO`: 2005 Q055 e 2008 Q007 "•", 2008 Q024 "μ") e aspas de 2000 (fonte Franklin
+  Gothic: "―"/"‖"→"“"/"”"); hífen de palavra composta no fim da linha da alternativa junta sem espaço; tolerância de
+  espaço proporcional à letra (`x_tolerance_ratio=0.25`: "et al. O", ". In:", "GTÁGUAS, MPF"; de quebra "os filhos",
+  "1983 1987" em 2007). `estruturar_questoes.py`: `TEXTO_ANTIGO` (letra grega maior que a linha não a faz fórmula:
+  2006 T52). 47 itens mudaram (lista no aviso de `correcao.md`); imagens apagadas: 1998 T31_f1 e f2 (setas viraram
+  "⇓" no texto), 1999 T03_f1 (1ª linha agora é texto), 2006 T52_f3 (a fórmula passou a ser a T52_f2); sem outras
+  referências. Ficam: 2002 Q023 e 2006 Q053 "´" (está assim no PDF), 2004 Q022/T20 "―" (travessão de verdade),
+  2005 Q046 "(cid:121)" (Braile, correção à mão), 1999 Q025 "1 2" no texto escondido (fração 1/2 empilhada; antes
+  "12"), 2006 Q040 "km ," no texto escondido. 2008 Q006 tem edição à mão só nas alternativas (mudou só o enunciado).
+  2010 regular D1 igual. Verificador: 587 antes e depois.
+- 8: a fazer.
 
 **Estado (antes do pedido acima):** nenhum pedido aberto da correção. Tudo commitado e enviado. Nada publicado (só com a revisão completa e o
 sim da Roberta). Verificador (`python3 scripts/manutencao.py --so-verificar`): **593 pendências**, estável.

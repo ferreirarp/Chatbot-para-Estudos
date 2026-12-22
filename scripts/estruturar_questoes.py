@@ -52,6 +52,10 @@ FIO_DE_TABELA_NAO_E_FRACAO = False
 # colunas saem uma depois da outra, linha em branco só onde há espaço maior (estrofe) e moldura de traços finos
 # em volta de texto não é figura (2003 T10, 2004 T20/T26, 2005 T01/T20/T58, 2006 T05, 2007 T27, 2008 T12)
 POEMA_ANTIGO = False
+# 1998-2008 (ligado por extrair_prova_antiga.py): símbolo solto maior que o resto da linha ("ε" em corpo 12 numa
+# linha de corpo 9,5, 2006 T52) não define o tamanho da linha; antes, as letras normais viravam índices e a linha,
+# fórmula recortada como imagem
+TEXTO_ANTIGO = False
 RE_CREDITO = re.compile(r"adapta|Fonte:|Dispon[ií]vel|Acesso em|Internet:|\bIn:|Minist[ée]rio|[,/]\s?(?:19|20)\d{2}\b"
                         r"|\bvol\.|n\.\s?º|\bp\.\s?\d|\bpp\.\s?\d")
 
@@ -339,6 +343,11 @@ def _texto_linha(ln) -> tuple[str, bool]:
     # tamanho "normal" da linha: o maior presente (numa linha como ²₁D os
     # caracteres pequenos são maioria)
     tam = max([round(c["size"], 1) for c in normais if c["fontname"] != "fracao"] or [round(normais[0]["size"], 1)])
+    if TEXTO_ANTIGO:
+        grandes = [c for c in normais if round(c["size"], 1) == tam]
+        resto = [round(c["size"], 1) for c in normais if round(c["size"], 1) < tam and c["fontname"] != "fracao"]
+        if len(grandes) <= 2 and len(resto) >= 10 and not any(c["text"].isascii() and c["text"].isalnum() for c in grandes):
+            tam = max(resto)
     base = statistics.median([c["bottom"] for c in normais if abs(c["size"] - tam) < 0.6 and c["fontname"] != "fracao"]
                              or [c["bottom"] for c in normais])
     # Espaço entre palavras: relativo ao espaçamento entre letras da própria

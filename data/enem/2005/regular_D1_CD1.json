@@ -1652,7 +1652,7 @@
       "B": "40 milhões de anos. Macacos do",
       "C": "55 milhões de anos. Velho Mundo",
       "D": "65 milhões de anos.",
-      "E": "85 milhões de anos. Extinção dos dinossauros Grandes macacos e Humanos (Fonte: Raquel Aguiar, Ciência Hoje on-line13/05/02.)"
+      "E": "85 milhões de anos. Extinção dos dinossauros Grandes macacos e Humanos (Fonte: Raquel Aguiar, Ciência Hoje on-line 13/05/02.)"
     },
     "gabarito": "B",
     "anulada": false,
@@ -1750,7 +1750,7 @@
     "lingua_estrangeira": null,
     "enunciado": "Segundo a análise do Prof. Paulo Canedo de Magalhães, do Laboratório de Hidrologia da COPPE, UFRJ, o projeto de\ntransposição das águas do Rio São Francisco envolve uma vazão de água modesta e não representa nenhum perigo\npara o Velho Chico, mas pode beneficiar milhões de pessoas. No entanto, o sucesso do empreendimento dependerá\ndo aprimoramento da capacidade de gestão das águas nas regiões doadora e receptora, bem como no exercício\ncotidiano de operar e manter o sistema transportador.\nEmbora não seja contestado que o reforço hídrico poderá beneficiar o interior do Nordeste, um grupo de cientistas e\ntécnicos, a convite da SBPC, numa análise isenta, aponta algumas incertezas no projeto de transposição das águas\ndo Rio São Francisco. Afirma também que a água por si só não gera desenvolvimento e será preciso implantar\nsistemas de escoamento de produção, capacitar e educar pessoas, entre outras ações.\n(Adaptado. Ciência Hoje, volume 37, número 217, julho de 2005)\nOs diferentes pontos de vista sobre o megaprojeto de transposição das águas do Rio São Francisco quando\nconfrontados indicam que",
     "alternativas": {
-      "A": "as perspectivas de sucesso dependem integralmente do desenvolvimento tecnológico prévio da região do semi- árido nordestino.",
+      "A": "as perspectivas de sucesso dependem integralmente do desenvolvimento tecnológico prévio da região do semi-árido nordestino.",
       "B": "o desenvolvimento sustentado da região receptora com a implantação do megaprojeto independe de ações sociais já existentes.",
       "C": "o projeto deve limitar-se às infra-estruturas de transporte de água e evitar induzir ou incentivar a gestão participativa dos recursos hídricos.",
       "D": "o projeto deve ir além do aumento de recursos hídricos e remeter a um conjunto de ações para o desenvolvimento das regiões afetadas.",
@@ -1815,7 +1815,7 @@
     "area": null,
     "numero": 55,
     "lingua_estrangeira": null,
-    "enunciado": "Os números de identificação utilizados no cotidiano (de contas bancárias, de CPF, de Carteira de Identidade etc)\nusualmente possuem um dígito de verificação, normalmente representado após o hífen, como em 17326-9. Esse\ndígito adicional tem a finalidade de evitar erros no preenchimento ou digitação de documentos.\nUm dos métodos usados para gerar esse dígito utiliza os seguintes passos:\n(cid:131) multiplica-se o último algarismo do número por 1, o penúltimo por 2, o antepenúltimo por 1, e assim por diante,\nsempre alternando multiplicações por 1 e por 2.\n(cid:131) soma-se 1 a cada um dos resultados dessas multiplicações que for maior do que ou igual a 10.\n(cid:131) somam-se os resultados obtidos .\n(cid:131) calcula-se o resto da divisão dessa soma por 10, obtendo-se assim o dígito verificador.\nO dígito de verificação fornecido pelo processo acima para o número 24685 é",
+    "enunciado": "Os números de identificação utilizados no cotidiano (de contas bancárias, de CPF, de Carteira de Identidade etc)\nusualmente possuem um dígito de verificação, normalmente representado após o hífen, como em 17326-9. Esse\ndígito adicional tem a finalidade de evitar erros no preenchimento ou digitação de documentos.\nUm dos métodos usados para gerar esse dígito utiliza os seguintes passos:\n• multiplica-se o último algarismo do número por 1, o penúltimo por 2, o antepenúltimo por 1, e assim por diante,\nsempre alternando multiplicações por 1 e por 2.\n• soma-se 1 a cada um dos resultados dessas multiplicações que for maior do que ou igual a 10.\n• somam-se os resultados obtidos .\n• calcula-se o resto da divisão dessa soma por 10, obtendo-se assim o dígito verificador.\nO dígito de verificação fornecido pelo processo acima para o número 24685 é",
     "alternativas": {
       "A": "1.",
       "B": "2.",
@@ -1829,9 +1829,7 @@
     "elementos_visuais": [],
     "imagem": null,
     "texto_fiel": true,
-    "alertas": [
-      "caractere sem mapa (cid) no texto"
-    ],
+    "alertas": [],
     "fonte": {
       "prova": "https://download.inep.gov.br/educacao_basica/enem/provas/2005/2005_amarela.pdf",
       "gabarito": "docs/status/listas/gabaritos_1998_2008.json"

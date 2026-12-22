@@ -108,30 +108,10 @@
     "blocos": [
       {
         "tipo": "texto",
-        "texto": "João ficou intrigado com a grande quantidade de notícias envolvendo DNA: clonagem da ovelha\nDolly, terapia gênica, testes de paternidade, engenharia genética, etc. Para conseguir entender as\nnotícias, estudou a estrutura da molécula de DNA e seu funcionamento e analisou os dados do quadro\na seguir.\n________________________________________________________________\nI\nA T C C G G A T G C T T\nT A G G C C T A C G A A\n________________________________________________________________\nII\nA T C C G G A T G C T T"
-      },
-      {
-        "tipo": "figura",
-        "imagem": "img/blocos/regular_D1_CD1_T31_f1.png",
-        "motivo": "fórmula"
-      },
-      {
-        "tipo": "texto",
-        "texto": "U A G G C C U A C G A A\n________________________________________________________________\nIII\nU A G G C C U A C G A A"
-      },
-      {
-        "tipo": "figura",
-        "imagem": "img/blocos/regular_D1_CD1_T31_f2.png",
-        "motivo": "fórmula"
-      },
-      {
-        "tipo": "texto",
-        "texto": "Metionina Alanina Leucina Glutamato\n________________________________________________________________\nIV\nBases nitrogenadas: A = Adenina\nT = Timina\nC = Citosina\nG = Guanina\nU = Uracila\n________________________________________________________________"
+        "texto": "João ficou intrigado com a grande quantidade de notícias envolvendo DNA: clonagem da ovelha\nDolly, terapia gênica, testes de paternidade, engenharia genética, etc. Para conseguir entender as\nnotícias, estudou a estrutura da molécula de DNA e seu funcionamento e analisou os dados do quadro\na seguir.\n________________________________________________________________\nI\nA T C C G G A T G C T T\nT A G G C C T A C G A A\n________________________________________________________________\nII\nA T C C G G A T G C T T\n\n⇓\n\nU A G G C C U A C G A A\n________________________________________________________________\nIII\nU A G G C C U A C G A A\n\n⇓\nMetionina Alanina Leucina Glutamato\n________________________________________________________________\nIV\nBases nitrogenadas: A = Adenina\nT = Timina\nC = Citosina\nG = Guanina\nU = Uracila\n________________________________________________________________"
       }
     ],
-    "revisar": [
-      "fórmula recortada como imagem"
-    ]
+    "revisar": []
   },
   "1998-regular-D1-CD1-T33": {
     "id": "1998-regular-D1-CD1-T33",
