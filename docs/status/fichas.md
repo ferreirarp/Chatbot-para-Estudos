@@ -36,8 +36,13 @@
   alternativas deslocado no banco; a ficha segue o PDF (registrado em `problemas-front-back.md`, Back). Q128: o
   comentário do Descomplica justifica pela locução de lugar; a ficha usa a palavra regional "cacimba" e avisa o
   professor. Verificador: 5514 fichas, 0 erro. **45 de 95.**
-- **Próximo lote exato:** 2013 reaplicação D2, lote 5 (Q131-140), arquivo
-  `scripts/fichas_enem/r2013rea_D2_lote05_Q131_140.py`; endereços na lista acima.
+  Lote 5 (Q131-140, `r2013rea_D2_lote05_Q131_140.py`; Linguagens 131-135, Matemática 136-140; figuras das Q133,
+  Q136, Q138 e Q140 vistas): letras do Descomplica todas iguais ao gabarito (job do firecrawl, 10 créditos), nenhum
+  `sem_letra`. Contas dos distratores refeitas; frase padrão em 137 C e E e 140 E. A Q138 usa o nome do tópico da
+  taxonomia "medidas de tendência central (médias, moda e mediana)" (termo estatístico, já usado em 29 provas;
+  `regra10.py` não acusa). Verificador: 5524 fichas, 0 erro. **55 de 95.**
+- **Próximo lote exato:** 2013 reaplicação D2, lote 6 (Q141-150), arquivo
+  `scripts/fichas_enem/r2013rea_D2_lote06_Q141_150.py`; endereços na lista acima.
 - **Questões com dúvida (2013 reaplicação D1):**
   - Q59: a página do Descomplica diz B no texto e 288/A no dado estruturado; a conta refeita dá B (gabarito).
   - Q79: página de resolução não achada em duas buscas; ficha sem link de resolução, resposta refeita (E).
