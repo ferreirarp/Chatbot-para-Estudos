@@ -2598,5 +2598,525 @@
    "https://descomplica.com.br/gabarito-enem/questoes/2013-segunda-aplicacao/primeiro-dia/lobos-da-especie-canis-lycaon-leste-dos-estados-unidos-estao-intercruzando-com-coiotes-canis-l/",
    "https://descomplica.com.br/gabarito-enem/questoes/2013-segunda-aplicacao/primeiro-dia"
   ]
+ },
+ "51": {
+  "enunciado": "Um grupo de amigos foi acampar num lugar sem eletricidade. Uma pessoa levou um gerador a diesel; outra, duas lâmpadas, fios e bocais. As lâmpadas eram de **60 W – 110 V**, e o gerador produzia **220 V**.\n\nPara as duas lâmpadas funcionarem de acordo com suas especificações e o circuito ter a menor perda possível, como deve ser o circuito?",
+  "correta": "**Ligação:** cada lâmpada precisa de 110 V, mas o gerador fornece 220 V. Ligando as duas lâmpadas iguais **em série**, a tensão se divide: 110 V para cada uma.\n\n**Fios:** a perda de energia nos fios vem da resistência deles. Pela 2ª lei de Ohm, fios **mais grossos** (maior área) têm **menor resistência** e perdem menos energia.\n\nResposta **A**.",
+  "distratores": {
+   "B": "A série está certa, mas fios mais compridos têm maior resistência e perdem mais energia.",
+   "C": "Em paralelo, cada lâmpada receberia 220 V e queimaria; e fios finos perdem mais energia.",
+   "D": "Os fios grossos estão certos, mas em paralelo cada lâmpada receberia 220 V, o dobro do especificado.",
+   "E": "Em paralelo as lâmpadas receberiam 220 V, e fios compridos aumentam a perda."
+  },
+  "dica": "Se as duas lâmpadas forem ligadas uma depois da outra, quanto da tensão de 220 V cada uma recebe? Fio grosso ou fino tem menos resistência?",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 51 do 1º dia do ENEM 2013, 2ª aplicação (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2013-segunda-aplicacao/primeiro-dia/um-grupo-de-amigos-foi-passar-o-fim-de-semana-em-um-acampamento-rural-onde-nao-ha-eletricidade/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Física",
+    "conteudo": "Fenômenos Elétricos e Magnéticos",
+    "topico": "Circuitos elétricos simples",
+    "subtopico": "Associação de lâmpadas em série e divisão da tensão"
+   },
+   {
+    "disciplina": "Física",
+    "conteudo": "Fenômenos Elétricos e Magnéticos",
+    "topico": "Resistência elétrica e resistividade",
+    "subtopico": "Espessura do fio e perdas por efeito Joule"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** escolher a associação em série para dividir a tensão e fios grossos para reduzir a resistência.\n\n**O que facilita:** a relação 220 V = 2 × 110 V aponta para a série.\n\n**O que dificulta:** o aluno precisa juntar duas ideias (tipo de ligação e espessura do fio) e costuma associar instalações de casa sempre à ligação em paralelo.\n\n**Fonte:** há resolução publicada desta questão (ver recursos); a resposta foi refeita aqui por dois caminhos (a leitura da alternativa certa e a eliminação das outras) e coincide com o gabarito oficial.",
+   "em_sala": "Monte com a turma, em simulador on-line de circuitos, duas lâmpadas em série e em paralelo e compare a tensão em cada uma.",
+   "atualidades": "A bitola (espessura) dos fios das instalações elétricas é definida por normas técnicas, para evitar aquecimento e perdas.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 51 do 1º dia do ENEM 2013, 2ª aplicação (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2013-segunda-aplicacao/primeiro-dia/um-grupo-de-amigos-foi-passar-o-fim-de-semana-em-um-acampamento-rural-onde-nao-ha-eletricidade/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2013-segunda-aplicacao/primeiro-dia/um-grupo-de-amigos-foi-passar-o-fim-de-semana-em-um-acampamento-rural-onde-nao-ha-eletricidade/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2013-segunda-aplicacao/primeiro-dia"
+  ]
+ },
+ "52": {
+  "enunciado": "Texto de J. Perelman (*Aprenda física brincando*): conta-se que, na Primeira Guerra Mundial, um piloto francês, voando a dois mil metros de altitude, viu o que achava ser uma mosca parada perto do rosto. Ao apanhá-la, ficou surpreso: era um **projétil alemão**.\n\nO piloto conseguiu apanhar o projétil. Por quê?",
+  "correta": "O projétil parecia **parado** para o piloto. Isso acontece quando os dois se movem **no mesmo sentido** e com a **mesma velocidade**: a velocidade de um em relação ao outro é zero. É a ideia de **velocidade relativa**. Resposta **E**.",
+  "distratores": {
+   "A": "Um projétil freado pelo ar e parado no ar cairia por causa da gravidade; ele não ficaria parado em relação ao chão.",
+   "B": "Se o projétil fosse mais rápido que o avião, passaria pelo piloto e não pareceria parado.",
+   "C": "Um projétil subindo com velocidade constante teria velocidade diferente da do avião, que se move na horizontal.",
+   "D": "Em sentidos opostos, a velocidade relativa seria a soma das duas, muito grande."
+  },
+  "dica": "Para o piloto, o projétil parecia parado. O que precisa acontecer com as velocidades do avião e do projétil para isso?",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 52 do 1º dia do ENEM 2013, 2ª aplicação (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2013-segunda-aplicacao/primeiro-dia/conta-se-que-um-curioso-incidente-aconteceu-durante-primeira-guerra-mundial/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Física",
+    "conteudo": "O movimento, o equilíbrio e a descoberta de leis físicas",
+    "topico": "Noção de sistemas de referência inerciais e não inerciais",
+    "subtopico": "Velocidade relativa"
+   },
+   {
+    "disciplina": "Física",
+    "conteudo": "O movimento, o equilíbrio e a descoberta de leis físicas",
+    "topico": "Grandezas fundamentais da mecânica: tempo, espaço, velocidade e aceleração",
+    "subtopico": "Movimento depende do referencial"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** explicar o episódio com a ideia de velocidade relativa nula entre o avião e o projétil.\n\n**O que facilita:** a palavra \"parada\" no texto indica que o projétil estava em repouso em relação ao piloto.\n\n**O que dificulta:** o aluno pode achar que o projétil estava parado em relação ao chão (alternativa A).\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.",
+   "em_sala": "Peça que os alunos descrevam o movimento de um passageiro sentado num ônibus em relação ao motorista e em relação a quem está no ponto.",
+   "atualidades": "Manobras de reabastecimento de aviões no ar e de acoplagem de naves espaciais dependem de velocidade relativa quase nula.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 52 do 1º dia do ENEM 2013, 2ª aplicação (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2013-segunda-aplicacao/primeiro-dia/conta-se-que-um-curioso-incidente-aconteceu-durante-primeira-guerra-mundial/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2013-segunda-aplicacao/primeiro-dia/conta-se-que-um-curioso-incidente-aconteceu-durante-primeira-guerra-mundial/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2013-segunda-aplicacao/primeiro-dia"
+  ]
+ },
+ "53": {
+  "enunciado": "Texto (Ambiente Brasil, 2010): a **Caatinga** é o único bioma exclusivamente brasileiro, com cerca de 7% a 10% do território. Nesse ambiente seco, mesmo quando chove não há acúmulo de água, pois o solo é raso e pedregoso. As plantas têm modificações em raízes, caules e folhas contra a perda de água e de nutrientes: caules suculentos, folhas em forma de espinhos e cutículas muito impermeáveis, que caem na estação seca.\n\nConsiderando os órgãos vegetativos, qual é a principal característica das raízes dessas plantas que as adapta à Caatinga?",
+  "correta": "Na Caatinga a água é escassa e não se acumula na superfície. Plantas com **raízes desenvolvidas e profundas** alcançam a água das camadas mais fundas do solo e conseguem absorvê-la mesmo na seca. Resposta **D**.",
+  "distratores": {
+   "A": "Raízes aéreas ficam expostas ao ar; não são típicas de ambiente seco e não buscam água no solo.",
+   "B": "Raízes tuberosas armazenam reservas; a função de fixação não é a adaptação principal ao ambiente seco.",
+   "C": "Raízes sugadoras são de plantas parasitas, que retiram seiva de outras plantas.",
+   "E": "Raízes respiratórias são típicas de solos encharcados, como os manguezais, e não armazenam água."
+  },
+  "dica": "Onde está a água num solo seco e raso? Que tipo de raiz consegue chegar até ela?",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 53 do 1º dia do ENEM 2013, 2ª aplicação (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2013-segunda-aplicacao/primeiro-dia/caatinga-e-o-unico-bioma-exclusivamente-brasileiro-ocupando-cerca-de-7-10-territorio-nacio/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Identidade dos seres vivos",
+    "topico": "Funções vitais dos seres vivos e sua relação com a adaptação desses organismos a diferentes ambientes",
+    "subtopico": "Adaptações das raízes à seca"
+   },
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Ecologia e ciências ambientais",
+    "topico": "Biomas brasileiros",
+    "subtopico": "Caatinga e vegetação xerófita"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** relacionar raízes profundas à obtenção de água no ambiente seco da Caatinga.\n\n**O que facilita:** o texto descreve o ambiente seco, e só a alternativa D fala de absorção de água.\n\n**O que dificulta:** o aluno precisa conhecer os tipos de raiz (aérea, tuberosa, sugadora, respiratória) citados nas alternativas.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.",
+   "em_sala": "Mostre fotos de raízes de diferentes ambientes (mangue, Caatinga, epífitas) e peça que os alunos relacionem cada uma ao ambiente.",
+   "atualidades": "A Caatinga sofre com desmatamento e risco de desertificação em várias áreas do Semiárido.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 53 do 1º dia do ENEM 2013, 2ª aplicação (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2013-segunda-aplicacao/primeiro-dia/caatinga-e-o-unico-bioma-exclusivamente-brasileiro-ocupando-cerca-de-7-10-territorio-nacio/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2013-segunda-aplicacao/primeiro-dia/caatinga-e-o-unico-bioma-exclusivamente-brasileiro-ocupando-cerca-de-7-10-territorio-nacio/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2013-segunda-aplicacao/primeiro-dia"
+  ]
+ },
+ "54": {
+  "enunciado": "Texto de R. V. V. Araújo e colegas: após desmontar uma bateria de carro, obtém-se uma pasta de 6 kg com 19% de dióxido de chumbo(IV), 60% de **sulfato de chumbo(II)** e 21% de chumbo metálico. O processo mais comum de obtenção do chumbo produz muito **dióxido de enxofre** (SO₂), poluente. Para evitar isso, usa-se o processo **hidrometalúrgico**, em três etapas:\n\n1. o sulfato de chumbo(II) reage com **carbonato de sódio** a 1,0 mol/L e 45 °C, formando um sal insolúvel;\n2. esse sal, tratado com **ácido nítrico**, produz um sal de chumbo solúvel;\n3. por **eletrólise**, obtém-se chumbo metálico de alta pureza.\n\nAs etapas 1, 2 e 3 têm, respectivamente, que objetivos?",
+  "correta": "- **Etapa 1:** o carbonato de sódio é **básico**. Ele troca o sulfato pelo carbonato (forma carbonato de chumbo) e **retira o enxofre** do material: é uma **lixiviação básica e dessulfuração**.\n- **Etapa 2:** o ácido nítrico **dissolve** o carbonato de chumbo, formando nitrato de chumbo solúvel: **lixiviação ácida e solubilização**.\n- **Etapa 3:** na eletrólise, o íon chumbo do sal (**Pb²⁺**) recebe elétrons e vira chumbo metálico (**Pb⁰**): é uma **redução**.\n\nResposta **A**.",
+  "distratores": {
+   "B": "A etapa 1 usa carbonato de sódio, que é básico (não ácido); e o chumbo do sulfato é Pb²⁺, não Pb⁴⁺.",
+   "C": "Passar de Pb⁰ para Pb²⁺ seria uma oxidação; a eletrólise faz o contrário.",
+   "D": "A etapa 1 é básica (carbonato de sódio) e a etapa 2 é ácida (ácido nítrico); a alternativa inverte.",
+   "E": "No sulfato de chumbo(II) e nos sais formados depois, o chumbo é Pb²⁺, não Pb⁴⁺."
+  },
+  "dica": "O carbonato de sódio é ácido ou básico? E o ácido nítrico? No sulfato de chumbo(II), qual é a carga do chumbo?",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 54 do 1º dia do ENEM 2013, 2ª aplicação (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2013-segunda-aplicacao/primeiro-dia/apos-o-desmonte-da-bateria-automotiva-e-obtida-uma-pasta-residual-de-6-kg-em-que-19-em-massa-e/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Química",
+    "conteudo": "Transformações Químicas e Energia",
+    "topico": "Eletrólise",
+    "subtopico": "Redução do Pb²⁺ a chumbo metálico"
+   },
+   {
+    "disciplina": "Química",
+    "conteudo": "Relações da Química com as Tecnologias, a Sociedade e o Meio Ambiente",
+    "topico": "Mineração e Metalurgia",
+    "subtopico": "Reciclagem do chumbo de baterias sem emissão de SO₂"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** identificar a função de cada etapa da reciclagem hidrometalúrgica do chumbo.\n\n**O que facilita:** o nome dos reagentes (carbonato de sódio, ácido nítrico) indica o caráter básico e ácido de cada etapa.\n\n**O que dificulta:** o aluno precisa saber o número de oxidação do chumbo no sulfato de chumbo(II) e o que é redução.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.",
+   "em_sala": "Peça que os alunos pesquisem como as baterias de carro usadas devem ser descartadas na sua cidade.",
+   "atualidades": "A reciclagem de baterias de chumbo-ácido evita a contaminação do solo e da água por chumbo.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 54 do 1º dia do ENEM 2013, 2ª aplicação (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2013-segunda-aplicacao/primeiro-dia/apos-o-desmonte-da-bateria-automotiva-e-obtida-uma-pasta-residual-de-6-kg-em-que-19-em-massa-e/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2013-segunda-aplicacao/primeiro-dia/apos-o-desmonte-da-bateria-automotiva-e-obtida-uma-pasta-residual-de-6-kg-em-que-19-em-massa-e/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2013-segunda-aplicacao/primeiro-dia"
+  ]
+ },
+ "55": {
+  "enunciado": "A **palha de aço**, material barato e de vida útil curta, usada para lavar louças, é um emaranhado de **fios leves e finos** que removem por atrito os resíduos grudados nos objetos.\n\nQue propriedade do aço justifica esse aspecto físico?",
+  "correta": "**Ductilidade** é a capacidade de um material de ser **esticado em fios** sem se romper. É por ser dúctil que o aço pode ser transformado nos fios finos da palha de aço. Resposta **A**.",
+  "distratores": {
+   "B": "Maleabilidade é a capacidade de ser transformado em lâminas (chapas), não em fios.",
+   "C": "O aço não tem densidade baixa; os fios são leves por serem finos.",
+   "D": "A condutividade elétrica não explica o formato de fios da palha.",
+   "E": "A condutividade térmica não explica o formato de fios da palha."
+  },
+  "dica": "A palha de aço é feita de fios ou de lâminas? Qual propriedade permite transformar um metal em fios?",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 55 do 1º dia do ENEM 2013, 2ª aplicação (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2013-segunda-aplicacao/primeiro-dia/palha-de-aco-um-material-de-baixo-custo-e-vida-util-pequena-utilizada-para-lavar-loucas/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Química",
+    "conteudo": "Materiais, suas propriedades e usos",
+    "topico": "Metais e Ligas metálicas",
+    "subtopico": "Ductilidade e maleabilidade"
+   },
+   {
+    "disciplina": "Química",
+    "conteudo": "Materiais, suas propriedades e usos",
+    "topico": "Propriedades de materiais",
+    "subtopico": "Relação entre propriedade e uso do material"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** relacionar o formato de fios finos à ductilidade do aço.\n\n**O que facilita:** o texto descreve fios, o que aponta para a ductilidade.\n\n**O que dificulta:** o aluno pode confundir ductilidade (fios) com maleabilidade (lâminas).\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.",
+   "em_sala": "Mostre objetos metálicos (fios de cobre, papel alumínio, palha de aço) e peça que os alunos digam se cada um depende da ductilidade ou da maleabilidade.",
+   "atualidades": "A palha de aço usada pode ser descartada no lixo comum ou na reciclagem de metais, conforme a coleta da cidade.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 55 do 1º dia do ENEM 2013, 2ª aplicação (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2013-segunda-aplicacao/primeiro-dia/palha-de-aco-um-material-de-baixo-custo-e-vida-util-pequena-utilizada-para-lavar-loucas/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2013-segunda-aplicacao/primeiro-dia/palha-de-aco-um-material-de-baixo-custo-e-vida-util-pequena-utilizada-para-lavar-loucas/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2013-segunda-aplicacao/primeiro-dia"
+  ]
+ },
+ "56": {
+  "enunciado": "Trecho de Carlos Drummond de Andrade (*Boitempo*): o narrador sente a \"dupla humilhação\" de ter **lombrigas** — confessá-las ao médico e aguentar as brincadeiras dos irmãos. Pior ainda: seu verme é pequeno (quinze centímetros), enquanto o rival Zé mostra num vidro, orgulhoso, a **\"formidável tênia porcina: a solitária de três metros\"**.\n\nO texto aborda duas parasitoses intestinais. A tênia *Taenia solium* pode parasitar o ser humano quando ele come que tipo de carne mal-assada?",
+  "correta": "O próprio texto dá a pista: \"tênia **porcina**\". A *Taenia solium* tem o **porco** como hospedeiro intermediário: as larvas (cisticercos) ficam na carne do animal. Quem come **carne de porco mal-assada** ingere essas larvas, que viram a tênia adulta (solitária) no intestino. Resposta **C**.",
+  "distratores": {
+   "A": "A carne de peixe crua ou mal cozida transmite outros parasitas, não a *Taenia solium*.",
+   "B": "O frango não é hospedeiro intermediário da *Taenia solium*.",
+   "D": "A carne de boi mal-assada transmite outra espécie de tênia, a *Taenia saginata*.",
+   "E": "O carneiro não é hospedeiro intermediário da *Taenia solium*."
+  },
+  "dica": "Que adjetivo o poema usa para a tênia de três metros? De que animal ele fala?",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 56 do 1º dia do ENEM 2013, 2ª aplicação (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2013-segunda-aplicacao/primeiro-dia/dupla-humilhacao-destas-lombrigas-humilhacao-de-confessa-las-dr-alexandre-serio-perante-irmaos/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Qualidade de vida das populações humanas",
+    "topico": "Principais doenças que afetam a população brasileira: caracterização, prevenção e profilaxia",
+    "subtopico": "Teníase e consumo de carne de porco mal cozida"
+   },
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Identidade dos seres vivos",
+    "topico": "Tipos de ciclo de vida",
+    "subtopico": "Ciclo de vida da Taenia solium"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** relacionar a Taenia solium ao consumo de carne de porco mal cozida.\n\n**O que facilita:** o texto chama a tênia de \"porcina\".\n\n**O que dificulta:** o aluno precisa diferenciar a Taenia solium (porco) da Taenia saginata (boi).\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.",
+   "em_sala": "Peça que os alunos desenhem o ciclo de vida da tênia e marquem os pontos em que cozinhar bem a carne e ter saneamento básico interrompem o ciclo.",
+   "atualidades": "A inspeção sanitária de carnes e o saneamento básico seguem como medidas importantes contra a teníase e a cisticercose.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 56 do 1º dia do ENEM 2013, 2ª aplicação (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2013-segunda-aplicacao/primeiro-dia/dupla-humilhacao-destas-lombrigas-humilhacao-de-confessa-las-dr-alexandre-serio-perante-irmaos/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2013-segunda-aplicacao/primeiro-dia/dupla-humilhacao-destas-lombrigas-humilhacao-de-confessa-las-dr-alexandre-serio-perante-irmaos/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2013-segunda-aplicacao/primeiro-dia"
+  ]
+ },
+ "57": {
+  "enunciado": "Texto: a banda larga brasileira é lenta. No Japão, redes de **fibra óptica** permitem acessar a internet a 1 gigabit por segundo; no Brasil, a maioria das conexões ainda é de 1 megabit por segundo. A fibra óptica é feita de material dielétrico (sílica ou plástico), cilíndrica, transparente e flexível, com uma região central (**núcleo**) envolta por uma camada (**revestimento**) de índice de refração diferente.\n\nA transmissão na fibra acontece corretamente se o índice de refração do núcleo, em relação ao revestimento, for como, e se ocorrer qual fenômeno?",
+  "correta": "A luz precisa ficar presa dentro do núcleo, batendo na fronteira com o revestimento e voltando. Isso é a **reflexão interna total**, que só acontece quando a luz vai de um meio **mais refringente** para um **menos refringente**. Então o índice de refração do núcleo deve ser **superior** ao do revestimento. Resposta **B**.",
+  "distratores": {
+   "A": "O índice do núcleo deve ser maior, mas o fenômeno que guia a luz é a reflexão total, não a difração.",
+   "C": "Com índice inferior não ocorre reflexão total; com reflexão parcial, parte da luz escaparia.",
+   "D": "Com índice inferior não ocorre reflexão total, e a interferência não guia a luz na fibra.",
+   "E": "Com índice inferior não ocorre reflexão total, e a interferência não guia a luz na fibra."
+  },
+  "dica": "Para a luz não sair do núcleo, o que deve acontecer quando ela chega à borda? Em que condição isso ocorre?",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 57 do 1º dia do ENEM 2013, 2ª aplicação (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2013-segunda-aplicacao/primeiro-dia/banda-larga-brasileira-e-lenta-no-japao-ja-existem-redes-de-fibras-opticas-que-permitem-acessos/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Física",
+    "conteudo": "Oscilações, ondas, óptica e radiação",
+    "topico": "Reflexão e refração",
+    "subtopico": "Reflexão interna total na fibra óptica"
+   },
+   {
+    "disciplina": "Física",
+    "conteudo": "Oscilações, ondas, óptica e radiação",
+    "topico": "Ondas em diferentes meios de propagação",
+    "subtopico": "Índice de refração e ângulo limite"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** explicar o funcionamento da fibra óptica pela reflexão interna total, com núcleo de índice maior.\n\n**O que facilita:** o termo \"reflexão interna total\" aparece só na alternativa B.\n\n**O que dificulta:** o aluno precisa saber em que sentido (do meio mais para o menos refringente) ocorre a reflexão total.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.",
+   "em_sala": "Faça o experimento do jato d'água iluminado por laser: a luz acompanha a curva do jato por reflexão total.",
+   "atualidades": "A expansão das redes de fibra óptica tem aumentado a velocidade da internet em muitas cidades brasileiras.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 57 do 1º dia do ENEM 2013, 2ª aplicação (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2013-segunda-aplicacao/primeiro-dia/banda-larga-brasileira-e-lenta-no-japao-ja-existem-redes-de-fibras-opticas-que-permitem-acessos/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2013-segunda-aplicacao/primeiro-dia/banda-larga-brasileira-e-lenta-no-japao-ja-existem-redes-de-fibras-opticas-que-permitem-acessos/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2013-segunda-aplicacao/primeiro-dia"
+  ]
+ },
+ "58": {
+  "enunciado": "Texto (Química Nova na Escola, 2001): se mordermos um pedaço de **papel alumínio** colocado sobre uma **obturação de amálgama** (mercúrio combinado com outros metais), sentimos uma dor causada por uma **corrente** que pode chegar a 30 μA.\n\nO contato desses materiais metálicos produz o quê?",
+  "correta": "Dois metais diferentes (alumínio e amálgama) em contato com a **saliva**, que conduz eletricidade, formam uma **pilha**. O alumínio, mais reativo, perde elétrons, e eles fluem para o amálgama **espontaneamente**, sem precisar de fonte externa. Essa corrente estimula o nervo do dente e causa a dor. Resposta **A**.",
+  "distratores": {
+   "B": "Eletrólise precisa de uma fonte externa de energia; aqui a corrente surge sozinha.",
+   "C": "A saliva é a solução eletrolítica, mas o sistema todo (metais + saliva) é uma pilha.",
+   "D": "Sistema galvânico é o mesmo que pilha, mas nele o fluxo de elétrons é espontâneo.",
+   "E": "Sistema eletrolítico depende de energia externa; o fluxo não é espontâneo."
+  },
+  "dica": "Alguém ligou uma bateria na boca da pessoa? Se a corrente surge sozinha, de que tipo de sistema se trata?",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 58 do 1º dia do ENEM 2013, 2ª aplicação (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2013-segunda-aplicacao/primeiro-dia/se-dermos-uma-mordida-em-um-pedaco-de-papel-aluminio-colocado-em-cima-de-uma-obturacao-de-amalgama/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Química",
+    "conteudo": "Transformações Químicas e Energia",
+    "topico": "Pilha",
+    "subtopico": "Pilha formada por alumínio e amálgama na saliva"
+   },
+   {
+    "disciplina": "Química",
+    "conteudo": "Transformações Químicas e Energia",
+    "topico": "Potenciais padrão de redução",
+    "subtopico": "Fluxo espontâneo de elétrons entre metais diferentes"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** reconhecer uma pilha, com fluxo espontâneo de elétrons, no contato do alumínio com o amálgama.\n\n**O que facilita:** a corrente surge sem fonte externa, o que aponta para a pilha.\n\n**O que dificulta:** as alternativas misturam termos parecidos (galvânico, eletrolítico, eletrólise); o aluno precisa saber qual é espontâneo.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.",
+   "em_sala": "Monte com a turma uma pilha de limão com uma placa de cobre e outra de zinco ou um prego galvanizado e meça a tensão com um multímetro.",
+   "atualidades": "O uso de amálgama em obturações vem sendo substituído por resinas, também por causa do mercúrio.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 58 do 1º dia do ENEM 2013, 2ª aplicação (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2013-segunda-aplicacao/primeiro-dia/se-dermos-uma-mordida-em-um-pedaco-de-papel-aluminio-colocado-em-cima-de-uma-obturacao-de-amalgama/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2013-segunda-aplicacao/primeiro-dia/se-dermos-uma-mordida-em-um-pedaco-de-papel-aluminio-colocado-em-cima-de-uma-obturacao-de-amalgama/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2013-segunda-aplicacao/primeiro-dia"
+  ]
+ },
+ "59": {
+  "enunciado": "A mosca *Drosophila* é muito estudada por geneticistas. Dois caracteres, cada um determinado por um gene autossômico, são estudados:\n\n- **asa:** asa vestigial é recessiva; asa longa é dominante;\n- **cor do corpo:** cinza é recessiva; preta é dominante.\n\nNum experimento, cruzaram-se indivíduos **heterozigotos para os dois caracteres**, gerando **288 moscas**. Quantas devem ter o **mesmo fenótipo dos pais**?",
+  "correta": "Os pais são heterozigotos nas duas características (AaBb), então têm fenótipo **dominante** nas duas: **asa longa e corpo preto**.\n\nNo cruzamento AaBb × AaBb, a proporção de fenótipos é **9 : 3 : 3 : 1**. Os que têm as duas características dominantes são **9/16** do total:\n\n9/16 × 288 = **162** moscas. Resposta **B**.",
+  "distratores": {
+   "A": "288 é o total; só parte dos filhotes tem o fenótipo dos pais.",
+   "C": "108 = 6/16 de 288; corresponde à soma das duas classes com uma característica dominante e outra recessiva (3/16 + 3/16).",
+   "D": "72 = 1/4 de 288; seria a proporção de um único caráter recessivo, não dos dois dominantes.",
+   "E": "54 = 3/16 de 288; corresponde a só uma das classes com uma característica dominante e outra recessiva."
+  },
+  "dica": "Qual é o fenótipo de um indivíduo heterozigoto quando há dominância? No cruzamento de dois di-híbridos, que fração tem as duas características dominantes?",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 59 do 1º dia do ENEM 2013, 2ª aplicação (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2013-segunda-aplicacao/primeiro-dia/mosca-drosophila-conhecida-como-mosca-dasfrutas-e-bastante-estudada-no-meio-academico-pelos/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Hereditariedade e diversidade da vida",
+    "topico": "Princípios básicos que regem a transmissão de características hereditárias",
+    "subtopico": "Segunda lei de Mendel: proporção 9:3:3:1"
+   },
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Hereditariedade e diversidade da vida",
+    "topico": "Aspectos genéticos da formação e manutenção da diversidade biológica",
+    "subtopico": "Segregação independente de dois genes"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** aplicar a segunda lei de Mendel para calcular a frequência do fenótipo duplo dominante.\n\n**O que facilita:** os dados (dominância e heterozigose) são dados com clareza.\n\n**O que dificulta:** o aluno precisa saber que o fenótipo dos pais é o duplo dominante e lembrar a proporção 9:3:3:1.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.",
+   "em_sala": "Faça com a turma o cruzamento di-híbrido com sementes ou fichas coloridas sorteadas de dois sacos e compare os resultados com 9:3:3:1.",
+   "atualidades": "A *Drosophila* segue sendo usada em pesquisas de genética por ter ciclo de vida curto e muitos descendentes.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 59 do 1º dia do ENEM 2013, 2ª aplicação (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2013-segunda-aplicacao/primeiro-dia/mosca-drosophila-conhecida-como-mosca-dasfrutas-e-bastante-estudada-no-meio-academico-pelos/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2013-segunda-aplicacao/primeiro-dia/mosca-drosophila-conhecida-como-mosca-dasfrutas-e-bastante-estudada-no-meio-academico-pelos/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2013-segunda-aplicacao/primeiro-dia"
+  ]
+ },
+ "60": {
+  "enunciado": "Texto: para produzir etanol combustível, as usinas retiram água de rios próximos e a reutilizam. A **vinhaça**, resíduo líquido do processo, é diluída e adicionada ao solo pela técnica da **fertirrigação**. Assim, o **fósforo** e o **potássio**, essenciais à cana-de-açúcar, voltam ao solo, reduzindo o uso de fertilizantes sintéticos.\n\nEssa destinação da vinhaça diminui qual impacto ambiental?",
+  "correta": "A vinhaça é rica em matéria orgânica e em nutrientes como o **fósforo**. Se fosse jogada em rios e lagos, esse excesso de nutrientes faria **algas** se multiplicarem; quando morrem, sua decomposição consome o oxigênio da água e os peixes morrem. Isso é a **eutrofização**. Usar a vinhaça no solo evita esse destino. Resposta **D**.",
+  "distratores": {
+   "A": "A fertirrigação não tem como objetivo conter a erosão do solo.",
+   "B": "A chuva ácida vem de gases como óxidos de enxofre e de nitrogênio, não da vinhaça.",
+   "C": "O texto não trata de gases do efeito estufa nem da temperatura global.",
+   "E": "A vinhaça é resíduo da produção de etanol, não um pesticida."
+  },
+  "dica": "O que aconteceria se a vinhaça, rica em fósforo, fosse jogada num lago? O que o excesso de nutrientes provoca nas algas?",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 60 do 1º dia do ENEM 2013, 2ª aplicação (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2013-segunda-aplicacao/primeiro-dia/para-producao-de-etanol-combustivel-usinas-retiram-agua-leito-de-rios-proximos-reutilizand/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Ecologia e ciências ambientais",
+    "topico": "Problemas ambientais: mudanças climáticas, efeito estufa; desmatamento; erosão; poluição da água, do solo e do ar",
+    "subtopico": "Eutrofização de lagos e represas"
+   },
+   {
+    "disciplina": "Química",
+    "conteudo": "Relações da Química com as Tecnologias, a Sociedade e o Meio Ambiente",
+    "topico": "Aspectos científico-tecnológicos, socioeconômicos e ambientais associados à obtenção ou produção de substâncias químicas",
+    "subtopico": "Aproveitamento da vinhaça na fertirrigação"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** relacionar o descarte da vinhaça rica em fósforo à eutrofização e entender como a fertirrigação a evita.\n\n**O que facilita:** o texto destaca o fósforo e o potássio, nutrientes ligados à eutrofização.\n\n**O que dificulta:** o texto não fala de rios recebendo vinhaça; o aluno precisa inferir o impacto evitado.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.",
+   "em_sala": "Mostre fotos de lagos eutrofizados (água verde, peixes mortos) e peça que os alunos expliquem a sequência de eventos.",
+   "atualidades": "O destino correto da vinhaça segue sendo um tema ambiental importante nas regiões produtoras de cana.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 60 do 1º dia do ENEM 2013, 2ª aplicação (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2013-segunda-aplicacao/primeiro-dia/para-producao-de-etanol-combustivel-usinas-retiram-agua-leito-de-rios-proximos-reutilizand/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2013-segunda-aplicacao/primeiro-dia/para-producao-de-etanol-combustivel-usinas-retiram-agua-leito-de-rios-proximos-reutilizand/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2013-segunda-aplicacao/primeiro-dia"
+  ]
  }
 }
