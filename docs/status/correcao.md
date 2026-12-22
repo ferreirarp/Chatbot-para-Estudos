@@ -35,7 +35,7 @@
    como A"); o script não muda.
 
 **Próximo passo exato:** `git pull` e seguir o item 4 (2010): **partes 1, 2 e 3 feitas em 22/12** (2010 reconferido inteiro; não liberado:
-depende da revisão e do sim da Roberta). **2016 2ª aplicação** (pedido da download, 22/12): **1º e 2º dias conferidos em 22/12**; falta só o sim da Roberta para liberar. Liberar só com o sim da Roberta. PDFs: `P2_02_AMARELO_CH_CN_2016_REG.pdf`
+depende da revisão e do sim da Roberta). **2016 2ª aplicação** (pedido da download, 22/12): **1º e 2º dias conferidos e LIBERADA em 22/12** (decisão da Roberta: liberar já, antes da revisão dela; publicar continua dependendo da revisão e do sim). PDFs: `P2_02_AMARELO_CH_CN_2016_REG.pdf`
 e `P2_07_AZUL_LC_MT_2016_REG.pdf` (chaves `(2016, "segunda", d, cd)` em `URLS_ATE_2019`). Dois pedidos à back de 22/12 (gabarito em verde; linha que virou figura) em
 `back.md`.
 1998-2008 está reconferido; a liberação desses anos depende da revisão e do sim da Roberta.
@@ -345,3 +345,7 @@ Sugestão à redação (não bloqueia): 2001, `descricao` do texto 1 — "pousa 
   rio em uma figura só (`..._Q151_ed1.png`); **Q161** "x (metro)" de volta na figura (`..._Q161_ed1.png`) e linha em
   branco tirada da lista. **Para a back**: Q156, Q171, Q176 (linha com fórmula virou figura; Q176 é o alerta
   "fórmula recortada como imagem" da extração). Verificador: 585 antes e depois.
+- 22/12: **2016 2ª aplicação LIBERADA** (decisão da Roberta). `provas_liberadas.txt` + `gerar_banco.py`: entraram 185
+  questões (90 + 95), nenhuma sumiu. Fora de 2016 mudaram só `dificuldade` (1 573, reescala), os campos de fichas já
+  commitados pela sessão de fichas (639 de 2013-2014) e os pedidos 5 e 6 (2014 3ª apl. Q148 e Q052). Nada publicado.
+  Verificador: 585 antes e depois.
