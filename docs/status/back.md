@@ -7,8 +7,19 @@ Q49-50, 2002 Q10-11, Q31-32, Q41-42, Q60-61, 2003 Q20-21; detalhes no 1º item d
 **Sessão de 21-22/12 encerrada.** Pedido da correção de 21/12 (1998-2008 e 2010) feito e enviado (consertos 1-8,
 último commit 9bed04d). Nada em andamento, nada sem commit. Próximo passo da back: só quando a Roberta escolher um item
 de "Pendências abertas" (abaixo) ou chegar pedido novo. Verificador: 586 pendências (22/12).
-**22/12 (nova sessão back): escala de notas do `importar_microdados.py`: conserto feito e rodado na 2016 (CN da 2ª aplic.
-D1 preenchida)** (seção "Escala de notas" abaixo). Verificador: 586 antes e depois.
+**22/12, sessão nova (pedido da download): escala de notas do `importar_microdados.py`: ENCERRADO.** Nada em
+andamento, nada sem commit (último commit 460de26). Detalhes na seção "Escala de notas" abaixo. Em resumo:
+- Conserto: o script reaproveita a escala gravada de cada área e nunca apaga uma área (`--refazer-escala` força o
+  cálculo; se falhar, fica a antiga). Rodado na 2016: só `2016_segunda_D1_CD2.json` mudou (45 notas de CN).
+- Achado: a 2016 2ª aplic. D1 Q52 ("Anulado" no PDF) foi contada pelo Inep com gabarito A. Aviso deixado em
+  `correcao.md` (item 7); decisão da Roberta: só avisar, o script não muda.
+- Escalas que faltam (2011 CN, 2013 MT, 2017 CH/CN/MT, 2018 CN, 2019 MT): diagnóstico e investigação extra sem
+  conserto possível (parâmetros publicados não reproduzem as notas). **Decisão da Roberta: ficam sem nota
+  equivalente**; motivo no código (`SEM_ESCALA`) e no campo `sem_escala` dos arquivos de escala. Rascunho de pedido ao
+  Inep (`docs/status/pedido-inep-parametros.md`) guardado, sem uso.
+- Pedido à front registrado em `problemas-front-back.md` (Front, 22/12): trocar a mensagem "Ainda não calibrada" nessas
+  ~620 questões. A Roberta decide quando.
+- Verificador: 586 antes e depois. Próximo passo da back: nenhum; só quando chegar pedido novo.
 
 **PEDIDO DE 21/12 ATENDIDO (22/12/2026), pronto por ano** (detalhes nos consertos 1-8 abaixo; a correção confere e
 libera):
@@ -274,7 +285,7 @@ Saída em `docs/status/listas/diagnostico_escalas_faltantes_2026-12-22.txt`. Res
 ## Pendências abertas da back (a Roberta decide a ordem)
 - **Pedidos da correção, 22/12 (reconferência de 2010), detalhes em `problemas-front-back.md` (Back, 22/12):** (1)
   **gabarito marcado em verde** nas imagens de 2013 regular D1 (liberado) e da 2010 2ª aplicação (imagens inteiras e 3
-  recortes); (2) **2010: linha de texto virou figura no meio da frase** em reg. D1 Q053, Q067, Q073 e 2ª apl. D2 Q168.
+  recortes); (2) **2010: linha de texto virou figura no meio da frase** em reg. D1 Q053, Q067, Q073 e 2ª apl. D2 Q159, Q160, Q164, Q168. **Também em 2016 2ª apl. D1 (correção, 22/12):** Q055 (2 primeiras linhas, com "Al₂O₃·3H₂O") e Q090 (a pergunta "A razão das massas M/m é" ficou dentro da figura da balança).
   Nenhuma dessas questões tem edição à mão em `edicoes.json`. Ao terminar, marcar "pronto" aqui.
   - **(1) gabarito marcado: PRONTO (22/12).** Varridos os 82 cadernos de 2009-2026 (anotações do PDF e círculos
     coloridos pequenos): só 3 têm a resposta marcada. 2010 2ª apl. D1 e D2: círculo desenhado com traço verde
@@ -320,7 +331,12 @@ Saída em `docs/status/listas/diagnostico_escalas_faltantes_2026-12-22.txt`. Res
   2002 Q031 e Q060, 2003 Q020. Gravado só onde o repositório era igual à saída antiga e sem edição em `edicoes.json`.
   Banco temporário de 2002 gerado e desfeito: T10/T31/T41/T60 chegam ligados às questões. Verificador: 586 antes, 586
   depois.
-  Visto de passagem (não consertado): 2005 Q024, imagem com o título do gráfico ("Produção de grãos") cortado no topo.
+  **2005 Q024 (título do gráfico "Produção de grãos" cortado no topo): PRONTO (22/12, pedido da Roberta).**
+  `ajustar_bordas()` em `extrair_prova_antiga.py`: no 1º pedaço, imagem que começa até 20 pt acima da borda, com o centro
+  dentro do pedaço e nada visível entre o topo dela e a borda, entra inteira (o gráfico começava 9 pt acima do "24").
+  Antes × depois 1998-2008: todos os JSON iguais; mudaram só 2 imagens inteiras, conferidas à vista e gravadas (sem
+  edição em `edicoes.json`): 2005 Q024 (título inteiro) e 2005 Q015 (moldura de cima da tirinha, que saía cortada).
+  Verificador: 586.
 - ~~2010, questão inteira numa imagem / alternativas-imagem repetidas~~: feitos em 22/12 (consertos 8a e 8b), menos
   a reg. D2 Q095-ingles (edição à mão pedida à correção).
 - **Divisória recusada** (2011 D2 p. 4, 2013 PPL D2 p. 22, 2015 PPL D1 p. 28) e páginas sem divisória em 2011-2015

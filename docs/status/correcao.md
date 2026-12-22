@@ -18,15 +18,14 @@
    Symbol de 1999, pé das imagens, aspas, poemas, créditos). Edições à mão antigas continuam valendo.
 2. À mão, agora possível pelo `edicoes.json` (a back passou a aceitar id de texto de apoio e `"apagar": true`):
    ~~1998 T31, 1999 T03 e T24~~ (feitos 22/12); 2010 2ª apl. D2 Q9 →
-   `"2010-reaplicacao-D2-CD7-Q009": {"apagar": true, "motivo": "..."}`; 2010 2ª apl. D1 T11 (2ª linha do título
-   "NO BRASIL 1980-2008" no topo da figura).
+   ~~2010 2ª apl. D2 Q009 `apagar` e 2ª apl. D1 T11~~ (feitos 22/12).
 3. ~~2005 Q026~~: resolvido em 22/12 (imagem inteira completa; a edição à mão do texto escondido continua necessária).
-4. 2010: conferir de novo o que a back regravou em 22/12 (reg. D1 Q075 Q082; reg. D2 inteiro; 2ª apl. D1 Q010-Q012,
+4. ~~(feito 22/12, partes 1-3)~~ 2010: conferir de novo o que a back regravou em 22/12 (reg. D1 Q075 Q082; reg. D2 inteiro; 2ª apl. D1 Q010-Q012,
    Q052, Q060; alternativas da 2ª apl. D2) e fazer à mão a reg. D2 **Q095-ingles** (pedido da back: foto inteira do
    cartão-postal como figura + parágrafo "Os cartões-postais costumam ser ... tem o propósito de" como texto).
-5. Pedido da sessão de fichas (21/12), decisão da Roberta: 2014 3ª apl. D2 **Q148** (`2014-terceira-D2-CD6-Q148`)
+5. **PRONTO (22/12)** Pedido da sessão de fichas (21/12), decisão da Roberta: 2014 3ª apl. D2 **Q148** (`2014-terceira-D2-CD6-Q148`)
    gabarito A (oficial) → **E** (só a malha E dá 1 quadrado O e 5 N); ao aplicar, marcar "pronto" aqui.
-6. Pedido da sessão de revisão (22/12): 2014 3ª apl. D1 **Q052** (`2014-terceira-D1-CD3-Q052`), alternativa E grafada
+6. **PRONTO (22/12)** Pedido da sessão de revisão (22/12): 2014 3ª apl. D1 **Q052** (`2014-terceira-D1-CD3-Q052`), alternativa E grafada
    "I Al ₃" no banco; o certo é "AlI₃" (iodeto de alumínio; a ficha já usa AlI₃). Corrigir em `edicoes.json`; marcar
    "pronto" aqui.
 7. Aviso da back (22/12), decisão da Roberta de só avisar: 2016 2ª apl. D1 **Q52** (`2016-segunda-D1-CD2-Q052`, CN)
@@ -35,9 +34,11 @@
    "Escala de notas"). Ao conferir a 2016 2ª aplicação, decidir se a página mostra isso (ex.: "anulada; o Inep pontuou
    como A"); o script não muda.
 
-**Próximo passo exato:** `git pull` e seguir o item 4 (2010): **parte 1 (regular D1) feita em 22/12**; falta a parte 2
-(regular D2 inteiro, regravado pela back, e a edição à mão da Q095-inglês) e a parte 3 (2ª aplicação D1 Q010-Q012, Q052,
-Q060, T11; D2 alternativas e Q009 `apagar`). Dois pedidos à back de 22/12 (gabarito em verde; linha que virou figura) em
+**Próximo passo exato:** `git pull` e seguir o item 4 (2010): **partes 1, 2 e 3 feitas em 22/12** (2010 reconferido inteiro; não liberado:
+depende da revisão e do sim da Roberta). **2016 2ª aplicação** (pedido da download, 22/12): **1º dia conferido em 22/12**; falta o 2º dia
+(suspeitas em `download.md`: D2 Q096 Q136 Q137 Q156 Q158 Q172 Q175 rótulo; Q105 Q151 Q167 figuras seguidas; Q105 Q151
+Q161 Q171 borda; Q176 fórmula como imagem). Liberar só com o sim da Roberta. PDFs: `P2_02_AMARELO_CH_CN_2016_REG.pdf`
+e `P2_07_AZUL_LC_MT_2016_REG.pdf` (chaves `(2016, "segunda", d, cd)` em `URLS_ATE_2019`). Dois pedidos à back de 22/12 (gabarito em verde; linha que virou figura) em
 `back.md`.
 1998-2008 está reconferido; a liberação desses anos depende da revisão e do sim da Roberta.
 
@@ -304,3 +305,36 @@ Sugestão à redação (não bloqueia): 2001, `descricao` do texto 1 — "pousa 
   (ver `back.md`): linha de texto que virou figura (reg. D1 Q053, Q067, Q073; 2ª apl. D2 Q168; minha edição da Q073
   foi desfeita pela regra dos 3 casos) e **gabarito marcado em verde** nas imagens do PDF "PV" (2013 regular D1, 52 de
   52 imagens, **já liberado**; 2010 2ª aplicação, todas; 3 recortes). Verificador: 586 antes e depois.
+- 22/12: **2010, parte 2 da reconferência (regular D2; não liberada).** Mesmo banco temporário. `comparar_pdf.py`:
+  só textos de figura e falsos alarmes (Q093-espanhol e Q126: texto-base dividido com a questão anterior; Q131
+  "fi elmente" partido no PDF; Q177 expoentes colados). `checar.py`: só "rótulo?" em fim de frase antes de figura.
+  "as homens" (Q132 D) está assim no PDF. Conferidas à vista as 16 questões mudadas pelo conserto 8a (painel PDF ×
+  figuras) e as outras 33 figuras do D2 (folha de contato): certas. Figuras baixas e largas (Q152, Q168, Q170) são
+  fórmulas e tabela; linhas em branco só depois de título. Corrigido à mão em `edicoes.json`: **Q095-inglês** foto
+  inteira do cartão-postal (`regular_D2_CD7_Q095_ingles_ed1.png`), crédito e parágrafo "Os cartões-postais
+  costumam ser ... tem o propósito de" como texto, alt. B "cartões-postais" sem espaço; **Q153** "π ~= 3" ->
+  "π ≅ 3" (único caso em 2010). Verificador: 586 antes e depois.
+- 22/12: **2010, parte 3 da reconferência (2ª aplicação; não liberada).** Mesmo banco temporário. 1º dia: Q011,
+  Q012, Q052 (tabela de fios agora figura com texto em volta) e Q060 (só o fluxograma é figura) certas depois do
+  conserto 8b. Corrigido à mão em `edicoes.json`: **Q010** crédito "Disponível em: http://www4.fct.unesp.br…" saiu
+  de dentro do mapa e virou texto (`reaplicacao_D1_CD1_Q010_ed1.png`), alt. E "Centro-Oeste" sem espaço; **T11**
+  título em 2 linhas "RELAÇÃO ENTRE PRODUÇÃO E ÁREA PLANTADA / NO BRASIL 1980-2008" e gráfico sem a 2ª linha
+  (`reaplicacao_D1_CD1_T11_ed1.png`). 2º dia: alternativas-imagem das Q136 Q137 Q146 Q154 Q163 Q164 Q165 Q177
+  certas (cada letra com a sua); **Q009** falsa apagada (`"apagar": true`; a Q091-espanhol está completa). Comparador
+  e `checar.py`: só os conhecidos (texto-base dividido, números de tabela em figura, "rótulo?" em fim de frase); Q110
+  são duas tirinhas seguidas, como no PDF. **Para a back** (anotado em `back.md` e `problemas-front-back.md`): 2ª apl.
+  D2 Q159, Q160, Q164 também têm linha de texto que virou figura (mesmo pedido da Q168); fiapos cosméticos nas
+  alternativas fatiadas das Q136 B/D e Q137 A-D. Verificador: 586 antes, 585 depois (saiu a Q009 falsa).
+- 22/12: **pedidos 5 e 6 (2014 3ª aplicação, liberada).** `edicoes.json`: D2 **Q148** gabarito A (oficial) -> **E**
+  (decisão da Roberta; nota com o motivo); D1 **Q052** alt. E "I Al ₃." -> "AlI₃.". Conferido que no banco gerado só
+  mudam essas duas (fora os campos de fichas já commitados pela sessão de fichas, que não regravei no
+  `banco_questoes.js`: as duas correções entram no banco na próxima geração). Verificador: 585 antes e depois.
+- 22/12: **2016 2ª aplicação, 1º dia (CD2 amarelo; não liberada).** Banco temporário com `2016/segunda_D1_CD2` e
+  `segunda_D2_CD7`. Comparador: só texto dentro de figura (Q024 mapa, Q074 ciclo, Q084 gráfico) e "SOₓ" (Q046, x
+  subscrito no PDF). `checar.py`: Q053 e Q082 "rótulo?" falsos. **Q006** certa (5 mapas como alternativas, na ordem;
+  gabarito B). **Q070** corrigida à mão: o "V" do eixo estava solto no texto; gráfico recortado de novo com ele
+  (`segunda_D1_CD2_Q070_ed1.png`). Demais 30 figuras e alternativas-imagem (Q050 óculos, Q066 tabelas) conferidas em
+  folha de contato: certas. **Para a back**: Q055 (2 primeiras linhas) e Q090 (pergunta "A razão das massas M/m é")
+  viraram figura, mesmo pedido de 2010. **Item 7 (Q052)**: a página mostra "Anulada pelo INEP / sem resposta
+  oficial"; dizer que o Inep pontuou como A exige mudança de front (anotado em `problemas-front-back.md`, Front);
+  decisão da Roberta pendente. Verificador: 585 antes e depois.

@@ -23,11 +23,16 @@
 
 **Próximo passo desta área:** nenhum obrigatório. Ver "O que falta de 1998 a 2015" abaixo.
 
-**Sessão de 21-22/12 encerrada.** Nada rodando, nada sem commit. Em 22/12, a pedido da Roberta, abri a sessão
-"ENEM 7 · Back: escala de notas CN 2016" (a back anterior foi arquivada) com pedido de **só analisar** o problema da
-escala de CN no `importar_microdados.py` e propor o conserto em `docs/status/back.md`; ela pergunta à Roberta antes de
-mudar código. Quando a back preencher a CN da 2016 2ª aplic. D1, conferir com `git diff data/enem/oficial/` que só os
-arquivos `2016_segunda_*` mudaram. Depois disso a 2016 2ª aplicação segue para a correção (ENEM 2).
+**Back concluiu em 22/12 (conferido pela download em 22/12):** o `importar_microdados.py` agora reaproveita a escala
+gravada e nunca apaga uma área. A 2016 2ª aplic. D1 tem as 45 notas equivalentes de CN (0 faltando). No commit do
+conserto (4282b13), o único arquivo de 2016 alterado foi `2016_segunda_D1_CD2.json`; regular e escala de 2016 iguais.
+Q52 do D1: "Anulado" no PDF, mas o Inep pontuou com A; decisão da Roberta: só avisar (item 7 de `correcao.md`).
+**2016 2ª aplicação: pronta para correção (ENEM 2).** Nesta área não falta nada obrigatório.
+Verificador (`manutencao.py --so-verificar`, 22/12): 586 pendências antes e depois (nada mudou nesta sessão).
+**Pedido à correção enviado (22/12):** a pedido da Roberta, o pedido de conferir a 2016 2ª aplicação (suspeitas acima,
+item 7 da Q52, liberar em `provas_liberadas.txt` ao terminar) foi mandado à sessão de correção já aberta ("ENEM
+correção: reconferir 2010 (partes 2 e 3)"), para fazer depois de 2010. Acompanhar em `docs/status/correcao.md`.
+**Sessão de download encerrada em 22/12.** Nada rodando, nada sem commit, nada publicado.
 
 **O que já se sabe da 2016 2ª aplicação** (19/12):
 - Cadernos: D1 **CD2 amarelo** e D2 **CD7 azul**. O CD1 azul não serve: na página do Inep, o link do gabarito dele
