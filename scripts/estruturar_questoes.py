@@ -404,8 +404,14 @@ def _texto_linha(ln) -> tuple[str, bool]:
     # 2010: linha de frase (15 ou mais minúsculas no tamanho normal), não fórmula sozinha na linha
     frase = getattr(ex, "FUNDO_2010", False) and sum(
         c["text"].islower() and c["size"] >= tam * 0.85 for c in chars) >= 15
-    for i, c in enumerate(chars):
+    for k, c in enumerate(chars):
         t = _texto_char(c)
+        # sublinhado (marcado só pelo extrator de 1998-2008): ++trecho++
+        if c.get("_sub") and not (k and chars[k - 1].get("_sub")):
+            if anterior is not None and c["x0"] - anterior["x1"] > limiar_espaco(anterior, c):
+                partes.append(" ")
+            partes.append("++")
+            anterior = None
         if _privado(t):
             complexa = True
         if anterior is not None and c["x0"] - anterior["x1"] > limiar_espaco(anterior, c):
@@ -419,12 +425,14 @@ def _texto_linha(ln) -> tuple[str, bool]:
                 conv = t
             # estado físico "(g)", "(l)", "(s)", "(v)" em índice numa linha de frase (2010): não há "g" em índice
             # no Unicode; a linha fica texto, com "(g)" normal (abaixo). Fórmula sozinha na linha segue recorte.
-            estado = (frase and t in "glsv" and c["bottom"] > base + 0.6 and 0 < i < len(chars) - 1
-                      and chars[i - 1]["text"] == "(" and chars[i + 1]["text"] == ")")
+            estado = (frase and t in "glsv" and c["bottom"] > base + 0.6 and 0 < k < len(chars) - 1
+                      and chars[k - 1]["text"] == "(" and chars[k + 1]["text"] == ")")
             if conv == t and (c["bottom"] < base - 1.0 or c["bottom"] > base + 0.6) and not estado:
                 complexa = True  # índice/expoente sem equivalente Unicode
             t = conv
         partes.append(t + ("\u20d7" if c.get("seta") else "") + ("\u0302" if c.get("circ") else ""))
+        if c.get("_sub") and not (k + 1 < len(chars) and chars[k + 1].get("_sub")):
+            partes.append("++")
         anterior = c
     texto = re.sub(r" {2,}", " ", "".join(partes)).strip()
     texto = re.sub(r"(?<=[\d)]) (?=[.,;:](?:\s|$))", "", texto)  # "15/60 ." -> "15/60."

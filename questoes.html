@@ -659,7 +659,11 @@ dialog.editor::backdrop { background: rgba(10, 14, 20, .55); }
   const SUP = "⁰¹²³⁴⁵⁶⁷⁸⁹⁺⁻⁼⁽⁾ⁿⁱᵃˣʸᵇᵒᶜ", SUP_N = "0123456789+−=()niaxyboc";
   const SUB = "₀₁₂₃₄₅₆₇₈₉₊₋₌₍₎ₐₑₒₓₕₖₗₘₙₚₛₜᵣᵢⱼᵤᵥ", SUB_N = "0123456789+−=()aeoxhklmnpstrijuv";
   // **negrito** e __itálico__ (marcação simples que o editor insere)
-  const fmt = (html) => html.replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>").replace(/__(.+?)__/g, "<em>$1</em>");
+  // **negrito**, __itálico__ e ++sublinhado++ (o extrator de 1998-2008 marca o sublinhado do PDF).
+  // A marca fica colada no trecho (sem espaço nem outro "+" do lado de dentro ou de fora): assim
+  // "++ médio, +++ muito" (2014) e as linhas "+++++++" (2006) continuam como estão.
+  const SUBLINHADO = /(?<!\+)\+\+(?![\s+])(.+?)(?<![\s+])\+\+(?!\+)/g;
+  const fmt = (html) => html.replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>").replace(/__(.+?)__/g, "<em>$1</em>").replace(SUBLINHADO, "<u>$1</u>");
   const indices = (html) => html
     .replace(new RegExp(`[${SUP}]+`, "g"), (m) => "<sup>" + [...m].map((c) => SUP_N[SUP.indexOf(c)]).join("") + "</sup>")
     .replace(new RegExp(`[${SUB}]+`, "g"), (m) => "<sub>" + [...m].map((c) => SUB_N[SUB.indexOf(c)]).join("") + "</sub>");
@@ -687,9 +691,9 @@ dialog.editor::backdrop { background: rgba(10, 14, 20, .55); }
     indexar(q);
   });
   function indexar(q) {
-    const textoBlocos = q.blocos ? q.blocos.filter((b) => b.tipo === "texto").map((b) => b.texto.replace(/\*\*|__/g, "")).join(" ") : q.enunciado;
+    const textoBlocos = q.blocos ? q.blocos.filter((b) => b.tipo === "texto").map((b) => b.texto.replace(SUBLINHADO, "$1").replace(/\*\*|__/g, "")).join(" ") : (q.enunciado || "").replace(SUBLINHADO, "$1");
     const tbase = q.texto_base && window.TEXTOS_BASE && window.TEXTOS_BASE[q.texto_base];
-    const textoBase = tbase ? tbase.blocos.filter((b) => b.tipo === "texto").map((b) => b.texto).join(" ") : "";
+    const textoBase = tbase ? tbase.blocos.filter((b) => b.tipo === "texto").map((b) => b.texto.replace(SUBLINHADO, "$1")).join(" ") : "";
     q._busca = norm(textoBase + " " + textoBlocos + " " + Object.values(q.alternativas || {}).join(" ") + " " + q.conteudos.join(" ") + " " + (q.habilidade ? q.habilidade.codigo + " " + q.habilidade.texto : ""));
   }
   // Classificação: disciplina > conteúdo > tópico (taxonomia da Matriz de Referência)
@@ -1869,7 +1873,7 @@ dialog.editor::backdrop { background: rgba(10, 14, 20, .55); }
     if (!$("painelProva").hidden) desenharPainelProva();
   }
   const questoesDaProva = () => MONT.questoes.map((id) => BANCO.find((x) => x.id === id)).filter(Boolean);
-  const textoCurto = (q) => curto(((q.blocos ? q.blocos.filter((b) => b.tipo === "texto").map((b) => b.texto).join(" ") : q.enunciado) || "").replace(/\*\*|__/g, "").replace(/\s+/g, " ").trim(), 90);
+  const textoCurto = (q) => curto(((q.blocos ? q.blocos.filter((b) => b.tipo === "texto").map((b) => b.texto).join(" ") : q.enunciado) || "").replace(SUBLINHADO, "$1").replace(/\*\*|__/g, "").replace(/\s+/g, " ").trim(), 90);
   const origemCurta = (q) => (q.autoral ? `${q.prova.descricao}, nº ${q.numero}` : q.propria ? (q.fonte || ORIGEM[q.origem] || "Questão própria") + (q.prova.ano ? " " + q.prova.ano : "")
     : `ENEM ${q.prova.ano}${q.prova.aplicacao === "belem" ? " – aplicação Belém/PA" : q.prova.aplicacao === "regular" ? "" : " – " + rotuloAplicacao(q.prova).toLowerCase()}`);
   function desenharPainelProva() {

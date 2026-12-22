@@ -19823,5 +19823,76 @@
     },
     "atualizado": "2026-12-22",
     "nota": "rótulo 'V' do eixo do gráfico voltou para dentro da figura (estava solto no texto)"
+  },
+  "2016-segunda-D2-CD7-Q151": {
+    "campos": {
+      "blocos": [
+        {
+          "tipo": "texto",
+          "texto": "Um terreno retangular de lados cujas medidas, em\nmetro, são x e y será cercado para a construção de um\nparque de diversões. Um dos lados do terreno encontra-se\nàs margens de um rio. Observe a figura."
+        },
+        {
+          "tipo": "figura",
+          "imagem": "data/enem/2016/img/blocos/segunda_D2_CD7_Q151_ed1.png",
+          "motivo": "figura"
+        },
+        {
+          "tipo": "texto",
+          "texto": "Para cercar todo o terreno, o proprietário gastará\nR$ 7 500,00. O material da cerca custa R$ 4,00 por\nmetro para os lados do terreno paralelos ao rio, e\nR$ 2,00 por metro para os demais lados.\nNessas condições, as dimensões do terreno e o custo\ntotal do material podem ser relacionados pela equação"
+        }
+      ]
+    },
+    "atualizado": "2026-12-22",
+    "nota": "desenho do terreno e do rio estava partido em 4 figuras; recortado inteiro"
+  },
+  "2016-segunda-D2-CD7-Q161": {
+    "campos": {
+      "blocos": [
+        {
+          "tipo": "texto",
+          "texto": "Dispondo de um grande terreno, uma empresa de\nentretenimento pretende construir um espaço retangular\npara shows e eventos, conforme a figura."
+        },
+        {
+          "tipo": "figura",
+          "imagem": "data/enem/2016/img/blocos/segunda_D2_CD7_Q161_ed1.png",
+          "motivo": "figura"
+        },
+        {
+          "tipo": "texto",
+          "texto": "A área para o público será cercada com dois tipos de\nmateriais:\n\n• nos lados paralelos ao palco será usada uma tela\ndo tipo A, mais resistente, cujo valor do metro linear\né R$ 20,00;\n\n• nos outros dois lados será usada uma tela do tipo\nB, comum, cujo metro linear custa R$ 5,00.\n\nA empresa dispõe de R$ 5 000,00 para comprar todas\nas telas, mas quer fazer de tal maneira que obtenha a\nmaior área possível para o público.\nA quantidade de cada tipo de tela que a empresa deve\ncomprar é"
+        }
+      ]
+    },
+    "atualizado": "2026-12-22",
+    "nota": "rótulo 'x (metro)' voltou para dentro da figura; linha em branco no meio do 2º item da lista"
+  },
+  "2016-segunda-D2-CD7-Q150": {
+    "campos": {
+      "alternativas_imagem": {
+        "A": "data/enem/2016/img/blocos/segunda_D2_CD7_Q150_f1.png",
+        "B": "data/enem/2016/img/blocos/segunda_D2_CD7_Q150_f2.png",
+        "C": "data/enem/2016/img/blocos/segunda_D2_CD7_Q150_f3.png",
+        "D": "data/enem/2016/img/blocos/segunda_D2_CD7_Q150_altD_ed1.png",
+        "E": "data/enem/2016/img/blocos/segunda_D2_CD7_Q150_f5.png"
+      }
+    },
+    "atualizado": "2026-12-22",
+    "nota": "alt. D: o recorte pegava só a metade de baixo do gráfico; recortado inteiro"
+  },
+  "2016-segunda-D2-CD7-Q122": {
+    "campos": {
+      "blocos": [
+        {
+          "tipo": "texto",
+          "texto": "Salvador, 10 de maio de 2012.\n\nConsultoria PC Speed\nSr. Pedro Alberto\n\nAssunto: Consultoria\n\nPrezado Senhor,\n\nManifestamos nossa apreciação pelo excelente trabalho executado pela equipe de consultores desta empresa na revisão de todos os controles internos relativos às áreas administrativas.\nAs contribuições feitas pelos membros da equipe serão de grande valia para o aperfeiçoamento dos processos de trabalho que estão sendo utilizados.\nQueira, por gentileza, transmitir-lhes nossos cumprimentos.\n\nAtenciosamente,\n\nRivaldo Oliveira Andrade\nDiretor Administrativo e Financeiro"
+        },
+        {
+          "tipo": "texto",
+          "texto": "Disponível em: www.pcspeed.com.br. Acesso em: 1 maio 2012 (adaptado).\nA carta manifesta reconhecimento de uma empresa pelos\nserviços prestados pelos consultores da PC Speed.\nNesse contexto, o uso da norma-padrão"
+        }
+      ]
+    },
+    "atualizado": "2026-12-22",
+    "nota": "carta estava como figura (no PDF é texto numa caixa cinza); passada para texto"
   }
 }

@@ -1,6 +1,8 @@
 # Situação: sessão back
 
 ## RESUMO PARA RETOMAR (atualizado em 22/12/2026; ler antes de continuar)
+**22/12: 2005 Q024 (título do gráfico) e 2003 Q024 (sublinhado, back + página): PRONTOS** (detalhes no 1º item de
+"Pendências abertas").
 **22/12, sessão nova (pedido da correção): texto comum sem rótulo em 1998-2008: PRONTO** (1998 Q03-05, 2001 Q10-11 e
 Q49-50, 2002 Q10-11, Q31-32, Q41-42, Q60-61, 2003 Q20-21; detalhes no 1º item de "Pendências abertas"). Nada liberado.
 
@@ -285,7 +287,7 @@ Saída em `docs/status/listas/diagnostico_escalas_faltantes_2026-12-22.txt`. Res
 ## Pendências abertas da back (a Roberta decide a ordem)
 - **Pedidos da correção, 22/12 (reconferência de 2010), detalhes em `problemas-front-back.md` (Back, 22/12):** (1)
   **gabarito marcado em verde** nas imagens de 2013 regular D1 (liberado) e da 2010 2ª aplicação (imagens inteiras e 3
-  recortes); (2) **2010: linha de texto virou figura no meio da frase** em reg. D1 Q053, Q067, Q073 e 2ª apl. D2 Q159, Q160, Q164, Q168. **Também em 2016 2ª apl. D1 (correção, 22/12):** Q055 (2 primeiras linhas, com "Al₂O₃·3H₂O") e Q090 (a pergunta "A razão das massas M/m é" ficou dentro da figura da balança).
+  recortes); (2) **2010: linha de texto virou figura no meio da frase** em reg. D1 Q053, Q067, Q073 e 2ª apl. D2 Q159, Q160, Q164, Q168. **Também em 2016 2ª apl. D1 (correção, 22/12):** Q055 (2 primeiras linhas, com "Al₂O₃·3H₂O") e Q090 (a pergunta "A razão das massas M/m é" ficou dentro da figura da balança). Também em 2016 2ª apl. D2: Q156 (2 linhas com "4/3·π·(R)³" e "π(R/3)²·h"), Q171 (2 linhas com "T_M" e "T_C"; o rótulo "Temperatura (ºC)" ficou fora do gráfico) e Q176 (linha com "y(t) = a^(t−1)").
   Nenhuma dessas questões tem edição à mão em `edicoes.json`. Ao terminar, marcar "pronto" aqui.
   - **(1) gabarito marcado: PRONTO (22/12).** Varridos os 82 cadernos de 2009-2026 (anotações do PDF e círculos
     coloridos pequenos): só 3 têm a resposta marcada. 2010 2ª apl. D1 e D2: círculo desenhado com traço verde
@@ -353,6 +355,27 @@ Saída em `docs/status/listas/diagnostico_escalas_faltantes_2026-12-22.txt`. Res
   Antes × depois 1998-2008: todos os JSON iguais; mudaram só 2 imagens inteiras, conferidas à vista e gravadas (sem
   edição em `edicoes.json`): 2005 Q024 (título inteiro) e 2005 Q015 (moldura de cima da tirinha, que saía cortada).
   Verificador: 586.
+  **2003 Q024 (sublinhado perdido no T24; item (2) da correção em `problemas-front-back.md`, 22/12): PRONTO (22/12,
+  pedido da Roberta, que autorizou mexer também na página).**
+  - Back: `marcar_sublinhados()` em `extrair_prova_antiga.py` marca as letras com traço fino colado embaixo (sem
+    linha de tabela); o texto sai com `++trecho++` (textos de apoio: `_texto_linha` em `estruturar_questoes.py`;
+    enunciado e alternativas: `_com_sublinhado`). `RE_AVISO`/`RE_AVISO_TITULO` aceitam `++Instruções:++`.
+  - Front (`questoes.html`): `fmt` mostra `++trecho++` como sublinhado (`<u>`; o Word já exportava `<u>`); a busca
+    e o resumo tiram a marca. A regra só vale com a marca colada no trecho: "++" sozinho na linha (2014 Q148) e
+    "+++++++" (2006 Q036) continuam iguais. `__x__` continua itálico.
+  - Antes × depois 1998-2008: tirando as marcas, todos os JSON iguais; nenhuma imagem mudou; mesmos avisos.
+    96 trechos em 1998, 2000-2005 (ênfase como "apenas", "respectivamente", "nunca"; 2003 T24 inteiro); 2006-2008
+    sem sublinhado detectado. Conferidos no PDF: 2003 T24, 2005 Q33, 2004 Q37. Banco temporário com 2003 liberada:
+    Q024 mostra o trecho sublinhado (Playwright); banco e `provas_liberadas.txt` restaurados. Verificador: 586.
+  - Não feito: 2009 em diante (extrator atual) não marca sublinhado. Conferidas no PDF (22/12; PDF da prova em
+    `.cache/enem/2016/P2_07_AZUL_LC_MT_2016_REG.pdf`, endereço do campo `fonte` da questão):
+    - 2016 segunda D2 Q104: **defeito**. A pergunta é pelo "elemento de coesão sublinhado" e o sublinhado está nas
+      alternativas: A "daquilo", B "tudo isso", C "que", D "la" (de "conquistá-la"), E "essa". No texto gravado
+      as alternativas saem sem sublinhado. Prova não liberada. Não consertado: espera a decisão da Roberta (levar
+      `marcar_sublinhados` ao extrator de 2009+ ou correção à mão pela sessão de correção).
+    - 2016 segunda D2 Q121: sem defeito. O texto fala da palavra "_sublinhar_" escrita com sublinhados de teclado,
+      e isso está no PDF assim; não há traço de sublinhado. Atenção para o front: se um dia o "_" virar subscrito
+      (dúvida `indice_sublinhado`), esta questão não pode ser afetada.
 - ~~2010, questão inteira numa imagem / alternativas-imagem repetidas~~: feitos em 22/12 (consertos 8a e 8b), menos
   a reg. D2 Q095-ingles (edição à mão pedida à correção).
 - **Divisória recusada** (2011 D2 p. 4, 2013 PPL D2 p. 22, 2015 PPL D1 p. 28) e páginas sem divisória em 2011-2015

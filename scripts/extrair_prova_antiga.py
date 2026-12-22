@@ -27,6 +27,7 @@ from __future__ import annotations
 import argparse
 from collections import Counter
 import json
+import statistics
 import re
 import sys
 from pathlib import Path
@@ -269,16 +270,17 @@ TITULOS_EXTRA: dict[int, list[dict]] = {}  # página -> títulos de texto compar
 # conteúdo); (página, caixa) = só o número da questão (tipo "dentro"). Sem entrada: faixa de sempre (título).
 CABECALHO_EXTRA: dict[tuple, tuple | None] = {}
 _TITULO_ORIGINAL = ES.TITULO_TEXTO_BASE
-# avisos que são só título (saem do texto, como "Texto para as questões ..."); "Para responder às questões 9 e
+# avisos que são só título (saem do texto, como "Texto para as questões ..."; o "Instruções:" é sublinhado no PDF
+# e pode vir como ++Instruções:++ ou ++Instruções++:); "Para responder às questões 9 e
 # 10, analise o quadro..." fica no texto (é instrução)
 RE_AVISO_TITULO = (r"(?:Diagrama|Gr[áa]fico|Figura|Quadro) para as quest[õo]es \d+ e \d+\.?\s*"
-                   r"|(?:Instruções:\s*)?As quest[õo]es (?:de n[úu]meros )?\d+ e \d+ referem-\s?se ao [^.\n]*\.\s*")
+                   r"|(?:(?:\+\+)?Instruções(?:\+\+)?:(?:\+\+)?\s*)?As quest[õo]es (?:de n[úu]meros )?\d+ e \d+ referem-\s?se ao [^.\n]*\.\s*")
 _titulos_originais = E.titulos_de_secao
 # avisos de texto compartilhado que o extrator atual não reconhece (ele só conhece "Texto(s) para as questões"):
 # 2008 "Diagrama/Gráfico/Figura para as questões 22 e 23"; 2003-2004 "Instruções: As questões de números 20 e 21
 # referem-se ao poema"; 2005 "As questões 1 e 2 referem-se ao poema"; 2006 "Para responder às questões 9 e 10"
 RE_AVISO = re.compile(r"(?:(?:Diagrama|Gr[áa]fico|Figura|Quadro)\s*para\s*as\s*quest[õo]es\s*(\d+)\s*e\s*(\d+)"
-                      r"|(?:Instruções:\s*)?As\s*quest[õo]es\s*(?:de\s*n[úu]meros\s*)?(\d+)\s*e\s*(\d+)\s*referem"
+                      r"|(?:(?:\+\+)?Instruções(?:\+\+)?:(?:\+\+)?\s*)?As\s*quest[õo]es\s*(?:de\s*n[úu]meros\s*)?(\d+)\s*e\s*(\d+)\s*referem"
                       r"|Para\s*responder\s*[àa]s\s*quest[õo]es\s*(\d+)\s*e\s*(\d+))", re.I)
 
 
@@ -477,6 +479,34 @@ def nao_e_pagina_de_redacao(pagina) -> bool:
 RE_ALT = re.compile(r"^\(([A-E])\)\s*(.*)$")
 
 
+def _com_sublinhado(ln) -> str:
+    """Texto da linha com ++ em volta das letras sublinhadas (marcadas por marcar_sublinhados).
+    Anda pelo texto e pelas letras ao mesmo tempo; se não casarem, devolve o texto sem marca."""
+    texto, chars = ln["text"], ln["chars"]
+    if not any(c.get("_sub") for c in chars):
+        return texto
+    out, pos, dentro = [], 0, False
+    for c in chars:
+        t = c["text"]
+        if not t.strip():
+            continue
+        k = texto.find(t, pos)
+        if k < 0:
+            return texto
+        if c.get("_sub") and not dentro:
+            out.append(texto[pos:k] + "++")
+            dentro = True
+        elif not c.get("_sub") and dentro:
+            out.append(texto[pos:k].rstrip() + "++" + texto[pos:k][len(texto[pos:k].rstrip()):])
+            dentro = False
+        else:
+            out.append(texto[pos:k])
+        out.append(t)
+        pos = k + len(t)
+    out.append(("++" if dentro else "") + texto[pos:])
+    return "".join(out)
+
+
 def linhas_da_questao(pdf, q: dict, dividir: bool = True) -> list[dict]:
     """Linhas de texto da questão, em ordem, com a letra da alternativa (se houver) e a posição.
     A letra vem como "(A)" (1998-2005), em fonte de letras em círculo (2007-2008) ou sozinha,
@@ -499,7 +529,7 @@ def linhas_da_questao(pdf, q: dict, dividir: bool = True) -> list[dict]:
             chars = [c for c in ln["chars"] if c["text"].strip()]
             if not chars:
                 continue
-            texto, letra = ln["text"].strip(), None
+            texto, letra = _com_sublinhado(ln).strip(), None
             m = RE_ALT.match(texto)
             c0 = chars[0]
             modo = PERFIS[ANO]["alt"]
@@ -755,6 +785,40 @@ def corrigir_caracteres(ano: int, pdf) -> None:
                 c["text"] = "“" if t == "―" else "”"
 
 
+def marcar_sublinhados(pdf) -> None:
+    """Marca com "_sub" as letras sublinhadas no PDF; o texto sai com ++trecho++ e a página mostra
+    sublinhado (2003 Q024 pergunta pelo "trecho sublinhado"; em 1998-2008 o sublinhado também
+    destaca palavras como "apenas" e "respectivamente").
+    Sublinhado = traço fino (até 1,5 pt de altura, 8 pt ou mais de largura) colado embaixo (de 2,5 pt
+    acima a 1,5 pt abaixo da base) de 3 ou mais letras de uma mesma linha, que cobrem ao menos 60% do
+    traço e chegam às duas pontas dele. Não conta: linha de tabela (traço vertical nas pontas, ou outro
+    traço igual a até 40 pt acima ou abaixo)."""
+    for pg in pdf.pages:
+        chars = [c for c in pg.chars if c["text"].strip()]
+        grafs = list(pg.rects) + list(pg.lines)
+        verts = [o for o in grafs + list(pg.curves) if o["bottom"] - o["top"] > 3 and o["x1"] - o["x0"] <= 1.5]
+        for o in grafs:
+            if o["bottom"] - o["top"] > 1.5 or o["x1"] - o["x0"] < 8:
+                continue
+            em = [c for c in chars if o["x0"] - 1.5 <= (c["x0"] + c["x1"]) / 2 <= o["x1"] + 1.5
+                  and -2.5 <= o["top"] - c["bottom"] <= 1.5]
+            if len(em) < 3:
+                continue
+            base = statistics.median(c["bottom"] for c in em)
+            em = [c for c in em if abs(c["bottom"] - base) < 2]
+            if (not em or sum(c["x1"] - c["x0"] for c in em) < 0.6 * (o["x1"] - o["x0"])
+                    or min(c["x0"] for c in em) > o["x0"] + 4 or max(c["x1"] for c in em) < o["x1"] - 4):
+                continue
+            if any(abs(v["x0"] - o["x0"]) < 2 or abs(v["x1"] - o["x1"]) < 2
+                   for v in verts if v["top"] - 2 <= o["top"] <= v["bottom"] + 2):
+                continue
+            if any(p is not o and abs(p["x0"] - o["x0"]) < 2 and abs(p["x1"] - o["x1"]) < 2
+                   and 0 < abs(p["top"] - o["top"]) < 40 and p["bottom"] - p["top"] <= 1.5 for p in grafs):
+                continue
+            for c in em:
+                c["_sub"] = True
+
+
 def processar(ano: int, saida_raiz: Path) -> Path:
     prova = CACHE / str(ano) / f"{ano}_amarela.pdf"
     if not prova.exists():
@@ -774,6 +838,7 @@ def processar(ano: int, saida_raiz: Path) -> Path:
     # Cópias ficam a até 0,7 pt; letras dobradas de verdade ("ll" de "William") a 1,2 pt ou mais.
     pdf.pages = [pg.dedupe_chars(tolerance=1.0) for pg in pdf.pages]
     corrigir_caracteres(ano, pdf)
+    marcar_sublinhados(pdf)  # 2003 T24: "o trecho sublinhado" (o texto sai com ++trecho++)
     global FONTE_LETRA
     FONTE_LETRA = achar_fonte_letra(pdf) if PERFIS[ano]["alt"] == "isolada" else None
     # troca, só durante este script, as funções do extrator atual que dependem da marca "QUESTÃO N"

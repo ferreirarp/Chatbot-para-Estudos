@@ -28,16 +28,14 @@
 6. **PRONTO (22/12)** Pedido da sessão de revisão (22/12): 2014 3ª apl. D1 **Q052** (`2014-terceira-D1-CD3-Q052`), alternativa E grafada
    "I Al ₃" no banco; o certo é "AlI₃" (iodeto de alumínio; a ficha já usa AlI₃). Corrigir em `edicoes.json`; marcar
    "pronto" aqui.
-7. Aviso da back (22/12), decisão da Roberta de só avisar: 2016 2ª apl. D1 **Q52** (`2016-segunda-D1-CD2-Q052`, CN)
+7. **PRONTO (22/12): pedido ao front em `front.md`** Aviso da back (22/12), decisão da Roberta de só avisar: 2016 2ª apl. D1 **Q52** (`2016-segunda-D1-CD2-Q052`, CN)
    está "Anulado" no PDF e gravada como `anulada: true` sem gabarito, mas **o Inep a contou na nota com gabarito A**
    (conferido nos microdados: com A, a nota de 300 candidatos bate com erro máx 0,05; detalhes em `back.md`, seção
    "Escala de notas"). Ao conferir a 2016 2ª aplicação, decidir se a página mostra isso (ex.: "anulada; o Inep pontuou
    como A"); o script não muda.
 
 **Próximo passo exato:** `git pull` e seguir o item 4 (2010): **partes 1, 2 e 3 feitas em 22/12** (2010 reconferido inteiro; não liberado:
-depende da revisão e do sim da Roberta). **2016 2ª aplicação** (pedido da download, 22/12): **1º dia conferido em 22/12**; falta o 2º dia
-(suspeitas em `download.md`: D2 Q096 Q136 Q137 Q156 Q158 Q172 Q175 rótulo; Q105 Q151 Q167 figuras seguidas; Q105 Q151
-Q161 Q171 borda; Q176 fórmula como imagem). Liberar só com o sim da Roberta. PDFs: `P2_02_AMARELO_CH_CN_2016_REG.pdf`
+depende da revisão e do sim da Roberta). **2016 2ª aplicação** (pedido da download, 22/12): **1º e 2º dias conferidos e LIBERADA em 22/12** (decisão da Roberta: liberar já, antes da revisão dela; publicar continua dependendo da revisão e do sim). PDFs: `P2_02_AMARELO_CH_CN_2016_REG.pdf`
 e `P2_07_AZUL_LC_MT_2016_REG.pdf` (chaves `(2016, "segunda", d, cd)` em `URLS_ATE_2019`). Dois pedidos à back de 22/12 (gabarito em verde; linha que virou figura) em
 `back.md`.
 1998-2008 está reconferido; a liberação desses anos depende da revisão e do sim da Roberta.
@@ -336,5 +334,18 @@ Sugestão à redação (não bloqueia): 2001, `descricao` do texto 1 — "pousa 
   (`segunda_D1_CD2_Q070_ed1.png`). Demais 30 figuras e alternativas-imagem (Q050 óculos, Q066 tabelas) conferidas em
   folha de contato: certas. **Para a back**: Q055 (2 primeiras linhas) e Q090 (pergunta "A razão das massas M/m é")
   viraram figura, mesmo pedido de 2010. **Item 7 (Q052)**: a página mostra "Anulada pelo INEP / sem resposta
-  oficial"; dizer que o Inep pontuou como A exige mudança de front (anotado em `problemas-front-back.md`, Front);
-  decisão da Roberta pendente. Verificador: 585 antes e depois.
+  oficial"; dizer que o Inep pontuou como A exige mudança de front; **decisão da Roberta: pedir aviso ao
+  front** (pedido em `front.md` e `problemas-front-back.md`). Verificador: 585 antes e depois.
+- 22/12: **2016 2ª aplicação, 2º dia (CD7 azul; não liberada).** Comparador e `checar.py`: avisos de texto dentro de
+  figura (Q122, Q167, Q168 com números dos mosaicos da Q167, Q175, Q177) e "rótulo?" falsos (Q096, Q136, Q137, Q156,
+  Q158, Q172, Q175). Certas: Q096, Q105 (infográfico em 2 figuras + texto), Q121 ("_sublinhar_" e "*grifar*" são
+  literais; aviso no pedido do subscrito em `front.md`), Q165 e Q169 (alternativas-imagem), Q167, Q168, Q175 (tabela
+  como figura) e as outras 49 figuras na folha de contato. Corrigido à mão em `edicoes.json`: **Q122** carta passada
+  de figura para texto; **Q150** alt. D recortada inteira (`..._Q150_altD_ed1.png`); **Q151** desenho do terreno e do
+  rio em uma figura só (`..._Q151_ed1.png`); **Q161** "x (metro)" de volta na figura (`..._Q161_ed1.png`) e linha em
+  branco tirada da lista. **Para a back**: Q156, Q171, Q176 (linha com fórmula virou figura; Q176 é o alerta
+  "fórmula recortada como imagem" da extração). Verificador: 585 antes e depois.
+- 22/12: **2016 2ª aplicação LIBERADA** (decisão da Roberta). `provas_liberadas.txt` + `gerar_banco.py`: entraram 185
+  questões (90 + 95), nenhuma sumiu. Fora de 2016 mudaram só `dificuldade` (1 573, reescala), os campos de fichas já
+  commitados pela sessão de fichas (639 de 2013-2014) e os pedidos 5 e 6 (2014 3ª apl. Q148 e Q052). Nada publicado.
+  Verificador: 585 antes e depois.
