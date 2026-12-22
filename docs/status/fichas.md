@@ -28,7 +28,10 @@
   `sem_letra`. Verificador: 5449 fichas, 0 erro; manutenção: 587. **70 de 90.** Lote 8 (Q71-80,
   `..._lote08_Q071_080.py`; Q77 ilustração vista no PDF). Letra vista: Q71-Q78, Q80. Q79: página de resolução não
   apareceu em duas buscas; ficha sem link de resolução ("sem resolução publicada localizada"). Verificador: 5459
-  fichas, 0 erro; manutenção: 587. **80 de 90.** **Próximo passo:** lote 9 (Q81-90), páginas 29-31.
+  fichas, 0 erro; manutenção: 587. **80 de 90.** Lote 9 (Q81-90, `..._lote09_Q081_090.py`; Q83 tirinha vista
+  no PDF). Letra vista: Q81-Q90. Verificador: 5469 fichas, 0 erro; manutenção: 587. **90 de 90: reaplicação D1
+  concluída.** **Próximo passo:** 2013 reaplicação D2 (o PDF do D2 da reaplicação ainda não está em
+  `.cache/enem/2013/`; baixar antes de começar).
 - **2013 regular D2 completo (21/12):** caderno 7 azul, id `2013-regular-D2-CD7`, prova `2013_regular_D2_CD7`.
   Prontos: lote 1 (Q91-100 = 15 fichas: 91-95 inglês e espanhol, chaves `"91-ingles"`/`"91-espanhol"`, e Q96-100)
   lote 2 (Q101-110, `r2013reg_D2_lote02_Q101_110.py`) lote 3 (Q111-120, `..._lote03_Q111_120.py`)
