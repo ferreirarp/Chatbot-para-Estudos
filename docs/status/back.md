@@ -287,7 +287,7 @@ Saída em `docs/status/listas/diagnostico_escalas_faltantes_2026-12-22.txt`. Res
 ## Pendências abertas da back (a Roberta decide a ordem)
 - **Pedidos da correção, 22/12 (reconferência de 2010), detalhes em `problemas-front-back.md` (Back, 22/12):** (1)
   **gabarito marcado em verde** nas imagens de 2013 regular D1 (liberado) e da 2010 2ª aplicação (imagens inteiras e 3
-  recortes); (2) **2010: linha de texto virou figura no meio da frase** em reg. D1 Q053, Q067, Q073 e 2ª apl. D2 Q159, Q160, Q164, Q168. **Também em 2016 2ª apl. D1 (correção, 22/12):** Q055 (2 primeiras linhas, com "Al₂O₃·3H₂O") e Q090 (a pergunta "A razão das massas M/m é" ficou dentro da figura da balança).
+  recortes); (2) **2010: linha de texto virou figura no meio da frase** em reg. D1 Q053, Q067, Q073 e 2ª apl. D2 Q159, Q160, Q164, Q168. **Também em 2016 2ª apl. D1 (correção, 22/12):** Q055 (2 primeiras linhas, com "Al₂O₃·3H₂O") e Q090 (a pergunta "A razão das massas M/m é" ficou dentro da figura da balança). Também em 2016 2ª apl. D2: Q156 (2 linhas com "4/3·π·(R)³" e "π(R/3)²·h"), Q171 (2 linhas com "T_M" e "T_C"; o rótulo "Temperatura (ºC)" ficou fora do gráfico) e Q176 (linha com "y(t) = a^(t−1)").
   Nenhuma dessas questões tem edição à mão em `edicoes.json`. Ao terminar, marcar "pronto" aqui.
   - **(1) gabarito marcado: PRONTO (22/12).** Varridos os 82 cadernos de 2009-2026 (anotações do PDF e círculos
     coloridos pequenos): só 3 têm a resposta marcada. 2010 2ª apl. D1 e D2: círculo desenhado com traço verde

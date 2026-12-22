@@ -35,9 +35,7 @@
    como A"); o script não muda.
 
 **Próximo passo exato:** `git pull` e seguir o item 4 (2010): **partes 1, 2 e 3 feitas em 22/12** (2010 reconferido inteiro; não liberado:
-depende da revisão e do sim da Roberta). **2016 2ª aplicação** (pedido da download, 22/12): **1º dia conferido em 22/12**; falta o 2º dia
-(suspeitas em `download.md`: D2 Q096 Q136 Q137 Q156 Q158 Q172 Q175 rótulo; Q105 Q151 Q167 figuras seguidas; Q105 Q151
-Q161 Q171 borda; Q176 fórmula como imagem). Liberar só com o sim da Roberta. PDFs: `P2_02_AMARELO_CH_CN_2016_REG.pdf`
+depende da revisão e do sim da Roberta). **2016 2ª aplicação** (pedido da download, 22/12): **1º e 2º dias conferidos em 22/12**; falta só o sim da Roberta para liberar. Liberar só com o sim da Roberta. PDFs: `P2_02_AMARELO_CH_CN_2016_REG.pdf`
 e `P2_07_AZUL_LC_MT_2016_REG.pdf` (chaves `(2016, "segunda", d, cd)` em `URLS_ATE_2019`). Dois pedidos à back de 22/12 (gabarito em verde; linha que virou figura) em
 `back.md`.
 1998-2008 está reconferido; a liberação desses anos depende da revisão e do sim da Roberta.
@@ -338,3 +336,12 @@ Sugestão à redação (não bloqueia): 2001, `descricao` do texto 1 — "pousa 
   viraram figura, mesmo pedido de 2010. **Item 7 (Q052)**: a página mostra "Anulada pelo INEP / sem resposta
   oficial"; dizer que o Inep pontuou como A exige mudança de front; **decisão da Roberta: pedir aviso ao
   front** (pedido em `front.md` e `problemas-front-back.md`). Verificador: 585 antes e depois.
+- 22/12: **2016 2ª aplicação, 2º dia (CD7 azul; não liberada).** Comparador e `checar.py`: avisos de texto dentro de
+  figura (Q122, Q167, Q168 com números dos mosaicos da Q167, Q175, Q177) e "rótulo?" falsos (Q096, Q136, Q137, Q156,
+  Q158, Q172, Q175). Certas: Q096, Q105 (infográfico em 2 figuras + texto), Q121 ("_sublinhar_" e "*grifar*" são
+  literais; aviso no pedido do subscrito em `front.md`), Q165 e Q169 (alternativas-imagem), Q167, Q168, Q175 (tabela
+  como figura) e as outras 49 figuras na folha de contato. Corrigido à mão em `edicoes.json`: **Q122** carta passada
+  de figura para texto; **Q150** alt. D recortada inteira (`..._Q150_altD_ed1.png`); **Q151** desenho do terreno e do
+  rio em uma figura só (`..._Q151_ed1.png`); **Q161** "x (metro)" de volta na figura (`..._Q161_ed1.png`) e linha em
+  branco tirada da lista. **Para a back**: Q156, Q171, Q176 (linha com fórmula virou figura; Q176 é o alerta
+  "fórmula recortada como imagem" da extração). Verificador: 585 antes e depois.
