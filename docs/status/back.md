@@ -300,6 +300,22 @@ Saída em `docs/status/listas/diagnostico_escalas_faltantes_2026-12-22.txt`. Res
     mais altas): nelas foram trocados só os pixels do círculo (parte de cima igual pixel a pixel ao desenho atual;
     Q045 achada por posição). Resultado: 473 imagens das 3 provas, nenhuma com verde. Nomes de figura não mudaram.
     Verificador: 586 antes e depois.
+  - **(2) linha de texto que virou figura, 2010: PRONTO (22/12)** nas 8 questões (reg. D1 Q053, Q067, Q073; 2ª apl.
+    D2 Q159, Q160, Q164, Q168). Três causas, consertos em `estruturar_questoes.py`: (a) estado físico em índice
+    ("CH₄₍g₎"): não existe "g" em índice no Unicode e a linha virava fórmula; em 2010 (só `FUNDO_2010`), g/l/s/v entre
+    parênteses em índice numa linha de frase (15+ minúsculas de tamanho normal) não faz mais a linha virar fórmula e
+    sai "CH₄(g)", "H₂O(v)"; fórmula sozinha na linha continua recorte (2ª apl. D1 Q062, Q073, Q083 e reg. D1 Q082
+    conferidas, sem mudança); (b) seta ⇌ da fonte MT-Extra ("\x83") vira "⇌" (2010); (c) fórmula gravada como imagem
+    dentro da linha (Q053, Q164) ou fonte sem tabela de letras ("(cid:N)": Q159, Q160, Q168): texto conferido à vista
+    em `docs/status/listas/linhas_texto_conferidas.json` (página, top, x0, texto); a imagem pequena dentro da linha é
+    ignorada e a conferência com o PDF pula essas linhas. Antes × depois nas 4 provas de 2010: só as 8 mudaram;
+    marca "fórmula recortada" saiu delas. Gravado: reg. D1 só as 3 questões (o repo já diferia da saída nas Q004-Q006
+    e T05, edição antiga; não mexi); 2ª apl. D2 o arquivo inteiro (repo = saída antiga). Figuras apagadas: reg. D1
+    Q053_f1, Q067_f1, Q073_f1; 2ª apl. D2 Q159_f2, Q160_f1, Q168_f2. **Renumeradas: 2ª apl. D2 Q164 f3-f8 → f2-f7**
+    (a f2 era a linha; nenhuma edição em `edicoes.json` cita essas figuras). Teste do banco com 2010 (desfeito): os 8
+    textos aparecem. Verificador: 586 antes, 585 depois.
+  - **Ainda aberto: 2016 2ª apl. D1 Q055 e Q090** (acrescentado pela correção em 22/12; outro perfil). Esperando o sim
+    da Roberta.
 - **PEDIDO DA CORREÇÃO, 22/12 (a Roberta mandou fazer agora): texto comum sem rótulo que fica só na 1ª questão, 1998-2008.**
   Detalhes e lista em `problemas-front-back.md` (Back, item de 22/12) e `correcao.md` (registro 22/12, 2002). Casos
   conhecidos não consertados: 2002 Q011 (precisa do texto "Nativas do Brasil…", acima do nº 10), Q032 (texto e tabela
