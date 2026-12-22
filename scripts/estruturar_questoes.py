@@ -159,8 +159,10 @@ def _fracoes(pg, r, chars):
                 and (abs(t["x1"] - o["x0"]) < 1.5 or abs(t["x0"] - o["x1"]) < 1.5) for t in pg.lines + pg.rects):
             continue
         na_largura = [c for c in chars if c["x0"] >= o["x0"] - 1.5 and c["x1"] <= o["x1"] + 1.5]
-        num = [c for c in na_largura if 0 <= o["top"] - c["bottom"] < 4.5]
-        den = [c for c in na_largura if 0 <= c["top"] - o["bottom"] < 4.5]
+        # 2016: a letra pode encostar no traço (o "M" de "M/m" desce 0,1 pt além dele, 2ª apl. D1 Q090)
+        tol = -0.5 if getattr(ex, "LINHA_2016", False) else 0
+        num = [c for c in na_largura if tol <= o["top"] - c["bottom"] < 4.5]
+        den = [c for c in na_largura if tol <= c["top"] - o["bottom"] < 4.5]
         # fração dentro de expoente (letras pequenas, como em 3^(t/2)) não vira
         # texto: fica para o recorte de fórmula
         # conservador: tudo o que está em volta do traço (na largura dele, até
@@ -355,7 +357,7 @@ def _texto_linha(ln) -> tuple[str, bool]:
     # tamanho "normal" da linha: o maior presente (numa linha como ²₁D os
     # caracteres pequenos são maioria)
     tam = max([round(c["size"], 1) for c in normais if c["fontname"] != "fracao"] or [round(normais[0]["size"], 1)])
-    if TEXTO_ANTIGO:
+    if TEXTO_ANTIGO or getattr(ex, "LINHA_2016", False):  # 2016: o "·" da Symbol (12,7) numa linha de 9,8
         grandes = [c for c in normais if round(c["size"], 1) == tam]
         resto = [round(c["size"], 1) for c in normais if round(c["size"], 1) < tam and c["fontname"] != "fracao"]
         if len(grandes) <= 2 and len(resto) >= 10 and not any(c["text"].isascii() and c["text"].isalnum() for c in grandes):
@@ -456,6 +458,8 @@ SYMBOL = str.maketrans("ABCDEFGHIKLMNOPQRSTUWXYZabcdefghijklmnopqrstuvwxyz",
 
 def _texto_char(c) -> str:
     t = c["text"]
+    if getattr(ex, "LINHA_2016", False) and t == "." and "symbol" in c["fontname"].lower():
+        return "·"  # 2016: ponto de multiplicação da Symbol ("Al₂O₃·3H₂O", 2ª apl. D1 Q055)
     if getattr(ex, "FUNDO_2010", False) and t == "\x83" and "extra" in c["fontname"].lower():
         return "⇌"  # 2010: seta de equilíbrio da fonte MT-Extra (1º dia regular, Q067)
     return t.translate(SYMBOL) if "symbol" in c["fontname"].lower() and len(t) == 1 and t.isascii() and t.isalpha() else t

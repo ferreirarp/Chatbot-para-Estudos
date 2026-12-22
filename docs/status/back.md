@@ -316,8 +316,18 @@ Saída em `docs/status/listas/diagnostico_escalas_faltantes_2026-12-22.txt`. Res
     Q053_f1, Q067_f1, Q073_f1; 2ª apl. D2 Q159_f2, Q160_f1, Q168_f2. **Renumeradas: 2ª apl. D2 Q164 f3-f8 → f2-f7**
     (a f2 era a linha; nenhuma edição em `edicoes.json` cita essas figuras). Teste do banco com 2010 (desfeito): os 8
     textos aparecem. Verificador: 586 antes, 585 depois.
-  - **Ainda aberto: 2016 2ª apl. D1 Q055 e Q090** (acrescentado pela correção em 22/12; outro perfil). Esperando o sim
-    da Roberta.
+  - **2016 2ª apl. D1 Q055 e Q090: PRONTO (22/12).** Opção `LINHA_2016` no perfil "2016" (só 2016): (a) o ponto
+    de multiplicação da Symbol (corpo 12,7 numa linha de 9,8) definia o tamanho da linha e tudo virava índice →
+    fórmula; agora vale a regra de 1998-2008 (símbolo solto maior não define o tamanho) e o "." da Symbol sai "·"
+    (Q055: "bauxita (Al₂O₃·3H₂O)"); (b) o "M" de "M/m" descia 0,1 pt além do traço e a fração não era reconhecida;
+    a linha ficava com um buraco e entrava na figura como "rótulo" (Q090); agora a letra pode encostar no traço (até
+    0,5 pt). Antes × depois nos 6 cadernos de 2016: 9 questões mudaram, todas para melhor (conferido à vista com as
+    figuras antigas); gravadas só as 3 da 2ª apl. D1 sem edição e com repo = saída antiga: Q055, Q090 e Q073
+    ("²³⁵U + n →", antes "⁺"). As outras 6 já têm edição à mão e ficaram como estão: reg. D1 Q058 e Q076 (fórmula
+    em texto), Q064 (2 equações viram texto; falta o espaço em "e⁻ →CH₃COO⁻"), reg. D2 Q168 e Q180 ("10² · 26²"),
+    2ª apl. D2 Q149 (alternativas 1/2 … 3/2 em texto). Figura apagada: Q055_f1; Q090_f1 regravada só com as
+    balanças. Prova já liberada: o banco (`banco_questoes.js`) precisa ser gerado de novo por quem publica.
+    Verificador: 585 antes e depois.
 - **PEDIDO DA CORREÇÃO, 22/12 (a Roberta mandou fazer agora): texto comum sem rótulo que fica só na 1ª questão, 1998-2008.**
   Detalhes e lista em `problemas-front-back.md` (Back, item de 22/12) e `correcao.md` (registro 22/12, 2002). Casos
   conhecidos não consertados: 2002 Q011 (precisa do texto "Nativas do Brasil…", acima do nº 10), Q032 (texto e tabela

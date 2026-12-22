@@ -2024,19 +2024,12 @@
     },
     "blocos": [
       {
-        "tipo": "figura",
-        "imagem": "img/blocos/segunda_D1_CD2_Q055_f1.png",
-        "motivo": "fórmula"
-      },
-      {
         "tipo": "texto",
-        "texto": "numa temperatura de 1 000 °C. Na célula eletrolítica, o\nânodo é formado por barras de grafita ou carvão, que são\nconsumidas no processo de eletrólise, com formação de\ngás carbônico, e o cátodo é uma caixa de aço coberta\nde grafita.\nA etapa de obtenção do alumínio ocorre no"
+        "texto": "A obtenção do alumínio dá-se a partir da\nbauxita (Al₂O₃·3H₂O), que é purificada e eletrolisada\nnuma temperatura de 1 000 °C. Na célula eletrolítica, o\nânodo é formado por barras de grafita ou carvão, que são\nconsumidas no processo de eletrólise, com formação de\ngás carbônico, e o cátodo é uma caixa de aço coberta\nde grafita.\nA etapa de obtenção do alumínio ocorre no"
       }
     ],
     "alternativas_imagem": {},
-    "revisar": [
-      "fórmula recortada como imagem"
-    ]
+    "revisar": []
   },
   {
     "id": "2016-segunda-D1-CD2-Q056",
@@ -2684,7 +2677,7 @@
     "blocos": [
       {
         "tipo": "texto",
-        "texto": "A energia nuclear é uma alternativa aos combustíveis\nfósseis que, se não gerenciada de forma correta, pode\ncausar impactos ambientais graves. O princípio da\ngeração dessa energia pode se basear na reação de\nfissão controlada do urânio por bombardeio de nêutrons,\ncomo ilustrado:\n\n²³⁵U ⁺ n → ⁹⁵Sr ⁺ ¹³⁹Xe ⁺ 2 n ⁺ energia\n\nUm grande risco decorre da geração do chamado\nlixo atômico, que exige condições muito rígidas de\ntratamento e armazenamento para evitar vazamentos\npara o meio ambiente.\nEsse lixo é prejudicial, pois"
+        "texto": "A energia nuclear é uma alternativa aos combustíveis\nfósseis que, se não gerenciada de forma correta, pode\ncausar impactos ambientais graves. O princípio da\ngeração dessa energia pode se basear na reação de\nfissão controlada do urânio por bombardeio de nêutrons,\ncomo ilustrado:\n\n²³⁵U + n → ⁹⁵Sr + ¹³⁹Xe + 2 n + energia\n\nUm grande risco decorre da geração do chamado\nlixo atômico, que exige condições muito rígidas de\ntratamento e armazenamento para evitar vazamentos\npara o meio ambiente.\nEsse lixo é prejudicial, pois"
       }
     ],
     "alternativas_imagem": {},
@@ -3341,6 +3334,10 @@
         "tipo": "figura",
         "imagem": "img/blocos/segunda_D1_CD2_Q090_f1.png",
         "motivo": "figura"
+      },
+      {
+        "tipo": "texto",
+        "texto": "A razão das massas M/m é"
       }
     ],
     "alternativas_imagem": {},
