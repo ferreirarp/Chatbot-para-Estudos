@@ -5,8 +5,8 @@ página) está no git: `git show 3e3fe00:docs/status/revisao.md`.
 
 ## RESUMO PARA RETOMAR (21/12/2026)
 
-- **Feito (21/12):** revisão dos comentários de redação de **1998, 1999 e 2000**; 3 ajustes pedidos à sessão de fichas (seção própria abaixo). Falta conferir quando ela aplicar
-  (rodar `auditar_redacao.py` e ler os três trechos).
+- **Feito (21/12):** revisão dos comentários de redação de **1998, 1999 e 2000**; 3 ajustes pedidos à sessão de fichas (seção própria abaixo). Ajustes aplicados pela
+  sessão de fichas (commit b8661e16) e conferidos em 22/12: auditor "ok" nos três e os três trechos lidos, corretos.
 - **Comentários de redação:** 46 revisados (1998 a 2026). 5 corrigidos direto no JSON em 18/12 (2015-2026,
   que não são gerados por script). Os 9 ajustes pedidos à sessão de fichas para 2003-2014 (palavras-chave
   interpretativas e a frase "regras desse jogo" de 2003) **já foram aplicados** por ela (conferido em 21/12;
@@ -29,6 +29,7 @@ página) está no git: `git show 3e3fe00:docs/status/revisao.md`.
 - **Decisão da Roberta (21/12/2026): não publicar os 46 comentários de redação** (1998-2026) até as três condições:
   (1) a sessão de fichas aplicar os 3 ajustes de 1998 e 2000 (pedidos em `docs/status/fichas.md`);
   (2) esta sessão conferir com `auditar_redacao.py` e ler os três trechos; (3) a página ter a tela de redação.
+  Situação em 22/12: (1) e (2) cumpridas; falta (3), que é da área front.
   Mesmo com as três cumpridas, publicar só com o sim dela.
 - **Pendente de decisão de outras áreas** (não fazer aqui): nível de dificuldade só no final (decisão em
   `docs/plano.md`); problemas de banco e de scripts estão em `docs/status/problemas-front-back.md`.
