@@ -17421,10 +17421,11 @@
         "C": "data/enem/2014/img/blocos/terceira_D2_CD6_Q148_altC_ed1.png",
         "D": "data/enem/2014/img/blocos/terceira_D2_CD6_Q148_altD_ed1.png",
         "E": "data/enem/2014/img/blocos/terceira_D2_CD6_Q148_altE_ed1.png"
-      }
+      },
+      "gabarito": "E"
     },
-    "atualizado": "2026-12-18",
-    "nota": "Imagem da alternativa C cortada em cima (ponto B pela metade); as 5 malhas recortadas de novo pelo quadro de cada uma."
+    "atualizado": "2026-12-22",
+    "nota": "Imagem da alternativa C cortada em cima (ponto B pela metade); as 5 malhas recortadas de novo pelo quadro de cada uma. | Gabarito trocado de A (oficial) para E por decisão da Roberta (pedido da sessão de fichas, 21/12): só a malha E dá 1 quadrado O e 5 N."
   },
   "2014-terceira-D2-CD6-Q160": {
     "campos": {
@@ -19788,5 +19789,18 @@
     "apagar": true,
     "motivo": "questão falsa: o extrator leu o cabeçalho 'Questão 91' da 2ª apl. D2 (espanhol) como 'Questão 9'; vazia, sem alternativas nem gabarito; a Q091-espanhol está completa",
     "atualizado": "2026-12-22"
+  },
+  "2014-terceira-D1-CD3-Q052": {
+    "campos": {
+      "alternativas": {
+        "A": "BF₃.",
+        "B": "NH₃.",
+        "C": "PCl₅.",
+        "D": "BeH₂.",
+        "E": "AlI₃."
+      }
+    },
+    "atualizado": "2026-12-22",
+    "nota": "alt. E 'I Al ₃.' -> 'AlI₃.' (iodeto de alumínio; pedido da sessão de revisão, 22/12)"
   }
 }

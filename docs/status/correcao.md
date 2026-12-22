@@ -23,9 +23,9 @@
 4. ~~(feito 22/12, partes 1-3)~~ 2010: conferir de novo o que a back regravou em 22/12 (reg. D1 Q075 Q082; reg. D2 inteiro; 2ª apl. D1 Q010-Q012,
    Q052, Q060; alternativas da 2ª apl. D2) e fazer à mão a reg. D2 **Q095-ingles** (pedido da back: foto inteira do
    cartão-postal como figura + parágrafo "Os cartões-postais costumam ser ... tem o propósito de" como texto).
-5. Pedido da sessão de fichas (21/12), decisão da Roberta: 2014 3ª apl. D2 **Q148** (`2014-terceira-D2-CD6-Q148`)
+5. **PRONTO (22/12)** Pedido da sessão de fichas (21/12), decisão da Roberta: 2014 3ª apl. D2 **Q148** (`2014-terceira-D2-CD6-Q148`)
    gabarito A (oficial) → **E** (só a malha E dá 1 quadrado O e 5 N); ao aplicar, marcar "pronto" aqui.
-6. Pedido da sessão de revisão (22/12): 2014 3ª apl. D1 **Q052** (`2014-terceira-D1-CD3-Q052`), alternativa E grafada
+6. **PRONTO (22/12)** Pedido da sessão de revisão (22/12): 2014 3ª apl. D1 **Q052** (`2014-terceira-D1-CD3-Q052`), alternativa E grafada
    "I Al ₃" no banco; o certo é "AlI₃" (iodeto de alumínio; a ficha já usa AlI₃). Corrigir em `edicoes.json`; marcar
    "pronto" aqui.
 7. Aviso da back (22/12), decisão da Roberta de só avisar: 2016 2ª apl. D1 **Q52** (`2016-segunda-D1-CD2-Q052`, CN)
@@ -322,3 +322,7 @@ Sugestão à redação (não bloqueia): 2001, `descricao` do texto 1 — "pousa 
   são duas tirinhas seguidas, como no PDF. **Para a back** (anotado em `back.md` e `problemas-front-back.md`): 2ª apl.
   D2 Q159, Q160, Q164 também têm linha de texto que virou figura (mesmo pedido da Q168); fiapos cosméticos nas
   alternativas fatiadas das Q136 B/D e Q137 A-D. Verificador: 586 antes, 585 depois (saiu a Q009 falsa).
+- 22/12: **pedidos 5 e 6 (2014 3ª aplicação, liberada).** `edicoes.json`: D2 **Q148** gabarito A (oficial) -> **E**
+  (decisão da Roberta; nota com o motivo); D1 **Q052** alt. E "I Al ₃." -> "AlI₃.". Conferido que no banco gerado só
+  mudam essas duas (fora os campos de fichas já commitados pela sessão de fichas, que não regravei no
+  `banco_questoes.js`: as duas correções entram no banco na próxima geração). Verificador: 585 antes e depois.
