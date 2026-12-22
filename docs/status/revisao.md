@@ -22,7 +22,8 @@ página) está no git: `git show 3e3fe00:docs/status/revisao.md`.
     (2020 rea D1, 2021 rea D1, 2021 rea D2, 2025 reg D2; `.json` e `.js`) **não foram publicadas**.
   - **2015 inteiro revisado** (4 provas, 370 fichas; 18 e 19/12): auditor + amostra lida de 41, nada
     corrigido. Não publicado.
-  - **2014 em revisão** (5 de 6 provas feitas em 22/12; falta a terceira D2; seção própria abaixo). Ainda não revisadas: 2009-2013 e 1998-2008.
+  - **2014 revisado** (6 provas, 22/12; 4 ajustes pedidos; falta só a Q148 da 3ª D2, que espera correção e ficha;
+    seção própria abaixo). Ainda não revisadas: 2009-2013 e 1998-2008.
 - **Publicar:** só depois da revisão completa e com o sim da Roberta (CLAUDE.md). Nada desta sessão foi
   publicado desde 14/12 (página versão 76). O que espera o sim: as 4 provas acima, 2015 inteiro e os 43
   comentários de redação (a página ainda não tem tela de redação).
@@ -134,7 +135,13 @@ fichas pediu para olhar primeiro (`docs/status/fichas.md`, "Para a revisão olha
   pedido: a ficha avisa das aminas e segue a lógica da questão, certo). Atualidade da Q25 (STF 2011 e CNJ 2013, união
   e casamento homoafetivos) de conhecimento geral. **Defeito do banco, não da ficha:** Q52 alternativa E grafada
   "I Al ₃" (o certo é AlI₃); pedido à sessão de correção em `docs/status/correcao.md` (item 6).
-- Faltam: terceira D2 (a Q148 espera a sessão de correção: gabarito A → E, decisão da Roberta).
+- **Terceira D2 (`2014_terceira_D2_CD6`, 94 fichas; a Q148 ainda não tem ficha): revisada, nada a corrigir.** Banco
+  sem habilidade do INEP. Lidas 11 contra a questão (Q98, 110, 112, 126, 128, 137, 140, 141, 153, 156, 161; Q98, Q110,
+  Q153 e Q156 eram os pontos pedidos: as notas ao professor sobre os defeitos da própria prova estão certas). Contas
+  refeitas: Q137 (75 e 65 km/h), Q141 (17,1 + 33,4), Q153 (48 − 10 = 38 contra 37,5), Q156 (1,5 h); gráfico da Q140 visto.
+- **2014 concluído (22/12):** 6 provas, 564 fichas, 67 lidas. Ajustes pedidos à sessão de fichas: 3 (reg. D1 Q55,
+  reg. D2 Q141, reap. D1 Q41). À sessão de correção: 1 (3ª D1 Q52, alternativa E). Pendente fora desta área: a Q148 da
+  3ª D2 (gabarito A → E na correção; depois a ficha; depois revisar só ela). Nada publicado.
 
 ## Pontos a conferir relatados nas revisões (não resolvidos; as fichas já registram)
 
