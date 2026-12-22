@@ -1,6 +1,8 @@
 # Situação: sessão back
 
 ## RESUMO PARA RETOMAR (atualizado em 22/12/2026; ler antes de continuar)
+**22/12: 2005 Q024 (título do gráfico) e 2003 Q024 (sublinhado, back + página): PRONTOS** (detalhes no 1º item de
+"Pendências abertas").
 **22/12, sessão nova (pedido da correção): texto comum sem rótulo em 1998-2008: PRONTO** (1998 Q03-05, 2001 Q10-11 e
 Q49-50, 2002 Q10-11, Q31-32, Q41-42, Q60-61, 2003 Q20-21; detalhes no 1º item de "Pendências abertas"). Nada liberado.
 
@@ -324,6 +326,20 @@ Saída em `docs/status/listas/diagnostico_escalas_faltantes_2026-12-22.txt`. Res
   Antes × depois 1998-2008: todos os JSON iguais; mudaram só 2 imagens inteiras, conferidas à vista e gravadas (sem
   edição em `edicoes.json`): 2005 Q024 (título inteiro) e 2005 Q015 (moldura de cima da tirinha, que saía cortada).
   Verificador: 586.
+  **2003 Q024 (sublinhado perdido no T24; item (2) da correção em `problemas-front-back.md`, 22/12): PRONTO (22/12,
+  pedido da Roberta, que autorizou mexer também na página).**
+  - Back: `marcar_sublinhados()` em `extrair_prova_antiga.py` marca as letras com traço fino colado embaixo (sem
+    linha de tabela); o texto sai com `++trecho++` (textos de apoio: `_texto_linha` em `estruturar_questoes.py`;
+    enunciado e alternativas: `_com_sublinhado`). `RE_AVISO`/`RE_AVISO_TITULO` aceitam `++Instruções:++`.
+  - Front (`questoes.html`): `fmt` mostra `++trecho++` como sublinhado (`<u>`; o Word já exportava `<u>`); a busca
+    e o resumo tiram a marca. A regra só vale com a marca colada no trecho: "++" sozinho na linha (2014 Q148) e
+    "+++++++" (2006 Q036) continuam iguais. `__x__` continua itálico.
+  - Antes × depois 1998-2008: tirando as marcas, todos os JSON iguais; nenhuma imagem mudou; mesmos avisos.
+    96 trechos em 1998, 2000-2005 (ênfase como "apenas", "respectivamente", "nunca"; 2003 T24 inteiro); 2006-2008
+    sem sublinhado detectado. Conferidos no PDF: 2003 T24, 2005 Q33, 2004 Q37. Banco temporário com 2003 liberada:
+    Q024 mostra o trecho sublinhado (Playwright); banco e `provas_liberadas.txt` restaurados. Verificador: 586.
+  - Não feito: 2009 em diante (extrator atual) não marca sublinhado; a varredura por "sublinhad" achou só 2016
+    segunda D2 Q104 (tem imagem) e Q121, não conferidas.
 - ~~2010, questão inteira numa imagem / alternativas-imagem repetidas~~: feitos em 22/12 (consertos 8a e 8b), menos
   a reg. D2 Q095-ingles (edição à mão pedida à correção).
 - **Divisória recusada** (2011 D2 p. 4, 2013 PPL D2 p. 22, 2015 PPL D1 p. 28) e páginas sem divisória em 2011-2015

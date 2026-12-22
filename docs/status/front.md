@@ -132,3 +132,8 @@ Pedido da dona. Montar **depois que todas as importações estiverem corrigidas*
 - Dúvida `indice_sublinhado` decidida como `pagina_subscrito`: onde o texto guardado tiver `letra_índice` (ex.: "k_d", "D_d", "D_m", "µ_c"), a página deve mostrar o que vem depois do "_" como subscrito (k<sub>d</sub>). Casos hoje: 2015 regular D1 Q070 e 2015 2ª aplicação D1 Q067. Cuidado para não pegar URLs e nomes de arquivo com "_" (ex.: "ultimas_noticias.php"): sugestão, só converter quando o "_" vier entre uma letra/símbolo isolado e 1-2 letras, fora de URL.
 - Em `data/enem/edicoes/duvidas.json` essas duas estão com `situacao: "aguardando_front"`; ao terminar, anote aqui e a correção marca "aplicada".
 
+## Mudança feita pela sessão back com autorização da Roberta (22/12/2026): sublinhado no texto das questões
+- `questoes.html`: `fmt` troca `++trecho++` por `<u>trecho</u>` (constante `SUBLINHADO`; a marca tem de estar colada
+  no trecho, sem espaço nem outro "+" dos lados, para não pegar "++"/"+++++" de verdade de 2006 Q036 e 2014 Q148).
+  `indexar` (busca) e `textoCurto` tiram a marca. O Word já exportava `<u>`. Quem gera a marca: o extrator de
+  1998-2008 (detalhes em `docs/status/back.md`). Testado com Playwright (2003 Q024); página publicada não mudou.

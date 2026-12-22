@@ -392,8 +392,14 @@ def _texto_linha(ln) -> tuple[str, bool]:
         i = j
     chars = ordem
     partes, complexa, anterior = [], False, None
-    for c in chars:
+    for k, c in enumerate(chars):
         t = _texto_char(c)
+        # sublinhado (marcado só pelo extrator de 1998-2008): ++trecho++
+        if c.get("_sub") and not (k and chars[k - 1].get("_sub")):
+            if anterior is not None and c["x0"] - anterior["x1"] > limiar_espaco(anterior, c):
+                partes.append(" ")
+            partes.append("++")
+            anterior = None
         if _privado(t):
             complexa = True
         if anterior is not None and c["x0"] - anterior["x1"] > limiar_espaco(anterior, c):
@@ -409,6 +415,8 @@ def _texto_linha(ln) -> tuple[str, bool]:
                 complexa = True  # índice/expoente sem equivalente Unicode
             t = conv
         partes.append(t + ("\u20d7" if c.get("seta") else "") + ("\u0302" if c.get("circ") else ""))
+        if c.get("_sub") and not (k + 1 < len(chars) and chars[k + 1].get("_sub")):
+            partes.append("++")
         anterior = c
     texto = re.sub(r" {2,}", " ", "".join(partes)).strip()
     texto = re.sub(r"(?<=[\d)]) (?=[.,;:](?:\s|$))", "", texto)  # "15/60 ." -> "15/60."
