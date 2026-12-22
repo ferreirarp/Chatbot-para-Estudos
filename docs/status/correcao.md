@@ -28,11 +28,11 @@
 5. Pedido da sessão de fichas (21/12), decisão da Roberta: 2014 3ª apl. D2 **Q148** (`2014-terceira-D2-CD6-Q148`)
    gabarito A (oficial) → **E** (só a malha E dá 1 quadrado O e 5 N); ao aplicar, marcar "pronto" aqui.
 
-**Próximo passo exato:** `git pull`. **2002 parada** à espera da back: as 4 questões sem o texto comum (Q011, Q032,
-Q042, Q061) e a 2003 Q021 foram pedidas à back (sessão nova, 22/12; item 1 das pendências em `back.md`): quando ela
-marcar "pronto", reconferir 2002 e a 2003 Q021. Enquanto isso, reconferir **2004** do mesmo jeito (`comparar_pdf.py`, começo de cada
-enunciado, folhas de contato com `docs/status/listas/folha_inteiras.py`, varredura de caracteres; ao fim verificador,
-registro, commit e push, e parar).
+**Próximo passo exato:** `git pull` e reconferir **2005** do mesmo jeito (`comparar_pdf.py`, começo de cada
+enunciado, folhas de contato com `docs/status/listas/folha_inteiras.py`, textos de apoio, varredura de caracteres; item
+3: 2005 Q026). Ao fim: verificador, registro, commit e push, e parar. **Pendente (a Roberta escolheu seguir os anos
+antes):** conferir o conserto da back de 22/12 (commit 9dc1c41: textos de apoio novos em 1998 Q03-05, 2001 Q10-11 e
+Q49-50, 2002 Q10-11 Q31-32 Q41-42 Q60-61, 2003 Q20-21; imagens apagadas 2002 Q031 Q060, 2003 Q020) e fechar 2002.
 
 **Para conferir um ano não liberado:** acrescentar `<ano>/<arquivo>` em `data/enem/provas_liberadas.txt`, rodar
 `python3 scripts/gerar_banco.py` e o comparador; antes do commit, `git checkout data/enem/provas_liberadas.txt
@@ -239,3 +239,11 @@ Sugestão à redação (não bloqueia): 2001, `descricao` do texto 1 — "pousa 
   **Achados (registrados, não corrigidos à mão):** Q021 precisa do texto do botulismo, que está só na Q020 (para a
   back, junto com 2002); a Q024 pergunta pelo "trecho sublinhado" e o sublinhado some no T24 (front e back:
   `problemas-front-back.md`). Q023, Q030, Q041 se leem sozinhas. Verificador: 586 antes e depois.
+- 22/12: a back terminou o pedido do texto comum (commit 9dc1c41; ver 1º item das pendências em `back.md`); a
+  Roberta preferiu seguir para 2004 e conferir o conserto depois (próximo passo).
+- 22/12: **2004 reconferida (não liberada).** Banco temporário com 2004; `comparar_pdf.py 2004 2004`: só os poemas
+  dos textos de apoio contados fora do trecho (Q021, Q027). 46 imagens inteiras completas. T20 ("Brasil") e T26
+  ("Cidade grande") agora são texto, com o crédito como texto (consertado pela back; era o achado de 21/12); o
+  travessão "―" (U+2015) do T20 é o do próprio PDF (fica). Enunciados lidos: nenhuma questão depende de texto de
+  outra. `checar.py 2004` e varredura de caracteres: nada. Nenhuma correção à mão. Verificador: 586 antes e
+  depois.
