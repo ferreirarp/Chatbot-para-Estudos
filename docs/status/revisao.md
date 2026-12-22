@@ -22,7 +22,7 @@ página) está no git: `git show 3e3fe00:docs/status/revisao.md`.
     (2020 rea D1, 2021 rea D1, 2021 rea D2, 2025 reg D2; `.json` e `.js`) **não foram publicadas**.
   - **2015 inteiro revisado** (4 provas, 370 fichas; 18 e 19/12): auditor + amostra lida de 41, nada
     corrigido. Não publicado.
-  - **2014 em revisão** (regular e reaplicação, D1 e D2, feitas em 22/12; seção própria abaixo). Ainda não revisadas: 2009-2013 e 1998-2008.
+  - **2014 em revisão** (5 de 6 provas feitas em 22/12; falta a terceira D2; seção própria abaixo). Ainda não revisadas: 2009-2013 e 1998-2008.
 - **Publicar:** só depois da revisão completa e com o sim da Roberta (CLAUDE.md). Nada desta sessão foi
   publicado desde 14/12 (página versão 76). O que espera o sim: as 4 provas acima, 2015 inteiro e os 43
   comentários de redação (a página ainda não tem tela de redação).
@@ -129,7 +129,12 @@ fichas pediu para olhar primeiro (`docs/status/fichas.md`, "Para a revisão olha
   pedido: a fonte que dá A está fora dos recursos e a conta dá E, 20%). Figuras conferidas: Q110 (Banksy), Q137
   (alternativas), Q141 (tabela e cardápios: 12,2 / 8,4 / 6,9 mg), Q160 (gráfico: 1,43 → 0,63, 56%), Q171 (tabela).
   Títulos de recurso das Q108, 158, 168, 175 e 177: usam o nosso número da questão e o endereço certo; nada a mudar.
-- Faltam: terceira D1 e D2 (a Q148 da terceira D2 espera a sessão de correção).
+- **Terceira D1 (`2014_terceira_D1_CD3`, 90 fichas): revisada, nenhuma ficha a corrigir.** Banco sem habilidade do
+  INEP (auditor sem o que comparar). Lidas 9 contra a questão (Q25, 27, 41, 43, 52, 55, 56, 75, 87; Q87 era o ponto
+  pedido: a ficha avisa das aminas e segue a lógica da questão, certo). Atualidade da Q25 (STF 2011 e CNJ 2013, união
+  e casamento homoafetivos) de conhecimento geral. **Defeito do banco, não da ficha:** Q52 alternativa E grafada
+  "I Al ₃" (o certo é AlI₃); pedido à sessão de correção em `docs/status/correcao.md` (item 6).
+- Faltam: terceira D2 (a Q148 espera a sessão de correção: gabarito A → E, decisão da Roberta).
 
 ## Pontos a conferir relatados nas revisões (não resolvidos; as fichas já registram)
 
