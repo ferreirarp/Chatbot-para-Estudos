@@ -52,8 +52,15 @@
   Descomplica todas iguais ao gabarito (job do firecrawl, 10 créditos), nenhum `sem_letra`. Contas dos distratores
   refeitas; frase padrão onde a conta não foi achada (152 E, 154 B-D, 155 C e E, 156 E, 157 C-E, 158 B e E, 160 D).
   Verificador: 5544 fichas, 0 erro. **75 de 95.**
-- **Próximo lote exato:** 2013 reaplicação D2, lote 8 (Q161-170), arquivo
-  `scripts/fichas_enem/r2013rea_D2_lote08_Q161_170.py`; endereços na lista acima.
+  Lote 8 (Q161-170, `r2013rea_D2_lote08_Q161_170.py`; Matemática; figuras das Q161-166 e Q169 vistas, inclusive as
+  5 retas da Q162; mapa da Q169 ampliado: fileiras 10, 11, 24 e 25 com 4 poltronas): letras do Descomplica todas
+  iguais ao gabarito (job do firecrawl, 10 créditos), nenhum `sem_letra`. **Q161:** o comentário do Descomplica
+  escreve (0,7 · 0,15) · 400 000, mas o resultado (340 000) é da soma; a ficha do professor avisa. Para a revisão:
+  Q163 (o gabarito "arcos e segmentos" ignora que a cabeça é uma circunferência inteira; a ficha não discute isso) e
+  Q166 (resposta por comparação de áreas, sem conta). Frase padrão em 161 C, 164 B, 167 C e E, 169 C, 170 D e E.
+  Verificador: 5554 fichas, 0 erro. **85 de 95.**
+- **Próximo lote exato:** 2013 reaplicação D2, lote 9 (Q171-180, último), arquivo
+  `scripts/fichas_enem/r2013rea_D2_lote09_Q171_180.py`; endereços na lista acima.
 - **Questões com dúvida (2013 reaplicação D1):**
   - Q59: a página do Descomplica diz B no texto e 288/A no dado estruturado; a conta refeita dá B (gabarito).
   - Q79: página de resolução não achada em duas buscas; ficha sem link de resolução, resposta refeita (E).
