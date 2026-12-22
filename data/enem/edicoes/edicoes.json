@@ -17421,10 +17421,11 @@
         "C": "data/enem/2014/img/blocos/terceira_D2_CD6_Q148_altC_ed1.png",
         "D": "data/enem/2014/img/blocos/terceira_D2_CD6_Q148_altD_ed1.png",
         "E": "data/enem/2014/img/blocos/terceira_D2_CD6_Q148_altE_ed1.png"
-      }
+      },
+      "gabarito": "E"
     },
-    "atualizado": "2026-12-18",
-    "nota": "Imagem da alternativa C cortada em cima (ponto B pela metade); as 5 malhas recortadas de novo pelo quadro de cada uma."
+    "atualizado": "2026-12-22",
+    "nota": "Imagem da alternativa C cortada em cima (ponto B pela metade); as 5 malhas recortadas de novo pelo quadro de cada uma. | Gabarito trocado de A (oficial) para E por decisão da Roberta (pedido da sessão de fichas, 21/12): só a malha E dá 1 quadrado O e 5 N."
   },
   "2014-terceira-D2-CD6-Q160": {
     "campos": {
@@ -19734,5 +19735,93 @@
     },
     "atualizado": "2026-12-22",
     "nota": "foto inteira do cartão-postal como figura (o script cortava a metade de baixo e levava o parágrafo da direita); crédito e parágrafo como texto; alt. B sem o espaço em 'cartões- postais'"
+  },
+  "2010-reaplicacao-D1-CD1-Q010": {
+    "campos": {
+      "blocos": [
+        {
+          "tipo": "figura",
+          "imagem": "data/enem/2010/img/blocos/reaplicacao_D1_CD1_Q010_ed1.png",
+          "motivo": "figura"
+        },
+        {
+          "tipo": "texto",
+          "texto": "Disponível em: http://www4.fct.unesp.br. Acesso em: 20 abr. 2010."
+        },
+        {
+          "tipo": "texto",
+          "texto": "A interpretação do mapa indica que, entre 1990 e 2006,\na expansão territorial da produção brasileira de soja\nocorreu da região"
+        }
+      ],
+      "alternativas": {
+        "A": "Sul em direção às regiões Centro-Oeste e Nordeste.",
+        "B": "Sudeste em direção às regiões Sul e Centro-Oeste.",
+        "C": "Centro-Oeste em direção às regiões Sudeste e Nordeste.",
+        "D": "Norte em direção às regiões Sul e Nordeste.",
+        "E": "Nordeste em direção às regiões Norte e Centro-Oeste."
+      }
+    },
+    "atualizado": "2026-12-22",
+    "nota": "crédito 'Disponível em...' saiu de dentro do mapa e virou texto; alt. E 'Centro-Oeste' sem espaço"
+  },
+  "2010-reaplicacao-D1-CD1-T11": {
+    "campos": {
+      "blocos": [
+        {
+          "tipo": "texto",
+          "texto": "RELAÇÃO ENTRE PRODUÇÃO E ÁREA PLANTADA\nNO BRASIL 1980-2008"
+        },
+        {
+          "tipo": "figura",
+          "imagem": "data/enem/2010/img/blocos/reaplicacao_D1_CD1_T11_ed1.png",
+          "motivo": "figura"
+        },
+        {
+          "tipo": "texto",
+          "texto": "Disponível em: http://www.ibge.gov.br. Acesso em: 20 jul. 2010."
+        }
+      ]
+    },
+    "atualizado": "2026-12-22",
+    "nota": "2ª linha do título 'NO BRASIL 1980-2008' saiu do topo da figura e foi para o título"
+  },
+  "2010-reaplicacao-D2-CD7-Q009": {
+    "apagar": true,
+    "motivo": "questão falsa: o extrator leu o cabeçalho 'Questão 91' da 2ª apl. D2 (espanhol) como 'Questão 9'; vazia, sem alternativas nem gabarito; a Q091-espanhol está completa",
+    "atualizado": "2026-12-22"
+  },
+  "2014-terceira-D1-CD3-Q052": {
+    "campos": {
+      "alternativas": {
+        "A": "BF₃.",
+        "B": "NH₃.",
+        "C": "PCl₅.",
+        "D": "BeH₂.",
+        "E": "AlI₃."
+      }
+    },
+    "atualizado": "2026-12-22",
+    "nota": "alt. E 'I Al ₃.' -> 'AlI₃.' (iodeto de alumínio; pedido da sessão de revisão, 22/12)"
+  },
+  "2016-segunda-D1-CD2-Q070": {
+    "campos": {
+      "blocos": [
+        {
+          "tipo": "texto",
+          "texto": "O motor de combustão interna, utilizado no transporte\nde pessoas e cargas, é uma máquina térmica cujo ciclo\nconsiste em quatro etapas: admissão, compressão,\nexplosão/expansão e escape. Essas etapas estão\nrepresentadas no diagrama da pressão em função do\nvolume. Nos motores a gasolina, a mistura ar/combustível\nentra em combustão por uma centelha elétrica."
+        },
+        {
+          "tipo": "figura",
+          "imagem": "data/enem/2016/img/blocos/segunda_D1_CD2_Q070_ed1.png",
+          "motivo": "figura"
+        },
+        {
+          "tipo": "texto",
+          "texto": "Para o motor descrito, em qual ponto do ciclo é produzida\na centelha elétrica?"
+        }
+      ]
+    },
+    "atualizado": "2026-12-22",
+    "nota": "rótulo 'V' do eixo do gráfico voltou para dentro da figura (estava solto no texto)"
   }
 }

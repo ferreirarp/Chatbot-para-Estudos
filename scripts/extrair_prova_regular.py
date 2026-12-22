@@ -1185,6 +1185,59 @@ def _juntar_pedacos(pedacos: list) -> list:
     return saida
 
 
+# Cadernos "PV" com a resposta certa marcada (achado pela correção em 22/12/2026; varridos 2009-2026):
+# (ano, aplicação, dia, caderno) -> como a marca vem no PDF.
+#   "traco_verde": círculo desenhado em volta da letra certa, com traço desta cor (2010 2ª aplicação);
+#   "anotacao":    círculo como anotação do PDF ("Circle", com um "Popup"), por cima da página (2013).
+GABARITO_MARCADO = {
+    (2010, "reaplicacao", 1, 1): "traco_verde",
+    (2010, "reaplicacao", 2, 7): "traco_verde",
+    (2013, "regular", 1, 1): "anotacao",
+}
+COR_MARCA_GABARITO = (0.25098, 0.66667, 0.33333)  # verde do círculo de 2010 (RGB de 0 a 1)
+
+
+def sem_gabarito(prova: Path, ano: int, aplicacao: str, dia: int, caderno: int) -> Path:
+    """Cópia do PDF sem o círculo que marca a resposta certa, só para DESENHAR as imagens (o texto
+    continua vindo do original). Grava ao lado do original no cache e devolve o caminho; caderno sem
+    marca devolve o próprio original.
+    - "traco_verde": o círculo é um caminho só com traço, nesta cor; o comando que pinta o traço
+      ("S" ou "s") vira "n" (termina o caminho sem pintar). Nada mais da página muda.
+    - "anotacao": tira da página as anotações "Circle" e "Popup" (não fazem parte da prova impressa)."""
+    tipo = GABARITO_MARCADO.get((ano, aplicacao, dia, caderno))
+    if tipo is None:
+        return prova
+    copia = prova.with_name(prova.stem + "_sem_gabarito.pdf")
+    if copia.exists():
+        return copia
+    from pypdf import PdfReader, PdfWriter
+    from pypdf.generic import ArrayObject, ContentStream, NameObject
+
+    escritor = PdfWriter(clone_from=PdfReader(str(prova)))
+    for pg in escritor.pages:
+        if tipo == "anotacao" and "/Annots" in pg:
+            ficam = [a for a in pg["/Annots"] if a.get_object().get("/Subtype") not in ("/Circle", "/Popup")]
+            pg[NameObject("/Annots")] = ArrayObject(ficam)
+        if tipo == "traco_verde":
+            conteudo = ContentStream(pg.get_contents(), escritor)
+            pilha, cor, mudou = [], None, False   # cor do traço atual; q/Q guardam e devolvem a cor
+            for i, (args, op) in enumerate(conteudo.operations):
+                if op == b"q":
+                    pilha.append(cor)
+                elif op == b"Q":
+                    cor = pilha.pop() if pilha else None
+                elif op in (b"SCN", b"SC", b"RG"):
+                    cor = tuple(float(a) for a in args if hasattr(a, "__float__"))
+                elif (op in (b"S", b"s") and cor and len(cor) == 3
+                      and all(abs(a - b) < 0.002 for a, b in zip(cor, COR_MARCA_GABARITO))):
+                    conteudo.operations[i] = ([], b"n")
+                    mudou = True
+            if mudou:
+                pg.replace_contents(conteudo)
+    escritor.write(str(copia))
+    return copia
+
+
 def salvar_imagem(pdf, q: dict, destino: Path) -> None:
     partes = [pdf.pages[ip].crop(r).to_image(resolution=RESOLUCAO).original.convert("RGB")
               for ip, r in _juntar_pedacos(q["pedacos"])]
@@ -1212,6 +1265,8 @@ def processar(ano: int, dia: int, caderno: int, aplicacao: str = "regular") -> P
 
     fontes_cff.CORRIGIR_CAIXA = ano <= 2019  # ToUnicode com caixa trocada (2019)
     bruto = pdfplumber.open(str(prova))
+    # o pdfplumber desenha as imagens a partir deste arquivo (cópia sem o gabarito marcado; texto: original)
+    bruto.path = sem_gabarito(prova, ano, aplicacao, dia, caderno)
     perfil = configurar_geometria(bruto, ano)
     pdf = Documento(bruto)
     capa = (pdf.pages[0].extract_text() or "").upper()
