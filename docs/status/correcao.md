@@ -3,13 +3,14 @@
 ## RESUMO PARA RETOMAR (22/12/2026; ler antes de continuar)
 **FEITO 22/12:** 2010 reconferido inteiro (4 cadernos; não liberado); 2016 2ª apl. conferida (D1+D2) e **liberada**
 (decisão da Roberta); pedidos 5 e 6 (2014 3ª apl. Q148 gab. E; Q052 "AlI₃"). Nada publicado. Verificador: 585.
-**Espera a BACK** (`back.md`, `problemas-front-back.md`): (1) gabarito em verde nas imagens dos PDFs "PV"; (2) linha de
-texto que virou figura: 2010 reg. D1 Q053 Q067 Q073, 2ª apl. D2 Q159 Q160 Q164 Q168; 2016 2ª apl. D1 Q055 Q090, D2 Q156
-Q171 Q176; (3) cosmético: fiapos nas alternativas fatiadas 2010 2ª apl. D2 Q136/Q137.
+**RECONFERIDO 22/12 (depois da back):** gabarito em verde e as 10 questões da linha que virou figura (2010 e 2016 2ª
+apl. D1) certos; banco regerado. Detalhes no fim do Registro.
+**Espera a BACK** (`back.md`, "Pendências abertas", 1º item): (1) 2016 2ª apl. D2 Q156 Q171 Q176, linha de texto que
+ainda é figura; (2) cosmético: fiapos nas alternativas fatiadas 2010 2ª apl. D2 Q136/Q137.
 **Espera o FRONT** (`front.md`): aviso na 2016 2ª apl. D1 Q052 ("anulada no caderno; o Inep a contou como A"); cuidado
 com "_sublinhar_"/"*grifar*" literais da 2016 2ª apl. D2 Q121 no pedido do subscrito.
-**Próximo passo exato:** quando a back marcar "pronto" no item (2), regerar o banco (2010 em banco temporário) e
-reconferir só essas 12 questões. Liberar 1998-2010 só com a revisão e o sim da Roberta. Nada mais obrigatório agora.
+**Próximo passo exato:** quando a back marcar "pronto" nas 3 da 2016 2ª apl. D2, regerar o banco e reconferir só elas.
+Liberar 1998-2010 só com a revisão e o sim da Roberta. Nada mais obrigatório agora.
 **Estado:** nada publicado (só com a revisão completa e o sim da Roberta). Verificador 22/12: 585 pendências. 1998-2001 reconferidas em 22/12. Liberados no banco: 2009 regular D1/D2 e
 2011-2026. **Não liberados:** 1998-2008 e 2010 (4 cadernos), todos já conferidos uma vez. A back atendeu o pedido de
 21/12 (`back.md`, "PEDIDO DE 21/12 ATENDIDO", 22/12) e regravou a extração desses anos. O que sobrou para a back está em
@@ -358,3 +359,12 @@ Sugestão à redação (não bloqueia): 2001, `descricao` do texto 1 — "pousa 
   questões (90 + 95), nenhuma sumiu. Fora de 2016 mudaram só `dificuldade` (1 573, reescala), os campos de fichas já
   commitados pela sessão de fichas (639 de 2013-2014) e os pedidos 5 e 6 (2014 3ª apl. Q148 e Q052). Nada publicado.
   Verificador: 585 antes e depois.
+- 22/12: **reconferência dos consertos da back (verde e linha que virou figura).** `gerar_banco.py`: 6 670 questões antes
+  e depois, nenhuma entrou nem saiu; mudaram só 4, todas da 2016 2ª apl.: D1 Q055, Q073, Q090 (texto) e D2 Q104
+  (sublinhado `++…++` nas alternativas, conserto da back; não reconferi). 2010 visto em banco temporário fora do
+  repositório; 1998-2008 e 2010 continuam não liberados. **Verde:** contados os pixels de todas as imagens da 2010 2ª
+  apl. D1 (126) e D2 (189) e da 2013 reg. D1 (156): nenhuma com verde; o mesmo teste acusa 30 de 30 imagens antigas
+  sorteadas; 8 vistas à vista. **Linha que virou figura**, banco × PDF à vista, certas: 2010 reg. D1 Q053 ("PO₄⁻³", com o
+  sinal antes do 3, está assim no PDF), Q067, Q073; 2ª apl. D2 Q159, Q160, Q164 (alternativas renumeradas, cada letra com
+  a sua), Q168; 2016 2ª apl. D1 Q055, Q073, Q090 (figura só com as balanças). Todas as imagens citadas existem.
+  **Não consertadas:** 2016 2ª apl. D2 Q156, Q171, Q176 (pedido detalhado em `back.md`). Verificador: 585 antes e depois.

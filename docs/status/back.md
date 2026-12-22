@@ -294,6 +294,19 @@ Saída em `docs/status/listas/diagnostico_escalas_faltantes_2026-12-22.txt`. Res
   pelo Fala.BR). Quando chegar a resposta: rodar `--refazer-escala` com os parâmetros novos só nas áreas listadas.
 
 ## Pendências abertas da back (a Roberta decide a ordem)
+- **PEDIDO DA CORREÇÃO, 22/12 (ABERTO): 2016 2ª apl. D2 (`segunda_D2_CD7`) Q156, Q171 e Q176, linha de texto que
+  ainda é figura.** Conferido no JSON e no PDF depois dos consertos de 2010 e da D1: estas 3 não mudaram. A prova já
+  está liberada no banco. Nenhuma tem edição em `edicoes.json`. O certo, como texto:
+  - Q156 f1: "dado por 4/3 π·(R)³."; f2: "utilizados frascos cilíndricos com raio da base R/3, cujo / volume será dado
+    por π(R/3)² · h, sendo h a altura da nova".
+  - Q171 f1: "atinge um valor máximo T_M. Para maior durabilidade dos"; f2: "temperatura do eletrônico ultrapassa um
+    nível crítico T_C," (M e C maiúsculos não têm índice no Unicode: usar "_", decisão de 20/12; o "Tₘ" do texto
+    seguinte é o m minúsculo, outra grandeza: não confundir com T_M). O rótulo "Temperatura (ºC)" está solto no fim do
+    texto e deve ficar na figura f3 (eixo do gráfico).
+  - Q176 f1: "plantio, modelado pela função y(t) = aᵗ⁻¹, na qual y representa a altura da planta em metro, t é
+    considerado em ano, e". O gráfico (f2) está certo.
+  Menor: `2010/img/blocos/reaplicacao_D2_CD7_Q164_f2.png` (recorte com √288 e √313 juntas) não é usada por nenhum
+  JSON; pode ser apagada. Ao terminar, marcar "pronto" aqui.
 - **Pedidos da correção, 22/12 (reconferência de 2010), detalhes em `problemas-front-back.md` (Back, 22/12):** (1)
   **gabarito marcado em verde** nas imagens de 2013 regular D1 (liberado) e da 2010 2ª aplicação (imagens inteiras e 3
   recortes); (2) **2010: linha de texto virou figura no meio da frase** em reg. D1 Q053, Q067, Q073 e 2ª apl. D2 Q159, Q160, Q164, Q168. **Também em 2016 2ª apl. D1 (correção, 22/12):** Q055 (2 primeiras linhas, com "Al₂O₃·3H₂O") e Q090 (a pergunta "A razão das massas M/m é" ficou dentro da figura da balança). Também em 2016 2ª apl. D2: Q156 (2 linhas com "4/3·π·(R)³" e "π(R/3)²·h"), Q171 (2 linhas com "T_M" e "T_C"; o rótulo "Temperatura (ºC)" ficou fora do gráfico) e Q176 (linha com "y(t) = a^(t−1)").
