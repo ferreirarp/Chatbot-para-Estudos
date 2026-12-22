@@ -1,7 +1,16 @@
 # Situação: sessão correção (ENEM 2)
 
 ## RESUMO PARA RETOMAR (22/12/2026; ler antes de continuar)
-**Estado:** nada publicado (só com a revisão completa e o sim da Roberta). Verificador 22/12: 586 pendências (588 em 21/12). 1998-2001 reconferidas em 22/12. Liberados no banco: 2009 regular D1/D2 e
+**FEITO 22/12:** 2010 reconferido inteiro (4 cadernos; não liberado); 2016 2ª apl. conferida (D1+D2) e **liberada**
+(decisão da Roberta); pedidos 5 e 6 (2014 3ª apl. Q148 gab. E; Q052 "AlI₃"). Nada publicado. Verificador: 585.
+**Espera a BACK** (`back.md`, `problemas-front-back.md`): (1) gabarito em verde nas imagens dos PDFs "PV"; (2) linha de
+texto que virou figura: 2010 reg. D1 Q053 Q067 Q073, 2ª apl. D2 Q159 Q160 Q164 Q168; 2016 2ª apl. D1 Q055 Q090, D2 Q156
+Q171 Q176; (3) cosmético: fiapos nas alternativas fatiadas 2010 2ª apl. D2 Q136/Q137.
+**Espera o FRONT** (`front.md`): aviso na 2016 2ª apl. D1 Q052 ("anulada no caderno; o Inep a contou como A"); cuidado
+com "_sublinhar_"/"*grifar*" literais da 2016 2ª apl. D2 Q121 no pedido do subscrito.
+**Próximo passo exato:** quando a back marcar "pronto" no item (2), regerar o banco (2010 em banco temporário) e
+reconferir só essas 12 questões. Liberar 1998-2010 só com a revisão e o sim da Roberta. Nada mais obrigatório agora.
+**Estado:** nada publicado (só com a revisão completa e o sim da Roberta). Verificador 22/12: 585 pendências. 1998-2001 reconferidas em 22/12. Liberados no banco: 2009 regular D1/D2 e
 2011-2026. **Não liberados:** 1998-2008 e 2010 (4 cadernos), todos já conferidos uma vez. A back atendeu o pedido de
 21/12 (`back.md`, "PEDIDO DE 21/12 ATENDIDO", 22/12) e regravou a extração desses anos. O que sobrou para a back está em
 `problemas-front-back.md` (Back, item de 22/12). A sessão de consertos da back foi arquivada; não há resposta a esperar.
