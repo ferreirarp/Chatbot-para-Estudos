@@ -19802,5 +19802,26 @@
     },
     "atualizado": "2026-12-22",
     "nota": "alt. E 'I Al ₃.' -> 'AlI₃.' (iodeto de alumínio; pedido da sessão de revisão, 22/12)"
+  },
+  "2016-segunda-D1-CD2-Q070": {
+    "campos": {
+      "blocos": [
+        {
+          "tipo": "texto",
+          "texto": "O motor de combustão interna, utilizado no transporte\nde pessoas e cargas, é uma máquina térmica cujo ciclo\nconsiste em quatro etapas: admissão, compressão,\nexplosão/expansão e escape. Essas etapas estão\nrepresentadas no diagrama da pressão em função do\nvolume. Nos motores a gasolina, a mistura ar/combustível\nentra em combustão por uma centelha elétrica."
+        },
+        {
+          "tipo": "figura",
+          "imagem": "data/enem/2016/img/blocos/segunda_D1_CD2_Q070_ed1.png",
+          "motivo": "figura"
+        },
+        {
+          "tipo": "texto",
+          "texto": "Para o motor descrito, em qual ponto do ciclo é produzida\na centelha elétrica?"
+        }
+      ]
+    },
+    "atualizado": "2026-12-22",
+    "nota": "rótulo 'V' do eixo do gráfico voltou para dentro da figura (estava solto no texto)"
   }
 }
