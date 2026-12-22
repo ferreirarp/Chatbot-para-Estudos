@@ -174,6 +174,12 @@ ao fim de cada pedido, sem trabalho novo sem o sim dela.
 inteiras numa imagem só, por ser defeito em 3+ questões de um ano ainda em correção).
 
 ## Pendências abertas da back (a Roberta decide a ordem)
+- **PEDIDO DA CORREÇÃO, 22/12 (a Roberta mandou fazer agora): texto comum sem rótulo que fica só na 1ª questão, 1998-2008.**
+  Detalhes e lista em `problemas-front-back.md` (Back, item de 22/12) e `correcao.md` (registro 22/12, 2002). Casos
+  conhecidos não consertados: 2002 Q011 (precisa do texto "Nativas do Brasil…", acima do nº 10), Q032 (texto e tabela
+  da corvina, acima do nº 31), Q042 (texto do Calendário Muçulmano, acima do nº 41), Q061 (gráfico da atmosfera, com a
+  Q060). Já corrigidos à mão pela correção (não regravar): 2000 Q033 Q055, 2001 Q023. Pedido: consertar no script e
+  varrer 1998-2008 atrás de outros casos. Ao terminar, marcar "pronto" aqui.
 - ~~2010, questão inteira numa imagem / alternativas-imagem repetidas~~: feitos em 22/12 (consertos 8a e 8b), menos
   a reg. D2 Q095-ingles (edição à mão pedida à correção).
 - **Divisória recusada** (2011 D2 p. 4, 2013 PPL D2 p. 22, 2015 PPL D1 p. 28) e páginas sem divisória em 2011-2015
