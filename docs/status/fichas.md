@@ -262,6 +262,9 @@
   de leitura explica bem" 17 280, mas a conta existe: 12 × 8 × 30 × **6** = 17 280 (usa a altura de 6 m no lugar das
   4 pessoas). Sugestão: "17 280 = 12 × 8 × 30 × 6: usa a altura da instalação (6 m) no lugar do número de pessoas (4)."
   Ajustar no lote dela (não editei o JSON). Marcar "pronto" aqui quando aplicar.
+- **Pedido da revisão (22/12/2026), ficha de questão 2014 regular D2 Q141, distrator B:** diz "L tem a maior nota isolada
+  (39 em matemática)", mas N tem 40 (direito) e P tem 41 (informática); a própria ficha diz em E que P tem a maior nota.
+  Sugestão: "L tem a maior nota de matemática (39), mas mediana 33,5." Ajustar no lote dela; marcar "pronto" aqui.
 - 2008: o tema é resumo nosso (a prova não tem tema escrito); o comentário diz isso. 2006: textos numerados 1-4 por nós.
 - Depois de gravar um comentário: `python3 scripts/redacao/empacotar.py` (atualiza `data/redacao/redacao.js`).
 
