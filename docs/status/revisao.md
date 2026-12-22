@@ -139,7 +139,7 @@ fichas pediu para olhar primeiro (`docs/status/fichas.md`, "Para a revisão olha
   sem habilidade do INEP. Lidas 11 contra a questão (Q98, 110, 112, 126, 128, 137, 140, 141, 153, 156, 161; Q98, Q110,
   Q153 e Q156 eram os pontos pedidos: as notas ao professor sobre os defeitos da própria prova estão certas). Contas
   refeitas: Q137 (75 e 65 km/h), Q141 (17,1 + 33,4), Q153 (48 − 10 = 38 contra 37,5), Q156 (1,5 h); gráfico da Q140 visto.
-- **2014 concluído (22/12):** 6 provas, 564 fichas, 67 lidas. Ajustes pedidos à sessão de fichas: 3 (reg. D1 Q55,
+- **2014 concluído (22/12):** 6 provas, 554 fichas, 67 lidas. Ajustes pedidos à sessão de fichas: 3 (reg. D1 Q55,
   reg. D2 Q141, reap. D1 Q41). À sessão de correção: 1 (3ª D1 Q52, alternativa E). Pendente fora desta área: a Q148 da
   3ª D2 (gabarito A → E na correção; depois a ficha; depois revisar só ela). Nada publicado.
 
