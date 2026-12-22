@@ -28,10 +28,11 @@
 5. Pedido da sessão de fichas (21/12), decisão da Roberta: 2014 3ª apl. D2 **Q148** (`2014-terceira-D2-CD6-Q148`)
    gabarito A (oficial) → **E** (só a malha E dá 1 quadrado O e 5 N); ao aplicar, marcar "pronto" aqui.
 
-**Próximo passo exato:** `git pull` e reconferir **2002** do mesmo jeito que 1998-2001 (registros de 22/12 no fim):
-`comparar_pdf.py 2002 2002` num banco temporário, começo de cada enunciado (questão que depende de texto/figura de
-outra, leiaute "acima"), folhas de contato (`docs/status/listas/folha_inteiras.py`), textos de apoio, varredura de
-caracteres. Ao fim: verificador, registro, commit e push, e parar.
+**Próximo passo exato:** `git pull`. **2002 parada** à espera da Roberta: as 4 questões sem o texto comum (Q011, Q032,
+Q042, Q061) vão para a back (script) ou são feitas à mão como 2000 Q033/Q055 e 2001 Q023? (registro de 22/12 e
+`problemas-front-back.md`, Back). Depois, reconferir **2003** do mesmo jeito (`comparar_pdf.py`, começo de cada
+enunciado, folhas de contato com `docs/status/listas/folha_inteiras.py`, varredura de caracteres; ao fim verificador,
+registro, commit e push, e parar).
 
 **Para conferir um ano não liberado:** acrescentar `<ano>/<arquivo>` em `data/enem/provas_liberadas.txt`, rodar
 `python3 scripts/gerar_banco.py` e o comparador; antes do commit, `git checkout data/enem/provas_liberadas.txt
@@ -222,3 +223,10 @@ Sugestão à redação (não bloqueia): 2001, `descricao` do texto 1 — "pousa 
   T16; a extração nova está limpa e a imagem inteira completa. Q050 ("podem também resultar") lida inteira: tem
   texto e tabela próprios (fica). `checar.py 2001` e varredura de caracteres: nada. Verificador: 586 antes e depois.
   Não testado na página.
+- 22/12: **2002 reconferida, faltando decidir 4 questões (não liberada).** Banco temporário com 2002; `comparar_pdf.py
+  2002 2002`: só texto da própria questão acima do número (Q041, Q044). 34 imagens inteiras completas; 2002 não tem
+  textos de apoio. `checar.py 2002` e varredura de caracteres: nada. **Sem o texto comum** (fica acima do número da
+  questão anterior): Q011 (texto da fava-d'anta, acima do nº 10; a afirmação III depende dele; corrige o que eu
+  disse em 21/12), Q032 (texto e tabela da corvina, acima do nº 31), Q042 (texto do Calendário Muçulmano, acima do
+  nº 41), Q061 (gráfico da atmosfera, com a Q060). São 4 numa prova (7 com 2000-2001): pela regra, vão para a back;
+  registrado em `problemas-front-back.md` (Back). Não corrigidas à mão. Verificador: 586 antes e depois.
