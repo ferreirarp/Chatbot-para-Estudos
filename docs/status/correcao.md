@@ -35,7 +35,10 @@
    "Escala de notas"). Ao conferir a 2016 2ª aplicação, decidir se a página mostra isso (ex.: "anulada; o Inep pontuou
    como A"); o script não muda.
 
-**Próximo passo exato:** `git pull` e fazer o item 4 (2010: conferir de novo o que a back regravou em 22/12).
+**Próximo passo exato:** `git pull` e seguir o item 4 (2010): **parte 1 (regular D1) feita em 22/12**; falta a parte 2
+(regular D2 inteiro, regravado pela back, e a edição à mão da Q095-inglês) e a parte 3 (2ª aplicação D1 Q010-Q012, Q052,
+Q060, T11; D2 alternativas e Q009 `apagar`). Dois pedidos à back de 22/12 (gabarito em verde; linha que virou figura) em
+`back.md`.
 1998-2008 está reconferido; a liberação desses anos depende da revisão e do sim da Roberta.
 
 **Para conferir um ano não liberado:** acrescentar `<ano>/<arquivo>` em `data/enem/provas_liberadas.txt`, rodar
@@ -292,3 +295,12 @@ Sugestão à redação (não bloqueia): 2001, `descricao` do texto 1 — "pousa 
   Q005, 2001 Q010 e Q050, 2002 Q011 e Q042) começam no número da questão, sem repetir o texto comum; as apagadas (2002
   Q031 e Q060, 2003 Q020) viraram questões em texto com as 5 alternativas. Minhas edições à mão ficaram intactas. Com
   isso o item 1 (reconferir 1998-2008) está feito. Verificador: 586 antes e depois.
+- 22/12: **2010, parte 1 da reconferência (regular D1; não liberada).** Banco temporário com os 4 cadernos;
+  `comparar_pdf.py 2010 2010` e `checar.py 2010` nos 4 (só textos de figura, rodapé "Rascunho" e o falso Q009 da 2ª
+  apl. D2, a apagar na parte 3). Q075 (mapa à parte, texto e trechos I-IV agora texto) e Q082 (texto em volta da
+  equação e do gráfico) certas depois do conserto 8a da back. Corrigido à mão em `edicoes.json` (`blocos`): **Q075**
+  linhas em branco no meio dos trechos II e IV (vinham da coluna vizinha); **2ª apl. D1 Q018** linha em branco no
+  meio do título "Vilhena… no / século XVIII…" (único outro caso em 2010, procurado nos 4 cadernos). **Para a back**
+  (ver `back.md`): linha de texto que virou figura (reg. D1 Q053, Q067, Q073; 2ª apl. D2 Q168; minha edição da Q073
+  foi desfeita pela regra dos 3 casos) e **gabarito marcado em verde** nas imagens do PDF "PV" (2013 regular D1, 52 de
+  52 imagens, **já liberado**; 2010 2ª aplicação, todas; 3 recortes). Verificador: 586 antes e depois.
