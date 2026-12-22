@@ -14,7 +14,7 @@
   2005 Q026 Q046; 2006 Q049; 2007 Q048; 2008 Q006). Não liberadas.
 
 **Pela metade / falta fazer (correção):**
-1. Reconferir 1998-2008 depois dos consertos da back (**1998-2001 e 2003-2008 feitas em 22/12; 2002 espera conferir o conserto da back**) (extração regravada em 21-22/12: textos de apoio comuns,
+1. Reconferir 1998-2008 depois dos consertos da back (**feito em 22/12: os 11 anos reconferidos, nenhum liberado**) (extração regravada em 21-22/12: textos de apoio comuns,
    Symbol de 1999, pé das imagens, aspas, poemas, créditos). Edições à mão antigas continuam valendo.
 2. À mão, agora possível pelo `edicoes.json` (a back passou a aceitar id de texto de apoio e `"apagar": true`):
    ~~1998 T31, 1999 T03 e T24~~ (feitos 22/12); 2010 2ª apl. D2 Q9 →
@@ -35,9 +35,8 @@
    "Escala de notas"). Ao conferir a 2016 2ª aplicação, decidir se a página mostra isso (ex.: "anulada; o Inep pontuou
    como A"); o script não muda.
 
-**Próximo passo exato:** `git pull` e conferir o conserto da back de 22/12 (commit 9dc1c41: textos de apoio novos em 1998 Q03-05, 2001 Q10-11 e
-Q49-50, 2002 Q10-11 Q31-32 Q41-42 Q60-61, 2003 Q20-21; imagens apagadas 2002 Q031 Q060, 2003 Q020) e fechar 2002
-(último ano de 1998-2008 em aberto). Depois, o item 4 (2010).
+**Próximo passo exato:** `git pull` e fazer o item 4 (2010: conferir de novo o que a back regravou em 22/12).
+1998-2008 está reconferido; a liberação desses anos depende da revisão e do sim da Roberta.
 
 **Para conferir um ano não liberado:** acrescentar `<ano>/<arquivo>` em `data/enem/provas_liberadas.txt`, rodar
 `python3 scripts/gerar_banco.py` e o comparador; antes do commit, `git checkout data/enem/provas_liberadas.txt
@@ -285,3 +284,11 @@ Sugestão à redação (não bloqueia): 2001, `descricao` do texto 1 — "pousa 
   1, 4, 7, 10 e 13 no começo da linha, estrofes certas. T01 (A Ema) com as duas figuras e os créditos como texto.
   Q006: a edição à mão segue necessária (o "₂" do CO₂ ainda cai no fim da alternativa A). `checar.py 2008` e varredura
   de caracteres: nada. Nenhuma correção nova. Verificador: 586 antes e depois.
+- 22/12: **conserto da back de 22/12 conferido (commit 9dc1c41) e 2002 fechada (não liberada).** Banco temporário com
+  1998, 2001, 2002 e 2003. Os 8 textos de apoio novos existem e estão ligados às questões certas: 1998 T03 (Q003-Q005,
+  "Aí, Galera" inteiro com a introdução e o crédito), 2001 T10 (Q010-Q011) e T49 (Q049-Q050), 2002 T10 (fava-d'anta),
+  T31 (corvinas: texto + tabela em figura + crédito), T41 (calendário muçulmano), T60 (texto + gráfico dos gases com
+  a legenda), 2003 T20 (botulismo; "100⁰C" repete o zero sobrescrito do PDF). As imagens inteiras que ficaram (1998
+  Q005, 2001 Q010 e Q050, 2002 Q011 e Q042) começam no número da questão, sem repetir o texto comum; as apagadas (2002
+  Q031 e Q060, 2003 Q020) viraram questões em texto com as 5 alternativas. Minhas edições à mão ficaram intactas. Com
+  isso o item 1 (reconferir 1998-2008) está feito. Verificador: 586 antes e depois.
