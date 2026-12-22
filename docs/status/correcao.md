@@ -14,7 +14,7 @@
   2005 Q026 Q046; 2006 Q049; 2007 Q048; 2008 Q006). Não liberadas.
 
 **Pela metade / falta fazer (correção):**
-1. Reconferir 1998-2008 depois dos consertos da back (**1998-2001 e 2003-2007 feitas em 22/12; 2002 espera conferir o conserto da back**; falta 2008) (extração regravada em 21-22/12: textos de apoio comuns,
+1. Reconferir 1998-2008 depois dos consertos da back (**1998-2001 e 2003-2008 feitas em 22/12; 2002 espera conferir o conserto da back**) (extração regravada em 21-22/12: textos de apoio comuns,
    Symbol de 1999, pé das imagens, aspas, poemas, créditos). Edições à mão antigas continuam valendo.
 2. À mão, agora possível pelo `edicoes.json` (a back passou a aceitar id de texto de apoio e `"apagar": true`):
    ~~1998 T31, 1999 T03 e T24~~ (feitos 22/12); 2010 2ª apl. D2 Q9 →
@@ -35,10 +35,9 @@
    "Escala de notas"). Ao conferir a 2016 2ª aplicação, decidir se a página mostra isso (ex.: "anulada; o Inep pontuou
    como A"); o script não muda.
 
-**Próximo passo exato:** `git pull` e reconferir **2008** do mesmo jeito (`comparar_pdf.py`, começo de cada
-enunciado, folhas de contato com `docs/status/listas/folha_inteiras.py`, textos de apoio, varredura de caracteres). Ao fim: verificador, registro, commit e push, e parar. **Pendente (a Roberta escolheu seguir os anos
-antes):** conferir o conserto da back de 22/12 (commit 9dc1c41: textos de apoio novos em 1998 Q03-05, 2001 Q10-11 e
-Q49-50, 2002 Q10-11 Q31-32 Q41-42 Q60-61, 2003 Q20-21; imagens apagadas 2002 Q031 Q060, 2003 Q020) e fechar 2002.
+**Próximo passo exato:** `git pull` e conferir o conserto da back de 22/12 (commit 9dc1c41: textos de apoio novos em 1998 Q03-05, 2001 Q10-11 e
+Q49-50, 2002 Q10-11 Q31-32 Q41-42 Q60-61, 2003 Q20-21; imagens apagadas 2002 Q031 Q060, 2003 Q020) e fechar 2002
+(último ano de 1998-2008 em aberto). Depois, o item 4 (2010).
 
 **Para conferir um ano não liberado:** acrescentar `<ano>/<arquivo>` em `data/enem/provas_liberadas.txt`, rodar
 `python3 scripts/gerar_banco.py` e o comparador; antes do commit, `git checkout data/enem/provas_liberadas.txt
@@ -280,3 +279,9 @@ Sugestão à redação (não bloqueia): 2001, `descricao` do texto 1 — "pousa 
   sem linhas em branco a mais), créditos de T23, T35, T45 e T58 agora como texto (T23 inteiro), pé da figura do T58
   limpo. Q048: a edição à mão (nota "¹") segue necessária. `checar.py 2007` e varredura de caracteres: nada. Nenhuma
   correção nova. Verificador: 586 antes e depois.
+- 22/12: **2008 reconferida (não liberada).** Banco temporário com 2008; `comparar_pdf.py 2008 2008`: só textos de
+  apoio contados fora do trecho, texto escondido de gráficos (Q029, Q047) e palavras do T01 "ausentes do PDF" que estão
+  no PDF (alarme falso; o T01 confere com a página 3). 27 imagens inteiras completas. T12 (soneto): números dos versos
+  1, 4, 7, 10 e 13 no começo da linha, estrofes certas. T01 (A Ema) com as duas figuras e os créditos como texto.
+  Q006: a edição à mão segue necessária (o "₂" do CO₂ ainda cai no fim da alternativa A). `checar.py 2008` e varredura
+  de caracteres: nada. Nenhuma correção nova. Verificador: 586 antes e depois.
