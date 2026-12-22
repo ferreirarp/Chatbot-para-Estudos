@@ -251,6 +251,18 @@ Saída em `docs/status/listas/diagnostico_escalas_faltantes_2026-12-22.txt`. Res
   pelo Inep no cálculo da nota, ou o cálculo usou outro modelo. Não há conserto simples no script. Gravar uma escala
   "aproximada" daria nota equivalente com erro de dezenas de pontos.
 - Recomendação: deixar `nota_equivalente: null` nessas áreas (como está). Nada gravado; código não mudado.
+- **Investigação extra (22/12, a pedido da Roberta, só leitura):** (1) tirar uma questão por vez não resolve
+  (2018 CN: erro mediano cai de 8,3 só para 4,4; 2017 CH: de 12,7 para 11,1) — o erro está espalhado, não em 1-2
+  questões; (2) parâmetros "redondos" (3 casas) não explicam (2017 CN, 2017 MT, 2018 CN e 2011 CN não têm nenhum);
+  (3) priori N(μ, σ) diferente de N(0, 1) não resolve (2018 CN: melhor mediana 6,7 com μ = -0,5 e σ = 0,85);
+  (4) nenhuma questão desses anos reaparece em outro ano do cache (2011, 2013, 2016-2019) para comparar parâmetros.
+- Contexto encontrado em busca (fonte: decisões da CMRI/CGU de 2022, gov.br/casacivil, decisões 112, 113 e 115/2022):
+  o Inep retirou os microdados de 2017-2019 para adaptá-los a um modelo simplificado, prometeu republicá-los depois
+  com os parâmetros dos itens, e negou ou adiou pedidos dos parâmetros a, b, c de 2017-2021 ("em testes e validação").
+  Isso é compatível (não prova) com parâmetros republicados diferentes dos usados no cálculo original; não explica
+  2011 CN e 2013 MT.
+- Recomendação mantida: deixar `nota_equivalente: null`. Caminhos restantes, mais caros: pedir os parâmetros ao Inep
+  (Lei de Acesso à Informação) ou reestimar os parâmetros a partir das respostas (projeto grande, fora do escopo).
 
 ## Pendências abertas da back (a Roberta decide a ordem)
 - **PEDIDO DA CORREÇÃO, 22/12 (a Roberta mandou fazer agora): texto comum sem rótulo que fica só na 1ª questão, 1998-2008.**
