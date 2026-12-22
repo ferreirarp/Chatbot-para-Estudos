@@ -276,6 +276,19 @@ Saída em `docs/status/listas/diagnostico_escalas_faltantes_2026-12-22.txt`. Res
   **gabarito marcado em verde** nas imagens de 2013 regular D1 (liberado) e da 2010 2ª aplicação (imagens inteiras e 3
   recortes); (2) **2010: linha de texto virou figura no meio da frase** em reg. D1 Q053, Q067, Q073 e 2ª apl. D2 Q168.
   Nenhuma dessas questões tem edição à mão em `edicoes.json`. Ao terminar, marcar "pronto" aqui.
+  - **(1) gabarito marcado: PRONTO (22/12).** Varridos os 82 cadernos de 2009-2026 (anotações do PDF e círculos
+    coloridos pequenos): só 3 têm a resposta marcada. 2010 2ª apl. D1 e D2: círculo desenhado com traço verde
+    (RGB 0,25098/0,66667/0,33333); 2013 reg. D1: anotação "Circle" (+ "Popup") por cima da página. Em 2021-2022 os
+    círculos coloridos são enfeite da capa; em 2023-2026, figuras de verdade. 1998-2008: nenhuma imagem com verde.
+    Conserto: `extrair_prova_regular.py` (`GABARITO_MARCADO`, `sem_gabarito()`) grava no cache uma cópia do PDF
+    sem a marca (`*_sem_gabarito.pdf`: o traço verde vira "n", não pinta; as anotações saem) e as imagens são
+    desenhadas dela (`bruto.path`, como o Symbol de 1999); o texto continua lido do original. O mesmo em
+    `estruturar_questoes.py` (recortes). Antes × depois nas 3 provas: JSON idênticos, mesmos nomes de imagem, só
+    pixels verdes mudaram (nenhum fora deles). Gravadas 225 imagens (repo = saída antiga). 2013 reg. D1 tinha mais 17
+    imagens inteiras (questões com fórmula) que o extrator de hoje não gera mais (feitas por versão antiga, 7-8 px
+    mais altas): nelas foram trocados só os pixels do círculo (parte de cima igual pixel a pixel ao desenho atual;
+    Q045 achada por posição). Resultado: 473 imagens das 3 provas, nenhuma com verde. Nomes de figura não mudaram.
+    Verificador: 586 antes e depois.
 - **PEDIDO DA CORREÇÃO, 22/12 (a Roberta mandou fazer agora): texto comum sem rótulo que fica só na 1ª questão, 1998-2008.**
   Detalhes e lista em `problemas-front-back.md` (Back, item de 22/12) e `correcao.md` (registro 22/12, 2002). Casos
   conhecidos não consertados: 2002 Q011 (precisa do texto "Nativas do Brasil…", acima do nº 10), Q032 (texto e tabela
