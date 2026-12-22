@@ -24,7 +24,7 @@ página) está no git: `git show 3e3fe00:docs/status/revisao.md`.
     corrigido. Não publicado.
   - **2014 revisado** (6 provas, 22/12; 4 ajustes pedidos; falta só a Q148 da 3ª D2, que espera correção e ficha;
     seção própria abaixo).
-  - **2013 em revisão** (regular D1 e D2 e reaplicação D1 feitas em 22/12; falta a reaplicação D2). Ainda não revisadas: 2009-2012 e 1998-2008.
+  - **2013 revisado** (4 provas, 22/12; nenhum ajuste; seção própria abaixo). Ainda não revisadas: 2009-2012 e 1998-2008.
 - **Publicar:** só depois da revisão completa e com o sim da Roberta (CLAUDE.md). Nada desta sessão foi
   publicado desde 14/12 (página versão 76). O que espera o sim: as 4 provas acima, 2015 inteiro e os 43
   comentários de redação (a página ainda não tem tela de redação).
@@ -164,6 +164,13 @@ de ela terminar).
   fichas). Q59: 9/16 × 288 = 162 (B) confere. Q77: figura vista, etapas 1-5 batem com a ficha; a ficha não repete o
   "doença genética" do texto da prova. Q79: ordem N₂, Ar, O₂ por ponto de ebulição, certa. Q66: o "20 cm" da figura é
   centro-ponta do braço, então o binário de 40 cm da ficha está certo.
+- **Reaplicação D2 (`2013_reaplicacao_D2_CD6`, 95 fichas): revisada, nada a corrigir.** Sem habilidade do INEP;
+  auditor 0. Lidas 15: sorteadas Q94-espanhol (e a Q94-inglês junto), 129, 135, 137, 140, 143, 151, 159; pontos da
+  sessão de fichas Q112 (a ficha não cita o livro "Mensagens"), Q161 (70% + 15% de 400 000 = 340 000, gráfico visto),
+  Q163 (a ficha admite que a cabeça é curva fechada; gabarito oficial mantido), Q166 (figura vista: as 4 faixas entre
+  o quadrado ABCD e os arcos são a menor área), Q177 (os "¿" da figura são as fichas; contagem 1, 2, 4 e fórmula
+  n(n+1)/2 + n(n+1) conferidas: 360), Q180 (N = 120 × 150 ÷ 100 = 180). Gráficos das Q140 e Q143 vistos e contas refeitas.
+- **2013 concluído (22/12):** 4 provas, 370 fichas, 52 lidas, **nenhum ajuste pedido**. Nada publicado.
 
 ## Pontos a conferir relatados nas revisões (não resolvidos; as fichas já registram)
 
