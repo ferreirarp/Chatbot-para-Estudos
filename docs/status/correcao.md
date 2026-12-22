@@ -14,25 +14,31 @@
   2005 Q026 Q046; 2006 Q049; 2007 Q048; 2008 Q006). Não liberadas.
 
 **Pela metade / falta fazer (correção):**
-1. Reconferir 1998-2008 depois dos consertos da back (**1998-2001 feitas em 22/12**; falta 2002-2008) (extração regravada em 21-22/12: textos de apoio comuns,
+1. Reconferir 1998-2008 depois dos consertos da back (**feito em 22/12: os 11 anos reconferidos, nenhum liberado**) (extração regravada em 21-22/12: textos de apoio comuns,
    Symbol de 1999, pé das imagens, aspas, poemas, créditos). Edições à mão antigas continuam valendo.
 2. À mão, agora possível pelo `edicoes.json` (a back passou a aceitar id de texto de apoio e `"apagar": true`):
    ~~1998 T31, 1999 T03 e T24~~ (feitos 22/12); 2010 2ª apl. D2 Q9 →
    `"2010-reaplicacao-D2-CD7-Q009": {"apagar": true, "motivo": "..."}`; 2010 2ª apl. D1 T11 (2ª linha do título
    "NO BRASIL 1980-2008" no topo da figura).
-3. 2005 Q026: a back não regravou a imagem inteira por causa da edição à mão; ver na reconferência de 2005 (2000 Q047
-   e 2001 Q016 resolvidas em 22/12: imagem refeita do PDF / edição antiga retirada).
+3. ~~2005 Q026~~: resolvido em 22/12 (imagem inteira completa; a edição à mão do texto escondido continua necessária).
 4. 2010: conferir de novo o que a back regravou em 22/12 (reg. D1 Q075 Q082; reg. D2 inteiro; 2ª apl. D1 Q010-Q012,
    Q052, Q060; alternativas da 2ª apl. D2) e fazer à mão a reg. D2 **Q095-ingles** (pedido da back: foto inteira do
    cartão-postal como figura + parágrafo "Os cartões-postais costumam ser ... tem o propósito de" como texto).
 5. Pedido da sessão de fichas (21/12), decisão da Roberta: 2014 3ª apl. D2 **Q148** (`2014-terceira-D2-CD6-Q148`)
    gabarito A (oficial) → **E** (só a malha E dá 1 quadrado O e 5 N); ao aplicar, marcar "pronto" aqui.
+6. Pedido da sessão de revisão (22/12): 2014 3ª apl. D1 **Q052** (`2014-terceira-D1-CD3-Q052`), alternativa E grafada
+   "I Al ₃" no banco; o certo é "AlI₃" (iodeto de alumínio; a ficha já usa AlI₃). Corrigir em `edicoes.json`; marcar
+   "pronto" aqui.
+7. Aviso da back (22/12), decisão da Roberta de só avisar: 2016 2ª apl. D1 **Q52** (`2016-segunda-D1-CD2-Q052`, CN)
+   está "Anulado" no PDF e gravada como `anulada: true` sem gabarito, mas **o Inep a contou na nota com gabarito A**
+   (conferido nos microdados: com A, a nota de 300 candidatos bate com erro máx 0,05; detalhes em `back.md`, seção
+   "Escala de notas"). Ao conferir a 2016 2ª aplicação, decidir se a página mostra isso (ex.: "anulada; o Inep pontuou
+   como A"); o script não muda.
 
-**Próximo passo exato:** `git pull`. **2002 parada** à espera da back: as 4 questões sem o texto comum (Q011, Q032,
-Q042, Q061) e a 2003 Q021 foram pedidas à back (sessão nova, 22/12; item 1 das pendências em `back.md`): quando ela
-marcar "pronto", reconferir 2002 e a 2003 Q021. Enquanto isso, reconferir **2004** do mesmo jeito (`comparar_pdf.py`, começo de cada
-enunciado, folhas de contato com `docs/status/listas/folha_inteiras.py`, varredura de caracteres; ao fim verificador,
-registro, commit e push, e parar).
+**Próximo passo exato:** `git pull` e seguir o item 4 (2010): **partes 1 (regular D1) e 2 (regular D2) feitas em 22/12**; falta a parte 3 (2ª aplicação D1 Q010-Q012, Q052,
+Q060, T11; D2 alternativas e Q009 `apagar`). Dois pedidos à back de 22/12 (gabarito em verde; linha que virou figura) em
+`back.md`.
+1998-2008 está reconferido; a liberação desses anos depende da revisão e do sim da Roberta.
 
 **Para conferir um ano não liberado:** acrescentar `<ano>/<arquivo>` em `data/enem/provas_liberadas.txt`, rodar
 `python3 scripts/gerar_banco.py` e o comparador; antes do commit, `git checkout data/enem/provas_liberadas.txt
@@ -239,3 +245,70 @@ Sugestão à redação (não bloqueia): 2001, `descricao` do texto 1 — "pousa 
   **Achados (registrados, não corrigidos à mão):** Q021 precisa do texto do botulismo, que está só na Q020 (para a
   back, junto com 2002); a Q024 pergunta pelo "trecho sublinhado" e o sublinhado some no T24 (front e back:
   `problemas-front-back.md`). Q023, Q030, Q041 se leem sozinhas. Verificador: 586 antes e depois.
+- 22/12: a back terminou o pedido do texto comum (commit 9dc1c41; ver 1º item das pendências em `back.md`); a
+  Roberta preferiu seguir para 2004 e conferir o conserto depois (próximo passo).
+- 22/12: **2004 reconferida (não liberada).** Banco temporário com 2004; `comparar_pdf.py 2004 2004`: só os poemas
+  dos textos de apoio contados fora do trecho (Q021, Q027). 46 imagens inteiras completas. T20 ("Brasil") e T26
+  ("Cidade grande") agora são texto, com o crédito como texto (consertado pela back; era o achado de 21/12); o
+  travessão "―" (U+2015) do T20 é o do próprio PDF (fica). Enunciados lidos: nenhuma questão depende de texto de
+  outra. `checar.py 2004` e varredura de caracteres: nada. Nenhuma correção à mão. Verificador: 586 antes e
+  depois.
+- 22/12: **2005 reconferida (não liberada).** Banco temporário com 2005; `comparar_pdf.py 2005 2005`: Q001/Q002 e
+  Q059 acusam o poema do texto de apoio (no PDF ele está em duas colunas e a camada de texto mistura as linhas; no
+  banco agora sai coluna por coluna: consertado pela back em T01, T20 e T58, achado de 21/12); Q036 "sexepedoemún" é
+  o texto escondido dos gráficos (o aluno vê a imagem). 41 imagens inteiras completas, **inclusive a Q026** (item 3
+  resolvido: a imagem está certa; a edição à mão do texto escondido segue necessária, porque a extração continua
+  misturando a tabela com as alternativas). Q046 (Braile) também segue precisando da edição à mão ("(cid:121)").
+  T17: crédito agora como texto (consertado); a linha "Dados: pesos moleculares…" continua dentro da figura (fica;
+  o aluno vê). "nᵒ 6" do T17 é o "º" do PDF. `checar.py 2005`: Q033 e Q036 "alternativa desalinhada?" são questões em
+  imagem inteira, certas na folha de contato. Varredura de caracteres: nada. Nenhuma correção nova. Verificador:
+  586 antes e depois.
+- 22/12: **2006 reconferida (não liberada).** Banco temporário com 2006; `comparar_pdf.py 2006 2006`: só textos de
+  apoio contados fora do trecho, rodapé ("PROVA 2006", "PÁGINA 16") e texto escondido de mapas (Q022). 39 imagens
+  inteiras completas; o traço no pé da Q021 (achado de 21/12) sumiu. Achados de 21/12 consertados pela back: T05
+  (números dos versos agora no começo da linha, estrofes certas; o título "Aula de português" é figura por ter sombra
+  no PDF, fica), Q008 (números das linhas no começo da linha, como pedem as alternativas "ℓ.1"), T52 (a linha "A
+  eficiência energética ε…" voltou a ser texto; só a fórmula é figura), T56 (crédito como texto). Q049: a edição à
+  mão segue necessária (a extração ainda cola as alternativas no enunciado). `checar.py 2006`: Q036 "linha
+  duplicada" e Q044 "alt A desalinhada?" são questões em imagem inteira, certas na folha de contato. Varredura de
+  caracteres (inclusive hífen + espaço nas alternativas): nada. Nenhuma correção nova. Verificador: 586 antes e
+  depois.
+- 22/12: **2007 reconferida (não liberada).** Banco temporário com 2007; `comparar_pdf.py 2007 2007`: só textos de
+  apoio contados fora do trecho, títulos ("Lucro na adversidade", "Macunaíma") e texto escondido de gráficos. 33
+  imagens inteiras completas; **o traço escuro no pé (26 de 31 imagens em 21/12) sumiu**. Achados de 21/12
+  consertados pela back: T27 ("O canto do guerreiro" agora coluna por coluna, estrofes certas; "Macunaíma (Epílogo)"
+  sem linhas em branco a mais), créditos de T23, T35, T45 e T58 agora como texto (T23 inteiro), pé da figura do T58
+  limpo. Q048: a edição à mão (nota "¹") segue necessária. `checar.py 2007` e varredura de caracteres: nada. Nenhuma
+  correção nova. Verificador: 586 antes e depois.
+- 22/12: **2008 reconferida (não liberada).** Banco temporário com 2008; `comparar_pdf.py 2008 2008`: só textos de
+  apoio contados fora do trecho, texto escondido de gráficos (Q029, Q047) e palavras do T01 "ausentes do PDF" que estão
+  no PDF (alarme falso; o T01 confere com a página 3). 27 imagens inteiras completas. T12 (soneto): números dos versos
+  1, 4, 7, 10 e 13 no começo da linha, estrofes certas. T01 (A Ema) com as duas figuras e os créditos como texto.
+  Q006: a edição à mão segue necessária (o "₂" do CO₂ ainda cai no fim da alternativa A). `checar.py 2008` e varredura
+  de caracteres: nada. Nenhuma correção nova. Verificador: 586 antes e depois.
+- 22/12: **conserto da back de 22/12 conferido (commit 9dc1c41) e 2002 fechada (não liberada).** Banco temporário com
+  1998, 2001, 2002 e 2003. Os 8 textos de apoio novos existem e estão ligados às questões certas: 1998 T03 (Q003-Q005,
+  "Aí, Galera" inteiro com a introdução e o crédito), 2001 T10 (Q010-Q011) e T49 (Q049-Q050), 2002 T10 (fava-d'anta),
+  T31 (corvinas: texto + tabela em figura + crédito), T41 (calendário muçulmano), T60 (texto + gráfico dos gases com
+  a legenda), 2003 T20 (botulismo; "100⁰C" repete o zero sobrescrito do PDF). As imagens inteiras que ficaram (1998
+  Q005, 2001 Q010 e Q050, 2002 Q011 e Q042) começam no número da questão, sem repetir o texto comum; as apagadas (2002
+  Q031 e Q060, 2003 Q020) viraram questões em texto com as 5 alternativas. Minhas edições à mão ficaram intactas. Com
+  isso o item 1 (reconferir 1998-2008) está feito. Verificador: 586 antes e depois.
+- 22/12: **2010, parte 1 da reconferência (regular D1; não liberada).** Banco temporário com os 4 cadernos;
+  `comparar_pdf.py 2010 2010` e `checar.py 2010` nos 4 (só textos de figura, rodapé "Rascunho" e o falso Q009 da 2ª
+  apl. D2, a apagar na parte 3). Q075 (mapa à parte, texto e trechos I-IV agora texto) e Q082 (texto em volta da
+  equação e do gráfico) certas depois do conserto 8a da back. Corrigido à mão em `edicoes.json` (`blocos`): **Q075**
+  linhas em branco no meio dos trechos II e IV (vinham da coluna vizinha); **2ª apl. D1 Q018** linha em branco no
+  meio do título "Vilhena… no / século XVIII…" (único outro caso em 2010, procurado nos 4 cadernos). **Para a back**
+  (ver `back.md`): linha de texto que virou figura (reg. D1 Q053, Q067, Q073; 2ª apl. D2 Q168; minha edição da Q073
+  foi desfeita pela regra dos 3 casos) e **gabarito marcado em verde** nas imagens do PDF "PV" (2013 regular D1, 52 de
+  52 imagens, **já liberado**; 2010 2ª aplicação, todas; 3 recortes). Verificador: 586 antes e depois.
+- 22/12: **2010, parte 2 da reconferência (regular D2; não liberada).** Mesmo banco temporário. `comparar_pdf.py`:
+  só textos de figura e falsos alarmes (Q093-espanhol e Q126: texto-base dividido com a questão anterior; Q131
+  "fi elmente" partido no PDF; Q177 expoentes colados). `checar.py`: só "rótulo?" em fim de frase antes de figura.
+  "as homens" (Q132 D) está assim no PDF. Conferidas à vista as 16 questões mudadas pelo conserto 8a (painel PDF ×
+  figuras) e as outras 33 figuras do D2 (folha de contato): certas. Figuras baixas e largas (Q152, Q168, Q170) são
+  fórmulas e tabela; linhas em branco só depois de título. Corrigido à mão em `edicoes.json`: **Q095-inglês** foto
+  inteira do cartão-postal (`regular_D2_CD7_Q095_ingles_ed1.png`), crédito e parágrafo "Os cartões-postais
+  costumam ser ... tem o propósito de" como texto, alt. B "cartões-postais" sem espaço; **Q153** "π ~= 3" ->
+  "π ≅ 3" (único caso em 2010). Verificador: 586 antes e depois.

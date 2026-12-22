@@ -22,7 +22,9 @@ página) está no git: `git show 3e3fe00:docs/status/revisao.md`.
     (2020 rea D1, 2021 rea D1, 2021 rea D2, 2025 reg D2; `.json` e `.js`) **não foram publicadas**.
   - **2015 inteiro revisado** (4 provas, 370 fichas; 18 e 19/12): auditor + amostra lida de 41, nada
     corrigido. Não publicado.
-  - **2014 em revisão** (regular D1 e D2 e reaplicação D1 feitas em 22/12; seção própria abaixo). Ainda não revisadas: 2009-2013 e 1998-2008.
+  - **2014 revisado** (6 provas, 22/12; 4 ajustes pedidos; falta só a Q148 da 3ª D2, que espera correção e ficha;
+    seção própria abaixo).
+  - **2013 revisado** (4 provas, 22/12; nenhum ajuste; seção própria abaixo). Ainda não revisadas: 2009-2012 e 1998-2008.
 - **Publicar:** só depois da revisão completa e com o sim da Roberta (CLAUDE.md). Nada desta sessão foi
   publicado desde 14/12 (página versão 76). O que espera o sim: as 4 provas acima, 2015 inteiro e os 43
   comentários de redação (a página ainda não tem tela de redação).
@@ -124,7 +126,54 @@ fichas pediu para olhar primeiro (`docs/status/fichas.md`, "Para a revisão olha
   Conferidos sem erro: Q11 (Rawls; a prova grafa "Hawls" e a ficha avisa), Q12, Q19 e Q89 (fontes que discordam do
   oficial ficaram fora dos recursos), Q47 (refração), Q19 atualidade (26,6% da população em municípios da zona
   costeira, IBGE, Atlas das Zonas Costeiras; conferido em busca), Q43 (mapa visto).
-- Faltam: reaplicação D2, terceira D1 e D2 (a Q148 da terceira D2 espera a sessão de correção).
+- **Reaplicação D2 (`2014_reaplicacao_D2_CD6`, 95 fichas): revisada, nada a corrigir.** Banco sem habilidade do INEP
+  (auditor sem o que comparar). Lidas 9 contra a questão (Q110, 112, 126, 128, 137, 140, 141, 160, 171; Q171 era o ponto
+  pedido: a fonte que dá A está fora dos recursos e a conta dá E, 20%). Figuras conferidas: Q110 (Banksy), Q137
+  (alternativas), Q141 (tabela e cardápios: 12,2 / 8,4 / 6,9 mg), Q160 (gráfico: 1,43 → 0,63, 56%), Q171 (tabela).
+  Títulos de recurso das Q108, 158, 168, 175 e 177: usam o nosso número da questão e o endereço certo; nada a mudar.
+- **Terceira D1 (`2014_terceira_D1_CD3`, 90 fichas): revisada, nenhuma ficha a corrigir.** Banco sem habilidade do
+  INEP (auditor sem o que comparar). Lidas 9 contra a questão (Q25, 27, 41, 43, 52, 55, 56, 75, 87; Q87 era o ponto
+  pedido: a ficha avisa das aminas e segue a lógica da questão, certo). Atualidade da Q25 (STF 2011 e CNJ 2013, união
+  e casamento homoafetivos) de conhecimento geral. **Defeito do banco, não da ficha:** Q52 alternativa E grafada
+  "I Al ₃" (o certo é AlI₃); pedido à sessão de correção em `docs/status/correcao.md` (item 6).
+- **Terceira D2 (`2014_terceira_D2_CD6`, 94 fichas; a Q148 ainda não tem ficha): revisada, nada a corrigir.** Banco
+  sem habilidade do INEP. Lidas 11 contra a questão (Q98, 110, 112, 126, 128, 137, 140, 141, 153, 156, 161; Q98, Q110,
+  Q153 e Q156 eram os pontos pedidos: as notas ao professor sobre os defeitos da própria prova estão certas). Contas
+  refeitas: Q137 (75 e 65 km/h), Q141 (17,1 + 33,4), Q153 (48 − 10 = 38 contra 37,5), Q156 (1,5 h); gráfico da Q140 visto.
+- **2014 concluído (22/12):** 6 provas, 554 fichas, 67 lidas. Ajustes pedidos à sessão de fichas: 3 (reg. D1 Q55,
+  reg. D2 Q141, reap. D1 Q41). À sessão de correção: 1 (3ª D1 Q52, alternativa E). Pendente fora desta área: a Q148 da
+  3ª D2 (gabarito A → E na correção; depois a ficha; depois revisar só ela). Nada publicado.
+- **Conferência dos ajustes de 2014 (22/12, depois da revisão):** nenhum aplicado ainda. Reg. D1 Q55 B, reg. D2
+  Q141 B e reap. D1 Q41 (atualidade) seguem como antes, sem "pronto" em `fichas.md`; 3ª D1 Q52 E segue "I Al ₃" no
+  banco, sem "pronto" em `correcao.md`. Conferir de novo quando as duas áreas marcarem "pronto".
+
+## Revisão das fichas de 2013 (iniciada em 22/12/2026)
+
+Mesmo método de 2014 (`random.Random(2013)`, 8 por prova, mais as fichas com observação ou "dois caminhos").
+Prontas pela sessão de fichas: regular D1 e D2, reaplicação D1. Reaplicação D2 ainda em andamento (não revisar antes
+de ela terminar).
+
+- **Regular D1 (`2013_regular_D1_CD1`, 90 fichas): revisada, nada a corrigir.** Auditor: 1 "ligacao" (Q89, lida:
+  argumento certo). Lidas 13 (Q7, 15, 20, 37, 43, 44, 50, 52, 55, 58, 66, 74, 89). Figuras vistas: Q55 (5 gráficos),
+  Q58 (5 estruturas: posições e cis/trans conferidas), Q66 (montagens P e Q). Q43: o banco diz "sudeste da Bahia"
+  e o PDF do INEP também (conferido); nada a corrigir no banco.
+- **Regular D2 (`2013_regular_D2_CD7`, 95 fichas): revisada, nada a corrigir.** Auditor: 15 "ligacao", quase todas
+  em matemática (alarme falso conhecido; lidas Q92-inglês, 140, 143, 151, 159: certas). Lidas 13 (Q92-inglês,
+  94-espanhol, 129, 133, 135, 137, 140, 143, 151, 153, 159, 169). Contas refeitas: Q137 (140 ÷ 10 = 14; 120 ÷ 8 =
+  15), Q140 (preço B ÷ 0,9), Q143 (16 cm × 250 m × 2 × 5 = 40 km), Q159, Q169 (C(n,6): 250, 291, 346, 336, 420).
+  Figuras vistas: Q135, Q137, Q140, Q143, Q151 (as 5 alternativas).
+- **Reaplicação D1 (`2013_reaplicacao_D1_CD3`, 90 fichas): revisada, nada a corrigir.** Sem habilidade do INEP;
+  auditor 0. Lidas 11 (Q7, 44, 50, 52, 55, 58, 66, 74 sorteadas; Q59, 77, 79 da lista de dúvidas da sessão de
+  fichas). Q59: 9/16 × 288 = 162 (B) confere. Q77: figura vista, etapas 1-5 batem com a ficha; a ficha não repete o
+  "doença genética" do texto da prova. Q79: ordem N₂, Ar, O₂ por ponto de ebulição, certa. Q66: o "20 cm" da figura é
+  centro-ponta do braço, então o binário de 40 cm da ficha está certo.
+- **Reaplicação D2 (`2013_reaplicacao_D2_CD6`, 95 fichas): revisada, nada a corrigir.** Sem habilidade do INEP;
+  auditor 0. Lidas 15: sorteadas Q94-espanhol (e a Q94-inglês junto), 129, 135, 137, 140, 143, 151, 159; pontos da
+  sessão de fichas Q112 (a ficha não cita o livro "Mensagens"), Q161 (70% + 15% de 400 000 = 340 000, gráfico visto),
+  Q163 (a ficha admite que a cabeça é curva fechada; gabarito oficial mantido), Q166 (figura vista: as 4 faixas entre
+  o quadrado ABCD e os arcos são a menor área), Q177 (os "¿" da figura são as fichas; contagem 1, 2, 4 e fórmula
+  n(n+1)/2 + n(n+1) conferidas: 360), Q180 (N = 120 × 150 ÷ 100 = 180). Gráficos das Q140 e Q143 vistos e contas refeitas.
+- **2013 concluído (22/12):** 4 provas, 370 fichas, 52 lidas, **nenhum ajuste pedido**. Nada publicado.
 
 ## Pontos a conferir relatados nas revisões (não resolvidos; as fichas já registram)
 

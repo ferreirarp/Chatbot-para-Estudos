@@ -59,8 +59,22 @@
   Q163 (o gabarito "arcos e segmentos" ignora que a cabeça é uma circunferência inteira; a ficha não discute isso) e
   Q166 (resposta por comparação de áreas, sem conta). Frase padrão em 161 C, 164 B, 167 C e E, 169 C, 170 D e E.
   Verificador: 5554 fichas, 0 erro. **85 de 95.**
-- **Próximo lote exato:** 2013 reaplicação D2, lote 9 (Q171-180, último), arquivo
-  `scripts/fichas_enem/r2013rea_D2_lote09_Q171_180.py`; endereços na lista acima.
+  Lote 9 (Q171-180, `r2013rea_D2_lote09_Q171_180.py`; Matemática; figuras das Q175, Q177 e Q179 vistas; página 30
+  do PDF vista): **Firecrawl esgotado** (4 créditos): abertas só as páginas das Q173, Q175, Q178 e Q179 (letras iguais
+  ao gabarito); **Q171, Q172, Q174, Q176, Q177 e Q180 com `sem_letra`** (respostas refeitas aqui e iguais ao gabarito;
+  a busca do WebSearch mostrou só um resumo da Q171 com R$ 774,40, que não conta como letra vista). Para a revisão:
+  **Q177**, as fichas da figura aparecem como "¿" no bloco do banco e no PDF renderizado aqui (pode ser fonte do PDF;
+  a contagem não muda; a ficha do professor avisa); **Q180**, o enunciado chama n₂ de "marcados na segunda
+  amostragem" (são os capturados; a ficha do professor explica); **Q175**, a linha "Não classificado" tem proporção
+  menor (0,09%), mas não é atividade; **Q173**, passo "v = 60 – (P/2)" no comentário do Descomplica. Verificador:
+  5564 fichas, 0 erro. **95 de 95: 2013 reaplicação D2 concluída (22/12).**
+- **2013 completo** (regular D1 e D2, reaplicação D1 e D2). **Próximo passo:** 2012 (ordem em `docs/plano.md`),
+  começando pela regular D1 (`2012/regular_D1_CD1`, liberada em `provas_liberadas.txt`); ainda não há fichas de 2012.
+  Antes: criar o comum da prova (como `r2013rea_D2_comum.py`) e a lista de links do Descomplica. O Firecrawl está sem
+  créditos: sem ele, as fichas saem com `sem_letra`, ou é preciso esperar a recarga. **Decisão da Roberta (22/12):
+  esperar a recarga do Firecrawl antes de começar 2012.** Ao retomar: conferir se há créditos (um scrape de teste) e,
+  se houver, as 6 fichas `sem_letra` do lote 9 da 2013 reaplicação D2 (Q171, Q172, Q174, Q176, Q177, Q180) podem ter
+  a letra conferida e o `sem_letra` retirado.
 - **Questões com dúvida (2013 reaplicação D1):**
   - Q59: a página do Descomplica diz B no texto e 288/A no dado estruturado; a conta refeita dá B (gabarito).
   - Q79: página de resolução não achada em duas buscas; ficha sem link de resolução, resposta refeita (E).

@@ -7,8 +7,19 @@ Q49-50, 2002 Q10-11, Q31-32, Q41-42, Q60-61, 2003 Q20-21; detalhes no 1º item d
 **Sessão de 21-22/12 encerrada.** Pedido da correção de 21/12 (1998-2008 e 2010) feito e enviado (consertos 1-8,
 último commit 9bed04d). Nada em andamento, nada sem commit. Próximo passo da back: só quando a Roberta escolher um item
 de "Pendências abertas" (abaixo) ou chegar pedido novo. Verificador: 586 pendências (22/12).
-**22/12 (nova sessão back): escala de notas do `importar_microdados.py`: conserto feito no código; falta rodar a 2016
-e conferir** (seção "Escala de notas" abaixo). Verificador: 586 antes e depois.
+**22/12, sessão nova (pedido da download): escala de notas do `importar_microdados.py`: ENCERRADO.** Nada em
+andamento, nada sem commit (último commit 460de26). Detalhes na seção "Escala de notas" abaixo. Em resumo:
+- Conserto: o script reaproveita a escala gravada de cada área e nunca apaga uma área (`--refazer-escala` força o
+  cálculo; se falhar, fica a antiga). Rodado na 2016: só `2016_segunda_D1_CD2.json` mudou (45 notas de CN).
+- Achado: a 2016 2ª aplic. D1 Q52 ("Anulado" no PDF) foi contada pelo Inep com gabarito A. Aviso deixado em
+  `correcao.md` (item 7); decisão da Roberta: só avisar, o script não muda.
+- Escalas que faltam (2011 CN, 2013 MT, 2017 CH/CN/MT, 2018 CN, 2019 MT): diagnóstico e investigação extra sem
+  conserto possível (parâmetros publicados não reproduzem as notas). **Decisão da Roberta: ficam sem nota
+  equivalente**; motivo no código (`SEM_ESCALA`) e no campo `sem_escala` dos arquivos de escala. Rascunho de pedido ao
+  Inep (`docs/status/pedido-inep-parametros.md`) guardado, sem uso.
+- Pedido à front registrado em `problemas-front-back.md` (Front, 22/12): trocar a mensagem "Ainda não calibrada" nessas
+  ~620 questões. A Roberta decide quando.
+- Verificador: 586 antes e depois. Próximo passo da back: nenhum; só quando chegar pedido novo.
 
 **PEDIDO DE 21/12 ATENDIDO (22/12/2026), pronto por ano** (detalhes nos consertos 1-8 abaixo; a correção confere e
 libera):
@@ -179,10 +190,21 @@ ao fim de cada pedido, sem trabalho novo sem o sim dela.
 inteiras numa imagem só, por ser defeito em 3+ questões de um ano ainda em correção).
 
 ## Escala de notas em `importar_microdados.py` (pedido da download, 21/12; análise de 22/12, código NÃO mudado)
-**Situação (22/12):** conserto 1 FEITO no código (Roberta aprovou): `importar()` reaproveita cada área de
-`N_escala_notas.json`, estima só as que faltam, nunca apaga área gravada; `--refazer-escala` força o cálculo e mantém a
-gravada se a nova falhar. Testado só que compila (sem microdados no contêiner, não rodado de ponta a ponta).
-**Falta:** rodar `--ano 2016` (baixa os microdados) e conferir o diff; esperando o sim da Roberta para o download.
+**Situação (22/12):** conserto 1 FEITO e rodado (Roberta aprovou). `importar()` reaproveita cada área de
+`N_escala_notas.json`, estima só as que faltam e nunca apaga área gravada; `--refazer-escala` força o cálculo e mantém
+a gravada se a nova falhar. `--ano 2016` rodado: as 4 áreas reaproveitadas; mudou só
+`2016_segunda_D1_CD2.json` (45 `nota_equivalente` de CN preenchidas + `validacao_escala` CN). `segunda_D2_CD7.json`
+mudou só no 3º decimal do `erro_maximo` da validação e foi restaurado com `git checkout`; regular, escala e matriz iguais.
+**Causa dos erros de CN da 2ª aplic. (confirmada nos microdados, teste só de leitura):** a D1 Q52 (posição 97 no
+`ITENS_PROVA`, item 29265, gabarito "X", `IN_ITEM_ABAN` 0) foi contada pelo Inep **com gabarito A**. Com A, a escala
+da regular reproduz as notas dos 300 candidatos testados (erro máx 0,051, nenhum acima de 1 ponto); tirando a questão,
+289 de 300 erram até 7,3 pontos; contando certa para todos, 216. Portanto a escala está certa e as notas equivalentes
+gravadas valem. A `validacao_escala` CN do arquivo (348 de 360 acima de 1 ponto) reflete só o jeito como o script trata
+o "X" ao conferir candidatos; não afeta nenhuma nota gravada.
+**Em aberto (decisão da Roberta):** (a) o script continua tratando "X" como fora do cálculo na conferência; ensinar
+"anulada no PDF, contada com A pelo Inep" só serve para a conferência ficar limpa; (b) a download marcou a Q52 como
+`anulada: true`, sem gabarito; o Inep pontuou com A. **Decisão da Roberta (22/12): só avisar; script não muda.**
+Aviso registrado em `correcao.md` (item 7 da lista "Pela metade").
 
 **Por que a escala é refeita e descartada (lido no código):**
 - A cada `--ano N`, `importar()` junta os códigos de prova de **todos** os arquivos do ano (regular, reaplicação,
@@ -228,7 +250,43 @@ reaproveitada de `2016_escala_notas.json`; os arquivos da regular são regravado
 `2016_escala_notas.json`, `2016_regular_*` ou `data/matrizes/enem2009.json` mudados, desfazer com `git checkout` desses
 arquivos e não gravar.
 
+**Escalas que faltam (2011 CN, 2013 MT, 2017 CH/CN/MT, 2018 CN, 2019 MT): diagnóstico de 22/12, só leitura.**
+Saída em `docs/status/listas/diagnostico_escalas_faltantes_2026-12-22.txt`. Resultado:
+- Não é mistura de provas: só com a prova regular a escala também falha (~95% dos candidatos com erro > 1 ponto;
+  erro mediano de 8 a 43 pontos, máximo de 50 a 180). A reaplicação nem tem candidatos na amostra.
+- Não é ordem das questões: o gabarito montado pelo `ITENS_PROVA` é igual ao `TX_GABARITO_<área>` de cada candidato.
+- Não é a constante D da TRI: com D = 1,7 fica pior; a área de controle (2016 CN) só bate com D = 1 (erro máx 0,1).
+- Não é questão "X" nem descartada (só 2011 CN tem 1 descartada; 2013, 2017 e 2018 CN não têm nenhuma).
+- Os parâmetros são os mesmos em todas as cores da mesma prova.
+- Conclusão (inferência): nesses anos e áreas, os parâmetros a, b, c publicados no `ITENS_PROVA` não são os usados
+  pelo Inep no cálculo da nota, ou o cálculo usou outro modelo. Não há conserto simples no script. Gravar uma escala
+  "aproximada" daria nota equivalente com erro de dezenas de pontos.
+- Recomendação: deixar `nota_equivalente: null` nessas áreas (como está). Nada gravado; código não mudado.
+- **Investigação extra (22/12, a pedido da Roberta, só leitura):** (1) tirar uma questão por vez não resolve
+  (2018 CN: erro mediano cai de 8,3 só para 4,4; 2017 CH: de 12,7 para 11,1) — o erro está espalhado, não em 1-2
+  questões; (2) parâmetros "redondos" (3 casas) não explicam (2017 CN, 2017 MT, 2018 CN e 2011 CN não têm nenhum);
+  (3) priori N(μ, σ) diferente de N(0, 1) não resolve (2018 CN: melhor mediana 6,7 com μ = -0,5 e σ = 0,85);
+  (4) nenhuma questão desses anos reaparece em outro ano do cache (2011, 2013, 2016-2019) para comparar parâmetros.
+- Contexto encontrado em busca (fonte: decisões da CMRI/CGU de 2022, gov.br/casacivil, decisões 112, 113 e 115/2022):
+  o Inep retirou os microdados de 2017-2019 para adaptá-los a um modelo simplificado, prometeu republicá-los depois
+  com os parâmetros dos itens, e negou ou adiou pedidos dos parâmetros a, b, c de 2017-2021 ("em testes e validação").
+  Isso é compatível (não prova) com parâmetros republicados diferentes dos usados no cálculo original; não explica
+  2011 CN e 2013 MT.
+- Recomendação mantida: deixar `nota_equivalente: null`. Caminhos restantes, mais caros: pedir os parâmetros ao Inep
+  (Lei de Acesso à Informação) ou reestimar os parâmetros a partir das respostas (projeto grande, fora do escopo).
+- **22/12 (decisão final da Roberta): ficam sem nota equivalente, sem pedido ao Inep.** O porquê está em comentário no
+  `importar_microdados.py` (`SEM_ESCALA`, com o erro mediano de cada área) e no campo novo `sem_escala` de
+  `2011/2013/2017/2018/2019_escala_notas.json` (gravado pela função `sem_escala_do_ano`, a mesma que o script usa;
+  `gerar_banco.py` só lê `areas`, então o banco não muda). O script não tenta estimar essas áreas, a não ser com
+  `--refazer-escala`. O rascunho `docs/status/pedido-inep-parametros.md` fica guardado, sem uso.
+- **22/12: a Roberta escolheu pedir ao Inep.** Rascunho pronto em `docs/status/pedido-inep-parametros.md` (ela envia
+  pelo Fala.BR). Quando chegar a resposta: rodar `--refazer-escala` com os parâmetros novos só nas áreas listadas.
+
 ## Pendências abertas da back (a Roberta decide a ordem)
+- **Pedidos da correção, 22/12 (reconferência de 2010), detalhes em `problemas-front-back.md` (Back, 22/12):** (1)
+  **gabarito marcado em verde** nas imagens de 2013 regular D1 (liberado) e da 2010 2ª aplicação (imagens inteiras e 3
+  recortes); (2) **2010: linha de texto virou figura no meio da frase** em reg. D1 Q053, Q067, Q073 e 2ª apl. D2 Q168.
+  Nenhuma dessas questões tem edição à mão em `edicoes.json`. Ao terminar, marcar "pronto" aqui.
 - **PEDIDO DA CORREÇÃO, 22/12 (a Roberta mandou fazer agora): texto comum sem rótulo que fica só na 1ª questão, 1998-2008.**
   Detalhes e lista em `problemas-front-back.md` (Back, item de 22/12) e `correcao.md` (registro 22/12, 2002). Casos
   conhecidos não consertados: 2002 Q011 (precisa do texto "Nativas do Brasil…", acima do nº 10), Q032 (texto e tabela
