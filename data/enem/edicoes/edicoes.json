@@ -19570,5 +19570,72 @@
     },
     "atualizado": "2026-12-22",
     "nota": "T52: (SO2) -> (SO₂), subscrito como no PDF"
+  },
+  "1999-regular-D1-CD1-Q037": {
+    "campos": {
+      "texto_base": "1999-regular-D1-CD1-T35"
+    },
+    "atualizado": "2026-12-22",
+    "nota": "Q037 'No diagrama estão representadas...': é o diagrama de energia do T35 (PDF p. 12)"
+  },
+  "1999-regular-D1-CD1-T35": {
+    "campos": {
+      "questoes": [
+        35,
+        36,
+        37
+      ]
+    },
+    "atualizado": "2026-12-22",
+    "nota": "T35 serve também à Q037"
+  },
+  "1999-regular-D1-CD1-T14": {
+    "campos": {
+      "blocos": [
+        {
+          "tipo": "texto",
+          "texto": "As informações abaixo foram extraídas do rótulo da água mineral de determinada fonte."
+        },
+        {
+          "tipo": "figura",
+          "imagem": "data/enem/1999/img/blocos/regular_D1_CD1_T14_f1.png",
+          "motivo": "figura"
+        },
+        {
+          "tipo": "texto",
+          "texto": "Indicadores ácido base são substâncias que em solução aquosa apresentam cores diferentes conforme o pH da solução.\nO quadro abaixo fornece as cores que alguns indicadores apresentam à temperatura de 25°C"
+        },
+        {
+          "tipo": "figura",
+          "imagem": "data/enem/1999/img/blocos/regular_D1_CD1_T14_f2.png",
+          "motivo": "figura"
+        }
+      ]
+    },
+    "atualizado": "2026-12-22",
+    "nota": "T14: 'pH⃗' -> 'pH' (seta sobrando da conversão; PDF p. 5)"
+  },
+  "1999-regular-D1-CD1-T24": {
+    "campos": {
+      "blocos": [
+        {
+          "tipo": "texto",
+          "texto": "José e Antônio viajarão em seus carros com as respectivas famílias para a cidade de Serra Branca. Com a intenção de\nseguir viagem juntos, combinam um encontro no marco inicial da rodovia, onde chegarão, de modo independente, entre\nmeio-dia e 1 hora da tarde. Entretanto, como não querem ficar muito tempo esperando um pelo outro, combinam que o\nprimeiro que chegar ao marco inicial esperará pelo outro, no máximo, meia hora; após esse tempo, seguirá viagem sozinho.\n\nChamando de x o horário de chegada de José e de y o horário de chegada de Antônio, e representando os pares (x;y) em\num sistema de eixos cartesianos, a região OPQR abaixo indicada corresponde ao conjunto de todas as possibilidades para\no par (x;y):"
+        },
+        {
+          "tipo": "figura",
+          "imagem": "data/enem/1999/img/blocos/regular_D1_CD1_T24_ed1.png",
+          "motivo": "figura"
+        }
+      ]
+    },
+    "atualizado": "2026-12-22",
+    "nota": "T24: parágrafo saiu da figura para texto ('ao lado' -> 'abaixo', pois o gráfico vem embaixo); figura só com o gráfico; fora os fios soltos f2 e f3"
+  },
+  "1999-regular-D1-CD1-Q041": {
+    "campos": {},
+    "imagem": "data/enem/1999/img/regular_D1_CD1_Q041_ed1.png",
+    "atualizado": "2026-12-22",
+    "nota": "Q041: imagem inteira refeita do PDF (p. 12); na extraída, 'Potência (MW)' e 'Sistema Hidrográfico' do cabeçalho da tabela saíam deslocados"
   }
 }

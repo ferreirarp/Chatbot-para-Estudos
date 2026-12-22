@@ -1,7 +1,7 @@
 # Situação: sessão correção (ENEM 2)
 
 ## RESUMO PARA RETOMAR (22/12/2026; ler antes de continuar)
-**Estado:** nada publicado (só com a revisão completa e o sim da Roberta). Verificador 22/12: 586 pendências (588 em 21/12). 1998 reconferida em 22/12. Liberados no banco: 2009 regular D1/D2 e
+**Estado:** nada publicado (só com a revisão completa e o sim da Roberta). Verificador 22/12: 586 pendências (588 em 21/12). 1998 e 1999 reconferidas em 22/12. Liberados no banco: 2009 regular D1/D2 e
 2011-2026. **Não liberados:** 1998-2008 e 2010 (4 cadernos), todos já conferidos uma vez. A back atendeu o pedido de
 21/12 (`back.md`, "PEDIDO DE 21/12 ATENDIDO", 22/12) e regravou a extração desses anos. O que sobrou para a back está em
 `problemas-front-back.md` (Back, item de 22/12). A sessão de consertos da back foi arquivada; não há resposta a esperar.
@@ -14,10 +14,10 @@
   2005 Q026 Q046; 2006 Q049; 2007 Q048; 2008 Q006). Não liberadas.
 
 **Pela metade / falta fazer (correção):**
-1. Reconferir 1998-2008 depois dos consertos da back (**1998 feita em 22/12**; falta 1999-2008) (extração regravada em 21-22/12: textos de apoio comuns,
+1. Reconferir 1998-2008 depois dos consertos da back (**1998 e 1999 feitas em 22/12**; falta 2000-2008) (extração regravada em 21-22/12: textos de apoio comuns,
    Symbol de 1999, pé das imagens, aspas, poemas, créditos). Edições à mão antigas continuam valendo.
 2. À mão, agora possível pelo `edicoes.json` (a back passou a aceitar id de texto de apoio e `"apagar": true`):
-   ~~1998 T31~~ (feito 22/12), 1999 T03 (1ª linha) e T24 (fios soltos); 2010 2ª apl. D2 Q9 →
+   ~~1998 T31, 1999 T03 e T24~~ (feitos 22/12); 2010 2ª apl. D2 Q9 →
    `"2010-reaplicacao-D2-CD7-Q009": {"apagar": true, "motivo": "..."}`; 2010 2ª apl. D1 T11 (2ª linha do título
    "NO BRASIL 1980-2008" no topo da figura).
 3. Decidir com a Roberta: 2001 Q016 (minha edição repete o gráfico que agora está no T16: apagar a edição?);
@@ -29,10 +29,10 @@
 5. Pedido da sessão de fichas (21/12), decisão da Roberta: 2014 3ª apl. D2 **Q148** (`2014-terceira-D2-CD6-Q148`)
    gabarito A (oficial) → **E** (só a malha E dá 1 quadrado O e 5 N); ao aplicar, marcar "pronto" aqui.
 
-**Próximo passo exato:** `git pull` e reconferir **1999** do mesmo jeito que 1998 (registro de 22/12 no fim): folha de
-contato das imagens inteiras (as 7 da Symbol regravadas: Q009 Q025 Q035 Q056 Q057, T03_f1, T14_f2), textos de apoio
-novos (T14 T20 T22 T26 T28 T32) e ligação questão → texto de apoio, `comparar_pdf.py 1999 1999` num banco temporário,
-depois T03 e T24 à mão. Ao fim: verificador, registro, commit e push, e parar para a Roberta dizer se segue.
+**Próximo passo exato:** `git pull` e reconferir **2000** do mesmo jeito que 1998 e 1999 (registros de 22/12 no fim):
+folha de contato das imagens inteiras (pé cortado consertado pela back, exceto Q047), textos de apoio novos (T11 T37 T39)
+e ligação questão → texto de apoio (Q012, Q038, Q040), aspas “ ” no lugar de "―"/"‖", `comparar_pdf.py 2000 2000` num
+banco temporário. Pendente com a Roberta (item 3): Q047. Ao fim: verificador, registro, commit e push, e parar.
 
 **Para conferir um ano não liberado:** acrescentar `<ano>/<arquivo>` em `data/enem/provas_liberadas.txt`, rodar
 `python3 scripts/gerar_banco.py` e o comparador; antes do commit, `git checkout data/enem/provas_liberadas.txt
@@ -192,3 +192,14 @@ Sugestão à redação (não bloqueia): 2001, `descricao` do texto 1 — "pousa 
   ao PDF); **T52** "(SO2)" → "(SO₂)" (único índice químico sem subscrito em 1998). `checar.py 1998`: só Q029 "≈" (imagem,
   igual ao PDF). Verificador: 586 antes e depois. Não testado na página (só no banco gerado). Obs.: o banco do
   repositório está desatualizado em relação à classificação de 2013 (outra área); restaurado, não gerado por mim.
+- 22/12: **1999 reconferida depois dos consertos da back (não liberada).** Banco temporário com 1999; `comparar_pdf.py
+  1999 1999`: só textos de apoio fora da janela e rótulos de gráfico no texto escondido. 61 imagens inteiras vistas em
+  folhas de contato: completas, sem fio no pé; símbolos Symbol certos (Q009 →, Q014/Q025 ≤, Q035/Q057 ×, Q056 setas).
+  Figuras dos textos de apoio certas (T14 T26 T32 T35; o traço vertical do T32 e o "plantas" cortado do T35 estão no
+  PDF). T03 igual ao PDF. Corrigido em `edicoes.json` (data 2026-12-22): **Q041** imagem inteira refeita do PDF
+  (`regular_D1_CD1_Q041_ed1.png`, chave `imagem` da edição; o cabeçalho "Potência (MW)" e "Sistema Hidrográfico" da
+  tabela saía deslocado desde a 1ª extração, não visto em 21/12); **Q037** ligada ao **T35** ("No diagrama estão
+  representadas...") e T35 `questoes` 35-37; **T14** "pH⃗" → "pH" (único caso em 1998-2008; nos outros anos é vetor);
+  **T24** parágrafo de José e Antônio como texto ("ao lado" → "abaixo") e figura só com o gráfico
+  (`blocos/regular_D1_CD1_T24_ed1.png`), sem os fios soltos f2/f3. `checar.py 1999`: nada. Verificador: 586 antes e
+  depois. Não testado na página.
