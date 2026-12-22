@@ -24,7 +24,7 @@ página) está no git: `git show 3e3fe00:docs/status/revisao.md`.
     corrigido. Não publicado.
   - **2014 revisado** (6 provas, 22/12; 4 ajustes pedidos; falta só a Q148 da 3ª D2, que espera correção e ficha;
     seção própria abaixo).
-  - **2013 em revisão** (regular D1 feita em 22/12). Ainda não revisadas: 2009-2012 e 1998-2008.
+  - **2013 em revisão** (regular D1 e D2 feitas em 22/12). Ainda não revisadas: 2009-2012 e 1998-2008.
 - **Publicar:** só depois da revisão completa e com o sim da Roberta (CLAUDE.md). Nada desta sessão foi
   publicado desde 14/12 (página versão 76). O que espera o sim: as 4 provas acima, 2015 inteiro e os 43
   comentários de redação (a página ainda não tem tela de redação).
@@ -154,6 +154,11 @@ de ela terminar).
   argumento certo). Lidas 13 (Q7, 15, 20, 37, 43, 44, 50, 52, 55, 58, 66, 74, 89). Figuras vistas: Q55 (5 gráficos),
   Q58 (5 estruturas: posições e cis/trans conferidas), Q66 (montagens P e Q). Q43: o banco diz "sudeste da Bahia"
   e o PDF do INEP também (conferido); nada a corrigir no banco.
+- **Regular D2 (`2013_regular_D2_CD7`, 95 fichas): revisada, nada a corrigir.** Auditor: 15 "ligacao", quase todas
+  em matemática (alarme falso conhecido; lidas Q92-inglês, 140, 143, 151, 159: certas). Lidas 13 (Q92-inglês,
+  94-espanhol, 129, 133, 135, 137, 140, 143, 151, 153, 159, 169). Contas refeitas: Q137 (140 ÷ 10 = 14; 120 ÷ 8 =
+  15), Q140 (preço B ÷ 0,9), Q143 (16 cm × 250 m × 2 × 5 = 40 km), Q159, Q169 (C(n,6): 250, 291, 346, 336, 420).
+  Figuras vistas: Q135, Q137, Q140, Q143, Q151 (as 5 alternativas).
 
 ## Pontos a conferir relatados nas revisões (não resolvidos; as fichas já registram)
 
