@@ -7,8 +7,8 @@ Q49-50, 2002 Q10-11, Q31-32, Q41-42, Q60-61, 2003 Q20-21; detalhes no 1º item d
 **Sessão de 21-22/12 encerrada.** Pedido da correção de 21/12 (1998-2008 e 2010) feito e enviado (consertos 1-8,
 último commit 9bed04d). Nada em andamento, nada sem commit. Próximo passo da back: só quando a Roberta escolher um item
 de "Pendências abertas" (abaixo) ou chegar pedido novo. Verificador: 586 pendências (22/12).
-**22/12 (nova sessão back): escala de notas do `importar_microdados.py`: conserto feito no código; falta rodar a 2016
-e conferir** (seção "Escala de notas" abaixo). Verificador: 586 antes e depois.
+**22/12 (nova sessão back): escala de notas do `importar_microdados.py`: conserto feito e rodado na 2016 (CN da 2ª aplic.
+D1 preenchida)** (seção "Escala de notas" abaixo). Verificador: 586 antes e depois.
 
 **PEDIDO DE 21/12 ATENDIDO (22/12/2026), pronto por ano** (detalhes nos consertos 1-8 abaixo; a correção confere e
 libera):
@@ -179,10 +179,20 @@ ao fim de cada pedido, sem trabalho novo sem o sim dela.
 inteiras numa imagem só, por ser defeito em 3+ questões de um ano ainda em correção).
 
 ## Escala de notas em `importar_microdados.py` (pedido da download, 21/12; análise de 22/12, código NÃO mudado)
-**Situação (22/12):** conserto 1 FEITO no código (Roberta aprovou): `importar()` reaproveita cada área de
-`N_escala_notas.json`, estima só as que faltam, nunca apaga área gravada; `--refazer-escala` força o cálculo e mantém a
-gravada se a nova falhar. Testado só que compila (sem microdados no contêiner, não rodado de ponta a ponta).
-**Falta:** rodar `--ano 2016` (baixa os microdados) e conferir o diff; esperando o sim da Roberta para o download.
+**Situação (22/12):** conserto 1 FEITO e rodado (Roberta aprovou). `importar()` reaproveita cada área de
+`N_escala_notas.json`, estima só as que faltam e nunca apaga área gravada; `--refazer-escala` força o cálculo e mantém
+a gravada se a nova falhar. `--ano 2016` rodado: as 4 áreas reaproveitadas; mudou só
+`2016_segunda_D1_CD2.json` (45 `nota_equivalente` de CN preenchidas + `validacao_escala` CN). `segunda_D2_CD7.json`
+mudou só no 3º decimal do `erro_maximo` da validação e foi restaurado com `git checkout`; regular, escala e matriz iguais.
+**Causa dos erros de CN da 2ª aplic. (confirmada nos microdados, teste só de leitura):** a D1 Q52 (posição 97 no
+`ITENS_PROVA`, item 29265, gabarito "X", `IN_ITEM_ABAN` 0) foi contada pelo Inep **com gabarito A**. Com A, a escala
+da regular reproduz as notas dos 300 candidatos testados (erro máx 0,051, nenhum acima de 1 ponto); tirando a questão,
+289 de 300 erram até 7,3 pontos; contando certa para todos, 216. Portanto a escala está certa e as notas equivalentes
+gravadas valem. A `validacao_escala` CN do arquivo (348 de 360 acima de 1 ponto) reflete só o jeito como o script trata
+o "X" ao conferir candidatos; não afeta nenhuma nota gravada.
+**Em aberto (decisão da Roberta):** (a) o script continua tratando "X" como fora do cálculo na conferência; ensinar
+"anulada no PDF, contada com A pelo Inep" só serve para a conferência ficar limpa; (b) a download marcou a Q52 como
+`anulada: true`, sem gabarito; o Inep pontuou com A. Não mudei nada disso.
 
 **Por que a escala é refeita e descartada (lido no código):**
 - A cada `--ano N`, `importar()` junta os códigos de prova de **todos** os arquivos do ano (regular, reaplicação,
