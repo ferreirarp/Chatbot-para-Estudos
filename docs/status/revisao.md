@@ -143,6 +143,9 @@ fichas pediu para olhar primeiro (`docs/status/fichas.md`, "Para a revisão olha
 - **2014 concluído (22/12):** 6 provas, 554 fichas, 67 lidas. Ajustes pedidos à sessão de fichas: 3 (reg. D1 Q55,
   reg. D2 Q141, reap. D1 Q41). À sessão de correção: 1 (3ª D1 Q52, alternativa E). Pendente fora desta área: a Q148 da
   3ª D2 (gabarito A → E na correção; depois a ficha; depois revisar só ela). Nada publicado.
+- **Conferência dos ajustes de 2014 (22/12, depois da revisão):** nenhum aplicado ainda. Reg. D1 Q55 B, reg. D2
+  Q141 B e reap. D1 Q41 (atualidade) seguem como antes, sem "pronto" em `fichas.md`; 3ª D1 Q52 E segue "I Al ₃" no
+  banco, sem "pronto" em `correcao.md`. Conferir de novo quando as duas áreas marcarem "pronto".
 
 ## Revisão das fichas de 2013 (iniciada em 22/12/2026)
 
