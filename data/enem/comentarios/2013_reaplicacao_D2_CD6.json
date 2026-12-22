@@ -2858,5 +2858,525 @@
    "https://descomplica.com.br/gabarito-enem/questoes/2013-segunda-aplicacao/segundo-dia/o-grafico-mostra-o-numero-de-pessoas-que-acessaram-internet-no-brasil-em-qualquer-ambiente/",
    "https://descomplica.com.br/gabarito-enem/questoes/2013-segunda-aplicacao/segundo-dia"
   ]
+ },
+ "141": {
+  "enunciado": "Um fabricante quer trocar as latas cilíndricas de **350 mL** por latas com metade do volume, **175 mL**. A figura mostra a lata de 350 mL com altura h e raio r, e a nova lata com altura **h/2** e raio r'.\n\nA pergunta: qual é a relação entre o raio r' da lata de 175 mL e o raio r da lata de 350 mL?",
+  "correta": "1. Volume do cilindro = π · raio² · altura. Lata grande: V = π r² h.\n2. Lata nova: V' = π (r')² · h/2. Ela deve ter metade do volume: π (r')² · h/2 = π r² h / 2.\n3. Cancelando π e h/2 dos dois lados: (r')² = r², logo **r' = r**. A metade da altura já basta para reduzir o volume à metade. Resposta **C**.",
+  "distratores": {
+   "A": "Com r' = √r, a igualdade (r')² = r² não vale; a relação nem é coerente com as unidades de medida.",
+   "B": "Se o raio também caísse à metade, o volume ficaria com 1/8 do original (1/4 pelo raio × 1/2 pela altura), cerca de 44 mL.",
+   "D": "Com r' = 2r e altura h/2, o volume dobraria (4 × 1/2 = 2): seriam 700 mL, não 175 mL.",
+   "E": "∛2 é um número fixo, que nem depende de r; não pode ser a relação entre os dois raios."
+  },
+  "dica": "Escreva o volume das duas latas. Se a altura já caiu à metade, o que precisa acontecer com o raio para o volume cair só à metade?",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 141 do 2º dia do ENEM 2013, 2ª aplicação (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2013-segunda-aplicacao/segundo-dia/um-fabricante-de-bebidas-numa-jogada-de-marketing-quer-lancar-no-mercado-novas-embalagens-de-latas/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos geométricos",
+    "topico": "comprimentos, áreas e volumes",
+    "subtopico": "Volume do cilindro"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos geométricos",
+    "topico": "características das figuras geométricas planas e espaciais",
+    "subtopico": "Cilindro: raio e altura"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** relacionar as dimensões de dois cilindros a partir da razão entre seus volumes.\n\n**O que facilita:** a figura já mostra a altura h/2, e a equação fica simples depois de cancelar os termos comuns.\n\n**O que dificulta:** muitos alunos acham que, se o volume cai à metade, todas as medidas devem diminuir; B atrai quem divide também o raio.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.",
+   "em_sala": "Peça que os alunos calculem o volume de latas reais (medindo raio e altura) e testem o que acontece ao dobrar ou dividir cada medida.",
+   "atualidades": "Embalagens menores de bebidas são vendidas como opção de porção individual.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 141 do 2º dia do ENEM 2013, 2ª aplicação (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2013-segunda-aplicacao/segundo-dia/um-fabricante-de-bebidas-numa-jogada-de-marketing-quer-lancar-no-mercado-novas-embalagens-de-latas/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2013-segunda-aplicacao/segundo-dia/um-fabricante-de-bebidas-numa-jogada-de-marketing-quer-lancar-no-mercado-novas-embalagens-de-latas/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2013-segunda-aplicacao/segundo-dia"
+  ]
+ },
+ "142": {
+  "enunciado": "Um quarto retangular de 4 m × 5 m tem duas camas com as cabeceiras encostadas na parede de **5 m**. Cada cama tem **1,2 m** de largura e fica a **0,4 m** da parede lateral. A escrivaninha vai entre as camas, com **0,4 m** de distância de cada cama para circulação.\n\nA pergunta: qual é a largura máxima da escrivaninha?",
+  "correta": "Ao longo da parede de 5 m, somam-se: 0,4 (parede–cama) + 1,2 (cama) + 0,4 (circulação) + **x** (escrivaninha) + 0,4 (circulação) + 1,2 (cama) + 0,4 (cama–parede) = 5.\n\n4 + x = 5, logo **x = 1,0 m**. Resposta **B**.",
+  "distratores": {
+   "A": "0,8 m sai de usar a parede de 4 m: 4 − 2,4 (camas) − 0,8 (só as duas circulações da escrivaninha) = 0,8.",
+   "C": "1,4 m sai de descontar só três espaços de 0,4 m: 5 − 2,4 − 1,2 = 1,4.",
+   "D": "1,6 m sai de usar a parede de 4 m e descontar só as camas: 4 − 2,4 = 1,6.",
+   "E": "1,8 m esquece os 0,4 m de circulação entre a escrivaninha e as camas: 5 − 2,4 − 0,8 = 1,8."
+  },
+  "dica": "Faça uma lista de todas as medidas na parede de 5 m, da esquerda para a direita. Quantos espaços de 0,4 m existem?",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 142 do 2º dia do ENEM 2013, 2ª aplicação (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2013-segunda-aplicacao/segundo-dia/uma-dona-de-casa-pretende-comprar-uma-escrivaninha-para-colocar-entre-duas-camas-quarto/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos geométricos",
+    "topico": "comprimentos, áreas e volumes",
+    "subtopico": "Soma de comprimentos em planta"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos algébricos",
+    "topico": "equações e inequações",
+    "subtopico": "Equação do 1º grau"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** montar uma equação com medidas de uma planta baixa, incluindo os espaços de circulação.\n\n**O que facilita:** todas as medidas estão no esboço ou no enunciado, e a equação é do 1º grau.\n\n**O que dificulta:** o esboço mostra só dois dos quatro espaços de 0,4 m; os outros dois (entre escrivaninha e camas) estão apenas no texto.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.",
+   "em_sala": "Peça que os alunos meçam a sala de aula e planejem onde caberia um móvel novo, respeitando espaços de circulação.",
+   "atualidades": "Plantas baixas e simuladores digitais de móveis ajudam a planejar ambientes antes de comprar.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 142 do 2º dia do ENEM 2013, 2ª aplicação (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2013-segunda-aplicacao/segundo-dia/uma-dona-de-casa-pretende-comprar-uma-escrivaninha-para-colocar-entre-duas-camas-quarto/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2013-segunda-aplicacao/segundo-dia/uma-dona-de-casa-pretende-comprar-uma-escrivaninha-para-colocar-entre-duas-camas-quarto/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2013-segunda-aplicacao/segundo-dia"
+  ]
+ },
+ "143": {
+  "enunciado": "Gráfico da produção brasileira de trigo (Globo Rural, 2009), em milhões de toneladas: 2005/06: 4,87; 2006/07: 2,44; 2007/08: 4,09; 2008/09: 6,01; 2009/10: 5,4.\n\nA pergunta: qual é a média da produção de 2005/06 a 2009/10?",
+  "correta": "1. Somar as cinco safras: 4,87 + 2,44 + 4,09 + 6,01 + 5,4 = **22,81**.\n2. Dividir pelo número de safras: 22,81 ÷ 5 = **4,562**.\n3. Aproximadamente **4,56** milhões de toneladas. Resposta **C**.",
+  "distratores": {
+   "A": "4,87 é a produção de 2005/06; também é o valor do meio quando as safras são postas em ordem crescente, não a média.",
+   "B": "Não identificamos a conta que leva a esse valor com os dados do enunciado.",
+   "D": "Não identificamos a conta que leva a esse valor com os dados do enunciado.",
+   "E": "4,09 é a produção de 2007/08, a safra do meio do gráfico, não a média."
+  },
+  "dica": "Quantas safras há no gráfico? Some todas e divida por esse número.",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 143 do 2º dia do ENEM 2013, 2ª aplicação (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2013-segunda-aplicacao/segundo-dia/media-da-producao-brasileira-de-trigo-de-2005-06-2009-10/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos de estatística e probabilidade",
+    "topico": "medidas de tendência central (médias, moda e mediana)",
+    "subtopico": "Média aritmética"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos de estatística e probabilidade",
+    "topico": "representação e análise de dados",
+    "subtopico": "Leitura de gráfico de colunas"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** calcular a média aritmética de dados lidos num gráfico de colunas.\n\n**O que facilita:** os valores estão escritos sobre as colunas.\n\n**O que dificulta:** a soma de cinco decimais exige atenção; A e E são valores do próprio gráfico e atraem quem não faz a conta.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.",
+   "em_sala": "Peça que os alunos calculem também o valor do meio dos dados em ordem e comparem com a média, discutindo por que são diferentes.",
+   "atualidades": "Estimativas de safra de grãos são divulgadas periodicamente por órgãos públicos e usadas no planejamento agrícola.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 143 do 2º dia do ENEM 2013, 2ª aplicação (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2013-segunda-aplicacao/segundo-dia/media-da-producao-brasileira-de-trigo-de-2005-06-2009-10/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2013-segunda-aplicacao/segundo-dia/media-da-producao-brasileira-de-trigo-de-2005-06-2009-10/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2013-segunda-aplicacao/segundo-dia"
+  ]
+ },
+ "144": {
+  "enunciado": "Luíza vai pintar os cabelos dela e os da mãe com as cores B e C. Para a mãe (muitos fios brancos), a proporção C : B é de **1 para 3**, e são necessários **60 g** de tintura. Para Luíza (poucos fios brancos), a proporção é de **3 partes de C para 1 de B**, e são necessários **120 g**.\n\nA pergunta: quantos gramas da cor B Luíza deve comprar para as duas?",
+  "correta": "1. Mãe: 1 + 3 = 4 partes; 60 ÷ 4 = 15 g por parte. Cor B = 3 partes = **45 g**.\n2. Luíza: 3 + 1 = 4 partes; 120 ÷ 4 = 30 g por parte. Cor B = 1 parte = **30 g**.\n3. Total da cor B: 45 + 30 = **75 g**. Resposta **B**.",
+  "distratores": {
+   "A": "60 g é a tintura inteira da mãe, não a quantidade da cor B.",
+   "C": "90 g é a quantidade da cor C para Luíza (3 × 30), não da cor B.",
+   "D": "105 g é o total da cor C (15 + 90), trocando as cores.",
+   "E": "180 g é a soma das duas tinturas (60 + 120), com as duas cores juntas."
+  },
+  "dica": "Em cada mistura, quantas partes há no total? Quanto vale cada parte, em gramas?",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 144 do 2º dia do ENEM 2013, 2ª aplicação (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2013-segunda-aplicacao/segundo-dia/6670/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "razões e proporções",
+    "subtopico": "Divisão em partes proporcionais"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "operações em conjuntos numéricos (naturais, inteiros, racionais e reais)",
+    "subtopico": "Problema com várias etapas"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** dividir quantidades em partes proporcionais e combinar dois resultados.\n\n**O que facilita:** os números são redondos (60 ÷ 4 e 120 ÷ 4).\n\n**O que dificulta:** as proporções são invertidas entre mãe e filha, e é comum trocar as cores; D é exatamente o total da cor C.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.",
+   "em_sala": "Peça que os alunos resolvam o problema com uma tabela (pessoa, partes de B, partes de C, gramas) antes de fazer as contas.",
+   "atualidades": "Embalagens de tinturas de cabelo trazem instruções sobre como misturar os produtos.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 144 do 2º dia do ENEM 2013, 2ª aplicação (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2013-segunda-aplicacao/segundo-dia/6670/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2013-segunda-aplicacao/segundo-dia/6670/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2013-segunda-aplicacao/segundo-dia"
+  ]
+ },
+ "145": {
+  "enunciado": "Uma agência de modelos usa a proporção áurea, Φ = 1,618..., como critério de beleza. Mede no rosto: M1 (largura na altura dos olhos), M2 (largura do nariz) e M3 (largura da boca), e espera que M1/M3 e M3/M2 se aproximem de Φ. Medidas: I: M1 = 11, M2 = 5,5, M3 = 7. II: 10,5; 4,5; 6,5. III: 11,5; 3,5; 6,5. IV: 10; 4; 6,5. V: **10,5; 4; 6,5** (em cm).\n\nA pergunta: qual candidata foi escolhida?",
+  "correta": "Calcular as duas razões de cada candidata:\n- I: 11 ÷ 7 ≈ 1,57 e 7 ÷ 5,5 ≈ 1,27.\n- II: 10,5 ÷ 6,5 ≈ 1,615 e 6,5 ÷ 4,5 ≈ 1,44.\n- III: 11,5 ÷ 6,5 ≈ 1,77 e 6,5 ÷ 3,5 ≈ 1,86.\n- IV: 10 ÷ 6,5 ≈ 1,54 e 6,5 ÷ 4 = 1,625.\n- **V: 10,5 ÷ 6,5 ≈ 1,615 e 6,5 ÷ 4 = 1,625.**\nSó a candidata V tem as **duas** razões próximas de 1,618. Resposta **E**.",
+  "distratores": {
+   "A": "A candidata I tem razões 1,57 e 1,27; a segunda está longe de 1,618.",
+   "B": "A candidata II acerta a primeira razão (≈ 1,615), mas a segunda dá 1,44.",
+   "C": "A candidata III tem as duas razões acima de 1,75.",
+   "D": "A candidata IV acerta a segunda razão (1,625), mas a primeira dá 1,54."
+  },
+  "dica": "São duas razões para cada candidata. Alguma delas tem as duas perto de 1,618?",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 145 do 2º dia do ENEM 2013, 2ª aplicação (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2013-segunda-aplicacao/segundo-dia/estudos-revelam-que-independentemente-de-etnia-idade-e-condicao-social-pessoas-tem-padroes/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "razões e proporções",
+    "subtopico": "Razão áurea"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "operações em conjuntos numéricos (naturais, inteiros, racionais e reais)",
+    "subtopico": "Divisão com decimais e comparação"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** calcular razões e compará-las com um valor de referência.\n\n**O que facilita:** as candidatas II, IV e V têm medidas parecidas, e basta testar as duas razões.\n\n**O que dificulta:** a figura da prova escreve a segunda razão como M3/M5, mas a medida dada é M2; o aluno precisa entender que a razão é M3/M2. B e D acertam só uma das razões.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\nNa figura da prova, a fórmula traz \"M5\" no lugar de \"M2\"; vale avisar a turma antes da resolução.",
+   "em_sala": "Peça que os alunos discutam se uma fórmula matemática pode medir beleza e como os padrões de beleza variam entre culturas e épocas.",
+   "atualidades": "A ligação entre proporção áurea e beleza é muito divulgada, mas é tema de debate, e padrões de beleza mudam com o tempo e a cultura.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 145 do 2º dia do ENEM 2013, 2ª aplicação (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2013-segunda-aplicacao/segundo-dia/estudos-revelam-que-independentemente-de-etnia-idade-e-condicao-social-pessoas-tem-padroes/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2013-segunda-aplicacao/segundo-dia/estudos-revelam-que-independentemente-de-etnia-idade-e-condicao-social-pessoas-tem-padroes/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2013-segunda-aplicacao/segundo-dia"
+  ]
+ },
+ "146": {
+  "enunciado": "A logomarca é o quadrado AEFG. No lado AE, AB = BC = CD = DE. Todos os ângulos agudos da figura medem 45°. No centro há um quadrado branco com vértices nos pontos médios dos lados (como C); nos quatro cantos há triângulos cinza; entre eles, faixas pretas. Pintar as partes cinza de todas as logomarcas custou **R$ 320,00**, e as três tintas têm o mesmo preço.\n\nA pergunta: quanto custará pintar as partes pretas e as partes brancas?",
+  "correta": "Chame AB = 1, então o lado do quadrado é 4 e a área total é **16**.\n1. **Branco:** o quadrado com vértices nos pontos médios dos lados tem metade da área: **8**.\n2. **Cinza:** em cada canto há um triângulo retângulo com catetos 1 (por exemplo, A, B e o ponto a 1 unidade de A no lado AG): área 1/2. Quatro cantos: **2**.\n3. **Preto:** 16 − 8 − 2 = **6**.\nO cinza (área 2) custou R$ 320,00, então cada unidade de área custa R$ 160,00. Preto: 6 × 160 = **R$ 960,00**; branco: 8 × 160 = **R$ 1 280,00**. Resposta **C**.",
+  "distratores": {
+   "A": "Não identificamos a conta que leva a esse valor com os dados do enunciado.",
+   "B": "Não identificamos a conta que leva a esse valor com os dados do enunciado.",
+   "D": "R$ 1 280,00 é o custo do branco, e R$ 2 240,00 é o total menos o cinza (2 560 − 320): mistura as partes.",
+   "E": "R$ 2 240,00 é o total menos o cinza, e R$ 2 560,00 é o custo da logomarca inteira."
+  },
+  "dica": "Tome AB = 1. Qual é a área do quadrado todo? Que fração dela é branca? E cinza?",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 146 do 2º dia do ENEM 2013, 2ª aplicação (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2013-segunda-aplicacao/segundo-dia/logomarca-de-uma-empresa-de-computacao-e-um-quadrado-aefg-com-partes-pintadas/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos geométricos",
+    "topico": "comprimentos, áreas e volumes",
+    "subtopico": "Áreas de quadrados e triângulos"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "razões e proporções",
+    "subtopico": "Custo proporcional à área"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** calcular frações de área numa figura composta e transformar a proporção de áreas em proporção de custos.\n\n**O que facilita:** a escolha AB = 1 deixa as áreas inteiras ou meias (16, 8, 2, 6).\n\n**O que dificulta:** é preciso ver que o quadrado branco tem metade da área do quadrado maior e identificar os triângulos cinza; a figura não traz medidas numéricas.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.",
+   "em_sala": "Peça que os alunos recortem a logomarca em papel quadriculado e contem os quadradinhos de cada cor.",
+   "atualidades": "Orçamentos de pintura costumam ser calculados pela área a ser pintada, em metros quadrados.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 146 do 2º dia do ENEM 2013, 2ª aplicação (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2013-segunda-aplicacao/segundo-dia/logomarca-de-uma-empresa-de-computacao-e-um-quadrado-aefg-com-partes-pintadas/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2013-segunda-aplicacao/segundo-dia/logomarca-de-uma-empresa-de-computacao-e-um-quadrado-aefg-com-partes-pintadas/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2013-segunda-aplicacao/segundo-dia"
+  ]
+ },
+ "147": {
+  "enunciado": "O vulcão Puyehue, no Chile, tem **2 440 m** de altura; o Mauna Loa, no Havaí, tem **12 000 m**. Estudantes fizeram maquetes dos dois na escala **1 : 40 000**.\n\nA pergunta: qual é a diferença, em centímetros, entre as alturas das duas maquetes?",
+  "correta": "1. Diferença real: 12 000 − 2 440 = **9 560 m** = 956 000 cm.\n2. Na escala 1 : 40 000, cada 40 000 cm reais viram 1 cm: 956 000 ÷ 40 000 = **23,9 cm**.\n(Conferindo: maquetes de 30 cm e 6,1 cm.) Resposta **E**.",
+  "distratores": {
+   "A": "Não identificamos a conta que leva a esse valor com os dados do enunciado.",
+   "B": "Não identificamos a conta que leva a esse valor com os dados do enunciado.",
+   "C": "Não identificamos a conta que leva a esse valor com os dados do enunciado.",
+   "D": "Não identificamos a conta que leva a esse valor com os dados do enunciado."
+  },
+  "dica": "Converta as alturas para centímetros antes de dividir pela escala. Quantos centímetros há em 1 metro?",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 147 do 2º dia do ENEM 2013, 2ª aplicação (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2013-segunda-aplicacao/segundo-dia/vulcao-puyehue-transforma-paisagem-de-cidades-na-argentina-um-vulcao-de-2-440-m-de-altura/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos geométricos",
+    "topico": "grandezas, unidades de medida e escalas",
+    "subtopico": "Escala em maquetes"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos geométricos",
+    "topico": "grandezas, unidades de medida e escalas",
+    "subtopico": "Conversão de metros em centímetros"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** aplicar uma escala e converter unidades de comprimento.\n\n**O que facilita:** a conta é uma subtração e uma divisão; os números dão resultado exato.\n\n**O que dificulta:** o aluno precisa converter metros para centímetros; quem divide 9 560 por 40 000 encontra 0,239 (em metros) e pode errar a vírgula.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.",
+   "em_sala": "Peça que os alunos façam a maquete de um prédio da cidade em escala e calculem as medidas antes de construir.",
+   "atualidades": "Erupções vulcânicas podem lançar cinzas que atrasam ou cancelam voos, como o próprio texto da questão relata.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 147 do 2º dia do ENEM 2013, 2ª aplicação (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2013-segunda-aplicacao/segundo-dia/vulcao-puyehue-transforma-paisagem-de-cidades-na-argentina-um-vulcao-de-2-440-m-de-altura/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2013-segunda-aplicacao/segundo-dia/vulcao-puyehue-transforma-paisagem-de-cidades-na-argentina-um-vulcao-de-2-440-m-de-altura/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2013-segunda-aplicacao/segundo-dia"
+  ]
+ },
+ "148": {
+  "enunciado": "Um quadrado ABCD tem centro O e lado 2 cm. Uma partícula P parte de M, ponto médio de AB, e percorre os lados passando por B, C, D, A até voltar a M (percurso total de 8 cm). F(x) é a distância de P ao centro O depois de percorrer x cm.\n\nA pergunta: qual gráfico representa F(x)? As alternativas mostram, para x de 0 a 8: A) curvas que começam em 1, sobem até cerca de 1,4 em x = 1, 3, 5, 7 e voltam a 1 em x = 2, 4, 6, 8; B) uma reta horizontal em y = 1; C) zigue-zague de segmentos retos entre 1 e 2, com picos em x = 1, 3, 5, 7; D) zigue-zague de segmentos retos começando em 2; E) curvas que começam em cerca de 1,4.",
+  "correta": "1. **Início (x = 0):** P está em M, ponto médio do lado. Distância a O = metade do lado = **1**.\n2. **Em B (x = 1):** P está num vértice. A distância a O é a diagonal de um quadradinho de lado 1: **√2 ≈ 1,41**.\n3. Depois volta a 1 no meio do lado seguinte (x = 2), sobe a √2 no vértice C (x = 3), e assim por diante.\n4. Entre esses pontos a distância varia como √(1 + d²) (Pitágoras), por isso o gráfico é **curvo**, não feito de segmentos retos. Resposta **A**.",
+  "distratores": {
+   "B": "A distância seria constante só se a partícula andasse num círculo; num quadrado, ela aumenta nos vértices.",
+   "C": "O valor nos vértices é √2 ≈ 1,41, não 2; e entre os pontos a variação é curva, não reta.",
+   "D": "Começa em 2, mas em M a distância é 1; e os trechos não são retos.",
+   "E": "Começa em cerca de 1,4, valor de um vértice; P parte de M, onde a distância é 1."
+  },
+  "dica": "Qual é a distância de M até O? E de B até O? Use o desenho do quadrado dividido em quatro quadradinhos.",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 148 do 2º dia do ENEM 2013, 2ª aplicação (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2013-segunda-aplicacao/segundo-dia/o-quadrado-abcd-de-centro-o-e-lado-2-cm-corresponde-trajetoria-de-uma-particula-p/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos algébricos",
+    "topico": "gráficos e funções",
+    "subtopico": "Gráfico de distância em função do percurso"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos geométricos",
+    "topico": "relações métricas nos triângulos",
+    "subtopico": "Teorema de Pitágoras e diagonal do quadrado"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** construir o gráfico de uma função a partir de uma situação geométrica, usando valores-chave e a forma da curva.\n\n**O que facilita:** dois valores (x = 0 e x = 1) já eliminam B, C, D e E.\n\n**O que dificulta:** o aluno precisa calcular a diagonal √2 e perceber que entre os pontos a variação não é linear; C atrai quem imagina segmentos retos.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.",
+   "em_sala": "Peça que os alunos calculem F(x) em x = 0; 0,5; 1; 1,5; 2 e marquem os pontos num gráfico para ver a curva.",
+   "atualidades": "Programas de geometria dinâmica permitem simular trajetórias como esta e ver o gráfico se formar.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 148 do 2º dia do ENEM 2013, 2ª aplicação (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2013-segunda-aplicacao/segundo-dia/o-quadrado-abcd-de-centro-o-e-lado-2-cm-corresponde-trajetoria-de-uma-particula-p/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2013-segunda-aplicacao/segundo-dia/o-quadrado-abcd-de-centro-o-e-lado-2-cm-corresponde-trajetoria-de-uma-particula-p/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2013-segunda-aplicacao/segundo-dia"
+  ]
+ },
+ "149": {
+  "enunciado": "Uma empresa extrai **20 000 L** de água por dia de uma fonte e guarda num reservatório de **30 m³**. Vai explorar outra fonte, com mais **25 000 L** por dia, e quer aproveitar a capacidade que sobra no reservatório atual.\n\nA pergunta: qual é o volume interno mínimo do novo reservatório?",
+  "correta": "1. Converter: **1 m³ = 1 000 L**, então o reservatório atual guarda 30 000 L.\n2. Total por dia com as duas fontes: 20 000 + 25 000 = **45 000 L**.\n3. Falta guardar: 45 000 − 30 000 = **15 000 L = 15 m³**. Resposta **A**.",
+  "distratores": {
+   "B": "25 m³ é só a água da nova fonte, sem aproveitar os 10 m³ livres no reservatório atual.",
+   "C": "Não identificamos a conta que leva a esse valor com os dados do enunciado.",
+   "D": "45 m³ é o total extraído por dia; ignora o reservatório que já existe.",
+   "E": "Não identificamos a conta que leva a esse valor com os dados do enunciado."
+  },
+  "dica": "Quanto cabe no reservatório atual, em litros? Quanto de água haverá por dia com as duas fontes?",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 149 do 2º dia do ENEM 2013, 2ª aplicação (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2013-segunda-aplicacao/segundo-dia/o-dono-de-uma-empresa-produtora-de-agua-mineral-explora-uma-fonte-de-onde-extrai-20-000-litros/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos geométricos",
+    "topico": "grandezas, unidades de medida e escalas",
+    "subtopico": "Conversão entre litros e metros cúbicos"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos geométricos",
+    "topico": "comprimentos, áreas e volumes",
+    "subtopico": "Capacidade de reservatórios"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** converter unidades de volume e calcular a capacidade que falta.\n\n**O que facilita:** a conversão 1 m³ = 1 000 L deixa as contas com números redondos.\n\n**O que dificulta:** o enunciado mistura litros e m³; B atrai quem esquece a capacidade ociosa do reservatório atual.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.",
+   "em_sala": "Peça que os alunos calculem o volume da caixa-d'água da escola (ou de casa) em m³ e em litros.",
+   "atualidades": "Caixas-d'água e reservatórios costumam ser vendidos pela capacidade em litros, e projetos de obra usam metros cúbicos.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 149 do 2º dia do ENEM 2013, 2ª aplicação (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2013-segunda-aplicacao/segundo-dia/o-dono-de-uma-empresa-produtora-de-agua-mineral-explora-uma-fonte-de-onde-extrai-20-000-litros/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2013-segunda-aplicacao/segundo-dia/o-dono-de-uma-empresa-produtora-de-agua-mineral-explora-uma-fonte-de-onde-extrai-20-000-litros/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2013-segunda-aplicacao/segundo-dia"
+  ]
+ },
+ "150": {
+  "enunciado": "O lucro de uma fábrica de bonés é dado por **L(x) = −x² + 12x − 20**, em que x é o número de bonés por pacote.\n\nA pergunta: quantos bonés o pacote deve ter para o lucro ser máximo?",
+  "correta": "1. L(x) é uma função do 2º grau com coeficiente de x² negativo (a = −1): o gráfico é uma parábola com a abertura para baixo, e o ponto mais alto é o **vértice**.\n2. x do vértice = −b ÷ (2a) = −12 ÷ (2 · (−1)) = **6**.\n3. Lucro máximo: L(6) = −36 + 72 − 20 = 16. Resposta **B**.",
+  "distratores": {
+   "A": "Não identificamos a conta que leva a esse valor com os dados do enunciado.",
+   "C": "Não identificamos a conta que leva a esse valor com os dados do enunciado.",
+   "D": "10 é uma das raízes da função: L(10) = −100 + 120 − 20 = 0, ou seja, lucro zero.",
+   "E": "Não identificamos a conta que leva a esse valor com os dados do enunciado."
+  },
+  "dica": "O gráfico de L(x) é uma parábola com a abertura para baixo. Em que ponto ela atinge o valor mais alto?",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 150 do 2º dia do ENEM 2013, 2ª aplicação (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2013-segunda-aplicacao/segundo-dia/uma-pequena-fabrica-vende-seus-bones-em-pacotes-com-quantidades-de-unidades-variaveis/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos algébricos",
+    "topico": "funções algébricas do 1.º e do 2.º graus, polinomiais, racionais, exponenciais e logarítmicas",
+    "subtopico": "Vértice da parábola e valor máximo"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos algébricos",
+    "topico": "gráficos e funções",
+    "subtopico": "Função do 2º grau em problema de lucro"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** usar o vértice da parábola para encontrar o máximo de uma função do 2º grau.\n\n**O que facilita:** a fórmula do x do vértice resolve a questão em uma linha.\n\n**O que dificulta:** D é uma raiz da função e atrai quem confunde raiz (lucro zero) com máximo.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.",
+   "em_sala": "Peça que os alunos montem uma tabela de L(x) para x de 2 a 10 e vejam onde o lucro é maior.",
+   "atualidades": "Empresas usam modelos matemáticos para estimar preços e quantidades que dão maior lucro.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 150 do 2º dia do ENEM 2013, 2ª aplicação (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2013-segunda-aplicacao/segundo-dia/uma-pequena-fabrica-vende-seus-bones-em-pacotes-com-quantidades-de-unidades-variaveis/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2013-segunda-aplicacao/segundo-dia/uma-pequena-fabrica-vende-seus-bones-em-pacotes-com-quantidades-de-unidades-variaveis/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2013-segunda-aplicacao/segundo-dia"
+  ]
  }
 }
