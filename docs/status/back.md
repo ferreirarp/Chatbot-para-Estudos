@@ -94,9 +94,17 @@ linhas em branco); 7. detalhes de texto (aspas 2000, hífen+espaço, espaço em 
   figura falsa), Q153 (figura dos tanques), Q156, Q158, Q160, Q162, Q164, Q166, Q173 (texto fora da figura).
   Imagens apagadas: reg. D2 Q136_f7 a f11 (sem outras referências). 2ª aplicação D1 e D2: iguais. Verificador: 587
   antes, 586 depois. D1 gravado só nas Q075 e Q082 (Q004-006 têm correção à mão no próprio JSON).
-- 8b: a fazer. (1) questão inteira numa imagem, outra causa (questão na largura da página toda): reg. D2
-  Q095-ingles, 2ª apl. D1 Q052 e Q060; (2) alternativas-imagem repetidas da 2ª apl. D2 (Q136 Q137 Q146 Q154 Q163
-  Q164 Q165 Q177): não investigadas.
+- **8b (alternativas repetidas) PRONTO (22/12):** na 2ª apl. D2 as 5 alternativas vêm numa imagem só, em coluna
+  (cubos, frações, raízes, equações); cada letra pegava a imagem inteira. `estruturar_questoes.py`, chave
+  `ALTERNATIVAS_FATIADAS` (ligada só para 2010 em `main`): a imagem é cortada por letra, no meio da faixa branca mais
+  alta entre duas letras; a letra tem de estar num pedaço da própria questão (Q137 pegava as letras e os cubos da
+  Q136); o cabeçalho "Questão N" só apara o recorte se estiver na mesma coluna (cortava a alternativa E da Q137).
+  Corrigidas: 2ª apl. D2 Q136 Q137 Q146 Q154 Q163 Q164 Q165 Q177 (só imagens; JSON igual). Reg. D1 Q080 e Q083:
+  imagens regravadas, mas valem as edições à mão. Verificador: 586 antes e depois. Nota: não há
+  `regular_D1_CD1_textos_base.json` no repositório (o script gera um, com a T05 das Q004-006 corrigidas à mão);
+  não gravei.
+- 8b (questão inteira, outra causa): a fazer. Questão na largura da página toda: reg. D2 Q095-ingles, 2ª apl. D1
+  Q052 e Q060.
 
 **Estado (antes do pedido acima):** nenhum pedido aberto da correção. Tudo commitado e enviado. Nada publicado (só com a revisão completa e o
 sim da Roberta). Verificador (`python3 scripts/manutencao.py --so-verificar`): **593 pendências**, estável.

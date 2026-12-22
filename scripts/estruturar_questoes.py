@@ -56,6 +56,9 @@ POEMA_ANTIGO = False
 # linha de corpo 9,5, 2006 T52) não define o tamanho da linha; antes, as letras normais viravam índices e a linha,
 # fórmula recortada como imagem
 TEXTO_ANTIGO = False
+# 2010 (ligado em main): as 5 alternativas numa imagem só, em coluna (2ª aplicação D2: cubos, frações, raízes);
+# cada letra pegava a imagem inteira e as 5 saíam iguais. Ligado, a imagem é cortada em faixas, uma por letra.
+ALTERNATIVAS_FATIADAS = False
 RE_CREDITO = re.compile(r"adapta|Fonte:|Dispon[ií]vel|Acesso em|Internet:|\bIn:|Minist[ée]rio|[,/]\s?(?:19|20)\d{2}\b"
                         r"|\bvol\.|n\.\s?º|\bp\.\s?\d|\bpp\.\s?\d")
 
@@ -1206,7 +1209,7 @@ def _alternativas_raster(pdf, pedacos) -> dict:
     direita, uma imagem (bitmap) que a contém na vertical. Procura a página
     inteira na faixa vertical da questão, porque essas alternativas podem
     atravessar o corredor entre as colunas."""
-    achadas = {}
+    achadas, letras = {}, {}
     for ip in sorted({ip for ip, _ in pedacos}):
         pg = pdf.pages[ip]
         topo = min(r[1] for j, r in pedacos if j == ip)
@@ -1221,12 +1224,49 @@ def _alternativas_raster(pdf, pedacos) -> dict:
                 continue
             if not topo <= c["top"] <= base or not esq - 2 <= c["x0"] <= dir_:
                 continue
+            if ALTERNATIVAS_FATIADAS and not any(j == ip and r[0] - 2 <= c["x0"] <= r[2] and r[1] <= c["top"] <= r[3]
+                                                 for j, r in pedacos):
+                continue  # letra fora dos pedaços da questão (2ª apl. D2 Q137 pegava as letras da Q136)
             meio = (c["top"] + c["bottom"]) / 2
             cand = [i for i in pg.images if 0 <= i["x0"] - c["x1"] <= 30 and i["top"] <= meio <= i["bottom"]]
             if cand:
                 i = min(cand, key=lambda i: i["x0"] - c["x1"])
                 achadas[c["text"]] = (ip, (i["x0"], i["top"], i["x1"], i["bottom"]))
-    return achadas if sorted(achadas) == list("ABCDE") else {}
+                letras[c["text"]] = (c["top"], c["bottom"])
+    if sorted(achadas) != list("ABCDE"):
+        return {}
+    if ALTERNATIVAS_FATIADAS:
+        # mesma imagem para várias letras: cada letra fica com a faixa dela (do meio do espaço até a letra de cima
+        # ao meio do espaço até a de baixo; a 1ª e a última vão até a borda da imagem)
+        grupos: dict = {}
+        for L, v in achadas.items():
+            grupos.setdefault(v, []).append(L)
+        for (ip, cx), ls in grupos.items():
+            if len(ls) < 2:
+                continue
+            ls.sort(key=lambda L: letras[L][0])
+            # corte entre duas letras: no meio da faixa branca mais alta da imagem entre elas (o meio do espaço
+            # entre as letras deixava pedaço da figura vizinha: cubos, frações)
+            cinza = pdf.pages[ip].crop(cx).to_image(resolution=144).original.convert("L")
+            w, h = cinza.size
+            linhas = [min(cinza.crop((0, y, w, y + 1)).getdata()) >= 200 for y in range(h)]
+            def corte(a, b):
+                ya, yb = max(0, int((a - cx[1]) * 2)), min(h, int((b - cx[1]) * 2))
+                melhor, ini = None, None
+                for y in range(ya, yb + 1):
+                    if y < yb and linhas[y]:
+                        ini = y if ini is None else ini
+                    elif ini is not None:
+                        if melhor is None or y - ini > melhor[1] - melhor[0]:
+                            melhor = (ini, y)
+                        ini = None
+                return cx[1] + (sum(melhor) / 2 if melhor else (ya + yb) / 2) / 2
+            cortes = [corte(letras[ls[k]][0], letras[ls[k + 1]][1]) for k in range(len(ls) - 1)]
+            for k, L in enumerate(ls):
+                cima = cx[1] if k == 0 else cortes[k - 1]
+                baixo = cx[3] if k == len(ls) - 1 else cortes[k]
+                achadas[L] = (ip, (cx[0], cima, cx[2], baixo))
+    return achadas
 
 
 def estruturar(pdf, q: dict, pasta_img: Path, prefixo: str) -> dict:
@@ -1263,6 +1303,8 @@ def estruturar(pdf, q: dict, pasta_img: Path, prefixo: str) -> dict:
         c = list(c)
         for j, h in q["cabecalhos"]:  # o cabeçalho "QUESTÃO N" nunca entra no recorte
             if j == ip and c[1] < h["bottom"] + 1 < c[3]:
+                if ALTERNATIVAS_FATIADAS and not (h["x0"] < c[2] and h.get("x1", h["x0"] + 60) > c[0]):
+                    continue  # cabeçalho em outra coluna (2ª apl. D2 Q137: cortava a alternativa E)
                 c[1] = h["bottom"] + 1
         cortes.append((ip, tuple(c)))  # caixa do conteúdo; a imagem salva tem FOLGA a mais
         n_fig[0] += 1
@@ -1527,6 +1569,8 @@ def main() -> None:
     chave = f"{a.aplicacao}_D{a.dia}_CD{a.caderno}"
     pdf_arq = ex.CACHE / str(a.ano) / ex.arquivos(a.ano, a.aplicacao, a.dia, a.caderno)[0]
     ex.fontes_cff.CORRIGIR_CAIXA = a.ano <= 2019  # ToUnicode com caixa trocada (2019)
+    global ALTERNATIVAS_FATIADAS
+    ALTERNATIVAS_FATIADAS = a.ano == 2010
     bruto = pdfplumber.open(str(pdf_arq))
     ex.configurar_geometria(bruto, a.ano)
     pdf = ex.Documento(bruto)

@@ -31,6 +31,10 @@ certos (→, ≤, ×, ↑): `regular_D1_CD1_Q009/Q025/Q035/Q056/Q057.png`, `bloc
 `blocos/regular_D1_CD1_T14_f2.png` (quadro dos indicadores, usado pela Q014). Nomes iguais; nada apagado. Ainda faltam
 em 1999 a linha separadora no pé (conserto 4).
 
+**AVISO DA BACK (22/12/2026) — alternativas repetidas de 2010 feitas:** 2ª apl. D2 Q136, Q137, Q146, Q154, Q163,
+Q164, Q165 e Q177 agora têm uma imagem diferente por alternativa (só as imagens mudaram, mesmos nomes). Reg. D1 Q080
+e Q083: imagens regravadas, suas edições continuam valendo. Faltam: reg. D2 Q095-ingles e 2ª apl. D1 Q052 e Q060.
+
 **AVISO DA BACK (22/12/2026) — conserto 8a feito (2010, figura escaneada cobrindo a questão):** regravados
 `data/enem/2010/regular_D2_CD7.json` (inteiro) e, no `regular_D1_CD1.json`, só as Q075 e Q082. Agora com texto
 separado da figura: reg. D1 Q075 (só o mapa na figura), Q082; reg. D2 Q095-espanhol, Q144, Q147, Q156, Q158, Q160,
