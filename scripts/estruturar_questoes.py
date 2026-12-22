@@ -1293,6 +1293,7 @@ def _alternativas_raster(pdf, pedacos) -> dict:
 
 
 def estruturar(pdf, q: dict, pasta_img: Path, prefixo: str) -> dict:
+    ex.marcar_sublinhados_da_questao(pdf, q)  # 2009+: só se a questão cita "sublinhad" (++trecho++)
     faixas_cab = ex.faixas_de_cabecalho(pdf, q)  # inclui as das outras questões (2009)
     revisar: set[str] = set()
     blocos, alternativas, alt_img = [], {}, {}

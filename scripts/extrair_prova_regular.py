@@ -169,6 +169,103 @@ def configurar_geometria(pdf, ano: int | None = None) -> str:
     return nome
 
 
+# Sublinhado do PDF vira ++trecho++ no texto (a página mostra sublinhado). Em 2009+ só nas questões que citam
+# "sublinhad" (ver marcar_sublinhados_da_questao). Liga/desliga para comparar antes x depois.
+MARCAR_SUBLINHADO = True
+
+
+def marcar_sublinhados_da_questao(pdf, q: dict) -> None:
+    """2009+: marca o sublinhado só dentro da questão, e só se o texto dela cita "sublinhad" (2016 2ª aplicação
+    D2 Q104: "o elemento de coesão sublinhado", nas alternativas). Fora disso, nos cadernos de 2009+, o traço
+    fino embaixo de letras é quase sempre outra coisa: traço em cima da linha de baixo (X romano, segmento PC,
+    raiz), barra de fração, seta de reação, cota de medida (varredura de 22/12/2026, 35 casos conferidos)."""
+    if not MARCAR_SUBLINHADO:
+        return
+    texto = " ".join(pdf.pages[ip].crop(r).extract_text() or "" for ip, r in q["pedacos"])
+    if not re.search(r"sublinhad", texto, re.I):
+        return
+    for ip, r in q["pedacos"]:
+        marcar_sublinhados([pdf.pages[ip]], caixa=r)
+
+
+def marcar_sublinhados(paginas, caixa=None) -> None:
+    """Marca com "_sub" as letras sublinhadas no PDF; o texto sai com ++trecho++ (2003 Q024 pergunta pelo
+    "trecho sublinhado"; 2016 2ª aplicação D2 Q104, pelo "elemento de coesão sublinhado" nas alternativas;
+    em 1998-2008 o sublinhado também destaca palavras como "apenas" e "respectivamente").
+    Sublinhado = traço fino (até 1,5 pt de altura, 5 pt ou mais de largura) colado embaixo (de 2,5 pt acima a
+    1,5 pt abaixo da base) de 2 ou mais letras de uma mesma linha, que cobrem ao menos 60% do traço e chegam às
+    duas pontas dele. Não conta: linha de tabela (traço vertical nas pontas, ou outro traço igual a até 40 pt
+    acima ou abaixo) nem barra de fração (traço curto, letra logo abaixo dele, numerador isolado)."""
+    for pg in paginas:
+        chars = [c for c in pg.chars if c["text"].strip()]
+        grafs = list(pg.rects) + list(pg.lines)
+        verts = [o for o in grafs + list(pg.curves) if o["bottom"] - o["top"] > 3 and o["x1"] - o["x0"] <= 1.5]
+        for o in grafs:
+            if o["bottom"] - o["top"] > 1.5 or o["x1"] - o["x0"] < 5:
+                continue
+            # letra com folga de 1,5 pt nas pontas; pontuação só em cima do traço ("conquistá-la." sublinha só "la")
+            em = [c for c in chars if -2.5 <= o["top"] - c["bottom"] <= 1.5
+                  and (o["x0"] - 1.5 <= (c["x0"] + c["x1"]) / 2 <= o["x1"] + 1.5 if c["text"].isalnum()
+                       else o["x0"] <= (c["x0"] + c["x1"]) / 2 <= o["x1"])]
+            if len(em) < 2:
+                continue
+            base = statistics.median(c["bottom"] for c in em)
+            em = [c for c in em if abs(c["bottom"] - base) < 2]
+            if (len(em) < 2 or sum(c["x1"] - c["x0"] for c in em) < 0.6 * (o["x1"] - o["x0"])
+                    or min(c["x0"] for c in em) > o["x0"] + 4 or max(c["x1"] for c in em) < o["x1"] - 4):
+                continue
+            # fração: letra colada embaixo do traço e, em cima, um numerador isolado (nenhuma outra letra da
+            # mesma linha a até 12 pt das pontas; texto justificado chega a 7 pt entre palavras). Texto
+            # sublinhado continua na linha ("conquistá-la"; 2003 T24: "asfixiante. Não").
+            # Traço de 60 pt ou mais não é fração (título de gráfico sublinhado, 2001 Q43; sequência de DNA, 1998 T31).
+            if o["x1"] - o["x0"] < 60 \
+                    and any(o["x0"] <= (c["x0"] + c["x1"]) / 2 <= o["x1"] and 0 <= c["top"] - o["bottom"] <= 2.5 for c in chars) \
+                    and not any(c not in em and abs(c["bottom"] - base) < 2
+                                and (o["x0"] - 12 < c["x1"] <= o["x0"] + 0.5 or o["x1"] - 0.5 <= c["x0"] < o["x1"] + 12)
+                                for c in chars):
+                continue
+            if any(abs(v["x0"] - o["x0"]) < 2 or abs(v["x1"] - o["x1"]) < 2
+                   for v in verts if v["top"] - 2 <= o["top"] <= v["bottom"] + 2):
+                continue
+            if any(p is not o and abs(p["x0"] - o["x0"]) < 2 and abs(p["x1"] - o["x1"]) < 2
+                   and 0 < abs(p["top"] - o["top"]) < 40 and p["bottom"] - p["top"] <= 1.5 for p in grafs):
+                continue
+            for c in em:
+                # com caixa: só as letras com o centro dentro dela (a questão)
+                if caixa is None or (caixa[0] <= (c["x0"] + c["x1"]) / 2 <= caixa[2]
+                                     and caixa[1] <= (c["top"] + c["bottom"]) / 2 <= caixa[3]):
+                    c["_sub"] = True
+
+
+def _com_sublinhado(ln) -> str:
+    """Texto da linha com ++ em volta das letras sublinhadas (marcadas por marcar_sublinhados).
+    Anda pelo texto e pelas letras ao mesmo tempo; se não casarem, devolve o texto sem marca."""
+    texto, chars = ln["text"], ln["chars"]
+    if not any(c.get("_sub") for c in chars):
+        return texto
+    out, pos, dentro = [], 0, False
+    for c in chars:
+        t = c["text"]
+        if not t.strip():
+            continue
+        k = texto.find(t, pos)
+        if k < 0:
+            return texto
+        if c.get("_sub") and not dentro:
+            out.append(texto[pos:k] + "++")
+            dentro = True
+        elif not c.get("_sub") and dentro:
+            out.append(texto[pos:k].rstrip() + "++" + texto[pos:k][len(texto[pos:k].rstrip()):])
+            dentro = False
+        else:
+            out.append(texto[pos:k])
+        out.append(t)
+        pos = k + len(t)
+    out.append(("++" if dentro else "") + texto[pos:])
+    return "".join(out)
+
+
+
 class Documento:
     """PDF com páginas sem o microtexto de segurança (caracteres minúsculos)."""
 
@@ -1112,6 +1209,7 @@ def texto_da_questao(pdf, q: dict) -> tuple[str, dict[str, str]]:
     # Cada linha vira (texto, letra do marcador ou None). O marcador da
     # alternativa é reconhecido pela fonte (BundesbahnPi), não pelo texto:
     # em 2023 a letra vem duplicada ("AA"), em 2024 vem simples ("A").
+    marcar_sublinhados_da_questao(pdf, q)
     linhas = []
     for ip, r in q["pedacos"]:
         for ln in pdf.pages[ip].crop(r).extract_text_lines(return_chars=True, strip=True):
@@ -1120,7 +1218,7 @@ def texto_da_questao(pdf, q: dict) -> tuple[str, dict[str, str]]:
             while n < len(chars) and fonte_de_alternativa(chars[n]["fontname"]):
                 n += 1
             letra = chars[0]["text"].upper() if n and chars[0]["text"].upper() in "ABCDE" else None
-            texto = ln["text"]
+            texto = _com_sublinhado(ln)
             if letra:
                 texto = texto.replace(" ", "", 0)
                 texto = texto[n:] if texto[:n].replace(" ", "").upper() == letra * n else texto[1:]

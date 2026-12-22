@@ -1,7 +1,7 @@
 # Situação: sessão back
 
 ## RESUMO PARA RETOMAR (atualizado em 22/12/2026; ler antes de continuar)
-**22/12: 2005 Q024 (título do gráfico) e 2003 Q024 (sublinhado, back + página): PRONTOS** (detalhes no 1º item de
+**22/12: 2005 Q024 (título do gráfico), 2003 Q024 e 2016 segunda D2 Q104 (sublinhado, back + página): PRONTOS** (detalhes no 1º item de
 "Pendências abertas").
 **22/12, sessão nova (pedido da correção): texto comum sem rótulo em 1998-2008: PRONTO** (1998 Q03-05, 2001 Q10-11 e
 Q49-50, 2002 Q10-11, Q31-32, Q41-42, Q60-61, 2003 Q20-21; detalhes no 1º item de "Pendências abertas"). Nada liberado.
@@ -351,15 +351,22 @@ Saída em `docs/status/listas/diagnostico_escalas_faltantes_2026-12-22.txt`. Res
     96 trechos em 1998, 2000-2005 (ênfase como "apenas", "respectivamente", "nunca"; 2003 T24 inteiro); 2006-2008
     sem sublinhado detectado. Conferidos no PDF: 2003 T24, 2005 Q33, 2004 Q37. Banco temporário com 2003 liberada:
     Q024 mostra o trecho sublinhado (Playwright); banco e `provas_liberadas.txt` restaurados. Verificador: 586.
-  - Não feito: 2009 em diante (extrator atual) não marca sublinhado. Conferidas no PDF (22/12; PDF da prova em
-    `.cache/enem/2016/P2_07_AZUL_LC_MT_2016_REG.pdf`, endereço do campo `fonte` da questão):
-    - 2016 segunda D2 Q104: **defeito**. A pergunta é pelo "elemento de coesão sublinhado" e o sublinhado está nas
-      alternativas: A "daquilo", B "tudo isso", C "que", D "la" (de "conquistá-la"), E "essa". No texto gravado
-      as alternativas saem sem sublinhado. Prova não liberada. Não consertado: espera a decisão da Roberta (levar
-      `marcar_sublinhados` ao extrator de 2009+ ou correção à mão pela sessão de correção).
-    - 2016 segunda D2 Q121: sem defeito. O texto fala da palavra "_sublinhar_" escrita com sublinhados de teclado,
-      e isso está no PDF assim; não há traço de sublinhado. Atenção para o front: se um dia o "_" virar subscrito
-      (dúvida `indice_sublinhado`), esta questão não pode ser afetada.
+  - **2009+ (pedido da Roberta, 22/12): PRONTO.** `marcar_sublinhados()` foi para `extrair_prova_regular.py`
+    (o extrator antigo e o `estruturar_questoes.py` usam a mesma). Em 2009+ ela só age dentro das questões cujo
+    texto cita "sublinhad" (`marcar_sublinhados_da_questao`, chamada em `texto_da_questao` e em `estruturar`):
+    a varredura dos 72 cadernos de 2009+ (PDFs no `.cache`) achou 35 traços candidatos, e fora a Q104 eram
+    traço sobre a linha de baixo (X romano, segmento PC, raiz), barra de fração, seta de reação, cota de medida
+    ou rótulo dentro de figura (já mostrado como imagem).
+    - Única questão de 2009+ que cita "sublinhad" com traço: 2016 segunda D2 Q104. Alternativas agora:
+      "++daquilo++", "++tudo isso++", "++que++", "conquistá-++la++.", "++essa++". Antes × depois da prova
+      inteira (extrator + estruturar, regra desligada × ligada): só as alternativas da Q104 mudaram; o
+      "antes" era idêntico ao repositório. A Q121 cita "sublinhar", mas não tem traço (sem mudança; atenção
+      para o front: se um dia o "_" virar subscrito, dúvida `indice_sublinhado`, ela não pode ser afetada).
+    - Regra ajustada (vale também para 1998-2008): basta 2 letras (antes 3; pegava "la"); traço curto (< 60 pt)
+      com letra colada embaixo e numerador isolado é fração; pontuação só entra se estiver em cima do traço.
+      Antes × depois 1998-2008: só marcas mudaram: 2 sublinhados novos conferidos no PDF (2002 Q56 "De"/"NA",
+      2003 Q17 "só") e vírgula/ponto que ficavam fora do traço saíram da marca.
+    - Verificador: 585 (a queda de 1 veio de outra sessão; `manutencao.json` não mudou com este trabalho).
 - ~~2010, questão inteira numa imagem / alternativas-imagem repetidas~~: feitos em 22/12 (consertos 8a e 8b), menos
   a reg. D2 Q095-ingles (edição à mão pedida à correção).
 - **Divisória recusada** (2011 D2 p. 4, 2013 PPL D2 p. 22, 2015 PPL D1 p. 28) e páginas sem divisória em 2011-2015
