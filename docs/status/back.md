@@ -263,6 +263,11 @@ Saída em `docs/status/listas/diagnostico_escalas_faltantes_2026-12-22.txt`. Res
   2011 CN e 2013 MT.
 - Recomendação mantida: deixar `nota_equivalente: null`. Caminhos restantes, mais caros: pedir os parâmetros ao Inep
   (Lei de Acesso à Informação) ou reestimar os parâmetros a partir das respostas (projeto grande, fora do escopo).
+- **22/12 (decisão final da Roberta): ficam sem nota equivalente, sem pedido ao Inep.** O porquê está em comentário no
+  `importar_microdados.py` (`SEM_ESCALA`, com o erro mediano de cada área) e no campo novo `sem_escala` de
+  `2011/2013/2017/2018/2019_escala_notas.json` (gravado pela função `sem_escala_do_ano`, a mesma que o script usa;
+  `gerar_banco.py` só lê `areas`, então o banco não muda). O script não tenta estimar essas áreas, a não ser com
+  `--refazer-escala`. O rascunho `docs/status/pedido-inep-parametros.md` fica guardado, sem uso.
 - **22/12: a Roberta escolheu pedir ao Inep.** Rascunho pronto em `docs/status/pedido-inep-parametros.md` (ela envia
   pelo Fala.BR). Quando chegar a resposta: rodar `--refazer-escala` com os parâmetros novos só nas áreas listadas.
 

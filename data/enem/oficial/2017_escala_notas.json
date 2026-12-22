@@ -11,5 +11,10 @@
    "erro_maximo": 0.051,
    "acima_de_1_ponto": 0
   }
+ },
+ "sem_escala": {
+  "CH": "os parâmetros TRI publicados pelo Inep no ITENS_PROVA não reproduzem a nota oficial (erro mediano de 12 pontos, mesmo só com a prova regular); sem nota equivalente nesta área. Diagnóstico de 22/12/2026 em docs/status/back.md",
+  "CN": "os parâmetros TRI publicados pelo Inep no ITENS_PROVA não reproduzem a nota oficial (erro mediano de 13 pontos, mesmo só com a prova regular); sem nota equivalente nesta área. Diagnóstico de 22/12/2026 em docs/status/back.md",
+  "MT": "os parâmetros TRI publicados pelo Inep no ITENS_PROVA não reproduzem a nota oficial (erro mediano de 43 pontos, mesmo só com a prova regular); sem nota equivalente nesta área. Diagnóstico de 22/12/2026 em docs/status/back.md"
  }
 }

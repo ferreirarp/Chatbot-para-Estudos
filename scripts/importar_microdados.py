@@ -170,6 +170,26 @@ def gabarito_dos_itens(ano: int, aplicacao: str, dia: int, cor: str, ctx=None) -
 
 
 # ------------------------------------------------- escala de notas (θ → nota)
+# Áreas SEM escala, de propósito (decisão da Roberta, 22/12/2026). Nelas a nota
+# oficial (NU_NOTA_*) não é reproduzida com os parâmetros a, b, c publicados no
+# ITENS_PROVA: o erro é de dezenas de pontos mesmo usando só a prova regular,
+# enquanto nas outras áreas fica abaixo de 0,06 ponto. Foram descartadas como
+# causa: mistura de provas, ordem das questões, constante D, questão anulada ou
+# descartada, priori diferente de N(0, 1) e uma questão isolada com parâmetro
+# errado. Conclusão provável: o Inep usou no cálculo parâmetros diferentes dos
+# publicados (os microdados de 2017-2019 foram republicados depois de
+# adaptados). Gravar uma escala aproximada daria "nota equivalente" errada em
+# dezenas de pontos, então essas áreas ficam com nota_equivalente = null.
+# Detalhes: docs/status/back.md, seção "Escala de notas". O motivo vai para o
+# campo "sem_escala" de <ano>_escala_notas.json; --refazer-escala tenta de novo.
+MOTIVO_SEM_ESCALA = ("os parâmetros TRI publicados pelo Inep no ITENS_PROVA não reproduzem a nota oficial "
+                     "(erro mediano de {erro} pontos, mesmo só com a prova regular); sem nota equivalente "
+                     "nesta área. Diagnóstico de 22/12/2026 em docs/status/back.md")
+SEM_ESCALA = {  # (ano, área): erro mediano medido no diagnóstico, em pontos
+    (2011, "CN"): 17, (2013, "MT"): 16, (2017, "CH"): 12, (2017, "CN"): 13,
+    (2017, "MT"): 43, (2018, "CN"): 8, (2019, "MT"): 21,
+}
+
 PONTOS = [-4 + 8 * i / 39 for i in range(40)]  # 40 pontos de quadratura
 PRIORI = [math.exp(-t * t / 2) for t in PONTOS]  # normal padrão
 
@@ -378,6 +398,13 @@ def chave_questao(q: dict) -> str:
     return f"{q['numero']}" + (f"-{q['lingua_estrangeira']}" if q.get("lingua_estrangeira") else "")
 
 
+def sem_escala_do_ano(ano: int, escalas: dict) -> dict:
+    """Campo "sem_escala" do arquivo de escala: o porquê de cada área sem escala."""
+    motivos = {s: MOTIVO_SEM_ESCALA.format(erro=e) for (a, s), e in sorted(SEM_ESCALA.items())
+               if a == ano and s not in escalas}
+    return {"sem_escala": motivos} if motivos else {}
+
+
 def importar(ano: int, refazer_escala: bool = False) -> None:
     ctx = contexto_ssl()
     pasta_cache = CACHE / str(ano) / "microdados"
@@ -426,6 +453,9 @@ def importar(ano: int, refazer_escala: bool = False) -> None:
         if sigla in gravadas and not refazer_escala:
             print(f"escala {sigla} {ano}: reaproveitada de {destino_escala.name}")
             continue
+        if (ano, sigla) in SEM_ESCALA and not refazer_escala:
+            print(f"escala {sigla} {ano}: não estimada de propósito (ver SEM_ESCALA)")
+            continue
         e = estimar_escala(sigla, sorted(cods), por_prova, participantes)
         if e:
             escalas[sigla] = e
@@ -435,7 +465,8 @@ def importar(ano: int, refazer_escala: bool = False) -> None:
             print(f"  escala {sigla}: mantida a gravada (a nova não reproduziu as notas)")
     destino_escala.parent.mkdir(parents=True, exist_ok=True)
     destino_escala.write_text(json.dumps({"ano": ano, "modelo": "TRI 3PL, D=1, EAP, priori N(0,1), 40 pontos em [-4, 4]; nota = k*theta + m",
-                                          "areas": escalas}, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+                                          "areas": escalas, **sem_escala_do_ano(ano, escalas)},
+                                         ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
 
     # Provas sem candidatos na amostra padrão: busca dirigida no arquivo completo.
     faltam: dict[str, set] = {}
