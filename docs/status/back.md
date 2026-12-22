@@ -83,7 +83,20 @@ linhas em branco); 7. detalhes de texto (aspas 2000, hífen+espaço, espaço em 
   2005 Q046 "(cid:121)" (Braile, correção à mão), 1999 Q025 "1 2" no texto escondido (fração 1/2 empilhada; antes
   "12"), 2006 Q040 "km ," no texto escondido. 2008 Q006 tem edição à mão só nas alternativas (mudou só o enunciado).
   2010 regular D1 igual. Verificador: 587 antes e depois.
-- 8: a fazer.
+- **8a PRONTO (22/12):** 2010, figura escaneada que cobria a questão. Causa: no regular D2 várias figuras são uma
+  folha A4 escaneada inteira (2479 x 3508 px), quase toda branca, posta fora do lugar e recortada pelo PDF (às vezes
+  3 folhas sobrepostas, cada uma mostrando um pedaço); no D1 Q075, um mapa de fundo branco que desce sob o texto. A
+  caixa da imagem cobria a questão e o texto entrava na figura. `extrair_prova_regular.py` (só perfis de 2010,
+  `FUNDO_2010`): `caixas_da_tinta` troca a imagem pelos pedaços que aparecem de fato na página (tinta da folha que
+  também está na página, sem tinta da página onde a folha é branca). Mudou: reg. D1 Q075 (só o mapa; texto e
+  trechos I-IV agora são texto) e Q082 (texto em volta do gráfico); reg. D2 Q095-espanhol, Q136 (alternativas-imagem
+  agora diferentes; figura da lousa no enunciado), Q138, Q144, Q147, Q149 e Q151 (figuras que faltavam), Q150 (sem
+  figura falsa), Q153 (figura dos tanques), Q156, Q158, Q160, Q162, Q164, Q166, Q173 (texto fora da figura).
+  Imagens apagadas: reg. D2 Q136_f7 a f11 (sem outras referências). 2ª aplicação D1 e D2: iguais. Verificador: 587
+  antes, 586 depois. D1 gravado só nas Q075 e Q082 (Q004-006 têm correção à mão no próprio JSON).
+- 8b: a fazer. (1) questão inteira numa imagem, outra causa (questão na largura da página toda): reg. D2
+  Q095-ingles, 2ª apl. D1 Q052 e Q060; (2) alternativas-imagem repetidas da 2ª apl. D2 (Q136 Q137 Q146 Q154 Q163
+  Q164 Q165 Q177): não investigadas.
 
 **Estado (antes do pedido acima):** nenhum pedido aberto da correção. Tudo commitado e enviado. Nada publicado (só com a revisão completa e o
 sim da Roberta). Verificador (`python3 scripts/manutencao.py --so-verificar`): **593 pendências**, estável.

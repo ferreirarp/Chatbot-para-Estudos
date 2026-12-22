@@ -31,6 +31,14 @@ certos (→, ≤, ×, ↑): `regular_D1_CD1_Q009/Q025/Q035/Q056/Q057.png`, `bloc
 `blocos/regular_D1_CD1_T14_f2.png` (quadro dos indicadores, usado pela Q014). Nomes iguais; nada apagado. Ainda faltam
 em 1999 a linha separadora no pé (conserto 4).
 
+**AVISO DA BACK (22/12/2026) — conserto 8a feito (2010, figura escaneada cobrindo a questão):** regravados
+`data/enem/2010/regular_D2_CD7.json` (inteiro) e, no `regular_D1_CD1.json`, só as Q075 e Q082. Agora com texto
+separado da figura: reg. D1 Q075 (só o mapa na figura), Q082; reg. D2 Q095-espanhol, Q144, Q147, Q156, Q158, Q160,
+Q162, Q164, Q166, Q173. Figuras que faltavam: reg. D2 Q136 (lousa), Q149, Q151, Q153 (tanques). Reg. D2 Q136: as 5
+alternativas-imagem agora são diferentes (antes repetidas). Q138 e Q153: suas edições continuam valendo. Imagens
+apagadas: reg. D2 Q136_f7 a f11. Falta (8b): reg. D2 Q095-ingles, 2ª apl. D1 Q052 e Q060 (questão inteira, outra
+causa) e as alternativas repetidas da 2ª apl. D2.
+
 **AVISO DA BACK (22/12/2026) — conserto 7 feito (detalhes de texto):** regravados os JSON de questões de 1998,
 1999, 2000, 2004, 2005, 2006, 2007 e 2008 e os textos de apoio de 1998, 1999, 2000 e 2006. Mudou: aspas “ ” em 2000
 (Q004, Q010, Q018, Q024, Q029, Q032, Q035, Q045, Q051, Q057, T52); hífen + espaço nas alternativas (2005 Q053; 2006

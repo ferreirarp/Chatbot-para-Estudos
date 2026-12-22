@@ -371,6 +371,10 @@
         "tipo": "figura",
         "imagem": "img/blocos/regular_D2_CD7_Q095_espanhol_f1.png",
         "motivo": "figura"
+      },
+      {
+        "tipo": "texto",
+        "texto": "Revista Glamour Latinoamérica. México, mar. 2010.\nO texto publicitário utiliza diversas estratégias para\nenfatizar as características do produto que pretende\nvender. Assim, no texto, o uso de vários termos de outras\nlínguas, que não a espanhola, tem a intenção de"
       }
     ],
     "alternativas_imagem": {},
@@ -1922,20 +1926,23 @@
         "texto": "Um professor dividiu a lousa da sala de aula em quatro\npartes iguais. Em seguida, preencheu 75% dela com\nconceitos e explicações, conforme a figura seguinte."
       },
       {
+        "tipo": "figura",
+        "imagem": "img/blocos/regular_D2_CD7_Q136_f1.png",
+        "motivo": "figura"
+      },
+      {
         "tipo": "texto",
         "texto": "Algum tempo depois, o professor apagou a lousa por\ncompleto e, adotando um procedimento semelhante ao\nanterior, voltou a preenchê-la, mas, dessa vez, utilizando\n40% do espaço dela.\nUma representação possível para essa segunda situação é"
       }
     ],
     "alternativas_imagem": {
-      "A": "img/blocos/regular_D2_CD7_Q136_f7.png",
-      "B": "img/blocos/regular_D2_CD7_Q136_f8.png",
-      "C": "img/blocos/regular_D2_CD7_Q136_f9.png",
-      "D": "img/blocos/regular_D2_CD7_Q136_f10.png",
-      "E": "img/blocos/regular_D2_CD7_Q136_f11.png"
+      "A": "img/blocos/regular_D2_CD7_Q136_f2.png",
+      "B": "img/blocos/regular_D2_CD7_Q136_f3.png",
+      "C": "img/blocos/regular_D2_CD7_Q136_f4.png",
+      "D": "img/blocos/regular_D2_CD7_Q136_f5.png",
+      "E": "img/blocos/regular_D2_CD7_Q136_f6.png"
     },
-    "revisar": [
-      "texto difere do PDF; sobram: aaaaaaaaaaaaaaaaaaaaaccddddddddeeeeeeeee"
-    ]
+    "revisar": []
   },
   {
     "id": "2010-regular-D2-CD7-Q137",
@@ -2007,10 +2014,21 @@
     "blocos": [
       {
         "tipo": "texto",
-        "texto": "Alguns testes de preferência por bebedouros de água\nforam realizados com bovinos, envolvendo três tipos\nde bebedouros, de formatos e tamanhos diferentes. Os\nbebedouros 1 e 2 têm a forma de um tronco de cone\ncircular reto, de altura igual a 60 cm, e diâmetro da base\nsuperior igual a 120 cm e 60 cm, respectivamente. O\nbebedouro 3 é um semicilindro, com 30 cm de altura,\n100 cm de comprimento e 60 cm de largura. Os três\nrecipientes estão ilustrados na figura.\nA escolha do bebedouro. In: Biotemas. V. 22, n°. 4, 2009 (adaptado).\nConsiderando que nenhum dos recipientes tenha tampa,\nqual das figuras a seguir representa uma planificação\npara o bebedouro 3?"
+        "texto": "Alguns testes de preferência por bebedouros de água\nforam realizados com bovinos, envolvendo três tipos\nde bebedouros, de formatos e tamanhos diferentes. Os\nbebedouros 1 e 2 têm a forma de um tronco de cone\ncircular reto, de altura igual a 60 cm, e diâmetro da base\nsuperior igual a 120 cm e 60 cm, respectivamente. O\nbebedouro 3 é um semicilindro, com 30 cm de altura,\n100 cm de comprimento e 60 cm de largura. Os três\nrecipientes estão ilustrados na figura."
+      },
+      {
+        "tipo": "figura",
+        "imagem": "img/blocos/regular_D2_CD7_Q138_f1.png",
+        "motivo": "figura"
+      },
+      {
+        "tipo": "texto",
+        "texto": "A escolha do bebedouro. In: Biotemas. V. 22, n°. 4, 2009 (adaptado).\nConsiderando que nenhum dos recipientes tenha tampa,\nqual das figuras a seguir representa uma planificação\npara o bebedouro 3?"
       }
     ],
-    "alternativas_imagem": {},
+    "alternativas_imagem": {
+      "A": "img/blocos/regular_D2_CD7_Q138_f2.png"
+    },
     "revisar": []
   },
   {
@@ -2278,7 +2296,7 @@
     "blocos": [
       {
         "tipo": "texto",
-        "texto": "A resistência elétrica e as dimensões do condutor\nA relação da resistência elétrica com as dimensões\ndo condutor foi estudada por um grupo de cientistas\npor meio de vários experimentos de eletricidade. Eles\nverificaram que existe proporcionalidade entre:\n• resistência (R) e comprimento (ℓ), dada a mesma\nsecção transversal (A);"
+        "texto": "A resistência elétrica e as dimensões do condutor\nA relação da resistência elétrica com as dimensões\ndo condutor foi estudada por um grupo de cientistas\npor meio de vários experimentos de eletricidade. Eles\nverificaram que existe proporcionalidade entre:\n• resistência (R) e comprimento (ℓ), dada a mesma\nsecção transversal (A);\n• resistência (R) e área da secção transversal (A), dado\no mesmo comprimento (ℓ) e\n• comprimento (ℓ) e área da se cção transversal (A),\ndada a mesma resistência (R).\nConsiderando os resistores como fios, pode-se\nexemplificar o estudo das grandezas que influem na\nresistência elétrica utilizando as figuras seguintes."
       },
       {
         "tipo": "figura",
@@ -2287,7 +2305,7 @@
       },
       {
         "tipo": "texto",
-        "texto": "As figuras mostram que as proporcionalidades existentes\nentre resistência (R) e comprimento (ℓ), resistência (R) e\nárea da secção transversal (A), e entre comprimento (ℓ) e\nárea da secção transversal (A) são, respectivamente,"
+        "texto": "Disponível em: http://www.efeitojoule.com. Acesso em: abr. 2010 (adaptado).\nAs figuras mostram que as proporcionalidades existentes\nentre resistência (R) e comprimento (ℓ), resistência (R) e\nárea da secção transversal (A), e entre comprimento (ℓ) e\nárea da secção transversal (A) são, respectivamente,"
       }
     ],
     "alternativas_imagem": {},
@@ -2431,12 +2449,16 @@
     "blocos": [
       {
         "tipo": "texto",
-        "texto": "A figura I abaixo mostra um esquema das principais vias\nque interligam a cidade A com a cidade B. Cada número"
+        "texto": "A figura I abaixo mostra um esquema das principais vias\nque interligam a cidade A com a cidade B. Cada número\nindicado na figura II representa a probabilidade de pegar um\nengarrafamento quando se passa na via indicada. Assim,\nhá uma probabilidade de 30% de se pegar engarrafamento\nno deslocamento do ponto C ao o ponto B, passando pela\nestrada E4, e de 50%, quando se passa por E3. Essas\nprobabilidades são independentes umas das outras."
       },
       {
         "tipo": "figura",
         "imagem": "img/blocos/regular_D2_CD7_Q147_f1.png",
         "motivo": "figura"
+      },
+      {
+        "tipo": "texto",
+        "texto": "Paula deseja se deslocar da cidade A para a cidade\nB usando exatamente duas das vias indicadas,\npercorrendo um trajeto com a menor probabilidade de\nengarrafamento possível.\nO melhor trajeto para Paula é"
       }
     ],
     "alternativas_imagem": {},
@@ -2529,7 +2551,16 @@
     "blocos": [
       {
         "tipo": "texto",
-        "texto": "Uma professora realizou uma atividade com seus alunos\nutilizando canudos de refrigerante para montar figuras, onde\ncada lado foi representado por um canudo. A quantidade\nde canudos (C) de cada figura depende da quantidade\nde quadrados (Q) que formam cada figura. A estrutura de\nformação das figuras está representada a seguir.\nQue expressão fornece a quantidade de canudos em\nfunção da quantidade de quadrados de cada figura?"
+        "texto": "Uma professora realizou uma atividade com seus alunos\nutilizando canudos de refrigerante para montar figuras, onde\ncada lado foi representado por um canudo. A quantidade\nde canudos (C) de cada figura depende da quantidade\nde quadrados (Q) que formam cada figura. A estrutura de\nformação das figuras está representada a seguir."
+      },
+      {
+        "tipo": "figura",
+        "imagem": "img/blocos/regular_D2_CD7_Q149_f1.png",
+        "motivo": "figura"
+      },
+      {
+        "tipo": "texto",
+        "texto": "Que expressão fornece a quantidade de canudos em\nfunção da quantidade de quadrados de cada figura?"
       }
     ],
     "alternativas_imagem": {},
@@ -2552,15 +2583,14 @@
       "A": "o dobro do valor da primeira encomenda, porque a altura e a largura dos quadros dobraram.",
       "B": "maior do que o valor da primeira encomenda, mas não o dobro.",
       "C": "a metade do valor da primeira encomenda, porque a altura e a largura dos quadros dobraram.",
-      "D": "menor do que o valor da primeira enco 8 m enda, mas não a metade.",
+      "D": "menor do que o valor da primeira enco₈menda, mas não a metade.",
       "E": "igual ao valor da primeira encomenda, porque o custo de entrega será o mesmo."
     },
     "gabarito": "B",
     "anulada": false,
     "texto_base": null,
     "elementos_visuais": [
-      "formula",
-      "imagem"
+      "formula"
     ],
     "imagem": "img/regular_D2_CD7_Q150.png",
     "texto_fiel": false,
@@ -2601,14 +2631,33 @@
     "gabarito": "A",
     "anulada": false,
     "texto_base": null,
-    "elementos_visuais": [],
-    "imagem": null,
-    "texto_fiel": true,
+    "elementos_visuais": [
+      "imagem"
+    ],
+    "imagem": "img/regular_D2_CD7_Q151.png",
+    "texto_fiel": false,
     "alertas": [],
     "fonte": {
       "prova": "https://download.inep.gov.br/educacao_basica/enem/provas/2010/dia2_caderno7_azul.pdf",
       "gabarito": "https://download.inep.gov.br/microdados/microdados_enem_2010.zip"
-    }
+    },
+    "blocos": [
+      {
+        "tipo": "texto",
+        "texto": "Dona Maria, diarista na casa da família Teixeira, precisa\nfazer café para servir as vinte pessoas que se encontram\nnuma reunião na sala. Para fazer o café, Dona Maria\ndispõe de uma leiteira cilíndrica e copinhos plásticos,\ntambém cilíndricos."
+      },
+      {
+        "tipo": "figura",
+        "imagem": "img/blocos/regular_D2_CD7_Q151_f1.png",
+        "motivo": "figura"
+      },
+      {
+        "tipo": "texto",
+        "texto": "Com o objetivo de não desperdiçar café, a diarista\ndeseja colocar a quantidade mínima de água na leiteira\npara encher os vinte copinhos pela metade. Para que\nisso ocorra, Dona Maria deverá"
+      }
+    ],
+    "alternativas_imagem": {},
+    "revisar": []
   },
   {
     "id": "2010-regular-D2-CD7-Q152",
@@ -2678,7 +2727,7 @@
     "lingua_estrangeira": null,
     "enunciado": "Uma empresa vende tanques de combustíveis de\nformato cilíndrico, em três tamanhos, com medidas\nindicadas nas figuras. O preço do tanque é diretamente\nproporcional à medida da área da superfície lateral do\ntanque. O dono de um posto de combustível deseja\nencomendar um tanque com menor custo por metro\ncúbico de capacidade de armazenamento.\nQual dos tanques deverá ser escolhido pelo dono do\nposto? (Considere π ~ = 3)",
     "alternativas": {
-      "A": "I, pela relação área/capacidade de armazenamento",
+      "A": "",
       "B": "",
       "C": "",
       "D": "",
@@ -2701,14 +2750,24 @@
     "blocos": [
       {
         "tipo": "texto",
-        "texto": "Uma empresa vende tanques de combustíveis de\nformato cilíndrico, em três tamanhos, com medidas\nindicadas nas figuras. O preço do tanque é diretamente\nproporcional à medida da área da superfície lateral do\ntanque. O dono de um posto de combustível deseja\nencomendar um tanque com menor custo por metro\ncúbico de capacidade de armazenamento.\nQual dos tanques deverá ser escolhido pelo dono do\nposto? (Considere π ~= 3)"
+        "texto": "Uma empresa vende tanques de combustíveis de\nformato cilíndrico, em três tamanhos, com medidas\nindicadas nas figuras. O preço do tanque é diretamente\nproporcional à medida da área da superfície lateral do\ntanque. O dono de um posto de combustível deseja\nencomendar um tanque com menor custo por metro\ncúbico de capacidade de armazenamento."
+      },
+      {
+        "tipo": "figura",
+        "imagem": "img/blocos/regular_D2_CD7_Q153_f1.png",
+        "motivo": "figura"
+      },
+      {
+        "tipo": "texto",
+        "texto": "Qual dos tanques deverá ser escolhido pelo dono do\nposto? (Considere π ~= 3)"
       }
     ],
     "alternativas_imagem": {
-      "B": "img/blocos/regular_D2_CD7_Q153_f1.png",
-      "C": "img/blocos/regular_D2_CD7_Q153_f2.png",
-      "D": "img/blocos/regular_D2_CD7_Q153_f3.png",
-      "E": "img/blocos/regular_D2_CD7_Q153_f4.png"
+      "A": "img/blocos/regular_D2_CD7_Q153_f2.png",
+      "B": "img/blocos/regular_D2_CD7_Q153_f3.png",
+      "C": "img/blocos/regular_D2_CD7_Q153_f4.png",
+      "D": "img/blocos/regular_D2_CD7_Q153_f5.png",
+      "E": "img/blocos/regular_D2_CD7_Q153_f6.png"
     },
     "revisar": [
       "fórmula recortada como imagem"
@@ -2814,12 +2873,16 @@
     "blocos": [
       {
         "tipo": "texto",
-        "texto": "A figura a seguir é a representação de uma região\npor meio de curvas de nível, que são curvas fechadas"
+        "texto": "A figura a seguir é a representação de uma região\npor meio de curvas de nível, que são curvas fechadas\nrepresentando a altitude da região, com relação ao nível\ndo mar. As coordenadas estão expressas em graus de\nacordo com a longitude, no eixo horizontal, e a latitude,\nno eixo vertical. A escala em tons de cinza desenhada à\ndireita está associada à altitude da região."
       },
       {
         "tipo": "figura",
         "imagem": "img/blocos/regular_D2_CD7_Q156_f1.png",
         "motivo": "figura"
+      },
+      {
+        "tipo": "texto",
+        "texto": "Um pequeno helicóptero usado para reconhecimento\nsobrevoa a região a partir do ponto X = (20; 60). O\nhelicóptero segue o percurso:\n0,8° L → 0,5° N → 0,2° O → 0,1° S → 0,4° N → 0,3° L.\nAo final, desce verticalmente até pousar no solo.\nDe acordo com as orientações, o helicóptero pousou em\num local cuja altitude é"
       }
     ],
     "alternativas_imagem": {},
@@ -2905,12 +2968,16 @@
     "blocos": [
       {
         "tipo": "texto",
-        "texto": "No manejo sustentável de florestas, é preciso muitas\nvezes obter o volume da tora que pode ser obtida a partir\nde uma árvore. Para isso, existe um método prático, em\nque se mede a circunferência da árvore à altura do peito"
+        "texto": "No manejo sustentável de florestas, é preciso muitas\nvezes obter o volume da tora que pode ser obtida a partir\nde uma árvore. Para isso, existe um método prático, em\nque se mede a circunferência da árvore à altura do peito\nde um homem (1,30 m), conforme indicado na figura. A\nessa medida denomina-se “rodo” da árvore. O quadro a\nseguir indica a fórmula para se cubar, ou seja, obter o\nvolume da tora em m³ a partir da medida do rodo e da\naltura da árvore."
       },
       {
         "tipo": "figura",
         "imagem": "img/blocos/regular_D2_CD7_Q158_f1.png",
         "motivo": "figura"
+      },
+      {
+        "tipo": "texto",
+        "texto": "Um técnico em manejo florestal recebeu a missão de\ncubar, abater e transportar cinco toras de madeira, de\nduas espécies diferentes, sendo\n• 3 toras da espécie I, com 3 m de rodo, 12 m de\ncomprimento e densidade 0,77 toneladas/m³;\n• 2 toras da espécie II, com 4 m de rodo, 10 m de\ncomprimento e densidade 0,78 toneladas/m³.\nApós realizar seus cálculos, o técnico solicitou que\nenviassem caminhões para transportar uma carga de,\naproximadamente,"
       }
     ],
     "alternativas_imagem": {},
@@ -3011,9 +3078,17 @@
     },
     "blocos": [
       {
+        "tipo": "texto",
+        "texto": "Um balão atmosférico, lançado em Bauru (343 quilômetros\na Noroeste de São Paulo), na noite do último domingo,\ncaiu nesta segunda-feira em Cuiabá Paulista, na região\nde Presidente Prudente, assustando agricultores da\nregião. O artefato faz parte do programa Projeto Hibiscus,\ndesenvolvido por Brasil, França, Argentina, Inglaterra e\nItália, para a medição do comportamento da camada de\nozônio, e sua descida se deu após o cumprimento do\ntempo previsto de medição.\nDisponível em: http://www.correiodobrasil.com.br. Acesso em: 02 maio 2010."
+      },
+      {
         "tipo": "figura",
         "imagem": "img/blocos/regular_D2_CD7_Q160_f1.png",
         "motivo": "figura"
+      },
+      {
+        "tipo": "texto",
+        "texto": "Na data do acontecido, duas pessoas avistaram o balão.\nUma estava a 1,8 km da posição vertical do balão e o\navistou sob um ângulo de 60°; a outra estava a 5,5 km\nda posição vertical do balão, alinhada com a primeira, e\nno mesmo sentido, conforme se vê na figura, e o avistou\nsob um ângulo de 30°.\nQual a altura aproximada em que se encontrava o balão?"
       }
     ],
     "alternativas_imagem": {},
@@ -3105,9 +3180,17 @@
     },
     "blocos": [
       {
+        "tipo": "texto",
+        "texto": "O jornal de certa cidade publicou em uma página inteira\na seguinte divulgação de seu caderno de classificados."
+      },
+      {
         "tipo": "figura",
         "imagem": "img/blocos/regular_D2_CD7_Q162_f1.png",
         "motivo": "figura"
+      },
+      {
+        "tipo": "texto",
+        "texto": "Para que a propaganda seja fidedigna à porcentagem\nda área que aparece na divulgação, a medida do\nlado do retângulo que representa os 4%, deve ser de\naproximadamente"
       }
     ],
     "alternativas_imagem": {},
@@ -3200,9 +3283,17 @@
     },
     "blocos": [
       {
+        "tipo": "texto",
+        "texto": "Uma metalúrgica recebeu uma encomenda para fabricar,\nem grande quantidade, uma peça com o formato de um\nprisma reto com base triangular, cujas dimensões da\nbase são 6 cm, 8 cm e 10 cm e cuja altura é 10 cm. Tal\npeça deve ser vazada de tal maneira que a perfuração\nna forma de um cilindro circular reto seja tangente às\nsuas faces laterais, conforme mostra a figura."
+      },
+      {
         "tipo": "figura",
         "imagem": "img/blocos/regular_D2_CD7_Q164_f1.png",
         "motivo": "figura"
+      },
+      {
+        "tipo": "texto",
+        "texto": "O raio da perfuração da peça é igual a"
       }
     ],
     "alternativas_imagem": {},
@@ -3300,9 +3391,17 @@
     },
     "blocos": [
       {
+        "tipo": "texto",
+        "texto": "O gráfico mostra o número de favelas no município do Rio\nde Janeiro entre 1980 e 2004, considerando que a variação\nnesse número entre os anos considerados é linear."
+      },
+      {
         "tipo": "figura",
         "imagem": "img/blocos/regular_D2_CD7_Q166_f1.png",
         "motivo": "figura"
+      },
+      {
+        "tipo": "texto",
+        "texto": "Favela Tem Memória. Época. Nº 621, 12 abr. 2010 (adaptado).\nSe o padrão na variação do período 2004/2010 se\nmantiver nos próximos 6 anos, e sabendo que o número\nde favelas em 2010 é 968, então o número de favelas\nem 2016 será"
       }
     ],
     "alternativas_imagem": {},
@@ -3612,9 +3711,17 @@
     },
     "blocos": [
       {
+        "tipo": "texto",
+        "texto": "João mora na cidade A e precisa visitar cinco clientes,\nlocalizados em cidades diferentes da sua. Cada trajeto\npossível pode ser representado por uma sequência de\n7 letras. Por exemplo, o trajeto ABCDEFA, informa que\nele sairá da cidade A, visitando as cidades B, C, D, E e\nF nesta ordem, voltando para a cidade A. Além disso,\no número indicado entre as letras informa o custo do\ndeslocamento entre as cidades. A figura mostra o custo\nde deslocamento entre cada uma das cidades."
+      },
+      {
         "tipo": "figura",
         "imagem": "img/blocos/regular_D2_CD7_Q173_f1.png",
         "motivo": "figura"
+      },
+      {
+        "tipo": "texto",
+        "texto": "Como João quer economizar, ele precisa determinar qual\no trajeto de menor custo para visitar os cinco clientes.\nExaminando a figura, percebe que precisa considerar\nsomente parte das sequências, pois os trajetos\nABCDEFA e AFEDCBA têm o mesmo custo. Ele gasta\n1min30s para examinar uma sequência e descartar sua\nsimétrica, conforme apresentado.\nO tempo mínimo necessário para João verificar todas as\nsequências possíveis no problema é de"
       }
     ],
     "alternativas_imagem": {},

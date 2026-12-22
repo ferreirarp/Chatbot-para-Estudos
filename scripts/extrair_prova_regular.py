@@ -224,11 +224,119 @@ def tirar_faixas_da_borda(pg) -> None:
     # imagem que passa da borda da página (regular D2 Q144: figura em 567-1097
     # numa página de 826): conta só a parte visível. Sem isso, a parte dentro
     # da questão ficava abaixo de 30% da caixa e a figura não era vista.
+    # Folha A4 escaneada inteira: troca a imagem pelos pedaços que aparecem (uma imagem por pedaço; nenhuma se
+    # nada aparece). O recorte da figura desenha a página, então só a caixa importa.
+    imagens = []
     for im in pg.objects.get("image", []):
         x0, top, x1, bottom = max(im["x0"], 0), max(im["top"], 0), min(im["x1"], pg.width), min(im["bottom"], pg.height)
-        if (x0, top, x1, bottom) != (im["x0"], im["top"], im["x1"], im["bottom"]) and x1 > x0 and bottom > top:
-            im.update(x0=x0, top=top, x1=x1, bottom=bottom, width=x1 - x0, height=bottom - top)
+        caixas = caixas_da_tinta(im, (x0, top, x1, bottom), pg) if x1 > x0 and bottom > top else None
+        for c in caixas or []:
+            imagens.append(dict(im, x0=c[0], top=c[1], x1=c[2], bottom=c[3], width=c[2] - c[0], height=c[3] - c[1],
+                                y0=pg.height - c[3], y1=pg.height - c[1]))
+        if caixas is None:
+            if (x0, top, x1, bottom) != (im["x0"], im["top"], im["x1"], im["bottom"]) and x1 > x0 and bottom > top:
+                im.update(x0=x0, top=top, x1=x1, bottom=bottom, width=x1 - x0, height=bottom - top)
+            imagens.append(im)
+    pg.objects["image"] = imagens
     tirar_rotulos_2010(pg)
+
+
+def caixas_da_tinta(im, visivel, pg):
+    """2010: algumas figuras vêm como uma folha A4 escaneada inteira (srcsize de 1500 px ou mais nos dois lados) ou
+    como imagem de fundo branco com mais de 500 letras da página por cima,
+    quase toda branca, posta fora do lugar e recortada pelo PDF (regular D2 Q160: caixa de -187 a 527 na
+    horizontal; Q138: três folhas sobrepostas, cada uma mostrando um pedaço). A caixa dela cobria a questão toda e
+    o texto virava parte da figura (questões inteiras numa imagem só; alternativas-imagem repetidas).
+    Devolve as caixas só dos pedaços que aparecem na página:
+    1. a tinta da folha (pixel mais escuro que 200 de 255), sem o lugar das letras da página (a folha às vezes traz
+       o texto da questão, escondido e reescrito por cima como letras), é partida em pedaços miúdos (faixa branca
+       de 6 pt);
+    2. um pedaço aparece se 70% da tinta dele está escura na página desenhada E a página não tem tinta onde a folha
+       é branca (a folha é opaca: o que aparece dela é igual a ela). Some assim o que o PDF esconde: cabeçalho
+       "MT - PROVA I", número de página, código do arquivo, desenhos de outras questões;
+    3. os pedaços que aparecem viram uma caixa por bloco (separados por 24 pt na vertical ou 36 pt na horizontal).
+    None se a imagem não é desse tipo ou os pixels não dão para ler."""
+    larg, alt = im.get("srcsize") or (0, 0)
+    letras = sum(1 for c in pg.chars if visivel[0] < (c["x0"] + c["x1"]) / 2 < visivel[2]
+                 and visivel[1] < (c["top"] + c["bottom"]) / 2 < visivel[3] and c["text"].strip())
+    # folha escaneada, ou imagem de fundo branco sob muito texto (regular D1 Q075: mapa em caixa que desce até o
+    # fim da coluna, sob 900 letras). Com pouco texto por cima é figura de verdade (rótulos, texto escondido).
+    if (larg < 1500 or alt < 1500) and letras < 500:
+        return None
+    try:
+        from PIL import Image, ImageChops, ImageDraw, ImageFilter
+        import io
+        filtros = [f for f, _ in im["stream"].get_filters()]
+        dados = im["stream"].get_data()
+        if filtros and "DCTDecode" in str(filtros[-1]):
+            img = Image.open(io.BytesIO(dados)).convert("L")
+        else:
+            img = Image.frombytes("L", (larg, alt), dados)
+    except Exception:
+        return None
+    K = 2  # pixels por ponto
+    x0, top, x1, bottom = visivel
+    px = lambda x: (x - im["x0"]) / (im["x1"] - im["x0"]) * img.width
+    py = lambda y: (y - im["top"]) / (im["bottom"] - im["top"]) * img.height
+    tam = (max(1, round((x1 - x0) * K)), max(1, round((bottom - top) * K)))
+    escura = lambda i: i.point(lambda v: 255 if v < 200 else 0)
+    tinta = escura(img.crop((px(x0), py(top), px(x1), py(bottom))).resize(tam))
+    pagina = escura(pg.crop((x0, top, x1, bottom)).to_image(resolution=72 * K).original.convert("L").resize(tam))
+    for camada in (tinta, pagina):  # o lugar das letras da página não conta, nem na folha nem na página
+        apaga = ImageDraw.Draw(camada)
+        for c in pg.chars:
+            if c["x1"] > x0 and c["x0"] < x1 and c["bottom"] > top and c["top"] < bottom:
+                apaga.rectangle(((c["x0"] - x0) * K - 1, (c["top"] - top) * K - 1,
+                                 (c["x1"] - x0) * K + 1, (c["bottom"] - top) * K + 1), fill=0)
+    # engrossadas 3 px: a folha e o desenho da página não batem pixel a pixel
+    pagina_grossa = pagina.filter(ImageFilter.MaxFilter(7))
+    tinta_grossa = tinta.filter(ImageFilter.MaxFilter(7))
+    conta = lambda i, c: i.crop(c).histogram()[255]  # pixels de tinta em c
+
+    def cortes(c, horizontal, vao):
+        """Partes de c (x0, y0, x1, y1 em pixels) com tinta, separadas por `vao` pixels brancos."""
+        parte = tinta.crop(c)
+        perfil = list(parte.resize((parte.width, 1) if horizontal else (1, parte.height), Image.BOX).getdata())
+        out, ini, branco = [], None, 0
+        for i, v in enumerate(perfil + [0] * vao):
+            if v:
+                ini = i if ini is None else ini
+                branco = 0
+            elif ini is not None:
+                branco += 1
+                if branco >= vao:
+                    a, b = ini, i - branco + 1
+                    out.append((c[0] + a, c[1], c[0] + b, c[3]) if horizontal else (c[0], c[1] + a, c[2], c[1] + b))
+                    ini, branco = None, 0
+        return out
+
+    def miudos(c, horizontal=False, parado=0):
+        """Corte em X e Y alternado até não partir mais (2 tentativas seguidas sem partir)."""
+        partes = cortes(c, horizontal, 6 * K)
+        if len(partes) == 1 and partes[0] == c or not partes:
+            return [c] if parado else miudos(c, not horizontal, 1)
+        return [m for p in partes for m in miudos(p, not horizontal, 0)]
+
+    def aparece(c):
+        tot = conta(tinta, c)
+        if not tot:
+            return False
+        vista = conta(ImageChops.multiply(tinta, pagina_grossa), c)
+        sobra = conta(ImageChops.subtract(pagina, tinta_grossa), c)  # página escura onde a folha é branca
+        return vista >= 0.7 * tot and sobra <= 0.3 * tot
+
+    visiveis = [m for m in miudos((0, 0) + tinta.size) if aparece(m)]
+    # agrupa os pedaços que aparecem: blocos separados por 24 pt na vertical ou 36 pt na horizontal
+    grupos = []
+    for m in sorted(visiveis, key=lambda m: (m[1], m[0])):
+        for g in grupos:
+            if m[0] < g[2] + 36 * K and g[0] < m[2] + 36 * K and m[1] < g[3] + 24 * K and g[1] < m[3] + 24 * K:
+                g[:] = [min(g[0], m[0]), min(g[1], m[1]), max(g[2], m[2]), max(g[3], m[3])]
+                break
+        else:
+            grupos.append(list(m))
+    caixas = [(x0 + g[0] / K, top + g[1] / K, x0 + g[2] / K, top + g[3] / K) for g in grupos]
+    return [c for c in caixas if c[2] - c[0] >= 15 and c[3] - c[1] >= 15]  # risco ou pedaço de letra não é figura
 
 
 # cinza da faixa do "Questão N": 30% de preto (CMYK) no regular, RGB na 2ª aplicação
