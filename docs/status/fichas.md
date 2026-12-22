@@ -48,8 +48,12 @@
   e E). **Q145:** a fórmula da figura da prova traz "M3/M5", mas a medida dada é M2; a ficha do professor avisa. A
   Q143 usa o tópico "medidas de tendência central (médias, moda e mediana)", como a Q138. Verificador: 5534 fichas,
   0 erro. **65 de 95.**
-- **Próximo lote exato:** 2013 reaplicação D2, lote 7 (Q151-160), arquivo
-  `scripts/fichas_enem/r2013rea_D2_lote07_Q151_160.py`; endereços na lista acima.
+  Lote 7 (Q151-160, `r2013rea_D2_lote07_Q151_160.py`; Matemática; figuras das Q153, Q158 e Q160 vistas): letras do
+  Descomplica todas iguais ao gabarito (job do firecrawl, 10 créditos), nenhum `sem_letra`. Contas dos distratores
+  refeitas; frase padrão onde a conta não foi achada (152 E, 154 B-D, 155 C e E, 156 E, 157 C-E, 158 B e E, 160 D).
+  Verificador: 5544 fichas, 0 erro. **75 de 95.**
+- **Próximo lote exato:** 2013 reaplicação D2, lote 8 (Q161-170), arquivo
+  `scripts/fichas_enem/r2013rea_D2_lote08_Q161_170.py`; endereços na lista acima.
 - **Questões com dúvida (2013 reaplicação D1):**
   - Q59: a página do Descomplica diz B no texto e 288/A no dado estruturado; a conta refeita dá B (gabarito).
   - Q79: página de resolução não achada em duas buscas; ficha sem link de resolução, resposta refeita (E).
