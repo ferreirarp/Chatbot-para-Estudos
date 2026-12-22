@@ -71,7 +71,10 @@
 - **2013 completo** (regular D1 e D2, reaplicação D1 e D2). **Próximo passo:** 2012 (ordem em `docs/plano.md`),
   começando pela regular D1 (`2012/regular_D1_CD1`, liberada em `provas_liberadas.txt`); ainda não há fichas de 2012.
   Antes: criar o comum da prova (como `r2013rea_D2_comum.py`) e a lista de links do Descomplica. O Firecrawl está sem
-  créditos: sem ele, as fichas saem com `sem_letra`, ou é preciso esperar a recarga.
+  créditos: sem ele, as fichas saem com `sem_letra`, ou é preciso esperar a recarga. **Decisão da Roberta (22/12):
+  esperar a recarga do Firecrawl antes de começar 2012.** Ao retomar: conferir se há créditos (um scrape de teste) e,
+  se houver, as 6 fichas `sem_letra` do lote 9 da 2013 reaplicação D2 (Q171, Q172, Q174, Q176, Q177, Q180) podem ter
+  a letra conferida e o `sem_letra` retirado.
 - **Questões com dúvida (2013 reaplicação D1):**
   - Q59: a página do Descomplica diz B no texto e 288/A no dado estruturado; a conta refeita dá B (gabarito).
   - Q79: página de resolução não achada em duas buscas; ficha sem link de resolução, resposta refeita (E).
