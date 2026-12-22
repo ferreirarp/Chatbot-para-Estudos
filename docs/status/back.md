@@ -103,8 +103,21 @@ linhas em branco); 7. detalhes de texto (aspas 2000, hífen+espaço, espaço em 
   imagens regravadas, mas valem as edições à mão. Verificador: 586 antes e depois. Nota: não há
   `regular_D1_CD1_textos_base.json` no repositório (o script gera um, com a T05 das Q004-006 corrigidas à mão);
   não gravei.
-- 8b (questão inteira, outra causa): a fazer. Questão na largura da página toda: reg. D2 Q095-ingles, 2ª apl. D1
-  Q052 e Q060.
+- **8b (questão inteira) PRONTO para 2ª apl. D1 Q052 e Q060 (22/12):** (1) a moldura da página da 2ª aplicação
+  (`eh_moldura`) agora é tirada da página em `tirar_faixas_da_borda`; na questão de largura total o meio dela caía
+  dentro da questão e tudo virava figura (Q060: o fluxograma fica figura, o texto volta a ser texto). (2)
+  `estruturar_questoes.py`, só 2010: 3 ou mais fios horizontais longos (60% da largura) não decorativos formam uma
+  tabela, que vira figura com a linha de títulos recuada logo acima (Q052: tabela feita só de fios; antes cada fio
+  era "traço solto" e a tabela inteira virava figura junto com o texto). Efeitos colaterais conferidos: imagens de
+  questão inteira da 2ª aplicação regravadas (margens um pouco diferentes, conferidas por amostra);
+  `elementos_visuais` "figura/gráfico" -> "formula" em D1 Q011 Q056 Q057 Q065 Q084 e D2 Q107 (era a moldura);
+  D2 Q109 perdeu o "alternativa continua em outra coluna" (a edição da correção continua valendo); D2 Q111 virou
+  texto (como a edição da correção) e a imagem `reaplicacao_D2_CD7_Q111_f1.png` foi apagada (sem referência em 2010).
+  Regular D1/D2: sem mudança. Verificador: 586 antes e depois.
+- 8b reg. D2 Q095-ingles: NÃO consertado no script (uma questão só). A foto do cartão-postal ocupa a coluna esquerda
+  (x 46-380, y 489-761) e o texto e as alternativas ficam na direita; o script corta a figura onde começam as
+  alternativas (y 602), leva junto o parágrafo da direita e perde a metade de baixo do cartão. Pedido à correção:
+  edição à mão (figura inteira + texto "Os cartões-postais costumam ser ... tem o propósito de").
 
 **Estado (antes do pedido acima):** nenhum pedido aberto da correção. Tudo commitado e enviado. Nada publicado (só com a revisão completa e o
 sim da Roberta). Verificador (`python3 scripts/manutencao.py --so-verificar`): **593 pendências**, estável.

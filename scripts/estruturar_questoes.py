@@ -527,6 +527,21 @@ def _conteudo(pg, ip, caixa, faixas_cab, revisar):
             objetos.append(g["caixa"])
             desenhados |= g["ids"]
     pequenos = [o for o in pequenos if id(o) not in desenhados]
+    if getattr(ex, "FUNDO_2010", False):
+        # 2010: tabela feita só de fios horizontais longos (2ª apl. D1 Q052): cada fio sozinho é "traço solto" e a
+        # tabela virava texto embaralhado. Três ou mais fios de mais de 60% da largura: a tabela é figura, com a
+        # linha de títulos acima do 1º fio (linhas recuadas logo acima; o parágrafo começa na margem).
+        fios = [o for o in vetores if o["bottom"] - o["top"] < 2 and o["x1"] - o["x0"] > 0.6 * (r[2] - r[0])]
+        if len(fios) >= 3:
+            tab = [min(o["x0"] for o in fios), min(o["top"] for o in fios),
+                   max(o["x1"] for o in fios), max(o["bottom"] for o in fios)]
+            for ln in sorted(linhas, key=lambda ln: -ln["bottom"]):
+                if ln["bottom"] > tab[1] + 1:
+                    continue
+                if ln["bottom"] < tab[1] - 30 or ln["x0"] < r[0] + 15:
+                    break
+                tab[1] = min(tab[1], ln["top"])
+            objetos.append(tab)
     caixas = [c for c in _juntar(objetos) if c[3] - c[1] >= 3]  # traço solto (separador) não é figura
     for o in pequenos:  # pequenos traços encostados num desenho fazem parte dele
         for c in caixas:

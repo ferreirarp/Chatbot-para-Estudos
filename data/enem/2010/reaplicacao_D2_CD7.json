@@ -992,7 +992,8 @@
     "anulada": false,
     "texto_base": null,
     "elementos_visuais": [
-      "figura/gráfico"
+      "figura/gráfico",
+      "formula"
     ],
     "imagem": "img/reaplicacao_D2_CD7_Q107.png",
     "texto_fiel": false,
@@ -1095,7 +1096,6 @@
     ],
     "alternativas_imagem": {},
     "revisar": [
-      "alternativa continua em outra coluna: conferir",
       "texto difere do PDF; sobram: ABEaaaaaaaabccdeeeeeeeghiilllmmnnnoooppq"
     ]
   },
@@ -1187,9 +1187,8 @@
     },
     "blocos": [
       {
-        "tipo": "figura",
-        "imagem": "img/blocos/reaplicacao_D2_CD7_Q111_f1.png",
-        "motivo": "figura"
+        "tipo": "texto",
+        "texto": "Quincas Borba mal podia encobrir a satisfação do triunfo.\nTinha uma asa de frango no prato, e trincava-a com\nfilosófica serenidade. Eu fiz-lhe ainda algumas objeções,\nmas tão frouxas, que ele não gastou muito tempo em\ndestruí-las.\n— Para entender bem o meu sistema, concluiu ele,\nimporta não esquecer nunca o princípio universal,\nrepartido e resumido em cada homem. Olha: a\nguerra, que parece uma calamidade, é uma operação\nconveniente, como se disséssemos o estalar dos dedos\nde Humanitas; a fome (e ele chupava filosoficamente a\nasa do frango), a fome é uma prova a que Humanitas\nsubmete a própria víscera. Mas eu não quero outro\ndocumento da sublimidade do meu sistema, senão este\nmesmo frango. Nutriu-se de milho, que foi plantado por\num africano, suponhamos, importado de Angola. Nasceu\nesse africano, cresceu, foi vendido; um navio o trouxe,\num navio construído de madeira cortada no mato por\ndez ou doze homens, levado por velas, que oito ou\ndez homens teceram, sem contar a cordoalha e outras\npartes do aparelho náutico. Assim, este frango, que eu\nalmocei agora mesmo, é o resultado de uma multidão\nde esforços e lutas, executadas com o único fim de dar\nmate ao meu apetite.\nASSIS, M. Memórias póstumas de Brás Cubas. Rio de Janeiro: Civilização Brasiliense, 1975.\nA filosofia de Quincas Borba — a Humanitas — contém\nprincípios que, conforme a explanação do personagem,\nconsideram a cooperação entre as pessoas uma forma de"
       }
     ],
     "alternativas_imagem": {},

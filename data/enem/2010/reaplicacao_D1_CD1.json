@@ -465,7 +465,7 @@
     "anulada": false,
     "texto_base": "2010-reaplicacao-D1-CD1-T11",
     "elementos_visuais": [
-      "figura/gráfico"
+      "formula"
     ],
     "imagem": "img/reaplicacao_D1_CD1_Q011.png",
     "texto_fiel": false,
@@ -2238,9 +2238,17 @@
     },
     "blocos": [
       {
+        "tipo": "texto",
+        "texto": "A tabela apresenta dados comparados de respostas de brasileiros, norte-americanos e europeus a perguntas\nrelacionadas à compreensão de fatos científicos pelo público leigo. Após cada afirmativa, entre parênteses, aparece\nse a afirmativa é Falsa ou Verdadeira. Nas três colunas da direita aparecem os respectivos percentuais de acertos dos\ntrês grupos sobre essas afirmativas."
+      },
+      {
         "tipo": "figura",
         "imagem": "img/blocos/reaplicacao_D1_CD1_Q052_f1.png",
         "motivo": "figura"
+      },
+      {
+        "tipo": "texto",
+        "texto": "Percepção pública de ciência: uma revisão metodológica e resultados para São Paulo.\nIndicadores de ciência, tecnologia e inovação em São Paulo. São Paulo: Fapesp, 2004 (adaptado).\nDe acordo com os dados apresentados na tabela, os norte-americanos, em relação aos europeus e aos brasileiros,\ndemonstram melhor compreender o fato científico sobre"
       }
     ],
     "alternativas_imagem": {},
@@ -2397,7 +2405,7 @@
     "anulada": false,
     "texto_base": null,
     "elementos_visuais": [
-      "figura/gráfico"
+      "formula"
     ],
     "imagem": "img/reaplicacao_D1_CD1_Q056.png",
     "texto_fiel": false,
@@ -2439,7 +2447,7 @@
     "anulada": false,
     "texto_base": null,
     "elementos_visuais": [
-      "figura/gráfico"
+      "formula"
     ],
     "imagem": "img/reaplicacao_D1_CD1_Q057.png",
     "texto_fiel": false,
@@ -2587,9 +2595,17 @@
     },
     "blocos": [
       {
+        "tipo": "texto",
+        "texto": "O Brasil é um dos países que obtêm melhores resultados na reciclagem de latinhas de alumínio. O esquema a seguir\nrepresenta as várias etapas desse processo:"
+      },
+      {
         "tipo": "figura",
         "imagem": "img/blocos/reaplicacao_D1_CD1_Q060_f1.png",
         "motivo": "figura"
+      },
+      {
+        "tipo": "texto",
+        "texto": "Disponível em: http://ambiente.hsw.uol.com.br. Acesso em: 27 abr. 2010 (adaptado).\nA temperatura do forno em que o alumínio é fundido é útil também porque"
       }
     ],
     "alternativas_imagem": {},
@@ -2820,7 +2836,7 @@
     "anulada": false,
     "texto_base": null,
     "elementos_visuais": [
-      "figura/gráfico",
+      "formula",
       "imagem"
     ],
     "imagem": "img/reaplicacao_D1_CD1_Q065.png",
@@ -3741,7 +3757,7 @@
     "anulada": false,
     "texto_base": null,
     "elementos_visuais": [
-      "figura/gráfico",
+      "formula",
       "imagem"
     ],
     "imagem": "img/reaplicacao_D1_CD1_Q084.png",

@@ -204,13 +204,19 @@ def tirar_faixas_da_borda(pg) -> None:
     passa da margem do texto, mais estreito que meia página; ex.: regular D2,
     x 493-605). Não é figura, mas entrava na coluna: virava "figura" falsa e
     tapava o espaço entre as alternativas (a 2ª linha de uma ia para a outra).
-    A moldura da 2ª aplicação (quase a página toda) fica."""
+    A moldura da 2ª aplicação (quase a página toda) também sai, logo abaixo."""
     for tipo in ("curve", "rect"):
         objs = pg.objects.get(tipo, [])
         fora = [o for o in objs if o["bottom"] - o["top"] >= 0.6 * (BASE - TOPO)
                 and o["x1"] - o["x0"] < 0.5 * pg.width and (o["x0"] < X_ESQ - 1 or o["x1"] > X_DIR + 1)]
         if fora:
             pg.objects[tipo] = [o for o in objs if not any(o is f for f in fora)]
+    # moldura da página (2ª aplicação): já não separava colunas (`eh_moldura`), mas na questão de largura total o
+    # meio dela cai dentro da questão e tudo virava figura (2ª apl. D1 Q052 e Q060)
+    for tipo in ("curve", "rect"):
+        objs = pg.objects.get(tipo, [])
+        if any(eh_moldura(o) for o in objs):
+            pg.objects[tipo] = [o for o in objs if not eh_moldura(o)]
     # faixa cinza do "Questão N" e logotipo do alto: curvas preenchidas no cinza
     # da decoração que passam da área do texto (pela margem ou pelo alto). A
     # caixa delas desce 55-300 pt abaixo do rótulo, então não cabiam na faixa do

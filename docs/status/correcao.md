@@ -31,6 +31,13 @@ certos (→, ≤, ×, ↑): `regular_D1_CD1_Q009/Q025/Q035/Q056/Q057.png`, `bloc
 `blocos/regular_D1_CD1_T14_f2.png` (quadro dos indicadores, usado pela Q014). Nomes iguais; nada apagado. Ainda faltam
 em 1999 a linha separadora no pé (conserto 4).
 
+**AVISO DA BACK (22/12/2026) — questão inteira numa imagem (2010):** 2ª apl. D1 Q052 (tabela agora é figura e o
+texto é texto) e Q060 (fluxograma figura, texto em texto) consertadas no script. Imagens de questão inteira da 2ª
+aplicação regravadas (só margens). D2 Q111: a imagem `reaplicacao_D2_CD7_Q111_f1.png` foi apagada (o script agora
+gera texto, como a sua edição). **Pedido:** reg. D2 Q095-ingles precisa de edição à mão: a figura atual leva o
+parágrafo da direita e corta o cartão-postal pela metade; o certo é a foto inteira do cartão (coluna esquerda, até o
+fim da página) como figura e o parágrafo "Os cartões-postais costumam ser ... tem o propósito de" como texto.
+
 **AVISO DA BACK (22/12/2026) — alternativas repetidas de 2010 feitas:** 2ª apl. D2 Q136, Q137, Q146, Q154, Q163,
 Q164, Q165 e Q177 agora têm uma imagem diferente por alternativa (só as imagens mudaram, mesmos nomes). Reg. D1 Q080
 e Q083: imagens regravadas, suas edições continuam valendo. Faltam: reg. D2 Q095-ingles e 2ª apl. D1 Q052 e Q060.
