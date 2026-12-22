@@ -267,6 +267,10 @@ Saída em `docs/status/listas/diagnostico_escalas_faltantes_2026-12-22.txt`. Res
   pelo Fala.BR). Quando chegar a resposta: rodar `--refazer-escala` com os parâmetros novos só nas áreas listadas.
 
 ## Pendências abertas da back (a Roberta decide a ordem)
+- **Pedidos da correção, 22/12 (reconferência de 2010), detalhes em `problemas-front-back.md` (Back, 22/12):** (1)
+  **gabarito marcado em verde** nas imagens de 2013 regular D1 (liberado) e da 2010 2ª aplicação (imagens inteiras e 3
+  recortes); (2) **2010: linha de texto virou figura no meio da frase** em reg. D1 Q053, Q067, Q073 e 2ª apl. D2 Q168.
+  Nenhuma dessas questões tem edição à mão em `edicoes.json`. Ao terminar, marcar "pronto" aqui.
 - **PEDIDO DA CORREÇÃO, 22/12 (a Roberta mandou fazer agora): texto comum sem rótulo que fica só na 1ª questão, 1998-2008.**
   Detalhes e lista em `problemas-front-back.md` (Back, item de 22/12) e `correcao.md` (registro 22/12, 2002). Casos
   conhecidos não consertados: 2002 Q011 (precisa do texto "Nativas do Brasil…", acima do nº 10), Q032 (texto e tabela
