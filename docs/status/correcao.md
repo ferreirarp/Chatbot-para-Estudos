@@ -14,7 +14,7 @@
   2005 Q026 Q046; 2006 Q049; 2007 Q048; 2008 Q006). Não liberadas.
 
 **Pela metade / falta fazer (correção):**
-1. Reconferir 1998-2008 depois dos consertos da back (**1998-2001 e 2003-2005 feitas em 22/12; 2002 espera conferir o conserto da back**; falta 2006-2008) (extração regravada em 21-22/12: textos de apoio comuns,
+1. Reconferir 1998-2008 depois dos consertos da back (**1998-2001 e 2003-2006 feitas em 22/12; 2002 espera conferir o conserto da back**; falta 2007-2008) (extração regravada em 21-22/12: textos de apoio comuns,
    Symbol de 1999, pé das imagens, aspas, poemas, créditos). Edições à mão antigas continuam valendo.
 2. À mão, agora possível pelo `edicoes.json` (a back passou a aceitar id de texto de apoio e `"apagar": true`):
    ~~1998 T31, 1999 T03 e T24~~ (feitos 22/12); 2010 2ª apl. D2 Q9 →
@@ -35,7 +35,7 @@
    "Escala de notas"). Ao conferir a 2016 2ª aplicação, decidir se a página mostra isso (ex.: "anulada; o Inep pontuou
    como A"); o script não muda.
 
-**Próximo passo exato:** `git pull` e reconferir **2006** do mesmo jeito (`comparar_pdf.py`, começo de cada
+**Próximo passo exato:** `git pull` e reconferir **2007** do mesmo jeito (`comparar_pdf.py`, começo de cada
 enunciado, folhas de contato com `docs/status/listas/folha_inteiras.py`, textos de apoio, varredura de caracteres). Ao fim: verificador, registro, commit e push, e parar. **Pendente (a Roberta escolheu seguir os anos
 antes):** conferir o conserto da back de 22/12 (commit 9dc1c41: textos de apoio novos em 1998 Q03-05, 2001 Q10-11 e
 Q49-50, 2002 Q10-11 Q31-32 Q41-42 Q60-61, 2003 Q20-21; imagens apagadas 2002 Q031 Q060, 2003 Q020) e fechar 2002.
@@ -263,3 +263,13 @@ Sugestão à redação (não bloqueia): 2001, `descricao` do texto 1 — "pousa 
   o aluno vê). "nᵒ 6" do T17 é o "º" do PDF. `checar.py 2005`: Q033 e Q036 "alternativa desalinhada?" são questões em
   imagem inteira, certas na folha de contato. Varredura de caracteres: nada. Nenhuma correção nova. Verificador:
   586 antes e depois.
+- 22/12: **2006 reconferida (não liberada).** Banco temporário com 2006; `comparar_pdf.py 2006 2006`: só textos de
+  apoio contados fora do trecho, rodapé ("PROVA 2006", "PÁGINA 16") e texto escondido de mapas (Q022). 39 imagens
+  inteiras completas; o traço no pé da Q021 (achado de 21/12) sumiu. Achados de 21/12 consertados pela back: T05
+  (números dos versos agora no começo da linha, estrofes certas; o título "Aula de português" é figura por ter sombra
+  no PDF, fica), Q008 (números das linhas no começo da linha, como pedem as alternativas "ℓ.1"), T52 (a linha "A
+  eficiência energética ε…" voltou a ser texto; só a fórmula é figura), T56 (crédito como texto). Q049: a edição à
+  mão segue necessária (a extração ainda cola as alternativas no enunciado). `checar.py 2006`: Q036 "linha
+  duplicada" e Q044 "alt A desalinhada?" são questões em imagem inteira, certas na folha de contato. Varredura de
+  caracteres (inclusive hífen + espaço nas alternativas): nada. Nenhuma correção nova. Verificador: 586 antes e
+  depois.
