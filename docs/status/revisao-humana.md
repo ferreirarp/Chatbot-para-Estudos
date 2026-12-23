@@ -53,7 +53,9 @@ prova; só muda se mudar a lista de apontadas ou uma sorteada for excluída); 3.
 
 ## 23/12/2026: página da 2013 regular D1 gerada de novo
 - `revisao_2013_regular_D1_CD1.html` enviada à Roberta no chat: 90 questões (7 obrigatórias), todas abrem com a página do PDF e as
-  figuras. Nenhuma decisão recebida; nada gravado no banco, nada publicado. Verificador: mesma lista de antes.
+  figuras. Nada publicado. Verificador: mesma lista de antes.
+- **Decisões recebidas (1 de 7 obrigatórias):** Q009 aprovada ("alarme falso do verificador"), guardada em
+  `docs/revisao-humana/2013.json`; sem correção de texto, o banco não mudou. Faltam Q089, Q046, Q068, Q065, Q053 e Q039.
 - "Os netos de teus mulatos" é a **D2 Q099**, não está no D1. Dois versos colados nela e dois partidos na D1 Q019: pedido à back em
   `problemas-front-back.md` (23/12). Depois do conserto, gerar de novo a página da prova que mudou.
 - Copiar a prévia para o Word (cópia real no Chromium, colada no LibreOffice; Word não testado): cada verso vira quebra de linha
