@@ -1,6 +1,10 @@
 # Situação: sessão back
 
 ## RESUMO PARA RETOMAR (atualizado em 22/12/2026; ler antes de continuar)
+**22/12, quebras de linha do PDF (pedido direto da Roberta, regra aprovada por ela): PRONTO.** Nada em andamento.
+`gerar_banco.py` agora chama `scripts/juntar_linhas.py` depois das edições. Os JSONs extraídos não mudaram. O que a
+correção reconfere está na seção "Quebras de linha do PDF" (mais abaixo). Verificador: 585 antes e depois, mesma lista.
+
 **Sessão de 22/12 (pedidos diretos da Roberta) encerrada. Nada em andamento, nada sem commit.** Feito (detalhes no
 1º item de "Pendências abertas"):
 - 2005 Q024: título do gráfico cortado no topo (e moldura da 2005 Q015): `ajustar_bordas()`.
@@ -199,6 +203,30 @@ ao fim de cada pedido, sem trabalho novo sem o sim dela.
 
 **Próximo passo:** nenhum obrigatório. A Roberta escolhe entre as pendências abaixo (sugestão: 2010, 5 questões
 inteiras numa imagem só, por ser defeito em 3+ questões de um ano ainda em correção).
+
+## Quebras de linha do PDF (22/12/2026)
+**Problema:** 2.550 das 6.470 questões do ENEM no banco apareciam com a linha partida no meio do parágrafo (contagem por
+prova, antes da regra: `docs/status/listas/quebras_de_linha_do_pdf.md`).
+**Regra** (`scripts/juntar_linhas.py`): se a 1ª palavra da linha de baixo não caberia na de cima, a quebra é da margem do
+PDF e a linha é juntada; se caberia, a quebra fica. Poema, lista, tabela, fala, título e referência têm proteção.
+**Resultado:** 11.342 textos mudaram (6.428 questões e textos-base; autorais, nenhum). Só mudaram espaços e quebras: o
+script para com erro se alguma letra mudar. Conferido com a margem real do PDF em 4 provas fora do ajuste: 3.210 junções
+certas e 17 erradas. Visto na página (Chromium) com 2 questões da 2023 regular D1 e da 2020 regular D1.
+**Marca `"corrido": true`** no bloco juntado: evita juntar de novo um bloco copiado para `edicoes.json`. Bloco escrito à
+mão com quebras de propósito que a regra junte: pôr `"corrido": true` nele em `edicoes.json` e gerar o banco.
+**Desfazer tudo:** tirar a linha `juntar_no_banco(...)` de `gerar_banco.py` e gerar o banco, ou `git revert` do commit.
+
+**A CORREÇÃO DEVE RECONFERIR** (comparar com o PDF; conserto à mão em `edicoes.json`, com `"corrido": true` no bloco):
+1. Poemas ou textos centralizados com versos juntados: 2016 reg. D1 Q86; 2015 reg. D2 Q91-inglês; 2022 reapl. D1
+   Q2-espanhol; 2023 reg. D1 Q3-inglês.
+2. Rótulos, títulos ou itens colados: 2012 reg. D2 Q107 ("INTELIGÊNCIA"/"AMOR"); 2012 reapl. D2 Q156 ("Analisando" colado
+   ao item Tipo V); 2013 reg. D2 Q123 (título e subtítulo); 2023 reg. D2 Q109 (fração solta).
+3. Suspeitas a olhar: 2016 reapl. D2 Q124; 2018 reg. D1 Q36; 2019 reapl. D1 Q32; 2025 Belém D1 Q43; 2026 reg. D1 Q29 e Q42.
+4. Em qualquer prova, ao revisar: parágrafos emendados quando a última linha do 1º enche a margem (erro mais comum) e
+   poemas de versos longos.
+5. 1998-2008, se forem liberadas: a regra vale para elas, mas não foi comparada com o PDF desses anos.
+**Não resolvido aqui:** cerca de 110 questões ainda têm verso, item ou fala colados pela página (`paragrafos()`); pedido em
+`problemas-front-back.md` (Front, 22/12). Páginas de revisão humana geradas antes: ver `revisao-humana.md`.
 
 ## Escala de notas em `importar_microdados.py` (pedido da download, 21/12; análise de 22/12, código NÃO mudado)
 **Situação (22/12):** conserto 1 FEITO e rodado (Roberta aprovou). `importar()` reaproveita cada área de

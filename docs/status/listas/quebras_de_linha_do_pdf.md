@@ -1,0 +1,94 @@
+# Quebras de linha do PDF, por prova
+
+Medido em 22/12/2026, **antes** da regra de `scripts/juntar_linhas.py`. Depois dela, no banco, as linhas partidas somem;
+restam os erros listados em `docs/status/back.md` (22/12, "Quebras de linha do PDF").
+
+Visível = a página mostra a linha partida. No dado = o texto guardado tem a quebra.
+
+| Prova | Questões | Visível | No dado | No banco? |
+|---|---|---|---|---|
+| 1998 regular D1 | 63 | 6 | 32 | não |
+| 1999 regular D1 | 63 | 6 | 45 | não |
+| 2000 regular D1 | 63 | 3 | 59 | não |
+| 2001 regular D1 | 63 | 19 | 57 | não |
+| 2002 regular D1 | 63 | 4 | 58 | não |
+| 2003 regular D1 | 63 | 9 | 29 | não |
+| 2004 regular D1 | 63 | 12 | 49 | não |
+| 2005 regular D1 | 63 | 11 | 36 | não |
+| 2006 regular D1 | 63 | 10 | 60 | não |
+| 2007 regular D1 | 63 | 10 | 59 | não |
+| 2008 regular D1 | 63 | 14 | 60 | não |
+| 2009 regular D1 | 90 | 28 | 90 | sim |
+| 2009 regular D2 | 90 | 24 | 86 | sim |
+| 2010 reaplicacao D1 | 90 | 46 | 90 | não |
+| 2010 reaplicacao D2 | 95 | 37 | 95 | não |
+| 2010 regular D1 | 90 | 48 | 90 | não |
+| 2010 regular D2 | 94 | 32 | 93 | não |
+| 2011 reaplicacao D1 | 90 | 59 | 88 | sim |
+| 2011 reaplicacao D2 | 95 | 34 | 95 | sim |
+| 2011 regular D1 | 90 | 57 | 90 | sim |
+| 2011 regular D2 | 95 | 43 | 95 | sim |
+| 2012 reaplicacao D1 | 90 | 39 | 89 | sim |
+| 2012 reaplicacao D2 | 94 | 27 | 91 | sim |
+| 2012 regular D1 | 90 | 42 | 89 | sim |
+| 2012 regular D2 | 95 | 30 | 94 | sim |
+| 2013 reaplicacao D1 | 90 | 51 | 87 | sim |
+| 2013 reaplicacao D2 | 95 | 26 | 93 | sim |
+| 2013 regular D1 | 90 | 40 | 90 | sim |
+| 2013 regular D2 | 95 | 28 | 94 | sim |
+| 2014 reaplicacao D1 | 90 | 39 | 87 | sim |
+| 2014 reaplicacao D2 | 95 | 35 | 95 | sim |
+| 2014 regular D1 | 90 | 39 | 86 | sim |
+| 2014 regular D2 | 95 | 37 | 95 | sim |
+| 2014 terceira D1 | 90 | 38 | 86 | sim |
+| 2014 terceira D2 | 95 | 34 | 92 | sim |
+| 2015 reaplicacao D1 | 90 | 32 | 85 | sim |
+| 2015 reaplicacao D2 | 95 | 27 | 94 | sim |
+| 2015 regular D1 | 90 | 44 | 88 | sim |
+| 2015 regular D2 | 95 | 38 | 95 | sim |
+| 2016 reaplicacao D1 | 90 | 40 | 85 | sim |
+| 2016 reaplicacao D2 | 95 | 35 | 93 | sim |
+| 2016 regular D1 | 90 | 44 | 90 | sim |
+| 2016 regular D2 | 95 | 38 | 95 | sim |
+| 2016 segunda D1 | 90 | 41 | 89 | sim |
+| 2016 segunda D2 | 95 | 20 | 95 | sim |
+| 2017 reaplicacao D1 | 95 | 55 | 91 | sim |
+| 2017 reaplicacao D2 | 90 | 17 | 89 | sim |
+| 2017 regular D1 | 95 | 72 | 93 | sim |
+| 2017 regular D2 | 90 | 20 | 89 | sim |
+| 2018 reaplicacao D1 | 95 | 63 | 90 | sim |
+| 2018 reaplicacao D2 | 90 | 17 | 89 | sim |
+| 2018 regular D1 | 95 | 65 | 95 | sim |
+| 2018 regular D2 | 90 | 19 | 89 | sim |
+| 2019 reaplicacao D1 | 95 | 55 | 93 | sim |
+| 2019 reaplicacao D2 | 90 | 14 | 90 | sim |
+| 2019 regular D1 | 95 | 53 | 94 | sim |
+| 2019 regular D2 | 90 | 17 | 90 | sim |
+| 2020 reaplicacao D1 | 95 | 51 | 94 | sim |
+| 2020 reaplicacao D2 | 90 | 12 | 90 | sim |
+| 2020 regular D1 | 95 | 66 | 93 | sim |
+| 2020 regular D2 | 90 | 12 | 84 | sim |
+| 2021 reaplicacao D1 | 95 | 63 | 94 | sim |
+| 2021 reaplicacao D2 | 90 | 17 | 90 | sim |
+| 2021 regular D1 | 95 | 63 | 94 | sim |
+| 2021 regular D2 | 90 | 17 | 84 | sim |
+| 2022 reaplicacao D1 | 95 | 70 | 95 | sim |
+| 2022 reaplicacao D2 | 90 | 11 | 89 | sim |
+| 2022 regular D1 | 95 | 62 | 91 | sim |
+| 2022 regular D2 | 90 | 22 | 89 | sim |
+| 2023 reaplicacao D1 | 95 | 62 | 92 | sim |
+| 2023 reaplicacao D2 | 90 | 16 | 89 | sim |
+| 2023 regular D1 | 95 | 58 | 89 | sim |
+| 2023 regular D2 | 90 | 12 | 89 | sim |
+| 2024 reaplicacao D1 | 95 | 57 | 93 | sim |
+| 2024 reaplicacao D2 | 90 | 20 | 90 | sim |
+| 2024 regular D1 | 95 | 58 | 94 | sim |
+| 2024 regular D2 | 90 | 18 | 90 | sim |
+| 2025 belem D1 | 95 | 41 | 89 | sim |
+| 2025 belem D2 | 90 | 9 | 90 | sim |
+| 2025 reaplicacao D1 | 95 | 49 | 92 | sim |
+| 2025 reaplicacao D2 | 90 | 12 | 87 | sim |
+| 2025 regular D1 | 95 | 31 | 82 | sim |
+| 2025 regular D2 | 90 | 11 | 90 | sim |
+| 2026 regular D1 | 95 | 44 | 93 | sim |
+| 2026 regular D2 | 90 | 10 | 90 | sim |

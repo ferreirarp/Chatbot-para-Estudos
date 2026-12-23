@@ -21,6 +21,8 @@ import json
 import re
 from pathlib import Path
 
+from juntar_linhas import juntar_no_banco
+
 RAIZ = Path(__file__).resolve().parent.parent
 DADOS = RAIZ / "data" / "enem"
 SAIDA = RAIZ / "data" / "banco_questoes.js"
@@ -468,6 +470,9 @@ def main() -> None:
             encoding="utf-8")
         print(f"{len(privado)} questões privadas -> data/banco_privado.js")
     aplicar_edicoes(banco, avisos, textos_base)
+    # depois das edições (que ainda podem ter as quebras do PDF) e antes de
+    # enunciado_dos_blocos, que copia os blocos já juntados para o enunciado
+    print(f"{juntar_no_banco(banco, textos_base)} textos com linhas do PDF juntadas")
     enunciado_dos_blocos(banco)
     escalas = calibrar(banco)
     for q in banco:

@@ -43,3 +43,10 @@ prova; só muda se mudar a lista de apontadas ou uma sorteada for excluída); 3.
 - Questões criadas direto na página publicada não estão no repositório; lá já existe "Excluir questão".
 - O verificador não cobre 1998 e 1999 (`manutencao.py` só lê pastas `20*`). O auditor só cobre fichas com habilidade.
 - Verificador: 585 pendências antes e depois (nada do banco mudou).
+
+## Pedidos da back (22/12/2026)
+- O texto das questões mudou no banco (linhas do PDF juntadas, `scripts/juntar_linhas.py`). **Página gerada antes disso:
+  gerar de novo**, senão as correções de texto saem como CONFLITO.
+- `corrigir_enem()`, questão sem blocos: gravar `{"enunciado": ..., "corrido": True}` em vez de só `enunciado`, para a regra
+  não mexer no texto que a Roberta corrigiu (risco pequeno: hoje atingiria 14 das 2.864 questões sem blocos).
+- `paragrafos()` copiada de `questoes.html`: mesma mudança pedida à front em `problemas-front-back.md` (22/12).
