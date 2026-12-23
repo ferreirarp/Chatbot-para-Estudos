@@ -50,3 +50,11 @@ prova; só muda se mudar a lista de apontadas ou uma sorteada for excluída); 3.
 - `corrigir_enem()`, questão sem blocos: gravar `{"enunciado": ..., "corrido": True}` em vez de só `enunciado`, para a regra
   não mexer no texto que a Roberta corrigiu (risco pequeno: hoje atingiria 14 das 2.864 questões sem blocos).
 - `paragrafos()` copiada de `questoes.html`: **feito pela back em 23/12** (a pedido da Roberta), igual nas duas páginas.
+
+## 23/12/2026: página da 2013 regular D1 gerada de novo
+- `revisao_2013_regular_D1_CD1.html` enviada à Roberta no chat: 90 questões (7 obrigatórias), todas abrem com a página do PDF e as
+  figuras. Nenhuma decisão recebida; nada gravado no banco, nada publicado. Verificador: mesma lista de antes.
+- "Os netos de teus mulatos" é a **D2 Q099**, não está no D1. Dois versos colados nela e dois partidos na D1 Q019: pedido à back em
+  `problemas-front-back.md` (23/12). Depois do conserto, gerar de novo a página da prova que mudou.
+- Copiar a prévia para o Word (cópia real no Chromium, colada no LibreOffice; Word não testado): cada verso vira quebra de linha
+  (Shift+Enter) dentro de um só parágrafo; poema, referência e comando ficam em parágrafos separados.
