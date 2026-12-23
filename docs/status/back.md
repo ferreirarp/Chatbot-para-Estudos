@@ -1,7 +1,7 @@
 # Situação: sessão back
 
 ## RESUMO PARA RETOMAR (atualizado em 22/12/2026; ler antes de continuar)
-**22/12, quebras de linha do PDF (pedido direto da Roberta, regra aprovada por ela): PRONTO.** Nada em andamento.
+**22 e 23/12, quebras de linha do PDF, banco e página (pedido direto da Roberta, regra aprovada por ela): PRONTO.** Nada em andamento.
 `gerar_banco.py` agora chama `scripts/juntar_linhas.py` depois das edições. Os JSONs extraídos não mudaram. O que a
 correção reconfere está na seção "Quebras de linha do PDF" (mais abaixo). Verificador: 585 antes e depois, mesma lista.
 
@@ -209,7 +209,7 @@ inteiras numa imagem só, por ser defeito em 3+ questões de um ano ainda em cor
 prova, antes da regra: `docs/status/listas/quebras_de_linha_do_pdf.md`).
 **Regra** (`scripts/juntar_linhas.py`): se a 1ª palavra da linha de baixo não caberia na de cima, a quebra é da margem do
 PDF e a linha é juntada; se caberia, a quebra fica. Poema, lista, tabela, fala, título e referência têm proteção.
-**Resultado:** 11.342 textos mudaram (6.428 questões e textos-base; autorais, nenhum). Só mudaram espaços e quebras: o
+**Resultado (23/12):** 11.412 textos mudaram (6.457 questões e textos-base; autorais, nenhum). Só mudaram espaços e quebras: o
 script para com erro se alguma letra mudar. Conferido com a margem real do PDF em 4 provas fora do ajuste: 3.210 junções
 certas e 17 erradas. Visto na página (Chromium) com 2 questões da 2023 regular D1 e da 2020 regular D1.
 **Marca `"corrido": true`** no bloco juntado: evita juntar de novo um bloco copiado para `edicoes.json`. Bloco escrito à
@@ -225,8 +225,13 @@ mão com quebras de propósito que a regra junte: pôr `"corrido": true` nele em
 4. Em qualquer prova, ao revisar: parágrafos emendados quando a última linha do 1º enche a margem (erro mais comum) e
    poemas de versos longos.
 5. 1998-2008, se forem liberadas: a regra vale para elas, mas não foi comparada com o PDF desses anos.
-**Não resolvido aqui:** cerca de 110 questões ainda têm verso, item ou fala colados pela página (`paragrafos()`); pedido em
-`problemas-front-back.md` (Front, 22/12). Páginas de revisão humana geradas antes: ver `revisao-humana.md`.
+**Página, 23/12 (pedido da Roberta): PRONTO.** `paragrafos()` de `questoes.html` (e a cópia em `revisao_humana.py`) não
+adivinha mais: mostra as quebras do banco. Antes colava versos, itens ou falas em ~110 questões. Ao mudar a página
+apareceram falhas da regra que ela escondia, consertadas no script: 40 textos pulados por engano (referência comprida
+em letra miúda), espaço desigual entre falas (7) e 18 questões com quebra que a regra não reconhece, numa lista
+conferida: `docs/status/listas/quebras_a_juntar.json` (para juntar mais um caso, acrescentar ali e gerar o banco).
+Verificador: 585, mesma lista. Exportação para o Word: usa a mesma função, não testada. Nada publicado; ao publicar,
+ver o aviso em `problemas-front-back.md` (Front, 23/12). Páginas de revisão humana antigas: gerar de novo.
 
 ## Escala de notas em `importar_microdados.py` (pedido da download, 21/12; análise de 22/12, código NÃO mudado)
 **Situação (22/12):** conserto 1 FEITO e rodado (Roberta aprovou). `importar()` reaproveita cada área de

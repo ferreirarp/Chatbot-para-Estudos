@@ -442,31 +442,20 @@ const indices = (h) => h
   .replace(new RegExp(`[${SUP}]+`, "g"), (m) => "<sup>" + [...m].map((c) => SUP_N[SUP.indexOf(c)]).join("") + "</sup>")
   .replace(new RegExp(`[${SUB}]+`, "g"), (m) => "<sub>" + [...m].map((c) => SUB_N[SUB.indexOf(c)]).join("") + "</sub>");
 const linha = (t) => fmt(indices(esc(t)));
-const AUTOR = /^[A-ZÀ-Ý][A-ZÀ-Ý'\-]+(?: [A-ZÀ-Ý][A-ZÀ-Ý'\-]+)*, [A-ZÀ-Ý]\./;
 const FONTE = /Disponível em|Acesso em|\(adaptado\)|^[A-ZÀ-Ý][A-ZÀ-Ý'\-]+, [A-ZÀ-Ý]\./;
+// O banco já vem com as linhas do PDF juntadas (scripts/juntar_linhas.py): uma quebra simples é
+// sempre de verdade (verso, item, fala) e uma linha vazia separa parágrafos. Aqui não se adivinha nada.
 function paragrafos(t) {
-  const L = (t || "").split("\n").map((l) => l.trim());
-  const continua = (l) => /^\[(?!\s*(\.\.\.|…))/.test(l);
-  const ehFonte = (l) => /^Disponível em/.test(l) || AUTOR.test(l);
-  const trecho = []; let n = 0;
-  L.forEach((l, i) => { trecho[i] = n; if (ehFonte(l)) n++; });
-  const poema = new Set(L.map((l, i) => (continua(l) ? trecho[i] : -1)).filter((x) => x >= 0));
-  const largura = Math.max(30, ...L.map((l) => l.length));
-  const curta = (l) => !!l && !continua(l) && l.length < largura * 0.72;
-  const verso = (i) => poema.has(trecho[i]) || (curta(L[i]) && (curta(L[i - 1]) || curta(L[i + 1])));
-  const out = []; let cur = "";
-  L.forEach((s, i) => {
-    if (!s) { if (cur) { out.push(cur); cur = ""; } return; }
-    const ant = L[i - 1] || "";
-    const novo = /^[•\-–]\s/.test(s) || ehFonte(s);
-    if (continua(s) && cur) { cur += " " + s.slice(1); return; }
-    if (!cur || novo) { if (cur) out.push(cur); cur = s; }
-    else if (FONTE.test(cur) && /[.)]$/.test(ant)) { out.push(cur); cur = s; }
-    else if (verso(i - 1) && verso(i)) cur += "\n" + s;
-    else if (/[.:?!)]$/.test(ant) && curta(ant)) { out.push(cur); cur = s; }
-    else cur += " " + s;
+  const out = [];
+  (t || "").split(/\n\s*\n/).forEach((par) => {
+    let cur = "";
+    par.split("\n").map((l) => l.trim()).filter(Boolean).forEach((s) => {
+      if (cur && /^\[[^\]]*$/.test(s)) cur += " " + s.slice(1);         // "[vida passou": resto do verso de cima (sem "]" na linha)
+      else if (cur && !/^[•\-–]\s/.test(s)) cur += "\n" + s;            // mantém a quebra
+      else { if (cur) out.push(cur); cur = s; }                        // começo do parágrafo ou item de lista
+    });
+    if (cur) out.push(cur);
   });
-  if (cur) out.push(cur);
   return out.map((p) => (FONTE.test(p) && p.length < 400 ? '<p class="cite">' : "<p>") + linha(p).replace(/\n/g, "<br>") + "</p>").join("");
 }
 function textoBloco(estilo) {

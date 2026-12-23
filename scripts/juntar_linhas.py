@@ -18,9 +18,14 @@ No resultado, "\\n" é quebra de verdade dentro do trecho (verso, item, fala) e
 
 from __future__ import annotations
 
+import json
 import re
 import unicodedata
 from collections import defaultdict
+from pathlib import Path
+
+# casos que a regra não reconhece, conferidos à mão: {id: [[fim da linha, começo da seguinte], ...]}
+LISTA = Path(__file__).resolve().parent.parent / "docs" / "status" / "listas" / "quebras_a_juntar.json"
 
 # ---------------------------------------------------------------- larguras
 # Largura das letras na fonte Helvetica/Arial (milésimos do tamanho da letra).
@@ -88,7 +93,13 @@ ITEM = re.compile(
 FIM_FRASE = re.compile(r"[.:;?!…][\"”’')\]]*$")
 
 
+def referencia(linha: str) -> bool:
+    return bool(AUTOR.match(linha) or MARCA_REF.search(linha) or FIM_REF.search(linha))
+
+
 def linha_de_tabela(linha: str) -> bool:
+    if re.match(r"—\s", linha):
+        return False  # fala curta ("— O quê?")
     partes = linha.split()
     return len(partes) >= 2 and sum(bool(re.search(r"\d", p)) or len(p) < 2 for p in partes) >= 0.6 * len(partes)
 
@@ -108,8 +119,10 @@ def separador(a: str, b: str) -> str:
 # ------------------------------------------------------------------- a regra
 def juntar(texto: str, coluna: float) -> str:
     """Texto com as linhas do mesmo parágrafo juntadas."""
-    if any(largura(l) > 2.4 * coluna for l in texto.split("\n")):
-        return texto  # já está corrido (corrigido à mão)
+    # linha mais larga que a página: o texto já está corrido (corrigido à mão). Referência não
+    # conta: em letra miúda, na largura da página inteira, ela também passa dessa medida.
+    if any(largura(l) > 2.4 * coluna and not referencia(l) for l in texto.split("\n")):
+        return texto
     paragrafos: list[list[str]] = []
     for par in re.split(r"\n\s*\n", texto.strip("\n")):
         linhas = [l.strip() for l in par.split("\n") if l.strip()]
@@ -269,6 +282,15 @@ def _juntar_texto(L: list[str], coluna: float) -> str:
 
 
 # ------------------------------------------------------- aplicação no banco
+def juntar_da_lista(texto: str, pares: list[list[str]], usados: set[int]) -> str:
+    """Junta as quebras da lista conferida; anota em `usados` os pares achados."""
+    for i, (a, b) in enumerate(pares):
+        texto, n = re.subn(re.escape(a) + r"\n+" + re.escape(b), lambda _: a + separador(a, b) + b, texto)
+        if n:
+            usados.add(i)
+    return texto
+
+
 def juntar_no_banco(banco: list[dict], textos_base: dict) -> int:
     """Aplica a regra às questões e aos textos-base do ENEM. Devolve quantos
     textos mudaram.
@@ -277,22 +299,24 @@ def juntar_no_banco(banco: list[dict], textos_base: dict) -> int:
     questões autorais e o que já tem "corrido": true. Essa marca é posta aqui
     em cada bloco juntado; quando uma correção à mão copia o bloco para
     edicoes.json, a marca vai junto e a regra não mexe nele de novo."""
-    por_prova = defaultdict(list)  # prova -> [(dono do texto, nome do campo)]
+    por_prova = defaultdict(list)  # prova -> [(id, dono do texto, nome do campo)]
     for id_, dono in [(q["id"], q) for q in banco] + list(textos_base.items()):
         if not re.match(r"\d{4}-", id_):
             continue
         prova = re.sub(r"-[QT]\d+.*$", "", id_)
-        por_prova[prova] += [(b, "texto") for b in dono.get("blocos") or [] if b.get("texto")]
+        por_prova[prova] += [(id_, b, "texto") for b in dono.get("blocos") or [] if b.get("texto")]
         if dono.get("enunciado"):
-            por_prova[prova].append((dono, "enunciado"))
+            por_prova[prova].append((id_, dono, "enunciado"))
+    lista = {k: v for k, v in json.loads(LISTA.read_text(encoding="utf-8")).items() if not k.startswith("_")}
+    usados = defaultdict(set)
     mudaram = 0
     for campos in por_prova.values():
         # o enunciado de questão com blocos repete o texto deles: não entra na medida
-        coluna = largura_da_coluna([d[c] for d, c in campos if c == "texto" or not d.get("blocos")])
-        for dono, campo in campos:
+        coluna = largura_da_coluna([d[c] for _, d, c in campos if c == "texto" or not d.get("blocos")])
+        for id_, dono, campo in campos:
             if dono.get("estilo") or dono.get("corrido"):
                 continue
-            novo = juntar(dono[campo], coluna)
+            novo = juntar_da_lista(juntar(dono[campo], coluna), lista.get(id_, []), usados[id_])
             if novo == dono[campo]:
                 continue
             if "".join(novo.split()) != "".join(dono[campo].split()):
@@ -301,4 +325,9 @@ def juntar_no_banco(banco: list[dict], textos_base: dict) -> int:
             mudaram += 1
             if campo == "texto":
                 dono["corrido"] = True
+    ids = {q["id"] for q in banco} | set(textos_base)
+    for id_, pares in lista.items():
+        for i, par in enumerate(pares):
+            if id_ in ids and i not in usados[id_]:
+                print(f"  aviso: {LISTA.name}: {id_}: quebra não encontrada: {par}")
     return mudaram
