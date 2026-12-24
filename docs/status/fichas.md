@@ -106,8 +106,13 @@
   Sem `sem_letra`. Atualidades de conhecimento geral, sem busca nesta sessão (enchentes do RS em 2024, BR-163, art. 231,
   reforma tributária de 2023, Carajás, transposição do São Francisco, abolição em 1888): conferir na revisão.
   Verificador: 5604 fichas, 0 erro; manutenção 585 antes e depois.
-- **Próximo lote exato:** 2012 regular D1, lote 5 (Q41-50; Q41-45 Humanas, Q46-50 Natureza), arquivo
-  `scripts/fichas_enem/r2012reg_D1_lote05_Q041_050.py`.
+- **2012 regular D1, lote 5 (Q41-50), feito em 24/12:** `scripts/fichas_enem/r2012reg_D1_lote05_Q041_050.py`. As 10
+  páginas do Descomplica abertas no firecrawl (10 créditos); número e letra iguais ao gabarito (C A C D A B A E B E).
+  Sem `sem_letra`. Q49: funções lidas na figura (piretrina: cetona e éster; coronopilina: cetona, éster/lactona e
+  álcool). Atualidades de conhecimento geral, sem busca (CLT 1943 e reforma 2017, crise hídrica de SP 2014-15,
+  centenário de Luiz Gonzaga em 2012, reciclagem de latas acima de 95%, CTNBio, piretroides): conferir na revisão.
+  Verificador: 5614 fichas, 0 erro; manutenção 585 antes e depois.
+- **Próximo lote exato:** 2012 regular D1, lote 6 (Q51-60, Natureza), arquivo `scripts/fichas_enem/r2012reg_D1_lote06_Q051_060.py`.
 - **Questões com dúvida (2013 reaplicação D1):**
   - Q59: a página do Descomplica diz B no texto e 288/A no dado estruturado; a conta refeita dá B (gabarito).
   - Q79: página de resolução não achada em duas buscas; ficha sem link de resolução, resposta refeita (E).
