@@ -86,7 +86,12 @@
   código da habilidade). Índice do Descomplica (`.../2012/primeiro-dia/`) visto na busca e aberto no firecrawl (1
   crédito); links em `docs/status/listas/descomplica_2012_D1.txt`, na ordem das questões (conferido 90 de 90 pelo
   texto do `ver.py`). Nenhuma ficha ainda.
-- **Próximo lote exato:** 2012 regular D1, lote 1 (Q1-10), arquivo `scripts/fichas_enem/r2012reg_D1_lote01_Q001_010.py`.
+- **2012 regular D1, lote 1 (Q1-10), feito em 24/12:** `scripts/fichas_enem/r2012reg_D1_lote01_Q001_010.py`. As 10
+  páginas do Descomplica abertas num lote do firecrawl (10 créditos); em todas, número da questão e letra iguais ao
+  gabarito (E A D B A A B D C E). Sem `sem_letra`. Atualidades só com fatos seguros (Lei 10.639/2003, art. 5º e 231 da
+  Constituição, Dia da Não Violência da ONU, Potosí na lista da Unesco). Verificador: 5574 fichas, 0 erro; manutenção:
+  585 pendências antes e depois.
+- **Próximo lote exato:** 2012 regular D1, lote 2 (Q11-20), arquivo `scripts/fichas_enem/r2012reg_D1_lote02_Q011_020.py`.
 - **Questões com dúvida (2013 reaplicação D1):**
   - Q59: a página do Descomplica diz B no texto e 288/A no dado estruturado; a conta refeita dá B (gabarito).
   - Q79: página de resolução não achada em duas buscas; ficha sem link de resolução, resposta refeita (E).
