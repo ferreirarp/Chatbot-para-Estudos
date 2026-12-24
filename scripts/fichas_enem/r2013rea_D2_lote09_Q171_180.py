@@ -9,19 +9,18 @@ sessão.
 from base import cl, mc, salvar
 from r2013rea_D2_comum import MAT, PROVA, fontes, prof, recs, recsp, registrar
 
-# Firecrawl com só 4 créditos: abertas nesta sessão as páginas do Descomplica das Q173, Q175, Q178 e Q179 (letra
-# publicada igual ao gabarito). As outras seis ficam com sem_letra (endereços da lista do índice,
-# docs/status/listas/descomplica_2013rea_D2.txt; letra não vista).
-registrar("171", "o-conselho-monetario-nacional-cmn-determinou-novas-regras-sobre-o-pagamento-minimo-da-fatura/", sem_letra=True)
-registrar("172", "em-um-folheto-de-propaganda-foi-desenhada-uma-planta-de-um-apartamento-medindo-6-m-x-8-m-na-escala/", sem_letra=True)
+# Páginas do Descomplica abertas no firecrawl: Q173, Q175, Q178 e Q179 em 22/12; Q171, Q172, Q174, Q176, Q177 e
+# Q180 em 24/12 (depois da recarga). Em todas, a letra publicada ("caderno cinza") coincide com o gabarito oficial.
+registrar("171", "o-conselho-monetario-nacional-cmn-determinou-novas-regras-sobre-o-pagamento-minimo-da-fatura/")
+registrar("172", "em-um-folheto-de-propaganda-foi-desenhada-uma-planta-de-um-apartamento-medindo-6-m-x-8-m-na-escala/")
 registrar("173", "o-proprietario-de-uma-casa-de-espetaculos-observou-que-colocando-o-valor-da-entrada-r-1000/")
-registrar("174", "uma-dona-de-casa-faz-um-comparativo-de-custos-para-decidir-se-ira-adquirir-uma-maquina-lavadora/", sem_letra=True)
+registrar("174", "uma-dona-de-casa-faz-um-comparativo-de-custos-para-decidir-se-ira-adquirir-uma-maquina-lavadora/")
 registrar("175", "tabela-apresenta-os-registros-de-ocorrencia-de-acidentes-de-trabalho-por-categorias-economicas-no/")
-registrar("176", "em-um-experimento-uma-cultura-de-bacterias-tem-sua-populacao-reduzida-pela-metade-cada-hora/", sem_letra=True)
-registrar("177", "uma-fabrica-de-brinquedos-educativos-vende-uma-caixa-com-fichas-pretas-e-fichas-brancas-para-compor/", sem_letra=True)
+registrar("176", "em-um-experimento-uma-cultura-de-bacterias-tem-sua-populacao-reduzida-pela-metade-cada-hora/")
+registrar("177", "uma-fabrica-de-brinquedos-educativos-vende-uma-caixa-com-fichas-pretas-e-fichas-brancas-para-compor/")
 registrar("178", "uma-caracteristica-interessante-som-e-sua-frequencia-quando-uma-fonte-sonora-se-aproxima/")
 registrar("179", "um-trabalhador-possui-um-cartao-de-credito-que-em-determinado-mes-apresenta-o-saldo-devedor/")
-registrar("180", "estimativa-numero-de-individuos-de-uma-populacao-de-animais-frequentemente-envolve-captura/", sem_letra=True)
+registrar("180", "estimativa-numero-de-individuos-de-uma-populacao-de-animais-frequentemente-envolve-captura/")
 
 NUM = "Conhecimentos numéricos"
 GEO = "Conhecimentos geométricos"

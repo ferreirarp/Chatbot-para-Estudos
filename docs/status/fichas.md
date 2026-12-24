@@ -74,8 +74,11 @@
   créditos: sem ele, as fichas saem com `sem_letra`, ou é preciso esperar a recarga. **Decisão da Roberta (22/12):
   esperar a recarga do Firecrawl antes de começar 2012.** Ao retomar: conferir se há créditos (um scrape de teste) e,
   se houver, as 6 fichas `sem_letra` do lote 9 da 2013 reaplicação D2 (Q171, Q172, Q174, Q176, Q177, Q180) podem ter
-  a letra conferida e o `sem_letra` retirado. Teste em 22/12: ainda sem créditos; a cota diária do Firecrawl renova
-  em 23/12 às 11h22 UTC (8h22 de Brasília).
+  a letra conferida e o `sem_letra` retirado. Teste em 22/12: ainda sem créditos. **Feito em 24/12:** Firecrawl com
+  créditos de novo; páginas das Q171, Q172, Q174, Q176, Q177 e Q180 abertas (6 créditos), letras D, B, B, E, E, B,
+  iguais ao gabarito; `sem_letra` retirado do lote 9 e lote rodado de novo. Verificador: 5564 fichas, 0 erro;
+  manutenção: 585 pendências (eram 586; a diferença não vem das fichas). **2013 completo, todas as letras conferidas
+  na fonte. Próximo passo: 2012 regular D1** (comum + lista de links do Descomplica antes das fichas).
 - **Questões com dúvida (2013 reaplicação D1):**
   - Q59: a página do Descomplica diz B no texto e 288/A no dado estruturado; a conta refeita dá B (gabarito).
   - Q79: página de resolução não achada em duas buscas; ficha sem link de resolução, resposta refeita (E).
