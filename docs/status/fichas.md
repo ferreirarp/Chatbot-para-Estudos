@@ -91,7 +91,12 @@
   gabarito (E A D B A A B D C E). Sem `sem_letra`. Atualidades só com fatos seguros (Lei 10.639/2003, art. 5º e 231 da
   Constituição, Dia da Não Violência da ONU, Potosí na lista da Unesco). Verificador: 5574 fichas, 0 erro; manutenção:
   585 pendências antes e depois.
-- **Próximo lote exato:** 2012 regular D1, lote 2 (Q11-20), arquivo `scripts/fichas_enem/r2012reg_D1_lote02_Q011_020.py`.
+- **2012 regular D1, lote 2 (Q11-20), feito em 24/12:** `scripts/fichas_enem/r2012reg_D1_lote02_Q011_020.py`. As 10
+  páginas do Descomplica abertas no firecrawl (10 créditos); número e letra iguais ao gabarito (B D D C E E E E C E).
+  Sem `sem_letra`. Atualidades de conhecimento geral, sem busca nesta sessão (9 de Julho, Iphan, certidão de Herzog
+  corrigida em 2013, abdicação em 7/4/1831, reforma agrária do Zimbábue em 2000): conferir na revisão. Verificador:
+  5584 fichas, 0 erro; manutenção 585 antes e depois.
+- **Próximo lote exato:** 2012 regular D1, lote 3 (Q21-30), arquivo `scripts/fichas_enem/r2012reg_D1_lote03_Q021_030.py`.
 - **Questões com dúvida (2013 reaplicação D1):**
   - Q59: a página do Descomplica diz B no texto e 288/A no dado estruturado; a conta refeita dá B (gabarito).
   - Q79: página de resolução não achada em duas buscas; ficha sem link de resolução, resposta refeita (E).
