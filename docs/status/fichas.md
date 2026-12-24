@@ -79,6 +79,14 @@
   iguais ao gabarito; `sem_letra` retirado do lote 9 e lote rodado de novo. Verificador: 5564 fichas, 0 erro;
   manutenção: 585 pendências (eram 586; a diferença não vem das fichas). **2013 completo, todas as letras conferidas
   na fonte. Próximo passo: 2012 regular D1** (comum + lista de links do Descomplica antes das fichas).
+- **2012 regular D1, preparado (24/12):** id `2012-regular-D1-CD1`, prova `2012_regular_D1_CD1` (caderno 1 azul; 90
+  questões: Humanas Q1-45, Natureza Q46-90; habilidade do INEP no banco em todas). PDF baixado com `baixar()` (chave
+  `(2012, "regular", 1, 1)`): `.cache/enem/2012/dia1_caderno1_azul.pdf`. Comum: `scripts/fichas_enem/r2012reg_D1_comum.py`
+  (cópia do `r2013reg_D1_comum.py`; `prof(k, objetivo, facilita, dificulta, argumento, extra="")`, o argumento cita o
+  código da habilidade). Índice do Descomplica (`.../2012/primeiro-dia/`) visto na busca e aberto no firecrawl (1
+  crédito); links em `docs/status/listas/descomplica_2012_D1.txt`, na ordem das questões (conferido 90 de 90 pelo
+  texto do `ver.py`). Nenhuma ficha ainda.
+- **Próximo lote exato:** 2012 regular D1, lote 1 (Q1-10), arquivo `scripts/fichas_enem/r2012reg_D1_lote01_Q001_010.py`.
 - **Questões com dúvida (2013 reaplicação D1):**
   - Q59: a página do Descomplica diz B no texto e 288/A no dado estruturado; a conta refeita dá B (gabarito).
   - Q79: página de resolução não achada em duas buscas; ficha sem link de resolução, resposta refeita (E).
