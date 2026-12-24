@@ -112,7 +112,14 @@
   álcool). Atualidades de conhecimento geral, sem busca (CLT 1943 e reforma 2017, crise hídrica de SP 2014-15,
   centenário de Luiz Gonzaga em 2012, reciclagem de latas acima de 95%, CTNBio, piretroides): conferir na revisão.
   Verificador: 5614 fichas, 0 erro; manutenção 585 antes e depois.
-- **Próximo lote exato:** 2012 regular D1, lote 6 (Q51-60, Natureza), arquivo `scripts/fichas_enem/r2012reg_D1_lote06_Q051_060.py`.
+- **2012 regular D1, lote 6 (Q51-60), feito em 24/12:** `scripts/fichas_enem/r2012reg_D1_lote06_Q051_060.py`. As 10
+  páginas do Descomplica abertas no firecrawl (10 créditos); número e letra iguais ao gabarito (E D A B D D D A B C).
+  Sem `sem_letra`. Q55 e Q60 (alternativas em imagem): as figuras foram vistas e descritas no enunciado da ficha.
+  Q54: o enunciado oficial tem dados que não fecham (2 Hz e 1,0 m/s dariam 50 cm, não 25 cm); a ficha usa só a
+  proporção. Atualidades de conhecimento geral, sem busca (biorremediação de petróleo, leptospirose após as enchentes
+  do RS em 2024, Protocolo de Montreal, Cerrado como 2º maior bioma, Acordo de Paris 2015): conferir na revisão.
+  Verificador: 5624 fichas, 0 erro; manutenção 585 antes e depois.
+- **Próximo lote exato:** 2012 regular D1, lote 7 (Q61-70, Natureza), arquivo `scripts/fichas_enem/r2012reg_D1_lote07_Q061_070.py`.
 - **Questões com dúvida (2013 reaplicação D1):**
   - Q59: a página do Descomplica diz B no texto e 288/A no dado estruturado; a conta refeita dá B (gabarito).
   - Q79: página de resolução não achada em duas buscas; ficha sem link de resolução, resposta refeita (E).
