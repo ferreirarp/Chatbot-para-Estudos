@@ -101,7 +101,13 @@
   Sem `sem_letra`. Atualidades de conhecimento geral, sem busca nesta sessão (Lehman Brothers 2008, símbolo da paz de
   1958, Vigitel, Censo 2022, Acordo de Paris, leis do Babaçu Livre, terremotos do Japão 2011 e Turquia/Síria 2023):
   conferir na revisão. Verificador: 5594 fichas, 0 erro; manutenção 585 antes e depois.
-- **Próximo lote exato:** 2012 regular D1, lote 4 (Q31-40), arquivo `scripts/fichas_enem/r2012reg_D1_lote04_Q031_040.py`.
+- **2012 regular D1, lote 4 (Q31-40), feito em 24/12:** `scripts/fichas_enem/r2012reg_D1_lote04_Q031_040.py`. As 10
+  páginas do Descomplica abertas no firecrawl (10 créditos); número e letra iguais ao gabarito (C A B E E E A E E E).
+  Sem `sem_letra`. Atualidades de conhecimento geral, sem busca nesta sessão (enchentes do RS em 2024, BR-163, art. 231,
+  reforma tributária de 2023, Carajás, transposição do São Francisco, abolição em 1888): conferir na revisão.
+  Verificador: 5604 fichas, 0 erro; manutenção 585 antes e depois.
+- **Próximo lote exato:** 2012 regular D1, lote 5 (Q41-50; Q41-45 Humanas, Q46-50 Natureza), arquivo
+  `scripts/fichas_enem/r2012reg_D1_lote05_Q041_050.py`.
 - **Questões com dúvida (2013 reaplicação D1):**
   - Q59: a página do Descomplica diz B no texto e 288/A no dado estruturado; a conta refeita dá B (gabarito).
   - Q79: página de resolução não achada em duas buscas; ficha sem link de resolução, resposta refeita (E).
