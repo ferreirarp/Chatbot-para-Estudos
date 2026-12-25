@@ -119,7 +119,13 @@
   proporção. Atualidades de conhecimento geral, sem busca (biorremediação de petróleo, leptospirose após as enchentes
   do RS em 2024, Protocolo de Montreal, Cerrado como 2º maior bioma, Acordo de Paris 2015): conferir na revisão.
   Verificador: 5624 fichas, 0 erro; manutenção 585 antes e depois.
-- **Próximo lote exato:** 2012 regular D1, lote 7 (Q61-70, Natureza), arquivo `scripts/fichas_enem/r2012reg_D1_lote07_Q061_070.py`.
+- **2012 regular D1, lote 7 (Q61-70), feito em 25/12:** `scripts/fichas_enem/r2012reg_D1_lote07_Q061_070.py`. As 10
+  páginas do Descomplica abertas no firecrawl (10 créditos); número e letra iguais ao gabarito (C B A E E A C D C D).
+  Sem `sem_letra`. Q66 (alternativas em imagem) e Q67/Q69 (figura e tabela): vistas e descritas no enunciado da ficha.
+  Atualidades de conhecimento geral, sem busca (fim das incandescentes no Brasil, tambacu, Deepwater Horizon 2010,
+  tamanduaí, frentistas e benzeno): conferir na revisão.
+  Verificador: 5634 fichas, 0 erro; manutenção 585 antes e depois.
+- **Próximo lote exato:** 2012 regular D1, lote 8 (Q71-80, Natureza), arquivo `scripts/fichas_enem/r2012reg_D1_lote08_Q071_080.py`.
 - **Questões com dúvida (2013 reaplicação D1):**
   - Q59: a página do Descomplica diz B no texto e 288/A no dado estruturado; a conta refeita dá B (gabarito).
   - Q79: página de resolução não achada em duas buscas; ficha sem link de resolução, resposta refeita (E).
