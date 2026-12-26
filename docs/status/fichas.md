@@ -304,10 +304,18 @@
   celular, gasolina premium, frenagem regenerativa, desmatamento do Cerrado, licenciamento ambiental, rotulagem):
   conferir na revisão. Verificador: 5839 fichas, 0 erro. Manutenção: 586 antes, 586 depois.
   **90 de 90: 2012 reaplicação D1 concluída (26/12).**
-- **Próximo passo exato:** preparar a 2012 reaplicação D2 (id `2012-reaplicacao-D2-CD6`, já extraída em
-  `data/enem/edicoes/edicoes.json`): criar `scripts/fichas_enem/r2012rea_D2_comum.py` (copiar o modelo de
-  `r2012rea_D1_comum.py`) e a lista `docs/status/listas/descomplica_2012rea_D2.txt` (endereços do Descomplica só
-  de resultado de busca), como foi feito para o D1.
+- **2012 reaplicação D2, preparado (26/12):** id `2012-reaplicacao-D2-CD6`, prova `2012_reaplicacao_D2_CD6` (95 questões:
+  Q91-95 em inglês e em espanhol, Linguagens Q96-135, Matemática Q136-180; habilidade do INEP no banco em todas). Comum:
+  `scripts/fichas_enem/r2012rea_D2_comum.py` (cópia do `r2012reg_D2_comum.py`; chaves "96", "91-ingles",
+  "91-espanhol"; prefixos de recurso `d12r2_`, `desc12r2`). A busca no firecrawl (2 créditos) mostrou a página
+  `.../questoes/2012-segunda-aplicacao/`; aberta com firecrawl (1 crédito, formato links), ela traz 94 links
+  `.../segundo-dia/<final>` e, entre os do primeiro dia, o da Q92-inglês (`primeiro-dia/heart-psychosocial-care...`).
+  Finais (relativos a `DESC_IDX`) em `docs/status/listas/descomplica_2012rea_D2.txt`, casados 95 de 95 com o texto do
+  banco, sem repetição. Figuras em `data/enem/2012/img/blocos/reaplicacao_D2_CD6_*`. Nenhuma ficha ainda. Manutenção:
+  586 antes e depois.
+- **Próximo lote exato:** 2012 reaplicação D2, lote 1 (Q91-100, 15 fichas: 91-95 inglês e espanhol, 96-100), arquivo
+  `scripts/fichas_enem/r2012rea_D2_lote01_Q091_100.py` (modelo: `r2012reg_D2_lote01_Q091_100.py`; import do
+  `r2012rea_D2_comum`; `registrar(k, <final da lista>)`).
 - **Questões com dúvida (2013 reaplicação D1):**
   - Q59: a página do Descomplica diz B no texto e 288/A no dado estruturado; a conta refeita dá B (gabarito).
   - Q79: página de resolução não achada em duas buscas; ficha sem link de resolução, resposta refeita (E).
