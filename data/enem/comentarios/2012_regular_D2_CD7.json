@@ -4418,5 +4418,525 @@
    "https://descomplica.com.br/gabarito-enem/questoes/2012/segundo-dia/existem-no-mercado-chuveiros-eletricos-de-diferentes-potencias-que-representam-consumos-e-custos/",
    "https://descomplica.com.br/gabarito-enem/questoes/2012/"
   ]
+ },
+ "171": {
+  "enunciado": "Em 20 de fevereiro de 2011, o vulcão Bulusan, nas Filipinas, teve uma grande erupção. Pelo GPS (Sistema de Posicionamento Global), sua longitude é **124° 3' 0\"** a leste do Meridiano de Greenwich. Dado: 1° = 60' (minutos) e 1' = 60\" (segundos).\n\nA pergunta: como fica essa longitude na forma decimal?\n\nA) 124,02°\nB) 124,05°\nC) 124,20°\nD) 124,30°\nE) 124,50°",
+  "correta": "Os graus já estão inteiros (124°); falta transformar os minutos:\n\n3' = 3 ÷ 60 graus = **0,05°**\n\nLongitude: 124 + 0,05 = **124,05°**. Resposta **B**.",
+  "distratores": {
+   "A": "Não corresponde a 3 ÷ 60; 0,02° seriam 1,2'.",
+   "C": "Não corresponde a 3 ÷ 60; 0,20° seriam 12'.",
+   "D": "Escreve os 3 minutos como décimo de grau, como se 1° tivesse 10 minutos.",
+   "E": "Não corresponde a 3 ÷ 60; 0,50° seriam 30'."
+  },
+  "dica": "Um grau tem 60 minutos. Que fração do grau são 3 minutos?",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 171 da prova azul do 2º dia do ENEM 2012 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2012/segundo-dia/em-20-de-fevereiro-de-2011-ocorreu-grande-erupcao-vulcao-bulusan-nas-filipinas/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos geométricos",
+    "topico": "grandezas, unidades de medida e escalas",
+    "subtopico": "Conversão de minutos de grau em decimal"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "operações em conjuntos numéricos (naturais, inteiros, racionais e reais)",
+    "subtopico": "Divisão e números decimais"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** converter minutos de arco em fração decimal do grau.\n\n**O que facilita:** só há minutos a converter; os segundos são zero.\n\n**O que dificulta:** o aluno pode tratar a notação sexagesimal como decimal (D).\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H10 de Matemática e suas Tecnologias (identificar relações entre grandezas e unidades de medida).\n\n**Habilidade na questão:** A H10 pede identificar relações entre grandezas e unidades de medida; aqui o passo decisivo é usar a relação 1° = 60'.",
+   "em_sala": "Compare com as horas: 1 h 30 min são 1,5 h, e não 1,3 h. Peça que os alunos convertam outras coordenadas de mapas.",
+   "atualidades": "O vulcão Bulusan fica na ilha de Luzon, nas Filipinas, país do Círculo de Fogo do Pacífico, região de muitos vulcões e terremotos.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 171 da prova azul do 2º dia do ENEM 2012 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2012/segundo-dia/em-20-de-fevereiro-de-2011-ocorreu-grande-erupcao-vulcao-bulusan-nas-filipinas/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2012/segundo-dia/em-20-de-fevereiro-de-2011-ocorreu-grande-erupcao-vulcao-bulusan-nas-filipinas/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2012/"
+  ]
+ },
+ "172": {
+  "enunciado": "A NASA informou que o asteroide YU 55 passou entre a Terra e a Lua em novembro de 2011. A ilustração mostra a Terra, a órbita da Lua e o caminho do asteroide, com a indicação **\"Proximidade da Terra: 325 mil km\"**, a menor distância entre o asteroide e a superfície da Terra. O asteroide tem cerca de 400 m de diâmetro.\n\nA pergunta: qual é essa menor distância em notação científica?\n\nA) 3,25 × 10² km\nB) 3,25 × 10³ km\nC) 3,25 × 10⁴ km\nD) 3,25 × 10⁵ km\nE) 3,25 × 10⁶ km",
+  "correta": "325 mil = 325 000 = 3,25 × 100 000 = **3,25 × 10⁵ km**. Resposta **D**.",
+  "distratores": {
+   "A": "3,25 × 10² = 325 km: esquece o \"mil\".",
+   "B": "3,25 × 10³ = 3 250 km: cem vezes menos que a distância certa.",
+   "C": "3,25 × 10⁴ = 32 500 km: uma casa a menos.",
+   "E": "3,25 × 10⁶ = 3 250 000 km: mais de oito vezes a distância da Terra à Lua."
+  },
+  "dica": "Escreva 325 mil com todos os zeros. Quantas casas a vírgula anda para ficar 3,25?",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 172 da prova azul do 2º dia do ENEM 2012 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2012/segundo-dia/agencia-espacial-norte-americana-nasa-informou-que-o-asteroide-yu-55-cruzou-o-espaco/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "operações em conjuntos numéricos (naturais, inteiros, racionais e reais)",
+    "subtopico": "Notação científica"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos geométricos",
+    "topico": "grandezas, unidades de medida e escalas",
+    "subtopico": "Grandes distâncias"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** escrever em notação científica um número lido na ilustração.\n\n**O que facilita:** a distância está escrita na figura.\n\n**O que dificulta:** o aluno precisa transformar \"mil\" em potência de 10 e contar as casas.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H1 de Matemática e suas Tecnologias (reconhecer, no contexto social, diferentes significados e representações dos números e operações - naturais, inteiros, racionais ou reais).\n\n**Habilidade na questão:** A H1 pede reconhecer, no contexto social, diferentes significados e representações dos números; aqui o passo decisivo é passar de \"325 mil\" para potência de 10.",
+   "em_sala": "Peça que os alunos escrevam em notação científica a distância Terra-Lua e Terra-Sol e comparem com a do asteroide.",
+   "atualidades": "A distância média da Terra à Lua é de cerca de 384 mil km; o asteroide passou mais perto do que a Lua.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 172 da prova azul do 2º dia do ENEM 2012 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2012/segundo-dia/agencia-espacial-norte-americana-nasa-informou-que-o-asteroide-yu-55-cruzou-o-espaco/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2012/segundo-dia/agencia-espacial-norte-americana-nasa-informou-que-o-asteroide-yu-55-cruzou-o-espaco/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2012/"
+  ]
+ },
+ "173": {
+  "enunciado": "Uma bacia sanitária **ecológica** gasta **6 litros** por descarga, e uma comum gasta **15 litros** (dados da ABNT, Associação Brasileira de Normas Técnicas). Uma bacia comum gasta cerca de **60 litros por dia**.\n\nA pergunta: qual é a economia diária de água ao trocar a bacia comum pela ecológica?\n\nA) 24 litros\nB) 36 litros\nC) 40 litros\nD) 42 litros\nE) 50 litros",
+  "correta": "- Descargas por dia: 60 ÷ 15 = **4**.\n- Gasto com a ecológica: 4 × 6 = **24 litros**.\n- Economia: 60 − 24 = **36 litros**.\n\nResposta **B**.",
+  "distratores": {
+   "A": "É o gasto diário da bacia ecológica, não a economia.",
+   "C": "Não sai de 60 − 4 × 6; a economia é 36 litros.",
+   "D": "Não sai de 60 − 4 × 6; a economia é 36 litros.",
+   "E": "Não sai de 60 − 4 × 6; a economia é 36 litros."
+  },
+  "dica": "Quantas descargas por dia a bacia comum dá para gastar 60 litros? Quanto a ecológica gastaria com o mesmo número de descargas?",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 173 da prova azul do 2º dia do ENEM 2012 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2012/segundo-dia/ha-em-virtude-da-demanda-crescente-de-economia-de-agua-equipamentos-e-utensilios/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "razões e proporções",
+    "subtopico": "Proporção direta entre descargas e litros"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "operações em conjuntos numéricos (naturais, inteiros, racionais e reais)",
+    "subtopico": "Problema de várias etapas"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** calcular a economia diária a partir do número de descargas.\n\n**O que facilita:** as divisões são exatas.\n\n**O que dificulta:** o aluno pode parar no gasto da ecológica (A) e não fazer a subtração.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H16 de Matemática e suas Tecnologias (resolver situação-problema envolvendo a variação de grandezas, direta ou inversamente proporcionais).\n\n**Habilidade na questão:** A H16 pede resolver situação-problema envolvendo a variação de grandezas direta ou inversamente proporcionais; aqui o passo decisivo é manter o número de descargas e trocar o gasto por descarga.",
+   "em_sala": "Peça que os alunos estimem o gasto de água da escola com descargas e calculem a economia com bacias ecológicas.",
+   "atualidades": "Bacias com caixa acoplada de 6 litros por descarga passaram a ser padrão nas construções novas no Brasil.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 173 da prova azul do 2º dia do ENEM 2012 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2012/segundo-dia/ha-em-virtude-da-demanda-crescente-de-economia-de-agua-equipamentos-e-utensilios/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2012/segundo-dia/ha-em-virtude-da-demanda-crescente-de-economia-de-agua-equipamentos-e-utensilios/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2012/"
+  ]
+ },
+ "174": {
+  "enunciado": "A tabela mostra a receita bruta anual, em milhares de reais, de cinco microempresas (ME) à venda:\n\n| ME | 2009 | 2010 | 2011 |\n|---|---|---|---|\n| Alfinetes V | 200 | 220 | 240 |\n| Balas W | 200 | 230 | 200 |\n| Chocolates X | 250 | 210 | 215 |\n| Pizzaria Y | 230 | 230 | 230 |\n| Tecelagem Z | 160 | 210 | 245 |\n\nUm investidor vai comprar as **duas empresas de maior média anual** nesses três anos.\n\nA pergunta: quais empresas ele escolhe?\n\nA) Balas W e Pizzaria Y\nB) Chocolates X e Tecelagem Z\nC) Pizzaria Y e Alfinetes V\nD) Pizzaria Y e Chocolates X\nE) Tecelagem Z e Alfinetes V",
+  "correta": "Médias (soma ÷ 3):\n\n- Alfinetes V: 660 ÷ 3 = 220\n- Balas W: 630 ÷ 3 = 210\n- Chocolates X: 675 ÷ 3 = **225**\n- Pizzaria Y: 690 ÷ 3 = **230**\n- Tecelagem Z: 615 ÷ 3 = 205\n\nAs duas maiores são **Pizzaria Y** e **Chocolates X**. Resposta **D**.",
+  "distratores": {
+   "A": "Balas W tem média 210, abaixo de Chocolates X (225) e Alfinetes V (220).",
+   "B": "Tecelagem Z tem a menor média (205), apesar de ter a maior receita em 2011.",
+   "C": "Alfinetes V (220) fica em terceiro, atrás de Chocolates X (225).",
+   "E": "Escolhe as empresas que mais cresceram, não as de maior média."
+  },
+  "dica": "Some as três receitas de cada empresa. Como todas são divididas por 3, basta comparar as somas.",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 174 da prova azul do 2º dia do ENEM 2012 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2012/segundo-dia/tabela-seguir-mostra-evolucao-da-receita-bruta-anual-nos-tres-ultimos-anos-de-cinco/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos de estatística e probabilidade",
+    "topico": "medidas de tendência central (médias, moda e mediana)",
+    "subtopico": "Média aritmética"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos de estatística e probabilidade",
+    "topico": "representação e análise de dados",
+    "subtopico": "Leitura de tabela"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** calcular e comparar as médias de cinco empresas.\n\n**O que facilita:** todas as médias são exatas, e comparar somas já basta.\n\n**O que dificulta:** o aluno pode se deixar levar pelo crescimento (E) ou pelo valor de 2011 (B).\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H29 de Matemática e suas Tecnologias (utilizar conhecimentos de estatística e probabilidade como recurso para a construção de argumentação).\n\n**Habilidade na questão:** A H29 pede utilizar conhecimentos de estatística e probabilidade como recurso para a construção de argumentação; aqui o passo decisivo é usar a média como critério, e não a tendência.",
+   "em_sala": "Discuta com a turma se a média é o melhor critério: uma empresa que cresce todo ano seria uma compra melhor?",
+   "atualidades": "No Brasil, a classificação de microempresa depende da receita bruta anual, com limites definidos em lei.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 174 da prova azul do 2º dia do ENEM 2012 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2012/segundo-dia/tabela-seguir-mostra-evolucao-da-receita-bruta-anual-nos-tres-ultimos-anos-de-cinco/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2012/segundo-dia/tabela-seguir-mostra-evolucao-da-receita-bruta-anual-nos-tres-ultimos-anos-de-cinco/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2012/"
+  ]
+ },
+ "175": {
+  "enunciado": "Um laboratório classifica a taxa de glicose no sangue assim:\n\n- **Hipoglicemia**: até 70 mg/dL\n- **Normal**: mais de 70 e até 100 mg/dL\n- **Pré-diabetes**: mais de 100 e até 125 mg/dL\n- **Diabetes melito**: mais de 125 e até 250 mg/dL\n- **Hiperglicemia**: mais de 250 mg/dL\n\nUm paciente com taxa de **300 mg/dL** fez um tratamento em duas etapas: na primeira reduziu a taxa em **30%** e na segunda em **10%**.\n\nA pergunta: em que categoria ele ficou depois das duas reduções?\n\nA) hipoglicemia\nB) normal\nC) pré-diabetes\nD) diabetes melito\nE) hiperglicemia",
+  "correta": "Cada redução vale sobre o valor **da etapa anterior**:\n\n- 1ª etapa: 300 × 0,70 = **210 mg/dL**\n- 2ª etapa: 210 × 0,90 = **189 mg/dL**\n\n189 está entre 125 e 250: **diabetes melito**. Resposta **D**.",
+  "distratores": {
+   "A": "Seria preciso chegar a 70 mg/dL ou menos; a taxa ficou em 189.",
+   "B": "Seria preciso chegar a 100 mg/dL ou menos; a taxa ficou em 189.",
+   "C": "Seria preciso chegar a 125 mg/dL ou menos; a taxa ficou em 189.",
+   "E": "É a categoria de antes do tratamento (300 mg/dL); depois das reduções a taxa ficou abaixo de 250."
+  },
+  "dica": "Calcule 70% de 300 e depois 90% do resultado. Em que faixa do quadro cai o valor final?",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 175 da prova azul do 2º dia do ENEM 2012 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2012/segundo-dia/um-laboratorio-realiza-exames-em-que-e-possivel-observar-taxa-de-glicose-de-uma-pessoa/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "porcentagem e juros",
+    "subtopico": "Reduções percentuais sucessivas"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos de estatística e probabilidade",
+    "topico": "representação e análise de dados",
+    "subtopico": "Leitura de quadro de faixas"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** aplicar dois descontos percentuais sucessivos e localizar o resultado numa faixa.\n\n**O que facilita:** mesmo quem soma os descontos (40%) chega a 180, na mesma faixa.\n\n**O que dificulta:** o aluno precisa ler com cuidado os limites \"maior que\" e \"menor ou igual\" do quadro.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H25 de Matemática e suas Tecnologias (resolver problema com dados apresentados em tabelas ou gráficos).\n\n**Habilidade na questão:** A H25 pede resolver problema com dados apresentados em tabelas ou gráficos; aqui o passo decisivo é aplicar as reduções e comparar o resultado com as faixas do quadro.",
+   "em_sala": "Mostre que dois descontos de 30% e 10% não equivalem a um de 40%: compare 189 com 180.",
+   "atualidades": "O diabetes é uma doença crônica comum no Brasil; o exame de glicemia em jejum é usado no diagnóstico.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 175 da prova azul do 2º dia do ENEM 2012 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2012/segundo-dia/um-laboratorio-realiza-exames-em-que-e-possivel-observar-taxa-de-glicose-de-uma-pessoa/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2012/segundo-dia/um-laboratorio-realiza-exames-em-que-e-possivel-observar-taxa-de-glicose-de-uma-pessoa/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2012/"
+  ]
+ },
+ "176": {
+  "enunciado": "Um produtor de café recebeu um relatório estatístico: os **talhões** (lotes de plantação) têm a mesma área de **30 000 m²**, e o **desvio padrão** das produções foi de **90 kg por talhão**. Ele precisa informar a **variância** em **(sacas de 60 kg por hectare)²**, sabendo que 1 hectare = 10 000 m².\n\nA pergunta: qual é a variância em (sacas/hectare)²?\n\nA) 20,25\nB) 4,50\nC) 0,71\nD) 0,50\nE) 0,25",
+  "correta": "Primeiro converta o desvio padrão; depois eleve ao quadrado:\n\n- Cada talhão tem 30 000 ÷ 10 000 = **3 hectares**. Então 90 kg/talhão = 90 ÷ 3 = **30 kg/hectare**.\n- Em sacas: 30 ÷ 60 = **0,5 saca/hectare**.\n- A **variância** é o quadrado do desvio padrão: 0,5² = **0,25**.\n\nResposta **E**.",
+  "distratores": {
+   "A": "Multiplica por 3 em vez de dividir (90 ÷ 60 × 3 = 4,5) e depois eleva ao quadrado (4,5² = 20,25).",
+   "B": "Multiplica por 3 em vez de dividir (90 ÷ 60 × 3 = 4,5) e não eleva ao quadrado.",
+   "C": "É a raiz quadrada de 0,5, e não o quadrado.",
+   "D": "É o desvio padrão convertido; falta elevar ao quadrado para obter a variância."
+  },
+  "dica": "Quantos hectares tem um talhão? Converta o desvio padrão para sacas por hectare. Como a variância se relaciona com o desvio padrão?",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 176 da prova azul do 2º dia do ENEM 2012 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2012/segundo-dia/um-produtor-de-cafe-irrigado-em-minas-gerais-recebeu-um-relatorio-de-consultoria-estatistica/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos de estatística e probabilidade",
+    "topico": "desvios e variância",
+    "subtopico": "Variância como quadrado do desvio padrão"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos geométricos",
+    "topico": "grandezas, unidades de medida e escalas",
+    "subtopico": "Conversão de unidades (kg, sacas, m², hectare)"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** converter o desvio padrão para outra unidade e obter a variância.\n\n**O que facilita:** as conversões são divisões exatas.\n\n**O que dificulta:** o aluno precisa saber que a variância é o quadrado do desvio padrão e acertar o sentido da conversão de área.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H27 de Matemática e suas Tecnologias (calcular medidas de tendência central ou de dispersão de um conjunto de dados expressos em uma tabela de frequências de dados agrupados (não em classes) ou em gráficos).\n\n**Habilidade na questão:** A H27 pede calcular medidas de tendência central ou de dispersão; aqui o passo decisivo é converter antes e elevar ao quadrado depois.",
+   "em_sala": "Dê aos alunos as produções de alguns talhões, peça que calculem o desvio padrão em kg/talhão e em sacas/hectare e comparem.",
+   "atualidades": "Minas Gerais é o maior estado produtor de café do Brasil, e o café é vendido em sacas de 60 kg.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 176 da prova azul do 2º dia do ENEM 2012 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2012/segundo-dia/um-produtor-de-cafe-irrigado-em-minas-gerais-recebeu-um-relatorio-de-consultoria-estatistica/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2012/segundo-dia/um-produtor-de-cafe-irrigado-em-minas-gerais-recebeu-um-relatorio-de-consultoria-estatistica/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2012/"
+  ]
+ },
+ "177": {
+  "enunciado": "O designer português Miguel Neiva criou um sistema de símbolos para que pessoas daltônicas identifiquem cores:\n\n- Há um símbolo para cada **cor primária** (azul, amarelo e vermelho).\n- Juntar dois símbolos indica uma **cor secundária** (por exemplo, verde = amarelo + azul).\n- **Preto** é um quadradinho cheio e **branco**, um quadradinho vazio.\n- Os símbolos de preto e branco podem ser associados aos de uma cor para indicar se ela é **escura** ou **clara**.\n\nA pergunta: quantas cores podem ser representadas pelo sistema?\n\nA) 14\nB) 18\nC) 20\nD) 21\nE) 23",
+  "correta": "- Cores primárias: **3**.\n- Secundárias (pares de primárias): azul + amarelo, azul + vermelho, amarelo + vermelho = **3**.\n- Essas 6 cores podem aparecer de 3 jeitos: pura, clara (com branco) ou escura (com preto): 6 × 3 = **18**.\n- Mais o preto e o branco: 18 + 2 = **20**.\n\nResposta **C**.",
+  "distratores": {
+   "A": "Conta só as versões clara e escura (6 × 2 = 12) e soma preto e branco, esquecendo a cor pura.",
+   "B": "Conta as 18 cores, mas esquece o preto e o branco.",
+   "D": "Não corresponde à contagem 6 × 3 + 2.",
+   "E": "Não corresponde à contagem 6 × 3 + 2."
+  },
+  "dica": "Quantas cores existem antes de usar o preto e o branco? De quantos jeitos cada uma pode aparecer?",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 177 da prova azul do 2º dia do ENEM 2012 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2012/segundo-dia/o-designer-portugues-miguel-neiva-criou-um-sistema-de-simbolos-que-permite-que-pessoas-daltonicas/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "princípios de contagem",
+    "subtopico": "Contagem por casos (princípio multiplicativo)"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "operações em conjuntos numéricos (naturais, inteiros, racionais e reais)",
+    "subtopico": "Problema de contagem"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** contar as cores do sistema organizando os casos.\n\n**O que facilita:** o texto descreve as regras passo a passo.\n\n**O que dificulta:** o aluno precisa lembrar de contar a cor pura, a clara e a escura, e ainda o preto e o branco.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H3 de Matemática e suas Tecnologias (resolver situação-problema envolvendo conhecimentos numéricos).\n\n**Habilidade na questão:** A H3 pede resolver situação-problema envolvendo conhecimentos numéricos; aqui o passo decisivo é organizar a contagem em etapas.",
+   "em_sala": "Peça que os alunos desenhem os símbolos de todas as 20 cores numa tabela de 6 linhas e 3 colunas, mais preto e branco.",
+   "atualidades": "O sistema de Miguel Neiva chama-se ColorADD e é usado em materiais escolares, mapas de transporte e etiquetas.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 177 da prova azul do 2º dia do ENEM 2012 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2012/segundo-dia/o-designer-portugues-miguel-neiva-criou-um-sistema-de-simbolos-que-permite-que-pessoas-daltonicas/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2012/segundo-dia/o-designer-portugues-miguel-neiva-criou-um-sistema-de-simbolos-que-permite-que-pessoas-daltonicas/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2012/"
+  ]
+ },
+ "178": {
+  "enunciado": "José, Paulo e Antônio jogam, cada um, **dois dados** comuns (faces de 1 a 6). José aposta que a soma será **7**, Paulo aposta em **4** e Antônio, em **8**.\n\nA pergunta: quem tem a maior probabilidade de acertar?\n\nA) Antônio, porque sua soma é a maior.\nB) José e Antônio, porque há 6 possibilidades para cada um e só 4 para Paulo.\nC) José e Antônio, porque há 3 possibilidades para cada um e só 2 para Paulo.\nD) José, porque há 6 possibilidades para sua soma, 5 para a de Antônio e só 3 para a de Paulo.\nE) Paulo, porque sua soma é a menor.",
+  "correta": "Os dois dados são diferentes, então (1, 6) e (6, 1) são resultados distintos. São 36 resultados possíveis:\n\n- Soma 7: (1,6), (2,5), (3,4), (4,3), (5,2), (6,1) = **6**\n- Soma 8: (2,6), (3,5), (4,4), (5,3), (6,2) = **5**\n- Soma 4: (1,3), (2,2), (3,1) = **3**\n\nJosé tem a maior chance (6/36). Resposta **D**.",
+  "distratores": {
+   "A": "A probabilidade não aumenta com o tamanho da soma; a soma 8 tem menos casos que a 7.",
+   "B": "A soma 8 tem 5 casos, e não 6; a soma 4 tem 3, e não 4.",
+   "C": "Conta pares sem ordem ({1,6} como um só caso); com dois dados, (1,6) e (6,1) são resultados diferentes.",
+   "E": "A soma 4 é das menos prováveis: só 3 dos 36 resultados."
+  },
+  "dica": "Monte uma tabela 6 × 6 com as somas dos dois dados. Quantas casas têm 7? E 8? E 4?",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 178 da prova azul do 2º dia do ENEM 2012 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2012/segundo-dia/jose-paulo-e-antonio-estao-jogando-dados-nao-viciados-nos-quais-em-cada-uma-das-seis-faces/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos de estatística e probabilidade",
+    "topico": "noções de probabilidade",
+    "subtopico": "Probabilidade com dois dados"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "princípios de contagem",
+    "subtopico": "Contagem de pares ordenados"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** contar os resultados favoráveis a cada soma no lançamento de dois dados.\n\n**O que facilita:** a tabela 6 × 6 resolve de forma visual.\n\n**O que dificulta:** o aluno costuma contar pares sem ordem (C) ou achar que somas maiores são mais prováveis (A).\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H29 de Matemática e suas Tecnologias (utilizar conhecimentos de estatística e probabilidade como recurso para a construção de argumentação).\n\n**Habilidade na questão:** A H29 pede utilizar conhecimentos de estatística e probabilidade como recurso para a construção de argumentação; aqui o passo decisivo é tratar os dois dados como distintos.",
+   "em_sala": "Faça os alunos jogarem dois dados 100 vezes em grupos, registrarem as somas e compararem com as contagens da tabela.",
+   "atualidades": "Em muitos jogos de tabuleiro com dois dados, a soma 7 é a mais frequente, o que influencia as regras.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 178 da prova azul do 2º dia do ENEM 2012 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2012/segundo-dia/jose-paulo-e-antonio-estao-jogando-dados-nao-viciados-nos-quais-em-cada-uma-das-seis-faces/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2012/segundo-dia/jose-paulo-e-antonio-estao-jogando-dados-nao-viciados-nos-quais-em-cada-uma-das-seis-faces/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2012/"
+  ]
+ },
+ "179": {
+  "enunciado": "O gráfico mostra os empregos formais criados no Brasil de janeiro a outubro de 2010, segundo o CAGED (Cadastro Geral de Empregados e Desempregados):\n\n| Mês | Empregos |\n|---|---|\n| Jan | 181 419 |\n| Fev | 209 425 |\n| Mar | 266 415 |\n| Abr | 305 068 |\n| Mai | 298 041 |\n| Jun | 212 952 |\n| Jul | 181 796 |\n| Ago | 299 415 |\n| Set | 246 875 |\n| Out | 204 804 |\n\nA pergunta: qual é a parte inteira da **mediana** desses valores?\n\nA) 212 952\nB) 229 913\nC) 240 621\nD) 255 496\nE) 298 041",
+  "correta": "A mediana exige os valores **em ordem**:\n\n181 419 · 181 796 · 204 804 · 209 425 · **212 952** · **246 875** · 266 415 · 298 041 · 299 415 · 305 068\n\nSão 10 valores (número par): a mediana é a média dos dois do meio:\n\n(212 952 + 246 875) ÷ 2 = 459 827 ÷ 2 = 229 913,5\n\nParte inteira: **229 913**. Resposta **B**.",
+  "distratores": {
+   "A": "É só o 5º valor em ordem; com 10 valores, a mediana é a média do 5º e do 6º.",
+   "C": "É a média aritmética dos 10 meses (2 406 210 ÷ 10), não a mediana.",
+   "D": "É a média dos dois valores do meio **sem ordenar** (maio e junho).",
+   "E": "É o 5º valor na ordem dos meses, sem ordenar os dados."
+  },
+  "dica": "Coloque os 10 valores em ordem crescente. Quais ficam no meio?",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 179 da prova azul do 2º dia do ENEM 2012 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2012/segundo-dia/o-grafico-apresenta-o-comportamento-de-emprego-formal-surgido-segundo-o-caged-no-periodo/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos de estatística e probabilidade",
+    "topico": "medidas de tendência central (médias, moda e mediana)",
+    "subtopico": "Mediana com número par de dados"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos de estatística e probabilidade",
+    "topico": "representação e análise de dados",
+    "subtopico": "Leitura de gráfico de linhas"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** calcular a mediana de 10 valores lidos num gráfico.\n\n**O que facilita:** os valores estão escritos no gráfico.\n\n**O que dificulta:** o aluno costuma esquecer de ordenar (D, E) ou confundir mediana com média (C).\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H27 de Matemática e suas Tecnologias (calcular medidas de tendência central ou de dispersão de um conjunto de dados expressos em uma tabela de frequências de dados agrupados (não em classes) ou em gráficos).\n\n**Habilidade na questão:** A H27 pede calcular medidas de tendência central ou de dispersão de dados expressos em gráficos; aqui o passo decisivo é ordenar os valores antes de achar o meio.",
+   "em_sala": "Peça que os alunos calculem média e mediana do mesmo conjunto e discutam por que dão valores diferentes.",
+   "atualidades": "O CAGED é o registro mensal de admissões e demissões com carteira assinada, mantido pelo Ministério do Trabalho.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 179 da prova azul do 2º dia do ENEM 2012 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2012/segundo-dia/o-grafico-apresenta-o-comportamento-de-emprego-formal-surgido-segundo-o-caged-no-periodo/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2012/segundo-dia/o-grafico-apresenta-o-comportamento-de-emprego-formal-surgido-segundo-o-caged-no-periodo/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2012/"
+  ]
+ },
+ "180": {
+  "enunciado": "Ao ser cozida, a cerâmica de argila perde água e **encolhe**: suas dimensões lineares (comprimento, largura, altura) diminuem **20%**. Uma travessa de argila tem forma de **cubo de aresta a** e volume V.\n\nA pergunta: depois do cozimento, o volume fica\n\nA) 20% menor que V, porque o volume do cubo é diretamente proporcional ao lado.\nB) 36% menor que V, porque a área da base diminui de a² para ((1 − 0,2)a)².\nC) 48,8% menor que V, porque o volume diminui de a³ para (0,8a)³.\nD) 51,2% menor que V, porque cada lado diminui para 80% do comprimento original.\nE) 60% menor que V, porque cada lado diminui 20%.",
+  "correta": "Cada aresta passa a medir 0,8a. O novo volume é:\n\n(0,8a)³ = 0,512 · a³ = 0,512 V\n\nO volume ficou com **51,2%** do original, ou seja, **48,8% menor**. Resposta **C**.",
+  "distratores": {
+   "A": "O volume do cubo depende do cubo da aresta (a³), não da aresta.",
+   "B": "36% é a redução da área de uma face (1 − 0,8² = 0,36), não do volume.",
+   "D": "51,2% é quanto **sobra** do volume, não quanto ele diminui.",
+   "E": "Soma as três reduções de 20% (3 × 20%), mas porcentagens sobre medidas que se multiplicam não se somam."
+  },
+  "dica": "Se a aresta vira 0,8a, quanto vale o novo volume? Que porcentagem do volume antigo ele representa?",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 180 da prova azul do 2º dia do ENEM 2012 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2012/segundo-dia/ceramica-possui-propriedade-da-contracao-que-consiste-na-evaporacao-da-agua-existente/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos geométricos",
+    "topico": "comprimentos, áreas e volumes",
+    "subtopico": "Volume do cubo e redução linear"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "porcentagem e juros",
+    "subtopico": "Variação percentual"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** relacionar a redução linear de 20% com a redução do volume do cubo.\n\n**O que facilita:** as alternativas trazem as justificativas, o que ajuda a conferir o raciocínio.\n\n**O que dificulta:** o aluno precisa distinguir \"fica com 51,2%\" de \"diminui 51,2%\" (D).\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H17 de Matemática e suas Tecnologias (analisar informações envolvendo a variação de grandezas como recurso para a construção de argumentação).\n\n**Habilidade na questão:** A H17 pede analisar informações envolvendo a variação de grandezas como recurso para a construção de argumentação; aqui o passo decisivo é elevar o fator 0,8 ao cubo.",
+   "em_sala": "Monte um cubo com 125 cubinhos (5 × 5 × 5) e outro com 64 (4 × 4 × 4): o lado diminuiu 20% e o volume, de 125 para 64.",
+   "atualidades": "Olarias e ceramistas levam em conta a contração da argila ao fazer as peças maiores antes de levá-las ao forno.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 180 da prova azul do 2º dia do ENEM 2012 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2012/segundo-dia/ceramica-possui-propriedade-da-contracao-que-consiste-na-evaporacao-da-agua-existente/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2012/segundo-dia/ceramica-possui-propriedade-da-contracao-que-consiste-na-evaporacao-da-agua-existente/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2012/"
+  ]
  }
 }
