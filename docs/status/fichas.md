@@ -249,7 +249,14 @@
   pelas Avós da Praça de Maio): conferir na revisão. Verificador: 5759 fichas, 0 erro. Manutenção: 585 antes, **598
   depois**; as 13 novas são de 2020 digital D2 (alternativas vazias e palavras coladas), trazidas pelo merge de outra
   sessão, e não das fichas.
-- **Próximo lote exato:** 2012 reaplicação D1, lote 2 (Q11-20), arquivo `scripts/fichas_enem/r2012rea_D1_lote02_Q011_020.py`.
+- **2012 reaplicação D1, lote 2 (Q11-20), feito em 26/12:** `scripts/fichas_enem/r2012rea_D1_lote02_Q011_020.py`. Descomplica
+  pelo firecrawl (10 créditos); letras iguais ao gabarito (B C B A A E B B E E); número e texto coincidem com o
+  caderno 3. Figuras vistas: tirinha da Mafalda (Q12) e foto da favela ao lado do prédio de luxo (Q16); Q11 e Q19 só
+  têm recorte de texto. Q14: a explicação de "custos logísticos" é geral (empresa muda de país para baixar custos);
+  conferir na revisão. Atualidades de conhecimento geral, sem busca (Gabeira deputado, "Sul global", acordo
+  Mercosul-UE em debate, seis línguas oficiais da ONU): conferir na revisão. Verificador: 5769 fichas, 0 erro.
+  Manutenção: 598 antes (após o merge), **586 depois** (queda vinda do merge de outra sessão, não das fichas).
+- **Próximo lote exato:** 2012 reaplicação D1, lote 3 (Q21-30), arquivo `scripts/fichas_enem/r2012rea_D1_lote03_Q021_030.py`.
 - **Questões com dúvida (2013 reaplicação D1):**
   - Q59: a página do Descomplica diz B no texto e 288/A no dado estruturado; a conta refeita dá B (gabarito).
   - Q79: página de resolução não achada em duas buscas; ficha sem link de resolução, resposta refeita (E).
