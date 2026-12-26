@@ -552,3 +552,9 @@ Roberta decidiu importar (26/12). Contexto: `docs/status/listas/aplicacoes_2016_
   mesmo código mas itens ordenados de maneiras distintas conforme a língua"). A associação por posição em LC pode
   precisar disso. Escala de notas: a digital tem códigos próprios; ver se usa a escala da regular de 2020.
 - Quando pronto: marcar "pronto" aqui; a download extrai, estrutura, importa e roda o `checar.py`.
+- **Etapa 1 (26/12, só leitura): nomes na página do Inep de 2020** (lida com Firecrawl), todos em
+  `https://download.inep.gov.br/enem/provas_e_gabaritos/`, seção "Aplicação digital":
+  - D1, cadernos 1 a 4, **prova e gabarito separados por língua**: `2020_PV_digital_D1_CD<n>_ingles.pdf`,
+    `2020_GB_digital_D1_CD<n>_ingles.pdf`, `2020_PV_digital_D1_CD<n>_espanhol.pdf`, `2020_GB_digital_D1_CD<n>_espanhol.pdf`.
+  - D2, cadernos 5 a 8, um arquivo só: `2020_PV_digital_D2_CD<n>.pdf` e `2020_GB_digital_D2_CD<n>.pdf`.
+  - Sem versão ampliada na digital. A cor de cada caderno ainda não foi conferida (etapa 2, dicionário/ITENS_PROVA).
