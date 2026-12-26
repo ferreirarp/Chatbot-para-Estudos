@@ -70,7 +70,7 @@ oficiais em `data/enem/oficial/2020_digital_D1_CD1.json` e `..._D2_CD7.json`.
 - Verificador: 586 pendências depois (585 no relatório anterior, de 22/12; não rodei antes nesta sessão). A nova é
   D2 Q162 "palavras coladas" ("horaspordia,20máquinasdeummodeloantigo..."). Imagens órfãs: 35 → 90 (55 da digital,
   recortes de alternativas que sobraram). Os dois casos foram anotados para a back em `problemas-front-back.md` (Back).
-  Não apaguei as órfãs.
+  Não apaguei as órfãs: **decisão da Roberta (26/12): fica para a back.**
 
 **O que já se sabe da 2016 2ª aplicação** (19/12):
 - Cadernos: D1 **CD2 amarelo** e D2 **CD7 azul**. O CD1 azul não serve: na página do Inep, o link do gabarito dele
