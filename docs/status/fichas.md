@@ -132,7 +132,17 @@
   como dados. Atualidades de conhecimento geral, sem busca (eólicas no Nordeste, radar de velocidade média, ABS
   obrigatório em 2014, Inmetro e balanças, obesidade em alta): conferir na revisão.
   Verificador: 5644 fichas, 0 erro; manutenção 585 antes e depois.
-- **Próximo lote exato:** 2012 regular D1, lote 9 (Q81-90, Natureza; último do dia 1), arquivo `scripts/fichas_enem/r2012reg_D1_lote09_Q081_090.py`.
+- **2012 regular D1, lote 9 (Q81-90), feito em 26/12:** `scripts/fichas_enem/r2012reg_D1_lote09_Q081_090.py`. As 10
+  páginas do Descomplica abertas no firecrawl (10 créditos); número e letra iguais ao gabarito (B E B A C E E B E B).
+  Sem `sem_letra`. Q82, Q85 e Q89 (tabela e figuras): vistas e descritas no enunciado da ficha. Atualidades de
+  conhecimento geral, sem busca (cratera de Chicxulub, campanhas de lacres, irradiação de material médico, declínio
+  das abelhas, soro fisiológico 0,9%, Chagas por via oral no Norte, Anvisa e câmaras de bronzeamento, vacinas de RNA
+  com nanopartículas lipídicas, aviso "contém fenilalanina"): conferir na revisão.
+  Verificador: 5654 fichas, 0 erro; manutenção 585 antes e depois.
+- **2012 regular D1 completo (90 fichas).**
+- **Próximo passo exato:** preparar 2012 regular D2 (`2012/regular_D2_CD7`, liberada em `provas_liberadas.txt`):
+  comum `scripts/fichas_enem/r2012reg_D2_comum.py` e lista de links do Descomplica do segundo dia em
+  `docs/status/listas/descomplica_2012_D2.txt` (achar o índice em busca antes; nunca montar URL à mão), depois lote 1 (Q91-100).
 - **Questões com dúvida (2013 reaplicação D1):**
   - Q59: a página do Descomplica diz B no texto e 288/A no dado estruturado; a conta refeita dá B (gabarito).
   - Q79: página de resolução não achada em duas buscas; ficha sem link de resolução, resposta refeita (E).
