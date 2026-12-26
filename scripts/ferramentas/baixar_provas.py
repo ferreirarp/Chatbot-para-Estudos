@@ -24,6 +24,10 @@ for arq in sorted(ex.SAIDA.glob("*/*.json")):
     if not m or (anos and arq.parent.name not in anos):
         continue
     ano, (apl, dia, cad) = int(arq.parent.name), (m.group(1), int(m.group(2)), int(m.group(3)))
+    if ex.urls_espanhol(ano, apl, dia, cad):
+        # 2020 digital, 1º dia: dois PDFs no INEP (inglês e espanhol), juntados num caderno no cache
+        print("montado " + str(ex.juntar_versoes_digitais(ano, apl, dia, cad, ctx)[0].relative_to(ex.RAIZ)))
+        continue
     for url, nome in zip(ex.urls(ano, apl, dia, cad), ex.arquivos(ano, apl, dia, cad)):
         destino = CACHE / str(ano) / nome
         novo = not destino.exists()

@@ -537,7 +537,7 @@ acrescentar a linha em `URLS_ATE_2019` em vez de baixar à mão.
   `docs/regras/` (download, extracao, correcao, fichas). Seções de propostas apagadas dos status. Verificador: 593
   pendências antes e depois.
 
-## Pedido da área download: tipo de aplicação `digital` para a prova digital de 2020 (26/12/2026)
+## Pedido da área download: tipo de aplicação `digital` para a prova digital de 2020 (26/12/2026) — **pronto (26/12, back)**
 Roberta decidiu importar (26/12). Contexto: `docs/status/listas/aplicacoes_2016_2026.md`.
 - **O que falta no banco:** a aplicação digital de 2020 (31/01 e 07/02/2021): 185 questões que não estão em nenhuma
   prova importada. Códigos de prova nos microdados 2020: 687-690 CH, 691-694 LC, 695-698 MT, 699-702 CN (dicionário:
@@ -602,3 +602,21 @@ Roberta decidiu importar (26/12). Contexto: `docs/status/listas/aplicacoes_2016_
     extrair até isso ser feito.
   - Gabarito do D2 CD7: `ler_gabarito` lê um "2: A" a mais (fora de 91-180, vindo do texto da página); as 90 de 91-180
     conferem com o ITENS_PROVA (associação 90/90). Ver na extração se esse número extra atrapalha.
+- **Etapa 4 (26/12): extrator lê a prova digital. PRONTO para a download extrair, estruturar e importar.**
+  - `extrair_prova_regular.py`: perfil `2020d` (só vale com `--aplicacao digital`; campo `aplicacao` no perfil e
+    `configurar_geometria(pdf, ano, aplicacao)`), uma coluna por página. `preparar_pagina_digital()` tira a faixa preta
+    do cabeçalho e a do rodapé, deixa só "Questão NN" (em negrito, como nos outros anos), tira o título da área, as
+    molduras de largura total (D1 Q53-Q56) e uma sobra escondida (2ª página da Q16), e passa as letras dentro dos
+    círculos para a fonte dos marcadores. Na digital a última questão pode seguir na página seguinte (D2 Q180).
+  - **1º dia:** `juntar_versoes_digitais()` baixa as versões com inglês e com espanhol e monta no cache
+    `2020_PV_digital_D1_CD1.pdf` (páginas até a Q5 do inglês, Q1-Q5 do espanhol, resto do inglês) e junta os dois
+    gabaritos. Assim o estruturador e as ferramentas usam um caderno só, como nos outros anos. As 5 de espanhol levam em
+    `fonte` os endereços da versão com espanhol. `baixar_provas.py` monta o caderno do mesmo jeito.
+  - **Teste em rascunho (nada gravado em `data/`):** D1 95 questões, 0 alertas; D2 90 questões, 2 alertas no
+    extrator (Q121 e Q173: alternativas em gráfico dispostas em duas colunas), que o estruturador resolve (5
+    alternativas em imagem cada). Recortes conferidos à vista (Q001 inglês, Q121, Q180): sem círculo nem faixa.
+    Importação com os cadernos extraídos: 95/95 e 90/90 associadas, escala conferida (erro máx. 0,053).
+  - **Outros anos:** extrator antigo × novo em 2009 regular D1 (A4, como a digital) e 2020 regular D1: saídas
+    idênticas (JSON e imagens). Verificador: 585 pendências antes e depois.
+  - Comandos para a download: `python3 scripts/extrair_prova_regular.py --ano 2020 --dia 1 --caderno 1 --aplicacao digital`
+    (e `--dia 2 --caderno 7`), depois `estruturar_questoes.py` com os mesmos argumentos e `importar_microdados.py --ano 2020`.

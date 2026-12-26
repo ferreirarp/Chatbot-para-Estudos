@@ -7,7 +7,7 @@ _cache={}
 def doc(ano,ap,dia,cd):
     k=(ano,ap,dia,cd)
     if k not in _cache:
-        nome,_=X.arquivos(ano,ap,dia,cd); b=pdfplumber.open(str(CACHE/str(ano)/nome)); X.configurar_geometria(b,ano)
+        nome,_=X.arquivos(ano,ap,dia,cd); b=pdfplumber.open(str(CACHE/str(ano)/nome)); X.configurar_geometria(b,ano,ap)
         pdf=X.Documento(b); _cache[k]=(pdf,X.segmentar(pdf))
     return _cache[k]
 def recortar(ano,ap,dia,cd,n,ini,fim,saida,ocorr=1,x=None,folga=(3,3),ate_topo=False,ini_base=False):

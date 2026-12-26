@@ -1659,7 +1659,7 @@ def main() -> None:
     bruto = pdfplumber.open(str(pdf_arq))
     # recortes desenhados da cópia sem o gabarito marcado (ver ex.sem_gabarito); texto: original
     bruto.path = ex.sem_gabarito(pdf_arq, a.ano, a.aplicacao, a.dia, a.caderno)
-    ex.configurar_geometria(bruto, a.ano)
+    ex.configurar_geometria(bruto, a.ano, a.aplicacao)
     pdf = ex.Documento(bruto)
     pasta = ex.SAIDA / str(a.ano)
     arq_json = pasta / f"{chave}.json"

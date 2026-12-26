@@ -122,6 +122,13 @@ PERFIS = {
     "2010r": {"largura": 595.0, "TOPO": 84.0, "BASE": 787.0, "X_ESQ": 35.0, "X_DIR": 563.0,
               "DIVISORIA": (292.7, 302.7), "COM_LINHA_DIVISORIA": True, "ate_ano": 2010,
               "CORREDOR_SEM_LINHA": True, "FUNDO_2010": True, "ALTERNATIVAS_POR_LINHA": True},
+    # 2020 aplicação digital (medido em 26/12/2026): A4 (595,9 x 842,9), uma questão por página, em uma coluna
+    # (texto de x 87 a 510). Cabeçalho "Questão 02 - Linguagens, ..." em faixa preta (29-64; na 1ª questão de
+    # cada área 64-101, abaixo do título da área), rodapé em faixa a partir de 813. Letras das alternativas
+    # em Arial negrito dentro de dois círculos desenhados. Só vale para a aplicação digital (ver PAGINA_DIGITAL).
+    "2020d": {"largura": 595.9, "TOPO": 25.0, "BASE": 808.0, "X_ESQ": 85.0, "X_DIR": 512.0,
+              "DIVISORIA": (295.0, 300.0), "COM_LINHA_DIVISORIA": True, "aplicacao": "digital",
+              "PAGINA_DIGITAL": True},
     "2024": {"largura": 636.6, "TOPO": 95.0, "BASE": 780.0, "X_ESQ": 50.0, "X_DIR": 578.0,
              "DIVISORIA": (311.5, 324.5), "COM_LINHA_DIVISORIA": False},
 }
@@ -137,19 +144,24 @@ FUNDO_2010 = False  # 2010: faixas decorativas na borda da página e limpeza do 
 # 2016 (lido pelo estruturador): ponto "·" da Symbol maior que a linha não define o tamanho dela (2ª apl. D1 Q055,
 # "Al₂O₃·3H₂O") e letra que encosta no traço da fração ainda é numerador (2ª apl. D1 Q090, "M/m")
 LINHA_2016 = False
+PAGINA_DIGITAL = False  # 2020 digital: uma coluna; cabeçalho, rodapé e alternativas desenhados (ver preparar_pagina_digital)
 
 
-def configurar_geometria(pdf, ano: int | None = None) -> str:
+def configurar_geometria(pdf, ano: int | None = None, aplicacao: str | None = None) -> str:
     """Escolhe o perfil pelo tamanho da página e ajusta as constantes."""
     global TOPO, BASE, X_ESQ, X_DIR, DIVISORIA, COM_LINHA_DIVISORIA, CORREDOR_ADAPTATIVO, BOLINHAS, CORREDOR_SEM_LINHA, FUNDO_2010, \
-        CORREDOR_DE_RESERVA, ALTERNATIVAS_POR_LINHA, FOLGA_CABECALHO, LINHA_2016
+        CORREDOR_DE_RESERVA, ALTERNATIVAS_POR_LINHA, FOLGA_CABECALHO, LINHA_2016, PAGINA_DIGITAL
     CORREDOR_ADAPTATIVO = bool(ano and ano >= 2025)
     # largura mais comum entre as páginas: capa, redação ou uma página avulsa de
     # outro tamanho (2009 D2: só a 2ª página tem 566 pt) não enganam a escolha
     larguras = Counter(round(p.width, 1) for p in pdf.pages)
     largura = max(larguras, key=lambda w: (larguras[w], w == round(pdf.pages[min(1, len(pdf.pages) - 1)].width, 1)))
     # perfis com "ate_ano" só valem até aquele ano (e têm prioridade nele)
-    candidatos = {k: v for k, v in PERFIS.items() if not ano or ano <= v.get("ate_ano", 9999)}
+    # perfis com "aplicacao" (2020 digital) só valem para aquela aplicação, e nela têm prioridade
+    candidatos = {k: v for k, v in PERFIS.items() if (not ano or ano <= v.get("ate_ano", 9999))
+                  and v.get("aplicacao") in (None, aplicacao)}
+    if any(v.get("aplicacao") == aplicacao for v in candidatos.values()):
+        candidatos = {k: v for k, v in candidatos.items() if v.get("aplicacao") == aplicacao}
     nome, perfil = min(candidatos.items(),
                        key=lambda kv: (abs(kv[1]["largura"] - largura), kv[1].get("ate_ano", 9999)))
     if abs(perfil["largura"] - largura) > 3:
@@ -163,6 +175,9 @@ def configurar_geometria(pdf, ano: int | None = None) -> str:
     ALTERNATIVAS_POR_LINHA = perfil.get("ALTERNATIVAS_POR_LINHA", False)
     FOLGA_CABECALHO = perfil.get("FOLGA_CABECALHO", 3.0)
     CORREDOR_SEM_LINHA = perfil.get("CORREDOR_SEM_LINHA", False)
+    PAGINA_DIGITAL = perfil.get("PAGINA_DIGITAL", False)
+    if PAGINA_DIGITAL:
+        return nome  # uma coluna só: não há linha divisória a procurar
     if COM_LINHA_DIVISORIA and not any(
             DIVISORIA[0] < l["x0"] < DIVISORIA[1] and abs(l["x1"] - l["x0"]) < 1 and l["bottom"] - l["top"] > 300
             for pg in pdf.pages[1:6] for l in pg.lines):
@@ -286,6 +301,74 @@ class Documento:
         if CORREDOR_DE_RESERVA:
             for pg in self.pages:
                 tirar_divisoria_desenhada(pg)
+        if PAGINA_DIGITAL:
+            for pg in self.pages:
+                preparar_pagina_digital(pg)
+
+
+def preparar_pagina_digital(pg) -> None:
+    """2020 digital: deixa a página como as dos outros anos para o resto do extrator e o estruturador.
+    - Faixa preta do cabeçalho e faixa do rodapé (curva e retângulo da largura do texto, até 45 pt de
+      altura): saem (senão viram figura). Do texto da faixa do cabeçalho fica só "Questão NN", em negrito
+      (como em `cabecalhos`); o " - <área>" sai.
+    - Título da área acima do cabeçalho (1ª questão de cada área; corpo 12,6): sai.
+    - Letra da alternativa (Arial negrito dentro de dois círculos de ~10,5 e ~12,6 pt): passa para a fonte
+      dos marcadores (como em `trocar_bolinhas`) e os círculos saem."""
+    largura = X_DIR - X_ESQ
+    largos = [o for o in pg.objects.get("curve", []) + pg.objects.get("rect", []) if o["x1"] - o["x0"] > 0.8 * largura]
+    if pg.page_number == 1:
+        return  # capa (moldura azul da página toda): fica como está
+    faixas = [o for o in largos if o["bottom"] - o["top"] < 45]
+    tirar = {id(o) for o in faixas}
+    # Moldura de largura total (questões 53-56 do D1: retângulo preto com um branco 1 pt menor por dentro) e
+    # sobras escondidas sob um retângulo branco (2ª página da questão 16): retângulos brancos largos e os
+    # pretos que têm um branco largo por dentro saem; o texto dentro deles fica.
+    branco = lambda o: o.get("non_stroking_color") in ((1, 1, 1), (1.0, 1.0, 1.0), [1, 1, 1])
+    brancos = [o for o in largos if o["bottom"] - o["top"] >= 45 and branco(o)]
+    for o in largos:
+        if o["bottom"] - o["top"] < 45:
+            continue
+        if branco(o) or any(abs(w["x0"] - o["x0"]) < 3 and abs(w["x1"] - o["x1"]) < 3 and w is not o
+                            and (w["top"] <= o["top"] + 3) for w in brancos):
+            tirar.add(id(o))
+    cabecalho = [f for f in faixas if f["top"] < 120]
+    chars = pg.objects.get("char", [])
+    ficam = []
+    for c in chars:
+        meio = (c["top"] + c["bottom"]) / 2
+        na_faixa = any(f["top"] <= meio <= f["bottom"] and f["x0"] <= c["x0"] <= f["x1"] for f in cabecalho)
+        if na_faixa:
+            ficam.append(c)
+        elif cabecalho and c["size"] >= 11.5 and c["bottom"] <= min(f["top"] for f in cabecalho) + 1:
+            continue  # título da área
+        else:
+            ficam.append(c)
+    # na faixa do cabeçalho: fica de "Questão" até o número; do hífen em diante sai
+    saem = set()
+    for f in cabecalho:
+        linha = sorted((c for c in ficam if f["top"] <= (c["top"] + c["bottom"]) / 2 <= f["bottom"]
+                        and f["x0"] <= c["x0"] <= f["x1"]), key=lambda c: c["x0"])
+        corte = next((i for i, c in enumerate(linha) if c["text"] == "-"), len(linha))
+        for i, c in enumerate(linha):
+            if i >= corte:
+                saem.add(id(c))
+            else:
+                c["fontname"] = "Digital+Arial-BoldMT"
+    ficam = [c for c in ficam if id(c) not in saem]
+    # alternativas: letra A-E com o centro dentro de um círculo de 9 a 14 pt
+    circulos = [o for o in pg.objects.get("curve", []) if 9 <= o["x1"] - o["x0"] <= 14 and 9 <= o["bottom"] - o["top"] <= 14]
+    for c in ficam:
+        if c["text"] not in "ABCDE" or not c["text"] or "bold" not in c["fontname"].lower():
+            continue
+        cx, cy = (c["x0"] + c["x1"]) / 2, (c["top"] + c["bottom"]) / 2
+        em = [o for o in circulos if o["x0"] <= cx <= o["x1"] and o["top"] <= cy <= o["bottom"]]
+        if em:
+            c["fontname"] = "Digital+BundesbahnPi"
+            tirar |= {id(o) for o in em}
+    pg.objects["char"] = ficam
+    for tipo in ("curve", "rect"):
+        if tipo in pg.objects:
+            pg.objects[tipo] = [o for o in pg.objects[tipo] if id(o) not in tirar]
 
 
 def tirar_divisoria_desenhada(pg) -> None:
@@ -562,10 +645,9 @@ def arquivos(ano: int, aplicacao: str, dia: int, caderno: int) -> tuple[str, str
         trecho, d = APLICACOES[aplicacao][0], dia
         if trecho is None:
             sys.exit(f"Aplicação {aplicacao!r} não existe em {ano}.")
-    # digital, 1º dia: o arquivo principal é o da versão com inglês
-    lingua = "_ingles" if aplicacao == "digital" and dia == 1 else ""
-    return (f"{ano}_PV_{trecho}_D{d}_CD{caderno}{lingua}.pdf",
-            f"{ano}_GB_{trecho}_D{d}_CD{caderno}{lingua}.pdf")
+    # digital, 1º dia: este nome é só do cache, para o caderno montado por juntar_versoes_digitais
+    # (o INEP publica as versões com inglês e com espanhol em arquivos separados)
+    return f"{ano}_PV_{trecho}_D{d}_CD{caderno}.pdf", f"{ano}_GB_{trecho}_D{d}_CD{caderno}.pdf"
 
 
 def arquivos_espanhol(ano: int, aplicacao: str, dia: int, caderno: int) -> tuple[str, str] | None:
@@ -581,6 +663,38 @@ def urls_espanhol(ano: int, aplicacao: str, dia: int, caderno: int) -> tuple[str
     if (ano, aplicacao, dia, caderno) not in URLS_ESPANHOL:
         return None
     return tuple(BASE_INEP + c for c in URLS_ESPANHOL[(ano, aplicacao, dia, caderno)])
+
+
+def _pagina_da_questao(leitor, numero: int) -> int:
+    """Índice da 1ª página com o cabeçalho "Questão NN -" (PDF da aplicação digital)."""
+    for i, pg in enumerate(leitor.pages):
+        if re.search(rf"Questão\s*0*{numero}\s*-", pg.extract_text() or ""):
+            return i
+    sys.exit(f"Questão {numero} não encontrada no PDF digital.")
+
+
+def juntar_versoes_digitais(ano: int, aplicacao: str, dia: int, caderno: int, ctx) -> tuple[Path, dict]:
+    """Digital, 1º dia: baixa as versões com inglês e com espanhol e monta no cache um caderno só, como o
+    dos outros anos: páginas da versão com inglês até a questão 5, depois as das questões 1 a 5 da versão
+    com espanhol, depois o resto da versão com inglês (as 40 comuns de LC ficam na ordem da versão com
+    inglês). Devolve (caderno montado, gabarito juntado no formato de `ler_gabarito`)."""
+    from pypdf import PdfReader, PdfWriter
+    pastas = CACHE / str(ano)
+    (u_pv_in, u_gb_in), (u_pv_es, u_gb_es) = urls(ano, aplicacao, dia, caderno), urls_espanhol(ano, aplicacao, dia, caderno)
+    pv_in, gb_in, pv_es, gb_es = (baixar(u, pastas / u.rsplit("/", 1)[1], ctx) for u in (u_pv_in, u_gb_in, u_pv_es, u_gb_es))
+    destino = pastas / arquivos(ano, aplicacao, dia, caderno)[0]
+    if not destino.exists():
+        ing, esp = PdfReader(str(pv_in)), PdfReader(str(pv_es))
+        p6_in, p1_es, p6_es = _pagina_da_questao(ing, 6), _pagina_da_questao(esp, 1), _pagina_da_questao(esp, 6)
+        escritor = PdfWriter()
+        for pg in list(ing.pages[:p6_in]) + list(esp.pages[p1_es:p6_es]) + list(ing.pages[p6_in:]):
+            escritor.add_page(pg)
+        with destino.open("wb") as f:
+            escritor.write(f)
+    g_in, g_es = ler_gabarito(gb_in)["comum"], ler_gabarito(gb_es)["comum"]
+    linguas = {n: {"ingles": g_in[n], "espanhol": g_es[n]} for n in range(1, 6)}
+    comum = {n: g for n, g in g_in.items() if n > 5}
+    return destino, {"comum": comum, "linguas": linguas}
 
 
 def urls(ano: int, aplicacao: str, dia: int, caderno: int) -> tuple[str, str]:
@@ -746,6 +860,8 @@ def zonas_por_corredor(pagina, corredor=None) -> list[tuple[float, float, float,
 
 
 def zonas_da_pagina(pagina) -> list[tuple[float, float, float, float]]:
+    if PAGINA_DIGITAL:
+        return [(X_ESQ, TOPO, X_DIR, BASE)]  # 2020 digital: uma questão por página, em uma coluna
     if not COM_LINHA_DIVISORIA:
         return zonas_por_corredor(pagina)
     """Retângulos (x0, topo, x1, base) em ordem de leitura. Onde há a linha
@@ -1016,7 +1132,8 @@ def segmentar(pdf) -> list[dict]:
     # Descarta pedaços finais em páginas sem nenhum cabeçalho depois da última
     # questão (folha de rascunho etc.).
     ultima_pag = max(ip for q in questoes for ip, _ in q["cabecalhos"])
-    if questoes:
+    # (2020 digital: não há rascunho, e a última questão pode seguir na página seguinte, D2 Q180)
+    if questoes and not PAGINA_DIGITAL:
         questoes[-1]["pedacos"] = [(ip, r) for ip, r in questoes[-1]["pedacos"] if ip <= ultima_pag]
     # Texto-base na parte de língua estrangeira (2010 regular D2: "Texto para as questões
     # 92 e 93" só na versão em espanhol): tem a língua da questão que vem depois dele. Número
@@ -1383,14 +1500,17 @@ def processar(ano: int, dia: int, caderno: int, aplicacao: str = "regular") -> P
     chave = f"{aplicacao}_D{dia}_CD{caderno}"
     url_prova, url_gab = urls(ano, aplicacao, dia, caderno)
     # no cache, o arquivo fica com o nome padrão (o resto do pipeline procura por ele)
-    prova = baixar(url_prova, CACHE / str(ano) / nome_prova, ctx)
-    gab = ler_gabarito(baixar(url_gab, CACHE / str(ano) / nome_gab, ctx)) if url_gab else None
+    if urls_espanhol(ano, aplicacao, dia, caderno):
+        prova, gab = juntar_versoes_digitais(ano, aplicacao, dia, caderno, ctx)  # 2020 digital, 1º dia
+    else:
+        prova = baixar(url_prova, CACHE / str(ano) / nome_prova, ctx)
+        gab = ler_gabarito(baixar(url_gab, CACHE / str(ano) / nome_gab, ctx)) if url_gab else None
 
     fontes_cff.CORRIGIR_CAIXA = ano <= 2019  # ToUnicode com caixa trocada (2019)
     bruto = pdfplumber.open(str(prova))
     # o pdfplumber desenha as imagens a partir deste arquivo (cópia sem o gabarito marcado; texto: original)
     bruto.path = sem_gabarito(prova, ano, aplicacao, dia, caderno)
-    perfil = configurar_geometria(bruto, ano)
+    perfil = configurar_geometria(bruto, ano, aplicacao)
     pdf = Documento(bruto)
     capa = (pdf.pages[0].extract_text() or "").upper()
     cor = next((c for c in ("AZUL", "AMARELO", "BRANCO", "ROSA", "CINZA", "VERDE", "LARANJA")
@@ -1470,7 +1590,10 @@ def processar(ano: int, dia: int, caderno: int, aplicacao: str = "regular") -> P
             "imagem": imagem,
             "texto_fiel": not visuais,
             "alertas": alertas,
-            "fonte": {"prova": url_prova, "gabarito": url_gab},
+            # 2020 digital: as 5 de espanhol vêm do arquivo da versão com espanhol
+            "fonte": dict(zip(("prova", "gabarito"), urls_espanhol(ano, aplicacao, dia, caderno)))
+            if lingua == "espanhol" and urls_espanhol(ano, aplicacao, dia, caderno)
+            else {"prova": url_prova, "gabarito": url_gab},
         })
 
     alertas_gerais += verificar_cobertura(pdf, questoes + TEXTOS_BASE)
