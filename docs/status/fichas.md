@@ -361,7 +361,8 @@
   para o PDF do gabarito do INEP. 8 letras iguais ao gabarito (C D A C C A E A). Contas refeitas (Q141 1740/6 = 290;
   Q142 22,9/0,109; Q143 Amapá +28,1; Q144 dobra simulada: E de cima-M, N-B, segundo E-R; Q145 4 250; Q148 0,37 x 0,15;
   Q149 1 - 0,09; Q150 1 205 000 e 43 000). Figuras vistas. **Q146 e Q147 sem ficha:** o gabarito oficial (C e D) contradiz
-  as contas e o Descomplica (D e C); pedido 8 aberto em `correcao.md`, aguardando decisão da Roberta. Atualidades de
+  as contas e o Descomplica (D e C); pedido 8 em `correcao.md`: **Roberta decidiu (26/12) trocar para D e C**; falta a
+  correção aplicar. Atualidades de
   conhecimento geral, sem busca (OMS e quedas, Pesquisa da Pecuária Municipal do IBGE, tratamento da tuberculose no SUS
   por 6 meses, dado com faces somando 7, descontos fora do horário de pico, Farmácia Popular para diabetes,
   classificação indicativa, usos dos números romanos): conferir na revisão. Verificador: 5902 fichas, 0 erro.
