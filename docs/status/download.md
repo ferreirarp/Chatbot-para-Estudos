@@ -37,7 +37,11 @@ correção: reconferir 2010 (partes 2 e 3)"), para fazer depois de 2010. Acompan
 `docs/status/listas/aplicacoes_2016_2026.md` (script `docs/status/listas/itens_fora_do_banco.py <ano>`). Só falta a
 **2020 digital** (185 questões novas, códigos 687-702); as digitais de 2021 e 2022 usam os itens da impressa. Provas
 adaptadas (Braille/Ledor/Libras) trocam poucos itens; não importadas. **Aguarda a Roberta:** importar ou não a 2020
-digital (se sim: pedir à back o tipo `digital` e depois extrair aqui). **Roberta decidiu importar (26/12):** pedido anotado em `back.md` e sessão back nova aberta; aguarda "pronto". Também anotado no `revisao.md` (26/12) o pedido
+digital (se sim: pedir à back o tipo `digital` e depois extrair aqui). **Roberta decidiu importar (26/12):** pedido anotado em `back.md` e sessão back nova aberta; aguarda "pronto".
+**Sessão de download encerrada em 26/12.** Próximo passo da download: quando a back marcar "pronto" na seção do tipo
+`digital` em `back.md`, extrair os cadernos da 2020 digital (D1 CD1 nas duas línguas, D2 CD7, ou os que a back
+definir), estruturar, importar microdados, rodar `checar.py 2020` e conferir que os anos já importados não mudaram.
+Nada rodando, nada sem commit, nada publicado. Também anotado no `revisao.md` (26/12) o pedido
 de atualizar a linha da 2016 2ª aplicação no `plano.md`. Verificador 26/12: 585 pendências (586 em 22/12; a queda veio
 de commits de outras sessões; esta conferência não mudou dados).
 
