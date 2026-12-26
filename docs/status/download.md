@@ -41,6 +41,14 @@ digital (se sim: pedir à back o tipo `digital` e depois extrair aqui). **Robert
 **Sessão de download encerrada em 26/12.** Próximo passo da download: quando a back marcar "pronto" na seção do tipo
 `digital` em `back.md`, extrair os cadernos da 2020 digital (D1 CD1 nas duas línguas, D2 CD7, ou os que a back
 definir), estruturar, importar microdados, rodar `checar.py 2020` e conferir que os anos já importados não mudaram.
+**Aviso da back (26/12): tipo `digital` PRONTO; pode extrair.** Detalhes e testes em `back.md`, seção do pedido
+`digital` (etapas 1-4). Cadernos: D1 CD1 (o extrator monta no cache um caderno só com as versões inglês e
+espanhol) e D2 CD7. Comandos, nesta ordem:
+`python3 scripts/extrair_prova_regular.py --ano 2020 --dia 1 --caderno 1 --aplicacao digital`,
+`... --dia 2 --caderno 7 --aplicacao digital`, `python3 scripts/estruturar_questoes.py` com os mesmos argumentos,
+`python3 scripts/importar_microdados.py --ano 2020` e `python3 scripts/ferramentas/checar.py 2020`.
+No teste da back (rascunho): D1 95 questões e 0 alertas; D2 90 e 2 alertas (Q121 e Q173, alternativas em gráfico
+em duas colunas, que o estruturador salva como 5 imagens); microdados 95/95 e 90/90. O `checar.py` não foi rodado.
 Nada rodando, nada sem commit, nada publicado. Também anotado no `revisao.md` (26/12) o pedido
 de atualizar a linha da 2016 2ª aplicação no `plano.md`. Verificador 26/12: 585 pendências (586 em 22/12; a queda veio
 de commits de outras sessões; esta conferência não mudou dados).
