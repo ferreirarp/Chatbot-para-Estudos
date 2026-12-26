@@ -53,6 +53,25 @@ Nada rodando, nada sem commit, nada publicado. Também anotado no `revisao.md` (
 de atualizar a linha da 2016 2ª aplicação no `plano.md`. Verificador 26/12: 585 pendências (586 em 22/12; a queda veio
 de commits de outras sessões; esta conferência não mudou dados).
 
+**2020 digital: extraída, estruturada e importada (26/12). PRONTA PARA CORREÇÃO (ENEM 2).** Não está em
+`provas_liberadas.txt` (a correção libera). Arquivos: `data/enem/2020/digital_D1_CD1.json` (95 questões; o caderno
+junta as versões com inglês e com espanhol) e `digital_D2_CD7.json` (90), imagens em `data/enem/2020/img/`,
+oficiais em `data/enem/oficial/2020_digital_D1_CD1.json` e `..._D2_CD7.json`.
+- Extração: D1 0 alertas; D2 2 alertas (Q121 e Q173, alternativas em gráfico em duas colunas), resolvidos pelo
+  estruturador (5 alternativas em imagem). Alternativas em imagem no D2: Q101 Q121 Q123 Q143 Q158 Q159 Q163 Q164
+  Q173 Q174 Q178 Q180. Q121 marcada "fórmula recortada como imagem". Todas com 5 alternativas e gabarito, menos D2
+  Q157 (anulada, sem gabarito).
+- Microdados: 95/95 e 90/90 associadas (códigos LC 691, CH 687, CN 699, MT 695). Escala da regular 2020 reaproveitada
+  e conferida em 500 (D1) e 483 (D2) candidatos da digital, erro máx. 0,053, nenhum acima de 1 ponto. Descartadas da
+  nota: D1 Q34 e D2 Q157. Os 5 arquivos oficiais de 2020 já existentes (regular, reaplicação, escala) ficaram iguais
+  byte a byte (conferido com `md5sum`).
+- Suspeitas do `checar.py 2020` (só digital; D1 nenhuma): D2 Q091 (figuras seguidas; rótulo), Q107 Q111 Q118 Q125
+  Q129 Q136 Q138 Q146 Q147 Q151 Q152 (rótulo), Q115 Q175 (figuras seguidas), Q143 (figuras seguidas; borda f2; rótulo).
+- Verificador: 586 pendências depois (585 no relatório anterior, de 22/12; não rodei antes nesta sessão). A nova é
+  D2 Q162 "palavras coladas" ("horaspordia,20máquinasdeummodeloantigo..."). Imagens órfãs: 35 → 90 (55 da digital,
+  recortes de alternativas que sobraram). Os dois casos foram anotados para a back em `problemas-front-back.md` (Back).
+  Não apaguei as órfãs.
+
 **O que já se sabe da 2016 2ª aplicação** (19/12):
 - Cadernos: D1 **CD2 amarelo** e D2 **CD7 azul**. O CD1 azul não serve: na página do Inep, o link do gabarito dele
   aponta para o gabarito rosa do 2º dia (erro do site; não montar o link à mão).
