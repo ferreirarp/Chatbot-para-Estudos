@@ -336,9 +336,17 @@
   busca (Cassini até 2017, Lei Seca 2008/2012, Copa de 2014, Lei Brasileira de Inclusão 2015, fórmula infantil do SUS
   para filhos de mães com HIV, Twitter com 280 caracteres em 2017 e nome X em 2023, relatórios da ONU sobre perda de
   espécies): conferir na revisão. Verificador: 5874 fichas, 0 erro. Manutenção: 586 antes, 586 depois.
-- **Próximo lote exato:** 2012 reaplicação D2, lote 4 (Q121-130), arquivo
-  `scripts/fichas_enem/r2012rea_D2_lote04_Q121_130.py` (modelo: lote 3; finais em
-  `docs/status/listas/descomplica_2012rea_D2.txt`).
+- **2012 reaplicação D2, lote 4 (Q121-130), feito em 26/12:** `scripts/fichas_enem/r2012rea_D2_lote04_Q121_130.py`.
+  Descomplica pelo firecrawl (10 créditos, um job; resultado baixado pelo export jsonl); letras iguais ao gabarito
+  (E B C E B B B A C C). Figuras vistas e descritas (cartum do motorista e do homem do campo, foto do Palácio da
+  Alvorada); as outras são recortes de texto. Atualidades de conhecimento geral, sem busca (Lei Áurea 1888, bolha dos
+  algoritmos, barragem de Fundão em Mariana 2015, preconceito linguístico, centenário da Semana de 22, Brasília 1960 e
+  morte de Niemeyer em 2012 aos 104 anos, festivais de teatro, "histeria" retirada das classificações médicas no
+  século XX, "Alguma poesia" 1930): conferir na revisão. Verificador: 5884 fichas, 0 erro. Manutenção: 586 antes,
+  586 depois. **45 de 95.**
+- **Próximo lote exato:** 2012 reaplicação D2, lote 5 (Q131-140), arquivo
+  `scripts/fichas_enem/r2012rea_D2_lote05_Q131_140.py` (modelo: lote 4; finais em
+  `docs/status/listas/descomplica_2012rea_D2.txt`; Q136 em diante é Matemática).
 - **Questões com dúvida (2013 reaplicação D1):**
   - Q59: a página do Descomplica diz B no texto e 288/A no dado estruturado; a conta refeita dá B (gabarito).
   - Q79: página de resolução não achada em duas buscas; ficha sem link de resolução, resposta refeita (E).
