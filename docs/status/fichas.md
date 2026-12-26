@@ -150,8 +150,8 @@
   com o texto do banco (palavras do endereço, sem repetição). Figuras do dia 2 em `data/enem/2012/img/blocos/`. O PDF
   do dia 2 ainda não foi baixado; baixar com `baixar()` (chave `(2012, "regular", 2, 7)`) se uma figura precisar de
   conferência. Nenhuma ficha ainda. Manutenção: 585 antes e depois.
-- **Próximo lote exato:** 2012 regular D2, lote 1 (Q91-95 inglês e espanhol, 10 fichas), arquivo
-  `scripts/fichas_enem/r2012reg_D2_lote01_Q091_095.py` (mesma divisão de lotes de 2013 D2).
+- **Próximo lote exato:** 2012 regular D2, lote 1 (Q91-100: Q91-95 em inglês e em espanhol, mais Q96-100; 15 fichas,
+  como em 2013 D2), arquivo `scripts/fichas_enem/r2012reg_D2_lote01_Q091_100.py`.
 - **Questões com dúvida (2013 reaplicação D1):**
   - Q59: a página do Descomplica diz B no texto e 288/A no dado estruturado; a conta refeita dá B (gabarito).
   - Q79: página de resolução não achada em duas buscas; ficha sem link de resolução, resposta refeita (E).
