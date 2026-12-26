@@ -194,3 +194,10 @@ Decidir lendo a questão e a descrição da habilidade, só quando 1998-2008 for
 
 Também pendente: `auditar_habilidade.py` escolher a matriz pela `habilidade.matriz` da questão quando
 entrarem 1998-2008 (`enem1998`) e as habilidades autorais.
+
+## Pedido da área download: atualizar `docs/plano.md` (2016 2ª aplicação) (26/12/2026)
+- `docs/plano.md`, linha ~62, diz "**2016 2ª aplicação** (dez., escolas ocupadas): opcional, não importada". Está
+  desatualizado: a prova foi extraída e importada em 21/12 (`data/enem/2016/segunda_D1_CD2.json` e
+  `segunda_D2_CD7.json`), a back preencheu as notas de CN em 22/12, e ela está **pronta para correção** (pedido já
+  enviado à sessão de correção; detalhes no topo de `docs/status/download.md`). Sugestão de texto: "2016 2ª aplicação:
+  importada em 21/12; em correção." Ao atualizar, marcar "pronto" aqui.
