@@ -1,5 +1,32 @@
 # Situação: revisão humana (página da Roberta, antes de publicar)
 
+## LEIA PRIMEIRO: mudança de método pedida pela Roberta (26/12/2026)
+O que ela pediu, em resumo do chat:
+- Viu títulos, subtítulos e referências sem formatação adequada; quer um script que ache e conserte **sem ação humana**.
+- Quer revisar **por amostra**: vê uma certa quantidade de questões, diz os **problemas gerais**, eles são consertados por script, e o ciclo
+  se repete até sobrarem poucas questões para olhar a fundo. Não quer mais aprovar uma a uma como regra.
+- A interface de correção deve ser adaptada a isso e funcionar **sem baixar arquivo**, porque as questões mudam continuamente.
+- Uma sessão muda a interface; outra cria uma página inicial do projeto com links para as interfaces.
+
+Três sessões novas (sucedem a sessão "Revisão humana ENEM"), no mesmo branch, cada uma só nos seus arquivos:
+| Sessão | Faz | Edita | Status |
+|---|---|---|---|
+| Formatação | script de títulos, subtítulos e referências; depois, os problemas gerais que ela apontar | script novo em `scripts/`, chamada em `gerar_banco.py`, `juntar_linhas.py` e sua lista, banco gerado, `docs/revisao-humana/` | este arquivo |
+| Interface | revisão online por amostra | `scripts/revisao_humana.py` e arquivos novos da interface | `docs/status/interface-revisao.md` |
+| Página inicial | página com links | `inicio.html` (novo; `index.html` é o chatbot antigo, não mexer) | `docs/status/pagina-inicial.md` |
+
+Precisou de arquivo de outra: escrever o pedido no status dela. **A página do Banco de Questões continua sem publicação** até o sim dela.
+
+**Medido em 26/12** no banco (6.470 questões do ENEM): 740 começam com parágrafo curto sem ponto final (título provável; a conta inclui rótulos
+como "Texto I"), nenhum em negrito; ~4.280 parágrafos com cara de referência, só 5 com negrito. Só 5 blocos têm `estilo` titulo/legenda/fonte. No PDF
+a obra sai em negrito e o título em negrito e centralizado (ex.: 2013 reg. D1 Q006, Q019, Q039).
+**Pendências de texto que entram nesse trabalho:** 2013 reg. D2 Q099 (dois versos juntados), D2 Q123 (título e subtítulo juntados), D1 Q019 (dois
+versos partidos), D1 Q013 (referência partida e comando colado); detalhes em `problemas-front-back.md`, seção Back.
+**Situação da prova-piloto:** 2013 reg. D1 com 7 de 7 obrigatórias aprovadas (correção dela na Q039: não desfazer). 2013 reg. D2: página enviada
+e baixada por ela (a de 16 MB não baixou; a de 7 MB, com imagens em WebP, sim); nenhuma decisão recebida.
+
+As seções abaixo descrevem o método anterior (arquivo baixado), que vale até a interface online ficar pronta.
+
 Script: `scripts/revisao_humana.py`. A página aprova, corrige textos e comentários, marca borda errada e exclui questões
 de autoria. **Autorização da Roberta (22/12/2026):** gravar no banco e nas fichas só o que ela corrigir ou excluir na
 página. Nada é publicado: continua valendo o sim dela (CLAUDE.md).
