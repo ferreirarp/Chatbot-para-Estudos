@@ -230,8 +230,18 @@
   soma 7 nos jogos, CAGED, contração da argila): conferir na revisão, sobretudo o nome ColorADD.
   Verificador: 5749 fichas, 0 erro; manutenção 585 antes e depois.
 - **2012 regular D2 completo: 95 fichas** (2012 regular: D1 90 + D2 95).
-- **Próximo passo exato:** preparar 2012 reaplicação D1 (`data/enem/2012/reaplicacao_D1_CD3.json`): achar as páginas de
-  resolução por busca, gravar a lista em `docs/status/listas/` e criar o arquivo comum, como no dia 2 da regular.
+- **2012 reaplicação D1, preparado (26/12):** id `2012-reaplicacao-D1-CD3`, prova `2012_reaplicacao_D1_CD3` (caderno 3
+  branco; 90 questões: Humanas Q1-45, Natureza Q46-90). **Habilidade do INEP no banco nas 90** (diferente da 2013
+  reaplicação): o comum `scripts/fichas_enem/r2012rea_D1_comum.py` é cópia do `r2012reg_D1_comum.py`, com
+  `prof(k, objetivo, facilita, dificulta, argumento, extra="")` (o argumento cita o código da habilidade). Índice do
+  Descomplica (`.../2012-segunda-aplicacao/primeiro-dia/`) visto na busca do firecrawl (2 créditos) e aberto com
+  firecrawl_scrape em formato links (1 crédito); finais casados 90 de 90 pelo texto em
+  `docs/status/listas/descomplica_2012rea_D1.txt` (fora: um link de inglês do 2º dia e um de material). PDF não
+  baixado: as figuras estão em `data/enem/2012/img/blocos/reaplicacao_D1_CD3_*`. No lote 1, conferir se o número
+  da questão na página do Descomplica é o do caderno 3. Nenhuma ficha ainda. Verificador: 5749 fichas, 0 erro;
+  manutenção 585 antes e depois.
+- **Próximo lote exato:** 2012 reaplicação D1, lote 1 (Q1-10), arquivo `scripts/fichas_enem/r2012rea_D1_lote01_Q001_010.py`
+  (import: `from r2012rea_D1_comum import GEO, HIS, FIL, SOC, PROVA, fontes, prof, recs, recsp, registrar`).
 - **Questões com dúvida (2013 reaplicação D1):**
   - Q59: a página do Descomplica diz B no texto e 288/A no dado estruturado; a conta refeita dá B (gabarito).
   - Q79: página de resolução não achada em duas buscas; ficha sem link de resolução, resposta refeita (E).
