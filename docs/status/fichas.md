@@ -160,7 +160,15 @@
   1964-1973 e morte de Quino em 2020, Guerra das Malvinas 1982, recomendação da OMS de 150-300 min, revistas só digitais,
   obras de Alencar em domínio público, Museu da Língua Portuguesa, estátua de Drummond em Copacabana): conferir na revisão.
   Verificador: 5669 fichas, 0 erro; manutenção 585 antes e depois.
-- **Próximo lote exato:** 2012 regular D2, lote 2 (Q101-110), arquivo `scripts/fichas_enem/r2012reg_D2_lote02_Q101_110.py`.
+- **2012 regular D2, lote 2 (Q101-110), feito em 26/12:** `scripts/fichas_enem/r2012reg_D2_lote02_Q101_110.py`. As 10
+  páginas do Descomplica abertas no firecrawl (10 créditos); número e letra iguais ao gabarito (A B A A A E B E D E).
+  Sem `sem_letra`. Figuras (charge da rede, tira de Laerte, chimpanzé, quadro de Fiorin, tira de Hagar) vistas e
+  descritas no enunciado. Atualidades de conhecimento geral, sem busca (Rawet e Brasília, Rubem Fonseca e Prêmio Camões
+  2003, uso de redes sociais no Brasil, Gutenberg c. 1450, Rubem Braga, venda casada no CDC, Frans de Waal 1948-2024,
+  dicionários e palavras novas, Hagar criado em 1973 e continuado por Chris Browne, Manoel de Barros 1916-2014 e dois
+  Jabutis de poesia): conferir na revisão, sobretudo os dois Jabutis.
+  Verificador: 5679 fichas, 0 erro; manutenção 585 antes e depois.
+- **Próximo lote exato:** 2012 regular D2, lote 3 (Q111-120), arquivo `scripts/fichas_enem/r2012reg_D2_lote03_Q111_120.py`.
 - **Questões com dúvida (2013 reaplicação D1):**
   - Q59: a página do Descomplica diz B no texto e 288/A no dado estruturado; a conta refeita dá B (gabarito).
   - Q79: página de resolução não achada em duas buscas; ficha sem link de resolução, resposta refeita (E).
