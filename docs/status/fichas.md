@@ -262,7 +262,15 @@
   de conhecimento geral, sem busca (Lei 13.146/2015, Brasil entre maiores produtores de açúcar, capoeira na UNESCO,
   João Paulo II e Galileu em 1992, voto feminino em 1932): conferir na revisão. Verificador: 5779 fichas, 0 erro.
   Manutenção: 586 antes, 586 depois.
-- **Próximo lote exato:** 2012 reaplicação D1, lote 4 (Q31-40), arquivo `scripts/fichas_enem/r2012rea_D1_lote04_Q031_040.py`.
+- **2012 reaplicação D1, lote 4 (Q31-40), feito em 26/12:** `scripts/fichas_enem/r2012rea_D1_lote04_Q031_040.py`. Descomplica
+  pelo firecrawl (10 créditos); letras iguais ao gabarito (A B A A D C E C B D); número e texto coincidem com o
+  caderno 3. Figuras vistas: croqui do Plano Piloto (Q31) e mapa do desmatamento na Caatinga (Q37); Q34 só tem
+  recorte de texto. Q37: o distrator A (lenha) também é causa real de desmatamento; a ficha diz isso e segue o
+  gabarito (pecuária extensiva): conferir na revisão. Atualidades de conhecimento geral, sem busca (crise hídrica
+  de SP 2014-2015, Mariana e Brumadinho, arco do desmatamento, El Niño 2023-2024, plantio direto, Caatinga só
+  brasileira): conferir na revisão. Verificador: 5789 fichas, 0 erro. Manutenção: 586 antes, 586 depois.
+- **Próximo lote exato:** 2012 reaplicação D1, lote 5 (Q41-50), arquivo `scripts/fichas_enem/r2012rea_D1_lote05_Q041_050.py`
+  (Q41-45 ainda Humanas; Q46 em diante Ciências da Natureza: importar BIO, QUI, FIS do comum).
 - **Questões com dúvida (2013 reaplicação D1):**
   - Q59: a página do Descomplica diz B no texto e 288/A no dado estruturado; a conta refeita dá B (gabarito).
   - Q79: página de resolução não achada em duas buscas; ficha sem link de resolução, resposta refeita (E).
