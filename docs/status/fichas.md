@@ -221,7 +221,17 @@
   Atualidades de conhecimento geral, sem busca (protocolo do SAC, B3, indicadores de atendimento, dose pela massa,
   plantas como projeção, oferta e procura, tíquetes, área corporal na quimioterapia, planilhas, chuveiro): conferir
   na revisão. Verificador: 5739 fichas, 0 erro; manutenção 585 antes e depois.
-- **Próximo lote exato:** 2012 regular D2, lote 9 (Q171-180), arquivo `scripts/fichas_enem/r2012reg_D2_lote09_Q171_180.py`.
+- **2012 regular D2, lote 9 (Q171-180), feito em 26/12:** `scripts/fichas_enem/r2012reg_D2_lote09_Q171_180.py`. As 10
+  páginas do Descomplica abertas no firecrawl (10 créditos); número e letra iguais ao gabarito (B D B D D E C D B C).
+  Contas refeitas. Figuras (asteroide, tabela das ME, quadro da glicose, gráfico do CAGED) vistas e descritas; a
+  figura da Q180 é só o texto do enunciado. "Mediana" aparece na Q179 como medida estatística (é o assunto da
+  questão), não como nível. Atualidades de conhecimento geral, sem busca (Bulusan e Círculo de Fogo, distância
+  Terra-Lua, bacias de 6 L, limite de receita da ME, glicemia em jejum, MG maior produtor de café, ColorADD,
+  soma 7 nos jogos, CAGED, contração da argila): conferir na revisão, sobretudo o nome ColorADD.
+  Verificador: 5749 fichas, 0 erro; manutenção 585 antes e depois.
+- **2012 regular D2 completo: 95 fichas** (2012 regular: D1 90 + D2 95).
+- **Próximo passo exato:** preparar 2012 reaplicação D1 (`data/enem/2012/reaplicacao_D1_CD3.json`): achar as páginas de
+  resolução por busca, gravar a lista em `docs/status/listas/` e criar o arquivo comum, como no dia 2 da regular.
 - **Questões com dúvida (2013 reaplicação D1):**
   - Q59: a página do Descomplica diz B no texto e 288/A no dado estruturado; a conta refeita dá B (gabarito).
   - Q79: página de resolução não achada em duas buscas; ficha sem link de resolução, resposta refeita (E).
