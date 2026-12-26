@@ -150,8 +150,17 @@
   com o texto do banco (palavras do endereço, sem repetição). Figuras do dia 2 em `data/enem/2012/img/blocos/`. O PDF
   do dia 2 ainda não foi baixado; baixar com `baixar()` (chave `(2012, "regular", 2, 7)`) se uma figura precisar de
   conferência. Nenhuma ficha ainda. Manutenção: 585 antes e depois.
-- **Próximo lote exato:** 2012 regular D2, lote 1 (Q91-100: Q91-95 em inglês e em espanhol, mais Q96-100; 15 fichas,
-  como em 2013 D2), arquivo `scripts/fichas_enem/r2012reg_D2_lote01_Q091_100.py`.
+- **2012 regular D2, lote 1 (Q91-100, 15 fichas), feito em 26/12:** `scripts/fichas_enem/r2012reg_D2_lote01_Q091_100.py`.
+  As 15 páginas do Descomplica abertas no firecrawl (15 créditos); número e letra iguais ao gabarito (inglês A D D B B;
+  espanhol A D A B C; Q96-100 A A D A A). Sem `sem_letra`. Figuras (foto de Rowling, cartum, cartaz de Hendrix,
+  tirinha da Mafalda, esquema do exercício, anúncio) vistas e descritas no enunciado. Q94-inglês: a alternativa certa
+  traz a palavra proibida do nível; a ficha a parafraseia. Atualidades de conhecimento geral, sem busca (Renascimento
+  do Harlem, "The Casual Vacancy" em set. 2012, tumultos de 2011 e Mark Duggan, livro de Marcos Bagno, Hendrix em
+  Woodstock e morte em 1970, exportações da Guatemala, huacas moches abertas à visita, livro de Galeano de 1971, Mafalda
+  1964-1973 e morte de Quino em 2020, Guerra das Malvinas 1982, recomendação da OMS de 150-300 min, revistas só digitais,
+  obras de Alencar em domínio público, Museu da Língua Portuguesa, estátua de Drummond em Copacabana): conferir na revisão.
+  Verificador: 5669 fichas, 0 erro; manutenção 585 antes e depois.
+- **Próximo lote exato:** 2012 regular D2, lote 2 (Q101-110), arquivo `scripts/fichas_enem/r2012reg_D2_lote02_Q101_110.py`.
 - **Questões com dúvida (2013 reaplicação D1):**
   - Q59: a página do Descomplica diz B no texto e 288/A no dado estruturado; a conta refeita dá B (gabarito).
   - Q79: página de resolução não achada em duas buscas; ficha sem link de resolução, resposta refeita (E).
