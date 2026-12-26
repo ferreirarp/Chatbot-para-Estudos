@@ -1,17 +1,18 @@
 #!/usr/bin/env python3
-"""Página da revisão humana (Roberta), antes de publicar uma prova.
+"""Página online da revisão humana (Roberta). Como usar e como publicar: docs/status/interface-revisao.md
 
 Uso:
-  python3 scripts/revisao_humana.py gerar 2013_regular_D1_CD1
-      cria .cache/revisao-humana/revisao_<prova>.html (fora do git; abrir no navegador).
-      Questões de autoria: gerar proprio_biologia-banco-200
-  python3 scripts/revisao_humana.py guardar decisoes_<prova>.json
-      junta o arquivo baixado da página em docs/revisao-humana/<ano>.json e aplica as correções
+  python3 scripts/revisao_humana.py gerar [prova ...]
+      prepara a página em .cache/revisao-online/ (fora do git) e lista os arquivos a publicar.
+      Sem prova: atualiza as que já estão no ar. Com prova (ex.: 2014_regular_D1_CD1): acrescenta.
+      Questões de autoria: proprio_biologia-banco-200
+  python3 scripts/revisao_humana.py publicado
+      depois de publicar: anota em docs/revisao-humana/online.json o que está no ar
+  python3 scripts/revisao_humana.py receber <arquivo do db_list> [...]
+      traz da página os problemas gerais (docs/revisao-humana/problemas.json) e as decisões por questão
+      (docs/revisao-humana/<ano>.json), e aplica as correções de texto
   python3 scripts/revisao_humana.py aplicar 2013_regular_D1_CD1
       aplica de novo as correções já guardadas (ex.: um lote antigo de fichas desfez alguma)
-
-Na página: primeiro o que o auditor da habilidade e o verificador apontaram, depois 5 sorteadas e
-por fim o resto da prova (opcional).
 
 Onde cada correção é gravada:
   texto da questão do ENEM  -> data/enem/edicoes/edicoes.json (o banco é gerado de novo)
@@ -22,10 +23,11 @@ correção NÃO é gravada e aparece como conflito.
 """
 import base64
 import datetime
+import hashlib
 import io
 import json
-import random
 import re
+import shutil
 import subprocess
 import sys
 from pathlib import Path
@@ -38,9 +40,13 @@ from manutencao import anomalias  # noqa: E402
 from regra10 import id_da_ficha  # noqa: E402
 
 DECISOES = RAIZ / "docs" / "revisao-humana"
-PAGINAS = RAIZ / ".cache" / "revisao-humana"
-AMOSTRA = 5
+REGISTRO = DECISOES / "online.json"      # o que está no ar: provas, versão de cada texto e de cada arquivo
+PROBLEMAS = DECISOES / "problemas.json"  # problemas gerais que ela escreveu na página
+SITE = RAIZ / ".cache" / "revisao-online"
+MODELO = RAIZ / "scripts" / "revisao_online.html"
 DPI = 130
+PACOTE = 2_000_000  # tamanho aproximado de cada pacote de imagens (o artifact aceita 511 arquivos por versão)
+CAMPOS_FICHA = ("enunciado", "correta", "distratores", "resposta", "erros", "dica", "analise", "recursos", "professor")
 
 
 def ler_banco():
@@ -54,19 +60,21 @@ def ler_banco():
     return {q["id"]: q for q in variavel("BANCO_QUESTOES")}, variavel("TEXTOS_BASE")
 
 
-def embutir(caminho):
-    """Imagem do repositório virando texto dentro do HTML (data URI), para a página ser um arquivo só."""
-    arq = RAIZ / caminho
-    return "data:image/png;base64," + base64.b64encode(arq.read_bytes()).decode() if arq.exists() else None
+def agora():
+    return datetime.datetime.now(datetime.timezone.utc).isoformat(timespec="milliseconds").replace("+00:00", "Z")
 
 
-def imagem_pronta(caminho):
-    return {"img": embutir(caminho), "caminho": caminho}
+def resumo(dados):
+    """Código curto que muda sempre que o conteúdo muda (hash): é a 'versão' de um texto ou arquivo."""
+    if not isinstance(dados, bytes):
+        dados = json.dumps(dados, ensure_ascii=False, sort_keys=True).encode()
+    return hashlib.sha1(dados).hexdigest()[:10]
 
 
-def blocos_prontos(blocos):
-    return [imagem_pronta(b["imagem"]) if b["tipo"] == "figura" else {"texto": b["texto"], "estilo": b.get("estilo")}
-            for b in blocos]
+def bloco_pronto(b):
+    if b["tipo"] == "figura":
+        return {"img": b["imagem"], "dpi": b.get("dpi", 200)}
+    return {"texto": b["texto"], "estilo": b.get("estilo")}
 
 
 def arquivo_decisoes(prova):
@@ -81,8 +89,10 @@ def gravar_json(arq, dados, indent):
     arq.write_text(json.dumps(dados, ensure_ascii=False, indent=indent) + "\n", encoding="utf-8")
 
 
+# ---------------------------------------------------------------- páginas do PDF do INEP
+
 def mapa_do_pdf(pdf):
-    """Lista de (página, número) de cada cabeçalho 'QUESTÃO N', na ordem de leitura (coluna, depois altura)."""
+    """[página, coluna, altura (0 a 1), número] de cada cabeçalho 'QUESTÃO N', na ordem de leitura."""
     import pdfplumber
     achados = []
     with pdfplumber.open(pdf) as doc:
@@ -91,121 +101,246 @@ def mapa_do_pdf(pdf):
             for a, b in zip(ws, ws[1:]):
                 # maiúscula no Q e número na mesma linha: descarta "questão" no meio de uma frase
                 if re.match(r"Q(?i:uest[ãa]o)$", a["text"]) and b["text"].isdigit() and abs(a["top"] - b["top"]) < 4:
-                    achados.append((ip, a["x0"] > pg.width / 2 - 10, a["top"], int(b["text"])))
-    return [(ip, n) for ip, _, _, n in sorted(achados)]
+                    achados.append([ip, int(a["x0"] > pg.width / 2 - 10), round(a["top"] / float(pg.height), 3), int(b["text"])])
+    return sorted(achados)
 
 
-def paginas_da_questao(mapa, numero, lingua):
-    """Página onde a questão começa e, se ela for a última da página, também a seguinte (pode continuar lá)."""
-    pos = [i for i, (_, n) in enumerate(mapa) if n == numero]
+def lugar_da_questao(mapa, numero, lingua):
+    """[[página, coluna, altura]] onde a questão começa e, se for a última da página, também a página seguinte."""
+    pos = [i for i, m in enumerate(mapa) if m[3] == numero]
     if not pos:
         return []
     # inglês vem antes de espanhol no caderno
     i = pos[min(1, len(pos) - 1)] if lingua == "espanhol" else pos[0]
-    ip = mapa[i][0]
+    ip, col, alt, _ = mapa[i]
     ultima = i + 1 == len(mapa) or mapa[i + 1][0] != ip
-    return [ip, ip + 1] if ultima else [ip]
+    return [[ip + 1, col, alt]] + ([[ip + 2, None, None]] if ultima else [])
 
 
-def desenhar_paginas(pdf, indices):
+def em_webp(imagem):
+    buf = io.BytesIO()
+    imagem.convert("RGB").save(buf, "WEBP", quality=60)
+    return "data:image/webp;base64," + base64.b64encode(buf.getvalue()).decode()
+
+
+def empacotar(prova, letra, imagens):
+    """Junta as imagens em poucos arquivos img/<prova>_<letra>N.json. Devolve {nome da imagem: arquivo}."""
+    onde, pacote, tamanho, n = {}, {}, 0, 1
+
+    def fechar():
+        (SITE / f"img/{prova}_{letra}{n}.json").write_text(json.dumps(pacote), encoding="utf-8")
+
+    for nome, dado in imagens:
+        if pacote and tamanho + len(dado) > PACOTE:
+            fechar()
+            pacote, tamanho, n = {}, 0, n + 1
+        pacote[nome] = dado
+        tamanho += len(dado)
+        onde[nome] = f"img/{prova}_{letra}{n}.json"
+    if pacote:
+        fechar()
+    return onde
+
+
+def preparar_pdf(prova):
+    """Só na primeira vez da prova: baixa o PDF, acha as questões e desenha as páginas. O registro guarda o
+    resultado, então atualizar textos depois não precisa do PDF."""
     import pypdfium2
+    ano, resto = prova.split("_", 1)
+    extraidas = json.loads((RAIZ / "data" / "enem" / ano / f"{resto}.json").read_text(encoding="utf-8"))
+    fonte = extraidas[0]["fonte"]["prova"]
+    pdf = baixar(fonte, CACHE / "revisao-humana" / f"{prova}.pdf", contexto_ssl())
+    mapa = mapa_do_pdf(pdf)
+    usadas = {m[0] for m in mapa} | {m[0] + 1 for m in mapa}
     doc = pypdfium2.PdfDocument(str(pdf))
-    saida = {}
-    for ip in sorted(indices):
-        if ip < len(doc):
-            buf = io.BytesIO()
-            doc[ip].render(scale=DPI / 72).to_pil().convert("RGB").save(buf, "JPEG", quality=70)
-            saida[ip + 1] = "data:image/jpeg;base64," + base64.b64encode(buf.getvalue()).decode()
-    return saida
+    paginas = empacotar(prova, "p", ((str(ip + 1), em_webp(doc[ip].render(scale=DPI / 72).to_pil()))
+                                     for ip in range(len(doc)) if ip in usadas))
+    return {"pdf": fonte, "mapa": mapa, "paginas": paginas}
 
 
-def gerar(prova):
-    banco, textos_base = ler_banco()
+# ---------------------------------------------------------------- gerar a página
+
+def tipo_da_questao(q, textos):
+    """Tipo para variar o sorteio (o que costuma dar problemas diferentes)."""
+    if q["lingua"]:
+        return "língua estrangeira"
+    if any(a["figura"] for a in q["alternativas"].values()):
+        return "alternativas em imagem"
+    if any(b.get("estilo") == "tabela" for b in q["base"] + q["blocos"]):
+        return "tabela"
+    # três ou mais quebras simples no mesmo parágrafo: verso, diálogo ou lista
+    if any(p.count("\n") >= 3 for t in textos for p in re.split(r"\n\s*\n", t)):
+        return "versos ou lista"
+    if q["imagem"] or any("img" in b for b in q["base"] + q["blocos"]):
+        return "com figura"
+    return "só texto"
+
+
+def montar_prova(prova, banco, textos_base, avisos_verificador, registro):
+    """Grava provas/<prova>.json e as figuras. Devolve as linhas do índice (uma por questão)."""
+    from PIL import Image
     prefixo = prova.replace("_", "-") + "-Q"
     ids = [i for i in banco if i.startswith(prefixo)]
     if not ids:
         sys.exit(f"{prova} não está no banco (a prova precisa estar liberada e o banco, regerado).")
+    fichas = {id_da_ficha(prova, k): f
+              for k, f in ler_json(RAIZ / "data" / "enem" / "comentarios" / f"{prova}.json").items()}
+    if prova not in registro["provas"]:
+        registro["provas"][prova] = ({"pdf": None, "mapa": [], "paginas": {}} if prova.startswith("proprio_")
+                                     else preparar_pdf(prova))
+    reg = registro["provas"][prova]
 
-    arq = RAIZ / "data" / "enem" / "comentarios" / f"{prova}.json"
-    fichas = {id_da_ficha(prova, k): f for k, f in json.loads(arq.read_text(encoding="utf-8")).items()} if arq.exists() else {}
+    questoes, indice, figuras = [], [], {}  # figuras: caminho -> versão do arquivo
 
-    # 1. motivos: o que o auditor e o verificador apontaram
-    motivos = {}
-    for linha in anomalias():
-        qid, _, texto = linha.partition(": ")
-        if qid in banco and qid in ids:
-            motivos.setdefault(qid, []).append(f"Verificador: {texto}")
-    for qid, f in fichas.items():
-        if qid in ids:
-            for tipo, texto in auditar_ficha(prova, qid, f, banco[qid]) or []:
-                motivos.setdefault(qid, []).append(f"Auditor [{tipo}]: {texto}")
-    apontadas = [i for i in ids if i in motivos]
+    def figura(caminho):
+        if caminho not in figuras:
+            arq = RAIZ / caminho
+            if not arq.exists():
+                print("AVISO: figura não encontrada:", caminho)
+            figuras[caminho] = resumo(arq.read_bytes()) if arq.exists() else None
+        return figuras[caminho]
 
-    # 2. amostra: ordem sorteada fixa (a semente é o nome da prova), então gerar de novo repete o sorteio
-    #    (as já excluídas entram na conta para o sorteio das outras não mudar)
-    decisoes = ler_json(arquivo_decisoes(prova)).get(prova, {})
-    ordem = sorted(set(ids) | {i for i, d in decisoes.items() if d.get("excluir")})
-    random.Random(prova).shuffle(ordem)
-    amostra = [i for i in ordem if i in ids and i not in motivos][:AMOSTRA]
-
-    # 3. imagens das páginas do PDF do INEP
-    #    (questões de autoria não têm PDF)
-    fonte, pdf, mapa = None, None, []
-    if not prova.startswith("proprio_"):
-        ano, resto = prova.split("_", 1)
-        extraidas = json.loads((RAIZ / "data" / "enem" / ano / f"{resto}.json").read_text(encoding="utf-8"))
-        fonte = extraidas[0]["fonte"]["prova"]
-        pdf = baixar(fonte, CACHE / "revisao-humana" / f"{prova}.pdf", contexto_ssl())
-        mapa = mapa_do_pdf(pdf)
-
-    questoes, usadas = [], set()
-    grupos = [("apontadas", apontadas), ("amostra", amostra),
-              ("resto", [i for i in ids if i not in motivos and i not in amostra])]
-    for grupo, qid in [(g, i) for g, lista in grupos for i in lista]:
-        q = banco[qid]
+    for qid in ids:
+        q, f = banco[qid], fichas.get(qid)
         m = re.search(r"-Q(\d+)(?:-(\w+))?$", qid)
         numero, lingua = int(m.group(1)), m.group(2)
-        pags = paginas_da_questao(mapa, numero, lingua)
+        lugares = lugar_da_questao(reg["mapa"], numero, lingua)
         tb = textos_base.get(q["texto_base"]) if q.get("texto_base") else None
         if tb:  # o texto compartilhado fica na página da primeira questão do grupo
-            pags = sorted(set(pags) | set(paginas_da_questao(mapa, tb["questoes"][0], lingua)))
-        usadas |= set(pags)
-        f = fichas.get(qid)
-        questoes.append({
-            "id": qid, "grupo": grupo, "autoral": bool(q.get("autoral")), "numero": numero, "lingua": lingua, "area": q["area"],
-            "motivos": motivos.get(qid, []),
+            tem = {p[0] for p in lugares}
+            lugares = [p for p in lugar_da_questao(reg["mapa"], tb["questoes"][0], lingua) if p[0] not in tem] + lugares
+            lugares.sort(key=lambda p: p[0])
+        motivos = [f"Verificador: {t}" for t in avisos_verificador.get(qid, [])]
+        if f:
+            motivos += [f"Auditor [{tipo}]: {t}" for tipo, t in auditar_ficha(prova, qid, f, q) or []]
+        alts_img = q.get("alternativas_imagem") or {}
+        pronta = {
+            "id": qid, "autoral": bool(q.get("autoral")), "numero": numero, "lingua": lingua, "area": q["area"],
+            "motivos": motivos,
             "base_id": q.get("texto_base") if tb else None,
-            "base": blocos_prontos(tb["blocos"]) if tb else [],
-            "blocos": blocos_prontos(q["blocos"]) if q.get("blocos") else [{"texto": q["enunciado"]}],
+            "base": [bloco_pronto(b) for b in tb["blocos"]] if tb else [],
+            "blocos": [bloco_pronto(b) for b in q["blocos"]] if q.get("blocos") else [{"texto": q["enunciado"]}],
             "enunciado_solto": not q.get("blocos"),  # questão sem blocos: o texto mora em "enunciado"
             # sem blocos e com figura, a página pública mostra a questão inteira como imagem
-            "imagem": imagem_pronta(q["imagem"]) if q.get("imagem") and not q.get("blocos") else None,
+            "imagem": {"img": q["imagem"], "dpi": 150} if q.get("imagem") and not q.get("blocos") else None,
             "alternativas": {L: {"texto": (q["alternativas"] or {}).get(L) or "",
-                                 "figura": imagem_pronta(q["alternativas_imagem"][L]) if (q.get("alternativas_imagem") or {}).get(L) else None}
-                             for L in "ABCDE"},
+                                 "figura": {"img": alts_img[L], "dpi": 200} if alts_img.get(L) else None} for L in "ABCDE"},
             "gabarito": "anulada" if q.get("anulada") else q.get("gabarito"),
-            "habilidade": q.get("habilidade"),
-            "ficha": {k: f.get(k) for k in ("enunciado", "correta", "distratores", "resposta", "erros", "dica", "analise", "recursos", "professor")} if f else None,
-            "paginas": [p + 1 for p in pags],
-        })
+            "habilidade": {k: q["habilidade"].get(k) for k in ("codigo", "texto")} if q.get("habilidade") else None,
+            "ficha": {k: f.get(k) for k in CAMPOS_FICHA} if f else None,
+            "lugares": lugares,
+        }
+        blocos = pronta["base"] + pronta["blocos"]
+        imagens = [x["img"] for x in blocos if "img" in x] + [a["figura"]["img"] for a in pronta["alternativas"].values() if a["figura"]]
+        if pronta["imagem"]:
+            imagens.append(pronta["imagem"]["img"])
+        # versão = <questão>-<comentário>; cada anotação dela guarda a versão que estava na tela
+        versao = resumo([blocos, pronta["imagem"], pronta["alternativas"], pronta["gabarito"], [figura(i) for i in imagens]]) \
+            + "-" + resumo(pronta["ficha"])
+        antiga = registro["textos"].get(qid)
+        mudou = "" if antiga is None else antiga[1] if antiga[0].split("-")[0] == versao.split("-")[0] else agora()
+        registro["textos"][qid] = [versao, mudou]
+        pronta["versao"] = versao
+        questoes.append(pronta)
+        indice.append({"id": qid, "numero": numero, "lingua": lingua, "area": q["area"],
+                       "tipo": tipo_da_questao(pronta, [b["texto"] for b in blocos if "texto" in b]),
+                       "versao": versao, "mudou": mudou, "avisos": len(motivos), "autoral": pronta["autoral"],
+                       "base_id": pronta["base_id"]})
+        if reg["pdf"] and not lugares:
+            print("AVISO: página do PDF não encontrada:", qid)
 
-    dados = {"prova": prova, "pdf": fonte, "questoes": questoes,
-             "paginas": desenhar_paginas(pdf, usadas) if pdf else {},
-             "decisoes": decisoes}
-    PAGINAS.mkdir(parents=True, exist_ok=True)
-    saida = PAGINAS / f"revisao_{prova}.html"
-    # "<" vira \u003c para nenhum texto de questão fechar a tag <script> por engano
-    saida.write_text(HTML.replace("__DADOS__", json.dumps(dados, ensure_ascii=False).replace("<", "\\u003c")), encoding="utf-8")
-    print(f"{saida.relative_to(RAIZ)} ({saida.stat().st_size / 1e6:.1f} MB): {len(apontadas)} apontadas + {len(amostra)} sorteadas + {len(questoes) - len(apontadas) - len(amostra)} opcionais")
-    print("obrigatórias:", ", ".join(i[len(prefixo) - 1:] for i in apontadas + amostra))
-    for q in questoes:
-        if pdf and not q["paginas"]:
-            print("AVISO: página do PDF não encontrada:", q["id"])
-        if not q["ficha"]:
-            print("AVISO: sem ficha:", q["id"])
+    sem_ficha = sum(not q["ficha"] for q in questoes)
+    if sem_ficha:
+        print(f"AVISO: {prova}: {sem_ficha} questões sem comentário")
+    onde = empacotar(prova, "f", ((c, em_webp(Image.open(RAIZ / c))) for c, v in figuras.items() if v))
+    dados = {"prova": prova, "pdf": reg["pdf"], "imagens": onde, "paginas": reg["paginas"], "questoes": questoes}
+    (SITE / f"provas/{prova}.json").write_text(json.dumps(dados, ensure_ascii=False), encoding="utf-8")
+    q0 = banco[ids[0]]["prova"]
+    dia = re.search(r"_D(\d)", prova)
+    return {"prova": prova, "nome": q0["descricao"] + (f" · {dia.group(1)}º dia" if dia else ""),
+            "ano": q0.get("ano"), "questoes": indice}
 
 
-# ---------------------------------------------------------------- guardar e aplicar
+def regras_da_pagina():
+    """Copia de questoes.html as funções e o CSS que desenham o texto. Assim a prévia é sempre igual à página do
+    banco; se alguém renomear uma função lá, a geração para aqui em vez de mostrar outra coisa."""
+    linhas = (RAIZ / "questoes.html").read_text(encoding="utf-8").split("\n")
+
+    def trecho(inicio):
+        i = next((n for n, l in enumerate(linhas) if l.startswith("  " + inicio)), None)
+        if i is None:
+            sys.exit(f"questoes.html não tem mais '{inicio}': ajustar regras_da_pagina() em revisao_humana.py")
+        fim = i + 1
+        while re.match(r"    |  [})]|$", linhas[fim]):  # continuação: recuo maior ou a chave que fecha
+            fim += 1
+            if linhas[fim - 1].startswith("  }"):
+                break
+        return "\n".join(linhas[i:fim])
+
+    js = "\n".join(trecho(t) for t in (
+        "const esc =", "const SUP =", "const SUB =", "const SUBLINHADO =", "const fmt =", "const indices =",
+        "const FONTE =", "function paragrafos(", "const CLASSE_ESTILO =", "const htmlLinhas =", "function htmlBlocos(",
+        "function textoComent("))
+    css = "\n".join(l for l in linhas if re.match(r"\.(enunciado|b-|figura\.recorte|alt-img)", l))
+    return js, css
+
+
+def gerar(provas):
+    registro = ler_json(REGISTRO) or {"provas": {}, "textos": {}, "arquivos": {}}
+    todas = list(dict.fromkeys([*registro["provas"], *provas]))
+    if not todas:
+        sys.exit("Nenhuma prova no ar ainda: diga qual gerar.")
+    shutil.rmtree(SITE, ignore_errors=True)
+    (SITE / "provas").mkdir(parents=True)
+    (SITE / "img").mkdir()
+    banco, textos_base = ler_banco()
+    avisos = {}
+    for linha in anomalias():
+        qid, _, texto = linha.partition(": ")
+        avisos.setdefault(qid, []).append(texto)
+
+    registro["textos"] = {i: v for i, v in registro["textos"].items() if i in banco}
+    indice = {"gerado": agora(), "provas": [montar_prova(p, banco, textos_base, avisos, registro) for p in todas]}
+    indice["decisoes"] = {i: d for p in todas for i, d in ler_json(arquivo_decisoes(p)).get(p, {}).items() if i in banco}
+    (SITE / "indice.json").write_text(json.dumps(indice, ensure_ascii=False), encoding="utf-8")
+    js, css = regras_da_pagina()
+    (SITE / "index.html").write_text(MODELO.read_text(encoding="utf-8").replace("/*REGRAS_JS*/", js).replace("/*REGRAS_CSS*/", css),
+                                     encoding="utf-8")
+
+    # o que mudou em relação ao que está no ar (a data de geração não conta como mudança)
+    antes = registro["arquivos"]
+    novos = {str(a.relative_to(SITE)): resumo({**indice, "gerado": ""} if a.name == "indice.json" else a.read_bytes())
+             for a in sorted(SITE.rglob("*.json")) + [SITE / "index.html"]}
+    # pacotes de páginas do PDF que não foram redesenhados agora continuam no ar
+    paginas = {a for r in registro["provas"].values() for a in r["paginas"].values()}
+    novos.update({a: v for a, v in antes.items() if a in paginas and a not in novos})
+    publicar = [a for a, v in novos.items() if antes.get(a) != v]
+    registro["arquivos"] = dict(sorted(novos.items()))
+    gravar_json(SITE.parent / "revisao-online-registro.json", registro, None)
+    for p in indice["provas"]:
+        print(f"{p['prova']}: {len(p['questoes'])} questões, {sum(q['avisos'] > 0 for q in p['questoes'])} com aviso automático")
+    print(f"{len(novos)} arquivos no ar (limite 511). PUBLICAR ({len(publicar)}), pasta {SITE}:")
+    for a in publicar:
+        print(f"  {a}  ({(SITE / a).stat().st_size / 1e6:.2f} MB)")
+    sobrando = [a for a in antes if a not in novos]
+    if sobrando:
+        print("REMOVER do ar:", ", ".join(sobrando))
+
+
+def publicado():
+    novo = SITE.parent / "revisao-online-registro.json"
+    if not novo.exists():
+        sys.exit("Rode 'gerar' antes.")
+    r = ler_json(novo)
+    # uma questão por linha, para o git mostrar bem o que mudou
+    partes = [f'"provas": {json.dumps(r["provas"], ensure_ascii=False)}',
+              '"textos": {\n' + ",\n".join(f"{json.dumps(i)}: {json.dumps(v)}" for i, v in r["textos"].items()) + "\n}",
+              f'"arquivos": {json.dumps(r["arquivos"], indent=1)}']
+    REGISTRO.write_text("{" + ",\n".join(partes) + "}\n", encoding="utf-8")
+    print(f"{REGISTRO.relative_to(RAIZ)} atualizado: fazer commit dele.")
+
+
+# ---------------------------------------------------------------- receber, guardar e aplicar
 
 CAMPO = re.compile(r"base:\d+|bloco:\d+|enunciado|alt:[A-E]|ficha:(enunciado|correta|dica|resposta|erros|analise"
                    r"|distratores\.[A-E]|professor\.(analise|em_sala|atualidades))")
@@ -225,9 +360,8 @@ def vazio(d):
     return not any(d.get(k) for k in ("decisao", "nota", "correcoes", "bordas", "excluir"))
 
 
-def guardar(arquivo):
-    novo = json.loads(Path(arquivo).read_text(encoding="utf-8"))
-    prova, decisoes = novo["prova"], novo["decisoes"]
+def guardar(prova, decisoes):
+    """Junta as decisões às já registradas (a mesma questão é substituída) e aplica as correções."""
     if not re.fullmatch(r"(\d{4}|proprio)_[\w-]+", prova):
         sys.exit(f"Nome de prova inválido: {prova!r}")
     for qid, d in decisoes.items():
@@ -235,7 +369,7 @@ def guardar(arquivo):
     destino = arquivo_decisoes(prova)
     tudo = ler_json(destino)
     da_prova = tudo.setdefault(prova, {})
-    da_prova.update(decisoes)  # soma às anteriores; a mesma questão é substituída
+    da_prova.update(decisoes)
     tudo[prova] = dict(sorted((i, d) for i, d in da_prova.items() if not vazio(d)))
     DECISOES.mkdir(parents=True, exist_ok=True)
     gravar_json(destino, tudo, 1)
@@ -243,6 +377,54 @@ def guardar(arquivo):
     print(f"{destino.relative_to(RAIZ)}: {sum(d.get('decisao') == 'aprovado' for d in ds)} aprovadas, "
           f"{sum(d.get('decisao') == 'problema' for d in ds)} com problema")
     aplicar(prova)
+
+
+def documentos(arquivo):
+    """Documentos de um arquivo salvo pelo db_list: qualquer objeto com 'id' e 'data', em qualquer nível."""
+    texto, achados, i = Path(arquivo).read_text(encoding="utf-8"), [], 0
+
+    def catar(x):
+        if isinstance(x, dict) and isinstance(x.get("id"), str) and isinstance(x.get("data"), dict):
+            achados.append((x["id"], x["data"]))
+        elif isinstance(x, (dict, list)):
+            for y in x.values() if isinstance(x, dict) else x:
+                catar(y)
+
+    while (m := re.compile(r"[{\[]").search(texto, i)):  # o arquivo pode ter um JSON só ou um por linha
+        try:
+            x, i = json.JSONDecoder().raw_decode(texto, m.start())
+            catar(x)
+        except json.JSONDecodeError:
+            i = m.start() + 1
+    return achados
+
+
+def receber(arquivos):
+    por_prova, problemas = {}, ler_json(PROBLEMAS)
+    textos, chegaram = ler_json(REGISTRO).get("textos", {}), []
+    for qid, d in (x for a in arquivos for x in documentos(a)):
+        if "situacao" in d and "exemplos" in d:
+            problemas[qid] = d
+            chegaram.append(qid)
+        elif "decisao" in d and re.search(r"-Q\d{3}", qid):
+            prova = d.get("prova") or ""
+            guardada = ler_json(arquivo_decisoes(prova)).get(prova, {}).get(qid)
+            # a que está no repositório vale se for da mesma hora ou mais nova (ex.: recorte já refeito)
+            if not guardada or d.get("data", "") > guardada.get("data", ""):
+                if guardada or not vazio(d):
+                    por_prova.setdefault(prova, {})[qid] = d
+    if chegaram:
+        gravar_json(PROBLEMAS, dict(sorted(problemas.items(), key=lambda x: x[1].get("criado", ""))), 1)
+    abertos = [(i, p) for i, p in problemas.items() if p["situacao"] == "aberto"]
+    print(f"PROBLEMAS GERAIS ABERTOS: {len(abertos)}")
+    for i, p in abertos:
+        print(f"\n[{i}]{' (VOLTOU: ela conferiu e ainda acontece)' if p.get('voltou') else ''} {p['texto']}")
+        for e in p["exemplos"]:
+            atual = (textos.get(e["id"]) or ["?"])[0].split("-")[0]
+            print(f"   exemplo {e['id']}" + ("" if atual == e["versao"].split("-")[0] else "  <- o texto mudou depois que ela viu: conferir se ainda acontece"))
+    print(f"\nDECISÕES NOVAS: {sum(map(len, por_prova.values()))}")
+    for prova, ds in por_prova.items():
+        guardar(prova, ds)
 
 
 def trocar(dono, chave, c, onde, resultado):
@@ -389,279 +571,15 @@ def aplicar(prova):
                 print(f"  RECORTAR DE NOVO: {qid} {b.get('imagem')}: {b.get('nota') or '(sem descrição)'}")
 
 
-HTML = r"""<!DOCTYPE html>
-<html lang="pt-BR"><head><meta charset="utf-8"><title>Revisão</title>
-<style>
-body{font:16px/1.45 sans-serif;margin:0}
-#topo{position:sticky;top:0;background:#eee;padding:8px;border-bottom:1px solid #999;z-index:1}
-#topo button,#topo select{font-size:16px;padding:6px 10px}
-textarea{width:100%;box-sizing:border-box;font:inherit;margin-top:6px}
-#corpo{display:flex}
-#corpo>div{width:50%;padding:12px;box-sizing:border-box}
-#corpo.sempdf>div{width:100%;max-width:900px}
-#corpo.sempdf #pdf{display:none}
-#pdf{position:sticky;top:105px;height:calc(100vh - 110px);overflow:auto}
-#pdf img{width:100%;border:1px solid #999}
-#questao img{max-width:100%}
-.campo,.figura{margin:8px 0;padding:4px}
-.campo p{margin:6px 0}
-.certa{background:#d8f0d8}
-.motivo{background:#fff3c4;padding:6px}
-.corrigido{outline:2px solid #06c}
-.borda{outline:2px solid #c00}
-.marcado{outline:3px solid #000;font-weight:bold}
-.cite,.b-legenda{font-size:.85em}
-.b-titulo{font-weight:bold}
-.b-centro{text-align:center}
-td,th{border:1px solid #999;padding:4px}
-</style></head><body>
-<div id="topo">
-<button id="ant">Anterior</button> <select id="lista"></select> <button id="prox">Próxima</button>
-<button id="aprovado">Aprovado</button> <button id="problema">Problema</button> <button id="excluir">Excluir questão</button>
-<button id="baixar">Baixar decisões</button> <span id="conta"></span>
-<textarea id="nota" rows="2" placeholder="Nota"></textarea>
-</div>
-<div id="corpo"><div id="questao"></div><div id="pdf"></div></div>
-<script>
-const D = __DADOS__;
-const $ = (id) => document.getElementById(id);
-const CHAVE = "revisao-humana:" + D.prova;
-// começa com o que já está no repositório; o que foi feito neste navegador vale mais
-let dec = Object.assign({}, D.decisoes);
-try { Object.assign(dec, JSON.parse(localStorage.getItem(CHAVE) || "{}")); } catch (e) {}
-let atual = 0;
-let campos = {};  // textos editáveis da questão na tela: chave -> {dono, original, mostrar}
-
-// ---- Como o texto aparece: cópia das regras de questoes.html, para a prévia ficar igual à página do banco
-const esc = (t) => String(t ?? "").replace(/[&<>"]/g, (c) => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
-const SUP = "⁰¹²³⁴⁵⁶⁷⁸⁹⁺⁻⁼⁽⁾ⁿⁱᵃˣʸᵇᵒᶜ", SUP_N = "0123456789+−=()niaxyboc";
-const SUB = "₀₁₂₃₄₅₆₇₈₉₊₋₌₍₎ₐₑₒₓₕₖₗₘₙₚₛₜᵣᵢⱼᵤᵥ", SUB_N = "0123456789+−=()aeoxhklmnpstrijuv";
-const SUBLINHADO = /(?<!\+)\+\+(?![\s+])(.+?)(?<![\s+])\+\+(?!\+)/g;
-const fmt = (h) => h.replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>").replace(/__(.+?)__/g, "<em>$1</em>").replace(SUBLINHADO, "<u>$1</u>");
-const indices = (h) => h
-  .replace(new RegExp(`[${SUP}]+`, "g"), (m) => "<sup>" + [...m].map((c) => SUP_N[SUP.indexOf(c)]).join("") + "</sup>")
-  .replace(new RegExp(`[${SUB}]+`, "g"), (m) => "<sub>" + [...m].map((c) => SUB_N[SUB.indexOf(c)]).join("") + "</sub>");
-const linha = (t) => fmt(indices(esc(t)));
-const FONTE = /Disponível em|Acesso em|\(adaptado\)|^[A-ZÀ-Ý][A-ZÀ-Ý'\-]+, [A-ZÀ-Ý]\./;
-// O banco já vem com as linhas do PDF juntadas (scripts/juntar_linhas.py): uma quebra simples é
-// sempre de verdade (verso, item, fala) e uma linha vazia separa parágrafos. Aqui não se adivinha nada.
-function paragrafos(t) {
-  const out = [];
-  (t || "").split(/\n\s*\n/).forEach((par) => {
-    let cur = "";
-    par.split("\n").map((l) => l.trim()).filter(Boolean).forEach((s) => {
-      if (cur && /^\[[^\]]*$/.test(s)) cur += " " + s.slice(1);         // "[vida passou": resto do verso de cima (sem "]" na linha)
-      else if (cur && !/^[•\-–]\s/.test(s)) cur += "\n" + s;            // mantém a quebra
-      else { if (cur) out.push(cur); cur = s; }                        // começo do parágrafo ou item de lista
-    });
-    if (cur) out.push(cur);
-  });
-  return out.map((p) => (FONTE.test(p) && p.length < 400 ? '<p class="cite">' : "<p>") + linha(p).replace(/\n/g, "<br>") + "</p>").join("");
-}
-function textoBloco(estilo) {
-  const classe = {titulo: "b-titulo", legenda: "b-legenda", fonte: "cite", centro: "b-centro"}[estilo];
-  if (estilo === "tabela") return (t) => "<table>" + t.split("\n").map((l) => "<tr>" + l.split(" | ").map((c) => `<td>${linha(c)}</td>`).join("") + "</tr>").join("") + "</table>";
-  if (classe || estilo === "linhas") return (t) => `<p class="${classe || ""}">${t.split("\n").map(linha).join("<br>")}</p>`;
-  return paragrafos;
-}
-function textoFicha(t) {
-  const l = (x) => esc(x).replace(/\*\*([^*]+)\*\*/g, "<b>$1</b>").replace(/(^|[\s(])_([^_]+)_(?=[\s).,;:!?]|$)/g, "$1<i>$2</i>")
-    .replace(/\[([^\]]+)\]\((https:\/\/[^)\s]+)\)/g, '<a href="$2" target="_blank" rel="noopener noreferrer">$1</a>');
-  return (t || "").split(/\n\s*\n/).map((p) => {
-    const ls = p.trim().split("\n");
-    return ls.every((x) => /^- /.test(x)) ? "<ul>" + ls.map((x) => `<li>${l(x.slice(2))}</li>`).join("") + "</ul>" : "<p>" + ls.map(l).join("<br>") + "</p>";
-  }).join("");
-}
-
-// ---- Registro das decisões e correções
-function salvar() {
-  try { localStorage.setItem(CHAVE, JSON.stringify(dec)); }
-  catch (e) { alert("Este navegador não guardou a mudança. Baixe as decisões antes de fechar a página."); }
-  barra();
-}
-function gravar(id, mudar) {
-  const d = dec[id] = Object.assign({decisao: null, nota: ""}, JSON.parse(JSON.stringify(dec[id] || {})));
-  mudar(d);
-  d.motivos = D.questoes.find((q) => q.id === id).motivos;
-  d.data = new Date().toISOString();
-  salvar();
-}
-const correcao = (chave) => ((dec[campos[chave].dono] || {}).correcoes || {})[chave];
-const valor = (chave) => { const c = correcao(chave); return c ? c.depois : campos[chave].original; };
-function corrigir(chave, texto) {
-  const {dono, original} = campos[chave];
-  gravar(dono, (d) => {
-    d.correcoes = d.correcoes || {};
-    if (texto === original) delete d.correcoes[chave];
-    else d.correcoes[chave] = {antes: original, depois: texto};
-  });
-}
-
-// ---- Desenho
-function estadoCampo(chave) {
-  const c = correcao(chave), o = campos[chave].original;
-  if (!c) return "";
-  if (c.depois === o) return "correção já gravada no banco";
-  return (c.antes !== o ? "ATENÇÃO: o texto mudou no repositório depois da sua correção; edite de novo. " : "corrigido ")
-    + `<button data-desfazer="${chave}">Desfazer</button>`;
-}
-function campo(chave, dono, original, mostrar, classe, antes) {
-  campos[chave] = {dono, original: original || "", mostrar};
-  const c = correcao(chave);
-  return `<div class="campo ${classe || ""} ${c && c.depois !== original ? "corrigido" : ""}" data-campo="${chave}">${antes || ""}`
-    + `<div class="previa">${mostrar(valor(chave)) || "[vazio]"}</div>`
-    + `<button data-corrigir="${chave}">Corrigir texto</button> <span class="estado">${estadoCampo(chave)}</span></div>`;
-}
-function figura(chave, dono, f) {
-  const b = ((dec[dono] || {}).bordas || {})[chave];
-  return `<div class="figura ${b ? "borda" : ""}">${f.img ? `<img src="${f.img}">` : "[figura não encontrada]"}<br>`
-    + `<button data-borda="${chave}" data-dono="${dono}" data-imagem="${esc(f.caminho)}">${b ? "Desfazer borda errada" : "Borda errada"}</button>`
-    + (b ? (b.situacao === "refeita" ? " recorte já refeito; confira" : "")
-      + `<textarea rows="2" data-notaborda="${chave}" data-dono="${dono}" placeholder="O que sobra ou o que falta na imagem?">${esc(b.nota)}</textarea>` : "") + "</div>";
-}
-const blocos = (bs, prefixo, dono, solto) => bs.map((b, i) => "texto" in b
-  ? campo(solto ? "enunciado" : `${prefixo}:${i}`, dono, b.texto, textoBloco(b.estilo)) : figura(`${prefixo}:${i}`, dono, b)).join("");
-const links = (rs) => "<ul>" + (rs || []).map((r) => `<li>${/^https?:/.test(r.url) ? `<a href="${esc(r.url)}" target="_blank" rel="noopener">${esc(r.titulo)}</a>` : esc(r.titulo)}</li>`).join("") + "</ul>";
-
-function ficha(q) {
-  const f = q.ficha;
-  if (!f) return "<p>Esta questão ainda não tem ficha.</p>";
-  const p = f.professor || {};
-  const c = (titulo, chave, t) => t == null ? "" : `<h3>${titulo}</h3>` + campo("ficha:" + chave, q.id, t, textoFicha);
-  return c("Entendendo a pergunta", "enunciado", f.enunciado) + c("Resposta certa", "correta", f.correta) + c("Resposta comentada", "resposta", f.resposta)
-    + (f.distratores ? "<h3>Alternativas erradas</h3>" + Object.entries(f.distratores).map(([l, t]) => campo("ficha:distratores." + l, q.id, t, textoFicha, "", `<b>${l})</b>`)).join("") : "")
-    + c("Erros comuns", "erros", f.erros) + c("Dica", "dica", f.dica) + c("Análise", "analise", f.analise)
-    + "<h3>Recursos do aluno</h3>" + links(f.recursos)
-    + c("Professor: análise", "professor.analise", p.analise) + c("Professor: em sala", "professor.em_sala", p.em_sala)
-    + c("Professor: atualidades", "professor.atualidades", p.atualidades) + "<h3>Recursos do professor</h3>" + links(p.recursos);
-}
-
-const nome = (q) => `Q${q.numero}${q.lingua ? " " + q.lingua : ""}`;
-const decidida = (q) => { const d = dec[q.id] || {}; return !!(d.decisao || d.excluir); };
-
-function barra() {
-  const q = D.questoes[atual], d = dec[q.id] || {};
-  $("aprovado").className = d.decisao === "aprovado" ? "marcado" : "";
-  $("problema").className = d.decisao === "problema" ? "marcado" : "";
-  $("excluir").hidden = !q.autoral;  // só questões de autoria da Roberta
-  $("excluir").className = d.excluir ? "marcado" : "";
-  $("excluir").textContent = d.excluir ? "Desfazer exclusão" : "Excluir questão";
-  const obrig = D.questoes.filter((x) => x.grupo !== "resto");
-  $("conta").textContent = `${obrig.filter(decidida).length} de ${obrig.length} obrigatórias · ${D.questoes.filter(decidida).length} de ${D.questoes.length} na prova`;
-  const opcoes = (g) => D.questoes.map((x, i) => {
-    if (x.grupo !== g) return "";
-    const e = dec[x.id] || {};
-    const marca = (e.excluir ? "🗑 " : {aprovado: "✓ ", problema: "✗ "}[e.decisao] || "")
-      + (Object.keys(e.correcoes || {}).length || Object.keys(e.bordas || {}).length ? "✎ " : "");
-    return `<option value="${i}">${marca}${nome(x)}</option>`;
-  }).join("");
-  $("lista").innerHTML = [["apontadas", "Apontadas"], ["amostra", "Amostra sorteada"], ["resto", "Resto (opcional)"]]
-    .map(([g, t]) => `<optgroup label="${t}">${opcoes(g)}</optgroup>`).join("");
-  $("lista").value = atual;
-  $("ant").disabled = atual === 0;
-  $("prox").disabled = atual === D.questoes.length - 1;
-}
-
-function desenhar() {
-  const q = D.questoes[atual], h = q.habilidade;
-  campos = {};
-  // texto-base é compartilhado: a correção fica registrada na primeira questão do grupo
-  const dono = q.base_id ? D.questoes.filter((x) => x.base_id === q.base_id).map((x) => x.id).sort()[0] : null;
-  $("questao").innerHTML = `<h2>${nome(q)} · ${esc(D.prova)}</h2><p>${esc(q.area)}</p>`
-    + (q.motivos.length ? q.motivos.map((m) => `<p class="motivo">Aviso. ${esc(m)}</p>`).join("")
-      : `<p class="motivo">${q.grupo === "amostra" ? "Sem aviso: amostra sorteada" : "Sem aviso: opcional"}</p>`)
-    + "<p>Para formatar: linha em branco separa parágrafos; **negrito**; na questão, __itálico__ e ++sublinhado++; na ficha, _itálico_.</p>"
-    + (q.base.length ? "<h3>Texto-base (compartilhado com outras questões)</h3>" + blocos(q.base, "base", dono) : "")
-    + "<h3>Enunciado</h3>" + (q.imagem ? "<p>A página do banco mostra esta questão como imagem:</p>" + figura("questao", q.id, q.imagem) : "")
-    + blocos(q.blocos, "bloco", q.id, q.enunciado_solto)
-    + "<h3>Alternativas</h3>" + Object.entries(q.alternativas).map(([l, a]) => {
-      const cl = l === q.gabarito ? "certa" : "";
-      return a.figura ? `<div class="${cl}"><b>${l})</b>${figura("alt:" + l, q.id, a.figura)}</div>` : campo("alt:" + l, q.id, a.texto, linha, cl, `<b>${l})</b>`);
-    }).join("")
-    + `<p><b>Gabarito: ${esc(q.gabarito || "sem gabarito")}</b></p>`
-    + "<h3>Habilidade</h3>" + (h ? `<p><b>${esc(h.codigo)}</b> ${esc(h.texto)}</p>` : "<p>Sem habilidade no banco.</p>")
-    + "<h2>Ficha de comentário</h2>" + ficha(q);
-}
-
-function mostrar(i) {
-  atual = i;
-  const q = D.questoes[i];
-  $("nota").value = (dec[q.id] || {}).nota || "";
-  desenhar();
-  $("corpo").className = D.pdf ? "" : "sempdf";
-  $("pdf").innerHTML = q.paginas.filter((p) => D.paginas[p]).map((p) =>
-    `<p>Página ${p} do PDF (clique para ampliar)</p><img src="${D.paginas[p]}" onclick="this.style.width = this.style.width ? '' : '200%'">`).join("")
-    || `<p>Página não encontrada. <a href="${esc(D.pdf)}" target="_blank">Abrir o PDF</a></p>`;
-  barra();
-  scrollTo(0, 0);
-  $("pdf").scrollTop = 0;
-}
-
-// ---- Cliques e digitação dentro da questão
-$("questao").onclick = (e) => {
-  const b = e.target.dataset;
-  if (b.corrigir) {
-    const caixa = e.target.closest(".campo"), aberta = caixa.querySelector("textarea");
-    if (aberta) { aberta.remove(); e.target.textContent = "Corrigir texto"; return; }
-    const t = document.createElement("textarea");
-    t.value = valor(b.corrigir);
-    t.rows = Math.min(20, 2 + t.value.split("\n").length + Math.round(t.value.length / 90));
-    t.dataset.texto = b.corrigir;
-    caixa.append(t);
-    e.target.textContent = "Fechar";
-    t.focus();
-  } else if (b.desfazer) {
-    corrigir(b.desfazer, campos[b.desfazer].original);
-    desenhar();
-  } else if (b.borda) {
-    gravar(b.dono, (d) => {
-      d.bordas = d.bordas || {};
-      if (d.bordas[b.borda]) delete d.bordas[b.borda];
-      else d.bordas[b.borda] = {imagem: b.imagem, nota: "", situacao: "pendente"};
-    });
-    desenhar();
-  }
-};
-$("questao").oninput = (e) => {
-  const b = e.target.dataset;
-  if (b.texto) {
-    corrigir(b.texto, e.target.value);
-    const caixa = e.target.closest(".campo");
-    caixa.querySelector(".previa").innerHTML = campos[b.texto].mostrar(e.target.value) || "[vazio]";
-    caixa.querySelector(".estado").innerHTML = estadoCampo(b.texto);
-    caixa.classList.toggle("corrigido", !!correcao(b.texto));
-  } else if (b.notaborda) {
-    gravar(b.dono, (d) => { d.bordas[b.notaborda].nota = e.target.value; d.bordas[b.notaborda].situacao = "pendente"; });
-  }
-};
-
-// ---- Barra de cima. Clicar de novo no mesmo botão desfaz a decisão.
-const idAtual = () => D.questoes[atual].id;
-const decidir = (v) => gravar(idAtual(), (d) => { d.decisao = d.decisao === v ? null : v; });
-$("aprovado").onclick = () => decidir("aprovado");
-$("problema").onclick = () => decidir("problema");
-$("excluir").onclick = () => {
-  const ja = (dec[idAtual()] || {}).excluir;
-  if (!ja && !confirm(`Excluir ${nome(D.questoes[atual])} do banco? Ela sai quando você enviar o arquivo de decisões.`)) return;
-  gravar(idAtual(), (d) => { d.excluir = !ja; });
-};
-$("nota").oninput = () => gravar(idAtual(), (d) => { d.nota = $("nota").value; });
-$("ant").onclick = () => mostrar(atual - 1);
-$("prox").onclick = () => mostrar(atual + 1);
-$("lista").onchange = () => mostrar(+$("lista").value);
-$("baixar").onclick = () => {
-  const a = document.createElement("a");
-  a.href = URL.createObjectURL(new Blob([JSON.stringify({prova: D.prova, decisoes: dec}, null, 1)], {type: "application/json"}));
-  a.download = `decisoes_${D.prova}.json`;
-  a.click();
-};
-document.title = "Revisão " + D.prova;
-mostrar(0);
-</script></body></html>
-"""
-
-
 if __name__ == "__main__":
-    if len(sys.argv) != 3 or sys.argv[1] not in ("gerar", "guardar", "aplicar"):
+    comando, resto = (sys.argv[1:] or [""])[0], sys.argv[2:]
+    if comando == "gerar":
+        gerar(resto)
+    elif comando == "publicado" and not resto:
+        publicado()
+    elif comando == "receber" and resto:
+        receber(resto)
+    elif comando == "aplicar" and len(resto) == 1:
+        aplicar(resto[0])
+    else:
         sys.exit(__doc__)
-    {"gerar": gerar, "guardar": guardar, "aplicar": aplicar}[sys.argv[1]](sys.argv[2])
