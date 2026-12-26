@@ -1,0 +1,236 @@
+#!/usr/bin/env python3
+"""ENEM 2012, 2ª aplicação, 1º dia (caderno 3, branco): fichas das questões 71 a 80 (Ciências da Natureza)."""
+from base import cl, mc, salvar
+from r2012rea_D1_comum import BIO, FIS, PROVA, QUI, fontes, prof, recs, recsp, registrar
+
+# Páginas do Descomplica abertas no firecrawl em 26/12/2026 (endereços da lista docs/status/listas/descomplica_2012rea_D1.txt).
+# Em todas as 10, a frase "A resposta correta da questão N do primeiro dia do Enem 2012 Segunda Aplicação (caderno cinza)
+# é a alternativa X" traz a letra do gabarito oficial; número e texto coincidem com os do caderno 3 nas questões 71 a 80.
+registrar("71", "o-dna-acido-desoxirribonucleico-material-genetico-de-seres-vivos-e-uma-molecula-de-fita-dupla/")
+registrar("72", "um-aquecedor-solar-consiste-essencialmente-em-uma-serpentina-de-metal-ser-exposta-ao-sol/")
+registrar("73", "em-apresentacoes-musicais-realizadas-em-espacos-onde-o-publico-fica-longe-palco/")
+registrar("74", "fosfatidilserina-e-um-fosfolipidio-anionico-cuja-interacao-com-calcio-livre-regula-processos/")
+registrar("75", "um-dos-metodos-de-producao-de-biodiesel-envolve-transesterificacao-oleo-de-soja-utilizando/")
+registrar("76", "considere-seguinte-cadeia-alimentar-em-um-ambiente-marinho/")
+registrar("77", "durante-uma-faxina-mae-pediu-que-o-filho-ajudasse-deslocando-um-movel-para-muda-lo-de-lugar/")
+registrar("78", "em-um-experimento-coloca-se-glicerina-dentro-de-um-tubo-de-vidro-liso-em-seguida-parte-tubo-e/")
+registrar("79", "pesquisadores-conseguiram-produzir-grafita-magnetica-por-um-processo-inedito-em-forno-com-atmosfera/")
+registrar("80", "pela-manipulacao-genetica-machos-aedes-aegypti-mosquito-vetor-da-dengue-criados-em-laboratorio/")
+
+MOL = "Moléculas, células e tecidos"
+ECO = "Ecologia e ciências ambientais"
+SAUDE = "Qualidade de vida das populações humanas"
+MOV = "O movimento, o equilíbrio e a descoberta de leis físicas"
+BASE = "Conhecimentos básicos e fundamentais"
+TERM = "O calor e os fenômenos térmicos"
+ONDAS = "Oscilações, ondas, óptica e radiação"
+MAT = "Materiais, suas propriedades e usos"
+QCAR = "Compostos de Carbono"
+QFON = "Energias Químicas no Cotidiano"
+QREP = "Representação das transformações químicas"
+QENE = "Transformações Químicas e Energia"
+
+F = {
+    "71": mc(
+        "O DNA, material genético dos seres vivos, é uma molécula de fita dupla que pode ser extraída em casa a partir de frutas amassadas, como morango ou banana, usando detergente, sal de cozinha, álcool comercial e uma peneira ou coador de papel.\n\nA pergunta: qual é o papel do detergente nessa extração?",
+        "O DNA fica dentro do **núcleo**, protegido pela membrana da célula e pela membrana do núcleo. Essas membranas são feitas de **lipídios** (gorduras). O detergente dissolve as gorduras, como faz com a sujeira do prato: ele **rompe as membranas** e libera o DNA na solução. Depois, o sal e o álcool fazem o DNA se juntar e aparecer. Resposta **E**.",
+        {"A": "Quem faz o DNA se aglomerar e ficar visível é o álcool (com a ajuda do sal), e não o detergente.",
+         "B": "A ruptura mecânica é feita ao amassar a fruta; o detergente age quimicamente sobre as membranas.",
+         "C": "O detergente não provoca a precipitação do DNA; essa etapa é do álcool.",
+         "D": "O detergente não é uma enzima e não promove atividade enzimática."},
+        "Onde fica o DNA dentro da célula? Do que são feitas as membranas que o envolvem, e o que o detergente faz com gordura?",
+        recs("71"),
+        [cl(BIO, MOL, "Estrutura e fisiologia celular: membrana, citoplasma e núcleo", "Membranas lipídicas e extração de DNA"),
+         cl(QUI, QCAR, "Óleos e gorduras, sabões e detergentes sintéticos", "Ação do detergente sobre lipídios")],
+        prof("71",
+             "relacionar a ação do detergente sobre lipídios à ruptura das membranas na extração de DNA.",
+             "a ideia de que detergente \"tira gordura\" é do cotidiano.",
+             "o aluno precisa separar o papel de cada material (amassar, detergente, sal, álcool); A e C descrevem a função do álcool.",
+             "A H18 pede relacionar propriedades físicas, químicas ou biológicas de produtos, sistemas ou procedimentos tecnológicos às finalidades a que se destinam; aqui o passo decisivo é ligar a propriedade do detergente à etapa da extração."),
+        "Faça a extração caseira de DNA de morango em sala, em grupos, e peça que cada grupo explique o papel de cada material usado.",
+        "Kits simples de extração de DNA de frutas são usados em feiras de ciências e em atividades de divulgação científica de universidades.",
+        recsp("71"),
+        fontes("71")),
+    "72": mc(
+        "Um aquecedor solar tem uma serpentina de metal, exposta ao sol, por onde passa a água. Embaixo, ela é soldada a uma chapa metálica, o coletor. O metal, bom condutor, transmite a energia do sol para a água. A superfície deve ser coberta com um material seletivo quente, que absorva o máximo de radiação solar e emita o mínimo de radiação infravermelha. Quadro 1, condutividade térmica (W/m·K): zinco 116,0; aço 52,9; cobre 411,0. Quadro 2, razão entre a absorbância de radiação solar e a emitância de infravermelho: A (óxido e sulfeto de níquel e zinco sobre zinco), 8,45; B (óxido e sulfeto de níquel e zinco sobre ferro galvanizado), 7,42; C (óxido de cobre em alumínio anodizado), 7,72.\n\nA pergunta: quais materiais tornam o aquecedor mais eficiente, respectivamente o metálico e o seletivo?",
+        "O metal deve **conduzir bem o calor** até a água: o de maior condutividade é o **cobre** (411,0). O material seletivo deve **absorver muito e emitir pouco**, isto é, ter a **maior razão** absorbância/emitância: é o **A** (8,45). Resposta **E**.",
+        {"A": "O material seletivo A está certo, mas o aço é o pior condutor do quadro (52,9).",
+         "B": "O aço é o pior condutor, e o B tem a menor razão (7,42): é a pior combinação.",
+         "C": "O cobre está certo, mas o C (7,72) tem razão menor que o A.",
+         "D": "O zinco conduz menos que o cobre, e o B tem a menor razão."},
+        "Em cada quadro, qual valor você quer o maior possível?",
+        recs("72"),
+        [cl(FIS, TERM, "Condução do calor", "Condutividade térmica dos metais"),
+         cl(FIS, TERM, "Aplicações e fenômenos térmicos de uso cotidiano", "Aquecedor solar")],
+        prof("72",
+             "escolher, em dois quadros, os materiais com maior condutividade e maior razão absorbância/emitância.",
+             "basta achar o maior valor em cada quadro.",
+             "o aluno precisa entender que a razão alta significa absorver muito e emitir pouco; A e C acertam só um dos dois materiais.",
+             "A H23 pede avaliar possibilidades de geração, uso ou transformação de energia em ambientes específicos, considerando implicações éticas, ambientais, sociais e/ou econômicas; aqui o passo decisivo é comparar os materiais pelas propriedades que aumentam a eficiência."),
+        "Peça que os alunos montem um aquecedor solar simples com garrafas PET e tubos pintados de preto e meçam a temperatura da água ao sol.",
+        "Aquecedores solares de água são exigidos em habitações de alguns programas habitacionais e reduzem o uso do chuveiro elétrico.",
+        recsp("72"),
+        fontes("72")),
+    "73": mc(
+        "Em shows com público longe do palco, são instalados alto-falantes adicionais distantes. A velocidade do som no ar (3,4 × 10² m/s) é muito menor que a do sinal elétrico nos cabos (2,6 × 10⁸ m/s); por isso é preciso atrasar o sinal, para que chegue ao alto-falante junto com o som que vem do palco pelo ar. Um técnico pensou em usar um cabo comprido o bastante para o sinal chegar ao mesmo tempo que o som, num alto-falante a 680 m do palco.\n\nA pergunta: a solução é inviável, pois o cabo teria comprimento mais próximo de quanto?",
+        "**1. Tempo do som:** t = 680 ÷ 340 = **2 s**.\n\n**2. Comprimento do cabo:** o sinal precisa gastar os mesmos 2 s no cabo: L = 2,6 × 10⁸ × 2 = 5,2 × 10⁸ m.\n\n**3. Em km:** 5,2 × 10⁸ m = **5,2 × 10⁵ km** (mais que a distância da Terra à Lua). Resposta **D**.",
+        {"A": "Não corresponde à conta correta: o tempo do som é 2 s, e o sinal percorre 2,6 × 10⁸ m em cada segundo.",
+         "B": "Não corresponde à conta correta: o tempo do som é 2 s, e o sinal percorre 2,6 × 10⁸ m em cada segundo.",
+         "C": "Dá 1,3 × 10⁵ km quem inverte a divisão e calcula o tempo como 340 ÷ 680 = 0,5 s.",
+         "E": "Multiplicar a distância pelas duas velocidades dá cerca de 6,0 × 10¹³, um número sem sentido físico."},
+        "Quanto tempo o som leva para percorrer 680 m? Que distância o sinal elétrico percorre nesse mesmo tempo?",
+        recs("73"),
+        [cl(FIS, MOV, "Grandezas fundamentais da mecânica: tempo, espaço, velocidade e aceleração", "Velocidade do som e do sinal elétrico"),
+         cl(FIS, BASE, "Notação Científica", "Contas com potências de dez")],
+        prof("73",
+             "calcular, com velocidade média, o comprimento de cabo que atrasaria o sinal o mesmo tempo que o som.",
+             "as contas são duas: um tempo e uma distância.",
+             "a conta com potências de dez e a conversão de metros para quilômetros pedem atenção.",
+             "A H20 pede caracterizar causas ou efeitos dos movimentos de partículas, substâncias, objetos ou corpos celestes; aqui o passo decisivo é igualar os tempos dos dois movimentos."),
+        "Peça que os alunos calculem quanto tempo o som leva até o fundo de um estádio de futebol e discutam por que o som \"atrasa\" em relação à imagem dos telões.",
+        "Grandes shows e festivais usam processadores digitais para atrasar o sinal dos alto-falantes distantes, em vez de cabos mais longos.",
+        recsp("73"),
+        fontes("73")),
+    "74": mc(
+        "A fosfatidilserina é um fosfolipídio aniônico cuja interação com o cálcio livre regula processos celulares e é estudada para biossensores. A figura mostra sua estrutura: duas longas cadeias de carbono (caudas) ligadas por grupos éster a um glicerol; o glicerol se liga a um grupo fosfato com carga negativa (O⁻); o fosfato se liga à serina, que tem um grupo carboxilato com carga negativa (COO⁻) e um grupo amônio com carga positiva (NH₃⁺). Dado: número atômico do cálcio = 20.\n\nA pergunta: de que tipo é a interação da fosfatidilserina com o cálcio livre?",
+        "O cálcio tem número atômico 20: sua distribuição termina em 4s². Ele perde esses **2 elétrons** e forma o **cátion Ca²⁺**, divalente. Um cátion é atraído por cargas negativas: na fosfatidilserina, elas estão no **fosfato** (O⁻) e no **carboxilato** (COO⁻). Atração entre íons de cargas opostas é **interação iônica**. Resposta **C**.",
+        {"A": "O cálcio livre é divalente (Ca²⁺), e não monovalente; e o carboxilato também é aniônico.",
+         "B": "O cálcio livre é um cátion, e não um ânion; não seria atraído pelo amônio, que também é positivo.",
+         "D": "O cálcio livre é um íon; interage pela carga, e não formando ligação covalente com grupos sem carga.",
+         "E": "Um cátion não se liga a outro grupo catiônico: cargas iguais se repelem."},
+        "Quantos elétrons o cálcio (Z = 20) perde para ficar estável? Que carga ele fica tendo? Ele seria atraído por quais grupos da figura?",
+        recs("74"),
+        [cl(QUI, MAT, "Ligação iônica", "Ca²⁺ e grupos aniônicos"),
+         cl(BIO, MOL, "Aspectos bioquímicos das estruturas celulares", "Fosfolipídios de membrana")],
+        prof("74",
+             "prever a carga do cálcio e identificar os grupos aniônicos com os quais ele interage.",
+             "as cargas estão desenhadas na figura.",
+             "o aluno precisa fazer a distribuição eletrônica do cálcio e notar que há dois grupos negativos, e não só o fosfato.",
+             "A H18 pede relacionar propriedades físicas, químicas ou biológicas de produtos, sistemas ou procedimentos tecnológicos às finalidades a que se destinam; aqui o passo decisivo é ligar as cargas da molécula à interação com o cálcio."),
+        "Projete a estrutura e peça que os alunos circulem as cargas positivas e negativas e desenhem o íon Ca²⁺ onde ele seria atraído.",
+        "O cálcio participa da coagulação do sangue e da contração muscular; a fosfatidilserina exposta na membrana das plaquetas atua na coagulação.",
+        recsp("74"),
+        fontes("74")),
+    "75": mc(
+        "Um método de produção de biodiesel é a **transesterificação** do óleo de soja com metanol, em meio básico (NaOH ou KOH), que precisa ser feita sem água. O esquema mostra um triglicerídeo (glicerol ligado a três ácidos graxos, R₁, R₂ e R₃, por ligações éster) reagindo com 3 CH₃OH, com base e calor, e formando três ésteres metílicos (R–COOCH₃, o biodiesel) e glicerol.\n\nA pergunta: por que a água deve estar ausente da reação?",
+        "Com água e base forte presentes, os ésteres (do óleo e do biodiesel) sofrem **hidrólise básica**: a água quebra a ligação éster e forma o sal do ácido graxo, que é o **sabão**. Essa é a reação de **saponificação**. Ela consome o óleo, diminui o rendimento do biodiesel e forma uma pasta que atrapalha a separação dos produtos. Resposta **E**.",
+        {"A": "A reação ocorre com óleo e metanol líquidos; não se quer um meio sólido.",
+         "B": "O problema da água não é diluir a mistura, e sim reagir com os ésteres e formar sabão.",
+         "C": "A água não serve para manter o volume do óleo; ela reage com ele.",
+         "D": "A água não é retirada por causa da temperatura, e sim para evitar a hidrólise."},
+        "O que acontece quando se aquece óleo com uma base forte e água? Que produto se faz assim em casa?",
+        recs("75"),
+        [cl(QUI, QFON, "Biocombustíveis", "Produção de biodiesel"),
+         cl(QUI, QCAR, "Óleos e gorduras, sabões e detergentes sintéticos", "Saponificação")],
+        prof("75",
+             "reconhecer que água e base provocam a saponificação dos ésteres, competindo com a produção de biodiesel.",
+             "a fabricação caseira de sabão com óleo e soda é conhecida.",
+             "o aluno precisa ligar o esquema do biodiesel à reação de hidrólise, que não aparece na figura.",
+             "A H26 pede avaliar implicações sociais, ambientais e/ou econômicas na produção ou no consumo de recursos energéticos ou minerais, identificando transformações químicas ou de energia envolvidas nesses processos; aqui o passo decisivo é identificar a reação que atrapalha a produção."),
+        "Escreva lado a lado as equações da transesterificação e da saponificação e peça que os alunos apontem o que muda nos reagentes e nos produtos.",
+        "O Brasil mistura biodiesel ao diesel vendido nos postos, em porcentagem definida por lei e aumentada ao longo dos anos.",
+        recsp("75"),
+        fontes("75")),
+    "76": mc(
+        "Cadeia alimentar marinha: fitoplâncton → copépodos → sardinhas → atuns. Nessa cadeia são introduzidas águas-vivas, que comem copépodos (crustáceos do plâncton) e não servem de alimento a outros organismos da área. No mesmo período, há sobrepesca de sardinhas.\n\nA pergunta: que diminuição será observada?",
+        "As sardinhas sofrem dois golpes: a **sobrepesca** retira muitas delas, e as **águas-vivas** passam a disputar com elas os copépodos, seu alimento. Com menos sardinhas, os **atuns**, que se alimentam delas, ficam com menos comida, e sua **população diminui**. Resposta **B**.",
+        {"A": "Menos sardinhas significaria menos predadores de copépodos; a queda dos copépodos vem das águas-vivas, não da falta de sardinhas.",
+         "C": "Com menos copépodos, o fitoplâncton seria menos comido e tenderia a aumentar, e não a diminuir.",
+         "D": "A população de atuns não aumenta; ela diminui com a falta de sardinhas.",
+         "E": "Os copépodos não aumentam, pois são comidos pelas águas-vivas; e os atuns não os comem."},
+        "Do que se alimentam os atuns? O que acontece com esse alimento por causa das águas-vivas e da pesca?",
+        recs("76"),
+        [cl(BIO, ECO, "A comunidade biológica: teia alimentar, sucessão e comunidade clímax", "Efeito de espécie introduzida na cadeia"),
+         cl(BIO, ECO, "Exploração e uso de recursos naturais", "Sobrepesca")],
+        prof("76",
+             "prever o efeito em cadeia de uma espécie introduzida e da sobrepesca.",
+             "a ligação sardinha-atum está na cadeia desenhada.",
+             "o aluno precisa seguir os efeitos em mais de um nível e não confundir aumento com diminuição.",
+             "A H9 pede compreender a importância dos ciclos biogeoquímicos ou do fluxo energia para a vida, ou da ação de agentes ou fenômenos que podem causar alterações nesses processos; aqui o passo decisivo é acompanhar a alteração no fluxo de energia pela cadeia."),
+        "Desenhe a cadeia no quadro e, a cada mudança (águas-vivas, pesca), peça que os alunos indiquem com setas para cima ou para baixo o que acontece com cada população.",
+        "A sobrepesca e o aquecimento dos oceanos são apontados como causas do aumento de águas-vivas em várias regiões do mundo.",
+        recsp("76"),
+        fontes("76")),
+    "77": mc(
+        "Durante uma faxina, a mãe pediu ao filho que ajudasse a mudar um móvel de lugar. Para escapar, ele disse ter aprendido na escola que não conseguiria puxar o móvel: pela Terceira Lei de Newton, se ele puxar o móvel, o móvel o puxará de volta com a mesma força, e assim ele não conseguirá colocá-lo em movimento.\n\nA pergunta: que argumento a mãe usará para apontar o erro do garoto?",
+        "As forças de ação e reação têm o mesmo valor e sentidos opostos, mas **atuam em corpos diferentes**: o garoto puxa o **móvel**, e o móvel puxa o **garoto**. Por isso elas **não se anulam**. Para saber se o móvel se move, só contam as forças **sobre o móvel**: se o puxão do garoto vencer o atrito do chão, o móvel se desloca. Resposta **E**.",
+        {"A": "Chamar a força do garoto de \"ação\" não resolve nada: o nome não muda o fato de que as duas forças têm o mesmo valor.",
+         "B": "A força resultante sobre o móvel não é sempre nula; se o puxão vencer o atrito, ela é diferente de zero.",
+         "C": "As forças que o chão faz sobre o garoto não explicam se o móvel se move.",
+         "D": "Ação e reação têm sempre o mesmo valor; nenhuma é maior que a outra."},
+        "A força que o garoto faz atua sobre quem? E a força que o móvel faz atua sobre quem? Forças em corpos diferentes podem se anular?",
+        recs("77"),
+        [cl(FIS, MOV, "Leis de Newton", "Ação e reação em corpos diferentes"),
+         cl(FIS, MOV, "Diagramas de forças", "Forças sobre o móvel")],
+        prof("77",
+             "corrigir a ideia de que ação e reação se anulam.",
+             "a situação é do cotidiano e o erro do garoto é um engano comum.",
+             "D atrai quem acredita que a ação precisa ser maior que a reação para haver movimento.",
+             "A H3 pede confrontar interpretações científicas com interpretações baseadas no senso comum, ao longo do tempo ou em diferentes culturas; aqui o passo decisivo é desfazer a interpretação errada da Terceira Lei."),
+        "Peça que dois alunos de patins (ou sobre um piso liso) se empurrem e observem que os dois se movem. Desenhe as forças em cada um.",
+        "Foguetes e satélites se movimentam no espaço pelo mesmo princípio: os gases são empurrados para trás e empurram o foguete para a frente.",
+        recsp("77"),
+        fontes("77")),
+    "78": mc(
+        "Num experimento, coloca-se glicerina dentro de um tubo de vidro liso. Depois, parte do tubo é colocada num copo de vidro com glicerina, e a parte imersa do tubo fica invisível.\n\nA pergunta: por que esse fenômeno ocorre?",
+        "Só vemos um objeto transparente porque a luz **muda de direção** (refrata) e **reflete em parte** quando passa de um meio para outro. Isso acontece porque a luz tem velocidades diferentes nos dois meios. O vidro e a glicerina têm **índices de refração praticamente iguais**, ou seja, a **velocidade da luz é a mesma** nos dois. A luz atravessa a fronteira sem desviar nem refletir, e o tubo \"some\". Resposta **D**.",
+        {"A": "A intensidade da luz no vidro não explica por que o tubo some; o que importa é a passagem de um meio para o outro.",
+         "B": "A reflexão quase nula é consequência do fenômeno; a causa é a mesma velocidade da luz nos dois meios.",
+         "C": "A luz é transmitida para o tubo; é justamente por atravessá-lo sem desvio que ele fica invisível.",
+         "E": "Se a trajetória da luz mudasse, o tubo seria visível; ele some porque a trajetória não muda."},
+        "Por que conseguimos ver um copo de vidro transparente com água? O que acontece com a luz quando ela passa da água para o vidro?",
+        recs("78"),
+        [cl(FIS, ONDAS, "Reflexão e refração", "Índices de refração iguais"),
+         cl(FIS, ONDAS, "Ondas em diferentes meios de propagação", "Velocidade da luz em cada meio")],
+        prof("78",
+             "explicar a invisibilidade do vidro na glicerina pela igualdade das velocidades da luz.",
+             "o fenômeno é curioso e pode ser mostrado em sala.",
+             "B é uma consequência verdadeira do fenômeno e pode atrair; o aluno precisa escolher a causa.",
+             "A H22 pede compreender fenômenos decorrentes da interação entre a radiação e a matéria em suas manifestações em processos naturais ou tecnológicos, ou em suas implicações biológicas, sociais, econômicas ou ambientais; aqui o passo decisivo é relacionar a visibilidade à refração."),
+        "Mergulhe um tubo de ensaio (ou um copinho de vidro) em óleo de cozinha ou glicerina e mostre que ele quase some. Compare com a água.",
+        "Pesquisadores desenvolvem materiais com índice de refração controlado para lentes, fibras ópticas e telas.",
+        recsp("78"),
+        fontes("78")),
+    "79": mc(
+        "Texto da revista *Pesquisa Fapesp* (2012): pesquisadores produziram grafita magnética num forno com atmosfera controlada e alta temperatura. No forno são colocados grafita (carbono) em pó e um óxido metálico, como o CuO. O óxido é reduzido e a grafita é oxidada, o que cria pequenos defeitos que dão ao material a propriedade magnética. Dados: massas molares (g/mol): C = 12; O = 16; Cu = 64.\n\nA pergunta: com rendimento de 100%, 8 g de CuO produzirão que massa de CO₂?",
+        "**1. Equação:** o CuO perde o oxigênio (vira Cu) e o carbono ganha oxigênio (vira CO₂). Como cada CO₂ tem 2 oxigênios, são precisos 2 CuO: **2 CuO + C → 2 Cu + CO₂**.\n\n**2. Mols de CuO:** massa molar = 64 + 16 = 80 g/mol; 8 ÷ 80 = 0,1 mol.\n\n**3. Mols de CO₂:** 2 CuO formam 1 CO₂, então 0,1 ÷ 2 = 0,05 mol.\n\n**4. Massa de CO₂:** massa molar = 12 + 2 × 16 = 44 g/mol; 0,05 × 44 = **2,2 g**. Resposta **A**.",
+        {"B": "Dá 2,8 g quem considera a formação de CO (0,1 mol × 28 g/mol), e não de CO₂.",
+         "C": "Não corresponde à conta correta com a proporção 2 CuO : 1 CO₂.",
+         "D": "Dá 4,4 g quem esquece de balancear e usa a proporção 1 CuO : 1 CO₂.",
+         "E": "Não corresponde à conta correta com a proporção 2 CuO : 1 CO₂."},
+        "Escreva a equação e balanceie: quantos CuO são precisos para dar os 2 oxigênios de um CO₂?",
+        recs("79"),
+        [cl(QUI, QREP, "Cálculos estequiométricos", "Massa de CO₂ a partir de CuO"),
+         cl(QUI, QENE, "Reação de oxirredução", "Redução do CuO e oxidação da grafita")],
+        prof("79",
+             "escrever e balancear a equação de oxirredução e fazer o cálculo estequiométrico.",
+             "as massas molares são dadas e os números são redondos.",
+             "a equação não é dada: o aluno precisa montá-la e balanceá-la; D atrai quem pula o balanceamento.",
+             "A H8 pede identificar etapas em processos de obtenção, transformação, utilização ou reciclagem de recursos naturais, energéticos ou matérias-primas, considerando processos biológicos, químicos ou físicos neles envolvidos; aqui o passo decisivo é traduzir o processo descrito numa equação química."),
+        "Peça que os alunos escrevam a equação sem ajuda, depois comparem em duplas e só então façam a conta. Discuta o erro de não balancear.",
+        "Materiais à base de carbono, como o grafeno, continuam entre os mais pesquisados para eletrônica e sensores.",
+        recsp("79"),
+        fontes("79")),
+    "80": mc(
+        "Texto da revista *Pesquisa Fapesp* (2011): por manipulação genética, machos do mosquito *Aedes aegypti*, transmissor da dengue, criados em laboratório, receberam um gene modificado que produz uma proteína que **mata a prole** do seu cruzamento.\n\nA pergunta: por que, com essa técnica, os casos de dengue devem diminuir?",
+        "Os machos modificados são soltos e cruzam com fêmeas da natureza. Mas os filhotes desse cruzamento **morrem** por causa da proteína. Assim, os machos modificados **não deixam descendentes** (não têm sucesso reprodutivo), e as fêmeas que cruzaram com eles também não. A população de mosquitos diminui, e com ela a transmissão da dengue. Resposta **B**.",
+        {"A": "Os machos conseguem fecundar as fêmeas; o que acontece é que a prole morre.",
+         "C": "O gene não impede a infecção do mosquito pelo vírus; ele mata a prole.",
+         "D": "A técnica não cria mosquitos imunes; ela reduz o número de mosquitos.",
+         "E": "Como a prole morre, os machos modificados não se multiplicam ao longo das gerações."},
+        "O macho modificado consegue cruzar com a fêmea? E o que acontece com os filhotes?",
+        recs("80"),
+        [cl(BIO, MOL, "Aplicações de biotecnologia na produção de alimentos, fármacos e componentes biológicos", "Mosquito transgênico"),
+         cl(BIO, SAUDE, "Principais doenças que afetam a população brasileira: caracterização, prevenção e profilaxia", "Controle do vetor da dengue")],
+        prof("80",
+             "relacionar a morte da prole ao fracasso reprodutivo dos machos e à redução do vetor.",
+             "o texto diz claramente que a proteína mata a prole.",
+             "A atrai quem confunde fecundar com deixar descendentes.",
+             "A H29 pede interpretar experimentos ou técnicas que utilizam seres vivos, analisando implicações para o ambiente, a saúde, a produção de alimentos, matérias primas ou produtos industriais; aqui o passo decisivo é prever o efeito da técnica na população de mosquitos."),
+        "Discuta com a turma outras formas de controle do *Aedes*, como a bactéria *Wolbachia* e a eliminação de criadouros, e compare vantagens e limites de cada uma.",
+        "Mosquitos com a bactéria *Wolbachia*, que reduz a transmissão do vírus, têm sido soltos em cidades brasileiras como estratégia contra a dengue.",
+        recsp("80"),
+        fontes("80")),
+}
+
+salvar(PROVA, F)

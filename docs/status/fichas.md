@@ -291,8 +291,15 @@
   de conhecimento geral, sem busca (ABS obrigatório desde 2014, depósito nuclear na Finlândia, colecistectomia no SUS,
   termelétricas e conta de luz, roteador 2,4 GHz): conferir na revisão. Verificador: 5819 fichas, 0 erro.
   Manutenção: 586 antes, 586 depois.
-- **Próximo lote exato:** 2012 reaplicação D1, lote 8 (Q71-80, Ciências da Natureza), arquivo
-  `scripts/fichas_enem/r2012rea_D1_lote08_Q071_080.py` (import: BIO, FIS, QUI; tópicos de CN válidos em
+- **2012 reaplicação D1, lote 8 (Q71-80), feito em 26/12:** `scripts/fichas_enem/r2012rea_D1_lote08_Q071_080.py`. Descomplica
+  pelo firecrawl (10 créditos); letras iguais ao gabarito (E E D C E B E D A B). Figuras vistas e descritas: quadros do
+  aquecedor solar (Q72), estrutura da fosfatidilserina (Q74), esquema do biodiesel (Q75). Contas conferidas em python:
+  Q73 (5,2 × 10⁵ km; C = divisão invertida; E = produto de tudo; A e B sem erro típico identificado) e Q79 (2,2 g;
+  B = CO; D = sem balancear; C e E sem erro típico). Atualidades de conhecimento geral, sem busca (biodiesel no diesel,
+  Wolbachia, águas-vivas e sobrepesca): conferir na revisão. Verificador: 5829 fichas, 0 erro. Manutenção: 586 antes,
+  586 depois.
+- **Próximo lote exato:** 2012 reaplicação D1, lote 9 (Q81-90, Ciências da Natureza, último do dia 1), arquivo
+  `scripts/fichas_enem/r2012rea_D1_lote09_Q081_090.py` (import: BIO, FIS, QUI; tópicos de CN válidos em
   `data/enem/taxonomia.json`, área CN).
 - **Questões com dúvida (2013 reaplicação D1):**
   - Q59: a página do Descomplica diz B no texto e 288/A no dado estruturado; a conta refeita dá B (gabarito).
