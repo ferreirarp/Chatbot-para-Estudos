@@ -558,3 +558,19 @@ Roberta decidiu importar (26/12). Contexto: `docs/status/listas/aplicacoes_2016_
     `2020_GB_digital_D1_CD<n>_ingles.pdf`, `2020_PV_digital_D1_CD<n>_espanhol.pdf`, `2020_GB_digital_D1_CD<n>_espanhol.pdf`.
   - D2, cadernos 5 a 8, um arquivo só: `2020_PV_digital_D2_CD<n>.pdf` e `2020_GB_digital_D2_CD<n>.pdf`.
   - Sem versão ampliada na digital. A cor de cada caderno ainda não foi conferida (etapa 2, dicionário/ITENS_PROVA).
+- **Etapa 2 (26/12, só leitura; ITENS_PROVA 2020 e amostra de 1.740 candidatos da digital, no cache, fora do git):**
+  - **Cores** (lidas nos gabaritos digitais): D1 CD1 azul, CD2 amarelo, CD3 branco, CD4 rosa; D2 CD5 amarelo, CD6 cinza,
+    CD7 azul, CD8 rosa. Cadernos a usar: **D1 CD1 e D2 CD7 (azuis)**, como na regular. Códigos azuis: CH 687, LC 691,
+    MT 695, CN 699. Posições como na regular: LC 1-45, CH 46-90, CN 91-135, MT 136-180.
+  - **LC digital tem duas ordens** (`TP_VERSAO_DIGITAL` 0 = inglês, 1 = espanhol): cada versão tem 45 linhas (5 da
+    língua + 40 comuns) e as 40 comuns estão em posições diferentes (no 691, só 3 de 40 na mesma posição). O script
+    atual guarda as linhas por posição e uma versão sobrescreveria a outra.
+  - **Candidatos:** o arquivo não tem `TP_VERSAO_DIGITAL`; a versão é a da língua (`TP_LINGUA` 0 → versão 0, 1 → versão
+    1; conferido pelo `TX_GABARITO_LC` em 1.710 de 1.710). O vetor de LC tem 50 posições: inglês 1-5, espanhol 1-5
+    ("99999" na não escolhida) e as 40 comuns na ordem da versão do candidato.
+  - **Escala:** a da regular 2020 reproduz as notas da digital nas 4 áreas (CH 1.698, LC 1.702, MT 1.600, CN 1.600
+    candidatos; erro máximo 0,053; nenhum acima de 1 ponto). Pode ser reaproveitada como está.
+  - Itens anulados: MT item 14444 ("X", nas 4 cores); LC item 43033 "Anulado pela TRI" (gabarito E, fora da nota).
+  - Gabarito em PDF: `ler_gabarito` lê o D1 CD1 inglês (90 respostas, sem separação por língua, porque o arquivo só tem
+    uma) e o D2 CD7 (91 entradas: há 1 número a mais lido do texto; conferir na etapa 3).
+  - Nenhum item da digital aparece em outra prova de 2020: as 185 questões novas conferem com o pedido.
