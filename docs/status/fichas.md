@@ -329,8 +329,15 @@
   monitoramento indígena com drones, projeção de idosos do IBGE, álbum "30" de Adele em 2021, Chagall/Vitebsk/MoMA,
   relógios que medem frequência cardíaca, "delivery"/"home office" na pandemia): conferir na revisão.
   Verificador: 5864 fichas, 0 erro. Manutenção: 586 antes, 586 depois.
-- **Próximo lote exato:** 2012 reaplicação D2, lote 3 (Q111-120), arquivo
-  `scripts/fichas_enem/r2012rea_D2_lote03_Q111_120.py` (modelo: lote 2; finais em
+- **2012 reaplicação D2, lote 3 (Q111-120), feito em 26/12:** `scripts/fichas_enem/r2012rea_D2_lote03_Q111_120.py`.
+  Descomplica pelo firecrawl (10 créditos); letras iguais ao gabarito (A A C E C C B E A D). Figuras vistas e descritas
+  (notícia de Saturno com linhas numeradas, charge da placa com garrafa, "Futebol" de Leirner e "Superhomens" de
+  Gerchman, gráfico de troca de marcas, anúncio do Ministério do Turismo). Atualidades de conhecimento geral, sem
+  busca (Cassini até 2017, Lei Seca 2008/2012, Copa de 2014, Lei Brasileira de Inclusão 2015, fórmula infantil do SUS
+  para filhos de mães com HIV, Twitter com 280 caracteres em 2017 e nome X em 2023, relatórios da ONU sobre perda de
+  espécies): conferir na revisão. Verificador: 5874 fichas, 0 erro. Manutenção: 586 antes, 586 depois.
+- **Próximo lote exato:** 2012 reaplicação D2, lote 4 (Q121-130), arquivo
+  `scripts/fichas_enem/r2012rea_D2_lote04_Q121_130.py` (modelo: lote 3; finais em
   `docs/status/listas/descomplica_2012rea_D2.txt`).
 - **Questões com dúvida (2013 reaplicação D1):**
   - Q59: a página do Descomplica diz B no texto e 288/A no dado estruturado; a conta refeita dá B (gabarito).
