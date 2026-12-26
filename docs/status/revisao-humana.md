@@ -56,8 +56,8 @@ prova; só muda se mudar a lista de apontadas ou uma sorteada for excluída); 3.
   figuras. Nada publicado. Verificador: mesma lista de antes.
 - **Decisões recebidas (7 de 7 obrigatórias, 26/12):** em `docs/revisao-humana/2013.json`. Aprovadas: Q009, Q089, Q046, Q068,
   Q065, Q053. Q039 com "problema", nota "corrigido": texto gravado em `edicoes.json` como ela enviou, banco gerado de novo.
-  **A confirmar com ela:** a correção tirou o fim da referência, que está no PDF ("Rio de Janeiro: Bom Texto; Letras &
-  Expressões, 2001."). As 83 opcionais não têm decisão. Verificador: 585 antes e depois. Nada publicado.
+  **Decisão da Roberta (26/12): deixar como ela enviou**, sem o fim da referência que está no PDF ("Rio de Janeiro: Bom
+  Texto; Letras & Expressões, 2001."); não devolver nem perguntar de novo. As 83 opcionais não têm decisão. Verificador: 585 antes e depois. Nada publicado.
 - O banco gerado em 26/12 também recebeu as fichas de 2012 regular D1 Q1-80, que já estavam no branch.
 - "Os netos de teus mulatos" é a **D2 Q099**, não está no D1. Dois versos colados nela e dois partidos na D1 Q019: pedido à back em
   `problemas-front-back.md` (23/12). Depois do conserto, gerar de novo a página da prova que mudou.
