@@ -59,12 +59,14 @@ com "_sublinhar_"/"*grifar*" literais da 2016 2ª apl. D2 Q121 no pedido do subs
    Aplicar em `edicoes.json`: Q157 gabarito A -> **D**; Q158 gabarito D -> **A**. Habilidade/TRI: como no pedido 8,
    conferir e perguntar à Roberta antes de mudar. Ao aplicar, marcar "pronto" aqui. Sugestão: conferir pela conta as
    Q161-Q180 desta prova, caso haja mais pares trocados.
-10. **AGUARDA DECISÃO DA ROBERTA** Pedido da sessão de fichas (26/12): 2012 2ª apl. D2 **Q167** e **Q168**, terceiro par
+10. **A FAZER: Roberta decidiu (26/12) trocar o gabarito da Q167 para D e o da Q168 para E.** Pedido da sessão de fichas (26/12): 2012 2ª apl. D2 **Q167** e **Q168**, terceiro par
    vizinho trocado (como os pedidos 8 e 9). Banco = gabarito oficial: Q167 **E**, Q168 **D**. Mas na dobradura da Q167
    NC = NA = ND e MB = MA = MD, então os isósceles garantidos são CND e DMB = **D** (NDM só seria isósceles se AN = AM);
    e o gráfico da Q168 é uma reta que cai de 8 di (10 anos) a 0 (60 anos): C = −0,16T + 9,6 = **E**. O Descomplica diz D e E.
    Habilidades também parecem trocadas (Q167 H20 "gráfico cartesiano" combina com a Q168; Q168 H7 "figuras" com a
    Q167). Nas Q161-166, Q169 e Q170, conta, banco e Descomplica concordam.
+   Aplicar em `edicoes.json`: Q167 gabarito E -> **D**; Q168 gabarito D -> **E**. Habilidade/TRI: como nos pedidos 8 e 9,
+   conferir e perguntar à Roberta antes de mudar. Ao aplicar, marcar "pronto" aqui.
 
 **Próximo passo exato:** `git pull` e seguir o item 4 (2010): **partes 1, 2 e 3 feitas em 22/12** (2010 reconferido inteiro; não liberado:
 depende da revisão e do sim da Roberta). **2016 2ª aplicação** (pedido da download, 22/12): **1º e 2º dias conferidos e LIBERADA em 22/12** (decisão da Roberta: liberar já, antes da revisão dela; publicar continua dependendo da revisão e do sim). PDFs: `P2_02_AMARELO_CH_CN_2016_REG.pdf`
