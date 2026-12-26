@@ -101,14 +101,19 @@ a{color:var(--accent)}
 #brinde{position:fixed;left:50%;top:64px;transform:translateX(-50%);background:var(--ink);color:var(--bg);border-radius:12px;padding:8px 18px;display:flex;gap:12px;align-items:center;z-index:9;max-width:92vw}
 #brinde button{background:none;border:0;color:inherit;text-decoration:underline;padding:4px}
 @media(max-width:860px){
-  .meio{grid-template-columns:minmax(0,1fr)}
+  /* janela estreita (página aberta ao lado do chat): as duas lado a lado, ou uma só pelos botões */
+  .meio.ver-questao,.meio.ver-prova{grid-template-columns:minmax(0,1fr)}
   .abas{display:flex;gap:6px;width:100%}.abas button{flex:1}
   .meio.ver-questao #prova,.meio.ver-prova #questao{display:none}
-  #prova{border:0}#questao{padding:16px}.passo{padding:24px 20px}
+  #prova{padding:6px}#questao{padding:16px}.passo{padding:24px 20px}
   .pe{gap:8px;padding:8px 12px}.topo{padding:6px 12px}
   .pe .anota{flex-basis:100%}.pe .linha{display:grid;grid-template-columns:1fr 1fr;width:100%;gap:6px}
   .pe .linha button{padding:6px 8px;font-size:.9rem}
   .chips{scrollbar-width:none}
+}
+@media(max-width:560px){                     /* celular: questão em cima, prova embaixo; cada uma rola sozinha */
+  .meio.ver-juntas{grid-template-columns:minmax(0,1fr);grid-template-rows:minmax(0,1fr) minmax(0,1fr)}
+  #prova{border:0}.ver-juntas #prova{border-top:3px solid var(--accent)}
 }
 /*REGRAS_CSS*/
 /* referências maiores e na cor do texto: é nelas que mais importa ver negrito e itálico */
@@ -457,7 +462,8 @@ async function mostrarQuestao(id, ed) {
     const pags = await paginasDe(QA);
     if (minha !== vez) return;
     const pdf = QA.P.pdf ? `<a href="${esc(QA.P.pdf)}" target="_blank" rel="noopener">Abrir o PDF do INEP</a>` : "";
-    $("prova").innerHTML = pags.map((p) => `<div class="pag"><img src="${p.src}" alt="Página ${p.n} da prova" title="Clique para ampliar">${p.altura != null
+    const zoom = innerWidth <= 860 ? " grande" : "";      // em janela estreita a página inteira fica ilegível: já abre ampliada
+    $("prova").innerHTML = pags.map((p) => `<div class="pag${zoom}" data-coluna="${p.coluna || 0}"><img src="${p.src}" alt="Página ${p.n} da prova" title="Clique para ampliar">${p.altura != null
       ? `<span class="marca" style="top:${100 * p.altura}%;left:${p.coluna ? 50 : 2}%">${esc(nome(QA.info))}</span>` : ""}</div>`).join("")
       + `<p class="peq mudo">${pags.length ? "Clique na página para ampliar. " : QA.P.pdf ? "Não achei a página desta questão. " : "Questão de autoria: não tem prova em PDF. "}${pdf}</p>`;
     irParaQuestaoNaProva();
@@ -469,10 +475,15 @@ async function irParaQuestaoNaProva() {      // rola a prova até o cabeçalho d
   const m = $("prova")?.querySelector(".marca");
   if (!m) return;
   await m.parentNode.querySelector("img").decode().catch(() => {});
-  $("prova").scrollTop = m.parentNode.offsetTop - $("prova").offsetTop + m.offsetTop - 60;
+  const pag = m.parentNode;
+  $("prova").scrollTop = pag.offsetTop - $("prova").offsetTop + m.offsetTop - 60;
+  $("prova").scrollLeft = pag.dataset.coluna === "1" ? pag.offsetWidth / 2 : 0;      // só faz diferença com a página ampliada
 }
-const ABAS = `<div class="abas"><button data-acao="aba" data-aba="questao" class="ligado">Questão</button><button data-acao="aba" data-aba="prova">Página da prova</button></div>`;
-const MEIO = `<div class="meio ver-questao" id="meio"><div id="questao" tabindex="0" aria-label="Questão"></div><div id="prova" tabindex="0" aria-label="Página da prova"></div></div>`;
+// Só aparecem em janela estreita; a escolha vale para as próximas questões
+let aba = "juntas";
+const abas = () => `<div class="abas">${[["juntas", "As duas"], ["questao", "Questão"], ["prova", "Prova"]].map(([v, t]) =>
+  `<button data-acao="aba" data-aba="${v}" class="${v === aba ? "ligado" : ""}">${t}</button>`).join("")}</div>`;
+const meio = () => `<div class="meio ver-${aba}" id="meio"><div id="questao" tabindex="0" aria-label="Questão"></div><div id="prova" tabindex="0" aria-label="Página da prova"></div></div>`;
 
 // ================================================================ Tela 2: lote
 let L = null;                                // lote aberto (cópia de trabalho)
@@ -488,8 +499,8 @@ function telaLote() {
   const prob = L.problema && DB.problemas[L.problema];
   raiz.innerHTML = `<div class="tela"><div class="topo"><button class="leve" data-acao="inicio">Início</button>
       <b>${i + 1} de ${n}</b><div class="barra"><i style="width:${100 * (i + 1) / n}%"></i></div><span id="estado"></span>
-      ${prob ? `<div class="peq" style="width:100%">Conferindo: <b>${esc(prob.texto.slice(0, 140))}</b></div>` : ""}${ABAS}</div>
-    ${MEIO}
+      ${prob ? `<div class="peq" style="width:100%">Conferindo: <b>${esc(prob.texto.slice(0, 140))}</b></div>` : ""}${abas()}</div>
+    ${meio()}
     <div class="pe"><div class="anota"><div class="chips" id="chips"></div>
       <textarea id="rascunho" rows="1" aria-label="Problema geral" placeholder="Notou um problema que deve se repetir? Escreva aqui.">${esc(L.rascunho)}</textarea></div>
       <div class="linha"><button data-acao="problema">Guardar problema</button><button data-acao="separar" id="separar"></button>
@@ -556,8 +567,8 @@ function telaFundo(id) {
   raiz.innerHTML = `<div class="tela"><div class="topo"><button class="leve" data-acao="inicio">Início</button>
       <select id="filtro" aria-label="Quais questões"><option value="separadas">Separadas por você (${separadas().length})</option><option value="avisos">Com aviso automático (${comAviso().length})</option>
         ${IND.provas.map((p) => `<option value="${esc(p.prova)}">${esc(p.nome)}</option>`).join("")}</select>
-      <select id="lista" aria-label="Questão"></select><span id="estado" style="margin-left:auto"></span>${ABAS}</div>
-    ${MEIO}
+      <select id="lista" aria-label="Questão"></select><span id="estado" style="margin-left:auto"></span>${abas()}</div>
+    ${meio()}
     <div class="pe"><div class="anota"><textarea id="nota" rows="1" aria-label="Nota desta questão" placeholder="Nota sobre esta questão (opcional)"></textarea></div>
       <div class="linha"><button data-acao="decidir" data-v="aprovado" id="aprovado">Aprovar</button><button data-acao="decidir" data-v="problema" id="problema">Tem problema</button>
       <button data-acao="excluir" id="excluir">Excluir questão</button><button data-acao="passo" data-n="-1" id="ant">Anterior</button><button class="forte" data-acao="passo" data-n="1" id="prox">Próxima</button></div></div></div>`;
@@ -620,9 +631,10 @@ const ACOES = {
     brinde("Problema apagado.", () => { mudarProblema(id, {situacao: "aberto"}); if (tela === "inicio") telaInicio(); });
   },
   aba: (b) => {
-    $("meio").className = "meio ver-" + b.dataset.aba;
+    aba = b.dataset.aba;
+    $("meio").className = "meio ver-" + aba;
     document.querySelectorAll(".abas button").forEach((x) => { x.className = x === b ? "ligado" : ""; });
-    if (b.dataset.aba === "prova") irParaQuestaoNaProva();
+    if (aba !== "questao") irParaQuestaoNaProva();
   },
   // --- lote
   problema: () => { if (podeGravar()) guardarProblema(); },
@@ -682,7 +694,7 @@ const ACOES = {
 document.addEventListener("click", (e) => {
   const b = e.target.closest("[data-acao]");
   if (b) return ACOES[b.dataset.acao](b);
-  if (e.target.matches(".pag img")) e.target.parentNode.classList.toggle("grande");
+  if (e.target.matches(".pag img")) { e.target.parentNode.classList.toggle("grande"); irParaQuestaoNaProva(); }
 });
 document.addEventListener("change", (e) => {
   if (e.target.id === "lista") abrirFundo(e.target.value);

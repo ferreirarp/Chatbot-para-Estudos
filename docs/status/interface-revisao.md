@@ -10,6 +10,8 @@ Slug: `2d808deb-11af-4c66-af54-6bdd2a8b4583`. No ar desde 26/12/2026: 2013 regul
 - **Olhar a fundo**: as que ela separou, as com aviso automático ou a prova inteira. Aprovar, apontar problema, corrigir texto e
   comentário, marcar borda errada.
 - Tudo fica guardado no banco de dados da própria página. Ela não baixa nem anexa nada.
+- **Questão e página escaneada sempre juntas (pedido dela, 26/12):** lado a lado; até 860 px a prova já abre ampliada na coluna da questão e há os
+  botões "As duas", "Questão" e "Prova"; até 560 px (celular), questão em cima e prova embaixo.
 - **Fonte (pedido dela, 26/12):** Open Sans, com negrito e itálico verdadeiros, e referências maiores e na cor do texto. Só nesta página;
   `questoes.html` segue com Source Serif 4, carregada sem o itálico verdadeiro (o navegador inclina as letras) e com seminegrito.
 
@@ -69,7 +71,9 @@ corrigir, borda errada, aprovar; as 7 aprovadas do D1 aparecem; celular (390 px)
 - `gerar` também testado com 2009 D2, 2020 D1 e D2, 2023 D1 e as autorais.
 - Na página real: arquivos no ar e banco de dados gravando e lendo pelas ferramentas do Claude.
 
-**Não testado:** abrir a página real no claude.ai com a conta dela (daqui não há login), nem a gravação feita por ela lá dentro; botão "Copiar o pedido".
+- A gravação com a conta dela funciona: em 26/12 o primeiro lote dela apareceu no banco de dados da página.
+
+**Não testado:** botão "Copiar o pedido" na página real.
 
 ## Verificador
 586 pendências no fim. Antes, o último número anotado era 585 (`revisao-humana.md`), de antes de juntar o trabalho das outras sessões;
