@@ -276,8 +276,16 @@
   Q49 (circuitos) e Q50 (polímeros). Atualidades de conhecimento geral, sem busca (reserva Chico Mendes, Lei Seca
   2008, "lista suja", tomadas de três pinos desde 2011, etanol de milho no MT, OLED): conferir na revisão.
   Verificador: 5799 fichas, 0 erro. Manutenção: 586 antes, 586 depois.
-- **Próximo lote exato:** 2012 reaplicação D1, lote 6 (Q51-60, Ciências da Natureza), arquivo
-  `scripts/fichas_enem/r2012rea_D1_lote06_Q051_060.py` (import: BIO, FIS, QUI; tópicos de CN válidos em
+- **2012 reaplicação D1, lote 6 (Q51-60), feito em 26/12:** `scripts/fichas_enem/r2012rea_D1_lote06_Q051_060.py`. Descomplica
+  pelo firecrawl (10 créditos); letras iguais ao gabarito (B C C E B C D E C B). Figuras vistas e descritas: tabela de
+  cafeína (Q53), cadeia milho-gafanhoto-sapo-cobra-gavião (Q54), penetração da luz na pele (Q55), fórmula do PET
+  (Q59) e eletroforese de paternidade (Q60, bandas transcritas no enunciado). Q59: conta conferida em python
+  (8 H por monômero, 4 H2; 20,8 mol; 973 K; 48,9 L). Distratores A e B da Q59 explicados por erros reais de conta
+  (12 L e 35 L); D e E sem erro típico identificado. Atualidades de conhecimento geral, sem busca (Mendel redescoberto
+  em 1900, DDT proibido no Brasil, terapia fotodinâmica no SUS, golfo do México 2010, chuveiro na conta de luz):
+  conferir na revisão. Verificador: 5809 fichas, 0 erro. Manutenção: 586 antes, 586 depois.
+- **Próximo lote exato:** 2012 reaplicação D1, lote 7 (Q61-70, Ciências da Natureza), arquivo
+  `scripts/fichas_enem/r2012rea_D1_lote07_Q061_070.py` (import: BIO, FIS, QUI; tópicos de CN válidos em
   `data/enem/taxonomia.json`, área CN).
 - **Questões com dúvida (2013 reaplicação D1):**
   - Q59: a página do Descomplica diz B no texto e 288/A no dado estruturado; a conta refeita dá B (gabarito).
