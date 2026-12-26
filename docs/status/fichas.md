@@ -322,8 +322,15 @@
   "pretuguês" de Lélia Gonzalez, lei espanhola de 2015 para sefarditas, Guiné Equatorial na CPLP em 2014, desemprego
   na Espanha após 2008, T-MEC em 2020, samba de roda na Unesco, esportes na BNCC, mesóclises de Temer): conferir na
   revisão. Verificador: 5854 fichas, 0 erro. Manutenção: 586 antes, 586 depois.
-- **Próximo lote exato:** 2012 reaplicação D2, lote 2 (Q101-110), arquivo
-  `scripts/fichas_enem/r2012rea_D2_lote02_Q101_110.py` (modelo: este lote 1; finais em
+- **2012 reaplicação D2, lote 2 (Q101-110), feito em 26/12:** `scripts/fichas_enem/r2012rea_D2_lote02_Q101_110.py`.
+  Descomplica pelo firecrawl (10 créditos); letras iguais ao gabarito (A E D A B B D B B E). Figuras vistas e descritas
+  (tira do "vosmecê", gráfico de habilidades por idade, "Eu e a aldeia" de Chagall, classificado de imóvel); as
+  outras são recortes de texto. Atualidades de conhecimento geral, sem busca (Década das Línguas Indígenas 2022-2032,
+  monitoramento indígena com drones, projeção de idosos do IBGE, álbum "30" de Adele em 2021, Chagall/Vitebsk/MoMA,
+  relógios que medem frequência cardíaca, "delivery"/"home office" na pandemia): conferir na revisão.
+  Verificador: 5864 fichas, 0 erro. Manutenção: 586 antes, 586 depois.
+- **Próximo lote exato:** 2012 reaplicação D2, lote 3 (Q111-120), arquivo
+  `scripts/fichas_enem/r2012rea_D2_lote03_Q111_120.py` (modelo: lote 2; finais em
   `docs/status/listas/descomplica_2012rea_D2.txt`).
 - **Questões com dúvida (2013 reaplicação D1):**
   - Q59: a página do Descomplica diz B no texto e 288/A no dado estruturado; a conta refeita dá B (gabarito).
