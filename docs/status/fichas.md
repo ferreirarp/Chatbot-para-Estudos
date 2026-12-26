@@ -376,7 +376,7 @@
   40 peças; Q159 13 500 cm², R$ 27; Q160 triângulo equilátero). **Q159:** o Descomplica diz A (só a área lateral); a
   conta dá B (oficial): página fora dos recursos, `sem_letra`, nota ao professor; a ficha fica sem recurso de resolução
   para o aluno. **Q157 e Q158 sem ficha:** gabarito oficial (A e D) contra a leitura do gráfico e a conta (D e A), como
-  o Descomplica; pedido 9 em `correcao.md`, aguardando decisão da Roberta. Atualidades de conhecimento geral, sem
+  o Descomplica; pedido 9 em `correcao.md`: **Roberta decidiu (26/12) trocar para D e A**; falta a correção aplicar. Atualidades de conhecimento geral, sem
   busca (E30 desde 2025, miniaturas 1:43, IDH criado em 1990 pelo PNUD, cores da coleta seletiva, Tales): conferir na
   revisão. Verificador: 5910 fichas, 0 erro. Manutenção: 586 antes e depois. **71 de 95.**
 - **Pendente nesta prova (2):** Q157 e Q158, depois do pedido 9 (arquivo `r2012rea_D2_lote07b_Q157_158.py`).
