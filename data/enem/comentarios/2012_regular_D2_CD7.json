@@ -2858,5 +2858,525 @@
    "https://descomplica.com.br/gabarito-enem/questoes/2012/segundo-dia/arthur-deseja-comprar-um-terreno-de-cleber-que-lhe-oferece-seguintes-possibilidades-de-pagamento/",
    "https://descomplica.com.br/gabarito-enem/questoes/2012/"
   ]
+ },
+ "141": {
+  "enunciado": "Um forro retangular de tecido mede **5** de comprimento e **3** de largura. Depois da primeira lavagem, ele encolhe **x** no comprimento e **y** na largura, sem mudar de formato. A figura mostra o retângulo com uma faixa vertical de largura x à direita e uma faixa horizontal de altura y embaixo; as duas se cruzam num pequeno retângulo x por y no canto. A área depois da lavagem é **(5 − x)(3 − y)**.\n\nA pergunta: que expressão representa a área perdida?\n\nA) 2xy\nB) 15 − 3x\nC) 15 − 5y\nD) −5y − 3x\nE) 5y + 3x − xy",
+  "correta": "Área perdida = área original − área depois da lavagem.\n\n- Área original: 5 × 3 = **15**.\n- Área depois: (5 − x)(3 − y) = 15 − 5y − 3x + xy.\n- Área perdida: 15 − (15 − 5y − 3x + xy) = **5y + 3x − xy**.\n\nNa figura: a faixa de baixo tem área 5y, a da direita 3x, mas o quadradinho do canto (xy) foi contado duas vezes, por isso se subtrai xy. Resposta **E**.",
+  "distratores": {
+   "A": "2xy não usa as medidas do forro e não representa as faixas perdidas.",
+   "B": "Seria a área restante se só o comprimento encolhesse, e não a área perdida.",
+   "C": "Seria a área restante se só a largura encolhesse.",
+   "D": "Dá um valor negativo; uma área perdida não pode ser negativa. Também falta o termo xy."
+  },
+  "dica": "Calcule a área antes (5 × 3) e subtraia a área depois. Cuidado com o sinal ao tirar os parênteses.",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 141 da prova azul do 2º dia do ENEM 2012 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2012/segundo-dia/um-forro-retangular-de-tecido-traz-em-sua-etiqueta-informacao-de-que-encolhera-apos-primeira/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos algébricos",
+    "topico": "equações e inequações",
+    "subtopico": "Produto de binômios e área"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos geométricos",
+    "topico": "comprimentos, áreas e volumes",
+    "subtopico": "Área do retângulo"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** escrever a área perdida como diferença entre a área original e a área depois da lavagem.\n\n**O que facilita:** a figura mostra as faixas perdidas e ajuda a conferir a expressão.\n\n**O que dificulta:** o aluno erra se esquecer de subtrair o quadradinho xy contado duas vezes, ou se errar o sinal ao abrir os parênteses (D).\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H19 de Matemática e suas Tecnologias (identificar representações algébricas que expressem a relação entre grandezas).\n\n**Habilidade na questão:** A H19 pede identificar representações algébricas que expressem a relação entre grandezas; aqui o passo decisivo é traduzir \"área perdida\" em uma subtração de áreas.",
+   "em_sala": "Recorte um retângulo de papel 5 × 3, corte as duas faixas e mostre aos alunos o quadradinho do canto, que pertence às duas faixas.",
+   "atualidades": "Muitas etiquetas de roupa trazem o aviso de que a peça pode encolher na lavagem, principalmente as de algodão.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 141 da prova azul do 2º dia do ENEM 2012 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2012/segundo-dia/um-forro-retangular-de-tecido-traz-em-sua-etiqueta-informacao-de-que-encolhera-apos-primeira/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2012/segundo-dia/um-forro-retangular-de-tecido-traz-em-sua-etiqueta-informacao-de-que-encolhera-apos-primeira/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2012/"
+  ]
+ },
+ "142": {
+  "enunciado": "Regra para a capacidade mínima de um ar-condicionado, em ambiente sem sol:\n\n- **600 BTU/h por m²**, para até duas pessoas;\n- **+600 BTU/h** para cada pessoa a mais;\n- **+600 BTU/h** para cada aparelho eletroeletrônico ligado.\n\nA sala mede **4 m × 5 m**, terá **quatro pessoas** e uma **televisão** ligada.\n\nA pergunta: qual deve ser a capacidade mínima do aparelho?\n\nA) 12 000\nB) 12 600\nC) 13 200\nD) 13 800\nE) 15 000",
+  "correta": "- Área: 4 × 5 = 20 m² → 20 × 600 = **12 000 BTU/h**.\n- Pessoas: a regra já cobre duas; há **duas a mais** → 2 × 600 = **1 200**.\n- Televisão: **600**.\n\nTotal: 12 000 + 1 200 + 600 = **13 800 BTU/h**. Resposta **D**.",
+  "distratores": {
+   "A": "Considera só a área da sala, sem as pessoas a mais e a televisão.",
+   "B": "Soma só a televisão à área, esquecendo as pessoas a mais.",
+   "C": "Esquece a televisão, ou soma só uma pessoa a mais.",
+   "E": "Conta as quatro pessoas como adicionais (4 × 600) e ainda a televisão, mas a regra já inclui duas pessoas."
+  },
+  "dica": "A regra dos 600 por m² já vale para quantas pessoas? Quantas pessoas a mais há na sala?",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 142 da prova azul do 2º dia do ENEM 2012 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2012/segundo-dia/capacidade-minima-em-btuh-de-um-aparelho-de-ar-condicionado-para-ambientes-sem-exposicao/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "operações em conjuntos numéricos (naturais, inteiros, racionais e reais)",
+    "subtopico": "Cálculo com regras de acréscimo"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos geométricos",
+    "topico": "comprimentos, áreas e volumes",
+    "subtopico": "Área do retângulo"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** aplicar as três regras de cálculo e somar os acréscimos.\n\n**O que facilita:** as contas são simples (multiplicações por 600).\n\n**O que dificulta:** o aluno erra se contar as quatro pessoas como adicionais (E) ou esquecer um dos acréscimos (B, C).\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H12 de Matemática e suas Tecnologias (resolver situação-problema que envolva medidas de grandezas).\n\n**Habilidade na questão:** A H12 pede resolver situação-problema que envolva medidas de grandezas; aqui o passo decisivo é ler com atenção a regra das pessoas (\"até duas\").",
+   "em_sala": "Peça que os alunos meçam a sala de aula e calculem a capacidade do ar-condicionado com a mesma regra, contando alunos e aparelhos.",
+   "atualidades": "BTU (British Thermal Unit) é uma unidade inglesa de energia; BTU/h mede quanto calor o aparelho retira por hora.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 142 da prova azul do 2º dia do ENEM 2012 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2012/segundo-dia/capacidade-minima-em-btuh-de-um-aparelho-de-ar-condicionado-para-ambientes-sem-exposicao/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2012/segundo-dia/capacidade-minima-em-btuh-de-um-aparelho-de-ar-condicionado-para-ambientes-sem-exposicao/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2012/"
+  ]
+ },
+ "143": {
+  "enunciado": "A resistência **S** de uma viga de madeira (um paralelepípedo) é **diretamente proporcional** à largura **b** e ao **quadrado** da altura **d**, e **inversamente proporcional** ao **quadrado** do comprimento **x**. A constante de proporcionalidade é **k**. A figura mostra a viga com as medidas b, d e x.\n\nA pergunta: que expressão representa S?\n\nA) S = k·b·d² / x²\nB) S = k·b·d / x²\nC) S = k·b·d² / x\nD) S = k·b²·d / x\nE) S = k·b·2d / 2x",
+  "correta": "- **Diretamente proporcional** → vai no **numerador**: b e d².\n- **Inversamente proporcional** → vai no **denominador**: x².\n- A constante k multiplica tudo.\n\nS = **k·b·d² / x²**. Resposta **A**.",
+  "distratores": {
+   "B": "A altura d aparece sem o quadrado.",
+   "C": "O comprimento x aparece sem o quadrado.",
+   "D": "O quadrado está na largura, e não na altura; e falta o quadrado de x.",
+   "E": "\"Quadrado\" não é o mesmo que \"dobro\": d² não é 2d."
+  },
+  "dica": "O que fica em cima e o que fica embaixo da fração? Lembre: \"diretamente\" multiplica, \"inversamente\" divide.",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 143 da prova azul do 2º dia do ENEM 2012 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2012/segundo-dia/resistencia-mecanica-s-de-uma-viga-de-madeira-em-forma-de-um-paralelepipedo-retangulo/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "relações de dependência entre grandezas",
+    "subtopico": "Proporcionalidade direta e inversa"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos algébricos",
+    "topico": "equações e inequações",
+    "subtopico": "Tradução de texto em fórmula"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** escrever a fórmula a partir da descrição de proporcionalidade direta e inversa.\n\n**O que facilita:** a descrição é completa e as alternativas diferem só em detalhes.\n\n**O que dificulta:** o aluno precisa ler cada palavra (\"quadrado\") e não confundir quadrado com dobro (E).\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H19 de Matemática e suas Tecnologias (identificar representações algébricas que expressem a relação entre grandezas).\n\n**Habilidade na questão:** A H19 pede identificar representações algébricas que expressem a relação entre grandezas; aqui o passo decisivo é transformar as palavras \"direta\" e \"inversamente\" em multiplicação e divisão.",
+   "em_sala": "Peça que os alunos testem a fórmula com réguas de plástico apoiadas em dois livros: o que acontece com a flexão quando se afasta os livros?",
+   "atualidades": "Por isso as vigas de madeira são colocadas \"em pé\" (com a maior medida na altura): a altura entra ao quadrado na resistência.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 143 da prova azul do 2º dia do ENEM 2012 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2012/segundo-dia/resistencia-mecanica-s-de-uma-viga-de-madeira-em-forma-de-um-paralelepipedo-retangulo/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2012/segundo-dia/resistencia-mecanica-s-de-uma-viga-de-madeira-em-forma-de-um-paralelepipedo-retangulo/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2012/"
+  ]
+ },
+ "144": {
+  "enunciado": "Uma brincadeira tem **5 objetos**, **6 personagens** e uma casa de **9 cômodos**. Um personagem esconde um objeto num cômodo. Os 280 alunos do 3º ano participam: cada um dá uma resposta diferente das anteriores (qual objeto, qual personagem, qual cômodo). Quem acertar vence.\n\nA pergunta: o diretor sabe que alguém vai acertar porque há quantos alunos a mais do que respostas possíveis?\n\nA) 10\nB) 20\nC) 119\nD) 260\nE) 270",
+  "correta": "Cada resposta é uma escolha de objeto, personagem e cômodo. Pelo **princípio multiplicativo**: 5 × 6 × 9 = **270 respostas possíveis**.\n\nComo há 280 alunos e as respostas nunca se repetem, todas as 270 possibilidades serão ditas, e uma delas é a certa. Há 280 − 270 = **10 alunos a mais**. Resposta **A**.",
+  "distratores": {
+   "B": "20 é a soma 5 + 6 + 9; as possibilidades se multiplicam, não se somam.",
+   "C": "Não sai de nenhuma conta coerente com o problema; a diferença é 280 − 270 = 10.",
+   "D": "Resulta de somar as opções (5 + 6 + 9 = 20) e subtrair de 280.",
+   "E": "270 é o número de respostas possíveis, e não a diferença."
+  },
+  "dica": "Para cada objeto, quantos personagens podem tê-lo escondido? E para cada par objeto-personagem, quantos cômodos?",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 144 da prova azul do 2º dia do ENEM 2012 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2012/segundo-dia/o-diretor-de-uma-escola-convidou-os-280-alunos-de-terceiro-ano-participarem-de-uma-brincadeira/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "princípios de contagem",
+    "subtopico": "Princípio multiplicativo"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "operações em conjuntos numéricos (naturais, inteiros, racionais e reais)",
+    "subtopico": "Comparação entre quantidades"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** contar as respostas possíveis pelo princípio multiplicativo e comparar com o número de alunos.\n\n**O que facilita:** a conta é curta (5 × 6 × 9).\n\n**O que dificulta:** o aluno erra se somar as opções em vez de multiplicar (D), ou se marcar o número de possibilidades como resposta (E).\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H4 de Matemática e suas Tecnologias (avaliar a razoabilidade de um resultado numérico na construção de argumentos sobre afirmações quantitativas).\n\n**Habilidade na questão:** A H4 pede avaliar a razoabilidade de um resultado numérico na construção de argumentos sobre afirmações quantitativas; aqui o passo decisivo é ver que, com mais alunos do que respostas, alguém acerta com certeza.",
+   "em_sala": "Jogue com a turma uma versão menor da brincadeira (2 objetos, 3 personagens, 2 cômodos) e peça que listem todas as respostas possíveis.",
+   "atualidades": "A brincadeira lembra o jogo de tabuleiro *Detetive*, em que se descobre quem, com que arma e em que cômodo.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 144 da prova azul do 2º dia do ENEM 2012 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2012/segundo-dia/o-diretor-de-uma-escola-convidou-os-280-alunos-de-terceiro-ano-participarem-de-uma-brincadeira/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2012/segundo-dia/o-diretor-de-uma-escola-convidou-os-280-alunos-de-terceiro-ano-participarem-de-uma-brincadeira/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2012/"
+  ]
+ },
+ "145": {
+  "enunciado": "Um biólogo desenhou cinco árvores numa mesma malha quadriculada, cada uma com uma escala diferente. Contando os quadradinhos, as alturas no desenho são cerca de: **I** 9 quadradinhos (escala 1:100), **II** 9 (escala 2:100), **III** 6 (escala 2:300), **IV** 4,5 (escala 1:300) e **V** 4,5 (escala 2:300).\n\nA pergunta: qual árvore é a mais alta na realidade?\n\nA) I\nB) II\nC) III\nD) IV\nE) V",
+  "correta": "Escala a:b quer dizer que **a** no desenho valem **b** na realidade. Então cada quadradinho vale b ÷ a na realidade:\n\n- I: 1:100 → 100 por quadradinho → 9 × 100 = **900**.\n- II: 2:100 → 50 → 9 × 50 = **450**.\n- III: 2:300 → 150 → 6 × 150 = **900**.\n- IV: 1:300 → 300 → 4,5 × 300 = **1 350**.\n- V: 2:300 → 150 → 4,5 × 150 = **675**.\n\n(Os valores estão em \"lados de quadradinho\".) A mais alta é a **IV**. Resposta **D**.",
+  "distratores": {
+   "A": "É a mais alta no desenho, mas sua escala reduz menos que a da IV.",
+   "B": "Tem a mesma altura de I no desenho, mas a escala 2:100 a reduz à metade da I.",
+   "C": "Tem altura real igual à da I (900), menor que a da IV.",
+   "E": "Tem o mesmo tamanho de IV no desenho, mas sua escala (2:300) dá metade da altura real."
+  },
+  "dica": "Para cada escala, quanto vale um quadradinho na realidade? Multiplique pelo número de quadradinhos de cada árvore.",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 145 da prova azul do 2º dia do ENEM 2012 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2012/segundo-dia/um-biologo-mediu-altura-de-cinco-arvores-distintas-e-representou-em-uma-mesma-malha-quadriculad/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos geométricos",
+    "topico": "grandezas, unidades de medida e escalas",
+    "subtopico": "Comparação de escalas diferentes"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "razões e proporções",
+    "subtopico": "Razão de escala"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** comparar alturas reais de desenhos feitos em escalas diferentes.\n\n**O que facilita:** basta contar quadradinhos e multiplicar.\n\n**O que dificulta:** o aluno tende a escolher a árvore maior no desenho (A, B); precisa perceber que a escala muda tudo.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H11 de Matemática e suas Tecnologias (utilizar a noção de escalas na leitura de representação de situação do cotidiano).\n\n**Habilidade na questão:** A H11 pede utilizar a noção de escalas na leitura de representação de situação do cotidiano; aqui o passo decisivo é converter cada escala no valor real de um quadradinho.",
+   "em_sala": "Mostre dois mapas de escalas diferentes com a mesma cidade e peça que os alunos expliquem por que a cidade parece maior em um deles.",
+   "atualidades": "Uma escala 2:300 é o mesmo que 1:150; simplificar a razão ajuda a comparar escalas.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 145 da prova azul do 2º dia do ENEM 2012 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2012/segundo-dia/um-biologo-mediu-altura-de-cinco-arvores-distintas-e-representou-em-uma-mesma-malha-quadriculad/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2012/segundo-dia/um-biologo-mediu-altura-de-cinco-arvores-distintas-e-representou-em-uma-mesma-malha-quadriculad/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2012/"
+  ]
+ },
+ "146": {
+  "enunciado": "Duas urnas têm 10 bolas cada. A tabela mostra as cores:\n\n| Cor | Urna 1 | Urna 2 |\n|---|---|---|\n| Amarela | 4 | 0 |\n| Azul | 3 | 1 |\n| Branca | 2 | 2 |\n| Verde | 1 | 3 |\n| Vermelha | 0 | 4 |\n\nO jogador dá um palpite de cor, tira ao acaso uma bola da urna 1 e a põe na urna 2 (que passa a ter 11 bolas). Depois tira ao acaso uma bola da urna 2. Ganha se ela tiver a cor do palpite.\n\nA pergunta: que cor dá a maior probabilidade de ganhar?\n\nA) Azul\nB) Amarela\nC) Branca\nD) Verde\nE) Vermelha",
+  "correta": "Para cada cor, a urna 2 terá as bolas que já tinha **mais** a chance de receber uma bola dessa cor da urna 1. A probabilidade final é (bolas na urna 2 + chance de vir da urna 1) ÷ 11:\n\n- Amarela: (0 + 4/10) ÷ 11 = 0,4/11\n- Azul: (1 + 3/10) ÷ 11 = 1,3/11\n- Branca: (2 + 2/10) ÷ 11 = 2,2/11\n- Verde: (3 + 1/10) ÷ 11 = 3,1/11\n- Vermelha: (4 + 0) ÷ 11 = **4/11**\n\nA maior é a **vermelha**. Resposta **E**.",
+  "distratores": {
+   "A": "A azul tem só 1 bola na urna 2; a chance de receber outra não compensa.",
+   "B": "A amarela é a mais comum na urna 1, mas não há nenhuma na urna 2; a chance final é a menor.",
+   "C": "A branca fica no meio: 2,2/11.",
+   "D": "A verde chega perto (3,1/11), mas ainda é menor que a vermelha (4/11)."
+  },
+  "dica": "A última bola é tirada da urna 2. Qual cor tem mais bolas lá? A bola que vem da urna 1 muda muito essa conta?",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 146 da prova azul do 2º dia do ENEM 2012 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2012/segundo-dia/em-um-jogo-ha-duas-urnas-com-10-bolas-de-mesmo-tamanho-em-cada-urna-tabela-seguir-indica/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos de estatística e probabilidade",
+    "topico": "noções de probabilidade",
+    "subtopico": "Probabilidade em etapas"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos de estatística e probabilidade",
+    "topico": "representação e análise de dados",
+    "subtopico": "Leitura de tabela"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** comparar as probabilidades de cada cor considerando as duas etapas do sorteio.\n\n**O que facilita:** a vermelha já tem mais bolas na urna 2, e a bola transferida muda pouco.\n\n**O que dificulta:** B atrai quem olha só para a urna 1; o aluno precisa perceber que a bola final sai da urna 2.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H30 de Matemática e suas Tecnologias (avaliar propostas de intervenção na realidade utilizando conhecimentos de estatística e probabilidade).\n\n**Habilidade na questão:** A H30 pede avaliar propostas de intervenção na realidade utilizando conhecimentos de estatística e probabilidade; aqui o passo decisivo é calcular a chance de cada cor depois da transferência.",
+   "em_sala": "Monte as urnas com tampinhas coloridas em dois copos e faça o sorteio 20 vezes com a turma, anotando as cores que saem.",
+   "atualidades": "Jogos de azar em cassinos são planejados com cálculos de probabilidade para que a casa sempre ganhe no longo prazo.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 146 da prova azul do 2º dia do ENEM 2012 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2012/segundo-dia/em-um-jogo-ha-duas-urnas-com-10-bolas-de-mesmo-tamanho-em-cada-urna-tabela-seguir-indica/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2012/segundo-dia/em-um-jogo-ha-duas-urnas-com-10-bolas-de-mesmo-tamanho-em-cada-urna-tabela-seguir-indica/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2012/"
+  ]
+ },
+ "147": {
+  "enunciado": "Um hidrômetro tem um mostrador com seis algarismos: **3 5 3 4 8 5**. Os quatro primeiros (**3534**) dão o consumo em **m³**; o quinto (**8**) dá as **centenas de litros** e o sexto (**5**), as **dezenas de litros**. Há também dois relógios de ponteiro: um marca os **litros** (ponteiro no **9**) e outro os **décimos de litro** (ponteiro entre o **3** e o **4**, cerca de **3,5**). A figura lembra que 1 m³ = 1 000 litros.\n\nA pergunta: qual é o consumo total, em litros?\n\nA) 3 534,85\nB) 3 544,20\nC) 3 534 850,00\nD) 3 534 859,35\nE) 3 534 850,39",
+  "correta": "Some as partes, tudo em litros:\n\n- 3 534 m³ = 3 534 × 1 000 = **3 534 000 L**\n- 8 centenas + 5 dezenas = **850 L**\n- relógio dos litros: **9 L**\n- relógio dos décimos: 3,5 décimos = **0,35 L**\n\nTotal: 3 534 000 + 850 + 9 + 0,35 = **3 534 859,35 L**. Resposta **D**.",
+  "distratores": {
+   "A": "Esquece de transformar m³ em litros (multiplicar por 1 000).",
+   "B": "Não corresponde à leitura do mostrador, que começa com 3 534 m³, e esquece a conversão para litros.",
+   "C": "Esquece os dois relógios de ponteiro.",
+   "E": "Lê os relógios de forma errada (como 0,39 L) e esquece os 9 litros."
+  },
+  "dica": "Primeiro transforme os 3 534 m³ em litros. Depois some as centenas e dezenas do mostrador e o que cada relógio marca.",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 147 da prova azul do 2º dia do ENEM 2012 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2012/segundo-dia/os-hidrometros-sao-marcadores-de-consumo-de-agua-em-residencias-e-estabelecimentos-comerciais/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos geométricos",
+    "topico": "grandezas, unidades de medida e escalas",
+    "subtopico": "Conversão de m³ em litros"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "operações em conjuntos numéricos (naturais, inteiros, racionais e reais)",
+    "subtopico": "Valor posicional e leitura de medidor"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** ler o hidrômetro e converter todas as partes para litros.\n\n**O que facilita:** a figura indica o papel de cada parte do medidor.\n\n**O que dificulta:** o aluno precisa juntar quatro informações diferentes e lembrar de converter m³ em litros (A) e somar os relógios (C).\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H12 de Matemática e suas Tecnologias (resolver situação-problema que envolva medidas de grandezas).\n\n**Habilidade na questão:** A H12 pede resolver situação-problema que envolva medidas de grandezas; aqui o passo decisivo é converter cada parte do hidrômetro para a mesma unidade.",
+   "em_sala": "Peça que os alunos fotografem o hidrômetro de casa (ou a conta de água) e calculem o consumo em litros.",
+   "atualidades": "A Organização Mundial da Saúde costuma citar algo entre 50 e 100 litros por pessoa por dia como quantidade adequada de água.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 147 da prova azul do 2º dia do ENEM 2012 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2012/segundo-dia/os-hidrometros-sao-marcadores-de-consumo-de-agua-em-residencias-e-estabelecimentos-comerciais/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2012/segundo-dia/os-hidrometros-sao-marcadores-de-consumo-de-agua-em-residencias-e-estabelecimentos-comerciais/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2012/"
+  ]
+ },
+ "148": {
+  "enunciado": "Uma farmácia mostra um gráfico de linha com as vendas (em reais) de um remédio, mês a mês, em 2011. O ponto mais alto da linha está em **junho**; também há picos em março e setembro, um pouco mais baixos. O ponto mais baixo está em **agosto**; julho e abril também são baixos, mas menos.\n\nA pergunta: em que meses ocorreram, respectivamente, a maior e a menor venda?\n\nA) março e abril\nB) março e agosto\nC) agosto e setembro\nD) junho e setembro\nE) junho e agosto",
+  "correta": "No gráfico, a maior venda é o **ponto mais alto** e a menor é o **ponto mais baixo**. O ponto mais alto é **junho** e o mais baixo, **agosto**. Resposta **E**.",
+  "distratores": {
+   "A": "Março é um pico, mas menor que junho; abril é baixo, mas não o mais baixo.",
+   "B": "Agosto é a menor venda, mas a maior é junho, e não março.",
+   "C": "Inverte as posições: agosto é o mínimo e setembro é um pico.",
+   "D": "Junho é a maior venda, mas setembro é um pico, e não a menor."
+  },
+  "dica": "Procure no gráfico o ponto mais alto e o mais baixo de toda a linha. A que meses eles correspondem?",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 148 da prova azul do 2º dia do ENEM 2012 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2012/segundo-dia/o-dono-de-uma-farmacia-resolveu-colocar-vista-publico-o-grafico/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos de estatística e probabilidade",
+    "topico": "representação e análise de dados",
+    "subtopico": "Leitura de gráfico de linha"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos algébricos",
+    "topico": "gráficos e funções",
+    "subtopico": "Máximo e mínimo em gráfico"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** identificar no gráfico os meses de maior e de menor venda.\n\n**O que facilita:** é uma leitura direta do gráfico.\n\n**O que dificulta:** os picos de março e setembro ficam perto de junho; o aluno precisa comparar as alturas com cuidado.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H20 de Matemática e suas Tecnologias (interpretar gráfico cartesiano que represente relações entre grandezas).\n\n**Habilidade na questão:** A H20 pede interpretar gráfico cartesiano que represente relações entre grandezas; aqui o passo decisivo é localizar o máximo e o mínimo da linha.",
+   "em_sala": "Peça que os alunos façam um gráfico de linha com as temperaturas máximas da cidade em uma semana e apontem o dia mais quente e o mais frio.",
+   "atualidades": "Vendas de remédios para gripe costumam subir nos meses frios, o que pode explicar picos no meio do ano no Sul e no Sudeste.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 148 da prova azul do 2º dia do ENEM 2012 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2012/segundo-dia/o-dono-de-uma-farmacia-resolveu-colocar-vista-publico-o-grafico/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2012/segundo-dia/o-dono-de-uma-farmacia-resolveu-colocar-vista-publico-o-grafico/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2012/"
+  ]
+ },
+ "149": {
+  "enunciado": "Maria quer vender caixas de formatos diferentes. A figura mostra três planificações (o \"molde\" aberto da caixa):\n\n1. um **retângulo** com um **círculo** em cima e outro embaixo;\n2. **cinco retângulos** lado a lado com um **pentágono** em cima e outro embaixo;\n3. um **triângulo** central com outros **três triângulos** presos aos seus lados.\n\nA pergunta: que sólidos Maria vai obter?\n\nA) Cilindro, prisma de base pentagonal e pirâmide\nB) Cone, prisma de base pentagonal e pirâmide\nC) Cone, tronco de pirâmide e pirâmide\nD) Cilindro, tronco de pirâmide e prisma\nE) Cilindro, prisma e tronco de cone",
+  "correta": "- Retângulo + dois círculos: o retângulo enrola e forma a lateral; os círculos são as bases → **cilindro**.\n- Cinco retângulos + dois pentágonos: lateral com cinco faces e duas bases pentagonais → **prisma de base pentagonal**.\n- Quatro triângulos: um é a base e os outros três se dobram até se encontrar num vértice → **pirâmide** (de base triangular).\n\nResposta **A**.",
+  "distratores": {
+   "B": "O cone tem um só círculo e uma lateral em forma de setor circular, e não um retângulo.",
+   "C": "O cone e o tronco de pirâmide não aparecem nas planificações.",
+   "D": "A segunda planificação forma um prisma, e não um tronco de pirâmide; a terceira forma uma pirâmide, e não um prisma.",
+   "E": "A terceira planificação tem só triângulos: forma uma pirâmide, e não um tronco de cone."
+  },
+  "dica": "Quantas bases cada molde tem e de que forma são? Que figura forma a lateral?",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 149 da prova azul do 2º dia do ENEM 2012 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2012/segundo-dia/maria-quer-inovar-em-sua-loja-de-embalagens-e-decidiu-vender-caixas-com-diferentes-formatos/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos geométricos",
+    "topico": "características das figuras geométricas planas e espaciais",
+    "subtopico": "Planificação de sólidos"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos geométricos",
+    "topico": "comprimentos, áreas e volumes",
+    "subtopico": "Faces dos sólidos: bases e superfície lateral"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** reconhecer os sólidos a partir de suas planificações.\n\n**O que facilita:** as planificações são as mais comuns dos livros didáticos.\n\n**O que dificulta:** o aluno pode confundir o cilindro com o cone; precisa notar que há dois círculos e um retângulo.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H7 de Matemática e suas Tecnologias (identificar características de figuras planas ou espaciais).\n\n**Habilidade na questão:** A H7 pede identificar características de figuras planas ou espaciais; aqui o passo decisivo é ligar as faces planas às faces de cada sólido.",
+   "em_sala": "Imprima as três planificações em papel-cartão e peça que os alunos montem as caixas.",
+   "atualidades": "Embalagens com formato de prisma de base hexagonal ou triangular são usadas por marcas de chocolate para chamar atenção nas prateleiras.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 149 da prova azul do 2º dia do ENEM 2012 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2012/segundo-dia/maria-quer-inovar-em-sua-loja-de-embalagens-e-decidiu-vender-caixas-com-diferentes-formatos/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2012/segundo-dia/maria-quer-inovar-em-sua-loja-de-embalagens-e-decidiu-vender-caixas-com-diferentes-formatos/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2012/"
+  ]
+ },
+ "150": {
+  "enunciado": "O jogo Paciência usa **52 cartas**. No começo, formam-se **sete colunas**: a 1ª com 1 carta, a 2ª com 2, a 3ª com 3, e assim por diante até a 7ª, com 7 cartas. O que sobra forma o **monte**.\n\nA pergunta: quantas cartas há no monte?\n\nA) 21\nB) 24\nC) 26\nD) 28\nE) 31",
+  "correta": "Cartas nas colunas: 1 + 2 + 3 + 4 + 5 + 6 + 7 = **28**.\n\nMonte: 52 − 28 = **24 cartas**. Resposta **B**.",
+  "distratores": {
+   "A": "Resulta de somar só até 6 (1 + 2 + ... + 6 = 21) e tomar esse número como monte.",
+   "C": "Resulta de um erro na soma das colunas (por exemplo, 26 cartas nelas).",
+   "D": "28 é o número de cartas nas colunas, e não no monte.",
+   "E": "Resulta de somar só até 6 (21 cartas) e subtrair de 52."
+  },
+  "dica": "Some as cartas das sete colunas. Quantas sobram das 52?",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 150 da prova azul do 2º dia do ENEM 2012 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2012/segundo-dia/jogar-baralho-e-uma-atividade-que-estimula-o-raciocinio-um-jogo-tradicional-e-paciencia/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "operações em conjuntos numéricos (naturais, inteiros, racionais e reais)",
+    "subtopico": "Soma e subtração de naturais"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "sequências e progressões",
+    "subtopico": "Soma de números consecutivos"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** somar as cartas das colunas e subtrair do total do baralho.\n\n**O que facilita:** a conta é curta.\n\n**O que dificulta:** D atrai quem para na soma das colunas; o aluno precisa fazer a subtração no fim.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H3 de Matemática e suas Tecnologias (resolver situação-problema envolvendo conhecimentos numéricos).\n\n**Habilidade na questão:** A H3 pede resolver situação-problema envolvendo conhecimentos numéricos; aqui o passo decisivo é lembrar que a pergunta é sobre o monte, e não sobre as colunas.",
+   "em_sala": "Leve um baralho e monte a Paciência com a turma, contando as cartas de cada coluna e do monte.",
+   "atualidades": "A Paciência ficou muito conhecida por vir instalada nas versões antigas do Windows.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 150 da prova azul do 2º dia do ENEM 2012 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2012/segundo-dia/jogar-baralho-e-uma-atividade-que-estimula-o-raciocinio-um-jogo-tradicional-e-paciencia/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2012/segundo-dia/jogar-baralho-e-uma-atividade-que-estimula-o-raciocinio-um-jogo-tradicional-e-paciencia/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2012/"
+  ]
  }
 }

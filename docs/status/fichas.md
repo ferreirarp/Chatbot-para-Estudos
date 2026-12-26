@@ -192,7 +192,16 @@
   superior segundo o IBGE, leis sobre sacolas plásticas, Garota de Ipanema, centenário da Semana de 1922, maratona de
   42,195 km desde 1908, Selic definida pelo Copom): conferir na revisão, sobretudo Unesco 1985 e maratona 1908.
   Verificador: 5709 fichas, 0 erro; manutenção 585 antes e depois.
-- **Próximo lote exato:** 2012 regular D2, lote 6 (Q141-150), arquivo `scripts/fichas_enem/r2012reg_D2_lote06_Q141_150.py`.
+- **2012 regular D2, lote 6 (Q141-150), feito em 26/12:** `scripts/fichas_enem/r2012reg_D2_lote06_Q141_150.py`. As 10
+  páginas do Descomplica abertas no firecrawl (10 créditos); número e letra iguais ao gabarito (E D A A D E D E A B).
+  As 10 contas refeitas e conferidas (Q145: alturas 900, 450, 900, 1350, 675, iguais às do Descomplica). Sem `sem_letra`.
+  Figuras (forro, viga, árvores na malha, tabela das urnas, hidrômetro, gráfico de vendas, planificações) vistas e
+  descritas. Na 1ª rodada, 4 tópicos de Matemática inventados foram recusados pelo verificador e trocados por tópicos da
+  taxonomia. Atualidades de conhecimento geral, sem busca (etiquetas de encolhimento, BTU, vigas em pé, jogo Detetive,
+  escalas simplificadas, cassinos, OMS 50-100 L por pessoa/dia, remédios de gripe no inverno, embalagens em prisma,
+  Paciência no Windows): conferir na revisão, sobretudo o número da OMS.
+  Verificador: 5719 fichas, 0 erro; manutenção 585 antes e depois.
+- **Próximo lote exato:** 2012 regular D2, lote 7 (Q151-160), arquivo `scripts/fichas_enem/r2012reg_D2_lote07_Q151_160.py`.
 - **Questões com dúvida (2013 reaplicação D1):**
   - Q59: a página do Descomplica diz B no texto e 288/A no dado estruturado; a conta refeita dá B (gabarito).
   - Q79: página de resolução não achada em duas buscas; ficha sem link de resolução, resposta refeita (E).
