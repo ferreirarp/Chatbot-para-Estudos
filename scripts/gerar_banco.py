@@ -21,6 +21,7 @@ import json
 import re
 from pathlib import Path
 
+from formatar_textos import formatar_no_banco
 from juntar_linhas import juntar_no_banco
 
 RAIZ = Path(__file__).resolve().parent.parent
@@ -339,7 +340,8 @@ def enunciado_dos_blocos(banco: list[dict]) -> None:
         textos = [b["texto"].strip() for b in q["blocos"] if b.get("tipo") == "texto" and b.get("texto", "").strip()]
         if not textos:
             continue
-        novo = "\n\n".join(textos)
+        # sem as marcas de negrito e itálico: o enunciado serve para busca, não para exibir
+        novo = re.sub(r"\*\*(.+?)\*\*", r"\1", re.sub(r"(?<!_)__([^_]+?)__(?!_)", r"\1", "\n\n".join(textos)))
         # só troca quando os blocos guardam quase todas as palavras do texto
         # cru: se o conteúdo principal está dentro de uma imagem (tirinha,
         # tabela, texto em inglês recortado), o texto cru é o único lugar
@@ -473,6 +475,8 @@ def main() -> None:
     # depois das edições (que ainda podem ter as quebras do PDF) e antes de
     # enunciado_dos_blocos, que copia os blocos já juntados para o enunciado
     print(f"{juntar_no_banco(banco, textos_base)} textos com linhas do PDF juntadas")
+    # títulos, subtítulos e referências com o formato do PDF (depois de juntar as linhas)
+    print(f"{formatar_no_banco(banco, textos_base)} títulos, subtítulos e referências formatados")
     enunciado_dos_blocos(banco)
     escalas = calibrar(banco)
     for q in banco:

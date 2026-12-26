@@ -220,7 +220,7 @@ mão com quebras de propósito que a regra junte: pôr `"corrido": true` nele em
 1. Poemas ou textos centralizados com versos juntados: 2016 reg. D1 Q86; 2015 reg. D2 Q91-inglês; 2022 reapl. D1
    Q2-espanhol; 2023 reg. D1 Q3-inglês.
 2. Rótulos, títulos ou itens colados: 2012 reg. D2 Q107 ("INTELIGÊNCIA"/"AMOR"); 2012 reapl. D2 Q156 ("Analisando" colado
-   ao item Tipo V); 2013 reg. D2 Q123 (título e subtítulo); 2023 reg. D2 Q109 (fração solta).
+   ao item Tipo V); 2013 reg. D2 Q123 (título e subtítulo; **resolvida em 26/12**, `formatar_textos.py`); 2023 reg. D2 Q109 (fração solta).
 3. Suspeitas a olhar: 2016 reapl. D2 Q124; 2018 reg. D1 Q36; 2019 reapl. D1 Q32; 2025 Belém D1 Q43; 2026 reg. D1 Q29 e Q42.
 4. Em qualquer prova, ao revisar: parágrafos emendados quando a última linha do 1º enche a margem (erro mais comum) e
    poemas de versos longos.

@@ -25,6 +25,8 @@ versos partidos), D1 Q013 (referência partida e comando colado); detalhes em `p
 **Situação da prova-piloto:** 2013 reg. D1 com 7 de 7 obrigatórias aprovadas (correção dela na Q039: não desfazer). 2013 reg. D2: página enviada
 e baixada por ela (a de 16 MB não baixou; a de 7 MB, com imagens em WebP, sim); nenhuma decisão recebida.
 
+**Formatação automática: feita em 26/12** (resultado, medidas e como desfazer na seção "Formatação automática", no fim deste arquivo).
+
 As seções abaixo descrevem o método anterior (arquivo baixado), que vale até a interface online ficar pronta.
 
 Script: `scripts/revisao_humana.py`. A página aprova, corrige textos e comentários, marca borda errada e exclui questões
@@ -99,3 +101,35 @@ prova; só muda se mudar a lista de apontadas ou uma sorteada for excluída); 3.
 - **Q039 do D1, decisões opostas em 26/12:** o commit d7a2e5dc (17:01) registrou "deixar como ela enviou"; o 6559e357 (17:02) devolveu a
   referência e aprovou, a pedido dela no chat. **Confirmado por ela em 26/12: fica com a
   referência completa e aprovada.** Não perguntar de novo.
+
+## 26/12/2026: Formatação automática de títulos, subtítulos e referências (sessão Formatação)
+**Duas peças** (os PDFs não estão no git; o banco precisa ser gerado sem eles):
+1. `scripts/formatacao_pdf.py [ano/prova ...]` lê o PDF e grava `data/enem/formatacao/<ano>_<prova>.json` (70 provas liberadas): o que é título,
+   subtítulo, rótulo ("TEXTO I"), referência, legenda de obra e verso, com negrito, itálico e quebras. Só rodar de novo se a regra ou a prova mudar.
+2. `scripts/formatar_textos.py`, chamado por `gerar_banco.py` depois de `juntar_linhas.py`, acha cada trecho no texto do banco e aplica os estilos que a
+   página já entende (`centro`, `titulo`, `fonte`, `legenda`, `**`, `__`). As letras são sempre as do banco; **se alguma mudar, para com erro**.
+
+**Resultado:** 5.759 trechos formatados; 4.191 questões mudaram, 2.253 delas eram texto simples e ganharam `blocos`. Conferido: mesmos ids, nenhuma
+letra, figura ou outro campo mudou. Verificador idêntico antes e depois (586 pendências: a 586ª já existia antes deste trabalho).
+A edição da Roberta na 2013 reg. D1 Q039 foi mantida: o texto é o dela, a referência só ganhou o estilo.
+
+**Medidas** (páginas sorteadas de provas não usadas no ajuste, comparadas com a imagem do PDF; títulos, subtítulos, rótulos, referências e legendas):
+| Amostra | Certos | Perdidos | Formatados por engano |
+|---|---|---|---|
+| 1ª: 21 páginas de 7 provas | 62 de 65 (95%) | 3 | 0 |
+| 2ª: 15 páginas de 15 outras provas, depois de corrigir as causas da 1ª | 64 de 68 (94%) | 4 | 0 |
+
+Perdidos da 2ª (não corrigidos): 2011 reapl. D2 Q126 (referência em letra maior), 2014 3ª apl. D2 Q170 (título da tabela e linha "Fonte:"), 2016 2ª apl. D2
+Q133 (legenda fora do centro). Depois da 2ª medida só mudou a regra do verso comprido dobrado (2013 reg. D1 Q006; 2016 2ª apl. D2 Q114).
+Limites: a contagem foi feita por uma sessão só, olhando as imagens; versos não entraram na conta.
+
+**Em dúvida, não formatado:** `docs/status/listas/formatacao_duvidas.json`, 179 questões ou textos-base. A maioria é negrito fora da posição de título
+(nome de figura, de tabela, de molécula, ingredientes).
+
+**Não resolvido:**
+- Negrito e itálico no meio do texto (nomes de obras, palavras estrangeiras) continuam fora: só títulos, subtítulos, referências e legendas.
+- Separação entre estrofes perdida em alguns poemas (visto na 2016 2ª apl. D2 Q134; não contado).
+- Referência fora do lugar no texto extraído: ver `problemas-front-back.md` (exige mudar a ordem do texto).
+
+**Desfazer tudo:** tirar a chamada `formatar_no_banco(...)` de `gerar_banco.py` e gerar o banco. **Uma questão:** apagar a entrada dela no JSON de
+`data/enem/formatacao/` (volta se `formatacao_pdf.py` rodar de novo nessa prova).
