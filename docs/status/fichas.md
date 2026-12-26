@@ -344,9 +344,21 @@
   morte de Niemeyer em 2012 aos 104 anos, festivais de teatro, "histeria" retirada das classificações médicas no
   século XX, "Alguma poesia" 1930): conferir na revisão. Verificador: 5884 fichas, 0 erro. Manutenção: 586 antes,
   586 depois. **45 de 95.**
-- **Próximo lote exato:** 2012 reaplicação D2, lote 5 (Q131-140), arquivo
-  `scripts/fichas_enem/r2012rea_D2_lote05_Q131_140.py` (modelo: lote 4; finais em
-  `docs/status/listas/descomplica_2012rea_D2.txt`; Q136 em diante é Matemática).
+- **2012 reaplicação D2, lote 5 (Q131-140), feito em 26/12:** `scripts/fichas_enem/r2012rea_D2_lote05_Q131_140.py`.
+  Descomplica pelo firecrawl (10 créditos, um job, export jsonl); letras iguais ao gabarito (E C D A C C C C B C).
+  Contas refeitas (Q136 660; Q137 B e D; Q138 fluorescente 0,75; Q139 1692/6 = 282; Q140 B 12, C 15, A 24 por kg).
+  Figuras vistas (cartum das pessoas física e jurídica; tabelas de resíduos, lâmpadas e consumo de energia).
+  Q133: o banco perdeu o negrito dos termos ("Nelson Leirner", "iconoclasta", "pelo artista"); a ficha os cita pela
+  página do Descomplica (registrado em `problemas-front-back.md`, Back). Q138: enunciado confuso sobre a eficiência
+  (240 lm/W é múltiplo das cinco eficiências; a condição não elimina modelo); dito na análise do professor. Na Q139,
+  "mediana" aparece no sentido estatístico (não é o nível). Atualidades de conhecimento geral, sem busca (grupo
+  Verde-Amarelo, Palma de Ouro de "O pagador de promessas" em 1962, origem de "iconoclasta", bonde de Santa Teresa,
+  artigo 2º do Código Civil de 2002, Lei 12.305/2010, pontos corridos desde 2003, fim das incandescentes até 2016,
+  bandeiras tarifárias desde 2015, "reduflação"): conferir na revisão. Verificador: 5894 fichas, 0 erro. Manutenção:
+  586 pendências depois (igual ao fim do lote 4). **55 de 95.**
+- **Próximo lote exato:** 2012 reaplicação D2, lote 6 (Q141-150), arquivo
+  `scripts/fichas_enem/r2012rea_D2_lote06_Q141_150.py` (modelo: lote 5, parte de Matemática; finais em
+  `docs/status/listas/descomplica_2012rea_D2.txt`).
 - **Questões com dúvida (2013 reaplicação D1):**
   - Q59: a página do Descomplica diz B no texto e 288/A no dado estruturado; a conta refeita dá B (gabarito).
   - Q79: página de resolução não achada em duas buscas; ficha sem link de resolução, resposta refeita (E).
