@@ -395,7 +395,7 @@
   iguais ao gabarito em 171-178 (B E A C D C D B). Contas refeitas (Q171 8³ = 512; Q172 a = 8, b = 15, 32 x 45 cm;
   Q173 todas isoladas, 400 lugares em 500 m²; Q174 R$ 98,01; Q175 66 min; Q176 4 570 000 000; Q177 IMC 36 → 20;
   Q178 sobram 9 L). **Q179 e Q180 sem ficha:** gabarito oficial (E e D) contra a conta e o gráfico (D e E), como o
-  Descomplica; pedido 11 em `correcao.md`, aguardando decisão da Roberta. Atualidades de conhecimento geral, sem busca
+  Descomplica; pedido 11 em `correcao.md`: **Roberta decidiu (26/12) trocar para D e E**; falta a correção aplicar. Atualidades de conhecimento geral, sem busca
   (fractais na natureza; 1 a 1,5 m² por pessoa em jantares; CDC e falsa promoção; população mundial acima de 8
   bilhões em 2022 pela ONU; IMC não distingue músculo; máquinas de mistura de tinta): conferir na revisão, sobretudo
   a de Q173 (pouco segura). Verificador: 5926 fichas, 0 erro. Manutenção: 586 antes e depois. **87 de 95.**
