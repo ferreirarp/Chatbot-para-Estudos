@@ -1,0 +1,715 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Revisão das questões do ENEM</title>
+<meta name="claude:search" content="Ferramenta de revisão por amostra de questões do ENEM. Mostra lotes de questões sorteadas ao lado da página do PDF da prova, guarda os problemas gerais anotados e acompanha os consertos. Também permite aprovar e corrigir uma questão a fundo.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap">
+<!-- Modelo da página de revisão. Quem monta e publica: scripts/revisao_humana.py (ver docs/status/interface-revisao.md).
+     As marcas REGRAS_CSS e REGRAS_JS são trocadas pelas regras de questoes.html, para a prévia ficar igual à página do banco. -->
+<style>
+/* mesmas cores e letras de questoes.html */
+:root{color-scheme:light dark;
+  --bg:light-dark(#f4f6f9,#11151c);--surface:light-dark(#fff,#19202a);--ink:light-dark(#18202c,#e7ebf2);
+  --muted:light-dark(#5b6676,#9aa5b5);--line:light-dark(#dde2ea,#2b3441);--accent:light-dark(#2547c8,#8aa4ff);
+  --accent-soft:light-dark(#e6ebfb,#232f4d);--sobre:light-dark(#fff,#11151c);--mark:light-dark(#fff1a8,#4d4416);
+  --ok:light-dark(#1d7a46,#6fd39a);--ok-soft:light-dark(#dff3e7,#173426);--bad:light-dark(#b3261e,#ff8f86);--bad-soft:light-dark(#fbe3e1,#3d1f1d);
+  --font-ui:"Inter",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;--font-text:"Source Serif 4",Georgia,"Times New Roman",serif}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 var(--font-ui)}
+h1,h2,h3{line-height:1.2;margin:0}
+button,select,textarea{font:inherit;color:inherit}
+button{min-height:44px;padding:8px 16px;border:1px solid var(--line);border-radius:10px;background:var(--surface);cursor:pointer}
+button:hover{border-color:var(--accent)}
+button:disabled{opacity:.45;cursor:default}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.forte{background:var(--accent);border-color:var(--accent);color:var(--sobre);font-weight:600}
+.leve{background:none;border-color:transparent;color:var(--accent);font-weight:500}
+.ligado{background:var(--accent-soft);border-color:var(--accent);color:var(--accent);font-weight:600}
+textarea{width:100%;border:1px solid var(--line);border-radius:10px;padding:10px 12px;background:var(--surface);resize:vertical}
+select{min-height:44px;border:1px solid var(--line);border-radius:10px;background:var(--surface);padding:6px 10px;max-width:100%}
+.mudo{color:var(--muted)}.peq{font-size:.875rem}
+#aviso{background:var(--mark);padding:10px 16px;font-size:.95rem}
+#estado{font-size:.875rem;color:var(--muted);white-space:nowrap}
+#estado.ruim{color:var(--bad);font-weight:600;white-space:normal}
+.barra{height:8px;border-radius:4px;background:var(--line);overflow:hidden}
+.barra>i{display:block;height:100%;background:var(--accent);border-radius:4px}
+
+/* início */
+.inicio{max-width:820px;margin:0 auto;padding:24px 16px 64px;display:grid;gap:32px}
+.inicio>header{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.inicio h1{font-size:1.25rem}
+.passo{background:var(--accent);color:var(--sobre);border-radius:18px;padding:32px;display:grid;gap:18px;justify-items:start}
+.passo h2{font-size:clamp(1.6rem,5vw,2.3rem);letter-spacing:-.02em;text-wrap:balance}
+.passo p{margin:0;max-width:56ch}
+.passo .forte{background:var(--sobre);color:var(--accent);font-size:1.1rem;min-height:52px;padding:10px 26px}
+.passo .leve{color:inherit;text-decoration:underline;padding-left:0}
+.tamanhos{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.tamanhos button{background:none;color:inherit;border-color:currentColor;min-width:52px}
+.tamanhos button[aria-pressed=true]{background:var(--sobre);color:var(--accent);font-weight:700}
+.secao{display:grid;gap:12px}
+.secao h2{font-size:1.15rem}
+.prob{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px;display:grid;gap:10px}
+.prob p{margin:0;white-space:pre-wrap;overflow-wrap:anywhere}
+.selo{justify-self:start;font-size:.8125rem;font-weight:600;border-radius:6px;padding:3px 9px;background:var(--mark)}
+.selo.consertado{background:var(--accent-soft);color:var(--accent)}.selo.resolvido{background:var(--ok-soft);color:var(--ok)}
+.linha{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.ex{min-height:36px;padding:4px 10px;font-size:.875rem}
+.recado{background:var(--surface);border:1px dashed var(--accent);border-radius:12px;padding:16px;display:grid;gap:10px;justify-items:start}
+.recado code{font-family:var(--font-ui);font-weight:600;overflow-wrap:anywhere}
+
+/* questão ao lado da prova */
+.tela{height:100vh;height:100dvh;display:grid;grid-template-rows:auto minmax(0,1fr) auto}
+.topo,.pe{background:var(--surface);padding:8px 16px;display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+.topo{border-bottom:1px solid var(--line)}.pe{border-top:1px solid var(--line);align-items:flex-end}
+.topo .barra{flex:1;min-width:60px}
+.meio{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+.meio>div{overflow:auto;overscroll-behavior:contain}
+#questao{padding:20px 24px 40px;background:var(--surface)}
+#questao h2{font-size:1.3rem;margin-bottom:2px}#questao h3{font-size:.95rem;margin:24px 0 8px;color:var(--muted)}
+#prova{border-left:1px solid var(--line);padding:12px}
+.pag{position:relative;margin-bottom:12px}
+.pag img{width:100%;display:block;background:#fff;cursor:zoom-in}
+.pag.grande{width:200%}.pag.grande img{cursor:zoom-out}
+.marca{position:absolute;transform:translateY(-110%);background:#fff1a8;color:#18202c;font-size:.8125rem;font-weight:700;padding:2px 8px;border-radius:5px;box-shadow:0 1px 4px #0005}
+.abas{display:none}
+.anota{flex:1 1 380px;display:grid;gap:8px}
+.anota textarea{min-height:48px;max-height:30vh}
+.chips{display:flex;gap:6px;overflow-x:auto;align-items:center;padding:2px}
+.chips button{flex:none;min-height:36px;padding:4px 12px;font-size:.875rem;max-width:260px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.chips span{flex:none}
+.altn{display:grid;grid-template-columns:30px minmax(0,1fr);gap:10px;padding:6px 8px;border:1px solid transparent;border-radius:8px}
+.altn.certa{background:var(--ok-soft);border-color:var(--ok)}
+.letra{width:26px;height:26px;border-radius:50%;border:2px solid var(--ink);display:grid;place-items:center;font:700 .8rem var(--font-ui)}
+.certa .letra{background:var(--ok);border-color:var(--ok);color:var(--sobre)}
+.altn .txt{font-family:var(--font-text)}
+.motivo{background:var(--mark);padding:8px 12px;border-radius:8px;margin:8px 0;font-size:.9rem}
+.campo{margin:0 0 10px}
+.editar .campo{border-left:3px solid var(--line);padding-left:12px}
+.campo.corrigido{border-color:var(--accent)!important;background:var(--accent-soft)}
+.fig{margin:8px 0}.fig.borda{outline:2px solid var(--bad);outline-offset:4px;border-radius:4px}
+.mini{min-height:36px;padding:4px 12px;font-size:.875rem}
+.ficha{margin-top:24px}
+summary{cursor:pointer;color:var(--accent);font-weight:600;min-height:44px;display:flex;align-items:center}
+summary::before{content:"▸";margin-right:8px}details[open]>summary::before{content:"▾"}
+a{color:var(--accent)}
+.fim{max-width:640px;margin:0 auto;padding:40px 16px 64px;display:grid;gap:20px;align-content:start}
+.fim h1{font-size:1.9rem;letter-spacing:-.02em}
+#brinde{position:fixed;left:50%;top:64px;transform:translateX(-50%);background:var(--ink);color:var(--bg);border-radius:12px;padding:8px 18px;display:flex;gap:12px;align-items:center;z-index:9;max-width:92vw}
+#brinde button{background:none;border:0;color:inherit;text-decoration:underline;padding:4px}
+@media(max-width:860px){
+  .meio{grid-template-columns:minmax(0,1fr)}
+  .abas{display:flex;gap:6px;width:100%}.abas button{flex:1}
+  .meio.ver-questao #prova,.meio.ver-prova #questao{display:none}
+  #prova{border:0}#questao{padding:16px}.passo{padding:24px 20px}
+  .pe{gap:8px;padding:8px 12px}.topo{padding:6px 12px}
+  .pe .anota{flex-basis:100%}.pe .linha{display:grid;grid-template-columns:1fr 1fr;width:100%;gap:6px}
+  .pe .linha button{padding:6px 8px;font-size:.9rem}
+  .chips{scrollbar-width:none}
+}
+/*REGRAS_CSS*/
+</style></head><body>
+<div id="aviso" role="status" hidden></div>
+<main id="raiz"><p style="padding:40px 16px;text-align:center">Abrindo a revisão…</p></main>
+<div id="brinde" role="status" hidden></div>
+<script>
+{
+/*REGRAS_JS*/
+
+const $ = (id) => document.getElementById(id);
+const raiz = $("raiz");
+const PEDIDO = "Leia os problemas novos da página de revisão e conserte. Instruções: docs/status/interface-revisao.md";
+const agora = () => new Date().toISOString();
+const copia = (x) => JSON.parse(JSON.stringify(x));
+// lembranças só deste navegador (tamanho do lote, última questão): se falhar, a página funciona igual
+const lembrar = (k, v) => { try { localStorage.setItem("revisao:" + k, JSON.stringify(v)); } catch (e) {} };
+const lembrado = (k, padrao) => { try { return JSON.parse(localStorage.getItem("revisao:" + k)) ?? padrao; } catch (e) { return padrao; } };
+
+// ================================================================ Dados: questões (arquivos) e anotações (db)
+let IND = null;                 // indice.json: todas as questões no ar, sem o texto
+const QS = new Map();           // id -> {id, prova, ano, nomeProva, numero, area, tipo, versao, mudou, avisos}
+const DB = {lotes: {}, problemas: {}, decisoes: {}};  // o que ela já anotou, por id
+let db = null, pronto = false;
+
+const arquivos = {};
+function carregar(caminho) {    // cada arquivo é baixado uma vez só
+  return arquivos[caminho] ??= fetch(caminho).then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); })
+    .catch((e) => { delete arquivos[caminho]; throw e; });
+}
+
+// ---- Gravação. Cada mudança vai para a memória, para uma cópia de segurança no navegador e, meio segundo
+// depois, para o banco da página. Uma gravação por vez em cada documento.
+let pendentes = lembrado("pendentes", {});
+const relogio = {}, gravando = {};
+let falhou = false;
+function guardar(tipo, id, dados) {
+  dados.data = agora();
+  DB[tipo][id] = dados;
+  const caminho = `${tipo}/${id}`;
+  pendentes[caminho] = copia(dados);
+  lembrar("pendentes", pendentes);
+  clearTimeout(relogio[caminho]);
+  relogio[caminho] = setTimeout(() => enviar(caminho), 500);
+  estado();
+}
+async function enviar(caminho) {
+  clearTimeout(relogio[caminho]);
+  if (!db || gravando[caminho] || !pendentes[caminho]) return;
+  gravando[caminho] = true;
+  const dados = pendentes[caminho];
+  let espera = 0;
+  try {
+    await db.doc(caminho).set(dados);
+    if (pendentes[caminho] === dados) delete pendentes[caminho];  // se mudou enquanto gravava, grava de novo
+    lembrar("pendentes", pendentes);
+    falhou = false;
+  } catch (e) { falhou = true; espera = 4000; }
+  gravando[caminho] = false;
+  if (pendentes[caminho]) { clearTimeout(relogio[caminho]); relogio[caminho] = setTimeout(() => enviar(caminho), espera); }
+  estado();
+}
+const enviarTudo = () => Object.keys(pendentes).forEach(enviar);
+document.addEventListener("visibilitychange", () => { if (document.hidden) enviarTudo(); });
+addEventListener("pagehide", enviarTudo);
+
+function estado() {
+  const e = $("estado");
+  if (!e) return;
+  const falta = Object.keys(pendentes).length;
+  e.className = falhou && falta ? "ruim" : "";
+  e.textContent = !falta ? "✓ Guardado" : falhou ? "Ainda não guardou. Tentando de novo…" : "Guardando…";
+}
+
+function avisar(texto) { $("aviso").textContent = texto || ""; $("aviso").hidden = !texto; }
+let brindeT;
+function brinde(texto, desfazer) {
+  $("brinde").innerHTML = `<span>${esc(texto)}</span>${desfazer ? "<button>Desfazer</button>" : ""}`;
+  $("brinde").hidden = false;
+  if (desfazer) $("brinde").querySelector("button").onclick = () => { desfazer(); $("brinde").hidden = true; };
+  clearTimeout(brindeT);
+  brindeT = setTimeout(() => { $("brinde").hidden = true; }, desfazer ? 8000 : 3000);
+}
+function podeGravar() {
+  if (pronto) return true;
+  brinde("Suas anotações ainda não abriram. Espere um instante ou recarregue a página.");
+  return false;
+}
+
+async function abrirAnotacoes() {
+  const demora = setTimeout(() => avisar("Suas anotações estão demorando para abrir. Pode ler as questões; para anotar, espere este aviso sumir."), 10000);
+  db = window.claude?.use ? await window.claude.use("db") : null;
+  if (!db) {
+    clearTimeout(demora);
+    avisar("Não consegui abrir suas anotações. Abra a página pelo link do claude.ai, com a sua conta, e recarregue.");
+    return;
+  }
+  const falta = new Set(Object.keys(DB));
+  for (const tipo of Object.keys(DB)) {
+    db.collection(tipo).onSnapshot((snap) => {
+      const novo = {};
+      snap.docs.forEach((d) => { novo[d.id] = copia(d.data()); });
+      // o que ainda não foi gravado vale mais que a cópia do banco, salvo se o banco tiver algo mais novo
+      for (const c of Object.keys(pendentes)) {
+        const [t, id] = [c.slice(0, c.indexOf("/")), c.slice(c.indexOf("/") + 1)];
+        if (t !== tipo) continue;
+        if (!snap.metadata.fromCache && novo[id] && novo[id].data > pendentes[c].data) { delete pendentes[c]; lembrar("pendentes", pendentes); }
+        else novo[id] = DB[t][id] && DB[t][id].data >= pendentes[c].data ? DB[t][id] : copia(pendentes[c]);
+      }
+      DB[tipo] = novo;
+      if (snap.metadata.fromCache || !falta.delete(tipo)) { if (pronto) atualizarTela(); return; }
+      if (!falta.size) { pronto = true; clearTimeout(demora); avisar(""); enviarTudo(); navegar(); }
+    }, () => {
+      clearTimeout(demora);
+      pronto = false;
+      avisar("Perdi a ligação com suas anotações. Recarregue a página para continuar; o que você já escreveu está guardado.");
+    });
+  }
+}
+
+// ================================================================ Consultas
+const nome = (q) => `Q${q.numero}${q.lingua ? (q.lingua === "ingles" ? " inglês" : " espanhol") : ""}`;
+const nomeCurto = (id) => { const q = QS.get(id); return q ? `${q.ano || "Autoral"} ${nome(q)}` : id; };
+const parte = (versao) => String(versao || "").split("-")[0];     // versão só do texto da questão, sem o comentário
+const mudouDesde = (id, versao) => !!versao && QS.has(id) && parte(QS.get(id).versao) !== parte(versao);
+// decisão que vale: a da página ou a do repositório, a mais nova (na mesma hora, a do repositório: pode ter "recorte já refeito")
+function decisao(id) {
+  const a = DB.decisoes[id], b = IND.decisoes[id];
+  if (!a || !b) return a || b || {};
+  return a.data > (b.data || "") ? a : {...b, separada: a.separada};
+}
+const loteAberto = () => Object.entries(DB.lotes).map(([id, l]) => ({id, ...l})).filter((l) => l.situacao === "aberto")
+  .sort((a, b) => b.criado.localeCompare(a.criado))[0];
+const problemas = () => Object.entries(DB.problemas).map(([id, p]) => ({id, ...p})).filter((p) => p.situacao !== "apagado")
+  .sort((a, b) => b.criado.localeCompare(a.criado));
+function vistas() {             // id -> última versão que ela viu num lote
+  const v = new Map();
+  Object.values(DB.lotes).sort((a, b) => a.criado.localeCompare(b.criado))
+    .forEach((l) => l.questoes.forEach((q) => { if (q.vista) v.set(q.id, q.versao); }));
+  return v;
+}
+
+// ---- Sorteio: a cada escolha, pega a questão que menos repete ano, área, tipo e prova dentro do lote
+function sortear(n, ja = []) {
+  const v = vistas(), escolhidas = [...ja];
+  const livres = [...QS.values()].filter((q) => !v.has(q.id) && !ja.includes(q.id))
+    .map((q) => [Math.random(), q]).sort((a, b) => a[0] - b[0]).map((x) => x[1]);
+  const conta = {};
+  const chaves = (q) => ["ano:" + q.ano, "area:" + q.area, "tipo:" + q.tipo, "prova:" + q.prova];
+  const somar = (q) => chaves(q).forEach((c) => { conta[c] = (conta[c] || 0) + 1; });
+  ja.forEach((id) => somar(QS.get(id)));
+  while (escolhidas.length < n && livres.length) {
+    let melhor = 0, menor = Infinity;
+    livres.forEach((q, i) => {
+      const peso = chaves(q).reduce((s, c) => s + (conta[c] || 0) ** 2, 0);
+      if (peso < menor) { menor = peso; melhor = i; }
+    });
+    const [q] = livres.splice(melhor, 1);
+    somar(q);
+    escolhidas.push(q.id);
+  }
+  return escolhidas;
+}
+function novoLote(problemaId) {
+  if (!podeGravar()) return;
+  const n = lembrado("tamanho", 10);
+  let ids = [];
+  if (problemaId) {             // conferir um conserto: exemplos dela, depois o que mudou de texto desde a anotação
+    const p = DB.problemas[problemaId], v = vistas();
+    ids = p.exemplos.map((e) => e.id).filter((id) => QS.has(id)).slice(0, Math.ceil(n / 2));
+    const mudadas = [...QS.values()].filter((q) => q.mudou > p.criado && !ids.includes(q.id) && parte(v.get(q.id)) !== parte(q.versao))
+      .sort(() => Math.random() - .5).map((q) => q.id);
+    ids = ids.concat(mudadas).slice(0, Math.max(ids.length, n - 2));
+  }
+  ids = sortear(n, ids);
+  if (!ids.length) return brinde("Você já viu todas as questões que estão na página.");
+  const id = "l" + Date.now().toString(36);
+  guardar("lotes", id, {criado: agora(), situacao: "aberto", atual: 0, rascunho: "", problema: problemaId || null,
+    questoes: ids.map((x) => ({id: x, versao: QS.get(x).versao, vista: false}))});
+  ir("lote");
+}
+
+// ================================================================ Navegação: #inicio, #lote, #a-fundo
+let tela = "", QA = null, campos = {}, vez = 0;   // QA: questão aberta, com o texto
+function ir(t) { if (location.hash === "#" + t) navegar(); else location.hash = t; }
+addEventListener("hashchange", () => navegar());
+function navegar() {
+  if (!IND) return;
+  const h = location.hash.slice(1);
+  if (h === "lote" && !pronto) return;            // espera as anotações abrirem
+  if (h === "lote" && loteAberto()) telaLote();
+  else if (h === "a-fundo") telaFundo();
+  else telaInicio();
+}
+// chegou mudança de outra janela ou do Claude: não mexe no que ela está escrevendo
+function atualizarTela() {
+  if (/TEXTAREA|SELECT/.test(document.activeElement?.tagName)) return;
+  if (tela === "inicio") telaInicio();
+  if (tela === "lote") chipsLote();
+}
+
+// ================================================================ Tela 1: início
+let editando = null;
+function cartaoProblema(p) {
+  const selo = {aberto: p.voltou ? "Ainda acontece: volta para conserto" : "Esperando conserto", consertado: "Consertado: falta você conferir", resolvido: "Resolvido"}[p.situacao];
+  return `<article class="prob"><span class="selo ${esc(p.situacao)}">${selo}</span>`
+    + (editando === p.id ? `<textarea id="texto-problema" rows="3" data-problema="${esc(p.id)}" aria-label="Texto do problema">${esc(p.texto)}</textarea>` : `<p>${esc(p.texto)}</p>`)
+    + (p.resposta ? `<p class="mudo peq">Claude: ${esc(p.resposta)}</p>` : "")
+    + (p.exemplos.length ? `<div class="linha"><span class="mudo peq">Exemplos:</span>${p.exemplos.map((e) =>
+      `<button class="ex" data-acao="abrir" data-id="${esc(e.id)}">${esc(nomeCurto(e.id))}${mudouDesde(e.id, e.versao) ? " · texto já mudou" : ""}</button>`).join("")}</div>` : "")
+    + `<div class="linha">${p.situacao === "consertado" ? `<button class="forte" data-acao="conferir" data-id="${esc(p.id)}" ${loteAberto() ? "disabled" : ""}>Conferir num lote novo</button>${loteAberto() ? '<span class="mudo peq">Termine antes o lote aberto.</span>' : ""}` : ""}`
+    + (p.situacao === "aberto" ? `<button class="mini" data-acao="editar" data-id="${esc(p.id)}">${editando === p.id ? "Pronto" : "Editar"}</button><button class="mini" data-acao="apagar" data-id="${esc(p.id)}">Apagar</button>` : "") + `</div></article>`;
+}
+function telaInicio() {
+  tela = "inicio"; vez++;
+  const l = loteAberto(), ps = problemas(), consertados = ps.filter((p) => p.situacao === "consertado");
+  const abertos = ps.filter((p) => p.situacao === "aberto"), resolvidos = ps.filter((p) => p.situacao === "resolvido");
+  const total = QS.size, v = [...vistas().keys()].filter((id) => QS.has(id)).length, n = lembrado("tamanho", 10);
+  const tam = `<div class="tamanhos" role="group" aria-label="Quantas questões por lote"><span>Questões por lote:</span>${[5, 10, 20].map((x) =>
+    `<button data-acao="tamanho" data-n="${x}" aria-pressed="${x === n}">${x}</button>`).join("")}</div>`;
+  let passo;
+  if (!pronto) passo = `<h2>Abrindo suas anotações…</h2>`;
+  else if (l) {
+    const feitas = l.questoes.filter((q) => q.vista).length;
+    passo = `<h2>Seu lote está na questão ${Math.min(l.atual + 1, l.questoes.length)} de ${l.questoes.length}</h2><p>${feitas} já vistas. O que você escreveu está guardado.</p>
+      <button class="forte" data-acao="continuar">Continuar o lote</button>`;
+  } else if (consertados.length) {
+    passo = `<h2>${consertados.length === 1 ? "Um problema foi consertado" : consertados.length + " problemas foram consertados"}</h2><p>“${esc(consertados[0].texto.slice(0, 160))}”</p>
+      <p>Veja um lote novo e diga se sumiu.</p>${tam}<button class="forte" data-acao="conferir" data-id="${esc(consertados[0].id)}">Conferir o conserto</button>
+      <button class="leve" data-acao="novo">Prefiro um lote comum</button>`;
+  } else if (v >= total) passo = `<h2>Você já viu todas as ${total} questões daqui</h2><p>Agora é olhar a fundo as que você separou.</p><button class="forte" data-acao="fundo">Olhar a fundo</button>`;
+  else passo = `<h2>Veja ${Math.min(n, total - v)} questões e anote o que se repete</h2><p>Compare cada uma com a prova e escreva os problemas gerais. Não precisa aprovar uma a uma.</p>
+      ${tam}<button class="forte" data-acao="novo">Começar o lote</button>`;
+  const sep = separadas().length, avs = comAviso().length;
+  raiz.innerHTML = `<div class="inicio"><header><h1>Revisão das questões</h1><span id="estado"></span></header>
+    <section class="passo">${passo}</section>
+    ${abertos.length ? `<section class="recado"><span>${abertos.length === 1 ? "1 problema espera" : abertos.length + " problemas esperam"} conserto. Para o Claude consertar, cole isto numa sessão dele:</span>
+      <code>${esc(PEDIDO)}</code><button data-acao="copiar">Copiar o pedido</button></section>` : ""}
+    ${ps.length ? `<section class="secao"><h2>Problemas que você apontou</h2>${[...consertados, ...abertos].map(cartaoProblema).join("")}
+      ${resolvidos.length ? `<details><summary>${resolvidos.length} ${resolvidos.length === 1 ? "resolvido" : "resolvidos"}</summary><div class="secao">${resolvidos.map(cartaoProblema).join("")}</div></details>` : ""}</section>` : ""}
+    <section class="secao"><h2>Quanto você já viu</h2><div class="barra" role="img" aria-label="${v} de ${total} questões vistas"><i style="width:${total ? 100 * v / total : 0}%"></i></div>
+      <span class="mudo">${v} de ${total} questões vistas em lotes. No ar: ${IND.provas.map((p) => esc(p.nome)).join("; ")}.</span></section>
+    <section class="secao"><h2>Olhar a fundo</h2><span class="mudo">${sep} ${sep === 1 ? "separada" : "separadas"} por você, ${avs} com aviso automático. Aqui você aprova, corrige o texto e marca borda errada.</span>
+      <div><button data-acao="fundo">Abrir</button></div></section></div>`;
+  estado();
+  if (editando) $("texto-problema")?.focus();
+}
+
+// ================================================================ Desenho de uma questão (lote e a fundo)
+const imagem = (f, imgs, classe) => imgs[f.img] ? `<img class="${classe}" data-dpi="${f.dpi}" src="${imgs[f.img]}" alt="Figura da questão">` : "[figura não encontrada]";
+const correcao = (chave) => (decisao(campos[chave].dono).correcoes || {})[chave];
+const valor = (chave) => { const c = correcao(chave); return c ? c.depois : campos[chave].original; };
+function estadoCampo(chave) {
+  const c = correcao(chave), o = campos[chave].original;
+  if (!c) return "";
+  if (c.depois === o) return "correção já gravada no banco";
+  return (c.antes !== o ? "ATENÇÃO: o texto mudou depois da sua correção. Compare e edite de novo. " : "corrigido por você ")
+    + `<button class="mini" data-acao="desfazer" data-chave="${esc(chave)}">Desfazer</button>`;
+}
+function campo(chave, dono, original, mostrar, editar) {
+  campos[chave] = {dono, original: original || "", mostrar};
+  if (!editar) return `<div class="campo">${mostrar(original) || "[vazio]"}</div>`;
+  const c = correcao(chave);
+  return `<div class="campo ${c && c.depois !== (original || "") ? "corrigido" : ""}" data-campo="${esc(chave)}"><div class="previa">${mostrar(valor(chave)) || "[vazio]"}</div>`
+    + `<button class="mini" data-acao="corrigir" data-chave="${esc(chave)}">Corrigir texto</button> <span class="situacao peq">${estadoCampo(chave)}</span></div>`;
+}
+function figura(chave, dono, f, imgs, editar, classe) {
+  const img = classe ? imagem(f, imgs, classe) : `<figure class="figura recorte">${imagem(f, imgs, "rec")}</figure>`;
+  if (!editar) return img;
+  const b = (decisao(dono).bordas || {})[chave];
+  return `<div class="fig ${b ? "borda" : ""}">${img}<button class="mini" data-acao="borda" data-chave="${esc(chave)}" data-dono="${esc(dono)}" data-imagem="${esc(f.img)}">${b ? "Desfazer borda errada" : "Borda errada"}</button>`
+    + (b ? (b.situacao === "refeita" ? " recorte já refeito; confira" : "")
+      + `<textarea rows="2" data-borda="${esc(chave)}" data-dono="${esc(dono)}" aria-label="O que sobra ou falta na imagem" placeholder="O que sobra ou o que falta na imagem?">${esc(b.nota)}</textarea>` : "") + "</div>";
+}
+const links = (rs) => "<ul>" + (rs || []).map((r) => `<li>${/^https:/.test(r.url) ? `<a href="${esc(r.url)}" target="_blank" rel="noopener">${esc(r.titulo)}</a>` : esc(r.titulo)}</li>`).join("") + "</ul>";
+function ficha(q, ed) {
+  const f = q.ficha;
+  if (!f) return "<p>Esta questão ainda não tem comentário.</p>";
+  const p = f.professor || {};
+  const c = (titulo, chave, t) => t == null ? "" : `<h3>${titulo}</h3>` + campo("ficha:" + chave, q.id, t, textoComent, ed);
+  return c("Entendendo a pergunta", "enunciado", f.enunciado) + c("Resposta certa", "correta", f.correta) + c("Resposta comentada", "resposta", f.resposta)
+    + (f.distratores ? "<h3>Alternativas erradas</h3>" + Object.entries(f.distratores).map(([l, t]) => `<b>${esc(l)})</b>` + campo("ficha:distratores." + l, q.id, t, textoComent, ed)).join("") : "")
+    + c("Erros comuns", "erros", f.erros) + c("Dica", "dica", f.dica) + c("Análise", "analise", f.analise)
+    + "<h3>Recursos do aluno</h3>" + links(f.recursos)
+    + c("Professor: análise", "professor.analise", p.analise) + c("Professor: em sala", "professor.em_sala", p.em_sala)
+    + c("Professor: atualidades", "professor.atualidades", p.atualidades) + "<h3>Recursos do professor</h3>" + links(p.recursos);
+}
+const textoSimples = (t) => fmt(indices(esc(t)));
+function desenharQuestao(ed) {
+  const {q, info, imgs} = QA;
+  campos = {};
+  // texto-base é compartilhado: a correção fica registrada na primeira questão do grupo
+  const dono = q.base_id ? [...QS.values()].filter((x) => x.prova === info.prova && x.base_id === q.base_id).map((x) => x.id).sort()[0] : null;
+  const blocos = (bs, prefixo, de) => `<div class="enunciado">${bs.map((b, i) => "texto" in b
+    ? campo(q.enunciado_solto && prefixo === "bloco" ? "enunciado" : `${prefixo}:${i}`, de, b.texto, (t) => htmlBlocos([{tipo: "texto", estilo: b.estilo, texto: t || ""}]), ed)
+    : figura(`${prefixo}:${i}`, de, b, imgs, ed)).join("")}</div>`;
+  const d = decisao(q.id);
+  $("questao").className = ed ? "editar" : "";
+  $("questao").innerHTML = `<h2>${esc(nome(info))}</h2><div class="mudo peq">${esc(info.nomeProva)} · ${esc(q.area)}</div>`
+    + (ed ? q.motivos.map((m) => `<p class="motivo">Aviso automático. ${esc(m)}</p>`).join("")
+      + (d.decisao && mudouDesde(q.id, d.versao) ? `<p class="motivo">O texto desta questão mudou depois da sua decisão. Confira de novo.</p>` : "") : "")
+    + (q.base.length ? "<h3>Texto compartilhado com outras questões</h3>" + blocos(q.base, "base", dono) : "")
+    + "<h3>Enunciado</h3>" + (q.imagem ? `<p class="mudo peq">A página do banco mostra esta questão como imagem:</p>` + figura("questao", q.id, q.imagem, imgs, ed) : "")
+    + blocos(q.blocos, "bloco", q.id)
+    + `<h3>Alternativas</h3><div class="alts">` + Object.entries(q.alternativas).filter(([, a]) => !q.autoral || a.texto).map(([l, a]) =>
+      `<div class="altn ${l === q.gabarito ? "certa" : ""}"><span class="letra">${l}</span><div class="txt">${a.figura
+        ? figura("alt:" + l, q.id, a.figura, imgs, ed, "alt-img rec") : campo("alt:" + l, q.id, a.texto, textoSimples, ed)}</div></div>`).join("")
+    + `</div><p><b>Gabarito: ${esc(q.gabarito || "sem gabarito")}</b></p>`
+    + (q.habilidade ? `<p class="peq mudo"><b>${esc(q.habilidade.codigo)}</b> ${esc(q.habilidade.texto)}</p>` : "")
+    + `<details class="ficha" ${lembrado("ficha", false) ? "open" : ""}><summary>Comentário da questão</summary>${ficha(q, ed)}</details>`
+    + (ed ? `<p class="mudo peq">Para formatar: linha em branco separa parágrafos; **negrito**. Na questão, __itálico__ e ++sublinhado++. No comentário, _itálico_.</p>` : "");
+  // recorte na proporção do texto, como em questoes.html (1 ponto do PDF ≈ 1,5 px)
+  $("questao").querySelectorAll("img.rec").forEach((im) => {
+    const ajustar = () => { if (im.naturalWidth) im.style.width = Math.round(im.naturalWidth * (72 / Number(im.dataset.dpi)) * 1.5) + "px"; };
+    if (im.complete) ajustar(); else im.onload = ajustar;
+  });
+  $("questao").querySelector(".ficha").ontoggle = (e) => lembrar("ficha", e.target.open);
+}
+async function buscarQuestao(id) {
+  const info = QS.get(id), P = await carregar(`provas/${info.prova}.json`);
+  const q = P.questoes.find((x) => x.id === id);
+  const usadas = [...q.base, ...q.blocos, q.imagem || {}, ...Object.values(q.alternativas).map((a) => a.figura || {})].map((x) => x.img).filter((x) => x in P.imagens);
+  const imgs = {};
+  await Promise.all([...new Set(usadas.map((x) => P.imagens[x]))].map(carregar))
+    .then((ps) => ps.forEach((p) => usadas.forEach((u) => { if (p[u]) imgs[u] = p[u]; })));
+  return {q, info, imgs, P};
+}
+async function paginasDe({q, P}) {
+  const lugares = q.lugares.filter(([p]) => P.paginas[p]);
+  const pacotes = await Promise.all(lugares.map(([p]) => carregar(P.paginas[p])));
+  return lugares.map((l, i) => ({n: l[0], coluna: l[1], altura: l[2], src: pacotes[i][l[0]]}));
+}
+async function mostrarQuestao(id, ed) {
+  const minha = ++vez;                       // se ela avançar antes de carregar, o resultado velho é descartado
+  QA = null;
+  $("questao").innerHTML = "<p>Carregando a questão…</p>";
+  $("prova").innerHTML = "<p>Carregando a página da prova…</p>";
+  try {
+    const achada = await buscarQuestao(id);
+    if (minha !== vez) return;
+    QA = achada;
+    desenharQuestao(ed);
+    $("questao").scrollTop = 0;
+    const pags = await paginasDe(QA);
+    if (minha !== vez) return;
+    const pdf = QA.P.pdf ? `<a href="${esc(QA.P.pdf)}" target="_blank" rel="noopener">Abrir o PDF do INEP</a>` : "";
+    $("prova").innerHTML = pags.map((p) => `<div class="pag"><img src="${p.src}" alt="Página ${p.n} da prova" title="Clique para ampliar">${p.altura != null
+      ? `<span class="marca" style="top:${100 * p.altura}%;left:${p.coluna ? 50 : 2}%">${esc(nome(QA.info))}</span>` : ""}</div>`).join("")
+      + `<p class="peq mudo">${pags.length ? "Clique na página para ampliar. " : QA.P.pdf ? "Não achei a página desta questão. " : "Questão de autoria: não tem prova em PDF. "}${pdf}</p>`;
+    irParaQuestaoNaProva();
+  } catch (e) {
+    if (minha === vez) $("questao").innerHTML = `<p>Não consegui carregar a questão.</p><button data-acao="recarregar">Tentar de novo</button>`;
+  }
+}
+async function irParaQuestaoNaProva() {      // rola a prova até o cabeçalho da questão
+  const m = $("prova")?.querySelector(".marca");
+  if (!m) return;
+  await m.parentNode.querySelector("img").decode().catch(() => {});
+  $("prova").scrollTop = m.parentNode.offsetTop - $("prova").offsetTop + m.offsetTop - 60;
+}
+const ABAS = `<div class="abas"><button data-acao="aba" data-aba="questao" class="ligado">Questão</button><button data-acao="aba" data-aba="prova">Página da prova</button></div>`;
+const MEIO = `<div class="meio ver-questao" id="meio"><div id="questao" tabindex="0" aria-label="Questão"></div><div id="prova" tabindex="0" aria-label="Página da prova"></div></div>`;
+
+// ================================================================ Tela 2: lote
+let L = null;                                // lote aberto (cópia de trabalho)
+const guardarLote = () => { const {id, ...dados} = L; guardar("lotes", id, dados); };
+function telaLote() {
+  L = copia(loteAberto());
+  const antes = L.questoes[L.atual]?.id;
+  L.questoes = L.questoes.filter((x) => QS.has(x.id));      // questão que saiu do ar
+  if (L.questoes[L.atual]?.id !== antes) L.atual = Math.max(0, L.questoes.findIndex((x) => !x.vista));
+  if (L.atual >= L.questoes.length) return telaFim();
+  tela = "lote";
+  const i = L.atual, q = QS.get(L.questoes[i].id), n = L.questoes.length;
+  const prob = L.problema && DB.problemas[L.problema];
+  raiz.innerHTML = `<div class="tela"><div class="topo"><button class="leve" data-acao="inicio">Início</button>
+      <b>${i + 1} de ${n}</b><div class="barra"><i style="width:${100 * (i + 1) / n}%"></i></div><span id="estado"></span>
+      ${prob ? `<div class="peq" style="width:100%">Conferindo: <b>${esc(prob.texto.slice(0, 140))}</b></div>` : ""}${ABAS}</div>
+    ${MEIO}
+    <div class="pe"><div class="anota"><div class="chips" id="chips"></div>
+      <textarea id="rascunho" rows="1" aria-label="Problema geral" placeholder="Notou um problema que deve se repetir? Escreva aqui.">${esc(L.rascunho)}</textarea></div>
+      <div class="linha"><button data-acao="problema">Guardar problema</button><button data-acao="separar" id="separar"></button>
+      <button data-acao="voltar" ${i ? "" : "disabled"}>Anterior</button><button class="forte" data-acao="proxima">${i + 1 === n ? "Terminar" : "Próxima"}</button></div></div></div>`;
+  estado(); chipsLote(); botaoSeparar(); crescer($("rascunho"));
+  mostrarQuestao(q.id, false).then(() => {   // adianta a próxima, para não esperar
+    const p = L?.questoes[i + 1];
+    if (p && tela === "lote") buscarQuestao(p.id).then(paginasDe).catch(() => {});
+  });
+}
+function chipsLote() {                        // problemas já escritos: um toque marca esta questão como exemplo
+  const c = $("chips");
+  if (!c || !L) return;
+  const id = L.questoes[L.atual].id, ps = problemas().filter((p) => p.situacao === "aberto" || p.id === L.problema);
+  c.hidden = !ps.length;
+  c.innerHTML = `<span class="peq mudo">Também aparece aqui:</span>` + ps.map((p) => {
+    const tem = p.exemplos.some((e) => e.id === id);
+    return `<button data-acao="exemplo" data-id="${esc(p.id)}" aria-pressed="${tem}" class="${tem ? "ligado" : ""}" title="${esc(p.texto)}">${tem ? "✓ " : ""}${esc(p.texto)}</button>`;
+  }).join("");
+}
+function botaoSeparar() {
+  const s = decisao(L.questoes[L.atual].id).separada;
+  $("separar").textContent = s ? "✓ Separada" : "Separar para olhar a fundo";
+  $("separar").className = s ? "ligado" : "";
+}
+function crescer(t) { t.style.height = "auto"; t.style.height = t.scrollHeight + 2 + "px"; }
+function guardarProblema() {
+  const texto = $("rascunho").value.trim();
+  if (!texto) { $("rascunho").focus(); return brinde("Escreva o problema antes de guardar."); }
+  const x = tela === "lote" ? L.questoes[L.atual] : null;
+  guardar("problemas", "p" + Date.now().toString(36), {criado: agora(), texto, situacao: "aberto", lote: L.id,
+    exemplos: x ? [{id: x.id, versao: QS.get(x.id).versao}] : []});
+  L.rascunho = ""; $("rascunho").value = ""; crescer($("rascunho"));
+  guardarLote();
+  brinde(x ? `Problema guardado, com a ${nome(QS.get(x.id))} de exemplo.` : "Problema guardado.");
+  if (tela === "lote") chipsLote(); else telaFim();
+}
+function telaFim() {
+  tela = "fim"; vez++;
+  const meus = problemas().filter((p) => p.lote === L.id), prob = L.problema && DB.problemas[L.problema];
+  raiz.innerHTML = `<div class="fim"><h1>Você viu as ${L.questoes.length} questões</h1><span id="estado"></span>
+    ${prob && prob.situacao === "consertado" ? `<section class="prob"><p>O problema “${esc(prob.texto)}” sumiu?</p><div class="linha"><button class="forte" data-acao="sumiu">Sim, sumiu</button><button data-acao="continua">Ainda acontece</button></div></section>` : ""}
+    ${meus.length ? `<section class="secao"><h2>Problemas deste lote</h2>${meus.map((p) => `<div class="prob"><p>${esc(p.texto)}</p><span class="mudo peq">${p.exemplos.length} ${p.exemplos.length === 1 ? "exemplo" : "exemplos"}</span></div>`).join("")}</section>` : ""}
+    <section class="secao"><h2>${meus.length ? "Mais algum?" : "Algum problema se repetiu?"}</h2><textarea id="rascunho" rows="2" aria-label="Problema geral" placeholder="Escreva um problema por vez. Se não houver, é só terminar.">${esc(L.rascunho)}</textarea>
+      <div><button data-acao="problema">Guardar problema</button></div></section>
+    <div class="linha"><button class="forte" data-acao="terminar">Terminar o lote</button><button class="leve" data-acao="voltar">Voltar às questões</button></div></div>`;
+  estado();
+}
+
+// ================================================================ Tela 3: a fundo
+const separadas = () => [...QS.values()].filter((q) => { const d = decisao(q.id); return (d.separada && d.decisao !== "aprovado") || d.decisao === "problema"; });
+const comAviso = () => [...QS.values()].filter((q) => q.avisos && !decisao(q.id).decisao);
+let fila = [];
+function telaFundo(id) {
+  tela = "fundo";
+  const antes = lembrado("fundo", {});
+  id = id || antes.id;
+  let filtro = id && !antes.filtro ? QS.get(id)?.prova : antes.filtro || (separadas().length ? "separadas" : comAviso().length ? "avisos" : IND.provas[0].prova);
+  const listar = (f) => (f === "separadas" ? separadas() : f === "avisos" ? comAviso() : [...QS.values()].filter((q) => q.prova === f)).map((q) => q.id);
+  fila = listar(filtro);
+  // questão aberta de propósito (exemplo) ou que acabou de ser decidida continua na lista até ela sair
+  if (id && QS.has(id) && !fila.includes(id)) fila.unshift(id);
+  if (!fila.length) { filtro = IND.provas[0].prova; fila = listar(filtro); }
+  raiz.innerHTML = `<div class="tela"><div class="topo"><button class="leve" data-acao="inicio">Início</button>
+      <select id="filtro" aria-label="Quais questões"><option value="separadas">Separadas por você (${separadas().length})</option><option value="avisos">Com aviso automático (${comAviso().length})</option>
+        ${IND.provas.map((p) => `<option value="${esc(p.prova)}">${esc(p.nome)}</option>`).join("")}</select>
+      <select id="lista" aria-label="Questão"></select><span id="estado" style="margin-left:auto"></span>${ABAS}</div>
+    ${MEIO}
+    <div class="pe"><div class="anota"><textarea id="nota" rows="1" aria-label="Nota desta questão" placeholder="Nota sobre esta questão (opcional)"></textarea></div>
+      <div class="linha"><button data-acao="decidir" data-v="aprovado" id="aprovado">Aprovar</button><button data-acao="decidir" data-v="problema" id="problema">Tem problema</button>
+      <button data-acao="excluir" id="excluir">Excluir questão</button><button data-acao="passo" data-n="-1" id="ant">Anterior</button><button class="forte" data-acao="passo" data-n="1" id="prox">Próxima</button></div></div></div>`;
+  $("filtro").value = filtro;
+  estado();
+  abrirFundo(fila.includes(id) ? id : fila[0]);
+}
+function abrirFundo(id) {
+  lembrar("fundo", {filtro: $("filtro").value, id});
+  $("lista").innerHTML = fila.map((x) => `<option value="${esc(x)}">${esc(rotuloFila(x))}</option>`).join("");
+  $("lista").value = id;
+  $("nota").value = decisao(id).nota || "";
+  crescer($("nota"));
+  botoesFundo();
+  mostrarQuestao(id, true);
+}
+const rotuloFila = (id) => { const d = decisao(id); return `${d.excluir ? "🗑 " : {aprovado: "✓ ", problema: "✗ "}[d.decisao] || ""}${nomeCurto(id)}`; };
+function botoesFundo() {
+  const id = $("lista").value, d = decisao(id), i = fila.indexOf(id);
+  $("lista").selectedOptions[0].textContent = rotuloFila(id);
+  $("aprovado").className = d.decisao === "aprovado" ? "ligado" : "";
+  $("aprovado").textContent = d.decisao === "aprovado" ? "✓ Aprovada" : "Aprovar";
+  $("problema").className = d.decisao === "problema" ? "ligado" : "";
+  $("excluir").hidden = !QS.get(id).autoral;   // só questões de autoria podem sair do banco
+  $("excluir").textContent = d.excluir ? "Desfazer exclusão" : "Excluir questão";
+  $("ant").disabled = i <= 0; $("prox").disabled = i >= fila.length - 1;
+}
+function gravarDecisao(id, mudar) {
+  if (!podeGravar()) return false;
+  const q = QS.get(id), d = Object.assign({decisao: null, nota: ""}, copia(decisao(id)));
+  mudar(d);
+  Object.assign(d, {prova: q.prova, versao: q.versao});
+  if (QA?.q.id === id) d.motivos = QA.q.motivos;
+  guardar("decisoes", id, d);
+  return true;
+}
+function corrigir(chave, texto) {
+  const {dono, original} = campos[chave];
+  return gravarDecisao(dono, (d) => {
+    d.correcoes = d.correcoes || {};
+    if (texto === original) delete d.correcoes[chave];
+    else d.correcoes[chave] = {antes: original, depois: texto};
+  });
+}
+
+// ================================================================ Cliques e digitação
+function mudarProblema(id, novo) { guardar("problemas", id, Object.assign(copia(DB.problemas[id]), novo)); }
+const ACOES = {
+  inicio: () => ir("inicio"), continuar: () => ir("lote"), fundo: () => ir("a-fundo"),
+  recarregar: () => navegar(),
+  tamanho: (b) => { lembrar("tamanho", +b.dataset.n); telaInicio(); },
+  novo: () => novoLote(), conferir: (b) => novoLote(b.dataset.id),
+  copiar: () => navigator.clipboard.writeText(PEDIDO).then(() => brinde("Copiado. Cole numa sessão do Claude."), () => brinde("Não deu para copiar. Selecione o texto e copie.")),
+  abrir: (b) => { if (!QS.has(b.dataset.id)) return brinde("Esta questão não está mais na página."); lembrar("fundo", {id: b.dataset.id}); ir("a-fundo"); },
+  editar: (b) => { if (!podeGravar()) return; editando = editando === b.dataset.id ? null : b.dataset.id; telaInicio(); },
+  apagar: (b) => {
+    if (!podeGravar()) return;
+    const id = b.dataset.id;
+    mudarProblema(id, {situacao: "apagado"}); telaInicio();
+    brinde("Problema apagado.", () => { mudarProblema(id, {situacao: "aberto"}); if (tela === "inicio") telaInicio(); });
+  },
+  aba: (b) => {
+    $("meio").className = "meio ver-" + b.dataset.aba;
+    document.querySelectorAll(".abas button").forEach((x) => { x.className = x === b ? "ligado" : ""; });
+    if (b.dataset.aba === "prova") irParaQuestaoNaProva();
+  },
+  // --- lote
+  problema: () => { if (podeGravar()) guardarProblema(); },
+  exemplo: (b) => {
+    if (!podeGravar()) return;
+    const id = L.questoes[L.atual].id, p = DB.problemas[b.dataset.id];
+    const tem = p.exemplos.some((e) => e.id === id);
+    mudarProblema(b.dataset.id, {exemplos: tem ? p.exemplos.filter((e) => e.id !== id) : [...p.exemplos, {id, versao: QS.get(id).versao}]});
+    chipsLote();
+  },
+  separar: () => { gravarDecisao(L.questoes[L.atual].id, (d) => { d.separada = !d.separada; }); botaoSeparar(); },
+  proxima: () => {
+    if (!podeGravar()) return;
+    const x = L.questoes[L.atual];
+    x.vista = true; x.versao = QS.get(x.id).versao;
+    L.atual++; guardarLote(); telaLote();
+  },
+  voltar: () => { if (!podeGravar()) return; L.atual = Math.max(0, L.atual - 1); guardarLote(); telaLote(); },
+  sumiu: () => { if (!podeGravar()) return; mudarProblema(L.problema, {situacao: "resolvido", voltou: false}); telaFim(); },
+  continua: () => {             // volta para a fila, com as questões do lote que ela marcou como exemplo
+    if (!podeGravar()) return;
+    mudarProblema(L.problema, {situacao: "aberto", voltou: true}); telaFim();
+  },
+  terminar: () => {
+    if (!podeGravar()) return;
+    if ($("rascunho").value.trim()) guardarProblema();
+    if (L.problema && DB.problemas[L.problema]?.situacao === "consertado") return brinde("Antes, responda se o problema sumiu.");
+    L.situacao = "terminado"; guardarLote(); ir("inicio");
+  },
+  // --- a fundo
+  passo: (b) => abrirFundo(fila[fila.indexOf($("lista").value) + +b.dataset.n]),
+  decidir: (b) => { gravarDecisao($("lista").value, (d) => { d.decisao = d.decisao === b.dataset.v ? null : b.dataset.v; }); botoesFundo(); },
+  excluir: () => {
+    const id = $("lista").value, era = !!decisao(id).excluir;
+    const mudar = (v) => { gravarDecisao(id, (d) => { d.excluir = v; }); if (tela === "fundo") botoesFundo(); };
+    mudar(!era);
+    if (!era && pronto) brinde("Marcada para sair do banco.", () => mudar(false));
+  },
+  corrigir: (b) => {
+    if (!podeGravar()) return;
+    const caixa = b.closest(".campo"), aberta = caixa.querySelector("textarea");
+    if (aberta) { aberta.remove(); b.textContent = "Corrigir texto"; return; }
+    const t = document.createElement("textarea");
+    t.value = valor(b.dataset.chave); t.dataset.texto = b.dataset.chave; t.setAttribute("aria-label", "Texto corrigido");
+    caixa.append(t); crescer(t); b.textContent = "Fechar"; t.focus();
+  },
+  desfazer: (b) => { if (corrigir(b.dataset.chave, campos[b.dataset.chave].original)) desenharQuestao(true); },
+  borda: (b) => {
+    const {chave, dono, imagem: arquivo} = b.dataset;
+    if (gravarDecisao(dono, (d) => {
+      d.bordas = d.bordas || {};
+      if (d.bordas[chave]) delete d.bordas[chave];
+      else d.bordas[chave] = {imagem: arquivo, nota: "", situacao: "pendente"};
+    })) desenharQuestao(true);
+  },
+};
+document.addEventListener("click", (e) => {
+  const b = e.target.closest("[data-acao]");
+  if (b) return ACOES[b.dataset.acao](b);
+  if (e.target.matches(".pag img")) e.target.parentNode.classList.toggle("grande");
+});
+document.addEventListener("change", (e) => {
+  if (e.target.id === "lista") abrirFundo(e.target.value);
+  if (e.target.id === "filtro") { lembrar("fundo", {filtro: e.target.value}); telaFundo(); }
+});
+document.addEventListener("input", (e) => {
+  const t = e.target, b = t.dataset;
+  if (t.tagName !== "TEXTAREA") return;
+  crescer(t);
+  if (!podeGravar()) return;
+  if (t.id === "rascunho") { L.rascunho = t.value; guardarLote(); }
+  else if (t.id === "nota") gravarDecisao($("lista").value, (d) => { d.nota = t.value; });
+  else if (b.problema) mudarProblema(b.problema, {texto: t.value});
+  else if (b.texto) {
+    corrigir(b.texto, t.value);
+    const caixa = t.closest(".campo"), c = correcao(b.texto);
+    caixa.querySelector(".previa").innerHTML = campos[b.texto].mostrar(t.value) || "[vazio]";
+    caixa.querySelector(".situacao").innerHTML = estadoCampo(b.texto);
+    caixa.classList.toggle("corrigido", !!c);
+  } else if (b.borda) gravarDecisao(b.dono, (d) => { Object.assign(d.bordas[b.borda], {nota: t.value, situacao: "pendente"}); });
+});
+
+// ================================================================ Começo
+async function comecar() {
+  try { IND = await carregar("indice.json"); }
+  catch (e) { raiz.innerHTML = `<div class="fim"><h1>A página não carregou</h1><p>Verifique a internet e recarregue.</p></div>`; return; }
+  IND.provas.forEach((p) => p.questoes.forEach((q) => QS.set(q.id, {...q, prova: p.prova, ano: p.ano, nomeProva: p.nome})));
+  navegar();
+  abrirAnotacoes();
+}
+comecar();
+}
+</script></body></html>

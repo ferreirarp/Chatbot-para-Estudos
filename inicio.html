@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>Projeto ENEM</title>
+<meta name="claude:search" content="Página inicial do Projeto ENEM. Mostra uma lista curta com as interfaces do projeto, cada uma com nome, uma frase sobre para que serve e o link para abrir. Faixa azul com o desenho de um cartão-resposta no topo. Também: menu, atalhos, portal, hub de links.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
+<style>
+/* Cores: as mesmas do Banco de Questões (azul de caneta e amarelo de marca-texto).
+   light-dark(cor no tema claro, cor no tema escuro) */
+:root {
+  color-scheme: light dark;
+  --fundo: light-dark(#ffffff, #11151c);
+  --texto: light-dark(#18202c, #e7ebf2);
+  --suave: light-dark(#5b6676, #a3adbc);
+  --linha: light-dark(#cfd6e1, #334050);
+  --azul:  light-dark(#2547c8, #8aa4ff);
+  --faixa: light-dark(#2547c8, #1d358f);
+  --marca: light-dark(#fff1a8, #4d4416);
+}
+:root[data-theme="light"] { color-scheme: light; }
+:root[data-theme="dark"]  { color-scheme: dark; }
+
+* { box-sizing: border-box; min-width: 0; }
+body { margin: 0; background: var(--fundo); color: var(--texto); font: 17px/1.5 Inter, system-ui, sans-serif; }
+
+/* Faixa do topo, com o cartão-resposta */
+header { background: var(--faixa); color: #fff; overflow: hidden; }
+.topo { max-width: 960px; margin: 0 auto; padding: 0 24px; height: 250px; display: flex; align-items: center; justify-content: space-between; gap: 24px; }
+h1 { margin: 0; font-size: clamp(36px, 7vw, 52px); line-height: 1.05; letter-spacing: -.02em; }
+.cartao { flex: none; width: 300px; align-self: flex-start; margin-top: 34px; transform: rotate(-5deg); }
+
+/* Lista de interfaces */
+main { max-width: 960px; margin: 0 auto; padding: 16px 24px 56px; }
+ul { list-style: none; margin: 0; padding: 0; }
+li { border-bottom: 1px solid var(--linha); }
+.item { display: flex; align-items: center; justify-content: space-between; gap: 24px; padding: 28px 0; color: inherit; text-decoration: none; }
+h2 { margin: 0 0 4px; font-size: 23px; line-height: 1.25; }
+.item p { margin: 0; color: var(--suave); max-width: 56ch; }
+.acao { flex: none; min-height: 48px; padding: 0 24px; display: grid; place-items: center; border-radius: 24px; font-weight: 600; }
+a .acao { background: var(--azul); color: var(--fundo); }
+a:hover h2 { text-decoration: underline; text-underline-offset: 4px; }
+a:focus-visible { outline: 3px solid var(--azul); outline-offset: 4px; }
+/* Sem link: etiqueta pequena, para não parecer botão */
+div.item .acao { background: var(--marca); min-height: 0; padding: 3px 10px; border-radius: 4px; font-size: 15px; font-weight: 500; align-self: center; }
+
+/* Celular: o botão desce para baixo do texto e ocupa a largura toda */
+@media (max-width: 600px) {
+  .topo { height: 190px; padding: 0 20px; gap: 12px; }
+  .cartao { width: 170px; margin-top: 30px; }
+  main { padding: 4px 20px 40px; }
+  .item { flex-direction: column; align-items: stretch; gap: 16px; padding: 24px 0; }
+  div.item .acao { align-self: flex-start; }
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="topo">
+    <h1>Projeto ENEM</h1>
+    <!-- Desenho decorativo de um cartão-resposta -->
+    <svg class="cartao" viewBox="0 0 300 330" aria-hidden="true">
+      <defs>
+        <!-- Uma linha com as 5 bolinhas, repetida de 44 em 44 -->
+        <pattern id="linha" width="300" height="44" patternUnits="userSpaceOnUse">
+          <g fill="none" stroke="#2547c8" stroke-width="2">
+            <circle cx="50" cy="28" r="15"/><circle cx="100" cy="28" r="15"/><circle cx="150" cy="28" r="15"/><circle cx="200" cy="28" r="15"/><circle cx="250" cy="28" r="15"/>
+          </g>
+          <g fill="#2547c8" font-family="Inter, sans-serif" font-size="14" font-weight="600" text-anchor="middle">
+            <text x="50" y="33">A</text><text x="100" y="33">B</text><text x="150" y="33">C</text><text x="200" y="33">D</text><text x="250" y="33">E</text>
+          </g>
+        </pattern>
+      </defs>
+      <rect width="300" height="330" rx="14" fill="#ffffff"/>
+      <rect y="88" width="300" height="44" fill="#fff1a8"/>
+      <rect width="300" height="330" fill="url(#linha)"/>
+      <g fill="#18202c">
+        <circle cx="100" cy="28" r="16"/><circle cx="200" cy="72" r="16"/><circle cx="150" cy="116" r="16"/><circle cx="50" cy="160" r="16"/><circle cx="250" cy="204" r="16"/>
+      </g>
+    </svg>
+  </div>
+</header>
+
+<main>
+  <ul id="lista"></ul>
+</main>
+
+<script>
+/* ============================================================
+   LINKS DA PÁGINA: é só aqui que você edita.
+
+   Cada interface é um bloco entre { } com três linhas:
+     nome  = o título que aparece
+     frase = para que serve, em uma frase
+     link  = o endereço, entre aspas
+
+   Link vazio ("") faz a interface aparecer como "Em construção".
+   Para incluir outra interface, copie um bloco inteiro, com a
+   vírgula do final, e troque os textos.
+   ============================================================ */
+const INTERFACES = [
+  {
+    nome: "Banco de Questões ENEM",
+    frase: "Buscar questões, ler os comentários e montar provas.",
+    link: "https://claude.ai/artifact/MYpQXjDMU9jRVsX3QY4oN7",
+  },
+  {
+    nome: "Revisão das questões",
+    frase: "Olhar uma amostra de questões e apontar o que precisa de conserto.",
+    link: "",
+  },
+];
+/* ================= fim da parte que você edita ================= */
+
+// Monta a lista na tela a partir dos blocos acima.
+for (const { nome, frase, link } of INTERFACES) {
+  // Com link, o item inteiro é clicável (<a>); sem link, é só um texto (<div>).
+  const item = document.createElement(link ? "a" : "div");
+  item.className = "item";
+  if (link) item.href = link;
+
+  const texto = document.createElement("div");
+  const titulo = document.createElement("h2");
+  titulo.textContent = nome;
+  const descricao = document.createElement("p");
+  descricao.textContent = frase;
+  texto.append(titulo, descricao);
+
+  const acao = document.createElement("span");
+  acao.className = "acao";
+  acao.textContent = link ? "Abrir" : "Em construção";
+
+  item.append(texto, acao);
+  const linha = document.createElement("li");
+  linha.append(item);
+  document.getElementById("lista").append(linha);
+}
+</script>
+</body>
+</html>

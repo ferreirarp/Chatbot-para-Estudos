@@ -27,7 +27,8 @@ e baixada por ela (a de 16 MB não baixou; a de 7 MB, com imagens em WebP, sim);
 
 **Formatação automática: feita em 26/12** (resultado, medidas e como desfazer na seção "Formatação automática", no fim deste arquivo).
 
-As seções abaixo descrevem o método anterior (arquivo baixado), que vale até a interface online ficar pronta.
+**A interface online está no ar: seguir `docs/status/interface-revisao.md`.** As seções abaixo descrevem o método anterior (arquivo baixado,
+`decisoes_*.json`, comando `guardar`), que saiu do script; ficam só como histórico.
 
 Script: `scripts/revisao_humana.py`. A página aprova, corrige textos e comentários, marca borda errada e exclui questões
 de autoria. **Autorização da Roberta (22/12/2026):** gravar no banco e nas fichas só o que ela corrigir ou excluir na

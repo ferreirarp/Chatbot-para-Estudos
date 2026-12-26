@@ -336,8 +336,40 @@
   busca (Cassini até 2017, Lei Seca 2008/2012, Copa de 2014, Lei Brasileira de Inclusão 2015, fórmula infantil do SUS
   para filhos de mães com HIV, Twitter com 280 caracteres em 2017 e nome X em 2023, relatórios da ONU sobre perda de
   espécies): conferir na revisão. Verificador: 5874 fichas, 0 erro. Manutenção: 586 antes, 586 depois.
-- **Próximo lote exato:** 2012 reaplicação D2, lote 4 (Q121-130), arquivo
-  `scripts/fichas_enem/r2012rea_D2_lote04_Q121_130.py` (modelo: lote 3; finais em
+- **2012 reaplicação D2, lote 4 (Q121-130), feito em 26/12:** `scripts/fichas_enem/r2012rea_D2_lote04_Q121_130.py`.
+  Descomplica pelo firecrawl (10 créditos, um job; resultado baixado pelo export jsonl); letras iguais ao gabarito
+  (E B C E B B B A C C). Figuras vistas e descritas (cartum do motorista e do homem do campo, foto do Palácio da
+  Alvorada); as outras são recortes de texto. Atualidades de conhecimento geral, sem busca (Lei Áurea 1888, bolha dos
+  algoritmos, barragem de Fundão em Mariana 2015, preconceito linguístico, centenário da Semana de 22, Brasília 1960 e
+  morte de Niemeyer em 2012 aos 104 anos, festivais de teatro, "histeria" retirada das classificações médicas no
+  século XX, "Alguma poesia" 1930): conferir na revisão. Verificador: 5884 fichas, 0 erro. Manutenção: 586 antes,
+  586 depois. **45 de 95.**
+- **2012 reaplicação D2, lote 5 (Q131-140), feito em 26/12:** `scripts/fichas_enem/r2012rea_D2_lote05_Q131_140.py`.
+  Descomplica pelo firecrawl (10 créditos, um job, export jsonl); letras iguais ao gabarito (E C D A C C C C B C).
+  Contas refeitas (Q136 660; Q137 B e D; Q138 fluorescente 0,75; Q139 1692/6 = 282; Q140 B 12, C 15, A 24 por kg).
+  Figuras vistas (cartum das pessoas física e jurídica; tabelas de resíduos, lâmpadas e consumo de energia).
+  Q133: o banco perdeu o negrito dos termos ("Nelson Leirner", "iconoclasta", "pelo artista"); a ficha os cita pela
+  página do Descomplica (registrado em `problemas-front-back.md`, Back). Q138: enunciado confuso sobre a eficiência
+  (240 lm/W é múltiplo das cinco eficiências; a condição não elimina modelo); dito na análise do professor. Na Q139,
+  "mediana" aparece no sentido estatístico (não é o nível). Atualidades de conhecimento geral, sem busca (grupo
+  Verde-Amarelo, Palma de Ouro de "O pagador de promessas" em 1962, origem de "iconoclasta", bonde de Santa Teresa,
+  artigo 2º do Código Civil de 2002, Lei 12.305/2010, pontos corridos desde 2003, fim das incandescentes até 2016,
+  bandeiras tarifárias desde 2015, "reduflação"): conferir na revisão. Verificador: 5894 fichas, 0 erro. Manutenção:
+  586 pendências depois (igual ao fim do lote 4). **55 de 95.**
+- **2012 reaplicação D2, lote 6 (Q141-150, sem Q146 e Q147), feito em 26/12:**
+  `scripts/fichas_enem/r2012rea_D2_lote06_Q141_150.py`. Descomplica pelo firecrawl (10 créditos, export jsonl) + 1 crédito
+  para o PDF do gabarito do INEP. 8 letras iguais ao gabarito (C D A C C A E A). Contas refeitas (Q141 1740/6 = 290;
+  Q142 22,9/0,109; Q143 Amapá +28,1; Q144 dobra simulada: E de cima-M, N-B, segundo E-R; Q145 4 250; Q148 0,37 x 0,15;
+  Q149 1 - 0,09; Q150 1 205 000 e 43 000). Figuras vistas. **Q146 e Q147 sem ficha:** o gabarito oficial (C e D) contradiz
+  as contas e o Descomplica (D e C); pedido 8 aberto em `correcao.md`, aguardando decisão da Roberta. Atualidades de
+  conhecimento geral, sem busca (OMS e quedas, Pesquisa da Pecuária Municipal do IBGE, tratamento da tuberculose no SUS
+  por 6 meses, dado com faces somando 7, descontos fora do horário de pico, Farmácia Popular para diabetes,
+  classificação indicativa, usos dos números romanos): conferir na revisão. Verificador: 5902 fichas, 0 erro.
+  Manutenção: 586 antes e depois. **63 de 95.**
+- **Pendente nesta prova:** Q146 e Q147, quando a correção marcar "pronto" no pedido 8 (arquivo
+  `r2012rea_D2_lote06b_Q146_147.py`; se o gabarito mudar, explicar ao aluno o que o oficial dizia).
+- **Próximo lote exato:** 2012 reaplicação D2, lote 7 (Q151-160), arquivo
+  `scripts/fichas_enem/r2012rea_D2_lote07_Q151_160.py` (modelo: lote 6; finais em
   `docs/status/listas/descomplica_2012rea_D2.txt`).
 - **Questões com dúvida (2013 reaplicação D1):**
   - Q59: a página do Descomplica diz B no texto e 288/A no dado estruturado; a conta refeita dá B (gabarito).
