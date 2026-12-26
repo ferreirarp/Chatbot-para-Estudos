@@ -240,8 +240,16 @@
   baixado: as figuras estão em `data/enem/2012/img/blocos/reaplicacao_D1_CD3_*`. No lote 1, conferir se o número
   da questão na página do Descomplica é o do caderno 3. Nenhuma ficha ainda. Verificador: 5749 fichas, 0 erro;
   manutenção 585 antes e depois.
-- **Próximo lote exato:** 2012 reaplicação D1, lote 1 (Q1-10), arquivo `scripts/fichas_enem/r2012rea_D1_lote01_Q001_010.py`
-  (import: `from r2012rea_D1_comum import GEO, HIS, FIL, SOC, PROVA, fontes, prof, recs, recsp, registrar`).
+- **2012 reaplicação D1, lote 1 (Q1-10), feito em 26/12:** `scripts/fichas_enem/r2012rea_D1_lote01_Q001_010.py`. As 10
+  páginas do Descomplica abertas no firecrawl (10 créditos); letras iguais ao gabarito (A D C C D E E C A D). As
+  páginas numeram pelo **caderno cinza**; nas Q1-10 número e texto coincidem com o caderno 3 (conferir nos próximos
+  lotes, porque a ordem pode mudar entre cadernos). Figuras (Guernica e foto, charge de Ziraldo, tirinha de Calvin)
+  vistas e descritas. Atualidades de conhecimento geral, sem busca (máquinas com GPS, tapeçaria de Guernica na ONU,
+  censura proibida na CF/88, 27 de janeiro, Riocentro na Comissão da Verdade, plebiscito e referendo, netos achados
+  pelas Avós da Praça de Maio): conferir na revisão. Verificador: 5759 fichas, 0 erro. Manutenção: 585 antes, **598
+  depois**; as 13 novas são de 2020 digital D2 (alternativas vazias e palavras coladas), trazidas pelo merge de outra
+  sessão, e não das fichas.
+- **Próximo lote exato:** 2012 reaplicação D1, lote 2 (Q11-20), arquivo `scripts/fichas_enem/r2012rea_D1_lote02_Q011_020.py`.
 - **Questões com dúvida (2013 reaplicação D1):**
   - Q59: a página do Descomplica diz B no texto e 288/A no dado estruturado; a conta refeita dá B (gabarito).
   - Q79: página de resolução não achada em duas buscas; ficha sem link de resolução, resposta refeita (E).
