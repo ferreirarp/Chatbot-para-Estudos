@@ -64,3 +64,10 @@ prova; só muda se mudar a lista de apontadas ou uma sorteada for excluída); 3.
   `problemas-front-back.md` (23/12). Depois do conserto, gerar de novo a página da prova que mudou.
 - Copiar a prévia para o Word (cópia real no Chromium, colada no LibreOffice; Word não testado): cada verso vira quebra de linha
   (Shift+Enter) dentro de um só parágrafo; poema, referência e comando ficam em parágrafos separados.
+
+## 26/12/2026: página da 2013 regular D2 enviada à Roberta
+- `revisao_2013_regular_D2_CD7.html`: 95 questões (21 obrigatórias), testada no Chromium, inclusive inglês e espanhol: todas abrem com
+  PDF, figuras e ficha. Nenhuma decisão recebida.
+- Defeitos já com a back, não corrigir à mão: Q099 (versos colados) e Q123 (título e subtítulo colados). Depois do conserto, gerar de novo.
+- **Q039 do D1, decisões opostas em 26/12:** o commit d7a2e5dc (17:01) registrou "deixar como ela enviou"; o 6559e357 (17:02) devolveu a
+  referência e aprovou, a pedido dela no chat. Vale hoje a versão com a referência; pergunta feita a ela.
