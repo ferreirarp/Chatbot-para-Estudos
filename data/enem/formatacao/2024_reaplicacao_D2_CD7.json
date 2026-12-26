@@ -19,6 +19,26 @@
     "motivo": "negrito fora da posição de título",
     "texto": "Tabela 2 Cidade T (°°C) UR (%)"
    }
+  ],
+  "enfases": [
+   {
+    "tipo": "negrito",
+    "antes": "eirasnomesdesetembro",
+    "texto": "Tabela 1\nTemperatura de entrada do ar (°°C",
+    "depois": "25526026527027528028"
+   },
+   {
+    "tipo": "negrito",
+    "antes": "55260265270275280285",
+    "texto": "Umidade relativa do ar (%) Redução de temperatura produzida",
+    "depois": "30a39868788909192944"
+   },
+   {
+    "tipo": "negrito",
+    "antes": "870a8025252525262626",
+    "texto": "Tabela 2\nCidade T (°°C) UR",
+    "depois": "barbalhace26058belem"
+   }
   ]
  },
  "2024-reaplicacao-D2-CD7-Q093": {
@@ -35,6 +55,14 @@
     "tipo": "fonte",
     "texto": "VASCONCELOS, Y. Moléculas inovadoras. **Pesquisa Fapesp**, n. 238, 2015 (adaptado)."
    }
+  ],
+  "enfases": [
+   {
+    "tipo": "negrito",
+    "antes": "ymoleculasinovadoras",
+    "texto": "Pesquisa Fapesp",
+    "depois": "n2382015adaptadoauti"
+   }
   ]
  },
  "2024-reaplicacao-D2-CD7-Q095": {
@@ -42,6 +70,14 @@
    {
     "tipo": "fonte",
     "texto": "PASZUN, D.; SPYCHAJ, T. Chemical Recycling of Poly (Ethylene Terephthalate). **Ind. Chem. Res**., n. 36, 1997."
+   }
+  ],
+  "enfases": [
+   {
+    "tipo": "negrito",
+    "antes": "thyleneterephthalate",
+    "texto": "Ind. Chem. Res",
+    "depois": "n361997noesquemaopet"
    }
   ]
  },
@@ -51,6 +87,26 @@
     "tipo": "fonte",
     "texto": "RAMOS, L. A. Dicas para começar e melhorar sua produção. **Revista Globo Rural**, n. 296, jun. 2010 (adaptado)."
    }
+  ],
+  "enfases": [
+   {
+    "tipo": "italico",
+    "antes": "aabelhamamangava",
+    "texto": "Xylocopa sp",
+    "depois": "eamaiseficientepolin"
+   },
+   {
+    "tipo": "italico",
+    "antes": "manhoaabelhaeuropeia",
+    "texto": "Apis mellifera",
+    "depois": "naoeumapolinizadorae"
+   },
+   {
+    "tipo": "negrito",
+    "antes": "emelhorarsuaproducao",
+    "texto": "Revista Globo Rural",
+    "depois": "n296jun2010adaptadoa"
+   }
   ]
  },
  "2024-reaplicacao-D2-CD7-Q100": {
@@ -58,6 +114,27 @@
    {
     "tipo": "fonte",
     "texto": "DIMOVSKI, A. M.; ROBERT, K. A. Artificial Light Pollution: Shifiting Spectral Wavelengths to Mitigate Physiological and Health Consequences in a Nocturnal Marsupial Mammal. , n. 329, 2018 (adaptado)."
+   }
+  ],
+  "enfases": [
+   {
+    "tipo": "negrito",
+    "antes": "aumalampadaledbranca",
+    "texto": "A",
+    "depois": "oespectrodeemissaoco"
+   },
+   {
+    "tipo": "negrito",
+    "antes": "comomaterialdoestudo",
+    "texto": "B",
+    "depois": "dimovskiamrobertkaar"
+   },
+   {
+    "tipo": "negrito",
+    "alt": "E",
+    "antes": "aaluzazultransmitida",
+    "texto": "J. Exp. Zool",
+    "depois": "n3292018adaptado"
    }
   ]
  },
@@ -75,6 +152,91 @@
     "tipo": "fonte",
     "texto": "BORGES, L.; MACHADO, P. F. L. Lavagem a seco. **Química Nova na Escola**, n. 1, fev. 2013."
    }
+  ],
+  "enfases": [
+   {
+    "tipo": "negrito",
+    "antes": "chadopfllavagemaseco",
+    "texto": "Química Nova na Escola",
+    "depois": "n1fev2013qualestrutu"
+   }
+  ]
+ },
+ "2024-reaplicacao-D2-CD7-Q104": {
+  "trechos": [],
+  "enfases": [
+   {
+    "tipo": "italico",
+    "antes": "elessesistemapodeser",
+    "texto": "k",
+    "depois": "caracterizadoporumaf"
+   },
+   {
+    "tipo": "italico",
+    "antes": "requenciadeoscilacao",
+    "texto": "w",
+    "depois": "0memquekeaconstantee"
+   },
+   {
+    "tipo": "italico",
+    "antes": "quenciadeoscilacaow0",
+    "texto": "m",
+    "depois": "emquekeaconstanteela"
+   },
+   {
+    "tipo": "italico",
+    "antes": "adeoscilacaow0memque",
+    "texto": "k",
+    "depois": "eaconstanteelasticad"
+   },
+   {
+    "tipo": "italico",
+    "antes": "tanteelasticadamolae",
+    "texto": "m",
+    "depois": "eamassatotaldosistem"
+   },
+   {
+    "tipo": "italico",
+    "antes": "paraquearelacaoentre",
+    "texto": "w",
+    "depois": "eumparametrofixobsej"
+   },
+   {
+    "tipo": "italico",
+    "antes": "treweumparametrofixo",
+    "texto": "b",
+    "depois": "seja0wbquandonaohaos"
+   },
+   {
+    "tipo": "italico",
+    "antes": "mparametrofixobseja0",
+    "texto": "w = b",
+    "depois": "quandonaohaoscilacao"
+   },
+   {
+    "tipo": "italico",
+    "antes": "rasduasrelacoesentre",
+    "texto": "w",
+    "depois": "eb0wbquandoosistemao"
+   },
+   {
+    "tipo": "italico",
+    "antes": "sduasrelacoesentrewe",
+    "texto": "b",
+    "depois": "0wbquandoosistemaosc"
+   },
+   {
+    "tipo": "italico",
+    "antes": "uasrelacoesentreweb0",
+    "texto": "w > b",
+    "depois": "quandoosistemaoscila"
+   },
+   {
+    "tipo": "italico",
+    "antes": "lgumasvezesateparar0",
+    "texto": "w < b",
+    "depois": "quandoosistemanaoosc"
+   }
   ]
  },
  "2024-reaplicacao-D2-CD7-Q106": {
@@ -82,6 +244,72 @@
    {
     "tipo": "fonte",
     "texto": "**Pesquisa de orçamentos familiares**: análise do consumo alimentar pessoal no Brasil. Disponível em: www.biblioteca.ibge.gov.br. Acesso em: 27 nov. 2019 (adaptado)."
+   }
+  ],
+  "enfases": [
+   {
+    "tipo": "negrito",
+    "antes": "a23cl355k39molmolmol",
+    "texto": "Pesquisa de orçamentos familiares",
+    "depois": "analisedoconsumoalim"
+   }
+  ]
+ },
+ "2024-reaplicacao-D2-CD7-Q107": {
+  "trechos": [],
+  "enfases": [
+   {
+    "tipo": "italico",
+    "antes": "equedadamelanciacomo",
+    "texto": "t",
+    "depois": "1domelaocomotedamaca"
+   },
+   {
+    "tipo": "italico",
+    "antes": "ciacomot1domelaocomo",
+    "texto": "t",
+    "depois": "edamacacomot23despre"
+   },
+   {
+    "tipo": "italico",
+    "antes": "elaocomotedamacacomo",
+    "texto": "t",
+    "depois": "23desprezandoseasfor"
+   },
+   {
+    "tipo": "italico",
+    "alt": "A",
+    "antes": "",
+    "texto": "t = t = t",
+    "depois": "123"
+   },
+   {
+    "tipo": "italico",
+    "alt": "B",
+    "antes": "",
+    "texto": "t > t > t",
+    "depois": "123"
+   },
+   {
+    "tipo": "italico",
+    "alt": "C",
+    "antes": "",
+    "texto": "t < t < t",
+    "depois": "123"
+   },
+   {
+    "tipo": "italico",
+    "alt": "D",
+    "antes": "",
+    "texto": "t > t < t",
+    "depois": "123"
+   },
+   {
+    "tipo": "italico",
+    "alt": "E",
+    "antes": "",
+    "texto": "t < t > t",
+    "depois": "123"
    }
   ]
  },
@@ -91,6 +319,14 @@
     "tipo": "fonte",
     "texto": "NAM, D.-H.; CHOI, K.-S. Bismuth as a New Chloride-Storage Electrode Enabling the Construction of a Practical High Capacity Desalination Battery. **Journal of the American Chemical Society**, n. 139, 2017 (adaptado)."
    }
+  ],
+  "enfases": [
+   {
+    "tipo": "negrito",
+    "antes": "ydesalinationbattery",
+    "texto": "Journal of the American Chemical Society",
+    "depois": "n1392017adaptadodura"
+   }
   ]
  },
  "2024-reaplicacao-D2-CD7-Q111": {
@@ -98,6 +334,14 @@
    {
     "tipo": "fonte",
     "texto": "SCHMIDT-NIELSEN, K. **Fisiologia animal**: adaptação ao meio ambiente. São Paulo: Santos, 2002."
+   }
+  ],
+  "enfases": [
+   {
+    "tipo": "negrito",
+    "antes": "feitoschmidtnielsenk",
+    "texto": "Fisiologia animal",
+    "depois": "adaptacaoaomeioambie"
    }
   ]
  },
@@ -115,6 +359,14 @@
     "tipo": "fonte",
     "texto": "CAIN, M. et al. **Discover Biology**. Nova York: W. W. Norton & Company, 2002 (adaptado)."
    }
+  ],
+  "enfases": [
+   {
+    "tipo": "negrito",
+    "antes": "adonafiguracainmetal",
+    "texto": "Discover Biology",
+    "depois": "novayorkwwnortoncomp"
+   }
   ]
  },
  "2024-reaplicacao-D2-CD7-Q115": {
@@ -122,6 +374,84 @@
    {
     "tipo": "fonte",
     "texto": "BEER, F. P. et al. **Vector Mechanics**: Static and Dynamic. Nova York: McGraw-Hill, 2009."
+   }
+  ],
+  "enfases": [
+   {
+    "tipo": "negrito",
+    "antes": "alatrajetorianoponto",
+    "texto": "A",
+    "depois": "mudandoseparaumaorbi"
+   },
+   {
+    "tipo": "negrito",
+    "antes": "ateliteatingiroponto",
+    "texto": "B",
+    "depois": "quecoincidecomoraiod"
+   },
+   {
+    "tipo": "negrito",
+    "antes": "oestacionarianoponto",
+    "texto": "B",
+    "depois": "efetuaseumamudancapa"
+   },
+   {
+    "tipo": "italico",
+    "antes": "srespectivamentecomo",
+    "texto": "E , E e E",
+    "depois": "12ebeerfpetalvectorm"
+   },
+   {
+    "tipo": "negrito",
+    "antes": "omoeeee12ebeerfpetal",
+    "texto": "Vector Mechanics",
+    "depois": "staticanddynamicnova"
+   },
+   {
+    "tipo": "italico",
+    "alt": "A",
+    "antes": "",
+    "texto": "E > E > E",
+    "depois": "2e1"
+   },
+   {
+    "tipo": "italico",
+    "alt": "B",
+    "antes": "",
+    "texto": "E < E < E",
+    "depois": "2e1"
+   },
+   {
+    "tipo": "italico",
+    "alt": "C",
+    "antes": "",
+    "texto": "E = E < E",
+    "depois": "1e2"
+   },
+   {
+    "tipo": "italico",
+    "alt": "D",
+    "antes": "",
+    "texto": "E < E = E",
+    "depois": "1e2"
+   },
+   {
+    "tipo": "italico",
+    "alt": "E",
+    "antes": "",
+    "texto": "E > E = E",
+    "depois": "1e2"
+   }
+  ]
+ },
+ "2024-reaplicacao-D2-CD7-Q116": {
+  "trechos": [],
+  "enfases": [
+   {
+    "tipo": "negrito",
+    "antes": "ocondrialdoindividuo",
+    "texto": "W",
+    "depois": "eigualaodoindividuo"
    }
   ]
  },
@@ -137,6 +467,38 @@
     "motivo": "negrito fora da posição de título",
     "texto": "Curvas de igual audibilidade"
    }
+  ],
+  "enfases": [
+   {
+    "tipo": "italico",
+    "antes": "limiardeaudibilidade",
+    "texto": "I",
+    "depois": "abaixodaqualosomnaoe"
+   },
+   {
+    "tipo": "italico",
+    "antes": "randezaquequantifica",
+    "texto": "0",
+    "depois": "aaudibilidadesensaca"
+   },
+   {
+    "tipo": "negrito",
+    "antes": "iferentesfrequencias",
+    "texto": "Curvas de igual audibilidade",
+    "depois": "fontehfletcherandwam"
+   },
+   {
+    "tipo": "negrito",
+    "antes": "hfletcherandwamunson",
+    "texto": "J.A.S.A",
+    "depois": "n51933magalhaesdaalv"
+   },
+   {
+    "tipo": "negrito",
+    "antes": "coesdafisicaacustica",
+    "texto": "Física na Escola",
+    "depois": "n162018considerandoa"
+   }
   ]
  },
  "2024-reaplicacao-D2-CD7-Q122": {
@@ -145,6 +507,32 @@
     "tipo": "fonte",
     "texto": "CAMPBELL, N. et al. **Biologia**. São Paulo: Artmed, 2010 (adaptado)."
    }
+  ],
+  "enfases": [
+   {
+    "tipo": "italico",
+    "antes": "",
+    "texto": "Pisaster ochraceus",
+    "depois": "eumaespeciedeestrela"
+   },
+   {
+    "tipo": "italico",
+    "antes": "saomoluscosdaespecie",
+    "texto": "Mytilus californianus",
+    "depois": "essemoluscoporsuavez"
+   },
+   {
+    "tipo": "negrito",
+    "antes": "graficocampbellnetal",
+    "texto": "Biologia",
+    "depois": "saopauloartmed2010ad"
+   },
+   {
+    "tipo": "italico",
+    "antes": "0adaptadoapresencade",
+    "texto": "Pisaster",
+    "depois": "influenciaadiversida"
+   }
   ]
  },
  "2024-reaplicacao-D2-CD7-Q123": {
@@ -152,6 +540,43 @@
    {
     "tipo": "fonte",
     "texto": "CARDOSO, A. A.; MACHADO, C. M. D.; PEREIRA, E. A. Biocombustível, o mito do combustível limpo. **Química Nova na Escola**, n. 28, maio 2008 (adaptado)."
+   }
+  ],
+  "enfases": [
+   {
+    "tipo": "negrito",
+    "antes": "todocombustivellimpo",
+    "texto": "Química Nova na Escola",
+    "depois": "n28maio2008adaptadoo"
+   }
+  ]
+ },
+ "2024-reaplicacao-D2-CD7-Q125": {
+  "trechos": [],
+  "enfases": [
+   {
+    "tipo": "negrito",
+    "antes": "einvertebradossendoo",
+    "texto": "Animal A",
+    "depois": "umosmorreguladoreoan"
+   },
+   {
+    "tipo": "negrito",
+    "antes": "laumosmorreguladoreo",
+    "texto": "Animal B",
+    "depois": "umosmoconformadoramb"
+   },
+   {
+    "tipo": "negrito",
+    "antes": "moticainternatantodo",
+    "texto": "Animal A",
+    "depois": "comodoanimalbografic"
+   },
+   {
+    "tipo": "negrito",
+    "antes": "tantodoanimalacomodo",
+    "texto": "Animal B",
+    "depois": "ograficoquerepresent"
    }
   ]
  },
@@ -163,11 +588,90 @@
    }
   ]
  },
+ "2024-reaplicacao-D2-CD7-Q128": {
+  "trechos": [],
+  "enfases": [
+   {
+    "tipo": "italico",
+    "antes": "adaumacomresistencia",
+    "texto": "R",
+    "depois": "adicionououtras20lam"
+   },
+   {
+    "tipo": "italico",
+    "antes": "deresistenciainterna",
+    "texto": "r",
+    "depois": "acorrentetotaldocirc"
+   },
+   {
+    "tipo": "italico",
+    "antes": "ocom20lampadasouseja",
+    "texto": "i",
+    "depois": "aiaoligarosistema402"
+   },
+   {
+    "tipo": "italico",
+    "antes": "om20lampadasousejaia",
+    "texto": "i",
+    "depois": "aoligarosistema4020e"
+   },
+   {
+    "tipo": "italico",
+    "alt": "B",
+    "antes": "20",
+    "texto": "R\nr",
+    "depois": "20"
+   },
+   {
+    "tipo": "italico",
+    "alt": "C",
+    "antes": "",
+    "texto": "R\nr",
+    "depois": "40rr40"
+   },
+   {
+    "tipo": "italico",
+    "alt": "C",
+    "antes": "rr40",
+    "texto": "R\nr",
+    "depois": "40"
+   },
+   {
+    "tipo": "italico",
+    "alt": "D",
+    "antes": "",
+    "texto": "R\nr",
+    "depois": "20r"
+   },
+   {
+    "tipo": "italico",
+    "alt": "D",
+    "antes": "rr20",
+    "texto": "R",
+    "depois": ""
+   },
+   {
+    "tipo": "italico",
+    "alt": "E",
+    "antes": "",
+    "texto": "r",
+    "depois": "40"
+   }
+  ]
+ },
  "2024-reaplicacao-D2-CD7-Q129": {
   "trechos": [
    {
     "tipo": "fonte",
     "texto": "SEGATTO, C. **Época**, n. 740, jul. 2012 (adaptado)."
+   }
+  ],
+  "enfases": [
+   {
+    "tipo": "negrito",
+    "antes": "00deprotecaosegattoc",
+    "texto": "Época",
+    "depois": "n740jul2012adaptadoo"
    }
   ]
  },
@@ -184,6 +688,37 @@
    {
     "tipo": "fonte",
     "texto": "SANT’ANNA, L. **O Estado de S. Paulo**, 21 fev. 2015 (adaptado)."
+   }
+  ],
+  "enfases": [
+   {
+    "tipo": "negrito",
+    "antes": "milhectaressantannal",
+    "texto": "O Estado de S. Paulo",
+    "depois": "21fev2015adaptadoess"
+   }
+  ]
+ },
+ "2024-reaplicacao-D2-CD7-Q133": {
+  "trechos": [],
+  "enfases": [
+   {
+    "tipo": "italico",
+    "antes": "apalavra",
+    "texto": "força",
+    "depois": "eusadaemnossocotidia"
+   },
+   {
+    "tipo": "italico",
+    "antes": "sticoscontemapalavra",
+    "texto": "força",
+    "depois": "empregadaemdiversosc"
+   },
+   {
+    "tipo": "italico",
+    "antes": "gemcientificadotermo",
+    "texto": "força",
+    "depois": "aparecenafrase"
    }
   ]
  },
@@ -219,11 +754,261 @@
    }
   ]
  },
+ "2024-reaplicacao-D2-CD7-Q142": {
+  "trechos": [],
+  "enfases": [
+   {
+    "tipo": "italico",
+    "antes": "gularparaleloaoplano",
+    "texto": "xOy",
+    "depois": "dochaoligadoaumahast"
+   },
+   {
+    "tipo": "italico",
+    "antes": "edemesmamedidaoponto",
+    "texto": "M",
+    "depois": "representaaposicaode"
+   },
+   {
+    "tipo": "italico",
+    "antes": "riadescritapeloponto",
+    "texto": "M",
+    "depois": "eaestudanteiitendovi"
+   },
+   {
+    "tipo": "italico",
+    "antes": "iarealizadapeloponto",
+    "texto": "M",
+    "depois": "aolongodomovimentoas"
+   },
+   {
+    "tipo": "italico",
+    "antes": "iarealizadapeloponto",
+    "texto": "M",
+    "depois": "vistaspeloestudantei"
+   },
+   {
+    "tipo": "italico",
+    "antes": "eloestudanteinoplano",
+    "texto": "yOz",
+    "depois": "epelaestudanteiinopl"
+   },
+   {
+    "tipo": "italico",
+    "antes": "laestudanteiinoplano",
+    "texto": "xOz",
+    "depois": "saorespectivamentere"
+   }
+  ]
+ },
+ "2024-reaplicacao-D2-CD7-Q144": {
+  "trechos": [],
+  "enfases": [
+   {
+    "tipo": "italico",
+    "antes": "dadedepontoschamados",
+    "texto": "pixels",
+    "depois": "quehaemcadaquadradin"
+   },
+   {
+    "tipo": "italico",
+    "alt": "A",
+    "antes": "cm2",
+    "texto": "pixel",
+    "depois": ""
+   },
+   {
+    "tipo": "italico",
+    "alt": "B",
+    "antes": "cm",
+    "texto": "pixel",
+    "depois": "cm"
+   },
+   {
+    "tipo": "italico",
+    "alt": "C",
+    "antes": "cid31pixelcid302",
+    "texto": "pixel",
+    "depois": ""
+   },
+   {
+    "tipo": "italico",
+    "alt": "D",
+    "antes": "cm",
+    "texto": "pixel",
+    "depois": ""
+   }
+  ]
+ },
  "2024-reaplicacao-D2-CD7-Q145": {
   "trechos": [
    {
     "tipo": "fonte",
     "texto": "Disponível em: http://economia.uol.com.br. Acesso em: 19 jan. 2015 (adaptado)."
+   }
+  ]
+ },
+ "2024-reaplicacao-D2-CD7-Q150": {
+  "trechos": [],
+  "enfases": [
+   {
+    "tipo": "italico",
+    "antes": "ntaavariacaodaaltura",
+    "texto": "h",
+    "depois": "daaguanogarrafaoemfu"
+   },
+   {
+    "tipo": "italico",
+    "antes": "rafaoemfuncaodotempo",
+    "texto": "t",
+    "depois": "e"
+   }
+  ]
+ },
+ "2024-reaplicacao-D2-CD7-Q151": {
+  "trechos": [],
+  "enfases": [
+   {
+    "tipo": "italico",
+    "antes": "gularsobrepondoolado",
+    "texto": "DC",
+    "depois": "aoladoabassimelaobte"
+   },
+   {
+    "tipo": "italico",
+    "antes": "repondooladodcaolado",
+    "texto": "AB",
+    "depois": "assimelaobtevedoisno"
+   },
+   {
+    "tipo": "italico",
+    "antes": "ndoumdelesoretangulo",
+    "texto": "DCNM",
+    "depois": "conformeafigura1emse"
+   },
+   {
+    "tipo": "italico",
+    "antes": "ovadobraduramantendo",
+    "texto": "N",
+    "depois": "fixoesobrepondoolado"
+   },
+   {
+    "tipo": "italico",
+    "antes": "fixoesobrepondoolado",
+    "texto": "CN",
+    "depois": "dedcnmaumsegmentodem"
+   },
+   {
+    "tipo": "italico",
+    "antes": "esobrepondooladocnde",
+    "texto": "DCNM",
+    "depois": "aumsegmentodemnessas"
+   },
+   {
+    "tipo": "italico",
+    "antes": "ndedcnmaumsegmentode",
+    "texto": "MN",
+    "depois": "essasobreposicaodete"
+   },
+   {
+    "tipo": "italico",
+    "antes": "caodeterminouumponto",
+    "texto": "P",
+    "depois": "emmnetambemumpontoqe"
+   },
+   {
+    "tipo": "italico",
+    "antes": "determinouumpontopem",
+    "texto": "MN",
+    "depois": "etambemumpontoqemdcc"
+   },
+   {
+    "tipo": "italico",
+    "antes": "opemmnetambemumponto",
+    "texto": "Q",
+    "depois": "emdcconformeafigura2"
+   },
+   {
+    "tipo": "italico",
+    "antes": "mmnetambemumpontoqem",
+    "texto": "DC",
+    "depois": "conformeafigura2cons"
+   },
+   {
+    "tipo": "italico",
+    "antes": "dadosladosotriangulo",
+    "texto": "NPQ",
+    "depois": "e"
+   }
+  ]
+ },
+ "2024-reaplicacao-D2-CD7-Q152": {
+  "trechos": [],
+  "enfases": [
+   {
+    "tipo": "italico",
+    "antes": "apressaosonora",
+    "texto": "P",
+    "depois": "medidaemnewtonpormet"
+   },
+   {
+    "tipo": "italico",
+    "antes": "eldessapressaosonora",
+    "texto": "n",
+    "depois": "medidoemdecibeldbser"
+   },
+   {
+    "tipo": "italico",
+    "antes": "expressaocid30pcid27",
+    "texto": "n",
+    "depois": "cid3120logcid28cid25"
+   },
+   {
+    "tipo": "italico",
+    "antes": "d25cid29pcid260sendo",
+    "texto": "P",
+    "depois": "2105nm2umaconstanted"
+   }
+  ]
+ },
+ "2024-reaplicacao-D2-CD7-Q153": {
+  "trechos": [],
+  "enfases": [
+   {
+    "tipo": "italico",
+    "antes": "tadopeloquadrilatero",
+    "texto": "ABCD",
+    "depois": "nessarepresentacaoos"
+   },
+   {
+    "tipo": "italico",
+    "antes": "esentacaoossegmentos",
+    "texto": "AB, BC",
+    "depois": "ecemedemrespectivame"
+   },
+   {
+    "tipo": "italico",
+    "antes": "acaoossegmentosabbce",
+    "texto": "CE",
+    "depois": "medemrespectivamente"
+   },
+   {
+    "tipo": "italico",
+    "antes": "cm34cme30cmalemdisso",
+    "texto": "E",
+    "depois": "pertenceaosegmentoac"
+   },
+   {
+    "tipo": "italico",
+    "antes": "oepertenceaosegmento",
+    "texto": "AC",
+    "depois": "eepontomediodosegmen"
+   },
+   {
+    "tipo": "italico",
+    "antes": "pontomediodosegmento",
+    "texto": "BD",
+    "depois": "amedidadaareaemcenti"
    }
   ]
  },
@@ -258,6 +1043,219 @@
     "motivo": "negrito fora da posição de título",
     "texto": "Temperaturas máximas (°°C) Cidade Abril Maio Junho Julho"
    }
+  ],
+  "enfases": [
+   {
+    "tipo": "negrito",
+    "antes": "periododoanoanterior",
+    "texto": "Temperaturas máximas (°°C\nCidade Abril Maio Junho Julho",
+    "depois": "x17272025y24222125z2"
+   }
+  ]
+ },
+ "2024-reaplicacao-D2-CD7-Q163": {
+  "trechos": [],
+  "enfases": [
+   {
+    "tipo": "italico",
+    "antes": "realassimocustototal",
+    "texto": "C",
+    "depois": "doalugueldeumamaquin"
+   },
+   {
+    "tipo": "italico",
+    "antes": "eatendaaumademandade",
+    "texto": "x",
+    "depois": "copiasmensaisemcadau"
+   },
+   {
+    "tipo": "italico",
+    "antes": "asexpressoesempresai",
+    "texto": "C",
+    "depois": "500040xempresaiic800"
+   },
+   {
+    "tipo": "italico",
+    "antes": "ssoesempresaic500040",
+    "texto": "x",
+    "depois": "empresaiic800050xemp"
+   },
+   {
+    "tipo": "italico",
+    "antes": "saic500040xempresaii",
+    "texto": "C",
+    "depois": "800050xempresaiiic20"
+   },
+   {
+    "tipo": "italico",
+    "antes": "040xempresaiic800050",
+    "texto": "x",
+    "depois": "empresaiiic2000020xe"
+   },
+   {
+    "tipo": "italico",
+    "antes": "iic800050xempresaiii",
+    "texto": "C",
+    "depois": "2000020xempresaivc11"
+   },
+   {
+    "tipo": "italico",
+    "antes": "0xempresaiiic2000020",
+    "texto": "x",
+    "depois": "empresaivc1100025xem"
+   },
+   {
+    "tipo": "italico",
+    "antes": "iic2000020xempresaiv",
+    "texto": "C",
+    "depois": "1100025xempresavc600"
+   },
+   {
+    "tipo": "italico",
+    "antes": "20xempresaivc1100025",
+    "texto": "x",
+    "depois": "empresavc600030xaesc"
+   },
+   {
+    "tipo": "italico",
+    "antes": "aivc1100025xempresav",
+    "texto": "C",
+    "depois": "600030xaescolaescolh"
+   },
+   {
+    "tipo": "italico",
+    "antes": "0025xempresavc600030",
+    "texto": "x",
+    "depois": "aescolaescolheuaempr"
+   }
+  ]
+ },
+ "2024-reaplicacao-D2-CD7-Q166": {
+  "trechos": [],
+  "enfases": [
+   {
+    "tipo": "italico",
+    "antes": "posdeenergiacinetica",
+    "texto": "E",
+    "depois": "eenergiapotencialeem"
+   },
+   {
+    "tipo": "italico",
+    "antes": "caeeenergiapotencial",
+    "texto": "E",
+    "depois": "emsistemasconservati"
+   },
+   {
+    "tipo": "italico",
+    "antes": "mecanicadadapelasoma",
+    "texto": "E + E",
+    "depois": "econstanteaolongodot"
+   },
+   {
+    "tipo": "italico",
+    "antes": "oqueaenergiacinetica",
+    "texto": "E",
+    "depois": "emquilojouledadaemfu"
+   },
+   {
+    "tipo": "italico",
+    "antes": "edadaemfuncaodotempo",
+    "texto": "t",
+    "depois": "emhoracapresentouoco"
+   },
+   {
+    "tipo": "italico",
+    "antes": "pelaenergiapotencial",
+    "texto": "E",
+    "depois": "nessesistemaconserva"
+   }
+  ]
+ },
+ "2024-reaplicacao-D2-CD7-Q167": {
+  "trechos": [],
+  "enfases": [
+   {
+    "tipo": "italico",
+    "antes": "reatotalreflorestada",
+    "texto": "A",
+    "depois": "emhectareaofinaldena"
+   },
+   {
+    "tipo": "italico",
+    "alt": "A",
+    "antes": "",
+    "texto": "A",
+    "depois": "50005n1n"
+   },
+   {
+    "tipo": "italico",
+    "alt": "B",
+    "antes": "",
+    "texto": "A",
+    "depois": "50015n1n"
+   },
+   {
+    "tipo": "italico",
+    "alt": "C",
+    "antes": "",
+    "texto": "A",
+    "depois": "500n250n"
+   },
+   {
+    "tipo": "italico",
+    "alt": "D",
+    "antes": "",
+    "texto": "A",
+    "depois": "500105n1n"
+   },
+   {
+    "tipo": "italico",
+    "alt": "E",
+    "antes": "",
+    "texto": "A",
+    "depois": "500n1250n"
+   }
+  ]
+ },
+ "2024-reaplicacao-D2-CD7-Q168": {
+  "trechos": [],
+  "enfases": [
+   {
+    "tipo": "italico",
+    "antes": "taosseguintesvalores",
+    "texto": "V",
+    "depois": "demercadoaposdecorri"
+   },
+   {
+    "tipo": "italico",
+    "antes": "ponencialqueexpressa",
+    "texto": "V",
+    "depois": "emfuncaodonumerondea"
+   },
+   {
+    "tipo": "italico",
+    "antes": "eanodeusopelarelacao",
+    "texto": "V",
+    "depois": "nvqnemqueveovalorini"
+   },
+   {
+    "tipo": "italico",
+    "antes": "nodeusopelarelacaovn",
+    "texto": "V · q",
+    "depois": "nemqueveovalorinicia"
+   },
+   {
+    "tipo": "italico",
+    "antes": "elarelacaovnvqnemque",
+    "texto": "V",
+    "depois": "eovalorinicialqeo00f"
+   },
+   {
+    "tipo": "italico",
+    "antes": "emqueveovalorinicial",
+    "texto": "q",
+    "depois": "eo00fatordedesvalori"
+   }
   ]
  },
  "2024-reaplicacao-D2-CD7-Q169": {
@@ -266,6 +1264,67 @@
    {
     "motivo": "negrito fora da posição de título",
     "texto": "Alimento Z Alimento W Vitamina (% por 100 g) (% por 100 g)"
+   }
+  ],
+  "enfases": [
+   {
+    "tipo": "negrito",
+    "antes": "ornecedecadavitamina",
+    "texto": "Alimento Z Alimento W\nVitamina\npor 100 g) (% por 100 g",
+    "depois": "x258y016ovalorminimo"
+   }
+  ]
+ },
+ "2024-reaplicacao-D2-CD7-Q170": {
+  "trechos": [],
+  "enfases": [
+   {
+    "tipo": "italico",
+    "antes": "idossuastemperaturas",
+    "texto": "y",
+    "depois": "ey12emfuncaodotempot"
+   },
+   {
+    "tipo": "italico",
+    "antes": "ossuastemperaturasye",
+    "texto": "y",
+    "depois": "12emfuncaodotempotem"
+   },
+   {
+    "tipo": "italico",
+    "antes": "yey12emfuncaodotempo",
+    "texto": "t",
+    "depois": "emsegundoestaorepres"
+   },
+   {
+    "tipo": "italico",
+    "antes": "etascomorigemnoponto",
+    "texto": "A",
+    "depois": "010equepassamrespect"
+   },
+   {
+    "tipo": "italico",
+    "antes": "tivamentepelospontos",
+    "texto": "B",
+    "depois": "2050ec4030sabesequee"
+   },
+   {
+    "tipo": "italico",
+    "antes": "ntepelospontosb2050e",
+    "texto": "C",
+    "depois": "4030sabesequeemdeter"
+   },
+   {
+    "tipo": "italico",
+    "antes": "odetempoatemperatura",
+    "texto": "y",
+    "depois": "aumentou20c1nessemes"
+   },
+   {
+    "tipo": "italico",
+    "antes": "odetempoatemperatura",
+    "texto": "y",
+    "depois": "2emgraucelsiusaument"
    }
   ]
  },
@@ -281,6 +1340,20 @@
     "motivo": "negrito fora da posição de título",
     "texto": "Distância média preferida (cm)"
    }
+  ],
+  "enfases": [
+   {
+    "tipo": "negrito",
+    "antes": "mconformeapresentado",
+    "texto": "Distância média preferida (cm",
+    "depois": "sorokowskaaetalprefe"
+   },
+   {
+    "tipo": "negrito",
+    "antes": "cesaglobalcomparison",
+    "texto": "J Cross-Cultural Psychol",
+    "depois": "n482017adaptadodentr"
+   }
   ]
  },
  "2024-reaplicacao-D2-CD7-Q176": {
@@ -295,6 +1368,14 @@
     "motivo": "negrito fora da posição de título",
     "texto": "Idade do gato Idade equivalente de um (ano) humano (ano)"
    }
+  ],
+  "enfases": [
+   {
+    "tipo": "negrito",
+    "antes": "atoeaidadedeumhumano",
+    "texto": "Idade do gato Idade equivalente de um\nano) humano (ano",
+    "depois": "15761680178418881992"
+   }
   ]
  },
  "2024-reaplicacao-D2-CD7-Q178": {
@@ -303,6 +1384,100 @@
    {
     "motivo": "negrito fora da posição de título",
     "texto": "Promoção da Petshop Shitzu Poodle semana"
+   }
+  ],
+  "enfases": [
+   {
+    "tipo": "negrito",
+    "antes": "semanaparatomarbanho",
+    "texto": "Promoção da\nPetshop Shitzu Poodle\nsemana",
+    "depois": "banhoparacaesdaracai"
+   },
+   {
+    "tipo": "negrito",
+    "antes": "abanhoparacaesdaraca",
+    "texto": "I",
+    "depois": "r2900r1800poodler150"
+   },
+   {
+    "tipo": "negrito",
+    "antes": "010dedescontonovalor",
+    "texto": "II",
+    "depois": "r2300r2000dobanhopar"
+   },
+   {
+    "tipo": "negrito",
+    "antes": "paratomarbanhoeganhe",
+    "texto": "III",
+    "depois": "r2500r2000r500dedesc"
+   },
+   {
+    "tipo": "negrito",
+    "antes": "paratomarbanhoeganhe",
+    "texto": "IV",
+    "depois": "r2200r280010dedescon"
+   },
+   {
+    "tipo": "negrito",
+    "antes": "l20dedescontonovalor",
+    "texto": "V",
+    "depois": "r3000r2400dobanhopar"
+   }
+  ]
+ },
+ "2024-reaplicacao-D2-CD7-Q179": {
+  "trechos": [],
+  "enfases": [
+   {
+    "tipo": "italico",
+    "antes": "anqueemfuncaodotempo",
+    "texto": "t",
+    "depois": "emsegundot"
+   },
+   {
+    "tipo": "italico",
+    "antes": "caodotempotemsegundo",
+    "texto": "t",
+    "depois": ""
+   },
+   {
+    "tipo": "italico",
+    "alt": "A",
+    "antes": "323",
+    "texto": "t",
+    "depois": ""
+   },
+   {
+    "tipo": "italico",
+    "alt": "B",
+    "antes": "21",
+    "texto": "t",
+    "depois": ""
+   },
+   {
+    "tipo": "italico",
+    "alt": "C",
+    "antes": "31021",
+    "texto": "t",
+    "depois": ""
+   },
+   {
+    "tipo": "italico",
+    "alt": "D",
+    "antes": "31083",
+    "texto": "t",
+    "depois": ""
+   }
+  ]
+ },
+ "2024-reaplicacao-D2-CD7-Q180": {
+  "trechos": [],
+  "enfases": [
+   {
+    "tipo": "italico",
+    "antes": "mareproducaodoquadro",
+    "texto": "Guernica",
+    "depois": "emumateladedimensoes"
    }
   ]
  }

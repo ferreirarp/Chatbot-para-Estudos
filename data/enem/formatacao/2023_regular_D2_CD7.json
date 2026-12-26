@@ -14,6 +14,14 @@
     "motivo": "negrito fora da posição de título",
     "texto": "Teste Parâmetro medido"
    }
+  ],
+  "enfases": [
+   {
+    "tipo": "negrito",
+    "antes": "sseguintesparametros",
+    "texto": "Teste Parâmetro medido",
+    "depois": "1calcio2cloreto3turb"
+   }
   ]
  },
  "2023-regular-D2-CD7-Q098": {
@@ -24,12 +32,115 @@
    }
   ]
  },
+ "2023-regular-D2-CD7-Q099": {
+  "trechos": [],
+  "enfases": [
+   {
+    "tipo": "italico",
+    "antes": "mprotozoariodogenero",
+    "texto": "Leishmania",
+    "depois": "queeencontradoemdive"
+   }
+  ]
+ },
  "2023-regular-D2-CD7-Q100": {
   "trechos": [],
   "duvidas": [
    {
     "motivo": "negrito fora da posição de título",
     "texto": "Grandeza cinemática Módulo Sentido"
+   }
+  ],
+  "enfases": [
+   {
+    "tipo": "negrito",
+    "antes": "grandezascinematicas",
+    "texto": "Grandeza cinemática Módulo Sentido",
+    "depois": "paracimav0velocidade"
+   },
+   {
+    "tipo": "italico",
+    "antes": "odulosentidoparacima",
+    "texto": "v",
+    "depois": "0velocidadeparabaixo"
+   },
+   {
+    "tipo": "italico",
+    "antes": "0velocidadeparabaixo",
+    "texto": "v",
+    "depois": "0indefinidoparacimaa"
+   },
+   {
+    "tipo": "italico",
+    "antes": "v0indefinidoparacima",
+    "texto": "a",
+    "depois": "0aceleracaoparabaixo"
+   },
+   {
+    "tipo": "italico",
+    "antes": "0aceleracaoparabaixo",
+    "texto": "a",
+    "depois": "0indefinidograndezas"
+   },
+   {
+    "tipo": "italico",
+    "antes": "combinacaocorretaeaa",
+    "texto": "v",
+    "depois": "0ea0paracimabbv0para"
+   },
+   {
+    "tipo": "italico",
+    "antes": "binacaocorretaeaav0e",
+    "texto": "a",
+    "depois": "0paracimabbv0paracim"
+   },
+   {
+    "tipo": "italico",
+    "antes": "taeaav0ea0paracimabb",
+    "texto": "v",
+    "depois": "0paracimaea0ccv0ea0p"
+   },
+   {
+    "tipo": "italico",
+    "antes": "aracimabbv0paracimae",
+    "texto": "a",
+    "depois": "0ccv0ea0parabaixoddv"
+   },
+   {
+    "tipo": "italico",
+    "antes": "imabbv0paracimaea0cc",
+    "texto": "v",
+    "depois": "0ea0parabaixoddv0par"
+   },
+   {
+    "tipo": "italico",
+    "antes": "bbv0paracimaea0ccv0e",
+    "texto": "a",
+    "depois": "0parabaixoddv0paraci"
+   },
+   {
+    "tipo": "italico",
+    "antes": "a0ccv0ea0parabaixodd",
+    "texto": "v",
+    "depois": "0paracimaea0paracima"
+   },
+   {
+    "tipo": "italico",
+    "antes": "rabaixoddv0paracimae",
+    "texto": "a",
+    "depois": "0paracimaeev0parabai"
+   },
+   {
+    "tipo": "italico",
+    "antes": "aracimaea0paracimaee",
+    "texto": "v",
+    "depois": "0parabaixoea0parabai"
+   },
+   {
+    "tipo": "italico",
+    "antes": "racimaeev0parabaixoe",
+    "texto": "a",
+    "depois": "0parabaixo"
    }
   ]
  },
@@ -39,6 +150,14 @@
     "tipo": "fonte",
     "texto": "DIMMOCK, P. W. et al. Efficacy of Selective Serotonin-Reuptake Inhibitors in Premenstrua l Syndrome: a Systematic Review. **The Lancet**, n. 9 236, 2000 (adaptado)."
    }
+  ],
+  "enfases": [
+   {
+    "tipo": "negrito",
+    "antes": "omeasystematicreview",
+    "texto": "The Lancet",
+    "depois": "n92362000adaptadoare"
+   }
   ]
  },
  "2023-regular-D2-CD7-Q104": {
@@ -46,6 +165,14 @@
    {
     "tipo": "fonte",
     "texto": "**Atualização da recomendação da Sociedade Portuguesa de Neonatologia**. Disponível em: www.spneonatologia.pt. Acesso em: 22 out. 2021 (adaptado)."
+   }
+  ],
+  "enfases": [
+   {
+    "tipo": "negrito",
+    "antes": "enaonessetipodevidro",
+    "texto": "Atualização da recomendação da Sociedade Portuguesa de Neonatologia",
+    "depois": "disponivelemwwwspneo"
    }
   ]
  },
@@ -64,6 +191,56 @@
     "motivo": "negrito fora da posição de título",
     "texto": "Aparelho do tipo 1 Aparelho do tipo 2"
    }
+  ],
+  "enfases": [
+   {
+    "tipo": "negrito",
+    "antes": "respondentesasmassas",
+    "texto": "M",
+    "depois": "em12comvelocidadecon"
+   },
+   {
+    "tipo": "negrito",
+    "antes": "spondentesasmassasme",
+    "texto": "M\n1 2",
+    "depois": "comvelocidadeconstan"
+   },
+   {
+    "tipo": "italico",
+    "antes": "lizadocomamesmaforca",
+    "texto": "F",
+    "depois": "osusuariosdevemseror"
+   },
+   {
+    "tipo": "negrito",
+    "antes": "adissipacaodeenergia",
+    "texto": "Aparelho do tipo 1 Aparelho do tipo 2",
+    "depois": "ffmm12mparaessaacade"
+   },
+   {
+    "tipo": "italico",
+    "antes": "tipo1aparelhodotipo2",
+    "texto": "F F",
+    "depois": "mm12mparaessaacademi"
+   },
+   {
+    "tipo": "negrito",
+    "antes": "po1aparelhodotipo2ff",
+    "texto": "M M\n1 2\nM",
+    "depois": "paraessaacademiaqual"
+   },
+   {
+    "tipo": "negrito",
+    "antes": "miaqualdeveserarazao",
+    "texto": "2",
+    "depois": "informadaaosusuarios"
+   },
+   {
+    "tipo": "negrito",
+    "antes": "informadaaosusuarios",
+    "texto": "M 1",
+    "depois": "1aa41bb2cc1dd2ee4"
+   }
   ]
  },
  "2023-regular-D2-CD7-Q110": {
@@ -77,6 +254,26 @@
     "motivo": "negrito fora da posição de título",
     "texto": "em grama (g)"
    }
+  ],
+  "enfases": [
+   {
+    "tipo": "negrito",
+    "antes": "oapresentadonoquadro",
+    "texto": "Frasco",
+    "depois": "iiiiiiivvviviimassad"
+   },
+   {
+    "tipo": "negrito",
+    "antes": "frascoiiiiiiivvvivii",
+    "texto": "Massa de NaCl",
+    "depois": "02040608101214emgram"
+   },
+   {
+    "tipo": "negrito",
+    "antes": "denacl02040608101214",
+    "texto": "em grama (g",
+    "depois": "oprodutoobtidoemcada"
+   }
   ]
  },
  "2023-regular-D2-CD7-Q111": {
@@ -87,11 +284,185 @@
    }
   ]
  },
+ "2023-regular-D2-CD7-Q113": {
+  "trechos": [],
+  "enfases": [
+   {
+    "tipo": "italico",
+    "antes": "o",
+    "texto": "bluetooth",
+    "depois": "eumatecnologiadecomu"
+   },
+   {
+    "tipo": "italico",
+    "antes": "dadosentresinopadrao",
+    "texto": "bluetooth",
+    "depois": "denominadodeclasse2a"
+   },
+   {
+    "tipo": "italico",
+    "antes": "araπwparaqueosinalde",
+    "texto": "bluetooth",
+    "depois": "sejadetectadopelasan"
+   }
+  ]
+ },
+ "2023-regular-D2-CD7-Q114": {
+  "trechos": [],
+  "enfases": [
+   {
+    "tipo": "negrito",
+    "antes": "enderumacargademassa",
+    "texto": "M",
+    "depois": "200kgnacarroceriacon"
+   },
+   {
+    "tipo": "negrito",
+    "antes": "asduascordasideais12",
+    "texto": "M",
+    "depois": "vnassituacoesdeacele"
+   },
+   {
+    "tipo": "italico",
+    "antes": "sduascordasideais12m",
+    "texto": "V",
+    "depois": "nassituacoesdeaceler"
+   },
+   {
+    "tipo": "italico",
+    "antes": "tonseraoaaaceleracao",
+    "texto": "T",
+    "depois": "0et200frenagemt600e1"
+   },
+   {
+    "tipo": "italico",
+    "antes": "seraoaaaceleracaot0e",
+    "texto": "T",
+    "depois": "200frenagemt600e121t"
+   },
+   {
+    "tipo": "italico",
+    "antes": "racaot0et200frenagem",
+    "texto": "T",
+    "depois": "600e121t02bbacelerac"
+   },
+   {
+    "tipo": "italico",
+    "antes": "t200frenagemt600e121",
+    "texto": "T",
+    "depois": "02bbaceleracaot0et20"
+   },
+   {
+    "tipo": "italico",
+    "antes": "0e121t02bbaceleracao",
+    "texto": "T",
+    "depois": "0et200frenagemt1400e"
+   },
+   {
+    "tipo": "italico",
+    "antes": "21t02bbaceleracaot0e",
+    "texto": "T",
+    "depois": "200frenagemt1400e121"
+   },
+   {
+    "tipo": "italico",
+    "antes": "racaot0et200frenagem",
+    "texto": "T",
+    "depois": "1400e121t02ccacelera"
+   },
+   {
+    "tipo": "italico",
+    "antes": "200frenagemt1400e121",
+    "texto": "T",
+    "depois": "02ccaceleracaot0et60"
+   },
+   {
+    "tipo": "italico",
+    "antes": "0e121t02ccaceleracao",
+    "texto": "T",
+    "depois": "0et600frenagemt600e1"
+   },
+   {
+    "tipo": "italico",
+    "antes": "21t02ccaceleracaot0e",
+    "texto": "T",
+    "depois": "600frenagemt600e121t"
+   },
+   {
+    "tipo": "italico",
+    "antes": "racaot0et600frenagem",
+    "texto": "T",
+    "depois": "600e121t02ddacelerac"
+   },
+   {
+    "tipo": "italico",
+    "antes": "t600frenagemt600e121",
+    "texto": "T",
+    "depois": "02ddaceleracaot560et"
+   },
+   {
+    "tipo": "italico",
+    "antes": "0e121t02ddaceleracao",
+    "texto": "T",
+    "depois": "560et0frenagemt0e121"
+   },
+   {
+    "tipo": "italico",
+    "antes": "t02ddaceleracaot560e",
+    "texto": "T",
+    "depois": "0frenagemt0e121t9602"
+   },
+   {
+    "tipo": "italico",
+    "antes": "racaot560et0frenagem",
+    "texto": "T",
+    "depois": "0e121t9602eeacelerac"
+   },
+   {
+    "tipo": "italico",
+    "antes": "560et0frenagemt0e121",
+    "texto": "T",
+    "depois": "9602eeaceleracaot640"
+   },
+   {
+    "tipo": "italico",
+    "antes": "121t9602eeaceleracao",
+    "texto": "T",
+    "depois": "640et0frenagemt0e121"
+   },
+   {
+    "tipo": "italico",
+    "antes": "602eeaceleracaot640e",
+    "texto": "T",
+    "depois": "0frenagemt0e121t1040"
+   },
+   {
+    "tipo": "italico",
+    "antes": "racaot640et0frenagem",
+    "texto": "T",
+    "depois": "0e121t10402"
+   },
+   {
+    "tipo": "italico",
+    "antes": "640et0frenagemt0e121",
+    "texto": "T",
+    "depois": "10402"
+   }
+  ]
+ },
  "2023-regular-D2-CD7-Q117": {
   "trechos": [
    {
     "tipo": "fonte",
     "texto": "RUAS, A. C. **O tripulante de aeronaves e a radiação ionizante**. São Paulo: Edição do Autor, 2019 (adaptado)."
+   }
+  ],
+  "enfases": [
+   {
+    "tipo": "negrito",
+    "antes": "stimadaem02msvruasac",
+    "texto": "O tripulante de aeronaves e a radiação ionizante",
+    "depois": "saopauloedicaodoauto"
    }
   ]
  },
@@ -102,6 +473,26 @@
     "motivo": "negrito fora da posição de título",
     "texto": "Composto Nomenclatura"
    }
+  ],
+  "enfases": [
+   {
+    "tipo": "negrito",
+    "antes": "adoscomocombustiveis",
+    "texto": "Composto Nomenclatura",
+    "depois": "indecanoiinheptanoii"
+   },
+   {
+    "tipo": "italico",
+    "antes": "ompostonomenclaturai",
+    "texto": "n",
+    "depois": "decanoiinheptanoiii2"
+   },
+   {
+    "tipo": "italico",
+    "antes": "menclaturaindecanoii",
+    "texto": "n",
+    "depois": "heptanoiii224trimeti"
+   }
   ]
  },
  "2023-regular-D2-CD7-Q119": {
@@ -109,6 +500,115 @@
    {
     "tipo": "fonte",
     "texto": "ZVEIBIL, V. Z. et al. **Cartilha de limpeza urbana**. Disponível em: www.ibam.org.br. Acesso em: 6 jul. 2015 (adaptado)."
+   }
+  ],
+  "enfases": [
+   {
+    "tipo": "negrito",
+    "antes": "balagemzveibilvzetal",
+    "texto": "Cartilha de limpeza urbana",
+    "depois": "disponivelemwwwibamo"
+   },
+   {
+    "tipo": "italico",
+    "antes": "xplosaolatmconsidere",
+    "texto": "R",
+    "depois": "0082molkapressaoemat"
+   }
+  ]
+ },
+ "2023-regular-D2-CD7-Q120": {
+  "trechos": [],
+  "enfases": [
+   {
+    "tipo": "negrito",
+    "antes": "esistorescadalampada",
+    "texto": "L , L",
+    "depois": "eleassociada123empar"
+   },
+   {
+    "tipo": "negrito",
+    "antes": "storescadalampadalle",
+    "texto": "L",
+    "depois": "eassociada123emparal"
+   },
+   {
+    "tipo": "negrito",
+    "antes": "ampadalleleassociada",
+    "texto": "1 2 3",
+    "depois": "emparaleloaumresisto"
+   },
+   {
+    "tipo": "italico",
+    "antes": "esistorderesistencia",
+    "texto": "R",
+    "depois": "formandoumconjuntoes"
+   },
+   {
+    "tipo": "negrito",
+    "antes": "semusoapenasalampada",
+    "texto": "L\n2",
+    "depois": "queimaenquantoasdema"
+   },
+   {
+    "tipo": "negrito",
+    "antes": "maispermanecemacesas",
+    "texto": "L",
+    "depois": "rrllfontedeenergiare"
+   },
+   {
+    "tipo": "italico",
+    "antes": "aispermanecemacesasl",
+    "texto": "R\nR",
+    "depois": "llfontedeenergiaremr"
+   },
+   {
+    "tipo": "negrito",
+    "antes": "spermanecemacesaslrr",
+    "texto": "L\nL",
+    "depois": "fontedeenergiaremrel"
+   },
+   {
+    "tipo": "italico",
+    "antes": "slrrllfontedeenergia",
+    "texto": "R",
+    "depois": "emrelacaoasituacaoem"
+   },
+   {
+    "tipo": "negrito",
+    "antes": "ncionamaposaqueimade",
+    "texto": "L",
+    "depois": "osbrilhosdas2lampada"
+   },
+   {
+    "tipo": "negrito",
+    "antes": "ueimadelosbrilhosdas",
+    "texto": "2",
+    "depois": "lampadasseraoaaosmes"
+   },
+   {
+    "tipo": "negrito",
+    "antes": "osddmenosintensopara",
+    "texto": "L",
+    "depois": "eomesmoparal13eemais"
+   },
+   {
+    "tipo": "negrito",
+    "antes": "ensoparaleomesmopara",
+    "texto": "L\n1 3",
+    "depois": "eemaisintensoparalem"
+   },
+   {
+    "tipo": "negrito",
+    "antes": "l13eemaisintensopara",
+    "texto": "L",
+    "depois": "emenosintensoparal13"
+   },
+   {
+    "tipo": "negrito",
+    "antes": "ralemenosintensopara",
+    "texto": "L\n1 3",
+    "depois": ""
    }
   ]
  },
@@ -128,6 +628,32 @@
     "motivo": "negrito fora da posição de título",
     "texto": "Elemento metálico Eletronegatividade"
    }
+  ],
+  "enfases": [
+   {
+    "tipo": "italico",
+    "antes": "maespeciedebiocarvao",
+    "texto": "biochar",
+    "depois": "obtidodaqueimademate"
+   },
+   {
+    "tipo": "negrito",
+    "antes": "ioeiguala344oooomnmn",
+    "texto": "Solo com biocarvão Solo fertilizado",
+    "depois": "oquadroapresentaosva"
+   },
+   {
+    "tipo": "negrito",
+    "antes": "coelementosmetalicos",
+    "texto": "Elemento metálico Eletronegatividade",
+    "depois": "k082ca100mg131zn165f"
+   },
+   {
+    "tipo": "negrito",
+    "antes": "lchemistsoftheamazon",
+    "texto": "ChemMatters",
+    "depois": "fev2009adaptadoocati"
+   }
   ]
  },
  "2023-regular-D2-CD7-Q123": {
@@ -145,6 +671,26 @@
     "motivo": "negrito fora da posição de título",
     "texto": "Diclofenaco sódico Butilbrometo de escopolamina"
    }
+  ],
+  "enfases": [
+   {
+    "tipo": "negrito",
+    "antes": "lanadoibuprofenoeoho",
+    "texto": "Ibuprofeno",
+    "depois": "alemdoibuprofenodest"
+   },
+   {
+    "tipo": "negrito",
+    "antes": "rhhnonnnnsonaoooohoo",
+    "texto": "Fenacetina Paracetamol Dipirona sódica",
+    "depois": "clnbronhclonaoohohod"
+   },
+   {
+    "tipo": "negrito",
+    "antes": "aclnbronhclonaoohoho",
+    "texto": "Diclofenaco sódico Butilbrometo de escopolamina",
+    "depois": "oprincipioativoqueap"
+   }
   ]
  },
  "2023-regular-D2-CD7-Q125": {
@@ -157,6 +703,20 @@
     "tipo": "fonte",
     "texto": "MORENO, T. **Três anos após dar à luz, mãe portadora de síndrome de Down revela detalhes de seu dia a dia**. Disponível em: www.band.uol.com.br. Acesso em: 31 out. 2013 (adaptado)."
    }
+  ],
+  "enfases": [
+   {
+    "tipo": "negrito",
+    "antes": "",
+    "texto": "Pais com síndrome de Down",
+    "depois": "asindromededowneumaa"
+   },
+   {
+    "tipo": "negrito",
+    "antes": "indromededownmorenot",
+    "texto": "Três anos após dar à luz, mãe portadora de síndrome de Down revela detalhes de seu dia a dia",
+    "depois": "disponivelemwwwbandu"
+   }
   ]
  },
  "2023-regular-D2-CD7-Q127": {
@@ -168,6 +728,44 @@
    {
     "tipo": "fonte",
     "texto": "ALBERTS, B. et al. **Biologia molecular da célula**. Porto Alegre: Artmed, 2010 (adaptado)."
+   }
+  ],
+  "enfases": [
+   {
+    "tipo": "negrito",
+    "antes": "",
+    "texto": "Toxicidade do cianeto",
+    "depois": "aproducaodeatpdepend"
+   },
+   {
+    "tipo": "italico",
+    "antes": "techegaremacitocromo",
+    "texto": "c",
+    "depois": "oxidasereduzindoofe3"
+   },
+   {
+    "tipo": "italico",
+    "antes": "itiodefe3dacitocromo",
+    "texto": "c",
+    "depois": "oxidaseimpedindoasua"
+   },
+   {
+    "tipo": "italico",
+    "antes": "ansportadorcitocromo",
+    "texto": "c",
+    "depois": "123oxidaseco2nadhofx"
+   },
+   {
+    "tipo": "negrito",
+    "antes": "afe212o2albertsbetal",
+    "texto": "Biologia molecular da célula",
+    "depois": "portoalegreartmed201"
+   },
+   {
+    "tipo": "italico",
+    "antes": "decarbonoeecitocromo",
+    "texto": "c",
+    "depois": "oxidase"
    }
   ]
  },
@@ -183,6 +781,20 @@
     "motivo": "negrito fora da posição de título",
     "texto": "Aldrin"
    }
+  ],
+  "enfases": [
+   {
+    "tipo": "negrito",
+    "antes": "audehchclclcclclclcl",
+    "texto": "Aldrin",
+    "depois": "viegasjuniorcterpeno"
+   },
+   {
+    "tipo": "negrito",
+    "antes": "rolequimicodeinsetos",
+    "texto": "Química Nova",
+    "depois": "v26n32003adaptadoump"
+   }
   ]
  },
  "2023-regular-D2-CD7-Q130": {
@@ -190,6 +802,14 @@
    {
     "tipo": "fonte",
     "texto": "**Cafeteria adota copo reutilizável feito com casca de café**. Disponível em: www.gazetadopovo.com.br. Acesso em: 5 dez. 2019 (adaptado)."
+   }
+  ],
+  "enfases": [
+   {
+    "tipo": "negrito",
+    "antes": "uentarnaparteexterna",
+    "texto": "Cafeteria adota copo reutilizável feito com casca de café",
+    "depois": "disponivelemwwwgazet"
    }
   ]
  },
@@ -199,6 +819,211 @@
     "tipo": "fonte",
     "texto": "CAVAGIS, A. D. M.; PEREIRA, E. A.; OLIVEIRA, L. C. Um método simples para avaliar o teor de sacarose e CO em refrigerantes. **Química Nova na Escola**, n. 3, ago. 2014 (adaptado)."
    }
+  ],
+  "enfases": [
+   {
+    "tipo": "negrito",
+    "antes": "seecoemrefrigerantes",
+    "texto": "Química Nova na Escola",
+    "depois": "n3ago2014adaptado2en"
+   }
+  ]
+ },
+ "2023-regular-D2-CD7-Q132": {
+  "trechos": [],
+  "enfases": [
+   {
+    "tipo": "negrito e italico",
+    "antes": "verificouqueapressao",
+    "texto": "P",
+    "depois": "nointeriordospneusna"
+   },
+   {
+    "tipo": "negrito",
+    "antes": "atemperaturadospneus",
+    "texto": "0",
+    "depois": "erataposumlongoperio"
+   },
+   {
+    "tipo": "negrito e italico",
+    "antes": "peraturadospneus0era",
+    "texto": "T",
+    "depois": "aposumlongoperiodoem"
+   },
+   {
+    "tipo": "negrito e italico",
+    "antes": "atemperaturaambiente",
+    "texto": "T",
+    "depois": "duranteo0resfriament"
+   },
+   {
+    "tipo": "negrito",
+    "antes": "uraambientetduranteo",
+    "texto": "0",
+    "depois": "resfriamentonaohaalt"
+   },
+   {
+    "tipo": "italico",
+    "antes": "mrelacaoatemperatura",
+    "texto": "P × T",
+    "depois": "saorepresentadospelo"
+   },
+   {
+    "tipo": "italico",
+    "antes": "esentadospelografico",
+    "texto": "P",
+    "depois": "pappap0aaddp0tttkttt"
+   },
+   {
+    "tipo": "italico",
+    "antes": "ntadospelograficoppa",
+    "texto": "P",
+    "depois": "pap0aaddp0tttktttk00"
+   },
+   {
+    "tipo": "negrito e italico",
+    "antes": "dospelograficoppappa",
+    "texto": "P",
+    "depois": "0aaddp0tttktttk00ppa"
+   },
+   {
+    "tipo": "negrito",
+    "antes": "ospelograficoppappap",
+    "texto": "0",
+    "depois": "aaddp0tttktttk00ppap"
+   },
+   {
+    "tipo": "negrito e italico",
+    "antes": "ograficoppappap0aadd",
+    "texto": "P",
+    "depois": "0tttktttk00ppappapp0"
+   },
+   {
+    "tipo": "negrito",
+    "antes": "graficoppappap0aaddp",
+    "texto": "0",
+    "depois": "tttktttk00ppappapp00"
+   },
+   {
+    "tipo": "negrito e italico",
+    "antes": "raficoppappap0aaddp0",
+    "texto": "T T",
+    "depois": "tktttk00ppappapp00bb"
+   },
+   {
+    "tipo": "italico",
+    "antes": "ficoppappap0aaddp0tt",
+    "texto": "T",
+    "depois": "ktttk00ppappapp00bbe"
+   },
+   {
+    "tipo": "negrito e italico",
+    "antes": "coppappap0aaddp0tttk",
+    "texto": "T T",
+    "depois": "tk00ppappapp00bbeett"
+   },
+   {
+    "tipo": "italico",
+    "antes": "ppappap0aaddp0tttktt",
+    "texto": "T",
+    "depois": "k00ppappapp00bbeettt"
+   },
+   {
+    "tipo": "negrito",
+    "antes": "appap0aaddp0tttktttk",
+    "texto": "0 0",
+    "depois": "ppappapp00bbeetttktt"
+   },
+   {
+    "tipo": "italico",
+    "antes": "pap0aaddp0tttktttk00",
+    "texto": "P",
+    "depois": "pappapp00bbeetttkttt"
+   },
+   {
+    "tipo": "italico",
+    "antes": "0aaddp0tttktttk00ppa",
+    "texto": "P",
+    "depois": "papp00bbeetttktttk00"
+   },
+   {
+    "tipo": "negrito e italico",
+    "antes": "ddp0tttktttk00ppappa",
+    "texto": "P P",
+    "depois": "00bbeetttktttk00ppac"
+   },
+   {
+    "tipo": "negrito",
+    "antes": "p0tttktttk00ppappapp",
+    "texto": "0 0",
+    "depois": "bbeetttktttk00ppaccp"
+   },
+   {
+    "tipo": "negrito e italico",
+    "antes": "tttk00ppappapp00bbee",
+    "texto": "T T",
+    "depois": "tktttk00ppaccp0tttk0"
+   },
+   {
+    "tipo": "italico",
+    "antes": "tk00ppappapp00bbeett",
+    "texto": "T",
+    "depois": "ktttk00ppaccp0tttk0"
+   },
+   {
+    "tipo": "negrito e italico",
+    "antes": "00ppappapp00bbeetttk",
+    "texto": "T T",
+    "depois": "tk00ppaccp0tttk0"
+   },
+   {
+    "tipo": "italico",
+    "antes": "ppappapp00bbeetttktt",
+    "texto": "T",
+    "depois": "k00ppaccp0tttk0"
+   },
+   {
+    "tipo": "negrito",
+    "antes": "appapp00bbeetttktttk",
+    "texto": "0\n0",
+    "depois": "ppaccp0tttk0"
+   },
+   {
+    "tipo": "italico",
+    "antes": "papp00bbeetttktttk00",
+    "texto": "P",
+    "depois": "paccp0tttk0"
+   },
+   {
+    "tipo": "negrito e italico",
+    "antes": "0bbeetttktttk00ppacc",
+    "texto": "P",
+    "depois": "0tttk0"
+   },
+   {
+    "tipo": "negrito",
+    "antes": "bbeetttktttk00ppaccp",
+    "texto": "0",
+    "depois": "tttk0"
+   },
+   {
+    "tipo": "negrito e italico",
+    "antes": "beetttktttk00ppaccp0",
+    "texto": "T T",
+    "depois": "tk0"
+   },
+   {
+    "tipo": "italico",
+    "antes": "etttktttk00ppaccp0tt",
+    "texto": "T",
+    "depois": "k0"
+   },
+   {
+    "tipo": "negrito",
+    "antes": "ttktttk00ppaccp0tttk",
+    "texto": "0",
+    "depois": ""
+   }
   ]
  },
  "2023-regular-D2-CD7-Q133": {
@@ -207,6 +1032,14 @@
    {
     "motivo": "negrito fora da posição de título",
     "texto": "Tensoativo não biodegradável"
+   }
+  ],
+  "enfases": [
+   {
+    "tipo": "negrito",
+    "antes": "obiodegradavelsooona",
+    "texto": "Tensoativo não biodegradável",
+    "depois": "qualmodificacaoquimi"
    }
   ]
  },
@@ -220,6 +1053,37 @@
     "tipo": "fonte",
     "texto": "DIAS, V. M. **Micronúcleos em células tumorais**: biologia e implicações para a tumorigênese. Dissertação de Mestrado. USP, 2006 (adaptado)."
    }
+  ],
+  "enfases": [
+   {
+    "tipo": "negrito",
+    "antes": "",
+    "texto": "Avaliação de substâncias genotóxicas",
+    "depois": "oensaiodemicronucleo"
+   },
+   {
+    "tipo": "negrito",
+    "antes": "divisaocelulardiasvm",
+    "texto": "Micronúcleos em células tumorais",
+    "depois": "biologiaeimplicacoes"
+   }
+  ]
+ },
+ "2023-regular-D2-CD7-Q135": {
+  "trechos": [],
+  "enfases": [
+   {
+    "tipo": "negrito",
+    "antes": "soredetectordepulsos",
+    "texto": "Rocha\nLíquido",
+    "depois": "450mrochaavelocidade"
+   },
+   {
+    "tipo": "negrito",
+    "antes": "lsosrochaliquido450m",
+    "texto": "Rocha",
+    "depois": "avelocidadedosomnaca"
+   }
   ]
  },
  "2023-regular-D2-CD7-Q137": {
@@ -229,6 +1093,14 @@
     "motivo": "negrito fora da posição de título",
     "texto": "Quantidade de Salário Setor funcionários (em real)"
    }
+  ],
+  "enfases": [
+   {
+    "tipo": "negrito",
+    "antes": "srespectivossalarios",
+    "texto": "Quantidade de Salário\nSetor\nfuncionários (em real",
+    "depois": "producao75200000admi"
+   }
   ]
  },
  "2023-regular-D2-CD7-Q139": {
@@ -237,6 +1109,14 @@
    {
     "motivo": "negrito fora da posição de título",
     "texto": "Vendas Vendas Vendas Produto em abril em maio em junho (unidade) (unidade) (unidade)"
+   }
+  ],
+  "enfases": [
+   {
+    "tipo": "negrito",
+    "antes": "apresentadosnatabela",
+    "texto": "Vendas Vendas Vendas\nProduto em abril em maio em junho\nunidade) (unidade) (unidade",
+    "depois": "l8090100ll190170150o"
    }
   ]
  },
@@ -252,6 +1132,145 @@
     "motivo": "negrito fora da posição de título",
     "texto": "Horário (h) Nível da água (m)"
    }
+  ],
+  "enfases": [
+   {
+    "tipo": "negrito",
+    "antes": "modiaconformeoquadro",
+    "texto": "Horário (h) Nível da água (m",
+    "depois": "60005800111200231500"
+   }
+  ]
+ },
+ "2023-regular-D2-CD7-Q145": {
+  "trechos": [],
+  "enfases": [
+   {
+    "tipo": "italico",
+    "antes": "entadanafiguraoponto",
+    "texto": "Q",
+    "depois": "1representaaposicaod"
+   },
+   {
+    "tipo": "italico",
+    "antes": "stacomabolaospontosq",
+    "texto": "Q , Q , Q",
+    "depois": "eqtambemindicamposic"
+   },
+   {
+    "tipo": "italico",
+    "antes": "omabolaospontosqqqqe",
+    "texto": "Q",
+    "depois": "tambemindicamposicoe"
+   },
+   {
+    "tipo": "italico",
+    "antes": "mesmaequipeeospontos",
+    "texto": "A",
+    "depois": "ebindicamosdoispesda"
+   },
+   {
+    "tipo": "italico",
+    "antes": "smaequipeeospontosae",
+    "texto": "B",
+    "depois": "indicamosdoispesdatr"
+   },
+   {
+    "tipo": "italico",
+    "antes": "idaretratadoojogador",
+    "texto": "Q",
+    "depois": "temapossedabolaque1s"
+   },
+   {
+    "tipo": "italico",
+    "antes": "jogadoresdasposicoes",
+    "texto": "Q , n",
+    "depois": "23456cujoanguloaqbte"
+   },
+   {
+    "tipo": "italico",
+    "antes": "oesqn23456cujoangulo",
+    "texto": "AQ B",
+    "depois": "tenhaamesmannmedidad"
+   },
+   {
+    "tipo": "italico",
+    "antes": "anguloaqbtenhaamesma",
+    "texto": "n n",
+    "depois": "medidadoanguloaqb1q3"
+   },
+   {
+    "tipo": "italico",
+    "antes": "esmannmedidadoangulo",
+    "texto": "AQB",
+    "depois": "1q3aq4q2αbq5q1q6qual"
+   },
+   {
+    "tipo": "italico",
+    "antes": "nnmedidadoanguloaqb1",
+    "texto": "Q",
+    "depois": "3aq4q2αbq5q1q6qualeo"
+   },
+   {
+    "tipo": "italico",
+    "antes": "medidadoanguloaqb1q3",
+    "texto": "A\nQ",
+    "depois": "4q2αbq5q1q6qualeojog"
+   },
+   {
+    "tipo": "italico",
+    "antes": "idadoanguloaqb1q3aq4",
+    "texto": "Q",
+    "depois": "2αbq5q1q6qualeojogad"
+   },
+   {
+    "tipo": "italico",
+    "antes": "doanguloaqb1q3aq4q2α",
+    "texto": "B Q",
+    "depois": "5q1q6qualeojogadorqu"
+   },
+   {
+    "tipo": "italico",
+    "antes": "nguloaqb1q3aq4q2αbq5",
+    "texto": "Q",
+    "depois": "1q6qualeojogadorquer"
+   },
+   {
+    "tipo": "italico",
+    "antes": "uloaqb1q3aq4q2αbq5q1",
+    "texto": "Q",
+    "depois": "6qualeojogadorquerec"
+   },
+   {
+    "tipo": "italico",
+    "antes": "orquereceberaabolaaa",
+    "texto": "Q",
+    "depois": "2bbq3ccq4ddq5eeq6"
+   },
+   {
+    "tipo": "italico",
+    "antes": "ereceberaabolaaaq2bb",
+    "texto": "Q",
+    "depois": "3ccq4ddq5eeq6"
+   },
+   {
+    "tipo": "italico",
+    "antes": "eberaabolaaaq2bbq3cc",
+    "texto": "Q",
+    "depois": "4ddq5eeq6"
+   },
+   {
+    "tipo": "italico",
+    "antes": "aabolaaaq2bbq3ccq4dd",
+    "texto": "Q",
+    "depois": "5eeq6"
+   },
+   {
+    "tipo": "italico",
+    "antes": "laaaq2bbq3ccq4ddq5ee",
+    "texto": "Q",
+    "depois": "6"
+   }
   ]
  },
  "2023-regular-D2-CD7-Q147": {
@@ -259,6 +1278,55 @@
    {
     "tipo": "fonte",
     "texto": "CIRINO, C. Boa pergunta: consumir carboidratos antes dos exercícios melhora o desempenho do atleta? **Revista Saúde! É Vital**, n. 330, nov. 2010 (adaptado)."
+   }
+  ],
+  "enfases": [
+   {
+    "tipo": "negrito",
+    "antes": "aodesempenhodoatleta",
+    "texto": "Revista Saúde! É Vital",
+    "depois": "n330nov2010adaptadou"
+   }
+  ]
+ },
+ "2023-regular-D2-CD7-Q148": {
+  "trechos": [],
+  "enfases": [
+   {
+    "tipo": "italico",
+    "antes": "aextremidadenumponto",
+    "texto": "P",
+    "depois": "domastroaumaalturahd"
+   },
+   {
+    "tipo": "italico",
+    "antes": "opdomastroaumaaltura",
+    "texto": "h",
+    "depois": "dosoloeaoutraextremi"
+   },
+   {
+    "tipo": "italico",
+    "antes": "haocomomostraafigura",
+    "texto": "P\nh",
+    "depois": "αααoscabosdeacoforma"
+   },
+   {
+    "tipo": "italico",
+    "antes": "esdeinstalacaoopcaoi",
+    "texto": "h",
+    "depois": "11mea30opcaoiih12mea"
+   },
+   {
+    "tipo": "italico",
+    "antes": "pcaoih11mea30opcaoii",
+    "texto": "h",
+    "depois": "12mea45opcaoiiih18me"
+   },
+   {
+    "tipo": "italico",
+    "antes": "aoiih12mea45opcaoiii",
+    "texto": "h",
+    "depois": "18mea60aopcaoaseresc"
    }
   ]
  },
@@ -268,6 +1336,86 @@
     "tipo": "fonte",
     "texto": "Disponível em: http://g1.globo.com. Acesso em: 1 dez. 2018 (adaptado)."
    }
+  ],
+  "enfases": [
+   {
+    "tipo": "italico",
+    "antes": "concentracaodealcool",
+    "texto": "C",
+    "depois": "nosanguecorrespondea"
+   },
+   {
+    "tipo": "italico",
+    "antes": "amente90daquantidade",
+    "texto": "q",
+    "depois": "dealcoolingeridaeael"
+   },
+   {
+    "tipo": "italico",
+    "antes": "ingestaodaquantidade",
+    "texto": "q",
+    "depois": "dealcoolaconcentraca"
+   },
+   {
+    "tipo": "italico",
+    "antes": "ealcoolaconcentracao",
+    "texto": "C",
+    "depois": "dessasubstancianosan"
+   },
+   {
+    "tipo": "italico",
+    "antes": "aalgebricamenteporaa",
+    "texto": "C",
+    "depois": "09qbbc01qccc101qddc1"
+   },
+   {
+    "tipo": "italico",
+    "antes": "gebricamenteporaac09",
+    "texto": "q",
+    "depois": "bbc01qccc101qddc109q"
+   },
+   {
+    "tipo": "italico",
+    "antes": "ricamenteporaac09qbb",
+    "texto": "C",
+    "depois": "01qccc101qddc109qeec"
+   },
+   {
+    "tipo": "italico",
+    "antes": "amenteporaac09qbbc01",
+    "texto": "q",
+    "depois": "ccc101qddc109qeecq10"
+   },
+   {
+    "tipo": "italico",
+    "antes": "nteporaac09qbbc01qcc",
+    "texto": "C",
+    "depois": "101qddc109qeecq10"
+   },
+   {
+    "tipo": "italico",
+    "antes": "oraac09qbbc01qccc101",
+    "texto": "q",
+    "depois": "ddc109qeecq10"
+   },
+   {
+    "tipo": "italico",
+    "antes": "ac09qbbc01qccc101qdd",
+    "texto": "C",
+    "depois": "109qeecq10"
+   },
+   {
+    "tipo": "italico",
+    "antes": "qbbc01qccc101qddc109",
+    "texto": "q",
+    "depois": "eecq10"
+   },
+   {
+    "tipo": "italico",
+    "antes": "c01qccc101qddc109qee",
+    "texto": "C = q",
+    "depois": "10"
+   }
   ]
  },
  "2023-regular-D2-CD7-Q152": {
@@ -275,6 +1423,80 @@
    {
     "tipo": "fonte",
     "texto": "Disponível em: www.sofisica.com.br. Acesso em: 8 jul. 2015 (adaptado)."
+   }
+  ],
+  "enfases": [
+   {
+    "tipo": "italico",
+    "antes": "cionariooperaeonivel",
+    "texto": "N",
+    "depois": "deintensidadedosomme"
+   },
+   {
+    "tipo": "italico",
+    "antes": "perarioeexpostosendo",
+    "texto": "N",
+    "depois": "logi10logi10iaintens"
+   },
+   {
+    "tipo": "italico",
+    "antes": "rioeexpostosendonlog",
+    "texto": "I",
+    "depois": "10logi10iaintensidad"
+   },
+   {
+    "tipo": "italico",
+    "antes": "postosendonlogi10log",
+    "texto": "I",
+    "depois": "10iaintensidadedosom"
+   },
+   {
+    "tipo": "italico",
+    "antes": "tosendonlogi10logi10",
+    "texto": "I",
+    "depois": "aintensidadedosome10"
+   },
+   {
+    "tipo": "italico",
+    "antes": "tensidadedosome10100",
+    "texto": "I",
+    "depois": "1012wm20disponivelem"
+   },
+   {
+    "tipo": "italico",
+    "antes": "nsideradobaixoouseja",
+    "texto": "N",
+    "depois": "48dboumenosdeveserut"
+   },
+   {
+    "tipo": "italico",
+    "antes": "somsermoderadoquando",
+    "texto": "N",
+    "depois": "estanointervalo48db5"
+   },
+   {
+    "tipo": "italico",
+    "antes": "radoaltoqueequivalea",
+    "texto": "N",
+    "depois": "nointervalo55db80dba"
+   },
+   {
+    "tipo": "italico",
+    "antes": "tivaaserusadaeaiiise",
+    "texto": "N",
+    "depois": "estivernointervalo80"
+   },
+   {
+    "tipo": "italico",
+    "antes": "sideradomuitoaltocom",
+    "texto": "N",
+    "depois": "maiorque115dbdeveseu"
+   },
+   {
+    "tipo": "italico",
+    "antes": "vavumanovamaquinacom",
+    "texto": "I",
+    "depois": "8108wm2foiadquiridae"
    }
   ]
  },
@@ -285,6 +1507,14 @@
     "motivo": "negrito fora da posição de título",
     "texto": "Massa corporal e altura de estudantes"
    }
+  ],
+  "enfases": [
+   {
+    "tipo": "negrito",
+    "antes": "roobtidasnaatividade",
+    "texto": "Massa corporal e altura de estudantes",
+    "depois": "alturam1817517165161"
+   }
   ]
  },
  "2023-regular-D2-CD7-Q160": {
@@ -292,6 +1522,121 @@
    {
     "tipo": "versos",
     "texto": "• 26 letras minúsculas do alfabeto;\n• 26 letras maiúsculas do alfabeto;\n• 6 caracteres especiais !, @, #, $, , &.\nTrês tipos de estruturas para senha foram apresentadas ao usuário:\n• tipo I: formada por quaisquer quatro caracteres"
+   }
+  ],
+  "enfases": [
+   {
+    "tipo": "italico",
+    "antes": "esespeciaisconsidere",
+    "texto": "p , p",
+    "depois": "epasprobabilidadesde"
+   },
+   {
+    "tipo": "italico",
+    "antes": "speciaisconsidereppe",
+    "texto": "p",
+    "depois": "asprobabilidadesdese"
+   },
+   {
+    "tipo": "italico",
+    "antes": "ntativaeoaatipoipois",
+    "texto": "p < p < p",
+    "depois": "123bbtipoipoistemmen"
+   },
+   {
+    "tipo": "italico",
+    "antes": "eletrasddtipoiiipois",
+    "texto": "p < p < p",
+    "depois": "321eetipoiiipoistemm"
+   }
+  ]
+ },
+ "2023-regular-D2-CD7-Q162": {
+  "trechos": [],
+  "enfases": [
+   {
+    "tipo": "italico",
+    "antes": "resainformaqueopreco",
+    "texto": "y",
+    "depois": "doconcretobombeadoec"
+   },
+   {
+    "tipo": "italico",
+    "antes": "elquedependedovolume",
+    "texto": "x",
+    "depois": "deconcretoutilizados"
+   },
+   {
+    "tipo": "italico",
+    "antes": "oquerepresentaopreco",
+    "texto": "y",
+    "depois": "emfuncaodovolumexemm"
+   },
+   {
+    "tipo": "italico",
+    "antes": "ecoyemfuncaodovolume",
+    "texto": "x",
+    "depois": "emmetrocubicoeaay250"
+   },
+   {
+    "tipo": "italico",
+    "antes": "umexemmetrocubicoeaa",
+    "texto": "y",
+    "depois": "250xbby500xccy750xdd"
+   },
+   {
+    "tipo": "italico",
+    "antes": "emmetrocubicoeaay250",
+    "texto": "x",
+    "depois": "bby500xccy750xddy250"
+   },
+   {
+    "tipo": "italico",
+    "antes": "etrocubicoeaay250xbb",
+    "texto": "y",
+    "depois": "500xccy750xddy250x50"
+   },
+   {
+    "tipo": "italico",
+    "antes": "cubicoeaay250xbby500",
+    "texto": "x",
+    "depois": "ccy750xddy250x500eey"
+   },
+   {
+    "tipo": "italico",
+    "antes": "icoeaay250xbby500xcc",
+    "texto": "y",
+    "depois": "750xddy250x500eey500"
+   },
+   {
+    "tipo": "italico",
+    "antes": "aay250xbby500xccy750",
+    "texto": "x",
+    "depois": "ddy250x500eey500x250"
+   },
+   {
+    "tipo": "italico",
+    "antes": "250xbby500xccy750xdd",
+    "texto": "y",
+    "depois": "250x500eey500x250"
+   },
+   {
+    "tipo": "italico",
+    "antes": "bby500xccy750xddy250",
+    "texto": "x",
+    "depois": "500eey500x250"
+   },
+   {
+    "tipo": "italico",
+    "antes": "xccy750xddy250x500ee",
+    "texto": "y",
+    "depois": "500x250"
+   },
+   {
+    "tipo": "italico",
+    "antes": "750xddy250x500eey500",
+    "texto": "x",
+    "depois": "250"
    }
   ]
  },
@@ -301,6 +1646,14 @@
    {
     "motivo": "negrito fora da posição de título",
     "texto": "Distância do vigilante em relação à base em função do tempo"
+   }
+  ],
+  "enfases": [
+   {
+    "tipo": "negrito",
+    "antes": "edescritapelografico",
+    "texto": "Distância do vigilante em relação\nà base em função do tempo",
+    "depois": "43210102030tempomine"
    }
   ]
  },
@@ -316,6 +1669,20 @@
     "motivo": "negrito fora da posição de título",
     "texto": "Números da campanha contra a gripe A-H1N1"
    }
+  ],
+  "enfases": [
+   {
+    "tipo": "negrito",
+    "antes": "trabalhadoresdasaude",
+    "texto": "Números da campanha contra a gripe A-H1N1",
+    "depois": "adultosentre20e29ano"
+   },
+   {
+    "tipo": "negrito",
+    "antes": "05006007008009001000",
+    "texto": "Época",
+    "depois": "26abr2010adaptadodea"
+   }
   ]
  },
  "2023-regular-D2-CD7-Q166": {
@@ -324,6 +1691,150 @@
    {
     "motivo": "negrito fora da posição de título",
     "texto": "Dias da semana Caminhar Correr Andar de bicicleta Jogar futebol"
+   }
+  ],
+  "enfases": [
+   {
+    "tipo": "negrito",
+    "antes": "sdiariasporatividade",
+    "texto": "Dias da semana Caminhar Correr Andar de bicicleta Jogar futebol",
+    "depois": "segundafeira10050020"
+   },
+   {
+    "tipo": "negrito",
+    "antes": "racalhsaoosseguintes",
+    "texto": "Atividade física",
+    "depois": "caminharcorrerandard"
+   },
+   {
+    "tipo": "negrito",
+    "antes": "icicletajogarfutebol",
+    "texto": "Gasto calórico (cal/h",
+    "depois": "248764356492odiadase"
+   }
+  ]
+ },
+ "2023-regular-D2-CD7-Q169": {
+  "trechos": [],
+  "enfases": [
+   {
+    "tipo": "italico",
+    "antes": "undidadeemumriosendo",
+    "texto": "L",
+    "depois": "aintensidadenasuasup"
+   },
+   {
+    "tipo": "italico",
+    "antes": "ntensidadeluminosa0m",
+    "texto": "L",
+    "depois": "021ml0342ml0983ml027"
+   },
+   {
+    "tipo": "italico",
+    "antes": "idadeluminosa0ml021m",
+    "texto": "L",
+    "depois": "0342ml0983ml027consi"
+   },
+   {
+    "tipo": "italico",
+    "antes": "uminosa0ml021ml0342m",
+    "texto": "L",
+    "depois": "0983ml027considerequ"
+   },
+   {
+    "tipo": "italico",
+    "antes": "a0ml021ml0342ml0983m",
+    "texto": "L",
+    "depois": "027considerequeainte"
+   },
+   {
+    "tipo": "italico",
+    "antes": "didadede6meiguala1aa",
+    "texto": "L",
+    "depois": "9016bbl27032ccl24306"
+   },
+   {
+    "tipo": "italico",
+    "antes": "e6meiguala1aal9016bb",
+    "texto": "L",
+    "depois": "27032ccl243064ddl729"
+   },
+   {
+    "tipo": "italico",
+    "antes": "la1aal9016bbl27032cc",
+    "texto": "L",
+    "depois": "243064ddl7290128eel2"
+   },
+   {
+    "tipo": "italico",
+    "antes": "6bbl27032ccl243064dd",
+    "texto": "L",
+    "depois": "7290128eel21870"
+   },
+   {
+    "tipo": "italico",
+    "antes": "cl243064ddl7290128ee",
+    "texto": "L",
+    "depois": "21870"
+   }
+  ]
+ },
+ "2023-regular-D2-CD7-Q170": {
+  "trechos": [],
+  "enfases": [
+   {
+    "tipo": "italico",
+    "antes": "cadadoemmilhardereal",
+    "texto": "x",
+    "depois": "2poderiasercalculado"
+   },
+   {
+    "tipo": "italico",
+    "antes": "lculadopelaexpressao",
+    "texto": "V",
+    "depois": "cid31xcid30cid29cid2"
+   },
+   {
+    "tipo": "italico",
+    "antes": "1054emqueosvaloresde",
+    "texto": "x",
+    "depois": "representamosdiasdom"
+   },
+   {
+    "tipo": "italico",
+    "antes": "omenormontantediario",
+    "texto": "V",
+    "depois": "0arrecadadoaolongodo"
+   },
+   {
+    "tipo": "italico",
+    "antes": "semmilharderealotimo",
+    "texto": "V",
+    "depois": "240bom20v240normal10"
+   },
+   {
+    "tipo": "italico",
+    "antes": "derealotimov240bom20",
+    "texto": "V",
+    "depois": "240normal10v200ruim4"
+   },
+   {
+    "tipo": "italico",
+    "antes": "240bom20v240normal10",
+    "texto": "V",
+    "depois": "200ruim4v100pessimov"
+   },
+   {
+    "tipo": "italico",
+    "antes": "240normal10v200ruim4",
+    "texto": "V",
+    "depois": "100pessimov40nocasoa"
+   },
+   {
+    "tipo": "italico",
+    "antes": "v200ruim4v100pessimo",
+    "texto": "V",
+    "depois": "40nocasoanalisadoqua"
    }
   ]
  },
@@ -335,11 +1846,182 @@
    }
   ]
  },
+ "2023-regular-D2-CD7-Q172": {
+  "trechos": [],
+  "enfases": [
+   {
+    "tipo": "italico",
+    "antes": "sejam",
+    "texto": "a, b",
+    "depois": "ecasmedidasdosladosd"
+   },
+   {
+    "tipo": "italico",
+    "antes": "sejamabe",
+    "texto": "c",
+    "depois": "asmedidasdosladosdeu"
+   },
+   {
+    "tipo": "italico",
+    "antes": "anguloretangulotendo",
+    "texto": "a",
+    "depois": "comomedidadahipotenu"
+   },
+   {
+    "tipo": "italico",
+    "antes": "potenusaessesvalores",
+    "texto": "a, b",
+    "depois": "ecsaorespectivamente"
+   },
+   {
+    "tipo": "italico",
+    "antes": "enusaessesvaloresabe",
+    "texto": "c",
+    "depois": "saorespectivamenteos"
+   },
+   {
+    "tipo": "italico",
+    "antes": "diametrosdoscirculos",
+    "texto": "C , C",
+    "depois": "eccomoapresentadosna"
+   },
+   {
+    "tipo": "italico",
+    "antes": "metrosdoscirculoscce",
+    "texto": "C",
+    "depois": "comoapresentadosnafi"
+   },
+   {
+    "tipo": "italico",
+    "antes": "osnafigura123circulo",
+    "texto": "C",
+    "depois": "1accirculoc3bcirculo"
+   },
+   {
+    "tipo": "italico",
+    "antes": "nafigura123circuloc1",
+    "texto": "a\nc",
+    "depois": "circuloc3bcirculoc2o"
+   },
+   {
+    "tipo": "italico",
+    "antes": "23circuloc1accirculo",
+    "texto": "C",
+    "depois": "3bcirculoc2observequ"
+   },
+   {
+    "tipo": "italico",
+    "antes": "circuloc1accirculoc3",
+    "texto": "b",
+    "depois": "circuloc2observequee"
+   },
+   {
+    "tipo": "italico",
+    "antes": "1accirculoc3bcirculo",
+    "texto": "C",
+    "depois": "2observequeessaconst"
+   },
+   {
+    "tipo": "italico",
+    "antes": "madepitagorasquearea",
+    "texto": "C",
+    "depois": "areacareac123umprofe"
+   },
+   {
+    "tipo": "italico",
+    "antes": "itagorasqueareacarea",
+    "texto": "C",
+    "depois": "areac123umprofessord"
+   },
+   {
+    "tipo": "italico",
+    "antes": "rasqueareacareacarea",
+    "texto": "C",
+    "depois": "123umprofessordemate"
+   }
+  ]
+ },
  "2023-regular-D2-CD7-Q173": {
   "trechos": [
    {
     "tipo": "fonte",
     "texto": "Disponível em: www.treinamentoonline.com.br. Acesso em: 23 out. 2019 (adaptado)."
+   }
+  ]
+ },
+ "2023-regular-D2-CD7-Q177": {
+  "trechos": [],
+  "enfases": [
+   {
+    "tipo": "italico",
+    "antes": "ndeseencontraapessoa",
+    "texto": "P",
+    "depois": "estanopontomaisaltod"
+   },
+   {
+    "tipo": "italico",
+    "antes": "altodessarodagigante",
+    "texto": "P",
+    "depois": "solocomopassardotemp"
+   },
+   {
+    "tipo": "italico",
+    "antes": "ndeseencontraapessoa",
+    "texto": "P",
+    "depois": "emrelacaoaosolovaise"
+   },
+   {
+    "tipo": "italico",
+    "antes": "mqueacadeiradapessoa",
+    "texto": "P",
+    "depois": "seencontranaposicaom"
+   }
+  ]
+ },
+ "2023-regular-D2-CD7-Q178": {
+  "trechos": [],
+  "enfases": [
+   {
+    "tipo": "italico",
+    "antes": "undosconsidereotempo",
+    "texto": "t",
+    "depois": "emsegundocontadoapar"
+   },
+   {
+    "tipo": "italico",
+    "antes": "smaosemfuncaodotempo",
+    "texto": "t",
+    "depois": "emsegundoeaa01234567"
+   },
+   {
+    "tipo": "italico",
+    "antes": "oeaa0123456789101112",
+    "texto": "t",
+    "depois": "slaugaedemuovbb01234"
+   },
+   {
+    "tipo": "italico",
+    "antes": "89101112laugaedemuov",
+    "texto": "t",
+    "depois": "scc0123456789101112l"
+   },
+   {
+    "tipo": "italico",
+    "antes": "89101112laugaedemuov",
+    "texto": "t",
+    "depois": "sdd0123456789101112l"
+   },
+   {
+    "tipo": "italico",
+    "antes": "89101112laugaedemuov",
+    "texto": "t",
+    "depois": "see0123456789101112t"
+   },
+   {
+    "tipo": "italico",
+    "antes": "tsee0123456789101112",
+    "texto": "t",
+    "depois": "slaugaedemuov"
    }
   ]
  }
