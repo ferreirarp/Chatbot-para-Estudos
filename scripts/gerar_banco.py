@@ -476,7 +476,8 @@ def main() -> None:
     # enunciado_dos_blocos, que copia os blocos já juntados para o enunciado
     print(f"{juntar_no_banco(banco, textos_base)} textos com linhas do PDF juntadas")
     # títulos, subtítulos e referências com o formato do PDF (depois de juntar as linhas)
-    print(f"{formatar_no_banco(banco, textos_base)} títulos, subtítulos e referências formatados")
+    # e negrito e itálico no meio do texto e nas alternativas
+    print("{} títulos, subtítulos e referências formatados; {} realces em negrito ou itálico".format(*formatar_no_banco(banco, textos_base)))
     enunciado_dos_blocos(banco)
     escalas = calibrar(banco)
     for q in banco:

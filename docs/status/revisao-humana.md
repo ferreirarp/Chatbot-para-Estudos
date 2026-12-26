@@ -124,13 +124,27 @@ Perdidos da 2ª (não corrigidos): 2011 reapl. D2 Q126 (referência em letra mai
 Q133 (legenda fora do centro). Depois da 2ª medida só mudou a regra do verso comprido dobrado (2013 reg. D1 Q006; 2016 2ª apl. D2 Q114).
 Limites: a contagem foi feita por uma sessão só, olhando as imagens; versos não entraram na conta.
 
-**Em dúvida, não formatado:** `docs/status/listas/formatacao_duvidas.json`, 179 questões ou textos-base. A maioria é negrito fora da posição de título
-(nome de figura, de tabela, de molécula, ingredientes).
+**Em dúvida, não formatado:** `docs/status/listas/formatacao_duvidas.json` (atualizada na seção seguinte).
 
 **Não resolvido:**
-- Negrito e itálico no meio do texto (nomes de obras, palavras estrangeiras) continuam fora: só títulos, subtítulos, referências e legendas.
+- **Parágrafos juntados ou separados de modo diferente da prova** (visto por acaso na amostra do negrito): falas de teatro emendadas (2016 reg. D2 Q099),
+  versos emendados (2016 reg. D2 Q094 inglês), item colado na frase anterior (2022 reapl. D2 Q104), dois parágrafos em um (2022 reapl. D1 Q033, 2013 reg. D2 Q166).
 - Separação entre estrofes perdida em alguns poemas (visto na 2016 2ª apl. D2 Q134; não contado).
 - Referência fora do lugar no texto extraído: ver `problemas-front-back.md` (exige mudar a ordem do texto).
 
 **Desfazer tudo:** tirar a chamada `formatar_no_banco(...)` de `gerar_banco.py` e gerar o banco. **Uma questão:** apagar a entrada dela no JSON de
 `data/enem/formatacao/` (volta se `formatacao_pdf.py` rodar de novo nessa prova).
+
+## 26/12/2026: Negrito e itálico no meio do texto e nas alternativas (sessão Formatação, pedido da Roberta)
+Mesmas duas peças. `formatacao_pdf.py` grava em `enfases` cada trecho em negrito ou itálico com as 20 letras vizinhas de cada lado;
+`formatar_textos.py` só marca (`**`, `__`) quando as vizinhas apontam **um único lugar** no texto do banco. Questão que já tinha marca ou estilo
+posto à mão não recebe realce novo. Se algo além das marcas mudar, para com erro.
+
+**Resultado:** 4.549 realces; 1.510 questões e 2 textos-base mudaram; 63 questões de texto simples ganharam `blocos`. Conferido: mesmos ids, nenhuma letra ou
+figura mudou; verificador idêntico antes e depois; os títulos e referências já formatados ficaram iguais. 2012 reapl. D2 Q133 ("termos em negrito") resolvida.
+
+**Medida:** 24 questões sorteadas (16 que mudaram, 8 de Linguagens que não mudaram), comparadas com a imagem do PDF: 1 realce perdido (o "X" de "X²" na 2019
+reg. D2 Q163) e nenhum posto por engano. Amostra pequena, conferida por uma sessão só.
+
+**Em dúvida:** `formatacao_duvidas.json` passou a ter 136 questões ou textos-base. Nos realces, quase tudo é letra solta de fórmula ou rótulo de figura.
+Sublinhado não foi tratado.

@@ -5,6 +5,14 @@
     "tipo": "fonte",
     "texto": "BROWN, I. F.; ALECHANDRE, A. S. Conceitos básicos sobre clima, carbono, florestas e comunidades. A.G. Moreira & S. Schwartzman. **As mudanças climáticas globais e os ecossistemas brasileiros**. Brasília: Instituto de Pesquisa Ambiental da Amazônia, 2000 (adaptado)."
    }
+  ],
+  "enfases": [
+   {
+    "tipo": "negrito",
+    "antes": "gmoreirasschwartzman",
+    "texto": "As mudanças climáticas globais e os\necossistemas brasileiros",
+    "depois": "brasiliainstitutodep"
+   }
   ]
  },
  "2009-regular-D1-CD1-Q002": {
@@ -21,6 +29,14 @@
     "tipo": "fonte",
     "texto": "TANURI, A.; FERREIRA JUNIOR, O. C. Vacina contra Aids: desafios e esperanças. **Ciência Hoje** (44) 26, 2009 (adaptado)."
    }
+  ],
+  "enfases": [
+   {
+    "tipo": "negrito",
+    "antes": "sdesafioseesperancas",
+    "texto": "Ciência\nHoje",
+    "depois": "44262009adaptadoumav"
+   }
   ]
  },
  "2009-regular-D1-CD1-Q007": {
@@ -28,6 +44,20 @@
    {
     "tipo": "fonte",
     "texto": "**Ciência Hoje**, 24 abr. 2001. Disponível em: http://cienciahoje.uol.com.br (adaptado)."
+   }
+  ],
+  "enfases": [
+   {
+    "tipo": "italico",
+    "antes": "neticamenteabacteria",
+    "texto": "Escherichia coli",
+    "depois": "paratornalacapazdesi"
+   },
+   {
+    "tipo": "negrito",
+    "antes": "easdeanimaisabatidos",
+    "texto": "Ciência Hoje",
+    "depois": "24abr2001disponivele"
    }
   ]
  },
@@ -37,6 +67,21 @@
     "tipo": "fonte",
     "texto": "RICARDO, B.; CAMPANILI, M. **Almanaque Brasil Socioambiental**. São Paulo: Instituto Socioambiental, 2007 (adaptado)."
    }
+  ],
+  "enfases": [
+   {
+    "tipo": "negrito",
+    "antes": "isricardobcampanilim",
+    "texto": "Almanaque Brasil Socioambiental",
+    "depois": "saopauloinstitutosoc"
+   },
+   {
+    "tipo": "italico",
+    "alt": "B",
+    "antes": "adestruicaodo",
+    "texto": "habitat",
+    "depois": "deanimaisterrestres"
+   }
   ]
  },
  "2009-regular-D1-CD1-Q009": {
@@ -44,6 +89,14 @@
    {
     "tipo": "fonte",
     "texto": "Disponível em: http://zoo.bio.ufpr.br. Acesso em: 1 maio 2009."
+   }
+  ],
+  "enfases": [
+   {
+    "tipo": "italico",
+    "antes": "nsoesconcomitantesde",
+    "texto": "habitats",
+    "depois": "naoflorestaisdurante"
    }
   ]
  },
@@ -53,6 +106,20 @@
     "tipo": "fonte",
     "texto": "BARBOSA, N. P. U.; FERNANDES, G. W. A destruição do jardim. **Scientific American Brasil**. Ano 7, número 80, dez. 2008 (adaptado)."
    }
+  ],
+  "enfases": [
+   {
+    "tipo": "italico",
+    "antes": "ltarnafragmentacaode",
+    "texto": "habitats",
+    "depois": "comprometendoofluxog"
+   },
+   {
+    "tipo": "negrito",
+    "antes": "wadestruicaodojardim",
+    "texto": "Scientific American\nBrasil",
+    "depois": "ano7numero80dez2008a"
+   }
   ]
  },
  "2009-regular-D1-CD1-Q014": {
@@ -60,6 +127,31 @@
    {
     "tipo": "fonte",
     "texto": "HINRICHS, R. A. **Energia e Meio Ambiente**. São Paulo: Pioneira Thomson Learning, 2003 (adaptado)."
+   }
+  ],
+  "enfases": [
+   {
+    "tipo": "negrito",
+    "antes": "uosdecalorhinrichsra",
+    "texto": "Energia e Meio Ambiente",
+    "depois": "saopaulopioneirathom"
+   }
+  ]
+ },
+ "2009-regular-D1-CD1-Q016": {
+  "trechos": [],
+  "enfases": [
+   {
+    "tipo": "italico",
+    "antes": "iferentesdenominadas",
+    "texto": "a, b",
+    "depois": "ecdepreendesedomodel"
+   },
+   {
+    "tipo": "italico",
+    "antes": "rentesdenominadasabe",
+    "texto": "c",
+    "depois": "depreendesedomodeloq"
    }
   ]
  },
@@ -77,6 +169,14 @@
     "tipo": "fonte",
     "texto": "Disponível em: http://www.institucional.brastemp.com.br. Acesso em: 13 jul. 2009 (adaptado)."
    }
+  ],
+  "enfases": [
+   {
+    "tipo": "negrito",
+    "antes": "sparadiversosmodelos",
+    "texto": "Corrente\nCapacidade de Eficiência\nPotência elétrica - Vazão de Frequência\nrefrigeração (W) ciclo frio energética ar (m3/h) (Hz\nkW/(BTU/h) COP (W/W\nA",
+    "depois": "35212000119358295550"
+   }
   ]
  },
  "2009-regular-D1-CD1-Q019": {
@@ -90,6 +190,20 @@
     "motivo": "negrito fora da posição de título",
     "texto": "Potência da Lâmpada (W) Área do"
    }
+  ],
+  "enfases": [
+   {
+    "tipo": "negrito",
+    "antes": "adosnoquadroseguinte",
+    "texto": "Aparelhos Potência (W",
+    "depois": "aparelhodesom120chuv"
+   },
+   {
+    "tipo": "negrito",
+    "antes": "mentodeumaresidencia",
+    "texto": "Potência da Lâmpada (W\nÁrea do\nCômodo (m2",
+    "depois": "salacopaquartovarand"
+   }
   ]
  },
  "2009-regular-D1-CD1-Q020": {
@@ -98,6 +212,14 @@
     "tipo": "fonte",
     "texto": "HINRICHS, R. A.; KLEINBACH, M. **Energia e meio ambiente**. São Paulo: Pioneira Thomson Learning, 2003 (adaptado)."
    }
+  ],
+  "enfases": [
+   {
+    "tipo": "negrito",
+    "antes": "hinrichsrakleinbachm",
+    "texto": "Energia e meio ambiente",
+    "depois": "saopaulopioneirathom"
+   }
   ]
  },
  "2009-regular-D1-CD1-Q022": {
@@ -105,6 +227,14 @@
    {
     "tipo": "fonte",
     "texto": "GRATIERI, T; GELFUSO, G. M.; LOPES, R. F. V. Medicação do futuro-iontoforese facilita entrada de fármacos no organismo. **Ciência Hoje**, vol 44, no 259, maio 2009 (adaptado)."
+   }
+  ],
+  "enfases": [
+   {
+    "tipo": "negrito",
+    "antes": "efarmacosnoorganismo",
+    "texto": "Ciência Hoje",
+    "depois": "vol44no259maio2009ad"
    }
   ]
  },
@@ -128,6 +258,49 @@
     "motivo": "negrito fora da posição de título",
     "texto": "condição real dos animais resultado total infectado não infectado do teste"
    }
+  ],
+  "enfases": [
+   {
+    "tipo": "negrito",
+    "antes": "deumtestediagnostico",
+    "texto": "condição real dos animais\nresultado total\ninfectado não infectado\ndo teste",
+    "depois": "positivo453883negati"
+   },
+   {
+    "tipo": "negrito",
+    "antes": "912917total509501000",
+    "texto": "Manual Técnico do Programa Nacional de Controle e Erradicação da Brucelose e da\nTuberculose Animal – PNCEBT",
+    "depois": "brasiliaministerioda"
+   }
+  ]
+ },
+ "2009-regular-D1-CD1-Q027": {
+  "trechos": [],
+  "enfases": [
+   {
+    "tipo": "italico",
+    "antes": "oonibusespacial",
+    "texto": "Atlantis",
+    "depois": "foilancadoaoespacoco"
+   },
+   {
+    "tipo": "italico",
+    "antes": "circuitonotelescopio",
+    "texto": "Hubble",
+    "depois": "depoisdeentrarememor"
+   },
+   {
+    "tipo": "italico",
+    "antes": "autasseaproximaramdo",
+    "texto": "Hubble",
+    "depois": "doisastronautassaira"
+   },
+   {
+    "tipo": "italico",
+    "antes": "sastronautassairamda",
+    "texto": "Atlantis",
+    "depois": "esedirigiramaotelesc"
+   }
   ]
  },
  "2009-regular-D1-CD1-Q028": {
@@ -137,6 +310,80 @@
     "motivo": "negrito fora da posição de título",
     "texto": "Condição de luminosidade Espécie Sombreamento Sol pleno 30% 50% 90%"
    }
+  ],
+  "enfases": [
+   {
+    "tipo": "negrito",
+    "antes": "olvimentodaplantafoi",
+    "texto": "bom, razoável",
+    "depois": "ouruimdeacordocomcri"
+   },
+   {
+    "tipo": "negrito",
+    "antes": "antafoibomrazoavelou",
+    "texto": "ruim",
+    "depois": "deacordocomcriterios"
+   },
+   {
+    "tipo": "negrito",
+    "antes": "idosforamosseguintes",
+    "texto": "Condição de luminosidade\nEspécie Sombreamento\nSol pleno\n30% 50% 90\n1",
+    "depois": "razoavelbomrazoavelr"
+   },
+   {
+    "tipo": "negrito",
+    "antes": "oavelbomrazoavelruim",
+    "texto": "2",
+    "depois": "bomrazoavelruimruim3"
+   },
+   {
+    "tipo": "negrito",
+    "antes": "2bomrazoavelruimruim",
+    "texto": "3",
+    "depois": "bombomrazoavelruim4b"
+   },
+   {
+    "tipo": "negrito",
+    "antes": "m3bombomrazoavelruim",
+    "texto": "4",
+    "depois": "bombombombom5bomrazo"
+   },
+   {
+    "tipo": "negrito",
+    "antes": "velruim4bombombombom",
+    "texto": "5",
+    "depois": "bomrazoavelruimruim6"
+   },
+   {
+    "tipo": "negrito",
+    "antes": "5bomrazoavelruimruim",
+    "texto": "6",
+    "depois": "ruimrazoavelbombom7r"
+   },
+   {
+    "tipo": "negrito",
+    "antes": "m6ruimrazoavelbombom",
+    "texto": "7",
+    "depois": "ruimruimruimrazoavel"
+   },
+   {
+    "tipo": "negrito",
+    "antes": "ruimruimruimrazoavel",
+    "texto": "8",
+    "depois": "ruimruimrazoavelruim"
+   },
+   {
+    "tipo": "negrito",
+    "antes": "ruimruimrazoavelruim",
+    "texto": "9",
+    "depois": "ruimrazoavelbombom10"
+   },
+   {
+    "tipo": "negrito",
+    "antes": "m9ruimrazoavelbombom",
+    "texto": "10",
+    "depois": "razoavelrazoavelrazo"
+   }
   ]
  },
  "2009-regular-D1-CD1-Q029": {
@@ -144,6 +391,37 @@
    {
     "tipo": "fonte",
     "texto": "KAPLAN, I. **Física Nuclear**. Rio de Janeiro: Guanabara Dois, 1978 (adaptado)."
+   }
+  ],
+  "enfases": [
+   {
+    "tipo": "italico",
+    "antes": "quantidadedeneutrons",
+    "texto": "N",
+    "depois": "emfuncaodaquantidade"
+   },
+   {
+    "tipo": "italico",
+    "antes": "aquantidadedeprotons",
+    "texto": "Z",
+    "depois": "paraosnucleosestavei"
+   },
+   {
+    "tipo": "negrito",
+    "antes": "eisconhecidoskaplani",
+    "texto": "Física Nuclear",
+    "depois": "riodejaneiroguanabar"
+   }
+  ]
+ },
+ "2009-regular-D1-CD1-Q031": {
+  "trechos": [],
+  "enfases": [
+   {
+    "tipo": "italico",
+    "antes": "stelefonescelularese",
+    "texto": "smartphones",
+    "depois": "astecnologiasdetrans"
    }
   ]
  },
@@ -153,6 +431,26 @@
     "tipo": "fonte",
     "texto": "MULLEN, L. M.; HOEKSTRA, H. E. Natural selection along an environmental gradient: a classic cline in mouse pigmentation. **Evolution**, 2008."
    }
+  ],
+  "enfases": [
+   {
+    "tipo": "italico",
+    "antes": "osratos",
+    "texto": "Peromyscus polionotus",
+    "depois": "encontramsedistribui"
+   },
+   {
+    "tipo": "italico",
+    "antes": "ferentespopulacoesde",
+    "texto": "P. polionotus",
+    "depois": "cadapopulacaoerepres"
+   },
+   {
+    "tipo": "negrito",
+    "antes": "einmousepigmentation",
+    "texto": "Evolution",
+    "depois": "2008omecanismoevolut"
+   }
   ]
  },
  "2009-regular-D1-CD1-Q034": {
@@ -160,6 +458,14 @@
    {
     "tipo": "fonte",
     "texto": "Como usar o lixo orgânico em casa? **Ciência Hoje**, v. 42, jun. 2008 (adaptado)."
+   }
+  ],
+  "enfases": [
+   {
+    "tipo": "negrito",
+    "antes": "rolixoorganicoemcasa",
+    "texto": "Ciência Hoje",
+    "depois": "v42jun2008adaptadosu"
    }
   ]
  },
@@ -185,6 +491,14 @@
     "tipo": "fonte",
     "texto": "CASTRO, C. B.; ARAGÃO, J. S.; COSTA-LOTUFO, L. V. Monitoramento da toxicidade de efluentes de uma fazenda de cultivo de camarão marinho. **Anais do IX Congresso Brasileiro de Ecotoxicologia**, 2006 (adaptado)."
    }
+  ],
+  "enfases": [
+   {
+    "tipo": "negrito",
+    "antes": "tivodecamaraomarinho",
+    "texto": "Anais do IX Congresso Brasileiro de\nEcotoxicologia",
+    "depois": "2006adaptadosuponhaq"
+   }
   ]
  },
  "2009-regular-D1-CD1-Q043": {
@@ -198,6 +512,38 @@
     "motivo": "negrito fora da posição de título",
     "texto": "molecular (g/mol) (kJ/mol)"
    }
+  ],
+  "enfases": [
+   {
+    "tipo": "italico",
+    "antes": "raodecombustaoa25ocδ",
+    "texto": "H",
+    "depois": "0do25metanodobutanoe"
+   },
+   {
+    "tipo": "negrito",
+    "antes": "anodobutanoedooctano",
+    "texto": "fórmula massa molar",
+    "depois": "δh0composto25molecul"
+   },
+   {
+    "tipo": "italico",
+    "antes": "noformulamassamolarδ",
+    "texto": "H",
+    "depois": "0composto25molecular"
+   },
+   {
+    "tipo": "negrito",
+    "antes": "formulamassamolarδh0",
+    "texto": "composto",
+    "depois": "25moleculargmolkjmol"
+   },
+   {
+    "tipo": "negrito",
+    "antes": "samolarδh0composto25",
+    "texto": "molecular (g/mol\nkJ/mol",
+    "depois": "metanoch168904butano"
+   }
   ]
  },
  "2009-regular-D1-CD1-Q047": {
@@ -205,6 +551,26 @@
    {
     "tipo": "fonte",
     "texto": "ELIAS, N. **A sociedade de corte**. Lisboa: Estampa, 1987."
+   }
+  ],
+  "enfases": [
+   {
+    "tipo": "negrito",
+    "antes": "vadecasasreaiseliasn",
+    "texto": "A sociedade de corte",
+    "depois": "lisboaestampa1987alg"
+   }
+  ]
+ },
+ "2009-regular-D1-CD1-Q049": {
+  "trechos": [],
+  "enfases": [
+   {
+    "tipo": "italico",
+    "alt": "C",
+    "antes": "ssulafricanoscontrao",
+    "texto": "apartheid",
+    "depois": "inspiradaporvaloresd"
    }
   ]
  },
@@ -214,6 +580,14 @@
     "tipo": "fonte",
     "texto": "**Journal de la comune étudiante**. Textes et documents. Paris: Seuil, 1969 (adaptado)."
    }
+  ],
+  "enfases": [
+   {
+    "tipo": "negrito",
+    "antes": "etasenaoprecisadelas",
+    "texto": "Journal de la comune étudiante",
+    "depois": "textesetdocumentspar"
+   }
   ]
  },
  "2009-regular-D1-CD1-Q054": {
@@ -221,6 +595,40 @@
    {
     "tipo": "fonte",
     "texto": "ALBERT, B. Yanomami, o espírito da floresta. **Almanaque Brasil Socioambiental**. São Paulo: ISA, 2007 (adaptado)."
+   }
+  ],
+  "enfases": [
+   {
+    "tipo": "italico",
+    "antes": "lturalparaosyanomami",
+    "texto": "urihi",
+    "depois": "aterraflorestanaoeum"
+   },
+   {
+    "tipo": "italico",
+    "antes": "tapossuiumsoprovital",
+    "texto": "wixia",
+    "depois": "queemuitolongosenaoa"
+   },
+   {
+    "tipo": "negrito",
+    "antes": "ioespiritodafloresta",
+    "texto": "Almanaque Brasil\nSocioambiental",
+    "depois": "saopauloisa2007adapt"
+   },
+   {
+    "tipo": "italico",
+    "alt": "C",
+    "antes": "iveharmonicamentecom",
+    "texto": "urihi",
+    "depois": ""
+   },
+   {
+    "tipo": "italico",
+    "alt": "E",
+    "antes": "",
+    "texto": "Wixia",
+    "depois": "eacapacidadequetemaf"
    }
   ]
  },
@@ -230,6 +638,14 @@
     "tipo": "fonte",
     "texto": "TOCQUEVILLE, A. **Democracy in America**. Chicago: Encyclopædia Britannica, Inc., Great Books 44, 1990 (adaptado)."
    }
+  ],
+  "enfases": [
+   {
+    "tipo": "negrito",
+    "antes": "odehonratocquevillea",
+    "texto": "Democracy in America",
+    "depois": "chicagoencyclopædiab"
+   }
   ]
  },
  "2009-regular-D1-CD1-Q058": {
@@ -237,6 +653,20 @@
    {
     "tipo": "fonte",
     "texto": "VAN ACKER, T. **Grécia. A vida cotidiana na cidade-Estado**. São Paulo: Atual, 1994."
+   }
+  ],
+  "enfases": [
+   {
+    "tipo": "negrito",
+    "antes": "espoliticasvanackert",
+    "texto": "Grécia. A vida cotidiana na cidade-Estado",
+    "depois": "saopauloatual1994otr"
+   },
+   {
+    "tipo": "negrito",
+    "antes": "trechoretiradodaobra",
+    "texto": "Política",
+    "depois": "dearistotelespermite"
    }
   ]
  },
@@ -246,6 +676,14 @@
     "tipo": "fonte",
     "texto": "SCHWARZ, R. Os sete fôlegos de um livro. **Sequências brasileiras**. São Paulo: Cia. das Letras,1999 (adaptado)."
    }
+  ],
+  "enfases": [
+   {
+    "tipo": "negrito",
+    "antes": "setefolegosdeumlivro",
+    "texto": "Sequências brasileiras",
+    "depois": "saopaulociadasletras"
+   }
   ]
  },
  "2009-regular-D1-CD1-Q061": {
@@ -253,6 +691,20 @@
    {
     "tipo": "fonte",
     "texto": "CAMPOS, F. **O Estado nacional**. Rio de Janeiro: José Olympio, 1940 (adaptado)."
+   }
+  ],
+  "enfases": [
+   {
+    "tipo": "negrito",
+    "antes": "mposafirmanoseulivro",
+    "texto": "O Estado Nacional",
+    "depois": "queoeleitorseriaapat"
+   },
+   {
+    "tipo": "negrito",
+    "antes": "geniopoliticocamposf",
+    "texto": "O Estado nacional",
+    "depois": "riodejaneirojoseolym"
    }
   ]
  },
@@ -262,6 +714,14 @@
     "tipo": "fonte",
     "texto": "GOMES, A. C. **A invenção do trabalhismo**. Rio de Janeiro: IUPERJ / Vértice. São Paulo: Revista dos Tribunais, 1988 (adaptado)."
    }
+  ],
+  "enfases": [
+   {
+    "tipo": "negrito",
+    "antes": "caoaotrabalhogomesac",
+    "texto": "A invenção do trabalhismo",
+    "depois": "riodejaneiroiuperjve"
+   }
   ]
  },
  "2009-regular-D1-CD1-Q063": {
@@ -269,6 +729,14 @@
    {
     "tipo": "fonte",
     "texto": "ARAÚJO, E. O teatro dos vícios. **Transgressão e transigência na sociedade urbana colonial**. Brasília: UnB/José Olympio, 1997."
+   }
+  ],
+  "enfases": [
+   {
+    "tipo": "negrito",
+    "antes": "ujoeoteatrodosvicios",
+    "texto": "Transgressão e transigência na\nsociedade urbana colonial",
+    "depois": "brasiliaunbjoseolymp"
    }
   ]
  },
@@ -278,6 +746,14 @@
     "tipo": "fonte",
     "texto": "GUIMARÃES, S. P. Nação, nacionalismo, Estado. **Estudos Avançados**. São Paulo: EdUSP, v. 22, n.º 62, jan.- abr. 2008 (adaptado)."
    }
+  ],
+  "enfases": [
+   {
+    "tipo": "negrito",
+    "antes": "aonacionalismoestado",
+    "texto": "Estudos Avançados",
+    "depois": "saopauloeduspv22no62"
+   }
   ]
  },
  "2009-regular-D1-CD1-Q065": {
@@ -285,6 +761,20 @@
    {
     "tipo": "fonte",
     "texto": "AMARAL, F. P. do. __Apud__ CARVALHO, A. **Estudos pernambucanos**. Recife: Cultura Acadêmica, 1907."
+   }
+  ],
+  "enfases": [
+   {
+    "tipo": "italico",
+    "antes": "odehabitaramaralfpdo",
+    "texto": "Apud",
+    "depois": "carvalhoaestudospern"
+   },
+   {
+    "tipo": "negrito",
+    "antes": "ralfpdoapudcarvalhoa",
+    "texto": "Estudos pernambucanos",
+    "depois": "recifeculturaacademi"
    }
   ]
  },
@@ -294,6 +784,14 @@
     "tipo": "fonte",
     "texto": "SARAIVA, J. F. S. O lugar do Brasil e o silêncio do parlamento. **Correio Braziliense**, Brasília, 28 maio 2009 (adaptado)."
    }
+  ],
+  "enfases": [
+   {
+    "tipo": "negrito",
+    "antes": "silenciodoparlamento",
+    "texto": "Correio Braziliense",
+    "depois": "brasilia28maio2009ad"
+   }
   ]
  },
  "2009-regular-D1-CD1-Q067": {
@@ -301,6 +799,14 @@
    {
     "tipo": "fonte",
     "texto": "THOMPSON, E. P. **The making of the english working class**. Harmondsworth: Penguin Books, 1979 (adaptado)."
+   }
+  ],
+  "enfases": [
+   {
+    "tipo": "negrito",
+    "antes": "endimentosthompsonep",
+    "texto": "The making of the english working class",
+    "depois": "harmondsworthpenguin"
    }
   ]
  },
@@ -310,6 +816,14 @@
     "tipo": "fonte",
     "texto": "CARDOSO, L. **Crônica da casa assassinada**. Rio de Janeiro: Civilização Brasileira, 2002 (adaptado)."
    }
+  ],
+  "enfases": [
+   {
+    "tipo": "negrito",
+    "antes": "uasentranhascardosol",
+    "texto": "Crônica da casa assassinada",
+    "depois": "riodejaneirociviliza"
+   }
   ]
  },
  "2009-regular-D1-CD1-Q070": {
@@ -317,6 +831,14 @@
    {
     "tipo": "fonte",
     "texto": "DAVATZ, T. **Memórias de um colono no Brasil**. São Paulo: Livraria Martins, 1941 (adaptado)."
+   }
+  ],
+  "enfases": [
+   {
+    "tipo": "negrito",
+    "antes": "ortacaosantosdavatzt",
+    "texto": "Memórias de um colono no Brasil",
+    "depois": "saopaulolivrariamart"
    }
   ]
  },
@@ -326,6 +848,14 @@
     "tipo": "fonte",
     "texto": "MARICATO, E. **Urbanismo na periferia do mundo globalizado: metrópoles brasileiras**. Disponível em: http://www.scielo.br. Acesso em: 12 ago. 2009 (adaptado)."
    }
+  ],
+  "enfases": [
+   {
+    "tipo": "negrito",
+    "antes": "foiprofundamaricatoe",
+    "texto": "Urbanismo na periferia do mundo globalizado\nmetrópoles brasileiras",
+    "depois": "disponivelemhttpwwws"
+   }
   ]
  },
  "2009-regular-D1-CD1-Q072": {
@@ -333,6 +863,14 @@
    {
     "tipo": "fonte",
     "texto": "BRIGAGÃO, C. E.; RODRIGUES, G. **A globalização a olho nu: o mundo conectado**. São Paulo: Moderna, 1998 (adaptado)."
+   }
+  ],
+  "enfases": [
+   {
+    "tipo": "negrito",
+    "antes": "brigagaocerodriguesg",
+    "texto": "A globalização a olho nu: o\nmundo conectado",
+    "depois": "saopaulomoderna1998a"
    }
   ]
  },
@@ -342,6 +880,14 @@
     "tipo": "fonte",
     "texto": "CIATTONI, A. Géographie. **L’espace mondial**. Paris: Hatier, 2008 (adaptado)."
    }
+  ],
+  "enfases": [
+   {
+    "tipo": "negrito",
+    "antes": "ciattoniageographie",
+    "texto": "L’espace mondial",
+    "depois": "parishatier2008adapt"
+   }
   ]
  },
  "2009-regular-D1-CD1-Q074": {
@@ -349,6 +895,14 @@
    {
     "tipo": "fonte",
     "texto": "**Folha de S. Paulo**, ago. 2008 (adaptado)."
+   }
+  ],
+  "enfases": [
+   {
+    "tipo": "negrito",
+    "antes": "apopulacaoquelavivia",
+    "texto": "Folha de S. Paulo",
+    "depois": "ago2008adaptadoapesa"
    }
   ]
  },
@@ -365,6 +919,14 @@
    {
     "tipo": "fonte",
     "texto": "OLIVEIRA, A. U. A longa marcha do campesinato brasileiro: movimentos sociais, conflitos e reforma agrária. **Revista Estudos Avançados**. Vol. 15 n. 43, São Paulo, set./dez. 2001."
+   }
+  ],
+  "enfases": [
+   {
+    "tipo": "negrito",
+    "antes": "litosereformaagraria",
+    "texto": "Revista Estudos Avançados",
+    "depois": "vol15n43saopaulosetd"
    }
   ]
  },
@@ -398,6 +960,14 @@
     "tipo": "fonte",
     "texto": "KOPP, D. Guerra Fria sobre o Ártico. **Le monde diplomatique Brasil**. Setembro, n. 2, 2007 (adaptado)."
    }
+  ],
+  "enfases": [
+   {
+    "tipo": "negrito",
+    "antes": "errafriasobreoartico",
+    "texto": "Le monde diplomatique Brasil",
+    "depois": "setembron22007adapta"
+   }
   ]
  },
  "2009-regular-D1-CD1-Q083": {
@@ -415,6 +985,32 @@
    {
     "motivo": "negrito fora da posição de título",
     "texto": "Posição País"
+   }
+  ],
+  "enfases": [
+   {
+    "tipo": "negrito",
+    "antes": "adasatejaneirode2008",
+    "texto": "Posição País",
+    "depois": "1russia2ira3catar4ar"
+   },
+   {
+    "tipo": "negrito",
+    "antes": "ia9venezuela10iraque",
+    "texto": "Posição País",
+    "depois": "1arabiasaudita2canad"
+   }
+  ]
+ },
+ "2009-regular-D1-CD1-Q084": {
+  "trechos": [],
+  "enfases": [
+   {
+    "tipo": "negrito",
+    "alt": "D",
+    "antes": "detordesilhasbethell",
+    "texto": "História da América",
+    "depois": "visaopauloedusp1997e"
    }
   ]
  },
@@ -442,6 +1038,14 @@
     "motivo": "negrito fora da posição de título",
     "texto": "semiárido"
    }
+  ],
+  "enfases": [
+   {
+    "tipo": "negrito",
+    "antes": "audearidezverificado",
+    "texto": "semiárido",
+    "depois": "emrelacaoasregioesma"
+   }
   ]
  },
  "2009-regular-D1-CD1-Q089": {
@@ -450,6 +1054,14 @@
     "tipo": "fonte",
     "texto": "PEDROSA, M. Utopia: obra de arte. **Vis – Revista do Programa de Pós-graduação em Arte (UnB)**, Vol. 5, n. 1, 2006 (adaptado)."
    }
+  ],
+  "enfases": [
+   {
+    "tipo": "negrito",
+    "antes": "osamutopiaobradearte",
+    "texto": "Vis – Revista do Programa de\nPós-graduação em Arte (UnB",
+    "depois": "vol5n12006adaptadoas"
+   }
   ]
  },
  "2009-regular-D1-CD1-Q090": {
@@ -457,6 +1069,14 @@
    {
     "tipo": "fonte",
     "texto": "Cabeceiras ameaçadas. **Ciência Hoje**. Rio de Janeiro: SBPC. Vol. 42, jun. 2008 (adaptado)."
+   }
+  ],
+  "enfases": [
+   {
+    "tipo": "negrito",
+    "antes": "scabeceirasameacadas",
+    "texto": "Ciência Hoje",
+    "depois": "riodejaneirosbpcvol4"
    }
   ]
  }

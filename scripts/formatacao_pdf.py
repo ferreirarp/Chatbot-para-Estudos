@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Lê nos PDFs do Inep o que é título, subtítulo e referência em cada questão.
+"""Lê nos PDFs do Inep o que é título, subtítulo, referência, negrito e itálico em cada questão.
 
     python3 scripts/ferramentas/baixar_provas.py 2013     # baixa os PDFs (uma vez)
     python3 scripts/formatacao_pdf.py 2013/regular_D1_CD1 # uma prova
@@ -16,12 +16,13 @@ import re
 import sys
 from collections import Counter, defaultdict
 from concurrent.futures import ProcessPoolExecutor
+from itertools import groupby
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import extrair_prova_regular as ex  # noqa: E402
 from comum import CACHE, RAIZ  # noqa: E402
-from formatar_textos import conta, marcar  # noqa: E402
+from formatar_textos import conta, indice, marcar  # noqa: E402
 from juntar_linhas import FIM_REF, linha_de_tabela  # noqa: E402
 from gerar_banco import provas_liberadas  # noqa: E402
 
@@ -31,7 +32,7 @@ SAIDA = RAIZ / "data" / "enem" / "formatacao"
 
 # ------------------------------------------------------------ leitura do PDF
 def ler_linhas(prova: str) -> dict:
-    """{id da questão ou do texto-base: [linha, ...]}, só até a alternativa A.
+    """{id da questão ou do texto-base: [linha, ...]}. As linhas das alternativas têm "alt": true.
     Linha: x0/x1 (posição na coluna), y0/y1, texto, margens da coluna e `trechos`,
     pedaços seguidos com a mesma fonte: [letras sem espaço, nome da fonte, tamanho]."""
     guardado = LINHAS / f"{prova.replace('/', '_')}.json"
@@ -62,14 +63,14 @@ def ler_linhas(prova: str) -> dict:
 
 
 def _linhas_da_questao(pdf, q: dict) -> list[dict]:
-    linhas = []
+    linhas, alt = [], False
     for ip, r in q["pedacos"]:
         for ln in pdf.pages[ip].crop(r).extract_text_lines(return_chars=True, strip=True):
             chars = [c for c in ln["chars"] if c["text"].strip()]
             if not chars:
                 continue
             if ex.fonte_de_alternativa(chars[0]["fontname"]) and chars[0]["text"].upper() == "A":
-                return linhas
+                alt = True
             if re.match(r"QUEST[ÃA]O\s*\d+\s*\.?$", ln["text"], re.I) or "texto_base" in q and re.match(
                     r"textos?\s+para\s+as\s+quest", ln["text"], re.I):
                 continue
@@ -84,7 +85,8 @@ def _linhas_da_questao(pdf, q: dict) -> list[dict]:
             linhas.append({"pag": ip, "col": [round(r[0], 1), round(r[2], 1)],
                            "x0": round(ln["x0"], 1), "x1": round(ln["x1"], 1),
                            "y0": round(ln["top"], 1), "y1": round(ln["bottom"], 1),
-                           "texto": ex.fontes_cff.desfaz_ligaduras(ln["text"]), "trechos": trechos})
+                           "texto": ex.fontes_cff.desfaz_ligaduras(ln["text"]), "trechos": trechos,
+                           **({"alt": True} if alt else {})})
     return linhas
 
 
@@ -324,6 +326,46 @@ def versos(L: list[dict], m: dict) -> list[dict]:
     return saida
 
 
+CONTEXTO = 20  # letras vizinhas guardadas de cada lado do realce, para achar o lugar certo no banco
+
+
+def enfases(L: list[dict]) -> list[dict]:
+    """Palavras em negrito ou itálico, com as letras vizinhas. `texto` guarda as quebras de
+    linha do PDF; `alt` diz em qual alternativa o realce está."""
+    partes = [("", [])]  # (alternativa, [(letra, estilo, linha, posição)])
+    for i, l in enumerate(L):
+        if CABECALHO.match("".join(l["texto"].split())):
+            continue
+        texto, trecho = l["texto"], l["trechos"][0]
+        if l.get("alt") and ex.fonte_de_alternativa(trecho[1]) and trecho[0].upper() in tuple("ABCDE"):
+            partes.append((trecho[0].upper(), []))
+            # a letra da alternativa não faz parte do texto (às vezes sai repetida)
+            texto = texto[len(trecho[0]):] if texto.startswith(trecho[0]) else texto
+            l = dict(l, texto=texto, trechos=l["trechos"][1:])
+        estilos = iter(estilos_da_linha(l))
+        partes[-1][1].extend((c, next(estilos), i, k) for k, c in enumerate(texto) if conta(c))
+    saida = []
+    for alt, letras in partes:
+        k = 0
+        for estilo, grupo in groupby(letras, key=lambda x: x[1]):
+            grupo = list(grupo)
+            a, k = k, k + len(grupo)
+            if not any(estilo):
+                continue
+            linhas = []
+            for i, g in groupby(grupo, key=lambda x: x[2]):
+                g = list(g)
+                base = L[i]["texto"]
+                if alt and L[i]["trechos"][0][0].upper() == alt and base.startswith(L[i]["trechos"][0][0]):
+                    base = base[len(L[i]["trechos"][0][0]):]
+                linhas.append(base[g[0][3]:g[-1][3] + 1])
+            junta = lambda parte: indice("".join(x[0] for x in parte))[0]
+            saida.append({"tipo": {(True, False): "negrito", (False, True): "italico"}.get(estilo, "negrito e italico"),
+                          **({"alt": alt} if alt else {}), "antes": junta(letras[max(0, a - CONTEXTO):a]),
+                          "texto": "\n".join(linhas), "depois": junta(letras[k:k + CONTEXTO])})
+    return saida
+
+
 def na_ordem(trechos: list[dict], L: list[dict]) -> list[dict]:
     """Trechos na ordem da página (os versos são achados à parte)."""
     tudo = "".join(c for l in L for c in l["texto"] if conta(c))
@@ -332,14 +374,17 @@ def na_ordem(trechos: list[dict], L: list[dict]) -> list[dict]:
 
 
 def gravar(prova: str) -> str:
-    linhas = ler_linhas(prova)
+    todas = ler_linhas(prova)
+    linhas = {id_: [l for l in L if not l.get("alt")] for id_, L in todas.items()}
     m = medir_prova(linhas)
     saida = {}
     for id_, L in linhas.items():
         trechos, duvidas = classificar(L, m)
         trechos = na_ordem(trechos + versos(L, m), L)
-        if trechos or duvidas:
-            saida[id_] = {"trechos": trechos, **({"duvidas": duvidas} if duvidas else {})}
+        realces = enfases(todas[id_])
+        if trechos or duvidas or realces:
+            saida[id_] = {"trechos": trechos, **({"duvidas": duvidas} if duvidas else {}),
+                          **({"enfases": realces} if realces else {})}
     SAIDA.mkdir(parents=True, exist_ok=True)
     (SAIDA / f"{prova.replace('/', '_')}.json").write_text(
         json.dumps(saida, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
