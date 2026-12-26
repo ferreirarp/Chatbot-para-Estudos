@@ -284,8 +284,15 @@
   (12 L e 35 L); D e E sem erro típico identificado. Atualidades de conhecimento geral, sem busca (Mendel redescoberto
   em 1900, DDT proibido no Brasil, terapia fotodinâmica no SUS, golfo do México 2010, chuveiro na conta de luz):
   conferir na revisão. Verificador: 5809 fichas, 0 erro. Manutenção: 586 antes, 586 depois.
-- **Próximo lote exato:** 2012 reaplicação D1, lote 7 (Q61-70, Ciências da Natureza), arquivo
-  `scripts/fichas_enem/r2012rea_D1_lote07_Q061_070.py` (import: BIO, FIS, QUI; tópicos de CN válidos em
+- **2012 reaplicação D1, lote 7 (Q61-70), feito em 26/12:** `scripts/fichas_enem/r2012rea_D1_lote07_Q061_070.py`. Descomplica
+  pelo firecrawl (10 créditos); letras iguais ao gabarito (B D C B C E A D C C). Figuras vistas e descritas: quadro de
+  tecidos (Q62), tirinha da porca e tabela de dilatação (Q63), charge das sereias (Q65), tabela da F2 (Q68) e quadros
+  do telefone e do micro-ondas (Q70). Q63: diferenças de coeficiente conferidas para as 5 alternativas. Atualidades
+  de conhecimento geral, sem busca (ABS obrigatório desde 2014, depósito nuclear na Finlândia, colecistectomia no SUS,
+  termelétricas e conta de luz, roteador 2,4 GHz): conferir na revisão. Verificador: 5819 fichas, 0 erro.
+  Manutenção: 586 antes, 586 depois.
+- **Próximo lote exato:** 2012 reaplicação D1, lote 8 (Q71-80, Ciências da Natureza), arquivo
+  `scripts/fichas_enem/r2012rea_D1_lote08_Q071_080.py` (import: BIO, FIS, QUI; tópicos de CN válidos em
   `data/enem/taxonomia.json`, área CN).
 - **Questões com dúvida (2013 reaplicação D1):**
   - Q59: a página do Descomplica diz B no texto e 288/A no dado estruturado; a conta refeita dá B (gabarito).
