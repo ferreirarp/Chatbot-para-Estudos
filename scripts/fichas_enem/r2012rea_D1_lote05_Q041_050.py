@@ -1,0 +1,236 @@
+#!/usr/bin/env python3
+"""ENEM 2012, 2ª aplicação, 1º dia (caderno 3, branco): fichas das questões 41 a 50
+(41-45 Ciências Humanas; 46-50 Ciências da Natureza)."""
+from base import cl, mc, salvar
+from r2012rea_D1_comum import BIO, FIS, GEO, HIS, PROVA, QUI, SOC, fontes, prof, recs, recsp, registrar
+
+# Páginas do Descomplica abertas no firecrawl em 26/12/2026 (endereços da lista docs/status/listas/descomplica_2012rea_D1.txt).
+# Em todas as 10, a frase "A resposta correta da questão N do primeiro dia do Enem 2012 Segunda Aplicação (caderno cinza)
+# é a alternativa X" traz a letra do gabarito oficial; número e texto coincidem com os do caderno 3 nas questões 41 a 50.
+registrar("41", "sociedade-em-movimento-tem-gestado-algumas-alternativas-surgem-novas-experiencias-de-luta/")
+registrar("42", "uma-gigante-empresa-taiwanesa-setor-de-tecnologia-vai-substituir-parte-de-seus-funcionarios/")
+registrar("43", "o-grafico-divulgado-pela-associacao-por-vias-seguras-traca-objetivamente-partir-de-dados/")
+registrar("44", "figura-representada-por-charles-chaplin-critica-o-modelo-de-producao-inicio-seculo-xx/")
+registrar("45", "em-marco-de-2004-o-brasil-reconheceu-na-organizacao-das-nacoes-unidas/")
+registrar("46", "no-manual-de-uma-maquina-de-lavar-o-usuario-ve-o-simbolo/")
+registrar("47", "producao-de-biocombustiveis-e-resultado-direto-fomento-pesquisas-cientificas/")
+registrar("48", "o-desenvolvimento-sustentavel-rompe-com-logica-da-organizacao-social-vigente-convidando/")
+registrar("49", "um-eletricista-precisa-medir-resistencia-eletrica-de-uma-lampada-ele-dispoe-de-uma-pilha/")
+registrar("50", "o-senso-comum-nos-diz-que-os-polimeros-organicos-plasticos-em-geral-sao-isolantes-eletricos/")
+
+PROD = "Características e transformações das estruturas produtivas"
+ORG = "Formas de organização social, movimentos sociais, pensamento político e ação do Estado"
+AMB = "Os domínios naturais e a relação do ser humano com o ambiente"
+CSOC = "Sociologia: conceitos e temas (complemento)"
+AGR = "Produção e transformação dos espaços agrários"
+ELET = "Fenômenos Elétricos e Magnéticos"
+QCAR = "Compostos de Carbono"
+QFON = "Energias Químicas no Cotidiano"
+ECO = "Ecologia e ciências ambientais"
+SAUDE = "Qualidade de vida das populações humanas"
+MOL = "Moléculas, células e tecidos"
+
+F = {
+    "41": mc(
+        "Texto de M. Marques (*O conceito de espaço rural em questão*, 2002): a sociedade tem criado alternativas. Surgem novas lutas no campo, em que movimentos sociais buscam formas de permanecer na terra, afirmando sua territorialidade. Esses novos sujeitos sociais, como os **seringueiros** do Acre e as **quebradeiras de coco** do Maranhão, Pará, Tocantins e Piauí, lutam por reconhecimento e, em alguns casos, conseguiram mudanças na legislação.\n\nA pergunta: visando à permanência digna no campo, o que busca a organização social e política dos seringueiros?",
+        "Os seringueiros vivem de extrair látex das seringueiras **sem derrubar a floresta**. Se a mata é desmatada para gado ou madeira, eles perdem o meio de vida. Por isso lutam por **políticas públicas de preservação da floresta**, como as reservas extrativistas, que garantem ao mesmo tempo a mata em pé e o sustento das famílias. Essa é a ideia de **sustentabilidade**. Resposta **B**.",
+        {"A": "A automação de ponta não tem relação com o extrativismo dos seringueiros, que depende da floresta.",
+         "C": "Grandes áreas para agroindústria em larga escala significariam desmatar, o oposto do que os seringueiros querem.",
+         "D": "Indústrias de papel e celulose exigem plantações e derrubada da mata nativa, o que ameaça o modo de vida dos seringueiros.",
+         "E": "O texto fala de permanecer na terra, e não de levar a população para as cidades."},
+        "Do que vive um seringueiro? O que acontece com ele se a floresta for derrubada?",
+        recs("41"),
+        [cl(GEO, ORG, "A luta pela conquista de direitos pelos cidadãos", "Seringueiros e reservas extrativistas"),
+         cl(GEO, AMB, "Origem e evolução do conceito de sustentabilidade", "Extrativismo e floresta em pé")],
+        prof("41",
+             "relacionar a luta dos seringueiros à preservação da floresta e à sustentabilidade.",
+             "as alternativas erradas propõem atividades que destroem a floresta ou tiram as pessoas do campo.",
+             "o aluno precisa saber do que vive o seringueiro, informação que o texto não dá.",
+             "A H10 pede reconhecer a dinâmica da organização dos movimentos sociais e a importância da participação da coletividade na transformação da realidade histórico-geográfica; aqui o passo decisivo é ver que a organização dos seringueiros transformou a política ambiental."),
+        "Conte a história de Chico Mendes e da criação das reservas extrativistas e peça que os alunos expliquem por que a luta dele uniu direitos sociais e preservação ambiental.",
+        "As reservas extrativistas criadas a partir da luta dos seringueiros continuam existindo na Amazônia; a do Acre leva o nome de Chico Mendes.",
+        recsp("41"),
+        fontes("41")),
+    "42": mc(
+        "Notícia do portal R7 (2011): uma grande empresa taiwanesa de tecnologia, fabricante do iPad, vai substituir parte de seus funcionários por um milhão de robôs em até três anos, para cortar despesas. Os robôs farão trabalhos simples e de rotina, como limpeza, soldagem e montagem, hoje feitos por pessoas. A empresa já tem 10 mil robôs e o número deve chegar a 300 mil em 2012 e a um milhão em três anos.\n\nA pergunta: qual é a divergência entre o empresário e os funcionários, nos respectivos argumentos, sobre os efeitos dessa decisão?",
+        "Para o **empresário**, os robôs trabalham sem parar, sem salário e com menos erros: a produção fica mais barata e rápida, o que é o **aumento da eficiência**. Para os **funcionários**, cada robô ocupa o lugar de uma pessoa: o efeito é a **perda dos postos de trabalho**. Resposta **A**.",
+        {"B": "A substituição por robôs não amplia as negociações com os trabalhadores; elimina vagas.",
+         "C": "A redução de custos é o argumento do empresário, mas os funcionários não reclamariam de perda de competitividade da empresa.",
+         "D": "A flexibilização da produção não é a preocupação dos funcionários, que estão perdendo o emprego.",
+         "E": "Racionalização e modernização são dois argumentos do lado do empresário; não há divergência entre eles."},
+        "Por que a empresa quer usar robôs? E o que muda na vida de quem hoje faz a limpeza, a soldagem e a montagem?",
+        recs("42"),
+        [cl(GEO, PROD, "A globalização e as novas tecnologias de telecomunicação e suas consequências econômicas, políticas e sociais", "Automação e desemprego"),
+         cl(SOC, CSOC, "Trabalho e sociedade", "Robôs e substituição do trabalho humano")],
+        prof("42",
+             "identificar os argumentos opostos de empresa e trabalhadores diante da automação.",
+             "a notícia diz que o objetivo é cortar despesas e que os robôs farão o trabalho dos funcionários.",
+             "a ordem \"respectivamente\" pesa: em E, os dois argumentos são do empresário; em C, o segundo não seria dos funcionários.",
+             "A H20 pede selecionar argumentos favoráveis ou contrários às modificações impostas pelas novas tecnologias à vida social e ao mundo do trabalho; aqui o passo decisivo é separar o argumento de quem ganha do argumento de quem perde com a automação."),
+        "Divida a turma em dois grupos, empresa e trabalhadores, e peça que cada um apresente seus argumentos sobre a troca de pessoas por robôs. Depois discutam propostas para quem perde o emprego.",
+        "O avanço da inteligência artificial reacendeu o debate sobre quais profissões podem ser substituídas por máquinas.",
+        recsp("42"),
+        fontes("42")),
+    "43": mc(
+        "Gráfico \"Mortos em acidentes de trânsito\", da Associação Por Vias Seguras (setembro de 2011), com dados do Ministério da Saúde (DATASUS), de 1996 a 2009. Valores aproximados lidos no gráfico: 1996, cerca de 34 300; 1997, 34 400; 1998, 30 000; 1999, 28 700; 2000, 28 500; 2001, 29 800; 2002, 32 000; 2003, 32 300; 2004, 34 000; 2005, 35 200; 2006, 35 700; 2007, 37 000; 2008, 37 700; 2009, 36 800.\n\nA pergunta: o que as informações do gráfico demonstram sobre o número de vítimas fatais?",
+        "A maior queda do gráfico está entre **1997 e 1998**: de cerca de 34 400 para 30 000, uma redução de mais de 4 mil mortes num só ano. Nenhuma outra queda é tão grande (a de 2008 para 2009 é de cerca de 900). Portanto, a maior redução ocorreu no **final da década de 1990**. Resposta **B**.",
+        {"A": "O número não aumentou de forma contínua: caiu entre 1997 e 2000 e voltou a subir depois.",
+         "C": "Entre 2001 e 2005 o número subiu, de cerca de 29 800 para 35 200; não houve estabilização.",
+         "D": "Há mais anos de aumento que de queda; de 2000 a 2008 o número sobe todo ano.",
+         "E": "Entre 1999 e 2000 a variação foi pequena, mas a partir de 2001 o número voltou a subir; não houve estabilização na virada do século."},
+        "Procure no gráfico o trecho em que a linha desce mais de um ano para o outro. Em que anos isso acontece?",
+        recs("43"),
+        [cl(GEO, ORG, "Vida urbana", "Mortes no trânsito no Brasil"),
+         cl(BIO, SAUDE, "Violência e segurança pública", "Acidentes de trânsito como problema de saúde pública")],
+        prof("43",
+             "ler um gráfico de linha e identificar o período da maior queda.",
+             "a queda de 1997 para 1998 é visivelmente a mais íngreme do gráfico.",
+             "E atrai porque a linha fica quase reta entre 1999 e 2000; o aluno precisa olhar o que vem depois.",
+             "A H6 pede interpretar diferentes representações gráficas e cartográficas dos espaços geográficos; aqui o passo decisivo é comparar a inclinação dos trechos da linha."),
+        "Peça que os alunos pesquisem o que mudou na lei de trânsito brasileira em 1998 (o novo Código de Trânsito entrou em vigor) e discutam se isso ajuda a explicar a queda.",
+        "A chamada Lei Seca, de 2008, e suas versões mais rígidas depois foram adotadas para reduzir as mortes causadas por motoristas que bebem.",
+        recsp("43"),
+        fontes("43")),
+    "44": mc(
+        "Duas cenas do filme *Tempos Modernos* (EUA, 1936), de Charles Chaplin. Na primeira, o personagem de Chaplin está deitado sobre uma engrenagem gigante, preso entre rodas dentadas de uma máquina enorme, ainda segurando suas chaves de porca. Na segunda, ele trabalha numa linha de montagem com outros operários: as peças passam por uma esteira e cada um faz um único movimento, apertando parafusos.\n\nA pergunta: o filme critica o modelo de produção do início do século XX nos EUA, que se espalhou por vários países. Qual foi um resultado desse modelo?",
+        "O filme critica o **taylorismo-fordismo**: linha de montagem, esteira que dita o ritmo e cada operário repetindo sempre o mesmo gesto. Na primeira cena, Chaplin é \"engolido\" pela máquina: o homem vira peça da engrenagem. O resultado foi a **subordinação do trabalhador à máquina** e o **trabalho repetitivo**. Resposta **A**.",
+        {"B": "A polivalência e a criatividade são o oposto do que o filme mostra; cada operário faz uma tarefa só.",
+         "C": "Quem controla o ritmo é a esteira e a gerência; o trabalhador não controla a mecanização.",
+         "D": "A diminuição dos estoques é marca do toyotismo, modelo japonês posterior.",
+         "E": "Os ganhos de produtividade não eliminaram as greves; e o filme mostra a exploração, e não benefícios aos trabalhadores."},
+        "O que acontece com Chaplin na primeira cena? E o que cada operário faz na esteira da segunda cena?",
+        recs("44"),
+        [cl(HIS, PROD, "Diferentes formas de organização da produção", "Fordismo e linha de montagem"),
+         cl(SOC, CSOC, "Trabalho e sociedade", "Alienação e trabalho repetitivo")],
+        prof("44",
+             "relacionar as cenas de *Tempos Modernos* à crítica do trabalho repetitivo no fordismo.",
+             "as imagens são muito expressivas: o homem preso na engrenagem e a esteira.",
+             "D descreve o toyotismo e pode confundir quem mistura os modelos produtivos.",
+             "A H16 pede identificar registros sobre o papel das técnicas e tecnologias na organização do trabalho e/ou da vida social; aqui o passo decisivo é ler o filme como registro crítico da organização do trabalho industrial."),
+        "Passe a cena da linha de montagem de *Tempos Modernos* (cerca de cinco minutos) e peça que os alunos descrevam como o trabalho afeta o corpo e a mente do personagem.",
+        "Trabalhos repetitivos em frigoríficos e centros de distribuição ainda são associados a lesões por esforço repetitivo (LER).",
+        recsp("44"),
+        fontes("44")),
+    "45": mc(
+        "Texto I (Repórter Brasil): em março de 2004, o Brasil reconheceu na ONU a existência de pelo menos 25 mil pessoas em condição análoga à escravidão no país, número considerado otimista. De 1995 a agosto de 2009, cerca de 35 mil pessoas foram libertadas por grupos móveis de fiscalização do Ministério do Trabalho e Emprego. Texto II (UOL): o Brasil subiu quatro posições no ranking do IDH entre 2009 e 2010, mas, se o índice levasse em conta só a escolaridade, o país cairia da 73ª para a 93ª posição.\n\nA pergunta: os textos sugerem duas situações de exclusão social. Que medidas a superação de cada uma exige, respectivamente?",
+        "O **Texto I** fala de trabalho escravo, e o próprio texto mostra o caminho: as pessoas foram libertadas por **grupos móveis de fiscalização**. Para acabar com o trabalho escravo, é preciso mais **fiscalização do Estado**. O **Texto II** mostra que o Brasil fica pior no IDH por causa da escolaridade: é preciso **investir na educação nacional**. Resposta **C**.",
+        {"A": "Reduzir impostos não combate o trabalho escravo; e as ações afirmativas não são a medida indicada para a escolaridade geral.",
+         "B": "Gerar empregos ajuda, mas o texto aponta a fiscalização como forma de libertar trabalhadores; o Judiciário não resolve a baixa escolaridade.",
+         "D": "Nacionalizar empresas não tem relação com nenhum dos dois textos.",
+         "E": "Sindicalizar trabalhadores escravizados é inviável, e conter a migração interna não melhora a escolaridade."},
+        "No Texto I, quem libertou as 35 mil pessoas? No Texto II, qual variável puxa o IDH do Brasil para baixo?",
+        recs("45"),
+        [cl(SOC, CSOC, "Desigualdade e estratificação social", "Trabalho análogo à escravidão e baixa escolaridade"),
+         cl(BIO, SAUDE, "Índice de desenvolvimento humano", "Educação como componente do IDH")],
+        prof("45",
+             "relacionar cada forma de exclusão social à medida que a enfrenta.",
+             "os próprios textos dão as pistas: fiscalização no Texto I e escolaridade no Texto II.",
+             "a ordem \"respectivamente\" pesa: o aluno precisa casar cada medida com o texto certo.",
+             "A H25 pede identificar estratégias que promovam formas de inclusão social; aqui o passo decisivo é ligar cada problema à ação do Estado que o combate."),
+        "Peça que os alunos pesquisem a \"lista suja\" do trabalho escravo do governo federal e o que acontece com as empresas que aparecem nela.",
+        "O governo federal continua divulgando o Cadastro de Empregadores que submeteram trabalhadores a condições análogas à de escravo, conhecido como \"lista suja\".",
+        recsp("45"),
+        fontes("45")),
+    "46": mc(
+        "No manual de uma máquina de lavar, o usuário vê um símbolo: uma linha vertical que termina em três traços horizontais, um embaixo do outro, cada um menor que o anterior.\n\nA pergunta: esse símbolo orienta o consumidor a ligar a máquina a quê?",
+        "Esse é o símbolo do **aterramento**: indica que a máquina deve ser ligada a um **fio terra**. Se houver uma falha (um fio desencapado encostando na carcaça de metal, por exemplo), a carga elétrica em excesso escoa pelo fio terra até o solo, em vez de passar pelo corpo de quem toca na máquina. O fio terra protege contra essa sobrecarga e contra choques. Resposta **A**.",
+        {"B": "O fio neutro faz parte da alimentação normal do aparelho; o símbolo do desenho é o de terra.",
+         "C": "O fio terra serve para levar o excesso de carga ao solo, e não para aproveitar cargas do solo.",
+         "D": "O símbolo é elétrico; não tem relação com água da chuva.",
+         "E": "O símbolo é elétrico; o esgoto da máquina é uma ligação hidráulica, sem esse símbolo."},
+        "Os três traços que diminuem de tamanho lembram o chão. O que deve ser ligado \"ao chão\" num aparelho elétrico?",
+        recs("46"),
+        [cl(FIS, ELET, "Símbolos convencionais", "Símbolo de aterramento"),
+         cl(FIS, ELET, "Carga elétrica e corrente elétrica", "Função do fio terra")],
+        prof("46",
+             "reconhecer o símbolo de aterramento e a função do fio terra.",
+             "o símbolo é comum em manuais e tomadas, e duas alternativas falam de água e esgoto.",
+             "C usa a palavra \"terra\" com uma explicação errada; o aluno precisa saber para que serve o fio.",
+             "A H6 pede relacionar informações para compreender manuais de instalação ou utilização de aparelhos, ou sistemas tecnológicos de uso comum; aqui o passo decisivo é interpretar o símbolo do manual."),
+        "Leve uma tomada de três pinos e mostre qual deles é o terra. Peça que os alunos procurem o símbolo de aterramento no manual de algum aparelho de casa.",
+        "Desde 2011, as tomadas vendidas no Brasil seguem o padrão de três pinos, com o pino central para o fio terra.",
+        recsp("46"),
+        fontes("46")),
+    "47": mc(
+        "Texto da revista *Pesquisa Fapesp* (2007): a produção de biocombustíveis resulta do investimento em pesquisas de biotecnologia no Brasil. A escolha do vegetal considera a produtividade e os custos. O etanol é produzido pela **fermentação de carboidratos**, e **quanto mais simples a molécula de glicídio** (açúcar), **mais eficiente é o processo**.\n\nA pergunta: qual vegetal apresenta maior eficiência na produção de etanol?",
+        "O texto diz que quanto mais simples o açúcar, melhor. A **cana-de-açúcar** guarda no caule (colmo) a **sacarose**, um dissacarídeo formado por apenas duas unidades (glicose e frutose), que as leveduras quebram e fermentam com facilidade. O milho e a mandioca guardam amido, um polissacarídeo de milhares de unidades, que precisa ser quebrado antes. Resposta **E**.",
+        {"A": "O amido do milho é um polissacarídeo, muito maior que a sacarose; precisa ser quebrado antes de fermentar.",
+         "B": "A raiz da mandioca tem muito amido, e não celulose; e a celulose é um polissacarídeo que as leveduras não conseguem quebrar sozinhas.",
+         "C": "O glicogênio é o polissacarídeo de reserva dos animais e fungos; a soja não o armazena.",
+         "D": "A quitina é um polissacarídeo da carapaça de insetos e da parede dos fungos; o feijão não a tem."},
+        "O texto diz que o açúcar mais simples dá o melhor resultado. Entre amido, celulose, glicogênio, quitina e sacarose, qual é a molécula menor?",
+        recs("47"),
+        [cl(QUI, QFON, "Biocombustíveis", "Etanol de cana-de-açúcar"),
+         cl(QUI, QCAR, "Fermentação", "Sacarose e polissacarídeos")],
+        prof("47",
+             "relacionar a eficiência da produção de etanol ao tamanho da molécula de açúcar.",
+             "o texto dá a regra (\"quanto mais simples, mais eficiente\") e a cana é o exemplo mais conhecido no Brasil.",
+             "B, C e D trazem polissacarídeos que não estão nos vegetais citados; o aluno precisa saber onde cada um ocorre.",
+             "A H2 pede associar a solução de problemas de comunicação, transporte, saúde ou outro, com o correspondente desenvolvimento científico e tecnológico; aqui o passo decisivo é ligar a escolha da matéria-prima ao conhecimento bioquímico dos açúcares."),
+        "Monte no quadro uma tabela com os carboidratos citados, dizendo quantas unidades de açúcar cada um tem e em que ser vivo aparece.",
+        "O etanol de milho cresceu no Brasil nos últimos anos, sobretudo no Mato Grosso, ao lado do etanol de cana.",
+        recsp("47"),
+        fontes("47")),
+    "48": mc(
+        "Texto do MCT (Prêmio Jovem Cientista, 2011): o desenvolvimento sustentável rompe com a lógica da organização social vigente; sustentabilidade implica usar recursos renováveis em quantidades compatíveis com a capacidade de renovação do planeta.\n\nAs cinco alternativas são esquemas de cidade, com setas de entrada (alimentos, energia e mercadorias) e de saída. A: entrada de carvão, petróleo e nuclear; setas de reciclagem para lixos orgânicos e resíduos inorgânicos; saída de poluição e lixo reduzidos. B: entrada de renováveis; reciclagem só dos resíduos inorgânicos; lixos orgânicos vão para aterro ou despejo no mar. C: entrada de renováveis; sem reciclagem; saídas de lixos orgânicos (aterro, despejo no mar), emissões (CO₂, NO₂, SO₂) e resíduos inorgânicos (aterro). D: entrada de renováveis; reciclagem de lixos orgânicos e de resíduos inorgânicos; saída de poluição e lixo reduzidos. E: entrada de carvão, petróleo e nuclear; sem reciclagem; saídas de lixos orgânicos, emissões e resíduos inorgânicos.\n\nA pergunta: qual esquema de cidade atende ao conceito de sustentabilidade?",
+        "Uma cidade sustentável precisa de duas coisas: **entrada de recursos renováveis** e **reaproveitamento do que sai** (reciclagem de lixo orgânico e inorgânico), para gerar pouca poluição. Só o esquema **D** tem as duas: entrada de renováveis, setas de reciclagem para os dois tipos de resíduo e saída de poluição e lixo reduzidos. Resposta **D**.",
+        {"A": "Recicla os resíduos, mas usa carvão, petróleo e energia nuclear, que não são renováveis.",
+         "B": "Usa renováveis, mas manda o lixo orgânico para aterro ou para o mar, sem reaproveitar.",
+         "C": "Usa renováveis, mas não recicla nada e lança emissões e resíduos no ambiente.",
+         "E": "Usa fontes não renováveis e não recicla nada: é o modelo menos sustentável."},
+        "Confira em cada esquema duas coisas: o que entra na cidade é renovável? O que sai é reciclado?",
+        recs("48"),
+        [cl(BIO, ECO, "Tecnologias ambientais", "Cidades sustentáveis"),
+         cl(BIO, ECO, "Exploração e uso de recursos naturais", "Recursos renováveis e reciclagem")],
+        prof("48",
+             "identificar o esquema de cidade que combina recursos renováveis e reciclagem.",
+             "basta conferir dois critérios em cada esquema.",
+             "A e B cumprem só um dos dois critérios e podem atrair quem olha só a entrada ou só a saída.",
+             "A H4 pede avaliar propostas de intervenção no ambiente, considerando a qualidade da vida humana ou medidas de conservação, recuperação ou utilização sustentável da biodiversidade; aqui o passo decisivo é avaliar cada proposta de cidade pelos dois critérios do texto."),
+        "Peça que os alunos desenhem o esquema de entradas e saídas da própria escola e proponham mudanças para aproximá-lo do esquema D.",
+        "A coleta seletiva e a compostagem de resíduos orgânicos ainda alcançam uma parte pequena dos municípios brasileiros.",
+        recsp("48"),
+        fontes("48")),
+    "49": mc(
+        "Um eletricista precisa medir a resistência elétrica de uma lâmpada. Ele tem uma pilha, uma lâmpada (L), fios, um **voltímetro** (V), que mede a diferença de potencial (tensão) entre dois pontos, e um **amperímetro** (A), que mede a corrente elétrica.\n\nAs alternativas são cinco circuitos com a pilha no alto. A: L, A e V em três ramos paralelos, todos ligados aos polos da pilha. B: pilha, L, A e V todos em série, num único caminho. C: L e A em série num ramo, e V em outro ramo, ligado em paralelo a esse conjunto, entre os polos da pilha. D: L e V em série num ramo, e A em outro ramo, em paralelo. E: V em série com a pilha, e L e A em dois ramos paralelos.\n\nA pergunta: qual circuito o eletricista montou para medir a resistência?",
+        "Pela lei de Ohm, R = U ÷ i: é preciso medir a **tensão** na lâmpada e a **corrente** que passa por ela. O **amperímetro** deve ficar **em série** com a lâmpada, para que a mesma corrente passe pelos dois. O **voltímetro** deve ficar **em paralelo**, para medir a tensão entre os terminais. No circuito C, A está em série com L e V está em paralelo com esse ramo; como o amperímetro ideal quase não tem resistência, a tensão medida é praticamente a da lâmpada. Resposta **C**.",
+        {"A": "O amperímetro em paralelo com a pilha, por ter resistência quase nula, faz um curto-circuito; e não mede a corrente da lâmpada.",
+         "B": "O voltímetro em série tem resistência muito alta e quase impede a passagem de corrente; a lâmpada nem acende.",
+         "D": "O voltímetro em série com a lâmpada bloqueia a corrente, e o amperímetro em paralelo provoca curto-circuito.",
+         "E": "O voltímetro em série com a pilha bloqueia a corrente do circuito, e o amperímetro em paralelo com a lâmpada não mede a corrente dela."},
+        "Para medir a corrente que passa pela lâmpada, o amperímetro deve estar no mesmo caminho que ela (série) ou num caminho ao lado (paralelo)? E o voltímetro?",
+        recs("49"),
+        [cl(FIS, ELET, "Medidores elétricos", "Ligação de amperímetro e voltímetro"),
+         cl(FIS, ELET, "Lei de Ohm", "Medida da resistência de uma lâmpada")],
+        prof("49",
+             "montar corretamente amperímetro (em série) e voltímetro (em paralelo) para medir uma resistência.",
+             "a regra \"amperímetro em série, voltímetro em paralelo\" resolve a questão.",
+             "é preciso ler os desenhos com cuidado para ver o que está em série e o que está em paralelo em cada circuito.",
+             "A H5 pede dimensionar circuitos ou dispositivos elétricos de uso cotidiano; aqui o passo decisivo é aplicar a forma correta de ligar cada medidor."),
+        "Se houver multímetro e pilhas na escola, peça que os alunos montem o circuito C e calculem a resistência da lâmpada com a lei de Ohm. Sem material, use um simulador de circuitos on-line.",
+        "Multímetros digitais baratos, que medem tensão, corrente e resistência no mesmo aparelho, são usados por eletricistas no dia a dia.",
+        recsp("49"),
+        fontes("49")),
+    "50": mc(
+        "Texto de R. H. P. Francisco (*Polímeros condutores*, 2002): em geral, os plásticos são isolantes elétricos, mas os polímeros condutores conduzem eletricidade. O que os diferencia é a presença de **ligações duplas conjugadas com ligações simples** (alternadas: dupla, simples, dupla, simples) **ao longo de toda a cadeia principal**, incluindo grupos aromáticos (anéis de benzeno). Assim, um carbono pode desfazer a dupla com um vizinho e refazê-la com outro, e a carga se desloca pelo material.\n\nAs cinco alternativas mostram fórmulas de polímeros. A: anéis aromáticos na cadeia principal, ligados entre si por grupos —CH=CH— (uma dupla entre dois carbonos). B: cadeia com duplas C=C separadas por dois grupos CH₂, sem alternância. C: anéis aromáticos ligados por um carbono com dois grupos metila e por grupos —O—C(=O)—O— (policarbonato). D: cadeia principal só com ligações simples e anéis aromáticos pendurados nos lados (poliestireno). E: cadeia principal só com ligações simples e grupos com dupla pendurados nos lados.\n\nA pergunta: qual desses polímeros seria condutor de eletricidade?",
+        "O texto exige alternância de duplas e simples **em toda a cadeia principal**. Em **A**, os anéis aromáticos (que já têm duplas alternadas) estão ligados por —CH=CH—: dupla, simples, anel, simples, dupla... a conjugação não se interrompe em nenhum ponto. Nas outras, há trechos só com ligações simples (CH₂, carbono com metilas, oxigênio) ou as duplas ficam fora da cadeia principal. Resposta **A**.",
+        {"B": "Entre as duplas há dois carbonos CH₂ com ligações simples seguidas; a alternância se interrompe.",
+         "C": "O carbono com duas metilas e os átomos de oxigênio só fazem ligações simples e quebram a conjugação na cadeia principal.",
+         "D": "A cadeia principal tem só ligações simples; os anéis aromáticos estão nos lados, e não na cadeia.",
+         "E": "A cadeia principal tem só ligações simples; as duplas estão nos grupos laterais."},
+        "Siga a cadeia principal de cada polímero, da esquerda para a direita. Em qual delas as ligações duplas e simples se alternam o tempo todo, sem interrupção?",
+        recs("50"),
+        [cl(QUI, QCAR, "Noções básicas sobre polímeros", "Polímeros condutores"),
+         cl(QUI, QCAR, "Estrutura e propriedades de Hidrocarbonetos", "Ligações duplas conjugadas e aromáticos")],
+        prof("50",
+             "reconhecer a conjugação de duplas e simples ao longo da cadeia principal de um polímero.",
+             "o texto dá o critério e basta conferir cada fórmula.",
+             "D e E têm duplas ou aromáticos, mas fora da cadeia principal; o aluno precisa separar a cadeia dos grupos laterais.",
+             "A H24 pede utilizar códigos e nomenclatura da química para caracterizar materiais, substâncias ou transformações químicas; aqui o passo decisivo é ler as fórmulas estruturais e localizar a cadeia principal."),
+        "Projete as cinco fórmulas e peça que os alunos pintem de uma cor a cadeia principal e marquem as duplas. Depois verifiquem em qual a alternância é contínua.",
+        "Polímeros condutores são pesquisados para telas flexíveis e diodos emissores de luz orgânicos (OLED), já usados em celulares e televisores.",
+        recsp("50"),
+        fontes("50")),
+}
+
+salvar(PROVA, F)

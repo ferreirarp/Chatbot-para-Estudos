@@ -269,8 +269,16 @@
   gabarito (pecuária extensiva): conferir na revisão. Atualidades de conhecimento geral, sem busca (crise hídrica
   de SP 2014-2015, Mariana e Brumadinho, arco do desmatamento, El Niño 2023-2024, plantio direto, Caatinga só
   brasileira): conferir na revisão. Verificador: 5789 fichas, 0 erro. Manutenção: 586 antes, 586 depois.
-- **Próximo lote exato:** 2012 reaplicação D1, lote 5 (Q41-50), arquivo `scripts/fichas_enem/r2012rea_D1_lote05_Q041_050.py`
-  (Q41-45 ainda Humanas; Q46 em diante Ciências da Natureza: importar BIO, QUI, FIS do comum).
+- **2012 reaplicação D1, lote 5 (Q41-50), feito em 26/12:** `scripts/fichas_enem/r2012rea_D1_lote05_Q041_050.py`. Descomplica
+  pelo firecrawl (10 créditos); letras iguais ao gabarito (B A B A C A E D C A); número e texto coincidem com o
+  caderno 3. Figuras vistas e descritas: gráfico de mortes no trânsito (Q43, valores lidos no olho, aproximados),
+  cenas de Tempos Modernos (Q44), símbolo de terra (Q46) e as alternativas em imagem das Q48 (esquemas de cidade),
+  Q49 (circuitos) e Q50 (polímeros). Atualidades de conhecimento geral, sem busca (reserva Chico Mendes, Lei Seca
+  2008, "lista suja", tomadas de três pinos desde 2011, etanol de milho no MT, OLED): conferir na revisão.
+  Verificador: 5799 fichas, 0 erro. Manutenção: 586 antes, 586 depois.
+- **Próximo lote exato:** 2012 reaplicação D1, lote 6 (Q51-60, Ciências da Natureza), arquivo
+  `scripts/fichas_enem/r2012rea_D1_lote06_Q051_060.py` (import: BIO, FIS, QUI; tópicos de CN válidos em
+  `data/enem/taxonomia.json`, área CN).
 - **Questões com dúvida (2013 reaplicação D1):**
   - Q59: a página do Descomplica diz B no texto e 288/A no dado estruturado; a conta refeita dá B (gabarito).
   - Q79: página de resolução não achada em duas buscas; ficha sem link de resolução, resposta refeita (E).
