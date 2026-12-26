@@ -140,9 +140,18 @@
   com nanopartículas lipídicas, aviso "contém fenilalanina"): conferir na revisão.
   Verificador: 5654 fichas, 0 erro; manutenção 585 antes e depois.
 - **2012 regular D1 completo (90 fichas).**
-- **Próximo passo exato:** preparar 2012 regular D2 (`2012/regular_D2_CD7`, liberada em `provas_liberadas.txt`):
-  comum `scripts/fichas_enem/r2012reg_D2_comum.py` e lista de links do Descomplica do segundo dia em
-  `docs/status/listas/descomplica_2012_D2.txt` (achar o índice em busca antes; nunca montar URL à mão), depois lote 1 (Q91-100).
+- **2012 regular D2, preparado (26/12):** id `2012-regular-D2-CD7`, prova `2012_regular_D2_CD7` (caderno 7 azul; 95
+  questões: Q91-95 em inglês e em espanhol, Linguagens Q96-135, Matemática Q136-180; habilidade do INEP no banco em
+  todas). Comum: `scripts/fichas_enem/r2012reg_D2_comum.py` (cópia do `r2013reg_D2_comum.py`; chaves "96",
+  "91-ingles", "91-espanhol"). A busca no firecrawl (2 créditos) mostrou a página `.../questoes/2012/` do Descomplica,
+  e não o índice do 2º dia; essa página, aberta com firecrawl (1 crédito, formato links), traz os 95 endereços
+  completos `.../2012/segundo-dia/<final>`. Por isso o recurso geral (`desc12d2`) aponta para `.../2012/`, e os links
+  das questões usam o prefixo `DESC_BASE`. Finais em `docs/status/listas/descomplica_2012_D2.txt`, casados 95 de 95
+  com o texto do banco (palavras do endereço, sem repetição). Figuras do dia 2 em `data/enem/2012/img/blocos/`. O PDF
+  do dia 2 ainda não foi baixado; baixar com `baixar()` (chave `(2012, "regular", 2, 7)`) se uma figura precisar de
+  conferência. Nenhuma ficha ainda. Manutenção: 585 antes e depois.
+- **Próximo lote exato:** 2012 regular D2, lote 1 (Q91-95 inglês e espanhol, 10 fichas), arquivo
+  `scripts/fichas_enem/r2012reg_D2_lote01_Q091_095.py` (mesma divisão de lotes de 2013 D2).
 - **Questões com dúvida (2013 reaplicação D1):**
   - Q59: a página do Descomplica diz B no texto e 288/A no dado estruturado; a conta refeita dá B (gabarito).
   - Q79: página de resolução não achada em duas buscas; ficha sem link de resolução, resposta refeita (E).
