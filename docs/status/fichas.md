@@ -369,9 +369,20 @@
   Manutenção: 586 antes e depois. **63 de 95.**
 - **Pendente nesta prova:** Q146 e Q147, quando a correção marcar "pronto" no pedido 8 (arquivo
   `r2012rea_D2_lote06b_Q146_147.py`; se o gabarito mudar, explicar ao aluno o que o oficial dizia).
-- **Próximo lote exato:** 2012 reaplicação D2, lote 7 (Q151-160), arquivo
-  `scripts/fichas_enem/r2012rea_D2_lote07_Q151_160.py` (modelo: lote 6; finais em
-  `docs/status/listas/descomplica_2012rea_D2.txt`).
+- **2012 reaplicação D2, lote 7 (Q151-160, sem Q157 e Q158), feito em 26/12:**
+  `scripts/fichas_enem/r2012rea_D2_lote07_Q151_160.py`. Descomplica pelo firecrawl (10 créditos, export jsonl). Letras
+  iguais ao gabarito em 151-156 e 160 (C B D A C C C). Contas refeitas (Q151 10 000 L; Q152 máximo 25 em n = 50; Q153
+  caixa 10 x 5 cm, 9 por prateleira; Q154 260 L, A R$ 2 600 x B R$ 2 610; Q155 variações 0,065 e 0,050; Q156 tipo III
+  40 peças; Q159 13 500 cm², R$ 27; Q160 triângulo equilátero). **Q159:** o Descomplica diz A (só a área lateral); a
+  conta dá B (oficial): página fora dos recursos, `sem_letra`, nota ao professor; a ficha fica sem recurso de resolução
+  para o aluno. **Q157 e Q158 sem ficha:** gabarito oficial (A e D) contra a leitura do gráfico e a conta (D e A), como
+  o Descomplica; pedido 9 em `correcao.md`, aguardando decisão da Roberta. Atualidades de conhecimento geral, sem
+  busca (E30 desde 2025, miniaturas 1:43, IDH criado em 1990 pelo PNUD, cores da coleta seletiva, Tales): conferir na
+  revisão. Verificador: 5910 fichas, 0 erro. Manutenção: 586 antes e depois. **71 de 95.**
+- **Pendente nesta prova (2):** Q157 e Q158, depois do pedido 9 (arquivo `r2012rea_D2_lote07b_Q157_158.py`).
+- **Próximo lote exato:** 2012 reaplicação D2, lote 8 (Q161-170), arquivo
+  `scripts/fichas_enem/r2012rea_D2_lote08_Q161_170.py` (modelo: lote 7; finais em
+  `docs/status/listas/descomplica_2012rea_D2.txt`). Conferir cada letra pela conta: há pares com gabarito trocado.
 - **Questões com dúvida (2013 reaplicação D1):**
   - Q59: a página do Descomplica diz B no texto e 288/A no dado estruturado; a conta refeita dá B (gabarito).
   - Q79: página de resolução não achada em duas buscas; ficha sem link de resolução, resposta refeita (E).

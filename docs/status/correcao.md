@@ -51,6 +51,12 @@ com "_sublinhar_"/"*grifar*" literais da 2016 2ª apl. D2 Q121 no pedido do subs
    e o PDF da prova. Aplicar em `edicoes.json`: Q146 gabarito C -> **D**; Q147 gabarito D -> **C**. A habilidade (e os
    dados de TRI) das duas: conferir se também estão trocados e, se estiverem, perguntar à Roberta antes de mudar.
    Ao aplicar, marcar "pronto" aqui. As fichas das duas só depois disso.
+9. **AGUARDA DECISÃO DA ROBERTA** Pedido da sessão de fichas (26/12): 2012 2ª apl. D2 **Q157** e **Q158**, mesmo caso do
+   pedido 8 (par vizinho trocado). Banco = gabarito oficial: Q157 **A**, Q158 **D**. Mas o gráfico da Q157 mostra a bola
+   cruzando h = 35 m quatro vezes (picos de cerca de 50 e 40 m acima de 35; o terceiro, cerca de 32 m, abaixo) = **D**; e na
+   Q158 a fatia da grande (50π cm²) é maior que a da média (37,5π cm²) pelo mesmo preço (R$ 4) = Alan, **A**. O Descomplica
+   diz D e A. Habilidades também parecem trocadas (Q157 H9 "seleção de argumentos" combina com a pizza; Q158 H6).
+   Sugestão: conferir pela conta as Q161-Q180 desta prova antes de aplicar, caso haja mais pares trocados.
 
 **Próximo passo exato:** `git pull` e seguir o item 4 (2010): **partes 1, 2 e 3 feitas em 22/12** (2010 reconferido inteiro; não liberado:
 depende da revisão e do sim da Roberta). **2016 2ª aplicação** (pedido da download, 22/12): **1º e 2º dias conferidos e LIBERADA em 22/12** (decisão da Roberta: liberar já, antes da revisão dela; publicar continua dependendo da revisão e do sim). PDFs: `P2_02_AMARELO_CH_CN_2016_REG.pdf`
