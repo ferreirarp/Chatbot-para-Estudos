@@ -1,0 +1,236 @@
+#!/usr/bin/env python3
+"""ENEM 2012, aplicação regular, 1º dia (caderno 1, azul): fichas das questões 71 a 80
+(Ciências da Natureza)."""
+from base import cl, mc, salvar
+from r2012reg_D1_comum import BIO, FIS, PROVA, QUI, fontes, prof, recs, recsp, registrar
+
+# Páginas do Descomplica abertas no firecrawl em 26/12/2026 (endereços da lista docs/status/listas/descomplica_2012_D1.txt).
+# Em todas as 10, a frase "A resposta correta da questão N do primeiro dia do Enem 2012 (caderno azul) é a alternativa X"
+# traz o número certo da questão e a letra do gabarito oficial.
+registrar("71", "suponha-que-voce-seja-um-consultor-e-foi-contratado-para-assessorar-a-implantacao/")
+registrar("72", "uma-empresa-de-transportes-precisa-efetuar-a-entrega-de-uma-encomenda-o-mais-breve-possivel/")
+registrar("73", "para-ligar-ou-desligar-uma-mesma-lampada-a-partir-de-dois-interruptores/")
+registrar("74", "a-caracteristica-que-permite-identificar-um-planeta-no-ceu-e-o-seu-movimento-relativo-as-estrelas/")
+registrar("75", "em-certos-locais-larvas-de-moscas-criadas-em-arroz-cozido-sao-utilizadas-como-iscas-para-pesca/")
+registrar("76", "os-tubos-de-pvc-material-organoclorado-sintetico-sao-normalmente-utilizados/")
+registrar("77", "um-consumidor-desconfia-que-a-balanca-do-supermercado-nao-esta-aferindo-corretamente-a-massa/")
+registrar("78", "os-freios-abs-sao-uma-importante-medida-de-seguranca-no-transito-os-quais-funcionam-para-impedir/")
+registrar("79", "o-armazenamento-de-certas-vitaminas-no-organismo-apresenta-grande-dependencia/")
+registrar("80", "a-condicao-fisica-apresentada-pelo-personagem-da-tirinha-e-um-fator-de-risco-que-pode-desencadear-do/")
+
+ORIG = "Origem e evolução da vida"
+SAUDE = "Qualidade de vida das populações humanas"
+IDENT = "Identidade dos seres vivos"
+QAMB = "Relações da Química com as Tecnologias, a Sociedade e o Meio Ambiente"
+QFON = "Energias Químicas no Cotidiano"
+AGUA = "Água"
+MOV = "O movimento, o equilíbrio e a descoberta de leis físicas"
+UNIV = "A Mecânica e o funcionamento do Universo"
+ELET = "Fenômenos Elétricos e Magnéticos"
+ENER = "Energia, trabalho e potência"
+STEVIN = "Princípios de Pascal, Arquimedes e Stevin: condições de flutuação, relação entre diferença de nível e pressão hidrostática"
+
+F = {
+    "71": mc(
+        "Você é consultor e deve ajudar a montar a matriz energética de um pequeno país com estas características: região plana, chuvosa e com ventos constantes, poucos recursos hídricos e nenhuma reserva de combustíveis fósseis.\n\nA pergunta: qual matriz energética tem menor impacto e menor risco ambientais para esse país?",
+        "Confira cada característica. **Ventos constantes**: favorecem a energia **eólica**, que transforma a energia do vento em eletricidade. Região **chuvosa**: muitas nuvens, menos sol, o que prejudica a energia solar. **Plana e com poucos recursos hídricos**: sem desníveis nem rios grandes para hidrelétricas. **Sem combustíveis fósseis**: carvão e petróleo teriam de ser importados. A eólica combina com o país e, na operação, **não emite gases do efeito estufa nem gera resíduos**. Resposta **E**.",
+        {"A": "Biocombustíveis exigem grandes áreas de plantio e emitem CO₂ na queima; o texto não indica que o país tenha essa disponibilidade.",
+         "B": "A energia solar seria prejudicada pelo clima chuvoso, com muitas nuvens.",
+         "C": "A usina nuclear tem risco de acidentes e gera lixo radioativo, além de precisar de muita água para resfriamento.",
+         "D": "A região é plana e tem poucos recursos hídricos; não há como construir hidrelétricas."},
+        "Qual característica do país \"sobra\" a favor de uma fonte de energia? E quais características atrapalham as outras fontes?",
+        recs("71"),
+        [cl(FIS, ENER, "Conceituação de trabalho, energia e potência", "Fontes de energia: eólica, solar, hidráulica, nuclear"),
+         cl(QUI, QFON, "Biocombustíveis", "Comparação entre fontes de energia e seus impactos")],
+        prof("71",
+             "escolher a fonte de energia mais adequada às características naturais de um país, considerando impactos e riscos ambientais.",
+             "\"ventos constantes\" aponta direto para a energia eólica.",
+             "o aluno precisa justificar a exclusão das outras fontes com as características do país; B atrai porque a energia solar também é limpa, mas o clima chuvoso a prejudica.",
+             "A H26 pede avaliar implicações sociais, ambientais e econômicas na produção de recursos energéticos; aqui o passo decisivo é cruzar cada fonte com as condições do país e com seus impactos ambientais."),
+        "Dê a cada grupo um \"país\" com características diferentes (ensolarado, montanhoso com rios, litoral com ventos) e peça que escolham a matriz energética e justifiquem.",
+        "O Nordeste brasileiro tem grande parte dos parques eólicos do país, aproveitando os ventos constantes da região.",
+        recsp("71"),
+        fontes("71")),
+    "72": mc(
+        "Uma empresa precisa entregar uma encomenda o mais rápido possível. O trajeto tem dois trechos: no primeiro, a velocidade máxima é 80 km/h e a distância é 80 km; no segundo, a velocidade máxima é 120 km/h e a distância é 60 km. O veículo anda sempre na velocidade máxima permitida.\n\nA pergunta: quanto tempo, em horas, leva a entrega?",
+        "Em cada trecho, tempo = distância ÷ velocidade. Primeiro trecho: 80 km ÷ 80 km/h = **1 h**. Segundo trecho: 60 km ÷ 120 km/h = **0,5 h**. Total: 1 + 0,5 = **1,5 h**. Resposta **C**.",
+        {"A": "0,7 h é o resultado de dividir a distância total (140 km) por 200 km/h, a soma das velocidades, o que não tem sentido físico.",
+         "B": "1,4 h vem de dividir 140 km por 100 km/h, a média simples das velocidades; a média certa depende do tempo em cada trecho.",
+         "D": "2,0 h é mais tempo do que o caminhão gasta andando na velocidade máxima nos dois trechos.",
+         "E": "3,0 h seria o tempo se os 140 km fossem percorridos a cerca de 47 km/h, bem abaixo das velocidades permitidas."},
+        "Quanto tempo leva cada trecho separado? Depois é só somar.",
+        recs("72"),
+        [cl(FIS, MOV, "Grandezas fundamentais da mecânica: tempo, espaço, velocidade e aceleração", "Velocidade média e tempo de percurso"),
+         cl(FIS, MOV, "Casos especiais de movimentos e suas regularidades observáveis", "Movimento uniforme em trechos")],
+        prof("72",
+             "calcular o tempo total de um percurso com dois trechos de velocidades diferentes.",
+             "as divisões são exatas (80 ÷ 80 e 60 ÷ 120).",
+             "B atrai quem tira a média simples das velocidades; o aluno precisa calcular o tempo de cada trecho separadamente.",
+             "A H20 pede caracterizar causas ou efeitos dos movimentos de objetos; aqui o passo decisivo é aplicar a definição de velocidade a cada trecho para obter o tempo total."),
+        "Use um aplicativo de mapas para mostrar um trajeto real com trechos de cidade e de estrada. Peça que os alunos estimem o tempo de cada trecho com as velocidades máximas e comparem com o tempo que o aplicativo indica.",
+        "Muitas rodovias usam radares de velocidade média, que medem o tempo que o veículo leva entre dois pontos e calculam a velocidade média no trecho.",
+        recsp("72"),
+        fontes("72")),
+    "73": mc(
+        "O texto explica a ligação chamada \"interruptores paralelos\" (em casa, também conhecida como \"three-way\"): com dois interruptores, mudar a posição de qualquer um deles liga ou desliga a mesma lâmpada, qualquer que seja a posição do outro. Cada interruptor tem um polo (à esquerda) e dois terminais (à direita); na posição I, a chave liga o polo ao terminal de cima; na posição II, ao de baixo.\n\nA pergunta: qual circuito cumpre essa função? As alternativas mostram cinco formas de ligar os dois interruptores, a lâmpada e os fios da rede. Na alternativa E: um fio da rede vai ao polo do primeiro interruptor; os dois terminais do primeiro interruptor são ligados aos dois terminais do segundo (o de cima com o de cima e o de baixo com o de baixo); o polo do segundo interruptor vai à lâmpada; e a lâmpada vai ao outro fio da rede.",
+        "Para a lâmpada acender, a corrente precisa fazer um caminho fechado: fio da rede → polo do 1º interruptor → um dos fios entre os interruptores → polo do 2º interruptor → lâmpada → outro fio da rede. Na alternativa **E**, os dois terminais de um interruptor estão ligados aos dois terminais do outro. Se os dois interruptores escolhem o **mesmo fio** (os dois em cima ou os dois embaixo), o caminho fecha e a lâmpada acende. Se escolhem **fios diferentes**, o caminho abre e ela apaga. Assim, mudar **qualquer um** dos interruptores sempre troca o estado da lâmpada. Resposta **E**.",
+        {"A": "Nesse circuito há posições em que um interruptor não muda nada, qualquer que seja a posição do outro; ele não cumpre a regra do enunciado.",
+         "B": "A lâmpada está ligada a um terminal do primeiro interruptor, e não ao final do caminho; em algumas posições, mudar o segundo interruptor não tem efeito.",
+         "C": "Os fios entre os interruptores e a lâmpada estão arranjados de forma que nem toda mudança de um interruptor troca o estado da lâmpada.",
+         "D": "A lâmpada está entre os dois interruptores, em um dos fios que os ligam; em algumas combinações, mudar um interruptor não altera a lâmpada."},
+        "Para que os dois interruptores tenham o mesmo \"poder\" sobre a lâmpada, como devem estar ligados os terminais de um aos terminais do outro?",
+        recs("73"),
+        [cl(FIS, ELET, "Circuitos elétricos simples", "Interruptores paralelos (three-way)"),
+         cl(FIS, ELET, "Representação gráfica de circuitos", "Leitura de esquemas de ligação elétrica")],
+        prof("73",
+             "identificar o circuito de interruptores paralelos em que cada interruptor liga ou desliga a lâmpada, qualquer que seja a posição do outro.",
+             "a ideia de circuito fechado (caminho completo para a corrente) é a chave para testar cada alternativa.",
+             "o aluno precisa testar as quatro combinações de posições em cada circuito; os desenhos são parecidos e exigem atenção a cada fio.",
+             "A H5 pede dimensionar circuitos ou dispositivos elétricos de uso cotidiano; aqui o passo decisivo é seguir o caminho da corrente em cada combinação de posições dos interruptores."),
+        "Monte com a turma uma tabela com as quatro combinações (I-I, I-II, II-I, II-II) e peça que os alunos testem, em cada circuito, se a lâmpada acende. O circuito certo alterna aceso e apagado a cada mudança.",
+        "A ligação de interruptores paralelos é comum em escadas e corredores, para acender a luz numa ponta e apagar na outra.",
+        recsp("73"),
+        fontes("73")),
+    "74": mc(
+        "O texto diz que um planeta pode ser identificado no céu pelo movimento em relação às estrelas fixas, que muda dia após dia. A figura mostra a posição de Marte registrada da Terra a cada 10 dias: Marte avança num sentido, faz um laço (volta para trás por um tempo) e depois segue de novo no sentido inicial.\n\nA pergunta: qual é a causa da forma dessa trajetória?",
+        "O laço é o **movimento retrógrado aparente** de Marte. A Terra está mais perto do Sol que Marte e gira em volta dele **mais rápido**. Em certa época, a Terra **ultrapassa** Marte, como um carro mais rápido ultrapassa outro numa pista. Enquanto isso acontece, vista da Terra, Marte parece andar para trás em relação às estrelas do fundo; depois da ultrapassagem, volta a parecer andar para a frente. Resposta **A**.",
+        {"B": "As estrelas estão longe demais para alterar a órbita de Marte de forma visível.",
+         "C": "A órbita de Marte é só um pouco elíptica; o laço não vem da forma da órbita, e sim de observarmos de uma Terra em movimento.",
+         "D": "A atração entre a Terra e Marte é muito pequena e não produz esse laço; a órbita de Marte é regular.",
+         "E": "A influência de Júpiter é pequena e não cria esse laço; o efeito aparece todas as vezes que a Terra passa por Marte."},
+        "Quando você está num carro ultrapassando outro, o outro carro parece andar para a frente ou para trás em relação à paisagem ao fundo?",
+        recs("74"),
+        [cl(FIS, UNIV, "Leis de Kepler", "Movimento retrógrado aparente de Marte"),
+         cl(FIS, MOV, "Grandezas fundamentais da mecânica: tempo, espaço, velocidade e aceleração", "Movimento relativo")],
+        prof("74",
+             "explicar o movimento retrógrado aparente de Marte pela ultrapassagem da Terra, que tem maior velocidade orbital.",
+             "a comparação com a ultrapassagem de carros ajuda a entender o efeito.",
+             "B, D e E atribuem o laço a forças gravitacionais, o que parece científico; o aluno precisa perceber que é um efeito de observação, de quem olha de um planeta em movimento.",
+             "A H20 pede caracterizar causas ou efeitos dos movimentos de corpos celestes; aqui o passo decisivo é usar o movimento relativo entre a Terra e Marte para explicar a forma da trajetória vista no céu."),
+        "Faça a simulação no pátio: um aluno (Terra) anda numa roda menor e mais rápido, outro (Marte) numa roda maior e mais devagar. O \"Terra\" aponta para \"Marte\" contra um muro ao fundo e observa o vai-e-volta.",
+        "O movimento retrógrado de Marte foi um dos argumentos a favor do modelo heliocêntrico de Copérnico, que o explicava de forma mais simples que o modelo geocêntrico.",
+        recsp("74"),
+        fontes("74")),
+    "75": mc(
+        "O texto diz que, em certos lugares, larvas de moscas criadas em arroz cozido são usadas como isca de pesca, e alguns criadores acreditam que elas surgem espontaneamente do arroz, como dizia a teoria da geração espontânea. Essa teoria começou a ser refutada no século XVII com estudos de Redi e, depois, de Pasteur.\n\nA pergunta: o que esses estudos mostraram experimentalmente?",
+        "Redi colocou carne em frascos abertos e fechados: só apareceram larvas onde as moscas puderam pousar e pôr ovos. Pasteur, com os frascos de \"pescoço de cisne\", mostrou que um caldo fervido só se enche de microrganismos se tiver contato com os que vêm do ar. Os dois experimentos sustentam a **biogênese**: **todo ser vivo vem da reprodução de outro ser vivo** já existente. No caso do arroz, as larvas nascem de ovos postos por moscas. Resposta **C**.",
+        {"A": "Os experimentos mostraram o contrário: a vida não aparece do nada, nem em laboratório, sem um ser vivo anterior.",
+         "B": "Redi e Pasteur não estudaram a origem da vida no planeta; estudaram de onde vêm os seres vivos de hoje.",
+         "D": "Os experimentos não tratam de parentesco evolutivo entre vermes e microrganismos.",
+         "E": "Essa é justamente a ideia da geração espontânea, que os experimentos refutaram."},
+        "Se as moscas não conseguem chegar ao arroz, aparecem larvas? O que isso mostra sobre a origem das larvas?",
+        recs("75"),
+        [cl(BIO, ORIG, "Hipóteses sobre a origem do Universo, da Terra e dos seres vivos", "Geração espontânea versus biogênese"),
+         cl(BIO, ORIG, "A biologia como ciência: história, métodos, técnicas e experimentação", "Experimentos de Redi e Pasteur")],
+        prof("75",
+             "reconhecer que os experimentos de Redi e Pasteur sustentam a biogênese e refutam a geração espontânea.",
+             "o exemplo das larvas do arroz se resolve lembrando que moscas põem ovos.",
+             "E descreve a geração espontânea com termos técnicos e atrai quem lê rápido; B confunde a origem da vida na Terra com a origem dos seres vivos atuais.",
+             "A H3 pede confrontar interpretações científicas com interpretações baseadas no senso comum, ao longo do tempo; aqui o passo decisivo é contrapor a crença dos criadores ao que os experimentos controlados mostraram."),
+        "Reproduza o experimento de Redi com dois potes de arroz cozido, um aberto e outro coberto com tela fina, e acompanhe por alguns dias. Peça que os alunos expliquem o resultado.",
+        "A técnica de pasteurização, usada no leite e em sucos, leva o nome de Pasteur e se baseia no mesmo princípio: eliminar os microrganismos presentes e impedir que outros entrem.",
+        recsp("75"),
+        fontes("75")),
+    "76": mc(
+        "O texto diz que os tubos de PVC, material organoclorado sintético, são usados em encanamentos. No fim da vida útil, podem ser incinerados, mas a queima libera cloreto de hidrogênio, HCl (g), entre outras substâncias. É preciso tratar os gases para evitar a emissão desse poluente.\n\nA pergunta: em que é apropriado borbulhar os gases da incineração?",
+        "O HCl é um **ácido** (em água, forma o ácido clorídrico). Para eliminá-lo, é preciso uma **base** que o neutralize. A **água de cal** é uma solução de hidróxido de cálcio, Ca(OH)₂, uma base. A reação é: 2 HCl + Ca(OH)₂ → CaCl₂ + 2 H₂O. O ácido vira um sal (cloreto de cálcio) e água, que não poluem o ar. Resposta **B**.",
+        {"A": "Água dura tem sais de cálcio e magnésio dissolvidos, mas não tem caráter básico suficiente para neutralizar o HCl.",
+         "C": "Água salobra tem sais (como o cloreto de sódio), que não reagem com o HCl.",
+         "D": "A água destilada dissolve o HCl, mas não o neutraliza: forma ácido clorídrico, que continua sendo um poluente.",
+         "E": "A água desmineralizada, como a destilada, só dissolveria o HCl sem neutralizá-lo."},
+        "O HCl é ácido ou básico? O que neutraliza um ácido? Qual dessas águas tem uma base dissolvida?",
+        recs("76"),
+        [cl(QUI, AGUA, "Principais propriedades dos ácidos e bases: indicadores, condutibilidade elétrica, reação com metais, reação de neutralização", "Neutralização do HCl com água de cal"),
+         cl(QUI, QAMB, "Poluição atmosférica", "Tratamento de gases da incineração de PVC")],
+        prof("76",
+             "escolher uma solução básica (água de cal) para neutralizar o HCl liberado na incineração do PVC.",
+             "o HCl é um ácido conhecido, e a água de cal é a única base entre as alternativas.",
+             "o aluno precisa saber o que é cada tipo de água; D e E atraem porque a água dissolve o HCl, mas dissolver não é neutralizar.",
+             "A H4 pede avaliar propostas de intervenção no ambiente, considerando a qualidade da vida humana; aqui o passo decisivo é aplicar a reação de neutralização para escolher o tratamento que retira o poluente."),
+        "Faça a demonstração com indicador (fenolftaleína) em água de cal e mostre o que acontece ao soprar ou ao adicionar gotas de vinagre. Relacione com a neutralização do HCl.",
+        "A incineração de lixo com plásticos clorados, como o PVC, exige filtros e lavadores de gases para evitar a emissão de poluentes ácidos e tóxicos.",
+        recsp("76"),
+        fontes("76")),
+    "77": mc(
+        "Um consumidor desconfia da balança do supermercado. Em casa, põe 1,0 litro de água num recipiente graduado, coloca a porção de legumes e vê a água chegar a 1,5 litro, com 1/3 do volume dos legumes fora da água. Ele descobre que a densidade dos legumes é metade da densidade da água (ρágua = 1 g/cm³). No supermercado, a balança marcou 0,500 kg.\n\nA pergunta: qual massa a balança deveria ter registrado?",
+        "1) A água subiu de 1,0 L para 1,5 L: a parte dos legumes **dentro da água** tem volume de **0,5 L**. 2) Essa parte é **2/3** do volume total (porque 1/3 ficou fora). Volume total: 0,5 ÷ (2/3) = **0,75 L = 750 cm³**. 3) Densidade dos legumes: metade da da água, **0,5 g/cm³**. Massa = densidade × volume = 0,5 × 750 = **375 g = 0,375 kg**. Resposta **D**.",
+        {"A": "0,073 kg não corresponde a nenhuma conta coerente com os dados.",
+         "B": "0,167 kg não sai da conta certa: com o volume total (750 cm³) e a densidade (0,5 g/cm³), a massa é 375 g.",
+         "C": "0,250 kg é o resultado de usar só o volume submerso (0,5 L) e esquecer o terço que ficou fora.",
+         "E": "0,750 kg seria a massa se os legumes tivessem a densidade da água; a densidade deles é a metade."},
+        "Quanto a água subiu? Essa subida corresponde ao volume inteiro dos legumes ou só à parte que afundou?",
+        recs("77"),
+        [cl(FIS, MOV, STEVIN, "Densidade, volume e massa: medida pelo deslocamento de água"),
+         cl(QUI, "Materiais, suas propriedades e usos", "Propriedades de materiais", "Densidade como propriedade dos materiais")],
+        prof("77",
+             "calcular a massa dos legumes a partir do volume de água deslocado, da fração submersa e da densidade.",
+             "a subida da água (0,5 L) e a densidade (0,5 g/cm³) são dadas diretamente.",
+             "o aluno precisa perceber que a água deslocada mede só a parte submersa e corrigir para o volume total; C é o erro de esquecer essa correção.",
+             "A H7 pede selecionar testes de controle e critérios para comparação de produtos, tendo em vista a defesa do consumidor; aqui o passo decisivo é usar a medida do volume e a densidade como teste para conferir a balança."),
+        "Faça o teste com batatas ou cenouras num copo medidor: os alunos medem o volume deslocado, calculam a massa com uma densidade dada e comparam com a pesagem numa balança de cozinha.",
+        "O Inmetro fiscaliza balanças de supermercados e outros instrumentos de medida usados no comércio.",
+        recsp("77"),
+        fontes("77")),
+    "78": mc(
+        "O texto explica que os freios ABS impedem o travamento das rodas: quando a roda está quase deslizando, o sistema a libera. Quando a roda trava, a força de frenagem passa a ser a do atrito cinético.\n\nA pergunta: quais gráficos representam a força de atrito entre pneus e pista em função da pressão no pedal, para um carro sem ABS e com ABS, respectivamente? Na alternativa A: sem ABS, o atrito sobe em linha reta, cai de repente e fica constante num valor menor; com ABS, o atrito sobe até o máximo, cai um pouco, volta a subir, cai de novo, em forma de \"dentes de serra\", sempre perto do valor máximo.",
+        "**Sem ABS**: enquanto a roda gira sem deslizar, o atrito é **estático** e aumenta com a pressão no pedal, até um valor máximo. Quando a roda trava, o atrito passa a ser **cinético**, que é **menor** que o estático máximo, e fica constante: o gráfico sobe, cai de repente e segue reto num nível mais baixo. **Com ABS**: quando a roda está quase travando, o sistema alivia o freio, e o atrito cai um pouco; depois o freio volta a apertar e o atrito sobe de novo. O resultado é um \"dente de serra\" que mantém o atrito **perto do máximo estático**. Resposta **A**.",
+        {"B": "Os gráficos mostram o atrito subindo sem limite; o atrito tem um valor máximo e não cresce indefinidamente.",
+         "C": "Sem ABS, o atrito não cresce para sempre, e com ABS ele não é constante desde o início do acionamento do pedal.",
+         "D": "Sem ABS, o atrito não cai a zero quando a roda trava; ele passa ao valor do atrito cinético.",
+         "E": "O gráfico sem ABS está certo, mas o do carro com ABS não: o atrito não pode ser constante desde a pressão zero no pedal."},
+        "O atrito com a roda travada (deslizando) é maior ou menor que o atrito máximo com a roda girando? O que o ABS faz para evitar o travamento?",
+        recs("78"),
+        [cl(FIS, MOV, "Força de atrito, força peso, força normal de contato e tração", "Atrito estático e atrito cinético"),
+         cl(FIS, MOV, "Leis de Newton", "Frenagem e segurança no trânsito")],
+        prof("78",
+             "relacionar o funcionamento do ABS à diferença entre atrito estático máximo e atrito cinético e reconhecer os gráficos correspondentes.",
+             "a ideia de que o atrito tem um limite elimina os gráficos que crescem sem parar.",
+             "o aluno precisa saber que o atrito cinético é menor que o estático máximo e interpretar o \"dente de serra\" do ABS; os gráficos exigem leitura atenta.",
+             "A H2 pede associar a solução de problemas de transporte ao desenvolvimento científico e tecnológico; aqui o passo decisivo é explicar, pelo atrito, por que o ABS freia melhor que uma roda travada."),
+        "Empurre um livro sobre a mesa aumentando a força aos poucos: os alunos sentem que é preciso mais força para tirá-lo do lugar do que para mantê-lo deslizando. Relacione com a roda travada.",
+        "No Brasil, o freio ABS passou a ser obrigatório em todos os carros novos a partir de 2014.",
+        recsp("78"),
+        fontes("78")),
+    "79": mc(
+        "O texto diz que o armazenamento de vitaminas no corpo depende da solubilidade: as hidrossolúveis (solúveis em água) devem entrar na dieta todos os dias, e as lipossolúveis (solúveis em gordura) ficam armazenadas em quantidade suficiente. A figura mostra as fórmulas de cinco vitaminas: (I) cadeia longa de carbonos com um único OH na ponta; (II) dois anéis com dois C=O e uma longa cadeia de carbonos; (III) molécula pequena, com um anel de cinco átomos e **quatro grupos OH**; (IV) vários anéis de carbono e um único OH; (V) anéis e uma longa cadeia de carbonos, com um único OH.\n\nA pergunta: qual delas precisa de maior suplementação diária?",
+        "A vitamina que precisa ser reposta todos os dias é a **hidrossolúvel**, que não fica armazenada e sai pela urina. Para ser solúvel em água, a molécula precisa de muitos grupos **polares** que façam ligações de hidrogênio com a água, como o **OH**. A estrutura **III** (vitamina C) é pequena e tem **quatro OH**. As outras têm longas cadeias de carbono (apolares) e só um OH: são lipossolúveis. Resposta **C**.",
+        {"A": "I (vitamina A) tem longa cadeia de carbonos e um só OH: é lipossolúvel e fica armazenada.",
+         "B": "II (vitamina K) tem anéis e longa cadeia de carbonos, sem OH: é lipossolúvel.",
+         "D": "IV (vitamina D) tem muitos anéis de carbono e um só OH: é lipossolúvel.",
+         "E": "V (vitamina E) tem anéis e longa cadeia de carbonos, com um só OH: é lipossolúvel."},
+        "Qual molécula tem mais grupos OH em relação ao seu tamanho? Moléculas assim se dissolvem melhor em água ou em gordura?",
+        recs("79"),
+        [cl(QUI, AGUA, "Solubilidade", "Polaridade, ligações de hidrogênio e solubilidade das vitaminas"),
+         cl(QUI, QAMB, "Química nos alimentos", "Vitaminas hidrossolúveis e lipossolúveis")],
+        prof("79",
+             "relacionar a estrutura das vitaminas (número de OH e tamanho da cadeia) à solubilidade em água e à necessidade de reposição diária.",
+             "a estrutura III é visivelmente diferente: pequena e cheia de OH.",
+             "o aluno precisa relacionar dois passos (hidrossolúvel = reposição diária; muitos OH = hidrossolúvel); quem conhece as vitaminas pelo nome pode reconhecer a vitamina C.",
+             "A H25 pede caracterizar materiais ou substâncias, identificando implicações biológicas; aqui o passo decisivo é ligar a polaridade da molécula ao modo como o corpo armazena ou elimina a vitamina."),
+        "Peça que os alunos contem os grupos OH e os carbonos de cada vitamina e montem uma tabela. Depois discutam por que a vitamina C precisa vir das frutas todos os dias.",
+        "A vitamina C está presente em frutas como acerola, laranja e goiaba, e sua falta prolongada causa o escorbuto.",
+        recsp("79"),
+        fontes("79")),
+    "80": mc(
+        "Tirinha do Garfield (Jim Davis): olhando-se no espelho, ele pensa \"Puxa, como estou fora de forma!\"; depois, \"Só há uma coisa a fazer!\"; por fim, aparece com um cinto apertando a barriga e pensa \"Se não pode perder as banhas, amarre-as!\".\n\nA pergunta: a condição física do personagem é fator de risco para que doença?",
+        "Garfield está acima do peso: a tirinha mostra a **obesidade**. O excesso de gordura corporal dificulta a ação da insulina, o hormônio que leva a glicose do sangue para as células. Com o tempo, a glicose fica alta no sangue: é o **diabetes** (tipo 2). A obesidade é um dos principais fatores de risco dessa doença. Resposta **C**.",
+        {"A": "A anemia está ligada à falta de ferro, vitaminas ou à perda de sangue, e não à obesidade.",
+         "B": "O beribéri é causado pela falta de vitamina B1 (tiamina).",
+         "D": "O escorbuto é causado pela falta de vitamina C.",
+         "E": "A fenilcetonúria é uma doença genética, presente desde o nascimento, e não causada pela obesidade."},
+        "Qual é a condição física do Garfield? Que doença ligada ao açúcar no sangue é mais comum em pessoas com essa condição?",
+        recs("80"),
+        [cl(BIO, SAUDE, "Aspectos sociais da biologia: uso indevido de drogas; gravidez na adolescência; obesidade", "Obesidade como fator de risco"),
+         cl(BIO, SAUDE, "Principais doenças que afetam a população brasileira: caracterização, prevenção e profilaxia", "Diabetes tipo 2")],
+        prof("80",
+             "reconhecer a obesidade como fator de risco para o diabetes tipo 2.",
+             "a relação entre excesso de peso e diabetes é bastante divulgada.",
+             "B, D e E são doenças de carência ou genéticas; o aluno precisa diferenciar essas causas de um fator de risco ligado ao estilo de vida.",
+             "A H30 pede avaliar propostas que visam à preservação da saúde individual ou coletiva; aqui o passo decisivo é reconhecer a obesidade como condição que aumenta o risco de uma doença crônica."),
+        "Peça que os alunos classifiquem as cinco doenças das alternativas em \"carência nutricional\", \"genética\" e \"ligada ao excesso de peso\", e proponham uma medida de prevenção para cada grupo.",
+        "Os dados do Ministério da Saúde mostram crescimento da obesidade entre adultos brasileiros nas últimas décadas.",
+        recsp("80"),
+        fontes("80")),
+}
+
+salvar(PROVA, F)

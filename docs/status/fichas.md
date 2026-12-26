@@ -125,7 +125,14 @@
   Atualidades de conhecimento geral, sem busca (fim das incandescentes no Brasil, tambacu, Deepwater Horizon 2010,
   tamanduaí, frentistas e benzeno): conferir na revisão.
   Verificador: 5634 fichas, 0 erro; manutenção 585 antes e depois.
-- **Próximo lote exato:** 2012 regular D1, lote 8 (Q71-80, Natureza), arquivo `scripts/fichas_enem/r2012reg_D1_lote08_Q071_080.py`.
+- **2012 regular D1, lote 8 (Q71-80), feito em 26/12:** `scripts/fichas_enem/r2012reg_D1_lote08_Q071_080.py`. As 10
+  páginas do Descomplica abertas no firecrawl (10 créditos); número e letra iguais ao gabarito (E C E A C B D A C C).
+  Sem `sem_letra`. Q73 e Q78 (alternativas em imagem), Q74, Q79 e Q80 (figuras): vistas e descritas no enunciado da ficha.
+  Q77: o enunciado diz que 1/3 fica fora da água mas dá densidade 0,5 (incoerente com flutuação); a ficha usa os dados
+  como dados. Atualidades de conhecimento geral, sem busca (eólicas no Nordeste, radar de velocidade média, ABS
+  obrigatório em 2014, Inmetro e balanças, obesidade em alta): conferir na revisão.
+  Verificador: 5644 fichas, 0 erro; manutenção 585 antes e depois.
+- **Próximo lote exato:** 2012 regular D1, lote 9 (Q81-90, Natureza; último do dia 1), arquivo `scripts/fichas_enem/r2012reg_D1_lote09_Q081_090.py`.
 - **Questões com dúvida (2013 reaplicação D1):**
   - Q59: a página do Descomplica diz B no texto e 288/A no dado estruturado; a conta refeita dá B (gabarito).
   - Q79: página de resolução não achada em duas buscas; ficha sem link de resolução, resposta refeita (E).
