@@ -70,4 +70,5 @@ prova; só muda se mudar a lista de apontadas ou uma sorteada for excluída); 3.
   PDF, figuras e ficha. Nenhuma decisão recebida.
 - Defeitos já com a back, não corrigir à mão: Q099 (versos colados) e Q123 (título e subtítulo colados). Depois do conserto, gerar de novo.
 - **Q039 do D1, decisões opostas em 26/12:** o commit d7a2e5dc (17:01) registrou "deixar como ela enviou"; o 6559e357 (17:02) devolveu a
-  referência e aprovou, a pedido dela no chat. Vale hoje a versão com a referência; pergunta feita a ela.
+  referência e aprovou, a pedido dela no chat. **Confirmado por ela em 26/12: fica com a
+  referência completa e aprovada.** Não perguntar de novo.
