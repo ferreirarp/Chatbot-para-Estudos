@@ -385,7 +385,7 @@
   iguais ao gabarito em 161-166, 169 e 170 (C B B C C B A D). Contas refeitas (Q161 projeção com ângulo reto no centro;
   Q162 (1 − r)³ ≈ 0,51, 20%; Q163 20 511 m³; Q164 x = 7,85 → 7,9; Q165 y² ≥ 12,16; Q166 12h15 e 12h25; Q169 André;
   Q170 y = 10 000 − 400t). **Q167 e Q168 sem ficha:** gabarito oficial (E e D) contra a dobradura e o gráfico (D e E),
-  como o Descomplica; pedido 10 em `correcao.md`, aguardando decisão da Roberta. Atualidades de conhecimento geral,
+  como o Descomplica; pedido 10 em `correcao.md`: **Roberta decidiu (26/12) trocar para D e E**; falta a correção aplicar. Atualidades de conhecimento geral,
   sem busca (Pirâmide do Louvre de I. M. Pei, 1989; Censo Escolar anual do Inep; nome do pré-sal; balanças nas
   rodovias; soja e milho entre os principais exportados): conferir na revisão. Verificador: 5918 fichas, 0 erro.
   Manutenção: 586 antes e depois. **79 de 95.**
