@@ -402,8 +402,16 @@
 - **Pendente nesta prova (8 fichas, 4 pares trocados):** Q146/Q147 (pedido 8), Q157/Q158 (9), Q167/Q168 (10),
   Q179/Q180 (11), depois que a correção marcar "pronto". Arquivos `r2012rea_D2_lote06b_Q146_147.py`,
   `..._lote07b_Q157_158.py`, `..._lote08b_Q167_168.py`, `..._lote09b_Q179_180.py`.
-- **Próximo passo:** com 2012 reaplicação D2 em 87 de 95, seguir para a próxima prova da ordem em `docs/plano.md`
-  (preparar comum e lista de links do Descomplica antes das fichas).
+- **2012 completo** (regular D1 e D2, reaplicação D1; reaplicação D2 em 87 de 95, faltam os 4 pares acima).
+- **2011 regular D1, preparado (26/12):** id `2011-regular-D1-CD1`, prova `2011_regular_D1_CD1` (caderno 1 azul; 90
+  questões: Humanas Q1-45, Natureza Q46-90; habilidade do INEP no banco em todas). Comum:
+  `scripts/fichas_enem/r2011reg_D1_comum.py` (cópia do `r2012reg_D1_comum.py` com ano, prova e chaves trocados; o
+  import carrega as 90 questões). Índice do Descomplica (`.../2011/primeiro-dia/`) visto na busca (firecrawl_search,
+  2 créditos) e aberto no firecrawl (1 crédito); links em `docs/status/listas/descomplica_2011_D1.txt`, na ordem
+  das questões (conferido 90 de 90 pelas palavras do endereço contra o texto do banco). PDF do INEP ainda não
+  baixado (não há `.cache/enem/2011/`); o banco já tem texto e figuras. Nenhuma ficha ainda.
+- **Próximo lote exato:** 2011 regular D1, lote 1 (Q1-10), arquivo `scripts/fichas_enem/r2011reg_D1_lote01_Q001_010.py`
+  (modelo: `r2012reg_D1_lote01_Q001_010.py`; imports de `r2011reg_D1_comum`).
 - **Questões com dúvida (2013 reaplicação D1):**
   - Q59: a página do Descomplica diz B no texto e 288/A no dado estruturado; a conta refeita dá B (gabarito).
   - Q79: página de resolução não achada em duas buscas; ficha sem link de resolução, resposta refeita (E).
