@@ -298,9 +298,16 @@
   B = CO; D = sem balancear; C e E sem erro típico). Atualidades de conhecimento geral, sem busca (biodiesel no diesel,
   Wolbachia, águas-vivas e sobrepesca): conferir na revisão. Verificador: 5829 fichas, 0 erro. Manutenção: 586 antes,
   586 depois.
-- **Próximo lote exato:** 2012 reaplicação D1, lote 9 (Q81-90, Ciências da Natureza, último do dia 1), arquivo
-  `scripts/fichas_enem/r2012rea_D1_lote09_Q081_090.py` (import: BIO, FIS, QUI; tópicos de CN válidos em
-  `data/enem/taxonomia.json`, área CN).
+- **2012 reaplicação D1, lote 9 (Q81-90), feito em 26/12:** `scripts/fichas_enem/r2012rea_D1_lote09_Q081_090.py`. Descomplica
+  pelo firecrawl (10 créditos); letras iguais ao gabarito (A B D A E D E C A C). Sem figuras com conteúdo novo (só
+  recortes de texto). Atualidades de conhecimento geral, sem busca (grafeno, pão de fermentação natural, afinadores no
+  celular, gasolina premium, frenagem regenerativa, desmatamento do Cerrado, licenciamento ambiental, rotulagem):
+  conferir na revisão. Verificador: 5839 fichas, 0 erro. Manutenção: 586 antes, 586 depois.
+  **90 de 90: 2012 reaplicação D1 concluída (26/12).**
+- **Próximo passo exato:** preparar a 2012 reaplicação D2 (id `2012-reaplicacao-D2-CD6`, já extraída em
+  `data/enem/edicoes/edicoes.json`): criar `scripts/fichas_enem/r2012rea_D2_comum.py` (copiar o modelo de
+  `r2012rea_D1_comum.py`) e a lista `docs/status/listas/descomplica_2012rea_D2.txt` (endereços do Descomplica só
+  de resultado de busca), como foi feito para o D1.
 - **Questões com dúvida (2013 reaplicação D1):**
   - Q59: a página do Descomplica diz B no texto e 288/A no dado estruturado; a conta refeita dá B (gabarito).
   - Q79: página de resolução não achada em duas buscas; ficha sem link de resolução, resposta refeita (E).

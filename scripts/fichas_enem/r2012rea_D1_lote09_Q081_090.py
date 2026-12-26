@@ -1,0 +1,236 @@
+#!/usr/bin/env python3
+"""ENEM 2012, 2ª aplicação, 1º dia (caderno 3, branco): fichas das questões 81 a 90 (Ciências da Natureza)."""
+from base import cl, mc, salvar
+from r2012rea_D1_comum import BIO, FIS, PROVA, QUI, fontes, prof, recs, recsp, registrar
+
+# Páginas do Descomplica abertas no firecrawl em 26/12/2026 (endereços da lista docs/status/listas/descomplica_2012rea_D1.txt).
+# Em todas as 10, a frase "A resposta correta da questão N do primeiro dia do Enem 2012 Segunda Aplicação (caderno cinza)
+# é a alternativa X" traz a letra do gabarito oficial; número e texto coincidem com os do caderno 3 nas questões 81 a 90.
+registrar("81", "grafita-e-uma-variedade-alotropica-carbono-trata-se-de-um-solido-preto/")
+registrar("82", "para-preparar-uma-massa-basica-de-pao-deve-se-misturar-apenas-farinha-agua-sal-e-fermento/")
+registrar("83", "para-afinar-um-violao-um-musico-necessita-de-uma-nota-para-referencia/")
+registrar("84", "alimentos-como-carnes-quando-guardados-de-maneira-inadequada/")
+registrar("85", "motores-combustao-interna-apresentam-melhor-rendimento-quando-podem-ser-adotadas/")
+registrar("86", "um-automovel-em-movimento-uniforme-anda-por-uma-estrada-plana-quando-comeca-descer-uma-ladeira/")
+registrar("87", "acido-muriatico-ou-acido-cloridrico-comercial-e-bastante-utilizado-na-limpeza-pesada-de-pisos/")
+registrar("88", "vegetacao-cerrado-e-constituida-por-arvores-esparsas-que-apresentam-troncos-retorcidos-e-raizes/")
+registrar("89", "instalacao-de-uma-industria-de-processamento-de-pescados-proxima-uma-aldeia-de-pescadores/")
+registrar("90", "em-um-centro-de-pesquisa-de-alimentos-um-tecnico-efetuou-determinacao-valor-calorico/")
+
+MOL = "Moléculas, células e tecidos"
+ECO = "Ecologia e ciências ambientais"
+IDENT = "Identidade dos seres vivos"
+ENER = "Energia, trabalho e potência"
+TERM = "O calor e os fenômenos térmicos"
+ONDAS = "Oscilações, ondas, óptica e radiação"
+MAT = "Materiais, suas propriedades e usos"
+AGUA = "Água"
+QTRANS = "Transformações Químicas"
+QCAR = "Compostos de Carbono"
+QFON = "Energias Químicas no Cotidiano"
+QENE = "Transformações Químicas e Energia"
+
+F = {
+    "81": mc(
+        "A grafita é uma variedade alotrópica do carbono: um sólido preto, **macio e escorregadio**, com brilho característico e **boa condutibilidade elétrica**.\n\nA pergunta: considerando essas propriedades, em que a grafita pode ser aplicada?",
+        "Cada uso precisa combinar com uma propriedade citada. **Macia e escorregadia** → serve como **lubrificante** (o pó de grafite é usado em fechaduras). **Boa condutora** → serve como **condutor de eletricidade** e como parte do **cátodo de pilhas alcalinas**, onde ajuda a conduzir a corrente. Só a alternativa **A** traz apenas usos ligados a essas propriedades. Resposta **A**.",
+        {"B": "Riscar ou cortar exige um material muito duro, como o diamante; a grafita é macia.",
+         "C": "Amolar, polir e fazer brocas também exige dureza; a grafita é macia.",
+         "D": "Brocas odontológicas exigem dureza, e captar radicais livres não tem relação com as propriedades citadas.",
+         "E": "Riscar e cortar exige dureza; e nanoestruturas para transportar remédios não decorrem das propriedades citadas."},
+        "Para cada uso das alternativas, pergunte: ele precisa de um material macio e condutor, ou de um material duro?",
+        recs("81"),
+        [cl(QUI, MAT, "Relação entre estruturas, propriedade e aplicação das substâncias", "Grafita e diamante"),
+         cl(QUI, MAT, "Propriedades de materiais", "Usos da grafita")],
+        prof("81",
+             "relacionar as propriedades da grafita (macia, escorregadia, condutora) aos seus usos.",
+             "a dureza necessária para cortar contradiz a maciez citada no texto.",
+             "D inclui todos os usos de A e mais dois; o aluno precisa ver que os usos extras não combinam com as propriedades.",
+             "A H25 pede caracterizar materiais ou substâncias, identificando etapas, rendimentos ou implicações biológicas, sociais, econômicas ou ambientais de sua obtenção ou produção; aqui o passo decisivo é associar cada propriedade a uma aplicação."),
+        "Monte com um lápis 6B, pilha e LED um circuito em que o traço de grafite no papel conduz a corrente.",
+        "O grafeno, uma camada de grafita com um átomo de espessura, é pesquisado em baterias e eletrônica flexível.",
+        recsp("81"),
+        fontes("81")),
+    "82": mc(
+        "Para fazer uma massa básica de pão, misturam-se farinha, água, sal e fermento. O fungo do fermento usa o amido e os açúcares da farinha em reações que produzem outros compostos importantes para o crescimento da massa. Antes de assar, a massa precisa descansar algumas horas para que ocorra a fermentação.\n\nA pergunta: por que esse período de espera faz a massa crescer?",
+        "O fungo do fermento (a levedura) faz **fermentação alcoólica**: quebra os açúcares e produz **álcool etílico** e **gás carbônico** (CO₂). O gás fica preso na massa elástica e forma bolhas, que fazem a massa **crescer**. Resposta **B**.",
+        {"A": "O fungo pode se reproduzir, mas não é o aumento do número de fungos que faz a massa crescer, e sim o gás produzido.",
+         "C": "A liberação de energia acontece, mas é usada pelo fungo; não é ela que estufa a massa.",
+         "D": "A água não vira vapor durante o descanso, que ocorre em temperatura ambiente.",
+         "E": "O álcool formado evapora no forno, e não é a causa do crescimento durante a espera."},
+        "O que aparece dentro da massa de pão quando você a corta: buracos cheios de quê?",
+        recs("82"),
+        [cl(QUI, QCAR, "Fermentação", "Fermentação alcoólica no pão"),
+         cl(BIO, MOL, "Metabolismo energético: fotossíntese e respiração", "Metabolismo da levedura")],
+        prof("82",
+             "relacionar o crescimento da massa ao CO₂ produzido na fermentação.",
+             "os buracos do miolo do pão são uma pista visível.",
+             "C e E trazem fatos verdadeiros da fermentação que não explicam o crescimento.",
+             "A H29 pede interpretar experimentos ou técnicas que utilizam seres vivos, analisando implicações para o ambiente, a saúde, a produção de alimentos, matérias primas ou produtos industriais; aqui o passo decisivo é identificar qual produto da fermentação faz a massa crescer."),
+        "Coloque fermento, açúcar e água morna numa garrafa e prenda um balão na boca. Em meia hora o balão enche: discuta com a turma que gás é esse.",
+        "Pães de fermentação natural, feitos com fermento selvagem cultivado em casa, ficaram populares nos últimos anos.",
+        recsp("82"),
+        fontes("82")),
+    "83": mc(
+        "Para afinar um violão, o músico usa uma nota de referência, como o Lá de um piano, e ajusta as cordas até os dois instrumentos tocarem a mesma nota. Mesmo ouvindo a mesma nota, é possível distinguir o som do piano do som do violão.\n\nA pergunta: por que essa distinção é possível?",
+        "Tocar a **mesma nota** significa ter a **mesma frequência** principal. O que diferencia os instrumentos é o **timbre**: cada um produz, junto com a frequência principal, outras frequências mais fracas (harmônicos) em proporções próprias, o que dá ao som uma \"forma de onda\" característica. Resposta **D**.",
+        {"A": "A ressonância maior não é o que distingue os instrumentos; um mesmo instrumento com mais ressonância continuaria com o mesmo som característico.",
+         "B": "A potência só muda o volume; com a mesma potência, os dois sons continuariam diferentes.",
+         "C": "A intensidade é o volume; dois instrumentos tocando com o mesmo volume ainda são distinguíveis.",
+         "E": "A amplitude também está ligada ao volume, e não ao som característico de cada instrumento."},
+        "Se o piano e o violão tocarem a mesma nota com o mesmo volume, você ainda sabe qual é qual? Qual qualidade do som explica isso?",
+        recs("83"),
+        [cl(FIS, ONDAS, "Fenômenos ondulatórios", "Timbre e harmônicos"),
+         cl(FIS, ONDAS, "Período, frequência, ciclo", "Mesma nota, mesma frequência")],
+        prof("83",
+             "reconhecer o timbre como a qualidade que distingue instrumentos tocando a mesma nota.",
+             "a experiência de reconhecer instrumentos pelo som é comum.",
+             "B, C e E falam de volume com palavras diferentes; o aluno precisa ver que todas se referem à mesma coisa.",
+             "A H1 pede reconhecer características ou propriedades de fenômenos ondulatórios ou oscilatórios, relacionando-os a seus usos em diferentes contextos; aqui o passo decisivo é separar altura, intensidade e timbre."),
+        "Toque (ou reproduza) a mesma nota em dois instrumentos e mostre as formas de onda num aplicativo de osciloscópio no celular.",
+        "Aplicativos de afinação no celular medem a frequência da nota tocada e indicam se a corda está alta ou baixa.",
+        recsp("83"),
+        fontes("83")),
+    "84": mc(
+        "Carnes guardadas de forma inadequada se deterioram rápido por ação de bactérias e fungos, que encontram temperatura, umidade e nutrientes favoráveis. Uma técnica antiga para conservar esses alimentos é o uso do sal de cozinha (NaCl).\n\nA pergunta: como o sal preserva o alimento, agindo sobre os microrganismos?",
+        "O sal deixa o meio em volta dos microrganismos muito **concentrado** (hipertônico). Por **osmose**, a água sai das células dos microrganismos para o meio mais salgado. Sem água, eles **desidratam** e não conseguem viver nem se multiplicar. É o princípio da carne-seca e do bacalhau salgado. Resposta **A**.",
+        {"B": "O sal não age diretamente sobre a síntese de proteínas; o efeito principal é a perda de água.",
+         "C": "O sal não bloqueia diretamente a respiração; é a desidratação que impede a vida das células.",
+         "D": "A divisão para porque a célula perde água, e não por um bloqueio direto do sal sobre ela.",
+         "E": "O sal de cozinha não desnatura o DNA."},
+        "Se o lado de fora da célula fica muito salgado, para onde vai a água: para dentro ou para fora da célula?",
+        recs("84"),
+        [cl(BIO, MOL, "Estrutura e fisiologia celular: membrana, citoplasma e núcleo", "Osmose e conservação com sal"),
+         cl(QUI, AGUA, "Aspectos qualitativos das propriedades coligativas das soluções", "Meio hipertônico")],
+        prof("84",
+             "relacionar a conservação com sal à desidratação dos microrganismos por osmose.",
+             "a carne-seca e o bacalhau são exemplos conhecidos.",
+             "as alternativas erradas citam processos celulares reais; o aluno precisa identificar o mecanismo direto do sal.",
+             "A H18 pede relacionar propriedades físicas, químicas ou biológicas de produtos, sistemas ou procedimentos tecnológicos às finalidades a que se destinam; aqui o passo decisivo é explicar a conservação pela osmose."),
+        "Coloque fatias de batata em água pura e em água muito salgada. Depois de 30 minutos, compare a firmeza das fatias.",
+        "O charque e a carne de sol, conservados com sal, continuam parte da culinária tradicional do Nordeste.",
+        recsp("84"),
+        fontes("84")),
+    "85": mc(
+        "Motores a combustão rendem mais com taxas de compressão altas, sem que o combustível pegue fogo sozinho. Combustíveis mais resistentes à compressão (maior **octanagem**) têm **cadeias carbônicas menores**, com **mais ramificações** e com ramificações mais afastadas das extremidades. O padrão de 100% de octanagem é o isômero do octano mais resistente à compressão.\n\nA pergunta: qual dos isômeros seria esse composto?",
+        "Todos os isômeros têm 8 carbonos. O **2,2,4-trimetilpentano** (o \"isoctano\") tem a **cadeia principal mais curta** (5 carbonos) e o **maior número de ramificações** (3 metilas). Pelo critério do texto, é o mais resistente à compressão. Ele é, de fato, o padrão de 100 na escala de octanagem. Resposta **E**.",
+        {"A": "O n-octano não tem ramificações e tem a cadeia mais longa (8 carbonos); é o menos resistente.",
+         "B": "O 2,4-dimetil-hexano tem só 2 ramificações e cadeia principal de 6 carbonos.",
+         "C": "O 2-metil-heptano tem só 1 ramificação e cadeia principal de 7 carbonos.",
+         "D": "O 2,5-dimetil-hexano tem 2 ramificações, cadeia de 6 carbonos, e as ramificações ficam perto das pontas."},
+        "Pelo nome de cada composto, conte: quantos carbonos tem a cadeia principal e quantas ramificações (metil) há?",
+        recs("85"),
+        [cl(QUI, QCAR, "Estrutura e propriedades de Hidrocarbonetos", "Isômeros do octano e octanagem"),
+         cl(QUI, QFON, "Petróleo, gás natural e carvão", "Qualidade da gasolina")],
+        prof("85",
+             "aplicar o critério do texto (cadeia menor, mais ramificações) a nomes de isômeros.",
+             "o texto dá o critério de escolha.",
+             "o aluno precisa ler os nomes oficiais e contar cadeia principal e ramificações.",
+             "A H24 pede utilizar códigos e nomenclatura da química para caracterizar materiais, substâncias ou transformações químicas; aqui o passo decisivo é interpretar a nomenclatura dos hidrocarbonetos."),
+        "Peça que os alunos desenhem as fórmulas dos cinco isômeros a partir dos nomes e ordenem do menos para o mais ramificado.",
+        "Gasolinas de maior octanagem são vendidas como \"premium\" ou \"podium\" nos postos brasileiros e indicadas para motores de alta compressão.",
+        recsp("85"),
+        fontes("85")),
+    "86": mc(
+        "Um carro em movimento uniforme numa estrada plana começa a descer uma ladeira, e o motorista mantém a velocidade escalar sempre constante.\n\nA pergunta: durante a descida, o que acontece com as energias potencial, cinética e mecânica do carro?",
+        "**Energia cinética:** depende da velocidade; como ela é constante, a cinética **fica constante**. **Energia potencial gravitacional:** depende da altura; o carro desce, então ela **diminui**. **Energia mecânica:** é a soma das duas; se uma fica igual e a outra cai, a mecânica **diminui**. A energia perdida vira calor nos freios e no atrito. Resposta **D**.",
+        {"A": "A energia cinética é constante, mas a potencial diminui; a soma (mecânica) não fica constante.",
+         "B": "A cinética não aumenta, porque a velocidade é constante; o motorista freia para isso.",
+         "C": "A potencial diminui, porque o carro desce; e há forças dissipativas (atrito dos freios) atuando.",
+         "E": "A cinética é constante, mas há trabalho sobre o carro: o peso realiza trabalho positivo e os freios, negativo, e eles se compensam."},
+        "Se a velocidade não muda, o que acontece com a energia cinética? E se o carro desce, o que acontece com a potencial?",
+        recs("86"),
+        [cl(FIS, ENER, "Conservação de energia mecânica e dissipação de energia", "Descida com velocidade constante"),
+         cl(FIS, ENER, "Conceito de energia potencial e de energia cinética", "Cinética, potencial e mecânica")],
+        prof("86",
+             "analisar as energias de um carro que desce com velocidade constante.",
+             "cada energia depende de uma grandeza simples (velocidade ou altura).",
+             "B atrai quem aplica a conservação da energia mecânica sem perceber que há atrito; E erra sobre o trabalho.",
+             "A H20 pede caracterizar causas ou efeitos dos movimentos de partículas, substâncias, objetos ou corpos celestes; aqui o passo decisivo é ver que a velocidade constante numa descida exige dissipação de energia."),
+        "Monte no quadro uma tabela com três colunas (cinética, potencial, mecânica) e preencha para o carro na estrada plana, na descida com freio e na descida sem freio.",
+        "Carros elétricos e híbridos recuperam parte da energia nas descidas e frenagens com a frenagem regenerativa, que recarrega a bateria.",
+        recsp("86"),
+        fontes("86")),
+    "87": mc(
+        "O ácido muriático (ácido clorídrico comercial) é usado na limpeza pesada de pisos, para tirar restos de cimento. Ao reagir com resíduos ricos em CaCO₃, ele libera um gás.\n\nA pergunta: qual é a fórmula do gás e que teste confirma sua presença, respectivamente?",
+        "**O gás:** CaCO₃ + 2 HCl → CaCl₂ + H₂O + **CO₂**. Ácido com carbonato libera gás carbônico. **O teste:** ao borbulhar CO₂ numa solução de **hidróxido de bário**, Ba(OH)₂, forma-se carbonato de bário (BaCO₃), um sólido branco: a solução **fica turva**. Com água de cal, Ca(OH)₂, acontece o mesmo. Resposta **E**.",
+        {"A": "O gás é CO₂, mas a solução de KCl não reage com ele; não há sinal visível.",
+         "B": "O gás é CO₂, mas o HNO₃ é um ácido e não reage com outro óxido ácido; não há sinal visível.",
+         "C": "O gás não é H₂: o hidrogênio se forma quando o ácido reage com metais, e não com carbonato.",
+         "D": "O gás não é H₂, e o H₂SO₄ não serve para identificar gases desse tipo."},
+        "Que gás forma bolhas quando se pinga vinagre em calcário? Esse gás é ácido: com que tipo de substância ele reagiria de forma visível?",
+        recs("87"),
+        [cl(QUI, AGUA, "Ácidos, Bases, Sais e Óxidos: definição, classificação, propriedades, formulação e nomenclatura", "Ácido com carbonato e teste do CO₂"),
+         cl(QUI, QTRANS, "Evidências de transformações químicas", "Turvação da solução de Ba(OH)₂")],
+        prof("87",
+             "identificar o CO₂ produzido por ácido com carbonato e o teste com base que o confirma.",
+             "a efervescência do calcário com ácido é conhecida.",
+             "o aluno precisa saber que o CO₂ é um óxido ácido e só reage de forma visível com uma base; A e B trazem o gás certo com o teste errado.",
+             "A H7 pede selecionar testes de controle, parâmetros ou critérios para a comparação de materiais e produtos, tendo em vista a defesa do consumidor, a saúde do trabalhador ou a qualidade de vida; aqui o passo decisivo é escolher o teste que identifica o gás."),
+        "Sopre com um canudo, por alguns minutos, numa solução de água de cal: ela fica turva com o CO₂ da respiração. Compare com o gás da reação do ácido com calcário.",
+        "O ácido muriático é corrosivo e libera vapores irritantes; profissionais de limpeza devem usar luvas, óculos e ambiente ventilado.",
+        recsp("87"),
+        fontes("87")),
+    "88": mc(
+        "A vegetação do Cerrado é formada por árvores espaçadas, com troncos retorcidos e **raízes profundas**, entre arbustos.\n\nA pergunta: por que essas raízes são uma estratégia evolutiva importante?",
+        "O Cerrado tem uma **estação seca** longa, em que a camada de cima do solo fica sem água. Mas, em profundidade, o solo guarda água o ano todo (o lençol freático). Raízes que chegam a vários metros **alcançam essa água mesmo na seca**, e por isso muitas árvores do Cerrado continuam verdes nesse período. Resposta **C**.",
+        {"A": "Quem faz fotossíntese são as folhas; a raiz profunda garante água, mas não aumenta diretamente a fotossíntese.",
+         "B": "O solo do Cerrado não se torna arenoso na seca; a função principal das raízes profundas é buscar água.",
+         "D": "As raízes profundas não são uma defesa contra predadores.",
+         "E": "As raízes ficam no solo e não perdem água para a atmosfera; quem perde água são as folhas."},
+        "O que falta para as plantas na estação seca do Cerrado? Onde ainda há esse recurso?",
+        recs("88"),
+        [cl(BIO, ECO, "Biomas brasileiros", "Adaptações da vegetação do Cerrado"),
+         cl(BIO, IDENT, "Funções vitais dos seres vivos e sua relação com a adaptação desses organismos a diferentes ambientes", "Raízes profundas e seca")],
+        prof("88",
+             "relacionar as raízes profundas do Cerrado à busca de água na estação seca.",
+             "a ideia de raiz buscando água é intuitiva.",
+             "E atrai quem confunde a função das raízes com a das folhas na perda de água.",
+             "A H28 pede associar características adaptativas dos organismos com seu modo de vida ou com seus limites de distribuição em diferentes ambientes, em especial em ambientes brasileiros; aqui o passo decisivo é ligar a adaptação ao clima com estação seca."),
+        "Mostre fotos de raízes de árvores do Cerrado expostas em barrancos e compare com a altura da árvore. Discuta por que o Cerrado é chamado de \"floresta de cabeça para baixo\".",
+        "O Cerrado é o bioma brasileiro que mais perdeu vegetação nativa nos últimos anos, sobretudo pela expansão agrícola.",
+        recsp("88"),
+        fontes("88")),
+    "89": mc(
+        "A instalação de uma indústria de processamento de pescados perto de uma aldeia de pescadores, à beira-mar, criou um conflito. O governo e os investidores dizem que haverá geração de renda. Os moradores aceitam a fábrica, mas temem que, sem controle, ela polua a água do mar perto da aldeia.\n\nA pergunta: que medida adequada, do ponto de vista social e ambiental, reduz a poluição do mar perto da aldeia?",
+        "O que pode poluir o mar são os **efluentes líquidos** da fábrica: a água usada no processamento, cheia de restos de peixe, sangue e gordura. Se esse esgoto for **tratado e destinado de forma apropriada** antes de chegar ao mar, a poluição diminui, a fábrica funciona e a comunidade continua pescando. Resposta **A**.",
+        {"B": "Filtros nas chaminés reduzem a poluição do ar, e não a da água do mar.",
+         "C": "Tratar a água que a comunidade bebe não impede que a fábrica polua o mar.",
+         "D": "Remover a população não é adequado do ponto de vista social, e não reduz a poluição.",
+         "E": "Analisar a água só mede a poluição; não a reduz."},
+        "De onde sai a poluição que chegaria ao mar: da chaminé ou do esgoto da fábrica?",
+        recs("89"),
+        [cl(BIO, ECO, "Noções de saneamento básico", "Tratamento de efluentes industriais"),
+         cl(BIO, ECO, "Problemas ambientais: mudanças climáticas, efeito estufa; desmatamento; erosão; poluição da água, do solo e do ar", "Poluição do mar por indústria")],
+        prof("89",
+             "escolher a medida que ataca a fonte da poluição sem prejudicar a comunidade.",
+             "as alternativas erradas tratam de outro tipo de poluição ou não reduzem a poluição.",
+             "E atrai porque monitorar parece uma boa medida, mas não reduz a poluição.",
+             "A H12 pede avaliar impactos em ambientes naturais decorrentes de atividades sociais ou econômicas, considerando interesses contraditórios; aqui o passo decisivo é conciliar o interesse econômico e a proteção do ambiente."),
+        "Divida a turma em grupos (empresa, pescadores, prefeitura) e peça que cada grupo proponha condições para a fábrica funcionar. Depois busquem um acordo.",
+        "Empreendimentos com potencial de poluição precisam de licenciamento ambiental, que exige o tratamento dos efluentes antes do lançamento.",
+        recsp("89"),
+        fontes("89")),
+    "90": mc(
+        "Num centro de pesquisa de alimentos, um técnico mediu o valor calórico de alimentos assim: colocou uma massa conhecida de água num recipiente isolado termicamente e, dentro dele, queimou uma massa conhecida do alimento. O calor da queima vai para a água, e o técnico calculou quanto calor cada grama do alimento libera.\n\nA pergunta: que aparelho de medida é essencial para esse teste?",
+        "Para calcular o calor que a água recebeu, usa-se Q = m · c · ΔT: a massa da água (conhecida), o calor específico da água (conhecido) e a **variação de temperatura** (ΔT). Para medir a temperatura antes e depois da queima, é essencial um **termômetro**. Resposta **C**.",
+        {"A": "O cronômetro mede tempo, que não entra no cálculo do calor recebido pela água.",
+         "B": "O dinamômetro mede força; não há força a medir nesse teste.",
+         "D": "O radiômetro mede radiação; o calor é calculado pela variação de temperatura da água.",
+         "E": "O potenciômetro mede tensão elétrica (ou é um resistor variável); não serve para esse teste."},
+        "Para saber quanto calor a água recebeu, o que muda nela e precisa ser medido?",
+        recs("90"),
+        [cl(FIS, TERM, "Capacidade calorífica e calor específico", "Calorimetria dos alimentos"),
+         cl(QUI, QENE, "Transformações químicas e energia calorífica", "Energia liberada na queima")],
+        prof("90",
+             "identificar a medida necessária para calcular o calor recebido pela água.",
+             "o termômetro é o único aparelho ligado a temperatura.",
+             "o aluno precisa lembrar da fórmula Q = m · c · ΔT para ver qual grandeza falta medir.",
+             "A H7 pede selecionar testes de controle, parâmetros ou critérios para a comparação de materiais e produtos, tendo em vista a defesa do consumidor, a saúde do trabalhador ou a qualidade de vida; aqui o passo decisivo é escolher o instrumento que mede a grandeza que falta."),
+        "Faça um calorímetro simples: queime um amendoim sob uma lata com 100 mL de água, meça a temperatura antes e depois e calcule as calorias.",
+        "As calorias informadas nos rótulos dos alimentos são obrigatórias no Brasil e, em alimentos industrializados, aparecem na tabela nutricional.",
+        recsp("90"),
+        fontes("90")),
+}
+
+salvar(PROVA, F)
