@@ -313,9 +313,18 @@
   Finais (relativos a `DESC_IDX`) em `docs/status/listas/descomplica_2012rea_D2.txt`, casados 95 de 95 com o texto do
   banco, sem repetição. Figuras em `data/enem/2012/img/blocos/reaplicacao_D2_CD6_*`. Nenhuma ficha ainda. Manutenção:
   586 antes e depois.
-- **Próximo lote exato:** 2012 reaplicação D2, lote 1 (Q91-100, 15 fichas: 91-95 inglês e espanhol, 96-100), arquivo
-  `scripts/fichas_enem/r2012rea_D2_lote01_Q091_100.py` (modelo: `r2012reg_D2_lote01_Q091_100.py`; import do
-  `r2012rea_D2_comum`; `registrar(k, <final da lista>)`).
+- **2012 reaplicação D2, lote 1 (Q91-100, 15 fichas), feito em 26/12:** `scripts/fichas_enem/r2012rea_D2_lote01_Q091_100.py`.
+  As 15 páginas do Descomplica abertas no firecrawl (15 créditos); letras iguais ao gabarito (inglês E A D B A;
+  espanhol E A A E E; Q96-100 A C B C D). Sem `sem_letra`. Figuras vistas e descritas no enunciado (tira Candorville,
+  cartum de Maitena, pintura de Heitor dos Prazeres, tira de Laerte); as outras são recortes de texto. O final do
+  endereço da Q97 contém "dificuldades" (texto da questão, não aparece para o aluno). Atualidades de conhecimento
+  geral, sem busca (Pulitzer de Darrin Bell em 2019, ECA e acolhimento familiar, cédulas de polímero desde 1988,
+  "pretuguês" de Lélia Gonzalez, lei espanhola de 2015 para sefarditas, Guiné Equatorial na CPLP em 2014, desemprego
+  na Espanha após 2008, T-MEC em 2020, samba de roda na Unesco, esportes na BNCC, mesóclises de Temer): conferir na
+  revisão. Verificador: 5854 fichas, 0 erro. Manutenção: 586 antes, 586 depois.
+- **Próximo lote exato:** 2012 reaplicação D2, lote 2 (Q101-110), arquivo
+  `scripts/fichas_enem/r2012rea_D2_lote02_Q101_110.py` (modelo: este lote 1; finais em
+  `docs/status/listas/descomplica_2012rea_D2.txt`).
 - **Questões com dúvida (2013 reaplicação D1):**
   - Q59: a página do Descomplica diz B no texto e 288/A no dado estruturado; a conta refeita dá B (gabarito).
   - Q79: página de resolução não achada em duas buscas; ficha sem link de resolução, resposta refeita (E).
