@@ -33,6 +33,13 @@ Verificador (`manutencao.py --so-verificar`, 22/12): 586 pendências antes e dep
 item 7 da Q52, liberar em `provas_liberadas.txt` ao terminar) foi mandado à sessão de correção já aberta ("ENEM
 correção: reconferir 2010 (partes 2 e 3)"), para fazer depois de 2010. Acompanhar em `docs/status/correcao.md`.
 **Sessão de download encerrada em 22/12.** Nada rodando, nada sem commit, nada publicado.
+**Conferência das aplicações 2016-2026 (26/12, pedido da Roberta):** lista em
+`docs/status/listas/aplicacoes_2016_2026.md` (script `docs/status/listas/itens_fora_do_banco.py <ano>`). Só falta a
+**2020 digital** (185 questões novas, códigos 687-702); as digitais de 2021 e 2022 usam os itens da impressa. Provas
+adaptadas (Braille/Ledor/Libras) trocam poucos itens; não importadas. **Aguarda a Roberta:** importar ou não a 2020
+digital (se sim: pedir à back o tipo `digital` e depois extrair aqui). Também anotado no `revisao.md` (26/12) o pedido
+de atualizar a linha da 2016 2ª aplicação no `plano.md`. Verificador 26/12: 585 pendências (586 em 22/12; a queda veio
+de commits de outras sessões; esta conferência não mudou dados).
 
 **O que já se sabe da 2016 2ª aplicação** (19/12):
 - Cadernos: D1 **CD2 amarelo** e D2 **CD7 azul**. O CD1 azul não serve: na página do Inep, o link do gabarito dele
