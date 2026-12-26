@@ -10,6 +10,8 @@ Slug: `2d808deb-11af-4c66-af54-6bdd2a8b4583`. No ar desde 26/12/2026: 2013 regul
 - **Olhar a fundo**: as que ela separou, as com aviso automático ou a prova inteira. Aprovar, apontar problema, corrigir texto e
   comentário, marcar borda errada.
 - Tudo fica guardado no banco de dados da própria página. Ela não baixa nem anexa nada.
+- **Fonte (pedido dela, 26/12):** Open Sans, com negrito e itálico verdadeiros, e referências maiores e na cor do texto. Só nesta página;
+  `questoes.html` segue com Source Serif 4, carregada sem o itálico verdadeiro (o navegador inclina as letras) e com seminegrito.
 
 ## 1. Consertar os problemas que ela apontou (qualquer sessão que ela pedir)
 1. `git pull`. Ferramenta `mcp__claude-artifacts__db_list` com o slug acima, `as_file: true`, `limit: 1000`, uma vez para a coleção

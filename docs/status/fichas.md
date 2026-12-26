@@ -380,9 +380,19 @@
   busca (E30 desde 2025, miniaturas 1:43, IDH criado em 1990 pelo PNUD, cores da coleta seletiva, Tales): conferir na
   revisão. Verificador: 5910 fichas, 0 erro. Manutenção: 586 antes e depois. **71 de 95.**
 - **Pendente nesta prova (2):** Q157 e Q158, depois do pedido 9 (arquivo `r2012rea_D2_lote07b_Q157_158.py`).
-- **Próximo lote exato:** 2012 reaplicação D2, lote 8 (Q161-170), arquivo
-  `scripts/fichas_enem/r2012rea_D2_lote08_Q161_170.py` (modelo: lote 7; finais em
-  `docs/status/listas/descomplica_2012rea_D2.txt`). Conferir cada letra pela conta: há pares com gabarito trocado.
+- **2012 reaplicação D2, lote 8 (Q161-170, sem Q167 e Q168), feito em 26/12:**
+  `scripts/fichas_enem/r2012rea_D2_lote08_Q161_170.py`. Descomplica pelo firecrawl (10 créditos, export jsonl). Letras
+  iguais ao gabarito em 161-166, 169 e 170 (C B B C C B A D). Contas refeitas (Q161 projeção com ângulo reto no centro;
+  Q162 (1 − r)³ ≈ 0,51, 20%; Q163 20 511 m³; Q164 x = 7,85 → 7,9; Q165 y² ≥ 12,16; Q166 12h15 e 12h25; Q169 André;
+  Q170 y = 10 000 − 400t). **Q167 e Q168 sem ficha:** gabarito oficial (E e D) contra a dobradura e o gráfico (D e E),
+  como o Descomplica; pedido 10 em `correcao.md`, aguardando decisão da Roberta. Atualidades de conhecimento geral,
+  sem busca (Pirâmide do Louvre de I. M. Pei, 1989; Censo Escolar anual do Inep; nome do pré-sal; balanças nas
+  rodovias; soja e milho entre os principais exportados): conferir na revisão. Verificador: 5918 fichas, 0 erro.
+  Manutenção: 586 antes e depois. **79 de 95.**
+- **Pendente nesta prova (+2):** Q167 e Q168, depois do pedido 10 (arquivo `r2012rea_D2_lote08b_Q167_168.py`).
+- **Próximo lote exato:** 2012 reaplicação D2, lote 9 (Q171-180), arquivo
+  `scripts/fichas_enem/r2012rea_D2_lote09_Q171_180.py` (modelo: lote 8; finais em
+  `docs/status/listas/descomplica_2012rea_D2.txt`). Conferir cada letra pela conta: já são 3 pares trocados.
 - **Questões com dúvida (2013 reaplicação D1):**
   - Q59: a página do Descomplica diz B no texto e 288/A no dado estruturado; a conta refeita dá B (gabarito).
   - Q79: página de resolução não achada em duas buscas; ficha sem link de resolução, resposta refeita (E).

@@ -4,17 +4,18 @@
 <title>Revisão das questões do ENEM</title>
 <meta name="claude:search" content="Ferramenta de revisão por amostra de questões do ENEM. Mostra lotes de questões sorteadas ao lado da página do PDF da prova, guarda os problemas gerais anotados e acompanha os consertos. Também permite aprovar e corrigir uma questão a fundo.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,400..700;1,400..700&display=swap">
 <!-- Modelo da página de revisão. Quem monta e publica: scripts/revisao_humana.py (ver docs/status/interface-revisao.md).
-     As marcas REGRAS_CSS e REGRAS_JS são trocadas pelas regras de questoes.html, para a prévia ficar igual à página do banco. -->
+     As marcas REGRAS_CSS e REGRAS_JS são trocadas pelas regras de questoes.html, para a prévia ficar igual à página do banco (menos a fonte). -->
 <style>
-/* mesmas cores e letras de questoes.html */
+/* Mesmas cores de questoes.html. A fonte é outra, a pedido da Roberta (26/12/2026): Open Sans, com negrito e itálico
+   verdadeiros, para distinguir os dois à primeira vista. */
 :root{color-scheme:light dark;
   --bg:light-dark(#f4f6f9,#11151c);--surface:light-dark(#fff,#19202a);--ink:light-dark(#18202c,#e7ebf2);
   --muted:light-dark(#5b6676,#9aa5b5);--line:light-dark(#dde2ea,#2b3441);--accent:light-dark(#2547c8,#8aa4ff);
   --accent-soft:light-dark(#e6ebfb,#232f4d);--sobre:light-dark(#fff,#11151c);--mark:light-dark(#fff1a8,#4d4416);
   --ok:light-dark(#1d7a46,#6fd39a);--ok-soft:light-dark(#dff3e7,#173426);--bad:light-dark(#b3261e,#ff8f86);--bad-soft:light-dark(#fbe3e1,#3d1f1d);
-  --font-ui:"Inter",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;--font-text:"Source Serif 4",Georgia,"Times New Roman",serif}
+  --font-ui:"Open Sans",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;--font-text:var(--font-ui)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 [hidden]{display:none!important}
@@ -110,6 +111,8 @@ a{color:var(--accent)}
   .chips{scrollbar-width:none}
 }
 /*REGRAS_CSS*/
+/* referências maiores e na cor do texto: é nelas que mais importa ver negrito e itálico */
+.enunciado p.cite{font-size:.9rem;color:var(--ink)}
 </style></head><body>
 <div id="aviso" role="status" hidden></div>
 <main id="raiz"><p style="padding:40px 16px;text-align:center">Abrindo a revisão…</p></main>
