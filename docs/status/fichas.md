@@ -256,7 +256,13 @@
   conferir na revisão. Atualidades de conhecimento geral, sem busca (Gabeira deputado, "Sul global", acordo
   Mercosul-UE em debate, seis línguas oficiais da ONU): conferir na revisão. Verificador: 5769 fichas, 0 erro.
   Manutenção: 598 antes (após o merge), **586 depois** (queda vinda do merge de outra sessão, não das fichas).
-- **Próximo lote exato:** 2012 reaplicação D1, lote 3 (Q21-30), arquivo `scripts/fichas_enem/r2012rea_D1_lote03_Q021_030.py`.
+- **2012 reaplicação D1, lote 3 (Q21-30), feito em 26/12:** `scripts/fichas_enem/r2012rea_D1_lote03_Q021_030.py`. Descomplica
+  pelo firecrawl (10 créditos); letras iguais ao gabarito (B A D B A D C A E C); número e texto coincidem com o
+  caderno 3. Figura vista: desenho da fazenda São Joaquim da Grama (Q27); Q21 só tem recorte de texto. Atualidades
+  de conhecimento geral, sem busca (Lei 13.146/2015, Brasil entre maiores produtores de açúcar, capoeira na UNESCO,
+  João Paulo II e Galileu em 1992, voto feminino em 1932): conferir na revisão. Verificador: 5779 fichas, 0 erro.
+  Manutenção: 586 antes, 586 depois.
+- **Próximo lote exato:** 2012 reaplicação D1, lote 4 (Q31-40), arquivo `scripts/fichas_enem/r2012rea_D1_lote04_Q031_040.py`.
 - **Questões com dúvida (2013 reaplicação D1):**
   - Q59: a página do Descomplica diz B no texto e 288/A no dado estruturado; a conta refeita dá B (gabarito).
   - Q79: página de resolução não achada em duas buscas; ficha sem link de resolução, resposta refeita (E).
