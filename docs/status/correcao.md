@@ -67,6 +67,13 @@ com "_sublinhar_"/"*grifar*" literais da 2016 2ª apl. D2 Q121 no pedido do subs
    Q167). Nas Q161-166, Q169 e Q170, conta, banco e Descomplica concordam.
    Aplicar em `edicoes.json`: Q167 gabarito E -> **D**; Q168 gabarito D -> **E**. Habilidade/TRI: como nos pedidos 8 e 9,
    conferir e perguntar à Roberta antes de mudar. Ao aplicar, marcar "pronto" aqui.
+11. **AGUARDA DECISÃO DA ROBERTA** Pedido da sessão de fichas (26/12): 2012 2ª apl. D2 **Q179** e **Q180**, quarto par
+   vizinho trocado nesta prova (pedidos 8, 9 e 10). Banco = gabarito oficial: Q179 **E**, Q180 **D**. Mas 59% de 1 165 ≈
+   687 = **D** na Q179; e o gráfico pedido na Q180 (sobe até o mês 5, desce até o mês 10, estável nos meses 11 e 12) é o
+   **E** (o D fica estável de 5 a 10 e cai no fim). O Descomplica diz D e E. Habilidades talvez trocadas (Q179 H15,
+   Q180 H24 "gráficos ou tabelas"; menos claro que nos outros pares). Nas Q171-178, conta, banco e Descomplica
+   concordam. Sugestão: os 4 pares (146/147, 157/158, 167/168, 179/180) podem vir do mesmo defeito de leitura do
+   gabarito desta prova; vale conferir o script que leu o gabarito e a tabela de habilidades/TRI.
 
 **Próximo passo exato:** `git pull` e seguir o item 4 (2010): **partes 1, 2 e 3 feitas em 22/12** (2010 reconferido inteiro; não liberado:
 depende da revisão e do sim da Roberta). **2016 2ª aplicação** (pedido da download, 22/12): **1º e 2º dias conferidos e LIBERADA em 22/12** (decisão da Roberta: liberar já, antes da revisão dela; publicar continua dependendo da revisão e do sim). PDFs: `P2_02_AMARELO_CH_CN_2016_REG.pdf`

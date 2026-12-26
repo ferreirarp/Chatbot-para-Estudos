@@ -390,9 +390,20 @@
   rodovias; soja e milho entre os principais exportados): conferir na revisão. Verificador: 5918 fichas, 0 erro.
   Manutenção: 586 antes e depois. **79 de 95.**
 - **Pendente nesta prova (+2):** Q167 e Q168, depois do pedido 10 (arquivo `r2012rea_D2_lote08b_Q167_168.py`).
-- **Próximo lote exato:** 2012 reaplicação D2, lote 9 (Q171-180), arquivo
-  `scripts/fichas_enem/r2012rea_D2_lote09_Q171_180.py` (modelo: lote 8; finais em
-  `docs/status/listas/descomplica_2012rea_D2.txt`). Conferir cada letra pela conta: já são 3 pares trocados.
+- **2012 reaplicação D2, lote 9 (Q171-180, sem Q179 e Q180), feito em 26/12:**
+  `scripts/fichas_enem/r2012rea_D2_lote09_Q171_180.py`. Descomplica pelo firecrawl (10 créditos, export jsonl). Letras
+  iguais ao gabarito em 171-178 (B E A C D C D B). Contas refeitas (Q171 8³ = 512; Q172 a = 8, b = 15, 32 x 45 cm;
+  Q173 todas isoladas, 400 lugares em 500 m²; Q174 R$ 98,01; Q175 66 min; Q176 4 570 000 000; Q177 IMC 36 → 20;
+  Q178 sobram 9 L). **Q179 e Q180 sem ficha:** gabarito oficial (E e D) contra a conta e o gráfico (D e E), como o
+  Descomplica; pedido 11 em `correcao.md`, aguardando decisão da Roberta. Atualidades de conhecimento geral, sem busca
+  (fractais na natureza; 1 a 1,5 m² por pessoa em jantares; CDC e falsa promoção; população mundial acima de 8
+  bilhões em 2022 pela ONU; IMC não distingue músculo; máquinas de mistura de tinta): conferir na revisão, sobretudo
+  a de Q173 (pouco segura). Verificador: 5926 fichas, 0 erro. Manutenção: 586 antes e depois. **87 de 95.**
+- **Pendente nesta prova (8 fichas, 4 pares trocados):** Q146/Q147 (pedido 8), Q157/Q158 (9), Q167/Q168 (10),
+  Q179/Q180 (11), depois que a correção marcar "pronto". Arquivos `r2012rea_D2_lote06b_Q146_147.py`,
+  `..._lote07b_Q157_158.py`, `..._lote08b_Q167_168.py`, `..._lote09b_Q179_180.py`.
+- **Próximo passo:** com 2012 reaplicação D2 em 87 de 95, seguir para a próxima prova da ordem em `docs/plano.md`
+  (preparar comum e lista de links do Descomplica antes das fichas).
 - **Questões com dúvida (2013 reaplicação D1):**
   - Q59: a página do Descomplica diz B no texto e 288/A no dado estruturado; a conta refeita dá B (gabarito).
   - Q79: página de resolução não achada em duas buscas; ficha sem link de resolução, resposta refeita (E).
