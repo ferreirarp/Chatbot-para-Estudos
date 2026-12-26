@@ -536,3 +536,19 @@ acrescentar a linha em `URLS_ATE_2019` em vez de baixar à mão.
 - CLAUDE.md juntado e compactado (106 → 90 linhas) com as propostas dos 5 status; regras por área em
   `docs/regras/` (download, extracao, correcao, fichas). Seções de propostas apagadas dos status. Verificador: 593
   pendências antes e depois.
+
+## Pedido da área download: tipo de aplicação `digital` para a prova digital de 2020 (26/12/2026)
+Roberta decidiu importar (26/12). Contexto: `docs/status/listas/aplicacoes_2016_2026.md`.
+- **O que falta no banco:** a aplicação digital de 2020 (31/01 e 07/02/2021): 185 questões que não estão em nenhuma
+  prova importada. Códigos de prova nos microdados 2020: 687-690 CH, 691-694 LC, 695-698 MT, 699-702 CN (dicionário:
+  "Azul/Amarela/Branca/Rosa/Cinza (Digital)"). Conferir com `python3 docs/status/listas/itens_fora_do_banco.py 2020`.
+- **PDFs na página do Inep de 2020** (links lidos em 26/12): `2020_PV_digital_D1_CD1..CD4` em duas versões, inglês e
+  espanhol (nomes exatos com `_ingles`/`_espanhol` a tirar da página, não montar), `2020_PV_digital_D2_CD5..CD8` e
+  gabaritos `2020_GB_digital_*`.
+- **Pedido:** criar o tipo `digital` (rótulo sugerido "Aplicação digital") em `APLICACOES` de
+  `extrair_prova_regular.py`, nas entradas de `comum.py` (cadernos sugeridos: D1 CD1 azul, D2 CD7 azul, como na regular;
+  conferir a cor pelo dicionário) e no que o `importar_microdados.py` precisar.
+- **Atenção:** no D1 digital o PDF vem separado por língua; o dicionário tem `TP_VERSAO_DIGITAL` ("provas de LC com
+  mesmo código mas itens ordenados de maneiras distintas conforme a língua"). A associação por posição em LC pode
+  precisar disso. Escala de notas: a digital tem códigos próprios; ver se usa a escala da regular de 2020.
+- Quando pronto: marcar "pronto" aqui; a download extrai, estrutura, importa e roda o `checar.py`.
