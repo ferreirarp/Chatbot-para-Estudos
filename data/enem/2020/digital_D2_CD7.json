@@ -31,7 +31,29 @@
     "fonte": {
       "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2020_PV_digital_D2_CD7.pdf",
       "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2020_GB_digital_D2_CD7.pdf"
-    }
+    },
+    "blocos": [
+      {
+        "tipo": "texto",
+        "texto": "O adaptador de tomada tipo T (Figura 1) é um acessório utilizado em domicílios para ligar\nvários aparelhos eletrodomésticos em uma única tomada. Conectar três aparelhos de alta\npotência em um mesmo adaptador pode superaquecê-lo e, consequentemente, provocar um\nincêndio. O circuito da Figura 2A representa um aparelho de resistência elétrica R ligado ao\nadaptador de resistência elétrica r. Na Figura 2B está representado um circuito com três\naparelhos de resistência elétrica R ligados ao mesmo adaptador. Em ambos os circuitos, os\npontos C e D são os terminais de uma mesma tomada elétrica. Considere todos os resistores\nôhmicos."
+      },
+      {
+        "tipo": "figura",
+        "imagem": "img/blocos/digital_D2_CD7_Q091_f1.png",
+        "motivo": "figura"
+      },
+      {
+        "tipo": "figura",
+        "imagem": "img/blocos/digital_D2_CD7_Q091_f2.png",
+        "motivo": "figura"
+      },
+      {
+        "tipo": "texto",
+        "texto": "Comparando-se a Figura 2B com a Figura 2A, verifica-se que o possível superaquecimento do\nadaptador de tomada acontece em decorrência do aumento da"
+      }
+    ],
+    "alternativas_imagem": {},
+    "revisar": []
   },
   {
     "id": "2020-digital-D2-CD7-Q092",
@@ -175,7 +197,7 @@
     "lingua_estrangeira": null,
     "enunciado": "O cultivo de células animais transformou-se em uma tecnologia moderna com inúmeras\naplicações, dentre elas testes de fármacos visando o desenvolvimento de medicamentos.\nApesar de os primeiros estudos datarem de 1907, o cultivo de células animais alcançou\nsucesso na década de 1950, quando Harry Eagle conseguiu definir os nutrientes necessários\npara o crescimento celular.\nCASTILHO, L. Tecnologia de biofármacos. São Paulo, 2010.\nQual componente garante o suprimento energético para essas células?",
     "alternativas": {
-      "A": "H 2 O",
+      "A": "H₂O",
       "B": "Vitaminas",
       "C": "Fonte de carbono",
       "D": "Indicadores de pH",
@@ -194,7 +216,24 @@
     "fonte": {
       "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2020_PV_digital_D2_CD7.pdf",
       "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2020_GB_digital_D2_CD7.pdf"
-    }
+    },
+    "blocos": [
+      {
+        "tipo": "texto",
+        "texto": "O cultivo de células animais transformou-se em uma tecnologia moderna com inúmeras\naplicações, dentre elas testes de fármacos visando o desenvolvimento de medicamentos.\nApesar de os primeiros estudos datarem de 1907, o cultivo de células animais alcançou\nsucesso na década de 1950, quando Harry Eagle conseguiu definir os nutrientes necessários\npara o crescimento celular."
+      },
+      {
+        "tipo": "figura",
+        "imagem": "img/blocos/digital_D2_CD7_Q096_f1.png",
+        "motivo": "figura"
+      },
+      {
+        "tipo": "texto",
+        "texto": "CASTILHO, L. Tecnologia de biofármacos. São Paulo, 2010.\nQual componente garante o suprimento energético para essas células?"
+      }
+    ],
+    "alternativas_imagem": {},
+    "revisar": []
   },
   {
     "id": "2020-digital-D2-CD7-Q097",
@@ -228,7 +267,15 @@
     "fonte": {
       "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2020_PV_digital_D2_CD7.pdf",
       "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2020_GB_digital_D2_CD7.pdf"
-    }
+    },
+    "blocos": [
+      {
+        "tipo": "texto",
+        "texto": "As populares pilhas zinco-carbono (alcalinas e de Leclanché) são compostas por um\ninvólucro externo de aço (liga de ferro-carbono), um ânodo (zinco metálico), um cátodo\n(grafita) e um eletrólito (MnO₂ mais NH₄Cl ou KOH), contido em uma massa úmida com\ncarbono chamada pasta eletrolítica. Os processos de reciclagem, geralmente propostos para\nessas pilhas usadas, têm como ponto de partida a moagem (trituração). Na sequência, uma\ndas etapas é a separação do aço, presente no invólucro externo, dos demais componentes.\nQue processo aplicado à pilha moída permite obter essa separação?"
+      }
+    ],
+    "alternativas_imagem": {},
+    "revisar": []
   },
   {
     "id": "2020-digital-D2-CD7-Q098",
@@ -358,7 +405,30 @@
     "fonte": {
       "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2020_PV_digital_D2_CD7.pdf",
       "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2020_GB_digital_D2_CD7.pdf"
-    }
+    },
+    "blocos": [
+      {
+        "tipo": "texto",
+        "texto": "Os feromônios de insetos são substâncias responsáveis pela comunicação química entre\nesses indivíduos. A extração de feromônios para uso agronômico no lugar de pesticidas\nconvencionais geralmente é inviável, pois são encontrados em baixa concentração nas\nglândulas de armazenamento. Uma das formas de solucionar essa limitação é a síntese em\nlaboratório dos próprios feromônios ou de isômeros que apresentem a mesma atividade.\nSuponha que o composto apresentado seja um feromônio natural e que seu tautômero seja\num potencial substituto."
+      },
+      {
+        "tipo": "figura",
+        "imagem": "img/blocos/digital_D2_CD7_Q101_f1.png",
+        "motivo": "figura"
+      },
+      {
+        "tipo": "texto",
+        "texto": "Com base na estrutura química desse feromônio, seu potencial substituto é representado pela\nsubstância:"
+      }
+    ],
+    "alternativas_imagem": {
+      "A": "img/blocos/digital_D2_CD7_Q101_f7.png",
+      "B": "img/blocos/digital_D2_CD7_Q101_f8.png",
+      "C": "img/blocos/digital_D2_CD7_Q101_f9.png",
+      "D": "img/blocos/digital_D2_CD7_Q101_f10.png",
+      "E": "img/blocos/digital_D2_CD7_Q101_f11.png"
+    },
+    "revisar": []
   },
   {
     "id": "2020-digital-D2-CD7-Q102",
@@ -392,7 +462,24 @@
     "fonte": {
       "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2020_PV_digital_D2_CD7.pdf",
       "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2020_GB_digital_D2_CD7.pdf"
-    }
+    },
+    "blocos": [
+      {
+        "tipo": "texto",
+        "texto": "Em um ecossistema é observada a seguinte teia alimentar:"
+      },
+      {
+        "tipo": "figura",
+        "imagem": "img/blocos/digital_D2_CD7_Q102_f1.png",
+        "motivo": "figura"
+      },
+      {
+        "tipo": "texto",
+        "texto": "O menor nível trófico ocupado pelas aves é aquele do qual elas participam como\nconsumidores de"
+      }
+    ],
+    "alternativas_imagem": {},
+    "revisar": []
   },
   {
     "id": "2020-digital-D2-CD7-Q103",
@@ -458,7 +545,15 @@
     "fonte": {
       "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2020_PV_digital_D2_CD7.pdf",
       "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2020_GB_digital_D2_CD7.pdf"
-    }
+    },
+    "blocos": [
+      {
+        "tipo": "texto",
+        "texto": "A combustão completa de combustíveis fósseis produz água e dióxido de carbono (CO₂,\nmassa molar 44 g mol⁻¹). A União Europeia estabeleceu, desde 2012, limite de emissão\nveicular de 130 g de CO₂ por quilômetro rodado (valor aplicável a uma média de veículos de\num mesmo fabricante), tendo como penalidade multa, caso o fabricante ultrapasse a meta. A\ngasolina é uma mistura de hidrocarbonetos com cerca de oito carbonos em sua composição,\nincluindo isômeros do octano (C₈H₁₈). Considere que em uma cidade o consumo médio diário\ndos carros de um fabricante seja de 10 km L⁻¹ de gasolina, formada apenas por\noctano (massa molar 114 g mol⁻¹) e que sua densidade seja 0,70 kg L⁻¹.\nA diferença de emissão de CO₂ dos carros desse fabricante em relação ao limite estabelecido\nna União Europeia é"
+      }
+    ],
+    "alternativas_imagem": {},
+    "revisar": []
   },
   {
     "id": "2020-digital-D2-CD7-Q105",
@@ -524,7 +619,24 @@
     "fonte": {
       "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2020_PV_digital_D2_CD7.pdf",
       "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2020_GB_digital_D2_CD7.pdf"
-    }
+    },
+    "blocos": [
+      {
+        "tipo": "texto",
+        "texto": "Alterações no genoma podem ser ocasionadas por falhas nos mecanismos de cópia e\nmanutenção do DNA, que ocorrem aleatoriamente. Assim, a cada ciclo de replicação do DNA,\nexiste uma taxa de erro mais ou menos constante de troca de nucleotídeos, independente da\nespécie. Partindo-se desses pressupostos, foi construída uma árvore filogenética de alguns\nmamíferos, conforme a figura, na qual o comprimento da linha horizontal é proporcional ao\ntempo de surgimento da espécie a partir de seu ancestral mais próximo."
+      },
+      {
+        "tipo": "figura",
+        "imagem": "img/blocos/digital_D2_CD7_Q106_f1.png",
+        "motivo": "figura"
+      },
+      {
+        "tipo": "texto",
+        "texto": "ALBERTS, B. et al. Biologia molecular da célula. Nova York: Garland Publisher, 2008.\nQual espécie é geneticamente mais semelhante ao seu ancestral mais próximo?"
+      }
+    ],
+    "alternativas_imagem": {},
+    "revisar": []
   },
   {
     "id": "2020-digital-D2-CD7-Q107",
@@ -558,7 +670,33 @@
     "fonte": {
       "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2020_PV_digital_D2_CD7.pdf",
       "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2020_GB_digital_D2_CD7.pdf"
-    }
+    },
+    "blocos": [
+      {
+        "tipo": "texto",
+        "texto": "Os materiais são classificados pela sua natureza química e estrutural, e as diferentes\naplicações requerem características específicas, como a condutibilidade térmica, quando são\nutilizados, por exemplo, em utensílios de cozinha. Assim, os alimentos são acondicionados em\nrecipientes que podem manter a temperatura após o preparo. Considere a tabela, que"
+      },
+      {
+        "tipo": "figura",
+        "imagem": "img/blocos/digital_D2_CD7_Q107_f1.png",
+        "motivo": "figura"
+      },
+      {
+        "tipo": "texto",
+        "texto": "panelas."
+      },
+      {
+        "tipo": "figura",
+        "imagem": "img/blocos/digital_D2_CD7_Q107_f2.png",
+        "motivo": "figura"
+      },
+      {
+        "tipo": "texto",
+        "texto": "Qual dos materiais é o recomendado para manter um alimento aquecido por um maior\nintervalo de tempo?"
+      }
+    ],
+    "alternativas_imagem": {},
+    "revisar": []
   },
   {
     "id": "2020-digital-D2-CD7-Q108",
@@ -638,8 +776,8 @@
     "lingua_estrangeira": null,
     "enunciado": "Reflorestamento é uma ação ambiental que visa repovoar áreas que tiveram a vegetação\nremovida. Uma empresa deseja fazer um replantio de árvores e dispõe de cinco produtos que\npodem ser utilizados para corrigir o pH do solo que se encontra básico. As substâncias\npresentes nos produtos disponíveis são: CH COONa, NH Cl, NaBr, NaOH e KCl.\n3 4\nA substância a ser adicionada ao solo para neutralizá-lo é",
     "alternativas": {
-      "A": "CH 3 COONa.",
-      "B": "NH 4 Cl.",
+      "A": "CH₃COONa.",
+      "B": "NH₄Cl.",
       "C": "NaBr.",
       "D": "NaOH.",
       "E": "KCl."
@@ -656,7 +794,15 @@
     "fonte": {
       "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2020_PV_digital_D2_CD7.pdf",
       "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2020_GB_digital_D2_CD7.pdf"
-    }
+    },
+    "blocos": [
+      {
+        "tipo": "texto",
+        "texto": "Reflorestamento é uma ação ambiental que visa repovoar áreas que tiveram a vegetação\nremovida. Uma empresa deseja fazer um replantio de árvores e dispõe de cinco produtos que\npodem ser utilizados para corrigir o pH do solo que se encontra básico. As substâncias\npresentes nos produtos disponíveis são: CH₃COONa, NH₄Cl, NaBr, NaOH e KCl.\nA substância a ser adicionada ao solo para neutralizá-lo é"
+      }
+    ],
+    "alternativas_imagem": {},
+    "revisar": []
   },
   {
     "id": "2020-digital-D2-CD7-Q111",
@@ -690,7 +836,24 @@
     "fonte": {
       "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2020_PV_digital_D2_CD7.pdf",
       "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2020_GB_digital_D2_CD7.pdf"
-    }
+    },
+    "blocos": [
+      {
+        "tipo": "texto",
+        "texto": "Analise o esquema de uma metodologia utilizada na produção de vacinas contra a\nhepatite B."
+      },
+      {
+        "tipo": "figura",
+        "imagem": "img/blocos/digital_D2_CD7_Q111_f1.png",
+        "motivo": "figura"
+      },
+      {
+        "tipo": "texto",
+        "texto": "Disponível em: www.ied.edu.hk. Acesso em: 15 out. 2015 (adaptado).\nNessa vacina, a resposta imune será induzida por um(a)"
+      }
+    ],
+    "alternativas_imagem": {},
+    "revisar": []
   },
   {
     "id": "2020-digital-D2-CD7-Q112",
@@ -820,7 +983,29 @@
     "fonte": {
       "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2020_PV_digital_D2_CD7.pdf",
       "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2020_GB_digital_D2_CD7.pdf"
-    }
+    },
+    "blocos": [
+      {
+        "tipo": "texto",
+        "texto": "Considere um banco de dados (Quadro 1) que apresenta sequências hipotéticas de DNA\nde duas áreas de extrativismo permitido (A1 e A2) e duas áreas de conservação (B1 e B2).\nUm órgão de fiscalização ambiental recebeu uma denúncia anônima de que cinco lojas\nmoveleiras (1, 2, 3, 4 e 5) estariam comercializando produtos fabricados com madeira oriunda\nde áreas onde a extração é proibida. As sequências de DNA das amostras dos lotes\napreendidos nas lojas moveleiras foram determinadas (Quadro 2)."
+      },
+      {
+        "tipo": "figura",
+        "imagem": "img/blocos/digital_D2_CD7_Q115_f1.png",
+        "motivo": "figura"
+      },
+      {
+        "tipo": "figura",
+        "imagem": "img/blocos/digital_D2_CD7_Q115_f2.png",
+        "motivo": "figura"
+      },
+      {
+        "tipo": "texto",
+        "texto": "MIRANDA, N. E. O.; ALMEIDA JÚNIOR, E. B. A.; COLLEVATTI, R. G. A genética contra os crimes ambientais:\nidentificação de madeira ilegal proveniente de unidades de conservação utilizando marcador molecular.\nGenética na Escola, v. 9, n. 2, 2014 (adaptado).\nQual loja moveleira comercializa madeira exclusivamente de forma ilegal?"
+      }
+    ],
+    "alternativas_imagem": {},
+    "revisar": []
   },
   {
     "id": "2020-digital-D2-CD7-Q116",
@@ -918,7 +1103,24 @@
     "fonte": {
       "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2020_PV_digital_D2_CD7.pdf",
       "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2020_GB_digital_D2_CD7.pdf"
-    }
+    },
+    "blocos": [
+      {
+        "tipo": "texto",
+        "texto": "Diversos brinquedos são constituídos de pilhas ligadas a um motor elétrico. A figura\nmostra uma pilha e um motor acoplados, em que ε representa a força eletromotriz (FEM) da\npilha, ε’ representa a força contraeletromotriz (FCEM) do motor e r e r’ são resistências\ninternas. Um problema comum que danifica esses brinquedos é o travamento do eixo do\nmotor."
+      },
+      {
+        "tipo": "figura",
+        "imagem": "img/blocos/digital_D2_CD7_Q118_f1.png",
+        "motivo": "figura"
+      },
+      {
+        "tipo": "texto",
+        "texto": "O que ocorre com a FCEM e com a energia fornecida pelas pilhas, que ocasiona danos ao\nmotor, quando seu eixo de rotação é travado?"
+      }
+    ],
+    "alternativas_imagem": {},
+    "revisar": []
   },
   {
     "id": "2020-digital-D2-CD7-Q119",
@@ -985,7 +1187,24 @@
     "fonte": {
       "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2020_PV_digital_D2_CD7.pdf",
       "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2020_GB_digital_D2_CD7.pdf"
-    }
+    },
+    "blocos": [
+      {
+        "tipo": "texto",
+        "texto": "O elemento ferro é essencial em nossa alimentação, pois ajuda a prevenir doenças como\na anemia. Normalmente, na alimentação é ingerido na forma de Fe³⁺, sendo necessário o uso\nde agentes auxiliares de absorção, como o ácido ascórbico (vitamina C), cuja ação pode ser\nrepresentada pelo esquema reacional a seguir."
+      },
+      {
+        "tipo": "figura",
+        "imagem": "img/blocos/digital_D2_CD7_Q120_f1.png",
+        "motivo": "figura"
+      },
+      {
+        "tipo": "texto",
+        "texto": "A ação do ácido ascórbico ocorre por meio de uma reação de"
+      }
+    ],
+    "alternativas_imagem": {},
+    "revisar": []
   },
   {
     "id": "2020-digital-D2-CD7-Q121",
@@ -1001,9 +1220,11 @@
     "lingua_estrangeira": null,
     "enunciado": "Para assegurar a boa qualidade de seu produto, uma indústria de vidro analisou um lote\nde óxido de silício (SiO ), principal componente do vidro. Para isso, submeteu uma amostra\n2\ndesse óxido ao aquecimento até sua completa fusão e ebulição, obtendo ao final um gráfico de\ntemperatura T (°C) versus tempo t (min). Após a obtenção do gráfico, o analista concluiu que a\namostra encontrava-se pura.\nDados do SiO : T = 1 600 °C; T = 2 230 °C.\n2 fusão ebulição\nQual foi o gráfico obtido pelo analista?",
     "alternativas": {
-      "A": "D",
-      "B": "E",
-      "C": ""
+      "A": "",
+      "B": "",
+      "C": "",
+      "D": "",
+      "E": ""
     },
     "gabarito": "D",
     "anulada": false,
@@ -1020,7 +1241,32 @@
     "fonte": {
       "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2020_PV_digital_D2_CD7.pdf",
       "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2020_GB_digital_D2_CD7.pdf"
-    }
+    },
+    "blocos": [
+      {
+        "tipo": "texto",
+        "texto": "Para assegurar a boa qualidade de seu produto, uma indústria de vidro analisou um lote\nde óxido de silício (SiO₂), principal componente do vidro. Para isso, submeteu uma amostra\ndesse óxido ao aquecimento até sua completa fusão e ebulição, obtendo ao final um gráfico de\ntemperatura T (°C) versus tempo t (min). Após a obtenção do gráfico, o analista concluiu que a\namostra encontrava-se pura."
+      },
+      {
+        "tipo": "figura",
+        "imagem": "img/blocos/digital_D2_CD7_Q121_f1.png",
+        "motivo": "fórmula"
+      },
+      {
+        "tipo": "texto",
+        "texto": "Qual foi o gráfico obtido pelo analista?"
+      }
+    ],
+    "alternativas_imagem": {
+      "A": "img/blocos/digital_D2_CD7_Q121_f7.png",
+      "B": "img/blocos/digital_D2_CD7_Q121_f8.png",
+      "C": "img/blocos/digital_D2_CD7_Q121_f9.png",
+      "D": "img/blocos/digital_D2_CD7_Q121_f10.png",
+      "E": "img/blocos/digital_D2_CD7_Q121_f11.png"
+    },
+    "revisar": [
+      "fórmula recortada como imagem"
+    ]
   },
   {
     "id": "2020-digital-D2-CD7-Q122",
@@ -1036,11 +1282,11 @@
     "lingua_estrangeira": null,
     "enunciado": "A rotação de culturas, juntamente com a cobertura permanente e o mínimo revolvimento\ndo solo, compõem os princípios básicos do sistema de plantio direto. O aumento da\ndiversidade biológica do solo contribui para a estabilidade da produção agrícola por causa de\ndiversos fatores, entre eles o processo de fixação biológica de nitrogênio, realizado por\nbactérias.\nFRANCHINI, J. C. et al. Importância da rotação de culturas para a produção agrícola sustentável no Paraná.\nLondrina: Embrapa Soja, 2011 (adaptado).\nNesse processo biológico, ocorre a transformação de",
     "alternativas": {
-      "A": "N 2 em NH 3 .",
-      "B": "NO − em N . 3 2",
-      "C": "NH em NH +. 3 4",
-      "D": "NO − em NO −. 2 3",
-      "E": "NH + em NO −. 4 2"
+      "A": "N₂ em NH₃.",
+      "B": "NO₃⁻ em N₂.",
+      "C": "NH₃ em NH₄⁺.",
+      "D": "NO₂⁻ em NO₃⁻.",
+      "E": "NH₄⁺ em NO₂⁻."
     },
     "gabarito": "A",
     "anulada": false,
@@ -1054,7 +1300,15 @@
     "fonte": {
       "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2020_PV_digital_D2_CD7.pdf",
       "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2020_GB_digital_D2_CD7.pdf"
-    }
+    },
+    "blocos": [
+      {
+        "tipo": "texto",
+        "texto": "A rotação de culturas, juntamente com a cobertura permanente e o mínimo revolvimento\ndo solo, compõem os princípios básicos do sistema de plantio direto. O aumento da\ndiversidade biológica do solo contribui para a estabilidade da produção agrícola por causa de\ndiversos fatores, entre eles o processo de fixação biológica de nitrogênio, realizado por\nbactérias.\nFRANCHINI, J. C. et al. Importância da rotação de culturas para a produção agrícola sustentável no Paraná.\nLondrina: Embrapa Soja, 2011 (adaptado).\nNesse processo biológico, ocorre a transformação de"
+      }
+    ],
+    "alternativas_imagem": {},
+    "revisar": []
   },
   {
     "id": "2020-digital-D2-CD7-Q123",
@@ -1088,7 +1342,21 @@
     "fonte": {
       "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2020_PV_digital_D2_CD7.pdf",
       "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2020_GB_digital_D2_CD7.pdf"
-    }
+    },
+    "blocos": [
+      {
+        "tipo": "texto",
+        "texto": "O custo de implantação de redes de transmissão aumenta linearmente com a distância da\nhidroelétrica, de modo que a partir de uma certa distância, o uso de energia solar fotovoltaica,\nque não depende da distância, é favorecido. Assim, em regiões isoladas da Amazônia, como é\nmuito caro levar energia elétrica produzida por hidroelétricas através de redes de transmissão,\no uso da energia solar fotovoltaica torna-se uma alternativa viável.\nDessa forma, o gráfico que representa qualitativamente os custos do uso de energia solar\nfotovoltaica (ESF) e da implantação de redes de transmissão (RT) em função da distância é"
+      }
+    ],
+    "alternativas_imagem": {
+      "A": "img/blocos/digital_D2_CD7_Q123_f1.png",
+      "B": "img/blocos/digital_D2_CD7_Q123_f2.png",
+      "C": "img/blocos/digital_D2_CD7_Q123_f3.png",
+      "D": "img/blocos/digital_D2_CD7_Q123_f4.png",
+      "E": "img/blocos/digital_D2_CD7_Q123_f5.png"
+    },
+    "revisar": []
   },
   {
     "id": "2020-digital-D2-CD7-Q124",
@@ -1122,7 +1390,15 @@
     "fonte": {
       "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2020_PV_digital_D2_CD7.pdf",
       "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2020_GB_digital_D2_CD7.pdf"
-    }
+    },
+    "blocos": [
+      {
+        "tipo": "texto",
+        "texto": "Os objetos de prata tendem a escurecer com o tempo, em contato com compostos de\nenxofre, por causa da formação de uma película superficial de sulfeto de prata (Ag₂S), que é\nescuro. Um método muito simples para restaurar a superfície original desses objetos é\nmergulhá-los em uma solução diluída aquecida de hidróxido de sódio (NaOH), contida em uma\npanela comum de alumínio. A equação química que ilustra esse processo é:\n\n3 Ag₂S (s) + 2 Al (s) + 8 NaOH (aq) → 6 Ag (s) + 3 Na₂S (aq) + 2 NaAlO₂ (aq) + 4 H₂O (l)\nA restauração do objeto de prata ocorre por causa do(a)"
+      }
+    ],
+    "alternativas_imagem": {},
+    "revisar": []
   },
   {
     "id": "2020-digital-D2-CD7-Q125",
@@ -1138,7 +1414,7 @@
     "lingua_estrangeira": null,
     "enunciado": "O reagente conhecido como Kastle-Meyer é muito utilizado por investigadores criminais\npara detectar a presença de sangue. Trata-se de uma solução aquosa incolor, preparada com\nzinco metálico, hidróxido de sódio (Reação 1) e indicador (Reação 2). Essa solução, quando\nem contato com a hemoglobina contida no sangue e na presença de água oxigenada (Reação\n3), passa de incolor para vermelha, indicando a presença de sangue no local, conforme as\nreações descritas.\nDIAS FILHO, C. R.; ANTEDOMENICO, E. A perícia criminal e a interdisciplinaridade no ensino de ciências naturais.\nQuímica Nova na Escola, n. 2, maio 2010 (adaptado).\nA mudança de coloração que indica a presença de sangue ocorre por causa da reação do\nindicador com o(a)",
     "alternativas": {
-      "A": "sal de Na 2 [Zn(OH) 4 ] na presença de hemoglobina.",
+      "A": "sal de Na₂[Zn(OH)₄] na presença de hemoglobina.",
       "B": "água produzida pela decomposição da água oxigenada.",
       "C": "hemoglobina presente na reação com a água oxigenada.",
       "D": "gás oxigênio produzido pela decomposição da água oxigenada.",
@@ -1157,7 +1433,24 @@
     "fonte": {
       "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2020_PV_digital_D2_CD7.pdf",
       "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2020_GB_digital_D2_CD7.pdf"
-    }
+    },
+    "blocos": [
+      {
+        "tipo": "texto",
+        "texto": "O reagente conhecido como Kastle-Meyer é muito utilizado por investigadores criminais\npara detectar a presença de sangue. Trata-se de uma solução aquosa incolor, preparada com\nzinco metálico, hidróxido de sódio (Reação 1) e indicador (Reação 2). Essa solução, quando\nem contato com a hemoglobina contida no sangue e na presença de água oxigenada (Reação\n3), passa de incolor para vermelha, indicando a presença de sangue no local, conforme as\nreações descritas."
+      },
+      {
+        "tipo": "figura",
+        "imagem": "img/blocos/digital_D2_CD7_Q125_f1.png",
+        "motivo": "figura"
+      },
+      {
+        "tipo": "texto",
+        "texto": "DIAS FILHO, C. R.; ANTEDOMENICO, E. A perícia criminal e a interdisciplinaridade no ensino de ciências naturais.\nQuímica Nova na Escola, n. 2, maio 2010 (adaptado).\nA mudança de coloração que indica a presença de sangue ocorre por causa da reação do\nindicador com o(a)"
+      }
+    ],
+    "alternativas_imagem": {},
+    "revisar": []
   },
   {
     "id": "2020-digital-D2-CD7-Q126",
@@ -1191,7 +1484,24 @@
     "fonte": {
       "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2020_PV_digital_D2_CD7.pdf",
       "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2020_GB_digital_D2_CD7.pdf"
-    }
+    },
+    "blocos": [
+      {
+        "tipo": "texto",
+        "texto": "Pesquisadores delimitaram Unidades Evolutivas Significativas (UES) de cinco espécies\npertencentes a diferentes grupos de vertebrados, distribuídos em oito áreas distintas, como\nmostra o quadro. Cada UES representa uma população isolada histórica e geneticamente\ndiferenciada e apresenta prioridade para manejo e conservação."
+      },
+      {
+        "tipo": "figura",
+        "imagem": "img/blocos/digital_D2_CD7_Q126_f1.png",
+        "motivo": "figura"
+      },
+      {
+        "tipo": "texto",
+        "texto": "MIRANDA, N. E. O.; ALMEIDA JR., E. B.; COLLEVATTI, R. G. Priorizando áreas para a conservação com base em\nUnidades Evolutivas Significativas (ESU). Genética na Escola, n.1, 2015 (adaptado).\nConsiderando a área 4, a espécie que terá prioridade nas estratégias de conservação pertence\na que grupo?"
+      }
+    ],
+    "alternativas_imagem": {},
+    "revisar": []
   },
   {
     "id": "2020-digital-D2-CD7-Q127",
@@ -1225,7 +1535,24 @@
     "fonte": {
       "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2020_PV_digital_D2_CD7.pdf",
       "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2020_GB_digital_D2_CD7.pdf"
-    }
+    },
+    "blocos": [
+      {
+        "tipo": "texto",
+        "texto": "Um pesquisador colocou a mesma quantidade de solução aquosa da enzima digestiva\npepsina em cinco tubos de ensaio. Em seguida, adicionou massas iguais dos alimentos\ndescritos no quadro. Os alimentos foram deixados em contato com a solução digestiva durante\no mesmo intervalo de tempo."
+      },
+      {
+        "tipo": "figura",
+        "imagem": "img/blocos/digital_D2_CD7_Q127_f1.png",
+        "motivo": "figura"
+      },
+      {
+        "tipo": "texto",
+        "texto": "A maior quantidade de produtos metabolizados ao final do teste foi obtida no tubo"
+      }
+    ],
+    "alternativas_imagem": {},
+    "revisar": []
   },
   {
     "id": "2020-digital-D2-CD7-Q128",
@@ -1259,7 +1586,24 @@
     "fonte": {
       "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2020_PV_digital_D2_CD7.pdf",
       "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2020_GB_digital_D2_CD7.pdf"
-    }
+    },
+    "blocos": [
+      {
+        "tipo": "texto",
+        "texto": "A composição de um dos refrigerantes mais ácidos mundialmente consumido é mantida\nem segredo pelos seus produtores. Existe uma grande especulação em torno da \"fórmula\"\ndessa bebida, a qual envolve algumas das seguintes substâncias:"
+      },
+      {
+        "tipo": "figura",
+        "imagem": "img/blocos/digital_D2_CD7_Q128_f1.png",
+        "motivo": "figura"
+      },
+      {
+        "tipo": "texto",
+        "texto": "A substância presente nesse refrigerante, responsável pelo seu acentuado caráter ácido, é a"
+      }
+    ],
+    "alternativas_imagem": {},
+    "revisar": []
   },
   {
     "id": "2020-digital-D2-CD7-Q129",
@@ -1293,7 +1637,24 @@
     "fonte": {
       "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2020_PV_digital_D2_CD7.pdf",
       "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2020_GB_digital_D2_CD7.pdf"
-    }
+    },
+    "blocos": [
+      {
+        "tipo": "texto",
+        "texto": "No final do século XIX, muitos cientistas estavam interessados nos intrigantes fenômenos\nobservados nas ampolas de raios catódicos, que são tubos sob vácuo em que se ligam duas\nplacas a uma fonte de alta tensão. Os raios catódicos passam através de um orifício no ânodo\ne continuam o percurso até a outra extremidade do tubo, onde são detectados pela\nfluorescência produzida ao chocarem-se com um revestimento especial, como pode ser\nobservado na figura. Medições da razão entre a carga e a massa dos constituintes dos raios\ncatódicos mostram que a sua identidade independe do material do cátodo ou do gás dentro\ndas ampolas."
+      },
+      {
+        "tipo": "figura",
+        "imagem": "img/blocos/digital_D2_CD7_Q129_f1.png",
+        "motivo": "figura"
+      },
+      {
+        "tipo": "texto",
+        "texto": "CHANG, R.; GOLDSBY, K. A. Química. Porto Alegre: Bookman, 2013 (adaptado).\nEssa radiação invisível detectada nas ampolas é constituída por"
+      }
+    ],
+    "alternativas_imagem": {},
+    "revisar": []
   },
   {
     "id": "2020-digital-D2-CD7-Q130",
@@ -1359,7 +1720,24 @@
     "fonte": {
       "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2020_PV_digital_D2_CD7.pdf",
       "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2020_GB_digital_D2_CD7.pdf"
-    }
+    },
+    "blocos": [
+      {
+        "tipo": "texto",
+        "texto": "Em uma das etapas do processo de produção de iogurte, esquematizado na figura, ocorre\na mudança da consistência característica do leite, de líquido para gel."
+      },
+      {
+        "tipo": "figura",
+        "imagem": "img/blocos/digital_D2_CD7_Q131_f1.png",
+        "motivo": "figura"
+      },
+      {
+        "tipo": "texto",
+        "texto": "ROBERT, N. R. Disponível em: www.respostatecnica.org.br. Acesso em: 26 fev. 2012 (adaptado).\nEm qual etapa ocorre essa mudança de consistência?"
+      }
+    ],
+    "alternativas_imagem": {},
+    "revisar": []
   },
   {
     "id": "2020-digital-D2-CD7-Q132",
@@ -1394,7 +1772,24 @@
     "fonte": {
       "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2020_PV_digital_D2_CD7.pdf",
       "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2020_GB_digital_D2_CD7.pdf"
-    }
+    },
+    "blocos": [
+      {
+        "tipo": "texto",
+        "texto": "As pilhas recarregáveis, bastante utilizadas atualmente, são formadas por sistemas que\natuam como uma célula galvânica, enquanto estão sendo descarregadas, e como célula\neletrolítica, quando estão sendo recarregadas.\n\nUma pilha é formada pelos elementos níquel e cádmio e seu carregador deve fornecer\numa diferença de potencial mínima para promover a recarga. Quanto maior a diferença de\npotencial gerada pelo carregador, maior será o seu custo. Considere os valores de potencial\npadrão de redução dessas espécies:"
+      },
+      {
+        "tipo": "figura",
+        "imagem": "img/blocos/digital_D2_CD7_Q132_f1.png",
+        "motivo": "figura"
+      },
+      {
+        "tipo": "texto",
+        "texto": "Teoricamente, para que um carregador seja ao mesmo tempo eficiente e tenha o menor preço,\na diferença de potencial mínima, em volt, que ele deve superar é de"
+      }
+    ],
+    "alternativas_imagem": {},
+    "revisar": []
   },
   {
     "id": "2020-digital-D2-CD7-Q133",
@@ -1474,11 +1869,11 @@
     "lingua_estrangeira": null,
     "enunciado": "BTU é a sigla para British Thermal Unit (Unidade Térmica Inglesa), que é definida como a\nquantidade de calor necessária para elevar a temperatura de 1 libra (0,45 kg) de água de 59,5\n°F a 60,5 °F sob pressão constante de 1 atmosfera. A unidade BTU é utilizada, de forma\nerrônea, por diversos profissionais como sendo a potência de resfriamento do aparelho.\nRODITI, I. Dicionário Houaiss de Física. Rio de Janeiro: Objetiva, 2005 (adaptado).\nComo se pode representar corretamente a unidade de potência com base na definição de\nBTU?",
     "alternativas": {
-      "A": "BTU × h−1",
-      "B": "BTU × m2",
-      "C": "BTU × h−1 × m2",
+      "A": "BTU × h⁻¹",
+      "B": "BTU × m²",
+      "C": "BTU × h⁻¹ × m²",
       "D": "BTU × h",
-      "E": "BTU × m−2"
+      "E": "BTU × m⁻²"
     },
     "gabarito": "A",
     "anulada": false,
@@ -1492,7 +1887,15 @@
     "fonte": {
       "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2020_PV_digital_D2_CD7.pdf",
       "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2020_GB_digital_D2_CD7.pdf"
-    }
+    },
+    "blocos": [
+      {
+        "tipo": "texto",
+        "texto": "BTU é a sigla para British Thermal Unit (Unidade Térmica Inglesa), que é definida como a\nquantidade de calor necessária para elevar a temperatura de 1 libra (0,45 kg) de água de 59,5\n°F a 60,5 °F sob pressão constante de 1 atmosfera. A unidade BTU é utilizada, de forma\nerrônea, por diversos profissionais como sendo a potência de resfriamento do aparelho.\nRODITI, I. Dicionário Houaiss de Física. Rio de Janeiro: Objetiva, 2005 (adaptado).\nComo se pode representar corretamente a unidade de potência com base na definição de\nBTU?"
+      }
+    ],
+    "alternativas_imagem": {},
+    "revisar": []
   },
   {
     "id": "2020-digital-D2-CD7-Q136",
@@ -1526,7 +1929,24 @@
     "fonte": {
       "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2020_PV_digital_D2_CD7.pdf",
       "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2020_GB_digital_D2_CD7.pdf"
-    }
+    },
+    "blocos": [
+      {
+        "tipo": "texto",
+        "texto": "O gráfico mostra o resultado do balanço financeiro mensal de uma empresa ao longo de\num ano."
+      },
+      {
+        "tipo": "figura",
+        "imagem": "img/blocos/digital_D2_CD7_Q136_f1.png",
+        "motivo": "figura"
+      },
+      {
+        "tipo": "texto",
+        "texto": "Em quantos meses o resultado do balanço financeiro da empresa ficou abaixo da média\nmensal nesse ano?"
+      }
+    ],
+    "alternativas_imagem": {},
+    "revisar": []
   },
   {
     "id": "2020-digital-D2-CD7-Q137",
@@ -1592,7 +2012,24 @@
     "fonte": {
       "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2020_PV_digital_D2_CD7.pdf",
       "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2020_GB_digital_D2_CD7.pdf"
-    }
+    },
+    "blocos": [
+      {
+        "tipo": "texto",
+        "texto": "Com a crise dos alimentos em 2008, governantes e empresários de várias partes do\nmundo relacionaram a expansão dos biocombustíveis com a alta do preço da comida. Em\n2006, a produção mundial de etanol foi de 40 bilhões de litros e a de biodiesel, de 6,5 bilhões.\nOs EUA defendem seu etanol de milho ao afirmar que só 3% da inflação dos cereais é\ncausada pelos biocombustíveis. Para a Organização das Nações Unidas (ONU), os\nbiocombustíveis respondem por 10% da alta do preço da comida e, para o Banco Mundial, por\n75%. Ao lado dessa polêmica, cresce o consenso de que biocombustível não é sempre igual.\nO impacto sobre o preço dos alimentos é bem diferente quando se considera o álcool\ncombustível brasileiro, feito da cana; o etanol norte-americano, fabricado com milho; e o\nbiodiesel europeu, feito de grãos como o trigo, por exemplo. Nessa disputa, o Brasil está bem\nposicionado. O mapa seguinte mostra a distribuição percentual de etanol fabricado no mundo,\nem 2007."
+      },
+      {
+        "tipo": "figura",
+        "imagem": "img/blocos/digital_D2_CD7_Q138_f1.png",
+        "motivo": "figura"
+      },
+      {
+        "tipo": "texto",
+        "texto": "Disponível em: planetasustentavel.abril.com.br. Acesso em: 29 mar. 2009.\nDe acordo com o texto e o mapa de percentuais de fabricação de etanol fabricado no mundo,\npodemos concluir que a quantidade de etanol feito de milho, nos Estados Unidos, representa"
+      }
+    ],
+    "alternativas_imagem": {},
+    "revisar": []
   },
   {
     "id": "2020-digital-D2-CD7-Q139",
@@ -1626,7 +2063,24 @@
     "fonte": {
       "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2020_PV_digital_D2_CD7.pdf",
       "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2020_GB_digital_D2_CD7.pdf"
-    }
+    },
+    "blocos": [
+      {
+        "tipo": "texto",
+        "texto": "Realizou-se um estudo sobre a violência no Brasil. As taxas obtidas para os homicídios de\nmulheres de 1980 a 2010 estão registradas no gráfico."
+      },
+      {
+        "tipo": "figura",
+        "imagem": "img/blocos/digital_D2_CD7_Q139_f1.png",
+        "motivo": "figura"
+      },
+      {
+        "tipo": "texto",
+        "texto": "Disponível em: http://g1.globo.com. Acesso em: 15 ago. 2013 (adaptado).\nDe acordo com os dados apresentados, o aumento percentual relativo da taxa de 2007 para\n2010 foi mais próximo de"
+      }
+    ],
+    "alternativas_imagem": {},
+    "revisar": []
   },
   {
     "id": "2020-digital-D2-CD7-Q140",
@@ -1756,7 +2210,35 @@
     "fonte": {
       "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2020_PV_digital_D2_CD7.pdf",
       "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2020_GB_digital_D2_CD7.pdf"
-    }
+    },
+    "blocos": [
+      {
+        "tipo": "texto",
+        "texto": "Com base na Lei Universal da Gravitação, proposta por Isaac Newton, o peso de um\nobjeto na superfície de um planeta aproximadamente esférico é diretamente proporcional à\nmassa do planeta e inversamente proporcional ao quadrado do raio desse planeta. A massa"
+      },
+      {
+        "tipo": "figura",
+        "imagem": "img/blocos/digital_D2_CD7_Q143_f1.png",
+        "motivo": "figura"
+      },
+      {
+        "tipo": "figura",
+        "imagem": "img/blocos/digital_D2_CD7_Q143_f2.png",
+        "motivo": "figura"
+      },
+      {
+        "tipo": "texto",
+        "texto": "peso P.\nO peso desse objeto na superfície de Mercúrio será igual a"
+      }
+    ],
+    "alternativas_imagem": {
+      "A": "img/blocos/digital_D2_CD7_Q143_f8.png",
+      "B": "img/blocos/digital_D2_CD7_Q143_f9.png",
+      "C": "img/blocos/digital_D2_CD7_Q143_f10.png",
+      "D": "img/blocos/digital_D2_CD7_Q143_f11.png",
+      "E": "img/blocos/digital_D2_CD7_Q143_f12.png"
+    },
+    "revisar": []
   },
   {
     "id": "2020-digital-D2-CD7-Q144",
@@ -1790,7 +2272,24 @@
     "fonte": {
       "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2020_PV_digital_D2_CD7.pdf",
       "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2020_GB_digital_D2_CD7.pdf"
-    }
+    },
+    "blocos": [
+      {
+        "tipo": "texto",
+        "texto": "O gráfico mostra as receitas e as despesas de uma empresa nos meses de julho a\nnovembro de um ano. O resultado financeiro, obtido pela diferença entre receita e despesa,\npode ser positivo (lucro) ou negativo (prejuízo)."
+      },
+      {
+        "tipo": "figura",
+        "imagem": "img/blocos/digital_D2_CD7_Q144_f1.png",
+        "motivo": "figura"
+      },
+      {
+        "tipo": "texto",
+        "texto": "Sabendo que o mês de dezembro é, em geral, de melhores vendas, o dono da empresa\nfaz uma previsão de que a receita naquele mês terá um aumento, em relação ao mês anterior,\ncom a mesma taxa de crescimento ocorrida de setembro para outubro, e que a despesa irá se\nmanter a mesma de novembro.\nSe confirmadas as previsões do dono da empresa, o resultado financeiro a ser obtido no\nsemestre de julho a dezembro será um"
+      }
+    ],
+    "alternativas_imagem": {},
+    "revisar": []
   },
   {
     "id": "2020-digital-D2-CD7-Q145",
@@ -1824,7 +2323,15 @@
     "fonte": {
       "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2020_PV_digital_D2_CD7.pdf",
       "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2020_GB_digital_D2_CD7.pdf"
-    }
+    },
+    "blocos": [
+      {
+        "tipo": "texto",
+        "texto": "É comum as cooperativas venderem seus produtos a diversos estabelecimentos. Uma\ncooperativa láctea destinou 4 m³ de leite, do total produzido, para análise em um laboratório\nda região, separados igualmente em 4 000 embalagens de mesma capacidade.\nQual o volume de leite, em mililitro, contido em cada embalagem?"
+      }
+    ],
+    "alternativas_imagem": {},
+    "revisar": []
   },
   {
     "id": "2020-digital-D2-CD7-Q146",
@@ -1858,7 +2365,24 @@
     "fonte": {
       "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2020_PV_digital_D2_CD7.pdf",
       "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2020_GB_digital_D2_CD7.pdf"
-    }
+    },
+    "blocos": [
+      {
+        "tipo": "texto",
+        "texto": "Prever a dinâmica populacional de um país é de extrema importância, pois com esse\nconhecimento as políticas públicas em saúde, educação, habitação e infraestrutura poderão\nser executadas sem atraso e de forma eficiente. A linha cheia no gráfico mostra a evolução da\npopulação brasileira desde 1950 até 2010, e a extrapolação (previsão) até o ano 2050,\nrepresentada pela linha tracejada, foi feita com base nos censos demográficos realizados até\n2010."
+      },
+      {
+        "tipo": "figura",
+        "imagem": "img/blocos/digital_D2_CD7_Q146_f1.png",
+        "motivo": "figura"
+      },
+      {
+        "tipo": "texto",
+        "texto": "Fonte: IBGE. Projeção da população do Brasil, 2010.\nPelo gráfico apresentado, o intervalo em que se observa aumento da população é"
+      }
+    ],
+    "alternativas_imagem": {},
+    "revisar": []
   },
   {
     "id": "2020-digital-D2-CD7-Q147",
@@ -1893,7 +2417,24 @@
     "fonte": {
       "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2020_PV_digital_D2_CD7.pdf",
       "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2020_GB_digital_D2_CD7.pdf"
-    }
+    },
+    "blocos": [
+      {
+        "tipo": "texto",
+        "texto": "Uma fatura mensal de água é composta por uma taxa fixa, independentemente do gasto,\nmais uma parte relativa ao consumo de água, em metro cúbico. O gráfico relaciona o valor da\nfatura com o volume de água gasto em uma residência no mês de novembro, representando\numa semirreta."
+      },
+      {
+        "tipo": "figura",
+        "imagem": "img/blocos/digital_D2_CD7_Q147_f1.png",
+        "motivo": "figura"
+      },
+      {
+        "tipo": "texto",
+        "texto": "Observa-se que, nesse mês, houve um consumo de 7 m³ de água. Sabe-se que, em\ndezembro, o consumo de água nessa residência, em metro cúbico, dobrou em relação ao mês\nanterior.\nO valor da fatura referente ao consumo no mês de dezembro nessa residência foi"
+      }
+    ],
+    "alternativas_imagem": {},
+    "revisar": []
   },
   {
     "id": "2020-digital-D2-CD7-Q148",
@@ -1927,7 +2468,15 @@
     "fonte": {
       "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2020_PV_digital_D2_CD7.pdf",
       "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2020_GB_digital_D2_CD7.pdf"
-    }
+    },
+    "blocos": [
+      {
+        "tipo": "texto",
+        "texto": "Uma pessoa possuía um lote com área de 300 m². Nele construiu sua casa, utilizando\n70% do lote para construção da residência e o restante para área de lazer. Posteriormente,\nadquiriu um novo lote ao lado do de sua casa e, com isso, passou a dispor de um terreno\nformado pelos dois lotes, cuja área mede 420 m². Decidiu então ampliar a casa, de tal forma\nque ela ocupasse no mínimo 60% da área do terreno, sendo o restante destinado à área de\nlazer.\nO acréscimo máximo que a região a ser destinada à área de lazer no terreno poderá ter, em\nrelação à área que fora utilizada para lazer no lote original, em metro quadrado, é"
+      }
+    ],
+    "alternativas_imagem": {},
+    "revisar": []
   },
   {
     "id": "2020-digital-D2-CD7-Q149",
@@ -1994,7 +2543,24 @@
     "fonte": {
       "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2020_PV_digital_D2_CD7.pdf",
       "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2020_GB_digital_D2_CD7.pdf"
-    }
+    },
+    "blocos": [
+      {
+        "tipo": "texto",
+        "texto": "Uma empresa deseja construir um edifício residencial de 12 pavimentos, num lote\nretangular de lados medindo 22 e 26 m. Em 3 dos lados do lote serão construídos muros. A\nfrente do prédio será sobre o lado do lote de menor comprimento. Sabe-se que em cada\npavimento 32 m² serão destinados à área comum (hall de entrada, elevadores e escada), e o\nrestante da área será destinado às unidades habitacionais. A legislação vigente exige que\nprédios sejam construídos mantendo distâncias mínimas dos limites dos lotes onde se\nencontram. Em obediência à legislação, o prédio ficará 5 m afastado da rua onde terá sua\nentrada, 3 m de distância do muro no fundo do lote e 4 m de distância dos muros nas laterais\ndo lote, como mostra a figura."
+      },
+      {
+        "tipo": "figura",
+        "imagem": "img/blocos/digital_D2_CD7_Q150_f1.png",
+        "motivo": "figura"
+      },
+      {
+        "tipo": "texto",
+        "texto": "A área total, em metro quadrado, destinada às unidades habitacionais desse edifício será de"
+      }
+    ],
+    "alternativas_imagem": {},
+    "revisar": []
   },
   {
     "id": "2020-digital-D2-CD7-Q151",
@@ -2028,7 +2594,33 @@
     "fonte": {
       "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2020_PV_digital_D2_CD7.pdf",
       "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2020_GB_digital_D2_CD7.pdf"
-    }
+    },
+    "blocos": [
+      {
+        "tipo": "texto",
+        "texto": "O ganho real de um salário, r, é a taxa de crescimento do poder de compra desse salário.\nEle é calculado a partir do percentual de aumento dos salários e da taxa de inflação, referidos\na um mesmo período. Algebricamente, pode-se calcular o ganho real pela fórmula"
+      },
+      {
+        "tipo": "figura",
+        "imagem": "img/blocos/digital_D2_CD7_Q151_f1.png",
+        "motivo": "figura"
+      },
+      {
+        "tipo": "texto",
+        "texto": "em que i é o percentual de aumento no valor dos salários e f é a taxa de inflação, ambos\nreferidos a um mesmo período.\n\nConsidere que uma categoria de trabalhadores recebeu uma proposta de aumento salarial\nde 10%, e que a taxa de inflação do período correspondente tenha sido 5%. Para avaliar a\nproposta, os trabalhadores criaram uma classificação em função dos ganhos reais conforme o\nquadro."
+      },
+      {
+        "tipo": "figura",
+        "imagem": "img/blocos/digital_D2_CD7_Q151_f2.png",
+        "motivo": "figura"
+      },
+      {
+        "tipo": "texto",
+        "texto": "Eles classificaram a proposta de aumento e justificaram essa classificação apresentando\no valor do ganho real que obteriam.\nA classificação, com sua respectiva justificativa, foi"
+      }
+    ],
+    "alternativas_imagem": {},
+    "revisar": []
   },
   {
     "id": "2020-digital-D2-CD7-Q152",
@@ -2044,11 +2636,11 @@
     "lingua_estrangeira": null,
     "enunciado": "Uma empresa avaliou os cinco aparelhos de celulares (T , T , T , T e T ) mais vendidos\n1 2 3 4 5\nno último ano, nos itens: câmera, custo-benefí cio, design, desempenho da bateria e tela,\nrepresentados por I , I I , I e I , respectivamente. A empresa atribuiu notas de 0 a 10 para\n1 2, 3 4 5\ncada item avaliado e organizou essas notas em uma matriz A, em que cada elemento a\nij\nsignifica a nota dada pela empresa ao aparelho T no item I. A empresa considera que o\ni j\nmelhor aparelho de celular é aquele que obtém a maior soma das notas obtidas nos cinco\nitens avaliados.\nCom base nessas informações, o aparelho de celular que a empresa avaliou como sendo o\nmelhor é o",
     "alternativas": {
-      "A": "T 1 .",
-      "B": "T 2 .",
-      "C": "T 3 .",
-      "D": "T 4 .",
-      "E": "T 5 ."
+      "A": "T₁.",
+      "B": "T₂.",
+      "C": "T₃.",
+      "D": "T₄.",
+      "E": "T₅."
     },
     "gabarito": "D",
     "anulada": false,
@@ -2063,7 +2655,24 @@
     "fonte": {
       "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2020_PV_digital_D2_CD7.pdf",
       "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2020_GB_digital_D2_CD7.pdf"
-    }
+    },
+    "blocos": [
+      {
+        "tipo": "texto",
+        "texto": "Uma empresa avaliou os cinco aparelhos de celulares (T₁, T₂, T₃, T₄ e T₅) mais vendidos\nno último ano, nos itens: câmera, custo-benefí cio, design, desempenho da bateria e tela,\nrepresentados por I₁, I₂, I₃, I₄ e I₅, respectivamente. A empresa atribuiu notas de 0 a 10 para\ncada item avaliado e organizou essas notas em uma matriz A, em que cada elemento aᵢⱼ\nsignifica a nota dada pela empresa ao aparelho Tᵢ no item Iⱼ. A empresa considera que o\nmelhor aparelho de celular é aquele que obtém a maior soma das notas obtidas nos cinco\nitens avaliados."
+      },
+      {
+        "tipo": "figura",
+        "imagem": "img/blocos/digital_D2_CD7_Q152_f1.png",
+        "motivo": "figura"
+      },
+      {
+        "tipo": "texto",
+        "texto": "Com base nessas informações, o aparelho de celular que a empresa avaliou como sendo o\nmelhor é o"
+      }
+    ],
+    "alternativas_imagem": {},
+    "revisar": []
   },
   {
     "id": "2020-digital-D2-CD7-Q153",
@@ -2098,7 +2707,24 @@
     "fonte": {
       "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2020_PV_digital_D2_CD7.pdf",
       "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2020_GB_digital_D2_CD7.pdf"
-    }
+    },
+    "blocos": [
+      {
+        "tipo": "texto",
+        "texto": "Considere o guindaste mostrado nas figuras, em duas posições (1 e 2). Na posição 1, o\nbraço de movimentação forma um ângulo reto com o cabo de aço CB que sustenta uma esfera\nmetálica na sua extremidade inferior.\n\nNa posição 2, o guindaste elevou seu braço de movimentação e o novo ângulo formado\nentre o braço e o cabo de aço ED, que sustenta a bola metálica, é agora igual a 60°."
+      },
+      {
+        "tipo": "figura",
+        "imagem": "img/blocos/digital_D2_CD7_Q153_f1.png",
+        "motivo": "figura"
+      },
+      {
+        "tipo": "texto",
+        "texto": "Assuma que os pontos A, B e C, na posição 1, formam o triângulo T₁ e que os pontos A, D\ne E, na posição 2, formam o triângulo T₂, os quais podem ser classificados em obtusângulo,\nretângulo ou acutângulo, e também em equilátero, isósceles ou escaleno.\nSegundo as classificações citadas, os triângulos T₁ e T₂ são identificados, respectivamente,\ncomo"
+      }
+    ],
+    "alternativas_imagem": {},
+    "revisar": []
   },
   {
     "id": "2020-digital-D2-CD7-Q154",
@@ -2132,7 +2758,24 @@
     "fonte": {
       "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2020_PV_digital_D2_CD7.pdf",
       "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2020_GB_digital_D2_CD7.pdf"
-    }
+    },
+    "blocos": [
+      {
+        "tipo": "texto",
+        "texto": "O isopor é um material composto por um polímero chamado poliestireno. Todos os\nprodutos de isopor são 100% recicláveis, assim como os plásticos em sua totalidade. O gráfico\nmostra a quantidade de isopor, em tonelada, que foi reciclada no Brasil nos anos de 2007,\n2008 e 2009. Considere que o aumento da quantidade de isopor reciclado ocorrida de 2008\npara 2009 repita-se ano a ano de 2009 até 2013 e, a partir daí, a quantidade total reciclada\nanualmente permaneça inalterada por um período de 10 anos."
+      },
+      {
+        "tipo": "figura",
+        "imagem": "img/blocos/digital_D2_CD7_Q154_f1.png",
+        "motivo": "figura"
+      },
+      {
+        "tipo": "texto",
+        "texto": "Disponível em: www.plastivida.org.br. Acesso em: 31 jul. 2012 (adaptado).\nQual é a quantidade prevista para reciclagem de isopor, em tonelada, para o ano de 2020?"
+      }
+    ],
+    "alternativas_imagem": {},
+    "revisar": []
   },
   {
     "id": "2020-digital-D2-CD7-Q155",
@@ -2166,7 +2809,24 @@
     "fonte": {
       "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2020_PV_digital_D2_CD7.pdf",
       "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2020_GB_digital_D2_CD7.pdf"
-    }
+    },
+    "blocos": [
+      {
+        "tipo": "texto",
+        "texto": "O gráfico apresenta a evolução do crescimento de uma determinada árvore, plantada a\npartir de uma muda com 1 metro de altura. Nessa evolução, a altura da árvore, em metro, é\ndescrita em função do tempo, medido em ano."
+      },
+      {
+        "tipo": "figura",
+        "imagem": "img/blocos/digital_D2_CD7_Q155_f1.png",
+        "motivo": "figura"
+      },
+      {
+        "tipo": "texto",
+        "texto": "No período de 1 ano, contado a partir do instante em que a árvore tinha dois anos e meio de\nplantio, a variação da altura dessa árvore, em metro, teve valor compreendido entre"
+      }
+    ],
+    "alternativas_imagem": {},
+    "revisar": []
   },
   {
     "id": "2020-digital-D2-CD7-Q156",
@@ -2200,7 +2860,24 @@
     "fonte": {
       "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2020_PV_digital_D2_CD7.pdf",
       "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2020_GB_digital_D2_CD7.pdf"
-    }
+    },
+    "blocos": [
+      {
+        "tipo": "texto",
+        "texto": "Uma casa lotérica oferece cinco opções de jogos. Em cada opção, o apostador escolhe\num grupo de K números distintos em um cartão que contém um total de N números\ndisponíveis, gerando, dessa forma, um total de C combinações possíveis para se fazer a\nmarcação do cartão. Ganha o prêmio o cartão que apresentar os K números sorteados. Os\nvalores desses jogos variam de R$ 1,00 a R$ 2,00, conforme descrito no quadro."
+      },
+      {
+        "tipo": "figura",
+        "imagem": "img/blocos/digital_D2_CD7_Q156_f1.png",
+        "motivo": "figura"
+      },
+      {
+        "tipo": "texto",
+        "texto": "Um apostador dispõe de R$ 2,00 para gastar em uma das cinco opções de jogos\ndisponíveis.\nSegundo o valor disponível para ser gasto, o jogo que oferece ao apostador maior\nprobabilidade de ganhar prêmio é o"
+      }
+    ],
+    "alternativas_imagem": {},
+    "revisar": []
   },
   {
     "id": "2020-digital-D2-CD7-Q157",
@@ -2216,11 +2893,11 @@
     "lingua_estrangeira": null,
     "enunciado": "O gráfico mostra o início da trajetória de um robô que parte do ponto A (2 ; 0),\nmovimentando-se para cima ou para a direita, com velocidade de uma unidade de\ncomprimento por segundo, no plano cartesiano.\nO gráfico exemplifica uma trajetória desse robô, durante 6 segundos.\nSupondo que esse robô continue essa mesma trajetória, qual será sua coordenada, após 18\nsegundos de caminhada, contando o tempo a partir do ponto A?",
     "alternativas": {
-      "A": "(0 ; 18)",
-      "B": "(18 ; 2)",
-      "C": "(18 ; 0)",
-      "D": "(14 ; 6)",
-      "E": "(6 ; 14)"
+      "A": "(0; 18)",
+      "B": "(18; 2)",
+      "C": "(18; 0)",
+      "D": "(14; 6)",
+      "E": "(6; 14)"
     },
     "gabarito": null,
     "anulada": true,
@@ -2234,7 +2911,24 @@
     "fonte": {
       "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2020_PV_digital_D2_CD7.pdf",
       "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2020_GB_digital_D2_CD7.pdf"
-    }
+    },
+    "blocos": [
+      {
+        "tipo": "texto",
+        "texto": "O gráfico mostra o início da trajetória de um robô que parte do ponto A (2; 0),\nmovimentando-se para cima ou para a direita, com velocidade de uma unidade de\ncomprimento por segundo, no plano cartesiano.\nO gráfico exemplifica uma trajetória desse robô, durante 6 segundos."
+      },
+      {
+        "tipo": "figura",
+        "imagem": "img/blocos/digital_D2_CD7_Q157_f1.png",
+        "motivo": "figura"
+      },
+      {
+        "tipo": "texto",
+        "texto": "Supondo que esse robô continue essa mesma trajetória, qual será sua coordenada, após 18\nsegundos de caminhada, contando o tempo a partir do ponto A?"
+      }
+    ],
+    "alternativas_imagem": {},
+    "revisar": []
   },
   {
     "id": "2020-digital-D2-CD7-Q158",
@@ -2268,7 +2962,21 @@
     "fonte": {
       "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2020_PV_digital_D2_CD7.pdf",
       "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2020_GB_digital_D2_CD7.pdf"
-    }
+    },
+    "blocos": [
+      {
+        "tipo": "texto",
+        "texto": "De acordo com pesquisas recentes, a expectativa de vida do brasileiro subiu de 74,6\nanos, em 2012, para 74,9 anos, em 2015. Dentre os possíveis fatores para esse aumento\nestão a melhoria do sistema de saúde, o aumento da renda familiar e a prática de exercícios\nfísicos.\n\nPara tornar essa notícia do aumento da expectativa de vida do brasileiro mais expressiva,\nconverteu-se esse aumento para a quantidade de dias.\n\nConsidere que para esta conversão o número de dias em cada mês foi fixado em 30.\n\nCom base nas informações, que cálculo correspondeu a essa conversão?"
+      }
+    ],
+    "alternativas_imagem": {
+      "A": "img/blocos/digital_D2_CD7_Q158_f6.png",
+      "B": "img/blocos/digital_D2_CD7_Q158_f7.png",
+      "C": "img/blocos/digital_D2_CD7_Q158_f8.png",
+      "D": "img/blocos/digital_D2_CD7_Q158_f9.png",
+      "E": "img/blocos/digital_D2_CD7_Q158_f10.png"
+    },
+    "revisar": []
   },
   {
     "id": "2020-digital-D2-CD7-Q159",
@@ -2302,7 +3010,30 @@
     "fonte": {
       "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2020_PV_digital_D2_CD7.pdf",
       "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2020_GB_digital_D2_CD7.pdf"
-    }
+    },
+    "blocos": [
+      {
+        "tipo": "texto",
+        "texto": "Um jogo pedagógico é formado por cartas nas quais está impressa uma fração em uma\nde suas faces. Cada jogador recebe quatro cartas e vence aquele que primeiro consegue\nordenar crescentemente suas cartas pelas respectivas frações impressas. O vencedor foi o"
+      },
+      {
+        "tipo": "figura",
+        "imagem": "img/blocos/digital_D2_CD7_Q159_f1.png",
+        "motivo": "figura"
+      },
+      {
+        "tipo": "texto",
+        "texto": "A ordem que esse aluno apresentou foi"
+      }
+    ],
+    "alternativas_imagem": {
+      "A": "img/blocos/digital_D2_CD7_Q159_f7.png",
+      "B": "img/blocos/digital_D2_CD7_Q159_f8.png",
+      "C": "img/blocos/digital_D2_CD7_Q159_f9.png",
+      "D": "img/blocos/digital_D2_CD7_Q159_f10.png",
+      "E": "img/blocos/digital_D2_CD7_Q159_f11.png"
+    },
+    "revisar": []
   },
   {
     "id": "2020-digital-D2-CD7-Q160",
@@ -2336,7 +3067,24 @@
     "fonte": {
       "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2020_PV_digital_D2_CD7.pdf",
       "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2020_GB_digital_D2_CD7.pdf"
-    }
+    },
+    "blocos": [
+      {
+        "tipo": "texto",
+        "texto": "Segundo indicação de um veterinário, um cão de pequeno porte, nos dois primeiros\nmeses de vida, deverá ser alimentado diariamente com 50 g de suplemento e tomar banho\nquatro vezes por mês. O dono de um cão de pequeno porte, seguindo orientações desse\nveterinário, utilizou no primeiro mês os produtos/serviços de um determinado pet shop, em que\nos preços estão apresentados no quadro."
+      },
+      {
+        "tipo": "figura",
+        "imagem": "img/blocos/digital_D2_CD7_Q160_f1.png",
+        "motivo": "figura"
+      },
+      {
+        "tipo": "texto",
+        "texto": "No mês subsequente, o fabricante reajustou o preço do suplemento, que, nesse pet shop,\npassou a custar R$ 9,00 cada pacote de 500 g. Visando manter o mesmo gasto mensal para o\ndono do cão, o gerente do pet shop decidiu reduzir o preço unitário do banho. Para efeito de\ncálculos, considere o mês comercial de 30 dias.\nDisponível em: http://carodinheiro.blogfolha.uol.com.br. Acesso em: 20 jan. 2015 (adaptado).\nNessas condições, o valor unitário do banho, em real, passou a ser"
+      }
+    ],
+    "alternativas_imagem": {},
+    "revisar": []
   },
   {
     "id": "2020-digital-D2-CD7-Q161",
@@ -2370,7 +3118,33 @@
     "fonte": {
       "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2020_PV_digital_D2_CD7.pdf",
       "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2020_GB_digital_D2_CD7.pdf"
-    }
+    },
+    "blocos": [
+      {
+        "tipo": "texto",
+        "texto": "O Índice de Desenvolvimento da Educação Básica (Ideb), criado para medir a qualidade\ndo aprendizado do ensino básico no Brasil, é calculado a cada dois anos. No seu cálculo são\ncombinados dois indicadores: o aprendizado e o fluxo escolar, obtidos a partir do Censo\nEscolar e das avaliações oficiais promovidas pelo Inep.\nO Ideb de uma escola numa dada série escolar pode ser calculado pela expressão"
+      },
+      {
+        "tipo": "figura",
+        "imagem": "img/blocos/digital_D2_CD7_Q161_f1.png",
+        "motivo": "figura"
+      },
+      {
+        "tipo": "texto",
+        "texto": "em que N é a média da proficiência em língua portuguesa e matemática, obtida a partir do\nSistema de Avaliação da Educação Básica (Saeb), e variando de 0 a 10. O indicador P, que\nvaria de 0 a 1, por sua vez, refere-se ao fluxo escolar, pois considera as taxas de aprovação e\nreprovação da instituição, sendo calculado por"
+      },
+      {
+        "tipo": "figura",
+        "imagem": "img/blocos/digital_D2_CD7_Q161_f2.png",
+        "motivo": "figura"
+      },
+      {
+        "tipo": "texto",
+        "texto": "em que T é o tempo médio de permanência dos alunos na série.\nDisponível em: www.inep.gov.br. Acesso em: 2 ago. 2012.\n\nUma escola apresentou no 9º ano do ensino fundamental, em 2017, um Ideb diferente\ndaquele que havia apresentado nessa mesma série em 2015, pois o tempo médio de\npermanência dos alunos no 9º ano diminuiu 2%, enquanto a média de proficiência em língua\nportuguesa e matemática, nessa série, aumentou em 2%.\nDessa forma, o Ideb do 9º ano do ensino fundamental dessa escola em 2017, em relação ao\ncalculado em 2015,"
+      }
+    ],
+    "alternativas_imagem": {},
+    "revisar": []
   },
   {
     "id": "2020-digital-D2-CD7-Q162",
@@ -2436,7 +3210,21 @@
     "fonte": {
       "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2020_PV_digital_D2_CD7.pdf",
       "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2020_GB_digital_D2_CD7.pdf"
-    }
+    },
+    "blocos": [
+      {
+        "tipo": "texto",
+        "texto": "Em um país, as infrações de trânsito são classificadas de acordo com sua gravidade.\nInfrações dos tipos leves e médias acrescentam, respectivamente, 3 e 4 pontos na carteira de\nhabilitação do infrator, além de multas a serem pagas. Um motorista cometeu 5 infrações de\ntrânsito. Em consequência teve 17 pontos acrescentados em sua carteira de habilitação.\nQual é a razão entre o número de infrações do tipo leve e o número de infrações do tipo média\ncometidas por esse motorista?"
+      }
+    ],
+    "alternativas_imagem": {
+      "A": "img/blocos/digital_D2_CD7_Q163_f6.png",
+      "B": "img/blocos/digital_D2_CD7_Q163_f7.png",
+      "C": "img/blocos/digital_D2_CD7_Q163_f8.png",
+      "D": "img/blocos/digital_D2_CD7_Q163_f9.png",
+      "E": "img/blocos/digital_D2_CD7_Q163_f10.png"
+    },
+    "revisar": []
   },
   {
     "id": "2020-digital-D2-CD7-Q164",
@@ -2470,7 +3258,21 @@
     "fonte": {
       "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2020_PV_digital_D2_CD7.pdf",
       "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2020_GB_digital_D2_CD7.pdf"
-    }
+    },
+    "blocos": [
+      {
+        "tipo": "texto",
+        "texto": "Em um ano, uma prefeitura apresentou o relatório de gastos públicos realizados pelo\nmunicípio. O documento mostra que foram gastos 72 mil reais no mês de janeiro (mês 1), que\no maior gasto mensal ocorreu no mês de agosto (mês 8) e que a prefeitura gastou 105 mil\nreais no mês de dezembro (mês 12). A curva que modela esses gastos é a parábola y = T(x),\ncom x sendo o número correspondente ao mês e T(x), em milhar de real.\nA expressão da função cujo gráfico é o da parábola descrita é"
+      }
+    ],
+    "alternativas_imagem": {
+      "A": "img/blocos/digital_D2_CD7_Q164_f6.png",
+      "B": "img/blocos/digital_D2_CD7_Q164_f7.png",
+      "C": "img/blocos/digital_D2_CD7_Q164_f8.png",
+      "D": "img/blocos/digital_D2_CD7_Q164_f9.png",
+      "E": "img/blocos/digital_D2_CD7_Q164_f10.png"
+    },
+    "revisar": []
   },
   {
     "id": "2020-digital-D2-CD7-Q165",
@@ -2504,7 +3306,24 @@
     "fonte": {
       "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2020_PV_digital_D2_CD7.pdf",
       "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2020_GB_digital_D2_CD7.pdf"
-    }
+    },
+    "blocos": [
+      {
+        "tipo": "texto",
+        "texto": "Um marceneiro visitou 5 madeireiras para comprar tábuas que lhe permitissem construir 5\nprateleiras de formato retangular, de dimensões iguais a 30 cm de largura por 120 cm de\ncomprimento cada, tendo como objetivo minimizar a sobra de madeira, podendo, para isso,\nfazer qualquer tipo de emenda. As dimensões das tábuas encontradas nas madeireiras estão\ndescritas no quadro."
+      },
+      {
+        "tipo": "figura",
+        "imagem": "img/blocos/digital_D2_CD7_Q165_f1.png",
+        "motivo": "figura"
+      },
+      {
+        "tipo": "texto",
+        "texto": "Em qual madeireira o marceneiro deve comprar as tábuas para atingir seu objetivo?"
+      }
+    ],
+    "alternativas_imagem": {},
+    "revisar": []
   },
   {
     "id": "2020-digital-D2-CD7-Q166",
@@ -2634,7 +3453,24 @@
     "fonte": {
       "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2020_PV_digital_D2_CD7.pdf",
       "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2020_GB_digital_D2_CD7.pdf"
-    }
+    },
+    "blocos": [
+      {
+        "tipo": "texto",
+        "texto": "Um investidor deseja aplicar R$ 10 000,00 durante um mês em um dos fundos de\ninvestimento de um banco. O agente de investimentos desse banco apresentou dois tipos de\naplicações financeiras: a aplicação Básica e a aplicação Pessoal, cujas informações de\nrendimentos e descontos de taxas administrativas mensais são apresentadas no quadro."
+      },
+      {
+        "tipo": "figura",
+        "imagem": "img/blocos/digital_D2_CD7_Q169_f1.png",
+        "motivo": "figura"
+      },
+      {
+        "tipo": "texto",
+        "texto": "Consideradas as taxas de rendimento e administrativa, qual aplicação fornecerá maior valor de\nrendimento líquido a esse investidor e qual será esse valor?"
+      }
+    ],
+    "alternativas_imagem": {},
+    "revisar": []
   },
   {
     "id": "2020-digital-D2-CD7-Q170",
@@ -2732,7 +3568,15 @@
     "fonte": {
       "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2020_PV_digital_D2_CD7.pdf",
       "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2020_GB_digital_D2_CD7.pdf"
-    }
+    },
+    "blocos": [
+      {
+        "tipo": "texto",
+        "texto": "Uma empresa de chocolates consultou o gerente de produção e verificou que existem\ncinco tipos diferentes de barras de chocolate que podem ser produzidas, com os seguintes\npreços no mercado:\n• Barra I: R$ 2,00;\n• Barra II: R$ 3,50;\n• Barra III: R$ 4,00;\n• Barra IV: R$ 7,00;\n• Barra V: R$ 8,00.\n\nAnalisando as tendências do mercado, que incluem a quantidade vendida e a procura\npelos consumidores, o gerente de vendas da empresa verificou que o lucro L com a venda de\nbarras de chocolate é expresso pela função L(x) = – x² + 14x – 45, em que x representa o\npreço da barra de chocolate.\n\nA empresa decide investir na fabricação da barra de chocolate cujo preço praticado no\nmercado renderá o maior lucro.\nNessas condições, a empresa deverá investir na produção da barra"
+      }
+    ],
+    "alternativas_imagem": {},
+    "revisar": []
   },
   {
     "id": "2020-digital-D2-CD7-Q173",
@@ -2748,9 +3592,11 @@
     "lingua_estrangeira": null,
     "enunciado": "A figura ilustra a vista superior de um brinquedo gira-gira em um parque de diversões, no\nqual a linha contínua, em formato circular tendo O como seu centro, indica o assento onde as\ncrianças se posicionam no brinquedo. O ponto P indica a posição ocupada por uma criança,\nem um instante de tempo T, quando o brinquedo está girando continuamente no sentido anti-\nhorário (com O fixo), e velocidade constante por várias voltas.\nO brinquedo está situado nas proximidades de duas paredes verticais e perpendiculares\nentre si. Seja D a distância de P até a parede I.\nO gráfico que melhor representa, em função do tempo t a partir do instante T, a distância D é",
     "alternativas": {
-      "A": "D",
-      "B": "E",
-      "C": ""
+      "A": "",
+      "B": "",
+      "C": "",
+      "D": "",
+      "E": ""
     },
     "gabarito": "C",
     "anulada": false,
@@ -2766,7 +3612,30 @@
     "fonte": {
       "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2020_PV_digital_D2_CD7.pdf",
       "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2020_GB_digital_D2_CD7.pdf"
-    }
+    },
+    "blocos": [
+      {
+        "tipo": "texto",
+        "texto": "A figura ilustra a vista superior de um brinquedo gira-gira em um parque de diversões, no\nqual a linha contínua, em formato circular tendo O como seu centro, indica o assento onde as\ncrianças se posicionam no brinquedo. O ponto P indica a posição ocupada por uma criança,\nem um instante de tempo T, quando o brinquedo está girando continuamente no sentido anti-\nhorário (com O fixo), e velocidade constante por várias voltas."
+      },
+      {
+        "tipo": "figura",
+        "imagem": "img/blocos/digital_D2_CD7_Q173_f1.png",
+        "motivo": "figura"
+      },
+      {
+        "tipo": "texto",
+        "texto": "O brinquedo está situado nas proximidades de duas paredes verticais e perpendiculares\nentre si. Seja D a distância de P até a parede I.\nO gráfico que melhor representa, em função do tempo t a partir do instante T, a distância D é"
+      }
+    ],
+    "alternativas_imagem": {
+      "A": "img/blocos/digital_D2_CD7_Q173_f7.png",
+      "B": "img/blocos/digital_D2_CD7_Q173_f8.png",
+      "C": "img/blocos/digital_D2_CD7_Q173_f9.png",
+      "D": "img/blocos/digital_D2_CD7_Q173_f10.png",
+      "E": "img/blocos/digital_D2_CD7_Q173_f11.png"
+    },
+    "revisar": []
   },
   {
     "id": "2020-digital-D2-CD7-Q174",
@@ -2800,7 +3669,30 @@
     "fonte": {
       "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2020_PV_digital_D2_CD7.pdf",
       "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2020_GB_digital_D2_CD7.pdf"
-    }
+    },
+    "blocos": [
+      {
+        "tipo": "texto",
+        "texto": "Um modelo de telefone celular oferece a opção de desbloquear a tela usando um padrão\nde toques como senha."
+      },
+      {
+        "tipo": "figura",
+        "imagem": "img/blocos/digital_D2_CD7_Q174_f1.png",
+        "motivo": "figura"
+      },
+      {
+        "tipo": "texto",
+        "texto": "Os toques podem ser feitos livremente nas 4 regiões numeradas da tela, sendo que o\nusuário pode escolher entre 3, 4 ou 5 toques ao todo.\nQual expressão representa o número total de códigos existentes?"
+      }
+    ],
+    "alternativas_imagem": {
+      "A": "img/blocos/digital_D2_CD7_Q174_f7.png",
+      "B": "img/blocos/digital_D2_CD7_Q174_f8.png",
+      "C": "img/blocos/digital_D2_CD7_Q174_f9.png",
+      "D": "img/blocos/digital_D2_CD7_Q174_f10.png",
+      "E": "img/blocos/digital_D2_CD7_Q174_f11.png"
+    },
+    "revisar": []
   },
   {
     "id": "2020-digital-D2-CD7-Q175",
@@ -2834,7 +3726,29 @@
     "fonte": {
       "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2020_PV_digital_D2_CD7.pdf",
       "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2020_GB_digital_D2_CD7.pdf"
-    }
+    },
+    "blocos": [
+      {
+        "tipo": "texto",
+        "texto": "Um investidor pretende aplicar R$ 100 000,00 no mercado financeiro. Para isso pesquisou\ncinco investimentos distintos, aferindo os rendimentos mensais, em real, de cada um deles.\nPara decidir em qual aplicar seu dinheiro, considerou também a incidência mensal de Imposto\nde Renda (IR) sobre o respectivo rendimento. Avaliou que o maior retorno financeiro virá da\naplicação em um único investimento: aquele em que a diferença entre o rendimento mensal e\no imposto que incidir sobre ele seja a maior possível. Os dados levantados pelo investidor\nsobre rendimento e imposto referentes à aplicação encontram-se a seguir."
+      },
+      {
+        "tipo": "figura",
+        "imagem": "img/blocos/digital_D2_CD7_Q175_f1.png",
+        "motivo": "figura"
+      },
+      {
+        "tipo": "figura",
+        "imagem": "img/blocos/digital_D2_CD7_Q175_f2.png",
+        "motivo": "figura"
+      },
+      {
+        "tipo": "texto",
+        "texto": "O investidor decidiu fazer a aplicação no investimento"
+      }
+    ],
+    "alternativas_imagem": {},
+    "revisar": []
   },
   {
     "id": "2020-digital-D2-CD7-Q176",
@@ -2868,7 +3782,15 @@
     "fonte": {
       "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2020_PV_digital_D2_CD7.pdf",
       "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2020_GB_digital_D2_CD7.pdf"
-    }
+    },
+    "blocos": [
+      {
+        "tipo": "texto",
+        "texto": "Três pessoas, X, Y e Z, compraram plantas ornamentais de uma mesma espécie que\nserão cultivadas em vasos de diferentes tamanhos.\n\nO vaso escolhido pela pessoa X tem capacidade de 4 dm³. O vaso da pessoa Y tem\ncapacidade de 7 000 cm³ e o de Z tem capacidade igual a 20 L.\n\nApós um tempo do plantio das mudas, um botânico que acompanha o desenvolvimento\ndelas realizou algumas medições e registrou que a planta que está no vaso da pessoa X tem\n0,6 m de altura. Já as plantas que estão nos vasos de Y e Z têm, respectivamente, alturas\nmedindo 120 cm e 900 mm.\nO vaso de maior capacidade e a planta de maior altura são, respectivamente, os de"
+      }
+    ],
+    "alternativas_imagem": {},
+    "revisar": []
   },
   {
     "id": "2020-digital-D2-CD7-Q177",
@@ -2902,7 +3824,24 @@
     "fonte": {
       "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2020_PV_digital_D2_CD7.pdf",
       "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2020_GB_digital_D2_CD7.pdf"
-    }
+    },
+    "blocos": [
+      {
+        "tipo": "texto",
+        "texto": "A gerência de uma loja de eletrônicos organizou em um quadro os dados de venda\n(quantidade e preço unitário) de celulares, impressoras e notebooks de um ano."
+      },
+      {
+        "tipo": "figura",
+        "imagem": "img/blocos/digital_D2_CD7_Q177_f1.png",
+        "motivo": "figura"
+      },
+      {
+        "tipo": "texto",
+        "texto": "Para o ano seguinte, deseja arrecadar 10% a mais do que foi arrecadado naquele ano\nanterior, vendendo as mesmas quantidades de cada um desses três produtos, mas\nreajustando apenas o preço do notebook.\nO preço de venda a ser estabelecido para um notebook, para o ano seguinte, em real, deverá\nser igual a"
+      }
+    ],
+    "alternativas_imagem": {},
+    "revisar": []
   },
   {
     "id": "2020-digital-D2-CD7-Q178",
@@ -2936,7 +3875,21 @@
     "fonte": {
       "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2020_PV_digital_D2_CD7.pdf",
       "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2020_GB_digital_D2_CD7.pdf"
-    }
+    },
+    "blocos": [
+      {
+        "tipo": "texto",
+        "texto": "Um apostador deve escolher uma entre cinco moedas ao acaso e lançá-la sobre uma\nmesa, tentando acertar qual resultado (cara ou coroa) sairá na face superior da moeda.\nSuponha que as cinco moedas que ele pode escolher sejam diferentes:\n• duas delas têm “cara” nas duas faces;\n• uma delas tem “coroa” nas duas faces;\n• duas delas são normais (cara em uma face e coroa na outra).\nNesse jogo, qual é a probabilidade de o apostador obter uma face \"cara\" no lado superior da\nmoeda lançada por ele?"
+      }
+    ],
+    "alternativas_imagem": {
+      "A": "img/blocos/digital_D2_CD7_Q178_f6.png",
+      "B": "img/blocos/digital_D2_CD7_Q178_f7.png",
+      "C": "img/blocos/digital_D2_CD7_Q178_f8.png",
+      "D": "img/blocos/digital_D2_CD7_Q178_f9.png",
+      "E": "img/blocos/digital_D2_CD7_Q178_f10.png"
+    },
+    "revisar": []
   },
   {
     "id": "2020-digital-D2-CD7-Q179",
@@ -3002,6 +3955,29 @@
     "fonte": {
       "prova": "https://download.inep.gov.br/enem/provas_e_gabaritos/2020_PV_digital_D2_CD7.pdf",
       "gabarito": "https://download.inep.gov.br/enem/provas_e_gabaritos/2020_GB_digital_D2_CD7.pdf"
-    }
+    },
+    "blocos": [
+      {
+        "tipo": "texto",
+        "texto": "No projeto de uma nova máquina, um engenheiro encomendou a um torneiro mecânico a\nfabricação de uma peça, obtida a partir do recorte em um cubo, como ilustrado na figura. Para\nisso, o torneiro forneceu, juntamente com o desenho tridimensional da peça, suas vistas\nfrontal, lateral e superior, a partir das posições indicadas na figura. Para facilitar o trabalho do\ntorneiro, as arestas dos cortes que ficam ocultos nas três vistas devem ser representadas por\nsegmentos tracejados, quando for o caso."
+      },
+      {
+        "tipo": "figura",
+        "imagem": "img/blocos/digital_D2_CD7_Q180_f1.png",
+        "motivo": "figura"
+      },
+      {
+        "tipo": "texto",
+        "texto": "As vistas frontal, lateral e superior que melhor representam o desenho entregue ao torneiro\nsão"
+      }
+    ],
+    "alternativas_imagem": {
+      "A": "img/blocos/digital_D2_CD7_Q180_f7.png",
+      "B": "img/blocos/digital_D2_CD7_Q180_f8.png",
+      "C": "img/blocos/digital_D2_CD7_Q180_f9.png",
+      "D": "img/blocos/digital_D2_CD7_Q180_f10.png",
+      "E": "img/blocos/digital_D2_CD7_Q180_f11.png"
+    },
+    "revisar": []
   }
 ]
