@@ -149,6 +149,22 @@
     "texto": "Iniciação à história social contemporânea",
     "depois": "saopaulocultrix1980a"
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "textoi",
+    "sinais": "",
+    "depois": "oapareciment",
+    "espaco": true
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "textoii",
+    "sinais": "",
+    "depois": "osedificiosd",
+    "espaco": true
+   }
   ]
  },
  "2013-reaplicacao-D1-CD3-Q008": {
@@ -273,6 +289,15 @@
     "texto": "Contexto Internacional",
     "depois": "riodejaneirojanjun20"
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "sintegrantes",
+    "sinais": ".",
+    "depois": "nocomecodosa",
+    "espaco": true
+   }
   ]
  },
  "2013-reaplicacao-D1-CD3-Q012": {
@@ -385,6 +410,22 @@
     "texto": "A origem das espécies",
     "depois": "1859saopauloescala20"
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "textoi",
+    "sinais": "",
+    "depois": "oheliocentri",
+    "espaco": true
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "textoii",
+    "sinais": "",
+    "depois": "naovejonenhu",
+    "espaco": true
+   }
   ]
  },
  "2013-reaplicacao-D1-CD3-Q016": {
@@ -424,6 +465,14 @@
    {
     "tipo": "fonte",
     "texto": "Disponível em: http://revistagalileu.globo.com. Acesso em: 19 fev. 2013 (adaptado)."
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "novobatepapo",
+    "sinais": ".",
+    "depois": "trintasegund"
    }
   ]
  },
@@ -527,6 +576,20 @@
     "texto": "Dicionário de sociologia",
     "depois": "saopaulopaulus2005ad"
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "textoi",
+    "sinais": "",
+    "depois": "naoesemrazao"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "textoii",
+    "sinais": "",
+    "depois": "paraqueessas"
+   }
   ]
  },
  "2013-reaplicacao-D1-CD3-Q022": {
@@ -606,6 +669,50 @@
     "antes": "rimeaoracaocemanosde",
     "texto": "Os sertões",
     "depois": "saopaulogeracaoedito"
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "verso",
+    "antes": "tosouantonio",
+    "sinais": ":",
+    "depois": "souantoniovi"
+   },
+   {
+    "tipo": "verso",
+    "antes": "mendesmaciel",
+    "sinais": "",
+    "depois": "provimdabata"
+   },
+   {
+    "tipo": "verso",
+    "antes": "ersusdemonio",
+    "sinais": "",
+    "depois": "comarespubli"
+   },
+   {
+    "tipo": "verso",
+    "antes": "amarcadecaim",
+    "sinais": ").",
+    "depois": "moisesdoexod"
+   },
+   {
+    "tipo": "verso",
+    "antes": "deuteronomio",
+    "sinais": ",",
+    "depois": "sounaturalde"
+   },
+   {
+    "tipo": "verso",
+    "antes": "quixeramobim",
+    "sinais": ",",
+    "depois": "oantoniocons"
+   },
+   {
+    "tipo": "verso",
+    "antes": "irodestechao",
+    "sinais": "",
+    "depois": "quevaisermar"
    }
   ]
  },
@@ -698,6 +805,57 @@
     "texto": "Civilização do Ocidente Medieval",
     "depois": "lisboaedicoes701992t"
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "rariasdaseda",
+    "sinais": "",
+    "depois": "sempretecemo",
+    "espaco": true
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "iremosmelhor",
+    "sinais": "[...]",
+    "depois": "nuncaseremos",
+    "espaco": true
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "melhorcomida",
+    "sinais": "[...]",
+    "depois": "poisaobraden",
+    "espaco": true
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "parasemanter",
+    "sinais": "[...]",
+    "depois": "eestamosemgr",
+    "espaco": true
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "mtrabalhamos",
+    "sinais": "",
+    "depois": "grandeparted",
+    "espaco": true
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "raissoganhar",
+    "sinais": "",
+    "depois": "ameacamnosde",
+    "espaco": true
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "odescansamos",
+    "sinais": "",
+    "depois": "eassimnaonos",
+    "espaco": true
+   }
   ]
  },
  "2013-reaplicacao-D1-CD3-Q031": {
@@ -743,6 +901,20 @@
     "antes": "tosdanacaosantoslcvg",
     "texto": "O dia em que adiaram o carnaval",
     "depois": "politicaexternaeacon"
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "textoi",
+    "sinais": "",
+    "depois": "enotorioqueo"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "textoii",
+    "sinais": "",
+    "depois": "comoestadono"
    }
   ]
  },
@@ -853,6 +1025,15 @@
     "antes": "ovembrode1930filhoia",
     "texto": "Brasil, 500 anos em documento",
     "depois": "riodejaneiromauad199"
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "enciaespuria",
+    "sinais": ".",
+    "depois": "discursodepo",
+    "espaco": true
    }
   ]
  },
@@ -1008,6 +1189,15 @@
     "tipo": "fonte",
     "texto": "Disponível em: www.explorelearning.com. Acesso em: 27 nov. 2011 (adaptado)."
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "tedetrabalho",
+    "sinais": ":",
+    "depois": "35ndoentes30",
+    "espaco": true
+   }
   ]
  },
  "2013-reaplicacao-D1-CD3-Q047": {
@@ -1023,6 +1213,18 @@
     "antes": "epasteurizadapanekad",
     "texto": "Ciência Hoje",
     "depois": "saopaulov47n279mar20"
+   }
+  ]
+ },
+ "2013-reaplicacao-D1-CD3-Q048": {
+  "trechos": [],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "empodeviagem",
+    "sinais": ".",
+    "depois": "considerando",
+    "espaco": true
    }
   ]
  },
@@ -1075,6 +1277,15 @@
     "texto": "diesel",
     "depois": "eoutralevouduaslampa"
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "tensaode220v",
+    "sinais": ".",
+    "depois": "paraqueasdua",
+    "espaco": true
+   }
   ]
  },
  "2013-reaplicacao-D1-CD3-Q052": {
@@ -1117,6 +1328,18 @@
    }
   ]
  },
+ "2013-reaplicacao-D1-CD3-Q055": {
+  "trechos": [],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "osaosobjetos",
+    "sinais": ".",
+    "depois": "apropriedade",
+    "espaco": true
+   }
+  ]
+ },
  "2013-reaplicacao-D1-CD3-Q056": {
   "trechos": [
    {
@@ -1136,6 +1359,18 @@
     "antes": "maisespecificamentea",
     "texto": "Taenia solium",
     "depois": "considerasequeelaspo"
+   }
+  ]
+ },
+ "2013-reaplicacao-D1-CD3-Q057": {
+  "trechos": [],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "teaodonucleo",
+    "sinais": ".",
+    "depois": "atransmissao",
+    "espaco": true
    }
   ]
  },
@@ -1164,6 +1399,27 @@
     "texto": "Drosophila",
     "depois": "conhecidacomomoscada"
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "etadominante",
+    "sinais": ".",
+    "depois": "emumexperime",
+    "espaco": true
+   }
+  ]
+ },
+ "2013-reaplicacao-D1-CD3-Q060": {
+  "trechos": [],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "essinteticos",
+    "sinais": ".",
+    "depois": "essainterven",
+    "espaco": true
+   }
   ]
  },
  "2013-reaplicacao-D1-CD3-Q061": {
@@ -1171,6 +1427,18 @@
    {
     "tipo": "fonte",
     "texto": "Disponível em: http://nxt.anp.gov.br. Acesso em: 5 dez. 2011 (adaptado)."
+   }
+  ]
+ },
+ "2013-reaplicacao-D1-CD3-Q062": {
+  "trechos": [],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "osporenzimas",
+    "sinais": ".",
+    "depois": "emprocessosi",
+    "espaco": true
    }
   ]
  },
@@ -1224,6 +1492,21 @@
     "texto": "Desvendando o corpo dos animais",
     "depois": "belemufpa2004asdifer"
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "adosnatabela",
+    "sinais": ":",
+    "depois": "distanciacm6",
+    "espaco": true
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "merodetoques",
+    "sinais": "",
+    "depois": "costas221111"
+   }
   ]
  },
  "2013-reaplicacao-D1-CD3-Q064": {
@@ -1239,6 +1522,20 @@
     "antes": "hcoh02332arroioaetal",
     "texto": "Química Nova na Escola",
     "depois": "saopaulov292006oquea"
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "desodionahco",
+    "sinais": "):",
+    "depois": "cohohcohcona"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "nahcocohohco",
+    "sinais": "",
+    "depois": "hconaohnahco"
    }
   ]
  },
@@ -1261,6 +1558,34 @@
     "antes": "ghiratardclanchajrah",
     "texto": "Revista Brasileira de Medicina\nEsportiva",
     "depois": "v13n52007adaptadoumr"
+   }
+  ]
+ },
+ "2013-reaplicacao-D1-CD3-Q066": {
+  "trechos": [],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "chavesderoda",
+    "sinais": ":",
+    "depois": "20cm30cm25cm"
+   }
+  ]
+ },
+ "2013-reaplicacao-D1-CD3-Q067": {
+  "trechos": [],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "eosdecozinha",
+    "sinais": ":",
+    "depois": "ooohoh"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "sdecozinhaoo",
+    "sinais": "",
+    "depois": "ohoh"
    }
   ]
  },
@@ -1288,11 +1613,47 @@
    }
   ]
  },
+ "2013-reaplicacao-D1-CD3-Q070": {
+  "trechos": [],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "fervescencia",
+    "sinais": ".",
+    "depois": "nessaeferves",
+    "espaco": true
+   }
+  ]
+ },
  "2013-reaplicacao-D1-CD3-Q071": {
   "trechos": [
    {
     "tipo": "fonte",
     "texto": "Disponível em: http://revistapesquisa.fapesp.br. Acesso em: 21 nov. 2011 (adaptado)."
+   }
+  ]
+ },
+ "2013-reaplicacao-D1-CD3-Q072": {
+  "trechos": [],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "enciade440hz",
+    "sinais": ".",
+    "depois": "seamesmacord",
+    "espaco": true
+   }
+  ]
+ },
+ "2013-reaplicacao-D1-CD3-Q073": {
+  "trechos": [],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "elasuasombra",
+    "sinais": ".",
+    "depois": "enquantoours",
+    "espaco": true
    }
   ]
  },
@@ -1309,6 +1670,18 @@
     "antes": "roquimicamedeirosmaf",
     "texto": "Química Nova na Escola",
     "depois": "saopaulov32n3ago2010"
+   }
+  ]
+ },
+ "2013-reaplicacao-D1-CD3-Q075": {
+  "trechos": [],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "terialvitreo",
+    "sinais": ".",
+    "depois": "atransparenc",
+    "espaco": true
    }
   ]
  },
@@ -1386,11 +1759,47 @@
    }
   ]
  },
+ "2013-reaplicacao-D1-CD3-Q078": {
+  "trechos": [],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "posas22horas",
+    "sinais": ".",
+    "depois": "aoaprovarare",
+    "espaco": true
+   }
+  ]
+ },
+ "2013-reaplicacao-D1-CD3-Q079": {
+  "trechos": [],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "separamumaum",
+    "sinais": ".",
+    "depois": "aordemdesepa",
+    "espaco": true
+   }
+  ]
+ },
  "2013-reaplicacao-D1-CD3-Q080": {
   "trechos": [
    {
     "tipo": "fonte",
     "texto": "NASCIMENTO, M. S. V. Disponível em: http://chc.cienciahoje.uol.com.br. Acesso em: 3 ago. 2011."
+   }
+  ]
+ },
+ "2013-reaplicacao-D1-CD3-Q081": {
+  "trechos": [],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "amenteiguais",
+    "sinais": ".",
+    "depois": "arazaodeosin",
+    "espaco": true
    }
   ]
  },
@@ -1410,6 +1819,48 @@
    }
   ]
  },
+ "2013-reaplicacao-D1-CD3-Q084": {
+  "trechos": [],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "enteestaalta",
+    "sinais": ".",
+    "depois": "nocontextoci",
+    "espaco": true
+   }
+  ]
+ },
+ "2013-reaplicacao-D1-CD3-Q085": {
+  "trechos": [],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "toeletronico",
+    "sinais": ".",
+    "depois": "otempominimo",
+    "espaco": true
+   }
+  ]
+ },
+ "2013-reaplicacao-D1-CD3-Q086": {
+  "trechos": [],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "racaocelular",
+    "sinais": ".",
+    "depois": "nesseprocess"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "naformadeatp",
+    "sinais": ".",
+    "depois": "naespeciehum",
+    "espaco": true
+   }
+  ]
+ },
  "2013-reaplicacao-D1-CD3-Q087": {
   "trechos": [
    {
@@ -1424,6 +1875,14 @@
     "texto": "Física conceitual",
     "depois": "portoalegrebookman20"
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "mpomagnetico",
+    "sinais": ".",
+    "depois": "quandoocampo"
+   }
   ]
  },
  "2013-reaplicacao-D1-CD3-Q088": {
@@ -1434,6 +1893,39 @@
     "antes": "deumfossildenominado",
     "texto": "Arqueopterix",
     "depois": "querevolucionouodeba"
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "iretodasaves",
+    "sinais": ".",
+    "depois": "nessanovaarv",
+    "espaco": true
+   }
+  ]
+ },
+ "2013-reaplicacao-D1-CD3-Q089": {
+  "trechos": [],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "emasdealarme",
+    "sinais": ".",
+    "depois": "esseefeitopo",
+    "espaco": true
+   }
+  ]
+ },
+ "2013-reaplicacao-D1-CD3-Q090": {
+  "trechos": [],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "efeitoestufa",
+    "sinais": ".",
+    "depois": "outrosfatore",
+    "espaco": true
    }
   ]
  }

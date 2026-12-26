@@ -27,6 +27,119 @@
     "texto": "De tudo o que eu gosto",
     "depois": "riodejaneiroindiewar"
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "mariadapenha",
+    "sinais": "",
+    "depois": "vocenaovaite",
+    "espaco": true
+   },
+   {
+    "tipo": "verso",
+    "antes": "avidaseumoco",
+    "sinais": "",
+    "depois": "semederumtap"
+   },
+   {
+    "tipo": "verso",
+    "antes": "emederumtapa",
+    "sinais": "",
+    "depois": "dadonamariad"
+   },
+   {
+    "tipo": "verso",
+    "antes": "mariadapenha",
+    "sinais": "”",
+    "depois": "vocenaoescap"
+   },
+   {
+    "tipo": "verso",
+    "antes": "ocenaoescapa",
+    "sinais": "",
+    "depois": "obichopegoun"
+   },
+   {
+    "tipo": "verso",
+    "antes": "emmaisabanca",
+    "sinais": "",
+    "depois": "dedarcestaba"
+   },
+   {
+    "tipo": "verso",
+    "antes": "tabasicaamor",
+    "sinais": "",
+    "depois": "vaciloutanat"
+   },
+   {
+    "tipo": "verso",
+    "antes": "outanatranca",
+    "sinais": "",
+    "depois": "respeitoafin"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "ebomeeugosto",
+    "sinais": "",
+    "depois": "naovemqueeun"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "ebomeeugosto",
+    "sinais": "[...]",
+    "depois": "naovemqueeun",
+    "espaco": true
+   },
+   {
+    "tipo": "verso",
+    "antes": "mqueeunaosou",
+    "sinais": "",
+    "depois": "mulherdefica"
+   },
+   {
+    "tipo": "verso",
+    "antes": "ndoesculacho",
+    "sinais": "",
+    "depois": "aquioburacoe"
+   },
+   {
+    "tipo": "verso",
+    "antes": "emaisembaixo",
+    "sinais": "",
+    "depois": "anossapaixao"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "aojafoitarde",
+    "sinais": "",
+    "depois": "sequerumcons"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "aojafoitarde",
+    "sinais": "[...]",
+    "depois": "sequerumcons",
+    "espaco": true
+   },
+   {
+    "tipo": "verso",
+    "antes": "elhonaovenha",
+    "sinais": "",
+    "depois": "comessaarrog"
+   },
+   {
+    "tipo": "verso",
+    "antes": "nciaferrenha",
+    "sinais": "",
+    "depois": "vaidarcomaca"
+   },
+   {
+    "tipo": "verso",
+    "antes": "idarcomacara",
+    "sinais": "",
+    "depois": "bemnamaodama"
+   }
   ]
  },
  "2014-reaplicacao-D1-CD3-Q002": {
@@ -46,6 +159,38 @@
     "antes": "11771181apudmacedojr",
     "texto": "A mulher na Idade Média",
     "depois": "saopaulocontexto1992"
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "verso",
+    "antes": "spanosdeseda",
+    "sinais": "",
+    "depois": "enemporissov"
+   },
+   {
+    "tipo": "verso",
+    "antes": "iremosmelhor",
+    "sinais": "",
+    "depois": "seremossempr"
+   },
+   {
+    "tipo": "verso",
+    "antes": "epobresenuas",
+    "sinais": "",
+    "depois": "eteremossemp"
+   },
+   {
+    "tipo": "verso",
+    "antes": "prefomeesede",
+    "sinais": "",
+    "depois": "nuncaseremos"
+   },
+   {
+    "tipo": "verso",
+    "antes": "eganhartanto",
+    "sinais": "",
+    "depois": "quepossamost"
    }
   ]
  },
@@ -230,6 +375,54 @@
     "texto": "Minidicionário contemporâneo da língua portuguesa",
     "depois": "saopaulolexikon2010a"
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "textoi",
+    "sinais": "",
+    "depois": "deputadodefi",
+    "espaco": true
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "oseculoxviii",
+    "sinais": "):",
+    "depois": "substantaque"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "textoii",
+    "sinais": "",
+    "depois": "deputadodefi",
+    "espaco": true
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "odoseculoxxi",
+    "sinais": "):",
+    "depois": "4aquelequere"
+   },
+   {
+    "tipo": "linha",
+    "antes": "odoseculoxxi",
+    "sinais": "[...]",
+    "depois": "4aquelequere"
+   },
+   {
+    "tipo": "linha",
+    "antes": "soesoficiais",
+    "sinais": ".",
+    "depois": "5aquelequeee",
+    "espaco": true
+   },
+   {
+    "tipo": "linha",
+    "antes": "sdoscidadaos",
+    "sinais": ".",
+    "depois": "6aquelequeec",
+    "espaco": true
+   }
   ]
  },
  "2014-reaplicacao-D1-CD3-Q010": {
@@ -343,6 +536,15 @@
     "texto": "commodities",
     "depois": ""
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "lchinaem2010",
+    "sinais": "",
+    "depois": "vendasdobras",
+    "espaco": true
+   }
   ]
  },
  "2014-reaplicacao-D1-CD3-Q015": {
@@ -442,6 +644,15 @@
     "antes": "mentooriginadodaobra",
     "texto": "Abaporu",
     "depois": "pretendiaseapropriar"
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "textoii",
+    "sinais": "",
+    "depois": "emjaneirode1",
+    "espaco": true
    }
   ]
  },
@@ -610,6 +821,28 @@
     "antes": "dorestodenossasvidas",
     "texto": "Folha de S. Paulo",
     "depois": "25nov2007adaptadoem2"
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "textoi",
+    "sinais": "",
+    "depois": "oprincipedjo",
+    "espaco": true
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "lodecarvalho",
+    "sinais": ")",
+    "depois": "textoiihanob",
+    "espaco": true
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "valhotextoii",
+    "sinais": "",
+    "depois": "hanobrasilum"
    }
   ]
  },
@@ -813,6 +1046,80 @@
     "texto": "Cativeiro da terra",
     "depois": "saopaulocienciashuma"
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "doresdegoias",
+    "sinais": "",
+    "depois": "temfazendaef"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "endaefazenda",
+    "sinais": "",
+    "depois": "queegrandepe"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "erfeitamente",
+    "sinais": "",
+    "depois": "sobeserrades"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "radesceserra",
+    "sinais": "",
+    "depois": "saltamuitaag"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "aguacorrente",
+    "sinais": "",
+    "depois": "semlavouraes"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "aesemninguem",
+    "sinais": "",
+    "depois": "odonomoraaus"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "omoraausente",
+    "sinais": ".",
+    "depois": "lasotemcacam"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "emcacambeiro",
+    "sinais": "",
+    "depois": "tiraondadeva"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "ndadevalente",
+    "sinais": "",
+    "depois": "issoequeegra"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "andebarreira",
+    "sinais": "",
+    "depois": "queestaemnos"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "mnossafrente",
+    "sinais": "",
+    "depois": "temmuitagent"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "entesemterra",
+    "sinais": "",
+    "depois": "temmuitaterr"
+   }
   ]
  },
  "2014-reaplicacao-D1-CD3-Q038": {
@@ -978,6 +1285,18 @@
    }
   ]
  },
+ "2014-reaplicacao-D1-CD3-Q046": {
+  "trechos": [],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "osnoambiente",
+    "sinais": ".",
+    "depois": "oacumulodosr",
+    "espaco": true
+   }
+  ]
+ },
  "2014-reaplicacao-D1-CD3-Q047": {
   "trechos": [
    {
@@ -1015,6 +1334,14 @@
     "antes": "e4030201004050607080",
     "texto": "Velocidade média (km/h\nmkg\nOCedoãssmE",
     "depois": "aclivedeclivedisponi"
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "sduasfiguras",
+    "sinais": ".",
+    "depois": "403020100304"
    }
   ]
  },
@@ -1054,6 +1381,20 @@
     "texto": "Figura 1 Figura 2 Figura 3",
     "depois": "geradordevandegraaff"
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "argaeletrica",
+    "sinais": ".",
+    "depois": "figura1figur"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "gura2figura3",
+    "sinais": "",
+    "depois": "geradordevan"
+   }
   ]
  },
  "2014-reaplicacao-D1-CD3-Q051": {
@@ -1081,6 +1422,27 @@
     "texto": "Influenza A",
     "depois": "designadah1n1aorgani"
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "sireespirrar",
+    "sinais": ".",
+    "depois": "aacaorecomen",
+    "espaco": true
+   }
+  ]
+ },
+ "2014-reaplicacao-D1-CD3-Q053": {
+  "trechos": [],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "imo01segundo",
+    "sinais": ".",
+    "depois": "considerando",
+    "espaco": true
+   }
   ]
  },
  "2014-reaplicacao-D1-CD3-Q054": {
@@ -1096,6 +1458,80 @@
     "antes": "ioquimicodobafometro",
     "texto": "Química Nova na Escola",
     "depois": "n5maio1997adaptadona"
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "linha",
+    "antes": "epresentadas",
+    "sinais": ":",
+    "depois": "ichogcid314c"
+   },
+   {
+    "tipo": "linha",
+    "antes": "2haq2ecid239",
+    "sinais": ")",
+    "depois": "ii1og2haq2ec"
+   }
+  ]
+ },
+ "2014-reaplicacao-D1-CD3-Q055": {
+  "trechos": [],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "speciehumana",
+    "sinais": ".",
+    "depois": "omecanismoqu",
+    "espaco": true
+   }
+  ]
+ },
+ "2014-reaplicacao-D1-CD3-Q056": {
+  "trechos": [],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "odeterminado",
+    "sinais": ".",
+    "depois": "oparametroqu",
+    "espaco": true
+   }
+  ]
+ },
+ "2014-reaplicacao-D1-CD3-Q057": {
+  "trechos": [],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "2gmole40gmol",
+    "sinais": ".",
+    "depois": "considerando",
+    "espaco": true
+   }
+  ]
+ },
+ "2014-reaplicacao-D1-CD3-Q058": {
+  "trechos": [],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "itratoeureia",
+    "sinais": ".",
+    "depois": "nessecasoaof",
+    "espaco": true
+   }
+  ]
+ },
+ "2014-reaplicacao-D1-CD3-Q059": {
+  "trechos": [],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "sanocircuito",
+    "sinais": ".",
+    "depois": "acaracterist",
+    "espaco": true
    }
   ]
  },
@@ -1125,6 +1561,14 @@
     "antes": "licerinaouarmaterial",
     "texto": "n",
     "depois": "celulose146glicerina"
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "licerinaouar",
+    "sinais": ").",
+    "depois": "materialncel"
    }
   ]
  },
@@ -1167,6 +1611,21 @@
     "texto": "Concentração de sulfato de ferro(II\nFrasco\nmol/L",
     "depois": "10022020303041975501"
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "amsenoquadro",
+    "sinais": ".",
+    "depois": "concentracao",
+    "espaco": true
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "iifrascomoll",
+    "sinais": ")",
+    "depois": "100220203030"
+   }
   ]
  },
  "2014-reaplicacao-D1-CD3-Q064": {
@@ -1186,6 +1645,54 @@
     "antes": "doprogressoandradecd",
     "texto": "Poesia e prosa",
     "depois": "riodejaneironovaagui"
+   }
+  ]
+ },
+ "2014-reaplicacao-D1-CD3-Q065": {
+  "trechos": [],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "e20hza4000hz",
+    "sinais": ".",
+    "depois": "qualfenomeno",
+    "espaco": true
+   }
+  ]
+ },
+ "2014-reaplicacao-D1-CD3-Q066": {
+  "trechos": [],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "desinfetante",
+    "sinais": ".",
+    "depois": "paraqueaquan",
+    "espaco": true
+   }
+  ]
+ },
+ "2014-reaplicacao-D1-CD3-Q067": {
+  "trechos": [],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "essefenomeno",
+    "sinais": ".",
+    "depois": "desprezandoa",
+    "espaco": true
+   }
+  ]
+ },
+ "2014-reaplicacao-D1-CD3-Q068": {
+  "trechos": [],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "posanguineob",
+    "sinais": ".",
+    "depois": "ogenotipodoh",
+    "espaco": true
    }
   ]
  },
@@ -1214,6 +1721,39 @@
     "antes": "adeagua23browntletal",
     "texto": "Química, a ciência central",
     "depois": "saopaulopearsonprent"
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "linha",
+    "antes": "olaboratorio",
+    "sinais": ":",
+    "depois": "idecantacaod"
+   },
+   {
+    "tipo": "linha",
+    "antes": "mostradeagua",
+    "sinais": ".",
+    "depois": "iifiltracaod"
+   },
+   {
+    "tipo": "linha",
+    "antes": "mostradeagua",
+    "sinais": ".",
+    "depois": "iiiaquecimen"
+   },
+   {
+    "tipo": "linha",
+    "antes": "mostradeagua",
+    "sinais": ".",
+    "depois": "ivadicaodoso"
+   },
+   {
+    "tipo": "linha",
+    "antes": "mostradeagua",
+    "sinais": ".",
+    "depois": "vadicaodecao",
+    "espaco": true
    }
   ]
  },
@@ -1250,6 +1790,42 @@
     "antes": "insincoppernanowires",
     "texto": "PhysicalReview B",
     "depois": "v812010adaptadoumnan"
+   }
+  ]
+ },
+ "2014-reaplicacao-D1-CD3-Q074": {
+  "trechos": [],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "iosaparelhos",
+    "sinais": ".",
+    "depois": "osriscoscita",
+    "espaco": true
+   }
+  ]
+ },
+ "2014-reaplicacao-D1-CD3-Q075": {
+  "trechos": [],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "ivelcomaagua",
+    "sinais": ".",
+    "depois": "paraexplicar",
+    "espaco": true
+   }
+  ]
+ },
+ "2014-reaplicacao-D1-CD3-Q076": {
+  "trechos": [],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "crorganismos",
+    "sinais": ".",
+    "depois": "omotivopeloq",
+    "espaco": true
    }
   ]
  },
@@ -1314,6 +1890,50 @@
     "texto": "Bebida pH",
     "depois": "refrigerante50cafe30"
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "elapopulacao",
+    "sinais": ".",
+    "depois": "bebidaphrefr"
+   }
+  ]
+ },
+ "2014-reaplicacao-D1-CD3-Q079": {
+  "trechos": [],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "acaoaestacao",
+    "sinais": ".",
+    "depois": "qualeovalord",
+    "espaco": true
+   }
+  ]
+ },
+ "2014-reaplicacao-D1-CD3-Q080": {
+  "trechos": [],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "ificaseunome",
+    "sinais": ".",
+    "depois": "aingestaodes",
+    "espaco": true
+   }
+  ]
+ },
+ "2014-reaplicacao-D1-CD3-Q081": {
+  "trechos": [],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "madeespinhos",
+    "sinais": ".",
+    "depois": "qualregiaofi",
+    "espaco": true
+   }
   ]
  },
  "2014-reaplicacao-D1-CD3-Q082": {
@@ -1348,6 +1968,18 @@
    }
   ]
  },
+ "2014-reaplicacao-D1-CD3-Q084": {
+  "trechos": [],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "ormametalica",
+    "sinais": ".",
+    "depois": "aquantidaded",
+    "espaco": true
+   }
+  ]
+ },
  "2014-reaplicacao-D1-CD3-Q085": {
   "trechos": [
    {
@@ -1361,6 +1993,27 @@
     "antes": "jctreichelplweavergc",
     "texto": "Química geral e reações químicas",
     "depois": "saopaulocengagelearn"
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "oapresentada",
+    "sinais": ".",
+    "depois": "ca2aq2hcocid",
+    "espaco": true
+   }
+  ]
+ },
+ "2014-reaplicacao-D1-CD3-Q086": {
+  "trechos": [],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "oximaa090gml",
+    "sinais": ".",
+    "depois": "noexperiment",
+    "espaco": true
    }
   ]
  },
@@ -1394,6 +2047,39 @@
     "antes": "sa1gmol12gmole16gmol",
     "texto": "Entalpia de\nSubstância Fórmula combustão\nkJ/mol",
     "depois": "acetilenochcid237129"
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "2gmole16gmol",
+    "sinais": ".",
+    "depois": "entalpiadesu",
+    "espaco": true
+   }
+  ]
+ },
+ "2014-reaplicacao-D1-CD3-Q089": {
+  "trechos": [],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "epotassiokcl",
+    "sinais": ").",
+    "depois": "aadicaodoadu",
+    "espaco": true
+   }
+  ]
+ },
+ "2014-reaplicacao-D1-CD3-Q090": {
+  "trechos": [],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "ispermitidas",
+    "sinais": ".",
+    "depois": "paraevitarao",
+    "espaco": true
    }
   ]
  }

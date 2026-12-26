@@ -22,6 +22,28 @@
     "texto": "Concentração de 40K : concentração\n19 Idade aproximada\ndo material proveniente de\ndo material (ano\ndecaimento radioativo",
     "depois": "10011131091326109173"
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "aldoelemento",
+    "sinais": ".",
+    "depois": "atabelaasegu"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "toradioativo",
+    "sinais": ".",
+    "depois": "concentracao",
+    "espaco": true
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "010140211010",
+    "sinais": "",
+    "depois": "umaamostrade",
+    "espaco": true
+   }
   ]
  },
  "2025-reaplicacao-D2-CD7-Q093": {
@@ -30,6 +52,46 @@
    {
     "motivo": "centralizado sem negrito",
     "texto": "Um fragmento de cartaz possui os seguintes dizeres:"
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "linha",
+    "antes": "intesdizeres",
+    "sinais": ":",
+    "depois": "contribuipar",
+    "espaco": true
+   },
+   {
+    "tipo": "linha",
+    "antes": "odaaguaedoar",
+    "sinais": ";",
+    "depois": "melhoraalimp"
+   },
+   {
+    "tipo": "linha",
+    "antes": "adapopulacao",
+    "sinais": ";",
+    "depois": "prolongaavid"
+   },
+   {
+    "tipo": "linha",
+    "antes": "ossanitarios",
+    "sinais": ";",
+    "depois": "geraempregos"
+   },
+   {
+    "tipo": "linha",
+    "antes": "raapopulacao",
+    "sinais": ";",
+    "depois": "contribuipar"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "ciaecologica",
+    "sinais": ".",
+    "depois": "essecartaztr",
+    "espaco": true
    }
   ]
  },
@@ -48,6 +110,29 @@
     "texto": "Compram-se sucatas em geral: alumínio\ncobre, chumbo e metal",
     "depois": "umgrupodeestudantesd"
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "esucatascomo",
+    "sinais": ":",
+    "depois": "compramsesuc",
+    "espaco": true
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "chumboemetal",
+    "sinais": "”",
+    "depois": "umgrupodeest",
+    "espaco": true
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "asasamostras",
+    "sinais": ".",
+    "depois": "osestudantes",
+    "espaco": true
+   }
   ]
  },
  "2025-reaplicacao-D2-CD7-Q095": {
@@ -58,11 +143,53 @@
    }
   ]
  },
+ "2025-reaplicacao-D2-CD7-Q096": {
+  "trechos": [],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "neutralidade",
+    "sinais": ".",
+    "depois": "esseefeitoeg",
+    "espaco": true
+   }
+  ]
+ },
+ "2025-reaplicacao-D2-CD7-Q097": {
+  "trechos": [],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "ntadaaseguir",
+    "sinais": ":",
+    "depois": "chclgcid31cl"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "cid30hcid290",
+    "sinais": "",
+    "depois": "paramaximiza",
+    "espaco": true
+   }
+  ]
+ },
  "2025-reaplicacao-D2-CD7-Q098": {
   "trechos": [
    {
     "tipo": "fonte",
     "texto": "Disponível em: http://paleobio2009.blogspot.com.br. Acesso em: 13 mar. 2013 (adaptado)."
+   }
+  ]
+ },
+ "2025-reaplicacao-D2-CD7-Q099": {
+  "trechos": [],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "arbonoanoite",
+    "sinais": ".",
+    "depois": "esseprocesso",
+    "espaco": true
    }
   ]
  },
@@ -122,6 +249,32 @@
     "texto": "teXto II\nAcidez oceânica afeta corais",
     "depois": "recifesdecoraisnaoes"
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "textoi",
+    "sinais": "",
+    "depois": "asarvoresque"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "emmaisrapido",
+    "sinais": "",
+    "depois": "umestudonort"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "textoii",
+    "sinais": "",
+    "depois": "acidezoceani"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "aafetacorais",
+    "sinais": "",
+    "depois": "recifesdecor"
+   }
   ]
  },
  "2025-reaplicacao-D2-CD7-Q102": {
@@ -149,6 +302,51 @@
     "antes": "ticasesuasaplicacoes",
     "texto": "Rev. Bras. Ciênc. Farm",
     "depois": "n22006adaptadoqualeo"
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "adosnoquadro",
+    "sinais": ".",
+    "depois": "radionuclide",
+    "espaco": true
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "vida13n10min",
+    "sinais": "",
+    "depois": "18f110min64c"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "min18f110min",
+    "sinais": "",
+    "depois": "64cu13h99tc6"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "10min64cu13h",
+    "sinais": "",
+    "depois": "99tc60h124i4"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "cu13h99tc60h",
+    "sinais": "",
+    "depois": "124i42d"
+   }
+  ]
+ },
+ "2025-reaplicacao-D2-CD7-Q103": {
+  "trechos": [],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "osherbivoros",
+    "sinais": ".",
+    "depois": "qualeoproces",
+    "espaco": true
    }
   ]
  },
@@ -221,6 +419,38 @@
     "texto": "T",
     "depois": "10c1atemperaturadoga"
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "linha",
+    "antes": "cecopdadopor",
+    "sinais": ":",
+    "depois": "tcopcid311em"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "omafontefria",
+    "sinais": ".",
+    "depois": "suponhaofunc"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "iaigualat10c",
+    "sinais": ".",
+    "depois": "atemperatura",
+    "espaco": true
+   }
+  ]
+ },
+ "2025-reaplicacao-D2-CD7-Q107": {
+  "trechos": [],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "oup3ecos1609",
+    "sinais": ".",
+    "depois": "avelocidadel"
+   }
   ]
  },
  "2025-reaplicacao-D2-CD7-Q108": {
@@ -247,11 +477,43 @@
    }
   ]
  },
+ "2025-reaplicacao-D2-CD7-Q110": {
+  "trechos": [],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "onsumohumano",
+    "sinais": ".",
+    "depois": "nacorrecaodo",
+    "espaco": true
+   }
+  ]
+ },
+ "2025-reaplicacao-D2-CD7-Q111": {
+  "trechos": [],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "ermatozoides",
+    "sinais": ".",
+    "depois": "qualconseque",
+    "espaco": true
+   }
+  ]
+ },
  "2025-reaplicacao-D2-CD7-Q112": {
   "trechos": [
    {
     "tipo": "fonte",
     "texto": "Disponível em: https://lnls.cnpem.br. Acesso em: 14 out. 2025 (adaptado)."
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "conhecimento",
+    "sinais": ".",
+    "depois": "ofeixedeelet"
    }
   ]
  },
@@ -268,6 +530,30 @@
     "antes": "eitadomedicoramireza",
     "texto": "eLIsA Assay as a Diagnostic tool",
     "depois": "basicsandusesdisponi"
+   }
+  ]
+ },
+ "2025-reaplicacao-D2-CD7-Q114": {
+  "trechos": [],
+  "quebras": [
+   {
+    "tipo": "linha",
+    "antes": "oformadospor",
+    "sinais": ":",
+    "depois": "znszn2aq2e2m"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "orznszn2aq2e",
+    "sinais": "−",
+    "depois": "2mnoaq2nhaq2"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "lgunsminutos",
+    "sinais": ".",
+    "depois": "essefatoocor",
+    "espaco": true
    }
   ]
  },
@@ -303,6 +589,92 @@
     "antes": "ensao220vcorrente95a",
     "texto": "Disjuntor",
     "depois": "120aapotenciadeapoio"
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "sinformacoes",
+    "sinais": ":",
+    "depois": "volumedorese",
+    "espaco": true
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "0wtensao220v",
+    "sinais": "",
+    "depois": "corrente95ad"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "vcorrente95a",
+    "sinais": "",
+    "depois": "disjuntor120"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "isjuntor120a",
+    "sinais": "",
+    "depois": "apotenciadea",
+    "espaco": true
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "alentea1kgl1",
+    "sinais": ".",
+    "depois": "comoreservat",
+    "espaco": true
+   }
+  ]
+ },
+ "2025-reaplicacao-D2-CD7-Q116": {
+  "trechos": [],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "ormeaequacao",
+    "sinais": ":",
+    "depois": "dadosdensida"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "arose342gmol",
+    "sinais": ".",
+    "depois": "foirealizado",
+    "espaco": true
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "tanolfoide85",
+    "sinais": "%.",
+    "depois": "aquantidaded",
+    "espaco": true
+   }
+  ]
+ },
+ "2025-reaplicacao-D2-CD7-Q117": {
+  "trechos": [],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "afoiiguala40",
+    "sinais": ".",
+    "depois": "2sogcid31ogc",
+    "espaco": true
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "1ogcid302sog",
+    "sinais": ")",
+    "depois": "sogcid31holc",
+    "espaco": true
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "olcid30hsoaq",
+    "sinais": ")",
+    "depois": "hsoaq2hcid31",
+    "espaco": true
    }
   ]
  },
@@ -387,6 +759,20 @@
     "texto": "R",
     "depois": "pemohmeiguala"
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "seriecomoled",
+    "sinais": ".",
+    "depois": "ograficoapre"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "sticadeumled",
+    "sinais": ".",
+    "depois": "ovalordaresi"
+   }
   ]
  },
  "2025-reaplicacao-D2-CD7-Q122": {
@@ -406,6 +792,39 @@
     "antes": "",
     "texto": "Como funcionam os relógios de quartzo",
     "depois": "nagrandemaioriadosre"
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "iosdequartzo",
+    "sinais": "",
+    "depois": "nagrandemaio",
+    "espaco": true
+   }
+  ]
+ },
+ "2025-reaplicacao-D2-CD7-Q123": {
+  "trechos": [],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "doede215kcal",
+    "sinais": ".",
+    "depois": "hgclg2hclgpa"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "alhgclg2hclg",
+    "sinais": ")",
+    "depois": "paracalcular"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "rodutoobtido",
+    "sinais": ".",
+    "depois": "essesdadossa",
+    "espaco": true
    }
   ]
  },
@@ -434,6 +853,27 @@
     "antes": "a2065a3140a4100a5010",
     "texto": "Instrução Normativa n. 62",
     "depois": "de29dedezembrode2011"
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "equivalema1d",
+    "sinais": ".",
+    "depois": "foramavaliad"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "adosnatabela",
+    "sinais": ".",
+    "depois": "amostravolum",
+    "espaco": true
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "stravolumeml",
+    "sinais": ")",
+    "depois": "a1090a2065a3"
    }
   ]
  },
@@ -493,6 +933,14 @@
     "texto": "taxa de taxa de taxa de\nmortalidade imigração emigração",
     "depois": "10001002004002007009"
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "sombriodaluz",
+    "sinais": "",
+    "depois": "apoluicaolum"
+   }
   ]
  },
  "2025-reaplicacao-D2-CD7-Q127": {
@@ -508,6 +956,18 @@
     "antes": "raareplicacaodovirus",
     "texto": "Pesquisa Fapesp",
     "depois": "n188out2011adaptadoo"
+   }
+  ]
+ },
+ "2025-reaplicacao-D2-CD7-Q128": {
+  "trechos": [],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "depredadores",
+    "sinais": ".",
+    "depois": "essarapidamu",
+    "espaco": true
    }
   ]
  },
@@ -548,6 +1008,15 @@
     "texto": "t",
     "depois": ""
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "lumedeaguaet",
+    "sinais": ".",
+    "depois": "quantotempol",
+    "espaco": true
+   }
   ]
  },
  "2025-reaplicacao-D2-CD7-Q130": {
@@ -555,6 +1024,14 @@
    {
     "tipo": "fonte",
     "texto": "Disponível em: https://energiainteligenteufjf.com.br. Acesso em: 5 mar. 2024 (adaptado)."
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "idadeproxima",
+    "sinais": ".",
+    "depois": "noreatorocor"
    }
   ]
  },
@@ -580,6 +1057,18 @@
     "antes": "aoeusoemsaudepublica",
     "texto": "Rev. Bras. Pl. Med",
     "depois": "n32015adaptado"
+   }
+  ]
+ },
+ "2025-reaplicacao-D2-CD7-Q133": {
+  "trechos": [],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "nvertebrados",
+    "sinais": ".",
+    "depois": "arelacaoecol",
+    "espaco": true
    }
   ]
  },
@@ -626,6 +1115,106 @@
     "texto": "tempo dispendido para encontrar o alimento (em segundo\nLinhagem\nDia 1 Dia 2 Dia 3 Dia 4 Dia 5 Dia 6 Dia 7 Dia 21",
     "depois": "18975573229282627292"
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "ia6dia7dia21",
+    "sinais": "",
+    "depois": "189755732292"
+   }
+  ]
+ },
+ "2025-reaplicacao-D2-CD7-Q136": {
+  "trechos": [],
+  "quebras": [
+   {
+    "tipo": "linha",
+    "antes": "tasdimensoes",
+    "sinais": ":",
+    "depois": "caixa18cm8cm"
+   },
+   {
+    "tipo": "linha",
+    "antes": "a18cm8cm25cm",
+    "sinais": ";",
+    "depois": "caixa213cm13"
+   },
+   {
+    "tipo": "linha",
+    "antes": "13cm13cm20cm",
+    "sinais": ";",
+    "depois": "caixa310cm10"
+   },
+   {
+    "tipo": "linha",
+    "antes": "10cm10cm20cm",
+    "sinais": ";",
+    "depois": "caixa410cm10"
+   },
+   {
+    "tipo": "linha",
+    "antes": "10cm10cm25cm",
+    "sinais": ";",
+    "depois": "caixa513cm13"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "13cm13cm25cm",
+    "sinais": ".",
+    "depois": "acaixaaseres",
+    "espaco": true
+   }
+  ]
+ },
+ "2025-reaplicacao-D2-CD7-Q137": {
+  "trechos": [],
+  "quebras": [
+   {
+    "tipo": "linha",
+    "antes": "sdeespessura",
+    "sinais": ":",
+    "depois": "tipoi197mmti",
+    "espaco": true
+   },
+   {
+    "tipo": "linha",
+    "antes": "ratipoi197mm",
+    "sinais": ";",
+    "depois": "tipoii210mmt"
+   },
+   {
+    "tipo": "linha",
+    "antes": "mtipoii210mm",
+    "sinais": ";",
+    "depois": "tipoiii1098m"
+   },
+   {
+    "tipo": "linha",
+    "antes": "ipoiii1098mm",
+    "sinais": ";",
+    "depois": "tipoiv206mmt"
+   },
+   {
+    "tipo": "linha",
+    "antes": "mtipoiv206mm",
+    "sinais": ";",
+    "depois": "tipov2025mmc"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "mtipov2025mm",
+    "sinais": ".",
+    "depois": "comonenhumdo",
+    "espaco": true
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "proximade2mm",
+    "sinais": ".",
+    "depois": "nessascondic",
+    "espaco": true
+   }
   ]
  },
  "2025-reaplicacao-D2-CD7-Q138": {
@@ -649,6 +1238,33 @@
     "texto": "t",
     "depois": "semanasambososrebanh"
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "adonografico",
+    "sinais": ".",
+    "depois": "paracomparar"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "r2nessaordem",
+    "sinais": ".",
+    "depois": "ovalordessar",
+    "espaco": true
+   }
+  ]
+ },
+ "2025-reaplicacao-D2-CD7-Q139": {
+  "trechos": [],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "sdebacterias",
+    "sinais": ".",
+    "depois": "emnotacaocie",
+    "espaco": true
+   }
   ]
  },
  "2025-reaplicacao-D2-CD7-Q140": {
@@ -656,6 +1272,57 @@
    {
     "tipo": "fonte",
     "texto": "Disponível em: www.matematica.br. Acesso em: 24 ago. 2014 (adaptado)."
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "equivalentes",
+    "sinais": ".",
+    "depois": "assimarepres"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "losegipciose",
+    "sinais": ":",
+    "depois": "120231104210",
+    "espaco": true
+   }
+  ]
+ },
+ "2025-reaplicacao-D2-CD7-Q141": {
+  "trechos": [],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "0televisores",
+    "sinais": ".",
+    "depois": "agerenciadal"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "nteplanejado",
+    "sinais": ".",
+    "depois": "ovaloremreal",
+    "espaco": true
+   }
+  ]
+ },
+ "2025-reaplicacao-D2-CD7-Q142": {
+  "trechos": [],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "acontaede100",
+    "sinais": "%.",
+    "depois": "umafamiliaem"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "caodeconsumo",
+    "sinais": ".",
+    "depois": "qualeovalora",
+    "espaco": true
    }
   ]
  },
@@ -681,6 +1348,42 @@
    }
   ]
  },
+ "2025-reaplicacao-D2-CD7-Q144": {
+  "trechos": [],
+  "quebras": [
+   {
+    "tipo": "linha",
+    "antes": "doconcluidos",
+    "sinais": ".",
+    "depois": "5preocupadoc"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "horasdiarias",
+    "sinais": ".",
+    "depois": "paraconcluir",
+    "espaco": true
+   }
+  ]
+ },
+ "2025-reaplicacao-D2-CD7-Q145": {
+  "trechos": [],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "remretiradas",
+    "sinais": ".",
+    "depois": "ogerentedess"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "asuperiora50",
+    "sinais": "%.",
+    "depois": "qualeaquanti",
+    "espaco": true
+   }
+  ]
+ },
  "2025-reaplicacao-D2-CD7-Q146": {
   "trechos": [],
   "duvidas": [
@@ -695,6 +1398,73 @@
     "antes": "ceparamantaasfaltica",
     "texto": "Recursos Manta\nMaquinário (R$) Nota 1 Nota 2 Nota 3\nHumanos (R$) Asfáltica (R",
     "depois": "empresa1100000010550"
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "linha",
+    "antes": "adopregaosao",
+    "sinais": ":",
+    "depois": "lancesaprese",
+    "espaco": true
+   },
+   {
+    "tipo": "linha",
+    "antes": "ofimdopregao",
+    "sinais": ";",
+    "depois": "paraaprestac"
+   },
+   {
+    "tipo": "linha",
+    "antes": "plosder50000",
+    "sinais": ";",
+    "depois": "paracadamoda"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "emseuslances",
+    "sinais": ".",
+    "depois": "aempresacuja",
+    "espaco": true
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "aoosservicos",
+    "sinais": ".",
+    "depois": "nodiadoprega"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "ntaasfaltica",
+    "sinais": ".",
+    "depois": "recursosmant",
+    "espaco": true
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "srasfalticar",
+    "sinais": "$)",
+    "depois": "empresa11000",
+    "espaco": true
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "000097000008",
+    "sinais": "?",
+    "depois": "empresa31150"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "006110000010",
+    "sinais": "",
+    "depois": "empresa41200"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "olicitatorio",
+    "sinais": ".",
+    "depois": "ovalordolanc",
+    "espaco": true
    }
   ]
  },
@@ -779,6 +1549,96 @@
     "texto": "Q",
     "depois": "oobjetivodessesexper"
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "linha",
+    "antes": "esresultados",
+    "sinais": ":",
+    "depois": "regiao1q0kgh"
+   },
+   {
+    "tipo": "linha",
+    "antes": "toup1000kgha",
+    "sinais": ";",
+    "depois": "regiao2q100k"
+   },
+   {
+    "tipo": "linha",
+    "antes": "toup6000kgha",
+    "sinais": ";",
+    "depois": "regiao3q200k"
+   },
+   {
+    "tipo": "linha",
+    "antes": "toup9000kgha",
+    "sinais": ";",
+    "depois": "regiao4q500k"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "toup6000kgha",
+    "sinais": ".",
+    "depois": "aprodutivida",
+    "espaco": true
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "oducaomaxima",
+    "sinais": ".",
+    "depois": "qualdevesera",
+    "espaco": true
+   }
+  ]
+ },
+ "2025-reaplicacao-D2-CD7-Q148": {
+  "trechos": [],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "formeafigura",
+    "sinais": ".",
+    "depois": "apartirdeuma"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "suradesejada",
+    "sinais": ".",
+    "depois": "asespessuras",
+    "espaco": true
+   }
+  ]
+ },
+ "2025-reaplicacao-D2-CD7-Q149": {
+  "trechos": [],
+  "quebras": [
+   {
+    "tipo": "linha",
+    "antes": "nsdiferentes",
+    "sinais": ":",
+    "depois": "tipoir30000p",
+    "espaco": true
+   },
+   {
+    "tipo": "linha",
+    "antes": "ode100metros",
+    "sinais": ";",
+    "depois": "tipoiir44000"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "ode150metros",
+    "sinais": ".",
+    "depois": "essepropriet",
+    "espaco": true
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "aramefarpado",
+    "sinais": ".",
+    "depois": "paraissoelec",
+    "espaco": true
+   }
   ]
  },
  "2025-reaplicacao-D2-CD7-Q150": {
@@ -796,6 +1656,58 @@
     "texto": "unidades vendidas\nProduto\nAbril Maio Junho",
     "depois": "i8090100ii190170150o"
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "rilmaiojunho",
+    "sinais": "",
+    "depois": "i8090100ii19"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "unhoi8090100",
+    "sinais": "",
+    "depois": "ii190170150o"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "0ii190170150",
+    "sinais": "",
+    "depois": "ogerentedeci",
+    "espaco": true
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "adoprodutoii",
+    "sinais": ".",
+    "depois": "considereque"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "tadonoquadro",
+    "sinais": ".",
+    "depois": "emqualmesopr",
+    "espaco": true
+   }
+  ]
+ },
+ "2025-reaplicacao-D2-CD7-Q151": {
+  "trechos": [],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "etroquadrado",
+    "sinais": ".",
+    "depois": "utilize3como"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "ximacaoparap",
+    "sinais": ".",
+    "depois": "oreservatori",
+    "espaco": true
+   }
   ]
  },
  "2025-reaplicacao-D2-CD7-Q152": {
@@ -806,6 +1718,14 @@
     "antes": "posicionadanovertice",
     "texto": "V",
     "depois": "onumerototaldedesloc"
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "danoverticev",
+    "sinais": ".",
+    "depois": "onumerototal"
    }
   ]
  },
@@ -824,6 +1744,33 @@
     "texto": "Mês Precipitação pluviométrica (mm",
     "depois": "janeiro237fevereiro2"
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "ongode30anos",
+    "sinais": ".",
+    "depois": "mesprecipita",
+    "espaco": true
+   }
+  ]
+ },
+ "2025-reaplicacao-D2-CD7-Q154": {
+  "trechos": [],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "erade42897km",
+    "sinais": ".",
+    "depois": "curiososeufi"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "corretamente",
+    "sinais": ".",
+    "depois": "arespostadej",
+    "espaco": true
+   }
   ]
  },
  "2025-reaplicacao-D2-CD7-Q155": {
@@ -840,6 +1787,52 @@
     "antes": "alnosanosde2015e2017",
     "texto": "Anos iniciais do Anos finais do\nensino fundamental ensino fundamental\nescola\nIdeb Meta Ideb Meta\n2015 2017 2017 2015 2017 2017",
     "depois": "i575960404545ii51545"
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "sde2015e2017",
+    "sinais": ".",
+    "depois": "anosiniciais",
+    "espaco": true
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "estabelecido",
+    "sinais": ".",
+    "depois": "aescolaqueau",
+    "espaco": true
+   }
+  ]
+ },
+ "2025-reaplicacao-D2-CD7-Q156": {
+  "trechos": [],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "rasduasvezes",
+    "sinais": ".",
+    "depois": "aprobabilida",
+    "espaco": true
+   }
+  ]
+ },
+ "2025-reaplicacao-D2-CD7-Q157": {
+  "trechos": [],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "iasdelocacao",
+    "sinais": ".",
+    "depois": "essalocadora"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "tivoaoseguro",
+    "sinais": ".",
+    "depois": "qualeovalort",
+    "espaco": true
    }
   ]
  },
@@ -862,6 +1855,63 @@
     "antes": "seemdeterminadadieta",
     "texto": "Informação nutricional (porção de 60 g",
     "depois": "vdcid115cid258cid367"
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "rminadadieta",
+    "sinais": ".",
+    "depois": "informacaonu",
+    "espaco": true
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "lporcaode60g",
+    "sinais": ")",
+    "depois": "vdcid115cid2"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "orcaode60gvd",
+    "sinais": ".",
+    "depois": "cid115cid258"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "sdiariamente",
+    "sinais": ".",
+    "depois": "asquantidade",
+    "espaco": true
+   }
+  ]
+ },
+ "2025-reaplicacao-D2-CD7-Q159": {
+  "trechos": [],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "50eumader100",
+    "sinais": ".",
+    "depois": "pauladesejap"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "omduasmoedas",
+    "sinais": ".",
+    "depois": "qualeaprobab",
+    "espaco": true
+   }
+  ]
+ },
+ "2025-reaplicacao-D2-CD7-Q160": {
+  "trechos": [],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "funcionarios",
+    "sinais": ".",
+    "depois": "amediadesala"
    }
   ]
  },
@@ -947,6 +1997,15 @@
     "texto": "I = I",
     "depois": "124"
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "or1aogerador",
+    "sinais": ".",
+    "depois": "asintensidad",
+    "espaco": true
+   }
   ]
  },
  "2025-reaplicacao-D2-CD7-Q162": {
@@ -993,6 +2052,44 @@
     "antes": "144d2funcionario5152",
     "texto": "d",
     "depois": "2paraafabricaproduzi"
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "sabasabertas",
+    "sinais": ".",
+    "depois": "emumareuniao"
+   },
+   {
+    "tipo": "linha",
+    "antes": "rodecadapote",
+    "sinais": ".",
+    "depois": "funcionario1"
+   },
+   {
+    "tipo": "linha",
+    "antes": "ionario180d2",
+    "sinais": ".",
+    "depois": "funcionario2"
+   },
+   {
+    "tipo": "linha",
+    "antes": "onario2104d2",
+    "sinais": ".",
+    "depois": "funcionario3"
+   },
+   {
+    "tipo": "linha",
+    "antes": "onario3128d2",
+    "sinais": ".",
+    "depois": "funcionario4"
+   },
+   {
+    "tipo": "linha",
+    "antes": "onario4144d2",
+    "sinais": ".",
+    "depois": "funcionario5"
    }
   ]
  },
@@ -1041,6 +2138,53 @@
     "texto": "r",
     "depois": "omestredeobrasdevera"
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "linha",
+    "antes": "dosquesairam",
+    "sinais": ".",
+    "depois": "opcaoicontra",
+    "espaco": true
+   },
+   {
+    "tipo": "linha",
+    "antes": "entoiguala2r",
+    "sinais": ".",
+    "depois": "opcaoiicontr"
+   },
+   {
+    "tipo": "linha",
+    "antes": "ntoiguala22r",
+    "sinais": ".",
+    "depois": "opcaoiiicont"
+   },
+   {
+    "tipo": "linha",
+    "antes": "ntoiguala15r",
+    "sinais": ".",
+    "depois": "opcaoivcontr"
+   },
+   {
+    "tipo": "linha",
+    "antes": "ntoiguala15r",
+    "sinais": ".",
+    "depois": "opcaovcontra"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "entoiguala2r",
+    "sinais": ".",
+    "depois": "omestredeobr",
+    "espaco": true
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "rofissionais",
+    "sinais": ".",
+    "depois": "nessascondic",
+    "espaco": true
+   }
   ]
  },
  "2025-reaplicacao-D2-CD7-Q164": {
@@ -1067,6 +2211,46 @@
     "antes": "orias1e22e32e42e52e6",
     "texto": "Distância (m",
     "depois": "200100400200200segui"
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "dadesdelojas",
+    "sinais": ".",
+    "depois": "aoescolherum"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "caodetrajeto",
+    "sinais": ":",
+    "depois": "1osigaemfren"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "segundasaida",
+    "sinais": ";",
+    "depois": "2osigaemfren"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "segundasaida",
+    "sinais": ";",
+    "depois": "3osigaemfren"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "destinofinal",
+    "sinais": ".",
+    "depois": "asrotatorias",
+    "espaco": true
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "adronoquadro",
+    "sinais": ".",
+    "depois": "rotatorias1e",
+    "espaco": true
    }
   ]
  },
@@ -1130,6 +2314,32 @@
     "antes": "amm5042m5037m4230m37",
     "texto": "M",
     "depois": "30emumacidadedessepa"
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "nvestimentoi",
+    "sinais": "",
+    "depois": "iiiiiivvidad"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "estimentoiii",
+    "sinais": "",
+    "depois": "iiiivvidadem"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "imentoiiiiii",
+    "sinais": "",
+    "depois": "ivvidademedi"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "entoiiiiiiiv",
+    "sinais": "",
+    "depois": "vidademediad"
    }
   ]
  },
@@ -1230,6 +2440,64 @@
     "texto": "n",
     "depois": ""
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "eramdesconto",
+    "sinais": ".",
+    "depois": "considerevov",
+    "espaco": true
+   }
+  ]
+ },
+ "2025-reaplicacao-D2-CD7-Q167": {
+  "trechos": [],
+  "quebras": [
+   {
+    "tipo": "linha",
+    "antes": "profundidade",
+    "sinais": ":",
+    "depois": "iprismatrian",
+    "espaco": true
+   },
+   {
+    "tipo": "linha",
+    "antes": "isa5m12me13m",
+    "sinais": ";",
+    "depois": "iiprismatria"
+   },
+   {
+    "tipo": "linha",
+    "antes": "aseiguala10m",
+    "sinais": ";",
+    "depois": "iiiprismaqua"
+   },
+   {
+    "tipo": "linha",
+    "antes": "baseiguala6m",
+    "sinais": ";",
+    "depois": "ivprismahexa"
+   },
+   {
+    "tipo": "linha",
+    "antes": "baseiguala6m",
+    "sinais": ";",
+    "depois": "vcilindrocir"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "baseiguala5m",
+    "sinais": ".",
+    "depois": "oempresarioe",
+    "espaco": true
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "emenorvolume",
+    "sinais": ".",
+    "depois": "use17comoval"
+   }
   ]
  },
  "2025-reaplicacao-D2-CD7-Q168": {
@@ -1246,6 +2514,38 @@
     "antes": "scimentodessasvendas",
     "texto": "Quantidade de ventiladores vendidos na 1ª semana de verão",
     "depois": "deacordocomaretadete"
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "ventiladores",
+    "sinais": ".",
+    "depois": "ograficoapre"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "dessasvendas",
+    "sinais": ".",
+    "depois": "quantidadede"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "emanadeverao",
+    "sinais": "",
+    "depois": "deacordocoma"
+   }
+  ]
+ },
+ "2025-reaplicacao-D2-CD7-Q169": {
+  "trechos": [],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "ucoproduzido",
+    "sinais": ".",
+    "depois": "qualeaquanti",
+    "espaco": true
    }
   ]
  },
@@ -1269,6 +2569,15 @@
     "texto": "Investimentos no sistema Nacional\nde transplantes (2007-2012",
     "depois": "disponivelemhttpport"
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "nesseperiodo",
+    "sinais": ".",
+    "depois": "investimento",
+    "espaco": true
+   }
   ]
  },
  "2025-reaplicacao-D2-CD7-Q171": {
@@ -1276,6 +2585,46 @@
    {
     "tipo": "versos",
     "texto": "• I: contém 0,6 L de tinta e custa R$ 18,00;\n• II: contém 0,8 L de tinta e custa R$ 23,00;\n• III: contém 1,0 L de tinta e custa R$ 29,00;\n• IV: contém 3,0 L de tinta e custa R$ 85,00;\n• V: contém 5,0 L de tinta e custa R$ 150,00."
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "linha",
+    "antes": "sdisponiveis",
+    "sinais": ":",
+    "depois": "icontem06lde",
+    "espaco": true
+   },
+   {
+    "tipo": "linha",
+    "antes": "aecustar1800",
+    "sinais": ";",
+    "depois": "iicontem08ld"
+   },
+   {
+    "tipo": "linha",
+    "antes": "aecustar2300",
+    "sinais": ";",
+    "depois": "iiicontem10l"
+   },
+   {
+    "tipo": "linha",
+    "antes": "aecustar2900",
+    "sinais": ";",
+    "depois": "ivcontem30ld"
+   },
+   {
+    "tipo": "linha",
+    "antes": "aecustar8500",
+    "sinais": ";",
+    "depois": "vcontem50lde"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "ecustar15000",
+    "sinais": ".",
+    "depois": "paraatingirs",
+    "espaco": true
    }
   ]
  },
@@ -1347,6 +2696,45 @@
     "antes": "aticay002x2016xcomxe",
     "texto": "y",
     "depois": "emmetroamenordistanc"
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "sdecadaposte",
+    "sinais": ".",
+    "depois": "considerando"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "omxeyemmetro",
+    "sinais": ".",
+    "depois": "amenordistan",
+    "espaco": true
+   }
+  ]
+ },
+ "2025-reaplicacao-D2-CD7-Q173": {
+  "trechos": [],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "etroquadrado",
+    "sinais": ".",
+    "depois": "aunidadedeme",
+    "espaco": true
+   }
+  ]
+ },
+ "2025-reaplicacao-D2-CD7-Q174": {
+  "trechos": [],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "ndoaescala41",
+    "sinais": ".",
+    "depois": "emrelacaoaes",
+    "espaco": true
    }
   ]
  },
@@ -1450,6 +2838,53 @@
     "texto": "V",
     "depois": "cid2950t"
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "bastecimento",
+    "sinais": ".",
+    "depois": "aposserajust",
+    "espaco": true
+   }
+  ]
+ },
+ "2025-reaplicacao-D2-CD7-Q176": {
+  "trechos": [],
+  "quebras": [
+   {
+    "tipo": "linha",
+    "antes": "uintesregras",
+    "sinais": ":",
+    "depois": "ostresprimei",
+    "espaco": true
+   },
+   {
+    "tipo": "linha",
+    "antes": "e9nessaordem",
+    "sinais": ");",
+    "depois": "digitosnaspo"
+   },
+   {
+    "tipo": "linha",
+    "antes": "alores456ou7",
+    "sinais": ";",
+    "depois": "digitosnaspo"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "garismode0a9",
+    "sinais": ".",
+    "depois": "oultimodigit",
+    "espaco": true
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "ozeprimeiros",
+    "sinais": ".",
+    "depois": "quantosdifer",
+    "espaco": true
+   }
   ]
  },
  "2025-reaplicacao-D2-CD7-Q177": {
@@ -1466,6 +2901,33 @@
     "antes": "dedepecasemcadacaixa",
     "texto": "tipo tamanho das peças (cm) Preço da caixa (R$) Quantidade de peças por caixa",
     "depois": "1404060022808070005o"
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "ecasporcaixa",
+    "sinais": "",
+    "depois": "140406002280"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "ixa140406002",
+    "sinais": "",
+    "depois": "2808070005oc"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "022808070005",
+    "sinais": "",
+    "depois": "oconstrutorp",
+    "espaco": true
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "oopisodasala",
+    "sinais": ".",
+    "depois": "paragarantir"
    }
   ]
  },
@@ -1552,6 +3014,18 @@
    }
   ]
  },
+ "2025-reaplicacao-D2-CD7-Q179": {
+  "trechos": [],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "rtransferido",
+    "sinais": ".",
+    "depois": "qualpercentu",
+    "espaco": true
+   }
+  ]
+ },
  "2025-reaplicacao-D2-CD7-Q180": {
   "trechos": [],
   "enfases": [
@@ -1566,6 +3040,20 @@
     "antes": "manhoa4qualeovalorde",
     "texto": "k",
     "depois": ""
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "linha",
+    "antes": "folhaeiguala",
+    "sinais": ".",
+    "depois": "2considereka"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "olhaeiguala2",
+    "sinais": "",
+    "depois": "considerekar"
    }
   ]
  }

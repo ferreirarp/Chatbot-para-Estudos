@@ -29,6 +29,14 @@
     "texto": "homeless",
     "depois": "notextoreferesea"
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "ommodatethem",
+    "sinais": ".",
+    "depois": "butdoniecesa"
+   }
   ]
  },
  "2018-regular-D1-CD1-Q002-ingles": {
@@ -56,6 +64,62 @@
     "antes": "bbkachruynelsoncleds",
     "texto": "The Handbook of World Englishes",
     "depois": "singaporeblackwell20"
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "verso",
+    "antes": "lishtheysaid",
+    "sinais": ",",
+    "depois": "englishisnot"
+   },
+   {
+    "tipo": "verso",
+    "antes": "mothertongue",
+    "sinais": "...",
+    "depois": "thelanguagei"
+   },
+   {
+    "tipo": "verso",
+    "antes": "nguageispeak",
+    "sinais": "",
+    "depois": "becomesminei"
+   },
+   {
+    "tipo": "verso",
+    "antes": "itsqueerness",
+    "sinais": "",
+    "depois": "allmineminea"
+   },
+   {
+    "tipo": "verso",
+    "antes": "fenglishhalf",
+    "sinais": "",
+    "depois": "indianfunnyp"
+   },
+   {
+    "tipo": "verso",
+    "antes": "utitishonest",
+    "sinais": ",",
+    "depois": "itisashumana"
+   },
+   {
+    "tipo": "verso",
+    "antes": "anasiamhuman",
+    "sinais": "...",
+    "depois": "itvoicesmyjo"
+   },
+   {
+    "tipo": "verso",
+    "antes": "mylongingsmy",
+    "sinais": "",
+    "depois": "hopeskamalad"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "gingsmyhopes",
+    "sinais": "...",
+    "depois": "kamaladas196"
    }
   ]
  },
@@ -140,6 +204,51 @@
     "texto": "1984",
     "depois": "descreveosperigosdeu"
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "1984excerpt",
+    "sinais": ")",
+    "depois": "isityouropin",
+    "espaco": true
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "illhappening",
+    "sinais": "?’",
+    "depois": "nothenwhered"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "lhappeningno",
+    "sinais": ".’",
+    "depois": "thenwheredoe"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "existifatall",
+    "sinais": "?’",
+    "depois": "inrecordsiti"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "swrittendown",
+    "sinais": ".’",
+    "depois": "inrecordsand"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "inrecordsand",
+    "sinais": "—?’",
+    "depois": "inthemindinh"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "umanmemories",
+    "sinais": ".’",
+    "depois": "inmemoryvery"
+   }
   ]
  },
  "2018-regular-D1-CD1-Q001-espanhol": {
@@ -194,6 +303,21 @@
     "texto": "limpia",
     "depois": "essaexpressaoindicaq"
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "elosen19dias",
+    "sinais": "",
+    "depois": "unrascacielo",
+    "espaco": true
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "dadsentencia",
+    "sinais": ".",
+    "depois": "escomomontar"
+   }
   ]
  },
  "2018-regular-D1-CD1-Q003-espanhol": {
@@ -232,6 +356,39 @@
     "texto": "X Solidaria",
     "depois": "porquealmarcarlahace"
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "laxsolidaria",
+    "sinais": "?",
+    "depois": "laxsolidaria",
+    "espaco": true
+   },
+   {
+    "tipo": "linha",
+    "antes": "laxsolidaria",
+    "sinais": ":",
+    "depois": "porquealmarc"
+   },
+   {
+    "tipo": "linha",
+    "antes": "alizanlasong",
+    "sinais": ".",
+    "depois": "porquesebene"
+   },
+   {
+    "tipo": "linha",
+    "antes": "nomicoparati",
+    "sinais": ".",
+    "depois": "porquenomarc"
+   },
+   {
+    "tipo": "linha",
+    "antes": "tusimpuestos",
+    "sinais": ".",
+    "depois": "porquemarcan"
+   }
   ]
  },
  "2018-regular-D1-CD1-Q004-espanhol": {
@@ -251,6 +408,27 @@
     "antes": "",
     "texto": "Cómo gestionar la diversidad lingüística en el aula",
     "depois": "elaprendizajedeidiom"
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "ticaenelaula",
+    "sinais": "?",
+    "depois": "elaprendizaj",
+    "espaco": true
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "cesportugues",
+    "sinais": "...).",
+    "depois": "lametodologi"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "icaycultural",
+    "sinais": ".",
+    "depois": "poresolavjor"
    }
   ]
  },
@@ -300,6 +478,81 @@
     "texto": "Los hijos de los días",
     "depois": "buenosairessiglovein"
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "mayo",
+    "sinais": "",
+    "depois": "15quemananan"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "onombredehoy",
+    "sinais": "",
+    "depois": "enelano2011m",
+    "espaco": true
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "adesdeespana",
+    "sinais": ".",
+    "depois": "ylaindignaci"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "ronenelmundo",
+    "sinais": ":",
+    "depois": "nosdijeronal"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "yaquiestamos",
+    "sinais": ".",
+    "depois": "apagalateley"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "iendelacalle",
+    "sinais": ".",
+    "depois": "lallamancris"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "peroesestafa",
+    "sinais": ".",
+    "depois": "nofaltadiner"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "branladrones",
+    "sinais": ".",
+    "depois": "losmercadosg"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "nyonolosvote",
+    "sinais": ".",
+    "depois": "ellostomande"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "ssinnosotros",
+    "sinais": ".",
+    "depois": "sealquilaesc"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "avoeconomico",
+    "sinais": ".",
+    "depois": "estoybuscand"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "enloshavisto",
+    "sinais": "?",
+    "depois": "sinonosdejan"
+   }
   ]
  },
  "2018-regular-D1-CD1-Q006": {
@@ -307,6 +560,26 @@
    {
     "tipo": "fonte",
     "texto": "Disponível em: https://nacoesunidas.org. Acesso em: 3 abr. 2018 (adaptado)."
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "udreyazoulay",
+    "sinais": ".",
+    "depois": "aofinaldaseg"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "sdisseaudrey",
+    "sinais": ".",
+    "depois": "centenasdemi"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "dooprogresso",
+    "sinais": ".”",
+    "depois": "segundoelaes"
    }
   ]
  },
@@ -331,6 +604,32 @@
     "antes": "itorosagfamigeradoin",
     "texto": "Primeiras estórias",
     "depois": "riodejaneironovafron"
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "linha",
+    "antes": "famigerado",
+    "sinais": "[...]",
+    "depois": "famigeradoei"
+   },
+   {
+    "tipo": "linha",
+    "antes": "nomedeofensa",
+    "sinais": "?",
+    "depois": "viltanenhuma"
+   },
+   {
+    "tipo": "linha",
+    "antes": "deoutrosusos",
+    "sinais": "...",
+    "depois": "poiseoqueequ"
+   },
+   {
+    "tipo": "linha",
+    "antes": "mdiadesemana",
+    "sinais": "?",
+    "depois": "famigeradobe"
    }
   ]
  },
@@ -373,6 +672,14 @@
     "antes": "meentregoasvezescuti",
     "texto": "Negroesia",
     "depois": "belohorizontemazza20"
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "rtadeservico",
+    "sinais": "",
+    "depois": "asvezesfacoq"
    }
   ]
  },
@@ -450,6 +757,14 @@
     "texto": "app",
     "depois": "sincronizaumaudioque"
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "emseucelular",
+    "sinais": ".",
+    "depois": "oprogramafoi"
+   }
   ]
  },
  "2018-regular-D1-CD1-Q013": {
@@ -490,6 +805,14 @@
     "texto": "RBCE",
     "depois": "n2jan2001adaptadoose"
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "textoii",
+    "sinais": "",
+    "depois": "imaginemosum"
+   }
   ]
  },
  "2018-regular-D1-CD1-Q014": {
@@ -519,6 +842,20 @@
     "texto": "miss",
     "depois": ""
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "stupronopais",
+    "sinais": ".",
+    "depois": "nolugardasme"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "rajesdebanho",
+    "sinais": ".",
+    "depois": "otompolitico"
+   }
   ]
  },
  "2018-regular-D1-CD1-Q015": {
@@ -545,6 +882,15 @@
     "texto": "Poesia (im)popular brasileira",
     "depois": "saobernardodocampola"
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "dia2010",
+    "sinais": "",
+    "depois": "eprecisonaob",
+    "espaco": true
+   }
   ]
  },
  "2018-regular-D1-CD1-Q016": {
@@ -561,6 +907,20 @@
     "texto": "Vertigens",
     "depois": "obrareunidariodejane"
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "aosolexplode",
+    "sinais": ".",
+    "depois": "elaestavadep"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "remorsosvive",
+    "sinais": ".",
+    "depois": "suasombrasom"
+   }
   ]
  },
  "2018-regular-D1-CD1-Q017": {
@@ -576,6 +936,14 @@
     "antes": "freirercomecardenovo",
     "texto": "O Estado de S. Paulo",
     "depois": "24nov2006nessefragme"
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "oqueeialinha",
+    "sinais": ".",
+    "depois": "averdadeeque"
    }
   ]
  },
@@ -603,6 +971,26 @@
     "texto": "O Globo",
     "depois": "21jun2015entreasestr"
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "eumafigueira",
+    "sinais": ".",
+    "depois": "vocetreinapa"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "dafrustracao",
+    "sinais": ".",
+    "depois": "ouniversonun"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "eescutavozes",
+    "sinais": ".",
+    "depois": "nodiaemquevo"
+   }
   ]
  },
  "2018-regular-D1-CD1-Q019": {
@@ -627,6 +1015,14 @@
     "texto": "Amora",
     "depois": "portoalegrenaoeditor"
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "perandootiro",
+    "sinais": "[...]",
+    "depois": "penseinanatu"
+   }
   ]
  },
  "2018-regular-D1-CD1-Q021": {
@@ -648,6 +1044,98 @@
     "antes": "normapadraonaletrado",
     "texto": "Hino Nacional do\nBrasil",
     "depois": "ejustificadoportrata"
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "verso",
+    "antes": "opatriaamada",
+    "sinais": ",",
+    "depois": "idolatradasa"
+   },
+   {
+    "tipo": "verso",
+    "antes": "daidolatrada",
+    "sinais": ",",
+    "depois": "salvesalvebr"
+   },
+   {
+    "tipo": "verso",
+    "antes": "dasalvesalve",
+    "sinais": "!",
+    "depois": "brasildeamor"
+   },
+   {
+    "tipo": "verso",
+    "antes": "osejasimbolo",
+    "sinais": "",
+    "depois": "olabaroqueos"
+   },
+   {
+    "tipo": "verso",
+    "antes": "tasestrelado",
+    "sinais": ",",
+    "depois": "edigaoverdel"
+   },
+   {
+    "tipo": "verso",
+    "antes": "dessaflamula",
+    "sinais": "",
+    "depois": "paznofuturoe"
+   },
+   {
+    "tipo": "verso",
+    "antes": "rianopassado",
+    "sinais": ".”",
+    "depois": "masseerguesd"
+   },
+   {
+    "tipo": "verso",
+    "antes": "aaclavaforte",
+    "sinais": ",",
+    "depois": "verasqueumfi"
+   },
+   {
+    "tipo": "verso",
+    "antes": "naofogealuta",
+    "sinais": ",",
+    "depois": "nemtemequemt"
+   },
+   {
+    "tipo": "verso",
+    "antes": "propriamorte",
+    "sinais": ".",
+    "depois": "terraadorada"
+   },
+   {
+    "tipo": "verso",
+    "antes": "terraadorada",
+    "sinais": ",",
+    "depois": "entreoutrasm"
+   },
+   {
+    "tipo": "verso",
+    "antes": "treoutrasmil",
+    "sinais": ",",
+    "depois": "estubrasilop"
+   },
+   {
+    "tipo": "verso",
+    "antes": "ilestubrasil",
+    "sinais": ",",
+    "depois": "opatriaamada"
+   },
+   {
+    "tipo": "verso",
+    "antes": "opatriaamada",
+    "sinais": "!",
+    "depois": "dosfilhosdes"
+   },
+   {
+    "tipo": "verso",
+    "antes": "oesmaegentil",
+    "sinais": ",",
+    "depois": "patriaamadab"
    }
   ]
  },
@@ -706,6 +1194,21 @@
     "antes": "balhoeeducacaobasica",
     "texto": "Margens Interdisciplinar",
     "depois": "versaodigitalabaetet"
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "icadoracismo",
+    "sinais": "",
+    "depois": "resumoestear",
+    "espaco": true
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "adiversidade",
+    "sinais": ".",
+    "depois": "palavraschav"
    }
   ]
  },
@@ -797,6 +1300,15 @@
     "texto": "Veja",
     "depois": "26mar2014adaptadonot"
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "bigdoquebang",
+    "sinais": "",
+    "depois": "acomunidadec",
+    "espaco": true
+   }
   ]
  },
  "2018-regular-D1-CD1-Q028": {
@@ -851,6 +1363,15 @@
     "texto": "Rayograph",
     "depois": "1922239x299cmmomanov"
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "textoi",
+    "sinais": "",
+    "depois": "tambemchamad",
+    "espaco": true
+   }
   ]
  },
  "2018-regular-D1-CD1-Q030": {
@@ -866,6 +1387,62 @@
     "antes": "atrociniosinmosevorg",
     "texto": "Reino dos bichos e dos animais é meu nome",
     "depois": "riodejaneiroazougue2"
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "verso",
+    "antes": "donadadonada",
+    "sinais": "",
+    "depois": "eunaoexistia"
+   },
+   {
+    "tipo": "verso",
+    "antes": "eunaoexistia",
+    "sinais": "",
+    "depois": "naotinhaumae"
+   },
+   {
+    "tipo": "verso",
+    "antes": "maexistencia",
+    "sinais": "",
+    "depois": "naotinhaumam"
+   },
+   {
+    "tipo": "verso",
+    "antes": "haumamateria",
+    "sinais": "",
+    "depois": "comeceiexist"
+   },
+   {
+    "tipo": "verso",
+    "antes": "mavezjavelha",
+    "sinais": "",
+    "depois": "eunaonascicr"
+   },
+   {
+    "tipo": "verso",
+    "antes": "nascijavelha",
+    "sinais": "",
+    "depois": "depoisequeeu"
+   },
+   {
+    "tipo": "verso",
+    "antes": "vireicrianca",
+    "sinais": "",
+    "depois": "eagoracontin"
+   },
+   {
+    "tipo": "verso",
+    "antes": "ntinueivelha",
+    "sinais": "",
+    "depois": "metransforme"
+   },
+   {
+    "tipo": "verso",
+    "antes": "ntenumavelha",
+    "sinais": "",
+    "depois": "volteiaoquee"
    }
   ]
  },
@@ -926,6 +1503,14 @@
     "antes": "racaodoaniversariodo",
     "texto": "Führer",
     "depois": "pelavizinhancaamorte"
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "danaosabeler",
+    "sinais": ".",
+    "depois": "avidaaoredor"
    }
   ]
  },
@@ -1009,6 +1594,32 @@
     "texto": "O livro das ignorãças",
     "depois": "riodejaneirobestsell"
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "aatrasdecasa",
+    "sinais": ".",
+    "depois": "passouumhome"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "chamaenseada",
+    "sinais": ".",
+    "depois": "naoeramaisai"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "aatrasdecasa",
+    "sinais": ".",
+    "depois": "eraumaensead"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "raumaenseada",
+    "sinais": ".",
+    "depois": "achoqueonome"
+   }
   ]
  },
  "2018-regular-D1-CD1-Q037": {
@@ -1046,6 +1657,33 @@
     "antes": "ousuarioopajubaganha",
     "texto": "status",
     "depois": "dedialetocaracteriza"
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "uacomunidade",
+    "sinais": "",
+    "depois": "nhaiamaponao",
+    "espaco": true
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "ysetravestis",
+    "sinais": ".",
+    "depois": "adeptodousod"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "nariocomenta",
+    "sinais": ".",
+    "depois": "odicionarioa"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "vrasdopajuba",
+    "sinais": ".",
+    "depois": "naosesabeaoc"
    }
   ]
  },
@@ -1103,6 +1741,33 @@
     "texto": "A cartomante",
     "depois": "demachadodeassisutil"
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "linha",
+    "antes": "ursocultural",
+    "sinais": ":",
+    "depois": "conteocontos"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "entarumponto",
+    "sinais": "”",
+    "depois": "emrazaodagra",
+    "espaco": true
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "chadodeassis",
+    "sinais": ".",
+    "depois": "conteocontos"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "78caracteres",
+    "sinais": ".",
+    "depois": "valeressalta"
+   }
   ]
  },
  "2018-regular-D1-CD1-Q041": {
@@ -1136,6 +1801,63 @@
     "antes": "comaqueleodioangeloi",
     "texto": "A casa de vidro",
     "depois": "saopaulocirculodoliv"
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "acasadevidro",
+    "sinais": "",
+    "depois": "houveprotest",
+    "espaco": true
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "uveprotestos",
+    "sinais": ".",
+    "depois": "deramumabola"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "quemdissesse",
+    "sinais": ".)",
+    "depois": "houveprotest"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "uveprotestos",
+    "sinais": ".",
+    "depois": "aumentaramop"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "oquesobrasse",
+    "sinais": "!",
+    "depois": "houveprotest"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "uveprotestos",
+    "sinais": ".",
+    "depois": "diminuiramos"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "iosdemodoque",
+    "sinais": ".",
+    "depois": "houveprotest"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "uveprotestos",
+    "sinais": ".",
+    "depois": "proibiramosp"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "mosprotestos",
+    "sinais": ".",
+    "depois": "enolugardosp"
    }
   ]
  },
@@ -1185,6 +1907,20 @@
     "antes": "buscaem",
     "texto": "sites",
     "depois": "especializados"
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "adordeplagio",
+    "sinais": ".",
+    "depois": "oprogramaeca"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "sesintaticos",
+    "sinais": ".",
+    "depois": "mascomooprog"
    }
   ]
  },
@@ -1391,6 +2127,20 @@
     "antes": "nerohumanorousseaujj",
     "texto": "Discurso sobre a origem e o fundamento da desigualdade entre os\nhomens",
     "depois": "saopaulomartinsfonte"
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "textoi",
+    "sinais": "",
+    "depois": "tudoaquiloqu"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "textoii",
+    "sinais": "",
+    "depois": "naovamosconc"
    }
   ]
  },
@@ -1604,6 +2354,41 @@
     "texto": "História dos partidos brasileiros",
     "depois": "discursoepraxisdosse"
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "textoi",
+    "sinais": "",
+    "depois": "programadopa"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "estrangeiros",
+    "sinais": "",
+    "depois": "eindispensav",
+    "espaco": true
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "rosauferidos",
+    "sinais": ".",
+    "depois": "textoiiprogr",
+    "espaco": true
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "ridostextoii",
+    "sinais": "",
+    "depois": "programadaun"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "ludnocapital",
+    "sinais": "",
+    "depois": "apelarparaoc",
+    "espaco": true
+   }
   ]
  },
  "2018-regular-D1-CD1-Q062": {
@@ -1742,6 +2527,32 @@
     "texto": "Cartas da mãe",
     "depois": "riodejaneirocodecri1"
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "aneirode1979",
+    "sinais": ".",
+    "depois": "exmosrpresid"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "rnestogeisel",
+    "sinais": ".",
+    "depois": "considerando"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "epaulofreire",
+    "sinais": ".",
+    "depois": "considerando"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "oitosenhores",
+    "sinais": ".",
+    "depois": "considerando"
+   }
   ]
  },
  "2018-regular-D1-CD1-Q070": {
@@ -1872,6 +2683,20 @@
     "texto": "Ásia",
     "depois": "umavisaohistoricapol"
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "textoi",
+    "sinais": "",
+    "depois": "quandoumexer"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "textoii",
+    "sinais": "",
+    "depois": "oobjetivopri"
+   }
   ]
  },
  "2018-regular-D1-CD1-Q074": {
@@ -1921,6 +2746,20 @@
     "antes": "osunidosdobrasil1890",
     "texto": "Dos crimes contra a saúde pública",
     "depois": "art156exerceramedici"
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "saudepublica",
+    "sinais": "",
+    "depois": "art156exerce"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "regulamentos",
+    "sinais": ".",
+    "depois": "art158minist"
    }
   ]
  },
@@ -2016,6 +2855,14 @@
     "texto": "Globalização",
     "depois": "asconsequenciashuman"
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "textoi",
+    "sinais": "",
+    "depois": "asfronteiras"
+   }
   ]
  },
  "2018-regular-D1-CD1-Q082": {
@@ -2067,6 +2914,33 @@
     "antes": "de20142015emsaopaulo",
     "texto": "Revista USP",
     "depois": "n1062015adaptadodeac"
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "funcaodaseca",
+    "sinais": ".",
+    "depois": "textoiidinam",
+    "espaco": true
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "asecatextoii",
+    "sinais": "",
+    "depois": "dinamicasatm"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "icasnobrasil",
+    "sinais": "",
+    "depois": "elementosrel"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "oatmosferica",
+    "sinais": ".",
+    "depois": "veraonormala"
    }
   ]
  },

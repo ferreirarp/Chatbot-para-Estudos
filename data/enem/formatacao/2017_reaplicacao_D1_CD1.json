@@ -23,6 +23,15 @@
     "texto": "The Four Oxen and the Lion",
     "depois": "ilustraumpreceitomor"
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "enandthelion",
+    "sinais": "",
+    "depois": "alionusedtop",
+    "espaco": true
+   }
   ]
  },
  "2017-reaplicacao-D1-CD1-Q002-ingles": {
@@ -42,6 +51,29 @@
     "antes": "",
     "texto": "As Furniture Burns Quicker\nFirefighters Reconsider Tactics",
     "depois": "housefireshavechange"
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "sidertactics",
+    "sinais": "",
+    "depois": "housefiresha",
+    "espaco": true
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "staspossible",
+    "sinais": ".",
+    "depois": "plasticfilli",
+    "espaco": true
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "blematerials",
+    "sinais": ".",
+    "depois": "yearsagoyouc",
+    "espaco": true
    }
   ]
  },
@@ -76,6 +108,15 @@
     "antes": "ovayorkodocumentario",
     "texto": "Waste Land",
     "depois": "produzidoporeleem201"
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "synopsis",
+    "sinais": "",
+    "depois": "filmedoverne",
+    "espaco": true
    }
   ]
  },
@@ -113,6 +154,145 @@
     "texto": "If You’re Out There",
     "depois": "revelaqueessacancaol"
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "oureoutthere",
+    "sinais": "",
+    "depois": "ifyouhearthi",
+    "espaco": true
+   },
+   {
+    "tipo": "verso",
+    "antes": "rthismessage",
+    "sinais": "",
+    "depois": "whereveryous"
+   },
+   {
+    "tipo": "verso",
+    "antes": "everyoustand",
+    "sinais": "",
+    "depois": "imcallingeve"
+   },
+   {
+    "tipo": "verso",
+    "antes": "ngeverywoman",
+    "sinais": "",
+    "depois": "callingevery"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "lingeveryman",
+    "sinais": "",
+    "depois": "werethegener",
+    "espaco": true
+   },
+   {
+    "tipo": "verso",
+    "antes": "hegeneration",
+    "sinais": "",
+    "depois": "wecantafford"
+   },
+   {
+    "tipo": "verso",
+    "antes": "affordtowait",
+    "sinais": "",
+    "depois": "thefuturesta"
+   },
+   {
+    "tipo": "verso",
+    "antes": "tedyesterday",
+    "sinais": "",
+    "depois": "andwerealrea"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "ealreadylate",
+    "sinais": "",
+    "depois": "wevebeenlook",
+    "espaco": true
+   },
+   {
+    "tipo": "verso",
+    "antes": "rasongtosing",
+    "sinais": "",
+    "depois": "searchedfora"
+   },
+   {
+    "tipo": "verso",
+    "antes": "edforamelody",
+    "sinais": "",
+    "depois": "searchedfors"
+   },
+   {
+    "tipo": "verso",
+    "antes": "omeonetolead",
+    "sinais": "",
+    "depois": "wevebeenlook"
+   },
+   {
+    "tipo": "verso",
+    "antes": "orldtochange",
+    "sinais": "",
+    "depois": "ifyoufeelthe"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "llgoonandsay",
+    "sinais": "",
+    "depois": "ifyoureoutth",
+    "espaco": true
+   },
+   {
+    "tipo": "verso",
+    "antes": "oureoutthere",
+    "sinais": "",
+    "depois": "singalongwit"
+   },
+   {
+    "tipo": "verso",
+    "antes": "oureoutthere",
+    "sinais": "",
+    "depois": "imdyingtobel"
+   },
+   {
+    "tipo": "verso",
+    "antes": "oureoutthere",
+    "sinais": "",
+    "depois": "standupandsa"
+   },
+   {
+    "tipo": "verso",
+    "antes": "oureoutthere",
+    "sinais": "",
+    "depois": "tomorrowssta"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "ingnownownow",
+    "sinais": "[…]",
+    "depois": "wecandestroy",
+    "espaco": true
+   },
+   {
+    "tipo": "verso",
+    "antes": "estroyhunger",
+    "sinais": "",
+    "depois": "wecanconquer"
+   },
+   {
+    "tipo": "verso",
+    "antes": "nconquerhate",
+    "sinais": "",
+    "depois": "putdownthear"
+   },
+   {
+    "tipo": "verso",
+    "antes": "iseyourvoice",
+    "sinais": "",
+    "depois": "werejoiningh"
+   }
   ]
  },
  "2017-reaplicacao-D1-CD1-Q001-espanhol": {
@@ -128,6 +308,29 @@
     "antes": "em16jan2011adaptadoo",
     "texto": "Día de los Muertos",
     "depois": "eumatradicionalmanif"
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "ieroscomenta",
+    "sinais": ".",
+    "depois": "mexicoconsag",
+    "espaco": true
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "lospanteones",
+    "sinais": ".",
+    "depois": "esunafiestap",
+    "espaco": true
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "delosmuertos",
+    "sinais": ".",
+    "depois": "unestudiodel",
+    "espaco": true
    }
   ]
  },
@@ -199,6 +402,27 @@
     "texto": "Homo\nsapiens",
     "depois": "eneandertais"
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "amashalladas",
+    "sinais": ".",
+    "depois": "hastaahorase",
+    "espaco": true
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "ciayportugal",
+    "sinais": ".",
+    "depois": "lasfechasenl"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "ehoyesespana",
+    "sinais": ".",
+    "depois": "enestaspintu"
+   }
   ]
  },
  "2017-reaplicacao-D1-CD1-Q006": {
@@ -224,6 +448,15 @@
     "antes": "mproperiosaoventoouo",
     "texto": "site",
     "depois": "dalojadeeletrodomest"
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "omundomudou",
+    "sinais": "",
+    "depois": "omundomudouo",
+    "espaco": true
    }
   ]
  },
@@ -251,6 +484,15 @@
     "texto": "Revista do Lume",
     "depois": "n5jul2003notextocarl"
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "tavioburnier",
+    "sinais": "",
+    "depois": "omovimentona",
+    "espaco": true
+   }
   ]
  },
  "2017-reaplicacao-D1-CD1-Q008": {
@@ -271,6 +513,50 @@
     "texto": "Dentro da noite veloz",
     "depois": "riodejaneirojoseolym"
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "mmundomelhor",
+    "sinais": ".",
+    "depois": "poetafuidera"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "apidodestino",
+    "sinais": "",
+    "depois": "masapoesiaer"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "eopaudearara",
+    "sinais": ".",
+    "depois": "queroporisso"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "staaimatando",
+    "sinais": "",
+    "depois": "homemcomumig"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "staaimatando",
+    "sinais": "[...]",
+    "depois": "homemcomumig"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "umigualavoce",
+    "sinais": ",",
+    "depois": "massomosmuit"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "umigualavoce",
+    "sinais": "[...]",
+    "depois": "massomosmuit"
+   }
   ]
  },
  "2017-reaplicacao-D1-CD1-Q009": {
@@ -286,6 +572,14 @@
     "antes": "ciabilidadetorcedora",
     "texto": "Revista USP",
     "depois": "n99setoutnov2013adap"
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "aoclubistica",
+    "sinais": ".",
+    "depois": "emgeralabifi"
    }
   ]
  },
@@ -312,6 +606,15 @@
     "antes": "rumsanguenovomoraesv",
     "texto": "Para viver um grande amor",
     "depois": "cronicasepoemassaopa"
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "ciodacronica",
+    "sinais": "",
+    "depois": "escreverpros",
+    "espaco": true
    }
   ]
  },
@@ -345,6 +648,15 @@
     "texto": "Rememórias dois",
     "depois": "goianialeal1969onarr"
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "ogregodetudo",
+    "sinais": ".",
+    "depois": "jasabiaajunt",
+    "espaco": true
+   }
   ]
  },
  "2017-reaplicacao-D1-CD1-Q013": {
@@ -372,6 +684,44 @@
     "antes": "orecord1990otrechode",
     "texto": "São Bernardo",
     "depois": "apresentaumrelatodep"
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "eengolemtudo",
+    "sinais": ".",
+    "depois": "eunaosoupreg"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "nasseguintes",
+    "sinais": ".",
+    "depois": "depoisdamort"
+   },
+   {
+    "tipo": "linha",
+    "antes": "ereclamacoes",
+    "sinais": ".",
+    "depois": "minhassenhor"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "iavaajustica",
+    "sinais": ".",
+    "depois": "comoajustica"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "agalhaesjuiz",
+    "sinais": ".",
+    "depois": "violenciasmi"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "joaonogueira",
+    "sinais": ".",
+    "depois": "efetueitrans"
    }
   ]
  },
@@ -424,6 +774,34 @@
     "texto": "O mulato",
     "depois": "saopauloescala2008in"
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "linha",
+    "antes": "deumaescrava",
+    "sinais": ".",
+    "depois": "euosenhoreum"
+   },
+   {
+    "tipo": "linha",
+    "antes": "umaescravaeu",
+    "sinais": "?",
+    "depois": "osenhoreumho"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "staeaverdade",
+    "sinais": "...",
+    "depois": "raimundotorn",
+    "espaco": true
+   },
+   {
+    "tipo": "linha",
+    "antes": "deumsilencio",
+    "sinais": ":",
+    "depois": "javeoamigoqu",
+    "espaco": true
+   }
   ]
  },
  "2017-reaplicacao-D1-CD1-Q016": {
@@ -457,6 +835,43 @@
     "antes": "leitaomjornaldepapel",
     "texto": "O Tempo",
     "depois": "n56848jul2012adaptad"
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "raseuencanto",
+    "sinais": "?",
+    "depois": "oqueesedutor",
+    "espaco": true
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "ersonalidade",
+    "sinais": ".",
+    "depois": "quandosurgeu",
+    "espaco": true
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "scomunicamos",
+    "sinais": ".",
+    "depois": "osjornaisvao",
+    "espaco": true
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "aformasodele",
+    "sinais": ".",
+    "depois": "nessetempota",
+    "espaco": true
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "ograficofixo",
+    "sinais": "?",
+    "depois": "teramaischan",
+    "espaco": true
    }
   ]
  },
@@ -510,6 +925,15 @@
     "texto": "Estudos Avançados",
     "depois": "n262012adaptadooesfo"
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "eralnobrasil",
+    "sinais": "",
+    "depois": "nocoracaodaf",
+    "espaco": true
+   }
   ]
  },
  "2017-reaplicacao-D1-CD1-Q019": {
@@ -517,6 +941,21 @@
    {
     "tipo": "fonte",
     "texto": "SOARES, L. Disponível em: http://gazetaonline.globo.com. Acesso em: 30 jun. 2015 (adaptado)."
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "maiscompleta",
+    "sinais": ".",
+    "depois": "emboraosfest"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "ancasemsaber",
+    "sinais": ".",
+    "depois": "asinfluencia",
+    "espaco": true
    }
   ]
  },
@@ -549,6 +988,22 @@
    {
     "tipo": "fonte",
     "texto": "MUNDURUKU, D. Disponível em: http://caravanamekukradja.blogspot.com.br. Acesso em: 5 dez. 2012."
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "ecadecrianca",
+    "sinais": ".",
+    "depois": "eprecisoterc",
+    "espaco": true
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "despojamento",
+    "sinais": ".",
+    "depois": "eprecisotamb",
+    "espaco": true
    }
   ]
  },
@@ -608,6 +1063,20 @@
     "texto": "Veja quem é e o que pensa o português António\nDamásio, um dos maiores nomes da neurociência atual\nsempre em busca de desvendar os mistérios do cérebro\ndas emoções e da consciência",
     "depois": "eleebaixousaoculoste"
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "aconsciencia",
+    "sinais": "",
+    "depois": "eleebaixousa"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "cienciaatual",
+    "sinais": ".",
+    "depois": "diferentemen"
+   }
   ]
  },
  "2017-reaplicacao-D1-CD1-Q026": {
@@ -649,6 +1118,51 @@
     "antes": "haesllamachadorhaorg",
     "texto": "Perdizes, suas histórias, sua gente\nseu folclore",
     "depois": "perdizesprefeituramu"
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "linha",
+    "antes": "iessaestrada",
+    "sinais": "?",
+    "depois": "soaugustopra"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "iessaestrada",
+    "sinais": "?",
+    "depois": "osenhoraugus"
+   },
+   {
+    "tipo": "linha",
+    "antes": "enhoraugusto",
+    "sinais": ":",
+    "depois": "eumoroaquiha"
+   },
+   {
+    "tipo": "linha",
+    "antes": "tenenhumanao",
+    "sinais": ".",
+    "depois": "soaugustoeue"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "ndeagentevai",
+    "sinais": "?",
+    "depois": "osenhoraugus"
+   },
+   {
+    "tipo": "linha",
+    "antes": "enhoraugusto",
+    "sinais": ":",
+    "depois": "vaisairatena"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "seomardervau",
+    "sinais": ".",
+    "depois": "vocabulariov",
+    "espaco": true
    }
   ]
  },
@@ -697,6 +1211,29 @@
     "antes": "mandrtemalgograndeai",
     "texto": "Superinteressante",
     "depois": "n335jul2014adaptadoo"
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "aucervejinha",
+    "sinais": ".",
+    "depois": "noteitambemq",
+    "espaco": true
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "sivenaitalia",
+    "sinais": ".",
+    "depois": "otalglutenes",
+    "espaco": true
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "ntonabarriga",
+    "sinais": ".",
+    "depois": "otemaeumvesp",
+    "espaco": true
    }
   ]
  },
@@ -775,6 +1312,26 @@
     "antes": "loglobal2001adaptado",
     "texto": "TEXTO II\nFrevo é Patrimônio Imaterial da Humanidade",
     "depois": "ofrevoritmogenuiname"
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "textoi",
+    "sinais": "",
+    "depois": "frevodancade"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "textoii",
+    "sinais": "",
+    "depois": "frevoepatrim"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "dahumanidade",
+    "sinais": "",
+    "depois": "ofrevoritmog"
    }
   ]
  },
@@ -879,6 +1436,21 @@
     "texto": "status",
     "depois": "deobradearte"
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "textoii",
+    "sinais": "",
+    "depois": "aoserquestio"
+   },
+   {
+    "tipo": "linha",
+    "antes": "champafirmou",
+    "sinais": ":",
+    "depois": "istodependia",
+    "espaco": true
+   }
   ]
  },
  "2017-reaplicacao-D1-CD1-Q033": {
@@ -894,6 +1466,15 @@
     "antes": "eapetecessepeixotojl",
     "texto": "Livro",
     "depois": "saopaulociadasletras"
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "idioeraforte",
+    "sinais": ".",
+    "depois": "secalharesta",
+    "espaco": true
    }
   ]
  },
@@ -937,6 +1518,69 @@
     "texto": "o",
     "depois": "conseguimosgaranteap"
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "fazer70anos",
+    "sinais": "",
+    "depois": "fazer70anosn",
+    "espaco": true
+   },
+   {
+    "tipo": "verso",
+    "antes": "snaoesimples",
+    "sinais": ".",
+    "depois": "avidaexigepa"
+   },
+   {
+    "tipo": "verso",
+    "antes": "conseguirmos",
+    "sinais": ",",
+    "depois": "perdaseperda"
+   },
+   {
+    "tipo": "verso",
+    "antes": "ointimodoser",
+    "sinais": ",",
+    "depois": "comoemvoltad"
+   },
+   {
+    "tipo": "verso",
+    "antes": "outrasperdas",
+    "sinais": ".",
+    "depois": "ojosecarlosi"
+   },
+   {
+    "tipo": "verso",
+    "antes": "outrasperdas",
+    "sinais": "[...]",
+    "depois": "ojosecarlosi"
+   },
+   {
+    "tipo": "verso",
+    "antes": "oemescorpiao",
+    "sinais": "!",
+    "depois": "nosoconsegui"
+   },
+   {
+    "tipo": "verso",
+    "antes": "oconseguimos",
+    "sinais": "...",
+    "depois": "esorrimosdeu"
+   },
+   {
+    "tipo": "verso",
+    "antes": "mosesorrimos",
+    "sinais": "",
+    "depois": "deumavitoria"
+   },
+   {
+    "tipo": "verso",
+    "antes": "aporquepreco",
+    "sinais": "?",
+    "depois": "quemjamaisos"
+   }
   ]
  },
  "2017-reaplicacao-D1-CD1-Q035": {
@@ -968,6 +1612,21 @@
     "antes": "ncedidaaaugustonunes",
     "texto": "Veja",
     "depois": "21abr2011adaptadoseg"
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "iaestanarede",
+    "sinais": "",
+    "depois": "perguntahate",
+    "espaco": true
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "quecategoria",
+    "sinais": "?",
+    "depois": "respostaadas"
    }
   ]
  },
@@ -1010,6 +1669,15 @@
     "antes": "enriquecedoravieiraa",
     "texto": "National Geographic Brasil",
     "depois": "n65a2015otextotemati"
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "iracaonolixo",
+    "sinais": "",
+    "depois": "opaulistanoj",
+    "espaco": true
    }
   ]
  },
@@ -1065,6 +1733,15 @@
     "texto": "Descanse em paz",
     "depois": "saopauloleya2008ness"
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "idosrclemens",
+    "sinais": ",",
+    "depois": "seiqueoofend",
+    "espaco": true
+   }
   ]
  },
  "2017-reaplicacao-D1-CD1-Q042": {
@@ -1090,6 +1767,15 @@
     "antes": "onderajuliannealvesi",
     "texto": "Vivasaúde",
     "depois": "n83sdotextoapresenta"
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "paraapressao",
+    "sinais": "!",
+    "depois": "umapesquisaf",
+    "espaco": true
    }
   ]
  },
@@ -1132,6 +1818,57 @@
     "antes": "asemvermesmelonetojc",
     "texto": "Serial e antes",
     "depois": "riodejaneironovafron"
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "sparlamentos",
+    "sinais": "",
+    "depois": "nestescemite",
+    "espaco": true
+   },
+   {
+    "tipo": "linha",
+    "antes": "mortepessoal",
+    "sinais": ".",
+    "depois": "nenhummortos"
+   },
+   {
+    "tipo": "linha",
+    "antes": "oseuespecial",
+    "sinais": ".",
+    "depois": "vaotodoscoma"
+   },
+   {
+    "tipo": "linha",
+    "antes": "riefabricada",
+    "sinais": ".",
+    "depois": "mortequenaos"
+   },
+   {
+    "tipo": "linha",
+    "antes": "ecidadegraca",
+    "sinais": ".",
+    "depois": "queacabasemp"
+   },
+   {
+    "tipo": "linha",
+    "antes": "uejamedrasse",
+    "sinais": ".",
+    "depois": "venceaquemai"
+   },
+   {
+    "tipo": "linha",
+    "antes": "xessenacarne",
+    "sinais": ".",
+    "depois": "masafinaltem"
+   },
+   {
+    "tipo": "linha",
+    "antes": "morteemserie",
+    "sinais": ".",
+    "depois": "fazdefuntosf"
    }
   ]
  },
@@ -1428,6 +2165,20 @@
     "antes": "icaeideologicagomesn",
     "texto": "Corpo e cabelo como símbolos da identidade negra",
     "depois": "disponivelemwwwrizom"
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "textoi",
+    "sinais": "",
+    "depois": "frantzfanonp"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "textoii",
+    "sinais": "",
+    "depois": "mesmoquenaoq"
    }
   ]
  },
@@ -1820,6 +2571,22 @@
     "texto": "Raízes do Brasil",
     "depois": "riodejaneirojoseolym"
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "textoi",
+    "sinais": "",
+    "depois": "aresolucaono",
+    "espaco": true
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "textoii",
+    "sinais": "",
+    "depois": "nobrasilpode",
+    "espaco": true
+   }
   ]
  },
  "2017-reaplicacao-D1-CD1-Q081": {
@@ -1868,6 +2635,33 @@
     "texto": "Lei 1.641",
     "depois": "de7dejaneirode1907di"
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "orionacional",
+    "sinais": ".",
+    "depois": "art2osaotamb",
+    "espaco": true
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "araaexpulsao",
+    "sinais": ":",
+    "depois": "1aacondenaca"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "aturezacomum",
+    "sinais": ";",
+    "depois": "2aduasconden"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "aturezacomum",
+    "sinais": ";",
+    "depois": "3aavagabunda"
+   }
   ]
  },
  "2017-reaplicacao-D1-CD1-Q084": {
@@ -1915,6 +2709,22 @@
     "antes": "ulacaocaldinivisolal",
     "texto": "Atlas geográfico Saraiva",
     "depois": "saopaulosaraiva2009a"
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "mensmulheres",
+    "sinais": "",
+    "depois": "75e707465696",
+    "espaco": true
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "145904420024",
+    "sinais": "",
+    "depois": "dapopulacao",
+    "espaco": true
    }
   ]
  },
@@ -1980,6 +2790,26 @@
     "antes": "sdofenomenoclimatico",
     "texto": "El Niño",
     "depois": ""
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "verso",
+    "antes": "paisafetados",
+    "sinais": "",
+    "depois": "moluscosmari"
+   },
+   {
+    "tipo": "verso",
+    "antes": "caramujosetc",
+    "sinais": ".)",
+    "depois": "coraisequino"
+   },
+   {
+    "tipo": "verso",
+    "antes": "josetccorais",
+    "sinais": "",
+    "depois": "equinodermos"
    }
   ]
  },

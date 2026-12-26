@@ -37,6 +37,62 @@
     "texto": "instead of",
     "depois": "introduzaideiade"
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "holywar",
+    "sinais": "",
+    "depois": "ohsowecanhat"
+   },
+   {
+    "tipo": "verso",
+    "antes": "eareachother",
+    "sinais": "",
+    "depois": "wecanbuildth"
+   },
+   {
+    "tipo": "verso",
+    "antes": "eeneachother",
+    "sinais": "",
+    "depois": "babyblowbybl"
+   },
+   {
+    "tipo": "verso",
+    "antes": "brickbybrick",
+    "sinais": "",
+    "depois": "keepyourself"
+   },
+   {
+    "tipo": "verso",
+    "antes": "selflockedin",
+    "sinais": "",
+    "depois": "ohmaybewesho"
+   },
+   {
+    "tipo": "verso",
+    "antes": "selflockedin",
+    "sinais": "[…]",
+    "depois": "ohmaybewesho"
+   },
+   {
+    "tipo": "verso",
+    "antes": "lovesomebody",
+    "sinais": "",
+    "depois": "ohmaybewecou"
+   },
+   {
+    "tipo": "verso",
+    "antes": "ealittlemore",
+    "sinais": "",
+    "depois": "somaybewesho"
+   },
+   {
+    "tipo": "verso",
+    "antes": "lovesomebody",
+    "sinais": "",
+    "depois": "insteadofpol"
+   }
   ]
  },
  "2024-regular-D1-CD1-Q003-ingles": {
@@ -60,6 +116,14 @@
     "antes": "fouraccentsanzalduag",
     "texto": "Borderlands/La Frontera",
     "depois": "thenewmestizasanfran"
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "ereyoubelong",
+    "sinais": "”.",
+    "depois": "iwantyoutosp"
    }
   ]
  },
@@ -89,6 +153,15 @@
     "texto": "El vírus de la cancelación",
     "depois": "dequesetrataestefeno"
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "acancelacion",
+    "sinais": "",
+    "depois": "dequesetrata",
+    "espaco": true
+   }
   ]
  },
  "2024-regular-D1-CD1-Q002-espanhol": {
@@ -97,6 +170,20 @@
     "tipo": "fonte",
     "texto": "Disponível em: https://politicahora.es. Acesso em: 26 out. 2021."
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "legostambien",
+    "sinais": ".",
+    "depois": "micompaneroy"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "ntohacemucho",
+    "sinais": ".",
+    "depois": "losgallegosn"
+   }
   ]
  },
  "2024-regular-D1-CD1-Q003-espanhol": {
@@ -104,6 +191,14 @@
    {
     "tipo": "fonte",
     "texto": "Disponível em: www.fapcom.edu.br. Acesso em: 20 nov. 2021."
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "sieraposible",
+    "sinais": "”.",
+    "depois": "esteproceson"
    }
   ]
  },
@@ -131,6 +226,14 @@
     "texto": "morir muy vivos",
     "depois": "aescritorarosamonter"
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "orirmuyvivos",
+    "sinais": "",
+    "depois": "notodoesperd"
+   }
   ]
  },
  "2024-regular-D1-CD1-Q005-espanhol": {
@@ -156,6 +259,32 @@
     "antes": "ieramosaguadesalitre",
     "texto": "Manuscrito anónimo de Tlatelolco",
     "depois": "1528disponivelemwwwb"
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "oconnosotros",
+    "sinais": ".",
+    "depois": "nosotroslovi"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "sloadmiramos",
+    "sinais": ".",
+    "depois": "conestalamen"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "sangustiados",
+    "sinais": ".",
+    "depois": "enloscaminos"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "enensusmuros",
+    "sinais": ".",
+    "depois": "gusanospulul"
    }
   ]
  },
@@ -189,6 +318,21 @@
     "texto": "Amazonês",
     "depois": "eascamisetasdocaboqu"
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "eemcamisetas",
+    "sinais": "",
+    "depois": "nalinguagemp",
+    "espaco": true
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "aralinguagem",
+    "sinais": ".",
+    "depois": "umdesigneram"
+   }
   ]
  },
  "2024-regular-D1-CD1-Q007": {
@@ -220,6 +364,22 @@
     "antes": "demundialdaclassef52",
     "texto": "Silvana Fernandes",
     "depois": "aparaibanade21anosen"
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "etoronto2015",
+    "sinais": ".",
+    "depois": "elizabethgom",
+    "espaco": true
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "ldaclassef52",
+    "sinais": ".",
+    "depois": "silvanaferna",
+    "espaco": true
    }
   ]
  },
@@ -253,6 +413,14 @@
     "tipo": "fonte",
     "texto": "PRATA, A. Disponível em: www1.folha.uol.com.br. Acesso em: 7 jan. 2024 (adaptado)."
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "diasoulongas",
+    "sinais": ".",
+    "depois": "podcastssaoa"
+   }
   ]
  },
  "2024-regular-D1-CD1-Q011": {
@@ -260,6 +428,20 @@
    {
     "tipo": "fonte",
     "texto": "Disponível em: https://oglobo.globo.com. Acesso em: 3 jan. 2024 (adaptado)."
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "sparaselfies",
+    "sinais": ".",
+    "depois": "aidadeacentu"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "elasresponde",
+    "sinais": ".",
+    "depois": "aindaadolesc"
    }
   ]
  },
@@ -269,6 +451,14 @@
     "tipo": "fonte",
     "texto": "Disponível em: www.historiaeparcerias2019.rj.anpuh.org. Acesso em: 3 fev. 2024 (adaptado)."
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "ertosporeles",
+    "sinais": ".",
+    "depois": "deacordocomu"
+   }
   ]
  },
  "2024-regular-D1-CD1-Q013": {
@@ -277,6 +467,20 @@
     "tipo": "fonte",
     "texto": "Disponível em: www12.senado.leg.br. Acesso em: 21 jan. 2024 (adaptado)."
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "rfluosdacasa",
+    "sinais": ".",
+    "depois": "afaltadoabso"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "ofoimenor255",
+    "sinais": "%.",
+    "depois": "dadosdaonuap"
+   }
   ]
  },
  "2024-regular-D1-CD1-Q014": {
@@ -284,6 +488,14 @@
    {
     "tipo": "fonte",
     "texto": "Disponível em: https://oimparcial.com.br. Acesso em: 1 nov. 2021 (adaptado)."
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "presaslocais",
+    "sinais": ".",
+    "depois": "comsaudadesd"
    }
   ]
  },
@@ -304,6 +516,27 @@
     "antes": "",
     "texto": "Telemedicina é para todos\nmas nem todos estão preparados",
     "depois": "atelemedicinanosulti"
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "aopreparados",
+    "sinais": "",
+    "depois": "atelemedicin",
+    "espaco": true
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "stemadesaude",
+    "sinais": ".",
+    "depois": "ogovernofede"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "raosprivados",
+    "sinais": ".",
+    "depois": "contudoeimpo"
    }
   ]
  },
@@ -345,6 +578,20 @@
     "texto": "A falência",
     "depois": "disponivelemwwwdomin"
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "eupeitofraco",
+    "sinais": ".",
+    "depois": "eaquelamesma"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "cansonempaga",
+    "sinais": "!",
+    "depois": "porquequedir"
+   }
   ]
  },
  "2024-regular-D1-CD1-Q020": {
@@ -352,6 +599,20 @@
    {
     "tipo": "fonte",
     "texto": "TATI BERNARDI. Disponível em: www1.folha.uol.com.br. Acesso em: 3 jan. 2024 (adaptado)."
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "iosasdomundo",
+    "sinais": ".",
+    "depois": "oprimeiroban"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "coisapodeser",
+    "sinais": ".",
+    "depois": "coisareverbo"
    }
   ]
  },
@@ -392,6 +653,21 @@
     "antes": "l500anos2000adaptado",
     "texto": "TEXTO II\nDiadema (etnia Kayapó",
     "depois": "estadosdomatogrossoe"
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "textoi",
+    "sinais": "",
+    "depois": "alinguagemvi",
+    "espaco": true
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "textoii",
+    "sinais": "",
+    "depois": "diademaetnia"
    }
   ]
  },
@@ -447,6 +723,87 @@
     "texto": "Teresa: revista de\nliteratura brasileira",
     "depois": "n52004adaptadonaletr"
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "textoi",
+    "sinais": "",
+    "depois": "capitulo4ver"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "o4versiculo3",
+    "sinais": "",
+    "depois": "minhapalavra"
+   },
+   {
+    "tipo": "verso",
+    "antes": "muitamunicao",
+    "sinais": "",
+    "depois": "naquedaounaa"
+   },
+   {
+    "tipo": "verso",
+    "antes": "itudevaialem",
+    "sinais": "",
+    "depois": "etemdisposic"
+   },
+   {
+    "tipo": "verso",
+    "antes": "romaleprobem",
+    "sinais": "",
+    "depois": "talvezeuseja"
+   },
+   {
+    "tipo": "verso",
+    "antes": "anjoummagico",
+    "sinais": "",
+    "depois": "oujuizoureuo"
+   },
+   {
+    "tipo": "verso",
+    "antes": "bandidodoceu",
+    "sinais": "",
+    "depois": "malandroouot"
+   },
+   {
+    "tipo": "verso",
+    "antes": "esanguinario",
+    "sinais": "",
+    "depois": "francoatirad"
+   },
+   {
+    "tipo": "verso",
+    "antes": "ornecessario",
+    "sinais": "",
+    "depois": "revolucionar"
+   },
+   {
+    "tipo": "verso",
+    "antes": "nooumarginal",
+    "sinais": "",
+    "depois": "antigoemoder"
+   },
+   {
+    "tipo": "verso",
+    "antes": "dernoimortal",
+    "sinais": "",
+    "depois": "fronteiradoc"
+   },
+   {
+    "tipo": "verso",
+    "antes": "ucomoinferno",
+    "sinais": "",
+    "depois": "astralimprev"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "textoii",
+    "sinais": "",
+    "depois": "podesedizerq",
+    "espaco": true
+   }
   ]
  },
  "2024-regular-D1-CD1-Q023": {
@@ -463,6 +820,14 @@
     "texto": "Game of Thrones",
     "depois": "deformaalgumaesteque"
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "heresdatrama",
+    "sinais": ").",
+    "depois": "averdadeeque"
+   }
   ]
  },
  "2024-regular-D1-CD1-Q024": {
@@ -478,6 +843,32 @@
     "antes": "loninguemmeliaramosg",
     "texto": "São Bernardo",
     "depois": "riodejaneirorecord20"
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "ledessaforma",
+    "sinais": "!",
+    "depois": "azevedogondi"
+   },
+   {
+    "tipo": "linha",
+    "antes": "evercomofala",
+    "sinais": ".",
+    "depois": "naopodepergu"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "ombroeporque",
+    "sinais": "?",
+    "depois": "azevedogondi"
+   },
+   {
+    "tipo": "linha",
+    "antes": "orquenaopode",
+    "sinais": ".",
+    "depois": "foiassimques"
    }
   ]
  },
@@ -533,6 +924,27 @@
     "texto": "Outra autobiografia",
     "depois": "saopauloglobolivros2"
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "rasdesolidao",
+    "sinais": ".",
+    "depois": "sintoqueemai"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "enscerebrais",
+    "sinais": "...",
+    "depois": "queriadarbei"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "paraumamosca",
+    "sinais": ".",
+    "depois": "meninadasint",
+    "espaco": true
+   }
   ]
  },
  "2024-regular-D1-CD1-Q028": {
@@ -558,6 +970,33 @@
     "antes": "verdadeproencafilhod",
     "texto": "Capitu: memórias póstumas",
     "depois": "riodejaneiroatrium19"
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "datavenia",
+    "sinais": "",
+    "depois": "conhecibenti",
+    "espaco": true
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "oconsagrador",
+    "sinais": ".",
+    "depois": "eisquediante"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "chadodeassis",
+    "sinais": "?",
+    "depois": "aempresaerat"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "aarrisqueime",
+    "sinais": ".",
+    "depois": "oresultadoes"
    }
   ]
  },
@@ -631,6 +1070,66 @@
     "texto": "ironmen / women",
     "depois": "davirtudeapessoasaid"
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "textoi",
+    "sinais": "",
+    "depois": "a13defeverei",
+    "espaco": true
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "itoralagoano",
+    "sinais": ":",
+    "depois": "carissimopor"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "imoportinari",
+    "sinais": ":",
+    "depois": "asuacartache"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "enoscensuram",
+    "sinais": "[...]",
+    "depois": "dosquadrosqu"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "omehorroriza",
+    "sinais": ".",
+    "depois": "graciliano"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "ninaradultos",
+    "sinais": ")",
+    "depois": "houveumtempo",
+    "espaco": true
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "oresesmaltes",
+    "sinais": ".",
+    "depois": "raskolnikovm",
+    "espaco": true
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "ssoscretinos",
+    "sinais": ".",
+    "depois": "aliteraturao"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "asreforcadas",
+    "sinais": ".",
+    "depois": "arealidadeec",
+    "espaco": true
+   }
   ]
  },
  "2024-regular-D1-CD1-Q031": {
@@ -657,6 +1156,21 @@
     "texto": "Esaú e Jacó",
     "depois": "riodejaneironovaagui"
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "iiterpsicore",
+    "sinais": "",
+    "depois": "aocontrariod",
+    "espaco": true
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "horasrapidas",
+    "sinais": ".",
+    "depois": "naolhefaltav"
+   }
   ]
  },
  "2024-regular-D1-CD1-Q032": {
@@ -682,6 +1196,15 @@
     "antes": "ossocarinhopolessonb",
     "texto": "Amora",
     "depois": "portoalegrenaoeditor"
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "ariliaacorda",
+    "sinais": "",
+    "depois": "tomocafeemgo",
+    "espaco": true
    }
   ]
  },
@@ -711,6 +1234,27 @@
     "texto": "Teclado amazônico",
     "depois": "emnovembrode2023umap"
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "adoamazonico",
+    "sinais": "",
+    "depois": "emnovembrode",
+    "espaco": true
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "ramasdetexto",
+    "sinais": ".",
+    "depois": "paraapesquis"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "iasoutrasdiz",
+    "sinais": ".",
+    "depois": "olinkladopos"
+   }
   ]
  },
  "2024-regular-D1-CD1-Q035": {
@@ -726,6 +1270,50 @@
     "antes": "restemomentoalencarj",
     "texto": "Senhora",
     "depois": "riodejaneirotecnopri"
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "esposaparati",
+    "sinais": "...",
+    "depois": "oudeoutramai"
+   },
+   {
+    "tipo": "linha",
+    "antes": "esposaparati",
+    "sinais": "[...]",
+    "depois": "oudeoutramai"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "ontadosdedos",
+    "sinais": ".",
+    "depois": "avozdamocato"
+   },
+   {
+    "tipo": "linha",
+    "antes": "abioscomoaco",
+    "sinais": ".",
+    "depois": "aureliaquesi"
+   },
+   {
+    "tipo": "linha",
+    "antes": "ignificaisto",
+    "sinais": "?",
+    "depois": "representamo"
+   },
+   {
+    "tipo": "linha",
+    "antes": "homemvendido",
+    "sinais": ".",
+    "depois": "vendidoexcla"
+   },
+   {
+    "tipo": "linha",
+    "antes": "odentrodalma",
+    "sinais": ".",
+    "depois": "vendidosimna"
    }
   ]
  },
@@ -779,6 +1367,26 @@
     "texto": "These 5,000-Year-Old Sculptures Look Shockingly Similar to Modern Art",
     "depois": "disponivelemwwwartsy"
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "linha",
+    "antes": "gurafeminina",
+    "sinais": ".",
+    "depois": "circa2700250"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "marmore832cm",
+    "sinais": ".",
+    "depois": "metropolitan"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "o683159241cm",
+    "sinais": ".",
+    "depois": "nationalgall"
+   }
   ]
  },
  "2024-regular-D1-CD1-Q037": {
@@ -798,6 +1406,14 @@
     "antes": "",
     "texto": "Se você é feito de música, este texto é pra você",
     "depois": "asvezesnosilenciodan"
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "adasobretudo",
+    "sinais": ".",
+    "depois": "jasomoscasti"
    }
   ]
  },
@@ -859,6 +1475,33 @@
     "texto": "Tiro ao Álvaro",
     "depois": "oeruditopodiaresmung"
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "aartearnesto",
+    "sinais": "!",
+    "depois": "nodia6deagos",
+    "espaco": true
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "sitordesamba",
+    "sinais": ".",
+    "depois": "comotinhasob"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "sadearrepiar",
+    "sinais": ".",
+    "depois": "paratodaessa"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "oviradeboche",
+    "sinais": "”.",
+    "depois": "elesabiaoque"
+   }
   ]
  },
  "2024-regular-D1-CD1-Q040": {
@@ -889,6 +1532,39 @@
     "tipo": "fonte",
     "texto": "Disponível em: https://pebmed.com.br. Acesso em: 24 nov. 2021 (adaptado)."
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "exomasculino",
+    "sinais": ".",
+    "depois": "fatoresimpor"
+   },
+   {
+    "tipo": "linha",
+    "antes": "amamasculino",
+    "sinais": ":",
+    "depois": "1geneticaseh",
+    "espaco": true
+   },
+   {
+    "tipo": "linha",
+    "antes": "maiselevadas",
+    "sinais": ".",
+    "depois": "2hormoniosho"
+   },
+   {
+    "tipo": "linha",
+    "antes": "naisanormais",
+    "sinais": ".",
+    "depois": "3carocosenec"
+   },
+   {
+    "tipo": "linha",
+    "antes": "aareadotorax",
+    "sinais": ".",
+    "depois": "4retracaonap"
+   }
   ]
  },
  "2024-regular-D1-CD1-Q042": {
@@ -916,6 +1592,26 @@
     "antes": "inciceroaqueirozeorg",
     "texto": "Vinicius de Moraes",
     "depois": "novaantologiapoetica"
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "remosaofogao",
+    "sinais": "[...]",
+    "depois": "decarnesecas"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "essoopulenta",
+    "sinais": "[...]",
+    "depois": "enquantoaola"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "legreepresto",
+    "sinais": "[...]",
+    "depois": "devercumprid"
    }
   ]
  },
@@ -959,6 +1655,14 @@
     "texto": "TEXTO II\nRepresentação de 2 953 arcos de luz cruzando o céu\nregistrando o nascer e o pôr do sol ao longo de oito anos",
     "depois": "valkenborghrfotograf"
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "textoi",
+    "sinais": "",
+    "depois": "afotografiad"
+   }
   ]
  },
  "2024-regular-D1-CD1-Q044": {
@@ -1000,6 +1704,33 @@
     "antes": "",
     "texto": "Memes e fake news: o impacto na\neducação das crianças",
     "depois": "haquemdigaqueobrasil"
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "odascriancas",
+    "sinais": "",
+    "depois": "haquemdigaqu",
+    "espaco": true
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "mpartilhadas",
+    "sinais": "?",
+    "depois": "essaduvidain"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "aaprofessora",
+    "sinais": ".",
+    "depois": "oqueantesera"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "emidiasocial",
+    "sinais": ".",
+    "depois": "letramentopo"
    }
   ]
  },
@@ -1066,6 +1797,29 @@
     "antes": "oesemprevisaodedanos",
     "texto": "Moradores do interior de SP relatam tremores de terra",
     "depois": "disponivelemhttpsnot"
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "textoi",
+    "sinais": "",
+    "depois": "umterremotod",
+    "espaco": true
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "textoii",
+    "sinais": "",
+    "depois": "umtremordete",
+    "espaco": true
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "textoiii",
+    "sinais": "",
+    "depois": "moradoresusa",
+    "espaco": true
    }
   ]
  },
@@ -1317,6 +2071,22 @@
     "texto": "Analytica",
     "depois": "n12017adaptadoostext"
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "textoi",
+    "sinais": "",
+    "depois": "aristotelese",
+    "espaco": true
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "textoii",
+    "sinais": "",
+    "depois": "anocaodeeuda",
+    "espaco": true
+   }
   ]
  },
  "2024-regular-D1-CD1-Q059": {
@@ -1411,6 +2181,22 @@
     "texto": "Coletânea de textos",
     "depois": "saopauloabrilcultura"
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "textoi",
+    "sinais": "",
+    "depois": "oempirismomo",
+    "espaco": true
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "textoii",
+    "sinais": "",
+    "depois": "teses1soment",
+    "espaco": true
+   }
   ]
  },
  "2024-regular-D1-CD1-Q063": {
@@ -1496,6 +2282,22 @@
     "antes": "stextosvozesdafricae",
     "texto": "Navio negreiro",
     "depois": "porexemplopublicados"
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "textoi",
+    "sinais": "",
+    "depois": "netadetomasi",
+    "espaco": true
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "textoii",
+    "sinais": "",
+    "depois": "depoisdaestr",
+    "espaco": true
    }
   ]
  },
@@ -1597,6 +2399,22 @@
     "texto": "Desmatamento na Amazônia em setembro foi o maior\npara o período em 10 anos",
     "depois": "disponivelemwwwcnnbr"
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "textoi",
+    "sinais": "",
+    "depois": "umaunicaarvo",
+    "espaco": true
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "textoii",
+    "sinais": "",
+    "depois": "aamazoniaper",
+    "espaco": true
+   }
   ]
  },
  "2024-regular-D1-CD1-Q069": {
@@ -1644,6 +2462,20 @@
     "antes": "educaoerade43grossim",
     "texto": "A mais plural das COPs e a lição de casa para o Brasil",
     "depois": "disponivelemwwwnexoj"
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "eparisde2015",
+    "sinais": ".",
+    "depois": "apressaodose"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "foniaevarejo",
+    "sinais": ".",
+    "depois": "obrasildeixa"
    }
   ]
  },
@@ -1825,6 +2657,22 @@
     "texto": "Roque Santeiro",
     "depois": "novelabrasileiraexib"
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "textoi",
+    "sinais": "",
+    "depois": "asnovelasbra",
+    "espaco": true
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "textoii",
+    "sinais": "",
+    "depois": "asnovelasdem",
+    "espaco": true
+   }
   ]
  },
  "2024-regular-D1-CD1-Q081": {
@@ -1918,6 +2766,22 @@
     "antes": "snaamazoniaseculoxix",
     "texto": "Rev. Hist",
     "depois": "n171juldez2014adapta"
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "textoi",
+    "sinais": "",
+    "depois": "obufarinheir",
+    "espaco": true
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "textoii",
+    "sinais": "",
+    "depois": "noseculoxixo",
+    "espaco": true
    }
   ]
  },

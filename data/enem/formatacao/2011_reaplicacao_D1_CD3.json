@@ -173,6 +173,15 @@
     "texto": "Enchente no Rio está entre as mais fatais dos\núltimos 12 meses no mundo",
     "depois": "asenchentesnoriodeja"
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "mesesnomundo",
+    "sinais": "",
+    "depois": "asenchentesn",
+    "espaco": true
+   }
   ]
  },
  "2011-reaplicacao-D1-CD3-Q012": {
@@ -231,6 +240,15 @@
     "texto": "A Bahia no século XVIII",
     "depois": "salvadoritapua1969ad"
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "rcomosindios",
+    "sinais": "",
+    "depois": "aexperiencia",
+    "espaco": true
+   }
   ]
  },
  "2011-reaplicacao-D1-CD3-Q015": {
@@ -283,6 +301,14 @@
     "texto": "Espelhos",
     "depois": "sulportoalegrelpm200"
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "ueolhavaoceu",
+    "sinais": ".",
+    "depois": "aosulestavam"
+   }
   ]
  },
  "2011-reaplicacao-D1-CD3-Q018": {
@@ -334,6 +360,22 @@
     "antes": "apitalismotavareslhd",
     "texto": "Comércio proibido de escravos",
     "depois": "saopauloatica1988ada"
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "textoi",
+    "sinais": "",
+    "depois": "aescravidaon",
+    "espaco": true
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "textoii",
+    "sinais": "",
+    "depois": "esendoumaeco",
+    "espaco": true
    }
   ]
  },
@@ -532,6 +574,15 @@
     "texto": "Convite à Filosofia",
     "depois": "saopauloatica1995fra"
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "textoii",
+    "sinais": "",
+    "depois": "emsentidoant",
+    "espaco": true
+   }
   ]
  },
  "2011-reaplicacao-D1-CD3-Q028": {
@@ -625,6 +676,22 @@
     "antes": "alereaescreverhelalr",
     "texto": "O que é Sociologia do Esporte",
     "depois": "saopaulobrasiliense1"
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "textoi",
+    "sinais": "",
+    "depois": "abandeiranoe",
+    "espaco": true
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "textoii",
+    "sinais": "",
+    "depois": "ogostardefut",
+    "espaco": true
    }
   ]
  },
@@ -810,6 +877,15 @@
     "texto": "Uma História Diplomática do Brasil",
     "depois": "15311945riodejaneiro"
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "ores19021912",
+    "sinais": ").",
+    "depois": "aestrategiad",
+    "espaco": true
+   }
   ]
  },
  "2011-reaplicacao-D1-CD3-Q043": {
@@ -926,6 +1002,22 @@
     "texto": "BIOCOMBUSTÍVEL kcal/kg",
     "depois": "biodieselmamona8913b"
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "combustiveis",
+    "sinais": ".",
+    "depois": "noquadroesta",
+    "espaco": true
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "combustiveis",
+    "sinais": ":",
+    "depois": "biocombustiv",
+    "espaco": true
+   }
   ]
  },
  "2011-reaplicacao-D1-CD3-Q050": {
@@ -941,6 +1033,32 @@
     "antes": "ioquimicodobafometro",
     "texto": "Química nova na escola",
     "depois": "saopaulono5maio1997a"
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "istonafigura",
+    "sinais": ".",
+    "depois": "asreacoesele"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "oprocessosao",
+    "sinais": ":",
+    "depois": "eletrodoachc"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "saoeletrodoa",
+    "sinais": ":",
+    "depois": "chchohgchcho"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "eletrodob",
+    "sinais": ":",
+    "depois": "og2haq2ehol"
    }
   ]
  },
@@ -976,6 +1094,18 @@
    }
   ]
  },
+ "2011-reaplicacao-D1-CD3-Q053": {
+  "trechos": [],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "estaracozido",
+    "sinais": ".",
+    "depois": "ocozimentodo",
+    "espaco": true
+   }
+  ]
+ },
  "2011-reaplicacao-D1-CD3-Q054": {
   "trechos": [
    {
@@ -1000,11 +1130,46 @@
    }
   ]
  },
+ "2011-reaplicacao-D1-CD3-Q056": {
+  "trechos": [],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "enciaede120v",
+    "sinais": ".",
+    "depois": "umeletricist"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "igurasiieiii",
+    "sinais": ".",
+    "depois": "combasenasin"
+   }
+  ]
+ },
  "2011-reaplicacao-D1-CD3-Q057": {
   "trechos": [
    {
     "tipo": "fonte",
     "texto": "Disponível em: http://www.proteinasdesoja.com.br."
+   }
+  ]
+ },
+ "2011-reaplicacao-D1-CD3-Q058": {
+  "trechos": [],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "opiorefletor",
+    "sinais": ":",
+    "depois": "aluzemitidap"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "aressaimagem",
+    "sinais": ".",
+    "depois": "considerando",
+    "espaco": true
    }
   ]
  },
@@ -1021,6 +1186,44 @@
    {
     "tipo": "fonte",
     "texto": "Disponível em: http://www.agencia.cnptia.embrapa.br. Acesso em: 16 jun. 2011(adaptado)."
+   }
+  ]
+ },
+ "2011-reaplicacao-D1-CD3-Q061": {
+  "trechos": [],
+  "quebras": [
+   {
+    "tipo": "linha",
+    "antes": "tricaserompa",
+    "sinais": ":",
+    "depois": "aoutilizaraf",
+    "espaco": true
+   },
+   {
+    "tipo": "linha",
+    "antes": "tandodobralo",
+    "sinais": ".",
+    "depois": "aoconectarou",
+    "espaco": true
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "eenaopelofio",
+    "sinais": ".",
+    "depois": "casoousuario",
+    "espaco": true
+   }
+  ]
+ },
+ "2011-reaplicacao-D1-CD3-Q062": {
+  "trechos": [],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "usdeumalente",
+    "sinais": ".",
+    "depois": "seadistancia",
+    "espaco": true
    }
   ]
  },
@@ -1082,6 +1285,15 @@
     "texto": "Como Funciona o Sistema de Flotação e Remoção de Flutuantes para\nmelhoria das águas do Rio Pinheiros",
     "depois": "disponivelemhttpwwws"
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "uicaodeaguas",
+    "sinais": ".",
+    "depois": "processo1tra",
+    "espaco": true
+   }
   ]
  },
  "2011-reaplicacao-D1-CD3-Q065": {
@@ -1138,6 +1350,14 @@
     "texto": "Revista Mad",
     "depois": "n681980oserhumanoere"
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "sdasespecies",
+    "sinais": ".",
+    "depois": "cientistasda"
+   }
   ]
  },
  "2011-reaplicacao-D1-CD3-Q068": {
@@ -1188,6 +1408,18 @@
    }
   ]
  },
+ "2011-reaplicacao-D1-CD3-Q071": {
+  "trechos": [],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "mboemercurio",
+    "sinais": ".",
+    "depois": "emrelacaoaou",
+    "espaco": true
+   }
+  ]
+ },
  "2011-reaplicacao-D1-CD3-Q072": {
   "trechos": [],
   "enfases": [
@@ -1233,6 +1465,15 @@
     "texto": "Queimador não permanece aceso",
     "depois": "botaodecontrolepress"
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "queoesperado",
+    "sinais": ".",
+    "depois": "sabendoquear",
+    "espaco": true
+   }
   ]
  },
  "2011-reaplicacao-D1-CD3-Q073": {
@@ -1248,6 +1489,15 @@
     "antes": "vcesuaformulaquimica",
     "texto": "Siglas",
     "depois": "pvcpolicloretodevini"
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "rmulaquimica",
+    "sinais": ".",
+    "depois": "siglaspvcpol",
+    "espaco": true
    }
   ]
  },
@@ -1297,6 +1547,64 @@
     "tipo": "fonte",
     "texto": "Disponível em: http://jorgebragahumor.blogpot.com. Acesso em: 28 out. 2010."
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "sdagripeh1n1",
+    "sinais": ".",
+    "depois": "tratasedeumm"
+   }
+  ]
+ },
+ "2011-reaplicacao-D1-CD3-Q078": {
+  "trechos": [],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "staonatabela",
+    "sinais": ":",
+    "depois": "tipodeoxidom",
+    "espaco": true
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "encontradogg",
+    "sinais": ")",
+    "depois": "afeo100525bf"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "lificadassao",
+    "sinais": ":",
+    "depois": "2feo3c4fe3co",
+    "espaco": true
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "2feo3c4fe3co",
+    "sinais": "",
+    "depois": "2feoc2fecofe"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "co2feoc2feco",
+    "sinais": "",
+    "depois": "feo2c3fe2cod"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "ofeo2c3fe2co",
+    "sinais": "",
+    "depois": "dadosmassasm",
+    "espaco": true
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "feo160feo232",
+    "sinais": ".",
+    "depois": "osmineriosqu"
+   }
   ]
  },
  "2011-reaplicacao-D1-CD3-Q079": {
@@ -1312,6 +1620,18 @@
     "antes": "duosnomarenoarhirstm",
     "texto": "Depois de vazamento, situação de petroleira britânica se complica",
     "depois": "bbcdisponivelemhttpw"
+   }
+  ]
+ },
+ "2011-reaplicacao-D1-CD3-Q080": {
+  "trechos": [],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "eamonitorada",
+    "sinais": ".",
+    "depois": "considerando",
+    "espaco": true
    }
   ]
  },
@@ -1377,6 +1697,29 @@
    }
   ]
  },
+ "2011-reaplicacao-D1-CD3-Q085": {
+  "trechos": [],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "ssuperficies",
+    "sinais": ".",
+    "depois": "nafiguraosve"
+   }
+  ]
+ },
+ "2011-reaplicacao-D1-CD3-Q086": {
+  "trechos": [],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "apelomedidor",
+    "sinais": ".",
+    "depois": "nodimensiona",
+    "espaco": true
+   }
+  ]
+ },
  "2011-reaplicacao-D1-CD3-Q087": {
   "trechos": [
    {
@@ -1413,6 +1756,27 @@
     "texto": "Revista Brasileira de Ensino de Física",
     "depois": "v31n4adaptadoposteri"
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "osdenaturais",
+    "sinais": ".",
+    "depois": "jaemummovime",
+    "espaco": true
+   }
+  ]
+ },
+ "2011-reaplicacao-D1-CD3-Q089": {
+  "trechos": [],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "medicamentos",
+    "sinais": ".",
+    "depois": "asbacteriass",
+    "espaco": true
+   }
   ]
  },
  "2011-reaplicacao-D1-CD3-Q090": {
@@ -1428,6 +1792,22 @@
     "antes": "harriss",
     "texto": "A Ciência ri",
     "depois": "saopaulounesp2007ach"
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "eiaalimentar",
+    "sinais": ".",
+    "depois": "considerando",
+    "espaco": true
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "taessefluxoe",
+    "sinais": "",
+    "depois": "legendapprod",
+    "espaco": true
    }
   ]
  }

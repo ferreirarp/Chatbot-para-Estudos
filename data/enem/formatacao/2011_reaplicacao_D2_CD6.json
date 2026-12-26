@@ -93,6 +93,14 @@
     "texto": "from a song by Carbon Leaf",
     "depois": "disponivelemhttpwwwu"
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "linha",
+    "antes": "marrymarymac",
+    "sinais": ".",
+    "depois": "willialwaysb"
+   }
   ]
  },
  "2011-reaplicacao-D2-CD6-Q095-ingles": {
@@ -113,6 +121,42 @@
     "texto": "Slumdog Millionaire",
     "depois": "dannyboylesslumdogmi"
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "gmillionaire",
+    "sinais": "",
+    "depois": "dannyboyless",
+    "espaco": true
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "thefirsttime",
+    "sinais": ".",
+    "depois": "therealindia",
+    "espaco": true
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "isunderneath",
+    "sinais": ".",
+    "depois": "butitsthebur"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "nashorttrain",
+    "sinais": ".",
+    "depois": "bytherealind",
+    "espaco": true
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "elinthecrown",
+    "sinais": ".”",
+    "depois": "thefilmusesd",
+    "espaco": true
+   }
   ]
  },
  "2011-reaplicacao-D2-CD6-Q091-espanhol": {
@@ -120,6 +164,15 @@
    {
     "tipo": "fonte",
     "texto": "Disponível em: http://www.muyinteresante.es. Acesso em: 23 jun. 2011 (adaptado)."
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "inquisidores",
+    "sinais": ".",
+    "depois": "otroshistori",
+    "espaco": true
    }
   ]
  },
@@ -141,6 +194,38 @@
     "texto": "Algunos días feriados en España",
     "depois": "enero1anonuevofestiv"
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "adosenespana",
+    "sinais": "",
+    "depois": "enero1anonue"
+   },
+   {
+    "tipo": "linha",
+    "antes": "ingodepascua",
+    "sinais": ":",
+    "depois": "marzooabrilf"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "losyciudades",
+    "sinais": "",
+    "depois": "mayo1diadelt"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "noradelpilar",
+    "sinais": "",
+    "depois": "noviembre1di"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "cialcatolica",
+    "sinais": "",
+    "depois": "diciembre25d"
+   }
   ]
  },
  "2011-reaplicacao-D2-CD6-Q093-espanhol": {
@@ -148,6 +233,15 @@
    {
     "tipo": "fonte",
     "texto": "Disponível em: http://www.clarin.com. Acesso em: 24 jul. 2010 (adaptado)."
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "menesdepapel",
+    "sinais": ".",
+    "depois": "elhechodeque",
+    "espaco": true
    }
   ]
  },
@@ -242,6 +336,21 @@
     "texto": "status",
     "depois": "socialaosestudantesn"
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "onovomilenio",
+    "sinais": "",
+    "depois": "tecnicamente",
+    "espaco": true
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "ontemporanea",
+    "sinais": ".",
+    "depois": "oalunoacessa"
+   }
   ]
  },
  "2011-reaplicacao-D2-CD6-Q097": {
@@ -275,6 +384,15 @@
     "antes": "emhttp2bpblogspotcom",
     "texto": "Figura IV",
     "depois": "disponivelemhttpespo"
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "snaregiaosul",
+    "sinais": ".",
+    "depois": "nessecontext",
+    "espaco": true
    }
   ]
  },
@@ -310,6 +428,18 @@
    }
   ]
  },
+ "2011-reaplicacao-D2-CD6-Q100": {
+  "trechos": [],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "damodalidade",
+    "sinais": ".",
+    "depois": "asgrandescom",
+    "espaco": true
+   }
+  ]
+ },
  "2011-reaplicacao-D2-CD6-Q101": {
   "trechos": [
    {
@@ -328,6 +458,93 @@
     "texto": "Brazil, capital Buenos Aires",
     "depois": "nodiaemqueabossanova"
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "lbuenosaires",
+    "sinais": "",
+    "depois": "nodiaemqueab",
+    "espaco": true
+   },
+   {
+    "tipo": "verso",
+    "antes": "entouobrazil",
+    "sinais": "",
+    "depois": "tevequefazer"
+   },
+   {
+    "tipo": "verso",
+    "antes": "enhorespares",
+    "sinais": ",",
+    "depois": "porqueanossa"
+   },
+   {
+    "tipo": "verso",
+    "antes": "abuenosaires",
+    "sinais": ",",
+    "depois": "anossacapita"
+   },
+   {
+    "tipo": "verso",
+    "antes": "abuenosaires",
+    "sinais": ".",
+    "depois": "enaculturaho"
+   },
+   {
+    "tipo": "verso",
+    "antes": "ocinemadizia",
+    "sinais": "",
+    "depois": "queembuenosa"
+   },
+   {
+    "tipo": "verso",
+    "antes": "aviaumapraia",
+    "sinais": "",
+    "depois": "chamadariode"
+   },
+   {
+    "tipo": "verso",
+    "antes": "riodejaneiro",
+    "sinais": "",
+    "depois": "quecomoerage"
+   },
+   {
+    "tipo": "verso",
+    "antes": "dasopodiater",
+    "sinais": "",
+    "depois": "carnavalnome"
+   },
+   {
+    "tipo": "verso",
+    "antes": "sdefevereiro",
+    "sinais": ".",
+    "depois": "naqueleriode"
+   },
+   {
+    "tipo": "verso",
+    "antes": "otangonasceu",
+    "sinais": "",
+    "depois": "emangueiraoi"
+   },
+   {
+    "tipo": "verso",
+    "antes": "zounaavenida",
+    "sinais": "",
+    "depois": "originariada"
+   },
+   {
+    "tipo": "verso",
+    "antes": "riadastangas",
+    "sinais": "",
+    "depois": "comqueasindi"
+   },
+   {
+    "tipo": "verso",
+    "antes": "ndiasfingiam",
+    "sinais": "",
+    "depois": "cobriragraca"
+   }
   ]
  },
  "2011-reaplicacao-D2-CD6-Q102": {
@@ -345,6 +562,15 @@
     "texto": "Pietà",
     "depois": "1924vicentedoregomon"
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "oxvpieta1924",
+    "sinais": ".",
+    "depois": "vicentedoreg",
+    "espaco": true
+   }
   ]
  },
  "2011-reaplicacao-D2-CD6-Q103": {
@@ -360,6 +586,104 @@
     "antes": "enderonomelispectorc",
     "texto": "A hora da estrela",
     "depois": "riodejaneirojolympio"
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "perguntoulhe",
+    "sinais": ":",
+    "depois": "esemedesculp",
+    "espaco": true
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "idarapassear",
+    "sinais": "?",
+    "depois": "simrespondeu",
+    "espaco": true
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "dassedeideia",
+    "sinais": ".",
+    "depois": "esemepermite"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "smoasuagraca",
+    "sinais": "?",
+    "depois": "macabeamacao"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "gracamacabea",
+    "sinais": ".",
+    "depois": "macaoquebeaf"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "abeamacaoque",
+    "sinais": "?",
+    "depois": "beafoielaobr"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "daacompletar",
+    "sinais": ".",
+    "depois": "medesculpema"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "doencadepele",
+    "sinais": ".",
+    "depois": "eutambemacho",
+    "espaco": true
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "vingueipoise",
+    "sinais": "...",
+    "depois": "numadasvezes"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "vingueipoise",
+    "sinais": "[...]",
+    "depois": "numadasvezes"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "ntoulheonome",
+    "sinais": ".",
+    "depois": "olimpicodeje",
+    "espaco": true
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "quenaotempai",
+    "sinais": "[...]",
+    "depois": "eunaoentendo",
+    "espaco": true
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "eelaolimpico",
+    "sinais": "?",
+    "depois": "macabeafingi",
+    "espaco": true
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "seaborrecido",
+    "sinais": ":",
+    "depois": "euseimasnaoq"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "aoquerodizer",
+    "sinais": "!",
+    "depois": "naofazmalnao"
    }
   ]
  },
@@ -406,6 +730,21 @@
     "antes": "oucopordiamelonetojc",
     "texto": "Obra completa",
     "depois": "riojaneironovaaguila"
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "vidaseverina",
+    "sinais": "",
+    "depois": "somosmuitoss",
+    "espaco": true
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "empoucatinta",
+    "sinais": ".",
+    "depois": "esesomosseve"
    }
   ]
  },
@@ -471,6 +810,34 @@
     "texto": "Canaã",
     "depois": "saopauloatica1998fra"
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "jocanaacanaa",
+    "sinais": "!",
+    "depois": "masohorizont"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "diacomosceus",
+    "sinais": ".",
+    "depois": "milkaunaosab",
+    "espaco": true
+   },
+   {
+    "tipo": "linha",
+    "antes": "danoinfinito",
+    "sinais": "...",
+    "depois": "canaacanaasu",
+    "espaco": true
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "adapromissao",
+    "sinais": ".",
+    "depois": "etudoerasile"
+   }
   ]
  },
  "2011-reaplicacao-D2-CD6-Q110": {
@@ -486,6 +853,80 @@
     "antes": "janaolavramelonetojc",
     "texto": "Morte e vida Severina e outros poemas para vozes",
     "depois": "riodejaneironovafron"
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "linha",
+    "antes": "uquemateinao",
+    "sinais": "”",
+    "depois": "aquemestaisc"
+   },
+   {
+    "tipo": "verso",
+    "antes": "maosdasalmas",
+    "sinais": ",",
+    "depois": "embrulhadone"
+   },
+   {
+    "tipo": "verso",
+    "antes": "adonessarede",
+    "sinais": "?",
+    "depois": "dizeiqueeusa"
+   },
+   {
+    "tipo": "linha",
+    "antes": "eiqueeusaiba",
+    "sinais": ".",
+    "depois": "aumdefuntode"
+   },
+   {
+    "tipo": "verso",
+    "antes": "rmaodasalmas",
+    "sinais": ",",
+    "depois": "quehamuitash"
+   },
+   {
+    "tipo": "verso",
+    "antes": "ashorasviaja",
+    "sinais": "",
+    "depois": "asuamoradaes"
+   },
+   {
+    "tipo": "linha",
+    "antes": "jaasuamorada",
+    "sinais": ".",
+    "depois": "esabeisqueme"
+   },
+   {
+    "tipo": "verso",
+    "antes": "maosdasalmas",
+    "sinais": ",",
+    "depois": "sabeiscomoel"
+   },
+   {
+    "tipo": "verso",
+    "antes": "moelesechama",
+    "sinais": "",
+    "depois": "ousechamavas"
+   },
+   {
+    "tipo": "linha",
+    "antes": "aousechamava",
+    "sinais": "?",
+    "depois": "severinolavr"
+   },
+   {
+    "tipo": "verso",
+    "antes": "rmaodasalmas",
+    "sinais": ",",
+    "depois": "severinolavr"
+   },
+   {
+    "tipo": "verso",
+    "antes": "rinolavrador",
+    "sinais": ",",
+    "depois": "masjanaolavr"
    }
   ]
  },
@@ -607,6 +1048,29 @@
     "texto": "Vidas secas",
     "depois": "riodejaneirorecord20"
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "mudanca",
+    "sinais": "",
+    "depois": "naplanicieav",
+    "espaco": true
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "acatingarala",
+    "sinais": ".",
+    "depois": "arrastaramse",
+    "espaco": true
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "spelamiseria",
+    "sinais": ".",
+    "depois": "orecursoutil",
+    "espaco": true
+   }
   ]
  },
  "2011-reaplicacao-D2-CD6-Q115": {
@@ -638,6 +1102,15 @@
     "antes": "omobercodahumanidade",
     "texto": "Veja",
     "depois": "abr2010adaptadosabes"
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "uznaevolucao",
+    "sinais": "",
+    "depois": "doisfosseisd",
+    "espaco": true
    }
   ]
  },
@@ -682,6 +1155,21 @@
     "antes": "ecnicadecomposicaoem",
     "texto": "O\nnascimento da crônica",
     "depois": "machadopermiteaoleit"
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "ntodacronica",
+    "sinais": "",
+    "depois": "haummeiocert",
+    "espaco": true
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "cadaacronica",
+    "sinais": ".",
+    "depois": "masleitorami"
    }
   ]
  },
@@ -750,6 +1238,40 @@
     "antes": "oredufba2009adaptado",
     "texto": "Glossário",
     "depois": "autoctonenativodeuma"
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "guasnobrasil",
+    "sinais": "",
+    "depois": "nobrasilocon",
+    "espaco": true
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "glossario",
+    "sinais": ":",
+    "depois": "autoctonenat"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "odeumaregiao",
+    "sinais": ".",
+    "depois": "diatopicoref"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "adocidadeetc",
+    "sinais": ".).",
+    "depois": "diastraticor"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "assessociais",
+    "sinais": ".",
+    "depois": "dopontodevis",
+    "espaco": true
    }
   ]
  },
@@ -820,6 +1342,28 @@
     "antes": "lylindermannseculoxx",
     "texto": "Revista Biblioteca Entre Livros",
     "depois": "vozesdaafricasaopaul"
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "textoi",
+    "sinais": "",
+    "depois": "brasilafrica",
+    "espaco": true
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "asilafricano",
+    "sinais": "",
+    "depois": "devariaspart"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "casculturais",
+    "sinais": ".",
+    "depois": "textoii",
+    "espaco": true
    }
   ]
  },
@@ -894,6 +1438,15 @@
     "texto": "sites",
     "depois": "derelacionamentoeaoo"
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "casdejornais",
+    "sinais": ".",
+    "depois": "deacordocomo",
+    "espaco": true
+   }
   ]
  },
  "2011-reaplicacao-D2-CD6-Q128": {
@@ -953,6 +1506,15 @@
     "texto": "blog",
     "depois": "etc"
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "textoii",
+    "sinais": "",
+    "depois": "sao68milhoes",
+    "espaco": true
+   }
   ]
  },
  "2011-reaplicacao-D2-CD6-Q129": {
@@ -974,6 +1536,69 @@
     "antes": "gilgbandalargacordel",
     "texto": "Geleia Geral",
     "depois": "2008disponivelemhttp"
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "verso",
+    "antes": "aipiraipirai",
+    "sinais": "",
+    "depois": "piraibandala"
+   },
+   {
+    "tipo": "verso",
+    "antes": "eumpouquinho",
+    "sinais": "",
+    "depois": "piraiinfovia"
+   },
+   {
+    "tipo": "verso",
+    "antes": "foviabilizou",
+    "sinais": "",
+    "depois": "osaresdomuni"
+   },
+   {
+    "tipo": "verso",
+    "antes": "iointeirinho",
+    "sinais": "",
+    "depois": "comcertezaam"
+   },
+   {
+    "tipo": "verso",
+    "antes": "didaprovocou",
+    "sinais": "",
+    "depois": "umcertovento"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "deredemoinho",
+    "sinais": "",
+    "depois": "diabodemenin",
+    "espaco": true
+   },
+   {
+    "tipo": "verso",
+    "antes": "inoagoraquer",
+    "sinais": "",
+    "depois": "umipodeumcom"
+   },
+   {
+    "tipo": "verso",
+    "antes": "tadornovinho",
+    "sinais": "",
+    "depois": "certoequeose"
+   },
+   {
+    "tipo": "verso",
+    "antes": "quervirarmar",
+    "sinais": "",
+    "depois": "certoequeose"
+   },
+   {
+    "tipo": "verso",
+    "antes": "oquernavegar",
+    "sinais": "",
+    "depois": "nomicrodomen"
    }
   ]
  },
@@ -1000,6 +1625,50 @@
     "antes": "ioveiculadonarevista",
     "texto": "Veja",
     "depois": "n278jul2009osargumen"
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "sacolas",
+    "sinais": "",
+    "depois": "porqueoptarp",
+    "espaco": true
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "amnossosavos",
+    "sinais": "?",
+    "depois": "omundoproduz",
+    "espaco": true
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "gardoplaneta",
+    "sinais": ".",
+    "depois": "calculaseque",
+    "espaco": true
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "sumaunicavez",
+    "sinais": ".",
+    "depois": "sacolasplast",
+    "espaco": true
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "rsufocamento",
+    "sinais": ".",
+    "depois": "variasredesd",
+    "espaco": true
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "smercadorias",
+    "sinais": ".",
+    "depois": "sacolasplast",
+    "espaco": true
    }
   ]
  },
@@ -1051,6 +1720,15 @@
     "texto": "Revista Língua Portuguesa",
     "depois": "anoiino6saopaulosegm"
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "voredalingua",
+    "sinais": "",
+    "depois": "aolongodostr",
+    "espaco": true
+   }
   ]
  },
  "2011-reaplicacao-D2-CD6-Q134": {
@@ -1078,6 +1756,17 @@
    }
   ]
  },
+ "2011-reaplicacao-D2-CD6-Q136": {
+  "trechos": [],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "egaraopontom",
+    "sinais": ".",
+    "depois": "sabendoqueos"
+   }
+  ]
+ },
  "2011-reaplicacao-D2-CD6-Q137": {
   "trechos": [],
   "duvidas": [
@@ -1092,6 +1781,60 @@
     "antes": "serveosdadosnatabela",
     "texto": "Número de pessoas que foram contaminadas pelo\nvírus, curadas e mortas, discriminadas por grupos\ncaracterísticos",
     "depois": "contaminadasnumerode"
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "adosnatabela",
+    "sinais": ":",
+    "depois": "numerodepess",
+    "espaco": true
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "acteristicos",
+    "sinais": "",
+    "depois": "contaminadas",
+    "espaco": true
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "taspelovirus",
+    "sinais": "",
+    "depois": "recemnascido"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "ntre3e10anos",
+    "sinais": "",
+    "depois": "idososcomida",
+    "espaco": true
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "98060e80anos",
+    "sinais": "",
+    "depois": "pessoascomal",
+    "espaco": true
+   }
+  ]
+ },
+ "2011-reaplicacao-D2-CD6-Q138": {
+  "trechos": [],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "dadediametro",
+    "sinais": ".",
+    "depois": "visandoexpan"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "60mdelargura",
+    "sinais": ".",
+    "depois": "quantoeledev",
+    "espaco": true
    }
   ]
  },
@@ -1109,6 +1852,14 @@
     "texto": "Almanaque Abril 2010",
     "depois": "saopauloabril2010com"
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "lfoialterada",
+    "sinais": ".",
+    "depois": "vejanografic"
+   }
   ]
  },
  "2011-reaplicacao-D2-CD6-Q140": {
@@ -1124,6 +1875,15 @@
     "antes": "restantevaiparaolixo",
     "texto": "Época",
     "depois": "saopauloglobon61929m"
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "fasplasticas",
+    "sinais": ".",
+    "depois": "nobrasilapro",
+    "espaco": true
    }
   ]
  },
@@ -1141,6 +1901,54 @@
     "antes": "adoa6050803020603010",
     "texto": "SIMULADO B",
     "depois": "8030603040901010sabe"
+   }
+  ]
+ },
+ "2011-reaplicacao-D2-CD6-Q142": {
+  "trechos": [],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "eexperiencia",
+    "sinais": ".",
+    "depois": "emumaplicati",
+    "espaco": true
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "omessepadrao",
+    "sinais": ".",
+    "depois": "umusuarioque",
+    "espaco": true
+   }
+  ]
+ },
+ "2011-reaplicacao-D2-CD6-Q143": {
+  "trechos": [],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "ocomprimento",
+    "sinais": ".",
+    "depois": "figura1figur"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "raroprograma",
+    "sinais": ".",
+    "depois": "noexemploant"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "ntidonaretar",
+    "sinais": ".",
+    "depois": "suponhaquema"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "ntidonaretar",
+    "sinais": ".",
+    "depois": "aequacaoalge"
    }
   ]
  },
@@ -1235,6 +2043,38 @@
     "texto": "L",
     "depois": "cinz25dom22"
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "ncoquadrados",
+    "sinais": ".",
+    "depois": "aareadoquadr"
+   }
+  ]
+ },
+ "2011-reaplicacao-D2-CD6-Q145": {
+  "trechos": [],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "assuasidades",
+    "sinais": ".",
+    "depois": "sabendoquean",
+    "espaco": true
+   }
+  ]
+ },
+ "2011-reaplicacao-D2-CD6-Q146": {
+  "trechos": [],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "ensoes5cm5cm",
+    "sinais": ".",
+    "depois": "considerando",
+    "espaco": true
+   }
   ]
  },
  "2011-reaplicacao-D2-CD6-Q147": {
@@ -1251,6 +2091,33 @@
     "texto": "Scientific American Brasil",
     "depois": "ano8n33adaptadoumaor"
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "300pordoador",
+    "sinais": ".",
+    "depois": "deacordocomo",
+    "espaco": true
+   }
+  ]
+ },
+ "2011-reaplicacao-D2-CD6-Q148": {
+  "trechos": [],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "om120lugares",
+    "sinais": ".",
+    "depois": "dototaldelug",
+    "espaco": true
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "idemforadele",
+    "sinais": ".",
+    "depois": "quantasvagas"
+   }
   ]
  },
  "2011-reaplicacao-D2-CD6-Q149": {
@@ -1266,6 +2133,18 @@
     "antes": "loreduzareadesmatada",
     "texto": "Boletim Agência FAPESP",
     "depois": "disponivelemhttpwwwa"
+   }
+  ]
+ },
+ "2011-reaplicacao-D2-CD6-Q150": {
+  "trechos": [],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "oobtendo28cm",
+    "sinais": ".",
+    "depois": "combasenessa",
+    "espaco": true
    }
   ]
  },
@@ -1289,6 +2168,54 @@
     "antes": "eapresentadonoquadro",
     "texto": "Tipos diferentes Quantidade Frequência\nde drogas de relativa\nutilizadas estudantes acumulada",
     "depois": "01400141100024240006"
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "tadonoquadro",
+    "sinais": ":",
+    "depois": "tiposdiferen",
+    "espaco": true
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "tesacumulada",
+    "sinais": "",
+    "depois": "014001411000"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "100total1000",
+    "sinais": "",
+    "depois": "auniversidad",
+    "espaco": true
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "entesdedroga",
+    "sinais": ".",
+    "depois": "deacordocoma",
+    "espaco": true
+   }
+  ]
+ },
+ "2011-reaplicacao-D2-CD6-Q152": {
+  "trechos": [],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "8horaspordia",
+    "sinais": ".",
+    "depois": "paraatenderu",
+    "espaco": true
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "redas8has16h",
+    "sinais": ".",
+    "depois": "amaquinaterm",
+    "espaco": true
    }
   ]
  },
@@ -1346,6 +2273,40 @@
     "texto": "Q",
     "depois": "1dosgraficosapresent"
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "ntadossaltos",
+    "sinais": "",
+    "depois": "aexpressaode",
+    "espaco": true
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "tosfemininos",
+    "sinais": ".",
+    "depois": "3ttalexpress",
+    "espaco": true
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "oeficienteq1",
+    "sinais": ".",
+    "depois": "dosgraficosa",
+    "espaco": true
+   }
+  ]
+ },
+ "2011-reaplicacao-D2-CD6-Q154": {
+  "trechos": [],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "adosmedem1cm",
+    "sinais": ".",
+    "depois": "considereque"
+   }
   ]
  },
  "2011-reaplicacao-D2-CD6-Q155": {
@@ -1353,6 +2314,14 @@
    {
     "tipo": "fonte",
     "texto": "Disponível em: http://www.dieese.org.br (adaptado)."
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "resce60aoano",
+    "sinais": ".",
+    "depois": "oaumentoperc"
    }
   ]
  },
@@ -1367,11 +2336,109 @@
    }
   ]
  },
+ "2011-reaplicacao-D2-CD6-Q157": {
+  "trechos": [],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "uintemaneira",
+    "sinais": ":",
+    "depois": "alimentacaor",
+    "espaco": true
+   },
+   {
+    "tipo": "verso",
+    "antes": "ntacaor60000",
+    "sinais": "",
+    "depois": "sauder30000t"
+   },
+   {
+    "tipo": "verso",
+    "antes": "0sauder30000",
+    "sinais": "",
+    "depois": "transporter1"
+   },
+   {
+    "tipo": "verso",
+    "antes": "sporter15000",
+    "sinais": "",
+    "depois": "educacaor350"
+   },
+   {
+    "tipo": "verso",
+    "antes": "ucacaor35000",
+    "sinais": "",
+    "depois": "lazerr20000g"
+   },
+   {
+    "tipo": "verso",
+    "antes": "0lazerr20000",
+    "sinais": "",
+    "depois": "gastoseventu"
+   },
+   {
+    "tipo": "verso",
+    "antes": "ntuaisr10000",
+    "sinais": "",
+    "depois": "poupancar500"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "aoaumentou10",
+    "sinais": "%.",
+    "depois": "paracontinua",
+    "espaco": true
+   }
+  ]
+ },
+ "2011-reaplicacao-D2-CD6-Q158": {
+  "trechos": [],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "valorinicial",
+    "sinais": ".",
+    "depois": "considereasi",
+    "espaco": true
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "eintoxicacao",
+    "sinais": ".",
+    "depois": "apressadoemr",
+    "espaco": true
+   }
+  ]
+ },
  "2011-reaplicacao-D2-CD6-Q159": {
   "trechos": [
    {
     "tipo": "fonte",
     "texto": "Disponível em: http://www.caixa.com.br. Acesso em: 29 abr. 2010 (adaptado)."
+   }
+  ]
+ },
+ "2011-reaplicacao-D2-CD6-Q160": {
+  "trechos": [],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "151211121314",
+    "sinais": ".",
+    "depois": "paracumprira",
+    "espaco": true
+   }
+  ]
+ },
+ "2011-reaplicacao-D2-CD6-Q161": {
+  "trechos": [],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "areapossivel",
+    "sinais": ".",
+    "depois": "aposaanalise",
+    "espaco": true
    }
   ]
  },
@@ -1483,6 +2550,15 @@
     "texto": "Revista Proteção",
     "depois": "abr2010disponivelemh"
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "brasilem2004",
+    "sinais": ".",
+    "depois": "quantidadede",
+    "espaco": true
+   }
   ]
  },
  "2011-reaplicacao-D2-CD6-Q164": {
@@ -1493,6 +2569,14 @@
     "antes": "adeartenaentradaouno",
     "texto": "hall",
     "depois": "dessepredioemcontrap"
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "formeafigura",
+    "sinais": ".",
+    "depois": "aareadafigur"
    }
   ]
  },
@@ -1516,6 +2600,39 @@
     "antes": "onumerodedisciplinas",
     "texto": "n",
     "depois": "escolhidaspeloalunoa"
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "daspeloaluno",
+    "sinais": ".",
+    "depois": "alexdesejama"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "maximor72000",
+    "sinais": ".",
+    "depois": "onumeromaxim",
+    "espaco": true
+   }
+  ]
+ },
+ "2011-reaplicacao-D2-CD6-Q166": {
+  "trechos": [],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "aficoaseguir",
+    "sinais": ".",
+    "depois": "eleprecisate"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "seriguala7cm",
+    "sinais": ".",
+    "depois": "supondoseque",
+    "espaco": true
    }
   ]
  },
@@ -1550,6 +2667,44 @@
     "antes": "ecargaieacargamaxima",
     "texto": "C",
     "depois": "emkgnointervalode70a"
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "dicesde70a74",
+    "sinais": ".",
+    "depois": "indicedecarg",
+    "espaco": true
+   }
+  ]
+ },
+ "2011-reaplicacao-D2-CD6-Q168": {
+  "trechos": [],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "scalacelsius",
+    "sinais": ".",
+    "depois": "ograficoquer",
+    "espaco": true
+   }
+  ]
+ },
+ "2011-reaplicacao-D2-CD6-Q169": {
+  "trechos": [],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "tascondicoes",
+    "sinais": ".",
+    "depois": "estaevolucao"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "aficoaseguir",
+    "sinais": ":",
+    "depois": "emqueinterva"
    }
   ]
  },
@@ -1595,6 +2750,26 @@
     "texto": "2008",
     "depois": "41500bancocentraldob"
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "nimonobrasil",
+    "sinais": ":",
+    "depois": "anor19947000"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "nobrasilanor",
+    "sinais": "$",
+    "depois": "199470001999"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "anor19947000",
+    "sinais": "",
+    "depois": "199913600200"
+   }
   ]
  },
  "2011-reaplicacao-D2-CD6-Q171": {
@@ -1602,6 +2777,39 @@
    {
     "tipo": "fonte",
     "texto": "Disponível em: http://www.realidadevirtual.com.br. Acesso em: 28 abr. 2010 (adaptado). Disponível em: http://www.imeusp.br. Acesso em: 28 abr. 2010 (adaptado)."
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "doseasregras",
+    "sinais": ".",
+    "depois": "asregrassao1"
+   },
+   {
+    "tipo": "verso",
+    "antes": "sasregrassao",
+    "sinais": ":",
+    "depois": "1umdiscomaio"
+   },
+   {
+    "tipo": "verso",
+    "antes": "umdiscomenor",
+    "sinais": ";",
+    "depois": "2podesemover"
+   },
+   {
+    "tipo": "verso",
+    "antes": "odiscoporvez",
+    "sinais": ";",
+    "depois": "3umdiscodeve"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "emovimentosy",
+    "sinais": "):",
+    "depois": "numerodepeca",
+    "espaco": true
    }
   ]
  },
@@ -1644,6 +2852,15 @@
     "texto": "E",
     "depois": "17192024comotodososj"
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "regularidade",
+    "sinais": ".",
+    "depois": "dessaformael",
+    "espaco": true
+   }
   ]
  },
  "2011-reaplicacao-D2-CD6-Q173": {
@@ -1659,6 +2876,44 @@
     "antes": "asaltou460mnaetapada",
     "texto": "Diamond League",
     "depois": "eterminouemprimeirol"
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "linha",
+    "antes": "esultadosfoi",
+    "sinais": ":",
+    "depois": "1olugarfabia",
+    "espaco": true
+   },
+   {
+    "tipo": "linha",
+    "antes": "murerbra460m",
+    "sinais": "",
+    "depois": "2olugaraleks"
+   },
+   {
+    "tipo": "linha",
+    "antes": "shivarus450m",
+    "sinais": "",
+    "depois": "3olugarannar"
+   },
+   {
+    "tipo": "linha",
+    "antes": "owskapol440m",
+    "sinais": "",
+    "depois": "4olugarmonik"
+   }
+  ]
+ },
+ "2011-reaplicacao-D2-CD6-Q174": {
+  "trechos": [],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "ndoasfiguras",
+    "sinais": ":",
+    "depois": "iiiiiiivvsup"
    }
   ]
  },
@@ -1711,6 +2966,21 @@
     "texto": "V",
     "depois": "cilindrocone3"
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "dabasede15cm",
+    "sinais": ".",
+    "depois": "acadareceita",
+    "espaco": true
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "nsegueobtere",
+    "sinais": "",
+    "depois": "πr2hvπr2hev"
+   }
   ]
  },
  "2011-reaplicacao-D2-CD6-Q177": {
@@ -1726,6 +2996,34 @@
     "antes": "ejaneiroaabrilde2010",
     "texto": "Exame",
     "depois": "21abr2010deacordocom"
+   }
+  ]
+ },
+ "2011-reaplicacao-D2-CD6-Q178": {
+  "trechos": [],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "sentamasruas",
+    "sinais": ".",
+    "depois": "considereque"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "uasdoesquema",
+    "sinais": ".",
+    "depois": "aempresacons"
+   }
+  ]
+ },
+ "2011-reaplicacao-D2-CD6-Q179": {
+  "trechos": [],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "eade1hectare",
+    "sinais": ".",
+    "depois": "oterrenoemde"
    }
   ]
  },

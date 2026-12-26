@@ -21,6 +21,26 @@
     "texto": "unbearable",
     "depois": "enfatizaa"
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "temperatures",
+    "sinais": ".",
+    "depois": "withthemercu"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "isedthealarm",
+    "sinais": ".",
+    "depois": "theyurgedtha"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "utiontooffer",
+    "sinais": ".",
+    "depois": "theglobalcli"
+   }
   ]
  },
  "2024-reaplicacao-D1-CD1-Q003-ingles": {
@@ -53,6 +73,20 @@
     "texto": "Migritude",
     "depois": "sanfranciscokayabook"
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "linha",
+    "antes": "arebeautiful",
+    "sinais": ".",
+    "depois": "hespeakshind"
+   },
+   {
+    "tipo": "linha",
+    "antes": "cestralpride",
+    "sinais": ".",
+    "depois": "fivelanguage"
+   }
   ]
  },
  "2024-reaplicacao-D1-CD1-Q001-espanhol": {
@@ -73,6 +107,54 @@
     "texto": "Gente de sangre Aymara",
     "depois": "aymarasquechuasnunca"
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "sangreaymara",
+    "sinais": "",
+    "depois": "aymarasquech"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "rdefendernos",
+    "sinais": ".",
+    "depois": "hansufridoel",
+    "espaco": true
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "rnuestrobien",
+    "sinais": ".",
+    "depois": "desdehacemuc",
+    "espaco": true
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "sangreaymara",
+    "sinais": "...",
+    "depois": "nuestragente"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "aapareciendo",
+    "sinais": "!",
+    "depois": "asicomodijon",
+    "espaco": true
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "nesendefensa",
+    "sinais": "...",
+    "depois": "aymarasquech"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "yeternamente",
+    "sinais": ".",
+    "depois": "nuestragente",
+    "espaco": true
+   }
   ]
  },
  "2024-reaplicacao-D1-CD1-Q002-espanhol": {
@@ -92,6 +174,86 @@
     "antes": "",
     "texto": "Una canción",
     "depois": "senorquieropreguntar"
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "linha",
+    "antes": "ignificaalgo",
+    "sinais": "?",
+    "depois": "unhombremuti"
+   },
+   {
+    "tipo": "linha",
+    "antes": "mbremutilado",
+    "sinais": "",
+    "depois": "mujeresviola"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "eresvioladas",
+    "sinais": "",
+    "depois": "enquemomento"
+   },
+   {
+    "tipo": "linha",
+    "antes": "aparalagente",
+    "sinais": "?",
+    "depois": "senordejamei"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "erasdelmundo",
+    "sinais": ".",
+    "depois": "senoraunnote"
+   },
+   {
+    "tipo": "linha",
+    "antes": "anipasaporte",
+    "sinais": ".",
+    "depois": "senorllevame"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "ecobrescuota",
+    "sinais": ".",
+    "depois": "senorayudame"
+   },
+   {
+    "tipo": "linha",
+    "antes": "senorayudame",
+    "sinais": ".",
+    "depois": "nuestrocamin"
+   },
+   {
+    "tipo": "linha",
+    "antes": "iasangrienta",
+    "sinais": ".",
+    "depois": "nuestrasangr"
+   },
+   {
+    "tipo": "linha",
+    "antes": "rasmexicanas",
+    "sinais": ".",
+    "depois": "nuestrodesti"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "trasfamilias",
+    "sinais": ".",
+    "depois": "senoraunnote"
+   },
+   {
+    "tipo": "linha",
+    "antes": "anipasaporte",
+    "sinais": ".",
+    "depois": "senorllevame"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "ecobrescuota",
+    "sinais": ".",
+    "depois": "senorllevame"
    }
   ]
  },
@@ -163,6 +325,20 @@
     "texto": "Yawar",
     "depois": "unapalabraquesignifi"
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "isimasafirma",
+    "sinais": ".",
+    "depois": "desdeninarox"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "idoenquechua",
+    "sinais": ".",
+    "depois": "latesisesuna"
+   }
   ]
  },
  "2024-reaplicacao-D1-CD1-Q006": {
@@ -189,6 +365,170 @@
     "texto": "Nova reunião",
     "depois": "19livrosdepoesiariod"
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "gualdesigual",
+    "sinais": "",
+    "depois": "eudesconfiav"
+   },
+   {
+    "tipo": "verso",
+    "antes": "udesconfiava",
+    "sinais": ":",
+    "depois": "todasashisto"
+   },
+   {
+    "tipo": "verso",
+    "antes": "nhosaoiguais",
+    "sinais": ".",
+    "depois": "todososfilme"
+   },
+   {
+    "tipo": "verso",
+    "antes": "nossaoiguais",
+    "sinais": ".",
+    "depois": "todososfilme"
+   },
+   {
+    "tipo": "verso",
+    "antes": "sessaoiguais",
+    "sinais": ".",
+    "depois": "todososbests"
+   },
+   {
+    "tipo": "verso",
+    "antes": "erssaoiguais",
+    "sinais": ".",
+    "depois": "todososcampe"
+   },
+   {
+    "tipo": "verso",
+    "antes": "defutebolsao",
+    "sinais": "",
+    "depois": "iguaistodoso"
+   },
+   {
+    "tipo": "verso",
+    "antes": "bolsaoiguais",
+    "sinais": ".",
+    "depois": "todososparti"
+   },
+   {
+    "tipo": "verso",
+    "antes": "dospoliticos",
+    "sinais": "",
+    "depois": "saoiguaistod"
+   },
+   {
+    "tipo": "verso",
+    "antes": "cossaoiguais",
+    "sinais": ".",
+    "depois": "todasasmulhe"
+   },
+   {
+    "tipo": "verso",
+    "antes": "eandamnamoda",
+    "sinais": "",
+    "depois": "saoiguaistod"
+   },
+   {
+    "tipo": "verso",
+    "antes": "odasaoiguais",
+    "sinais": ".",
+    "depois": "todasasexper"
+   },
+   {
+    "tipo": "verso",
+    "antes": "enciasdesexo",
+    "sinais": "",
+    "depois": "saoiguaistod"
+   },
+   {
+    "tipo": "verso",
+    "antes": "exosaoiguais",
+    "sinais": ".",
+    "depois": "todosossonet"
+   },
+   {
+    "tipo": "verso",
+    "antes": "dossaoiguais",
+    "sinais": "",
+    "depois": "etodostodoso"
+   },
+   {
+    "tipo": "verso",
+    "antes": "setodostodos",
+    "sinais": "",
+    "depois": "ospoemasemve"
+   },
+   {
+    "tipo": "verso",
+    "antes": "amenteiguais",
+    "sinais": ".",
+    "depois": "todasasguerr"
+   },
+   {
+    "tipo": "verso",
+    "antes": "ndosaoiguais",
+    "sinais": ".",
+    "depois": "todasasfomes"
+   },
+   {
+    "tipo": "verso",
+    "antes": "messaoiguais",
+    "sinais": ".",
+    "depois": "todososamore"
+   },
+   {
+    "tipo": "verso",
+    "antes": "iguaisiguais",
+    "sinais": "",
+    "depois": "iguaistodoso"
+   },
+   {
+    "tipo": "verso",
+    "antes": "srompimentos",
+    "sinais": ".",
+    "depois": "amorteeigual"
+   },
+   {
+    "tipo": "verso",
+    "antes": "eigualissima",
+    "sinais": ".",
+    "depois": "todasascriac"
+   },
+   {
+    "tipo": "verso",
+    "antes": "ezasaoiguais",
+    "sinais": ".",
+    "depois": "todasasacoes"
+   },
+   {
+    "tipo": "verso",
+    "antes": "tessaoiguais",
+    "sinais": ".",
+    "depois": "contudoohome"
+   },
+   {
+    "tipo": "verso",
+    "antes": "bichooucoisa",
+    "sinais": ".",
+    "depois": "ninguemeigua"
+   },
+   {
+    "tipo": "verso",
+    "antes": "gualaninguem",
+    "sinais": ".",
+    "depois": "todoserhuman"
+   },
+   {
+    "tipo": "verso",
+    "antes": "oeumestranho",
+    "sinais": "",
+    "depois": "impar"
+   }
   ]
  },
  "2024-reaplicacao-D1-CD1-Q007": {
@@ -214,6 +554,21 @@
     "antes": "altasociedademendesm",
     "texto": "A idade do serrote",
     "depois": "riodejaneirosabia196"
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "primajulieta",
+    "sinais": "",
+    "depois": "primajulieta",
+    "espaco": true
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "sanosdeidade",
+    "sinais": ".",
+    "depois": "apenaspelose"
    }
   ]
  },
@@ -252,6 +607,14 @@
     "antes": "sesobretudoeflexivel",
     "texto": "Revista Arco",
     "depois": "jornalismocientifico"
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "raosouvintes",
+    "sinais": ".",
+    "depois": "essearquivod"
    }
   ]
  },
@@ -337,6 +700,14 @@
     "texto": "Antes do baile verde",
     "depois": "saopaulociadasletras"
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "veropordosol",
+    "sinais": "",
+    "depois": "omatorasteir"
+   }
   ]
  },
  "2024-reaplicacao-D1-CD1-Q014": {
@@ -362,6 +733,26 @@
     "antes": "dadedetlingerjserray",
     "texto": "Pais e Filhos",
     "depois": "n637jan2024adaptadon"
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "dalicenca",
+    "sinais": "!",
+    "depois": "instituidano"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "meiodeumalei",
+    "sinais": ".",
+    "depois": "alicencapate"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "adeestendida",
+    "sinais": ".",
+    "depois": "especialista"
    }
   ]
  },
@@ -404,6 +795,33 @@
     "antes": "hosenxergavambritorc",
     "texto": "Faca",
     "depois": "saopaulocosacnaify20"
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "alenteromano",
+    "sinais": "",
+    "depois": "naorolarampe",
+    "espaco": true
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "araoencontro",
+    "sinais": ".",
+    "depois": "derrotadospe"
+   },
+   {
+    "tipo": "linha",
+    "antes": "agemconhecem",
+    "sinais": ".",
+    "depois": "vaemborasupl"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "plicouromano",
+    "sinais": ".",
+    "depois": "anselmodanta"
    }
   ]
  },
@@ -471,6 +889,69 @@
     "texto": "Saciologia goiana",
     "depois": "quantoaoteorelassedi"
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "textoi",
+    "sinais": "",
+    "depois": "meucarogilbe"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "carogilberto",
+    "sinais": ",",
+    "depois": "convivilonga"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "caiadobomfim",
+    "sinais": ".",
+    "depois": "vocerecebeua"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "roadesonetos",
+    "sinais": "?",
+    "depois": "umabracofrat"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "cofraternodo",
+    "sinais": "",
+    "depois": "paulobomfimt"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "opaulobomfim",
+    "sinais": "",
+    "depois": "textoiipreza",
+    "espaco": true
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "omfimtextoii",
+    "sinais": "",
+    "depois": "prezadoprofg"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "cumprimentos",
+    "sinais": "",
+    "depois": "querolheagra"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "mobrasileiro",
+    "sinais": ".",
+    "depois": "creianoaprec"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "eadmiracaodo",
+    "sinais": "",
+    "depois": "nelsonwsodre"
+   }
   ]
  },
  "2024-reaplicacao-D1-CD1-Q018": {
@@ -496,6 +977,82 @@
     "antes": "ehortelachicobuarque",
     "texto": "Construção",
     "depois": "saopaulophonogramphi"
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "verso",
+    "antes": "cotidiano",
+    "sinais": "[...]",
+    "depois": "seisdatardec"
+   },
+   {
+    "tipo": "verso",
+    "antes": "adeseesperar",
+    "sinais": "",
+    "depois": "elapegaemees"
+   },
+   {
+    "tipo": "verso",
+    "antes": "peranoportao",
+    "sinais": "",
+    "depois": "dizqueestamu"
+   },
+   {
+    "tipo": "verso",
+    "antes": "ucaprabeijar",
+    "sinais": "",
+    "depois": "emebeijacoma"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "bocadepaixao",
+    "sinais": "",
+    "depois": "todanoiteela",
+    "espaco": true
+   },
+   {
+    "tipo": "verso",
+    "antes": "naomeafastar",
+    "sinais": "",
+    "depois": "meianoiteela"
+   },
+   {
+    "tipo": "verso",
+    "antes": "raeternoamor",
+    "sinais": "",
+    "depois": "emeapertapra"
+   },
+   {
+    "tipo": "verso",
+    "antes": "quasesufocar",
+    "sinais": "",
+    "depois": "ememordecoma"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "abocadepavor",
+    "sinais": "",
+    "depois": "tododiaelafa",
+    "espaco": true
+   },
+   {
+    "tipo": "verso",
+    "antes": "osempreigual",
+    "sinais": "",
+    "depois": "mesacodeasse"
+   },
+   {
+    "tipo": "verso",
+    "antes": "horasdamanha",
+    "sinais": "",
+    "depois": "mesorriumsor"
+   },
+   {
+    "tipo": "verso",
+    "antes": "rrisopontual",
+    "sinais": "",
+    "depois": "emebeijacoma"
    }
   ]
  },
@@ -538,6 +1095,14 @@
     "antes": "ransformarapidinhoem",
     "texto": "asap” (as soon as possible",
     "depois": "amaioriadaspessoasex"
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "onaspossible",
+    "sinais": ").",
+    "depois": "amaioriadasp"
    }
   ]
  },
@@ -599,6 +1164,26 @@
     "texto": "Diário Popular",
     "depois": "ojornalquenaepocaofe"
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "textoi",
+    "sinais": "",
+    "depois": "lorcagaprocu"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "textoii",
+    "sinais": "",
+    "depois": "amaestriadal"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "aestriadaluz",
+    "sinais": "",
+    "depois": "sombrasduras"
+   }
   ]
  },
  "2024-reaplicacao-D1-CD1-Q022": {
@@ -618,6 +1203,14 @@
     "antes": "",
     "texto": "Fake news costumam ter erros de português",
     "depois": "mesmoparaquemnaodomi"
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "odasasnormas",
+    "sinais": ".",
+    "depois": "alemdomaisme"
    }
   ]
  },
@@ -646,6 +1239,27 @@
     "antes": "",
     "texto": "Mas, afinal: o corretor ortográfico\najuda ou atrapalha",
     "depois": "quemnuncapassouporaq"
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "aouatrapalha",
+    "sinais": "?",
+    "depois": "quemnuncapas",
+    "espaco": true
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "queumaaliada",
+    "sinais": ".",
+    "depois": "umespecialis"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "lhanaescrita",
+    "sinais": "?",
+    "depois": "deacordocomu"
    }
   ]
  },
@@ -687,6 +1301,75 @@
     "texto": "TEXTO II",
     "depois": "usptemprimeirocursod"
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "textoi",
+    "sinais": "",
+    "depois": "lanobairroqu"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "rroqueeumoro",
+    "sinais": "",
+    "depois": "etaotristeos"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "teosdiasmeus",
+    "sinais": "",
+    "depois": "poreuserumvi"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "erumvioleiro",
+    "sinais": "",
+    "depois": "muitagenteme"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "ntemeofendeu",
+    "sinais": "",
+    "depois": "mechamamdeva"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "mdevagabundo",
+    "sinais": "",
+    "depois": "muitatristez"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "ristezamedeu",
+    "sinais": "",
+    "depois": "maseusouenco"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "ouencorajado",
+    "sinais": "",
+    "depois": "eurezoprasao"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "prasaomateus",
+    "sinais": "",
+    "depois": "cantandoeuna"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "eunaofacomal",
+    "sinais": "",
+    "depois": "porqueestoul"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "textoii",
+    "sinais": "",
+    "depois": "usptemprimei",
+    "espaco": true
+   }
   ]
  },
  "2024-reaplicacao-D1-CD1-Q026": {
@@ -702,6 +1385,14 @@
    {
     "tipo": "fonte",
     "texto": "Disponível em: www.metropoles.com. Acesso em: 24 jan. 2024 (adaptado)."
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "erabloqueado",
+    "sinais": ".",
+    "depois": "aacaocontaco"
    }
   ]
  },
@@ -751,6 +1442,50 @@
     "texto": "Uma carta para Freud",
     "depois": "carofreudresolvilhee"
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "rtaparafreud",
+    "sinais": "",
+    "depois": "carofreudres"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "eudcarofreud",
+    "sinais": ",",
+    "depois": "resolvilhees"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "rancoedireto",
+    "sinais": ".",
+    "depois": "hojeresolvia"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "tenobanheiro",
+    "sinais": ".",
+    "depois": "romanticamen"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "esteproblema",
+    "sinais": ".",
+    "depois": "osenhordisse"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "mtambemconta",
+    "sinais": "?",
+    "depois": "osenhortambe"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "esteconselho",
+    "sinais": ".",
+    "depois": "ahmeuamigosi"
+   }
   ]
  },
  "2024-reaplicacao-D1-CD1-Q030": {
@@ -785,6 +1520,132 @@
     "texto": "Recado",
     "depois": "riodejaneiroemi1978f"
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "recado",
+    "sinais": "",
+    "depois": "semederumbei"
+   },
+   {
+    "tipo": "verso",
+    "antes": "beijoeugosto",
+    "sinais": "",
+    "depois": "semederumtap"
+   },
+   {
+    "tipo": "verso",
+    "antes": "mtapaeubrigo",
+    "sinais": "",
+    "depois": "semederumgri"
+   },
+   {
+    "tipo": "verso",
+    "antes": "gritonaocalo",
+    "sinais": "",
+    "depois": "semandarcala"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "armaiseufalo",
+    "sinais": "",
+    "depois": "massemederam",
+    "espaco": true
+   },
+   {
+    "tipo": "verso",
+    "antes": "oclaroaperto",
+    "sinais": "",
+    "depois": "seforfrancod"
+   },
+   {
+    "tipo": "verso",
+    "antes": "iretoeaberto",
+    "sinais": "",
+    "depois": "tocontigoami"
+   },
+   {
+    "tipo": "verso",
+    "antes": "migoenaoabro",
+    "sinais": "",
+    "depois": "vamosverodia"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "diabodeperto",
+    "sinais": "",
+    "depois": "masprestebem",
+    "espaco": true
+   },
+   {
+    "tipo": "verso",
+    "antes": "encaoseumoco",
+    "sinais": "",
+    "depois": "naoenguloafr"
+   },
+   {
+    "tipo": "verso",
+    "antes": "rutaeocaroco",
+    "sinais": "",
+    "depois": "minhavidaetu"
+   },
+   {
+    "tipo": "verso",
+    "antes": "etutanoeosso",
+    "sinais": "",
+    "depois": "liberdadevir"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "evirouprisao",
+    "sinais": "",
+    "depois": "seeamordeuer",
+    "espaco": true
+   },
+   {
+    "tipo": "verso",
+    "antes": "rdeuerecebeu",
+    "sinais": "",
+    "depois": "seesuorsoome"
+   },
+   {
+    "tipo": "verso",
+    "antes": "rsoomeueoseu",
+    "sinais": "",
+    "depois": "verboeuprami"
+   },
+   {
+    "tipo": "verso",
+    "antes": "amimjamorreu",
+    "sinais": "",
+    "depois": "quemmandavae"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "mimnemnasceu",
+    "sinais": "",
+    "depois": "evivereapren",
+    "espaco": true
+   },
+   {
+    "tipo": "verso",
+    "antes": "vereaprender",
+    "sinais": "",
+    "depois": "vavivereente"
+   },
+   {
+    "tipo": "verso",
+    "antes": "ndermalandro",
+    "sinais": "",
+    "depois": "vacompreende"
+   },
+   {
+    "tipo": "verso",
+    "antes": "acompreender",
+    "sinais": ",",
+    "depois": "vatratardevi"
+   }
   ]
  },
  "2024-reaplicacao-D1-CD1-Q032": {
@@ -800,6 +1661,83 @@
     "antes": "erdadepequenagullarf",
     "texto": "Dentro da noite veloz",
     "depois": "riodejaneirociviliza"
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "verso",
+    "antes": "oissaoquatro",
+    "sinais": "",
+    "depois": "seiqueavidav"
+   },
+   {
+    "tipo": "verso",
+    "antes": "idavaleapena",
+    "sinais": "",
+    "depois": "emboraopaose"
+   },
+   {
+    "tipo": "verso",
+    "antes": "opaosejacaro",
+    "sinais": "",
+    "depois": "ealiberdadep"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "rdadepequena",
+    "sinais": "",
+    "depois": "comoteusolho",
+    "espaco": true
+   },
+   {
+    "tipo": "verso",
+    "antes": "hossaoclaros",
+    "sinais": "",
+    "depois": "eatuapelemor"
+   },
+   {
+    "tipo": "verso",
+    "antes": "uapelemorena",
+    "sinais": "",
+    "depois": "comoeazulooc"
+   },
+   {
+    "tipo": "verso",
+    "antes": "eazulooceano",
+    "sinais": "",
+    "depois": "ealagoaseren"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "alagoaserena",
+    "sinais": "",
+    "depois": "comoumtempod",
+    "espaco": true
+   },
+   {
+    "tipo": "verso",
+    "antes": "mpodealegria",
+    "sinais": "",
+    "depois": "portrasdoter"
+   },
+   {
+    "tipo": "verso",
+    "antes": "errormeacena",
+    "sinais": "",
+    "depois": "eanoitecarre"
+   },
+   {
+    "tipo": "verso",
+    "antes": "ecarregaodia",
+    "sinais": "",
+    "depois": "noseucolodea"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "olodeacucena",
+    "sinais": "",
+    "depois": "seiquedoised",
+    "espaco": true
    }
   ]
  },
@@ -817,6 +1755,14 @@
     "texto": "Trinta e poucos",
     "depois": "saopaulociadasletras"
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "lhidosnahora",
+    "sinais": ".",
+    "depois": "umromancista"
+   }
   ]
  },
  "2024-reaplicacao-D1-CD1-Q034": {
@@ -824,6 +1770,26 @@
    {
     "tipo": "fonte",
     "texto": "Disponível em: www.cartacapital.com.br. Acesso em: 2 fev. 2024 (adaptado)."
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "datecnologia",
+    "sinais": ".",
+    "depois": "ainteligenci"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "mnarealidade",
+    "sinais": ".",
+    "depois": "acomissaoque"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "ssoeleitoral",
+    "sinais": ".",
+    "depois": "umaadvogadae"
    }
   ]
  },
@@ -851,6 +1817,15 @@
     "texto": "Folha de S. Paulo",
     "depois": "7dez2018nessacronica"
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "maosemlivros",
+    "sinais": "",
+    "depois": "outrodianumt",
+    "espaco": true
+   }
   ]
  },
  "2024-reaplicacao-D1-CD1-Q036": {
@@ -858,6 +1833,20 @@
    {
     "tipo": "fonte",
     "texto": "Disponível em: https://g1.globo.com. Acesso em: 15 jan. 2024 (adaptado)."
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "imentodabula",
+    "sinais": ".",
+    "depois": "consultarabu"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "mentoexplica",
+    "sinais": ".",
+    "depois": "parafacilita"
    }
   ]
  },
@@ -887,6 +1876,50 @@
     "texto": "Novo Dicionário Eletrônico Aurélio",
     "depois": "versao50osverbetesco"
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "verso",
+    "antes": "panela",
+    "sinais": "",
+    "depois": "dolatpannell"
+   },
+   {
+    "tipo": "verso",
+    "antes": "nafrigideira",
+    "sinais": "’.]",
+    "depois": "substantivof"
+   },
+   {
+    "tipo": "verso",
+    "antes": "tivofeminino",
+    "sinais": ".",
+    "depois": "1vasilhadeba"
+   },
+   {
+    "tipo": "linha",
+    "antes": "odealimentos",
+    "sinais": ".",
+    "depois": "2oconteudode"
+   },
+   {
+    "tipo": "linha",
+    "antes": "neladefeijao",
+    "sinais": ".",
+    "depois": "3figvpanelin"
+   },
+   {
+    "tipo": "linha",
+    "antes": "panelinha1a4",
+    "sinais": ").",
+    "depois": "4girnadegast"
+   },
+   {
+    "tipo": "linha",
+    "antes": "egastraseiro",
+    "sinais": ".",
+    "depois": "5brascavidad"
+   }
   ]
  },
  "2024-reaplicacao-D1-CD1-Q038": {
@@ -906,6 +1939,27 @@
     "antes": "",
     "texto": "Um ano depois de ter sido criado, o ChatGPT\nferramenta capaz de produzir textos em\nqualquer área, generalizou-se, gerando\ndúvidas sobre autoria de teses e trabalhos",
     "depois": "umprofessordafaculda"
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "esetrabalhos",
+    "sinais": "",
+    "depois": "umprofessord",
+    "espaco": true
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "osporhumanos",
+    "sinais": "”.",
+    "depois": "oprofessorti"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "raldostextos",
+    "sinais": ".",
+    "depois": "autilizacaod"
    }
   ]
  },
@@ -936,6 +1990,14 @@
     "antes": "mestrevitalino",
     "texto": "Ceia",
     "depois": "ceramicapolicromada1"
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "linha",
+    "antes": "apolicromada",
+    "sinais": ".",
+    "depois": "1424cmacervo"
    }
   ]
  },
@@ -999,6 +2061,56 @@
     "tipo": "fonte",
     "texto": "FERNANDES, D. Disponível em: https://claudia.abril.com.br. Acesso em: 15 out. 2021 (adaptado)."
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "ezmaiscomuns",
+    "sinais": ".",
+    "depois": "preocupadoco"
+   },
+   {
+    "tipo": "linha",
+    "antes": "alhemsaoelas",
+    "sinais": ":",
+    "depois": "semprelerano"
+   },
+   {
+    "tipo": "linha",
+    "antes": "ticiainteira",
+    "sinais": ";",
+    "depois": "checarquempu"
+   },
+   {
+    "tipo": "linha",
+    "antes": "icouamateria",
+    "sinais": ";",
+    "depois": "conferiradat"
+   },
+   {
+    "tipo": "linha",
+    "antes": "dapublicacao",
+    "sinais": ";",
+    "depois": "pesquisarame"
+   },
+   {
+    "tipo": "linha",
+    "antes": "outrasfontes",
+    "sinais": ";",
+    "depois": "naoacreditar"
+   },
+   {
+    "tipo": "linha",
+    "antes": "estanasredes",
+    "sinais": ";",
+    "depois": "desconfiarde"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "tosadjetivos",
+    "sinais": ".",
+    "depois": "efundamental"
+   }
   ]
  },
  "2024-reaplicacao-D1-CD1-Q044": {
@@ -1024,6 +2136,69 @@
     "antes": "saiaacomprasalencarj",
     "texto": "Lucíola",
     "depois": "disponivelemwwwdomin"
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "xix",
+    "sinais": "",
+    "depois": "talveznaosel",
+    "espaco": true
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "abocadelucia",
+    "sinais": ".",
+    "depois": "eraumhomemde"
+   },
+   {
+    "tipo": "linha",
+    "antes": "oativafigura",
+    "sinais": ".",
+    "depois": "quemeestesen"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "gunteialucia",
+    "sinais": ".",
+    "depois": "elaperturbou"
+   },
+   {
+    "tipo": "linha",
+    "antes": "aperturbouse",
+    "sinais": ".",
+    "depois": "eumsujeitoqu"
+   },
+   {
+    "tipo": "linha",
+    "antes": "meusnegocios",
+    "sinais": ".",
+    "depois": "queimportant"
+   },
+   {
+    "tipo": "linha",
+    "antes": "ncumbirdeles",
+    "sinais": "?",
+    "depois": "comprasnaote"
+   },
+   {
+    "tipo": "linha",
+    "antes": "odalocomisso",
+    "sinais": "?",
+    "depois": "tambemsouciu"
+   },
+   {
+    "tipo": "linha",
+    "antes": "soaalemdemim",
+    "sinais": ".",
+    "depois": "essehomemequ"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "uaseumcriado",
+    "sinais": ".",
+    "depois": "apalavraprod"
    }
   ]
  },
@@ -1211,6 +2386,22 @@
     "texto": "O negacionismo como erudição",
     "depois": "disponivelemwww1folh"
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "textoi",
+    "sinais": "",
+    "depois": "fazendeirobr",
+    "espaco": true
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "textoii",
+    "sinais": "",
+    "depois": "oquenasceupr",
+    "espaco": true
+   }
   ]
  },
  "2024-reaplicacao-D1-CD1-Q055": {
@@ -1234,6 +2425,33 @@
    {
     "tipo": "fonte",
     "texto": "Disponível em: https://brazil.iom.int. Acesso em: 6 out. 2021 (adaptado)."
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "eficiaatodos",
+    "sinais": ".",
+    "depois": "objetivospro"
+   },
+   {
+    "tipo": "linha",
+    "antes": "dosobjetivos",
+    "sinais": ":",
+    "depois": "promoveramig",
+    "espaco": true
+   },
+   {
+    "tipo": "linha",
+    "antes": "racaoregular",
+    "sinais": ";",
+    "depois": "reduziramigr"
+   },
+   {
+    "tipo": "linha",
+    "antes": "daeirregular",
+    "sinais": ";",
+    "depois": "protegerosdi"
    }
   ]
  },
@@ -1451,6 +2669,38 @@
     "texto": "Ciência: conceitos-chave em filosofia",
     "depois": "portoalegreartmed200"
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "snen1ebranco",
+    "sinais": ".",
+    "depois": "cisnen2ebran"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "snen2ebranco",
+    "sinais": ".",
+    "depois": "cisnen534ebr"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "snen2ebranco",
+    "sinais": "...",
+    "depois": "cisnen534ebr"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "en534ebranco",
+    "sinais": ".",
+    "depois": "conclusaotod"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "en534ebranco",
+    "sinais": "...",
+    "depois": "conclusaotod"
+   }
   ]
  },
  "2024-reaplicacao-D1-CD1-Q069": {
@@ -1529,6 +2779,34 @@
     "texto": "Em 1881, o Dragão do Mar impediu o\ntráfico de escravos",
     "depois": "disponivelemwwwbngov"
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "textoi",
+    "sinais": "",
+    "depois": "naoveiodoceu",
+    "espaco": true
+   },
+   {
+    "tipo": "verso",
+    "antes": "naoveiodoceu",
+    "sinais": "",
+    "depois": "nemdasmaosde"
+   },
+   {
+    "tipo": "verso",
+    "antes": "maosdeisabel",
+    "sinais": "",
+    "depois": "aliberdadeeu"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "textoii",
+    "sinais": "",
+    "depois": "praticodopor",
+    "espaco": true
+   }
   ]
  },
  "2024-reaplicacao-D1-CD1-Q072": {
@@ -1570,6 +2848,15 @@
     "antes": "todosafricanoscurrya",
     "texto": "National Geographic",
     "depois": "ago2019adaptadoemrel"
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "iroseuropeus",
+    "sinais": "?",
+    "depois": "novaspesquis",
+    "espaco": true
    }
   ]
  },
@@ -1653,6 +2940,52 @@
     "texto": "A plataforma marítima que virou país",
     "depois": "disponivelemhttpshis"
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "textoi",
+    "sinais": "",
+    "depois": "nofinaldadec",
+    "espaco": true
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "eburocracias",
+    "sinais": ".",
+    "depois": "logoaexotica"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "speradorigor",
+    "sinais": ".",
+    "depois": "apesardosseu"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "avamimpostos",
+    "sinais": ".",
+    "depois": "ilhadasrosas"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "textoii",
+    "sinais": "",
+    "depois": "em2desetembr",
+    "espaco": true
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "lgumdinheiro",
+    "sinais": ".",
+    "depois": "parabatesofa"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "terranullius",
+    "sinais": ".",
+    "depois": "obviamenteog"
+   }
   ]
  },
  "2024-reaplicacao-D1-CD1-Q076": {
@@ -1699,6 +3032,22 @@
     "texto": "Arte e democracia",
     "depois": "disponivelemhttpsgau"
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "textoi",
+    "sinais": "",
+    "depois": "apartirdaseg",
+    "espaco": true
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "textoii",
+    "sinais": "",
+    "depois": "aliberdadear",
+    "espaco": true
+   }
   ]
  },
  "2024-reaplicacao-D1-CD1-Q077": {
@@ -1744,6 +3093,21 @@
     "antes": "emeucoracaoandradecd",
     "texto": "Antologia poética",
     "depois": "riodejaneirorecord19"
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "textoi",
+    "sinais": "",
+    "depois": "emuitoimport",
+    "espaco": true
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "textoii",
+    "sinais": "",
+    "depois": "mundomundova"
    }
   ]
  },
@@ -1798,6 +3162,80 @@
     "antes": "opensadoratequandoin",
     "texto": "Seja você mesmo\nmas não seja sempre o mesmo",
     "depois": "riodejaneirosonymusi"
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "textoi",
+    "sinais": "",
+    "depois": "pormeiodedif"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "textoii",
+    "sinais": "",
+    "depois": "naoadiantaol"
+   },
+   {
+    "tipo": "verso",
+    "antes": "feepoucaluta",
+    "sinais": "",
+    "depois": "levantaaique"
+   },
+   {
+    "tipo": "verso",
+    "antes": "remuitagreve",
+    "sinais": "",
+    "depois": "vocepodeevoc"
+   },
+   {
+    "tipo": "verso",
+    "antes": "devepodecrer",
+    "sinais": "",
+    "depois": "naoadiantaol"
+   },
+   {
+    "tipo": "verso",
+    "antes": "arapranaover",
+    "sinais": "",
+    "depois": "seligaaiquet"
+   },
+   {
+    "tipo": "verso",
+    "antes": "ruzesoporque",
+    "sinais": "",
+    "depois": "jesussofreun"
+   },
+   {
+    "tipo": "verso",
+    "antes": "ejesussofreu",
+    "sinais": "",
+    "depois": "numquerdizer"
+   },
+   {
+    "tipo": "verso",
+    "antes": "nhaquesofrer",
+    "sinais": "",
+    "depois": "atequandovoc"
+   },
+   {
+    "tipo": "verso",
+    "antes": "rusandoredea",
+    "sinais": "",
+    "depois": "rindodapropr"
+   },
+   {
+    "tipo": "verso",
+    "antes": "priatragedia",
+    "sinais": "?",
+    "depois": "atequandovoc"
+   },
+   {
+    "tipo": "verso",
+    "antes": "rusandoredea",
+    "sinais": "",
+    "depois": "pobrericoouc"
    }
   ]
  },
@@ -1881,6 +3319,36 @@
     "texto": "TEXTO II\nJustiça tardia não é justiça”, diz juiz que prendeu\no ditador chileno Augusto Pinochet",
     "depois": "duranteascerimoniasp"
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "textoi",
+    "sinais": "",
+    "depois": "justicachile",
+    "espaco": true
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "devictorjara",
+    "sinais": "",
+    "depois": "asvesperasdo",
+    "espaco": true
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "textoii",
+    "sinais": "",
+    "depois": "justicatardi",
+    "espaco": true
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "ustopinochet",
+    "sinais": "",
+    "depois": "duranteascer",
+    "espaco": true
+   }
   ]
  },
  "2024-reaplicacao-D1-CD1-Q084": {
@@ -1888,6 +3356,14 @@
    {
     "tipo": "fonte",
     "texto": "Disponível em: http://radioagencianacional.ebc.com.br. Acesso em: 7 dez. 2017."
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "aacaboupresa",
+    "sinais": ".",
+    "depois": "asprimeirasf"
    }
   ]
  },

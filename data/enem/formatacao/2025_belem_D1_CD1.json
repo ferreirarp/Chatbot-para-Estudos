@@ -65,6 +65,26 @@
     "texto": "the gifts that my ancestors gave",
     "depois": ""
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "stillirise",
+    "sinais": "",
+    "depois": "outofthehuts"
+   },
+   {
+    "tipo": "linha",
+    "antes": "earinthetide",
+    "sinais": ".",
+    "depois": "leavingbehin"
+   },
+   {
+    "tipo": "linha",
+    "antes": "peoftheslave",
+    "sinais": ".",
+    "depois": "iriseiriseir"
+   }
   ]
  },
  "2025-belem-D1-CD1-Q002-ingles": {
@@ -123,6 +143,15 @@
     "texto": "The House on Mango Street",
     "depois": "londresbloomsbury200"
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "myname",
+    "sinais": "",
+    "depois": "inenglishmyn",
+    "espaco": true
+   }
   ]
  },
  "2025-belem-D1-CD1-Q001-espanhol": {
@@ -146,6 +175,14 @@
     "antes": "olasaousaraexpressao",
     "texto": "me dio luces",
     "depois": "oautorrefereseaomome"
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "tadesushijos",
+    "sinais": ".",
+    "depois": "elacosoescol"
    }
   ]
  },
@@ -176,6 +213,15 @@
     "antes": "",
     "texto": "América morena",
     "depois": "soyguaranienparaguay"
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "aysoycharrua",
+    "sinais": ".",
+    "depois": "soyelkunacol",
+    "espaco": true
    }
   ]
  },
@@ -208,6 +254,75 @@
     "antes": "madrifundamentos1987",
     "texto": "Las tinieblas de tu memoria negra",
     "depois": "eumaobraqueretrataav"
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "linha",
+    "antes": "memorianegra",
+    "sinais": "",
+    "depois": "puedeselegir",
+    "espaco": true
+   },
+   {
+    "tipo": "linha",
+    "antes": "sentiaanadio",
+    "sinais": ":",
+    "depois": "peroquehabla"
+   },
+   {
+    "tipo": "linha",
+    "antes": "uncaestasolo",
+    "sinais": "[...]",
+    "depois": "yestoreveren"
+   },
+   {
+    "tipo": "linha",
+    "antes": "oqueamigomio",
+    "sinais": "?",
+    "depois": "puesorgullou"
+   },
+   {
+    "tipo": "linha",
+    "antes": "depresuncion",
+    "sinais": "[...]",
+    "depois": "orgullomeobj"
+   },
+   {
+    "tipo": "linha",
+    "antes": "tosusurrante",
+    "sinais": ".",
+    "depois": "orgulloamigo"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "vidaladedios",
+    "sinais": ".",
+    "depois": "yluegosabien"
+   },
+   {
+    "tipo": "linha",
+    "antes": "baaresponder",
+    "sinais": ":",
+    "depois": "esestetucaso"
+   },
+   {
+    "tipo": "linha",
+    "antes": "esestetucaso",
+    "sinais": "?",
+    "depois": "noreverencia"
+   },
+   {
+    "tipo": "linha",
+    "antes": "eseseamicaso",
+    "sinais": ".",
+    "depois": "hijomiorepli"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "lpadrerector",
+    "sinais": ".",
+    "depois": "mediolaimpre"
    }
   ]
  },
@@ -344,6 +459,140 @@
     "texto": "Ay Kakyri Tama",
     "depois": "eumoronacidadesaopau"
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "ndioeunaosou",
+    "sinais": "",
+    "depois": "naomechamede"
+   },
+   {
+    "tipo": "verso",
+    "antes": "eindioporque",
+    "sinais": "",
+    "depois": "essenomenunc"
+   },
+   {
+    "tipo": "verso",
+    "antes": "amepertenceu",
+    "sinais": "",
+    "depois": "nemcomoapeli"
+   },
+   {
+    "tipo": "verso",
+    "antes": "doquerolevar",
+    "sinais": "",
+    "depois": "umerroquecol"
+   },
+   {
+    "tipo": "verso",
+    "antes": "lombocometeu",
+    "sinais": ".",
+    "depois": "porumerroder"
+   },
+   {
+    "tipo": "verso",
+    "antes": "umerroderota",
+    "sinais": "",
+    "depois": "colomboemmeu"
+   },
+   {
+    "tipo": "verso",
+    "antes": "odesembarcou",
+    "sinais": "",
+    "depois": "enodesejodea"
+   },
+   {
+    "tipo": "verso",
+    "antes": "indiaschegar",
+    "sinais": "",
+    "depois": "comonomedein"
+   },
+   {
+    "tipo": "verso",
+    "antes": "iomeapelidou",
+    "sinais": ".",
+    "depois": "chegoutardee"
+   },
+   {
+    "tipo": "verso",
+    "antes": "iomeapelidou",
+    "sinais": "[...]",
+    "depois": "chegoutardee"
+   },
+   {
+    "tipo": "verso",
+    "antes": "jaestavaaqui",
+    "sinais": "",
+    "depois": "caravelaapor"
+   },
+   {
+    "tipo": "verso",
+    "antes": "portoubemali",
+    "sinais": "",
+    "depois": "euvihomembra"
+   },
+   {
+    "tipo": "verso",
+    "antes": "mbrancosubir",
+    "sinais": "",
+    "depois": "naminhaukame"
+   },
+   {
+    "tipo": "verso",
+    "antes": "ukameescondi",
+    "sinais": ".",
+    "depois": "indioeunaoso"
+   },
+   {
+    "tipo": "verso",
+    "antes": "ukameescondi",
+    "sinais": "[...]",
+    "depois": "indioeunaoso"
+   },
+   {
+    "tipo": "verso",
+    "antes": "ndioeunaosou",
+    "sinais": ".",
+    "depois": "soukambebaso"
+   },
+   {
+    "tipo": "verso",
+    "antes": "bebasoutembe",
+    "sinais": "",
+    "depois": "soukokamasou"
+   },
+   {
+    "tipo": "verso",
+    "antes": "amasousatare",
+    "sinais": "",
+    "depois": "souguaraniso"
+   },
+   {
+    "tipo": "verso",
+    "antes": "nisouarawate",
+    "sinais": "",
+    "depois": "soutikunasou"
+   },
+   {
+    "tipo": "verso",
+    "antes": "kunasousurui",
+    "sinais": "",
+    "depois": "soutupinamba"
+   },
+   {
+    "tipo": "verso",
+    "antes": "mbasoupataxo",
+    "sinais": "",
+    "depois": "souterenasou"
+   },
+   {
+    "tipo": "verso",
+    "antes": "enasoutukano",
+    "sinais": "",
+    "depois": "resistocomra"
+   }
   ]
  },
  "2025-belem-D1-CD1-Q012": {
@@ -371,6 +620,27 @@
     "antes": "",
     "texto": "A importância da leitura de alto nível",
     "depois": "aleituradealtonivele"
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "adealtonivel",
+    "sinais": "",
+    "depois": "aleituradeal",
+    "espaco": true
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "naeradigital",
+    "sinais": ".",
+    "depois": "emumambiente"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "desdeleitura",
+    "sinais": ".",
+    "depois": "portantopedi"
    }
   ]
  },
@@ -438,6 +708,15 @@
     "texto": "Diário do hospício\nO cemitério dos vivos",
     "depois": "riodejaneirobibliote"
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "fatoeaficcao",
+    "sinais": "",
+    "depois": "nestevolumed",
+    "espaco": true
+   }
   ]
  },
  "2025-belem-D1-CD1-Q017": {
@@ -453,6 +732,20 @@
     "antes": "trohoraspordiacruzea",
     "texto": "Solitária",
     "depois": "saopaulociadasletras"
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "oalinoescuro",
+    "sinais": "[...]",
+    "depois": "atequeacabar"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "nodiminutivo",
+    "sinais": ".",
+    "depois": "quandoteruma"
    }
   ]
  },
@@ -477,6 +770,44 @@
     "antes": "oesquecidaslacerdang",
     "texto": "Manual de tapeçaria",
     "depois": "riodejaneirophilobib"
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "naoeprovavel",
+    "sinais": "):",
+    "depois": "ecomovedorse"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "naoeprovavel",
+    "sinais": "[...]",
+    "depois": "ecomovedorse"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "obreoslivros",
+    "sinais": "!",
+    "depois": "maisumavezom"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "obreoslivros",
+    "sinais": "[...]",
+    "depois": "maisumavezom"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "oceudofuturo",
+    "sinais": ".”",
+    "depois": "commuitovaga"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "oceudofuturo",
+    "sinais": "[...]",
+    "depois": "commuitovaga"
    }
   ]
  },
@@ -536,6 +867,59 @@
     "texto": "E... Feito luz",
     "depois": "florianopolisnd2006n"
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "coracaoticao",
+    "sinais": "",
+    "depois": "queromelambu"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "nomeudestino",
+    "sinais": ".",
+    "depois": "naoqueroserp",
+    "espaco": true
+   },
+   {
+    "tipo": "verso",
+    "antes": "rpardamulata",
+    "sinais": "",
+    "depois": "souafrobrasi"
+   },
+   {
+    "tipo": "verso",
+    "antes": "leiramineira",
+    "sinais": ".",
+    "depois": "bisnetadeuma"
+   },
+   {
+    "tipo": "verso",
+    "antes": "neirabisneta",
+    "sinais": "",
+    "depois": "deumaprinces"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "sadebenguela",
+    "sinais": ".",
+    "depois": "naosereirefe",
+    "espaco": true
+   },
+   {
+    "tipo": "linha",
+    "antes": "omepertencem",
+    "sinais": ".",
+    "depois": "querosentirm"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "ocomoumticao",
+    "sinais": ".",
+    "depois": "naovoudeixar",
+    "espaco": true
+   }
   ]
  },
  "2025-belem-D1-CD1-Q023": {
@@ -562,6 +946,15 @@
     "texto": "O sol na cabeça",
     "depois": "saopaulociadasletras"
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "orboletaazul",
+    "sinais": "",
+    "depois": "ninguemnasce",
+    "espaco": true
+   }
   ]
  },
  "2025-belem-D1-CD1-Q024": {
@@ -577,6 +970,14 @@
     "antes": "esdecombateemequipeo",
     "texto": "tank",
     "depois": "funcionacomoumescudo"
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "essesespacos",
+    "sinais": ".",
+    "depois": "umcasoemevid"
    }
   ]
  },
@@ -608,6 +1009,20 @@
     "texto": "Percentual de atletas por sexo nos Jogos Olímpicos\nEdição dos Jogos Mulheres (%) Homens",
     "depois": "paris192443957losang"
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "timoscemanos",
+    "sinais": ".",
+    "depois": "percentualde"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "ris192443957",
+    "sinais": "",
+    "depois": "losangeles19"
+   }
   ]
  },
  "2025-belem-D1-CD1-Q027": {
@@ -634,6 +1049,15 @@
     "texto": "Arte para quê",
     "depois": "apreocupacaosocialna"
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "obramultipla",
+    "sinais": "",
+    "depois": "naexperienci",
+    "espaco": true
+   }
   ]
  },
  "2025-belem-D1-CD1-Q028": {
@@ -641,6 +1065,14 @@
    {
     "tipo": "fonte",
     "texto": "Disponível em: https://outraspalavras.net. Acesso em: 24 jan. 2024 (adaptado)."
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "distopiapura",
+    "sinais": ".",
+    "depois": "ocerceamento"
    }
   ]
  },
@@ -667,6 +1099,57 @@
     "antes": "rreismfdosaescravain",
     "texto": "A escrava",
     "depois": "antologiadeprosaever"
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "aescrava",
+    "sinais": "",
+    "depois": "sentimetocad",
+    "espaco": true
+   },
+   {
+    "tipo": "linha",
+    "antes": "emanifestado",
+    "sinais": ".",
+    "depois": "sigamosentao"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "ntaotorneieu",
+    "sinais": ".",
+    "depois": "gabrielcamin"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "aacompanhalo",
+    "sinais": ".",
+    "depois": "emmenosdequi"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "aseuhabitava",
+    "sinais": ".",
+    "depois": "eubemconheci"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "lesinfelizes",
+    "sinais": ".",
+    "depois": "simavinditad"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "primirofraco",
+    "sinais": ".",
+    "depois": "masdeixardep"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "quilidadenao",
+    "sinais": ".",
+    "depois": "tomeicomcora"
    }
   ]
  },
@@ -714,6 +1197,14 @@
     "texto": "Arte visual dos povos tiriyó e Kaxuyana",
     "depois": "padroesdeumaestetica"
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "mamdeimenuru",
+    "sinais": ".",
+    "depois": "observandoas"
+   }
   ]
  },
  "2025-belem-D1-CD1-Q031": {
@@ -746,6 +1237,26 @@
     "texto": "Mistérios do Rio",
     "depois": "riodejaneirosecretar"
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "uesedabomdia",
+    "sinais": ".",
+    "depois": "omaiorperigo"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "omorroabaixo",
+    "sinais": ".",
+    "depois": "aquelagenteq"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "esquetemtudo",
+    "sinais": ".",
+    "depois": "semhigienese"
+   }
   ]
  },
  "2025-belem-D1-CD1-Q033": {
@@ -772,6 +1283,45 @@
     "texto": "Contos plausíveis",
     "depois": "riodejaneirojolympio"
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "reoresponder",
+    "sinais": "",
+    "depois": "oespelhorecu",
+    "espaco": true
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "tosilencioso",
+    "sinais": ".",
+    "depois": "laviniaretir"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "msubstituido",
+    "sinais": ".",
+    "depois": "oterceiroesp"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "oisacomcoisa",
+    "sinais": ".",
+    "depois": "umquartoespe"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "araconclusao",
+    "sinais": ".",
+    "depois": "laviniaapelo"
+   },
+   {
+    "tipo": "linha",
+    "antes": "perguntoulhe",
+    "sinais": ":",
+    "depois": "mulherhavera"
+   }
   ]
  },
  "2025-belem-D1-CD1-Q034": {
@@ -792,6 +1342,169 @@
     "texto": "PODER JUDICIÁRIO\nTRIBUNAL DE JUSTIÇA DO ESTADO DA BAHIA\nVARA CRIMINAL DA COMARCA DE SENHOR DO BONFIM\nDECIDAM",
     "depois": "noembalodaemocaosanf"
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "onfimdecidam",
+    "sinais": "”",
+    "depois": "noembalodaem",
+    "espaco": true
+   },
+   {
+    "tipo": "verso",
+    "antes": "balodaemocao",
+    "sinais": "",
+    "depois": "sanfoneirosp"
+   },
+   {
+    "tipo": "verso",
+    "antes": "sanfonavelha",
+    "sinais": "",
+    "depois": "queumdiajafo"
+   },
+   {
+    "tipo": "verso",
+    "antes": "diajafoibela",
+    "sinais": "",
+    "depois": "hojeelaecast"
+   },
+   {
+    "tipo": "verso",
+    "antes": "tadadacancao",
+    "sinais": "",
+    "depois": "condenadaavi"
+   },
+   {
+    "tipo": "verso",
+    "antes": "avivergelada",
+    "sinais": "",
+    "depois": "nobanheiroda"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "eirodaprisao",
+    "sinais": "",
+    "depois": "eosanfoneiro",
+    "espaco": true
+   },
+   {
+    "tipo": "verso",
+    "antes": "roengaiolado",
+    "sinais": "",
+    "depois": "semavozosded"
+   },
+   {
+    "tipo": "verso",
+    "antes": "edoseopulmao",
+    "sinais": "",
+    "depois": "distantedasa"
+   },
+   {
+    "tipo": "verso",
+    "antes": "sanfonavelha",
+    "sinais": "",
+    "depois": "seumaiorbemd"
+   },
+   {
+    "tipo": "verso",
+    "antes": "mdeestimacao",
+    "sinais": "",
+    "depois": "esperaqueoju"
+   },
+   {
+    "tipo": "verso",
+    "antes": "aloquerelado",
+    "sinais": "",
+    "depois": "quelevaraasa"
+   },
+   {
+    "tipo": "verso",
+    "antes": "aoseucoracao",
+    "sinais": "",
+    "depois": "nilvadoodire"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "aoseucoracao",
+    "sinais": "[…]",
+    "depois": "nilvadoodire",
+    "espaco": true
+   },
+   {
+    "tipo": "verso",
+    "antes": "ldepositario",
+    "sinais": "",
+    "depois": "vistooseuopo"
+   },
+   {
+    "tipo": "verso",
+    "antes": "doocontrario",
+    "sinais": "",
+    "depois": "atequesefind"
+   },
+   {
+    "tipo": "verso",
+    "antes": "ndeacontenda",
+    "sinais": "",
+    "depois": "delegadomeat"
+   },
+   {
+    "tipo": "verso",
+    "antes": "gadomeatenda",
+    "sinais": "",
+    "depois": "comodaoutrav"
+   },
+   {
+    "tipo": "verso",
+    "antes": "vezfoibuscar",
+    "sinais": "",
+    "depois": "abelasanfona"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "goraentregar",
+    "sinais": "",
+    "depois": "eparafinaliz",
+    "espaco": true
+   },
+   {
+    "tipo": "verso",
+    "antes": "arafinalizar",
+    "sinais": "",
+    "depois": "heiporbemdec"
+   },
+   {
+    "tipo": "verso",
+    "antes": "rbemdeclarar",
+    "sinais": "",
+    "depois": "quefuicompet"
+   },
+   {
+    "tipo": "verso",
+    "antes": "teparabuscar",
+    "sinais": "",
+    "depois": "soutambempar"
+   },
+   {
+    "tipo": "verso",
+    "antes": "paraentregar",
+    "sinais": "",
+    "depois": "cumprasesemt"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "esemtitubear",
+    "sinais": "!",
+    "depois": "senhordobonf",
+    "espaco": true
+   },
+   {
+    "tipo": "linha",
+    "antes": "emarcode2018",
+    "sinais": ".",
+    "depois": "juizdedireit"
+   }
   ]
  },
  "2025-belem-D1-CD1-Q035": {
@@ -808,6 +1521,14 @@
     "texto": "Um defeito de cor",
     "depois": "riodejaneirorecord20"
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "osaproveitar",
+    "sinais": ".",
+    "depois": "faziaissodiz"
+   }
   ]
  },
  "2025-belem-D1-CD1-Q036": {
@@ -815,6 +1536,14 @@
    {
     "tipo": "fonte",
     "texto": "Disponível em: www.blogdacompanhia.com.br. Acesso em: 11 dez. 2018 (adaptado)."
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "nossodiaadia",
+    "sinais": ".",
+    "depois": "semquererjul"
    }
   ]
  },
@@ -841,6 +1570,21 @@
     "antes": "sdacienciabrasileira",
     "texto": "Veja Saúde",
     "depois": "n449jan2024adaptadon"
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "nciadedrogas",
+    "sinais": "",
+    "depois": "obrasileomun",
+    "espaco": true
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "sdafaculdade",
+    "sinais": ".",
+    "depois": "naosetratade"
    }
   ]
  },
@@ -900,6 +1644,27 @@
     "texto": "Nosso sonho",
     "depois": "paraagravadoraosprod"
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "emnossosonho",
+    "sinais": "",
+    "depois": "ofilmenossos",
+    "espaco": true
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "sdosartistas",
+    "sinais": ".",
+    "depois": "deacordocomo"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "ausaouorigem",
+    "sinais": "”.",
+    "depois": "umadasinterp"
+   }
   ]
  },
  "2025-belem-D1-CD1-Q040": {
@@ -907,6 +1672,14 @@
    {
     "tipo": "fonte",
     "texto": "Disponível em: www.revista.usp.br. Acesso em: 25 jan. 2024 (adaptado)."
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "saoabordados",
+    "sinais": ".",
+    "depois": "quandofalamo"
    }
   ]
  },
@@ -972,6 +1745,33 @@
     "texto": "Ciência Hoje",
     "depois": "n408abr2024adaptadon"
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "ilaoficticio",
+    "sinais": "?",
+    "depois": "imagineumper",
+    "espaco": true
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "agemeumvilao",
+    "sinais": ".",
+    "depois": "muitosviloes"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "alidadeassim",
+    "sinais": "?",
+    "depois": "lordvoldemor"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "dehumanidade",
+    "sinais": ".",
+    "depois": "masseraquees"
+   }
   ]
  },
  "2025-belem-D1-CD1-Q044": {
@@ -1028,6 +1828,21 @@
     "texto": "Carretéis 4",
     "depois": "deiberecamargosugere"
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "textoi",
+    "sinais": "",
+    "depois": "emcasaiberem",
+    "espaco": true
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "textoii",
+    "sinais": "",
+    "depois": "camargoicarr"
+   }
   ]
  },
  "2025-belem-D1-CD1-Q045": {
@@ -1035,6 +1850,20 @@
    {
     "tipo": "fonte",
     "texto": "Disponível em: https://jornal.unesp.br. Acesso em: 21 jan. 2024 (adaptado)."
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "naisnacional",
+    "sinais": ".",
+    "depois": "aindaquealib"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "matecnologia",
+    "sinais": "”.",
+    "depois": "apesquisador"
    }
   ]
  },
@@ -1158,6 +1987,114 @@
     "texto": "Movimento: manifesta sentimento",
     "depois": "curitibasn2019fragme"
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "sadafloresta",
+    "sinais": "",
+    "depois": "euqueromorar",
+    "espaco": true
+   },
+   {
+    "tipo": "verso",
+    "antes": "euqueromorar",
+    "sinais": "",
+    "depois": "numacasinhaf"
+   },
+   {
+    "tipo": "verso",
+    "antes": "nhafeitaamao",
+    "sinais": "",
+    "depois": "numafloresta"
+   },
+   {
+    "tipo": "verso",
+    "antes": "oqueeuquiser",
+    "sinais": "",
+    "depois": "eandardepesn"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "rdepesnochao",
+    "sinais": "",
+    "depois": "evouplantara",
+    "espaco": true
+   },
+   {
+    "tipo": "verso",
+    "antes": "axicombanana",
+    "sinais": "",
+    "depois": "mandiocacaca"
+   },
+   {
+    "tipo": "verso",
+    "antes": "adoceefeijao",
+    "sinais": "",
+    "depois": "palmitoeumca"
+   },
+   {
+    "tipo": "verso",
+    "antes": "afebembonito",
+    "sinais": "",
+    "depois": "lanasombrada"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "iabaedomamao",
+    "sinais": "",
+    "depois": "sobacopadoco",
+    "espaco": true
+   },
+   {
+    "tipo": "verso",
+    "antes": "aiabacateiro",
+    "sinais": "",
+    "depois": "cajueiroemar"
+   },
+   {
+    "tipo": "verso",
+    "antes": "iroemaracuja",
+    "sinais": "",
+    "depois": "lanoaltoaser"
+   },
+   {
+    "tipo": "verso",
+    "antes": "aseringueira",
+    "sinais": "",
+    "depois": "comoguapuruv"
+   },
+   {
+    "tipo": "verso",
+    "antes": "uruvunabeira",
+    "sinais": "",
+    "depois": "contemplando"
+   },
+   {
+    "tipo": "verso",
+    "antes": "avistapromar",
+    "sinais": "",
+    "depois": "comocuidadod"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "avistapromar",
+    "sinais": "[...]",
+    "depois": "comocuidadod",
+    "espaco": true
+   },
+   {
+    "tipo": "verso",
+    "antes": "idadodofacao",
+    "sinais": "",
+    "depois": "apagarailusa"
+   },
+   {
+    "tipo": "verso",
+    "antes": "equeoqueebom",
+    "sinais": "",
+    "depois": "eoqueproduzd"
+   }
   ]
  },
  "2025-belem-D1-CD1-Q053": {
@@ -1211,6 +2148,14 @@
     "antes": "tisfacaobaudrillardj",
     "texto": "A sociedade de consumo",
     "depois": "lisboaedicoes701995a"
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "linha",
+    "antes": "rmalqueoleva",
+    "sinais": ":",
+    "depois": "1abuscarsemq"
    }
   ]
  },
@@ -1353,6 +2298,21 @@
     "antes": "iodenassauchavesjrji",
     "texto": "As capitanias de Pernambuco e a construção dos territórios\ne das jurisdições na América portuguesa (século XVIII",
     "depois": "niteroiuff2017adapta"
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "textoi",
+    "sinais": "",
+    "depois": "postfpaisage"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "textoii",
+    "sinais": "",
+    "depois": "acontinental",
+    "espaco": true
    }
   ]
  },
@@ -1698,6 +2658,22 @@
     "texto": "Discurso sobre a origem e os fundamentos da\ndesigualdade entre os homens",
     "depois": "saopauloabril1978com"
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "textoi",
+    "sinais": "",
+    "depois": "adiferencaen",
+    "espaco": true
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "textoii",
+    "sinais": "",
+    "depois": "nadaemaismei",
+    "espaco": true
+   }
   ]
  },
  "2025-belem-D1-CD1-Q082": {
@@ -1849,6 +2825,15 @@
     "antes": "mbracessoem13out2023",
     "texto": "TEXTO II",
     "depois": "ha80anosholandesesco"
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "textoii",
+    "sinais": "",
+    "depois": "ha80anoshola",
+    "espaco": true
    }
   ]
  },
@@ -2115,6 +3100,44 @@
     "antes": "erkelchinaonucomtudo",
     "texto": "40",
     "depois": "cincoanosseminventar"
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "linha",
+    "antes": "dessascoisas",
+    "sinais": "”.",
+    "depois": "7meuvelhopai"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "rondeescrevi",
+    "sinais": "”.",
+    "depois": "13segundomeu"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "tamosvivendo",
+    "sinais": ").",
+    "depois": "20meuvelhopa"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "raporaimesmo",
+    "sinais": "”.",
+    "depois": "26concordoah"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "oxeletronico",
+    "sinais": "?",
+    "depois": "29nafaculdad"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "noprosdentes",
+    "sinais": ".",
+    "depois": "36osupracita"
    }
   ]
  }

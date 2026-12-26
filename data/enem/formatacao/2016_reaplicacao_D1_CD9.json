@@ -262,6 +262,15 @@
     "texto": "Revista de História da Biblioteca Nacional",
     "depois": "19set2007adaptadonoi"
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "rdanegritude",
+    "sinais": "",
+    "depois": "nascidonumac",
+    "espaco": true
+   }
   ]
  },
  "2016-reaplicacao-D1-CD9-Q017": {
@@ -347,6 +356,39 @@
     "antes": "rstanleysteinsteinsj",
     "texto": "Vassouras",
     "depois": "ummunicipiobrasileir"
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "ntopaunomato",
+    "sinais": "",
+    "depois": "embaubaecoro"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "baubaecorone",
+    "sinais": "",
+    "depois": "comtantopaun"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "opaunomatoee",
+    "sinais": "",
+    "depois": "comtantopaun"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "ntopaunomato",
+    "sinais": "",
+    "depois": "embaubaecoro"
+   },
+   {
+    "tipo": "linha",
+    "antes": "baubaecorone",
+    "sinais": "",
+    "depois": "embaubaarvor",
+    "espaco": true
    }
   ]
  },
@@ -435,6 +477,20 @@
     "antes": "adotextoiiimalfattia",
     "texto": "O homem amarelo",
     "depois": "19151916oleosobretel"
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "textoi",
+    "sinais": "",
+    "depois": "emboraelesar"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "textoii",
+    "sinais": "",
+    "depois": "anitamalfatt"
    }
   ]
  },
@@ -580,6 +636,77 @@
     "texto": "Para ensinar e aprender geografia",
     "depois": "saopaulocortez2007ad"
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "uxroyaumeuni",
+    "sinais": "",
+    "depois": "allemagnenor"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "uniallemagne",
+    "sinais": "",
+    "depois": "normandiebre"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "gnenormandie",
+    "sinais": "",
+    "depois": "bretagnevvoo"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "vvoossggeess",
+    "sinais": "",
+    "depois": "chateauxdela"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "issejjuurraa",
+    "sinais": "",
+    "depois": "vendeemmaass"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "uurraavendee",
+    "sinais": "",
+    "depois": "mmaassssiiff",
+    "espaco": true
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "rraallitalie",
+    "sinais": "",
+    "depois": "aallppeesspp",
+    "espaco": true
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "ieaallppeess",
+    "sinais": "",
+    "depois": "pprroovveenn"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "oommaaiinnee",
+    "sinais": "",
+    "depois": "paysbasqueco",
+    "espaco": true
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "zurlanguedoc",
+    "sinais": "",
+    "depois": "pyreneeseixo"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "edocpyrenees",
+    "sinais": "",
+    "depois": "eixosefluxos"
+   }
   ]
  },
  "2016-reaplicacao-D1-CD9-Q032": {
@@ -599,6 +726,15 @@
     "antes": "",
     "texto": "Carta de princípios",
     "depois": "asalternativaspropos"
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "deprincipios",
+    "sinais": "",
+    "depois": "asalternativ",
+    "espaco": true
    }
   ]
  },
@@ -652,6 +788,47 @@
     "texto": "Vidas alheias",
     "depois": "portoalegrese1901ada"
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "linha",
+    "antes": "perguntoulhe",
+    "sinais": ":",
+    "depois": "porquetirara",
+    "espaco": true
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "suamajestade",
+    "sinais": "?",
+    "depois": "ocontinuores",
+    "espaco": true
+   },
+   {
+    "tipo": "linha",
+    "antes": "tedesdenhoso",
+    "sinais": ":",
+    "depois": "oracidadaoqu",
+    "espaco": true
+   },
+   {
+    "tipo": "linha",
+    "antes": "opedrobanana",
+    "sinais": "?",
+    "depois": "pedrobananar"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "soovelholima",
+    "sinais": ".",
+    "depois": "esentandosep"
+   },
+   {
+    "tipo": "linha",
+    "antes": "ucomtristeza",
+    "sinais": ":",
+    "depois": "naodoutresan"
+   }
   ]
  },
  "2016-reaplicacao-D1-CD9-Q036": {
@@ -671,6 +848,15 @@
    {
     "tipo": "fonte",
     "texto": "Disponível em: www.jusbrasil.com.br. Acesso em: 20 fev. 2013 (adaptado)."
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "linha",
+    "antes": "ndicaosocial",
+    "sinais": ":",
+    "depois": "xxvassistenc",
+    "espaco": true
    }
   ]
  },
@@ -820,6 +1006,20 @@
     "texto": "Era dos extremos",
     "depois": "saopaulociadasletras"
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "textoi",
+    "sinais": "",
+    "depois": "entreosanos1"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "textoii",
+    "sinais": "",
+    "depois": "umestadosemi"
+   }
   ]
  },
  "2016-reaplicacao-D1-CD9-Q045": {
@@ -827,6 +1027,18 @@
    {
     "tipo": "fonte",
     "texto": "Disponível em: www.malvados.com.br. Acesso em: 11 dez. 2012."
+   }
+  ]
+ },
+ "2016-reaplicacao-D1-CD9-Q046": {
+  "trechos": [],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "ammisturadas",
+    "sinais": ".",
+    "depois": "queestrutura",
+    "espaco": true
    }
   ]
  },
@@ -845,6 +1057,58 @@
     "texto": "Combustível Temperatura de fusão (°C) Temperatura de ebulição (°C",
     "depois": "butano13505etanol112"
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "detransporte",
+    "sinais": ".",
+    "depois": "combustivelt",
+    "espaco": true
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "cbutano13505",
+    "sinais": "",
+    "depois": "etanol11278m"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "5etanol11278",
+    "sinais": "",
+    "depois": "metano183162"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "metano183162",
+    "sinais": "",
+    "depois": "metanol9865o"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "2metanol9865",
+    "sinais": "",
+    "depois": "octano57126s"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "5octano57126",
+    "sinais": "",
+    "depois": "saocombustiv",
+    "espaco": true
+   }
+  ]
+ },
+ "2016-reaplicacao-D1-CD9-Q048": {
+  "trechos": [],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "segueflutuar",
+    "sinais": ".",
+    "depois": "nestasituaca",
+    "espaco": true
+   }
   ]
  },
  "2016-reaplicacao-D1-CD9-Q049": {
@@ -860,6 +1124,124 @@
     "antes": "suraramoschihistoria",
     "texto": "CBME Informação",
     "depois": "n9jan2006adaptadonas"
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "lhasseapesca",
+    "sinais": ".",
+    "depois": "em1774frankl",
+    "espaco": true
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "oumfilmefino",
+    "sinais": ".",
+    "depois": "emboranaoten",
+    "espaco": true
+   }
+  ]
+ },
+ "2016-reaplicacao-D1-CD9-Q050": {
+  "trechos": [],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "deindividuos",
+    "sinais": ".",
+    "depois": "arelacaoecol",
+    "espaco": true
+   }
+  ]
+ },
+ "2016-reaplicacao-D1-CD9-Q051": {
+  "trechos": [],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "nasobanalise",
+    "sinais": ".",
+    "depois": "essametodolo",
+    "espaco": true
+   }
+  ]
+ },
+ "2016-reaplicacao-D1-CD9-Q052": {
+  "trechos": [],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "clorodioxina",
+    "sinais": ".",
+    "depois": "ciociciocies"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "dioxinacioci",
+    "sinais": "",
+    "depois": "ciociessepol"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "naciocicioci",
+    "sinais": "",
+    "depois": "essepoluente"
+   }
+  ]
+ },
+ "2016-reaplicacao-D1-CD9-Q053": {
+  "trechos": [],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "ucromoiiazul",
+    "sinais": ").",
+    "depois": "soprosolucao"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "oiiazulsopro",
+    "sinais": "",
+    "depois": "solucaoacida"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "todepotassio",
+    "sinais": "",
+    "depois": "aequacaobala"
+   }
+  ]
+ },
+ "2016-reaplicacao-D1-CD9-Q054": {
+  "trechos": [],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "ntosacadaano",
+    "sinais": ".",
+    "depois": "epossivelpro",
+    "espaco": true
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "adanaequacao",
+    "sinais": ":",
+    "depois": "2kmno3ch4ho2"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "echporkgdear",
+    "sinais": ".",
+    "depois": "asmassasmola",
+    "espaco": true
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "9gmole55gmol",
+    "sinais": ".",
+    "depois": "afimdediminu",
+    "espaco": true
    }
   ]
  },
@@ -890,6 +1272,28 @@
     "texto": "stand-by",
     "depois": ""
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "nausinaede30",
+    "sinais": "%.",
+    "depois": "ac100240vten",
+    "espaco": true
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "epotencia45w",
+    "sinais": "",
+    "depois": "potenciaemre"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "aemrepouso1w",
+    "sinais": "",
+    "depois": "quequantidad",
+    "espaco": true
+   }
   ]
  },
  "2016-reaplicacao-D1-CD9-Q056": {
@@ -900,6 +1304,49 @@
     "antes": "eirosutilizaseofungo",
     "texto": "Saccharomyces cerevisiae",
     "depois": "vivocontidonoferment"
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "gascarbonico",
+    "sinais": ".",
+    "depois": "esseprocesso",
+    "espaco": true
+   }
+  ]
+ },
+ "2016-reaplicacao-D1-CD9-Q057": {
+  "trechos": [],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "uacaoquimica",
+    "sinais": ":",
+    "depois": "mgs2holmgohs"
+   }
+  ]
+ },
+ "2016-reaplicacao-D1-CD9-Q058": {
+  "trechos": [],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "iahorapordia",
+    "sinais": ".",
+    "depois": "aareaminimad",
+    "espaco": true
+   }
+  ]
+ },
+ "2016-reaplicacao-D1-CD9-Q059": {
+  "trechos": [],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "svertebrados",
+    "sinais": ".",
+    "depois": "peixesanfibi"
    }
   ]
  },
@@ -916,6 +1363,18 @@
     "antes": "irusguerrasilenciosa",
     "texto": "Superinteressante",
     "depois": "n143ago1999adaptadoa"
+   }
+  ]
+ },
+ "2016-reaplicacao-D1-CD9-Q061": {
+  "trechos": [],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "vidade100ms2",
+    "sinais": ".",
+    "depois": "qualaeficien",
+    "espaco": true
    }
   ]
  },
@@ -945,6 +1404,28 @@
     "texto": "Princípios de química",
     "depois": "portoalegrebookman20"
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "combustiveis",
+    "sinais": ".",
+    "depois": "combustivelδ",
+    "espaco": true
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "anolchoh1368",
+    "sinais": "",
+    "depois": "metanoch890m"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "octanoch5471",
+    "sinais": "",
+    "depois": "asmassasmola",
+    "espaco": true
+   }
   ]
  },
  "2016-reaplicacao-D1-CD9-Q063": {
@@ -963,6 +1444,18 @@
    }
   ]
  },
+ "2016-reaplicacao-D1-CD9-Q064": {
+  "trechos": [],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "paraoconsumo",
+    "sinais": ".",
+    "depois": "noprocessode",
+    "espaco": true
+   }
+  ]
+ },
  "2016-reaplicacao-D1-CD9-Q065": {
   "trechos": [
    {
@@ -976,6 +1469,18 @@
     "antes": "",
     "texto": "Almanaque do Biotônico",
     "depois": "1935disponivelemwwwm"
+   }
+  ]
+ },
+ "2016-reaplicacao-D1-CD9-Q066": {
+  "trechos": [],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "omopedireito",
+    "sinais": ".",
+    "depois": "operiododeos",
+    "espaco": true
    }
   ]
  },
@@ -1034,6 +1539,15 @@
     "texto": "laser",
     "depois": "permiteoavancotecnol"
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "maisreduzida",
+    "sinais": ".",
+    "depois": "qualalteraca",
+    "espaco": true
+   }
   ]
  },
  "2016-reaplicacao-D1-CD9-Q069": {
@@ -1081,6 +1595,24 @@
    }
   ]
  },
+ "2016-reaplicacao-D1-CD9-Q071": {
+  "trechos": [],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "ricaoriginal",
+    "sinais": ".",
+    "depois": "aformulaestr"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "strialmentee",
+    "sinais": ":",
+    "depois": "coch",
+    "espaco": true
+   }
+  ]
+ },
  "2016-reaplicacao-D1-CD9-Q072": {
   "trechos": [
    {
@@ -1113,6 +1645,75 @@
     "texto": "Efeitos de uma radioexposição aguda em adulto\nForma Dose absorvida Sintomatologia",
     "depois": "infraclinicamenorque"
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "adosnoquadro",
+    "sinais": ".",
+    "depois": "efeitosdeuma"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "gudaemadulto",
+    "sinais": "",
+    "depois": "formadoseabs"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "ntomatologia",
+    "sinais": "",
+    "depois": "infraclinica"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "iadesintomas",
+    "sinais": "",
+    "depois": "reacoesgerai"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "vesexposicao",
+    "sinais": "",
+    "depois": "dlde4a45jkgm"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "osirradiados",
+    "sinais": "",
+    "depois": "insuficienci"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "rtede14ha36h",
+    "sinais": "",
+    "depois": "cerebralmaio"
+   }
+  ]
+ },
+ "2016-reaplicacao-D1-CD9-Q074": {
+  "trechos": [],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "uacaoquimica",
+    "sinais": ":",
+    "depois": "hcoaqco2aqha",
+    "espaco": true
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "coaqco2aqhaq",
+    "sinais": ")",
+    "depois": "asaguasdosri"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "ossedimentos",
+    "sinais": ".",
+    "depois": "acomposicaod",
+    "espaco": true
+   }
   ]
  },
  "2016-reaplicacao-D1-CD9-Q075": {
@@ -1137,6 +1738,15 @@
     "antes": "izadocomoadulterante",
     "texto": "Óleo\nPropriedade Diesel Biodiesel\nvegetal",
     "depois": "densidadegcm08840880"
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "oadulterante",
+    "sinais": ".",
+    "depois": "oleopropried",
+    "espaco": true
    }
   ]
  },
@@ -1226,6 +1836,30 @@
    }
   ]
  },
+ "2016-reaplicacao-D1-CD9-Q079": {
+  "trechos": [],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "opostanosolo",
+    "sinais": ".",
+    "depois": "essasdescarg",
+    "espaco": true
+   }
+  ]
+ },
+ "2016-reaplicacao-D1-CD9-Q080": {
+  "trechos": [],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "sexoeafetada",
+    "sinais": ".",
+    "depois": "considerando",
+    "espaco": true
+   }
+  ]
+ },
  "2016-reaplicacao-D1-CD9-Q081": {
   "trechos": [
    {
@@ -1239,6 +1873,42 @@
     "antes": "nomotormarquesfilhoj",
     "texto": "Estudo da fase térmica do processo Claus utilizando\nfluidodinâmica computacional",
     "depois": "saopaulousp2004adapt"
+   }
+  ]
+ },
+ "2016-reaplicacao-D1-CD9-Q082": {
+  "trechos": [],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "tensaode120v",
+    "sinais": ".",
+    "depois": "qualaintensi",
+    "espaco": true
+   }
+  ]
+ },
+ "2016-reaplicacao-D1-CD9-Q083": {
+  "trechos": [],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "hasde15vcada",
+    "sinais": ".",
+    "depois": "qualassociac",
+    "espaco": true
+   }
+  ]
+ },
+ "2016-reaplicacao-D1-CD9-Q084": {
+  "trechos": [],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "kmdepercurso",
+    "sinais": ".",
+    "depois": "considerando",
+    "espaco": true
    }
   ]
  },
@@ -1268,6 +1938,15 @@
     "texto": "Revista Genética na Escola",
     "depois": "abr2010aposaanalised"
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "ecadaumdeles",
+    "sinais": ".",
+    "depois": "garotomae1o2",
+    "espaco": true
+   }
   ]
  },
  "2016-reaplicacao-D1-CD9-Q086": {
@@ -1278,11 +1957,47 @@
    }
   ]
  },
+ "2016-reaplicacao-D1-CD9-Q087": {
+  "trechos": [],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "raoservistas",
+    "sinais": ".",
+    "depois": "essapercepca",
+    "espaco": true
+   }
+  ]
+ },
  "2016-reaplicacao-D1-CD9-Q088": {
   "trechos": [
    {
     "tipo": "fonte",
     "texto": "Disponível em: http://revistagalileu.globo.com. Acesso em: 3 ago. 2012 (adaptado)."
+   }
+  ]
+ },
+ "2016-reaplicacao-D1-CD9-Q089": {
+  "trechos": [],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "donitrogenio",
+    "sinais": ".",
+    "depois": "emqualetapad",
+    "espaco": true
+   }
+  ]
+ },
+ "2016-reaplicacao-D1-CD9-Q090": {
+  "trechos": [],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "olinae5104jg",
+    "sinais": ".",
+    "depois": "amassadegaso",
+    "espaco": true
    }
   ]
  }

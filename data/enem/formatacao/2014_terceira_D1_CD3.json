@@ -29,6 +29,14 @@
     "texto": "1984",
     "depois": "saopaulonacional1984"
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "eeescravidao",
+    "sinais": ";",
+    "depois": "ignoranciaef"
+   }
   ]
  },
  "2014-terceira-D1-CD3-Q003": {
@@ -186,6 +194,21 @@
     "antes": "96771679141dieesecnm",
     "texto": "Relatório de pesquisa",
     "depois": "perfildasplantasauto"
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "ldosanos1980",
+    "sinais": "",
+    "depois": "198519861987",
+    "espaco": true
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "199019911992",
+    "sinais": "",
+    "depois": "greve6641052"
    }
   ]
  },
@@ -412,6 +435,27 @@
     "texto": "Lei Maria da Penha",
     "depois": "lein11340de07deagost"
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "textoi",
+    "sinais": "",
+    "depois": "art233omarid",
+    "espaco": true
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "textoii",
+    "sinais": "",
+    "depois": "art5oiinoamb"
+   },
+   {
+    "tipo": "linha",
+    "antes": "textoiiart5o",
+    "sinais": "",
+    "depois": "iinoambitoda"
+   }
   ]
  },
  "2014-terceira-D1-CD3-Q026": {
@@ -437,6 +481,40 @@
     "antes": "raapenaemdobrobrasil",
     "texto": "Código Penal de 1890",
     "depois": "disponivelemwwwsenad"
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "capituloxiii",
+    "sinais": "",
+    "depois": "dosvadioseca",
+    "espaco": true
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "osecapoeiras",
+    "sinais": "",
+    "depois": "art402fazern"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "ordealgummal",
+    "sinais": ":",
+    "depois": "penadeprisao"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "usaseismezes",
+    "sinais": ".",
+    "depois": "paragraphoun"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "bandaoumalta",
+    "sinais": ".",
+    "depois": "aoschefesouc",
+    "espaco": true
    }
   ]
  },
@@ -501,6 +579,15 @@
     "antes": "bara2deoutubrode1880",
     "texto": "Jornal A Província de Minas",
     "depois": "ouropretoedicao2618d"
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "adaprovincia",
+    "sinais": ".",
+    "depois": "sabara2deout",
+    "espaco": true
    }
   ]
  },
@@ -655,6 +742,22 @@
     "texto": "TEXTO II",
     "depois": "aanistiafoiumaconqui"
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "textoi",
+    "sinais": "",
+    "depois": "aanistiapode",
+    "espaco": true
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "textoii",
+    "sinais": "",
+    "depois": "aanistiafoiu",
+    "espaco": true
+   }
   ]
  },
  "2014-terceira-D1-CD3-Q041": {
@@ -700,6 +803,22 @@
     "antes": "nospassadosgresslerp",
     "texto": "Os velhos Gressler",
     "depois": "candelariatipografia"
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "textoi",
+    "sinais": "",
+    "depois": "omaiordosdes",
+    "espaco": true
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "textoii",
+    "sinais": "",
+    "depois": "aexpansaodas",
+    "espaco": true
    }
   ]
  },
@@ -777,6 +896,56 @@
     "texto": "Normais climatológicas do Brasil",
     "depois": "19611990disponivelem"
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "456789101112",
+    "sinais": "",
+    "depois": "mesesprecipi"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "9101112meses",
+    "sinais": "",
+    "depois": "precipitacao"
+   }
+  ]
+ },
+ "2014-terceira-D1-CD3-Q046": {
+  "trechos": [],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "ecafolicular",
+    "sinais": ").",
+    "depois": "ohormonioxao",
+    "espaco": true
+   }
+  ]
+ },
+ "2014-terceira-D1-CD3-Q047": {
+  "trechos": [],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "eserpulsante",
+    "sinais": ".",
+    "depois": "considereque",
+    "espaco": true
+   }
+  ]
+ },
+ "2014-terceira-D1-CD3-Q048": {
+  "trechos": [],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "ederamorigem",
+    "sinais": ".",
+    "depois": "adecomposica",
+    "espaco": true
+   }
   ]
  },
  "2014-terceira-D1-CD3-Q049": {
@@ -807,6 +976,20 @@
     "texto": "Refletor\ngravidade\nObjeto em levitação\nTransdutor",
     "depois": "disponivelemhttpcien"
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "eailustracao",
+    "sinais": ":",
+    "depois": "refletorgrav"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "oemlevitacao",
+    "sinais": "",
+    "depois": "transdutor"
+   }
   ]
  },
  "2014-terceira-D1-CD3-Q050": {
@@ -814,6 +997,18 @@
    {
     "tipo": "fonte",
     "texto": "Disponível em: www.myspace.com. Acesso em: 20 out. 2011."
+   }
+  ]
+ },
+ "2014-terceira-D1-CD3-Q051": {
+  "trechos": [],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "ocosocaoenao",
+    "sinais": ".",
+    "depois": "paraessaapli",
+    "espaco": true
    }
   ]
  },
@@ -831,6 +1026,15 @@
     "antes": "amoleculatemorbitais",
     "texto": "d",
     "depois": "vazioselepodeacomoda"
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "rmarligacoes",
+    "sinais": ".",
+    "depois": "aestruturaqu",
+    "espaco": true
    }
   ]
  },
@@ -879,6 +1083,70 @@
     "texto": "conduz",
     "depois": "qualsubstanciaaprese"
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "osubstancias",
+    "sinais": ".",
+    "depois": "condutividad",
+    "espaco": true
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "olucaosolido",
+    "sinais": "",
+    "depois": "i35504287ins"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "oluvelconduz",
+    "sinais": "",
+    "depois": "iv28503700in"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "conduzconduz",
+    "sinais": "",
+    "depois": "qualsubstanc",
+    "espaco": true
+   }
+  ]
+ },
+ "2014-terceira-D1-CD3-Q054": {
+  "trechos": [],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "tenoambiente",
+    "sinais": ".",
+    "depois": "aqualproblem",
+    "espaco": true
+   }
+  ]
+ },
+ "2014-terceira-D1-CD3-Q055": {
+  "trechos": [],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "madebaunilha",
+    "sinais": ".",
+    "depois": "ohoch"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "debaunilhaoh",
+    "sinais": "",
+    "depois": "och",
+    "espaco": true
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "coh",
+    "sinais": "",
+    "depois": "navanilinaes"
+   }
   ]
  },
  "2014-terceira-D1-CD3-Q057": {
@@ -889,11 +1157,78 @@
    }
   ]
  },
+ "2014-terceira-D1-CD3-Q058": {
+  "trechos": [],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "oqueeletrico",
+    "sinais": ".",
+    "depois": "ocorpohumano",
+    "espaco": true
+   }
+  ]
+ },
+ "2014-terceira-D1-CD3-Q059": {
+  "trechos": [],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "lquerespecie",
+    "sinais": ".",
+    "depois": "emcondicoesn",
+    "espaco": true
+   }
+  ]
+ },
  "2014-terceira-D1-CD3-Q060": {
   "trechos": [
    {
     "tipo": "fonte",
     "texto": "Disponível em: www.cnen.gov.br. Acesso em: 4 ago. 2012."
+   }
+  ]
+ },
+ "2014-terceira-D1-CD3-Q061": {
+  "trechos": [],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "primoramento",
+    "sinais": ".",
+    "depois": "asolucaodese",
+    "espaco": true
+   }
+  ]
+ },
+ "2014-terceira-D1-CD3-Q062": {
+  "trechos": [],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "ibrioquimico",
+    "sinais": ":",
+    "depois": "cid237lcid23",
+    "espaco": true
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "qhohcnaqohaq",
+    "sinais": ")",
+    "depois": "esseequilibr",
+    "espaco": true
+   }
+  ]
+ },
+ "2014-terceira-D1-CD3-Q063": {
+  "trechos": [],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "dedecorrente",
+    "sinais": ".",
+    "depois": "quaisasespec",
+    "espaco": true
    }
   ]
  },
@@ -912,6 +1247,53 @@
     "texto": "Grupos sanguíneos Genótipos",
     "depois": "aiaiaouiaibibibouibi"
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "rentesgrupos",
+    "sinais": ".",
+    "depois": "grupossangui",
+    "espaco": true
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "eosgenotipos",
+    "sinais": "",
+    "depois": "aiaiaouiaibi"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "osaiaiaouiai",
+    "sinais": "",
+    "depois": "bibibouibiab",
+    "espaco": true
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "aibibibouibi",
+    "sinais": "",
+    "depois": "abiaibiioumc",
+    "espaco": true
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "ibiabiaibiio",
+    "sinais": "",
+    "depois": "umcasaltemtr"
+   }
+  ]
+ },
+ "2014-terceira-D1-CD3-Q065": {
+  "trechos": [],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "temporegular",
+    "sinais": ".",
+    "depois": "aforcaresult",
+    "espaco": true
+   }
   ]
  },
  "2014-terceira-D1-CD3-Q066": {
@@ -919,6 +1301,18 @@
    {
     "tipo": "fonte",
     "texto": "Disponível em: www.brasilescola.com. Acesso em: 1 mar. 2012 (adaptado)."
+   }
+  ]
+ },
+ "2014-terceira-D1-CD3-Q067": {
+  "trechos": [],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "ltapeloradar",
+    "sinais": ".",
+    "depois": "umcarromoven",
+    "espaco": true
    }
   ]
  },
@@ -938,6 +1332,18 @@
    }
   ]
  },
+ "2014-terceira-D1-CD3-Q069": {
+  "trechos": [],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "crorganismos",
+    "sinais": ".",
+    "depois": "arelacaodesc",
+    "espaco": true
+   }
+  ]
+ },
  "2014-terceira-D1-CD3-Q070": {
   "trechos": [],
   "enfases": [
@@ -946,6 +1352,27 @@
     "antes": "apresentenessebiomae",
     "texto": "Aviccenia tomentosa",
     "depois": "conhecidapopularment"
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "neumatoforos",
+    "sinais": ".",
+    "depois": "essaadaptaca",
+    "espaco": true
+   }
+  ]
+ },
+ "2014-terceira-D1-CD3-Q071": {
+  "trechos": [],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "naopalatavel",
+    "sinais": ".",
+    "depois": "comoexemplod",
+    "espaco": true
    }
   ]
  },
@@ -986,6 +1413,35 @@
     "texto": "Metal\nPropriedades\nAlumínio Chumbo Ferro Níquel Zinco",
     "depois": "calordefusaokjmol107"
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "erempregados",
+    "sinais": ".",
+    "depois": "atabelaasegu"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "tituirocobre",
+    "sinais": ":",
+    "depois": "metalproprie",
+    "espaco": true
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "oniquelzinco",
+    "sinais": "",
+    "depois": "calordefusao",
+    "espaco": true
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "266251261255",
+    "sinais": "",
+    "depois": "deacordocoma",
+    "espaco": true
+   }
   ]
  },
  "2014-terceira-D1-CD3-Q074": {
@@ -1001,6 +1457,18 @@
     "antes": "egiaosudestedobrasil",
     "texto": "Brazilian Journal of Biology",
     "depois": "nov2011considerandos"
+   }
+  ]
+ },
+ "2014-terceira-D1-CD3-Q075": {
+  "trechos": [],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "acaoede70ms2",
+    "sinais": ".",
+    "depois": "qualseraaace",
+    "espaco": true
    }
   ]
  },
@@ -1033,6 +1501,18 @@
     "antes": "aspublicadanarevista",
     "texto": "Ciência Hoje",
     "depois": "em2005relatavaaacaod"
+   }
+  ]
+ },
+ "2014-terceira-D1-CD3-Q078": {
+  "trechos": [],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "deondasonora",
+    "sinais": ".",
+    "depois": "ofenomenodeo",
+    "espaco": true
    }
   ]
  },
@@ -1071,6 +1551,18 @@
     "antes": "eraturasemtornode65c",
     "texto": "Scientific American Brazil",
     "depois": "n97jun2010adaptadoav"
+   }
+  ]
+ },
+ "2014-terceira-D1-CD3-Q082": {
+  "trechos": [],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "trajetodorio",
+    "sinais": ".",
+    "depois": "asalteracoes",
+    "espaco": true
    }
   ]
  },
@@ -1118,6 +1610,27 @@
     "texto": "O gene egoísta",
     "depois": "saopaulocompanhiadas"
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "dedeimitacao",
+    "sinais": ".",
+    "depois": "exemplosdeme",
+    "espaco": true
+   }
+  ]
+ },
+ "2014-terceira-D1-CD3-Q086": {
+  "trechos": [],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "uecahcoemgco",
+    "sinais": ".",
+    "depois": "umatecnicaap",
+    "espaco": true
+   }
   ]
  },
  "2014-terceira-D1-CD3-Q087": {
@@ -1125,6 +1638,30 @@
    {
     "tipo": "fonte",
     "texto": "Disponível em: www.biotecnologia.com.br. Acesso em: 25 nov. 2011 (adaptado)."
+   }
+  ]
+ },
+ "2014-terceira-D1-CD3-Q088": {
+  "trechos": [],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "iveisfosseis",
+    "sinais": ".",
+    "depois": "acitadamedid",
+    "espaco": true
+   }
+  ]
+ },
+ "2014-terceira-D1-CD3-Q089": {
+  "trechos": [],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "oeacabamento",
+    "sinais": ".",
+    "depois": "visandominim",
+    "espaco": true
    }
   ]
  },

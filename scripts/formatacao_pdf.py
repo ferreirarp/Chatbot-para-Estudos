@@ -23,7 +23,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import extrair_prova_regular as ex  # noqa: E402
 from comum import CACHE, RAIZ  # noqa: E402
 from formatar_textos import conta, indice, marcar  # noqa: E402
-from juntar_linhas import FIM_REF, linha_de_tabela  # noqa: E402
+from juntar_linhas import ESPACO, FIM_FRASE, FIM_REF, ITEM, largura, linha_de_tabela  # noqa: E402
 from gerar_banco import provas_liberadas  # noqa: E402
 
 LINHAS = CACHE.parent / "formatacao"  # leitura crua das linhas (fora do git; demora, então fica guardada)
@@ -141,7 +141,9 @@ def medir_prova(linhas_por_id: dict) -> dict:
         margens[chave] = (
             chave[1] + t[0] if usa("x0", chave[1] + t[0]) or not (esq and esq[0][1] >= 3) else esq[0][0],
             chave[1] + t[1] if usa("x1", chave[1] + t[1]) or not (dir_ and dir_[0][1] >= 3) else dir_[0][0])
-    return {"corpo": corpo, "ref": ref, "margens": margens}
+    passo = _moda([round(b["y0"] - a["y0"], 1) for L in linhas_por_id.values() for a, b in zip(L, L[1:])
+                   if a["pag"] == b["pag"] and a["col"] == b["col"] and corpo < b["y0"] - a["y0"] < 1.5 * corpo], 1.15 * corpo)
+    return {"corpo": corpo, "ref": ref, "margens": margens, "passo": passo}
 
 
 def descrever(l: dict, m: dict) -> dict:
@@ -366,6 +368,115 @@ def enfases(L: list[dict]) -> list[dict]:
     return saida
 
 
+def quebras(L: list[dict], m: dict) -> list[dict]:
+    """Onde o PDF começa parágrafo, verso ou item novo: [{"antes", "depois", "tipo"}], com as letras
+    dos dois lados da quebra. Tipos: paragrafo, verso e linha (item, linha solta). `espaco` diz que o
+    PDF deixa um vão ali, e só ali (não em todas as linhas): é o que separa estrofes.
+    Quebra só por falta de espaço na coluna não entra; na incerteza, também não."""
+    L = [l for l in L if not CABECALHO.match("".join(l["texto"].split()))
+         and not re.fullmatch(r"\s*[.·,]\s*", l["texto"])]  # ponto solto: sinal de multiplicação de fórmula
+    corpo = lambda l: abs(tamanho(l) - m["corpo"]) < 1.6
+    junto = lambda a, b: a["pag"] == b["pag"] and a["col"] == b["col"]
+    # índice e expoente ("log₁₀") saem como linha própria, quase na altura da linha de cima ou de baixo
+    L = [l for i, l in enumerate(L) if corpo(l) or not any(
+        0 <= k < len(L) and junto(L[k], l) and corpo(L[k]) and abs(L[k]["y0"] - l["y0"]) < 0.8 * m["corpo"] for k in (i - 1, i + 1))]
+    if not L:
+        return []
+    esquerda, direita = {}, {}
+    for chave in {(l["pag"], *l["col"]) for l in L}:
+        x = [l for l in L if (l["pag"], *l["col"]) == chave and corpo(l)]
+        esq, dir_ = m["margens"][chave]
+        # quase tudo com recuo (falas de teatro): a margem é a posição mais à esquerda que se repete
+        recuadas = Counter(round(l["x0"]) for l in x if 10 < esq - l["x0"] < 30)
+        esquerda[chave] = recuadas.most_common(1)[0][0] if recuadas and recuadas.most_common(1)[0][1] >= 2 else esq
+        # texto ao lado de figura: a margem direita é a posição em que 3 linhas ou mais acabam juntas
+        fins = Counter(round(l["x1"]) for l in x)
+        cheia = max((k for k, n in fins.items() if n + fins[k + 1] >= 3), default=dir_)
+        direita[chave] = cheia if cheia < dir_ - 10 and max((l["x1"] for l in x), default=0) < cheia + 6 else dir_
+    passos = [round(b["y0"] - a["y0"], 1) for a, b in zip(L, L[1:]) if junto(a, b) and corpo(a) and corpo(b) and 0 < b["y0"] - a["y0"] < 2 * m["corpo"]]
+    normal = min(_moda(passos, 1.15 * m["corpo"]), m["passo"] * 1.08)
+    P = []  # um item por par de linhas
+    for i, (a, b) in enumerate(zip(L, L[1:])):
+        chave = (a["pag"], *a["col"])
+        if not (corpo(a) and corpo(b)):
+            P.append(None)
+            continue
+        sobra = direita[chave] - a["x1"]
+        # três linhas vizinhas que acabam no mesmo ponto: é a margem de um texto em coluna mais estreita
+        justa = sum(junto(a, l) and abs(l["x1"] - a["x1"]) < 0.8 for l in L[max(0, i - 6):i + 7]) >= 3
+        cabe = not justa and sobra > (largura(b["texto"].split()[0]) + ESPACO) * m["corpo"] + 3
+        P.append({"a": a, "b": b, "junto": junto(a, b), "salto": (b["y0"] - a["y0"]) / normal, "cabe": cabe,
+                  "terminou": bool(FIM_FRASE.search(a["texto"])), "minuscula": bool(re.match(r"[a-zà-ÿ,;)]", b["texto"])),
+                  "recuo_a": a["x0"] - esquerda[chave], "recuo_b": b["x0"] - esquerda[(b["pag"], *b["col"])]})
+    seguido = lambda p: p and p["junto"] and abs(p["a"]["x0"] - p["b"]["x0"]) < 2.5 and 0.8 < p["salto"] < 1.2
+    # versos: 3 linhas ou mais, no mesmo recuo, em que a maioria acaba antes da margem por escolha
+    tipo = [None] * len(P)
+    i = 0
+    while i < len(P):
+        j = i
+        while j < len(P) and seguido(P[j]):
+            j += 1
+        grupo = P[i:j]
+        if len(grupo) >= 2:
+            maiusculas = sum(not p["minuscula"] for p in grupo)
+            tabela = sum(linha_de_tabela(p["b"]["texto"]) for p in grupo) > 0.3 * len(grupo)
+            if (sum(p["cabe"] for p in grupo) >= 0.6 * len(grupo) and maiusculas >= 0.6 * len(grupo)
+                    and sum(p["terminou"] for p in grupo) < 0.9 * len(grupo) and not tabela
+                    and sum(bool(ITEM.match(p["b"]["texto"])) for p in grupo) < 0.5 * len(grupo)):  # diálogo ou lista
+                for k in range(i, j):
+                    tipo[k] = "verso" if P[k]["cabe"] or not P[k]["minuscula"] else None
+                    P[k]["verso"] = True
+        i = max(j, i + 1)
+    # par de versos solto (estrofe de dois versos, ou ao lado de verso dobrado na margem)
+    recuos = {round(p["a"]["x0"]) for p in P if p and p.get("verso")}
+    for k, p in enumerate(P):
+        if (seguido(p) and not tipo[k] and p["cabe"] and not p["minuscula"] and not p["terminou"]
+                and round(p["a"]["x0"]) in recuos and not ITEM.match(p["b"]["texto"])):
+            tipo[k] = "verso"
+            p["verso"] = True
+    saida = []
+    for k, p in enumerate(P):
+        if not p:
+            continue
+        perto_de_verso = any(0 <= j < len(P) and P[j] and P[j].get("verso") for j in (k - 1, k + 1))
+        a, b = p["a"], p["b"]
+        volta = k + 1 < len(P) and P[k + 1] and P[k + 1]["recuo_b"] < p["recuo_b"] - 8  # a linha seguinte volta à margem
+        recuada = 9 < p["recuo_b"] < 30
+        if tipo[k] or p.get("verso"):
+            pass
+        elif re.search(r"[A-Za-zÀ-ÿ]-$", a["texto"]):
+            pass
+        elif ITEM.match(b["texto"]):
+            if b["texto"][0] in "•▪" or p["cabe"] or p["terminou"] and (p["salto"] > 1.12 or abs(p["recuo_a"] - p["recuo_b"]) > 4):
+                tipo[k] = "linha"
+        elif recuada and not p["minuscula"] and p["terminou"] and p["junto"] and (
+                volta or p["cabe"] or p["salto"] > 1.12) and (p["recuo_a"] < p["recuo_b"] + 2.5):
+            tipo[k] = "paragrafo"
+        elif recuada and not p["minuscula"] and p["terminou"] and not p["junto"] and volta:
+            tipo[k] = "paragrafo"  # parágrafo que começa no alto da outra coluna
+        elif p["junto"] and p["salto"] > 1.2 and (p["cabe"] or p["terminou"] or perto_de_verso) and not p["minuscula"]:
+            tipo[k] = "paragrafo"
+        elif p["cabe"] and p["terminou"] and not p["minuscula"] and p["junto"]:
+            tipo[k] = "paragrafo" if p["recuo_b"] < 4 and p["recuo_a"] < 30 else "linha"
+        if tipo[k]:
+            # vão maior que o das linhas vizinhas (lista toda espaçada não conta)
+            vizinhos = [P[q]["salto"] for q in (k - 1, k + 1) if 0 <= q < len(P) and P[q] and P[q]["junto"]]
+            espaco = p["junto"] and 1.3 < p["salto"] < 2.6 and p["salto"] > max(vizinhos + [1]) + 0.12
+            fim = re.search(r"[^\w\s]*$", a["texto"]).group()
+            letras = lambda linhas: indice("".join(x["texto"] for x in linhas))[0]
+            ini = k
+            while ini and P[ini - 1] and len(letras(L[ini:k + 1])) < 12:
+                ini -= 1
+            ate = k + 1
+            while ate < len(P) and P[ate] and len(letras(L[k + 1:ate + 1])) < 12:
+                ate += 1
+            antes, depois = letras(L[ini:k + 1])[-12:], letras(L[k + 1:ate + 1])[:12]
+            if min(len(antes), len(depois)) >= 3 and len(antes + depois) >= 12:
+                saida.append({"tipo": tipo[k], "antes": antes, "sinais": fim, "depois": depois,
+                              **({"espaco": True} if espaco else {})})
+    return saida
+
+
 def na_ordem(trechos: list[dict], L: list[dict]) -> list[dict]:
     """Trechos na ordem da página (os versos são achados à parte)."""
     tudo = "".join(c for l in L for c in l["texto"] if conta(c))
@@ -382,9 +493,10 @@ def gravar(prova: str) -> str:
         trechos, duvidas = classificar(L, m)
         trechos = na_ordem(trechos + versos(L, m), L)
         realces = enfases(todas[id_])
-        if trechos or duvidas or realces:
+        cortes = quebras(L, m)
+        if trechos or duvidas or realces or cortes:
             saida[id_] = {"trechos": trechos, **({"duvidas": duvidas} if duvidas else {}),
-                          **({"enfases": realces} if realces else {})}
+                          **({"enfases": realces} if realces else {}), **({"quebras": cortes} if cortes else {})}
     SAIDA.mkdir(parents=True, exist_ok=True)
     (SAIDA / f"{prova.replace('/', '_')}.json").write_text(
         json.dumps(saida, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")

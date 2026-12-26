@@ -21,6 +21,15 @@
     "texto": "The\nMartian Chronicles",
     "depois": "londresharpercollins"
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "idthecaptain",
+    "sinais": ".",
+    "depois": "youthinknotw",
+    "espaco": true
+   }
   ]
  },
  "2023-reaplicacao-D1-CD1-Q003-ingles": {
@@ -52,6 +61,15 @@
     "antes": "ricanamericalavierat",
     "texto": "Benedición",
     "depois": "thecompletepoetryoft"
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "secompatible",
+    "sinais": ".",
+    "depois": "americanyesf",
+    "espaco": true
    }
   ]
  },
@@ -185,6 +203,15 @@
     "texto": "El español de España y el español de América",
     "depois": "madrieditorialsm2003"
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "stoyenlalona",
+    "sinais": "”",
+    "depois": "asisediceenv",
+    "espaco": true
+   }
   ]
  },
  "2023-reaplicacao-D1-CD1-Q002-espanhol": {
@@ -216,6 +243,145 @@
     "antes": "etradecancaoapalavra",
     "texto": "coyotes",
     "depois": "aadescreveoanimalcar"
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "pobrejuan",
+    "sinais": "",
+    "depois": "juanselanzom",
+    "espaco": true
+   },
+   {
+    "tipo": "verso",
+    "antes": "ndosealnorte",
+    "sinais": "",
+    "depois": "ibaenbuscade"
+   },
+   {
+    "tipo": "verso",
+    "antes": "unavidadigna",
+    "sinais": "",
+    "depois": "cruzandomexi"
+   },
+   {
+    "tipo": "verso",
+    "antes": "esypormontes",
+    "sinais": "",
+    "depois": "ibajuanlleno"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "uanllenodefe",
+    "sinais": "",
+    "depois": "lahistoriaes",
+    "espaco": true
+   },
+   {
+    "tipo": "verso",
+    "antes": "nseibaacasar",
+    "sinais": "",
+    "depois": "conmariaemba"
+   },
+   {
+    "tipo": "verso",
+    "antes": "iaembarazada",
+    "sinais": "",
+    "depois": "peroelnoteni"
+   },
+   {
+    "tipo": "verso",
+    "antes": "aniuncentavo",
+    "sinais": "",
+    "depois": "niunclavoque"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "lavoquedarle",
+    "sinais": "",
+    "depois": "peroestejuan",
+    "espaco": true
+   },
+   {
+    "tipo": "verso",
+    "antes": "amuydecidido",
+    "sinais": "",
+    "depois": "yalafrontera"
+   },
+   {
+    "tipo": "verso",
+    "antes": "ontodoelfilo",
+    "sinais": "",
+    "depois": "seconectocon"
+   },
+   {
+    "tipo": "verso",
+    "antes": "deloscoyotes",
+    "sinais": "",
+    "depois": "ylahistorial"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "torialeconto",
+    "sinais": "",
+    "depois": "mireustedque",
+    "espaco": true
+   },
+   {
+    "tipo": "verso",
+    "antes": "rocruzarmeya",
+    "sinais": "",
+    "depois": "asandiegooch"
+   },
+   {
+    "tipo": "verso",
+    "antes": "iegoochicago",
+    "sinais": "",
+    "depois": "digameustedl"
+   },
+   {
+    "tipo": "verso",
+    "antes": "tedloquehago",
+    "sinais": "",
+    "depois": "quepreciolep"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "preciolepago",
+    "sinais": "",
+    "depois": "juanyanuncar",
+    "espaco": true
+   },
+   {
+    "tipo": "verso",
+    "antes": "nuncaregreso",
+    "sinais": "",
+    "depois": "enlalineaseq"
+   },
+   {
+    "tipo": "verso",
+    "antes": "lineasequedo",
+    "sinais": "",
+    "depois": "pobrejuanola"
+   },
+   {
+    "tipo": "verso",
+    "antes": "edopobrejuan",
+    "sinais": "",
+    "depois": "olamigraloma"
+   },
+   {
+    "tipo": "verso",
+    "antes": "amigralomato",
+    "sinais": "",
+    "depois": "oeldesiertol"
+   },
+   {
+    "tipo": "verso",
+    "antes": "rtoloenterro",
+    "sinais": "",
+    "depois": "pobrejuan"
    }
   ]
  },
@@ -258,6 +424,21 @@
     "antes": "021nessetextootrecho",
     "texto": "antes de que se olviden",
     "depois": "revelaotemordastresm"
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "elvatropical",
+    "sinais": "",
+    "depois": "tresvaliente",
+    "espaco": true
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "resindigenas",
+    "sinais": ".",
+    "depois": "marianacanel"
    }
   ]
  },
@@ -311,6 +492,14 @@
     "texto": "Parabolicamará",
     "depois": "riodejaneirowea1991c"
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "imdahistoria",
+    "sinais": "",
+    "depois": "naocreioqueo"
+   }
   ]
  },
  "2023-reaplicacao-D1-CD1-Q007": {
@@ -361,6 +550,14 @@
     "texto": "São Bernardo",
     "depois": "oautorfazaanalisepsi"
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "iaoehorrivel",
+    "sinais": ".",
+    "depois": "comunistamat"
+   }
   ]
  },
  "2023-reaplicacao-D1-CD1-Q009": {
@@ -368,6 +565,14 @@
    {
     "tipo": "fonte",
     "texto": "Disponível em: https://catracalivre.com.br. Acesso em: 25 nov. 2021."
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "omasmaquinas",
+    "sinais": ".",
+    "depois": "poremmaisdoq"
    }
   ]
  },
@@ -398,6 +603,26 @@
    {
     "tipo": "fonte",
     "texto": "TIBURI, M. Disponível em: http://revistacult.uol.com.br. Acesso em: 7 out. 2011."
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "haindividual",
+    "sinais": ".",
+    "depois": "certamenteel"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "casadecadaum",
+    "sinais": ".",
+    "depois": "asolidaoeass"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "oriasbaratas",
+    "sinais": ".",
+    "depois": "asociedadeda"
    }
   ]
  },
@@ -441,6 +666,124 @@
     "texto": "Olho de peixe",
     "depois": "saopaulo1993fragment"
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "leaodonorte",
+    "sinais": "",
+    "depois": "souocoracaod",
+    "espaco": true
+   },
+   {
+    "tipo": "verso",
+    "antes": "renordestino",
+    "sinais": "",
+    "depois": "eusoumateuse"
+   },
+   {
+    "tipo": "verso",
+    "antes": "aodoboibumba",
+    "sinais": "",
+    "depois": "souobonecodo"
+   },
+   {
+    "tipo": "verso",
+    "antes": "strevitalino",
+    "sinais": "",
+    "depois": "dancandoumac"
+   },
+   {
+    "tipo": "verso",
+    "antes": "aemitamaraca",
+    "sinais": "",
+    "depois": "eusouumverso"
+   },
+   {
+    "tipo": "verso",
+    "antes": "lospenafilho",
+    "sinais": "",
+    "depois": "numfrevodeca"
+   },
+   {
+    "tipo": "verso",
+    "antes": "revodecapiba",
+    "sinais": "",
+    "depois": "aosomdaorque"
+   },
+   {
+    "tipo": "verso",
+    "antes": "straarmorial",
+    "sinais": "",
+    "depois": "soucapibarib"
+   },
+   {
+    "tipo": "verso",
+    "antes": "oucapibaribe",
+    "sinais": "",
+    "depois": "numlivrodejo"
+   },
+   {
+    "tipo": "verso",
+    "antes": "dejoaocabral",
+    "sinais": "",
+    "depois": "soumamulengo"
+   },
+   {
+    "tipo": "verso",
+    "antes": "aobentodouna",
+    "sinais": "",
+    "depois": "vindonobaque"
+   },
+   {
+    "tipo": "verso",
+    "antes": "todemaracatu",
+    "sinais": "",
+    "depois": "eusouumautod"
+   },
+   {
+    "tipo": "verso",
+    "antes": "iradecaruaru",
+    "sinais": "",
+    "depois": "soufreicanec"
+   },
+   {
+    "tipo": "verso",
+    "antes": "orildofaceta",
+    "sinais": "",
+    "depois": "levandoaflor"
+   },
+   {
+    "tipo": "verso",
+    "antes": "oaflordalira",
+    "sinais": "",
+    "depois": "pranovajerus"
+   },
+   {
+    "tipo": "verso",
+    "antes": "ovajerusalem",
+    "sinais": "",
+    "depois": "souluizgonza"
+   },
+   {
+    "tipo": "verso",
+    "antes": "uluizgonzaga",
+    "sinais": "",
+    "depois": "eeusoumangue"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "manguetambem",
+    "sinais": "",
+    "depois": "eusoumameluc",
+    "espaco": true
+   },
+   {
+    "tipo": "verso",
+    "antes": "udecasaforte",
+    "sinais": "",
+    "depois": "soudepernamb"
+   }
   ]
  },
  "2023-reaplicacao-D1-CD1-Q014": {
@@ -466,6 +809,15 @@
     "antes": "esvirtudesagualusaje",
     "texto": "O Globo",
     "depois": "8maio2021adaptadones"
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "dadedalingua",
+    "sinais": "",
+    "depois": "aideiadequea",
+    "espaco": true
    }
   ]
  },
@@ -509,6 +861,75 @@
     "texto": "TEXTO II\nA rotina obsoleta",
     "depois": "serdotempodamaquinad"
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "textoi",
+    "sinais": "",
+    "depois": "vocevaificar",
+    "espaco": true
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "icarobsoleto",
+    "sinais": "",
+    "depois": "vivemosnumae"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "tomaisrapido",
+    "sinais": ".",
+    "depois": "vocesabiaque"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "araainternet",
+    "sinais": ".",
+    "depois": "dessaformate"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "textoii",
+    "sinais": "",
+    "depois": "arotinaobsol"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "tinaobsoleta",
+    "sinais": "",
+    "depois": "serdotempoda"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "oquelogomais",
+    "sinais": ".",
+    "depois": "esurpreenden"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "esapareceram",
+    "sinais": ".",
+    "depois": "inventaseumd"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "asanteriores",
+    "sinais": ".",
+    "depois": "opropriopape"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "umavancohoje",
+    "sinais": "…",
+    "depois": "quemfazxerox"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "recebeonline",
+    "sinais": ".",
+    "depois": "pareceestave"
+   }
   ]
  },
  "2023-reaplicacao-D1-CD1-Q016": {
@@ -524,6 +945,14 @@
     "antes": "todanossafecaminhapv",
     "texto": "A carta",
     "depois": "disponivelemwwwdomin"
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "onemlhavimos",
+    "sinais": ".",
+    "depois": "contudoaterr"
    }
   ]
  },
@@ -550,6 +979,62 @@
     "antes": "pornoiztevejonopodio",
     "texto": "EmicidaLiveEmCasa\n10:35 PM . 10 de maio de 2020",
     "depois": "disponivelemhttpstwi"
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "verso",
+    "antes": "aimaloqueira",
+    "sinais": "",
+    "depois": "levantaessac"
+   },
+   {
+    "tipo": "verso",
+    "antes": "taessacabeca",
+    "sinais": "",
+    "depois": "enxugaessasl"
+   },
+   {
+    "tipo": "verso",
+    "antes": "agrimascerto",
+    "sinais": "?",
+    "depois": "respirafundo"
+   },
+   {
+    "tipo": "verso",
+    "antes": "ltaproringue",
+    "sinais": "",
+    "depois": "cevaisairdes"
+   },
+   {
+    "tipo": "verso",
+    "antes": "rdessaprisao",
+    "sinais": "",
+    "depois": "cevaiatrasde"
+   },
+   {
+    "tipo": "verso",
+    "antes": "dessediploma",
+    "sinais": "",
+    "depois": "comafuriadab"
+   },
+   {
+    "tipo": "verso",
+    "antes": "adosoltendeu",
+    "sinais": "?",
+    "depois": "fazissoporno"
+   },
+   {
+    "tipo": "verso",
+    "antes": "zessapornoiz",
+    "sinais": "",
+    "depois": "tevejonopodi"
+   },
+   {
+    "tipo": "verso",
+    "antes": "evejonopodio",
+    "sinais": "",
+    "depois": "emicidalivee"
    }
   ]
  },
@@ -594,6 +1079,14 @@
     "antes": "empublicoverissimolf",
     "texto": "Pai não entende nada",
     "depois": "portoalegrelpm1990ao"
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "uoburroerrou",
+    "sinais": "!”.",
+    "depois": "outracoisael"
    }
   ]
  },
@@ -731,6 +1224,15 @@
     "texto": "Plantas superpoderosas",
     "depois": "abiologajoannechoryj"
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "perpoderosas",
+    "sinais": "",
+    "depois": "abiologajoan",
+    "espaco": true
+   }
   ]
  },
  "2023-reaplicacao-D1-CD1-Q024": {
@@ -751,6 +1253,176 @@
     "texto": "Proclamação do amor antigramática",
     "depois": "dameumbeijoelamediss"
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "ntigramatica",
+    "sinais": "",
+    "depois": "dameumbeijoe"
+   },
+   {
+    "tipo": "verso",
+    "antes": "joelamedisse",
+    "sinais": ",",
+    "depois": "eeununcamais"
+   },
+   {
+    "tipo": "verso",
+    "antes": "maisvolteila",
+    "sinais": ".",
+    "depois": "quemfaladame"
+   },
+   {
+    "tipo": "verso",
+    "antes": "ladamenaoama",
+    "sinais": ",",
+    "depois": "quemamafalam"
+   },
+   {
+    "tipo": "verso",
+    "antes": "mamafalameda",
+    "sinais": "”",
+    "depois": "dameumbeijoe"
+   },
+   {
+    "tipo": "verso",
+    "antes": "equeecorreto",
+    "sinais": ",",
+    "depois": "elinguagemde"
+   },
+   {
+    "tipo": "verso",
+    "antes": "agemdedoutor",
+    "sinais": ",",
+    "depois": "masmedatemma"
+   },
+   {
+    "tipo": "verso",
+    "antes": "temmaisafeto",
+    "sinais": ",",
+    "depois": "beijomedadoe"
+   },
+   {
+    "tipo": "verso",
+    "antes": "edadoemelhor",
+    "sinais": ".",
+    "depois": "agramaticafo"
+   },
+   {
+    "tipo": "verso",
+    "antes": "ticafoifeita",
+    "sinais": "",
+    "depois": "porumvelhopr"
+   },
+   {
+    "tipo": "verso",
+    "antes": "lhoprofessor",
+    "sinais": ",",
+    "depois": "porissoetaom"
+   },
+   {
+    "tipo": "verso",
+    "antes": "taomareceita",
+    "sinais": "",
+    "depois": "pradizercois"
+   },
+   {
+    "tipo": "verso",
+    "antes": "coisasdeamor",
+    "sinais": ".",
+    "depois": "omestrepunec"
+   },
+   {
+    "tipo": "verso",
+    "antes": "epunecomzero",
+    "sinais": "",
+    "depois": "quemnaodizam"
+   },
+   {
+    "tipo": "verso",
+    "antes": "zamoteaposto",
+    "sinais": "",
+    "depois": "queemcasaele"
+   },
+   {
+    "tipo": "verso",
+    "antes": "emaissincero",
+    "sinais": "",
+    "depois": "edizpramulhe"
+   },
+   {
+    "tipo": "verso",
+    "antes": "ulhertegosto",
+    "sinais": "”",
+    "depois": "deliriodosol"
+   },
+   {
+    "tipo": "verso",
+    "antes": "dosolhosmeus",
+    "sinais": ",",
+    "depois": "estasficando"
+   },
+   {
+    "tipo": "verso",
+    "antes": "doantipatica",
+    "sinais": ".",
+    "depois": "pelodiabooup"
+   },
+   {
+    "tipo": "verso",
+    "antes": "abooupordeus",
+    "sinais": "",
+    "depois": "mandaasfavas"
+   },
+   {
+    "tipo": "verso",
+    "antes": "asagramatica",
+    "sinais": ".",
+    "depois": "falameucheir"
+   },
+   {
+    "tipo": "verso",
+    "antes": "cheiroderosa",
+    "sinais": ",",
+    "depois": "dojeitoquees"
+   },
+   {
+    "tipo": "verso",
+    "antes": "estoupedindo",
+    "sinais": ":",
+    "depois": "hojeestoumen"
+   },
+   {
+    "tipo": "verso",
+    "antes": "menasformosa",
+    "sinais": ",",
+    "depois": "comlicencavo"
+   },
+   {
+    "tipo": "verso",
+    "antes": "ncavouseindo",
+    "sinais": "”.",
+    "depois": "cometemilesd"
+   },
+   {
+    "tipo": "verso",
+    "antes": "milesdeerros",
+    "sinais": ",",
+    "depois": "misturatucom"
+   },
+   {
+    "tipo": "verso",
+    "antes": "uratucomvoce",
+    "sinais": ",",
+    "depois": "eeuproclamar"
+   },
+   {
+    "tipo": "verso",
+    "antes": "reiaosberros",
+    "sinais": ":",
+    "depois": "vosesomeubem"
+   }
   ]
  },
  "2023-reaplicacao-D1-CD1-Q025": {
@@ -766,6 +1438,14 @@
     "antes": "adespesaquedamorleyh",
     "texto": "Minha vida de menina",
     "depois": "saopaulociadasletras"
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "demaiode1893",
+    "sinais": ".",
+    "depois": "eugostomuito"
    }
   ]
  },
@@ -796,6 +1476,20 @@
    {
     "tipo": "fonte",
     "texto": "ALVES, S. Disponível em: www.b9.com.br. Acesso em: 5 nov. 2021 (adaptado)."
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "dadefeminina",
+    "sinais": ".",
+    "depois": "cadaumadas9f"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "iosdefutebol",
+    "sinais": ".",
+    "depois": "frasescomoop"
    }
   ]
  },
@@ -885,6 +1579,20 @@
     "texto": "saudade",
     "depois": "dizematequepassouafa"
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "ificasolidao",
+    "sinais": ".",
+    "depois": "algunsespeci"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "iadopaciente",
+    "sinais": "”.",
+    "depois": "emcertosidio"
+   }
   ]
  },
  "2023-reaplicacao-D1-CD1-Q029": {
@@ -915,6 +1623,20 @@
     "tipo": "fonte",
     "texto": "ZURIARRAIN, J. M. Disponível em: https://brasil.elpais.com. Acesso em: 5 nov. 2021 (adaptado)."
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "xtosescritos",
+    "sinais": ".",
+    "depois": "oestudoutili"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "quenoshomens",
+    "sinais": ".",
+    "depois": "osalgoritmos"
+   }
   ]
  },
  "2023-reaplicacao-D1-CD1-Q031": {
@@ -942,6 +1664,39 @@
     "antes": "",
     "texto": "No tempo em que assistíamos\ntelevisão no meio da praça",
     "depois": "oqueeuvoucontarnesta"
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "omeiodapraca",
+    "sinais": "",
+    "depois": "oqueeuvoucon",
+    "espaco": true
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "aisabastadas",
+    "sinais": ".",
+    "depois": "sejanomeiode"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "odessalogica",
+    "sinais": ".",
+    "depois": "aoqueparecee"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "daspopulares",
+    "sinais": ".",
+    "depois": "essaspesquis"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "comainternet",
+    "sinais": ".",
+    "depois": "queatelevisa"
    }
   ]
  },
@@ -985,6 +1740,52 @@
     "texto": "TEXTO II\nUma nova opinião pública. Será",
     "depois": "ainternetinverteuoec"
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "textoi",
+    "sinais": "",
+    "depois": "anovaopiniao"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "iniaopublica",
+    "sinais": ".",
+    "depois": "edificilnaon"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "sabrangentes",
+    "sinais": ".",
+    "depois": "essaproducao"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "textoii",
+    "sinais": "",
+    "depois": "umanovaopini"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "opublicasera",
+    "sinais": "?",
+    "depois": "ainternetinv"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "sasdevalores",
+    "sinais": ".",
+    "depois": "aredeeumarti",
+    "espaco": true
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "vezesopostas",
+    "sinais": ".",
+    "depois": "porfimtambem",
+    "espaco": true
+   }
   ]
  },
  "2023-reaplicacao-D1-CD1-Q034": {
@@ -1019,6 +1820,90 @@
     "texto": "Eu e outras poesias",
     "depois": "disponivelemwwwdomin"
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "ocorrupiao",
+    "sinais": "",
+    "depois": "escaveiradoc",
+    "espaco": true
+   },
+   {
+    "tipo": "verso",
+    "antes": "rupiaoidiota",
+    "sinais": ",",
+    "depois": "olhaaatmosfe"
+   },
+   {
+    "tipo": "verso",
+    "antes": "mploeterbelo",
+    "sinais": ",",
+    "depois": "eaalgacripto"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "odooanobrota",
+    "sinais": "!",
+    "depois": "masaansiadea",
+    "espaco": true
+   },
+   {
+    "tipo": "verso",
+    "antes": "eaantigarota",
+    "sinais": "",
+    "depois": "voarnaotensm"
+   },
+   {
+    "tipo": "verso",
+    "antes": "retoeamarelo",
+    "sinais": ",",
+    "depois": "poesteaassob"
+   },
+   {
+    "tipo": "verso",
+    "antes": "osemcerebelo",
+    "sinais": "",
+    "depois": "agargalhadad"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "ltimaderrota",
+    "sinais": "!",
+    "depois": "agaiolaaboli",
+    "espaco": true
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "iutuavontade",
+    "sinais": ".",
+    "depois": "tununcamaisv"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "asaliberdade",
+    "sinais": "!...",
+    "depois": "ahtusomentea"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "aesigualamim",
+    "sinais": ".",
+    "depois": "continuaacom",
+    "espaco": true
+   },
+   {
+    "tipo": "verso",
+    "antes": "milhoalpiste",
+    "sinais": ".",
+    "depois": "foiestemundo"
+   },
+   {
+    "tipo": "verso",
+    "antes": "feztaotriste",
+    "sinais": ",",
+    "depois": "foiagaiolaqu"
+   }
   ]
  },
  "2023-reaplicacao-D1-CD1-Q036": {
@@ -1044,6 +1929,27 @@
     "antes": "aanimacao",
     "texto": "Vida Maria",
     "depois": "produzidoemcomputaca"
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "caovidamaria",
+    "sinais": "",
+    "depois": "produzidoemc",
+    "espaco": true
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "aehumanizada",
+    "sinais": ".",
+    "depois": "ofilmenosmos"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "balharnaroca",
+    "sinais": ".",
+    "depois": "enquantotrab"
    }
   ]
  },
@@ -1127,6 +2033,51 @@
     "texto": "c",
     "depois": "onsequenciadeumavida"
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "miguaisavoce",
+    "sinais": "",
+    "depois": "setodosfosse",
+    "espaco": true
+   },
+   {
+    "tipo": "verso",
+    "antes": "miguaisavoce",
+    "sinais": "",
+    "depois": "quemaravilha"
+   },
+   {
+    "tipo": "verso",
+    "antes": "ravilhaviver",
+    "sinais": "",
+    "depois": "umacancaopel"
+   },
+   {
+    "tipo": "verso",
+    "antes": "cancaopeloar",
+    "sinais": "",
+    "depois": "umamulheraca"
+   },
+   {
+    "tipo": "verso",
+    "antes": "ulheracantar",
+    "sinais": "",
+    "depois": "umacidadeaca"
+   },
+   {
+    "tipo": "verso",
+    "antes": "idadeacantar",
+    "sinais": "",
+    "depois": "asorriracant"
+   },
+   {
+    "tipo": "verso",
+    "antes": "cantarapedir",
+    "sinais": "",
+    "depois": "abelezadeama"
+   }
   ]
  },
  "2023-reaplicacao-D1-CD1-Q043": {
@@ -1153,6 +2104,45 @@
     "texto": "Contos amazônicos",
     "depois": "jundiaicadernosdomun"
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "ovoluntario",
+    "sinais": "",
+    "depois": "quemnaosabeo",
+    "espaco": true
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "ileoparaguai",
+    "sinais": "?",
+    "depois": "nasclassesma"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "edeprivacoes",
+    "sinais": ".",
+    "depois": "coisaterrive"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "edeprivacoes",
+    "sinais": "[...]",
+    "depois": "coisaterrive"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "recrutamento",
+    "sinais": "!",
+    "depois": "essemeioviol"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "decivilizado",
+    "sinais": ".",
+    "depois": "supliciostre"
+   }
   ]
  },
  "2023-reaplicacao-D1-CD1-Q044": {
@@ -1172,6 +2162,15 @@
     "antes": "",
     "texto": "A sobrevivência dos pomeranos",
     "depois": "ocorremnobrasilatual"
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "dospomeranos",
+    "sinais": "",
+    "depois": "ocorremnobra",
+    "espaco": true
    }
   ]
  },
@@ -1200,6 +2199,40 @@
     "antes": "esiapenetraevaristoc",
     "texto": "Poemas de recordação e outros movimentos",
     "depois": "riodejaneiromale2021"
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "agodascoisas",
+    "sinais": "...",
+    "depois": "quandomeuspe"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "agodascoisas",
+    "sinais": "[...]",
+    "depois": "quandomeuspe"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "rnaomeforcem",
+    "sinais": ".",
+    "depois": "caminharpara"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "inharparaque",
+    "sinais": "?",
+    "depois": "deixemmequed",
+    "espaco": true
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "renteinercia",
+    "sinais": ".",
+    "depois": "nemtodoviand",
+    "espaco": true
    }
   ]
  },
@@ -1240,6 +2273,14 @@
     "antes": "",
     "texto": "Saga da Amazônia",
     "depois": "masodragaocontinuaaf"
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "restadevorar",
+    "sinais": ".",
+    "depois": "equemhabitae"
    }
   ]
  },
@@ -1411,6 +2452,20 @@
     "texto": "Inpi concede indicação geográfica à banana de Corupá",
     "depois": "disponivelemwwwgovbr"
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "amenoracidez",
+    "sinais": ".",
+    "depois": "oregistrodei"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "raisehumanos",
+    "sinais": ".",
+    "depois": "naregiaodeco"
+   }
   ]
  },
  "2023-reaplicacao-D1-CD1-Q058": {
@@ -1450,6 +2505,14 @@
     "antes": "lisvozes1987adaptado",
     "texto": "TEXTO II",
     "depois": "laertedisponivelemww"
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "textoi",
+    "sinais": "",
+    "depois": "odispositivo"
    }
   ]
  },
@@ -1637,6 +2700,26 @@
     "texto": "O Carnaval da guerra e da gripe",
     "depois": "riodejaneirociadasle"
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "linha",
+    "antes": "tocaabrincar",
+    "sinais": ".",
+    "depois": "vaioprazerao"
+   },
+   {
+    "tipo": "linha",
+    "antes": "odozepereira",
+    "sinais": ".",
+    "depois": "haalegriasau"
+   },
+   {
+    "tipo": "linha",
+    "antes": "gaapreocupar",
+    "sinais": ".",
+    "depois": "tenhoporcetr"
+   }
   ]
  },
  "2023-reaplicacao-D1-CD1-Q070": {
@@ -1696,6 +2779,26 @@
     "antes": "dacastelnaulestoilec",
     "texto": "Páscoa Vieira diante da Inquisição",
     "depois": "umaescravaentreangol"
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "textoi",
+    "sinais": "",
+    "depois": "pascoavieira"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "raseculoxvii",
+    "sinais": ")",
+    "depois": "nasceuemmass"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "textoii",
+    "sinais": "",
+    "depois": "pascoapossui"
    }
   ]
  },
@@ -2031,6 +3134,56 @@
     "texto": "Cadernos Pagu",
     "depois": "n482016odialogoextra"
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "ratamnoclipe",
+    "sinais": "?",
+    "depois": "penhaemprega"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "scomeducacao",
+    "sinais": ".",
+    "depois": "soniapatroaa"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "uenospagamos",
+    "sinais": ".",
+    "depois": "cidaempregad"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "prapegaragua",
+    "sinais": "!",
+    "depois": "soniaeusoude"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "iamoseulugar",
+    "sinais": "!",
+    "depois": "cidaeuesquec"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "daescravidao",
+    "sinais": "!",
+    "depois": "anamariagent"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "raternizacao",
+    "sinais": "...",
+    "depois": "chayennepatr"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "ntarosalario",
+    "sinais": "!",
+    "depois": "penhaagorapr"
+   }
   ]
  },
  "2023-reaplicacao-D1-CD1-Q085": {
@@ -2096,6 +3249,142 @@
     "antes": "larnascimentombrantf",
     "texto": "Milton Nascimento ao vivo",
     "depois": "saopaulobarclay1983f"
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "reladobrasil",
+    "sinais": "",
+    "depois": "brasilmeubra",
+    "espaco": true
+   },
+   {
+    "tipo": "verso",
+    "antes": "brasilbrasil",
+    "sinais": "!",
+    "depois": "meubrasilbra"
+   },
+   {
+    "tipo": "verso",
+    "antes": "ilbrasileiro",
+    "sinais": "",
+    "depois": "meumulatoinz"
+   },
+   {
+    "tipo": "verso",
+    "antes": "atoinzoneiro",
+    "sinais": "",
+    "depois": "voucantarten"
+   },
+   {
+    "tipo": "verso",
+    "antes": "osmeusversos",
+    "sinais": "",
+    "depois": "obrasilsamba"
+   },
+   {
+    "tipo": "verso",
+    "antes": "ilsambaqueda",
+    "sinais": "",
+    "depois": "bamboleioque"
+   },
+   {
+    "tipo": "verso",
+    "antes": "quefazgingar",
+    "sinais": "",
+    "depois": "obrasildomeu"
+   },
+   {
+    "tipo": "verso",
+    "antes": "sildomeuamor",
+    "sinais": "",
+    "depois": "terradenosso"
+   },
+   {
+    "tipo": "verso",
+    "antes": "enossosenhor",
+    "sinais": "",
+    "depois": "brasilpramim"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "eldasalagoas",
+    "sinais": "",
+    "depois": "quemeesseque",
+    "espaco": true
+   },
+   {
+    "tipo": "verso",
+    "antes": "sequeconhece",
+    "sinais": "",
+    "depois": "alagoasegera"
+   },
+   {
+    "tipo": "verso",
+    "antes": "agoasegerais",
+    "sinais": "",
+    "depois": "efalaalingua"
+   },
+   {
+    "tipo": "verso",
+    "antes": "linguadopovo",
+    "sinais": "",
+    "depois": "comoninguemf"
+   },
+   {
+    "tipo": "verso",
+    "antes": "guemfalamais",
+    "sinais": "?",
+    "depois": "quemeessedeq"
+   },
+   {
+    "tipo": "verso",
+    "antes": "aisquemeesse",
+    "sinais": "?",
+    "depois": "dequemeessai"
+   },
+   {
+    "tipo": "verso",
+    "antes": "essairasanta",
+    "sinais": "",
+    "depois": "essasaudeciv"
+   },
+   {
+    "tipo": "verso",
+    "antes": "sasaudecivil",
+    "sinais": "",
+    "depois": "quetocandoaf"
+   },
+   {
+    "tipo": "verso",
+    "antes": "candoaferida",
+    "sinais": "",
+    "depois": "redescobreob"
+   },
+   {
+    "tipo": "verso",
+    "antes": "cobreobrasil",
+    "sinais": "?",
+    "depois": "quemeesseper"
+   },
+   {
+    "tipo": "verso",
+    "antes": "sseperegrino",
+    "sinais": "",
+    "depois": "quecaminhase"
+   },
+   {
+    "tipo": "verso",
+    "antes": "inhasemparar",
+    "sinais": "",
+    "depois": "quemeessemeu"
+   },
+   {
+    "tipo": "verso",
+    "antes": "essemeupoeta",
+    "sinais": "",
+    "depois": "queninguempo"
    }
   ]
  },
@@ -2174,6 +3463,45 @@
     "antes": "scronicasdoseculoxvi",
     "texto": "Anpuh",
     "depois": "xxvsimposionacionald"
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "textoi",
+    "sinais": "",
+    "depois": "numapagament"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "ntohistorico",
+    "sinais": "",
+    "depois": "meperguntamc"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "uchegueiaqui",
+    "sinais": "",
+    "depois": "averdadeeque"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "sempreestive",
+    "sinais": "",
+    "depois": "olugarondevi"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "emeincrimina",
+    "sinais": "",
+    "depois": "mecalaemetor"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "textoii",
+    "sinais": "",
+    "depois": "ahistoriogra",
+    "espaco": true
    }
   ]
  },

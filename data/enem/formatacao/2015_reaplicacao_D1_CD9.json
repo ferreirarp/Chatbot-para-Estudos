@@ -79,6 +79,14 @@
     "texto": "TEXTO II",
     "depois": "disponivelemwwwnetun"
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "textoi",
+    "sinais": "",
+    "depois": "osproblemasa"
+   }
   ]
  },
  "2015-reaplicacao-D1-CD9-Q005": {
@@ -159,6 +167,15 @@
     "texto": "Ordem do dia do Exército",
     "depois": "n4551865adaptadonoar"
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "tembrode1865",
+    "sinais": "",
+    "depois": "art1oocidada",
+    "espaco": true
+   }
   ]
  },
  "2015-reaplicacao-D1-CD9-Q010": {
@@ -196,6 +213,27 @@
     "antes": "",
     "texto": "Estimativa do número de escravos africanos\ndesembarcados no Brasil entre os\nanos de 1846 a 1852\nNúmero de escravos africanos\nAno\ndesembarcados no Brasil",
     "depois": "18466426218477589318"
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "sde1846a1852",
+    "sinais": "",
+    "depois": "numerodeescr",
+    "espaco": true
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "adosnobrasil",
+    "sinais": "",
+    "depois": "184664262184"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "767218517058",
+    "sinais": "",
+    "depois": "18521234"
    }
   ]
  },
@@ -389,6 +427,20 @@
     "texto": "História da Idade Média",
     "depois": "textoetestemunhassao"
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "textoi",
+    "sinais": "",
+    "depois": "naoepossivel"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "textoii",
+    "sinais": "",
+    "depois": "anossageraca"
+   }
   ]
  },
  "2015-reaplicacao-D1-CD9-Q021": {
@@ -506,6 +558,38 @@
     "antes": "decomunicacaoadornot",
     "texto": "Textos escolhidos",
     "depois": "saopaulonovacultural"
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "verso",
+    "antes": "icaamericana",
+    "sinais": "",
+    "depois": "omelhordisco"
+   },
+   {
+    "tipo": "verso",
+    "antes": "acontradicao",
+    "sinais": "",
+    "depois": "oqueimportae"
+   },
+   {
+    "tipo": "verso",
+    "antes": "taetelevisao",
+    "sinais": "",
+    "depois": "dizemquenaoh"
+   },
+   {
+    "tipo": "verso",
+    "antes": "aoseacostume",
+    "sinais": "",
+    "depois": "calaabocaeau"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "textoii",
+    "sinais": "",
+    "depois": "ofetichismon"
    }
   ]
  },
@@ -785,6 +869,40 @@
     "texto": "Sentimento do mundo",
     "depois": "saopaulociadasletras"
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "adoitabirano",
+    "sinais": "",
+    "depois": "deitabiratro",
+    "espaco": true
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "acabecabaixa",
+    "sinais": ".",
+    "depois": "tiveourotive",
+    "espaco": true
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "tivefazendas",
+    "sinais": ".",
+    "depois": "hojesoufunci"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "nariopublico",
+    "sinais": ".",
+    "depois": "itabiraeapen"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "afianaparede",
+    "sinais": ".",
+    "depois": "mascomodoi"
+   }
   ]
  },
  "2015-reaplicacao-D1-CD9-Q042": {
@@ -843,6 +961,15 @@
     "antes": "dedieselpormesguibuf",
     "texto": "Folha de S. Paulo",
     "depois": "19ago2012adaptadonot"
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "orcadasaguas",
+    "sinais": "",
+    "depois": "aenergiadefe",
+    "espaco": true
    }
   ]
  },
@@ -957,6 +1084,90 @@
     "texto": "L",
     "depois": ""
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "ondaλondeλλλ",
+    "sinais": ".",
+    "depois": "labcemfuncao"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "ndaλondeλλλl",
+    "sinais": "",
+    "depois": "abcemfuncaod"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "λondeλλλlabc",
+    "sinais": "",
+    "depois": "emfuncaodoco"
+   }
+  ]
+ },
+ "2015-reaplicacao-D1-CD9-Q047": {
+  "trechos": [],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "veserevitado",
+    "sinais": ".",
+    "depois": "adoencaassoc",
+    "espaco": true
+   }
+  ]
+ },
+ "2015-reaplicacao-D1-CD9-Q048": {
+  "trechos": [],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "nteterrestre",
+    "sinais": ".",
+    "depois": "osurgimentod"
+   }
+  ]
+ },
+ "2015-reaplicacao-D1-CD9-Q049": {
+  "trechos": [],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "umapotenciax",
+    "sinais": ".",
+    "depois": "23chave1bate"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "apotenciax23",
+    "sinais": "",
+    "depois": "chave1bateri"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "ciax23chave1",
+    "sinais": "",
+    "depois": "bateriaassum"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "have1bateria",
+    "sinais": "",
+    "depois": "assumindoque"
+   }
+  ]
+ },
+ "2015-reaplicacao-D1-CD9-Q050": {
+  "trechos": [],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "uacaoquimica",
+    "sinais": ":",
+    "depois": "csogcogh400k",
+    "espaco": true
+   }
   ]
  },
  "2015-reaplicacao-D1-CD9-Q051": {
@@ -972,6 +1183,15 @@
     "antes": "35gmole32gmolcantoel",
     "texto": "Minerais, minérios, metais",
     "depois": "deondevemparaondevao"
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "ussog2culsog",
+    "sinais": ")",
+    "depois": "asmassasmola",
+    "espaco": true
    }
   ]
  },
@@ -1001,6 +1221,51 @@
     "texto": "Química da vida",
     "depois": "aminasnataledufrn200"
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "medicamentos",
+    "sinais": ".",
+    "depois": "ohohchchhcln"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "camentosohoh",
+    "sinais": "",
+    "depois": "chchhclnhchn",
+    "espaco": true
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "ntosohohchch",
+    "sinais": "",
+    "depois": "hclnhchnhchc"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "sohohchchhcl",
+    "sinais": "",
+    "depois": "nhchnhchclef"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "clnhchnhchcl",
+    "sinais": "−",
+    "depois": "efedrinaclor"
+   }
+  ]
+ },
+ "2015-reaplicacao-D1-CD9-Q053": {
+  "trechos": [],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "aloragregado",
+    "sinais": ".",
+    "depois": "considerando",
+    "espaco": true
+   }
   ]
  },
  "2015-reaplicacao-D1-CD9-Q054": {
@@ -1011,6 +1276,51 @@
     "antes": "raecomumaformacaodos",
     "texto": "icebergs",
     "depois": "quesaograndesblocosd"
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "odobloquinho",
+    "sinais": ".",
+    "depois": "combasenessa",
+    "espaco": true
+   }
+  ]
+ },
+ "2015-reaplicacao-D1-CD9-Q055": {
+  "trechos": [],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "ominalde220v",
+    "sinais": ".",
+    "depois": "seessalampad",
+    "espaco": true
+   }
+  ]
+ },
+ "2015-reaplicacao-D1-CD9-Q056": {
+  "trechos": [],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "ntedispersas",
+    "sinais": ".",
+    "depois": "adesestabili",
+    "espaco": true
+   }
+  ]
+ },
+ "2015-reaplicacao-D1-CD9-Q057": {
+  "trechos": [],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "eseencontram",
+    "sinais": ".",
+    "depois": "quefatorambi",
+    "espaco": true
    }
   ]
  },
@@ -1076,6 +1386,15 @@
     "texto": "LF C R",
     "depois": ""
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "obrearetinar",
+    "sinais": ").",
+    "depois": "ocomportamen",
+    "espaco": true
+   }
   ]
  },
  "2015-reaplicacao-D1-CD9-Q059": {
@@ -1129,6 +1448,54 @@
     "antes": "vasobrinhofcrapezmac",
     "texto": "Ciência Hoje",
     "depois": "n223janfev2006adapta"
+   }
+  ]
+ },
+ "2015-reaplicacao-D1-CD9-Q061": {
+  "trechos": [],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "lorcacocaoco",
+    "sinais": "",
+    "depois": "caosoosaldec",
+    "espaco": true
+   }
+  ]
+ },
+ "2015-reaplicacao-D1-CD9-Q062": {
+  "trechos": [],
+  "quebras": [
+   {
+    "tipo": "linha",
+    "antes": "tesconteudos",
+    "sinais": ":",
+    "depois": "tubo1carnetu"
+   },
+   {
+    "tipo": "linha",
+    "antes": "ostubo1carne",
+    "sinais": "",
+    "depois": "tubo2macarra"
+   },
+   {
+    "tipo": "linha",
+    "antes": "ubo2macarrao",
+    "sinais": "",
+    "depois": "tubo3banhaem"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "aotubo3banha",
+    "sinais": "",
+    "depois": "emtodosostub"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "mentenotubo1",
+    "sinais": ".",
+    "depois": "dequalorgaod",
+    "espaco": true
    }
   ]
  },
@@ -1222,6 +1589,22 @@
     "texto": "GT",
     "depois": "2"
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "sobreoobjeto",
+    "sinais": ".",
+    "depois": "apartirdocon",
+    "espaco": true
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "buraconegroe",
+    "sinais": "",
+    "depois": "4p2r2",
+    "espaco": true
+   }
   ]
  },
  "2015-reaplicacao-D1-CD9-Q064": {
@@ -1283,6 +1666,30 @@
    }
   ]
  },
+ "2015-reaplicacao-D1-CD9-Q066": {
+  "trechos": [],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "elosdamulher",
+    "sinais": ".",
+    "depois": "qualaprobabi",
+    "espaco": true
+   }
+  ]
+ },
+ "2015-reaplicacao-D1-CD9-Q067": {
+  "trechos": [],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "sidereg10ms2",
+    "sinais": ".",
+    "depois": "asdistancias",
+    "espaco": true
+   }
+  ]
+ },
  "2015-reaplicacao-D1-CD9-Q068": {
   "trechos": [],
   "duvidas": [
@@ -1297,6 +1704,15 @@
     "antes": "apresentadosnoquadro",
     "texto": "Pontos de coleta Valor do pH",
     "depois": "antesdaprimeiraindus"
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "adosnoquadro",
+    "sinais": ".",
+    "depois": "pontosdecole",
+    "espaco": true
    }
   ]
  },
@@ -1314,6 +1730,43 @@
     "antes": "adapolimerizacaohoho",
     "texto": "Ácido d/l-lático 100 ≤ n ≤ 10 000",
     "depois": "ohooooohchchch333noo"
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "erizacaohoho",
+    "sinais": "",
+    "depois": "acidodllatic"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "00n10000ohoo",
+    "sinais": "",
+    "depois": "ooohchchchno"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "0n10000ohooo",
+    "sinais": "",
+    "depois": "oohchchchnoo"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "hchchchnooch",
+    "sinais": "",
+    "depois": "quetipodepol"
+   }
+  ]
+ },
+ "2015-reaplicacao-D1-CD9-Q070": {
+  "trechos": [],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "ldoprocessoe",
+    "sinais": ":",
+    "depois": "2alol3cs4all"
    }
   ]
  },
@@ -1343,6 +1796,56 @@
     "texto": "Química",
     "depois": "acienciacentralsaopa"
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "aodopetroleo",
+    "sinais": ".",
+    "depois": "faixadetaman"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "lasebulicaoc",
+    "sinais": ")",
+    "depois": "gascac160a30"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "iveisgasosos",
+    "sinais": "",
+    "depois": "gasolinacac3"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "tiveldemotor",
+    "sinais": "",
+    "depois": "querosenecac"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "ubrificantes",
+    "sinais": "",
+    "depois": "parafinasmai"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "lasefosforos",
+    "sinais": "",
+    "depois": "asfaltomaior"
+   }
+  ]
+ },
+ "2015-reaplicacao-D1-CD9-Q072": {
+  "trechos": [],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "reversaviral",
+    "sinais": ".",
+    "depois": "essaacaoinib",
+    "espaco": true
+   }
   ]
  },
  "2015-reaplicacao-D1-CD9-Q073": {
@@ -1363,6 +1866,34 @@
     "antes": "o4h2n4nh24n4nnh2ohhn",
     "texto": "ácido hexanodioico 1,6-diamino-hexano\nNylon 6,6\nácido adípico) (hexametilenodiamina",
     "depois": "naepocadainvencaodes"
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "emareacional",
+    "sinais": ".",
+    "depois": "oohoohoo"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "areacionaloo",
+    "sinais": "",
+    "depois": "hoohoo"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "ilenodiamina",
+    "sinais": ")",
+    "depois": "naepocadainv",
+    "espaco": true
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "nosdadiamina",
+    "sinais": ".",
+    "depois": "deacordocoma",
+    "espaco": true
    }
   ]
  },
@@ -1391,6 +1922,15 @@
     "antes": "504040050700rizzonla",
     "texto": "Sistema de produção de vinagre",
     "depois": "disponivelemwwwsiste"
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "tramnoquadro",
+    "sinais": ".",
+    "depois": "amostraconce",
+    "espaco": true
    }
   ]
  },
@@ -1426,11 +1966,76 @@
    }
   ]
  },
+ "2015-reaplicacao-D1-CD9-Q077": {
+  "trechos": [],
+  "quebras": [
+   {
+    "tipo": "linha",
+    "antes": "corretamente",
+    "sinais": ":",
+    "depois": "seatorneiraf",
+    "espaco": true
+   },
+   {
+    "tipo": "linha",
+    "antes": "omaximo38kpa",
+    "sinais": ".",
+    "depois": "parapressoes",
+    "espaco": true
+   },
+   {
+    "tipo": "linha",
+    "antes": "anhaoproduto",
+    "sinais": ".",
+    "depois": "essatorneira",
+    "espaco": true
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "oouemumacasa",
+    "sinais": ".",
+    "depois": "considereama",
+    "espaco": true
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "avidade10ms2",
+    "sinais": ".",
+    "depois": "caixadaguaal"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "s2caixadagua",
+    "sinais": "",
+    "depois": "alturahtorne"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "daguaalturah",
+    "sinais": "",
+    "depois": "torneiraelet"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "eiraeletrica",
+    "sinais": "",
+    "depois": "paraqueatorn"
+   }
+  ]
+ },
  "2015-reaplicacao-D1-CD9-Q078": {
   "trechos": [
    {
     "tipo": "fonte",
     "texto": "Disponível em: www.ciencianews.com.br. Acesso em: 28 fev. 2012 (adaptado)."
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "ocaegengivas",
+    "sinais": ".",
+    "depois": "ohemogramado"
    }
   ]
  },
@@ -1442,6 +2047,15 @@
     "antes": "amujogiganteafricano",
     "texto": "Achatina fulica",
     "depois": "eumaespecieexoticaqu"
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "odapopulacao",
+    "sinais": ".",
+    "depois": "odesequilibr",
+    "espaco": true
    }
   ]
  },
@@ -1489,6 +2103,20 @@
     "texto": "e a",
     "depois": "10980960940920908808"
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "eraturade20c",
+    "sinais": ".",
+    "depois": "109809609409"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "raturade20c1",
+    "sinais": "",
+    "depois": "098096094092"
+   }
   ]
  },
  "2015-reaplicacao-D1-CD9-Q081": {
@@ -1526,6 +2154,109 @@
     "antes": "obremetodosdeanalise",
     "texto": "Química Nova",
     "depois": "n12007adaptadoconsid"
+   }
+  ]
+ },
+ "2015-reaplicacao-D1-CD9-Q083": {
+  "trechos": [],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "alacomercial",
+    "sinais": ".",
+    "depois": "abasegenetic",
+    "espaco": true
+   }
+  ]
+ },
+ "2015-reaplicacao-D1-CD9-Q084": {
+  "trechos": [],
+  "quebras": [
+   {
+    "tipo": "linha",
+    "antes": "procedimento",
+    "sinais": ":",
+    "depois": "icoloqueamis",
+    "espaco": true
+   },
+   {
+    "tipo": "linha",
+    "antes": "uacapacidade",
+    "sinais": ".",
+    "depois": "iimantenhaes"
+   },
+   {
+    "tipo": "linha",
+    "antes": "ade10minutos",
+    "sinais": ".",
+    "depois": "iiiretireosp"
+   },
+   {
+    "tipo": "linha",
+    "antes": "ucaodealcool",
+    "sinais": ".",
+    "depois": "ivcoloqueosp"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "saleagitebem",
+    "sinais": ".",
+    "depois": "qualpropried"
+   }
+  ]
+ },
+ "2015-reaplicacao-D1-CD9-Q085": {
+  "trechos": [],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "rgeticade100",
+    "sinais": "%.",
+    "depois": "qualeovolume",
+    "espaco": true
+   }
+  ]
+ },
+ "2015-reaplicacao-D1-CD9-Q086": {
+  "trechos": [],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "maleidesnell",
+    "sinais": ".",
+    "depois": "raiodeluzinc"
+   },
+   {
+    "tipo": "linha",
+    "antes": "larizadodado",
+    "sinais": ":",
+    "depois": "1sen30cos602"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "3sen60cos302",
+    "sinais": "",
+    "depois": "considereumf",
+    "espaco": true
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "efracaoθde30",
+    "sinais": "°.",
+    "depois": "nessasituaca",
+    "espaco": true
+   }
+  ]
+ },
+ "2015-reaplicacao-D1-CD9-Q087": {
+  "trechos": [],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "oedooxigenio",
+    "sinais": ".",
+    "depois": "oelementoque",
+    "espaco": true
    }
   ]
  },
@@ -1601,6 +2332,64 @@
     "antes": "1mlm22l2l32m2ml42252",
     "texto": "M L",
     "depois": "quaispendulosalemdes"
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "aparaoscilar",
+    "sinais": ".",
+    "depois": "comprimentop",
+    "espaco": true
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "sadobarbante",
+    "sinais": "",
+    "depois": "aml1mlm22l2l"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "obarbanteaml",
+    "sinais": "",
+    "depois": "1mlm22l2l32m"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "rbanteaml1ml",
+    "sinais": "",
+    "depois": "m22l2l32m2ml",
+    "espaco": true
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "eaml1mlm22l2",
+    "sinais": "",
+    "depois": "l32m2ml42252",
+    "espaco": true
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "l2l32m2ml422",
+    "sinais": "",
+    "depois": "52mlquaispen"
+   }
+  ]
+ },
+ "2015-reaplicacao-D1-CD9-Q090": {
+  "trechos": [],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "co12",
+    "sinais": "",
+    "depois": "chonoesquema"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "co12cho",
+    "sinais": "",
+    "depois": "noesquemarep"
    }
   ]
  }

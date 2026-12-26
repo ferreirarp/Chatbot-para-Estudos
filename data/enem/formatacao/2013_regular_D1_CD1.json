@@ -37,6 +37,15 @@
     "texto": "Geográfico",
     "depois": "n41jan2012adaptadoos"
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "mapa1mapa2",
+    "sinais": "",
+    "depois": "distribuicao",
+    "espaco": true
+   }
   ]
  },
  "2013-regular-D1-CD1-Q002": {
@@ -107,6 +116,20 @@
     "texto": "Descartes",
     "depois": "ametafisicadamoderni"
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "textoi",
+    "sinais": "",
+    "depois": "hajaalgumtem"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "textoii",
+    "sinais": "",
+    "depois": "eocaraterrad"
+   }
   ]
  },
  "2013-regular-D1-CD1-Q005": {
@@ -152,6 +175,33 @@
     "antes": "desolacaopinskyjetal",
     "texto": "História da América através de textos",
     "depois": "saopaulocontexto2007"
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "tenochtitlan",
+    "sinais": "",
+    "depois": "noscaminhosj",
+    "espaco": true
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "aoespalhados",
+    "sinais": ".",
+    "depois": "destelhadase"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "estaoascasas",
+    "sinais": ",",
+    "depois": "vermelhasest"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "vessetingido",
+    "sinais": ",",
+    "depois": "nosescudoses"
    }
   ]
  },
@@ -415,6 +465,51 @@
     "texto": "Disneylândia",
     "depois": "multinacionaisjapone"
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "disneylandia",
+    "sinais": "",
+    "depois": "multinaciona",
+    "espaco": true
+   },
+   {
+    "tipo": "verso",
+    "antes": "mabrasileira",
+    "sinais": "",
+    "depois": "paracompetir"
+   },
+   {
+    "tipo": "verso",
+    "antes": "adoamericano",
+    "sinais": "",
+    "depois": "pilhasameric"
+   },
+   {
+    "tipo": "verso",
+    "antes": "adoamericano",
+    "sinais": "[...]",
+    "depois": "pilhasameric"
+   },
+   {
+    "tipo": "verso",
+    "antes": "aafricadosul",
+    "sinais": "[...]",
+    "depois": "criancasiraq"
+   },
+   {
+    "tipo": "verso",
+    "antes": "idasdaguerra",
+    "sinais": "",
+    "depois": "naoobtemvist"
+   },
+   {
+    "tipo": "verso",
+    "antes": "icanodoegito",
+    "sinais": "",
+    "depois": "paraentrarem"
+   }
   ]
  },
  "2013-regular-D1-CD1-Q020": {
@@ -647,6 +742,20 @@
     "texto": "TEXTO II",
     "depois": "opequenoproprietario"
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "textoi",
+    "sinais": "",
+    "depois": "anossalutaep"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "textoii",
+    "sinais": "",
+    "depois": "opequenoprop"
+   }
   ]
  },
  "2013-regular-D1-CD1-Q031": {
@@ -823,6 +932,20 @@
     "texto": "Uma história do Brasil através da caricatura (1840-2001",
     "depois": "riodejaneirobomtexto"
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "etadefaminto",
+    "sinais": "",
+    "depois": "jkvoceagorat"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "aquemaisquer",
+    "sinais": "?",
+    "depois": "jecaumpratod"
+   }
   ]
  },
  "2013-regular-D1-CD1-Q040": {
@@ -868,6 +991,20 @@
     "antes": "aseasesposasmacedojm",
     "texto": "Memórias da Rua do Ouvidor",
     "depois": "1878disponivelemwwwd"
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "textoi",
+    "sinais": "",
+    "depois": "elaacordatar"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "textoii",
+    "sinais": "",
+    "depois": "asjanelasepo"
    }
   ]
  },
@@ -997,6 +1134,18 @@
    }
   ]
  },
+ "2013-regular-D1-CD1-Q049": {
+  "trechos": [],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "comeiasvidas",
+    "sinais": ".",
+    "depois": "considerando",
+    "espaco": true
+   }
+  ]
+ },
  "2013-regular-D1-CD1-Q050": {
   "trechos": [
    {
@@ -1021,11 +1170,47 @@
    }
   ]
  },
+ "2013-regular-D1-CD1-Q052": {
+  "trechos": [],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "redecontrole",
+    "sinais": ".",
+    "depois": "apropriedade",
+    "espaco": true
+   }
+  ]
+ },
+ "2013-regular-D1-CD1-Q053": {
+  "trechos": [],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "asestruturas",
+    "sinais": ".",
+    "depois": "afuncaodoaum",
+    "espaco": true
+   }
+  ]
+ },
  "2013-regular-D1-CD1-Q054": {
   "trechos": [
    {
     "tipo": "fonte",
     "texto": "Disponível em: www.abipet.org.br. Acesso em: 27 fev. 2012 (adaptado)."
+   }
+  ]
+ },
+ "2013-regular-D1-CD1-Q055": {
+  "trechos": [],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "nteseismeses",
+    "sinais": ".",
+    "depois": "qualgraficor",
+    "espaco": true
    }
   ]
  },
@@ -1042,6 +1227,17 @@
     "antes": "racaoretiradadolivro",
     "texto": "De Motu Cordis",
     "depois": "deautoriadomedicoing"
+   }
+  ]
+ },
+ "2013-regular-D1-CD1-Q057": {
+  "trechos": [],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "radonafigura",
+    "sinais": ".",
+    "depois": "comoapressao"
    }
   ]
  },
@@ -1087,6 +1283,27 @@
     "texto": "O",
     "depois": ""
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "raoforteodor",
+    "sinais": ".",
+    "depois": "paraquesecon",
+    "espaco": true
+   }
+  ]
+ },
+ "2013-regular-D1-CD1-Q059": {
+  "trechos": [],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "deelascairam",
+    "sinais": ".",
+    "depois": "aconcentraca",
+    "espaco": true
+   }
   ]
  },
  "2013-regular-D1-CD1-Q060": {
@@ -1111,6 +1328,30 @@
    }
   ]
  },
+ "2013-regular-D1-CD1-Q061": {
+  "trechos": [],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "aformade20kg",
+    "sinais": ".",
+    "depois": "qualdevesera",
+    "espaco": true
+   }
+  ]
+ },
+ "2013-regular-D1-CD1-Q062": {
+  "trechos": [],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "ermentadores",
+    "sinais": ".",
+    "depois": "considerando",
+    "espaco": true
+   }
+  ]
+ },
  "2013-regular-D1-CD1-Q063": {
   "trechos": [
    {
@@ -1124,6 +1365,24 @@
     "antes": "spetessemlpetrerejrm",
     "texto": "Ciência Hoje",
     "depois": "saopaulon293v49jun20"
+   }
+  ]
+ },
+ "2013-regular-D1-CD1-Q064": {
+  "trechos": [],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "nvolvidassao",
+    "sinais": ":",
+    "depois": "clg2holhcloa"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "rososeioniza",
+    "sinais": ".",
+    "depois": "paraqueadesi",
+    "espaco": true
    }
   ]
  },
@@ -1146,6 +1405,14 @@
     "antes": "dez2012adaptadonessa",
     "texto": "ola",
     "depois": "mexicanaafrequenciad"
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "meilustracao",
+    "sinais": ".",
+    "depois": "calculaseque"
    }
   ]
  },
@@ -1179,6 +1446,21 @@
     "texto": "Química Nova",
     "depois": "saopaulov25n32002ada"
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "inasarcosina",
+    "sinais": "):",
+    "depois": "glifosatoooh"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "inaglifosato",
+    "sinais": "",
+    "depois": "oohnpnh2ohhc",
+    "espaco": true
+   }
   ]
  },
  "2013-regular-D1-CD1-Q069": {
@@ -1194,6 +1476,15 @@
     "antes": "22224324figueiredobr",
     "texto": "Minérios e ambiente",
     "depois": "campinasunicamp2000p"
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "uacaoquimica",
+    "sinais": ":",
+    "depois": "4fess15og2ho",
+    "espaco": true
    }
   ]
  },
@@ -1211,6 +1502,27 @@
     "antes": "maecomparadasadobebe",
     "texto": "1 2 3 4 5\nBebê\nPai Mãe Pai Mãe Pai Mãe Pai Mãe Pai Mãe",
     "depois": "quecasalpodeserconsi"
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "radasadobebe",
+    "sinais": ".",
+    "depois": "12345bebepai",
+    "espaco": true
+   }
+  ]
+ },
+ "2013-regular-D1-CD1-Q071": {
+  "trechos": [],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "emedicamento",
+    "sinais": ".",
+    "depois": "qualeomaximo",
+    "espaco": true
    }
   ]
  },
@@ -1285,6 +1597,43 @@
     "texto": "A V G T L A",
     "depois": "neutro"
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "mperimetrosa",
+    "sinais": ").",
+    "depois": "fasevvoltime"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "imetrosafase",
+    "sinais": "",
+    "depois": "vvoltimetro"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "imetroneutro",
+    "sinais": "",
+    "depois": "pararealizar"
+   }
+  ]
+ },
+ "2013-regular-D1-CD1-Q073": {
+  "trechos": [],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "cadalinhagem",
+    "sinais": ".",
+    "depois": "100908070605"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "demicroalgas",
+    "sinais": "",
+    "depois": "linhagemilin"
+   }
   ]
  },
  "2013-regular-D1-CD1-Q074": {
@@ -1300,6 +1649,30 @@
     "antes": "toquimicoaaguasackso",
     "texto": "Tio Tungstênio",
     "depois": "memoriasdeumainfanci"
+   }
+  ]
+ },
+ "2013-regular-D1-CD1-Q075": {
+  "trechos": [],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "asuapotencia",
+    "sinais": ".",
+    "depois": "umadasmaneir",
+    "espaco": true
+   }
+  ]
+ },
+ "2013-regular-D1-CD1-Q076": {
+  "trechos": [],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "haoemseuspes",
+    "sinais": ".",
+    "depois": "emrelacaoaom",
+    "espaco": true
    }
   ]
  },
@@ -1332,6 +1705,42 @@
     "antes": "dehomensjovensbrasil",
     "texto": "Brasil livre da rubéola",
     "depois": "campanhanacionaldeva"
+   }
+  ]
+ },
+ "2013-regular-D1-CD1-Q079": {
+  "trechos": [],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "codecorrente",
+    "sinais": ".",
+    "depois": "deacordocomo",
+    "espaco": true
+   }
+  ]
+ },
+ "2013-regular-D1-CD1-Q080": {
+  "trechos": [],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "peixesealgas",
+    "sinais": ".",
+    "depois": "dosgruposdes",
+    "espaco": true
+   }
+  ]
+ },
+ "2013-regular-D1-CD1-Q081": {
+  "trechos": [],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "meioseaderem",
+    "sinais": ".",
+    "depois": "ometododesep",
+    "espaco": true
    }
   ]
  },
@@ -1385,6 +1794,14 @@
     "texto": "S",
     "depois": "leituraapresentadape"
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "raeconhecida",
+    "sinais": ".",
+    "depois": "470ω470ω10v"
+   }
   ]
  },
  "2013-regular-D1-CD1-Q084": {
@@ -1417,6 +1834,82 @@
     "antes": "hhonoooonanoh12curid",
     "texto": "Química Nova na Escola",
     "depois": "saopaulon23maio2006a"
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "sdecelulose2",
+    "sinais": ").",
+    "depois": "ohhooooonano",
+    "espaco": true
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "elulose2ohho",
+    "sinais": "",
+    "depois": "oooonanoh12",
+    "espaco": true
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "2ohhooooonan",
+    "sinais": "",
+    "depois": "oh12"
+   }
+  ]
+ },
+ "2013-regular-D1-CD1-Q087": {
+  "trechos": [],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "memseguranca",
+    "sinais": ".",
+    "depois": "quegraficore"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "mentodequeda",
+    "sinais": "?",
+    "depois": "forcaresulta"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "caresultante",
+    "sinais": "",
+    "depois": "forcaresulta",
+    "espaco": true
+   }
+  ]
+ },
+ "2013-regular-D1-CD1-Q088": {
+  "trechos": [],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "rimirduvidas",
+    "sinais": ".",
+    "depois": "paraidentifi",
+    "espaco": true
+   }
+  ]
+ },
+ "2013-regular-D1-CD1-Q089": {
+  "trechos": [],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "daaguaate70c",
+    "sinais": ".",
+    "depois": "noentantoate"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "encontraa25c",
+    "sinais": ".",
+    "depois": "qualarazaoen",
+    "espaco": true
    }
   ]
  },

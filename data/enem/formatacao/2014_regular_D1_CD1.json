@@ -29,6 +29,38 @@
     "texto": "História da arte",
     "depois": "lisboaltc1999osverso"
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "evelhamulher",
+    "sinais": ",",
+    "depois": "muitoignoran"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "uenemsabeler",
+    "sinais": ".",
+    "depois": "mostrarammen"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "daminhaterra",
+    "sinais": "",
+    "depois": "umparaisocom"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "arpaspintado",
+    "sinais": "",
+    "depois": "eoinfernoond"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "almasdanadas",
+    "sinais": ",",
+    "depois": "umenchemedej"
+   }
   ]
  },
  "2014-regular-D1-CD1-Q003": {
@@ -109,6 +141,98 @@
     "texto": "Sina de caboclo",
     "depois": "saopaulopolygram1994"
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "verso",
+    "antes": "arpradividir",
+    "sinais": "",
+    "depois": "naofacomaisi"
+   },
+   {
+    "tipo": "verso",
+    "antes": "omaisissonao",
+    "sinais": ".",
+    "depois": "eusouumpobre"
+   },
+   {
+    "tipo": "verso",
+    "antes": "pobrecaboclo",
+    "sinais": ",",
+    "depois": "ganhoavidana"
+   },
+   {
+    "tipo": "verso",
+    "antes": "vidanaenxada",
+    "sinais": ".",
+    "depois": "oqueeucolhoe"
+   },
+   {
+    "tipo": "verso",
+    "antes": "lhoedividido",
+    "sinais": "",
+    "depois": "comquemnaopl"
+   },
+   {
+    "tipo": "verso",
+    "antes": "aoplantanada",
+    "sinais": ".",
+    "depois": "seassimconti"
+   },
+   {
+    "tipo": "verso",
+    "antes": "simcontinuar",
+    "sinais": "",
+    "depois": "voudeixarome"
+   },
+   {
+    "tipo": "verso",
+    "antes": "aromeusertao",
+    "sinais": ",",
+    "depois": "mesmoosolhos"
+   },
+   {
+    "tipo": "verso",
+    "antes": "scheiosdagua",
+    "sinais": "",
+    "depois": "ecomdornocor"
+   },
+   {
+    "tipo": "verso",
+    "antes": "dornocoracao",
+    "sinais": ".",
+    "depois": "vouproriocar"
+   },
+   {
+    "tipo": "verso",
+    "antes": "rregarmassas",
+    "sinais": "",
+    "depois": "prospedreiro"
+   },
+   {
+    "tipo": "verso",
+    "antes": "emconstrucao",
+    "sinais": ".",
+    "depois": "deusateestaa"
+   },
+   {
+    "tipo": "verso",
+    "antes": "estaajudando",
+    "sinais": ":",
+    "depois": "estachovendo"
+   },
+   {
+    "tipo": "verso",
+    "antes": "endonosertao",
+    "sinais": "!",
+    "depois": "masplantarpr"
+   },
+   {
+    "tipo": "verso",
+    "antes": "arpradividir",
+    "sinais": ",",
+    "depois": "naofacomaisi"
+   }
   ]
  },
  "2014-regular-D1-CD1-Q008": {
@@ -158,6 +282,15 @@
     "antes": "soem5nov2013adaptado",
     "texto": "TEXTO II",
     "depois": "aindiadeuumpassoalto"
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "textoii",
+    "sinais": "",
+    "depois": "aindiadeuump",
+    "espaco": true
    }
   ]
  },
@@ -279,6 +412,22 @@
     "texto": "Tiradentes esquartejado",
     "depois": "1893depedroamerico"
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "albrasileiro",
+    "sinais": "",
+    "depois": "omodoartesan",
+    "espaco": true
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "eesermineiro",
+    "sinais": "”.",
+    "depois": "entreosbensq",
+    "espaco": true
+   }
   ]
  },
  "2014-regular-D1-CD1-Q017": {
@@ -349,6 +498,20 @@
     "texto": "Política",
     "depois": "brasiliaunb1985compa"
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "textoi",
+    "sinais": "",
+    "depois": "olhamosohome"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "textoii",
+    "sinais": "",
+    "depois": "umcidadaoint"
+   }
   ]
  },
  "2014-regular-D1-CD1-Q020": {
@@ -390,6 +553,15 @@
     "antes": "nacomunhaobrasileira",
     "texto": "Diário Oficial do Estado de São Paulo",
     "depois": "4nov1931quandofoifec"
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "rasileirafnb",
+    "sinais": ")",
+    "depois": "art1oficafun",
+    "espaco": true
    }
   ]
  },
@@ -511,6 +683,14 @@
     "texto": "A caminho de Guaratiba",
     "depois": "disponivelemwwwiabor"
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "aonascidades",
+    "sinais": ".",
+    "depois": "ruasforamala"
+   }
   ]
  },
  "2014-regular-D1-CD1-Q028": {
@@ -542,6 +722,15 @@
    {
     "tipo": "fonte",
     "texto": "BRASIL. Conselho Nacional de Educação. Disponível em: www.semesp.org.br. Acesso em: 21 nov. 2013 (adaptado)."
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "iraeafricana",
+    "sinais": ".",
+    "depois": "procuraseofe",
+    "espaco": true
    }
   ]
  },
@@ -711,6 +900,20 @@
     "texto": "A educação e o golpe de 1964",
     "depois": "disponivelemwwwbrasi"
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "textoi",
+    "sinais": "",
+    "depois": "opresidented"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "textoii",
+    "sinais": "",
+    "depois": "nadapodeserc"
+   }
   ]
  },
  "2014-regular-D1-CD1-Q043": {
@@ -776,6 +979,15 @@
     "texto": "CIÊNCIAS DA NATUREZA",
     "depois": ""
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "tadoparaguai",
+    "sinais": "",
+    "depois": "cheiodeglori",
+    "espaco": true
+   }
   ]
  },
  "2014-regular-D1-CD1-Q046": {
@@ -810,11 +1022,37 @@
    }
   ]
  },
+ "2014-regular-D1-CD1-Q049": {
+  "trechos": [],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "ocolodekyoto",
+    "sinais": ".",
+    "depois": "essafontedee",
+    "espaco": true
+   }
+  ]
+ },
  "2014-regular-D1-CD1-Q050": {
   "trechos": [
    {
     "tipo": "fonte",
     "texto": "Disponível em: http://nautilus.fis.uc.pt. Acesso em: 20 maio 2014 (adaptado)."
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "aodeluzverde",
+    "sinais": ".",
+    "depois": "aconsequenci"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "afotografica",
+    "sinais": ".",
+    "depois": "naescolhades"
    }
   ]
  },
@@ -832,6 +1070,20 @@
     "texto": "Química ambiental",
     "depois": "saopaulopearson2009a"
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "desinfetante",
+    "sinais": ".",
+    "depois": "oacidohipocl"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "tedecloracao",
+    "sinais": ".",
+    "depois": "apresencadem"
+   }
   ]
  },
  "2014-regular-D1-CD1-Q052": {
@@ -847,6 +1099,18 @@
     "antes": "farmacosequiralidade",
     "texto": "Cadernos Temáticos de Química Nova na Escola",
     "depois": "saopaulon3maio2001ad"
+   }
+  ]
+ },
+ "2014-regular-D1-CD1-Q053": {
+  "trechos": [],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "oscientistas",
+    "sinais": ".",
+    "depois": "paraessescie",
+    "espaco": true
    }
   ]
  },
@@ -876,6 +1140,15 @@
     "texto": "Bioresource Technology",
     "depois": "londresv70n1jan1999a"
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "soleaginosas",
+    "sinais": ".",
+    "depois": "teormediodoa",
+    "espaco": true
+   }
   ]
  },
  "2014-regular-D1-CD1-Q055": {
@@ -893,6 +1166,22 @@
     "texto": "nmL\noãzaV\n14\n12\n10\n8\n6\n4\n2\n0\n1 2 3 4 5 6 7 8 9\nPressão Estática (mca",
     "depois": "nessacasaresidemquat"
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "oestaticamca",
+    "sinais": ")",
+    "depois": "nessacasares",
+    "espaco": true
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "reservatorio",
+    "sinais": ".",
+    "depois": "aofinalde30d",
+    "espaco": true
+   }
   ]
  },
  "2014-regular-D1-CD1-Q056": {
@@ -908,6 +1197,20 @@
     "antes": "eenxofreaindamenores",
     "texto": "Os impactos da má qualidade do óleo diesel brasileiro",
     "depois": "disponivelemwwwcntor"
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "dachuvaacida",
+    "sinais": ".",
+    "depois": "nosanos1980n"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "els500500ppm",
+    "sinais": ").",
+    "depois": "em2012foidif"
    }
   ]
  },
@@ -988,6 +1291,15 @@
     "texto": "Química Nova",
     "depois": "v26n42003adaptadodas"
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "onsmetalicos",
+    "sinais": ".",
+    "depois": "semirreacaod",
+    "espaco": true
+   }
   ]
  },
  "2014-regular-D1-CD1-Q060": {
@@ -1035,6 +1347,62 @@
     "texto": "Árvore 3 Árvore 4 Árvore 5",
     "depois": "cobertaporcobertapor"
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "onessaregiao",
+    "sinais": ".",
+    "depois": "caracteristi"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "ceratricomas",
+    "sinais": "",
+    "depois": "profundidade",
+    "espaco": true
+   }
+  ]
+ },
+ "2014-regular-D1-CD1-Q064": {
+  "trechos": [],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "tavamparadas",
+    "sinais": ".",
+    "depois": "omovimentodo"
+   }
+  ]
+ },
+ "2014-regular-D1-CD1-Q065": {
+  "trechos": [],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "ssaoinativas",
+    "sinais": ".",
+    "depois": "ogruporespon",
+    "espaco": true
+   }
+  ]
+ },
+ "2014-regular-D1-CD1-Q066": {
+  "trechos": [],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "uicaotermica",
+    "sinais": ".",
+    "depois": "asusinasnucl"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "podepoluicao",
+    "sinais": ".",
+    "depois": "quepartedoci",
+    "espaco": true
+   }
   ]
  },
  "2014-regular-D1-CD1-Q067": {
@@ -1061,6 +1429,32 @@
     "texto": "Nível de abandono\nda esfera\nÂngulo do plano de Ângulo do plano de\nsubida descida\nGalileu e o plano inclinado",
     "depois": "disponivelemwwwfisic"
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "oiabandonada",
+    "sinais": ".",
+    "depois": "niveldeaband"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "donodaesfera",
+    "sinais": "",
+    "depois": "angulodoplan"
+   }
+  ]
+ },
+ "2014-regular-D1-CD1-Q068": {
+  "trechos": [],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "ocombustivel",
+    "sinais": ".",
+    "depois": "emumafiscali",
+    "espaco": true
+   }
   ]
  },
  "2014-regular-D1-CD1-Q069": {
@@ -1068,6 +1462,32 @@
    {
     "tipo": "fonte",
     "texto": "Disponível em: http://ciencia.hsw.uol.com.br. Acesso em: 22 nov. 2013 (adaptado)."
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "casdeplantas",
+    "sinais": ".",
+    "depois": "emvistadisso"
+   }
+  ]
+ },
+ "2014-regular-D1-CD1-Q070": {
+  "trechos": [],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "phentre50e90",
+    "sinais": ".",
+    "depois": "umresiduoliq"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "chohkcoenhcl",
+    "sinais": ".",
+    "depois": "paraqueoresi",
+    "espaco": true
    }
   ]
  },
@@ -1110,6 +1530,42 @@
    }
   ]
  },
+ "2014-regular-D1-CD1-Q073": {
+  "trechos": [],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "aiscomplexas",
+    "sinais": ".",
+    "depois": "umacaracteri",
+    "espaco": true
+   }
+  ]
+ },
+ "2014-regular-D1-CD1-Q074": {
+  "trechos": [],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "eloscirculos",
+    "sinais": ".",
+    "depois": "qualeopadrao",
+    "espaco": true
+   }
+  ]
+ },
+ "2014-regular-D1-CD1-Q075": {
+  "trechos": [],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "emalgumdeles",
+    "sinais": ".",
+    "depois": "otubodeensai",
+    "espaco": true
+   }
+  ]
+ },
  "2014-regular-D1-CD1-Q076": {
   "trechos": [
    {
@@ -1123,6 +1579,18 @@
     "antes": "ipodesensorwendlingm",
     "texto": "Sensores",
     "depois": "disponivelemwww2fegu"
+   }
+  ]
+ },
+ "2014-regular-D1-CD1-Q077": {
+  "trechos": [],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "aeramificada",
+    "sinais": ".",
+    "depois": "aformulaques",
+    "espaco": true
    }
   ]
  },
@@ -1156,6 +1624,15 @@
     "antes": "taodescritosnoquadro",
     "texto": "Código Volume de\nSoro anti-A Soro anti-B\ndos lotes sangue (L",
     "depois": "i22naoaglutinouaglut"
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "itosnoquadro",
+    "sinais": ".",
+    "depois": "codigovolume",
+    "espaco": true
    }
   ]
  },
@@ -1217,6 +1694,27 @@
     "texto": "Ambiente Resíduo de naftaleno (g",
     "depois": "soloi10102soloii2010"
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "tadonoquadro",
+    "sinais": ".",
+    "depois": "ambienteresi",
+    "espaco": true
+   }
+  ]
+ },
+ "2014-regular-D1-CD1-Q084": {
+  "trechos": [],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "caodeenergia",
+    "sinais": ".",
+    "depois": "ofenomenodes",
+    "espaco": true
+   }
   ]
  },
  "2014-regular-D1-CD1-Q085": {
@@ -1277,6 +1775,15 @@
     "texto": "O cérebro do meu professor de acordeão",
     "depois": "disponivelemhttpcien"
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "vidoabsoluto",
+    "sinais": ".",
+    "depois": "oouvidoabsol",
+    "espaco": true
+   }
   ]
  },
  "2014-regular-D1-CD1-Q088": {
@@ -1292,6 +1799,32 @@
     "antes": "espectivamentebairdc",
     "texto": "Química ambiental",
     "depois": "portoalegrebookman20"
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "donaequacao1",
+    "sinais": ").",
+    "depois": "cacossogcaso"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "insagricolas",
+    "sinais": ".",
+    "depois": "2casosog2cas"
+   }
+  ]
+ },
+ "2014-regular-D1-CD1-Q089": {
+  "trechos": [],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "aspeculiares",
+    "sinais": ".",
+    "depois": "opoderterape",
+    "espaco": true
    }
   ]
  },
@@ -1309,6 +1842,22 @@
     "antes": "sentadososresultados",
     "texto": "Transmitância\nTempo de Tempo de\nmédia da lente\nAmostra escurecimento esmaecimento\nquando exposta\nsegundo) (segundo\nà luz solar",
     "depois": "12050802403090320305"
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "cidesobreele",
+    "sinais": ".",
+    "depois": "duranteumtes",
+    "espaco": true
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "osresultados",
+    "sinais": ".",
+    "depois": "transmitanci",
+    "espaco": true
    }
   ]
  }

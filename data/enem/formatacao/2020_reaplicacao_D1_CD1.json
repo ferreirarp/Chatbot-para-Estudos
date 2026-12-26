@@ -131,6 +131,38 @@
     "texto": "female",
     "depois": "paraapresentarumamat"
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "achschonfeld",
+    "sinais": "",
+    "depois": "womenwriters"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "lyamalefield",
+    "sinais": ".",
+    "depois": "thatsaccordi"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "hanmenin2014",
+    "sinais": ".",
+    "depois": "astheguardia"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "dersarebased",
+    "sinais": ".",
+    "depois": "thefiguresar"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "lishedin2014",
+    "sinais": ".",
+    "depois": "thatdataarev"
+   }
   ]
  },
  "2020-reaplicacao-D1-CD1-Q004-ingles": {
@@ -201,6 +233,36 @@
     "texto": "Desolación",
     "depois": "madridespasacalpe196"
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "uentamemadre",
+    "sinais": "...",
+    "depois": "madrecuentam",
+    "espaco": true
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "nmisvisceras",
+    "sinais": ".",
+    "depois": "dimesibuscar",
+    "espaco": true
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "rincitandolo",
+    "sinais": ".",
+    "depois": "dametucienci",
+    "espaco": true
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "lasdelesposo",
+    "sinais": ".",
+    "depois": "comolimpiare",
+    "espaco": true
+   }
   ]
  },
  "2020-reaplicacao-D1-CD1-Q002-espanhol": {
@@ -216,6 +278,14 @@
     "antes": "blenisosteniblepuigm",
     "texto": "Las razones de la turismofobia",
     "depois": "disponivelemwwwlavan"
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "preocupacion",
+    "sinais": ".",
+    "depois": "esobvioquelo"
    }
   ]
  },
@@ -270,6 +340,62 @@
     "antes": "tejedespaciogaleanoe",
     "texto": "Los hijos de los días",
     "depois": "buenosairessiglovein"
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "agosto",
+    "sinais": "",
+    "depois": "9diadelospue"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "agosto9",
+    "sinais": "",
+    "depois": "diadelospueb",
+    "espaco": true
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "losindigenas",
+    "sinais": "",
+    "depois": "rigobertamen"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "hteisenhower",
+    "sinais": ".",
+    "depois": "en1982cuando",
+    "espaco": true
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "ueechararaiz",
+    "sinais": ".",
+    "depois": "diezanosdesp",
+    "espaco": true
+   },
+   {
+    "tipo": "linha",
+    "antes": "apazydeclaro",
+    "sinais": ":",
+    "depois": "reciboestepr",
+    "espaco": true
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "anosdedemora",
+    "sinais": ".",
+    "depois": "losmayassong",
+    "espaco": true
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "ecarnicerias",
+    "sinais": ".",
+    "depois": "ellossabenqu",
+    "espaco": true
    }
   ]
  },
@@ -385,6 +511,26 @@
     "texto": "R",
     "depois": "caipiraapenasaointer"
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "rtaoucarrrne",
+    "sinais": ".",
+    "depois": "associarorca"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "oseculoxviii",
+    "sinais": ".",
+    "depois": "quemtiverpac"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "falardacorte",
+    "sinais": ".",
+    "depois": "ahistoriadal"
+   }
   ]
  },
  "2020-reaplicacao-D1-CD1-Q007": {
@@ -427,6 +573,20 @@
     "texto": "Azul Magazine",
     "depois": "ago2017adaptadoaarti"
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "teumproblema",
+    "sinais": "?",
+    "depois": "amediadeidad"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "odapopulacao",
+    "sinais": "?",
+    "depois": "existempelom"
+   }
   ]
  },
  "2020-reaplicacao-D1-CD1-Q009": {
@@ -452,6 +612,81 @@
     "antes": "ueterporqueleminskip",
     "texto": "Melhores poemas de Paulo Leminski",
     "depois": "saopauloglobal2013ao"
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "razaodeser",
+    "sinais": "",
+    "depois": "escrevoepron",
+    "espaco": true
+   },
+   {
+    "tipo": "verso",
+    "antes": "crevoepronto",
+    "sinais": ".",
+    "depois": "escrevoporqu"
+   },
+   {
+    "tipo": "verso",
+    "antes": "orquepreciso",
+    "sinais": ",",
+    "depois": "precisoporqu"
+   },
+   {
+    "tipo": "verso",
+    "antes": "ueestoutonto",
+    "sinais": ".",
+    "depois": "ninguemtemna"
+   },
+   {
+    "tipo": "verso",
+    "antes": "mnadacomisso",
+    "sinais": ".",
+    "depois": "escrevoporqu"
+   },
+   {
+    "tipo": "verso",
+    "antes": "rqueamanhece",
+    "sinais": ",",
+    "depois": "easestrelasl"
+   },
+   {
+    "tipo": "verso",
+    "antes": "relaslanoceu",
+    "sinais": "",
+    "depois": "lembramletra"
+   },
+   {
+    "tipo": "verso",
+    "antes": "etrasnopapel",
+    "sinais": ",",
+    "depois": "quandoopoema"
+   },
+   {
+    "tipo": "verso",
+    "antes": "mameanoitece",
+    "sinais": ".",
+    "depois": "aaranhatecet"
+   },
+   {
+    "tipo": "verso",
+    "antes": "nhateceteias",
+    "sinais": ".",
+    "depois": "opeixebeijae"
+   },
+   {
+    "tipo": "verso",
+    "antes": "emordeoqueve",
+    "sinais": ".",
+    "depois": "euescrevoape"
+   },
+   {
+    "tipo": "verso",
+    "antes": "screvoapenas",
+    "sinais": ".",
+    "depois": "temqueterpor"
    }
   ]
  },
@@ -479,6 +714,15 @@
     "texto": "saramago",
     "depois": "eumaplantaherbaceaes"
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "josesaramago",
+    "sinais": "",
+    "depois": "nascinumafam",
+    "espaco": true
+   }
   ]
  },
  "2020-reaplicacao-D1-CD1-Q011": {
@@ -505,6 +749,22 @@
     "texto": "Apesar da lei que acabou com lixões, vazadouros\nfuncionam normalmente",
     "depois": "obrasilaindadespeja3"
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "levantamento",
+    "sinais": "",
+    "depois": "apesardaleiq",
+    "espaco": true
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "mnormalmente",
+    "sinais": ".",
+    "depois": "obrasilainda",
+    "espaco": true
+   }
   ]
  },
  "2020-reaplicacao-D1-CD1-Q012": {
@@ -525,6 +785,14 @@
     "texto": "Como ocorrem os eclipses solares",
     "depois": "quandoaluapassaexata"
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "ipsessolares",
+    "sinais": "?",
+    "depois": "quandoaluapa"
+   }
   ]
  },
  "2020-reaplicacao-D1-CD1-Q013": {
@@ -540,6 +808,14 @@
     "antes": "ade1980fariasjpintot",
     "texto": "Da Jamaica ao Brasil",
     "depois": "porumahistoriasocial"
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "ilhadocaribe",
+    "sinais": ".",
+    "depois": "nofimdosanos"
    }
   ]
  },
@@ -597,6 +873,14 @@
     "texto": "Fundamentos pedagógicos para o programa\nSegundo Tempo",
     "depois": "brasiliaministeriodo"
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "eirademenino",
+    "sinais": "",
+    "depois": "monicaconhec"
+   }
   ]
  },
  "2020-reaplicacao-D1-CD1-Q015": {
@@ -630,6 +914,15 @@
     "antes": "fernandesminantunesi",
     "texto": "Língua, texto e ensino",
     "depois": "outraescolapossivels"
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "icaepolitica",
+    "sinais": ")",
+    "depois": "obrasileumpa",
+    "espaco": true
    }
   ]
  },
@@ -692,6 +985,50 @@
     "antes": "radistracaoextremado",
     "texto": "smartphone",
     "depois": "podesignificarqueosf"
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "iriamaodeles",
+    "sinais": "?",
+    "depois": "telefonesint"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "araoproblema",
+    "sinais": ".",
+    "depois": "funcionarios"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "redessociais",
+    "sinais": ".",
+    "depois": "ostrabalhado"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "ssaoculpados",
+    "sinais": ".",
+    "depois": "algunsempreg"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "iodetrabalho",
+    "sinais": ".)",
+    "depois": "aunicasoluca"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "erenciamento",
+    "sinais": ".",
+    "depois": "osdepartamen"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "oseabordados",
+    "sinais": ".",
+    "depois": "apiorsolucao"
    }
   ]
  },
@@ -758,6 +1095,15 @@
     "texto": "honoris causa",
     "depois": "peloprofessormorto"
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "itetodomundo",
+    "sinais": ".",
+    "depois": "nascidoemmil",
+    "espaco": true
+   }
   ]
  },
  "2020-reaplicacao-D1-CD1-Q021": {
@@ -773,6 +1119,14 @@
     "antes": "apelosanimaiskosbymf",
     "texto": "Mugido",
     "depois": "oudiariodeumadoulari"
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "rridopelamae",
+    "sinais": ".",
+    "depois": "jaquelinerep"
    }
   ]
  },
@@ -799,6 +1153,111 @@
     "antes": "morridodeamorbrittos",
     "texto": "A melhor banda de todos os tempos da última semana",
     "depois": "riodejaneiroabrilmus"
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "epitafio",
+    "sinais": "",
+    "depois": "deviateramad"
+   },
+   {
+    "tipo": "verso",
+    "antes": "teramadomais",
+    "sinais": "",
+    "depois": "terchoradoma"
+   },
+   {
+    "tipo": "verso",
+    "antes": "rchoradomais",
+    "sinais": "",
+    "depois": "tervistoosol"
+   },
+   {
+    "tipo": "verso",
+    "antes": "toosolnascer",
+    "sinais": "",
+    "depois": "deviaterarri"
+   },
+   {
+    "tipo": "verso",
+    "antes": "rriscadomais",
+    "sinais": "",
+    "depois": "eateerradoma"
+   },
+   {
+    "tipo": "verso",
+    "antes": "teerradomais",
+    "sinais": "",
+    "depois": "terfeitooque"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "uqueriafazer",
+    "sinais": "",
+    "depois": "queriaterace"
+   },
+   {
+    "tipo": "verso",
+    "antes": "ateraceitado",
+    "sinais": "",
+    "depois": "aspessoascom"
+   },
+   {
+    "tipo": "verso",
+    "antes": "scomoelassao",
+    "sinais": "",
+    "depois": "cadaumsabeaa"
+   },
+   {
+    "tipo": "verso",
+    "antes": "sabeaalegria",
+    "sinais": "",
+    "depois": "eadorquetraz"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "raznocoracao",
+    "sinais": "",
+    "depois": "deviatercomp"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "raznocoracao",
+    "sinais": "[...]",
+    "depois": "deviatercomp",
+    "espaco": true
+   },
+   {
+    "tipo": "verso",
+    "antes": "plicadomenos",
+    "sinais": "",
+    "depois": "trabalhadome"
+   },
+   {
+    "tipo": "verso",
+    "antes": "balhadomenos",
+    "sinais": "",
+    "depois": "tervistoosol"
+   },
+   {
+    "tipo": "verso",
+    "antes": "stoosolsepor",
+    "sinais": "",
+    "depois": "deviatermeim"
+   },
+   {
+    "tipo": "verso",
+    "antes": "portadomenos",
+    "sinais": "",
+    "depois": "comproblemas"
+   },
+   {
+    "tipo": "verso",
+    "antes": "emaspequenos",
+    "sinais": "",
+    "depois": "termorridode"
    }
   ]
  },
@@ -902,6 +1361,26 @@
     "texto": "brag",
     "depois": "gabarseseriaalgocomo"
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "romeadiciona",
+    "sinais": "",
+    "depois": "nuncaconheci"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "gentenomundo",
+    "sinais": "?”.",
+    "depois": "humblebrageu"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "demelhorator",
+    "sinais": ".”",
+    "depois": "atencaosetod"
+   }
   ]
  },
  "2020-reaplicacao-D1-CD1-Q026": {
@@ -948,6 +1427,56 @@
     "texto": "A carta da Terra",
     "depois": "preambuloestamosdian"
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "cartadaterra",
+    "sinais": "",
+    "depois": "preambuloest"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "urasgeracoes",
+    "sinais": ".",
+    "depois": "principiosir"
+   },
+   {
+    "tipo": "linha",
+    "antes": "esprincipios",
+    "sinais": "",
+    "depois": "irespeitarec"
+   },
+   {
+    "tipo": "linha",
+    "antes": "nidadedavida",
+    "sinais": ".",
+    "depois": "iiprotegerer"
+   },
+   {
+    "tipo": "linha",
+    "antes": "adeecologica",
+    "sinais": ".",
+    "depois": "iiipromovera"
+   },
+   {
+    "tipo": "linha",
+    "antes": "aleeconomica",
+    "sinais": ".",
+    "depois": "ivfortalecer"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "olenciaeapaz",
+    "sinais": ".",
+    "depois": "ocaminhoadia"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "minhoadiante",
+    "sinais": "",
+    "depois": "queonossotem"
+   }
   ]
  },
  "2020-reaplicacao-D1-CD1-Q028": {
@@ -973,6 +1502,99 @@
     "antes": "axavantinhoteixeirar",
     "texto": "Ao vivo em Tatuí",
     "depois": "riodejaneirokuarupdi"
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "relaeboifuba",
+    "sinais": "",
+    "depois": "seudoutomede",
+    "espaco": true
+   },
+   {
+    "tipo": "verso",
+    "antes": "omedelicenca",
+    "sinais": "",
+    "depois": "praminhahist"
+   },
+   {
+    "tipo": "verso",
+    "antes": "storiacontar",
+    "sinais": "",
+    "depois": "hojeeutoemte"
+   },
+   {
+    "tipo": "verso",
+    "antes": "erraestranha",
+    "sinais": "",
+    "depois": "ebemtristeom"
+   },
+   {
+    "tipo": "verso",
+    "antes": "steomeupenar",
+    "sinais": "",
+    "depois": "eujafuimuito"
+   },
+   {
+    "tipo": "verso",
+    "antes": "uimuitofeliz",
+    "sinais": "",
+    "depois": "vivendonomeu"
+   },
+   {
+    "tipo": "verso",
+    "antes": "donomeulugar",
+    "sinais": "",
+    "depois": "eutinhacaval"
+   },
+   {
+    "tipo": "verso",
+    "antes": "nhacavalobao",
+    "sinais": "",
+    "depois": "gostavadecam"
+   },
+   {
+    "tipo": "verso",
+    "antes": "avadecampear",
+    "sinais": "",
+    "depois": "tododiaeuabo"
+   },
+   {
+    "tipo": "verso",
+    "antes": "diaeuaboiava",
+    "sinais": "",
+    "depois": "naporteirado"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "teiradocurra",
+    "sinais": "",
+    "depois": "eusoufiodono"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "teiradocurra",
+    "sinais": "[...]",
+    "depois": "eusoufiodono"
+   },
+   {
+    "tipo": "verso",
+    "antes": "iodonordeste",
+    "sinais": "",
+    "depois": "naonegomeuna"
+   },
+   {
+    "tipo": "verso",
+    "antes": "egomeunatura",
+    "sinais": "",
+    "depois": "masumasecame"
+   },
+   {
+    "tipo": "verso",
+    "antes": "asecamedonha",
+    "sinais": "",
+    "depois": "metangeudela"
    }
   ]
  },
@@ -1002,6 +1624,22 @@
     "texto": "Diário Oficial",
     "depois": "emtodoobrasilepressu"
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "versaoonline",
+    "sinais": ".",
+    "depois": "osatosaserem",
+    "espaco": true
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "blicafederal",
+    "sinais": ".",
+    "depois": "odecretorefo",
+    "espaco": true
+   }
   ]
  },
  "2020-reaplicacao-D1-CD1-Q030": {
@@ -1026,6 +1664,20 @@
     "texto": "Pequenas Empresas Grandes Negócios",
     "depois": "n280maio2012asnovast"
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "mcorporativa",
+    "sinais": ".",
+    "depois": "umapossibili"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "onitoramento",
+    "sinais": ".",
+    "depois": "osespecialis"
+   }
   ]
  },
  "2020-reaplicacao-D1-CD1-Q032": {
@@ -1042,6 +1694,26 @@
     "texto": "Principia mathematica",
     "depois": "emquedemonstrouastre"
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "ofilhonascer",
+    "sinais": ".",
+    "depois": "estudounaesc"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "elafaculdade",
+    "sinais": ".",
+    "depois": "newtonseinte"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "esdoarcoiris",
+    "sinais": ".",
+    "depois": "em1679ocient"
+   }
   ]
  },
  "2020-reaplicacao-D1-CD1-Q033": {
@@ -1049,6 +1721,26 @@
    {
     "tipo": "fonte",
     "texto": "Disponível em: www.bbc.com. Acesso em: 22 maio 2018 (adaptado)."
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "dicoesdevida",
+    "sinais": ".",
+    "depois": "opaisrecebeu"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "riodajustica",
+    "sinais": ".",
+    "depois": "adefinicaocl"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "oespoliticas",
+    "sinais": "”.",
+    "depois": "noentantoaac"
    }
   ]
  },
@@ -1126,6 +1818,15 @@
     "texto": "web",
     "depois": "disponivelemhttpaces"
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "heroiouvilao",
+    "sinais": "?",
+    "depois": "todasaspesso",
+    "espaco": true
+   }
   ]
  },
  "2020-reaplicacao-D1-CD1-Q037": {
@@ -1151,6 +1852,26 @@
     "antes": "sapublicadanarevista",
     "texto": "Health Psychology",
     "depois": "sugerequeseuniveldes"
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "iminuiorisco",
+    "sinais": ".",
+    "depois": "vocesesentes"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "moaumadoenca",
+    "sinais": ".",
+    "depois": "paraoatuales"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "specialistas",
+    "sinais": ".",
+    "depois": "todasaspesso"
    }
   ]
  },
@@ -1222,6 +1943,14 @@
     "texto": "TEXTO II",
     "depois": "asacoesmeninasintern"
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "nanessesetor",
+    "sinais": ".",
+    "depois": "segundoaunia"
+   }
   ]
  },
  "2020-reaplicacao-D1-CD1-Q040": {
@@ -1237,6 +1966,44 @@
     "antes": "mosdentescarpinejarf",
     "texto": "Como no céu",
     "depois": "riodejaneirobertrand"
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "linha",
+    "antes": "ascomalingua",
+    "sinais": ".",
+    "depois": "beijadasante"
+   },
+   {
+    "tipo": "linha",
+    "antes": "esdeenviadas",
+    "sinais": ".",
+    "depois": "sopradasresp"
+   },
+   {
+    "tipo": "linha",
+    "antes": "asrespiradas",
+    "sinais": ".",
+    "depois": "oesforcodopu"
+   },
+   {
+    "tipo": "linha",
+    "antes": "oumapalpebra",
+    "sinais": ".",
+    "depois": "naoacolaisen"
+   },
+   {
+    "tipo": "linha",
+    "antes": "ipeocontagio",
+    "sinais": ".",
+    "depois": "porqueasaliv"
+   },
+   {
+    "tipo": "linha",
+    "antes": "aummachucado",
+    "sinais": ".",
+    "depois": "ascartasdeam"
    }
   ]
  },
@@ -1263,6 +2030,45 @@
     "antes": "osolquemedevidadiasg",
     "texto": "Antologia poética",
     "depois": "riodejaneiroagir1979"
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "folhasverdes",
+    "sinais": "",
+    "depois": "brilhaaluano"
+   },
+   {
+    "tipo": "verso",
+    "antes": "icorespirase",
+    "sinais": "",
+    "depois": "umquebrantod"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "lhorqueavida",
+    "sinais": "!",
+    "depois": "aflorquedesa",
+    "espaco": true
+   },
+   {
+    "tipo": "verso",
+    "antes": "oromperdalva",
+    "sinais": "",
+    "depois": "umsogirodoso"
+   },
+   {
+    "tipo": "verso",
+    "antes": "aomaisvegeta",
+    "sinais": ":",
+    "depois": "eusouaquelaf"
+   },
+   {
+    "tipo": "verso",
+    "antes": "eesperoainda",
+    "sinais": "",
+    "depois": "doceraiodoso"
    }
   ]
  },
@@ -1425,6 +2231,14 @@
     "texto": "Abordagens contemporâneas do conceito de saúde",
     "depois": "disponivelemwwwepsjv"
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "textoiii",
+    "sinais": "",
+    "depois": "analisemosoc"
+   }
   ]
  },
  "2020-reaplicacao-D1-CD1-Q045": {
@@ -1491,6 +2305,15 @@
     "antes": "naoficarbrigandocom",
     "texto": "ele",
     "depois": ""
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "udestinosera",
+    "sinais": "?",
+    "depois": "onomeproprio",
+    "espaco": true
    }
   ]
  },
@@ -1605,6 +2428,57 @@
     "antes": "",
     "texto": "Grileiro de terra",
     "depois": "ojaguncofaloucomocab"
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "leirodeterra",
+    "sinais": "",
+    "depois": "ojaguncofalo",
+    "espaco": true
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "ucomocaboclo",
+    "sinais": "",
+    "depois": "conversandon"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "nasuavaranda",
+    "sinais": "",
+    "depois": "meupatraovai"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "arsuasterras",
+    "sinais": "",
+    "depois": "tacercadopor"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "odasasbandas",
+    "sinais": "",
+    "depois": "achobomsairq"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "rquantoantes",
+    "sinais": "",
+    "depois": "pegueasuafam"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "iliaesemanda",
+    "sinais": "",
+    "depois": "porquesaibas"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "eummalacordo",
+    "sinais": "",
+    "depois": "emelhordoque"
    }
   ]
  },
@@ -2143,6 +3017,21 @@
     "texto": "TEXTO II",
     "depois": "osestadosunidoseseus"
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "textoi",
+    "sinais": "",
+    "depois": "aintervencao"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "textoii",
+    "sinais": "",
+    "depois": "osestadosuni",
+    "espaco": true
+   }
   ]
  },
  "2020-reaplicacao-D1-CD1-Q080": {
@@ -2226,6 +3115,15 @@
     "antes": "",
     "texto": "Cientistas do país estudam interação entre a\nAntártica e a Amazônia",
     "depois": "edificilimaginarquea"
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "caeaamazonia",
+    "sinais": "",
+    "depois": "edificilimag",
+    "espaco": true
    }
   ]
  },

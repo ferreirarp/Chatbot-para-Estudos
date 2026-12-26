@@ -62,6 +62,15 @@
     "texto": "impeachment",
     "depois": "doentaopresidentecol"
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "vensnobrasil",
+    "sinais": ".",
+    "depois": "nessecontext",
+    "espaco": true
+   }
   ]
  },
  "2011-regular-D1-CD1-Q004": {
@@ -220,6 +229,14 @@
     "texto": "Pirão de peixe com pimenta",
     "depois": "somlivre1977adaptado"
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "sobradinho",
+    "sinais": "",
+    "depois": "ohomemchegaj"
+   }
   ]
  },
  "2011-regular-D1-CD1-Q013": {
@@ -251,6 +268,14 @@
     "antes": "ertrportogoncalvescw",
     "texto": "A nova des-ordem mundial",
     "depois": "saopaulounesp2006oma"
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "zacaomundial",
+    "sinais": ".",
+    "depois": "comoregional"
    }
   ]
  },
@@ -324,6 +349,29 @@
     "texto": "Constituição Política do Império do Brasil (1824",
     "depois": "disponivelemhttpsleg"
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "linha",
+    "antes": "asparoquiais",
+    "sinais": ":",
+    "depois": "iosmenoresde",
+    "espaco": true
+   },
+   {
+    "tipo": "linha",
+    "antes": "ordenssacras",
+    "sinais": ".",
+    "depois": "ivosreligios",
+    "espaco": true
+   },
+   {
+    "tipo": "linha",
+    "antes": "adeclaustral",
+    "sinais": ".",
+    "depois": "vosquenaotiv",
+    "espaco": true
+   }
   ]
  },
  "2011-regular-D1-CD1-Q020": {
@@ -378,6 +426,22 @@
     "texto": "TEXTO II",
     "depois": "enecessarioquehajali"
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "textoi",
+    "sinais": "",
+    "depois": "aacaodemocra",
+    "espaco": true
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "textoii",
+    "sinais": "",
+    "depois": "enecessarioq",
+    "espaco": true
+   }
   ]
  },
  "2011-regular-D1-CD1-Q022": {
@@ -409,6 +473,14 @@
     "antes": "frequenciaaexpressao",
     "texto": "Política do Café com Leite",
     "depois": "noentantoostextosapr"
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "sduasfracoes",
+    "sinais": ".",
+    "depois": "comotemposur"
    }
   ]
  },
@@ -529,6 +601,14 @@
     "texto": "História da vida privada no Brasil",
     "depois": "imperioacorteeamoder"
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "obrasildosec",
+    "sinais": ".",
+    "depois": "xixpodeserid"
+   }
   ]
  },
  "2011-regular-D1-CD1-Q030": {
@@ -544,6 +624,14 @@
     "antes": "nariosdochefebobbion",
     "texto": "Estado, Governo, Sociedade",
     "depois": "paraumateoriageralda"
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "cosdistintos",
+    "sinais": ".",
+    "depois": "identifiqueo"
    }
   ]
  },
@@ -871,6 +959,22 @@
     "texto": "Corpo Humano",
     "depois": "fundamentosdeanatomi"
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "stosnatabela",
+    "sinais": ":",
+    "depois": "constituinte",
+    "espaco": true
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "00mm3brancos",
+    "sinais": "",
+    "depois": "plaquetas250",
+    "espaco": true
+   }
   ]
  },
  "2011-regular-D1-CD1-Q050": {
@@ -929,6 +1033,27 @@
     "texto": "Princípios de Química",
     "depois": "bookman2007adaptadon"
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "arbonoeseuho",
+    "sinais": ".",
+    "depois": "substanciafo",
+    "espaco": true
+   }
+  ]
+ },
+ "2011-regular-D1-CD1-Q051": {
+  "trechos": [],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "receafarinha",
+    "sinais": ".",
+    "depois": "umaalternati",
+    "espaco": true
+   }
   ]
  },
  "2011-regular-D1-CD1-Q052": {
@@ -975,6 +1100,27 @@
     "texto": "Porcentagem de Porcentagem de\nAmostra\nSn (%) Pb",
     "depois": "i6040ii6238iii6535iv"
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "pectivamente",
+    "sinais": ".",
+    "depois": "umloteconten"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "uadroaseguir",
+    "sinais": ".",
+    "depois": "porcentagemd",
+    "espaco": true
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "eamostrasnpb",
+    "sinais": "(%)",
+    "depois": "i6040ii6238i"
+   }
   ]
  },
  "2011-regular-D1-CD1-Q055": {
@@ -993,6 +1139,25 @@
    }
   ]
  },
+ "2011-regular-D1-CD1-Q056": {
+  "trechos": [],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "eguintetexto",
+    "sinais": ":",
+    "depois": "essecaptador",
+    "espaco": true
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "oaltofalante",
+    "sinais": ".",
+    "depois": "umguitarrist",
+    "espaco": true
+   }
+  ]
+ },
  "2011-regular-D1-CD1-Q057": {
   "trechos": [],
   "enfases": [
@@ -1007,6 +1172,15 @@
     "antes": "lizadopelamicrovespa",
     "texto": "Trichogramma sp",
     "depois": "consistena"
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "quemacultura",
+    "sinais": ".",
+    "depois": "atecnicadeco",
+    "espaco": true
    }
   ]
  },
@@ -1054,6 +1228,21 @@
     "antes": "dedimensionamentodos",
     "texto": "B",
     "depois": "disjuntoresemaisprox"
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "esutilizados",
+    "sinais": ".",
+    "depois": "umapessoaadq"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "ragem40menor",
+    "sinais": ".",
+    "depois": "considerando",
+    "espaco": true
    }
   ]
  },
@@ -1108,6 +1297,20 @@
     "antes": "figura1figura2brownt",
     "texto": "Química a Ciência Central",
     "depois": "2005adaptadoqualacor"
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "sorcaomaxima",
+    "sinais": ".",
+    "depois": "figura1figur"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "aximafigura1",
+    "sinais": "",
+    "depois": "figura2"
    }
   ]
  },
@@ -1227,6 +1430,18 @@
    }
   ]
  },
+ "2011-regular-D1-CD1-Q069": {
+  "trechos": [],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "ssuscetiveis",
+    "sinais": ".",
+    "depois": "avacinacontr",
+    "espaco": true
+   }
+  ]
+ },
  "2011-regular-D1-CD1-Q070": {
   "trechos": [
    {
@@ -1272,6 +1487,17 @@
     "antes": "inaacidocolicouckoda",
     "texto": "Química para as Ciências da Saúde",
     "depois": "umaintroducaoaquimic"
+   }
+  ]
+ },
+ "2011-regular-D1-CD1-Q073": {
+  "trechos": [],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "odinamometro",
+    "sinais": ".",
+    "depois": "considerando"
    }
   ]
  },
@@ -1399,6 +1625,39 @@
     "texto": "Distância percorrida pela régua Tempo de reação\ndurante a queda (metro) (segundo",
     "depois": "030024015017010014di"
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "linha",
+    "antes": "eexperiencia",
+    "sinais": ":",
+    "depois": "imantenhauma"
+   },
+   {
+    "tipo": "linha",
+    "antes": "dadeinferior",
+    "sinais": ".",
+    "depois": "iiapessoadev"
+   },
+   {
+    "tipo": "linha",
+    "antes": "guasemtocala",
+    "sinais": ".",
+    "depois": "iiisemavisop"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "uranteaqueda",
+    "sinais": ".",
+    "depois": "oquadrosegui"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "mposdereacao",
+    "sinais": ".",
+    "depois": "distanciaper",
+    "espaco": true
+   }
   ]
  },
  "2011-regular-D1-CD1-Q078": {
@@ -1462,6 +1721,21 @@
     "antes": "rochafilhorcrsilvarr",
     "texto": "Introdução aos Cálculos da Química",
     "depois": "saopaulomcgrawhill19"
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "uacaoaseguir",
+    "sinais": ":",
+    "depois": "5hoaq2kmnoaq"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "kmnoaq3hsoaq",
+    "sinais": ")",
+    "depois": "5og2mnsoaqks",
+    "espaco": true
    }
   ]
  },
@@ -1547,6 +1821,39 @@
     "texto": "Física divertida",
     "depois": "brasiliaunb2000adapt"
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "ardessaforma",
+    "sinais": ".",
+    "depois": "lampadaburac",
+    "espaco": true
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "ampadaburaco",
+    "sinais": "",
+    "depois": "raiosdeluz"
+   }
+  ]
+ },
+ "2011-regular-D1-CD1-Q085": {
+  "trechos": [],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "desvantagens",
+    "sinais": ".",
+    "depois": "emsaopaulopo"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "snaatmosfera",
+    "sinais": ".",
+    "depois": "umaformademi",
+    "espaco": true
+   }
   ]
  },
  "2011-regular-D1-CD1-Q087": {
@@ -1572,6 +1879,99 @@
     "antes": "osoprachatearmoraesv",
     "texto": "A arca de Noé",
     "depois": "poemasinfantissaopau"
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "inhoseohomem",
+    "sinais": "",
+    "depois": "arcadenoetoq"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "memarcadenoe",
+    "sinais": "",
+    "depois": "toquinhovini"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "ciusdemoraes",
+    "sinais": "",
+    "depois": "nossairmaamo",
+    "espaco": true
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "sairmaamosca",
+    "sinais": "",
+    "depois": "efeiaetoscae"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "aefeiaetosca",
+    "sinais": "",
+    "depois": "enquantoqueo"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "queomosquito",
+    "sinais": "",
+    "depois": "emaisboniton"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "oemaisbonito",
+    "sinais": "",
+    "depois": "nossoirmaobe"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "irmaobesouro",
+    "sinais": "",
+    "depois": "queefeitodec"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "feitodecouro",
+    "sinais": "",
+    "depois": "malsabevoarn"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "omalsabevoar",
+    "sinais": "",
+    "depois": "nossairmaaba"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "airmaabarata",
+    "sinais": "",
+    "depois": "bichinhamais"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "adaborboleta",
+    "sinais": "",
+    "depois": "queeumacaret"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "ueeumacareta",
+    "sinais": "",
+    "depois": "nossoirmaoog"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "oirmaoogrilo",
+    "sinais": "",
+    "depois": "quevivedando"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "dandoestrilo",
+    "sinais": "",
+    "depois": "soprachatear"
    }
   ]
  },
@@ -1599,6 +1999,15 @@
     "antes": "oliferacaodomosquito",
     "texto": "Aedes aegypti",
     "depois": "transmissordovirusda"
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "irusdadengue",
+    "sinais": ".",
+    "depois": "quepropostap",
+    "espaco": true
    }
   ]
  },

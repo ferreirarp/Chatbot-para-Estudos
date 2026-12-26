@@ -127,9 +127,7 @@ Limites: a contagem foi feita por uma sessão só, olhando as imagens; versos n�
 **Em dúvida, não formatado:** `docs/status/listas/formatacao_duvidas.json` (atualizada na seção seguinte).
 
 **Não resolvido:**
-- **Parágrafos juntados ou separados de modo diferente da prova** (visto por acaso na amostra do negrito): falas de teatro emendadas (2016 reg. D2 Q099),
-  versos emendados (2016 reg. D2 Q094 inglês), item colado na frase anterior (2022 reapl. D2 Q104), dois parágrafos em um (2022 reapl. D1 Q033, 2013 reg. D2 Q166).
-- Separação entre estrofes perdida em alguns poemas (visto na 2016 2ª apl. D2 Q134; não contado).
+- Parágrafos, falas e versos emendados: resolvido em 26/12, ver a última seção.
 - Referência fora do lugar no texto extraído: ver `problemas-front-back.md` (exige mudar a ordem do texto).
 
 **Desfazer tudo:** tirar a chamada `formatar_no_banco(...)` de `gerar_banco.py` e gerar o banco. **Uma questão:** apagar a entrada dela no JSON de
@@ -148,3 +146,16 @@ reg. D2 Q163) e nenhum posto por engano. Amostra pequena, conferida por uma sess
 
 **Em dúvida:** `formatacao_duvidas.json` passou a ter 136 questões ou textos-base. Nos realces, quase tudo é letra solta de fórmula ou rótulo de figura.
 Sublinhado não foi tratado.
+
+## 26/12/2026: Parágrafos, falas de teatro, versos e estrofes (sessão Formatação, pedido da Roberta)
+**Causa:** `juntar_linhas.py` só adivinha pela largura das linhas; quando a última linha de um parágrafo enchia a coluna, ele era colado no seguinte.
+**Conserto:** `formatacao_pdf.py` grava em `quebras` onde a prova começa parágrafo, item, verso ou estrofe (recuo, espaço entre linhas, margem), com as 12
+letras vizinhas de cada lado; `formatar_textos.py` (`aplicar_quebras`) troca só o espaço naquele ponto. Se alguma letra mudar, para com erro.
+Questão que já tinha estilo ou marca posta à mão não é tocada; os pares de `listas/quebras_a_juntar.json` são respeitados.
+
+**Resultado:** 1.286 quebras corrigidas em 827 questões (a maioria: parágrafo que estava colado no anterior). Conferido: mesmos ids, nenhuma letra
+mudou, verificador idêntico antes e depois; nas 81 questões com edição à mão que mudaram, nenhuma quebra corrigida à mão foi desfeita; 2013 reg. D1 Q039 igual.
+**Conferência visual** (página ao lado do PDF): 1ª amostra, 47 questões, mostrou erros da regra, corrigidos; 2ª, 24 questões (inclui as que erraram),
+mostrou 3 com "[…]" colado, corrigido; 3ª, 24 questões, 23 delas sorteadas: nenhuma quebra errada nova. Feita por uma sessão só.
+
+**Sobrou:** `docs/status/listas/quebras_duvidas.json` (casos vistos nas amostras; pode haver outros iguais no banco).

@@ -23,6 +23,44 @@
     "texto": "The book of senior jokes",
     "depois": "greatbritainmichaelo"
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "horseorcow",
+    "sinais": "",
+    "depois": "priortotakin"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "aveadairycow",
+    "sinais": ".",
+    "depois": "approachingo"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "ssaroundhere",
+    "sinais": "?’",
+    "depois": "iamsaidthema"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "amsaidtheman",
+    "sinais": ".",
+    "depois": "thefarmersai"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "wouldyoulike",
+    "sinais": "?’",
+    "depois": "themanthough"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "esaidhiswife",
+    "sinais": ".",
+    "depois": "thefarmersai"
+   }
   ]
  },
  "2015-reaplicacao-D2-CD13-Q092-ingles": {
@@ -42,6 +80,26 @@
     "antes": "",
     "texto": "First Footing",
     "depois": "oneofthemajorhogmana"
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "firstfooting",
+    "sinais": "",
+    "depois": "oneofthemajo"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "asfirstfoots",
+    "sinais": ".",
+    "depois": "firstfootsbr"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "ngrythatyear",
+    "sinais": ".",
+    "depois": "firstfooting"
    }
   ]
  },
@@ -113,6 +171,26 @@
     "texto": "on-line",
     "depois": "sehayapuestocomometa"
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "sticamundial",
+    "sinais": ".",
+    "depois": "segunlosexpe"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "tainiciativa",
+    "sinais": ".",
+    "depois": "enelmundoexi"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "desaparicion",
+    "sinais": ".",
+    "depois": "eselcasodela"
+   }
   ]
  },
  "2015-reaplicacao-D2-CD13-Q092-espanhol": {
@@ -128,6 +206,15 @@
     "antes": "noscontratodooviedop",
     "texto": "Sophia",
     "depois": "n130ago2012adaptadoo"
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "oscontratodo",
+    "sinais": ".",
+    "depois": "otextoeumaca",
+    "espaco": true
    }
   ]
  },
@@ -172,6 +259,20 @@
     "antes": "nessaestrofedacancao",
     "texto": "Siete crisantemos",
     "depois": "docantorespanholjoaq"
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "ecrisantemos",
+    "sinais": "",
+    "depois": "alasbuenasco"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "ogarmeaburri",
+    "sinais": ".",
+    "depois": "tambieneneli"
    }
   ]
  },
@@ -270,6 +371,22 @@
     "antes": "ulomartinsfontes2004",
     "texto": "TEXTO II\nRelato de um certo oriente",
     "depois": "emilieaocontrariodem"
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "oivoluntario",
+    "sinais": "",
+    "depois": "rosateciared",
+    "espaco": true
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "certooriente",
+    "sinais": "",
+    "depois": "emilieaocont",
+    "espaco": true
    }
   ]
  },
@@ -375,6 +492,27 @@
     "texto": "porque",
     "depois": "soeleacha"
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "datimidez",
+    "sinais": "",
+    "depois": "serumtimidon",
+    "espaco": true
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "erioredoenca",
+    "sinais": ".",
+    "depois": "otimidotenta"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "erioredoenca",
+    "sinais": "[...]",
+    "depois": "otimidotenta"
+   }
   ]
  },
  "2015-reaplicacao-D2-CD13-Q100": {
@@ -412,6 +550,14 @@
     "antes": "idocunhamaforgcorpus",
     "texto": "discurso & gramática",
     "depois": "alinguafaladaeescrit"
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "acontaragora",
+    "sinais": "…",
+    "depois": "ietemumaquee"
    }
   ]
  },
@@ -500,6 +646,43 @@
     "antes": "emnomedasaudepublica",
     "texto": "Época",
     "depois": "28nov2011adaptadooau"
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "olarofumante",
+    "sinais": "",
+    "depois": "sequisermesm",
+    "espaco": true
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "rgarocigarro",
+    "sinais": ".",
+    "depois": "aoapoiarumam",
+    "espaco": true
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "saudeedavida",
+    "sinais": ".",
+    "depois": "empelomenosu",
+    "espaco": true
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "dascondicoes",
+    "sinais": ".",
+    "depois": "umadasprinci",
+    "espaco": true
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "012e55em2013",
+    "sinais": ".",
+    "depois": "avisaofundam",
+    "espaco": true
    }
   ]
  },
@@ -611,6 +794,56 @@
     "texto": "e-mails",
     "depois": "disponivelemwwwabusa"
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "linha",
+    "antes": "devejaabaixo",
+    "sinais": "...",
+    "depois": "1apressaeini"
+   },
+   {
+    "tipo": "linha",
+    "antes": "igadaconexao",
+    "sinais": ".",
+    "depois": "2amigosamigo"
+   },
+   {
+    "tipo": "linha",
+    "antes": "senhasaparte",
+    "sinais": ".",
+    "depois": "3parabomprov"
+   },
+   {
+    "tipo": "linha",
+    "antes": "masenhabasta",
+    "sinais": ".",
+    "depois": "4naoadiantac"
+   },
+   {
+    "tipo": "linha",
+    "antes": "uivodeletado",
+    "sinais": ".",
+    "depois": "5maisvaleuma"
+   },
+   {
+    "tipo": "linha",
+    "antes": "doisbaixando",
+    "sinais": ".",
+    "depois": "6quemclicase"
+   },
+   {
+    "tipo": "linha",
+    "antes": "esmultiplica",
+    "sinais": ".",
+    "depois": "7quemsemeiae"
+   },
+   {
+    "tipo": "linha",
+    "antes": "lscolhespams",
+    "sinais": ".",
+    "depois": "8osfinsjusti"
+   }
   ]
  },
  "2015-reaplicacao-D2-CD13-Q107": {
@@ -645,6 +878,21 @@
     "texto": "BrHistória",
     "depois": "n3mar2007adaptadonos"
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "ditoepopular",
+    "sinais": "",
+    "depois": "naregiaomine"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "rococolonial",
+    "sinais": ".",
+    "depois": "noseculoxvii",
+    "espaco": true
+   }
   ]
  },
  "2015-reaplicacao-D2-CD13-Q109": {
@@ -671,6 +919,29 @@
     "texto": "Primeiras estórias",
     "depois": "riodejaneironovafron"
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "famigerado",
+    "sinais": "",
+    "depois": "comarrancoos",
+    "espaco": true
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "seumonologar",
+    "sinais": ".",
+    "depois": "oquefrouxofa",
+    "espaco": true
+   },
+   {
+    "tipo": "linha",
+    "antes": "eenigmavaepa",
+    "sinais": ":",
+    "depois": "vosmeceagora",
+    "espaco": true
+   }
   ]
  },
  "2015-reaplicacao-D2-CD13-Q110": {
@@ -686,6 +957,20 @@
     "antes": "euniamnasecretariada",
     "texto": "Revista Brasileira",
     "depois": "dirigidaporumcritico"
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "ilialusofona",
+    "sinais": ".",
+    "depois": "eportantoeco"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "eiradeletras",
+    "sinais": ".",
+    "depois": "nessesentido"
    }
   ]
  },
@@ -706,6 +991,29 @@
     "antes": "",
     "texto": "Mudança linguística",
     "depois": "atalibadecastilhopro"
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "alinguistica",
+    "sinais": "",
+    "depois": "atalibadecas",
+    "espaco": true
+   },
+   {
+    "tipo": "linha",
+    "antes": "uraldalingua",
+    "sinais": ".",
+    "depois": "comainternet",
+    "espaco": true
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "saodosleigos",
+    "sinais": ".",
+    "depois": "paracastilho",
+    "espaco": true
    }
   ]
  },
@@ -793,6 +1101,36 @@
     "texto": "Língua Portuguesa",
     "depois": "n15jan2007nessetexto"
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "ratramontana",
+    "sinais": "",
+    "depois": "aexpressaoid",
+    "espaco": true
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "erderacabeca",
+    "sinais": "",
+    "depois": "eperderonort",
+    "espaco": true
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "esbravadoras",
+    "sinais": ".",
+    "depois": "deixardevera",
+    "espaco": true
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "perderonorte",
+    "sinais": ".",
+    "depois": "nomundodehoj",
+    "espaco": true
+   }
   ]
  },
  "2015-reaplicacao-D2-CD13-Q115": {
@@ -819,6 +1157,128 @@
     "texto": "Cordel do Fogo Encantado",
     "depois": "recifealbumdeestudio"
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "verso",
+    "antes": "issegostasse",
+    "sinais": "",
+    "depois": "seumdianoiss"
+   },
+   {
+    "tipo": "verso",
+    "antes": "issequeresse",
+    "sinais": "",
+    "depois": "senoisdoisse"
+   },
+   {
+    "tipo": "verso",
+    "antes": "seempareasse",
+    "sinais": "",
+    "depois": "sejuntimnois"
+   },
+   {
+    "tipo": "verso",
+    "antes": "sdoisvivesse",
+    "sinais": "",
+    "depois": "sejuntimnois"
+   },
+   {
+    "tipo": "verso",
+    "antes": "sdoismorasse",
+    "sinais": "",
+    "depois": "sejuntimnois"
+   },
+   {
+    "tipo": "verso",
+    "antes": "doisdrumisse",
+    "sinais": "",
+    "depois": "sejuntimnois"
+   },
+   {
+    "tipo": "verso",
+    "antes": "doismorresse",
+    "sinais": "",
+    "depois": "seproceunois"
+   },
+   {
+    "tipo": "verso",
+    "antes": "oisassubisse",
+    "sinais": "",
+    "depois": "masporemseac"
+   },
+   {
+    "tipo": "verso",
+    "antes": "eacontecesse",
+    "sinais": "",
+    "depois": "desaopedrona"
+   },
+   {
+    "tipo": "verso",
+    "antes": "ronaoabrisse",
+    "sinais": "",
+    "depois": "aportadoceue"
+   },
+   {
+    "tipo": "verso",
+    "antes": "adoceuefosse",
+    "sinais": "",
+    "depois": "tedizerqualq"
+   },
+   {
+    "tipo": "verso",
+    "antes": "alquertulice",
+    "sinais": "",
+    "depois": "eseeumearrim"
+   },
+   {
+    "tipo": "verso",
+    "antes": "earriminasse",
+    "sinais": "",
+    "depois": "etucumeuinsi"
+   },
+   {
+    "tipo": "verso",
+    "antes": "euinsistisse",
+    "sinais": "",
+    "depois": "praqueeumear"
+   },
+   {
+    "tipo": "verso",
+    "antes": "arresolvesse",
+    "sinais": "",
+    "depois": "eaminhafacap"
+   },
+   {
+    "tipo": "verso",
+    "antes": "afacapuxasse",
+    "sinais": "",
+    "depois": "eobuchodoceu"
+   },
+   {
+    "tipo": "verso",
+    "antes": "doceufurasse",
+    "sinais": "",
+    "depois": "tarvesquenoi"
+   },
+   {
+    "tipo": "verso",
+    "antes": "sdoisficasse",
+    "sinais": "",
+    "depois": "tarvesquenoi"
+   },
+   {
+    "tipo": "verso",
+    "antes": "isdoiscaisse",
+    "sinais": "",
+    "depois": "eoceufuradoa"
+   },
+   {
+    "tipo": "verso",
+    "antes": "radoarriasse",
+    "sinais": "",
+    "depois": "easvirgitoda"
+   }
   ]
  },
  "2015-reaplicacao-D2-CD13-Q116": {
@@ -844,6 +1304,20 @@
     "antes": "oxxaprendiamdruckerp",
     "texto": "O melhor de Peter Drucker",
     "depois": "obracompletasaopaulo"
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "dainformacao",
+    "sinais": "",
+    "depois": "oimpactodare"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "dodetrabalho",
+    "sinais": ".",
+    "depois": "oimpactopore"
    }
   ]
  },
@@ -893,6 +1367,15 @@
     "texto": "Os cem melhores contos brasileiros do século",
     "depois": "saopauloobjetiva2000"
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "operudenatal",
+    "sinais": "",
+    "depois": "onossoprimei",
+    "espaco": true
+   }
   ]
  },
  "2015-reaplicacao-D2-CD13-Q119": {
@@ -908,6 +1391,48 @@
     "antes": "eramaejaeraandradecd",
     "texto": "Poesia e prosa",
     "depois": "riodejaneironovaagui"
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "linha",
+    "antes": "mproumbarato",
+    "sinais": ".",
+    "depois": "baratoadmito",
+    "espaco": true
+   },
+   {
+    "tipo": "linha",
+    "antes": "ucocasodemim",
+    "sinais": ".",
+    "depois": "ihmaeasenhor",
+    "espaco": true
+   },
+   {
+    "tipo": "linha",
+    "antes": "temeumbarato",
+    "sinais": "!",
+    "depois": "deixeeuescol"
+   },
+   {
+    "tipo": "linha",
+    "antes": "scolherdeixe",
+    "sinais": "...",
+    "depois": "maeeruimdees"
+   },
+   {
+    "tipo": "linha",
+    "antes": "medeunonatal",
+    "sinais": "!",
+    "depois": "seuporcariat",
+    "espaco": true
+   },
+   {
+    "tipo": "linha",
+    "antes": "blazerfurado",
+    "sinais": "?",
+    "depois": "viunaosabene",
+    "espaco": true
    }
   ]
  },
@@ -976,6 +1501,149 @@
     "antes": "sasalmasnaobandeiram",
     "texto": "Estrela da vida inteira",
     "depois": "riodejaneironovafron"
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "textoi",
+    "sinais": "",
+    "depois": "versosdeamor"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "versosdeamor",
+    "sinais": "",
+    "depois": "aumpoetaerot",
+    "espaco": true
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "poetaerotico",
+    "sinais": "",
+    "depois": "opostoideala"
+   },
+   {
+    "tipo": "verso",
+    "antes": "ealconservas",
+    "sinais": ".",
+    "depois": "diversoepois"
+   },
+   {
+    "tipo": "verso",
+    "antes": "outrodevista",
+    "sinais": "",
+    "depois": "consoanteoqu"
+   },
+   {
+    "tipo": "verso",
+    "antes": "mordoegoista",
+    "sinais": "",
+    "depois": "mododevercon"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "ualoobservas",
+    "sinais": ".",
+    "depois": "porqueoamort",
+    "espaco": true
+   },
+   {
+    "tipo": "verso",
+    "antes": "oestouamando",
+    "sinais": ",",
+    "depois": "eespiritoeet"
+   },
+   {
+    "tipo": "verso",
+    "antes": "tanciafluida",
+    "sinais": ",",
+    "depois": "eassimcomooa"
+   },
+   {
+    "tipo": "verso",
+    "antes": "tepegaecuida",
+    "sinais": ",",
+    "depois": "cuidaentreta"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "estarpegando",
+    "sinais": "!",
+    "depois": "eatransubsta",
+    "espaco": true
+   },
+   {
+    "tipo": "verso",
+    "antes": "stintosrudes",
+    "sinais": ",",
+    "depois": "imponderabil"
+   },
+   {
+    "tipo": "verso",
+    "antes": "aeimpalpavel",
+    "sinais": ",",
+    "depois": "queandaacima"
+   },
+   {
+    "tipo": "verso",
+    "antes": "rnemiseravel",
+    "sinais": "",
+    "depois": "comoandaagar"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "textoii",
+    "sinais": "",
+    "depois": "artedeamarse"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "iiartedeamar",
+    "sinais": "",
+    "depois": "sequeressent"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "ueceatuaalma",
+    "sinais": ".",
+    "depois": "aalmaequeest"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "estragaoamor",
+    "sinais": ".",
+    "depois": "soemdeuselap"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "arsatisfacao",
+    "sinais": ".",
+    "depois": "naonoutraalm"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "aonoutraalma",
+    "sinais": ".",
+    "depois": "soemdeusoufo"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "uforadomundo",
+    "sinais": ".",
+    "depois": "asalmassaoin"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "comunicaveis",
+    "sinais": ".",
+    "depois": "deixaoteucor"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "omoutrocorpo",
+    "sinais": ".",
+    "depois": "porqueoscorp"
    }
   ]
  },
@@ -1053,6 +1721,32 @@
     "texto": "Macunaíma",
     "depois": "demariodeandradepert"
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "veiasol",
+    "sinais": "",
+    "depois": "oraopassaroc"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "uasruivinhas",
+    "sinais": ".",
+    "depois": "entaopassouc"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "egasseproceu",
+    "sinais": ".",
+    "depois": "caiuanoguefo"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "efoiseembora",
+    "sinais": ".",
+    "depois": "assimnasceua"
+   }
   ]
  },
  "2015-reaplicacao-D2-CD13-Q124": {
@@ -1085,6 +1779,22 @@
     "texto": "Atretochoana eiselti",
     "depois": "eonomecientificodoan"
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "riomadeiraro",
+    "sinais": ")",
+    "depois": "animalrarofo",
+    "espaco": true
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "goeldinopara",
+    "sinais": "",
+    "depois": "otrabalhodeu",
+    "espaco": true
+   }
   ]
  },
  "2015-reaplicacao-D2-CD13-Q125": {
@@ -1100,6 +1810,50 @@
     "antes": "apalavradeluxopradoa",
     "texto": "Poesia reunida",
     "depois": "saopaulosiciliano199"
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "verso",
+    "antes": "sfinadomundo",
+    "sinais": ".",
+    "depois": "naoeacoisama"
+   },
+   {
+    "tipo": "verso",
+    "antes": "adomundonaoe",
+    "sinais": ".",
+    "depois": "acoisamaisfi"
+   },
+   {
+    "tipo": "verso",
+    "antes": "eosentimento",
+    "sinais": ".",
+    "depois": "aquelediaden"
+   },
+   {
+    "tipo": "verso",
+    "antes": "fazendoserao",
+    "sinais": ",",
+    "depois": "elafaloucomi"
+   },
+   {
+    "tipo": "verso",
+    "antes": "afaloucomigo",
+    "sinais": ":",
+    "depois": "coitadoatees"
+   },
+   {
+    "tipo": "verso",
+    "antes": "ervicopesado",
+    "sinais": "”.",
+    "depois": "arrumoupaoec"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "efalouemamor",
+    "sinais": ".",
+    "depois": "essapalavrad"
    }
   ]
  },
@@ -1189,6 +1943,14 @@
     "antes": "eodesafioeboaleitura",
     "texto": "Você S/A",
     "depois": "n162011adaptadonotre"
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "rarendermais",
+    "sinais": ".",
+    "depois": "terdinheirop"
    }
   ]
  },
@@ -1304,6 +2066,15 @@
     "texto": "Superinteressante",
     "depois": "n304maio2012adaptado"
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "rdesuabeleza",
+    "sinais": ".",
+    "depois": "qualeovalorp",
+    "espaco": true
+   }
   ]
  },
  "2015-reaplicacao-D2-CD13-Q137": {
@@ -1320,6 +2091,15 @@
     "antes": "apresentadanografico",
     "texto": "Com que frequência\n26\n17\n15\n13\n12\n10\n7",
     "depois": "1vez2vezes3vezes4vez"
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "adanografico",
+    "sinais": ":",
+    "depois": "comquefreque",
+    "espaco": true
    }
   ]
  },
@@ -1352,6 +2132,93 @@
     "texto": "Dimensões\nEmbalagem\ncomprimento × largura × altura",
     "depois": "i85cm122cm90cmii10cm"
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "tadonafigura",
+    "sinais": ":",
+    "depois": "7cm5cm4cm4cm"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "onafigura7cm",
+    "sinais": "",
+    "depois": "5cm4cm4cmcom"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "figura7cm5cm",
+    "sinais": "",
+    "depois": "4cm4cmcomoob"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "ura7cm5cm4cm",
+    "sinais": "",
+    "depois": "4cmcomooboli"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "7cm5cm4cm4cm",
+    "sinais": "",
+    "depois": "comoobolinho"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "adasnoquadro",
+    "sinais": ":",
+    "depois": "dimensoesemb",
+    "espaco": true
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "arguraaltura",
+    "sinais": ")",
+    "depois": "i85cm122cm90"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "5cm122cm90cm",
+    "sinais": "",
+    "depois": "ii10cm11cm15"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "10cm11cm15cm",
+    "sinais": "",
+    "depois": "iii72cm82cm1"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "72cm82cm16cm",
+    "sinais": "",
+    "depois": "iv75cm78cm95"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "75cm78cm95cm",
+    "sinais": "",
+    "depois": "v15cm8cm9cma"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "mv15cm8cm9cm",
+    "sinais": "",
+    "depois": "aembalagemma",
+    "espaco": true
+   }
+  ]
+ },
+ "2015-reaplicacao-D2-CD13-Q140": {
+  "trechos": [],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "assadoanimal",
+    "sinais": ".",
+    "depois": "paraquetodos"
+   }
   ]
  },
  "2015-reaplicacao-D2-CD13-Q141": {
@@ -1374,6 +2241,38 @@
     "texto": "Y",
     "depois": "500002468101214tempo"
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "rosanosdeuso",
+    "sinais": ".",
+    "depois": "umapessoarea"
+   }
+  ]
+ },
+ "2015-reaplicacao-D2-CD13-Q142": {
+  "trechos": [],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "domingoede25",
+    "sinais": "%.",
+    "depois": "aprobabilida",
+    "espaco": true
+   }
+  ]
+ },
+ "2015-reaplicacao-D2-CD13-Q143": {
+  "trechos": [],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "nciasmaximas",
+    "sinais": ".",
+    "depois": "qualarazaoen",
+    "espaco": true
+   }
   ]
  },
  "2015-reaplicacao-D2-CD13-Q144": {
@@ -1390,6 +2289,45 @@
     "antes": "geranteestaonatabela",
     "texto": "Quantidade de\nPreço\nGarrafa refrigerante\nR\nlitro",
     "depois": "tipoi05068tipoii1008"
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "staonatabela",
+    "sinais": ".",
+    "depois": "quantidadede",
+    "espaco": true
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "eranterlitro",
+    "sinais": ")",
+    "depois": "tipoi05068ti"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "refrigerante",
+    "sinais": ".",
+    "depois": "opromotordee",
+    "espaco": true
+   }
+  ]
+ },
+ "2015-reaplicacao-D2-CD13-Q145": {
+  "trechos": [],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "semumgrafico",
+    "sinais": ".",
+    "depois": "211512"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "1218idadeano",
+    "sinais": ")",
+    "depois": "qualamodadas"
    }
   ]
  },
@@ -1408,6 +2346,21 @@
     "texto": "Fornecedor Azulejo (R$/m2) Lajota (R$/m2",
     "depois": "a31003100b33003000c2"
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "formeatabela",
+    "sinais": ".",
+    "depois": "fornecedoraz",
+    "espaco": true
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "rm2lajotarm2",
+    "sinais": ")",
+    "depois": "a31003100b33"
+   }
   ]
  },
  "2015-reaplicacao-D2-CD13-Q147": {
@@ -1424,6 +2377,59 @@
     "antes": "nenteaoqualpertencem",
     "texto": "Países da América\nPaíses da Ásia\ndo Norte",
     "depois": "estadosunidoschinada"
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "ualpertencem",
+    "sinais": ".",
+    "depois": "paisesdaamer",
+    "espaco": true
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "aasiadonorte",
+    "sinais": "",
+    "depois": "estadosunido"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "inadaamerica",
+    "sinais": "",
+    "depois": "canadaindiam"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "acanadaindia",
+    "sinais": "",
+    "depois": "mexicojapaoe"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "amexicojapao",
+    "sinais": "",
+    "depois": "emumdosacord",
+    "espaco": true
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "dopraticadas",
+    "sinais": ".",
+    "depois": "aprobabilida",
+    "espaco": true
+   }
+  ]
+ },
+ "2015-reaplicacao-D2-CD13-Q148": {
+  "trechos": [],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "sserescavada",
+    "sinais": ".",
+    "depois": "qualeaprofun",
+    "espaco": true
    }
   ]
  },
@@ -1451,6 +2457,34 @@
     "antes": "sicaoprimeiraposicao",
     "texto": "Figura 3",
     "depois": "disponivelemhttpmdma"
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "gura1figura2",
+    "sinais": "",
+    "depois": "numerossuper",
+    "espaco": true
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "straafigura2",
+    "sinais": ".",
+    "depois": "ousejaonumer"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "stemadecimal",
+    "sinais": ".",
+    "depois": "umarqueologo"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "arqueologico",
+    "sinais": ":",
+    "depois": "terceiraposi",
+    "espaco": true
    }
   ]
  },
@@ -1486,6 +2520,44 @@
     "antes": "ueumacriancanocavalo",
     "texto": "C",
     "depois": "em2pumasessaouse30co"
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "linha",
+    "antes": "etua10voltas",
+    "sinais": ".",
+    "depois": "cocquantosme"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "tua10voltasc",
+    "sinais": "",
+    "depois": "ocquantosmet"
+   }
+  ]
+ },
+ "2015-reaplicacao-D2-CD13-Q152": {
+  "trechos": [],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "10cmpor297cm",
+    "sinais": ".",
+    "depois": "quaissaoasdi",
+    "espaco": true
+   }
+  ]
+ },
+ "2015-reaplicacao-D2-CD13-Q153": {
+  "trechos": [],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "ecebeur10000",
+    "sinais": ".",
+    "depois": "qualfoionume",
+    "espaco": true
    }
   ]
  },
@@ -1598,6 +2670,80 @@
     "texto": "D",
     "depois": ""
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "adedosistema",
+    "sinais": ".",
+    "depois": "aseguirhauma"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "dessebairroy",
+    "sinais": "",
+    "depois": "acbxd"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "essebairroya",
+    "sinais": "",
+    "depois": "cbxd"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "caoxy2x4y310",
+    "sinais": ".",
+    "depois": "afimdeavalia"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "oosoutrosnao",
+    "sinais": ".",
+    "depois": "osestabeleci",
+    "espaco": true
+   }
+  ]
+ },
+ "2015-reaplicacao-D2-CD13-Q155": {
+  "trechos": [],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "eseupaciente",
+    "sinais": ".",
+    "depois": "oaumentoperc",
+    "espaco": true
+   }
+  ]
+ },
+ "2015-reaplicacao-D2-CD13-Q156": {
+  "trechos": [],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "gemcaipara20",
+    "sinais": "%.",
+    "depois": "umapessoades"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "oeesportista",
+    "sinais": ".",
+    "depois": "aprobabilida"
+   }
+  ]
+ },
+ "2015-reaplicacao-D2-CD13-Q157": {
+  "trechos": [],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "escalade1200",
+    "sinais": ".",
+    "depois": "asmedidasdoc",
+    "espaco": true
+   }
   ]
  },
  "2015-reaplicacao-D2-CD13-Q158": {
@@ -1608,6 +2754,15 @@
     "antes": "ostasconformeafigura",
     "texto": "B\nA\nC\nD\nE",
     "depois": "desejasepintarcadafa"
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "comamesmacor",
+    "sinais": ".",
+    "depois": "ocalculodonu",
+    "espaco": true
    }
   ]
  },
@@ -1686,6 +2841,74 @@
     "texto": "b",
     "depois": "opotequesatisfazacon"
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "linha",
+    "antes": "tesdimensoes",
+    "sinais": ":",
+    "depois": "poteiraioaea"
+   },
+   {
+    "tipo": "linha",
+    "antes": "ioaealtura2b",
+    "sinais": "",
+    "depois": "poteiiraio2a"
+   },
+   {
+    "tipo": "linha",
+    "antes": "io2aealturab",
+    "sinais": "",
+    "depois": "poteiiiraio2"
+   },
+   {
+    "tipo": "linha",
+    "antes": "o2aealtura2b",
+    "sinais": "",
+    "depois": "poteivraio4a"
+   },
+   {
+    "tipo": "linha",
+    "antes": "io4aealturab",
+    "sinais": "",
+    "depois": "potevraio4ae"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "o4aealtura2b",
+    "sinais": "",
+    "depois": "opotequesati",
+    "espaco": true
+   }
+  ]
+ },
+ "2015-reaplicacao-D2-CD13-Q160": {
+  "trechos": [],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "radonafigura",
+    "sinais": ".",
+    "depois": "18mm1m15mqua"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "nafigura18mm",
+    "sinais": "",
+    "depois": "1m15mqualoco"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "figura18mm1m",
+    "sinais": "",
+    "depois": "15mqualocomp"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "ura18mm1m15m",
+    "sinais": "",
+    "depois": "qualocomprim"
+   }
   ]
  },
  "2015-reaplicacao-D2-CD13-Q161": {
@@ -1713,6 +2936,44 @@
     "antes": "suiraiomenorv23cm6cm",
     "texto": "x",
     "depois": "mc4disponivelemwwwcb"
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "iraiomenorv2",
+    "sinais": ".",
+    "depois": "3cm6cmx"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "iomenorv23cm",
+    "sinais": "",
+    "depois": "6cmx"
+   }
+  ]
+ },
+ "2015-reaplicacao-D2-CD13-Q162": {
+  "trechos": [],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "aramingresso",
+    "sinais": ".",
+    "depois": "considerando",
+    "espaco": true
+   }
+  ]
+ },
+ "2015-reaplicacao-D2-CD13-Q163": {
+  "trechos": [],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "oamesmaforma",
+    "sinais": ".",
+    "depois": "emrelacaoaoa",
+    "espaco": true
    }
   ]
  },
@@ -1842,6 +3103,20 @@
     "texto": "Figura 1 Figura 2",
     "depois": "qualeaplanificacaode"
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "uacordatinta",
+    "sinais": ".",
+    "depois": "figura1figur"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "gura1figura2",
+    "sinais": "",
+    "depois": "qualeaplanif"
+   }
   ]
  },
  "2015-reaplicacao-D2-CD13-Q167": {
@@ -1871,6 +3146,15 @@
     "texto": "t",
     "depois": "deacordocomaproposta"
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "sest1800103t",
+    "sinais": ".",
+    "depois": "deacordocoma",
+    "espaco": true
+   }
   ]
  },
  "2015-reaplicacao-D2-CD13-Q168": {
@@ -1890,6 +3174,15 @@
     "texto": "marketing",
     "depois": "onumerodeencomendasc"
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "aserajustada",
+    "sinais": ".",
+    "depois": "qualdevesera",
+    "espaco": true
+   }
   ]
  },
  "2015-reaplicacao-D2-CD13-Q170": {
@@ -1905,6 +3198,26 @@
     "antes": "adamente40000kmquino",
     "texto": "Toda Mafalda",
     "depois": "saopaulomartinsfonte"
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "planetaterra",
+    "sinais": ".",
+    "depois": "emumaauladem"
+   }
+  ]
+ },
+ "2015-reaplicacao-D2-CD13-Q171": {
+  "trechos": [],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "etroquadrado",
+    "sinais": ".",
+    "depois": "seguindoasre",
+    "espaco": true
    }
   ]
  },
@@ -2024,6 +3337,21 @@
     "texto": "x - 2",
     "depois": "x"
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "rsoesemgeral",
+    "sinais": ".",
+    "depois": "odonodeumava"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "porlugarvago",
+    "sinais": ".",
+    "depois": "sendoxonumer",
+    "espaco": true
+   }
   ]
  },
  "2015-reaplicacao-D2-CD13-Q173": {
@@ -2050,6 +3378,18 @@
    }
   ]
  },
+ "2015-reaplicacao-D2-CD13-Q175": {
+  "trechos": [],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "nhaaumentado",
+    "sinais": ".",
+    "depois": "oaumentodare",
+    "espaco": true
+   }
+  ]
+ },
  "2015-reaplicacao-D2-CD13-Q176": {
   "trechos": [],
   "duvidas": [
@@ -2064,6 +3404,104 @@
     "antes": "epresentadosnatabela",
     "texto": "Desempenho médio mensal (km/litro\nCarro\nSetembro Outubro Novembro",
     "depois": "i629093ii676895iii83"
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "adosnatabela",
+    "sinais": ":",
+    "depois": "desempenhome",
+    "espaco": true
+   }
+  ]
+ },
+ "2015-reaplicacao-D2-CD13-Q177": {
+  "trechos": [],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "esentadassao",
+    "sinais": ":",
+    "depois": "aumcomprimid",
+    "espaco": true
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "rante1semana",
+    "sinais": ";",
+    "depois": "bumcomprimid",
+    "espaco": true
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "urante10dias",
+    "sinais": ";",
+    "depois": "cumcomprimid",
+    "espaco": true
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "ante2semanas",
+    "sinais": ";",
+    "depois": "dumcomprimid",
+    "espaco": true
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "urante10dias",
+    "sinais": ";",
+    "depois": "eumcomprimid",
+    "espaco": true
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "ante2semanas",
+    "sinais": ".",
+    "depois": "paraevitaref",
+    "espaco": true
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "enorpossivel",
+    "sinais": ".",
+    "depois": "seguindoarec",
+    "espaco": true
+   }
+  ]
+ },
+ "2015-reaplicacao-D2-CD13-Q178": {
+  "trechos": [],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "formeafigura",
+    "sinais": ":",
+    "depois": "agraficaquef"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "planificadas",
+    "sinais": ":",
+    "depois": "iiiiiiivvque"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "lanificadasi",
+    "sinais": "",
+    "depois": "iiiiiivvqueo"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "nificadasiii",
+    "sinais": "",
+    "depois": "iiiivvqueopc"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "adasiiiiiiiv",
+    "sinais": "",
+    "depois": "vqueopcaosug"
    }
   ]
  },
@@ -2187,6 +3625,15 @@
     "antes": "a26e",
     "texto": "B",
     "depois": "8"
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "uranteamanha",
+    "sinais": ".",
+    "depois": "quaisdevemse",
+    "espaco": true
    }
   ]
  },
@@ -2331,6 +3778,21 @@
     "antes": "p3ve2",
     "texto": "D",
     "depois": ""
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "decadaempate",
+    "sinais": ".",
+    "depois": "umtorcedorco"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "tuacaode2012",
+    "sinais": ".",
+    "depois": "qualaexpress",
+    "espaco": true
    }
   ]
  }

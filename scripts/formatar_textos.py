@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Formata títulos, subtítulos, referências, negrito e itálico das questões do ENEM.
+"""Formata títulos, subtítulos, referências, negrito, itálico e parágrafos das questões do ENEM.
 
 Usado por gerar_banco.py na montagem do banco, depois de juntar_linhas.py. O que é
 título, subtítulo ou referência vem de data/enem/formatacao/, lido dos PDFs do Inep por
@@ -19,9 +19,10 @@ import json
 import re
 import unicodedata
 from itertools import groupby
+from collections import Counter
 from pathlib import Path
 
-from juntar_linhas import separador
+from juntar_linhas import ITEM, LISTA, separador
 
 RAIZ = Path(__file__).resolve().parent.parent
 FORMATACAO = RAIZ / "data" / "enem" / "formatacao"
@@ -369,15 +370,66 @@ def aplicar_enfases(blocos: list[dict], alternativas: dict, realces: list[dict])
     return feitos[0], feitos[1], faltam
 
 
+# ------------------------------------------------------ parágrafos, falas, versos e estrofes
+def aplicar_quebras(texto: str, quebras: list[dict], juntadas: list[list[str]]) -> tuple[str, int]:
+    """Põe no texto as quebras do PDF que se perderam. Devolve (texto, quantas mudaram).
+    Só troca espaço por quebra, ou uma quebra por outra; `juntadas` são os pares que alguém
+    conferiu e mandou juntar (quebras_a_juntar.json): ali não se quebra de novo."""
+    letras, pos = indice(texto)
+    proibidas = [(indice(a)[0][-12:], indice(b)[0][:12]) for a, b in juntadas]
+    trocas = {}
+    vezes = Counter((q["antes"] + q["depois"], q["sinais"]) for q in quebras)
+    ja = Counter()
+    for q in quebras:
+        chave = q["antes"] + q["depois"]
+        lugares = [m.start() for m in re.finditer(f"(?={chave})", letras)]
+        ja[chave, q["sinais"]] += 1
+        # verso repetido: vale quando se repete tantas vezes no texto quanto no PDF, na mesma ordem
+        if not lugares or len(lugares) != vezes[chave, q["sinais"]]:
+            continue
+        k = lugares[ja[chave, q["sinais"]] - 1]
+        if any(
+                a and b and q["antes"].endswith(a[-len(q["antes"]):]) and q["depois"].startswith(b[:len(q["depois"])]) for a, b in proibidas):
+            continue
+        n = k + len(q["antes"])
+        a, b = pos[n - 1] + 1, pos[n]
+        vaos = [m for m in re.finditer(r"\s+", texto[a:b])]
+        if len(vaos) > 1:  # sinais dos dois lados (". •"): vale o vão que vem depois dos sinais da linha de cima
+            ate = lambda m: "".join(texto[a:a + m.start()].split())
+            vaos = [m for m in vaos if ate(m) == q["sinais"] or (q["sinais"] and ate(m).endswith(q["sinais"]))]
+        if len(vaos) != 1:
+            continue
+        atual, quer = vaos[0].group(), None
+        if "\n" not in atual:
+            resto = re.sub(r"^[*_+]+", "", texto[a + vaos[0].end():])
+            item = ITEM.match(resto) and resto[0] not in "•–-"  # itens ficam separados como em juntar_linhas
+            quer = "\n\n" if q["tipo"] == "paragrafo" or q.get("espaco") or (q["tipo"] == "linha" and item) else "\n"
+        elif q["tipo"] == "verso" and atual.count("\n") > 1 and not q.get("espaco"):
+            quer = "\n"
+        elif q["tipo"] != "linha" and atual.count("\n") == 1 and q.get("espaco"):
+            quer = "\n\n"
+        if quer:
+            trocas[a + vaos[0].start(), a + vaos[0].end()] = quer
+    novo, fim = "", 0
+    for (a, b), quer in sorted(trocas.items()):
+        novo += texto[fim:a] + quer
+        fim = b
+    novo += texto[fim:]
+    if "".join(novo.split()) != "".join(texto.split()):
+        raise ValueError(f"aplicar_quebras mudou letras do texto: {texto[:80]!r}")
+    return novo, len(trocas)
+
+
 # ------------------------------------------------------ aplicação no banco
-def formatar_no_banco(banco: list[dict], textos_base: dict) -> tuple[int, int]:
+def formatar_no_banco(banco: list[dict], textos_base: dict) -> tuple[int, int, int]:
     """Aplica a formatação às questões e aos textos-base do ENEM e grava a lista de
-    dúvidas. Devolve (títulos e referências formatados, realces de negrito e itálico). Questão só com enunciado ganha
+    dúvidas. Devolve (títulos e referências formatados, realces de negrito e itálico, quebras corrigidas). Questão só com enunciado ganha
     blocos apenas se houver o que formatar; a que aparece como imagem inteira fica fora."""
     formatacao = {}
     for arq in sorted(FORMATACAO.glob("*.json")):
         formatacao.update(json.loads(arq.read_text(encoding="utf-8")))
-    total, realces, duvidas = 0, 0, {}
+    juntadas = json.loads(LISTA.read_text(encoding="utf-8"))
+    total, realces, cortes, duvidas = 0, 0, 0, {}
     for id_, dono in [(q["id"], q) for q in banco] + list(textos_base.items()):
         f = formatacao.get(id_)
         if not f:
@@ -393,6 +445,14 @@ def formatar_no_banco(banco: list[dict], textos_base: dict) -> tuple[int, int]:
         blocos = dono.get("blocos") or [{"tipo": "texto", "texto": dono.get("enunciado") or ""}]
         # questão em que alguém já pôs negrito, itálico ou título à mão: não ganha realce novo
         a_mao = any(b.get("estilo") or re.search(r"\*\*.+?\*\*|(?<!_)__[^_\n]+__(?!_)", b.get("texto") or "") for b in blocos)
+        if not a_mao:
+            blocos = [dict(b) for b in blocos]
+            for b in blocos:
+                if b.get("tipo") == "texto" and b.get("texto"):
+                    b["texto"], n = aplicar_quebras(b["texto"], f.get("quebras", []), juntadas.get(id_, []))
+                    cortes += n
+                    if n:
+                        b["corrido"] = True
         novos, faltam, feitos = formatar_blocos(blocos, f["trechos"])
         total += feitos
         sem_lugar = []
@@ -426,4 +486,4 @@ def formatar_no_banco(banco: list[dict], textos_base: dict) -> tuple[int, int]:
         if lista:
             duvidas[id_] = lista
     DUVIDAS.write_text(json.dumps(duvidas, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
-    return total, realces
+    return total, realces, cortes

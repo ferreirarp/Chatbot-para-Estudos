@@ -37,6 +37,75 @@
     "texto": "Édipo Rei",
     "depois": "portoalegrelpm2011ot"
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "erfilhodorei",
+    "sinais": "...",
+    "depois": "edipofoielaq"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "egouacrianca",
+    "sinais": "?",
+    "depois": "oservidorfoi"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "foielasenhor",
+    "sinais": ".",
+    "depois": "edipocomquei"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "mqueintencao",
+    "sinais": "?",
+    "depois": "oservidorpar"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "ueeuamatasse",
+    "sinais": ".",
+    "depois": "edipoumamaem"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "erdesgracada",
+    "sinais": "!",
+    "depois": "oservidorela"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "ulodosdeuses",
+    "sinais": ".",
+    "depois": "edipooqueele"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "eleanunciava",
+    "sinais": "?",
+    "depois": "oservidorque"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "atariaseupai",
+    "sinais": ".",
+    "depois": "edipomasporq"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "teaestehomem",
+    "sinais": "?",
+    "depois": "oservidortiv"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "infelicidade",
+    "sinais": ".",
+    "depois": "edipoohaidem",
+    "espaco": true
+   }
   ]
  },
  "2016-segunda-D1-CD2-Q004": {
@@ -104,6 +173,21 @@
     "antes": "ntrevistacomruybraga",
     "texto": "Revista IHU online",
     "depois": "disponivelemwwwihuun"
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "textoi",
+    "sinais": "",
+    "depois": "dezenasdemil",
+    "espaco": true
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "textoii",
+    "sinais": "",
+    "depois": "aspoliticasd"
    }
   ]
  },
@@ -221,6 +305,14 @@
     "texto": "TEXTO II",
     "depois": "ocrescimentodapartic"
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "textoi",
+    "sinais": "",
+    "depois": "ocerradobras"
+   }
   ]
  },
  "2016-segunda-D1-CD2-Q011": {
@@ -272,6 +364,15 @@
     "antes": "",
     "texto": "Cúpula dos Povos começa como\ncontraponto à Rio+20",
     "depois": "enquantoaconferencia"
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "apontoario20",
+    "sinais": "",
+    "depois": "enquantoacon",
+    "espaco": true
    }
   ]
  },
@@ -355,6 +456,125 @@
     "texto": "Aquarela do Brasil",
     "depois": "1939fragmentomuitous"
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "verso",
+    "antes": "brasilbrasil",
+    "sinais": "!",
+    "depois": "meubrasilbra"
+   },
+   {
+    "tipo": "verso",
+    "antes": "ilbrasileiro",
+    "sinais": "",
+    "depois": "meumulatoinz"
+   },
+   {
+    "tipo": "verso",
+    "antes": "atoinzoneiro",
+    "sinais": "",
+    "depois": "voucantarten"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "osmeusversos",
+    "sinais": "",
+    "depois": "obrasilsamba",
+    "espaco": true
+   },
+   {
+    "tipo": "verso",
+    "antes": "ilsambaqueda",
+    "sinais": "",
+    "depois": "bamboleioque"
+   },
+   {
+    "tipo": "verso",
+    "antes": "quefazgingar",
+    "sinais": "",
+    "depois": "obrasildomeu"
+   },
+   {
+    "tipo": "verso",
+    "antes": "sildomeuamor",
+    "sinais": "",
+    "depois": "terradenosso"
+   },
+   {
+    "tipo": "verso",
+    "antes": "enossosenhor",
+    "sinais": "",
+    "depois": "brasilpramim"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "pramimpramim",
+    "sinais": "!",
+    "depois": "ahabreacorti",
+    "espaco": true
+   },
+   {
+    "tipo": "verso",
+    "antes": "inadopassado",
+    "sinais": "",
+    "depois": "tiraamaepret"
+   },
+   {
+    "tipo": "verso",
+    "antes": "etadocerrado",
+    "sinais": "",
+    "depois": "botaoreicong"
+   },
+   {
+    "tipo": "verso",
+    "antes": "ngonocongado",
+    "sinais": "",
+    "depois": "brasilpramim"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "brasilpramim",
+    "sinais": "!",
+    "depois": "deixacantard",
+    "espaco": true
+   },
+   {
+    "tipo": "verso",
+    "antes": "ovootrovador",
+    "sinais": "",
+    "depois": "amerencorial"
+   },
+   {
+    "tipo": "verso",
+    "antes": "orialuzdalua",
+    "sinais": "",
+    "depois": "todacancaodo"
+   },
+   {
+    "tipo": "verso",
+    "antes": "caodomeuamor",
+    "sinais": "",
+    "depois": "queroverasad"
+   },
+   {
+    "tipo": "verso",
+    "antes": "nacaminhando",
+    "sinais": "",
+    "depois": "pelossaloesa"
+   },
+   {
+    "tipo": "verso",
+    "antes": "esarrastando",
+    "sinais": "",
+    "depois": "oseuvestidor"
+   },
+   {
+    "tipo": "verso",
+    "antes": "stidorendado",
+    "sinais": "",
+    "depois": "brasilpramim"
+   }
   ]
  },
  "2016-segunda-D1-CD2-Q019": {
@@ -382,6 +602,29 @@
     "antes": "etadonachinacarrouel",
     "texto": "Desindustrialização",
     "depois": "disponivelemwwwdiplo"
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "tecnologicos",
+    "sinais": ".",
+    "depois": "esforcohuman",
+    "espaco": true
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "mundoate2025",
+    "sinais": ".",
+    "depois": "esforcofinan",
+    "espaco": true
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "rentedojapao",
+    "sinais": ".",
+    "depois": "esforcotecno",
+    "espaco": true
    }
   ]
  },
@@ -528,6 +771,116 @@
     "antes": "dentedoprodutormarxk",
     "texto": "Manuscritos econômicos-filosóficos",
     "depois": "primeiromanuscritosa"
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "textoi",
+    "sinais": "",
+    "depois": "cidadaotaven"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "extoicidadao",
+    "sinais": "",
+    "depois": "tavendoaquel"
+   },
+   {
+    "tipo": "verso",
+    "antes": "edificiomoco",
+    "sinais": "?",
+    "depois": "ajudeialevan"
+   },
+   {
+    "tipo": "verso",
+    "antes": "deialevantar",
+    "sinais": "",
+    "depois": "foiumtempode"
+   },
+   {
+    "tipo": "verso",
+    "antes": "mpodeaflicao",
+    "sinais": "",
+    "depois": "eramquatroco"
+   },
+   {
+    "tipo": "verso",
+    "antes": "atroconducao",
+    "sinais": "",
+    "depois": "duasprairdua"
+   },
+   {
+    "tipo": "verso",
+    "antes": "uaspravoltar",
+    "sinais": "",
+    "depois": "hojedepoisde"
+   },
+   {
+    "tipo": "verso",
+    "antes": "isdelepronto",
+    "sinais": "",
+    "depois": "olhopracimae"
+   },
+   {
+    "tipo": "verso",
+    "antes": "maeficotonto",
+    "sinais": "",
+    "depois": "masmevemumci"
+   },
+   {
+    "tipo": "verso",
+    "antes": "vemumcidadao",
+    "sinais": "",
+    "depois": "emedizdescon"
+   },
+   {
+    "tipo": "verso",
+    "antes": "zdesconfiado",
+    "sinais": "",
+    "depois": "tutaaiadmira"
+   },
+   {
+    "tipo": "verso",
+    "antes": "taaiadmirado",
+    "sinais": "",
+    "depois": "outaquerendo"
+   },
+   {
+    "tipo": "verso",
+    "antes": "erendoroubar",
+    "sinais": "?”",
+    "depois": "meudomingota"
+   },
+   {
+    "tipo": "verso",
+    "antes": "ngotaperdido",
+    "sinais": "",
+    "depois": "voupracasaen"
+   },
+   {
+    "tipo": "verso",
+    "antes": "entristecido",
+    "sinais": "",
+    "depois": "davontadedeb"
+   },
+   {
+    "tipo": "verso",
+    "antes": "ntadedebeber",
+    "sinais": "",
+    "depois": "epraaumentar"
+   },
+   {
+    "tipo": "verso",
+    "antes": "ntarmeutedio",
+    "sinais": "",
+    "depois": "eunempossool"
+   },
+   {
+    "tipo": "verso",
+    "antes": "harpropredio",
+    "sinais": "",
+    "depois": "queeuajudeia"
    }
   ]
  },
@@ -753,6 +1106,15 @@
     "texto": "Folha de São Paulo",
     "depois": "2jan2013otextocompar"
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "tosterminais",
+    "sinais": "",
+    "depois": "emantesdepar",
+    "espaco": true
+   }
   ]
  },
  "2016-segunda-D1-CD2-Q039": {
@@ -798,6 +1160,14 @@
     "antes": "elamesmaofensalockej",
     "texto": "Segundo tratado sobre o governo civil",
     "depois": "petropolisvozes1994t"
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "textoii",
+    "sinais": "",
+    "depois": "euassegurotr"
    }
   ]
  },
@@ -919,6 +1289,54 @@
    }
   ]
  },
+ "2016-segunda-D1-CD2-Q047": {
+  "trechos": [],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "earhpositivo",
+    "sinais": ".",
+    "depois": "acondicaogen",
+    "espaco": true
+   }
+  ]
+ },
+ "2016-segunda-D1-CD2-Q048": {
+  "trechos": [],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "amesmafuncao",
+    "sinais": ".",
+    "depois": "qualfoiacapa",
+    "espaco": true
+   }
+  ]
+ },
+ "2016-segunda-D1-CD2-Q049": {
+  "trechos": [],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "e25citosinas",
+    "sinais": ".",
+    "depois": "qualaquantid",
+    "espaco": true
+   }
+  ]
+ },
+ "2016-segunda-D1-CD2-Q050": {
+  "trechos": [],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "dessaslentes",
+    "sinais": ".",
+    "depois": "quaissaoasle",
+    "espaco": true
+   }
+  ]
+ },
  "2016-segunda-D1-CD2-Q051": {
   "trechos": [
    {
@@ -942,6 +1360,15 @@
     "antes": "cmurraywcthetraveler",
     "texto": "Trends in Biochemical Sciences",
     "depois": "1994adaptadoaorganel"
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "eiraviajante",
+    "sinais": "",
+    "depois": "suavementere",
+    "espaco": true
    }
   ]
  },
@@ -1011,6 +1438,48 @@
    }
   ]
  },
+ "2016-segunda-D1-CD2-Q053": {
+  "trechos": [],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "tadanafigura",
+    "sinais": ".",
+    "depois": "2011md",
+    "espaco": true
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "aorbitadalua",
+    "sinais": "",
+    "depois": "aexplicacaof"
+   }
+  ]
+ },
+ "2016-segunda-D1-CD2-Q054": {
+  "trechos": [],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "osseresvivos",
+    "sinais": ".",
+    "depois": "otextoaponta",
+    "espaco": true
+   }
+  ]
+ },
+ "2016-segunda-D1-CD2-Q055": {
+  "trechos": [],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "rtadegrafita",
+    "sinais": ".",
+    "depois": "aetapadeobte",
+    "espaco": true
+   }
+  ]
+ },
  "2016-segunda-D1-CD2-Q056": {
   "trechos": [
    {
@@ -1030,6 +1499,87 @@
     "antes": "ependendodaespeciede",
     "texto": "Plasmodium",
     "depois": "essascrisesperiodica"
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "deplasmodium",
+    "sinais": ".",
+    "depois": "essascrisesp",
+    "espaco": true
+   }
+  ]
+ },
+ "2016-segunda-D1-CD2-Q057": {
+  "trechos": [],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "iguala100gml",
+    "sinais": ".",
+    "depois": "qualmassaden",
+    "espaco": true
+   }
+  ]
+ },
+ "2016-segunda-D1-CD2-Q058": {
+  "trechos": [],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "odispositivo",
+    "sinais": ".",
+    "depois": "parafazeruma",
+    "espaco": true
+   }
+  ]
+ },
+ "2016-segunda-D1-CD2-Q059": {
+  "trechos": [],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "eprocarionte",
+    "sinais": ".",
+    "depois": "paracombater",
+    "espaco": true
+   }
+  ]
+ },
+ "2016-segunda-D1-CD2-Q060": {
+  "trechos": [],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "odegradaveis",
+    "sinais": ".",
+    "depois": "aqualcaracte",
+    "espaco": true
+   }
+  ]
+ },
+ "2016-segunda-D1-CD2-Q061": {
+  "trechos": [],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "derendimento",
+    "sinais": ".",
+    "depois": "tallimitacao",
+    "espaco": true
+   }
+  ]
+ },
+ "2016-segunda-D1-CD2-Q062": {
+  "trechos": [],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "tacoesaofogo",
+    "sinais": ".",
+    "depois": "ascaracteris",
+    "espaco": true
    }
   ]
  },
@@ -1058,6 +1608,30 @@
     "antes": "adaptadocomousodesse",
     "texto": "kit",
     "depois": "apopulacaolocalpoder"
+   }
+  ]
+ },
+ "2016-segunda-D1-CD2-Q064": {
+  "trechos": [],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "rapelajanela",
+    "sinais": ".",
+    "depois": "autilizacaod",
+    "espaco": true
+   }
+  ]
+ },
+ "2016-segunda-D1-CD2-Q065": {
+  "trechos": [],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "1caliguala4j",
+    "sinais": ".",
+    "depois": "aposduashora",
+    "espaco": true
    }
   ]
  },
@@ -1104,6 +1678,46 @@
     "texto": "PLÂNCTON PULGA-D’ÁGUA PIRANHA TUIUIÚ",
     "depois": ""
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "dasnoesquema",
+    "sinais": ":",
+    "depois": "planctonpulg"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "iranhatuiuiu",
+    "sinais": "",
+    "depois": "umpesquisado",
+    "espaco": true
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "pormilhaoppm",
+    "sinais": ").",
+    "depois": "qualseraores",
+    "espaco": true
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "eiaalimentar",
+    "sinais": "?",
+    "depois": "planctonpulg"
+   }
+  ]
+ },
+ "2016-segunda-D1-CD2-Q067": {
+  "trechos": [],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "longodotempo",
+    "sinais": ".",
+    "depois": "naocorrencia",
+    "espaco": true
+   }
   ]
  },
  "2016-segunda-D1-CD2-Q068": {
@@ -1125,6 +1739,18 @@
     "antes": "icrotubuloskretzerif",
     "texto": "Terapia antitumoral combinada de derivados do paclitaxel e\netoposídeo associados à nanoemulsão lipídica rica em colesterol - LDE",
     "depois": "disponivelemwwwteses"
+   }
+  ]
+ },
+ "2016-segunda-D1-CD2-Q069": {
+  "trechos": [],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "odescendente",
+    "sinais": ".",
+    "depois": "asugestaoapr",
+    "espaco": true
    }
   ]
  },
@@ -1172,6 +1798,88 @@
     "texto": "E",
     "depois": ""
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "elhaeletrica",
+    "sinais": ".",
+    "depois": "pdceabvparao"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "eletricapdce",
+    "sinais": "",
+    "depois": "abvparaomoto"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "etricapdceab",
+    "sinais": "",
+    "depois": "vparaomotord"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "tricapdceabv",
+    "sinais": "",
+    "depois": "paraomotorde"
+   }
+  ]
+ },
+ "2016-segunda-D1-CD2-Q071": {
+  "trechos": [],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "uacaoquimica",
+    "sinais": ":",
+    "depois": "4fes3og2hol2",
+    "espaco": true
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "ferrugemm",
+    "sinais": "",
+    "depois": "umaformadeim",
+    "espaco": true
+   }
+  ]
+ },
+ "2016-segunda-D1-CD2-Q072": {
+  "trechos": [],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "emasdeacidez",
+    "sinais": ".",
+    "depois": "adegradacaod",
+    "espaco": true
+   }
+  ]
+ },
+ "2016-segunda-D1-CD2-Q073": {
+  "trechos": [],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "omoilustrado",
+    "sinais": ":",
+    "depois": "235un95sr139"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "9xe2nenergia",
+    "sinais": "",
+    "depois": "umgranderisc",
+    "espaco": true
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "meioambiente",
+    "sinais": ".",
+    "depois": "esselixoepre",
+    "espaco": true
+   }
   ]
  },
  "2016-segunda-D1-CD2-Q074": {
@@ -1182,6 +1890,42 @@
     "antes": "orremnosecossistemas",
     "texto": "Estado gasoso",
     "depois": "plantasherbivorocarn"
+   }
+  ]
+ },
+ "2016-segunda-D1-CD2-Q075": {
+  "trechos": [],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "0wdepotencia",
+    "sinais": ".",
+    "depois": "qualeovalord",
+    "espaco": true
+   }
+  ]
+ },
+ "2016-segunda-D1-CD2-Q076": {
+  "trechos": [],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "mentemolhado",
+    "sinais": ".",
+    "depois": "amolhabilida",
+    "espaco": true
+   }
+  ]
+ },
+ "2016-segunda-D1-CD2-Q077": {
+  "trechos": [],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "maearadiacao",
+    "sinais": ".",
+    "depois": "oquejustific",
+    "espaco": true
    }
   ]
  },
@@ -1234,6 +1978,15 @@
     "texto": "si",
     "depois": "eaquetemmenor"
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "asiamaisalta",
+    "sinais": ".",
+    "depois": "considerando",
+    "espaco": true
+   }
   ]
  },
  "2016-segunda-D1-CD2-Q080": {
@@ -1249,6 +2002,15 @@
     "antes": "lideosantropogenicos",
     "texto": "Química Nova na Escola",
     "depois": "n11998adaptadoumpesq"
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "culosdepolvo",
+    "sinais": ".",
+    "depois": "emqualdasamo",
+    "espaco": true
    }
   ]
  },
@@ -1272,6 +2034,21 @@
     "texto": "Consumo na\nCombustível Preço* (R\ncidade",
     "depois": "eletricidade6kmkwh04"
    }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "suasbaterias",
+    "sinais": ".",
+    "depois": "consumonacom",
+    "espaco": true
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "precorcidade",
+    "sinais": "",
+    "depois": "eletricidade"
+   }
   ]
  },
  "2016-segunda-D1-CD2-Q082": {
@@ -1288,6 +2065,50 @@
     "antes": "dessesmicrorganismos",
     "texto": "Composição\nElemento\nmédia celular",
     "depois": "carbono50hidrogenio7"
+   }
+  ],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "crorganismos",
+    "sinais": ".",
+    "depois": "composicaoel",
+    "espaco": true
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "0hidrogenio7",
+    "sinais": "",
+    "depois": "nitrogenio11"
+   },
+   {
+    "tipo": "paragrafo",
+    "antes": "io11fosforo2",
+    "sinais": "",
+    "depois": "outros30para"
+   }
+  ]
+ },
+ "2016-segunda-D1-CD2-Q083": {
+  "trechos": [],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "ctoempedrado",
+    "sinais": ".",
+    "depois": "oprocediment",
+    "espaco": true
+   }
+  ]
+ },
+ "2016-segunda-D1-CD2-Q084": {
+  "trechos": [],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "tosporminuto",
+    "sinais": ".",
+    "depois": "0123456"
    }
   ]
  },
@@ -1312,6 +2133,18 @@
     "antes": "ouaflorescerharrisdc",
     "texto": "Análise química quantitativa",
     "depois": "riodejaneirolivroste"
+   }
+  ]
+ },
+ "2016-segunda-D1-CD2-Q087": {
+  "trechos": [],
+  "quebras": [
+   {
+    "tipo": "paragrafo",
+    "antes": "istenciadoar",
+    "sinais": ".",
+    "depois": "asmotosating",
+    "espaco": true
    }
   ]
  },
