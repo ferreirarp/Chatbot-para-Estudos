@@ -42,6 +42,14 @@ com "_sublinhar_"/"*grifar*" literais da 2016 2ª apl. D2 Q121 no pedido do subs
    (conferido nos microdados: com A, a nota de 300 candidatos bate com erro máx 0,05; detalhes em `back.md`, seção
    "Escala de notas"). Ao conferir a 2016 2ª aplicação, decidir se a página mostra isso (ex.: "anulada; o Inep pontuou
    como A"); o script não muda.
+8. **AGUARDA DECISÃO DA ROBERTA** Pedido da sessão de fichas (26/12): 2012 2ª apl. D2 **Q146** e **Q147**
+   (`2012-reaplicacao-D2-CD6-Q146`, `-Q147`). O banco segue o gabarito oficial do INEP (caderno 6 cinza; conferido no PDF
+   `p2_dia2_cinza_2012.pdf` pelo firecrawl em 26/12): Q146 **C**, Q147 **D**. Mas as contas dão o contrário: Q146 (insetos,
+   MMC: A aparece sozinha com P no ano 8, C no ano 12) = **D**; Q147 (reservatório: 30 - 140 min x 30 L = 25,8 m³) = **C**.
+   O Descomplica (mesma ordem de alternativas) diz D e C. A habilidade do banco também parece trocada (Q146 H12, medidas
+   de grandezas, combina com o reservatório; Q147 H4). Hipótese: as duas posições estão trocadas entre o gabarito/microdados
+   e o PDF da prova. Decidir se troca o gabarito (e a habilidade) das duas; ao aplicar, marcar "pronto" aqui. As fichas
+   das duas só depois disso.
 
 **Próximo passo exato:** `git pull` e seguir o item 4 (2010): **partes 1, 2 e 3 feitas em 22/12** (2010 reconferido inteiro; não liberado:
 depende da revisão e do sim da Roberta). **2016 2ª aplicação** (pedido da download, 22/12): **1º e 2º dias conferidos e LIBERADA em 22/12** (decisão da Roberta: liberar já, antes da revisão dela; publicar continua dependendo da revisão e do sim). PDFs: `P2_02_AMARELO_CH_CN_2016_REG.pdf`

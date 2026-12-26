@@ -356,8 +356,20 @@
   artigo 2º do Código Civil de 2002, Lei 12.305/2010, pontos corridos desde 2003, fim das incandescentes até 2016,
   bandeiras tarifárias desde 2015, "reduflação"): conferir na revisão. Verificador: 5894 fichas, 0 erro. Manutenção:
   586 pendências depois (igual ao fim do lote 4). **55 de 95.**
-- **Próximo lote exato:** 2012 reaplicação D2, lote 6 (Q141-150), arquivo
-  `scripts/fichas_enem/r2012rea_D2_lote06_Q141_150.py` (modelo: lote 5, parte de Matemática; finais em
+- **2012 reaplicação D2, lote 6 (Q141-150, sem Q146 e Q147), feito em 26/12:**
+  `scripts/fichas_enem/r2012rea_D2_lote06_Q141_150.py`. Descomplica pelo firecrawl (10 créditos, export jsonl) + 1 crédito
+  para o PDF do gabarito do INEP. 8 letras iguais ao gabarito (C D A C C A E A). Contas refeitas (Q141 1740/6 = 290;
+  Q142 22,9/0,109; Q143 Amapá +28,1; Q144 dobra simulada: E de cima-M, N-B, segundo E-R; Q145 4 250; Q148 0,37 x 0,15;
+  Q149 1 - 0,09; Q150 1 205 000 e 43 000). Figuras vistas. **Q146 e Q147 sem ficha:** o gabarito oficial (C e D) contradiz
+  as contas e o Descomplica (D e C); pedido 8 aberto em `correcao.md`, aguardando decisão da Roberta. Atualidades de
+  conhecimento geral, sem busca (OMS e quedas, Pesquisa da Pecuária Municipal do IBGE, tratamento da tuberculose no SUS
+  por 6 meses, dado com faces somando 7, descontos fora do horário de pico, Farmácia Popular para diabetes,
+  classificação indicativa, usos dos números romanos): conferir na revisão. Verificador: 5902 fichas, 0 erro.
+  Manutenção: 586 antes e depois. **63 de 95.**
+- **Pendente nesta prova:** Q146 e Q147, quando a correção marcar "pronto" no pedido 8 (arquivo
+  `r2012rea_D2_lote06b_Q146_147.py`; se o gabarito mudar, explicar ao aluno o que o oficial dizia).
+- **Próximo lote exato:** 2012 reaplicação D2, lote 7 (Q151-160), arquivo
+  `scripts/fichas_enem/r2012rea_D2_lote07_Q151_160.py` (modelo: lote 6; finais em
   `docs/status/listas/descomplica_2012rea_D2.txt`).
 - **Questões com dúvida (2013 reaplicação D1):**
   - Q59: a página do Descomplica diz B no texto e 288/A no dado estruturado; a conta refeita dá B (gabarito).
