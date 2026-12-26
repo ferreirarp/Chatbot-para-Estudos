@@ -574,3 +574,31 @@ Roberta decidiu importar (26/12). Contexto: `docs/status/listas/aplicacoes_2016_
   - Gabarito em PDF: `ler_gabarito` lê o D1 CD1 inglês (90 respostas, sem separação por língua, porque o arquivo só tem
     uma) e o D2 CD7 (91 entradas: há 1 número a mais lido do texto; conferir na etapa 3).
   - Nenhum item da digital aparece em outra prova de 2020: as 185 questões novas conferem com o pedido.
+- **Etapa 3 (26/12): código. PRONTO na parte pedida (tipo, endereços, importação); o extrator ainda NÃO lê a prova digital.**
+  - `extrair_prova_regular.py`: tipo `digital` ("Aplicação digital") em `APLICACOES`; `arquivos()` dá o nome com `_ingles`
+    no D1 digital; `arquivos_espanhol()`/`urls_espanhol()` dão a versão com espanhol (de onde vêm só as questões 1-5 de
+    espanhol). Campo `reaplicacao` da digital: `false` (como Belém).
+  - `comum.py`: D1 CD1 (inglês) e D2 CD7 em `URLS_ATE_2019`; D1 CD1 espanhol em `URLS_ESPANHOL`, com os nomes lidos na
+    página do Inep (etapa 1).
+  - `importar_microdados.py`: as linhas de LC com `TP_VERSAO_DIGITAL` ficam também em `VERSOES_DIGITAIS` (ordem completa
+    de cada versão). No caderno do banco valem a ordem da versão 0 (PDF com inglês) e, da versão 1, só as 5 de
+    espanhol; as comuns do banco seguem a numeração do PDF com inglês. Na escala, cada candidato é lido na ordem da
+    versão da língua dele, sem o bloco "99999". Nome `digital_D*_CD*.json` aceito aqui, em `gerar_banco.py`,
+    `baixar_provas.py`, `empacotar_recortes.py` e `aplicar_edicoes.py`.
+  - **Teste (cópia em rascunho, com cadernos digitais de mentira feitos dos gabaritos em PDF):** D1 95/95 e D2 90/90
+    questões associadas (códigos 691/687 e 699/695); escala da regular conferida em 500 candidatos da digital (LC e CH)
+    e 483 (CN e MT), erro máximo 0,053, nenhum acima de 1 ponto. Descartadas da nota: LC 34 (item 43033, "Anulado pela
+    TRI") e MT 157 (item 14444, anulada).
+  - **Nada mudou nos anos importados:** os 5 arquivos `data/enem/oficial/2020_*.json` e a matriz saíram idênticos byte a
+    byte; só 2020 tem `TP_VERSAO_DIGITAL` (conferido nos ITENS_PROVA de 2019 e 2021-2025; 2009-2018 não conferidos, mas
+    são anteriores à prova digital). `gerar_banco.py` com os scripts novos: a única diferença no banco vem de fichas
+    gravadas por outras sessões depois da última geração (não commitada; restaurado).
+  - Verificador: 585 pendências antes e 585 depois.
+  - **Falta (back, precisa do sim da Roberta antes): o extrator não lê o formato da prova digital.** O PDF é A4
+    (595,9 pt de largura, sem perfil), com **uma questão por página**, 98 páginas, e cabeçalho "Questão 02 - Linguagens,
+    Códigos e suas Tecnologias" em ArialMT sem negrito (o `cabecalhos()` só acha "QUESTÃO" em negrito). Hoje
+    `extrair_prova_regular.py --aplicacao digital` para com "Formato de página desconhecido". Precisa de: perfil novo de
+    página (uma coluna), cabeçalho novo e leitura das questões 1-5 de espanhol no segundo PDF. A download não consegue
+    extrair até isso ser feito.
+  - Gabarito do D2 CD7: `ler_gabarito` lê um "2: A" a mais (fora de 91-180, vindo do texto da página); as 90 de 91-180
+    conferem com o ITENS_PROVA (associação 90/90). Ver na extração se esse número extra atrapalha.

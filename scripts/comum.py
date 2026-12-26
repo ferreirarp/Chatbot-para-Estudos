@@ -81,6 +81,13 @@ URLS_ATE_2019 = {
                               "educacao_basica/enem/gabaritos/2016/GAB_ENEM_2016_DIA_1_02_AMARELO_2.pdf"),
     (2016, "segunda", 2, 7): ("educacao_basica/enem/provas/2016/P2_07_AZUL_LC_MT_2016_REG.pdf",
                               "educacao_basica/enem/gabaritos/2016/GAB_ENEM_2016_DIA_2_07_AZUL_2.pdf"),
+    # 2020 aplicação digital: página do INEP de 2020 lida em 26/12/2026 (sessão back), seção
+    # "Aplicação digital". Cadernos azuis: D1 CD1 (aqui a versão com inglês; espanhol em URLS_ESPANHOL)
+    # e D2 CD7 (um arquivo só). Cores conferidas no gabarito de cada caderno.
+    (2020, "digital", 1, 1): ("enem/provas_e_gabaritos/2020_PV_digital_D1_CD1_ingles.pdf",
+                              "enem/provas_e_gabaritos/2020_GB_digital_D1_CD1_ingles.pdf"),
+    (2020, "digital", 2, 7): ("enem/provas_e_gabaritos/2020_PV_digital_D2_CD7.pdf",
+                              "enem/provas_e_gabaritos/2020_GB_digital_D2_CD7.pdf"),
     (2015, "regular", 1, 1): ("educacao_basica/enem/provas/2015/2015_PV_impresso_D1_CD1.pdf",
                               "educacao_basica/enem/gabaritos/2015/CADERNO_1_AZUL_SABADO.pdf"),
     (2015, "regular", 2, 7): ("educacao_basica/enem/provas/2015/2015_PV_impresso_D2_CD7.pdf",
@@ -121,6 +128,14 @@ URLS_ATE_2019 = {
                                   "educacao_basica/enem/ppl/2019/gabaritos/gabarito_1_dia_caderno_1_azul_2_aplicacao.pdf"),
     (2019, "reaplicacao", 2, 7): ("educacao_basica/enem/provas/2019/2019_PV_reaplicacao_PPL_D2_CD7.pdf",
                                   "educacao_basica/enem/ppl/2019/gabaritos/gabarito_2_dia_caderno_7_azul_2_aplicacao.pdf"),
+}
+
+# Aplicação digital de 2020, 1º dia: o INEP publica a prova e o gabarito em dois arquivos por caderno, um
+# com as questões de inglês e outro com as de espanhol. O de inglês fica em URLS_ATE_2019; o de espanhol,
+# aqui (mesma página e mesma data de leitura). Relativos a BASE_INEP.
+URLS_ESPANHOL = {
+    (2020, "digital", 1, 1): ("enem/provas_e_gabaritos/2020_PV_digital_D1_CD1_espanhol.pdf",
+                              "enem/provas_e_gabaritos/2020_GB_digital_D1_CD1_espanhol.pdf"),
 }
 
 

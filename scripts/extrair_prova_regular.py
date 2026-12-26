@@ -34,7 +34,7 @@ except ImportError:  # pragma: no cover
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from comum import (  # noqa: E402
-    BASE_DOWNLOAD, BASE_INEP, CACHE, RAIZ, URLS_ATE_2019, baixar, contexto_ssl, ler_gabarito, normalizar_resposta,
+    BASE_DOWNLOAD, BASE_INEP, CACHE, RAIZ, URLS_ATE_2019, URLS_ESPANHOL, baixar, contexto_ssl, ler_gabarito, normalizar_resposta,
 )
 from importar_microdados import URL_MICRODADOS, gabarito_dos_itens  # noqa: E402
 import fontes_cff  # noqa: E402,F401  (2021: fontes sem tabela de letras; ver o módulo)
@@ -545,6 +545,9 @@ APLICACOES = {
     "segunda": ("segunda_aplicacao", "2ª aplicação"),
     # 2025: aplicação própria para Belém, Ananindeua e Marituba (outra prova)
     "belem": (None, "Aplicação Belém, Ananindeua e Marituba"),
+    # 2020: aplicação digital (prova feita no computador). No 1º dia o INEP publica dois arquivos por
+    # caderno, um com as questões de inglês e outro com as de espanhol (ver arquivos_espanhol)
+    "digital": ("digital", "Aplicação digital"),
 }
 # Desde 2025 todas as aplicações usam "impresso" e os dias seguem em
 # sequência: regular D1/D2, Belém D3/D4, reaplicação D5/D6.
@@ -559,7 +562,25 @@ def arquivos(ano: int, aplicacao: str, dia: int, caderno: int) -> tuple[str, str
         trecho, d = APLICACOES[aplicacao][0], dia
         if trecho is None:
             sys.exit(f"Aplicação {aplicacao!r} não existe em {ano}.")
-    return f"{ano}_PV_{trecho}_D{d}_CD{caderno}.pdf", f"{ano}_GB_{trecho}_D{d}_CD{caderno}.pdf"
+    # digital, 1º dia: o arquivo principal é o da versão com inglês
+    lingua = "_ingles" if aplicacao == "digital" and dia == 1 else ""
+    return (f"{ano}_PV_{trecho}_D{d}_CD{caderno}{lingua}.pdf",
+            f"{ano}_GB_{trecho}_D{d}_CD{caderno}{lingua}.pdf")
+
+
+def arquivos_espanhol(ano: int, aplicacao: str, dia: int, caderno: int) -> tuple[str, str] | None:
+    """Digital, 1º dia: nomes (prova, gabarito) da versão com espanhol, de onde vêm só as questões 1 a 5
+    de espanhol (as 40 comuns de LC estão nela em outra ordem). Nas outras aplicações: None."""
+    if (ano, aplicacao, dia, caderno) not in URLS_ESPANHOL:
+        return None
+    return tuple(c.rsplit("/", 1)[1] for c in URLS_ESPANHOL[(ano, aplicacao, dia, caderno)])
+
+
+def urls_espanhol(ano: int, aplicacao: str, dia: int, caderno: int) -> tuple[str, str] | None:
+    """Endereços (prova, gabarito) da versão com espanhol; None se não houver (ver arquivos_espanhol)."""
+    if (ano, aplicacao, dia, caderno) not in URLS_ESPANHOL:
+        return None
+    return tuple(BASE_INEP + c for c in URLS_ESPANHOL[(ano, aplicacao, dia, caderno)])
 
 
 def urls(ano: int, aplicacao: str, dia: int, caderno: int) -> tuple[str, str]:
@@ -1486,7 +1507,8 @@ def main() -> None:
     ap.add_argument("--dia", type=int, choices=(1, 2), required=True)
     ap.add_argument("--caderno", type=int, required=True)
     ap.add_argument("--aplicacao", choices=tuple(APLICACOES), default="regular",
-                    help="regular (padrão), reaplicacao (PPL), belem (2025), terceira (2014) ou segunda (2016)")
+                    help="regular (padrão), reaplicacao (PPL), belem (2025), terceira (2014), segunda (2016) "
+                         "ou digital (2020)")
     a = ap.parse_args()
     processar(a.ano, a.dia, a.caderno, a.aplicacao)
 

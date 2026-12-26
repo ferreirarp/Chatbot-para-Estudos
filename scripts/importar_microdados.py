@@ -56,6 +56,12 @@ SIGLA = {
 MATRIZ_ARQ = RAIZ / "data" / "matrizes" / "enem2009.json"
 ORDEM_MATRIZ = ["LC", "MT", "CN", "CH"]  # ordem dos blocos H1–H30 no PDF da matriz
 LINGUA = {"0": "ingles", "1": "espanhol"}
+# Aplicação digital (2020): a prova de LC tem duas versões (TP_VERSAO_DIGITAL 0 = com inglês,
+# 1 = com espanhol), e as 40 questões comuns estão em ordem diferente em cada uma. O caderno do
+# banco é o PDF da versão com inglês; da outra versão entram só as 5 questões de espanhol. Aqui
+# fica a ordem completa de cada versão, para ler as respostas de cada candidato na ordem dele:
+# código da prova -> versão -> linhas do ITENS_PROVA em ordem de posição.
+VERSOES_DIGITAIS: dict[str, dict[str, list[dict]]] = {}
 
 
 # ------------------------------------------------------------ zip remoto
@@ -229,6 +235,23 @@ def pares_theta_nota(sigla: str, codigos: list[str], por_prova: dict, participan
         if cod not in codigos or not nota or not resp or float(nota) <= 0:
             continue
         lingua = LINGUA.get(p.get("TP_LINGUA", "")) if sigla == "LC" else None
+        if cod in VERSOES_DIGITAIS:
+            # digital: o candidato fez a versão da língua dele (0 inglês, 1 espanhol; conferido pelo
+            # TX_GABARITO_LC em 1.710 candidatos). O vetor traz inglês 1-5, espanhol 1-5 ("99999" na
+            # língua não escolhida) e as 40 comuns na ordem da versão dele.
+            versao = p.get("TP_LINGUA", "")
+            linhas = VERSOES_DIGITAIS[cod].get(versao, [])
+            if len(resp) == len(linhas) + 5:
+                resp = resp[:5] + resp[10:] if versao == "0" else resp[5:]
+            if not linhas or len(linhas) != len(resp):
+                continue
+            usar = [(r, resp[i]) for i, r in enumerate(linhas)
+                    if r["IN_ITEM_ABAN"] != "1" and r["TX_GABARITO"] in "ABCDE"]
+            itens = [(float(r["NU_PARAM_A"]), float(r["NU_PARAM_B"]), float(r["NU_PARAM_C"])) for r, _ in usar]
+            pares.append((theta_eap(itens, [x == r["TX_GABARITO"] for r, x in usar]), float(nota)))
+            if len(pares) >= limite:
+                break
+            continue
         linhas = sorted(
             (r for k, r in por_prova[cod].items() if "-" not in k or k.endswith(f"-{lingua}")),
             key=lambda r: int(r["CO_POSICAO"]))
@@ -424,15 +447,24 @@ def importar(ano: int, refazer_escala: bool = False) -> None:
     itens = list(csv.DictReader(itens_csv.open(encoding="latin-1"), delimiter=";"))
     posicoes_por_area(itens, ano)
     por_prova: dict[str, dict[str, dict]] = {}
+    VERSOES_DIGITAIS.clear()
     for r in itens:
+        versao = (r.get("TP_VERSAO_DIGITAL") or "").strip()  # só LC da aplicação digital (2020)
+        if versao:
+            VERSOES_DIGITAIS.setdefault(r["CO_PROVA"], {}).setdefault(versao, []).append(r)
+            if versao != "0" and r.get("TP_LINGUA") not in LINGUA:
+                continue  # comuns da versão com espanhol: no caderno do banco vale a ordem da versão 0
         # 2009 não tem a coluna TP_LINGUA (prova sem língua estrangeira)
         k = r["CO_POSICAO"] + (f"-{LINGUA[r['TP_LINGUA']]}" if r.get("TP_LINGUA") in LINGUA else "")
         por_prova.setdefault(r["CO_PROVA"], {})[k] = r
+    for versoes in VERSOES_DIGITAIS.values():
+        for linhas in versoes.values():
+            linhas.sort(key=lambda r: int(r["CO_POSICAO"]))
 
     # 1ª passagem: associar provas a códigos; 2ª: escala por área; 3ª: gravar.
     associacoes = []
     for arq in sorted((DADOS / str(ano)).glob("*_D*_CD*.json")):
-        if not re.fullmatch(r"(regular|reaplicacao|belem|terceira|segunda)_D\d_CD\d+\.json", arq.name):
+        if not re.fullmatch(r"(regular|reaplicacao|belem|terceira|segunda|digital)_D\d_CD\d+\.json", arq.name):
             continue  # textos-base e outros arquivos auxiliares
         questoes = json.loads(arq.read_text(encoding="utf-8"))
         associacoes.append((arq, questoes, associar(arq, questoes, por_prova)))
@@ -552,7 +584,8 @@ def conferir_divergencias(associacoes, por_prova, participantes) -> None:
                 + sorted((c for c in chaves if "-" not in c), key=int)
             i = ordem.index(k)
             votos = Counter(p[f"TX_GABARITO_{sigla}"][i] for p in participantes
-                            if p.get(f"CO_PROVA_{sigla}") == cod and len(p.get(f"TX_GABARITO_{sigla}") or "") == len(ordem))
+                            if p.get(f"CO_PROVA_{sigla}") == cod and len(p.get(f"TX_GABARITO_{sigla}") or "") == len(ordem)
+                            and (cod not in VERSOES_DIGITAIS or p.get("TP_LINGUA") == "0"))
             if votos and votos.most_common(1)[0][0] == q["gabarito"]:
                 print(f"  {arq.stem} {k}: o vetor de gabarito dos candidatos ({sum(votos.values())}) confirma "
                       f"{q['gabarito']}; o {DIVERGENCIAS[(arq.stem, k)]} do ITENS_PROVA é erro do arquivo de itens")
