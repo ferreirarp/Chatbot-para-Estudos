@@ -210,7 +210,18 @@
   9050, OMS 60 min de atividade física, salário com comissão, escalas de revezamento, Arquimedes, GLP com propano,
   vitrais de Chartres): conferir na revisão, sobretudo o recorde do gelo em 2012.
   Verificador: 5729 fichas, 0 erro; manutenção 585 antes e depois.
-- **Próximo lote exato:** 2012 regular D2, lote 8 (Q161-170), arquivo `scripts/fichas_enem/r2012reg_D2_lote08_Q161_170.py`.
+- **2012 regular D2, lote 8 (Q161-170), feito em 26/12:** `scripts/fichas_enem/r2012reg_D2_lote08_Q161_170.py`. As 10
+  páginas do Descomplica abertas no firecrawl (10 créditos). Letras do gabarito oficial: C A B A C B D B E D.
+  **Q165: primeira divergência do Descomplica** (a página diz E; o oficial é C). O comentário da própria página
+  (A → centro da base → M, meio de BC → C) descreve a figura C, e a conta refeita aqui também dá C: a ficha segue o
+  oficial. O link do Descomplica continua nos recursos da Q165 e mostra a letra E: **decidir na revisão** se fica.
+  As outras 9 letras batem. Contas refeitas. Figuras (ações, tabela dos investidores, gráfico do SAC, pirâmide e as
+  5 alternativas, tabela de notas e as 5 matrizes, 5 gráficos do chuveiro) vistas e descritas. A palavra "mediana"
+  aparece só no nome oficial do tópico de estatística ("medidas de tendência central..."), não como nível.
+  Atualidades de conhecimento geral, sem busca (protocolo do SAC, B3, indicadores de atendimento, dose pela massa,
+  plantas como projeção, oferta e procura, tíquetes, área corporal na quimioterapia, planilhas, chuveiro): conferir
+  na revisão. Verificador: 5739 fichas, 0 erro; manutenção 585 antes e depois.
+- **Próximo lote exato:** 2012 regular D2, lote 9 (Q171-180), arquivo `scripts/fichas_enem/r2012reg_D2_lote09_Q171_180.py`.
 - **Questões com dúvida (2013 reaplicação D1):**
   - Q59: a página do Descomplica diz B no texto e 288/A no dado estruturado; a conta refeita dá B (gabarito).
   - Q79: página de resolução não achada em duas buscas; ficha sem link de resolução, resposta refeita (E).
