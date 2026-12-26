@@ -1,0 +1,236 @@
+#!/usr/bin/env python3
+"""ENEM 2012, aplicação regular, 2º dia (caderno 7, azul): fichas das questões 121 a 130 (Linguagens)."""
+from base import cl, mc, salvar
+from r2012reg_D2_comum import POR, PROVA, fontes, prof, recs, recsp, registrar
+
+# Páginas do Descomplica abertas no firecrawl em 26/12/2026 (endereços da lista docs/status/listas/descomplica_2012_D2.txt).
+# Em todas as 10, a frase "A resposta correta da questão N do segundo dia do Enem 2012 ... é a alternativa X"
+# traz o número certo da questão e a letra do gabarito oficial.
+registrar("121", "o-quadro-les-demoiselles-davignon-1907-de-pablo-picasso-representa-o-rompimento-com-estetica/")
+registrar("122", "capa-lp-os-mutantes-de-1968-ilustra-o-movimento-da-contracultura-o-desafio-tradicao-nessa/")
+registrar("123", "sou-feliz-pelos-amigos-que-tenho-um-deles-muito-sofre-pelo-meu-descuido-com-o-vernaculo-por-alguns/")
+registrar("124", "desde-dezoito-anos-que-o-tal-patriotismo-lhe-absorvia-e-por-ele-fizera-tolice-de-estudar/")
+registrar("125", "marcha-galopante-das-tecnologias-teve-por-primeiro-resultado-multiplicar-em-enormes-proporcoes/")
+registrar("126", "logia-e-mitologia-meu-coracao-de-mil-e-novecentos-e-setenta-e-dois-ja-nao-palpita-fagueiro-sabe-que/")
+registrar("127", "desabafo-desculpem-mas-nao-da-pra-fazer-uma-cronicazinha-divertida-hoje-simplesmente-nao-da/")
+registrar("128", "entrevista-com-marcos-bagno-pode-parecer-inacreditavel-mas-muitas-das-prescricoes-da-pedagogia/")
+registrar("129", "o-lexico-e-cultura-potencialmente-todas-linguas-de-todos-os-tempos-podem-candidatar-se/")
+registrar("130", "substituicao-haver-por-ter-em-construcoes-existenciais-no-portugues-brasil-corresponde/")
+
+ARTES = "Artes"
+PRT = "Produção e recepção de textos artísticos"
+LIT = "Estudo do texto literário"
+REPR = "representação literária: natureza, função, organização e estrutura do texto literário"
+PROC = "produção literária e processo social"
+ARG = "Estudo do texto argumentativo, seus gêneros e recursos linguísticos"
+ALP = "Estudo dos aspectos linguísticos da língua portuguesa"
+CONTEXTO = ("uso dos recursos linguísticos em relação ao contexto em que o texto é constituído: elementos de referência "
+            "pessoal, temporal, espacial, registro linguístico, grau de formalidade, seleção lexical, tempos e modos verbais")
+FUN = "Funções da linguagem e comunicação (complemento)"
+DIG = "Estudo dos gêneros digitais"
+GRA = "Gramática da língua portuguesa (complemento)"
+
+F = {
+    "121": mc(
+        "Reprodução do quadro *Les Demoiselles d'Avignon* (1907), de Pablo Picasso. Mostra cinco mulheres nuas, de corpos e rostos formados por **planos angulosos e recortados**, como se fossem pedaços de vidro; dois rostos, à direita, lembram máscaras africanas. O fundo também é feito de formas geométricas, e embaixo há uma pequena natureza-morta com frutas.\n\nA pergunta: o quadro marca o rompimento com a estética clássica. Que característica define essa nova tendência?",
+        "Na arte clássica, o corpo é mostrado com volume, proporção e perspectiva, como se o quadro fosse uma janela. Picasso **quebra as figuras em planos irregulares**, que se cruzam e mostram o corpo de vários pontos de vista ao mesmo tempo. Esse é o começo do **Cubismo**. Resposta **A**.",
+        {"B": "A mulher já era tema central da pintura clássica; o tema não é a novidade.",
+         "C": "Cenas com vários modelos também existiam antes; a ruptura está na forma.",
+         "D": "O contraste entre claro e escuro é um recurso antigo, típico do Barroco.",
+         "E": "O nu feminino é um tema tradicional da arte desde a Antiguidade."},
+        "Compare as mulheres do quadro com uma pintura renascentista. O que mudou: o tema ou o jeito de desenhar os corpos?",
+        recs("121"),
+        [cl(ARTES, PRT, "Artes Visuais", "Picasso e o início do Cubismo"),
+         cl(ARTES, PRT, "Conteúdos estruturantes das linguagens artísticas", "Forma, plano e perspectiva")],
+        prof("121",
+             "reconhecer a fragmentação das figuras em planos irregulares como marca da ruptura cubista.",
+             "a imagem mostra com clareza os corpos recortados em formas geométricas.",
+             "B, C e E descrevem elementos que estão no quadro; o aluno precisa ver que eles não são novidade.",
+             "A H13 pede analisar as diversas produções artísticas como meio de explicar diferentes culturas, padrões de beleza e preconceitos; aqui o passo decisivo é perceber que o quadro rompe com o padrão clássico de representar o corpo."),
+        "Mostre o quadro ao lado de *O nascimento de Vênus*, de Botticelli, e peça que os alunos listem as diferenças na forma de desenhar os corpos.",
+        "*Les Demoiselles d'Avignon* está no Museu de Arte Moderna de Nova York (MoMA).",
+        recsp("121"),
+        fontes("121")),
+    "122": mc(
+        "Capa do primeiro LP da banda Os Mutantes (1968). Em preto e branco, mostra os três integrantes num cenário que parece um palácio antigo e decadente: um rapaz em pé com capa preta e gravata de bolinhas, uma moça de cabelos longos e outro rapaz em camisa estampada. O nome da banda aparece em letras irregulares, de traço livre.\n\nA pergunta: a capa ilustra a contracultura. Como essa criação musical desafiava a tradição?",
+        "Os Mutantes, ligados ao **Tropicalismo**, misturavam rock, guitarra elétrica e efeitos de estúdio com ritmos brasileiros e com referências à música erudita. A capa, com figurino e cenário estranhos, mostra esse espírito de mistura e provocação. O desafio à tradição estava nas **sonoridades experimentais** e na **mistura de elementos populares e eruditos**. Resposta **C**.",
+        {"A": "A banda era conhecida pelo humor e pela irreverência, e não por letras amargas.",
+         "B": "Ritmos nordestinos não eram a base dos arranjos da banda.",
+         "D": "As letras não tratavam de situações domésticas ligadas à tradição.",
+         "E": "A banda incorporava influências estrangeiras, como o rock, em vez de se opor a elas."},
+        "O que significa \"contracultura\"? Uma banda que desafia a tradição faria uma música comportada ou uma música que mistura e experimenta?",
+        recs("122"),
+        [cl(ARTES, PRT, "Música", "Os Mutantes e o Tropicalismo"),
+         cl(ARTES, PRT, "Artes Visuais", "Capa de disco e contracultura")],
+        prof("122",
+             "relacionar a capa dos Mutantes à proposta de experimentação e mistura de referências da contracultura.",
+             "a ideia de \"desafio à tradição\" combina com experimentação.",
+             "o aluno precisa saber um pouco sobre o Tropicalismo, já que a capa sozinha não mostra a música.",
+             "A H14 pede reconhecer o valor da diversidade artística e das inter-relações de elementos que se apresentam nas manifestações de vários grupos sociais; aqui o passo decisivo é ver a mistura de popular e erudito como marca da banda."),
+        "Toque \"Panis et circenses\", dos Mutantes, e peça que os alunos identifiquem os sons inesperados (ruídos, mudanças de ritmo, trechos que lembram música clássica).",
+        "Rita Lee, integrante dos Mutantes, morreu em 2023.",
+        recsp("122"),
+        fontes("122")),
+    "123": mc(
+        "Crônica de Rubem Alves (*Mais badulaques*). Um amigo sempre lhe manda cartas corrigindo seus erros de gramática. Certa vez, o autor escreveu \"varreção\", como ouvia dos mineiros, e o amigo mandou um xerox do dicionário mostrando que o certo é \"varrição\". O autor admite: \"ele está certo\", e acrescenta que, num vestibular, o erro poderia reprová-lo. Mas diz que os mineiros da roça vão rir dele se falar \"varrição\", porque \"para eles não é o dicionário que faz a língua. É o povo\". E reclama que o amigo nunca comenta se o texto é bonito: \"Toma a minha sopa [...] mas reclama sempre que o prato está rachado.\"\n\nA pergunta: depois de receber a correção do amigo, o que o autor reconhece?",
+        "O autor aceita a correção (\"ele está certo\") e lembra que, numa situação formal como o **vestibular**, o erro teria consequências. Ao mesmo tempo, defende que na fala dos mineiros \"varreção\" é o que se usa. Ou seja, ele reconhece que a **norma padrão é necessária nas situações formais de escrita**, sem negar a fala popular. Resposta **B**.",
+        {"A": "O autor critica justamente quem só olha a forma (\"o prato rachado\") e esquece o conteúdo (\"a sopa\").",
+         "C": "O autor não diz que a norma culta é obrigatória para a comunicação funcionar; os mineiros se entendem com \"varreção\".",
+         "D": "Para o autor, quem faz a língua é o povo; ele não liga a norma culta à identidade cultural.",
+         "E": "O dicionário não serve de guia nos contextos informais: com os mineiros, mostrar o xerox não adiantaria."},
+        "Em que situação o autor diz que o erro poderia prejudicá-lo? E com os mineiros, a palavra do dicionário funcionaria?",
+        recs("123"),
+        [cl(POR, ALP, CONTEXTO, "Norma padrão e variedade popular"),
+         cl(POR, LIT, REPR, "Crônica e reflexão sobre a língua")],
+        prof("123",
+             "reconhecer que o autor admite a necessidade da norma padrão em situações formais de escrita.",
+             "a menção ao vestibular indica a situação formal.",
+             "o texto defende a fala popular e, ao mesmo tempo, aceita a correção; o aluno precisa equilibrar as duas ideias, e C e D atraem por parecerem próximas de B.",
+             "A H27 pede reconhecer os usos da norma padrão da língua portuguesa nas diferentes situações de comunicação; aqui o passo decisivo é ligar a norma padrão à situação formal (o vestibular), e não a todos os usos."),
+        "Peça que os alunos listem palavras que falam em casa de um jeito e escreveriam numa prova de outro, e discutam quando cada forma é a mais adequada.",
+        "Rubem Alves (1933-2014), escritor e educador mineiro, escreveu muitas crônicas sobre escola e aprendizagem.",
+        recsp("123"),
+        fontes("123")),
+    "124": mc(
+        "Trecho de *Triste fim de Policarpo Quaresma* (1911), de Lima Barreto. Preso, Policarpo reflete sobre sua vida de patriota. Diz que estudou \"inutilidades\" (rios, heróis do Brasil) e que nada disso o fez feliz. Sua defesa do **tupi** como língua oficial trouxe riso e escárnio e o levou ao hospício. A **agricultura** fracassou: \"as terras não eram ferazes\" (férteis) como diziam os livros. Na guerra, viu que a \"doçura de nossa gente\" não existia: o povo combatia como feras e matava prisioneiros. Conclui: \"A pátria que quisera ter era um mito; um fantasma criado por ele no silêncio de seu gabinete.\"\n\nA pergunta: o que a reação do personagem revela?",
+        "Policarpo construiu uma ideia de Brasil a partir de **mitos**: a língua \"pura\" (o tupi), o solo rico, o povo cordial. Cada um deles caiu diante da realidade, e o resultado foi **uma série de decepções**. O próprio texto diz que a pátria era \"um mito\". A construção de uma pátria com elementos míticos leva à **frustração**. Resposta **C**.",
+        {"A": "O personagem diz que os estudos não lhe deram nada; não houve visão mais ampla.",
+         "B": "O texto mostra decepção, e não um ideal de prosperidade encontrado na República.",
+         "D": "O riso foi só uma das decepções; e o gabinete é onde ele criou o mito, e não onde se refugia.",
+         "E": "A fertilidade da terra é justamente uma das crenças que se mostram falsas."},
+        "O texto cita três iniciativas de Policarpo (tupi, agricultura, guerra). O que aconteceu com cada uma? Que palavra resume o resultado?",
+        recs("124"),
+        [cl(POR, LIT, PROC, "Pré-Modernismo e crítica ao nacionalismo ufanista"),
+         cl(POR, LIT, REPR, "Policarpo Quaresma e o mito da pátria")],
+        prof("124",
+             "reconhecer que as decepções de Policarpo revelam a frustração de um patriotismo baseado em mitos.",
+             "o trecho termina com a frase \"A pátria que quisera ter era um mito\".",
+             "o aluno precisa ligar os três episódios (tupi, agricultura, guerra) aos três mitos da alternativa C: pureza linguística, riqueza do solo e cordialidade do povo.",
+             "A H15 pede estabelecer relações entre o texto literário e o momento de sua produção; aqui o passo decisivo é ver no romance uma crítica ao nacionalismo ufanista do início da República."),
+        "Leia com a turma trechos da \"Canção do exílio\" e de *Por que me ufano do meu país*, de Afonso Celso, e compare com a desilusão de Policarpo.",
+        "Lima Barreto é o autor homenageado da Festa Literária Internacional de Paraty (Flip) de 2017.",
+        recsp("124"),
+        fontes("124")),
+    "125": mc(
+        "Trecho de *Informação hoje*, de Bernard Voyenne (1975). O autor diz que as novas tecnologias multiplicaram a quantidade de notícias. Os profissionais acham que isso é bom para o público, mas os leitores, mesmo com \"bulimia\" (fome excessiva) de informação, não ficam satisfeitos e acabam frustrados, ou se refugiam na recusa de qualquer informação. \"O verdadeiro problema das sociedades pós-industriais não é a penúria, mas a abundância\": há uma desarmonia entre uma oferta incoerente e uma demanda que exige escolha muito rápida. Por isso, os meios de informação devem selecionar, pois o homem \"apressado, estressado, desorientado\" busca um resumo do que importa.\n\nA pergunta: por que a relação entre necessidades e oferta de informação é desarmônica?",
+        "O texto diz que a oferta não é exatamente excessiva, mas **incoerente**, e que as pessoas, apressadas, precisam escolher e absorver tudo **muito rápido**. A desarmonia está nesse desencontro: muita informação desorganizada para **pouco tempo de digerir**. Resposta **D**.",
+        {"A": "A seleção pelo jornalista é a solução que o autor propõe, e não a causa da desarmonia.",
+         "B": "O texto fala de excesso de informação, e não de falta.",
+         "C": "A abundância aparece, mas o texto diz que a liberdade de escolha nunca se realizou de fato.",
+         "E": "O texto não fala de falta de controle no uso dos meios de informação."},
+        "O texto diz que a oferta é \"não excessiva, mas incoerente\". E como estão as pessoas que recebem essa informação: com tempo ou apressadas?",
+        recs("125"),
+        [cl(POR, DIG, "a função social das novas tecnologias", "Excesso de informação"),
+         cl(POR, ARG, "formas de apresentação de diferentes pontos de vista", "Tese e argumentos sobre a abundância de informação")],
+        prof("125",
+             "identificar a causa da desarmonia: oferta incoerente diante do pouco tempo para absorver a informação.",
+             "o texto usa a palavra \"desarmonia\" e explica logo depois.",
+             "C retoma uma frase do texto (\"o problema é a abundância\"), mas acrescenta \"liberdade de escolha\", que o autor diz nunca ter existido.",
+             "A H28 pede reconhecer a função e o impacto social das diferentes tecnologias da comunicação e informação; aqui o passo decisivo é perceber o impacto do excesso de notícias sobre o leitor apressado."),
+        "Peça que os alunos contem quantas notificações recebem em uma hora e discutam: quantas delas eles realmente leram e lembraram?",
+        "O texto é de 1975, antes da internet; a discussão sobre excesso de informação ficou ainda mais forte com as redes sociais.",
+        recsp("125"),
+        fontes("125")),
+    "126": mc(
+        "Poema \"Logia e mitologia\", de Cacaso, escrito em 1972, durante a ditadura militar: \"Meu coração / de mil e novecentos e setenta e dois / já não palpita fagueiro / sabe que há morcegos de pesadas olheiras / que há cabras malignas que há / cardumes de hienas infiltradas / no vão da unha na alma / um porco belicoso de radar / e que sangra e ri / e que sangra e ri / a vida anoitece provisória / centuriões sentinelas / do Oiapoque ao Chuí.\"\n\nA pergunta: o que é correto afirmar sobre o poema nesse contexto?",
+        "Os animais do poema (morcegos, cabras malignas, hienas \"infiltradas\", um porco \"belicoso de radar\") são **alegorias** dos agentes da repressão: vigiam, espionam e ameaçam. \"Centuriões sentinelas do Oiapoque ao Chuí\" mostra a vigilância em **todo o país**, e \"a vida anoitece provisória\" mostra a insegurança. São imagens de **forte impacto** para caracterizar o **momento de opressão**. Resposta **D**.",
+        {"A": "As metáforas têm sentido claro no contexto: representam a repressão.",
+         "B": "Morcegos, cabras e hienas são ameaçadores (\"malignas\", \"infiltradas\"); representam os opressores, e não as vítimas.",
+         "C": "O porco é \"belicoso de radar\": vigia e ataca. Representa a repressão, e não a resistência.",
+         "E": "Centuriões e sentinelas vigiam o país inteiro; não há paz social, e sim controle."},
+        "Os animais do poema parecem amigos ou ameaças? O que fazem \"hienas infiltradas\" e um porco \"de radar\"? Quem fazia isso em 1972?",
+        recs("126"),
+        [cl(POR, LIT, PROC, "Poesia marginal e ditadura militar"),
+         cl(POR, LIT, REPR, "Alegoria e metáfora")],
+        prof("126",
+             "reconhecer que os animais do poema são alegorias da opressão do regime militar.",
+             "o ano de 1972 aparece no próprio poema e o enunciado lembra o conflito histórico.",
+             "o aluno precisa interpretar cada imagem; B e C invertem quem é opressor e quem é vítima.",
+             "A H15 pede estabelecer relações entre o texto literário e o momento de sua produção, situando aspectos do contexto histórico, social e político; aqui o passo decisivo é ligar as imagens do poema à vigilância e à repressão da ditadura."),
+        "Divida a turma em grupos, dê a cada um uma imagem do poema (morcegos, hienas, porco de radar, centuriões) e peça que expliquem o que ela representa na ditadura.",
+        "Cacaso (Antônio Carlos de Brito, 1944-1987) foi um dos nomes da chamada poesia marginal dos anos 1970.",
+        recsp("126"),
+        fontes("126")),
+    "127": mc(
+        "Trecho da crônica \"Desabafo\", de J. E. Carneiro (*Veja*, 2002): \"Desculpem-me, mas não dá pra fazer uma cronicazinha divertida hoje. Simplesmente não dá. Não tem como disfarçar: esta é uma típica manhã de segunda-feira. A começar pela luz acesa da sala que esqueci ontem à noite. Seis recados para serem respondidos na secretária eletrônica. Recados chatos. Contas para pagar que venceram ontem. Estou nervoso. Estou zangado.\"\n\nA pergunta: por que a função da linguagem predominante é a emotiva?",
+        "Na **função emotiva**, o centro do texto é o **próprio emissor**: seus sentimentos e opiniões. O cronista fala na primeira pessoa (\"esqueci\", \"estou nervoso\", \"estou zangado\") e mostra seu estado de espírito, que pesa mais do que os fatos contados. A **atitude do enunciador se sobrepõe** ao que é dito. Resposta **B**.",
+        {"A": "Foco no próprio código é a função metalinguística.",
+         "C": "Foco no interlocutor é a função apelativa (conativa).",
+         "D": "Foco no referente, nos fatos, é a função referencial.",
+         "E": "Manter o canal de comunicação é a função fática."},
+        "Quem é o centro do texto: o leitor, os fatos ou o próprio cronista? Que verbos mostram isso?",
+        recs("127"),
+        [cl(POR, FUN, "Funções da linguagem", "Função emotiva"),
+         cl(POR, LIT, REPR, "Crônica em primeira pessoa")],
+        prof("127",
+             "relacionar a função emotiva ao foco no emissor e em seus sentimentos.",
+             "as frases \"Estou nervoso. Estou zangado.\" deixam claro o foco no emissor.",
+             "as alternativas descrevem as funções sem nomeá-las; o aluno precisa saber a definição de cada uma (A metalinguística, C apelativa, D referencial, E fática).",
+             "A H19 pede analisar a função da linguagem predominante nos textos em situações específicas de interlocução; aqui o passo decisivo é reconhecer a definição técnica da função emotiva."),
+        "Monte com a turma um quadro com as seis funções da linguagem e o elemento em foco em cada uma, e peça que os alunos tragam um exemplo de cada.",
+        "As seis funções da linguagem foram propostas pelo linguista russo Roman Jakobson em 1960.",
+        recsp("127"),
+        fontes("127")),
+    "128": mc(
+        "Entrevista com o linguista Marcos Bagno. Ele diz que muitas regras ensinadas na escola se baseiam no uso dos escritores portugueses do século XIX. Por exemplo, condena-se \"hoje tem feijoada\" (\"ter\" no lugar de \"haver\") porque os portugueses deixaram de usar \"ter\" assim, mas há registros medievais desse uso, que brasileiros e africanos herdaram. Para ele, \"temos uma língua própria, mas ainda somos obrigados a seguir uma gramática normativa de outra língua\", e não faz sentido rejeitar a língua de 190 milhões de brasileiros.\n\nA pergunta: o autor defende formas coloquiais, mas usa a norma padrão em todo o texto. Como isso se explica?",
+        "Bagno defende que os usos brasileiros sejam aceitos, mas não diz que a norma padrão deve ser abandonada em qualquer situação. Numa **entrevista publicada**, que é uma situação **formal e pública**, ele usa a norma padrão porque ela é a adequada ao gênero. Ele **adapta a linguagem à situação comunicativa**. Resposta **A**.",
+        {"B": "O autor apresenta exemplos e registros históricos para sustentar seus argumentos.",
+         "C": "O autor não separa os falantes por escolaridade; ele fala dos usos de todos os brasileiros.",
+         "D": "Ele não diz que é obrigado a usar a gramática portuguesa no seu dia a dia.",
+         "E": "Ele usa o número de falantes como argumento a favor do português brasileiro, e não como insuficiente."},
+        "Uma entrevista publicada é uma situação formal ou informal? Defender as formas coloquiais significa usá-las em qualquer lugar?",
+        recs("128"),
+        [cl(POR, ALP, CONTEXTO, "Adequação da linguagem ao gênero"),
+         cl(POR, ARG, "formas de apresentação de diferentes pontos de vista", "Entrevista e defesa do português brasileiro")],
+        prof("128",
+             "explicar o uso da norma padrão pela adequação ao gênero entrevista.",
+             "a ideia de adequar a linguagem à situação é muito trabalhada na escola.",
+             "o aluno pode achar contraditório defender o coloquial escrevendo na norma padrão; precisa entender que defender a variação inclui saber escolher a forma adequada.",
+             "A H27 pede reconhecer os usos da norma padrão da língua portuguesa nas diferentes situações de comunicação; aqui o passo decisivo é ver que a entrevista publicada pede a norma padrão."),
+        "Peça que os alunos escrevam a mesma ideia em dois registros: numa mensagem para um amigo e numa carta para a direção da escola.",
+        "Marcos Bagno é autor de *Preconceito linguístico*, livro muito usado na formação de professores.",
+        recsp("128"),
+        fontes("128")),
+    "129": mc(
+        "Texto \"O léxico e a cultura\", de Paulo Bearzoti Filho. Ele diz que, segundo a linguística do século XX, não existem línguas mais primitivas ou mais desenvolvidas: em teoria, qualquer língua pode expressar qualquer conteúdo. Na prática, porém, uma língua com pouca tradição escrita (como as línguas indígenas brasileiras) ou extinta (como o latim) não teria, de uma hora para outra, **vocabulário** para falar de física quântica ou biologia molecular. Esse vocabulário pode ser criado, por empréstimos ou por palavras novas, mas isso leva tempo e esforço.\n\nA pergunta: que dinâmica das línguas o texto enfatiza?",
+        "O texto afirma que todas as línguas são iguais em capacidade, mas que o **vocabulário** de cada uma depende da **história e da cultura** de quem a fala. Uma língua só tem palavras para física quântica se sua comunidade precisou delas. As **diferenças estão no léxico** e se ligam à cultura dos falantes. Resposta **D**.",
+        {"A": "O texto diz o contrário: todas as línguas podem expressar qualquer conteúdo.",
+         "B": "O texto afirma que não há línguas limitadas; a falta de palavras é só prática e pode ser resolvida.",
+         "C": "O texto nega que haja línguas gramaticalmente mais pobres.",
+         "E": "O texto não dá mais importância às línguas atuais; diz que todas são iguais em potencial."},
+        "O texto diz que existem línguas melhores que outras? Se não, onde estão as diferenças entre elas?",
+        recs("129"),
+        [cl(POR, ALP, CONTEXTO, "Léxico e cultura"),
+         cl(POR, GRA, "Semântica e sentido das palavras", "Empréstimos e criação de palavras")],
+        prof("129",
+             "reconhecer que o texto liga as diferenças entre as línguas ao vocabulário e à cultura dos falantes.",
+             "o título \"O léxico e a cultura\" antecipa a resposta.",
+             "B e C atraem quem lê só o exemplo das línguas indígenas; o aluno precisa ver que o texto nega a ideia de língua inferior.",
+             "A H23 pede inferir em um texto quais são os objetivos de seu produtor e quem é seu público alvo, pela análise dos procedimentos argumentativos utilizados; aqui o passo decisivo é perceber que os exemplos servem para combater a ideia de línguas superiores."),
+        "Peça que os alunos listem palavras do português vindas do tupi (como \"abacaxi\" e \"mandioca\") e do inglês (como \"mouse\" e \"site\") e discutam por que cada grupo entrou na língua.",
+        "Segundo o Censo de 2010 do IBGE, são faladas no Brasil cerca de 274 línguas indígenas.",
+        recsp("129"),
+        fontes("129")),
+    "130": mc(
+        "Trecho de um artigo da linguista Dinah Callou. Ela explica que a troca de \"haver\" por \"ter\" em frases como \"tem muita gente aqui\" (o \"ter existencial\") é um dos processos mais típicos da história do português. Já no século XVI há registros, embora raros, desse uso. E conclui: \"Como se vê, nada é categórico e **um purismo estreito só revela um conhecimento deficiente da língua**.\" Depois, faz perguntas: pode existir uma norma única? É válido confundir a norma com a própria língua e julgar outros usos e, através deles, os usuários?\n\nA pergunta: o que a troca de \"haver\" por \"ter\" evidencia, segundo a autora?",
+        "A autora mostra que o \"ter existencial\" tem uma longa história na língua e não é um simples erro. Quem o condena por **purismo** (a ideia de que só uma forma é certa) mostra que **não conhece bem a história e o funcionamento da língua**. O comportamento purista **atrapalha a compreensão** de como a língua se formou. Resposta **E**.",
+        {"A": "A autora usa a pesquisa histórica justamente para discutir a norma; não diz que ela é dispensável.",
+         "B": "O texto diz que os estudos clássicos de sintaxe histórica nem mencionavam o \"ter existencial\".",
+         "C": "A autora critica a avaliação hierarquizante dos usos; não a defende.",
+         "D": "A autora questiona a ideia de uma norma única."},
+        "Leia a frase \"um purismo estreito só revela um conhecimento deficiente da língua\". A autora está a favor ou contra o purismo?",
+        recs("130"),
+        [cl(POR, ALP, CONTEXTO, "Mudança linguística: ter e haver"),
+         cl(POR, ARG, "formas de apresentação de diferentes pontos de vista", "Crítica ao purismo linguístico")],
+        prof("130",
+             "identificar a crítica da autora ao purismo linguístico.",
+             "a frase sobre o purismo estreito resume a ideia do texto.",
+             "o texto é acadêmico, com nomes de estudiosos e termos técnicos; o aluno precisa encontrar a conclusão no meio das referências.",
+             "A H22 pede relacionar, em diferentes textos, opiniões, temas, assuntos e recursos linguísticos; aqui o passo decisivo é reconhecer a opinião da autora a partir dos dados históricos que ela apresenta."),
+        "Junte esta questão à da entrevista de Marcos Bagno (Q128), que trata do mesmo assunto, e peça que os alunos comparem os argumentos dos dois autores.",
+        "Muitas gramáticas atuais já registram o uso de \"ter\" no sentido de \"existir\" como próprio da fala brasileira.",
+        recsp("130"),
+        fontes("130")),
+}
+
+salvar(PROVA, F)

@@ -176,7 +176,15 @@
   Verissimo 1936-2025, divórcio em cartório desde 2007, agendamento de e-mail nos serviços atuais): conferir na
   revisão, sobretudo a restauração do quadro de Rafael e a data de morte de Verissimo.
   Verificador: 5689 fichas, 0 erro; manutenção 585 antes e depois.
-- **Próximo lote exato:** 2012 regular D2, lote 4 (Q121-130), arquivo `scripts/fichas_enem/r2012reg_D2_lote04_Q121_130.py`.
+- **2012 regular D2, lote 4 (Q121-130), feito em 26/12:** `scripts/fichas_enem/r2012reg_D2_lote04_Q121_130.py`. As 10
+  páginas do Descomplica abertas no firecrawl (10 créditos); número e letra iguais ao gabarito (A C B C D D B A D E).
+  Sem `sem_letra`. Figuras (quadro de Picasso, capa dos Mutantes) vistas e descritas no enunciado. Atualidades de
+  conhecimento geral, sem busca (quadro de Picasso no MoMA, Rita Lee morta em 2023, Rubem Alves 1933-2014, Lima Barreto
+  homenageado da Flip 2017, Cacaso 1944-1987, Jakobson e as funções em 1960, Bagno e *Preconceito linguístico*, 274
+  línguas indígenas no Censo 2010, gramáticas e o ter existencial): conferir na revisão, sobretudo a Flip 2017 e as 274
+  línguas.
+  Verificador: 5699 fichas, 0 erro; manutenção 585 antes e depois.
+- **Próximo lote exato:** 2012 regular D2, lote 5 (Q131-140), arquivo `scripts/fichas_enem/r2012reg_D2_lote05_Q131_140.py`.
 - **Questões com dúvida (2013 reaplicação D1):**
   - Q59: a página do Descomplica diz B no texto e 288/A no dado estruturado; a conta refeita dá B (gabarito).
   - Q79: página de resolução não achada em duas buscas; ficha sem link de resolução, resposta refeita (E).
