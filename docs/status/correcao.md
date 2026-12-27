@@ -9,8 +9,7 @@
 **27/12: 2020 digital conferida (185 questões, D1 CD1 e D2 CD7), consertada, reconferida e liberada.** Gabarito
 185/185. As 48 com defeito ou quebra foram consertadas por script e reconferidas com o PDF. Lista:
 `docs/status/listas/correcao_2020_digital.md`.
-**Próximo passo exato:** pedir a decisão da Roberta sobre liberar; avisar que 132 questões de Matemática de outras provas
-mudam de nível de dificuldade ao liberar (a escala é calculada com todas as provas liberadas).
+**Próximo passo da 2020 digital:** fichas de comentário (sessão de fichas), quando a Roberta pedir.
 **FEITO 22/12:** 2010 reconferido inteiro (4 cadernos; não liberado); 2016 2ª apl. conferida (D1+D2) e **liberada**
 (decisão da Roberta); pedidos 5 e 6 (2014 3ª apl. Q148 gab. E; Q052 "AlI₃"). Nada publicado. Verificador: 585.
 **RECONFERIDO 22/12 (depois da back):** gabarito em verde e as 10 questões da linha que virou figura (2010 e 2016 2ª
