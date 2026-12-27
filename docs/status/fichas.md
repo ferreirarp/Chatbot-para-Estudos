@@ -424,8 +424,14 @@
   ácida; aplicativos e trabalho flexível; voto secreto em 1932; MST fundado em 1984; voto do analfabeto em 1985;
   tortura inafiançável na Constituição de 1988): conferir na revisão. Verificador: 5946 fichas, 0 erro. Manutenção:
   586 antes e depois. **20 de 90.**
-- **Próximo lote exato:** 2011 regular D1, lote 3 (Q21-30), arquivo `scripts/fichas_enem/r2011reg_D1_lote03_Q021_030.py`
-  (modelo: lote 2; finais em `docs/status/listas/descomplica_2011_D1.txt`).
+- **2011 regular D1, lote 3 (Q21-30), feito em 27/12:** `scripts/fichas_enem/r2011reg_D1_lote03_Q021_030.py`. As 10
+  páginas do Descomplica abertas num lote do firecrawl (10 créditos, export jsonl); em todas, número e letra iguais ao
+  gabarito (B C A C E D C D C B). Atualidades de conhecimento geral, sem busca (CF/88 proíbe censura; ruptura SP-MG em
+  1930; Chernobyl 1986 e área restrita; robôs nas montadoras; voto facultativo para analfabetos, >70 e 16-17 anos;
+  15 de novembro feriado; telas de celular; IBGE "favelas e comunidades urbanas"; foto de estúdio cara no séc. XIX;
+  Weber): conferir na revisão. Verificador: 5956 fichas, 0 erro. Manutenção: 586 antes e depois. **30 de 90.**
+- **Próximo lote exato:** 2011 regular D1, lote 4 (Q31-40), arquivo `scripts/fichas_enem/r2011reg_D1_lote04_Q031_040.py`
+  (modelo: lote 3; finais em `docs/status/listas/descomplica_2011_D1.txt`).
 - **Questões com dúvida (2013 reaplicação D1):**
   - Q59: a página do Descomplica diz B no texto e 288/A no dado estruturado; a conta refeita dá B (gabarito).
   - Q79: página de resolução não achada em duas buscas; ficha sem link de resolução, resposta refeita (E).
