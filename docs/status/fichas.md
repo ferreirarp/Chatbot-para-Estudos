@@ -486,9 +486,9 @@
   `docs/status/listas/descomplica_2011_D2.txt`, casados 95 de 95 pelas palavras do endereço contra o texto do banco
   (o 96º link do índice é a proposta de redação, deixado de fora). Nenhuma ficha ainda. Verificador: 6016 fichas,
   0 erro. Manutenção: 586.
-- **Próximo lote exato:** 2011 regular D2, lote 1 (Q91-95 em espanhol e inglês, 10 fichas), arquivo
-  `scripts/fichas_enem/r2011reg_D2_lote01_Q091_095.py` (modelo: lotes de `r2012reg_D2_*`; chaves "91-ingles",
-  "91-espanhol"; finais em `docs/status/listas/descomplica_2011_D2.txt`).
+- **Próximo lote exato:** 2011 regular D2, lote 1 (Q91-100: Q91-95 em inglês e em espanhol mais Q96-100, 15 fichas),
+  arquivo `scripts/fichas_enem/r2011reg_D2_lote01_Q091_100.py` (modelo: `r2012reg_D2_lote01_Q091_100.py`; chaves
+  "91-ingles", "91-espanhol"; finais em `docs/status/listas/descomplica_2011_D2.txt`).
 - **Questões com dúvida (2013 reaplicação D1):**
   - Q59: a página do Descomplica diz B no texto e 288/A no dado estruturado; a conta refeita dá B (gabarito).
   - Q79: página de resolução não achada em duas buscas; ficha sem link de resolução, resposta refeita (E).
