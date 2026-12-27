@@ -13702,10 +13702,29 @@
         }
       ],
       "enunciado": "Em uma floresta, existem 4 espécies de insetos,\nA, B, C e P, que têm um ciclo de vida semelhante.\nEssas espécies passam por um período, em anos,\nde desenvolvimento dentro de seus casulos. Durante\numa primavera, elas saem, põem seus ovos para o\ndesenvolvimento da próxima geração e morrem.\n\nSabe-se que as espécies A, B e C se alimentam\nde vegetais e a espécie P é predadora das outras 3.\nAlém disso, a espécie P passa 4 anos em desenvolvimento\ndentro dos casulos, já a espécie A passa 8 anos, a espécie\nB passa 7 anos e a espécie C passa 6 anos.\n\nAs espécies A, B e C só serão ameaçadas de extinção\ndurante uma primavera pela espécie P, se apenas uma\ndelas surgirem na primavera junto com a espécie P.\n\nNessa primavera atual, todas as 4 espécies saíram\ndos casulos juntas.\n\nQual será a primeira e a segunda espécies a serem\nameaçadas de extinção por surgirem sozinhas com a\nespécie predadora numa próxima primavera?",
-      "gabarito": "D"
+      "gabarito": "D",
+      "habilidade": {
+        "codigo": "H4",
+        "chave": "MT H4",
+        "texto": "Avaliar a razoabilidade de um resultado numérico na construção de argumentos sobre afirmações quantitativas.",
+        "competencia": {
+          "numero": 1,
+          "texto": "Construir significados para os números naturais, inteiros, racionais e reais."
+        },
+        "matriz": "enem2009"
+      },
+      "dificuldade": {
+        "b": 1.42,
+        "nota_equivalente": 684
+      },
+      "tri": {
+        "a": 1.821,
+        "b": 1.42,
+        "c": 0.108
+      }
     },
     "atualizado": "2026-12-27",
-    "nota": "Texto inteiro salvo como figura; passado para blocos de texto. | Gabarito trocado de C (oficial) para D por decisão da Roberta (26/12, pedido 8 da sessão de fichas): P sai a cada 4 anos; A (8 anos) aparece sozinha com P no ano 8 e C (6 anos) no ano 12."
+    "nota": "Texto inteiro salvo como figura; passado para blocos de texto. | Gabarito trocado de C (oficial) para D por decisão da Roberta (26/12, pedido 8 da sessão de fichas): P sai a cada 4 anos; A (8 anos) aparece sozinha com P no ano 8 e C (6 anos) no ano 12. | Habilidade, dificuldade e TRI trocadas com as da Q147: no arquivo do Inep a linha do item está na posição vizinha (ver docs/status/correcao.md, 27/12)."
   },
   "2012-reaplicacao-D2-CD6-Q152": {
     "campos": {
@@ -13887,10 +13906,29 @@
         "E": "Cₘₐₓ = –0,16T + 9,6"
       },
       "alternativas_imagem": {},
-      "gabarito": "E"
+      "gabarito": "E",
+      "habilidade": {
+        "codigo": "H20",
+        "chave": "MT H20",
+        "texto": "Interpretar gráfico cartesiano que represente relações entre grandezas.",
+        "competencia": {
+          "numero": 5,
+          "texto": "Modelar e resolver problemas que envolvem variáveis socioeconômicas ou técnico-científicas, usando representações algébricas."
+        },
+        "matriz": "enem2009"
+      },
+      "dificuldade": {
+        "b": 1.694,
+        "nota_equivalente": 720
+      },
+      "tri": {
+        "a": 3.445,
+        "b": 1.694,
+        "c": 0.087
+      }
     },
     "atualizado": "2026-12-27",
-    "nota": "Texto e gráfico estavam numa figura só; gráfico recortado de novo e texto separado. Alternativa A (imagem com texto vazio) passada para texto. | Gabarito trocado de D (oficial) para E por decisão da Roberta (26/12, pedido 10 da sessão de fichas): a reta cai de 8 di (10 anos) a 0 (60 anos): C = -0,16T + 9,6."
+    "nota": "Texto e gráfico estavam numa figura só; gráfico recortado de novo e texto separado. Alternativa A (imagem com texto vazio) passada para texto. | Gabarito trocado de D (oficial) para E por decisão da Roberta (26/12, pedido 10 da sessão de fichas): a reta cai de 8 di (10 anos) a 0 (60 anos): C = -0,16T + 9,6. | Habilidade, dificuldade e TRI trocadas com as da Q167: no arquivo do Inep a linha do item está na posição vizinha (ver docs/status/correcao.md, 27/12)."
   },
   "2012-reaplicacao-D2-CD6-Q172": {
     "campos": {
@@ -19941,44 +19979,158 @@
   },
   "2012-reaplicacao-D2-CD6-Q147": {
     "campos": {
-      "gabarito": "C"
+      "gabarito": "C",
+      "habilidade": {
+        "codigo": "H12",
+        "chave": "MT H12",
+        "texto": "Resolver situação-problema que envolva medidas de grandezas.",
+        "competencia": {
+          "numero": 3,
+          "texto": "Construir noções de grandezas e medidas para a compreensão da realidade e a solução de problemas do cotidiano."
+        },
+        "matriz": "enem2009"
+      },
+      "dificuldade": {
+        "b": 1.344,
+        "nota_equivalente": 674
+      },
+      "tri": {
+        "a": 2.377,
+        "b": 1.344,
+        "c": 0.155
+      }
     },
     "atualizado": "2026-12-27",
-    "nota": "Gabarito trocado de D (oficial) para C por decisão da Roberta (26/12, pedido 8 da sessão de fichas): vazamento de 140 min x 30 L = 4,2 m³; 30 - 4,2 = 25,8 m³."
+    "nota": "Gabarito trocado de D (oficial) para C por decisão da Roberta (26/12, pedido 8 da sessão de fichas): vazamento de 140 min x 30 L = 4,2 m³; 30 - 4,2 = 25,8 m³. | Habilidade, dificuldade e TRI trocadas com as da Q146: no arquivo do Inep a linha do item está na posição vizinha (ver docs/status/correcao.md, 27/12)."
   },
   "2012-reaplicacao-D2-CD6-Q157": {
     "campos": {
-      "gabarito": "D"
+      "gabarito": "D",
+      "habilidade": {
+        "codigo": "H6",
+        "chave": "MT H6",
+        "texto": "Interpretar a localização e a movimentação de pessoas/objetos no espaço tridimensional e sua representação no espaço bidimensional.",
+        "competencia": {
+          "numero": 2,
+          "texto": "Utilizar o conhecimento geométrico para realizar a leitura e a representação da realidade e agir sobre ela."
+        },
+        "matriz": "enem2009"
+      },
+      "dificuldade": {
+        "b": 2.859,
+        "nota_equivalente": 871
+      },
+      "tri": {
+        "a": 1.777,
+        "b": 2.859,
+        "c": 0.073
+      }
     },
     "atualizado": "2026-12-27",
-    "nota": "Gabarito trocado de A (oficial) para D por decisão da Roberta (26/12, pedido 9 da sessão de fichas): só os dois primeiros picos passam de 35 m, e cada um cruza essa altura duas vezes."
+    "nota": "Gabarito trocado de A (oficial) para D por decisão da Roberta (26/12, pedido 9 da sessão de fichas): só os dois primeiros picos passam de 35 m, e cada um cruza essa altura duas vezes. | Habilidade, dificuldade e TRI trocadas com as da Q158: no arquivo do Inep a linha do item está na posição vizinha (ver docs/status/correcao.md, 27/12)."
   },
   "2012-reaplicacao-D2-CD6-Q158": {
     "campos": {
-      "gabarito": "A"
+      "gabarito": "A",
+      "habilidade": {
+        "codigo": "H9",
+        "chave": "MT H9",
+        "texto": "Utilizar conhecimentos geométricos de espaço e forma na seleção de argumentos propostos como solução de problemas do cotidiano.",
+        "competencia": {
+          "numero": 2,
+          "texto": "Utilizar o conhecimento geométrico para realizar a leitura e a representação da realidade e agir sobre ela."
+        },
+        "matriz": "enem2009"
+      },
+      "dificuldade": {
+        "b": 2.028,
+        "nota_equivalente": 763
+      },
+      "tri": {
+        "a": 2.199,
+        "b": 2.028,
+        "c": 0.1
+      }
     },
     "atualizado": "2026-12-27",
-    "nota": "Gabarito trocado de D (oficial) para A por decisão da Roberta (26/12, pedido 9 da sessão de fichas): a fatia da grande (50π cm²) é maior que a da média (37,5π cm²) e as duas custam R$ 4."
+    "nota": "Gabarito trocado de D (oficial) para A por decisão da Roberta (26/12, pedido 9 da sessão de fichas): a fatia da grande (50π cm²) é maior que a da média (37,5π cm²) e as duas custam R$ 4. | Habilidade, dificuldade e TRI trocadas com as da Q157: no arquivo do Inep a linha do item está na posição vizinha (ver docs/status/correcao.md, 27/12)."
   },
   "2012-reaplicacao-D2-CD6-Q167": {
     "campos": {
-      "gabarito": "D"
+      "gabarito": "D",
+      "habilidade": {
+        "codigo": "H7",
+        "chave": "MT H7",
+        "texto": "Identificar características de figuras planas ou espaciais.",
+        "competencia": {
+          "numero": 2,
+          "texto": "Utilizar o conhecimento geométrico para realizar a leitura e a representação da realidade e agir sobre ela."
+        },
+        "matriz": "enem2009"
+      },
+      "dificuldade": {
+        "b": 1.582,
+        "nota_equivalente": 705
+      },
+      "tri": {
+        "a": 1.774,
+        "b": 1.582,
+        "c": 0.168
+      }
     },
     "atualizado": "2026-12-27",
-    "nota": "Gabarito trocado de E (oficial) para D por decisão da Roberta (26/12, pedido 10 da sessão de fichas): NC = ND e MB = MD, então CND e DMB são isósceles; NDM não é em geral."
+    "nota": "Gabarito trocado de E (oficial) para D por decisão da Roberta (26/12, pedido 10 da sessão de fichas): NC = ND e MB = MD, então CND e DMB são isósceles; NDM não é em geral. | Habilidade, dificuldade e TRI trocadas com as da Q168: no arquivo do Inep a linha do item está na posição vizinha (ver docs/status/correcao.md, 27/12)."
   },
   "2012-reaplicacao-D2-CD6-Q179": {
     "campos": {
-      "gabarito": "D"
+      "gabarito": "D",
+      "habilidade": {
+        "codigo": "H24",
+        "chave": "MT H24",
+        "texto": "Utilizar informações expressas em gráficos ou tabelas para fazer inferências.",
+        "competencia": {
+          "numero": 6,
+          "texto": "Interpretar informações de natureza científica e social obtidas da leitura de gráficos e tabelas, realizando previsão de tendência, extrapolação, interpolação e interpretação."
+        },
+        "matriz": "enem2009"
+      },
+      "dificuldade": {
+        "b": -0.178,
+        "nota_equivalente": 477
+      },
+      "tri": {
+        "a": 1.685,
+        "b": -0.178,
+        "c": 0.172
+      }
     },
     "atualizado": "2026-12-27",
-    "nota": "Gabarito trocado de E (oficial) para D por decisão da Roberta (26/12, pedido 11 da sessão de fichas): 59% de 1 165 é cerca de 687."
+    "nota": "Gabarito trocado de E (oficial) para D por decisão da Roberta (26/12, pedido 11 da sessão de fichas): 59% de 1 165 é cerca de 687. | Habilidade, dificuldade e TRI trocadas com as da Q180: no arquivo do Inep a linha do item está na posição vizinha (ver docs/status/correcao.md, 27/12)."
   },
   "2012-reaplicacao-D2-CD6-Q180": {
     "campos": {
-      "gabarito": "E"
+      "gabarito": "E",
+      "habilidade": {
+        "codigo": "H15",
+        "chave": "MT H15",
+        "texto": "Identificar a relação de dependência entre grandezas.",
+        "competencia": {
+          "numero": 4,
+          "texto": "Construir noções de variação de grandezas para a compreensão da realidade e a solução de problemas do cotidiano."
+        },
+        "matriz": "enem2009"
+      },
+      "dificuldade": {
+        "b": 0.003,
+        "nota_equivalente": 500
+      },
+      "tri": {
+        "a": 1.768,
+        "b": 0.003,
+        "c": 0.217
+      }
     },
     "atualizado": "2026-12-27",
-    "nota": "Gabarito trocado de D (oficial) para E por decisão da Roberta (26/12, pedido 11 da sessão de fichas): sobe até o mês 5, desce até o mês 10 e fica estável nos dois últimos."
+    "nota": "Gabarito trocado de D (oficial) para E por decisão da Roberta (26/12, pedido 11 da sessão de fichas): sobe até o mês 5, desce até o mês 10 e fica estável nos dois últimos. | Habilidade, dificuldade e TRI trocadas com as da Q179: no arquivo do Inep a linha do item está na posição vizinha (ver docs/status/correcao.md, 27/12)."
   }
 }

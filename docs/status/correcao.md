@@ -42,7 +42,7 @@ com "_sublinhar_"/"*grifar*" literais da 2016 2ª apl. D2 Q121 no pedido do subs
    (conferido nos microdados: com A, a nota de 300 candidatos bate com erro máx 0,05; detalhes em `back.md`, seção
    "Escala de notas"). Ao conferir a 2016 2ª aplicação, decidir se a página mostra isso (ex.: "anulada; o Inep pontuou
    como A"); o script não muda.
-8. **PRONTO (27/12): gabarito trocado; falta só decidir habilidade/TRI (ver Registro, 27/12).** **Roberta decidiu (26/12) trocar o gabarito da Q146 para D e o da Q147 para C.** Pedido da sessão de fichas (26/12): 2012 2ª apl. D2 **Q146** e **Q147**
+8. **PRONTO (27/12): gabarito, habilidade, dificuldade e TRI trocados (ver Registro, 27/12).** **Roberta decidiu (26/12) trocar o gabarito da Q146 para D e o da Q147 para C.** Pedido da sessão de fichas (26/12): 2012 2ª apl. D2 **Q146** e **Q147**
    (`2012-reaplicacao-D2-CD6-Q146`, `-Q147`). O banco segue o gabarito oficial do INEP (caderno 6 cinza; conferido no PDF
    `p2_dia2_cinza_2012.pdf` pelo firecrawl em 26/12): Q146 **C**, Q147 **D**. Mas as contas dão o contrário: Q146 (insetos,
    MMC: A aparece sozinha com P no ano 8, C no ano 12) = **D**; Q147 (reservatório: 30 - 140 min x 30 L = 25,8 m³) = **C**.
@@ -51,7 +51,7 @@ com "_sublinhar_"/"*grifar*" literais da 2016 2ª apl. D2 Q121 no pedido do subs
    e o PDF da prova. Aplicar em `edicoes.json`: Q146 gabarito C -> **D**; Q147 gabarito D -> **C**. A habilidade (e os
    dados de TRI) das duas: conferir se também estão trocados e, se estiverem, perguntar à Roberta antes de mudar.
    Ao aplicar, marcar "pronto" aqui. As fichas das duas só depois disso.
-9. **PRONTO (27/12): gabarito trocado; falta só decidir habilidade/TRI (ver Registro, 27/12).** **Roberta decidiu (26/12) trocar o gabarito da Q157 para D e o da Q158 para A.** Pedido da sessão de fichas (26/12): 2012 2ª apl. D2 **Q157** e **Q158**, mesmo caso do
+9. **PRONTO (27/12): gabarito, habilidade, dificuldade e TRI trocados (ver Registro, 27/12).** **Roberta decidiu (26/12) trocar o gabarito da Q157 para D e o da Q158 para A.** Pedido da sessão de fichas (26/12): 2012 2ª apl. D2 **Q157** e **Q158**, mesmo caso do
    pedido 8 (par vizinho trocado). Banco = gabarito oficial: Q157 **A**, Q158 **D**. Mas o gráfico da Q157 mostra a bola
    cruzando h = 35 m quatro vezes (picos de cerca de 50 e 40 m acima de 35; o terceiro, cerca de 32 m, abaixo) = **D**; e na
    Q158 a fatia da grande (50π cm²) é maior que a da média (37,5π cm²) pelo mesmo preço (R$ 4) = Alan, **A**. O Descomplica
@@ -59,7 +59,7 @@ com "_sublinhar_"/"*grifar*" literais da 2016 2ª apl. D2 Q121 no pedido do subs
    Aplicar em `edicoes.json`: Q157 gabarito A -> **D**; Q158 gabarito D -> **A**. Habilidade/TRI: como no pedido 8,
    conferir e perguntar à Roberta antes de mudar. Ao aplicar, marcar "pronto" aqui. Sugestão: conferir pela conta as
    Q161-Q180 desta prova, caso haja mais pares trocados.
-10. **PRONTO (27/12): gabarito trocado; falta só decidir habilidade/TRI (ver Registro, 27/12).** **Roberta decidiu (26/12) trocar o gabarito da Q167 para D e o da Q168 para E.** Pedido da sessão de fichas (26/12): 2012 2ª apl. D2 **Q167** e **Q168**, terceiro par
+10. **PRONTO (27/12): gabarito, habilidade, dificuldade e TRI trocados (ver Registro, 27/12).** **Roberta decidiu (26/12) trocar o gabarito da Q167 para D e o da Q168 para E.** Pedido da sessão de fichas (26/12): 2012 2ª apl. D2 **Q167** e **Q168**, terceiro par
    vizinho trocado (como os pedidos 8 e 9). Banco = gabarito oficial: Q167 **E**, Q168 **D**. Mas na dobradura da Q167
    NC = NA = ND e MB = MA = MD, então os isósceles garantidos são CND e DMB = **D** (NDM só seria isósceles se AN = AM);
    e o gráfico da Q168 é uma reta que cai de 8 di (10 anos) a 0 (60 anos): C = −0,16T + 9,6 = **E**. O Descomplica diz D e E.
@@ -67,7 +67,7 @@ com "_sublinhar_"/"*grifar*" literais da 2016 2ª apl. D2 Q121 no pedido do subs
    Q167). Nas Q161-166, Q169 e Q170, conta, banco e Descomplica concordam.
    Aplicar em `edicoes.json`: Q167 gabarito E -> **D**; Q168 gabarito D -> **E**. Habilidade/TRI: como nos pedidos 8 e 9,
    conferir e perguntar à Roberta antes de mudar. Ao aplicar, marcar "pronto" aqui.
-11. **PRONTO (27/12): gabarito trocado; falta só decidir habilidade/TRI (ver Registro, 27/12).** **Roberta decidiu (26/12) trocar o gabarito da Q179 para D e o da Q180 para E.** Pedido da sessão de fichas (26/12): 2012 2ª apl. D2 **Q179** e **Q180**, quarto par
+11. **PRONTO (27/12): gabarito, habilidade, dificuldade e TRI trocados (ver Registro, 27/12).** **Roberta decidiu (26/12) trocar o gabarito da Q179 para D e o da Q180 para E.** Pedido da sessão de fichas (26/12): 2012 2ª apl. D2 **Q179** e **Q180**, quarto par
    vizinho trocado nesta prova (pedidos 8, 9 e 10). Banco = gabarito oficial: Q179 **E**, Q180 **D**. Mas 59% de 1 165 ≈
    687 = **D** na Q179; e o gráfico pedido na Q180 (sobe até o mês 5, desce até o mês 10, estável nos meses 11 e 12) é o
    **E** (o D fica estável de 5 a 10 e cai no fim). O Descomplica diz D e E. Habilidades talvez trocadas (Q179 H15,
@@ -424,3 +424,9 @@ Sugestão à redação (não bloqueia): 2001, `descricao` do texto 1 — "pousa 
   **Cuidado com a nota:** `oficial/2012_reaplicacao_D2_CD6.json` registra que a nota oficial é reproduzida (46 candidatos, erro
   máx. 0,047) com o gabarito do arquivo; logo o Inep parece ter corrigido esta prova com os pares trocados, e a
   calculadora, com as letras certas, não repete a nota oficial nessas oito.
+- 27/12: **habilidade, dificuldade e TRI trocadas dentro dos 4 pares (pedidos 8 a 11).** Em `edicoes.json` (campos `habilidade`,
+  `dificuldade`, `tri`), sem mexer em script nem em `data/enem/oficial/`. Agora: Q146 H4, Q147 H12, Q157 H6 (Mediana ->
+  Difícil), Q158 H9 (Difícil -> Mediana), Q167 H7 (Mediana -> Fácil), Q168 H20 (Fácil -> Mediana), Q179 H24, Q180 H15. Apoio
+  a mais para Q157/Q158: só 2 de 84 candidatos marcaram D na Q157, o que combina com o item mais difícil do par. No
+  banco regerado, a troca só muda essas oito. Verificador: 586 antes e depois. **Fichas:** usar a habilidade do banco; o aviso da
+  regra 10 vai pedir a antiga nas oito, porque `comentarios.py` lê `data/enem/oficial/` (anotado em `problemas-front-back.md`).
