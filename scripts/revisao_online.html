@@ -88,8 +88,23 @@ select{min-height:44px;border:1px solid var(--line);border-radius:10px;backgroun
 .altn .txt{font-family:var(--font-text)}
 .motivo{background:var(--mark);padding:8px 12px;border-radius:8px;margin:8px 0;font-size:.9rem}
 .campo{margin:0 0 10px}
-.editar .campo{border-left:3px solid var(--line);padding-left:12px}
-.campo.corrigido{border-color:var(--accent)!important;background:var(--accent-soft)}
+.cabeca{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;flex-wrap:wrap}
+.recadinho{background:var(--accent-soft);padding:6px 12px;border-radius:8px;margin:10px 0}
+/* consertar */
+.consertando .rico,.consertando .cru,.consertando .fig{border:1px dashed var(--accent);border-radius:8px;padding:6px 10px;margin:0 0 8px}
+.rico{min-height:42px;cursor:text}.rico:focus{outline:2px solid var(--accent);outline-offset:0;border-style:solid}
+.rico p:first-child{margin-top:0}.rico p:last-child{margin-bottom:0}
+#barra-texto{position:sticky;top:-20px;z-index:3;margin:-20px -24px 16px;padding:8px 24px;background:var(--surface);border-bottom:1px solid var(--line);display:flex;gap:6px;flex-wrap:wrap}
+#barra-texto button,#barra-texto select{min-height:40px;padding:4px 12px}#barra-texto [data-c]{min-width:40px;padding:4px 8px}
+#barra-texto sup,#barra-texto sub{font-size:.7em;line-height:0}
+.botoes-fig{margin-top:8px}
+.ajustes{display:grid;gap:8px;margin-top:10px;max-width:420px}.ajustes label{display:grid;grid-template-columns:80px 1fr 36px;gap:10px;align-items:center;font-size:.875rem}
+.ajustes input{width:100%;min-height:32px;accent-color:var(--accent)}
+#barra-corte{position:sticky;top:-12px;left:0;z-index:3;margin:-12px -12px 12px;padding:10px 12px;background:var(--mark);display:grid;gap:8px;font-size:.95rem}
+.recortando .pag,.recortando .pag img{cursor:crosshair!important;touch-action:none;user-select:none}
+.ret{position:absolute;border:2px solid #2547c8;background:#2547c822}
+.ret i{position:absolute;width:16px;height:16px;background:#2547c8;border:2px solid #fff;border-radius:50%;cursor:move}
+.ret [data-canto="00"]{left:-9px;top:-9px}.ret [data-canto="10"]{right:-9px;top:-9px}.ret [data-canto="01"]{left:-9px;bottom:-9px}.ret [data-canto="11"]{right:-9px;bottom:-9px}
 .fig{margin:8px 0}.fig.borda{outline:2px solid var(--bad);outline-offset:4px;border-radius:4px}
 .mini{min-height:36px;padding:4px 12px;font-size:.875rem}
 .ficha{margin-top:24px}
@@ -98,14 +113,17 @@ summary::before{content:"▸";margin-right:8px}details[open]>summary::before{con
 a{color:var(--accent)}
 .fim{max-width:640px;margin:0 auto;padding:40px 16px 64px;display:grid;gap:20px;align-content:start}
 .fim h1{font-size:1.9rem;letter-spacing:-.02em}
-#brinde{position:fixed;left:50%;top:64px;transform:translateX(-50%);background:var(--ink);color:var(--bg);border-radius:12px;padding:8px 18px;display:flex;gap:12px;align-items:center;z-index:9;max-width:92vw}
+#brinde{position:fixed;left:50%;bottom:104px;width:max-content;transform:translateX(-50%);background:var(--ink);color:var(--bg);border-radius:12px;padding:8px 18px;display:flex;gap:12px;align-items:center;z-index:9;max-width:92vw}
 #brinde button{background:none;border:0;color:inherit;text-decoration:underline;padding:4px}
 @media(max-width:860px){
   /* janela estreita (página aberta ao lado do chat): as duas lado a lado, ou uma só pelos botões */
   .meio.ver-questao,.meio.ver-prova{grid-template-columns:minmax(0,1fr)}
   .abas{display:flex;gap:6px;width:100%}.abas button{flex:1}
   .meio.ver-questao #prova,.meio.ver-prova #questao{display:none}
-  #prova{padding:6px}#questao{padding:16px}.passo{padding:24px 20px}
+  #prova{padding:6px}#questao{padding:16px}#barra-texto{top:-16px;margin:-16px -16px 12px;padding:6px 10px}#barra-corte{top:-6px;margin:-6px -6px 8px}
+  /* pouco espaço: durante o conserto somem os botões de baixo, e a barra fica numa linha só */
+  .extra{display:none}.editando .pe{display:none}.editando #brinde{bottom:24px}
+  #barra-texto{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}#barra-texto>*{flex:none}#barra-texto [data-acao=consertar]{order:-1}.passo{padding:24px 20px}
   .pe{gap:8px;padding:8px 12px}.topo{padding:6px 12px}
   .pe .anota{flex-basis:100%}.pe .linha{display:grid;grid-template-columns:1fr 1fr;width:100%;gap:6px}
   .pe .linha button{padding:6px 8px;font-size:.9rem}
@@ -128,7 +146,7 @@ a{color:var(--accent)}
 
 const $ = (id) => document.getElementById(id);
 const raiz = $("raiz");
-const PEDIDO = "Leia os problemas novos da página de revisão e conserte. Instruções: docs/status/interface-revisao.md";
+const PEDIDO = "Leia os problemas e os consertos novos da página de revisão e aplique. Instruções: docs/status/interface-revisao.md";
 const agora = () => new Date().toISOString();
 const copia = (x) => JSON.parse(JSON.stringify(x));
 // lembranças só deste navegador (tamanho do lote, última questão): se falhar, a página funciona igual
@@ -349,89 +367,91 @@ function telaInicio() {
   } else if (v >= total) passo = `<h2>Você já viu todas as ${total} questões daqui</h2><p>Agora é olhar a fundo as que você separou.</p><button class="forte" data-acao="fundo">Olhar a fundo</button>`;
   else passo = `<h2>Veja ${Math.min(n, total - v)} questões e anote o que se repete</h2><p>Compare cada uma com a prova e escreva os problemas gerais. Não precisa aprovar uma a uma.</p>
       ${tam}<button class="forte" data-acao="novo">Começar o lote</button>`;
-  const sep = separadas().length, avs = comAviso().length;
+  const meus = consertadas(), sep = separadas().length, avs = comAviso().length;
   raiz.innerHTML = `<div class="inicio"><header><h1>Revisão das questões</h1><span id="estado"></span></header>
     <section class="passo">${passo}</section>
-    ${abertos.length ? `<section class="recado"><span>${abertos.length === 1 ? "1 problema espera" : abertos.length + " problemas esperam"} conserto. Para o Claude consertar, cole isto numa sessão dele:</span>
+    ${abertos.length || meus.length ? `<section class="recado"><span>${[abertos.length && (abertos.length === 1 ? "1 problema geral" : abertos.length + " problemas gerais"), meus.length && (meus.length === 1 ? "1 questão que você consertou" : meus.length + " questões que você consertou")].filter(Boolean).join(" e ")} à espera do Claude. Cole isto numa sessão dele:</span>
+      ${meus.length ? `<div class="linha">${meus.map((id) => `<button class="ex" data-acao="abrir" data-id="${esc(id)}">${esc(nomeCurto(id))}</button>`).join("")}</div>` : ""}
       <code>${esc(PEDIDO)}</code><button data-acao="copiar">Copiar o pedido</button></section>` : ""}
     ${ps.length ? `<section class="secao"><h2>Problemas que você apontou</h2>${[...consertados, ...abertos].map(cartaoProblema).join("")}
       ${resolvidos.length ? `<details><summary>${resolvidos.length} ${resolvidos.length === 1 ? "resolvido" : "resolvidos"}</summary><div class="secao">${resolvidos.map(cartaoProblema).join("")}</div></details>` : ""}</section>` : ""}
     <section class="secao"><h2>Quanto você já viu</h2><div class="barra" role="img" aria-label="${v} de ${total} questões vistas"><i style="width:${total ? 100 * v / total : 0}%"></i></div>
       <span class="mudo">${v} de ${total} questões vistas em lotes. No ar: ${IND.provas.map((p) => esc(p.nome)).join("; ")}.</span></section>
-    <section class="secao"><h2>Olhar a fundo</h2><span class="mudo">${sep} ${sep === 1 ? "separada" : "separadas"} por você, ${avs} com aviso automático. Aqui você aprova, corrige o texto e marca borda errada.</span>
+    <section class="secao"><h2>Olhar a fundo</h2><span class="mudo">${sep} ${sep === 1 ? "separada" : "separadas"} por você, ${avs} com aviso automático. Aqui você aprova, conserta e marca borda errada.</span>
       <div><button data-acao="fundo">Abrir</button></div></section></div>`;
   estado();
   if (editando) $("texto-problema")?.focus();
 }
 
 // ================================================================ Desenho de uma questão (lote e a fundo)
-const imagem = (f, imgs, classe) => imgs[f.img] ? `<img class="${classe}" data-dpi="${f.dpi}" src="${imgs[f.img]}" alt="Figura da questão">` : "[figura não encontrada]";
-const correcao = (chave) => (decisao(campos[chave].dono).correcoes || {})[chave];
-const valor = (chave) => { const c = correcao(chave); return c ? c.depois : campos[chave].original; };
-function estadoCampo(chave) {
-  const c = correcao(chave), o = campos[chave].original;
-  if (!c) return "";
-  if (c.depois === o) return "correção já gravada no banco";
-  return (c.antes !== o ? "ATENÇÃO: o texto mudou depois da sua correção. Compare e edite de novo. " : "corrigido por você ")
-    + `<button class="mini" data-acao="desfazer" data-chave="${esc(chave)}">Desfazer</button>`;
+// Campo de texto fora do enunciado: alternativa ou parte do comentário. modo: "simples" (uma linha) ou "coment"
+function campo(chave, original, mostrar, modo) {
+  campos[chave] = {dono: QA.q.id, original: original || "", mostrar};
+  const c = decisao(QA.q.id).correcoes?.[chave], texto = c && (original || "") === c.antes ? c.depois : original || "";
+  if (!consertando) return `<div class="campo">${mostrar(texto) || "[vazio]"}</div>`;
+  if (idaEVolta(mostrar(texto), modo, mostrar)) return `<div class="campo rico" contenteditable="true" spellcheck="true" data-rico="${modo}" data-chave="${esc(chave)}">${mostrar(texto)}</div>`;
+  return `<div class="campo"><div class="previa">${mostrar(texto)}</div><textarea data-campo="${esc(chave)}" aria-label="Texto">${esc(texto)}</textarea></div>`;
 }
-function campo(chave, dono, original, mostrar, editar) {
-  campos[chave] = {dono, original: original || "", mostrar};
-  if (!editar) return `<div class="campo">${mostrar(original) || "[vazio]"}</div>`;
-  const c = correcao(chave);
-  return `<div class="campo ${c && c.depois !== (original || "") ? "corrigido" : ""}" data-campo="${esc(chave)}"><div class="previa">${mostrar(valor(chave)) || "[vazio]"}</div>`
-    + `<button class="mini" data-acao="corrigir" data-chave="${esc(chave)}">Corrigir texto</button> <span class="situacao peq">${estadoCampo(chave)}</span></div>`;
-}
-function figura(chave, dono, f, imgs, editar, classe) {
-  const img = classe ? imagem(f, imgs, classe) : `<figure class="figura recorte">${imagem(f, imgs, "rec")}</figure>`;
-  if (!editar) return img;
+// Figura fora da edição; a fundo ganha o botão de borda errada. A chave é a posição na versão do banco
+function figura(chave, dono, f, classe) {
+  const img = htmlFig(f, classe);
+  if (!QA.ed || !f.img || !chave) return img;
   const b = (decisao(dono).bordas || {})[chave];
   return `<div class="fig ${b ? "borda" : ""}">${img}<button class="mini" data-acao="borda" data-chave="${esc(chave)}" data-dono="${esc(dono)}" data-imagem="${esc(f.img)}">${b ? "Desfazer borda errada" : "Borda errada"}</button>`
     + (b ? (b.situacao === "refeita" ? " recorte já refeito; confira" : "")
       + `<textarea rows="2" data-borda="${esc(chave)}" data-dono="${esc(dono)}" aria-label="O que sobra ou falta na imagem" placeholder="O que sobra ou o que falta na imagem?">${esc(b.nota)}</textarea>` : "") + "</div>";
 }
 const links = (rs) => "<ul>" + (rs || []).map((r) => `<li>${/^https:/.test(r.url) ? `<a href="${esc(r.url)}" target="_blank" rel="noopener">${esc(r.titulo)}</a>` : esc(r.titulo)}</li>`).join("") + "</ul>";
-function ficha(q, ed) {
+function ficha(q) {
   const f = q.ficha;
   if (!f) return "<p>Esta questão ainda não tem comentário.</p>";
   const p = f.professor || {};
-  const c = (titulo, chave, t) => t == null ? "" : `<h3>${titulo}</h3>` + campo("ficha:" + chave, q.id, t, textoComent, ed);
+  const c = (titulo, chave, t) => t == null ? "" : `<h3>${titulo}</h3>` + campo("ficha:" + chave, t, textoComent, "coment");
   return c("Entendendo a pergunta", "enunciado", f.enunciado) + c("Resposta certa", "correta", f.correta) + c("Resposta comentada", "resposta", f.resposta)
-    + (f.distratores ? "<h3>Alternativas erradas</h3>" + Object.entries(f.distratores).map(([l, t]) => `<b>${esc(l)})</b>` + campo("ficha:distratores." + l, q.id, t, textoComent, ed)).join("") : "")
+    + (f.distratores ? "<h3>Alternativas erradas</h3>" + Object.entries(f.distratores).map(([l, t]) => `<b>${esc(l)})</b>` + campo("ficha:distratores." + l, t, textoComent, "coment")).join("") : "")
     + c("Erros comuns", "erros", f.erros) + c("Dica", "dica", f.dica) + c("Análise", "analise", f.analise)
     + "<h3>Recursos do aluno</h3>" + links(f.recursos)
     + c("Professor: análise", "professor.analise", p.analise) + c("Professor: em sala", "professor.em_sala", p.em_sala)
     + c("Professor: atualidades", "professor.atualidades", p.atualidades) + "<h3>Recursos do professor</h3>" + links(p.recursos);
 }
 const textoSimples = (t) => fmt(indices(esc(t)));
-function desenharQuestao(ed) {
-  const {q, info, imgs} = QA;
-  campos = {};
-  // texto-base é compartilhado: a correção fica registrada na primeira questão do grupo
-  const dono = q.base_id ? [...QS.values()].filter((x) => x.prova === info.prova && x.base_id === q.base_id).map((x) => x.id).sort()[0] : null;
-  const blocos = (bs, prefixo, de) => `<div class="enunciado">${bs.map((b, i) => "texto" in b
-    ? campo(q.enunciado_solto && prefixo === "bloco" ? "enunciado" : `${prefixo}:${i}`, de, b.texto, (t) => htmlBlocos([{tipo: "texto", estilo: b.estilo, texto: t || ""}]), ed)
-    : figura(`${prefixo}:${i}`, de, b, imgs, ed)).join("")}</div>`;
-  const d = decisao(q.id);
-  $("questao").className = ed ? "editar" : "";
-  $("questao").innerHTML = `<h2>${esc(nome(info))}</h2><div class="mudo peq">${esc(info.nomeProva)} · ${esc(q.area)}</div>`
+function desenharQuestao() {
+  const {q, info, ed} = QA, d = decisao(q.id);
+  campos = {}; figs = [];
+  const partes = (prefixo) => {
+    if (consertando) return listaEditavel(prefixo);
+    const orig = listaOriginal(prefixo);
+    return `<div class="enunciado">${lista(prefixo).map((b) => {
+      if ("texto" in b) return htmlTexto(b);
+      const i = orig.findIndex((o) => o.img && o.img === b.img);
+      return figura(i >= 0 ? `${prefixo}:${i}` : "", donoDe(prefixo), b);
+    }).join("") || "[vazio]"}</div>`;
+  };
+  const alternativa = (l, a) => {
+    const f = figuraAlt(l);
+    if (!consertando) return f ? figura("alt:" + l, q.id, f, "alt-img rec") : campo("alt:" + l, a.texto, textoSimples, "simples");
+    return f ? `<div class="fig">${htmlFig(f, "alt-img rec")}${botoesFig(f)}</div>`
+      : campo("alt:" + l, a.texto, textoSimples, "simples") + (QA.P.pdf ? `<button class="mini" data-acao="recortar-alt" data-l="${l}">Pôr figura da prova</button>` : "");
+  };
+  const meus = [q.id, QA.donoBase].filter(Boolean).some((id) => pendente(decisao(id), id));
+  $("questao").className = consertando ? "consertando" : "";
+  document.body.classList.toggle("editando", consertando);
+  $("questao").innerHTML = (consertando ? barraTexto() : "")
+    + `<div class="cabeca"><div><h2>${esc(nome(info))}</h2><div class="mudo peq">${esc(info.nomeProva)} · ${esc(q.area)}</div></div>${consertando ? "" : `<button data-acao="consertar">Consertar esta questão</button>`}</div>`
+    + (mudouPorBaixo() ? `<p class="motivo">Esta questão mudou no banco depois do seu conserto. Descarte e conserte de novo sobre o texto atual. <button class="mini" data-acao="descartar">Descartar</button></p>`
+      : meus && !consertando ? `<p class="recadinho peq">Com o seu conserto. Entra no banco quando o Claude gravar. <button class="mini" data-acao="descartar">Descartar</button></p>` : "")
     + (ed ? q.motivos.map((m) => `<p class="motivo">Aviso automático. ${esc(m)}</p>`).join("")
       + (d.decisao && mudouDesde(q.id, d.versao) ? `<p class="motivo">O texto desta questão mudou depois da sua decisão. Confira de novo.</p>` : "") : "")
-    + (q.base.length ? "<h3>Texto compartilhado com outras questões</h3>" + blocos(q.base, "base", dono) : "")
-    + "<h3>Enunciado</h3>" + (q.imagem ? `<p class="mudo peq">A página do banco mostra esta questão como imagem:</p>` + figura("questao", q.id, q.imagem, imgs, ed) : "")
-    + blocos(q.blocos, "bloco", q.id)
+    + (q.base.length ? "<h3>Texto compartilhado com outras questões</h3>" + partes("base") : "")
+    + "<h3>Enunciado</h3>" + (q.imagem ? `<p class="mudo peq">A página do banco mostra esta questão como imagem:</p>` + figura("questao", q.id, q.imagem) : "")
+    + partes("bloco")
     + `<h3>Alternativas</h3><div class="alts">` + Object.entries(q.alternativas).filter(([, a]) => !q.autoral || a.texto).map(([l, a]) =>
-      `<div class="altn ${l === q.gabarito ? "certa" : ""}"><span class="letra">${l}</span><div class="txt">${a.figura
-        ? figura("alt:" + l, q.id, a.figura, imgs, ed, "alt-img rec") : campo("alt:" + l, q.id, a.texto, textoSimples, ed)}</div></div>`).join("")
+      `<div class="altn ${l === q.gabarito ? "certa" : ""}" data-alt="${l}"><span class="letra">${l}</span><div class="txt">${alternativa(l, a)}</div></div>`).join("")
     + `</div><p><b>Gabarito: ${esc(q.gabarito || "sem gabarito")}</b></p>`
     + (q.habilidade ? `<p class="peq mudo"><b>${esc(q.habilidade.codigo)}</b> ${esc(q.habilidade.texto)}</p>` : "")
-    + `<details class="ficha" ${lembrado("ficha", false) ? "open" : ""}><summary>Comentário da questão</summary>${ficha(q, ed)}</details>`
-    + (ed ? `<p class="mudo peq">Para formatar: linha em branco separa parágrafos; **negrito**. Na questão, __itálico__ e ++sublinhado++. No comentário, _itálico_.</p>` : "");
-  // recorte na proporção do texto, como em questoes.html (1 ponto do PDF ≈ 1,5 px)
-  $("questao").querySelectorAll("img.rec").forEach((im) => {
-    const ajustar = () => { if (im.naturalWidth) im.style.width = Math.round(im.naturalWidth * (72 / Number(im.dataset.dpi)) * 1.5) + "px"; };
-    if (im.complete) ajustar(); else im.onload = ajustar;
-  });
+    + `<details class="ficha" ${lembrado("ficha", false) ? "open" : ""}><summary>Comentário da questão</summary>${ficha(q)}</details>`;
+  if (consertando) ligarItens();
+  $("questao").querySelectorAll("img[data-f]").forEach(pintar);
   $("questao").querySelector(".ficha").ontoggle = (e) => lembrar("ficha", e.target.open);
 }
 async function buscarQuestao(id) {
@@ -441,7 +461,9 @@ async function buscarQuestao(id) {
   const imgs = {};
   await Promise.all([...new Set(usadas.map((x) => P.imagens[x]))].map(carregar))
     .then((ps) => ps.forEach((p) => usadas.forEach((u) => { if (p[u]) imgs[u] = p[u]; })));
-  return {q, info, imgs, P};
+  // texto-base é compartilhado: o conserto fica registrado na primeira questão do grupo
+  const donoBase = q.base_id ? [...QS.values()].filter((x) => x.prova === info.prova && x.base_id === q.base_id).map((x) => x.id).sort()[0] : null;
+  return {q, info, imgs, P, donoBase};
 }
 async function paginasDe({q, P}) {
   const lugares = q.lugares.filter(([p]) => P.paginas[p]);
@@ -449,6 +471,7 @@ async function paginasDe({q, P}) {
   return lugares.map((l, i) => ({n: l[0], coluna: l[1], altura: l[2], src: pacotes[i][l[0]]}));
 }
 async function mostrarQuestao(id, ed) {
+  fecharCorte(); consertando = false; historico = []; ultimaCaixa = null;
   const minha = ++vez;                       // se ela avançar antes de carregar, o resultado velho é descartado
   QA = null;
   $("questao").innerHTML = "<p>Carregando a questão…</p>";
@@ -456,14 +479,14 @@ async function mostrarQuestao(id, ed) {
   try {
     const achada = await buscarQuestao(id);
     if (minha !== vez) return;
-    QA = achada;
-    desenharQuestao(ed);
+    QA = {...achada, ed};
+    desenharQuestao();
     $("questao").scrollTop = 0;
     const pags = await paginasDe(QA);
     if (minha !== vez) return;
     const pdf = QA.P.pdf ? `<a href="${esc(QA.P.pdf)}" target="_blank" rel="noopener">Abrir o PDF do INEP</a>` : "";
     const zoom = innerWidth <= 860 ? " grande" : "";      // em janela estreita a página inteira fica ilegível: já abre ampliada
-    $("prova").innerHTML = pags.map((p) => `<div class="pag${zoom}" data-coluna="${p.coluna || 0}"><img src="${p.src}" alt="Página ${p.n} da prova" title="Clique para ampliar">${p.altura != null
+    $("prova").innerHTML = pags.map((p) => `<div class="pag${zoom}" data-coluna="${p.coluna || 0}"><img src="${p.src}" data-p="${p.n}" draggable="false" alt="Página ${p.n} da prova" title="Clique para ampliar">${p.altura != null
       ? `<span class="marca" style="top:${100 * p.altura}%;left:${p.coluna ? 50 : 2}%">${esc(nome(QA.info))}</span>` : ""}</div>`).join("")
       + `<p class="peq mudo">${pags.length ? "Clique na página para ampliar. " : QA.P.pdf ? "Não achei a página desta questão. " : "Questão de autoria: não tem prova em PDF. "}${pdf}</p>`;
     irParaQuestaoNaProva();
@@ -479,6 +502,445 @@ async function irParaQuestaoNaProva() {      // rola a prova até o cabeçalho d
   $("prova").scrollTop = pag.offsetTop - $("prova").offsetTop + m.offsetTop - 60;
   $("prova").scrollLeft = pag.dataset.coluna === "1" ? pag.offsetWidth / 2 : 0;      // só faz diferença com a página ampliada
 }
+// ================================================================ Consertar: texto, figuras e alternativas
+// O conserto fica na decisão da questão até o Claude gravar no banco:
+//   trechos.bloco / trechos.base = {antes, depois}: a lista inteira de parágrafos e figuras do enunciado ou do texto compartilhado
+//   figuras["alt:A"] = {antes, depois}: a figura da alternativa (null = sem figura)
+//   correcoes[campo] = {antes, depois}: texto de alternativa ou do comentário
+// Figura = {img, dpi} (a que já existe) ou {corte: {p: página, x, y, w, h de 0 a 1}} (recorte novo), com {ajuste} opcional.
+let consertando = false, historico = [], digitando = false;   // digitando: a mudança veio do teclado
+const canon = (x) => JSON.stringify(x, (k, v) => v && typeof v === "object" && !Array.isArray(v)
+  ? Object.fromEntries(Object.keys(v).filter((c) => v[c] != null).sort().map((c) => [c, v[c]])) : v);
+const igual = (a, b) => canon(a ?? null) === canon(b ?? null);
+const donoDe = (prefixo) => prefixo === "base" ? QA.donoBase : QA.q.id;
+const listaOriginal = (prefixo) => prefixo === "base" ? QA.q.base : QA.q.blocos;
+function lista(prefixo) {                    // parágrafos e figuras como ela os deixou
+  const d = decisao(donoDe(prefixo)), t = d.trechos?.[prefixo], orig = listaOriginal(prefixo);
+  if (t && !t.aplicado) return copia(t.depois);
+  return copia(orig).map((b, i) => {
+    const c = d.correcoes?.[QA.q.enunciado_solto && prefixo === "bloco" ? "enunciado" : `${prefixo}:${i}`];
+    return c && b.texto === c.antes ? {...b, texto: c.depois} : b;
+  });
+}
+function figuraAlt(l) {
+  const f = decisao(QA.q.id).figuras?.["alt:" + l];
+  return f && !f.aplicado ? copia(f.depois) : copia(QA.q.alternativas[l].figura);
+}
+// consertos que ainda não entraram no banco
+function pendente(d, id) {
+  if (!d) return false;
+  const abertos = [...Object.values(d.trechos || {}), ...Object.values(d.figuras || {})].some((x) => !x.aplicado);
+  return abertos || Object.entries(d.correcoes || {}).some(([c, v]) => !igual(v, IND.decisoes[id]?.correcoes?.[c]));
+}
+const consertadas = () => Object.keys(DB.decisoes).filter((id) => QS.has(id) && pendente(decisao(id), id));
+function mudouPorBaixo() {                   // o banco mudou depois do conserto: o Claude não vai conseguir gravar
+  const q = QA.q, d = decisao(q.id);
+  return ["bloco", "base"].some((p) => { const t = donoDe(p) && decisao(donoDe(p)).trechos?.[p]; return t && !t.aplicado && !igual(t.antes, listaOriginal(p)); })
+    || Object.entries(d.figuras || {}).some(([c, f]) => !f.aplicado && !igual(f.antes, q.alternativas[c.slice(4)].figura));
+}
+function mexer(dono, mudar) {                // grava e guarda o estado de antes, para o botão Desfazer
+  const antes = copia(decisao(dono)), ultimo = historico[historico.length - 1];
+  if (!gravarDecisao(dono, mudar)) return false;
+  if (!digitando || !ultimo?.digitado || ultimo.dono !== dono || Date.now() - ultimo.t > 1200) historico.push({dono, antes, t: Date.now(), digitado: digitando});
+  else ultimo.t = Date.now();                // digitação seguida conta como uma mudança só
+  if ($("desfazer")) $("desfazer").disabled = false;
+  return true;
+}
+function salvarLista(prefixo, itens) {
+  // parágrafos comuns vizinhos voltam a ser um texto só, separados por linha em branco
+  const juntos = [];
+  itens.forEach((b) => {
+    const u = juntos[juntos.length - 1];
+    if ("texto" in b && !b.texto.trim()) return;
+    if (u && "texto" in u && "texto" in b && !u.estilo && !b.estilo) u.texto += "\n\n" + b.texto;
+    else juntos.push(copia(b));
+  });
+  const orig = listaOriginal(prefixo), desenho = (bs) => bs.map((b) => "texto" in b ? htmlTexto(b) : canon(b)).join("");
+  return mexer(donoDe(prefixo), (d) => {
+    d.trechos = d.trechos || {};
+    if (desenho(juntos) === desenho(orig)) delete d.trechos[prefixo];
+    else d.trechos[prefixo] = {antes: copia(orig), depois: juntos};
+    for (const c of Object.keys(d.correcoes || {})) if (c.startsWith(prefixo + ":") || (prefixo === "bloco" && c === "enunciado")) delete d.correcoes[c];
+  });
+}
+function salvarCampo(chave, texto) {
+  const {dono, original, mostrar} = campos[chave];
+  return mexer(dono, (d) => {
+    d.correcoes = d.correcoes || {};
+    if (mostrar(texto) === mostrar(original)) delete d.correcoes[chave];
+    else d.correcoes[chave] = {antes: original, depois: texto};
+  });
+}
+function salvarAlt(l, figura) {
+  const orig = QA.q.alternativas[l].figura;
+  return mexer(QA.q.id, (d) => {
+    d.figuras = d.figuras || {};
+    if (igual(figura, orig)) delete d.figuras["alt:" + l];
+    else d.figuras["alt:" + l] = {antes: orig, depois: figura};
+  });
+}
+
+// ---- Texto na tela -> texto com marcas (**negrito**, __itálico__, ++sublinhado++, índices em Unicode)
+const htmlTexto = (b) => htmlBlocos([{tipo: "texto", estilo: b.estilo, texto: b.texto || ""}]);
+const NO_ALTO = Object.fromEntries([...SUP_N].map((c, i) => [c, [...SUP][i]])), EMBAIXO = Object.fromEntries([...SUB_N].map((c, i) => [c, [...SUB][i]]));
+NO_ALTO["-"] = "⁻"; EMBAIXO["-"] = "₋";
+const MARCAS = {bloco: [["b", "**"], ["i", "__"], ["u", "++"]], coment: [["b", "**"], ["i", "_"]]};
+function comMarcas(pedacos, modo) {
+  const marcas = MARCAS[modo === "coment" ? "coment" : "bloco"];
+  const montar = (ps, n) => {
+    if (n === marcas.length) return ps.map((p) => p.s ? [...p.t].map((c) => (p.s === "sup" ? NO_ALTO : EMBAIXO)[c] || c).join("") : p.t).join("");
+    const [qual, m] = marcas[n];
+    let out = "";
+    for (let i = 0, j; i < ps.length; i = j) {
+      for (j = i; j < ps.length && !!ps[j][qual] === !!ps[i][qual]; j++);
+      const dentro = montar(ps.slice(i, j), n + 1), [, a, meio, z] = dentro.match(/^(\s*)([\s\S]*?)(\s*)$/);
+      out += ps[i][qual] && meio ? a + m + meio + m + z : dentro;   // espaço das pontas fica fora da marca
+    }
+    return out;
+  };
+  return montar(pedacos, 0);
+}
+function textoDe(no, modo) {                 // um parágrafo da tela -> texto; <br> vira quebra de linha
+  const linhas = [[]];
+  const andar = (n, e) => {
+    if (n.nodeType === 3) {
+      const t = n.data.replace(/[\u200b\ufeff]/g, "").replace(/[\u00a0\n\t]/g, " ");
+      if (t) linhas[linhas.length - 1].push({...e, t});
+    } else if (n.nodeName === "BR") linhas.push([]);
+    else if (n.nodeName === "A") linhas[linhas.length - 1].push({...e, t: `[${n.textContent}](${n.getAttribute("href")})`});
+    else if (n.nodeType === 1) {
+      const f = {...e}, tag = n.nodeName, st = n.style;
+      if (tag === "B" || tag === "STRONG") f.b = true;
+      if (tag === "I" || tag === "EM") f.i = true;
+      if (tag === "U") f.u = true;
+      if (tag === "SUP" || tag === "SUB") f.s = tag.toLowerCase();
+      if (st.fontWeight) f.b = st.fontWeight === "bold" || +st.fontWeight >= 600;
+      if (st.fontStyle) f.i = st.fontStyle === "italic";
+      if ((st.textDecorationLine || st.textDecoration || "").includes("underline")) f.u = true;
+      n.childNodes.forEach((x) => andar(x, f));
+    }
+  };
+  no.childNodes.forEach((x) => andar(x, {}));
+  return linhas.map((l) => comMarcas(l, modo).replace(/ +/g, " ").trim()).join("\n").replace(/^\n+|\n+$/g, "");
+}
+function paragrafosDe(caixa, modo) {         // caixa editável -> [{texto, estilo}], um por parágrafo
+  const out = [];
+  let solto = null;
+  caixa.childNodes.forEach((n) => {
+    if (/^(P|DIV|UL|OL)$/.test(n.nodeName)) {
+      solto = null;
+      const aninhados = n.nodeName !== "P" && n.querySelector("p,div,ul") ? paragrafosDe(n, modo) : null;
+      if (aninhados) out.push(...aninhados);
+      else out.push({texto: /L$/.test(n.nodeName) ? [...n.children].map((li) => "- " + textoDe(li, modo)).join("\n") : textoDe(n, modo), estilo: n.dataset.est || null});
+    } else {                                 // texto fora de parágrafo (o navegador às vezes deixa assim)
+      if (!solto) { solto = document.createElement("p"); out.push({solto, estilo: null}); }
+      solto.append(n.cloneNode(true));
+    }
+  });
+  return out.map((p) => p.solto ? {texto: textoDe(p.solto, modo), estilo: null} : p).filter((p) => p.texto);
+}
+const lerCaixa = (el, modo) => modo === "simples" ? textoDe(el, modo).replace(/\n/g, " ") : paragrafosDe(el, modo).map((p) => p.texto).join("\n\n");
+function emCaixa(html) { const d = document.createElement("div"); d.innerHTML = html; return d; }
+// Prova de ida e volta: só edita formatado o que volta igual depois de convertido; o resto abre como texto puro
+function idaEVolta(html, modo, mostrar) { const d = emCaixa(html); return emCaixa(mostrar(lerCaixa(d, modo))).innerHTML === d.innerHTML; }
+const SEM_VISUAL = ["tabela", "linhas", "nota"];
+const visual = (b) => "texto" in b && !SEM_VISUAL.includes(b.estilo)
+  && (!!b.estilo || idaEVolta(htmlTexto(b), "bloco", (t) => htmlTexto({texto: t})));
+
+// ---- Figuras
+let figs = [];                               // figuras desenhadas: posição = data-f da imagem
+function htmlFig(f, classe) {
+  const i = figs.push(f) - 1, img = `<img class="${classe || "rec"}" data-f="${i}" alt="Figura da questão">`;
+  return classe ? img : `<figure class="figura recorte">${img}</figure>`;
+}
+const abrirImagem = async (src) => { const im = new Image(); im.src = src; await im.decode(); return im; };
+async function folha(P, p) { return abrirImagem((await carregar(P.paginas[p]))[p]); }
+async function telaDaFigura(f, qa) {         // canvas com o recorte e os ajustes
+  const im = f.corte ? await folha(qa.P, f.corte.p) : await abrirImagem(qa.imgs[f.img]);
+  const c = f.corte || {x: 0, y: 0, w: 1, h: 1}, W = im.naturalWidth, H = im.naturalHeight, cv = document.createElement("canvas");
+  cv.width = Math.max(1, Math.round(c.w * W)); cv.height = Math.max(1, Math.round(c.h * H));
+  const ctx = cv.getContext("2d", {willReadFrequently: true});
+  ctx.drawImage(im, Math.round(c.x * W), Math.round(c.y * H), cv.width, cv.height, 0, 0, cv.width, cv.height);
+  if (f.ajuste) ajustar(ctx, cv.width, cv.height, f.ajuste);
+  return cv;
+}
+async function pintar(im) {
+  const f = figs[im.dataset.f], qa = QA;
+  if (!f) return;
+  try {
+    if (!f.corte && !qa.imgs[f.img]) throw 0;
+    const src = f.corte || f.ajuste ? (await telaDaFigura(f, qa)).toDataURL() : qa.imgs[f.img];
+    // na proporção do texto, como em questoes.html (1 ponto do PDF ≈ 1,5 px)
+    im.onload = () => { im.style.width = Math.round(im.naturalWidth * (72 / (f.corte ? qa.P.dpi : f.dpi)) * 1.5) + "px"; };
+    im.src = src;
+  } catch (e) { im.replaceWith("[figura não encontrada]"); }
+}
+
+// ---- Recorte: ela arrasta um retângulo na página da prova
+let corte = null;                            // {rotulo, feito, pag, caixa}
+function recortar(rotulo, feito) {
+  if (!podeGravar()) return;
+  if (!$("prova").querySelector(".pag")) return brinde("Esta questão não tem página da prova para recortar.");
+  fecharCorte();
+  $("brinde").hidden = true;
+  if (innerWidth <= 560) $("meio").className = "meio ver-prova";       // celular: a prova ocupa a tela durante o recorte
+  else if (aba === "questao" && innerWidth <= 860) $("meio").className = "meio ver-juntas";
+  corte = {feito};
+  $("prova").classList.add("recortando");
+  $("prova").insertAdjacentHTML("afterbegin", `<div id="barra-corte"><span>Arraste um retângulo em volta da figura <b>(${esc(rotulo)})</b>.<span class="extra"> A sobra branca sai sozinha.</span></span>
+    <span class="linha"><button data-acao="zoom" class="mini">Ampliar ou reduzir</button><button data-acao="cancelar-corte" class="mini">Cancelar</button><button data-acao="usar-corte" id="usar-corte" class="mini forte" disabled>Usar este recorte</button></span></div>`);
+}
+function fecharCorte() {
+  corte = null;
+  $("barra-corte")?.remove(); document.querySelector(".ret")?.remove();
+  $("prova")?.classList.remove("recortando");
+  if ($("meio")) $("meio").className = "meio ver-" + aba;
+}
+function desenharRet() {
+  const {x, y, w, h} = corte.caixa;
+  let r = corte.pag.querySelector(".ret");
+  if (!r) { document.querySelector(".ret")?.remove(); corte.pag.insertAdjacentHTML("beforeend", `<div class="ret">${["00", "10", "01", "11"].map((k) => `<i data-canto="${k}"></i>`).join("")}</div>`); r = corte.pag.querySelector(".ret"); }
+  Object.assign(r.style, {left: 100 * x + "%", top: 100 * y + "%", width: 100 * w + "%", height: 100 * h + "%"});
+  $("usar-corte").disabled = w < .01 || h < .005;
+}
+const ponto = (e, pag) => { const r = pag.querySelector("img").getBoundingClientRect(), p = (v) => Math.min(1, Math.max(0, v)); return [p((e.clientX - r.left) / r.width), p((e.clientY - r.top) / r.height)]; };
+document.addEventListener("pointerdown", (e) => {
+  const pag = corte && e.button === 0 && e.target.closest(".pag");
+  if (!pag) return;
+  e.preventDefault();
+  const canto = e.target.dataset.canto, c = corte.caixa;
+  corte.pag = pag;
+  // puxando um canto, o canto oposto fica parado; fora dele, começa um retângulo novo
+  corte.fixo = canto ? [canto[0] === "0" ? c.x + c.w : c.x, canto[1] === "0" ? c.y + c.h : c.y] : ponto(e, pag);
+  corte.puxando = true;
+});
+document.addEventListener("pointermove", (e) => {
+  if (!corte?.puxando) return;
+  const [a, b] = corte.fixo, [x, y] = ponto(e, corte.pag), p = $("prova"), r = p.getBoundingClientRect();
+  if (e.clientY > r.bottom - 24) p.scrollTop += 10; else if (e.clientY < r.top + 24) p.scrollTop -= 10;   // perto da borda, rola
+  if (e.clientX > r.right - 24) p.scrollLeft += 10; else if (e.clientX < r.left + 24) p.scrollLeft -= 10;
+  corte.caixa = {x: Math.min(a, x), y: Math.min(b, y), w: Math.abs(x - a), h: Math.abs(y - b)};
+  desenharRet();
+});
+for (const t of ["pointerup", "pointercancel"]) document.addEventListener(t, () => { if (corte) corte.puxando = false; });
+async function aparar(P, c) {                // tira a sobra branca em volta
+  const cv = await telaDaFigura({corte: c}, {P}), {width: W, height: H} = cv, px = cv.getContext("2d").getImageData(0, 0, W, H).data;
+  let x0 = W, y0 = H, x1 = -1, y1 = -1;
+  for (let y = 0; y < H; y++) for (let x = 0; x < W; x++) {
+    const i = 4 * (y * W + x);
+    if (px[i] + px[i + 1] + px[i + 2] < 660) { x0 = Math.min(x0, x); x1 = Math.max(x1, x); y0 = Math.min(y0, y); y1 = Math.max(y1, y); }
+  }
+  if (x1 < 0) return null;                   // só branco
+  const m = 4, a = Math.max(0, x0 - m), b = Math.max(0, y0 - m), n = (v) => +v.toFixed(5);
+  return {p: c.p, x: n(c.x + a / W * c.w), y: n(c.y + b / H * c.h), w: n((Math.min(W, x1 + 1 + m) - a) / W * c.w), h: n((Math.min(H, y1 + 1 + m) - b) / H * c.h)};
+}
+
+// ---- Barra de formatação
+const ESTILOS = [["", "Texto comum"], ["titulo", "Título"], ["centro", "Centralizado"], ["fonte", "Referência"], ["legenda", "Legenda de figura"]];
+const barraTexto = () => `<div id="barra-texto" role="toolbar" aria-label="Formatação">
+  ${[["bold", "<b>N</b>", "Negrito"], ["italic", "<i>I</i>", "Itálico"], ["underline", "<u>S</u>", "Sublinhado"], ["superscript", "x<sup>2</sup>", "Sobrescrito (expoente)"], ["subscript", "x<sub>2</sub>", "Subscrito (índice)"]]
+    .map(([c, t, n]) => `<button data-acao="formato" data-c="${c}" title="${n}" aria-label="${n}">${t}</button>`).join("")}
+  <select id="estilo" aria-label="Tipo do parágrafo">${ESTILOS.map(([v, n]) => `<option value="${v}">${n}</option>`).join("")}</select>
+  <button data-acao="figura-aqui" title="Recorta uma figura da prova e põe depois do parágrafo onde está o cursor">+ Figura</button>
+  <button data-acao="desfazer-conserto" id="desfazer" ${historico.length ? "" : "disabled"}>↶ Desfazer</button>
+  <button data-acao="consertar" class="forte">Pronto</button></div>`;
+let ultimaCaixa = null, ultimaSelecao = null;
+document.addEventListener("selectionchange", () => {
+  const s = getSelection(), n = s.rangeCount && s.anchorNode, c = n && (n.nodeType === 1 ? n : n.parentElement)?.closest("[data-rico]");
+  if (!c || !c.contains(s.focusNode)) return;
+  ultimaCaixa = c; ultimaSelecao = s.getRangeAt(0).cloneRange();
+  document.querySelectorAll("#barra-texto [data-c]").forEach((b) => { let v = false; try { v = document.queryCommandState(b.dataset.c); } catch (e) {} b.classList.toggle("ligado", v); });
+  const p = (n.nodeType === 1 ? n : n.parentElement).closest("p");
+  if ($("estilo")) { $("estilo").disabled = c.dataset.rico !== "bloco"; $("estilo").value = p?.dataset.est || (p?.className === "cite" ? "fonte" : ""); }
+});
+function voltarSelecao() {                   // o menu e os botões tiram o foco do texto
+  if (!ultimaCaixa?.isConnected || !ultimaSelecao) return null;
+  ultimaCaixa.focus({preventScroll: true});
+  const s = getSelection(); s.removeAllRanges(); s.addRange(ultimaSelecao);
+  return ultimaCaixa;
+}
+function formatar(comando) {
+  const c = voltarSelecao(), s = getSelection(), texto = s.toString();
+  if (!c || !texto.trim()) return brinde("Selecione antes o trecho do texto, arrastando o mouse sobre ele.");
+  const coment = c.dataset.rico === "coment", indice = /script$/.test(comando);
+  if (coment && comando === "underline") return brinde("O comentário aceita negrito, itálico e índices, não sublinhado.");
+  if (indice) {
+    const tabela = comando === "superscript" ? NO_ALTO : EMBAIXO, ruim = [...texto].find((x) => x.trim() && !tabela[x]);
+    if (ruim && !document.queryCommandState(comando)) return brinde(`Não dá para pôr “${ruim}” ${comando === "superscript" ? "sobrescrito" : "subscrito"}: o banco só aceita números, sinais e algumas letras minúsculas.`);
+    if (coment) { document.execCommand("insertText", false, [...texto].map((x) => tabela[x] || x).join("")); return; }
+    const outro = comando === "superscript" ? "subscript" : "superscript";
+    if (document.queryCommandState(outro)) document.execCommand(outro);
+  }
+  document.execCommand("styleWithCSS", false, false);
+  document.execCommand(comando);             // dispara "input", que grava
+}
+function mudarEstilo(est) {
+  const c = voltarSelecao();
+  if (!c || c.dataset.rico !== "bloco") return brinde("Clique antes no parágrafo que quer mudar.");
+  const r = getSelection().getRangeAt(0), ps = [...c.querySelectorAll("p")].filter((p) => r.intersectsNode(p));
+  if (!ps.length) return brinde("Clique antes no parágrafo que quer mudar.");
+  ps.forEach((p) => {
+    if (est) p.dataset.est = est; else delete p.dataset.est;
+    p.className = CLASSE_ESTILO[est] || "";
+    if (!est && FONTE.test(p.textContent) && p.textContent.length < 400) { p.className = "cite"; brinde("Este parágrafo tem cara de referência (“Disponível em”, autor em maiúsculas): a página sempre o mostra como referência."); }
+  });
+  salvarLista(c.dataset.lista, lerLista(c.dataset.lista));
+}
+
+// ---- Enunciado em edição: caixas de texto e figuras, na ordem
+let itensTela = new Map();                   // elemento -> figura ou texto puro
+function listaEditavel(prefixo) {
+  const partes = [];
+  lista(prefixo).forEach((b) => {
+    const u = partes[partes.length - 1];
+    if (visual(b)) { if (u?.textos) u.textos.push(b); else partes.push({textos: [b]}); } else partes.push(b);
+  });
+  if (!partes.length) partes.push({textos: [{texto: ""}]});
+  return `<div class="enunciado" data-partes="${prefixo}">` + partes.map((p, i) => {
+    if (p.textos) return `<div class="rico" contenteditable="true" spellcheck="true" data-rico="bloco" data-lista="${prefixo}">${p.textos.map((b) => {
+      const d = emCaixa(htmlTexto(b) || "<p><br></p>");
+      if (b.estilo) [...d.children].forEach((x) => { x.dataset.est = b.estilo; });
+      return d.innerHTML; }).join("")}</div>`;
+    if ("texto" in p) return `<div class="cru" data-item="${i}"><div class="previa">${htmlTexto(p)}</div><textarea data-cru="${prefixo}" aria-label="Texto">${esc(p.texto)}</textarea></div>`;
+    return `<div class="fig" data-item="${i}">${htmlFig(p)}${botoesFig(p, true)}</div>`;
+  }).join("") + `</div>`;
+}
+// "refazer": o Claude acha a mesma figura no PDF e desenha de novo com mais resolução (alternativa fica em 200 dpi, limite da página do banco)
+const botoesFig = (f, move) => `<div class="linha botoes-fig"><button class="mini" data-acao="recortar-de-novo">Recortar de novo</button><button class="mini" data-acao="melhorar">Melhorar imagem</button>
+  ${move ? `<button class="mini" data-acao="mover" data-n="-1" aria-label="Subir a figura">↑</button><button class="mini" data-acao="mover" data-n="1" aria-label="Descer a figura">↓</button>` : ""}<button class="mini" data-acao="tirar">Tirar</button></div>${f.refazer ? `<p class="peq mudo">Vai ser refeita do PDF com mais resolução quando o Claude gravar.</p>` : ""}`;
+function ligarItens() {                      // depois de desenhar, liga cada pedaço da tela ao seu dado
+  itensTela = new Map();
+  $("questao").querySelectorAll(".fig").forEach((el) => itensTela.set(el, figs[el.querySelector("img[data-f]").dataset.f]));
+  $("questao").querySelectorAll("[data-partes]").forEach((c) => {
+    const crus = lista(c.dataset.partes).filter((b) => "texto" in b && !visual(b));
+    c.querySelectorAll(".cru").forEach((el, i) => itensTela.set(el, crus[i]));
+  });
+}
+function lerLista(prefixo, soParagrafos) {   // tela -> itens (um por parágrafo); soParagrafos: também devolve o elemento
+  const out = [];
+  [...$("questao").querySelector(`[data-partes="${prefixo}"]`).children].forEach((el) => {
+    if (el.dataset.rico) {
+      const ps = paragrafosDe(el, "bloco");
+      ps.forEach((p) => out.push(soParagrafos ? {item: p, el} : p));
+    } else out.push(soParagrafos ? {item: itensTela.get(el), el} : itensTela.get(el));
+  });
+  return out;
+}
+function redesenhar() {                      // mantém a rolagem
+  const y = $("questao").scrollTop;
+  desenharQuestao(); $("questao").scrollTop = y;
+}
+const ondeFig = (b) => { const el = b.closest(".fig"), alt = b.closest("[data-alt]")?.dataset.alt; return {el, alt, lista: b.closest("[data-partes]")?.dataset.partes, f: itensTela.get(el)}; };
+function trocarFig(o, nova) {                // nova = null tira a figura
+  if (o.alt) return salvarAlt(o.alt, nova);
+  const itens = lerLista(o.lista, true).map((x) => x.el === o.el ? nova : x.item).filter(Boolean);
+  return salvarLista(o.lista, itens);
+}
+const ACOES_CONSERTO = {
+  consertar: () => {
+    if (!consertando && !podeGravar()) return;
+    fecharCorte(); consertando = !consertando; historico = []; ultimaCaixa = null; redesenhar();
+    if (consertando) { document.execCommand("defaultParagraphSeparator", false, "p"); $("questao").scrollTop = 0; }
+  },
+  formato: (b) => formatar(b.dataset.c),
+  "desfazer-conserto": () => {
+    const h = historico.pop();
+    if (!h || !podeGravar()) return;
+    guardar("decisoes", h.dono, Object.assign({decisao: null, nota: "", prova: QS.get(h.dono).prova, versao: QS.get(h.dono).versao}, h.antes));
+    redesenhar();
+  },
+  descartar: () => {
+    const donos = [...new Set([QA.q.id, QA.donoBase].filter(Boolean))], antes = donos.map((id) => [id, copia(decisao(id))]);
+    const limpar = (x) => Object.fromEntries(Object.entries(x || {}).filter(([, v]) => v.aplicado));
+    donos.forEach((id) => gravarDecisao(id, (d) => { d.trechos = limpar(d.trechos); d.figuras = limpar(d.figuras); d.correcoes = copia(IND.decisoes[id]?.correcoes || {}); }));
+    historico = []; redesenhar();
+    brinde("Consertos descartados.", () => { antes.forEach(([id, d]) => guardar("decisoes", id, d)); if (QA) redesenhar(); });
+  },
+  "figura-aqui": () => {
+    const c = ultimaCaixa?.isConnected && ultimaCaixa.dataset.rico === "bloco" ? ultimaCaixa : null, prefixo = c?.dataset.lista || "bloco";
+    const no = c && ultimaSelecao.endContainer, p = no && (no.nodeType === 1 ? no : no.parentElement).closest("p");
+    recortar("vai entrar no enunciado", (corteFeito) => {
+      // posição: depois do parágrafo do cursor; sem cursor, no fim
+      const itens = lerLista(prefixo, true);
+      let i = itens.length;
+      if (p?.isConnected) {
+        const ate = emCaixa(""); for (const x of c.childNodes) { ate.append(x.cloneNode(true)); if (x === p) break; }
+        i = itens.findIndex((x) => x.el === c) + paragrafosDe(ate, "bloco").length;
+      }
+      const novos = itens.map((x) => x.item); novos.splice(i, 0, {corte: corteFeito});
+      return salvarLista(prefixo, novos);
+    });
+  },
+  "recortar-alt": (b) => { const l = b.dataset.l; recortar("alternativa " + l, (c) => salvarAlt(l, {corte: c})); },
+  "recortar-de-novo": (b) => {
+    const o = ondeFig(b);
+    recortar(o.alt ? "alternativa " + o.alt : "troca a figura atual", (c) => trocarFig(o, {corte: c}));
+  },
+  tirar: (b) => { if (podeGravar() && trocarFig(ondeFig(b), null)) redesenhar(); },
+  mover: (b) => {
+    const o = ondeFig(b), itens = lerLista(o.lista, true), i = itens.findIndex((x) => x.el === o.el), j = i + +b.dataset.n;
+    if (j < 0 || j >= itens.length) return brinde("A figura já está na ponta.");
+    [itens[i], itens[j]] = [itens[j], itens[i]];
+    if (salvarLista(o.lista, itens.map((x) => x.item))) redesenhar();
+  },
+  melhorar: (b) => {
+    const o = ondeFig(b), aberto = o.el.querySelector(".ajustes");
+    if (aberto) return aberto.remove();
+    const a = o.f.ajuste || {};
+    b.parentNode.insertAdjacentHTML("afterend", `<div class="ajustes">${[["brilho", "Brilho", -60, 60], ["contraste", "Contraste", -60, 80], ["nitidez", "Nitidez", 0, 100]].map(([k, n, min, max]) =>
+      `<label>${n}<input type="range" data-ajuste="${k}" min="${min}" max="${max}" step="5" value="${a[k] || 0}"><output>${a[k] || 0}</output></label>`).join("")}
+      <div class="linha"><button class="mini" data-acao="ajuste-pronto">Sugestão automática</button><button class="mini" data-acao="ajuste-zero">Voltar ao normal</button>
+      ${o.f.img && !o.alt && QA.P.pdf ? `<button class="mini" data-acao="refazer">${o.f.refazer ? "Não refazer do PDF" : "Refazer do PDF com mais resolução"}</button>` : ""}</div></div>`);
+  },
+  refazer: (b) => {
+    const o = ondeFig(b), f = copia(o.f);
+    if (f.refazer) delete f.refazer; else f.refazer = true;
+    if (trocarFig(o, f)) redesenhar();
+  },
+  "ajuste-pronto": (b) => aplicarAjuste(b, {brilho: 0, contraste: 10, nitidez: 25}),
+  "ajuste-zero": (b) => aplicarAjuste(b, {brilho: 0, contraste: 0, nitidez: 0}),
+  zoom: () => { document.querySelectorAll(".pag").forEach((p) => p.classList.toggle("grande")); irParaQuestaoNaProva(); },
+  "cancelar-corte": () => fecharCorte(),
+  "usar-corte": async () => {
+    const c = corte, qa = QA, img = c.pag.querySelector("img");
+    const pronto = await aparar(qa.P, {p: +img.dataset.p, ...c.caixa}).catch(() => null);
+    if (corte !== c || QA !== qa) return;    // ela cancelou ou mudou de questão
+    if (!pronto) return brinde("Este retângulo só tem fundo branco. Tente de novo.");
+    if (c.feito(pronto)) { fecharCorte(); redesenhar(); brinde("Figura no lugar. Esta prévia fica mais nítida quando o Claude gravar."); }
+  },
+};
+function aplicarAjuste(el, valores) {
+  const o = ondeFig(el), f = copia(o.f), a = {brilho: 0, contraste: 0, nitidez: 0, ...f.ajuste, ...valores};
+  if (Object.values(a).some(Boolean)) f.ajuste = a; else delete f.ajuste;
+  o.el.querySelectorAll("[data-ajuste]").forEach((x) => { x.value = a[x.dataset.ajuste]; x.nextElementSibling.textContent = x.value; });
+  if (!trocarFig(o, f)) return;
+  const im = o.el.querySelector("img[data-f]");
+  figs[im.dataset.f] = f; itensTela.set(o.el, f);
+  clearTimeout(o.el._t); o.el._t = setTimeout(() => pintar(im), 60);
+}
+document.addEventListener("mousedown", (e) => { if (e.target.closest("#barra-texto button")) e.preventDefault(); });   // não perde a seleção
+document.addEventListener("paste", (e) => {  // cola sem a formatação de fora
+  if (!e.target.closest?.("[data-rico]")) return;
+  e.preventDefault();
+  document.execCommand("insertText", false, e.clipboardData.getData("text/plain").replace(/\r/g, ""));
+});
+document.addEventListener("keydown", (e) => { if (e.key === "Enter" && e.target.dataset?.rico === "simples") e.preventDefault(); if (e.key === "Escape" && corte) fecharCorte(); });
+document.addEventListener("input", (e) => {
+  const t = e.target, d = t.dataset || {};
+  digitando = !!d.cru || !!d.campo || !!d.ajuste || /^(insertText|deleteContent)/.test(e.inputType || "");
+  if (d.rico) {
+    if (!podeGravar()) { digitando = false; return; }
+    if (d.rico === "bloco") salvarLista(d.lista, lerLista(d.lista)); else salvarCampo(d.chave, lerCaixa(t, d.rico));
+  } else if (d.cru) {                        // tabela ou poema numerado: texto puro, com a prévia em cima
+    const el = t.closest(".cru"), item = {...itensTela.get(el), texto: t.value};
+    itensTela.set(el, item);
+    if (salvarLista(d.cru, lerLista(d.cru))) el.querySelector(".previa").innerHTML = htmlTexto(item);
+  } else if (d.campo) {
+    if (salvarCampo(d.campo, t.value)) t.previousElementSibling.innerHTML = campos[d.campo].mostrar(t.value) || "[vazio]";
+  } else if (d.ajuste) aplicarAjuste(t, {[d.ajuste]: +t.value});
+  digitando = false;
+});
+
 // Só aparecem em janela estreita; a escolha vale para as próximas questões
 let aba = "juntas";
 const abas = () => `<div class="abas">${[["juntas", "As duas"], ["questao", "Questão"], ["prova", "Prova"]].map(([v, t]) =>
@@ -605,14 +1067,6 @@ function gravarDecisao(id, mudar) {
   guardar("decisoes", id, d);
   return true;
 }
-function corrigir(chave, texto) {
-  const {dono, original} = campos[chave];
-  return gravarDecisao(dono, (d) => {
-    d.correcoes = d.correcoes || {};
-    if (texto === original) delete d.correcoes[chave];
-    else d.correcoes[chave] = {antes: original, depois: texto};
-  });
-}
 
 // ================================================================ Cliques e digitação
 function mudarProblema(id, novo) { guardar("problemas", id, Object.assign(copia(DB.problemas[id]), novo)); }
@@ -673,30 +1127,23 @@ const ACOES = {
     mudar(!era);
     if (!era && pronto) brinde("Marcada para sair do banco.", () => mudar(false));
   },
-  corrigir: (b) => {
-    if (!podeGravar()) return;
-    const caixa = b.closest(".campo"), aberta = caixa.querySelector("textarea");
-    if (aberta) { aberta.remove(); b.textContent = "Corrigir texto"; return; }
-    const t = document.createElement("textarea");
-    t.value = valor(b.dataset.chave); t.dataset.texto = b.dataset.chave; t.setAttribute("aria-label", "Texto corrigido");
-    caixa.append(t); crescer(t); b.textContent = "Fechar"; t.focus();
-  },
-  desfazer: (b) => { if (corrigir(b.dataset.chave, campos[b.dataset.chave].original)) desenharQuestao(true); },
   borda: (b) => {
     const {chave, dono, imagem: arquivo} = b.dataset;
     if (gravarDecisao(dono, (d) => {
       d.bordas = d.bordas || {};
       if (d.bordas[chave]) delete d.bordas[chave];
       else d.bordas[chave] = {imagem: arquivo, nota: "", situacao: "pendente"};
-    })) desenharQuestao(true);
+    })) redesenhar();
   },
+  ...ACOES_CONSERTO,
 };
 document.addEventListener("click", (e) => {
   const b = e.target.closest("[data-acao]");
   if (b) return ACOES[b.dataset.acao](b);
-  if (e.target.matches(".pag img")) { e.target.parentNode.classList.toggle("grande"); irParaQuestaoNaProva(); }
+  if (!corte && e.target.matches(".pag img")) { e.target.parentNode.classList.toggle("grande"); irParaQuestaoNaProva(); }
 });
 document.addEventListener("change", (e) => {
+  if (e.target.id === "estilo") mudarEstilo(e.target.value);
   if (e.target.id === "lista") abrirFundo(e.target.value);
   if (e.target.id === "filtro") { lembrar("fundo", {filtro: e.target.value}); telaFundo(); }
 });
@@ -708,13 +1155,7 @@ document.addEventListener("input", (e) => {
   if (t.id === "rascunho") { L.rascunho = t.value; guardarLote(); }
   else if (t.id === "nota") gravarDecisao($("lista").value, (d) => { d.nota = t.value; });
   else if (b.problema) mudarProblema(b.problema, {texto: t.value});
-  else if (b.texto) {
-    corrigir(b.texto, t.value);
-    const caixa = t.closest(".campo"), c = correcao(b.texto);
-    caixa.querySelector(".previa").innerHTML = campos[b.texto].mostrar(t.value) || "[vazio]";
-    caixa.querySelector(".situacao").innerHTML = estadoCampo(b.texto);
-    caixa.classList.toggle("corrigido", !!c);
-  } else if (b.borda) gravarDecisao(b.dono, (d) => { Object.assign(d.bordas[b.borda], {nota: t.value, situacao: "pendente"}); });
+  else if (b.borda) gravarDecisao(b.dono, (d) => { Object.assign(d.bordas[b.borda], {nota: t.value, situacao: "pendente"}); });
 });
 
 // ================================================================ Começo

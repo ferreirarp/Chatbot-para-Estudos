@@ -7,8 +7,11 @@ Slug: `2d808deb-11af-4c66-af54-6bdd2a8b4583`. No ar desde 26/12/2026: 2013 regul
 ## O que a página faz
 - **Lote** (principal): 5, 10 ou 20 questões sorteadas, variando ano, área e tipo, sem repetir as já vistas. Cada uma ao lado da
   página do PDF. Ela escreve os problemas gerais e marca questões como exemplo.
-- **Olhar a fundo**: as que ela separou, as com aviso automático ou a prova inteira. Aprovar, apontar problema, corrigir texto e
-  comentário, marcar borda errada.
+- **Olhar a fundo**: as que ela separou, as com aviso automático ou a prova inteira. Aprovar, apontar problema, consertar, marcar borda errada.
+- **Consertar esta questão** (pedido dela, 27/12; no lote e a fundo): edição do texto já formatado (negrito, itálico, sublinhado, sobrescrito,
+  subscrito, título, centralizado, referência, legenda), nas alternativas e no comentário também. Figuras: recortar arrastando um retângulo na página da
+  prova, para o enunciado ou uma alternativa; recortar de novo, mover, tirar, ajustar brilho, contraste e nitidez, refazer do PDF com mais resolução.
+  O que ela vê é prévia; o banco só muda no `receber`. A página inicial lista as questões consertadas que esperam.
 - Tudo fica guardado no banco de dados da própria página. Ela não baixa nem anexa nada.
 - **Questão e página escaneada sempre juntas (pedido dela, 26/12):** lado a lado; até 860 px a prova já abre ampliada na coluna da questão e há os
   botões "As duas", "Questão" e "Prova"; até 560 px (celular), questão em cima e prova embaixo.
@@ -19,7 +22,10 @@ Slug: `2d808deb-11af-4c66-af54-6bdd2a8b4583`. No ar desde 26/12/2026: 2013 regul
 1. `git pull`. Ferramenta `mcp__claude-artifacts__db_list` com o slug acima, `as_file: true`, `limit: 1000`, uma vez para a coleção
    `problemas` e outra para `decisoes`. Cada resposta diz onde salvou o arquivo (coleção vazia não gera arquivo).
 2. `python3 scripts/revisao_humana.py receber <arquivo1> <arquivo2>`: mostra os problemas abertos com os exemplos, registra tudo em
-   `docs/revisao-humana/` e já aplica as correções de texto que ela fez a fundo. Na saída:
+   `docs/revisao-humana/` e já aplica os consertos de texto e de figura que ela fez. Na saída:
+   - **FIGURAS NOVAS**: recortadas do PDF (300 dpi; alternativa, 200). Abrir cada uma, conferir a borda e pôr no commit pelo nome, junto com
+     `edicoes.json`, `banco_questoes.js`, as fichas que mudarem e `docs/revisao-humana/<ano>.json`.
+   - **aviso "ficou diferente do conserto dela"**: o script de formatação mudou o que ela fez; ver a questão antes do commit.
    - **"o texto mudou depois que ela viu"**: conferir se o problema ainda existe antes de consertar.
    - **CONFLITO**: o texto mudou no repositório depois que ela corrigiu; não foi gravado. Mostrar a ela.
    - **RECORTAR DE NOVO**: borda errada. Refazer a figura (`docs/regras/correcao.md`), trocar `situacao` para `"refeita"` e `data`
@@ -50,6 +56,10 @@ passo 2 em diante. Na primeira vez baixa o PDF do INEP. Ler as linhas AVISO.
 - `lotes/<id>`: questões do lote, quais ela viu e a versão de cada texto, posição e rascunho.
 - `problemas/<id>`: `texto`, `situacao` (aberto, consertado, resolvido, apagado), `resposta`, `exemplos` (id e versão vista).
 - `decisoes/<id da questão>`: igual a `docs/revisao-humana/<ano>.json`, mais `versao` e `separada`. Vale a mais recente entre as duas.
+  Dentro da decisão: `trechos.bloco` e `trechos.base` = `{antes, depois}` (lista inteira de parágrafos e figuras); `figuras["alt:A"]` =
+  `{antes, depois}`; figura = `{img, dpi}` ou `{corte: {p, x, y, w, h}}` (página e posição de 0 a 1), com `ajuste` e `refazer` opcionais.
+  `aplicado: true` é posto pelo `receber` quando grava. Em questão de autoria, `trechos` e `figuras` não são gravados: o script avisa, passar à mão.
+- Parágrafo que ela deixou como texto comum vai para o banco com `estilo: "normal"`: assim `formatar_textos.py` não refaz a formatação que ela tirou.
 - Versão = código do texto da questão + código do comentário; muda quando o conteúdo muda.
 
 ## Arquivos
@@ -75,6 +85,12 @@ corrigir, borda errada, aprovar; as 7 aprovadas do D1 aparecem; celular (390 px)
 
 **Não testado:** botão "Copiar o pedido" na página real.
 
+## Testes do conserto (27/12/2026)
+- As 185 questões abertas em edição, uma a uma: nenhum texto muda sem ela editar. Só um trecho (D1 Q064) abre como texto com símbolos.
+- Formatar, recortar, ajustar, desfazer, descartar e recarregar, a 1190, 720 e 390 px. As 73 figuras de enunciado foram reencontradas no PDF.
+- `receber` numa cópia: texto, estilo, figura no enunciado e em alternativa, tirar figura, conflito, segunda vez sem repetir.
+- Não testado: texto compartilhado (as duas provas no ar não têm), toque no celular (só mouse) e a página real com a conta dela.
+
 ## Verificador
-586 pendências no fim. Antes, o último número anotado era 585 (`revisao-humana.md`), de antes de juntar o trabalho das outras sessões;
+27/12: ver o commit do conserto visual (mesmo número antes e depois). Em 26/12, 586 pendências no fim. Antes, o último número anotado era 585 (`revisao-humana.md`), de antes de juntar o trabalho das outras sessões;
 esta área não muda o banco nem as fichas.

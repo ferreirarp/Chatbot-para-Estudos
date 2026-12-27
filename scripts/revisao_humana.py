@@ -10,12 +10,13 @@ Uso:
       depois de publicar: anota em docs/revisao-humana/online.json o que está no ar
   python3 scripts/revisao_humana.py receber <arquivo do db_list> [...]
       traz da página os problemas gerais (docs/revisao-humana/problemas.json) e as decisões por questão
-      (docs/revisao-humana/<ano>.json), e aplica as correções de texto
+      (docs/revisao-humana/<ano>.json), e aplica os consertos de texto e de figura
   python3 scripts/revisao_humana.py aplicar 2013_regular_D1_CD1
       aplica de novo as correções já guardadas (ex.: um lote antigo de fichas desfez alguma)
 
 Onde cada correção é gravada:
   texto da questão do ENEM  -> data/enem/edicoes/edicoes.json (o banco é gerado de novo)
+  figura recortada ou melhorada -> data/enem/<ano>/img/blocos/*_ed<N>.png (arquivo novo; o antigo fica) e edicoes.json
   questão de autoria        -> data/proprias/<colecao>.json (corrigir ou excluir)
   comentário                -> data/enem/comentarios/<prova>.json
 Cada correção leva o texto de antes: se ele mudou no repositório nesse meio-tempo (outra sessão), a
@@ -45,6 +46,9 @@ PROBLEMAS = DECISOES / "problemas.json"  # problemas gerais que ela escreveu na 
 SITE = RAIZ / ".cache" / "revisao-online"
 MODELO = RAIZ / "scripts" / "revisao_online.html"
 DPI = 130
+DPI_FIGURA = 300  # figura recortada na revisão (as da extração têm 200)
+DPI_ALTERNATIVA = 200  # questoes.html desenha figura de alternativa contando com 200
+SEMELHANCA = 0.8  # abaixo disso, a figura do banco não é considerada a mesma do PDF
 PACOTE = 2_000_000  # tamanho aproximado de cada pacote de imagens (o artifact aceita 511 arquivos por versão)
 CAMPOS_FICHA = ("enunciado", "correta", "distratores", "resposta", "erros", "dica", "analise", "recursos", "professor")
 
@@ -74,7 +78,8 @@ def resumo(dados):
 def bloco_pronto(b):
     if b["tipo"] == "figura":
         return {"img": b["imagem"], "dpi": b.get("dpi", 200)}
-    return {"texto": b["texto"], "estilo": b.get("estilo")}
+    # "normal" é o parágrafo comum que ela formatou à mão (a marca impede o script de formatação de refazer)
+    return {"texto": b["texto"], "estilo": None if b.get("estilo") == "normal" else b.get("estilo")}
 
 
 def arquivo_decisoes(prova):
@@ -117,9 +122,15 @@ def lugar_da_questao(mapa, numero, lingua):
     return [[ip + 1, col, alt]] + ([[ip + 2, None, None]] if ultima else [])
 
 
-def em_webp(imagem):
-    buf = io.BytesIO()
-    imagem.convert("RGB").save(buf, "WEBP", quality=60)
+def em_webp(imagem, figura=False):
+    """Página da prova: compactada, só para conferir. Figura: sem perda (foto, com muitas cores: quase sem)."""
+    buf, imagem = io.BytesIO(), imagem.convert("RGB")
+    if not figura:
+        imagem.save(buf, "WEBP", quality=60)
+    elif imagem.getcolors(maxcolors=4096):
+        imagem.save(buf, "WEBP", lossless=True)
+    else:
+        imagem.save(buf, "WEBP", quality=92)
     return "data:image/webp;base64," + base64.b64encode(buf.getvalue()).decode()
 
 
@@ -252,8 +263,8 @@ def montar_prova(prova, banco, textos_base, avisos_verificador, registro):
     sem_ficha = sum(not q["ficha"] for q in questoes)
     if sem_ficha:
         print(f"AVISO: {prova}: {sem_ficha} questões sem comentário")
-    onde = empacotar(prova, "f", ((c, em_webp(Image.open(RAIZ / c))) for c, v in figuras.items() if v))
-    dados = {"prova": prova, "pdf": reg["pdf"], "imagens": onde, "paginas": reg["paginas"], "questoes": questoes}
+    onde = empacotar(prova, "f", ((c, em_webp(Image.open(RAIZ / c), True)) for c, v in figuras.items() if v))
+    dados = {"prova": prova, "pdf": reg["pdf"], "dpi": DPI, "imagens": onde, "paginas": reg["paginas"], "questoes": questoes}
     (SITE / f"provas/{prova}.json").write_text(json.dumps(dados, ensure_ascii=False), encoding="utf-8")
     q0 = banco[ids[0]]["prova"]
     dia = re.search(r"_D(\d)", prova)
@@ -280,7 +291,7 @@ def regras_da_pagina():
     js = "\n".join(trecho(t) for t in (
         "const esc =", "const SUP =", "const SUB =", "const SUBLINHADO =", "const fmt =", "const indices =",
         "const FONTE =", "function paragrafos(", "const CLASSE_ESTILO =", "const htmlLinhas =", "function htmlBlocos(",
-        "function textoComent("))
+        "function textoComent(", "function ajustar("))
     css = "\n".join(l for l in linhas if re.match(r"\.(enunciado|b-|figura\.recorte|alt-img)", l))
     return js, css
 
@@ -346,18 +357,39 @@ CAMPO = re.compile(r"base:\d+|bloco:\d+|enunciado|alt:[A-E]|ficha:(enunciado|cor
                    r"|distratores\.[A-E]|professor\.(analise|em_sala|atualidades))")
 
 
+def item_valido(x):
+    """Um parágrafo {texto, estilo} ou uma figura {img, dpi} ou {corte: {p, x, y, w, h}}, com ajuste opcional."""
+    if "texto" in x:
+        return isinstance(x["texto"], str) and x.get("estilo") in (None, "titulo", "centro", "fonte", "legenda", "tabela", "linhas", "nota")
+    a, c = x.get("ajuste") or {}, x.get("corte")
+    if any(k not in ("brilho", "contraste", "nitidez") or not -100 <= v <= 100 for k, v in a.items()):
+        return False
+    if c:
+        return isinstance(c["p"], int) and 0 <= c["x"] < c["x"] + c["w"] <= 1.001 and 0 <= c["y"] < c["y"] + c["h"] <= 1.001
+    return isinstance(x.get("img"), str)
+
+
+def figuras_de(itens):
+    """Arquivos de imagem citados: o conserto só pode usar os que a questão já tinha."""
+    return {x["img"] for x in itens if x and x.get("img")}
+
+
 def validar_registro(qid, d, prefixo):
     ok = (re.fullmatch(re.escape(prefixo) + r"\d{3}(-(ingles|espanhol))?", qid)
           and d.get("decisao") in ("aprovado", "problema", None)
           and all(CAMPO.fullmatch(c) and isinstance(v.get("antes"), str) and isinstance(v.get("depois"), str)
                   for c, v in (d.get("correcoes") or {}).items())
+          and all(c in ("base", "bloco") and all(item_valido(x) for x in v["antes"] + v["depois"])
+                  and figuras_de(v["depois"]) <= figuras_de(v["antes"]) for c, v in (d.get("trechos") or {}).items())
+          and all(re.fullmatch("alt:[A-E]", c) and all(x is None or "texto" not in x and item_valido(x) for x in (v["antes"], v["depois"]))
+                  and figuras_de([v["depois"]]) <= figuras_de([v["antes"]]) for c, v in (d.get("figuras") or {}).items())
           and (not d.get("excluir") or qid.startswith("proprio-")))  # só questão de autoria pode ser excluída
     if not ok:
         sys.exit(f"Registro inválido em {qid}. Nada foi gravado.")
 
 
 def vazio(d):
-    return not any(d.get(k) for k in ("decisao", "nota", "correcoes", "bordas", "excluir"))
+    return not any(d.get(k) for k in ("decisao", "nota", "correcoes", "trechos", "figuras", "bordas", "excluir"))
 
 
 def guardar(prova, decisoes):
@@ -449,6 +481,11 @@ def corrigir_enem(qid, campo, c, banco, textos_base, edicoes, resultado):
     if tipo in ("base", "bloco"):
         blocos = (textos_base[alvo] if tipo == "base" else q)["blocos"] or []
         i = int(resto)
+        # correção antiga já gravada: o script de formatação pode ter dividido o bloco ou posto negrito depois
+        letras = lambda t: "".join(x for x in t if x.isalnum())
+        if c["antes"] != (blocos[i].get("texto") if i < len(blocos) else None) \
+                and letras(c["depois"]) in letras("".join(b.get("texto") or "" for b in blocos)):
+            return resultado["ja"].append(onde)
         if i >= len(blocos) or blocos[i]["tipo"] != "texto":
             return resultado["conflito"].append(onde)
         if not trocar(blocos[i], "texto", c, onde, resultado):
@@ -470,10 +507,171 @@ def corrigir_enem(qid, campo, c, banco, textos_base, edicoes, resultado):
             campos["enunciado"] = campos["enunciado"].replace(c["antes"], c["depois"], 1)
         else:
             resultado["aviso"].append(f"{qid}: conferir o campo 'enunciado' em edicoes.json (a busca usa esse texto)")
-    campos.update(novos)
+    anotar_edicao(edicoes, alvo, novos)
+
+
+# ---- consertos com formatação e figura
+
+def limpo(x):
+    """Sem as chaves vazias, para comparar o que veio da página com o que está no banco."""
+    if isinstance(x, dict):
+        return {k: limpo(v) for k, v in x.items() if v is not None}
+    return [limpo(v) for v in x] if isinstance(x, list) else x
+
+
+def pdf_da_prova(prova):
+    import pypdfium2
+    fonte = ler_json(REGISTRO)["provas"][prova]["pdf"]
+    return pypdfium2.PdfDocument(str(baixar(fonte, CACHE / "revisao-humana" / f"{prova}.pdf", contexto_ssl())))
+
+
+def recorte_do_pdf(doc, corte, dpi):
+    pg = doc[corte["p"] - 1]
+    larg, alt = pg.get_size()
+    # crop: quanto tirar de cada lado (esquerda, embaixo, direita, em cima), em pontos
+    lados = (corte["x"] * larg, (1 - corte["y"] - corte["h"]) * alt, (1 - corte["x"] - corte["w"]) * larg, corte["y"] * alt)
+    return pg.render(scale=dpi / 72, crop=tuple(max(0, v) for v in lados)).to_pil().convert("RGB")
+
+
+def achar_no_pdf(doc, imagem, paginas):
+    """Lugar da figura no PDF: compara o recorte de 200 dpi com a página desenhada em 200 dpi (correlação por FFT).
+    Devolve o corte, ou None se nenhum lugar bater quase ponto a ponto."""
+    import numpy as np
+    alvo = np.asarray(imagem.convert("L"), float)
+    a, melhor = 255 - alvo, (0, None)
+    for p in paginas:
+        pag = 255 - np.asarray(doc[p - 1].render(scale=200 / 72).to_pil().convert("L"), float)
+        (H, W), (h, w) = pag.shape, a.shape
+        if h > H or w > W:
+            continue
+        tam = (H, W)
+        cruz = np.fft.irfft2(np.fft.rfft2(pag, tam) * np.conj(np.fft.rfft2(a, tam)), tam)[:H - h + 1, :W - w + 1]
+        s = np.pad(np.cumsum(np.cumsum(pag ** 2, 0), 1), ((1, 0), (1, 0)))
+        soma = s[h:, w:] - s[:-h, w:] - s[h:, :-w] + s[:-h, :-w]
+        # semelhança de 0 a 1 em cada posição (1 = igual); traço fino deslocado menos de um ponto dá perto de 0,9
+        nota = cruz / np.sqrt(np.maximum(soma, 1) * (a ** 2).sum() + 1)
+        y, x = np.unravel_index(nota.argmax(), nota.shape)
+        if nota[y, x] > melhor[0]:
+            melhor = (nota[y, x], {"p": p, "x": max(0, x - 1) / W, "y": max(0, y - 1) / H,
+                                        "w": min(W - x, w + 2) / W, "h": min(H - y, h + 2) / H})
+    return melhor[1] if melhor[0] > SEMELHANCA else None
+
+
+def ajustar_imagem(im, a):
+    """Mesma conta de ajustar() em questoes.html: brilho e contraste por tabela, nitidez pelos vizinhos."""
+    from PIL import ImageFilter
+    if a.get("brilho") or a.get("contraste"):
+        c = a.get("contraste", 0) * 2.55
+        f = 259 * (c + 255) / (255 * (259 - c))
+        im = im.point([max(0, min(255, round(f * (v - 128) + 128 + a.get("brilho", 0) * 2.55))) for v in range(256)] * 3)
+    if a.get("nitidez"):
+        k = a["nitidez"] / 100 * 1.5
+        im = im.filter(ImageFilter.Kernel((3, 3), (0, -k, 0, -k, 1 + 4 * k, -k, 0, -k, 0), scale=1))
+    return im
+
+
+class Figuras:
+    """Faz os arquivos novos das figuras de uma prova. O nome leva _ed1, _ed2...: nenhum arquivo é sobrescrito."""
+
+    def __init__(self, prova):
+        self.prova, self.doc, self.novos, self.falhas = prova, None, [], []
+
+    def fazer(self, qid, x, parte):
+        """{img, dpi} pronto para o banco. Figura sem corte, ajuste ou refazer volta como está."""
+        from PIL import Image
+        corte, dpi = x.get("corte"), DPI_ALTERNATIVA if parte.startswith("alt") else DPI_FIGURA
+        if not corte and not x.get("ajuste") and not x.get("refazer"):
+            return {"img": x["img"], "dpi": x.get("dpi", 200)}
+        if (corte or x.get("refazer")) and not self.doc:
+            self.doc = pdf_da_prova(self.prova)
+        if not corte and x.get("refazer"):
+            numero, lingua = re.search(r"-Q(\d+)(?:-(\w+))?$", qid).groups()
+            lugares = lugar_da_questao(ler_json(REGISTRO)["provas"][self.prova]["mapa"], int(numero), lingua)
+            corte = achar_no_pdf(self.doc, Image.open(RAIZ / x["img"]), [p for p, *_ in lugares if p <= len(self.doc)])
+            if not corte:
+                self.falhas.append(f"{qid}: não achei {x['img']} no PDF para refazer; recortar à mão")
+        if corte:
+            im = recorte_do_pdf(self.doc, corte, dpi)
+        else:
+            im, dpi = Image.open(RAIZ / x["img"]).convert("RGB"), x.get("dpi", 200)
+        im = ajustar_imagem(im, x.get("ajuste") or {})
+        ano, resto = self.prova.split("_", 1)
+        base = f"data/enem/{ano}/img/blocos/{resto}_{qid[len(self.prova) + 1:].replace('-', '_')}_{parte}_ed"
+        n = next(n for n in range(1, 999) if not (RAIZ / f"{base}{n}.png").exists())
+        im.save(RAIZ / f"{base}{n}.png", optimize=True)
+        self.novos.append(f"{base}{n}.png")
+        return {"img": f"{base}{n}.png", "dpi": dpi}
+
+
+def blocos_novos(qid, c, atuais, figuras):
+    """Lista de blocos do banco a partir do que ela deixou na página. Bloco que não mudou é o mesmo de antes."""
+    sobra, novos = list(atuais), []
+    for i, x in enumerate(c["depois"]):
+        igual = next((b for b in sobra if limpo(bloco_pronto(b)) == limpo(x)), None)
+        if igual:
+            sobra.remove(igual)
+            novos.append(igual)
+        elif "texto" in x:
+            novos.append({"tipo": "texto", "texto": x["texto"], "estilo": x.get("estilo") or "normal"})
+        else:
+            f = figuras.fazer(qid, x, f"b{i}")
+            antigo = next((b for b in sobra if x.get("img") and b.get("imagem") == x["img"]), {"motivo": "figura"})
+            novos.append({**antigo, "tipo": "figura", "imagem": f["img"], "dpi": f["dpi"]})
+    return novos
+
+
+def anotar_edicao(edicoes, alvo, novos):
+    reg = edicoes.setdefault(alvo, {"campos": {}})
+    reg.setdefault("campos", {}).update(novos)
     reg["atualizado"] = datetime.date.today().isoformat()
     if "corrigida na revisão humana" not in (reg.get("nota") or ""):
         reg["nota"] = "; ".join(x for x in (reg.get("nota"), "corrigida na revisão humana") if x)
+    return reg
+
+
+def corrigir_estrutura(qid, d, banco, textos_base, edicoes, figuras, resultado):
+    """Consertos que mexem na lista de parágrafos e figuras ou na figura de uma alternativa."""
+    q = banco[qid]
+    for prefixo, c in (d.get("trechos") or {}).items():
+        onde, alvo = f"{qid} {'texto compartilhado' if prefixo == 'base' else 'enunciado'}", q.get("texto_base") if prefixo == "base" else qid
+        if c.get("aplicado"):
+            resultado["ja"].append(onde)
+            continue
+        dono = textos_base.get(alvo) if prefixo == "base" else q
+        atuais = dono and (dono.get("blocos") or [{"tipo": "texto", "texto": q["enunciado"]}])
+        if not dono or limpo([bloco_pronto(b) for b in atuais]) != limpo(c["antes"]):
+            resultado["conflito"].append(onde)
+            continue
+        if prefixo == "bloco" and not q.get("blocos") and q.get("imagem"):
+            resultado["aviso"].append(f"{qid}: aparecia como imagem inteira e passa a aparecer como texto")
+        dono["blocos"] = blocos_novos(qid, c, atuais, figuras)
+        reg = anotar_edicao(edicoes, alvo, {"blocos": dono["blocos"]})
+        if "enunciado" in reg["campos"]:  # texto corrido usado na busca
+            reg["campos"]["enunciado"] = re.sub(r"\*\*|__|\+\+", "", "\n\n".join(b["texto"] for b in dono["blocos"] if b["tipo"] == "texto"))
+        # recortes antigos por posição já estão dentro dos blocos; se ficassem, trocariam a figura errada
+        reg["recortes"] = {k: v for k, v in (reg.get("recortes") or {}).items() if not re.fullmatch(r"b\d+", k)}
+        c["aplicado"] = True
+        resultado["feito"].append(onde)
+    for chave, c in (d.get("figuras") or {}).items():
+        L, onde, atual = chave[4:], f"{qid} figura da alternativa {chave[4:]}", dict(q.get("alternativas_imagem") or {})
+        if c.get("aplicado"):
+            resultado["ja"].append(onde)
+            continue
+        if atual.get(L) != (c["antes"] or {}).get("img"):
+            resultado["conflito"].append(onde)
+            continue
+        if c["depois"]:
+            atual[L] = figuras.fazer(qid, c["depois"], f"alt{L}")["img"]
+        else:
+            atual.pop(L)
+        q["alternativas_imagem"] = atual
+        reg = anotar_edicao(edicoes, qid, {"alternativas_imagem": atual})
+        reg["recortes"] = {k: v for k, v in (reg.get("recortes") or {}).items() if not k.startswith("alt-")}
+        c["aplicado"] = True
+        resultado["feito"].append(onde)
+    for alvo in (qid, q.get("texto_base")):
+        if alvo in edicoes and not edicoes[alvo].get("recortes", True):
+            del edicoes[alvo]["recortes"]
 
 
 def corrigir_autoral(qid, campo, c, colecao, resultado):
@@ -526,6 +724,7 @@ def aplicar(prova):
     originais = [json.dumps(x, ensure_ascii=False) for x in (por_chave, edicoes, colecao)]
 
     resultado = {"feito": [], "ja": [], "conflito": [], "aviso": []}
+    figuras = Figuras(prova)
     for qid, d in decisoes.items():
         if qid not in banco:
             if not d.get("excluir"):
@@ -544,6 +743,10 @@ def aplicar(prova):
                 corrigir_autoral(qid, campo, c, colecao, resultado)
             else:
                 corrigir_enem(qid, campo, c, banco, textos_base, edicoes, resultado)
+        if autoral and any(not c.get("aplicado") for k in ("trechos", "figuras") for c in (d.get(k) or {}).values()):
+            resultado["aviso"].append(f"{qid}: questão de autoria: passar à mão o conserto de 'trechos'/'figuras' para {arq_colecao.name}")
+        elif not autoral:
+            corrigir_estrutura(qid, d, banco, textos_base, edicoes, figuras, resultado)
     if autoral:  # estímulo que ficou sem nenhuma questão sai junto
         usados = {q.get("texto_base") for q in colecao["questoes"]}
         colecao["textos"] = {t: v for t, v in colecao["textos"].items() if t in usados}
@@ -559,12 +762,27 @@ def aplicar(prova):
     if any(mudou):
         rodar("gerar_banco.py")
         rodar("comentarios.py")  # valida as fichas e gera os .js que a página pública lê
+        # o que ficou no banco é mesmo o que ela pediu? (o script de formatação roda depois das edições)
+        novo, novos_textos = ler_banco()
+        for qid, d in decisoes.items():
+            for prefixo in (d.get("trechos") or {}) if qid in banco and not autoral else ():
+                alvo = banco[qid].get("texto_base") if prefixo == "base" else qid
+                a, b = ((textos_base, novos_textos) if prefixo == "base" else (banco, novo))
+                if limpo([bloco_pronto(x) for x in a[alvo]["blocos"]]) != limpo([bloco_pronto(x) for x in b[alvo]["blocos"]]):
+                    resultado["aviso"].append(f"{alvo}: o banco gerado ficou diferente do conserto dela; conferir")
+    if any(c.get("aplicado") for d in decisoes.values() for k in ("trechos", "figuras") for c in (d.get(k) or {}).values()):
+        tudo = ler_json(arquivo_decisoes(prova))
+        tudo[prova] = decisoes
+        gravar_json(arquivo_decisoes(prova), tudo, 1)
+    resultado["aviso"] += figuras.falhas
 
     print(f"gravadas agora: {len(resultado['feito'])} | já estavam: {len(resultado['ja'])} | "
           f"CONFLITOS (não gravadas): {len(resultado['conflito'])}")
     for rotulo in ("feito", "conflito", "aviso"):
         for x in resultado[rotulo]:
             print(f"  {rotulo}: {x}")
+    if figuras.novos:
+        print("  FIGURAS NOVAS (conferir uma a uma e pôr no commit):", *figuras.novos, sep="\n    ")
     for qid, d in decisoes.items():
         for b in (d.get("bordas") or {}).values():
             if b.get("situacao") != "refeita":
