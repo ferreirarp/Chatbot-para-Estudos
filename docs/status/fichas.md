@@ -499,8 +499,19 @@
   encerrado em 2014 e Twitter renomeado X em 2023 (97); Wikipédia de 2001 (98); música de Chico Buarque para "Morte e
   Vida Severina" nos anos 1960 (99). Verificador: 6031 fichas, 0 erro. Manutenção: 585 antes e depois (o 586 anterior
   caiu para 585 com o merge, antes deste lote).
-- **Próximo lote exato:** 2011 regular D2, lote 2 (Q101-110), arquivo `scripts/fichas_enem/r2011reg_D2_lote02_Q101_110.py`
-  (modelo: `r2011reg_D2_lote01_Q091_100.py`; finais em `docs/status/listas/descomplica_2011_D2.txt`).
+- **2011 regular D2, lote 2 (Q101-110), feito (27/12):** `scripts/fichas_enem/r2011reg_D2_lote02_Q101_110.py`.
+  Descomplica (10 páginas, 10 créditos): letras iguais ao gabarito nas 10 (A D D C A A B B E D). Para a revisão: Q107
+  (a legenda da Veja diz "mais fáceis de construir"; no resumo ficou "mais simples de construir" para não usar palavra
+  da lista proibida, então a citação não é literal); Q110 (nota ao professor: "abstracionistas" é discutível para a
+  obra de Leirner; a resposta se sustenta pela "releitura do objeto"); Q108 (a alternativa certa não está escrita no
+  texto, é inferência). Atualidades de conhecimento geral, não buscadas (conferir): Lei 9.613/1998 (101); "Grande
+  Sertão" de 1956 e Estatuto da Terra de 1964 (102); cordel registrado pelo Iphan em 2018 (103); matrizes do samba no
+  Rio registradas pelo Iphan em 2007 (104); frevo patrimônio da Unesco em 2012 (105); OMS, 150 a 300 minutos por semana
+  (106); Niemeyer, Pritzker 1988 e morte em 2012 aos 104 anos (107); judô olímpico desde 1964 e caratê em Tóquio 2020
+  (108); Estatuto da Pessoa Idosa, Lei 10.741/2003 (109); "A Fonte", de Duchamp, 1917 (110). Verificador: 6041 fichas,
+  0 erro. Manutenção: 585 antes e depois.
+- **Próximo lote exato:** 2011 regular D2, lote 3 (Q111-120), arquivo `scripts/fichas_enem/r2011reg_D2_lote03_Q111_120.py`
+  (modelo: `r2011reg_D2_lote02_Q101_110.py`; finais em `docs/status/listas/descomplica_2011_D2.txt`).
 - **Questões com dúvida (2013 reaplicação D1):**
   - Q59: a página do Descomplica diz B no texto e 288/A no dado estruturado; a conta refeita dá B (gabarito).
   - Q79: página de resolução não achada em duas buscas; ficha sem link de resolução, resposta refeita (E).
