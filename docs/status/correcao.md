@@ -1,5 +1,10 @@
 # Situação: sessão correção (ENEM 2)
 
+## 2026-12-27 · 2020 digital: conferência na tela e conserto de 9 questões (não liberada)
+- As 185 foram vistas na página, em cópia de teste: 7 com defeito e 2 com detalhe de aparência, todas consertadas e revistas na tela.
+- Em `edicoes.json`: D1 Q005 inglês, Q030, Q079; D2 Q110, Q124. Em `formatar_textos.py`: D1 Q001 inglês, D2 Q178. Em `questoes.html`: D2 Q121, Q140 e a regra das imagens.
+- Outras provas que mudam: ver `problemas-front-back.md`, 27/12. A prova segue fora de `provas_liberadas.txt`; nada publicado.
+
 ## RESUMO PARA RETOMAR (22/12/2026; ler antes de continuar)
 **27/12: 2020 digital conferida (185 questões, D1 CD1 e D2 CD7), consertada e reconferida; não liberada.** Gabarito
 185/185. As 48 com defeito ou quebra foram consertadas por script e reconferidas com o PDF. Lista:

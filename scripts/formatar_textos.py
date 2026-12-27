@@ -166,13 +166,16 @@ def quebrar_versos(original: str, do_pdf: str) -> str:
     for linha in do_pdf.split("\n"):
         n += sum(conta(c) for c in linha)
         cortes.add(n)
-    texto, n = "", 0
+    texto, n, feito = "", 0, None  # feito = último corte já quebrado
     for pedaco in re.split(r"(\s+)", original):
         if pedaco.isspace():
-            if n in cortes and "\n" not in pedaco:
+            # depois do "•" ainda não veio letra nenhuma: é o mesmo corte, não quebra de novo
+            if n in cortes and "\n" not in pedaco and n != feito:
                 pedaco = "\n"
             elif n not in cortes and "\n" in pedaco:
                 pedaco = " "
+            if "\n" in pedaco:
+                feito = n
         texto += pedaco
         n += sum(conta(c) for c in pedaco)
     return texto
@@ -182,7 +185,17 @@ def _so_letras(texto: str) -> str:
     return "".join(re.sub(r"\*\*|__", "", texto).split())
 
 
-def formatar_blocos(blocos: list[dict], trechos: list[dict]) -> tuple[list[dict], list[dict], int]:
+def continua_a_frase(texto: str, fim: int, titulo: str, quebras: list[dict]) -> bool:
+    """O título do PDF está dentro da figura e o que se achou no texto é só a mesma palavra
+    no começo da frase ("GOAL has worked...", 2020 digital D1 Q001)? Compara o que vem
+    depois, na mesma linha, com o que vem depois do título no PDF."""
+    resto = texto[fim:].split("\n")[0]
+    chave, seguinte = indice(titulo)[0], indice(resto)[0][:12]
+    depois = [q["depois"] for q in quebras if q["antes"] == chave[-12:]]
+    return bool(seguinte and depois) and not any(d.startswith(seguinte) or seguinte.startswith(d) for d in depois)
+
+
+def formatar_blocos(blocos: list[dict], trechos: list[dict], quebras: list[dict] = ()) -> tuple[list[dict], list[dict], int]:
     """(blocos novos, trechos não achados, quantos foram aplicados)."""
     blocos = [dict(b) for b in blocos]
     for t in trechos:
@@ -205,6 +218,8 @@ def formatar_blocos(blocos: list[dict], trechos: list[dict]) -> tuple[list[dict]
             if b.get("tipo") != "texto" or not b.get("texto"):
                 continue
             lugar = localizar(b["texto"], procurado, ini if i == onde else 0, t["tipo"] in ("centro", "titulo"))
+            if lugar and t["tipo"] in ("centro", "titulo") and continua_a_frase(b["texto"], lugar[1], procurado, quebras):
+                lugar = None
             if lugar:
                 break
         if not lugar:
@@ -454,7 +469,7 @@ def formatar_no_banco(banco: list[dict], textos_base: dict) -> tuple[int, int, i
                     cortes += n
                     if n:
                         b["corrido"] = True
-        novos, faltam, feitos = formatar_blocos(blocos, f["trechos"])
+        novos, faltam, feitos = formatar_blocos(blocos, f["trechos"], f.get("quebras", []))
         total += feitos
         sem_lugar = []
         if not a_mao:

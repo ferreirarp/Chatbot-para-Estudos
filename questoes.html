@@ -584,7 +584,7 @@ dialog.editor::backdrop { background: rgba(10, 14, 20, .55); }
   let MODO_PACOTE = false;  // a página não tem as imagens como arquivo (publicada)
   function pacoteDe(src) {
     // mesma regra de nomes de scripts/empacotar_recortes.py
-    const m = (src || "").match(/data\/enem\/(\d{4})\/img\/(blocos\/)?((?:regular|reaplicacao|belem|terceira)_D\d_CD\d+)_[QT](\d{2,3})[^/]*\.png$/);
+    const m = (src || "").match(/data\/enem\/(\d{4})\/img\/(blocos\/)?((?:regular|reaplicacao|belem|terceira|segunda|digital)_D\d_CD\d+)_[QT](\d{2,3})[^/]*\.png$/);
     if (!m) return null;
     const [tipo, n] = m[2] ? ["recortes", 30] : ["originais", 90];
     const url = `data/enem/${m[1]}/blocos/${tipo}_${m[3]}_${String(Math.floor(Number(m[4]) / n)).padStart(2, "0")}.json`;
@@ -662,11 +662,14 @@ dialog.editor::backdrop { background: rgba(10, 14, 20, .55); }
   // **negrito**, __itálico__ e ++sublinhado++ (o extrator de 1998-2008 marca o sublinhado do PDF).
   // A marca fica colada no trecho (sem espaço nem outro "+" do lado de dentro ou de fora): assim
   // "++ médio, +++ muito" (2014) e as linhas "+++++++" (2006) continuam como estão.
+  // Do mesmo jeito, uma fila de asteriscos da própria prova ("*******@site.com.br", 2020 digital) não é negrito.
   const SUBLINHADO = /(?<!\+)\+\+(?![\s+])(.+?)(?<![\s+])\+\+(?!\+)/g;
-  const fmt = (html) => html.replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>").replace(/__(.+?)__/g, "<em>$1</em>").replace(SUBLINHADO, "<u>$1</u>");
+  const fmt = (html) => html.replace(/(?<!\*)\*\*(?!\*)(.+?)\*\*/g, "<strong>$1</strong>").replace(/__(.+?)__/g, "<em>$1</em>").replace(SUBLINHADO, "<u>$1</u>");
   const indices = (html) => html
     .replace(new RegExp(`[${SUP}]+`, "g"), (m) => "<sup>" + [...m].map((c) => SUP_N[SUP.indexOf(c)]).join("") + "</sup>")
-    .replace(new RegExp(`[${SUB}]+`, "g"), (m) => "<sub>" + [...m].map((c) => SUB_N[SUB.indexOf(c)]).join("") + "</sub>");
+    .replace(new RegExp(`[${SUB}]+`, "g"), (m) => "<sub>" + [...m].map((c) => SUB_N[SUB.indexOf(c)]).join("") + "</sub>")
+    // índice com letra que não existe em Unicode: "T_fusão", "V_c" (uma letra, "_" e o índice). Endereços ficam de fora.
+    .replace(/(?<!(?:www\.|https?:)\S*)(?<![A-Za-zÀ-ÿ\d@.?=&;-])(\p{L})(__)?_(\p{L}+)(?![\p{L}\d])/gu, "$1$2<sub>$3</sub>");
 
   const formato = (q) => (q.propria ? (q.blocos.some((b) => b.tipo === "figura") ? "Texto + recortes (nova versão)" : "Só texto")
     : q.blocos ? "Texto + recortes (nova versão)" : q.imagem ? "Com figura, tabela ou fórmula" : "Só texto");
