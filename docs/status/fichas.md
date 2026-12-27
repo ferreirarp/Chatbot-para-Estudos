@@ -461,8 +461,16 @@
   conhecimento geral, sem busca (PCR; algas em reservatórios; espectrofotômetro; malária na Amazônia Legal; epigenética;
   rendimento de motor elétrico; Prodes e Deter do INPE; insulina por microrganismos; vacina da gripe no SUS; LEDs em
   lanternas): conferir na revisão. Verificador: 5996 fichas, 0 erro. Manutenção: 586 antes e depois. **70 de 90.**
-- **Próximo lote exato:** 2011 regular D1, lote 8 (Q71-80, Natureza), arquivo
-  `scripts/fichas_enem/r2011reg_D1_lote08_Q071_080.py` (modelo: lote 7; finais em `docs/status/listas/descomplica_2011_D1.txt`).
+- **2011 regular D1, lote 8 (Q71-80), feito em 27/12:** `scripts/fichas_enem/r2011reg_D1_lote08_Q071_080.py`. As 10
+  páginas do Descomplica abertas num lote do firecrawl (10 créditos, export jsonl); em todas, número e letra iguais ao
+  gabarito (A A B D B E D B B D). Q73: nota ao professor (1,2 g/cm³ é alto para água de lago; números escolhidos para a
+  conta). Um tópico da Q75 escrito com nome incompleto deu 1 erro no verificador; corrigido no script e rodado de novo.
+  Atualidades de conhecimento geral, sem busca (etanol de segunda geração no Brasil; ligação peptídica; densímetro de
+  posto; ultrassom; flúor; borboletas e plantas hospedeiras; tempo de reação no trânsito; normas de volume de descarga;
+  Lei 12.305/2010 e fim dos lixões; crescimento de eólica e solar): conferir na revisão. Verificador: 6006 fichas,
+  0 erro. Manutenção: 586 antes e depois. **80 de 90.**
+- **Próximo lote exato:** 2011 regular D1, lote 9 (Q81-90, Natureza), arquivo
+  `scripts/fichas_enem/r2011reg_D1_lote09_Q081_090.py` (modelo: lote 8; finais em `docs/status/listas/descomplica_2011_D1.txt`).
 - **Questões com dúvida (2013 reaplicação D1):**
   - Q59: a página do Descomplica diz B no texto e 288/A no dado estruturado; a conta refeita dá B (gabarito).
   - Q79: página de resolução não achada em duas buscas; ficha sem link de resolução, resposta refeita (E).
