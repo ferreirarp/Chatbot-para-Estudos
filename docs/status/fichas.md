@@ -430,8 +430,14 @@
   1930; Chernobyl 1986 e área restrita; robôs nas montadoras; voto facultativo para analfabetos, >70 e 16-17 anos;
   15 de novembro feriado; telas de celular; IBGE "favelas e comunidades urbanas"; foto de estúdio cara no séc. XIX;
   Weber): conferir na revisão. Verificador: 5956 fichas, 0 erro. Manutenção: 586 antes e depois. **30 de 90.**
-- **Próximo lote exato:** 2011 regular D1, lote 4 (Q31-40), arquivo `scripts/fichas_enem/r2011reg_D1_lote04_Q031_040.py`
-  (modelo: lote 3; finais em `docs/status/listas/descomplica_2011_D1.txt`).
+- **2011 regular D1, lote 4 (Q31-40), feito em 27/12:** `scripts/fichas_enem/r2011reg_D1_lote04_Q031_040.py`. As 10
+  páginas do Descomplica abertas num lote do firecrawl (10 créditos, export jsonl); em todas, número e letra iguais ao
+  gabarito (A E A D A D B B D D). Atualidades de conhecimento geral, sem busca (pau-brasil ameaçado e arcos de violino;
+  Lei 11.645/2008; Brasil maior produtor de açúcar e de café; 2 de julho na Bahia; muralhas de Carcassonne e Ávila;
+  Estado laico; colheita mecanizada em SP; Mona Lisa no Louvre; China maior parceiro comercial da África): conferir na
+  revisão. Verificador: 5966 fichas, 0 erro. Manutenção: 586 antes e depois. **40 de 90.**
+- **Próximo lote exato:** 2011 regular D1, lote 5 (Q41-45, fim de Humanas; Q46-50, início de Natureza), arquivo
+  `scripts/fichas_enem/r2011reg_D1_lote05_Q041_050.py` (modelo: lote 4; finais em `docs/status/listas/descomplica_2011_D1.txt`).
 - **Questões com dúvida (2013 reaplicação D1):**
   - Q59: a página do Descomplica diz B no texto e 288/A no dado estruturado; a conta refeita dá B (gabarito).
   - Q79: página de resolução não achada em duas buscas; ficha sem link de resolução, resposta refeita (E).
