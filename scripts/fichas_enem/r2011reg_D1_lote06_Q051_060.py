@@ -1,0 +1,238 @@
+#!/usr/bin/env python3
+"""ENEM 2011, aplicação regular, 1º dia (caderno 1, azul): fichas das questões 51 a 60 (Ciências da Natureza)."""
+from base import cl, mc, salvar
+from r2011reg_D1_comum import BIO, FIS, PROVA, QUI, fontes, prof, recs, recsp, registrar
+
+# Páginas do Descomplica abertas no firecrawl em 27/12/2026 (endereços da lista docs/status/listas/descomplica_2011_D1.txt).
+# Em todas as 10, a frase "A resposta correta da questão N ... é a alternativa X" traz o número certo da questão e a
+# letra do gabarito oficial (D B E C B C A E B A). Na Q54, o Descomplica também usa a média ponderada pelas
+# porcentagens em massa, como esta ficha (ver nota ao professor).
+registrar("51", "para-evitar-o-desmatamento-da-mata-atlantica-nos-arredores-da-cidade-de-amargosa/")
+registrar("52", "belem-e-cercada-por-39-ilhas-e-suas-populacoes-convivem-com-ameacas-de-doencas/")
+registrar("53", "o-virus-do-papiloma-humano-hpv-na-sigla-em-ingles-causa-o-aparecimento-de-verrugas/")
+registrar("54", "certas-ligas-estanho-chumbo-com-composicao-especifica-formam-um-estetico-simples/")
+registrar("55", "no-processo-de-industrializacao-da-mamona-alem-oleo-que-contem-varios-acidos-graxos/")
+registrar("56", "o-manual-de-funcionamento-de-um-captador-de-guitarra-eletrica-apresenta-o-seguinte-texto/")
+registrar("57", "o-controle-biologico-tecnica-empregada-no-combate-a-especies-que-causam-danos/")
+registrar("58", "pele-humana-quando-esta-bem-hidratada-adquire-boa-elasticidade/")
+registrar("59", "a-cal-oxido-de-calcio-cao-cuja-suspensao-em-agua-e-muito-usada-como-uma-tinta-de-baixo-custo/")
+registrar("60", "em-um-manual-de-um-chuveiro-eletrico-sao-encontradas-informacoes-sobre-algumas-caracteristicas/")
+
+ECO = "Ecologia e ciências ambientais"
+MOL = "Moléculas, células e tecidos"
+HERED = "Hereditariedade e diversidade da vida"
+QVIDA = "Qualidade de vida das populações humanas"
+MAT = "Materiais, suas propriedades e usos"
+AGUA = "Água"
+QCAR = "Compostos de Carbono"
+QAMB = "Relações da Química com as Tecnologias, a Sociedade e o Meio Ambiente"
+QCOT = "Energias Químicas no Cotidiano"
+ELE = "Fenômenos Elétricos e Magnéticos"
+
+F = {
+    "51": mc(
+        "Para evitar o desmatamento da Mata Atlântica perto de Amargosa, no Recôncavo da Bahia, o Ibama fiscaliza pequenas propriedades que usam lenha da mata para torrar a farinha de mandioca. Os produtores passaram a usar gás de cozinha, o que encarece a farinha.\n\nA pergunta: qual alternativa viável, em curto prazo, não prejudica a Mata Atlântica nem encarece o produto? A) grandes fornos elétricos nas pequenas propriedades. B) plantar árvores para produzir lenha. C) o Ibama permitir a exploração da mata só pelos pequenos produtores. D) biodigestores que produzam gás combustível a partir de resíduos orgânicos da região. E) buscar carvão em regiões distantes, com menos fiscalização.",
+        "A alternativa precisa cumprir três condições: **curto prazo**, **não desmatar** e **não encarecer**. O **biodigestor** é um tanque onde bactérias decompõem restos orgânicos (cascas de mandioca, esterco) sem oxigênio e produzem **biogás**, rico em metano, que pode substituir o gás de cozinha. O combustível sai de resíduos que o produtor já tem, sem cortar a mata e sem comprar gás. Resposta **D**.",
+        {"A": "Grandes fornos elétricos são caros de comprar e de manter (conta de luz); encareceriam a farinha.",
+         "B": "Árvores plantadas levam anos para crescer; não é uma solução de curto prazo.",
+         "C": "Explorar a mata, mesmo só pelos pequenos produtores, continuaria a desmatá-la.",
+         "E": "Buscar carvão onde há menos fiscalização só leva o desmatamento para outro lugar, além de ser ilegal."},
+        "Confira as três exigências do comando em cada alternativa: é rápido? não desmata? não encarece?",
+        recs("51"),
+        [cl(QUI, QCOT, "Biomassa", "Biogás e biodigestores"),
+         cl(BIO, ECO, "Tecnologias ambientais", "Alternativas à lenha da Mata Atlântica")],
+        prof("51",
+             "avaliar uma solução energética que concilie a preservação da mata e a renda dos pequenos produtores.",
+             "as alternativas erradas falham de forma visível em pelo menos uma das três condições.",
+             "B parece ambientalmente correta, e o aluno precisa notar a exigência de \"curto prazo\".",
+             "A H12 pede avaliar impactos em ambientes naturais decorrentes de atividades sociais ou econômicas, considerando interesses contraditórios; aqui o passo decisivo é achar a solução que atende ao mesmo tempo à conservação da mata e ao custo de produção da farinha."),
+        "Peça que os alunos montem, com uma garrafa PET, restos de comida e uma bexiga, um modelo simples de biodigestor e acompanhem a produção de gás por alguns dias (com cuidado: o gás é inflamável).",
+        "Biodigestores são usados em propriedades rurais brasileiras para aproveitar o esterco da criação de porcos e de gado.",
+        recsp("51"),
+        fontes("51")),
+    "52": mc(
+        "Notícia de *O Liberal* (2008): as populações das 39 ilhas ao redor de Belém convivem com ameaças de doenças por causa da poluição da água do rio, sua principal fonte de sobrevivência. A diarreia é frequente nas crianças, consequência da falta de saneamento: sem água potável, a população bebe a água do rio.\n\nA pergunta: qual procedimento é adequado para tratar a água do rio e diminuir os problemas de saúde causados por **microrganismos**? A) filtração. B) cloração. C) coagulação. D) fluoretação. E) decantação.",
+        "O problema citado são os **microrganismos** (bactérias, vírus, protozoários) que causam diarreia. A **cloração** acrescenta cloro (ou hipoclorito) à água, que **mata esses microrganismos**: é a etapa de **desinfecção**. Pode ser feita até em casa, com hipoclorito de sódio distribuído pelos serviços de saúde. Resposta **B**.",
+        {"A": "A filtração comum retira partículas em suspensão, mas não elimina todos os microrganismos.",
+         "C": "A coagulação junta as partículas de sujeira em flocos; não mata microrganismos.",
+         "D": "A fluoretação acrescenta flúor para prevenir cáries; não combate microrganismos.",
+         "E": "A decantação deixa a sujeira mais pesada depositar no fundo; não elimina os microrganismos."},
+        "Das etapas do tratamento de água, qual serve para matar os seres vivos microscópicos?",
+        recs("52"),
+        [cl(QUI, QAMB, "Poluição e tratamento de água", "Cloração e desinfecção da água"),
+         cl(BIO, ECO, "Noções de saneamento básico", "Água potável e doenças de veiculação hídrica")],
+        prof("52",
+             "identificar a cloração como etapa do tratamento de água que elimina microrganismos.",
+             "o comando diz explicitamente que o problema são os microrganismos.",
+             "todas as alternativas são etapas reais do tratamento de água, e o aluno precisa saber a função de cada uma.",
+             "A H2 pede associar a solução de problemas de saúde com o correspondente desenvolvimento científico e tecnológico; aqui o passo decisivo é ligar a desinfecção por cloro à prevenção das diarreias causadas por microrganismos."),
+        "Peça que os alunos montem um fluxograma das etapas de uma estação de tratamento de água e escrevam a função de cada etapa.",
+        "O Marco Legal do Saneamento (Lei 14.026, de 2020) estabeleceu metas de universalização da água potável e do esgoto no Brasil até 2033.",
+        recsp("52"),
+        fontes("52")),
+    "53": mc(
+        "Texto do G1 (2011): o **HPV** (vírus do papiloma humano) causa verrugas e infecção persistente e é o principal fator ambiental do câncer de colo do útero. O corpo produz anticorpos contra o vírus, mas às vezes essa defesa não basta. Uma vacina contra o HPV reduz em até 90% as verrugas e em 85,6% os casos de infecção persistente, em comparação com pessoas não vacinadas.\n\nA pergunta: as pessoas vacinadas respondem ao HPV de forma diferente das não vacinadas por causa de quê? A) alta concentração de macrófagos. B) elevada taxa de anticorpos anti-HPV circulantes. C) aumento das hemácias após a infecção. D) rapidez na produção de altas concentrações de linfócitos matadores. E) presença de células de memória que atuam na resposta secundária.",
+        "A vacina apresenta ao corpo partes do vírus (sem causar a doença). O sistema imune produz anticorpos e forma **células de memória**, que ficam no organismo. Se o vírus de verdade aparecer depois, essas células reconhecem a ameaça e disparam uma **resposta secundária**, mais rápida e intensa, antes que a infecção se instale. Resposta **E**.",
+        {"A": "Macrófagos atuam na defesa inespecífica, igual em vacinados e não vacinados; não são o efeito da vacina.",
+         "B": "A taxa de anticorpos circulantes cai com o tempo depois da vacina; o que garante a proteção duradoura são as células de memória, que produzem anticorpos rapidamente quando o vírus aparece.",
+         "C": "Hemácias transportam oxigênio; não participam da defesa contra vírus.",
+         "D": "A rapidez da resposta existe, mas ela depende das células de memória, que é a causa pedida; e a alternativa fala só de um tipo de célula."},
+        "Por que a vacina continua protegendo anos depois de tomada? Quem \"lembra\" do vírus?",
+        recs("53"),
+        [cl(BIO, HERED, "Antígenos e anticorpos", "Vacina e memória imunológica"),
+         cl(BIO, QVIDA, "Doenças sexualmente transmissíveis", "HPV e câncer de colo do útero")],
+        prof("53",
+             "explicar a proteção da vacina pela formação de células de memória e pela resposta secundária.",
+             "a ideia de memória imunológica é central no estudo das vacinas.",
+             "B e D descrevem efeitos reais da imunidade, e o aluno precisa identificar a causa de fundo, que são as células de memória.",
+             "A H11 pede reconhecer benefícios, limitações e aspectos éticos da biotecnologia, considerando estruturas e processos biológicos envolvidos em produtos biotecnológicos; aqui o passo decisivo é explicar o benefício da vacina pelo processo biológico da memória imunológica."),
+        "Desenhe com a turma um gráfico da quantidade de anticorpos ao longo do tempo na primeira exposição e na segunda, e compare a velocidade e a intensidade das duas respostas.",
+        "A vacina contra o HPV é oferecida gratuitamente pelo SUS para meninas e meninos a partir dos 9 anos.",
+        recsp("53"),
+        fontes("53")),
+    "54": mc(
+        "Ligas de estanho e chumbo de composição específica (eutético) fundem a 183 °C, abaixo do estanho (232 °C) e do chumbo (320 °C), e por isso são usadas em solda eletrônica. Pelas normas, a densidade dessas ligas deve ficar entre **8,74 g/mL e 8,82 g/mL**. Densidades: estanho 7,3 g/mL; chumbo 11,3 g/mL. Um técnico analisou 5 amostras (porcentagem em massa de Sn e Pb): I, 60 e 40; II, 62 e 38; III, 65 e 35; IV, 63 e 37; V, 59 e 41.\n\nA pergunta: quais amostras atendem às normas? A) I e II. B) I e III. C) II e IV. D) III e V. E) IV e V.",
+        "A questão espera que se calcule a densidade de cada amostra pela **média ponderada** das densidades, com os pesos dados pelas porcentagens:\n\n- I: (60 × 7,3 + 40 × 11,3) ÷ 100 = 8,90 g/mL, acima de 8,82;\n- II: (62 × 7,3 + 38 × 11,3) ÷ 100 ≈ 8,82 g/mL, dentro;\n- III: (65 × 7,3 + 35 × 11,3) ÷ 100 = 8,70 g/mL, abaixo de 8,74;\n- IV: (63 × 7,3 + 37 × 11,3) ÷ 100 = 8,78 g/mL, dentro;\n- V: (59 × 7,3 + 41 × 11,3) ÷ 100 ≈ 8,94 g/mL, acima.\n\nSó **II e IV** ficam entre 8,74 e 8,82. Resposta **C**.",
+        {"A": "A amostra I dá 8,90 g/mL, acima do máximo de 8,82.",
+         "B": "A I dá 8,90 g/mL (acima) e a III dá 8,70 g/mL (abaixo do mínimo de 8,74).",
+         "D": "A III dá 8,70 g/mL (abaixo) e a V dá cerca de 8,94 g/mL (acima).",
+         "E": "A IV está dentro, mas a V dá cerca de 8,94 g/mL, acima do máximo."},
+        "Mais estanho (o metal mais leve) deixa a liga mais leve ou mais pesada? Calcule a média ponderada de cada amostra e compare com a faixa da norma.",
+        recs("54"),
+        [cl(QUI, MAT, "Metais e Ligas metálicas", "Solda estanho-chumbo e densidade"),
+         cl(QUI, MAT, "Propriedades de materiais", "Densidade como critério de qualidade")],
+        prof("54",
+             "calcular a densidade de ligas pela média ponderada e compará-la com uma faixa de norma técnica.",
+             "as contas são simples e a faixa da norma é estreita, o que separa bem as amostras.",
+             "o texto é longo, com dados de fusão que não entram na conta; o aluno precisa selecionar as densidades e as porcentagens.",
+             "A H17 pede relacionar informações apresentadas em diferentes formas de linguagem e representação, como texto discursivo, tabelas e relações matemáticas; aqui o passo decisivo é combinar as densidades do texto com as porcentagens da tabela numa média ponderada.",
+             extra="Nota ao professor: a média ponderada pelas porcentagens em massa é o caminho esperado pela questão (e o que o Descomplica usa), mas, a rigor, a densidade de uma mistura se calcula somando os volumes: 1/d = 0,62/7,3 + 0,38/11,3, o que dá cerca de 8,4 g/mL para a amostra II. Por esse cálculo, nenhuma amostra ficaria na faixa da norma. Vale comentar isso com turmas que dominam o conceito de densidade."),
+        "Peça que os alunos calculem a densidade de cada amostra numa planilha e marquem em cores as que estão dentro e fora da norma.",
+        "Muitos países restringiram o uso de chumbo em soldas de eletrônicos, por causa da sua toxicidade, e hoje há soldas sem chumbo.",
+        recsp("54"),
+        fontes("54")),
+    "55": mc(
+        "Texto da revista *Química Nova na Escola* (2010): na industrialização da mamona, além do óleo (com vários ácidos graxos), obtém-se uma massa chamada **torta de mamona**, rica em proteínas, que pode servir de fertilizante e de complemento de ração. Mas a torta tem compostos **tóxicos e alergênicos**, ao contrário do óleo. Para usá-la na ração, é preciso descontaminá-la.\n\nA pergunta: que característica dessas substâncias tóxicas e alergênicas impede que se dissolvam no óleo de mamona? A) lipofilia. B) hidrofilia. C) hipocromia. D) cromatofilia. E) hiperpolarização.",
+        "Óleo é **apolar** (pouco polar) e dissolve substâncias parecidas com ele: \"semelhante dissolve semelhante\". Se as substâncias tóxicas ficaram na torta e não passaram para o óleo, é porque são **polares**, com afinidade pela água: são **hidrofílicas** (\"amigas da água\"). As proteínas tóxicas da mamona são desse tipo. Resposta **B**.",
+        {"A": "Lipofilia é a afinidade por gorduras e óleos; uma substância lipofílica se dissolveria no óleo.",
+         "C": "Hipocromia se refere a cor fraca (por exemplo, de hemácias); não tem relação com solubilidade.",
+         "D": "Cromatofilia é a afinidade por corantes; não explica a solubilidade no óleo.",
+         "E": "Hiperpolarização é um termo da fisiologia das membranas celulares; não descreve a solubilidade de uma substância."},
+        "O óleo é polar ou apolar? Se a substância não se dissolve nele, ela é parecida com o óleo ou com a água?",
+        recs("55"),
+        [cl(QUI, MAT, "Polaridade de moléculas", "Semelhante dissolve semelhante"),
+         cl(QUI, QCAR, "Óleos e gorduras, sabões e detergentes sintéticos", "Óleo de mamona e torta de mamona")],
+        prof("55",
+             "relacionar a insolubilidade no óleo ao caráter hidrofílico (polar) das substâncias.",
+             "C, D e E são termos fora do assunto e se descartam pelo sentido das palavras.",
+             "A atrai quem relaciona \"óleo\" com \"lipo\" sem pensar que a substância não se dissolve nele.",
+             "A H25 pede caracterizar materiais ou substâncias, identificando etapas, rendimentos ou implicações biológicas, sociais, econômicas ou ambientais de sua obtenção ou produção; aqui o passo decisivo é caracterizar as substâncias tóxicas pela polaridade para entender por que ficam na torta, e não no óleo."),
+        "Faça com a turma o teste de misturar água, óleo, sal e açúcar em copos e observar o que se dissolve em cada líquido.",
+        "A ricina, proteína tóxica presente nas sementes de mamona, é uma das substâncias que tornam a torta perigosa sem tratamento.",
+        recsp("55"),
+        fontes("55")),
+    "56": mc(
+        "Manual de um captador de guitarra elétrica: o captador é uma **bobina** (fios enrolados) em torno de um **ímã permanente**. O campo do ímã **magnetiza** a corda de aço próxima. Quando a corda vibra, faz variar o fluxo magnético na bobina, o que **induz uma corrente elétrica**, levada ao amplificador e ao alto-falante. Um guitarrista trocou as cordas de aço por cordas de **náilon**, e o amplificador parou de emitir som.\n\nA pergunta: por que isso aconteceu? A corda de náilon... A) isola a passagem de corrente da bobina para o alto-falante. B) varia seu comprimento mais intensamente que o aço. C) apresenta magnetização desprezível sob a ação do ímã. D) induz correntes mais intensas que a capacidade do captador. E) oscila com frequência menor do que o captador percebe.",
+        "O captador só funciona porque a corda de aço, um material **ferromagnético**, é **magnetizada** pelo ímã e, ao vibrar, muda o fluxo magnético na bobina. O **náilon** não é magnetizável: quase não reage ao ímã. Vibrando ou não, ele não altera o fluxo, e nenhuma corrente é induzida. Resposta **C**.",
+        {"A": "A corda não faz parte do circuito entre a bobina e o alto-falante; a corrente passa pelos fios, e não pela corda.",
+         "B": "A variação de comprimento da corda não é o que gera o sinal; o que importa é a variação do fluxo magnético.",
+         "D": "A corda de náilon não induz corrente nenhuma, nem fraca nem forte.",
+         "E": "As cordas de náilon vibram em frequências audíveis, como mostra o violão; o problema é a falta de magnetização."},
+        "Releia o manual: o que o ímã faz com a corda de aço? O náilon pode sofrer esse efeito?",
+        recs("56"),
+        [cl(FIS, ELE, "Imãs permanentes", "Captador de guitarra e indução eletromagnética"),
+         cl(FIS, ELE, "Campo magnético", "Materiais magnetizáveis")],
+        prof("56",
+             "explicar o funcionamento do captador pela magnetização da corda e pela indução eletromagnética.",
+             "o manual explica todo o funcionamento, inclusive a magnetização da corda.",
+             "A atrai quem sabe que o náilon é isolante elétrico, mas esquece que a corda não conduz o sinal.",
+             "A H21 pede utilizar leis físicas para interpretar processos naturais ou tecnológicos no contexto do eletromagnetismo; aqui o passo decisivo é usar a indução eletromagnética para ver que, sem corda magnetizável, não há variação de fluxo nem corrente."),
+        "Aproxime um ímã de vários objetos (clipe de aço, moeda, régua de plástico, linha de náilon) e peça que os alunos relacionem o resultado com o funcionamento do captador.",
+        "Violões com cordas de náilon usam captadores piezoelétricos, que transformam a pressão da vibração em sinal elétrico, em vez de captadores magnéticos.",
+        recsp("56"),
+        fontes("56")),
+    "57": mc(
+        "Texto: o **controle biológico** combate espécies que causam prejuízos. No algodoeiro, borboletas depositam ovos que viram lagartas comedoras de folhas. A microvespa ***Trichogramma*** coloca seus ovos dentro dos ovos de outros insetos, inclusive dessas borboletas. Os embriões da vespa se alimentam do conteúdo dos ovos e impedem que as lagartas se desenvolvam, reduzindo a população das borboletas a níveis que não prejudicam a lavoura.\n\nA pergunta: em que consiste a técnica de controle biológico feita pela microvespa? A) introdução de um parasita no ambiente da espécie a combater. B) introdução de um gene letal nas borboletas. C) competição entre borboleta e microvespa por recursos. D) modificação do ambiente para selecionar os mais adaptados. E) aplicação de inseticidas.",
+        "A microvespa vive à custa dos ovos da borboleta: seus embriões se alimentam do conteúdo do ovo e o destroem. Essa relação é de **parasitismo** (mais precisamente, a vespa é um **parasitoide**, porque mata o hospedeiro). O controle biológico consiste em **introduzir esse parasita** na lavoura para reduzir a população da praga. Resposta **A**.",
+        {"B": "Não há modificação genética; a técnica usa outro ser vivo, a microvespa.",
+         "C": "Na competição, duas espécies disputam o mesmo recurso; aqui a vespa usa os ovos da borboleta como alimento.",
+         "D": "O ambiente não é modificado para selecionar indivíduos; é introduzido um inimigo natural da praga.",
+         "E": "O controle biológico é justamente uma alternativa aos inseticidas."},
+        "A microvespa disputa comida com a borboleta ou se alimenta dela? Como se chama essa relação?",
+        recs("57"),
+        [cl(BIO, ECO, "Interações entre os seres vivos", "Parasitismo e controle biológico"),
+         cl(BIO, ECO, "Tecnologias ambientais", "Controle biológico de pragas agrícolas")],
+        prof("57",
+             "reconhecer o controle biológico como introdução de um inimigo natural (parasita) da praga.",
+             "o texto descreve com detalhe como a vespa usa os ovos da borboleta.",
+             "C atrai quem confunde competição com parasitismo; o aluno precisa saber distinguir as relações ecológicas.",
+             "A H4 pede avaliar propostas de intervenção no ambiente, considerando a qualidade da vida humana ou medidas de conservação da biodiversidade; aqui o passo decisivo é reconhecer o controle biológico como intervenção que reduz a praga sem o uso de inseticidas."),
+        "Peça que os alunos pesquisem outro exemplo de controle biológico usado no Brasil e comparem suas vantagens e riscos com os do uso de agrotóxicos.",
+        "O Brasil é um dos países que mais usam controle biológico na agricultura, como no combate à broca da cana-de-açúcar com vespas.",
+        recsp("57"),
+        fontes("57")),
+    "58": mc(
+        "A pele bem hidratada é elástica e macia; ressecada, fica opaca e áspera. Hidratantes umectantes usam **glicerina** (HOCH₂–CHOH–CH₂OH, com três grupos **OH**) e **polietilenoglicol** (HO–CH₂–CH₂–[O–CH₂–CH₂]ₙ–O–CH₂–CH₂–OH, com OH nas pontas).\n\nA pergunta: a retenção de água na pele resulta da interação dos grupos hidroxila (OH) dos umectantes com a umidade do ambiente por meio de quê? A) ligações iônicas. B) forças de London. C) ligações covalentes. D) forças dipolo-dipolo. E) ligações de hidrogênio.",
+        "O grupo **OH** tem um hidrogênio ligado a um átomo muito eletronegativo (o oxigênio). A água também tem esses hidrogênios. Entre o H de uma molécula e o O de outra forma-se uma atração intermolecular forte, a **ligação de hidrogênio**. É ela que \"prende\" a água do ar aos umectantes, na superfície da pele. Resposta **E**.",
+        {"A": "Ligações iônicas ocorrem entre íons, como no sal de cozinha; glicerina e água são moléculas.",
+         "B": "As forças de London existem entre todas as moléculas, mas são fracas; a interação principal entre OH e água é mais forte.",
+         "C": "Ligações covalentes unem os átomos dentro de cada molécula; a água não se liga covalentemente ao umectante.",
+         "D": "A ligação de hidrogênio é um caso especial e mais intenso de interação entre dipolos; quando há H ligado a O, é ela que se aplica."},
+        "Que tipo de interação se forma entre um H ligado a oxigênio e o oxigênio de outra molécula, como acontece entre moléculas de água?",
+        recs("58"),
+        [cl(QUI, MAT, "Forças intermoleculares", "Ligações de hidrogênio em hidratantes"),
+         cl(QUI, QCAR, "Estrutura e propriedades de compostos orgânicos oxigenados", "Álcoois: glicerina e polietilenoglicol")],
+        prof("58",
+             "identificar a ligação de hidrogênio entre grupos OH e água.",
+             "o próprio enunciado destaca os grupos hidroxila.",
+             "D atrai porque a ligação de hidrogênio também é uma interação entre dipolos; o aluno precisa saber que, com H ligado a O, o nome específico é ligação de hidrogênio.",
+             "A H24 pede utilizar códigos e nomenclatura da química para caracterizar materiais, substâncias ou transformações químicas; aqui o passo decisivo é ler nas fórmulas os grupos OH e reconhecer o tipo de interação que eles fazem com a água."),
+        "Peça que os alunos desenhem moléculas de glicerina e de água e indiquem com linhas pontilhadas onde se formam as ligações de hidrogênio.",
+        "A glicerina é um subproduto da fabricação de biodiesel e é usada em cosméticos, alimentos e remédios.",
+        recsp("58"),
+        fontes("58")),
+    "59": mc(
+        "Texto da revista Superinteressante: a **cal** (óxido de cálcio, CaO), misturada com água, é usada como tinta barata para pintar de branco troncos de árvores, em praças e locais privados, geralmente para combater parasitas. Essa **caiação** tem um problema: elimina também microrganismos benéficos para a árvore.\n\nA pergunta: a destruição do microambiente no tronco pintado com cal se deve a que processo? A) difusão, pois a cal se difunde nos seres e os intoxica. B) osmose, pois a cal retira água do microambiente, tornando-o inviável aos microrganismos. C) oxidação, pois a luz ativa a cal. D) aquecimento, pois o Sol aquece a cal. E) vaporização, pois a cal facilita a evaporação da água.",
+        "A cal tem grande afinidade pela água: o CaO reage com ela e a retém. Na camada pintada, o meio fica muito concentrado, e a água sai das células dos microrganismos para o meio, por **osmose** (passagem de água do meio menos concentrado para o mais concentrado, através da membrana). Sem água, as células se desidratam e os microrganismos morrem. Resposta **B**.",
+        {"A": "A questão não descreve a cal entrando nos organismos; o efeito apontado é a retirada de água do microambiente.",
+         "C": "A cal não é ativada pela luz para oxidar seres vivos.",
+         "D": "A tinta branca reflete a luz do Sol, o que tende a esquentar menos o tronco, e não mais.",
+         "E": "A cal não facilita a evaporação; ela retém a água, retirando-a dos seres vivos."},
+        "A cal \"puxa\" água para si. O que acontece com as células dos microrganismos num meio assim?",
+        recs("59"),
+        [cl(BIO, MOL, "Estrutura e fisiologia celular: membrana, citoplasma e núcleo", "Osmose e desidratação celular"),
+         cl(QUI, AGUA, "Ácidos, Bases, Sais e Óxidos: definição, classificação, propriedades, formulação e nomenclatura", "Óxido de cálcio (cal) e caiação")],
+        prof("59",
+             "relacionar a caiação à desidratação dos microrganismos por osmose.",
+             "a alternativa certa descreve o mecanismo (retirada de água) de forma completa.",
+             "A usa um termo parecido (difusão), e o aluno precisa distinguir a passagem de água (osmose) da entrada de substâncias.",
+             "A H27 pede avaliar propostas de intervenção no meio ambiente aplicando conhecimentos químicos, observando riscos ou benefícios; aqui o passo decisivo é ver o risco da caiação para os microrganismos benéficos, explicado pela retirada de água.",
+             extra="Nota ao professor: além da retirada de água, o hidróxido de cálcio formado pela cal com a água deixa o meio muito alcalino (pH alto), o que também prejudica os microrganismos. A questão destaca só a osmose."),
+        "Faça com a turma o experimento de colocar fatias de batata em água pura e em água muito salgada e comparar a textura depois de meia hora.",
+        "A caiação de troncos ainda é comum em praças e calçadas, mas vários especialistas em arborização desaconselham a prática.",
+        recsp("59"),
+        fontes("59")),
+    "60": mc(
+        "Manual de chuveiro elétrico com dois modelos. **Modelo A**: 127 V; potências 0, 2 440, 4 400 e 5 500 W; disjuntor de 50 A; condutores de 10 mm². **Modelo B**: 220 V; potências 0, 2 540, 4 400 e 6 000 W; disjuntor de 30 A; condutores de 4 mm². O disjuntor do B tem amperagem 40% menor que o do A.\n\nA pergunta: com os dois chuveiros na mesma potência de **4 400 W**, a razão R_A/R_B entre as resistências é mais próxima de quanto? A) 0,3. B) 0,6. C) 0,8. D) 1,7. E) 3,0.",
+        "A potência elétrica é P = U² ÷ R, então **R = U² ÷ P**:\n\n- R_A = 127² ÷ 4 400 = 16 129 ÷ 4 400 ≈ 3,7 Ω;\n- R_B = 220² ÷ 4 400 = 48 400 ÷ 4 400 = 11 Ω.\n\nR_A ÷ R_B ≈ 3,7 ÷ 11 ≈ **0,33**. Também dá para fazer direto: como a potência é a mesma, R_A/R_B = (127/220)² ≈ 0,33. Resposta **A**.",
+        {"B": "0,6 é a razão entre as tensões (127 ÷ 220 ≈ 0,58), sem elevar ao quadrado.",
+         "C": "Não identificamos a conta que leva a esse valor com os dados do enunciado.",
+         "D": "1,7 é a razão inversa das tensões (220 ÷ 127 ≈ 1,73), sem elevar ao quadrado.",
+         "E": "3,0 é a razão inversa, R_B ÷ R_A; a pergunta pede R_A ÷ R_B."},
+        "Qual fórmula liga potência, tensão e resistência sem usar a corrente? Lembre que a tensão entra ao quadrado.",
+        recs("60"),
+        [cl(FIS, ELE, "Potência e consumo de energia em dispositivos elétricos", "Chuveiro elétrico: potência, tensão e resistência"),
+         cl(FIS, ELE, "Lei de Ohm", "Resistência e dimensionamento de disjuntores")],
+        prof("60",
+             "calcular a razão entre resistências de chuveiros de mesma potência e tensões diferentes.",
+             "o manual traz as tensões e a potência comum de 4 400 W.",
+             "o texto fala dos disjuntores, que não entram na conta; e B e D atraem quem esquece de elevar a tensão ao quadrado.",
+             "A H6 pede relacionar informações para compreender manuais de instalação ou utilização de aparelhos; aqui o passo decisivo é extrair do manual a tensão e a potência de cada modelo e aplicar P = U²/R."),
+        "Peça que os alunos leiam a etiqueta do chuveiro de casa (tensão e potência), calculem a corrente e a resistência e confiram o disjuntor indicado.",
+        "Chuveiros de 220 V usam fios mais finos que os de 127 V para a mesma potência, porque a corrente é menor.",
+        recsp("60"),
+        fontes("60")),
+}
+
+if __name__ == "__main__":
+    salvar(PROVA, F)

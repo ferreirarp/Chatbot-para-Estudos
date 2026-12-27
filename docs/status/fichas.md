@@ -444,8 +444,18 @@
   de brasileiros no exterior; Nobel de Química 2016 e máquinas moleculares; urubus; Butantan e soros; dengue e
   plaquetas; carbono da biomassa): conferir na revisão. Verificador: 5976 fichas, 0 erro. Manutenção: 586 antes e
   depois. **50 de 90.**
-- **Próximo lote exato:** 2011 regular D1, lote 6 (Q51-60, Natureza), arquivo
-  `scripts/fichas_enem/r2011reg_D1_lote06_Q051_060.py` (modelo: lote 5; finais em `docs/status/listas/descomplica_2011_D1.txt`).
+- **2011 regular D1, lote 6 (Q51-60), feito em 27/12:** `scripts/fichas_enem/r2011reg_D1_lote06_Q051_060.py`. As 10
+  páginas do Descomplica abertas num lote do firecrawl (10 créditos, export jsonl); em todas, número e letra iguais ao
+  gabarito (D B E C B C A E B A). **Q54 (para a revisão):** o gabarito C só sai com a média ponderada pelas porcentagens
+  em massa (método também do Descomplica); pela soma de volumes, o correto para densidade de mistura, nenhuma amostra
+  atende à norma (II dá ~8,4 g/mL). A ficha usa o método esperado e explica isso em nota ao professor. Q59: nota ao
+  professor sobre o pH alto da cal. Atualidades de conhecimento geral, sem busca (biodigestores no campo; Marco do
+  Saneamento, Lei 14.026/2020, metas até 2033; vacina HPV no SUS a partir de 9 anos para meninas e meninos; soldas sem
+  chumbo; ricina; captadores piezoelétricos; controle biológico da broca da cana; glicerina do biodiesel; caiação
+  desaconselhada; fios de chuveiro 220 V): conferir na revisão. Verificador: 5986 fichas, 0 erro. Manutenção: 586 antes
+  e depois. **60 de 90.**
+- **Próximo lote exato:** 2011 regular D1, lote 7 (Q61-70, Natureza), arquivo
+  `scripts/fichas_enem/r2011reg_D1_lote07_Q061_070.py` (modelo: lote 6; finais em `docs/status/listas/descomplica_2011_D1.txt`).
 - **Questões com dúvida (2013 reaplicação D1):**
   - Q59: a página do Descomplica diz B no texto e 288/A no dado estruturado; a conta refeita dá B (gabarito).
   - Q79: página de resolução não achada em duas buscas; ficha sem link de resolução, resposta refeita (E).
