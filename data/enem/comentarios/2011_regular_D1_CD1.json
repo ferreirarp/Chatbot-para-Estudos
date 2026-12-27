@@ -4110,5 +4110,525 @@
    "https://descomplica.com.br/gabarito-enem/questoes/2011/primeiro-dia/segundo-dados-balanco-energetico-nacional-de-2008-ministerio-das-minas-e-energia/",
    "https://descomplica.com.br/gabarito-enem/questoes/2011/primeiro-dia"
   ]
+ },
+ "81": {
+  "enunciado": "O peróxido de hidrogênio (H₂O₂, a água oxigenada) é usado como antisséptico, alvejante, na restauração de quadros e no clareamento de dentes. Em solução ácida com permanganato de potássio, ele se decompõe: 5 H₂O₂ + 2 KMnO₄ + 3 H₂SO₄ → 5 O₂ + 2 MnSO₄ + K₂SO₄ + 8 H₂O.\n\nA pergunta: quanto permanganato de potássio é necessário para reagir completamente com 20,0 mL de solução 0,1 mol/L de H₂O₂? A) 2,0 × 10⁰ mol. B) 2,0 × 10⁻³ mol. C) 8,0 × 10⁻¹ mol. D) 8,0 × 10⁻⁴ mol. E) 5,0 × 10⁻³ mol.",
+  "correta": "1. Mols de H₂O₂: 0,1 mol/L × 0,020 L = **2,0 × 10⁻³ mol**.\n2. Pela equação, **5 mol de H₂O₂ reagem com 2 mol de KMnO₄**.\n3. KMnO₄ = 2,0 × 10⁻³ × 2/5 = **8,0 × 10⁻⁴ mol**.\n\nResposta **D**.",
+  "distratores": {
+   "A": "2,0 mol é o coeficiente do KMnO₄ na equação, e não a quantidade para 20 mL de solução.",
+   "B": "2,0 × 10⁻³ mol é a quantidade de H₂O₂; falta aplicar a proporção 5 : 2 para chegar ao KMnO₄.",
+   "C": "8,0 × 10⁻¹ mol sai de esquecer de converter 20 mL para 0,020 L.",
+   "E": "5,0 × 10⁻³ mol sai de usar a proporção invertida (2,0 × 10⁻³ × 5/2)."
+  },
+  "dica": "Primeiro ache os mols de H₂O₂ (lembre de passar mL para L). Depois use a proporção da equação: 5 de H₂O₂ para 2 de KMnO₄.",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 81 da prova azul do 1º dia do ENEM 2011 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2011/primeiro-dia/o-peroxido-de-hidrogenio-e-comumente-utilizado-como-antisseptico/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Química",
+    "conteudo": "Representação das transformações químicas",
+    "topico": "Cálculos estequiométricos",
+    "subtopico": "Estequiometria com solução de peróxido de hidrogênio"
+   },
+   {
+    "disciplina": "Química",
+    "conteudo": "Água",
+    "topico": "Concentração das soluções",
+    "subtopico": "Mols a partir de concentração e volume"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** calcular a quantidade de reagente pela proporção estequiométrica a partir da concentração de uma solução.\n\n**O que facilita:** a equação já vem balanceada e a conta tem só dois passos.\n\n**O que dificulta:** B é a resposta de quem para no primeiro passo, e E a de quem inverte a proporção.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\nNota ao professor: o gabarito comentado do Descomplica para esta questão marca B (2,0 × 10⁻³ mol), que é o número de mols de H₂O₂. O gabarito oficial é D, confirmado pela conta com a proporção da equação.\n\n**Dados do INEP:** habilidade H24 de Ciências da Natureza (utilizar códigos e nomenclatura da química para caracterizar materiais, substâncias ou transformações químicas).\n\n**Habilidade na questão:** A H24 pede utilizar códigos e nomenclatura da química para caracterizar materiais, substâncias ou transformações químicas; aqui o passo decisivo é ler na equação balanceada a proporção 5 : 2 entre H₂O₂ e KMnO₄.",
+   "em_sala": "Dê aos alunos a mesma equação com outros volumes e concentrações e peça que calculem a quantidade de cada reagente e produto, montando uma tabela de proporções.",
+   "atualidades": "A água oxigenada vendida em farmácias é identificada por \"volumes\", uma medida de quanto oxigênio ela libera.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 81 da prova azul do 1º dia do ENEM 2011 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2011/primeiro-dia/o-peroxido-de-hidrogenio-e-comumente-utilizado-como-antisseptico/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2011/primeiro-dia/o-peroxido-de-hidrogenio-e-comumente-utilizado-como-antisseptico/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2011/primeiro-dia"
+  ]
+ },
+ "82": {
+  "enunciado": "Texto de um livro didático: vaga-lumes machos e fêmeas emitem sinais luminosos para se atrair para o acasalamento. A fêmea do vaga-lume *Photuris* imita os sinais das fêmeas de outro gênero, *Photinus*, e atrai os machos desse gênero. Quando o macho *Photinus* se aproxima, a fêmea *Photuris*, muito maior, o ataca e o devora.\n\nA pergunta: a relação entre a fêmea de *Photuris* e o macho de *Photinus* é um exemplo de quê? A) comensalismo. B) inquilinismo. C) cooperação. D) predatismo. E) mutualismo.",
+  "correta": "A fêmea de *Photuris* **mata e come** o macho de outra espécie: é **predatismo** (predação). O sinal luminoso falso é a estratégia de caça da predadora. Resposta **D**.",
+  "distratores": {
+   "A": "No comensalismo, uma espécie aproveita restos de alimento da outra sem prejudicá-la; aqui o macho é morto.",
+   "B": "No inquilinismo, uma espécie usa a outra como abrigo, sem prejudicá-la.",
+   "C": "Na cooperação, as duas espécies se beneficiam; aqui uma delas é devorada.",
+   "E": "No mutualismo, as duas espécies se beneficiam e dependem uma da outra."
+  },
+  "dica": "Quem ganha e quem perde nessa relação? Uma das espécies sai viva?",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 82 da prova azul do 1º dia do ENEM 2011 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2011/primeiro-dia/os-vaga-lumes-machos-e-femeas-emitem-sinais-luminosos-para-se-atrairem-para-o-acasalamento/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Ecologia e ciências ambientais",
+    "topico": "Interações entre os seres vivos",
+    "subtopico": "Predatismo e mimetismo de sinais"
+   },
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Identidade dos seres vivos",
+    "topico": "Funções vitais dos seres vivos e sua relação com a adaptação desses organismos a diferentes ambientes",
+    "subtopico": "Comunicação luminosa dos vaga-lumes"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** classificar como predatismo a relação em que uma espécie atrai e devora a outra.\n\n**O que facilita:** o texto diz explicitamente que o macho é atacado e devorado.\n\n**O que dificulta:** o aluno precisa diferenciar as relações ecológicas pelos ganhos e perdas de cada espécie.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H14 de Ciências da Natureza (identificar padrões em fenômenos e processos vitais dos organismos, como manutenção do equilíbrio interno, defesa, relações com o ambiente, sexualidade, entre outros).\n\n**Habilidade na questão:** A H14 pede identificar padrões em fenômenos e processos vitais dos organismos, como relações com o ambiente e sexualidade; aqui o passo decisivo é reconhecer que a fêmea usa um sinal de acasalamento para caçar, o que caracteriza predação.",
+   "em_sala": "Peça que os alunos montem um quadro com as relações ecológicas, marcando com + e − o efeito para cada espécie, e encaixem o caso dos vaga-lumes.",
+   "atualidades": "Os vaga-lumes produzem luz por uma reação química chamada bioluminescência.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 82 da prova azul do 1º dia do ENEM 2011 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2011/primeiro-dia/os-vaga-lumes-machos-e-femeas-emitem-sinais-luminosos-para-se-atrairem-para-o-acasalamento/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2011/primeiro-dia/os-vaga-lumes-machos-e-femeas-emitem-sinais-luminosos-para-se-atrairem-para-o-acasalamento/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2011/primeiro-dia"
+  ]
+ },
+ "83": {
+  "enunciado": "Texto da revista *Química Nova na Escola* (2008): o etanol é um biocombustível promissor porque, no balanço de carbono, sua emissão é praticamente zero. Mas esse não é o único ciclo biogeoquímico envolvido: o plantio da cana recebe macronutrientes como enxofre, nitrogênio, fósforo e potássio.\n\nA pergunta: o nitrogênio adicionado ao solo, transformado em nitrogênio ativo, afetará o ambiente causando o quê?",
+  "correta": "Os adubos nitrogenados se transformam no solo em íons como **nitrato (NO₃⁻)** e **amônio (NH₄⁺)**, que são **muito solúveis em água**. Com a chuva e a irrigação, a parte que as plantas não absorvem é levada para rios, lagos e lençóis freáticos, contaminando a água e favorecendo a **eutrofização**. Resposta **C**.",
+  "distratores": {
+   "A": "Os sais de nitrogênio são solúveis, e não insolúveis; a salinização tem outras causas, como a irrigação mal manejada.",
+   "B": "O excesso de nitrogênio não elimina as bactérias desnitrificantes; elas podem até ter mais nitrato para usar.",
+   "D": "A amônia é uma base: ao reagir com a água, forma NH₄OH, que aumentaria o pH, e não o diminuiria.",
+   "E": "As espécies de nitrogênio citadas não retiram o oxigênio do solo dessa forma; o problema maior é o que elas causam na água."
+  },
+  "dica": "Os compostos de nitrogênio dos adubos se dissolvem bem na água? Para onde a chuva os leva?",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 83 da prova azul do 1º dia do ENEM 2011 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2011/primeiro-dia/o-etanol-e-considerado-um-biocombustivel-promissor/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Ecologia e ciências ambientais",
+    "topico": "Ciclos biogeoquímicos",
+    "subtopico": "Ciclo do nitrogênio e adubação"
+   },
+   {
+    "disciplina": "Química",
+    "conteudo": "Relações da Química com as Tecnologias, a Sociedade e o Meio Ambiente",
+    "topico": "Química na agricultura e na saúde",
+    "subtopico": "Fertilizantes nitrogenados e contaminação da água"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** relacionar a alta solubilidade dos íons nitrato e amônio à contaminação de rios e lagos.\n\n**O que facilita:** a solubilidade dos sais de nitrato é um conteúdo bastante trabalhado.\n\n**O que dificulta:** as alternativas usam termos técnicos plausíveis, e D tem um erro de química (amônia aumenta o pH) que só se nota com atenção.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H26 de Ciências da Natureza (avaliar implicações sociais, ambientais e/ou econômicas na produção ou no consumo de recursos energéticos ou minerais, identificando transformações químicas ou de energia envolvidas nesses processos).\n\n**Habilidade na questão:** A H26 pede avaliar implicações sociais, ambientais e/ou econômicas na produção ou no consumo de recursos energéticos, identificando transformações químicas envolvidas; aqui o passo decisivo é ver que a produção do etanol tem um custo ambiental no ciclo do nitrogênio, pela contaminação da água.",
+   "em_sala": "Peça que os alunos desenhem o ciclo do nitrogênio e marquem onde entra o adubo da lavoura e por onde ele chega aos rios.",
+   "atualidades": "O uso de fertilizantes nitrogenados é uma das principais fontes de nitrato nas águas subterrâneas em áreas agrícolas.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 83 da prova azul do 1º dia do ENEM 2011 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2011/primeiro-dia/o-etanol-e-considerado-um-biocombustivel-promissor/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2011/primeiro-dia/o-etanol-e-considerado-um-biocombustivel-promissor/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2011/primeiro-dia"
+  ]
+ },
+ "84": {
+  "enunciado": "Texto de um livro de física: ao diminuir um orifício atravessado por luz, passa menos luz; perto do fechamento completo, a luz passa a se comportar como nas figuras (os raios se abrem depois de atravessar o buraco pequeno). O som também pode se comportar assim.\n\nA pergunta: qual situação representa o mesmo fenômeno? A) Atrás de um muro, um menino ouve a conversa dos colegas. B) Diante de um desfiladeiro, uma pessoa ouve o próprio grito repetido. C) Com o ouvido no chão, um homem percebe a locomotiva antes de ouvi-la pelo ar. D) A sirene da ambulância parece mais aguda quando se aproxima. E) Uma nota aguda de uma cantora quebra uma taça de cristal.",
+  "correta": "O fenômeno das figuras é a **difração**: a onda contorna obstáculos ou se espalha ao passar por aberturas pequenas. O som tem comprimento de onda grande (de centímetros a metros), comparável a muros e portas, por isso **contorna** o muro e chega ao menino escondido. Resposta **A**.",
+  "distratores": {
+   "B": "O eco é reflexão do som no paredão, não difração.",
+   "C": "O som chega antes pelo chão porque se propaga mais rápido nos sólidos; não é difração.",
+   "D": "A mudança de tom com o movimento da fonte é o efeito Doppler.",
+   "E": "A taça se quebra por ressonância: a nota tem a mesma frequência natural de vibração do cristal."
+  },
+  "dica": "Nas figuras, a luz passa direto ou se \"abre\" depois do buraco? Qual situação mostra o som contornando um obstáculo?",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 84 da prova azul do 1º dia do ENEM 2011 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2011/primeiro-dia/ao-diminuir-o-tamanho-de-um-orificio-atravessado-por-um-feixe-de-luz-passa-menos-luz-por-intervalo/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Física",
+    "conteudo": "Oscilações, ondas, óptica e radiação",
+    "topico": "Fenômenos ondulatórios",
+    "subtopico": "Difração da luz e do som"
+   },
+   {
+    "disciplina": "Física",
+    "conteudo": "Oscilações, ondas, óptica e radiação",
+    "topico": "Ondas em diferentes meios de propagação",
+    "subtopico": "Fenômenos sonoros do cotidiano"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** reconhecer a difração na luz e no som e diferenciá-la de reflexão, refração, efeito Doppler e ressonância.\n\n**O que facilita:** cada alternativa ilustra um fenômeno ondulatório clássico.\n\n**O que dificulta:** o aluno precisa conhecer os cinco fenômenos e reconhecer a difração nas figuras.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H1 de Ciências da Natureza (reconhecer características ou propriedades de fenômenos ondulatórios ou oscilatórios, relacionando-os a seus usos em diferentes contextos).\n\n**Habilidade na questão:** A H1 pede reconhecer características ou propriedades de fenômenos ondulatórios, relacionando-os a seus usos em diferentes contextos; aqui o passo decisivo é identificar nas figuras a difração e encontrar a situação em que o som contorna um obstáculo.",
+   "em_sala": "Monte um quadro com os cinco fenômenos das alternativas e peça que os alunos deem um exemplo do cotidiano para cada um.",
+   "atualidades": "A difração explica por que ouvimos alguém que fala do outro lado de uma porta aberta, mesmo sem vê-lo.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 84 da prova azul do 1º dia do ENEM 2011 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2011/primeiro-dia/ao-diminuir-o-tamanho-de-um-orificio-atravessado-por-um-feixe-de-luz-passa-menos-luz-por-intervalo/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2011/primeiro-dia/ao-diminuir-o-tamanho-de-um-orificio-atravessado-por-um-feixe-de-luz-passa-menos-luz-por-intervalo/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2011/primeiro-dia"
+  ]
+ },
+ "85": {
+  "enunciado": "A incineração é um dos processos de tratamento do lixo, com vantagens e desvantagens. Em São Paulo, o lixo é queimado a altas temperaturas e parte da energia vira eletricidade. Mas a incineração emite poluentes na atmosfera.\n\nA pergunta: que medida diminui a desvantagem destacada no texto? A) aumentar o lixo incinerado para gerar mais energia. B) fomentar o uso de filtros nas chaminés para diminuir a poluição do ar. C) aumentar o lixo para baratear os custos. D) fomentar a coleta seletiva para aumentar o lixo incinerado. E) diminuir a temperatura de incineração para gerar mais energia.",
+  "correta": "A desvantagem destacada é a **emissão de poluentes no ar**. A medida que ataca diretamente esse problema é instalar **filtros nas chaminés**, que retêm partículas e gases antes que cheguem à atmosfera. Resposta **B**.",
+  "distratores": {
+   "A": "Queimar mais lixo aumentaria a emissão de poluentes, e não a diminuiria.",
+   "C": "Aumentar o volume de lixo também aumentaria a poluição; e o custo não é a desvantagem destacada.",
+   "D": "A coleta seletiva diminui o lixo que vai para a queima, por separar o que pode ser reciclado; e queimar mais aumentaria a poluição.",
+   "E": "Temperatura menor produz menos energia e pode piorar a combustão, gerando mais poluentes."
+  },
+  "dica": "Qual é a desvantagem citada no texto? Procure a alternativa que ataca exatamente esse problema.",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 85 da prova azul do 1º dia do ENEM 2011 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2011/primeiro-dia/um-dos-processos-usados-no-tratamento-lixo-e-incineracao-que-apresenta/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Ecologia e ciências ambientais",
+    "topico": "Tecnologias ambientais",
+    "subtopico": "Incineração de lixo e filtros"
+   },
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Ecologia e ciências ambientais",
+    "topico": "Problemas ambientais: mudanças climáticas, efeito estufa; desmatamento; erosão; poluição da água, do solo e do ar",
+    "subtopico": "Poluição do ar por incineradores"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** propor uma medida que reduza a poluição do ar causada pela incineração.\n\n**O que facilita:** as alternativas erradas aumentam o problema ou tratam de outro assunto.\n\n**O que dificulta:** D cita a coleta seletiva, uma medida ambiental conhecida, mas com uma justificativa errada.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H10 de Ciências da Natureza (analisar perturbações ambientais, identificando fontes, transporte e(ou) destino dos poluentes ou prevendo efeitos em sistemas naturais, produtivos ou sociais).\n\n**Habilidade na questão:** A H10 pede analisar perturbações ambientais, identificando fontes, transporte e destino dos poluentes; aqui o passo decisivo é identificar a chaminé como a fonte dos poluentes e reter ali o que iria para a atmosfera.",
+   "em_sala": "Peça que os alunos comparem lixão, aterro sanitário, incineração, reciclagem e compostagem, com uma vantagem e uma desvantagem de cada.",
+   "atualidades": "A Política Nacional de Resíduos Sólidos (Lei 12.305, de 2010) define uma ordem de prioridade: não gerar, reduzir, reutilizar, reciclar e tratar o lixo antes de dispô-lo.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 85 da prova azul do 1º dia do ENEM 2011 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2011/primeiro-dia/um-dos-processos-usados-no-tratamento-lixo-e-incineracao-que-apresenta/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2011/primeiro-dia/um-dos-processos-usados-no-tratamento-lixo-e-incineracao-que-apresenta/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2011/primeiro-dia"
+  ]
+ },
+ "86": {
+  "enunciado": "Figura com as etapas de um salto com vara: I, o atleta corre com a vara; II, apoia a vara no chão; III, atinge certa altura; IV, cai num colchão.\n\nA pergunta: desprezando as forças dissipativas, para o salto atingir a maior altura possível, o que é necessário?",
+  "correta": "A energia do salto vem da **corrida** (etapa I): é **energia cinética**. Ao apoiar a vara, essa energia é guardada por um instante como energia elástica da vara envergada, que depois empurra o atleta para cima. Para chegar à maior altura, toda a energia cinética inicial deve virar **energia potencial gravitacional** no ponto mais alto, que é a **etapa III**. Resposta **C**.",
+  "distratores": {
+   "A": "Na etapa IV o atleta cai no colchão; a altura máxima é na etapa III. E o que se quer no topo é energia potencial gravitacional, não elástica.",
+   "B": "A energia cinética é máxima na corrida (etapa I), e o ponto mais alto é a etapa III, não a IV.",
+   "D": "Na etapa II o atleta está no chão, sem energia potencial gravitacional significativa.",
+   "E": "Na etapa I o atleta corre no chão: sua energia é cinética, não potencial gravitacional."
+  },
+  "dica": "Em qual etapa o atleta tem mais velocidade? Em qual ele está mais alto? A energia deve passar de uma para a outra.",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 86 da prova azul do 1º dia do ENEM 2011 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2011/primeiro-dia/uma-das-modalidades-presentes-nas-olimpiadas-e-o-salto-com-vara-etapas-de-um-dos-saltos-de-um/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Física",
+    "conteudo": "Energia, trabalho e potência",
+    "topico": "Conservação de energia mecânica e dissipação de energia",
+    "subtopico": "Salto com vara e conservação de energia"
+   },
+   {
+    "disciplina": "Física",
+    "conteudo": "Energia, trabalho e potência",
+    "topico": "Conceito de energia potencial e de energia cinética",
+    "subtopico": "Energia cinética e potencial gravitacional"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** relacionar as etapas do salto com vara à conversão de energia cinética em potencial gravitacional.\n\n**O que facilita:** a figura identifica claramente a corrida e o ponto mais alto.\n\n**O que dificulta:** as alternativas misturam tipos de energia e etapas, e a energia elástica da vara pode confundir.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\nNota ao professor: a resposta é uma idealização. No ponto mais alto, o atleta ainda tem alguma velocidade horizontal para passar o sarrafo, e parte da energia vem do trabalho muscular durante o salto. Vale comentar esses limites do modelo.\n\n**Dados do INEP:** habilidade H20 de Ciências da Natureza (caracterizar causas ou efeitos dos movimentos de partículas, substâncias, objetos ou corpos celestes).\n\n**Habilidade na questão:** A H20 pede caracterizar causas ou efeitos dos movimentos de objetos ou corpos; aqui o passo decisivo é explicar a altura do salto pela conversão da energia cinética da corrida em energia potencial gravitacional.",
+   "em_sala": "Peça que os alunos calculem a altura máxima teórica para um atleta que corre a 10 m/s (v²/2g) e comparem com o recorde mundial do salto com vara.",
+   "atualidades": "No salto com vara, a velocidade da corrida é um dos fatores mais importantes para a altura alcançada.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 86 da prova azul do 1º dia do ENEM 2011 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2011/primeiro-dia/uma-das-modalidades-presentes-nas-olimpiadas-e-o-salto-com-vara-etapas-de-um-dos-saltos-de-um/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2011/primeiro-dia/uma-das-modalidades-presentes-nas-olimpiadas-e-o-salto-com-vara-etapas-de-um-dos-saltos-de-um/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2011/primeiro-dia"
+  ]
+ },
+ "87": {
+  "enunciado": "Poema \"Os bichinhos e o homem\", de Vinicius de Moraes (*A arca de Noé*), musicado com Toquinho: chama de \"irmãos\" e \"irmãs\" a mosca, o mosquito, o besouro, a barata, a borboleta e o grilo.\n\nA pergunta: respeitando a liberdade poética, qual unidade taxonômica expressa a afinidade entre nós e esses animais? A) o filo. B) o reino. C) a classe. D) a família. E) a espécie.",
+  "correta": "Todos os bichos do poema são **insetos** (filo dos artrópodes). Os seres humanos são **cordados** (filo Chordata), mamíferos. O primeiro nível de classificação que compartilhamos com eles é o **reino** Animalia. Resposta **B**.",
+  "distratores": {
+   "A": "Os insetos são do filo Arthropoda, e nós, do filo Chordata.",
+   "C": "Os insetos são da classe Insecta, e nós, da classe Mammalia.",
+   "D": "Família é um nível ainda mais restrito; não temos família em comum com insetos.",
+   "E": "Cada animal citado é de uma espécie diferente; a espécie humana é *Homo sapiens*."
+  },
+  "dica": "De cima para baixo: reino, filo, classe, ordem, família, gênero, espécie. Até onde humanos e insetos ficam juntos?",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 87 da prova azul do 1º dia do ENEM 2011 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2011/primeiro-dia/os-bichinhos-e-o-homem-arca-de-noe/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Identidade dos seres vivos",
+    "topico": "Sistemática e as grandes linhas da evolução dos seres vivos",
+    "subtopico": "Níveis taxonômicos: humanos e insetos"
+   },
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Identidade dos seres vivos",
+    "topico": "Níveis de organização dos seres vivos",
+    "subtopico": "Reino Animalia"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** identificar o reino como o nível taxonômico comum a humanos e insetos.\n\n**O que facilita:** o poema é leve e todos os animais citados são insetos conhecidos.\n\n**O que dificulta:** quem não sabe que humanos e insetos são de filos diferentes pode marcar A.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H16 de Ciências da Natureza (compreender o papel da evolução na produção de padrões, processos biológicos ou na organização taxonômica dos seres vivos).\n\n**Habilidade na questão:** A H16 pede compreender o papel da evolução na organização taxonômica dos seres vivos; aqui o passo decisivo é localizar humanos e insetos na classificação e ver que só compartilham o reino.",
+   "em_sala": "Peça que os alunos montem a classificação completa (do reino à espécie) do ser humano e de um inseto e marquem até onde elas coincidem.",
+   "atualidades": "Os insetos são o grupo de animais com o maior número de espécies descritas.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 87 da prova azul do 1º dia do ENEM 2011 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2011/primeiro-dia/os-bichinhos-e-o-homem-arca-de-noe/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2011/primeiro-dia/os-bichinhos-e-o-homem-arca-de-noe/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2011/primeiro-dia"
+  ]
+ },
+ "88": {
+  "enunciado": "Texto da revista *Ciência Hoje* (2005): certas algas absorvem rapidamente compostos inorgânicos da água e os acumulam durante o crescimento. Por isso pensou-se em usá-las como **biofiltros**, removendo nitrogênio e fósforo de resíduos orgânicos e metais pesados de rejeitos industriais. No **cultivo integrado**, animais e algas crescem juntos, com maior equilíbrio ecológico.\n\nA pergunta: por que o cultivo integrado favorece um ecossistema mais equilibrado?",
+  "correta": "Os animais liberam **resíduos nitrogenados** (excretas como amônia), que poluiriam a água. As algas usam esses compostos como **nutrientes** para crescer. Ao fazer **fotossíntese**, produzem compostos orgânicos e **liberam oxigênio**, que os animais usam na respiração. Um aproveita o que o outro descarta. Resposta **D**.",
+  "distratores": {
+   "A": "Os animais não eliminam metais pesados para as algas; os metais vêm de rejeitos industriais.",
+   "B": "As algas não transformam excretas nitrogenados em gás carbônico; elas usam o nitrogênio para crescer.",
+   "C": "Na fotossíntese, as algas consomem gás carbônico e liberam oxigênio, e não o contrário.",
+   "E": "As algas fazem fotossíntese, e não quimiossíntese; a quimiossíntese é feita por algumas bactérias."
+  },
+  "dica": "O que as algas aproveitam dos animais? E o que elas devolvem ao fazer fotossíntese?",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 88 da prova azul do 1º dia do ENEM 2011 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2011/primeiro-dia/certas-especies-de-algas-sao-capazes-de-absorver-rapidamente-compostos-inorganicos/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Moléculas, células e tecidos",
+    "topico": "Metabolismo energético: fotossíntese e respiração",
+    "subtopico": "Algas, fotossíntese e oxigênio"
+   },
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Ecologia e ciências ambientais",
+    "topico": "Tecnologias ambientais",
+    "subtopico": "Biofiltros e cultivo integrado"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** explicar o equilíbrio do cultivo integrado pela troca de resíduos nitrogenados e oxigênio entre animais e algas.\n\n**O que facilita:** a fotossíntese é um conteúdo muito trabalhado.\n\n**O que dificulta:** C e E trocam detalhes da fotossíntese (gás liberado, tipo de processo), e o aluno precisa conferir cada palavra.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H29 de Ciências da Natureza (interpretar experimentos ou técnicas que utilizam seres vivos, analisando implicações para o ambiente, a saúde, a produção de alimentos, matérias primas ou produtos industriais).\n\n**Habilidade na questão:** A H29 pede interpretar experimentos ou técnicas que utilizam seres vivos, analisando implicações para o ambiente e a produção; aqui o passo decisivo é entender que, no cultivo integrado, os resíduos dos animais viram nutriente para as algas, que devolvem oxigênio.",
+   "em_sala": "Peça que os alunos desenhem um esquema do cultivo integrado com setas indicando o que passa dos animais para as algas e das algas para os animais.",
+   "atualidades": "Sistemas que integram criação de peixes e cultivo de plantas, chamados aquaponia, aplicam a mesma ideia.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 88 da prova azul do 1º dia do ENEM 2011 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2011/primeiro-dia/certas-especies-de-algas-sao-capazes-de-absorver-rapidamente-compostos-inorganicos/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2011/primeiro-dia/certas-especies-de-algas-sao-capazes-de-absorver-rapidamente-compostos-inorganicos/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2011/primeiro-dia"
+  ]
+ },
+ "89": {
+  "enunciado": "Nas estações chuvosas aumentam no Brasil as campanhas contra a dengue, para reduzir a proliferação do mosquito *Aedes aegypti*, transmissor do vírus.\n\nA pergunta: que proposta preventiva diminuiria a reprodução do mosquito? A) telas em portas e janelas, porque o mosquito precisa de ambientes fechados para se reproduzir. B) trocar casas de barro por alvenaria, porque o mosquito se reproduz nas paredes de barro. C) remover recipientes que acumulem água, porque as larvas se desenvolvem nesse meio. D) higienizar alimentos, porque as larvas se desenvolvem neles. E) instalar filtros de água, porque o mosquito se reproduz em água contaminada.",
+  "correta": "A fêmea do *Aedes aegypti* põe os ovos perto da superfície de **água parada**, de preferência limpa, em pneus, vasos de plantas, garrafas e calhas. As larvas se desenvolvem nessa água. Eliminar os **recipientes que acumulam água** interrompe o ciclo do mosquito. Resposta **C**.",
+  "distratores": {
+   "A": "Telas protegem contra picadas, mas não impedem a reprodução, que ocorre na água parada.",
+   "B": "Casas de barro estão associadas ao barbeiro, transmissor da doença de Chagas, e não ao mosquito da dengue.",
+   "D": "As larvas do *Aedes* se desenvolvem na água, e não em alimentos.",
+   "E": "O *Aedes* prefere água parada e limpa; filtrar a água de beber não elimina os criadouros."
+  },
+  "dica": "Onde ficam as larvas do mosquito da dengue? O que as campanhas pedem para fazer com vasos e pneus?",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 89 da prova azul do 1º dia do ENEM 2011 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2011/primeiro-dia/durante-estacoes-chuvosas-aumentam-no-brasil-campanhas-de-prevencao-dengue/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Qualidade de vida das populações humanas",
+    "topico": "Principais doenças que afetam a população brasileira: caracterização, prevenção e profilaxia",
+    "subtopico": "Dengue e controle do Aedes aegypti"
+   },
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Ecologia e ciências ambientais",
+    "topico": "Noções de saneamento básico",
+    "subtopico": "Criadouros de mosquitos e água parada"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** identificar a eliminação de água parada como medida contra a reprodução do Aedes aegypti.\n\n**O que facilita:** as campanhas contra a dengue são muito conhecidas.\n\n**O que dificulta:** B mistura a dengue com a doença de Chagas, e E atrai quem pensa que o mosquito prefere água suja.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H30 de Ciências da Natureza (avaliar propostas de alcance individual ou coletivo, identificando aquelas que visam à preservação e a implementação da saúde individual, coletiva ou do ambiente).\n\n**Habilidade na questão:** A H30 pede avaliar propostas de alcance individual ou coletivo que visam à preservação da saúde; aqui o passo decisivo é escolher a medida que interrompe o ciclo de vida do mosquito, eliminando os criadouros.",
+   "em_sala": "Peça que os alunos façam uma vistoria em casa ou na escola, listando os possíveis criadouros encontrados e o que fazer com cada um.",
+   "atualidades": "O *Aedes aegypti* também transmite os vírus da zika e da chikungunya.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 89 da prova azul do 1º dia do ENEM 2011 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2011/primeiro-dia/durante-estacoes-chuvosas-aumentam-no-brasil-campanhas-de-prevencao-dengue/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2011/primeiro-dia/durante-estacoes-chuvosas-aumentam-no-brasil-campanhas-de-prevencao-dengue/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2011/primeiro-dia"
+  ]
+ },
+ "90": {
+  "enunciado": "Tirinha: duas vacas conversam. Uma diz: \"Colocaram a culpa do aquecimento global nas vacas.\" A outra pergunta: \"E o que faremos?\" Depois de uma pausa, a primeira responde: \"Culparemos as galinhas.\" Texto: segundo o relatório \"A grande sombra da pecuária\", da FAO (agência da ONU para agricultura e alimentação), o gado responde por cerca de 18% do aquecimento global, mais que o setor de transportes.\n\nA pergunta: a criação de gado em larga escala contribui para o aquecimento global emitindo o quê? A) metano, na digestão. B) óxido nitroso, na ruminação. C) clorofluorcarbono, no transporte da carne. D) óxido nitroso, na respiração. E) dióxido de enxofre, no consumo de pastagens.",
+  "correta": "Os bovinos são **ruminantes**. No seu estômago, microrganismos digerem a celulose do capim sem oxigênio e produzem **metano (CH₄)**, eliminado principalmente pelo arroto. O metano é um gás de efeito estufa bem mais potente que o CO₂. Resposta **A**.",
+  "distratores": {
+   "B": "A ruminação libera metano, e não óxido nitroso; o óxido nitroso da pecuária vem do esterco e da urina no solo.",
+   "C": "O transporte da carne queima combustíveis e emite CO₂; o clorofluorcarbono (CFC) está ligado à camada de ozônio e não vem do transporte.",
+   "D": "A respiração libera gás carbônico, e não óxido nitroso.",
+   "E": "Comer pasto não libera dióxido de enxofre; esse gás vem sobretudo da queima de combustíveis fósseis."
+  },
+  "dica": "Que gás de efeito estufa é produzido no estômago dos bois quando eles digerem o capim?",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 90 da prova azul do 1º dia do ENEM 2011 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2011/primeiro-dia/de-acordo-com-o-relatorio-grande-sombra-da-pecuaria/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Ecologia e ciências ambientais",
+    "topico": "Problemas ambientais: mudanças climáticas, efeito estufa; desmatamento; erosão; poluição da água, do solo e do ar",
+    "subtopico": "Pecuária, metano e efeito estufa"
+   },
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Identidade dos seres vivos",
+    "topico": "Embriologia, anatomia e fisiologia humana",
+    "subtopico": "Digestão de ruminantes e microrganismos"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** identificar o metano da digestão dos ruminantes como contribuição da pecuária ao aquecimento global.\n\n**O que facilita:** a tirinha e o texto chamam a atenção para o gado, e o metano dos bois é um tema muito divulgado.\n\n**O que dificulta:** B usa um gás de efeito estufa real ligado à pecuária, mas associado ao processo errado.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H10 de Ciências da Natureza (analisar perturbações ambientais, identificando fontes, transporte e(ou) destino dos poluentes ou prevendo efeitos em sistemas naturais, produtivos ou sociais).\n\n**Habilidade na questão:** A H10 pede analisar perturbações ambientais, identificando fontes, transporte e destino dos poluentes; aqui o passo decisivo é identificar a digestão dos ruminantes como a fonte do metano emitido pela pecuária.",
+   "em_sala": "Peça que os alunos pesquisem e comparem as emissões de gases de efeito estufa do Brasil por setor (energia, agropecuária, mudança no uso da terra) e discutam o peso da pecuária.",
+   "atualidades": "No Brasil, a agropecuária é uma das maiores fontes de emissão de metano, em boa parte pela digestão do rebanho bovino.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 90 da prova azul do 1º dia do ENEM 2011 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2011/primeiro-dia/de-acordo-com-o-relatorio-grande-sombra-da-pecuaria/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2011/primeiro-dia/de-acordo-com-o-relatorio-grande-sombra-da-pecuaria/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2011/primeiro-dia"
+  ]
  }
 }

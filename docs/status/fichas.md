@@ -469,8 +469,16 @@
   posto; ultrassom; flúor; borboletas e plantas hospedeiras; tempo de reação no trânsito; normas de volume de descarga;
   Lei 12.305/2010 e fim dos lixões; crescimento de eólica e solar): conferir na revisão. Verificador: 6006 fichas,
   0 erro. Manutenção: 586 antes e depois. **80 de 90.**
-- **Próximo lote exato:** 2011 regular D1, lote 9 (Q81-90, Natureza), arquivo
-  `scripts/fichas_enem/r2011reg_D1_lote09_Q081_090.py` (modelo: lote 8; finais em `docs/status/listas/descomplica_2011_D1.txt`).
+- **2011 regular D1, lote 9 (Q81-90), feito em 27/12:** `scripts/fichas_enem/r2011reg_D1_lote09_Q081_090.py`. As 10
+  páginas do Descomplica abertas num lote do firecrawl (10 créditos, export jsonl); 9 iguais ao gabarito. **Q81:** o
+  Descomplica marca B (2,0 × 10⁻³ mol, que são os mols de H₂O₂); a conta pela proporção 5 : 2 dá 8,0 × 10⁻⁴ mol, letra D
+  do gabarito oficial, mantida (explicado em comentário no script e em nota ao professor). Q86: nota ao professor sobre
+  a idealização do salto com vara. Atualidades de conhecimento geral, sem busca ("volumes" da água oxigenada;
+  bioluminescência; nitrato em águas subterrâneas; difração atrás da porta; Lei 12.305/2010; velocidade no salto com
+  vara; número de espécies de insetos; aquaponia; Aedes e zika/chikungunya; metano da pecuária brasileira): conferir na
+  revisão. Verificador: 6016 fichas, 0 erro. Manutenção: 586 antes e depois. **90 de 90: prova 2011 regular D1
+  concluída.**
+- **Próximo passo:** preparar a próxima prova (Roberta escolhe; pedir "Preparar próxima prova").
 - **Questões com dúvida (2013 reaplicação D1):**
   - Q59: a página do Descomplica diz B no texto e 288/A no dado estruturado; a conta refeita dá B (gabarito).
   - Q79: página de resolução não achada em duas buscas; ficha sem link de resolução, resposta refeita (E).
