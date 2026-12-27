@@ -417,8 +417,15 @@
   Prodes e Deter do Inpe; Matopiba; latossolo; mistura obrigatória de biodiesel; deslizamentos da serra fluminense em
   jan. 2011; telhados verdes; OMS e mortes por poluição do ar): conferir na revisão. Verificador: 5936 fichas, 0 erro.
   Manutenção: 586 antes e depois. **10 de 90.**
-- **Próximo lote exato:** 2011 regular D1, lote 2 (Q11-20), arquivo `scripts/fichas_enem/r2011reg_D1_lote02_Q011_020.py`
-  (modelo: lote 1; finais em `docs/status/listas/descomplica_2011_D1.txt`).
+- **2011 regular D1, lote 2 (Q11-20), feito em 27/12:** `scripts/fichas_enem/r2011reg_D1_lote02_Q011_020.py`. As 10
+  páginas do Descomplica abertas num lote do firecrawl (10 créditos, export jsonl); em todas, número e letra iguais ao
+  gabarito (D A A C A C E C D B). Atualidades de conhecimento geral, sem busca (pinhão; lago de Sobradinho entre os
+  maiores artificiais do país; PNRS, Lei 12.305/2010; China segunda economia; filtros e menos enxofre contra a chuva
+  ácida; aplicativos e trabalho flexível; voto secreto em 1932; MST fundado em 1984; voto do analfabeto em 1985;
+  tortura inafiançável na Constituição de 1988): conferir na revisão. Verificador: 5946 fichas, 0 erro. Manutenção:
+  586 antes e depois. **20 de 90.**
+- **Próximo lote exato:** 2011 regular D1, lote 3 (Q21-30), arquivo `scripts/fichas_enem/r2011reg_D1_lote03_Q021_030.py`
+  (modelo: lote 2; finais em `docs/status/listas/descomplica_2011_D1.txt`).
 - **Questões com dúvida (2013 reaplicação D1):**
   - Q59: a página do Descomplica diz B no texto e 288/A no dado estruturado; a conta refeita dá B (gabarito).
   - Q79: página de resolução não achada em duas buscas; ficha sem link de resolução, resposta refeita (E).
