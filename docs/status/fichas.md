@@ -572,9 +572,19 @@
   Anac (162); ilhas de calor (163); consumo do chuveiro (164); volta de 400 m na raia 1 (165); SAMU 192 e sinais de
   AVC (166); beija-flores polinizadores (167); sinuca e snooker (168); faixas de IMC da OMS (169); campanhas de
   vacinação contra a gripe no SUS (170). Verificador: 6101 fichas, 0 erro. Manutenção: 585 antes e depois.
-- **Próximo lote exato:** 2011 regular D2, lote 9 (Q171-180, Matemática), arquivo
-  `scripts/fichas_enem/r2011reg_D2_lote09_Q171_180.py` (modelo: `r2011reg_D2_lote08_Q161_170.py`; finais em
-  `docs/status/listas/descomplica_2011_D2.txt`). É o último lote da prova.
+- **2011 regular D2, lote 9 (Q171-180), feito (27/12):** `scripts/fichas_enem/r2011reg_D2_lote09_Q171_180.py`.
+  Descomplica (10 páginas, 10 créditos): letras iguais ao gabarito nas 10 (D C C E C A C C D D). Contas refeitas
+  (Q174-177 também em Python): 171 (22%), 172 (K-L-G-I-J-H-F, segmentos conferidos na figura), 173 (pico 2003, vale
+  2006), 174 (88 números antes, posição 89), 175 (69,75), 176 (5 × 5 770 = 28 850 K, classe B0, 2 × 10⁴), 177
+  (42,6%, 36%, 39,2%), 178 (S = k·b·d²), 179 (K e Z se cruzam em 300 min e R$ 49,90; gráficos A-E conferidos), 180
+  (q ≥ 4). Para a revisão: Q176, a ficha diz que a luminosidade não cresce na mesma proporção da temperatura.
+  Atualidades de conhecimento geral, não buscadas (conferir): TIC Domicílios do CGI.br (171); manutenção de
+  ar-condicionado (172); CEPEA/Esalq calcula o PIB do agronegócio (173); geradores de números aleatórios (174); IPCC
+  (175); Sol, estrela de classe G, cerca de 5 800 K (176); poupança com juros compostos (177); vigas com o lado maior
+  na vertical (178); planos de telefonia (179); ponto de equilíbrio (180). Verificador: 6111 fichas, 0 erro.
+  Manutenção: 585 antes e depois. **2011 regular D2 completa (95 fichas no arquivo, contando as duas línguas
+  estrangeiras).**
+- **Próximo lote exato:** nenhum definido; escolher com a Roberta a próxima prova ("Preparar próxima prova").
 - **Questões com dúvida (2013 reaplicação D1):**
   - Q59: a página do Descomplica diz B no texto e 288/A no dado estruturado; a conta refeita dá B (gabarito).
   - Q79: página de resolução não achada em duas buscas; ficha sem link de resolução, resposta refeita (E).
