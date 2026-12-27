@@ -413,3 +413,14 @@ Sugestão à redação (não bloqueia): 2001, `descricao` do texto 1 — "pousa 
   questão vizinha nos 4 pares (ex.: H20 "gráfico cartesiano" está na Q167, a dobradura; H7 "figuras planas" na Q168, o
   gráfico), o que indica que habilidade, dificuldade e TRI também estão trocadas. É inferência pelo texto: não deu para
   conferir nos microdados (o site do Inep está bloqueado na rede desta sessão). Nada publicado. Verificador: 586 antes e depois.
+- 27/12: **habilidade/TRI dos pedidos 8 a 11 conferidas nos microdados de 2012 (o acesso ao Inep voltou; corrige o registro
+  acima). Nada mudado: falta a Roberta decidir.** No `ITENS_PROVA_2012.csv`, os oito itens só aparecem na prova 156 (cinza),
+  com os mesmos gabaritos, habilidades e TRI que o banco usa: o script leu certo, a troca vem do arquivo do Inep. Nas
+  respostas de 84 candidatos dessa prova (achados nas primeiras 964 mil linhas; não é o arquivo todo), a letra mais
+  marcada na Q179 é D (42) e na Q180 é E (51), as letras novas; o gabarito do Inep (E e D) teve 5 e 7. Entre os 30 de
+  maior nota, a letra nova também é a mais marcada em Q146 (11), Q147 (13) e Q168 (8), e empata em Q167 (10 D, 10 C); na
+  Q157 e na Q158 as respostas não ajudam (2 e 8 de 30). **Conclusão (inferência forte):** a linha inteira do item (gabarito,
+  habilidade, TRI) está na posição vizinha nos 4 pares; o arquivo não traz o texto do item, então não há prova direta.
+  **Cuidado com a nota:** `oficial/2012_reaplicacao_D2_CD6.json` registra que a nota oficial é reproduzida (46 candidatos, erro
+  máx. 0,047) com o gabarito do arquivo; logo o Inep parece ter corrigido esta prova com os pares trocados, e a
+  calculadora, com as letras certas, não repete a nota oficial nessas oito.
