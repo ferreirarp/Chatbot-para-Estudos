@@ -3070,5 +3070,1565 @@
    "https://descomplica.com.br/gabarito-enem/questoes/2011/primeiro-dia/em-um-manual-de-um-chuveiro-eletrico-sao-encontradas-informacoes-sobre-algumas-caracteristicas/",
    "https://descomplica.com.br/gabarito-enem/questoes/2011/primeiro-dia"
   ]
+ },
+ "61": {
+  "enunciado": "Texto de um livro de genética: só em 1952 se confirmou que o DNA é o material genético. Em 1953, Watson e Crick descreveram a dupla hélice e sugeriram um modelo de replicação. Em 1958, Meselson e Stahl usaram nitrogênio pesado incorporado às bases nitrogenadas e confirmaram esse modelo, que partia do rompimento das pontes de hidrogênio entre as bases.\n\nA pergunta: considerando a estrutura do DNA e a posição das pontes de hidrogênio, a que conclusão chegaram Meselson e Stahl sobre a replicação?",
+  "correta": "As duas fitas do DNA são unidas por **pontes de hidrogênio** entre as bases. Na replicação, essas pontes se rompem, as fitas se separam e cada uma serve de **molde** para uma fita nova. Cada molécula filha fica, então, com **uma fita antiga (parental) e uma recém-sintetizada**: é a replicação **semiconservativa**. Meselson e Stahl mostraram isso porque, após uma geração em meio com nitrogênio comum, todo o DNA tinha densidade intermediária, metade pesada e metade leve. Resposta **C**.",
+  "distratores": {
+   "A": "Na replicação conservativa a molécula original ficaria inteira; o experimento mostrou DNA de densidade intermediária, o que descarta esse modelo.",
+   "B": "No modelo dispersivo, pedaços velhos e novos se misturariam ao longo de cada fita; os experimentos não confirmaram esse padrão.",
+   "D": "Moléculas filhas feitas só de DNA parental não teriam material novo; isso nem seria replicação.",
+   "E": "O nome semiconservativo está certo, mas a explicação não: as fitas filhas têm uma fita parental e uma nova, e não uma \"fita molde\" e uma \"fita codificadora\"."
+  },
+  "dica": "Se as pontes de hidrogênio se rompem e as fitas se separam, o que cada fita antiga vira na molécula nova?",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 61 da prova azul do 1º dia do ENEM 2011 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2011/primeiro-dia/nos-dias-de-hoje-podemos-dizer-que-praticamente-todos-os-seres-humanos-ja-ouviram-em-algum-momento/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Moléculas, células e tecidos",
+    "topico": "Codificação da informação genética",
+    "subtopico": "Replicação semiconservativa do DNA"
+   },
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Moléculas, células e tecidos",
+    "topico": "Divisão celular",
+    "subtopico": "Duplicação do DNA antes da divisão"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** relacionar a ruptura das pontes de hidrogênio com a replicação semiconservativa do DNA.\n\n**O que facilita:** o texto praticamente descreve o mecanismo, ao citar o rompimento das pontes de hidrogênio.\n\n**O que dificulta:** E usa o nome certo com uma definição errada, e o aluno precisa ler a explicação, não só o rótulo.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H15 de Ciências da Natureza (interpretar modelos e experimentos para explicar fenômenos ou processos biológicos em qualquer nível de organização dos sistemas biológicos).\n\n**Habilidade na questão:** A H15 pede interpretar modelos e experimentos para explicar fenômenos ou processos biológicos; aqui o passo decisivo é ligar o modelo da dupla hélice e o experimento de Meselson e Stahl à conclusão de que cada molécula filha conserva uma fita parental.",
+   "em_sala": "Com dois papéis de cores diferentes para as fitas originais e uma terceira cor para as fitas novas, peça que os alunos simulem duas gerações de replicação e comparem com os modelos conservativo e dispersivo.",
+   "atualidades": "Saber como o DNA se copia é a base de técnicas como o PCR, usado em testes de diagnóstico de doenças.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 61 da prova azul do 1º dia do ENEM 2011 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2011/primeiro-dia/nos-dias-de-hoje-podemos-dizer-que-praticamente-todos-os-seres-humanos-ja-ouviram-em-algum-momento/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2011/primeiro-dia/nos-dias-de-hoje-podemos-dizer-que-praticamente-todos-os-seres-humanos-ja-ouviram-em-algum-momento/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2011/primeiro-dia"
+  ]
+ },
+ "62": {
+  "enunciado": "A **eutrofização** ocorre quando rios, lagos e mares recebem muitos nutrientes, sobretudo fosfatos e nitratos, e depois acumulam matéria orgânica em decomposição. O crescimento dos produtores (algas) é controlado pelo **nutriente limítrofe**, o menos disponível em relação ao que é necessário. Um esquema do ciclo de nutrientes num lago mostra que os produtores primários assimilam C, N e P na razão **106 : 16 : 1**. A água de um lago que recebe águas de lavouras adubadas tem carbono 21,2 mol/L, nitrogênio 1,2 mol/L e fósforo 0,2 mol/L.\n\nA pergunta: nessas condições, qual é o nutriente limítrofe? A) C. B) N. C) P. D) CO₂. E) PO₄³⁻.",
+  "correta": "Divida tudo pelo fósforo (0,2) para comparar com a razão 106 : 16 : 1:\n\n- C: 21,2 ÷ 0,2 = **106** (exatamente o necessário);\n- N: 1,2 ÷ 0,2 = **6** (o necessário seria 16);\n- P: 0,2 ÷ 0,2 = **1** (exatamente o necessário).\n\nO nitrogênio está abaixo da proporção exigida: ele acaba primeiro e limita o crescimento das algas. Resposta **B**.",
+  "distratores": {
+   "A": "O carbono está na proporção exata (106 para 1 de fósforo); não falta.",
+   "C": "O fósforo também está na proporção exata; costuma ser o limitante, mas nesse lago adubado não é.",
+   "D": "O CO₂ é fonte de carbono, que está em quantidade suficiente.",
+   "E": "O fosfato é a forma do fósforo, que está na proporção exata."
+  },
+  "dica": "Compare as quantidades com a receita 106 : 16 : 1. Qual nutriente fica abaixo do que a receita pede?",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 62 da prova azul do 1º dia do ENEM 2011 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2011/primeiro-dia/eutrofizacao-e-um-processo-em-que-rios-lagos-e-mares-adquirem-niveis/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Ecologia e ciências ambientais",
+    "topico": "Ciclos biogeoquímicos",
+    "subtopico": "Eutrofização e nutriente limitante"
+   },
+   {
+    "disciplina": "Química",
+    "conteudo": "Relações da Química com as Tecnologias, a Sociedade e o Meio Ambiente",
+    "topico": "Poluição e tratamento de água",
+    "subtopico": "Fertilizantes e poluição de lagos"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** identificar o nutriente limitante comparando concentrações com uma proporção de assimilação.\n\n**O que facilita:** a conta é simples: basta dividir pelo menor valor.\n\n**O que dificulta:** o aluno precisa encontrar a razão 106 : 16 : 1 dentro do esquema, e o texto diz que o fósforo é \"geralmente limitado\", o que atrai para C.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H9 de Ciências da Natureza (compreender a importância dos ciclos biogeoquímicos ou do fluxo energia para a vida, ou da ação de agentes ou fenômenos que podem causar alterações nesses processos).\n\n**Habilidade na questão:** A H9 pede compreender a importância dos ciclos biogeoquímicos para a vida e a ação de agentes que podem alterá-los; aqui o passo decisivo é usar a proporção de assimilação para ver que, com a adubação, o nitrogênio passa a limitar o crescimento das algas.",
+   "em_sala": "Use a analogia de uma receita de bolo: peça que os alunos descubram quantos bolos dá para fazer com estoques diferentes de ingredientes e qual ingrediente acaba primeiro.",
+   "atualidades": "A eutrofização causa a proliferação de algas e cianobactérias em reservatórios de água, o que pode exigir tratamento extra antes do abastecimento.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 62 da prova azul do 1º dia do ENEM 2011 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2011/primeiro-dia/eutrofizacao-e-um-processo-em-que-rios-lagos-e-mares-adquirem-niveis/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2011/primeiro-dia/eutrofizacao-e-um-processo-em-que-rios-lagos-e-mares-adquirem-niveis/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2011/primeiro-dia"
+  ]
+ },
+ "63": {
+  "enunciado": "Uma substância é colorida quando absorve luz visível; a cor que vemos é a soma das cores não absorvidas. A Figura 1 é um espectro de absorção com máximo perto de **500 nm**. A Figura 2 é uma roda de cores com faixas: violeta (400-430 nm), azul (430-490), verde (490-560), amarelo (560-580), laranja (580-650) e vermelho (650-750). A cor do objeto fica no lado **oposto** ao da absorção máxima.\n\nA pergunta: qual é a cor da substância? A) Azul. B) Verde. C) Violeta. D) Laranja. E) Vermelho.",
+  "correta": "No gráfico, a absorção é máxima em cerca de **500 nm**, que na roda está na faixa do **verde** (490-560 nm). A cor percebida fica no lado oposto ao verde, que é o **vermelho**. A substância absorve o verde e reflete ou transmite as outras cores, cuja combinação vemos como vermelho. Resposta **E**.",
+  "distratores": {
+   "A": "O azul é uma cor vizinha à faixa absorvida, não a oposta.",
+   "B": "O verde é a cor absorvida; a substância não pode parecer da cor que absorve.",
+   "C": "O violeta não fica oposto à faixa de 500 nm na roda.",
+   "D": "O laranja é oposto ao azul; seria a resposta se a absorção máxima estivesse na faixa do azul, abaixo de 490 nm."
+  },
+  "dica": "Leia o pico no gráfico, ache essa faixa na roda e atravesse o círculo.",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 63 da prova azul do 1º dia do ENEM 2011 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2011/primeiro-dia/para-que-uma-substancia-seja-colorida-ela-deve-absorver-luz-na-regiao-do-visivel-quando-uma-amostra/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Física",
+    "conteudo": "Oscilações, ondas, óptica e radiação",
+    "topico": "Fenômenos ondulatórios",
+    "subtopico": "Absorção de luz e cor dos objetos"
+   },
+   {
+    "disciplina": "Física",
+    "conteudo": "Oscilações, ondas, óptica e radiação",
+    "topico": "Propagação: relação entre velocidade, frequência e comprimento de onda",
+    "subtopico": "Comprimento de onda e cores do espectro visível"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** prever a cor de uma substância a partir do espectro de absorção e da roda de cores.\n\n**O que facilita:** o próprio enunciado explica como usar a roda.\n\n**O que dificulta:** o pico fica perto da fronteira entre azul e verde (490 nm), e quem lê o gráfico com pressa pode marcar laranja.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H22 de Ciências da Natureza (compreender fenômenos decorrentes da interação entre a radiação e a matéria em suas manifestações em processos naturais ou tecnológicos, ou em suas implicações biológicas, sociais, econômicas ou ambientais).\n\n**Habilidade na questão:** A H22 pede compreender fenômenos decorrentes da interação entre a radiação e a matéria; aqui o passo decisivo é entender que a cor vista corresponde à luz não absorvida, oposta ao máximo de absorção.",
+   "em_sala": "Peça que os alunos olhem objetos coloridos através de papéis celofane de cores diferentes e expliquem o que muda usando a ideia de absorção.",
+   "atualidades": "Espectrofotômetros, que medem a absorção de luz, são usados em laboratórios de análises clínicas para dosar substâncias no sangue.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 63 da prova azul do 1º dia do ENEM 2011 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2011/primeiro-dia/para-que-uma-substancia-seja-colorida-ela-deve-absorver-luz-na-regiao-do-visivel-quando-uma-amostra/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2011/primeiro-dia/para-que-uma-substancia-seja-colorida-ela-deve-absorver-luz-na-regiao-do-visivel-quando-uma-amostra/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2011/primeiro-dia"
+  ]
+ },
+ "64": {
+  "enunciado": "Mapa da OMS (2004) com as áreas de ocorrência da malária no mundo. Na América do Sul, a transmissão se concentra na região amazônica e no norte do continente.\n\nA pergunta: pela distribuição na América do Sul, como a malária pode ser classificada?",
+  "correta": "**Endemia** é uma doença que ocorre de forma constante numa **região delimitada**, com número de casos esperado para aquele lugar. No mapa, a malária na América do Sul fica restrita à Amazônia e ao norte do continente, onde está o mosquito transmissor (*Anopheles*). Resposta **A**.",
+  "distratores": {
+   "B": "\"Peste\" não é uma classificação de distribuição de doenças; além disso, o critério do mapa é a área de ocorrência, não a temperatura.",
+   "C": "Epidemia é um aumento repentino de casos acima do esperado; o mapa mostra uma ocorrência constante numa área, e não na maior parte do continente.",
+   "D": "Surto é um aumento de casos localizado e passageiro, como numa escola; a malária na Amazônia é permanente e cobre uma área grande.",
+   "E": "Pandemia é a disseminação por vários continentes; e o mapa mostra que a malária não ocorre em todo o continente."
+  },
+  "dica": "A malária aparece em todo o continente ou em uma região definida? E de forma passageira ou constante?",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 64 da prova azul do 1º dia do ENEM 2011 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2011/primeiro-dia/o-mapa-mostra-a-area-de-ocorrencia-da-malaria-no-mundo/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Qualidade de vida das populações humanas",
+    "topico": "Principais doenças que afetam a população brasileira: caracterização, prevenção e profilaxia",
+    "subtopico": "Malária e o conceito de endemia"
+   },
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Ecologia e ciências ambientais",
+    "topico": "Biomas brasileiros",
+    "subtopico": "Malária na Amazônia"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** classificar a malária na América do Sul como endemia a partir da sua área de ocorrência.\n\n**O que facilita:** o mapa mostra com clareza que a doença fica restrita a uma parte do continente.\n\n**O que dificulta:** os termos endemia, epidemia, surto e pandemia são confundidos com frequência.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H28 de Ciências da Natureza (associar características adaptativas dos organismos com seu modo de vida ou com seus limites de distribuição em diferentes ambientes, em especial em ambientes brasileiros).\n\n**Habilidade na questão:** A H28 pede associar características adaptativas dos organismos com seus limites de distribuição em diferentes ambientes, em especial os brasileiros; aqui o passo decisivo é ligar a área restrita da malária ao ambiente onde vive o mosquito transmissor.",
+   "em_sala": "Peça que os alunos montem um quadro com endemia, epidemia, surto e pandemia, com uma definição e um exemplo brasileiro de cada.",
+   "atualidades": "A maior parte dos casos de malária no Brasil ocorre na Amazônia Legal.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 64 da prova azul do 1º dia do ENEM 2011 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2011/primeiro-dia/o-mapa-mostra-a-area-de-ocorrencia-da-malaria-no-mundo/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2011/primeiro-dia/o-mapa-mostra-a-area-de-ocorrencia-da-malaria-no-mundo/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2011/primeiro-dia"
+  ]
+ },
+ "65": {
+  "enunciado": "Texto da revista *Época* (2010): em 1999, a geneticista Emma Whitelaw deu a ratas prenhes uma dieta rica em vitamina B12, ácido fólico e soja. Os filhotes, mesmo com o gene da obesidade, não ficaram obesos na fase adulta: a alimentação da mãe **silenciou** o gene. Dez anos depois, outras geneticistas listaram 100 casos de traços adquiridos e transmitidos entre gerações, reforçando a **epigenética**, que estuda mudanças na atividade dos genes **sem alteração na sequência do DNA**.\n\nA pergunta: alguns cânceres esporádicos são exemplos de alteração epigenética porque são causados por quê?",
+  "correta": "Na epigenética, a **sequência** do DNA não muda, mas o gene é \"ligado\" ou \"desligado\". Um dos mecanismos é a **modificação química das bases nitrogenadas**, como a ligação de grupos metil à citosina (metilação), que **inativa o gene**. Quando um gene que protege contra tumores é silenciado assim, pode surgir um câncer. Resposta **E**.",
+  "distratores": {
+   "A": "Aneuploidia é a mudança no número de cromossomos, uma alteração genética e não epigenética.",
+   "B": "Poliploidia (alteração de conjuntos inteiros de cromossomos) também muda o material genético; não é epigenética.",
+   "C": "Mutação é uma alteração na sequência do DNA, justamente o que a epigenética exclui.",
+   "D": "A troca de uma base no gene da hemoglobina (como na anemia falciforme) é uma mutação, não uma alteração epigenética."
+  },
+  "dica": "A epigenética muda a sequência do DNA? Qual alternativa descreve um gene desligado sem trocar suas \"letras\"?",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 65 da prova azul do 1º dia do ENEM 2011 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2011/primeiro-dia/em-1999-a-geneticista-emma-whitelaw-desenvolveu-um-experimento-no-qual-ratas-prenhes/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Hereditariedade e diversidade da vida",
+    "topico": "Neoplasias e a influência de fatores ambientais",
+    "subtopico": "Epigenética e câncer"
+   },
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Hereditariedade e diversidade da vida",
+    "topico": "Mutações gênicas e cromossômicas",
+    "subtopico": "Diferença entre mutação e alteração epigenética"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** distinguir alteração epigenética (inativação de genes sem mudar a sequência) de mutações e alterações cromossômicas.\n\n**O que facilita:** o texto define epigenética como mudança sem alteração na sequência do DNA.\n\n**O que dificulta:** a expressão \"modificações nas bases nitrogenadas\" pode parecer mutação, e o aluno precisa notar que se trata de modificar quimicamente a base, sem trocá-la.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H13 de Ciências da Natureza (reconhecer mecanismos de transmissão da vida, prevendo ou explicando a manifestação de características dos seres vivos).\n\n**Habilidade na questão:** A H13 pede reconhecer mecanismos de transmissão da vida, prevendo ou explicando a manifestação de características dos seres vivos; aqui o passo decisivo é explicar a manifestação de um câncer pelo silenciamento de genes, sem mudança na sequência do DNA.",
+   "em_sala": "Use a analogia de um livro de receitas: a mutação troca letras da receita; a alteração epigenética cola uma fita sobre a página, que continua igual, mas deixa de ser lida. Peça que os alunos classifiquem exemplos nas duas categorias.",
+   "atualidades": "A epigenética é uma área de pesquisa ativa sobre como alimentação, estresse e ambiente influenciam a atividade dos genes.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 65 da prova azul do 1º dia do ENEM 2011 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2011/primeiro-dia/em-1999-a-geneticista-emma-whitelaw-desenvolveu-um-experimento-no-qual-ratas-prenhes/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2011/primeiro-dia/em-1999-a-geneticista-emma-whitelaw-desenvolveu-um-experimento-no-qual-ratas-prenhes/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2011/primeiro-dia"
+  ]
+ },
+ "66": {
+  "enunciado": "Texto de um livro de física térmica: um motor só realiza trabalho se receber energia de outro sistema. A energia do combustível é em parte liberada na combustão, mas, com o motor funcionando, parte dela não pode ser usada para realizar trabalho: há \"vazamento\" de energia em outra forma.\n\nA pergunta: de acordo com o texto, as transformações de energia no motor decorrem de quê?",
+  "correta": "O texto descreve a **segunda lei da termodinâmica**: nenhuma máquina térmica transforma **todo** o calor recebido em trabalho. Sempre há uma parte que vai para o ambiente, aquecendo o motor, os gases do escapamento e o ar. Por isso o rendimento de um motor é sempre menor que 100%. Resposta **C**.",
+  "distratores": {
+   "A": "A liberação de calor dentro do motor acontece; é ela que permite o funcionamento.",
+   "B": "O trabalho realizado pelo motor é controlável (pelo acelerador, por exemplo); o texto não fala em descontrole.",
+   "D": "Transformar energia térmica em movimento é possível; é exatamente o que o motor faz, só que não por inteiro.",
+   "E": "A energia do combustível é usada de forma controlada; o problema é que nem toda ela vira trabalho."
+  },
+  "dica": "O texto diz que é impossível usar o calor ou que é impossível usar todo o calor?",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 66 da prova azul do 1º dia do ENEM 2011 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2011/primeiro-dia/um-motor-so-podera-realizar-trabalho-se-receber-uma-quantidade-de-energia-de-outro-sistema/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Física",
+    "conteudo": "O calor e os fenômenos térmicos",
+    "topico": "Leis da Termodinâmica",
+    "subtopico": "Segunda lei da termodinâmica"
+   },
+   {
+    "disciplina": "Física",
+    "conteudo": "O calor e os fenômenos térmicos",
+    "topico": "Máquinas térmicas",
+    "subtopico": "Rendimento de motores a combustão"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** reconhecer no texto a ideia de que é impossível converter integralmente calor em trabalho.\n\n**O que facilita:** o texto diz claramente que parte da energia não pode ser usada.\n\n**O que dificulta:** D atrai porque também fala de algo \"impossível\", e o aluno precisa notar que a transformação ocorre, só que não é total.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H21 de Ciências da Natureza (utilizar leis físicas e (ou) químicas para interpretar processos naturais ou tecnológicos inseridos no contexto da termodinâmica e(ou) do eletromagnetismo).\n\n**Habilidade na questão:** A H21 pede utilizar leis físicas para interpretar processos tecnológicos no contexto da termodinâmica; aqui o passo decisivo é associar o \"vazamento\" de energia descrito no texto à segunda lei da termodinâmica.",
+   "em_sala": "Peça que os alunos toquem (com cuidado) o capô de um carro que acabou de andar, ou observem um secador, e listem para onde vai a energia que não vira trabalho.",
+   "atualidades": "Motores elétricos costumam ter rendimento bem maior que motores a combustão, um dos argumentos a favor dos carros elétricos.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 66 da prova azul do 1º dia do ENEM 2011 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2011/primeiro-dia/um-motor-so-podera-realizar-trabalho-se-receber-uma-quantidade-de-energia-de-outro-sistema/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2011/primeiro-dia/um-motor-so-podera-realizar-trabalho-se-receber-uma-quantidade-de-energia-de-outro-sistema/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2011/primeiro-dia"
+  ]
+ },
+ "67": {
+  "enunciado": "Satélites captam imagens em faixas (bandas) do espectro eletromagnético, e a interpretação se baseia na energia **refletida** pelos objetos. A curva de refletância por comprimento de onda é a **assinatura espectral** de cada objeto. O gráfico mostra as curvas de grama, concreto, solo arenoso, asfalto e água entre 0,4 e 0,9 µm (do visível ao infravermelho).\n\nA pergunta: para distinguir melhor esses alvos, que faixa de comprimento de onda (µm) convém escolher? A) 0,4 a 0,5. B) 0,5 a 0,6. C) 0,6 a 0,7. D) 0,7 a 0,8. E) 0,8 a 0,9.",
+  "correta": "A melhor faixa é aquela em que as curvas ficam **mais separadas**, porque cada alvo reflete uma quantidade bem diferente de energia. Entre **0,8 e 0,9 µm** (infravermelho próximo), a grama reflete cerca de 48%, o concreto cerca de 34%, o solo arenoso cerca de 23 a 25%, o asfalto cerca de 9% e a água quase nada. Os cinco alvos ficam bem distintos. Resposta **E**.",
+  "distratores": {
+   "A": "Entre 0,4 e 0,5 µm, grama, solo, asfalto e água refletem valores muito próximos (entre 3% e 8%).",
+   "B": "Entre 0,5 e 0,6 µm, grama, solo e asfalto ainda se cruzam e ficam com valores parecidos.",
+   "C": "Entre 0,6 e 0,7 µm, grama e solo arenoso têm refletâncias muito próximas.",
+   "D": "Entre 0,7 e 0,8 µm, a curva da grama cruza a do solo e a do concreto, e esses alvos se confundem em parte da faixa."
+  },
+  "dica": "Procure a faixa em que as cinco curvas estão mais afastadas umas das outras, sem se cruzar.",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 67 da prova azul do 1º dia do ENEM 2011 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2011/primeiro-dia/o-processo-de-interpretacao-de-imagens-capturadas-por-sensores-instalados-a-bordo-de-satelites/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Física",
+    "conteudo": "Oscilações, ondas, óptica e radiação",
+    "topico": "Reflexão e refração",
+    "subtopico": "Refletância e sensoriamento remoto"
+   },
+   {
+    "disciplina": "Física",
+    "conteudo": "Oscilações, ondas, óptica e radiação",
+    "topico": "Fenômenos ondulatórios",
+    "subtopico": "Visível e infravermelho em imagens de satélite"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** escolher a banda espectral que melhor separa alvos, lendo curvas de refletância.\n\n**O que facilita:** a leitura é visual: basta procurar onde as curvas estão mais distantes.\n\n**O que dificulta:** o gráfico tem cinco curvas que se cruzam, e o aluno precisa entender que separar alvos significa refletâncias diferentes.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H22 de Ciências da Natureza (compreender fenômenos decorrentes da interação entre a radiação e a matéria em suas manifestações em processos naturais ou tecnológicos, ou em suas implicações biológicas, sociais, econômicas ou ambientais).\n\n**Habilidade na questão:** A H22 pede compreender fenômenos decorrentes da interação entre a radiação e a matéria em processos tecnológicos; aqui o passo decisivo é usar a diferença de refletância entre os alvos para escolher a melhor banda do sensor.",
+   "em_sala": "Mostre imagens de satélite em cor natural e em falsa cor (com infravermelho) de uma mesma cidade e peça que os alunos identifiquem vegetação, água e áreas construídas.",
+   "atualidades": "O INPE usa imagens de satélite para monitorar o desmatamento na Amazônia, em programas como o Prodes e o Deter.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 67 da prova azul do 1º dia do ENEM 2011 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2011/primeiro-dia/o-processo-de-interpretacao-de-imagens-capturadas-por-sensores-instalados-a-bordo-de-satelites/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2011/primeiro-dia/o-processo-de-interpretacao-de-imagens-capturadas-por-sensores-instalados-a-bordo-de-satelites/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2011/primeiro-dia"
+  ]
+ },
+ "68": {
+  "enunciado": "Texto baseado em artigo da revista *Science* (2010): um instituto de pesquisa dos Estados Unidos anunciou ter criado uma \"célula sintética\". Os pesquisadores montaram em laboratório a sequência de nucleotídeos do único cromossomo da bactéria *Mycoplasma mycoides* e a introduziram em outra espécie, *Mycoplasma capricolum*. O cromossomo original foi neutralizado, e o cromossomo artificial passou a comandar a célula, produzindo suas proteínas.\n\nA pergunta: qual é a importância dessa inovação para a comunidade científica?",
+  "correta": "O experimento mostrou que um **genoma montado em laboratório** pode comandar uma célula viva e produzir as proteínas que ele codifica. Isso abre caminho para **programar geneticamente** microrganismos (ou seres mais complexos) para fabricar produtos úteis, como **medicamentos, vacinas e combustíveis**. Resposta **D**.",
+  "distratores": {
+   "A": "Sequenciar genomas de bactérias já era possível antes; a novidade foi sintetizar um genoma e fazê-lo funcionar.",
+   "B": "Não se criou vida a partir de carboidratos e lipídios: o cromossomo sintético foi colocado numa célula já existente.",
+   "C": "O objetivo não é espalhar *M. capricolum* no ambiente; ela serviu apenas de receptora do cromossomo.",
+   "E": "Quem passou a produzir proteínas foi o cromossomo sintético de *M. mycoides*; o de *M. capricolum* foi neutralizado."
+  },
+  "dica": "Se é possível escrever um cromossomo e fazê-lo comandar uma célula, o que mais se poderia \"encomendar\" a essa célula?",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 68 da prova azul do 1º dia do ENEM 2011 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2011/primeiro-dia/um-instituto-de-pesquisa-norte-americano-divulgou-recentemente-ter-criado-uma-celula-sintetica/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Moléculas, células e tecidos",
+    "topico": "Noções sobre células-tronco, clonagem e tecnologia do DNA recombinante",
+    "subtopico": "Genoma sintético e biologia sintética"
+   },
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Moléculas, células e tecidos",
+    "topico": "Aplicações de biotecnologia na produção de alimentos, fármacos e componentes biológicos",
+    "subtopico": "Microrganismos programados para produzir medicamentos"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** reconhecer a importância de um genoma sintético funcional para a biotecnologia.\n\n**O que facilita:** a alternativa certa traz aplicações concretas e conhecidas da biotecnologia.\n\n**O que dificulta:** as alternativas erradas trocam detalhes do texto (qual bactéria recebeu, qual cromossomo foi neutralizado), e o aluno precisa ler com atenção.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H2 de Ciências da Natureza (associar a solução de problemas de comunicação, transporte, saúde ou outro, com o correspondente desenvolvimento científico e tecnológico).\n\n**Habilidade na questão:** A H2 pede associar a solução de problemas de saúde ou outros com o correspondente desenvolvimento científico e tecnológico; aqui o passo decisivo é ligar a síntese de um genoma funcional à produção de medicamentos, vacinas e combustíveis por microrganismos.",
+   "em_sala": "Organize um debate curto sobre os benefícios e os riscos éticos da criação de organismos com genomas sintéticos.",
+   "atualidades": "A insulina usada no tratamento do diabetes é produzida há décadas por microrganismos geneticamente modificados.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 68 da prova azul do 1º dia do ENEM 2011 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2011/primeiro-dia/um-instituto-de-pesquisa-norte-americano-divulgou-recentemente-ter-criado-uma-celula-sintetica/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2011/primeiro-dia/um-instituto-de-pesquisa-norte-americano-divulgou-recentemente-ter-criado-uma-celula-sintetica/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2011/primeiro-dia"
+  ]
+ },
+ "69": {
+  "enunciado": "Os sintomas mais graves da gripe A (vírus H1N1) apareceram em idosos e gestantes, aparentemente por terem menor imunidade ao vírus. Para aumentar a imunidade da população, o governo distribuiu vacinas para os grupos mais suscetíveis.\n\nA pergunta: a vacina contra o H1N1, como as vacinas contra outras doenças infectocontagiosas, aumenta a imunidade porque... A) possui anticorpos contra o agente. B) possui proteínas que eliminam o agente. C) estimula a produção de glóbulos vermelhos. D) possui linfócitos B e T que neutralizam o agente. E) estimula a produção de anticorpos contra o agente.",
+  "correta": "A vacina contém o agente inativado, enfraquecido ou partes dele (**antígenos**). Ela não traz defesas prontas: **estimula** o próprio organismo a produzir **anticorpos** e células de memória contra o agente. É uma **imunização ativa**, que protege por bastante tempo. Resposta **E**.",
+  "distratores": {
+   "A": "Quem já traz anticorpos prontos é o soro (imunização passiva), não a vacina.",
+   "B": "A vacina não traz proteínas que matam o agente; ela leva o corpo a produzir suas próprias defesas.",
+   "C": "Glóbulos vermelhos transportam oxigênio; a defesa é feita pelos glóbulos brancos e pelos anticorpos.",
+   "D": "Os linfócitos são células do próprio corpo; a vacina não as contém, mas as estimula."
+  },
+  "dica": "A vacina traz a defesa pronta ou ensina o corpo a fazer a sua? Qual seria o caso do soro?",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 69 da prova azul do 1º dia do ENEM 2011 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2011/primeiro-dia/os-sintomas-mais-serios-da-gripe-a-causada-pelo-virus-h1n1/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Hereditariedade e diversidade da vida",
+    "topico": "Antígenos e anticorpos",
+    "subtopico": "Vacina e imunização ativa"
+   },
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Qualidade de vida das populações humanas",
+    "topico": "Principais doenças que afetam a população brasileira: caracterização, prevenção e profilaxia",
+    "subtopico": "Gripe e campanhas de vacinação"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** explicar que a vacina estimula a produção de anticorpos (imunização ativa), diferente do soro.\n\n**O que facilita:** a diferença entre vacina e soro é um tema muito trabalhado na escola.\n\n**O que dificulta:** A e E se distinguem por um verbo (\"possui\" e \"estimula\"), e o aluno precisa ler com atenção.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H30 de Ciências da Natureza (avaliar propostas de alcance individual ou coletivo, identificando aquelas que visam à preservação e a implementação da saúde individual, coletiva ou do ambiente).\n\n**Habilidade na questão:** A H30 pede avaliar propostas de alcance individual ou coletivo que visam à preservação e implementação da saúde; aqui o passo decisivo é explicar pelo mecanismo da imunização ativa por que a vacinação dos grupos mais suscetíveis protege a população.",
+   "em_sala": "Peça que os alunos montem um quadro comparando vacina e soro: o que contém, como age, quanto tempo protege e um exemplo de cada.",
+   "atualidades": "A vacina contra a gripe é oferecida todo ano pelo SUS em campanhas para grupos prioritários, como idosos, gestantes e crianças pequenas.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 69 da prova azul do 1º dia do ENEM 2011 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2011/primeiro-dia/os-sintomas-mais-serios-da-gripe-a-causada-pelo-virus-h1n1/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2011/primeiro-dia/os-sintomas-mais-serios-da-gripe-a-causada-pelo-virus-h1n1/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2011/primeiro-dia"
+  ]
+ },
+ "70": {
+  "enunciado": "Um estudante desmonta sua lanterna e, com a lâmpada, a pilha e um fio com as pontas descascadas, monta sete ligações diferentes (figuras de 1 a 7), tentando acender a lâmpada.\n\nA pergunta: em quais casos a lâmpada acendeu? A) 1, 3, 6. B) 3, 4, 5. C) 1, 3, 5. D) 1, 3, 7. E) 1, 2, 5.",
+  "correta": "A lâmpada de lanterna tem **dois contatos**: o ponto metálico na base e a rosca metálica na lateral. Ela só acende se cada contato estiver ligado a um **polo diferente** da pilha (positivo e negativo), fechando o circuito para a corrente passar pelo filamento. Analisando as figuras, isso acontece nas ligações **1, 3 e 7**. Nas outras, os dois contatos da lâmpada não ficam ligados a polos diferentes da pilha, e o circuito não se fecha. Resposta **D**.",
+  "distratores": {
+   "A": "Na ligação 6, os contatos da lâmpada não ficam ligados um a cada polo da pilha; o circuito não fecha.",
+   "B": "Faltou a ligação 1, que fecha o circuito, e as ligações 4 e 5 não fecham.",
+   "C": "A ligação 5 não fecha o circuito, e a ligação 7, que fecha, ficou de fora.",
+   "E": "As ligações 2 e 5 não fecham o circuito."
+  },
+  "dica": "Para cada figura, siga o caminho: sai de um polo da pilha, passa pelos dois contatos da lâmpada e volta ao outro polo?",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 70 da prova azul do 1º dia do ENEM 2011 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2011/primeiro-dia/um-curioso-estudante-empolgado-com-aula-de-circuito-eletrico-que-assistiu-na-escola/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Física",
+    "conteudo": "Fenômenos Elétricos e Magnéticos",
+    "topico": "Circuitos elétricos simples",
+    "subtopico": "Circuito fechado com pilha, fio e lâmpada"
+   },
+   {
+    "disciplina": "Física",
+    "conteudo": "Fenômenos Elétricos e Magnéticos",
+    "topico": "Carga elétrica e corrente elétrica",
+    "subtopico": "Condição para haver corrente elétrica"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** identificar quais montagens com pilha, fio e lâmpada formam um circuito fechado.\n\n**O que facilita:** o tema é concreto e pode ser testado com material simples.\n\n**O que dificulta:** o aluno precisa saber que a lâmpada tem dois contatos (base e rosca) e analisar figura por figura.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H5 de Ciências da Natureza (dimensionar circuitos ou dispositivos elétricos de uso cotidiano).\n\n**Habilidade na questão:** A H5 pede dimensionar circuitos ou dispositivos elétricos de uso cotidiano; aqui o passo decisivo é reconhecer o circuito fechado, com cada contato da lâmpada ligado a um polo da pilha.",
+   "em_sala": "Dê a cada grupo uma pilha, um pedaço de fio e uma lâmpada de lanterna e peça que testem as sete montagens da questão, anotando quais acendem.",
+   "atualidades": "Lanternas modernas usam LEDs no lugar de lâmpadas de filamento, porque gastam menos energia e duram mais.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 70 da prova azul do 1º dia do ENEM 2011 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2011/primeiro-dia/um-curioso-estudante-empolgado-com-aula-de-circuito-eletrico-que-assistiu-na-escola/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2011/primeiro-dia/um-curioso-estudante-empolgado-com-aula-de-circuito-eletrico-que-assistiu-na-escola/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2011/primeiro-dia"
+  ]
+ },
+ "71": {
+  "enunciado": "Texto da *Scientific American Brasil* (2009): os biocombustíveis de **primeira geração** vêm da soja, do milho e da cana, por fermentação. Os de **segunda geração** (a \"gasolina de capim\") são feitos de material celulósico, como serragem, talos de milho, palha de trigo ou capim, e aparecem como alternativa aos problemas dos de primeira geração, porque as matérias-primas são baratas e abundantes.\n\nA pergunta: qual alternativa descreve o ponto de vista do texto sobre os biocombustíveis?",
+  "correta": "O texto apresenta os biocombustíveis de forma **favorável**: menos poluentes que os fósseis (o carbono liberado na queima foi retirado do ar pelas plantas na fotossíntese) e capazes de gerar empregos no campo e na indústria. A ressalva é que, para o de segunda geração ser barato, a tecnologia de **quebrar a celulose** em açúcares fermentáveis precisa ser muito eficiente. A alternativa A reúne vantagens e esse desafio. Resposta **A**.",
+  "distratores": {
+   "B": "O texto apresenta os biocombustíveis como alternativa vantajosa; não diz que são caros, que não geram empregos nem que têm os mesmos riscos dos fósseis.",
+   "C": "Matéria-prima abundante é apresentada como vantagem, e não como causa de problemas sociais.",
+   "D": "O texto não diz que a segunda geração impede a criação de empregos.",
+   "E": "O texto não discute perda de empregos na cadeia do petróleo."
+  },
+  "dica": "O texto é a favor ou contra os biocombustíveis? Procure a alternativa com o mesmo tom e um desafio técnico realista.",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 71 da prova azul do 1º dia do ENEM 2011 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2011/primeiro-dia/os-biocombustiveis-de-primeira-geracao-sao-derivados-da-soja-milho-e-cana-de-acucar/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Química",
+    "conteudo": "Energias Químicas no Cotidiano",
+    "topico": "Biocombustíveis",
+    "subtopico": "Biocombustíveis de primeira e segunda geração"
+   },
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Ecologia e ciências ambientais",
+    "topico": "Exploração e uso de recursos naturais",
+    "subtopico": "Aproveitamento de resíduos vegetais"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** identificar o ponto de vista do texto sobre os biocombustíveis e o principal desafio da segunda geração.\n\n**O que facilita:** as alternativas erradas contradizem o tom favorável do texto.\n\n**O que dificulta:** as alternativas são longas e misturam afirmações verdadeiras e falsas, e o aluno precisa conferir cada parte.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H19 de Ciências da Natureza (avaliar métodos, processos ou procedimentos das ciências naturais que contribuam para diagnosticar ou solucionar problemas de ordem social, econômica ou ambiental).\n\n**Habilidade na questão:** A H19 pede avaliar métodos, processos ou procedimentos das ciências naturais que contribuam para solucionar problemas de ordem social, econômica ou ambiental; aqui o passo decisivo é avaliar os biocombustíveis pelos benefícios ambientais e sociais e reconhecer a eficiência da degradação da celulose como condição para o custo baixo.",
+   "em_sala": "Peça que os alunos montem um quadro comparando gasolina, etanol de cana e etanol de segunda geração: matéria-prima, emissão de carbono, uso de terra e custo.",
+   "atualidades": "O Brasil já tem usinas de etanol de segunda geração, que aproveitam o bagaço e a palha da cana.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 71 da prova azul do 1º dia do ENEM 2011 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2011/primeiro-dia/os-biocombustiveis-de-primeira-geracao-sao-derivados-da-soja-milho-e-cana-de-acucar/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2011/primeiro-dia/os-biocombustiveis-de-primeira-geracao-sao-derivados-da-soja-milho-e-cana-de-acucar/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2011/primeiro-dia"
+  ]
+ },
+ "72": {
+  "enunciado": "A bile, produzida pelo fígado e armazenada na vesícula biliar, é essencial na digestão de lipídios. Os sais biliares são esteroides feitos a partir do colesterol. A partir do **ácido cólico** (fórmula na figura: um esteroide com três grupos OH ligados aos anéis e uma cadeia lateral terminada em –COOH) formam-se os ácidos glicocólico e taurocólico, com resíduos dos aminoácidos glicina e taurina.\n\nA pergunta: a ligação entre o ácido cólico e a glicina ou a taurina forma a função **amida**, pela reação do grupo **amina** desses aminoácidos com que grupo do ácido cólico? A) carboxila. B) aldeído. C) hidroxila. D) cetona. E) éster.",
+  "correta": "Uma **amida** (–CO–NH–) se forma quando um grupo **amina** (–NH₂) reage com um ácido carboxílico (–COOH), liberando água. No ácido cólico, o único grupo –COOH é a **carboxila** no fim da cadeia lateral. Resposta **A**.",
+  "distratores": {
+   "B": "O ácido cólico não tem grupo aldeído (–CHO).",
+   "C": "O ácido cólico tem hidroxilas (–OH), mas a reação de amina com hidroxila não forma amida.",
+   "D": "O ácido cólico não tem grupo cetona (C=O entre dois carbonos).",
+   "E": "O ácido cólico não tem grupo éster; a reação de um ácido com um álcool é que formaria éster."
+  },
+  "dica": "Amida = amina + qual grupo? Procure esse grupo na fórmula do ácido cólico.",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 72 da prova azul do 1º dia do ENEM 2011 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2011/primeiro-dia/bile-e-produzida-pelo-figado-armazenada-na-vesicula-biliar/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Química",
+    "conteudo": "Compostos de Carbono",
+    "topico": "Estrutura e propriedades de compostos orgânicos nitrogenados",
+    "subtopico": "Formação de amidas"
+   },
+   {
+    "disciplina": "Química",
+    "conteudo": "Compostos de Carbono",
+    "topico": "Principais funções orgânicas",
+    "subtopico": "Reconhecimento de funções numa fórmula"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** identificar o grupo carboxila como o que reage com a amina para formar amida.\n\n**O que facilita:** o próprio nome \"ácido cólico\" indica a presença de um ácido carboxílico.\n\n**O que dificulta:** a fórmula é grande e cheia de grupos OH, que atraem para C.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H24 de Ciências da Natureza (utilizar códigos e nomenclatura da química para caracterizar materiais, substâncias ou transformações químicas).\n\n**Habilidade na questão:** A H24 pede utilizar códigos e nomenclatura da química para caracterizar materiais, substâncias ou transformações químicas; aqui o passo decisivo é ler a fórmula estrutural e reconhecer a carboxila como o grupo que forma a amida.",
+   "em_sala": "Peça que os alunos circulem, na fórmula do ácido cólico, cada grupo funcional, deem o nome de cada um e mostrem onde a glicina se liga.",
+   "atualidades": "A ligação amida é a mesma que une os aminoácidos nas proteínas, chamada ali de ligação peptídica.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 72 da prova azul do 1º dia do ENEM 2011 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2011/primeiro-dia/bile-e-produzida-pelo-figado-armazenada-na-vesicula-biliar/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2011/primeiro-dia/bile-e-produzida-pelo-figado-armazenada-na-vesicula-biliar/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2011/primeiro-dia"
+  ]
+ },
+ "73": {
+  "enunciado": "Para medir a densidade da água de um lago, usou-se um dinamômetro (0 a 50 N) e um cubo maciço de **10 cm de aresta** e **3 kg**. No ar, o dinamômetro marcou **30 N**. Com **metade do volume** do cubo mergulhada na água, marcou **24 N**. A gravidade é 10 m/s².\n\nA pergunta: qual é a densidade da água do lago, em g/cm³? A) 0,6. B) 1,2. C) 1,5. D) 2,4. E) 4,8.",
+  "correta": "A diferença entre as leituras é o **empuxo**: E = 30 − 24 = **6 N**. O volume do cubo é 10 × 10 × 10 = 1 000 cm³; a metade submersa é **500 cm³ = 5 × 10⁻⁴ m³**. Pelo princípio de Arquimedes, E = d × V_submerso × g:\n\n6 = d × 5 × 10⁻⁴ × 10 → d = 6 ÷ (5 × 10⁻³) = **1 200 kg/m³ = 1,2 g/cm³**. Resposta **B**.",
+  "distratores": {
+   "A": "0,6 sai de usar o volume inteiro do cubo (1 000 cm³), em vez da metade submersa.",
+   "C": "Não identificamos a conta que leva a esse valor com os dados do enunciado.",
+   "D": "2,4 sai de usar a leitura de 24 N como se fosse o empuxo, com o volume inteiro.",
+   "E": "4,8 sai de usar a leitura de 24 N como se fosse o empuxo, com a metade do volume."
+  },
+  "dica": "Quanto o dinamômetro \"perdeu\" ao mergulhar o cubo? Essa força é o empuxo. Que volume está realmente dentro da água?",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 73 da prova azul do 1º dia do ENEM 2011 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2011/primeiro-dia/em-um-experimento-realizado-para-determinar-densidade-da-agua-de-um-lago-foram-utilizados-alguns/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Física",
+    "conteudo": "O movimento, o equilíbrio e a descoberta de leis físicas",
+    "topico": "Empuxo",
+    "subtopico": "Princípio de Arquimedes e densidade de líquidos"
+   },
+   {
+    "disciplina": "Física",
+    "conteudo": "O movimento, o equilíbrio e a descoberta de leis físicas",
+    "topico": "Leis de Newton",
+    "subtopico": "Peso aparente no dinamômetro"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** calcular a densidade de um líquido a partir do empuxo medido com um dinamômetro.\n\n**O que facilita:** os números são redondos e o enunciado dá todas as medidas.\n\n**O que dificulta:** o aluno precisa usar só o volume submerso e converter as unidades (cm³ para m³ e kg/m³ para g/cm³).\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\nNota ao professor: o valor de 1,2 g/cm³ é alto para a água de um lago (a água doce tem cerca de 1,0 g/cm³ e a do mar, cerca de 1,03 g/cm³). Vale comentar com a turma que os números da questão foram escolhidos para simplificar a conta, e não para retratar um lago real.\n\n**Dados do INEP:** habilidade H7 de Ciências da Natureza (selecionar testes de controle, parâmetros ou critérios para a comparação de materiais e produtos, tendo em vista a defesa do consumidor, a saúde do trabalhador ou a qualidade de vida).\n\n**Habilidade na questão:** A H7 pede selecionar testes de controle, parâmetros ou critérios para a comparação de materiais e produtos; aqui o passo decisivo é usar a medida do empuxo como teste para determinar a densidade da água.",
+   "em_sala": "Com um dinamômetro (ou uma balança de cozinha) e um objeto pendurado, peça que os alunos meçam o peso no ar e mergulhado em água e em água com muito sal, e comparem os empuxos.",
+   "atualidades": "O densímetro, usado em postos para conferir o etanol, também funciona pelo princípio de Arquimedes.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 73 da prova azul do 1º dia do ENEM 2011 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2011/primeiro-dia/em-um-experimento-realizado-para-determinar-densidade-da-agua-de-um-lago-foram-utilizados-alguns/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2011/primeiro-dia/em-um-experimento-realizado-para-determinar-densidade-da-agua-de-um-lago-foram-utilizados-alguns/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2011/primeiro-dia"
+  ]
+ },
+ "74": {
+  "enunciado": "Notícia de *O Estado de S. Paulo* (2010): uma expedição vai criar um mapa 3D do Titanic, a 4 km de profundidade no Atlântico, com tecnologias de imagem e **sonar**, para fazer o inventário completo do navio, naufragado há um século.\n\nA pergunta: para gerar imagens através das camadas de sedimentos depositadas no navio, por que o sonar é mais adequado?",
+  "correta": "O sonar emite **ondas sonoras** e capta os ecos. A **luz** é rapidamente **atenuada** (absorvida e espalhada) pela água e pelas camadas de sedimentos, e não consegue atravessá-las. O **som** sofre outra atenuação nesses materiais: penetra nos sedimentos e volta como eco, permitindo montar a imagem. Por isso a resposta trata da diferença de atenuação entre luz e som. Resposta **D**.",
+  "distratores": {
+   "A": "A luz é mais rápida que o som na água, mas isso não ajuda: ela não atravessa os sedimentos.",
+   "B": "A absorção da luz na água é intensa, e não \"facilitada\" no sentido de deixar a luz passar; o som também é absorvido, mas menos.",
+   "C": "A refração não é o fenômeno decisivo; o problema da luz é ser atenuada antes de chegar e voltar.",
+   "E": "O que impede a imagem com luz não é a reflexão fraca nos sedimentos, mas a luz não conseguir atravessá-los."
+  },
+  "dica": "Por que um mergulhador não enxerga nada sob a lama, mas um sonar \"vê\"? Pense no quanto cada onda é enfraquecida ao atravessar o material.",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 74 da prova azul do 1º dia do ENEM 2011 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2011/primeiro-dia/uma-equipe-de-cientistas-lancara-uma-expedicao-ao-titanic-para-criar-um-detalhado-mapa-3d/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Física",
+    "conteudo": "Oscilações, ondas, óptica e radiação",
+    "topico": "Ondas em diferentes meios de propagação",
+    "subtopico": "Sonar e propagação do som na água"
+   },
+   {
+    "disciplina": "Física",
+    "conteudo": "Oscilações, ondas, óptica e radiação",
+    "topico": "Fenômenos ondulatórios",
+    "subtopico": "Atenuação de luz e de som"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** explicar a vantagem do sonar pela diferença de atenuação entre luz e som nos sedimentos.\n\n**O que facilita:** a ideia de que a luz não atravessa lama é intuitiva.\n\n**O que dificulta:** as alternativas usam termos técnicos parecidos (absorção, refração, reflexão, atenuação), e A traz um fato verdadeiro que não explica a vantagem.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H1 de Ciências da Natureza (reconhecer características ou propriedades de fenômenos ondulatórios ou oscilatórios, relacionando-os a seus usos em diferentes contextos).\n\n**Habilidade na questão:** A H1 pede reconhecer características ou propriedades de fenômenos ondulatórios, relacionando-os a seus usos; aqui o passo decisivo é relacionar a diferença de atenuação entre som e luz ao uso do sonar para ver através dos sedimentos.",
+   "em_sala": "Peça que os alunos pesquisem outros usos de ondas que \"veem\" onde a luz não chega, como o ultrassom médico e a ecolocalização dos morcegos e golfinhos, e comparem com o sonar.",
+   "atualidades": "O ultrassom usado em exames de gestação funciona pelo mesmo princípio do sonar: emite som e monta a imagem pelos ecos.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 74 da prova azul do 1º dia do ENEM 2011 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2011/primeiro-dia/uma-equipe-de-cientistas-lancara-uma-expedicao-ao-titanic-para-criar-um-detalhado-mapa-3d/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2011/primeiro-dia/uma-equipe-de-cientistas-lancara-uma-expedicao-ao-titanic-para-criar-um-detalhado-mapa-3d/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2011/primeiro-dia"
+  ]
+ },
+ "75": {
+  "enunciado": "Refrigerantes são alvo de políticas de saúde. Os de cola têm ácido fosfórico, e a sacarose faz o pH da placa bacteriana cair, provocando a **desmineralização** do esmalte, formado principalmente por **hidroxiapatita**. A saliva leva de 20 a 30 minutos para normalizar o pH. O equilíbrio é: Ca₅(PO₄)₃OH (s) ⇌ 5 Ca²⁺ (aq) + 3 PO₄³⁻ (aq) + OH⁻ (aq), com a desmineralização para a direita e a mineralização para a esquerda.\n\nA pergunta: com consumo diário de refrigerante, a desmineralização ocorre pelo aumento da concentração de qual íon? A) OH⁻, que reage com Ca²⁺, deslocando para a direita. B) H⁺, que reage com OH⁻, deslocando para a direita. C) OH⁻, que reage com Ca²⁺, deslocando para a esquerda. D) H⁺, que reage com OH⁻, deslocando para a esquerda. E) Ca²⁺, que reage com OH⁻, deslocando para a esquerda.",
+  "correta": "O refrigerante deixa o meio **ácido**: aumenta a concentração de **H⁺**. Esses íons reagem com o **OH⁻** do equilíbrio, formando água. Com menos OH⁻ do lado direito, o equilíbrio se desloca **para a direita** para repor o que foi consumido (princípio de Le Chatelier). Mais hidroxiapatita se dissolve: é a desmineralização. Resposta **B**.",
+  "distratores": {
+   "A": "O meio fica ácido, então a concentração de OH⁻ diminui, e não aumenta.",
+   "C": "Mais OH⁻ deslocaria para a esquerda (mineralização), o oposto do que acontece com o refrigerante.",
+   "D": "O H⁺ consome OH⁻, e retirar um produto desloca o equilíbrio para a direita, e não para a esquerda.",
+   "E": "O refrigerante não aumenta o Ca²⁺; e deslocar para a esquerda seria mineralização."
+  },
+  "dica": "Refrigerante é ácido: que íon ele aumenta? Esse íon reage com qual produto do equilíbrio? Se um produto some, para que lado o equilíbrio vai?",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 75 da prova azul do 1º dia do ENEM 2011 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2011/primeiro-dia/os-refrigerantes-tem-se-tornado-cada-vez-mais-o-alvo-de-politicas-publicas/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Química",
+    "conteudo": "Transformação Química e Equilíbrio",
+    "topico": "Fatores que alteram o sistema em equilíbrio",
+    "subtopico": "Le Chatelier e desmineralização do esmalte"
+   },
+   {
+    "disciplina": "Química",
+    "conteudo": "Transformação Química e Equilíbrio",
+    "topico": "Produto iônico da água, equilíbrio ácido-base e pH. Solubilidade dos sais e hidrólise",
+    "subtopico": "Acidez e reação de H⁺ com OH⁻"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** aplicar o princípio de Le Chatelier à desmineralização dentária causada pela acidez.\n\n**O que facilita:** o texto diz que a desmineralização ocorre pela queda do pH, o que aponta para o H⁺.\n\n**O que dificulta:** as alternativas combinam íon, reação e sentido, e o aluno precisa acertar as três partes.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H18 de Ciências da Natureza (relacionar propriedades físicas, químicas ou biológicas de produtos, sistemas ou procedimentos tecnológicos às finalidades a que se destinam).\n\n**Habilidade na questão:** A H18 pede relacionar propriedades físicas, químicas ou biológicas de produtos ou procedimentos às finalidades a que se destinam; aqui o passo decisivo é relacionar a acidez do refrigerante ao deslocamento do equilíbrio da hidroxiapatita no sentido da desmineralização.",
+   "em_sala": "Deixe um pedaço de casca de ovo (carbonato de cálcio) em vinagre e outro em água por um dia e peça que os alunos comparem e relacionem com o esmalte dos dentes.",
+   "atualidades": "O flúor das pastas de dente ajuda a formar uma camada mais resistente à acidez no esmalte.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 75 da prova azul do 1º dia do ENEM 2011 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2011/primeiro-dia/os-refrigerantes-tem-se-tornado-cada-vez-mais-o-alvo-de-politicas-publicas/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2011/primeiro-dia/os-refrigerantes-tem-se-tornado-cada-vez-mais-o-alvo-de-politicas-publicas/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2011/primeiro-dia"
+  ]
+ },
+ "76": {
+  "enunciado": "Texto da revista *Pesquisa FAPESP* (2010): ao contrário do senso comum, as lagartas de borboletas não comem qualquer planta. As borboletas de asas transparentes *Ithomiinae*, comuns na Amazônia e na Mata Atlântica, consomem sobretudo plantas da família **Solanaceae** (a do tomate). Seus ancestrais comiam plantas da família *Apocinaceae*, mas elas parecem não ter sido suficientes, e as solanáceas, abundantes nessas florestas, viraram opção de alimento.\n\nA pergunta: que ideia científica sobre as lagartas atuais de *Ithomiinae* confronta o senso comum?",
+  "correta": "O senso comum diz que lagartas são vorazes e comem qualquer planta. O estudo mostra o contrário: essas lagartas têm **especificidade alimentar**, comendo sobretudo plantas da família **Solanaceae**. Resposta **E**.",
+  "distratores": {
+   "A": "O texto diz justamente que as lagartas não comem todas as plantas.",
+   "B": "As *Apocinaceae* eram o alimento dos ancestrais; as lagartas atuais preferem as *Solanaceae*.",
+   "C": "Não há adaptação para comer todas as plantas; o alimento é específico.",
+   "D": "A voracidade indiscriminada é a ideia do senso comum que o texto contesta."
+  },
+  "dica": "Qual é a ideia do senso comum citada no começo do texto? A resposta é a que a contradiz.",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 76 da prova azul do 1º dia do ENEM 2011 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2011/primeiro-dia/diferente-que-o-senso-comum-acredita-lagartas-de-borboletas/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Identidade dos seres vivos",
+    "topico": "Funções vitais dos seres vivos e sua relação com a adaptação desses organismos a diferentes ambientes",
+    "subtopico": "Especificidade alimentar das lagartas"
+   },
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Ecologia e ciências ambientais",
+    "topico": "Interações entre os seres vivos",
+    "subtopico": "Herbivoria e plantas hospedeiras"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** identificar a especificidade alimentar como a ideia científica que contradiz o senso comum.\n\n**O que facilita:** o texto abre dizendo qual é a ideia do senso comum.\n\n**O que dificulta:** A, C e D repetem a ideia do senso comum com palavras diferentes, e B usa a família de plantas dos ancestrais.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H3 de Ciências da Natureza (confrontar interpretações científicas com interpretações baseadas no senso comum, ao longo do tempo ou em diferentes culturas).\n\n**Habilidade na questão:** A H3 pede confrontar interpretações científicas com interpretações baseadas no senso comum; aqui o passo decisivo é reconhecer que o estudo substitui a ideia de voracidade generalizada pela de especificidade alimentar.",
+   "em_sala": "Peça que os alunos pesquisem a planta hospedeira de uma borboleta brasileira e discutam o que acontece com a borboleta se essa planta desaparecer.",
+   "atualidades": "Muitas borboletas dependem de uma única família de plantas para se reproduzir, por isso a perda de vegetação nativa as ameaça.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 76 da prova azul do 1º dia do ENEM 2011 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2011/primeiro-dia/diferente-que-o-senso-comum-acredita-lagartas-de-borboletas/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2011/primeiro-dia/diferente-que-o-senso-comum-acredita-lagartas-de-borboletas/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2011/primeiro-dia"
+  ]
+ },
+ "77": {
+  "enunciado": "Experimento para medir o tempo de reação: uma pessoa segura uma régua de 30 cm na vertical, com o zero embaixo; outra deixa os dedos em pinça perto do zero, sem tocar. Sem aviso, a régua é solta e a segunda pessoa tenta segurá-la, anotando a distância que a régua caiu. Resultados: 0,30 m em 0,24 s; 0,15 m em 0,17 s; 0,10 m em 0,14 s.\n\nA pergunta: por que a distância percorrida aumenta mais rapidamente que o tempo de reação?",
+  "correta": "A régua cai sob a ação do seu **peso**, uma força **constante**. Força constante produz **aceleração constante** (a da gravidade): o movimento é **uniformemente acelerado**, e a velocidade cresce a cada instante. Por isso a distância cresce com o **quadrado** do tempo (d = g·t²/2), e não na mesma proporção. Veja na tabela: o tempo passa de 0,17 s para 0,24 s (cerca de 1,4 vez), e a distância dobra (de 0,15 m para 0,30 m). Resposta **D**.",
+  "distratores": {
+   "A": "Sem resistência do ar, a energia mecânica da régua se conserva durante a queda; não aumenta.",
+   "B": "A resistência do ar é desprezível numa queda tão curta, e a régua cai cada vez mais rápido, e não mais devagar.",
+   "C": "A aceleração da queda é constante (a da gravidade); o que varia é a velocidade.",
+   "E": "A velocidade não é constante; se fosse, a distância cresceria na mesma proporção do tempo."
+  },
+  "dica": "Na queda, o que é constante: a velocidade ou a aceleração? Qual força causa essa aceleração?",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 77 da prova azul do 1º dia do ENEM 2011 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2011/primeiro-dia/para-medir-o-tempo-de-reacao-de-uma-pessoa-pode-se-realizar-seguinte-experiencia/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Física",
+    "conteudo": "O movimento, o equilíbrio e a descoberta de leis físicas",
+    "topico": "Casos especiais de movimentos e suas regularidades observáveis",
+    "subtopico": "Queda livre e movimento uniformemente variado"
+   },
+   {
+    "disciplina": "Física",
+    "conteudo": "O movimento, o equilíbrio e a descoberta de leis físicas",
+    "topico": "Leis de Newton",
+    "subtopico": "Peso constante e aceleração constante"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** explicar pela força peso constante por que a distância de queda cresce mais depressa que o tempo.\n\n**O que facilita:** o experimento é conhecido e pode ser feito em sala.\n\n**O que dificulta:** C atrai quem confunde aceleração com velocidade.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H20 de Ciências da Natureza (caracterizar causas ou efeitos dos movimentos de partículas, substâncias, objetos ou corpos celestes).\n\n**Habilidade na questão:** A H20 pede caracterizar causas ou efeitos dos movimentos de partículas, substâncias, objetos ou corpos celestes; aqui o passo decisivo é atribuir a queda acelerada da régua à força peso constante.",
+   "em_sala": "Faça o experimento da régua em duplas, peça que os alunos calculem o tempo de reação com d = g·t²/2 e comparem com os valores da tabela.",
+   "atualidades": "O tempo de reação é levado em conta no trânsito: quanto mais rápido o carro, maior a distância percorrida antes de o motorista começar a frear.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 77 da prova azul do 1º dia do ENEM 2011 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2011/primeiro-dia/para-medir-o-tempo-de-reacao-de-uma-pessoa-pode-se-realizar-seguinte-experiencia/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2011/primeiro-dia/para-medir-o-tempo-de-reacao-de-uma-pessoa-pode-se-realizar-seguinte-experiencia/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2011/primeiro-dia"
+  ]
+ },
+ "78": {
+  "enunciado": "Um tipo de vaso sanitário com caixa acoplada vem substituindo as válvulas de descarga (figura com tanque, válvulas de enchimento e de descarga, boia, vaso, sifão e distribuidor de água). Ao acionar a alavanca, **toda a água do tanque** escoa e sobe o nível no vaso até cobrir o sifão; pela lei de Stevin, a pressão maior leva os rejeitos ao esgoto. A válvula da caixa se fecha e o tanque se enche de novo. Esse sistema economiza mais água que a válvula de descarga.\n\nA pergunta: que característica de funcionamento garante essa economia? A) altura do sifão. B) volume do tanque. C) altura da água no vaso. D) diâmetro do distribuidor. E) eficiência da válvula de enchimento.",
+  "correta": "Na válvula de descarga, a água vem direto do encanamento e corre enquanto a válvula estiver aberta: o gasto depende de quanto tempo se aperta o botão. Na caixa acoplada, cada descarga usa **apenas a água guardada no tanque**. Como o **volume do tanque** é fixo e limitado, o gasto por descarga também é. Resposta **B**.",
+  "distratores": {
+   "A": "A altura do sifão faz parte do funcionamento, mas não limita a quantidade de água gasta.",
+   "C": "O nível no vaso sobe por causa da água que vem do tanque; quem define o gasto é o volume do tanque.",
+   "D": "O distribuidor espalha a água no vaso; seu diâmetro não limita o volume de cada descarga.",
+   "E": "A válvula de enchimento repõe a água do tanque; a economia vem do volume fixo, não da velocidade de enchimento."
+  },
+  "dica": "Em cada sistema, de onde vem a água da descarga, e o que limita a quantidade gasta?",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 78 da prova azul do 1º dia do ENEM 2011 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2011/primeiro-dia/um-tipo-de-vaso-sanitario-que-vem-substituindo-valvulas-de-descarga-esta-esquematizado-na-figura/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Física",
+    "conteudo": "O movimento, o equilíbrio e a descoberta de leis físicas",
+    "topico": "Princípios de Pascal, Arquimedes e Stevin: condições de flutuação, relação entre diferença de nível e pressão hidrostática",
+    "subtopico": "Lei de Stevin no vaso sanitário"
+   },
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Ecologia e ciências ambientais",
+    "topico": "Tecnologias ambientais",
+    "subtopico": "Economia de água em descargas"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** identificar o volume fixo do tanque como o fator que limita e economiza a água de cada descarga.\n\n**O que facilita:** a pergunta é prática e muitos alunos conhecem os dois sistemas.\n\n**O que dificulta:** o texto destaca a lei de Stevin, o que atrai para as alternativas sobre alturas (A e C).\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H7 de Ciências da Natureza (selecionar testes de controle, parâmetros ou critérios para a comparação de materiais e produtos, tendo em vista a defesa do consumidor, a saúde do trabalhador ou a qualidade de vida).\n\n**Habilidade na questão:** A H7 pede selecionar testes de controle, parâmetros ou critérios para a comparação de materiais e produtos, tendo em vista a qualidade de vida; aqui o passo decisivo é escolher o volume do tanque como critério de comparação do gasto de água entre os dois sistemas.",
+   "em_sala": "Peça que os alunos estimem quantos litros a família gasta por dia com descargas, a partir do volume da caixa acoplada de casa (geralmente indicado no próprio vaso).",
+   "atualidades": "As normas brasileiras para bacias sanitárias passaram a limitar o volume de água por descarga, o que levou à difusão das caixas acopladas.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 78 da prova azul do 1º dia do ENEM 2011 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2011/primeiro-dia/um-tipo-de-vaso-sanitario-que-vem-substituindo-valvulas-de-descarga-esta-esquematizado-na-figura/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2011/primeiro-dia/um-tipo-de-vaso-sanitario-que-vem-substituindo-valvulas-de-descarga-esta-esquematizado-na-figura/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2011/primeiro-dia"
+  ]
+ },
+ "79": {
+  "enunciado": "Notícia de 2010: sobreviventes do deslizamento que destruiu cerca de 60 casas no Morro do Bumba, em Niterói (RJ), defendem que a tragédia foi causada por uma explosão de **gás metano**, porque o local foi um **lixão** entre os anos 1960 e 1980.\n\nA pergunta: como esse gás é produzido? A) como subproduto da respiração aeróbia bacteriana. B) pela degradação anaeróbia da matéria orgânica por bactérias. C) pela fotossíntese de organismos pluricelulares. D) pela transformação química do gás carbônico em condições anaeróbias. E) pela oxidação química do gás carbônico em condições aeróbias.",
+  "correta": "No lixo soterrado quase não há oxigênio. Ali, **bactérias** decompõem a matéria orgânica (restos de alimento, papel) por processos **anaeróbios** (sem oxigênio), e um dos produtos é o **metano** (CH₄). É o mesmo processo dos biodigestores e dos aterros que aproveitam o biogás. Resposta **B**.",
+  "distratores": {
+   "A": "A respiração aeróbia, com oxigênio, produz gás carbônico e água, e não metano.",
+   "C": "A fotossíntese produz oxigênio e glicose, e não metano.",
+   "D": "O metano do lixo vem da decomposição biológica da matéria orgânica, e não de uma transformação química espontânea do gás carbônico.",
+   "E": "Oxidar o gás carbônico é impossível (o carbono já está no estado mais oxidado), e o meio do lixo soterrado é sem oxigênio."
+  },
+  "dica": "No fundo de um lixão, há oxigênio? Quem decompõe o lixo nessas condições?",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 79 da prova azul do 1º dia do ENEM 2011 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2011/primeiro-dia/moradores-sobreviventes-da-tragedia-que-destruiu-aproximadamente-60-casas-no-morro-bumba/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Moléculas, células e tecidos",
+    "topico": "Aspectos gerais do metabolismo celular",
+    "subtopico": "Decomposição anaeróbia e produção de metano"
+   },
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Ecologia e ciências ambientais",
+    "topico": "Problemas ambientais: mudanças climáticas, efeito estufa; desmatamento; erosão; poluição da água, do solo e do ar",
+    "subtopico": "Lixões e gases da decomposição"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** identificar a origem do metano na decomposição anaeróbia da matéria orgânica por bactérias.\n\n**O que facilita:** a ideia de lixo soterrado sem oxigênio é intuitiva.\n\n**O que dificulta:** D atrai porque também fala em condições anaeróbias, e o aluno precisa notar que o metano vem da matéria orgânica, por ação de bactérias.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H8 de Ciências da Natureza (identificar etapas em processos de obtenção, transformação, utilização ou reciclagem de recursos naturais, energéticos ou matérias-primas, considerando processos biológicos, químicos ou físicos neles envolvidos).\n\n**Habilidade na questão:** A H8 pede identificar etapas em processos de obtenção, transformação ou reciclagem de recursos, considerando processos biológicos, químicos ou físicos; aqui o passo decisivo é identificar a decomposição anaeróbia por bactérias como o processo que transforma o lixo orgânico em metano.",
+   "em_sala": "Peça que os alunos comparem um lixão e um aterro sanitário: o que acontece com o metano e com o chorume em cada um.",
+   "atualidades": "A Política Nacional de Resíduos Sólidos (Lei 12.305, de 2010) determinou o fim dos lixões no Brasil.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 79 da prova azul do 1º dia do ENEM 2011 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2011/primeiro-dia/moradores-sobreviventes-da-tragedia-que-destruiu-aproximadamente-60-casas-no-morro-bumba/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2011/primeiro-dia/moradores-sobreviventes-da-tragedia-que-destruiu-aproximadamente-60-casas-no-morro-bumba/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2011/primeiro-dia"
+  ]
+ },
+ "80": {
+  "enunciado": "Texto da revista *Ciência Hoje* (2009): segundo o Balanço Energético Nacional de 2008, a eletricidade brasileira vem de hidrelétricas (80%), termelétricas (19,9%) e eólicas (0,1%). Na biomassa, o carbono liberado na queima é compensado pela absorção no crescimento das plantas. Mas estudos indicam que as **emissões de metano das hidrelétricas** podem ser comparáveis às **emissões de CO₂ das termelétricas**.\n\nA pergunta: quanto à emissão de gases do efeito estufa, como as hidrelétricas seriam consideradas no Brasil?",
+  "correta": "O texto contraria a ideia comum de hidrelétrica como energia limpa. Nos reservatórios, a vegetação alagada se decompõe sem oxigênio e libera **metano**, um gás de efeito estufa potente. Se essas emissões podem se comparar às das termelétricas, e as hidrelétricas geram **80%** da eletricidade do país, elas seriam uma fonte **poluidora**, com grande contribuição para o efeito estufa por causa do seu peso na oferta de energia. Resposta **D**.",
+  "distratores": {
+   "A": "O texto questiona justamente a ideia de que as hidrelétricas são limpas, ao comparar seu metano ao CO₂ das termelétricas.",
+   "B": "\"Eficaz\" não responde à pergunta, que é sobre a emissão de gases do efeito estufa.",
+   "C": "Segundo o texto, as hidrelétricas emitem metano e, portanto, alteram os níveis de gases do efeito estufa.",
+   "E": "As hidrelétricas são a principal fonte do país, e não uma alternativa; e o texto compara suas emissões às das termelétricas, em vez de dizer que são bem menores."
+  },
+  "dica": "Qual é a informação \"surpresa\" no final do texto? Ela favorece ou contraria a ideia de hidrelétrica limpa?",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 80 da prova azul do 1º dia do ENEM 2011 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2011/primeiro-dia/segundo-dados-balanco-energetico-nacional-de-2008-ministerio-das-minas-e-energia/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Ecologia e ciências ambientais",
+    "topico": "Problemas ambientais: mudanças climáticas, efeito estufa; desmatamento; erosão; poluição da água, do solo e do ar",
+    "subtopico": "Metano de reservatórios de hidrelétricas"
+   },
+   {
+    "disciplina": "Química",
+    "conteudo": "Energias Químicas no Cotidiano",
+    "topico": "Biomassa",
+    "subtopico": "Matriz elétrica brasileira e emissões"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** avaliar as hidrelétricas como fonte de gases do efeito estufa a partir das informações do texto.\n\n**O que facilita:** o texto termina com a informação decisiva sobre o metano.\n\n**O que dificulta:** A e C trazem a ideia comum de energia limpa, que o aluno pode ter aprendido sem ressalvas.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H12 de Ciências da Natureza (avaliar impactos em ambientes naturais decorrentes de atividades sociais ou econômicas, considerando interesses contraditórios).\n\n**Habilidade na questão:** A H12 pede avaliar impactos em ambientes naturais decorrentes de atividades sociais ou econômicas, considerando interesses contraditórios; aqui o passo decisivo é ponderar a grande oferta de energia das hidrelétricas contra a emissão de metano dos reservatórios.",
+   "em_sala": "Organize um debate sobre a construção de uma nova hidrelétrica na Amazônia, com grupos representando o setor elétrico, os ambientalistas e as populações atingidas.",
+   "atualidades": "A participação das fontes eólica e solar na eletricidade brasileira cresceu muito desde os dados de 2008 usados na questão.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 80 da prova azul do 1º dia do ENEM 2011 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2011/primeiro-dia/segundo-dados-balanco-energetico-nacional-de-2008-ministerio-das-minas-e-energia/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2011/primeiro-dia/segundo-dados-balanco-energetico-nacional-de-2008-ministerio-das-minas-e-energia/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2011/primeiro-dia"
+  ]
+ },
+ "81": {
+  "enunciado": "O peróxido de hidrogênio (H₂O₂, a água oxigenada) é usado como antisséptico, alvejante, na restauração de quadros e no clareamento de dentes. Em solução ácida com permanganato de potássio, ele se decompõe: 5 H₂O₂ + 2 KMnO₄ + 3 H₂SO₄ → 5 O₂ + 2 MnSO₄ + K₂SO₄ + 8 H₂O.\n\nA pergunta: quanto permanganato de potássio é necessário para reagir completamente com 20,0 mL de solução 0,1 mol/L de H₂O₂? A) 2,0 × 10⁰ mol. B) 2,0 × 10⁻³ mol. C) 8,0 × 10⁻¹ mol. D) 8,0 × 10⁻⁴ mol. E) 5,0 × 10⁻³ mol.",
+  "correta": "1. Mols de H₂O₂: 0,1 mol/L × 0,020 L = **2,0 × 10⁻³ mol**.\n2. Pela equação, **5 mol de H₂O₂ reagem com 2 mol de KMnO₄**.\n3. KMnO₄ = 2,0 × 10⁻³ × 2/5 = **8,0 × 10⁻⁴ mol**.\n\nResposta **D**.",
+  "distratores": {
+   "A": "2,0 mol é o coeficiente do KMnO₄ na equação, e não a quantidade para 20 mL de solução.",
+   "B": "2,0 × 10⁻³ mol é a quantidade de H₂O₂; falta aplicar a proporção 5 : 2 para chegar ao KMnO₄.",
+   "C": "8,0 × 10⁻¹ mol sai de esquecer de converter 20 mL para 0,020 L.",
+   "E": "5,0 × 10⁻³ mol sai de usar a proporção invertida (2,0 × 10⁻³ × 5/2)."
+  },
+  "dica": "Primeiro ache os mols de H₂O₂ (lembre de passar mL para L). Depois use a proporção da equação: 5 de H₂O₂ para 2 de KMnO₄.",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 81 da prova azul do 1º dia do ENEM 2011 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2011/primeiro-dia/o-peroxido-de-hidrogenio-e-comumente-utilizado-como-antisseptico/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Química",
+    "conteudo": "Representação das transformações químicas",
+    "topico": "Cálculos estequiométricos",
+    "subtopico": "Estequiometria com solução de peróxido de hidrogênio"
+   },
+   {
+    "disciplina": "Química",
+    "conteudo": "Água",
+    "topico": "Concentração das soluções",
+    "subtopico": "Mols a partir de concentração e volume"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** calcular a quantidade de reagente pela proporção estequiométrica a partir da concentração de uma solução.\n\n**O que facilita:** a equação já vem balanceada e a conta tem só dois passos.\n\n**O que dificulta:** B é a resposta de quem para no primeiro passo, e E a de quem inverte a proporção.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\nNota ao professor: o gabarito comentado do Descomplica para esta questão marca B (2,0 × 10⁻³ mol), que é o número de mols de H₂O₂. O gabarito oficial é D, confirmado pela conta com a proporção da equação.\n\n**Dados do INEP:** habilidade H24 de Ciências da Natureza (utilizar códigos e nomenclatura da química para caracterizar materiais, substâncias ou transformações químicas).\n\n**Habilidade na questão:** A H24 pede utilizar códigos e nomenclatura da química para caracterizar materiais, substâncias ou transformações químicas; aqui o passo decisivo é ler na equação balanceada a proporção 5 : 2 entre H₂O₂ e KMnO₄.",
+   "em_sala": "Dê aos alunos a mesma equação com outros volumes e concentrações e peça que calculem a quantidade de cada reagente e produto, montando uma tabela de proporções.",
+   "atualidades": "A água oxigenada vendida em farmácias é identificada por \"volumes\", uma medida de quanto oxigênio ela libera.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 81 da prova azul do 1º dia do ENEM 2011 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2011/primeiro-dia/o-peroxido-de-hidrogenio-e-comumente-utilizado-como-antisseptico/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2011/primeiro-dia/o-peroxido-de-hidrogenio-e-comumente-utilizado-como-antisseptico/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2011/primeiro-dia"
+  ]
+ },
+ "82": {
+  "enunciado": "Texto de um livro didático: vaga-lumes machos e fêmeas emitem sinais luminosos para se atrair para o acasalamento. A fêmea do vaga-lume *Photuris* imita os sinais das fêmeas de outro gênero, *Photinus*, e atrai os machos desse gênero. Quando o macho *Photinus* se aproxima, a fêmea *Photuris*, muito maior, o ataca e o devora.\n\nA pergunta: a relação entre a fêmea de *Photuris* e o macho de *Photinus* é um exemplo de quê? A) comensalismo. B) inquilinismo. C) cooperação. D) predatismo. E) mutualismo.",
+  "correta": "A fêmea de *Photuris* **mata e come** o macho de outra espécie: é **predatismo** (predação). O sinal luminoso falso é a estratégia de caça da predadora. Resposta **D**.",
+  "distratores": {
+   "A": "No comensalismo, uma espécie aproveita restos de alimento da outra sem prejudicá-la; aqui o macho é morto.",
+   "B": "No inquilinismo, uma espécie usa a outra como abrigo, sem prejudicá-la.",
+   "C": "Na cooperação, as duas espécies se beneficiam; aqui uma delas é devorada.",
+   "E": "No mutualismo, as duas espécies se beneficiam e dependem uma da outra."
+  },
+  "dica": "Quem ganha e quem perde nessa relação? Uma das espécies sai viva?",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 82 da prova azul do 1º dia do ENEM 2011 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2011/primeiro-dia/os-vaga-lumes-machos-e-femeas-emitem-sinais-luminosos-para-se-atrairem-para-o-acasalamento/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Ecologia e ciências ambientais",
+    "topico": "Interações entre os seres vivos",
+    "subtopico": "Predatismo e mimetismo de sinais"
+   },
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Identidade dos seres vivos",
+    "topico": "Funções vitais dos seres vivos e sua relação com a adaptação desses organismos a diferentes ambientes",
+    "subtopico": "Comunicação luminosa dos vaga-lumes"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** classificar como predatismo a relação em que uma espécie atrai e devora a outra.\n\n**O que facilita:** o texto diz explicitamente que o macho é atacado e devorado.\n\n**O que dificulta:** o aluno precisa diferenciar as relações ecológicas pelos ganhos e perdas de cada espécie.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H14 de Ciências da Natureza (identificar padrões em fenômenos e processos vitais dos organismos, como manutenção do equilíbrio interno, defesa, relações com o ambiente, sexualidade, entre outros).\n\n**Habilidade na questão:** A H14 pede identificar padrões em fenômenos e processos vitais dos organismos, como relações com o ambiente e sexualidade; aqui o passo decisivo é reconhecer que a fêmea usa um sinal de acasalamento para caçar, o que caracteriza predação.",
+   "em_sala": "Peça que os alunos montem um quadro com as relações ecológicas, marcando com + e − o efeito para cada espécie, e encaixem o caso dos vaga-lumes.",
+   "atualidades": "Os vaga-lumes produzem luz por uma reação química chamada bioluminescência.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 82 da prova azul do 1º dia do ENEM 2011 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2011/primeiro-dia/os-vaga-lumes-machos-e-femeas-emitem-sinais-luminosos-para-se-atrairem-para-o-acasalamento/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2011/primeiro-dia/os-vaga-lumes-machos-e-femeas-emitem-sinais-luminosos-para-se-atrairem-para-o-acasalamento/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2011/primeiro-dia"
+  ]
+ },
+ "83": {
+  "enunciado": "Texto da revista *Química Nova na Escola* (2008): o etanol é um biocombustível promissor porque, no balanço de carbono, sua emissão é praticamente zero. Mas esse não é o único ciclo biogeoquímico envolvido: o plantio da cana recebe macronutrientes como enxofre, nitrogênio, fósforo e potássio.\n\nA pergunta: o nitrogênio adicionado ao solo, transformado em nitrogênio ativo, afetará o ambiente causando o quê?",
+  "correta": "Os adubos nitrogenados se transformam no solo em íons como **nitrato (NO₃⁻)** e **amônio (NH₄⁺)**, que são **muito solúveis em água**. Com a chuva e a irrigação, a parte que as plantas não absorvem é levada para rios, lagos e lençóis freáticos, contaminando a água e favorecendo a **eutrofização**. Resposta **C**.",
+  "distratores": {
+   "A": "Os sais de nitrogênio são solúveis, e não insolúveis; a salinização tem outras causas, como a irrigação mal manejada.",
+   "B": "O excesso de nitrogênio não elimina as bactérias desnitrificantes; elas podem até ter mais nitrato para usar.",
+   "D": "A amônia é uma base: ao reagir com a água, forma NH₄OH, que aumentaria o pH, e não o diminuiria.",
+   "E": "As espécies de nitrogênio citadas não retiram o oxigênio do solo dessa forma; o problema maior é o que elas causam na água."
+  },
+  "dica": "Os compostos de nitrogênio dos adubos se dissolvem bem na água? Para onde a chuva os leva?",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 83 da prova azul do 1º dia do ENEM 2011 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2011/primeiro-dia/o-etanol-e-considerado-um-biocombustivel-promissor/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Ecologia e ciências ambientais",
+    "topico": "Ciclos biogeoquímicos",
+    "subtopico": "Ciclo do nitrogênio e adubação"
+   },
+   {
+    "disciplina": "Química",
+    "conteudo": "Relações da Química com as Tecnologias, a Sociedade e o Meio Ambiente",
+    "topico": "Química na agricultura e na saúde",
+    "subtopico": "Fertilizantes nitrogenados e contaminação da água"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** relacionar a alta solubilidade dos íons nitrato e amônio à contaminação de rios e lagos.\n\n**O que facilita:** a solubilidade dos sais de nitrato é um conteúdo bastante trabalhado.\n\n**O que dificulta:** as alternativas usam termos técnicos plausíveis, e D tem um erro de química (amônia aumenta o pH) que só se nota com atenção.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H26 de Ciências da Natureza (avaliar implicações sociais, ambientais e/ou econômicas na produção ou no consumo de recursos energéticos ou minerais, identificando transformações químicas ou de energia envolvidas nesses processos).\n\n**Habilidade na questão:** A H26 pede avaliar implicações sociais, ambientais e/ou econômicas na produção ou no consumo de recursos energéticos, identificando transformações químicas envolvidas; aqui o passo decisivo é ver que a produção do etanol tem um custo ambiental no ciclo do nitrogênio, pela contaminação da água.",
+   "em_sala": "Peça que os alunos desenhem o ciclo do nitrogênio e marquem onde entra o adubo da lavoura e por onde ele chega aos rios.",
+   "atualidades": "O uso de fertilizantes nitrogenados é uma das principais fontes de nitrato nas águas subterrâneas em áreas agrícolas.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 83 da prova azul do 1º dia do ENEM 2011 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2011/primeiro-dia/o-etanol-e-considerado-um-biocombustivel-promissor/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2011/primeiro-dia/o-etanol-e-considerado-um-biocombustivel-promissor/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2011/primeiro-dia"
+  ]
+ },
+ "84": {
+  "enunciado": "Texto de um livro de física: ao diminuir um orifício atravessado por luz, passa menos luz; perto do fechamento completo, a luz passa a se comportar como nas figuras (os raios se abrem depois de atravessar o buraco pequeno). O som também pode se comportar assim.\n\nA pergunta: qual situação representa o mesmo fenômeno? A) Atrás de um muro, um menino ouve a conversa dos colegas. B) Diante de um desfiladeiro, uma pessoa ouve o próprio grito repetido. C) Com o ouvido no chão, um homem percebe a locomotiva antes de ouvi-la pelo ar. D) A sirene da ambulância parece mais aguda quando se aproxima. E) Uma nota aguda de uma cantora quebra uma taça de cristal.",
+  "correta": "O fenômeno das figuras é a **difração**: a onda contorna obstáculos ou se espalha ao passar por aberturas pequenas. O som tem comprimento de onda grande (de centímetros a metros), comparável a muros e portas, por isso **contorna** o muro e chega ao menino escondido. Resposta **A**.",
+  "distratores": {
+   "B": "O eco é reflexão do som no paredão, não difração.",
+   "C": "O som chega antes pelo chão porque se propaga mais rápido nos sólidos; não é difração.",
+   "D": "A mudança de tom com o movimento da fonte é o efeito Doppler.",
+   "E": "A taça se quebra por ressonância: a nota tem a mesma frequência natural de vibração do cristal."
+  },
+  "dica": "Nas figuras, a luz passa direto ou se \"abre\" depois do buraco? Qual situação mostra o som contornando um obstáculo?",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 84 da prova azul do 1º dia do ENEM 2011 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2011/primeiro-dia/ao-diminuir-o-tamanho-de-um-orificio-atravessado-por-um-feixe-de-luz-passa-menos-luz-por-intervalo/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Física",
+    "conteudo": "Oscilações, ondas, óptica e radiação",
+    "topico": "Fenômenos ondulatórios",
+    "subtopico": "Difração da luz e do som"
+   },
+   {
+    "disciplina": "Física",
+    "conteudo": "Oscilações, ondas, óptica e radiação",
+    "topico": "Ondas em diferentes meios de propagação",
+    "subtopico": "Fenômenos sonoros do cotidiano"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** reconhecer a difração na luz e no som e diferenciá-la de reflexão, refração, efeito Doppler e ressonância.\n\n**O que facilita:** cada alternativa ilustra um fenômeno ondulatório clássico.\n\n**O que dificulta:** o aluno precisa conhecer os cinco fenômenos e reconhecer a difração nas figuras.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H1 de Ciências da Natureza (reconhecer características ou propriedades de fenômenos ondulatórios ou oscilatórios, relacionando-os a seus usos em diferentes contextos).\n\n**Habilidade na questão:** A H1 pede reconhecer características ou propriedades de fenômenos ondulatórios, relacionando-os a seus usos em diferentes contextos; aqui o passo decisivo é identificar nas figuras a difração e encontrar a situação em que o som contorna um obstáculo.",
+   "em_sala": "Monte um quadro com os cinco fenômenos das alternativas e peça que os alunos deem um exemplo do cotidiano para cada um.",
+   "atualidades": "A difração explica por que ouvimos alguém que fala do outro lado de uma porta aberta, mesmo sem vê-lo.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 84 da prova azul do 1º dia do ENEM 2011 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2011/primeiro-dia/ao-diminuir-o-tamanho-de-um-orificio-atravessado-por-um-feixe-de-luz-passa-menos-luz-por-intervalo/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2011/primeiro-dia/ao-diminuir-o-tamanho-de-um-orificio-atravessado-por-um-feixe-de-luz-passa-menos-luz-por-intervalo/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2011/primeiro-dia"
+  ]
+ },
+ "85": {
+  "enunciado": "A incineração é um dos processos de tratamento do lixo, com vantagens e desvantagens. Em São Paulo, o lixo é queimado a altas temperaturas e parte da energia vira eletricidade. Mas a incineração emite poluentes na atmosfera.\n\nA pergunta: que medida diminui a desvantagem destacada no texto? A) aumentar o lixo incinerado para gerar mais energia. B) fomentar o uso de filtros nas chaminés para diminuir a poluição do ar. C) aumentar o lixo para baratear os custos. D) fomentar a coleta seletiva para aumentar o lixo incinerado. E) diminuir a temperatura de incineração para gerar mais energia.",
+  "correta": "A desvantagem destacada é a **emissão de poluentes no ar**. A medida que ataca diretamente esse problema é instalar **filtros nas chaminés**, que retêm partículas e gases antes que cheguem à atmosfera. Resposta **B**.",
+  "distratores": {
+   "A": "Queimar mais lixo aumentaria a emissão de poluentes, e não a diminuiria.",
+   "C": "Aumentar o volume de lixo também aumentaria a poluição; e o custo não é a desvantagem destacada.",
+   "D": "A coleta seletiva diminui o lixo que vai para a queima, por separar o que pode ser reciclado; e queimar mais aumentaria a poluição.",
+   "E": "Temperatura menor produz menos energia e pode piorar a combustão, gerando mais poluentes."
+  },
+  "dica": "Qual é a desvantagem citada no texto? Procure a alternativa que ataca exatamente esse problema.",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 85 da prova azul do 1º dia do ENEM 2011 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2011/primeiro-dia/um-dos-processos-usados-no-tratamento-lixo-e-incineracao-que-apresenta/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Ecologia e ciências ambientais",
+    "topico": "Tecnologias ambientais",
+    "subtopico": "Incineração de lixo e filtros"
+   },
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Ecologia e ciências ambientais",
+    "topico": "Problemas ambientais: mudanças climáticas, efeito estufa; desmatamento; erosão; poluição da água, do solo e do ar",
+    "subtopico": "Poluição do ar por incineradores"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** propor uma medida que reduza a poluição do ar causada pela incineração.\n\n**O que facilita:** as alternativas erradas aumentam o problema ou tratam de outro assunto.\n\n**O que dificulta:** D cita a coleta seletiva, uma medida ambiental conhecida, mas com uma justificativa errada.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H10 de Ciências da Natureza (analisar perturbações ambientais, identificando fontes, transporte e(ou) destino dos poluentes ou prevendo efeitos em sistemas naturais, produtivos ou sociais).\n\n**Habilidade na questão:** A H10 pede analisar perturbações ambientais, identificando fontes, transporte e destino dos poluentes; aqui o passo decisivo é identificar a chaminé como a fonte dos poluentes e reter ali o que iria para a atmosfera.",
+   "em_sala": "Peça que os alunos comparem lixão, aterro sanitário, incineração, reciclagem e compostagem, com uma vantagem e uma desvantagem de cada.",
+   "atualidades": "A Política Nacional de Resíduos Sólidos (Lei 12.305, de 2010) define uma ordem de prioridade: não gerar, reduzir, reutilizar, reciclar e tratar o lixo antes de dispô-lo.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 85 da prova azul do 1º dia do ENEM 2011 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2011/primeiro-dia/um-dos-processos-usados-no-tratamento-lixo-e-incineracao-que-apresenta/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2011/primeiro-dia/um-dos-processos-usados-no-tratamento-lixo-e-incineracao-que-apresenta/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2011/primeiro-dia"
+  ]
+ },
+ "86": {
+  "enunciado": "Figura com as etapas de um salto com vara: I, o atleta corre com a vara; II, apoia a vara no chão; III, atinge certa altura; IV, cai num colchão.\n\nA pergunta: desprezando as forças dissipativas, para o salto atingir a maior altura possível, o que é necessário?",
+  "correta": "A energia do salto vem da **corrida** (etapa I): é **energia cinética**. Ao apoiar a vara, essa energia é guardada por um instante como energia elástica da vara envergada, que depois empurra o atleta para cima. Para chegar à maior altura, toda a energia cinética inicial deve virar **energia potencial gravitacional** no ponto mais alto, que é a **etapa III**. Resposta **C**.",
+  "distratores": {
+   "A": "Na etapa IV o atleta cai no colchão; a altura máxima é na etapa III. E o que se quer no topo é energia potencial gravitacional, não elástica.",
+   "B": "A energia cinética é máxima na corrida (etapa I), e o ponto mais alto é a etapa III, não a IV.",
+   "D": "Na etapa II o atleta está no chão, sem energia potencial gravitacional significativa.",
+   "E": "Na etapa I o atleta corre no chão: sua energia é cinética, não potencial gravitacional."
+  },
+  "dica": "Em qual etapa o atleta tem mais velocidade? Em qual ele está mais alto? A energia deve passar de uma para a outra.",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 86 da prova azul do 1º dia do ENEM 2011 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2011/primeiro-dia/uma-das-modalidades-presentes-nas-olimpiadas-e-o-salto-com-vara-etapas-de-um-dos-saltos-de-um/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Física",
+    "conteudo": "Energia, trabalho e potência",
+    "topico": "Conservação de energia mecânica e dissipação de energia",
+    "subtopico": "Salto com vara e conservação de energia"
+   },
+   {
+    "disciplina": "Física",
+    "conteudo": "Energia, trabalho e potência",
+    "topico": "Conceito de energia potencial e de energia cinética",
+    "subtopico": "Energia cinética e potencial gravitacional"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** relacionar as etapas do salto com vara à conversão de energia cinética em potencial gravitacional.\n\n**O que facilita:** a figura identifica claramente a corrida e o ponto mais alto.\n\n**O que dificulta:** as alternativas misturam tipos de energia e etapas, e a energia elástica da vara pode confundir.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\nNota ao professor: a resposta é uma idealização. No ponto mais alto, o atleta ainda tem alguma velocidade horizontal para passar o sarrafo, e parte da energia vem do trabalho muscular durante o salto. Vale comentar esses limites do modelo.\n\n**Dados do INEP:** habilidade H20 de Ciências da Natureza (caracterizar causas ou efeitos dos movimentos de partículas, substâncias, objetos ou corpos celestes).\n\n**Habilidade na questão:** A H20 pede caracterizar causas ou efeitos dos movimentos de objetos ou corpos; aqui o passo decisivo é explicar a altura do salto pela conversão da energia cinética da corrida em energia potencial gravitacional.",
+   "em_sala": "Peça que os alunos calculem a altura máxima teórica para um atleta que corre a 10 m/s (v²/2g) e comparem com o recorde mundial do salto com vara.",
+   "atualidades": "No salto com vara, a velocidade da corrida é um dos fatores mais importantes para a altura alcançada.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 86 da prova azul do 1º dia do ENEM 2011 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2011/primeiro-dia/uma-das-modalidades-presentes-nas-olimpiadas-e-o-salto-com-vara-etapas-de-um-dos-saltos-de-um/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2011/primeiro-dia/uma-das-modalidades-presentes-nas-olimpiadas-e-o-salto-com-vara-etapas-de-um-dos-saltos-de-um/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2011/primeiro-dia"
+  ]
+ },
+ "87": {
+  "enunciado": "Poema \"Os bichinhos e o homem\", de Vinicius de Moraes (*A arca de Noé*), musicado com Toquinho: chama de \"irmãos\" e \"irmãs\" a mosca, o mosquito, o besouro, a barata, a borboleta e o grilo.\n\nA pergunta: respeitando a liberdade poética, qual unidade taxonômica expressa a afinidade entre nós e esses animais? A) o filo. B) o reino. C) a classe. D) a família. E) a espécie.",
+  "correta": "Todos os bichos do poema são **insetos** (filo dos artrópodes). Os seres humanos são **cordados** (filo Chordata), mamíferos. O primeiro nível de classificação que compartilhamos com eles é o **reino** Animalia. Resposta **B**.",
+  "distratores": {
+   "A": "Os insetos são do filo Arthropoda, e nós, do filo Chordata.",
+   "C": "Os insetos são da classe Insecta, e nós, da classe Mammalia.",
+   "D": "Família é um nível ainda mais restrito; não temos família em comum com insetos.",
+   "E": "Cada animal citado é de uma espécie diferente; a espécie humana é *Homo sapiens*."
+  },
+  "dica": "De cima para baixo: reino, filo, classe, ordem, família, gênero, espécie. Até onde humanos e insetos ficam juntos?",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 87 da prova azul do 1º dia do ENEM 2011 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2011/primeiro-dia/os-bichinhos-e-o-homem-arca-de-noe/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Identidade dos seres vivos",
+    "topico": "Sistemática e as grandes linhas da evolução dos seres vivos",
+    "subtopico": "Níveis taxonômicos: humanos e insetos"
+   },
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Identidade dos seres vivos",
+    "topico": "Níveis de organização dos seres vivos",
+    "subtopico": "Reino Animalia"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** identificar o reino como o nível taxonômico comum a humanos e insetos.\n\n**O que facilita:** o poema é leve e todos os animais citados são insetos conhecidos.\n\n**O que dificulta:** quem não sabe que humanos e insetos são de filos diferentes pode marcar A.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H16 de Ciências da Natureza (compreender o papel da evolução na produção de padrões, processos biológicos ou na organização taxonômica dos seres vivos).\n\n**Habilidade na questão:** A H16 pede compreender o papel da evolução na organização taxonômica dos seres vivos; aqui o passo decisivo é localizar humanos e insetos na classificação e ver que só compartilham o reino.",
+   "em_sala": "Peça que os alunos montem a classificação completa (do reino à espécie) do ser humano e de um inseto e marquem até onde elas coincidem.",
+   "atualidades": "Os insetos são o grupo de animais com o maior número de espécies descritas.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 87 da prova azul do 1º dia do ENEM 2011 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2011/primeiro-dia/os-bichinhos-e-o-homem-arca-de-noe/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2011/primeiro-dia/os-bichinhos-e-o-homem-arca-de-noe/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2011/primeiro-dia"
+  ]
+ },
+ "88": {
+  "enunciado": "Texto da revista *Ciência Hoje* (2005): certas algas absorvem rapidamente compostos inorgânicos da água e os acumulam durante o crescimento. Por isso pensou-se em usá-las como **biofiltros**, removendo nitrogênio e fósforo de resíduos orgânicos e metais pesados de rejeitos industriais. No **cultivo integrado**, animais e algas crescem juntos, com maior equilíbrio ecológico.\n\nA pergunta: por que o cultivo integrado favorece um ecossistema mais equilibrado?",
+  "correta": "Os animais liberam **resíduos nitrogenados** (excretas como amônia), que poluiriam a água. As algas usam esses compostos como **nutrientes** para crescer. Ao fazer **fotossíntese**, produzem compostos orgânicos e **liberam oxigênio**, que os animais usam na respiração. Um aproveita o que o outro descarta. Resposta **D**.",
+  "distratores": {
+   "A": "Os animais não eliminam metais pesados para as algas; os metais vêm de rejeitos industriais.",
+   "B": "As algas não transformam excretas nitrogenados em gás carbônico; elas usam o nitrogênio para crescer.",
+   "C": "Na fotossíntese, as algas consomem gás carbônico e liberam oxigênio, e não o contrário.",
+   "E": "As algas fazem fotossíntese, e não quimiossíntese; a quimiossíntese é feita por algumas bactérias."
+  },
+  "dica": "O que as algas aproveitam dos animais? E o que elas devolvem ao fazer fotossíntese?",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 88 da prova azul do 1º dia do ENEM 2011 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2011/primeiro-dia/certas-especies-de-algas-sao-capazes-de-absorver-rapidamente-compostos-inorganicos/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Moléculas, células e tecidos",
+    "topico": "Metabolismo energético: fotossíntese e respiração",
+    "subtopico": "Algas, fotossíntese e oxigênio"
+   },
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Ecologia e ciências ambientais",
+    "topico": "Tecnologias ambientais",
+    "subtopico": "Biofiltros e cultivo integrado"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** explicar o equilíbrio do cultivo integrado pela troca de resíduos nitrogenados e oxigênio entre animais e algas.\n\n**O que facilita:** a fotossíntese é um conteúdo muito trabalhado.\n\n**O que dificulta:** C e E trocam detalhes da fotossíntese (gás liberado, tipo de processo), e o aluno precisa conferir cada palavra.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H29 de Ciências da Natureza (interpretar experimentos ou técnicas que utilizam seres vivos, analisando implicações para o ambiente, a saúde, a produção de alimentos, matérias primas ou produtos industriais).\n\n**Habilidade na questão:** A H29 pede interpretar experimentos ou técnicas que utilizam seres vivos, analisando implicações para o ambiente e a produção; aqui o passo decisivo é entender que, no cultivo integrado, os resíduos dos animais viram nutriente para as algas, que devolvem oxigênio.",
+   "em_sala": "Peça que os alunos desenhem um esquema do cultivo integrado com setas indicando o que passa dos animais para as algas e das algas para os animais.",
+   "atualidades": "Sistemas que integram criação de peixes e cultivo de plantas, chamados aquaponia, aplicam a mesma ideia.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 88 da prova azul do 1º dia do ENEM 2011 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2011/primeiro-dia/certas-especies-de-algas-sao-capazes-de-absorver-rapidamente-compostos-inorganicos/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2011/primeiro-dia/certas-especies-de-algas-sao-capazes-de-absorver-rapidamente-compostos-inorganicos/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2011/primeiro-dia"
+  ]
+ },
+ "89": {
+  "enunciado": "Nas estações chuvosas aumentam no Brasil as campanhas contra a dengue, para reduzir a proliferação do mosquito *Aedes aegypti*, transmissor do vírus.\n\nA pergunta: que proposta preventiva diminuiria a reprodução do mosquito? A) telas em portas e janelas, porque o mosquito precisa de ambientes fechados para se reproduzir. B) trocar casas de barro por alvenaria, porque o mosquito se reproduz nas paredes de barro. C) remover recipientes que acumulem água, porque as larvas se desenvolvem nesse meio. D) higienizar alimentos, porque as larvas se desenvolvem neles. E) instalar filtros de água, porque o mosquito se reproduz em água contaminada.",
+  "correta": "A fêmea do *Aedes aegypti* põe os ovos perto da superfície de **água parada**, de preferência limpa, em pneus, vasos de plantas, garrafas e calhas. As larvas se desenvolvem nessa água. Eliminar os **recipientes que acumulam água** interrompe o ciclo do mosquito. Resposta **C**.",
+  "distratores": {
+   "A": "Telas protegem contra picadas, mas não impedem a reprodução, que ocorre na água parada.",
+   "B": "Casas de barro estão associadas ao barbeiro, transmissor da doença de Chagas, e não ao mosquito da dengue.",
+   "D": "As larvas do *Aedes* se desenvolvem na água, e não em alimentos.",
+   "E": "O *Aedes* prefere água parada e limpa; filtrar a água de beber não elimina os criadouros."
+  },
+  "dica": "Onde ficam as larvas do mosquito da dengue? O que as campanhas pedem para fazer com vasos e pneus?",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 89 da prova azul do 1º dia do ENEM 2011 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2011/primeiro-dia/durante-estacoes-chuvosas-aumentam-no-brasil-campanhas-de-prevencao-dengue/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Qualidade de vida das populações humanas",
+    "topico": "Principais doenças que afetam a população brasileira: caracterização, prevenção e profilaxia",
+    "subtopico": "Dengue e controle do Aedes aegypti"
+   },
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Ecologia e ciências ambientais",
+    "topico": "Noções de saneamento básico",
+    "subtopico": "Criadouros de mosquitos e água parada"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** identificar a eliminação de água parada como medida contra a reprodução do Aedes aegypti.\n\n**O que facilita:** as campanhas contra a dengue são muito conhecidas.\n\n**O que dificulta:** B mistura a dengue com a doença de Chagas, e E atrai quem pensa que o mosquito prefere água suja.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H30 de Ciências da Natureza (avaliar propostas de alcance individual ou coletivo, identificando aquelas que visam à preservação e a implementação da saúde individual, coletiva ou do ambiente).\n\n**Habilidade na questão:** A H30 pede avaliar propostas de alcance individual ou coletivo que visam à preservação da saúde; aqui o passo decisivo é escolher a medida que interrompe o ciclo de vida do mosquito, eliminando os criadouros.",
+   "em_sala": "Peça que os alunos façam uma vistoria em casa ou na escola, listando os possíveis criadouros encontrados e o que fazer com cada um.",
+   "atualidades": "O *Aedes aegypti* também transmite os vírus da zika e da chikungunya.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 89 da prova azul do 1º dia do ENEM 2011 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2011/primeiro-dia/durante-estacoes-chuvosas-aumentam-no-brasil-campanhas-de-prevencao-dengue/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2011/primeiro-dia/durante-estacoes-chuvosas-aumentam-no-brasil-campanhas-de-prevencao-dengue/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2011/primeiro-dia"
+  ]
+ },
+ "90": {
+  "enunciado": "Tirinha: duas vacas conversam. Uma diz: \"Colocaram a culpa do aquecimento global nas vacas.\" A outra pergunta: \"E o que faremos?\" Depois de uma pausa, a primeira responde: \"Culparemos as galinhas.\" Texto: segundo o relatório \"A grande sombra da pecuária\", da FAO (agência da ONU para agricultura e alimentação), o gado responde por cerca de 18% do aquecimento global, mais que o setor de transportes.\n\nA pergunta: a criação de gado em larga escala contribui para o aquecimento global emitindo o quê? A) metano, na digestão. B) óxido nitroso, na ruminação. C) clorofluorcarbono, no transporte da carne. D) óxido nitroso, na respiração. E) dióxido de enxofre, no consumo de pastagens.",
+  "correta": "Os bovinos são **ruminantes**. No seu estômago, microrganismos digerem a celulose do capim sem oxigênio e produzem **metano (CH₄)**, eliminado principalmente pelo arroto. O metano é um gás de efeito estufa bem mais potente que o CO₂. Resposta **A**.",
+  "distratores": {
+   "B": "A ruminação libera metano, e não óxido nitroso; o óxido nitroso da pecuária vem do esterco e da urina no solo.",
+   "C": "O transporte da carne queima combustíveis e emite CO₂; o clorofluorcarbono (CFC) está ligado à camada de ozônio e não vem do transporte.",
+   "D": "A respiração libera gás carbônico, e não óxido nitroso.",
+   "E": "Comer pasto não libera dióxido de enxofre; esse gás vem sobretudo da queima de combustíveis fósseis."
+  },
+  "dica": "Que gás de efeito estufa é produzido no estômago dos bois quando eles digerem o capim?",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 90 da prova azul do 1º dia do ENEM 2011 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2011/primeiro-dia/de-acordo-com-o-relatorio-grande-sombra-da-pecuaria/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Ecologia e ciências ambientais",
+    "topico": "Problemas ambientais: mudanças climáticas, efeito estufa; desmatamento; erosão; poluição da água, do solo e do ar",
+    "subtopico": "Pecuária, metano e efeito estufa"
+   },
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Identidade dos seres vivos",
+    "topico": "Embriologia, anatomia e fisiologia humana",
+    "subtopico": "Digestão de ruminantes e microrganismos"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** identificar o metano da digestão dos ruminantes como contribuição da pecuária ao aquecimento global.\n\n**O que facilita:** a tirinha e o texto chamam a atenção para o gado, e o metano dos bois é um tema muito divulgado.\n\n**O que dificulta:** B usa um gás de efeito estufa real ligado à pecuária, mas associado ao processo errado.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H10 de Ciências da Natureza (analisar perturbações ambientais, identificando fontes, transporte e(ou) destino dos poluentes ou prevendo efeitos em sistemas naturais, produtivos ou sociais).\n\n**Habilidade na questão:** A H10 pede analisar perturbações ambientais, identificando fontes, transporte e destino dos poluentes; aqui o passo decisivo é identificar a digestão dos ruminantes como a fonte do metano emitido pela pecuária.",
+   "em_sala": "Peça que os alunos pesquisem e comparem as emissões de gases de efeito estufa do Brasil por setor (energia, agropecuária, mudança no uso da terra) e discutam o peso da pecuária.",
+   "atualidades": "No Brasil, a agropecuária é uma das maiores fontes de emissão de metano, em boa parte pela digestão do rebanho bovino.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 90 da prova azul do 1º dia do ENEM 2011 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2011/primeiro-dia/de-acordo-com-o-relatorio-grande-sombra-da-pecuaria/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2011/primeiro-dia/de-acordo-com-o-relatorio-grande-sombra-da-pecuaria/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2011/primeiro-dia"
+  ]
  }
 }

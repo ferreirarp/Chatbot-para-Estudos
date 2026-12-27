@@ -454,8 +454,31 @@
   chumbo; ricina; captadores piezoelétricos; controle biológico da broca da cana; glicerina do biodiesel; caiação
   desaconselhada; fios de chuveiro 220 V): conferir na revisão. Verificador: 5986 fichas, 0 erro. Manutenção: 586 antes
   e depois. **60 de 90.**
-- **Próximo lote exato:** 2011 regular D1, lote 7 (Q61-70, Natureza), arquivo
-  `scripts/fichas_enem/r2011reg_D1_lote07_Q061_070.py` (modelo: lote 6; finais em `docs/status/listas/descomplica_2011_D1.txt`).
+- **2011 regular D1, lote 7 (Q61-70), feito em 27/12:** `scripts/fichas_enem/r2011reg_D1_lote07_Q061_070.py`. As 10
+  páginas do Descomplica abertas num lote do firecrawl (10 créditos, export jsonl); em todas, número e letra iguais ao
+  gabarito (C B E A E C E D E D). **Q70 (para a revisão):** a resolução diz que só 1, 3 e 7 fecham o circuito, sem
+  explicar figura por figura por que 2, 4, 5 e 6 não fecham (a figura é pequena; conferir na imagem). Atualidades de
+  conhecimento geral, sem busca (PCR; algas em reservatórios; espectrofotômetro; malária na Amazônia Legal; epigenética;
+  rendimento de motor elétrico; Prodes e Deter do INPE; insulina por microrganismos; vacina da gripe no SUS; LEDs em
+  lanternas): conferir na revisão. Verificador: 5996 fichas, 0 erro. Manutenção: 586 antes e depois. **70 de 90.**
+- **2011 regular D1, lote 8 (Q71-80), feito em 27/12:** `scripts/fichas_enem/r2011reg_D1_lote08_Q071_080.py`. As 10
+  páginas do Descomplica abertas num lote do firecrawl (10 créditos, export jsonl); em todas, número e letra iguais ao
+  gabarito (A A B D B E D B B D). Q73: nota ao professor (1,2 g/cm³ é alto para água de lago; números escolhidos para a
+  conta). Um tópico da Q75 escrito com nome incompleto deu 1 erro no verificador; corrigido no script e rodado de novo.
+  Atualidades de conhecimento geral, sem busca (etanol de segunda geração no Brasil; ligação peptídica; densímetro de
+  posto; ultrassom; flúor; borboletas e plantas hospedeiras; tempo de reação no trânsito; normas de volume de descarga;
+  Lei 12.305/2010 e fim dos lixões; crescimento de eólica e solar): conferir na revisão. Verificador: 6006 fichas,
+  0 erro. Manutenção: 586 antes e depois. **80 de 90.**
+- **2011 regular D1, lote 9 (Q81-90), feito em 27/12:** `scripts/fichas_enem/r2011reg_D1_lote09_Q081_090.py`. As 10
+  páginas do Descomplica abertas num lote do firecrawl (10 créditos, export jsonl); 9 iguais ao gabarito. **Q81:** o
+  Descomplica marca B (2,0 × 10⁻³ mol, que são os mols de H₂O₂); a conta pela proporção 5 : 2 dá 8,0 × 10⁻⁴ mol, letra D
+  do gabarito oficial, mantida (explicado em comentário no script e em nota ao professor). Q86: nota ao professor sobre
+  a idealização do salto com vara. Atualidades de conhecimento geral, sem busca ("volumes" da água oxigenada;
+  bioluminescência; nitrato em águas subterrâneas; difração atrás da porta; Lei 12.305/2010; velocidade no salto com
+  vara; número de espécies de insetos; aquaponia; Aedes e zika/chikungunya; metano da pecuária brasileira): conferir na
+  revisão. Verificador: 6016 fichas, 0 erro. Manutenção: 586 antes e depois. **90 de 90: prova 2011 regular D1
+  concluída.**
+- **Próximo passo:** preparar a próxima prova (Roberta escolhe; pedir "Preparar próxima prova").
 - **Questões com dúvida (2013 reaplicação D1):**
   - Q59: a página do Descomplica diz B no texto e 288/A no dado estruturado; a conta refeita dá B (gabarito).
   - Q79: página de resolução não achada em duas buscas; ficha sem link de resolução, resposta refeita (E).
