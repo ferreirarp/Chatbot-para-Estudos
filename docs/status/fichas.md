@@ -597,10 +597,22 @@
   transgênicos (4); CLT em 1º/5/1943 (5); linha de montagem de Ford, 1913 (6); cabos submarinos (7); fundação do MST
   em 1984, Cascavel (8); atlas SOS Mata Atlântica/INPE (9); Prodes e Deter do INPE (10). Verificador: 6121 fichas,
   0 erro. Manutenção: 585 antes e depois.
-- **Próximo lote exato:** 2011 2ª aplicação D1, lote 2 (Q11-20), arquivo
-  `scripts/fichas_enem/r2011rea_D1_lote02_Q011_020.py` (modelo: `r2011rea_D1_lote01_Q001_010.py`; finais em
-  `docs/status/listas/descomplica_2011rea_D1.txt`). Firecrawl sem créditos até a renovação diária (~14 h depois de
-  27/12 21h UTC); sem ele, usar WebSearch ou `sem_letra=True` com resposta refeita por dois caminhos.
+- **2011 2ª aplicação D1, lote 2 (Q11-19), feito (27/12); Q20 pendente:** `scripts/fichas_enem/r2011rea_D1_lote02_Q011_020.py`.
+  Firecrawl sem créditos; WebSearch (2 buscas) mostrou os títulos das páginas do Descomplica (Q11, Q15, Q20), mas a
+  letra só em resumo automático. Todas as 9 com `sem_letra=True` e resposta refeita por dois caminhos (gabaritos D B E
+  C B C C C A). Atualidades de conhecimento geral, não buscadas (conferir): cidades-esponja (11); cana e etanol (12);
+  lugares de memória (13); CF 1988 e povos indígenas (14); voto obrigatório e facultativo desde 1988 (15); Nassau em
+  Recife 1637-1644 (16); Mercator nos mapas da internet (17); "lei para inglês ver" e Eusébio de Queirós 1850 (18); AI-5
+  revogado no fim de 1978 (19). Verificador: 6130 fichas, 0 erro. Manutenção: 585 antes e depois.
+- **Q20 (luditas, Nottingham 1811), esperando a Roberta:** gabarito oficial **C** ("conquista de direitos trabalhistas
+  pela atuação combativa dos sindicatos"); Descomplica e Plataforma Assaad dão C (resumo do WebSearch, 27/12). Mas o
+  texto de Thompson descreve a destruição de máquinas (D), e em 1811 as associações de trabalhadores eram proibidas na
+  Inglaterra (Combination Acts, até 1824; conhecimento geral, conferir). Opções: ficha com C explicando a leitura do
+  gabarito; ou pedido à correção para avaliar troca/descarte (como na Q163 de 2011 D2).
+- **Próximo lote exato:** 2011 2ª aplicação D1, lote 3 (Q21-30), arquivo
+  `scripts/fichas_enem/r2011rea_D1_lote03_Q021_030.py` (modelo: `r2011rea_D1_lote02_Q011_020.py`; finais em
+  `docs/status/listas/descomplica_2011rea_D1.txt`). Firecrawl sem créditos até a renovação diária; sem ele, WebSearch
+  ou `sem_letra=True`.
 - **Questões com dúvida (2013 reaplicação D1):**
   - Q59: a página do Descomplica diz B no texto e 288/A no dado estruturado; a conta refeita dá B (gabarito).
   - Q79: página de resolução não achada em duas buscas; ficha sem link de resolução, resposta refeita (E).
