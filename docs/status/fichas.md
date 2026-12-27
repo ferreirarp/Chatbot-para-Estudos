@@ -510,8 +510,21 @@
   (106); Niemeyer, Pritzker 1988 e morte em 2012 aos 104 anos (107); judô olímpico desde 1964 e caratê em Tóquio 2020
   (108); Estatuto da Pessoa Idosa, Lei 10.741/2003 (109); "A Fonte", de Duchamp, 1917 (110). Verificador: 6041 fichas,
   0 erro. Manutenção: 585 antes e depois.
-- **Próximo lote exato:** 2011 regular D2, lote 3 (Q111-120), arquivo `scripts/fichas_enem/r2011reg_D2_lote03_Q111_120.py`
-  (modelo: `r2011reg_D2_lote02_Q101_110.py`; finais em `docs/status/listas/descomplica_2011_D2.txt`).
+- **2011 regular D2, lote 3 (Q111-120), feito (27/12):** `scripts/fichas_enem/r2011reg_D2_lote03_Q111_120.py`.
+  Descomplica (10 páginas, 10 créditos): letras iguais ao gabarito nas 10 (A C B A D E C C E A); a página da 120 só
+  tem a letra, sem comentário. **Para a Roberta decidir (Q118):** o banco e o Descomplica creditam o poema "Guardar" a
+  "MACHADO, G." (mesma referência da Q116, de Gilka Machado). Pelo meu conhecimento geral, sem busca, o poema é de
+  Antonio Cicero; se for erro de extração ou da própria prova, cabe à correção conferir no PDF. A ficha não afirma
+  autoria: o resumo diz "a referência da prova o atribui a 'MACHADO, G.'" e há nota ao professor sugerindo confirmar.
+  Outros pontos: Q119 (a palavra "pacífica" da resposta é inferência de "lado a lado"; a ficha lembra a violência da
+  colonização); Q114 (vocabulário técnico de artes nas alternativas). Atualidades de conhecimento geral, não buscadas
+  (conferir): Rolando Boldrin morreu em 2022 (111); Serra da Capivara patrimônio em 1991 e Lei 12.408/2011 sobre
+  grafite (112); Censo 2010, mais de 80% urbano (113); "Guernica" no Reina Sofia desde 1992 (114); milhões de
+  analfabetos segundo o IBGE (115); Gilka Machado pioneira da poesia erótica feminina (116); fado patrimônio da Unesco
+  em 2011 (117); slams (118); 274 línguas indígenas no Censo 2010 (119); "Pra não dizer que não falei das flores",
+  1968 (120). Verificador: 6051 fichas, 0 erro. Manutenção: 585 antes e depois.
+- **Próximo lote exato:** 2011 regular D2, lote 4 (Q121-130), arquivo `scripts/fichas_enem/r2011reg_D2_lote04_Q121_130.py`
+  (modelo: `r2011reg_D2_lote03_Q111_120.py`; finais em `docs/status/listas/descomplica_2011_D2.txt`).
 - **Questões com dúvida (2013 reaplicação D1):**
   - Q59: a página do Descomplica diz B no texto e 288/A no dado estruturado; a conta refeita dá B (gabarito).
   - Q79: página de resolução não achada em duas buscas; ficha sem link de resolução, resposta refeita (E).
