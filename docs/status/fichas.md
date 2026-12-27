@@ -584,7 +584,15 @@
   na vertical (178); planos de telefonia (179); ponto de equilíbrio (180). Verificador: 6111 fichas, 0 erro.
   Manutenção: 585 antes e depois. **2011 regular D2 completa (95 fichas no arquivo, contando as duas línguas
   estrangeiras).**
-- **Próximo lote exato:** nenhum definido; escolher com a Roberta a próxima prova ("Preparar próxima prova").
+- **2011 2ª aplicação D1 (caderno 3), preparada (27/12):** índice do Descomplica achado na busca e aberto (formato
+  links; 3 créditos); lista `docs/status/listas/descomplica_2011rea_D1.txt` casada 90 de 90 pelo texto do banco;
+  arquivo comum `scripts/fichas_enem/r2011rea_D1_comum.py` (cópia adaptada de `r2011reg_D1_comum.py`; testado:
+  lê as 90 questões e a habilidade do banco). Créditos do Firecrawl: o aviso da busca diz que estão acabando
+  (os diários renovam em cerca de 14 h).
+- **Próximo lote exato:** 2011 2ª aplicação D1, lote 1 (Q1-10, Ciências Humanas), arquivo
+  `scripts/fichas_enem/r2011rea_D1_lote01_Q01_10.py` (modelo: `r2011reg_D1_lote01_*.py`; comum
+  `r2011rea_D1_comum.py`; finais em `docs/status/listas/descomplica_2011rea_D1.txt`). Na D2 desta prova, lembrar
+  a Q163 (gabarito trocado para D; ver "Ordem depois de 2014").
 - **Questões com dúvida (2013 reaplicação D1):**
   - Q59: a página do Descomplica diz B no texto e 288/A no dado estruturado; a conta refeita dá B (gabarito).
   - Q79: página de resolução não achada em duas buscas; ficha sem link de resolução, resposta refeita (E).
