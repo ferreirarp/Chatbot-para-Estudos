@@ -410,8 +410,15 @@
   2 créditos) e aberto no firecrawl (1 crédito); links em `docs/status/listas/descomplica_2011_D1.txt`, na ordem
   das questões (conferido 90 de 90 pelas palavras do endereço contra o texto do banco). PDF do INEP ainda não
   baixado (não há `.cache/enem/2011/`); o banco já tem texto e figuras. Nenhuma ficha ainda.
-- **Próximo lote exato:** 2011 regular D1, lote 1 (Q1-10), arquivo `scripts/fichas_enem/r2011reg_D1_lote01_Q001_010.py`
-  (modelo: `r2012reg_D1_lote01_Q001_010.py`; imports de `r2011reg_D1_comum`).
+- **2011 regular D1, lote 1 (Q1-10), feito em 27/12:** `scripts/fichas_enem/r2011reg_D1_lote01_Q001_010.py`. As 10
+  páginas do Descomplica abertas num lote do firecrawl (10 créditos, export jsonl); em todas, número da questão e
+  letra iguais ao gabarito (E D E B C E A E D B). Atualidades de conhecimento geral, sem busca (notícias falsas nas
+  redes; Lei Anticorrupção 12.846/2013; renúncia de Collor em dez. 1992 e perda dos direitos políticos por 8 anos;
+  Prodes e Deter do Inpe; Matopiba; latossolo; mistura obrigatória de biodiesel; deslizamentos da serra fluminense em
+  jan. 2011; telhados verdes; OMS e mortes por poluição do ar): conferir na revisão. Verificador: 5936 fichas, 0 erro.
+  Manutenção: 586 antes e depois. **10 de 90.**
+- **Próximo lote exato:** 2011 regular D1, lote 2 (Q11-20), arquivo `scripts/fichas_enem/r2011reg_D1_lote02_Q011_020.py`
+  (modelo: lote 1; finais em `docs/status/listas/descomplica_2011_D1.txt`).
 - **Questões com dúvida (2013 reaplicação D1):**
   - Q59: a página do Descomplica diz B no texto e 288/A no dado estruturado; a conta refeita dá B (gabarito).
   - Q79: página de resolução não achada em duas buscas; ficha sem link de resolução, resposta refeita (E).
