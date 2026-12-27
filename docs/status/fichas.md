@@ -454,8 +454,15 @@
   chumbo; ricina; captadores piezoelétricos; controle biológico da broca da cana; glicerina do biodiesel; caiação
   desaconselhada; fios de chuveiro 220 V): conferir na revisão. Verificador: 5986 fichas, 0 erro. Manutenção: 586 antes
   e depois. **60 de 90.**
-- **Próximo lote exato:** 2011 regular D1, lote 7 (Q61-70, Natureza), arquivo
-  `scripts/fichas_enem/r2011reg_D1_lote07_Q061_070.py` (modelo: lote 6; finais em `docs/status/listas/descomplica_2011_D1.txt`).
+- **2011 regular D1, lote 7 (Q61-70), feito em 27/12:** `scripts/fichas_enem/r2011reg_D1_lote07_Q061_070.py`. As 10
+  páginas do Descomplica abertas num lote do firecrawl (10 créditos, export jsonl); em todas, número e letra iguais ao
+  gabarito (C B E A E C E D E D). **Q70 (para a revisão):** a resolução diz que só 1, 3 e 7 fecham o circuito, sem
+  explicar figura por figura por que 2, 4, 5 e 6 não fecham (a figura é pequena; conferir na imagem). Atualidades de
+  conhecimento geral, sem busca (PCR; algas em reservatórios; espectrofotômetro; malária na Amazônia Legal; epigenética;
+  rendimento de motor elétrico; Prodes e Deter do INPE; insulina por microrganismos; vacina da gripe no SUS; LEDs em
+  lanternas): conferir na revisão. Verificador: 5996 fichas, 0 erro. Manutenção: 586 antes e depois. **70 de 90.**
+- **Próximo lote exato:** 2011 regular D1, lote 8 (Q71-80, Natureza), arquivo
+  `scripts/fichas_enem/r2011reg_D1_lote08_Q071_080.py` (modelo: lote 7; finais em `docs/status/listas/descomplica_2011_D1.txt`).
 - **Questões com dúvida (2013 reaplicação D1):**
   - Q59: a página do Descomplica diz B no texto e 288/A no dado estruturado; a conta refeita dá B (gabarito).
   - Q79: página de resolução não achada em duas buscas; ficha sem link de resolução, resposta refeita (E).
