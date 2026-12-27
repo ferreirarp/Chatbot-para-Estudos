@@ -486,9 +486,21 @@
   `docs/status/listas/descomplica_2011_D2.txt`, casados 95 de 95 pelas palavras do endereço contra o texto do banco
   (o 96º link do índice é a proposta de redação, deixado de fora). Nenhuma ficha ainda. Verificador: 6016 fichas,
   0 erro. Manutenção: 586.
-- **Próximo lote exato:** 2011 regular D2, lote 1 (Q91-100: Q91-95 em inglês e em espanhol mais Q96-100, 15 fichas),
-  arquivo `scripts/fichas_enem/r2011reg_D2_lote01_Q091_100.py` (modelo: `r2012reg_D2_lote01_Q091_100.py`; chaves
-  "91-ingles", "91-espanhol"; finais em `docs/status/listas/descomplica_2011_D2.txt`).
+- **2011 regular D2, lote 1 (Q91-100, 15 fichas), feito (27/12):** `scripts/fichas_enem/r2011reg_D2_lote01_Q091_100.py`.
+  Descomplica (15 páginas, 15 créditos): letras iguais ao gabarito nas 15 (inglês 91-95: E E D B D; espanhol 91-95:
+  D B D C A; 96-100: E D E C D). Para a revisão: Q96 (a resposta certa descreve dietas e musculação com fim estético;
+  a ficha diz que a questão pede o que o texto descreve, não o que é recomendado). No resumo da Q97 o infográfico foi
+  parafraseado ("favorece muito", "custa mais a surgir") para não usar palavras da lista proibida. Atualidades de
+  conhecimento geral, não buscadas (conferir): OMS e doenças cardiovasculares (91 inglês); Relatório Mundial da
+  Felicidade desde 2012 (93 inglês); "War" e o discurso de Haile Selassie na ONU em 1963, fim do apartheid nos anos 1990
+  (94 inglês); Garfield, Jim Davis, 1978 (95 inglês); Machu Picchu patrimônio desde 1983 e ingressos com horário
+  (91 espanhol); atualizações de software de marcapassos (92 espanhol); Brasília patrimônio desde 1987 (93 espanhol);
+  tango patrimônio imaterial em 2009 (94 espanhol); Lei 12.305/2010 (95 espanhol); Guia Alimentar de 2014 (96); Orkut
+  encerrado em 2014 e Twitter renomeado X em 2023 (97); Wikipédia de 2001 (98); música de Chico Buarque para "Morte e
+  Vida Severina" nos anos 1960 (99). Verificador: 6031 fichas, 0 erro. Manutenção: 585 antes e depois (o 586 anterior
+  caiu para 585 com o merge, antes deste lote).
+- **Próximo lote exato:** 2011 regular D2, lote 2 (Q101-110), arquivo `scripts/fichas_enem/r2011reg_D2_lote02_Q101_110.py`
+  (modelo: `r2011reg_D2_lote01_Q091_100.py`; finais em `docs/status/listas/descomplica_2011_D2.txt`).
 - **Questões com dúvida (2013 reaplicação D1):**
   - Q59: a página do Descomplica diz B no texto e 288/A no dado estruturado; a conta refeita dá B (gabarito).
   - Q79: página de resolução não achada em duas buscas; ficha sem link de resolução, resposta refeita (E).
