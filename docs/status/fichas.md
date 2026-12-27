@@ -590,7 +590,7 @@
   lê as 90 questões e a habilidade do banco). Créditos do Firecrawl: o aviso da busca diz que estão acabando
   (os diários renovam em cerca de 14 h).
 - **Próximo lote exato:** 2011 2ª aplicação D1, lote 1 (Q1-10, Ciências Humanas), arquivo
-  `scripts/fichas_enem/r2011rea_D1_lote01_Q01_10.py` (modelo: `r2011reg_D1_lote01_*.py`; comum
+  `scripts/fichas_enem/r2011rea_D1_lote01_Q001_010.py` (modelo: `r2011reg_D1_lote01_Q001_010.py`; comum
   `r2011rea_D1_comum.py`; finais em `docs/status/listas/descomplica_2011rea_D1.txt`). Na D2 desta prova, lembrar
   a Q163 (gabarito trocado para D; ver "Ordem depois de 2014").
 - **Questões com dúvida (2013 reaplicação D1):**
