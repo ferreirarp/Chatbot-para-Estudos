@@ -589,10 +589,18 @@
   arquivo comum `scripts/fichas_enem/r2011rea_D1_comum.py` (cópia adaptada de `r2011reg_D1_comum.py`; testado:
   lê as 90 questões e a habilidade do banco). Créditos do Firecrawl: o aviso da busca diz que estão acabando
   (os diários renovam em cerca de 14 h).
-- **Próximo lote exato:** 2011 2ª aplicação D1, lote 1 (Q1-10, Ciências Humanas), arquivo
-  `scripts/fichas_enem/r2011rea_D1_lote01_Q001_010.py` (modelo: `r2011reg_D1_lote01_Q001_010.py`; comum
-  `r2011rea_D1_comum.py`; finais em `docs/status/listas/descomplica_2011rea_D1.txt`). Na D2 desta prova, lembrar
-  a Q163 (gabarito trocado para D; ver "Ordem depois de 2014").
+- **2011 2ª aplicação D1, lote 1 (Q1-10), feito (27/12):** `scripts/fichas_enem/r2011rea_D1_lote01_Q001_010.py`.
+  Descomplica: Q1-9 abertas (9 créditos; título "Questão 0N da prova cinza do primeiro dia"), letras iguais ao
+  gabarito (A E C D E B B D D). Q10: créditos do Firecrawl acabaram; endereço do índice registrado com
+  `sem_letra=True`, resposta E refeita por dois caminhos. Atualidades de conhecimento geral, não buscadas (conferir):
+  Mariana 2015 e Brumadinho 2019 (1); sigla ESG (2); Belo Monte em operação desde 2016 (3); símbolo T dos
+  transgênicos (4); CLT em 1º/5/1943 (5); linha de montagem de Ford, 1913 (6); cabos submarinos (7); fundação do MST
+  em 1984, Cascavel (8); atlas SOS Mata Atlântica/INPE (9); Prodes e Deter do INPE (10). Verificador: 6121 fichas,
+  0 erro. Manutenção: 585 antes e depois.
+- **Próximo lote exato:** 2011 2ª aplicação D1, lote 2 (Q11-20), arquivo
+  `scripts/fichas_enem/r2011rea_D1_lote02_Q011_020.py` (modelo: `r2011rea_D1_lote01_Q001_010.py`; finais em
+  `docs/status/listas/descomplica_2011rea_D1.txt`). Firecrawl sem créditos até a renovação diária (~14 h depois de
+  27/12 21h UTC); sem ele, usar WebSearch ou `sem_letra=True` com resposta refeita por dois caminhos.
 - **Questões com dúvida (2013 reaplicação D1):**
   - Q59: a página do Descomplica diz B no texto e 288/A no dado estruturado; a conta refeita dá B (gabarito).
   - Q79: página de resolução não achada em duas buscas; ficha sem link de resolução, resposta refeita (E).
