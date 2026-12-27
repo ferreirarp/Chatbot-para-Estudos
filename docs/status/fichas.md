@@ -553,8 +553,18 @@
   (145); mapas do IBGE (146); chapéu cônico asiático (147); vulcão Eyjafjallajökull, abril de 2010 (148); OMS e IMC
   (149); distância e teorema de Pitágoras (150, fato matemático). Verificador: 6081 fichas, 0 erro. Manutenção: 585
   antes e depois.
-- **Próximo lote exato:** 2011 regular D2, lote 7 (Q151-160, Matemática), arquivo
-  `scripts/fichas_enem/r2011reg_D2_lote07_Q151_160.py` (modelo: `r2011reg_D2_lote06_Q141_150.py`; finais em
+- **2011 regular D2, lote 7 (Q151-160), feito (27/12):** `scripts/fichas_enem/r2011reg_D2_lote07_Q151_160.py`.
+  Descomplica (10 páginas, 10 créditos): letras iguais ao gabarito nas 10 (D E E C B C D B A C). Contas refeitas à
+  mão: 151 (360° ÷ 3), 153 (7,5 kg etc.), 154 (92 ÷ 5 = 18,4), 155 (BP = 2 000 m; 1 000√3), 156 (b = 872 005),
+  158 (0,4625 − 0,1673 ≈ 0,295), 159 (n = 10 km), 160 (0,76x = 3 800). **Para a revisão (Q157):** a conta exata do
+  CDB dá R$ 504,2048 e o gabarito (D) traz R$ 504,21; a ficha registra a diferença de um centavo por arredondamento.
+  Q151: a ficha descreve o bloco como polígono de "três braços iguais" (conferir na foto); Q152 descreve os cinco
+  gráficos das alternativas em texto. Atualidades de conhecimento geral, não buscadas (conferir): blocos intertravados
+  (151); venda por quilo (152); FAO, um terço dos alimentos perdido ou desperdiçado (153); OBMEP desde 2005 (154);
+  navegação por ângulos (155); Caged (156); regra da poupança desde 2012 (157); Tarifa Social de Energia (158);
+  Lei 14.133/2021 (159); Ibovespa (160). Verificador: 6091 fichas, 0 erro. Manutenção: 585 antes e depois.
+- **Próximo lote exato:** 2011 regular D2, lote 8 (Q161-170, Matemática), arquivo
+  `scripts/fichas_enem/r2011reg_D2_lote08_Q161_170.py` (modelo: `r2011reg_D2_lote07_Q151_160.py`; finais em
   `docs/status/listas/descomplica_2011_D2.txt`).
 - **Questões com dúvida (2013 reaplicação D1):**
   - Q59: a página do Descomplica diz B no texto e 288/A no dado estruturado; a conta refeita dá B (gabarito).
