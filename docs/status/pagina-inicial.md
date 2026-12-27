@@ -12,7 +12,7 @@ Arquivo: `inicio.html`. Criada em 26/12/2026. `index.html` é o chatbot antigo: 
 Não há outra interface em uso em `docs/`: o chatbot é antigo e a revisão por arquivo baixado foi substituída pela online.
 
 ## FALTA
-- **A Roberta clicar nos dois "Abrir"** da página, no computador e no celular (ver Testes).
+Nada pendente.
 
 ## Como atualizar
 1. `git pull`. Em `inicio.html`, procurar `LINKS DA PÁGINA`: a lista `INTERFACES` é o único lugar a editar (nome, frase, link).
@@ -28,6 +28,5 @@ Desfazer: `git revert` do commit e repetir o passo 2.
 - Playwright com o arquivo do repositório: 1280, 700, 390 (iPhone 13) e 320 px, e tema escuro em 1280. Sem erro de
   JavaScript e sem rolagem lateral; cada "Abrir" vai para o endereço certo, do Banco e da
   revisão (destino simulado; o da revisão testado em 1280 e 390 px).
-- **Não testado:** o clique dentro do claude.ai, que exige o login dela. A documentação dos artifacts diz que link comum
-  (`<a href>`) abre fora da página; não fala do caso de um artifact apontando para outro.
+- Dentro do claude.ai: a Roberta confirmou que os dois links abrem (não informou em qual aparelho).
 - Verificador: 586 pendências (nada do banco mudou nesta sessão).
