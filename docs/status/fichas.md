@@ -533,9 +533,18 @@
   no Rio e em Niterói e Cemaden criado em 2011 (126); selo frontal da Anvisa desde 2022 (127); Acordo Ortográfico
   obrigatório desde 2016 (128); "ele" como objeto na fala (129); usos da mandioca (130). Verificador: 6061 fichas,
   0 erro. Manutenção: 585 antes e depois.
-- **Próximo lote exato:** 2011 regular D2, lote 5 (Q131-140; Linguagens 131-135 e Matemática 136-140), arquivo
-  `scripts/fichas_enem/r2011reg_D2_lote05_Q131_140.py` (modelo: `r2011reg_D2_lote04_Q121_130.py`; para Matemática,
-  ver os lotes de Matemática de `r2012reg_D2_*`; finais em `docs/status/listas/descomplica_2011_D2.txt`).
+- **2011 regular D2, lote 5 (Q131-140), feito (27/12):** `scripts/fichas_enem/r2011reg_D2_lote05_Q131_140.py`.
+  Descomplica (10 páginas, 10 créditos): letras iguais ao gabarito nas 10 (B C E A E E E B A C). Contas de Matemática
+  refeitas à mão: 136 (excesso 0,001), 137 (log M0 = 27), 138 (2,3 m e 1,6 m), 139 (leitura 2 614), 140 (perímetro
+  180 e área 1 800). Para a revisão: Q139 (a ficha descreve a posição dos ponteiros a partir da imagem; conferir);
+  Q133 e Q134 usam o mesmo resumo da charge (constante `CHARGE`). Atualidades de conhecimento geral, não buscadas
+  (conferir): "ter" por "haver" na fala (131); Década Internacional das Línguas Indígenas 2022-2032 (132); NR-17
+  (133); tempo de tela, genérico (134); Twitter: 280 caracteres em 2017, nome X em 2023 (135); tolerâncias de peças
+  (136); terremoto de Tohoku, 2011, magnitude 9,0-9,1 (137); metro no SI (138); medidores digitais (139); quadrado
+  como retângulo de maior área (140, fato matemático). Verificador: 6071 fichas, 0 erro. Manutenção: 585 antes e depois.
+- **Próximo lote exato:** 2011 regular D2, lote 6 (Q141-150, Matemática), arquivo
+  `scripts/fichas_enem/r2011reg_D2_lote06_Q141_150.py` (modelo: `r2011reg_D2_lote05_Q131_140.py`; finais em
+  `docs/status/listas/descomplica_2011_D2.txt`).
 - **Questões com dúvida (2013 reaplicação D1):**
   - Q59: a página do Descomplica diz B no texto e 288/A no dado estruturado; a conta refeita dá B (gabarito).
   - Q79: página de resolução não achada em duas buscas; ficha sem link de resolução, resposta refeita (E).
