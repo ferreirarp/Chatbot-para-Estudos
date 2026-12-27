@@ -19912,5 +19912,29 @@
     },
     "atualizado": "2026-12-26",
     "nota": "corrigida na revisão humana"
+  },
+  "2013-regular-D1-CD1-Q020": {
+    "campos": {
+      "blocos": [
+        {
+          "tipo": "figura",
+          "imagem": "data/enem/2013/img/blocos/regular_D1_CD1_Q020_f1_ed.png",
+          "motivo": "figura"
+        },
+        {
+          "tipo": "texto",
+          "texto": "FORTUNA. Correio da Manhã, ano 65, n. 22 264, 2 nov. 1965.",
+          "corrido": true
+        },
+        {
+          "tipo": "texto",
+          "texto": "A imagem foi publicada no jornal Correio da Manhã, no dia de Finados de 1965. Sua relação com os direitos políticos existentes no período revela a",
+          "corrido": true
+        }
+      ],
+      "enunciado": "FORTUNA. Correio da Manhã, ano 65, n. 22 264, 2 nov. 1965.\n\nA imagem foi publicada no jornal Correio da Manhã, no dia de Finados de 1965. Sua relação com os direitos políticos existentes no período revela a"
+    },
+    "atualizado": "2026-12-27",
+    "nota": "A charge (siglas dos partidos e 'Finados') tinha virado texto; passou a ser imagem recortada do PDF, a pedido da Roberta."
   }
 }
