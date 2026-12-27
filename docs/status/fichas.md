@@ -402,7 +402,17 @@
 - **Pendente nesta prova (8 fichas, 4 pares trocados):** Q146/Q147 (pedido 8), Q157/Q158 (9), Q167/Q168 (10),
   Q179/Q180 (11), depois que a correção marcar "pronto". Arquivos `r2012rea_D2_lote06b_Q146_147.py`,
   `..._lote07b_Q157_158.py`, `..._lote08b_Q167_168.py`, `..._lote09b_Q179_180.py`.
-- **2012 completo** (regular D1 e D2, reaplicação D1; reaplicação D2 em 87 de 95, faltam os 4 pares acima).
+- **2012 reaplicação D2, 4 pares trocados (Q146/147, 157/158, 167/168, 179/180), feito em 27/12:**
+  `scripts/fichas_enem/r2012rea_D2_lote10_pares_trocados.py` (um arquivo só, no lugar dos 4 `lote0Nb` previstos).
+  Gabarito do banco depois dos pedidos 8-11 (D C D A D E D E), igual às contas e ao Descomplica (letras vistas em 26/12).
+  Figuras vistas (bola, dobradura, gráfico do cristalino, tabela do DataSenado, 5 gráficos da Q180). Cada ficha avisa
+  ao aluno a letra do gabarito oficial e traz nota ao professor. Habilidades: as do banco depois da troca. Atualidades
+  de conhecimento geral, sem busca (cigarras periódicas de 13 e 17 anos; conta de água em m³; perda de energia no
+  quique; pizzas; origami em painéis de satélite; presbiopia por volta dos 40; Lei 13.146/2015; ciclo de vida de
+  produto): conferir na revisão. **Verificador: 6138 fichas, 8 erros falsos** (lê a prova sem `edicoes.json` e cobra
+  as letras antigas; registrado em `problemas-front-back.md`, Back) e 8 avisos da regra 10 pelo mesmo motivo.
+  Manutenção: 585 antes e depois. **95 de 95.**
+- **2012 completo** (regular D1 e D2, reaplicação D1 e D2).
 - **2011 regular D1, preparado (26/12):** id `2011-regular-D1-CD1`, prova `2011_regular_D1_CD1` (caderno 1 azul; 90
   questões: Humanas Q1-45, Natureza Q46-90; habilidade do INEP no banco em todas). Comum:
   `scripts/fichas_enem/r2011reg_D1_comum.py` (cópia do `r2012reg_D1_comum.py` com ano, prova e chaves trocados; o
