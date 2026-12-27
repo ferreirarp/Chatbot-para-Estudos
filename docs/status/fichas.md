@@ -563,9 +563,18 @@
   (151); venda por quilo (152); FAO, um terço dos alimentos perdido ou desperdiçado (153); OBMEP desde 2005 (154);
   navegação por ângulos (155); Caged (156); regra da poupança desde 2012 (157); Tarifa Social de Energia (158);
   Lei 14.133/2021 (159); Ibovespa (160). Verificador: 6091 fichas, 0 erro. Manutenção: 585 antes e depois.
-- **Próximo lote exato:** 2011 regular D2, lote 8 (Q161-170, Matemática), arquivo
-  `scripts/fichas_enem/r2011reg_D2_lote08_Q161_170.py` (modelo: `r2011reg_D2_lote07_Q151_160.py`; finais em
-  `docs/status/listas/descomplica_2011_D2.txt`).
+- **2011 regular D2, lote 8 (Q161-170), feito (27/12):** `scripts/fichas_enem/r2011reg_D2_lote08_Q161_170.py`.
+  Descomplica (10 páginas, 10 créditos): letras iguais ao gabarito nas 10 (B D E D A D C C B C). Contas refeitas
+  (Q167-169 também em Python): 161 (25 hab/km²), 162 (42 000), 163 (3/4, sem o Centro), 164 (11,2), 166 (35 mil),
+  167 (120 mL, água 100 mL), 168 (5, 7 e 4 pares), 169 (27,3 e 29,1), 170 (22/200). Para a revisão: Q164 tem nota
+  ao professor (o enunciado diz "kW" para energia, que se mede em kWh); Q163 lê as temperaturas no gráfico (conferir).
+  Atualidades de conhecimento geral, não buscadas (conferir): caatinga, único bioma exclusivamente brasileiro (161);
+  Anac (162); ilhas de calor (163); consumo do chuveiro (164); volta de 400 m na raia 1 (165); SAMU 192 e sinais de
+  AVC (166); beija-flores polinizadores (167); sinuca e snooker (168); faixas de IMC da OMS (169); campanhas de
+  vacinação contra a gripe no SUS (170). Verificador: 6101 fichas, 0 erro. Manutenção: 585 antes e depois.
+- **Próximo lote exato:** 2011 regular D2, lote 9 (Q171-180, Matemática), arquivo
+  `scripts/fichas_enem/r2011reg_D2_lote09_Q171_180.py` (modelo: `r2011reg_D2_lote08_Q161_170.py`; finais em
+  `docs/status/listas/descomplica_2011_D2.txt`). É o último lote da prova.
 - **Questões com dúvida (2013 reaplicação D1):**
   - Q59: a página do Descomplica diz B no texto e 288/A no dado estruturado; a conta refeita dá B (gabarito).
   - Q79: página de resolução não achada em duas buscas; ficha sem link de resolução, resposta refeita (E).
