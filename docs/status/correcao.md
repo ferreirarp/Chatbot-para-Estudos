@@ -1,6 +1,11 @@
 # Situação: sessão correção (ENEM 2)
 
 ## RESUMO PARA RETOMAR (22/12/2026; ler antes de continuar)
+**27/12: 2020 digital conferida (185 questões, D1 CD1 e D2 CD7), consertada e reconferida; não liberada.** Gabarito
+185/185. As 48 com defeito ou quebra foram consertadas por script e reconferidas com o PDF. Lista:
+`docs/status/listas/correcao_2020_digital.md`. **Recomendação: pode liberar.**
+**Próximo passo exato:** pedir a decisão da Roberta sobre liberar; avisar que 132 questões de Matemática de outras provas
+mudam de nível de dificuldade ao liberar (a escala é calculada com todas as provas liberadas).
 **FEITO 22/12:** 2010 reconferido inteiro (4 cadernos; não liberado); 2016 2ª apl. conferida (D1+D2) e **liberada**
 (decisão da Roberta); pedidos 5 e 6 (2014 3ª apl. Q148 gab. E; Q052 "AlI₃"). Nada publicado. Verificador: 585.
 **RECONFERIDO 22/12 (depois da back):** gabarito em verde e as 10 questões da linha que virou figura (2010 e 2016 2ª
@@ -413,3 +418,14 @@ Sugestão à redação (não bloqueia): 2001, `descricao` do texto 1 — "pousa 
   questão vizinha nos 4 pares (ex.: H20 "gráfico cartesiano" está na Q167, a dobradura; H7 "figuras planas" na Q168, o
   gráfico), o que indica que habilidade, dificuldade e TRI também estão trocadas. É inferência pelo texto: não deu para
   conferir nos microdados (o site do Inep está bloqueado na rede desta sessão). Nada publicado. Verificador: 586 antes e depois.
+- 27/12: **2020 digital, D1 CD1 e D2 CD7 (não liberada).** Conferidas as 185 com os PDFs do Inep: gabarito 185/185 (D2 Q157
+  anulada, como no oficial); texto comparado por script nas 185; as 76 com imagem vistas uma a uma. Resultado: 15 com
+  defeito no texto ou na imagem, 33 com texto quebrado no meio, 100 só sem formatação, 37 certas. As suspeitas de figura do
+  `download.md` eram falsas, menos D2 Q107 e Q143 (linha que virou figura). Nada corrigido à mão: os defeitos se repetem em
+  3 ou mais questões e foram para a back. `edicoes.json` e `provas_liberadas.txt` não mudaram. Verificador: 586 antes e
+  depois.
+- 27/12 (tarde): **2020 digital consertada, a pedido da Roberta, e reconferida (não liberada).** As 48 questões (15 + 33)
+  vistas lado a lado com a página do PDF: texto, alternativas e quebras certos. Nas 185, o teste de quebra no meio do
+  parágrafo caiu de 35 para 0 e nenhum parágrafo ficou emendado. **Nomes de figura que mudaram** (regra da extração): D2 Q107
+  (tabela agora `f1`), Q121 (alternativas `f6`-`f10`), Q143 (`f6`-`f10`), Q159 (`f6`-`f10`). Uma edição em `edicoes.json`:
+  D2 Q108 ("superbactérias", partida no fim da linha do PDF). Verificador: 586 antes, 585 depois (saiu a D2 Q162).

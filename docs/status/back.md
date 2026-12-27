@@ -620,3 +620,22 @@ Roberta decidiu importar (26/12). Contexto: `docs/status/listas/aplicacoes_2016_
     idênticas (JSON e imagens). Verificador: 585 pendências antes e depois.
   - Comandos para a download: `python3 scripts/extrair_prova_regular.py --ano 2020 --dia 1 --caderno 1 --aplicacao digital`
     (e `--dia 2 --caderno 7`), depois `estruturar_questoes.py` com os mesmos argumentos e `importar_microdados.py --ano 2020`.
+
+## 2020 digital: conserto das 48 (27/12/2026) — **pronto, prova não liberada**
+Pedido da Roberta; feito pela sessão que conferiu a prova. Causa e conserto de cada grupo:
+- **Palavras coladas ou partidas** (D1 Q006 Q032 Q051 Q055; D2 Q100 Q108 Q133 Q152 Q162 Q167): o PDF às vezes não grava o
+  espaço, grava em letra menor ou grava um espaço de largura zero no meio da palavra. `acertar_espacos()` em
+  `extrair_prova_regular.py` decide pelo vão que se vê na página. Também acertou espaços na D1 Q036 e na D2 Q123 Q127 Q151
+  Q153 Q178. Só roda na digital (`PAGINA_DIGITAL`).
+- **Linha que virou figura** (D2 Q107 Q121 Q143 Q159): transcrita em `listas/linhas_texto_conferidas.json`.
+- **Imagem cortada** (D2 Q121 Q123): `incluir_figuras_da_borda()`, também só na digital.
+- **Quebras no meio do texto** (35 questões): `juntar_linhas.py` descartava as linhas da digital por serem largas demais e media
+  a coluna errado; o limite passou de 36 para 60 só para ela.
+- **D2 Q140**: `formatar_textos.py` tomava "*******@" por negrito feito à mão e pulava a questão; expressão corrigida.
+- **D2 Q108** "superbac-/térias": edição em `edicoes.json` (caso único).
+- **Formatação** rodada: `data/enem/formatacao/2020_digital_D1_CD1.json` e `2020_digital_D2_CD7.json`.
+- **Imagens:** 9 recortes que a reextração deixou sem uso foram apagados; sobram 51 órfãs antigas (item de 26/12).
+- **Outras provas:** banco gerado com os scripts antigos × novos: 6 670 questões, nenhuma diferença. Extrator antigo ×
+  novo em 2020 regular D1 e reaplicação D2: saídas idênticas. `banco_questoes.js` do repositório não foi regravado.
+- **Ao liberar:** em banco de teste com a digital, 1 192 questões de Matemática de outras provas mudam de posição na escala
+  de dificuldade e 132 mudam de nível; é o cálculo que já existia, não este conserto.

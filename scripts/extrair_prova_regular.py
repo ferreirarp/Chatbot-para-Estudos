@@ -365,10 +365,60 @@ def preparar_pagina_digital(pg) -> None:
         if em:
             c["fontname"] = "Digital+BundesbahnPi"
             tirar |= {id(o) for o in em}
-    pg.objects["char"] = ficam
+    pg.objects["char"] = acertar_espacos(ficam)
     for tipo in ("curve", "rect"):
         if tipo in pg.objects:
             pg.objects[tipo] = [o for o in pg.objects[tipo] if id(o) not in tirar]
+
+
+def acertar_espacos(chars: list[dict]) -> list[dict]:
+    """2020 digital: em algumas linhas o PDF não grava o espaço entre as palavras (só afasta as letras: "ofim",
+    "horaspordia") ou grava um espaço que não ocupa lugar no meio da palavra ("prolifera ção"). Dentro da
+    palavra as letras ficam encostadas (vão de 0 pt), então quem manda é o vão que se vê na página:
+    - espaço gravado entre duas letras encostadas (menos de 0,3 pt): sai;
+    - vão de 1 a 4,5 pt entre duas letras do mesmo tamanho, sem espaço gravado (ou com um espaço em letra
+      menor, que a leitura descarta, D2 Q162 e Q167): ganha um espaço."""
+    linhas: list[list[dict]] = []
+    for c in sorted(chars, key=lambda c: c["bottom"]):
+        if linhas and c["bottom"] - linhas[-1][0]["bottom"] < 1:
+            linhas[-1].append(c)
+        else:
+            linhas.append([c])
+    visiveis = [c for c in chars if c["text"].strip()]
+    saem, novos = set(), {}
+    for linha in linhas:
+        linha.sort(key=lambda c: c["x0"])
+        letras = [c for c in linha if c["text"].strip()]
+        for a, b in zip(letras, letras[1:]):
+            vao = b["x0"] - a["x1"]
+            if abs(a["size"] - b["size"]) >= 0.5 or vao >= 4.5:
+                continue
+            entre = [c for c in linha if not c["text"].strip() and
+                     (a["x0"] + a["x1"]) / 2 < c["x0"] < (b["x0"] + b["x1"]) / 2]
+            inteiros = [c for c in entre if abs(c["size"] - a["size"]) < 0.5]
+            if entre and -0.3 < vao < 0.3:
+                saem |= {id(c) for c in entre}
+            elif not inteiros and vao >= 1 and not any(  # índice ou expoente no vão ("CO₂,"): não é espaço
+                    a["x1"] - 0.5 < (c["x0"] + c["x1"]) / 2 < b["x0"] + 0.5 and c["top"] < a["bottom"] - 1
+                    and c["bottom"] > a["top"] + 1 and c is not a and c is not b for c in visiveis):
+                novos[id(b)] = dict(a, text=" ", x0=a["x1"], x1=b["x0"], width=vao)
+    saida = []
+    for c in chars:
+        if id(c) in novos:
+            saida.append(novos[id(c)])
+        if id(c) not in saem:
+            saida.append(c)
+    return saida
+
+
+def incluir_figuras_da_borda(pdf, questoes: list[dict]) -> None:
+    """2020 digital: figura que passa um pouco da área de texto (à direita na D2 Q121, embaixo na D2 Q123) saía
+    cortada. O pedaço da questão cresce até a borda da figura."""
+    for q in questoes:
+        for i, (ip, (x0, t, x1, b)) in enumerate(q["pedacos"]):
+            figs = [o for o in pdf.pages[ip].images if x0 <= o["x0"] < x1 and t <= o["top"] < b]
+            q["pedacos"][i] = (ip, (x0, t, max([x1] + [o["x1"] + 1 for o in figs if o["x1"] < x1 + 25]),
+                                    max([b] + [o["bottom"] + 1 for o in figs if o["bottom"] < b + 25])))
 
 
 def tirar_divisoria_desenhada(pg) -> None:
@@ -1135,6 +1185,8 @@ def segmentar(pdf) -> list[dict]:
     # (2020 digital: não há rascunho, e a última questão pode seguir na página seguinte, D2 Q180)
     if questoes and not PAGINA_DIGITAL:
         questoes[-1]["pedacos"] = [(ip, r) for ip, r in questoes[-1]["pedacos"] if ip <= ultima_pag]
+    if PAGINA_DIGITAL:
+        incluir_figuras_da_borda(pdf, questoes)
     # Texto-base na parte de língua estrangeira (2010 regular D2: "Texto para as questões
     # 92 e 93" só na versão em espanhol): tem a língua da questão que vem depois dele. Número
     # que aparece duas vezes = questão de língua (1ª vez inglês, 2ª espanhol, como em processar).

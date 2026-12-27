@@ -50,11 +50,12 @@ def largura(linha: str) -> float:
     return sum(LARGURA_LETRA.get(unicodedata.normalize("NFD", c)[0], LARGURA_PADRAO) for c in linha) / 1000
 
 
-def largura_da_coluna(textos: list[str]) -> float:
+def largura_da_coluna(textos: list[str], maxima: float = 36) -> float:
     """Largura da coluna da prova, medida pelas próprias linhas dela (as mais
-    compridas, sem contar referências, que são impressas em letra menor)."""
+    compridas, sem contar referências, que são impressas em letra menor).
+    Linha acima de `maxima` não é de coluna: ocupa a página inteira."""
     linhas = [l for t in textos for l in t.split("\n") if len(l) > 30 and not AUTOR.match(l) and not MARCA_REF.search(l)]
-    medidas = sorted(x for x in map(largura, linhas) if x < 36)  # acima de 36: página inteira
+    medidas = sorted(x for x in map(largura, linhas) if x < maxima)
     return medidas[int(len(medidas) * 0.93)] if medidas else 25.0
 
 
@@ -312,7 +313,9 @@ def juntar_no_banco(banco: list[dict], textos_base: dict) -> int:
     mudaram = 0
     for campos in por_prova.values():
         # o enunciado de questão com blocos repete o texto deles: não entra na medida
-        coluna = largura_da_coluna([d[c] for _, d, c in campos if c == "texto" or not d.get("blocos")])
+        # 2020 digital: uma coluna só, da largura da página (linhas de ~42); com o limite de 36 a medida saía errada
+        maxima = 60 if any("-digital-" in id_ for id_, _, _ in campos) else 36
+        coluna = largura_da_coluna([d[c] for _, d, c in campos if c == "texto" or not d.get("blocos")], maxima)
         for id_, dono, campo in campos:
             if dono.get("estilo") or dono.get("corrido"):
                 continue

@@ -1,5 +1,5 @@
 {
-  "descricao": "Linhas de texto que o PDF não deixa ler e que viravam figura no meio da frase: a fórmula está gravada como imagem pequena dentro da linha, ou a fonte não tem tabela de letras (o texto sai como '(cid:N)'). Lida por scripts/estruturar_questoes.py: a linha sai com o texto dado e a imagem pequena que cai dentro dela é ignorada. Página contada do 0; top e x0 em pontos do PDF, do 1º caractere da linha na coluna dela, com folga de 3 pt. Campos opcionais: caixa [x0, top, x1, bottom] = área com pedaços soltos da fração, que deixam de virar figura; rotulo = a linha entra na figura logo abaixo (sem texto). Texto copiado à vista do PDF, sem corrigir o que vem nele. Conferida pela back em 22/12/2026 (pedido da correção de 22/12).",
+  "descricao": "Linhas de texto que o PDF não deixa ler e que viravam figura no meio da frase: a fórmula está gravada como imagem pequena dentro da linha, ou a fonte não tem tabela de letras (o texto sai como '(cid:N)'). Lida por scripts/estruturar_questoes.py: a linha sai com o texto dado e a imagem pequena que cai dentro dela é ignorada. Página contada do 0; top e x0 em pontos do PDF, do 1º caractere da linha na coluna dela, com folga de 3 pt. Campos opcionais: caixa [x0, top, x1, bottom] = área com pedaços soltos da fração, que deixam de virar figura; rotulo = a linha entra na figura logo abaixo (sem texto). Texto copiado à vista do PDF, sem corrigir o que vem nele. Conferida pela back em 22/12/2026 (pedido da correção de 22/12); 2020 digital, em 27/12/2026.",
   "provas": {
     "2010/regular_D1_CD1": [
       {"pagina": 15, "top": 111, "x0": 44, "texto": "(PO₄⁻³), é um ingrediente insubstituível da vida, já que", "obs": "Q053; a fórmula é imagem; no PDF o sinal vem antes do 3"}
@@ -19,6 +19,13 @@
       {"pagina": 28, "top": 166, "x0": 60, "texto": "temperatura do eletrônico ultrapassa um nível crítico T_C,", "obs": "Q171; índice C maiúsculo, sem Unicode"},
       {"pagina": 28, "top": 235, "x0": 60, "rotulo": true, "obs": "Q171; \"Temperatura (ºC)\", título do eixo: entra na figura"},
       {"pagina": 29, "top": 435, "x0": 60, "texto": "plantio, modelado pela função y(t) = aᵗ⁻¹, na qual y representa a altura da planta em metro, t é considerado em ano, e", "obs": "Q176; expoente t−1"}
+    ],
+    "2020/digital_D2_CD7": [
+      {"pagina": 20, "top": 128.7, "x0": 98.3, "texto": "apresenta a condutibilidade térmica (K) de diferentes materiais utilizados na confecção de", "obs": "Q107; o K é imagem"},
+      {"pagina": 34, "top": 150.2, "x0": 117.2, "texto": "Dados do SiO₂: T_fusão = 1 600 °C; T_ebulição = 2 230 °C.", "obs": "Q121; índices com letras sem equivalente no Unicode"},
+      {"pagina": 57, "top": 132.4, "x0": 98.3, "caixa": [304, 116, 316, 141], "texto": "do planeta Mercúrio é, aproximadamente, 1/20 da massa da Terra e seu raio é,", "obs": "Q143; a fração é imagem"},
+      {"pagina": 57, "top": 159.1, "x0": 98.3, "caixa": [179, 142, 186, 167], "texto": "aproximadamente, 2/5 do raio da Terra. Considere um objeto que, na superfície da Terra, tenha", "obs": "Q143; a fração é imagem"},
+      {"pagina": 73, "top": 134.5, "x0": 98.3, "caixa": [292, 116, 347, 142], "texto": "aluno que recebeu as cartas com as frações: 3/5, 1/4, 2/3 e 5/9.", "obs": "Q159; as frações são imagens"}
     ]
   }
 }

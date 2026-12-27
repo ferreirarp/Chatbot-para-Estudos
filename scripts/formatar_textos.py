@@ -444,7 +444,8 @@ def formatar_no_banco(banco: list[dict], textos_base: dict) -> tuple[int, int, i
             continue
         blocos = dono.get("blocos") or [{"tipo": "texto", "texto": dono.get("enunciado") or ""}]
         # questão em que alguém já pôs negrito, itálico ou título à mão: não ganha realce novo
-        a_mao = any(b.get("estilo") or re.search(r"\*\*.+?\*\*|(?<!_)__[^_\n]+__(?!_)", b.get("texto") or "") for b in blocos)
+        # ("*******@site.com.br", 2020 digital D2 Q140, são asteriscos da prova, não negrito)
+        a_mao = any(b.get("estilo") or re.search(r"(?<!\*)\*\*(?!\*).+?\*\*|(?<!_)__[^_\n]+__(?!_)", b.get("texto") or "") for b in blocos)
         if not a_mao:
             blocos = [dict(b) for b in blocos]
             for b in blocos:

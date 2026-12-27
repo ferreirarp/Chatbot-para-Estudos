@@ -353,7 +353,7 @@
     "area": "Ciências da Natureza e suas Tecnologias",
     "numero": 100,
     "lingua_estrangeira": null,
-    "enunciado": "Os frutos da pupunha têm cerca de 1g em populações silvestres no Acre, mas chegam\na 70 g em plantas domesticadas por populações indígenas. No princípio, porém, a\ndomesticação não era intencional. Os grupos humanos apenas identificavam vegetais mais\nsaborosos ou úteis, e sua propagação se dava pelo descarte de sementes para perto dos\nsítios habitados.\nDÓRIA, C. A.; VIEIRA, I. C. G. Iguarias da floresta. Ciência Hoje, n. 310, dez. 2013.\nA mudança de fenótipo (tamanho dos frutos) nas populações domesticadas de pupunha deu-\nse porque houve",
+    "enunciado": "Os frutos da pupunha têm cerca de 1 g em populações silvestres no Acre, mas chegam\na 70 g em plantas domesticadas por populações indígenas. No princípio, porém, a\ndomesticação não era intencional. Os grupos humanos apenas identificavam vegetais mais\nsaborosos ou úteis, e sua propagação se dava pelo descarte de sementes para perto dos\nsítios habitados.\nDÓRIA, C. A.; VIEIRA, I. C. G. Iguarias da floresta. Ciência Hoje, n. 310, dez. 2013.\nA mudança de fenótipo (tamanho dos frutos) nas populações domesticadas de pupunha deu-\nse porque houve",
     "alternativas": {
       "A": "introdução de novos genes.",
       "B": "redução da pressão de mutação.",
@@ -674,20 +674,11 @@
     "blocos": [
       {
         "tipo": "texto",
-        "texto": "Os materiais são classificados pela sua natureza química e estrutural, e as diferentes\naplicações requerem características específicas, como a condutibilidade térmica, quando são\nutilizados, por exemplo, em utensílios de cozinha. Assim, os alimentos são acondicionados em\nrecipientes que podem manter a temperatura após o preparo. Considere a tabela, que"
+        "texto": "Os materiais são classificados pela sua natureza química e estrutural, e as diferentes\naplicações requerem características específicas, como a condutibilidade térmica, quando são\nutilizados, por exemplo, em utensílios de cozinha. Assim, os alimentos são acondicionados em\nrecipientes que podem manter a temperatura após o preparo. Considere a tabela, que\napresenta a condutibilidade térmica (K) de diferentes materiais utilizados na confecção de\npanelas."
       },
       {
         "tipo": "figura",
         "imagem": "img/blocos/digital_D2_CD7_Q107_f1.png",
-        "motivo": "figura"
-      },
-      {
-        "tipo": "texto",
-        "texto": "panelas."
-      },
-      {
-        "tipo": "figura",
-        "imagem": "img/blocos/digital_D2_CD7_Q107_f2.png",
         "motivo": "figura"
       },
       {
@@ -710,7 +701,7 @@
     "area": "Ciências da Natureza e suas Tecnologias",
     "numero": 108,
     "lingua_estrangeira": null,
-    "enunciado": "Nas últimas décadas vários países, inclusive o Brasil, têm testemunhado uma grande\nprolifera ção de bactérias patogênicas, envol vidas em uma variedade de doenças e que\napresentam resistência a múlti plos antibióticos. Atualmente têm se destacado as superbac-\ntérias que acumularam vários genes determinantes de resis tência, a ponto de se tornarem\nresistentes a praticamente todos os antimicrobianos.\nFERREIRA, F. A.; CRUZ, R. S.; FIGUEIREDO, A. M. S. O problema da resistência a antibióticos.\nCiência Hoje, v.48, n.287, 2011 (adaptado).\nEssa resistência tem ocorrido porque os(as)",
+    "enunciado": "Nas últimas décadas vários países, inclusive o Brasil, têm testemunhado uma grande\nproliferação de bactérias patogênicas, envolvidas em uma variedade de doenças e que\napresentam resistência a múltiplos antibióticos. Atualmente têm se destacado as superbac-\ntérias que acumularam vários genes determinantes de resistência, a ponto de se tornarem\nresistentes a praticamente todos os antimicrobianos.\nFERREIRA, F. A.; CRUZ, R. S.; FIGUEIREDO, A. M. S. O problema da resistência a antibióticos.\nCiência Hoje, v.48, n.287, 2011 (adaptado).\nEssa resistência tem ocorrido porque os(as)",
     "alternativas": {
       "A": "bactérias patogênicas se multiplicam de maneira acelerada.",
       "B": "antibióticos são utilizados pela população de maneira indiscriminada.",
@@ -1245,28 +1236,17 @@
     "blocos": [
       {
         "tipo": "texto",
-        "texto": "Para assegurar a boa qualidade de seu produto, uma indústria de vidro analisou um lote\nde óxido de silício (SiO₂), principal componente do vidro. Para isso, submeteu uma amostra\ndesse óxido ao aquecimento até sua completa fusão e ebulição, obtendo ao final um gráfico de\ntemperatura T (°C) versus tempo t (min). Após a obtenção do gráfico, o analista concluiu que a\namostra encontrava-se pura."
-      },
-      {
-        "tipo": "figura",
-        "imagem": "img/blocos/digital_D2_CD7_Q121_f1.png",
-        "motivo": "fórmula"
-      },
-      {
-        "tipo": "texto",
-        "texto": "Qual foi o gráfico obtido pelo analista?"
+        "texto": "Para assegurar a boa qualidade de seu produto, uma indústria de vidro analisou um lote\nde óxido de silício (SiO₂), principal componente do vidro. Para isso, submeteu uma amostra\ndesse óxido ao aquecimento até sua completa fusão e ebulição, obtendo ao final um gráfico de\ntemperatura T (°C) versus tempo t (min). Após a obtenção do gráfico, o analista concluiu que a\namostra encontrava-se pura.\nDados do SiO₂: T_fusão = 1 600 °C; T_ebulição = 2 230 °C.\nQual foi o gráfico obtido pelo analista?"
       }
     ],
     "alternativas_imagem": {
-      "A": "img/blocos/digital_D2_CD7_Q121_f7.png",
-      "B": "img/blocos/digital_D2_CD7_Q121_f8.png",
-      "C": "img/blocos/digital_D2_CD7_Q121_f9.png",
-      "D": "img/blocos/digital_D2_CD7_Q121_f10.png",
-      "E": "img/blocos/digital_D2_CD7_Q121_f11.png"
+      "A": "img/blocos/digital_D2_CD7_Q121_f6.png",
+      "B": "img/blocos/digital_D2_CD7_Q121_f7.png",
+      "C": "img/blocos/digital_D2_CD7_Q121_f8.png",
+      "D": "img/blocos/digital_D2_CD7_Q121_f9.png",
+      "E": "img/blocos/digital_D2_CD7_Q121_f10.png"
     },
-    "revisar": [
-      "fórmula recortada como imagem"
-    ]
+    "revisar": []
   },
   {
     "id": "2020-digital-D2-CD7-Q122",
@@ -1322,7 +1302,7 @@
     "area": "Ciências da Natureza e suas Tecnologias",
     "numero": 123,
     "lingua_estrangeira": null,
-    "enunciado": "O custo de implantação de redes de transmissão aumenta linearmente com a distância da\nhidroelétrica, de modo que a partir de uma certa distância, o uso de energia solar fotovoltaica,\nque não depende da distância, é favorecido. Assim, em regiões isoladas da Amazônia, como é\nmuito caro levar energia elétrica produzida por hidroelétricas através de redes de transmissão,\nouso da energia solar fotovoltaica torna-se uma alternativa viável.\nDessa forma, o gráfico que representa qualitativamente os custos do uso de energia solar\nfotovoltaica (ESF) e da implantação de redes de transmissão (RT) em função da distância é",
+    "enunciado": "O custo de implantação de redes de transmissão aumenta linearmente com a distância da\nhidroelétrica, de modo que a partir de uma certa distância, o uso de energia solar fotovoltaica,\nque não depende da distância, é favorecido. Assim, em regiões isoladas da Amazônia, como é\nmuito caro levar energia elétrica produzida por hidroelétricas através de redes de transmissão,\no uso da energia solar fotovoltaica torna-se uma alternativa viável.\nDessa forma, o gráfico que representa qualitativamente os custos do uso de energia solar\nfotovoltaica (ESF) e da implantação de redes de transmissão (RT) em função da distância é",
     "alternativas": {
       "A": "",
       "B": "",
@@ -1515,7 +1495,7 @@
     "area": "Ciências da Natureza e suas Tecnologias",
     "numero": 127,
     "lingua_estrangeira": null,
-    "enunciado": "Um pesquisador colocou a mesma quantidade de solução aquosa da enzima digestiva\npepsina em cinco tubos de ensaio. Em seguida, adicionou massas iguais dos alimentos\ndescritos no quadro. Os alimentos foram deixados em contato com a solução digestiva durante\nomesmo intervalo de tempo.\nA maior quantidade de produtos metabolizados ao final do teste foi obtida no tubo",
+    "enunciado": "Um pesquisador colocou a mesma quantidade de solução aquosa da enzima digestiva\npepsina em cinco tubos de ensaio. Em seguida, adicionou massas iguais dos alimentos\ndescritos no quadro. Os alimentos foram deixados em contato com a solução digestiva durante\no mesmo intervalo de tempo.\nA maior quantidade de produtos metabolizados ao final do teste foi obtida no tubo",
     "alternativas": {
       "A": "I.",
       "B": "II.",
@@ -1803,7 +1783,7 @@
     "area": "Ciências da Natureza e suas Tecnologias",
     "numero": 133,
     "lingua_estrangeira": null,
-    "enunciado": "O leite UHT (do inglês Ultra-High Temperature) é o leite tratado termicamente por um\nprocesso que recebe o nome de ultrapasteurização. Elevando sua temperatura\nhomogeneamente a 135 °C por apenas 1 ou 2 segundos, o leite é esterilizado sem prejudicar\nsignificativamente seu sabor e aparência. Desse modo, ele pode ser armazenado, sem a\nnecessidade de refrigeração, por meses. Para alcançar essa temperatura sem que a água que\nocompõe vaporize, o leite é aquecido em alta pressão. É necessário, entretanto, resfriar o leite\nrapidamente para evitar o seu cozimento. Para tanto, a pressão é reduzida subitamente, de\nmodo que parte da água vaporize e a temperatura diminua.\nO processo termodinâmico que explica essa redução súbita de temperatura é a",
+    "enunciado": "O leite UHT (do inglês Ultra-High Temperature) é o leite tratado termicamente por um\nprocesso que recebe o nome de ultrapasteurização. Elevando sua temperatura\nhomogeneamente a 135 °C por apenas 1 ou 2 segundos, o leite é esterilizado sem prejudicar\nsignificativamente seu sabor e aparência. Desse modo, ele pode ser armazenado, sem a\nnecessidade de refrigeração, por meses. Para alcançar essa temperatura sem que a água que\no compõe vaporize, o leite é aquecido em alta pressão. É necessário, entretanto, resfriar o leite\nrapidamente para evitar o seu cozimento. Para tanto, a pressão é reduzida subitamente, de\nmodo que parte da água vaporize e a temperatura diminua.\nO processo termodinâmico que explica essa redução súbita de temperatura é a",
     "alternativas": {
       "A": "convecção induzida pelo movimento de bolhas de vapor de água.",
       "B": "emissão de radiação térmica durante a liberação de vapor de água.",
@@ -2214,29 +2194,15 @@
     "blocos": [
       {
         "tipo": "texto",
-        "texto": "Com base na Lei Universal da Gravitação, proposta por Isaac Newton, o peso de um\nobjeto na superfície de um planeta aproximadamente esférico é diretamente proporcional à\nmassa do planeta e inversamente proporcional ao quadrado do raio desse planeta. A massa"
-      },
-      {
-        "tipo": "figura",
-        "imagem": "img/blocos/digital_D2_CD7_Q143_f1.png",
-        "motivo": "figura"
-      },
-      {
-        "tipo": "figura",
-        "imagem": "img/blocos/digital_D2_CD7_Q143_f2.png",
-        "motivo": "figura"
-      },
-      {
-        "tipo": "texto",
-        "texto": "peso P.\nO peso desse objeto na superfície de Mercúrio será igual a"
+        "texto": "Com base na Lei Universal da Gravitação, proposta por Isaac Newton, o peso de um\nobjeto na superfície de um planeta aproximadamente esférico é diretamente proporcional à\nmassa do planeta e inversamente proporcional ao quadrado do raio desse planeta. A massa\ndo planeta Mercúrio é, aproximadamente, 1/20 da massa da Terra e seu raio é,\naproximadamente, 2/5 do raio da Terra. Considere um objeto que, na superfície da Terra, tenha\npeso P.\nO peso desse objeto na superfície de Mercúrio será igual a"
       }
     ],
     "alternativas_imagem": {
-      "A": "img/blocos/digital_D2_CD7_Q143_f8.png",
-      "B": "img/blocos/digital_D2_CD7_Q143_f9.png",
-      "C": "img/blocos/digital_D2_CD7_Q143_f10.png",
-      "D": "img/blocos/digital_D2_CD7_Q143_f11.png",
-      "E": "img/blocos/digital_D2_CD7_Q143_f12.png"
+      "A": "img/blocos/digital_D2_CD7_Q143_f6.png",
+      "B": "img/blocos/digital_D2_CD7_Q143_f7.png",
+      "C": "img/blocos/digital_D2_CD7_Q143_f8.png",
+      "D": "img/blocos/digital_D2_CD7_Q143_f9.png",
+      "E": "img/blocos/digital_D2_CD7_Q143_f10.png"
     },
     "revisar": []
   },
@@ -2574,7 +2540,7 @@
     "area": "Matemática e suas Tecnologias",
     "numero": 151,
     "lingua_estrangeira": null,
-    "enunciado": "O ganho real de um salário, r, é a taxa de crescimento do poder de compra desse salário.\nEle é calculado a partir do percentual de aumento dos salários e da taxa de inflação, referidos\na um mesmo período. Algebricamente, pode-se calcular o ganho real pela fórmula\nem que i é o percentual de aumento no valor dos salários e f é a taxa de inflação, ambos\nreferidos a um mesmo período.\nConsidere que uma categoria de trabalhadores recebeu uma proposta de aumento salarial\nde 10%, e que a taxa de inflação do período correspondente tenha sido 5%. Para avaliar a\nproposta, os trabalhadores criaram uma classificação em função dos ganhos reais conforme o\nquadro.\nEles classificaram a proposta de aumento e justificaram essa classificação apresentando\novalor do ganho real que obteriam.\nA classificação, com sua respectiva justificativa, foi",
+    "enunciado": "O ganho real de um salário, r, é a taxa de crescimento do poder de compra desse salário.\nEle é calculado a partir do percentual de aumento dos salários e da taxa de inflação, referidos\na um mesmo período. Algebricamente, pode-se calcular o ganho real pela fórmula\nem que i é o percentual de aumento no valor dos salários e f é a taxa de inflação, ambos\nreferidos a um mesmo período.\nConsidere que uma categoria de trabalhadores recebeu uma proposta de aumento salarial\nde 10%, e que a taxa de inflação do período correspondente tenha sido 5%. Para avaliar a\nproposta, os trabalhadores criaram uma classificação em função dos ganhos reais conforme o\nquadro.\nEles classificaram a proposta de aumento e justificaram essa classificação apresentando\no valor do ganho real que obteriam.\nA classificação, com sua respectiva justificativa, foi",
     "alternativas": {
       "A": "inaceitável, porque o ganho real seria mais próximo de – 5%.",
       "B": "ruim, porque o ganho real seria mais próximo de 1,05%.",
@@ -2634,7 +2600,7 @@
     "area": "Matemática e suas Tecnologias",
     "numero": 152,
     "lingua_estrangeira": null,
-    "enunciado": "Uma empresa avaliou os cinco aparelhos de celulares (T , T , T , T e T ) mais vendidos\n1 2 3 4 5\nno último ano, nos itens: câmera, custo-benefí cio, design, desempenho da bateria e tela,\nrepresentados por I , I I , I e I , respectivamente. A empresa atribuiu notas de 0 a 10 para\n1 2, 3 4 5\ncada item avaliado e organizou essas notas em uma matriz A, em que cada elemento a\nij\nsignifica a nota dada pela empresa ao aparelho T no item I. A empresa considera que o\ni j\nmelhor aparelho de celular é aquele que obtém a maior soma das notas obtidas nos cinco\nitens avaliados.\nCom base nessas informações, o aparelho de celular que a empresa avaliou como sendo o\nmelhor é o",
+    "enunciado": "Uma empresa avaliou os cinco aparelhos de celulares (T , T , T , T e T ) mais vendidos\n1 2 3 4 5\nno último ano, nos itens: câmera, custo-benefício, design, desempenho da bateria e tela,\nrepresentados por I , I I , I e I , respectivamente. A empresa atribuiu notas de 0 a 10 para\n1 2, 3 4 5\ncada item avaliado e organizou essas notas em uma matriz A, em que cada elemento a\nij\nsignifica a nota dada pela empresa ao aparelho T no item I. A empresa considera que o\ni j\nmelhor aparelho de celular é aquele que obtém a maior soma das notas obtidas nos cinco\nitens avaliados.\nCom base nessas informações, o aparelho de celular que a empresa avaliou como sendo o\nmelhor é o",
     "alternativas": {
       "A": "T₁.",
       "B": "T₂.",
@@ -2659,7 +2625,7 @@
     "blocos": [
       {
         "tipo": "texto",
-        "texto": "Uma empresa avaliou os cinco aparelhos de celulares (T₁, T₂, T₃, T₄ e T₅) mais vendidos\nno último ano, nos itens: câmera, custo-benefí cio, design, desempenho da bateria e tela,\nrepresentados por I₁, I₂, I₃, I₄ e I₅, respectivamente. A empresa atribuiu notas de 0 a 10 para\ncada item avaliado e organizou essas notas em uma matriz A, em que cada elemento aᵢⱼ\nsignifica a nota dada pela empresa ao aparelho Tᵢ no item Iⱼ. A empresa considera que o\nmelhor aparelho de celular é aquele que obtém a maior soma das notas obtidas nos cinco\nitens avaliados."
+        "texto": "Uma empresa avaliou os cinco aparelhos de celulares (T₁, T₂, T₃, T₄ e T₅) mais vendidos\nno último ano, nos itens: câmera, custo-benefício, design, desempenho da bateria e tela,\nrepresentados por I₁, I₂, I₃, I₄ e I₅, respectivamente. A empresa atribuiu notas de 0 a 10 para\ncada item avaliado e organizou essas notas em uma matriz A, em que cada elemento aᵢⱼ\nsignifica a nota dada pela empresa ao aparelho Tᵢ no item Iⱼ. A empresa considera que o\nmelhor aparelho de celular é aquele que obtém a maior soma das notas obtidas nos cinco\nitens avaliados."
       },
       {
         "tipo": "figura",
@@ -2686,7 +2652,7 @@
     "area": "Matemática e suas Tecnologias",
     "numero": 153,
     "lingua_estrangeira": null,
-    "enunciado": "Considere o guindaste mostrado nas figuras, em duas posições (1 e 2). Na posição1, o\nbraço de movimentação forma um ângulo reto com o cabo de aço CB que sustenta uma esfera\nmetálica na sua extremidade inferior.\nNa posição 2, o guindaste elevou seu braço de movimentação e o novo ângulo formado\nentre o braço e o cabo de aço ED, que sustenta a bola metálica, é agora igual a 60°.\nAssuma que os pontos A, B e C, na posição 1, formam o triângulo T e que os pontos A, D\n1\ne E, na posição 2, formam o triângulo T , os quais podem ser classificados em obtusângulo,\n2\nretângulo ou acutângulo, e também em equilátero, isósceles ou escaleno.\nSegundo as classificações citadas, os triângulos T e T são identificados, respectivamente,\n1 2\ncomo",
+    "enunciado": "Considere o guindaste mostrado nas figuras, em duas posições (1 e 2). Na posição 1, o\nbraço de movimentação forma um ângulo reto com o cabo de aço CB que sustenta uma esfera\nmetálica na sua extremidade inferior.\nNa posição 2, o guindaste elevou seu braço de movimentação e o novo ângulo formado\nentre o braço e o cabo de aço ED, que sustenta a bola metálica, é agora igual a 60°.\nAssuma que os pontos A, B e C, na posição 1, formam o triângulo T e que os pontos A, D\n1\ne E, na posição 2, formam o triângulo T , os quais podem ser classificados em obtusângulo,\n2\nretângulo ou acutângulo, e também em equilátero, isósceles ou escaleno.\nSegundo as classificações citadas, os triângulos T e T são identificados, respectivamente,\n1 2\ncomo",
     "alternativas": {
       "A": "retângulo escaleno e retângulo isósceles.",
       "B": "acutângulo escaleno e retângulo isósceles.",
@@ -3014,24 +2980,15 @@
     "blocos": [
       {
         "tipo": "texto",
-        "texto": "Um jogo pedagógico é formado por cartas nas quais está impressa uma fração em uma\nde suas faces. Cada jogador recebe quatro cartas e vence aquele que primeiro consegue\nordenar crescentemente suas cartas pelas respectivas frações impressas. O vencedor foi o"
-      },
-      {
-        "tipo": "figura",
-        "imagem": "img/blocos/digital_D2_CD7_Q159_f1.png",
-        "motivo": "figura"
-      },
-      {
-        "tipo": "texto",
-        "texto": "A ordem que esse aluno apresentou foi"
+        "texto": "Um jogo pedagógico é formado por cartas nas quais está impressa uma fração em uma\nde suas faces. Cada jogador recebe quatro cartas e vence aquele que primeiro consegue\nordenar crescentemente suas cartas pelas respectivas frações impressas. O vencedor foi o\naluno que recebeu as cartas com as frações: 3/5, 1/4, 2/3 e 5/9.\nA ordem que esse aluno apresentou foi"
       }
     ],
     "alternativas_imagem": {
-      "A": "img/blocos/digital_D2_CD7_Q159_f7.png",
-      "B": "img/blocos/digital_D2_CD7_Q159_f8.png",
-      "C": "img/blocos/digital_D2_CD7_Q159_f9.png",
-      "D": "img/blocos/digital_D2_CD7_Q159_f10.png",
-      "E": "img/blocos/digital_D2_CD7_Q159_f11.png"
+      "A": "img/blocos/digital_D2_CD7_Q159_f6.png",
+      "B": "img/blocos/digital_D2_CD7_Q159_f7.png",
+      "C": "img/blocos/digital_D2_CD7_Q159_f8.png",
+      "D": "img/blocos/digital_D2_CD7_Q159_f9.png",
+      "E": "img/blocos/digital_D2_CD7_Q159_f10.png"
     },
     "revisar": []
   },
@@ -3158,7 +3115,7 @@
     "area": "Matemática e suas Tecnologias",
     "numero": 162,
     "lingua_estrangeira": null,
-    "enunciado": "Um agricultor sabe que a colheita da safra de soja será concluída em 120 dias caso\nutilize, durante 10 horaspordia,20máquinasdeummodeloantigo,quecolhem2 hectares por\nhora. Com o objetivo de diminuir o tempo de colheita, esse agricultor optou por utilizar\nmáquinas de um novo modelo, que operam 12 horas por dia e colhem 4 hectares por hora.\nQuantas máquinas do novo modelo ele necessita adquirir para que consiga efetuar a colheita\nda safra em 100 dias?",
+    "enunciado": "Um agricultor sabe que a colheita da safra de soja será concluída em 120 dias caso\nutilize, durante 10 horas por dia, 20 máquinas de um modelo antigo, que colhem 2 hectares por\nhora. Com o objetivo de diminuir o tempo de colheita, esse agricultor optou por utilizar\nmáquinas de um novo modelo, que operam 12 horas por dia e colhem 4 hectares por hora.\nQuantas máquinas do novo modelo ele necessita adquirir para que consiga efetuar a colheita\nda safra em 100 dias?",
     "alternativas": {
       "A": "7",
       "B": "10",
@@ -3369,7 +3326,7 @@
     "area": "Matemática e suas Tecnologias",
     "numero": 167,
     "lingua_estrangeira": null,
-    "enunciado": "Na última eleição para a presidência de um clube,duas chapas se inscreveram (IeII). Há\ndois tipos de sócio: patrimoniais e contribuintes. Votos de sócios patrimoniais têm peso 0,6 e\nde sócios contribuintes têm peso 0,4. A chapa I recebeu 850 votos de sócios patrimoniais e 4\n300 de sócios contribuintes; a chapa II recebeu 1 300 votos de sócios patrimoniais e 2 120 de\nsócios contribuintes. Não houve abstenções, votos em branco ou nulos, e a chapa I foi\nvencedora. Haverá uma nova eleição para a presidência do clube, com o mesmo número e\ntipos de sócios, e as mesmas chapas da eleição anterior. Uma consulta feita pela chapa II\nmostrou que os sócios patrimoniais não mudarão seus votos, e que pode contar com os votos\ndos sócios contribuintes da última eleição. Assim, para que vença, será necessária uma\ncampanha junto aos sócios contribuintes com o objetivo de que mudem seus votos para a\nchapa II.\nA menor quantidade de sócios contribuintes que precisam trocar seu voto da chapa I para a\nchapa II para que esta seja vencedora é",
+    "enunciado": "Na última eleição para a presidência de um clube, duas chapas se inscreveram (I e II). Há\ndois tipos de sócio: patrimoniais e contribuintes. Votos de sócios patrimoniais têm peso 0,6 e\nde sócios contribuintes têm peso 0,4. A chapa I recebeu 850 votos de sócios patrimoniais e 4\n300 de sócios contribuintes; a chapa II recebeu 1 300 votos de sócios patrimoniais e 2 120 de\nsócios contribuintes. Não houve abstenções, votos em branco ou nulos, e a chapa I foi\nvencedora. Haverá uma nova eleição para a presidência do clube, com o mesmo número e\ntipos de sócios, e as mesmas chapas da eleição anterior. Uma consulta feita pela chapa II\nmostrou que os sócios patrimoniais não mudarão seus votos, e que pode contar com os votos\ndos sócios contribuintes da última eleição. Assim, para que vença, será necessária uma\ncampanha junto aos sócios contribuintes com o objetivo de que mudem seus votos para a\nchapa II.\nA menor quantidade de sócios contribuintes que precisam trocar seu voto da chapa I para a\nchapa II para que esta seja vencedora é",
     "alternativas": {
       "A": "449.",
       "B": "753.",
@@ -3855,7 +3812,7 @@
     "area": "Matemática e suas Tecnologias",
     "numero": 178,
     "lingua_estrangeira": null,
-    "enunciado": "Um apostador deve escolher uma entre cinco moedas ao acaso e lançá-la sobre uma\nmesa, tentando acertar qual resultado (cara ou coroa) sairá na face superior da moeda.\nSuponha que as cinco moedas que ele pode escolher sejam diferentes:\n•duas delas têm “cara” nas duas faces;\n•uma delas tem “coroa” nas duas faces;\n•duas delas são normais (cara em uma face e coroa na outra).\nNesse jogo, qual é a probabilidade de o apostador obter uma face \"cara\" no lado superior da\nmoeda lançada por ele?",
+    "enunciado": "Um apostador deve escolher uma entre cinco moedas ao acaso e lançá-la sobre uma\nmesa, tentando acertar qual resultado (cara ou coroa) sairá na face superior da moeda.\nSuponha que as cinco moedas que ele pode escolher sejam diferentes:\n• duas delas têm “cara” nas duas faces;\n• uma delas tem “coroa” nas duas faces;\n• duas delas são normais (cara em uma face e coroa na outra).\nNesse jogo, qual é a probabilidade de o apostador obter uma face \"cara\" no lado superior da\nmoeda lançada por ele?",
     "alternativas": {
       "A": "",
       "B": "",
