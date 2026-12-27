@@ -542,8 +542,19 @@
   (133); tempo de tela, genérico (134); Twitter: 280 caracteres em 2017, nome X em 2023 (135); tolerâncias de peças
   (136); terremoto de Tohoku, 2011, magnitude 9,0-9,1 (137); metro no SI (138); medidores digitais (139); quadrado
   como retângulo de maior área (140, fato matemático). Verificador: 6071 fichas, 0 erro. Manutenção: 585 antes e depois.
-- **Próximo lote exato:** 2011 regular D2, lote 6 (Q141-150, Matemática), arquivo
-  `scripts/fichas_enem/r2011reg_D2_lote06_Q141_150.py` (modelo: `r2011reg_D2_lote05_Q131_140.py`; finais em
+- **2011 regular D2, lote 6 (Q141-150), feito (27/12):** `scripts/fichas_enem/r2011reg_D2_lote06_Q141_150.py`.
+  Descomplica (10 páginas, 10 créditos): letras iguais ao gabarito nas 10 (B B C E E E E C A B). Contas refeitas à
+  mão: 141 (+60 min), 142 (média 17, mediana 18, moda 13,5), 143 (11,2 e 4,8), 145 (≈47,7 bilhões de L), 146
+  (1:25 000 000), 148 (11 200 pés), 149 (altura 1,7 m, IAC ≈ 27%), 150 ((−3, 1), distância √20). Q144 por
+  visualização: dois prismas iguais (cortes AD e BC) e duas pirâmides iguais (cortes AB e CD); conferir. "Mediana"
+  aparece na Q142 no sentido estatístico (é o assunto da questão), como em lotes anteriores. Atualidades de
+  conhecimento geral, não buscadas (conferir): OMS, 150 min de atividade por semana (141); Inmet (142); quadra
+  oficial de futsal 38-42 m por 20-25 m (143); pirâmides de Gizé (144); Brasil maior produtor e exportador de café
+  (145); mapas do IBGE (146); chapéu cônico asiático (147); vulcão Eyjafjallajökull, abril de 2010 (148); OMS e IMC
+  (149); distância e teorema de Pitágoras (150, fato matemático). Verificador: 6081 fichas, 0 erro. Manutenção: 585
+  antes e depois.
+- **Próximo lote exato:** 2011 regular D2, lote 7 (Q151-160, Matemática), arquivo
+  `scripts/fichas_enem/r2011reg_D2_lote07_Q151_160.py` (modelo: `r2011reg_D2_lote06_Q141_150.py`; finais em
   `docs/status/listas/descomplica_2011_D2.txt`).
 - **Questões com dúvida (2013 reaplicação D1):**
   - Q59: a página do Descomplica diz B no texto e 288/A no dado estruturado; a conta refeita dá B (gabarito).
