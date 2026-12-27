@@ -523,8 +523,19 @@
   analfabetos segundo o IBGE (115); Gilka Machado pioneira da poesia erótica feminina (116); fado patrimônio da Unesco
   em 2011 (117); slams (118); 274 línguas indígenas no Censo 2010 (119); "Pra não dizer que não falei das flores",
   1968 (120). Verificador: 6051 fichas, 0 erro. Manutenção: 585 antes e depois.
-- **Próximo lote exato:** 2011 regular D2, lote 4 (Q121-130), arquivo `scripts/fichas_enem/r2011reg_D2_lote04_Q121_130.py`
-  (modelo: `r2011reg_D2_lote03_Q111_120.py`; finais em `docs/status/listas/descomplica_2011_D2.txt`).
+- **2011 regular D2, lote 4 (Q121-130), feito (27/12):** `scripts/fichas_enem/r2011reg_D2_lote04_Q121_130.py`.
+  Descomplica (10 páginas, 10 créditos): letras iguais ao gabarito nas 10 (B D A E B C D C B A); as páginas só têm a
+  letra, sem comentário. Para a revisão: Q124 (o título do anúncio, "SE NO INVERNO É DIFÍCIL ACORDAR, IMAGINE DORMIR",
+  foi descrito sem citar a primeira parte, para não usar palavra da lista proibida); Q122 e Q123 usam o mesmo resumo
+  do anúncio do Conar (constante `CONAR` no script). Atualidades de conhecimento geral, não buscadas (conferir): Lei
+  9.433/1997 (121); Conar criado em 1980 (122); Código de Defesa do Consumidor, Lei 8.078/1990 (123); campanhas do
+  agasalho (124); Museu da Língua Portuguesa: 2006, incêndio em 2015, reabertura em 2021 (125); chuvas de abril de 2010
+  no Rio e em Niterói e Cemaden criado em 2011 (126); selo frontal da Anvisa desde 2022 (127); Acordo Ortográfico
+  obrigatório desde 2016 (128); "ele" como objeto na fala (129); usos da mandioca (130). Verificador: 6061 fichas,
+  0 erro. Manutenção: 585 antes e depois.
+- **Próximo lote exato:** 2011 regular D2, lote 5 (Q131-140; Linguagens 131-135 e Matemática 136-140), arquivo
+  `scripts/fichas_enem/r2011reg_D2_lote05_Q131_140.py` (modelo: `r2011reg_D2_lote04_Q121_130.py`; para Matemática,
+  ver os lotes de Matemática de `r2012reg_D2_*`; finais em `docs/status/listas/descomplica_2011_D2.txt`).
 - **Questões com dúvida (2013 reaplicação D1):**
   - Q59: a página do Descomplica diz B no texto e 288/A no dado estruturado; a conta refeita dá B (gabarito).
   - Q79: página de resolução não achada em duas buscas; ficha sem link de resolução, resposta refeita (E).
