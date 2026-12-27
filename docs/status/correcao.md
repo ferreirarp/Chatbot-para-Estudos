@@ -85,6 +85,15 @@ com "_sublinhar_"/"*grifar*" literais da 2016 2ª apl. D2 Q121 no pedido do subs
    gabarito desta prova; vale conferir o script que leu o gabarito e a tabela de habilidades/TRI.
    Aplicar em `edicoes.json`: Q179 gabarito E -> **D**; Q180 gabarito D -> **E**. Habilidade/TRI: como nos pedidos 8 a 10,
    conferir e perguntar à Roberta antes de mudar. Ao aplicar, marcar "pronto" aqui.
+12. Pedido da sessão de fichas (27/12; Roberta escolheu pedir à correção): 2011 2ª apl. D1 **Q20**
+   (`2011-reaplicacao-D1-CD3-Q020`, luditas em Nottingham, 1811; texto de E. P. Thompson). Banco = gabarito oficial: **C**
+   ("conquista de direitos trabalhistas pela atuação combativa dos sindicatos"); Descomplica e Plataforma Assaad dão C
+   (visto só em resumo do WebSearch, 27/12). Dúvida: o texto descreve amotinados destruindo armações de malha, o que é a
+   alternativa **D** ("destruição de máquinas que deterioravam as condições de vida e de trabalho"); e nas primeiras
+   décadas do século XIX as associações de trabalhadores eram proibidas na Inglaterra (Combination Acts, revogadas em
+   1824; conhecimento geral, conferir). Não é par trocado: Q19 (A) e Q21 não mostram sinal de troca. Pedido: conferir o
+   gabarito no PDF/gabarito do INEP (caderno 3) e se o item foi anulado ou descartado; depois a Roberta decide (manter C,
+   trocar para D, como na Q163 de 2011 D2, ou outra saída). Ao decidir, marcar "pronto" aqui; a ficha da Q20 só depois.
 
 **Próximo passo exato:** `git pull` e seguir o item 4 (2010): **partes 1, 2 e 3 feitas em 22/12** (2010 reconferido inteiro; não liberado:
 depende da revisão e do sim da Roberta). **2016 2ª aplicação** (pedido da download, 22/12): **1º e 2º dias conferidos e LIBERADA em 22/12** (decisão da Roberta: liberar já, antes da revisão dela; publicar continua dependendo da revisão e do sim). PDFs: `P2_02_AMARELO_CH_CN_2016_REG.pdf`

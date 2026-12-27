@@ -607,8 +607,8 @@
 - **Q20 (luditas, Nottingham 1811), esperando a Roberta:** gabarito oficial **C** ("conquista de direitos trabalhistas
   pela atuação combativa dos sindicatos"); Descomplica e Plataforma Assaad dão C (resumo do WebSearch, 27/12). Mas o
   texto de Thompson descreve a destruição de máquinas (D), e em 1811 as associações de trabalhadores eram proibidas na
-  Inglaterra (Combination Acts, até 1824; conhecimento geral, conferir). Opções: ficha com C explicando a leitura do
-  gabarito; ou pedido à correção para avaliar troca/descarte (como na Q163 de 2011 D2).
+  Inglaterra (Combination Acts, até 1824; conhecimento geral, conferir). **Roberta escolheu (27/12): pedido à correção**
+  (pedido 12 em `docs/status/correcao.md`); a ficha da Q20 só depois de marcado "pronto" lá.
 - **Próximo lote exato:** 2011 2ª aplicação D1, lote 3 (Q21-30), arquivo
   `scripts/fichas_enem/r2011rea_D1_lote03_Q021_030.py` (modelo: `r2011rea_D1_lote02_Q011_020.py`; finais em
   `docs/status/listas/descomplica_2011rea_D1.txt`). Firecrawl sem créditos até a renovação diária; sem ele, WebSearch
