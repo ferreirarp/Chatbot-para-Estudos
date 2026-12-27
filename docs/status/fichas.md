@@ -478,7 +478,17 @@
   vara; número de espécies de insetos; aquaponia; Aedes e zika/chikungunya; metano da pecuária brasileira): conferir na
   revisão. Verificador: 6016 fichas, 0 erro. Manutenção: 586 antes e depois. **90 de 90: prova 2011 regular D1
   concluída.**
-- **Próximo passo:** preparar a próxima prova (Roberta escolhe; pedir "Preparar próxima prova").
+- **2011 regular D2, preparado (27/12):** id `2011-regular-D2-CD7`, prova `2011_regular_D2_CD7` (caderno 7 azul; 95
+  questões: Linguagens Q91-135, com Q91-95 em espanhol e em inglês; Matemática Q136-180; habilidade do INEP no banco em
+  todas; nenhuma anulada). Comum: `scripts/fichas_enem/r2011reg_D2_comum.py` (cópia do `r2012reg_D2_comum.py` com ano,
+  prova e chaves trocados; o import carrega as 95 questões). Índice do 2º dia do Descomplica
+  (`.../2011/segundo-dia/`) visto na busca (firecrawl_search, 2 créditos) e aberto no firecrawl (1 crédito); links em
+  `docs/status/listas/descomplica_2011_D2.txt`, casados 95 de 95 pelas palavras do endereço contra o texto do banco
+  (o 96º link do índice é a proposta de redação, deixado de fora). Nenhuma ficha ainda. Verificador: 6016 fichas,
+  0 erro. Manutenção: 586.
+- **Próximo lote exato:** 2011 regular D2, lote 1 (Q91-95 em espanhol e inglês, 10 fichas), arquivo
+  `scripts/fichas_enem/r2011reg_D2_lote01_Q091_095.py` (modelo: lotes de `r2012reg_D2_*`; chaves "91-ingles",
+  "91-espanhol"; finais em `docs/status/listas/descomplica_2011_D2.txt`).
 - **Questões com dúvida (2013 reaplicação D1):**
   - Q59: a página do Descomplica diz B no texto e 288/A no dado estruturado; a conta refeita dá B (gabarito).
   - Q79: página de resolução não achada em duas buscas; ficha sem link de resolução, resposta refeita (E).
