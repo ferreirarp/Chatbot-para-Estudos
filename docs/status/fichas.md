@@ -664,11 +664,20 @@
   covid-19; IPCC e nível do mar; raças de cães; javali e Ibama; iodo no hipertireoidismo; Brasil Sorridente):
   conferir na revisão. Verificador: 6188 fichas, 8 erros (os falsos de 2012 D2). Manutenção: 585 antes e depois.
   **69 de 90** (Q20 esperando o pedido 12).
-- **Próximo lote exato:** 2011 2ª aplicação D1, lote 8 (Q71-80, Natureza), arquivo
-  `scripts/fichas_enem/r2011rea_D1_lote08_Q071_080.py` (modelo: `r2011rea_D1_lote07_Q061_070.py`; finais em
+- **2011 2ª aplicação D1, lote 8 (Q71-80, Natureza), feito (28/12):** `scripts/fichas_enem/r2011rea_D1_lote08_Q071_080.py`.
+  Firecrawl sem créditos: páginas não abertas; todas com `sem_letra=True`, resposta refeita por dois caminhos
+  (gabaritos E B B A C E A C B B). Figuras vistas (quadro do fogão Q72, fluxograma do PVC Q73, gráfico de oxigênio
+  Q75, charge Q77, tabela de minérios Q78). **Q78:** contas refeitas (pureza 75/80/85%; carvão 161/107/143 kg).
+  **Q74:** nota ao professor (recapitulação de Haeckel não é aceita hoje). Atualidades de conhecimento geral, sem
+  busca (agrotóxicos no Brasil; manuais digitais; cloro no tratamento de água; evo-devo; CETESB e DBO; Angra 3;
+  vacina da gripe com H1N1; aço e hidrogênio; Deepwater Horizon 2010; liquens e poluição): conferir na revisão.
+  Palavras proibidas procuradas no `.json` gerado: só aparecem no endereço do Descomplica da Q62 (link, não texto).
+  Verificador: 6198 fichas, 8 erros (os falsos de 2012 D2). Manutenção: 585 antes e depois. **79 de 90** (Q20
+  esperando o pedido 12).
+- **Próximo lote exato:** 2011 2ª aplicação D1, lote 9 (Q81-90, Natureza), arquivo
+  `scripts/fichas_enem/r2011rea_D1_lote09_Q081_090.py` (modelo: `r2011rea_D1_lote08_Q071_080.py`; finais em
   `docs/status/listas/descomplica_2011rea_D1.txt`). Com créditos do Firecrawl, abrir as páginas (lotes 2-8) e
-  trocar `sem_letra` onde a letra for vista. Antes do commit, procurar as palavras proibidas no `.json` gerado
-  (não só no script).
+  trocar `sem_letra` onde a letra for vista. Antes do commit, procurar as palavras proibidas no `.json` gerado.
 - **Questões com dúvida (2013 reaplicação D1):**
   - Q59: a página do Descomplica diz B no texto e 288/A no dado estruturado; a conta refeita dá B (gabarito).
   - Q79: página de resolução não achada em duas buscas; ficha sem link de resolução, resposta refeita (E).
