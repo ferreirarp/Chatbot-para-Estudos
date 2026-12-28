@@ -3938,5 +3938,519 @@
    "https://descomplica.com.br/gabarito-enem/questoes/2011-segunda-aplicacao/primeiro-dia/liquens-sao-associacoes-de-organismos-utilizados-para-monitoramento-da-qualidade-ar/",
    "https://descomplica.com.br/gabarito-enem/questoes/2011-segunda-aplicacao/primeiro-dia"
   ]
+ },
+ "81": {
+  "enunciado": "Reportagem (Folha, 2010): as **estruturas metal-orgânicas** são cristais metálicos **porosos** e estáveis, capazes de absorver e comprimir gases em espaços minúsculos. **Um grama** desse material, se espalhado, ocuparia uma área de pelo menos **5 000 m²**. Os cientistas esperam usá-los para produzir energia mais limpa e capturar gases do efeito estufa.\n\nA pergunta: a que se deve a grande eficiência desses materiais em absorver gás carbônico?",
+  "correta": "Os poros fazem o material ter uma área interna enorme: 1 grama esconde mais de 5 000 m² de superfície. A absorção do gás acontece **na superfície** dos poros. Quanto maior a **superfície de contato** entre o material e o gás carbônico, mais gás ele consegue reter. Resposta **D**.",
+  "distratores": {
+   "A": "A estabilidade mantém o material inteiro, mas não explica por que ele absorve tanto gás.",
+   "B": "Um material poroso tem densidade baixa, e não alta; e a densidade não explica a absorção.",
+   "C": "O material comprime os gases em espaços pequenos; quem ocupa grande área é a superfície dos poros, e não o gás.",
+   "E": "O texto mostra o contrário: pouca massa (1 grama) basta, por causa da grande área."
+  },
+  "dica": "O texto diz que 1 grama ocuparia mais de 5 000 m² se fosse espalhado. Que propriedade isso descreve?",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 81 do 1º dia do ENEM 2011, 2ª aplicação (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2011-segunda-aplicacao/primeiro-dia/chamadas-estruturas-metal-organicas-sao-cristais-metalicos-porosos-e-estaveis/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Química",
+    "conteudo": "Materiais, suas propriedades e usos",
+    "topico": "Propriedades de materiais",
+    "subtopico": "Materiais porosos e superfície de contato"
+   },
+   {
+    "disciplina": "Química",
+    "conteudo": "Relações da Química com as Tecnologias, a Sociedade e o Meio Ambiente",
+    "topico": "Química e ambiente",
+    "subtopico": "Captura de gás carbônico"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** relacionar a eficiência dos materiais porosos à grande superfície de contato com o gás.\n\n**O que facilita:** o dado dos 5 000 m² por grama aponta direto para a área de contato.\n\n**O que dificulta:** C mistura duas ideias do texto (comprimir gases e ocupar área) e atrai quem não lê com atenção quem ocupa a área.\n\n**Fonte:** há resolução publicada desta questão (ver recursos); a resposta foi refeita aqui por dois caminhos (a leitura da alternativa certa e a eliminação das outras) e coincide com o gabarito oficial.\n\n**Dados do INEP:** habilidade H2 de Ciências da Natureza (associar a solução de problemas de comunicação, transporte, saúde ou outro, com o correspondente desenvolvimento científico e tecnológico).\n\n**Habilidade na questão:** A H2 pede associar a solução de problemas de comunicação, transporte, saúde ou outro, com o correspondente desenvolvimento científico e tecnológico; aqui o passo decisivo é ligar a solução (capturar CO₂) à propriedade do material que a torna possível.",
+   "em_sala": "Peça que os alunos comparem quanto tempo um comprimido efervescente inteiro e um triturado levam para se dissolver em água, discutindo a superfície de contato.",
+   "atualidades": "O prêmio Nobel de Química de 2025 foi dado aos pesquisadores que desenvolveram as estruturas metal-orgânicas.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 81 do 1º dia do ENEM 2011, 2ª aplicação (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2011-segunda-aplicacao/primeiro-dia/chamadas-estruturas-metal-organicas-sao-cristais-metalicos-porosos-e-estaveis/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2011-segunda-aplicacao/primeiro-dia/chamadas-estruturas-metal-organicas-sao-cristais-metalicos-porosos-e-estaveis/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2011-segunda-aplicacao/primeiro-dia"
+  ]
+ },
+ "82": {
+  "enunciado": "Texto de Torres e outros (*Física: ciência e tecnologia*): o forno de micro-ondas usa ondas de **2,45 GHz** para mudar a orientação das moléculas de água bilhões de vezes por segundo. Essa frequência foi escolhida porque não é usada em comunicações e porque dá às moléculas o tempo de completar uma rotação: o forno funciona por **ressonância**. A velocidade das ondas eletromagnéticas é de cerca de **3 × 10⁸ m/s**.\n\nA pergunta: qual é, aproximadamente, o comprimento de onda da micro-onda, em centímetros?\n\nA) 0,12\nB) 1,22\nC) 8,17\nD) 12,2\nE) 817",
+  "correta": "Use v = λ × f, com f = 2,45 GHz = 2,45 × 10⁹ Hz:\n\nλ = v ÷ f = (3 × 10⁸) ÷ (2,45 × 10⁹) ≈ 0,122 m = **12,2 cm**.\n\nResposta **D**.",
+  "distratores": {
+   "A": "0,12 é o valor em metros, e não em centímetros.",
+   "B": "Erro de uma potência de 10 na conversão; o valor certo é 12,2 cm.",
+   "C": "Resultaria de inverter a divisão (f ÷ v) e ajustar as potências; o comprimento de onda é v ÷ f.",
+   "E": "Também vem de inverter a divisão; a conta certa é v ÷ f."
+  },
+  "dica": "Qual é a relação entre velocidade, frequência e comprimento de onda? Não esqueça que 1 GHz = 10⁹ Hz e passe o resultado para centímetros.",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 82 do 1º dia do ENEM 2011, 2ª aplicação (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2011-segunda-aplicacao/primeiro-dia/na-camara-de-cozimento-de-um-forno-de-micro-ondas-flutuacao-campo-eletrico-e-adequada/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Física",
+    "conteudo": "Oscilações, ondas, óptica e radiação",
+    "topico": "Propagação: relação entre velocidade, frequência e comprimento de onda",
+    "subtopico": "Comprimento de onda da micro-onda"
+   },
+   {
+    "disciplina": "Física",
+    "conteudo": "Oscilações, ondas, óptica e radiação",
+    "topico": "Fenômenos ondulatórios",
+    "subtopico": "Ressonância no forno de micro-ondas"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** calcular o comprimento de onda da micro-onda com a equação fundamental da ondulatória.\n\n**O que facilita:** a equação é conhecida e os dados estão no texto.\n\n**O que dificulta:** o aluno precisa converter giga-hertz em hertz e metros em centímetros; A é o resultado certo na unidade errada.\n\n**Fonte:** há resolução publicada desta questão (ver recursos); a resposta foi refeita aqui por dois caminhos (a leitura da alternativa certa e a eliminação das outras) e coincide com o gabarito oficial.\n\n**Dados do INEP:** habilidade H1 de Ciências da Natureza (reconhecer características ou propriedades de fenômenos ondulatórios ou oscilatórios, relacionando-os a seus usos em diferentes contextos).\n\n**Habilidade na questão:** A H1 pede reconhecer características ou propriedades de fenômenos ondulatórios ou oscilatórios, relacionando-os a seus usos em diferentes contextos; aqui o passo decisivo é aplicar v = λ × f a um aparelho do cotidiano.",
+   "em_sala": "Peça que os alunos coloquem uma barra de chocolate (sem prato giratório) no micro-ondas por poucos segundos e meçam a distância entre os pontos derretidos, que vale metade do comprimento de onda.",
+   "atualidades": "Muitos roteadores de Wi-Fi também usam a faixa de 2,4 GHz, perto da frequência do micro-ondas.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 82 do 1º dia do ENEM 2011, 2ª aplicação (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2011-segunda-aplicacao/primeiro-dia/na-camara-de-cozimento-de-um-forno-de-micro-ondas-flutuacao-campo-eletrico-e-adequada/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2011-segunda-aplicacao/primeiro-dia/na-camara-de-cozimento-de-um-forno-de-micro-ondas-flutuacao-campo-eletrico-e-adequada/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2011-segunda-aplicacao/primeiro-dia"
+  ]
+ },
+ "83": {
+  "enunciado": "Reportagem (Folha, 2010): cientistas descobriram como \"tapar o nariz\" do mosquito *Anopheles*, que fareja suas vítimas com as antenas. Eles entenderam como as antenas captam cheiros e listaram substâncias que bloqueiam a detecção dos odores. Isso permitiria criar repelentes muito mais precisos.\n\nA pergunta: se a descoberta valer para outros insetos, que doenças do Brasil ela pode ajudar a combater?",
+  "correta": "A descoberta serve contra **insetos que transmitem doenças** ao picar. É preciso escolher a alternativa em que **todas** as doenças são transmitidas por insetos:\n- **doença de Chagas:** barbeiro;\n- **dengue** e **febre amarela:** mosquitos (como o *Aedes aegypti*);\n- **leishmaniose:** mosquito-palha.\n\nResposta **C**.",
+  "distratores": {
+   "A": "A leptospirose é transmitida pela urina de ratos, e não por insetos.",
+   "B": "A meningite é transmitida pelo ar, entre pessoas; e a peste bubônica, pela pulga do rato, que não fareja como os mosquitos do texto.",
+   "D": "A cólera vem de água e alimentos contaminados, e a hanseníase (lepra), do contato prolongado entre pessoas.",
+   "E": "A cólera e a leptospirose não são transmitidas por insetos."
+  },
+  "dica": "Para cada doença, pergunte: quem transmite? Escolha a alternativa em que todas são transmitidas por insetos.",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 83 do 1º dia do ENEM 2011, 2ª aplicação (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2011-segunda-aplicacao/primeiro-dia/um-grupo-internacional-de-cientistas-achou-um-modo-de-tapar-o-nariz-mosquito-genero/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Qualidade de vida das populações humanas",
+    "topico": "Principais doenças que afetam a população brasileira: caracterização, prevenção e profilaxia",
+    "subtopico": "Doenças transmitidas por insetos"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** identificar as doenças transmitidas por insetos vetores.\n\n**O que facilita:** dengue e febre amarela são conhecidas como doenças de mosquito.\n\n**O que dificulta:** várias alternativas misturam doenças de insetos com outras; o aluno precisa conhecer o modo de transmissão de cada uma, inclusive da leishmaniose e da leptospirose.\n\n**Fonte:** há resolução publicada desta questão (ver recursos); a resposta foi refeita aqui por dois caminhos (a leitura da alternativa certa e a eliminação das outras) e coincide com o gabarito oficial.\n\nNota ao professor: a peste bubônica é transmitida pela pulga, que também é um inseto; a alternativa B está errada por causa da meningite, que não tem inseto vetor.\n\n**Dados do INEP:** habilidade H30 de Ciências da Natureza (avaliar propostas de alcance individual ou coletivo, identificando aquelas que visam à preservação e a implementação da saúde individual, coletiva ou do ambiente).\n\n**Habilidade na questão:** A H30 pede avaliar propostas de alcance individual ou coletivo, identificando aquelas que visam à preservação e a implementação da saúde individual, coletiva ou do ambiente; aqui o passo decisivo é ligar a nova forma de prevenção às doenças em que ela teria efeito.",
+   "em_sala": "Peça que os alunos montem uma tabela com doenças comuns no Brasil, o agente causador e a forma de transmissão de cada uma.",
+   "atualidades": "O Brasil registrou números recordes de casos de dengue em 2024, segundo o Ministério da Saúde.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 83 do 1º dia do ENEM 2011, 2ª aplicação (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2011-segunda-aplicacao/primeiro-dia/um-grupo-internacional-de-cientistas-achou-um-modo-de-tapar-o-nariz-mosquito-genero/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2011-segunda-aplicacao/primeiro-dia/um-grupo-internacional-de-cientistas-achou-um-modo-de-tapar-o-nariz-mosquito-genero/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2011-segunda-aplicacao/primeiro-dia"
+  ]
+ },
+ "84": {
+  "enunciado": "Texto (*Minas Faz Ciência*, 2009): conhecer como uma doença se transmite ajuda a controlá-la. A **esquistossomose mansônica**, doença parasitária, é um problema de saúde pública no Brasil. O diagnóstico e o tratamento são relativamente simples, mas a erradicação só é possível com **medidas que interrompam o ciclo de vida do parasita**.\n\nA pergunta: que proposta será eficaz no controle da doença e na manutenção da saúde geral da população?",
+  "correta": "No ciclo da esquistossomose, os **ovos** do verme saem nas **fezes** da pessoa doente. Se chegam à água, viram larvas que infectam o **caramujo**; do caramujo saem outras larvas (cercárias), que entram pela **pele** de quem entra na água. Construir **instalações sanitárias** impede que as fezes cheguem à água: o ciclo é interrompido, e o saneamento ainda previne outras doenças. Resposta **B**.",
+  "distratores": {
+   "A": "Envenenar as lagoas mata outros seres vivos e contamina a água usada pela população, o que prejudica a saúde geral.",
+   "C": "A infecção acontece principalmente pela pele, no contato com a água; não beber a água não impede o contágio.",
+   "D": "A esquistossomose não se transmite pela carne; essa é a forma de transmissão da teníase.",
+   "E": "A esquistossomose não se transmite pela ingestão de hortaliças; a larva entra pela pele."
+  },
+  "dica": "Por onde o ovo do verme sai do corpo e como ele chega à água? Que medida impede esse caminho?",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 84 do 1º dia do ENEM 2011, 2ª aplicação (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2011-segunda-aplicacao/primeiro-dia/conhecer-o-mecanismo-de-transmissao-e-disseminacao-de-uma-dada-enfermidade-e-de-muita-importancia/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Qualidade de vida das populações humanas",
+    "topico": "Principais doenças que afetam a população brasileira: caracterização, prevenção e profilaxia",
+    "subtopico": "Esquistossomose e seu ciclo"
+   },
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Ecologia e ciências ambientais",
+    "topico": "Noções de saneamento básico",
+    "subtopico": "Instalações sanitárias"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** escolher o saneamento como medida que interrompe o ciclo da esquistossomose sem prejudicar a população.\n\n**O que facilita:** o texto diz que a erradicação exige interromper o ciclo.\n\n**O que dificulta:** A interrompe o ciclo, mas fere a condição de manter a saúde geral; C, D e E exigem conhecer a forma de contágio.\n\n**Fonte:** há resolução publicada desta questão (ver recursos); a resposta foi refeita aqui por dois caminhos (a leitura da alternativa certa e a eliminação das outras) e coincide com o gabarito oficial.\n\n**Dados do INEP:** habilidade H4 de Ciências da Natureza (avaliar propostas de intervenção no ambiente, considerando a qualidade da vida humana ou medidas de conservação, recuperação ou utilização sustentável da biodiversidade).\n\n**Habilidade na questão:** A H4 pede avaliar propostas de intervenção no ambiente, considerando a qualidade da vida humana ou medidas de conservação, recuperação ou utilização sustentável da biodiversidade; aqui o passo decisivo é pesar a eficácia contra o parasita e o efeito sobre a saúde e o ambiente.",
+   "em_sala": "Peça que os alunos desenhem o ciclo da esquistossomose e marquem em que ponto cada alternativa da questão agiria.",
+   "atualidades": "A esquistossomose também é chamada de \"barriga-d'água\" e está ligada à falta de esgoto tratado em várias regiões do país.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 84 do 1º dia do ENEM 2011, 2ª aplicação (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2011-segunda-aplicacao/primeiro-dia/conhecer-o-mecanismo-de-transmissao-e-disseminacao-de-uma-dada-enfermidade-e-de-muita-importancia/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2011-segunda-aplicacao/primeiro-dia/conhecer-o-mecanismo-de-transmissao-e-disseminacao-de-uma-dada-enfermidade-e-de-muita-importancia/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2011-segunda-aplicacao/primeiro-dia"
+  ]
+ },
+ "85": {
+  "enunciado": "A força de atrito depende do contato entre os corpos: ela se opõe à tendência de deslocamento e é causada pelas irregularidades entre as superfícies. A figura mostra um bloco sobre uma superfície com quatro setas: uma para a **direita**, aplicada no bloco; uma para a **esquerda**, na base do bloco, rente à superfície; uma para **cima**; e uma para **baixo**. Um detalhe ampliado mostra as irregularidades entre as superfícies.\n\nA pergunta: que vetores representam, respectivamente, a força que provoca o deslocamento e o atrito?\n\nA) → e ←\nB) ↓ e ↑\nC) → e ↓\nD) ↑ e ←\nE) ↓ e ←",
+  "correta": "A força que **provoca o deslocamento** é a seta para a **direita** (→), aplicada no bloco. O **atrito** age no contato entre as superfícies e se **opõe** ao deslocamento: é a seta para a **esquerda** (←), na base do bloco. As setas para cima e para baixo são a força normal e o peso, que não deslocam o bloco na horizontal. Resposta **A**.",
+  "distratores": {
+   "B": "São o peso (para baixo) e a força normal (para cima); nenhuma delas provoca o deslocamento horizontal nem é o atrito.",
+   "C": "A seta para a direita está certa, mas a para baixo é o peso, e não o atrito.",
+   "D": "A seta para a esquerda é o atrito, mas a para cima é a força normal, que não provoca o deslocamento.",
+   "E": "A seta para a esquerda é o atrito, mas a para baixo é o peso, e não a força que provoca o deslocamento."
+  },
+  "dica": "O atrito é sempre contrário ao movimento. Se o bloco é empurrado para a direita, para onde aponta o atrito?",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 85 do 1º dia do ENEM 2011, 2ª aplicação (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2011-segunda-aplicacao/primeiro-dia/forca-de-atrito-e-uma-forca-que-depende-contato-entre-corpos-pode-ser-definida-como-uma-forca/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Física",
+    "conteudo": "O movimento, o equilíbrio e a descoberta de leis físicas",
+    "topico": "Força de atrito, força peso, força normal de contato e tração",
+    "subtopico": "Atrito e força aplicada"
+   },
+   {
+    "disciplina": "Física",
+    "conteudo": "O movimento, o equilíbrio e a descoberta de leis físicas",
+    "topico": "Diagramas de forças",
+    "subtopico": "Forças sobre um bloco"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** identificar a força aplicada e a força de atrito num diagrama de forças.\n\n**O que facilita:** o texto define o atrito como força de oposição ao deslocamento.\n\n**O que dificulta:** D e E acertam o atrito e atraem quem não identifica bem a força que provoca o deslocamento; o aluno precisa reconhecer o peso e a normal.\n\n**Fonte:** há resolução publicada desta questão (ver recursos); a resposta foi refeita aqui por dois caminhos (a leitura da alternativa certa e a eliminação das outras) e coincide com o gabarito oficial.\n\n**Dados do INEP:** habilidade H20 de Ciências da Natureza (caracterizar causas ou efeitos dos movimentos de partículas, substâncias, objetos ou corpos celestes).\n\n**Habilidade na questão:** A H20 pede caracterizar causas ou efeitos dos movimentos de partículas, substâncias, objetos ou corpos celestes; aqui o passo decisivo é ligar cada seta da figura a uma força e ao seu efeito no movimento.",
+   "em_sala": "Peça que os alunos puxem uma caixa sobre superfícies diferentes (piso liso, tapete) com um dinamômetro ou um elástico e comparem a força necessária.",
+   "atualidades": "Pneus com sulcos gastos têm menos atrito com o asfalto molhado, por isso a lei de trânsito fixa uma profundidade mínima para os sulcos.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 85 do 1º dia do ENEM 2011, 2ª aplicação (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2011-segunda-aplicacao/primeiro-dia/forca-de-atrito-e-uma-forca-que-depende-contato-entre-corpos-pode-ser-definida-como-uma-forca/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2011-segunda-aplicacao/primeiro-dia/forca-de-atrito-e-uma-forca-que-depende-contato-entre-corpos-pode-ser-definida-como-uma-forca/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2011-segunda-aplicacao/primeiro-dia"
+  ]
+ },
+ "86": {
+  "enunciado": "Um detector de mentiras é um circuito simples que inclui o corpo humano, do indicador direito ao indicador esquerdo. Um amperímetro sensível mostra a corrente quando uma tensão é aplicada, mas **a pessoa não sente a corrente**. Se ela mente, a condutividade do corpo muda um pouco, e a corrente medida também.\n\nA pergunta: como devem ser a resistência dos fios, a tensão aplicada e a resistência interna do medidor para o detector funcionar bem?",
+  "correta": "- **Fios:** resistência **pequena**, para não mascarar as pequenas variações da resistência do corpo.\n- **Tensão:** **pequena**, para a pessoa não sentir a corrente, como diz o texto.\n- **Amperímetro:** resistência interna **desprezível**, como todo amperímetro ideal, para não alterar a corrente que mede.\n\nResposta **E**.",
+  "distratores": {
+   "A": "Tensão alta faria a pessoa sentir a corrente; e amperímetro com resistência alta alteraria a corrente medida.",
+   "B": "Fios de alta resistência e medidor de alta resistência diminuiriam a corrente e esconderiam as variações do corpo.",
+   "C": "Fios de alta resistência e tensão alta contrariam o funcionamento descrito: a corrente seria mascarada e sentida.",
+   "D": "Fios e medidor estão certos, mas a tensão alta faria a pessoa sentir a corrente."
+  },
+  "dica": "O texto diz que a pessoa não sente a corrente. A tensão deve ser alta ou baixa? E um amperímetro ideal tem resistência grande ou desprezível?",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 86 do 1º dia do ENEM 2011, 2ª aplicação (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2011-segunda-aplicacao/primeiro-dia/um-detector-de-mentiras-consiste-em-um-circuito-eletrico-simples-qual-faz-parte-o-corpo-humano/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Física",
+    "conteudo": "Fenômenos Elétricos e Magnéticos",
+    "topico": "Medidores elétricos",
+    "subtopico": "Amperímetro ideal"
+   },
+   {
+    "disciplina": "Física",
+    "conteudo": "Fenômenos Elétricos e Magnéticos",
+    "topico": "Resistência elétrica e resistividade",
+    "subtopico": "Resistência dos fios"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** dimensionar os parâmetros de um circuito de medição sensível ligado ao corpo humano.\n\n**O que facilita:** o texto informa que a pessoa não sente a corrente, o que leva à tensão baixa.\n\n**O que dificulta:** o aluno precisa saber que o amperímetro ideal tem resistência desprezível; D atrai quem acerta os fios e o medidor e esquece a segurança.\n\n**Fonte:** há resolução publicada desta questão (ver recursos); a resposta foi refeita aqui por dois caminhos (a leitura da alternativa certa e a eliminação das outras) e coincide com o gabarito oficial.\n\n**Dados do INEP:** habilidade H5 de Ciências da Natureza (dimensionar circuitos ou dispositivos elétricos de uso cotidiano).\n\n**Habilidade na questão:** A H5 pede dimensionar circuitos ou dispositivos elétricos de uso cotidiano; aqui o passo decisivo é escolher cada parâmetro pelo efeito que ele tem na medida e na segurança.",
+   "em_sala": "Peça que os alunos usem um multímetro para medir a resistência entre os dedos com as mãos secas e úmidas e comparem os valores.",
+   "atualidades": "Os resultados de detectores de mentira não são aceitos como prova em muitos tribunais, porque a resposta do corpo também muda com o nervosismo.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 86 do 1º dia do ENEM 2011, 2ª aplicação (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2011-segunda-aplicacao/primeiro-dia/um-detector-de-mentiras-consiste-em-um-circuito-eletrico-simples-qual-faz-parte-o-corpo-humano/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2011-segunda-aplicacao/primeiro-dia/um-detector-de-mentiras-consiste-em-um-circuito-eletrico-simples-qual-faz-parte-o-corpo-humano/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2011-segunda-aplicacao/primeiro-dia"
+  ]
+ },
+ "87": {
+  "enunciado": "Reportagem (G1, 2008): o *escargot* é um caramujo comestível da culinária francesa. Nos anos 1980, empresários trouxeram ao Brasil uma espécie de **caramujo africano** para vender como *escargot*. Ele se mostrou inútil para a culinária e foi solto no ambiente. Hoje é um sério problema ambiental em vários estados.\n\nA pergunta: além do clima favorável, que fator contribui para a explosão populacional do caramujo africano no Brasil?",
+  "correta": "Uma espécie trazida de outro continente chega sem os predadores, parasitas e doenças que controlavam sua população no lugar de origem. Sem **inimigos naturais**, e com clima e alimento favoráveis, a população cresce sem controle. Resposta **A**.",
+  "distratores": {
+   "B": "Uma alta mortalidade dos ovos diminuiria a população, e não a faria explodir.",
+   "C": "Pouco alimento limitaria o crescimento da população.",
+   "D": "Áreas desmatadas não explicam a explosão; o caramujo invade até áreas urbanas, como mostra a reportagem.",
+   "E": "Muitos competidores nativos limitariam o crescimento do caramujo, e não o favoreceriam."
+  },
+  "dica": "O que controla o tamanho de uma população na natureza? O que falta para o caramujo africano aqui no Brasil?",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 87 do 1º dia do ENEM 2011, 2ª aplicação (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2011-segunda-aplicacao/primeiro-dia/escargot-e-um-caramujo-comestivel-especialmente-utilizado-na-culinaria-francesa/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Ecologia e ciências ambientais",
+    "topico": "Dinâmica de populações",
+    "subtopico": "Espécie exótica invasora"
+   },
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Ecologia e ciências ambientais",
+    "topico": "Interações entre os seres vivos",
+    "subtopico": "Ausência de predadores naturais"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** relacionar a explosão populacional de uma espécie exótica à ausência de inimigos naturais.\n\n**O que facilita:** as alternativas B, C e E descrevem fatores que limitam populações, o que deixa A em destaque.\n\n**O que dificulta:** D atrai quem associa qualquer problema ambiental ao desmatamento.\n\n**Fonte:** há resolução publicada desta questão (ver recursos); a resposta foi refeita aqui por dois caminhos (a leitura da alternativa certa e a eliminação das outras) e coincide com o gabarito oficial.\n\n**Dados do INEP:** habilidade H28 de Ciências da Natureza (associar características adaptativas dos organismos com seu modo de vida ou com seus limites de distribuição em diferentes ambientes, em especial em ambientes brasileiros).\n\n**Habilidade na questão:** A H28 pede associar características adaptativas dos organismos com seu modo de vida ou com seus limites de distribuição em diferentes ambientes, em especial em ambientes brasileiros; aqui o passo decisivo é ver que o limite natural da população (os inimigos) não existe no novo ambiente.",
+   "em_sala": "Peça que os alunos pesquisem os cuidados recomendados para recolher caramujos africanos (luvas, sacos) e por que eles podem transmitir doenças.",
+   "atualidades": "O caramujo africano (*Achatina fulica*) pode hospedar vermes que causam doenças em pessoas, e prefeituras orientam a recolhê-lo com luvas.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 87 do 1º dia do ENEM 2011, 2ª aplicação (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2011-segunda-aplicacao/primeiro-dia/escargot-e-um-caramujo-comestivel-especialmente-utilizado-na-culinaria-francesa/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2011-segunda-aplicacao/primeiro-dia/escargot-e-um-caramujo-comestivel-especialmente-utilizado-na-culinaria-francesa/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2011-segunda-aplicacao/primeiro-dia"
+  ]
+ },
+ "88": {
+  "enunciado": "Texto de C. M. Porto (*Revista Brasileira de Ensino de Física*): segundo **Aristóteles**, os elementos deslocados de seu lugar natural tendem a voltar a ele (movimento natural). No **movimento forçado**, um corpo só continuaria se movendo **enquanto houvesse uma causa**; cessada a causa, ele pararia ou passaria a ter um movimento natural.\n\nA pergunta: que lei de Newton confrontou a ideia de Aristóteles sobre o movimento forçado?\n\nA) Inércia\nB) Ação e reação\nC) Gravitação universal\nD) Conservação da massa\nE) Conservação da energia",
+  "correta": "Para Aristóteles, sem uma causa (força), o movimento acaba. A **lei da inércia** de Newton diz o contrário: um corpo em movimento **continua em movimento retilíneo e uniforme** se nenhuma força resultante agir sobre ele. Não é preciso uma causa para manter o movimento; ela é necessária só para mudá-lo. Resposta **A**.",
+  "distratores": {
+   "B": "A lei da ação e reação trata das forças entre dois corpos; não discute se o movimento precisa de uma causa para continuar.",
+   "C": "A gravitação universal explica a atração entre massas, e não a manutenção do movimento sem causa.",
+   "D": "A conservação da massa é um princípio da química (Lavoisier), e não uma lei de Newton sobre o movimento.",
+   "E": "A conservação da energia não foi formulada por Newton e não trata da ideia de causa do movimento."
+  },
+  "dica": "Aristóteles dizia que, sem causa, o corpo para. Que lei diz que um corpo sem força resultante continua se movendo?",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 88 do 1º dia do ENEM 2011, 2ª aplicação (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2011-segunda-aplicacao/primeiro-dia/segundo-aristoteles-uma-vez-deslocados-de-seu-local-natural-os-elementos-tendem/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Física",
+    "conteudo": "O movimento, o equilíbrio e a descoberta de leis físicas",
+    "topico": "Relação histórica entre força e movimento",
+    "subtopico": "Aristóteles e Newton"
+   },
+   {
+    "disciplina": "Física",
+    "conteudo": "O movimento, o equilíbrio e a descoberta de leis físicas",
+    "topico": "Conceito de inércia",
+    "subtopico": "Lei da inércia"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** reconhecer que a lei da inércia contradiz a ideia aristotélica de que o movimento exige uma causa constante.\n\n**O que facilita:** a ideia de \"continuar em movimento sem causa\" leva direto à inércia.\n\n**O que dificulta:** o aluno precisa entender a ideia de Aristóteles para ver qual lei a contradiz.\n\n**Fonte:** há resolução publicada desta questão (ver recursos); a resposta foi refeita aqui por dois caminhos (a leitura da alternativa certa e a eliminação das outras) e coincide com o gabarito oficial.\n\n**Dados do INEP:** habilidade H3 de Ciências da Natureza (confrontar interpretações científicas com interpretações baseadas no senso comum, ao longo do tempo ou em diferentes culturas).\n\n**Habilidade na questão:** A H3 pede confrontar interpretações científicas com interpretações baseadas no senso comum, ao longo do tempo ou em diferentes culturas; aqui o passo decisivo é comparar a ideia antiga, próxima do senso comum, com a lei de Newton.",
+   "em_sala": "Peça que os alunos empurrem um carrinho sobre o piso e sobre uma superfície bem lisa e discutam por que ele para, à luz das ideias de Aristóteles e de Newton.",
+   "atualidades": "Sondas espaciais como as Voyager seguem viajando há décadas, com os motores desligados, como prevê a lei da inércia.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 88 do 1º dia do ENEM 2011, 2ª aplicação (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2011-segunda-aplicacao/primeiro-dia/segundo-aristoteles-uma-vez-deslocados-de-seu-local-natural-os-elementos-tendem/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2011-segunda-aplicacao/primeiro-dia/segundo-aristoteles-uma-vez-deslocados-de-seu-local-natural-os-elementos-tendem/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2011-segunda-aplicacao/primeiro-dia"
+  ]
+ },
+ "89": {
+  "enunciado": "A tecnologia do DNA recombinante é usada na produção animal, vegetal e microbiana, por exemplo para obter substâncias usadas em alimentos e medicamentos. As **bactérias** são os organismos mais usados nessa técnica.\n\nA pergunta: que características das bactérias favorecem o uso nessa tecnologia?",
+  "correta": "As bactérias têm um **cromossomo circular** de DNA, solto no citoplasma (não há núcleo), além de pequenos DNAs circulares, os plasmídeos, onde se inserem os genes de interesse. Elas se reproduzem por **bipartição**, uma reprodução assexuada muito rápida: em pouco tempo, uma bactéria modificada dá origem a milhões de cópias, todas com o gene inserido. Resposta **B**.",
+  "distratores": {
+   "A": "O cromossomo bacteriano é circular, e não linear.",
+   "C": "Bactérias não têm histonas associadas ao cromossomo, como os eucariontes, e não fazem meiose.",
+   "D": "O cromossomo bacteriano não é isolado por membrana: as bactérias não têm núcleo.",
+   "E": "O cromossomo bacteriano é circular e não fica isolado por membrana."
+  },
+  "dica": "As bactérias têm núcleo? Seu cromossomo é linear ou circular? Como elas se reproduzem?",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 89 do 1º dia do ENEM 2011, 2ª aplicação (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2011-segunda-aplicacao/primeiro-dia/tecnologia-dna-recombinante-tem-sido-utilizada-na-producao-animal-vegetal-e-microbiana/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Moléculas, células e tecidos",
+    "topico": "Noções sobre células-tronco, clonagem e tecnologia do DNA recombinante",
+    "subtopico": "Bactérias no DNA recombinante"
+   },
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Identidade dos seres vivos",
+    "topico": "Vírus, procariontes e eucariontes",
+    "subtopico": "Características das bactérias"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** reconhecer as características das bactérias que as tornam úteis na tecnologia do DNA recombinante.\n\n**O que facilita:** a reprodução assexuada rápida das bactérias é conhecida.\n\n**O que dificulta:** as alternativas combinam características corretas e erradas; o aluno precisa saber que o cromossomo é circular e não fica dentro de membrana.\n\n**Fonte:** há resolução publicada desta questão (ver recursos); a resposta foi refeita aqui por dois caminhos (a leitura da alternativa certa e a eliminação das outras) e coincide com o gabarito oficial.\n\n**Dados do INEP:** habilidade H14 de Ciências da Natureza (identificar padrões em fenômenos e processos vitais dos organismos, como manutenção do equilíbrio interno, defesa, relações com o ambiente, sexualidade, entre outros).\n\n**Habilidade na questão:** A H14 pede identificar padrões em fenômenos e processos vitais dos organismos, como manutenção do equilíbrio interno, defesa, relações com o ambiente, sexualidade, entre outros; aqui o passo decisivo é ligar a organização celular e a reprodução das bactérias à produção em larga escala.",
+   "em_sala": "Peça que os alunos calculem quantas bactérias existiriam depois de 5 horas, partindo de uma só e supondo uma divisão a cada 20 minutos.",
+   "atualidades": "A insulina usada por pessoas com diabetes é produzida há décadas por microrganismos modificados com o gene humano.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 89 do 1º dia do ENEM 2011, 2ª aplicação (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2011-segunda-aplicacao/primeiro-dia/tecnologia-dna-recombinante-tem-sido-utilizada-na-producao-animal-vegetal-e-microbiana/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2011-segunda-aplicacao/primeiro-dia/tecnologia-dna-recombinante-tem-sido-utilizada-na-producao-animal-vegetal-e-microbiana/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2011-segunda-aplicacao/primeiro-dia"
+  ]
+ },
+ "90": {
+  "enunciado": "Charge de S. Harris (*A Ciência ri*): dois peixes nadam e um diz ao outro: \"Isso é terrível. Se o plâncton entrar em greve, isso vai destruir toda a cadeia alimentar.\" A charge trata da transferência de matéria numa cadeia alimentar. As alternativas são esquemas com produtores (**P**) e consumidores primário (**C1**), secundário (**C2**) e terciário (**C3**), com setas de entrada e saída de energia.\n\nA pergunta: que esquema representa o fluxo de energia nos níveis tróficos?",
+  "correta": "A energia entra na cadeia pelos **produtores** (luz do Sol na fotossíntese) e passa **num só sentido**: P → C1 → C2 → C3. Em **cada nível**, parte da energia **sai** da cadeia, perdida como calor na respiração e nas atividades dos seres vivos. Por isso o esquema certo tem uma entrada no início, setas num só sentido entre os níveis e **setas de saída em todos os níveis**. É o esquema **E**.",
+  "distratores": {
+   "A": "Mostra setas voltando de C1 para P, de C2 para C1 e de C3 para C2; o fluxo de energia não volta.",
+   "B": "Mostra um ciclo (C3 → P) e entradas de energia nos consumidores; energia não circula em ciclo, e os consumidores não recebem energia de fora da cadeia.",
+   "C": "Mostra entradas de energia em cada consumidor, vindas de fora; os consumidores só recebem energia do nível anterior, e falta a perda de energia em cada nível.",
+   "D": "Mostra um ciclo de volta ao produtor; a matéria circula, mas a energia não."
+  },
+  "dica": "A energia de uma cadeia alimentar volta para os produtores? Em que níveis ela se perde como calor?",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 90 do 1º dia do ENEM 2011, 2ª aplicação (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2011-segunda-aplicacao/primeiro-dia/charge-ilustra-transferencia-de-materia-numa-cadeia-alimentar-considerando-setas-indicativas/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Ecologia e ciências ambientais",
+    "topico": "Fluxo de energia no ecossistema",
+    "subtopico": "Fluxo unidirecional de energia"
+   },
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Ecologia e ciências ambientais",
+    "topico": "A comunidade biológica: teia alimentar, sucessão e comunidade clímax",
+    "subtopico": "Níveis tróficos"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** identificar o esquema de fluxo de energia unidirecional, com perdas em cada nível trófico.\n\n**O que facilita:** a ideia de que a energia segue do produtor ao consumidor é conhecida.\n\n**O que dificulta:** B e D mostram ciclos, que valem para a matéria e não para a energia; a charge fala em matéria, o que pode confundir.\n\n**Fonte:** há resolução publicada desta questão (ver recursos); a resposta foi refeita aqui por dois caminhos (a leitura da alternativa certa e a eliminação das outras) e coincide com o gabarito oficial.\n\n**Dados do INEP:** habilidade H9 de Ciências da Natureza (compreender a importância dos ciclos biogeoquímicos ou do fluxo energia para a vida, ou da ação de agentes ou fenômenos que podem causar alterações nesses processos).\n\n**Habilidade na questão:** A H9 pede compreender a importância dos ciclos biogeoquímicos ou do fluxo energia para a vida, ou da ação de agentes ou fenômenos que podem causar alterações nesses processos; aqui o passo decisivo é separar o ciclo da matéria do fluxo da energia.",
+   "em_sala": "Peça que os alunos montem uma pirâmide de energia com números (por exemplo, 10 000 unidades nos produtores e cerca de 10% passando a cada nível) e discutam por que as cadeias têm poucos níveis.",
+   "atualidades": "O fitoplâncton dos oceanos é a base das cadeias alimentares marinhas e produz grande parte do oxigênio da Terra.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 90 do 1º dia do ENEM 2011, 2ª aplicação (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2011-segunda-aplicacao/primeiro-dia/charge-ilustra-transferencia-de-materia-numa-cadeia-alimentar-considerando-setas-indicativas/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2011-segunda-aplicacao/primeiro-dia/charge-ilustra-transferencia-de-materia-numa-cadeia-alimentar-considerando-setas-indicativas/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2011-segunda-aplicacao/primeiro-dia"
+  ]
  }
 }

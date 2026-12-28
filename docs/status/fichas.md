@@ -674,10 +674,19 @@
   Palavras proibidas procuradas no `.json` gerado: só aparecem no endereço do Descomplica da Q62 (link, não texto).
   Verificador: 6198 fichas, 8 erros (os falsos de 2012 D2). Manutenção: 585 antes e depois. **79 de 90** (Q20
   esperando o pedido 12).
-- **Próximo lote exato:** 2011 2ª aplicação D1, lote 9 (Q81-90, Natureza), arquivo
-  `scripts/fichas_enem/r2011rea_D1_lote09_Q081_090.py` (modelo: `r2011rea_D1_lote08_Q071_080.py`; finais em
-  `docs/status/listas/descomplica_2011rea_D1.txt`). Com créditos do Firecrawl, abrir as páginas (lotes 2-8) e
-  trocar `sem_letra` onde a letra for vista. Antes do commit, procurar as palavras proibidas no `.json` gerado.
+- **2011 2ª aplicação D1, lote 9 (Q81-90, Natureza), feito (28/12):** `scripts/fichas_enem/r2011rea_D1_lote09_Q081_090.py`.
+  Firecrawl sem créditos: páginas não abertas; todas com `sem_letra=True`, resposta refeita por dois caminhos
+  (gabaritos D D C B A E A A B E). Figuras vistas (setas Q85 e alternativas; charge e esquemas Q90). **Q82:** conta
+  refeita (λ ≈ 12,2 cm). **Q83:** nota ao professor (pulga também é inseto; B cai pela meningite). Atualidades
+  conferidas em WebSearch (28/12): Nobel de Química 2025 para as estruturas metal-orgânicas (RTP, FAPESP); recorde de
+  dengue em 2024 (Ministério da Saúde, CNN Brasil). As demais, de conhecimento geral (Wi-Fi 2,4 GHz; barriga-d'água;
+  sulcos de pneu; detector de mentiras em tribunais; *Achatina fulica*; Voyager; insulina; fitoplâncton): conferir na
+  revisão. Verificador: 6208 fichas, 8 erros (os falsos de 2012 D2). Manutenção: 585 antes e depois.
+  **89 de 90: D1 completo, menos a Q20** (esperando o pedido 12 em `docs/status/correcao.md`).
+- **Próximo lote exato:** 2011 2ª aplicação D2 (caderno 7, ou o caderno que o banco usar), lote 1. Antes: ver o
+  caderno e preparar o `comum` e a lista do Descomplica, como em D1. Lembrar a Q163 (gabarito trocado para D pela
+  Roberta em 20/12: a ficha explica que o oficial era B, a conta dá D e o INEP anulou o item). Com créditos do
+  Firecrawl, abrir as páginas de D1 (lotes 2-9) e trocar `sem_letra` onde a letra for vista.
 - **Questões com dúvida (2013 reaplicação D1):**
   - Q59: a página do Descomplica diz B no texto e 288/A no dado estruturado; a conta refeita dá B (gabarito).
   - Q79: página de resolução não achada em duas buscas; ficha sem link de resolução, resposta refeita (E).
