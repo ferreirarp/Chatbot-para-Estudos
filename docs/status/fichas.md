@@ -637,9 +637,16 @@
   de terra no Censo Agropecuário; Consciência Negra feriado pela Lei 14.759/2023; trabalhadores de aplicativo):
   conferir na revisão. Verificador: 6158 fichas, 8 erros (os falsos de 2012 D2). Manutenção: 585 antes e depois.
   **39 de 90** (Q20 esperando o pedido 12).
-- **Próximo lote exato:** 2011 2ª aplicação D1, lote 5 (Q41-50), arquivo
-  `scripts/fichas_enem/r2011rea_D1_lote05_Q041_050.py` (modelo: `r2011rea_D1_lote04_Q031_040.py`; finais em
-  `docs/status/listas/descomplica_2011rea_D1.txt`). Com créditos do Firecrawl, abrir as páginas (lotes 2-5) e
+- **2011 2ª aplicação D1, lote 5 (Q41-50), feito (28/12):** `scripts/fichas_enem/r2011rea_D1_lote05_Q041_050.py`.
+  Firecrawl sem créditos: páginas não abertas; todas com `sem_letra=True`, resposta refeita por dois caminhos
+  (gabaritos E E A D C D D E A C). Figuras vistas (tirinha Q47, quadro Q49, esquema do bafômetro Q50). Atualidades de
+  conhecimento geral, sem busca (voto facultativo de analfabetos e jovens em 1988; Instituto Rio Branco; art. 5º da
+  CF; CLT de 1943 e reforma de 2017; repercussão geral no STF; césio-137 em 1987; mantas térmicas; WADA e doping
+  genético; biodiesel misturado ao diesel; Lei Seca 11.705/2008): conferir na revisão. Verificador: 6168 fichas,
+  8 erros (os falsos de 2012 D2). Manutenção: 585 antes e depois. **49 de 90** (Q20 esperando o pedido 12).
+- **Próximo lote exato:** 2011 2ª aplicação D1, lote 6 (Q51-60, Natureza), arquivo
+  `scripts/fichas_enem/r2011rea_D1_lote06_Q051_060.py` (modelo: `r2011rea_D1_lote05_Q041_050.py`; finais em
+  `docs/status/listas/descomplica_2011rea_D1.txt`). Com créditos do Firecrawl, abrir as páginas (lotes 2-6) e
   trocar `sem_letra` onde a letra for vista.
 - **Questões com dúvida (2013 reaplicação D1):**
   - Q59: a página do Descomplica diz B no texto e 288/A no dado estruturado; a conta refeita dá B (gabarito).
