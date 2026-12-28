@@ -619,10 +619,19 @@
   texto de Thompson descreve a destruição de máquinas (D), e em 1811 as associações de trabalhadores eram proibidas na
   Inglaterra (Combination Acts, até 1824; conhecimento geral, conferir). **Roberta escolheu (27/12): pedido à correção**
   (pedido 12 em `docs/status/correcao.md`); a ficha da Q20 só depois de marcado "pronto" lá.
-- **Próximo lote exato:** 2011 2ª aplicação D1, lote 3 (Q21-30), arquivo
-  `scripts/fichas_enem/r2011rea_D1_lote03_Q021_030.py` (modelo: `r2011rea_D1_lote02_Q011_020.py`; finais em
-  `docs/status/listas/descomplica_2011rea_D1.txt`). Firecrawl sem créditos até a renovação diária; sem ele, WebSearch
-  ou `sem_letra=True`.
+- **2011 2ª aplicação D1, lote 3 (Q21-30), feito (28/12):** `scripts/fichas_enem/r2011rea_D1_lote03_Q021_030.py`.
+  Firecrawl sem créditos (renova 28/12 ~11h UTC): páginas não abertas; todas com `sem_letra=True`, resposta refeita
+  por dois caminhos (gabaritos E C B E D C E C A C). Figura da Q27 vista. **Q22:** o enunciado no banco diz que
+  Napoleão III perdeu "a guerra contra a Rússia" (foi a Prússia); a ficha corrige em observação e em nota ao professor;
+  conferir no PDF se o erro é da prova ou da extração. Atualidades de conhecimento geral, sem busca (polos de
+  especialização no Brasil; Comuna como referência; "humor do mercado"; desinformação nas redes; STF 2019 e Lei
+  7.716/1989; lista do Iphan; intolerância religiosa; *À paz perpétua*, 1795; taça Jules Rimet roubada em 1983;
+  população urbana maioria no Censo de 1970): conferir na revisão. Verificador: 6148 fichas, 8 erros (os falsos de
+  2012 D2). Manutenção: 585 antes e depois. **29 de 90** (Q20 esperando o pedido 12).
+- **Próximo lote exato:** 2011 2ª aplicação D1, lote 4 (Q31-40), arquivo
+  `scripts/fichas_enem/r2011rea_D1_lote04_Q031_040.py` (modelo: `r2011rea_D1_lote03_Q021_030.py`; finais em
+  `docs/status/listas/descomplica_2011rea_D1.txt`). Com créditos do Firecrawl, abrir as páginas (lotes 2-4) e
+  trocar `sem_letra` onde a letra for vista.
 - **Questões com dúvida (2013 reaplicação D1):**
   - Q59: a página do Descomplica diz B no texto e 288/A no dado estruturado; a conta refeita dá B (gabarito).
   - Q79: página de resolução não achada em duas buscas; ficha sem link de resolução, resposta refeita (E).
