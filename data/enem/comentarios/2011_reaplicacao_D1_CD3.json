@@ -2456,5 +2456,495 @@
    "https://descomplica.com.br/gabarito-enem/questoes/2011-segunda-aplicacao/primeiro-dia/iniciativas-poder-publico-para-prevenir-o-uso-de-bebidas-alcoolicas-por-motoristas/",
    "https://descomplica.com.br/gabarito-enem/questoes/2011-segunda-aplicacao/primeiro-dia"
   ]
+ },
+ "51": {
+  "enunciado": "Texto de Spiro e Stigliani (*Química Ambiental*): a reciclagem economiza energia. O gráfico mostra a energia, em milhões de kJ por tonelada, para produzir materiais primários e reciclados: aço, cerca de 30 (primário) e 15 (reciclado); papel, cerca de 28 e 8; **alumínio, cerca de 210 e 10**. Os metais aparecem na natureza como óxidos, que precisam ser reduzidos, o que gasta muita energia. As entalpias-padrão de formação são **−1 675,7 kJ/mol** (óxido de alumínio) e **−824,2 kJ/mol** (óxido de ferro).\n\nA pergunta: por que obter alumínio do material primário gasta mais energia que obter aço?",
+  "correta": "A entalpia de formação do óxido de alumínio (−1 675,7 kJ/mol) é **menor** (mais negativa) que a do óxido de ferro (−824,2 kJ/mol). Quanto mais energia é liberada ao formar o óxido, mais estável ele é e **mais energia é preciso gastar para desfazê-lo** e separar o metal. Por isso o alumínio primário gasta muito mais energia. Resposta **D**.",
+  "distratores": {
+   "A": "O alumínio forma seu óxido **liberando** mais energia que o ferro, e não absorvendo menos.",
+   "B": "O gráfico mostra cerca de 7 vezes mais energia (210 contra 30 milhões de kJ por tonelada), e não 200 vezes.",
+   "C": "As entalpias dão cerca do dobro por mol de óxido, mas a produção se mede por massa de metal: por tonelada, o gráfico mostra cerca de 7 vezes. A alternativa não explica a diferença real, só repete uma razão parcial.",
+   "E": "A valência dos metais não é o que explica o gasto de energia; o que importa é a estabilidade do óxido."
+  },
+  "dica": "Entalpia de formação mais negativa quer dizer óxido mais estável ou menos estável? O que isso significa para separar o metal?",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 51 do 1º dia do ENEM 2011, 2ª aplicação (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2011-segunda-aplicacao/primeiro-dia/reciclagem-exerce-impacto-consideravel-sobre-eficiencia-energetica/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Química",
+    "conteudo": "Transformações Químicas e Energia",
+    "topico": "Calor de reação",
+    "subtopico": "Entalpia de formação e obtenção de metais"
+   },
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Ecologia e ciências ambientais",
+    "topico": "Tecnologias ambientais",
+    "subtopico": "Reciclagem e economia de energia"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** relacionar a entalpia de formação mais negativa do óxido de alumínio à maior energia para obter o metal.\n\n**O que facilita:** os valores estão no texto, e a comparação é direta.\n\n**O que dificulta:** C traz uma conta quase certa (1 675,7 é cerca do dobro de 824,2) e atrai bastante; o aluno precisa ver que a pergunta é sobre a razão do gasto maior, e que o gráfico mostra uma diferença bem maior que o dobro.\n\n**Fonte:** há resolução publicada desta questão (ver recursos); a resposta foi refeita aqui por dois caminhos (a leitura da alternativa certa e a eliminação das outras) e coincide com o gabarito oficial.\n\nNota ao professor: a alternativa C é a mais discutível, porque a razão entre as entalpias por mol de óxido é de fato cerca de 2. Vale mostrar à turma que, por massa de metal, a diferença é maior (cerca de 4 vezes pelas entalpias; cerca de 7 vezes pelo gráfico, que inclui outras etapas do processo).\n\n**Dados do INEP:** habilidade H17 de Ciências da Natureza (relacionar informações apresentadas em diferentes formas de linguagem e representação usadas nas ciências físicas, químicas ou biológicas, como texto discursivo, gráficos, tabelas, relações matemáticas ou linguagem simbólica).\n\n**Habilidade na questão:** A H17 pede relacionar informações apresentadas em diferentes formas de linguagem e representação usadas nas ciências físicas, químicas ou biológicas, como texto discursivo, gráficos, tabelas, relações matemáticas ou linguagem simbólica; aqui o passo decisivo é juntar o gráfico e os valores de entalpia numa explicação.",
+   "em_sala": "Peça que os alunos calculem, com o gráfico, quanta energia se economiza reciclando 1 tonelada de alumínio e comparem com o aço e o papel.",
+   "atualidades": "O Brasil recicla quase todas as latas de alumínio vendidas, uma das maiores taxas do mundo, segundo a Abralatas.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 51 do 1º dia do ENEM 2011, 2ª aplicação (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2011-segunda-aplicacao/primeiro-dia/reciclagem-exerce-impacto-consideravel-sobre-eficiencia-energetica/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2011-segunda-aplicacao/primeiro-dia/reciclagem-exerce-impacto-consideravel-sobre-eficiencia-energetica/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2011-segunda-aplicacao/primeiro-dia"
+  ]
+ },
+ "52": {
+  "enunciado": "Texto de S. M. Branco (*Água, origem, uso e preservação*): para ser potável, a água não pode ter elementos nocivos, substâncias tóxicas nem organismos patogênicos. Entre os testes das empresas de saneamento estão: **cloro residual** (evita excesso de cloro, que dá gosto à água); **DBO**, demanda bioquímica de oxigênio (indica o grau de poluição das águas); **coliformes fecais** (detecta bactérias das fezes humanas); e **pH** (avalia a acidez).\n\nA pergunta: quais testes são os mais importantes para garantir, respectivamente, a saúde do consumidor e a vida aquática?",
+  "correta": "Para a **saúde do consumidor**, o principal é o de **coliformes fecais**: eles indicam contaminação por esgoto, que pode trazer microrganismos causadores de doenças. Para a **vida aquática**, o principal é a **DBO**: muita matéria orgânica faz os decompositores consumirem o oxigênio da água, e os peixes morrem. Resposta **D**.",
+  "distratores": {
+   "A": "A DBO indica a condição para a vida aquática, e não o principal risco à saúde do consumidor; e a ordem está trocada.",
+   "B": "pH e cloro residual afetam o gosto e a acidez, mas não são os principais indicadores de risco à saúde nem à vida aquática.",
+   "C": "O cloro residual em excesso dá gosto à água, mas o maior risco à saúde são os microrganismos das fezes.",
+   "E": "Coliformes fecais é o teste da saúde do consumidor, mas viria em primeiro lugar; e o cloro residual não é o teste da vida aquática."
+  },
+  "dica": "Qual teste detecta contaminação por esgoto? E qual mede a falta de oxigênio que mata os peixes?",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 52 do 1º dia do ENEM 2011, 2ª aplicação (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2011-segunda-aplicacao/primeiro-dia/para-ser-considerada-potavel-e-preciso-que-agua-esteja-isenta-de-elementos-nocivos-saude/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Química",
+    "conteudo": "Relações da Química com as Tecnologias, a Sociedade e o Meio Ambiente",
+    "topico": "Poluição e tratamento de água",
+    "subtopico": "Testes de qualidade da água"
+   },
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Ecologia e ciências ambientais",
+    "topico": "Noções de saneamento básico",
+    "subtopico": "Coliformes e DBO"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** escolher os testes de água mais ligados à saúde humana e à vida aquática.\n\n**O que facilita:** o texto já explica o que cada teste mede.\n\n**O que dificulta:** a palavra \"respectivamente\" exige a ordem certa; E tem o teste certo para a saúde, mas no lugar errado.\n\n**Fonte:** há resolução publicada desta questão (ver recursos); a resposta foi refeita aqui por dois caminhos (a leitura da alternativa certa e a eliminação das outras) e coincide com o gabarito oficial.\n\n**Dados do INEP:** habilidade H7 de Ciências da Natureza (selecionar testes de controle, parâmetros ou critérios para a comparação de materiais e produtos, tendo em vista a defesa do consumidor, a saúde do trabalhador ou a qualidade de vida).\n\n**Habilidade na questão:** A H7 pede selecionar testes de controle, parâmetros ou critérios para a comparação de materiais e produtos, tendo em vista a defesa do consumidor, a saúde do trabalhador ou a qualidade de vida; aqui o passo decisivo é ligar cada teste ao risco que ele detecta.",
+   "em_sala": "Peça que os alunos pesquisem o último relatório de qualidade da água da empresa de saneamento da cidade e identifiquem os testes citados.",
+   "atualidades": "O Marco Legal do Saneamento (Lei 14.026/2020) fixou a meta de levar água potável a 99% da população e coleta e tratamento de esgoto a 90% até 2033.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 52 do 1º dia do ENEM 2011, 2ª aplicação (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2011-segunda-aplicacao/primeiro-dia/para-ser-considerada-potavel-e-preciso-que-agua-esteja-isenta-de-elementos-nocivos-saude/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2011-segunda-aplicacao/primeiro-dia/para-ser-considerada-potavel-e-preciso-que-agua-esteja-isenta-de-elementos-nocivos-saude/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2011-segunda-aplicacao/primeiro-dia"
+  ]
+ },
+ "53": {
+  "enunciado": "Uma forma diferente de cozinhar feijão: ferver 1 parte de feijão e 3 de água por cerca de 5 minutos, passar tudo para uma **garrafa térmica** e esperar cerca de 8 horas. O feijão fica cozido.\n\nA pergunta: por que o feijão cozinha dentro da garrafa térmica?",
+  "correta": "O cozimento do feijão é um processo **endotérmico**: para cozinhar, o feijão precisa absorver calor. A garrafa térmica isola o conjunto do ambiente, e a água quente perde calor muito devagar para fora. Assim, ela **continua fornecendo calor ao feijão** por horas, até ele cozinhar. Resposta **B**.",
+  "distratores": {
+   "A": "A água não reage com o feijão liberando calor; o cozimento consome calor.",
+   "C": "A garrafa isola o conjunto do ambiente, mas dentro dela o feijão continua recebendo calor da água.",
+   "D": "A garrafa térmica não fornece energia; só reduz a perda de calor da água.",
+   "E": "O cozimento não é exotérmico e não aquece a água; quem fornece o calor é a água fervida antes."
+  },
+  "dica": "De onde vem o calor que cozinha o feijão dentro da garrafa? E para que serve a garrafa?",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 53 do 1º dia do ENEM 2011, 2ª aplicação (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2011-segunda-aplicacao/primeiro-dia/uma-opcao-nao-usual-para-o-cozimento-feijao-e-o-uso-de-uma-garrafa-termica/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Física",
+    "conteudo": "O calor e os fenômenos térmicos",
+    "topico": "Transferência de calor e equilíbrio térmico",
+    "subtopico": "Garrafa térmica e cozimento"
+   },
+   {
+    "disciplina": "Química",
+    "conteudo": "Transformações Químicas e Energia",
+    "topico": "Transformações químicas e energia calorífica",
+    "subtopico": "Processo endotérmico"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** explicar o cozimento na garrafa térmica pela absorção de calor da água, num sistema isolado do ambiente.\n\n**O que facilita:** a ideia de que a garrafa mantém o calor é conhecida.\n\n**O que dificulta:** C confunde \"sistema isolado\" (não troca calor com o ambiente) com \"nada troca calor dentro dele\"; D atribui à garrafa a função de fornecer energia.\n\n**Fonte:** há resolução publicada desta questão (ver recursos); a resposta foi refeita aqui por dois caminhos (a leitura da alternativa certa e a eliminação das outras) e coincide com o gabarito oficial.\n\n**Dados do INEP:** habilidade H21 de Ciências da Natureza (utilizar leis físicas e (ou) químicas para interpretar processos naturais ou tecnológicos inseridos no contexto da termodinâmica e(ou) do eletromagnetismo).\n\n**Habilidade na questão:** A H21 pede utilizar leis físicas e (ou) químicas para interpretar processos naturais ou tecnológicos inseridos no contexto da termodinâmica e(ou) do eletromagnetismo; aqui o passo decisivo é separar a troca de calor com o ambiente (impedida) da troca entre água e feijão (que continua).",
+   "em_sala": "Peça que os alunos coloquem água quente em uma garrafa térmica e em um copo comum e meçam a temperatura das duas a cada hora.",
+   "atualidades": "Panelas de cozimento lento e caixas térmicas para terminar o cozimento usam o mesmo princípio e economizam gás.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 53 do 1º dia do ENEM 2011, 2ª aplicação (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2011-segunda-aplicacao/primeiro-dia/uma-opcao-nao-usual-para-o-cozimento-feijao-e-o-uso-de-uma-garrafa-termica/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2011-segunda-aplicacao/primeiro-dia/uma-opcao-nao-usual-para-o-cozimento-feijao-e-o-uso-de-uma-garrafa-termica/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2011-segunda-aplicacao/primeiro-dia"
+  ]
+ },
+ "54": {
+  "enunciado": "Em abelhas (*Apis mellifera*), óvulos não fertilizados dão origem a machos **haploides**. Em laboratório, obtiveram-se machos **diploides**: para isso, o indivíduo tem de ser **homozigoto** para um gene (sendo **heterozigoto**, é fêmea). Uma fêmea **AB** se acasala com cinco machos, de genótipos A, B, C, D e E (esquema).\n\nA pergunta: qual a porcentagem de machos na prole dessa fêmea?",
+  "correta": "A fêmea AB forma **dois tipos de óvulo**: A e B. Os machos são haploides e cada um forma um tipo de espermatozoide, num total de **cinco tipos** (A, B, C, D, E). São 2 × 5 = **10 combinações** possíveis. Só ficam homozigotas (e viram machos diploides) **AA** (óvulo A com macho A) e **BB** (óvulo B com macho B): 2 de 10 = **20%**. Resposta **B**.",
+  "distratores": {
+   "A": "Os cruzamentos com os machos A e B não dão só machos: cada um dá metade homozigota (macho) e metade heterozigota (fêmea), o que soma 20%, e não 40%.",
+   "C": "A porcentagem está certa, mas a fêmea AB forma dois tipos de gameta (A e B), e não um.",
+   "D": "Os machos, juntos, formam cinco tipos de gameta, e não um; a conta dá 20%.",
+   "E": "A fêmea forma dois tipos de gameta; e a conta com cinco machos dá 20%."
+  },
+  "dica": "Quantos tipos de óvulo a fêmea AB forma? Quantos tipos de espermatozoide os cinco machos formam juntos? Quais combinações dão homozigotos?",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 54 do 1º dia do ENEM 2011, 2ª aplicação (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2011-segunda-aplicacao/primeiro-dia/em-abelhas-apis-mellifera-os-ovulos-nao-fertilizados-originam-machos-haploides/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Hereditariedade e diversidade da vida",
+    "topico": "Princípios básicos que regem a transmissão de características hereditárias",
+    "subtopico": "Determinação do sexo em abelhas"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** calcular a proporção de machos diploides na prole a partir dos gametas da fêmea e dos machos.\n\n**O que facilita:** o esquema mostra os genótipos, e a conta se faz com uma tabela 2 × 5.\n\n**O que dificulta:** o aluno precisa entender que machos haploides formam gametas iguais a si mesmos e montar todas as combinações; C traz a porcentagem certa com uma justificativa errada.\n\n**Fonte:** há resolução publicada desta questão (ver recursos); a resposta foi refeita aqui por dois caminhos (a leitura da alternativa certa e a eliminação das outras) e coincide com o gabarito oficial.\n\n**Dados do INEP:** habilidade H13 de Ciências da Natureza (reconhecer mecanismos de transmissão da vida, prevendo ou explicando a manifestação de características dos seres vivos).\n\n**Habilidade na questão:** A H13 pede reconhecer mecanismos de transmissão da vida, prevendo ou explicando a manifestação de características dos seres vivos; aqui o passo decisivo é montar o quadro de cruzamentos e contar os homozigotos.",
+   "em_sala": "Peça que os alunos montem o quadro de Punnett 2 × 5 com os óvulos da fêmea e os espermatozoides dos machos e pintem os homozigotos.",
+   "atualidades": "As abelhas são polinizadoras essenciais para muitas lavouras, e o sumiço de colmeias preocupa produtores no Brasil e no mundo.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 54 do 1º dia do ENEM 2011, 2ª aplicação (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2011-segunda-aplicacao/primeiro-dia/em-abelhas-apis-mellifera-os-ovulos-nao-fertilizados-originam-machos-haploides/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2011-segunda-aplicacao/primeiro-dia/em-abelhas-apis-mellifera-os-ovulos-nao-fertilizados-originam-machos-haploides/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2011-segunda-aplicacao/primeiro-dia"
+  ]
+ },
+ "55": {
+  "enunciado": "Esquema de uma usina hidrelétrica: **I** é a água do reservatório, no alto da represa; **II** é a água correndo pelo duto, em direção à turbina; **III** é o gerador, ligado à turbina, que produz eletricidade.\n\nA pergunta: quais são as transformações de energia de I → II e de II → III?",
+  "correta": "- **I → II:** a água parada no alto tem **energia potencial** gravitacional. Ao descer pelo duto, ela ganha velocidade: vira **energia cinética**.\n- **II → III:** a água em movimento gira a turbina, ligada ao gerador, que transforma o movimento (**energia cinética**) em **energia elétrica**.\n\nResposta **C**.",
+  "distratores": {
+   "A": "Inverte a ordem: primeiro a energia potencial vira cinética; só depois a cinética vira elétrica.",
+   "B": "Na descida, a água perde altura; a energia potencial vira cinética, e não o contrário.",
+   "D": "A energia potencial não vira elétrica direto: precisa antes virar movimento da água e da turbina.",
+   "E": "No trecho I → II a água só desce pelo duto; a energia elétrica só aparece no gerador."
+  },
+  "dica": "A água no alto da represa tem energia de quê? E quando ela desce correndo pelo duto?",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 55 do 1º dia do ENEM 2011, 2ª aplicação (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2011-segunda-aplicacao/primeiro-dia/figura-respresenta-o-processo-mais-usado-nas-hidreletricas-para-obtencao-de-energia-eletrica/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Física",
+    "conteudo": "Energia, trabalho e potência",
+    "topico": "Conceito de energia potencial e de energia cinética",
+    "subtopico": "Usina hidrelétrica"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** identificar as transformações de energia numa usina hidrelétrica.\n\n**O que facilita:** o esquema mostra com clareza o caminho da água e o gerador.\n\n**O que dificulta:** as alternativas trocam a ordem das transformações; o aluno precisa seguir o caminho da água no esquema.\n\n**Fonte:** há resolução publicada desta questão (ver recursos); a resposta foi refeita aqui por dois caminhos (a leitura da alternativa certa e a eliminação das outras) e coincide com o gabarito oficial.\n\n**Dados do INEP:** habilidade H8 de Ciências da Natureza (identificar etapas em processos de obtenção, transformação, utilização ou reciclagem de recursos naturais, energéticos ou matérias-primas, considerando processos biológicos, químicos ou físicos neles envolvidos).\n\n**Habilidade na questão:** A H8 pede identificar etapas em processos de obtenção, transformação, utilização ou reciclagem de recursos naturais, energéticos ou matérias-primas, considerando processos biológicos, químicos ou físicos neles envolvidos; aqui o passo decisivo é ligar cada ponto do esquema a uma forma de energia.",
+   "em_sala": "Peça que os alunos montem um pequeno cata-vento de garrafa PET e façam a água de uma garrafa no alto girá-lo, discutindo cada transformação de energia.",
+   "atualidades": "As hidrelétricas ainda são a maior fonte de eletricidade do Brasil, embora a energia eólica e a solar tenham crescido muito na última década.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 55 do 1º dia do ENEM 2011, 2ª aplicação (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2011-segunda-aplicacao/primeiro-dia/figura-respresenta-o-processo-mais-usado-nas-hidreletricas-para-obtencao-de-energia-eletrica/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2011-segunda-aplicacao/primeiro-dia/figura-respresenta-o-processo-mais-usado-nas-hidreletricas-para-obtencao-de-energia-eletrica/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2011-segunda-aplicacao/primeiro-dia"
+  ]
+ },
+ "56": {
+  "enunciado": "Uma casa tem 2 TVs, 2 geladeiras, 1 computador, 1 ferro elétrico e 8 lâmpadas. A figura I dá as resistências: **TV 40 Ω**, **geladeira 60 Ω**, **computador 40 Ω**, **ferro 120 Ω**, **lâmpada 20 Ω**. A tensão é **120 V**. O eletricista fez duas ligações: a **figura II** tem 3 lâmpadas em sequência num mesmo ramo, uma geladeira, uma TV e o computador; a **figura III** tem 5 lâmpadas em sequência num mesmo ramo, uma geladeira, uma TV e o ferro. Cada circuito tem um amperímetro junto da fonte.\n\nA pergunta: que corrente o amperímetro registra?\n\nA) II: 10 A\nB) II: 12 A\nC) II: 0,10 A\nD) III: 16,6 A\nE) III: 0,14 A",
+  "correta": "Os aparelhos estão em ramos paralelos, todos com 120 V. As lâmpadas de cada figura estão em sequência (em série) no mesmo ramo, e suas resistências se somam. Corrente de cada ramo: I = U ÷ R.\n\n**Figura II:**\n- lâmpadas: 3 × 20 = 60 Ω → 120 ÷ 60 = 2 A\n- geladeira: 120 ÷ 60 = 2 A\n- TV: 120 ÷ 40 = 3 A\n- computador: 120 ÷ 40 = 3 A\n- total: 2 + 2 + 3 + 3 = **10 A**\n\n**Figura III:** lâmpadas 5 × 20 = 100 Ω → 1,2 A; geladeira 2 A; TV 3 A; ferro 120 ÷ 120 = 1 A; total **7,2 A**.\n\nResposta **A**.",
+  "distratores": {
+   "B": "Somando as correntes dos ramos do circuito II, o total é 10 A, e não 12 A.",
+   "C": "É pequena demais: mesmo se tudo estivesse em série (200 Ω), a corrente seria 0,6 A; com os ramos em paralelo, ela é 10 A.",
+   "D": "O circuito III dá 7,2 A; 16,6 A não corresponde à soma dos ramos.",
+   "E": "O circuito III dá 7,2 A; 0,14 A é pequeno demais para aparelhos ligados em paralelo a 120 V."
+  },
+  "dica": "Os aparelhos estão em paralelo: cada um recebe 120 V. Calcule a corrente de cada ramo e some.",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 56 do 1º dia do ENEM 2011, 2ª aplicação (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2011-segunda-aplicacao/primeiro-dia/uma-residencia-possui-dois-aparelhos-de-tv-duas-geladeiras-um-computador-um-ferro-eletrico/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Física",
+    "conteudo": "Fenômenos Elétricos e Magnéticos",
+    "topico": "Circuitos elétricos simples",
+    "subtopico": "Associação em série e em paralelo"
+   },
+   {
+    "disciplina": "Física",
+    "conteudo": "Fenômenos Elétricos e Magnéticos",
+    "topico": "Lei de Ohm",
+    "subtopico": "Corrente em cada ramo"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** calcular a corrente total de um circuito com ramos em paralelo e lâmpadas em série num ramo.\n\n**O que facilita:** as resistências são números que dividem 120 com facilidade.\n\n**O que dificulta:** o aluno precisa ler no desenho que as lâmpadas estão numa mesma linha (em série) e que os aparelhos estão em ramos paralelos; quem soma resistências em vez de correntes chega a valores pequenos, como os de C e E.\n\n**Fonte:** há resolução publicada desta questão (ver recursos); a resposta foi refeita aqui por dois caminhos (a leitura da alternativa certa e a eliminação das outras) e coincide com o gabarito oficial.\n\n**Dados do INEP:** habilidade H5 de Ciências da Natureza (dimensionar circuitos ou dispositivos elétricos de uso cotidiano).\n\n**Habilidade na questão:** A H5 pede dimensionar circuitos ou dispositivos elétricos de uso cotidiano; aqui o passo decisivo é calcular a corrente ramo a ramo e somar.",
+   "em_sala": "Peça que os alunos refaçam a conta supondo as lâmpadas em paralelo (cada uma num ramo) e comparem a corrente total, discutindo por que isso exige fiação mais grossa.",
+   "atualidades": "Nas casas, as tomadas e lâmpadas são ligadas em paralelo, para que cada aparelho receba a tensão da rede e funcione sozinho.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 56 do 1º dia do ENEM 2011, 2ª aplicação (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2011-segunda-aplicacao/primeiro-dia/uma-residencia-possui-dois-aparelhos-de-tv-duas-geladeiras-um-computador-um-ferro-eletrico/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2011-segunda-aplicacao/primeiro-dia/uma-residencia-possui-dois-aparelhos-de-tv-duas-geladeiras-um-computador-um-ferro-eletrico/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2011-segunda-aplicacao/primeiro-dia"
+  ]
+ },
+ "57": {
+  "enunciado": "O biodiesel é obtido de óleos ou gorduras transformados em **ésteres** metílicos ou etílicos de ácidos graxos. O esquema mostra a produção a partir do óleo de soja: preparação da matéria-prima; **reação de transesterificação** (com metanol ou etanol e catalisador NaOH ou KOH), marcada pelo número **1**; separação de fases; recuperação do álcool da glicerina (**2**); desidratação do álcool (**3**); recuperação do álcool dos ésteres (**4**); purificação dos ésteres (**5**); e, no fim, o biodiesel.\n\nA pergunta: em que etapa se formam de fato as moléculas combustíveis do biodiesel?",
+  "correta": "As moléculas do biodiesel são **ésteres**. Elas se formam na **transesterificação**: o óleo reage com o álcool (metanol ou etanol), com ajuda do catalisador, e dá ésteres e glicerina. As outras etapas só separam, recuperam ou purificam o que já se formou. Essa etapa é a de número **1**. Resposta **A**.",
+  "distratores": {
+   "B": "A etapa 2 recupera o álcool que sobrou junto com a glicerina; não forma o combustível.",
+   "C": "A etapa 3 tira a água do álcool recuperado, para usá-lo de novo; não forma o combustível.",
+   "D": "A etapa 4 recupera o álcool que sobrou junto com os ésteres; os ésteres já estavam formados.",
+   "E": "A etapa 5 só purifica os ésteres, que já foram formados antes."
+  },
+  "dica": "O biodiesel é formado por ésteres. Em que etapa do esquema aparece uma reação química que forma ésteres?",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 57 do 1º dia do ENEM 2011, 2ª aplicação (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2011-segunda-aplicacao/primeiro-dia/o-biodiesel-e-um-biocombustivel-que-pode-ser-obtido-partir-processo-quimico-em-que-oleos/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Química",
+    "conteudo": "Energias Químicas no Cotidiano",
+    "topico": "Biocombustíveis",
+    "subtopico": "Transesterificação e biodiesel"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** identificar a transesterificação como a etapa de formação dos ésteres do biodiesel.\n\n**O que facilita:** a etapa 1 é a única do esquema com o nome de uma reação química.\n\n**O que dificulta:** as etapas 4 e 5 falam de ésteres e podem atrair quem lê só as palavras, sem ver que elas separam e purificam.\n\n**Fonte:** há resolução publicada desta questão (ver recursos); a resposta foi refeita aqui por dois caminhos (a leitura da alternativa certa e a eliminação das outras) e coincide com o gabarito oficial.\n\n**Dados do INEP:** habilidade H8 de Ciências da Natureza (identificar etapas em processos de obtenção, transformação, utilização ou reciclagem de recursos naturais, energéticos ou matérias-primas, considerando processos biológicos, químicos ou físicos neles envolvidos).\n\n**Habilidade na questão:** A H8 pede identificar etapas em processos de obtenção, transformação, utilização ou reciclagem de recursos naturais, energéticos ou matérias-primas, considerando processos biológicos, químicos ou físicos neles envolvidos; aqui o passo decisivo é separar a etapa de reação das etapas de separação e purificação.",
+   "em_sala": "Peça que os alunos classifiquem cada etapa do esquema como \"reação química\" ou \"separação/purificação\".",
+   "atualidades": "A glicerina que sobra da produção de biodiesel é usada na fabricação de sabonetes, cosméticos e ração animal.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 57 do 1º dia do ENEM 2011, 2ª aplicação (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2011-segunda-aplicacao/primeiro-dia/o-biodiesel-e-um-biocombustivel-que-pode-ser-obtido-partir-processo-quimico-em-que-oleos/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2011-segunda-aplicacao/primeiro-dia/o-biodiesel-e-um-biocombustivel-que-pode-ser-obtido-partir-processo-quimico-em-que-oleos/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2011-segunda-aplicacao/primeiro-dia"
+  ]
+ },
+ "58": {
+  "enunciado": "Esquema de um **telescópio refletor**: a luz de um astro entra pela abertura **A**, reflete no espelho parabólico **B**, é refletida de novo pelo espelho **C** para a lente da ocular, em **D**. Essa lente forma uma imagem **real e maior** do objeto, um pouco à frente de D.\n\nA pergunta: supondo uma única lente em D, que tipo de espelho há em B e que tipo de lente há em D?\n\nA) Convexo e bifocal\nB) Convexo e divergente\nC) Côncavo e convergente\nD) Côncavo e divergente\nE) Plano e convergente",
+  "correta": "- **Espelho B:** o desenho mostra que ele junta os raios de luz que chegam paralelos num ponto (perto de C). Espelho que concentra a luz é **côncavo**.\n- **Lente D:** forma uma imagem **real**, que se projeta à frente dela. Só a lente **convergente** forma imagem real; a divergente só forma imagem virtual.\n\nResposta **C**.",
+  "distratores": {
+   "A": "Espelho convexo espalha a luz em vez de concentrá-la; e \"bifocal\" não é tipo de lente simples.",
+   "B": "Espelho convexo e lente divergente espalham a luz; nenhum dos dois concentra os raios nem forma imagem real.",
+   "D": "O espelho côncavo está certo, mas a lente divergente não forma imagem real.",
+   "E": "O espelho plano não concentra os raios paralelos que vêm do astro."
+  },
+  "dica": "No desenho, os raios que batem em B saem juntando-se ou se espalhando? Que lente forma imagem real?",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 58 do 1º dia do ENEM 2011, 2ª aplicação (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2011-segunda-aplicacao/primeiro-dia/figura-seguinte-representa-esquematicamente-um-telescopio-refletor/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Física",
+    "conteudo": "Oscilações, ondas, óptica e radiação",
+    "topico": "Óptica geométrica: lentes e espelhos",
+    "subtopico": "Telescópio refletor"
+   },
+   {
+    "disciplina": "Física",
+    "conteudo": "Oscilações, ondas, óptica e radiação",
+    "topico": "Instrumentos ópticos simples",
+    "subtopico": "Ocular e imagem real"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** identificar o espelho côncavo e a lente convergente de um telescópio refletor.\n\n**O que facilita:** o desenho mostra os raios convergindo depois do espelho B.\n\n**O que dificulta:** o aluno precisa saber que só a lente convergente forma imagem real; D atrai quem acerta só o espelho.\n\n**Fonte:** há resolução publicada desta questão (ver recursos); a resposta foi refeita aqui por dois caminhos (a leitura da alternativa certa e a eliminação das outras) e coincide com o gabarito oficial.\n\n**Dados do INEP:** habilidade H1 de Ciências da Natureza (reconhecer características ou propriedades de fenômenos ondulatórios ou oscilatórios, relacionando-os a seus usos em diferentes contextos).\n\n**Habilidade na questão:** A H1 pede reconhecer características ou propriedades de fenômenos ondulatórios ou oscilatórios, relacionando-os a seus usos em diferentes contextos; aqui o passo decisivo é ligar \"concentra a luz\" a côncavo e \"imagem real\" a convergente.",
+   "em_sala": "Peça que os alunos usem uma lupa para projetar numa folha a imagem de uma janela iluminada e verifiquem que ela é real e invertida.",
+   "atualidades": "O telescópio espacial James Webb, lançado em 2021, usa um espelho principal formado por 18 segmentos hexagonais.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 58 do 1º dia do ENEM 2011, 2ª aplicação (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2011-segunda-aplicacao/primeiro-dia/figura-seguinte-representa-esquematicamente-um-telescopio-refletor/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2011-segunda-aplicacao/primeiro-dia/figura-seguinte-representa-esquematicamente-um-telescopio-refletor/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2011-segunda-aplicacao/primeiro-dia"
+  ]
+ },
+ "59": {
+  "enunciado": "A figura mostra um **fogão solar**: uma superfície refletora de formato **parabólico**, sempre voltada para o Sol, com a panela presa num ponto determinado para dar a maior eficiência.\n\nA pergunta: com a panela nesse ponto, por que a eficiência é maior?",
+  "correta": "Num espelho parabólico, os raios que chegam paralelos ao eixo (como os do Sol, que vem de muito longe) são **refletidos e se concentram num único ponto**: o **foco** da parábola. Com a panela no foco, ela recebe a luz de toda a superfície e esquenta muito. Resposta **C**.",
+  "distratores": {
+   "A": "O ponto existe, mas o nome certo é foco; e o que importa é que os raios se concentram ali.",
+   "B": "O vértice é o ponto central da superfície refletora; os raios não se concentram ali.",
+   "D": "Os raios incidentes chegam paralelos e não se concentram antes de refletir; só os refletidos se concentram.",
+   "E": "Os raios refletidos se concentram no foco, e não no centro de curvatura."
+  },
+  "dica": "Os raios do Sol chegam paralelos. Para onde a superfície parabólica manda esses raios depois de refleti-los?",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 59 do 1º dia do ENEM 2011, 2ª aplicação (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2011-segunda-aplicacao/primeiro-dia/figura-mostra-uma-superficie-refletora-de-formato-parabolico-que-tem-sido-utilizada-como-um-fogao/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Física",
+    "conteudo": "Oscilações, ondas, óptica e radiação",
+    "topico": "Óptica geométrica: lentes e espelhos",
+    "subtopico": "Foco do espelho parabólico"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** relacionar a eficiência do fogão solar à concentração dos raios refletidos no foco.\n\n**O que facilita:** a ideia de concentrar a luz do Sol é intuitiva, e só C usa a palavra foco.\n\n**O que dificulta:** D troca refletidos por incidentes, e E troca foco por centro de curvatura; o aluno precisa conhecer os elementos do espelho.\n\n**Fonte:** há resolução publicada desta questão (ver recursos); a resposta foi refeita aqui por dois caminhos (a leitura da alternativa certa e a eliminação das outras) e coincide com o gabarito oficial.\n\n**Dados do INEP:** habilidade H1 de Ciências da Natureza (reconhecer características ou propriedades de fenômenos ondulatórios ou oscilatórios, relacionando-os a seus usos em diferentes contextos).\n\n**Habilidade na questão:** A H1 pede reconhecer características ou propriedades de fenômenos ondulatórios ou oscilatórios, relacionando-os a seus usos em diferentes contextos; aqui o passo decisivo é aplicar a propriedade do foco da parábola a um uso prático.",
+   "em_sala": "Peça que os alunos usem uma antena parabólica velha forrada de papel-alumínio (com supervisão) para mostrar o aquecimento no foco.",
+   "atualidades": "Antenas parabólicas de TV usam a mesma propriedade: concentram no foco as ondas que chegam do satélite.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 59 do 1º dia do ENEM 2011, 2ª aplicação (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2011-segunda-aplicacao/primeiro-dia/figura-mostra-uma-superficie-refletora-de-formato-parabolico-que-tem-sido-utilizada-como-um-fogao/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2011-segunda-aplicacao/primeiro-dia/figura-mostra-uma-superficie-refletora-de-formato-parabolico-que-tem-sido-utilizada-como-um-fogao/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2011-segunda-aplicacao/primeiro-dia"
+  ]
+ },
+ "60": {
+  "enunciado": "Texto da Embrapa: grandes áreas ocupadas pela cana-de-açúcar desgastam o solo. Para compensar, alterna-se o plantio de cana com **leguminosas**, rotação que dispensa a adubação nitrogenada.\n\nA pergunta: as leguminosas têm bactérias associadas às raízes. Que processo elas favorecem, enriquecendo o solo?",
+  "correta": "As raízes das leguminosas (feijão, soja, amendoim) abrigam bactérias do gênero *Rhizobium*, que fazem a **fixação do nitrogênio**: capturam o N₂ do ar e o transformam em **amônia**, que a planta usa para fabricar compostos nitrogenados (proteínas, por exemplo). Quando a leguminosa morre, esses compostos ficam no solo. Resposta **B**.",
+  "distratores": {
+   "A": "A nitrosação (amônia → nitrito) é feita por outras bactérias do solo, e não pelas que vivem nas raízes das leguminosas.",
+   "C": "A amonificação é feita pelos decompositores, e não pelas bactérias das raízes das leguminosas.",
+   "D": "A desnitrificação devolve nitrogênio ao ar e empobrece o solo; e o nitrato é reduzido, e não oxidado, nesse processo.",
+   "E": "A nitratação (nitrito → nitrato) também é feita por bactérias livres do solo, e não pelas das raízes."
+  },
+  "dica": "As bactérias das raízes das leguminosas pegam nitrogênio de onde? O ar tem muito N₂.",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 60 do 1º dia do ENEM 2011, 2ª aplicação (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2011-segunda-aplicacao/primeiro-dia/com-utilizacao-dos-biocombustiveis-grandes-areas-estao-sendo-ocupadas/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Ecologia e ciências ambientais",
+    "topico": "Ciclos biogeoquímicos",
+    "subtopico": "Fixação biológica do nitrogênio"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** identificar a fixação biológica do nitrogênio pelas bactérias das raízes das leguminosas.\n\n**O que facilita:** a ideia de que a rotação dispensa adubo nitrogenado aponta para a entrada de nitrogênio do ar.\n\n**O que dificulta:** as alternativas trazem todas as etapas do ciclo do nitrogênio; o aluno precisa saber qual é feita pelas bactérias das raízes.\n\n**Fonte:** há resolução publicada desta questão (ver recursos); a resposta foi refeita aqui por dois caminhos (a leitura da alternativa certa e a eliminação das outras) e coincide com o gabarito oficial.\n\n**Dados do INEP:** habilidade H9 de Ciências da Natureza (compreender a importância dos ciclos biogeoquímicos ou do fluxo energia para a vida, ou da ação de agentes ou fenômenos que podem causar alterações nesses processos).\n\n**Habilidade na questão:** A H9 pede compreender a importância dos ciclos biogeoquímicos ou do fluxo energia para a vida, ou da ação de agentes ou fenômenos que podem causar alterações nesses processos; aqui o passo decisivo é localizar a fixação no ciclo do nitrogênio.",
+   "em_sala": "Peça que os alunos arranquem com cuidado um pé de feijão e observem os nódulos nas raízes, onde vivem as bactérias fixadoras.",
+   "atualidades": "O uso de bactérias fixadoras na soja, pesquisado pela Embrapa, poupa ao Brasil a compra de grandes quantidades de adubo nitrogenado.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 60 do 1º dia do ENEM 2011, 2ª aplicação (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2011-segunda-aplicacao/primeiro-dia/com-utilizacao-dos-biocombustiveis-grandes-areas-estao-sendo-ocupadas/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2011-segunda-aplicacao/primeiro-dia/com-utilizacao-dos-biocombustiveis-grandes-areas-estao-sendo-ocupadas/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2011-segunda-aplicacao/primeiro-dia"
+  ]
  }
 }

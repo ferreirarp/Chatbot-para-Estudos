@@ -644,9 +644,19 @@
   CF; CLT de 1943 e reforma de 2017; repercussão geral no STF; césio-137 em 1987; mantas térmicas; WADA e doping
   genético; biodiesel misturado ao diesel; Lei Seca 11.705/2008): conferir na revisão. Verificador: 6168 fichas,
   8 erros (os falsos de 2012 D2). Manutenção: 585 antes e depois. **49 de 90** (Q20 esperando o pedido 12).
-- **Próximo lote exato:** 2011 2ª aplicação D1, lote 6 (Q51-60, Natureza), arquivo
-  `scripts/fichas_enem/r2011rea_D1_lote06_Q051_060.py` (modelo: `r2011rea_D1_lote05_Q041_050.py`; finais em
-  `docs/status/listas/descomplica_2011rea_D1.txt`). Com créditos do Firecrawl, abrir as páginas (lotes 2-6) e
+- **2011 2ª aplicação D1, lote 6 (Q51-60, Natureza), feito (28/12):** `scripts/fichas_enem/r2011rea_D1_lote06_Q051_060.py`.
+  Firecrawl sem créditos: páginas não abertas; todas com `sem_letra=True`, resposta refeita por dois caminhos
+  (gabaritos D D B B C A A C C B). Figuras vistas (gráfico Q51, cromossomos Q54, usina Q55, circuitos Q56, esquema
+  Q57, telescópio Q58, fogão solar Q59). **Q56:** 10 A só sai com as 3 lâmpadas em série num ramo (como no desenho);
+  a ficha explica assim. **Q51:** a alternativa C é discutível (a razão das entalpias por mol de óxido é cerca de 2);
+  nota ao professor. **Q53:** gabarito B segue a leitura oficial (cozimento endotérmico). Atualidades de conhecimento
+  geral, sem busca (reciclagem de latas pela Abralatas; Marco do Saneamento 14.026/2020; panelas de cozimento lento;
+  sumiço de colmeias; eólica e solar crescendo; tomadas em paralelo; glicerina; James Webb 2021 com 18 segmentos;
+  antenas parabólicas; fixação na soja pela Embrapa): conferir na revisão. Verificador: 6178 fichas, 8 erros (os
+  falsos de 2012 D2). Manutenção: 585 antes e depois. **59 de 90** (Q20 esperando o pedido 12).
+- **Próximo lote exato:** 2011 2ª aplicação D1, lote 7 (Q61-70, Natureza), arquivo
+  `scripts/fichas_enem/r2011rea_D1_lote07_Q061_070.py` (modelo: `r2011rea_D1_lote06_Q051_060.py`; finais em
+  `docs/status/listas/descomplica_2011rea_D1.txt`). Com créditos do Firecrawl, abrir as páginas (lotes 2-7) e
   trocar `sem_letra` onde a letra for vista.
 - **Questões com dúvida (2013 reaplicação D1):**
   - Q59: a página do Descomplica diz B no texto e 288/A no dado estruturado; a conta refeita dá B (gabarito).
