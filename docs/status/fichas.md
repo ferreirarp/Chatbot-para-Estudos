@@ -628,9 +628,18 @@
   7.716/1989; lista do Iphan; intolerância religiosa; *À paz perpétua*, 1795; taça Jules Rimet roubada em 1983;
   população urbana maioria no Censo de 1970): conferir na revisão. Verificador: 6148 fichas, 8 erros (os falsos de
   2012 D2). Manutenção: 585 antes e depois. **29 de 90** (Q20 esperando o pedido 12).
-- **Próximo lote exato:** 2011 2ª aplicação D1, lote 4 (Q31-40), arquivo
-  `scripts/fichas_enem/r2011rea_D1_lote04_Q031_040.py` (modelo: `r2011rea_D1_lote03_Q021_030.py`; finais em
-  `docs/status/listas/descomplica_2011rea_D1.txt`). Com créditos do Firecrawl, abrir as páginas (lotes 2-4) e
+- **2011 2ª aplicação D1, lote 4 (Q31-40), feito (28/12):** `scripts/fichas_enem/r2011rea_D1_lote04_Q031_040.py`.
+  Firecrawl sem créditos: páginas não abertas; todas com `sem_letra=True`, resposta refeita por dois caminhos
+  (gabaritos A E B C D E B B D A). Mapa da Q33 visto (conta: 8h em Porto Alegre com horário de verão = 7h em Belém;
+  + 56 h = 15h de 3/1). Atualidades de conhecimento geral, sem busca (futebol de mulheres na TV; carros flex maioria;
+  fim do horário de verão em 2019; Mata Atlântica com cerca de um oitavo da área; cidades médias com indústrias e
+  universidades; Código Florestal 12.651/2012 e matas ciliares; paradoxo da tolerância de Popper, 1945; concentração
+  de terra no Censo Agropecuário; Consciência Negra feriado pela Lei 14.759/2023; trabalhadores de aplicativo):
+  conferir na revisão. Verificador: 6158 fichas, 8 erros (os falsos de 2012 D2). Manutenção: 585 antes e depois.
+  **39 de 90** (Q20 esperando o pedido 12).
+- **Próximo lote exato:** 2011 2ª aplicação D1, lote 5 (Q41-50), arquivo
+  `scripts/fichas_enem/r2011rea_D1_lote05_Q041_050.py` (modelo: `r2011rea_D1_lote04_Q031_040.py`; finais em
+  `docs/status/listas/descomplica_2011rea_D1.txt`). Com créditos do Firecrawl, abrir as páginas (lotes 2-5) e
   trocar `sem_letra` onde a letra for vista.
 - **Questões com dúvida (2013 reaplicação D1):**
   - Q59: a página do Descomplica diz B no texto e 288/A no dado estruturado; a conta refeita dá B (gabarito).
