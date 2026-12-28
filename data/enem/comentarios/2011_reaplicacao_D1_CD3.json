@@ -1184,7 +1184,7 @@
   ]
  },
  "25": {
-  "enunciado": "Reportagem da *Carta Capital* (2010): numa reunião do GPH (Grupo de Pais de Homossexuais), no centro de São Paulo, mais de 80 jovens conversam, esclarecem dúvidas e falam das dificuldades e alegrias dessa fase da vida. O que os une não é política nem religião, mas a orientação sexual: são LGBT ou querem conhecer quem é.\n\nA pergunta: considerando a incompreensão e a intolerância que ainda marcam certas visões sobre a diversidade sexual, o que embasa a criação de grupos como o GPH?",
+  "enunciado": "Reportagem da *Carta Capital* (2010): numa reunião do GPH (Grupo de Pais de Homossexuais), no centro de São Paulo, mais de 80 jovens conversam, esclarecem dúvidas e falam dos problemas e das alegrias dessa fase da vida. O que os une não é política nem religião, mas a orientação sexual: são LGBT ou querem conhecer quem é.\n\nA pergunta: considerando a incompreensão e a intolerância que ainda marcam certas visões sobre a diversidade sexual, o que embasa a criação de grupos como o GPH?",
   "correta": "O próprio enunciado fala em incompreensão e intolerância. Grupos como o GPH oferecem um espaço seguro de acolhimento, conversa e informação, para que jovens e famílias enfrentem o preconceito juntos. O que os move é a **necessidade de superar o medo e a discriminação**. Resposta **D**.",
   "distratores": {
    "A": "Se os pais fossem em geral liberais, o grupo de apoio às famílias não seria necessário.",
@@ -2944,6 +2944,484 @@
   "revisado": false,
   "fontes_consultadas": [
    "https://descomplica.com.br/gabarito-enem/questoes/2011-segunda-aplicacao/primeiro-dia/com-utilizacao-dos-biocombustiveis-grandes-areas-estao-sendo-ocupadas/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2011-segunda-aplicacao/primeiro-dia"
+  ]
+ },
+ "61": {
+  "enunciado": "O manual de um computador recomenda, para o cabo de energia não se romper: acomodar bem o cabo ligado à tomada, sem dobrá-lo; e, ao ligar ou desligar o computador da tomada, segurar pelo plugue, e não pelo fio.\n\nA pergunta: se o usuário não seguir as recomendações e o cabo se romper, qual será a consequência para o funcionamento do computador?",
+  "correta": "O cabo leva a corrente elétrica da tomada até o computador. Se o fio dentro dele se **rompe**, o circuito fica **aberto**: a corrente não tem caminho para passar. Sem corrente, os circuitos do computador ficam sem energia, e ele não liga. Resposta **E**.",
+  "distratores": {
+   "A": "Com o fio rompido, não chega corrente ao computador; não há descarga para danificar os componentes.",
+   "B": "A velocidade de processamento não depende do cabo; com o fio rompido, o computador simplesmente não funciona.",
+   "C": "Sem corrente, a fiação interna não aquece; o aquecimento viria de corrente demais, e não de corrente nenhuma.",
+   "D": "O monitor não ficaria com brilho fraco: sem corrente, o computador não liga."
+  },
+  "dica": "Se o fio que leva a corrente se rompe, o caminho da corrente fica aberto ou fechado?",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 61 do 1º dia do ENEM 2011, 2ª aplicação (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2011-segunda-aplicacao/primeiro-dia/o-manual-de-instrucoes-de-um-computador-apresenta-seguintes-recomendacoes-para-evitar-que-o-cabo/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Física",
+    "conteudo": "Fenômenos Elétricos e Magnéticos",
+    "topico": "Carga elétrica e corrente elétrica",
+    "subtopico": "Circuito aberto"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** relacionar o rompimento do cabo à interrupção da corrente no circuito.\n\n**O que facilita:** a situação é do cotidiano e a ideia de circuito aberto é direta.\n\n**O que dificulta:** A e C atraem quem associa fio danificado a choque ou curto-circuito; o aluno precisa ver que o dano previsto é o rompimento.\n\n**Fonte:** há resolução publicada desta questão (ver recursos); a resposta foi refeita aqui por dois caminhos (a leitura da alternativa certa e a eliminação das outras) e coincide com o gabarito oficial.\n\n**Dados do INEP:** habilidade H6 de Ciências da Natureza (relacionar informações para compreender manuais de instalação ou utilização de aparelhos, ou sistemas tecnológicos de uso comum).\n\n**Habilidade na questão:** A H6 pede relacionar informações para compreender manuais de instalação ou utilização de aparelhos, ou sistemas tecnológicos de uso comum; aqui o passo decisivo é ligar a recomendação do manual ao dano que ela evita e à sua consequência elétrica.",
+   "em_sala": "Peça que os alunos montem um circuito simples com pilha, fio e lâmpada e mostrem o que acontece quando se corta um dos fios.",
+   "atualidades": "Fios com a capa de plástico gasta, porém, podem expor o metal e causar choque ou curto-circuito: por isso devem ser trocados.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 61 do 1º dia do ENEM 2011, 2ª aplicação (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2011-segunda-aplicacao/primeiro-dia/o-manual-de-instrucoes-de-um-computador-apresenta-seguintes-recomendacoes-para-evitar-que-o-cabo/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2011-segunda-aplicacao/primeiro-dia/o-manual-de-instrucoes-de-um-computador-apresenta-seguintes-recomendacoes-para-evitar-que-o-cabo/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2011-segunda-aplicacao/primeiro-dia"
+  ]
+ },
+ "62": {
+  "enunciado": "Míopes enxergam mal de longe. Para corrigir com lentes, o oftalmologista mede a distância máxima que a pessoa enxerga com nitidez, que corresponde à distância focal da lente. A **vergência** é V = 1/f, com f em metros, e é medida em dioptrias (di), os \"graus\" da lente.\n\nA pergunta: se o míope enxerga nitidamente até **50 cm**, que vergência terá a lente receitada?\n\nA) −2,00 di\nB) −0,02 di\nC) 0,02 di\nD) 0,20 di\nE) 2,00 di",
+  "correta": "A miopia se corrige com lente **divergente**, que tem distância focal **negativa**: f = −50 cm = **−0,5 m**.\n\nV = 1/f = 1/(−0,5) = **−2,00 di**.\n\nResposta **A**.",
+  "distratores": {
+   "B": "Usa a distância em centímetros (1/50 = 0,02), sem passar para metros.",
+   "C": "Usa centímetros e esquece o sinal negativo da lente divergente.",
+   "D": "Não corresponde a 1/f com f = 0,5 m; resultaria de f = 5 m.",
+   "E": "O valor está certo, mas falta o sinal: a lente que corrige miopia é divergente, com vergência negativa."
+  },
+  "dica": "Passe 50 cm para metros. A lente para míope é convergente ou divergente? Que sinal isso dá?",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 62 do 1º dia do ENEM 2011, 2ª aplicação (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2011-segunda-aplicacao/primeiro-dia/individuos-miopes-tem-dificuldade-de-enxergar-objetos-distantes/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Física",
+    "conteudo": "Oscilações, ondas, óptica e radiação",
+    "topico": "Óptica geométrica: lentes e espelhos",
+    "subtopico": "Correção da miopia e vergência"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** calcular a vergência da lente que corrige a miopia, com o sinal da lente divergente.\n\n**O que facilita:** a fórmula está no enunciado e a conta é simples.\n\n**O que dificulta:** o aluno precisa converter centímetros em metros (B e C) e lembrar que a lente divergente tem vergência negativa (E).\n\n**Fonte:** há resolução publicada desta questão (ver recursos); a resposta foi refeita aqui por dois caminhos (a leitura da alternativa certa e a eliminação das outras) e coincide com o gabarito oficial.\n\n**Dados do INEP:** habilidade H18 de Ciências da Natureza (relacionar propriedades físicas, químicas ou biológicas de produtos, sistemas ou procedimentos tecnológicos às finalidades a que se destinam).\n\n**Habilidade na questão:** A H18 pede relacionar propriedades físicas, químicas ou biológicas de produtos, sistemas ou procedimentos tecnológicos às finalidades a que se destinam; aqui o passo decisivo é ligar a finalidade (corrigir miopia) ao tipo de lente e ao seu sinal.",
+   "em_sala": "Peça que os alunos tragam receitas de óculos (da família) e identifiquem o sinal dos graus: negativo para miopia, positivo para hipermetropia.",
+   "atualidades": "Estudos internacionais apontam aumento da miopia entre crianças e jovens, associado a mais tempo diante de telas e menos tempo ao ar livre.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 62 do 1º dia do ENEM 2011, 2ª aplicação (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2011-segunda-aplicacao/primeiro-dia/individuos-miopes-tem-dificuldade-de-enxergar-objetos-distantes/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2011-segunda-aplicacao/primeiro-dia/individuos-miopes-tem-dificuldade-de-enxergar-objetos-distantes/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2011-segunda-aplicacao/primeiro-dia"
+  ]
+ },
+ "63": {
+  "enunciado": "Reportagem (saude.abril.com.br, 2010): a prática de esportes pode aumentar a produção de **radicais livres**, subproduto da respiração ligado ao envelhecimento das células e a doenças como o câncer. Para neutralizá-los, quem faz esporte deve cuidar dos **antioxidantes**, como as vitaminas C e E e o selênio.\n\nA pergunta: a que se deve a ação antioxidante dessas substâncias?",
+  "correta": "Radicais livres são moléculas muito reativas, que tiram elétrons de outras moléculas da célula (oxidam), danificando membranas e o DNA. Os antioxidantes **reagem com os radicais livres** no lugar dessas moléculas: eles mesmos se **oxidam**, cedendo elétrons, e assim neutralizam os radicais. Resposta **A**.",
+  "distratores": {
+   "B": "Os antioxidantes não diminuem a produção de oxigênio no organismo; o oxigênio é essencial à respiração.",
+   "C": "Os antioxidantes agem reagindo com os radicais, e não aderindo às mitocôndrias.",
+   "D": "O metabolismo não \"usa\" reações em cadeia para gerar radicais; os antioxidantes reagem com os radicais já formados.",
+   "E": "A ação antioxidante é química, direta, e não uma adaptação induzida no organismo."
+  },
+  "dica": "Os antioxidantes impedem que os radicais se formem ou reagem com eles depois de formados?",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 63 do 1º dia do ENEM 2011, 2ª aplicação (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2011-segunda-aplicacao/primeiro-dia/estudos-mostram-que-pratica-de-esportes-pode-aumentar-producao-de-radicais-livres/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Moléculas, células e tecidos",
+    "topico": "Aspectos gerais do metabolismo celular",
+    "subtopico": "Radicais livres e antioxidantes"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** explicar a ação dos antioxidantes como reação com os radicais livres, em que eles mesmos se oxidam.\n\n**O que facilita:** a palavra \"neutralizar\" no texto e o termo \"antioxidante\" apontam para a reação de oxidação.\n\n**O que dificulta:** B, C e D trazem mecanismos que soam científicos; o aluno precisa saber que o antioxidante age reagindo com o radical.\n\n**Fonte:** há resolução publicada desta questão (ver recursos); a resposta foi refeita aqui por dois caminhos (a leitura da alternativa certa e a eliminação das outras) e coincide com o gabarito oficial.\n\n**Dados do INEP:** habilidade H14 de Ciências da Natureza (identificar padrões em fenômenos e processos vitais dos organismos, como manutenção do equilíbrio interno, defesa, relações com o ambiente, sexualidade, entre outros).\n\n**Habilidade na questão:** A H14 pede identificar padrões em fenômenos e processos vitais dos organismos, como manutenção do equilíbrio interno, defesa, relações com o ambiente, sexualidade, entre outros; aqui o passo decisivo é ver o antioxidante como um \"alvo substituto\" que se oxida no lugar das moléculas da célula.",
+   "em_sala": "Peça que os alunos cortem uma maçã ao meio, passem suco de limão (vitamina C) numa das metades e comparem o escurecimento das duas depois de uma hora.",
+   "atualidades": "Frutas cítricas, castanha-do-pará (rica em selênio) e óleos vegetais (vitamina E) são fontes desses antioxidantes na alimentação.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 63 do 1º dia do ENEM 2011, 2ª aplicação (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2011-segunda-aplicacao/primeiro-dia/estudos-mostram-que-pratica-de-esportes-pode-aumentar-producao-de-radicais-livres/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2011-segunda-aplicacao/primeiro-dia/estudos-mostram-que-pratica-de-esportes-pode-aumentar-producao-de-radicais-livres/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2011-segunda-aplicacao/primeiro-dia"
+  ]
+ },
+ "64": {
+  "enunciado": "Dois processos de despoluição de águas: **Processo 1 (Sabesp), tratamento de esgotos:** biológico e aeróbio; o esgoto bruto é misturado ao lodo ativado em tanques de aeração e depois decanta, e a parte líquida sai sem 90% das impurezas. **Processo 2, tratamento de rios (Rio Pinheiros):** remoção mecânica dos resíduos sólidos, coagulantes que agregam a sujeira, microaeração que faz os flocos boiarem para serem retirados e, conforme o uso, desinfecção.\n\nA pergunta: para manter a qualidade ambiental de um corpo hídrico, qual processo é o mais indicado?",
+  "correta": "O tratamento do rio (processo 2) limpa a água que já foi poluída, mas, se o esgoto continuar chegando, a poluição volta. O tratamento do **esgoto antes de chegar ao rio** (processo 1) ataca a **causa**: **impede novas cargas de dejetos**. Para manter a qualidade da água a longo prazo, o processo 1 é o mais indicado. Resposta **B**.",
+  "distratores": {
+   "A": "Nenhum processo remove \"qualquer\" fonte poluidora; e tratar o rio não impede que o esgoto continue chegando.",
+   "C": "Se o esgoto continuar sendo despejado, o rio volta a ficar poluído, mesmo depois de tratado.",
+   "D": "O esgoto tratado ainda tem 10% das impurezas e não vira água para abastecimento sem outro tratamento.",
+   "E": "O tratamento de esgoto é complexo e caro (exige rede coletora e estações); a vantagem é evitar a poluição, e não o custo."
+  },
+  "dica": "Qual processo evita que a sujeira chegue ao rio, e qual só limpa depois que ela chegou?",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 64 do 1º dia do ENEM 2011, 2ª aplicação (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2011-segunda-aplicacao/primeiro-dia/o-problema-da-poluicao-da-agua-afeta-muito-qualidade-de-vida-de-uma-cidade/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Química",
+    "conteudo": "Relações da Química com as Tecnologias, a Sociedade e o Meio Ambiente",
+    "topico": "Poluição e tratamento de água",
+    "subtopico": "Tratamento de esgoto e de rios"
+   },
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Ecologia e ciências ambientais",
+    "topico": "Noções de saneamento básico",
+    "subtopico": "Tratamento de esgoto"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** avaliar que tratar o esgoto antes do despejo é o caminho para manter a qualidade de um rio.\n\n**O que facilita:** o raciocínio de prevenir em vez de remediar é intuitivo.\n\n**O que dificulta:** três alternativas escolhem o processo 1, mas com justificativas diferentes; o aluno precisa ver que D e E têm justificativas falsas.\n\n**Fonte:** há resolução publicada desta questão (ver recursos); a resposta foi refeita aqui por dois caminhos (a leitura da alternativa certa e a eliminação das outras) e coincide com o gabarito oficial.\n\n**Dados do INEP:** habilidade H19 de Ciências da Natureza (avaliar métodos, processos ou procedimentos das ciências naturais que contribuam para diagnosticar ou solucionar problemas de ordem social, econômica ou ambiental).\n\n**Habilidade na questão:** A H19 pede avaliar métodos, processos ou procedimentos das ciências naturais que contribuam para diagnosticar ou solucionar problemas de ordem social, econômica ou ambiental; aqui o passo decisivo é separar o método que ataca a causa do que só trata o efeito.",
+   "em_sala": "Peça que os alunos pesquisem para onde vai o esgoto da escola e da casa deles e se ele é tratado antes de chegar a um rio.",
+   "atualidades": "A despoluição do Rio Pinheiros, em São Paulo, avançou nos últimos anos sobretudo com a ligação de imóveis à rede de esgoto e o tratamento antes do despejo.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 64 do 1º dia do ENEM 2011, 2ª aplicação (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2011-segunda-aplicacao/primeiro-dia/o-problema-da-poluicao-da-agua-afeta-muito-qualidade-de-vida-de-uma-cidade/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2011-segunda-aplicacao/primeiro-dia/o-problema-da-poluicao-da-agua-afeta-muito-qualidade-de-vida-de-uma-cidade/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2011-segunda-aplicacao/primeiro-dia"
+  ]
+ },
+ "65": {
+  "enunciado": "Reportagem da *Pesquisa FAPESP* (2010): anticorpos são proteínas produzidas pelos linfócitos B que reconhecem e atacam alvos específicos, os antígenos, de vírus, bactérias, fungos e células tumorais. Empresas brasileiras de biotecnologia estão desenvolvendo anticorpos em laboratório: um dos primeiros produtos serve para a **detecção precoce** da ferrugem asiática da soja; há também kits para pesquisa e **diagnóstico** de antígenos de hepatites A, B e C, leptospirose e febre amarela.\n\nA pergunta: por que esses anticorpos serão benéficos para a saúde pública?",
+  "correta": "O texto mostra que os anticorpos de laboratório servem para **detectar** antígenos, ou seja, para **diagnosticar** doenças cedo. Com o diagnóstico precoce, é possível **tratar as doenças nos estágios iniciais**, quando o tratamento costuma funcionar melhor. Resposta **D**.",
+  "distratores": {
+   "A": "Os produtos descritos são kits de diagnóstico, e não vacinas.",
+   "B": "Anticorpos de laboratório não são terapia gênica e não alteram genes.",
+   "C": "Anticorpos reconhecem antígenos; não são medicamentos que causam mutações nos vírus.",
+   "E": "Cada anticorpo é específico para um antígeno; não serve para combater vários parasitas ao mesmo tempo."
+  },
+  "dica": "O texto fala em \"detecção precoce\" e \"diagnóstico\". O que um diagnóstico feito cedo permite?",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 65 do 1º dia do ENEM 2011, 2ª aplicação (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2011-segunda-aplicacao/primeiro-dia/ponto-de-vista-fisiologico-anticorpos-sao-moleculas-proteicas-produzidas/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Hereditariedade e diversidade da vida",
+    "topico": "Antígenos e anticorpos",
+    "subtopico": "Anticorpos para diagnóstico"
+   },
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Moléculas, células e tecidos",
+    "topico": "Aplicações de biotecnologia na produção de alimentos, fármacos e componentes biológicos",
+    "subtopico": "Biotecnologia de anticorpos"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** relacionar os anticorpos de laboratório ao diagnóstico precoce e ao tratamento no início das doenças.\n\n**O que facilita:** o texto repete as ideias de detecção e diagnóstico.\n\n**O que dificulta:** A atrai quem associa anticorpo a vacina; E contraria a especificidade descrita no texto.\n\n**Fonte:** há resolução publicada desta questão (ver recursos); a resposta foi refeita aqui por dois caminhos (a leitura da alternativa certa e a eliminação das outras) e coincide com o gabarito oficial.\n\n**Dados do INEP:** habilidade H11 de Ciências da Natureza (reconhecer benefícios, limitações e aspectos éticos da biotecnologia, considerando estruturas e processos biológicos envolvidos em produtos biotecnológicos).\n\n**Habilidade na questão:** A H11 pede reconhecer benefícios, limitações e aspectos éticos da biotecnologia, considerando estruturas e processos biológicos envolvidos em produtos biotecnológicos; aqui o passo decisivo é ver que o benefício vem da especificidade do anticorpo usada no diagnóstico.",
+   "em_sala": "Peça que os alunos pesquisem como funcionam os testes rápidos de farmácia (como os de gravidez ou de covid-19), que também usam anticorpos.",
+   "atualidades": "Os testes rápidos de antígeno usados na pandemia de covid-19 funcionam com anticorpos que reconhecem proteínas do vírus.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 65 do 1º dia do ENEM 2011, 2ª aplicação (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2011-segunda-aplicacao/primeiro-dia/ponto-de-vista-fisiologico-anticorpos-sao-moleculas-proteicas-produzidas/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2011-segunda-aplicacao/primeiro-dia/ponto-de-vista-fisiologico-anticorpos-sao-moleculas-proteicas-produzidas/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2011-segunda-aplicacao/primeiro-dia"
+  ]
+ },
+ "66": {
+  "enunciado": "Charge de Duke, intitulada \"Evolução\": sobre um morro cercado de água, aparece a sequência da evolução, de um peixe saindo da água até um homem de terno. O homem, último da fila, desce do outro lado e afunda na água que cobre casas; só seus braços aparecem para fora.\n\nA pergunta: o impacto sugerido é consequência direta de ações humanas que mostram o quê?",
+  "correta": "A charge brinca com a ideia de que o ser humano, no topo da evolução, provoca a própria desgraça: suas ações (como a emissão de gases do efeito estufa) causam o aquecimento global e a **elevação do nível do mar**, que inunda suas casas. Essas ações parecem inofensivas no dia a dia, mas, somadas, causam catástrofes no futuro. O homem **não consegue diferenciar as ações sem efeito imediato das que levam a catástrofes a longo prazo**. Resposta **D**.",
+  "distratores": {
+   "A": "O ser humano se adaptou a quase todos os ambientes; a charge critica suas ações, e não sua falta de adaptação.",
+   "B": "A charge mostra justamente que o homem não previu as consequências de suas ações.",
+   "C": "Se houvesse essa preocupação, o desastre da charge seria evitado.",
+   "E": "A charge mostra o contrário: o desenvolvimento causou a degradação que afoga o homem."
+  },
+  "dica": "Por que o homem de terno está afundando? O que causou a subida da água?",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 66 do 1º dia do ENEM 2011, 2ª aplicação (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2011-segunda-aplicacao/primeiro-dia/desde-que-o-homem-comecou-explorar-os-recursos-planeta-vem-provocando-impactos/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Ecologia e ciências ambientais",
+    "topico": "Problemas ambientais: mudanças climáticas, efeito estufa; desmatamento; erosão; poluição da água, do solo e do ar",
+    "subtopico": "Elevação do nível do mar"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** interpretar a charge como crítica à falta de visão de longo prazo nas ações humanas sobre o ambiente.\n\n**O que facilita:** as alternativas B, C e E elogiam o homem, o que contraria o tom crítico da charge.\n\n**O que dificulta:** o aluno precisa ligar a água que sobe às mudanças climáticas e perceber a ideia de longo prazo.\n\n**Fonte:** há resolução publicada desta questão (ver recursos); a resposta foi refeita aqui por dois caminhos (a leitura da alternativa certa e a eliminação das outras) e coincide com o gabarito oficial.\n\n**Dados do INEP:** habilidade H12 de Ciências da Natureza (avaliar impactos em ambientes naturais decorrentes de atividades sociais ou econômicas, considerando interesses contraditórios).\n\n**Habilidade na questão:** A H12 pede avaliar impactos em ambientes naturais decorrentes de atividades sociais ou econômicas, considerando interesses contraditórios; aqui o passo decisivo é ver que o impacto vem do acúmulo de ações que, isoladas, parecem inofensivas.",
+   "em_sala": "Peça que os alunos listem ações do cotidiano que parecem não ter efeito no ambiente e discutam o que acontece quando milhões de pessoas as repetem.",
+   "atualidades": "Relatórios do IPCC, o painel do clima da ONU, apontam a elevação do nível do mar como uma das consequências do aquecimento global.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 66 do 1º dia do ENEM 2011, 2ª aplicação (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2011-segunda-aplicacao/primeiro-dia/desde-que-o-homem-comecou-explorar-os-recursos-planeta-vem-provocando-impactos/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2011-segunda-aplicacao/primeiro-dia/desde-que-o-homem-comecou-explorar-os-recursos-planeta-vem-provocando-impactos/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2011-segunda-aplicacao/primeiro-dia"
+  ]
+ },
+ "67": {
+  "enunciado": "Quadrinhos \"Banzé na Arca de Noé\" (*Revista Mad*, 1980): a arca está afundando; Noé decide \"aliviar o peso\" e joga para fora alguns animais esquisitos, que nunca conhecemos. Texto (Folha, 2010): o ser humano selecionou características como o tipo e a cor da pelagem dos animais domésticos, muitas das quais não existiam nos animais selvagens; cientistas de Uppsala e Durham explicam que o homem escolheu de forma ativa os animais com pelagens curiosas.\n\nA pergunta: que tipo de seleção os quadrinhos e o texto abordam?\n\nA) Natural\nB) Direcional\nC) Artificial\nD) Estabilizadora\nE) Cromatográfica",
+  "correta": "Nos quadrinhos, é Noé (um ser humano) quem decide quais animais ficam e quais saem. No texto, é o ser humano quem escolhe quais animais domésticos se reproduzem, pelas pelagens que acha curiosas. Quando quem escolhe é o ser humano, e não o ambiente, a seleção é **artificial**. Resposta **C**.",
+  "distratores": {
+   "A": "Na seleção natural, é o ambiente que favorece certos indivíduos; aqui quem escolhe é o ser humano.",
+   "B": "Seleção direcional é um tipo de seleção natural em que uma característica extrema é favorecida; não é o tema da questão.",
+   "D": "Seleção estabilizadora é um tipo de seleção natural que favorece as características médias; também não é o tema.",
+   "E": "Cromatografia é uma técnica de separação de substâncias, e não um tipo de seleção biológica."
+  },
+  "dica": "Nos quadrinhos e no texto, quem escolhe quais animais ficam: o ambiente ou o ser humano?",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 67 do 1º dia do ENEM 2011, 2ª aplicação (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2011-segunda-aplicacao/primeiro-dia/o-ser-humano-e-responsavel-pela-selecao-de-caracteristicas-por-exemplo-tipo-e-cor/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Origem e evolução da vida",
+    "topico": "Seleção artificial e seu impacto sobre ambientes naturais e sobre populações humanas",
+    "subtopico": "Seleção artificial em animais domésticos"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** identificar a seleção artificial nos quadrinhos e no texto.\n\n**O que facilita:** o texto diz que o homem selecionou \"de forma ativa e proposital\", o que leva à seleção artificial.\n\n**O que dificulta:** B e D são tipos de seleção natural que o aluno pode conhecer e confundir; E é um termo de química que só se parece com a palavra \"cor\".\n\n**Fonte:** há resolução publicada desta questão (ver recursos); a resposta foi refeita aqui por dois caminhos (a leitura da alternativa certa e a eliminação das outras) e coincide com o gabarito oficial.\n\n**Dados do INEP:** habilidade H16 de Ciências da Natureza (compreender o papel da evolução na produção de padrões, processos biológicos ou na organização taxonômica dos seres vivos).\n\n**Habilidade na questão:** A H16 pede compreender o papel da evolução na produção de padrões, processos biológicos ou na organização taxonômica dos seres vivos; aqui o passo decisivo é reconhecer o ser humano como agente da seleção.",
+   "em_sala": "Peça que os alunos pesquisem imagens do lobo e de várias raças de cães e discutam como a seleção artificial produziu tantas formas diferentes.",
+   "atualidades": "As raças de cães, as galinhas de granja e o milho cultivado são exemplos de seres vivos muito modificados pela seleção artificial.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 67 do 1º dia do ENEM 2011, 2ª aplicação (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2011-segunda-aplicacao/primeiro-dia/o-ser-humano-e-responsavel-pela-selecao-de-caracteristicas-por-exemplo-tipo-e-cor/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2011-segunda-aplicacao/primeiro-dia/o-ser-humano-e-responsavel-pela-selecao-de-caracteristicas-por-exemplo-tipo-e-cor/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2011-segunda-aplicacao/primeiro-dia"
+  ]
+ },
+ "68": {
+  "enunciado": "Texto da *Revista Brasileira de Zoologia* (1983): a construção de barragens causa grande impacto ecológico, que pode ser atenuado pelo planejamento da remoção dos animais. Antes do fechamento das comportas, desloca-se o maior número de animais; depois, com a subida das águas, capturam-se os que ficam ilhados para levá-los a locais preestabelecidos ou a instituições de pesquisa.\n\nA pergunta: levar os animais para uma nova área sem inundação, onde a espécie introduzida **não existia antes**, tem que consequência imediata?",
+  "correta": "A nova área já tem uma comunidade em equilíbrio, com espécies que disputam alimento, abrigo e território. Uma espécie que não existia ali passa a **competir** com as nativas, pode virar predadora ou presa nova e altera as relações entre as espécies. O resultado imediato é o **desequilíbrio ecológico** na comunidade do local. Resposta **E**.",
+  "distratores": {
+   "A": "Introduzir uma espécie nova não traz equilíbrio; ao contrário, altera a comunidade existente.",
+   "B": "As espécies introduzidas interagem com as já existentes; não crescem \"sem interferência\".",
+   "C": "Os recursos do local não aumentam com a chegada de mais animais; passam a ser divididos entre mais espécies.",
+   "D": "Não há seleção artificial nesse processo; e o número de espécies não é o que caracteriza a consequência."
+  },
+  "dica": "O que acontece com as espécies que já viviam no local quando chega uma espécie nova para disputar os mesmos recursos?",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 68 do 1º dia do ENEM 2011, 2ª aplicação (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2011-segunda-aplicacao/primeiro-dia/construcao-de-barragens-provoca-um-profundo-impacto-ecologico-que-pode-ser-atenuado/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Ecologia e ciências ambientais",
+    "topico": "Interações entre os seres vivos",
+    "subtopico": "Introdução de espécies e desequilíbrio ecológico"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** reconhecer o desequilíbrio ecológico causado pela introdução de espécies numa comunidade.\n\n**O que facilita:** as alternativas A, B e C trazem ideias otimistas pouco realistas, o que destaca E.\n\n**O que dificulta:** A atrai quem pensa que mais espécies significa mais biodiversidade e equilíbrio.\n\n**Fonte:** há resolução publicada desta questão (ver recursos); a resposta foi refeita aqui por dois caminhos (a leitura da alternativa certa e a eliminação das outras) e coincide com o gabarito oficial.\n\n**Dados do INEP:** habilidade H14 de Ciências da Natureza (identificar padrões em fenômenos e processos vitais dos organismos, como manutenção do equilíbrio interno, defesa, relações com o ambiente, sexualidade, entre outros).\n\n**Habilidade na questão:** A H14 pede identificar padrões em fenômenos e processos vitais dos organismos, como manutenção do equilíbrio interno, defesa, relações com o ambiente, sexualidade, entre outros; aqui o passo decisivo é aplicar as relações ecológicas (competição, predação) à chegada de uma espécie nova.",
+   "em_sala": "Peça que os alunos pesquisem um caso de espécie introduzida no Brasil (javali, caramujo-africano, coral-sol) e os problemas que ela causa.",
+   "atualidades": "O javali, espécie exótica, se espalhou por vários estados e tem o controle da população autorizado pelo Ibama por causar danos à lavoura e à fauna nativa.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 68 do 1º dia do ENEM 2011, 2ª aplicação (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2011-segunda-aplicacao/primeiro-dia/construcao-de-barragens-provoca-um-profundo-impacto-ecologico-que-pode-ser-atenuado/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2011-segunda-aplicacao/primeiro-dia/construcao-de-barragens-provoca-um-profundo-impacto-ecologico-que-pode-ser-atenuado/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2011-segunda-aplicacao/primeiro-dia"
+  ]
+ },
+ "69": {
+  "enunciado": "Texto (Química nuclear na medicina, UFSC): o **iodo-131** é usado em exames da tireoide. O paciente ingere iodeto de potássio com o isótopo, que se concentra na glândula; um detector de radiação varre a região e um computador monta a imagem. Segundo o texto, o radioisótopo tem **meia-vida de 8 minutos** e emite **radiação gama** e **partículas beta** ao decair.\n\nA pergunta: o que ocorre no decaimento radioativo do iodo-131?",
+  "correta": "Meia-vida é o tempo para a massa do radioisótopo cair pela metade. Com a meia-vida do texto, 8 minutos:\n- depois de 8 min → metade (1/2);\n- depois de 16 min → metade da metade (**1/4**).\n\nEm 16 minutos, menos de meia hora, a massa cai a um quarto. Resposta **E**.",
+  "distratores": {
+   "A": "A partícula beta tem carga negativa (é um elétron), e a radiação gama não tem carga.",
+   "B": "Fósseis são datados com o carbono-14, de meia-vida longa (milhares de anos); um isótopo de meia-vida curta não serve para isso.",
+   "C": "Na emissão beta, um nêutron vira próton: o elemento muda, mas o número de massa continua o mesmo; e a gama não muda nada disso.",
+   "D": "A radiação gama é eletromagnética e se propaga até no vácuo; não precisa de meio material."
+  },
+  "dica": "Use a meia-vida dada no texto: quanto sobra depois de duas meias-vidas? Quanto tempo é isso?",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 69 do 1º dia do ENEM 2011, 2ª aplicação (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2011-segunda-aplicacao/primeiro-dia/radioisotopos-sao-frequentemente-utilizados-em-diagnosticos-por-imagem/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Química",
+    "conteudo": "Transformações Químicas e Energia",
+    "topico": "Desintegração radioativa e radioisótopos",
+    "subtopico": "Meia-vida e emissão beta"
+   },
+   {
+    "disciplina": "Química",
+    "conteudo": "Transformações Químicas e Energia",
+    "topico": "Conceitos fundamentais da radioatividade",
+    "subtopico": "Radiação gama e partícula beta"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** aplicar o conceito de meia-vida e as características das emissões beta e gama.\n\n**O que facilita:** a conta com duas meias-vidas é simples.\n\n**O que dificulta:** C exige saber que a emissão beta não muda o número de massa; D exige saber que a radiação gama é eletromagnética.\n\n**Fonte:** há resolução publicada desta questão (ver recursos); a resposta foi refeita aqui por dois caminhos (a leitura da alternativa certa e a eliminação das outras) e coincide com o gabarito oficial.\n\nNota ao professor: a meia-vida real do iodo-131 é de cerca de 8 dias, e não 8 minutos, como diz o texto da questão. A resposta E vale com o dado do enunciado; vale avisar a turma sobre o valor correto.\n\n**Dados do INEP:** habilidade H22 de Ciências da Natureza (compreender fenômenos decorrentes da interação entre a radiação e a matéria em suas manifestações em processos naturais ou tecnológicos, ou em suas implicações biológicas, sociais, econômicas ou ambientais).\n\n**Habilidade na questão:** A H22 pede compreender fenômenos decorrentes da interação entre a radiação e a matéria em suas manifestações em processos naturais ou tecnológicos, ou em suas implicações biológicas, sociais, econômicas ou ambientais; aqui o passo decisivo é usar a meia-vida para prever quanto resta do radioisótopo.",
+   "em_sala": "Peça que os alunos montem uma tabela da massa restante de 100 g de um radioisótopo depois de 1, 2, 3, 4 e 5 meias-vidas e façam o gráfico.",
+   "atualidades": "O iodo radioativo também é usado no tratamento de doenças da tireoide, como o hipertireoidismo, e não só no diagnóstico.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 69 do 1º dia do ENEM 2011, 2ª aplicação (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2011-segunda-aplicacao/primeiro-dia/radioisotopos-sao-frequentemente-utilizados-em-diagnosticos-por-imagem/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2011-segunda-aplicacao/primeiro-dia/radioisotopos-sao-frequentemente-utilizados-em-diagnosticos-por-imagem/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2011-segunda-aplicacao/primeiro-dia"
+  ]
+ },
+ "70": {
+  "enunciado": "Texto da revista *Minas Faz Ciência* (FAPEMIG): a **própolis** é uma resina feita pelas abelhas com material das plantas. Desde 1996, um grupo da UFMG estuda seu uso em **tratamentos bucais**, pois ela tem ações anti-inflamatória, antifúngica, antibacteriana, cicatrizante e anestésica.\n\nA pergunta: por que esses estudos têm um cunho social interessante?",
+  "correta": "A pesquisa é sobre tratamentos **bucais**, e a própolis tem ação **antifúngica** e **antibacteriana**. Isso serve para doenças comuns da boca, como o **\"sapinho\"** (causado por um fungo) e as **cáries** (causadas por bactérias). Como a própolis é um produto natural e barato, os estudos podem levar a **tratamentos de baixo custo**, acessíveis a muitas famílias. Resposta **D**.",
+  "distratores": {
+   "A": "Os estudos tratam de problemas bucais, e não de doenças crônicas em geral.",
+   "B": "O texto não fala de doenças infectocontagiosas nem de contágio; trata de problemas da boca.",
+   "C": "Não há base no texto para dizer que a própolis previne AIDS, gripe ou dengue.",
+   "E": "O texto não propõe incluir a própolis na alimentação; trata de tratamentos bucais."
+  },
+  "dica": "O grupo estuda tratamentos de que parte do corpo? Que ações da própolis servem contra fungos e bactérias da boca?",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 70 do 1º dia do ENEM 2011, 2ª aplicação (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2011-segunda-aplicacao/primeiro-dia/propolis-e-uma-resina-produzida-pelas-abelhas-partir-de-material-extraido-das-plantas/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Qualidade de vida das populações humanas",
+    "topico": "Principais doenças que afetam a população brasileira: caracterização, prevenção e profilaxia",
+    "subtopico": "Saúde bucal e própolis"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** identificar o benefício social de um tratamento bucal de baixo custo com própolis.\n\n**O que facilita:** o texto fala em tratamentos bucais e lista as ações da própolis, o que leva a D.\n\n**O que dificulta:** C atrai pela menção a doenças famosas; o aluno precisa notar que o texto não dá base para essa afirmação.\n\n**Fonte:** há resolução publicada desta questão (ver recursos); a resposta foi refeita aqui por dois caminhos (a leitura da alternativa certa e a eliminação das outras) e coincide com o gabarito oficial.\n\n**Dados do INEP:** habilidade H30 de Ciências da Natureza (avaliar propostas de alcance individual ou coletivo, identificando aquelas que visam à preservação e a implementação da saúde individual, coletiva ou do ambiente).\n\n**Habilidade na questão:** A H30 pede avaliar propostas de alcance individual ou coletivo, identificando aquelas que visam à preservação e a implementação da saúde individual, coletiva ou do ambiente; aqui o passo decisivo é ligar o alcance social da pesquisa ao baixo custo e às doenças comuns que ela pode tratar.",
+   "em_sala": "Peça que os alunos pesquisem o que é o \"sapinho\" (candidíase oral) e como a cárie se forma, ligando cada doença ao tipo de microrganismo.",
+   "atualidades": "O programa Brasil Sorridente, do SUS, oferece atendimento odontológico gratuito em unidades básicas de saúde.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 70 do 1º dia do ENEM 2011, 2ª aplicação (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2011-segunda-aplicacao/primeiro-dia/propolis-e-uma-resina-produzida-pelas-abelhas-partir-de-material-extraido-das-plantas/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2011-segunda-aplicacao/primeiro-dia/propolis-e-uma-resina-produzida-pelas-abelhas-partir-de-material-extraido-das-plantas/",
    "https://descomplica.com.br/gabarito-enem/questoes/2011-segunda-aplicacao/primeiro-dia"
   ]
  }

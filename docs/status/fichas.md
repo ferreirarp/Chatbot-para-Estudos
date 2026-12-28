@@ -654,10 +654,21 @@
   sumiço de colmeias; eólica e solar crescendo; tomadas em paralelo; glicerina; James Webb 2021 com 18 segmentos;
   antenas parabólicas; fixação na soja pela Embrapa): conferir na revisão. Verificador: 6178 fichas, 8 erros (os
   falsos de 2012 D2). Manutenção: 585 antes e depois. **59 de 90** (Q20 esperando o pedido 12).
-- **Próximo lote exato:** 2011 2ª aplicação D1, lote 7 (Q61-70, Natureza), arquivo
-  `scripts/fichas_enem/r2011rea_D1_lote07_Q061_070.py` (modelo: `r2011rea_D1_lote06_Q051_060.py`; finais em
-  `docs/status/listas/descomplica_2011rea_D1.txt`). Com créditos do Firecrawl, abrir as páginas (lotes 2-7) e
-  trocar `sem_letra` onde a letra for vista.
+- **2011 2ª aplicação D1, lote 7 (Q61-70, Natureza), feito (28/12):** `scripts/fichas_enem/r2011rea_D1_lote07_Q061_070.py`.
+  Firecrawl sem créditos: páginas não abertas; todas com `sem_letra=True`, resposta refeita por dois caminhos
+  (gabaritos E A A B D D C E E D). Figuras vistas (charge Q66, quadrinhos Q67). **Q69:** o texto diz que o iodo-131
+  tem meia-vida de 8 minutos (o real é cerca de 8 dias); a ficha usa o dado do enunciado e avisa em nota ao
+  professor; conferir no PDF se o erro é da prova ou da extração. Também corrigida a ficha da Q25 (lote 3), que trazia
+  "dificuldades" no resumo (lote 3 rodado de novo, só ele). Atualidades de conhecimento geral, sem busca (fios
+  gastos e choque; miopia em crianças e telas; fontes de antioxidantes; despoluição do Pinheiros; testes rápidos de
+  covid-19; IPCC e nível do mar; raças de cães; javali e Ibama; iodo no hipertireoidismo; Brasil Sorridente):
+  conferir na revisão. Verificador: 6188 fichas, 8 erros (os falsos de 2012 D2). Manutenção: 585 antes e depois.
+  **69 de 90** (Q20 esperando o pedido 12).
+- **Próximo lote exato:** 2011 2ª aplicação D1, lote 8 (Q71-80, Natureza), arquivo
+  `scripts/fichas_enem/r2011rea_D1_lote08_Q071_080.py` (modelo: `r2011rea_D1_lote07_Q061_070.py`; finais em
+  `docs/status/listas/descomplica_2011rea_D1.txt`). Com créditos do Firecrawl, abrir as páginas (lotes 2-8) e
+  trocar `sem_letra` onde a letra for vista. Antes do commit, procurar as palavras proibidas no `.json` gerado
+  (não só no script).
 - **Questões com dúvida (2013 reaplicação D1):**
   - Q59: a página do Descomplica diz B no texto e 288/A no dado estruturado; a conta refeita dá B (gabarito).
   - Q79: página de resolução não achada em duas buscas; ficha sem link de resolução, resposta refeita (E).

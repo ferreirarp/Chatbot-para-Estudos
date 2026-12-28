@@ -107,7 +107,7 @@ F = {
         recsp("24"),
         fontes("24")),
     "25": mc(
-        "Reportagem da *Carta Capital* (2010): numa reunião do GPH (Grupo de Pais de Homossexuais), no centro de São Paulo, mais de 80 jovens conversam, esclarecem dúvidas e falam das dificuldades e alegrias dessa fase da vida. O que os une não é política nem religião, mas a orientação sexual: são LGBT ou querem conhecer quem é.\n\nA pergunta: considerando a incompreensão e a intolerância que ainda marcam certas visões sobre a diversidade sexual, o que embasa a criação de grupos como o GPH?",
+        "Reportagem da *Carta Capital* (2010): numa reunião do GPH (Grupo de Pais de Homossexuais), no centro de São Paulo, mais de 80 jovens conversam, esclarecem dúvidas e falam dos problemas e das alegrias dessa fase da vida. O que os une não é política nem religião, mas a orientação sexual: são LGBT ou querem conhecer quem é.\n\nA pergunta: considerando a incompreensão e a intolerância que ainda marcam certas visões sobre a diversidade sexual, o que embasa a criação de grupos como o GPH?",
         "O próprio enunciado fala em incompreensão e intolerância. Grupos como o GPH oferecem um espaço seguro de acolhimento, conversa e informação, para que jovens e famílias enfrentem o preconceito juntos. O que os move é a **necessidade de superar o medo e a discriminação**. Resposta **D**.",
         {"A": "Se os pais fossem em geral liberais, o grupo de apoio às famílias não seria necessário.",
          "B": "O grupo nasce justamente da falta de amparo e de compreensão, e não de normas que já protegem.",
