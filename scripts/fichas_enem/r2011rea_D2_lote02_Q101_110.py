@@ -1,0 +1,237 @@
+#!/usr/bin/env python3
+"""ENEM 2011, 2ª aplicação, 2º dia (caderno 6): fichas das questões 101 a 110 (Linguagens: literatura e artes)."""
+from base import cl, mc, salvar
+from r2011rea_D2_comum import POR, PROVA, fontes, prof, recs, recsp, registrar
+
+# Páginas do Descomplica abertas no firecrawl em 29/12/2026 (finais da lista docs/status/listas/descomplica_2011rea_D2.txt).
+# Nas 10, a frase "A resposta correta da questão N ... é a alternativa X" traz o mesmo número e a mesma letra do banco.
+registrar("101", "brazil-capital-buenos-aires-no-dia-em-que-bossa-nova-inventou-o-brazil/")
+registrar("102", "vicente-rego-monteiro-foi-um-dos-pintores-cujas-telas-foram-expostas-durante/")
+registrar("103", "ele-se-aproximou-e-com-voz-cantante-de-nordestino-que-emocionou-perguntou-lhe/")
+registrar("104", "gravuras-e-pinturas-sao-duas-modalidades-da-pratica-grafica-rupestre/")
+registrar("105", "morte-e-vida-severina-somos-muitos-severinos-iguais-em-tudo-na-vida-na-mesma-cabeca-grande/")
+registrar("106", "o-acesso-educacao-profissional-e-tecnologica-pode-mudar-vida-de-milhoes-de-jovens/")
+registrar("107", "vanguardas-europeias-nao-devem-ser-vistas-isoladamente-uma-vez-que-elas-apresentam/")
+registrar("108", "fernand-leger-artista-frances-envolvido-com-o-movimento-cubista-tinha-como-principio-transformar/")
+registrar("109", "adiante-adiante-nao-pares-eu-vejo-canaa-canaa/")
+registrar("110", "o-retirante-encontra-dois-homens-carregando-um-defunto-numa-rede/")
+
+ARTES = "Artes"
+PRT = "Produção e recepção de textos artísticos"
+LIT = "Estudo do texto literário"
+ARG = "Estudo do texto argumentativo, seus gêneros e recursos linguísticos"
+SOCIAL = "produção literária e processo social"
+CONT = "elementos de continuidade e ruptura entre os diversos momentos da literatura brasileira"
+PATRIM = "produção de textos literários, sua recepção e a constituição do patrimônio literário nacional"
+REPR = "representação literária: natureza, função, organização e estrutura do texto literário"
+OUTRAS = "relações entre literatura, outras artes e outros saberes"
+GEN = ("associações entre concepções artísticas e procedimentos de construção do texto literário em seus gêneros "
+       "(épico/narrativo, lírico e dramático) e formas diversas")
+COSMO = "relações entre a dialética cosmopolitismo/localismo e a produção literária nacional"
+
+F = {
+    "101": mc(
+        "Letra de canção de Tom Zé, \"Brazil, capital Buenos Aires\": \"No dia em que a bossa nova inventou o Brazil / Teve que fazer direito, senhores pares, / Porque a nossa capital era Buenos Aires\". A letra segue: na \"cultura-Hollywood\", o cinema dizia que em Buenos Aires havia uma praia chamada Rio de Janeiro, onde o tango nasceu e a Mangueira o imortalizou na avenida.\n\nA pergunta: dentro da cultura literária brasileira, em que contexto histórico e cultural se insere o texto de Tom Zé?",
+        "A letra ironiza a imagem confusa que o estrangeiro (o cinema de Hollywood) fazia do Brasil: capital em Buenos Aires, tango nascido no Rio, Carnaval por causa do frio. Misturar com humor o nacional e o estrangeiro, o popular e a crítica, é a marca do **Tropicalismo**, movimento do fim dos anos 1960 do qual Tom Zé participou e que discutiu a identidade nacional diante da cultura de massa. Resposta **E**.",
+        {"A": "A poesia concreta trabalha a forma visual da palavra na página; a letra de Tom Zé é uma narrativa irônica, sem esse jogo gráfico.",
+         "B": "O Romantismo idealizava a pátria; a letra faz o contrário, ironiza a imagem do Brasil.",
+         "C": "O modernismo de 1922 e as vanguardas europeias são do início do século XX; a letra cita a bossa nova e a \"cultura-Hollywood\", referências posteriores.",
+         "D": "A literatura de resistência ao Estado Novo é dos anos 1930-1940; a letra não trata de ditadura nem de censura."},
+        "Que ideia de Brasil a letra critica? Qual movimento musical brasileiro misturou ironia, cultura de massa e discussão sobre identidade nacional?",
+        recs("101"),
+        [cl(POR, LIT, CONT, "Tropicalismo e identidade nacional"),
+         cl(POR, LIT, OUTRAS, "Canção e crítica à imagem do Brasil")],
+        prof("101",
+             "situar a letra de Tom Zé no contexto do Tropicalismo, pela ironia sobre a imagem estrangeira do Brasil.",
+             "o nome de Tom Zé e a mistura de referências (bossa nova, Hollywood, tango, Mangueira) levam ao Tropicalismo.",
+             "o aluno precisa conhecer os movimentos e suas épocas para descartar Romantismo, modernismo de 1922 e concretismo.",
+             "A H15 pede estabelecer relações entre o texto literário e o momento de sua produção, situando aspectos do contexto histórico, social e político; aqui o passo decisivo é ligar a ironia sobre a identidade nacional ao movimento tropicalista.",
+             extra="A alternativa correta chama o texto de \"precursor\" do Tropicalismo; vale comentar com a turma que Tom Zé foi participante do movimento, e que a letra se insere no mesmo modo tropicalista de pensar o Brasil."),
+        "Peça que os alunos ouçam uma canção tropicalista (por exemplo, \"Tropicália\", de Caetano Veloso) e listem as referências nacionais e estrangeiras que ela mistura.",
+        "O disco *Tropicália ou Panis et Circencis*, de 1968, reuniu Caetano Veloso, Gilberto Gil, Gal Costa, Os Mutantes e Tom Zé.",
+        recsp("101"),
+        fontes("101")),
+    "102": mc(
+        "Duas imagens da Pietà, a cena de Maria com o corpo de Jesus no colo: a escultura de Michelangelo, em mármore, com corpos de proporções naturais, panejamentos e detalhes realistas; e a pintura de Vicente do Rego Monteiro (1924), com figuras de volumes geométricos, linhas retas, rostos simplificados e corpos como blocos. Rego Monteiro expôs telas na Semana de Arte Moderna.\n\nA pergunta: considerando as obras, o que fez o artista brasileiro?",
+        "Rego Monteiro retoma o mesmo tema bíblico, mas transforma os corpos em **volumes geométricos**, com formas simplificadas e ângulos retos, à maneira do Cubismo. Michelangelo, ao contrário, segue o ideal europeu renascentista de corpos naturais e detalhados. O brasileiro **deu aos personagens traços cubistas, em vez dos traços europeus típicos de Michelangelo**. Resposta **D**.",
+        {"A": "Quem se preocupa com detalhes é Michelangelo; Rego Monteiro simplifica as formas.",
+         "B": "A cena mantém o tom solene; mudar o estilo não é zombar do tema.",
+         "C": "A obra de Rego Monteiro é uma pintura, e não uma escultura; a escultura é a de Michelangelo.",
+         "E": "Ele retrata a mesma cena, mas com estilo muito diferente; não reproduz o estilo de Michelangelo."},
+        "Compare os corpos nas duas obras: quais parecem naturais e quais parecem feitos de blocos e cilindros?",
+        recs("102"),
+        [cl(ARTES, PRT, "Artes Visuais", "Pietà de Michelangelo e de Vicente do Rego Monteiro"),
+         cl(ARTES, PRT, "Conteúdos estruturantes das linguagens artísticas", "Geometrização cubista")],
+        prof("102",
+             "comparar as duas Pietàs e reconhecer a geometrização cubista na obra de Rego Monteiro.",
+             "a diferença entre as duas imagens é muito visível.",
+             "C atrai quem não nota que a imagem de Rego Monteiro é uma pintura; B atrai quem confunde estilo novo com desrespeito.",
+             "A H12 pede reconhecer diferentes funções da arte, do trabalho da produção dos artistas em seus meios culturais; aqui o passo decisivo é perceber como o modernista brasileiro reinterpreta um tema clássico com a linguagem das vanguardas."),
+        "Peça que os alunos escolham uma obra clássica famosa e façam um desenho dela usando só formas geométricas (cubos, cilindros, cones).",
+        "Em 2022, o centenário da Semana de Arte Moderna foi lembrado com exposições e debates em vários museus do país.",
+        recsp("102"),
+        fontes("102")),
+    "103": mc(
+        "Trecho de *A hora da estrela*, de Clarice Lispector: Olímpico convida Macabéa para passear e pergunta o nome dela. Ela responde aos pedaços (\"Maca\" — \"Bea\"), ele diz que parece nome de doença de pele, e ela explica que a mãe o pôs por promessa. Depois, Olímpico mente sobre o próprio nome completo e, quando Macabéa pergunta o que é \"Olímpico\", responde aborrecido: \"Eu sei mas não quero dizer!\". Ela encerra: \"a gente não precisa entender o nome\".\n\nA pergunta: que aspecto central da obra a caracterização das personagens e o diálogo revelam?",
+        "O diálogo é pobre: frases curtas, perguntas sem resposta, mal-entendidos. Macabéa \"nunca entendia tudo muito bem\"; Olímpico não sabe explicar o próprio nome e esconde isso com irritação. Os dois têm pouco domínio da palavra, e essa **privação da palavra** é um dos sinais da **exclusão social** em que vivem: migrantes nordestinos pobres na cidade grande. Resposta **D**.",
+        {"A": "Os personagens não refletem sobre a própria linguagem; eles não percebem a própria limitação.",
+         "B": "A relação é fria e cheia de grosserias (\"parece doença\"); não há um esforço afetivo que supere a falta de comunicação.",
+         "C": "Não há expressividade poética nas falas; e os personagens não chegam a compreender seus nomes.",
+         "E": "Macabéa finge curiosidade para agradar, e não para convencer; não há estratégia de persuasão."},
+        "Repare em como as falas terminam: as perguntas têm resposta? O que isso mostra sobre o acesso desses personagens à palavra?",
+        recs("103"),
+        [cl(POR, LIT, SOCIAL, "Clarice Lispector e a exclusão social"),
+         cl(POR, LIT, REPR, "Diálogo e caracterização de personagens")],
+        prof("103",
+             "relacionar a pobreza do diálogo entre Macabéa e Olímpico à exclusão social dos personagens.",
+             "o narrador diz que Macabéa \"nunca entendia tudo muito bem\" e Olímpico não sabe explicar o próprio nome.",
+             "A usa um termo técnico (metalinguística) que atrai o aluno; mas os personagens não têm consciência da própria limitação.",
+             "A H16 pede relacionar informações sobre concepções artísticas e procedimentos de construção do texto literário; aqui o passo decisivo é ver o diálogo truncado como recurso que mostra a exclusão dos personagens."),
+        "Peça que os alunos reescrevam o diálogo como se Macabéa e Olímpico tivessem acesso pleno à palavra e discutam o que muda na cena.",
+        "*A hora da estrela* foi publicado em 1977, ano da morte de Clarice Lispector, e foi adaptado para o cinema por Suzana Amaral em 1985.",
+        recsp("103"),
+        fontes("103")),
+    "104": mc(
+        "Texto de Marcos Dantas: gravuras e pinturas são duas modalidades da arte rupestre (pinturas e gravações feitas em rochas), com técnicas diferentes; em todas as regiões do Brasil há mãos, pés, figuras humanas (antropomorfos) e animais (zoomorfos). Duas fotos de pinturas da Serra da Capivara (PI): numa, figuras humanas em movimento, uma delas com um objeto parecido com uma árvore ou um ramo; na outra, cervos e outros animais, figuras humanas e um traço vertical.\n\nA pergunta: com base no texto e nas figuras, o que se identifica?",
+        "As pinturas mostram figuras humanas em movimento, em grupo, e animais como cervos. São **imagens do cotidiano** desses povos, que sugerem **caçadas, danças e rituais**. Resposta **A**.",
+        {"B": "As figuras são pinturas sobre a rocha, e não gravuras entalhadas em superfícies polidas.",
+         "C": "Nem o texto nem as figuras falam de datação ou de cronologia.",
+         "D": "Nada indica que as imagens sejam ilusórias ou que o ambiente esteja degradado.",
+         "E": "Comprovar a sensibilidade estética dos autores é uma conclusão que as imagens e o texto não sustentam; o que se vê são cenas do cotidiano."},
+        "Descreva o que as figuras estão fazendo. São pessoas paradas ou em ação? E os animais?",
+        recs("104"),
+        [cl(ARTES, PRT, "Artes Visuais", "Arte rupestre da Serra da Capivara"),
+         cl(ARTES, PRT, "Inclusão, diversidade e multiculturalidade nas produções artísticas", "Arte e cotidiano dos povos pré-históricos")],
+        prof("104",
+             "reconhecer nas pinturas rupestres cenas do cotidiano, como caçadas, danças e rituais.",
+             "as figuras humanas em movimento e os animais aparecem com clareza nas fotos.",
+             "B e C usam termos técnicos do texto (entalhes, datação) e atraem quem não observa as imagens.",
+             "A H12 pede reconhecer diferentes funções da arte, do trabalho da produção dos artistas em seus meios culturais; aqui o passo decisivo é ver a arte rupestre como registro da vida dos grupos que a produziram."),
+        "Peça que os alunos criem, em papel kraft, um painel com figuras simples que registrem uma atividade do cotidiano da turma, à maneira da arte rupestre.",
+        "O Parque Nacional da Serra da Capivara, no Piauí, é patrimônio mundial da Unesco desde 1991.",
+        recsp("104"),
+        fontes("104")),
+    "105": mc(
+        "Fragmento de *Morte e vida severina*, de João Cabral de Melo Neto, um auto de Natal: \"Somos muitos Severinos / iguais em tudo na vida: / na mesma cabeça grande / [...] no mesmo ventre crescido / sobre as mesmas pernas finas\". Eles morrem \"de morte igual, / mesma morte Severina\": \"de velhice antes dos trinta, / de emboscada antes dos vinte, / de fome um pouco por dia\".\n\nA pergunta: o poeta retrata uma situação marcada por quê?",
+        "Os traços físicos (cabeça grande, ventre crescido, pernas finas, sangue com \"pouca tinta\") são sinais de desnutrição. A morte vem cedo, pela violência e pela fome. O nome Severino vira símbolo de muitos: \"Somos muitos Severinos\". O fragmento retrata a **miséria à qual muitos nordestinos estão expostos, simbolizada na figura de Severino**. Resposta **D**.",
+        {"A": "A morte aparece, mas como consequência da miséria; e o texto não a universaliza: fala dos Severinos, os retirantes pobres do Nordeste.",
+         "B": "Não há ternura: o tom é seco e denuncia a pobreza.",
+         "C": "O texto descreve o corpo e a morte sem sentimentalismo e sem divagação existencial.",
+         "E": "O texto fala de um grupo específico, os Severinos, e não de todo ser humano."},
+        "Que causas de morte o poema cita? E o que a \"cabeça grande\", o \"ventre crescido\" e as \"pernas finas\" revelam sobre esses corpos?",
+        recs("105"),
+        [cl(POR, LIT, SOCIAL, "João Cabral e a miséria nordestina"),
+         cl(POR, LIT, PATRIM, "Morte e vida severina")],
+        prof("105",
+             "reconhecer no fragmento a denúncia da miséria nordestina, simbolizada por Severino.",
+             "fome, morte cedo e corpo desnutrido aparecem de forma direta.",
+             "A atrai porque a morte é muito presente; o aluno precisa ver que ela é consequência da miséria e que o texto não a torna universal.",
+             "A H17 pede reconhecer a presença de valores sociais e humanos atualizáveis e permanentes no patrimônio literário nacional; aqui o passo decisivo é ligar os traços dos Severinos à miséria social que o poema denuncia."),
+        "Peça que os alunos pesquisem dados atuais sobre insegurança alimentar no Brasil e comparem com a situação descrita no poema.",
+        "Em 1965, *Morte e vida severina* foi encenado pelo grupo do Tuca, em São Paulo, com música de Chico Buarque.",
+        recsp("105"),
+        fontes("105")),
+    "106": mc(
+        "Texto da revista *Carta na Escola* (2008-2009): o acesso à educação profissional pode mudar a vida de milhões de jovens; há uma nova lei do estágio, que o define como ato educativo. Entre as medidas: supervisão obrigatória por um professor da instituição de ensino, com o auxílio de um profissional no local de trabalho, e jornada máxima de quatro a seis horas.\n\nA pergunta: ao listar as mudanças na legislação do estágio, qual é o objetivo do autor?",
+        "O texto anuncia a nova lei e lista suas medidas: estágio como ato educativo, supervisão do professor e de um profissional, jornada máxima. O objetivo é **apresentar as novas normas que definem o estágio profissional para estudantes**. Resposta **E**.",
+        {"A": "Familiarizar o jovem com o mundo do trabalho é objetivo da lei, e não do texto.",
+         "B": "O texto fala dos estudantes estagiários, e não dos trabalhadores da educação.",
+         "C": "A supervisão é uma das medidas listadas; o texto não faz campanha por ela.",
+         "D": "O texto não apresenta as instituições que definem o ensino profissionalizante."},
+        "O texto convence o leitor de algo ou informa o que mudou? Repare na expressão \"Entre as medidas estabelecidas, estão\".",
+        recs("106"),
+        [cl(POR, ARG, "relação entre usos e propósitos comunicativos", "Objetivo de texto informativo"),
+         cl(POR, ARG, "função sociocomunicativa do gênero", "Reportagem sobre lei do estágio")],
+        prof("106",
+             "inferir o objetivo de um texto informativo sobre a nova lei do estágio.",
+             "o texto é curto e a lista de medidas mostra a intenção de informar.",
+             "A repete palavras do texto (\"familiarizar\", \"milhões de jovens\") e confunde o objetivo da lei com o do texto.",
+             "A H23 pede inferir em um texto quais são os objetivos de seu produtor e quem é seu público alvo, pela análise dos procedimentos argumentativos utilizados; aqui o passo decisivo é distinguir o objetivo da lei do objetivo de quem escreve sobre ela."),
+        "Peça que os alunos pesquisem as regras atuais do estágio e montem um cartaz informativo para estudantes do ensino médio técnico.",
+        "A Lei nº 11.788, de 2008, a nova lei do estágio citada no texto, continua sendo a lei que regula os estágios de estudantes no Brasil.",
+        recsp("106"),
+        fontes("106")),
+    "107": mc(
+        "Quadro *Soldados jogando cartas* (1917), de Fernand Léger: soldados em volta de uma mesa, com corpos formados por cilindros e tubos metálicos, braços como canos, mãos e capacetes geométricos, em tons de cinza; os homens parecem peças de máquina. O enunciado lembra que as vanguardas europeias têm conceitos próximos, como a geometrização das formas no Cubismo.\n\nA pergunta: com base nos conceitos vanguardistas, o que o quadro explora?",
+        "Os corpos dos soldados são feitos de **formas tubulares**, cilindros e cones, com aspecto metálico. Eles parecem robôs ou peças de máquinas: o quadro expressa a **mecanização do homem**, tema ligado à industrialização e à guerra. Resposta **E**.",
+        {"A": "Não há sentimentalismo: os rostos e corpos são frios e mecânicos.",
+         "B": "A imagem não é plana: os cilindros têm volume, com luz e sombra.",
+         "C": "O quadro aproxima homem e máquina, a ponto de fundi-los; a aproximação não é impossível.",
+         "D": "Os tons de cinza variam do claro ao escuro para dar volume; não há uniformidade como crítica."},
+        "Olhe para os braços e as pernas dos soldados: parecem de carne ou de metal? Que forma geométrica se repete?",
+        recs("107"),
+        [cl(ARTES, PRT, "Artes Visuais", "Léger e a mecanização do homem"),
+         cl(ARTES, PRT, "Conteúdos estruturantes das linguagens artísticas", "Formas tubulares no Cubismo")],
+        prof("107",
+             "reconhecer no quadro de Léger a mecanização do homem expressa por formas tubulares.",
+             "os cilindros metálicos dominam a imagem.",
+             "B e D atraem quem não observa o volume e as gradações de cinza.",
+             "A H12 pede reconhecer diferentes funções da arte, do trabalho da produção dos artistas em seus meios culturais; aqui o passo decisivo é ligar a geometrização dos corpos ao tema da máquina."),
+        "Peça que os alunos desenhem uma pessoa realizando uma tarefa do dia a dia usando apenas cilindros e cones, à maneira de Léger.",
+        "Léger lutou como soldado na Primeira Guerra Mundial, e *Soldados jogando cartas* foi pintado em 1917, durante a guerra.",
+        recsp("107"),
+        fontes("107")),
+    "108": mc(
+        "O mesmo quadro *Soldados jogando cartas* (1917), de Fernand Léger. O enunciado explica que Léger transformava imagens em figuras geométricas, sobretudo cones, esferas e cilindros, e que a obra mostra o homem numa alusão à Revolução Industrial e ao pós-Primeira Guerra Mundial.\n\nA pergunta: o que a obra explora?",
+        "Os soldados têm corpos de cilindros metálicos: a máquina tomou conta do homem. O volume das formas é construído pelo **jogo de luz e sombra**, com áreas claras e escuras nos tubos. A obra explora **a força da máquina na vida do trabalhador pelo jogo de formas e de luz e sombra**. Resposta **C**.",
+        {"A": "As formas são sobretudo curvas e cilíndricas, e não retilíneas; e há valorização do espaço, com volume e profundidade.",
+         "B": "As formas são pesadas e metálicas, e não delicadas; e o quadro mostra soldados, e não operários têxteis.",
+         "D": "O quadro usa vários planos sobrepostos, típicos do Cubismo, e não um mesmo plano visual.",
+         "E": "As formas predominantes são cilíndricas, e não triangulares."},
+        "Onde estão as áreas claras e escuras nos braços dos soldados? Para que serve esse contraste?",
+        recs("108"),
+        [cl(ARTES, PRT, "Artes Visuais", "Léger, máquina e guerra"),
+         cl(ARTES, PRT, "Conteúdos estruturantes das linguagens artísticas", "Luz e sombra e volume")],
+        prof("108",
+             "relacionar as formas cilíndricas e o contraste de luz e sombra ao tema da máquina na vida do homem.",
+             "o enunciado já diz que Léger usava cones, esferas e cilindros.",
+             "A e E atraem quem guarda a ideia de \"formas geométricas\" e não observa que, aqui, as formas são curvas e cilíndricas.",
+             "A H13 pede analisar as diversas produções artísticas como meio de explicar diferentes culturas, padrões de beleza e preconceitos; aqui o passo decisivo é ler as formas do quadro como explicação de uma época marcada pela máquina e pela guerra."),
+        "Peça que os alunos comparem *Soldados jogando cartas* com uma foto de soldados da Primeira Guerra e discutam o que Léger exagerou e por quê.",
+        "A Primeira Guerra Mundial foi a primeira a usar em larga escala tanques, aviões e metralhadoras, o que reforçou a imagem do homem engolido pela máquina.",
+        recsp("108"),
+        fontes("108")),
+    "109": mc(
+        "Fragmento final de *Canaã*, de Graça Aranha: Milkau, imigrante alemão, foge com Maria pela noite, gritando \"Canaã! Canaã!\", em busca da terra prometida. Mas o horizonte se confunde com o céu, ele não sabe para onde vão, sente \"a angustiada sensação de uma corrida no Infinito\", e \"tudo era o mesmo; [...] nada variava, e nada lhe aparecia... Corriam... corriam...\".\n\nA pergunta: ao descrever a situação final de Milkau e Maria, por meio de que perspectiva Graça Aranha resgata o desejo da terra prometida?",
+        "A terra prometida não aparece: o horizonte se confunde com o céu, nada varia, e Milkau sente um \"sofrimento devorador\". O romance não confirma o sonho; mostra a frustração de quem corre sem chegar. É uma perspectiva **crítica**, que **retrata o desespero de quem não alcançou sua terra**. Resposta **E**.",
+        {"A": "O trecho não valoriza uma visão exótica do Brasil; mostra angústia e frustração.",
+         "B": "O amor de Milkau pelo Brasil não é o foco do trecho; o foco é a busca que não se realiza.",
+         "C": "O sonho é idealizado por Milkau, mas o narrador mostra que ele não se cumpre.",
+         "D": "O trecho não traz dados geográficos: a planície se confunde com a noite e o céu."},
+        "No fim do trecho, Milkau chega à terra prometida? Que palavras mostram o que ele sente?",
+        recs("109"),
+        [cl(POR, LIT, SOCIAL, "Pré-Modernismo e imigração em Canaã"),
+         cl(POR, LIT, PATRIM, "Mito da terra prometida")],
+        prof("109",
+             "reconhecer a perspectiva crítica de Graça Aranha sobre o sonho da terra prometida.",
+             "palavras como \"angustiada\", \"sofrimento devorador\" e \"nada lhe aparecia\" mostram a frustração.",
+             "C atrai porque o personagem idealiza a terra; o aluno precisa distinguir a visão do personagem da do autor.",
+             "A H17 pede reconhecer a presença de valores sociais e humanos atualizáveis e permanentes no patrimônio literário nacional; aqui o passo decisivo é ver o sonho da terra prometida como valor permanente que o romance trata de forma crítica."),
+        "Peça que os alunos comparem o final de *Canaã* com relatos atuais de imigrantes no Brasil: o que se mantém do sonho e da frustração?",
+        "*Canaã*, publicado em 1902, trata da imigração alemã no Espírito Santo; hoje o Brasil recebe imigrantes de outros países, como venezuelanos e haitianos.",
+        recsp("109"),
+        fontes("109")),
+    "110": mc(
+        "Fragmento de *Morte e vida severina*, de João Cabral de Melo Neto. A rubrica diz que o retirante encontra dois homens carregando um defunto numa rede, aos gritos de \"Ó irmãos das almas!\". O diálogo segue o ritmo de cantoria e reza: \"— A quem estais carregando, / Irmãos das almas, / Embrulhado nessa rede?\" — \"A um defunto de nada\" — \"Severino Lavrador, / Mas já não lavra\".\n\nA pergunta: o enunciado lembra que a interlocução entre oralidade regional e tradição religiosa, que inspira autores brasileiros, vem do teatro português. O que se identifica nos personagens?",
+        "O diálogo imita o canto dos \"irmãos das almas\" que acompanham enterros no sertão: tratamento religioso, refrão repetido, versos curtos de tradição oral. Esses elementos regionais e religiosos ganham forma de **auto**, gênero teatral de origem portuguesa. Os personagens **incorporam elementos da tradição local em um contexto teatral**. Resposta **C**.",
+        {"A": "Os personagens não são caricaturas: o tom é sério e trágico.",
+         "B": "O fragmento não descreve traços físicos nem psicológicos dos personagens.",
+         "D": "As ações (carregar um morto, perguntar quem era) não se limitam a um momento histórico; a situação da morte no sertão se repete.",
+         "E": "A cultura local não restringe a dimensão estética; ao contrário, é a base da construção poética do texto."},
+        "O refrão \"Irmãos das almas\" e o enterro na rede vêm de onde: da tradição popular do sertão ou de outro lugar? Como isso aparece num texto de teatro?",
+        recs("110"),
+        [cl(POR, LIT, GEN, "Auto e tradição oral em João Cabral"),
+         cl(POR, LIT, COSMO, "Cultura regional e teatro de origem portuguesa")],
+        prof("110",
+             "reconhecer a incorporação da tradição oral e religiosa do sertão no teatro de João Cabral.",
+             "a rubrica e o refrão \"Irmãos das almas\" mostram a cena de enterro popular.",
+             "o enunciado é longo e abstrato; o aluno precisa ligar \"oralidade regional e tradição religiosa\" aos elementos do texto.",
+             "A H13 pede analisar as diversas produções artísticas como meio de explicar diferentes culturas, padrões de beleza e preconceitos; aqui o passo decisivo é ver o diálogo como explicação da cultura do sertão em forma de teatro."),
+        "Peça que os alunos leiam o trecho em voz alta, em dois grupos (retirante e carregadores), e discutam como o refrão cria o clima de cortejo.",
+        "Autos de Natal e presépios vivos ainda são encenados em muitas cidades do Nordeste no fim do ano.",
+        recsp("110"),
+        fontes("110")),
+}
+
+if __name__ == "__main__":
+    salvar(PROVA, F)
