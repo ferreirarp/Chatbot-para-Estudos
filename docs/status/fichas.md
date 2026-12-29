@@ -692,9 +692,8 @@
   endereço contra o texto do banco (os de nota mais baixa conferidos à vista). Figuras: 100 recortes em
   `data/enem/2011/img/blocos/reaplicacao_D2_CD6_*`. Aviso: a Q163 vai gerar um erro falso no verificador (mesmo
   defeito do Back já registrado para 2012 D2).
-- **Próximo lote exato:** 2011 2ª aplicação D2, lote 1 (Q91-100, 15 fichas com inglês e espanhol), arquivo
-  `scripts/fichas_enem/r2011rea_D2_lote01_Q091_100.py` (modelo: os lotes `r2012rea_D2_*`). Com o Firecrawl de volta,
-  abrir as páginas do Descomplica para ver a letra (e, depois, as de D1 lotes 2-9, para trocar `sem_letra`).
+- **Próximo lote exato:** 2011 2ª aplicação D2 lote 2 (Q101-110), arquivo `scripts/fichas_enem/r2011rea_D2_lote02_Q101_110.py`.
+- **2011 2ª aplicação D2 lote 1 (Q91-100, 15 fichas), feito (29/12):** letras das 15 conferidas no Descomplica (firecrawl), todas iguais ao banco; sem `sem_letra`. Atualidades conferidas em busca: frevo (Unesco, 2012), Dia dos Mortos (Unesco), náhuatl (~1,65 milhão de falantes, censo 2020). Verificador: 6223 fichas, 8 erros (os falsos de 2012 D2); manutenção 585 antes e depois.
 - **Questões com dúvida (2013 reaplicação D1):**
   - Q59: a página do Descomplica diz B no texto e 288/A no dado estruturado; a conta refeita dá B (gabarito).
   - Q79: página de resolução não achada em duas buscas; ficha sem link de resolução, resposta refeita (E).
