@@ -683,10 +683,18 @@
   sulcos de pneu; detector de mentiras em tribunais; *Achatina fulica*; Voyager; insulina; fitoplâncton): conferir na
   revisão. Verificador: 6208 fichas, 8 erros (os falsos de 2012 D2). Manutenção: 585 antes e depois.
   **89 de 90: D1 completo, menos a Q20** (esperando o pedido 12 em `docs/status/correcao.md`).
-- **Próximo lote exato:** 2011 2ª aplicação D2 (caderno 7, ou o caderno que o banco usar), lote 1. Antes: ver o
-  caderno e preparar o `comum` e a lista do Descomplica, como em D1. Lembrar a Q163 (gabarito trocado para D pela
-  Roberta em 20/12: a ficha explica que o oficial era B, a conta dá D e o INEP anulou o item). Com créditos do
-  Firecrawl, abrir as páginas de D1 (lotes 2-9) e trocar `sem_letra` onde a letra for vista.
+- **2011 2ª aplicação D2, preparado (29/12):** id `2011-reaplicacao-D2-CD6`, prova `2011_reaplicacao_D2_CD6` (95
+  questões: Q91-95 em inglês e espanhol, Q96-135 Linguagens, Q136-180 Matemática; habilidade do INEP no banco nas 95;
+  Q163 com gabarito D no banco, como decidido em 20/12). Comum: `scripts/fichas_enem/r2011rea_D2_comum.py` (cópia do
+  `r2012rea_D2_comum.py` com ano, prefixos `d11r2`/`a11r2`/`g11r2`/`o11r2` e índice próprio). Firecrawl voltou a ter
+  créditos: índice `.../2011-segunda-aplicacao/segundo-dia/` visto na busca (2 créditos) e aberto em formato links
+  (1 crédito); 95 links em `docs/status/listas/descomplica_2011rea_D2.txt`, casados 95 de 95 pelas palavras do
+  endereço contra o texto do banco (os de nota mais baixa conferidos à vista). Figuras: 100 recortes em
+  `data/enem/2011/img/blocos/reaplicacao_D2_CD6_*`. Aviso: a Q163 vai gerar um erro falso no verificador (mesmo
+  defeito do Back já registrado para 2012 D2).
+- **Próximo lote exato:** 2011 2ª aplicação D2, lote 1 (Q91-100, 15 fichas com inglês e espanhol), arquivo
+  `scripts/fichas_enem/r2011rea_D2_lote01_Q091_100.py` (modelo: os lotes `r2012rea_D2_*`). Com o Firecrawl de volta,
+  abrir as páginas do Descomplica para ver a letra (e, depois, as de D1 lotes 2-9, para trocar `sem_letra`).
 - **Questões com dúvida (2013 reaplicação D1):**
   - Q59: a página do Descomplica diz B no texto e 288/A no dado estruturado; a conta refeita dá B (gabarito).
   - Q79: página de resolução não achada em duas buscas; ficha sem link de resolução, resposta refeita (E).
