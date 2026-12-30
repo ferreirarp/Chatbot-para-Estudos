@@ -692,7 +692,8 @@
   endereço contra o texto do banco (os de nota mais baixa conferidos à vista). Figuras: 100 recortes em
   `data/enem/2011/img/blocos/reaplicacao_D2_CD6_*`. Aviso: a Q163 vai gerar um erro falso no verificador (mesmo
   defeito do Back já registrado para 2012 D2).
-- **Próximo lote exato:** 2011 2ª aplicação D2 lote 3 (Q111-120), arquivo `scripts/fichas_enem/r2011rea_D2_lote03_Q111_120.py`.
+- **Próximo lote exato:** 2011 2ª aplicação D2 lote 4 (Q121-130), arquivo `scripts/fichas_enem/r2011rea_D2_lote04_Q121_130.py`.
+- **2011 2ª aplicação D2 lote 3 (Q111-120), feito (30/12):** letras das 10 conferidas no Descomplica, todas iguais ao banco. Atualidade conferida em busca: morte de J. Borges (jul. 2024). Verificador: 6243 fichas, 8 erros (os falsos de 2012 D2); manutenção 585 antes e depois.
 - **2011 2ª aplicação D2 lote 2 (Q101-110), feito (29/12):** letras das 10 conferidas no Descomplica, todas iguais ao banco. Q101 tem nota ao professor (o gabarito chama Tom Zé de "precursor" do Tropicalismo; ele foi participante). Atualidades conferidas em busca: Tuca 1965 com música de Chico Buarque; filme de Suzana Amaral (1985). Verificador: 6233 fichas, 8 erros (os falsos de 2012 D2); manutenção 585 antes e depois.
 - **2011 2ª aplicação D2 lote 1 (Q91-100, 15 fichas), feito (29/12):** letras das 15 conferidas no Descomplica (firecrawl), todas iguais ao banco; sem `sem_letra`. Atualidades conferidas em busca: frevo (Unesco, 2012), Dia dos Mortos (Unesco), náhuatl (~1,65 milhão de falantes, censo 2020). Verificador: 6223 fichas, 8 erros (os falsos de 2012 D2); manutenção 585 antes e depois.
 - **Questões com dúvida (2013 reaplicação D1):**
