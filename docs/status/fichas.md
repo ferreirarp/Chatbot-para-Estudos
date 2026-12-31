@@ -1,3 +1,67 @@
+## RESUMO PARA RETOMAR (sessão fichas, 31/12/2026; ler primeiro; o resumo de 22/12, logo abaixo, está desatualizado)
+
+**Onde parou:** 2009 regular D1, lotes 1 e 2 feitos (Q1-20, 20 fichas, commits enviados). **Próximo:** lote 3 (Q21-30),
+arquivo `scripts/fichas_enem/r2009reg_D1_lote03_Q021_030.py`, só com o sim da Roberta (ela aprova lote a lote).
+
+**Estado geral das fichas (31/12):**
+- Com fichas completas: 2011-2026, todas as aplicações liberadas, exceto as abaixo.
+- 2011 2ª aplicação: D1 89/90 (falta **Q20**, espera o pedido 12 virar "pronto" em `docs/status/correcao.md`);
+  D2 94/95 (falta **Q153**, espera o pedido 13). Letras do Descomplica conferidas nos dois dias (D1 em 31/12, job
+  firecrawl job_f1a66d3b68f269848e11dd61; `sem_letra` retirado dos 9 lotes do D1).
+- Liberadas e ainda **sem fichas**: 2009 regular D2 (90 questões), 2020 digital D1/D2, 2016 segunda (2ª aplicação,
+  cadernos CD2/CD7). 2020 digital D2 tinha 13 questões com defeito de extração (não conferido se já foi consertado).
+- Não liberadas pela correção (não fazer): 2010 (4 cadernos) e 1998-2008.
+
+**2009 regular D1 (caderno 1 azul; Q1-45 Natureza, Q46-90 Humanas):**
+- Comum: `scripts/fichas_enem/r2009reg_D1_comum.py` (cópia adaptada de `r2011reg_D1_comum.py`). Diferenças:
+  - **sem habilidade:** os microdados de 2009 têm `habilidade = None`; `prof(k, objetivo, facilita, dificulta, extra="")`
+    sem argumento de habilidade (o comum recusa argumento quando o banco não tem habilidade);
+  - **três frases de fonte** em `nota()`: letra vista; `sem_letra` (resolução encontrada, letra não vista); questão sem
+    nenhuma página registrada ("não encontramos resolução publicada", recursos do estudante vazios);
+  - `topico(area, prefixo)` devolve o nome completo do tópico da taxonomia pelo começo do nome (para pelo assert se não
+    achar ou se for ambíguo). Nos lotes: `T = lambda p: topico("CN", p)` (na parte de Humanas usar "CH").
+- Modelo de lote: `r2009reg_D1_lote02_Q011_020.py` (registrar em laço com `sem_letra=True`, constantes de conteúdo,
+  `SEM_CONTA`, dicionário `F` com `mc(...)`, `salvar(PROVA, F)`).
+- **Firecrawl sem créditos desde 31/12** (renovam em 01/01/2027 por volta das 11h UTC). Decisão da Roberta (31/12):
+  seguir com **WebSearch** (`allowed_domains: ["descomplica.com.br"]`, 2 a 4 buscas por lote com trechos dos
+  enunciados). Endereço só se apareceu no resultado da busca. Letra só em resumo automático: `sem_letra=True`.
+- Índice do Descomplica (visto no WebSearch): https://descomplica.com.br/gabarito-enem/questoes/2009/primeiro-dia/
+- Endereços já vistos e ainda não usados (lotes futuros): Q23 `cerca-de-1-do-lixo-urbano-e-constituido-por-residuos-solidos-contendo-elementos-toxicos/`;
+  Q62 `partir-de-1942-e-estendendo-se-ate-o-final-estado-novo-o-ministro-trabalho-industria-e-c/`;
+  Q65 `no-tempo-da-independencia-brasil-circulavam-nas-classes-populares-recife-trovas-que-faziam/`;
+  Q72 `populacoes-inteiras-nas-cidades-e-na-zona-rural-dispoem-da-parafernalia-digital-global-como-fonte/`;
+  Q90 `as-areas-do-planalto-do-cerrado-como-a-chapada-dos-guimaraes-a-serra-de-tapirapua-e-a-serra-dos-p/`;
+  sem número confirmado (achar a questão pelo texto): `o-lixo-organico-de-casa-constituido-de-restos-de-verduras-frutas-legumes/`,
+  `sabe-se-que-o-olho-humano-nao-consegue-diferenciar-componentes-de-cores-e-ve-apenas-cor-resultante/`,
+  `o-ano-de-1968-ficou-conhecido-pela-efervescencia-social-tal-como-se-pode-comprovar-pelo-seguinte-tr/`,
+  `o-movimento-migratorio-no-brasil-e-significativo-principalmente-em-funcao-do-volume-de-pessoas-que/`,
+  `nas-ultimas-decadas-o-efeito-estufa-tem-se-intensificado-de-maneira/`,
+  `entre-2004-e-2008-pelo-menos-8-mil-brasileiros-foram-libertados-de-fazendas-onde-trabalhavam-como-s/`,
+  `considere-seguinte-situacao-hipotetica-ao-preparar-o-palco-para-apresentacao-de-uma-peca-de/`,
+  `reunindo-se-as-informacoes-contidas-nas-duas-charges-infere-se-que/`,
+  `primeira-metade-seculo-xx-foi-marcada-por-conflitos-e-processos-que-inscreveram-como-um-dos/`,
+  `e-possivel-com-1-litro-de-gasolina-usando-todo-o-calor-produzido-por-sua-combustao-direta/`,
+  `o-sol-representa-uma-fonte-limpa-e-inesgotavel-de-energia-para-o-nosso-planeta/`,
+  `considere-um-equipamento-capaz-de-emitir-radiacao-eletromagnetica-com-comprimento-de-onda-bem-menor/`
+  (todos começam com o índice acima + "/").
+- **Retrabalho quando o Firecrawl voltar** (cerca de 1 crédito por página): abrir o índice em formato links e montar
+  `docs/status/listas/descomplica_2009_D1.txt`; abrir as páginas dos lotes feitos com `sem_letra` (batch com
+  `async: true`, depois `firecrawl_batch_export` jsonl e baixar o arquivo; regex `A resposta correta da questão (\d+)...
+  alternativa ([A-E])`); tirar `sem_letra` onde a letra bater (antes, rodar os lotes sem mudança e conferir que o JSON
+  não muda); registrar as sem página (**Q2, Q9, Q18**); **Q17**: o resumo da busca falou em "80 m" (gabarito oficial E,
+  6 400 m, conta refeita): se a página disser A, tirar dos recursos e pôr nota ao professor (regra da fonte com letra
+  diferente).
+
+**Checagens de cada lote (na raiz do repositório):** palavras proibidas no script (`fácil|fáceis|difícil|dificuldade|
+mediana`, 0); `python3 scripts/manutencao.py --so-verificar | grep -i pendência` (585) e `git checkout -q
+data/enem/relatorios/manutencao.json`; rodar o lote de dentro de `scripts/fichas_enem`; `python3 scripts/comentarios.py
+| tail -1` (hoje 6322 fichas, **9 erros, todos falsos**: 8 de 2012 2ª apl. D2 e 2011 2ª apl. D2 Q163, o verificador lê
+o gabarito antigo, já registrado em `problemas-front-back.md` de 27/12); busca de palavras proibidas no JSON; manutenção
+de novo; atualizar "Próximo lote exato" e a entrada do lote aqui; commit pelo nome dos arquivos (script, `.json`, `.js`
+e este status), `git fetch` + `git merge` e push com até 4 tentativas.
+
+**Atualidades:** de conhecimento geral, sem busca, listadas em cada entrada de lote para a Roberta conferir na revisão.
+
 ## RESUMO PARA RETOMAR (sessão fichas, 22/12/2026; ler antes de continuar)
 
 - **NADA É PUBLICADO SEM O SIM DA ROBERTA.** Fichas e comentários de redação ficam só no repositório; a página do
