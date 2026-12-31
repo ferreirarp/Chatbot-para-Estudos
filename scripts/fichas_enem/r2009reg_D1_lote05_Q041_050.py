@@ -63,7 +63,7 @@ F = {
              "o enunciado destaca o critério do número de cópias, que só o DNAmt atende bem.",
              "o aluno precisa saber que há muitas mitocôndrias por célula e que o DNAmt é herdado só da mãe; E confunde 44 autossomos com 44 cópias do mesmo cromossomo."),
         "Monte com a turma um quadro comparando autossomos, X, Y e DNAmt: quantas cópias há por célula, de quem vêm e quem os recebe.",
-        "A identificação de vítimas de grandes desastres, como o rompimento da barragem de Brumadinho (2019), é feita por exames de DNA comparados com amostras de parentes.",
+        "Na identificação das vítimas do rompimento da barragem de Brumadinho (2019), o exame de DNA comparado com amostras de parentes foi usado quando as digitais e a arcada dentária não bastavam.",
         recsp("41"),
         fontes("41")),
     "42": mc(

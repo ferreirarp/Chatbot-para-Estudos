@@ -204,7 +204,7 @@ F = {
              "o aluno precisa separar o efeito da força sobre a rapidez (forças na direção da velocidade, C e D) do efeito sobre a direção do movimento; A e B atraem quem acha que no espaço não há forças.",
              "A H20 pede caracterizar causas ou efeitos dos movimentos de partículas, substâncias, objetos ou corpos celestes; aqui o passo decisivo é apontar a gravidade da Terra como causa da curva na trajetória do asteroide."),
         "Role uma bolinha de aço numa mesa e aproxime um ímã pelo lado: a turma vê a trajetória encurvar, como a do asteroide perto da Terra.",
-        "Em 2022, a missão DART, da NASA, lançou uma sonda contra o asteroide Dimorphos e conseguiu mudar a órbita dele, no primeiro teste de defesa planetária.",
+        "Em setembro de 2022, a sonda DART, da NASA, lançada no ano anterior, colidiu de propósito com o asteroide Dimorphos e mudou a órbita dele, no primeiro teste de defesa planetária.",
         recsp("53"),
         fontes("53")),
     "54": mc(

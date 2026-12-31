@@ -122,7 +122,7 @@ F = {
              "o texto traz cinco condições (oxidante, redutor, ácido, básico, neutro) e o aluno precisa saber que soda cáustica é NaOH, uma base.",
              "A H19 pede avaliar métodos, processos ou procedimentos das ciências naturais que contribuam para diagnosticar ou solucionar problemas de ordem social, econômica ou ambiental; aqui o passo decisivo é aplicar o teste com o indicador para diagnosticar a adulteração do leite."),
         "Faça o teste com extrato de repolho roxo em leite puro, leite com bicarbonato e leite com vinagre, e discuta por que a fiscalização usa indicadores.",
-        "Operações de fiscalização já flagraram no Brasil leite adulterado com soda cáustica, água oxigenada e outras substâncias, como numa série de operações do Ministério Público do Rio Grande do Sul iniciada em 2013.",
+        "A operação Leite Compen$ado, do Ministério Público do Rio Grande do Sul, iniciada em 2013, flagrou leite adulterado com água, ureia e formol.",
         recsp("114"),
         fontes("114")),
     "115": mc(

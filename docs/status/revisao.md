@@ -201,3 +201,29 @@ entrarem 1998-2008 (`enem1998`) e as habilidades autorais.
   `segunda_D2_CD7.json`), a back preencheu as notas de CN em 22/12, e ela está **pronta para correção** (pedido já
   enviado à sessão de correção; detalhes no topo de `docs/status/download.md`). Sugestão de texto: "2016 2ª aplicação:
   importada em 21/12; em correção." Ao atualizar, marcar "pronto" aqui.
+
+## Revisão das fichas de Natureza: 2009 D1, 2016 2ª aplicação D1 e 2020 digital D2 (31/12/2026)
+
+Feita pela sessão de fichas (ENEM 3c), a pedido da Roberta, pelo método de 2014: `auditar_habilidade.py`, amostra lida
+contra a questão original (`random.Random(<ano>)`, 10 por prova, só na Natureza) e as fichas sem resolução publicada.
+Letras conferidas antes, nas páginas do Descomplica (ver `docs/status/fichas.md`). Verificador: 585 pendências antes e
+depois; `comentarios.py` com os mesmos 10 erros falsos de outras provas.
+
+- **Auditor:** 2009 sem habilidade do INEP no banco (nada a comparar); 2016: 10 apontamentos "ligacao"; 2020: 4
+  apontamentos "ligacao". Lidas Q78 e Q83 (2016): o argumento liga a habilidade à questão; é o falso alarme de contagem
+  de palavras.
+- **2009 regular D1:** lidas 10 (Q4, 11, 12, 18, 22, 27, 40, 41, 43, 45; tabelas da Q18 e da Q43 e circuito da Q45
+  vistos). Conteúdo sem erro. **1 correção:** Q41, atualidade sobre Brumadinho dizia que a identificação "é feita por
+  exames de DNA"; o balanço do governo de MG mostra a maioria por digitais (50 de 267 por DNA). Reescrita.
+- **2016 2ª aplicação D1:** lidas 12 (Q50, 53, 54, 56, 64, 66, 76, 78, 79, 83 sorteadas; Q51, sem página, e Q52, anulada;
+  figuras da Q50, Q52, Q53 e Q66 vistas). Conteúdo sem erro. **1 correção:** Q53, atualidade dizia que em 2022 a DART
+  "lançou uma sonda"; a sonda foi lançada no ano anterior e colidiu com Dimorphos em setembro de 2022. Reescrita.
+- **2020 digital D2:** lidas 11 (Q101, 102, 114, 117, 119, 120 relidas contra a questão e as figuras; Q126, sem página,
+  quadro visto; Q121, 125, 131, 135 sorteadas, mas escritas por esta mesma sessão hoje, com as figuras conferidas na
+  escrita: releitura não independente). Conteúdo sem erro. **1 correção:** Q114, atualidade atribuía à série de operações
+  do MP-RS (2013) leite com soda cáustica e água oxigenada; as notícias do MP-RS falam em água, ureia e formol. Reescrita.
+- **Atualidades com lei, data ou número conferidas em busca (31/12):** Dolly (1996), James Webb (lançado em 2021),
+  Margulis (artigo de 1967), Protocolo de Montreal (1987), Lei 12.305/2010 (prazo de 2014 para o fim dos lixões),
+  farinhas com ferro e ácido fólico (obrigatório desde 2004) — conferem; Brumadinho, DART e Leite Compen$ado corrigidas.
+- **Falta:** releitura independente das 2020 Q121-135 (escritas hoje); atualidades das fichas não sorteadas continuam
+  na lista de `docs/status/fichas.md` para a Roberta conferir; revisão completa da Roberta antes de publicar.
