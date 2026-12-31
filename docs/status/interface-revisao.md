@@ -99,7 +99,7 @@ corrigir, borda errada, aprovar; as 7 aprovadas do D1 aparecem; celular (390 px)
 - **Não testado:** o desenho num navegador de verdade nem no tablet dela (esta sessão não tinha navegador). O ganho de altura é estimativa.
 - Para desfazer: versão anterior do artifact `1798393263-cc1f` e `git revert` do commit "Página de revisão: barras compactas no tablet".
 - Foi junto a Q132 do D2, que já tinha mudado no banco (travessões das falas).
-- Espera o pedido dela: Q058 do D1, borda errada na alternativa E ("sobra espaço branco à direita"), já anotada na página.
+- Q058 do D1 (31/12, com o sim dela): figura da alternativa E sem a margem branca que sobrava. O desenho não mudou; falta ela conferir na página.
 
 ## Verificador
 27/12: ver o commit do conserto visual (mesmo número antes e depois). Em 26/12, 586 pendências no fim. Antes, o último número anotado era 585 (`revisao-humana.md`), de antes de juntar o trabalho das outras sessões;
