@@ -117,6 +117,10 @@ def hab(k, texto):
 
 def nota(k):
     """Frase de fonte: resolução publicada concorda com o gabarito (letra vista) ou só o endereço foi visto."""
+    if not any(k in d for d in (DESC, ASSAAD, AGATHA, OUTRAS)):
+        # nenhuma resolução individual apareceu nas buscas: só o índice da prova fica nos recursos do professor
+        return ("\n\n**Fonte:** não encontramos resolução publicada desta questão; a resposta foi refeita aqui por dois "
+                "caminhos (a leitura da alternativa certa e a eliminação das outras) e coincide com o gabarito oficial.")
     if k in SEM_LETRA:
         return ("\n\n**Fonte:** há resolução publicada desta questão (ver recursos); a resposta foi refeita aqui "
                 "por dois caminhos (a leitura da alternativa certa e a eliminação das outras) e coincide com o gabarito oficial.")
