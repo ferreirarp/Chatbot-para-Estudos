@@ -2,8 +2,9 @@
 
 **Sessão que continua (31/12):** session_01JkFeWkxDFAKnthWvmvVYmY ("ENEM 3c Fichas"), aberta por esta (session_01JkFeWmFqu4RYgQgnNUTC2e) com o lote 3 já aprovado.
 
-**Onde parou:** 2009 regular D1, lotes 1 e 2 feitos (Q1-20, 20 fichas, commits enviados). **Próximo:** lote 3 (Q21-30),
-arquivo `scripts/fichas_enem/r2009reg_D1_lote03_Q021_030.py`, só com o sim da Roberta (ela aprova lote a lote).
+**Onde parou:** 2009 regular D1, lotes 1 a 3 feitos (Q1-30, 30 fichas, commits enviados). **Próximo:** as 2 fichas
+que faltam da 2011 2ª aplicação (D1 Q20 e D2 Q153; pedidos 12 e 13 já "pronto" em `correcao.md`); depois o lote 4 de
+2009 D1 (Q31-40), arquivo `scripts/fichas_enem/r2009reg_D1_lote04_Q031_040.py`, só com o sim da Roberta (ela aprova lote a lote).
 
 **Estado geral das fichas (31/12):**
 - Com fichas completas: 2011-2026, todas as aplicações liberadas, exceto as abaixo.
@@ -28,8 +29,7 @@ arquivo `scripts/fichas_enem/r2009reg_D1_lote03_Q021_030.py`, só com o sim da R
   seguir com **WebSearch** (`allowed_domains: ["descomplica.com.br"]`, 2 a 4 buscas por lote com trechos dos
   enunciados). Endereço só se apareceu no resultado da busca. Letra só em resumo automático: `sem_letra=True`.
 - Índice do Descomplica (visto no WebSearch): https://descomplica.com.br/gabarito-enem/questoes/2009/primeiro-dia/
-- Endereços já vistos e ainda não usados (lotes futuros): Q23 `cerca-de-1-do-lixo-urbano-e-constituido-por-residuos-solidos-contendo-elementos-toxicos/`;
-  Q62 `partir-de-1942-e-estendendo-se-ate-o-final-estado-novo-o-ministro-trabalho-industria-e-c/`;
+- Endereços já vistos e ainda não usados (lotes futuros): Q62 `partir-de-1942-e-estendendo-se-ate-o-final-estado-novo-o-ministro-trabalho-industria-e-c/`;
   Q65 `no-tempo-da-independencia-brasil-circulavam-nas-classes-populares-recife-trovas-que-faziam/`;
   Q72 `populacoes-inteiras-nas-cidades-e-na-zona-rural-dispoem-da-parafernalia-digital-global-como-fonte/`;
   Q90 `as-areas-do-planalto-do-cerrado-como-a-chapada-dos-guimaraes-a-serra-de-tapirapua-e-a-serra-dos-p/`;
@@ -42,7 +42,6 @@ arquivo `scripts/fichas_enem/r2009reg_D1_lote03_Q021_030.py`, só com o sim da R
   `considere-seguinte-situacao-hipotetica-ao-preparar-o-palco-para-apresentacao-de-uma-peca-de/`,
   `reunindo-se-as-informacoes-contidas-nas-duas-charges-infere-se-que/`,
   `primeira-metade-seculo-xx-foi-marcada-por-conflitos-e-processos-que-inscreveram-como-um-dos/`,
-  `e-possivel-com-1-litro-de-gasolina-usando-todo-o-calor-produzido-por-sua-combustao-direta/`,
   `o-sol-representa-uma-fonte-limpa-e-inesgotavel-de-energia-para-o-nosso-planeta/`,
   `considere-um-equipamento-capaz-de-emitir-radiacao-eletromagnetica-com-comprimento-de-onda-bem-menor/`
   (todos começam com o índice acima + "/").
@@ -52,7 +51,8 @@ arquivo `scripts/fichas_enem/r2009reg_D1_lote03_Q021_030.py`, só com o sim da R
   alternativa ([A-E])`); tirar `sem_letra` onde a letra bater (antes, rodar os lotes sem mudança e conferir que o JSON
   não muda); registrar as sem página (**Q2, Q9, Q18**); **Q17**: o resumo da busca falou em "80 m" (gabarito oficial E,
   6 400 m, conta refeita): se a página disser A, tirar dos recursos e pôr nota ao professor (regra da fonte com letra
-  diferente).
+  diferente). **Q26** (lote 3): o resumo da busca mostrou para a D o texto "H2SO4 e H2SO3", diferente do caderno
+  ("H₂SO₄ e HNO₃"): conferir a letra na página. Lotes com `sem_letra` até agora: 1, 2 e 3 (Q1-30).
 
 **Checagens de cada lote (na raiz do repositório):** palavras proibidas no script (`fácil|fáceis|difícil|dificuldade|
 mediana`, 0); `python3 scripts/manutencao.py --so-verificar | grep -i pendência` (585) e `git checkout -q
@@ -758,7 +758,8 @@ e este status), `git fetch` + `git merge` e push com até 4 tentativas.
   endereço contra o texto do banco (os de nota mais baixa conferidos à vista). Figuras: 100 recortes em
   `data/enem/2011/img/blocos/reaplicacao_D2_CD6_*`. Aviso: a Q163 vai gerar um erro falso no verificador (mesmo
   defeito do Back já registrado para 2012 D2).
-- **Próximo lote exato:** 2009 regular D1 lote 3 (Q21-30), arquivo `scripts/fichas_enem/r2009reg_D1_lote03_Q021_030.py`. Firecrawl sem créditos até 01/01 (~11h UTC): seguir com WebSearch (decisão da Roberta, 31/12). Quando o Firecrawl voltar: abrir o índice (https://descomplica.com.br/gabarito-enem/questoes/2009/primeiro-dia/) em formato links, montar `docs/status/listas/descomplica_2009_D1.txt`, abrir as páginas dos lotes já feitos e tirar `sem_letra` onde a letra for vista (e registrar Q2, Q9 e Q18; na Q17 o resumo da busca falou em "80 m", diferente do gabarito E: conferir a letra na página). Em 2011 2ª apl. seguem pendentes D1 Q20 (pedido 12) e D2 Q153 (pedido 13).
+- **Próximo lote exato:** primeiro as fichas de 2011 2ª apl. D1 Q20 e D2 Q153 (pedidos 12 e 13 prontos); depois 2009 regular D1 lote 4 (Q31-40), arquivo `scripts/fichas_enem/r2009reg_D1_lote04_Q031_040.py`. Firecrawl sem créditos até 01/01 (~11h UTC): seguir com WebSearch (decisão da Roberta, 31/12). Quando o Firecrawl voltar: abrir o índice (https://descomplica.com.br/gabarito-enem/questoes/2009/primeiro-dia/) em formato links, montar `docs/status/listas/descomplica_2009_D1.txt`, abrir as páginas dos lotes já feitos e tirar `sem_letra` onde a letra for vista (e registrar Q2, Q9 e Q18; na Q17 o resumo da busca falou em "80 m", diferente do gabarito E: conferir a letra na página).
+- **2009 regular D1 lote 3 (Q21-30), feito (31/12):** `scripts/fichas_enem/r2009reg_D1_lote03_Q021_030.py`. Endereços do WebSearch (8 buscas) para as 10 questões, todas com `sem_letra=True`. Contas refeitas: Q25 sensibilidade 45/50 = 90% (especificidade 912/950 = 96%); Q29 Z = 50 e N de 62 a 74 (12 a 24 nêutrons a mais); Q30 Q = 200 000 × 4,19 × 35 ≈ 29,3 MJ, P = 110²/11 = 1 100 W, t ≈ 26 660 s ≈ 7,4 h (cerca de 7 vezes). **Q29:** o enunciado dá 50 prótons ao antimônio, mas Sb tem Z = 51 (Z = 50 é o estanho); nota ao professor; as duas leituras levam à D. **Q26:** H₂SO₃ e HNO₂ tratados como moderados (regra dos oxigênios); texto da D no resumo da busca diferente do caderno (ver retrabalho). **Q28:** a figura `regular_D1_CD1_Q028_f2.png` repete a linha "10" da tabela; registrado em `problemas-front-back.md` (Back). Atualidades de conhecimento geral, sem busca (conferir): primeiro bebê de proveta, 1978; adesivos de nicotina; Lei 12.305/2010 (logística reversa); umidade baixa no Centro-Oeste; testes rápidos de covid (sensibilidade e especificidade); diesel S10; telescópio James Webb, 2021; Código Florestal, Lei 12.651/2012 (APP); iodo-131 na tireoide; carros híbridos. Verificador: 6332 fichas, 9 erros (os falsos de antes); manutenção 585 antes e depois.
 - **2009 regular D1 lote 2 (Q11-20), feito (31/12):** `scripts/fichas_enem/r2009reg_D1_lote02_Q011_020.py`. Endereços do WebSearch para 9 questões, todas com `sem_letra=True`; **Q18 sem página encontrada**. A função `topico()` (nome completo do tópico pelo começo) foi para o arquivo comum. Contas refeitas: Q17 R = 80²/1 = 6 400 m; Q19 4 070 W de aparelhos + 320 W de lâmpadas = 4 390 W. Atualidades de conhecimento geral, sem busca: hidratação em ondas de calor; detergentes sintéticos; Resolução Conama 1/1986 (EIA/Rima); lâmpadas de LED; cobre eletrolítico em fios; processamento alternativo do RNA; Shinkansen desde 1964; etiqueta do Inmetro; kWh na conta de luz; bagaço de cana nas usinas. Verificador: 6322 fichas, 9 erros (os falsos de antes); manutenção 585 antes e depois.
 - **2009 regular D1 lote 1 (Q1-10), feito (31/12):** `scripts/fichas_enem/r2009reg_D1_lote01_Q001_010.py`. Endereços do Descomplica do WebSearch (4 buscas) para 8 questões, todas com `sem_letra=True` (letra só em resumo automático); **Q2 e Q9 sem página encontrada**: o arquivo comum ganhou uma terceira frase de fonte ("não encontramos resolução publicada"), e os recursos do estudante ficam vazios. Sem habilidade (microdados de 2009). Atualidades de conhecimento geral, sem busca: Acordo de Paris 2015; Lei Seca 11.705/2008; Lei 9.313/1996 (antirretrovirais no SUS); Dolly 1996; telescópio Kepler 2009; IPCC; insulina recombinante desde os anos 1980; Belo Monte; adaptações do cerrado. Verificador: 6312 fichas, 9 erros (os falsos de antes); manutenção 585 antes e depois.
 - **2009 regular D1, preparada (31/12):** arquivo comum `scripts/fichas_enem/r2009reg_D1_comum.py` (cópia adaptada de `r2011reg_D1_comum.py`; testado: lê as 90 questões). Em 2009 o D1 é CN (Q1-45) e CH (Q46-90). **Sem habilidade no banco:** os microdados de 2009 trazem `habilidade = None` em todas; as fichas saem sem "Dados do INEP" e sem "Habilidade na questão" (o arquivo comum recusa argumento de habilidade quando o banco não tem). O WebSearch mostrou 10 páginas de questões do índice (Q1, 11, 13, 16, 23, 62, 65, 72, 90 e uma do cerrado), letras só em resumo automático.

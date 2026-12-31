@@ -1011,5 +1011,525 @@
    "https://descomplica.com.br/gabarito-enem/questoes/2009/primeiro-dia/o-esquema-mostra-um-diagrama-de-bloco-de-uma-estacao-geradora-de-eletricidade-abastecida/",
    "https://descomplica.com.br/gabarito-enem/questoes/2009/primeiro-dia"
   ]
+ },
+ "21": {
+  "enunciado": "Os seres vivos têm ciclos de vida diferentes, marcados pela fase em que os gametas são produzidos e pelos processos reprodutivos que geram novos indivíduos. As alternativas trazem cinco esquemas de ciclo. O primeiro tem esporófito, esporos, gametófito e gametas; os outros quatro têm organismo adulto, gametas e zigoto, e mudam onde ocorre a meiose e a mitose e se o zigoto é haploide (n) ou diploide (2n).\n\nA pergunta: qual esquema corresponde ao que se observa em seres humanos?",
+  "correta": "No ser humano:\n- o **adulto é diploide (2n)**;\n- os gametas (óvulo e espermatozoide) são **haploides (n)** e se formam por **meiose**;\n- na **fecundação**, dois gametas se unem e formam o **zigoto diploide (2n)**;\n- o zigoto se divide por **mitose** até formar o adulto.\n\nO esquema com meiose entre o adulto e os gametas, zigoto 2n e mitose entre o zigoto e o adulto é o da alternativa **C**.",
+  "distratores": {
+   "A": "Esse ciclo, com esporófito, esporos e gametófito, é o das plantas (alternância de gerações), e não o humano.",
+   "B": "Os gametas humanos não se formam por mitose, e o zigoto, formado pela união de dois gametas haploides, é diploide (2n).",
+   "D": "Troca as divisões: os gametas se formam por meiose, e o zigoto cresce por mitose.",
+   "E": "A união de dois gametas haploides (n + n) forma um zigoto diploide (2n), e não haploide."
+  },
+  "dica": "Some os cromossomos: se cada gameta tem n, quanto tem o zigoto? E que divisão reduz o número de cromossomos pela metade?",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 21 da prova azul do 1º dia do ENEM 2009 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2009/primeiro-dia/os-seres-vivos-apresentam-diferentes-ciclos-de-vida-caracterizados-pelas-fases/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Identidade dos seres vivos",
+    "topico": "Tipos de ciclo de vida",
+    "subtopico": "Ciclo de vida diplobionte (humano)"
+   },
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Moléculas, células e tecidos",
+    "topico": "Divisão celular",
+    "subtopico": "Meiose na formação dos gametas e mitose no desenvolvimento"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** reconhecer o ciclo de vida humano: adulto diploide, gametas haploides formados por meiose e zigoto diploide que cresce por mitose.\n\n**O que facilita:** o adulto aparece como 2n em quase todos os esquemas, e o aluno só precisa conferir as divisões e o zigoto.\n\n**O que dificulta:** B, D e E trocam apenas um elemento (a divisão ou a ploidia do zigoto), o que exige ler cada esquema com atenção; A atrai quem decorou o ciclo das plantas.\n\n**Fonte:** há resolução publicada desta questão (ver recursos); a resposta foi refeita aqui por dois caminhos (a leitura da alternativa certa e a eliminação das outras) e coincide com o gabarito oficial.",
+   "em_sala": "Peça que os alunos desenhem o ciclo humano e o de uma samambaia lado a lado e marquem, em cada seta, a divisão celular e o número de cromossomos.",
+   "atualidades": "O primeiro bebê gerado por fertilização in vitro nasceu na Inglaterra em 1978: a fecundação de gametas haploides foi feita fora do corpo.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 21 da prova azul do 1º dia do ENEM 2009 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2009/primeiro-dia/os-seres-vivos-apresentam-diferentes-ciclos-de-vida-caracterizados-pelas-fases/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2009/primeiro-dia/os-seres-vivos-apresentam-diferentes-ciclos-de-vida-caracterizados-pelas-fases/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2009/primeiro-dia"
+  ]
+ },
+ "22": {
+  "enunciado": "Texto da *Ciência Hoje* (2009): um medicamento ingerido se espalha pelo corpo e pode agir fora do local doente, causando efeitos além dos desejados. A iontoforese, técnica indolor e não invasiva, aplica uma corrente elétrica fraca sobre a pele, abre poros e faz o fármaco chegar à corrente sanguínea sem passar pelo estômago. Se a molécula tem carga, ela é repelida pelo eletrodo de mesmo sinal e entra na pele (eletrorrepulsão, figura A); se é neutra, entra junto com o fluxo de solvente entre os eletrodos (eletrosmose, figura B).\n\nA pergunta: de acordo com o texto e as figuras, o que se pode afirmar sobre o uso da iontoforese?",
+  "correta": "O texto diz que o problema do remédio tomado pela boca é que ele **se espalha pelo corpo** e age em locais diferentes do alvo, causando **efeitos indesejados**.\n\nA iontoforese leva o fármaco pela pele, no local escolhido, **sem passar pelo estômago**. Assim, **diminui o efeito colateral** em comparação com a via oral. Resposta **D**.",
+  "distratores": {
+   "A": "O texto diz que a técnica é não invasiva: os eletrodos ficam sobre a pele, sem ferimento.",
+   "B": "Os pacientes relatam só um formigamento; o texto não fala em estresse.",
+   "C": "O medicamento continua agindo no tecido-alvo; o que muda é o caminho de entrada.",
+   "E": "Pela eletrosmose, também as moléculas sem carga entram na pele; a técnica não depende só da polaridade."
+  },
+  "dica": "Releia o começo do texto: qual problema do remédio tomado pela boca a técnica quer resolver?",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 22 da prova azul do 1º dia do ENEM 2009 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2009/primeiro-dia/um-medicamento-apos-ser-ingerido-atinge-corrente-sanguinea-e-espalha-se-pelo-organismo/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Moléculas, células e tecidos",
+    "topico": "Estrutura e fisiologia celular: membrana, citoplasma e núcleo",
+    "subtopico": "Passagem de fármacos pela pele e membranas"
+   },
+   {
+    "disciplina": "Física",
+    "conteudo": "Fenômenos Elétricos e Magnéticos",
+    "topico": "Carga elétrica e corrente elétrica",
+    "subtopico": "Repulsão entre cargas de mesmo sinal na iontoforese"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** interpretar um texto de divulgação científica e identificar a vantagem da iontoforese sobre a via oral.\n\n**O que facilita:** o próprio texto apresenta o problema (efeitos fora do alvo) e a técnica como solução.\n\n**O que dificulta:** E usa termos de química (polar e apolar) que podem parecer corretos; o aluno precisa lembrar que a eletrosmose leva também as moléculas neutras.\n\n**Fonte:** há resolução publicada desta questão (ver recursos); a resposta foi refeita aqui por dois caminhos (a leitura da alternativa certa e a eliminação das outras) e coincide com o gabarito oficial.",
+   "em_sala": "Peça que os alunos comparem a bula de um comprimido com a de um adesivo de medicamento e listem as vias de entrada e os efeitos colaterais citados.",
+   "atualidades": "Adesivos de medicamento colados na pele, como os de nicotina usados para parar de fumar, também levam o fármaco ao sangue sem passar pelo estômago.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 22 da prova azul do 1º dia do ENEM 2009 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2009/primeiro-dia/um-medicamento-apos-ser-ingerido-atinge-corrente-sanguinea-e-espalha-se-pelo-organismo/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2009/primeiro-dia/um-medicamento-apos-ser-ingerido-atinge-corrente-sanguinea-e-espalha-se-pelo-organismo/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2009/primeiro-dia"
+  ]
+ },
+ "23": {
+  "enunciado": "Texto do Ministério do Meio Ambiente (2009): cerca de 1% do lixo urbano tem elementos tóxicos, como cádmio, chumbo e mercúrio, presentes em pilhas e baterias. Jogadas no lixo comum, elas vão para aterros e lixões, e o vazamento contamina solo, rios e lençol freático. Esses metais são bioacumulativos e não biodegradáveis e chegam ao ser humano pela cadeia alimentar. A Resolução Conama 257/1999 regula o destino das pilhas e limita a quantidade desses metais, mas o problema persiste.\n\nA pergunta: que medida poderia acabar **definitivamente** com a poluição ambiental por esses metais pesados?",
+  "correta": "A palavra-chave é **definitivamente**. Coletar, devolver ou reciclar as pilhas diminui o problema, mas o metal tóxico continua existindo e pode escapar.\n\nSó acaba de vez com a poluição a medida que **tira os metais tóxicos das pilhas**: pesquisar e usar substâncias menos nocivas e não bioacumulativas. Resposta **E**.",
+  "distratores": {
+   "A": "Deixar de usar todos os aparelhos com pilha não é viável e não resolve as pilhas que já foram descartadas.",
+   "B": "Pilhas recarregáveis duram mais, mas ainda contêm metais; e evitar alimentos contaminados não impede a poluição.",
+   "C": "Devolver as pilhas reduz o descarte errado, mas os metais continuam existindo e o problema não acaba de vez.",
+   "D": "Pontos de coleta ajudam, mas dependem de as pessoas levarem as pilhas e não eliminam os metais tóxicos."
+  },
+  "dica": "Procure no comando a palavra que exige uma solução para sempre. Qual medida remove a causa do problema?",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 23 da prova azul do 1º dia do ENEM 2009 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2009/primeiro-dia/cerca-de-1-do-lixo-urbano-e-constituido-por-residuos-solidos-contendo-elementos-toxicos/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Química",
+    "conteudo": "Relações da Química com as Tecnologias, a Sociedade e o Meio Ambiente",
+    "topico": "Contaminação e proteção do ambiente",
+    "subtopico": "Metais pesados de pilhas e baterias"
+   },
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Ecologia e ciências ambientais",
+    "topico": "A comunidade biológica: teia alimentar, sucessão e comunidade clímax",
+    "subtopico": "Bioacumulação na cadeia alimentar"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** distinguir medidas que reduzem um problema ambiental da medida que elimina sua causa.\n\n**O que facilita:** o comando destaca a palavra \"definitivamente\".\n\n**O que dificulta:** C e D descrevem medidas corretas e previstas na lei, o que atrai quem não confere se elas acabam com o problema.\n\n**Fonte:** há resolução publicada desta questão (ver recursos); a resposta foi refeita aqui por dois caminhos (a leitura da alternativa certa e a eliminação das outras) e coincide com o gabarito oficial.",
+   "em_sala": "Peça que os alunos descubram onde há ponto de coleta de pilhas no bairro e expliquem por que esse ponto reduz, mas não elimina, o risco.",
+   "atualidades": "A Política Nacional de Resíduos Sólidos (Lei 12.305/2010) obriga fabricantes e comerciantes de pilhas e baterias a recolher os produtos usados (logística reversa).",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 23 da prova azul do 1º dia do ENEM 2009 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2009/primeiro-dia/cerca-de-1-do-lixo-urbano-e-constituido-por-residuos-solidos-contendo-elementos-toxicos/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2009/primeiro-dia/cerca-de-1-do-lixo-urbano-e-constituido-por-residuos-solidos-contendo-elementos-toxicos/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2009/primeiro-dia"
+  ]
+ },
+ "24": {
+  "enunciado": "A umidade relativa do ar é a razão entre o vapor de água que uma parcela de ar contém e o máximo que ela poderia conter, na mesma temperatura e pressão (ar saturado, 100%). O gráfico mostra, ao longo de 24 horas num local, a umidade relativa (linha cheia, eixo da esquerda, de 50% a 80%) e a temperatura (linha tracejada, eixo da direita): de madrugada a temperatura é baixa e a umidade relativa chega a cerca de 71%; à tarde, perto das 16 h, a temperatura é máxima e a umidade relativa cai para cerca de 47%.\n\nA pergunta: o que se conclui pelo texto e pelo gráfico?",
+  "correta": "No gráfico, quando a temperatura **sobe** (durante o dia), a umidade relativa **cai**; quando a temperatura cai (à noite), a umidade relativa sobe.\n\nO que aquece o ar durante o dia é a **insolação** (a radiação do Sol). Ar mais quente pode guardar mais vapor; com a mesma quantidade de vapor, a umidade relativa diminui. Logo, a insolação provoca variação da umidade relativa. Resposta **A**.",
+  "distratores": {
+   "B": "O gráfico não mostra a quantidade de vapor; mostra que a umidade relativa cai quando o ar se aquece.",
+   "C": "A relação no gráfico é inversa: a maior temperatura coincide com a menor umidade relativa.",
+   "D": "A umidade relativa é uma razão (porcentagem), e não a quantidade absoluta de vapor.",
+   "E": "O gráfico mostra um único período de 24 horas; não compara verão e inverno."
+  },
+  "dica": "Compare as duas linhas: na hora mais quente do dia, a umidade relativa está alta ou baixa? E o que aquece o ar durante o dia?",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 24 da prova azul do 1º dia do ENEM 2009 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2009/primeiro-dia/umidade-relativa-do-ar-e-o-termo-usado-para-descrever-a-quantidade-de-vapor-de-agua-contido-na-atmos/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Física",
+    "conteudo": "O calor e os fenômenos térmicos",
+    "topico": "Compreensão de fenômenos climáticos relacionados ao ciclo da água",
+    "subtopico": "Umidade relativa do ar e temperatura"
+   },
+   {
+    "disciplina": "Física",
+    "conteudo": "O calor e os fenômenos térmicos",
+    "topico": "Conceitos de calor e de temperatura",
+    "subtopico": "Aquecimento do ar pela radiação solar"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** ler um gráfico com dois eixos e relacionar a variação diária da temperatura com a da umidade relativa.\n\n**O que facilita:** as duas curvas se cruzam e vão em sentidos opostos de forma bem visível.\n\n**O que dificulta:** o aluno precisa entender que umidade relativa é uma razão; B e D confundem umidade relativa com quantidade de vapor, e a alternativa certa usa a palavra insolação, que não está no texto.\n\n**Fonte:** há resolução publicada desta questão (ver recursos); a resposta foi refeita aqui por dois caminhos (a leitura da alternativa certa e a eliminação das outras) e coincide com o gabarito oficial.",
+   "em_sala": "Peça que os alunos anotem a umidade relativa e a temperatura de um aplicativo de previsão do tempo em três horários do mesmo dia e comparem com o gráfico.",
+   "atualidades": "Nos meses secos, cidades do Centro-Oeste, como Brasília, registram umidade relativa muito baixa nas tardes quentes, e a população é orientada a beber água e evitar exercícios ao ar livre nesses horários.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 24 da prova azul do 1º dia do ENEM 2009 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2009/primeiro-dia/umidade-relativa-do-ar-e-o-termo-usado-para-descrever-a-quantidade-de-vapor-de-agua-contido-na-atmos/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2009/primeiro-dia/umidade-relativa-do-ar-e-o-termo-usado-para-descrever-a-quantidade-de-vapor-de-agua-contido-na-atmos/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2009/primeiro-dia"
+  ]
+ },
+ "25": {
+  "enunciado": "Um manual do Ministério da Agricultura (2006) traz um exemplo hipotético de teste diagnóstico em 1 000 animais. Dos 50 infectados, 45 deram positivo e 5 negativo. Dos 950 não infectados, 38 deram positivo e 912 negativo. A **sensibilidade** é a probabilidade de um animal infectado dar positivo; a **especificidade**, a de um animal não infectado dar negativo.\n\nA pergunta: o que se pode inferir pelo quadro?",
+  "correta": "**Sensibilidade:** dos 50 infectados, 45 deram positivo. 45 ÷ 50 = 0,90 = **90%**. Isto é, a cada 100 infectados, o teste classifica **90 como positivos**. Resposta **B**.\n\nPara conferir as outras: a especificidade é 912 ÷ 950 = 0,96 = 96% (96 negativos em cada 100 não infectados); os falsos positivos são 38, e os falsos negativos, 5.",
+  "distratores": {
+   "A": "Os 5 são falsos negativos (infectados com resultado negativo); os falsos positivos são 38.",
+   "C": "96% é a especificidade: são 96 negativos, e não positivos, em cada 100 não infectados.",
+   "D": "Profilaxia é prevenção; não é tratamento de falsos positivos.",
+   "E": "É o contrário: quanto maior a sensibilidade, mais infectados dão positivo e menos falsos negativos aparecem."
+  },
+  "dica": "Use só a coluna dos infectados: quantos deram positivo? Transforme em \"quantos em cada 100\".",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 25 da prova azul do 1º dia do ENEM 2009 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2009/primeiro-dia/os-planos-de-controle-e-erradicacao-de-doencas-em-animais-envolvem-acoes-de-profilaxia/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Qualidade de vida das populações humanas",
+    "topico": "Principais doenças que afetam a população brasileira: caracterização, prevenção e profilaxia",
+    "subtopico": "Controle de doenças em animais e testes diagnósticos"
+   },
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Origem e evolução da vida",
+    "topico": "A biologia como ciência: história, métodos, técnicas e experimentação",
+    "subtopico": "Sensibilidade e especificidade de um teste"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** interpretar uma tabela de teste diagnóstico usando as definições de sensibilidade e especificidade.\n\n**O que facilita:** o enunciado define as duas grandezas, e a conta (45 de 50) é curta.\n\n**O que dificulta:** A e C usam números corretos da tabela (5 e 96), mas ligados à categoria errada; o aluno precisa separar falso positivo de falso negativo.\n\n**Fonte:** há resolução publicada desta questão (ver recursos); a resposta foi refeita aqui por dois caminhos (a leitura da alternativa certa e a eliminação das outras) e coincide com o gabarito oficial.",
+   "em_sala": "Peça que os alunos montem uma tabela igual para um teste com 100 doentes e 900 não doentes, com sensibilidade de 80% e especificidade de 95%, e contem os falsos positivos.",
+   "atualidades": "Na pandemia de covid-19, os testes rápidos vendidos no Brasil informavam na embalagem a sensibilidade e a especificidade, e um resultado negativo nem sempre afastava a doença.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 25 da prova azul do 1º dia do ENEM 2009 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2009/primeiro-dia/os-planos-de-controle-e-erradicacao-de-doencas-em-animais-envolvem-acoes-de-profilaxia/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2009/primeiro-dia/os-planos-de-controle-e-erradicacao-de-doencas-em-animais-envolvem-acoes-de-profilaxia/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2009/primeiro-dia"
+  ]
+ },
+ "26": {
+  "enunciado": "A industrialização causa problemas ambientais como a chuva ácida. Os ácidos mais comuns na água da chuva são o H₂CO₃ (do CO₂ com a água), o HNO₃, o HNO₂, o H₂SO₄ e o H₂SO₃; esses quatro vêm principalmente dos óxidos de nitrogênio e de enxofre da queima de combustíveis fósseis. A acidez da chuva depende da concentração e também do tipo de ácido.\n\nA pergunta: em concentrações iguais, quais desses ácidos deixam a chuva mais ácida?",
+  "correta": "Com a mesma concentração, deixa o meio mais ácido o ácido **mais forte**, isto é, o que mais libera íons H⁺ na água.\n\nEntre os citados, os ácidos fortes são o **ácido sulfúrico (H₂SO₄)** e o **ácido nítrico (HNO₃)**. Os outros se ionizam menos: H₂SO₃ e HNO₂ são ácidos moderados, e o H₂CO₃ é fraco. Resposta **D**.\n\nUm jeito de lembrar: nos oxiácidos, quanto mais oxigênios sobram além dos hidrogênios ionizáveis, mais forte o ácido (H₂SO₄ e HNO₃ têm 2 a mais; H₂SO₃ e HNO₂, só 1).",
+  "distratores": {
+   "A": "O HNO₃ é forte, mas o HNO₂ é um ácido moderado, que se ioniza menos.",
+   "B": "O H₂SO₄ é forte, mas o H₂SO₃ é um ácido moderado, que se ioniza menos.",
+   "C": "H₂SO₃ e HNO₂ são ácidos moderados: se ionizam menos que H₂SO₄ e HNO₃.",
+   "E": "O H₂SO₃ é moderado, e o H₂CO₃ é o ácido mais fraco da lista."
+  },
+  "dica": "Com a mesma concentração, o que importa é a força do ácido. Quais dois da lista são ácidos fortes?",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 26 da prova azul do 1º dia do ENEM 2009 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2009/primeiro-dia/o-processo-de-industrializacao-tem-gerado-serios-problemas-de-ordem/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Química",
+    "conteudo": "Água",
+    "topico": "Ácidos, Bases, Sais e Óxidos: definição, classificação, propriedades, formulação e nomenclatura",
+    "subtopico": "Força dos ácidos"
+   },
+   {
+    "disciplina": "Química",
+    "conteudo": "Relações da Química com as Tecnologias, a Sociedade e o Meio Ambiente",
+    "topico": "Poluição atmosférica",
+    "subtopico": "Chuva ácida"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** comparar a força de ácidos inorgânicos para prever qual deixa a chuva mais ácida.\n\n**O que facilita:** a pergunta fixa a concentração, e restam só os ácidos fortes clássicos.\n\n**O que dificulta:** o aluno precisa saber, ou deduzir pela regra dos oxigênios, que H₂SO₃ e HNO₂ são moderados, apesar de parecidos com H₂SO₄ e HNO₃.\n\n**Fonte:** há resolução publicada desta questão (ver recursos); a resposta foi refeita aqui por dois caminhos (a leitura da alternativa certa e a eliminação das outras) e coincide com o gabarito oficial.",
+   "em_sala": "Peça que os alunos meçam com papel indicador o pH de vinagre e de um refrigerante e expliquem por que a concentração e a força do ácido mudam o resultado.",
+   "atualidades": "O diesel vendido nos postos brasileiros passou a ter muito menos enxofre (o diesel S10), o que reduz a emissão de óxidos de enxofre, que formam a chuva ácida.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 26 da prova azul do 1º dia do ENEM 2009 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2009/primeiro-dia/o-processo-de-industrializacao-tem-gerado-serios-problemas-de-ordem/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2009/primeiro-dia/o-processo-de-industrializacao-tem-gerado-serios-problemas-de-ordem/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2009/primeiro-dia"
+  ]
+ },
+ "27": {
+  "enunciado": "O ônibus espacial *Atlantis* levou cinco astronautas e uma câmera nova para o telescópio *Hubble*, em órbita a 560 km de altura. Ao chegar ao telescópio, um astronauta exclamou: \"Esse telescópio tem a massa grande, mas o peso é pequeno.\" A foto mostra um astronauta flutuando junto ao telescópio.\n\nA pergunta: considerando o texto e as leis de Kepler, o que se pode afirmar sobre a frase do astronauta?",
+  "correta": "**Peso** é a força com que a Terra atrai o corpo. A 560 km de altura, a gravidade ainda é forte: só um pouco menor que na superfície, porque o raio da Terra é de cerca de 6 400 km.\n\nÉ justamente o **peso** que mantém o telescópio **em órbita**: ele funciona como força centrípeta, que faz o telescópio girar em torno da Terra em vez de seguir em linha reta. O telescópio e o astronauta parecem sem peso porque **caem juntos** em volta da Terra.\n\nA frase não se justifica: o peso do telescópio é grande. Resposta **D**.",
+  "distratores": {
+   "A": "Há gravidade em órbita; é ela que mantém o telescópio girando. E a massa não é dada pelo tamanho.",
+   "B": "O peso do telescópio é a atração da Terra sobre ele, e não a atração criada pela massa do próprio telescópio.",
+   "C": "As leis de Kepler valem também para satélites artificiais em órbita da Terra.",
+   "E": "A reação ao peso existe: é a força com que o telescópio atrai a Terra. E a massa não se mede pelo volume."
+  },
+  "dica": "Se não houvesse força puxando o telescópio para a Terra, ele continuaria em órbita ou sairia em linha reta?",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 27 da prova azul do 1º dia do ENEM 2009 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2009/primeiro-dia/o-onibus-espacial-atlantis-foi-lancado-ao-espaco-com-cinco-astronautas-bordo-e-uma-camera-nova/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Física",
+    "conteudo": "A Mecânica e o funcionamento do Universo",
+    "topico": "Força peso",
+    "subtopico": "Peso de um satélite em órbita"
+   },
+   {
+    "disciplina": "Física",
+    "conteudo": "A Mecânica e o funcionamento do Universo",
+    "topico": "Lei da Gravitação Universal",
+    "subtopico": "Gravidade como força centrípeta da órbita"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** distinguir massa de peso e reconhecer que o peso é a força que mantém um satélite em órbita.\n\n**O que facilita:** o texto dá a altura da órbita, pequena perto do raio da Terra.\n\n**O que dificulta:** a imagem do astronauta flutuando reforça a ideia comum de que não há gravidade no espaço, e A e B usam essa ideia com termos científicos.\n\n**Fonte:** há resolução publicada desta questão (ver recursos); a resposta foi refeita aqui por dois caminhos (a leitura da alternativa certa e a eliminação das outras) e coincide com o gabarito oficial.",
+   "em_sala": "Peça que os alunos calculem quanto a aceleração da gravidade diminui a 560 km de altura, usando g proporcional a 1/r² com raio da Terra de 6 400 km.",
+   "atualidades": "O telescópio espacial James Webb, lançado em 2021, passou a fazer observações que complementam as do Hubble.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 27 da prova azul do 1º dia do ENEM 2009 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2009/primeiro-dia/o-onibus-espacial-atlantis-foi-lancado-ao-espaco-com-cinco-astronautas-bordo-e-uma-camera-nova/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2009/primeiro-dia/o-onibus-espacial-atlantis-foi-lancado-ao-espaco-com-cinco-astronautas-bordo-e-uma-camera-nova/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2009/primeiro-dia"
+  ]
+ },
+ "28": {
+  "enunciado": "Uma pesquisadora quer reflorestar uma área de mata ciliar quase toda desmatada. Essa floresta, comum nas margens de rios do cerrado, tem no clímax árvores perenes e dossel fechado, com pouca luz no solo. Para testar só o efeito da luz, ela cultivou 10 espécies nativas sob sol pleno e sob 30%, 50% e 90% de sombreamento, e classificou o desenvolvimento como bom, razoável ou ruim. Sob sol pleno, as espécies 2, 3, 4 e 5 foram bem; 1 e 10 foram razoáveis; 6, 7, 8 e 9 foram mal. As espécies 2, 3 e 5 pioram com a sombra; a 4 vai bem em todas as condições; 6, 9 e 10 vão melhor com muita sombra.\n\nA pergunta: o que se recomenda para reflorestar a área desmatada?",
+  "correta": "A área está **desmatada**: não há dossel, e as mudas vão receber **sol pleno**.\n\nNa sucessão ecológica, quem ocupa primeiro uma área aberta são as **espécies pioneiras**, que suportam muita luz. Na tabela, as espécies **2, 3 e 5** se desenvolvem bem ao sol e mal na sombra. Elas crescem, fazem sombra e permitem depois a entrada das espécies de sombra. Resposta **B**.",
+  "distratores": {
+   "A": "Ao sol pleno, a espécie 8 vai mal, e a 1 é razoável: a 8 não é mais adaptada à luz.",
+   "C": "As espécies nativas 2, 3 e 5 suportam a luz forte; espécies exóticas não são necessárias e podem prejudicar o ambiente.",
+   "D": "A espécie 7 vai mal no sol pleno, e espécies de clímax não são as primeiras a ocupar uma área aberta.",
+   "E": "A área está desmatada, sem dossel fechado; as espécies de sombra iriam mal sob o sol."
+  },
+  "dica": "Na área desmatada, as mudas vão ficar ao sol ou à sombra? Procure na tabela as espécies que vão bem nessa condição.",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 28 da prova azul do 1º dia do ENEM 2009 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2009/primeiro-dia/uma-pesquisadora-deseja-reflorestar-uma-area-de-mata-ciliar-quase-que-totalmente-desmatada/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Ecologia e ciências ambientais",
+    "topico": "A comunidade biológica: teia alimentar, sucessão e comunidade clímax",
+    "subtopico": "Sucessão ecológica e espécies pioneiras"
+   },
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Ecologia e ciências ambientais",
+    "topico": "Conservação e recuperação de ecossistemas",
+    "subtopico": "Recuperação de mata ciliar"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** relacionar os dados de um experimento sobre luminosidade com a sucessão ecológica para escolher espécies de reflorestamento.\n\n**O que facilita:** a tabela é clara, e a alternativa certa já define espécie pioneira.\n\n**O que dificulta:** E descreve corretamente a floresta madura, e o aluno precisa notar que a área está desmatada, sem dossel.\n\n**Fonte:** há resolução publicada desta questão (ver recursos); a resposta foi refeita aqui por dois caminhos (a leitura da alternativa certa e a eliminação das outras) e coincide com o gabarito oficial.",
+   "em_sala": "Peça que os alunos plantem sementes de feijão em dois copos, um ao sol e outro na sombra, e comparem o crescimento depois de uma semana.",
+   "atualidades": "O Código Florestal (Lei 12.651/2012) define as matas ciliares como áreas de preservação permanente, que devem ser mantidas ou recuperadas.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 28 da prova azul do 1º dia do ENEM 2009 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2009/primeiro-dia/uma-pesquisadora-deseja-reflorestar-uma-area-de-mata-ciliar-quase-que-totalmente-desmatada/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2009/primeiro-dia/uma-pesquisadora-deseja-reflorestar-uma-area-de-mata-ciliar-quase-que-totalmente-desmatada/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2009/primeiro-dia"
+  ]
+ },
+ "29": {
+  "enunciado": "Os núcleos dos átomos têm prótons e nêutrons, e, na maioria deles, os dois não aparecem na mesma quantidade. O gráfico mostra o número de nêutrons (N) em função do número de prótons (Z) para os núcleos estáveis conhecidos, com a reta N = Z como referência. O enunciado diz que o antimônio tem 50 prótons e vários isótopos (átomos que só diferem no número de nêutrons).\n\nA pergunta: de acordo com o gráfico, quantos nêutrons têm os isótopos estáveis do antimônio, em comparação com os prótons?",
+  "correta": "No gráfico, em **Z = 50**, os pontos dos núcleos estáveis ficam entre **N ≈ 62** e **N ≈ 74**, bem acima da reta N = Z.\n\nA diferença é de 62 − 50 = **12** até 74 − 50 = **24** nêutrons a mais que prótons. Resposta **D**.\n\nIsso mostra que núcleos maiores precisam de mais nêutrons que prótons para serem estáveis.",
+  "distratores": {
+   "A": "Os pontos estão acima da reta N = Z: há nêutrons a mais, e não a menos.",
+   "B": "Em Z = 50, nenhum núcleo estável está sobre a reta N = Z.",
+   "C": "Entre 0 e 12 nêutrons a mais vale para núcleos menores; em Z = 50 a diferença é maior.",
+   "E": "Os núcleos estáveis desse trecho têm mais nêutrons que prótons, e não menos."
+  },
+  "dica": "Ache Z = 50 no eixo horizontal, suba até os pontos e leia o menor e o maior N. Depois subtraia 50.",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 29 da prova azul do 1º dia do ENEM 2009 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2009/primeiro-dia/os-nucleos-dos-atomos-sao-constituidos-de-protons-e-neutrons/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Química",
+    "conteudo": "Transformações Químicas",
+    "topico": "Número atômico, número de massa, isótopos, massa atômica",
+    "subtopico": "Isótopos e número de nêutrons"
+   },
+   {
+    "disciplina": "Química",
+    "conteudo": "Transformações Químicas",
+    "topico": "Átomos e sua estrutura",
+    "subtopico": "Estabilidade do núcleo e razão entre nêutrons e prótons"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** ler um gráfico de N em função de Z e comparar o número de nêutrons com o de prótons nos núcleos estáveis.\n\n**O que facilita:** a reta N = Z ajuda a ver que os pontos ficam acima dela.\n\n**O que dificulta:** o aluno precisa ler o intervalo de N num gráfico com muitas linhas e transformar a leitura em diferença N − Z.\n\n**Fonte:** há resolução publicada desta questão (ver recursos); a resposta foi refeita aqui por dois caminhos (a leitura da alternativa certa e a eliminação das outras) e coincide com o gabarito oficial.\n\n**Nota ao professor:** o enunciado atribui 50 prótons ao antimônio, mas o número atômico do antimônio (Sb) é 51; o elemento com 50 prótons é o estanho (Sn). A leitura do gráfico em Z = 50 ou em Z = 51 leva à mesma alternativa D.",
+   "em_sala": "Peça que os alunos usem a tabela periódica para achar o número de nêutrons do isótopo mais comum de três elementos e marquem os pontos num gráfico N × Z.",
+   "atualidades": "O iodo-131, um isótopo radioativo do iodo, é usado na medicina no tratamento de doenças da tireoide.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 29 da prova azul do 1º dia do ENEM 2009 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2009/primeiro-dia/os-nucleos-dos-atomos-sao-constituidos-de-protons-e-neutrons/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2009/primeiro-dia/os-nucleos-dos-atomos-sao-constituidos-de-protons-e-neutrons/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2009/primeiro-dia"
+  ]
+ },
+ "30": {
+  "enunciado": "Com 1 litro de gasolina, usando todo o calor da combustão, é possível aquecer 200 litros de água de 20 °C a 55 °C. O mesmo aquecimento pode ser feito com um gerador que consome 1 litro de gasolina por hora e fornece 110 V a um resistor de 11 Ω imerso na água; todo o calor do resistor vai para a água. O calor específico da água é 4,19 J/(g·°C).\n\nA pergunta: comparada à combustão direta, quanta gasolina o gerador consome para fazer o mesmo aquecimento?",
+  "correta": "**Calor necessário:** 200 L de água = 200 000 g. Q = m · c · ΔT = 200 000 × 4,19 × 35 ≈ **29 330 000 J**.\n\n**Potência do resistor:** P = U² ÷ R = 110² ÷ 11 = 12 100 ÷ 11 = **1 100 W** (1 100 J por segundo).\n\n**Tempo:** 29 330 000 ÷ 1 100 ≈ 26 660 s ≈ **7,4 horas**.\n\nComo o gerador gasta 1 litro por hora, consome cerca de **7 litros**, contra 1 litro da combustão direta: cerca de **sete vezes mais**. Resposta **D**.",
+  "distratores": {
+   "A": "O gerador desperdiça boa parte da energia da gasolina; o consumo não é igual.",
+   "B": "Não identificamos a conta que leva a esse valor com os dados do enunciado; pela conta, o gerador gasta cerca de 7 litros.",
+   "C": "O gerador gasta mais, e não menos, gasolina: parte da energia se perde no motor.",
+   "E": "Inverte a comparação: são cerca de 7 litros no gerador contra 1 litro na combustão."
+  },
+  "dica": "Calcule o calor para aquecer a água (Q = m·c·ΔT) e a potência do resistor (P = U²/R). Quantas horas o gerador precisa ficar ligado?",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 30 da prova azul do 1º dia do ENEM 2009 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2009/primeiro-dia/e-possivel-com-1-litro-de-gasolina-usando-todo-o-calor-produzido-por-sua-combustao-direta/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Física",
+    "conteudo": "O calor e os fenômenos térmicos",
+    "topico": "Capacidade calorífica e calor específico",
+    "subtopico": "Calor para aquecer a água"
+   },
+   {
+    "disciplina": "Física",
+    "conteudo": "Fenômenos Elétricos e Magnéticos",
+    "topico": "Potência e consumo de energia em dispositivos elétricos",
+    "subtopico": "Potência dissipada num resistor"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** calcular o calor para aquecer a água e o tempo de funcionamento do gerador, e comparar o consumo de combustível nos dois casos.\n\n**O que facilita:** todos os dados estão no enunciado e as fórmulas são as usuais.\n\n**O que dificulta:** são três contas em sequência (calor, potência e tempo), com números grandes, e o aluno precisa converter litros de água em gramas.\n\n**Fonte:** há resolução publicada desta questão (ver recursos); a resposta foi refeita aqui por dois caminhos (a leitura da alternativa certa e a eliminação das outras) e coincide com o gabarito oficial.",
+   "em_sala": "Peça que os alunos calculem quanto tempo um chuveiro de 5 500 W leva para aquecer 50 litros de água em 20 °C e comparem com o gerador da questão.",
+   "atualidades": "Carros híbridos combinam um motor a combustão com um motor elétrico para aproveitar melhor a energia do combustível.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 30 da prova azul do 1º dia do ENEM 2009 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2009/primeiro-dia/e-possivel-com-1-litro-de-gasolina-usando-todo-o-calor-produzido-por-sua-combustao-direta/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2009/primeiro-dia/e-possivel-com-1-litro-de-gasolina-usando-todo-o-calor-produzido-por-sua-combustao-direta/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2009/primeiro-dia"
+  ]
  }
 }
