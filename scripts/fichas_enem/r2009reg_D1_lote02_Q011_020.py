@@ -5,8 +5,9 @@ from r2009reg_D1_comum import BIO, FIS, PROVA, QUI, fontes, prof, recs, recsp, r
 
 # Firecrawl sem créditos em 31/12/2026: endereços das páginas do Descomplica vistos no WebSearch (31/12; 2 buscas deste
 # lote e as do lote 1), não no índice aberto. A letra apareceu só em resumo automático (Q12 A; na Q17 o resumo fala em
-# "80 m", diferente do gabarito E; conferir na página quando o firecrawl voltar), não no texto da página aberta; por isso
-# todas ficam com sem_letra=True e a resposta foi refeita por dois caminhos. Q18: nenhuma página individual apareceu.
+# "80 m", diferente do gabarito E), não no texto da página aberta; por isso todas ficaram com sem_letra=True.
+# Q18: nenhuma página apareceu na busca; o endereço veio depois (pedido da Roberta, 31/12). Letras lidas nas páginas
+# em 31/12 (Q17: E, igual ao gabarito) e iguais ao gabarito: ver LETRA_LIDA no comum.
 for _k, _f in (("11", "para-que-todos-os-orgaos-corpo-humano-funcionem-em-boas-condicoes-e-necessario/"),
                ("12", "saboes-sao-sais-de-acidos-carboxilicos-de-cadeia-longa-utilizados/"),
                ("13", "a-abertura-e-a-pavimentacao-de-rodovias-em-zonas-rurais-e-regioes-afastadas-dos-centros-urbanos/"),
@@ -14,6 +15,7 @@ for _k, _f in (("11", "para-que-todos-os-orgaos-corpo-humano-funcionem-em-boas-c
                ("15", "para-que-apresente-condutividade-eletrica-adequada-muitas-aplicacoes/"),
                ("16", "figura-seguinte-representa-um-modelo-de-transmissao-da-informacao-genetica/"),
                ("17", "o-brasil-pode-se-transformar-no-primeiro-pais-das-americas-entrar-no-seleto-grupo-das-nacoes/"),
+               ("18", "o-manual-de-instrucoes-de-um-aparelho-de-ar-condicionado-apresenta-seguinte-tabela-com-dados/"),
                ("19", "instalacao-eletrica-de-uma-casa-envolve-varias-etapas-desde-alocacao-dos-dispositivos/"),
                ("20", "o-esquema-mostra-um-diagrama-de-bloco-de-uma-estacao-geradora-de-eletricidade-abastecida/")):
     registrar(_k, _f, sem_letra=True)

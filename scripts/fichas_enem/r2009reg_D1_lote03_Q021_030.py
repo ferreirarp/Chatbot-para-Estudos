@@ -7,7 +7,7 @@ from r2009reg_D1_comum import BIO, FIS, PROVA, QUI, fontes, prof, recs, recsp, r
 # lote; Q23 e Q30 já vistos nas buscas do lote 1). A letra apareceu só em resumo automático (Q21 C, Q22 D, Q26 D,
 # Q27 D, Q29 D; Q25 e Q28 pelo texto da alternativa), não no texto da página aberta; por isso todas ficam com
 # sem_letra=True e a resposta foi refeita por dois caminhos. Na Q26 o resumo da busca mostrou para a D o texto
-# "H2SO4 e H2SO3" (no caderno, a D é "H₂SO₄ e HNO₃"): conferir na página quando o firecrawl voltar.
+# "H2SO4 e H2SO3" (no caderno, a D é "H₂SO₄ e HNO₃"). Página lida em 31/12: a resposta é a D, igual ao gabarito.
 for _k, _f in (("21", "os-seres-vivos-apresentam-diferentes-ciclos-de-vida-caracterizados-pelas-fases/"),
                ("22", "um-medicamento-apos-ser-ingerido-atinge-corrente-sanguinea-e-espalha-se-pelo-organismo/"),
                ("23", "cerca-de-1-do-lixo-urbano-e-constituido-por-residuos-solidos-contendo-elementos-toxicos/"),

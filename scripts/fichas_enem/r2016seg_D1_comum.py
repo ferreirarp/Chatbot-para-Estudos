@@ -30,6 +30,9 @@ BIO, QUI, FIS = "Biologia", "Química", "Física"
 DESC, ASSAAD, AGATHA, OUTRAS = {}, {}, {}, {}
 # Questões cuja resolução publicada apareceu na busca SEM a letra visível no texto da página (ver nota()).
 SEM_LETRA = set()
+# Letras lidas no texto das páginas do Descomplica em 31/12/2026 ("A resposta correta da questão N ... é a
+# alternativa X"), todas iguais ao gabarito do banco: para estas questões o sem_letra=True dos lotes deixa de valer.
+LETRA_LIDA = {str(n) for n in range(46, 91)} - {"51", "52"}
 
 
 def registrar(k, desc=None, assaad=None, agatha=None, outra=None, sem_letra=False):
@@ -48,7 +51,7 @@ def registrar(k, desc=None, assaad=None, agatha=None, outra=None, sem_letra=Fals
         titulo, url, tipo = outra
         OUTRAS[k] = url
         novo(f"o16s1_{k}", titulo, url, tipo)
-    if sem_letra:
+    if sem_letra and k not in LETRA_LIDA:
         SEM_LETRA.add(k)
 
 

@@ -12,8 +12,8 @@ from r2020dig_D2_comum import BIO, FIS, PROVA, QUI, fontes, prof, recs, recsp, r
 
 # Firecrawl sem créditos em 31/12/2026: endereços das páginas do Descomplica vistos no WebSearch (31/12; 4 buscas).
 # Mesma numeração do caderno azul. Letra só em resumo automático da busca (Q111 C, Q114 C, Q115 E, Q116 C, Q117 C):
-# todas ficam com sem_letra=True. Q111: o mesmo resumo falou em "ácido nucleico" (E); conferir na página quando o
-# Firecrawl voltar (ver docs/status/fichas.md).
+# todas ficaram com sem_letra=True. Q111: o mesmo resumo falou em "ácido nucleico" (E); página lida em 31/12: a
+# resposta é a C, igual ao gabarito. Letras lidas nas páginas em 31/12: ver LETRA_LIDA no comum.
 for _k, _f in (("111", "analise-o-esquema-de-uma-metodologia-utilizada-na-producao-de-vacinas-contra-hepatite-b/"),
                ("112", "de-acordo-com-termodinamica-esse-procedimento-se-justifica-pois-e-necessario-que/"),
                ("113", "quais-das-etapas-citadas-processo-de-reciclagem-sao-classificadas-como-metodos-quimicos/"),

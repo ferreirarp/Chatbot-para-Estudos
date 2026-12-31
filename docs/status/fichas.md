@@ -12,12 +12,22 @@ D2: feita em 31/12.)
 **Antes (31/12):** 2009 regular D1, lotes 1 a 5 feitos (Q1-50, 50 fichas, commits enviados); 2011 2ª aplicação completa
 (D1 Q20 e D2 Q153 aprovadas pela Roberta em 31/12). Lote 6 de 2009 D1 (Q51-60, Humanas; modelo de Humanas no lote 5, com `TH = topico("CH", ...)`), arquivo `scripts/fichas_enem/r2009reg_D1_lote06_Q051_060.py`, só com o sim da Roberta (ela aprova lote a lote).
 
+**Letras nas páginas do Descomplica (31/12, pedido da Roberta):** `descomplica.com.br` foi liberado na rede deste
+ambiente em 31/12. Daqui em diante a letra se lê direto na página, sem gastar crédito do Firecrawl: `curl` (ou o
+WebFetch, quando disponível) mostra "A resposta correta da questão N ... é a alternativa X". Na 2016 2ª aplicação o N
+da página é do caderno azul e difere do nosso (ex.: nossa Q46 = questão 49 lá); comparar pela página casada pelo texto.
+Conferência feita: 23 páginas abertas (2009 Q2, Q5, Q9, Q17, Q18, Q26, Q33, Q44, Q46-50; 2016 Q46, 60, 70, 80, 90; 2020
+Q91, 111, 120, 128, 135), todas iguais ao gabarito do banco (2009 Q17 E, Q26 D; 2020 Q111 C). `sem_letra` tirado de 132
+fichas da Natureza mais 2009 Q46-50 pela lista `LETRA_LIDA` de cada comum (`r2009reg_D1_comum.py`, `r2016seg_D1_comum.py`,
+`r2020dig_D2_comum.py`). 2009 Q2, Q9 e Q18 ganharam a página nos recursos. Ficam sem letra conferida: 2016 Q51 (sem
+página), Q52 (anulada) e 2020 Q126 (sem página).
+
 **2020 digital D2, Natureza Q91-135 (pedido da Roberta, 31/12):**
 - Arquivos: `scripts/fichas_enem/r2020dig_D2_comum.py` (cópia adaptada de `r2016seg_D1_comum.py`) e
   `r2020dig_D2_loteNN_*.py`; JSON `data/enem/comentarios/2020_digital_D2_CD7.json`. Habilidade do INEP no banco
   (vem de `data/enem/oficial/2020_digital_D2_CD7.json`); nenhuma questão anulada na Natureza.
-- Descomplica usa a mesma numeração do caderno azul (CD7), conferida pelo texto. Firecrawl sem créditos: WebSearch e
-  `sem_letra=True` em todas (retrabalho quando o Firecrawl voltar).
+- Descomplica usa a mesma numeração do caderno azul (CD7), conferida pelo texto. Letras conferidas nas páginas em 31/12
+  (bloco acima); o retrabalho com o Firecrawl citado abaixo não é mais necessário.
 - Lote 1 (Q91-100): feito 31/12, as 10 com página. Atualidades (conferir): NBR 14136 (tomadas, 2011); Convenção de
   Minamata (2013) e garimpo na Amazônia; sonar e ultrassonografia; Aneel e geração distribuída (2012); gene Pax6;
   carne cultivada e vacinas; PNRS e logística reversa de pilhas; apagão de Quebec (1989); Inmetro e metrologia legal;

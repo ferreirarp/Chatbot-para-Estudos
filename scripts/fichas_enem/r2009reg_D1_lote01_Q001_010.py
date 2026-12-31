@@ -8,14 +8,17 @@ from r2009reg_D1_comum import BIO, FIS, PROVA, QUI, RAIZ, fontes, prof, recs, re
 # Firecrawl sem créditos em 31/12/2026: os endereços das páginas do Descomplica vêm do WebSearch (31/12), não do índice
 # aberto. A letra apareceu só em resumo automático da busca (Q1 C, Q3 A, Q5 E, Q6 D, Q8 B, Q7 e Q10 por descrição),
 # não no texto da página aberta; por isso todas ficam com sem_letra=True e a resposta foi refeita por dois caminhos.
-# Q2 e Q9: nenhuma página individual apareceu em 4 buscas; ficam sem resolução nos recursos (só o índice da prova).
+# Q2 e Q9: nenhuma página apareceu em 4 buscas; os endereços vieram depois (pedido da Roberta, 31/12) e as páginas
+# foram abertas. Letras lidas nas páginas em 31/12 e iguais ao gabarito: ver LETRA_LIDA no comum.
 for _k, _f in (("1", "a-atmosfera-terrestre-e-composta-pelos-gases-nitrogenio-n2-e-oxigenio-o2-que-somam-cerca-de-99/"),
+               ("2", "supondo-que-seja-necessario-dar-um-titulo-para-essa-figura/"),
                ("3", "estima-se-que-haja-atualmente-no-mundo-40-milhoes-de-pessoas-infectadas-pelo-hiv/"),
                ("4", "em-um-experimento-preparou-se-um-conjunto-de-plantas-por-tecnica-de-clonagem/"),
                ("5", "na-linha-de-uma-tradicao-antiga-o-astronomo-grego-ptolomeu-100-170-d-c-afirmou-tese/"),
                ("6", "o-ciclo-biogeoquimico-carbono-compreende-diversos-compartimentos/"),
                ("7", "um-novo-metodo-para-produzir-insulina-artificial-que-utiliza-tecnologia-de-dna-recombinante/"),
                ("8", "2507/"),
+               ("9", "as-mudancas-climaticas-e-da-vegetacao-ocorridas-nos-tropicos-da-america-do-sul-tem-sido/"),
                ("10", "fotossintese-e-importante-para-vida-na-terra-nos-cloroplastos/")):
     registrar(_k, _f, sem_letra=True)
 
