@@ -2,7 +2,7 @@
 
 **Sessão que continua (31/12):** session_01JkFeWkxDFAKnthWvmvVYmY ("ENEM 3c Fichas"), aberta por esta (session_01JkFeWmFqu4RYgQgnNUTC2e) com o lote 3 já aprovado.
 
-**Onde parou (31/12, noite):** 2020 digital D2 Natureza (Q91-135) em andamento, lotes 1 e 2 feitos (bloco abaixo).
+**Onde parou (31/12, noite):** 2020 digital D2 Natureza (Q91-135) em andamento, lotes 1 a 3 feitos (bloco abaixo).
 Antes: 2016 2ª aplicação D1 Natureza Q46-90 **completa**.
 **Próximo (ordem da Roberta, 31/12):** 1) Natureza da 2020 digital (D2, Q91-135); 2) o resto de 2009 (D1 Q51-90 e D2),
 da 2016 2ª aplicação (D1 Q1-45 Humanas e D2 CD7) e da 2020 digital, e a Q148 da 2014 3ª aplicação (gabarito já trocado
@@ -25,7 +25,13 @@ para E). Lote 6 de 2009 (Q51-60) fica para o item 2.
   broca-da-cana); garças e biguás; óleo no Nordeste (2019); meta europeia de 95 g/km (2021); curva S do Senna;
   filogenia do SARS-CoV-2; paneleiras de Goiabeiras (Iphan); retenção de receita de antibióticos (Anvisa, 2010);
   declínio de abelhas; calagem no Cerrado.
-- Próximo lote exato: lote 3, Q111-120, arquivo `r2020dig_D2_lote03_Q111_120.py`.
+- Lote 3 (Q111-120): feito 31/12, as 10 com página. **Q111:** o resumo da busca deu "Opção C" (igual ao gabarito,
+  proteína), mas também falou em "ácido nucleico" (E): conferir a letra na página quando o Firecrawl voltar; se for E,
+  tirar dos recursos e pôr nota ao professor. Atualidades (conferir): vacina de hepatite B no SUS; proibição dos
+  termômetros de mercúrio pela Anvisa (2019); PNRS; operações do MP-RS contra leite adulterado (2013); DOF do Ibama;
+  Dolly (1996) e vaca Vitória (2001); DEA em locais públicos; protetores térmicos de motores; epigenética e hábitos;
+  enriquecimento das farinhas com ferro (2004).
+- Próximo lote exato: lote 4, Q121-130, arquivo `r2020dig_D2_lote04_Q121_130.py`.
 
 **2016 2ª aplicação D1, Natureza Q46-90 (pedido da Roberta, 31/12; **completa**):**
 - Arquivos: `scripts/fichas_enem/r2016seg_D1_comum.py` (cópia adaptada de `r2011rea_D1_comum.py`) e
