@@ -5,6 +5,20 @@
 **Onde parou:** 2009 regular D1, lotes 1 a 5 feitos (Q1-50, 50 fichas, commits enviados); 2011 2ª aplicação completa
 (D1 Q20 e D2 Q153 aprovadas pela Roberta em 31/12). **Próximo:** lote 6 de 2009 D1 (Q51-60, Humanas; modelo de Humanas no lote 5, com `TH = topico("CH", ...)`), arquivo `scripts/fichas_enem/r2009reg_D1_lote06_Q051_060.py`, só com o sim da Roberta (ela aprova lote a lote).
 
+**2016 2ª aplicação D1, Natureza Q46-90 (pedido da Roberta, 31/12; em andamento, lotes de 10 sem parar entre eles):**
+- Arquivos: `scripts/fichas_enem/r2016seg_D1_comum.py` (cópia adaptada de `r2011rea_D1_comum.py`) e
+  `r2016seg_D1_loteNN_*.py`; JSON `data/enem/comentarios/2016_segunda_D1_CD2.json`.
+- **Esta prova TEM habilidade do INEP no banco** (H1-H30, matriz 2009), ao contrário do que dizia o pedido:
+  `prof()` exige o argumento da regra 10 citando o código (como em 2011-2026).
+- Descomplica numera pelo caderno **azul** (outra ordem): páginas casadas pelo começo do enunciado. Letra só em resumo
+  automático do WebSearch: todos com `sem_letra=True` (retrabalho quando o Firecrawl voltar, como em 2009).
+- Q52 anulada: `prof(..., anulada=True)`; ficha com 5 distratores, leitura do gráfico (CO₂ ≈ +10%, CFC-12 ≈ +11%) e nota
+  de que os microdados indicam nota calculada com A (item 7 de `correcao.md`). Roberta: conferir na revisão.
+- Lote 1 (Q46-55): feito 31/12. Sem página encontrada: Q51, Q52. Atualidades de conhecimento geral (conferir):
+  lei paulista 11.241/2002 (queima da palha); MIR desativada em 2001; Watson e Crick 1953; Lynn Margulis;
+  Protocolo de Montreal 1987; missão DART 2022; reciclagem de latas no Brasil.
+- **Próximo lote exato:** lote 2, Q56-65, `r2016seg_D1_lote02_Q056_065.py`.
+
 **Estado geral das fichas (31/12):**
 - Com fichas completas: 2011-2026, todas as aplicações liberadas, exceto as abaixo.
 - 2011 2ª aplicação: **completa** (D1 90/90, D2 95/95). Os pedidos 12 e 13 ficaram "pronto" em `correcao.md` (31/12):
