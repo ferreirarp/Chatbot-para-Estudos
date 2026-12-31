@@ -11,6 +11,8 @@ from r2011rea_D1_comum import FIL, GEO, HIS, PROVA, SOC, fontes, prof, recs, rec
 # docs/status/listas/descomplica_2011rea_D1.txt); as páginas não foram abertas. A busca do WebSearch (27/12) mostrou
 # os títulos "Questão N da prova cinza do primeiro dia" das Q11 e Q15, mas a letra só apareceu em resumo automático,
 # não no texto da página. Por isso todas ficam com sem_letra=True e a resposta foi refeita por dois caminhos.
+# Atualização de 31/12/2026: as páginas do Descomplica foram abertas no firecrawl (job_f1a66d3b68f269848e11dd61);
+# a frase "A resposta correta da questão N ... é a alternativa X" traz a letra do banco em todas. sem_letra retirado.
 for _k, _f in (("11", "enchente-no-rio-esta-entre-mais-fatais-dos-ultimos-12-meses-no-mundo/"),
                ("12", "apos-tres-primeiras-decadas-marcadas-pelo-esforco-de-garantir-posse-da-nova-terra/"),
                ("13", "memoria-nao-e-um-simples-lembrar-ou-recordar-mas-revela-uma-das-formas-fundamentais/"),
@@ -20,7 +22,7 @@ for _k, _f in (("11", "enchente-no-rio-esta-entre-mais-fatais-dos-ultimos-12-mes
                ("17", "os-mapas-arabes-ainda-desenhavam-o-sul-em-cima-e-o-norte-embaixo/"),
                ("18", "ambos-os-textos-apontam-para-uma-relacao-entre-escravidao-e-capitalismo-no-seculo-xix/"),
                ("19", "o-despotismo-e-o-governo-em-que-o-chefe-estado-executa-arbitrariamente-leis/")):
-    registrar(_k, _f, sem_letra=True)
+    registrar(_k, _f)
 
 PROD = "Características e transformações das estruturas produtivas"
 ORG = "Formas de organização social, movimentos sociais, pensamento político e ação do Estado"

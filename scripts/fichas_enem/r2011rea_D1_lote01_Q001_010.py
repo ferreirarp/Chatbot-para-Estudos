@@ -8,6 +8,8 @@ from r2011rea_D1_comum import GEO, HIS, PROVA, SOC, fontes, prof, recs, recsp, r
 # "A resposta correta da questão N ... é a alternativa X" traz a letra do gabarito oficial (A E C D E B B D D).
 # Q10: o endereço veio do índice (visto na busca), mas os créditos do firecrawl acabaram antes de abrir a página;
 # a letra não foi vista (sem_letra=True) e a resposta foi refeita por dois caminhos.
+# Atualização de 31/12/2026: as páginas do Descomplica foram abertas no firecrawl (job_f1a66d3b68f269848e11dd61);
+# a frase "A resposta correta da questão N ... é a alternativa X" traz a letra do banco em todas. sem_letra retirado.
 registrar("1", "desde-epocas-remotas-interacao-da-sociedade-com-natureza-gera-impactos-diversificados/")
 registrar("2", "problematica-ambiental-surgiu-nas-ultimas-decadas-seculo-xx-como-uma-crise-de-civilizacao/")
 registrar("3", "planejada-ainda-na-ditadura-hidreletrica-de-belo-monte-que-sera-terceira-maior-mundo/")
@@ -17,7 +19,7 @@ registrar("6", "relacoes-sociais-produzidas-partir-da-expansao-mercado-capitalis
 registrar("7", "vivemos-nessa-era-interligada-em-que-pessoas-de-todo-o-planeta-participam/")
 registrar("8", "ha-500-anos-desde-chegada-colonizador-portugues-comecaram-lutas-contra-o-cativeiro/")
 registrar("9", "exploracao-de-recursos-naturais-e-ocupacao-territorio-brasileiro-tem-uma-longa-historia/")
-registrar("10", "mata-atlantica-perdeu-31-195-hectares-de-sua-cobertura-vegetal-segundo-o-levantamento/", sem_letra=True)
+registrar("10", "mata-atlantica-perdeu-31-195-hectares-de-sua-cobertura-vegetal-segundo-o-levantamento/")
 
 PROD = "Características e transformações das estruturas produtivas"
 ORG = "Formas de organização social, movimentos sociais, pensamento político e ação do Estado"

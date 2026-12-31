@@ -6,6 +6,8 @@ from r2011rea_D1_comum import BIO, FIS, PROVA, QUI, fontes, prof, recs, recsp, r
 # Firecrawl sem créditos em 28/12/2026: os endereços vêm do índice do Descomplica (listados em
 # docs/status/listas/descomplica_2011rea_D1.txt); as páginas não foram abertas. Por isso todas ficam com
 # sem_letra=True e a resposta foi refeita por dois caminhos (o texto ou a conta, e a eliminação das outras).
+# Atualização de 31/12/2026: as páginas do Descomplica foram abertas no firecrawl (job_f1a66d3b68f269848e11dd61);
+# a frase "A resposta correta da questão N ... é a alternativa X" traz a letra do banco em todas. sem_letra retirado.
 for _k, _f in (("51", "reciclagem-exerce-impacto-consideravel-sobre-eficiencia-energetica/"),
                ("52", "para-ser-considerada-potavel-e-preciso-que-agua-esteja-isenta-de-elementos-nocivos-saude/"),
                ("53", "uma-opcao-nao-usual-para-o-cozimento-feijao-e-o-uso-de-uma-garrafa-termica/"),
@@ -16,7 +18,7 @@ for _k, _f in (("51", "reciclagem-exerce-impacto-consideravel-sobre-eficiencia-e
                ("58", "figura-seguinte-representa-esquematicamente-um-telescopio-refletor/"),
                ("59", "figura-mostra-uma-superficie-refletora-de-formato-parabolico-que-tem-sido-utilizada-como-um-fogao/"),
                ("60", "com-utilizacao-dos-biocombustiveis-grandes-areas-estao-sendo-ocupadas/")):
-    registrar(_k, _f, sem_letra=True)
+    registrar(_k, _f)
 
 QENER = "Transformações Químicas e Energia"
 QAMB = "Relações da Química com as Tecnologias, a Sociedade e o Meio Ambiente"

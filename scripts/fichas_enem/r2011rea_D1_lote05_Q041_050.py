@@ -7,6 +7,8 @@ from r2011rea_D1_comum import BIO, FIS, HIS, PROVA, QUI, SOC, fontes, prof, recs
 # Firecrawl sem créditos em 28/12/2026: os endereços vêm do índice do Descomplica (listados em
 # docs/status/listas/descomplica_2011rea_D1.txt); as páginas não foram abertas. Por isso todas ficam com
 # sem_letra=True e a resposta foi refeita por dois caminhos (o texto ou a conta, e a eliminação das outras).
+# Atualização de 31/12/2026: as páginas do Descomplica foram abertas no firecrawl (job_f1a66d3b68f269848e11dd61);
+# a frase "A resposta correta da questão N ... é a alternativa X" traz a letra do banco em todas. sem_letra retirado.
 for _k, _f in (("41", "eleicoes-no-imperio-eram-um-acontecimento-muito-especial/"),
                ("42", "antes-de-tomar-posse-no-seu-cargo-ainda-na-europa-rio-branco-agira-no-sentido-de-afastar-o-perigo/"),
                ("43", "atualmente-nocao-de-que-o-bandido-nao-esta-protegido-pela-lei-tende-ser-aceita-pelo-senso-comum/"),
@@ -17,7 +19,7 @@ for _k, _f in (("41", "eleicoes-no-imperio-eram-um-acontecimento-muito-especial/
                ("48", "estudos-mostram-que-atraves-de-terapia-genica-e-possivel-alterar-composicao-e-aumentar/"),
                ("49", "considera-se-combustivel-aquele-material-que-quando-em-combustao-consegue-gerar-energia/"),
                ("50", "iniciativas-poder-publico-para-prevenir-o-uso-de-bebidas-alcoolicas-por-motoristas/")):
-    registrar(_k, _f, sem_letra=True)
+    registrar(_k, _f)
 
 ORG = "Formas de organização social, movimentos sociais, pensamento político e ação do Estado"
 CHIS = "História: períodos e historiografia (complemento)"

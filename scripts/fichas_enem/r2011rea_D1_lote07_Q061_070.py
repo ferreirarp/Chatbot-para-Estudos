@@ -6,6 +6,8 @@ from r2011rea_D1_comum import BIO, FIS, PROVA, QUI, fontes, prof, recs, recsp, r
 # Firecrawl sem créditos em 28/12/2026: os endereços vêm do índice do Descomplica (listados em
 # docs/status/listas/descomplica_2011rea_D1.txt); as páginas não foram abertas. Por isso todas ficam com
 # sem_letra=True e a resposta foi refeita por dois caminhos (o texto ou a conta, e a eliminação das outras).
+# Atualização de 31/12/2026: as páginas do Descomplica foram abertas no firecrawl (job_f1a66d3b68f269848e11dd61);
+# a frase "A resposta correta da questão N ... é a alternativa X" traz a letra do banco em todas. sem_letra retirado.
 for _k, _f in (("61", "o-manual-de-instrucoes-de-um-computador-apresenta-seguintes-recomendacoes-para-evitar-que-o-cabo/"),
                ("62", "individuos-miopes-tem-dificuldade-de-enxergar-objetos-distantes/"),
                ("63", "estudos-mostram-que-pratica-de-esportes-pode-aumentar-producao-de-radicais-livres/"),
@@ -16,7 +18,7 @@ for _k, _f in (("61", "o-manual-de-instrucoes-de-um-computador-apresenta-seguint
                ("68", "construcao-de-barragens-provoca-um-profundo-impacto-ecologico-que-pode-ser-atenuado/"),
                ("69", "radioisotopos-sao-frequentemente-utilizados-em-diagnosticos-por-imagem/"),
                ("70", "propolis-e-uma-resina-produzida-pelas-abelhas-partir-de-material-extraido-das-plantas/")):
-    registrar(_k, _f, sem_letra=True)
+    registrar(_k, _f)
 
 ELE = "Fenômenos Elétricos e Magnéticos"
 ONDAS = "Oscilações, ondas, óptica e radiação"

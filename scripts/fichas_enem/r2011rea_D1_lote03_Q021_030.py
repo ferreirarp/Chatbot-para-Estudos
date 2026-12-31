@@ -6,6 +6,8 @@ from r2011rea_D1_comum import FIL, GEO, HIS, PROVA, SOC, fontes, prof, recs, rec
 # Firecrawl sem créditos em 27-28/12/2026: os endereços vêm do índice do Descomplica (listados em
 # docs/status/listas/descomplica_2011rea_D1.txt); as páginas não foram abertas. Por isso todas ficam com
 # sem_letra=True e a resposta foi refeita por dois caminhos (o texto e a eliminação das outras alternativas).
+# Atualização de 31/12/2026: as páginas do Descomplica foram abertas no firecrawl (job_f1a66d3b68f269848e11dd61);
+# a frase "A resposta correta da questão N ... é a alternativa X" traz a letra do banco em todas. sem_letra retirado.
 for _k, _f in (("21", "cada-80-dias-20-mil-gravatas-chegam-uma-lojinha-bras-bairro-comercial-de-sao-paulo/"),
                ("22", "e-uma-mudanca-profunda-na-estrutura-social-isto-e-uma-transformacao-que-atinge/"),
                ("23", "tendencias-da-moda-literatura-musica-cinema-esportes-politica-vida-familiar-refletem/"),
@@ -16,7 +18,7 @@ for _k, _f in (("21", "cada-80-dias-20-mil-gravatas-chegam-uma-lojinha-bras-bair
                ("28", "confusao-era-grande-e-ficou-ainda-maior-depois-discurso-presidente-norte-americano/"),
                ("29", "em-brasilia-foram-mais-de-cem-mil-pessoas-saudando-os-campeoes-selecao-voou-diretamente/"),
                ("30", "o-processo-de-modernizacao-da-agricultura-brasileira-que-vem-se-processando-nas-ultimas-decadas/")):
-    registrar(_k, _f, sem_letra=True)
+    registrar(_k, _f)
 
 PROD = "Características e transformações das estruturas produtivas"
 ORG = "Formas de organização social, movimentos sociais, pensamento político e ação do Estado"

@@ -6,6 +6,8 @@ from r2011rea_D1_comum import BIO, FIS, PROVA, QUI, fontes, prof, recs, recsp, r
 # Firecrawl sem créditos em 28/12/2026: os endereços vêm do índice do Descomplica (listados em
 # docs/status/listas/descomplica_2011rea_D1.txt); as páginas não foram abertas. Por isso todas ficam com
 # sem_letra=True e a resposta foi refeita por dois caminhos (o texto ou a conta, e a eliminação das outras).
+# Atualização de 31/12/2026: as páginas do Descomplica foram abertas no firecrawl (job_f1a66d3b68f269848e11dd61);
+# a frase "A resposta correta da questão N ... é a alternativa X" traz a letra do banco em todas. sem_letra retirado.
 for _k, _f in (("71", "em-uma-regiao-de-intensa-produtividade-agricola-foram-detectados-problemas-de-saude-recorrentes/"),
                ("72", "o-quadro-seguinte-foi-extraido-da-secao-de-solucao-de-problemas-de-um-manual-de-fogao-gas/"),
                ("73", "materia-prima-basica-para-fabricacao-de-calcados-plasticos-e-resina-de-pvc/"),
@@ -16,7 +18,7 @@ for _k, _f in (("71", "em-uma-regiao-de-intensa-produtividade-agricola-foram-det
                ("78", "tres-amostras-de-minerios-de-ferro-de-regioes-distintas-foram-analisadas-e-os-resultados/"),
                ("79", "explosao-de-uma-plataforma-de-petroleo-em-frente-costa-americana-e-o-vazamento-de-cerca-de-mil/"),
                ("80", "liquens-sao-associacoes-de-organismos-utilizados-para-monitoramento-da-qualidade-ar/")):
-    registrar(_k, _f, sem_letra=True)
+    registrar(_k, _f)
 
 QAMB = "Relações da Química com as Tecnologias, a Sociedade e o Meio Ambiente"
 QENER = "Transformações Químicas e Energia"

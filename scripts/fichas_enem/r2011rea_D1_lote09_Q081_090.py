@@ -6,6 +6,8 @@ from r2011rea_D1_comum import BIO, FIS, PROVA, QUI, fontes, prof, recs, recsp, r
 # Firecrawl sem créditos em 28/12/2026: os endereços vêm do índice do Descomplica (listados em
 # docs/status/listas/descomplica_2011rea_D1.txt); as páginas não foram abertas. Por isso todas ficam com
 # sem_letra=True e a resposta foi refeita por dois caminhos (o texto ou a conta, e a eliminação das outras).
+# Atualização de 31/12/2026: as páginas do Descomplica foram abertas no firecrawl (job_f1a66d3b68f269848e11dd61);
+# a frase "A resposta correta da questão N ... é a alternativa X" traz a letra do banco em todas. sem_letra retirado.
 for _k, _f in (("81", "chamadas-estruturas-metal-organicas-sao-cristais-metalicos-porosos-e-estaveis/"),
                ("82", "na-camara-de-cozimento-de-um-forno-de-micro-ondas-flutuacao-campo-eletrico-e-adequada/"),
                ("83", "um-grupo-internacional-de-cientistas-achou-um-modo-de-tapar-o-nariz-mosquito-genero/"),
@@ -16,7 +18,7 @@ for _k, _f in (("81", "chamadas-estruturas-metal-organicas-sao-cristais-metalico
                ("88", "segundo-aristoteles-uma-vez-deslocados-de-seu-local-natural-os-elementos-tendem/"),
                ("89", "tecnologia-dna-recombinante-tem-sido-utilizada-na-producao-animal-vegetal-e-microbiana/"),
                ("90", "charge-ilustra-transferencia-de-materia-numa-cadeia-alimentar-considerando-setas-indicativas/")):
-    registrar(_k, _f, sem_letra=True)
+    registrar(_k, _f)
 
 MAT = "Materiais, suas propriedades e usos"
 QAMB = "Relações da Química com as Tecnologias, a Sociedade e o Meio Ambiente"
