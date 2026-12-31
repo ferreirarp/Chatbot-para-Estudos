@@ -94,6 +94,12 @@ com "_sublinhar_"/"*grifar*" literais da 2016 2ª apl. D2 Q121 no pedido do subs
    1824; conhecimento geral, conferir). Não é par trocado: Q19 (A) e Q21 não mostram sinal de troca. Pedido: conferir o
    gabarito no PDF/gabarito do INEP (caderno 3) e se o item foi anulado ou descartado; depois a Roberta decide (manter C,
    trocar para D, como na Q163 de 2011 D2, ou outra saída). Ao decidir, marcar "pronto" aqui; a ficha da Q20 só depois.
+13. Pedido da sessão de fichas (31/12): 2011 2ª apl. D2 **Q153** (`2011-reaplicacao-D2-CD6-Q153`, "O equilíbrio na
+   conta dos saltos", A = Q × (12 + 3T/8) com Q = 1). Banco = **A** (fonte: microdados). Mas a função é do 1º grau: o
+   gráfico é uma reta que passa por (0, 12) e (8, 15), que é a imagem `reaplicacao_D2_CD6_Q153_altD_ed1.png` (**D**); a
+   imagem da A é uma curva que chega a 24 em T = 8. O Descomplica (página aberta em 31/12) dá **D** e chama de "gabarito
+   oficial". Pedido: conferir no PDF do caderno 6 se as imagens das alternativas estão na ordem certa e qual é o
+   gabarito oficial; depois a Roberta decide. Ao decidir, marcar "pronto" aqui; a ficha da Q153 só depois.
 
 **Próximo passo exato:** `git pull` e seguir o item 4 (2010): **partes 1, 2 e 3 feitas em 22/12** (2010 reconferido inteiro; não liberado:
 depende da revisão e do sim da Roberta). **2016 2ª aplicação** (pedido da download, 22/12): **1º e 2º dias conferidos e LIBERADA em 22/12** (decisão da Roberta: liberar já, antes da revisão dela; publicar continua dependendo da revisão e do sim). PDFs: `P2_02_AMARELO_CH_CN_2016_REG.pdf`
