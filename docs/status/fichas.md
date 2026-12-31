@@ -1,5 +1,7 @@
 ## RESUMO PARA RETOMAR (sessão fichas, 31/12/2026; ler primeiro; o resumo de 22/12, logo abaixo, está desatualizado)
 
+**Sessão que continua (31/12):** session_01JkFeWkxDFAKnthWvmvVYmY ("ENEM 3c Fichas"), aberta por esta (session_01JkFeWmFqu4RYgQgnNUTC2e) com o lote 3 já aprovado.
+
 **Onde parou:** 2009 regular D1, lotes 1 e 2 feitos (Q1-20, 20 fichas, commits enviados). **Próximo:** lote 3 (Q21-30),
 arquivo `scripts/fichas_enem/r2009reg_D1_lote03_Q021_030.py`, só com o sim da Roberta (ela aprova lote a lote).
 
