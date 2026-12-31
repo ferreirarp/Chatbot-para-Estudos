@@ -2,11 +2,12 @@
 
 **Sessão que continua (31/12):** session_01JkFeWkxDFAKnthWvmvVYmY ("ENEM 3c Fichas"), aberta por esta (session_01JkFeWmFqu4RYgQgnNUTC2e) com o lote 3 já aprovado.
 
-**Onde parou (31/12, noite):** 2020 digital D2 Natureza (Q91-135) em andamento, lotes 1 a 4 feitos (bloco abaixo).
-Antes: 2016 2ª aplicação D1 Natureza Q46-90 **completa**.
-**Próximo (ordem da Roberta, 31/12):** 1) Natureza da 2020 digital (D2, Q91-135); 2) o resto de 2009 (D1 Q51-90 e D2),
-da 2016 2ª aplicação (D1 Q1-45 Humanas e D2 CD7) e da 2020 digital, e a Q148 da 2014 3ª aplicação (gabarito já trocado
-para E). Lote 6 de 2009 (Q51-60) fica para o item 2.
+**Onde parou (31/12, noite):** 2020 digital D2 Natureza Q91-135 **completa** (bloco abaixo). Antes: 2016 2ª
+aplicação D1 Natureza Q46-90 **completa**.
+**Próximo (ordem da Roberta, 31/12):** o resto de 2009 (D1 Q51-90 e D2), da 2016 2ª aplicação (D1 Q1-45 Humanas e
+D2 CD7) e da 2020 digital (D1 inteiro e D2 Q136-180, Matemática; o comum `r2020dig_D2_comum.py` já aceita "MT"), e a
+Q148 da 2014 3ª aplicação (gabarito já trocado para E). Lote 6 de 2009 (Q51-60) entra aqui. (Natureza da 2020 digital
+D2: feita em 31/12.)
 
 **Antes (31/12):** 2009 regular D1, lotes 1 a 5 feitos (Q1-50, 50 fichas, commits enviados); 2011 2ª aplicação completa
 (D1 Q20 e D2 Q153 aprovadas pela Roberta em 31/12). Lote 6 de 2009 D1 (Q51-60, Humanas; modelo de Humanas no lote 5, com `TH = topico("CH", ...)`), arquivo `scripts/fichas_enem/r2009reg_D1_lote06_Q051_060.py`, só com o sim da Roberta (ela aprova lote a lote).
@@ -35,7 +36,11 @@ para E). Lote 6 de 2009 (Q51-60) fica para o item 2.
   comum; inoculantes da Embrapa na soja; Luz para Todos (2003); metais de sacrifício; luminol e DNA na perícia;
   anfíbios ameaçados; tabela nutricional; rotulagem frontal (2022) e erosão dentária; tubos de TV; Nobel de Química
   2020 (CRISPR) e terapia para anemia falciforme aprovada em 2023 (Reino Unido e EUA).
-- Próximo lote exato: lote 5, Q131-135, arquivo `r2020dig_D2_lote05_Q131_135.py`.
+- Lote 5 (Q131-135): feito 31/12, as 5 com página. Atualidades (conferir): bactérias do iogurte; troca das pilhas de
+  níquel-cádmio; leite UHT como maior parte do leite fluido vendido no Brasil; gutação e excesso de irrigação;
+  etiqueta do Inmetro nos aparelhos de ar-condicionado.
+- **Natureza Q91-135 completa (45/45, 31/12).** Retrabalho quando o Firecrawl voltar: conferir a letra nas 44 páginas e
+  tirar `sem_letra` onde bater (Q126 sem página; Q111 com o alerta acima).
 
 **2016 2ª aplicação D1, Natureza Q46-90 (pedido da Roberta, 31/12; **completa**):**
 - Arquivos: `scripts/fichas_enem/r2016seg_D1_comum.py` (cópia adaptada de `r2011rea_D1_comum.py`) e
@@ -63,7 +68,7 @@ para E). Lote 6 de 2009 (Q51-60) fica para o item 2.
   Q20 com gabarito C mantido (ficha com a ressalva) e Q153 trocada de A para D. Fichas em
   `scripts/fichas_enem/r2011rea_pendentes_D1Q020_D2Q153.py`. Letras do Descomplica conferidas nos dois dias (D1 em 31/12, job
   firecrawl job_f1a66d3b68f269848e11dd61; `sem_letra` retirado dos 9 lotes do D1).
-- Liberadas e ainda **sem fichas**: 2009 regular D2 (90 questões), 2020 digital D1/D2, 2016 segunda (2ª aplicação,
+- Liberadas e ainda **sem fichas**: 2009 regular D2 (90 questões), 2020 digital D1 e D2 Q136-180 (D2 Q91-135 feitas em 31/12), 2016 segunda (2ª aplicação,
   cadernos CD2/CD7; D1 Q46-90 feitas em 31/12). 2020 digital D2: os 13 defeitos de extração foram consertados em 27/12 (`docs/status/correcao.md`).
 - Não liberadas pela correção (não fazer): 2010 (4 cadernos) e 1998-2008.
 
