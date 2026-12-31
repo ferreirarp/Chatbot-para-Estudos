@@ -1,0 +1,559 @@
+{
+ "colecao": "materia-massa-volume",
+ "titulo": "Matéria, massa e volume (Notion 2023)",
+ "fonte": {
+  "arquivo": "questoes-biologia.pdf",
+  "parte": 4
+ },
+ "area": "Ciências da Natureza e suas Tecnologias",
+ "disciplina": "Química",
+ "estilo": "compilação",
+ "textos": {},
+ "questoes": [
+  {
+   "numero": 1,
+   "tipo": "aberta",
+   "serie": null,
+   "texto_base": null,
+   "enunciado": "Durante uma aula de laboratório, você tem uma amostra de areia e uma amostra de sal de cozinha. Como você pode determinar qual das amostras tem maior massa? Explique o procedimento que você seguiria para realizar essa determinação",
+   "blocos": [
+    {
+     "tipo": "texto",
+     "texto": "Durante uma aula de laboratório, você tem uma amostra de areia e uma amostra de sal de cozinha. Como você pode determinar qual das amostras tem maior massa? Explique o procedimento que você seguiria para realizar essa determinação"
+    }
+   ],
+   "alternativas": {},
+   "gabarito": null,
+   "habilidade": null,
+   "objeto": "Matéria, massa e volume",
+   "origem": null,
+   "numero_no_pdf": "1",
+   "pagina_no_pdf": 89,
+   "gabarito_origem": null
+  },
+  {
+   "numero": 2,
+   "tipo": "multipla",
+   "serie": null,
+   "texto_base": null,
+   "enunciado": "Em um laboratório, um aluno precisa medir o volume de uma solução. Qual instrumento ele deve utilizar?",
+   "blocos": [
+    {
+     "tipo": "texto",
+     "texto": "Em um laboratório, um aluno precisa medir o volume de uma solução. Qual instrumento ele deve utilizar?"
+    },
+    {
+     "tipo": "figura",
+     "imagem": "data/privado/img/questoes-biologia/materia-massa-volume_q002_1.png",
+     "dpi": 200
+    },
+    {
+     "tipo": "figura",
+     "imagem": "data/privado/img/questoes-biologia/materia-massa-volume_q002_2.png",
+     "dpi": 200
+    },
+    {
+     "tipo": "figura",
+     "imagem": "data/privado/img/questoes-biologia/materia-massa-volume_q002_3.png",
+     "dpi": 200
+    },
+    {
+     "tipo": "figura",
+     "imagem": "data/privado/img/questoes-biologia/materia-massa-volume_q002_4.png",
+     "dpi": 200
+    },
+    {
+     "tipo": "figura",
+     "imagem": "data/privado/img/questoes-biologia/materia-massa-volume_q002_5.png",
+     "dpi": 200
+    }
+   ],
+   "alternativas": {
+    "A": "Balança",
+    "B": "Bússola",
+    "C": "Placa de Petri",
+    "D": "Proveta",
+    "E": "Termômetro"
+   },
+   "gabarito": "D",
+   "habilidade": null,
+   "objeto": "Matéria, massa e volume",
+   "origem": null,
+   "numero_no_pdf": "2",
+   "pagina_no_pdf": 89,
+   "gabarito_origem": "lista no fim da parte 4"
+  },
+  {
+   "numero": 3,
+   "tipo": "aberta",
+   "serie": null,
+   "texto_base": null,
+   "enunciado": "Explique com suas palavras a diferença entre massa e peso e como esses conceitos estão relacionados entre si.",
+   "blocos": [
+    {
+     "tipo": "texto",
+     "texto": "Explique com suas palavras a diferença entre massa e peso e como esses conceitos estão relacionados entre si."
+    }
+   ],
+   "alternativas": {},
+   "gabarito": null,
+   "habilidade": null,
+   "objeto": "Matéria, massa e volume",
+   "origem": null,
+   "numero_no_pdf": "3",
+   "pagina_no_pdf": 91,
+   "gabarito_origem": null
+  },
+  {
+   "numero": 4,
+   "tipo": "aberta",
+   "serie": null,
+   "texto_base": null,
+   "enunciado": "Imagine que você tem dois objetos de tamanhos diferentes feitos do mesmo material. Um objeto tem o dobro do tamanho do outro. Qual dos dois objetos tem maior massa e por quê? Explique sua resposta detalhadamente, levando em consideração o conceito de massa como propriedade física.",
+   "blocos": [
+    {
+     "tipo": "texto",
+     "texto": "Imagine que você tem dois objetos de tamanhos diferentes feitos do mesmo material. Um objeto tem o dobro do tamanho do outro. Qual dos dois objetos tem maior massa e por quê? Explique sua resposta detalhadamente, levando em consideração o conceito de massa como propriedade física."
+    }
+   ],
+   "alternativas": {},
+   "gabarito": null,
+   "habilidade": null,
+   "objeto": "Matéria, massa e volume",
+   "origem": null,
+   "numero_no_pdf": "4",
+   "pagina_no_pdf": 91,
+   "gabarito_origem": null
+  },
+  {
+   "numero": 5,
+   "tipo": "multipla",
+   "serie": null,
+   "texto_base": null,
+   "enunciado": "O que acontece com o estado físico da água quando ela é aquecida a 100°C?",
+   "blocos": [
+    {
+     "tipo": "texto",
+     "texto": "O que acontece com o estado físico da água quando ela é aquecida a 100°C?"
+    }
+   ],
+   "alternativas": {
+    "A": "Ela se transforma em vapor.",
+    "B": "Ela se solidifica.",
+    "C": "Ela se sublima.",
+    "D": "Ela se condensa."
+   },
+   "gabarito": null,
+   "habilidade": null,
+   "objeto": "Matéria, massa e volume",
+   "origem": null,
+   "numero_no_pdf": "5",
+   "pagina_no_pdf": 91,
+   "gabarito_origem": null
+  },
+  {
+   "numero": 6,
+   "tipo": "multipla",
+   "serie": null,
+   "texto_base": null,
+   "enunciado": "O que é densidade?",
+   "blocos": [
+    {
+     "tipo": "texto",
+     "texto": "O que é densidade?"
+    }
+   ],
+   "alternativas": {
+    "A": "A quantidade de matéria presente em um corpo.",
+    "B": "A medida da força exercida sobre um objeto devido à atração gravitacional da Terra.",
+    "C": "A relação entre a massa e o volume de um corpo.",
+    "D": "A medida do espaço ocupado por um corpo.",
+    "E": "A medida da quantidade de energia térmica presente em um corpo."
+   },
+   "gabarito": null,
+   "habilidade": null,
+   "objeto": "Matéria, massa e volume",
+   "origem": null,
+   "numero_no_pdf": "6",
+   "pagina_no_pdf": 91,
+   "gabarito_origem": null
+  },
+  {
+   "numero": 7,
+   "tipo": "multipla",
+   "serie": null,
+   "texto_base": null,
+   "enunciado": "O que é um íon?",
+   "blocos": [
+    {
+     "tipo": "texto",
+     "texto": "O que é um íon?"
+    }
+   ],
+   "alternativas": {
+    "A": "Um átomo que perdeu ou ganhou elétrons, e apresenta carga elétrica positiva ou negativa.",
+    "B": "Um átomo que perdeu ou ganhou prótons, e apresenta carga elétrica positiva ou negativa.",
+    "C": "Um átomo que perdeu ou ganhou nêutrons, e apresenta carga elétrica positiva ou negativa.",
+    "D": "Um átomo que apresenta carga elétrica neutra."
+   },
+   "gabarito": null,
+   "habilidade": null,
+   "objeto": "Matéria, massa e volume",
+   "origem": null,
+   "numero_no_pdf": "7",
+   "pagina_no_pdf": 92,
+   "gabarito_origem": null
+  },
+  {
+   "numero": 8,
+   "tipo": "multipla",
+   "serie": null,
+   "texto_base": null,
+   "enunciado": "Qual a principal diferença entre massa e peso?",
+   "blocos": [
+    {
+     "tipo": "texto",
+     "texto": "Qual a principal diferença entre massa e peso?"
+    }
+   ],
+   "alternativas": {
+    "A": "Massa e peso são termos sinônimos e podem ser usados indistintamente.",
+    "B": "Massa é diretamente proporcional à aceleração e peso é diretamente proporcional à velocidade.",
+    "C": "Massa é medida em quilogramas e peso é medida em newtons.",
+    "D": "Massa é uma medida de volume e peso é uma medida de densidade.",
+    "E": "Massa é uma propriedade inerente à matéria e peso é uma força resultante da atração gravitacional."
+   },
+   "gabarito": "E",
+   "habilidade": null,
+   "objeto": "Matéria, massa e volume",
+   "origem": null,
+   "numero_no_pdf": "8",
+   "pagina_no_pdf": 92,
+   "gabarito_origem": "lista no fim da parte 4"
+  },
+  {
+   "numero": 9,
+   "tipo": "multipla",
+   "serie": null,
+   "texto_base": null,
+   "enunciado": "Qual das seguintes propriedades físicas é utilizada para determinar a quantidade de matéria presente em um objeto?",
+   "blocos": [
+    {
+     "tipo": "texto",
+     "texto": "Qual das seguintes propriedades físicas é utilizada para determinar a quantidade de matéria presente em um objeto?"
+    }
+   ],
+   "alternativas": {
+    "A": "Densidade",
+    "B": "Massa",
+    "C": "Peso",
+    "D": "Temperatura",
+    "E": "Volume"
+   },
+   "gabarito": "B",
+   "habilidade": null,
+   "objeto": "Matéria, massa e volume",
+   "origem": null,
+   "numero_no_pdf": "9",
+   "pagina_no_pdf": 92,
+   "gabarito_origem": "lista no fim da parte 4"
+  },
+  {
+   "numero": 10,
+   "tipo": "multipla",
+   "serie": null,
+   "texto_base": null,
+   "enunciado": "Qual das unidades a seguir é utilizada para medir o volume no SI?",
+   "blocos": [
+    {
+     "tipo": "texto",
+     "texto": "Qual das unidades a seguir é utilizada para medir o volume no SI?"
+    }
+   ],
+   "alternativas": {
+    "A": "Hectare",
+    "B": "Kilograma",
+    "C": "Litro",
+    "D": "Metro",
+    "E": "Miligrama"
+   },
+   "gabarito": "C",
+   "habilidade": null,
+   "objeto": "Matéria, massa e volume",
+   "origem": null,
+   "numero_no_pdf": "10",
+   "pagina_no_pdf": 92,
+   "gabarito_origem": "lista no fim da parte 4"
+  },
+  {
+   "numero": 11,
+   "tipo": "multipla",
+   "serie": null,
+   "texto_base": null,
+   "enunciado": "Qual é a função dos prótons no núcleo do átomo?",
+   "blocos": [
+    {
+     "tipo": "texto",
+     "texto": "Qual é a função dos prótons no núcleo do átomo?"
+    }
+   ],
+   "alternativas": {
+    "A": "Determinar a carga elétrica do átomo.",
+    "B": "Determinar o número de massa do átomo.",
+    "C": "Determinar o número atômico do átomo.",
+    "D": "Determinar o número de nêutrons do átomo."
+   },
+   "gabarito": null,
+   "habilidade": null,
+   "objeto": "Matéria, massa e volume",
+   "origem": null,
+   "numero_no_pdf": "11",
+   "pagina_no_pdf": 92,
+   "gabarito_origem": null
+  },
+  {
+   "numero": 12,
+   "tipo": "multipla",
+   "serie": null,
+   "texto_base": null,
+   "enunciado": "Qual é a mudança de estado físico que ocorre quando uma substância líquida passa diretamente para o estado sólido?",
+   "blocos": [
+    {
+     "tipo": "texto",
+     "texto": "Qual é a mudança de estado físico que ocorre quando uma substância líquida passa diretamente para o estado sólido?"
+    }
+   ],
+   "alternativas": {
+    "A": "Fusão",
+    "B": "Vaporização",
+    "C": "Solidificação",
+    "D": "Sublimação"
+   },
+   "gabarito": null,
+   "habilidade": null,
+   "objeto": "Matéria, massa e volume",
+   "origem": null,
+   "numero_no_pdf": "12",
+   "pagina_no_pdf": 92,
+   "gabarito_origem": null
+  },
+  {
+   "numero": 13,
+   "tipo": "multipla",
+   "serie": null,
+   "texto_base": null,
+   "enunciado": "Qual é a mudança de estado físico que ocorre quando um gás passa diretamente para o estado sólido?",
+   "blocos": [
+    {
+     "tipo": "texto",
+     "texto": "Qual é a mudança de estado físico que ocorre quando um gás passa diretamente para o estado sólido?"
+    }
+   ],
+   "alternativas": {
+    "A": "Fusão",
+    "B": "Vaporização",
+    "C": "Solidificação",
+    "D": "Sublimação"
+   },
+   "gabarito": null,
+   "habilidade": null,
+   "objeto": "Matéria, massa e volume",
+   "origem": null,
+   "numero_no_pdf": "13",
+   "pagina_no_pdf": 92,
+   "gabarito_origem": null
+  },
+  {
+   "numero": 14,
+   "tipo": "multipla",
+   "serie": null,
+   "texto_base": null,
+   "enunciado": "Qual é a unidade de medida da massa no Sistema Internacional de Unidades (SI)?",
+   "blocos": [
+    {
+     "tipo": "texto",
+     "texto": "Qual é a unidade de medida da massa no Sistema Internacional de Unidades (SI)?"
+    }
+   ],
+   "alternativas": {
+    "A": "Ampère",
+    "B": "Kelvin",
+    "C": "Metro",
+    "D": "Quilograma",
+    "E": "Segundo"
+   },
+   "gabarito": "D",
+   "habilidade": null,
+   "objeto": "Matéria, massa e volume",
+   "origem": null,
+   "numero_no_pdf": "14",
+   "pagina_no_pdf": 93,
+   "gabarito_origem": "lista no fim da parte 4"
+  },
+  {
+   "numero": 15,
+   "tipo": "multipla",
+   "serie": null,
+   "texto_base": null,
+   "enunciado": "Qual é o volume de uma caixa de formato paralelepípedo com dimensões de 2 cm, 3 cm e 4 cm?",
+   "blocos": [
+    {
+     "tipo": "texto",
+     "texto": "Qual é o volume de uma caixa de formato paralelepípedo com dimensões de 2 cm, 3 cm e 4 cm?"
+    }
+   ],
+   "alternativas": {
+    "A": "12 cm³",
+    "B": "24 cm³",
+    "C": "48 cm³",
+    "D": "60 cm³",
+    "E": "8 cm³"
+   },
+   "gabarito": "B",
+   "habilidade": null,
+   "objeto": "Matéria, massa e volume",
+   "origem": null,
+   "numero_no_pdf": "15",
+   "pagina_no_pdf": 93,
+   "gabarito_origem": "lista no fim da parte 4"
+  },
+  {
+   "numero": 16,
+   "tipo": "aberta",
+   "serie": null,
+   "texto_base": null,
+   "enunciado": "Suponha que a professora lhe entregue dois objetos, e pede para você testar hipótese de que ambos os objetos possuem a mesma massa. Explique como você faria para completar realizar tal atividade.",
+   "blocos": [
+    {
+     "tipo": "texto",
+     "texto": "Suponha que a professora lhe entregue dois objetos, e pede para você testar hipótese de que ambos os objetos possuem a mesma massa. Explique como você faria para completar realizar tal atividade."
+    }
+   ],
+   "alternativas": {},
+   "gabarito": null,
+   "habilidade": null,
+   "objeto": "Matéria, massa e volume",
+   "origem": null,
+   "numero_no_pdf": "16",
+   "pagina_no_pdf": 93,
+   "gabarito_origem": null
+  },
+  {
+   "numero": 17,
+   "tipo": "aberta",
+   "serie": null,
+   "texto_base": null,
+   "enunciado": "Um aluno tem uma caixa com formato retangular de 10 cm de comprimento, 5 cm de largura e 3 cm de altura. Como ele pode calcular o volume dessa caixa? Explique todo o processo.",
+   "blocos": [
+    {
+     "tipo": "texto",
+     "texto": "Um aluno tem uma caixa com formato retangular de 10 cm de comprimento, 5 cm de largura e 3 cm de altura. Como ele pode calcular o volume dessa caixa? Explique todo o processo."
+    }
+   ],
+   "alternativas": {},
+   "gabarito": null,
+   "habilidade": null,
+   "objeto": "Matéria, massa e volume",
+   "origem": null,
+   "numero_no_pdf": "17",
+   "pagina_no_pdf": 93,
+   "gabarito_origem": null
+  },
+  {
+   "numero": 18,
+   "tipo": "aberta",
+   "serie": null,
+   "texto_base": null,
+   "enunciado": "Uma garrafa tem 2 litros de água. Qual é a quantidade de mililitros de água que ela contém? Explique como você chegou a essa resposta.",
+   "blocos": [
+    {
+     "tipo": "texto",
+     "texto": "Uma garrafa tem 2 litros de água. Qual é a quantidade de mililitros de água que ela contém? Explique como você chegou a essa resposta."
+    }
+   ],
+   "alternativas": {},
+   "gabarito": null,
+   "habilidade": null,
+   "objeto": "Matéria, massa e volume",
+   "origem": null,
+   "numero_no_pdf": "18",
+   "pagina_no_pdf": 93,
+   "gabarito_origem": null
+  },
+  {
+   "numero": 19,
+   "tipo": "multipla",
+   "serie": null,
+   "texto_base": null,
+   "enunciado": "Uma piscina tem formato retangular e mede 6 m de comprimento, 4 m de largura e 1,5 m de profundidade. Qual é o volume de água que a piscina pode armazenar?",
+   "blocos": [
+    {
+     "tipo": "texto",
+     "texto": "Uma piscina tem formato retangular e mede 6 m de comprimento, 4 m de largura e 1,5 m de profundidade. Qual é o volume de água que a piscina pode armazenar?"
+    }
+   ],
+   "alternativas": {
+    "A": "18 m³",
+    "B": "24 m³",
+    "C": "36 m³",
+    "D": "48 m³",
+    "E": "72 m³"
+   },
+   "gabarito": "C",
+   "habilidade": null,
+   "objeto": "Matéria, massa e volume",
+   "origem": null,
+   "numero_no_pdf": "19",
+   "pagina_no_pdf": 93,
+   "gabarito_origem": "lista no fim da parte 4"
+  },
+  {
+   "numero": 20,
+   "tipo": "aberta",
+   "serie": null,
+   "texto_base": null,
+   "enunciado": "Uma sala de aula tem o formato de um cubo de 5 metros de aresta. Qual é o volume dessa sala em metros cúbicos? Explique como você chegou a essa resposta.",
+   "blocos": [
+    {
+     "tipo": "texto",
+     "texto": "Uma sala de aula tem o formato de um cubo de 5 metros de aresta. Qual é o volume dessa sala em metros cúbicos? Explique como você chegou a essa resposta."
+    }
+   ],
+   "alternativas": {},
+   "gabarito": null,
+   "habilidade": null,
+   "objeto": "Matéria, massa e volume",
+   "origem": null,
+   "numero_no_pdf": "20",
+   "pagina_no_pdf": 93,
+   "gabarito_origem": null
+  },
+  {
+   "numero": 21,
+   "tipo": "multipla",
+   "serie": null,
+   "texto_base": null,
+   "enunciado": "“Em um planeta diferente da Terra, onde a força gravitacional é menor, um objeto de 5 kg terá o mesmo peso que um objeto de massa 2 kg na Terra.” A frase, apesar de estranha, apresenta conceitos corretos, pois:",
+   "blocos": [
+    {
+     "tipo": "texto",
+     "texto": "“Em um planeta diferente da Terra, onde a força gravitacional é menor, um objeto de 5 kg terá o mesmo peso que um objeto de massa 2 kg na Terra.” A frase, apesar de estranha, apresenta conceitos corretos, pois:"
+    }
+   ],
+   "alternativas": {
+    "A": "a massa de 5 Kg é igual à massa de 2 Kg",
+    "B": "a massa de um mesmo objeto varia de planeta para planeta.",
+    "C": "a medida em kg não faz parte do Sistema Internacional de medidas (SI).",
+    "D": "o kg é uma medida de massa, e não de peso.",
+    "E": "o planeta em questão é mais distante do sol que a Terra."
+   },
+   "gabarito": "D",
+   "habilidade": null,
+   "objeto": "Matéria, massa e volume",
+   "origem": null,
+   "numero_no_pdf": "21",
+   "pagina_no_pdf": 93,
+   "gabarito_origem": "lista no fim da parte 4"
+  }
+ ]
+}

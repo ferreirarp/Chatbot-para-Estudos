@@ -18110,10 +18110,11 @@
         "C": "data/enem/2011/img/blocos/reaplicacao_D2_CD6_Q153_altC_ed1.png",
         "D": "data/enem/2011/img/blocos/reaplicacao_D2_CD6_Q153_altD_ed1.png",
         "E": "data/enem/2011/img/blocos/reaplicacao_D2_CD6_Q153_altE_ed1.png"
-      }
+      },
+      "gabarito": "D"
     },
-    "atualizado": "2026-12-18",
-    "nota": "Linha com a fórmula A = Q × (12 + 3T/8) salva como figura; passada para texto. As 5 alternativas (gráficos) estavam numa figura só no enunciado, junto com o logotipo do ENEM; cada gráfico recortado como imagem da sua alternativa."
+    "atualizado": "2026-12-31",
+    "nota": "Linha com a fórmula A = Q × (12 + 3T/8) salva como figura; passada para texto. As 5 alternativas (gráficos) estavam numa figura só no enunciado, junto com o logotipo do ENEM; cada gráfico recortado como imagem da sua alternativa. | Gabarito trocado de A (oficial, dos microdados) para D por decisão da Roberta (31/12/2026, pedido 13 da sessão de fichas): com Q = 1, A = 12 + 3T/8 é uma reta que passa por (0, 12) e (8, 15), e só o gráfico D mostra isso; o da A é uma curva que chega a 24. Os gráficos estão na ordem da prova. O INEP descartou o item da nota. A ficha deve explicar a divergência."
   },
   "2011-reaplicacao-D2-CD6-Q162": {
     "campos": {

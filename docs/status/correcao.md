@@ -85,7 +85,7 @@ com "_sublinhar_"/"*grifar*" literais da 2016 2ª apl. D2 Q121 no pedido do subs
    gabarito desta prova; vale conferir o script que leu o gabarito e a tabela de habilidades/TRI.
    Aplicar em `edicoes.json`: Q179 gabarito E -> **D**; Q180 gabarito D -> **E**. Habilidade/TRI: como nos pedidos 8 a 10,
    conferir e perguntar à Roberta antes de mudar. Ao aplicar, marcar "pronto" aqui.
-12. Pedido da sessão de fichas (27/12; Roberta escolheu pedir à correção): 2011 2ª apl. D1 **Q20**
+12. **PRONTO (31/12): gabarito C mantido por decisão da Roberta (31/12); ver Registro, 31/12. A ficha já pode ser feita, com a ressalva.** Pedido da sessão de fichas (27/12; Roberta escolheu pedir à correção): 2011 2ª apl. D1 **Q20**
    (`2011-reaplicacao-D1-CD3-Q020`, luditas em Nottingham, 1811; texto de E. P. Thompson). Banco = gabarito oficial: **C**
    ("conquista de direitos trabalhistas pela atuação combativa dos sindicatos"); Descomplica e Plataforma Assaad dão C
    (visto só em resumo do WebSearch, 27/12). Dúvida: o texto descreve amotinados destruindo armações de malha, o que é a
@@ -94,7 +94,7 @@ com "_sublinhar_"/"*grifar*" literais da 2016 2ª apl. D2 Q121 no pedido do subs
    1824; conhecimento geral, conferir). Não é par trocado: Q19 (A) e Q21 não mostram sinal de troca. Pedido: conferir o
    gabarito no PDF/gabarito do INEP (caderno 3) e se o item foi anulado ou descartado; depois a Roberta decide (manter C,
    trocar para D, como na Q163 de 2011 D2, ou outra saída). Ao decidir, marcar "pronto" aqui; a ficha da Q20 só depois.
-13. Pedido da sessão de fichas (31/12): 2011 2ª apl. D2 **Q153** (`2011-reaplicacao-D2-CD6-Q153`, "O equilíbrio na
+13. **PRONTO (31/12): gabarito trocado de A para D por decisão da Roberta (31/12); ver Registro, 31/12. A ficha já pode ser feita.** Pedido da sessão de fichas (31/12): 2011 2ª apl. D2 **Q153** (`2011-reaplicacao-D2-CD6-Q153`, "O equilíbrio na
    conta dos saltos", A = Q × (12 + 3T/8) com Q = 1). Banco = **A** (fonte: microdados). Mas a função é do 1º grau: o
    gráfico é uma reta que passa por (0, 12) e (8, 15), que é a imagem `reaplicacao_D2_CD6_Q153_altD_ed1.png` (**D**); a
    imagem da A é uma curva que chega a 24 em T = 8. O Descomplica (página aberta em 31/12) dá **D** e chama de "gabarito
@@ -465,3 +465,16 @@ Sugestão à redação (não bloqueia): 2001, `descricao` do texto 1 — "pousa 
   a mais para Q157/Q158: só 2 de 84 candidatos marcaram D na Q157, o que combina com o item mais difícil do par. No
   banco regerado, a troca só muda essas oito. Verificador: 586 antes e depois. **Fichas:** usar a habilidade do banco; o aviso da
   regra 10 vai pedir a antiga nas oito, porque `comentarios.py` lê `data/enem/oficial/` (anotado em `problemas-front-back.md`).
+- 31/12: **pedido 13, 2011 2ª apl. D2 Q153: gabarito A (oficial) -> D em `edicoes.json`, com o sim da Roberta.** Os 5 gráficos
+  estão na ordem da prova (imagem da página do caderno 6 cinza guardada no projeto). A = 12 + 3T/8 é reta por (0, 12) e
+  (8, 15): só a D. O INEP descartou o item da nota (a TRI não convergiu), como na Q163. O PDF não traz gabarito e a página do INEP
+  não lista gabarito da 2ª aplicação; o arquivo de microdados não foi reaberto nesta conferência. Habilidade (H15) mantida.
+  No `banco_questoes.js` só mudou a letra da Q153, igual ao que o `gerar_banco.py` produz; as fichas feitas desde 27/12 ainda não
+  estão nesse arquivo e entram quando ele for gerado de novo.
+- 31/12: **pedido 12, 2011 2ª apl. D1 Q20: gabarito C mantido, por decisão da Roberta. Nada muda no banco.** Caderno 3 branco, 2ª
+  aplicação; alternativas na mesma ordem da prova (texto do PDF lido em resumo, sem ver a imagem da página). O PDF não traz gabarito
+  e o arquivo de microdados não foi reaberto; Descomplica e Plataforma Assaad, páginas abertas em 31/12, dão C. O item não foi
+  descartado da nota (ao contrário da Q153 e da Q163), e a dúvida é de interpretação, não de conta.
+  **Ressalva para a ficha:** explicar por que a D parece a resposta (o texto descreve a quebra de máquinas) e que a C só se sustenta
+  lendo "principal consequência" como o ganho duradouro da luta operária; dizer ao professor que os sindicatos foram proibidos
+  na Inglaterra até 1824 (Combination Acts), o que enfraquece a C para "as primeiras décadas do século XIX".
