@@ -132,3 +132,11 @@ def prof(k, objetivo, facilita, dificulta, argumento="", extra=""):
     """Monta a análise do professor (sem nível de dificuldade). extra: observação sobre fontes."""
     return (f"**Objetivo:** {objetivo}\n\n**O que facilita:** {facilita}\n\n**O que dificulta:** {dificulta}"
             + nota(k) + (f"\n\n{extra}" if extra else "") + inep(k) + hab(k, argumento))
+
+
+def topico(area, prefixo):
+    """Nome completo de um tópico de data/enem/taxonomia.json, achado pelo começo do nome (evita nome digitado errado)."""
+    t = json.loads((RAIZ / "data/enem/taxonomia.json").read_text(encoding="utf-8"))
+    achados = [x["nome"] for c in t["areas"][area]["conteudos"] for x in c["topicos"] if x["nome"].startswith(prefixo)]
+    assert len(achados) == 1, f"tópico ambíguo ou inexistente: {prefixo} -> {achados}"
+    return achados[0]

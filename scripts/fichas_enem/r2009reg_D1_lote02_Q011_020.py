@@ -1,0 +1,233 @@
+#!/usr/bin/env python3
+"""ENEM 2009, aplicação regular, 1º dia (caderno 1, azul): fichas das questões 11 a 20 (Ciências da Natureza)."""
+from base import cl, mc, salvar
+from r2009reg_D1_comum import BIO, FIS, PROVA, QUI, fontes, prof, recs, recsp, registrar, topico
+
+# Firecrawl sem créditos em 31/12/2026: endereços das páginas do Descomplica vistos no WebSearch (31/12; 2 buscas deste
+# lote e as do lote 1), não no índice aberto. A letra apareceu só em resumo automático (Q12 A; na Q17 o resumo fala em
+# "80 m", diferente do gabarito E; conferir na página quando o firecrawl voltar), não no texto da página aberta; por isso
+# todas ficam com sem_letra=True e a resposta foi refeita por dois caminhos. Q18: nenhuma página individual apareceu.
+for _k, _f in (("11", "para-que-todos-os-orgaos-corpo-humano-funcionem-em-boas-condicoes-e-necessario/"),
+               ("12", "saboes-sao-sais-de-acidos-carboxilicos-de-cadeia-longa-utilizados/"),
+               ("13", "a-abertura-e-a-pavimentacao-de-rodovias-em-zonas-rurais-e-regioes-afastadas-dos-centros-urbanos/"),
+               ("14", "eficiencia-de-um-processo-de-conversao-de-energia-e-definida-como-razao-entre-producao/"),
+               ("15", "para-que-apresente-condutividade-eletrica-adequada-muitas-aplicacoes/"),
+               ("16", "figura-seguinte-representa-um-modelo-de-transmissao-da-informacao-genetica/"),
+               ("17", "o-brasil-pode-se-transformar-no-primeiro-pais-das-americas-entrar-no-seleto-grupo-das-nacoes/"),
+               ("19", "instalacao-eletrica-de-uma-casa-envolve-varias-etapas-desde-alocacao-dos-dispositivos/"),
+               ("20", "o-esquema-mostra-um-diagrama-de-bloco-de-uma-estacao-geradora-de-eletricidade-abastecida/")):
+    registrar(_k, _f, sem_letra=True)
+
+ECO = "Ecologia e ciências ambientais"
+MOL = "Moléculas, células e tecidos"
+IDENT = "Identidade dos seres vivos"
+QAMB = "Relações da Química com as Tecnologias, a Sociedade e o Meio Ambiente"
+QENER = "Transformações Químicas e Energia"
+QCAR = "Compostos de Carbono"
+QEQ = "Transformação Química e Equilíbrio"
+MOV = "O movimento, o equilíbrio e a descoberta de leis físicas"
+ENER = "Energia, trabalho e potência"
+ELE = "Fenômenos Elétricos e Magnéticos"
+CALOR = "O calor e os fenômenos térmicos"
+SEM_CONTA = "Não identificamos a conta que leva a esse valor com os dados do enunciado."
+
+
+def T(prefixo):
+    return topico("CN", prefixo)
+
+
+F = {
+    "11": mc(
+        "Para que os órgãos do corpo humano funcionem bem, a temperatura do corpo precisa ficar entre 36 °C e 37 °C. Em dias muito quentes ou durante exercícios intensos, vários mecanismos fisiológicos são acionados para manter essa faixa.\n\nA pergunta: qual sistema é o principal responsável pela manutenção da temperatura corporal humana?",
+        "O controle da temperatura é feito pelo **sistema nervoso**: o hipotálamo, uma região do encéfalo, percebe o aumento da temperatura e comanda as respostas do corpo.\n\nUma delas é a **sudorese** (produção de suor). O suor evapora na pele e, ao evaporar, **retira calor do corpo**. Resposta **C**.",
+        {"A": "O sistema digestório quebra os alimentos, mas não regula a temperatura do corpo.",
+         "B": "O sistema imunológico defende o corpo contra agentes estranhos; não controla a condução de calor pelo sangue.",
+         "D": "Os hormônios sexuais podem causar ondas de calor na menopausa, mas o sistema reprodutor não é o responsável pelo controle da temperatura.",
+         "E": "Anticorpos são produzidos pelo sistema imunológico, e não pelo endócrino."},
+        "Pense no que acontece com você num dia muito quente. Quem comanda essa reação do corpo?",
+        recs("11"),
+        [cl(BIO, IDENT, T("Embriologia"), "Controle da temperatura corporal"),
+         cl(FIS, CALOR, T("Transferência de calor"), "Evaporação do suor e perda de calor")],
+        prof("11",
+             "identificar o sistema nervoso como responsável pelo controle da temperatura corporal e a sudorese como mecanismo.",
+             "a sudorese é uma experiência conhecida por todos os alunos.",
+             "B e E associam sistemas a funções erradas, o que exige conhecer o papel de cada sistema."),
+        "Peça que os alunos meçam a temperatura de um termômetro com o bulbo envolto em algodão seco e, depois, em algodão molhado, e expliquem a diferença com a evaporação.",
+        "Durante ondas de calor, os serviços de saúde recomendam beber água com frequência, porque o corpo perde muita água pelo suor.",
+        recsp("11"),
+        fontes("11")),
+    "12": mc(
+        "Sabões são sais de ácidos carboxílicos de cadeia longa que ajudam a remover óleos e gorduras na lavagem. Em solução, o ânion do sabão pode reagir com a água e formar o ácido carboxílico correspondente. Para o estearato de sódio: CH₃(CH₂)₁₆COO⁻ + H₂O ⇌ CH₃(CH₂)₁₆COOH + OH⁻. Como o ácido formado é pouco solúvel em água e menos eficiente na remoção de gorduras, o pH deve ser controlado para evitar que o equilíbrio se desloque para a direita.\n\nA pergunta: com base no texto, em que condição os sabões atuam melhor?",
+        "No equilíbrio, o lado direito tem **OH⁻**, o íon que deixa o meio **básico**.\n\nSe o meio já tem muito OH⁻ (pH básico), o equilíbrio é deslocado para a **esquerda**, e o sabão continua na forma de ânion, que remove gordura. Se o meio for ácido, o H⁺ consome o OH⁻, e o equilíbrio vai para a direita, formando o ácido pouco eficiente.\n\nPor isso, os sabões são **mais eficientes em pH básico**. Resposta **A**.",
+        {"B": "Em pH ácido, o H⁺ consome o OH⁻, e o equilíbrio se desloca para a direita, formando o ácido carboxílico, menos eficiente.",
+         "C": "Em pH neutro não há excesso de OH⁻ para segurar o equilíbrio do lado do ânion; o meio básico é melhor.",
+         "D": "O texto diz que o pH precisa ser controlado; logo, a eficiência depende do pH.",
+         "E": "Os dois casos (ácido e neutro) favorecem mais a formação do ácido do que o meio básico."},
+        "Veja qual íon aparece do lado direito da equação. Aumentar esse íon empurra o equilíbrio para que lado?",
+        recs("12"),
+        [cl(QUI, QEQ, T("Fatores que alteram o sistema"), "Deslocamento do equilíbrio pelo pH"),
+         cl(QUI, QCAR, T("Óleos e gorduras"), "Sabões e remoção de gorduras")],
+        prof("12",
+             "aplicar o princípio de Le Chatelier para descobrir o pH em que o sabão permanece na forma eficiente.",
+             "a equação mostra claramente o OH⁻ entre os produtos.",
+             "o aluno precisa relacionar OH⁻ a meio básico e prever o deslocamento do equilíbrio."),
+        "Peça que os alunos testem a espuma de um pouco de sabão em água pura, em água com vinagre e em água com bicarbonato de sódio, e relacionem o resultado com o pH.",
+        "Detergentes sintéticos substituíram o sabão em muitas lavagens porque continuam eficientes também em água dura e em meio menos básico.",
+        recsp("12"),
+        fontes("12")),
+    "13": mc(
+        "Texto da *Scientific American Brasil* (2008): abrir e pavimentar rodovias em zonas rurais e regiões afastadas melhora o acesso e a integração das comunidades isoladas. Mas pode causar impactos: fragmentação de habitats, prejuízo ao fluxo gênico e às interações entre espécies, alteração do fluxo de rios, entrada de espécies exóticas e mais pressão humana sobre os ecossistemas nativos.\n\nA pergunta: o que seria razoável para conciliar o progresso social e a conservação do meio ambiente?",
+        "O comando pede para **conciliar** os dois interesses, e não escolher um deles.\n\nA alternativa D permite a rodovia, mas só **se a necessidade for comprovada** e depois de **estudos** que mostrem como **contornar ou compensar os impactos ambientais**. Assim, atende às populações e protege o ambiente. Resposta **D**.",
+        {"A": "Impedir as rodovias ignora o lado social, e afirmar que as populações rurais não precisam das tecnologias urbanas é uma generalização injusta.",
+         "B": "Forçar a migração para as cidades não concilia os interesses: tira as pessoas do lugar em vez de integrá-las.",
+         "C": "Decidir só pelo retorno financeiro deixa de lado tanto as populações das outras áreas quanto o ambiente.",
+         "E": "Os impactos descritos (fragmentação de habitats, espécies exóticas) não são temporários nem facilmente revertidos."},
+        "O comando pede para conciliar dois interesses. Qual alternativa atende aos dois ao mesmo tempo?",
+        recs("13"),
+        [cl(BIO, ECO, T("Conservação da biodiversidade"), "Fragmentação de habitats por rodovias"),
+         cl(BIO, ECO, T("Noções de legislação ambiental"), "Estudos de impacto ambiental")],
+        prof("13",
+             "avaliar uma proposta que concilie o desenvolvimento social e a conservação ambiental.",
+             "as alternativas erradas privilegiam um só dos lados de modo explícito.",
+             "E traz uma afirmação técnica (recuperação de áreas degradadas) que pode parecer razoável a quem não leu os impactos do texto."),
+        "Peça que os alunos simulem uma audiência pública sobre uma estrada, com grupos representando a comunidade, os ambientalistas e o governo.",
+        "No Brasil, obras de grande impacto ambiental, como rodovias, dependem de Estudo de Impacto Ambiental e do respectivo relatório (EIA/Rima), previstos na Resolução Conama 1, de 1986.",
+        recsp("13"),
+        fontes("13")),
+    "14": mc(
+        "A eficiência de um processo de conversão de energia é a razão entre a energia útil produzida e a energia que entra. Quando o processo tem várias etapas, a eficiência geral é o produto das eficiências de cada etapa; a energia que não vira trabalho útil se perde, por exemplo como calor. A figura mostra uma usina (eficiência 0,35), as linhas de transmissão (0,90) e a lâmpada que produz luz (0,05); a eficiência geral é 0,35 × 0,90 × 0,05 = 0,016, ou 1,6%.\n\nA pergunta: qual proposta resulta em maior aumento da eficiência geral do processo?",
+        "Para aumentar a eficiência geral, é preciso aumentar a eficiência de alguma etapa.\n\nA alternativa E melhora **duas etapas**:\n- **cabos melhores condutores** perdem menos energia na transmissão;\n- **lâmpadas fluorescentes** transformam em luz uma parte maior da energia que as incandescentes, cuja eficiência é de só 0,05.\n\nResposta **E**.",
+        {"A": "Queimar mais combustível aumenta a energia que entra e a que sai, mas não muda a razão entre elas: a eficiência continua igual.",
+         "B": "As lâmpadas incandescentes produzem muito calor e pouca luz; é por isso que a eficiência delas é baixa.",
+         "C": "Ligar menos aparelhos economiza energia, mas não muda a eficiência de nenhuma etapa.",
+         "D": "Cabos mais finos têm maior resistência elétrica e perdem mais energia como calor; a eficiência da transmissão cai."},
+        "Eficiência é a fração da energia que vira algo útil. Qual proposta melhora essa fração em alguma etapa?",
+        recs("14"),
+        [cl(FIS, ENER, T("Conceituação de trabalho"), "Eficiência de conversão de energia"),
+         cl(FIS, ELE, T("Resistência elétrica"), "Perdas na transmissão")],
+        prof("14",
+             "distinguir economia de energia de aumento de eficiência e identificar como melhorar as etapas do processo.",
+             "a figura mostra a eficiência de cada etapa e a conta da eficiência geral.",
+             "C confunde economizar energia com aumentar a eficiência; A confunde quantidade de energia com fração aproveitada."),
+        "Peça que os alunos recalculem a eficiência geral da figura trocando a eficiência da lâmpada por 0,20 e comparem com os 1,6% originais.",
+        "As lâmpadas de LED, ainda mais eficientes que as fluorescentes, se tornaram comuns nas casas brasileiras.",
+        recsp("14"),
+        fontes("14")),
+    "15": mc(
+        "Para ter boa condutividade elétrica, o cobre bruto é purificado por eletrólise: o cobre impuro é o ânodo, imerso numa solução de CuSO₄. O cobre do ânodo é oxidado, e íons Cu²⁺ se depositam puros no cátodo. Das impurezas metálicas, algumas são oxidadas e passam para a solução; outras se soltam do ânodo e se sedimentam abaixo dele. Uma série lista os metais em ordem crescente de força redutora: ouro, platina, prata, cobre, chumbo, níquel e zinco.\n\nA pergunta: quais impurezas se sedimentam abaixo do ânodo?",
+        "Força redutora é a tendência de um metal **perder elétrons** (oxidar). No ânodo, o cobre é oxidado.\n\n- Os metais **com força redutora maior que a do cobre** (chumbo, níquel e zinco) também se oxidam e passam para a solução como íons.\n- Os metais **com força redutora menor que a do cobre** (ouro, platina e prata) não se oxidam: soltam-se do ânodo e **se sedimentam**.\n\nResposta **B**.",
+        {"A": "Inclui Zn, Ni e Pb, que se oxidam com mais facilidade que o cobre e passam para a solução.",
+         "C": "Zn, Ni e Pb são justamente os metais que se oxidam e vão para a solução.",
+         "D": "O ouro sedimenta, mas o zinco é o metal de maior força redutora da série e passa para a solução.",
+         "E": "A prata sedimenta, mas o chumbo tem força redutora maior que a do cobre e passa para a solução."},
+        "Compare cada metal com o cobre na série. Quem tem força redutora maior que a do cobre vai para a solução; e os outros?",
+        recs("15"),
+        [cl(QUI, QENER, T("Eletrólise"), "Refino eletrolítico do cobre"),
+         cl(QUI, QAMB, T("Mineração"), "Purificação de metais")],
+        prof("15",
+             "usar a série de força redutora para prever quais metais se oxidam e quais sedimentam na eletrólise do cobre.",
+             "a série está desenhada e o cobre aparece no meio dela, separando os dois grupos.",
+             "o aluno precisa ligar força redutora a facilidade de oxidação e comparar cada metal com o cobre."),
+        "Peça que os alunos coloquem um prego de ferro numa solução de sulfato de cobre e expliquem, com a ideia de força redutora, o depósito avermelhado que aparece.",
+        "Os fios elétricos usam cobre de alta pureza, obtido justamente por refino eletrolítico.",
+        recsp("15"),
+        fontes("15")),
+    "16": mc(
+        "A figura representa a transmissão da informação genética: o DNA se replica; uma seta de duas pontas liga o DNA ao RNA (transcrição); e do RNA saem três setas de tradução, que levam a três proteínas diferentes, a, b e c.\n\nA pergunta: o que se conclui a partir do modelo?",
+        "Na figura, **um mesmo RNA** dá origem a **três proteínas diferentes** (a, b e c).\n\nLogo, é possível obter **diferentes variantes proteicas a partir de um mesmo produto de transcrição**. Isso acontece, por exemplo, quando o RNA é processado de formas diferentes antes da tradução. Resposta **D**.",
+        {"A": "O RNA também participa da produção das proteínas, como mostra a figura.",
+         "B": "A seta entre DNA e RNA tem duas pontas: o modelo mostra fluxo nos dois sentidos.",
+         "C": "Na transcrição, a fonte de informação é o DNA, e não as proteínas.",
+         "E": "O modelo não mostra a forma das moléculas."},
+        "Olhe para a direita da figura: quantas proteínas saem de um único RNA?",
+        recs("16"),
+        [cl(BIO, MOL, T("Codificação da informação genética"), "Transcrição e tradução"),
+         cl(BIO, MOL, T("Síntese proteica"), "Várias proteínas a partir de um RNA")],
+        prof("16",
+             "interpretar um modelo esquemático do fluxo da informação genética.",
+             "a resposta pode ser lida diretamente da figura.",
+             "B exige observar que a seta da transcrição tem duas pontas."),
+        "Peça que os alunos refaçam o esquema e escrevam, ao lado de cada seta, o nome do processo e a molécula produzida.",
+        "Um mesmo gene humano pode originar várias proteínas pelo processamento alternativo do RNA, o que ajuda a explicar a variedade de proteínas do corpo.",
+        recsp("16"),
+        fontes("16")),
+    "17": mc(
+        "Notícia de *O Globo* (2009): o trem-bala Rio-São Paulo ligaria os 403 km entre a Central do Brasil e a Estação da Luz em 1 hora e 25 minutos. Por causa da alta velocidade, é preciso dimensionar as curvas: uma aceleração lateral confortável e segura seria de 0,1 g, com g = 10 m/s², e a velocidade do trem é constante em todo o percurso.\n\nA pergunta: qual deve ser, aproximadamente, o raio de curvatura mínimo das curvas?",
+        "**Velocidade:** 1 h 25 min = 85 min = 5 100 s. Então v = 403 000 m ÷ 5 100 s ≈ **79 m/s**, cerca de **80 m/s**.\n\n**Aceleração lateral** (centrípeta): a = 0,1 × 10 = **1 m/s²**.\n\nNa curva, a = v² ÷ R, então R = v² ÷ a = 80² ÷ 1 = **6 400 m**. Resposta **E**.",
+        {"A": "80 é a velocidade do trem em m/s, e não o raio da curva.",
+         "B": SEM_CONTA,
+         "C": SEM_CONTA,
+         "D": SEM_CONTA},
+        "Calcule a velocidade em m/s. Depois use a aceleração centrípeta: a = v²/R.",
+        recs("17"),
+        [cl(FIS, MOV, T("Noção de força centrípeta"), "Aceleração centrípeta em curvas"),
+         cl(FIS, MOV, T("Grandezas fundamentais da mecânica"), "Velocidade média")],
+        prof("17",
+             "calcular a velocidade do trem e usar a aceleração centrípeta para obter o raio mínimo da curva.",
+             "o enunciado dá a distância, o tempo e a aceleração máxima.",
+             "converter 1 h 25 min em segundos e lembrar que a = v²/R são dois passos em que o aluno costuma errar."),
+        "Peça que os alunos calculem o raio mínimo da curva para um carro a 20 m/s com a mesma aceleração lateral e comparem com o do trem.",
+        "Os trens de alta velocidade Shinkansen, no Japão, funcionam desde 1964.",
+        recsp("17"),
+        fontes("17")),
+    "18": mc(
+        "O manual de um ar-condicionado traz, para cada modelo: capacidade de refrigeração (kW ou BTU/h), potência (W), corrente elétrica no ciclo frio (A), eficiência energética, vazão de ar (m³/h) e frequência (Hz). Um auditório recebe 40 pessoas, cada uma produzindo calor, e quase todo o calor sai pelos aparelhos de ar-condicionado.\n\nA pergunta: quais informações são essenciais para saber quantos e quais aparelhos são necessários para manter o auditório numa temperatura agradável e constante, e para definir a espessura da fiação?",
+        "São duas perguntas:\n- **Quantos e quais aparelhos?** Os aparelhos precisam retirar o calor produzido pelas 40 pessoas. A grandeza que diz quanto calor cada aparelho retira é a **capacidade de refrigeração**.\n- **Que espessura de fio?** O fio precisa suportar a **corrente elétrica** que passa por ele; quanto maior a corrente, mais grosso o fio.\n\nResposta **E**.",
+        {"A": "A vazão diz quanto ar passa pelo aparelho, não quanto calor ele retira; e a potência é o consumo elétrico, não define sozinha o fio.",
+         "B": "A corrente serve para a fiação, mas a vazão de ar não informa quanto calor o aparelho retira.",
+         "C": "A eficiência é a mesma em todos os modelos e não diz quanto calor cada um retira; a potência não é o dado direto para a fiação.",
+         "D": "A capacidade de refrigeração é necessária, mas a frequência é a mesma em todos os modelos e não define a espessura do fio."},
+        "Separe as duas perguntas: o que diz quanto calor o aparelho retira? E o que define a grossura do fio?",
+        recs("18"),
+        [cl(FIS, CALOR, T("Máquinas térmicas"), "Capacidade de refrigeração"),
+         cl(FIS, ELE, T("Relações entre grandezas elétricas"), "Corrente elétrica e espessura dos fios")],
+        prof("18",
+             "selecionar, numa tabela técnica, as grandezas relevantes para dimensionar a refrigeração e a fiação.",
+             "a tabela tem colunas com nomes claros, e duas delas (eficiência e frequência) são iguais em todos os modelos.",
+             "o aluno precisa associar a espessura do fio à corrente, e não à potência, e não confundir vazão de ar com retirada de calor."),
+        "Peça que os alunos leiam a etiqueta de um aparelho elétrico de casa e identifiquem a potência, a tensão e a corrente.",
+        "Os aparelhos de ar-condicionado vendidos no Brasil trazem a Etiqueta Nacional de Conservação de Energia, do Inmetro, que classifica a eficiência.",
+        recsp("18"),
+        fontes("18")),
+    "19": mc(
+        "Uma casa tem os aparelhos: aparelho de som (120 W), chuveiro elétrico (3 000 W), ferro elétrico (500 W), televisor (200 W), geladeira (200 W) e rádio (50 W). A potência das lâmpadas depende da área do cômodo: até 6,0 m², 60 W; de 6,0 a 7,5 m², 100 W (60 W no banheiro); de 7,5 a 10,5 m², 100 W. A planta mostra a cozinha (3 m × 3 m), o banheiro (1,5 m × 2,1 m), o quarto (2,8 m × 3 m) e o corredor (1,5 m de largura), cada um com uma lâmpada.\n\nA pergunta: com todos os aparelhos ligados, qual é a potência total, em watts?",
+        "**Aparelhos:** 120 + 3 000 + 500 + 200 + 200 + 50 = **4 070 W**.\n\n**Lâmpadas** (área de cada cômodo):\n- cozinha: 3 × 3 = 9 m² → 100 W;\n- quarto: 2,8 × 3 = 8,4 m² → 100 W;\n- banheiro: 1,5 × 2,1 = 3,15 m² → 60 W;\n- corredor: 1,5 × (3 − 2,1) = 1,35 m² → 60 W.\n\nLâmpadas: 100 + 100 + 60 + 60 = **320 W**.\n\nTotal: 4 070 + 320 = **4 390 W**. Resposta **D**.",
+        {"A": "É só a soma dos aparelhos (4 070 W), sem as lâmpadas.",
+         "B": SEM_CONTA,
+         "C": SEM_CONTA,
+         "E": "É 4 070 + 400 = 4 470 W: considera as quatro lâmpadas de 100 W, sem ver que o banheiro e o corredor têm menos de 6 m²."},
+        "Some primeiro os aparelhos. Depois calcule a área de cada cômodo e escolha a lâmpada pelo quadro.",
+        recs("19"),
+        [cl(FIS, ELE, T("Potência e consumo"), "Potência total de uma instalação"),
+         cl(FIS, ELE, T("Relações entre grandezas elétricas"), "Dimensionamento de lâmpadas")],
+        prof("19",
+             "somar as potências dos aparelhos e escolher as lâmpadas pela área de cada cômodo.",
+             "as contas são simples e os quadros dão todas as potências.",
+             "o aluno precisa achar a área do corredor pela diferença 3 − 2,1 e lembrar que ele também tem lâmpada."),
+        "Peça que os alunos façam o mesmo cálculo para a planta da própria casa, com os aparelhos que usam todos os dias.",
+        "A conta de luz cobra a energia em quilowatt-hora (kWh): a potência do aparelho, em quilowatts, vezes as horas de uso.",
+        recsp("19"),
+        fontes("19")),
+    "20": mc(
+        "O esquema mostra uma usina que queima combustível fóssil: a caldeira aquece a água, o vapor gira a turbina ligada ao gerador, o vapor é condensado com água fria de um lago e uma bomba devolve a água líquida à caldeira. Os gases da combustão saem quentes pela chaminé.\n\nA pergunta: qual ação poderia resultar em alguma economia de energia sem afetar a capacidade de geração da usina?",
+        "Os gases que saem pela chaminé ainda estão **quentes**: carregam energia que hoje é desperdiçada.\n\nSe esse **calor** for usado para mover **outro gerador**, a usina produz mais eletricidade com o mesmo combustível, sem mexer no funcionamento principal. Resposta **E**.",
+        {"A": "Com menos combustível, a caldeira produz menos vapor, e a usina gera menos eletricidade.",
+         "B": "Com menos água fria no condensador, o vapor não se condensa direito, e o ciclo funciona pior.",
+         "C": "A bomba precisa ter tamanho suficiente para devolver toda a água à caldeira; reduzi-la prejudica o ciclo.",
+         "D": "Se os dutos conduzirem mais calor para o ambiente, a energia se perde antes de chegar à turbina."},
+        "Procure no esquema onde a energia sai da usina sem ser aproveitada.",
+        recs("20"),
+        [cl(FIS, CALOR, T("Máquinas térmicas"), "Usina termelétrica e aproveitamento do calor"),
+         cl(FIS, ENER, T("Conceituação de trabalho"), "Rendimento de uma usina")],
+        prof("20",
+             "identificar, num esquema de usina termelétrica, uma perda de energia que pode ser aproveitada.",
+             "a chaminé com os gases quentes está destacada no esquema.",
+             "A atrai quem confunde economizar combustível com melhorar o rendimento, sem ver que a geração cairia."),
+        "Peça que os alunos marquem no esquema todos os pontos em que a energia se perde como calor e proponham um uso para cada um.",
+        "Usinas de açúcar e etanol queimam o bagaço da cana para produzir vapor e eletricidade, aproveitando um resíduo do próprio processo.",
+        recsp("20"),
+        fontes("20")),
+}
+
+if __name__ == "__main__":
+    salvar(PROVA, F)
