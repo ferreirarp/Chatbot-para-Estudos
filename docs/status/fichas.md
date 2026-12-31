@@ -2,13 +2,26 @@
 
 **Sessão que continua (31/12):** session_01JkFeWkxDFAKnthWvmvVYmY ("ENEM 3c Fichas"), aberta por esta (session_01JkFeWmFqu4RYgQgnNUTC2e) com o lote 3 já aprovado.
 
-**Onde parou (fim de 31/12):** 2016 2ª aplicação D1 Natureza Q46-90 **completa** (bloco abaixo).
+**Onde parou (31/12, noite):** 2020 digital D2 Natureza (Q91-135) em andamento, lote 1 feito (bloco abaixo).
+Antes: 2016 2ª aplicação D1 Natureza Q46-90 **completa**.
 **Próximo (ordem da Roberta, 31/12):** 1) Natureza da 2020 digital (D2, Q91-135); 2) o resto de 2009 (D1 Q51-90 e D2),
 da 2016 2ª aplicação (D1 Q1-45 Humanas e D2 CD7) e da 2020 digital, e a Q148 da 2014 3ª aplicação (gabarito já trocado
 para E). Lote 6 de 2009 (Q51-60) fica para o item 2.
 
 **Antes (31/12):** 2009 regular D1, lotes 1 a 5 feitos (Q1-50, 50 fichas, commits enviados); 2011 2ª aplicação completa
 (D1 Q20 e D2 Q153 aprovadas pela Roberta em 31/12). Lote 6 de 2009 D1 (Q51-60, Humanas; modelo de Humanas no lote 5, com `TH = topico("CH", ...)`), arquivo `scripts/fichas_enem/r2009reg_D1_lote06_Q051_060.py`, só com o sim da Roberta (ela aprova lote a lote).
+
+**2020 digital D2, Natureza Q91-135 (pedido da Roberta, 31/12):**
+- Arquivos: `scripts/fichas_enem/r2020dig_D2_comum.py` (cópia adaptada de `r2016seg_D1_comum.py`) e
+  `r2020dig_D2_loteNN_*.py`; JSON `data/enem/comentarios/2020_digital_D2_CD7.json`. Habilidade do INEP no banco
+  (vem de `data/enem/oficial/2020_digital_D2_CD7.json`); nenhuma questão anulada na Natureza.
+- Descomplica usa a mesma numeração do caderno azul (CD7), conferida pelo texto. Firecrawl sem créditos: WebSearch e
+  `sem_letra=True` em todas (retrabalho quando o Firecrawl voltar).
+- Lote 1 (Q91-100): feito 31/12, as 10 com página. Atualidades (conferir): NBR 14136 (tomadas, 2011); Convenção de
+  Minamata (2013) e garimpo na Amazônia; sonar e ultrassonografia; Aneel e geração distribuída (2012); gene Pax6;
+  carne cultivada e vacinas; PNRS e logística reversa de pilhas; apagão de Quebec (1989); Inmetro e metrologia legal;
+  pupunha e palmito-juçara.
+- Próximo lote exato: lote 2, Q101-110, arquivo `r2020dig_D2_lote02_Q101_110.py`.
 
 **2016 2ª aplicação D1, Natureza Q46-90 (pedido da Roberta, 31/12; **completa**):**
 - Arquivos: `scripts/fichas_enem/r2016seg_D1_comum.py` (cópia adaptada de `r2011rea_D1_comum.py`) e
@@ -37,7 +50,7 @@ para E). Lote 6 de 2009 (Q51-60) fica para o item 2.
   `scripts/fichas_enem/r2011rea_pendentes_D1Q020_D2Q153.py`. Letras do Descomplica conferidas nos dois dias (D1 em 31/12, job
   firecrawl job_f1a66d3b68f269848e11dd61; `sem_letra` retirado dos 9 lotes do D1).
 - Liberadas e ainda **sem fichas**: 2009 regular D2 (90 questões), 2020 digital D1/D2, 2016 segunda (2ª aplicação,
-  cadernos CD2/CD7; D1 Q46-90 feitas em 31/12). 2020 digital D2 tinha 13 questões com defeito de extração (não conferido se já foi consertado).
+  cadernos CD2/CD7; D1 Q46-90 feitas em 31/12). 2020 digital D2: os 13 defeitos de extração foram consertados em 27/12 (`docs/status/correcao.md`).
 - Não liberadas pela correção (não fazer): 2010 (4 cadernos) e 1998-2008.
 
 **2009 regular D1 (caderno 1 azul; Q1-45 Natureza, Q46-90 Humanas):**
