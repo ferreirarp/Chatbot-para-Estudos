@@ -1531,5 +1531,525 @@
    "https://descomplica.com.br/gabarito-enem/questoes/2009/primeiro-dia/e-possivel-com-1-litro-de-gasolina-usando-todo-o-calor-produzido-por-sua-combustao-direta/",
    "https://descomplica.com.br/gabarito-enem/questoes/2009/primeiro-dia"
   ]
+ },
+ "31": {
+  "enunciado": "Os celulares usam duas tecnologias de transmissão no Brasil: TDMA/CDMA, que opera entre 800 MHz e 900 MHz, e GSM, que opera em 1 800 MHz. Considere que a intensidade de transmissão e o nível de recepção são os mesmos nas duas tecnologias.\n\nA pergunta: para obter a mesma cobertura, levando em conta apenas o número de antenas numa região, qual tecnologia o engenheiro deve escolher?",
+  "correta": "As duas tecnologias usam ondas eletromagnéticas, que no ar se propagam praticamente com a mesma velocidade, seja qual for a frequência. Nas condições do enunciado (mesma intensidade de transmissão e mesmo nível de recepção), a intensidade da onda diminui com a distância da antena da mesma forma nas duas tecnologias, porque a energia se espalha por uma área cada vez maior; isso não depende da frequência.\n\nAssim, a distância alcançada por cada antena é a mesma, e o número de antenas também: **qualquer uma das duas** serve. Resposta **E**.",
+  "distratores": {
+   "A": "A GSM tem frequência maior (1 800 MHz) e, portanto, comprimento de onda menor, e não maior.",
+   "B": "O efeito Doppler aparece quando a fonte ou o receptor se movem; ele não decide quantas antenas são necessárias.",
+   "C": "Todas as ondas eletromagnéticas se propagam no ar praticamente com a mesma velocidade, seja qual for a frequência.",
+   "D": "Frequência e comprimento de onda de fato variam ao contrário um do outro (o produto dá a velocidade), mas isso não explica a cobertura; o que importa é como a intensidade decai com a distância."
+  },
+  "dica": "Se as duas antenas transmitem com a mesma intensidade e o celular precisa do mesmo sinal mínimo, a frequência muda a forma como a intensidade cai com a distância?",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 31 da prova azul do 1º dia do ENEM 2009 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2009/primeiro-dia/o-progresso-da-tecnologia-introduziu-diversos-artefatos-geradores-de-campos-eletromagneticos/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Física",
+    "conteudo": "Oscilações, ondas, óptica e radiação",
+    "topico": "Propagação: relação entre velocidade, frequência e comprimento de onda",
+    "subtopico": "Ondas eletromagnéticas de diferentes frequências"
+   },
+   {
+    "disciplina": "Física",
+    "conteudo": "Oscilações, ondas, óptica e radiação",
+    "topico": "Período, frequência, ciclo",
+    "subtopico": "Frequência e comprimento de onda na telefonia celular"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** reconhecer que, nas condições dadas, a diminuição da intensidade com a distância não depende da frequência da onda.\n\n**O que facilita:** a velocidade igual das ondas eletromagnéticas elimina C, e o efeito Doppler (B) não tem relação com a cobertura.\n\n**O que dificulta:** A parece correta para quem confunde frequência maior com comprimento de onda maior; D usa uma relação verdadeira (v = λ · f) para uma conclusão sem justificativa.\n\n**Fonte:** há resolução publicada desta questão (ver recursos); a resposta foi refeita aqui por dois caminhos (a leitura da alternativa certa e a eliminação das outras) e coincide com o gabarito oficial.\n\nObservação: na prática, sinais de frequência mais alta são mais atenuados por obstáculos (paredes, vegetação), e as redes em 1 800 MHz costumam precisar de mais antenas. A questão pede que se considere só a situação idealizada do enunciado; vale discutir essa diferença com a turma.",
+   "em_sala": "Peça que os alunos calculem o comprimento de onda das duas tecnologias (λ = c ÷ f, com c = 3 × 10⁸ m/s) e discutam por que, mesmo assim, a resposta é \"qualquer uma das duas\".",
+   "atualidades": "A tecnologia 5G usa faixas de frequência mais altas que as redes antigas, e por isso as operadoras instalam mais antenas nas cidades.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 31 da prova azul do 1º dia do ENEM 2009 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2009/primeiro-dia/o-progresso-da-tecnologia-introduziu-diversos-artefatos-geradores-de-campos-eletromagneticos/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2009/primeiro-dia/o-progresso-da-tecnologia-introduziu-diversos-artefatos-geradores-de-campos-eletromagneticos/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2009/primeiro-dia"
+  ]
+ },
+ "32": {
+  "enunciado": "Um equipamento emite radiação eletromagnética de comprimento de onda bem menor que o da ultravioleta, apontada para um filme fotográfico. Entre o equipamento e o filme fica o pescoço de uma pessoa. Quanto mais radiação o filme recebe, mais escuro fica. A imagem revelada é uma radiografia do pescoço, com as vértebras claras.\n\nA pergunta: que fenômeno da interação entre a radiação e os átomos do corpo permite obter essa imagem?",
+  "correta": "A radiação descrita é o **raio X**. Os ossos aparecem claros porque deixam passar pouca radiação até o filme: eles têm muito **cálcio**, um átomo maior (número atômico 20) que os que formam a maior parte dos tecidos moles (carbono, hidrogênio, oxigênio e nitrogênio). Átomos com mais elétrons **absorvem mais** raios X.\n\nOnde há osso, chega menos radiação ao filme, que fica claro; nos tecidos moles, a radiação passa e o filme escurece. Resposta **B**.",
+  "distratores": {
+   "A": "A radiação pode ionizar átomos (retirar elétrons), mas isso não transforma cálcio em fósforo; mudar de elemento exige mudar o núcleo.",
+   "C": "É o contrário: o cálcio absorve mais raios X que o carbono, por isso os ossos ficam claros.",
+   "D": "A imagem se forma pela diferença de absorção, e não pela refração (desvio) da radiação.",
+   "E": "A ionização da água não explica o contraste entre ossos e tecidos moles."
+  },
+  "dica": "Na radiografia, os ossos ficam claros, ou seja, chega pouca radiação ao filme ali. O que acontece com a radiação ao passar pelos ossos?",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 32 da prova azul do 1º dia do ENEM 2009 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2009/primeiro-dia/considere-um-equipamento-capaz-de-emitir-radiacao-eletromagnetica-com-comprimento-de-onda-bem-menor/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Física",
+    "conteudo": "Oscilações, ondas, óptica e radiação",
+    "topico": "Ondas em diferentes meios de propagação",
+    "subtopico": "Absorção de raios X pela matéria"
+   },
+   {
+    "disciplina": "Química",
+    "conteudo": "Transformações Químicas",
+    "topico": "Número atômico, número de massa, isótopos, massa atômica",
+    "subtopico": "Cálcio, átomo de número atômico maior que os dos tecidos moles"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** relacionar o contraste da radiografia à maior absorção de raios X pelos átomos de cálcio dos ossos.\n\n**O que facilita:** a imagem do pescoço e a frase \"quanto mais exposto, mais escuro\" levam ao raciocínio de que o osso barra a radiação.\n\n**O que dificulta:** o aluno precisa reconhecer o raio X pela descrição (comprimento de onda menor que o da ultravioleta) e não se deixar levar por termos como \"ionização\" (A e E) e \"refração\" (D).\n\n**Fonte:** há resolução publicada desta questão (ver recursos); a resposta foi refeita aqui por dois caminhos (a leitura da alternativa certa e a eliminação das outras) e coincide com o gabarito oficial.",
+   "em_sala": "Mostre radiografias de diferentes partes do corpo e peça que os alunos expliquem por que ossos, dentes e obturações metálicas aparecem claros.",
+   "atualidades": "Nos exames de raio X, o avental de chumbo protege as partes do corpo que não estão sendo examinadas: o chumbo, de número atômico alto, absorve muito a radiação.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 32 da prova azul do 1º dia do ENEM 2009 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2009/primeiro-dia/considere-um-equipamento-capaz-de-emitir-radiacao-eletromagnetica-com-comprimento-de-onda-bem-menor/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2009/primeiro-dia/considere-um-equipamento-capaz-de-emitir-radiacao-eletromagnetica-com-comprimento-de-onda-bem-menor/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2009/primeiro-dia"
+  ]
+ },
+ "33": {
+  "enunciado": "Os ratos *Peromyscus polionotus* vivem numa ampla região da América do Norte. A pelagem varia do marrom-claro ao escuro; ratos da mesma população têm cor muito parecida, e essa cor costuma ser parecida com a do solo da região, que varia num gradiente de sul a norte. A figura mostra sete populações, cada uma com a cor da pelagem, uma amostra do solo e a posição no mapa.\n\nA pergunta: que mecanismo evolutivo explica a associação entre a cor da pelagem e a do solo?",
+  "correta": "Ratos com pelagem parecida com o solo ficam **camuflados** e são menos vistos pelos predadores (como aves de rapina). Eles sobrevivem mais e deixam mais filhotes, que herdam a cor dos pais. Ao longo das gerações, cada população passa a ter a cor do seu solo.\n\nEsse é o mecanismo da **seleção natural**: a sobrevivência diferenciada de indivíduos com características distintas. Resposta **C**.",
+  "distratores": {
+   "A": "A cor da pelagem é determinada pelos genes, e não por pigmentos de terra absorvidos na alimentação.",
+   "B": "O fluxo gênico (troca de genes entre populações) tende a tornar as populações parecidas entre si, e não a manter cada uma com a cor do seu solo.",
+   "D": "As mutações surgem ao acaso, e não com mais frequência em solos escuros; o ambiente seleciona as variantes, não as cria.",
+   "E": "A herança de caracteres adquiridos é a ideia de Lamarck, não aceita pela biologia atual: características adquiridas em vida não passam aos filhos."
+  },
+  "dica": "Imagine um rato claro num solo escuro. O que acontece com ele quando uma ave procura presas? Quem deixa mais filhotes?",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 33 da prova azul do 1º dia do ENEM 2009 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2009/primeiro-dia/os-ratos-peromyscus-polionotus-encontram-se-distribuidos-em-ampla-regiao-na-america-norte/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Origem e evolução da vida",
+    "topico": "A teoria evolutiva de Charles Darwin",
+    "subtopico": "Seleção natural e camuflagem"
+   },
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Hereditariedade e diversidade da vida",
+    "topico": "Aspectos genéticos da formação e manutenção da diversidade biológica",
+    "subtopico": "Variação da cor entre populações"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** explicar pela seleção natural a semelhança entre a cor da pelagem e a do solo em populações diferentes.\n\n**O que facilita:** a alternativa C traz a própria definição de seleção natural, e A e E apresentam ideias sem base científica.\n\n**O que dificulta:** D atrai quem acha que o ambiente provoca as mutações de que o animal precisa; B exige saber que o fluxo gênico aproxima as populações.\n\n**Fonte:** há resolução publicada desta questão (ver recursos); a resposta foi refeita aqui por dois caminhos (a leitura da alternativa certa e a eliminação das outras) e coincide com o gabarito oficial.",
+   "em_sala": "Faça a simulação da \"caça\" com papéis coloridos espalhados sobre um tecido estampado: os alunos recolhem os papéis mais visíveis, e a turma conta quais cores \"sobreviveram\" depois de algumas rodadas.",
+   "atualidades": "A mariposa *Biston betularia* é outro exemplo clássico: na Inglaterra industrial, a forma escura ficou mais comum nas áreas com troncos escurecidos pela fuligem.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 33 da prova azul do 1º dia do ENEM 2009 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2009/primeiro-dia/os-ratos-peromyscus-polionotus-encontram-se-distribuidos-em-ampla-regiao-na-america-norte/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2009/primeiro-dia/os-ratos-peromyscus-polionotus-encontram-se-distribuidos-em-ampla-regiao-na-america-norte/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2009/primeiro-dia"
+  ]
+ },
+ "34": {
+  "enunciado": "Texto da revista *Ciência Hoje* (2008): o lixo orgânico de casa (restos de verduras, frutas, legumes, cascas de ovo, grama) pode virar adubo pela compostagem. O material deve ser revirado toda semana e umedecido de tempos em tempos; restos de capina podem ser colocados entre as camadas de lixo da cozinha. O adubo fica pronto em dois a três meses.\n\nA pergunta: o que acontece se a pessoa seguir o procedimento, mas não umedecer o composto?",
+  "correta": "A compostagem é feita por **microrganismos** (bactérias e fungos) que decompõem a matéria orgânica. Como todo ser vivo, eles precisam de **água** para o seu metabolismo. Sem umedecer o composto, a atividade dos microrganismos para, e a matéria orgânica não se decompõe. Resposta **C**.",
+  "distratores": {
+   "A": "O mau cheiro aparece quando falta oxigênio (material encharcado ou sem revirar), e não quando falta água.",
+   "B": "Sem decomposição, a matéria orgânica fica sem se transformar; o problema é que o composto nem chega a se formar, e não um adubo pobre.",
+   "D": "O calor da compostagem vem da atividade dos microrganismos; sem água, essa atividade diminui, e a temperatura não sobe.",
+   "E": "Os microrganismos que dispensam oxigênio aparecem quando o material fica sem ar, como quando não é revirado; a falta de água não causa isso."
+  },
+  "dica": "Quem faz a compostagem são seres vivos. Do que todo ser vivo precisa para se manter ativo?",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 34 da prova azul do 1º dia do ENEM 2009 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2009/primeiro-dia/o-lixo-organico-de-casa-constituido-de-restos-de-verduras-frutas-legumes/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Ecologia e ciências ambientais",
+    "topico": "Tecnologias ambientais",
+    "subtopico": "Compostagem do lixo orgânico"
+   },
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Ecologia e ciências ambientais",
+    "topico": "Ciclos biogeoquímicos",
+    "subtopico": "Decomposição da matéria orgânica por microrganismos"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** reconhecer que a compostagem depende da atividade de microrganismos, que precisam de água.\n\n**O que facilita:** o texto descreve o procedimento e a pergunta isola um só fator (a água).\n\n**O que dificulta:** A e E trazem efeitos reais da compostagem malfeita, mas ligados à falta de oxigênio, o que confunde quem não separa o papel da água e o do ar.\n\n**Fonte:** há resolução publicada desta questão (ver recursos); a resposta foi refeita aqui por dois caminhos (a leitura da alternativa certa e a eliminação das outras) e coincide com o gabarito oficial.",
+   "em_sala": "Monte com a turma duas pequenas composteiras em garrafas PET, uma umedecida e outra seca, e compare o aspecto do material depois de algumas semanas.",
+   "atualidades": "A Política Nacional de Resíduos Sólidos (Lei 12.305/2010) incentiva a compostagem dos resíduos orgânicos, e várias cidades fazem coleta separada desse lixo.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 34 da prova azul do 1º dia do ENEM 2009 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2009/primeiro-dia/o-lixo-organico-de-casa-constituido-de-restos-de-verduras-frutas-legumes/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2009/primeiro-dia/o-lixo-organico-de-casa-constituido-de-restos-de-verduras-frutas-legumes/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2009/primeiro-dia"
+  ]
+ },
+ "35": {
+  "enunciado": "Numa região, a insolação (potência solar que chega à superfície) é de 800 W/m². Uma usina termossolar usa espelhos parabólicos longos que concentram a luz num cano com óleo, aquecido a 400 °C; o calor do óleo vaporiza água, e o vapor move uma turbina ligada a um gerador. A superfície refletora tem 6 m de largura e concentra no receptor os 800 W/m². O calor específico da água é 4 200 J/(kg·°C).\n\nA pergunta: qual deve ser o comprimento do refletor para aquecer 1 m³ (1 t) de água de 20 °C a 100 °C em uma hora?",
+  "correta": "**Calor necessário:** Q = m · c · ΔT = 1 000 × 4 200 × 80 = **336 000 000 J**.\n\n**Potência necessária:** em 1 hora (3 600 s), P = 336 000 000 ÷ 3 600 ≈ **93 300 W**.\n\n**Área do espelho:** cada m² recebe 800 W, então a área é 93 300 ÷ 800 ≈ **117 m²**.\n\n**Comprimento:** com 6 m de largura, 117 ÷ 6 ≈ **19,4 m**, entre 15 m e 21 m. Resposta **A**.",
+  "distratores": {
+   "B": "Não identificamos a conta que leva a esse valor com os dados do enunciado.",
+   "C": "É a área do espelho (cerca de 117 m²); falta dividir pela largura de 6 m para achar o comprimento.",
+   "D": "Multiplica a área pela largura (117 × 6 ≈ 700) em vez de dividir.",
+   "E": "Não identificamos a conta que leva a esse valor com os dados do enunciado."
+  },
+  "dica": "Calcule o calor (Q = m·c·ΔT), divida pelo tempo em segundos para achar a potência e depois pela insolação para achar a área. Falta só a largura.",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 35 da prova azul do 1º dia do ENEM 2009 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2009/primeiro-dia/o-sol-representa-uma-fonte-limpa-e-inesgotavel-de-energia-para-o-nosso-planeta/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Física",
+    "conteudo": "O calor e os fenômenos térmicos",
+    "topico": "Capacidade calorífica e calor específico",
+    "subtopico": "Calor para aquecer a água"
+   },
+   {
+    "disciplina": "Física",
+    "conteudo": "Energia, trabalho e potência",
+    "topico": "Conceituação de trabalho, energia e potência",
+    "subtopico": "Potência e área de captação da energia solar"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** encadear calor sensível, potência e intensidade da radiação para dimensionar um coletor solar.\n\n**O que facilita:** os dados vêm prontos, com o calor específico já em joules e a massa da água informada (1 t).\n\n**O que dificulta:** são quatro contas em sequência, com a conversão de hora em segundos; C e D atraem quem para na área ou usa a largura de forma errada.\n\n**Fonte:** há resolução publicada desta questão (ver recursos); a resposta foi refeita aqui por dois caminhos (a leitura da alternativa certa e a eliminação das outras) e coincide com o gabarito oficial.",
+   "em_sala": "Peça que os alunos refaçam a conta para aquecer a água de um banho (por exemplo, 50 L de 20 °C a 40 °C em 10 minutos) e calculem a área de coletor necessária.",
+   "atualidades": "Usinas termossolares de espelhos parabólicos funcionam em regiões muito ensolaradas, como o sul da Espanha e o deserto da Califórnia.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 35 da prova azul do 1º dia do ENEM 2009 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2009/primeiro-dia/o-sol-representa-uma-fonte-limpa-e-inesgotavel-de-energia-para-o-nosso-planeta/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2009/primeiro-dia/o-sol-representa-uma-fonte-limpa-e-inesgotavel-de-energia-para-o-nosso-planeta/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2009/primeiro-dia"
+  ]
+ },
+ "36": {
+  "enunciado": "As moléculas ativas dos protetores solares costumam ter **anéis aromáticos conjugados com grupos carbonila** (C=O), que absorvem a radiação ultravioleta mais nociva. Conjugação é a alternância entre ligações simples e duplas numa molécula. Elas também têm, numa das pontas, uma **parte apolar**, que reduz a solubilidade em água e impede que o protetor saia rápido no banho.\n\nA pergunta: entre as cinco moléculas das alternativas, qual é a mais adequada como molécula ativa de protetor solar?",
+  "correta": "A molécula precisa ter três coisas:\n- **anel aromático** (o anel de benzeno);\n- **conjugação** do anel com a **carbonila**: ligações simples e duplas alternadas entre o anel, a dupla C=C e o C=O;\n- uma **cadeia apolar longa** numa das pontas.\n\nA alternativa **E** tem o anel ligado a uma dupla C=C, que está ligada ao C=O de um éster, e na outra ponta uma cadeia carbônica longa e ramificada (apolar). Resposta **E**.",
+  "distratores": {
+   "A": "Tem o anel conjugado com a carbonila, mas termina num ácido carboxílico (–COOH), que é polar; falta a parte apolar.",
+   "B": "Tem a carbonila e a cadeia apolar, mas não tem o anel aromático.",
+   "C": "Tem o anel e a cadeia apolar, mas não tem o grupo carbonila.",
+   "D": "Tem o anel, a carbonila e a cadeia apolar, mas entre o anel e a carbonila há duas ligações simples seguidas (–CH₂–CH₂–): a conjugação se interrompe."
+  },
+  "dica": "Faça uma lista com as três exigências do texto (anel aromático, conjugação com C=O e ponta apolar) e confira cada molécula. Só uma cumpre todas.",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 36 da prova azul do 1º dia do ENEM 2009 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2009/primeiro-dia/o-uso-de-protetores-solares-em-situacoes-de-grande-exposicao-aos-raios/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Química",
+    "conteudo": "Compostos de Carbono",
+    "topico": "Principais funções orgânicas",
+    "subtopico": "Anel aromático, carbonila e éster"
+   },
+   {
+    "disciplina": "Química",
+    "conteudo": "Materiais, suas propriedades e usos",
+    "topico": "Polaridade de moléculas",
+    "subtopico": "Cadeia apolar e solubilidade em água"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** identificar numa fórmula estrutural o anel aromático, a conjugação com a carbonila e a cadeia apolar.\n\n**O que facilita:** o texto lista as características exigidas, e cada molécula errada falta em apenas uma delas.\n\n**O que dificulta:** o aluno precisa ler fórmulas em bastão e perceber, na D, que a conjugação se interrompe nas ligações simples seguidas entre o anel e a carbonila.\n\n**Fonte:** há resolução publicada desta questão (ver recursos); a resposta foi refeita aqui por dois caminhos (a leitura da alternativa certa e a eliminação das outras) e coincide com o gabarito oficial.",
+   "em_sala": "Mostre o rótulo de um protetor solar e peça que os alunos procurem o nome da substância ativa (por exemplo, metoxicinamato de octila) e desenhem sua estrutura.",
+   "atualidades": "A molécula da alternativa E é a do metoxicinamato de octila, um dos filtros de radiação ultravioleta mais usados nos protetores solares.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 36 da prova azul do 1º dia do ENEM 2009 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2009/primeiro-dia/o-uso-de-protetores-solares-em-situacoes-de-grande-exposicao-aos-raios/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2009/primeiro-dia/o-uso-de-protetores-solares-em-situacoes-de-grande-exposicao-aos-raios/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2009/primeiro-dia"
+  ]
+ },
+ "37": {
+  "enunciado": "O olho humano não separa os componentes de uma cor e vê só a cor resultante. A luz visível (380 nm a 780 nm) passa pela córnea e pelo cristalino e chega à retina, onde há dois tipos de fotorreceptores: os **cones**, que distinguem o vermelho, o verde e o azul, e os **bastonetes**, que só distinguem níveis de intensidade de luz, sem separar as cores.\n\nA pergunta: uma pessoa que não consegue captar as informações dos cones vê como um objeto branco iluminado só por luz vermelha?",
+  "correta": "O objeto branco reflete a luz vermelha que recebe, e essa luz chega ao olho. Sem os cones funcionando, a pessoa só conta com os **bastonetes**, que percebem a quantidade de luz, mas **não a cor**.\n\nEla percebe o objeto, mas sem cor: em tons de **cinza**. Resposta **D**.",
+  "distratores": {
+   "A": "Os bastonetes continuam ativos e captam a luz; o objeto é percebido, só que sem cor.",
+   "B": "Sob luz só vermelha, o objeto branco reflete apenas o vermelho; não há mistura de cores, e a pessoa nem perceberia cores.",
+   "C": "Sem os cones, não há percepção de cor; e a luz que chega ao olho é vermelha, e não verde.",
+   "E": "Quem tem os cones normais veria o objeto vermelho; sem os cones, a cor não é percebida."
+  },
+  "dica": "Quais células continuam funcionando nessa pessoa? O que elas percebem: cor ou quantidade de luz?",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 37 da prova azul do 1º dia do ENEM 2009 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2009/primeiro-dia/sabe-se-que-o-olho-humano-nao-consegue-diferenciar-componentes-de-cores-e-ve-apenas-cor-resultante/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Física",
+    "conteudo": "Oscilações, ondas, óptica e radiação",
+    "topico": "Reflexão e refração",
+    "subtopico": "Cor de um objeto sob luz monocromática"
+   },
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Identidade dos seres vivos",
+    "topico": "Embriologia, anatomia e fisiologia humana",
+    "subtopico": "Cones e bastonetes da retina"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** relacionar a função dos cones e dos bastonetes à percepção de um objeto iluminado por luz de uma só cor.\n\n**O que facilita:** o texto explica a função de cada fotorreceptor.\n\n**O que dificulta:** o aluno precisa considerar dois fatores ao mesmo tempo, a luz refletida pelo objeto e a falta dos cones; E atrai quem considera só a luz vermelha.\n\n**Fonte:** há resolução publicada desta questão (ver recursos); a resposta foi refeita aqui por dois caminhos (a leitura da alternativa certa e a eliminação das outras) e coincide com o gabarito oficial.",
+   "em_sala": "Ilumine objetos brancos e coloridos com uma lanterna coberta por papel celofane vermelho numa sala escura e peça que os alunos descrevam as cores que veem.",
+   "atualidades": "Celulares e computadores têm modos de acessibilidade com filtros de cor para pessoas com daltonismo, alteração ligada aos cones.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 37 da prova azul do 1º dia do ENEM 2009 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2009/primeiro-dia/sabe-se-que-o-olho-humano-nao-consegue-diferenciar-componentes-de-cores-e-ve-apenas-cor-resultante/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2009/primeiro-dia/sabe-se-que-o-olho-humano-nao-consegue-diferenciar-componentes-de-cores-e-ve-apenas-cor-resultante/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2009/primeiro-dia"
+  ]
+ },
+ "38": {
+  "enunciado": "Numa fiscalização, descobriu-se um posto que compra álcool a R$ 0,50 o litro, a 5 °C, e aquece o combustível até 35 °C na bomba antes de revendê-lo a R$ 1,60 o litro. O posto compra 20 mil litros por dia. O coeficiente de dilatação volumétrica do álcool é 1 × 10⁻³ °C⁻¹; o custo da energia do aquecimento pode ser desprezado.\n\nA pergunta: qual seria o ganho do dono do posto com o aquecimento do álcool, em uma semana?",
+  "correta": "**Dilatação por dia:** ΔV = V₀ · γ · ΔT = 20 000 × 1 × 10⁻³ × 30 = **600 litros** a mais.\n\nEsses 600 litros não foram comprados: são vendidos a R$ 1,60, o que dá 600 × 1,60 = **R$ 960,00 por dia**.\n\n**Em uma semana (7 dias):** 960 × 7 = **R$ 6 720,00**, entre R$ 6 000,00 e R$ 6 900,00. Resposta **D**.\n\n(O mesmo resultado sai calculando a semana inteira de uma vez: 140 000 L × 1 × 10⁻³ × 30 = 4 200 L, e 4 200 × 1,60 = R$ 6 720,00.)",
+  "distratores": {
+   "A": "É o ganho de um dia só (R$ 960,00); a pergunta pede uma semana.",
+   "B": "Não identificamos a conta que leva a esse valor com os dados do enunciado.",
+   "C": "Usa a diferença entre o preço de venda e o de compra (4 200 L × R$ 1,10 ≈ R$ 4 620,00); mas o álcool a mais não foi comprado, então todo o valor de venda é ganho.",
+   "E": "Não identificamos a conta que leva a esse valor com os dados do enunciado."
+  },
+  "dica": "Calcule quantos litros o álcool aumenta ao ser aquecido (ΔV = V₀ · γ · ΔT). Esse volume a mais custou alguma coisa ao dono do posto?",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 38 da prova azul do 1º dia do ENEM 2009 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2009/primeiro-dia/durante-uma-acao-de-fiscalizacao-em-postos-de-combustiveis-foi-encontrado-um-mecanismo-inusitado/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Física",
+    "conteudo": "O calor e os fenômenos térmicos",
+    "topico": "Dilatação térmica",
+    "subtopico": "Dilatação volumétrica de líquidos"
+   },
+   {
+    "disciplina": "Física",
+    "conteudo": "O calor e os fenômenos térmicos",
+    "topico": "Aplicações e fenômenos térmicos de uso cotidiano",
+    "subtopico": "Dilatação do combustível e venda por volume"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** calcular a dilatação volumétrica do álcool e transformar o volume a mais em ganho financeiro.\n\n**O que facilita:** a fórmula da dilatação é direta, e os números são redondos.\n\n**O que dificulta:** o aluno precisa lembrar de multiplicar por 7 dias e perceber que o volume a mais é vendido sem ter sido comprado (C atrai quem usa a diferença de preços).\n\n**Fonte:** há resolução publicada desta questão (ver recursos); a resposta foi refeita aqui por dois caminhos (a leitura da alternativa certa e a eliminação das outras) e coincide com o gabarito oficial.",
+   "em_sala": "Peça que os alunos calculem quanto um motorista perderia ao abastecer 40 litros de álcool aquecido de 5 °C a 35 °C e discutam por que a fiscalização mede a temperatura do combustível.",
+   "atualidades": "Combustíveis são vendidos por volume, que muda com a temperatura; por isso a fiscalização de bombas de combustível pelo Inmetro e pela ANP confere o volume entregue.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 38 da prova azul do 1º dia do ENEM 2009 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2009/primeiro-dia/durante-uma-acao-de-fiscalizacao-em-postos-de-combustiveis-foi-encontrado-um-mecanismo-inusitado/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2009/primeiro-dia/durante-uma-acao-de-fiscalizacao-em-postos-de-combustiveis-foi-encontrado-um-mecanismo-inusitado/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2009/primeiro-dia"
+  ]
+ },
+ "39": {
+  "enunciado": "A geladeira permitiu guardar e transportar alimentos por muito tempo. Na figura, um gás circula numa tubulação entre o congelador e a parte externa da geladeira. Pela **compressão** do gás, na parte externa, e pela sua **expansão**, na parte interna, o gás faz a troca de calor entre o interior e o exterior.\n\nA pergunta: o que se pode afirmar sobre as transformações de energia no funcionamento da geladeira?",
+  "correta": "Espontaneamente, o calor só passa do corpo mais quente para o mais frio (2ª lei da termodinâmica). A geladeira faz o contrário: retira calor do interior, mais frio, e o joga no exterior, mais quente. Para isso, ela precisa de **trabalho**, feito pelo compressor, que consome energia elétrica.\n\nO calor flui de forma **não espontânea** da parte fria para a quente. Resposta **B**.",
+  "distratores": {
+   "A": "Na expansão, o gás esfria e **absorve** calor do interior da geladeira; ele não cede energia ao interior.",
+   "C": "O calor jogado para fora é maior que o retirado do interior: soma-se a ele a energia do trabalho do compressor.",
+   "D": "Quanto pior o isolamento, mais calor entra na geladeira e mais o compressor trabalha: a eficiência cai.",
+   "E": "Abrir a porta deixa entrar ar quente, e o compressor precisa trabalhar mais; o consumo aumenta."
+  },
+  "dica": "Sozinho, o calor passa do quente para o frio ou do frio para o quente? A geladeira faz o quê? Para isso, de que ela precisa?",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 39 da prova azul do 1º dia do ENEM 2009 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2009/primeiro-dia/invencao-da-geladeira-proporcionou-uma-revolucao-no-aproveitamento-dos-alimentos/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Física",
+    "conteudo": "O calor e os fenômenos térmicos",
+    "topico": "Máquinas térmicas",
+    "subtopico": "Refrigerador como máquina térmica"
+   },
+   {
+    "disciplina": "Física",
+    "conteudo": "O calor e os fenômenos térmicos",
+    "topico": "Leis da Termodinâmica",
+    "subtopico": "Segunda lei e fluxo de calor"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** reconhecer, no funcionamento da geladeira, a transferência não espontânea de calor da fonte fria para a quente, à custa de trabalho.\n\n**O que facilita:** D e E contrariam a experiência cotidiana (geladeira mal vedada e porta aberta gastam mais energia).\n\n**O que dificulta:** A e C exigem saber o que acontece na expansão do gás e que o calor liberado fora inclui o trabalho do compressor (1ª lei).\n\n**Fonte:** há resolução publicada desta questão (ver recursos); a resposta foi refeita aqui por dois caminhos (a leitura da alternativa certa e a eliminação das outras) e coincide com o gabarito oficial.",
+   "em_sala": "Peça que os alunos toquem (com cuidado) a grade atrás de uma geladeira em funcionamento e expliquem de onde vem aquele calor.",
+   "atualidades": "Os aparelhos de ar-condicionado e as bombas de calor funcionam pelo mesmo princípio da geladeira, e o selo Procel informa o consumo de energia desses equipamentos.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 39 da prova azul do 1º dia do ENEM 2009 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2009/primeiro-dia/invencao-da-geladeira-proporcionou-uma-revolucao-no-aproveitamento-dos-alimentos/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2009/primeiro-dia/invencao-da-geladeira-proporcionou-uma-revolucao-no-aproveitamento-dos-alimentos/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2009/primeiro-dia"
+  ]
+ },
+ "40": {
+  "enunciado": "Em escala nanométrica (bilionésimos de metro), os átomos podem mostrar propriedades especiais: tolerância à temperatura, reatividade química, condutividade elétrica ou força extraordinária. Por isso, os nanomateriais são pesquisados para cosméticos, tintas, tecidos e até terapias contra o câncer.\n\nA pergunta: por que o uso de nanopartículas na indústria e na medicina precisa de estudos mais detalhados?",
+  "correta": "Por serem muito pequenas, as nanopartículas podem **atravessar poros e canais das células**, entrando em tecidos e células por caminhos que partículas maiores não usam. Como as suas propriedades também são diferentes das do mesmo material em tamanho comum, os efeitos sobre os seres vivos e os ecossistemas ainda não são bem conhecidos. Resposta **D**.",
+  "distratores": {
+   "A": "Partículas menores não ficam radioativas; a radioatividade depende do núcleo dos átomos, e não do tamanho da partícula.",
+   "B": "As nanopartículas podem ser caracterizadas com microscópios e outras técnicas atuais.",
+   "C": "As propriedades biológicas podem ser testadas em células, em animais e em outros modelos, e não só em microrganismos.",
+   "E": "Não há imunidade garantida contra partículas tão pequenas; além disso, as bactérias medem cerca de um milionésimo de metro (micrômetros), e não um bilionésimo."
+  },
+  "dica": "Uma partícula muito menor que uma célula pode entrar nela? E se ela entrar em lugares onde não deveria?",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 40 da prova azul do 1º dia do ENEM 2009 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2009/primeiro-dia/na-manipulacao-em-escala-nanometrica-os-atomos-revelam-caracteristicas-peculiares/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Química",
+    "conteudo": "Materiais, suas propriedades e usos",
+    "topico": "Propriedades de materiais",
+    "subtopico": "Nanomateriais e propriedades dependentes do tamanho"
+   },
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Moléculas, células e tecidos",
+    "topico": "Estrutura e fisiologia celular: membrana, citoplasma e núcleo",
+    "subtopico": "Passagem de partículas pela membrana celular"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** avaliar os riscos do uso de nanopartículas a partir do seu tamanho e da sua interação com as células.\n\n**O que facilita:** as alternativas erradas trazem afirmações absolutas e sem base (\"somente\", \"imunidade\").\n\n**O que dificulta:** o aluno precisa ter noção das escalas (nanômetro e micrômetro) para perceber o erro da E.\n\n**Fonte:** há resolução publicada desta questão (ver recursos); a resposta foi refeita aqui por dois caminhos (a leitura da alternativa certa e a eliminação das outras) e coincide com o gabarito oficial.",
+   "em_sala": "Peça que os alunos montem uma régua de escalas, do metro ao nanômetro, situando nela uma célula, uma bactéria, um vírus e uma nanopartícula.",
+   "atualidades": "Protetores solares com nanopartículas de óxido de zinco e de dióxido de titânio são um exemplo de nanomaterial de uso cotidiano.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 40 da prova azul do 1º dia do ENEM 2009 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2009/primeiro-dia/na-manipulacao-em-escala-nanometrica-os-atomos-revelam-caracteristicas-peculiares/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2009/primeiro-dia/na-manipulacao-em-escala-nanometrica-os-atomos-revelam-caracteristicas-peculiares/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2009/primeiro-dia"
+  ]
  }
 }
