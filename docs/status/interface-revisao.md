@@ -18,6 +18,9 @@ Slug: `2d808deb-11af-4c66-af54-6bdd2a8b4583`. No ar desde 26/12/2026: 2013 regul
 - **Pouca altura para rolar no tablet (pedido dela, 31/12):** em toque, janela até 860 px de largura ou até 820 px de altura, as barras ficam
   numa linha só e o campo de anotação fica recolhido no botão "Problema geral" / "Nota" (abre sozinho com algo escrito ou em "Tem problema").
   No conserto, a barra de baixo some; com até 560 px de altura (teclado aberto), a de cima também. No PC com janela alta nada muda.
+- **Tablet em pé e deitado (pedido dela, 31/12):** em pé, abas "Questão" e "Prova", uma por vez; cada questão nova começa na aba "Questão", e o
+  recorte de figura abre a prova sozinho. Deitado, as duas lado a lado, sem abas. Girar ou trocar de aba não redesenha nada (`girar()` e
+  `mostrarAba()` só trocam classes). Vale para tela de toque com o lado menor acima de 560 px; PC e celular seguem como antes.
 - **Fonte (pedido dela, 26/12):** Open Sans, com negrito e itálico verdadeiros, e referências maiores e na cor do texto. Só nesta página;
   `questoes.html` segue com Source Serif 4, carregada sem o itálico verdadeiro (o navegador inclina as letras) e com seminegrito.
 
@@ -96,7 +99,10 @@ corrigir, borda errada, aprovar; as 7 aprovadas do D1 aparecem; celular (390 px)
 
 ## Testes das barras compactas (31/12/2026)
 - Página simulada (jsdom), sem erros: abrir e recolher a anotação, guardar problema, separar, aprovar, passar de questão, entrar e sair do conserto.
-- **Não testado:** o desenho num navegador de verdade nem no tablet dela (esta sessão não tinha navegador). O ganho de altura é estimativa.
+- Abas e giro (também simulado): girar no meio de uma frase e no meio de um conserto, recortar em pé, cancelar, passar de questão, PC e celular.
+  Para desfazer só isto: versão `1798724220-7067` do artifact.
+- 31/12: ela testou as barras menores no tablet e disse que melhorou.
+- **Não testado:** as abas e o giro num navegador de verdade e no tablet dela (esta sessão não tinha navegador). O ganho de altura é estimativa.
 - Para desfazer: versão anterior do artifact `1798393263-cc1f` e `git revert` do commit "Página de revisão: barras compactas no tablet".
 - Foi junto a Q132 do D2, que já tinha mudado no banco (travessões das falas).
 - Q058 do D1 (31/12, com o sim dela): figura da alternativa E sem a margem branca que sobrava. O desenho não mudou; falta ela conferir na página.

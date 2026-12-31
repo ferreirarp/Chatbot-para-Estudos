@@ -140,6 +140,13 @@ a{color:var(--accent)}
 }
 @media(max-width:860px){.abas{width:auto;flex:none}.abas button{flex:1}}
 @media(max-width:719px){.abas{flex:1 1 100%}}
+/* tablet (pedido da Roberta, 31/12/2026): em pé, uma aba para a questão e outra para a prova; deitado, sempre lado a lado.
+   As classes vêm de girar(). A aba escondida continua montada (só invisível), para não perder a rolagem nem o texto. */
+.em-pe .abas{display:flex;gap:6px}.em-pe .abas [data-aba=juntas],.deitado .abas{display:none}
+.em-pe .tela .meio{grid-template-columns:minmax(0,1fr);grid-template-rows:minmax(0,1fr)}
+.em-pe .tela .meio>#questao,.em-pe .tela .meio>#prova{grid-area:1/1;display:block;border-left:0}
+.em-pe .tela .ver-questao>#prova,.em-pe .tela .ver-prova>#questao{visibility:hidden}
+.deitado .tela .meio{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.deitado .tela .meio>#questao,.deitado .tela .meio>#prova{display:block}
 /* teclado aberto ou tela muito baixa: no conserto, a barra de cima também sai, menos se houver erro ao guardar */
 @media(max-height:560px){.editando .topo:not(:has(.ruim)){display:none}}
 @media(max-width:560px){                     /* celular: questão em cima, prova embaixo; cada uma rola sozinha */
@@ -485,6 +492,7 @@ async function paginasDe({q, P}) {
 }
 async function mostrarQuestao(id, ed) {
   fecharCorte(); consertando = false; historico = []; ultimaCaixa = null;
+  if (emPe && aba === "prova") { aba = "questao"; mostrarAba(); }          // questão nova começa pela aba da questão
   const minha = ++vez;                       // se ela avançar antes de carregar, o resultado velho é descartado
   QA = null;
   $("questao").innerHTML = "<p>Carregando a questão…</p>";
@@ -699,6 +707,7 @@ function recortar(rotulo, feito) {
   if (innerWidth <= 560) $("meio").className = "meio ver-prova";       // celular: a prova ocupa a tela durante o recorte
   else if (aba === "questao" && innerWidth <= 860) $("meio").className = "meio ver-juntas";
   corte = {feito};
+  if (emPe) mostrarAba();
   $("prova").classList.add("recortando");
   $("prova").insertAdjacentHTML("afterbegin", `<div id="barra-corte"><span>Arraste um retângulo em volta da figura <b>(${esc(rotulo)})</b>.<span class="extra"> A sobra branca sai sozinha.</span></span>
     <span class="linha"><button data-acao="zoom" class="mini">Ampliar ou reduzir</button><button data-acao="cancelar-corte" class="mini">Cancelar</button><button data-acao="usar-corte" id="usar-corte" class="mini forte" disabled>Usar este recorte</button></span></div>`);
@@ -707,7 +716,7 @@ function fecharCorte() {
   corte = null;
   $("barra-corte")?.remove(); document.querySelector(".ret")?.remove();
   $("prova")?.classList.remove("recortando");
-  if ($("meio")) $("meio").className = "meio ver-" + aba;
+  if ($("meio")) mostrarAba();
 }
 function desenharRet() {
   const {x, y, w, h} = corte.caixa;
@@ -955,10 +964,27 @@ document.addEventListener("input", (e) => {
 });
 
 // Só aparecem em janela estreita; a escolha vale para as próximas questões
-let aba = "juntas";
+let aba = "juntas", emPe = false;
+const abaAtual = () => emPe && aba === "juntas" ? "questao" : aba;
+// Tablet em pé ou deitado: pelo tamanho da tela inteira, e não da página, porque o teclado aberto encolhe a página
+function girar() {
+  const toque = matchMedia("(pointer:coarse)").matches || /Android|iPad/.test(navigator.userAgent);
+  const tablet = toque && Math.min(screen.width, screen.height) > 560, antes = document.documentElement.className;
+  emPe = tablet && screen.height > screen.width;
+  document.documentElement.classList.toggle("em-pe", emPe);
+  document.documentElement.classList.toggle("deitado", tablet && !emPe);
+  if (document.documentElement.className !== antes && $("meio")) { mostrarAba(); irParaQuestaoNaProva(); }
+}
+function mostrarAba() {                      // só troca as classes: nada é redesenhado
+  const v = corte && emPe ? "prova" : abaAtual();    // tablet em pé: a prova ocupa a tela durante o recorte
+  $("meio").className = "meio ver-" + v;
+  document.querySelectorAll(".abas button").forEach((x) => { x.className = x.dataset.aba === v ? "ligado" : ""; });
+}
+addEventListener("resize", girar);
+screen.orientation?.addEventListener?.("change", girar);
 const abas = () => `<div class="abas">${[["juntas", "As duas"], ["questao", "Questão"], ["prova", "Prova"]].map(([v, t]) =>
-  `<button data-acao="aba" data-aba="${v}" class="${v === aba ? "ligado" : ""}">${t}</button>`).join("")}</div>`;
-const meio = () => `<div class="meio ver-${aba}" id="meio"><div id="questao" tabindex="0" aria-label="Questão"></div><div id="prova" tabindex="0" aria-label="Página da prova"></div></div>`;
+  `<button data-acao="aba" data-aba="${v}" class="${v === abaAtual() ? "ligado" : ""}">${t}</button>`).join("")}</div>`;
+const meio = () => `<div class="meio ver-${abaAtual()}" id="meio"><div id="questao" tabindex="0" aria-label="Questão"></div><div id="prova" tabindex="0" aria-label="Página da prova"></div></div>`;
 
 // ================================================================ Tela 2: lote
 let L = null;                                // lote aberto (cópia de trabalho)
@@ -1111,9 +1137,9 @@ const ACOES = {
   },
   aba: (b) => {
     aba = b.dataset.aba;
-    $("meio").className = "meio ver-" + aba;
-    document.querySelectorAll(".abas button").forEach((x) => { x.className = x === b ? "ligado" : ""; });
-    if (aba !== "questao") irParaQuestaoNaProva();
+    if (corte && emPe && aba === "questao") fecharCorte();                // voltar à questão no meio do recorte cancela o recorte
+    mostrarAba();
+    if (aba !== "questao" && !emPe) irParaQuestaoNaProva();   // em pé, a prova já está no lugar e guarda a rolagem dela
   },
   "abrir-nota": () => { const v = !document.querySelector(".pe").classList.contains("aberta"); lembrar("nota-aberta", v); abrirNota(v); },
   // --- lote
@@ -1186,6 +1212,7 @@ document.addEventListener("input", (e) => {
 
 // ================================================================ Começo
 async function comecar() {
+  girar();
   try { IND = await carregar("indice.json"); }
   catch (e) { raiz.innerHTML = `<div class="fim"><h1>A página não carregou</h1><p>Verifique a internet e recarregue.</p></div>`; return; }
   IND.provas.forEach((p) => p.questoes.forEach((q) => QS.set(q.id, {...q, prova: p.prova, ano: p.ano, nomeProva: p.nome})));
