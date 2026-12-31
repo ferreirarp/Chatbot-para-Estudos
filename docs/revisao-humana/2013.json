@@ -9,6 +9,15 @@
    "data": "2026-12-23T00:55:29.366Z",
    "correcoes": {}
   },
+  "2013-regular-D1-CD1-Q020": {
+   "data": "2026-12-31T13:17:32.562Z",
+   "decisao": "aprovado",
+   "motivos": [],
+   "nota": "",
+   "prova": "2013_regular_D1_CD1",
+   "separada": true,
+   "versao": "4172e832c4-c140d1c486"
+  },
   "2013-regular-D1-CD1-Q039": {
    "decisao": "aprovado",
    "nota": "corrigido; fim da referência devolvido e questão aprovada pela Roberta no chat (26/12)",
@@ -32,6 +41,22 @@
    "nota": "",
    "motivos": [],
    "data": "2026-12-26T16:57:51.788Z"
+  },
+  "2013-regular-D1-CD1-Q058": {
+   "bordas": {
+    "alt:E": {
+     "imagem": "data/enem/2013/img/blocos/regular_D1_CD1_Q058_altE_ed.png",
+     "nota": "Sobra espaço branco a direita ",
+     "situacao": "refeita"
+    }
+   },
+   "data": "2026-12-31T13:36:51.000Z",
+   "decisao": "problema",
+   "motivos": [],
+   "nota": "",
+   "prova": "2013_regular_D1_CD1",
+   "separada": true,
+   "versao": "c960e914e3-d0da94d502"
   },
   "2013-regular-D1-CD1-Q065": {
    "decisao": "aprovado",
