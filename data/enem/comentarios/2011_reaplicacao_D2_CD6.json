@@ -3474,6 +3474,58 @@
    "https://descomplica.com.br/gabarito-enem/questoes/2011-segunda-aplicacao/segundo-dia/"
   ]
  },
+ "153": {
+  "enunciado": "Uma reportagem (revista *Nova Escola*, 2010) apresenta uma expressão de cientistas ingleses para a altura do salto de sapatos femininos: **A = Q × (12 + 3T/8)**, em que A é a altura do salto, Q é um coeficiente (de zero a 1, ligado, por exemplo, ao impacto que o salto deve causar) e T é o tamanho do sapato. Júlia construiu corretamente o gráfico dessa função com Q = 1.\n\nA pergunta: entre os cinco gráficos (fora de escala), qual foi o de Júlia?",
+  "correta": "Com Q = 1, a expressão fica:\n\nA = 12 + (3/8) · T\n\nÉ uma **função do 1º grau** (afim): o gráfico é uma **reta**.\n- Para T = 0: A = 12 → a reta corta o eixo vertical em **12**;\n- para T = 8: A = 12 + 3 = **15**.\n\nO gráfico certo é a reta que passa por (0, 12) e (8, 15). Resposta **D**.\n\nObservação: o gabarito oficial divulgado pelo INEP para esta questão é a alternativa A, mas o gráfico da A é uma curva que chega a 24 em T = 8, o que não combina com a fórmula. O INEP também deixou esta questão fora do cálculo da nota. Neste banco, a resposta considerada é a D.",
+  "distratores": {
+   "A": "É uma curva (o gráfico de uma função do 1º grau é uma reta) e marca A = 24 em T = 8, quando a conta dá 15. (Esta é a letra do gabarito oficial.)",
+   "B": "É uma reta que começa em 12, mas chega a 24 em T = 8; seria a conta 12 + 3T/2, com 3/2 no lugar de 3/8.",
+   "C": "É uma reta, mas começa em 6 e chega a 12; os valores são metade dos certos, como se Q fosse 1/2.",
+   "E": "Os pontos (0, 12) e (8, 15) estão certos, mas o gráfico é uma curva; uma função do 1º grau tem gráfico reto."
+  },
+  "dica": "Com Q = 1, que tipo de função é A = 12 + 3T/8? Calcule A para T = 0 e para T = 8 e procure o gráfico com essa forma e esses dois pontos.",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 153 do 2º dia do ENEM 2011, 2ª aplicação (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2011-segunda-aplicacao/segundo-dia/o-equilibrio-na-conta-dos-saltos-expressao-desenvolvida-por-cientistas-ingleses-relaciona/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos algébricos",
+    "topico": "funções algébricas do 1.º e do 2.º graus, polinomiais, racionais, exponenciais e logarítmicas",
+    "subtopico": "Função afim e seu gráfico"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos algébricos",
+    "topico": "gráficos e funções",
+    "subtopico": "Leitura de pontos no gráfico"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** reconhecer uma função do 1º grau pela fórmula e escolher o gráfico pela forma (reta) e por dois pontos.\n\n**O que facilita:** basta calcular A em T = 0 e em T = 8 e ver que a fórmula não tem T ao quadrado.\n\n**O que dificulta:** dois gráficos (D e E) passam pelos pontos certos; o aluno precisa notar que só a D é reta. A letra do gabarito oficial (A) não confere com a conta, o que pode confundir quem confere a resposta.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) dá a alternativa D, a resposta usada neste banco; a resposta foi refeita aqui antes de gravar.\n\n**Atenção ao gabarito:** o gabarito oficial do INEP é A. Este banco usa D, que é o gráfico correto (reta por (0, 12) e (8, 15)), por decisão registrada em 31/12/2026; os gráficos foram conferidos na ordem da prova, e o INEP deixou o item fora da nota. Vale discutir com a turma por que a A não pode estar certa.\n\n**Dados do INEP:** habilidade H15 de Matemática e suas Tecnologias (identificar a relação de dependência entre grandezas).\n\n**Habilidade na questão:** A H15 pede identificar a relação de dependência entre grandezas; aqui o passo decisivo é ver que a altura do salto cresce de forma constante (3/8 por unidade de tamanho), o que dá uma reta.",
+   "em_sala": "Peça que os alunos montem uma tabela de A para T = 0, 4, 8 e 12, marquem os pontos num papel quadriculado e verifiquem que ficam alinhados.",
+   "atualidades": "Fórmulas que relacionam medidas do corpo e de objetos (como a numeração de calçados, que varia de país para país) costumam ser funções do 1º grau.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 153 do 2º dia do ENEM 2011, 2ª aplicação (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2011-segunda-aplicacao/segundo-dia/o-equilibrio-na-conta-dos-saltos-expressao-desenvolvida-por-cientistas-ingleses-relaciona/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2011-segunda-aplicacao/segundo-dia/o-equilibrio-na-conta-dos-saltos-expressao-desenvolvida-por-cientistas-ingleses-relaciona/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2011-segunda-aplicacao/segundo-dia/"
+  ]
+ },
  "154": {
   "enunciado": "Num labirinto de parque, representado por uma malha de quadrados de 1 cm de lado, há sete crianças, marcadas pela inicial do nome: Ana (A), Carol (C), Samanta (S), Denise (D), Roberta (R), Eliana (E) e Larissa (L). Elas só se deslocam na vertical ou na horizontal.\n\nA pergunta: Ana está à mesma distância de Samanta e de quem?",
   "correta": "Como só se anda na vertical e na horizontal, a distância é a soma dos quadradinhos andados para os lados e para cima ou para baixo. Contando na malha a partir de Ana:\n- Samanta: 4 para a direita e 1 para baixo = **5 cm**;\n- Denise: 1 para a direita e 4 para baixo = **5 cm**;\n- Carol: 3 cm; Eliana: 6 cm; Larissa: 6 cm; Roberta: 10 cm.\n\nAna está à mesma distância (5 cm) de Samanta e de **Denise**. Resposta **B**.",
