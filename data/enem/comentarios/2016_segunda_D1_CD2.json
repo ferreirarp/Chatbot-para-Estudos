@@ -991,5 +991,513 @@
    "https://descomplica.com.br/gabarito-enem/questoes/2016-segunda-aplicacao/primeiro-dia/num-dia-em-que-temperatura-ambiente-e-de-37c-uma-pessoa-com-essa-mesma-temperatura-corporal/",
    "https://descomplica.com.br/gabarito-enem/questoes/2016-segunda-aplicacao/primeiro-dia"
   ]
+ },
+ "66": {
+  "enunciado": "Um pesticida **lipossolúvel**, que se acumula no organismo depois de ingerido, foi usado durante anos no Pantanal, onde existe a cadeia alimentar plâncton → pulga-d'água → lambari → piranha → tuiuiú. Nos lambaris, a concentração do pesticida foi de **6,1 ppm**.\n\nAs alternativas trazem tabelas com valores para plâncton, pulga-d'água, piranha e tuiuiú, nessa ordem: (A) 15,1; 10,3; 4,3; 1,2. (B) 6,1 em todos. (C) 2,1; 4,3; 10,4; 14,3. (D) 2,1; 3,9; 4,1; 2,3. (E) 8,8; 5,8; 5,3; 9,6.\n\nA pergunta: qual resultado é compatível com a concentração do pesticida nos outros componentes da cadeia?",
+  "correta": "Um pesticida lipossolúvel se acumula na gordura e não é eliminado. Cada consumidor come muitos indivíduos do nível anterior e acumula o pesticida de todos eles: a concentração **aumenta a cada nível trófico** (**magnificação trófica**, ou bioacumulação). Então:\n- plâncton e pulga-d'água, antes do lambari, devem ter **menos** que 6,1 ppm;\n- piranha e tuiuiú, depois do lambari, devem ter **mais** que 6,1 ppm, crescendo até o tuiuiú.\n\nSó a tabela C (2,1; 4,3; [6,1]; 10,4; 14,3) cresce do começo ao fim da cadeia. Resposta **C**.",
+  "distratores": {
+   "A": "A concentração diminui ao longo da cadeia, o contrário do acúmulo de um pesticida lipossolúvel.",
+   "B": "Valores iguais em toda a cadeia ignoram o acúmulo de um nível para o outro.",
+   "D": "Os valores sobem até a piranha (4,1), mas ficam abaixo dos 6,1 ppm do lambari e caem no tuiuiú, o último consumidor.",
+   "E": "O plâncton (8,8) e a pulga-d'água (5,8) ficariam com mais pesticida que níveis seguintes, e a piranha (5,3) com menos que o lambari."
+  },
+  "dica": "Um pesticida que não é eliminado passa de presa para predador. Em qual ponto da cadeia ele estará mais concentrado?",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão do 1º dia do ENEM 2016, 2ª aplicação, que corresponde à 66 do caderno amarelo (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2016-segunda-aplicacao/primeiro-dia/suponha-que-um-pesticida-lipossoluvel-que-se-acumula-no-organismo-apos-ser-ingerido/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Ecologia e ciências ambientais",
+    "topico": "Problemas ambientais: mudanças climáticas, efeito estufa; desmatamento; erosão; poluição da água, do solo e do ar",
+    "subtopico": "Magnificação trófica de pesticidas"
+   },
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Ecologia e ciências ambientais",
+    "topico": "A comunidade biológica: teia alimentar, sucessão e comunidade clímax",
+    "subtopico": "Cadeia alimentar do Pantanal"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** aplicar o conceito de magnificação trófica para prever concentrações de um pesticida ao longo de uma cadeia alimentar.\n\n**O que facilita:** o enunciado avisa que o pesticida é lipossolúvel e se acumula, e dá o valor de um nível intermediário.\n\n**O que dificulta:** o aluno precisa conferir duas condições ao mesmo tempo (menos antes do lambari, mais depois); D atrai porque começa crescendo.\n\n**Fonte:** há resolução publicada desta questão (ver recursos); a resposta foi refeita aqui por dois caminhos (a leitura da alternativa certa e a eliminação das outras) e coincide com o gabarito oficial.\n\n**Dados do INEP:** habilidade H12 de Ciências da Natureza (avaliar impactos em ambientes naturais decorrentes de atividades sociais ou econômicas, considerando interesses contraditórios).\n\n**Habilidade na questão:** A H12 pede avaliar impactos em ambientes naturais decorrentes de atividades sociais ou econômicas, considerando interesses contraditórios; aqui o passo decisivo é prever o efeito do uso agrícola do pesticida sobre os animais do topo da cadeia.",
+   "em_sala": "Faça uma simulação com fichas: cada \"pulga-d'água\" recebe fichas de vários \"plânctons\", cada \"lambari\" junta as de várias pulgas, e assim por diante; no fim, compare quantas fichas o tuiuiú acumulou.",
+   "atualidades": "O DDT, inseticida lipossolúvel que se acumula nas cadeias alimentares, teve o uso agrícola proibido no Brasil e em muitos outros países.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão do 1º dia do ENEM 2016, 2ª aplicação, que corresponde à 66 do caderno amarelo (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2016-segunda-aplicacao/primeiro-dia/suponha-que-um-pesticida-lipossoluvel-que-se-acumula-no-organismo-apos-ser-ingerido/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2016-segunda-aplicacao/primeiro-dia/suponha-que-um-pesticida-lipossoluvel-que-se-acumula-no-organismo-apos-ser-ingerido/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2016-segunda-aplicacao/primeiro-dia"
+  ]
+ },
+ "67": {
+  "enunciado": "Na análise de metais em amostras ambientais, como água de rio ou de mar, é comum adicionar um ácido mineral forte, em geral ácido nítrico (HNO₃), para impedir que compostos pouco solúveis desses metais precipitem com o tempo.\n\nA pergunta: se houver precipitação, por que o resultado da análise pode ficar **menor** que o real?",
+  "correta": "Ao precipitar, parte dos metais sai da solução e passa para um **sólido** (precipitado), que se deposita no fundo ou nas paredes do frasco. A análise mede o metal na solução; o que foi para o sólido deixa de ser contado, e o resultado sai menor que o real (subestimado). Resposta **A**.",
+  "distratores": {
+   "B": "A precipitação forma um sólido; não leva os metais para o ar.",
+   "C": "Os metais não mudam de natureza: continuam sendo metais, só que num composto sólido.",
+   "D": "Precipitar é formar uma fase sólida, e não uma fase líquida imiscível.",
+   "E": "A reação com o recipiente não é o fenômeno descrito; o texto fala em precipitação de compostos dos metais."
+  },
+  "dica": "O que é precipitação? Para onde vai o metal que precipita?",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão do 1º dia do ENEM 2016, 2ª aplicação, que corresponde à 67 do caderno amarelo (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2016-segunda-aplicacao/primeiro-dia/os-metodos-empregados-nas-analises-quimicas-sao-ferramentas-importantes-para-se-conhecer-a-composicao-dos-diversos/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Química",
+    "conteudo": "Água",
+    "topico": "Solubilidade",
+    "subtopico": "Precipitação de compostos pouco solúveis"
+   },
+   {
+    "disciplina": "Química",
+    "conteudo": "Relações da Química com as Tecnologias, a Sociedade e o Meio Ambiente",
+    "topico": "Poluição e tratamento de água",
+    "subtopico": "Análise de metais em amostras ambientais"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** relacionar a precipitação à perda de parte do analito para a fase sólida e à subestimação do resultado.\n\n**O que facilita:** o próprio texto liga a precipitação ao risco de subestimar o resultado.\n\n**O que dificulta:** o aluno precisa saber que precipitado é sólido; D e B trocam a fase formada.\n\n**Fonte:** há resolução publicada desta questão (ver recursos); a resposta foi refeita aqui por dois caminhos (a leitura da alternativa certa e a eliminação das outras) e coincide com o gabarito oficial.\n\n**Dados do INEP:** habilidade H19 de Ciências da Natureza (avaliar métodos, processos ou procedimentos das ciências naturais que contribuam para diagnosticar ou solucionar problemas de ordem social, econômica ou ambiental).\n\n**Habilidade na questão:** A H19 pede avaliar métodos, processos ou procedimentos das ciências naturais que contribuam para diagnosticar ou solucionar problemas de ordem social, econômica ou ambiental; aqui o passo decisivo é entender por que o procedimento (acidificar a amostra) evita um erro na análise ambiental.",
+   "em_sala": "Mostre a formação de um precipitado em tubo de ensaio e pergunte à turma o que aconteceria com a medida da concentração se só o líquido de cima fosse analisado.",
+   "atualidades": "A Resolução Conama 357/2005 define limites de metais como chumbo, mercúrio e cádmio nas águas brasileiras, e a fiscalização depende de análises químicas confiáveis.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão do 1º dia do ENEM 2016, 2ª aplicação, que corresponde à 67 do caderno amarelo (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2016-segunda-aplicacao/primeiro-dia/os-metodos-empregados-nas-analises-quimicas-sao-ferramentas-importantes-para-se-conhecer-a-composicao-dos-diversos/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2016-segunda-aplicacao/primeiro-dia/os-metodos-empregados-nas-analises-quimicas-sao-ferramentas-importantes-para-se-conhecer-a-composicao-dos-diversos/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2016-segunda-aplicacao/primeiro-dia"
+  ]
+ },
+ "68": {
+  "enunciado": "O **paclitaxel** é um fármaco usado na quimioterapia de tumores de ovário, mama e pulmão. Ele foi isolado da casca de uma árvore (*Taxus brevifolia*) e hoje é obtido por rota semissintética. Sua ação contra o tumor envolve a ligação à **tubulina**, interferindo na função dos **microtúbulos**.\n\nA pergunta: que função celular é afetada diretamente pelo paclitaxel?",
+  "correta": "A tubulina é a proteína que forma os **microtúbulos**. Na divisão celular, os microtúbulos formam o **fuso mitótico**, que separa os cromossomos entre as células-filhas. Se os microtúbulos não funcionam, a célula não completa a **divisão**. Como as células do tumor se dividem muito, elas são atingidas. Resposta **A**.",
+  "distratores": {
+   "B": "O transporte passivo acontece pela membrana, a favor do gradiente, sem depender de microtúbulos.",
+   "C": "O equilíbrio osmótico depende da passagem de água pela membrana, e não dos microtúbulos.",
+   "D": "A geração de energia (ATP) acontece principalmente nas mitocôndrias.",
+   "E": "A síntese de proteínas acontece nos ribossomos."
+  },
+  "dica": "Que estrutura formada por microtúbulos separa os cromossomos quando a célula se divide?",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão do 1º dia do ENEM 2016, 2ª aplicação, que corresponde à 68 do caderno amarelo (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2016-segunda-aplicacao/primeiro-dia/o-paclitaxel-e-um-triterpeno-poli-hidroxilado-que-foi-originalmente-isolado-da-casca/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Moléculas, células e tecidos",
+    "topico": "Divisão celular",
+    "subtopico": "Fuso mitótico e ação de quimioterápicos"
+   },
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Moléculas, células e tecidos",
+    "topico": "Estrutura e fisiologia celular: membrana, citoplasma e núcleo",
+    "subtopico": "Citoesqueleto: microtúbulos e tubulina"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** relacionar a ação de um quimioterápico sobre os microtúbulos à interrupção da divisão celular.\n\n**O que facilita:** o texto informa o alvo do fármaco (tubulina e microtúbulos) e o uso contra tumores, que crescem por divisão celular.\n\n**O que dificulta:** o aluno precisa saber que os microtúbulos formam o fuso mitótico; o vocabulário químico do início do texto (triterpeno poli-hidroxilado) não é necessário para responder.\n\n**Fonte:** há resolução publicada desta questão (ver recursos); a resposta foi refeita aqui por dois caminhos (a leitura da alternativa certa e a eliminação das outras) e coincide com o gabarito oficial.\n\n**Dados do INEP:** habilidade H30 de Ciências da Natureza (avaliar propostas de alcance individual ou coletivo, identificando aquelas que visam à preservação e a implementação da saúde individual, coletiva ou do ambiente).\n\n**Habilidade na questão:** A H30 pede avaliar propostas de alcance individual ou coletivo, identificando aquelas que visam à preservação e a implementação da saúde individual, coletiva ou do ambiente; aqui o passo decisivo é entender como o fármaco age para tratar o câncer.",
+   "em_sala": "Mostre imagens das fases da mitose com o fuso destacado e peça que a turma explique em que fase uma célula tratada com paclitaxel ficaria parada.",
+   "atualidades": "Fármacos de origem vegetal, como o paclitaxel, são um argumento usado na defesa da conservação das florestas, que podem guardar substâncias ainda não estudadas.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão do 1º dia do ENEM 2016, 2ª aplicação, que corresponde à 68 do caderno amarelo (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2016-segunda-aplicacao/primeiro-dia/o-paclitaxel-e-um-triterpeno-poli-hidroxilado-que-foi-originalmente-isolado-da-casca/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2016-segunda-aplicacao/primeiro-dia/o-paclitaxel-e-um-triterpeno-poli-hidroxilado-que-foi-originalmente-isolado-da-casca/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2016-segunda-aplicacao/primeiro-dia"
+  ]
+ },
+ "69": {
+  "enunciado": "Recomenda-se instalar o ar-condicionado na parte de cima da parede. A maioria dos fluidos, quando aquecidos, se expande, fica menos densa e sobe; quando resfriados, ficam mais densos e descem.\n\nA pergunta: por que essa sugestão reduz o consumo de energia?",
+  "correta": "O ar frio que sai do aparelho, mais denso, **desce**; o ar quente do cômodo, menos denso, **sobe** até o aparelho, onde é resfriado. Forma-se uma **corrente de convecção** que mistura o ar do cômodo todo sem esforço extra. Assim o cômodo esfria por igual mais depressa, e o aparelho trabalha menos. Resposta **D**.",
+  "distratores": {
+   "A": "A posição do aparelho não muda a umidade do ar; o texto trata da circulação do ar quente e frio.",
+   "B": "O processo descrito é a convecção dentro do cômodo, e não a condução de calor para fora dele.",
+   "C": "O escoamento da água condensada não depende da altura do aparelho na parede e não é o assunto do texto.",
+   "E": "A posição na parede não muda o calor emitido pelo aparelho."
+  },
+  "dica": "Para onde vai o ar frio que sai do aparelho? E o ar quente do cômodo? Que movimento se forma?",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão do 1º dia do ENEM 2016, 2ª aplicação, que corresponde à 69 do caderno amarelo (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2016-segunda-aplicacao/primeiro-dia/para-instalacao-de-um-aparelho-de-ar-condicionado-e-sugerido-que-ele-seja-colocado-na-parte/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Física",
+    "conteudo": "O calor e os fenômenos térmicos",
+    "topico": "Transferência de calor e equilíbrio térmico",
+    "subtopico": "Convecção do ar num cômodo"
+   },
+   {
+    "disciplina": "Física",
+    "conteudo": "O calor e os fenômenos térmicos",
+    "topico": "Aplicações e fenômenos térmicos de uso cotidiano",
+    "subtopico": "Posição do ar-condicionado"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** explicar a posição recomendada do ar-condicionado pelas correntes de convecção.\n\n**O que facilita:** o texto já descreve o comportamento do ar quente e do ar frio.\n\n**O que dificulta:** o aluno precisa passar da descrição (fluido quente sobe, frio desce) para a consequência (circulação no cômodo); B usa um processo de transmissão de calor diferente.\n\n**Fonte:** há resolução publicada desta questão (ver recursos); a resposta foi refeita aqui por dois caminhos (a leitura da alternativa certa e a eliminação das outras) e coincide com o gabarito oficial.\n\n**Dados do INEP:** habilidade H6 de Ciências da Natureza (relacionar informações para compreender manuais de instalação ou utilização de aparelhos, ou sistemas tecnológicos de uso comum).\n\n**Habilidade na questão:** A H6 pede relacionar informações para compreender manuais de instalação ou utilização de aparelhos, ou sistemas tecnológicos de uso comum; aqui o passo decisivo é justificar uma recomendação de instalação pelo fenômeno da convecção.",
+   "em_sala": "Pergunte à turma por que o congelador das geladeiras antigas ficava em cima e o aquecedor elétrico deve ficar perto do chão; use as respostas para fixar a ideia de convecção.",
+   "atualidades": "O selo Procel, do programa brasileiro de conservação de energia elétrica, indica os modelos de ar-condicionado mais eficientes.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão do 1º dia do ENEM 2016, 2ª aplicação, que corresponde à 69 do caderno amarelo (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2016-segunda-aplicacao/primeiro-dia/para-instalacao-de-um-aparelho-de-ar-condicionado-e-sugerido-que-ele-seja-colocado-na-parte/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2016-segunda-aplicacao/primeiro-dia/para-instalacao-de-um-aparelho-de-ar-condicionado-e-sugerido-que-ele-seja-colocado-na-parte/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2016-segunda-aplicacao/primeiro-dia"
+  ]
+ },
+ "70": {
+  "enunciado": "O motor a gasolina é uma máquina térmica com quatro etapas: admissão, compressão, explosão/expansão e escape. O diagrama pressão × volume mostra o ciclo: de A até B, a pressão fica constante e o volume aumenta; de B até C, o volume diminui e a pressão sobe; de C até D, a pressão sobe muito com o volume constante; de D até E, o volume aumenta e a pressão cai; de E até B, a pressão cai com o volume constante; e de B volta para A. A mistura ar/combustível entra em combustão por uma centelha elétrica.\n\nA pergunta: em que ponto do ciclo é produzida a centelha?",
+  "correta": "Associe cada trecho a uma etapa:\n- A → B: **admissão** (a mistura entra, o volume aumenta à pressão constante);\n- B → C: **compressão** (o pistão sobe e comprime a mistura);\n- C → D: **explosão** (a combustão eleva a pressão de repente, com volume constante);\n- D → E: **expansão** (os gases empurram o pistão);\n- E → B → A: **escape**.\n\nA centelha acende a mistura no fim da compressão, no início do aumento brusco de pressão: no ponto **C**. Resposta **C**.",
+  "distratores": {
+   "A": "Em A começa a admissão: a mistura ainda está entrando no cilindro.",
+   "B": "Em B termina a admissão e começa a compressão; a mistura ainda não foi comprimida.",
+   "D": "Em D a explosão já aconteceu: a pressão está no máximo e começa a expansão.",
+   "E": "Em E termina a expansão e começa o escape dos gases queimados."
+  },
+  "dica": "Em qual trecho a pressão sobe de repente sem mudar o volume? A centelha acontece no começo desse trecho.",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão do 1º dia do ENEM 2016, 2ª aplicação, que corresponde à 70 do caderno amarelo (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2016-segunda-aplicacao/primeiro-dia/o-motor-de-combustao-interna-utilizado-no-transporte-de-pessoas-e-cargas-e-uma-maquina-termica/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Física",
+    "conteudo": "O calor e os fenômenos térmicos",
+    "topico": "Máquinas térmicas",
+    "subtopico": "Ciclo do motor a gasolina no diagrama P × V"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** associar as etapas do motor a gasolina aos trechos do diagrama pressão × volume e localizar a centelha.\n\n**O que facilita:** o enunciado lista as quatro etapas, e o diagrama tem setas indicando o sentido do ciclo.\n\n**O que dificulta:** o aluno precisa interpretar cada trecho do gráfico (volume constante, pressão constante) e ligar a centelha ao início da explosão, e não ao seu fim (D).\n\n**Fonte:** há resolução publicada desta questão (ver recursos); a resposta foi refeita aqui por dois caminhos (a leitura da alternativa certa e a eliminação das outras) e coincide com o gabarito oficial.\n\n**Dados do INEP:** habilidade H17 de Ciências da Natureza (relacionar informações apresentadas em diferentes formas de linguagem e representação usadas nas ciências físicas, químicas ou biológicas, como texto discursivo, gráficos, tabelas, relações matemáticas ou linguagem simbólica).\n\n**Habilidade na questão:** A H17 pede relacionar informações apresentadas em diferentes formas de linguagem e representação usadas nas ciências físicas, químicas ou biológicas, como texto discursivo, gráficos, tabelas, relações matemáticas ou linguagem simbólica; aqui o passo decisivo é ligar a descrição das etapas do motor aos trechos do diagrama P × V.",
+   "em_sala": "Mostre uma animação do motor de quatro tempos e peça que os alunos pausem em cada tempo e apontem o trecho correspondente no diagrama.",
+   "atualidades": "Os carros flex brasileiros usam o mesmo tipo de ciclo com centelha, funcionando com gasolina, etanol ou mistura dos dois.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão do 1º dia do ENEM 2016, 2ª aplicação, que corresponde à 70 do caderno amarelo (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2016-segunda-aplicacao/primeiro-dia/o-motor-de-combustao-interna-utilizado-no-transporte-de-pessoas-e-cargas-e-uma-maquina-termica/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2016-segunda-aplicacao/primeiro-dia/o-motor-de-combustao-interna-utilizado-no-transporte-de-pessoas-e-cargas-e-uma-maquina-termica/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2016-segunda-aplicacao/primeiro-dia"
+  ]
+ },
+ "71": {
+  "enunciado": "Utensílios e ferramentas com ferro tendem a enferrujar. A corrosão é um processo eletroquímico em que se forma óxido de ferro(III) hidratado, a ferrugem, segundo a equação geral:\n\n4 Fe(s) + 3 O₂(g) + 2 H₂O(l) → 2 Fe₂O₃·H₂O(s)\n\nA pergunta: como se pode impedir a corrosão desses utensílios?",
+  "correta": "A equação mostra que a ferrugem precisa de **ferro, oxigênio e água** ao mesmo tempo. Se a superfície for **impermeabilizada** (com tinta, verniz, óleo ou graxa), o ferro deixa de ter contato com o **ar úmido**, e a reação não acontece. Resposta **C**.",
+  "distratores": {
+   "A": "Polir a superfície expõe ferro novo ao ar úmido; a corrosão continua.",
+   "B": "O calor não aparece como reagente; isolar termicamente não impede o contato com oxigênio e água.",
+   "D": "A ferrugem é uma reação química do ferro, e não uma ação de bactérias.",
+   "E": "O contato com outros objetos não é a causa; dentro de uma embalagem comum ainda há ar úmido."
+  },
+  "dica": "Olhe os reagentes da equação. Qual deles você consegue afastar do utensílio?",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão do 1º dia do ENEM 2016, 2ª aplicação, que corresponde à 71 do caderno amarelo (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2016-segunda-aplicacao/primeiro-dia/utensilios-de-uso-cotidiano-e-ferramentas-que-contem-ferro-em-sua-liga-metalica-tendem-sofrer/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Química",
+    "conteudo": "Transformações Químicas e Energia",
+    "topico": "Reação de oxirredução",
+    "subtopico": "Corrosão do ferro"
+   },
+   {
+    "disciplina": "Química",
+    "conteudo": "Materiais, suas propriedades e usos",
+    "topico": "Ferro, cobre e alumínio",
+    "subtopico": "Proteção do ferro contra a ferrugem"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** identificar, a partir da equação da corrosão, que isolar o ferro do ar úmido impede a formação de ferrugem.\n\n**O que facilita:** a equação mostra os reagentes, e só uma alternativa fala em afastar oxigênio e água.\n\n**O que dificulta:** A parece um cuidado útil, mas polir remove a camada protetora e expõe ferro novo; o aluno precisa ligar a proteção aos reagentes da equação.\n\n**Fonte:** há resolução publicada desta questão (ver recursos); a resposta foi refeita aqui por dois caminhos (a leitura da alternativa certa e a eliminação das outras) e coincide com o gabarito oficial.\n\n**Dados do INEP:** habilidade H25 de Ciências da Natureza (caracterizar materiais ou substâncias, identificando etapas, rendimentos ou implicações biológicas, sociais, econômicas ou ambientais de sua obtenção ou produção).\n\n**Habilidade na questão:** A H25 pede caracterizar materiais ou substâncias, identificando etapas, rendimentos ou implicações biológicas, sociais, econômicas ou ambientais de sua obtenção ou produção; aqui o passo decisivo é usar a reação de corrosão para escolher a proteção do material.",
+   "em_sala": "Proponha um experimento: pregos em quatro tubos (ar seco, água fervida coberta com óleo, água exposta ao ar e prego pintado) observados por uma semana.",
+   "atualidades": "Pontes e estruturas metálicas recebem pintura e, em alguns casos, galvanização (camada de zinco) para evitar a corrosão.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão do 1º dia do ENEM 2016, 2ª aplicação, que corresponde à 71 do caderno amarelo (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2016-segunda-aplicacao/primeiro-dia/utensilios-de-uso-cotidiano-e-ferramentas-que-contem-ferro-em-sua-liga-metalica-tendem-sofrer/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2016-segunda-aplicacao/primeiro-dia/utensilios-de-uso-cotidiano-e-ferramentas-que-contem-ferro-em-sua-liga-metalica-tendem-sofrer/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2016-segunda-aplicacao/primeiro-dia"
+  ]
+ },
+ "72": {
+  "enunciado": "Alguns organismos **extremófilos**, chamados **acidófilos**, sobrevivem em ambientes muito ácidos. Uma das razões é que as membranas deles têm lipídios formados por **éteres**, em vez dos **ésteres de glicerol** comuns nos outros seres vivos (mesófilos). Isso preserva a membrana mesmo em acidez extrema.\n\nA pergunta: como se classifica a degradação das membranas dos organismos **não extremófilos** em meio ácido?",
+  "correta": "As membranas comuns têm lipídios com ligações **éster**. Em meio ácido, os ésteres reagem com a água e se quebram em ácido graxo e álcool (glicerol): é a **hidrólise ácida**. As ligações éter dos acidófilos resistem a essa reação. Resposta **A**.",
+  "distratores": {
+   "B": "Termólise é a decomposição pelo calor; o texto trata do efeito da acidez.",
+   "C": "Eterificação é a formação de éteres, e não a degradação de ésteres.",
+   "D": "Condensação é a reação que forma o éster (liberando água), o contrário da degradação.",
+   "E": "Saponificação é a hidrólise de ésteres em meio **básico** (formando sabão), e não em meio ácido."
+  },
+  "dica": "Que reação quebra um éster usando água? Em que meio ela recebe o nome de saponificação?",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão do 1º dia do ENEM 2016, 2ª aplicação, que corresponde à 72 do caderno amarelo (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2016-segunda-aplicacao/primeiro-dia/descoberta-dos-organismos-extremofilos-foi-uma-surpresa-para-os-pesquisadores-alguns-desses/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Química",
+    "conteudo": "Compostos de Carbono",
+    "topico": "Estrutura e propriedades de compostos orgânicos oxigenados",
+    "subtopico": "Hidrólise ácida de ésteres"
+   },
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Identidade dos seres vivos",
+    "topico": "Funções vitais dos seres vivos e sua relação com a adaptação desses organismos a diferentes ambientes",
+    "subtopico": "Membranas de organismos extremófilos"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** classificar como hidrólise a degradação, em meio ácido, de lipídios com ligações éster.\n\n**O que facilita:** o texto destaca a diferença entre éteres e ésteres, que é a pista para a reação.\n\n**O que dificulta:** E atrai quem lembra que saponificação também quebra ésteres, sem notar que ela ocorre em meio básico; C e D exigem saber o sentido de cada reação.\n\n**Fonte:** há resolução publicada desta questão (ver recursos); a resposta foi refeita aqui por dois caminhos (a leitura da alternativa certa e a eliminação das outras) e coincide com o gabarito oficial.\n\n**Dados do INEP:** habilidade H24 de Ciências da Natureza (utilizar códigos e nomenclatura da química para caracterizar materiais, substâncias ou transformações químicas).\n\n**Habilidade na questão:** A H24 pede utilizar códigos e nomenclatura da química para caracterizar materiais, substâncias ou transformações químicas; aqui o passo decisivo é nomear corretamente a reação de quebra do éster em meio ácido.",
+   "em_sala": "Escreva no quadro a reação de formação de um éster (condensação) e a reação inversa (hidrólise), e peça que a turma diga o que muda em meio ácido e em meio básico.",
+   "atualidades": "Organismos extremófilos são estudados pela astrobiologia como modelos de vida possível em outros planetas e luas.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão do 1º dia do ENEM 2016, 2ª aplicação, que corresponde à 72 do caderno amarelo (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2016-segunda-aplicacao/primeiro-dia/descoberta-dos-organismos-extremofilos-foi-uma-surpresa-para-os-pesquisadores-alguns-desses/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2016-segunda-aplicacao/primeiro-dia/descoberta-dos-organismos-extremofilos-foi-uma-surpresa-para-os-pesquisadores-alguns-desses/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2016-segunda-aplicacao/primeiro-dia"
+  ]
+ },
+ "73": {
+  "enunciado": "A energia nuclear é uma alternativa aos combustíveis fósseis, baseada na **fissão controlada do urânio** por nêutrons:\n\n²³⁵U + n → ⁹⁵Sr + ¹³⁹Xe + 2 n + energia\n\nUm grande risco é o **lixo atômico**, que exige tratamento e armazenamento rigorosos para evitar vazamentos.\n\nA pergunta: por que esse lixo é prejudicial?",
+  "correta": "Os produtos da fissão (como os isótopos de estrôncio e xenônio) e outros materiais do reator são **radioativos**: continuam a **emitir radiação** por muito tempo. Essa radiação pode danificar células e o DNA e causar doenças, como o câncer. Resposta **E**.",
+  "distratores": {
+   "A": "O lixo radioativo não favorece microrganismos; a radiação é prejudicial às células.",
+   "B": "Os nêutrons livres são produzidos dentro do reator, na fissão; o problema do lixo é a radiação emitida pelos isótopos radioativos.",
+   "C": "O risco principal do lixo atômico não é mudar a composição da atmosfera; é a radiação.",
+   "D": "O calor da fissão não acentua o efeito estufa; a energia nuclear quase não emite gases de efeito estufa na geração."
+  },
+  "dica": "O que os produtos da fissão continuam fazendo depois que saem do reator?",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão do 1º dia do ENEM 2016, 2ª aplicação, que corresponde à 73 do caderno amarelo (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2016-segunda-aplicacao/primeiro-dia/energia-nuclear-e-uma-alternativa-aos-combustiveis-fosseis-que-se-nao-gerenciada-de-forma-correta/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Química",
+    "conteudo": "Energias Químicas no Cotidiano",
+    "topico": "Lixo atômico",
+    "subtopico": "Rejeitos radioativos da fissão"
+   },
+   {
+    "disciplina": "Química",
+    "conteudo": "Transformações Químicas e Energia",
+    "topico": "Reações de fissão e fusão nuclear",
+    "subtopico": "Fissão do urânio-235"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** reconhecer a emissão de radiação como o perigo do lixo atômico.\n\n**O que facilita:** a ideia de que o lixo nuclear é radioativo é bastante conhecida.\n\n**O que dificulta:** B e D usam elementos reais do processo (nêutrons, calor) e podem confundir quem não separa o funcionamento do reator do problema do lixo.\n\n**Fonte:** há resolução publicada desta questão (ver recursos); a resposta foi refeita aqui por dois caminhos (a leitura da alternativa certa e a eliminação das outras) e coincide com o gabarito oficial.\n\n**Dados do INEP:** habilidade H26 de Ciências da Natureza (avaliar implicações sociais, ambientais e/ou econômicas na produção ou no consumo de recursos energéticos ou minerais, identificando transformações químicas ou de energia envolvidas nesses processos).\n\n**Habilidade na questão:** A H26 pede avaliar implicações sociais, ambientais e/ou econômicas na produção ou no consumo de recursos energéticos ou minerais, identificando transformações químicas ou de energia envolvidas nesses processos; aqui o passo decisivo é apontar o risco ambiental do rejeito da fissão.",
+   "em_sala": "Organize um debate sobre vantagens e desvantagens da energia nuclear, pedindo que cada grupo traga um dado sobre emissões, custo ou rejeitos.",
+   "atualidades": "O acidente de Goiânia (1987), com uma cápsula de césio-137 abandonada, é lembrado no Brasil como exemplo dos riscos do material radioativo mal guardado.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão do 1º dia do ENEM 2016, 2ª aplicação, que corresponde à 73 do caderno amarelo (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2016-segunda-aplicacao/primeiro-dia/energia-nuclear-e-uma-alternativa-aos-combustiveis-fosseis-que-se-nao-gerenciada-de-forma-correta/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2016-segunda-aplicacao/primeiro-dia/energia-nuclear-e-uma-alternativa-aos-combustiveis-fosseis-que-se-nao-gerenciada-de-forma-correta/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2016-segunda-aplicacao/primeiro-dia"
+  ]
+ },
+ "74": {
+  "enunciado": "O esquema mostra um ciclo biogeoquímico. No centro está um **estado gasoso** que as **plantas** absorvem e devolvem. Plantas, herbívoros e carnívoros devolvem o gás ao ambiente; a **morte** leva à **decomposição**, que também devolve o gás, ou a um **depósito subterrâneo**, de onde a matéria volta ao estado gasoso pela **combustão**.\n\nA pergunta: de que elemento é esse ciclo?",
+  "correta": "As pistas apontam para o **carbono**:\n- as plantas retiram o gás (CO₂) do ar na **fotossíntese** e o devolvem na respiração;\n- os animais devolvem CO₂ pela **respiração**;\n- a decomposição dos mortos também libera CO₂;\n- os **depósitos subterrâneos** são os combustíveis fósseis (petróleo, carvão, gás natural), que voltam à atmosfera como CO₂ na **combustão**.\n\nResposta **D**.",
+  "distratores": {
+   "A": "O ciclo da água passa por evaporação, chuva e transpiração; a combustão de depósitos subterrâneos não faz parte dele.",
+   "B": "O fósforo não tem uma fase gasosa importante; seu ciclo passa pelas rochas e pelo solo.",
+   "C": "O enxofre tem compostos gasosos, mas não é absorvido pelas plantas como gás nem devolvido por todos os seres na respiração.",
+   "E": "O nitrogênio do ar é fixado por bactérias, e não absorvido diretamente pelas plantas; a combustão de depósitos fósseis não é a etapa típica do seu ciclo."
+  },
+  "dica": "Qual gás as plantas absorvem e todos os seres vivos devolvem? O que há nos depósitos subterrâneos que é queimado?",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão do 1º dia do ENEM 2016, 2ª aplicação, que corresponde à 74 do caderno amarelo (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2016-segunda-aplicacao/primeiro-dia/os-seres-vivos-mantem-constantes-trocas-de-materia-com-o-ambiente-mediante-processos/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Ecologia e ciências ambientais",
+    "topico": "Ciclos biogeoquímicos",
+    "subtopico": "Ciclo do carbono"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** identificar o ciclo do carbono num esquema com fotossíntese, respiração, decomposição e combustão de fósseis.\n\n**O que facilita:** a combustão de depósitos subterrâneos é uma pista forte para os combustíveis fósseis e o carbono.\n\n**O que dificulta:** o esquema não traz nomes de substâncias; o aluno precisa reconhecer os processos pelas setas e excluir o nitrogênio, que também tem fase gasosa.\n\n**Fonte:** há resolução publicada desta questão (ver recursos); a resposta foi refeita aqui por dois caminhos (a leitura da alternativa certa e a eliminação das outras) e coincide com o gabarito oficial.\n\n**Dados do INEP:** habilidade H9 de Ciências da Natureza (compreender a importância dos ciclos biogeoquímicos ou do fluxo energia para a vida, ou da ação de agentes ou fenômenos que podem causar alterações nesses processos).\n\n**Habilidade na questão:** A H9 pede compreender a importância dos ciclos biogeoquímicos ou do fluxo energia para a vida, ou da ação de agentes ou fenômenos que podem causar alterações nesses processos; aqui o passo decisivo é reconhecer o ciclo do carbono pelas suas etapas.",
+   "em_sala": "Peça que os alunos copiem o esquema e escrevam, em cada seta, o nome do processo (fotossíntese, respiração, decomposição, fossilização, combustão).",
+   "atualidades": "A queima de combustíveis fósseis aumenta a quantidade de CO₂ na atmosfera e é a principal causa apontada pelo IPCC para o aquecimento global.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão do 1º dia do ENEM 2016, 2ª aplicação, que corresponde à 74 do caderno amarelo (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2016-segunda-aplicacao/primeiro-dia/os-seres-vivos-mantem-constantes-trocas-de-materia-com-o-ambiente-mediante-processos/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2016-segunda-aplicacao/primeiro-dia/os-seres-vivos-mantem-constantes-trocas-de-materia-com-o-ambiente-mediante-processos/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2016-segunda-aplicacao/primeiro-dia"
+  ]
+ },
+ "75": {
+  "enunciado": "Uma lâmpada **LED** que funciona com **12 V** e corrente contínua de **0,45 A** produz a mesma quantidade de luz que uma lâmpada incandescente de **60 W**.\n\nA pergunta: quanto se reduz a potência consumida ao trocar a incandescente pela LED?",
+  "correta": "**Potência da LED:** P = U × i = 12 × 0,45 = **5,4 W**.\n\n**Redução:** 60 − 5,4 = **54,6 W**.\n\nResposta **A**.",
+  "distratores": {
+   "B": "É 60 × 0,45 = 27 W: multiplica a potência da incandescente pela corrente da LED, o que não tem sentido físico.",
+   "C": "Não identificamos a conta que leva a esse valor com os dados do enunciado.",
+   "D": "É a potência da própria LED (5,4 W), e não a redução.",
+   "E": "Não identificamos a conta que leva a esse valor com os dados do enunciado."
+  },
+  "dica": "Calcule a potência da LED com P = U × i. Depois subtraia de 60 W.",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão do 1º dia do ENEM 2016, 2ª aplicação, que corresponde à 75 do caderno amarelo (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2016-segunda-aplicacao/primeiro-dia/uma-lampada-led-diodo-emissor-de-luz-que-funciona-com-12v-e-corrente-continua-de-045a/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Física",
+    "conteudo": "Fenômenos Elétricos e Magnéticos",
+    "topico": "Relações entre grandezas elétricas: tensão, corrente, potência e energia",
+    "subtopico": "Potência elétrica P = U × i"
+   },
+   {
+    "disciplina": "Física",
+    "conteudo": "Fenômenos Elétricos e Magnéticos",
+    "topico": "Potência e consumo de energia em dispositivos elétricos",
+    "subtopico": "Economia de energia com lâmpadas LED"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** calcular a potência de uma lâmpada LED e a redução de consumo em relação à incandescente.\n\n**O que facilita:** a conta é direta (P = U × i) e os dados estão completos.\n\n**O que dificulta:** D atrai quem para no primeiro passo e marca a potência da LED, e não a redução pedida.\n\n**Fonte:** há resolução publicada desta questão (ver recursos); a resposta foi refeita aqui por dois caminhos (a leitura da alternativa certa e a eliminação das outras) e coincide com o gabarito oficial.\n\n**Dados do INEP:** habilidade H5 de Ciências da Natureza (dimensionar circuitos ou dispositivos elétricos de uso cotidiano).\n\n**Habilidade na questão:** A H5 pede dimensionar circuitos ou dispositivos elétricos de uso cotidiano; aqui o passo decisivo é calcular a potência do dispositivo a partir da tensão e da corrente.",
+   "em_sala": "Peça que os alunos calculem quanto uma família economizaria por mês trocando cinco lâmpadas incandescentes de 60 W por LEDs, supondo 5 horas de uso por dia e a tarifa da conta de luz de casa.",
+   "atualidades": "A venda de lâmpadas incandescentes comuns foi sendo proibida no Brasil a partir de 2012, por regras de eficiência energética, o que abriu espaço para as lâmpadas LED.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão do 1º dia do ENEM 2016, 2ª aplicação, que corresponde à 75 do caderno amarelo (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2016-segunda-aplicacao/primeiro-dia/uma-lampada-led-diodo-emissor-de-luz-que-funciona-com-12v-e-corrente-continua-de-045a/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2016-segunda-aplicacao/primeiro-dia/uma-lampada-led-diodo-emissor-de-luz-que-funciona-com-12v-e-corrente-continua-de-045a/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2016-segunda-aplicacao/primeiro-dia"
+  ]
  }
 }
