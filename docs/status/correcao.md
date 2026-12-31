@@ -94,7 +94,7 @@ com "_sublinhar_"/"*grifar*" literais da 2016 2ª apl. D2 Q121 no pedido do subs
    1824; conhecimento geral, conferir). Não é par trocado: Q19 (A) e Q21 não mostram sinal de troca. Pedido: conferir o
    gabarito no PDF/gabarito do INEP (caderno 3) e se o item foi anulado ou descartado; depois a Roberta decide (manter C,
    trocar para D, como na Q163 de 2011 D2, ou outra saída). Ao decidir, marcar "pronto" aqui; a ficha da Q20 só depois.
-13. Pedido da sessão de fichas (31/12): 2011 2ª apl. D2 **Q153** (`2011-reaplicacao-D2-CD6-Q153`, "O equilíbrio na
+13. **PRONTO (31/12): gabarito trocado de A para D por decisão da Roberta (31/12); ver Registro, 31/12. A ficha já pode ser feita.** Pedido da sessão de fichas (31/12): 2011 2ª apl. D2 **Q153** (`2011-reaplicacao-D2-CD6-Q153`, "O equilíbrio na
    conta dos saltos", A = Q × (12 + 3T/8) com Q = 1). Banco = **A** (fonte: microdados). Mas a função é do 1º grau: o
    gráfico é uma reta que passa por (0, 12) e (8, 15), que é a imagem `reaplicacao_D2_CD6_Q153_altD_ed1.png` (**D**); a
    imagem da A é uma curva que chega a 24 em T = 8. O Descomplica (página aberta em 31/12) dá **D** e chama de "gabarito
@@ -465,3 +465,9 @@ Sugestão à redação (não bloqueia): 2001, `descricao` do texto 1 — "pousa 
   a mais para Q157/Q158: só 2 de 84 candidatos marcaram D na Q157, o que combina com o item mais difícil do par. No
   banco regerado, a troca só muda essas oito. Verificador: 586 antes e depois. **Fichas:** usar a habilidade do banco; o aviso da
   regra 10 vai pedir a antiga nas oito, porque `comentarios.py` lê `data/enem/oficial/` (anotado em `problemas-front-back.md`).
+- 31/12: **pedido 13, 2011 2ª apl. D2 Q153: gabarito A (oficial) -> D em `edicoes.json`, com o sim da Roberta.** Os 5 gráficos
+  estão na ordem da prova (imagem da página do caderno 6 cinza guardada no projeto). A = 12 + 3T/8 é reta por (0, 12) e
+  (8, 15): só a D. O INEP descartou o item da nota (a TRI não convergiu), como na Q163. O PDF não traz gabarito e a página do INEP
+  não lista gabarito da 2ª aplicação; o arquivo de microdados não foi reaberto nesta conferência. Habilidade (H15) mantida.
+  No `banco_questoes.js` só mudou a letra da Q153, igual ao que o `gerar_banco.py` produz; as fichas feitas desde 27/12 ainda não
+  estão nesse arquivo e entram quando ele for gerado de novo.
