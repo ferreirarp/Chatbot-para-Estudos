@@ -17,7 +17,8 @@
 - Lote 1 (Q46-55): feito 31/12. Sem página encontrada: Q51, Q52. Atualidades de conhecimento geral (conferir):
   lei paulista 11.241/2002 (queima da palha); MIR desativada em 2001; Watson e Crick 1953; Lynn Margulis;
   Protocolo de Montreal 1987; missão DART 2022; reciclagem de latas no Brasil.
-- **Próximo lote exato:** lote 2, Q56-65, `r2016seg_D1_lote02_Q056_065.py`.
+- Lote 2 (Q56-65): feito 31/12, as 10 com página do Descomplica. Atualidades (conferir): malária na Amazônia e SUS; NBR 5410; OMS e resistência bacteriana; leis municipais de sacolas; perda de vegetação do Cerrado; tratamento de água com sais de ferro ou alumínio.
+- **Próximo lote exato:** lote 3, Q66-75, `r2016seg_D1_lote03_Q066_075.py`.
 
 **Estado geral das fichas (31/12):**
 - Com fichas completas: 2011-2026, todas as aplicações liberadas, exceto as abaixo.
