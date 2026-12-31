@@ -2,7 +2,7 @@
 
 **Sessão que continua (31/12):** session_01JkFeWkxDFAKnthWvmvVYmY ("ENEM 3c Fichas"), aberta por esta (session_01JkFeWmFqu4RYgQgnNUTC2e) com o lote 3 já aprovado.
 
-**Onde parou (31/12, noite):** 2020 digital D2 Natureza (Q91-135) em andamento, lotes 1 a 3 feitos (bloco abaixo).
+**Onde parou (31/12, noite):** 2020 digital D2 Natureza (Q91-135) em andamento, lotes 1 a 4 feitos (bloco abaixo).
 Antes: 2016 2ª aplicação D1 Natureza Q46-90 **completa**.
 **Próximo (ordem da Roberta, 31/12):** 1) Natureza da 2020 digital (D2, Q91-135); 2) o resto de 2009 (D1 Q51-90 e D2),
 da 2016 2ª aplicação (D1 Q1-45 Humanas e D2 CD7) e da 2020 digital, e a Q148 da 2014 3ª aplicação (gabarito já trocado
@@ -31,7 +31,11 @@ para E). Lote 6 de 2009 (Q51-60) fica para o item 2.
   termômetros de mercúrio pela Anvisa (2019); PNRS; operações do MP-RS contra leite adulterado (2013); DOF do Ibama;
   Dolly (1996) e vaca Vitória (2001); DEA em locais públicos; protetores térmicos de motores; epigenética e hábitos;
   enriquecimento das farinhas com ferro (2004).
-- Próximo lote exato: lote 4, Q121-130, arquivo `r2020dig_D2_lote04_Q121_130.py`.
+- Lote 4 (Q121-130): feito 31/12. Sem página encontrada: Q126 (3 buscas). Atualidades (conferir): fórmula do vidro
+  comum; inoculantes da Embrapa na soja; Luz para Todos (2003); metais de sacrifício; luminol e DNA na perícia;
+  anfíbios ameaçados; tabela nutricional; rotulagem frontal (2022) e erosão dentária; tubos de TV; Nobel de Química
+  2020 (CRISPR) e terapia para anemia falciforme aprovada em 2023 (Reino Unido e EUA).
+- Próximo lote exato: lote 5, Q131-135, arquivo `r2020dig_D2_lote05_Q131_135.py`.
 
 **2016 2ª aplicação D1, Natureza Q46-90 (pedido da Roberta, 31/12; **completa**):**
 - Arquivos: `scripts/fichas_enem/r2016seg_D1_comum.py` (cópia adaptada de `r2011rea_D1_comum.py`) e
