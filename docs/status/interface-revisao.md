@@ -15,6 +15,9 @@ Slug: `2d808deb-11af-4c66-af54-6bdd2a8b4583`. No ar desde 26/12/2026: 2013 regul
 - Tudo fica guardado no banco de dados da própria página. Ela não baixa nem anexa nada.
 - **Questão e página escaneada sempre juntas (pedido dela, 26/12):** lado a lado; até 860 px a prova já abre ampliada na coluna da questão e há os
   botões "As duas", "Questão" e "Prova"; até 560 px (celular), questão em cima e prova embaixo.
+- **Pouca altura para rolar no tablet (pedido dela, 31/12):** em toque, janela até 860 px de largura ou até 820 px de altura, as barras ficam
+  numa linha só e o campo de anotação fica recolhido no botão "Problema geral" / "Nota" (abre sozinho com algo escrito ou em "Tem problema").
+  No conserto, a barra de baixo some; com até 560 px de altura (teclado aberto), a de cima também. No PC com janela alta nada muda.
 - **Fonte (pedido dela, 26/12):** Open Sans, com negrito e itálico verdadeiros, e referências maiores e na cor do texto. Só nesta página;
   `questoes.html` segue com Source Serif 4, carregada sem o itálico verdadeiro (o navegador inclina as letras) e com seminegrito.
 
@@ -90,6 +93,13 @@ corrigir, borda errada, aprovar; as 7 aprovadas do D1 aparecem; celular (390 px)
 - Formatar, recortar, ajustar, desfazer, descartar e recarregar, a 1190, 720 e 390 px. As 73 figuras de enunciado foram reencontradas no PDF.
 - `receber` numa cópia: texto, estilo, figura no enunciado e em alternativa, tirar figura, conflito, segunda vez sem repetir.
 - Não testado: texto compartilhado (as duas provas no ar não têm), toque no celular (só mouse) e a página real com a conta dela.
+
+## Testes das barras compactas (31/12/2026)
+- Página simulada (jsdom), sem erros: abrir e recolher a anotação, guardar problema, separar, aprovar, passar de questão, entrar e sair do conserto.
+- **Não testado:** o desenho num navegador de verdade nem no tablet dela (esta sessão não tinha navegador). O ganho de altura é estimativa.
+- Para desfazer: versão anterior do artifact `1798393263-cc1f` e `git revert` do commit "Página de revisão: barras compactas no tablet".
+- Foi junto a Q132 do D2, que já tinha mudado no banco (travessões das falas).
+- Espera o pedido dela: Q058 do D1, borda errada na alternativa E ("sobra espaço branco à direita"), já anotada na página.
 
 ## Verificador
 27/12: ver o commit do conserto visual (mesmo número antes e depois). Em 26/12, 586 pendências no fim. Antes, o último número anotado era 585 (`revisao-humana.md`), de antes de juntar o trabalho das outras sessões;
