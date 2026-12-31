@@ -2,7 +2,7 @@
 
 **Sessão que continua (31/12):** session_01JkFeWkxDFAKnthWvmvVYmY ("ENEM 3c Fichas"), aberta por esta (session_01JkFeWmFqu4RYgQgnNUTC2e) com o lote 3 já aprovado.
 
-**Onde parou (31/12, noite):** 2020 digital D2 Natureza (Q91-135) em andamento, lote 1 feito (bloco abaixo).
+**Onde parou (31/12, noite):** 2020 digital D2 Natureza (Q91-135) em andamento, lotes 1 e 2 feitos (bloco abaixo).
 Antes: 2016 2ª aplicação D1 Natureza Q46-90 **completa**.
 **Próximo (ordem da Roberta, 31/12):** 1) Natureza da 2020 digital (D2, Q91-135); 2) o resto de 2009 (D1 Q51-90 e D2),
 da 2016 2ª aplicação (D1 Q1-45 Humanas e D2 CD7) e da 2020 digital, e a Q148 da 2014 3ª aplicação (gabarito já trocado
@@ -21,7 +21,11 @@ para E). Lote 6 de 2009 (Q51-60) fica para o item 2.
   Minamata (2013) e garimpo na Amazônia; sonar e ultrassonografia; Aneel e geração distribuída (2012); gene Pax6;
   carne cultivada e vacinas; PNRS e logística reversa de pilhas; apagão de Quebec (1989); Inmetro e metrologia legal;
   pupunha e palmito-juçara.
-- Próximo lote exato: lote 2, Q101-110, arquivo `r2020dig_D2_lote02_Q101_110.py`.
+- Lote 2 (Q101-110): feito 31/12, as 10 com página. Atualidades (conferir): armadilhas com feromônio (mosca-das-frutas,
+  broca-da-cana); garças e biguás; óleo no Nordeste (2019); meta europeia de 95 g/km (2021); curva S do Senna;
+  filogenia do SARS-CoV-2; paneleiras de Goiabeiras (Iphan); retenção de receita de antibióticos (Anvisa, 2010);
+  declínio de abelhas; calagem no Cerrado.
+- Próximo lote exato: lote 3, Q111-120, arquivo `r2020dig_D2_lote03_Q111_120.py`.
 
 **2016 2ª aplicação D1, Natureza Q46-90 (pedido da Roberta, 31/12; **completa**):**
 - Arquivos: `scripts/fichas_enem/r2016seg_D1_comum.py` (cópia adaptada de `r2011rea_D1_comum.py`) e

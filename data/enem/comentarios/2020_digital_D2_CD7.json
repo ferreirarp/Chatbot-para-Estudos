@@ -500,5 +500,507 @@
    "https://descomplica.com.br/gabarito-enem/questoes/2020-digital/segundo-dia/os-frutos-da-pupunha-tem-cerca-de-1g-em-populacoes-silvestres-no-acre-mas-chegam-70-g-em-plantas/",
    "https://descomplica.com.br/gabarito-enem/questoes/2020-digital/segundo-dia"
   ]
+ },
+ "101": {
+  "enunciado": "Os feromônios são substâncias de comunicação química entre insetos. Extraí-los para usar na lavoura no lugar de pesticidas é inviável, porque eles existem em concentração muito baixa; uma saída é sintetizar em laboratório o feromônio ou um isômero com a mesma atividade. O feromônio do enunciado é o **propanal** (CH₃–CH₂–CHO, um aldeído de três carbonos), e o substituto deve ser o seu **tautômero**.\n\nA pergunta: que substância representa esse substituto?",
+  "correta": "**Tautomeria** é um tipo de isomeria em que um átomo de hidrogênio muda de lugar e a ligação dupla se desloca, num equilíbrio entre duas formas. Num aldeído, o H do carbono vizinho ao C=O passa para o oxigênio, e a dupla vai para entre os dois carbonos: forma-se um **enol** (OH ligado a um carbono de dupla ligação).\n\nPara o propanal, o tautômero é o **CH₃–CH=CH–OH** (prop-1-en-1-ol), com a mesma fórmula C₃H₆O. É a estrutura da alternativa **C**.",
+  "distratores": {
+   "A": "A ciclopropanona tem fórmula C₃H₄O (dois hidrogênios a menos): não é isômero do propanal.",
+   "B": "A propanona (acetona) tem a mesma fórmula C₃H₆O e é isômero de função do propanal, mas não é seu tautômero: o enol do propanal não se converte em acetona.",
+   "D": "Essa estrutura é um álcool com quatro carbonos (C₄H₈O); o OH não está no carbono da dupla, então não é enol, e nem é isômero do propanal.",
+   "E": "O butanal tem quatro carbonos (C₄H₈O): é outro aldeído da mesma família, não um isômero."
+  },
+  "dica": "Conte os carbonos e os hidrogênios de cada estrutura. Qual delas tem a mesma fórmula do propanal e um OH ligado ao carbono de uma dupla?",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 101 do 2º dia do ENEM 2020 digital, caderno azul (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2020-digital/segundo-dia/os-feromonios-de-insetos-sao-substancias-responsaveis-pela-comunicacao-quimica-entre-esses-individuo/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Química",
+    "conteudo": "Compostos de Carbono",
+    "topico": "Estrutura e propriedades de compostos orgânicos oxigenados",
+    "subtopico": "Tautomeria aldeído-enol"
+   },
+   {
+    "disciplina": "Química",
+    "conteudo": "Relações da Química com as Tecnologias, a Sociedade e o Meio Ambiente",
+    "topico": "Química na agricultura e na saúde",
+    "subtopico": "Feromônios sintéticos no controle de pragas"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** reconhecer o enol tautômero de um aldeído a partir da estrutura em bastão.\n\n**O que facilita:** a fórmula molecular elimina logo A, D e E; só sobram duas estruturas com C₃H₆O.\n\n**O que dificulta:** B (acetona) tem a mesma fórmula e também é isômero; é preciso saber que tautomeria envolve um enol, não qualquer isômero de função.\n\n**Fonte:** há resolução publicada desta questão (ver recursos); a resposta foi refeita aqui por dois caminhos (a leitura da alternativa certa e a eliminação das outras) e coincide com o gabarito oficial.\n\n**Dados do INEP:** habilidade H27 de Ciências da Natureza (avaliar propostas de intervenção no meio ambiente aplicando conhecimentos químicos, observando riscos ou benefícios).\n\n**Habilidade na questão:** A H27 pede avaliar propostas de intervenção no meio ambiente aplicando conhecimentos químicos, observando riscos ou benefícios; aqui o passo decisivo é aplicar o conceito de tautomeria para escolher o substituto sintético do feromônio.",
+   "em_sala": "Desenhe no quadro o equilíbrio aldeído ⇌ enol e o equilíbrio cetona ⇌ enol para a acetona, mostrando que os dois enóis são diferentes.",
+   "atualidades": "Armadilhas com feromônios sintéticos são usadas no Brasil no monitoramento de pragas, como a mosca-das-frutas e a broca-da-cana, para reduzir o uso de inseticidas.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 101 do 2º dia do ENEM 2020 digital, caderno azul (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2020-digital/segundo-dia/os-feromonios-de-insetos-sao-substancias-responsaveis-pela-comunicacao-quimica-entre-esses-individuo/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2020-digital/segundo-dia/os-feromonios-de-insetos-sao-substancias-responsaveis-pela-comunicacao-quimica-entre-esses-individuo/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2020-digital/segundo-dia"
+  ]
+ },
+ "102": {
+  "enunciado": "Uma teia alimentar tem algas na base; insetos, copépodes e moluscos comem algas; insetos também servem de alimento a copépodes; peixes comem insetos, copépodes e moluscos; e as aves comem peixes e moluscos. Fungos e bactérias decompõem todos.\n\nA pergunta: no **menor** nível trófico em que aparecem, as aves são consumidoras de que ordem?",
+  "correta": "Procure a cadeia **mais curta** que chega às aves:\n- algas (produtores) → moluscos (consumidores de 1ª ordem) → aves (**consumidores de 2ª ordem**).\n\nEm cadeias mais longas, as aves ocupam níveis mais altos (por exemplo, algas → insetos → copépodes → peixes → aves, como consumidoras de 4ª ordem). Mas a pergunta pede o menor nível. Resposta **B**.",
+  "distratores": {
+   "A": "Para ser consumidora de 1ª ordem, a ave teria de comer algas diretamente; na teia não há seta das algas para as aves.",
+   "C": "As aves são consumidoras de 3ª ordem em cadeias como algas → moluscos → peixes → aves, mas esse não é o menor nível que ocupam.",
+   "D": "A 4ª ordem aparece na cadeia mais longa (algas → insetos → copépodes → peixes → aves): é o maior nível das aves, não o menor.",
+   "E": "Nenhuma cadeia da teia é longa o suficiente para colocar as aves como consumidoras de 5ª ordem."
+  },
+  "dica": "Comece pelas algas e siga as setas pelo caminho mais curto até as aves. Quantos passos você deu?",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 102 do 2º dia do ENEM 2020 digital, caderno azul (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2020-digital/segundo-dia/o-menor-nivel-trofico-ocupado-pelas-aves-e-aquele-qual-elas-participam-como-consumidores-de/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Ecologia e ciências ambientais",
+    "topico": "A comunidade biológica: teia alimentar, sucessão e comunidade clímax",
+    "subtopico": "Níveis tróficos numa teia alimentar"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** identificar o nível trófico mínimo de um organismo que ocupa vários níveis numa teia alimentar.\n\n**O que facilita:** a teia é pequena e as setas mostram claramente quem come quem.\n\n**O que dificulta:** as aves aparecem em várias cadeias, e o aluno pode responder pelo caminho mais visível (via peixes, C) em vez do mais curto; é preciso ainda contar os produtores fora das ordens de consumidores.\n\n**Fonte:** há resolução publicada desta questão (ver recursos); a resposta foi refeita aqui por dois caminhos (a leitura da alternativa certa e a eliminação das outras) e coincide com o gabarito oficial.\n\n**Dados do INEP:** habilidade H14 de Ciências da Natureza (identificar padrões em fenômenos e processos vitais dos organismos, como manutenção do equilíbrio interno, defesa, relações com o ambiente, sexualidade, entre outros).\n\n**Habilidade na questão:** A H14 pede identificar padrões em fenômenos e processos vitais dos organismos, como manutenção do equilíbrio interno, defesa, relações com o ambiente, sexualidade, entre outros; aqui o passo decisivo é identificar as relações alimentares das aves com o ambiente e o nível trófico que elas ocupam.",
+   "em_sala": "Peça que a turma escreva todas as cadeias possíveis da teia que terminam nas aves e indique, em cada uma, a ordem de consumo delas.",
+   "atualidades": "Garças e biguás são aves comuns em rios, lagoas e manguezais do Brasil e se alimentam principalmente de peixes.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 102 do 2º dia do ENEM 2020 digital, caderno azul (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2020-digital/segundo-dia/o-menor-nivel-trofico-ocupado-pelas-aves-e-aquele-qual-elas-participam-como-consumidores-de/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2020-digital/segundo-dia/o-menor-nivel-trofico-ocupado-pelas-aves-e-aquele-qual-elas-participam-como-consumidores-de/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2020-digital/segundo-dia"
+  ]
+ },
+ "103": {
+  "enunciado": "A perfuração de poços de petróleo no mar soterra o leito, contamina a água e aumenta a turbidez. Os vazamentos prejudicam o metabolismo dos organismos aquáticos e as cadeias alimentares. O petróleo é uma mistura oleosa, escura e **menos densa que a água**.\n\nA pergunta: qual é a consequência do vazamento para a **produtividade primária** do ecossistema?",
+  "correta": "Produtividade primária é a produção de matéria orgânica pelos **produtores**, no mar sobretudo o **fitoplâncton**, por meio da fotossíntese. Como o petróleo é menos denso que a água, ele **flutua** e forma uma camada escura na superfície, que **bloqueia a passagem de luz**. A zona fótica (camada iluminada, onde há fotossíntese) fica reduzida, e a atividade do fitoplâncton cai. Resposta **A**.",
+  "distratores": {
+   "B": "A intoxicação de animais filtradores acontece, mas eles são consumidores; o efeito não é sobre a produtividade primária.",
+   "C": "O zooplâncton também é consumidor; acúmulo de óleo nele não mede a produção dos produtores.",
+   "D": "A morte de peixes por obstrução das brânquias atinge consumidores, não os produtores.",
+   "E": "O soterramento dos organismos bentônicos vem da perfuração, não do vazamento; e esses organismos não são os principais produtores do mar aberto."
+  },
+  "dica": "Quem faz a produtividade primária no mar? Do que esses organismos precisam, e o que a mancha de óleo faz com isso?",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 103 do 2º dia do ENEM 2020 digital, caderno azul (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2020-digital/segundo-dia/consequencia-vazamento-dessa-mistura-na-produtividade-primaria-ecossistema-e-oa/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Ecologia e ciências ambientais",
+    "topico": "Fluxo de energia no ecossistema",
+    "subtopico": "Produtividade primária e fitoplâncton"
+   },
+   {
+    "disciplina": "Química",
+    "conteudo": "Relações da Química com as Tecnologias, a Sociedade e o Meio Ambiente",
+    "topico": "Contaminação e proteção do ambiente",
+    "subtopico": "Vazamento de petróleo no mar"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** relacionar a densidade e a cor do petróleo à redução da luz e, com ela, da fotossíntese do fitoplâncton.\n\n**O que facilita:** o texto dá as duas pistas físicas (escuro e menos denso que a água) e a pergunta usa o termo \"produtividade primária\".\n\n**O que dificulta:** todas as alternativas descrevem efeitos reais da poluição por petróleo; o aluno precisa saber que produtividade primária se refere só aos produtores.\n\n**Fonte:** há resolução publicada desta questão (ver recursos); a resposta foi refeita aqui por dois caminhos (a leitura da alternativa certa e a eliminação das outras) e coincide com o gabarito oficial.\n\n**Dados do INEP:** habilidade H10 de Ciências da Natureza (analisar perturbações ambientais, identificando fontes, transporte e(ou) destino dos poluentes ou prevendo efeitos em sistemas naturais, produtivos ou sociais).\n\n**Habilidade na questão:** A H10 pede analisar perturbações ambientais, identificando fontes, transporte e(ou) destino dos poluentes ou prevendo efeitos em sistemas naturais, produtivos ou sociais; aqui o passo decisivo é prever o efeito do óleo flutuante sobre os produtores do sistema marinho.",
+   "em_sala": "Coloque óleo escuro sobre água num recipiente transparente e ilumine por cima: peça que a turma observe a luz que chega ao fundo, com e sem a camada de óleo.",
+   "atualidades": "Em 2019, manchas de óleo atingiram centenas de praias do litoral do Nordeste brasileiro, num dos maiores desastres ambientais da costa do país.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 103 do 2º dia do ENEM 2020 digital, caderno azul (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2020-digital/segundo-dia/consequencia-vazamento-dessa-mistura-na-produtividade-primaria-ecossistema-e-oa/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2020-digital/segundo-dia/consequencia-vazamento-dessa-mistura-na-produtividade-primaria-ecossistema-e-oa/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2020-digital/segundo-dia"
+  ]
+ },
+ "104": {
+  "enunciado": "A combustão completa de combustíveis fósseis produz água e CO₂ (44 g/mol). Desde 2012, a União Europeia limita a emissão média dos carros de cada fabricante a **130 g de CO₂ por quilômetro**. Considere que os carros de um fabricante fazem, em média, **10 km por litro** de gasolina, formada só por octano (C₈H₁₈, 114 g/mol), com densidade de **0,70 kg/L**.\n\nA pergunta: qual é a diferença entre a emissão desses carros e o limite europeu?",
+  "correta": "1. Gasolina gasta em 1 km: 1 ÷ 10 = 0,1 L, que pesa 0,1 × 700 g = **70 g de octano**.\n2. Combustão: C₈H₁₈ + 25/2 O₂ → **8 CO₂** + 9 H₂O. Então 114 g de octano dão 8 × 44 = 352 g de CO₂.\n3. Para 70 g: 70 × 352 ÷ 114 ≈ **216 g de CO₂ por km**.\n4. Comparação: 216 ÷ 130 ≈ 1,66, ou seja, a emissão é **66% maior** que o limite. Resposta **E**.",
+  "distratores": {
+   "A": "Sai de esquecer que cada octano forma 8 CO₂: 70 × 44 ÷ 114 ≈ 27 g/km, cerca de 21% do limite (79% menor).",
+   "B": "É a razão invertida: 130 ÷ 216 ≈ 0,60. A emissão não é \"60% menor\"; o limite é que corresponde a 60% da emissão.",
+   "C": "Compara a massa de octano queimada (70 g) com o limite de CO₂: 70 ÷ 130 ≈ 0,54, ou 46% menor. Mas o limite é para o CO₂, não para o combustível.",
+   "D": "Sai de usar a massa de 1 L de gasolina (700 g) em vez de 0,1 L e, ao mesmo tempo, esquecer o 8 da equação: 700 × 44 ÷ 114 ≈ 270 g, 108% acima de 130."
+  },
+  "dica": "Quanto octano o carro queima por quilômetro? E quantas moléculas de CO₂ cada molécula de octano forma?",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 104 do 2º dia do ENEM 2020 digital, caderno azul (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2020-digital/segundo-dia/diferenca-de-emissao-de-co2-dos-carros-desse-fabricante-em-relacao-ao-limite-estabelecido-na-uniao/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Química",
+    "conteudo": "Representação das transformações químicas",
+    "topico": "Cálculos estequiométricos",
+    "subtopico": "Massa de CO₂ emitida por quilômetro"
+   },
+   {
+    "disciplina": "Química",
+    "conteudo": "Energias Químicas no Cotidiano",
+    "topico": "Impactos ambientais de combustíveis fosseis",
+    "subtopico": "Limite de emissão veicular de CO₂"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** calcular, por estequiometria, a massa de CO₂ emitida por quilômetro e compará-la, em porcentagem, com um limite legal.\n\n**O que facilita:** todos os dados vêm no enunciado (consumo, densidade, massas molares) e a equação de combustão é conhecida.\n\n**O que dificulta:** a conta tem várias etapas (volume, massa, mol, proporção 1 : 8, porcentagem); cada distrator corresponde a pular uma delas ou a inverter a razão final.\n\n**Fonte:** há resolução publicada desta questão (ver recursos); a resposta foi refeita aqui por dois caminhos (a leitura da alternativa certa e a eliminação das outras) e coincide com o gabarito oficial.\n\n**Dados do INEP:** habilidade H26 de Ciências da Natureza (avaliar implicações sociais, ambientais e/ou econômicas na produção ou no consumo de recursos energéticos ou minerais, identificando transformações químicas ou de energia envolvidas nesses processos).\n\n**Habilidade na questão:** A H26 pede avaliar implicações sociais, ambientais e/ou econômicas na produção ou no consumo de recursos energéticos ou minerais, identificando transformações químicas ou de energia envolvidas nesses processos; aqui o passo decisivo é quantificar a emissão de CO₂ da combustão para avaliar o cumprimento do limite ambiental.",
+   "em_sala": "Peça que a turma refaça a conta com etanol (C₂H₆O, 46 g/mol, 0,79 kg/L) e um consumo de 7 km/L, e compare as emissões por quilômetro.",
+   "atualidades": "A União Europeia endureceu a meta depois de 2012: para os carros novos a partir de 2021, o limite médio passou a 95 g de CO₂ por quilômetro.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 104 do 2º dia do ENEM 2020 digital, caderno azul (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2020-digital/segundo-dia/diferenca-de-emissao-de-co2-dos-carros-desse-fabricante-em-relacao-ao-limite-estabelecido-na-uniao/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2020-digital/segundo-dia/diferenca-de-emissao-de-co2-dos-carros-desse-fabricante-em-relacao-ao-limite-estabelecido-na-uniao/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2020-digital/segundo-dia"
+  ]
+ },
+ "105": {
+  "enunciado": "No Autódromo de Interlagos, um carro de Fórmula 1 faz a curva S do Senna numa trajetória curva, e o velocímetro marca **velocidade constante** durante todo o trecho.\n\nA pergunta: quais são a direção e o sentido da aceleração do carro?",
+  "correta": "O velocímetro mostra o **módulo** da velocidade, que não muda. Mas a velocidade é um vetor, e na curva a sua **direção muda** o tempo todo. Toda mudança de velocidade exige aceleração.\n\nQuando só a direção muda, a aceleração é **centrípeta**: perpendicular à velocidade, na direção do raio (**radial**) e apontada **para o centro da curva** (para dentro). Resposta **B**.",
+  "distratores": {
+   "A": "Não há aceleração para fora da curva; a sensação de ser jogado para fora vem da inércia de quem está dentro do carro.",
+   "C": "A aceleração só seria nula se a velocidade não mudasse em nada; na curva, a direção da velocidade muda.",
+   "D": "Uma aceleração tangencial no sentido da velocidade aumentaria o módulo da velocidade, e o velocímetro mostraria o carro mais rápido.",
+   "E": "Uma aceleração tangencial contrária à velocidade faria o carro frear, e o velocímetro mostraria a velocidade caindo."
+  },
+  "dica": "O velocímetro mostra só o valor da velocidade. O que muda na velocidade quando o carro faz a curva?",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 105 do 2º dia do ENEM 2020 digital, caderno azul (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2020-digital/segundo-dia/quais-sao-direcao-e-o-sentido-da-aceleracao-carro/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Física",
+    "conteudo": "O movimento, o equilíbrio e a descoberta de leis físicas",
+    "topico": "Noção de força centrípeta e sua quantificação",
+    "subtopico": "Aceleração centrípeta numa curva com velocidade constante"
+   },
+   {
+    "disciplina": "Física",
+    "conteudo": "O movimento, o equilíbrio e a descoberta de leis físicas",
+    "topico": "Casos especiais de movimentos e suas regularidades observáveis",
+    "subtopico": "Movimento circular uniforme"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** reconhecer que um movimento curvo com velocidade de módulo constante tem aceleração centrípeta.\n\n**O que facilita:** o enunciado diz que o velocímetro marca velocidade constante, o que elimina as acelerações tangenciais.\n\n**O que dificulta:** C atrai quem confunde velocidade constante em módulo com velocidade vetorial constante; A atrai quem pensa na \"força centrífuga\" sentida pelo piloto.\n\n**Fonte:** há resolução publicada desta questão (ver recursos); a resposta foi refeita aqui por dois caminhos (a leitura da alternativa certa e a eliminação das outras) e coincide com o gabarito oficial.\n\n**Dados do INEP:** habilidade H20 de Ciências da Natureza (caracterizar causas ou efeitos dos movimentos de partículas, substâncias, objetos ou corpos celestes).\n\n**Habilidade na questão:** A H20 pede caracterizar causas ou efeitos dos movimentos de partículas, substâncias, objetos ou corpos celestes; aqui o passo decisivo é caracterizar a aceleração que causa a mudança de direção do carro na curva.",
+   "em_sala": "Gire uma borracha presa a um barbante e solte o barbante: mostre que ela sai pela tangente, o que evidencia que era o barbante que a puxava para o centro.",
+   "atualidades": "A curva S do Senna, em Interlagos, recebeu esse nome em homenagem ao piloto Ayrton Senna.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 105 do 2º dia do ENEM 2020 digital, caderno azul (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2020-digital/segundo-dia/quais-sao-direcao-e-o-sentido-da-aceleracao-carro/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2020-digital/segundo-dia/quais-sao-direcao-e-o-sentido-da-aceleracao-carro/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2020-digital/segundo-dia"
+  ]
+ },
+ "106": {
+  "enunciado": "As alterações no genoma surgem de falhas aleatórias na cópia e na manutenção do DNA, com uma taxa de erro mais ou menos constante a cada replicação, em qualquer espécie. Com base nisso, foi montada uma árvore filogenética de cavalo, vaca, ovelha, veado e porco, em que o **comprimento da linha horizontal** é proporcional ao tempo desde o surgimento da espécie a partir do seu ancestral mais próximo.\n\nA pergunta: que espécie é geneticamente mais parecida com o seu ancestral mais próximo?",
+  "correta": "Se as mutações se acumulam num ritmo constante, **menos tempo** desde a separação significa **menos mutações** e, portanto, mais semelhança com o ancestral. Na árvore, o tempo é o comprimento do ramo de cada espécie a partir do último ponto de ramificação.\n\nO ramo mais curto é o da **vaca**, que se separou da ovelha há pouco tempo. Resposta **E**.",
+  "distratores": {
+   "A": "O ramo do cavalo é o mais longo da figura: ele se separou dos outros há muito tempo e acumulou mais mutações.",
+   "B": "A ovelha divide o mesmo ancestral com a vaca, mas o ramo dela é mais longo que o da vaca.",
+   "C": "O ramo do veado, a partir do ancestral que divide com vaca e ovelha, é mais longo que o da vaca.",
+   "D": "O porco tem um ramo longo a partir do ancestral que divide com os ruminantes."
+  },
+  "dica": "Na figura, o comprimento do traço horizontal mede tempo. Qual espécie tem o traço mais curto desde a última bifurcação?",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 106 do 2º dia do ENEM 2020 digital, caderno azul (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2020-digital/segundo-dia/alteracoes-no-genoma-podem-ser-ocasionadas-por-falhas-nos-mecanismos-de-copia-e-manutencao-dna/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Identidade dos seres vivos",
+    "topico": "Sistemática e as grandes linhas da evolução dos seres vivos",
+    "subtopico": "Leitura de árvore filogenética"
+   },
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Hereditariedade e diversidade da vida",
+    "topico": "Mutações gênicas e cromossômicas",
+    "subtopico": "Relógio molecular"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** interpretar uma árvore filogenética usando a ideia de relógio molecular (mutações acumuladas proporcionais ao tempo).\n\n**O que facilita:** o enunciado explica o que significa o comprimento dos ramos; basta comparar os traços na figura.\n\n**O que dificulta:** o aluno precisa medir o ramo a partir do ancestral mais próximo de cada espécie, e não da raiz da árvore; vaca e ovelha partem do mesmo ponto, com comprimentos diferentes.\n\n**Fonte:** há resolução publicada desta questão (ver recursos); a resposta foi refeita aqui por dois caminhos (a leitura da alternativa certa e a eliminação das outras) e coincide com o gabarito oficial.\n\n**Dados do INEP:** habilidade H16 de Ciências da Natureza (compreender o papel da evolução na produção de padrões, processos biológicos ou na organização taxonômica dos seres vivos).\n\n**Habilidade na questão:** A H16 pede compreender o papel da evolução na produção de padrões, processos biológicos ou na organização taxonômica dos seres vivos; aqui o passo decisivo é ler a organização das espécies na árvore e relacionar o tempo de separação ao acúmulo de mudanças no DNA.",
+   "em_sala": "Dê à turma sequências curtas de DNA inventadas para quatro espécies e peça que contem as diferenças e montem uma árvore simples a partir delas.",
+   "atualidades": "Técnicas de sequenciamento barato de DNA tornaram comum a reconstrução de árvores filogenéticas, usadas inclusive para acompanhar a evolução de vírus, como se fez com o SARS-CoV-2.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 106 do 2º dia do ENEM 2020 digital, caderno azul (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2020-digital/segundo-dia/alteracoes-no-genoma-podem-ser-ocasionadas-por-falhas-nos-mecanismos-de-copia-e-manutencao-dna/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2020-digital/segundo-dia/alteracoes-no-genoma-podem-ser-ocasionadas-por-falhas-nos-mecanismos-de-copia-e-manutencao-dna/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2020-digital/segundo-dia"
+  ]
+ },
+ "107": {
+  "enunciado": "Os materiais de panelas e recipientes têm condutibilidade térmica (K) diferente, e isso importa para manter o alimento quente depois de pronto. Uma tabela dá K, em kcal·h⁻¹·m⁻¹·°C⁻¹: I cobre 332,0; II alumínio 175,0; III ferro 40,0; IV vidro 0,65; V cerâmica 0,40.\n\nA pergunta: que material é o recomendado para manter um alimento aquecido por mais tempo?",
+  "correta": "Para manter o alimento quente, o recipiente deve **deixar sair calor devagar**, ou seja, ser um **mau condutor térmico** (bom isolante). Quanto menor a condutibilidade térmica, mais lenta é a perda de calor. O menor valor da tabela é o da **cerâmica** (0,40). Resposta **E**.",
+  "distratores": {
+   "A": "O cobre tem a maior condutibilidade da tabela: é o que perderia calor mais depressa.",
+   "B": "O alumínio também é ótimo condutor; esquenta e esfria rápido.",
+   "C": "O ferro conduz menos que o cobre e o alumínio, mas ainda conduz cerca de cem vezes mais que a cerâmica.",
+   "D": "O vidro é mau condutor, mas sua condutibilidade (0,65) é maior que a da cerâmica (0,40)."
+  },
+  "dica": "Para guardar o calor, o material deve conduzir calor bem ou mal?",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 107 do 2º dia do ENEM 2020 digital, caderno azul (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2020-digital/segundo-dia/qual-dos-materiais-e-o-recomendado-para-manter-um-alimento-aquecido-por-um-maior-intervalo-de-tempo/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Física",
+    "conteudo": "O calor e os fenômenos térmicos",
+    "topico": "Condução do calor",
+    "subtopico": "Condutibilidade térmica de materiais de panelas"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** usar a tabela de condutibilidade térmica para escolher o material que conserva o calor por mais tempo.\n\n**O que facilita:** a tabela já ordena os materiais e basta achar o menor valor.\n\n**O que dificulta:** o aluno pode achar que \"panela boa\" é a que conduz bem e escolher o cobre, sem perceber que a função aqui é manter o calor, não esquentar rápido.\n\n**Fonte:** há resolução publicada desta questão (ver recursos); a resposta foi refeita aqui por dois caminhos (a leitura da alternativa certa e a eliminação das outras) e coincide com o gabarito oficial.\n\n**Dados do INEP:** habilidade H17 de Ciências da Natureza (relacionar informações apresentadas em diferentes formas de linguagem e representação usadas nas ciências físicas, químicas ou biológicas, como texto discursivo, gráficos, tabelas, relações matemáticas ou linguagem simbólica).\n\n**Habilidade na questão:** A H17 pede relacionar informações apresentadas em diferentes formas de linguagem e representação usadas nas ciências físicas, químicas ou biológicas, como texto discursivo, gráficos, tabelas, relações matemáticas ou linguagem simbólica; aqui o passo decisivo é relacionar o valor de K da tabela com a função pedida no texto.",
+   "em_sala": "Discuta com a turma por que as panelas de cozinhar costumam ser de metal e as travessas de servir, de cerâmica ou vidro, e por que o cabo das panelas é de material isolante.",
+   "atualidades": "Panelas de barro, como as de Goiabeiras, em Vitória (ES), são usadas para servir a moqueca capixaba justamente porque mantêm o alimento quente por bastante tempo; o ofício das paneleiras é patrimônio imaterial registrado pelo Iphan.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 107 do 2º dia do ENEM 2020 digital, caderno azul (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2020-digital/segundo-dia/qual-dos-materiais-e-o-recomendado-para-manter-um-alimento-aquecido-por-um-maior-intervalo-de-tempo/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2020-digital/segundo-dia/qual-dos-materiais-e-o-recomendado-para-manter-um-alimento-aquecido-por-um-maior-intervalo-de-tempo/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2020-digital/segundo-dia"
+  ]
+ },
+ "108": {
+  "enunciado": "Nas últimas décadas, vários países, inclusive o Brasil, têm visto a proliferação de bactérias patogênicas resistentes a vários antibióticos. Hoje se destacam as **superbactérias**, que acumularam tantos genes de resistência que resistem a quase todos os antimicrobianos.\n\nA pergunta: por que essa resistência tem ocorrido?",
+  "correta": "Numa população de bactérias, algumas já têm, por mutação ou por genes recebidos de outras bactérias, a capacidade de resistir a um antibiótico. Quando o antibiótico é usado, as sensíveis morrem e as **resistentes sobrevivem e se multiplicam**: o antibiótico **seleciona** as resistentes.\n\nO uso **indiscriminado** (sem receita, por tempo errado, para infecções virais, em criações de animais) aumenta muito essa seleção e espalha os genes de resistência. Resposta **B**.",
+  "distratores": {
+   "A": "Bactérias sempre se multiplicaram depressa; isso acelera a seleção, mas não explica por que a resistência aumentou nas últimas décadas.",
+   "C": "Plasmídeos podem carregar genes de resistência, mas a alternativa fala em genes de **virulência**, que tornam a bactéria mais agressiva, não resistente ao antibiótico.",
+   "D": "As formas de transmissão explicam como a bactéria chega a uma pessoa, não por que ela resiste ao antibiótico.",
+   "E": "Serviços de saúde precários podem ser focos de infecção, mas isso fala da disseminação, não da origem da resistência."
+  },
+  "dica": "O antibiótico mata todas as bactérias? Quais sobram, e o que acontece se ele for usado o tempo todo?",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 108 do 2º dia do ENEM 2020 digital, caderno azul (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2020-digital/segundo-dia/nas-ultimas-decadas-varios-paises-inclusive-o-brasil-tem-testemunhado-uma-grande-proliferacao-de/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Origem e evolução da vida",
+    "topico": "Teoria sintética da evolução",
+    "subtopico": "Seleção de bactérias resistentes a antibióticos"
+   },
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Qualidade de vida das populações humanas",
+    "topico": "Principais doenças que afetam a população brasileira: caracterização, prevenção e profilaxia",
+    "subtopico": "Uso racional de antibióticos"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** explicar a resistência bacteriana como seleção favorecida pelo uso indiscriminado de antibióticos.\n\n**O que facilita:** só uma alternativa fala do uso dos antibióticos, que é o fator que seleciona as bactérias.\n\n**O que dificulta:** C usa vocabulário correto da genética bacteriana (plasmídeos) e confunde virulência com resistência; A e E descrevem fatores reais de espalhamento das infecções.\n\n**Fonte:** há resolução publicada desta questão (ver recursos); a resposta foi refeita aqui por dois caminhos (a leitura da alternativa certa e a eliminação das outras) e coincide com o gabarito oficial.\n\n**Dados do INEP:** habilidade H30 de Ciências da Natureza (avaliar propostas de alcance individual ou coletivo, identificando aquelas que visam à preservação e a implementação da saúde individual, coletiva ou do ambiente).\n\n**Habilidade na questão:** A H30 pede avaliar propostas de alcance individual ou coletivo, identificando aquelas que visam à preservação e a implementação da saúde individual, coletiva ou do ambiente; aqui o passo decisivo é identificar o uso indiscriminado de antibióticos como a prática que ameaça a saúde coletiva.",
+   "em_sala": "Simule a seleção com feijões de duas cores (sensíveis e resistentes): a cada \"dose\", retire a maioria dos sensíveis, duplique os que sobraram e observe a proporção de resistentes depois de várias rodadas.",
+   "atualidades": "Desde 2010, a Anvisa exige a retenção da receita na venda de antibióticos nas farmácias, para reduzir a automedicação.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 108 do 2º dia do ENEM 2020 digital, caderno azul (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2020-digital/segundo-dia/nas-ultimas-decadas-varios-paises-inclusive-o-brasil-tem-testemunhado-uma-grande-proliferacao-de/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2020-digital/segundo-dia/nas-ultimas-decadas-varios-paises-inclusive-o-brasil-tem-testemunhado-uma-grande-proliferacao-de/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2020-digital/segundo-dia"
+  ]
+ },
+ "109": {
+  "enunciado": "As plantas **fanerógamas** (com sementes: gimnospermas e angiospermas) têm grande diversidade genética, ligada às suas estruturas reprodutivas. Os insetos ajudam a manter e a aumentar essa variabilidade quando levam diretamente ao órgão reprodutivo da flor uma estrutura importante desse grupo.\n\nA pergunta: que estrutura os insetos carregam, ligada ao aumento da variabilidade genética?",
+  "correta": "Os insetos levam o **grão de pólen**, que contém o gameta masculino, de uma flor para outra (**polinização**). Assim, o pólen de uma planta pode fecundar o óvulo de outra: é a **fecundação cruzada**, que mistura os genes de indivíduos diferentes e aumenta a variabilidade genética. Resposta **D**.",
+  "distratores": {
+   "A": "O arquegônio é a estrutura reprodutora feminina de musgos, samambaias e gimnospermas; ele não é carregado pelos insetos.",
+   "B": "O broto propaga a planta de forma vegetativa (assexuada), sem misturar genes; os descendentes são cópias da planta-mãe.",
+   "C": "O fruto ajuda a dispersar as sementes depois da fecundação; não é levado ao órgão reprodutivo da flor.",
+   "E": "A semente alada é dispersa pelo vento, não pelos insetos, e também já é resultado da fecundação."
+  },
+  "dica": "O que a abelha leva de uma flor para outra quando visita várias flores?",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 109 do 2º dia do ENEM 2020 digital, caderno azul (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2020-digital/segundo-dia/qual-estrutura-vegetal-carregada-pelos-insetos-esta-diretamente-relacionada-ao-incremento/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Identidade dos seres vivos",
+    "topico": "Tipos de ciclo de vida",
+    "subtopico": "Polinização por insetos nas fanerógamas"
+   },
+   {
+    "disciplina": "Biologia",
+    "conteudo": "Hereditariedade e diversidade da vida",
+    "topico": "Aspectos genéticos da formação e manutenção da diversidade biológica",
+    "subtopico": "Fecundação cruzada e variabilidade genética"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** relacionar a polinização por insetos à fecundação cruzada e à variabilidade genética das fanerógamas.\n\n**O que facilita:** a alternativa certa já traz a justificativa (\"favorece a fecundação cruzada\").\n\n**O que dificulta:** as outras alternativas trazem estruturas reprodutivas reais com funções corretas, mas que não são levadas pelos insetos à flor.\n\n**Fonte:** há resolução publicada desta questão (ver recursos); a resposta foi refeita aqui por dois caminhos (a leitura da alternativa certa e a eliminação das outras) e coincide com o gabarito oficial.\n\n**Dados do INEP:** habilidade H28 de Ciências da Natureza (associar características adaptativas dos organismos com seu modo de vida ou com seus limites de distribuição em diferentes ambientes, em especial em ambientes brasileiros).\n\n**Habilidade na questão:** A H28 pede associar características adaptativas dos organismos com seu modo de vida ou com seus limites de distribuição em diferentes ambientes, em especial em ambientes brasileiros; aqui o passo decisivo é associar a polinização por insetos, uma característica adaptativa das fanerógamas, ao seu sucesso reprodutivo.",
+   "em_sala": "Leve flores e uma lupa para que os alunos localizem anteras, pólen, estigma e ovário, e discuta como cores e néctar atraem os polinizadores.",
+   "atualidades": "O declínio das abelhas, ligado ao uso de agrotóxicos e à perda de habitat, preocupa a agricultura brasileira, porque muitas culturas, como café, maçã e maracujá, dependem de polinizadores.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 109 do 2º dia do ENEM 2020 digital, caderno azul (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2020-digital/segundo-dia/qual-estrutura-vegetal-carregada-pelos-insetos-esta-diretamente-relacionada-ao-incremento/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2020-digital/segundo-dia/qual-estrutura-vegetal-carregada-pelos-insetos-esta-diretamente-relacionada-ao-incremento/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2020-digital/segundo-dia"
+  ]
+ },
+ "110": {
+  "enunciado": "Uma empresa vai reflorestar uma área cujo solo está **básico** e quer corrigir o pH. Tem cinco produtos: CH₃COONa, NH₄Cl, NaBr, NaOH e KCl.\n\nA pergunta: qual substância deve ser adicionada para neutralizar o solo?",
+  "correta": "Para baixar o pH de um solo básico, é preciso uma substância de caráter **ácido**. Entre sais, o caráter depende da **hidrólise** dos íons:\n- o **NH₄Cl** vem de base fraca (NH₃) e ácido forte (HCl); o íon NH₄⁺ reage com a água e libera H⁺: NH₄⁺ + H₂O ⇌ NH₃ + H₃O⁺. É um **sal ácido**.\n\nEle neutraliza o excesso de OH⁻ do solo. Resposta **B**.",
+  "distratores": {
+   "A": "O CH₃COONa vem de ácido fraco e base forte: o acetato capta H⁺ da água e libera OH⁻, deixando o solo ainda mais básico.",
+   "C": "O NaBr vem de ácido forte e base forte: não sofre hidrólise e não muda o pH.",
+   "D": "O NaOH é uma base forte: aumentaria ainda mais o pH.",
+   "E": "O KCl também vem de ácido forte e base forte: é neutro e não corrige o pH."
+  },
+  "dica": "Para um solo básico, precisa-se de algo ácido. Qual desses sais vem de uma base fraca e de um ácido forte?",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 110 do 2º dia do ENEM 2020 digital, caderno azul (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2020-digital/segundo-dia/reflorestamento-e-uma-acao-ambiental-que-visa-repovoar-areas-que-tiveram-vegetacao-removida/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Química",
+    "conteudo": "Transformação Química e Equilíbrio",
+    "topico": "Produto iônico da água, equilíbrio ácido-base e pH. Solubilidade dos sais e hidrólise",
+    "subtopico": "Hidrólise de sais e correção do pH do solo"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** prever o caráter ácido, básico ou neutro de sais pela hidrólise e escolher o que corrige um solo básico.\n\n**O que facilita:** NaOH é reconhecido logo como base; os sais de ácido e base fortes (NaBr, KCl) podem ser eliminados juntos.\n\n**O que dificulta:** nenhum dos produtos é um ácido \"clássico\"; o aluno precisa saber analisar a origem de cada sal para achar o caráter ácido do NH₄Cl.\n\n**Fonte:** há resolução publicada desta questão (ver recursos); a resposta foi refeita aqui por dois caminhos (a leitura da alternativa certa e a eliminação das outras) e coincide com o gabarito oficial.\n\n**Dados do INEP:** habilidade H4 de Ciências da Natureza (avaliar propostas de intervenção no ambiente, considerando a qualidade da vida humana ou medidas de conservação, recuperação ou utilização sustentável da biodiversidade).\n\n**Habilidade na questão:** A H4 pede avaliar propostas de intervenção no ambiente, considerando a qualidade da vida humana ou medidas de conservação, recuperação ou utilização sustentável da biodiversidade; aqui o passo decisivo é avaliar qual produto torna viável a recuperação da vegetação ao corrigir o pH do solo.",
+   "em_sala": "Teste com indicador (como extrato de repolho roxo) soluções de cloreto de amônio, acetato de sódio e cloreto de sódio, e peça que a turma explique as cores pela hidrólise.",
+   "atualidades": "No Brasil é mais comum o problema oposto: muitos solos do Cerrado são ácidos e recebem calcário (calagem) para elevar o pH antes do plantio.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 110 do 2º dia do ENEM 2020 digital, caderno azul (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2020-digital/segundo-dia/reflorestamento-e-uma-acao-ambiental-que-visa-repovoar-areas-que-tiveram-vegetacao-removida/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2020-digital/segundo-dia/reflorestamento-e-uma-acao-ambiental-que-visa-repovoar-areas-que-tiveram-vegetacao-removida/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2020-digital/segundo-dia"
+  ]
  }
 }
