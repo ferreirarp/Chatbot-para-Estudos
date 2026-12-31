@@ -19,7 +19,8 @@
   Protocolo de Montreal 1987; missão DART 2022; reciclagem de latas no Brasil.
 - Lote 2 (Q56-65): feito 31/12, as 10 com página do Descomplica. Atualidades (conferir): malária na Amazônia e SUS; NBR 5410; OMS e resistência bacteriana; leis municipais de sacolas; perda de vegetação do Cerrado; tratamento de água com sais de ferro ou alumínio.
 - Lote 3 (Q66-75): feito 31/12, as 10 com página. Atualidades (conferir): proibição do DDT; Conama 357/2005; selo Procel; carros flex; galvanização; astrobiologia; acidente de Goiânia 1987; IPCC; fim das incandescentes a partir de 2012.
-- **Próximo lote exato:** lote 4, Q76-85, `r2016seg_D1_lote04_Q076_085.py`.
+- Lote 4 (Q76-85): feito 31/12, as 10 com página. Atualidades (conferir): dispersantes de petróleo; dosímetros; PNRS Lei 12.305/2010; afinadores; Tratado de 1963; regra dos 70% etanol/gasolina; óleo no Nordeste 2019; iodo no sal; relógios inteligentes; inoculantes da Embrapa.
+- **Próximo lote exato:** lote 5 (último), Q86-90, `r2016seg_D1_lote05_Q086_090.py`.
 
 **Estado geral das fichas (31/12):**
 - Com fichas completas: 2011-2026, todas as aplicações liberadas, exceto as abaixo.
