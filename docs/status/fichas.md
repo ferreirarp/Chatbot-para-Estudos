@@ -2,10 +2,15 @@
 
 **Sessão que continua (31/12):** session_01JkFeWkxDFAKnthWvmvVYmY ("ENEM 3c Fichas"), aberta por esta (session_01JkFeWmFqu4RYgQgnNUTC2e) com o lote 3 já aprovado.
 
-**Onde parou:** 2009 regular D1, lotes 1 a 5 feitos (Q1-50, 50 fichas, commits enviados); 2011 2ª aplicação completa
-(D1 Q20 e D2 Q153 aprovadas pela Roberta em 31/12). **Próximo:** lote 6 de 2009 D1 (Q51-60, Humanas; modelo de Humanas no lote 5, com `TH = topico("CH", ...)`), arquivo `scripts/fichas_enem/r2009reg_D1_lote06_Q051_060.py`, só com o sim da Roberta (ela aprova lote a lote).
+**Onde parou (fim de 31/12):** 2016 2ª aplicação D1 Natureza Q46-90 **completa** (bloco abaixo).
+**Próximo (ordem da Roberta, 31/12):** 1) Natureza da 2020 digital (D2, Q91-135); 2) o resto de 2009 (D1 Q51-90 e D2),
+da 2016 2ª aplicação (D1 Q1-45 Humanas e D2 CD7) e da 2020 digital, e a Q148 da 2014 3ª aplicação (gabarito já trocado
+para E). Lote 6 de 2009 (Q51-60) fica para o item 2.
 
-**2016 2ª aplicação D1, Natureza Q46-90 (pedido da Roberta, 31/12; em andamento, lotes de 10 sem parar entre eles):**
+**Antes (31/12):** 2009 regular D1, lotes 1 a 5 feitos (Q1-50, 50 fichas, commits enviados); 2011 2ª aplicação completa
+(D1 Q20 e D2 Q153 aprovadas pela Roberta em 31/12). Lote 6 de 2009 D1 (Q51-60, Humanas; modelo de Humanas no lote 5, com `TH = topico("CH", ...)`), arquivo `scripts/fichas_enem/r2009reg_D1_lote06_Q051_060.py`, só com o sim da Roberta (ela aprova lote a lote).
+
+**2016 2ª aplicação D1, Natureza Q46-90 (pedido da Roberta, 31/12; **completa**):**
 - Arquivos: `scripts/fichas_enem/r2016seg_D1_comum.py` (cópia adaptada de `r2011rea_D1_comum.py`) e
   `r2016seg_D1_loteNN_*.py`; JSON `data/enem/comentarios/2016_segunda_D1_CD2.json`.
 - **Esta prova TEM habilidade do INEP no banco** (H1-H30, matriz 2009), ao contrário do que dizia o pedido:
@@ -20,7 +25,10 @@
 - Lote 2 (Q56-65): feito 31/12, as 10 com página do Descomplica. Atualidades (conferir): malária na Amazônia e SUS; NBR 5410; OMS e resistência bacteriana; leis municipais de sacolas; perda de vegetação do Cerrado; tratamento de água com sais de ferro ou alumínio.
 - Lote 3 (Q66-75): feito 31/12, as 10 com página. Atualidades (conferir): proibição do DDT; Conama 357/2005; selo Procel; carros flex; galvanização; astrobiologia; acidente de Goiânia 1987; IPCC; fim das incandescentes a partir de 2012.
 - Lote 4 (Q76-85): feito 31/12, as 10 com página. Atualidades (conferir): dispersantes de petróleo; dosímetros; PNRS Lei 12.305/2010; afinadores; Tratado de 1963; regra dos 70% etanol/gasolina; óleo no Nordeste 2019; iodo no sal; relógios inteligentes; inoculantes da Embrapa.
-- **Próximo lote exato:** lote 5 (último), Q86-90, `r2016seg_D1_lote05_Q086_090.py`.
+- Lote 5 (Q86-90): feito 31/12, as 5 com página. Atualidades (conferir): drenagem ácida em Santa Catarina; Apollo 15
+  (martelo e pena); Wolbachia pela Fiocruz e World Mosquito Program; lama vermelha no Pará; missões Artemis.
+- **Natureza Q46-90 completa (45/45, 31/12).** Retrabalho quando o Firecrawl voltar: conferir a letra nas 43 páginas e
+  tirar `sem_letra` onde bater (Q51 e Q52 sem página).
 
 **Estado geral das fichas (31/12):**
 - Com fichas completas: 2011-2026, todas as aplicações liberadas, exceto as abaixo.
@@ -29,7 +37,7 @@
   `scripts/fichas_enem/r2011rea_pendentes_D1Q020_D2Q153.py`. Letras do Descomplica conferidas nos dois dias (D1 em 31/12, job
   firecrawl job_f1a66d3b68f269848e11dd61; `sem_letra` retirado dos 9 lotes do D1).
 - Liberadas e ainda **sem fichas**: 2009 regular D2 (90 questões), 2020 digital D1/D2, 2016 segunda (2ª aplicação,
-  cadernos CD2/CD7). 2020 digital D2 tinha 13 questões com defeito de extração (não conferido se já foi consertado).
+  cadernos CD2/CD7; D1 Q46-90 feitas em 31/12). 2020 digital D2 tinha 13 questões com defeito de extração (não conferido se já foi consertado).
 - Não liberadas pela correção (não fazer): 2010 (4 cadernos) e 1998-2008.
 
 **2009 regular D1 (caderno 1 azul; Q1-45 Natureza, Q46-90 Humanas):**
