@@ -3612,9 +3612,9 @@
   "correta": "Girando 135° no sentido horário a partir do norte, chega-se ao **sudeste**: a capital nessa direção é Belo Horizonte.\n\nDepois, 90° no sentido anti-horário a partir do sudeste é o **nordeste**. Saindo de Belo Horizonte para nordeste, chega-se a Salvador. Resposta **B**.",
   "distratores": {
    "A": "Curitiba fica a sudoeste de Belo Horizonte: é o resultado de girar os 90° no sentido horário, e não no anti-horário.",
-   "C": "Boa Vista fica a noroeste de Brasília: é o resultado de girar os 135° no sentido anti-horário.",
-   "D": "Goiânia não está na direção sudeste a partir de Brasília.",
-   "E": "Goiânia não está na direção sudeste a partir de Brasília."
+   "C": "Girar 135° no sentido anti-horário leva ao sudoeste, onde fica Goiânia, e não a Boa Vista, que fica a noroeste de Brasília.",
+   "D": "Goiânia fica a sudoeste de Brasília: só se chega a ela girando os 135° no sentido anti-horário, e o AII gira no sentido horário.",
+   "E": "Goiânia fica a sudoeste de Brasília: só se chega a ela girando os 135° no sentido anti-horário, e o AII gira no sentido horário."
   },
   "dica": "Marque o norte no sentido de Belém e gire como um relógio para o primeiro ângulo e ao contrário para o segundo.",
   "recursos": [
@@ -3985,7 +3985,7 @@
   "enunciado": "Um ponto P está numa circunferência de raio r, **no ponto mais à esquerda** dela, como mostra a figura. Q é a projeção de P sobre o eixo x. P percorre, no sentido anti-horário, um arco de comprimento **d ≤ r**.\n\nA pergunta: que distância Q percorre no eixo x?",
   "correta": "O ângulo central, em radianos, é d/r. P começa à esquerda do centro, a uma distância horizontal r. Depois do giro, essa distância passa a ser r cos(d/r).\n\nQ anda a diferença: r − r cos(d/r) = **r(1 − cos(d/r))**. Resposta **B**.",
   "distratores": {
-   "A": "Com seno, a fórmula valeria para um ponto que saísse do alto ou da parte de baixo do círculo, e não da esquerda.",
+   "A": "Com d = 0 a fórmula daria r, mas Q ainda não andou.",
    "C": "A tangente não dá a projeção de um ponto da circunferência sobre o eixo.",
    "D": "O ângulo em radianos é arco dividido por raio (d/r), e não r/d.",
    "E": "O ângulo em radianos é d/r, e não r/d; além disso, falta subtrair da posição inicial."
