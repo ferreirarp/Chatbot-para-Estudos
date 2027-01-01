@@ -33,7 +33,7 @@ DESC, ASSAAD, AGATHA, OUTRAS = {}, {}, {}, {}
 SEM_LETRA = set()
 # Letras lidas no texto das páginas do Descomplica em 01/01/2027 ("A resposta correta da questão N ... é a
 # alternativa X"), iguais ao gabarito do banco. Fora: Q101 (anulada, sem página) e Q120 (página D, banco C: ficha com C, fontes Assaad e Agatha).
-LETRA_LIDA = {str(n) for n in range(91, 136)} - {"101", "120"}
+LETRA_LIDA = {str(n) for n in range(91, 146)} - {"101", "120"}
 
 
 def registrar(k, desc=None, assaad=None, agatha=None, outra=None, sem_letra=False):

@@ -1,3 +1,15 @@
+## RESUMO PARA RETOMAR (sessão fichas, 01/01/2027, Matemática; ler primeiro; os de baixo valem para o resto)
+
+**Feito (pedido da Roberta de 01/01):** 2009 regular D2, **Matemática Q136-145, 10 fichas** (lote
+`r2009reg_D2_lote06_Q136_145.py`; no comum, só `LETRA_LIDA` passou a ir até 145). As 10 contas, refeitas em Python, e
+as 10 letras do Descomplica conferem com o banco. D2 tem agora 55 fichas (Q91-145).
+- **Para a revisão:** a página do Descomplica da **Q138** marca E, mas a frase final cita a faixa 810-860 (alternativa
+  D). A ficha usa E (893 milhões) e o aviso está na análise do professor; o link continua nos recursos do aluno.
+- Atualidades com número ou data (Q136, 138, 139, 141, 142, 143): lidas só no resumo da busca; as páginas tentadas por
+  curl estão bloqueadas nesta rede. Conferir na revisão.
+- Verificador: 6539 fichas, os mesmos 10 erros. `manutencao.py --so-verificar`: 585 pendências depois (a sessão anterior registrou 585 antes).
+- **Próximo:** nada em andamento. Q146-180 só com novo pedido.
+
 ## RESUMO PARA RETOMAR (sessão fichas, 01/01/2027, tarde; ler primeiro; o de 31/12, logo abaixo, vale para o resto)
 
 **Feito (pedido da Roberta de 01/01, via sessão session_01JkFeWo8attpq5SD8MZXoTS):**
