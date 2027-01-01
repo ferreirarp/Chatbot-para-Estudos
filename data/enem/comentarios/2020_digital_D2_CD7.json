@@ -2263,5 +2263,2076 @@
    "https://descomplica.com.br/gabarito-enem/questoes/2020-digital/segundo-dia/como-se-pode-representar-corretamente-unidade-de-potencia-com-base-na-definicao-de-btu/",
    "https://descomplica.com.br/gabarito-enem/questoes/2020-digital/segundo-dia"
   ]
+ },
+ "136": {
+  "enunciado": "Pede-se em quantos meses o resultado da empresa ficou **abaixo da média mensal** do ano. Primeiro é preciso achar a média, contando os valores negativos com o sinal, e só depois comparar cada mês com ela.",
+  "correta": "Soma dos 12 resultados: 4,3 milhões de reais. Média: 4,3 ÷ 12 ≈ 0,36.\n\nFicam abaixo: janeiro, fevereiro, maio, junho, julho, agosto e setembro, ou seja, **7** meses. Abril (0,4) fica acima. Resposta **B**.",
+  "distratores": {
+   "A": "6 é o número de meses com resultado negativo: compara com zero, e não com a média (fevereiro, com 0,2, também fica abaixo dela).",
+   "C": "8 aparece ao arredondar a média para 0,4 e contar abril, que vale 0,4, como abaixo dela.",
+   "D": "Não identificamos a conta que leva a esse valor com os dados do enunciado. Com média perto de 0,36, só sete barras ficam abaixo.",
+   "E": "Não identificamos a conta que leva a esse valor com os dados do enunciado. Outubro, novembro e dezembro estão claramente acima da média, então não pode haver 10 meses abaixo."
+  },
+  "dica": "Some os negativos com o sinal e divida por 12 antes de contar.",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 136 do 2º dia do ENEM 2020 digital, caderno azul (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2020-digital/segundo-dia/em-quantos-meses-o-resultado-balanco-financeiro-da-empresa-ficou-abaixo-da-media-mensal-nesse-ano/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos de estatística e probabilidade",
+    "topico": "medidas de tendência central (médias, moda e mediana)",
+    "subtopico": "Média aritmética a partir de gráfico de barras"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** calcular uma média com valores positivos e negativos e comparar cada dado com ela.\n\n**O que facilita:** todos os valores estão escritos sobre as barras.\n\n**O que dificulta:** somar com sinais e não confundir abaixo da média com negativo.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H27 de Matemática (calcular medidas de tendência central ou de dispersão de um conjunto de dados expressos em uma tabela de frequências de dados agrupados (não em classes) ou em gráficos).\n\n**Habilidade na questão:** A H27 pede calcular medidas de tendência central a partir de gráficos; aqui a média é lida das barras e vira a linha de corte para a contagem.",
+   "em_sala": "Peça que desenhem a linha da média sobre o gráfico e contem as barras abaixo dela.",
+   "atualidades": "Balanços mensais com lucro e prejuízo são um uso cotidiano da média.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 136 do 2º dia do ENEM 2020 digital, caderno azul (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2020-digital/segundo-dia/em-quantos-meses-o-resultado-balanco-financeiro-da-empresa-ficou-abaixo-da-media-mensal-nesse-ano/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2020-digital/segundo-dia/em-quantos-meses-o-resultado-balanco-financeiro-da-empresa-ficou-abaixo-da-media-mensal-nesse-ano/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2020-digital/segundo-dia"
+  ]
+ },
+ "137": {
+  "enunciado": "Pede-se o novo custo de um livro quando **duas partes** do custo, papel e gráfica, sofrem reajustes **diferentes**. Atenção a qual porcentagem vale para cada parte.",
+  "correta": "Dos R$ 100,00, R$ 60,00 são papel e R$ 40,00 são gráfica.\n\nPapel: 60 × 1,259 = 75,54. Gráfica: 40 × 1,325 = 53,00.\n\nTotal: **R$ 128,54**. Resposta **A**.",
+  "distratores": {
+   "B": "129,20 usa a média simples dos reajustes, (25,9 + 32,5) ÷ 2 = 29,2%, sem considerar que o papel pesa mais.",
+   "C": "129,86 troca os reajustes: 60 × 1,325 + 40 × 1,259.",
+   "D": "158,40 soma as duas porcentagens ao total: 100 + 25,9 + 32,5.",
+   "E": "166,82 aplica os dois reajustes em sequência sobre o total: 100 × 1,259 × 1,325."
+  },
+  "dica": "Reajuste cada parte separadamente e só então some.",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 137 do 2º dia do ENEM 2020 digital, caderno azul (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2020-digital/segundo-dia/uma-editora-pretende-fazer-uma-reimpressao-de-um-de-seus-livros-direcao-da-editora-sabe-que-o-gas/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "porcentagem e juros",
+    "subtopico": "Reajustes diferentes sobre partes de um total"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** calcular o efeito de reajustes distintos sobre componentes de um custo.\n\n**O que facilita:** as participações de papel e gráfica são dadas.\n\n**O que dificulta:** não somar nem encadear as porcentagens.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H16 de Matemática (resolver situação-problema envolvendo a variação de grandezas, direta ou inversamente proporcionais).\n\n**Habilidade na questão:** A H16 pede resolver situação-problema com variação proporcional de grandezas; aqui cada parcela do custo varia na sua própria proporção e o total é a soma delas.",
+   "em_sala": "Perguntem quando a média simples dos reajustes daria certo (partes iguais).",
+   "atualidades": "Índices de inflação também combinam reajustes com pesos diferentes.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 137 do 2º dia do ENEM 2020 digital, caderno azul (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2020-digital/segundo-dia/uma-editora-pretende-fazer-uma-reimpressao-de-um-de-seus-livros-direcao-da-editora-sabe-que-o-gas/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2020-digital/segundo-dia/uma-editora-pretende-fazer-uma-reimpressao-de-um-de-seus-livros-direcao-da-editora-sabe-que-o-gas/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2020-digital/segundo-dia"
+  ]
+ },
+ "138": {
+  "enunciado": "Pede-se que fração da produção **mundial** de etanol é feita de **milho nos Estados Unidos**. Há duas porcentagens a combinar: a parte dos EUA no mundo, no mapa, e a parte do milho no etanol dos EUA.",
+  "correta": "Os EUA produzem 46% do etanol do mundo, e 9,5 de cada 10 litros (95%) vêm do milho.\n\n95% de 46% = 0,95 × 46 = **43,7%**. Resposta **B**.",
+  "distratores": {
+   "A": "16,25% é 6,5 ÷ 40: divide a produção de biodiesel pela de etanol, dados que não respondem à pergunta.",
+   "C": "46% é toda a produção dos EUA, sem separar a parte feita de milho.",
+   "D": "75% é a estimativa do Banco Mundial para a influência dos biocombustíveis no preço da comida.",
+   "E": "95% é a parte do milho dentro do etanol dos EUA, e não em relação ao mundo."
+  },
+  "dica": "É uma porcentagem de outra porcentagem.",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 138 do 2º dia do ENEM 2020 digital, caderno azul (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2020-digital/segundo-dia/de-acordo-com-o-texto-e-o-mapa-de-percentuais-de-fabricacao-de-etanol-fabricado-no-mundo-podemos-co/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "porcentagem e juros",
+    "subtopico": "Porcentagem de porcentagem a partir de mapa"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** combinar informações de texto e mapa num cálculo de porcentagem composta.\n\n**O que facilita:** as duas porcentagens necessárias estão no mapa.\n\n**O que dificulta:** ignorar os muitos números do texto que não entram na conta.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H1 de Matemática (reconhecer, no contexto social, diferentes significados e representações dos números e operações - naturais, inteiros, racionais ou reais).\n\n**Habilidade na questão:** A H1 pede reconhecer significados dos números no contexto social; aqui 95% e 46% têm bases diferentes, e reconhecer isso é o que resolve.",
+   "em_sala": "Peça que digam a que total se refere cada porcentagem do texto.",
+   "atualidades": "A disputa entre produção de combustíveis e de alimentos continua em discussão.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 138 do 2º dia do ENEM 2020 digital, caderno azul (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2020-digital/segundo-dia/de-acordo-com-o-texto-e-o-mapa-de-percentuais-de-fabricacao-de-etanol-fabricado-no-mundo-podemos-co/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2020-digital/segundo-dia/de-acordo-com-o-texto-e-o-mapa-de-percentuais-de-fabricacao-de-etanol-fabricado-no-mundo-podemos-co/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2020-digital/segundo-dia"
+  ]
+ },
+ "139": {
+  "enunciado": "Pede-se o **aumento percentual relativo** da taxa entre 2007 e 2010. Relativo quer dizer comparado com o valor de partida, o de 2007.",
+  "correta": "Aumento: 4,4 − 3,9 = 0,5.\n\nEm relação a 2007: 0,5 ÷ 3,9 ≈ **13%**. Resposta **B**.",
+  "distratores": {
+   "A": "11% é 0,5 ÷ 4,4: usa o valor final como base.",
+   "C": "Não identificamos a conta que leva a esse valor com os dados do enunciado. A base correta é 3,9, e o aumento de 0,5 representa cerca de 13% dela.",
+   "D": "50% lê a diferença de 0,5 como se já fosse uma porcentagem de metade.",
+   "E": "89% é 3,9 ÷ 4,4: mostra quanto o valor antigo é do novo, e não o aumento."
+  },
+  "dica": "Aumento relativo = diferença ÷ valor inicial.",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 139 do 2º dia do ENEM 2020 digital, caderno azul (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2020-digital/segundo-dia/de-acordo-com-os-dados-apresentados-o-aumento-percentual-relativo-da-taxa-de-2007-para-2010-foi-mai/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "porcentagem e juros",
+    "subtopico": "Variação percentual a partir de gráfico de linha"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** calcular uma variação percentual a partir de dados de um gráfico.\n\n**O que facilita:** os dois valores aparecem destacados no gráfico.\n\n**O que dificulta:** escolher a base correta.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\nO gráfico trata de homicídios de mulheres: convém cuidado ao abordar o tema com a turma.\n\n**Dados do INEP:** habilidade H25 de Matemática (resolver problema com dados apresentados em tabelas ou gráficos).\n\n**Habilidade na questão:** A H25 pede resolver problema com dados de gráficos; aqui é preciso localizar os anos certos e transformar a diferença em variação relativa.",
+   "em_sala": "Comparem a diferença em pontos (0,5) com a variação relativa (13%).",
+   "atualidades": "Taxas de violência costumam ser divulgadas por 100 mil habitantes para permitir comparações.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 139 do 2º dia do ENEM 2020 digital, caderno azul (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2020-digital/segundo-dia/de-acordo-com-os-dados-apresentados-o-aumento-percentual-relativo-da-taxa-de-2007-para-2010-foi-mai/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2020-digital/segundo-dia/de-acordo-com-os-dados-apresentados-o-aumento-percentual-relativo-da-taxa-de-2007-para-2010-foi-mai/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2020-digital/segundo-dia"
+  ]
+ },
+ "140": {
+  "enunciado": "Pede-se quantos e-mails diferentes podem ser formados com as letras de **Eduardo** mantendo **edu** junto e nessa ordem, descontando o que já existe. Atenção à letra repetida.",
+  "correta": "Trate **edu** como um bloco. Sobram as letras a, r, d, o: são **5 elementos diferentes** (só resta um d solto).\n\nOrdens possíveis: 5! = 120. Tirando eduardo@, já usado: **119**. Resposta **D**.",
+  "distratores": {
+   "A": "59 é 120 ÷ 2 − 1: divide por 2 por causa do d repetido, mas um dos d já está preso no bloco.",
+   "B": "60 é 120 ÷ 2: a mesma divisão indevida, sem descontar o e-mail existente.",
+   "C": "118 é 120 − 2: desconta eduardo duas vezes, como se a troca dos d gerasse outro e-mail.",
+   "E": "120 esquece que eduardo@ já foi criado."
+  },
+  "dica": "Conte o bloco edu como uma letra só.",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 140 do 2º dia do ENEM 2020 digital, caderno azul (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2020-digital/segundo-dia/de-quantas-maneiras-eduardo-pode-criar-um-e-mail-desejado/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "princípios de contagem",
+    "subtopico": "Anagramas com letras juntas"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** contar permutações com um bloco fixo e uma restrição.\n\n**O que facilita:** a condição do bloco é dada claramente.\n\n**O que dificulta:** perceber que, com o bloco, não há mais letras repetidas soltas.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H3 de Matemática (resolver situação-problema envolvendo conhecimentos numéricos).\n\n**Habilidade na questão:** A H3 pede resolver situação-problema com conhecimentos numéricos; aqui a contagem por permutação modela a criação de um endereço.",
+   "em_sala": "Peçam a mesma contagem sem a exigência do bloco, para ver quando o d repetido pesa.",
+   "atualidades": "Contagem de combinações está por trás da segurança de senhas e endereços.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 140 do 2º dia do ENEM 2020 digital, caderno azul (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2020-digital/segundo-dia/de-quantas-maneiras-eduardo-pode-criar-um-e-mail-desejado/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2020-digital/segundo-dia/de-quantas-maneiras-eduardo-pode-criar-um-e-mail-desejado/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2020-digital/segundo-dia"
+  ]
+ },
+ "141": {
+  "enunciado": "Pede-se o volume de um depósito para o lixo de **500 anos**, como múltiplo do volume **V** das 446 toneladas já geradas. Repare em quanto tempo essas toneladas levaram para se acumular.",
+  "correta": "As 446 t correspondem a **20 anos** (duas décadas).\n\n500 anos = 25 × 20 anos, então a quantidade, e o volume, são 25 vezes maiores: **25 V**. Resposta **A**.",
+  "distratores": {
+   "B": "Não identificamos a conta que leva a esse valor com os dados do enunciado. A produção é constante, então basta ver quantas vezes 20 anos cabem em 500.",
+   "C": "Não identificamos a conta que leva a esse valor com os dados do enunciado. Em 500 anos cabem só 25 períodos de 20 anos.",
+   "D": "11 150 é 25 × 446: são as toneladas de 500 anos, e não o número de volumes V.",
+   "E": "Não identificamos a conta que leva a esse valor com os dados do enunciado. O fator entre os volumes é o mesmo fator entre os tempos, 25."
+  },
+  "dica": "Quantas vezes duas décadas cabem em 500 anos?",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 141 do 2º dia do ENEM 2020 digital, caderno azul (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2020-digital/segundo-dia/supondo-que-taxa-de-producao-de-combustivel-permaneca-constante-e-que-seja-necessario-certo-volume/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "razões e proporções",
+    "subtopico": "Proporção direta entre tempo e volume de resíduo"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** usar proporcionalidade direta com uma unidade de volume literal.\n\n**O que facilita:** a taxa constante é dada.\n\n**O que dificulta:** não misturar toneladas com o volume V.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H18 de Matemática (avaliar propostas de intervenção na realidade envolvendo variação de grandezas).\n\n**Habilidade na questão:** A H18 pede avaliar propostas de intervenção envolvendo variação de grandezas; aqui o tamanho do depósito proposto sai da proporção entre os tempos.",
+   "em_sala": "Discutam o que muda se o prazo for de milhares de anos, como cita o texto.",
+   "atualidades": "O destino do combustível nuclear usado é um problema ambiental ainda debatido.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 141 do 2º dia do ENEM 2020 digital, caderno azul (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2020-digital/segundo-dia/supondo-que-taxa-de-producao-de-combustivel-permaneca-constante-e-que-seja-necessario-certo-volume/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2020-digital/segundo-dia/supondo-que-taxa-de-producao-de-combustivel-permaneca-constante-e-que-seja-necessario-certo-volume/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2020-digital/segundo-dia"
+  ]
+ },
+ "142": {
+  "enunciado": "Pede-se o valor pago **só pelos homens**. Antes é preciso descobrir quantos são, sabendo o total de convidados e quantas mulheres há a mais.",
+  "correta": "Homens = h, mulheres = h + 26. Então 2h + 26 = 132 e h = 53.\n\nCusto: 53 × 50 = **R$ 2 650,00**. Resposta **B**.",
+  "distratores": {
+   "A": "2 385 é 53 × 45: usa o preço das mulheres.",
+   "C": "3 300 é 66 × 50: divide 132 ao meio e ignora a diferença de 26.",
+   "D": "3 950 é 79 × 50: cobra pelas 79 mulheres o preço dos homens.",
+   "E": "5 300 é 106 × 50: calcula 132 − 26 = 106 e não divide por 2."
+  },
+  "dica": "Escreva o número de mulheres usando o número de homens.",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 142 do 2º dia do ENEM 2020 digital, caderno azul (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2020-digital/segundo-dia/quanto-esse-aniversariante-tera-que-pagar-em-real-empresa-contratada-pela-quantidade-de-homens/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos algébricos",
+    "topico": "equações e inequações",
+    "subtopico": "Equação do 1º grau com duas quantidades relacionadas"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** montar e resolver uma equação do 1º grau.\n\n**O que facilita:** os números são pequenos e a relação é direta.\n\n**O que dificulta:** dividir por 2 depois de retirar as 26 e usar o preço certo.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H21 de Matemática (resolver situação-problema cuja modelagem envolva conhecimentos algébricos).\n\n**Habilidade na questão:** A H21 pede resolver problema com modelagem algébrica; aqui a frase sobre a diferença entre homens e mulheres vira uma equação.",
+   "em_sala": "Peçam o custo total da festa como conferência.",
+   "atualidades": "Orçamentos de eventos usam preços por tipo de convidado.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 142 do 2º dia do ENEM 2020 digital, caderno azul (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2020-digital/segundo-dia/quanto-esse-aniversariante-tera-que-pagar-em-real-empresa-contratada-pela-quantidade-de-homens/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2020-digital/segundo-dia/quanto-esse-aniversariante-tera-que-pagar-em-real-empresa-contratada-pela-quantidade-de-homens/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2020-digital/segundo-dia"
+  ]
+ },
+ "143": {
+  "enunciado": "Pede-se o peso de um objeto em **Mercúrio** em função do peso **P** na Terra. O peso cresce com a massa do planeta e diminui com o **quadrado** do raio.",
+  "correta": "Massa: fator 1/20. Raio: fator 2/5, que ao quadrado é 4/25.\n\nPeso = P × (1/20) ÷ (4/25) = P × 25/80 = **5P/16**. Resposta **A**.",
+  "distratores": {
+   "B": "5P/2 é P ÷ (2/5): considera só o raio e não o eleva ao quadrado.",
+   "C": "25P/4 é P ÷ (2/5)²: considera o raio ao quadrado, mas esquece a massa.",
+   "D": "P/8 é P × (1/20) ÷ (2/5): esquece de elevar o raio ao quadrado.",
+   "E": "P/20 usa só a massa e ignora o raio."
+  },
+  "dica": "A massa multiplica; o raio, ao quadrado, divide.",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 143 do 2º dia do ENEM 2020 digital, caderno azul (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2020-digital/segundo-dia/o-peso-desse-objeto-na-superficie-de-mercurio-sera-igual/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "razões e proporções",
+    "subtopico": "Proporcionalidade direta e inversa ao quadrado"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** combinar proporcionalidade direta e inversa com frações.\n\n**O que facilita:** as relações de proporção estão enunciadas.\n\n**O que dificulta:** elevar o fator do raio ao quadrado e dividir frações.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H15 de Matemática (identificar a relação de dependência entre grandezas).\n\n**Habilidade na questão:** A H15 pede identificar a relação de dependência entre grandezas; aqui é preciso reconhecer como o peso depende da massa e do raio.",
+   "em_sala": "Testem com outro planeta inventado para ver o efeito de cada fator.",
+   "atualidades": "Missões espaciais precisam considerar a gravidade de cada corpo visitado.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 143 do 2º dia do ENEM 2020 digital, caderno azul (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2020-digital/segundo-dia/o-peso-desse-objeto-na-superficie-de-mercurio-sera-igual/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2020-digital/segundo-dia/o-peso-desse-objeto-na-superficie-de-mercurio-sera-igual/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2020-digital/segundo-dia"
+  ]
+ },
+ "144": {
+  "enunciado": "Pede-se o resultado de **julho a dezembro**: toda a receita menos toda a despesa. Dezembro precisa ser previsto: a receita cresce na mesma **taxa** de setembro para outubro, e a despesa repete a de novembro.",
+  "correta": "De setembro para outubro a receita foi de 1 400 para 3 500, ou seja, × 2,5. Dezembro: 2 000 × 2,5 = 5 000.\n\nReceitas de julho a dezembro: 15 400. Despesas: 15 050.\n\nResultado: **lucro de R$ 350,00**. Resposta **E**.",
+  "distratores": {
+   "A": "Prejuízo de 2 650 aparece ao repetir em dezembro a receita de novembro (2 000), sem aplicar o crescimento.",
+   "B": "Prejuízo de 850 é o resultado só de julho a novembro: falta dezembro.",
+   "C": "Lucro de 7 150 soma a diferença de cada mês como se todas fossem positivas e ainda soma 1 200 para dezembro.",
+   "D": "Lucro de 5 950 soma, de julho a novembro, as diferenças sem o sinal (tratando prejuízos como lucros)."
+  },
+  "dica": "Taxa de crescimento é uma razão (×), não uma diferença (+).",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 144 do 2º dia do ENEM 2020 digital, caderno azul (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2020-digital/segundo-dia/se-confirmadas-previsoes-dono-da-empresa-o-resultado-financeiro-ser-obtido-no-semestre-de-j/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "porcentagem e juros",
+    "subtopico": "Taxa de crescimento aplicada a uma previsão"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos de estatística e probabilidade",
+    "topico": "representação e análise de dados",
+    "subtopico": "Receitas e despesas em gráfico de colunas"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** ler um gráfico duplo, projetar um valor por taxa e somar resultados com sinal.\n\n**O que facilita:** todos os valores aparecem sobre as colunas.\n\n**O que dificulta:** são várias etapas, com risco de esquecer dezembro ou o sinal.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H24 de Matemática (utilizar informações expressas em gráficos ou tabelas para fazer inferências).\n\n**Habilidade na questão:** A H24 pede utilizar informações de gráficos para fazer inferências; aqui a previsão de dezembro é inferida do crescimento visto no gráfico.",
+   "em_sala": "Montem uma tabela mês a mês com receita, despesa e saldo.",
+   "atualidades": "Pequenas empresas usam projeções simples como essa para planejar o fim do ano.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 144 do 2º dia do ENEM 2020 digital, caderno azul (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2020-digital/segundo-dia/se-confirmadas-previsoes-dono-da-empresa-o-resultado-financeiro-ser-obtido-no-semestre-de-j/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2020-digital/segundo-dia/se-confirmadas-previsoes-dono-da-empresa-o-resultado-financeiro-ser-obtido-no-semestre-de-j/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2020-digital/segundo-dia"
+  ]
+ },
+ "145": {
+  "enunciado": "Pede-se o leite **por embalagem**, em **mililitro**, mas o total é dado em metro cúbico. A atenção está na conversão de unidades.",
+  "correta": "4 m³ = 4 000 L.\n\n4 000 L ÷ 4 000 embalagens = 1 L = **1 000 mL**. Resposta **E**.",
+  "distratores": {
+   "A": "0,1 aparece se 4 m³ virarem só 400 mL no total: 400 ÷ 4 000.",
+   "B": "1,0 é o volume em litro: faltou passar para mililitro.",
+   "C": "10,0 aparece se 4 m³ virarem 40 000 mL: 40 000 ÷ 4 000.",
+   "D": "100,0 aparece se 4 m³ virarem 400 000 mL: um fator 10 perdido."
+  },
+  "dica": "1 m³ são 1 000 L, e 1 L são 1 000 mL.",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 145 do 2º dia do ENEM 2020 digital, caderno azul (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2020-digital/segundo-dia/qual-o-volume-de-leite-em-mililitro-contido-em-cada-embalagem/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos geométricos",
+    "topico": "grandezas, unidades de medida e escalas",
+    "subtopico": "Conversão de metro cúbico em mililitro"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** converter unidades de volume e repartir o total.\n\n**O que facilita:** basta uma divisão depois das conversões.\n\n**O que dificulta:** não parar em litro.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H10 de Matemática (identificar relações entre grandezas e unidades de medida).\n\n**Habilidade na questão:** A H10 pede identificar relações entre grandezas e unidades; aqui a ligação entre m³, litro e mililitro é o centro do problema.",
+   "em_sala": "Comparem 1 L com uma caixa de leite para estimar se a resposta faz sentido.",
+   "atualidades": "Laboratórios de análise padronizam o volume das amostras.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 145 do 2º dia do ENEM 2020 digital, caderno azul (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2020-digital/segundo-dia/qual-o-volume-de-leite-em-mililitro-contido-em-cada-embalagem/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2020-digital/segundo-dia/qual-o-volume-de-leite-em-mililitro-contido-em-cada-embalagem/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2020-digital/segundo-dia"
+  ]
+ },
+ "146": {
+  "enunciado": "Pede-se o intervalo em que a população **aumenta** no gráfico inteiro, contando tanto a linha cheia (dados) quanto a tracejada (previsão).",
+  "correta": "A curva sobe de 1950 até o ponto mais alto, em **2040**, e depois desce.\n\nResposta **B**: 1950 a 2040.",
+  "distratores": {
+   "A": "1950 a 2010 é só a linha cheia; a população continua subindo na previsão até 2040.",
+   "C": "1950 a 2050 inclui o trecho final, em que a curva já desce.",
+   "D": "2010 a 2040 considera só a parte tracejada e esquece o aumento anterior.",
+   "E": "2040 a 2050 é justamente o trecho de queda."
+  },
+  "dica": "Onde a curva para de subir?",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 146 do 2º dia do ENEM 2020 digital, caderno azul (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2020-digital/segundo-dia/pelo-grafico-apresentado-o-intervalo-em-que-se-observa-aumento-da-populacao-e/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos algébricos",
+    "topico": "gráficos e funções",
+    "subtopico": "Intervalo de crescimento em um gráfico"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** identificar o intervalo de crescimento de uma função pelo gráfico.\n\n**O que facilita:** a leitura é direta.\n\n**O que dificulta:** lembrar que a previsão também faz parte do gráfico.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H20 de Matemática (interpretar gráfico cartesiano que represente relações entre grandezas).\n\n**Habilidade na questão:** A H20 pede interpretar gráfico cartesiano; aqui o crescimento e a queda da curva respondem à pergunta.",
+   "em_sala": "Perguntem em que trecho o crescimento é mais rápido.",
+   "atualidades": "Projeções populacionais são revistas a cada novo censo.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 146 do 2º dia do ENEM 2020 digital, caderno azul (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2020-digital/segundo-dia/pelo-grafico-apresentado-o-intervalo-em-que-se-observa-aumento-da-populacao-e/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2020-digital/segundo-dia/pelo-grafico-apresentado-o-intervalo-em-que-se-observa-aumento-da-populacao-e/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2020-digital/segundo-dia"
+  ]
+ },
+ "147": {
+  "enunciado": "Pede-se o valor da conta quando o consumo **dobra**. A conta tem uma **taxa fixa** mais um valor por metro cúbico, então dobrar o consumo não dobra a fatura.",
+  "correta": "Preço do m³: (42,20 − 17,00) ÷ 7 = 3,60.\n\nEm dezembro são 14 m³: 17,00 + 14 × 3,60 = **R$ 67,40**, entre 65 e 70. Resposta **A**.",
+  "distratores": {
+   "B": "Entre 80 e 85 está 2 × 42,20 = 84,40: dobra a fatura inteira, inclusive a taxa fixa.",
+   "C": "Entre 90 e 95 está 42,20 + 14 × 3,60 = 92,60: soma o consumo de dezembro à fatura de novembro.",
+   "D": "Acima de 95 está 17,00 + 2 × 42,20 = 101,40: dobra a fatura e ainda soma a taxa fixa.",
+   "E": "Abaixo de 55 está 14 × 3,60 = 50,40: esquece a taxa fixa."
+  },
+  "dica": "Separe a parte fixa da parte que depende do consumo.",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 147 do 2º dia do ENEM 2020 digital, caderno azul (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2020-digital/segundo-dia/o-valor-da-fatura-referente-ao-consumo-no-mes-de-dezembro-nessa-residencia-fo/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos algébricos",
+    "topico": "funções algébricas do 1.º e do 2.º graus, polinomiais, racionais, exponenciais e logarítmicas",
+    "subtopico": "Função afim em conta de água"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** obter e usar uma função do 1º grau a partir de um gráfico.\n\n**O que facilita:** o gráfico dá o valor inicial e um ponto.\n\n**O que dificulta:** não dobrar a fatura diretamente.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H25 de Matemática (resolver problema com dados apresentados em tabelas ou gráficos).\n\n**Habilidade na questão:** A H25 pede resolver problema com dados de gráficos; aqui os dois pontos do gráfico dão o preço por metro cúbico.",
+   "em_sala": "Comparem com uma conta real da região, identificando a parte fixa.",
+   "atualidades": "O consumo consciente de água é tema frequente em políticas públicas.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 147 do 2º dia do ENEM 2020 digital, caderno azul (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2020-digital/segundo-dia/o-valor-da-fatura-referente-ao-consumo-no-mes-de-dezembro-nessa-residencia-fo/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2020-digital/segundo-dia/o-valor-da-fatura-referente-ao-consumo-no-mes-de-dezembro-nessa-residencia-fo/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2020-digital/segundo-dia"
+  ]
+ },
+ "148": {
+  "enunciado": "Pede-se quanto, **no máximo**, a área de lazer pode **aumentar** em relação à do lote original. Como a casa ocupa no mínimo 60% do terreno novo, veja quanto sobra para o lazer.",
+  "correta": "Lazer antes: 30% de 300 = 90 m².\n\nLazer máximo depois: 40% de 420 = 168 m².\n\nAcréscimo: 168 − 90 = **78 m²**. Resposta **C**.",
+  "distratores": {
+   "A": "Não identificamos a conta que leva a esse valor com os dados do enunciado. O acréscimo é a diferença entre o lazer máximo novo (168) e o antigo (90).",
+   "B": "48 é 40% de 120: calcula o lazer só no lote novo, sem olhar o terreno inteiro.",
+   "D": "138 é 168 − 30: toma o lazer antigo como 30 m² (confunde 30% com 30 m²).",
+   "E": "168 é todo o lazer novo, sem subtrair o que já existia."
+  },
+  "dica": "Máximo de lazer acontece com a casa no mínimo permitido.",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 148 do 2º dia do ENEM 2020 digital, caderno azul (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2020-digital/segundo-dia/o-acrescimo-maximo-que-regiao-ser-destinada-area-de-lazer-no-terreno-podera-ter-em-relacao/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "porcentagem e juros",
+    "subtopico": "Porcentagens de área antes e depois de uma ampliação"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** calcular porcentagens de áreas e comparar duas situações.\n\n**O que facilita:** as áreas e os percentuais são dados.\n\n**O que dificulta:** traduzir no mínimo 60% de casa em no máximo 40% de lazer.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H13 de Matemática (avaliar o resultado de uma medição na construção de um argumento consistente).\n\n**Habilidade na questão:** A H13 pede avaliar o resultado de uma medição na construção de um argumento; aqui as áreas medidas permitem dizer até onde o lazer pode crescer.",
+   "em_sala": "Representem o terreno numa malha de 100 quadradinhos.",
+   "atualidades": "Códigos de obras costumam limitar quanto do lote pode ser construído.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 148 do 2º dia do ENEM 2020 digital, caderno azul (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2020-digital/segundo-dia/o-acrescimo-maximo-que-regiao-ser-destinada-area-de-lazer-no-terreno-podera-ter-em-relacao/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2020-digital/segundo-dia/o-acrescimo-maximo-que-regiao-ser-destinada-area-de-lazer-no-terreno-podera-ter-em-relacao/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2020-digital/segundo-dia"
+  ]
+ },
+ "149": {
+  "enunciado": "Pede-se o perímetro do campo **na planta**, isto é, já reduzido pela escala 1 : 2 000. Repare na unidade pedida, o metro.",
+  "correta": "Na escala 1 : 2 000, cada medida real é dividida por 2 000.\n\n250 ÷ 2 000 = **0,125 m**. Resposta **B**.",
+  "distratores": {
+   "A": "0,0005 é 1 ÷ 2 000: a própria escala, sem usar os 250 m.",
+   "C": "8 é 2 000 ÷ 250: divisão invertida.",
+   "D": "250 é o perímetro real, sem aplicar a escala.",
+   "E": "500 000 é 250 × 2 000: amplia em vez de reduzir."
+  },
+  "dica": "A planta é menor ou maior que o campo?",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 149 do 2º dia do ENEM 2020 digital, caderno azul (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2020-digital/segundo-dia/na-planta-medida-perimetro-campo-de-futebol-em-metro-e/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos geométricos",
+    "topico": "grandezas, unidades de medida e escalas",
+    "subtopico": "Escala em planta"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** aplicar uma escala a um comprimento.\n\n**O que facilita:** a conta é uma única divisão.\n\n**O que dificulta:** não inverter a escala.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H11 de Matemática (utilizar a noção de escalas na leitura de representação de situação do cotidiano).\n\n**Habilidade na questão:** A H11 pede usar a noção de escalas em situações do cotidiano; aqui o campo real é representado numa planta.",
+   "em_sala": "Convertam o resultado para centímetros e desenhem um campo nessa escala.",
+   "atualidades": "Escalas aparecem em mapas digitais e projetos de arquitetura.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 149 do 2º dia do ENEM 2020 digital, caderno azul (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2020-digital/segundo-dia/na-planta-medida-perimetro-campo-de-futebol-em-metro-e/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2020-digital/segundo-dia/na-planta-medida-perimetro-campo-de-futebol-em-metro-e/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2020-digital/segundo-dia"
+  ]
+ },
+ "150": {
+  "enunciado": "Pede-se a área **total** dos apartamentos nos 12 andares. Em cada andar, é preciso descontar os **recuos** do lote e depois a **área comum**.",
+  "correta": "Lados do prédio: 26 − 5 − 3 = 18 m e 22 − 4 − 4 = 14 m. Área do andar: 252 m².\n\nTirando 32 m² de área comum: 220 m². Em 12 andares: **2 640 m²**. Resposta **A**.",
+  "distratores": {
+   "B": "3 024 é 252 × 12: não desconta a área comum.",
+   "C": "3 840 é (22 × 16 − 32) × 12: desconta só 5 m em dois lados opostos (26 − 10) e esquece os outros recuos.",
+   "D": "6 480 é (22 × 26 − 32) × 12: ignora todos os recuos.",
+   "E": "6 864 é 22 × 26 × 12: o lote inteiro, sem recuos nem área comum."
+  },
+  "dica": "Desconte os recuos nos dois sentidos antes de calcular a área.",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 150 do 2º dia do ENEM 2020 digital, caderno azul (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2020-digital/segundo-dia/area-total-em-metro-quadrado-destinada-unidades-habitacionais-desse-edificio-sera-de/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos geométricos",
+    "topico": "comprimentos, áreas e volumes",
+    "subtopico": "Área útil com recuos em um lote"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** calcular áreas de retângulos a partir de uma planta.\n\n**O que facilita:** a figura mostra todos os recuos.\n\n**O que dificulta:** são quatro descontos e uma multiplicação no fim.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H12 de Matemática (resolver situação-problema que envolva medidas de grandezas).\n\n**Habilidade na questão:** A H12 pede resolver situação-problema com medidas de grandezas; aqui os comprimentos da figura viram a área aproveitável.",
+   "em_sala": "Peçam que hachurem na figura a área que o prédio pode ocupar.",
+   "atualidades": "Recuos obrigatórios fazem parte das leis de uso do solo das cidades.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 150 do 2º dia do ENEM 2020 digital, caderno azul (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2020-digital/segundo-dia/area-total-em-metro-quadrado-destinada-unidades-habitacionais-desse-edificio-sera-de/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2020-digital/segundo-dia/area-total-em-metro-quadrado-destinada-unidades-habitacionais-desse-edificio-sera-de/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2020-digital/segundo-dia"
+  ]
+ },
+ "151": {
+  "enunciado": "Pede-se a **classificação** de um aumento e o valor do **ganho real**, que é o ganho de poder de compra depois de descontada a inflação. A fórmula dada é uma divisão, não uma subtração.",
+  "correta": "1 + r = 1,10 ÷ 1,05 ≈ 1,0476, então r ≈ **4,76%**.\n\nEstá entre 1,5% e 5%: **regular**, mais próximo de 4,7%. Resposta **C**.",
+  "distratores": {
+   "A": "Perto de −5% aparece ao trocar aumento e inflação: 1,05 ÷ 1,10 − 1 ≈ −4,5%.",
+   "B": "1,05% lê o quociente 1,0476 como se fosse a porcentagem, sem subtrair 1.",
+   "D": "9,5% é 0,10 ÷ 1,05: divide só o aumento, sem somar 1 antes.",
+   "E": "5% é a subtração 10 − 5; a fórmula divide, e o resultado fica um pouco abaixo de 5%, o que muda a classificação."
+  },
+  "dica": "Calcule 1 + r antes e só depois tire o 1.",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 151 do 2º dia do ENEM 2020 digital, caderno azul (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2020-digital/segundo-dia/classificacao-com-sua-respectiva-justificativa-foi/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "porcentagem e juros",
+    "subtopico": "Ganho real de salário"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** aplicar uma fórmula de taxas e classificar o resultado.\n\n**O que facilita:** a fórmula e a tabela são dadas.\n\n**O que dificulta:** o limite de 5% separa a resposta certa da conta por subtração.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H17 de Matemática (analisar informações envolvendo a variação de grandezas como recurso para a construção de argumentação).\n\n**Habilidade na questão:** A H17 pede analisar variações de grandezas para construir argumentação; aqui salário e inflação variam juntos e o ganho real justifica a classificação.",
+   "em_sala": "Comparem a subtração com a fórmula usando inflação alta, quando a diferença cresce.",
+   "atualidades": "Negociações salariais costumam tomar a inflação como referência.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 151 do 2º dia do ENEM 2020 digital, caderno azul (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2020-digital/segundo-dia/classificacao-com-sua-respectiva-justificativa-foi/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2020-digital/segundo-dia/classificacao-com-sua-respectiva-justificativa-foi/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2020-digital/segundo-dia"
+  ]
+ },
+ "152": {
+  "enunciado": "Pede-se o aparelho com a **maior soma** de notas. Cada **linha** da matriz é um aparelho e cada coluna é um item.",
+  "correta": "Somando as linhas: T₁ = 41, T₂ = 40, T₃ = 44, T₄ = **45**, T₅ = 42.\n\nResposta **D**.",
+  "distratores": {
+   "A": "Não identificamos a conta que leva a esse valor com os dados do enunciado. T₁ soma 41.",
+   "B": "Não identificamos a conta que leva a esse valor com os dados do enunciado. T₂ soma 40, a menor das cinco.",
+   "C": "T₃ é o aparelho com mais notas 10 (três), mas a soma dele é 44.",
+   "E": "Somar as colunas no lugar das linhas dá 46 na quinta coluna, e ela é lida como T₅."
+  },
+  "dica": "Some linha por linha.",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 152 do 2º dia do ENEM 2020 digital, caderno azul (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2020-digital/segundo-dia/com-base-nessas-informacoes-o-aparelho-de-celular-que-empresa-avaliou-como-sendo-o-melhor-e-o/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "operações em conjuntos numéricos (naturais, inteiros, racionais e reais)",
+    "subtopico": "Soma das linhas de uma matriz"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** interpretar linhas e colunas de uma matriz e somar.\n\n**O que facilita:** as somas são curtas.\n\n**O que dificulta:** não trocar linhas por colunas.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H4 de Matemática (avaliar a razoabilidade de um resultado numérico na construção de argumentos sobre afirmações quantitativas).\n\n**Habilidade na questão:** A H4 pede avaliar a razoabilidade de um resultado numérico para sustentar uma afirmação; aqui a soma justifica qual é o melhor aparelho.",
+   "em_sala": "Perguntem se o vencedor mudaria caso a câmera tivesse peso 2.",
+   "atualidades": "Comparativos de produtos costumam usar notas por item.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 152 do 2º dia do ENEM 2020 digital, caderno azul (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2020-digital/segundo-dia/com-base-nessas-informacoes-o-aparelho-de-celular-que-empresa-avaliou-como-sendo-o-melhor-e-o/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2020-digital/segundo-dia/com-base-nessas-informacoes-o-aparelho-de-celular-que-empresa-avaliou-como-sendo-o-melhor-e-o/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2020-digital/segundo-dia"
+  ]
+ },
+ "153": {
+  "enunciado": "Pede-se classificar dois triângulos pelos **ângulos** e pelos **lados**. Observe o ângulo reto na posição 1 e, na posição 2, o ângulo de 60° entre dois lados que a figura mede.",
+  "correta": "**T₁:** ângulo reto em C, catetos 12 m e 16 m, hipotenusa 20 m: retângulo escaleno.\n\n**T₂:** AE = ED = 12 m com 60° entre eles: os outros ângulos também são 60°, então é equilátero (e acutângulo).\n\nResposta **E**.",
+  "distratores": {
+   "A": "T₂ não é retângulo: o ângulo informado é de 60°, e com lados iguais os outros dois também medem 60°.",
+   "B": "T₁ tem ângulo reto em C, então não é acutângulo; T₂ também não é retângulo.",
+   "C": "T₂ não é escaleno: dois lados medem 12 m e, com 60° entre eles, o terceiro também mede 12 m.",
+   "D": "T₁ tem ângulo reto, logo não é acutângulo."
+  },
+  "dica": "Dois lados iguais com 60° entre eles formam que triângulo?",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 153 do 2º dia do ENEM 2020 digital, caderno azul (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2020-digital/segundo-dia/segundo-classificacoes-citadas-os-triangulos-t1-e-t2-sao-identificados-respectivamente-como/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos geométricos",
+    "topico": "características das figuras geométricas planas e espaciais",
+    "subtopico": "Classificação de triângulos por lados e ângulos"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** classificar triângulos a partir de medidas e ângulos.\n\n**O que facilita:** a figura mostra as medidas.\n\n**O que dificulta:** deduzir o terceiro lado de T₂.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H7 de Matemática (identificar características de figuras planas ou espaciais).\n\n**Habilidade na questão:** A H7 pede identificar características de figuras planas; aqui lados e ângulos definem o nome de cada triângulo.",
+   "em_sala": "Construam T₂ com régua e transferidor e meçam o terceiro lado.",
+   "atualidades": "Guindastes são um bom exemplo de triângulos em estruturas.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 153 do 2º dia do ENEM 2020 digital, caderno azul (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2020-digital/segundo-dia/segundo-classificacoes-citadas-os-triangulos-t1-e-t2-sao-identificados-respectivamente-como/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2020-digital/segundo-dia/segundo-classificacoes-citadas-os-triangulos-t1-e-t2-sao-identificados-respectivamente-como/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2020-digital/segundo-dia"
+  ]
+ },
+ "154": {
+  "enunciado": "Pede-se a quantidade reciclada em **2020**. Há duas fases: crescimento de um mesmo valor por ano até 2013 e, depois, quantidade **constante**.",
+  "correta": "Aumento de 2008 para 2009: 8 400 − 7 200 = 1 200.\n\nAté 2013: 8 400 + 4 × 1 200 = 13 200. De 2013 a 2023 não muda, então em 2020 são **13 200 t**. Resposta **D**.",
+  "distratores": {
+   "A": "21 840 é 8 400 + 8 × 1 680, em que 1 680 é o aumento médio anual de 2007 a 2009: usa o aumento errado por anos demais.",
+   "B": "21 600 é 8 400 + 11 × 1 200: continua crescendo até 2020.",
+   "C": "13 440 é 8 400 + 3 × 1 680: usa o aumento médio dos três anos no lugar do aumento de 2008 para 2009.",
+   "E": "Não identificamos a conta que leva a esse valor com os dados do enunciado. Com 1 200 por ano até 2013, o total passa de 13 000."
+  },
+  "dica": "Em que ano o crescimento para?",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 154 do 2º dia do ENEM 2020 digital, caderno azul (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2020-digital/segundo-dia/qual-e-quantidade-prevista-para-reciclagem-de-isopor-em-tonelada-para-o-ano-de-2020/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "sequências e progressões",
+    "subtopico": "Progressão aritmética seguida de valor constante"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** projetar uma sequência com mudança de regra.\n\n**O que facilita:** o gráfico mostra os valores.\n\n**O que dificulta:** parar o crescimento em 2013.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H24 de Matemática (utilizar informações expressas em gráficos ou tabelas para fazer inferências).\n\n**Habilidade na questão:** A H24 pede usar informações de gráficos para fazer inferências; aqui o valor de 2020 é inferido do padrão e da regra do enunciado.",
+   "em_sala": "Desenhem o gráfico da previsão até 2023.",
+   "atualidades": "Metas de reciclagem costumam se apoiar em projeções desse tipo.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 154 do 2º dia do ENEM 2020 digital, caderno azul (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2020-digital/segundo-dia/qual-e-quantidade-prevista-para-reciclagem-de-isopor-em-tonelada-para-o-ano-de-2020/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2020-digital/segundo-dia/qual-e-quantidade-prevista-para-reciclagem-de-isopor-em-tonelada-para-o-ano-de-2020/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2020-digital/segundo-dia"
+  ]
+ },
+ "155": {
+  "enunciado": "Pede-se quanto a árvore **cresceu** em um ano, começando aos **2,5 anos**. Variação é a altura no fim menos a altura no começo.",
+  "correta": "Aos 2,5 anos a altura é cerca de 2,0 m; um ano depois, aos 3,5 anos, cerca de 3,5 m.\n\nVariação: **1,5 m**, entre 1,45 e 1,55. Resposta **E**.",
+  "distratores": {
+   "A": "Não identificamos a conta que leva a esse valor com os dados do enunciado. De 2,5 a 3,5 anos a curva sobe cerca de 1,5 m.",
+   "B": "Entre 0,65 e 0,75 está o crescimento em apenas meio ano, de 2,5 a 3 anos (de 2,0 para 2,7).",
+   "C": "Não identificamos a conta que leva a esse valor com os dados do enunciado. A leitura nos pontos 2,5 e 3,5 anos dá uma diferença maior.",
+   "D": "Não identificamos a conta que leva a esse valor com os dados do enunciado. A leitura nos pontos 2,5 e 3,5 anos dá uma diferença maior."
+  },
+  "dica": "Leia a altura em 2,5 e em 3,5 anos.",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 155 do 2º dia do ENEM 2020 digital, caderno azul (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2020-digital/segundo-dia/no-periodo-de-1-ano-contado-partir-instante-em-que-arvore-tinha-dois-anos-e-meio-de-plantio/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos algébricos",
+    "topico": "gráficos e funções",
+    "subtopico": "Variação de uma grandeza em um intervalo"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** ler valores num gráfico e calcular uma variação.\n\n**O que facilita:** a malha do gráfico é detalhada.\n\n**O que dificulta:** identificar o intervalo certo.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H20 de Matemática (interpretar gráfico cartesiano que represente relações entre grandezas).\n\n**Habilidade na questão:** A H20 pede interpretar gráfico cartesiano; aqui a variação vem da leitura de dois pontos da curva.",
+   "em_sala": "Perguntem em que período a árvore cresce mais depressa.",
+   "atualidades": "Curvas de crescimento com essa forma aparecem em vários seres vivos.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 155 do 2º dia do ENEM 2020 digital, caderno azul (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2020-digital/segundo-dia/no-periodo-de-1-ano-contado-partir-instante-em-que-arvore-tinha-dois-anos-e-meio-de-plantio/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2020-digital/segundo-dia/no-periodo-de-1-ano-contado-partir-instante-em-que-arvore-tinha-dois-anos-e-meio-de-plantio/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2020-digital/segundo-dia"
+  ]
+ },
+ "156": {
+  "enunciado": "Pede-se o jogo com **maior chance** para quem tem **R$ 2,00**. Nos jogos de R$ 1,00 dá para fazer duas marcações, e isso entra na comparação.",
+  "correta": "Chance = marcações ÷ combinações. I: 1 ÷ 8 145 060. II: 2 ÷ 15 890 700 (cerca de 1 ÷ 7 945 350). III: 1 ÷ 5 461 512. IV: 2 ÷ 50 063 860. V: 1 ÷ **2 118 760**.\n\nA maior é a do jogo V. Resposta **E**.",
+  "distratores": {
+   "A": "I tem o menor total de combinações entre os jogos em que se escolhem 6 números, mas ainda muito mais que o V.",
+   "B": "II permite duas marcações, e isso pode parecer suficiente, mas a chance continua perto de 1 em 8 milhões.",
+   "C": "III custa R$ 2,00, mas tem 60 números disponíveis: mais combinações que o V.",
+   "D": "IV é o de maior número de combinações, e por isso o de menor chance, mesmo com duas marcações."
+  },
+  "dica": "Quanto menos combinações por marcação, melhor.",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 156 do 2º dia do ENEM 2020 digital, caderno azul (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2020-digital/segundo-dia/segundo-o-valor-disponivel-para-ser-gasto-o-jogo-que-oferece-ao-apostador-maior-probabilidade-de-ga/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos de estatística e probabilidade",
+    "topico": "noções de probabilidade",
+    "subtopico": "Comparação de probabilidades em loterias"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** comparar probabilidades levando em conta o dinheiro disponível.\n\n**O que facilita:** as combinações já vêm calculadas.\n\n**O que dificulta:** considerar as duas marcações dos jogos mais baratos.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H29 de Matemática (utilizar conhecimentos de estatística e probabilidade como recurso para a construção de argumentação).\n\n**Habilidade na questão:** A H29 pede usar probabilidade como argumento; aqui a escolha do jogo se justifica pela comparação das chances.",
+   "em_sala": "Comparem a chance do jogo V com outros eventos raros, sem incentivar apostas.",
+   "atualidades": "A divulgação das chances ajuda a discutir o jogo de forma crítica.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 156 do 2º dia do ENEM 2020 digital, caderno azul (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2020-digital/segundo-dia/segundo-o-valor-disponivel-para-ser-gasto-o-jogo-que-oferece-ao-apostador-maior-probabilidade-de-ga/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2020-digital/segundo-dia/segundo-o-valor-disponivel-para-ser-gasto-o-jogo-que-oferece-ao-apostador-maior-probabilidade-de-ga/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2020-digital/segundo-dia"
+  ]
+ },
+ "157": {
+  "enunciado": "**Questão anulada no gabarito oficial.** Pede-se a posição de um robô após 18 segundos, supondo que ele repita o padrão de movimentos mostrado nos 6 primeiros segundos.",
+  "correta": "**Não há gabarito oficial: a questão aparece como anulada.** Como exercício: o desenho mostra 1 unidade para cima e 2 para a direita a cada 3 segundos. Em 18 segundos são 6 repetições: 6 unidades para cima e 12 para a direita. Partindo de (2; 0), chega-se a **(14; 6)**.",
+  "distratores": {
+   "A": "(0; 18) seria andar só para cima e partindo de x = 0; o robô parte de (2; 0) e também vai para a direita.",
+   "B": "(18; 2) não respeita os 18 movimentos: a partir de (2; 0) seriam 16 para a direita e 2 para cima, o que não segue o padrão.",
+   "C": "(18; 0) não tem nenhum movimento para cima, e o desenho mostra subidas.",
+   "D": "(14; 6) é o ponto obtido continuando o padrão do desenho. A questão foi anulada, então não vale como gabarito.",
+   "E": "(6; 14) troca as coordenadas: o primeiro número é o deslocamento para a direita."
+  },
+  "dica": "Questão anulada, mas vale como treino: descubra o bloco de movimentos que se repete e conte quantos blocos cabem em 18 segundos.",
+  "recursos": [],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos algébricos/geométricos",
+    "topico": "plano cartesiano",
+    "subtopico": "Deslocamento com padrão repetido (questão anulada)"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** identificar um padrão de movimento e prolongá-lo no plano cartesiano.\n\n**O que facilita:** o desenho mostra o começo da trajetória.\n\n**O que dificulta:** o enunciado apenas diz que o desenho exemplifica uma trajetória.\n\n**Fonte:** a questão aparece como anulada no gabarito oficial; não há alternativa oficial a confirmar. A leitura do gráfico foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H6 de Matemática (interpretar a localização e a movimentação de pessoas/objetos no espaço tridimensional e sua representação no espaço bidimensional).\n\n**Habilidade na questão:** A H6 pede interpretar a movimentação de objetos e sua representação; aqui a trajetória desenhada é prolongada no plano.",
+   "em_sala": "Discutam o que faltou no enunciado para que o caminho fosse único, já que o robô pode ir para cima ou para a direita.",
+   "atualidades": "Robôs autônomos seguem regras de movimento programadas.",
+   "recursos": [
+    {
+     "titulo": "Prova do ENEM 2020 digital, 2º dia: questões comentadas (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2020-digital/segundo-dia",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2020-digital/segundo-dia"
+  ]
+ },
+ "158": {
+  "enunciado": "Pede-se **qual cálculo** transforma o aumento da expectativa de vida em **dias**. O aumento é uma fração do ano, e cada mês vale 30 dias.",
+  "correta": "Aumento: 74,9 − 74,6 = 0,3 ano = 0,3 × 12 = 3,6 meses = **3,6 × 30 dias** (108 dias). Resposta **C**.",
+  "distratores": {
+   "A": "Lê 0,3 ano como 3 meses; 0,3 ano são 3,6 meses.",
+   "B": "Usa 365 dias no ano, mas o enunciado fixa meses de 30 dias (ano de 360).",
+   "D": "Troca 0,3 por 1/3, que vale cerca de 0,33: daria 120 dias.",
+   "E": "Lê o 0,6 mês que sobra como 6 dias; 0,6 mês são 18 dias."
+  },
+  "dica": "0,3 ano são quantos meses?",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 158 do 2º dia do ENEM 2020 digital, caderno azul (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2020-digital/segundo-dia/com-base-nas-informacoes-que-calculo-correspondeu-essa-conversao/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos geométricos",
+    "topico": "grandezas, unidades de medida e escalas",
+    "subtopico": "Conversão de fração de ano em dias"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** converter um número decimal de anos em dias.\n\n**O que facilita:** o número de dias por mês é fixado.\n\n**O que dificulta:** não ler casas decimais como meses ou dias inteiros.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H10 de Matemática (identificar relações entre grandezas e unidades de medida).\n\n**Habilidade na questão:** A H10 pede identificar relações entre unidades de medida; aqui ano, mês e dia se ligam por fatores que não são decimais.",
+   "em_sala": "Peçam a conversão de 1,75 hora em minutos para treinar a mesma ideia.",
+   "atualidades": "A expectativa de vida é um indicador social acompanhado ao longo do tempo.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 158 do 2º dia do ENEM 2020 digital, caderno azul (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2020-digital/segundo-dia/com-base-nas-informacoes-que-calculo-correspondeu-essa-conversao/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2020-digital/segundo-dia/com-base-nas-informacoes-que-calculo-correspondeu-essa-conversao/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2020-digital/segundo-dia"
+  ]
+ },
+ "159": {
+  "enunciado": "Pede-se colocar quatro frações em ordem **crescente**, da menor para a maior. Transformar em decimais facilita a comparação.",
+  "correta": "1/4 = 0,25; 5/9 ≈ 0,56; 3/5 = 0,60; 2/3 ≈ 0,67.\n\nOrdem: **1/4; 5/9; 3/5; 2/3**. Resposta **A**.",
+  "distratores": {
+   "B": "1/4; 2/3; 3/5; 5/9 ordena pelos numeradores (1, 2, 3, 5).",
+   "C": "2/3; 1/4; 3/5; 5/9 ordena pelos denominadores (3, 4, 5, 9).",
+   "D": "5/9 é maior que 1/4, então não pode ser a primeira; não identificamos a regra que leva a essa ordem.",
+   "E": "2/3 é a maior das frações e não pode abrir a ordem crescente; não identificamos a regra que leva a essa ordem."
+  },
+  "dica": "Divida cada numerador pelo denominador.",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 159 do 2º dia do ENEM 2020 digital, caderno azul (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2020-digital/segundo-dia/ordem-que-esse-aluno-apresentou-foi/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "operações em conjuntos numéricos (naturais, inteiros, racionais e reais)",
+    "subtopico": "Comparação e ordenação de frações"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** comparar números racionais.\n\n**O que facilita:** são apenas quatro frações.\n\n**O que dificulta:** não comparar só numeradores ou só denominadores.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H1 de Matemática (reconhecer, no contexto social, diferentes significados e representações dos números e operações - naturais, inteiros, racionais ou reais).\n\n**Habilidade na questão:** A H1 pede reconhecer representações dos números; aqui passar de fração a decimal permite ordenar.",
+   "em_sala": "Representem as frações numa mesma reta numérica.",
+   "atualidades": "Jogos de cartas com frações ajudam a fixar equivalências.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 159 do 2º dia do ENEM 2020 digital, caderno azul (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2020-digital/segundo-dia/ordem-que-esse-aluno-apresentou-foi/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2020-digital/segundo-dia/ordem-que-esse-aluno-apresentou-foi/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2020-digital/segundo-dia"
+  ]
+ },
+ "160": {
+  "enunciado": "Pede-se o **novo preço do banho** que mantém o gasto do mês igual, depois que o suplemento ficou mais caro. Calcule primeiro quantos pacotes são usados em 30 dias.",
+  "correta": "Consumo: 50 g × 30 = 1 500 g, ou 3 pacotes.\n\nPrimeiro mês: 3 × 8 + 4 × 30 = 144.\n\nDepois: 3 × 9 + 4b = 144, então b = **29,25**. Resposta **C**.",
+  "distratores": {
+   "A": "27 é 30 − 3: tira de cada banho o aumento total dos três pacotes, sem dividir pelos 4 banhos.",
+   "B": "29 é 30 − 1: tira de cada banho o aumento de um pacote.",
+   "D": "29,50 é 30 − 2 ÷ 4: considera só 2 pacotes no mês.",
+   "E": "29,75 é 30 − 1 ÷ 4: considera o aumento de um único pacote."
+  },
+  "dica": "O aumento total do suplemento é repartido entre os 4 banhos.",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 160 do 2º dia do ENEM 2020 digital, caderno azul (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2020-digital/segundo-dia/nessas-condicoes-o-valor-unitario-banho-em-real-passou-ser/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos algébricos",
+    "topico": "equações e inequações",
+    "subtopico": "Equação para manter o gasto mensal constante"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** montar uma igualdade entre dois gastos mensais.\n\n**O que facilita:** os preços estão no quadro.\n\n**O que dificulta:** achar o número de pacotes antes de comparar.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H5 de Matemática (avaliar propostas de intervenção na realidade utilizando conhecimentos numéricos).\n\n**Habilidade na questão:** A H5 pede avaliar propostas de intervenção usando conhecimentos numéricos; aqui se calcula a redução que torna possível a decisão do gerente.",
+   "em_sala": "Perguntem até que preço do pacote o banho ainda ficaria acima de R$ 25,00.",
+   "atualidades": "Gastos com animais de estimação entram no orçamento de muitas famílias.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 160 do 2º dia do ENEM 2020 digital, caderno azul (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2020-digital/segundo-dia/nessas-condicoes-o-valor-unitario-banho-em-real-passou-ser/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2020-digital/segundo-dia/nessas-condicoes-o-valor-unitario-banho-em-real-passou-ser/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2020-digital/segundo-dia"
+  ]
+ },
+ "161": {
+  "enunciado": "Pede-se como o **Ideb** mudou quando a nota média subiu 2% e o tempo médio caiu 2%. Escreva o Ideb como N dividido por T.",
+  "correta": "Ideb = N ÷ T. Novo: 1,02 N ÷ 0,98 T ≈ **1,0408** × Ideb antigo: aumento de cerca de 4,08%. Resposta **E**.",
+  "distratores": {
+   "A": "Os 2% não se anulam: N está no numerador e T no denominador, e as duas mudanças fazem o Ideb subir.",
+   "B": "4% é a soma 2% + 2%; a divisão por 0,98 dá um pouco mais.",
+   "C": "O Ideb não diminui: a nota sobe e o tempo de permanência cai, e ambos favorecem o índice.",
+   "D": "4,04% é 1,02 × 1,02: trata a queda de 2% no denominador como um aumento de 2%, mas dividir por 0,98 é mais que multiplicar por 1,02."
+  },
+  "dica": "Dividir por 0,98 não é o mesmo que multiplicar por 1,02.",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 161 do 2º dia do ENEM 2020 digital, caderno azul (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2020-digital/segundo-dia/dessa-forma-o-ideb-9o-ano-ensino-fundamental-dessa-escola-em-2017-em-relacao-ao-calculado-em/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "porcentagem e juros",
+    "subtopico": "Variação de um quociente"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** avaliar o efeito de variações percentuais em numerador e denominador.\n\n**O que facilita:** as fórmulas são curtas.\n\n**O que dificulta:** tratar a redução do denominador corretamente.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H17 de Matemática (analisar informações envolvendo a variação de grandezas como recurso para a construção de argumentação).\n\n**Habilidade na questão:** A H17 pede analisar variação de grandezas como argumento; aqui o Ideb varia diretamente com a proficiência e inversamente com o tempo.",
+   "em_sala": "Testem com N = 5 e T = 1,25 para ver os números.",
+   "atualidades": "O Ideb é usado para acompanhar a qualidade da educação básica.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 161 do 2º dia do ENEM 2020 digital, caderno azul (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2020-digital/segundo-dia/dessa-forma-o-ideb-9o-ano-ensino-fundamental-dessa-escola-em-2017-em-relacao-ao-calculado-em/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2020-digital/segundo-dia/dessa-forma-o-ideb-9o-ano-ensino-fundamental-dessa-escola-em-2017-em-relacao-ao-calculado-em/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2020-digital/segundo-dia"
+  ]
+ },
+ "162": {
+  "enunciado": "Pede-se quantas **máquinas novas** colhem a mesma área em menos dias. Mudam três coisas: horas por dia, hectares por hora e número de dias.",
+  "correta": "Área: 20 × 2 × 10 × 120 = 48 000 hectares.\n\nCada máquina nova: 4 × 12 × 100 = 4 800 hectares. São **10** máquinas. Resposta **B**.",
+  "distratores": {
+   "A": "7 é o arredondamento para cima de 20 × (2/4) × (10/12) × (100/120): trata o prazo menor como se exigisse menos máquinas.",
+   "C": "15 é o arredondamento para cima de 20 × (2/4) × (12/10) × (120/100): inverte a razão das horas.",
+   "D": "40 é 48 000 ÷ (12 × 100): esquece que cada máquina nova colhe 4 hectares por hora.",
+   "E": "58 é o arredondamento para cima de 20 × (12/10) × (4/2) × (120/100): trata todas as grandezas como diretamente proporcionais."
+  },
+  "dica": "Calcule a área total primeiro.",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 162 do 2º dia do ENEM 2020 digital, caderno azul (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2020-digital/segundo-dia/quantas-maquinas-novo-modelo-ele-necessita-adquirir-para-que-consiga-efetuar-colheita-da-safra/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "razões e proporções",
+    "subtopico": "Regra de três composta na colheita"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** resolver proporcionalidade com várias grandezas.\n\n**O que facilita:** todas as taxas são dadas.\n\n**O que dificulta:** decidir o que é direta ou inversamente proporcional.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H18 de Matemática (avaliar propostas de intervenção na realidade envolvendo variação de grandezas).\n\n**Habilidade na questão:** A H18 pede avaliar propostas de intervenção com variação de grandezas; aqui se verifica quantas máquinas tornam o novo prazo possível.",
+   "em_sala": "Resolvam por área total e por regra de três e comparem.",
+   "atualidades": "A mecanização mudou o ritmo das colheitas.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 162 do 2º dia do ENEM 2020 digital, caderno azul (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2020-digital/segundo-dia/quantas-maquinas-novo-modelo-ele-necessita-adquirir-para-que-consiga-efetuar-colheita-da-safra/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2020-digital/segundo-dia/quantas-maquinas-novo-modelo-ele-necessita-adquirir-para-que-consiga-efetuar-colheita-da-safra/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2020-digital/segundo-dia"
+  ]
+ },
+ "163": {
+  "enunciado": "Pede-se a **razão** entre infrações leves e médias, nessa ordem. É preciso descobrir quantas foram de cada tipo usando o total de infrações e o de pontos.",
+  "correta": "l + m = 5 e 3l + 4m = 17. Como 3 × 5 = 15, sobram 2 pontos: m = 2 e l = 3.\n\nRazão: **3/2**. Resposta **B**.",
+  "distratores": {
+   "A": "Não identificamos a conta que leva a esse valor com os dados do enunciado. Com 1 leve e 4 médias seriam 19 pontos.",
+   "C": "3/4 é a razão entre os pontos de cada tipo de infração, e não entre as quantidades.",
+   "D": "5/17 é o número de infrações dividido pelo total de pontos.",
+   "E": "7/17 é (3 + 4) dividido por 17: soma os pontos de uma infração de cada tipo."
+  },
+  "dica": "Se todas fossem leves, quantos pontos seriam?",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 163 do 2º dia do ENEM 2020 digital, caderno azul (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2020-digital/segundo-dia/qual-e-razao-entre-o-numero-de-infracoes-tipo-leve-e-o-numero-de-infracoes-tipo-media-cometi/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos algébricos",
+    "topico": "equações e inequações",
+    "subtopico": "Sistema de duas equações com infrações de trânsito"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** montar um sistema simples e calcular uma razão.\n\n**O que facilita:** os números são pequenos.\n\n**O que dificulta:** responder a razão, e não a quantidade de um tipo.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H21 de Matemática (resolver situação-problema cuja modelagem envolva conhecimentos algébricos).\n\n**Habilidade na questão:** A H21 pede modelar algebricamente um problema; aqui duas informações viram duas equações.",
+   "em_sala": "Resolvam também por tentativa, montando uma tabela.",
+   "atualidades": "Sistemas de pontos na habilitação buscam desestimular infrações.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 163 do 2º dia do ENEM 2020 digital, caderno azul (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2020-digital/segundo-dia/qual-e-razao-entre-o-numero-de-infracoes-tipo-leve-e-o-numero-de-infracoes-tipo-media-cometi/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2020-digital/segundo-dia/qual-e-razao-entre-o-numero-de-infracoes-tipo-leve-e-o-numero-de-infracoes-tipo-media-cometi/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2020-digital/segundo-dia"
+  ]
+ },
+ "164": {
+  "enunciado": "Pede-se a **função** da parábola dos gastos. São três pistas: o valor em janeiro (x = 1), o valor em dezembro (x = 12) e o **máximo** em agosto (x = 8).",
+  "correta": "Máximo em x = 8 pede concavidade para baixo e vértice em 8.\n\nEm T(x) = −x² + 16x + 57, o vértice é x = 8, T(1) = 72 e T(12) = 105. Resposta **A**.",
+  "distratores": {
+   "B": "Tem vértice em 8 e T(12) = 105, mas T(0) = 72: trata janeiro como x = 0, e T(1) ≈ 82,3.",
+   "C": "T(1) = 72 e T(12) = 105, mas a concavidade é para cima: tem um mínimo, não um máximo.",
+   "D": "O sinal de 16x está trocado: o vértice fica em x = −8 e T(1) = 70.",
+   "E": "A concavidade é para cima e T(0) = 72: não há máximo e janeiro é tratado como x = 0."
+  },
+  "dica": "Comece eliminando as que não têm máximo.",
+  "recursos": [],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos algébricos",
+    "topico": "funções algébricas do 1.º e do 2.º graus, polinomiais, racionais, exponenciais e logarítmicas",
+    "subtopico": "Função do 2º grau a partir de pontos e vértice"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** reconhecer a função quadrática pelas condições dadas.\n\n**O que facilita:** dá para testar as alternativas.\n\n**O que dificulta:** usar as três condições juntas.\n\n**Fonte:** não encontramos resolução publicada desta questão; a resposta foi refeita aqui por dois caminhos (a leitura da alternativa certa e a eliminação das outras) e coincide com o gabarito oficial.\n\n**Dados do INEP:** habilidade H19 de Matemática (identificar representações algébricas que expressem a relação entre grandezas).\n\n**Habilidade na questão:** A H19 pede identificar representações algébricas de relações entre grandezas; aqui as condições do texto selecionam a expressão do gasto.",
+   "em_sala": "Esbocem as cinco parábolas e marquem os dados.",
+   "atualidades": "Relatórios de gastos públicos podem ser consultados pelos cidadãos.",
+   "recursos": [
+    {
+     "titulo": "Prova do ENEM 2020 digital, 2º dia: questões comentadas (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2020-digital/segundo-dia",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2020-digital/segundo-dia"
+  ]
+ },
+ "165": {
+  "enunciado": "Pede-se a madeireira que deixa a **menor sobra** para fazer 5 prateleiras, podendo **emendar** pedaços. Com emendas, o que importa é a área.",
+  "correta": "Área necessária: 5 × 30 × 120 = 18 000 cm².\n\nTábuas e sobra: I: 5, sobra 2 000. II: 6, sobra 1 800. III: 5, sobra 3 000. IV: 5 tábuas de 3 750 = 18 750, sobra **750**. V: 5, sobra 2 000.\n\nResposta **D** (madeireira IV).",
+  "distratores": {
+   "A": "A I tem a tábua mais larga, mas a sobra é de 2 000 cm².",
+   "B": "A II tem a mesma largura da prateleira (30 cm), mas o comprimento menor obriga a comprar 6 tábuas: sobram 1 800 cm².",
+   "C": "A III tem o mesmo comprimento da prateleira (120 cm), mas a largura extra gera a maior sobra, 3 000 cm².",
+   "E": "A V tem a tábua mais comprida, mas a sobra é de 2 000 cm²."
+  },
+  "dica": "Com emendas, compare áreas.",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 165 do 2º dia do ENEM 2020 digital, caderno azul (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2020-digital/segundo-dia/em-qual-madeireira-o-marceneiro-deve-comprar-tabuas-para-atingir-seu-objetivo/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos geométricos",
+    "topico": "comprimentos, áreas e volumes",
+    "subtopico": "Área e sobra de material"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** escolher a opção de menor desperdício por cálculo de área.\n\n**O que facilita:** as emendas são livres.\n\n**O que dificulta:** lembrar que só se compram tábuas inteiras.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H9 de Matemática (utilizar conhecimentos geométricos de espaço e forma na seleção de argumentos propostos como solução de problemas do cotidiano).\n\n**Habilidade na questão:** A H9 pede usar geometria para escolher argumentos de solução; aqui a comparação das áreas justifica a escolha.",
+   "em_sala": "Discutam como a resposta mudaria sem emendas.",
+   "atualidades": "Reduzir sobras de material economiza dinheiro e madeira.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 165 do 2º dia do ENEM 2020 digital, caderno azul (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2020-digital/segundo-dia/em-qual-madeireira-o-marceneiro-deve-comprar-tabuas-para-atingir-seu-objetivo/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2020-digital/segundo-dia/em-qual-madeireira-o-marceneiro-deve-comprar-tabuas-para-atingir-seu-objetivo/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2020-digital/segundo-dia"
+  ]
+ },
+ "166": {
+  "enunciado": "Pede-se quantas vezes se disse **GOL** até 103. A palavra substitui os **múltiplos de 4** e também os números **terminados em 4**; alguns números são as duas coisas.",
+  "correta": "Múltiplos de 4 até 103: 25. Terminados em 4: 10 (4, 14, ..., 94). Nas duas listas: 5 (4, 24, 44, 64, 84).\n\nTotal: 25 + 10 − 5 = **30**. Resposta **C**.",
+  "distratores": {
+   "A": "20 é 25 − 5: conta só os múltiplos de 4 que não terminam em 4.",
+   "B": "Não identificamos a conta que leva a esse valor com os dados do enunciado. A contagem sem repetição dá 30.",
+   "D": "35 é 25 + 10: conta duas vezes os números que estão nas duas listas.",
+   "E": "40 é 25 + 10 + 5: soma os repetidos mais uma vez em vez de descontá-los."
+  },
+  "dica": "Não conte duas vezes o mesmo número.",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 166 do 2º dia do ENEM 2020 digital, caderno azul (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2020-digital/segundo-dia/o-total-de-vezes-em-que-esse-participante-disse-palavra-gol-foi/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "divisibilidade",
+    "subtopico": "Múltiplos de 4 e terminação em 4"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "princípios de contagem",
+    "subtopico": "União de duas listas"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** contar elementos de dois conjuntos com interseção.\n\n**O que facilita:** as regras são claras.\n\n**O que dificulta:** descontar a sobreposição.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H2 de Matemática (identificar padrões numéricos ou princípios de contagem).\n\n**Habilidade na questão:** A H2 pede identificar padrões numéricos ou princípios de contagem; aqui os dois padrões se cruzam e exigem contagem sem repetição.",
+   "em_sala": "Representem num diagrama com dois círculos.",
+   "atualidades": "Brincadeiras de contagem são um bom aquecimento de raciocínio.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 166 do 2º dia do ENEM 2020 digital, caderno azul (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2020-digital/segundo-dia/o-total-de-vezes-em-que-esse-participante-disse-palavra-gol-foi/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2020-digital/segundo-dia/o-total-de-vezes-em-que-esse-participante-disse-palavra-gol-foi/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2020-digital/segundo-dia"
+  ]
+ },
+ "167": {
+  "enunciado": "Pede-se o **menor** número de sócios contribuintes que precisam mudar de voto para a chapa II **vencer** a votação com pesos. Cada troca tira um voto de um lado e acrescenta ao outro.",
+  "correta": "Chapa I: 0,6 × 850 + 0,4 × 4 300 = 2 230. Chapa II: 0,6 × 1 300 + 0,4 × 2 120 = 1 628. Diferença: 602.\n\nCada troca reduz a diferença em 0,8. 602 ÷ 0,8 = 752,5: são **753**. Resposta **B**.",
+  "distratores": {
+   "A": "Não identificamos a conta que leva a esse valor com os dados do enunciado. Cada troca reduz a diferença em 0,8, e 449 trocas não chegam a cobrir 602.",
+   "C": "866 ignora os pesos no total: compara 5 150 votos com 3 420 e faz metade da diferença, mais 1.",
+   "D": "941 é o primeiro inteiro acima de 602 ÷ (0,8 × 0,8) = 940,6: aplica o efeito de 0,8 duas vezes.",
+   "E": "1 091 considera só os contribuintes, sem pesos: metade de 4 300 − 2 120, mais 1."
+  },
+  "dica": "Uma troca muda a diferença em duas vezes o peso.",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 167 do 2º dia do ENEM 2020 digital, caderno azul (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2020-digital/segundo-dia/menor-quantidade-de-socios-contribuintes-que-precisam-trocar-seu-voto-da-chapa-para-chapa-ii-p/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos algébricos",
+    "topico": "equações e inequações",
+    "subtopico": "Inequação em votação com pesos"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** montar uma inequação com média ponderada.\n\n**O que facilita:** os votos e pesos são dados.\n\n**O que dificulta:** perceber que cada troca conta duas vezes na diferença.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H23 de Matemática (avaliar propostas de intervenção na realidade utilizando conhecimentos algébricos).\n\n**Habilidade na questão:** A H23 pede avaliar propostas de intervenção com conhecimentos algébricos; aqui se calcula o alcance mínimo de uma campanha.",
+   "em_sala": "Simulem com números pequenos uma votação com pesos.",
+   "atualidades": "Votos com pesos diferentes existem em algumas eleições de entidades.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 167 do 2º dia do ENEM 2020 digital, caderno azul (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2020-digital/segundo-dia/menor-quantidade-de-socios-contribuintes-que-precisam-trocar-seu-voto-da-chapa-para-chapa-ii-p/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2020-digital/segundo-dia/menor-quantidade-de-socios-contribuintes-que-precisam-trocar-seu-voto-da-chapa-para-chapa-ii-p/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2020-digital/segundo-dia"
+  ]
+ },
+ "168": {
+  "enunciado": "Pede-se o número mínimo de **pacotes** para não ter prejuízo: o ganho por pacote precisa cobrir o **custo fixo** do mês. Repare que o custo de produção é dado por chaveiro, e a venda, por pacote.",
+  "correta": "Custo de um pacote: 400 × 0,42 = 168. Ganho por pacote: 280 − 168 = 112.\n\n12 800 ÷ 112 ≈ 114,3, e só se vendem pacotes inteiros: **115**. Resposta **E**.",
+  "distratores": {
+   "A": "Não identificamos a conta que leva a esse valor com os dados do enunciado. Com 26 pacotes o ganho não cobre nem um quarto do custo fixo.",
+   "B": "46 é o arredondamento para cima de 12 800 ÷ 280: esquece o custo de produção.",
+   "C": "109 é o arredondamento para cima de 12 800 ÷ 117,60, em que 117,60 = 280 × 0,42: trata 0,42 como porcentagem do preço.",
+   "D": "114 arredonda para baixo: com 114 pacotes ainda há prejuízo."
+  },
+  "dica": "Quanto cada pacote deixa para pagar o custo fixo?",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 168 do 2º dia do ENEM 2020 digital, caderno azul (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2020-digital/segundo-dia/uma-microempresa-especializou-se-em-produzir-um-tipo-de-chaveiro-personalizado-para-brindes-o-custo/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos algébricos",
+    "topico": "equações e inequações",
+    "subtopico": "Ponto de equilíbrio entre custo e receita"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** calcular o ponto de equilíbrio de uma produção.\n\n**O que facilita:** os valores são dados.\n\n**O que dificulta:** passar o custo unitário para o pacote e arredondar para cima.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H3 de Matemática (resolver situação-problema envolvendo conhecimentos numéricos).\n\n**Habilidade na questão:** A H3 pede resolver situação-problema com conhecimentos numéricos; aqui se decide a venda mínima para a empresa não perder dinheiro.",
+   "em_sala": "Façam o gráfico de custo e receita e achem o cruzamento.",
+   "atualidades": "Pequenos negócios usam o ponto de equilíbrio para planejar as vendas.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 168 do 2º dia do ENEM 2020 digital, caderno azul (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2020-digital/segundo-dia/uma-microempresa-especializou-se-em-produzir-um-tipo-de-chaveiro-personalizado-para-brindes-o-custo/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2020-digital/segundo-dia/uma-microempresa-especializou-se-em-produzir-um-tipo-de-chaveiro-personalizado-para-brindes-o-custo/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2020-digital/segundo-dia"
+  ]
+ },
+ "169": {
+  "enunciado": "Pede-se qual aplicação rende mais **líquido**, isto é, depois de descontada a taxa. Numa a taxa é um valor fixo; na outra, uma porcentagem **do rendimento**.",
+  "correta": "Básica: 10 000 × 0,542% = 54,20; menos 0,30 = **53,90**.\n\nPessoal: 10 000 × 0,560% = 56,00; menos 3,8% disso ≈ 53,87.\n\nGanha a Básica. Resposta **A**.",
+  "distratores": {
+   "B": "54,50 soma a taxa de R$ 0,30 em vez de subtrair: 54,20 + 0,30.",
+   "C": "56,00 é o rendimento bruto da Pessoal, sem descontar a taxa.",
+   "D": "58,12 soma a taxa de 3,8% ao rendimento: 56 × 1,038.",
+   "E": "59,80 soma 3,8 como se fossem reais: 56 + 3,8."
+  },
+  "dica": "Compare os valores depois do desconto.",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 169 do 2º dia do ENEM 2020 digital, caderno azul (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2020-digital/segundo-dia/consideradas-taxas-de-rendimento-e-administrativa-qual-aplicacao-fornecera-maior-valor-de-rendim/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "porcentagem e juros",
+    "subtopico": "Rendimento líquido de duas aplicações"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** comparar rendimentos com taxas de tipos diferentes.\n\n**O que facilita:** o quadro organiza os dados.\n\n**O que dificulta:** a diferença entre as duas é de poucos centavos.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H4 de Matemática (avaliar a razoabilidade de um resultado numérico na construção de argumentos sobre afirmações quantitativas).\n\n**Habilidade na questão:** A H4 pede avaliar a razoabilidade de um resultado numérico; aqui o valor líquido sustenta a escolha da aplicação.",
+   "em_sala": "Perguntem para que valor aplicado as duas se igualariam.",
+   "atualidades": "Taxas de administração reduzem o rendimento de investimentos.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 169 do 2º dia do ENEM 2020 digital, caderno azul (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2020-digital/segundo-dia/consideradas-taxas-de-rendimento-e-administrativa-qual-aplicacao-fornecera-maior-valor-de-rendim/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2020-digital/segundo-dia/consideradas-taxas-de-rendimento-e-administrativa-qual-aplicacao-fornecera-maior-valor-de-rendim/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2020-digital/segundo-dia"
+  ]
+ },
+ "170": {
+  "enunciado": "Pede-se a **expressão do lucro** para 10 hectares plantados e x sacas vendidas. Lucro é o que se recebe menos o que se gasta, e o gasto é dado **por hectare**.",
+  "correta": "Receita: 50x. Custo: 10 × 1 200 = 12 000.\n\n**L(x) = 50x − 12 000**. Resposta **B**.",
+  "distratores": {
+   "A": "Desconta o custo de um só hectare.",
+   "C": "Soma o custo em vez de subtrair.",
+   "D": "Multiplica por 10 o preço da saca, e não o custo por hectare.",
+   "E": "Inverte os papéis: usa o custo como preço de cada saca."
+  },
+  "dica": "O que depende de x e o que é fixo?",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 170 do 2º dia do ENEM 2020 digital, caderno azul (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2020-digital/segundo-dia/por-muitos-anos-o-brasil-tem-figurado-no-cenario-mundial-entre-os-maiores-produtores-e-exportadores/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos algébricos",
+    "topico": "funções algébricas do 1.º e do 2.º graus, polinomiais, racionais, exponenciais e logarítmicas",
+    "subtopico": "Função lucro do 1º grau"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** escrever a função que relaciona lucro e quantidade.\n\n**O que facilita:** a situação é direta.\n\n**O que dificulta:** não esquecer os 10 hectares.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H19 de Matemática (identificar representações algébricas que expressem a relação entre grandezas).\n\n**Habilidade na questão:** A H19 pede identificar representações algébricas de relações entre grandezas; aqui receita e custo viram uma expressão.",
+   "em_sala": "Calculem quantas sacas zeram o lucro.",
+   "atualidades": "A soja tem grande peso na agricultura brasileira.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 170 do 2º dia do ENEM 2020 digital, caderno azul (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2020-digital/segundo-dia/por-muitos-anos-o-brasil-tem-figurado-no-cenario-mundial-entre-os-maiores-produtores-e-exportadores/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2020-digital/segundo-dia/por-muitos-anos-o-brasil-tem-figurado-no-cenario-mundial-entre-os-maiores-produtores-e-exportadores/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2020-digital/segundo-dia"
+  ]
+ },
+ "171": {
+  "enunciado": "Pede-se a diferença, **em segundos**, entre o aluno mais lento e o mais rápido. Dois tempos estão em minutos decimais e precisam ser convertidos.",
+  "correta": "3,25 min = 195 s; 3,4 min = 204 s; o terceiro é 191 s.\n\nDiferença: 204 − 191 = **13 s**. Resposta **A**.",
+  "distratores": {
+   "B": "14 é 205 − 191: lê um dos tempos como 3 min 25 s.",
+   "C": "15 é a diferença 3,40 − 3,25 = 0,15 lida como 15 segundos.",
+   "D": "Não identificamos a conta que leva a esse valor com os dados do enunciado. Convertidos, os tempos são 195, 204 e 191 segundos.",
+   "E": "29 é 220 − 191: lê 3,4 minutos como 3 min 40 s."
+  },
+  "dica": "0,1 minuto são 6 segundos.",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 171 do 2º dia do ENEM 2020 digital, caderno azul (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2020-digital/segundo-dia/o-tempo-gasto-mais-em-segundo-pelo-aluno-que-concluiu-por-ultimo-resolucao-exercicio-em-re/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos geométricos",
+    "topico": "grandezas, unidades de medida e escalas",
+    "subtopico": "Conversão de minutos decimais em segundos"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** converter unidades de tempo e comparar.\n\n**O que facilita:** há apenas três tempos.\n\n**O que dificulta:** não ler 3,4 min como 3 min 4 s ou 3 min 40 s.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H12 de Matemática (resolver situação-problema que envolva medidas de grandezas).\n\n**Habilidade na questão:** A H12 pede resolver situação-problema com medidas de grandezas; aqui os tempos só podem ser comparados na mesma unidade.",
+   "em_sala": "Convertam outros tempos decimais, como 2,75 min.",
+   "atualidades": "Cronômetros de esporte mostram frações de minuto e de segundo.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 171 do 2º dia do ENEM 2020 digital, caderno azul (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2020-digital/segundo-dia/o-tempo-gasto-mais-em-segundo-pelo-aluno-que-concluiu-por-ultimo-resolucao-exercicio-em-re/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2020-digital/segundo-dia/o-tempo-gasto-mais-em-segundo-pelo-aluno-que-concluiu-por-ultimo-resolucao-exercicio-em-re/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2020-digital/segundo-dia"
+  ]
+ },
+ "172": {
+  "enunciado": "Pede-se a barra cujo **preço** dá o **maior lucro**. O lucro é uma função do 2º grau do preço, com ponto máximo.",
+  "correta": "O máximo está no vértice: x = −14 ÷ (2 × (−1)) = **7**.\n\nA barra de R$ 7,00 é a IV. Resposta **D**.",
+  "distratores": {
+   "A": "A I é a mais barata; com x = 2 a função dá −21, ou seja, prejuízo.",
+   "B": "Com x = 3,50 a função dá −8,25: prejuízo.",
+   "C": "O lucro máximo vale 4, o que pode ser confundido com o preço de R$ 4,00; com x = 4 há prejuízo (−5).",
+   "E": "A V é a mais cara, mas L(8) = 3, menor que L(7) = 4."
+  },
+  "dica": "Procure o vértice da parábola.",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 172 do 2º dia do ENEM 2020 digital, caderno azul (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2020-digital/segundo-dia/nessas-condicoes-empresa-devera-investir-na-producao-da-barra/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos algébricos",
+    "topico": "funções algébricas do 1.º e do 2.º graus, polinomiais, racionais, exponenciais e logarítmicas",
+    "subtopico": "Vértice da função lucro"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** achar o ponto de máximo de uma função quadrática.\n\n**O que facilita:** dá para testar os cinco preços.\n\n**O que dificulta:** não confundir o preço ótimo com o valor do lucro.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H22 de Matemática (utilizar conhecimentos algébricos/geométricos como recurso para a construção de argumentação).\n\n**Habilidade na questão:** A H22 pede usar conhecimentos algébricos como argumento; aqui o máximo da função justifica a decisão de investimento.",
+   "em_sala": "Calculem L para os cinco preços e desenhem a parábola.",
+   "atualidades": "Empresas testam preços para encontrar o que rende mais.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 172 do 2º dia do ENEM 2020 digital, caderno azul (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2020-digital/segundo-dia/nessas-condicoes-empresa-devera-investir-na-producao-da-barra/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2020-digital/segundo-dia/nessas-condicoes-empresa-devera-investir-na-producao-da-barra/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2020-digital/segundo-dia"
+  ]
+ },
+ "173": {
+  "enunciado": "Pede-se o gráfico da **distância até a parede I** ao longo do tempo, e não o desenho do caminho. Observe onde a criança está no instante inicial e para onde ela vai.",
+  "correta": "P começa no ponto do círculo mais **perto** da parede I, então a distância parte do valor mínimo. Girando, ela aumenta até o máximo, volta ao mínimo e repete: uma onda que começa embaixo. Resposta **C**.",
+  "distratores": {
+   "A": "O círculo é o formato do caminho visto de cima, e não a distância em função do tempo.",
+   "B": "Um segmento vertical daria muitas distâncias no mesmo instante.",
+   "D": "A onda começa no valor intermediário: não corresponde a partir do ponto mais próximo da parede I.",
+   "E": "O arco repete a forma do percurso e não representa uma distância que vai e volta por várias voltas."
+  },
+  "dica": "No instante T, a distância é máxima, mínima ou média?",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 173 do 2º dia do ENEM 2020 digital, caderno azul (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2020-digital/segundo-dia/o-grafico-que-melhor-representa-em-funcao-tempo-t-partir-instante-t-distancia-d-e/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos algébricos",
+    "topico": "relações no ciclo trigonométrico e funções trigonométricas",
+    "subtopico": "Movimento circular e gráfico periódico"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** relacionar movimento circular a um gráfico periódico.\n\n**O que facilita:** a figura mostra a posição inicial.\n\n**O que dificulta:** não confundir trajetória com gráfico da distância.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H6 de Matemática (interpretar a localização e a movimentação de pessoas/objetos no espaço tridimensional e sua representação no espaço bidimensional).\n\n**Habilidade na questão:** A H6 pede interpretar movimentação no espaço e sua representação; aqui o giro visto de cima vira um gráfico de distância no tempo.",
+   "em_sala": "Marquem a distância a cada oitavo de volta e liguem os pontos.",
+   "atualidades": "Movimentos que se repetem são descritos por funções periódicas.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 173 do 2º dia do ENEM 2020 digital, caderno azul (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2020-digital/segundo-dia/o-grafico-que-melhor-representa-em-funcao-tempo-t-partir-instante-t-distancia-d-e/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2020-digital/segundo-dia/o-grafico-que-melhor-representa-em-funcao-tempo-t-partir-instante-t-distancia-d-e/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2020-digital/segundo-dia"
+  ]
+ },
+ "174": {
+  "enunciado": "Pede-se a expressão para o total de senhas de **3, 4 ou 5 toques** em 4 regiões, podendo repetir. Decida quando multiplicar e quando somar.",
+  "correta": "Com n toques há 4ⁿ senhas. Como os tamanhos são casos separados, somam-se: **4⁵ + 4⁴ + 4³**. Resposta **B**.",
+  "distratores": {
+   "A": "Subtrai os casos de 4 e 3 toques, como se estivessem dentro dos de 5.",
+   "C": "Multiplica os três casos, como se fosse preciso digitar uma senha de cada tamanho.",
+   "D": "(4!)⁵ usa permutações das 4 regiões, mas os toques podem repetir e não precisam usar todas.",
+   "E": "4⁵ conta só as senhas de 5 toques."
+  },
+  "dica": "Casos que não acontecem juntos se somam.",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 174 do 2º dia do ENEM 2020 digital, caderno azul (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2020-digital/segundo-dia/os-toques-podem-ser-feitos-livremente-nas-4-regioes-numeradas-da-tela-sendo-que-o-usuario-pode-esco/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "princípios de contagem",
+    "subtopico": "Senhas com diferentes tamanhos"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** aplicar os princípios multiplicativo e aditivo.\n\n**O que facilita:** a repetição é livre.\n\n**O que dificulta:** distinguir somar de multiplicar.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H2 de Matemática (identificar padrões numéricos ou princípios de contagem).\n\n**Habilidade na questão:** A H2 pede identificar princípios de contagem; aqui cada tamanho de senha é uma potência e o total é a soma.",
+   "em_sala": "Listem as senhas de 2 toques para verificar a regra.",
+   "atualidades": "Senhas mais longas aumentam muito o número de combinações.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 174 do 2º dia do ENEM 2020 digital, caderno azul (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2020-digital/segundo-dia/os-toques-podem-ser-feitos-livremente-nas-4-regioes-numeradas-da-tela-sendo-que-o-usuario-pode-esco/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2020-digital/segundo-dia/os-toques-podem-ser-feitos-livremente-nas-4-regioes-numeradas-da-tela-sendo-que-o-usuario-pode-esco/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2020-digital/segundo-dia"
+  ]
+ },
+ "175": {
+  "enunciado": "Pede-se o investimento com o maior **rendimento menos imposto**. O gráfico dá o rendimento, e o quadro, a porcentagem de imposto sobre ele.",
+  "correta": "Líquidos: I: 900 × 0,88 = **792**. II: 637. III: 240. IV: 450. V: 780.\n\nO maior é o I. Resposta **A**.",
+  "distratores": {
+   "B": "II tem a menor porcentagem de imposto (9%), mas o líquido é 637.",
+   "C": "III tem a menor diferença entre rendimento e imposto (240): é o oposto do pedido.",
+   "D": "IV é o que paga menos imposto em reais (50), mas o líquido é 450.",
+   "E": "V tem o maior rendimento bruto, mas com 22% de imposto sobram 780, menos que no I."
+  },
+  "dica": "Calcule o que sobra em cada um.",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 175 do 2º dia do ENEM 2020 digital, caderno azul (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2020-digital/segundo-dia/o-investidor-decidiu-fazer-aplicacao-no-investimento/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "porcentagem e juros",
+    "subtopico": "Rendimento líquido após imposto"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos de estatística e probabilidade",
+    "topico": "representação e análise de dados",
+    "subtopico": "Dados em gráfico e quadro"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** cruzar gráfico e quadro para calcular valores líquidos.\n\n**O que facilita:** os valores estão escritos no gráfico.\n\n**O que dificulta:** não decidir só pelo bruto ou só pela porcentagem.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H26 de Matemática (analisar informações expressas em gráficos ou tabelas como recurso para a construção de argumentos).\n\n**Habilidade na questão:** A H26 pede analisar informações de gráficos e tabelas como argumento; aqui as duas fontes juntas justificam a escolha.",
+   "em_sala": "Perguntem que imposto faria o V empatar com o I.",
+   "atualidades": "O imposto muda a comparação entre investimentos.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 175 do 2º dia do ENEM 2020 digital, caderno azul (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2020-digital/segundo-dia/o-investidor-decidiu-fazer-aplicacao-no-investimento/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2020-digital/segundo-dia/o-investidor-decidiu-fazer-aplicacao-no-investimento/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2020-digital/segundo-dia"
+  ]
+ },
+ "176": {
+  "enunciado": "Pede-se o vaso de **maior capacidade** e a planta de **maior altura**. As medidas vêm em unidades diferentes: converta antes de comparar.",
+  "correta": "Capacidades: X = 4 L; Y = 7 000 cm³ = 7 L; Z = 20 L.\n\nAlturas: X = 60 cm; Y = 120 cm; Z = 900 mm = 90 cm.\n\nMaior vaso: **Z**; planta mais alta: **Y**. Resposta **D**.",
+  "distratores": {
+   "A": "Escolhe o vaso de Y pelo número 7 000, sem converter, e troca a planta mais alta pela de X.",
+   "B": "Compara só os números: 7 000 para o vaso e 900 para a altura.",
+   "C": "Acerta o vaso, mas aponta X, cuja planta (0,6 m) é a mais baixa: o metro é a maior unidade, mas o número é pequeno.",
+   "E": "Acerta o vaso, mas escolhe a altura pelo número 900, sem passar milímetros para centímetros."
+  },
+  "dica": "1 dm³ = 1 L = 1 000 cm³.",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 176 do 2º dia do ENEM 2020 digital, caderno azul (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2020-digital/segundo-dia/tres-pessoas-x-y-e-z-compraram-plantas-ornamentais-de-uma-mesma-especie-que-serao-cultivadas-em-v/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos geométricos",
+    "topico": "grandezas, unidades de medida e escalas",
+    "subtopico": "Conversão de unidades de volume e comprimento"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** converter e comparar medidas.\n\n**O que facilita:** são poucas conversões.\n\n**O que dificulta:** não comparar números em unidades diferentes.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H10 de Matemática (identificar relações entre grandezas e unidades de medida).\n\n**Habilidade na questão:** A H10 pede identificar relações entre grandezas e unidades; aqui a comparação só vale depois de padronizar.",
+   "em_sala": "Tragam embalagens com volumes em unidades diferentes para comparar.",
+   "atualidades": "Rótulos de produtos usam várias unidades de volume.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 176 do 2º dia do ENEM 2020 digital, caderno azul (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2020-digital/segundo-dia/tres-pessoas-x-y-e-z-compraram-plantas-ornamentais-de-uma-mesma-especie-que-serao-cultivadas-em-v/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2020-digital/segundo-dia/tres-pessoas-x-y-e-z-compraram-plantas-ornamentais-de-uma-mesma-especie-que-serao-cultivadas-em-v/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2020-digital/segundo-dia"
+  ]
+ },
+ "177": {
+  "enunciado": "Pede-se o **novo preço do notebook** para a arrecadação **total** subir 10%, mantendo as quantidades e os outros preços.",
+  "correta": "Arrecadação: 300 × 300 + 300 × 200 + 200 × 900 = 330 000. Meta: 363 000.\n\nNotebooks: 363 000 − 150 000 = 213 000; ÷ 200 = **1 065**. Resposta **D**.",
+  "distratores": {
+   "A": "975 é (180 000 + 15 000) ÷ 200: calcula os 10% só sobre celulares e impressoras (150 000).",
+   "B": "990 é 900 × 1,1: aumenta o notebook em 10%, o que não aumenta o total em 10%.",
+   "C": "1 040 é 900 + 140: soma ao notebook 10% da soma dos três preços unitários (1 400).",
+   "E": "1 540 é 1 400 × 1,1: soma os três preços e aumenta 10%."
+  },
+  "dica": "O aumento de todo o total recai sobre um só produto.",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 177 do 2º dia do ENEM 2020 digital, caderno azul (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2020-digital/segundo-dia/o-preco-de-venda-ser-estabelecido-para-um-notebook-para-o-ano-seguinte-em-real-devera-ser-igual/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "porcentagem e juros",
+    "subtopico": "Meta de arrecadação ajustando um preço"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** calcular o reajuste de um item para atingir uma meta total.\n\n**O que facilita:** o quadro organiza os dados.\n\n**O que dificulta:** aplicar os 10% ao total, e não ao preço do notebook.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H5 de Matemática (avaliar propostas de intervenção na realidade utilizando conhecimentos numéricos).\n\n**Habilidade na questão:** A H5 pede avaliar propostas de intervenção com conhecimentos numéricos; aqui se determina o preço que cumpre a meta da gerência.",
+   "em_sala": "Descubram o aumento percentual do notebook (cerca de 18%).",
+   "atualidades": "Lojas ajustam preços para atingir metas de faturamento.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 177 do 2º dia do ENEM 2020 digital, caderno azul (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2020-digital/segundo-dia/o-preco-de-venda-ser-estabelecido-para-um-notebook-para-o-ano-seguinte-em-real-devera-ser-igual/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2020-digital/segundo-dia/o-preco-de-venda-ser-estabelecido-para-um-notebook-para-o-ano-seguinte-em-real-devera-ser-igual/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2020-digital/segundo-dia"
+  ]
+ },
+ "178": {
+  "enunciado": "Pede-se a chance de sair **cara** quando primeiro se sorteia uma moeda, e há três tipos delas. Some as chances de cada tipo.",
+  "correta": "Duas moedas só de cara: 2/5 × 1. Uma só de coroa: 1/5 × 0. Duas normais: 2/5 × 1/2.\n\nTotal: 2/5 + 1/5 = **3/5**. Resposta **C**.",
+  "distratores": {
+   "A": "Não identificamos a conta que leva a esse valor com os dados do enunciado. Há duas moedas que sempre dão cara, então a chance é pelo menos 2/5.",
+   "B": "2/5 conta só as moedas de duas caras e esquece as normais.",
+   "D": "3/4 é (2 + 1) ÷ 4: tira a moeda de duas coroas do sorteio.",
+   "E": "4/5 é a chance de pegar uma moeda que tenha cara, sem considerar que a normal só dá cara em metade das vezes."
+  },
+  "dica": "Conte as faces: quantas das 10 são cara?",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 178 do 2º dia do ENEM 2020 digital, caderno azul (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2020-digital/segundo-dia/um-apostador-deve-escolher-uma-entre-cinco-moedas-ao-acaso-e-lanca-la-sobre-uma-mesa-tentando-acert/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos de estatística e probabilidade",
+    "topico": "noções de probabilidade",
+    "subtopico": "Probabilidade em duas etapas com moedas"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** calcular probabilidade total em um experimento de duas etapas.\n\n**O que facilita:** dá para contar as faces: 6 caras em 10.\n\n**O que dificulta:** não esquecer a segunda etapa das moedas normais.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H28 de Matemática (resolver situação-problema que envolva conhecimentos de estatística e probabilidade).\n\n**Habilidade na questão:** A H28 pede resolver problema com probabilidade; aqui se juntam o sorteio da moeda e o lançamento.",
+   "em_sala": "Façam a árvore de possibilidades no quadro.",
+   "atualidades": "Probabilidade ajuda a avaliar jogos de azar.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 178 do 2º dia do ENEM 2020 digital, caderno azul (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2020-digital/segundo-dia/um-apostador-deve-escolher-uma-entre-cinco-moedas-ao-acaso-e-lanca-la-sobre-uma-mesa-tentando-acert/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2020-digital/segundo-dia/um-apostador-deve-escolher-uma-entre-cinco-moedas-ao-acaso-e-lanca-la-sobre-uma-mesa-tentando-acert/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2020-digital/segundo-dia"
+  ]
+ },
+ "179": {
+  "enunciado": "Pede-se **quanto aumentar** a área do telhado que capta chuva para encher a cisterna em um ano. Calcule a área necessária e compare com a atual.",
+  "correta": "Cada m² recebe 400 L por ano. Área necessária: 10 000 ÷ 400 = 25 m². Atual: 3 × 7 = 21 m².\n\nAcréscimo: **4 m²**. Resposta **C**.",
+  "distratores": {
+   "A": "Não identificamos a conta que leva a esse valor com os dados do enunciado. Com 21 m² já se juntam 8 400 L, e faltam 1 600 L, que exigem 4 m².",
+   "B": "Não identificamos a conta que leva a esse valor com os dados do enunciado. Faltam 1 600 L, e cada metro quadrado rende 400 L.",
+   "D": "15 é 25 − 10: subtrai a soma dos lados (3 + 7) em vez da área.",
+   "E": "25 é a área total necessária, e não o acréscimo."
+  },
+  "dica": "Quantos litros cada metro quadrado recolhe no ano?",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 179 do 2º dia do ENEM 2020 digital, caderno azul (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2020-digital/segundo-dia/em-quantos-metros-quadrados-no-minimo-o-fazendeiro-deve-aumentar-area-de-captacao-para-encher/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos geométricos",
+    "topico": "comprimentos, áreas e volumes",
+    "subtopico": "Área de captação de água da chuva"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** relacionar índice de chuva, área e volume.\n\n**O que facilita:** a relação entre milímetro e litro é dada.\n\n**O que dificulta:** subtrair a área que já existe.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H14 de Matemática (avaliar proposta de intervenção na realidade utilizando conhecimentos geométricos relacionados a grandezas e medidas).\n\n**Habilidade na questão:** A H14 pede avaliar proposta de intervenção com geometria e medidas; aqui se verifica quanto ampliar a captação sugerida pelo engenheiro.",
+   "em_sala": "Calculem quanto o telhado da escola captaria com a chuva local.",
+   "atualidades": "Captar água da chuva é uma medida de convivência com a estiagem.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 179 do 2º dia do ENEM 2020 digital, caderno azul (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2020-digital/segundo-dia/em-quantos-metros-quadrados-no-minimo-o-fazendeiro-deve-aumentar-area-de-captacao-para-encher/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2020-digital/segundo-dia/em-quantos-metros-quadrados-no-minimo-o-fazendeiro-deve-aumentar-area-de-captacao-para-encher/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2020-digital/segundo-dia"
+  ]
+ },
+ "180": {
+  "enunciado": "Pede-se o conjunto das três **vistas** (frente, lado e cima) de um cubo com um rasgo. Lembre que arestas **escondidas** aparecem tracejadas.",
+  "correta": "De frente, o corte aparece como um **U** aberto em cima. De lado, ele fica escondido: linhas **tracejadas**. De cima, vê-se o rasgo retangular junto à face da frente, fechado na frente pela borda do fundo do rasgo. É o conjunto **E**.",
+  "distratores": {
+   "A": "A vista frontal tem linhas que descem até a base, e a face da frente abaixo do corte é lisa.",
+   "B": "A vista superior deixa o contorno aberto na frente: falta a linha da borda da frente do fundo do rasgo, que se vê olhando por cima.",
+   "C": "A vista lateral sai em branco: faltam as linhas tracejadas do corte escondido.",
+   "D": "A vista frontal tem linhas até a base e a superior fica aberta na frente."
+  },
+  "dica": "Analise uma vista de cada vez e elimine.",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 180 do 2º dia do ENEM 2020 digital, caderno azul (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2020-digital/segundo-dia/vistas-frontal-lateral-e-superior-que-melhor-representam-o-desenho-entregue-ao-torneiro-sao/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos geométricos",
+    "topico": "características das figuras geométricas planas e espaciais",
+    "subtopico": "Vistas ortogonais de um sólido com recorte"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** reconhecer as vistas ortogonais de um sólido.\n\n**O que facilita:** dá para eliminar alternativas vista por vista.\n\n**O que dificulta:** detalhes de linhas contínuas e tracejadas.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H7 de Matemática (identificar características de figuras planas ou espaciais).\n\n**Habilidade na questão:** A H7 pede identificar características de figuras espaciais; aqui o sólido é representado no plano por três vistas.",
+   "em_sala": "Recortem uma peça de isopor ou sabão e desenhem as vistas.",
+   "atualidades": "Vistas ortogonais são usadas em desenho técnico.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 180 do 2º dia do ENEM 2020 digital, caderno azul (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2020-digital/segundo-dia/vistas-frontal-lateral-e-superior-que-melhor-representam-o-desenho-entregue-ao-torneiro-sao/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2020-digital/segundo-dia/vistas-frontal-lateral-e-superior-que-melhor-representam-o-desenho-entregue-ao-torneiro-sao/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2020-digital/segundo-dia"
+  ]
  }
 }
