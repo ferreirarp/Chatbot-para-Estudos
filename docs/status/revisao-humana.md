@@ -159,3 +159,13 @@ mudou, verificador idêntico antes e depois; nas 81 questões com edição à m�
 mostrou 3 com "[…]" colado, corrigido; 3ª, 24 questões, 23 delas sorteadas: nenhuma quebra errada nova. Feita por uma sessão só.
 
 **Sobrou:** `docs/status/listas/quebras_duvidas.json` (casos vistos nas amostras; pode haver outros iguais no banco).
+
+## 01/01/2027: Poemas e prosa poética como no PDF (problemas da Roberta, 2013 D2 Q104)
+**O que mudou:** linha deslocada no verso ("rapariga se") e quebra de linha de prosa poética agora saem como na prova.
+- `docs/status/listas/poemas_como_no_pdf.json`: lista conferida à mão, `{id: {de, ate, centro}}` (primeiras e últimas palavras do poema).
+- `formatacao_pdf.py` (função `poema`) mede no PDF as linhas e o recuo de cada uma e grava na chave `poema`; `formatar_textos.py`
+  (`aplicar_poema`) só troca espaços e quebras: se alguma letra mudar, para com erro. O recuo vai para o texto como espaços largos (U+2003)
+  no começo da linha; `questoes.html` os mostra com a classe `b-recuo` (encolhe em tela estreita).
+- **Consertadas, 11:** 2009 reg. D1 Q065; 2011 reapl. D2 Q110; 2011 reg. D1 Q012 e Q087; 2012 reg. D2 Q113; 2013 reg. D2 Q104; 2014 reapl. D1
+  Q064; 2015 reg. D2 Q091-inglês; 2016 reapl. D2 Q105 e Q124; 2018 reg. D1 Q030. Procura feita nas 72 provas do banco; nenhuma outra questão mudou.
+- **Poema novo:** pôr na lista e rodar `python3 scripts/formatacao_pdf.py <ano/prova>` e `gerar_banco.py`.

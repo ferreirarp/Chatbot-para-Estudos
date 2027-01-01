@@ -435,6 +435,50 @@ def aplicar_quebras(texto: str, quebras: list[dict], juntadas: list[list[str]]) 
     return novo, len(trocas)
 
 
+# ------------------------------------------------------ poema verso a verso, como no PDF
+RECUO = "\u2003"  # espaço da largura de 1 "em": no começo da linha, é o recuo que a página mostra
+
+
+def aplicar_poema(blocos: list[dict], poema: dict) -> list[dict]:
+    """Deixa o poema com as linhas, os recuos e as estrofes do PDF. Só mudam espaços e quebras.
+    Bloco com formatação feita à mão (estilo) não é tocado; poema não achado para com erro."""
+    linhas = poema["linhas"]
+    chave = indice("".join(l["texto"] for l in linhas))[0]
+    for i, b in enumerate(blocos):
+        texto = b.get("texto") or ""
+        letras, pos = indice(texto)
+        k = letras.find(chave)
+        if k < 0:
+            continue
+        if b.get("estilo"):
+            return blocos
+        a, z = pos[k], pos[k + len(chave) - 1] + 1
+        while a > 0 and not texto[a - 1].isspace():
+            a -= 1
+        if texto[:a].rstrip(" ").endswith("—"):  # a fala começa no travessão
+            a = texto[:a].rindex("—")
+        while z < len(texto) and not texto[z].isspace():
+            z += 1
+        cortes, n = {}, 0
+        for l, seguinte in zip(linhas, linhas[1:]):
+            n += sum(conta(c) for c in l["texto"])
+            cortes[n] = ("\n\n" if seguinte.get("espaco") else "\n") + RECUO * seguinte.get("recuo", 0)
+        novo, n, feito = RECUO * linhas[0].get("recuo", 0), 0, None
+        for pedaco in re.split(r"(\s+)", texto[a:z]):
+            if pedaco.isspace():
+                # depois do "—" ainda não veio letra nenhuma: é o mesmo corte, não quebra de novo
+                pedaco, feito = (cortes[n], n) if n in cortes and n != feito else (" ", feito)
+            novo += pedaco
+            n += sum(conta(c) for c in pedaco)
+        if "".join(novo.split()) != "".join(texto[a:z].split()):
+            raise ValueError(f"aplicar_poema mudou letras do texto: {texto[:80]!r}")
+        antes, depois = texto[:a].rstrip(), texto[z:].strip()
+        meio = dict(b, texto=novo, corrido=True, **({"estilo": "centro"} if poema.get("centro") else {}))
+        partes = [dict(b, texto=antes, corrido=True)] * bool(antes) + [meio] + [dict(b, texto=depois, corrido=True)] * bool(depois)
+        return blocos[:i] + partes + blocos[i + 1:]
+    raise ValueError(f"poema não achado no texto do banco: {linhas[0]['texto']!r}")
+
+
 # ------------------------------------------------------ aplicação no banco
 def formatar_no_banco(banco: list[dict], textos_base: dict) -> tuple[int, int, int]:
     """Aplica a formatação às questões e aos textos-base do ENEM e grava a lista de
@@ -478,6 +522,9 @@ def formatar_no_banco(banco: list[dict], textos_base: dict) -> tuple[int, int, i
                 dono["alternativas"].update(alternativas)
             realces += nos_blocos + nas_alternativas
             feitos += nos_blocos
+        if f.get("poema"):
+            novos = aplicar_poema(novos, f["poema"])
+            feitos += 1
         if not dono.get("blocos") and not feitos:  # só versos: continua sem blocos
             dono["enunciado"] = novos[0]["texto"]
         else:

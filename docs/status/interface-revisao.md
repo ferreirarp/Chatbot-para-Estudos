@@ -107,6 +107,15 @@ corrigir, borda errada, aprovar; as 7 aprovadas do D1 aparecem; celular (390 px)
 - Foi junto a Q132 do D2, que já tinha mudado no banco (travessões das falas).
 - Q058 do D1 (31/12, com o sim dela): figura da alternativa E sem a margem branca que sobrava. O desenho não mudou; falta ela conferir na página.
 
+## Problemas recebidos em 01/01/2027 (5, todos da 2013 regular)
+| Problema dela | Exemplo | O que foi feito |
+|---|---|---|
+| verso alinhado diferente; prosa poética sem as quebras | D2 Q104 | 11 questões do banco; ver o fim de `revisao-humana.md` |
+| branco à direita nas figuras das alternativas | D2 Q151 | `python3 scripts/aparar_alternativas.py --gravar`: 136 figuras de 42 questões; o desenho não muda e a 2ª vez não corta nada |
+| comentário repete o texto e a pergunta | D2 Q113, D1 Q057 | 185 fichas de 2013 reescritas; as outras provas esperam a decisão dela (topo de `fichas.md`) |
+
+O editor da página guarda o recuo do verso (espaços largos U+2003) quando ela edita a questão.
+
 ## Verificador
 27/12: ver o commit do conserto visual (mesmo número antes e depois). Em 26/12, 586 pendências no fim. Antes, o último número anotado era 585 (`revisao-humana.md`), de antes de juntar o trabalho das outras sessões;
 esta área não muda o banco nem as fichas.

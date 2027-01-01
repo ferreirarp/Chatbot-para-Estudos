@@ -1,3 +1,15 @@
+## REGRA NOVA DA ROBERTA para "Entendendo a pergunta" (01/01/2027; vale para toda ficha nova)
+
+Palavras dela (página de revisão, 2013 D1 Q057 e D2 Q113): não repetir no comentário o texto motivador completo nem toda a
+pergunta; o tópico "deve descrever o que a pergunta está pedindo. Para isso às vezes uma análise da pergunta pode ser necessária".
+- Campo `enunciado` da ficha: 2 a 4 frases (26 a 59 palavras nas de 2013) com o que se pede, em que prestar atenção e, se ajudar, uma
+  palavra traduzida ou explicada. Sem "Texto: ..." nem "A pergunta: ..."; sem lista dos dados da questão; sem entregar a resposta.
+- **Feito:** 2013 regular, 185 fichas (D1 e D2), só esse campo. Modelo: qualquer uma delas.
+- **Falta:** as outras provas (umas 6.390 fichas) ainda no formato antigo. Não dá para fazer por script: cada texto é reescrito.
+  A Roberta decide depois de ver as de 2013.
+- Os lotes antigos `r2013*` têm o texto velho: rodá-los desfaz isto.
+- `docs/comentarios_enem.md` ainda descreve o formato antigo; a mudar quando ela aprovar o modelo.
+
 ## RESUMO PARA RETOMAR (sessão fichas, 01/01/2027, 2009 D2 completo; ler primeiro)
 
 **Feito (pedido da Roberta de 01/01):** 2009 regular D2, **Q146-180, 35 fichas** (lotes 7 e 8). **A prova está completa:

@@ -28,6 +28,7 @@ from gerar_banco import provas_liberadas  # noqa: E402
 
 LINHAS = CACHE.parent / "formatacao"  # leitura crua das linhas (fora do git; demora, então fica guardada)
 SAIDA = RAIZ / "data" / "enem" / "formatacao"
+POEMAS = RAIZ / "docs" / "status" / "listas" / "poemas_como_no_pdf.json"  # {id: {de, ate, centro}}: conferidos à mão
 
 
 # ------------------------------------------------------------ leitura do PDF
@@ -477,6 +478,25 @@ def quebras(L: list[dict], m: dict) -> list[dict]:
     return saida
 
 
+def poema(L: list[dict], m: dict, marca: dict) -> dict:
+    """Poema conferido à mão (docs/status/listas/poemas_como_no_pdf.json), linha a linha como no PDF:
+    cada linha com o recuo que tem na página, em "em" (1 em = tamanho da letra). Serve para a prosa poética,
+    que parece parágrafo comum, e para versos fora da margem. `centro`: o poema todo é centralizado."""
+    i = next(k for k, l in enumerate(L) if l["texto"].startswith(marca["de"]))
+    j = next(k for k, l in enumerate(L) if k >= i and l["texto"].startswith(marca["ate"]))
+    P = L[i:j + 1]
+    esq = min(l["x0"] for l in P)
+    passos = sorted(b["y0"] - a["y0"] for a, b in zip(P, P[1:]))
+    normal = passos[len(passos) // 2]
+    linhas = []
+    for k, l in enumerate(P):
+        # a letra da página é uns 6% mais larga que a do PDF; "[" já marca o resto do verso de cima
+        recuo = 0 if marca.get("centro") or l["texto"].startswith("[") else round(1.06 * (l["x0"] - esq) / m["corpo"])
+        linhas.append({"texto": l["texto"], **({"recuo": recuo} if recuo else {}),
+                       **({"espaco": True} if k and l["y0"] - P[k - 1]["y0"] > 1.4 * normal else {})})
+    return {**({"centro": True} if marca.get("centro") else {}), "linhas": linhas}
+
+
 def na_ordem(trechos: list[dict], L: list[dict]) -> list[dict]:
     """Trechos na ordem da página (os versos são achados à parte)."""
     tudo = "".join(c for l in L for c in l["texto"] if conta(c))
@@ -488,15 +508,18 @@ def gravar(prova: str) -> str:
     todas = ler_linhas(prova)
     linhas = {id_: [l for l in L if not l.get("alt")] for id_, L in todas.items()}
     m = medir_prova(linhas)
+    poemas = json.loads(POEMAS.read_text(encoding="utf-8"))
     saida = {}
     for id_, L in linhas.items():
         trechos, duvidas = classificar(L, m)
         trechos = na_ordem(trechos + versos(L, m), L)
         realces = enfases(todas[id_])
         cortes = quebras(L, m)
-        if trechos or duvidas or realces or cortes:
+        verso_a_verso = poema(L, m, poemas[id_]) if id_ in poemas else None
+        if trechos or duvidas or realces or cortes or verso_a_verso:
             saida[id_] = {"trechos": trechos, **({"duvidas": duvidas} if duvidas else {}),
-                          **({"enfases": realces} if realces else {}), **({"quebras": cortes} if cortes else {})}
+                          **({"enfases": realces} if realces else {}), **({"quebras": cortes} if cortes else {}),
+                          **({"poema": verso_a_verso} if verso_a_verso else {})}
     SAIDA.mkdir(parents=True, exist_ok=True)
     (SAIDA / f"{prova.replace('/', '_')}.json").write_text(
         json.dumps(saida, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")

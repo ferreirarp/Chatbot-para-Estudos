@@ -271,6 +271,7 @@ dialog.editor::backdrop { background: rgba(10, 14, 20, .55); }
 .enunciado .b-titulo { font-family: var(--font-ui); font-weight: 700; font-size: .9rem; letter-spacing: .02em; margin: 14px 0 4px; }
 .enunciado .b-legenda { font-size: .86rem; text-align: center; color: var(--muted); margin: 2px 0 10px; }
 .enunciado .b-centro { text-align: center; }
+.b-recuo { display: inline-block; max-width: 50%; overflow: hidden; white-space: pre; vertical-align: bottom; } /* recuo de verso; em tela estreita, encolhe */
 .bl { border: 1px solid var(--line); border-radius: 8px; padding: 8px 10px; display: grid; gap: 6px; background: var(--surface); }
 .bl-topo { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; font-size: .78rem; font-weight: 600; color: var(--muted); }
 .bl-topo select { width: auto; padding: 3px 6px; font-size: .8rem; }
@@ -814,14 +815,15 @@ dialog.editor::backdrop { background: rgba(10, 14, 20, .55); }
     const out = [];
     (t || "").split(/\n\s*\n/).forEach((par) => {
       let cur = "";
-      par.split("\n").map((l) => l.trim()).filter(Boolean).forEach((s) => {
+      // \u2003 no começo da linha é o recuo de um verso (scripts/formatar_textos.py): não se apara
+      par.split("\n").map((l) => l.replace(/^[^\S\u2003]+|\s+$/g, "")).filter(Boolean).forEach((s) => {
         if (cur && /^\[[^\]]*$/.test(s)) cur += " " + s.slice(1);         // "[vida passou": resto do verso de cima (sem "]" na linha)
         else if (cur && !/^[•\-–]\s/.test(s)) cur += "\n" + s;            // mantém a quebra
         else { if (cur) out.push(cur); cur = s; }                        // começo do parágrafo ou item de lista
       });
       if (cur) out.push(cur);
     });
-    return out.map((p) => (FONTE.test(p) && p.length < 400 ? '<p class="cite">' : "<p>") + fmt(indices(esc(p))).replace(/\n/g, "<br>") + "</p>").join("");
+    return out.map((p) => (FONTE.test(p) && p.length < 400 ? '<p class="cite">' : "<p>") + fmt(indices(esc(p))).replace(/^\u2003+/gm, '<span class="b-recuo">$&</span>').replace(/\n/g, "<br>") + "</p>").join("");
   }
 
   function passa(q, ignorar) {

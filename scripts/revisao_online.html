@@ -642,7 +642,7 @@ function textoDe(no, modo) {                 // um parágrafo da tela -> texto; 
     }
   };
   no.childNodes.forEach((x) => andar(x, {}));
-  return linhas.map((l) => comMarcas(l, modo).replace(/ +/g, " ").trim()).join("\n").replace(/^\n+|\n+$/g, "");
+  return linhas.map((l) => comMarcas(l, modo).replace(/ +/g, " ").replace(/^[^\S\u2003]+|\s+$/g, "")).join("\n").replace(/^\n+|\n+$/g, "");
 }
 function paragrafosDe(caixa, modo) {         // caixa editável -> [{texto, estilo}], um por parágrafo
   const out = [];
