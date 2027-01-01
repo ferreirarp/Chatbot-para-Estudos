@@ -3,7 +3,7 @@
 **Sessão que continua (31/12):** session_01JkFeWkxDFAKnthWvmvVYmY ("ENEM 3c Fichas"), aberta por esta (session_01JkFeWmFqu4RYgQgnNUTC2e) com o lote 3 já aprovado.
 
 **Onde parou (01/01/2027):** 2009 regular D1 **completo** (Q1-90, 90 fichas): Humanas Q51-90 em 4 lotes (6 a 9,
-commits c2af8c2, 59b48f1, 025e83a e o do lote 9), pedido da Roberta de 01/01. Antes, no mesmo pedido: ficha da Q128 da
+commits c2af8c2, 59b48f1, 025e83a e c19386f), pedido da Roberta de 01/01. Antes, no mesmo pedido: ficha da Q128 da
 2020 digital D2 corrigida (estrutura II = teobromina; commit 6d413a1).
 - Letras: as 90 páginas do índice de 2009 D1 do Descomplica foram abertas por curl (sem Firecrawl) e **todas conferem com
   o gabarito do banco**; lista em `docs/status/listas/descomplica_2009_D1.txt`. Nenhuma questão ficou sem página nem com
