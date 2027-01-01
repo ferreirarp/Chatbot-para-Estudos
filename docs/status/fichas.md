@@ -1,3 +1,45 @@
+## RESUMO PARA RETOMAR (sessão fichas, 01/01/2027, tarde; ler primeiro; o de 31/12, logo abaixo, vale para o resto)
+
+**Feito (pedido da Roberta de 01/01, via sessão session_01JkFeWo8attpq5SD8MZXoTS):**
+1. **Q52 de 2009 regular D1** (OTAN): atualidade reescrita. Finlândia membro desde 4/4/2023 e Suécia desde 7/3/2024,
+   com 32 países na aliança (fontes: Brasil de Fato 2023 e 2024, página da OTAN). Commit bb40692.
+2. **2009 regular D2, Linguagens Q91-135: 44 de 45 fichas** em 5 lotes (commits fdc308d, a72090e, 5ebbea4, e44eff6,
+   ff57848). Comum: `scripts/fichas_enem/r2009reg_D2_comum.py`; lista de letras: `docs/status/listas/descomplica_2009_D2.txt`.
+   - **Q120 sem ficha:** a página do Descomplica dá **D** e o banco dá **C**. Decisão da Roberta: conferir o gabarito
+     oficial e dizer se a ficha sai com C ou se o banco muda.
+   - **Q101 anulada:** não há página no Descomplica (o índice de 2009 segundo dia tem 90 endereços, sem a 101). A ficha
+     segue a regra das anuladas: as cinco alternativas são comentadas, e o motivo (B e C estão ambas de acordo com a
+     norma padrão) vem da Plataforma Assaad, lido só no resultado de busca. O site está bloqueado nesta rede (403), e não
+     achamos comunicado oficial do INEP.
+   - As outras 43 letras foram lidas por curl nas páginas do Descomplica, sem gastar Firecrawl, e todas conferem com o banco.
+   - Os textos de 2009 D2 têm habilidade do INEP no banco (o D1 não tinha). Todas as fichas citam o código na
+     "Habilidade na questão" (regra 10), menos a Q101, que não tem habilidade.
+   - **Figuras vistas antes de escrever:** tirinhas, anúncios e quadros de cada lote (Q125 bilhete, Q126-127
+     "Sr. Prefeito", Q132-133 trecho de Nassar, entre outras; listadas no docstring de cada lote).
+   - **Atualidades com data, número, lei ou nome**, todas confirmadas em busca e com o endereço em
+     `fontes_consultadas`:
+     - leis: Lei 10.639/2003; Lei 15.100/2025; PNRS (Lei 12.305/2010 e Decreto 12.688/2025)
+     - cultura e literatura: choro no Iphan em 29/2/2024; Missal/Broquéis em 1893; Domínio Público com 187.533 obras em
+       2011; Boal morto em 2/5/2009; Hilda Hilst na Flip 2018; Dia Mundial da Língua Portuguesa (UNESCO, nov/2019);
+       Nassar Camões 2016
+     - saúde: pandemia de H1N1 declarada em 11/6/2009; OMS 2020 (150-300 min); vacina da dengue do Butantan aprovada
+       pela Anvisa em nov/2025, sem afirmar oferta no SUS
+     - povos indígenas: Censo 2022 (1.693.535 indígenas); Ministério dos Povos Indígenas em jan/2023
+     - outros: ALiB 2014; Vale criada em 1942 em Itabira
+   - Poemas, letras e textos de autor: só os trechos que estão na questão.
+   - **Pontos para a revisão olhar:**
+     - Q107: B é plausível
+     - Q109: mais-que-perfeito composto
+     - Q117: A é plausível
+     - Q124: distrator B
+     - Q134: tópico de Educação Física escolhido, "o corpo no mundo dos símbolos"
+   - Verificador:
+     - `comentarios.py`: 6528 fichas, 10 erros (os mesmos falsos de antes, 2011/2012 reaplicação D2); palavras
+       proibidas 0
+     - `manutencao.py --so-verificar`: 585 pendências antes e depois. O relatório fixo foi restaurado com
+       `git checkout` porque só mudava a data.
+- **Próximo:** nada em andamento. Matemática de 2009 D2 e as outras provas da ordem de 31/12 só saem com novo pedido.
+
 ## RESUMO PARA RETOMAR (sessão fichas, 31/12/2026; ler primeiro; o resumo de 22/12, logo abaixo, está desatualizado)
 
 **Sessão que continua (31/12):** session_01JkFeWkxDFAKnthWvmvVYmY ("ENEM 3c Fichas"), aberta por esta (session_01JkFeWmFqu4RYgQgnNUTC2e) com o lote 3 já aprovado.
