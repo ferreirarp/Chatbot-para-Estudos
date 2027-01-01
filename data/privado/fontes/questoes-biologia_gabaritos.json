@@ -1,0 +1,917 @@
+{
+ "sobre": "Respostas das questões que vieram sem gabarito no PDF questoes-biologia. Lido por aplicar_gabaritos.py.",
+ "respostas": {
+  "biologia-geral-1": {
+   "gabarito": "D",
+   "origem": "resolução do Claude, aprovada em 01/01/2027",
+   "certeza": "alta",
+   "motivo": "Comunidade reúne todas as populações de espécies do local; espécie e população abrangem menos, e hábitat é o lugar."
+  },
+  "biologia-geral-2": {
+   "gabarito": "C",
+   "origem": "resolução do Claude, aprovada em 01/01/2027",
+   "certeza": "alta",
+   "motivo": "A 2 é falsa: mais diversidade permite cadeias mais longas e teias mais complexas, não menores."
+  },
+  "biologia-geral-3": {
+   "gabarito": "A",
+   "origem": "resolução do Claude, aprovada em 01/01/2027",
+   "certeza": "alta",
+   "motivo": "Mesmo esconderijo = mesmo hábitat; alimentação diferente = nichos diferentes."
+  },
+  "biologia-geral-4": {
+   "gabarito": "C",
+   "origem": "resolução do Claude, aprovada em 01/01/2027",
+   "certeza": "média",
+   "motivo": "II fala de onde a cercária se aloja (hábitat) e III do modo de alimentação (nicho). A I é ambígua: descreve o modo de vida (nicho), mas usa \"emigrar\". Só C e D começam com nicho, e II não é comunidade."
+  },
+  "biologia-geral-5": {
+   "gabarito": "E",
+   "origem": "resolução do Claude, aprovada em 01/01/2027",
+   "certeza": "alta",
+   "motivo": "Macho herbívoro é consumidor primário (2º nível), então a lagartixa fica no 3º. A fêmea suga sangue de animal (3º nível ou mais), então a lagartixa fica no 4º ou mais."
+  },
+  "biologia-geral-6": {
+   "gabarito": "E",
+   "origem": "resolução do Claude, aprovada em 01/01/2027",
+   "certeza": "alta",
+   "motivo": "A energia entra pelos produtores e a sequência termina nos decompositores."
+  },
+  "biologia-geral-7": {
+   "gabarito": "B",
+   "origem": "resolução do Claude, aprovada em 01/01/2027",
+   "certeza": "alta",
+   "motivo": "III: pulgão suga a seiva da roseira (parasitismo). V: roseira é produtora, 1º nível. As outras invertem a cadeia."
+  },
+  "biologia-geral-8": {
+   "gabarito": "E",
+   "origem": "resolução do Claude, aprovada em 01/01/2027",
+   "certeza": "alta",
+   "motivo": "A fotossíntese é a única entrada de energia do esquema. Há mais de três níveis, e a energia não é cíclica."
+  },
+  "biologia-geral-9": {
+   "gabarito": "A",
+   "origem": "resolução do Claude, aprovada em 01/01/2027",
+   "certeza": "alta",
+   "motivo": "Em ambiente terrestre como o Cerrado, a pirâmide de biomassa tem base larga; a de energia nunca é invertida. Só a opção A tem as duas assim."
+  },
+  "biologia-geral-10": {
+   "gabarito": "E",
+   "origem": "resolução do Claude, aprovada em 01/01/2027",
+   "certeza": "média",
+   "motivo": "I, II e III estão certas. A IV atribui o vapor d'água à fotossíntese, mas quem o devolve é a transpiração. Com rigor, a resposta é E; se a banca aceitou a IV, é A."
+  },
+  "biologia-geral-11": {
+   "gabarito": "E",
+   "origem": "resolução do Claude, aprovada em 01/01/2027",
+   "certeza": "alta",
+   "motivo": "A = plantas retiram CO₂ (fotossíntese); B = todos devolvem (respiração). O depósito subterrâneo são os combustíveis fósseis."
+  },
+  "biologia-geral-12": {
+   "gabarito": "E",
+   "origem": "resolução do Claude, aprovada em 01/01/2027",
+   "certeza": "alta",
+   "motivo": "O carbono passa do CO₂ à glicose, ao amido, aos consumidores e aos decompositores."
+  },
+  "biologia-geral-13": {
+   "gabarito": "D",
+   "origem": "resolução do Claude, aprovada em 01/01/2027",
+   "certeza": "alta",
+   "motivo": "Rhizobium converte N₂ em amônia (NH₃); nitrito e nitrato vêm depois, com outras bactérias."
+  },
+  "biologia-geral-14": {
+   "gabarito": "A",
+   "origem": "resolução do Claude, aprovada em 01/01/2027",
+   "certeza": "alta",
+   "motivo": "As plantas usam o nitrato para formar aminoácidos, que seguem pela cadeia. As desnitrificantes fazem o contrário de fixar."
+  },
+  "biologia-geral-15": {
+   "gabarito": "D",
+   "origem": "resolução do Claude, aprovada em 01/01/2027",
+   "certeza": "alta",
+   "motivo": "Nascimentos e imigração aumentam a densidade; mortes e emigração diminuem."
+  },
+  "biologia-geral-16": {
+   "gabarito": "B",
+   "origem": "resolução do Claude, aprovada em 01/01/2027",
+   "certeza": "alta",
+   "motivo": "I = potencial biótico, II = crescimento real, III = capacidade de suporte, IV = resistência do meio."
+  },
+  "biologia-geral-17": {
+   "gabarito": "D",
+   "origem": "resolução do Claude, aprovada em 01/01/2027",
+   "certeza": "alta",
+   "motivo": "Separadas, as duas populações caem; juntas, as duas crescem. Isso indica dependência obrigatória (mutualismo)."
+  },
+  "biologia-geral-18": {
+   "gabarito": "E",
+   "origem": "resolução do Claude, aprovada em 01/01/2027",
+   "certeza": "alta",
+   "motivo": "Junto de A, B cresce mais, e A não muda: só um se beneficia, como a orquídea sobre a árvore. Nas outras opções os dois se beneficiam."
+  },
+  "biologia-geral-19": {
+   "gabarito": "A",
+   "origem": "resolução do Claude, aprovada em 01/01/2027",
+   "certeza": "alta",
+   "motivo": "Gnu come planta (herbivorismo); leão caça (predatismo); hiena usa restos (comensalismo); vermes (parasitismo)."
+  },
+  "biologia-geral-20": {
+   "gabarito": "D",
+   "origem": "resolução do Claude, aprovada em 01/01/2027",
+   "certeza": "alta",
+   "motivo": "A IV é falsa: agrotóxico costuma ter baixa especificidade. O vírus na lagarta é parasitismo e a joaninha é predadora, vinda do Chile (exótica)."
+  },
+  "biologia-geral-21": {
+   "gabarito": "D",
+   "origem": "resolução do Claude, aprovada em 01/01/2027",
+   "certeza": "alta",
+   "motivo": "Em cultura mista, a espécie I quase mantém o crescimento e a II desaparece: I compete melhor."
+  },
+  "biologia-geral-23": {
+   "gabarito": "E",
+   "origem": "resolução do Claude, aprovada em 01/01/2027",
+   "certeza": "alta",
+   "motivo": "As três afirmativas descrevem corretamente a sucessão ecológica."
+  },
+  "biologia-geral-24": {
+   "gabarito": "A",
+   "origem": "resolução do Claude, aprovada em 01/01/2027",
+   "certeza": "alta",
+   "motivo": "Pioneiras têm sementes leves e crescimento rápido, mas precisam de sol; tolerar sombra é típico do final."
+  },
+  "biologia-geral-25": {
+   "gabarito": "A",
+   "origem": "resolução do Claude, aprovada em 01/01/2027",
+   "certeza": "alta",
+   "motivo": "Biomassa, biodiversidade e tipos de relações aumentam ao longo da sucessão."
+  },
+  "biologia-geral-26": {
+   "gabarito": "B",
+   "origem": "resolução do Claude, aprovada em 01/01/2027",
+   "certeza": "alta",
+   "motivo": "Diversidade, biomassa, reciclagem e complexidade aumentam. As outras trazem alguma redução incorreta."
+  },
+  "biologia-geral-27": {
+   "gabarito": "E",
+   "origem": "resolução do Claude, aprovada em 01/01/2027",
+   "certeza": "alta",
+   "motivo": "Gramíneas e arbustos aumentam e depois são substituídos (I). Biomassa e diversidade crescem e estabilizam (III)."
+  },
+  "biologia-geral-28": {
+   "gabarito": "D",
+   "origem": "resolução do Claude, aprovada em 01/01/2027",
+   "certeza": "alta",
+   "motivo": "A comunidade clímax produz mais no total, mas gasta quase tudo na respiração; a pioneira tem maior sobra (líquida). A III está invertida."
+  },
+  "biologia-geral-30": {
+   "gabarito": "B",
+   "origem": "resolução do Claude, aprovada em 01/01/2027",
+   "certeza": "alta",
+   "motivo": "O Brasil tem o maior total e o maior endemismo (empatado no limite com a Indonésia). D é falsa: são cerca de 20 a 22% das 250.000 espécies."
+  },
+  "biologia-geral-32": {
+   "gabarito": "B",
+   "origem": "resolução do Claude, aprovada em 01/01/2027",
+   "certeza": "alta",
+   "motivo": "Mais nichos favorecem a diversidade; seleção natural e deriva gênica podem reduzi-la."
+  },
+  "biologia-geral-22": {
+   "resposta": "a) Predatismo. A é a presa e B é o predador: quando A aumenta, B aumenta logo depois; com mais predadores, A diminui, e B cai em seguida.\nb) Parasitismo (parasita e hospedeiro). Herbivorismo também pode ser aceito.",
+   "origem": "resolução do Claude, aprovada em 01/01/2027",
+   "certeza": "média"
+  },
+  "biologia-geral-37": {
+   "resposta": "Sequência: V, V, F, V, V.\nA 3ª é falsa: o gráfico não mostra organização em sociedade, e indivíduos geneticamente iguais não são característica dela.",
+   "origem": "resolução do Claude, aprovada em 01/01/2027",
+   "certeza": "média",
+   "observacao": "A 4ª é discutível: o gráfico combina com controle biológico, mas não prova a competição."
+  },
+  "biologia-geral-38": {
+   "gabarito": "B",
+   "origem": "resolução do Claude, aprovada em 01/01/2027",
+   "certeza": "alta",
+   "motivo": "Sem vasos condutores, a água passa de célula a célula e a planta fica pequena. O gameta flagelado precisa de água para nadar. A, C e D caem: a maioria é terrestre, tem rizoides e depende da água na fecundação."
+  },
+  "biologia-geral-39": {
+   "gabarito": "C",
+   "origem": "resolução do Claude, aprovada em 01/01/2027",
+   "certeza": "alta",
+   "motivo": "Tomateiro é angiosperma: esporófito dominante (I) e endosperma triploide (IV). Em musgos domina o gametófito; estróbilos (III) são típicos de gimnospermas; prótalo (II) é de samambaias; V é de briófitas."
+  },
+  "biologia-geral-40": {
+   "gabarito": "A",
+   "origem": "resolução do Claude, aprovada em 01/01/2027",
+   "certeza": "alta",
+   "motivo": "O esporo germina e forma o gametófito (A), que produz gametas (B); a fecundação origina o esporófito (C), que por meiose produz esporos."
+  },
+  "biologia-geral-41": {
+   "gabarito": "A",
+   "origem": "resolução do Claude, aprovada em 01/01/2027",
+   "certeza": "alta",
+   "motivo": "Avascular e gametófito mais desenvolvido: briófita (1, 1). Flores: espermatófita (3). Prótalo: pteridófita (2)."
+  },
+  "biologia-geral-42": {
+   "gabarito": "C",
+   "origem": "resolução do Claude, aprovada em 01/01/2027",
+   "certeza": "alta",
+   "motivo": "Flor com néctar e polinização por beija-flor é característica de angiospermas."
+  },
+  "biologia-geral-43": {
+   "gabarito": "E",
+   "origem": "resolução do Claude, aprovada em 01/01/2027",
+   "certeza": "alta",
+   "motivo": "O pinhão é semente de araucária, uma gimnosperma. O embrião vem da fecundação (2n) e o megagametófito, tecido de reserva, é haploide (n)."
+  },
+  "biologia-geral-44": {
+   "resposta": "A (antera): seta horizontal, à esquerda, no alto da flor.\nB (estigma): seta vertical que vem de cima.\nC (ovário): seta de baixo, junto à base da flor.\nD (óvulo): seta que vem da direita e entra no ovário.",
+   "origem": "resolução do Claude, aprovada em 01/01/2027",
+   "certeza": "alta"
+  },
+  "biologia-geral-45": {
+   "gabarito": "B",
+   "origem": "resolução do Claude, aprovada em 01/01/2027",
+   "certeza": "alta",
+   "motivo": "Esporo (V), geração n (I) e gameta (II) estão ligados só por mitoses, então têm a mesma constituição genética. III surge da união de dois gametas, e IV vem de III."
+  },
+  "biologia-geral-46": {
+   "gabarito": "B",
+   "origem": "resolução do Claude, aprovada em 01/01/2027",
+   "certeza": "alta",
+   "motivo": "4: filoides, sem raiz verdadeira (briófitas). 6: sem sementes (pteridófitas). 8: semente sem fruto (gimnospermas). 9: com fruto (angiospermas)."
+  },
+  "biologia-geral-47": {
+   "gabarito": "D",
+   "origem": "resolução do Claude, aprovada em 01/01/2027",
+   "certeza": "média",
+   "motivo": "Círculo 2, comum a pteridófitas e plantas com semente: tecidos condutores. Círculo 3, comum a gimnospermas e angiospermas: semente. Círculo 4: fruto. As outras opções erram a ordem ou usam alternância de gerações, que já existe nas briófitas.",
+   "observacao": "No PDF, angiospermas e gimnospermas estavam trocadas na figura; a figura corrigida fica em figuras-corrigidas/."
+  },
+  "biologia-geral-48": {
+   "resposta": "a) Exoesqueleto de quitina e apêndices articulados (também vale corpo segmentado).\nb) Camarão: dois pares de antenas e respiração por brânquias. Abelha: um par de antenas e respiração por traqueias. Também vale o número de pernas: 5 pares no camarão (decápode) e 3 na abelha.",
+   "origem": "resolução do Claude, aprovada em 01/01/2027",
+   "certeza": "alta",
+   "observacao": "hoje Crustacea costuma ser tratado como subfilo, não como classe. Isso não muda a resposta."
+  },
+  "biologia-geral-49": {
+   "resposta": "Corretas: a, b, d, e.\na: Amazonetta e Schinopsis são gêneros diferentes. b: as duas são Opuntia. d: as duas são angiospermas, mesmo filo (divisão). e: abelha é artrópode e pato é cordado.\nFalsa: c, porque os dois tatus são da classe Mammalia.",
+   "origem": "resolução do Claude, aprovada em 01/01/2027",
+   "certeza": "alta"
+  },
+  "biologia-geral-50": {
+   "gabarito": "A",
+   "origem": "resolução do Claude, aprovada em 01/01/2027",
+   "certeza": "alta",
+   "motivo": "São quatro filos: Porifera (esponjas), Echinodermata (estrelas-do-mar), Annelida (minhocas) e Arthropoda (todos os demais). As outras opções juntam filos diferentes ou separam os artrópodes."
+  },
+  "biologia-geral-51": {
+   "gabarito": "B",
+   "origem": "resolução do Claude, aprovada em 01/01/2027",
+   "certeza": "alta",
+   "motivo": "1: pulmão com alvéolos, Mammalia (d). 2: espiráculo e traqueia, Insecta (h). 3: metanefrídios, Annelida (g). 4: papo e moela, Aves (c). 5: fendas branquiais e válvula espiral, Chondrichthyes (a)."
+  },
+  "biologia-geral-52": {
+   "resposta": "De acordo: V, VII, VIII e XI.\nErradas e forma correta:\nI: Homo sapiens (o nome entre parênteses só serve para subgênero).\nII: Leishmania braziliensis Vianna, 1911 (o formato está certo, mas a grafia do nome e a do autor, não).\nIII: Canis lupus (nome de espécie tem duas palavras).\nIV: Musa paradisiaca L. (nome científico não leva acento).\nVI: Felis catus (gênero com maiúscula, epíteto com minúscula).\nIX: Gênero Plasmodium (\"spp.\" indica várias espécies, não o gênero).\nX: Gênero Crotalaria (sem acento e sem \"spp.\").\nXII: Gênero Apis, ou Espécie Apis mellifera.",
+   "origem": "resolução do Claude, aprovada em 01/01/2027",
+   "certeza": "média",
+   "observacao": "Musa, Opuntia e Crotalaria são plantas e seguem o código botânico, não o zoológico; o enunciado deveria dizer \"regras de nomenclatura científica\". A II depende do que se quis cobrar: se era só o formato (autor e ano), ela conta como certa. A VII vale como espécie não identificada do gênero Opuntia."
+  },
+  "biologia-geral-53": {
+   "gabarito": "A",
+   "origem": "resolução do Claude, aprovada em 01/01/2027",
+   "certeza": "alta",
+   "motivo": "Borboleta (Insecta), carrapato (Arachnida) e caranguejo (Crustacea). Lacraia é quilópode, escorpião e carrapato são aracnídeos, o que derruba as outras."
+  },
+  "biologia-geral-54": {
+   "gabarito": "C",
+   "origem": "resolução do Claude, aprovada em 01/01/2027",
+   "certeza": "alta",
+   "motivo": "Pede a incorreta. O texto diz que os primeiros artrópodes surgiram da água, e a figura mostra a mesma coisa. A, B e D estão certas."
+  },
+  "biologia-geral-55": {
+   "gabarito": "D",
+   "origem": "resolução do Claude, aprovada em 01/01/2027",
+   "certeza": "alta",
+   "motivo": "É a muda ou ecdise: o animal solta o exoesqueleto, cresce enquanto o novo está mole e depois o endurece. Isso se repete ao longo da vida."
+  },
+  "biologia-geral-56": {
+   "gabarito": "C",
+   "origem": "resolução do Claude, aprovada em 01/01/2027",
+   "certeza": "alta",
+   "motivo": "Carrapato é da classe Arachnida, não é inseto. O restante do texto está certo: corpo fundido, larva, ninfa, adulto com 4 pares de patas e hábito de sugar sangue."
+  },
+  "biologia-geral-57": {
+   "gabarito": "D",
+   "origem": "resolução do Claude, aprovada em 01/01/2027",
+   "certeza": "alta",
+   "motivo": "I: dois pares de antenas, Crustacea. II: sem antenas e 4 pares de pernas, Arachnida. III: 3 pares de pernas, Insecta. IV: predador que não se enrola, Chilopoda. V: come restos e se enrola, Diplopoda. A opção C inverte as duas últimas."
+  },
+  "biologia-geral-59": {
+   "gabarito": "A",
+   "origem": "resolução do Claude, aprovada em 01/01/2027",
+   "certeza": "alta",
+   "motivo": "Descreve a respiração traqueal. Inseto não tem alvéolos (B), as bolsas em leque são os pulmões foliáceos das aranhas (C), e a respiração não é principalmente cutânea (D)."
+  },
+  "biologia-geral-60": {
+   "gabarito": "B",
+   "origem": "resolução do Claude, aprovada em 01/01/2027",
+   "certeza": "alta",
+   "motivo": "Borboleta passa por lagarta e pupa (completa); barata passa por ninfa (incompleta). Nas outras, gafanhoto e percevejo são incompletos, e abelha e mosca são completos."
+  },
+  "biologia-geral-61": {
+   "gabarito": "E",
+   "origem": "resolução do Claude, aprovada em 01/01/2027",
+   "certeza": "alta",
+   "motivo": "O primeiro animal é um carrapato, com 4 pares de patas: é aracnídeo. Os outros (piolho, barbeiro, pulga e mosquito) são insetos."
+  },
+  "biologia-geral-62": {
+   "gabarito": "B",
+   "origem": "resolução do Claude, aprovada em 01/01/2027",
+   "certeza": "alta",
+   "motivo": "Siri, tatuzinho-de-jardim e camarão são crustáceos. Ostra, caramujo, lula, marisco e mexilhão são moluscos; centopeia e lacraia são quilópodes; ouriço é equinodermo e anêmona é cnidário."
+  },
+  "biologia-geral-63": {
+   "gabarito": "D",
+   "origem": "resolução do Claude, aprovada em 01/01/2027",
+   "certeza": "alta",
+   "motivo": "Sem fezes humanas com ovos do verme, não há miracídio nem cercária na água. A erra porque o caramujo é hospedeiro intermediário; B, porque a infecção é pela pele; C, porque quem infecta o homem é a cercária."
+  },
+  "biologia-geral-64": {
+   "gabarito": "A",
+   "origem": "resolução do Claude, aprovada em 01/01/2027",
+   "certeza": "alta",
+   "motivo": "Saneamento, combate ao caramujo e evitar contato com água contaminada cortam o ciclo. IV e V não valem porque a cercária entra pela pele, não pela boca."
+  },
+  "biologia-geral-65": {
+   "gabarito": "C",
+   "origem": "resolução do Claude, aprovada em 01/01/2027",
+   "certeza": "alta",
+   "motivo": "Bilaterais, triblásticos, acelomados e não segmentados: platelmintos. Nematelmintos são pseudocelomados, anelídeos são celomados e segmentados, e celenterados têm simetria radial."
+  },
+  "biologia-geral-66": {
+   "gabarito": "D",
+   "origem": "resolução do Claude, aprovada em 01/01/2027",
+   "certeza": "alta",
+   "motivo": "Platelmintos têm sistema digestivo (incompleto), excretor e nervoso, e não têm circulatório nem respiratório. Só a linha D mostra isso. As tênias, que não têm tubo digestivo, são exceção."
+  },
+  "biologia-geral-67": {
+   "gabarito": "D",
+   "origem": "resolução do Claude, aprovada em 01/01/2027",
+   "certeza": "alta",
+   "motivo": "Nematoides fazem trocas gasosas pela superfície do corpo. A maioria tem sexos separados, não há nefrídios nem sistema circulatório, e o tubo digestivo é completo.",
+   "observacao": "hoje Nematoda é tratado como filo, não como classe. Isso não muda a resposta."
+  },
+  "biologia-geral-68": {
+   "gabarito": "A",
+   "origem": "resolução do Claude, aprovada em 01/01/2027",
+   "certeza": "alta",
+   "motivo": "A filária adulta vive nos vasos linfáticos. A obstrução impede a drenagem, e a linfa se acumula nos tecidos."
+  },
+  "biologia-geral-71": {
+   "resposta": "a) Porócito: forma o poro por onde a água entra.\nb) Pinacócito: reveste e protege a parede externa.\nc) Coanócito: bate o flagelo, cria a corrente de água, captura e digere o alimento.\nd) Amebócito (arqueócito): distribui nutrientes, produz espículas e gametas e origina outras células.",
+   "origem": "resolução do Claude, aprovada em 01/01/2027",
+   "certeza": "alta"
+  },
+  "biologia-geral-72": {
+   "resposta": "Sequência: V, F, V, F, V.\n2ª falsa: os coanócitos revestem a cavidade interna; seu flagelo movimenta a água e eles capturam alimento. Esponja não tem célula sensorial.\n4ª falsa: esponjas são aquáticas (a maioria marinha, algumas de água doce), não de locais apenas úmidos.",
+   "origem": "resolução do Claude, aprovada em 01/01/2027",
+   "certeza": "alta"
+  },
+  "biologia-geral-73": {
+   "resposta": "Soma 37 (01 + 04 + 32).\n02 é falsa: quem distribui nutrientes é o amebócito, não o porócito. 08: esponja não tem sistemas. 16: o lêucon é o mais complexo. 64: também há reprodução sexuada.",
+   "origem": "resolução do Claude, aprovada em 01/01/2027",
+   "certeza": "média",
+   "observacao": "O PDF trazia \"Animais simétricos\", que parece erro de digitação; sem a correção, a soma seria 36.",
+   "trocas": [
+    [
+     "01) Animais simétricos ou",
+     "01) Animais assimétricos ou"
+    ]
+   ]
+  },
+  "biologia-geral-74": {
+   "gabarito": "B",
+   "origem": "resolução do Claude, aprovada em 01/01/2027",
+   "certeza": "alta",
+   "motivo": "Para se retrair é preciso sentir e contrair. Cnidários têm rede nervosa difusa e células contráteis; poríferos não têm tecidos nervoso nem muscular. D cai porque cnidário não tem cordão nervoso central."
+  },
+  "biologia-geral-75": {
+   "gabarito": "B",
+   "origem": "resolução do Claude, aprovada em 01/01/2027",
+   "certeza": "alta",
+   "motivo": "O cnidoblasto (cnidócito) tem o cnidocílio, que funciona como gatilho, e o nematocisto, que injeta a toxina. Serve para defesa e captura. D descreve o coanócito das esponjas."
+  },
+  "biologia-geral-76": {
+   "gabarito": "C",
+   "origem": "resolução do Claude, aprovada em 01/01/2027",
+   "certeza": "alta",
+   "motivo": "O óleo na superfície barra a luz. Com menos fotossíntese, as algas simbiontes fornecem menos nutrientes e oxigênio aos pólipos. B cita ácido clorídrico e D chama o pólipo de colônia de protozoários, o que está errado."
+  },
+  "biologia-geral-77": {
+   "gabarito": "C",
+   "origem": "resolução do Claude, aprovada em 01/01/2027",
+   "certeza": "alta",
+   "motivo": "As medusas liberam gametas; o zigoto origina a plânula ciliada (III), que se fixa e vira pólipo (IV), depois estróbilo (V) e éfira (I)."
+  },
+  "biologia-geral-84": {
+   "resposta": "Soma 38 (02 + 04 + 32).\n01: moluscos são protostômios e bilaterais. 08: escargot é gastrópode. 16: bivalve não tem cabeça diferenciada. 64: a lula tem 8 braços e 2 tentáculos.",
+   "origem": "gabarito publicado (site professor.bio.br), não oficial; aprovada em 01/01/2027",
+   "certeza": "alta"
+  },
+  "biologia-geral-85": {
+   "gabarito": "E",
+   "origem": "gabarito publicado (site professor.bio.br, prova da UFPE), não oficial; aprovada em 01/01/2027",
+   "certeza": "alta",
+   "motivo": "Todos os citados são moluscos. O tubo digestivo é completo (A), há respiração também pulmonar e cutânea (B), o sistema nervoso tem vários pares de gânglios (C), e túbulos de Malpighi são de insetos (D)."
+  },
+  "biologia-geral-86": {
+   "gabarito": "D",
+   "origem": "gabarito publicado (site professor.bio.br), não oficial; aprovada em 01/01/2027",
+   "certeza": "alta",
+   "motivo": "Cnidário tem rede nervosa difusa; molusco tem gânglios, e os cefalópodes têm cérebro desenvolvido. B inverte as simetrias, e cnidário não tem sistema circulatório (C)."
+  },
+  "biologia-geral-87": {
+   "gabarito": "C",
+   "origem": "resolução do Claude, aprovada em 01/01/2027",
+   "certeza": "alta",
+   "motivo": "Minhoca é anelídeo: circulação fechada, simetria bilateral, nefrídios e hermafroditismo. As outras opções erram a circulação, a simetria ou a excreção."
+  },
+  "biologia-geral-88": {
+   "gabarito": "D",
+   "origem": "resolução do Claude, aprovada em 01/01/2027",
+   "certeza": "alta",
+   "motivo": "Minhocas fertilizam o solo, fungos fazem queijos e pães, algas fornecem diatomito (filtros e abrasivos) e espessantes de sorvete, e moluscos produzem pérolas.",
+   "observacao": "o enunciado cita \"amianto\", que é um mineral e não vem de algas; o isolante feito de algas é o diatomito. \"Algas\" também não é um filo. A resposta não muda."
+  },
+  "biologia-geral-89": {
+   "gabarito": "C",
+   "origem": "resolução do Claude, aprovada em 01/01/2027",
+   "certeza": "alta",
+   "motivo": "Anelídeo de solo tem celoma e respira pela pele úmida. Não tem pseudoceloma (A) nem traqueia (B), a circulação é fechada (D) e a excreção é por metanefrídios (E)."
+  },
+  "biologia-geral-90": {
+   "gabarito": "C",
+   "origem": "resolução do Claude, aprovada em 01/01/2027",
+   "certeza": "alta",
+   "motivo": "I, III e IV estão certas. II: o tubo digestivo é completo e a minhoca não tem dentes. V: a fecundação é cruzada."
+  },
+  "biologia-geral-91": {
+   "gabarito": "E",
+   "origem": "resolução do Claude, aprovada em 01/01/2027",
+   "certeza": "alta",
+   "motivo": "Pede a exceção. Bivalves não têm rádula; quem secreta o nácar é o epitélio do manto."
+  },
+  "biologia-geral-92": {
+   "gabarito": "E",
+   "origem": "resolução do Claude, aprovada em 01/01/2027",
+   "certeza": "alta",
+   "motivo": "As três descrevem o plano geral do filo: cabeça, massa visceral e pé; gânglios ligados por cordões; reprodução sexuada com fecundação externa ou interna.",
+   "observacao": "nos bivalves a cabeça é muito reduzida ou ausente, então a I vale como plano geral, não para todas as classes."
+  },
+  "biologia-geral-93": {
+   "gabarito": "E",
+   "origem": "gabarito publicado (site professor.bio.br), não oficial; aprovada em 01/01/2027",
+   "certeza": "alta",
+   "motivo": "Cada minhoca tem os dois sexos (monoica), mas troca espermatozoides com outra. Os jovens saem do casulo já parecidos com o adulto, sem larva."
+  },
+  "biologia-geral-94": {
+   "gabarito": "D",
+   "origem": "resolução do Claude, aprovada em 01/01/2027",
+   "certeza": "alta",
+   "motivo": "I está certa, e só a opção D inclui a I. As outras também se sustentam: tolerância à salinidade, transporte de larvas na água de lastro e alimentação por filtração."
+  },
+  "biologia-geral-95": {
+   "gabarito": "A",
+   "origem": "resolução do Claude, aprovada em 01/01/2027",
+   "certeza": "alta",
+   "motivo": "Cistos nas fezes: amebíase. Fezes do barbeiro na lesão: doença de Chagas. Mosquito-palha: leishmaniose. Relação sexual: tricomoníase."
+  },
+  "biologia-geral-96": {
+   "gabarito": "B",
+   "origem": "resolução do Claude, aprovada em 01/01/2027",
+   "certeza": "alta",
+   "motivo": "Locomoção: cílios. Boca: citóstoma. Cérebro (comando): núcleos. Ânus: poro excretor. Estômago: vacúolo digestivo. Coração (contrai em ritmo): vacúolos contráteis."
+  },
+  "biologia-geral-98": {
+   "gabarito": "A",
+   "origem": "resolução do Claude, aprovada em 01/01/2027",
+   "certeza": "alta",
+   "motivo": "O barril II está fechado. Sem oxigênio, a levedura faz fermentação, e a glicose é oxidada só em parte, até o álcool. No I, aberto, predomina a respiração."
+  },
+  "biologia-geral-99": {
+   "gabarito": "A",
+   "origem": "resolução do Claude, aprovada em 01/01/2027",
+   "certeza": "alta",
+   "motivo": "Pede a incorreta. O agrupamento compacto de hifas da reprodução sexuada forma o corpo de frutificação, que é a estrutura I. A III é o micélio, como a opção D diz."
+  },
+  "biologia-geral-100": {
+   "gabarito": "B",
+   "origem": "resolução do Claude, aprovada em 01/01/2027",
+   "certeza": "alta",
+   "motivo": "Pede a incorreta. No esquema, o corpo de frutificação surge só no ramo de Ascomycota e Basidiomycota, então não é comum a todos os fungos."
+  },
+  "biologia-geral-105": {
+   "gabarito": "C",
+   "origem": "resolução do Claude, aprovada em 01/01/2027",
+   "certeza": "alta",
+   "motivo": "A célula exige membrana plasmática e metabolismo próprio, e o vírus não tem nenhum dos dois. D é verdadeira, mas não explica o porquê; E erra, pois há vírus de DNA."
+  },
+  "biologia-geral-106": {
+   "gabarito": "A",
+   "origem": "gabarito publicado (blog do prof. Djalma Santos), não oficial; aprovada em 01/01/2027",
+   "certeza": "alta",
+   "motivo": "O vírus tem material genético com a informação para formar novos vírus. Metabolismo, uso de energia, síntese de proteínas e membrana celular são da célula."
+  },
+  "biologia-geral-107": {
+   "resposta": "Soma 53 (01 + 04 + 16 + 32).\n02: vírus não produz energia. 08: há vírus de RNA, então o DNA não é universal entre eles.",
+   "origem": "gabarito publicado (site professor.bio.br, UFBA 1996), não oficial; aprovada em 01/01/2027",
+   "certeza": "média",
+   "observacao": "a 16 (\"a condição vital está inevitavelmente associada à estrutura celular\") é discutível. Ela vale dentro do conceito do texto, que exige metabolismo e compartimentação. Quem considera o vírus um ser vivo marcaria 37. Vale o gabarito publicado."
+  },
+  "biologia-geral-108": {
+   "gabarito": "E",
+   "origem": "gabarito publicado (blog do prof. Djalma Santos), não oficial; aprovada em 01/01/2027",
+   "certeza": "alta",
+   "motivo": "Impedir a replicação do ácido nucleico interrompe a multiplicação do vírus. Antibiótico não age em vírus (A), vírus não tem mitocôndria (B), bacteriófago ataca bactérias (C) e vírus não cresce em meio de cultura como bactéria (D)."
+  },
+  "biologia-geral-109": {
+   "gabarito": "B",
+   "origem": "gabarito publicado (site Vestibulandoweb), não oficial; aprovada em 01/01/2027",
+   "certeza": "alta",
+   "motivo": "No esquema II, o RNA (-) serve de molde para o RNA complementar, que é traduzido em proteínas. O I passa por DNA, o III traduz direto o RNA do vírus e o IV tem RNA de dupla hélice."
+  },
+  "biologia-geral-110": {
+   "gabarito": "C",
+   "origem": "gabarito publicado (blog do prof. Djalma Santos), não oficial; aprovada em 01/01/2027",
+   "certeza": "alta",
+   "motivo": "Só a I está certa. II e III estão com as definições trocadas: o RNA de cadeia positiva tem a mesma sequência do RNAm, e o de cadeia negativa é complementar. IV: o retrovírus tem RNA de cadeia simples."
+  },
+  "biologia-geral-111": {
+   "gabarito": "A",
+   "origem": "resolução do Claude, aprovada em 01/01/2027",
+   "certeza": "alta",
+   "motivo": "A criança tem as faixas de 7 kb (da mãe) e de 5 kb e 4 kb (as duas do pai). Receber os dois cromossomos diferentes do pai indica que os homólogos não se separaram, o que acontece na meiose I. Um erro na meiose II daria duas cópias iguais."
+  },
+  "biologia-geral-112": {
+   "gabarito": "E",
+   "origem": "resolução do Claude, aprovada em 01/01/2027",
+   "certeza": "alta",
+   "motivo": "O tetraploide tem 4 conjuntos: 28 ÷ 4 = 7 cromossomos por conjunto (x = 7). O hexaploide tem 6 conjuntos: 6 × 7 = 42."
+  },
+  "biologia-geral-113": {
+   "gabarito": "B",
+   "origem": "resolução do Claude, aprovada em 01/01/2027",
+   "certeza": "alta",
+   "motivo": "O gene está no cromossomo que aparece e some junto com a proteína nas três linhagens.\nB: presente em I e III, ausente em II, igual ao cromossomo 3.\nA (ausente em I, presente em II e III) combina com o 5; D (presente nas três), com o 1; C (ausente em todas) só pode estar no 8. A linhagem III não tem o 8."
+  },
+  "biologia-geral-114": {
+   "gabarito": "E",
+   "origem": "resolução do Claude, aprovada em 01/01/2027",
+   "certeza": "alta",
+   "motivo": "I é preto com manchas (M_bb). Recebeu m do pai marrom, então é Mmbb. II é marrom uniforme e deu b ao filho: mmBb. III é marrom com manchas: mmbb. IV é preta uniforme e deu m e b à filha: MmBb."
+  },
+  "biologia-geral-115": {
+   "gabarito": "A",
+   "origem": "resolução do Claude, aprovada em 01/01/2027",
+   "certeza": "alta",
+   "motivo": "Só mutação no DNA das células germinativas chega aos gametas e, por eles, aos descendentes. Mutação em célula somática fica no próprio indivíduo."
+  },
+  "biologia-geral-117": {
+   "gabarito": "B",
+   "origem": "resolução do Claude, aprovada em 01/01/2027",
+   "certeza": "alta",
+   "motivo": "Um gene específico é isolado, inserido em plasmídeo e levado à outra bactéria. C e E transferem o genoma inteiro, D não altera a bactéria sensível, A não é técnica possível entre bactérias, e a E ainda erra ao dizer que bactéria não tem parede celular."
+  },
+  "biologia-geral-118": {
+   "gabarito": "D",
+   "origem": "resolução do Claude, aprovada em 01/01/2027",
+   "certeza": "alta",
+   "motivo": "Com o órgão desligado, os camundongos ainda evitaram o naftaleno, mas não identificavam os predadores. Logo, o órgão vomeronasal atua nos odores de predadores. A cai porque os transgênicos não detectam predadores."
+  },
+  "biologia-geral-126": {
+   "gabarito": "D",
+   "origem": "resolução do Claude, aprovada em 01/01/2027",
+   "certeza": "alta",
+   "motivo": "Todas as bandas de S3 coincidem com as da prova (P). S1 e S2 não coincidem.",
+   "observacao": "a alternativa D conclui mais do que o exame permite. O DNA indica que a amostra é compatível com o suspeito 3, e não que ele seja \"o assassino\". Para usar em prova, convém trocar por \"que a prova coletada é compatível com o DNA do suspeito 3\"."
+  },
+  "biologia-geral-127": {
+   "gabarito": "B",
+   "origem": "resolução do Claude, aprovada em 01/01/2027",
+   "certeza": "alta",
+   "motivo": "A bactéria com plasmídeo modificado (caso do Agrobacterium) transfere o gene para a célula vegetal. A figura não mostra enzima de restrição no DNA da planta (A), resistentes são as células que receberam o DNA (C), plasmídeo é DNA extracromossômico (D), e vírus também são usados como vetores (E)."
+  },
+  "biologia-geral-128": {
+   "gabarito": "D",
+   "origem": "gabarito publicado (fórum Pir2), não oficial; aprovada em 01/01/2027",
+   "certeza": "média",
+   "motivo": "O plasmídeo faz a célula do hospedeiro produzir a proteína do micróbio. O sistema imune aprende a reconhecê-la e depois a reconhece no micro-organismo, e é isso que dá a proteção.",
+   "observacao": "Discutível: na resolução independente saiu C, porque as células do hospedeiro produzem mesmo a proteína do micróbio, e a C se sustenta se \"estas atacadas\" se referir às proteínas. Ficou D pelo gabarito publicado num fórum."
+  },
+  "biologia-evolucao-1": {
+   "gabarito": "C",
+   "origem": "resolução do Claude, aprovada em 01/01/2027",
+   "certeza": "alta",
+   "motivo": "I e III descrevem a teoria sintética: genética, mutação e recombinação, com a seleção natural orientando. A II é falsa, porque a seleção natural faz parte da teoria."
+  },
+  "biologia-evolucao-7": {
+   "gabarito": "E",
+   "origem": "resolução do Claude, aprovada em 01/01/2027",
+   "certeza": "alta",
+   "motivo": "Mutação gera variabilidade (II), e pouca variabilidade aumenta o risco de extinção (III). A I é falsa: reprodução assexuada produz indivíduos quase idênticos."
+  },
+  "biologia-evolucao-8": {
+   "gabarito": "E",
+   "origem": "resolução do Claude, aprovada em 01/01/2027",
+   "certeza": "alta",
+   "motivo": "O teorema supõe população muito grande e cruzamentos ao acaso. A C fala em cruzamentos seletivos e seleção natural, que quebram o equilíbrio."
+  },
+  "biologia-evolucao-9": {
+   "gabarito": "B",
+   "origem": "resolução do Claude, aprovada em 01/01/2027",
+   "certeza": "alta",
+   "motivo": "p = 0,40 e q = 0,60. Com a característica dominante: 1 − q² = 1 − 0,36 = 0,64. 0,64 × 9000 = 5760."
+  },
+  "biologia-evolucao-10": {
+   "gabarito": "A",
+   "origem": "resolução do Claude, aprovada em 01/01/2027",
+   "certeza": "alta",
+   "motivo": "É o próprio enunciado do princípio: sem fatores evolutivos, as frequências gênicas ficam constantes."
+  },
+  "biologia-evolucao-11": {
+   "gabarito": "A",
+   "origem": "resolução do Claude, aprovada em 01/01/2027",
+   "certeza": "alta",
+   "motivo": "Pede a que não é premissa. A população precisa ser muito grande, porque em população pequena o acaso (deriva genética) muda as frequências."
+  },
+  "biologia-evolucao-12": {
+   "gabarito": "B",
+   "origem": "gabarito publicado (site Projeto Agatha), não oficial; aprovada em 01/01/2027",
+   "certeza": "alta",
+   "motivo": "q² = 900 ÷ 10.000 = 0,09, então q = 0,3 e p = 0,7. Homozigotos RR: p² = 0,49, ou 4.900 pessoas."
+  },
+  "biologia-evolucao-13": {
+   "gabarito": "B",
+   "origem": "gabarito publicado (site Projeto Agatha), não oficial; aprovada em 01/01/2027",
+   "certeza": "alta",
+   "motivo": "q = 0,3 e p = 0,7. Heterozigotos: 2pq = 2 × 0,7 × 0,3 = 0,42, ou 420 indivíduos."
+  },
+  "biologia-evolucao-14": {
+   "gabarito": "A",
+   "origem": "gabarito publicado (site professor.bio.br), não oficial; aprovada em 01/01/2027",
+   "certeza": "alta",
+   "motivo": "AA = 0,5² = 25%; Aa = 2 × 0,5 × 0,5 = 50%; aa = 25%. O gráfico mostra os mesmos valores no ponto 0,5."
+  },
+  "biologia-evolucao-15": {
+   "gabarito": "D",
+   "origem": "resolução do Claude, aprovada em 01/01/2027",
+   "certeza": "alta",
+   "motivo": "Frequência de i = 1 − 0,3 − 0,4 = 0,3. Grupo O é ii: 0,3² = 0,09."
+  },
+  "biologia-evolucao-16": {
+   "gabarito": "C",
+   "origem": "resolução do Claude, aprovada em 01/01/2027",
+   "certeza": "alta",
+   "motivo": "IAi = 2 × 0,3 × 0,6 = 0,36. Os outros da lista: IBi 0,12; IAIA 0,09; IAIB 0,06; IBIB 0,01.",
+   "observacao": "o genótipo ii também vale 0,6² = 0,36, empatado com IAi. Como ii não está nas alternativas, a C continua certa, mas o enunciado deveria dizer \"entre os genótipos abaixo\"."
+  },
+  "biologia-evolucao-17": {
+   "resposta": "Soma 58 (02 + 08 + 16 + 32).\nFrequência de A: geração 1, 0,20; geração 2, 0,50; geração 3, 0,75. Por isso a 01 e a 04 estão com os valores invertidos.\nMariposas escuras: 36%, 75% e 93,75%.",
+   "origem": "gabarito publicado (lista do Projeto Medicina), não oficial; aprovada em 01/01/2027",
+   "certeza": "alta"
+  },
+  "biologia-evolucao-18": {
+   "gabarito": "A",
+   "origem": "gabarito publicado (site professor.bio.br), não oficial; aprovada em 01/01/2027",
+   "certeza": "alta",
+   "motivo": "Os grilos verdes aumentam, o que indica ambiente mais verde, onde eles ficam camuflados. C erra, porque o ambiente não provoca a mutação. Em D, o que mudou foi a sobrevivência, e não o potencial de reprodução."
+  },
+  "biologia-evolucao-19": {
+   "gabarito": "B",
+   "origem": "resolução do Claude, aprovada em 01/01/2027",
+   "certeza": "alta",
+   "motivo": "I e III estão certas. II: a mutação é ao acaso, e a seleção só atua depois. IV: característica adquirida não é herdada."
+  },
+  "biologia-evolucao-20": {
+   "gabarito": "A",
+   "origem": "resolução do Claude, aprovada em 01/01/2027",
+   "certeza": "alta",
+   "motivo": "Mutação, seleção natural, recombinação e migração são processos que mudam as frequências dos genes. Adaptação e especiação são resultados da evolução, o que elimina III, IV e V."
+  },
+  "biologia-evolucao-21": {
+   "gabarito": "A",
+   "origem": "resolução do Claude, aprovada em 01/01/2027",
+   "certeza": "alta",
+   "motivo": "Só a mutação altera diretamente o DNA e cria um alelo novo. As outras opções mudam a frequência de alelos que já existem."
+  },
+  "biologia-evolucao-22": {
+   "gabarito": "B",
+   "origem": "resolução do Claude, aprovada em 01/01/2027",
+   "certeza": "alta",
+   "motivo": "A pergunta é sobre a origem das variantes dos genes, e alelos novos surgem por mutação. A recombinação só combina alelos que já existem."
+  },
+  "biologia-evolucao-23": {
+   "gabarito": "D",
+   "origem": "resolução do Claude, aprovada em 01/01/2027",
+   "certeza": "alta",
+   "motivo": "I, II e III estão certas. A IV é a herança de caracteres adquiridos, ideia associada a Lamarck.",
+   "observacao": "o enunciado diz \"graças a esses estudos\", mas Darwin não conhecia mutações genéticas; a III vem da teoria sintética. A resposta não muda."
+  },
+  "biologia-evolucao-24": {
+   "gabarito": "C",
+   "origem": "gabarito publicado (site Projeto Agatha), não oficial; aprovada em 01/01/2027",
+   "certeza": "alta",
+   "motivo": "A mutação gera a variabilidade, a recombinação amplia e a seleção natural orienta para a adaptação."
+  },
+  "biologia-evolucao-25": {
+   "gabarito": "C",
+   "origem": "gabarito publicado (site Projeto Agatha), não oficial; aprovada em 01/01/2027",
+   "certeza": "alta",
+   "motivo": "Pede a incorreta. O antibiótico não provoca a resistência: ele seleciona as bactérias que já eram resistentes."
+  },
+  "biologia-evolucao-26": {
+   "gabarito": "B",
+   "origem": "resolução do Claude, aprovada em 01/01/2027",
+   "certeza": "alta",
+   "motivo": "No crossing-over, cromátides de cromossomos homólogos trocam trechos com alelos dos mesmos genes. Entre cromátides irmãs a troca não geraria variabilidade, porque elas são cópias."
+  },
+  "biologia-evolucao-28": {
+   "gabarito": "E",
+   "origem": "gabarito publicado (Elite Pré-Vestibular, prova da UNESP 2019), não oficial; aprovada em 01/01/2027",
+   "certeza": "alta",
+   "motivo": "Cis: AB/ab. Com 8 unidades de recombinação, os gametas são AB 46%, ab 46%, Ab 4% e aB 4%. A mãe só dá AB. Os filhos AABb (4%) e AaBB (4%) somam 8%, a menor chance."
+  },
+  "biologia-evolucao-29": {
+   "gabarito": "C",
+   "origem": "resolução do Claude, aprovada em 01/01/2027",
+   "certeza": "alta",
+   "motivo": "Recombinantes: 26% (13% Ab e 13% aB). Parentais: 74% (37% AB e 37% ab). O outro genitor só dá ab, então ab//ab = 37%."
+  },
+  "biologia-evolucao-30": {
+   "gabarito": "E",
+   "origem": "gabarito publicado (site aio), não oficial; aprovada em 01/01/2027",
+   "certeza": "média",
+   "motivo": "Trans: Ab/aB. O gameta AB é recombinante, e os recombinantes somam 28%, divididos entre AB e ab: 14% cada.",
+   "observacao": "o enunciado fala de um macho de Drosophila, e nos machos dessa espécie normalmente não há crossing-over. Na prática ele não formaria gametas AB, e nenhuma alternativa serve. Para usar com alunos, convém trocar \"macho\" por \"fêmea\" e \"espermatozoides\" por \"óvulos\"; a resposta continua E."
+  },
+  "biologia-evolucao-31": {
+   "gabarito": "C",
+   "origem": "resolução do Claude, aprovada em 01/01/2027",
+   "certeza": "alta",
+   "motivo": "Na heterostilia, pistilo e estames têm alturas diferentes. A e B estão trocadas: hercogamia é barreira física e autoincompatibilidade é fisiológica. D e E também: na protandria o androceu amadurece primeiro, e na protoginia, o gineceu."
+  },
+  "biologia-evolucao-33": {
+   "gabarito": "B",
+   "origem": "resolução do Claude, aprovada em 01/01/2027",
+   "certeza": "alta",
+   "motivo": "A reprodução sexuada mistura genes e gera descendentes diferentes, com mais chance de algum resistir ao estresse. Ela exige gametas, gasta mais energia e costuma ser mais lenta."
+  },
+  "biologia-evolucao-34": {
+   "gabarito": "B",
+   "origem": "resolução do Claude, aprovada em 01/01/2027",
+   "certeza": "alta",
+   "motivo": "Dos três sistemas citados, o da bactéria não tem gametas nem fecundação. O que há em comum é a troca de material genético, que aumenta a variabilidade."
+  },
+  "biologia-evolucao-35": {
+   "gabarito": "B",
+   "origem": "resolução do Claude, aprovada em 01/01/2027",
+   "certeza": "alta",
+   "motivo": "Na cana industrial interessa manter a variedade adaptada, e mudas clonadas fazem isso (II). Na agricultura de subsistência e na recuperação de áreas, a variabilidade é vantagem."
+  },
+  "biologia-evolucao-36": {
+   "gabarito": "C",
+   "origem": "resolução do Claude, aprovada em 01/01/2027",
+   "certeza": "alta",
+   "motivo": "I e III estão certas. II contradiz a I. IV: a recombinação por meiose e fecundação é da reprodução sexuada. V: mutação é mudança no DNA, não resultado da segregação."
+  },
+  "biologia-evolucao-37": {
+   "gabarito": "A",
+   "origem": "gabarito publicado (site aio), não oficial; aprovada em 01/01/2027",
+   "certeza": "alta",
+   "motivo": "Os zangões são haploides e só têm o alelo cinza-escuro, que passam a todas as filhas. Como ele domina o marrom, as fêmeas são amarelas ou cinza, nunca marrons.",
+   "observacao": "o enunciado fala em \"3 genes com segregação independente\", mas são 3 alelos de um mesmo gene. A resposta não muda."
+  },
+  "biologia-evolucao-40": {
+   "gabarito": "B",
+   "origem": "resolução do Claude, aprovada em 01/01/2027",
+   "certeza": "alta",
+   "motivo": "Os primeiros eucariotos eram unicelulares. Na figura, os fósseis de eucariotos aparecem por volta das 16 horas, e os de multicelulares só depois das 20."
+  },
+  "biologia-evolucao-41": {
+   "gabarito": "D",
+   "origem": "resolução do Claude, aprovada em 01/01/2027",
+   "certeza": "alta",
+   "motivo": "Peixe, ave, mamífero e réptil chegaram à mesma forma de modo independente, pela mesma pressão do ambiente: convergência."
+  },
+  "biologia-evolucao-42": {
+   "gabarito": "D",
+   "origem": "resolução do Claude, aprovada em 01/01/2027",
+   "certeza": "alta",
+   "motivo": "Ossos com a mesma origem e formas diferentes são homólogos, e quem molda a forma ao longo das gerações é a seleção natural."
+  },
+  "biologia-evolucao-44": {
+   "gabarito": "D",
+   "origem": "gabarito publicado (site aio), não oficial; aprovada em 01/01/2027",
+   "certeza": "média",
+   "motivo": "II e III estão certas. I inverte mutação e recombinação. IV: órgãos vestigiais são evidência evolutiva. Só a D fica sem a I e sem a IV.",
+   "observacao": "a V está errada pelo conhecimento atual: o neandertal não é ancestral direto do Homo sapiens, e sim uma linhagem próxima que conviveu e cruzou com ele. A resposta D só sai por eliminação. Para usar com alunos, convém reescrever a V."
+  },
+  "biologia-evolucao-45": {
+   "gabarito": "C",
+   "origem": "resolução do Claude, aprovada em 01/01/2027",
+   "certeza": "alta",
+   "motivo": "F, F, V, V, F. Lamarck não conhecia genes (1ª). A Lei da Segregação trata de hereditariedade, não de evolução (2ª). Mendel não criou a geração espontânea (5ª)."
+  },
+  "biologia-evolucao-46": {
+   "gabarito": "E",
+   "origem": "gabarito publicado (site aio), não oficial; aprovada em 01/01/2027",
+   "certeza": "média",
+   "motivo": "I, II e III estão certas. A IV é falsa porque lista os fatores da teoria sintética e deixa de fora a seleção natural.",
+   "observacao": "a IV só é falsa por essa omissão. Um aluno pode considerar as quatro certas, e não há alternativa para isso."
+  },
+  "biologia-evolucao-47": {
+   "gabarito": "C",
+   "origem": "resolução do Claude, aprovada em 01/01/2027",
+   "certeza": "alta",
+   "motivo": "Degenerado quer dizer redundante: vários códons podem indicar o mesmo aminoácido. A diz o contrário. A D é verdadeira (códons de parada), mas não é o motivo do nome."
+  },
+  "biologia-evolucao-49": {
+   "resposta": "a) Ananas comosus (gênero com maiúscula).\nb) Emerita brasiliensis (epíteto com minúscula).\nc) Panthera onca.\nd) Manihot esculenta.\ne) Apis mellifera (epíteto com minúscula e dois \"l\").\nTodos em itálico ou sublinhados. Em c e d, o único erro é a falta desse destaque.",
+   "origem": "resolução do Claude, aprovada em 01/01/2027",
+   "certeza": "alta"
+  },
+  "materia-massa-volume-1": {
+   "resposta": "Usar uma balança. 1) Pesar um recipiente vazio e anotar, ou zerar a balança com ele (tara). 2) Colocar a areia e anotar a massa. 3) Repetir com o sal, no mesmo recipiente limpo. 4) Comparar os valores: o maior indica a amostra de maior massa. O tamanho do monte não serve, porque os materiais têm densidades diferentes.",
+   "origem": "resolução do Claude, aprovada em 01/01/2027",
+   "certeza": "alta"
+  },
+  "materia-massa-volume-3": {
+   "resposta": "Massa é a quantidade de matéria do corpo, medida em quilogramas, e não muda de lugar para lugar. Peso é a força com que a gravidade atrai esse corpo, medida em newtons. Relação: P = m × g. Na Lua, a massa é a mesma e o peso é menor.",
+   "origem": "resolução do Claude, aprovada em 01/01/2027",
+   "certeza": "alta"
+  },
+  "materia-massa-volume-4": {
+   "resposta": "O maior. Como o material é o mesmo, a densidade é igual, e a massa cresce junto com o volume (m = d × V). Com o dobro do volume, há o dobro de matéria e o dobro da massa.",
+   "origem": "resolução do Claude, aprovada em 01/01/2027",
+   "certeza": "alta",
+   "observacao": "\"dobro do tamanho\" é ambíguo. Se for o dobro do volume, a massa dobra; se cada dimensão dobrar, o volume e a massa ficam 8 vezes maiores. Convém escrever \"o dobro do volume\"."
+  },
+  "materia-massa-volume-5": {
+   "gabarito": "A",
+   "origem": "resolução do Claude, aprovada em 01/01/2027",
+   "certeza": "alta",
+   "motivo": "A 100 °C, ao nível do mar, a água ferve e passa de líquido a vapor."
+  },
+  "materia-massa-volume-6": {
+   "gabarito": "C",
+   "origem": "resolução do Claude, aprovada em 01/01/2027",
+   "certeza": "alta",
+   "motivo": "Densidade = massa ÷ volume. A descreve massa, B descreve peso, D descreve volume e E fala de energia térmica."
+  },
+  "materia-massa-volume-7": {
+   "gabarito": "A",
+   "origem": "resolução do Claude, aprovada em 01/01/2027",
+   "certeza": "alta",
+   "motivo": "Íon se forma por perda ou ganho de elétrons. Mudar os prótons mudaria o elemento; mudar os nêutrons daria um isótopo."
+  },
+  "materia-massa-volume-11": {
+   "gabarito": "C",
+   "origem": "resolução do Claude, aprovada em 01/01/2027",
+   "certeza": "média",
+   "motivo": "O número de prótons é o número atômico, que identifica o elemento.",
+   "observacao": "a A também é defensável, porque os prótons dão a carga positiva do núcleo. A carga do átomo, porém, depende de prótons e elétrons. Convém trocar a pergunta por \"O que o número de prótons determina?\"."
+  },
+  "materia-massa-volume-12": {
+   "gabarito": "C",
+   "origem": "resolução do Claude, aprovada em 01/01/2027",
+   "certeza": "alta",
+   "motivo": "Líquido para sólido é solidificação. Fusão é o caminho inverso."
+  },
+  "materia-massa-volume-13": {
+   "gabarito": "D",
+   "origem": "resolução do Claude, aprovada em 01/01/2027",
+   "certeza": "alta",
+   "motivo": "A passagem direta entre gás e sólido é a sublimação.",
+   "observacao": "muitos livros usam \"deposição\" ou \"ressublimação\" para gás que vira sólido, e \"sublimação\" só para sólido que vira gás. Entre as opções, a D é a única possível."
+  },
+  "materia-massa-volume-16": {
+   "resposta": "Medir os dois na mesma balança, zerada antes de cada medida. Repetir cerca de três vezes e comparar. Valores iguais, dentro da precisão da balança, apoiam a hipótese; valores diferentes a rejeitam. Com balança de dois pratos, basta pôr um objeto em cada lado e ver se ela equilibra.",
+   "origem": "resolução do Claude, aprovada em 01/01/2027",
+   "certeza": "alta"
+  },
+  "materia-massa-volume-17": {
+   "resposta": "Volume = comprimento × largura × altura = 10 × 5 × 3 = 150 cm³.",
+   "origem": "resolução do Claude, aprovada em 01/01/2027",
+   "certeza": "alta"
+  },
+  "materia-massa-volume-18": {
+   "resposta": "2.000 mL. Cada litro tem 1.000 mL, então 2 × 1.000 = 2.000.",
+   "origem": "resolução do Claude, aprovada em 01/01/2027",
+   "certeza": "alta"
+  },
+  "materia-massa-volume-20": {
+   "resposta": "125 m³. No cubo as três medidas são iguais: 5 × 5 × 5 = 125.",
+   "origem": "resolução do Claude, aprovada em 01/01/2027",
+   "certeza": "alta"
+  }
+ }
+}
