@@ -1,0 +1,235 @@
+#!/usr/bin/env python3
+"""ENEM 2009, aplicação regular, 1º dia (caderno 1, azul): fichas das questões 61 a 70 (Ciências Humanas).
+Modelo de Humanas do lote 5 (tópicos com topico("CH", ...)); 2009 não tem habilidade do INEP no banco."""
+from base import cl, mc, salvar
+from r2009reg_D1_comum import FIL, GEO, HIS, PROVA, SOC, fontes, prof, recs, recsp, registrar, topico
+
+# Endereços tirados do índice da prova no Descomplica (aberto por curl em 01/01/2027) e páginas abertas uma a uma: a
+# frase "A resposta correta da questão N ... é a alternativa X" confere com o gabarito do banco nas 10 questões.
+for _k, _f in (("61", "o-autor-da-constituicao-de-1937-francisco-campos-afirma-no-seu-livro-o-estado-nacional-que-o-e/"),
+               ("62", "partir-de-1942-e-estendendo-se-ate-o-final-estado-novo-o-ministro-trabalho-industria-e-c/"),
+               ("63", "no-final-seculo-xvi-na-bahia-guiomar-de-oliveira-denunciou-antonia-nobrega-inquisicao/"),
+               ("64", "a-formacao-dos-estados-foi-certamente-distinta-na-europa-na-america-latina-na-africa-e-na-asia/"),
+               ("65", "no-tempo-da-independencia-brasil-circulavam-nas-classes-populares-recife-trovas-que-faziam/"),
+               ("66", "colhe-o-brasil-apos-esforco-continuo-dilatado-no-tempo-o-que-plantou-no-esforco-da-construcao/"),
+               ("67", "a-prosperidade-induzida-pela-emergencia-das-maquinas-de-tear-escondia-uma-acentuada-perda/"),
+               ("68", "ate-o-seculo-xvii-as-paisagens-rurais-eram-marcadas-por-atividades-rudimentares-e-de-baixa/"),
+               ("69", "como-se-assistisse-demonstracao-de-um-espetaculo-magico-ia-revendo-aquele-ambiente-tao-cara/"),
+               ("70", "o-suico-thomas-davatz-chegou-a-sao-paulo-em-1855-para-trabalhar-como-colono-na-fazenda-de-cafe/")):
+    registrar(_k, _f)
+
+# Conteúdos de Ciências Humanas (exatamente como em data/enem/taxonomia.json)
+CHIS = "História: períodos e historiografia (complemento)"
+PROD = "Características e transformações das estruturas produtivas"
+DIV = "Diversidade cultural, conflitos e vida em sociedade"
+ORG = "Formas de organização social, movimentos sociais, pensamento político e ação do Estado"
+NAT = "Os domínios naturais e a relação do ser humano com o ambiente"
+FILO = "Filosofia: períodos e temas (complemento)"
+SOCIO = "Sociologia: conceitos e temas (complemento)"
+
+# Fontes das atualidades com data, número ou nome de lei ou programa (vistas em resultado de busca, 01/01/2027)
+F_VOZ = "https://www12.senado.leg.br/radio/1/noticia/2025/07/22/a-voz-do-brasil-completa-90-anos"
+F_INTOL = "https://www12.senado.leg.br/radio/1/noticia/2021/01/20/dia-nacional-de-combate-a-intolerancia-religiosa-e-celebrado-no-dia-21-de-janeiro"
+F_SUDAO = "https://pt.globalvoices.org/?p=16666"
+F_G20 = "https://www.gov.br/g20/en/about-the-g20/summit-rio-2024"
+
+
+def TH(prefixo):
+    return topico("CH", prefixo)
+
+
+F = {
+    "61": mc(
+        "Francisco Campos, autor da Constituição de 1937, afirma no livro *O Estado Nacional* que o eleitor seria apático, que a democracia de partidos levaria à desordem, que a independência do Judiciário acabaria em injustiça e ineficiência, e que só o Poder Executivo, centralizado em Getúlio Vargas, daria racionalidade imparcial ao Estado, pois Vargas teria uma intuição providencial do bem e da verdade e seria um gênio político.\n\nA pergunta: segundo as ideias de Francisco Campos, o que é correto afirmar?",
+        "Francisco Campos justifica o **Estado Novo** (1937-1945): desqualifica eleitores, partidos e Judiciário e concentra a confiança no chefe do Executivo. Vargas aparece como alguém com \"intuição do bem e da verdade\" e \"gênio político\", ou seja, **capaz de exercer o poder de modo inteligente e correto**. Resposta **E**.",
+        {"A": "O texto diz que o eleitor seria apático e que partidos e Judiciário levariam à desordem e à ineficiência, mas não os chama de mal-intencionados.",
+         "B": "Campos não apresenta o governo Vargas como mal necessário nem como transitório: ele o exalta.",
+         "C": "Campos critica a democracia de partidos, que levaria à desordem; não espera que Vargas a implante.",
+         "D": "A Constituição de 1937 instituiu um regime autoritário; o texto não fala em preparar uma democracia liberal."},
+        "Que qualidades o texto atribui a Vargas?",
+        recs("61"),
+        [cl(HIS, CHIS, TH("Era Vargas"), "Estado Novo e a Constituição de 1937"),
+         cl(FIL, FILO, TH("Filosofia política"), "Justificativas do autoritarismo")],
+        prof("61",
+             "identificar a exaltação do chefe do Executivo no pensamento autoritário de Francisco Campos.",
+             "o texto termina com elogios explícitos a Vargas, o que leva direto à alternativa E.",
+             "A usa a crítica de Campos a eleitores, partidos e juízes, mas com um julgamento (\"mal-intencionados\") que o texto não faz."),
+        "Peça que os alunos comparem o trecho de Francisco Campos com a ideia de separação dos Poderes, de Montesquieu, e discutam o que muda quando um só Poder concentra as decisões.",
+        "A independência entre os Poderes continua no centro do debate político, por exemplo nas discussões sobre os limites da atuação do Judiciário e do Executivo.",
+        recsp("61"),
+        fontes("61")),
+    "62": mc(
+        "De 1942 até o fim do Estado Novo, o ministro do Trabalho, Indústria e Comércio de Getúlio Vargas falava toda semana, por dez minutos, aos ouvintes da Rádio Nacional no programa \"Hora do Brasil\". O objetivo declarado era esclarecer os trabalhadores sobre as novas leis de proteção ao trabalho.\n\nA pergunta: para que os programas \"Hora do Brasil\" contribuíram?",
+        "O governo usava o rádio para apresentar as leis trabalhistas como **presentes de Vargas** aos trabalhadores, e não como conquistas das lutas operárias. Assim, a propaganda ajudou a **consolidar a imagem de Vargas como protetor das massas**, o \"pai dos pobres\". Resposta **D**.",
+        {"A": "A propaganda fazia o contrário: apresentava os direitos como concessão do governo, e não como fruto das lutas sindicais.",
+         "B": "O programa buscava a adesão ao governo, e não a autonomia dos grupos sociais.",
+         "C": "O Estado Novo reprimia as greves e controlava os sindicatos; o programa não estimulava movimentos grevistas.",
+         "E": "O programa não tinha o objetivo de criar grupos de discussão política; falava aos trabalhadores de modo unilateral, a partir do governo."},
+        "Quem aparecia como responsável pelos direitos trabalhistas nesse programa: os trabalhadores ou o governo?",
+        recs("62"),
+        [cl(HIS, CHIS, TH("Era Vargas"), "Propaganda e trabalhismo no Estado Novo"),
+         cl(SOC, SOCIO, TH("Indústria cultural"), "O rádio como instrumento de propaganda política")],
+        prof("62",
+             "relacionar o programa de rádio do governo à construção da imagem de Vargas como protetor dos trabalhadores.",
+             "o texto mostra que o programa era do próprio governo, o que descarta as alternativas que falam em autonomia e greves.",
+             "A pode atrair quem conhece as lutas operárias anteriores a 1930 e não percebe que a propaganda oficial as apagava."),
+        "Ouça com a turma um trecho de um programa de rádio da Era Vargas (há gravações em acervos públicos) e analise como o governo se apresenta.",
+        "Herdeiro da \"Hora do Brasil\", o programa *A Voz do Brasil* completou 90 anos em 2025 e continua sendo transmitido pelas rádios do país.",
+        recsp("62"),
+        fontes("62") + (F_VOZ,)),
+    "63": mc(
+        "No fim do século XVI, na Bahia, Guiomar de Oliveira denunciou Antônia Nóbrega à Inquisição. Segundo o depoimento, Antônia lhe dava pós, entre eles pó de osso de defunto, que Guiomar deu ao marido no vinho para que ele fosse seu amigo e os dois fossem bem casados; Antônia teria ensinado que eram coisas diabólicas, ensinadas pelos diabos.\n\nA pergunta: do ponto de vista da Inquisição, o que é correto afirmar?",
+        "Para a Igreja, o **casamento** era um **sacramento**, e só ela podia orientar a vida conjugal. Recorrer a feitiços para manter o marido era buscar um poder fora da Igreja (e, no próprio depoimento, ligado ao diabo). Para a Inquisição, os cristãos deviam preservar o casamento **recorrendo apenas aos ensinamentos da Igreja**. Resposta **E**.",
+        {"A": "A Inquisição condenava as práticas por serem heréticas e ligadas ao diabo, e não por enganarem o enfeitiçado.",
+         "B": "A Igreja via o diabo como inimigo, mas não como concorrente à altura de sua autoridade; e a Inquisição tinha várias penas além da fogueira, que nem era a mais comum.",
+         "C": "A preocupação da Inquisição era religiosa, e não de saúde pública.",
+         "D": "\"Tendências feministas\" é um conceito dos séculos XIX e XX: atribuí-lo à Bahia do século XVI é anacrônico."},
+        "O objetivo do feitiço era manter o casamento. Para a Igreja, quem devia cuidar do casamento?",
+        recs("63"),
+        [cl(HIS, CHIS, TH("Brasil Colônia"), "A Inquisição e as práticas mágicas na colônia"),
+         cl(HIS, DIV, TH("Cultura Material"), "Religiosidade popular e controle da Igreja sobre o casamento")],
+        prof("63",
+             "compreender a lógica da Inquisição, que via nas práticas mágicas uma ameaça ao monopólio da Igreja sobre a vida religiosa, incluindo o casamento.",
+             "o trecho deixa claro que o feitiço tinha um fim conjugal (\"serem bem-casados\").",
+             "as alternativas A e C explicam a condenação por motivos práticos, e D por uma ideia anacrônica; B soa plausível pela imagem da fogueira, e o aluno precisa identificar o foco no casamento."),
+        "Use o caso de Guiomar e Antônia para mostrar como processos da Inquisição servem hoje de fonte sobre o cotidiano da colônia, e discuta os cuidados ao ler um depoimento feito diante de um tribunal.",
+        "No Brasil, o Dia Nacional de Combate à Intolerância Religiosa, 21 de janeiro, foi criado pela Lei 11.635, de 2007.",
+        recsp("63"),
+        fontes("63") + (F_INTOL,)),
+    "64": mc(
+        "Texto de Samuel Pinheiro Guimarães sobre a formação dos Estados. Na América Latina, as instituições locais foram eliminadas (México, Peru) ou eram frágeis (Brasil), e os Estados atuais resultam da evolução das instituições europeias transplantadas pelas metrópoles. Na África, as fronteiras coloniais foram traçadas de forma arbitrária, separando etnias, idiomas e tradições, o que gerou conflitos depois da descolonização. Na Ásia, a colonização foi mais indireta e se sobrepôs a sistemas políticos sofisticados, cujo espírito ainda sobrevive.\n\nA pergunta: que opção está correta sobre a formação socioeconômica desses continentes?",
+        "Apesar das diferenças entre América Latina, África e Ásia, o texto mostra que a divisão principal é entre quem **colonizou** (a **Europa**) e quem **foi colonizado** (os demais continentes). Em todos os casos, a formação dos Estados foi marcada pela ação das metrópoles europeias. Resposta **B**.",
+        {"A": "O Brasil tinha muitos recursos naturais explorados pela metrópole, como o pau-brasil, o açúcar e o ouro, e a independência teve conflitos, inclusive de caráter racial.",
+         "C": "O texto diz que as instituições da América Latina eram frágeis (Brasil) ou foram eliminadas; só na Ásia fala de sistemas mais sofisticados.",
+         "D": "O texto diz que as instituições foram eliminadas no México e no Peru; no Brasil, eram frágeis.",
+         "E": "O texto diz que o espírito das formas anteriores sobreviveu na Ásia, e não no Brasil."},
+        "O texto fala de três continentes colonizados. Qual é o outro lado dessa história?",
+        recs("64"),
+        [cl(HIS, DIV, TH("A Conquista da América"), "Colonização e formação dos Estados"),
+         cl(GEO, ORG, TH("Geopolítica e conflitos"), "Fronteiras coloniais na África e conflitos pós-independência")],
+        prof("64",
+             "comparar a formação dos Estados na América Latina, na África e na Ásia e reconhecer o papel comum da colonização europeia.",
+             "as alternativas C, D e E trocam informações do texto e podem ser descartadas com uma releitura atenta.",
+             "B é uma generalização, e o aluno precisa perceber que ela resume a ideia central do texto; A exige conhecimento da história do Brasil."),
+        "Mostre um mapa político da África e peça que os alunos identifiquem fronteiras em linha reta e discutam por que elas foram traçadas assim.",
+        "O Sudão do Sul, que se separou do Sudão em 2011 depois de décadas de guerra civil, tornou-se o país mais jovem da África.",
+        recsp("64"),
+        fontes("64") + (F_SUDAO,)),
+    "65": mc(
+        "Na época da independência do Brasil, circulavam entre as classes populares do Recife trovas que faziam alusão à revolta escrava do Haiti: \"Marinheiros e caiados / Todos devem se acabar, / Porque só pardos e pretos / O país hão de habitar.\"\n\nA pergunta: de que maneira o período da independência registra conflitos raciais, segundo a trova?",
+        "A revolução do **Haiti** (1791-1804) foi feita por escravizados, que tomaram o poder e fundaram um país independente. As notícias dessa revolta chegavam ao Brasil e circulavam entre **escravizados e mestiços pobres**, como mostra a trova do Recife, que fala em um país só de \"pardos e pretos\". Esses rumores alimentavam o **desejo de mudança** e o medo das elites. Resposta **A**.",
+        {"B": "A rejeição aos portugueses existiu, mas a trova fala de uma divisão racial (\"caiados\" contra \"pardos e pretos\"); além disso, a Noite das Garrafadas foi em 1831, no Rio de Janeiro, depois da independência.",
+         "C": "A trova expressa oposição aos brancos, e não apoio à monarquia.",
+         "D": "\"Marinheiros\" era um apelido para os portugueses; a trova não fala de trabalhadores dos portos contra marinheiros.",
+         "E": "A trova não fala de expulsão de líderes negros; a alternativa afirma um fato que o texto não traz."},
+        "A trova cita a revolta do Haiti. Quem fez essa revolta, e por que a notícia interessava aos pobres do Recife?",
+        recs("65"),
+        [cl(HIS, ORG, TH("As lutas pela conquista da independência"), "Tensões raciais na independência do Brasil"),
+         cl(HIS, DIV, TH("História cultural dos povos africanos"), "A Revolução do Haiti e sua repercussão")],
+        prof("65",
+             "relacionar a trova popular do Recife à repercussão da Revolução do Haiti entre escravizados e mestiços pobres.",
+             "a trova cita expressamente pardos e pretos e o texto diz que ela aludia ao Haiti.",
+             "exige saber que \"marinheiros\" e \"caiados\" eram formas de chamar os portugueses e os brancos; B e D usam essas palavras com outros sentidos."),
+        "Leia a trova com a turma, explique os termos \"marinheiros\" e \"caiados\" e discuta por que as elites brasileiras temiam uma \"haitianização\" do país.",
+        "O Haiti, que fez a primeira revolução vitoriosa de escravizados das Américas, vive hoje uma grave crise política e de violência de gangues.",
+        recsp("65"),
+        fontes("65")),
+    "66": mc(
+        "Texto de José Flávio Sombra Saraiva: o Brasil colhe o que plantou num longo esforço de inserção internacional. Os pilares da política externa foram formulados há dois séculos; o país teve visão de longo prazo na transição da hegemonia britânica para a norte-americana, criou conceitos próprios no século XIX, buscou autonomia decisória no século XX e emergiu, de Vargas aos militares, como ator responsável e previsível; a democracia não alterou o pragmatismo externo, mas o aperfeiçoou.\n\nA pergunta: sob o ponto de vista da política externa no século XX, o que se conclui?",
+        "O texto destaca que o Brasil **buscou autonomia decisória** no século XX e agiu de forma **pragmática**, aproveitando as oportunidades de um mundo em que a hegemonia passava da Grã-Bretanha para os Estados Unidos. Isso mostra que o país tem **capacidade decisória própria**, mesmo diante das pressões internacionais. Resposta **E**.",
+        {"A": "O texto não apresenta o Brasil como país periférico; destaca a sua inserção internacional bem-sucedida.",
+         "B": "O texto diz o contrário: o Brasil criou conceitos e teoria própria.",
+         "C": "O texto diz que o país teve \"cálculo de oportunidade\", ou seja, soube aproveitar as brechas do sistema internacional.",
+         "D": "O texto fala de debates entre as elites, e não de consultas aos diversos setores da população."},
+        "Procure no texto a expressão sobre o que o Brasil buscou no século XX.",
+        recs("66"),
+        [cl(GEO, ORG, TH("Conflitos político-culturais pós-Guerra Fria"), "Política externa brasileira e inserção internacional"),
+         cl(HIS, CHIS, TH("Brasil República"), "Política externa do Império e da República")],
+        prof("66",
+             "interpretar um texto sobre a política externa brasileira e reconhecer a busca de autonomia decisória.",
+             "o texto tem tom positivo, o que elimina as alternativas A, B e C, todas negativas.",
+             "D mistura uma informação do texto (os debates das elites) com outra que ele não traz (as consultas à população)."),
+        "Peça que os alunos pesquisem uma decisão da política externa brasileira (por exemplo, a entrada na Segunda Guerra ou a participação em missões de paz da ONU) e discutam se ela mostra autonomia ou alinhamento.",
+        "Em novembro de 2024, o Brasil sediou no Rio de Janeiro a cúpula de líderes do G20, grupo que reúne as maiores economias do mundo.",
+        recsp("66"),
+        fontes("66") + (F_G20,)),
+    "67": mc(
+        "Trecho do historiador E. P. Thompson sobre a Revolução Industrial na Inglaterra: a prosperidade trazida pelas máquinas de tear escondia uma perda de prestígio. Artesãos e tecelões temporários passaram a ser chamados genericamente de tecelões de teares manuais; os velhos artesãos ficaram lado a lado com novos imigrantes, e pequenos fazendeiros-tecelões abandonaram suas propriedades para se dedicar só à tecelagem. Dependentes dos teares mecanizados ou dos fornecedores de matéria-prima, os tecelões tiveram sucessivas reduções de renda.\n\nA pergunta: por que a forma de trabalhar se alterou com a mudança tecnológica da Revolução Industrial?",
+        "O texto cita os **\"pequenos fazendeiros-tecelões\"**: antes, muitos trabalhadores **combinavam a tecelagem com o cultivo da terra**, o que lhes garantia parte da subsistência. Com a mecanização, eles abandonaram as propriedades para viver só de tecer e ficaram dependentes dos teares mecanizados e dos fornecedores, com rendas cada vez menores. Resposta **D**.",
+        {"A": "O tear já existia muito antes da Revolução Industrial; a mudança foi a mecanização.",
+         "B": "O texto diz que os artesãos perderam prestígio e foram igualados aos novos imigrantes, e não que os mais hábeis prevaleceram.",
+         "C": "A mecanização reduziu a necessidade de habilidade do trabalhador, em vez de exigir treinamento especializado.",
+         "E": "O texto não fala de trabalhadores não especializados tomando o lugar dos artesãos nas fábricas; fala dos tecelões manuais que ficaram dependentes das máquinas."},
+        "O texto fala de \"pequenos fazendeiros-tecelões\". O que esses trabalhadores faziam antes, além de tecer?",
+        recs("67"),
+        [cl(HIS, PROD, TH("Revolução Industrial"), "Mecanização e transformação do trabalho dos tecelões"),
+         cl(SOC, SOCIO, TH("Trabalho e sociedade"), "Perda de autonomia do artesão")],
+        prof("67",
+             "identificar no texto de Thompson a mudança na vida dos tecelões, que antes combinavam tecelagem e agricultura.",
+             "a expressão \"fazendeiros-tecelões\" está no texto e indica a combinação das duas atividades.",
+             "a pergunta pede o porquê da mudança, e a resposta descreve o período anterior, o que exige releitura; A e C parecem respostas gerais sobre a Revolução Industrial."),
+        "Peça que os alunos comparem a situação dos tecelões do século XIX com a de trabalhadores que hoje dependem de plataformas digitais para ter renda.",
+        "O avanço da automação e da inteligência artificial reacende o debate sobre quais profissões vão mudar ou desaparecer e como proteger os trabalhadores afetados.",
+        recsp("67"),
+        fontes("67")),
+    "68": mc(
+        "Até o século XVII, as paisagens rurais eram marcadas por atividades rudimentares e de baixa produtividade. A partir da Revolução Industrial, e sobretudo com a revolução tecnológica, a agropecuária se desenvolveu continuamente.\n\nA pergunta: que consequências econômicas, sociais e ambientais ligadas entre si aparecem depois da Revolução Industrial?",
+        "A modernização do campo, com máquinas, fertilizantes, irrigação e transporte, e o crescimento das cidades e da indústria aumentaram muito o consumo de água, solo, minérios e energia. Houve **maior demanda por recursos naturais**, entre eles os **recursos energéticos** (combustíveis para máquinas e para a produção de insumos). Resposta **C**.",
+        {"A": "A fome não foi erradicada: ela ainda atinge milhões de pessoas no mundo, mais por problemas de acesso e distribuição do que por falta de produção.",
+         "B": "Aconteceu o contrário: as cidades cresceram e a população se concentrou nas áreas urbanas.",
+         "D": "A agricultura moderna passou a usar mais adubos e corretivos, e não menos.",
+         "E": "A mecanização diminuiu o número de empregos no campo (setor primário), o que levou ao êxodo rural."},
+        "Máquinas agrícolas, adubos e irrigação precisam de quê para funcionar e ser produzidos?",
+        recs("68"),
+        [cl(GEO, PROD, TH("Produção e transformação dos espaços agrários"), "Modernização da agropecuária"),
+         cl(GEO, NAT, TH("Relação homem-natureza"), "Aumento da demanda por recursos naturais e energia")],
+        prof("68",
+             "relacionar a modernização da agropecuária ao aumento da demanda por recursos naturais e energéticos.",
+             "as alternativas erradas trazem afirmações contrárias a fatos conhecidos (fome, urbanização, emprego no campo).",
+             "D e E exigem saber que a modernização aumentou o uso de insumos e reduziu o emprego rural."),
+        "Peça que os alunos listem tudo o que é preciso para produzir um saco de soja hoje (máquinas, combustível, adubo, água) e comparem com a agricultura tradicional.",
+        "A expansão da irrigação no campo aumenta a disputa pela água entre a agricultura, a indústria e o abastecimento das cidades, sobretudo nos períodos de seca.",
+        recsp("68"),
+        fontes("68")),
+    "69": mc(
+        "Trecho do romance *Crônica da casa assassinada*, de Lúcio Cardoso: o narrador revê a casa dos Meneses, família da aristocracia rural de Minas Gerais, com móveis pesados de madeira nobre, cristais, pratas semiempoeiradas, marfins e opalinas, que atestam um \"esplendor esvanecido\"; havia conforto, mas era só \"uma sobrevivência de coisas idas\", e um mal oculto parecia roer esse mundo em desagregação.\n\nA pergunta: que recurso expressivo o romance usa para representar a desagregação histórica, ao descrever a casa dos Meneses?",
+        "A casa é descrita como um **espaço arruinado**: os objetos luxuosos (cristais, pratas, marfins) estão empoeirados e perderam o brilho, e o conforto é apenas \"uma sobrevivência de coisas idas\". A vida na casa repousa sobre a **lembrança de um passado** que está **desaparecendo**. A decadência da casa representa a decadência da aristocracia rural. Resposta **E**.",
+        {"A": "O texto diz que havia conforto na casa; não é um ambiente de pobreza e privação.",
+         "B": "\"Espetáculo mágico\" descreve o olhar do narrador, e não um mundo capaz de recuperar o encantamento.",
+         "C": "O trecho fala dos objetos e da desordem, e não do calor humano dos moradores.",
+         "D": "O texto fala em \"desordem\" e \"relaxamento\", e não em cuidado e asseio na conservação da casa."},
+        "O que o texto diz das pratas e do conforto da casa? Eles são do presente ou de um passado que está acabando?",
+        recs("69"),
+        [cl(HIS, CHIS, TH("Historiografia"), "A literatura como representação da decadência da aristocracia rural"),
+         cl(HIS, DIV, TH("Cultura Material"), "Objetos e casas como testemunhos do passado")],
+        prof("69",
+             "interpretar a descrição da casa dos Meneses como representação literária da decadência da aristocracia rural.",
+             "expressões como \"esplendor esvanecido\" e \"sobrevivência de coisas idas\" apontam para a ruína e o fim de uma época.",
+             "D usa a ideia de passado ilustre que resiste, mas acrescenta um cuidado com a casa que o texto contradiz; B aproveita a expressão \"espetáculo mágico\" do início do trecho."),
+        "Peça que os alunos descrevam um casarão antigo da cidade ou da região e discutam o que os objetos e o estado de conservação dizem sobre quem morou ali.",
+        "Muitos casarões de antigas fazendas de café e do ciclo do ouro estão abandonados, enquanto outros foram restaurados e transformados em museus, centros culturais ou hotéis.",
+        recsp("69"),
+        fontes("69")),
+    "70": mc(
+        "O suíço Thomas Davatz chegou a São Paulo em 1855 para trabalhar como colono na fazenda de café Ibicaba, em Campinas. Em livro, ele descreveu as estradas entre o porto de Santos e o planalto como péssimas, de terra, sem hospedarias, num percurso de no mínimo cinquenta horas. Em 1867 foi inaugurada a ferrovia Santos-Jundiaí, que reduziu a viagem entre o litoral e o planalto para menos de um dia, e outros ramais ligaram depois o interior cafeeiro ao porto de Santos.\n\nA pergunta: por que as ferrovias foram importantes para os projetos de colonização com imigrantes europeus?",
+        "Com as ferrovias, o café plantado cada vez mais longe podia chegar ao porto de Santos, e os imigrantes podiam chegar às fazendas. A **expansão da malha ferroviária pelo interior de São Paulo** permitiu contratar **mão de obra estrangeira** para cafezais de regiões **cada vez mais distantes do porto**. Resposta **B**.",
+        {"A": "O texto mostra que a viagem antes das ferrovias era longa e penosa (cinquenta horas), e Campinas não fica nas proximidades da capital a ponto de tornar o trajeto aceitável.",
+         "C": "Os colonos imigrantes chegavam pobres, para trabalhar nas fazendas; não trouxeram capital para o escoamento do café.",
+         "D": "As ferrovias facilitaram justamente a vinda dos imigrantes europeus; os fazendeiros não dispensaram essa mão de obra.",
+         "E": "Os imigrantes vinham trabalhar como colonos nas fazendas; a maioria não adquiriu vastas propriedades."},
+        "Se a viagem de Santos até a fazenda ficou muito mais rápida, o que isso permitiu em relação a fazendas cada vez mais distantes?",
+        recs("70"),
+        [cl(HIS, PROD, TH("Economia agro-exportadora"), "Café, ferrovias e expansão para o oeste paulista"),
+         cl(HIS, ORG, TH("Políticas de colonização"), "Imigração europeia para as fazendas de café")],
+        prof("70",
+             "relacionar a expansão das ferrovias à ampliação da imigração europeia para as fazendas de café do interior paulista.",
+             "o texto compara a viagem antes e depois das ferrovias e cita os ramais que ligaram o interior a Santos.",
+             "C e E exigem saber que os imigrantes chegavam pobres e trabalhavam como colonos, sem capital nem terras."),
+        "Mostre um mapa das ferrovias paulistas do fim do século XIX e peça que os alunos relacionem o traçado dos trilhos às áreas de café e às cidades que surgiram ao longo deles.",
+        "O transporte de cargas no Brasil ainda depende muito das rodovias, e a construção de novas ferrovias para levar grãos do interior até os portos segue em debate.",
+        recsp("70"),
+        fontes("70")),
+}
+
+if __name__ == "__main__":
+    salvar(PROVA, F)
