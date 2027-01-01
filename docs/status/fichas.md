@@ -1,3 +1,17 @@
+## RESUMO PARA RETOMAR (sessão fichas, 01/01/2027, 2016 2ª aplicação D2, Matemática; ler primeiro)
+
+**Feito (pedido da Roberta de 01/01):** 2016 2ª aplicação, 2º dia, **Q136-180, 45 fichas** (lotes
+`r2016seg_D2_lote01..03`, comum `r2016seg_D2_comum.py`, letras em `listas/descomplica_2016_segunda_D2.txt`).
+As 45 contas (Python) batem com o banco; texto e alternativas de Q156, Q171 e Q176 conferem com a imagem.
+Atualidades: frases gerais, sem número nem data, sem busca.
+- **Divergência Q152:** o Descomplica marca A, mas o comentário da própria página chega a 345·3³ (C, o banco). Fora
+  dos recursos; a análise do professor avisa.
+- **Para a revisão:** letra certa, mas texto confuso no Descomplica: Q149 (intervalos 113-119 e 128-132; o certo é
+  113-121 e 128-136) e Q151 (soma dos lados escrita de forma errada antes da equação). Os links seguem nos recursos.
+- **2009 regular D2 corrigidas** (lote 8): Q166 alternativas C, D e E; Q174 alternativa A.
+- Verificador: 6619 fichas, os mesmos 10 erros. `manutencao.py --so-verificar`: 585 pendências, como antes.
+- **Próximo:** nada em andamento. Outra prova só com novo pedido.
+
 ## RESUMO PARA RETOMAR (sessão fichas, 01/01/2027, 2009 D2 completo; ler primeiro)
 
 **Feito (pedido da Roberta de 01/01):** 2009 regular D2, **Q146-180, 35 fichas** (lotes 7 e 8). **A prova está completa:
