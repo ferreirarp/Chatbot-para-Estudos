@@ -43,7 +43,7 @@ q("57",
   "A H23 pede analisar a importância dos valores éticos; aqui o passo decisivo é reconhecer que o valor moral está no dever que vale para todos.",
   "Testem regras do cotidiano com a pergunta: daria certo se todos fizessem o mesmo?",
   "Discussões sobre direitos iguais para todos partem da ideia de princípios universais.",
-  extra_prof="**Observação:** o trecho do banco diz \"ser natural\"; a ficha lê como ser dotado de razão, que é o sentido da distinção apresentada.")
+  extra_prof="**Observação:** a prova diz \"todo ser natural\"; a ficha lê como ser dotado de razão, que é o sentido da distinção apresentada.")
 
 q("58",
   "Pede-se **uma contribuição** dos africanos trazidos à força para o continente americano. O texto diz que eles participaram de atividades importantes e variadas e marcaram línguas, culturas e economias, sobretudo nas áreas de grande lavoura.",
