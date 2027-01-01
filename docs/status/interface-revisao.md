@@ -115,6 +115,8 @@ corrigir, borda errada, aprovar; as 7 aprovadas do D1 aparecem; celular (390 px)
 | comentário repete o texto e a pergunta | D2 Q113, D1 Q057 | 185 fichas de 2013 reescritas; as outras provas esperam a decisão dela (topo de `fichas.md`) |
 
 O editor da página guarda o recuo do verso (espaços largos U+2003) quando ela edita a questão.
+Como a ficha deixou de repetir a questão, `auditar_habilidade.py` passou a comparar com o texto da própria questão (senão surgiam avisos falsos).
+No ar desde 01/01 (versão `1798821369-a884`; para desfazer: `1798724429-5083`). Os 5 estão marcados como consertados; falta ela conferir.
 Testado no navegador (Chromium, 1190 e 390 px, banco simulado): recuo aparece, editar o poema só muda o que foi digitado, sem erro de script.
 Verificador: 585 pendências antes e depois; `comentarios.py`, os mesmos 10 erros. Não testado: a página real com a conta dela.
 

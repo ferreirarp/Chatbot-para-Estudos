@@ -125,7 +125,9 @@ def auditar_ficha(prova, chave, f, q):
     # Ligação: parte do argumento depois de "aqui"/"nesta questão" (se não houver, o argumento todo)
     m = re.search(r"(?:\baqui\b|nesta questão|na questão)(.*)", arg, re.I | re.S)
     trecho = m.group(1) if m else arg
-    base = " ".join([f.get("enunciado", ""), f.get("correta", ""), " ".join((f.get("distratores") or {}).values())])
+    # Desde 01/01/2027 o "enunciado" da ficha não repete a questão: a comparação usa também o texto da própria questão
+    texto_q = q.get("enunciado") or " ".join(b.get("texto") or "" for b in q.get("blocos") or [])
+    base = " ".join([texto_q, f.get("enunciado", ""), f.get("correta", ""), " ".join((f.get("distratores") or {}).values())])
     comuns = palavras(trecho) & palavras(base)
     if arg and len(comuns) < 3:
         achados.append(("ligacao", f"só {len(comuns)} palavra(s) do enunciado/resolução no argumento"))
