@@ -12,6 +12,7 @@ O que faz, em ordem:
   4. grava data/privado/proprias/*.json e as figuras em data/privado/img/questoes-biologia/.
 
 Para corrigir um gabarito: acrescente ou troque o "=X" na lista de inícios e rode de novo.
+Respostas que o PDF não traz: data/privado/fontes/questoes-biologia_gabaritos.json (ver aplicar_gabaritos.py).
 """
 import json, re, subprocess, sys, tempfile
 from collections import Counter
@@ -292,4 +293,5 @@ if __name__ == "__main__":
     usadas = {Path(b["imagem"]).name for c in cols.values() for q in c["questoes"] for b in q["blocos"] if b["tipo"] == "figura"}
     for f in IMG.glob("*.png"):
         if f.name not in usadas: f.unlink()  # figura de questão que ficou de fora
+    import aplicar_gabaritos; aplicar_gabaritos.aplicar()  # respostas aprovadas depois, que não estão no PDF
     print(*rel, sep="\n")
