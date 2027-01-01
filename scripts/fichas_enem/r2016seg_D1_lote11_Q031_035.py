@@ -2,18 +2,16 @@
 """ENEM 2016, 2ª aplicação, 1º dia: Humanas, questões 31 a 35.
 
 Letras resolvidas às cegas: 31 B, 32 C, 33 A, 34 B, 35 B; iguais ao banco. Imagem aberta: Q32.
-32 a 35: iguais também ao Descomplica. A 31 não tem página no índice do Descomplica; usada a resolução do Memorize
-Vestibular (achada em busca, letra B vista no texto).
+31 a 35: iguais também ao Descomplica. A página da 31 não está no índice (endereço passado pela Roberta, aberto em
+01/01/2027: enunciado igual, letra B).
 """
 from r2016seg_D1_hum import *  # noqa: F401,F403
 
-MEM = "https://memorizevestibular.com/blog/questoes/enem-2016-reaplicacao/dia-1-questao-20"
-lote({"32": "interpretacao-da-imagem-demonstra-que-distribuicao-de-paises-onde-se-dirige-lado-direito",
+lote({"31": "o-processo-de-justica-e-um-processo-ora-de-diversificacao-diverso-ora-de-unificacao-identico",
+      "32": "interpretacao-da-imagem-demonstra-que-distribuicao-de-paises-onde-se-dirige-lado-direito",
       "33": "ninguem-delibera-sobre-coisas-que-nao-podem-ser-de-outro-modo-nem-sobre-que-lhe-e-impossivel-faz",
       "34": "o-movimento-negro-unificado-mnu-distingue-se-teatro-experimental-negro-ten-por-sua-critica",
-      "35": "presenca-de-uma-corrente-migratoria-por-si-nao-explica-condicao-de-vida-dos-imigrantes"},
-     {"mem31": ("Resolução da questão de Bobbio, ENEM 2016, 2ª aplicação (Memorize Vestibular)", MEM, "comentario")})
-registrar("31", outra=("Resolução da questão de Bobbio, ENEM 2016, 2ª aplicação (Memorize Vestibular)", MEM, "comentario"))
+      "35": "presenca-de-uma-corrente-migratoria-por-si-nao-explica-condicao-de-vida-dos-imigrantes"})
 
 q("31",
   "Pede-se **em que se fundamenta** a sociedade democrática, segundo Bobbio. O texto fala em unificar o que é idêntico e em eliminar discriminações aos poucos. Identifique o que os seres humanos passam a ser reconhecidos como tendo em comum.",
@@ -30,8 +28,7 @@ q("31",
   "a linguagem abstrata e a palavra \"diversificação\" no início podem desviar a leitura.",
   "A H24 pede relacionar cidadania e democracia; aqui o passo decisivo é ver que direitos iguais supõem reconhecer todos como iguais.",
   "Listem direitos que já foram negados a algum grupo e depois estendidos a todos.",
-  "Ampliações de direitos a grupos antes excluídos continuam em discussão em vários países.",
-  alunos=("mem31",))
+  "Ampliações de direitos a grupos antes excluídos continuam em discussão em vários países.")
 
 q("32",
   "Pede-se **de quem era a influência** nas áreas marcadas no mapa. Atenção à legenda: as áreas escuras são aquelas em que o motorista se senta à direita. Localize essas áreas e pense em que império esteve presente nelas.",
