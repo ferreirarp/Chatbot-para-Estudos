@@ -9,6 +9,7 @@ pergunta; o tópico "deve descrever o que a pergunta está pedindo. Para isso à
   A Roberta decide depois de ver as de 2013.
 - Os lotes antigos `r2013*` têm o texto velho: rodá-los desfaz isto.
 - `docs/comentarios_enem.md` ainda descreve o formato antigo; a mudar quando ela aprovar o modelo.
+
 ## RESUMO PARA RETOMAR (sessão fichas, 01/01/2027, 2016 2ª aplicação D2, Matemática; ler primeiro)
 
 **Feito (pedido da Roberta de 01/01):** 2016 2ª aplicação, 2º dia, **Q136-180, 45 fichas** (lotes
