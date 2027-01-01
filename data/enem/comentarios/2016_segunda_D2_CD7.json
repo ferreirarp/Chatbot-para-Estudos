@@ -700,5 +700,698 @@
    "https://descomplica.com.br/gabarito-enem/questoes/2016-segunda-aplicacao/segundo-dia/uma-empresa-farmaceutica-fez-um-estudo-da-eficacia-em-porcentagem-de-um-medicamento-durante-12-h-d",
    "https://descomplica.com.br/gabarito-enem/questoes/2016-segunda-aplicacao/segundo-dia"
   ]
+ },
+ "151": {
+  "enunciado": "Um terreno retangular de lados **x** e **y** (em metros) será cercado por completo; os lados de comprimento **x** são paralelos a um rio. A cerca custa **R$ 4,00** por metro nos lados paralelos ao rio e **R$ 2,00** nos demais. O gasto total é de R$ 7 500,00.\n\nA pergunta: que equação relaciona as dimensões e o custo?",
+  "correta": "Há dois lados de comprimento x, a R$ 4,00: custo 8x. Há dois lados de comprimento y, a R$ 2,00: custo 4y.\n\n8x + 4y = 7 500, isto é, **4(2x + y) = 7 500**. Resposta **A**.",
+  "distratores": {
+   "B": "4(x + 2y) = 4x + 8y troca os preços: cobra R$ 4,00 nos lados y e R$ 2,00 nos lados x.",
+   "C": "2(x + y) é o perímetro, sem os preços por metro.",
+   "D": "2(4x + y) = 8x + 2y conta os dois lados x, mas só um lado y.",
+   "E": "2(2x + y) = 4x + 2y conta apenas um lado de cada medida."
+  },
+  "dica": "Quantos lados de cada medida existem e quanto custa o metro de cada um?",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 151 do 2º dia do ENEM 2016, 2ª aplicação (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2016-segunda-aplicacao/segundo-dia/um-terreno-retangular-de-lados-cujas-medidas-em-metro-sao-x-e-y-sera-cercado-para-construcao-de",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos algébricos",
+    "topico": "equações e inequações",
+    "subtopico": "Equação do custo de uma cerca"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** escrever uma equação que relaciona dimensões, preços e gasto.\n\n**O que facilita:** a figura mostra a posição do rio.\n\n**O que dificulta:** esquecer que cada medida aparece em dois lados.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H19 de Matemática (identificar representações algébricas que expressem a relação entre grandezas).\n\n**Habilidade na questão:** A H19 pede identificar representações algébricas que expressem a relação entre grandezas; aqui o passo decisivo é escrever o custo em função de x e y.",
+   "em_sala": "Peça o gasto para um terreno com x = 500 e y = 875 e confiram a equação.",
+   "atualidades": "Orçamentos de cercas e muros usam preço por metro linear.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 151 do 2º dia do ENEM 2016, 2ª aplicação (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2016-segunda-aplicacao/segundo-dia/um-terreno-retangular-de-lados-cujas-medidas-em-metro-sao-x-e-y-sera-cercado-para-construcao-de",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2016-segunda-aplicacao/segundo-dia/um-terreno-retangular-de-lados-cujas-medidas-em-metro-sao-x-e-y-sera-cercado-para-construcao-de",
+   "https://descomplica.com.br/gabarito-enem/questoes/2016-segunda-aplicacao/segundo-dia"
+  ]
+ },
+ "152": {
+  "enunciado": "Um evento dura quatro dias e o número de visitantes **triplica** de um dia para o outro. No primeiro dia esperam-se **345** visitantes.\n\nA pergunta: como se pode representar o número esperado no último dia?",
+  "correta": "Dia 1: 345. Dia 2: 3 × 345. Dia 3: 3² × 345. Dia 4: **3³ × 345**. Resposta **C**.",
+  "distratores": {
+   "A": "3 × 345 é o número esperado no segundo dia.",
+   "B": "(3 + 3 + 3) × 345 soma os fatores, mas triplicar repetidamente é multiplicar: 3 × 3 × 3.",
+   "D": "3 × 4 × 345 multiplica pelo número de dias, como se o crescimento fosse linear.",
+   "E": "3⁴ conta quatro triplicações; entre o 1º e o 4º dia há só três."
+  },
+  "dica": "Quantas vezes o público é triplicado do primeiro ao quarto dia?",
+  "recursos": [],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "sequências e progressões",
+    "subtopico": "Progressão geométrica de razão 3"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** representar uma progressão geométrica por potência.\n\n**O que facilita:** o evento é curto e pode ser listado dia a dia.\n\n**O que dificulta:** contar quatro multiplicações em vez de três.\n\n**Fonte:** a página desta questão no Descomplica marca a alternativa A, mas o cálculo do próprio comentário chega a 345 · 3³, que é a C; por isso ela ficou fora dos recursos. A resposta foi refeita aqui e coincide com o gabarito oficial.\n\n**Dados do INEP:** habilidade H1 de Matemática (reconhecer, no contexto social, diferentes significados e representações dos números e operações - naturais, inteiros, racionais ou reais).\n\n**Habilidade na questão:** A H1 pede reconhecer, no contexto social, diferentes representações dos números e operações; aqui o passo decisivo é escrever multiplicações repetidas como potência.",
+   "em_sala": "Montem a tabela dia a dia antes de generalizar.",
+   "atualidades": "Estimativas de público orientam a organização de festas municipais.",
+   "recursos": [
+    {
+     "titulo": "Prova do ENEM 2016, 2ª aplicação, 2º dia: questões comentadas (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2016-segunda-aplicacao/segundo-dia",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2016-segunda-aplicacao/segundo-dia"
+  ]
+ },
+ "153": {
+  "enunciado": "Uma piscina de **50 m × 20 m × 2 m** será reformada para ter as medidas olímpicas: **50 m × 25 m × 3 m**.\n\nA pergunta: em quanto a nova capacidade superará a original, aproximadamente?",
+  "correta": "Antes: 50 × 20 × 2 = 2 000 m³. Depois: 50 × 25 × 3 = 3 750 m³.\n\nAumento: 1 750 ÷ 2 000 = 87,5%, mais perto de **88%**. Resposta **E**.",
+  "distratores": {
+   "A": "Não identificamos a conta que leva a esse valor com os dados do enunciado. O volume quase dobra, então o aumento é bem maior que 20%.",
+   "B": "25% é o aumento só da largura (de 20 para 25 m).",
+   "C": "47% é 1 750 ÷ 3 750: compara o aumento com o volume novo, e não com o original.",
+   "D": "50% é o aumento só da profundidade (de 2 para 3 m)."
+  },
+  "dica": "Calcule os dois volumes e compare a diferença com o volume antigo.",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 153 do 2º dia do ENEM 2016, 2ª aplicação (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2016-segunda-aplicacao/segundo-dia/o-recinto-das-provas-de-natacao-olimpica-utiliza-mais-avancada-tecnologia-para-proporcionar-aos-na",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos geométricos",
+    "topico": "comprimentos, áreas e volumes",
+    "subtopico": "Volume de piscina"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "porcentagem e juros",
+    "subtopico": "Aumento percentual"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** calcular volumes e o aumento percentual entre eles.\n\n**O que facilita:** as medidas estão no texto.\n\n**O que dificulta:** escolher a base correta do percentual.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H12 de Matemática (resolver situação-problema que envolva medidas de grandezas).\n\n**Habilidade na questão:** A H12 pede resolver situação-problema que envolva medidas de grandezas; aqui o passo decisivo é obter os dois volumes e compará-los.",
+   "em_sala": "Mostrem que os aumentos de largura e profundidade não se somam, mas se multiplicam.",
+   "atualidades": "Competições oficiais de natação exigem piscinas com medidas padronizadas.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 153 do 2º dia do ENEM 2016, 2ª aplicação (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2016-segunda-aplicacao/segundo-dia/o-recinto-das-provas-de-natacao-olimpica-utiliza-mais-avancada-tecnologia-para-proporcionar-aos-na",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2016-segunda-aplicacao/segundo-dia/o-recinto-das-provas-de-natacao-olimpica-utiliza-mais-avancada-tecnologia-para-proporcionar-aos-na",
+   "https://descomplica.com.br/gabarito-enem/questoes/2016-segunda-aplicacao/segundo-dia"
+  ]
+ },
+ "154": {
+  "enunciado": "Um gráfico mostra, para cinco marcas de biscoito, a porção (em gramas) e o sódio por porção (em mg): A (25 g; 100 mg), B (40 g; 80 mg), C (50 g; 250 mg), D (80 g; 100 mg) e E (100 g; 200 mg).\n\nA pergunta: qual marca tem **menos sódio por grama**?",
+  "correta": "Sódio por grama: A = 4; B = 2; C = 5; D = 100 ÷ 80 = **1,25**; E = 2 mg.\n\nA menor é a marca **D**.",
+  "distratores": {
+   "A": "A tem porção pequena e 4 mg de sódio por grama, mais que D.",
+   "B": "B tem o menor sódio por porção (80 mg), mas 2 mg por grama, mais que D.",
+   "C": "C é a marca com mais sódio por grama: 5 mg.",
+   "E": "E tem 2 mg por grama, mais que os 1,25 mg de D."
+  },
+  "dica": "Compare a razão entre sódio e massa, e não só o sódio por porção.",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 154 do 2º dia do ENEM 2016, 2ª aplicação (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2016-segunda-aplicacao/segundo-dia/o-sodio-esta-presente-na-maioria-dos-alimentos-industrializados-podendo-causar-problemas-cardiacos",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "razões e proporções",
+    "subtopico": "Sódio por grama de biscoito"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** ler pontos num gráfico e comparar razões.\n\n**O que facilita:** os pontos caem sobre linhas da grade ou perto delas.\n\n**O que dificulta:** escolher o ponto mais baixo em vez da menor razão.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H20 de Matemática (interpretar gráfico cartesiano que represente relações entre grandezas).\n\n**Habilidade na questão:** A H20 pede interpretar gráfico cartesiano que represente relações entre grandezas; aqui o passo decisivo é ler as duas coordenadas de cada marca e formar a razão.",
+   "em_sala": "Tragam rótulos e comparem o sódio por 100 g.",
+   "atualidades": "Rótulos nutricionais informam o sódio por porção, e as porções variam entre marcas.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 154 do 2º dia do ENEM 2016, 2ª aplicação (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2016-segunda-aplicacao/segundo-dia/o-sodio-esta-presente-na-maioria-dos-alimentos-industrializados-podendo-causar-problemas-cardiacos",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2016-segunda-aplicacao/segundo-dia/o-sodio-esta-presente-na-maioria-dos-alimentos-industrializados-podendo-causar-problemas-cardiacos",
+   "https://descomplica.com.br/gabarito-enem/questoes/2016-segunda-aplicacao/segundo-dia"
+  ]
+ },
+ "155": {
+  "enunciado": "Cada muda de morango ocupa um retângulo de **10 cm × 20 cm**. A plantação tem **10 000 m²** e vai aumentar **20%** com o mesmo padrão.\n\nA pergunta: quantas mudas a mais serão plantadas?",
+  "correta": "Área por muda: 0,1 × 0,2 = 0,02 m².\n\nÁrea nova: 20% de 10 000 = 2 000 m².\n\nMudas a mais: 2 000 ÷ 0,02 = **100 000**. Resposta **C**.",
+  "distratores": {
+   "A": "10 000 é dez vezes menor que o correto: confira a conversão de cm² para m².",
+   "B": "Não identificamos a conta que leva a esse valor com os dados do enunciado. Divida a área acrescentada pela área de uma muda.",
+   "D": "500 000 é o número de mudas da plantação atual (10 000 ÷ 0,02), e não o aumento.",
+   "E": "600 000 é o número total depois da ampliação (12 000 ÷ 0,02)."
+  },
+  "dica": "Converta a área de uma muda para m² e use só a área acrescentada.",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 155 do 2º dia do ENEM 2016, 2ª aplicação (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2016-segunda-aplicacao/segundo-dia/um-agricultor-vive-da-plantacao-de-morangos-que-sao-vendidos-para-uma-cooperativa",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos geométricos",
+    "topico": "comprimentos, áreas e volumes",
+    "subtopico": "Área por muda"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "porcentagem e juros",
+    "subtopico": "Ampliação de 20%"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** converter unidades de área e calcular quantidades a partir de uma ampliação.\n\n**O que facilita:** o arranjo é regular.\n\n**O que dificulta:** responder o total em vez do aumento.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H14 de Matemática (avaliar proposta de intervenção na realidade utilizando conhecimentos geométricos relacionados a grandezas e medidas).\n\n**Habilidade na questão:** A H14 pede avaliar proposta de intervenção na realidade utilizando conhecimentos geométricos relacionados a medidas; aqui o passo decisivo é medir o efeito da ampliação no número de mudas.",
+   "em_sala": "Calculem quantas mudas cabem numa horta da escola com o mesmo espaçamento.",
+   "atualidades": "O espaçamento entre plantas é parte do planejamento agrícola.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 155 do 2º dia do ENEM 2016, 2ª aplicação (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2016-segunda-aplicacao/segundo-dia/um-agricultor-vive-da-plantacao-de-morangos-que-sao-vendidos-para-uma-cooperativa",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2016-segunda-aplicacao/segundo-dia/um-agricultor-vive-da-plantacao-de-morangos-que-sao-vendidos-para-uma-cooperativa",
+   "https://descomplica.com.br/gabarito-enem/questoes/2016-segunda-aplicacao/segundo-dia"
+  ]
+ },
+ "156": {
+  "enunciado": "Um perfume passará de um frasco **esférico** de raio R, volume (4/3)πR³, para um **cilíndrico** de raio R/3, volume π(R/3)²h, com a mesma capacidade.\n\nA pergunta: qual deve ser a altura h?",
+  "correta": "π(R²/9)h = (4/3)πR³.\n\nh = (4/3) × 9 × R = **12R**. Resposta **E**.",
+  "distratores": {
+   "A": "Não identificamos a conta que leva a esse valor com os dados do enunciado. Iguale os dois volumes e isole h.",
+   "B": "4R aparece quando se escreve R²/3 em vez de (R/3)² = R²/9.",
+   "C": "Não identificamos a conta que leva a esse valor com os dados do enunciado. Iguale os dois volumes e isole h.",
+   "D": "9R esquece o fator 4/3 do volume da esfera e usa só o 9 do raio."
+  },
+  "dica": "Escreva a igualdade dos volumes e eleve R/3 ao quadrado com cuidado.",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 156 do 2º dia do ENEM 2016, 2ª aplicação (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2016-segunda-aplicacao/segundo-dia/uma-industria-de-perfumes-embala-seus-produtos-atualmente-em-frascos-esfericos-de-raio-r-com-volu",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos geométricos",
+    "topico": "comprimentos, áreas e volumes",
+    "subtopico": "Volumes de esfera e cilindro"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** igualar volumes e isolar uma variável.\n\n**O que facilita:** as duas fórmulas são dadas.\n\n**O que dificulta:** elevar a fração ao quadrado e dividir frações.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H9 de Matemática (utilizar conhecimentos geométricos de espaço e forma na seleção de argumentos propostos como solução de problemas do cotidiano).\n\n**Habilidade na questão:** A H9 pede utilizar conhecimentos geométricos na seleção de argumentos propostos como solução de problemas do cotidiano; aqui o passo decisivo é impor a igualdade de capacidades para dimensionar a nova embalagem.",
+   "em_sala": "Estimem com R = 3 cm a altura do novo frasco e discutam se a forma é prática.",
+   "atualidades": "Mudanças de embalagem buscam reduzir custos mantendo o conteúdo.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 156 do 2º dia do ENEM 2016, 2ª aplicação (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2016-segunda-aplicacao/segundo-dia/uma-industria-de-perfumes-embala-seus-produtos-atualmente-em-frascos-esfericos-de-raio-r-com-volu",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2016-segunda-aplicacao/segundo-dia/uma-industria-de-perfumes-embala-seus-produtos-atualmente-em-frascos-esfericos-de-raio-r-com-volu",
+   "https://descomplica.com.br/gabarito-enem/questoes/2016-segunda-aplicacao/segundo-dia"
+  ]
+ },
+ "157": {
+  "enunciado": "O número de infectados por dengue numa cidade é **f(t) = −2t² + 120t**, com t em dias, válido nos primeiros 60 dias. A segunda dedetização começou quando os infectados chegaram a **1 600**.\n\nA pergunta: em que dia ela começou?",
+  "correta": "−2t² + 120t = 1 600 → t² − 60t + 800 = 0 → t = 20 ou t = 40.\n\nA marca é atingida pela primeira vez no **20º dia**. Resposta **B**.",
+  "distratores": {
+   "A": "No 19º dia há 1 558 infectados, ainda abaixo de 1 600.",
+   "C": "No 29º dia há 1 798 infectados: a marca de 1 600 já tinha sido passada.",
+   "D": "O 30º dia é o vértice da parábola, quando há o máximo de infectados (1 800).",
+   "E": "No 60º dia a função vale zero: é o fim do intervalo de validade."
+  },
+  "dica": "Iguale a função a 1 600 e escolha a primeira solução.",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 157 do 2º dia do ENEM 2016, 2ª aplicação (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2016-segunda-aplicacao/segundo-dia/para-evitar-uma-epidemia-secretaria-de-saude-de-uma-cidade-dedetizou-todos-os-bairros-de-modo",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos algébricos",
+    "topico": "funções algébricas do 1.º e do 2.º graus, polinomiais, racionais, exponenciais e logarítmicas",
+    "subtopico": "Função quadrática de uma epidemia"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** resolver uma equação do 2º grau e interpretar as raízes.\n\n**O que facilita:** as raízes são inteiras.\n\n**O que dificulta:** escolher o vértice ou a segunda raiz.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H22 de Matemática (utilizar conhecimentos algébricos/geométricos como recurso para a construção de argumentação).\n\n**Habilidade na questão:** A H22 pede utilizar conhecimentos algébricos como recurso para a construção de argumentação; aqui o passo decisivo é justificar o dia da decisão pela primeira raiz.",
+   "em_sala": "Tracem a parábola e marquem a reta y = 1 600.",
+   "atualidades": "O combate ao mosquito transmissor da dengue continua sendo feito por prefeituras e moradores.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 157 do 2º dia do ENEM 2016, 2ª aplicação (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2016-segunda-aplicacao/segundo-dia/para-evitar-uma-epidemia-secretaria-de-saude-de-uma-cidade-dedetizou-todos-os-bairros-de-modo",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2016-segunda-aplicacao/segundo-dia/para-evitar-uma-epidemia-secretaria-de-saude-de-uma-cidade-dedetizou-todos-os-bairros-de-modo",
+   "https://descomplica.com.br/gabarito-enem/questoes/2016-segunda-aplicacao/segundo-dia"
+  ]
+ },
+ "158": {
+  "enunciado": "Um avião solar tem envergadura de **60 m**. Alunos fizeram uma maquete na escala **3 : 400**.\n\nA pergunta: qual é a envergadura da maquete, em centímetros?",
+  "correta": "60 m = 6 000 cm. Na maquete: 6 000 × 3 ÷ 400 = **45 cm**. Resposta **C**.",
+  "distratores": {
+   "A": "Não identificamos a conta que leva a esse valor com os dados do enunciado. Converta 60 m para cm e aplique a escala 3 : 400.",
+   "B": "Não identificamos a conta que leva a esse valor com os dados do enunciado. Converta 60 m para cm e aplique a escala 3 : 400.",
+   "D": "Não identificamos a conta que leva a esse valor com os dados do enunciado. Converta 60 m para cm e aplique a escala 3 : 400.",
+   "E": "Não identificamos a conta que leva a esse valor com os dados do enunciado. Converta 60 m para cm e aplique a escala 3 : 400."
+  },
+  "dica": "3 : 400 quer dizer 3 cm na maquete para cada 400 cm reais.",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 158 do 2º dia do ENEM 2016, 2ª aplicação (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2016-segunda-aplicacao/segundo-dia/uma-empresa-europeia-construiu-um-aviao-solar-como-na-figura-objetivando-dar-uma-volta-ao-mundo",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos geométricos",
+    "topico": "grandezas, unidades de medida e escalas",
+    "subtopico": "Escala de uma maquete"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** aplicar uma escala com conversão de unidade.\n\n**O que facilita:** há uma única medida a converter.\n\n**O que dificulta:** esquecer a conversão de metros em centímetros ou inverter a escala.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H11 de Matemática (utilizar a noção de escalas na leitura de representação de situação do cotidiano).\n\n**Habilidade na questão:** A H11 pede utilizar a noção de escalas na leitura de representação de situação do cotidiano; aqui o passo decisivo é converter a envergadura real para a maquete.",
+   "em_sala": "Calculem também o comprimento da maquete (15 cm).",
+   "atualidades": "Aeronaves movidas a energia solar são usadas em pesquisa sobre energia renovável.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 158 do 2º dia do ENEM 2016, 2ª aplicação (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2016-segunda-aplicacao/segundo-dia/uma-empresa-europeia-construiu-um-aviao-solar-como-na-figura-objetivando-dar-uma-volta-ao-mundo",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2016-segunda-aplicacao/segundo-dia/uma-empresa-europeia-construiu-um-aviao-solar-como-na-figura-objetivando-dar-uma-volta-ao-mundo",
+   "https://descomplica.com.br/gabarito-enem/questoes/2016-segunda-aplicacao/segundo-dia"
+  ]
+ },
+ "159": {
+  "enunciado": "Um quadro ordena países por medalhas de ouro, depois prata, depois bronze: China (9, 5, 3), EUA (5, 7, 4), França (3, 1, 3), Argentina (3, 2, 2), Itália (2, 6, 2) e Brasil (2, 5, 3).\n\nA pergunta: se Brasil e Argentina formassem um só país, em que posição ele ficaria?",
+  "correta": "Somando: 5 de ouro, 7 de prata, 5 de bronze.\n\nFica atrás da China (9 ouros). Empata com os EUA em ouro e prata e supera no bronze (5 contra 4). É o **2º** lugar. Resposta **B**.",
+  "distratores": {
+   "A": "Para ser 1º precisaria de mais ouros que a China, e são 5 contra 9.",
+   "C": "3º seria o lugar se os EUA ficassem à frente, mas o novo país supera os EUA no bronze.",
+   "D": "4º é a posição atual da Argentina sozinha.",
+   "E": "5º é a posição atual da Itália; somando as medalhas, o novo país sobe muito mais."
+  },
+  "dica": "Some coluna por coluna e compare na ordem ouro, prata, bronze.",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 159 do 2º dia do ENEM 2016, 2ª aplicação (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2016-segunda-aplicacao/segundo-dia/o-quadro-apresenta-ordem-de-colocacao-dos-seis-primeiros-paises-em-um-dia-de-disputa-nas-olimpiada",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos de estatística e probabilidade",
+    "topico": "representação e análise de dados",
+    "subtopico": "Classificação por critérios de desempate"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** somar dados de um quadro e aplicar critérios de ordenação em sequência.\n\n**O que facilita:** os números são pequenos.\n\n**O que dificulta:** parar no empate de ouro ou ordenar pelo total.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H24 de Matemática (utilizar informações expressas em gráficos ou tabelas para fazer inferências).\n\n**Habilidade na questão:** A H24 pede utilizar informações de tabelas para fazer inferências; aqui o passo decisivo é inferir a nova posição aplicando os desempates.",
+   "em_sala": "Reordenem o quadro pelo total de medalhas e comparem os resultados.",
+   "atualidades": "Quadros de medalhas olímpicas podem usar critérios diferentes de ordenação.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 159 do 2º dia do ENEM 2016, 2ª aplicação (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2016-segunda-aplicacao/segundo-dia/o-quadro-apresenta-ordem-de-colocacao-dos-seis-primeiros-paises-em-um-dia-de-disputa-nas-olimpiada",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2016-segunda-aplicacao/segundo-dia/o-quadro-apresenta-ordem-de-colocacao-dos-seis-primeiros-paises-em-um-dia-de-disputa-nas-olimpiada",
+   "https://descomplica.com.br/gabarito-enem/questoes/2016-segunda-aplicacao/segundo-dia"
+  ]
+ },
+ "160": {
+  "enunciado": "Três retas no plano formam um triângulo: cruzam-se duas a duas nos pontos P, Q e R, e cada uma corta o eixo x em A, B ou C.\n\nA pergunta: o que se pode dizer do sistema de três equações e duas incógnitas representado?",
+  "correta": "Uma solução do sistema precisa pertencer às **três** retas ao mesmo tempo. Nenhum ponto está nas três: P, Q e R pertencem a apenas duas cada.\n\nO sistema **não tem solução real**. Resposta **D**.",
+  "distratores": {
+   "A": "P, Q e R resolvem só pares de equações, e não as três juntas.",
+   "B": "A, B e C são pontos em que cada reta corta o eixo x; cada um está numa só reta do sistema.",
+   "C": "Haveria infinitas soluções se as três retas coincidissem, o que não acontece.",
+   "E": "Não há um ponto comum às três retas, então não há solução única."
+  },
+  "dica": "Procure um ponto que esteja nas três retas.",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 160 do 2º dia do ENEM 2016, 2ª aplicação (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2016-segunda-aplicacao/segundo-dia/na-figura-estao-representadas-tres-retas-no-plano-cartesiano-sendo-p-q-e-r-os-pontos-de-intersecco",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos algébricos/geométricos",
+    "topico": "paralelismo e perpendicularidade, sistemas de equações",
+    "subtopico": "Interpretação gráfica de um sistema linear"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** interpretar graficamente a solução de um sistema linear.\n\n**O que facilita:** a figura mostra todas as interseções.\n\n**O que dificulta:** confundir interseção de duas retas com solução do sistema.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H22 de Matemática (utilizar conhecimentos algébricos/geométricos como recurso para a construção de argumentação).\n\n**Habilidade na questão:** A H22 pede utilizar conhecimentos algébricos e geométricos para construir argumentação; aqui o passo decisivo é argumentar que a falta de um ponto comum significa sistema sem solução.",
+   "em_sala": "Peça um exemplo de três retas que tenham uma solução única.",
+   "atualidades": "Sistemas de equações aparecem em problemas com várias condições simultâneas.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 160 do 2º dia do ENEM 2016, 2ª aplicação (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2016-segunda-aplicacao/segundo-dia/na-figura-estao-representadas-tres-retas-no-plano-cartesiano-sendo-p-q-e-r-os-pontos-de-intersecco",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2016-segunda-aplicacao/segundo-dia/na-figura-estao-representadas-tres-retas-no-plano-cartesiano-sendo-p-q-e-r-os-pontos-de-intersecco",
+   "https://descomplica.com.br/gabarito-enem/questoes/2016-segunda-aplicacao/segundo-dia"
+  ]
+ },
+ "161": {
+  "enunciado": "Uma área retangular para shows, de lados **x** (paralelos ao palco) e **y**, será cercada: tela A, a **R$ 20,00** o metro, nos lados paralelos ao palco, e tela B, a **R$ 5,00**, nos outros. Há R$ 5 000,00 para as telas.\n\nA pergunta: quantos metros de cada tela dão a **maior área**?",
+  "correta": "Custo: 20 · 2x + 5 · 2y = 5 000 → y = 500 − 4x.\n\nÁrea: x(500 − 4x), máxima em x = 62,5, com y = 250.\n\nTela A: 2x = **125 m**. Tela B: 2y = **500 m**. Resposta **D**.",
+  "distratores": {
+   "A": "50 m de A e 800 m de B gastam os R$ 5 000,00, mas dão área de 10 000 m², menor que a máxima (15 625 m²).",
+   "B": "62,5 e 250 são as medidas de um lado x e de um lado y; cada tela é usada em dois lados.",
+   "C": "100 m de A e 600 m de B gastam os R$ 5 000,00, mas dão área de 15 000 m².",
+   "E": "200 m de cada gastam o valor, mas dão área de 10 000 m²."
+  },
+  "dica": "Escreva a área só em função de x e ache o vértice da parábola.",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 161 do 2º dia do ENEM 2016, 2ª aplicação (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2016-segunda-aplicacao/segundo-dia/dispondo-de-um-grande-terreno-uma-empresa-de-entretenimento-pretende-construir-um-espaco-retangular",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos algébricos",
+    "topico": "funções algébricas do 1.º e do 2.º graus, polinomiais, racionais, exponenciais e logarítmicas",
+    "subtopico": "Área máxima com orçamento fixo"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** modelar a área como função quadrática com restrição de custo.\n\n**O que facilita:** a figura indica x e y.\n\n**O que dificulta:** responder as medidas dos lados em vez dos metros de tela.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H21 de Matemática (resolver situação-problema cuja modelagem envolva conhecimentos algébricos).\n\n**Habilidade na questão:** A H21 pede resolver situação-problema cuja modelagem envolva conhecimentos algébricos; aqui o passo decisivo é transformar o orçamento em relação entre x e y e maximizar a área.",
+   "em_sala": "Montem uma tabela de valores de x e vejam a área crescer e diminuir.",
+   "atualidades": "Organizadores de eventos calculam cercamento e lotação a partir do orçamento.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 161 do 2º dia do ENEM 2016, 2ª aplicação (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2016-segunda-aplicacao/segundo-dia/dispondo-de-um-grande-terreno-uma-empresa-de-entretenimento-pretende-construir-um-espaco-retangular",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2016-segunda-aplicacao/segundo-dia/dispondo-de-um-grande-terreno-uma-empresa-de-entretenimento-pretende-construir-um-espaco-retangular",
+   "https://descomplica.com.br/gabarito-enem/questoes/2016-segunda-aplicacao/segundo-dia"
+  ]
+ },
+ "162": {
+  "enunciado": "Um campo de **8 000 m²** é podado por máquinas iguais; duas juntas fazem **200 m² por hora**. O serviço precisa terminar em **5 h**.\n\nA pergunta: quantas máquinas, no mínimo, devem ser pedidas ao clube vizinho?",
+  "correta": "Ritmo necessário: 8 000 ÷ 5 = 1 600 m²/h. Cada máquina faz 100 m²/h, então são 16 máquinas.\n\nO clube já tem 2: faltam **14**. Resposta **D**.",
+  "distratores": {
+   "A": "Não identificamos a conta que leva a esse valor com os dados do enunciado. Calcule quantas máquinas ao todo terminam o serviço em 5 h.",
+   "B": "6 aparece se cada máquina fizer 200 m²/h (8 no total) e se descontarem as 2 do clube.",
+   "C": "8 é o total se cada máquina fizer 200 m²/h; são as duas juntas que fazem 200.",
+   "E": "16 é o total de máquinas necessárias, sem descontar as 2 do clube."
+  },
+  "dica": "Quanto uma máquina sozinha poda por hora?",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 162 do 2º dia do ENEM 2016, 2ª aplicação (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2016-segunda-aplicacao/segundo-dia/um-clube-tem-um-campo-de-futebol-com-area-total-de-8-000-m2-correspondente-ao-gramado",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "relações de dependência entre grandezas",
+    "subtopico": "Máquinas, área e tempo"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** usar proporcionalidade entre número de máquinas, área e tempo.\n\n**O que facilita:** as máquinas são iguais.\n\n**O que dificulta:** atribuir 200 m²/h a cada máquina ou esquecer as que já existem.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H17 de Matemática (analisar informações envolvendo a variação de grandezas como recurso para a construção de argumentação).\n\n**Habilidade na questão:** A H17 pede analisar a variação de grandezas como recurso para a argumentação; aqui o passo decisivo é relacionar o prazo ao número de máquinas.",
+   "em_sala": "Variem o prazo e registrem quantas máquinas seriam necessárias.",
+   "atualidades": "Serviços urgentes costumam ser resolvidos com aluguel ou empréstimo de equipamentos.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 162 do 2º dia do ENEM 2016, 2ª aplicação (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2016-segunda-aplicacao/segundo-dia/um-clube-tem-um-campo-de-futebol-com-area-total-de-8-000-m2-correspondente-ao-gramado",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2016-segunda-aplicacao/segundo-dia/um-clube-tem-um-campo-de-futebol-com-area-total-de-8-000-m2-correspondente-ao-gramado",
+   "https://descomplica.com.br/gabarito-enem/questoes/2016-segunda-aplicacao/segundo-dia"
+  ]
+ },
+ "163": {
+  "enunciado": "Um sistema de irrigação tira água de uma caixa a vazão constante. Ligado às **7 h de segunda-feira**, às 13 h tinha usado **15%** do volume. Ele para quando restam **5%**.\n\nA pergunta: a que horas isso acontece?",
+  "correta": "Em 6 h saem 15%: 2,5% por hora.\n\nPara usar 95%: 95 ÷ 2,5 = 38 h.\n\n7 h de segunda + 38 h = **21 h de terça-feira**. Resposta **E**.",
+  "distratores": {
+   "A": "Não identificamos a conta que leva a esse valor com os dados do enunciado. Às 15 h de segunda só teriam saído 20% da água.",
+   "B": "Não identificamos a conta que leva a esse valor com os dados do enunciado. Às 11 h de terça teriam se passado 28 h, com 70% usados.",
+   "C": "Não identificamos a conta que leva a esse valor com os dados do enunciado. Às 14 h de terça teriam se passado 31 h, com 77,5% usados.",
+   "D": "Não identificamos a conta que leva a esse valor com os dados do enunciado. Às 4 h de quarta teriam se passado 45 h, mais que os 100% do volume."
+  },
+  "dica": "Que porcentagem sai por hora? E quanto precisa sair?",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 163 do 2º dia do ENEM 2016, 2ª aplicação (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2016-segunda-aplicacao/segundo-dia/um-produtor-de-maracuja-usa-uma-caixa-dagua-com-volume-v-para-alimentar-o-sistema-de-irrigacao-de",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "razões e proporções",
+    "subtopico": "Vazão constante em porcentagem por hora"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** usar proporcionalidade para calcular um tempo e localizar o horário.\n\n**O que facilita:** a vazão é constante.\n\n**O que dificulta:** somar as horas atravessando a virada do dia.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H17 de Matemática (analisar informações envolvendo a variação de grandezas como recurso para a construção de argumentação).\n\n**Habilidade na questão:** A H17 pede analisar a variação de grandezas como recurso para a argumentação; aqui o passo decisivo é prever o horário a partir do ritmo de consumo.",
+   "em_sala": "Representem o volume restante num gráfico contra o tempo.",
+   "atualidades": "Sensores de nível são usados para automatizar a irrigação e o abastecimento.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 163 do 2º dia do ENEM 2016, 2ª aplicação (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2016-segunda-aplicacao/segundo-dia/um-produtor-de-maracuja-usa-uma-caixa-dagua-com-volume-v-para-alimentar-o-sistema-de-irrigacao-de",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2016-segunda-aplicacao/segundo-dia/um-produtor-de-maracuja-usa-uma-caixa-dagua-com-volume-v-para-alimentar-o-sistema-de-irrigacao-de",
+   "https://descomplica.com.br/gabarito-enem/questoes/2016-segunda-aplicacao/segundo-dia"
+  ]
+ },
+ "164": {
+  "enunciado": "Uma região a isolar é um quadrilátero de vértices **(0, 0)**, **(4, 9)**, **(8, 9)** e **(8, 3)**.\n\nA pergunta: que desigualdades desenham essa região?",
+  "correta": "Reta de (0, 0) a (8, 3): y = 3x/8; a região fica acima: 8y − 3x ≥ 0.\n\nReta de (0, 0) a (4, 9): y = 9x/4; a região fica abaixo: 4y − 9x ≤ 0.\n\nLimites: y ≤ 9 e x ≤ 8. Resposta **E**.",
+  "distratores": {
+   "A": "As retas 3y = x e 2y = x não passam pelos vértices (8, 3) e (4, 9); além disso, os limites 8 e 9 estão trocados.",
+   "B": "O ponto (6, 6), que é da região, não satisfaz 3y − x ≤ 0.",
+   "C": "O ponto (6, 6), que é da região, não satisfaz 2y − x ≤ 0.",
+   "D": "As retas estão certas, mas y ≤ 8 e x ≤ 9 trocam os limites: o vértice (4, 9) tem y = 9."
+  },
+  "dica": "Ache as duas retas que saem da origem e teste um ponto de dentro.",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 164 do 2º dia do ENEM 2016, 2ª aplicação (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2016-segunda-aplicacao/segundo-dia/uma-regiao-de-uma-fabrica-deve-ser-isolada-pois-nela-os-empregados-ficam-expostos-riscos-de-acide",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos algébricos/geométricos",
+    "topico": "retas",
+    "subtopico": "Região do plano definida por desigualdades"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** traduzir uma região do plano em desigualdades.\n\n**O que facilita:** os vértices são lidos na figura.\n\n**O que dificulta:** decidir o sentido de cada desigualdade.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H19 de Matemática (identificar representações algébricas que expressem a relação entre grandezas).\n\n**Habilidade na questão:** A H19 pede identificar representações algébricas que expressem a relação entre grandezas; aqui o passo decisivo é escrever cada borda do quadrilátero como desigualdade.",
+   "em_sala": "Testem um ponto de fora e um de dentro em cada alternativa.",
+   "atualidades": "Programas de desenho e mapas digitais delimitam áreas por coordenadas.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 164 do 2º dia do ENEM 2016, 2ª aplicação (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2016-segunda-aplicacao/segundo-dia/uma-regiao-de-uma-fabrica-deve-ser-isolada-pois-nela-os-empregados-ficam-expostos-riscos-de-acide",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2016-segunda-aplicacao/segundo-dia/uma-regiao-de-uma-fabrica-deve-ser-isolada-pois-nela-os-empregados-ficam-expostos-riscos-de-acide",
+   "https://descomplica.com.br/gabarito-enem/questoes/2016-segunda-aplicacao/segundo-dia"
+  ]
+ },
+ "165": {
+  "enunciado": "Uma barraca tem a forma de um prisma reto de base retangular ABCD, com o triângulo BEC numa das pontas. Um inseto anda pelas hastes: de **A** até **B**, de B até **E** (o topo) e de E até **C**.\n\nA pergunta: qual é a projeção desse caminho no plano da base?",
+  "correta": "AB já está no chão. O ponto E se projeta sobre o meio de BC, porque a ponta da barraca é um triângulo isósceles num plano perpendicular à base. Assim, B→E→C se projeta sobre o próprio segmento **BC**.\n\nFicam dois segmentos, AB e BC, em ângulo reto (ABCD é um retângulo): alternativa **E**.",
+  "distratores": {
+   "A": "É um V invertido sem o trecho AB: mostra a subida e a descida, que desaparecem na projeção no chão.",
+   "B": "Mantém a altura do ponto E (como numa vista de frente), em vez de projetar no chão.",
+   "C": "Depois de AB o caminho sai da reta BC e vai para o lado; a projeção de B→E→C é o próprio BC.",
+   "D": "O desvio em ponta depois de AB não existe: E se projeta sobre a aresta BC, e não fora dela."
+  },
+  "dica": "Imagine uma luz vinda de cima: onde fica a sombra do ponto E?",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 165 do 2º dia do ENEM 2016, 2ª aplicação (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2016-segunda-aplicacao/segundo-dia/um-grupo-de-escoteiros-mirins-numa-atividade-no-parque-da-cidade-onde-moram-montou-uma-barraca-con",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos geométricos",
+    "topico": "características das figuras geométricas planas e espaciais",
+    "subtopico": "Projeção ortogonal sobre a base de um prisma"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** obter a projeção ortogonal de um caminho em um sólido.\n\n**O que facilita:** a figura mostra o prisma com as letras.\n\n**O que dificulta:** a perspectiva do desenho faz o ângulo reto parecer inclinado.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H6 de Matemática (interpretar a localização e a movimentação de pessoas/objetos no espaço tridimensional e sua representação no espaço bidimensional).\n\n**Habilidade na questão:** A H6 pede interpretar a movimentação de objetos no espaço tridimensional e sua representação no espaço bidimensional; aqui o passo decisivo é projetar o topo E sobre o chão.",
+   "em_sala": "Montem a barraca com palitos e observem a sombra sob uma lanterna vertical.",
+   "atualidades": "Plantas baixas são projeções no chão de construções tridimensionais.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 165 do 2º dia do ENEM 2016, 2ª aplicação (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2016-segunda-aplicacao/segundo-dia/um-grupo-de-escoteiros-mirins-numa-atividade-no-parque-da-cidade-onde-moram-montou-uma-barraca-con",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2016-segunda-aplicacao/segundo-dia/um-grupo-de-escoteiros-mirins-numa-atividade-no-parque-da-cidade-onde-moram-montou-uma-barraca-con",
+   "https://descomplica.com.br/gabarito-enem/questoes/2016-segunda-aplicacao/segundo-dia"
+  ]
  }
 }
