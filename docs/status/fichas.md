@@ -2,11 +2,34 @@
 
 **Sessão que continua (31/12):** session_01JkFeWkxDFAKnthWvmvVYmY ("ENEM 3c Fichas"), aberta por esta (session_01JkFeWmFqu4RYgQgnNUTC2e) com o lote 3 já aprovado.
 
-**Onde parou (31/12, noite):** 2020 digital D2 Natureza Q91-135 **completa** (bloco abaixo). Antes: 2016 2ª
+**Onde parou (01/01/2027):** 2009 regular D1 **completo** (Q1-90, 90 fichas): Humanas Q51-90 em 4 lotes (6 a 9,
+commits c2af8c2, 59b48f1, 025e83a e o do lote 9), pedido da Roberta de 01/01. Antes, no mesmo pedido: ficha da Q128 da
+2020 digital D2 corrigida (estrutura II = teobromina; commit 6d413a1).
+- Letras: as 90 páginas do índice de 2009 D1 do Descomplica foram abertas por curl (sem Firecrawl) e **todas conferem com
+  o gabarito do banco**; lista em `docs/status/listas/descomplica_2009_D1.txt`. Nenhuma questão ficou sem página nem com
+  letra diferente; lotes 6-9 usam `registrar(k, slug)` sem `sem_letra`.
+- Figuras vistas antes de escrever: Q73 (mapa do PIB por habitante 2004), Q77 (mapa CPT de vítimas no campo 1985-1996),
+  Q78 (gráfico dos imóveis rurais), Q83 (reservas de gás e petróleo), Q84 (mapa dos tratados), Q85 (5 fotos, legendas
+  lidas em `_f1`-`_f5`), Q86 (duas charges), Q87 (mapa da aridez).
+- Atualidades com data, número, lei ou nome: todas confirmadas em busca, com o endereço em `fontes_consultadas`
+  (OTAN/Finlândia e Suécia, 1968/AI-5, voto no Brasil, Zweig 1941, voto feminino 1932 e eleitorado 2024, Voz do Brasil,
+  Lei 11.635/2007, Sudão do Sul 2011, G20 Rio 2024, lidar no Upano 2024, Mapa da Fome 2025, Eldorado dos Carajás 1996,
+  lista suja, óleo no Nordeste 2019, Matopiba, Brundtland 1987, COP30, Essequibo 2023, 2024 ano mais quente, fruticultura
+  de Petrolina-Juazeiro, Cantareira 2014-2015, Brasília na Unesco 1987, Pantanal 2020). As demais foram escritas sem esse
+  tipo de dado.
+- Pontos para a revisão olhar: Q58 (distrator E: cidade ideal de Aristóteles x prática
+  ateniense); Q65 ("marinheiros" = portugueses, "caiados" = brancos; Noite das Garrafadas em 1831); Q73 (mapa sem
+  nomes de estado; a ficha não cita valores por estado); Q84 (San Ildefonso datado de 1777 na ficha e de 1778 no mapa).
+- Verificador: 6484 fichas, 10 erros (os mesmos falsos de antes); `--regra10` vazio; palavras proibidas 0; manutenção
+  585 pendências antes e depois.
+- **Próximo:** o resto da ordem de 31/12 (2009 D2; 2016 2ª aplicação D1 Q1-45 e D2; 2020 digital D1 e D2 Q136-180;
+  Q148 da 2014 3ª aplicação), só com novo pedido da Roberta.
+
+**Antes (31/12, noite):** 2020 digital D2 Natureza Q91-135 **completa** (bloco abaixo). Antes: 2016 2ª
 aplicação D1 Natureza Q46-90 **completa**.
 **Próximo (ordem da Roberta, 31/12):** o resto de 2009 (D1 Q51-90 e D2), da 2016 2ª aplicação (D1 Q1-45 Humanas e
 D2 CD7) e da 2020 digital (D1 inteiro e D2 Q136-180, Matemática; o comum `r2020dig_D2_comum.py` já aceita "MT"), e a
-Q148 da 2014 3ª aplicação (gabarito já trocado para E). Lote 6 de 2009 (Q51-60) entra aqui. (Natureza da 2020 digital
+Q148 da 2014 3ª aplicação (gabarito já trocado para E). (2009 D1 Q51-90: feito em 01/01/2027.) (Natureza da 2020 digital
 D2: feita em 31/12.)
 
 **Antes (31/12):** 2009 regular D1, lotes 1 a 5 feitos (Q1-50, 50 fichas, commits enviados); 2011 2ª aplicação completa
