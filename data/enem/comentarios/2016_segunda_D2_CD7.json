@@ -1393,5 +1393,707 @@
    "https://descomplica.com.br/gabarito-enem/questoes/2016-segunda-aplicacao/segundo-dia/um-grupo-de-escoteiros-mirins-numa-atividade-no-parque-da-cidade-onde-moram-montou-uma-barraca-con",
    "https://descomplica.com.br/gabarito-enem/questoes/2016-segunda-aplicacao/segundo-dia"
   ]
+ },
+ "166": {
+  "enunciado": "Uma caixa-d'água de **4 m × 3 m × 2 m** precisa ser esvaziada em no máximo **20 minutos** por uma bomba de vazão constante.\n\nA pergunta: qual é a vazão mínima, em litros por segundo?",
+  "correta": "Volume: 4 × 3 × 2 = 24 m³ = 24 000 L. Tempo: 20 × 60 = 1 200 s.\n\nVazão: 24 000 ÷ 1 200 = **20 L/s**. Resposta **E**.",
+  "distratores": {
+   "A": "Não identificamos a conta que leva a esse valor com os dados do enunciado. Com 2 L/s, em 20 min sairiam só 2 400 L.",
+   "B": "Não identificamos a conta que leva a esse valor com os dados do enunciado. Com 3 L/s, em 20 min sairiam só 3 600 L.",
+   "C": "Não identificamos a conta que leva a esse valor com os dados do enunciado. Com 5 L/s, em 20 min sairiam só 6 000 L.",
+   "D": "Não identificamos a conta que leva a esse valor com os dados do enunciado. Com 12 L/s, em 20 min sairiam só 14 400 L."
+  },
+  "dica": "Converta o volume para litros e o tempo para segundos.",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 166 do 2º dia do ENEM 2016, 2ª aplicação (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2016-segunda-aplicacao/segundo-dia/uma-caixa-dagua-em-forma-de-um-paralelepipedo-retangulo-reto-com-4-m-de-comprimento",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos geométricos",
+    "topico": "comprimentos, áreas e volumes",
+    "subtopico": "Volume e vazão"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** calcular volume e vazão com conversão de unidades.\n\n**O que facilita:** as dimensões são inteiras.\n\n**O que dificulta:** converter m³ em litros e minutos em segundos.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H12 de Matemática (resolver situação-problema que envolva medidas de grandezas).\n\n**Habilidade na questão:** A H12 pede resolver situação-problema que envolva medidas de grandezas; aqui o passo decisivo é converter volume e tempo para as unidades pedidas.",
+   "em_sala": "Meçam a vazão de uma torneira com balde e cronômetro.",
+   "atualidades": "A limpeza periódica de caixas-d'água é uma recomendação sanitária.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 166 do 2º dia do ENEM 2016, 2ª aplicação (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2016-segunda-aplicacao/segundo-dia/uma-caixa-dagua-em-forma-de-um-paralelepipedo-retangulo-reto-com-4-m-de-comprimento",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2016-segunda-aplicacao/segundo-dia/uma-caixa-dagua-em-forma-de-um-paralelepipedo-retangulo-reto-com-4-m-de-comprimento",
+   "https://descomplica.com.br/gabarito-enem/questoes/2016-segunda-aplicacao/segundo-dia"
+  ]
+ },
+ "167": {
+  "enunciado": "Um mosaico em forma de **triângulo retângulo** deve ter três peças: **dois triângulos retângulos congruentes** e **um triângulo isósceles**. A figura mostra cinco mosaicos, com os ângulos marcados.\n\nA pergunta: qual deles atende a essas condições?",
+  "correta": "No mosaico 2, duas peças são triângulos 30°-60°-90° que têm em comum o mesmo cateto: são congruentes. A terceira tem ângulos 30°, 30° e 120°, isósceles. No contorno, os ângulos são 60°, 90° e 30°: é retângulo. Resposta **B**.",
+  "distratores": {
+   "A": "No mosaico 1, o lado comum aos dois triângulos retângulos é cateto de um e hipotenusa do outro: eles são semelhantes, mas não congruentes.",
+   "C": "No mosaico 3, a terceira peça tem ângulos 46°, 90° e 44°, então não é isósceles.",
+   "D": "No mosaico 4, o contorno tem ângulos 80°, 75° e 25°: não é um triângulo retângulo.",
+   "E": "No mosaico 5 não há triângulos retângulos."
+  },
+  "dica": "Verifique três coisas em cada figura: o contorno, os dois congruentes e o isósceles.",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 167 do 2º dia do ENEM 2016, 2ª aplicação (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2016-segunda-aplicacao/segundo-dia/pretende-se-construir-um-mosaico-com-o-formato-de-um-triangulo-retangulo-dispondo-se-de-tres-pecas",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos geométricos",
+    "topico": "congruência e semelhança de triângulos",
+    "subtopico": "Reconhecer triângulos congruentes num mosaico"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos geométricos",
+    "topico": "ângulos",
+    "subtopico": "Soma dos ângulos"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** usar ângulos para classificar triângulos e reconhecer congruência.\n\n**O que facilita:** os ângulos estão marcados.\n\n**O que dificulta:** confundir triângulos semelhantes com congruentes.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H7 de Matemática (identificar características de figuras planas ou espaciais).\n\n**Habilidade na questão:** A H7 pede identificar características de figuras planas ou espaciais; aqui o passo decisivo é ler os ângulos e o lado comum de cada mosaico.",
+   "em_sala": "Recortem as peças e sobreponham os triângulos retângulos.",
+   "atualidades": "Mosaicos com triângulos aparecem em pisos e em artesanato.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 167 do 2º dia do ENEM 2016, 2ª aplicação (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2016-segunda-aplicacao/segundo-dia/pretende-se-construir-um-mosaico-com-o-formato-de-um-triangulo-retangulo-dispondo-se-de-tres-pecas",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2016-segunda-aplicacao/segundo-dia/pretende-se-construir-um-mosaico-com-o-formato-de-um-triangulo-retangulo-dispondo-se-de-tres-pecas",
+   "https://descomplica.com.br/gabarito-enem/questoes/2016-segunda-aplicacao/segundo-dia"
+  ]
+ },
+ "168": {
+  "enunciado": "Uma caixa tem uma cédula de R$ 5, uma de R$ 20 e duas de R$ 50. Retira-se uma cédula, anota-se o valor, **devolve-se** e repete-se.\n\nA pergunta: qual é a probabilidade de a soma ser **pelo menos R$ 55**?",
+  "correta": "São 4 × 4 = 16 resultados. A soma fica abaixo de 55 só quando as duas retiradas são de R$ 5 ou R$ 20: 2 × 2 = 4 casos.\n\nFicam 12 favoráveis: 12/16 = **3/4**. Resposta **C**.",
+  "distratores": {
+   "A": "1/2 é a chance de tirar uma cédula de R$ 50 em uma única retirada.",
+   "B": "1/4 é a probabilidade do contrário: a soma ser menor que R$ 55.",
+   "D": "Não identificamos a conta que leva a esse valor com os dados do enunciado. São 16 resultados possíveis, e 12 deles atingem R$ 55.",
+   "E": "Não identificamos a conta que leva a esse valor com os dados do enunciado. São 16 resultados possíveis, e 12 deles atingem R$ 55."
+  },
+  "dica": "Conte primeiro os casos em que a soma NÃO chega a 55.",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 168 do 2º dia do ENEM 2016, 2ª aplicação (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2016-segunda-aplicacao/segundo-dia/uma-caixa-contem-uma-cedula-de-r-500-uma-de-r-2000-e-duas-de-r-5000-de-modelos-diferentes",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos de estatística e probabilidade",
+    "topico": "noções de probabilidade",
+    "subtopico": "Soma de duas retiradas com reposição"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** calcular probabilidade com reposição, usando o evento complementar.\n\n**O que facilita:** há poucos resultados.\n\n**O que dificulta:** tratar as duas cédulas de R$ 50 como uma só.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H28 de Matemática (resolver situação-problema que envolva conhecimentos de estatística e probabilidade).\n\n**Habilidade na questão:** A H28 pede resolver situação-problema que envolva conhecimentos de probabilidade; aqui o passo decisivo é contar os 16 pares possíveis.",
+   "em_sala": "Montem a tabela 4 × 4 das somas.",
+   "atualidades": "Sorteios com reposição são usados para introduzir a ideia de eventos independentes.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 168 do 2º dia do ENEM 2016, 2ª aplicação (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2016-segunda-aplicacao/segundo-dia/uma-caixa-contem-uma-cedula-de-r-500-uma-de-r-2000-e-duas-de-r-5000-de-modelos-diferentes",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2016-segunda-aplicacao/segundo-dia/uma-caixa-contem-uma-cedula-de-r-500-uma-de-r-2000-e-duas-de-r-5000-de-modelos-diferentes",
+   "https://descomplica.com.br/gabarito-enem/questoes/2016-segunda-aplicacao/segundo-dia"
+  ]
+ },
+ "169": {
+  "enunciado": "Uma bocha de raio **5 cm** encosta num bolim de raio **2 cm**, ambos apoiados no chão. C e O são os centros; A e B são os pontos de apoio, a uma distância **d**.\n\nA pergunta: qual é a razão entre d e o raio do bolim?",
+  "correta": "A distância entre os centros é 5 + 2 = 7, e a diferença de altura é 5 − 2 = 3.\n\nd² = 7² − 3² = 40, então d = 2√10. Dividindo por 2: **√10**. Resposta **E**.",
+  "distratores": {
+   "A": "Não identificamos a conta que leva a esse valor com os dados do enunciado. A distância d é maior que o raio do bolim (2 cm), pois vale cerca de 6,3 cm.",
+   "B": "2√10/5 é d dividido pelo raio da bocha (5), e não pelo do bolim.",
+   "C": "√10/2 é d dividido pelo diâmetro do bolim (4).",
+   "D": "Não identificamos a conta que leva a esse valor com os dados do enunciado. A razão é 2√10 ÷ 2 = √10, cerca de 3,16."
+  },
+  "dica": "Ligue os centros e desenhe um triângulo retângulo.",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 169 do 2º dia do ENEM 2016, 2ª aplicação (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2016-segunda-aplicacao/segundo-dia/a-bocha-e-um-esporte-jogado-em-canchas-que-sao-terrenos-planos-e-nivelados",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos geométricos",
+    "topico": "relações métricas nos triângulos",
+    "subtopico": "Pitágoras entre esferas tangentes"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** aplicar o teorema de Pitágoras a esferas tangentes apoiadas num plano.\n\n**O que facilita:** a figura indica centros e pontos de apoio.\n\n**O que dificulta:** perceber que o cateto vertical é a diferença dos raios.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H8 de Matemática (resolver situação-problema que envolva conhecimentos geométricos de espaço e forma).\n\n**Habilidade na questão:** A H8 pede resolver situação-problema que envolva conhecimentos geométricos de espaço e forma; aqui o passo decisivo é construir o triângulo retângulo entre os centros.",
+   "em_sala": "Desenhem o corte plano das duas bolas, com os raios nos pontos de contato.",
+   "atualidades": "A bocha é um esporte praticado em clubes e praças.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 169 do 2º dia do ENEM 2016, 2ª aplicação (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2016-segunda-aplicacao/segundo-dia/a-bocha-e-um-esporte-jogado-em-canchas-que-sao-terrenos-planos-e-nivelados",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2016-segunda-aplicacao/segundo-dia/a-bocha-e-um-esporte-jogado-em-canchas-que-sao-terrenos-planos-e-nivelados",
+   "https://descomplica.com.br/gabarito-enem/questoes/2016-segunda-aplicacao/segundo-dia"
+  ]
+ },
+ "170": {
+  "enunciado": "Numa sequência de quadrados, o de posição n tem lado **n cm**. A área do quadrado n é Aₙ.\n\nA pergunta: para n ≥ 2, quanto vale **Aₙ − Aₙ₋₁**?",
+  "correta": "Aₙ − Aₙ₋₁ = n² − (n − 1)² = n² − n² + 2n − 1 = **2n − 1**. Resposta **A**.",
+  "distratores": {
+   "B": "2n + 1 é a diferença entre o quadrado seguinte e o de posição n: (n + 1)² − n².",
+   "C": "−2n + 1 é a subtração na ordem inversa, Aₙ₋₁ − Aₙ.",
+   "D": "(n − 1)² é a área do quadrado anterior, e não a diferença.",
+   "E": "n² − 1 é a diferença entre o quadrado n e o primeiro quadrado."
+  },
+  "dica": "Teste n = 2: as áreas são 4 e 1.",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 170 do 2º dia do ENEM 2016, 2ª aplicação (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2016-segunda-aplicacao/segundo-dia/em-um-trabalho-escolar-joao-foi-convidado-calcular-areas-de-varios-quadrados-diferentes-dispo",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "sequências e progressões",
+    "subtopico": "Diferença entre quadrados consecutivos"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** generalizar o padrão de uma sequência.\n\n**O que facilita:** é possível testar valores pequenos.\n\n**O que dificulta:** desenvolver (n − 1)² com o sinal certo.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H2 de Matemática (identificar padrões numéricos ou princípios de contagem).\n\n**Habilidade na questão:** A H2 pede identificar padrões numéricos; aqui o passo decisivo é reconhecer que as diferenças são os números ímpares.",
+   "em_sala": "Montem os quadrados com fichas e contem as fichas acrescentadas.",
+   "atualidades": "Padrões como esse aparecem em construções geométricas e em programação.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 170 do 2º dia do ENEM 2016, 2ª aplicação (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2016-segunda-aplicacao/segundo-dia/em-um-trabalho-escolar-joao-foi-convidado-calcular-areas-de-varios-quadrados-diferentes-dispo",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2016-segunda-aplicacao/segundo-dia/em-um-trabalho-escolar-joao-foi-convidado-calcular-areas-de-varios-quadrados-diferentes-dispo",
+   "https://descomplica.com.br/gabarito-enem/questoes/2016-segunda-aplicacao/segundo-dia"
+  ]
+ },
+ "171": {
+  "enunciado": "O resfriamento de um aparelho **liga** quando a temperatura passa de T_C e só **desliga** quando ela cai abaixo de T_m. Um gráfico mostra a temperatura nas 6 primeiras horas.\n\nA pergunta: quantas vezes o sensor acionou o sistema, ligando-o ou desligando-o?",
+  "correta": "Seguindo o gráfico: liga (sobe além de T_C), desliga (cai abaixo de T_m), liga, desliga, liga. São **5** acionamentos. Resposta **D**.",
+  "distratores": {
+   "A": "Não identificamos a conta que leva a esse valor com os dados do enunciado. A curva cruza os níveis de acionamento mais de duas vezes.",
+   "B": "3 é o número de vezes em que o sistema é só ligado; faltam os 2 desligamentos.",
+   "C": "Não identificamos a conta que leva a esse valor com os dados do enunciado. Há 3 ligações e 2 desligamentos no gráfico.",
+   "E": "9 é o total de cruzamentos com as duas linhas, mas nem todo cruzamento aciona o sistema."
+  },
+  "dica": "Só conta: subida além de T_C com o sistema desligado e descida abaixo de T_m com ele ligado.",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 171 do 2º dia do ENEM 2016, 2ª aplicação (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2016-segunda-aplicacao/segundo-dia/alguns-equipamentos-eletronicos-podem-queimar-durante-o-funcionamento-quando-sua-temperatura",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos algébricos",
+    "topico": "gráficos e funções",
+    "subtopico": "Leitura de gráfico com dois limites"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** interpretar um gráfico segundo regras de acionamento.\n\n**O que facilita:** as linhas T_C e T_m estão desenhadas.\n\n**O que dificulta:** contar todos os cruzamentos.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H25 de Matemática (resolver problema com dados apresentados em tabelas ou gráficos).\n\n**Habilidade na questão:** A H25 pede resolver problema com dados apresentados em gráficos; aqui o passo decisivo é aplicar a regra de ligar e desligar a cada trecho da curva.",
+   "em_sala": "Marquem no gráfico os intervalos em que o resfriamento está ligado.",
+   "atualidades": "Termostatos usam dois limites diferentes para não ligar e desligar o tempo todo.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 171 do 2º dia do ENEM 2016, 2ª aplicação (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2016-segunda-aplicacao/segundo-dia/alguns-equipamentos-eletronicos-podem-queimar-durante-o-funcionamento-quando-sua-temperatura",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2016-segunda-aplicacao/segundo-dia/alguns-equipamentos-eletronicos-podem-queimar-durante-o-funcionamento-quando-sua-temperatura",
+   "https://descomplica.com.br/gabarito-enem/questoes/2016-segunda-aplicacao/segundo-dia"
+  ]
+ },
+ "172": {
+  "enunciado": "Quatro círculos, A, B, C e D, formam um ciclo: A–B–C–D–A. Há **três cores**, e círculos ligados devem ter cores diferentes.\n\nA pergunta: de quantas maneiras se pode pintar?",
+  "correta": "Escolha A (3 cores) e C.\n\nSe C tem a mesma cor de A: B e D têm 2 opções cada: 3 × 2 × 2 = 12.\n\nSe C tem outra cor: 3 × 2 escolhas e B e D só 1 cada: 6.\n\nTotal: 12 + 6 = **18**. Resposta **C**.",
+  "distratores": {
+   "A": "6 conta só as pinturas com duas cores alternadas (A igual a C e B igual a D).",
+   "B": "12 é uma só das duas situações (ou as pinturas que usam as três cores).",
+   "D": "24 = 3 × 2 × 2 × 2 não exige que D seja diferente de A.",
+   "E": "Não identificamos a conta que leva a esse valor com os dados do enunciado. Mesmo sem nenhuma restrição seriam 81 pinturas, e o ciclo corta bem mais que 9 delas."
+  },
+  "dica": "Separe os casos: A e C com cores iguais ou diferentes.",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 172 do 2º dia do ENEM 2016, 2ª aplicação (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2016-segunda-aplicacao/segundo-dia/para-estimular-o-raciocinio-de-sua-filha-um-pai-fez-o-seguinte-desenho-e-o-entregou-crianca",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "princípios de contagem",
+    "subtopico": "Coloração de um ciclo de quatro vértices"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** contar com restrições, separando em casos.\n\n**O que facilita:** a figura é pequena.\n\n**O que dificulta:** o último círculo depende de dois vizinhos.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H3 de Matemática (resolver situação-problema envolvendo conhecimentos numéricos).\n\n**Habilidade na questão:** A H3 pede resolver situação-problema envolvendo conhecimentos numéricos; aqui o passo decisivo é organizar a contagem em dois casos.",
+   "em_sala": "Deixem os alunos listar as pinturas com A vermelho e multiplicar por 3.",
+   "atualidades": "Problemas de coloração são usados para organizar horários sem conflitos.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 172 do 2º dia do ENEM 2016, 2ª aplicação (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2016-segunda-aplicacao/segundo-dia/para-estimular-o-raciocinio-de-sua-filha-um-pai-fez-o-seguinte-desenho-e-o-entregou-crianca",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2016-segunda-aplicacao/segundo-dia/para-estimular-o-raciocinio-de-sua-filha-um-pai-fez-o-seguinte-desenho-e-o-entregou-crianca",
+   "https://descomplica.com.br/gabarito-enem/questoes/2016-segunda-aplicacao/segundo-dia"
+  ]
+ },
+ "173": {
+  "enunciado": "Um gráfico compara as notas médias de um produto proposto e de dois concorrentes (A e B) em forma, textura, cor, tamanho, sabor e odor.\n\nA pergunta: em qual característica o proposto tem a **maior vantagem**?",
+  "correta": "No **sabor**, o proposto tem cerca de 7,4, contra 7,0 dos dois concorrentes: a maior diferença a favor dele. Resposta **D**.",
+  "distratores": {
+   "A": "Na textura, o concorrente A supera o produto proposto.",
+   "B": "Na cor, o proposto empata com o concorrente A.",
+   "C": "No tamanho, os três produtos têm a mesma nota.",
+   "E": "No odor há vantagem, mas menor que a do sabor."
+  },
+  "dica": "Compare o proposto com o melhor concorrente em cada característica.",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 173 do 2º dia do ENEM 2016, 2ª aplicação (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2016-segunda-aplicacao/segundo-dia/diretoria-de-uma-empresa-de-alimentos-resolve-apresentar-para-seus-acionistas-uma-proposta-de-novo",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos de estatística e probabilidade",
+    "topico": "representação e análise de dados",
+    "subtopico": "Comparação de notas em gráfico de colunas"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** comparar séries num gráfico de colunas.\n\n**O que facilita:** basta observar as alturas.\n\n**O que dificulta:** escolher a maior nota em vez da maior vantagem.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H26 de Matemática (analisar informações expressas em gráficos ou tabelas como recurso para a construção de argumentos).\n\n**Habilidade na questão:** A H26 pede analisar informações de gráficos como recurso para a construção de argumentos; aqui o passo decisivo é escolher o argumento que favorece o produto.",
+   "em_sala": "Discutam se o eixo começando em 6,0 exagera as diferenças.",
+   "atualidades": "Testes com consumidores orientam o lançamento de produtos.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 173 do 2º dia do ENEM 2016, 2ª aplicação (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2016-segunda-aplicacao/segundo-dia/diretoria-de-uma-empresa-de-alimentos-resolve-apresentar-para-seus-acionistas-uma-proposta-de-novo",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2016-segunda-aplicacao/segundo-dia/diretoria-de-uma-empresa-de-alimentos-resolve-apresentar-para-seus-acionistas-uma-proposta-de-novo",
+   "https://descomplica.com.br/gabarito-enem/questoes/2016-segunda-aplicacao/segundo-dia"
+  ]
+ },
+ "174": {
+  "enunciado": "Embalagens de salgadinho: 50 g (2 pontos, R$ 2,00), 100 g (4 pontos, R$ 3,60) e 200 g (6 pontos, R$ 6,40). Com exatamente **12 pontos** e mais **R$ 10,00**, ganha-se um bichinho.\n\nA pergunta: qual é o menor gasto?",
+  "correta": "Preço por ponto: R$ 1,00, R$ 0,90 e cerca de R$ 1,07. O melhor é usar três embalagens de 100 g: 12 pontos por R$ 10,80.\n\nMais R$ 10,00: **R$ 20,80**. Resposta **C**.",
+  "distratores": {
+   "A": "R$ 10,80 é só o preço das embalagens, sem os R$ 10,00.",
+   "B": "R$ 12,80 é o preço de duas embalagens de 200 g, sem os R$ 10,00.",
+   "D": "R$ 22,00 é o gasto com seis embalagens de 50 g, que sai mais caro.",
+   "E": "R$ 22,80 é o gasto com duas embalagens de 200 g, que sai mais caro."
+  },
+  "dica": "Calcule o preço de cada ponto e não esqueça o valor extra.",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 174 do 2º dia do ENEM 2016, 2ª aplicação (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2016-segunda-aplicacao/segundo-dia/o-pacote-de-salgadinho-preferido-de-uma-menina-e-vendido-em-embalagens-com-diferentes-quantidades",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "razões e proporções",
+    "subtopico": "Preço por ponto de cada embalagem"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** comparar razões para minimizar um custo.\n\n**O que facilita:** há só três embalagens.\n\n**O que dificulta:** esquecer os R$ 10,00.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H4 de Matemática (avaliar a razoabilidade de um resultado numérico na construção de argumentos sobre afirmações quantitativas).\n\n**Habilidade na questão:** A H4 pede avaliar a razoabilidade de um resultado numérico na construção de argumentos; aqui o passo decisivo é justificar por que a combinação escolhida é a mais barata.",
+   "em_sala": "Listem as combinações que somam 12 pontos.",
+   "atualidades": "Promoções por pontos são comuns no comércio.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 174 do 2º dia do ENEM 2016, 2ª aplicação (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2016-segunda-aplicacao/segundo-dia/o-pacote-de-salgadinho-preferido-de-uma-menina-e-vendido-em-embalagens-com-diferentes-quantidades",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2016-segunda-aplicacao/segundo-dia/o-pacote-de-salgadinho-preferido-de-uma-menina-e-vendido-em-embalagens-com-diferentes-quantidades",
+   "https://descomplica.com.br/gabarito-enem/questoes/2016-segunda-aplicacao/segundo-dia"
+  ]
+ },
+ "175": {
+  "enunciado": "Um espermograma traz o padrão de seis características e os resultados de cinco datas.\n\nA pergunta: em que data o resultado esteve **todo** dentro do padrão?",
+  "correta": "Em **23/08/2011**: volume 4,0 mL, liquefação 59 min, pH 7,6, 24,2 milhões de espermatozoides por mL, 900 leucócitos e 800 hemácias. Resposta **D**.",
+  "distratores": {
+   "A": "Em 30/11/2009, os espermatozoides (9,4 milhões) e os leucócitos (2 800) estão fora do padrão.",
+   "B": "Em 23/03/2010, as hemácias (1 200) passam do limite de 1 000.",
+   "C": "Em 09/08/2011, o pH (8,0) e os espermatozoides (12,8 milhões) estão fora.",
+   "E": "Em 06/03/2012, liquefação, pH, espermatozoides e leucócitos estão fora."
+  },
+  "dica": "Elimine cada data assim que encontrar um valor fora do padrão.",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 175 do 2º dia do ENEM 2016, 2ª aplicação (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2016-segunda-aplicacao/segundo-dia/tabela-apresenta-parte-resultado-de-um-espermograma-exame-que-analisa-condicoes-fisicas",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos de estatística e probabilidade",
+    "topico": "representação e análise de dados",
+    "subtopico": "Conferência de uma tabela de exame"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** comparar dados de uma tabela com intervalos de referência.\n\n**O que facilita:** é só comparar.\n\n**O que dificulta:** atenção a “até” e “maior que” em cada linha.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H24 de Matemática (utilizar informações expressas em gráficos ou tabelas para fazer inferências).\n\n**Habilidade na questão:** A H24 pede utilizar informações de tabelas para fazer inferências; aqui o passo decisivo é inferir qual exame está normal cruzando linhas e colunas.",
+   "em_sala": "Usem outra tabela de valores de referência, como a de um hemograma fictício.",
+   "atualidades": "Exames de laboratório são lidos comparando cada valor com a faixa de referência.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 175 do 2º dia do ENEM 2016, 2ª aplicação (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2016-segunda-aplicacao/segundo-dia/tabela-apresenta-parte-resultado-de-um-espermograma-exame-que-analisa-condicoes-fisicas",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2016-segunda-aplicacao/segundo-dia/tabela-apresenta-parte-resultado-de-um-espermograma-exame-que-analisa-condicoes-fisicas",
+   "https://descomplica.com.br/gabarito-enem/questoes/2016-segunda-aplicacao/segundo-dia"
+  ]
+ },
+ "176": {
+  "enunciado": "A altura de um eucalipto, em metros, é **y(t) = aᵗ⁻¹**, com t em anos e a > 1; y(0) é a altura da muda. O gráfico mostra y(0) = **0,5**. O corte ocorre quando a árvore tiver **crescido 7,5 m**.\n\nA pergunta: quantos anos depois do plantio é o corte?",
+  "correta": "y(0) = a⁻¹ = 0,5, então a = 2.\n\nAltura no corte: 0,5 + 7,5 = 8. Logo 2ᵗ⁻¹ = 8 = 2³, e t = **4**. Resposta **B**.",
+  "distratores": {
+   "A": "3 sai de 2ᵗ = 8, esquecendo o −1 do expoente.",
+   "C": "6 é o instante marcado no gráfico para a altura de 32 m, e não o do corte.",
+   "D": "log₂ 7 sai de 2ᵗ = 7: não soma a altura da muda e ignora o −1 do expoente.",
+   "E": "log₂ 15 sai de 2ᵗ⁻¹ = 7,5: usa o crescimento como se fosse a altura final."
+  },
+  "dica": "Crescer 7,5 m não é o mesmo que medir 7,5 m.",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 176 do 2º dia do ENEM 2016, 2ª aplicação (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2016-segunda-aplicacao/segundo-dia/admita-que-um-tipo-de-eucalipto-tenha-expectativa-de-crescimento-exponencial-nos-primeiros-anos",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos algébricos",
+    "topico": "funções algébricas do 1.º e do 2.º graus, polinomiais, racionais, exponenciais e logarítmicas",
+    "subtopico": "Função exponencial de crescimento"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** achar a base de uma exponencial por um ponto do gráfico e resolver a equação.\n\n**O que facilita:** o resultado é uma potência de 2.\n\n**O que dificulta:** distinguir altura final de crescimento.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H20 de Matemática (interpretar gráfico cartesiano que represente relações entre grandezas).\n\n**Habilidade na questão:** A H20 pede interpretar gráfico cartesiano que represente relações entre grandezas; aqui o passo decisivo é ler a altura inicial no gráfico.",
+   "em_sala": "Confiram se o ponto (6, 32) do gráfico satisfaz a função.",
+   "atualidades": "Plantios de eucalipto são planejados com base no crescimento esperado até o corte.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 176 do 2º dia do ENEM 2016, 2ª aplicação (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2016-segunda-aplicacao/segundo-dia/admita-que-um-tipo-de-eucalipto-tenha-expectativa-de-crescimento-exponencial-nos-primeiros-anos",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2016-segunda-aplicacao/segundo-dia/admita-que-um-tipo-de-eucalipto-tenha-expectativa-de-crescimento-exponencial-nos-primeiros-anos",
+   "https://descomplica.com.br/gabarito-enem/questoes/2016-segunda-aplicacao/segundo-dia"
+  ]
+ },
+ "177": {
+  "enunciado": "Um gráfico mostra as vendas e as despesas mensais de uma empresa. O lucro é vendas menos despesas.\n\nA pergunta: quais são os três meses de **maior lucro**?",
+  "correta": "Diferenças positivas maiores: setembro (7 − 3 = 4), dezembro (5 − 2 = 3) e julho (6 − 4 = 2). Resposta **A**.",
+  "distratores": {
+   "B": "Novembro tem a maior venda, mas o lucro é só 1 (8 − 7).",
+   "C": "Abril dá prejuízo (5 − 7), e novembro lucra pouco.",
+   "D": "Janeiro é o mês de maior prejuízo (2 − 6).",
+   "E": "Janeiro, abril e junho são meses de prejuízo."
+  },
+  "dica": "Olhe a distância entre as duas colunas, e não a altura das vendas.",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 177 do 2º dia do ENEM 2016, 2ª aplicação (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2016-segunda-aplicacao/segundo-dia/uma-empresa-registrou-seu-desempenho-em-determinado-ano-por-meio-grafico-com-dados-mensais",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos de estatística e probabilidade",
+    "topico": "representação e análise de dados",
+    "subtopico": "Lucro mensal em gráfico de colunas"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** calcular diferenças a partir de um gráfico.\n\n**O que facilita:** os valores são inteiros.\n\n**O que dificulta:** escolher as maiores vendas.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H25 de Matemática (resolver problema com dados apresentados em tabelas ou gráficos).\n\n**Habilidade na questão:** A H25 pede resolver problema com dados apresentados em gráficos; aqui o passo decisivo é subtrair as colunas mês a mês.",
+   "em_sala": "Montem a lista do lucro dos doze meses.",
+   "atualidades": "Gráficos de receitas e despesas são usados na gestão de pequenos negócios.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 177 do 2º dia do ENEM 2016, 2ª aplicação (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2016-segunda-aplicacao/segundo-dia/uma-empresa-registrou-seu-desempenho-em-determinado-ano-por-meio-grafico-com-dados-mensais",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2016-segunda-aplicacao/segundo-dia/uma-empresa-registrou-seu-desempenho-em-determinado-ano-por-meio-grafico-com-dados-mensais",
+   "https://descomplica.com.br/gabarito-enem/questoes/2016-segunda-aplicacao/segundo-dia"
+  ]
+ },
+ "178": {
+  "enunciado": "Um casal de 30 anos avalia previdência. Dos homens, **20%** chegam aos 80 anos; das mulheres, **30%**.\n\nA pergunta: qual é a probabilidade de **pelo menos um** dos dois estar vivo daqui a 50 anos?",
+  "correta": "Chance de nenhum estar vivo: 0,8 × 0,7 = 0,56.\n\nPelo menos um: 1 − 0,56 = **44%**. Resposta **B**.",
+  "distratores": {
+   "A": "50% é 20% + 30%, que conta duas vezes o caso em que os dois vivem.",
+   "C": "38% é a chance de exatamente um estar vivo, sem o caso dos dois.",
+   "D": "25% é a média das duas porcentagens.",
+   "E": "6% é a chance de os dois estarem vivos (0,2 × 0,3)."
+  },
+  "dica": "Calcule a chance de nenhum dos dois e tire de 100%.",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 178 do 2º dia do ENEM 2016, 2ª aplicação (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2016-segunda-aplicacao/segundo-dia/um-casal-ambos-com-30-anos-de-idade-pretende-fazer-um-plano-de-previdencia-privada-seguradora",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos de estatística e probabilidade",
+    "topico": "noções de probabilidade",
+    "subtopico": "Pelo menos um entre eventos independentes"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** calcular probabilidade pelo evento complementar.\n\n**O que facilita:** são só duas pessoas.\n\n**O que dificulta:** somar probabilidades de eventos que podem ocorrer juntos.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H28 de Matemática (resolver situação-problema que envolva conhecimentos de estatística e probabilidade).\n\n**Habilidade na questão:** A H28 pede resolver situação-problema que envolva conhecimentos de probabilidade; aqui o passo decisivo é passar de “pelo menos um” para o complemento de “nenhum”.",
+   "em_sala": "Montem um diagrama de árvore com os quatro casos.",
+   "atualidades": "Seguradoras usam tabelas de sobrevivência para calcular contribuições.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 178 do 2º dia do ENEM 2016, 2ª aplicação (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2016-segunda-aplicacao/segundo-dia/um-casal-ambos-com-30-anos-de-idade-pretende-fazer-um-plano-de-previdencia-privada-seguradora",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2016-segunda-aplicacao/segundo-dia/um-casal-ambos-com-30-anos-de-idade-pretende-fazer-um-plano-de-previdencia-privada-seguradora",
+   "https://descomplica.com.br/gabarito-enem/questoes/2016-segunda-aplicacao/segundo-dia"
+  ]
+ },
+ "179": {
+  "enunciado": "Para pousar, o avião deve ter envergadura de no máximo a largura da pista (**0,045 km**), comprimento **menor que 60 m** e carga máxima de **até 110 t**. Modelos (comprimento × envergadura; carga): A 44,57 × 34,10 m, 110 000 kg; B 44,00 × 34,00 m, 95 000 kg; C 44,50 × 39,50 m, 121 000 kg; D 61,50 × 34,33 m, 79 010 kg; E 44,00 × 34,00 m, 120 000 kg.\n\nA pergunta: quais podem pousar?",
+  "correta": "Pista: 45 m. Carga: 110 t = 110 000 kg.\n\nC e E passam do peso; D passa do comprimento. Restam **A e B** (110 000 kg é permitido). Resposta **B**.",
+  "distratores": {
+   "A": "C pesa 121 000 kg, acima de 110 t.",
+   "C": "D tem 61,50 m de comprimento, acima do limite de 60 m.",
+   "D": "E pesa 120 000 kg, acima de 110 t.",
+   "E": "C e E passam do limite de carga."
+  },
+  "dica": "Converta km e t para as unidades da tabela.",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 179 do 2º dia do ENEM 2016, 2ª aplicação (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2016-segunda-aplicacao/segundo-dia/para-que-o-pouso-de-um-aviao-seja-autorizado-em-um-aeroporto-aeronave-deve-satisfazer",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos geométricos",
+    "topico": "grandezas, unidades de medida e escalas",
+    "subtopico": "Conversão de unidades em regras de pouso"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** converter unidades e aplicar várias condições.\n\n**O que facilita:** cada condição elimina modelos.\n\n**O que dificulta:** notar que 110 t exatos ainda são permitidos.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H10 de Matemática (identificar relações entre grandezas e unidades de medida).\n\n**Habilidade na questão:** A H10 pede identificar relações entre grandezas e unidades de medida; aqui o passo decisivo é converter quilômetros em metros e toneladas em quilogramas.",
+   "em_sala": "Façam uma tabela marcando cada condição por modelo.",
+   "atualidades": "Aeroportos restringem os tipos de aeronave conforme a pista.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 179 do 2º dia do ENEM 2016, 2ª aplicação (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2016-segunda-aplicacao/segundo-dia/para-que-o-pouso-de-um-aviao-seja-autorizado-em-um-aeroporto-aeronave-deve-satisfazer",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2016-segunda-aplicacao/segundo-dia/para-que-o-pouso-de-um-aviao-seja-autorizado-em-um-aeroporto-aeronave-deve-satisfazer",
+   "https://descomplica.com.br/gabarito-enem/questoes/2016-segunda-aplicacao/segundo-dia"
+  ]
+ },
+ "180": {
+  "enunciado": "Três grupos batem palmas a cada **2 s**, **3 s** e **4 s**, começando juntos em **1 s**, até 60 s.\n\nA pergunta: qual é o termo geral dos instantes em que os três batem juntos?",
+  "correta": "mmc(2, 3, 4) = 12. Os instantes são 1, 13, 25, 37 e 49.\n\nTermo geral: **12(n − 1) + 1**, com 1 ≤ n ≤ 5. Resposta **D**.",
+  "distratores": {
+   "A": "12n (12, 24, …, 60) supõe que o começo foi em 0 s, e não em 1 s.",
+   "B": "24n usa o produto 2 × 3 × 4 no lugar do mmc e ignora o começo em 1 s.",
+   "C": "12(n − 1) começa em 0 s, e não em 1 s.",
+   "E": "24(n − 1) + 1 usa 24 (o produto) no lugar do mmc, 12, e pula instantes."
+  },
+  "dica": "Ache o mmc dos intervalos e lembre em que instante tudo começa.",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 180 do 2º dia do ENEM 2016, 2ª aplicação (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2016-segunda-aplicacao/segundo-dia/com-o-objetivo-de-trabalhar-concentracao-e-sincronia-de-movimentos-dos-alunos-de-uma-de-suas",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "divisibilidade",
+    "subtopico": "mmc de intervalos"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "sequências e progressões",
+    "subtopico": "Termo geral de uma progressão aritmética"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** usar o mmc e escrever o termo geral de uma progressão aritmética.\n\n**O que facilita:** os números são pequenos.\n\n**O que dificulta:** o primeiro termo é 1, e não zero.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H2 de Matemática (identificar padrões numéricos ou princípios de contagem).\n\n**Habilidade na questão:** A H2 pede identificar padrões numéricos; aqui o passo decisivo é reconhecer a repetição de 12 em 12 segundos a partir de 1.",
+   "em_sala": "Batam as palmas em sala e anotem os instantes em comum.",
+   "atualidades": "O mmc aparece em problemas de eventos periódicos, como horários de ônibus.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 180 do 2º dia do ENEM 2016, 2ª aplicação (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2016-segunda-aplicacao/segundo-dia/com-o-objetivo-de-trabalhar-concentracao-e-sincronia-de-movimentos-dos-alunos-de-uma-de-suas",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2016-segunda-aplicacao/segundo-dia/com-o-objetivo-de-trabalhar-concentracao-e-sincronia-de-movimentos-dos-alunos-de-uma-de-suas",
+   "https://descomplica.com.br/gabarito-enem/questoes/2016-segunda-aplicacao/segundo-dia"
+  ]
  }
 }
