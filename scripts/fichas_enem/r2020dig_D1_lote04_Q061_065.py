@@ -74,7 +74,7 @@ q("64",
   [c("Filosofia", FILO, "Filosofia política", "Contrato social em Hobbes")],
   "explicar a finalidade do Estado segundo Hobbes.",
   "o texto diz o fim buscado pelos homens logo no início.",
-  "o vocabulário do século XVII é denso.",
+  "o vocabulário antigo é denso.",
   "A H3 pede associar manifestações culturais do presente a seus processos históricos; aqui o passo decisivo é entender a origem de uma justificativa do Estado que ainda é discutida.",
   "Imaginem uma escola sem nenhuma regra e discutam o que aconteceria.",
   "O equilíbrio entre segurança e liberdade continua em debate nas políticas públicas.")

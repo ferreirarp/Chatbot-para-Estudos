@@ -10,14 +10,29 @@ pergunta; o tópico "deve descrever o que a pergunta está pedindo. Para isso à
 - Os lotes antigos `r2013*` têm o texto velho: rodá-los desfaz isto.
 - `docs/comentarios_enem.md` ainda descreve o formato antigo; a mudar quando ela aprovar o modelo.
 
-## RESUMO PARA RETOMAR (sessão fichas, 01/01/2027, 2016 2ª aplicação D1, Humanas Q11-45; ler primeiro)
+## RESUMO PARA RETOMAR (sessão fichas, 01/01/2027, 2020 digital D1 Humanas e ajustes de 2016; ler primeiro)
+
+**Feito:** 2020 digital, 1º dia, **Q46-90, 45 fichas** (lotes `r2020dig_D1_lote01..09`, comum `r2020dig_D1_comum.py` e
+`r2020dig_D1_hum.py`). E quatro ajustes em 2016 2ª aplicação D1: Q7, Q20 E, Q31 e Q44.
+- Resolução às cegas: **nenhuma letra diferiu do banco**. 48 e 89 abertas como imagem.
+- Descomplica: 45 páginas abertas e casadas pelo texto. **Q66 sem link** (a página marca A; o gabarito oficial, PDF do
+  Inep aberto, é D).
+- **Para a revisão:** Q47 (a prova usa "condicionada", o trecho insiste na liberdade); Q86 (o Texto I não cita
+  exportação); Q46 (a B também trata do fim da escravidão); Q57 (a prova oficial imprime "ser natural").
+- Fontes lidas: Ministério do Meio Ambiente (Q65, Protocolo de Madri) e PDFs do Inep (Q57, Q66). Nenhum fato veio só de
+  busca. As explicações usam conteúdo escolar geral sem fonte citada (ex.: Q50 El Niño, Q67 fraudes, Q84 humanismo).
+- **Q7 de 2016: ficou sem fonte sobre o consulado plebeu** (a rede da sessão só abre descomplica.com.br e gov.br, e o
+  Firecrawl estava sem créditos). A data e a lei saíram da ficha, junto com o Digital Title Trace.
+- Verificador: 6755 fichas, os mesmos 11 erros; `manutencao.py --so-verificar`: 585 pendências, como antes.
+- **Próximo:** nada em andamento. Outra prova só com novo pedido.
+
+## RESUMO PARA RETOMAR (sessão fichas, 01/01/2027, 2016 2ª aplicação D1, Humanas Q11-45; anterior)
 
 **Feito (pedido da Roberta de 01/01):** **Q11-45, 35 fichas** (lotes `r2016seg_D1_lote07..13`, comum `r2016seg_D1_hum.py`)
-e os três ajustes: Q1 B (GM monta no Brasil desde 1925), Q7 (fonte nova sobre o consulado plebeu, no lugar da página
-"Plebe") e Q9 D (aviso "Sete Dias" → Seis Dias). **As Humanas do 1º dia (Q1-45) estão completas.**
+e os três ajustes: Q1 B (GM monta no Brasil desde 1925), Q7 (consulado plebeu; ver o resumo acima) e Q9 D (aviso "Sete Dias" → Seis Dias). **As Humanas do 1º dia (Q1-45) estão completas.**
 - Resolução às cegas: 35 letras anotadas antes de ver gabarito e Descomplica; **nenhuma diferiu**.
 - Descomplica: endereços tirados dos links da página de índice (aberta com curl), casados pelo texto; letra lida em 34.
-  A Q31 não está no índice: usa a resolução do Memorize Vestibular (achada em busca, letra B).
+  A Q31 não está no índice; desde o ajuste de 01/01 usa a página do Descomplica passada pela Roberta (aberta, letra B).
 - Fatos de fora da questão: **só trechos devolvidos por busca (Firecrawl), não a página inteira** (não há WebFetch nesta
   sessão, e o curl não alcança esses sites). Q14 (Mercator), Q16 (TSE), Q18 (artigo UFRN), Q24 (Wikipédia), Q28
   (SciELO), Q30 (Wikipédia), Q39 (Brasil Escola), Q1 (AutoData, artigo de 2025; o de 26/01/2021 não apareceu), Q7.

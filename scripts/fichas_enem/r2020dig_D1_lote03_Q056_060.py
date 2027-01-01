@@ -76,7 +76,7 @@ q("59",
   "a alternativa sobre fronteira também se relaciona ao caso, mas não é uma justificativa.",
   "A H10 pede reconhecer a importância da participação da coletividade; aqui o passo decisivo é ver o referendo e a identidade alegada como base do acordo.",
   "Discutam a diferença entre a justificativa apresentada e o reconhecimento internacional do resultado.",
-  "Disputas entre a Rússia e a Ucrânia continuam a afetar a política internacional.")
+  "Disputas por território continuam presentes na política internacional.")
 
 q("60",
   "Pede-se **o que o Texto II acrescenta** ao Texto I. O primeiro trata da corrupção no serviço público. O segundo define a corrupção como uma troca entre duas partes. Veja quem pode ser cada uma dessas partes.",
