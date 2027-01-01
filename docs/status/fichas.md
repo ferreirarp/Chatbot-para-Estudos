@@ -10,6 +10,21 @@ pergunta; o tópico "deve descrever o que a pergunta está pedindo. Para isso à
 - Os lotes antigos `r2013*` têm o texto velho: rodá-los desfaz isto.
 - `docs/comentarios_enem.md` ainda descreve o formato antigo; a mudar quando ela aprovar o modelo.
 
+## RESUMO PARA RETOMAR (sessão fichas, 01/01/2027, 2020 digital D2 Matemática; ler primeiro)
+
+**Feito:** 2020 digital, 2º dia, **Q136-180, 45 fichas** (lotes `r2020dig_D2_lote06..08`, função em `r2020dig_D2_q.py`,
+contas em `r2020dig_D2_contas.py`, letras em `listas/descomplica_2020_digital_D2_MT.txt`). A prova está completa: 90
+fichas. E **2014 3ª aplicação D2 Q148** (lote `r2014ter_D2_lote11_Q148.py`). `enunciado` já no formato novo.
+- Contas iguais ao banco nas 44 não anuladas; Q157 (anulada) no modelo da Q52 de 2016. Letras do Descomplica iguais
+  ao banco (conferida só a letra, não o texto da resolução); Q164 ficou sem link (a página traz o enunciado da Q160).
+- **2016 2ª aplicação D2 corrigidas:** Q176 alternativa D e Q168 alternativa E.
+- **Q148 de 2014:** o gabarito impresso é A; o banco usa E (decisão da Roberta) e a análise do professor diz isso.
+  Link da Plataforma Assaad visto em busca, sem a letra.
+- Atualidades: frases gerais, sem número nem data, sem busca.
+- Verificador: 6665 fichas, **11 erros**: os 10 antigos e um falso da Q148 (registrado em
+  `problemas-front-back.md`, Back). `manutencao.py --so-verificar`: 585 pendências, como antes.
+- **Próximo:** nada em andamento. Outra prova só com novo pedido.
+
 ## RESUMO PARA RETOMAR (sessão fichas, 01/01/2027, 2016 2ª aplicação D2, Matemática; ler primeiro)
 
 **Feito (pedido da Roberta de 01/01):** 2016 2ª aplicação, 2º dia, **Q136-180, 45 fichas** (lotes
