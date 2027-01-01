@@ -28,6 +28,10 @@ SOCIO = "Sociologia: conceitos e temas (complemento)"
 
 # Fontes das atualidades com data, número ou nome de lei (vistas em resultado de busca, 01/01/2027)
 F_OTAN = "https://www.brasildefato.com.br/2022/05/18/finlandia-e-suecia-solicitam-formalmente-adesao-a-otan"
+# Entrada efetiva dos dois países (conferida em busca em 01/01/2027)
+F_OTAN_FIN = "https://www.brasildefato.com.br/2023/04/04/finlandia-oficializa-adesao-a-otan-russia-diz-que-respondera-proporcionalmente/"
+F_OTAN_SUE = "https://www.brasildefato.com.br/2024/03/08/suecia-entra-oficialmente-na-otan-russia-ve-expansao-da-alianca-como-ameaca/"
+F_OTAN_HQ = "https://www.nato.int/cps/fr/natohq/topics_49594.htm"
 F_PASSEATA = "https://www.politize.com.br/passeata-dos-cem-mil/"
 F_AI5 = "https://www.infoescola.com/ditadura-militar/ai-5/"
 F_VOTO = "https://www.tse.jus.br/comunicacao/noticias/2026/Setembro/faltam-19-dias-saiba-para-quem-o-voto-e-obrigatorio-ou-facultativo"
@@ -74,9 +78,9 @@ F = {
              "D e E tratam de meio ambiente e C de integração, o que deixa logo duas opções.",
              "o Muro de Berlim (B) é o símbolo mais conhecido da Guerra Fria, e o aluno precisa perceber que ele dividia só uma cidade."),
         "Mostre um mapa da Europa em 1955 com os países da OTAN e do Pacto de Varsóvia e peça que os alunos tracem a linha da Cortina de Ferro.",
-        "Depois da invasão da Ucrânia pela Rússia, Finlândia e Suécia, países tradicionalmente neutros, pediram formalmente para entrar na OTAN.",
+        "Depois da invasão da Ucrânia pela Rússia, Finlândia e Suécia, países que por décadas ficaram fora das alianças militares, pediram para entrar na OTAN em 2022. As duas já são membros: a Finlândia entrou em 4 de abril de 2023 e a Suécia em 7 de março de 2024, e a aliança passou a ter 32 países.",
         recsp("52"),
-        fontes("52") + (F_OTAN,)),
+        fontes("52") + (F_OTAN, F_OTAN_FIN, F_OTAN_SUE, F_OTAN_HQ)),
     "53": mc(
         "O ano de 1968 ficou conhecido pela efervescência social, como mostra um trecho de um jornal estudantil de Paris com propostas para uma revolução cultural: é preciso discutir em todos os lugares e com todos; pensar politicamente não é privilégio de uma minoria; autonomia supõe a partilha do poder; que ninguém tente rotular o movimento.\n\nA pergunta: o que é correto afirmar sobre os movimentos sociais de 1968?",
         "Os movimentos de 1968 (estudantes na França, protestos contra a Guerra do Vietnã, luta pelos direitos civis nos Estados Unidos, manifestações contra ditaduras) questionaram a autoridade e defenderam a participação de todos nas decisões. Essas ideias **inspiraram movimentos das décadas seguintes**, como o **pacifismo**, o **ambientalismo**, o **feminismo** e a defesa dos **direitos das minorias**. Resposta **E**.",
