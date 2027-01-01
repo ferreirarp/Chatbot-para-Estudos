@@ -10,6 +10,22 @@ pergunta; o tópico "deve descrever o que a pergunta está pedindo. Para isso à
 - Os lotes antigos `r2013*` têm o texto velho: rodá-los desfaz isto.
 - `docs/comentarios_enem.md` ainda descreve o formato antigo; a mudar quando ela aprovar o modelo.
 
+## RESUMO PARA RETOMAR (sessão fichas, 01/01/2027, 2016 2ª aplicação D2, Linguagens Q105-114; ler primeiro)
+
+**Feito (pedido da Roberta, teste):** **Q105-114, 10 fichas** (lotes `r2016seg_D2_lote04..05`, comum `r2016seg_D2_lc.py`)
+e a Q90 de 2020 digital D1 (cita "Revolta da Vacina"; letra igual).
+- Resolução às cegas: **só a Q111 divergiu** (às cegas C; gabarito oficial, PDF do Inep aberto, e Descomplica: D). A ficha
+  segue D; a análise do professor diz que C se sustenta em parte e que "divulgar as redes sociais" não está no texto.
+- Imagens abertas: Q105 (os dois quadros), Q108 e Q112.
+- Descomplica: as 10 páginas abertas, casadas pelo enunciado, com comentário e a letra do gabarito. Nenhuma sem link.
+- Fatos de fora: só o nome "Revolta da Vacina" (blog do Descomplica, aberto). Os sites gov.br do tema estavam bloqueados
+  pela rede, e o Firecrawl sem créditos.
+- Q90: a página do Descomplica mostra só a letra, então o título do link passou de "Resolução" para "Gabarito".
+  **Não conferido:** se outras fichas de 2020 digital D1 têm o mesmo caso.
+- Verificador: 6765 fichas, os mesmos 11 erros (e o aviso antigo da regra 10: 8 fichas de 2012 reaplicação D2).
+  `manutencao.py --so-verificar`: 585 pendências, como antes.
+- **Próximo:** nada em andamento. Outra prova só com novo pedido.
+
 ## RESUMO PARA RETOMAR (sessão fichas, 01/01/2027, 2020 digital D1 Humanas e ajustes de 2016; ler primeiro)
 
 **Feito:** 2020 digital, 1º dia, **Q46-90, 45 fichas** (lotes `r2020dig_D1_lote01..09`, comum `r2020dig_D1_comum.py` e
