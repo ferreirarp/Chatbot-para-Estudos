@@ -1861,11 +1861,11 @@
   ]
  },
  "128": {
-  "enunciado": "A fórmula de um dos refrigerantes mais ácidos do mundo é segredo, e especula-se que ele contenha algumas destas substâncias: I vanilina (aldeído com fenol), II cafeína, III glicose, IV **ácido fosfórico (H₃PO₄)** e V geraniol (um álcool).\n\nA pergunta: qual substância é responsável pelo acentuado caráter ácido do refrigerante?",
+  "enunciado": "A fórmula de um dos refrigerantes mais ácidos do mundo é segredo, e especula-se que ele contenha algumas destas substâncias: I vanilina (aldeído com fenol), II teobromina (3,7-dimetilxantina), III glicose, IV **ácido fosfórico (H₃PO₄)** e V geraniol (um álcool).\n\nA pergunta: qual substância é responsável pelo acentuado caráter ácido do refrigerante?",
   "correta": "Das cinco, só o **ácido fosfórico** (estrutura IV, com três grupos P–OH) é um ácido inorgânico moderadamente forte, capaz de liberar íons H⁺ em quantidade na água e baixar muito o pH. Ele é usado como acidulante em refrigerantes do tipo cola. Resposta **D**.",
   "distratores": {
    "A": "A vanilina tem um OH fenólico, de acidez muito fraca; ela entra como aromatizante.",
-   "B": "A cafeína tem nitrogênios com caráter **básico**; ela não acidifica a bebida.",
+   "B": "A teobromina (estrutura II, com duas metilas e um N–H; a cafeína tem três metilas) tem nitrogênios de caráter básico muito fraco e um N–H de acidez muito fraca; não é ela que deixa a bebida tão ácida.",
    "C": "A glicose é um açúcar; seus grupos OH são de álcool e não deixam a solução ácida.",
    "E": "O geraniol é um álcool, de caráter praticamente neutro; entra como aroma."
   },
@@ -1894,7 +1894,7 @@
    }
   ],
   "professor": {
-   "analise": "**Objetivo:** reconhecer o ácido fosfórico entre outras estruturas como responsável pela acidez do refrigerante.\n\n**O que facilita:** a estrutura IV é a única inorgânica e tem três grupos OH ligados ao fósforo.\n\n**O que dificulta:** as outras estruturas também têm grupos OH, o que pode levar o aluno a pensar que qualquer OH é ácido; a cafeína (II) tem estrutura complexa.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H24 de Ciências da Natureza (utilizar códigos e nomenclatura da química para caracterizar materiais, substâncias ou transformações químicas).\n\n**Habilidade na questão:** A H24 pede utilizar códigos e nomenclatura da química para caracterizar materiais, substâncias ou transformações químicas; aqui o passo decisivo é usar as fórmulas estruturais para caracterizar qual substância tem caráter ácido.",
+   "analise": "**Objetivo:** reconhecer o ácido fosfórico entre outras estruturas como responsável pela acidez do refrigerante.\n\n**O que facilita:** a estrutura IV é a única inorgânica e tem três grupos OH ligados ao fósforo.\n\n**O que dificulta:** as outras estruturas também têm grupos OH, o que pode levar o aluno a pensar que qualquer OH é ácido; a teobromina (II) tem estrutura complexa e pode ser confundida com a cafeína.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H24 de Ciências da Natureza (utilizar códigos e nomenclatura da química para caracterizar materiais, substâncias ou transformações químicas).\n\n**Habilidade na questão:** A H24 pede utilizar códigos e nomenclatura da química para caracterizar materiais, substâncias ou transformações químicas; aqui o passo decisivo é usar as fórmulas estruturais para caracterizar qual substância tem caráter ácido.",
    "em_sala": "Meça com indicador universal (ou papel de pH) o pH de um refrigerante de cola, de um refrigerante de limão e de água com gás, e discuta a origem da acidez de cada um.",
    "atualidades": "O consumo frequente de refrigerantes ácidos está associado à erosão do esmalte dos dentes, e o Brasil adotou em 2022 a rotulagem frontal que alerta para o alto teor de açúcar.",
    "recursos": [
