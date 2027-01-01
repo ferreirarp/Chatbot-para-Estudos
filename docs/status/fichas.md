@@ -10,6 +10,18 @@ pergunta; o tópico "deve descrever o que a pergunta está pedindo. Para isso à
 - Os lotes antigos `r2013*` têm o texto velho: rodá-los desfaz isto.
 - `docs/comentarios_enem.md` ainda descreve o formato antigo; a mudar quando ela aprovar o modelo.
 
+## RESUMO PARA RETOMAR (sessão fichas, 01/01/2027, 2016 2ª aplicação D1, Humanas Q1-10; ler primeiro)
+
+**Feito (pedido da Roberta de 01/01, teste pequeno):** **Q1-10, 10 fichas** (lote `r2016seg_D1_lote06_Q001_010.py`),
+formato novo de `enunciado`. E **Q157 de 2020 digital D2**, alternativa B corrigida (16 + 2 = 18; o que não bate é o padrão).
+- As 10 respostas batem com o gabarito do banco e com a letra das páginas do Descomplica (abertas e lidas). A resolução
+  **não foi às cegas**: `ver.py` mostra o gabarito junto do enunciado.
+- Fatos de fora da questão: fontes abertas e lidas, em `fontes_consultadas` (Wikipédia, TRT18, Fundação Leonel Brizola,
+  artigo sobre calagem). As duas páginas da Embrapa não abriram e não são citadas.
+- Q6: as alternativas C e D são descritas só pelo desenho (o mapa não tem legenda).
+- Verificador: 6675 fichas, os mesmos 11 erros.
+- **Falta:** Q11-45 desta prova. **Próximo:** só com novo pedido.
+
 ## RESUMO PARA RETOMAR (sessão fichas, 01/01/2027, 2020 digital D2 Matemática; ler primeiro)
 
 **Feito:** 2020 digital, 2º dia, **Q136-180, 45 fichas** (lotes `r2020dig_D2_lote06..08`, função em `r2020dig_D2_q.py`,

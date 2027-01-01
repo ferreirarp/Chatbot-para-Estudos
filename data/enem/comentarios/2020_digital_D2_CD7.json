@@ -3241,7 +3241,7 @@
   "correta": "**Não há gabarito oficial: a questão aparece como anulada.** Como exercício: o desenho mostra 1 unidade para cima e 2 para a direita a cada 3 segundos. Em 18 segundos são 6 repetições: 6 unidades para cima e 12 para a direita. Partindo de (2; 0), chega-se a **(14; 6)**.",
   "distratores": {
    "A": "(0; 18) seria andar só para cima e partindo de x = 0; o robô parte de (2; 0) e também vai para a direita.",
-   "B": "(18; 2) não respeita os 18 movimentos: a partir de (2; 0) seriam 16 para a direita e 2 para cima, o que não segue o padrão.",
+   "B": "(18; 2): a partir de (2; 0) seriam 16 para a direita e 2 para cima. A quantidade de movimentos bate (16 + 2 = 18), mas o padrão do desenho não: ele faz 1 para cima e 2 para a direita a cada 3 segundos.",
    "C": "(18; 0) não tem nenhum movimento para cima, e o desenho mostra subidas.",
    "D": "(14; 6) é o ponto obtido continuando o padrão do desenho. A questão foi anulada, então não vale como gabarito.",
    "E": "(6; 14) troca as coordenadas: o primeiro número é o deslocamento para a direita."
