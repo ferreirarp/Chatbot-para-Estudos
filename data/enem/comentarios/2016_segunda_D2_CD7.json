@@ -1,0 +1,704 @@
+{
+ "136": {
+  "enunciado": "Um gráfico mostra a produção média diária de petróleo no Brasil, em milhão de barris, de 2004 a 2010. Os três últimos valores são **1,85** (2008), **1,97** (2009) e **2,00** (2010). Estimava-se que a produção de 2012 seria **10% superior à média desses três anos**.\n\nA pergunta: quanto seria a produção diária em 2012?",
+  "correta": "Média dos três anos: (1,85 + 1,97 + 2,00) ÷ 3 = 5,82 ÷ 3 = 1,94.\n\nCom 10% a mais: 1,94 × 1,1 = **2,134** milhão de barris. Resposta **B**.",
+  "distratores": {
+   "A": "1,940 é a média dos três anos, sem o acréscimo de 10%.",
+   "C": "2,167 é 1,97 × 1,1: aplica os 10% só a um ano (1,97), e não à média.",
+   "D": "Não identificamos a conta que leva a esse valor com os dados do enunciado. A média dos três anos é 1,94, e 10% sobre ela não chega a 2,42.",
+   "E": "6,402 é a soma dos três anos com 10% a mais: faltou dividir por 3."
+  },
+  "dica": "Calcule primeiro a média e só depois aplique o acréscimo.",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 136 do 2º dia do ENEM 2016, 2ª aplicação (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2016-segunda-aplicacao/segundo-dia/o-grafico-mostra-media-de-producao-diaria-de-petroleo-no-brasil-em-milhao-de-barris-no-periodo-d",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos de estatística e probabilidade",
+    "topico": "medidas de tendência central (médias, moda e mediana)",
+    "subtopico": "Média de três anos com acréscimo percentual"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "porcentagem e juros",
+    "subtopico": "Aumento de 10%"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** calcular uma média a partir de um gráfico e aplicar um aumento percentual.\n\n**O que facilita:** os valores estão escritos sobre as colunas.\n\n**O que dificulta:** fazer as duas etapas, na ordem certa.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H29 de Matemática (utilizar conhecimentos de estatística e probabilidade como recurso para a construção de argumentação).\n\n**Habilidade na questão:** A H29 pede utilizar conhecimentos de estatística como recurso para a construção de argumentação; aqui o passo decisivo é resumir três anos numa média para sustentar a estimativa de 2012.",
+   "em_sala": "Pergunte se a ordem entre calcular a média e aumentar 10% muda o resultado, e testem.",
+   "atualidades": "Projeções de produção de energia costumam partir de médias de anos recentes.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 136 do 2º dia do ENEM 2016, 2ª aplicação (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2016-segunda-aplicacao/segundo-dia/o-grafico-mostra-media-de-producao-diaria-de-petroleo-no-brasil-em-milhao-de-barris-no-periodo-d",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2016-segunda-aplicacao/segundo-dia/o-grafico-mostra-media-de-producao-diaria-de-petroleo-no-brasil-em-milhao-de-barris-no-periodo-d",
+   "https://descomplica.com.br/gabarito-enem/questoes/2016-segunda-aplicacao/segundo-dia"
+  ]
+ },
+ "137": {
+  "enunciado": "Numa cultura com 40 mil bactérias, a população, em milhares, é dada por **p(t) = 40 · 2³ᵗ**, com t em horas.\n\nA pergunta: em relação à quantidade inicial, o que acontece com a população depois de **20 minutos**?",
+  "correta": "20 minutos são 1/3 de hora. Então 3t = 3 × 1/3 = 1, e p = 40 · 2¹ = 80 mil.\n\nA população é **duplicada**. Resposta **D**.",
+  "distratores": {
+   "A": "Um terço é a fração de hora que corresponde a 20 minutos, e não o que acontece com a população.",
+   "B": "A metade apareceria com o expoente negativo, mas o expoente é positivo e a população cresce.",
+   "C": "Não identificamos a conta que leva a esse valor com os dados do enunciado. Como o expoente é positivo, a população não pode diminuir.",
+   "E": "Triplicar confunde o 3 do expoente com o fator de crescimento: a base da potência é 2, e o expoente vale 1."
+  },
+  "dica": "Que fração de hora são 20 minutos?",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 137 do 2º dia do ENEM 2016, 2ª aplicação (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2016-segunda-aplicacao/segundo-dia/o-governo-de-uma-cidade-esta-preocupado-com-possivel-epidemia-de-uma-doenca-infectocontagiosa-caus",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos algébricos",
+    "topico": "funções algébricas do 1.º e do 2.º graus, polinomiais, racionais, exponenciais e logarítmicas",
+    "subtopico": "Crescimento exponencial de bactérias"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** usar uma função exponencial com conversão de unidade de tempo.\n\n**O que facilita:** a fórmula é dada.\n\n**O que dificulta:** substituir t por 20 sem converter para horas.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H23 de Matemática (avaliar propostas de intervenção na realidade utilizando conhecimentos algébricos).\n\n**Habilidade na questão:** A H23 pede avaliar propostas de intervenção na realidade utilizando conhecimentos algébricos; aqui a velocidade de reprodução, tirada da função, é o dado que orienta as medidas contra a epidemia.",
+   "em_sala": "Peça a população depois de 40 minutos e de 1 hora e observem o padrão.",
+   "atualidades": "Modelos exponenciais são usados para descrever o começo da propagação de doenças infecciosas.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 137 do 2º dia do ENEM 2016, 2ª aplicação (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2016-segunda-aplicacao/segundo-dia/o-governo-de-uma-cidade-esta-preocupado-com-possivel-epidemia-de-uma-doenca-infectocontagiosa-caus",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2016-segunda-aplicacao/segundo-dia/o-governo-de-uma-cidade-esta-preocupado-com-possivel-epidemia-de-uma-doenca-infectocontagiosa-caus",
+   "https://descomplica.com.br/gabarito-enem/questoes/2016-segunda-aplicacao/segundo-dia"
+  ]
+ },
+ "138": {
+  "enunciado": "Um vendedor teve, nos 7 primeiros meses do ano, média de **84** assinaturas por mês. A empresa exige média de **99** ao final dos 12 meses.\n\nA pergunta: qual deve ser a média mensal nos 5 meses restantes?",
+  "correta": "Total exigido no ano: 99 × 12 = 1 188.\n\nJá vendido: 84 × 7 = 588.\n\nFalta: 600, em 5 meses, ou **120** por mês. Resposta **E**.",
+  "distratores": {
+   "A": "Não identificamos a conta que leva a esse valor com os dados do enunciado. Com média abaixo de 99 nos meses restantes, o ano não pode fechar com média 99.",
+   "B": "105 é 84 + 21, em que 21 = 15 × 7 ÷ 5 é o que falta compensar: a compensação deve ser somada a 99, e não a 84.",
+   "C": "114 é 99 + 15: compensaria a falta só se os dois períodos tivessem a mesma quantidade de meses.",
+   "D": "Não identificamos a conta que leva a esse valor com os dados do enunciado. Com 118 por mês o total do ano seria 1 178, abaixo dos 1 188 necessários."
+  },
+  "dica": "Pense em totais: quantas assinaturas faltam para o ano fechar com média 99?",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 138 do 2º dia do ENEM 2016, 2ª aplicação (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2016-segunda-aplicacao/segundo-dia/um-vendedor-de-assinaturas-de-tv-cabo-teve-nos-7-primeiros-meses-ano-uma-media-mensal-de-84",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos de estatística e probabilidade",
+    "topico": "medidas de tendência central (médias, moda e mediana)",
+    "subtopico": "Média ao longo de períodos diferentes"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** usar a média para obter totais e calcular um valor que falta.\n\n**O que facilita:** os dados são poucos e diretos.\n\n**O que dificulta:** levar em conta que os dois períodos têm pesos diferentes (7 e 5 meses).\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H30 de Matemática (avaliar propostas de intervenção na realidade utilizando conhecimentos de estatística e probabilidade).\n\n**Habilidade na questão:** A H30 pede avaliar propostas de intervenção na realidade utilizando estatística; aqui o passo decisivo é verificar que ritmo de vendas cumpre a meta de média anual.",
+   "em_sala": "Peça que os alunos calculem a meta caso o vendedor tivesse só 3 meses restantes.",
+   "atualidades": "Metas de vendas e notas escolares costumam ser calculadas por médias como essa.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 138 do 2º dia do ENEM 2016, 2ª aplicação (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2016-segunda-aplicacao/segundo-dia/um-vendedor-de-assinaturas-de-tv-cabo-teve-nos-7-primeiros-meses-ano-uma-media-mensal-de-84",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2016-segunda-aplicacao/segundo-dia/um-vendedor-de-assinaturas-de-tv-cabo-teve-nos-7-primeiros-meses-ano-uma-media-mensal-de-84",
+   "https://descomplica.com.br/gabarito-enem/questoes/2016-segunda-aplicacao/segundo-dia"
+  ]
+ },
+ "139": {
+  "enunciado": "Três mapas mostram a cidade A: no de escala **1 : 250 000**, AB mede 13 cm; no de **1 : 300 000**, AC mede 10 cm; no de **1 : 500 000**, AD mede 9 cm. As distâncias reais são X, Y e Z.\n\nA pergunta: qual é a ordem crescente?",
+  "correta": "X = 13 × 250 000 = 3 250 000 cm = 32,5 km.\n\nY = 10 × 300 000 = 30 km.\n\nZ = 9 × 500 000 = 45 km.\n\nEm ordem crescente: **Y, X, Z**. Resposta **B**.",
+  "distratores": {
+   "A": "X, Y, Z segue a ordem em que as letras aparecem, sem calcular: Y (30 km) é menor que X (32,5 km).",
+   "C": "Y, Z, X põe X como a maior distância, mas Z (45 km) é maior que X (32,5 km).",
+   "D": "Z, X, Y é a ordem decrescente das distâncias, e a pergunta pede a crescente.",
+   "E": "Z, Y, X é a ordem crescente das medidas no papel (9, 10 e 13 cm), sem usar as escalas."
+  },
+  "dica": "Multiplique cada medida do mapa pelo número da escala.",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 139 do 2º dia do ENEM 2016, 2ª aplicação (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2016-segunda-aplicacao/segundo-dia/num-mapa-com-escala-1-250-000-distancia-entre-cidades-e-b-e-de-13-cm-num-outro-mapa-com",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos geométricos",
+    "topico": "grandezas, unidades de medida e escalas",
+    "subtopico": "Escalas em mapas diferentes"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** converter medidas de mapas em distâncias reais e ordená-las.\n\n**O que facilita:** basta comparar os produtos.\n\n**O que dificulta:** ordenar pelas medidas no papel, ignorando as escalas.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H11 de Matemática (utilizar a noção de escalas na leitura de representação de situação do cotidiano).\n\n**Habilidade na questão:** A H11 pede utilizar a noção de escalas na leitura de representação de situação do cotidiano; aqui o passo decisivo é aplicar a escala própria de cada mapa antes de comparar.",
+   "em_sala": "Levem dois mapas de escalas diferentes e comparem o mesmo trajeto.",
+   "atualidades": "Mapas digitais mudam de escala a cada ampliação, e a barra de escala acompanha.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 139 do 2º dia do ENEM 2016, 2ª aplicação (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2016-segunda-aplicacao/segundo-dia/num-mapa-com-escala-1-250-000-distancia-entre-cidades-e-b-e-de-13-cm-num-outro-mapa-com",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2016-segunda-aplicacao/segundo-dia/num-mapa-com-escala-1-250-000-distancia-entre-cidades-e-b-e-de-13-cm-num-outro-mapa-com",
+   "https://descomplica.com.br/gabarito-enem/questoes/2016-segunda-aplicacao/segundo-dia"
+  ]
+ },
+ "140": {
+  "enunciado": "De cada **60 mL** de sangue extraem-se **40 mL** de plasma. Cada doador dá 450 mL, e 100 pessoas doaram na semana. O plasma vai para bolsas de 250 mL, e cada refrigerador comporta 50 bolsas.\n\nA pergunta: qual é o número mínimo de refrigeradores alugados?",
+  "correta": "Plasma por doador: 450 × 40 ÷ 60 = 300 mL. Total: 30 000 mL.\n\nBolsas: 30 000 ÷ 250 = 120.\n\nRefrigeradores: 120 ÷ 50 = 2,4, ou seja, **3**. Resposta **B**.",
+  "distratores": {
+   "A": "2 refrigeradores guardam só 100 bolsas, e são 120: o resultado 2,4 precisa ser arredondado para cima.",
+   "C": "4 aparece quando se guarda o sangue inteiro (45 000 mL, 180 bolsas), sem separar o plasma.",
+   "D": "Não identificamos a conta que leva a esse valor com os dados do enunciado. São 120 bolsas, e 3 refrigeradores já bastam.",
+   "E": "Não identificamos a conta que leva a esse valor com os dados do enunciado. São 120 bolsas, e 3 refrigeradores já bastam."
+  },
+  "dica": "Descubra primeiro quanto plasma sai de uma doação.",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 140 do 2º dia do ENEM 2016, 2ª aplicação (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2016-segunda-aplicacao/segundo-dia/um-banco-de-sangue-recebe-450-ml-de-sangue-de-cada-doador",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "razões e proporções",
+    "subtopico": "Plasma, bolsas e refrigeradores"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** encadear uma proporção e duas divisões, com arredondamento para cima.\n\n**O que facilita:** a proporção é dada.\n\n**O que dificulta:** arredondar 2,4 para baixo.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H18 de Matemática (avaliar propostas de intervenção na realidade envolvendo variação de grandezas).\n\n**Habilidade na questão:** A H18 pede avaliar propostas de intervenção na realidade envolvendo variação de grandezas; aqui o passo decisivo é decidir quantos aparelhos alugar a partir do volume de plasma.",
+   "em_sala": "Discuta em que situações se arredonda para cima mesmo com resto pequeno.",
+   "atualidades": "Bancos de sangue dependem de doações regulares para manter os estoques.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 140 do 2º dia do ENEM 2016, 2ª aplicação (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2016-segunda-aplicacao/segundo-dia/um-banco-de-sangue-recebe-450-ml-de-sangue-de-cada-doador",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2016-segunda-aplicacao/segundo-dia/um-banco-de-sangue-recebe-450-ml-de-sangue-de-cada-doador",
+   "https://descomplica.com.br/gabarito-enem/questoes/2016-segunda-aplicacao/segundo-dia"
+  ]
+ },
+ "141": {
+  "enunciado": "Tubos hidráulicos são identificados pelo diâmetro em polegadas: **1/2**, **3/8** e **5/4**.\n\nA pergunta: qual é a ordem crescente dessas medidas?",
+  "correta": "Com denominador 8: 1/2 = 4/8, 3/8 = 3/8 e 5/4 = 10/8.\n\nOrdem crescente: **3/8, 1/2, 5/4**. Resposta **C**.",
+  "distratores": {
+   "A": "1/2 é maior que 3/8 (4/8 contra 3/8), então não pode vir primeiro.",
+   "B": "Essa ordem termina em 3/8, que é a menor das três medidas.",
+   "D": "5/4 é a maior medida (mais de uma polegada) e não pode ficar antes de 1/2.",
+   "E": "Essa é a ordem decrescente: começa pela maior medida."
+  },
+  "dica": "Escreva as três frações com o mesmo denominador.",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 141 do 2º dia do ENEM 2016, 2ª aplicação (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2016-segunda-aplicacao/segundo-dia/nas-construcoes-prediais-sao-utilizados-tubos-de-diferentes-medidas-para-instalacao-da-rede-de-agu",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "operações em conjuntos numéricos (naturais, inteiros, racionais e reais)",
+    "subtopico": "Comparação de frações"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** comparar números racionais na forma de fração.\n\n**O que facilita:** um denominador comum é imediato.\n\n**O que dificulta:** comparar só os numeradores ou só os denominadores.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H1 de Matemática (reconhecer, no contexto social, diferentes significados e representações dos números e operações - naturais, inteiros, racionais ou reais).\n\n**Habilidade na questão:** A H1 pede reconhecer, no contexto social, diferentes significados e representações dos números; aqui o passo decisivo é ler as frações como medidas de diâmetro e compará-las.",
+   "em_sala": "Mostre os tubos ou uma régua em polegadas e localizem as três medidas.",
+   "atualidades": "Medidas em polegada seguem em uso em materiais hidráulicos.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 141 do 2º dia do ENEM 2016, 2ª aplicação (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2016-segunda-aplicacao/segundo-dia/nas-construcoes-prediais-sao-utilizados-tubos-de-diferentes-medidas-para-instalacao-da-rede-de-agu",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2016-segunda-aplicacao/segundo-dia/nas-construcoes-prediais-sao-utilizados-tubos-de-diferentes-medidas-para-instalacao-da-rede-de-agu",
+   "https://descomplica.com.br/gabarito-enem/questoes/2016-segunda-aplicacao/segundo-dia"
+  ]
+ },
+ "142": {
+  "enunciado": "Uma pedra tem forma de pirâmide de base quadrada PQRS. Um lapidador faz quatro cortes iguais, retirando uma pequena pirâmide em cada canto da base (vértices P, Q, R e S).\n\nA pergunta: quantas **faces, arestas e vértices** tem a joia obtida?",
+  "correta": "A pirâmide original tem 5 faces, 8 arestas e 5 vértices. Cada um dos quatro cortes, num vértice onde chegam 3 arestas, acrescenta 1 face, 3 arestas e 2 vértices.\n\nResultado: **9 faces, 20 arestas e 13 vértices**. Resposta **A**.",
+  "distratores": {
+   "B": "Com 9 faces e 13 vértices, a relação de Euler (V − A + F = 2) exige 20 arestas, e não 24.",
+   "C": "Não identificamos a conta que leva a esse valor com os dados do enunciado. Cada corte cria uma face nova, então são 5 + 4 = 9 faces, e não 7.",
+   "D": "Não identificamos a conta que leva a esse valor com os dados do enunciado. Os cortes aumentam o número de vértices; a joia não pode ter só 5.",
+   "E": "Não identificamos a conta que leva a esse valor com os dados do enunciado. São 5 + 4 = 9 faces, e não 11, e os vértices passam de 5."
+  },
+  "dica": "Veja o que um único corte acrescenta e multiplique por quatro.",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 142 do 2º dia do ENEM 2016, 2ª aplicação (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2016-segunda-aplicacao/segundo-dia/um-lapidador-recebeu-de-um-joalheiro-encomenda-para-trabalhar-em-uma-pedra-preciosa-cujo-formato-e",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos geométricos",
+    "topico": "características das figuras geométricas planas e espaciais",
+    "subtopico": "Faces, arestas e vértices após cortes"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** contar elementos de um poliedro obtido por truncamento.\n\n**O que facilita:** os quatro cortes são iguais.\n\n**O que dificulta:** esquecer que o vértice cortado deixa de existir.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H7 de Matemática (identificar características de figuras planas ou espaciais).\n\n**Habilidade na questão:** A H7 pede identificar características de figuras planas ou espaciais; aqui o passo decisivo é acompanhar como cada corte altera faces, arestas e vértices.",
+   "em_sala": "Cortem cantos de um sólido de massa de modelar e confiram com a relação de Euler.",
+   "atualidades": "A lapidação de pedras cria muitas faces planas para aproveitar a reflexão da luz.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 142 do 2º dia do ENEM 2016, 2ª aplicação (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2016-segunda-aplicacao/segundo-dia/um-lapidador-recebeu-de-um-joalheiro-encomenda-para-trabalhar-em-uma-pedra-preciosa-cujo-formato-e",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2016-segunda-aplicacao/segundo-dia/um-lapidador-recebeu-de-um-joalheiro-encomenda-para-trabalhar-em-uma-pedra-preciosa-cujo-formato-e",
+   "https://descomplica.com.br/gabarito-enem/questoes/2016-segunda-aplicacao/segundo-dia"
+  ]
+ },
+ "143": {
+  "enunciado": "O Brasil produz cerca de **150 milhões de toneladas** de alimentos por ano, e **2/3** são de plantio. Do que se planta, **64%** se perdem: 20% na colheita, 8% no transporte e armazenamento, 15% na indústria, 1% no varejo e o restante no preparo e nos hábitos alimentares.\n\nA pergunta: quantas toneladas (em milhões) se perdem no preparo e nos hábitos?",
+  "correta": "Plantio: 150 × 2/3 = 100 milhões.\n\nRestante: 64 − (20 + 8 + 15 + 1) = 20%.\n\n20% de 100 = **20 milhões**. Resposta **A**.",
+  "distratores": {
+   "B": "30 é 20% de 150: usa o total de alimentos, e não só o que vem do plantio.",
+   "C": "56 é 100 − 44: desconta do plantio as quatro primeiras perdas, o que inclui também o que não se perdeu.",
+   "D": "64 é toda a perda do plantio (64% de 100), e não só a do preparo.",
+   "E": "96 é 64% de 150: toda a perda, calculada sobre o total errado."
+  },
+  "dica": "Calcule primeiro o plantio e depois a porcentagem que sobra dos 64%.",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 143 do 2º dia do ENEM 2016, 2ª aplicação (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2016-segunda-aplicacao/segundo-dia/o-brasil-e-o-quarto-produtor-mundial-de-alimentos-e-e-tambem-um-dos-campeoes-mundiais-de-desperdicio",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "porcentagem e juros",
+    "subtopico": "Perdas na cadeia de alimentos"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** calcular porcentagens de uma parte do total.\n\n**O que facilita:** as perdas aparecem listadas.\n\n**O que dificulta:** identificar sobre qual total incide cada porcentagem.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H3 de Matemática (resolver situação-problema envolvendo conhecimentos numéricos).\n\n**Habilidade na questão:** A H3 pede resolver situação-problema envolvendo conhecimentos numéricos; aqui o passo decisivo é obter o percentual que falta e aplicá-lo à parcela do plantio.",
+   "em_sala": "Peça um diagrama de barras das cinco perdas.",
+   "atualidades": "O desperdício de alimentos continua sendo discutido como problema social e ambiental.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 143 do 2º dia do ENEM 2016, 2ª aplicação (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2016-segunda-aplicacao/segundo-dia/o-brasil-e-o-quarto-produtor-mundial-de-alimentos-e-e-tambem-um-dos-campeoes-mundiais-de-desperdicio",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2016-segunda-aplicacao/segundo-dia/o-brasil-e-o-quarto-produtor-mundial-de-alimentos-e-e-tambem-um-dos-campeoes-mundiais-de-desperdicio",
+   "https://descomplica.com.br/gabarito-enem/questoes/2016-segunda-aplicacao/segundo-dia"
+  ]
+ },
+ "144": {
+  "enunciado": "O veículo Sonic Wind LSRV pode chegar a **3 000 km/h** e o avião Concorde a **2 330 km/h**.\n\nA pergunta: em **1 000 km**, qual é o valor mais próximo da diferença, em minutos, entre os tempos dos dois?",
+  "correta": "Sonic Wind: 1 000 ÷ 3 000 h = 20 min.\n\nConcorde: 1 000 ÷ 2 330 h ≈ 25,75 min.\n\nDiferença ≈ 5,75 min, mais perto de **6,0**. Resposta **C**.",
+  "distratores": {
+   "A": "0,1 é, aproximadamente, a diferença em horas, sem converter para minutos.",
+   "B": "0,7 é a diferença das velocidades (670) dividida pela distância (1 000), o que não é um tempo.",
+   "D": "11,2 é 670 ÷ 60: trata a diferença de velocidades como se fosse tempo.",
+   "E": "40,2 é 670 × 60 ÷ 1 000, outra conta feita com a diferença das velocidades."
+  },
+  "dica": "Calcule o tempo de cada um separadamente e só depois subtraia.",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 144 do 2º dia do ENEM 2016, 2ª aplicação (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2016-segunda-aplicacao/segundo-dia/o-veiculo-terrestre-mais-veloz-ja-fabricado-ate-hoje-e-o-sonic-wind-lsrv-que-esta-sendo-preparado-p",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "relações de dependência entre grandezas",
+    "subtopico": "Velocidade e tempo inversamente proporcionais"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** calcular tempos a partir de velocidades e converter horas em minutos.\n\n**O que facilita:** a distância é a mesma para os dois.\n\n**O que dificulta:** subtrair velocidades em vez de tempos.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H16 de Matemática (resolver situação-problema envolvendo a variação de grandezas, direta ou inversamente proporcionais).\n\n**Habilidade na questão:** A H16 pede resolver situação-problema envolvendo grandezas inversamente proporcionais; aqui o passo decisivo é ver que o tempo é a distância dividida pela velocidade.",
+   "em_sala": "Mostre que a diferença de velocidades não dá a diferença de tempos.",
+   "atualidades": "Recordes de velocidade dependem de cronometragem em trechos de comprimento fixo.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 144 do 2º dia do ENEM 2016, 2ª aplicação (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2016-segunda-aplicacao/segundo-dia/o-veiculo-terrestre-mais-veloz-ja-fabricado-ate-hoje-e-o-sonic-wind-lsrv-que-esta-sendo-preparado-p",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2016-segunda-aplicacao/segundo-dia/o-veiculo-terrestre-mais-veloz-ja-fabricado-ate-hoje-e-o-sonic-wind-lsrv-que-esta-sendo-preparado-p",
+   "https://descomplica.com.br/gabarito-enem/questoes/2016-segunda-aplicacao/segundo-dia"
+  ]
+ },
+ "145": {
+  "enunciado": "A lei prevê de **12 a 48 meses** de reclusão para quem fraudar concurso público. Se o crime for cometido por funcionário público, a pena **aumenta em 1/3**.\n\nA pergunta: de quanto a quanto pode variar a pena de um funcionário público?",
+  "correta": "12 + 12/3 = 16 meses.\n\n48 + 48/3 = 64 meses.\n\nA pena vai de **16 a 64 meses**. Resposta **C**.",
+  "distratores": {
+   "A": "4 a 16 meses é só o aumento (1/3 de cada limite), sem somar a pena original.",
+   "B": "16 a 52 soma 4 aos dois limites: o terço de 48 é 16, e não 4.",
+   "D": "24 a 60 soma 12 meses a cada limite, que é um terço da diferença entre eles (36).",
+   "E": "28 a 64 soma 16 aos dois limites: o terço de 12 é 4, e não 16."
+  },
+  "dica": "O terço deve ser calculado separadamente para cada limite.",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 145 do 2º dia do ENEM 2016, 2ª aplicação (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2016-segunda-aplicacao/segundo-dia/ate-novembro-de-2011-nao-havia-uma-lei-especifica-que-punisse-fraude-em-concursos-publicos",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "razões e proporções",
+    "subtopico": "Aumento de um terço"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** aplicar um aumento fracionário aos extremos de um intervalo.\n\n**O que facilita:** os valores são múltiplos de 3.\n\n**O que dificulta:** somar o mesmo valor aos dois limites.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H4 de Matemática (avaliar a razoabilidade de um resultado numérico na construção de argumentos sobre afirmações quantitativas).\n\n**Habilidade na questão:** A H4 pede avaliar a razoabilidade de um resultado numérico sobre afirmações quantitativas; aqui o passo decisivo é julgar qual faixa corresponde ao aumento descrito.",
+   "em_sala": "Comparem aumentar 1/3 com aumentar 33%.",
+   "atualidades": "Leis penais costumam indicar aumentos de pena por frações como essa.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 145 do 2º dia do ENEM 2016, 2ª aplicação (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2016-segunda-aplicacao/segundo-dia/ate-novembro-de-2011-nao-havia-uma-lei-especifica-que-punisse-fraude-em-concursos-publicos",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2016-segunda-aplicacao/segundo-dia/ate-novembro-de-2011-nao-havia-uma-lei-especifica-que-punisse-fraude-em-concursos-publicos",
+   "https://descomplica.com.br/gabarito-enem/questoes/2016-segunda-aplicacao/segundo-dia"
+  ]
+ },
+ "146": {
+  "enunciado": "Numa seleção de emprego, uma pessoa digitou oito textos e cometeu, na ordem: **2, 0, 2, 2, 6, 3, 4 e 5** erros. A avaliação usa a mediana.\n\nA pergunta: qual é a mediana?",
+  "correta": "Em ordem: 0, 2, 2, **2, 3**, 4, 5, 6.\n\nSão oito valores: a mediana é a média do 4º e do 5º, (2 + 3) ÷ 2 = **2,5**. Resposta **B**.",
+  "distratores": {
+   "A": "2,0 é a moda, o valor que mais se repete.",
+   "C": "3,0 é a média aritmética (24 ÷ 8), e não a mediana.",
+   "D": "3,5 é a média de 3 e 4, o 5º e o 6º valores ordenados; os centrais são o 4º e o 5º.",
+   "E": "4,0 é a média dos dois valores do meio da tabela (2 e 6) sem ordenar."
+  },
+  "dica": "Ordene os erros antes de procurar o meio.",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 146 do 2º dia do ENEM 2016, 2ª aplicação (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2016-segunda-aplicacao/segundo-dia/uma-pessoa-esta-disputando-um-processo-de-selecao-para-uma-vaga-de-emprego-em-um-escritorio",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos de estatística e probabilidade",
+    "topico": "medidas de tendência central (médias, moda e mediana)",
+    "subtopico": "Mediana com quantidade par de dados"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** calcular a mediana de um número par de dados.\n\n**O que facilita:** são poucos valores.\n\n**O que dificulta:** tirar a média dos centrais sem ordenar.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H27 de Matemática (calcular medidas de tendência central ou de dispersão de um conjunto de dados expressos em uma tabela de frequências de dados agrupados (não em classes) ou em gráficos).\n\n**Habilidade na questão:** A H27 pede calcular medidas de tendência central de dados em tabela; aqui o passo decisivo é ordenar os oito valores e tomar os dois centrais.",
+   "em_sala": "Calculem moda, média e mediana e discutam qual favorece a candidatura.",
+   "atualidades": "Processos seletivos usam indicadores numéricos para comparar desempenhos.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 146 do 2º dia do ENEM 2016, 2ª aplicação (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2016-segunda-aplicacao/segundo-dia/uma-pessoa-esta-disputando-um-processo-de-selecao-para-uma-vaga-de-emprego-em-um-escritorio",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2016-segunda-aplicacao/segundo-dia/uma-pessoa-esta-disputando-um-processo-de-selecao-para-uma-vaga-de-emprego-em-um-escritorio",
+   "https://descomplica.com.br/gabarito-enem/questoes/2016-segunda-aplicacao/segundo-dia"
+  ]
+ },
+ "147": {
+  "enunciado": "Quem vai ao aeroporto com o próprio carro gasta R$ 10,00 de combustível (ida e volta); quem não vai de carro gasta R$ 80,00 com transporte. O carro ficaria **dois dias** no estacionamento.\n\nA pergunta: qual pode ser, no máximo, o preço da diária para o estacionamento compensar?",
+  "correta": "Com carro: 10 + 2d. Sem carro: 80.\n\n10 + 2d ≤ 80 → d ≤ **35**. Resposta **A**.",
+  "distratores": {
+   "B": "40 é 80 ÷ 2: ignora o combustível.",
+   "C": "45 é (80 + 10) ÷ 2: soma o combustível em vez de descontar.",
+   "D": "70 é o máximo para os dois dias juntos, e a pergunta é a diária.",
+   "E": "90 é 80 + 10, uma soma que não compara as duas opções."
+  },
+  "dica": "Escreva o gasto total de cada opção e compare.",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 147 do 2º dia do ENEM 2016, 2ª aplicação (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2016-segunda-aplicacao/segundo-dia/o-gerente-de-um-estacionamento-proximo-um-grande-aeroporto-sabe-que-um-passageiro-que-utiliza-se",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos algébricos",
+    "topico": "equações e inequações",
+    "subtopico": "Custo com e sem o carro"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** modelar uma comparação de custos com uma inequação.\n\n**O que facilita:** há só uma incógnita.\n\n**O que dificulta:** esquecer o combustível ou os dois dias.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H5 de Matemática (avaliar propostas de intervenção na realidade utilizando conhecimentos numéricos).\n\n**Habilidade na questão:** A H5 pede avaliar propostas de intervenção na realidade utilizando conhecimentos numéricos; aqui o passo decisivo é definir o preço que torna atrativa a proposta do gerente.",
+   "em_sala": "Variem o número de dias e vejam como muda a diária máxima.",
+   "atualidades": "Comparar custo de estacionamento com o de outro transporte é decisão comum em viagens.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 147 do 2º dia do ENEM 2016, 2ª aplicação (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2016-segunda-aplicacao/segundo-dia/o-gerente-de-um-estacionamento-proximo-um-grande-aeroporto-sabe-que-um-passageiro-que-utiliza-se",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2016-segunda-aplicacao/segundo-dia/o-gerente-de-um-estacionamento-proximo-um-grande-aeroporto-sabe-que-um-passageiro-que-utiliza-se",
+   "https://descomplica.com.br/gabarito-enem/questoes/2016-segunda-aplicacao/segundo-dia"
+  ]
+ },
+ "148": {
+  "enunciado": "O IMC é a massa (kg) dividida pelo quadrado da altura (m). No gráfico de IMC por idade para meninos, aos **10 anos** a faixa normal vai de **14 a 18**. Um menino de 10 anos mede **1,20 m** e pesa **30,92 kg**.\n\nA pergunta: para entrar na faixa normal, quantos quilos, no mínimo e no máximo, ele precisa perder?",
+  "correta": "1,20² = 1,44.\n\nMassa no limite superior: 18 × 1,44 = 25,92 kg. Massa no limite inferior: 14 × 1,44 = 20,16 kg.\n\nPerda mínima: 30,92 − 25,92 = **5,00**. Perda máxima: 30,92 − 20,16 = **10,76**. Resposta **D**.",
+  "distratores": {
+   "A": "Não identificamos a conta que leva a esse valor com os dados do enunciado. Passe os limites do gráfico para quilos e subtraia do peso atual.",
+   "B": "Não identificamos a conta que leva a esse valor com os dados do enunciado. Passe os limites do gráfico para quilos e subtraia do peso atual.",
+   "C": "3,47 e 7,47 são as diferenças em unidades de IMC (21,47 − 18 e 21,47 − 14), e não em quilos.",
+   "E": "7,77 e 11,77 saem quando se divide o peso pela altura sem elevar ao quadrado (25,77 − 18 e 25,77 − 14)."
+  },
+  "dica": "Que massa daria IMC 18 para essa altura? E IMC 14?",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 148 do 2º dia do ENEM 2016, 2ª aplicação (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2016-segunda-aplicacao/segundo-dia/o-indice-de-massa-corporal-imc-pode-ser-considerado-uma-alternativa-pratica-facil-e-barata-para",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos algébricos",
+    "topico": "gráficos e funções",
+    "subtopico": "Faixas de IMC lidas em gráfico"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** ler limites num gráfico e inverter a fórmula do IMC.\n\n**O que facilita:** os dois pontos aos 10 anos estão marcados no gráfico.\n\n**O que dificulta:** responder em unidades de IMC em vez de quilos.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H26 de Matemática (analisar informações expressas em gráficos ou tabelas como recurso para a construção de argumentos).\n\n**Habilidade na questão:** A H26 pede analisar informações de gráficos como recurso para a construção de argumentos; aqui o passo decisivo é ler a faixa normal e convertê-la em quilos.",
+   "em_sala": "Discutam os limites do IMC como indicador, sem expor dados de colegas.",
+   "atualidades": "O IMC por idade é usado no acompanhamento do crescimento de crianças e adolescentes.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 148 do 2º dia do ENEM 2016, 2ª aplicação (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2016-segunda-aplicacao/segundo-dia/o-indice-de-massa-corporal-imc-pode-ser-considerado-uma-alternativa-pratica-facil-e-barata-para",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2016-segunda-aplicacao/segundo-dia/o-indice-de-massa-corporal-imc-pode-ser-considerado-uma-alternativa-pratica-facil-e-barata-para",
+   "https://descomplica.com.br/gabarito-enem/questoes/2016-segunda-aplicacao/segundo-dia"
+  ]
+ },
+ "149": {
+  "enunciado": "A base de uma mesa é um retângulo de **105 cm × 120 cm**. O tampo de vidro deve sobrar, de cada lado, no mínimo **4 cm** e no máximo **8 cm**. Opções (cm): 1) 110 × 125; 2) 115 × 125; 3) 115 × 130; 4) 120 × 130; 5) 120 × 135.\n\nA pergunta: qual é o tampo de **menor área** que atende à condição?",
+  "correta": "Como a sobra existe dos dois lados, o tampo deve medir entre 105 + 8 = 113 e 105 + 16 = 121 cm, e entre 120 + 8 = 128 e 120 + 16 = 136 cm.\n\nAtendem os tipos 3, 4 e 5; o de menor área é o **tipo 3**. Resposta **C**.",
+  "distratores": {
+   "A": "O tipo 1 (110 × 125) sobra só 2,5 cm de cada lado, menos que os 4 cm.",
+   "B": "O tipo 2 (115 × 125) sobra 5 cm num sentido, mas só 2,5 cm no outro.",
+   "D": "O tipo 4 atende à condição, mas tem área maior que a do tipo 3.",
+   "E": "O tipo 5 atende à condição, mas é o de maior área."
+  },
+  "dica": "A sobra aparece nos dois lados de cada medida: some duas vezes.",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 149 do 2º dia do ENEM 2016, 2ª aplicação (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2016-segunda-aplicacao/segundo-dia/o-proprietario-de-um-restaurante-deseja-comprar-um-tampo-de-vidro-retangular-para-base-de-uma-mesa",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos geométricos",
+    "topico": "grandezas, unidades de medida e escalas",
+    "subtopico": "Margens de um tampo de vidro"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "desigualdades",
+    "subtopico": "Intervalo de medidas"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** determinar intervalos de medidas e escolher a menor área.\n\n**O que facilita:** as opções são poucas e podem ser testadas.\n\n**O que dificulta:** somar a sobra de um lado só.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H13 de Matemática (avaliar o resultado de uma medição na construção de um argumento consistente).\n\n**Habilidade na questão:** A H13 pede avaliar o resultado de uma medição na construção de um argumento consistente; aqui o passo decisivo é conferir se cada tampo cumpre a sobra nas duas direções.",
+   "em_sala": "Desenhem o tampo sobre a base e marquem as quatro sobras.",
+   "atualidades": "Tampos e vidros sob medida são pedidos considerando a folga além da estrutura.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 149 do 2º dia do ENEM 2016, 2ª aplicação (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2016-segunda-aplicacao/segundo-dia/o-proprietario-de-um-restaurante-deseja-comprar-um-tampo-de-vidro-retangular-para-base-de-uma-mesa",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2016-segunda-aplicacao/segundo-dia/o-proprietario-de-um-restaurante-deseja-comprar-um-tampo-de-vidro-retangular-para-base-de-uma-mesa",
+   "https://descomplica.com.br/gabarito-enem/questoes/2016-segunda-aplicacao/segundo-dia"
+  ]
+ },
+ "150": {
+  "enunciado": "Um remédio é dado em duas doses, com 6 h entre elas. A eficácia **cresce linearmente por 1 h** até 100%, fica no máximo por **2 h** e **cai linearmente** até 20% no instante 6 h. Vem a segunda dose: sobe a 100% em **0,5 h**, fica assim por **3,5 h** e cai linearmente até **50%** ao fim das 12 h.\n\nA pergunta: qual gráfico representa o estudo?",
+  "correta": "Os pontos são (0, 0), (1, 100), (3, 100), (6, 20), (6,5; 100), (10, 100) e (12, 50), ligados por segmentos.\n\nÉ o gráfico da alternativa **C**.",
+  "distratores": {
+   "A": "Nesse gráfico o máximo dura só 1 h (de 1 a 2 h), mas deveria durar 2 h (de 1 a 3 h).",
+   "B": "Faltam a subida inicial a partir de zero e a subida depois da segunda dose: o gráfico salta.",
+   "D": "Os trechos em que a eficácia diminui aparecem como patamares, e não como quedas lineares.",
+   "E": "Em 6 h a curva recomeça de 0%, mas a segunda dose começa com a eficácia em 20%."
+  },
+  "dica": "Marque os instantes 1, 3, 6, 6,5, 10 e 12 h e a eficácia em cada um.",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 150 do 2º dia do ENEM 2016, 2ª aplicação (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2016-segunda-aplicacao/segundo-dia/uma-empresa-farmaceutica-fez-um-estudo-da-eficacia-em-porcentagem-de-um-medicamento-durante-12-h-d",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos algébricos",
+    "topico": "gráficos e funções",
+    "subtopico": "Gráfico por trechos da eficácia de um remédio"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** traduzir uma descrição verbal num gráfico formado por trechos lineares.\n\n**O que facilita:** cada fase tem duração e valor informados.\n\n**O que dificulta:** somar as durações para achar os instantes de mudança.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H15 de Matemática (identificar a relação de dependência entre grandezas).\n\n**Habilidade na questão:** A H15 pede identificar a relação de dependência entre grandezas; aqui o passo decisivo é acompanhar como a eficácia depende do tempo em cada fase.",
+   "em_sala": "Os alunos desenham o gráfico antes de ver as alternativas.",
+   "atualidades": "Intervalos entre doses são definidos a partir de como o efeito do remédio varia no tempo.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 150 do 2º dia do ENEM 2016, 2ª aplicação (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2016-segunda-aplicacao/segundo-dia/uma-empresa-farmaceutica-fez-um-estudo-da-eficacia-em-porcentagem-de-um-medicamento-durante-12-h-d",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2016-segunda-aplicacao/segundo-dia/uma-empresa-farmaceutica-fez-um-estudo-da-eficacia-em-porcentagem-de-um-medicamento-durante-12-h-d",
+   "https://descomplica.com.br/gabarito-enem/questoes/2016-segunda-aplicacao/segundo-dia"
+  ]
+ }
+}
