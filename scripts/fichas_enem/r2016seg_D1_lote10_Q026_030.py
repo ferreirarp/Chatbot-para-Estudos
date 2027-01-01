@@ -10,9 +10,7 @@ lote({"26": "pode-se-admitir-que-experiencia-passada-da-somente-uma-informacao-d
       "28": "na-imagem-o-autor-procura-representar-diferentes-geracoes-de-uma-familia-associada-uma-nocao",
       "29": "o-mercado-tende-gerir-e-regulamentar-todas-atividades-humanas",
       "30": "quando-corte-chegou-ao-rio-de-janeiro-colonia-tinha-acabado-de-passar-por-uma-explosao"},
-     {"kant": ("Artigo com a formulação do imperativo categórico de Kant (SciELO)",
-               "http://scielo.br/pdf/soc/n20/a03n20.pdf", "artigo"),
-      "lac": ("João Baptista de Lacerda e seu Brasil branco, de Lilia Schwarcz (SciELO)",
+     {"lac": ("João Baptista de Lacerda e seu Brasil branco, de Lilia Schwarcz (SciELO)",
               "https://scielo.br/j/hcsm/a/wRVg8H99n65JLwhF9BMbHpF?format=pdf&lang=pt", "artigo"),
       "ouro": ("Imigração portuguesa no Brasil: corrida do ouro e população (Wikipédia)",
                "https://pt.wikipedia.org/wiki/Luso-brasileiro", "wikipedia")})
@@ -37,7 +35,7 @@ q("26",
 q("27",
   "Pede-se **a máxima** (frase que resume uma regra de conduta) da ética da responsabilidade de Hans Jonas. O texto de Boff fala em destruição do planeta e em cuidado com a natureza: procure a frase voltada para as consequências futuras.",
   "Boff fala de uma era com enorme poder de destruição e pede responsabilidade diante dela. A ética de Jonas pede que se pense nos **efeitos futuros** das ações, de modo que as próximas gerações continuem tendo a possibilidade de viver. Resposta **E**.",
-  {"A": "Essa formulação retoma o imperativo de Kant, voltado para o que pode valer como lei para todos, e não para os efeitos sobre o futuro do planeta.",
+  {"A": "A frase pede que a ação possa valer como regra para todos; não fala dos efeitos sobre o planeta nem sobre quem ainda vai nascer.",
    "B": "Fundar a norma no diálogo entre as pessoas é outra proposta ética, que não é a citada no texto.",
    "C": "Buscar a maior felicidade para a maioria é o critério da ética utilitarista.",
    "D": "Fins que justificam os meios dispensam o cuidado que o texto pede."},
@@ -49,7 +47,7 @@ q("27",
   "A H23 pede analisar a importância dos valores éticos; aqui o passo decisivo é escolher o valor que responde ao risco descrito: a responsabilidade pelo futuro.",
   "Apliquem a máxima a uma decisão local, como o destino do lixo, e discutam quem será afetado daqui a décadas.",
   "Mudanças climáticas colocam em debate a responsabilidade com as próximas gerações.",
-  ("kant",))
+  )
 
 q("28",
   "Pede-se **a ideia das elites** que o quadro representa. Compare a cor da pele das três gerações, da avó ao bebê, e observe o gesto da avó, de mãos erguidas como quem agradece. A data também conta: poucos anos depois da Abolição.",
