@@ -10,7 +10,23 @@ pergunta; o tópico "deve descrever o que a pergunta está pedindo. Para isso à
 - Os lotes antigos `r2013*` têm o texto velho: rodá-los desfaz isto.
 - `docs/comentarios_enem.md` ainda descreve o formato antigo; a mudar quando ela aprovar o modelo.
 
-## RESUMO PARA RETOMAR (sessão fichas, 01/01/2027, 2016 2ª aplicação D1, Humanas Q1-10; ler primeiro)
+## RESUMO PARA RETOMAR (sessão fichas, 01/01/2027, 2016 2ª aplicação D1, Humanas Q11-45; ler primeiro)
+
+**Feito (pedido da Roberta de 01/01):** **Q11-45, 35 fichas** (lotes `r2016seg_D1_lote07..13`, comum `r2016seg_D1_hum.py`)
+e os três ajustes: Q1 B (GM monta no Brasil desde 1925), Q7 (fonte nova sobre o consulado plebeu, no lugar da página
+"Plebe") e Q9 D (aviso "Sete Dias" → Seis Dias). **As Humanas do 1º dia (Q1-45) estão completas.**
+- Resolução às cegas: 35 letras anotadas antes de ver gabarito e Descomplica; **nenhuma diferiu**.
+- Descomplica: endereços tirados dos links da página de índice (aberta com curl), casados pelo texto; letra lida em 34.
+  A Q31 não está no índice: usa a resolução do Memorize Vestibular (achada em busca, letra B).
+- Fatos de fora da questão: **só trechos devolvidos por busca (Firecrawl), não a página inteira** (não há WebFetch nesta
+  sessão, e o curl não alcança esses sites). Q14 (Mercator), Q16 (TSE), Q18 (artigo UFRN), Q24 (Wikipédia), Q28
+  (SciELO), Q30 (Wikipédia), Q39 (Brasil Escola), Q1 (AutoData, artigo de 2025; o de 26/01/2021 não apareceu), Q7.
+- **Para a revisão:** Q41 (o mapa não prova a causa "baixo investimento"; E sai por eliminação); Q21 (E; a D cai pelo
+  "antilusitano"); Q32 (a prova diz "dirige do lado direito", mas o mapa mostra o lado do motorista no carro).
+- Verificador: 6710 fichas, os mesmos 11 erros; `manutencao.py --so-verificar`: 585 pendências, como antes.
+- **Próximo:** nada em andamento. Outra prova só com novo pedido.
+
+## RESUMO PARA RETOMAR (sessão fichas, 01/01/2027, 2016 2ª aplicação D1, Humanas Q1-10; anterior)
 
 **Feito (pedido da Roberta de 01/01, teste pequeno):** **Q1-10, 10 fichas** (lote `r2016seg_D1_lote06_Q001_010.py`),
 formato novo de `enunciado`. E **Q157 de 2020 digital D2**, alternativa B corrigida (16 + 2 = 18; o que não bate é o padrão).
