@@ -34,9 +34,10 @@ def lote(slugs, fontes_extras=()):
         EXTRAS[ch] = u
 
 
-def q(k, enun, correta, dist, dica, classif, objetivo, facilita, dificulta, argumento, sala, atual, extras=()):
+def q(k, enun, correta, dist, dica, classif, objetivo, facilita, dificulta, argumento, sala, atual, extras=(), alunos=()):
+    """alunos: chaves de recursos extras mostrados ao estudante (quando não há página do Descomplica)."""
     urls = tuple(EXTRAS[x] for x in extras)
-    F[k] = mc(enun, correta, dist, dica, recs(k), classif,
+    F[k] = mc(enun, correta, dist, dica, recs(k, *[(x, "correta") for x in alunos]), classif,
               prof(k, objetivo, facilita, dificulta, argumento),
               sala, atual, recsp(k, *extras) if extras else recsp(k), fontes(k) + urls)
     F[k]["pesquisado_em"] = "2027-01-01"
