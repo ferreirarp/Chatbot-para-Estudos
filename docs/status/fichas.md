@@ -1,3 +1,15 @@
+## RESUMO PARA RETOMAR (sessão fichas, 01/01/2027, 2009 D2 completo; ler primeiro)
+
+**Feito (pedido da Roberta de 01/01):** 2009 regular D2, **Q146-180, 35 fichas** (lotes 7 e 8). **A prova está completa:
+Q91-180, 90 fichas.** As 35 contas (Python) e as 35 letras do Descomplica conferem com o banco; nenhuma ficou de fora.
+- Q142: atualidade agora diz "estudo publicado na Revista Brasileira de Cancerologia aponta".
+- Atualidades de Q146-180: frases gerais, sem número nem data, sem busca.
+- **Para a revisão:** Q149, os cruzamentos das 5 alternativas foram medidos nos pixels (só a E forma o ciclo);
+  Q153, a ficha lê a face α como **face lateral** do prisma I (pela figura isso não é óbvio; é a leitura que dá
+  triângulos, o gabarito).
+- Verificador: 6574 fichas, os mesmos 10 erros; `manutencao.py --so-verificar`: 585 pendências, como antes.
+- **Próximo:** nada em andamento. Outra prova só com novo pedido.
+
 ## RESUMO PARA RETOMAR (sessão fichas, 01/01/2027, Matemática; ler primeiro; os de baixo valem para o resto)
 
 **Feito (pedido da Roberta de 01/01):** 2009 regular D2, **Matemática Q136-145, 10 fichas** (lote

@@ -3514,5 +3514,793 @@
    "https://descomplica.com.br/gabarito-enem/questoes/2009/segundo-dia/segundo-as-regras-da-formula-1-o-peso-minimo-do-carro-de-tanque-vazio-com-o-piloto-e-de-605-kg-e-a-gasolina/",
    "https://descomplica.com.br/gabarito-enem/questoes/2009/segundo-dia"
   ]
+ },
+ "164": {
+  "enunciado": "Um terreno retangular de **3 km × 2 km** tem, no canto inferior esquerdo, uma área de ouro em forma de quarto de círculo de raio **1 km**. Três irmãos dividem o terreno com duas retas que saem desse canto, de modo que cada um fique com um terço da área de ouro. João fica com a parte de cima, junto à lateral esquerda. Use √3/3 = 0,58.\n\nA pergunta: que porcentagem da área do terreno coube a João?",
+  "correta": "Terços iguais do quarto de círculo significam ângulos iguais: 90° ÷ 3 = 30°. A parte de João é um triângulo retângulo com altura 2 km e ângulo de 30° junto à lateral.\n\nA base é 2 × tg 30° = 2 × 0,58 = 1,16 km, e a área é 1,16 × 2 ÷ 2 = 1,16 km². Em 6 km², isso é cerca de **19%**. Resposta **E**.",
+  "distratores": {
+   "A": "Não identificamos a conta que leva a esse valor com os dados do enunciado. João tem um triângulo pequeno, bem menor que metade do terreno.",
+   "B": "43% é, aproximadamente, a parte que coube a José, o triângulo de baixo.",
+   "C": "37% é, aproximadamente, a parte que coube a Pedro, a do meio.",
+   "D": "33% é um terço. Cada irmão tem um terço da área de ouro, mas não um terço do terreno."
+  },
+  "dica": "Se as três fatias de ouro são iguais, quanto mede o ângulo de cada uma?",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 164 da prova azul do 2º dia do ENEM 2009 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2009/segundo-dia/ao-morrer-o-pai-de-joao-pedro-e-jose-deixou-como-heranca-um-terreno-retangular-de-3-km-x-2-km-que/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos geométricos",
+    "topico": "trigonometria do ângulo agudo",
+    "subtopico": "Tangente de 30° na divisão de um terreno"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** usar setores iguais e a tangente para calcular a área de um triângulo.\n\n**O que facilita:** o valor de tg 30° é dado.\n\n**O que dificulta:** perceber que dividir o ouro em partes iguais não divide o terreno em partes iguais.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H8 de Matemática (resolver situação-problema que envolva conhecimentos geométricos de espaço e forma).\n\n**Habilidade na questão:** A H8 pede resolver situação-problema que envolva conhecimentos geométricos de espaço e forma; aqui o passo decisivo é transformar a divisão do ouro em ângulos de 30° e calcular o triângulo de João.",
+   "em_sala": "Peça que os alunos calculem as áreas de Pedro e José e confiram se as três somam 6 km².",
+   "atualidades": "Partilhas de terrenos em heranças usam cálculos de área como este, em geral feitos por topógrafos.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 164 da prova azul do 2º dia do ENEM 2009 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2009/segundo-dia/ao-morrer-o-pai-de-joao-pedro-e-jose-deixou-como-heranca-um-terreno-retangular-de-3-km-x-2-km-que/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2009/segundo-dia/ao-morrer-o-pai-de-joao-pedro-e-jose-deixou-como-heranca-um-terreno-retangular-de-3-km-x-2-km-que/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2009/segundo-dia"
+  ]
+ },
+ "165": {
+  "enunciado": "Doze times se inscreveram num torneio. Primeiro sorteiam-se **4 times** para o Grupo A. Depois, entre esses 4, sorteiam-se **2** para o jogo de abertura: o primeiro joga em casa e o segundo é o visitante.\n\nA pergunta: que técnicas de contagem dão o total de escolhas do Grupo A e do jogo de abertura?",
+  "correta": "No Grupo A, a ordem do sorteio não muda o grupo: é **combinação** (12 tomados 4 a 4). No jogo, quem sai primeiro joga em casa, então a ordem importa: é **arranjo** (4 tomados 2 a 2). Resposta **A**.",
+  "distratores": {
+   "B": "Está invertido: o grupo não depende de ordem, e o jogo depende.",
+   "C": "Permutação ordena todos os elementos de um conjunto; no jogo escolhem-se só 2 dos 4 times.",
+   "D": "O jogo não é combinação, porque trocar mandante e visitante muda o jogo.",
+   "E": "O grupo não é arranjo, porque os mesmos 4 times em outra ordem formam o mesmo grupo."
+  },
+  "dica": "Pergunte, em cada sorteio: se eu trocar a ordem dos sorteados, o resultado muda?",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 165 da prova azul do 2º dia do ENEM 2009 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2009/segundo-dia/doze-times-se-inscreveram-em-um-torneio-de-futebol-amador-o-jogo-de-abertura-torneio-foi/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "princípios de contagem",
+    "subtopico": "Diferença entre combinação e arranjo"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** distinguir situações em que a ordem importa das em que não importa.\n\n**O que facilita:** o enunciado diz que o primeiro sorteado joga em casa.\n\n**O que dificulta:** os nomes das técnicas se confundem.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H2 de Matemática (identificar padrões numéricos ou princípios de contagem).\n\n**Habilidade na questão:** A H2 pede identificar padrões numéricos ou princípios de contagem; aqui o passo decisivo é ver em qual dos dois sorteios a ordem altera o resultado.",
+   "em_sala": "Liste todos os grupos e jogos num caso pequeno, com quatro times e grupos de dois.",
+   "atualidades": "Sorteios de campeonatos esportivos são um exemplo conhecido dessas duas formas de contar.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 165 da prova azul do 2º dia do ENEM 2009 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2009/segundo-dia/doze-times-se-inscreveram-em-um-torneio-de-futebol-amador-o-jogo-de-abertura-torneio-foi/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2009/segundo-dia/doze-times-se-inscreveram-em-um-torneio-de-futebol-amador-o-jogo-de-abertura-torneio-foi/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2009/segundo-dia"
+  ]
+ },
+ "166": {
+  "enunciado": "Um mapa do Brasil mostra capitais numeradas e o segmento de Brasília (DF) a Belém, quase na direção norte. O avião AII sai de Brasília numa direção que forma **135° no sentido horário** com a rota Brasília–Belém e pousa numa capital. Ali, Carlos embarca no AIII, cuja direção forma **90° no sentido anti-horário** com a direção do AII.\n\nA pergunta: onde foi a conexão e para onde Carlos embarcou?",
+  "correta": "Girando 135° no sentido horário a partir do norte, chega-se ao **sudeste**: a capital nessa direção é Belo Horizonte.\n\nDepois, 90° no sentido anti-horário a partir do sudeste é o **nordeste**. Saindo de Belo Horizonte para nordeste, chega-se a Salvador. Resposta **B**.",
+  "distratores": {
+   "A": "Curitiba fica a sudoeste de Belo Horizonte: é o resultado de girar os 90° no sentido horário, e não no anti-horário.",
+   "C": "Boa Vista fica a noroeste de Brasília: é o resultado de girar os 135° no sentido anti-horário.",
+   "D": "Goiânia não está na direção sudeste a partir de Brasília.",
+   "E": "Goiânia não está na direção sudeste a partir de Brasília."
+  },
+  "dica": "Marque o norte no sentido de Belém e gire como um relógio para o primeiro ângulo e ao contrário para o segundo.",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 166 da prova azul do 2º dia do ENEM 2009 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2009/segundo-dia/rotas-aereas-sao-como-pontes-que-ligam-cidades-estados-ou-paises-o-mapa-seguir-mostra-os-estados/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos geométricos",
+    "topico": "ângulos",
+    "subtopico": "Rotações e direções num mapa"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** aplicar ângulos com sentido de giro para localizar cidades num mapa.\n\n**O que facilita:** a rota de referência aponta quase para o norte.\n\n**O que dificulta:** trocar sentido horário por anti-horário e esquecer que o segundo giro se mede a partir da direção do AII.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H6 de Matemática (interpretar a localização e a movimentação de pessoas/objetos no espaço tridimensional e sua representação no espaço bidimensional).\n\n**Habilidade na questão:** A H6 pede interpretar a localização e a movimentação de pessoas ou objetos no espaço e sua representação; aqui o passo decisivo é converter os ângulos em direções no mapa.",
+   "em_sala": "Peça que os alunos usem um transferidor sobre o mapa e tracem as duas rotas.",
+   "atualidades": "A navegação aérea indica direções por ângulos medidos no sentido horário a partir do norte.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 166 da prova azul do 2º dia do ENEM 2009 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2009/segundo-dia/rotas-aereas-sao-como-pontes-que-ligam-cidades-estados-ou-paises-o-mapa-seguir-mostra-os-estados/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2009/segundo-dia/rotas-aereas-sao-como-pontes-que-ligam-cidades-estados-ou-paises-o-mapa-seguir-mostra-os-estados/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2009/segundo-dia"
+  ]
+ },
+ "167": {
+  "enunciado": "Um quadro mostra as áreas dos biomas brasileiros; o Pantanal tem **150 355 km²**. Um campo de futebol mede **120 m × 90 m**.\n\nA pergunta: a área do Pantanal corresponde a quantos campos de futebol?",
+  "correta": "Campo: 120 × 90 = 10 800 m².\n\nPantanal: 150 355 km² = 150 355 × 10⁶ m².\n\nDivisão: 150 355 000 000 ÷ 10 800 ≈ 13 900 000, ou cerca de **14 000 000** de campos. Resposta **E**.",
+  "distratores": {
+   "A": "1 400 é dez mil vezes menor que o correto: falta a conversão de km² para m².",
+   "B": "14 000 aparece quando se usa 1 km² = 1 000 m²; o certo é 1 000 000 m².",
+   "C": "140 000 é cem vezes menor que o correto: 1 km² tem um milhão de metros quadrados.",
+   "D": "1 400 000 é dez vezes menor que o correto; confira as potências de 10."
+  },
+  "dica": "Quantos metros quadrados tem um quilômetro quadrado?",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 167 da prova azul do 2º dia do ENEM 2009 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2009/segundo-dia/o-quadro-apresenta-informacoes-da-area-aproximada-de-cada-bioma-brasileiro/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos geométricos",
+    "topico": "grandezas, unidades de medida e escalas",
+    "subtopico": "Conversão de km² em m²"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** converter unidades de área e comparar áreas.\n\n**O que facilita:** a resposta só exige a ordem de grandeza.\n\n**O que dificulta:** a conversão de área usa o fator ao quadrado (1 000 × 1 000).\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H25 de Matemática (resolver problema com dados apresentados em tabelas ou gráficos).\n\n**Habilidade na questão:** A H25 pede resolver problema com dados apresentados em tabelas; aqui o passo decisivo é escolher no quadro a área do Pantanal e convertê-la para a unidade do campo.",
+   "em_sala": "Calcule quantos campos cabem no bairro ou no município da escola.",
+   "atualidades": "Notícias sobre queimadas e desmatamento costumam usar o campo de futebol como comparação de área.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 167 da prova azul do 2º dia do ENEM 2009 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2009/segundo-dia/o-quadro-apresenta-informacoes-da-area-aproximada-de-cada-bioma-brasileiro/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2009/segundo-dia/o-quadro-apresenta-informacoes-da-area-aproximada-de-cada-bioma-brasileiro/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2009/segundo-dia"
+  ]
+ },
+ "168": {
+  "enunciado": "Uma tabela traz a cotação mensal da caixa de ovos em Brasília, de outubro de 2007 a abril de 2008: R$ 83,00; 73,10; 81,60; 82,00; 85,30; 84,00; 84,60.\n\nA pergunta: qual é a **mediana** dessas cotações?",
+  "correta": "Em ordem crescente: 73,10; 81,60; 82,00; **83,00**; 84,00; 84,60; 85,30.\n\nSão sete valores, e a mediana é o quarto: **R$ 83,00**. Resposta **D**.",
+  "distratores": {
+   "A": "73,10 é o menor valor, e não o central.",
+   "B": "Não identificamos a conta que leva a esse valor com os dados do enunciado. A mediana de sete valores é um deles, o quarto em ordem.",
+   "C": "82,00 é o quarto valor na ordem da tabela, sem colocar os dados em ordem crescente.",
+   "E": "85,30 é o maior valor, e não o central."
+  },
+  "dica": "Ordene antes de procurar o valor do meio.",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 168 da prova azul do 2º dia do ENEM 2009 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2009/segundo-dia/na-tabela-sao-apresentados-dados-da-cotacao-mensal-ovo-extra-branco-vendido-no-atacado/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos de estatística e probabilidade",
+    "topico": "medidas de tendência central (médias, moda e mediana)",
+    "subtopico": "Mediana de uma série de preços"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** calcular a mediana de um conjunto com número ímpar de dados.\n\n**O que facilita:** são poucos dados.\n\n**O que dificulta:** pegar o valor central sem ordenar.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H27 de Matemática (calcular medidas de tendência central ou de dispersão de um conjunto de dados expressos em uma tabela de frequências de dados agrupados (não em classes) ou em gráficos).\n\n**Habilidade na questão:** A H27 pede calcular medidas de tendência central de um conjunto de dados expressos em tabela; aqui o passo decisivo é ordenar as cotações e tomar a quarta.",
+   "em_sala": "Compare a mediana com a média e discuta o efeito da cotação baixa de novembro.",
+   "atualidades": "Índices de preços e pesquisas de mercado usam medidas como a mediana para resumir cotações.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 168 da prova azul do 2º dia do ENEM 2009 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2009/segundo-dia/na-tabela-sao-apresentados-dados-da-cotacao-mensal-ovo-extra-branco-vendido-no-atacado/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2009/segundo-dia/na-tabela-sao-apresentados-dados-da-cotacao-mensal-ovo-extra-branco-vendido-no-atacado/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2009/segundo-dia"
+  ]
+ },
+ "169": {
+  "enunciado": "Uma canaleta tem corte em forma de trapézio isósceles. Antes da reforma (figura I): bases de **30 m** e **20 m**, altura **2,5 m**, vazão de **1 050 m³/s**. Depois (figura II): bases de **49 m** e **41 m**, altura **2,0 m**. A vazão é Q = A·v, e a velocidade não muda.\n\nA pergunta: qual será a nova vazão?",
+  "correta": "Área I: (30 + 20) × 2,5 ÷ 2 = 62,5 m². Área II: (49 + 41) × 2 ÷ 2 = 90 m².\n\nVelocidade: 1 050 ÷ 62,5 = 16,8 m/s. Nova vazão: 16,8 × 90 = **1 512 m³/s**. Resposta **D**.",
+  "distratores": {
+   "A": "90 é a área do novo trapézio, em m², e não a vazão.",
+   "B": "Não identificamos a conta que leva a esse valor com os dados do enunciado. A área aumenta, então a vazão não pode diminuir.",
+   "C": "1 050 é a vazão antiga: a área muda com a reforma, então a vazão também muda.",
+   "E": "2 009 é 49 × 41, o produto das duas bases novas, que não dá área nem vazão."
+  },
+  "dica": "Com a mesma velocidade, a vazão é proporcional à área. Calcule as duas áreas.",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 169 da prova azul do 2º dia do ENEM 2009 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2009/segundo-dia/vazao-rio-tiete-em-sao-paulo-constitui-preocupacao-constante-nos-periodos-chuvosos-em-alguns/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos geométricos",
+    "topico": "comprimentos, áreas e volumes",
+    "subtopico": "Área de trapézio e vazão"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** calcular áreas de trapézios e usar a proporcionalidade entre área e vazão.\n\n**O que facilita:** as medidas estão nas figuras.\n\n**O que dificulta:** as figuras trazem muitos números e é preciso identificar bases e altura.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H18 de Matemática (avaliar propostas de intervenção na realidade envolvendo variação de grandezas).\n\n**Habilidade na questão:** A H18 pede avaliar propostas de intervenção na realidade envolvendo variação de grandezas; aqui a reforma é a intervenção, e o passo decisivo é medir quanto a nova área aumenta a vazão.",
+   "em_sala": "Peça que os alunos calculem o aumento percentual da área e da vazão e comparem.",
+   "atualidades": "Obras de canalização contra enchentes são dimensionadas pela vazão que o canal precisa suportar.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 169 da prova azul do 2º dia do ENEM 2009 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2009/segundo-dia/vazao-rio-tiete-em-sao-paulo-constitui-preocupacao-constante-nos-periodos-chuvosos-em-alguns/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2009/segundo-dia/vazao-rio-tiete-em-sao-paulo-constitui-preocupacao-constante-nos-periodos-chuvosos-em-alguns/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2009/segundo-dia"
+  ]
+ },
+ "170": {
+  "enunciado": "Cada ponto de uma foto digital ocupa 3 bytes, e a compressão reduz o tamanho em **95%**. João tirou **150 fotos** com uma câmera de **2 megapixels**. Os dispositivos disponíveis: CD de 700 MB, pendrive de 1 GB, HD de 16 GB, memory stick de 16 MB e cartão de 64 MB.\n\nA pergunta: em qual as fotos cabem com a menor sobra de espaço?",
+  "correta": "Foto sem compressão: 2 000 000 × 3 = 6 MB. Com redução de 95%, sobram 5%: 0,3 MB.\n\n150 fotos: **45 MB**. O menor dispositivo que comporta isso é o cartão de 64 MB. Resposta **E**.",
+  "distratores": {
+   "A": "Cabem num CD, mas a sobra é muito maior que num cartão de 64 MB.",
+   "B": "1 GB seria a escolha sem compressão (150 × 6 MB = 900 MB); com ela, sobra espaço demais.",
+   "C": "Cabem num HD de 16 GB, com a maior sobra de todas.",
+   "D": "16 MB não bastam para 45 MB."
+  },
+  "dica": "Reduzir em 95% significa ficar com quanto do tamanho original?",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 170 da prova azul do 2º dia do ENEM 2009 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2009/segundo-dia/resolucao-das-cameras-digitais-modernas-e-dada-em-megapixels-unidade-de-medida-que-representa/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "porcentagem e juros",
+    "subtopico": "Compressão de arquivos e unidades de armazenamento"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** aplicar uma redução percentual e comparar com capacidades.\n\n**O que facilita:** as conversões são decimais, como diz o enunciado.\n\n**O que dificulta:** interpretar a redução de 95% e escolher a menor capacidade suficiente.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H4 de Matemática (avaliar a razoabilidade de um resultado numérico na construção de argumentos sobre afirmações quantitativas).\n\n**Habilidade na questão:** A H4 pede avaliar a razoabilidade de um resultado numérico na construção de argumentos; aqui o passo decisivo é julgar cada dispositivo pelo tamanho total das fotos.",
+   "em_sala": "Peça que os alunos vejam o tamanho de uma foto do próprio celular e estimem quantas cabem num cartão.",
+   "atualidades": "Formatos de imagem comprimida continuam sendo usados para economizar espaço e acelerar o envio de fotos.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 170 da prova azul do 2º dia do ENEM 2009 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2009/segundo-dia/resolucao-das-cameras-digitais-modernas-e-dada-em-megapixels-unidade-de-medida-que-representa/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2009/segundo-dia/resolucao-das-cameras-digitais-modernas-e-dada-em-megapixels-unidade-de-medida-que-representa/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2009/segundo-dia"
+  ]
+ },
+ "171": {
+  "enunciado": "Na Mega-Sena, uma aposta de seis dezenas custava R$ 1,50. Uma pessoa quer gastar **R$ 126,00** e acertar a **quina** (cinco dezenas). Ela pode fazer **84 apostas** de seis dezenas, sem cinco números em comum, ou **uma aposta de nove dezenas**.\n\nA pergunta: a probabilidade de acertar a quina com a aposta única é quantas vezes menor?",
+  "correta": "Cada aposta de 6 dezenas contém C(6,5) = 6 quinas. Nas 84 apostas, sem repetição: 84 × 6 = 504 quinas.\n\nA aposta de 9 dezenas contém C(9,5) = 126 quinas.\n\n504 ÷ 126 = **4 vezes menor**. Resposta **C**.",
+  "distratores": {
+   "A": "Não identificamos a conta que leva a esse valor com os dados do enunciado. Conte quantas quinas diferentes cada forma de apostar cobre.",
+   "B": "Não identificamos a conta que leva a esse valor com os dados do enunciado. Conte quantas quinas diferentes cada forma de apostar cobre.",
+   "D": "Não identificamos a conta que leva a esse valor com os dados do enunciado. A razão entre 504 e 126 quinas é 4.",
+   "E": "14 é 84 ÷ 6: divide o número de apostas pelo de quinas por aposta, sem contar as quinas da aposta de nove dezenas."
+  },
+  "dica": "Quantos grupos de cinco dezenas cada forma de apostar cobre?",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 171 da prova azul do 2º dia do ENEM 2009 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2009/segundo-dia/populacao-brasileira-sabe-pelo-menos-intuitivamente-que-probabilidade-de-acertar/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos de estatística e probabilidade",
+    "topico": "noções de probabilidade",
+    "subtopico": "Quinas cobertas por diferentes apostas"
+   },
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "princípios de contagem",
+    "subtopico": "Combinações na Mega-Sena"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** comparar probabilidades contando combinações favoráveis.\n\n**O que facilita:** o total de resultados possíveis é o mesmo, basta comparar os casos favoráveis.\n\n**O que dificulta:** entender que o que se conta são as quinas cobertas.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H30 de Matemática (avaliar propostas de intervenção na realidade utilizando conhecimentos de estatística e probabilidade).\n\n**Habilidade na questão:** A H30 pede avaliar propostas de intervenção na realidade utilizando probabilidade; aqui o passo decisivo é comparar as duas estratégias de aposta, de mesmo custo, pelas quinas que cobrem.",
+   "em_sala": "Discuta por que, mesmo na melhor estratégia, a chance continua muito pequena.",
+   "atualidades": "Discussões sobre apostas e jogos se beneficiam desse tipo de cálculo, que mostra quão improvável é ganhar.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 171 da prova azul do 2º dia do ENEM 2009 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2009/segundo-dia/populacao-brasileira-sabe-pelo-menos-intuitivamente-que-probabilidade-de-acertar/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2009/segundo-dia/populacao-brasileira-sabe-pelo-menos-intuitivamente-que-probabilidade-de-acertar/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2009/segundo-dia"
+  ]
+ },
+ "172": {
+  "enunciado": "Um texto informa que, de janeiro a maio de 2009, o Brasil gastou US$ 2,84 bilhões importando petróleo e recebeu US$ 2,24 bilhões exportando. Em maio, o preço do metro cúbico era US$ 340 (importado) e US$ 230 (exportado). O quadro mostra, para o mesmo período, **9,00** milhões de m³ importados e **11,00** milhões exportados. De junho a dezembro, os volumes seriam **7/5** desses.\n\nA pergunta: com os mesmos preços, qual seria a diferença entre gasto e receita em 2009?",
+  "correta": "Janeiro a maio: 2,84 − 2,24 = 0,60 bilhão.\n\nJunho a dezembro: importação de 9 × 7/5 = 12,6 milhões de m³ × 340 = 4,284 bilhões; exportação de 11 × 7/5 = 15,4 milhões × 230 = 3,542 bilhões. Diferença: 0,742 bilhão.\n\nTotal: 0,60 + 0,742 ≈ **1,34 bilhão de dólares**. Resposta **C**.",
+  "distratores": {
+   "A": "600 milhões é só a diferença de janeiro a maio.",
+   "B": "840 milhões é 7/5 de 600: a diferença de junho a dezembro calculada sobre os valores em dólares, sem somar o primeiro período.",
+   "D": "1,44 bilhão é 600 + 840: aplica 7/5 aos dólares de janeiro a maio, em vez de usar os volumes e os preços de maio.",
+   "E": "Não identificamos a conta que leva a esse valor com os dados do enunciado. A diferença total, com os preços de maio, é de cerca de 1,34 bilhão."
+  },
+  "dica": "Calcule o segundo período com volume × preço de maio e depois some o primeiro período.",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 172 da prova azul do 2º dia do ENEM 2009 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2009/segundo-dia/nos-ultimos-anos-o-volume-de-petroleo-exportado-pelo-brasil-tem-mostrado-expressiva-tendencia-de/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "razões e proporções",
+    "subtopico": "Volume, preço e saldo em dois períodos"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** combinar dados de texto e tabela para projetar valores.\n\n**O que facilita:** os valores de janeiro a maio já vêm em dólares.\n\n**O que dificulta:** o preço médio de maio só vale para a projeção, e o texto traz muitos dados.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H25 de Matemática (resolver problema com dados apresentados em tabelas ou gráficos).\n\n**Habilidade na questão:** A H25 pede resolver problema com dados apresentados em tabelas; aqui o passo decisivo é tirar do quadro os volumes de 2009 e projetá-los com os preços do texto.",
+   "em_sala": "Peça que os alunos separem os dados em duas listas: os que entram na conta e os que só dão contexto.",
+   "atualidades": "O saldo entre exportação e importação de petróleo segue sendo um tema do noticiário econômico.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 172 da prova azul do 2º dia do ENEM 2009 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2009/segundo-dia/nos-ultimos-anos-o-volume-de-petroleo-exportado-pelo-brasil-tem-mostrado-expressiva-tendencia-de/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2009/segundo-dia/nos-ultimos-anos-o-volume-de-petroleo-exportado-pelo-brasil-tem-mostrado-expressiva-tendencia-de/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2009/segundo-dia"
+  ]
+ },
+ "173": {
+  "enunciado": "Uma vela em forma de pirâmide quadrada tem **19 cm** de altura e base de **6 cm** de aresta. Ela é feita de 4 blocos de mesma altura, separados por vãos de **1 cm**. O bloco de cima é uma pequena pirâmide com base de **1,5 cm**.\n\nA pergunta: sem a pirâmide do topo, quanta parafina será gasta por vela?",
+  "correta": "São 3 vãos de 1 cm, então a parafina ocupa 19 − 3 = 16 cm de altura, 4 cm por bloco.\n\nPirâmide inteira: 6² × 16 ÷ 3 = 192 cm³. Topo: 1,5² × 4 ÷ 3 = 3 cm³.\n\nGasto: 192 − 3 = **189 cm³**. Resposta **B**.",
+  "distratores": {
+   "A": "Não identificamos a conta que leva a esse valor com os dados do enunciado. Retirando só o topo de 3 cm³ dos 192 cm³, o resultado é 189.",
+   "C": "192 é o volume da pirâmide inteira; falta retirar o topo.",
+   "D": "216 é 6² × 18 ÷ 3: desconta só 1 cm de vão na altura e não retira o topo.",
+   "E": "540 é 6² × 15: calcula como um prisma, sem dividir por 3."
+  },
+  "dica": "Os vãos não têm parafina. Depois de tirá-los, monte a pirâmide inteira e retire o topo.",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 173 da prova azul do 2º dia do ENEM 2009 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2009/segundo-dia/uma-fabrica-produz-velas-de-parafina-em-forma-de-piramide-quadrangular-regular-com-19-cm-de-altura/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos geométricos",
+    "topico": "comprimentos, áreas e volumes",
+    "subtopico": "Volume de pirâmide e de troncos"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** calcular o volume de um sólido formado por troncos de pirâmide.\n\n**O que facilita:** os troncos podem ser tratados como a pirâmide inteira menos o topo.\n\n**O que dificulta:** descontar os vãos da altura antes de calcular.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H14 de Matemática (avaliar proposta de intervenção na realidade utilizando conhecimentos geométricos relacionados a grandezas e medidas).\n\n**Habilidade na questão:** A H14 pede avaliar proposta de intervenção na realidade utilizando conhecimentos geométricos; aqui o passo decisivo é calcular a parafina do novo modelo pela diferença entre duas pirâmides.",
+   "em_sala": "Peça que os alunos calculem o volume de cada tronco e confiram a soma.",
+   "atualidades": "Calcular o material gasto em um molde é um passo comum para definir o custo de produtos artesanais.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 173 da prova azul do 2º dia do ENEM 2009 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2009/segundo-dia/uma-fabrica-produz-velas-de-parafina-em-forma-de-piramide-quadrangular-regular-com-19-cm-de-altura/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2009/segundo-dia/uma-fabrica-produz-velas-de-parafina-em-forma-de-piramide-quadrangular-regular-com-19-cm-de-altura/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2009/segundo-dia"
+  ]
+ },
+ "174": {
+  "enunciado": "Um ponto P está numa circunferência de raio r, **no ponto mais à esquerda** dela, como mostra a figura. Q é a projeção de P sobre o eixo x. P percorre, no sentido anti-horário, um arco de comprimento **d ≤ r**.\n\nA pergunta: que distância Q percorre no eixo x?",
+  "correta": "O ângulo central, em radianos, é d/r. P começa à esquerda do centro, a uma distância horizontal r. Depois do giro, essa distância passa a ser r cos(d/r).\n\nQ anda a diferença: r − r cos(d/r) = **r(1 − cos(d/r))**. Resposta **B**.",
+  "distratores": {
+   "A": "Com seno, a fórmula valeria para um ponto que saísse do alto ou da parte de baixo do círculo, e não da esquerda.",
+   "C": "A tangente não dá a projeção de um ponto da circunferência sobre o eixo.",
+   "D": "O ângulo em radianos é arco dividido por raio (d/r), e não r/d.",
+   "E": "O ângulo em radianos é d/r, e não r/d; além disso, falta subtrair da posição inicial."
+  },
+  "dica": "Quanto mede o ângulo central? E quanto a projeção de P se aproxima do centro?",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 174 da prova azul do 2º dia do ENEM 2009 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2009/segundo-dia/considere-um-ponto-p-em-uma-circunferencia-de-raio-r-no-plano-cartesiano-seja-q-projecao/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos algébricos",
+    "topico": "relações no ciclo trigonométrico e funções trigonométricas",
+    "subtopico": "Arco em radianos e projeção sobre o eixo"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** relacionar comprimento de arco, ângulo em radianos e cosseno.\n\n**O que facilita:** testar d = 0 elimina alternativas.\n\n**O que dificulta:** identificar de onde P parte na figura.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H19 de Matemática (identificar representações algébricas que expressem a relação entre grandezas).\n\n**Habilidade na questão:** A H19 pede identificar representações algébricas que expressem a relação entre grandezas; aqui o passo decisivo é escrever o deslocamento de Q em função do arco d.",
+   "em_sala": "Use um programa de geometria dinâmica para mover P e acompanhar Q.",
+   "atualidades": "Movimentos circulares e suas projeções aparecem no estudo de oscilações e em animações de computador.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 174 da prova azul do 2º dia do ENEM 2009 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2009/segundo-dia/considere-um-ponto-p-em-uma-circunferencia-de-raio-r-no-plano-cartesiano-seja-q-projecao/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2009/segundo-dia/considere-um-ponto-p-em-uma-circunferencia-de-raio-r-no-plano-cartesiano-seja-q-projecao/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2009/segundo-dia"
+  ]
+ },
+ "175": {
+  "enunciado": "Um indicador é a média entre TC = NV/NF e TA = NA/NV, em que NF é o número de famílias estimadas, NV o de cadastros válidos e NA o de atualizados. Num município, o indicador é **0,6**; dobrando NF, cairia para **0,5**. Além disso, NA + NV = 3 600.\n\nA pergunta: quanto vale NF?",
+  "correta": "Média 0,6: TC + TA = 1,2. Com NF dobrado, TC vira a metade: TC/2 + TA = 1,0. Subtraindo, TC = 0,4 e TA = 0,8.\n\nEntão NV = 0,4 NF e NA = 0,8 NV = 0,32 NF. Logo 0,72 NF = 3 600 e NF = **5 000**. Resposta **C**.",
+  "distratores": {
+   "A": "10 000 é o dobro de NF, o valor da situação hipotética.",
+   "B": "Não identificamos a conta que leva a esse valor com os dados do enunciado. Com NF = 7 500, NA + NV não daria 3 600.",
+   "D": "4 500 é 3 600 ÷ 0,8: divide a soma só por TA.",
+   "E": "3 000 é 3 600 ÷ 1,2: divide a soma pela soma das taxas, como se NA + NV fosse TA + TC."
+  },
+  "dica": "Escreva as duas situações como equações e subtraia uma da outra.",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 175 da prova azul do 2º dia do ENEM 2009 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2009/segundo-dia/o-indicador-cadunico-icadunico-que-compoe-o-calculo-indice-de-gestao-descentralizada/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos algébricos",
+    "topico": "equações e inequações",
+    "subtopico": "Sistema de equações com razões"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** modelar um indicador com razões e resolver um sistema.\n\n**O que facilita:** a subtração das duas equações isola TC.\n\n**O que dificulta:** há três variáveis e muitas siglas.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H21 de Matemática (resolver situação-problema cuja modelagem envolva conhecimentos algébricos).\n\n**Habilidade na questão:** A H21 pede resolver situação-problema cuja modelagem envolva conhecimentos algébricos; aqui o passo decisivo é transformar as duas médias em equações nas taxas.",
+   "em_sala": "Peça que os alunos confiram o resultado calculando NV, NA e o indicador nas duas situações.",
+   "atualidades": "Programas sociais usam indicadores formados por razões como estas para acompanhar a gestão nos municípios.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 175 da prova azul do 2º dia do ENEM 2009 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2009/segundo-dia/o-indicador-cadunico-icadunico-que-compoe-o-calculo-indice-de-gestao-descentralizada/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2009/segundo-dia/o-indicador-cadunico-icadunico-que-compoe-o-calculo-indice-de-gestao-descentralizada/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2009/segundo-dia"
+  ]
+ },
+ "176": {
+  "enunciado": "Joana faz 10 minutos de esteira, descansa 60 segundos e começa a musculação: **3 séries em cada um de 6 aparelhos**, com 30 segundos por série e 60 segundos de descanso entre séries e na troca de aparelho. Num dia, ela começou às 10h30 e terminou às 11h07.\n\nA pergunta: nesse tempo, o que era possível ter feito?",
+  "correta": "Esteira: 10 min. Séries: 18 × 0,5 = 9 min. Descansos: 1 depois da esteira e 17 entre as séries, 18 min.\n\nTotal: 10 + 9 + 18 = **37 minutos**, exatamente o tempo de 10h30 a 11h07. Resposta **B**.",
+  "distratores": {
+   "A": "O tempo disponível permite o programa completo, e não menos que a metade.",
+   "C": "Não seria preciso cortar nenhum descanso: o total com todos eles é de 37 minutos.",
+   "D": "Não sobram 7 minutos: o programa ocupa os 37 minutos inteiros.",
+   "E": "Não seria preciso cortar série nem descanso."
+  },
+  "dica": "Conte quantas séries são e quantos intervalos há entre a esteira e a última série.",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 176 da prova azul do 2º dia do ENEM 2009 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2009/segundo-dia/joana-frequenta-uma-academia-de-ginastica-onde-faz-exercicios-de-musculacao-o-programa-de-joana/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "operações em conjuntos numéricos (naturais, inteiros, racionais e reais)",
+    "subtopico": "Soma de durações e contagem de intervalos"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** calcular a duração total de um programa com intervalos.\n\n**O que facilita:** os tempos são redondos.\n\n**O que dificulta:** contar os intervalos sem um a mais nem a menos.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H4 de Matemática (avaliar a razoabilidade de um resultado numérico na construção de argumentos sobre afirmações quantitativas).\n\n**Habilidade na questão:** A H4 pede avaliar a razoabilidade de um resultado numérico na construção de argumentos sobre afirmações quantitativas; aqui o passo decisivo é julgar cada afirmação pelo total de 37 minutos.",
+   "em_sala": "Peça que os alunos montem a linha do tempo dos primeiros aparelhos.",
+   "atualidades": "Aplicativos de treino somam séries e descansos dessa forma para estimar a duração.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 176 da prova azul do 2º dia do ENEM 2009 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2009/segundo-dia/joana-frequenta-uma-academia-de-ginastica-onde-faz-exercicios-de-musculacao-o-programa-de-joana/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2009/segundo-dia/joana-frequenta-uma-academia-de-ginastica-onde-faz-exercicios-de-musculacao-o-programa-de-joana/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2009/segundo-dia"
+  ]
+ },
+ "177": {
+  "enunciado": "Um artesão cortou uma pirâmide de base quadrada com um plano e concluiu que uma das peças poderia ter uma **face pentagonal**.\n\nA pergunta: qual argumento justifica essa conclusão?",
+  "correta": "Cada lado do polígono do corte é a interseção do plano com uma face. A pirâmide tem **5 faces** (4 laterais e a base). Se o plano cortar todas, o polígono terá 5 lados. Resposta **C**.",
+  "distratores": {
+   "A": "O plano também pode cortar a base; não é obrigado a passar só pelas arestas laterais.",
+   "B": "Um corte não divide necessariamente cada face num triângulo e num trapézio; a forma depende da posição do plano.",
+   "D": "O número de lados depende de quantas faces o plano corta, e não é sempre igual ao número de faces.",
+   "E": "O número de lados não é fixado pelas arestas laterais: o plano pode gerar triângulos, quadriláteros ou pentágonos."
+  },
+  "dica": "Cada face cortada gera um lado. Quantas faces a pirâmide tem?",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 177 da prova azul do 2º dia do ENEM 2009 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2009/segundo-dia/um-artesao-construiu-pecas-de-artesanato-interceptando-uma-piramide-de-base-quadrada-com-um-plano/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos geométricos",
+    "topico": "características das figuras geométricas planas e espaciais",
+    "subtopico": "Seções planas de uma pirâmide"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** escolher o argumento que justifica a forma de uma seção.\n\n**O que facilita:** contar as faces é direto.\n\n**O que dificulta:** as alternativas trazem generalizações que parecem verdadeiras.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H9 de Matemática (utilizar conhecimentos geométricos de espaço e forma na seleção de argumentos propostos como solução de problemas do cotidiano).\n\n**Habilidade na questão:** A H9 pede utilizar conhecimentos geométricos na seleção de argumentos propostos como solução de problemas; aqui o passo decisivo é separar o argumento correto das generalizações falsas.",
+   "em_sala": "Corte pirâmides de massa de modelar para obter triângulo, quadrilátero e pentágono.",
+   "atualidades": "Artesãos e projetistas planejam cortes de peças prevendo a forma das faces que vão surgir.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 177 da prova azul do 2º dia do ENEM 2009 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2009/segundo-dia/um-artesao-construiu-pecas-de-artesanato-interceptando-uma-piramide-de-base-quadrada-com-um-plano/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2009/segundo-dia/um-artesao-construiu-pecas-de-artesanato-interceptando-uma-piramide-de-base-quadrada-com-um-plano/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2009/segundo-dia"
+  ]
+ },
+ "178": {
+  "enunciado": "João deve 12 parcelas de R$ 150 no cheque especial e 5 de R$ 80 no cartão. O banco oferece, para quitação imediata, duas parcelas de desconto no cheque especial ou 25% de desconto no cartão, ou então renegociar tudo em 18 parcelas de R$ 125. Um amigo, José, empresta o que for preciso, com juros de 25% sobre o total emprestado.\n\nA pergunta: qual opção tem o menor gasto?",
+  "correta": "Cheque especial: 1 800 parcelado ou 1 500 à vista. Cartão: 400 parcelado ou 300 à vista.\n\nPegando emprestados só os 300 do cartão, João paga 300 × 1,25 = 375, mais 1 800 do cheque: **R$ 2 175**, o menor total. Resposta **E**.",
+  "distratores": {
+   "A": "Renegociar custa 18 × 125 = R$ 2 250.",
+   "B": "Emprestar 1 800 para quitar as duas dívidas custa 1 800 × 1,25 = R$ 2 250.",
+   "C": "Pagar nos prazos custa 1 800 + 400 = R$ 2 200.",
+   "D": "Emprestar 1 500 para o cheque custa 1 875, mais 400 do cartão: R$ 2 275."
+  },
+  "dica": "Calcule o total pago em cada uma das cinco opções. O desconto compensa os juros de 25%?",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 178 da prova azul do 2º dia do ENEM 2009 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2009/segundo-dia/joao-deve-12-parcelas-de-r-15000-referentes-ao-cheque-especial-de-seu-banco-e-cinco-parcelas/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "porcentagem e juros",
+    "subtopico": "Comparação de formas de pagamento com desconto e juros"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** comparar alternativas de quitação de dívidas com descontos e juros.\n\n**O que facilita:** cada opção é uma conta curta.\n\n**O que dificulta:** o desconto de um lado e os juros de outro confundem: 25% de juros sobre o valor com desconto não anula o desconto.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H5 de Matemática (avaliar propostas de intervenção na realidade utilizando conhecimentos numéricos).\n\n**Habilidade na questão:** A H5 pede avaliar propostas de intervenção na realidade utilizando conhecimentos numéricos; aqui cada opção é uma proposta, e o passo decisivo é calcular o total de cada uma.",
+   "em_sala": "Discuta por que um desconto de 25% seguido de juros de 25% não volta ao valor inicial.",
+   "atualidades": "Renegociar dívidas de cheque especial e cartão é um tema presente na educação financeira.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 178 da prova azul do 2º dia do ENEM 2009 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2009/segundo-dia/joao-deve-12-parcelas-de-r-15000-referentes-ao-cheque-especial-de-seu-banco-e-cinco-parcelas/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2009/segundo-dia/joao-deve-12-parcelas-de-r-15000-referentes-ao-cheque-especial-de-seu-banco-e-cinco-parcelas/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2009/segundo-dia"
+  ]
+ },
+ "179": {
+  "enunciado": "O volume de uma cisterna é a demanda diária vezes o número de dias de armazenagem, **mais 10%**. Cada 1 mm de chuva em 1 m² dá 1 litro, e a área do telhado é o volume (em litros) dividido pela precipitação.\n\nA pergunta: para demanda de **2 000 L** por dia, **15 dias** e chuva de **110 mm**, quais as dimensões mínimas do telhado?",
+  "correta": "Volume: 2 000 × 15 = 30 000 L; com mais 10%, 33 000 L.\n\nÁrea: 33 000 ÷ 110 = **300 m²**, como 15 m × 20 m. Resposta **B**.",
+  "distratores": {
+   "A": "30 m² recolheriam só 30 × 110 = 3 300 L, um décimo do necessário.",
+   "C": "3 000 m² é dez vezes a área necessária.",
+   "D": "2 730 m² é cerca de dez vezes 30 000 ÷ 110, a área sem os 10%.",
+   "E": "3 300 m² é onze vezes a área necessária."
+  },
+  "dica": "Calcule primeiro o volume com os 10% e só então divida pela chuva.",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 179 da prova azul do 2º dia do ENEM 2009 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2009/segundo-dia/cisterna-e-um-recipiente-utilizado-para-armazenar-agua-da-chuva-os-principais-criterios-serem/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos geométricos",
+    "topico": "grandezas, unidades de medida e escalas",
+    "subtopico": "Volume de cisterna e área de telhado"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** encadear cálculo de volume, acréscimo percentual e área.\n\n**O que facilita:** as fórmulas são dadas.\n\n**O que dificulta:** o texto é longo e mistura m³ e litros.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H13 de Matemática (avaliar o resultado de uma medição na construção de um argumento consistente).\n\n**Habilidade na questão:** A H13 pede avaliar o resultado de uma medição na construção de um argumento consistente; aqui o passo decisivo é julgar se a área escolhida recolhe os 33 000 litros.",
+   "em_sala": "Estimem quanta chuva o telhado da escola poderia recolher.",
+   "atualidades": "A captação de água da chuva em cisternas é usada em regiões sujeitas à falta de água.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 179 da prova azul do 2º dia do ENEM 2009 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2009/segundo-dia/cisterna-e-um-recipiente-utilizado-para-armazenar-agua-da-chuva-os-principais-criterios-serem/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2009/segundo-dia/cisterna-e-um-recipiente-utilizado-para-armazenar-agua-da-chuva-os-principais-criterios-serem/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2009/segundo-dia"
+  ]
+ },
+ "180": {
+  "enunciado": "Cada dose de um remédio tem **10%** de chance de causar efeito colateral. Há tratamentos de 3, 4, 6, 8 ou 10 doses. Um paciente aceita um risco de **até 35%** de ter algum efeito durante o tratamento.\n\nA pergunta: qual o maior número de doses que ele pode tomar?",
+  "correta": "O risco de ter algum efeito é 1 menos o risco de não ter nenhum: 1 − 0,9ⁿ.\n\nCom 4 doses: 1 − 0,6561 ≈ 34%, dentro do limite. Com 6 doses: cerca de 47%. O maior número é **4 doses**. Resposta **B**.",
+  "distratores": {
+   "A": "3 doses (risco de 27%) respeitam o limite, mas não são o máximo. Quem soma 10% por dose para em 3, porém as chances não se somam.",
+   "C": "Com 6 doses o risco é de cerca de 47%, acima de 35%.",
+   "D": "Com 8 doses o risco é de cerca de 57%.",
+   "E": "Com 10 doses o risco é de cerca de 65%."
+  },
+  "dica": "Calcule a chance de NÃO ter efeito em nenhuma dose e subtraia de 1.",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 180 da prova azul do 2º dia do ENEM 2009 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2009/segundo-dia/um-medico-esta-estudando-um-novo-medicamento-que-combate-um-tipo-de-cancer-em-estagios-avancados/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos de estatística e probabilidade",
+    "topico": "noções de probabilidade",
+    "subtopico": "Probabilidade do evento complementar em doses independentes"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** usar o complementar em tentativas independentes e comparar com um limite.\n\n**O que facilita:** basta testar as opções.\n\n**O que dificulta:** somar as probabilidades de cada dose.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H30 de Matemática (avaliar propostas de intervenção na realidade utilizando conhecimentos de estatística e probabilidade).\n\n**Habilidade na questão:** A H30 pede avaliar propostas de intervenção na realidade utilizando probabilidade; aqui o passo decisivo é avaliar cada tratamento pelo risco acumulado.",
+   "em_sala": "Peça que os alunos comparem a soma simples (10% por dose) com o cálculo correto.",
+   "atualidades": "Decisões sobre tratamentos costumam pesar benefícios e riscos acumulados, sempre com orientação médica.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 180 da prova azul do 2º dia do ENEM 2009 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2009/segundo-dia/um-medico-esta-estudando-um-novo-medicamento-que-combate-um-tipo-de-cancer-em-estagios-avancados/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2009/segundo-dia/um-medico-esta-estudando-um-novo-medicamento-que-combate-um-tipo-de-cancer-em-estagios-avancados/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2009/segundo-dia"
+  ]
  }
 }
