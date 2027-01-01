@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
-"""ENEM 2009, aplicação regular, 2º dia (CD7 no banco): fichas das questões 111 a 119 (Linguagens).
-Q120 SEM FICHA: a página do Descomplica dá a letra D e o gabarito do banco é C (pedido da Roberta de 01/01/2027: letra
-diferente, não escrever; anotado em docs/status/fichas.md).
-Letras das demais lidas nas páginas do Descomplica por curl, iguais ao banco. Figuras vistas: Q112 (pintura de
+"""ENEM 2009, aplicação regular, 2º dia (CD7 no banco): fichas das questões 111 a 120 (Linguagens).
+Q120: a página do Descomplica marca D sem explicar; o gabarito do banco é C. Pedido da Roberta (01/01/2027, 2º pedido):
+escrever com C. Plataforma Assaad e Projeto Agatha dão C com explicação (páginas lidas pelo Firecrawl em 01/01/2027;
+endereços vistos na busca). Descomplica fora dos recursos; a ficha avisa o professor sem dizer que ele concorda.
+Letras das Q111-119 lidas nas páginas do Descomplica por curl, iguais ao banco. Figuras vistas: Q112 (pintura de
 Eckhout), Q114 (frutas e selos de certificação). Poema de Bandeira (Q116-117): só os versos que estão na questão."""
 from base import cl, mc, salvar
 from r2009reg_D2_comum import (ARGC, ART, ARTC, ASPD, ASPLP, DIG, FUN, GRAM, LITC, LP, PROVA, SLUG, TL, TXT, fontes, prof,
@@ -10,6 +11,9 @@ from r2009reg_D2_comum import (ARGC, ART, ARTC, ASPD, ASPLP, DIG, FUN, GRAM, LIT
 
 for _k in range(111, 120):
     registrar(str(_k), SLUG[str(_k)])
+# Q120: sem o Descomplica (letra D); endereços vistos no resultado do WebSearch de 01/01/2027
+registrar("120", assaad="https://plataformaassaad.com.br/?p=38773",
+          agatha="https://projetoagathaedu.com.br/resolucao-questoes-enem/literatura/romantismo/05-enem-2009-no-decenio-de-1870-franklin-tavora-defendeu-a-tese-de-que-no-brasil-havia-duas-literaturas.php")
 
 # Fontes das atualidades com data, número, lei ou nome (vistas em resultado de busca, 01/01/2027)
 F_IPHAN = "https://agenciagov.ebc.com.br/noticias/202402/choro-e-reconhecido-como-patrimonio-cultural-brasileiro"
@@ -17,6 +21,8 @@ F_CENSO = "https://agenciagov.ebc.com.br/noticias/202308/brasil-tem-1-7-milhao-d
 F_CENSO2 = "https://revistapesquisa.fapesp.br/populacao-indigena-soma-169-milhao-de-pessoas-no-brasil"
 F_BOAL = "https://www.congressoemfoco.com.br/noticia/78202/lula-divulga-nota-de-pesar-pela-morte-de-augusto-boal"
 F_BOAL2 = "https://en.wikipedia.org/wiki/Augusto_Boal"
+F_GRAC = "https://www.correiobraziliense.com.br/diversao-e-arte/2024/01/6790943-em-dominio-publico-obra-graciliano-ramos-ganha-leva-de-reedicoes.html"
+F_GRAC2 = "https://www.brasildefato.com.br/2024/01/11/dominio-publico-de-obra-de-graciliano-ramos-gera-expectativa-de-reedicoes-de-titulos-famosos/"
 
 F = {
     "111": mc(
@@ -195,6 +201,27 @@ F = {
         "O debate entre a norma tradicional e o uso atual continua vivo: manuais de redação de jornais e de órgãos públicos registram hoje formas aceitas no padrão escrito que gramáticas mais antigas condenavam.",
         recsp("119"),
         fontes("119")),
+    "120": mc(
+        "Um trecho de Antonio Candido lembra que, no decênio de 1870, **Franklin Távora** defendeu que o Brasil tinha duas literaturas independentes na mesma língua, uma do Norte e outra do Sul, regiões muito diferentes por formação histórica, composição étnica, costumes e modo de falar; por isso deu a seus romances regionais o título geral de **Literatura do Norte**. Mais tarde, o gaúcho Viana Moog procurou mostrar que há no Brasil literaturas setoriais diversas, que refletem as características locais.\n\nA pergunta: sobre a valorização do homem e da paisagem de certas regiões no romance regionalista brasileiro, o que é correto afirmar?",
+        "O **romance do Nordeste**, sobretudo o da geração de 1930 (Graciliano Ramos, Rachel de Queiroz, José Lins do Rego, Jorge Amado), usa um **vocabulário realista**, trata de **temas locais** (a seca, o sertão, o engenho), mostra o **homem diante da natureza agreste** e costuma adotar o **ponto de vista dos menos favorecidos**: o retirante, o vaqueiro, o trabalhador do campo. É o que diz a alternativa. Resposta **C**.",
+        {"A": "O romance regionalista do Sul tem como centro a vida do campo, do gaúcho e dos pampas, e não uma temática essencialmente urbana.",
+         "B": "José de Alencar escreveu romances urbanos, mas também indianistas e regionalistas (como *O gaúcho* e *O sertanejo*); e seus romances urbanos tratam da sociedade do Rio de Janeiro, não das relações conflituosas entre as raças.",
+         "D": "Machado de Assis é, de fato, o grande nome do romance urbano, mas sua obra trata da sociedade do Rio de Janeiro e da análise psicológica dos personagens, e não do sincretismo religioso e das raízes africanas e indígenas do povo.",
+         "E": "Simões Lopes Neto publicou no começo do século XX (morreu em 1916), antes das décadas de 30 e 40; e Rachel de Queiroz, em *O Quinze*, retrata a seca no sertão do Ceará, e não o homem urbano diante da modernização do Estado Novo."},
+        "Pense num romance como *Vidas secas* ou *O Quinze*: onde se passa a história, quem são os personagens e como é a linguagem?",
+        recs("120"),
+        [cl(LP, LITC, TL("relações entre a dialética"), "Regionalismo na literatura brasileira: o romance do Nordeste"),
+         cl(LP, LITC, TL("elementos de continuidade"), "Do projeto de Franklin Távora ao romance de 30")],
+        prof("120",
+             "reconhecer as características do romance regionalista do Nordeste entre as vertentes regionais da literatura brasileira.",
+             "a alternativa certa descreve traços conhecidos do romance de 30 (seca, sertão, linguagem realista, personagens pobres).",
+             "o texto de apoio não traz a resposta: o aluno precisa saber a que época e a que região pertence cada autor citado, e as alternativas erradas misturam dados certos (Machado como autor urbano, os nomes do romance de 30) com afirmações falsas.",
+             "A H17 pede reconhecer a presença de valores sociais e humanos atualizáveis e permanentes no patrimônio literário nacional; aqui o passo decisivo é reconhecer no romance do Nordeste a vida do homem diante da natureza agreste e o olhar dos menos favorecidos, valores que esse patrimônio mantém vivos.",
+             extra="**Nota sobre as fontes:** a resolução do Descomplica para esta questão marca a alternativa D, sem explicar o motivo, e por isso não está nos recursos. A Plataforma Assaad e o Projeto Agatha dão a alternativa C, a do gabarito oficial, com a análise das alternativas. A ficha segue o gabarito oficial (C)."),
+        "Leia com a turma o início de *Vidas secas* ou de *O Quinze* e peça que os alunos anotem as marcas do regionalismo: o lugar, a natureza, a condição dos personagens e as palavras da região.",
+        "A obra de Graciliano Ramos, autor de *Vidas secas* (1938), entrou em domínio público em 1º de janeiro de 2024, 70 anos depois da morte do escritor (1953), e ganhou novas edições de várias editoras.",
+        recsp("120"),
+        fontes("120") + (F_GRAC, F_GRAC2)),
 }
 
 if __name__ == "__main__":

@@ -873,13 +873,13 @@
   ]
  },
  "109": {
-  "enunciado": "Uma tirinha de **Hagar, o horrível**. No primeiro quadrinho, Hagar pergunta a um tripulante: \"Você consertou o vazamento do barco?\", e ouve: \"Não!\". No segundo, com o barco afundando e todos com água pela cintura, Hagar diz: \"Pensei que você tinha consertado!\".\n\nA pergunta: o que a linguagem da tirinha revela?",
-  "correta": "No segundo quadrinho, Hagar usa a forma composta **\"tinha consertado\"**, do pretérito mais-que-perfeito. É a forma usada na **fala do dia a dia**; a forma simples equivalente, \"consertara\", aparece quase só em textos formais. O tempo verbal escolhido marca o **caráter coloquial** da conversa. Resposta **C**.",
+  "enunciado": "Uma tirinha de **Hagar, o horrível**. No primeiro quadrinho, Hagar pergunta: \"Você consertou o vazamento do barco?\", e alguém fora do quadro responde: \"Não!\". No segundo, com o barco afundando e todos com água pela cintura, o tripulante magro ao lado de Hagar diz: \"Pensei que você tinha consertado!\".\n\nA pergunta: o que a linguagem da tirinha revela?",
+  "correta": "No segundo quadrinho, o tripulante usa a forma composta **\"tinha consertado\"**, do pretérito mais-que-perfeito. É a forma usada na **fala do dia a dia**; a forma simples equivalente, \"consertara\", aparece quase só em textos formais. O tempo verbal escolhido marca o **caráter coloquial** da conversa. Resposta **C**.",
   "distratores": {
    "A": "Apesar de os personagens serem vikings, a linguagem é atual; não há expressões de épocas antigas.",
    "B": "A conversa é informal; não há expressões do registro mais formal.",
    "D": "A situação é de emergência, mas o vocabulário é comum, sem termos técnicos de socorro.",
-   "E": "As falas não servem para mostrar quem manda; o humor está na reação de Hagar diante do barco afundando."
+   "E": "As falas não servem para mostrar quem manda; o humor está na fala do tripulante, que achava que o vazamento tinha sido consertado, dita com o barco já afundando."
   },
   "dica": "Compare \"Pensei que você tinha consertado\" com \"Pensei que você consertara\". Qual das duas você ouve na rua?",
   "recursos": [
@@ -1415,6 +1415,73 @@
   "fontes_consultadas": [
    "https://descomplica.com.br/gabarito-enem/questoes/2009/segundo-dia/o-professor-deve-ser-um-guia-seguro-muito-senhor-de-sua-lingua-se-outra-orientacao/",
    "https://descomplica.com.br/gabarito-enem/questoes/2009/segundo-dia"
+  ]
+ },
+ "120": {
+  "enunciado": "Um trecho de Antonio Candido lembra que, no decênio de 1870, **Franklin Távora** defendeu que o Brasil tinha duas literaturas independentes na mesma língua, uma do Norte e outra do Sul, regiões muito diferentes por formação histórica, composição étnica, costumes e modo de falar; por isso deu a seus romances regionais o título geral de **Literatura do Norte**. Mais tarde, o gaúcho Viana Moog procurou mostrar que há no Brasil literaturas setoriais diversas, que refletem as características locais.\n\nA pergunta: sobre a valorização do homem e da paisagem de certas regiões no romance regionalista brasileiro, o que é correto afirmar?",
+  "correta": "O **romance do Nordeste**, sobretudo o da geração de 1930 (Graciliano Ramos, Rachel de Queiroz, José Lins do Rego, Jorge Amado), usa um **vocabulário realista**, trata de **temas locais** (a seca, o sertão, o engenho), mostra o **homem diante da natureza agreste** e costuma adotar o **ponto de vista dos menos favorecidos**: o retirante, o vaqueiro, o trabalhador do campo. É o que diz a alternativa. Resposta **C**.",
+  "distratores": {
+   "A": "O romance regionalista do Sul tem como centro a vida do campo, do gaúcho e dos pampas, e não uma temática essencialmente urbana.",
+   "B": "José de Alencar escreveu romances urbanos, mas também indianistas e regionalistas (como *O gaúcho* e *O sertanejo*); e seus romances urbanos tratam da sociedade do Rio de Janeiro, não das relações conflituosas entre as raças.",
+   "D": "Machado de Assis é, de fato, o grande nome do romance urbano, mas sua obra trata da sociedade do Rio de Janeiro e da análise psicológica dos personagens, e não do sincretismo religioso e das raízes africanas e indígenas do povo.",
+   "E": "Simões Lopes Neto publicou no começo do século XX (morreu em 1916), antes das décadas de 30 e 40; e Rachel de Queiroz, em *O Quinze*, retrata a seca no sertão do Ceará, e não o homem urbano diante da modernização do Estado Novo."
+  },
+  "dica": "Pense num romance como *Vidas secas* ou *O Quinze*: onde se passa a história, quem são os personagens e como é a linguagem?",
+  "recursos": [
+   {
+    "titulo": "Resolução comentada da questão 120, caderno azul do ENEM 2009 (Plataforma Assaad)",
+    "url": "https://plataformaassaad.com.br/?p=38773",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Plataforma Assaad"
+   },
+   {
+    "titulo": "Resolução da questão 120 do ENEM 2009 (Projeto Agatha)",
+    "url": "https://projetoagathaedu.com.br/resolucao-questoes-enem/literatura/romantismo/05-enem-2009-no-decenio-de-1870-franklin-tavora-defendeu-a-tese-de-que-no-brasil-havia-duas-literaturas.php",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Projeto Agatha"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Língua Portuguesa",
+    "conteudo": "Estudo do texto literário",
+    "topico": "relações entre a dialética cosmopolitismo/localismo e a produção literária nacional",
+    "subtopico": "Regionalismo na literatura brasileira: o romance do Nordeste"
+   },
+   {
+    "disciplina": "Língua Portuguesa",
+    "conteudo": "Estudo do texto literário",
+    "topico": "elementos de continuidade e ruptura entre os diversos momentos da literatura brasileira",
+    "subtopico": "Do projeto de Franklin Távora ao romance de 30"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** reconhecer as características do romance regionalista do Nordeste entre as vertentes regionais da literatura brasileira.\n\n**O que facilita:** a alternativa certa descreve traços conhecidos do romance de 30 (seca, sertão, linguagem realista, personagens pobres).\n\n**O que dificulta:** o texto de apoio não traz a resposta: o aluno precisa saber a que época e a que região pertence cada autor citado, e as alternativas erradas misturam dados certos (Machado como autor urbano, os nomes do romance de 30) com afirmações falsas.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Nota sobre as fontes:** a resolução do Descomplica para esta questão marca a alternativa D, sem explicar o motivo, e por isso não está nos recursos. A Plataforma Assaad e o Projeto Agatha dão a alternativa C, a do gabarito oficial, com a análise das alternativas. A ficha segue o gabarito oficial (C).\n\n**Dados do INEP:** habilidade H17 de Linguagens, Códigos e suas Tecnologias (reconhecer a presença de valores sociais e humanos atualizáveis e permanentes no patrimônio literário nacional).\n\n**Habilidade na questão:** A H17 pede reconhecer a presença de valores sociais e humanos atualizáveis e permanentes no patrimônio literário nacional; aqui o passo decisivo é reconhecer no romance do Nordeste a vida do homem diante da natureza agreste e o olhar dos menos favorecidos, valores que esse patrimônio mantém vivos.",
+   "em_sala": "Leia com a turma o início de *Vidas secas* ou de *O Quinze* e peça que os alunos anotem as marcas do regionalismo: o lugar, a natureza, a condição dos personagens e as palavras da região.",
+   "atualidades": "A obra de Graciliano Ramos, autor de *Vidas secas* (1938), entrou em domínio público em 1º de janeiro de 2024, 70 anos depois da morte do escritor (1953), e ganhou novas edições de várias editoras.",
+   "recursos": [
+    {
+     "titulo": "Resolução comentada da questão 120, caderno azul do ENEM 2009 (Plataforma Assaad)",
+     "url": "https://plataformaassaad.com.br/?p=38773",
+     "tipo": "comentario"
+    },
+    {
+     "titulo": "Resolução da questão 120 do ENEM 2009 (Projeto Agatha)",
+     "url": "https://projetoagathaedu.com.br/resolucao-questoes-enem/literatura/romantismo/05-enem-2009-no-decenio-de-1870-franklin-tavora-defendeu-a-tese-de-que-no-brasil-havia-duas-literaturas.php",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://plataformaassaad.com.br/?p=38773",
+   "https://projetoagathaedu.com.br/resolucao-questoes-enem/literatura/romantismo/05-enem-2009-no-decenio-de-1870-franklin-tavora-defendeu-a-tese-de-que-no-brasil-havia-duas-literaturas.php",
+   "https://descomplica.com.br/gabarito-enem/questoes/2009/segundo-dia",
+   "https://www.correiobraziliense.com.br/diversao-e-arte/2024/01/6790943-em-dominio-publico-obra-graciliano-ramos-ganha-leva-de-reedicoes.html",
+   "https://www.brasildefato.com.br/2024/01/11/dominio-publico-de-obra-de-graciliano-ramos-gera-expectativa-de-reedicoes-de-titulos-famosos/"
   ]
  },
  "121": {

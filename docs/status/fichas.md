@@ -5,8 +5,16 @@
    com 32 países na aliança (fontes: Brasil de Fato 2023 e 2024, página da OTAN). Commit bb40692.
 2. **2009 regular D2, Linguagens Q91-135: 44 de 45 fichas** em 5 lotes (commits fdc308d, a72090e, 5ebbea4, e44eff6,
    ff57848). Comum: `scripts/fichas_enem/r2009reg_D2_comum.py`; lista de letras: `docs/status/listas/descomplica_2009_D2.txt`.
-   - **Q120 sem ficha:** a página do Descomplica dá **D** e o banco dá **C**. Decisão da Roberta: conferir o gabarito
-     oficial e dizer se a ficha sai com C ou se o banco muda.
+   - **Q120 (feito, 2º pedido de 01/01):** ficha escrita com **C**, a letra do banco. **Divergência registrada:** o
+     Descomplica marca **D** sem explicar; a Plataforma Assaad (`?p=38773`) e o Projeto Agatha dão **C** com explicação
+     (páginas lidas pelo Firecrawl em 01/01; endereços vistos no WebSearch). O Descomplica ficou fora dos recursos; a
+     análise do professor avisa da divergência sem dizer que ele concorda com C. Atualidade: obra de Graciliano Ramos em
+     domínio público desde 1º/1/2024 (Correio Braziliense e Brasil de Fato, vistos em busca). Lote:
+     `r2009reg_D2_lote03_Q111_120.py`. Agora 45 de 45 fichas de Linguagens.
+   - **Q109 (Hagar, corrigido em 01/01):** na imagem, o balão "Pensei que você tinha consertado!" sai do tripulante
+     magro ao lado de Hagar, e no 1º quadrinho quem pergunta é Hagar (o "Não!" vem de alguém fora do quadro).
+     Ajustados enunciado, comentário da correta e distrator E em `r2009reg_D2_lote02_Q101_110.py`; gabarito C mantido.
+     Verificador: 6529 fichas, os mesmos 10 erros; manutenção 585 pendências antes e depois.
    - **Q101 anulada:** não há página no Descomplica (o índice de 2009 segundo dia tem 90 endereços, sem a 101). A ficha
      segue a regra das anuladas: as cinco alternativas são comentadas, e o motivo (B e C estão ambas de acordo com a
      norma padrão) vem da Plataforma Assaad, lido só no resultado de busca. O site está bloqueado nesta rede (403), e não
