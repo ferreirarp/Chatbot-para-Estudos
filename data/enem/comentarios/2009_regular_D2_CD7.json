@@ -2525,7 +2525,7 @@
   "professor": {
    "analise": "**Objetivo:** distinguir relação entre grandezas de proporcionalidade, a partir de um gráfico.\n\n**O que facilita:** os trechos horizontais mostram que não há proporção.\n\n**O que dificulta:** o aluno pode achar que \"se aumenta junto, é diretamente proporcional\" e escolher C.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H26 de Matemática (analisar informações expressas em gráficos ou tabelas como recurso para a construção de argumentos).\n\n**Habilidade na questão:** A H26 pede analisar informações expressas em gráficos como recurso para a construção de argumentos; aqui o passo decisivo é usar o formato em degraus para argumentar que há relação, mas não proporcionalidade.",
    "em_sala": "Peça que os alunos esbocem um gráfico de grandezas diretamente proporcionais e comparem com o desta questão.",
-   "atualidades": "O tabagismo segue como principal fator de risco do câncer de pulmão: pesquisadores do INCA apontam que ele responde por cerca de 80% das mortes por esse câncer no Brasil.",
+   "atualidades": "O tabagismo segue como principal fator de risco do câncer de pulmão: estudo publicado na Revista Brasileira de Cancerologia aponta que ele responde por cerca de 80% das mortes por esse câncer no Brasil.",
    "recursos": [
     {
      "titulo": "Resolução da questão 142 da prova azul do 2º dia do ENEM 2009 (Descomplica)",
@@ -2684,6 +2684,834 @@
   "revisado": false,
   "fontes_consultadas": [
    "https://descomplica.com.br/gabarito-enem/questoes/2009/segundo-dia/o-controle-de-qualidade-de-uma-empresa-fabricante-de-telefones-celulares-aponta-que-probabilidade/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2009/segundo-dia"
+  ]
+ },
+ "146": {
+  "enunciado": "Uma pousada faz um pacote de até oito dias para casais. Nos três primeiros dias, a diária é R$ 150,00 (o preço fora da promoção). Nos três dias seguintes, a diária cai R$ 20,00 a cada dia. Nos dois últimos, vale o preço do sexto dia. Um gráfico mostra a diária em função do dia: constante, depois em queda, depois constante.\n\nA pergunta: comparando **sete dias fora da promoção** com **oito dias no pacote**, qual é a economia?",
+  "correta": "Fora da promoção: 7 × 150 = R$ 1 050.\n\nNo pacote, as diárias são 150, 150, 150, 130, 110, 90, 90, 90, que somam R$ 960.\n\nEconomia: 1 050 − 960 = **R$ 90**. Resposta **A**.",
+  "distratores": {
+   "B": "R$ 110 é o valor da diária do quinto dia, e não a economia.",
+   "C": "R$ 130 é o valor da diária do quarto dia, e não a economia.",
+   "D": "R$ 150 é o preço de uma diária fora da promoção, e não a diferença entre os dois totais.",
+   "E": "Não identificamos a conta que leva a esse valor com os dados do enunciado. A diferença entre os totais de R$ 1 050 e R$ 960 é menor."
+  },
+  "dica": "Escreva a diária de cada um dos oito dias antes de somar. E repare que a comparação é de 7 dias com 8 dias.",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 146 da prova azul do 2º dia do ENEM 2009 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2009/segundo-dia/uma-pousada-oferece-pacotes-promocionais-para-atrair-casais-se-hospedarem-por-ate-oito-dias/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "operações em conjuntos numéricos (naturais, inteiros, racionais e reais)",
+    "subtopico": "Soma de diárias com redução constante"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** montar as diárias dia a dia e comparar dois totais.\n\n**O que facilita:** o enunciado descreve cada trecho do gráfico.\n\n**O que dificulta:** os períodos comparados têm durações diferentes (7 e 8 dias).\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H26 de Matemática (analisar informações expressas em gráficos ou tabelas como recurso para a construção de argumentos).\n\n**Habilidade na questão:** A H26 pede analisar informações expressas em gráficos como recurso para a construção de argumentos; aqui o passo decisivo é ler nos três trechos do gráfico o valor de cada diária e usar os totais para argumentar de quanto é a economia.",
+   "em_sala": "Peça que os alunos montem uma tabela dia a dia e confiram com o desenho do gráfico.",
+   "atualidades": "Pacotes com diárias menores para estadias longas aparecem em sites de reserva; comparar o total, e não só a diária, ajuda a saber se a oferta compensa.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 146 da prova azul do 2º dia do ENEM 2009 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2009/segundo-dia/uma-pousada-oferece-pacotes-promocionais-para-atrair-casais-se-hospedarem-por-ate-oito-dias/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2009/segundo-dia/uma-pousada-oferece-pacotes-promocionais-para-atrair-casais-se-hospedarem-por-ate-oito-dias/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2009/segundo-dia"
+  ]
+ },
+ "147": {
+  "enunciado": "Um quebra-cabeça de peças quadradas é montado num tabuleiro (figura A). Cada peça é dividida em quatro triângulos com desenhos, e triângulos vizinhos de peças diferentes precisam combinar. As peças que faltam estão na figura B, entre elas a **peça 1** (dois lados opostos com flor, um lado liso escuro e um lado com desenho em cruz) e a **peça 2** (flor em cima, liso escuro à esquerda, cruz à direita e liso claro embaixo). O espaço indicado por uma seta fica na linha de baixo, na terceira coluna.\n\nA pergunta: que peça, e com que giro, preenche esse espaço?",
+  "correta": "O espaço está na borda de baixo: o lado de baixo da peça precisa ser o **liso escuro** das bordas. À direita dele há uma peça de canto cujo lado esquerdo é **liso claro**.\n\nSó a peça 2 tem os dois lados. Girando-a **90° no sentido anti-horário**, o lado esquerdo (liso escuro) vai para baixo e o lado de baixo (liso claro) vai para a direita. Resposta **C**.",
+  "distratores": {
+   "A": "A peça 1 não tem lado liso claro para encostar na peça da direita; com esse giro, a cruz ficaria embaixo, na borda.",
+   "B": "Com a peça 1 girada 180°, o lado liso escuro vai para a direita e uma flor fica na borda de baixo.",
+   "D": "Com a peça 2 girada 180°, a flor fica embaixo, e não o liso escuro da borda.",
+   "E": "Girar 270° no sentido anti-horário é o mesmo que 90° no horário: o lado da cruz vai para baixo."
+  },
+  "dica": "Descubra primeiro como devem ser o lado de baixo e o lado direito da peça. Depois gire cada candidata.",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 147 da prova azul do 2º dia do ENEM 2009 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2009/segundo-dia/figuras-seguir-exibem-um-trecho-de-um-quebra-cabecas-que-esta-sendo-montado/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos geométricos",
+    "topico": "simetrias de figuras planas ou espaciais",
+    "subtopico": "Rotação de figuras planas em quebra-cabeça"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** reconhecer a rotação que leva uma peça à posição que combina com as vizinhas.\n\n**O que facilita:** dois lados já determinam a peça e o giro.\n\n**O que dificulta:** é preciso acompanhar para onde vai cada lado num giro anti-horário.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H6 de Matemática (interpretar a localização e a movimentação de pessoas/objetos no espaço tridimensional e sua representação no espaço bidimensional).\n\n**Habilidade na questão:** A H6 pede interpretar a localização e a movimentação de objetos no espaço e sua representação no espaço bidimensional; aqui o passo decisivo é imaginar o giro da peça até que seus lados combinem com a borda e com a vizinha.",
+   "em_sala": "Recorte um quadrado de papel com os quatro lados marcados e peça que os alunos façam cada um dos giros das alternativas.",
+   "atualidades": "Programas de desenho e jogos de encaixe usam rotações como as desta questão para posicionar objetos na tela.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 147 da prova azul do 2º dia do ENEM 2009 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2009/segundo-dia/figuras-seguir-exibem-um-trecho-de-um-quebra-cabecas-que-esta-sendo-montado/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2009/segundo-dia/figuras-seguir-exibem-um-trecho-de-um-quebra-cabecas-que-esta-sendo-montado/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2009/segundo-dia"
+  ]
+ },
+ "148": {
+  "enunciado": "Uma tabela mostra a produção de uma fábrica, de 1,1 a 2,0 toneladas, e a emissão de dióxido de carbono correspondente: ela vai de 2,14 ppm (1,1 t) a 4,00 ppm (2,0 t).\n\nA pergunta: em que faixa está a **taxa média de variação** da emissão em relação à produção?",
+  "correta": "A taxa média é a variação da emissão dividida pela variação da produção:\n\n(4,00 − 2,14) ÷ (2,0 − 1,1) = 1,86 ÷ 0,9 ≈ **2,07 ppm por tonelada**.\n\nIsso fica entre 1,50 e 2,80. Resposta **D**.",
+  "distratores": {
+   "A": "0,16 é a menor diferença entre duas linhas seguidas da tabela; falta dividir pela variação da produção (0,1 t) e olhar o intervalo todo.",
+   "B": "As diferenças entre linhas seguidas ficam perto de 0,2 ppm, mas cada uma corresponde a 0,1 t: a taxa por tonelada é dez vezes maior.",
+   "C": "Não identificamos a conta que leva a esse valor com os dados do enunciado. A taxa calculada, cerca de 2,07, está acima de 1,50.",
+   "E": "Não identificamos a conta que leva a esse valor com os dados do enunciado. A taxa calculada, cerca de 2,07, está abaixo de 2,80."
+  },
+  "dica": "Taxa de variação é uma divisão: quanto a emissão mudou para cada tonelada a mais?",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 148 da prova azul do 2º dia do ENEM 2009 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2009/segundo-dia/tabela-mostra-alguns-dados-da-emissao-de-dioxido-de-carbono-de-uma-fabrica-em-funcao-numero-de/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "razões e proporções",
+    "subtopico": "Taxa média de variação lida em tabela"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** calcular uma taxa média de variação a partir de uma tabela.\n\n**O que facilita:** bastam o primeiro e o último par de valores.\n\n**O que dificulta:** o aluno pode calcular só a diferença entre linhas, sem dividir por 0,1.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H24 de Matemática (utilizar informações expressas em gráficos ou tabelas para fazer inferências).\n\n**Habilidade na questão:** A H24 pede utilizar informações expressas em tabelas para fazer inferências; aqui o passo decisivo é tirar dos extremos da tabela quanto a emissão cresce por tonelada produzida.",
+   "em_sala": "Peça que os alunos calculem a taxa de cada intervalo de 0,1 t e discutam se ela é constante.",
+   "atualidades": "Metas de redução de emissões costumam ser expressas por unidade produzida, o que torna a taxa de variação uma medida útil para comparar fábricas.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 148 da prova azul do 2º dia do ENEM 2009 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2009/segundo-dia/tabela-mostra-alguns-dados-da-emissao-de-dioxido-de-carbono-de-uma-fabrica-em-funcao-numero-de/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2009/segundo-dia/tabela-mostra-alguns-dados-da-emissao-de-dioxido-de-carbono-de-uma-fabrica-em-funcao-numero-de/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2009/segundo-dia"
+  ]
+ },
+ "149": {
+  "enunciado": "Em Florença há um portão com os **anéis de Borromeo**: três anéis entrelaçados de modo inseparável. Uma foto mostra o portão, e as cinco alternativas são desenhos de três anéis que diferem em qual anel passa por cima em cada cruzamento.\n\nA pergunta: qual desenho representa melhor os anéis de Borromeo?",
+  "correta": "Nos anéis de Borromeo, nenhum par está enganchado: em cada par, um anel passa **por cima do outro nos dois cruzamentos**. E a ordem forma um ciclo: o primeiro fica sobre o segundo, o segundo sobre o terceiro e o terceiro sobre o primeiro. Por isso os três não se separam.\n\nSó o desenho da alternativa **E** tem esse ciclo. Resposta **E**.",
+  "distratores": {
+   "A": "Há um anel por cima dos outros dois e um por baixo de ambos: não há ciclo, e os anéis estariam só empilhados, podendo ser separados.",
+   "B": "Em dois pares os cruzamentos se alternam (um anel passa por cima em um e por baixo no outro): esses anéis estão enganchados, o que não acontece nos de Borromeo.",
+   "C": "Um dos pares tem os cruzamentos alternados, ou seja, está enganchado, e o terceiro anel passa por baixo dos dois.",
+   "D": "Nos três pares os cruzamentos se alternam: cada anel está enganchado nos outros, e tirar um não soltaria os demais."
+  },
+  "dica": "Olhe um par de anéis de cada vez: o mesmo anel fica por cima nos dois cruzamentos?",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 149 da prova azul do 2º dia do ENEM 2009 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2009/segundo-dia/em-florenca-italia-na-igreja-de-santa-croce-e-possivel-encontrar-um-portao-em-que-aparecem/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos geométricos",
+    "topico": "características das figuras geométricas planas e espaciais",
+    "subtopico": "Anéis de Borromeo e cruzamentos em figuras"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** comparar desenhos e identificar o padrão de sobreposição de três anéis.\n\n**O que facilita:** a foto mostra o objeto, e as alternativas só mudam os cruzamentos.\n\n**O que dificulta:** os desenhos são muito parecidos e exigem atenção cruzamento a cruzamento.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H7 de Matemática (identificar características de figuras planas ou espaciais).\n\n**Habilidade na questão:** A H7 pede identificar características de figuras planas ou espaciais; aqui o passo decisivo é perceber, em cada cruzamento, qual anel está por cima.",
+   "em_sala": "Monte três argolas de arame ou de papel no padrão da alternativa E e mostre que, ao cortar uma, as outras duas se soltam.",
+   "atualidades": "Os anéis de Borromeo aparecem em logotipos e interessam à matemática, na teoria dos nós, que estuda laços e entrelaçamentos.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 149 da prova azul do 2º dia do ENEM 2009 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2009/segundo-dia/em-florenca-italia-na-igreja-de-santa-croce-e-possivel-encontrar-um-portao-em-que-aparecem/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2009/segundo-dia/em-florenca-italia-na-igreja-de-santa-croce-e-possivel-encontrar-um-portao-em-que-aparecem/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2009/segundo-dia"
+  ]
+ },
+ "150": {
+  "enunciado": "Uma tabela mostra os investimentos entre Brasil e França de 2003 a 2007, em milhões de dólares. Brasil na França: 367, 357, 354, 539, 280. França no Brasil: 825, 485, 1 458, 744, 1 214.\n\nA pergunta: em quanto a **média** dos investimentos da França no Brasil superou a média dos investimentos do Brasil na França?",
+  "correta": "Média da França no Brasil: 4 726 ÷ 5 = 945,2.\n\nMédia do Brasil na França: 1 897 ÷ 5 = 379,4.\n\nDiferença: 945,2 − 379,4 = **565,8 milhões**, entre 500 e 600 milhões. Resposta **D**.",
+  "distratores": {
+   "A": "Não identificamos a conta que leva a esse valor com os dados do enunciado. A diferença entre as médias é maior que 300 milhões.",
+   "B": "A média do Brasil na França, 379,4, está nessa faixa, mas a pergunta pede a diferença entre as médias.",
+   "C": "Não identificamos a conta que leva a esse valor com os dados do enunciado. A diferença entre as médias, 565,8, passa de 500 milhões.",
+   "E": "A média da França no Brasil, 945,2, é superior a 600 milhões, mas falta subtrair a média do Brasil na França."
+  },
+  "dica": "Calcule uma média para cada coluna e só depois subtraia.",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 150 da prova azul do 2º dia do ENEM 2009 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2009/segundo-dia/brasil-e-franca-tem-relacoes-comerciais-ha-mais-de-200-anos-enquanto-franca-e-5a-nacao/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos de estatística e probabilidade",
+    "topico": "medidas de tendência central (médias, moda e mediana)",
+    "subtopico": "Diferença entre duas médias aritméticas"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** calcular e comparar médias aritméticas a partir de uma tabela.\n\n**O que facilita:** os dados estão organizados em duas colunas.\n\n**O que dificulta:** parar numa das médias leva a alternativas erradas.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H27 de Matemática (calcular medidas de tendência central ou de dispersão de um conjunto de dados expressos em uma tabela de frequências de dados agrupados (não em classes) ou em gráficos).\n\n**Habilidade na questão:** A H27 pede calcular medidas de tendência central de um conjunto de dados expressos em tabela; aqui o passo decisivo é achar a média de cada coluna e a diferença entre elas.",
+   "em_sala": "Peça que os alunos calculem também a média das diferenças ano a ano e vejam que o resultado é o mesmo.",
+   "atualidades": "Dados de investimento entre países aparecem no noticiário econômico; a média ajuda a comparar períodos com anos muito diferentes entre si.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 150 da prova azul do 2º dia do ENEM 2009 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2009/segundo-dia/brasil-e-franca-tem-relacoes-comerciais-ha-mais-de-200-anos-enquanto-franca-e-5a-nacao/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2009/segundo-dia/brasil-e-franca-tem-relacoes-comerciais-ha-mais-de-200-anos-enquanto-franca-e-5a-nacao/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2009/segundo-dia"
+  ]
+ },
+ "151": {
+  "enunciado": "Um grupo de 50 pessoas dividiu o orçamento de uma festa em cotas iguais. No fim, faltavam R$ 510, e 5 pessoas novas tinham entrado. A despesa total foi então dividida por 55: as novas pagaram a cota inteira, e cada uma das 50 antigas pagou **mais R$ 7**.\n\nA pergunta: qual foi a cota final de cada uma das 55 pessoas?",
+  "correta": "Chame de x a cota final. Cada uma das 50 antigas já tinha pago x − 7.\n\nO que já havia sido pago mais os R$ 510 que faltavam é a despesa total: 50(x − 7) + 510 = 55x.\n\nLogo 160 = 5x, e x = **R$ 32**. Resposta **D**.",
+  "distratores": {
+   "A": "Não identificamos a conta que leva a esse valor com os dados do enunciado. Com cota de R$ 14, o acréscimo de R$ 7 e as cinco cotas novas não somariam R$ 510.",
+   "B": "Não identificamos a conta que leva a esse valor com os dados do enunciado. Com cota de R$ 17, os novos valores não somariam os R$ 510 que faltavam.",
+   "C": "Não identificamos a conta que leva a esse valor com os dados do enunciado. Com cota de R$ 22, os novos valores não somariam os R$ 510 que faltavam.",
+   "E": "Não identificamos a conta que leva a esse valor com os dados do enunciado. Com cota de R$ 57, o dinheiro arrecadado no acerto passaria dos R$ 510 que faltavam."
+  },
+  "dica": "De onde vêm os R$ 510 que faltavam? Dos R$ 7 a mais de cada antigo e das cotas inteiras dos cinco novos.",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 151 da prova azul do 2º dia do ENEM 2009 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2009/segundo-dia/um-grupo-de-50-pessoas-fez-um-orcamento-inicial-para-organizar-uma-festa-que-seria-dividido-entre/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos algébricos",
+    "topico": "equações e inequações",
+    "subtopico": "Equação do 1º grau em divisão de despesas"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** modelar um rateio com uma equação do 1º grau.\n\n**O que facilita:** há uma só incógnita.\n\n**O que dificulta:** entender que os R$ 510 são cobertos pelos acréscimos e pelas cinco cotas novas.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H22 de Matemática (utilizar conhecimentos algébricos/geométricos como recurso para a construção de argumentação).\n\n**Habilidade na questão:** A H22 pede utilizar conhecimentos algébricos como recurso para a construção de argumentação; aqui a equação 50(x − 7) + 510 = 55x é o argumento que justifica o valor da cota.",
+   "em_sala": "Peça que os alunos confiram: 50 × 7 + 5 × 32 deve dar 510.",
+   "atualidades": "Aplicativos de divisão de despesas fazem esse mesmo acerto quando alguém entra no grupo depois.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 151 da prova azul do 2º dia do ENEM 2009 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2009/segundo-dia/um-grupo-de-50-pessoas-fez-um-orcamento-inicial-para-organizar-uma-festa-que-seria-dividido-entre/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2009/segundo-dia/um-grupo-de-50-pessoas-fez-um-orcamento-inicial-para-organizar-uma-festa-que-seria-dividido-entre/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2009/segundo-dia"
+  ]
+ },
+ "152": {
+  "enunciado": "O aquífero Guarani armazena cerca de **30 mil km³** de água. Um novo reservatório da SABESP armazena **20 milhões de litros**.\n\nA pergunta: a capacidade do aquífero é quantas vezes a do reservatório?",
+  "correta": "1 km³ = 10⁹ m³ e 1 m³ = 1 000 L, então 1 km³ = 10¹² L. O aquífero tem 3 × 10⁴ × 10¹² = 3 × 10¹⁶ L.\n\nO reservatório tem 2 × 10⁷ L. Razão: 3 × 10¹⁶ ÷ (2 × 10⁷) = **1,5 × 10⁹**. Resposta **E**.",
+  "distratores": {
+   "A": "Não identificamos a conta que leva a esse valor com os dados do enunciado. 150 vezes é muito pouco: o aquífero é medido em quilômetros cúbicos.",
+   "B": "Não identificamos a conta que leva a esse valor com os dados do enunciado. 1 500 vezes é muito pouco para 30 mil km³ contra 20 milhões de litros.",
+   "C": "Esse valor aparece se 1 km³ for convertido em 10⁹ litros: isso é o número de metros cúbicos, e ainda falta multiplicar por 1 000.",
+   "D": "Não identificamos a conta que leva a esse valor com os dados do enunciado. A razão calculada é dez vezes maior."
+  },
+  "dica": "Converta as duas capacidades para litros antes de dividir. Quantos metros há em 1 km, e quanto isso vale ao cubo?",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 152 da prova azul do 2º dia do ENEM 2009 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2009/segundo-dia/tecnicos-concluem-mapeamento-aquifero-guarani-o-aquifero-guarani-localiza-se-no-subterraneo-dos/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos geométricos",
+    "topico": "grandezas, unidades de medida e escalas",
+    "subtopico": "Conversão de km³ em litros e notação científica"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** converter unidades de volume e comparar grandezas em notação científica.\n\n**O que facilita:** os dois dados são diretos.\n\n**O que dificulta:** a conversão cúbica (10⁹) e a passagem para litros (10³).\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H13 de Matemática (avaliar o resultado de uma medição na construção de um argumento consistente).\n\n**Habilidade na questão:** A H13 pede avaliar o resultado de uma medição na construção de um argumento consistente; aqui o passo decisivo é pôr as duas medidas na mesma unidade para sustentar a comparação.",
+   "em_sala": "Use um cubo de 1 dm de aresta (1 L) para mostrar por que 1 m³ são 1 000 L.",
+   "atualidades": "O uso das águas subterrâneas segue em debate, e comparar volumes na mesma unidade ajuda a entender o tamanho dessas reservas.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 152 da prova azul do 2º dia do ENEM 2009 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2009/segundo-dia/tecnicos-concluem-mapeamento-aquifero-guarani-o-aquifero-guarani-localiza-se-no-subterraneo-dos/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2009/segundo-dia/tecnicos-concluem-mapeamento-aquifero-guarani-o-aquifero-guarani-localiza-se-no-subterraneo-dos/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2009/segundo-dia"
+  ]
+ },
+ "153": {
+  "enunciado": "Uma escultura de Emanoel Araújo é formada por peças numeradas. Os prismas I, III e IV são retos e de base triangular; o poliedro II tem faces laterais perpendiculares à face superior, um triângulo congruente à base dos prismas. Os prismas I e III são perpendiculares ao prisma IV e ao poliedro II.\n\nA pergunta: um plano paralelo à face α do prisma I, passando por um ponto P de uma aresta do poliedro II, corta a escultura formando o quê?",
+  "correta": "A face α é uma face lateral do prisma I, e esse prisma é perpendicular a II e a IV. Um plano paralelo a α corta II e IV **de través**, paralelamente às bases deles. A seção de um prisma paralela à base é congruente à base: um triângulo.\n\nAparecem **dois triângulos congruentes com lados correspondentes paralelos**. Resposta **A**.",
+  "distratores": {
+   "B": "Retângulos surgiriam num corte ao longo do comprimento dos prismas, e não de través.",
+   "C": "Um prisma triangular cortado paralelamente à base dá um triângulo, e não um trapézio.",
+   "D": "Um prisma triangular cortado paralelamente à base dá um triângulo, e não um paralelogramo.",
+   "E": "A seção paralela à base tem três lados, e não quatro."
+  },
+  "dica": "Que forma tem a fatia de um prisma triangular cortado paralelamente à base?",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 153 da prova azul do 2º dia do ENEM 2009 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2009/segundo-dia/suponha-que-na-escultura-artista-emanoel-araujo-mostrada-na-figura-seguir-todos-os-prismas/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos geométricos",
+    "topico": "posições de retas",
+    "subtopico": "Seções de prismas por um plano"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** identificar a seção de prismas por um plano paralelo a uma face dada.\n\n**O que facilita:** todas as peças têm o mesmo triângulo de base.\n\n**O que dificulta:** é preciso visualizar a perpendicularidade entre as peças numa figura em perspectiva.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H8 de Matemática (resolver situação-problema que envolva conhecimentos geométricos de espaço e forma).\n\n**Habilidade na questão:** A H8 pede resolver situação-problema que envolva conhecimentos geométricos de espaço e forma; aqui o passo decisivo é perceber que o plano corta II e IV paralelamente às suas bases.",
+   "em_sala": "Corte um prisma de massa de modelar em várias direções e compare as seções.",
+   "atualidades": "Programas de modelagem em três dimensões mostram cortes de objetos por planos, como os desta escultura.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 153 da prova azul do 2º dia do ENEM 2009 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2009/segundo-dia/suponha-que-na-escultura-artista-emanoel-araujo-mostrada-na-figura-seguir-todos-os-prismas/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2009/segundo-dia/suponha-que-na-escultura-artista-emanoel-araujo-mostrada-na-figura-seguir-todos-os-prismas/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2009/segundo-dia"
+  ]
+ },
+ "154": {
+  "enunciado": "A rampa de um hospital chega a **2,2 m** de altura. Um paciente andou **3,2 m** sobre ela e alcançou **0,8 m** de altura.\n\nA pergunta: quantos metros ele ainda precisa andar para chegar ao ponto mais alto?",
+  "correta": "A rampa tem inclinação constante, então há semelhança de triângulos: distância e altura são proporcionais.\n\nO comprimento total d satisfaz d ÷ 2,2 = 3,2 ÷ 0,8 = 4, logo d = 8,8 m. Falta 8,8 − 3,2 = **5,6 m**. Resposta **D**.",
+  "distratores": {
+   "A": "1,16 é 3,2 × 0,8 ÷ 2,2: a proporção foi montada invertida.",
+   "B": "3,0 é 2,2 + 0,8, uma soma de alturas, que não dá distância sobre a rampa.",
+   "C": "5,4 é 3,2 + 2,2, soma de uma distância com uma altura.",
+   "E": "7,04 é 3,2 × 2,2: falta dividir por 0,8."
+  },
+  "dica": "Se 3,2 m de rampa sobem 0,8 m, quantos metros de rampa sobem 2,2 m? E quanto já foi andado?",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 154 da prova azul do 2º dia do ENEM 2009 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2009/segundo-dia/rampa-de-um-hospital-tem-na-sua-parte-mais-elevada-uma-altura-de-22-metros-um-paciente-ao/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos geométricos",
+    "topico": "congruência e semelhança de triângulos",
+    "subtopico": "Semelhança de triângulos numa rampa"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** usar semelhança de triângulos e proporção para achar um comprimento.\n\n**O que facilita:** a razão 3,2 ÷ 0,8 é exata.\n\n**O que dificulta:** a pergunta pede o que falta, e não o comprimento total.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H15 de Matemática (identificar a relação de dependência entre grandezas).\n\n**Habilidade na questão:** A H15 pede identificar a relação de dependência entre grandezas; aqui o passo decisivo é ver que a altura cresce proporcionalmente à distância percorrida na rampa.",
+   "em_sala": "Desenhe os dois triângulos separados e identifique os lados correspondentes.",
+   "atualidades": "A inclinação de rampas é tratada em normas de acessibilidade, e a proporção entre altura e comprimento é a base desse cálculo.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 154 da prova azul do 2º dia do ENEM 2009 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2009/segundo-dia/rampa-de-um-hospital-tem-na-sua-parte-mais-elevada-uma-altura-de-22-metros-um-paciente-ao/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2009/segundo-dia/rampa-de-um-hospital-tem-na-sua-parte-mais-elevada-uma-altura-de-22-metros-um-paciente-ao/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2009/segundo-dia"
+  ]
+ },
+ "155": {
+  "enunciado": "Um posto vende 10 000 litros de álcool por dia a R$ 1,50 o litro. Cada centavo de desconto por litro faz vender 100 litros a mais por dia.\n\nA pergunta: sendo x o desconto em centavos, qual expressão dá o valor V arrecadado por dia, em reais?",
+  "correta": "Preço por litro, em reais: 1,50 − x/100. Litros vendidos: 10 000 + 100x.\n\nV = (1,50 − x/100)(10 000 + 100x) = 15 000 + 150x − 100x − x² = **15 000 + 50x − x²**. Resposta **D**.",
+  "distratores": {
+   "A": "10 000 é a quantidade de litros, e não o valor em reais: sem desconto (x = 0) o posto arrecada R$ 15 000.",
+   "B": "Além de começar em 10 000 (litros), o termo x² aparece com sinal positivo, quando desconto vezes aumento de litros é subtraído.",
+   "C": "Com −50x, qualquer desconto diminuiria logo a arrecadação; o termo correto é +150x − 100x = +50x.",
+   "E": "Os sinais de 50x e de x² estão trocados."
+  },
+  "dica": "Arrecadação é preço vezes quantidade. Escreva cada um em função de x e teste x = 0.",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 155 da prova azul do 2º dia do ENEM 2009 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2009/segundo-dia/um-posto-de-combustivel-vende-10-000-litros-de-alcool-por-dia-r-150-cada-litro/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos algébricos",
+    "topico": "funções algébricas do 1.º e do 2.º graus, polinomiais, racionais, exponenciais e logarítmicas",
+    "subtopico": "Função do 2º grau para a arrecadação"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** montar a função do 2º grau que representa preço vezes quantidade.\n\n**O que facilita:** o teste x = 0 elimina duas alternativas.\n\n**O que dificulta:** o desconto é dado em centavos e o preço, em reais.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H19 de Matemática (identificar representações algébricas que expressem a relação entre grandezas).\n\n**Habilidade na questão:** A H19 pede identificar representações algébricas que expressem a relação entre grandezas; aqui o passo decisivo é escrever preço e quantidade em função do desconto e multiplicá-los.",
+   "em_sala": "Peça que os alunos calculem V para x = 2 pela expressão e pelo exemplo do enunciado.",
+   "atualidades": "Promoções em postos e lojas dependem dessa mesma conta: baixar o preço só compensa se o aumento de vendas for suficiente.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 155 da prova azul do 2º dia do ENEM 2009 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2009/segundo-dia/um-posto-de-combustivel-vende-10-000-litros-de-alcool-por-dia-r-150-cada-litro/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2009/segundo-dia/um-posto-de-combustivel-vende-10-000-litros-de-alcool-por-dia-r-150-cada-litro/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2009/segundo-dia"
+  ]
+ },
+ "156": {
+  "enunciado": "O CPF tem 9 algarismos e dois dígitos verificadores. Para o primeiro, multiplicam-se os 9 algarismos por 10, 9, 8, …, 2, soma-se e calcula-se o resto da divisão por 11: se o resto for 0 ou 1, o dígito é 0; senão, é 11 menos o resto. Para o segundo, repete-se a regra começando no segundo algarismo e usando o primeiro dígito verificador no fim.\n\nA pergunta: para o número 123.456.789, quais são os dois dígitos?",
+  "correta": "Primeiro dígito: 1×10 + 2×9 + 3×8 + 4×7 + 5×6 + 6×5 + 7×4 + 8×3 + 9×2 = 210. Como 210 = 11×19 + 1, o resto é 1 e d₁ = **0**.\n\nSegundo dígito: 2×10 + 3×9 + 4×8 + 5×7 + 6×6 + 7×5 + 8×4 + 9×3 + 0×2 = 244. Como 244 = 11×22 + 2, d₂ = 11 − 2 = **9**.\n\nOs dígitos são 0 e 9. Resposta **A**.",
+  "distratores": {
+   "B": "d₁ = 1 seria copiar o resto; quando o resto é 0 ou 1, o dígito é 0.",
+   "C": "d₁ = 1 seria copiar o resto; quando o resto é 0 ou 1, o dígito é 0.",
+   "D": "Não identificamos a conta que leva a esse valor com os dados do enunciado. Na primeira soma o resto é 1, o que obriga d₁ = 0, e não 9.",
+   "E": "d₁ = 0 está certo, mas o resto da segunda soma é 2, e o dígito é 11 − 2 = 9, e não 1."
+  },
+  "dica": "Siga a regra passo a passo e confira o caso especial do resto 0 ou 1.",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 156 da prova azul do 2º dia do ENEM 2009 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2009/segundo-dia/para-cada-individuo-sua-inscricao-no-cadastro-de-pessoas-fisicas-cpf-e-composto-por-um-numero/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "divisibilidade",
+    "subtopico": "Resto da divisão nos dígitos verificadores do CPF"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** seguir um algoritmo com somas de produtos e restos de divisão.\n\n**O que facilita:** a regra está toda no enunciado.\n\n**O que dificulta:** o texto é longo e há um caso especial para os restos 0 e 1.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H3 de Matemática (resolver situação-problema envolvendo conhecimentos numéricos).\n\n**Habilidade na questão:** A H3 pede resolver situação-problema envolvendo conhecimentos numéricos; aqui o passo decisivo é calcular as somas ponderadas e interpretar o resto da divisão por 11.",
+   "em_sala": "Peça que os alunos calculem os dígitos de um número inventado de nove algarismos, sem usar o CPF de ninguém.",
+   "atualidades": "Dígitos verificadores também aparecem em códigos de barras e contas bancárias, para detectar erros de digitação.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 156 da prova azul do 2º dia do ENEM 2009 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2009/segundo-dia/para-cada-individuo-sua-inscricao-no-cadastro-de-pessoas-fisicas-cpf-e-composto-por-um-numero/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2009/segundo-dia/para-cada-individuo-sua-inscricao-no-cadastro-de-pessoas-fisicas-cpf-e-composto-por-um-numero/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2009/segundo-dia"
+  ]
+ },
+ "157": {
+  "enunciado": "Uma empresa transporta esferas de aço de **6 cm de raio** em caixas cúbicas de **13 824 cm³**.\n\nA pergunta: quantas esferas, no máximo, cabem numa caixa?",
+  "correta": "A aresta da caixa é a raiz cúbica de 13 824, que é 24 cm. Cada esfera tem 12 cm de diâmetro, então cabem 24 ÷ 12 = 2 esferas em cada direção.\n\nTotal: 2 × 2 × 2 = **8 esferas**. Resposta **B**.",
+  "distratores": {
+   "A": "4 é só uma camada (2 × 2); cabem duas camadas.",
+   "C": "Dividir o volume da caixa pelo volume de uma esfera com π ≈ 3 (864 cm³) dá 16, mas esferas não preenchem todo o espaço: sobram vãos entre elas.",
+   "D": "24 é a medida da aresta da caixa em centímetros, e não o número de esferas.",
+   "E": "Não identificamos a conta que leva a esse valor com os dados do enunciado. Em cada direção cabem só duas esferas de 12 cm."
+  },
+  "dica": "Ache a aresta da caixa e veja quantos diâmetros cabem nela.",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 157 da prova azul do 2º dia do ENEM 2009 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2009/segundo-dia/uma-empresa-que-fabrica-esferas-de-aco-de-6-cm-de-raio-utiliza-caixas-de-madeira-na-forma-de-um/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos geométricos",
+    "topico": "comprimentos, áreas e volumes",
+    "subtopico": "Empacotamento de esferas num cubo"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** relacionar volume e aresta do cubo com o diâmetro da esfera.\n\n**O que facilita:** 24 é múltiplo exato de 12.\n\n**O que dificulta:** a divisão de volumes sugere um número que não cabe fisicamente.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H14 de Matemática (avaliar proposta de intervenção na realidade utilizando conhecimentos geométricos relacionados a grandezas e medidas).\n\n**Habilidade na questão:** A H14 pede avaliar proposta de intervenção na realidade utilizando conhecimentos geométricos; aqui o passo decisivo é verificar quantas esferas cabem de fato na caixa, pela aresta e pelo diâmetro.",
+   "em_sala": "Use bolas e uma caixa para mostrar que o volume livre não é ocupado pelas esferas.",
+   "atualidades": "Problemas de empacotamento aparecem na logística, para reduzir o espaço perdido no transporte.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 157 da prova azul do 2º dia do ENEM 2009 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2009/segundo-dia/uma-empresa-que-fabrica-esferas-de-aco-de-6-cm-de-raio-utiliza-caixas-de-madeira-na-forma-de-um/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2009/segundo-dia/uma-empresa-que-fabrica-esferas-de-aco-de-6-cm-de-raio-utiliza-caixas-de-madeira-na-forma-de-um/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2009/segundo-dia"
+  ]
+ },
+ "158": {
+  "enunciado": "Um avião tem **36 m** de comprimento e **28,5 m** de envergadura. Ele será desenhado na escala **1:150**, numa folha com margem de **1 cm** em relação às bordas.\n\nA pergunta: quais são as dimensões mínimas da folha?",
+  "correta": "Na escala 1:150, divide-se por 150: 3 600 cm ÷ 150 = 24 cm e 2 850 cm ÷ 150 = 19 cm.\n\nA margem vale dos dois lados, então somam-se 2 cm a cada medida: **21 cm × 26 cm**. Resposta **D**.",
+  "distratores": {
+   "A": "2,9 × 3,4 vem de desenhos de 1,9 cm × 2,4 cm (dez vezes menores) com só 1 cm somado a cada medida.",
+   "B": "3,9 × 4,4 vem de desenhos dez vezes menores que o correto, com os 2 cm de margem.",
+   "C": "20 × 25 soma a margem de um lado só: são 1 cm de cada lado, 2 cm ao todo.",
+   "E": "192 × 242 vem de desenhos dez vezes maiores que o correto, com os 2 cm de margem."
+  },
+  "dica": "Converta para centímetros antes de aplicar a escala. Quantas bordas cada dimensão tem?",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 158 da prova azul do 2º dia do ENEM 2009 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2009/segundo-dia/figura-seguir-mostra-medidas-reais-de-uma-aeronave-que-sera-fabricada-para-utilizacao-por/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos geométricos",
+    "topico": "grandezas, unidades de medida e escalas",
+    "subtopico": "Escala em desenho técnico com margem"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** aplicar uma escala e acrescentar margens.\n\n**O que facilita:** as divisões são exatas.\n\n**O que dificulta:** a margem conta duas vezes em cada direção.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H11 de Matemática (utilizar a noção de escalas na leitura de representação de situação do cotidiano).\n\n**Habilidade na questão:** A H11 pede utilizar a noção de escalas na leitura de representação de situação do cotidiano; aqui o passo decisivo é transformar as medidas reais em medidas do desenho.",
+   "em_sala": "Peça que os alunos desenhem a sala de aula em escala numa folha com margem.",
+   "atualidades": "Plantas, mapas e desenhos técnicos feitos no computador usam a mesma ideia de escala.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 158 da prova azul do 2º dia do ENEM 2009 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2009/segundo-dia/figura-seguir-mostra-medidas-reais-de-uma-aeronave-que-sera-fabricada-para-utilizacao-por/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2009/segundo-dia/figura-seguir-mostra-medidas-reais-de-uma-aeronave-que-sera-fabricada-para-utilizacao-por/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2009/segundo-dia"
+  ]
+ },
+ "159": {
+  "enunciado": "Bolas de vidro iguais são colocadas num copo com água. O nível y da água depende do número x de bolas: com 5 bolas, 6,35 cm; com 10, 6,70 cm; com 15, 7,05 cm.\n\nA pergunta: qual expressão dá y em função de x?",
+  "correta": "A cada 5 bolas o nível sobe 0,35 cm, ou seja, 0,07 cm por bola. É uma função afim y = 0,07x + b.\n\nCom x = 5: 6,35 = 0,35 + b, logo b = 6 (o nível sem bolas). Então **y = 0,07x + 6**. Resposta **E**.",
+  "distratores": {
+   "A": "Para 5 bolas, y = 30x daria 150 cm, muito longe de 6,35 cm.",
+   "B": "Para 5 bolas, y = 25x + 20,2 daria 145,2 cm.",
+   "C": "1,27 é 6,35 ÷ 5: supõe nível proporcional ao número de bolas e ignora a água que já estava no copo.",
+   "D": "y = 0,7x não tem o nível inicial e daria 3,5 cm para 5 bolas."
+  },
+  "dica": "Quanto o nível sobe de uma linha para a outra? E qual seria o nível sem nenhuma bola?",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 159 da prova azul do 2º dia do ENEM 2009 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2009/segundo-dia/um-experimento-consiste-em-colocar-certa-quantidade-de-bolas-de-vidro-identicas-em-um-copo-com-agua/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos algébricos",
+    "topico": "funções algébricas do 1.º e do 2.º graus, polinomiais, racionais, exponenciais e logarítmicas",
+    "subtopico": "Função afim a partir de uma tabela"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** obter a lei de uma função afim a partir de valores de uma tabela.\n\n**O que facilita:** as variações são constantes.\n\n**O que dificulta:** confundir função afim com proporcionalidade direta.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H19 de Matemática (identificar representações algébricas que expressem a relação entre grandezas).\n\n**Habilidade na questão:** A H19 pede identificar representações algébricas que expressem a relação entre grandezas; aqui o passo decisivo é escrever o nível da água como valor inicial mais um aumento por bola.",
+   "em_sala": "Repita o experimento com bolinhas de gude e um copo graduado.",
+   "atualidades": "Ajustar uma reta a medidas de um experimento é um procedimento comum em laboratórios e planilhas.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 159 da prova azul do 2º dia do ENEM 2009 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2009/segundo-dia/um-experimento-consiste-em-colocar-certa-quantidade-de-bolas-de-vidro-identicas-em-um-copo-com-agua/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2009/segundo-dia/um-experimento-consiste-em-colocar-certa-quantidade-de-bolas-de-vidro-identicas-em-um-copo-com-agua/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2009/segundo-dia"
+  ]
+ },
+ "160": {
+  "enunciado": "Uma cooperativa propõe: 12 trabalhadores e 4 máquinas, 6 horas por dia, colhendo 20 hectares diários, a R$ 10 por trabalhador por dia e R$ 1 000 por máquina por dia. O fazendeiro quer **180 hectares em 6 dias** gastando **menos de R$ 25 000**.\n\nA pergunta: o que a cooperativa deveria fazer?",
+  "correta": "São necessários 180 ÷ 6 = 30 hectares por dia, 1,5 vez a produção proposta. Aumentar a jornada de 6 para **9 horas** multiplica a produção por 1,5.\n\nO custo é por dia: 6 × (12×10 + 4×1 000) = R$ 24 720, menor que R$ 25 000. Resposta **D**.",
+  "distratores": {
+   "A": "A proposta colhe só 20 × 6 = 120 hectares em 6 dias, menos que os 180 pedidos.",
+   "B": "Com 8 máquinas, o gasto seria 6 × (120 + 8 000) = R$ 48 720, acima do limite.",
+   "C": "Com 18 trabalhadores, o gasto seria 6 × (180 + 4 000) = R$ 25 080, acima do limite.",
+   "E": "Baixar o aluguel reduz o gasto, mas não aumenta a colheita, que continua em 120 hectares."
+  },
+  "dica": "Confira as duas exigências em cada alternativa: a área colhida e o gasto.",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 160 da prova azul do 2º dia do ENEM 2009 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2009/segundo-dia/uma-cooperativa-de-colheita-propos-um-fazendeiro-um-contrato-de-trabalho-nos-seguintes-termos/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "razões e proporções",
+    "subtopico": "Proporcionalidade com restrição de custo"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** avaliar propostas segundo duas condições: produção e custo.\n\n**O que facilita:** as diárias não dependem do número de horas.\n\n**O que dificulta:** é preciso testar as duas condições ao mesmo tempo.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H17 de Matemática (analisar informações envolvendo a variação de grandezas como recurso para a construção de argumentação).\n\n**Habilidade na questão:** A H17 pede analisar informações envolvendo a variação de grandezas como recurso para a construção de argumentação; aqui o passo decisivo é ver como jornada, equipe e máquinas mudam a área colhida e o gasto.",
+   "em_sala": "Peça que os alunos montem uma tabela com área e gasto de cada alternativa e discutam se a premissa de custo independente das horas é realista.",
+   "atualidades": "Contratos de colheita e de outros serviços combinam prazo, produção e teto de gasto, como nesta situação.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 160 da prova azul do 2º dia do ENEM 2009 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2009/segundo-dia/uma-cooperativa-de-colheita-propos-um-fazendeiro-um-contrato-de-trabalho-nos-seguintes-termos/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2009/segundo-dia/uma-cooperativa-de-colheita-propos-um-fazendeiro-um-contrato-de-trabalho-nos-seguintes-termos/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2009/segundo-dia"
+  ]
+ },
+ "161": {
+  "enunciado": "A pontuação de cada equipe numa gincana é a **mediana** das notas de 10 alunos. Ômega fez 7,8 e Delta, 7,6. A equipe Gama, terceira, teve um aluno ausente com nota zero; suas notas foram 10; 6,5; 8; 10; 7; 6,5; 7; 8; 6; 0.\n\nA pergunta: o que aconteceria se o aluno ausente tivesse comparecido?",
+  "correta": "As outras nove notas em ordem: 6; 6,5; 6,5; 7; 7; 8; 8; 10; 10. Com uma décima nota, a mediana é a média da 5ª e da 6ª.\n\nCom nota 0, a mediana é 7,0; com nota 8 ou mais, é 7,5. Ela nunca passa de 7,5, abaixo de 7,6. A equipe **continuaria em terceiro**. Resposta **D**.",
+  "distratores": {
+   "A": "Com nota 0, a 5ª e a 6ª notas são 7 e 7: a mediana é 7,0, e não 6,5.",
+   "B": "Com nota 10, a mediana é 7,5, menor que os 7,8 da Ômega.",
+   "C": "Com nota 8, a mediana é 7,5, menor que os 7,6 da Delta.",
+   "E": "Com nota 9, a mediana é 7,5, e não 7,8."
+  },
+  "dica": "Ordene as nove notas conhecidas e veja o que acontece com os dois valores centrais quando entra a décima.",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 161 da prova azul do 2º dia do ENEM 2009 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2009/segundo-dia/suponha-que-etapa-final-de-uma-gincana-escolar-consista-em-um-desafio-de-conhecimentos/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos de estatística e probabilidade",
+    "topico": "medidas de tendência central (médias, moda e mediana)",
+    "subtopico": "Mediana com um valor desconhecido"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** analisar como a mediana varia quando um dado muda.\n\n**O que facilita:** basta testar os extremos 0 e 10.\n\n**O que dificulta:** ordenar os dados e lidar com a quantidade par de notas.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H28 de Matemática (resolver situação-problema que envolva conhecimentos de estatística e probabilidade).\n\n**Habilidade na questão:** A H28 pede resolver situação-problema que envolva conhecimentos de estatística; aqui o passo decisivo é perceber que a mediana da Gama fica limitada entre 7,0 e 7,5.",
+   "em_sala": "Compare média e mediana da equipe com nota 0 e com nota 10 no aluno ausente.",
+   "atualidades": "A mediana é usada em indicadores como os de renda por ser pouco afetada por valores extremos.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 161 da prova azul do 2º dia do ENEM 2009 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2009/segundo-dia/suponha-que-etapa-final-de-uma-gincana-escolar-consista-em-um-desafio-de-conhecimentos/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2009/segundo-dia/suponha-que-etapa-final-de-uma-gincana-escolar-consista-em-um-desafio-de-conhecimentos/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2009/segundo-dia"
+  ]
+ },
+ "162": {
+  "enunciado": "Numa campanha de 30 dias, 20 alunos trabalharam 3 horas por dia nos 10 primeiros dias e arrecadaram **12 kg por dia**. Depois entraram 30 alunos, e o grupo passou a trabalhar **4 horas por dia** até o fim, no mesmo ritmo.\n\nA pergunta: quanto foi arrecadado ao todo?",
+  "correta": "Nos 10 primeiros dias: 120 kg.\n\nRitmo: 12 kg ÷ (20 × 3) = 0,2 kg por aluno por hora. Nos 20 dias restantes: 50 × 4 × 0,2 = 40 kg por dia, ou 800 kg.\n\nTotal: 120 + 800 = **920 kg**. Resposta **A**.",
+  "distratores": {
+   "B": "800 kg é só o arrecadado nos 20 últimos dias; faltam os 120 kg dos primeiros.",
+   "C": "720 kg é 120 + 600: a segunda fase foi calculada com 50 alunos, mas ainda com 3 horas por dia.",
+   "D": "600 kg é a segunda fase com 3 horas por dia, sem somar os 120 kg iniciais.",
+   "E": "Não identificamos a conta que leva a esse valor com os dados do enunciado. Só a segunda fase, com 50 alunos e 4 horas, já rende 800 kg."
+  },
+  "dica": "Separe a campanha em duas fases. Quanto cada aluno arrecada em uma hora?",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 162 da prova azul do 2º dia do ENEM 2009 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2009/segundo-dia/uma-escola-lancou-uma-campanha-para-seus-alunos-arrecadarem-durante-30-dias-alimentos-nao/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos numéricos",
+    "topico": "razões e proporções",
+    "subtopico": "Regra de três composta em duas fases"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** usar proporcionalidade composta com alunos, horas e dias.\n\n**O que facilita:** o ritmo por aluno-hora resume a regra de três.\n\n**O que dificulta:** há mudança de dois fatores ao mesmo tempo e a primeira fase precisa ser somada.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H16 de Matemática (resolver situação-problema envolvendo a variação de grandezas, direta ou inversamente proporcionais).\n\n**Habilidade na questão:** A H16 pede resolver situação-problema envolvendo a variação de grandezas proporcionais; aqui o passo decisivo é ajustar a arrecadação diária ao novo número de alunos e de horas.",
+   "em_sala": "Peça que os alunos montem a regra de três composta e comparem com o método do ritmo por aluno-hora.",
+   "atualidades": "Campanhas de arrecadação em escolas permitem planejar metas com essa mesma proporção.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 162 da prova azul do 2º dia do ENEM 2009 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2009/segundo-dia/uma-escola-lancou-uma-campanha-para-seus-alunos-arrecadarem-durante-30-dias-alimentos-nao/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2009/segundo-dia/uma-escola-lancou-uma-campanha-para-seus-alunos-arrecadarem-durante-30-dias-alimentos-nao/",
+   "https://descomplica.com.br/gabarito-enem/questoes/2009/segundo-dia"
+  ]
+ },
+ "163": {
+  "enunciado": "Na Fórmula 1, o carro com piloto e tanque vazio pesa no mínimo **605 kg**. A gasolina usada tem densidade de **750 g/L**, a pista de Spa tem **7 km** e o consumo é de **75 L a cada 100 km**.\n\nA pergunta: para dar mais 16 voltas, com quanto peso, no mínimo, o carro deve sair do box?",
+  "correta": "Distância: 16 × 7 = 112 km. Combustível: 112 × 0,75 = 84 L. Massa: 84 × 0,75 kg = 63 kg.\n\nPeso mínimo: 605 + 63 = **668 kg**. Resposta **B**.",
+  "distratores": {
+   "A": "617 = 605 + 12: usa 16 (o número de voltas) no lugar dos quilômetros, dando 12 L contados como quilos.",
+   "C": "680 = 605 + 75: soma o consumo de 100 km, em litros, como se fosse a massa necessária.",
+   "D": "689 = 605 + 84: soma os litros como se fossem quilos, sem usar a densidade.",
+   "E": "717 = 605 + 112: soma os quilômetros ao peso."
+  },
+  "dica": "Vá em cadeia: voltas em quilômetros, quilômetros em litros, litros em quilos.",
+  "recursos": [
+   {
+    "titulo": "Resolução da questão 163 da prova azul do 2º dia do ENEM 2009 (Descomplica)",
+    "url": "https://descomplica.com.br/gabarito-enem/questoes/2009/segundo-dia/segundo-as-regras-da-formula-1-o-peso-minimo-do-carro-de-tanque-vazio-com-o-piloto-e-de-605-kg-e-a-gasolina/",
+    "tipo": "comentario",
+    "trecho": "correta",
+    "credito": "Descomplica"
+   }
+  ],
+  "classificacao": [
+   {
+    "disciplina": "Matemática",
+    "conteudo": "Conhecimentos geométricos",
+    "topico": "grandezas, unidades de medida e escalas",
+    "subtopico": "Consumo, densidade e massa"
+   }
+  ],
+  "professor": {
+   "analise": "**Objetivo:** encadear conversões entre distância, volume e massa.\n\n**O que facilita:** cada dado é usado uma vez.\n\n**O que dificulta:** não confundir litros com quilogramas.\n\n**Fonte:** a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial; a resposta foi refeita aqui antes de gravar.\n\n**Dados do INEP:** habilidade H12 de Matemática (resolver situação-problema que envolva medidas de grandezas).\n\n**Habilidade na questão:** A H12 pede resolver situação-problema que envolva medidas de grandezas; aqui o passo decisivo é usar a densidade para transformar os 84 L em 63 kg.",
+   "em_sala": "Peça que os alunos escrevam a unidade ao lado de cada número da conta.",
+   "atualidades": "Estratégias de reabastecimento e de peso fazem parte do planejamento em corridas de automóvel.",
+   "recursos": [
+    {
+     "titulo": "Resolução da questão 163 da prova azul do 2º dia do ENEM 2009 (Descomplica)",
+     "url": "https://descomplica.com.br/gabarito-enem/questoes/2009/segundo-dia/segundo-as-regras-da-formula-1-o-peso-minimo-do-carro-de-tanque-vazio-com-o-piloto-e-de-605-kg-e-a-gasolina/",
+     "tipo": "comentario"
+    }
+   ]
+  },
+  "pesquisado_em": "2026-12-03",
+  "revisado": false,
+  "fontes_consultadas": [
+   "https://descomplica.com.br/gabarito-enem/questoes/2009/segundo-dia/segundo-as-regras-da-formula-1-o-peso-minimo-do-carro-de-tanque-vazio-com-o-piloto-e-de-605-kg-e-a-gasolina/",
    "https://descomplica.com.br/gabarito-enem/questoes/2009/segundo-dia"
   ]
  }

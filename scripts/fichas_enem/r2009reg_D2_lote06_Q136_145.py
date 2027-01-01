@@ -164,7 +164,7 @@ F = {
              "o aluno pode achar que \"se aumenta junto, é diretamente proporcional\" e escolher C.",
              "A H26 pede analisar informações expressas em gráficos como recurso para a construção de argumentos; aqui o passo decisivo é usar o formato em degraus para argumentar que há relação, mas não proporcionalidade."),
         "Peça que os alunos esbocem um gráfico de grandezas diretamente proporcionais e comparem com o desta questão.",
-        "O tabagismo segue como principal fator de risco do câncer de pulmão: pesquisadores do INCA apontam que ele responde por cerca de 80% das mortes por esse câncer no Brasil.",
+        "O tabagismo segue como principal fator de risco do câncer de pulmão: estudo publicado na Revista Brasileira de Cancerologia aponta que ele responde por cerca de 80% das mortes por esse câncer no Brasil.",
         recsp("142"),
         fontes("142") + (F_INCA,)),
     "143": mc(
