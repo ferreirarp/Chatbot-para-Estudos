@@ -80,7 +80,7 @@ q("89",
 
 q("90",
   "Pede-se **como se caracterizou a revolta** de 1904 no Rio. O depoimento fala em mostrar que o povo não é carneiro e que o governo não pode pisar nele. Pense em quem fala e no que ele quer demonstrar ao poder.",
-  "Para o entrevistado, mais que a vacina, importava não aceitar a imposição do governo. Isso mostra **resistência dos setores populares** contra a forma autoritária de agir do Estado. Resposta **B**.",
+  "Para o entrevistado, mais que a vacina, importava não aceitar a imposição do governo. Isso mostra **resistência dos setores populares** contra a forma autoritária de agir do Estado, no episódio conhecido como **Revolta da Vacina**. Resposta **B**.",
   {"A": "Os homens da higiene, ligados à saúde, são o alvo da revolta, e não quem a incentivou.",
    "C": "O texto não mostra um plano organizado por operários; fala do povo em geral.",
    "D": "Não há menção a imigrantes nem a sobrevivência.",
@@ -94,5 +94,18 @@ q("90",
   "A H24 pede relacionar cidadania e democracia; aqui o passo decisivo é ver a revolta como exigência de respeito do Estado ao povo.",
   "Discutam a diferença entre recusar uma vacina e protestar contra a forma como o governo age.",
   "A comunicação do Estado com a população continua decisiva em campanhas de vacinação.")
+
+# Ajuste de 01/01/2027: a página do Descomplica da Q90 mostra só a letra (título "Gabarito"); o nome "Revolta da
+# Vacina" vem do blog do Descomplica (aberto e lido).
+REVOLTA = "https://descomplica.com.br/blog/revolta-da-vacina/"
+for _r in F["90"]["recursos"] + F["90"]["professor"]["recursos"]:
+    _r["titulo"] = _r["titulo"].replace("Resolução", "Gabarito", 1)
+F["90"]["professor"]["recursos"].append(
+    {"titulo": "Revolta da Vacina: envolvidos, consequências e desfecho (Blog Descomplica)", "url": REVOLTA, "tipo": "artigo"})
+F["90"]["fontes_consultadas"].append(REVOLTA)
+_a = "a resolução publicada desta questão (ver recursos) concorda com o gabarito oficial"
+assert _a in F["90"]["professor"]["analise"]
+F["90"]["professor"]["analise"] = F["90"]["professor"]["analise"].replace(
+    _a, "o gabarito publicado no Descomplica (ver recursos) concorda com o gabarito oficial")
 
 gravar()
