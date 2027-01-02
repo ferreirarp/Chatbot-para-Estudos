@@ -54,6 +54,9 @@ def salvar(prova: str, fichas: dict) -> None:
     # regra 10: complemento "habilidade do INEP ligada à explicação" (regra10/<prova>.json)
     from regra10 import aplicar_em
     aplicar_em(prova, atual)
+    # links abertos e reprovados (links_ruins.json) nunca voltam para os recursos
+    from links_ruins import tirar
+    tirar(atual)
     ordenado = dict(sorted(atual.items(), key=lambda kv: int(kv[0].split("-")[0])))
     destino.write_text(json.dumps(ordenado, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     print(f"{prova}: {len(fichas)} fichas gravadas; total {len(ordenado)}")

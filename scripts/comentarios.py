@@ -61,6 +61,8 @@ PRIVADO = RAIZ / "data" / "privado"
 RE_LINK = re.compile(r"\[([^\]]+)\]\(([^)\s]+)\)")
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
+sys.path.insert(0, str(Path(__file__).resolve().parent / "fichas_enem"))
+from links_ruins import achar as links_ruins  # noqa: E402
 
 
 def questoes_da_prova(nome: str) -> dict:
@@ -124,6 +126,8 @@ def validar(nome: str, fichas: dict) -> list[str]:
                 erros.append(f"{onde}: trecho inválido: {r.get('trecho')}")
             if r.get("tipo") == "imagem" and not r.get("credito"):
                 erros.append(f"{onde}: imagem sem crédito/licença")
+        for url in links_ruins(f):
+            erros.append(f"{onde}: link reprovado (links_ruins.json): {url}")
         for item in f.get("classificacao") or []:
             p = validar_item(item)
             if p:
