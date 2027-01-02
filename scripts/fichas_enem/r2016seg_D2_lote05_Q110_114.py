@@ -38,11 +38,11 @@ q("111", "plataformas-digitais-tem-ganhado-mais-espaco-entre-os-internautas-como
   "A H2 pede recorrer a conhecimentos sobre sistemas de comunicação para resolver problemas sociais; aqui o passo decisivo é ver a rede social como meio de reunir moradores em torno de problemas da cidade.",
   "Peçam que a turma mapeie um problema do bairro e proponha uma ação coletiva.",
   "Ferramentas digitais continuam sendo usadas para registrar problemas urbanos e organizar voluntários.",
-  extra="**Observação sobre o item:** C também se sustenta em parte, e a expressão divulgar as redes sociais, de D, não está no texto. Vale discutir com a turma que D é a mais ampla quanto a resolver problemas; o gabarito oficial é D.")
+  extra="**Observação sobre o item:** C também se sustenta em parte, e a expressão divulgar as redes sociais, de D, não está no texto. Vale discutir com a turma que D é a mais ampla quanto a resolver problemas; o gabarito oficial é D. O INEP descartou esta questão do cálculo da nota (motivo registrado nos microdados: não permitiu a convergência do algoritmo de estimação da TRI); ela **não** foi anulada e tem gabarito oficial.")
 
 q("112", "escultura-artista-construtivista-amilcar-de-castro-e-representativa-da-arte-contemporanea",
   "Pede-se **que procedimentos dão forma** à escultura (traço estrutural é o que organiza a construção da peça). Olhe a imagem: é uma placa de aço circular; observe o que foi feito nessa placa para ela ganhar volume e ficar de pé.",
-  "A imagem mostra uma placa circular de aço com uma área triangular aberta e uma parte que sai do plano e serve de apoio. A forma nasce de **o corte e a dobra** da chapa. Resposta **A**.",
+  "A imagem mostra uma placa circular de aço com uma abertura de quatro lados e uma parte que sai do plano e serve de apoio. A forma nasce de **o corte e a dobra** da chapa. Resposta **A**.",
   {"B": "Força e visualidade são impressões que a obra pode causar, não os procedimentos que a estruturam.",
    "C": "Não há adereços: a peça é uma forma geométrica sem enfeites.",
    "D": "Nada aparece quebrado ou rompido ao acaso, e inércia não é um modo de construir a forma.",
@@ -50,7 +50,7 @@ q("112", "escultura-artista-construtivista-amilcar-de-castro-e-representativa-da
   "Como uma chapa plana pode passar a ocupar o espaço e se sustentar?",
   [c(ARTES, ARTIS, "Artes Visuais", "Escultura contemporânea brasileira")],
   "reconhecer procedimentos de construção de uma escultura.",
-  "o triângulo aberto e o apoio são visíveis na imagem.",
+  "a abertura e o apoio são visíveis na imagem.",
   "palavras abstratas como força e expressão podem parecer adequadas a uma obra de arte.",
   "A H12 pede reconhecer o trabalho da produção dos artistas; aqui o passo decisivo é perceber, na imagem, o que o artista fez com a chapa.",
   "Com um círculo de cartolina, cada aluno corta e dobra para criar uma forma que fique de pé.",

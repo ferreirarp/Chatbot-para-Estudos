@@ -30,12 +30,17 @@ SEM_LETRA = set()
 LETRA_LIDA = set()
 
 
+# Páginas do Descomplica com comentário além da letra (abertas por script em 02/01/2027; as outras só mostram a letra).
+COM_COMENTARIO = {"56"}
+
+
 def registrar(k, desc=None, assaad=None, agatha=None, outra=None, sem_letra=False):
     """Registra os links de resolução da questão k (texto; todos vistos em resultado de busca)."""
     assert isinstance(k, str), "chave sempre em texto"
     if desc:
         DESC[k] = DESC_IDX + "/" + desc
-        novo(f"d20d1_{k}", f"Resolução da questão {k} do 1º dia do ENEM 2020 digital, caderno azul (Descomplica)", DESC[k], "comentario")
+        tit = "Resolução" if k in COM_COMENTARIO else "Gabarito"
+        novo(f"d20d1_{k}", f"{tit} da questão {k} do 1º dia do ENEM 2020 digital, caderno azul (Descomplica)", DESC[k], "comentario")
     if assaad:
         ASSAAD[k] = assaad
         novo(f"a20d1_{k}", f"Resolução comentada da questão {k}, ENEM 2020 digital (Plataforma Assaad)", assaad, "comentario")
