@@ -39,7 +39,7 @@ q("2-ingles",
 
 q("3-ingles",
   "O enunciado destaca a palavra **rarity** (raridade) e pede **o que o texto aborda** com ela. Veja de onde se diz que a peça é uma raridade e a pergunta do título sobre as **mulheres**.",
-  "Uma montagem só com mulheres **\"is a rarity in theatre\"** (é uma raridade no teatro), e a reportagem pergunta por que as mulheres são **\"underrepresented\"** (pouco representadas) em todos os níveis. O texto destaca a **escassez de representação feminina no meio teatral**. Resposta **D**.",
+  "Uma montagem só com mulheres **\"it's a rarity in theatre\"** (é uma raridade no teatro), e a reportagem pergunta por que as mulheres são **\"underrepresented\"** (pouco representadas) em todos os níveis. O texto destaca a **escassez de representação feminina no meio teatral**. Resposta **D**.",
   {"A": "O problema não é o público, e sim a presença de mulheres no meio teatral.",
    "B": "Roteiros de autoria feminina não são mencionados.",
    "C": "Não há menção a diretores que rejeitem personagens femininas.",
