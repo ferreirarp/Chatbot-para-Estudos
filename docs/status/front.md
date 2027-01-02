@@ -154,7 +154,9 @@ Palavras dela: "talvez até incluir uma barra de seleção de nível de detalham
 glossário, apontar o cursor ou tocar na palavra é o padrão, "mas anote para que depois o front dê opções de modelos de glossário ou mesmo sem
 glossário nenhum". Fazer só na vez do front, depois que ela aprovar o modelo. Modelo em teste, com 10 questões de 2013:
 https://claude.ai/artifact/Uwrxmk8Hz7uT5Q8qg2CznF (só ela abre). Nenhuma ficha mudou.
-- **Barra de nível:** três posições (Dica, Resumo, Passo a passo). A escolha do aluno vale para as questões seguintes.
+- **Barra de nível:** quatro posições (Dica, Resumo, Explicação, Passo a passo). "Explicação" é o comentário que já está na ficha, como está:
+  decisão da Roberta, 02/01, "manter os comentários antigos como um nível de detalhamento intermediário". O nome do nível é sugestão nossa.
+  A escolha do aluno vale para as questões seguintes.
 - **Glossário, padrão:** palavra sublinhada; a definição aparece com o cursor ou com o toque, com a fonte.
 - **Glossário, opções a oferecer ao aluno:** ela pediu opções de modelos e a de não ter nenhum. Ideias nossas para os modelos, a confirmar com ela:
   lista de palavras no fim da questão; só depois de responder.
