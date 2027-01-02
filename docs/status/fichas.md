@@ -10,6 +10,25 @@ pergunta; o tópico "deve descrever o que a pergunta está pedindo. Para isso à
 - Os lotes antigos `r2013*` têm o texto velho: rodá-los desfaz isto.
 - `docs/comentarios_enem.md` ainda descreve o formato antigo; a mudar quando ela aprovar o modelo.
 
+## RESUMO PARA RETOMAR (sessão fichas, 02/01/2027, 2016 2ª aplicação D2, Linguagens completas; ler primeiro)
+
+**Feito:** as **40 fichas** que faltavam (Q91-95 inglês e espanhol, Q96-104, Q115-135; lotes `r2016seg_D2_lote06..13`).
+Linguagens do 2º dia (Q91-135) está completa. E os três ajustes: Q111 (análise diz que o Inep descartou da nota, sem
+anular), Q112 (abertura de quatro lados) e 42 links de 2020 digital D1 com "Gabarito" (só a Q56 tem comentário;
+regra em `r2020dig_D1_comum.py`).
+- Resolução às cegas: **nenhuma das 40 letras diferiu** do gabarito nem do Descomplica.
+- Imagens abertas: 91, 92, 94 (inglês), 91 e 94 (espanhol), 96, 98, 103, 104, 117, 122, 126, 127, 131, 133, 134.
+- Descomplica: 40 páginas casadas pelo enunciado (lista em `docs/status/listas/descomplica_2016_segunda_D2.txt`).
+  As 10 de língua estrangeira só mostram a letra (título "Gabarito"). **Nenhuma sem link.** Inep: só a Q111 descartada.
+- Fatos de fora: nenhum novo. Q125 (musculação) depende de conteúdo escolar de Educação Física, sem fonte.
+- **Para a revisão:** Q103 (C x E), Q132 (A é a única apoiada no texto), Q134 (C fala em instituições, que o poema não
+  nomeia), Q135 (a alternativa D chama "isso" de indefinido; é demonstrativo), Q94 espanhol ("flexibilidade" no lugar
+  de "resiliencia"), Q125 (o texto não diz o exercício).
+- Verificador: 6805 fichas, os mesmos 11 erros (e o aviso antigo da regra 10); `manutencao.py --so-verificar`: 585
+  pendências, como antes.
+- **Não conferido:** o tamanho e o conteúdo das fichas não passaram por segunda leitura independente.
+- **Próximo:** nada em andamento. Outra prova só com novo pedido.
+
 ## RESUMO PARA RETOMAR (sessão fichas, 01/01/2027, 2016 2ª aplicação D2, Linguagens Q105-114; ler primeiro)
 
 **Feito (pedido da Roberta, teste):** **Q105-114, 10 fichas** (lotes `r2016seg_D2_lote04..05`, comum `r2016seg_D2_lc.py`)
