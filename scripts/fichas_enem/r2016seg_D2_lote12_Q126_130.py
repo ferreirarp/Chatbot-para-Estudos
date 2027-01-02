@@ -23,7 +23,7 @@ q("126", SLUG["126"],
   "Campanhas ambientais continuam a ligar floresta e saúde.")
 
 q("127", SLUG["127"],
-  "O texto de **Fernandes, M.**, conta cenas em que o sentido muda a cada frase, e o narrador usa expressões como **refiro-me** e **isto é**. Pede-se **para que servem** essas expressões: veja o que o leitor entende antes delas e o que passa a entender depois.",
+  "O texto de **Millôr Fernandes** conta cenas em que o sentido muda a cada frase, e o narrador usa expressões como **refiro-me** e **isto é**. Pede-se **para que servem** essas expressões: veja o que o leitor entende antes delas e o que passa a entender depois.",
   "Ele diz **\"só havia a bola sete na mesa. De modo que a mastiguei\"** e corrige: **\"Refiro-me à refeição\"**; diz **\"deu-me na cara. Um beijo, digo\"**. Cada expressão desfaz a primeira leitura e conserta o que se entendeu: serve para **retificar** (corrigir). Resposta **D**.",
   {"A": "Não reforçam o que foi dito; mudam o sentido.",
    "B": "Não negam uma afirmação para opor ideias; esclarecem a que ela se referia.",

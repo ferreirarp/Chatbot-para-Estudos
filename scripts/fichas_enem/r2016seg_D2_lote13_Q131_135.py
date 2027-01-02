@@ -57,7 +57,7 @@ q("133", SLUG["133"],
 
 q("134", SLUG["134"],
   "O poema **Anoitecer**, de **A rosa do povo**, é lido no contexto da Segunda Guerra. Pede-se **que atitude** a voz do poema demonstra: repare no verso repetido no fim das estrofes, nas buzinas e sirenes, e na pergunta sobre o mundo.",
-  "Cada estrofe termina com **medo** (\"desta hora tenho medo\"); há sirenes \"trágicos\", desejo de \"paz — morte\" e a pergunta **\"Haverá disso no mundo?\"** sobre delicadeza. O olhar é **pessimista** quanto ao mundo em guerra. Resposta **C**.",
+  "Cada estrofe termina com **medo** (\"desta hora tenho medo\"); há buzinas, sirenes roucas e apitos \"trágicos\", desejo de \"paz — morte\" e a pergunta **\"Haverá disso no mundo?\"** sobre delicadeza. O olhar é **pessimista** quanto ao mundo em guerra. Resposta **C**.",
   {"A": "Não há esperança como saída: a última estrofe traz corvos e degredo.",
    "B": "A voz confessa medo, sem propor resistência.",
    "D": "Não há convite a reconstruir nem à solidariedade.",
