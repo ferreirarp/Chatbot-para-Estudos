@@ -148,3 +148,15 @@ Pedido da dona. Montar **depois que todas as importações estiverem corrigidas*
 - Hoje não há campo para isso (`observacao` aparece como "Por que esta classificação"); se precisar de campo novo no
   banco, combinar com a back. Pela ordem de trabalho, o front vem depois da publicação, salvo necessidade.
 - Ao fazer: marcar "pronto" aqui.
+
+## Pedido da Roberta (02/01/2027): barra de nível da explicação e opções de glossário
+Palavras dela: "talvez até incluir uma barra de seleção de nível de detalhamento que o aluno poderia mover de acordo com a dificuldade"; sobre o
+glossário, apontar o cursor ou tocar na palavra é o padrão, "mas anote para que depois o front dê opções de modelos de glossário ou mesmo sem
+glossário nenhum". Fazer só na vez do front, depois que ela aprovar o modelo. Modelo em teste, com 10 questões de 2013:
+https://claude.ai/artifact/Uwrxmk8Hz7uT5Q8qg2CznF (só ela abre). Nenhuma ficha mudou.
+- **Barra de nível:** três posições (Dica, Resumo, Passo a passo). A escolha do aluno vale para as questões seguintes.
+- **Glossário, padrão:** palavra sublinhada; a definição aparece com o cursor ou com o toque, com a fonte.
+- **Glossário, opções a oferecer ao aluno:** ela pediu opções de modelos e a de não ter nenhum. Ideias nossas para os modelos, a confirmar com ela:
+  lista de palavras no fim da questão; só depois de responder.
+- **Palavra que entrega a resposta:** antes de responder, mostrar só o sentido geral; o sentido naquela questão, depois. Vale para qualquer modelo.
+- **Dados:** glossário central (um verbete, um ou mais sentidos, fonte) e, em cada questão, a palavra, o verbete e o número do sentido.
