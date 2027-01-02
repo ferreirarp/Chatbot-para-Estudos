@@ -10,6 +10,24 @@ pergunta; o tópico "deve descrever o que a pergunta está pedindo. Para isso à
 - Os lotes antigos `r2013*` têm o texto velho: rodá-los desfaz isto.
 - `docs/comentarios_enem.md` ainda descreve o formato antigo; a mudar quando ela aprovar o modelo.
 
+## RESUMO PARA RETOMAR (sessão fichas, 02/01/2027, 2020 digital D1 Linguagens completas; ler primeiro)
+
+**Feito:** 2020 digital, 1º dia, **Q1-5 inglês e espanhol e Q6-45, 50 fichas** (lotes `r2020dig_D1_lote10..19`, comum
+`r2020dig_D1_lc.py`; letras e links em `listas/descomplica_2020_digital_D1_LC.txt`). O 1º dia (Q1-90) está completo.
+E os três ajustes de 2016 2ª aplicação D2: Q134 ("trágicos" são os apitos), Q127 (Millôr Fernandes) e Q100 C.
+- Resolução às cegas: **divergiram a Q16** (às cegas E; banco e Descomplica B) **e a Q34** (D; banco E). As fichas
+  seguem o banco e registram a dúvida na análise do professor.
+- **Q34:** descartada da nota pelo Inep (dito na análise; não é anulação).
+- **Para a revisão:** Q16 (B x E), Q23 (D, função emotiva, também se sustenta), Q34 (apoio indireto a E), Q11 (D tem
+  metalinguagem de fato), Q13 (A cita a higiene, que o texto diz estar sendo substituída), Q5 espanhol (o texto não
+  fala em luta dos andaluzes), Q8 ("vantagens" não aparece com essa palavra), Q44 (sem ligação causal expressa).
+- Imagens abertas: 1, 4 e 5 (inglês), 3 (espanhol), 8, 11, 14, 18, 23, 27, 29, 36, 39, 41, 42, 45.
+- Descomplica: 50 páginas casadas pelas alternativas; todas só mostram a letra (título "Gabarito"). **Nenhuma sem link.**
+- Fatos de fora: nenhum com fonte. Q39 (roda e parada de mãos) usa conteúdo escolar de Educação Física.
+- Verificador: 6855 fichas, os mesmos 11 erros; `manutencao.py --so-verificar`: 585 pendências, como antes.
+- **Não conferido:** sem segunda leitura independente. As citações que estão em imagem foram conferidas a olho.
+- **Próximo:** nada em andamento. Outra prova só com novo pedido.
+
 ## RESUMO PARA RETOMAR (sessão fichas, 02/01/2027, 2016 2ª aplicação D2, Linguagens completas; ler primeiro)
 
 **Feito:** as **40 fichas** que faltavam (Q91-95 inglês e espanhol, Q96-104, Q115-135; lotes `r2016seg_D2_lote06..13`).
