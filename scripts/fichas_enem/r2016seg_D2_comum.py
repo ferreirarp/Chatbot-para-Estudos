@@ -25,6 +25,15 @@ DESC, ASSAAD, AGATHA, OUTRAS = {}, {}, {}, {}
 # Questões cuja resolução publicada apareceu na busca SEM a letra visível no texto da página (ver nota()).
 SEM_LETRA = set()
 LETRA_LIDA = set()
+# Páginas do Descomplica que mostram só a letra, sem comentário (abertas por script em 02/01/2027).
+SO_LETRA = {f"{n}-{l}" for n in range(91, 96) for l in ("ingles", "espanhol")}
+
+
+def rotulo(k):
+    """'91-ingles' -> '91 (inglês)'; '96' -> '96'."""
+    n, _, ling = k.partition("-")
+    return f"{n} ({'inglês' if ling == 'ingles' else ling})" if ling else n
+
 
 
 def registrar(k, desc=None, assaad=None, agatha=None, outra=None, sem_letra=False):
@@ -32,7 +41,7 @@ def registrar(k, desc=None, assaad=None, agatha=None, outra=None, sem_letra=Fals
     assert isinstance(k, str), "chave sempre em texto"
     if desc:
         DESC[k] = DESC_IDX + "/" + desc
-        novo(f"d16s2_{k}", f"Resolução da questão {k} do 2º dia do ENEM 2016, 2ª aplicação (Descomplica)", DESC[k], "comentario")
+        novo(f"d16s2_{k}", f"{'Gabarito' if k in SO_LETRA else 'Resolução'} da questão {rotulo(k)} do 2º dia do ENEM 2016, 2ª aplicação (Descomplica)", DESC[k], "comentario")
     if assaad:
         ASSAAD[k] = assaad
         novo(f"a16s2_{k}", f"Resolução comentada da questão {k}, ENEM 2016, 2ª aplicação (Plataforma Assaad)", assaad, "comentario")
@@ -85,7 +94,8 @@ _AREA = {"MT": "Matemática"}
 
 
 def _qid(k):
-    return f"2016-segunda-D2-CD7-Q{int(k):03d}"
+    n, _, ling = k.partition("-")
+    return f"2016-segunda-D2-CD7-Q{int(n):03d}" + (f"-{ling}" if ling else "")
 
 
 def inep(k):
@@ -118,6 +128,9 @@ def nota(k, anulada=False):
     if not any(k in d for d in (DESC, ASSAAD, AGATHA, OUTRAS)):
         return ("\n\n**Fonte:** não encontramos resolução publicada desta questão; a resposta foi refeita aqui por dois "
                 "caminhos (a leitura da alternativa certa e a eliminação das outras) e coincide com o gabarito oficial.")
+    if k in SO_LETRA:
+        return ("\n\n**Fonte:** a página publicada (ver recursos) mostra só a letra, que coincide com o gabarito oficial; "
+                "a resposta foi refeita aqui antes de gravar.")
     if k in SEM_LETRA:
         return ("\n\n**Fonte:** há resolução publicada desta questão (ver recursos); a resposta foi refeita aqui "
                 "por dois caminhos (a leitura da alternativa certa e a eliminação das outras) e coincide com o gabarito oficial.")

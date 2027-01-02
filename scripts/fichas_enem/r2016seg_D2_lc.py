@@ -6,7 +6,7 @@ Endereços do Descomplica: tirados dos links da página de índice, aberta com c
 enunciado, e traz comentário e a mesma letra do gabarito.
 """
 from base import cl, mc, salvar
-from r2016seg_D2_comum import _AREA, PROVA, fontes, prof, recs, recsp, registrar, topico
+from r2016seg_D2_comum import _AREA, PROVA, SLUG, fontes, prof, recs, recsp, registrar, topico
 
 _AREA["LC"] = "Linguagens"
 
@@ -33,3 +33,13 @@ def q(k, slug, enun, correta, dist, dica, classif, objetivo, facilita, dificulta
 
 def gravar():
     salvar(PROVA, F)
+
+
+# Língua estrangeira (chaves "91-ingles", "91-espanhol")
+EN, ES = "Língua Inglesa", "Língua Espanhola"
+LE = "Língua estrangeira: leitura e gramática (complemento)"
+GLOBAL, VOC = "Compreensão global", "Vocabulário e expressões"
+
+
+def ce(disciplina, prefixo, sub):
+    return c(disciplina, LE, prefixo, sub)
